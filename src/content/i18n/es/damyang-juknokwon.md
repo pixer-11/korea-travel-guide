@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: damyang-juknokwon
-srcHash: '46f039e18308'
+srcHash: 'a2ca320ba20c'
 title: 'Juknokwon: Guía de viaje de Damyang'
 description: Juknokwon es un parque de bosque de bambú de 31 hectáreas en Damyang-eup, recorrido por ocho senderos con nombre propio entre altísimos bambúes moso, con un paseo adicional al jardín de estilo coreano vecino y a la Carretera de las Metasequoias (Metasequoia Road).
 quickAnswer: Juknokwon es un parque de bosque de bambú de 31 hectáreas en Damyang-eup, recorrido por ocho senderos con nombre propio entre altísimos bambúes moso, con un paseo adicional al jardín de estilo coreano vecino y a la Carretera de las Metasequoias (Metasequoia Road). Calcula entre 1,5 y 2 horas, llega temprano (antes de media mañana) para evitar las aglomeraciones de autobuses turísticos, y comprueba si el paseo nocturno con iluminación está en funcionamiento si prefieres una visita más tranquila y fresca.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
     a: Las mañanas de entre semana poco después de la apertura son las más tranquilas, antes de que lleguen los autobuses turísticos desde Gwangju y Suncheon; las tardes de fin de semana registran el mayor tráfico peatonal cerca de la entrada principal.
   - q: ¿Hay un paseo nocturno?
-    a: Algunas partes del parque tienen luces instaladas entre el bambú para los paseos vespertinos, pero no está garantizado que funcionen durante todo el año; confirma el horario actual y si la iluminación está activa antes de planificar en torno a ello.
+    a: Algunas partes del parque tienen luces instaladas entre el bambú para los paseos vespertinos, pero no está garantizado que funcionen durante todo el año. De marzo a octubre, el parque abre de 9:00 a 19:00, con último acceso a las 18:00. De noviembre a febrero abre de 9:00 a 18:00, con último acceso a las 17:30. Confirma si la iluminación está en funcionamiento antes de planificar tu visita en torno a ella.
   - q: ¿Qué más hay cerca?
     a: El Jardín Tradicional Coreano y la carretera bordeada de metasequoias están justo al lado de Juknokwon, y el paseo forestal de Gwanbangjerim, además del museo de artesanía en bambú de Damyang y la calle de restaurantes de tteokgalbi, están todos a poca distancia en Damyang-eup.
 ---
 
 ## Por qué ir
 
-Cruzas la puerta de entrada y la temperatura baja antes de que hayas caminado diez metros: es el bambú haciendo su trabajo, filtrando la luz del sol de Jeolla en una neblina cambiante de verde y dorado. Juknokwon no es una sola arboleda; es un parque de 31 hectáreas entretejido a partir de ocho senderos con nombre —Unhyang-gil, Sasibudae-gil, Jeongsimpumseong-gil, entre otros— que serpentean entre macizos de bambú moso tan densos que los tallos crujen y se golpean entre sí en lo alto cuando sopla el viento.
+Cruzas la puerta de entrada y la temperatura baja antes de que hayas caminado diez metros: es el bambú haciendo su trabajo, filtrando la luz del sol de Jeolla en una neblina cambiante de verde y dorado. Juknokwon es un parque de 31 hectáreas con ocho senderos con nombre propio, entre ellos Unsudaetong-gil, Jukmagou-gil y el Sendero del Filósofo. Los senderos serpentean entre macizos de bambú moso tan densos que, cuando se levanta el viento, los tallos crujen y se golpean entre sí por encima de tu cabeza.
 
 Esta es la razón por la que Damyang se autodenomina la capital del bambú de Corea, y Juknokwon es el lugar sobre el que se sostiene esa afirmación.
 
@@ -38,9 +38,9 @@ Varias secciones tienen luces colgadas entre los tallos para los paseos nocturno
 
 ## Cuándo ir
 
-Con más de 11.000 reseñas y una valoración de 4,4, Juknokwon está firmemente instalado en el itinerario tanto de visitantes nacionales como internacionales; no se trata de un rincón desconocido de Corea, así que conviene planificar en función de las multitudes en lugar de esperar evitarlas por completo. La primavera tardía y el otoño temprano ofrecen las temperaturas más agradables para caminar; en pleno verano el ambiente bajo la cubierta vegetal es húmedo y con muchos insectos, mientras que una ligera nevada en invierno (poco frecuente, pero no inaudita) convierte los senderos en un paisaje casi monocromático.
+Juknokwon es popular tanto entre los visitantes nacionales como entre los internacionales. No se trata de un rincón desconocido de Corea, así que conviene planificar en función de las multitudes en lugar de esperar evitarlas por completo. La primavera tardía y el otoño temprano ofrecen las temperaturas más agradables para caminar; en pleno verano el ambiente bajo la cubierta vegetal es húmedo y con muchos insectos, mientras que una ligera nevada en invierno (poco frecuente, pero no inaudita) convierte los senderos en un paisaje casi monocromático.
 
-Las mañanas de entre semana, antes de que lleguen los autobuses turísticos desde Gwangju y Suncheon, son sistemáticamente más tranquilas que las tardes de fin de semana, cuando el sendero de la entrada principal puede llegar a saturarse.
+Las mañanas de entre semana, antes de que lleguen los autobuses turísticos desde Gwangju y Suncheon, son sistemáticamente más tranquilas que las tardes de fin de semana, cuando el sendero de la entrada principal puede llegar a saturarse. De marzo a octubre, el parque abre de 9:00 a 19:00, con último acceso a las 18:00. De noviembre a febrero abre de 9:00 a 18:00, con último acceso a las 17:30.
 
 ## Cómo visitarlo como un local
 

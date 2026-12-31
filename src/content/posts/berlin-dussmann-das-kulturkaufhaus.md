@@ -68,21 +68,21 @@ place:
 tags:
   - berlin
   - bookshop
-quickAnswer: Dussmann das KulturKaufhaus is a multi-floor book, music and film store at Friedrichstraße 90 in Berlin's Mitte district, a short walk from S+U Friedrichstraße station. It opens until midnight Monday to Friday, and it's calmest between 9am and 10am on weekdays. Avoid weekends between 11am and 9pm, when it's usually at its busiest.
+quickAnswer: Dussmann das KulturKaufhaus is a multi-floor book, music and film store at Friedrichstraße 90 in Berlin's Mitte district, a short walk from S+U Friedrichstraße station. It opens until midnight Monday to Friday, and it's calmest between 9am and 10am on weekdays. Avoid Saturdays between 11am and 9pm, when it's usually at its busiest. On ordinary Sundays only its BerlinShop opens.
 faq:
   - q: When is the quietest time to visit Dussmann das KulturKaufhaus?
-    a: BestTime's forecast puts the quietest window at 9am–10am on weekdays. Try to avoid weekends between 11am and 9pm, when it's usually busiest.
+    a: The forecast puts the quietest window at 9am to 10am on weekdays. Try to avoid Saturdays between 11am and 9pm, when it's usually busiest.
   - q: How do I get to Dussmann das KulturKaufhaus?
     a: Take the U6 or the S-Bahn (S3, S5, S7, S9 and others) to Friedrichstraße station, then walk a few minutes south to Friedrichstraße 90. The Unter den Linden U-Bahn stop is also one block away.
   - q: Is Dussmann open late or on Sundays?
-    a: It opens 9am to midnight Monday to Friday, 9am to 11:30pm on Saturday and 1pm to 8pm on Sunday. Check before you go, especially around public holidays.
+    a: It opens from 9am to midnight Monday to Friday and from 9am to 11:30pm on Saturday. On ordinary Sundays only its BerlinShop opens, from 1pm to 6pm. The whole store opens from 1pm to 8pm on a handful of shopping Sundays each year.
   - q: Does Dussmann sell English-language books?
     a: Yes. It has a dedicated English-language book department, plus music, film, gifts, stationery and a café.
   - q: How long should I spend there?
     a: Plan on about an hour to browse the books. If you also want to dig through the music department, especially the classical section, allow closer to two hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## A department store that sells culture instead of clothes
@@ -99,7 +99,7 @@ Stand at the bottom, then ride the escalators up and look again from each level.
 
 ## Browsing for books after a show
 
-The hours are this building's signature quirk. It opens 9am to midnight Monday to Friday, and 9am to 11:30pm on Saturday. Sunday is shorter, 1pm to 8pm, which matters in a country where most shops stay shut all Sunday.
+The hours are this building's signature quirk. It opens 9am to midnight Monday to Friday, and 9am to 11:30pm on Saturday. On ordinary Sundays the store stays shut, like most German shops, and only its BerlinShop opens, from 1pm to 6pm. On a handful of shopping Sundays each year the whole store opens from 1pm to 8pm.
 
 That makes it a rare late-evening option in central Berlin. You can see a show nearby, have dinner, then browse fiction at 10:30pm. Check the current schedule before a late trip, because shop hours can change around public holidays.
 
@@ -119,7 +119,7 @@ Allow at least an hour if you like books. Two hours goes quickly if you're also 
 
 Timing is the biggest decision you'll make here. BestTime's forecast puts the quietest window between 9am and 10am on weekdays. The aisles are easiest to move through then, and the staff have time for questions.
 
-Try not to arrive between 11am and 9pm at weekends. That's when it's usually busiest, with queues at the tills and people blocking the shelves you want. Sunday's opening hours sit entirely inside that window, so a Sunday visit means accepting company.
+Try not to arrive between 11am and 9pm on Saturday. That's when it's usually busiest, with queues at the tills and people blocking the shelves you want. The shopping Sundays draw a crowd too, so a visit then means accepting company.
 
 A few habits help:
 

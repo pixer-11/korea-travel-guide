@@ -1,6 +1,6 @@
 ---
 title: "York Minster: Travel Guide (4.7★)"
-description: York Minster sits on Deangate in the centre of York's walled city, and for sightseeing it opens 9:30am to 4pm Monday to Saturday and only 12:45pm to 3:15pm on Sunday. 4.7★ (24,771 reviews). What visitors say, hours, and tips.
+description: York Minster sits on Deangate in the centre of York's walled city, with sightseeing entry from 9:30am to 4pm Monday to Saturday and 12:45pm to 3:15pm on Sunday. 4.7★ (24,771 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "hidden-gem"
@@ -51,20 +51,21 @@ place:
 tags:
   - "york"
   - "hidden gem"
-quickAnswer: "York Minster sits on Deangate in the centre of York's walled city, and for sightseeing it opens 9:30am to 4pm Monday to Saturday and only 12:45pm to 3:15pm on Sunday. The quietest time to visit is 10am to 11am on a weekday. Avoid weekends between 11am and 4pm, which is when it is busiest."
+quickAnswer: York Minster sits on Deangate in the centre of York's walled city, with sightseeing entry from 9:30am to 4pm Monday to Saturday and 12:45pm to 3:15pm on Sunday. The quietest time to visit is 10am to 11am on a weekday. Avoid weekends between 11am and 4pm, which is when it is busiest.
 faq:
-  - q: "When is the quietest time to visit York Minster?"
-    a: "Weekdays between 10am and 11am are the calmest. On weekends, avoid 11am to 4pm, when the cathedral is busiest."
-  - q: "What are York Minster's opening hours for visitors?"
-    a: "Monday to Saturday it opens 9:30am to 4pm. Sunday is much shorter, 12:45pm to 3:15pm, because of services. Check the official website before you go in case of special events."
-  - q: "How long should I spend at York Minster?"
-    a: "Allow about two hours for the main cathedral, the stained glass and the Undercroft. If you add the 275-step tower climb, allow closer to three."
-  - q: "How do I get to York Minster from York railway station?"
-    a: "Walk about fifteen minutes. Cross Lendal Bridge, then go up Museum Street and Duncombe Place to the west front on Deangate."
-  - q: "Can I attend a service instead of buying a ticket?"
-    a: "Yes. Services, including Choral Evensong, are open to everyone free of charge. Check times on the official website, arrive early and stay for the full service. During worship you cannot walk around as a sightseer."
+  - q: When is the quietest time to visit York Minster?
+    a: Weekdays between 10am and 11am are the calmest. On weekends, avoid 11am to 4pm, when the cathedral is busiest.
+  - q: What are York Minster's opening hours for visitors?
+    a: Monday to Saturday it opens at 9:30am, with last admission at 4pm and closing at 5pm. Sunday is much shorter, 12:45pm to 3:15pm, because of services. Check the official website before you go in case of special events.
+  - q: How long should I spend at York Minster?
+    a: Allow about two hours for the main cathedral, the stained glass and the Undercroft. If you add the 275-step tower climb, allow closer to three.
+  - q: How do I get to York Minster from York railway station?
+    a: Walk about fifteen minutes. Cross Lendal Bridge, then go up Museum Street and Duncombe Place to the west front on Deangate.
+  - q: Can I attend a service instead of buying a ticket?
+    a: Yes. Services, including Choral Evensong, are open to everyone free of charge. Check times on the official website, arrive early and stay for the full service. During worship you cannot walk around as a sightseer.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 Stand on the cobbles of Minster Yard and tip your head back. The west front rises in pale magnesian limestone, with twin towers, carved niches and a huge traceried window over the doors. Even from the far side of the square, it is hard to fit the whole building into a phone screen.
@@ -85,11 +86,11 @@ Bring binoculars or use your phone's zoom. The upper panels are too high to read
 
 There is more here than the cathedral floor. Below it, the Undercroft exhibition takes you down to the foundations, where Roman York (Eboracum) lies under the medieval church. Constantine was proclaimed emperor in this city in 306 AD. His bronze statue sits outside the south transept, which makes a good meeting point.
 
-The central tower climb is the other half of the visit. It has 275 steps up a narrow spiral staircase, with no lift and no easy way to turn back. From the roof you look over the red pantiles of the old city to the North York Moors. It is not suitable for anyone uneasy with tight spaces or heights. Check tower slot availability when you buy your ticket.
+The central tower climb is the other half of the visit. It has 275 steps up a narrow spiral staircase, with no lift and no easy way to turn back. You must be at least eight years old to climb the tower. From the roof you look over the red pantiles of the old city to the North York Moors. It is not suitable for anyone uneasy with tight spaces or heights. Check tower slot availability when you buy your ticket.
 
 ## Before you leave the building
 
-Two interiors are easy to walk straight past:
+Two features are easy to walk straight past:
 
 - **The Chapter House**: an octagonal room off the north transept with no central column holding up its vault. Its stone canopies are carved with faces, animals and the odd grotesque.
 - **The choir screen**: fifteen stone kings of England, from William the Conqueror to Henry VI, standing in a row between the nave and the choir.
@@ -98,9 +99,9 @@ Allow around two hours for the main floor and the Undercroft. Add the tower and 
 
 ## Timing it around the crowds
 
-This is one of the most-visited buildings in the north of England, so timing matters. The calmest hour is 10am to 11am on weekdays. Arrive at the 9:30am opening and you will be inside before the quiet window starts.
+This is one of the most-visited buildings in the north of England, so timing matters. The calmest hour is 10am to 11am on weekdays. Arrive at the 9:30am opening and you will be inside before the quiet window starts. Monday to Saturday, last admission is at 4pm and the building closes at 5pm.
 
-On weekends, try not to turn up between 11am and 4pm. That is the busiest stretch, and the Rose Window and Undercroft entrance get crowded. Sundays are short, from 12:45pm to 3:15pm only, because worship comes first. If Sunday is your only day, go straight to the glass.
+On Saturdays, arrive before 11am if you can. On Sundays, the entire sightseeing window falls within the busiest stretch. That is the busiest stretch, and the Rose Window and Undercroft entrance get crowded. Sundays are short, from 12:45pm to 3:15pm only, because worship comes first. If Sunday is your only day, go straight to the glass.
 
 ## Visiting a working cathedral
 

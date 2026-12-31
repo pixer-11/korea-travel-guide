@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: nuremberg-handwerkerhof-nurnberg
-srcHash: 'cf683de3dd02'
+srcHash: '1b7a70eff6ea'
 title: 'Handwerkerhof de Núremberg: guía de viaje (4.6★)'
 description: 'El Handwerkerhof es un patio artesanal amurallado del casco antiguo de Núremberg, situado en Königstraße 82, tras la puerta de Königstor y justo enfrente de la estación central (Hauptbahnhof). Tiene una valoración de 4.6★ (6,906 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Handwerkerhof es un patio artesanal amurallado del casco antiguo de Núremberg. Se encuentra en Königstraße 82, tras la puerta de Königstor, justo enfrente de la estación central (Hauptbahnhof). Calcule entre 30 y 60 minutos para recorrer sus tiendas de pan de jengibre, peltre y vidrio, y para tomar un plato de salchichas de Núremberg (Nürnberger Rostbratwurst). Abre de lunes a sábado de 8am a 10pm, y los domingos de 10am a 8pm.
+quickAnswer: El Handwerkerhof es un patio artesanal amurallado del casco antiguo de Núremberg. Se encuentra en Königstraße 82, tras la puerta de Königstor, justo enfrente de la estación central (Hauptbahnhof). Calcule entre 30 y 60 minutos para recorrer sus tiendas de pan de jengibre, peltre y vidrio, y reserve más tiempo si quiere tomar un plato de salchichas de Núremberg (Nürnberger Rostbratwurst). El patio abre de lunes a sábado de 8am a 10pm, y los domingos de 8am a 8pm. Las tiendas abren de lunes a sábado de 11am a 6pm.
 faq:
   - q: ¿Cómo se llega al Handwerkerhof de Núremberg?
     a: Diríjase a la estación central, Nürnberg Hauptbahnhof, donde paran las líneas de metro U1, U2 y U3 y los trenes regionales. Desde allí, tome el paso subterráneo hacia Königstor. El patio está nada más cruzar la puerta, en Königstraße 82, a un par de minutos a pie.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de lunes a sábado de 8am a 10pm, y los domingos de 10am a 8pm. Cada tienda establece su propio horario, que puede variar según la temporada y en días festivos, así que conviene comprobarlo antes de ir.
+    a: El patio abre de lunes a sábado de 8am a 10pm, y los domingos de 8am a 8pm. Las tiendas abren de lunes a sábado de 11am a 6pm y los restaurantes tienen horarios propios. El patio cierra en Año Nuevo, Reyes, Viernes Santo, Navidad y Nochevieja.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Entre 30 y 60 minutos bastan para recorrer las tiendas. Si piensa sentarse a comer un plato de Rostbratwurst, reserve algo más de tiempo.
   - q: ¿Es medieval el Handwerkerhof?
@@ -22,7 +22,7 @@ faq:
 
 Basta con dejar atrás la explanada de la estación y cruzar bajo la mole redonda de arenisca de la torre de Königstor para que el ruido del tráfico se desvanezca. Al otro lado espera un pequeño patio empedrado, encajonado por la muralla medieval. Lo rodean casas de entramado de madera de cuyas ménsulas de hierro cuelgan letreros pintados.
 
-Ninguna de esas casas es medieval. El patio se levantó en 1971, cuando se cumplían 500 años del nacimiento de Alberto Durero, como recreación de un antiguo barrio de artesanos. Ocupa el viejo Waffenhof, el patio de armas del baluarte de la puerta. Ese aire de decorado forma parte de su encanto. Además, figura entre los lugares con más reseñas de la ciudad, así que no espere tenerlo para usted solo.
+Ninguna de esas casas es medieval. El patio se levantó en 1971, cuando se cumplían 500 años del nacimiento de Alberto Durero, como recreación de un antiguo barrio de artesanos. Ocupa el viejo Waffenhof, el patio de armas del baluarte de la puerta. Ese aire de decorado forma parte de su encanto. No espere tener el patio para usted solo, sobre todo cuando llegan los grupos de las visitas guiadas a pie.
 
 ## Qué buscar en los talleres
 
@@ -33,7 +33,7 @@ Casi todos los locales constan de una sola estancia en la que la mercancía se a
 - **Vidrio y peltre**: cristalería grabada, jarras y adornos.
 - **Cuero, joyería, juguetes de madera y muñecas**: regalos pequeños y fáciles de llevar en la maleta.
 
-Cada tienda fija su propio horario dentro del general del patio, y algunas lo reducen fuera de temporada alta. Si busca a un artesano en concreto, compruébelo antes de ir.
+Las tiendas abren de lunes a sábado de 11am a 6pm y cierran los domingos. Si busca a un artesano en concreto, compruébelo antes de ir.
 
 ## Salchichas y el paseo que sigue
 
@@ -50,7 +50,7 @@ Desde el patio, la Königstraße sube hacia el norte en dirección al casco anti
 
 ## Cómo esquivar a las multitudes de la estación
 
-El patio se llena precisamente por su cercanía a la estación. Muchas visitas guiadas y excursionistas recién bajados del tren lo convierten en su primera parada. Llegar a primera hora suele permitir adelantarse a los grupos; abre a las 8am de lunes a sábado. Los domingos abre más tarde y cierra antes, de 10am a 8pm.
+El patio se llena precisamente por su cercanía a la estación. Muchas visitas guiadas y excursionistas recién bajados del tren lo convierten en su primera parada. Llegar a primera hora suele permitir adelantarse a los grupos. El patio abre normalmente a las 8am. Cierra a las 10pm de lunes a sábado y a las 8pm los domingos.
 
 Cómo llegar: las líneas de metro U1, U2 y U3, así como todos los trenes regionales, paran en **Nürnberg Hauptbahnhof**. Siga el paso subterráneo en dirección a Königstor y Altstadt; la entrada del patio está nada más cruzar la puerta.
 
@@ -61,4 +61,4 @@ Algunas costumbres prácticas que conviene tener en cuenta:
 - **Pida permiso antes de fotografiar a un artesano** mientras trabaja en su tienda.
 - **Adviento:** el mercado navideño Christkindlesmarkt invade el casco antiguo y el patio se llena mucho más. Si puede, vaya un día laborable por la mañana.
 
-Los horarios varían a lo largo del año y en días festivos. Consulte la web oficial del patio para conocer el horario del mes en curso.
+El patio cierra en Año Nuevo, Reyes, Viernes Santo, Navidad y Nochevieja. Cada restaurante tiene su propio horario.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: phnom-penh-royal-palace-of-cambodia
-srcHash: '1b2cf875d84a'
+srcHash: '72a8dfa7c1a9'
 title: 'Palacio Real de Camboya: guía de viaje de Phnom Penh (4,3★)'
-description: 'El Palacio Real de Camboya abre todos los días de 8:00 a 17:00; conviene llegar justo a la apertura, ya que es muy popular y los fines de semana se llena rápido después de las 10:00. 4,3★ (13.883 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Palacio Real de Camboya abre todos los días de 8:00 a 17:00; conviene llegar justo a la apertura, ya que es muy popular y los fines de semana se llena rápido después de las 10:00. Calcule entre 1 y 1,5 horas para recorrer el Salón del Trono, la Pagoda de Plata y los jardines del palacio. La vestimenta debe ser recatada, con hombros y rodillas cubiertos, o no le dejarán entrar.
+description: 'El Palacio Real de Camboya abre todos los días en dos turnos, desde las 8:00 aproximadamente hasta las 11:00 y de 14:00 a 17:00. Conviene llegar justo a la apertura, ya que es muy popular y los fines de semana se llena rápido después de las 10:00. 4,3★ (13.883 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Palacio Real de Camboya abre todos los días en dos turnos, desde las 8:00 aproximadamente hasta las 11:00 y de 14:00 a 17:00. Conviene llegar justo a la apertura, ya que es muy popular y los fines de semana se llena rápido después de las 10:00. Calcule entre 1 y 1,5 horas para recorrer el Salón del Trono, la Pagoda de Plata y los jardines del palacio. La vestimenta debe ser recatada, con hombros y rodillas cubiertos, o no le dejarán entrar.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: El Palacio Real abre todos los días de 8:00 a 17:00, incluidos los fines de semana. Puede cerrar con poca antelación por ceremonias oficiales. La última entrada suele ser antes del cierre, así que conviene llegar con al menos 1,5 horas de margen.
+    a: El Palacio Real abre todos los días, incluidos los fines de semana, desde las 8:00 aproximadamente hasta las 11:00 y de nuevo de 14:00 a 17:00. Cierra al mediodía. Puede cerrar con poca antelación por ceremonias oficiales. La venta de entradas suele terminar media hora antes del final de cada turno, aproximadamente, así que conviene llegar con al menos 1,5 horas de margen.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los fines de semana, la franja más tranquila es de 8:00 a 9:00, justo después de la apertura. A partir de ahí las multitudes aumentan de forma constante y alcanzan su punto máximo entre las 10:00 y las 17:00, cuando llegan los grupos turísticos.
+    a: Los fines de semana, la franja más tranquila es de 8:00 a 9:00, justo después de la apertura. A partir de las 10:00, la afluencia aumenta de forma constante con la llegada de los grupos turísticos, y en el turno de tarde también hay mucha gente.
   - q: ¿Cuánto tiempo conviene dedicarle al palacio?
     a: Lo ideal es reservar entre 1 y 1,5 horas para ver con calma el Salón del Trono, la Pagoda de Plata, la Villa Napoleón III y los jardines.
   - q: ¿Existe un código de vestimenta?
@@ -41,9 +41,9 @@ Fotografiar en el exterior no supone ningún problema, pero está prohibido dent
 
 ## Cuándo ir
 
-El palacio abre todos los días de 8:00 a 17:00, y la última entrada suele ser antes del cierre. Las ceremonias oficiales pueden obligar a cerrar el palacio al público con poca antelación. Los fines de semana, el momento más tranquilo es entre las 8:00 y las 9:00, justo tras la apertura de las puertas: si se llega entonces, los patios se disfrutan casi en soledad.
+El palacio abre todos los días en dos turnos, desde las 8:00 aproximadamente hasta las 11:00 y de 14:00 a 17:00, y cierra al mediodía. Las ceremonias oficiales pueden obligar a cerrar el palacio al público con poca antelación. Los fines de semana, el momento más tranquilo es entre las 8:00 y las 9:00, justo tras la apertura de las puertas: si se llega entonces, los patios se disfrutan casi en soledad.
 
-A media mañana, sobre todo entre las 10:00 y las 17:00 los fines de semana, llegan oleadas de grupos turísticos y la entrada a la Pagoda de Plata puede formar cuellos de botella. Las mañanas entre semana son más tranquilas durante todo el año, y la estación seca y fresca (de noviembre a febrero) hace mucho más llevaderos los patios sin sombra.
+A media mañana, sobre todo los fines de semana, llegan oleadas de grupos turísticos y pueden formarse cuellos de botella en la entrada a la Pagoda de Plata. Las mañanas entre semana son más tranquilas durante todo el año, y la estación seca y fresca (de noviembre a febrero) hace mucho más llevaderos los patios sin sombra.
 
 ## Cómo visitarlo como un local
 

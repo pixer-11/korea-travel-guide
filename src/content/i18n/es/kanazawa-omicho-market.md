@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kanazawa-omicho-market
-srcHash: '722f1f4874b3'
+srcHash: 'ae02e2498424'
 title: 'Mercado de Omicho: Guía de Viaje de Kanazawa (4.0★)'
-description: 'El mercado de Omicho, en pleno centro de Kanazawa, abre todos los días de 9:00 a 17:00, y al tratarse de un lugar muy visitado —nada de secreto escondido—, el truco está en calcular bien la hora de llegada, justo a la apertura. 4.0★ (19,885 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El mercado de Omicho, en pleno centro de Kanazawa, abre todos los días de 9:00 a 17:00, y al tratarse de un lugar muy visitado —nada de secreto escondido—, el truco está en calcular bien la hora de llegada, justo a la apertura. Conviene presentarse cuando suben las persianas, en vez de entre las 11:00 y las 15:00 los fines de semana, cuando los pasillos cubiertos se llenan de turistas hombro con hombro en busca de cuencos de cangrejo y erizo de mar. Calcule una hora para recorrerlo, y más si se sienta a desayunar un bol de arroz con marisco.
+description: 'El mercado de Omicho, en pleno centro de Kanazawa, suele abrir de 9:00 a 16:00 y, al tratarse de un lugar muy visitado —nada de secreto escondido—, el truco está en llegar a las 9:00. 4.0★ (19,885 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El mercado de Omicho, en pleno centro de Kanazawa, suele abrir de 9:00 a 16:00 y, al tratarse de un lugar muy visitado —nada de secreto escondido—, el truco está en llegar a las 9:00. Conviene presentarse cuando suben las persianas, en vez de entre las 11:00 y las 15:00 los fines de semana, cuando los pasillos cubiertos se llenan de turistas hombro con hombro en busca de cuencos de cangrejo y erizo de mar. Calcule una hora para recorrerlo, y más si se sienta a desayunar un bol de arroz con marisco.
 faq:
   - q: ¿Cuál es el horario del mercado de Omicho?
-    a: Abre todos los días de 9:00 a 17:00, sin variaciones a lo largo de la semana, así que no existe ninguna franja de madrugada para adelantarse a la apertura de las puertas.
+    a: El horario general del mercado es de 9:00 a 16:00, aunque cada establecimiento fija su propio horario y sus días de cierre. Algunos restaurantes de marisco abren a las 7:00.
   - q: ¿Cuál es el momento más tranquilo para visitar el mercado de Omicho?
-    a: El momento más tranquilo es justo a la apertura, a las 9:00, ya sea entre semana o el fin de semana. Conviene evitar el tramo de 11:00 a 15:00 los fines de semana, cuando la afluencia de grupos turísticos y visitantes de un día es mayor.
+    a: El momento más tranquilo es alrededor de las 9:00, ya sea entre semana o el fin de semana. Conviene evitar el tramo de 11:00 a 15:00 los fines de semana, cuando la afluencia de grupos turísticos y visitantes de un día es mayor.
   - q: ¿Cómo se llega al mercado de Omicho desde la estación de Kanazawa?
     a: Se puede tomar el autobús circular de Kanazawa (Kanazawa Loop Bus) desde la salida este de la estación hasta la parada del mercado de Omicho, un trayecto de unos 10 minutos. A pie, el recorrido lleva entre 15 y 20 minutos.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -42,7 +42,7 @@ Varios puestos de las plantas superiores y de los callejones laterales convierte
 
 ## Cuándo ir
 
-El mercado abre todos los días de la semana de 9:00 a 17:00, así que no existe ningún resquicio de madrugada antes de la apertura. El tramo más tranquilo es justo al abrir, tanto entre semana como el fin de semana, antes de que lleguen los grupos turísticos. Conviene evitar especialmente el horario de 11:00 a 15:00 los fines de semana, cuando los pasillos se congestionan de cámaras y bolsas de compra.
+El mercado suele abrir de 9:00 a 16:00, aunque cada establecimiento fija su propio horario y sus días de cierre. Algunos restaurantes de marisco, entre ellos Kaisen Tsuraya, abren a las 7:00. El momento más tranquilo es alrededor de las 9:00, tanto entre semana como el fin de semana, antes de que lleguen los grupos turísticos. Conviene evitar especialmente el horario de 11:00 a 15:00 los fines de semana, cuando los pasillos se congestionan de cámaras y bolsas de compra.
 
 Una mañana entre semana, justo después de las 9:00, es la mejor opción para ver realmente a los tenderos trabajar en lugar de la nuca de otros visitantes.
 
@@ -52,12 +52,12 @@ Omicho no es un rincón tranquilo y desconocido de Kanazawa: es uno de los desti
 
 - Llegar a las 9:00 o poco después, sobre todo entre semana, para tener espacio y acceder a la selección más fresca de la mañana
 - Llevar efectivo para los puestos más pequeños; muchos ya aceptan tarjetas IC o de crédito, pero no todos
-- Señalar con el dedo y decir "kore, kudasai" (esto, por favor) si no se habla japonés: los vendedores están acostumbrados
+- Señalar con el dedo y decir "kore, kudasai" (esto, por favor) si no se habla japonés. Los vendedores están acostumbrados
 - Evitar la tentación de regatear, ya que los precios suelen ser fijos, a diferencia de otros mercados asiáticos
-- Comer en el mismo puesto donde se compra: muchos venden ostras u brochetas individuales pensadas para comerse de pie ahí mismo, no para llevar
+- Comer en el mismo puesto donde se compra. Muchos venden ostras por unidades o brochetas para comer de pie ahí mismo, no para llevar
 - Estar atento a la segunda galería, más tranquila, que se extiende más allá de la calle principal cubierta, donde los locales todavía hacen la compra diaria junto a los puestos de marisco orientados al turista
 
-El error más frecuente de los visitantes es tratar Omicho como un simple decorado para fotos y quedarse solo en los puestos de comida cercanos a la entrada. Conviene adentrarse un poco más: la multitud se reduce, aparecen los puestos de verdura y empieza a verse el mercado que realmente abastece a los restaurantes y hogares de Kanazawa, no solo a sus visitantes.
+El error más frecuente de los visitantes es tratar Omicho como un simple decorado para fotos y quedarse solo en los puestos de comida cercanos a la entrada. Conviene adentrarse un poco más para ver cómo disminuye la multitud, aparecen los puestos de verdura y empieza a distinguirse el mercado que realmente abastece a los restaurantes y hogares de Kanazawa, no solo a sus visitantes.
 
 ## Qué visitar cerca
 

@@ -61,26 +61,21 @@ place:
 tags:
   - ho chi minh city
   - viewpoint
-quickAnswer: >-
-  Saigon Skydeck sits on the 49th floor of the Bitexco Financial Tower at 36 Hồ
-  Tùng Mậu, open daily 9:30am–9:30pm. Go on a weekday between 10am and 3pm to
-  skip the crowds, or arrive right at opening for the clearest light and
-  near-empty glass. Budget about an hour, more if you linger at the Café Bar
-  Chill Skybar level.
+quickAnswer: Saigon Skydeck sits on the 49th floor of the Bitexco Financial Tower at 36 Hồ Tùng Mậu, open daily 9:30am–9:30pm. Go on a weekday between 10am and 3pm to skip the crowds, or arrive right at opening for the clearest light and near-empty glass. Budget about an hour, more if you linger at one of the EON venues upstairs.
 faq:
   - q: What are the opening hours for Saigon Skydeck?
-    a: It's open every day of the week from 9:30am to 9:30pm, with no listed weekly closing day.
+    a: It's open every day of the week from 9:30am to 9:30pm. Last admission is around 8:45pm.
   - q: When is the quietest time to visit?
     a: Weekdays between 10am and 3pm are the calmest window; on weekends, only the 10–11am slot is quiet before crowds build.
   - q: What time should I avoid?
     a: Skip weekend evenings from 5pm to 9pm. That's the busiest stretch as sunset-chasers and after-dinner visitors overlap.
   - q: How long should I plan to spend there?
-    a: About 45 minutes to an hour is enough for the full loop of windows; add extra time if you plan to stop at the Skybar one floor up.
+    a: About 45 minutes to an hour is enough for the full loop of windows. Add extra time if you plan to stop at one of the EON venues upstairs.
   - q: How do I get to Bitexco Financial Tower?
     a: It's centrally located at 36 Hồ Tùng Mậu in District 1, a 5–10 minute walk from the Saigon Opera House and Nguyễn Huệ walking street, with Grab and taxi drop-off right at the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-31'
 ---
 The elevator ride alone tells you this building means business. You step into a mirrored car in the Bitexco lobby, ears popping as it rockets up 49 floors in under a minute, and the doors open onto a hushed, air-conditioned deck wrapped in glass.
 
@@ -92,9 +87,9 @@ Floor-to-ceiling windows run the full circumference, so you walk the loop rather
 
 At dusk the city flips a switch. Motorbike headlights stream into rivers of light along Nguyễn Huệ and Lê Lợi, and the tower itself starts glowing against the dark.
 
-- Telescopes (coin-operated) for close-ups of the river and Thu Thiem peninsula
+- Free binoculars for close-ups of the river and Thu Thiem peninsula
 - A small photo/souvenir corner near the entrance
-- Café Bar Chill Skybar one floor up, for anyone extending the visit with a drink
+- EON venues on floors 50, 51 and 52, for anyone extending the visit with a drink
 
 ## Getting there
 
@@ -104,7 +99,7 @@ Taxis and ride-hail apps like Grab drop off directly at the tower's base. If you
 
 ## When to go
 
-The deck is open every day from 9:30am to 9:30pm, so there's flexibility to build it around a full day of sightseeing. Weekday afternoons between 10am and 3pm tend to be the calmest stretch.
+The deck is open every day from 9:30am to 9:30pm, so there's flexibility to build it around a full day of sightseeing. Last admission is around 8:45pm. On weekdays, the stretch from 10am to 3pm tends to be the calmest.
 
 Weekends are trickier: even the quiet window is short, so it fills up fast. Avoid weekend evenings between 5pm and 9pm entirely if you can. That's when the deck fills fastest, as everyone chases the same sunset-to-nightfall transition.
 

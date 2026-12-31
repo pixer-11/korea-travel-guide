@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hong-kong-hk50-west
-srcHash: 'de10ea538095'
+srcHash: '57c5d669c0c7'
 title: 'HK50 West: fechas, inscripciones y sede (Hong Kong)'
 description: 'Carrera de montaña con salida en el embalse de Shing Mun, en los Nuevos Territorios de Hong Kong, el sábado 20 de febrero de 2027. Tiene tres distancias: 54 km, 25 km y 11 km.'
 quickAnswer: 'La HK50 West es una carrera de montaña con base en el embalse de Shing Mun, en los Nuevos Territorios de Hong Kong. Su fecha es el sábado 20 de febrero de 2027 y ofrece tres distancias: 54 km, 25 km y 11 km. La organiza Action Asia Events, que publica las inscripciones y el horario de la prueba en actionasiaevents.com.'
 faq:
   - q: ¿Cuándo es la HK50 West 2027?
-    a: La carrera está fijada para el sábado 20 de febrero de 2027. Tanto la salida como la meta están en el embalse de Shing Mun, en los Nuevos Territorios.
+    a: La carrera está fijada para el sábado 20 de febrero de 2027. Tanto la salida como la meta están en el embalse de Shing Mun, en los Nuevos Territorios. La salida de las dos pruebas más largas es a las 6:30 y la de 11 km, a las 7:00.
   - q: ¿Qué distancias hay?
-    a: 'Son tres: 54 km, 25 km y 11 km. En la web del organizador, actionasiaevents.com, figuran los detalles de cada recorrido y las inscripciones.'
+    a: Para participar en las pruebas de 54 km y 25 km hay que tener al menos 18 años el día de la carrera. En la de 11 km, los menores de 16 años deben ir acompañados de un adulto de 18 años o más. En la web del organizador, actionasiaevents.com, figuran los detalles de cada recorrido y las inscripciones.
   - q: ¿Cómo se llega al embalse de Shing Mun?
     a: Lo habitual es tomar el MTR hasta Tsuen Wan, estación terminal de la línea Tsuen Wan. Desde allí se sube al embalse en minibús verde o en taxi. El aparcamiento junto al embalse es escaso.
   - q: ¿Qué tiempo hace en febrero?
@@ -34,7 +34,7 @@ El programa incluye tres distancias:
 - **25 km**: la opción intermedia, pensada para corredores con cierta experiencia en montaña
 - **11 km**: el recorrido más corto y la forma habitual de iniciarse en las carreras de montaña
 
-Las tres comparten salida y meta en el embalse de Shing Mun. En la página de la edición de 2027 de actionasiaevents.com figuran las inscripciones, el horario del día de la carrera y los detalles de cada recorrido.
+Las tres pruebas comparten salida y meta en el embalse de Shing Mun. La salida de las dos pruebas más largas es a las 6:30 y la de 11 km, a las 7:00. En la página de la edición de 2027 de actionasiaevents.com figuran las inscripciones, el horario del día de la carrera y los detalles de cada recorrido.
 
 ## El embalse de Shing Mun, base de la carrera
 
@@ -66,6 +66,6 @@ El día de la carrera los senderos permanecen abiertos al público, de modo que 
 
 En Hong Kong, febrero es un mes fresco. En las zonas bajas, las temperaturas diurnas suelen rondar los 15–19 °C, y en las alturas el frío y el viento se notan bastante más. Por la mañana pueden aparecer nubes bajas y llovizna que empapan los escalones de roca y las raíces.
 
-Los corredores de las distancias largas suelen llevar una capa cortavientos ligera. Los acompañantes que esperan junto al agua la llegada de los corredores se abrigan para la espera.
+Los corredores deben llevar sus propios bidones rellenables o un sistema de hidratación con una capacidad mínima total de un litro. Los corredores de las distancias largas suelen llevar una capa cortavientos ligera. Los acompañantes que esperan junto al agua la llegada de los corredores se abrigan para la espera.
 
 Terminada la carrera, la mayoría vuelve a bajar a Tsuen Wan. Las calles que rodean la estación del MTR están repletas de cafeterías de estilo hongkonés (cha chaan teng) y de casas de fideos, que los fines de semana se llenan de excursionistas recién bajados del monte. Antes de tomar el tren de vuelta, el paseo marítimo de Tsuen Wan ofrece un recorrido llano para las piernas cansadas.

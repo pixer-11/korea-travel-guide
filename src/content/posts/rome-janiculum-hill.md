@@ -81,7 +81,7 @@ faq:
     a: Early morning (7–9am) gives soft light and empty foreground for wide shots; sunset gives the most dramatic sky behind St. Peter's dome but comes with heavier crowds at the railing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 You climb out of Trastevere's tangle of ochre buildings and washing lines, past the Orto Botanico wall, and the noise of scooters and clinking trattoria glasses just falls away behind you. The road switchbacks up through umbrella pines, and every few turns there's a gap in the trees where the whole basin of Rome opens up below, domes first, then rooftops, then the hazy line of hills beyond.
@@ -90,7 +90,7 @@ This is the Gianicolo, one of Rome's highest points, and unlike the Colosseum or
 
 ## Why go
 
-Janiculum Hill isn't part of ancient Rome's official Seven Hills, it sits just across the Tiber, which is exactly why it became the city's best panoramic balcony: nobody built over it. Garibaldi's equestrian statue commands the main terrace, sword drawn, facing the city he fought to unite. Below him, St. Peter's dome punctuates the skyline to the northwest, and on a clear afternoon you can pick out the Pantheon's grey curve, the Altare della Patria's white marble, and the distant Alban Hills.
+Janiculum Hill isn't part of ancient Rome's official Seven Hills. It sits just across the Tiber, which is exactly why it became the city's best panoramic balcony: nobody built over it. Garibaldi's equestrian statue commands the main terrace, sword drawn, facing the city he fought to unite. Below him, St. Peter's dome punctuates the skyline to the northwest, and on a clear afternoon you can pick out the Pantheon's grey curve, the Altare della Patria's white marble, and the distant Alban Hills.
 
 At noon, a cannon still fires from the terrace, a tradition dating to the 1800s, once used so Romans could set their clocks.
 
@@ -102,7 +102,7 @@ If you're coming from the Vatican side, it's a flatter approach via Via delle Fo
 
 ## What to see once you're up there
 
-Beyond the Garibaldi terrace, walk the tree-lined promenade toward the Fontanone dell'Acqua Paola, a Baroque fountain fed by an ancient Roman aqueduct that Romans nicknamed "il Fontanone", the big fountain, for its five gushing arches. Further along, the Faro degli Italiani, a lighthouse gifted by Italian expats in Argentina, feels almost out of place among the pines but throws Italy's colors across the sky at dusk.
+Beyond the Garibaldi terrace, walk the tree-lined promenade towards the Fontanone dell'Acqua Paola, a Baroque fountain fed by an ancient Roman aqueduct. Romans nicknamed the fountain "il Fontanone", the big fountain, for its five gushing arches. Further along, the Faro degli Italiani, a lighthouse gifted by Italian expats in Argentina, feels almost out of place among the pines but lights up in Italy's national colours on national holidays and special occasions.
 
 Joggers, dog-walkers, and couples on benches share the space with the tour groups clustered at the main lookout, and if you keep walking past the crowd, the path thins out fast.
 
@@ -116,7 +116,7 @@ Sunset is the famous alternative time (genuinely spectacular, with the dome of S
 
 Skip the sunset scrum if you actually want space to breathe: come at 7am instead, when the terrace is nearly empty and the whole city is still waking up under a soft haze. There's nothing to buy and no ticket booth, so there's no queue etiquette to navigate. This is a public park, not an attraction with a gate.
 
-If you do come at noon, position yourself near the cannon a few minutes early; it's loud, and the moment draws a small cluster of phones every single day. Wear real shoes, the climb and the cobbled paths punish flip-flops, and bring water, since there are only a couple of kiosks up top and they aren't always open early.
+If you do come at noon, position yourself near the cannon a few minutes early; it's loud, and the moment draws a small cluster of phones every single day. Wear real shoes because the climb and the cobbled paths punish flip-flops. Bring water too, since there are only a couple of kiosks up top and they aren't always open early.
 
 Combine the visit with the Tempietto and the Orto Botanico on the way up, since both sit directly on the route from Trastevere and cost little extra time.
 

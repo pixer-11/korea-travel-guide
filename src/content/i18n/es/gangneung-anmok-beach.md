@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: gangneung-anmok-beach
-srcHash: '38bafef78569'
+srcHash: 'e136428cf870'
 title: 'Playa Anmok: Guía de viaje de Gangneung (4,3★)'
-description: 'La playa Anmok es la playa urbana de fácil acceso de Gangneung, conocida menos por el baño y más por la hilera de cafeterías que bordea la orilla, entre ellas el local original de Coffee Cupper Bohemian, al que se le atribuye haber iniciado la tendencia de las calles del café en Corea. 4,3★ (10.215 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La playa Anmok es la playa urbana de fácil acceso de Gangneung, conocida menos por el baño y más por la hilera de cafeterías que bordea la orilla, entre ellas el local original de Coffee Cupper Bohemian, al que se le atribuye haber iniciado la tendencia de las calles del café en Corea. Está abierta las 24 horas, recibe visitantes durante todo el año, y lo mejor es recorrerla al amanecer o al atardecer, cuando la arena y las terrazas de los cafés se vacían.
+description: 'La playa Anmok es una playa urbana de fácil acceso en Gangneung, más conocida por la hilera de cafeterías que bordea la orilla que por el baño. Allí, Coffee Cupper abrió en 2001 la primera cafetería moderna de la zona. 4,3★ (10.215 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La playa Anmok es una playa urbana de fácil acceso en Gangneung, más conocida por la hilera de cafeterías que bordea la orilla que por el baño. Allí, Coffee Cupper abrió en 2001 la primera cafetería moderna de la zona. Está abierta las 24 horas, recibe visitantes durante todo el año, y lo mejor es recorrerla al amanecer o al atardecer, cuando la arena y las terrazas de los cafés se vacían.
 faq:
   - q: ¿Cómo se llega a la playa Anmok desde Seúl?
     a: Se toma el KTX hasta la estación de Gangneung (unas 2,5 horas desde Seúl) y desde allí un autobús local o un taxi de unos 15 minutos hasta la playa.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo hay menos gente en la playa Anmok?
     a: Los momentos más tranquilos son a primera hora de la mañana, justo tras el amanecer, o las tardes entre semana; al mediodía de los fines de semana la calle de los cafés se llena de gente.
   - q: ¿Por qué es conocida la playa Anmok?
-    a: Es conocida por ser la cuna de la escena de calles del café de Gangneung, con el local original de Coffee Cupper Bohemian, frente a la arena, como su punto de referencia.
+    a: Es conocida por ser la cuna de la cultura de las calles del café de Gangneung. Aquí, Coffee Cupper abrió en 2001 la primera cafetería moderna de la zona.
   - q: ¿Es gratis visitar la playa Anmok?
     a: Sí, está abierta las 24 horas y no tiene costo de entrada; solo se paga por los cafés, la comida o las actividades a lo largo de la calle.
 ---
@@ -26,9 +26,9 @@ Este tramo de la costa de Gangwon-do es plano, abierto y agradable a la vista m�
 
 ## La calle del café
 
-Gangneung se autodenomina la capital del café de Corea, y la calle de cafeterías de Anmok es la razón de ello. Coffee Cupper Bohemian, una de las pioneras de la escena de tueste de café de Gangneung, abrió su local original justo en esta playa.
+Gangneung se autodenomina la capital del café de Corea, y la calle de cafeterías de Anmok es la razón de ello. Anmok se hizo famosa primero por las máquinas expendedoras de café junto a la playa. En 2001, Coffee Cupper abrió aquí la primera cafetería moderna de la zona.
 
-Desde entonces la han seguido decenas de locales, desde tostadores minimalistas de tercera ola hasta cafeterías de varios pisos con terraza en la azotea. Se puede pedir un café y llevarlo hasta la arena: aquí a nadie le sorprende ver a alguien tomando café en la playa.
+Desde entonces la han seguido decenas de locales, desde tostadores minimalistas de tercera ola hasta cafeterías de varios pisos con terraza en la azotea. Pide un café y llévatelo a la arena. Aquí a nadie le sorprende ver a alguien tomando café en la playa.
 
 - Pide un filtrado a mano de origen único si quieres probar aquello por lo que la calle es realmente conocida
 - Los asientos junto a la ventana y las terrazas en la azotea dan directamente al mar
@@ -38,7 +38,7 @@ Desde entonces la han seguido decenas de locales, desde tostadores minimalistas 
 
 Más allá del café, Anmok es una playa para caminar. La arena es lo bastante ancha para pasear con comodidad incluso en marea alta, y un paseo pavimentado corre en paralelo para quienes corren o van en bicicleta.
 
-Busca el pequeño muelle cerca del puerto de Anmok, donde todavía atracan barcos de pesca locales: un recordatorio de que este tramo también tiene un lado de puerto pesquero en funcionamiento, no solo cafeterías. La playa también se conecta hacia el norte, siguiendo la costa, con la playa de Gyeongpo, la vecina más grande y de estilo más turístico de Gangneung, a través de un sendero costero apto para caminar.
+Busca el pequeño muelle cerca del puerto de Anmok, donde todavía atracan barcos de pesca locales. Es un recordatorio de que Anmok también es un puerto en actividad. La playa también se conecta hacia el norte, siguiendo la costa, con la playa de Gyeongpo, la vecina más grande y de estilo más turístico de Gangneung, a través de un sendero costero apto para caminar.
 
 Se puede nadar en verano, pero no es la actividad principal; las corrientes y la claridad del agua son las condiciones habituales del mar del Este, no las de una postal de aguas turquesas.
 
@@ -60,11 +60,11 @@ En otoño e invierno las multitudes casi desaparecen, y queda una playa fría, d
 
 ## Cómo visitarla como un local
 
-No trates Anmok como una parada para nadar, sino como una parada para caminar y tomar café, que es en realidad como la usa la mayoría de la gente.
+Ven a Anmok a dar un paseo y tomar un café, como hace la mayoría de los visitantes.
 
 - **Cuándo ir:** por la mañana temprano o una tarde entre semana; al mediodía del fin de semana la calle de los cafés se llena de verdad
 - **Cómo pagar:** en toda la calle se aceptan tarjetas y pagos móviles (Naver Pay, Kakao Pay); no hace falta llevar efectivo
-- **Cómo pedir:** las cafeterías siguen el sistema habitual coreano: se retira un número o se pide en el mostrador, y en la mayoría de los locales no hay servicio en la mesa
+- **Cómo pedir:** toma un número o pide en el mostrador. La mayoría de las cafeterías no ofrece servicio de mesa.
 - **Etiqueta:** llevar el café hasta la arena es algo completamente normal; solo hay que llevarse el vaso al terminar
 - **Error común:** muchos visitantes se detienen en la primera cafetería que ven cerca de la parada de autobús y nunca recorren toda la calle; los tostadores mejor valorados suelen estar unos minutos más adelante
 

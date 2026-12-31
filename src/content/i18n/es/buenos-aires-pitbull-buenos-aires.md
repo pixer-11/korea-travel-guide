@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: buenos-aires-pitbull-buenos-aires
-srcHash: '9b01c8f7798c'
+srcHash: '9ae077daa363'
 title: 'Pitbull en Buenos Aires: fecha, entradas y estadio (Buenos Aires)'
 description: Pitbull Buenos Aires es un concierto único en el Movistar Arena de Villa Crespo, en Buenos Aires, con fecha el sábado 13 de febrero de 2027.
-quickAnswer: Pitbull Buenos Aires es un concierto de una sola noche en el Movistar Arena de Villa Crespo, en Buenos Aires, con fecha el sábado 13 de febrero de 2027. El estadio está en Humboldt 450, a pocos minutos a pie de la estación Dorrego de la línea B del Subte. Las entradas se venden a través del vendedor autorizado del recinto, al que enlaza la propia web del Movistar Arena.
+quickAnswer: Pitbull Buenos Aires es un concierto de una sola noche en el Movistar Arena de Villa Crespo, en Buenos Aires, con fecha el sábado 13 de febrero de 2027. El estadio está a pocos minutos a pie de la estación Dorrego de la línea B del Subte y la puerta de acceso depende del sector de tu entrada. La apertura de puertas es a las 19:00 y el inicio del espectáculo, a las 21:00. Las entradas se venden en la web del Movistar Arena.
 faq:
   - q: ¿Cuándo y dónde actúa Pitbull en Buenos Aires?
-    a: La fecha del concierto es el sábado 13 de febrero de 2027, y el escenario es el Movistar Arena, en Humboldt 450, en el barrio porteño de Villa Crespo.
+    a: El concierto es el sábado 13 de febrero de 2027 en el Movistar Arena, en el barrio porteño de Villa Crespo. La apertura de puertas es a las 19:00 y el inicio del espectáculo, a las 21:00. Cada sector tiene su propia puerta de acceso asignada.
   - q: ¿Cómo se llega al Movistar Arena en transporte público?
-    a: La opción más cercana es la línea B del Subte hasta la estación Dorrego, sobre la avenida Corrientes; desde allí queda una breve caminata por Villa Crespo. La estación Malabia, de la misma línea, también sirve. Para viajar en Subte y en los colectivos de la ciudad hace falta la tarjeta SUBE.
+    a: La opción más cercana es la línea B del Subte hasta la estación Dorrego, sobre la avenida Corrientes; desde allí queda una breve caminata por Villa Crespo. La estación Malabia, de la misma línea, también sirve. La tarjeta SUBE es opcional. El Subte admite tarjetas de crédito y débito y pagos con el móvil, y los colectivos de la ciudad aceptan tarjetas Visa y Mastercard sin contacto.
   - q: ¿Dónde se compran las entradas oficiales?
-    a: El Movistar Arena vende sus conciertos a través de una ticketera autorizada, enlazada desde la propia web del recinto, donde figuran además los precios de cada sector. Las entradas adquiridas en canales informales de reventa son la fuente más habitual de falsificaciones.
+    a: Las entradas oficiales se venden en la propia web del Movistar Arena. Las entradas adquiridas en canales informales de reventa son la fuente más habitual de falsificaciones.
   - q: ¿Cuál es la mejor manera de volver después del concierto?
     a: Como el Subte no funciona toda la noche, la mayoría del público recurre a aplicaciones de transporte, taxis o colectivos nocturnos. Muchos caminan unas cuadras hacia Corrientes o Palermo antes de pedir un auto, para alejarse del embotellamiento que se forma frente al estadio.
   - q: ¿Dónde comer o alojarse cerca del estadio?
@@ -20,7 +20,7 @@ faq:
 
 ## Un sábado de febrero
 
-La cita es el sábado 13 de febrero de 2027. El escenario es el Movistar Arena, el estadio cubierto de la calle Humboldt, en Villa Crespo. Y el protagonista es Pitbull, el rapero de Miami que lleva dos décadas presentándose como Mr. Worldwide.
+La cita es el sábado 13 de febrero de 2027. La apertura de puertas es a las 19:00 y el inicio del espectáculo, a las 21:00. El escenario es el Movistar Arena, el estadio cubierto de la calle Humboldt, en Villa Crespo. Y el protagonista es Pitbull, el rapero de Miami que lleva dos décadas presentándose como Mr. Worldwide.
 
 Se trata de una única noche. Cae, además, en la víspera de San Valentín, algo que define al público: parejas, grupos de amigos dispuestos a disfrutar de un gran sábado de verano y mucha gente que se sabe todos los estribillos sin haber comprado nunca un disco.
 
@@ -36,21 +36,21 @@ Las entradas suelen dividirse en tres categorías:
 - **Platea:** asientos numerados en las gradas, ideales para quien prefiera sentarse entre canción y canción
 - **Niveles superiores:** una vista más alta y amplia de todo el espectáculo de luces
 
-## Cómo llegar a Humboldt 450
+## Cómo llegar al Movistar Arena
 
-El Subte es la forma más sencilla. Hay que tomar la **línea B** hasta la estación **Dorrego**, bajo la avenida Corrientes. Desde allí, el estadio queda a una breve caminata por la cuadrícula de Villa Crespo. Malabia, una parada antes en dirección al centro, es una alternativa válida.
+El Subte es la forma más sencilla. Hay que tomar la **línea B** hasta la estación **Dorrego**, bajo la avenida Corrientes. Desde allí, el estadio queda a una breve caminata por la cuadrícula de Villa Crespo. Cada sector tiene su propia puerta de acceso asignada. Malabia, una parada antes en dirección al centro, es una alternativa válida.
 
-La línea B recorre Corrientes en línea recta desde el centro y pasa por Callao y Carlos Pellegrini. Por eso resulta muy cómoda desde los hoteles del Microcentro, San Nicolás y Balvanera. Para viajar se necesita la tarjeta **SUBE**, que sirve también en los colectivos de la ciudad.
+La línea B recorre Corrientes en línea recta desde el centro y pasa por Callao y Carlos Pellegrini. Por eso resulta muy cómoda desde los hoteles del Microcentro, San Nicolás y Balvanera. La tarjeta **SUBE** sirve tanto en el Subte como en los colectivos de la ciudad. También se puede pagar con tarjeta de crédito o débito o con el móvil en el Subte, y con una Visa o Mastercard sin contacto en los colectivos de la ciudad.
 
 Desde Palermo Soho, el estadio está lo bastante cerca como para ir caminando, y muchos de los asistentes que se alojan allí prescinden por completo del transporte público. En la ciudad funcionan aplicaciones de transporte como Uber y Cabify, además de los taxis habilitados, pintados de negro y amarillo.
 
 ## Las entradas y dónde encontrarlas
 
-El Movistar Arena vende sus conciertos a través de una ticketera autorizada. En la propia web del recinto figura el calendario de eventos, con enlaces a ese vendedor. Ese recorrido, de la web del estadio al vendedor oficial, es la vía fiable para obtener una entrada válida.
+La propia web del Movistar Arena es el canal oficial de venta en línea, y el concierto figura en su calendario de eventos.
 
 Las falsificaciones y los duplicados suelen aparecer entre las entradas que circulan por redes sociales o grupos informales de reventa. En los recintos argentinos lo habitual es escanear las entradas en la puerta, de modo que un código QR duplicado solo le sirve a quien llegue primero.
 
-En la página del vendedor aparece el precio de cada sector. Quienes tienen entrada suelen llevar también su documento de identidad, ya que el nombre y el documento pueden cotejarse en el acceso.
+Para este espectáculo no hace falta presentar el DNI en el acceso. Los menores de 14 años deben entrar acompañados de un adulto mayor de 18 años.
 
 ## Mr. Worldwide en una ciudad de reguetón
 
@@ -81,4 +81,4 @@ La salida es el verdadero cuello de botella. Cuando se encienden las luces, mile
 
 Los habituales suelen caminar cinco o seis cuadras hacia Corrientes o hacia Palermo antes de pedir un auto. Otros vuelven en colectivo, ya que muchas líneas funcionan toda la noche. El Subte, en cambio, no circula de madrugada, así que cuando el concierto termina tarde suele quedar descartado para el regreso.
 
-Dentro del recinto rigen normas propias sobre bolsos, comida y cámaras, detalladas en la web del estadio. Los asistentes suelen ir ligeros de equipaje, con solo el teléfono, el documento y una tarjeta de pago en un bolsillo, ya que un campo abarrotado un sábado por la noche no es lugar para una mochila.
+El estadio prohíbe el ingreso de bolsos y mochilas de más de 35 × 35 × 15 cm y tiene normas específicas para la comida y las cámaras. Los asistentes suelen ir ligeros de equipaje, con solo el teléfono, el documento y una tarjeta de pago en un bolsillo, ya que un campo abarrotado un sábado por la noche no es lugar para una mochila.

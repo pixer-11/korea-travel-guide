@@ -44,6 +44,7 @@ faq:
     a: Villa Crespo itself has cafés and parrillas a few blocks from the arena. Palermo Soho, around Plaza Serrano, is a short ride away and is where many visiting fans stay for the bars and restaurants.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two February nights in Villa Crespo
@@ -78,7 +79,7 @@ Ride apps such as Uber and Cabify operate in Buenos Aires. Drop-offs and pick-up
 
 ## Tickets and where they live
 
-Tickets for both concerts are sold through the tour's authorised ticketing platform, which also lists the gate times and the seating map for each night. That is the reliable source for the details.
+Tickets for both concerts are sold through the tour's authorised ticketing platform, which also lists the gate times and the seating map for each night. That is the reliable source for the details. Children under three cannot enter, and under-14s must be accompanied by an adult aged 18 or over.
 
 Buenos Aires has an active resale market. Fake or duplicated QR codes usually turn up in informal sales on social media and outside the venue, not through official resale. Arena staff scan every ticket at the gate, and a duplicate code fails at the turnstile.
 
@@ -87,9 +88,9 @@ Buenos Aires has an active resale market. Fake or duplicated QR codes usually tu
 Buenos Aires crowds sing louder than almost anyone, and visiting artists say so on stage all the time. Between songs, football-style chants spread around the bowl. The "Olé, olé, olé" chant built around the performer's name is close to a ritual here.
 
 - **Learn the choruses.** Sing along to the big hits and nobody will mind; staying silent is the bigger social mistake.
-- **Floor fans go in early.** People who want a spot near the barrier usually join the queue on Humboldt well before doors.
+- **Floor fans go in early.** People who want a spot near the barrier usually join the queue for their sector well before doors. The arena has entrances at Humboldt 450 and Avenida Corrientes 6094.
 - **Pay by card or phone.** Inside the arena, cards and contactless payment work at the bars. Street vendors outside mostly take cash or Mercado Pago transfers.
-- **Bags stay small.** Arenas here search bags at the gate, and a small bag gets you through fastest.
+- **Bags stay small.** Arena staff search bags at the gate, and bags and backpacks larger than 35 × 35 × 15cm are prohibited.
 
 Spanish helps but you don't need it. "¿Dónde queda la entrada de mi sector?" (where is my sector's entrance?) covers most questions at the gate.
 

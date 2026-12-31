@@ -78,18 +78,18 @@ quickAnswer: >-
   arrival within opening hours is your best bet for a calmer visit.
 faq:
   - q: How long should I spend at Chin Swee Caves Temple?
-    a: Plan for 45 minutes to see the main pagoda and shrine halls, or up to 90 minutes if you want to climb every tier and linger in the quieter upper terraces.
+    a: Plan for 45 minutes to see the main pagoda and shrine halls, or up to 90 minutes if you want to climb partway up the pagoda and linger on the quieter upper terraces.
   - q: What's the quietest time to visit?
     a: The temple is open 7am–7pm every day and stays relatively calm 7am–10am and 6pm–7pm on weekdays and 7am–9am and 6pm–7pm on weekends. The one time to avoid is the weekend crowd surge between 10am and 6pm.
   - q: How do I get to Chin Swee Caves Temple without a car?
-    a: There's no direct public bus to the gate at Exit 68 near Genting Sempah. Taxis and ride-hail apps from Genting Highlands or Kuala Lumpur are the most reliable options.
+    a: There's no direct public bus to the gate at Exit 68 near Genting Sempah. Take the cable car from Genting Highlands or Awana to Chin Swee Station, then follow the escalators to the temple grounds. Taxis and ride-hail apps are also options from Genting Highlands or Kuala Lumpur.
   - q: Is there an entrance fee?
     a: Entry policies and any fees can change, so confirm current details on-site or with your hotel before visiting. Donations for incense or offerings are typically cash-based.
   - q: Can I combine it with a Genting Highlands day trip?
     a: Yes, it sits just below Genting on the old hill road, so most visitors stop here in the morning before heading up to the resort's rides, casinos, and cable car.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -99,9 +99,9 @@ The setting does the heavy lifting. Mist rolls through the surrounding hills for
 
 ## Getting there
 
-The temple sits just off Exit 68 near Genting Sempah, on the old road up to Genting Highlands, in Bentong, Pahang. Most visitors arrive as a stop on the way up or down from the resort area, either by rental car, taxi, or grab.
+The temple sits just off Exit 68 near Genting Sempah, on the old road up to Genting Highlands, in Bentong, Pahang. Most visitors stop here on the way up to or down from the resort, travelling by rental car, taxi or Grab.
 
-If you're already staying at Genting, some hotel tour desks and taxi drivers can add it as a short detour rather than a standalone trip. There's no dedicated public bus route directly to the temple gate, so a car or ride-hail app is the practical option.
+If you're already staying at Genting, some hotel tour desks and taxi drivers can add it as a short detour rather than a standalone trip. There's no dedicated public bus route directly to the temple gate, but you can take the Genting Highlands Premium Outlets Cable Car from the resort or Awana to Chin Swee Station. Escalators lead straight to the temple grounds. The cable car is closed for maintenance on January 18–22, 2027.
 
 ## What to see
 
@@ -127,8 +127,8 @@ If you can, aim for the early morning hours right after opening, or the early ev
 
 This is a well-visited stop on the Genting circuit, not a quiet find, so plan around the crowds rather than expecting to avoid them entirely.
 
-- Arrive close to 7am opening or after 4-5pm to skip the weekend 10am–6pm peak
-- Dress modestly, covered shoulders and knees are appreciated in the shrine halls, as at any active Buddhist temple
+- Arrive close to the 7am opening or between 6pm and 7pm to avoid the weekend crowds
+- Dress modestly, keeping your shoulders and knees covered in the shrine halls
 - Remove shoes where signage indicates before entering enclosed prayer areas
 - Keep voices low near the main altar; this is a functioning place of worship, not just a photo stop
 - Bring small bills if you want to make a donation or light incense, as informal offering stalls typically deal in cash

@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'e85ca52ded96'
+srcHash: '015e7d29da32'
 title: KATSEYE「The Wildworld Tour」奥克兰站：日期、门票与场馆
 description: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。
-quickAnswer: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。主办方为Live Nation New Zealand，门票和演出日程统一在ticketmaster.co.nz发售和公布。
+quickAnswer: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。主办方为Live Nation New Zealand。Ticketmaster负责售票，并在ticketmaster.co.nz上公布演出日程。
 faq:
   - q: KATSEYE奥克兰站是哪两天？
-    a: 奥克兰站的日期为2027年3月5日和6日。两场都在Spark Arena举行，属于「The Wildworld Tour」巡演的一部分。
+    a: 奥克兰站的日期为2027年3月5日和6日。两场的开演时间均为晚上7点，地点均为Spark Arena，都是「The Wildworld Tour」巡演的一部分。
   - q: 门票在哪里卖？
-    a: 官方售票平台是ticketmaster.co.nz，主办方为Live Nation New Zealand。每晚的票价、座位分区和演出时间都在Ticketmaster上公布。
+    a: 官方售票平台是ticketmaster.co.nz，主办方为Live Nation New Zealand。未满14岁的儿童必须由年满18岁且能承担监护责任的成年人照看。
   - q: 怎么去Spark Arena？
     a: 大多数人选择公共交通。从布里托玛特（Britomart）的怀特马塔站（Waitematā Station）出发，沿Britomart Place和Beach Road步行至Mahuhu Crescent。演出当晚，Quay Park一带的停车位很快就会停满。
   - q: 内场是站票还是坐票？
@@ -20,13 +20,13 @@ faq:
 
 ## Mahuhu Crescent上的两个夜晚
 
-KATSEYE奥克兰站的日期为2027年3月5日和6日。两场都是在Spark Arena举行的完整专场，也是这支组合在新西兰的首站，属于「The Wildworld Tour」巡演的一部分。主办方为Live Nation New Zealand。
+KATSEYE奥克兰站的日期为2027年3月5日和6日，两晚的开演时间均为晚上7点。两场都是在Spark Arena举行的完整专场，也是这支组合在新西兰的首站，属于「The Wildworld Tour」巡演的一部分。主办方为Live Nation New Zealand。
 
 KATSEYE出道于HYBE与Geffen联合打造的选秀真人秀，Netflix还专门拍了一部纪录片，记录成员们一路走来的历程。她们用英语演唱，背后则是K-pop式的训练体系与编舞功底。歌迷熟悉的代表作有《Touch》和《Gnarly》，这些歌里舞蹈与唱功同样重要。
 
 ## 门票去哪儿买
 
-两晚演出的官方售票平台都是**ticketmaster.co.nz**，门票和日程均在此发售和公布，票价、座位分区以及VIP套票等信息也都列在上面。新西兰Ticketmaster一般把电子票发送到其手机App，入场时扫描条形码即可。
+两晚演出的官方售票平台**ticketmaster.co.nz**上也列有演出日程。票价、座位分区以及VIP套票等信息也都列在上面。新西兰Ticketmaster一般把电子票发送到其手机App，入场时扫描条形码即可。未满14岁的儿童必须由年满18岁且能承担监护责任的成年人照看。
 
 由于共有两场，没抢到其中一晚的歌迷通常会把目光转向另一晚。在新西兰，场馆级演出的骗局大多出在官方平台以外的二手转售票上，所以歌迷一般只用Ticketmaster自带的转售功能。
 
@@ -47,6 +47,6 @@ Spark Arena是奥克兰最主要的室内场馆，位于市中心东缘的Quay P
 
 开门时间和演出时间都印在门票上，也会列在Ticketmaster演出页面中。买内场站票的歌迷通常在开门前几个小时就开始沿Mahuhu Crescent排队；座位票观众位置固定，一般临近开演才到。
 
-周边摊位与场馆同时开放，开门后的第一个小时和返场刚结束时排队最长。不少歌迷会带上应援棒、手写应援牌，穿上统一的服装，这在K-pop规模的演出中再寻常不过。包的尺寸和相机规定由Spark Arena而非主办方制定，入口处有工作人员检查随身包。
+周边摊位与场馆同时开放，开门后的第一个小时和返场刚结束时排队最长。不少歌迷会带上应援棒，穿上统一的服装，这在这种规模的K-pop演出中再寻常不过。Spark Arena禁止携带应援牌、海报、横幅和旗帜入场。随身包的尺寸不得超过30 × 30厘米，入口处有工作人员检查。
 
 散场后，人潮会一齐沿Beach Road涌回布里托玛特。不赶时间的观众往往先到高架桥港（Viaduct）或布里托玛特的小巷街区吃点东西，等走到车站时，乘车的人已经少了不少。演出结束时场馆门口的街道人满为患，因此出租车和网约车都在离场馆稍远的地方上客。

@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: da-nang-con-market
-srcHash: 'c027b9634199'
+srcHash: 'da4c5e131109'
 title: 'Mercado Con: Guía de Viaje de Da Nang (4.3★)'
-description: 'El Mercado Con (Chợ Cồn) es el gran mercado cubierto del distrito de Hải Châu, en el centro de Da Nang, ubicado en 90 Hùng Vương y abierto todos los días de 7:00 a 19:00. 4.3★ (23.964 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Mercado Con (Chợ Cồn) es el gran mercado cubierto del distrito de Hải Châu, en el centro de Da Nang, ubicado en 90 Hùng Vương y abierto todos los días de 7:00 a 19:00. Es uno de los mercados más visitados de la ciudad, así que conviene ir justo a las 7:00 o después de las 17:00 si se quiere caminar con soltura en lugar de abrirse paso entre la multitud. Vale la pena acercarse por los puestos de comida de la planta baja, el marisco seco y las plantas superiores de ropa y artículos para el hogar.
+description: 'El Mercado Con (Chợ Cồn) es el gran mercado cubierto del barrio de Hải Châu, en el centro de Da Nang, ubicado en 290 Hùng Vương y abierto todos los días de 7:00 a 19:30. 4.3★ (23.964 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Mercado Con (Chợ Cồn) es el gran mercado cubierto del barrio de Hải Châu, en el centro de Da Nang, ubicado en 290 Hùng Vương y abierto todos los días de 7:00 a 19:30. Es uno de los mercados más visitados de la ciudad, así que conviene ir justo a las 7:00 o después de las 17:00 si se quiere caminar con soltura en lugar de abrirse paso entre la multitud. Vale la pena acercarse por los puestos de comida de la planta baja, el marisco seco y las plantas superiores de ropa y artículos para el hogar.
 faq:
   - q: ¿Cuál es el horario del Mercado Con?
-    a: Abre todos los días de 7:00 a 19:00, sin cierre indicado al mediodía.
+    a: Abre todos los días de 7:00 a 19:30, sin cerrar al mediodía.
   - q: ¿Cuál es el momento más tranquilo para visitar el Mercado Con?
-    a: Las mañanas de los días de semana, justo a la apertura de las 7:00, o la última hora o algo más antes del cierre a las 19:00, suelen ser más tranquilas. Los fines de semana y el mediodía son los momentos de mayor afluencia, ya que se trata de uno de los mercados más visitados de Da Nang.
+    a: Entre semana suele haber más tranquilidad por la mañana, justo al abrir a las 7:00, o durante la última hora más o menos antes del cierre a las 19:30. Los fines de semana y el mediodía son los momentos de mayor afluencia, ya que se trata de uno de los mercados más visitados de Da Nang.
   - q: ¿Se puede negociar el precio en el Mercado Con?
     a: Sí, especialmente en la planta superior de ropa, telas y recuerdos, donde los precios no son fijos. Hacer una contraoferta con calma es habitual y se espera que así sea.
   - q: ¿Cómo se paga en los puestos?
-    a: El efectivo en dong vietnamitas es la forma habitual de pagar en casi todos los puestos individuales; los datáfonos son poco frecuentes entre los vendedores.
+    a: Más del 90% de los comercios del mercado acepta alguna forma de pago sin efectivo, pero no cuentes con poder usar una tarjeta extranjera. Lleva dong vietnamitas en efectivo por si acaso.
   - q: ¿Qué hay cerca para combinar la visita con otros lugares de interés?
     a: Tanto el río Han como la Catedral de Da Nang (Iglesia Con Ga) están a poca distancia a pie, lo que hace del Mercado Con una parada fácil de incluir en una mañana por el centro de la ciudad.
 ---
 
 ## Qué es realmente el Mercado Con
 
-El Mercado Con, conocido localmente como Chợ Cồn, es el mercado tradicional más grande de Da Nang: un edificio de hormigón de varias plantas situado en 90 Hùng Vương, en el distrito de Hải Châu. Miles de puestos individuales ocupan tanto la planta baja como los niveles superiores, con productos frescos, carne y marisco crudos, artículos secos, telas, calzado, utensilios de cocina y recuerdos.
+El Mercado Con, conocido localmente como Chợ Cồn, es el mercado tradicional más grande de Da Nang y ocupa un edificio de hormigón de varias plantas situado en 290 Hùng Vương, en el barrio de Hải Châu. Miles de puestos individuales ocupan tanto la planta baja como los niveles superiores, con productos frescos, carne y marisco crudos, artículos secos, telas, calzado, utensilios de cocina y recuerdos.
 
 No se trata de un mercado gastronómico cuidado ni de un mercado nocturno pensado para turistas. Es el lugar donde los residentes de Da Nang han hecho sus compras durante décadas, lo que se traduce en pasillos estrechos, cajas apiladas y vendedores que anuncian precios a viva voz en lugar de carteles con menús. Es normal que, al entrar por primera vez, la sensación sea de agobio y cierto caos.
 
@@ -44,17 +44,17 @@ Quien quiera probar un cuenco concreto de mì Quảng, y no lo que quede aún hi
 
 En la planta superior, los precios de la ropa, las telas y los recuerdos rara vez son fijos. Los vendedores esperan una contraoferta, y el precio inicial que se ofrece a un visitante extranjero suele ser más alto que el que paga un local. Un intercambio educado y sin prisas es habitual y no se considera de mala educación; alejarse del puesto es una táctica de negociación legítima y, a menudo, hace que el precio baje antes incluso de haber dejado el lugar.
 
-El efectivo, preferiblemente en dong vietnamitas y en billetes pequeños, es la moneda por defecto aquí; los lectores de tarjeta son prácticamente inexistentes entre los vendedores individuales.
+Más del 90% de los comercios del mercado acepta alguna forma de pago sin efectivo, pero conviene llevar billetes pequeños de dong vietnamitas por si no puedes usar tu tarjeta.
 
 ## Cómo evitar las multitudes, que no el mercado
 
 El Mercado Con es una parada muy popular en los itinerarios de Da Nang, no un rincón tranquilo por descubrir, así que los pasillos se llenan de compradores locales y grupos turísticos a lo largo de la mañana y el mediodía. Las mañanas de los días de semana, justo a la apertura de las 7:00, son más tranquilas, antes de que se acumulen tanto los compradores locales como los grupos de visitantes.
 
-La última franja de la tarde, aproximadamente la última hora o dos antes del cierre a las 19:00, es otra opción viable, cuando algunos puestos ya están recogiendo pero los pasillos se han despejado. Los fines de semana son, en general, el momento de mayor afluencia, así que, si el itinerario lo permite, conviene reservar la visita al Mercado Con para un día de semana.
+Otra buena opción es ir una o dos horas antes del cierre a las 19:30, cuando algunos puestos ya están recogiendo pero los pasillos se han despejado. Los fines de semana son, en general, el momento de mayor afluencia, así que, si el itinerario lo permite, conviene reservar la visita al Mercado Con para un día de semana.
 
 ## Lo que se espera de ti en el sistema de puestos
 
-Aquí nadie entrega una cesta de la compra ni un recibo. Cada puesto es un pequeño negocio independiente, así que hay que pagar directamente a cada vendedor y en efectivo antes de pasar al siguiente.
+Aquí nadie entrega una cesta de la compra ni un recibo. Cada puesto es un pequeño negocio independiente, así que hay que pagar directamente a cada vendedor antes de pasar al siguiente.
 
 - Conviene llevar billetes pequeños de dong; los billetes grandes ralentizan cada transacción
 - Una breve frase en vietnamita, aunque sea solo "cảm ơn" (gracias), abre más puertas que el inglés

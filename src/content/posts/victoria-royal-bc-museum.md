@@ -66,13 +66,14 @@ faq:
     a: Thunderbird Park's totem poles, Helmcken House and the Netherlands Centennial Carillon are on the museum grounds. The BC Parliament Buildings are next door, the Fairmont Empress is across the street and Beacon Hill Park is about ten minutes south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A corner of the Inner Harbour
 
 A carillon tower, a stand of carved cedar poles and a long modernist block share one corner of Belleville Street. That corner is the Royal BC Museum. Across the lawn stand the copper domes of the BC Parliament Buildings. Look the other way and you see the floatplane docks and the ivy-covered front of the Fairmont Empress.
 
-It is one of the most visited attractions in British Columbia and very well reviewed. Expect company. Give it two to three hours for the galleries, plus another hour if you add an IMAX film.
+It is one of the most visited attractions in British Columbia. Expect company. Give it two to three hours for the galleries, plus another hour if you add an IMAX film.
 
 ## What fills the galleries
 
@@ -86,7 +87,7 @@ The IMAX Victoria theatre is inside the building. It runs nature and science doc
 
 Some of the best things here sit outside the doors. Thunderbird Park, on the corner of Belleville and Douglas, holds a group of totem poles carved by Indigenous artists. Beside them stands Wawaditła, the big house built by Kwakwaka'wakw chief and carver Mungo Martin in 1953.
 
-A few steps away is Helmcken House. Built in 1852, it is one of the oldest houses in British Columbia still standing on its original site. The Netherlands Centennial Carillon tower rises over the lawn and was a gift from Victoria's Dutch community. You can walk the grounds freely, so they fill a useful twenty minutes before your entry slot.
+A few steps away is Helmcken House. Built in 1852, it is one of the oldest houses in British Columbia still standing on its original site. The Netherlands Centennial Carillon tower rises over the lawn and was a gift from British Columbia's Dutch community. You can walk the grounds freely, so they fill a useful twenty minutes before your entry slot.
 
 ## Getting through the doors ahead of the crowds
 
@@ -96,7 +97,7 @@ Timing matters most here. It is calmest from 10am to 11am, on weekdays and on we
 - **Buy tickets online.** It saves a stop at the desk, and timed IMAX screenings can sell out on rainy days.
 - **Do the busiest gallery first.** Head straight for the natural history floor and leave the quieter exhibits for later.
 - **Pay by card.** It is accepted throughout, and tipping isn't part of a museum visit.
-- **Last entry.** Closing is 5pm. Arriving after 3:30pm leaves too little time for both the galleries and a film.
+- **Closing time.** The museum closes at 5pm. Arriving after 3:30pm leaves too little time for both the galleries and a film.
 
 ## Arriving by foot, ferry or floatplane
 

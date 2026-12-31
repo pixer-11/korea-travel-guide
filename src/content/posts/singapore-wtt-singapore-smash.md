@@ -27,14 +27,14 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: WTT Singapore Smash runs from 18 to 28 February 2027 at OCBC Arena, part of The Kallang in Singapore. It is a WTT Grand Smash, the top tier of the World Table Tennis circuit, so the world's leading players compete across eleven days. Stadium MRT station on the Circle Line is the closest stop, and tickets have been on general sale on AXS since 20 November 2026.
+quickAnswer: WTT Singapore Smash runs from 18 to 28 February 2027 at OCBC Arena, part of The Kallang in Singapore. It is a WTT Grand Smash, the top tier of the World Table Tennis circuit, with qualifying on 18 and 19 February and the main draw starting on 20 February. Stadium MRT station on the Circle Line is the closest stop, and general ticket sales opened on AXS on 20 November 2026.
 faq:
   - q: When and where is WTT Singapore Smash 2027?
     a: It runs from 18 to 28 February 2027 at OCBC Arena, an indoor arena at The Kallang.
   - q: Which MRT station is closest to OCBC Arena?
     a: Stadium (CC6) on the Circle Line is closest, about four minutes on foot from Exit B, compared with about 19 from Exit A at Kallang (EW10) on the East-West Line.
   - q: Where are the schedule and tickets?
-    a: Tickets are sold on AXS, session by session, and general sale opened on 20 November 2026. One order can hold up to 6 tickets. The numbered sessions on AXS start on Saturday 20 February at 12:00 and 18:00. World Table Tennis publishes the match schedule on its official site.
+    a: Tickets are sold on AXS, session by session, and general sale opened on 20 November 2026. One order can hold up to 6 tickets. Qualifying sessions start at 10am and 6pm on 18 and 19 February. The numbered sessions on AXS start on Saturday 20 February at noon and 6pm. World Table Tennis publishes the match schedule on its official site.
   - q: Is it better to go early in the event or on the final weekend?
     a: Early days usually have several tables in play at once, so you see more matches in one session. The closing weekend of 27–28 February brings the field down to the title matches on a single table.
   - q: Where can I eat near the venue?
@@ -42,14 +42,14 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-28'
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Eleven days of table tennis under one roof
 
 Most tennis Grand Slams have a table tennis equivalent. This is it.
 
-WTT Singapore Smash is a Grand Smash, the highest tier on the World Table Tennis calendar. For eleven days, from Thursday 18 February to Sunday 28 February 2027, the world's top players fill OCBC Arena at The Kallang. Everything happens indoors, in an air-conditioned hall, while Kallang sits in the February heat outside.
+WTT Singapore Smash is a Grand Smash, the highest tier on the World Table Tennis calendar. The tournament runs for eleven days, from Thursday 18 February to Sunday 28 February 2027, at OCBC Arena at The Kallang. The first two days are qualifying rounds, with the main draw starting on 20 February. Everything happens indoors, in an air-conditioned hall, while Kallang sits in the February heat outside.
 
 Grand Smash events cover the full set of disciplines:
 
@@ -61,7 +61,7 @@ That breadth is why the event runs so long. The draw starts wide and narrows eac
 
 ## OCBC Arena and the Kallang precinct
 
-OCBC Arena is an indoor venue at The Kallang, the sports complex built around the domed National Stadium by the Kallang Basin.
+OCBC Arena is an indoor venue at The Kallang, the sports complex built around the domed National Stadium by the Kallang Basin. Children under three, including babies in arms, are not admitted. Children aged 12 and under must be accompanied by an adult at all times.
 
 Around the arena you have the stadium's huge roof, the OCBC Aquatic Centre and Kallang Wave Mall, all joined by covered walkways. The Singapore Indoor Stadium is a short walk away. Table tennis fits a hall like this well: seats rise steeply on every side, so even upper rows look down onto the blue table.
 
@@ -89,7 +89,8 @@ Table tennis crowds work differently from football crowds. The ball is light, ra
 
 - **Noise:** spectators cheer between points, not during them. The roar after a long rally is part of the show; shouting during a serve is not.
 - **Moving seats:** people usually wait for the point to finish, or for a break between games, before walking along a row.
-- **Photos:** flash is a distraction at table level, and regulars keep it switched off.
+- **Photos:** professional cameras, GoPros and other camera equipment are prohibited.
+- **Bags:** bags larger than 35 × 20 × 30 cm are prohibited.
 - **Reading the score:** a game goes to 11 points, two clear. Matches are best of several games, so a player down two games is never out of it.
 
 Singapore pays by card and phone nearly everywhere, the arena concessions included, and tipping is not expected. Fans usually come prepared for a cold hall: after the humidity outside, the air-conditioning hits quickly, so many bring a light layer.

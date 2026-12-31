@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ulaanbaatar-tsagaan-sar-mongolian-lunar-new-year
-srcHash: '8c6496f09910'
+srcHash: 'a75080cf4419'
 title: 'Tsagaan Sar (Año Nuevo lunar mongol): fechas, entradas y lugar (Ulán Bator)'
-description: Las fechas del Tsagaan Sar (Año Nuevo lunar mongol) en Ulán Bator son del 6 al 8 de febrero de 2027. No hay entradas ni un único recinto.
-quickAnswer: Las fechas del Tsagaan Sar (Año Nuevo lunar mongol) en Ulán Bator son del 6 al 8 de febrero de 2027. No hay entradas ni un recinto único. La fiesta transcurre en los hogares de toda la ciudad y gira en torno al saludo a los mayores, las empanadillas al vapor llamadas buuz y las torres de pastas ul boov. Lo habitual es que el visitante la viva gracias a la invitación de amigos mongoles, a una familia de acogida o a un circuito con visita a un hogar, así como entre el gentío que acude por la mañana al Monasterio de Gandan.
+description: Las fechas del Tsagaan Sar (Año Nuevo lunar mongol) en Ulán Bator son del 7 al 9 de febrero de 2027. No hay entradas ni una sede única. No hay entradas ni un único recinto.
+quickAnswer: Las fechas del Tsagaan Sar (Año Nuevo lunar mongol) en Ulán Bator son del 7 al 9 de febrero de 2027. No hay entradas ni una sede única. No hay entradas ni un recinto único. La fiesta transcurre en los hogares de toda la ciudad y gira en torno al saludo a los mayores, las empanadillas al vapor llamadas buuz y las torres de pastas ul boov. Lo habitual es que el visitante la viva gracias a la invitación de amigos mongoles, a una familia de acogida o a un circuito con visita a un hogar, así como entre el gentío que acude por la mañana al Monasterio de Gandan.
 faq:
   - q: ¿Cuándo es el Tsagaan Sar en 2027?
-    a: 'Las fechas del Tsagaan Sar son del 6 al 8 de febrero de 2027, días festivos nacionales en Mongolia. La víspera del primer día se llama Bituun: las familias limpian la casa y comparten una gran cena para despedir el año viejo.'
+    a: Las fechas del Tsagaan Sar son del 7 al 9 de febrero de 2027, días festivos nacionales en Mongolia. El Bituun, la víspera del primer día, cae el sábado 6 de febrero. Ese día las familias limpian la casa y comparten una gran cena para despedir el año viejo.
   - q: ¿Hacen falta entradas para el Tsagaan Sar en Ulán Bator?
     a: No. El Tsagaan Sar es una fiesta familiar que se vive en los hogares, así que no hay entradas ni un recinto central. Los visitantes suelen participar por invitación de amigos mongoles, alojándose con una familia o mediante una visita a un hogar organizada por una agencia local.
   - q: ¿Qué puede ver un turista sin invitación?
@@ -20,7 +20,7 @@ faq:
 
 ## Ni taquilla ni escenario
 
-El Tsagaan Sar se vive en los salones de las casas. Su nombre significa «Luna Blanca» o «Mes Blanco», y es la mayor fiesta tradicional de Mongolia. En 2027, sus fechas son del 6 al 8 de febrero, días festivos en todo el país.
+El Tsagaan Sar se vive en los salones de las casas. Su nombre significa «Luna Blanca» o «Mes Blanco», y es la mayor fiesta tradicional de Mongolia. En 2027, sus fechas son del 7 al 9 de febrero, días festivos en todo el país.
 
 El «recinto» lo forman todos los bloques de pisos y barrios de yurtas de Ulán Bator (Ulaanbaatar). Las familias se reúnen y los más jóvenes saludan a sus mayores. Durante días, las mismas visitas se repiten de un hogar a otro. No hay nada para lo que comprar una entrada: lo que hace falta es una invitación.
 

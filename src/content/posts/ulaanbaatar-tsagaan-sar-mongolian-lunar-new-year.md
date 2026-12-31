@@ -1,12 +1,12 @@
 ---
 title: 'Tsagaan Sar (Mongolian Lunar New Year): Dates, Tickets & Venue (Ulaanbaatar)'
-description: Tsagaan Sar (Mongolian Lunar New Year) in Ulaanbaatar runs from February 6 to 8, 2027, and it has no tickets and no single venue.
+description: Tsagaan Sar (Mongolian Lunar New Year) in Ulaanbaatar runs from February 7 to 9, 2027, and it has no tickets and no single venue.
 country: Mongolia
 region: Ulaanbaatar
 category: event
 pubDate: '2026-10-29'
-eventStartDate: '2027-02-06'
-eventEndDate: '2027-02-08'
+eventStartDate: '2027-02-07'
+eventEndDate: '2027-02-09'
 eventRecurring: true
 eventOffers:
   free: true
@@ -24,10 +24,10 @@ gallery: []
 tags:
   - ulaanbaatar
   - event
-quickAnswer: Tsagaan Sar (Mongolian Lunar New Year) in Ulaanbaatar runs from February 6 to 8, 2027, and it has no tickets and no single venue. It happens in family homes across the city, built around elder greetings, steamed buuz dumplings and towers of ul boov pastry. Visitors usually experience it through an invitation from Mongolian friends, a host family or a hosted tour, and through the morning crowds at Gandan Monastery.
+quickAnswer: Tsagaan Sar (Mongolian Lunar New Year) in Ulaanbaatar runs from February 7 to 9, 2027, and it has no tickets and no single venue. It happens in family homes across the city, built around elder greetings, steamed buuz dumplings and towers of ul boov pastry. Visitors usually experience it through an invitation from Mongolian friends, a host family or a hosted tour, and through the morning crowds at Gandan Monastery.
 faq:
   - q: When is Tsagaan Sar in 2027?
-    a: Tsagaan Sar runs from February 6 to 8, 2027, and it is a national public holiday in Mongolia. Bituun, the eve before the first day, is when families clean the house and share a big farewell meal for the old year.
+    a: Tsagaan Sar runs from February 7 to 9, 2027, and it is a national public holiday in Mongolia. Bituun, the eve before the first day, falls on Saturday, February 6. That is when families clean the house and share a big farewell meal for the old year.
   - q: Do I need tickets for Tsagaan Sar in Ulaanbaatar?
     a: No. Tsagaan Sar is a family holiday celebrated in homes, so there is no ticket and no central venue. Visitors usually take part through an invitation from Mongolian friends, a homestay, or a hosted home visit run by a local tour operator.
   - q: What can a tourist see without an invitation?
@@ -39,11 +39,12 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 ## No box office, no stage
 
-Tsagaan Sar is held in living rooms. The name means "White Moon" or "White Month," and it is Mongolia's biggest traditional holiday. In 2027 it runs from February 6 to 8 as a nationwide public holiday.
+Tsagaan Sar is held in living rooms. The name means "White Moon" or "White Month," and it is Mongolia's biggest traditional holiday. In 2027 it runs from February 7 to 9 as a nationwide public holiday.
 
 The "venue" is every apartment block and ger district in Ulaanbaatar. Families gather, younger relatives greet their elders, and the same visits repeat from one household to the next for days. There is nothing to buy a ticket for. What you need is an invitation.
 

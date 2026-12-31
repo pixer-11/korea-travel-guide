@@ -22,16 +22,16 @@ gallery: []
 tags:
   - barcelona
   - event
-quickAnswer: The Barcelona Half Marathon takes place on Sunday, February 14, 2027, in Barcelona, Spain. It's the race's 35th anniversary edition and draws over 23,000 runners from around the world. The course is a flat loop of city streets and seafront, and the race's official site carries the registration details and course map.
+quickAnswer: The Barcelona Half Marathon takes place on Sunday, February 14, 2027, in Barcelona, Spain. It's the race's 37th edition, with 40,000 places for runners from around the world. The course is a flat loop of city streets and seafront, and the race's official site carries the registration details and course map.
 faq:
   - q: When is the Barcelona Half Marathon in 2027?
-    a: It takes place on Sunday, February 14, 2027, which is Valentine's Day. This is the race's 35th anniversary edition.
+    a: It takes place on Sunday, February 14, 2027, which is Valentine's Day. This is the race's 37th edition. Wheelchair athletes start at 8:25am and the main race starts at 8:30am.
   - q: Where does the race start and finish?
     a: In recent editions the start and finish area has been near Parc de la Ciutadella and the Arc de Triomf. The course then runs east through Poblenou, Diagonal and the seafront near the Fòrum. The official course map is on the race's website.
   - q: How do I get to the start on race morning?
     a: Most people take the metro, because roads around the course are closed. The nearest stations are Arc de Triomf (Line 1) and Ciutadella | Vila Olímpica (Line 4).
   - q: How do I enter, and do spectators need tickets?
-    a: Runners enter through online registration, and the details are on the race's official website. Watching from the roadside is free and needs no ticket.
+    a: Runners enter through online registration, and the details are on the race's official website. Runners must be at least 18 on race day. Watching from the roadside is free and needs no ticket.
   - q: How many days should I spend in Barcelona for the race?
     a: International runners usually arrive on the Friday or Saturday so they have time to collect their bib at the race expo. Many stay a day or two after the race to see the city once the running is done.
 aiGenerated: true
@@ -39,17 +39,18 @@ draft: false
 eventVerifiedOn: '2026-12-01'
 eventOffers:
   url: https://inscripciones.rpmsports.es/en/event/hyundai-mitja-marato-barcelona-by-brooks-2027
+updatedDate: '2026-12-31'
 ---
 
 ## A Valentine's Sunday on the seafront
 
-The date is Sunday, February 14, 2027. For one morning the city's eastern streets belong to runners rather than traffic, and the 35th anniversary makes this edition a milestone.
+The date is Sunday, February 14, 2027. For one morning the city's eastern streets belong to runners rather than traffic.
 
 More than 23,000 participants line up, and they come from all over the world. Many of them travel to Barcelona for exactly this weekend. You hear Spanish, Catalan, English, French and Italian in the start pens. Plenty of couples run it together, and on Valentine's Day that's hard to miss.
 
 ## The course and why runners chase times here
 
-The route is known as one of Europe's fast half marathons. It's flat, it's at sea level, and it uses wide avenues rather than tight old-town lanes. In recent editions it has started and finished near Parc de la Ciutadella and the red-brick Arc de Triomf, then headed east.
+The route is known as one of Europe's fast half marathons. It's flat, it's at sea level, and it uses wide avenues rather than tight old-town lanes. In recent editions it has started near Parc de la Ciutadella and the red-brick Arc de Triomf, headed east and returned to the same area for the finish.
 
 From there the course usually takes in:
 
@@ -70,7 +71,7 @@ Most runners wear a disposable layer, such as an old sweatshirt or a bin bag, in
 
 Entry works through online registration rather than spectator tickets. The organiser publishes registration details, entry categories and the official course map on the race's website. Watching from the roadside is free and open to anyone.
 
-On race weekends like this, runners collect their bibs at a race expo in the days before the start. International entrants usually arrive in Barcelona on the Friday or Saturday for that reason. It also lets you walk part of the course and sort out your route to the start before Sunday.
+Bib collection is at the race expo on Friday, February 12 and Saturday, February 13, from 9am to 8pm. There is no race-day collection. International entrants usually arrive in Barcelona on the Friday or Saturday for that reason. It also lets you walk part of the course and sort out your route to the start before Sunday.
 
 ## Getting to the start line
 

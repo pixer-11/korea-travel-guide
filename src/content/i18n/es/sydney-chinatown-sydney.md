@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-chinatown-sydney
-srcHash: '0ce35c362b8c'
+srcHash: '75fd70514ca7'
 title: 'Barrio chino de Sídney: guía de viaje (4.3★)'
 description: 'El barrio chino de Sídney gira en torno a Dixon Street, en Haymarket: una calle peatonal flanqueada por arcos paifang, con restaurantes, panaderías y tiendas, a pocos pasos de Central Station y Darling Harbour. 4.3★ (7,926 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El barrio chino de Sídney gira en torno a Dixon Street, en Haymarket: una calle peatonal flanqueada por arcos paifang, con restaurantes, panaderías y tiendas, a pocos pasos de Central Station y Darling Harbour. La calle está abierta las 24 horas. Todos los días, la franja más tranquila es de 7am–9am; los fines de semana conviene evitar el horario de 12pm–11pm, cuando se concentra la mayor afluencia.'
@@ -20,7 +20,7 @@ faq:
 
 ## Dixon Street, de un arco a otro
 
-El recorrido empieza bajo un arco rojo y dorado. Dixon Street es una calle peatonal de Haymarket cerrada en cada extremo por un paifang, el tradicional arco ornamental chino. Entre ambos, el pavimento discurre junto a restaurantes con escaparates de cristal, panaderías chinas, colmados y tiendas de recuerdos. La dirección indicada, 82/84 Dixon St, queda justo a mitad de la calle.
+El recorrido empieza bajo un arco rojo y dorado. Dixon Street es una calle peatonal de Haymarket cerrada en cada extremo por un paifang, el tradicional arco ornamental chino. Entre ambos, el pavimento discurre junto a restaurantes con escaparates de cristal, panaderías chinas, colmados y tiendas de recuerdos. Encontrará el 82/84 Dixon St justo a mitad de la calle.
 
 Tras los escaparates cuelgan hileras de patos asados, y junto a las puertas se ven cartas en chino y en inglés pegadas con cinta adhesiva. Más arriba, los rótulos en caracteres chinos se amontonan sobre las fachadas. Se tarda apenas unos minutos en recorrer la calle de punta a punta, pero es la comida lo que retiene a la gente durante horas.
 
@@ -47,7 +47,7 @@ Esta es una de las zonas más visitadas de Sídney, y las horas punta se prolong
 
 La franja más tranquila es de 7am–9am, igual entre semana que en fin de semana. A esa hora las panaderías ya venden bollos y tartaletas de huevo, y los arcos pueden fotografiarse sin nadie en el encuadre. Por lo general, cenar entre semana resulta mejor opción que hacerlo en fin de semana.
 
-Desde hace años, los viernes por la noche se celebra en Dixon Street un mercado nocturno con puestos de comida a lo largo de toda la calle. Antes de organizar la visita en torno a él, compruebe el calendario vigente. El Año Nuevo Lunar, que suele caer a finales de enero o en febrero, trae danzas del león y el Sydney Lunar Festival, que se celebra en toda la ciudad, y también las mayores aglomeraciones del año.
+El mercado nocturno de los viernes abre de 5pm a 10pm en su ubicación provisional, en la esquina de Hay Street con Harbour Street. Está previsto que vuelva a Dixon Street en 2027, así que compruebe la ubicación antes de ir. El Año Nuevo Lunar, que suele caer a finales de enero o en febrero, trae danzas del león y el Sydney Lunar Festival, que se celebra en toda la ciudad, y también las mayores aglomeraciones del año.
 
 ## Una ruta gastronómica por Dixon Street
 

@@ -1,44 +1,44 @@
 ---
 lang: es
 slug: tokyo-shinjuku-golden-gai
-srcHash: '1553f0d6b134'
+srcHash: 'bb3eded57ec0'
 title: 'Shinjuku Golden-Gai: Guía de viaje de Tokio (4,3★)'
-description: 'Shinjuku Golden-Gai es el laberinto de seis callejones estrechos con cerca de 200 bares diminutos, situado justo al noreste de Kabukicho, en el distrito de Shinjuku de Tokio. 4,3★ (13.447 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Shinjuku Golden-Gai es el laberinto de seis callejones estrechos con cerca de 200 bares diminutos, situado justo al noreste de Kabukicho, en el distrito de Shinjuku de Tokio. La zona permanece abierta las 24 horas, aunque cada bar tiene su propio horario, casi siempre desde la tarde hasta la madrugada, y el barrio está más tranquilo entre semana de 7:00 a 15:00. Si vas después de las 23:00 un fin de semana, te encontrarás hombro con hombro en un pasillo apenas lo bastante ancho para dos personas.
+description: 'Shinjuku Golden-Gai es un laberinto de seis callejones estrechos con cerca de 280 bares diminutos en Kabukicho, en el distrito de Shinjuku de Tokio. 4,3★ (13.447 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Shinjuku Golden-Gai es un laberinto de seis callejones estrechos con cerca de 280 bares diminutos en Kabukicho, en el distrito de Shinjuku de Tokio. La zona permanece abierta las 24 horas, aunque cada bar tiene su propio horario, casi siempre desde la tarde hasta la madrugada, y el barrio está más tranquilo entre semana de 7:00 a 15:00. Si vas después de las 23:00 un fin de semana, te encontrarás hombro con hombro en un pasillo apenas lo bastante ancho para dos personas.
 faq:
   - q: ¿Cómo se llega a Shinjuku Golden-Gai?
-    a: Se puede caminar desde la salida este (east exit) de la estación de Shinjuku en dirección a Kabukicho, o usar la estación Seibu Shinjuku, que queda aún más cerca. Los callejones se encuentran en el extremo noreste de Kabukicho, cerca del santuario Hanazono.
+    a: Se puede caminar desde la salida este (east exit) de la estación de Shinjuku en dirección a Kabukicho, o usar la estación Seibu Shinjuku, que queda aún más cerca. Los callejones se encuentran en Kabukicho 1-chome, cerca del santuario Hanazono.
   - q: ¿Cuándo hay menos gente en Golden-Gai?
     a: Entre semana, de 7:00 a 15:00, o los fines de semana por la mañana antes de las 14:00, es cuando hay menos ambiente, ya que la mayoría de los bares aún no han abierto. Conviene evitar las tardes-noches de fin de semana entre las 19:00 y las 23:00, cuando los callejones están en su punto más concurrido.
   - q: ¿Hace falta hablar japonés para entrar en un bar?
-    a: No siempre. Algunos bares tienen carteles en inglés que dan la bienvenida a los visitantes; si no hay señalización en inglés en la puerta, suele ser indicio de que esa noche el dueño no espera clientes que no hablen japonés.
+    a: No siempre. Algunos bares son exclusivos para socios. Otros tienen carteles en inglés que dan la bienvenida a los visitantes, y si no hay señalización en inglés en la puerta, suele ser indicio de que esa noche el dueño no espera que entren sin reserva clientes que no hablen japonés.
   - q: ¿Cuánto tiempo conviene dedicarle a Golden-Gai?
     a: Con una o dos horas basta para recorrer los seis callejones y quedarse en un bar. La mayoría de los visitantes elige un solo local para toda la noche en lugar de ir cambiando de bar, ya que cada uno solo tiene sitio para un puñado de taburetes.
   - q: ¿Qué hay cerca si Golden-Gai está lleno?
     a: Omoide Yokocho, otro conjunto de callejones de posguerra conocido por el yakitori, se encuentra al otro lado de la estación de Shinjuku. El santuario Hanazono queda a un corto paseo al este de Golden-Gai.
 ---
 
-Seis callejones, unos doscientos bares, la mayoría con capacidad para cinco o seis personas si todos contienen la respiración. Así podría resumirse Golden-Gai en una sola frase, y por eso este barrio no se parece a ningún otro rincón de Shinjuku.
+Seis callejones, unos 280 bares, la mayoría con capacidad para cinco o seis personas si todos contienen la respiración. Así podría resumirse Golden-Gai en una sola frase, y por eso este barrio no se parece a ningún otro rincón de Shinjuku.
 
 ## Cómo son en realidad los callejones
 
 Los edificios, de dos plantas y estructura de madera, se levantaron durante las décadas de posguerra y nunca se reconstruyeron a mayor escala. Al recorrer los callejones se avanza entre un muro de carteles pintados a mano, la mayoría solo en japonés, apiñados en puertas estrechas con escaleras empinadas que suben a salas del primer piso.
 
-Cada bar tiene su propio tema, su propio dueño y su propia clientela habitual: uno puede estar dedicado por completo al rock japonés de los años ochenta, mientras otro gira en torno a la colección de vinilos que una mama-san ha reunido durante décadas. No existe una decoración unificada porque tampoco hay un único propietario detrás de Golden-Gai: se trata de unos 200 negocios independientes, muchos de ellos gestionados por una sola persona.
+Cada bar tiene su propio tema, su propio dueño y su propia clientela habitual: uno puede estar dedicado por completo al rock japonés de los años ochenta, mientras otro gira en torno a la colección de vinilos que una mama-san ha reunido durante décadas. No existe una decoración unificada porque tampoco hay un único propietario detrás de Golden-Gai. Son unos 280 negocios independientes, muchos de ellos gestionados por una sola persona.
 
 ## Cómo encontrarlo desde Kabukicho
 
-Golden-Gai se encuentra en el extremo noreste de Kabukicho, a poca distancia a pie de la salida este de la estación de Shinjuku (Shinjuku Station). La estación Seibu Shinjuku queda todavía más cerca, a solo unos minutos caminando.
+Golden-Gai se encuentra en Kabukicho 1-chome, a poca distancia a pie de la salida este de la estación de Shinjuku (Shinjuku Station). La estación Seibu Shinjuku queda todavía más cerca, a solo unos minutos caminando.
 
 Conviene fijarse en el hueco que separa las torres de neón de Kabukicho del terreno más tranquilo del santuario Hanazono: ahí, en esa costura entre ambos, se esconden los callejones, fáciles de pasar por alto si no se busca expresamente una hilera baja y en penumbra de puertas.
 
 ## Cuándo ir
 
-El barrio en sí nunca cierra, ya que se trata de una trama de calles públicas y no de un único local. Sin embargo, cada bar sigue su propio horario, por lo general abriendo al anochecer y funcionando hasta bien entrada la madrugada.
+El barrio en sí nunca cierra, aunque algunos de sus callejones son vías privadas. Sin embargo, cada bar sigue su propio horario, por lo general abriendo al anochecer y funcionando hasta bien entrada la madrugada.
 
 Los fines de semana, entre las 19:00 y las 23:00, son con diferencia el momento de mayor afluencia: hay que esperar callejones abarrotados hombro con hombro y colas frente a los bares más pequeños. Para apreciar de verdad la arquitectura y leer los carteles sin multitudes, lo mejor es ir entre semana de 7:00 a 15:00, o un fin de semana por la mañana antes de las 14:00, cuando la mayoría de las persianas están bajadas y los callejones quedan casi vacíos.
 
-Esa calma diurna es también el mejor momento para hacer fotos: los farolillos de papel y los carteles pintados a mano se pueden captar sin una pared de gente por delante.
+Para hacer fotos en Golden-Gai necesitas permiso, incluso de día, cuando puedes ver los farolillos de papel y los carteles pintados a mano sin una pared de gente por delante.
 
 ## Cómo elegir un bar sin perder la noche
 

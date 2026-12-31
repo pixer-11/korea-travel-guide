@@ -42,7 +42,7 @@ faq:
     a: Many people take Uber or DiDi, often walking a few blocks away from the complex before requesting a car to avoid the jam at the exits. Others take the Metro.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A first night for Mexico City
@@ -60,7 +60,7 @@ He began as a Vocaloid producer under the name Hachi before singing his own song
 
 ## Tickets on Ticketmaster México
 
-Tickets and seating plans for this date are sold on ticketmaster.com.mx, under the Kenshi Yonezu artist page. That page also shows the price tiers and the arena layout for each section.
+Tickets for this date are sold on Kenshi Yonezu's artist page at ticketmaster.com.mx. The seating plan shows the layout of each section.
 
 Ticketmaster is the arena's usual ticketing partner. Resale through unofficial sellers outside the venue is common at big Mexico City shows, and tickets bought that way carry no guarantee at the door. Most fans keep the ticket in the Ticketmaster app on their phone rather than relying on a screenshot.
 
@@ -68,7 +68,7 @@ Ticketmaster is the arena's usual ticketing partner. Resale through unofficial s
 
 The venue sits in the Iztacalco borough, inside the Magdalena Mixiuhca sports complex. The Autódromo Hermanos Rodríguez racetrack and the city's large open-air concert stadium share the grounds with it.
 
-It is easy to spot. The roof is a dome of copper-clad panels, built as the basketball arena for the 1968 Olympics, and it is one of the city's most recognisable modern structures. Inside, the indoor bowl wraps around a floor that becomes standing or seated sections depending on the show's layout.
+It is easy to spot. Built as the basketball arena for the 1968 Olympics, the venue is one of the city's most recognisable modern structures, with a dome of copper-clad panels. Inside, the indoor bowl wraps around a floor that becomes standing or seated sections depending on the show's layout.
 
 The Metro serves the sports complex, and the arena's own site shows the route from each nearby station. On weeknights the trains are crowded at rush hour, so plenty of concertgoers take a ride-hail car instead.
 
@@ -83,4 +83,4 @@ What attendees usually do:
 - **Getting home:** Uber and DiDi pickups bunch up at the exits after the encore. Many people walk a few blocks away from the complex before requesting a car.
 - **Staying:** out-of-town fans usually book in Roma, Condesa or the Centro Histórico and cross the city by car or Metro.
 
-Bag rules and doors times for each event appear on the Ticketmaster event page and the venue's site. Because the show falls on a Tuesday, a lot of local fans come straight from work, and the streets around the complex fill with weekday traffic as well.
+Backpacks and ordinary handbags are prohibited. Small handbags and waist bags must be no larger than 11 × 16 cm. Clear plastic, vinyl or PVC bags must be no larger than 30 × 15 × 30 cm. Because the show falls on a Tuesday, a lot of local fans come straight from work, and the streets around the complex fill with weekday traffic as well.

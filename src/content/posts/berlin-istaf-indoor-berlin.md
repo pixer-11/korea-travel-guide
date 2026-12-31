@@ -74,7 +74,7 @@ Out front is Uber Platz, a pedestrian plaza lined with restaurants, a cinema and
 
 ## Inside on meeting night
 
-Fans usually get to the arena well before the first event. That leaves time for the security line, the coat check and a bratwurst or pretzel from the concourse stands. The concourse loops right around the bowl, so you can wander between sections without going back outside. Leaving invalidates your ticket unless security records your exit electronically and authorises re-entry.
+Fans usually get to the arena well before the first event. That leaves time for the security line, the coat check and a bratwurst or pretzel from the concourse stands. Bags have to be smaller than A4. The concourse loops right around the bowl, so you can wander between sections without going back outside. Leaving invalidates your ticket unless security records your exit electronically and authorises re-entry.
 
 February in Berlin is cold and often grey, so wrap up for the walk from the station. Most people come in a heavy coat and leave it at the cloakroom. Inside, with a full house and fast racing, the arena warms up quickly.
 

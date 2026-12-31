@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-sea-life-sunshine-coast-aquarium
-srcHash: 'b12c2b15faa8'
+srcHash: 'ae51cd87de09'
 title: 'SEA LIFE Sunshine Coast Aquarium: guía de viaje (4.3★)'
 description: El acuario SEA LIFE Sunshine Coast se encuentra en Parkyn Parade, dentro del recinto de The Wharf, en Mooloolaba, junto a la desembocadura del río Mooloolah y a pocos pasos de la playa de Mooloolaba. Tiene una valoración de 4.3★ (7,654 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El acuario SEA LIFE Sunshine Coast se encuentra en Parkyn Parade, dentro del recinto de The Wharf, en Mooloolaba, junto a la desembocadura del río Mooloolah y a pocos pasos de la playa de Mooloolaba. Para recorrer el túnel de tiburones, ver las exhibiciones de focas y visitar los estanques táctiles, conviene reservar entre dos y tres horas. Antes de ir, consulte en la web oficial de SEA LIFE el programa diario de charlas y el horario vigente.
@@ -11,9 +11,9 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre dos y tres horas. Es suficiente para recorrer el túnel submarino, los estanques táctiles y las salas, y para asistir al menos a una exhibición de focas. Organice la visita en función del horario de las charlas.
   - q: ¿Cuál es el mejor momento para ir?
-    a: Si puede, llegue a la hora de apertura un día laborable fuera de las vacaciones escolares de Queensland. Los días de lluvia hay más gente, porque es la principal atracción cubierta de la zona. Consulte el horario vigente en la web oficial de SEA LIFE.
+    a: Si puede, llegue a la hora de apertura un día laborable fuera de las vacaciones escolares de Queensland. Los días de lluvia hay más gente, porque es la principal atracción cubierta de la zona. El acuario cierra el 25 de abril y el 25 de diciembre. Consulte en la web oficial de SEA LIFE el horario de apertura y la hora de última entrada para la fecha de su visita.
   - q: ¿Cómo se llega sin coche?
-    a: No hay tren hasta Mooloolaba. Los autobuses locales de Sunbus dan servicio a Mooloolaba, con enlaces desde las estaciones de tren del interior. Desde el aeropuerto de la Sunshine Coast, en Marcoola, el trayecto en taxi o en VTC dura unos 20 a 25 minutos.
+    a: No hay tren hasta Mooloolaba. Los autobuses locales de Kinetic dan servicio a Mooloolaba, con enlaces desde las estaciones de tren del interior. Desde el aeropuerto de la Sunshine Coast, en Marcoola, el trayecto en taxi o en VTC dura unos 20 a 25 minutos.
   - q: ¿Qué más hay cerca?
     a: Justo al lado están los restaurantes de The Wharf y las pescaderías de Parkyn Parade. La playa de Mooloolaba y el Spit quedan a un corto paseo. Entre junio y noviembre salen cruceros de avistamiento de ballenas desde la zona del puerto de Mooloolaba.
 ---
@@ -43,13 +43,13 @@ En el resto del edificio encontrará:
 - **Tanques temáticos más pequeños** con peces de arrecife, tortugas y otras especies marinas de la zona
 - **Charlas de los cuidadores y sesiones de alimentación** a lo largo del día, que figuran en el programa expuesto a la entrada
 
-Los programas educativos que menciona el propio acuario en su presentación no son un mero complemento, sino algo muy real. El personal de los estanques táctiles y de las charlas conoce a fondo a sus animales y responde encantado a cualquier pregunta.
+Los programas educativos forman parte de la visita. El personal de los estanques táctiles y de las charlas conoce a fondo a sus animales y responde encantado a cualquier pregunta.
 
 ## Cómo llegar a Parkyn Parade
 
 Mooloolaba está en pleno centro de la Sunshine Coast, a unos 90 minutos en coche al norte de Brisbane por la Bruce Highway y la Sunshine Motorway. El aeropuerto de la Sunshine Coast, en Marcoola, queda a unos 20 a 25 minutos en coche.
 
-Ninguna línea de tren llega hasta la propia Mooloolaba. Si viaja en tren, hay autobuses locales que enlazan con las estaciones del interior, y las líneas de Sunbus recorren además la costa hasta Mooloolaba. La mayoría de los visitantes llega en coche.
+Ninguna línea de tren llega hasta la propia Mooloolaba. Si viaja en tren, hay autobuses locales que enlazan con las estaciones del interior, y las líneas de Kinetic recorren además la costa hasta Mooloolaba. La mayoría de los visitantes llega en coche.
 
 Para aparcar está el recinto de The Wharf. Durante las vacaciones escolares se llena, así que conviene llegar temprano o dejar el coche en la Esplanade y seguir a pie. Desde las tiendas del paseo marítimo hasta el acuario hay un paseo llano de unos 15 minutos junto al río.
 
@@ -59,11 +59,11 @@ Como todo el acuario es cubierto, se ha convertido en el refugio clásico de la 
 
 Las mañanas despejadas ocurre lo contrario, porque la playa vacía el acuario. Si llega a la hora de apertura, lo normal es que haya menos cochecitos en el túnel y que consiga un sitio en primera fila para la primera exhibición de focas. Entre semana y fuera de las vacaciones escolares, el ambiente suele ser más tranquilo que los fines de semana.
 
-Los horarios de apertura y de las exhibiciones varían según la temporada. En lugar de fiarse de información antigua, consulte ese mismo día la web oficial de SEA LIFE Sunshine Coast.
+Los horarios de apertura y de las exhibiciones varían según la temporada. El acuario cierra el 25 de abril y el 25 de diciembre. Consulte el mismo día de la visita la web oficial de SEA LIFE Sunshine Coast.
 
 ## Entradas, charlas y cómo recorrer el edificio
 
-Con un poco de planificación, la visita resulta mucho más cómoda.
+Con un poco de planificación, la visita resulta mucho más cómoda. Los niños de 15 años o menos deben ir acompañados y estar bajo la supervisión de un adulto de 18 años o más.
 
 - **Compre por internet.** SEA LIFE vende las entradas en su web oficial, donde figura el precio vigente. Comprarlas con antelación le ahorra hacer cola en taquilla con niños impacientes.
 - **Fotografíe el programa.** Nada más entrar, haga una foto al panel con los horarios de charlas y exhibiciones, y organice después en torno a ellos la visita al túnel y a las salas más pequeñas.

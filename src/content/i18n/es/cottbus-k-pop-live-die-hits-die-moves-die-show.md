@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cottbus-k-pop-live-die-hits-die-moves-die-show
-srcHash: '19d7a0e8fc4c'
+srcHash: '940262bc3b6a'
 title: 'K-Pop Live! - Die Hits. Die Moves. Die Show.: fechas, entradas y recinto (Cottbus)'
 description: Toda la información sobre la fecha de K-Pop Live! - Die Hits. Die Moves. Die Show. en Cottbus.
-quickAnswer: K-Pop Live! - Die Hits. Die Moves. Die Show. tiene fecha en Cottbus el 20 de enero de 2027, en la Stadthalle Cottbus, situada en la Berliner Platz, en pleno centro de la ciudad. Se trata de un espectáculo de homenaje en gira, producido por Sweeney Production, cuyos éxitos y coreografías se inspiran en grupos como Blackpink y Twice. Las entradas para Cottbus se venden en la página del evento en berlin.de.
+quickAnswer: K-Pop Live! - Die Hits. Die Moves. Die Show. tiene fecha en Cottbus el 20 de enero de 2027, en la Stadthalle Cottbus, situada en la Berliner Platz, en pleno centro de la ciudad. Se trata de un espectáculo de homenaje en gira, producido por Sweeney Production, cuyos éxitos y coreografías se inspiran en grupos como Blackpink y Twice. El recinto vende las entradas para Cottbus a través de la página del espectáculo en su propio sitio web.
 faq:
   - q: ¿Cuándo y dónde es K-Pop Live! en Cottbus?
     a: La función de Cottbus es el 20 de enero de 2027, de 18:00 a 20:30, en la Stadthalle Cottbus, en la Berliner Platz, en el centro de la ciudad.
   - q: ¿Actúan Blackpink o Twice?
-    a: No. Es un espectáculo de homenaje a cargo de un elenco en gira, con éxitos y coreografías inspirados en grupos como Blackpink y Twice. La gira corre a cargo de Sweeney Production.
+    a: No. Es un espectáculo de homenaje a cargo de un elenco en gira, con éxitos y coreografías inspirados en grupos como Blackpink y Twice. La puesta en escena corre a cargo de la compañía inglesa Sweeney Production y la organización en Cottbus, de Reset Production.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas para la función de Cottbus se venden en la página de venta del evento en berlin.de, donde también figuran las categorías de asiento y los precios.
+    a: La Stadthalle Cottbus vende las entradas a través de la página del espectáculo en su propio sitio web, donde figuran los precios. La entrada familiar es válida para cinco personas, de las cuales al menos una debe ser adulta.
   - q: ¿Cómo se llega a la Stadthalle Cottbus?
     a: En tren regional hasta la estación central de Cottbus (Cottbus Hauptbahnhof). Desde Berlín, el trayecto dura alrededor de una hora y media. Desde la estación hasta la Berliner Platz hay un paseo a pie por el centro o un breve recorrido en tranvía.
   - q: ¿Qué hay cerca del recinto?
@@ -22,7 +22,7 @@ faq:
 
 Conviene dejar algo claro desde el principio: esta es una producción de homenaje, de modo que sobre el escenario no estarán las integrantes de Blackpink ni de Twice. Un elenco en gira interpreta canciones y coreografías inspiradas en esos grupos y en el repertorio del K-pop en general. El subtítulo en alemán resume bien la propuesta: los éxitos, los movimientos, el espectáculo.
 
-La gira corre a cargo de Sweeney Production, y la función de Cottbus es el 20 de enero de 2027, de 18:00 a 20:30. La velada se parece más a una sucesión de números de baile que al concierto de un artista concreto.
+La puesta en escena corre a cargo de la compañía inglesa Sweeney Production y la organización en Cottbus, de Reset Production. La función de Cottbus es el 20 de enero de 2027, de 18:00 a 20:30. La velada se parece más a una sucesión de números de baile que al concierto de un artista concreto.
 
 ## La Stadthalle Cottbus, en la Berliner Platz
 

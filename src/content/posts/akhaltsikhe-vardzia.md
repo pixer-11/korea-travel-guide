@@ -22,31 +22,23 @@ gallery:
 place:
   id: ChIJ20lpRFTxQkARHB-2vHJL8KM
   name: Vardzia
-  address: '97JM+CMH, Gogasheni, Georgia'
+  address: 97JM+CMH, Gogasheni, Georgia
   rating: 4.8
   userRatingsTotal: 8382
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11813024778757218076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11813024778757218076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.3810511
   lng: 43.284247099999995
-  openingHours:
-    - 'Monday: 10:00 AM – 7:00 PM'
-    - 'Tuesday: 10:00 AM – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 7:00 PM'
-    - 'Thursday: 10:00 AM – 7:00 PM'
-    - 'Friday: 10:00 AM – 7:00 PM'
-    - 'Saturday: 10:00 AM – 7:00 PM'
-    - 'Sunday: 10:00 AM – 7:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - akhaltsikhe
   - historic site
-quickAnswer: Vardzia is a 12th-century cave monastery cut into the cliffs of Erusheti Mountain above the Mtkvari River, roughly 1–1.5 hours' drive south of Akhaltsikhe via Aspindza. It opens 10am–7pm daily, but hours shift through the year, so check the official listing before you set off. Allow 2–3 hours on the cliff, and arrive near opening to get ahead of the tour groups.
+quickAnswer: Vardzia is a 12th-century cave monastery cut into the cliffs of Erusheti Mountain above the Mtkvari River, roughly 1–1.5 hours' drive south of Akhaltsikhe via Aspindza. It opens at 10am and closes at 7pm from May to September, 6pm in March and April and from 1 October to 14 November, and 5pm from 15 November to the end of February. Confirm opening before a Monday visit. Allow 2–3 hours on the cliff, and arrive near opening to get ahead of the tour groups.
 faq:
   - q: How do I get to Vardzia from Akhaltsikhe?
     a: Drive or take a taxi south through Aspindza along the Mtkvari gorge, roughly 1–1.5 hours. Marshrutkas leave from Akhaltsikhe bus station, but departures are few, so confirm the return time before you set off.
   - q: When is the best time of day to visit Vardzia?
-    a: Arrive close to the 10am opening. Day tours from Tbilisi and Borjomi usually arrive later in the morning, and late afternoon tends to thin out as they leave. Hours run 10am–7pm daily but change with the season, so check before you go.
+    a: Arrive close to the 10am opening. Day tours from Tbilisi and Borjomi usually arrive later in the morning, and late afternoon tends to thin out as they leave. Hours are from 10am to 7pm from May to September, from 10am to 6pm in March and April and from 1 October to 14 November, and from 10am to 5pm from 15 November to the end of February. Confirm opening before a Monday visit.
   - q: How long should I spend at Vardzia?
     a: Allow 2–3 hours for the cliff route, the Church of the Dormition and the tunnel descent. Add about 45 minutes if you stop at Khertvisi Fortress on the way.
   - q: Is there a dress code at Vardzia?
@@ -55,7 +47,7 @@ faq:
     a: Moderately. Expect steep, uneven stairs, little shade on the cliff face and a narrow, dark tunnel near the end. Wear shoes with grip, carry water and keep a torch handy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A city stacked into the rock
@@ -76,7 +68,7 @@ The path runs along the face and in and out of the caves. Hundreds of chambers s
 - **Water channels**, part of a system that fed the complex from a spring
 - **Defensive passages**, narrow and low, designed to be held by a few people
 
-The centrepiece is the **Church of the Dormition**, a rock-cut church with a stone-arched porch. Its walls carry frescoes from Tamar's reign. They include a royal portrait of Tamar herself beside her father, among the few images of her made in her lifetime. Light levels are kept low, and the paintings need a minute for your eyes to adjust.
+The centrepiece is the **Church of the Dormition**, a rock-cut church with a stone-arched porch. Its walls carry frescoes from Tamar's reign. They include a royal portrait of Tamar herself beside her father, among the few images of her made in her lifetime. Light levels are kept low, so give your eyes a minute to adjust before looking at the paintings.
 
 ## "Ak var, dzia": the name the cliff keeps
 
@@ -98,7 +90,7 @@ Many visitors also come on day tours from Borjomi or Tbilisi. That makes for a l
 
 ## Climbing the cliff without the crowds
 
-Vardzia is one of the most-visited sites in southern Georgia and consistently well rated. Plan around the groups rather than hoping for solitude.
+Vardzia is one of the most visited sites in southern Georgia. Plan around the groups rather than hoping for solitude.
 
 **Arrive close to the 10am opening.** Groups driving in from Tbilisi or Borjomi rarely make it that early, so the first hour usually gives you the frescoes at a gentler pace. Late afternoon tends to thin out too, as tours head home.
 
@@ -112,7 +104,7 @@ Vardzia is one of the most-visited sites in southern Georgia and consistently we
 
 ## Timing your day
 
-The site is open 10am–7pm every day of the week. Cliff sites like this adjust their hours by season and on some holidays, so check the official listing for this month's times before you drive out.
+The site opens at 10am and closes at 7pm from May to September, 6pm in March and April and from 1 October to 14 November, and 5pm from 15 November to the end of February. Confirm opening before driving out on a Monday.
 
 Allow 2–3 hours to walk the full route, step into the church and come down without rushing. Add travel time and a stop on the way, and Vardzia fills most of a day from Akhaltsikhe.
 
@@ -123,7 +115,7 @@ Spring and autumn are the most comfortable seasons for the climb. In high summer
 Three places make the trip fuller.
 
 - **Khertvisi Fortress** stands on a rocky spur where two rivers meet, right beside the road to Vardzia. It is one of Georgia's oldest surviving fortresses and takes 30–45 minutes to climb and explore.
-- **Vanis Kvabebi** is an older cave monastery a short distance before Vardzia, on the same side of the valley. It is smaller and steeper, with a defensive wall running across the cliff.
+- **Vanis Kvabebi** is an older cave monastery a short distance before Vardzia, on the opposite bank of the Mtkvari. It is smaller and steeper, with a defensive wall running across the cliff.
 - **Rabati Castle** in Akhaltsikhe is a heavily restored fortress complex with a mosque, church and synagogue-era quarter inside its walls. It works well as an evening walk once you are back.
 
 If you are staying in Akhaltsikhe for two nights, give Vardzia and Khertvisi one day. Save Rabati and the forested **Sapara Monastery** for the other.

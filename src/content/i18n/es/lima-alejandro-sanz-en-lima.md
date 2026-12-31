@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lima-alejandro-sanz-en-lima
-srcHash: '14913a955a5a'
+srcHash: '8056528a9fff'
 title: 'Alejandro Sanz en Lima: fechas, entradas y recinto (Lima)'
-description: El sábado 13 de febrero de 2027, el cantante español Alejandro Sanz cierra en el Estadio San Marcos su paso por Perú con la gira «¿Y Ahora Qué +?».
-quickAnswer: Alejandro Sanz en Lima es el concierto del cantante español en el Estadio San Marcos, con fecha del sábado 13 de febrero de 2027. Con él se despide de Perú la gira «¿Y Ahora Qué +?». Las entradas y las zonas del recinto están publicadas en teleticket.com.pe. Como el estadio se encuentra en la Ciudad Universitaria de Lima, la mayoría del público llega en taxi o mediante aplicaciones de transporte, y los sábados el tráfico de la ciudad suele ser muy denso.
+description: El concierto del cantante español Alejandro Sanz en Lima, una de las fechas en Perú de su gira «¿Y Ahora Qué +?», es el sábado 13 de febrero de 2027 en el Estadio San Marcos.
+quickAnswer: Alejandro Sanz en Lima es el concierto del cantante español en el Estadio San Marcos, con fecha del sábado 13 de febrero de 2027. Es una de las fechas en Perú de su gira «¿Y Ahora Qué +?». Las entradas y las zonas del recinto están publicadas en teleticket.com.pe. Como el estadio se encuentra en la Ciudad Universitaria de Lima, la mayoría del público llega en taxi o mediante aplicaciones de transporte, y los sábados el tráfico de la ciudad suele ser muy denso.
 faq:
   - q: ¿Cuándo y dónde actúa Alejandro Sanz en Lima?
-    a: La fecha es el sábado 13 de febrero de 2027 y el recinto, el Estadio San Marcos, situado en el campus de la Universidad Nacional Mayor de San Marcos, entre la Avenida Venezuela y la Avenida Universitaria. Es el último concierto en Perú de su gira «¿Y Ahora Qué +?».
+    a: La fecha es el sábado 13 de febrero de 2027 y el recinto, el Estadio San Marcos, situado en el campus de la Universidad Nacional Mayor de San Marcos, entre la Avenida Venezuela y la Avenida Universitaria. Es uno de los conciertos en Perú de su gira «¿Y Ahora Qué +?».
   - q: ¿Dónde se venden las entradas?
     a: En la sección de música de teleticket.com.pe están publicados tanto las entradas como el plano de zonas. Desde hace años, Teleticket también vende en sus módulos de los supermercados Wong y Metro. Los aficionados limeños advierten del riesgo de comprar en reventas no oficiales a través de las redes sociales.
   - q: ¿Cómo se llega al Estadio San Marcos desde Miraflores?
@@ -22,7 +22,7 @@ faq:
 
 Hay conciertos que giran en torno al último disco. Este, en cambio, gira en torno a cuarenta mil personas que se saben de memoria cada palabra de «Corazón partío».
 
-La fecha es el sábado 13 de febrero de 2027 y el escenario, el Estadio San Marcos de Lima. Esa noche, Alejandro Sanz cierra en Perú su gira «¿Y Ahora Qué +?». Además, coincide con la víspera de San Valentín, lo que dice mucho de quién llena las gradas: parejas, grupos de amigos y padres que lo escucharon por primera vez en casete.
+La fecha es el sábado 13 de febrero de 2027 y el escenario, el Estadio San Marcos de Lima. La gira «¿Y Ahora Qué +?» de Alejandro Sanz también pasa por Arequipa el 17 de febrero de 2027. El concierto de Lima coincide con la noche anterior a San Valentín, lo que dice mucho de quién llena las gradas: parejas, grupos de amigos y padres que lo escucharon por primera vez en casete.
 
 Nacido en Madrid, Sanz es el cantautor de «Amiga mía», «Y si fuera ella», «Mi soledad y yo» y «La tortura», su dúo con Shakira. Pocos artistas acumulan tantos Grammy Latinos como él. El repertorio de la noche lo decide él mismo y no se da a conocer de antemano.
 

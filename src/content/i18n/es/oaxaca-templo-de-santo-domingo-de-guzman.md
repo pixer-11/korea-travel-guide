@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oaxaca-templo-de-santo-domingo-de-guzman
-srcHash: '163d83ba60de'
+srcHash: '9f7dd57630a5'
 title: 'Templo de Santo Domingo de Guzmán: guía de viaje de Oaxaca'
 description: 'En lo alto del Andador Macedonio Alcalá, la calle peatonal del Centro de Oaxaca, se alza el Templo de Santo Domingo de Guzmán, a unos 10 minutos a pie al norte del Zócalo. 4.8★ (19,302 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto del Andador Macedonio Alcalá, la calle peatonal del Centro de Oaxaca, se alza el Templo de Santo Domingo de Guzmán, a unos 10 minutos a pie al norte del Zócalo. Para recorrer la iglesia y su decoración dorada bastan de 30 a 45 minutos. El Museo de las Culturas de Oaxaca, instalado en el antiguo convento contiguo, exige dos horas o más. Como los horarios cambian según los oficios religiosos, conviene consultarlos antes de ir y entrar entre una misa y otra.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cómo se llega al Templo de Santo Domingo de Guzmán?
     a: Desde el Zócalo, suba a pie hacia el norte por el Andador Macedonio Alcalá, que es peatonal. La iglesia se encuentra al final de la calle, en el Centro de Oaxaca, a unos 10 minutos caminando.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: La iglesia en sí requiere de 30 a 45 minutos. El Museo de las Culturas de Oaxaca, en el antiguo convento, suma unas dos horas más, y la visita guiada al jardín etnobotánico, si se apunta a ella, exige tiempo adicional.
-  - q: ¿Se puede visitar el jardín etnobotánico por cuenta propia?
-    a: No. Al Jardín Etnobotánico solo se accede con visita guiada, y algunas se ofrecen en inglés. Consulte los horarios en el acceso de la calle Reforma, de preferencia con un día de antelación.
+    a: La iglesia en sí requiere de 30 a 45 minutos. El Museo de las Culturas de Oaxaca, en el antiguo convento, suma unas dos horas más, y la visita guiada al Jardín Etnobiológico de Oaxaca, si se apunta a ella, exige tiempo adicional.
+  - q: ¿Se puede visitar el Jardín Etnobiológico por cuenta propia?
+    a: No. Al Jardín Etnobiológico solo se accede con visita guiada, y algunas se ofrecen en inglés. Consulte los horarios en el acceso de la calle Reforma, de preferencia con un día de antelación.
   - q: ¿Cuál es el mejor momento para ir?
     a: Las mañanas entre semana suelen permitir adelantarse a los grupos organizados. Los horarios cambian en función de las misas y los eventos, así que confírmelos antes de ir. También merece la pena volver de noche, cuando la fachada de piedra verde está iluminada.
   - q: ¿Cómo hay que vestir y se pueden tomar fotografías?
@@ -28,7 +28,7 @@ Agaves y muretes bordean la plaza que se extiende ante el templo, donde siempre 
 
 ## Bajo la bóveda de oro
 
-Al cruzar las puertas, la sobriedad de la piedra desaparece por completo. Casi toda la nave está revestida de estuco dorado: por las bóvedas trepan santos, ángeles, vides y medallones. Calificarla de opulenta, como suelen hacer las guías, es quedarse corto.
+Al cruzar las puertas, la sobriedad de la piedra desaparece por completo. Casi toda la nave está revestida de estuco dorado: por las bóvedas trepan santos, ángeles, vides y medallones. «Opulenta» es una forma de describirla, aunque se queda corta.
 
 Deténgase nada más entrar y mire hacia arriba, a la parte inferior del coro. Allí se despliega un árbol tallado y policromado con la genealogía de Santo Domingo de Guzmán, fundador de la orden dominica. De sus ramas brotan sus parientes, representados de medio cuerpo, con corona y ricas vestiduras.
 
@@ -46,7 +46,7 @@ La pieza estrella es el tesoro de la Tumba 7 de Monte Albán, un ajuar funerario
 
 ## El jardín tras los muros
 
-Desde las ventanas del museo se distinguen hileras de cactus, agaves y árboles. Se trata del Jardín Etnobotánico de Oaxaca, trazado sobre los antiguos terrenos del convento, que muestra las plantas nativas del estado y los usos que se les han dado.
+Desde las ventanas del museo se distinguen hileras de cactus, agaves y árboles. Se trata del Jardín Etnobiológico de Oaxaca, trazado sobre los antiguos terrenos del convento, que muestra las plantas nativas del estado y los usos que se les han dado.
 
 No se permite recorrerlo por cuenta propia: solo se entra con visita guiada, en horarios fijos, y algunas se ofrecen en inglés. Como los grupos se llenan, consulte los horarios vigentes en el acceso del jardín, en la calle Reforma, de preferencia con un día de antelación.
 
@@ -57,7 +57,7 @@ Santo Domingo no es solo un monumento, sino también una parroquia muy concurrid
 - **Durante la misa:** quédese al fondo o vuelva más tarde. Recorrer los pasillos con la cámara en plena celebración es lo único que suele ganarse una discreta llamada de atención.
 - **Vestimenta:** por respeto, cubra hombros y rodillas. Dentro hay que quitarse el sombrero.
 - **Fotografías:** se permiten en la iglesia, sin flash, cuando no hay oficio. El museo tiene sus propias normas, expuestas en la taquilla.
-- **Fines de semana:** son habituales las bodas. A la salida, los novios suelen encabezar una calenda, un desfile callejero con banda de música y enormes muñecos de cartón. Hágase a un lado y disfrútela.
+- **Fines de semana:** son habituales las bodas. Los novios suelen salir de la iglesia en una calenda, un desfile callejero con una banda de metales y enormes muñecos de papel maché. Hágase a un lado y disfrútela.
 
 La entrada al museo es de pago y la tarifa vigente figura en el acceso. La iglesia, en cambio, es un lugar de culto. Se acostumbra a dejar una moneda en el cepillo para su mantenimiento, aunque nunca se exige.
 

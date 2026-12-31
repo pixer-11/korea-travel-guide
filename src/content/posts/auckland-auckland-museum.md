@@ -47,21 +47,21 @@ place:
 tags:
   - "auckland"
   - "Auckland War Memorial Museum"
-quickAnswer: Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 10-minute walk from Parnell Station or 15 minutes from Grafton Station. Give it 2–3 hours for the Māori and Pacific galleries, the volcano displays and the war memorial halls. It opens 10am–5pm on weekdays, stays open until 8:30pm on Tuesdays and opens at 9am on weekends. Hours change through the year, so check the official site before you go.
+quickAnswer: Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 10-minute walk from Parnell Station or 15 minutes from Grafton Station. Give it 2–3 hours for the volcano displays, the natural history floor and the war memorial halls. The Māori Court and the Pacific galleries are closed until further notice for essential work. The museum opens 10am–5pm on weekdays, stays open until 8:30pm on Tuesdays and opens at 9am on weekends and in school holidays. Hours change through the year, so check the official site before you go.
 faq:
   - q: How do I get to Auckland Museum by public transport?
     a: Take a train to Grafton or Parnell station. The walk through the Auckland Domain to the museum takes about 10 minutes from Parnell Station or 15 minutes from Grafton Station.
   - q: How long should I spend at Auckland Museum?
-    a: Plan on 2–3 hours to cover the Māori and Pacific galleries, the natural history floor and the war memorial halls. Allow more if you book the cultural performance.
+    a: Plan on 2–3 hours to cover the natural history floor and the war memorial halls. Allow more if you book the cultural performance. The Māori Court and the Pacific galleries are closed until further notice.
   - q: Is Auckland Museum open in the evening?
     a: It stays open until 8:30pm on Tuesdays and closes at 5pm on other days. Hours change through the year, so check the official site.
   - q: Is Auckland Museum free?
-    a: Entry is free for New Zealand residents, and international visitors pay admission. The current price is listed on the museum's official website.
+    a: General admission is free for Auckland residents, who should bring proof of address or a MyMuseum card, and by donation for other New Zealand residents. International visitors pay admission, and the price is listed on the museum's official website.
   - q: What is near Auckland Museum?
     a: The Wintergarden glasshouses are a short walk away in the Auckland Domain. Parnell's cafés and shops are just downhill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A temple on a volcano
@@ -72,21 +72,21 @@ The building's full name is Auckland War Memorial Museum, and in te reo Māori i
 
 ## Floor by floor
 
-The ground floor holds the Māori and Pacific collections, and it is the reason most people come. These are the pieces to find:
+The ground floor is the home of the Māori and Pacific collections, the museum's best-known treasures. Its Māori Court and two Pacific galleries are closed until further notice for essential work, so the pieces below stay out of sight until the rooms reopen:
 
-- **Hotunui**, a carved wharenui (meeting house) built in 1878, which you can walk into
+- **Hotunui**, a carved wharenui (meeting house) built in 1878
 - **Te Toki a Tapiri**, a waka taua (war canoe) carved from a single tōtara trunk, the last of its kind
 - Pacific Island canoes, tapa cloth and carvings in the neighbouring galleries
 
 The middle floor is natural history. The volcano gallery covers the field Auckland is built on, and its simulated eruption seen from a suburban living room makes the geology personal. The top floor is the memorial: First and Second World War halls, the Hall of Memories with walls of names, and aircraft that include a Spitfire.
 
-## Hotunui etiquette and timing your visit
+## Timing your visit
 
 The museum is very popular, so a little planning pays off. These are the things that make a difference:
 
-- **Book ahead.** Admission is free for New Zealand residents. International visitors pay, and the current price is posted on the official site. Buying online saves time at the desk, and card payment is standard.
-- **Treat taonga with respect.** The Māori collection is made up of ancestral treasures. Follow the signs at Hotunui, don't touch the carvings, and keep food and drink out of the galleries.
-- **Use the late night.** Tuesday is the one evening it stays open until 8:30pm. Weekend days start an hour earlier, at 9am, so arriving at opening gives you the ground floor before families and school groups fill it.
+- **Book ahead.** General admission is free for Auckland residents with proof of address and by donation for other New Zealand residents. International visitors pay, and the price is posted on the official site. Buying online saves time at the desk, and card payment is standard.
+- **Treat taonga with respect.** The Māori collection is made up of ancestral treasures. Don't touch the carvings, and keep food and drink out of the galleries.
+- **Use the late night.** Tuesday is the one evening it stays open until 8:30pm. Weekends and school holidays start an hour earlier, at 9am, so arriving at opening gets you in before families and groups fill the halls.
 - **See the cultural performance.** The museum runs a Māori cultural performance that is ticketed separately, so check its session times when you book.
 - **Plan for the top floor.** People walk the memorial halls quietly, and many visitors leave them until last.
 

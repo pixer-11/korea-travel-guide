@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJhwt8jCQGVDURabQ6FPH0nXQ
   name: Okayama Korakuen
-  address: '1-5 Kōrakuen, Kita Ward, Okayama, 703-8257, Japan'
+  address: 1-5 Kōrakuen, Kita Ward, Okayama, 703-8257, Japan
   rating: 4.4
   userRatingsTotal: 17008
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8403141796006900841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8403141796006900841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.667333899999996
   lng: 133.93617
   phone: +81 86-272-1148
-  openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
   busyness:
     updated: 2026-10-11T00:00:00.000Z
     weekdayQuiet:
@@ -59,6 +50,7 @@ place:
       - 14
       - 15
     venueId: ven_51586e3048504636516261525544564751436a387477684a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - okayama
   - Korakuen Garden
@@ -71,31 +63,18 @@ quickAnswer: >-
   1.5–2 hours, and longer if you cross the bridge to Okayama Castle.
 faq:
   - q: When is the quietest time to visit Okayama Korakuen?
-    a: >-
-      On weekdays it is quiet all day, from 8am to 5pm. On weekends, arrive
-      between 8am and 9am, and avoid 10am–4pm, which is the busiest stretch.
+    a: On weekdays it is quiet throughout opening hours. On weekends, arrive between 8am and 9am, and avoid 10am–4pm, which is the busiest stretch.
   - q: How do I get to Korakuen from JR Okayama Station?
-    a: >-
-      Take the Okaden tram (Higashiyama line) to Shiroshita, then walk about 10
-      minutes. You can also take an Okaden bus to Korakuen-mae, or walk about 25
-      minutes from the station.
+    a: Take the Okaden tram (Higashiyama line) to Shiroshita, then walk about 10 minutes. You can also take an Okaden bus to Korakuen-mae, or walk about 25 minutes from the station.
   - q: How long should I spend at Korakuen?
-    a: >-
-      Plan on 1.5–2 hours for the loop, the climb up Yuishinzan and a tea stop.
-      Add an hour or more if you cross the bridge to Okayama Castle.
+    a: Plan on 1.5–2 hours for the loop, the climb up Yuishinzan and a tea stop. Add an hour or more if you cross the bridge to Okayama Castle.
   - q: Can I see the cranes?
-    a: >-
-      Red-crowned cranes live in an enclosure inside the garden, so you can
-      usually see them. They are traditionally let out onto the lawns on New
-      Year's Day; check the official site for this year's dates.
+    a: Red-crowned cranes live in an enclosure inside the garden, so you can usually see them. They are traditionally let out onto the lawns on New Year's Day; check the official site for this year's dates.
   - q: What are the opening hours?
-    a: >-
-      7:30am–6pm from March 20 to September 30, and 8am–5pm from October 1 to
-      March 19. Some months add evening illuminations with later hours; the
-      official Korakuen site lists those dates.
+    a: From March 20 to September 30, the garden opens from 7:30am to 6pm, with last admission at 5:45pm. From October 1 to March 19, it opens from 8am to 5pm, with last admission at 4:45pm. Some months add evening illuminations with later hours; the official Korakuen site lists those dates.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2026-12-31'
 ---
 
 ## A lord's garden on a river island
@@ -127,9 +106,9 @@ The flock has a long link to the garden. On New Year's Day the cranes are tradit
 
 ## Timing your loop
 
-Weekdays are the easy option. Foot traffic stays at its lowest all day, from 8am to 5pm. A Tuesday afternoon is as calm as a Tuesday morning.
+Weekdays are the easy option. Foot traffic stays at its lowest throughout opening hours. A Tuesday afternoon is as calm as a Tuesday morning.
 
-Weekends work differently. The quiet window is short, just 8am–9am. Try not to arrive between 10am and 4pm on a Saturday or Sunday, because the pond paths and the top of Yuishinzan get crowded. The garden opens 7:30am–6pm from March 20 to September 30 and 8am–5pm from October 1 to March 19. Some months add evening illuminations with later hours, so check the official site for those dates.
+Weekends work differently. The quiet window is short, just 8am–9am. Try not to arrive between 10am and 4pm on a Saturday or Sunday, because the pond paths and the top of Yuishinzan get crowded. The garden opens from 7:30am to 6pm from March 20 to September 30 and from 8am to 5pm from October 1 to March 19. Last admission is 15 minutes before closing. Some months add evening illuminations with later hours, so check the official site for those dates.
 
 Each season brings something different:
 
@@ -149,7 +128,7 @@ Okaden buses to the **Korakuen-mae** stop leave you closer to the main gate. Wal
 A few habits make the visit easier, both for you and for the gardeners.
 
 - **Buy your ticket at the gate.** Ask about the combined ticket with Okayama Castle if you plan to see both. Prices are posted at the ticket window.
-- **Keep off the lawns.** They are roped or signed, and the grass is kept in condition for the views, not for picnics.
+- **Follow the signs on the lawns.** You can sit and picnic on designated sections, but keep off the rest.
 - **Walk the loop in one direction.** Paths are narrow in places, so keeping to one direction means you are not always stepping aside for oncoming groups.
 - **Sit down at Ryūten.** People stop here to listen to the stream. Talking quietly in the rest houses is expected.
 - **Bring the castle into your plan.** Leave by the south gate and cross the Tsukimi bridge to reach Okayama Castle in a few minutes.
@@ -157,7 +136,7 @@ A few habits make the visit easier, both for you and for the gardeners.
 
 ## Beyond the garden walls
 
-Korakuen is one stop on a compact cultural cluster, and you can walk to the others.
+Korakuen is one of several cultural attractions within easy walking distance of each other.
 
 Okayama Castle, known as *U-jō* or "Crow Castle" for its black cladding, is just across the river. Near the garden's main gate is the Okayama Prefectural Museum, which covers local history. A little to the north is the Yumeji Art Museum, devoted to the painter Takehisa Yumeji.
 

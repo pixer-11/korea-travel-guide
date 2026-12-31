@@ -22,23 +22,14 @@ gallery:
 place:
   id: ChIJI4RrqwkLag0R0KAwh1clmGg
   name: Monasterio de San Juan de los Reyes
-  address: 'C. de los Reyes Católicos, 17, 45002 Toledo, Spain'
+  address: C. de los Reyes Católicos, 17, 45002 Toledo, Spain
   rating: 4.7
   userRatingsTotal: 9753
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7536815034265018576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7536815034265018576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.857866699999995
   lng: -4.031743
   phone: +34 925 22 38 02
-  openingHours:
-    - 'Monday: 10:00 AM – 6:45 PM'
-    - 'Tuesday: 10:00 AM – 6:45 PM'
-    - 'Wednesday: 10:00 AM – 6:45 PM'
-    - 'Thursday: 10:00 AM – 6:45 PM'
-    - 'Friday: 10:00 AM – 6:45 PM'
-    - 'Saturday: 10:00 AM – 6:45 PM'
-    - 'Sunday: 10:00 AM – 6:45 PM'
   busyness:
     updated: 2026-08-11T00:00:00.000Z
     weekdayQuiet:
@@ -51,39 +42,25 @@ place:
       - 16
       - 17
     venueId: ven_67476d6c63316877414b30523067614c6b7771725234494a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - toledo
   - top attraction
-quickAnswer: San Juan de los Reyes is Toledo's Gothic-Flemish showpiece, built by Isabella and Ferdinand in the old Jewish quarter, famous for its two-tiered cloister and the chains hung on its facade. It's open daily, 10am–6:45pm. Go right at opening, between 10am and 11am on weekdays, to beat the crowds. Weekends fill up from noon to 6pm.
+quickAnswer: San Juan de los Reyes is Toledo's Gothic-Flemish showpiece, built by Isabella and Ferdinand in the old Jewish quarter, famous for its two-tiered cloister and the chains hung on its facade. It opens at 10am and closes at 6:45pm from 1 March to 15 October and 5:45pm from 16 October to 28 February. Go right at opening, between 10am and 11am on weekdays, to beat the crowds. Weekends fill up from noon until closing.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Daily, 10:00am to 6:45pm, with no midday closure. Confirm before visiting
-      around holidays, as hours can shift.
+    a: The monastery opens from 10am to 6:45pm from 1 March to 15 October and from 10am to 5:45pm from 16 October to 28 February, with no midday closure. The ticket office closes 20 minutes earlier, at 6:25pm and 5:25pm respectively. The monastery closes at 2pm on 24 and 31 December and stays closed on 25 December and 1 January.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and 11am, right at opening. Weekends stay busy from
-      noon until closing, so aim for a morning visit if you go on a Saturday or
-      Sunday.
+    a: Weekdays between 10am and 11am, right at opening. Weekends stay busy from noon until closing, so aim for a morning visit if you go on a Saturday or Sunday.
   - q: How long should I plan to spend there?
-    a: >-
-      Around 45 minutes to an hour is enough to see the church and cloister
-      properly; add extra time if you want to linger over the carved ceiling or
-      facade details.
+    a: Around 45 minutes to an hour is enough to see the church and cloister properly; add extra time if you want to linger over the carved ceiling or facade details.
   - q: How do I get there?
-    a: >-
-      It's in Toledo's old town on Calle de los Reyes Católicos, a 5-minute walk
-      from the Santa María la Blanca synagogue and about 10 minutes from the
-      Alcázar. From Plaza de Zocodover it's a 10–15 minute walk downhill through
-      the Judería.
+    a: It's in Toledo's old town on Calle de los Reyes Católicos, a 5-minute walk from the Santa María la Blanca synagogue and about 10 minutes from the Alcázar. From Plaza de Zocodover it's a 10–15 minute walk downhill through the Judería.
   - q: What's nearby worth combining with the visit?
-    a: >-
-      The Puente de San Martín, a medieval bridge just below the monastery,
-      offers a classic view back up at the facade, and the old Jewish quarter's
-      synagogues are a short walk away.
+    a: The Puente de San Martín, a medieval bridge just below the monastery, offers a classic view back up at the facade, and the old Jewish quarter's synagogues are a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-31'
 ---
 
 You smell the stone before you see the detail, that cool, mineral hush of old limestone that hangs in the narrow streets of Toledo's former Jewish quarter. Then the facade opens up above you, and you understand why this church stopped being just a building and became a monument.
@@ -106,7 +83,7 @@ The monastery sits on Calle de los Reyes Católicos, inside the old town, an eas
 
 ## When to go
 
-The monastery opens daily at 10am and closes at 6:45pm, with no midday closure, which makes it easy to slot into a walking day through the old town. Typical foot-traffic data shows the calmest window is 10am to 11am on weekdays. Arrive right at opening and you'll often have the upper cloister nearly to yourself. Weekends are a different story: crowds build steadily from noon and stay heavy until closing, so if you're visiting on a Saturday or Sunday, try to arrive before noon.
+The monastery opens at 10am and closes at 6:45pm from 1 March to 15 October and 5:45pm from 16 October to 28 February, with no midday closure, which makes it easy to slot into a walking day through the old town. The ticket office closes 20 minutes before the monastery. The monastery closes at 2pm on 24 and 31 December and stays closed on 25 December and 1 January. The quietest time to visit is between 10am and 11am on weekdays. Arrive right at opening and you'll often have the upper cloister nearly to yourself. Weekends are a different story: crowds build steadily from noon and stay heavy until closing, so if you're visiting on a Saturday or Sunday, try to arrive before noon.
 
 Plan on 45 minutes to an hour inside, more if you want to sit with the cloister ceiling for a while or read the informational panels on the building's history.
 
@@ -115,7 +92,7 @@ Plan on 45 minutes to an hour inside, more if you want to sit with the cloister 
 This is one of Toledo's most visited sites, so timing matters more than any insider trick.
 
 - Go at opening on a weekday, ideally 10–11am, for a near-empty cloister
-- Buy your ticket on-site or online in advance during peak season, lines form fast once tour groups arrive after 11am
+- Buy your ticket on-site or online in advance during peak season, as queues form quickly once tour groups arrive after 11am
 - Wear low-noise shoes; the wooden upper cloister amplifies footsteps and it's still an active Franciscan community, not just a museum piece
 - Photography is generally fine in the cloister but be discreet and quiet in the church nave, where visitors are usually praying
 - Check official hours before you go, especially around religious holidays, when access can shift

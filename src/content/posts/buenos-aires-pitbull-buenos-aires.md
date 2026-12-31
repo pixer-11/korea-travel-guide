@@ -28,14 +28,14 @@ gallery: []
 tags:
   - buenos aires
   - event
-quickAnswer: Pitbull Buenos Aires is a one-night concert at Movistar Arena in Villa Crespo, Buenos Aires, on Saturday, February 13, 2027. The arena is at Humboldt 450, a short walk from Dorrego station on Subte Line B. Tickets are sold through the arena's authorised seller, which Movistar Arena's own website links to.
+quickAnswer: Pitbull Buenos Aires is a one-night concert at Movistar Arena in Villa Crespo, Buenos Aires, on Saturday, February 13, 2027. The arena is a short walk from Dorrego station on Subte Line B, and your entrance depends on your section. Doors open at 7pm and the show starts at 9pm. Tickets are sold through Movistar Arena's website.
 faq:
   - q: When and where is Pitbull playing in Buenos Aires?
-    a: The date is Saturday, February 13, 2027, and the venue is Movistar Arena, Humboldt 450, in the Villa Crespo neighbourhood of Buenos Aires.
+    a: The concert is on Saturday, February 13, 2027, at Movistar Arena in the Villa Crespo neighbourhood of Buenos Aires. Doors open at 7pm and the show starts at 9pm. Each section has its own assigned entrance.
   - q: How do I get to Movistar Arena by public transport?
-    a: Subte Line B to Dorrego station on Avenida Corrientes is the closest option, followed by a short walk through Villa Crespo. Malabia station on the same line also works. You need a SUBE card for the Subte and city buses.
+    a: Subte Line B to Dorrego station on Avenida Corrientes is the closest option, followed by a short walk through Villa Crespo. Malabia station on the same line also works. A SUBE card is optional. The Subte accepts credit cards, debit cards and mobile payments, and city buses accept contactless Visa and Mastercard cards.
   - q: Where can I buy official tickets?
-    a: Movistar Arena sells concerts through an authorised ticketing partner, linked from the arena's own website, which also shows the prices for each section. Tickets bought through informal resale channels are the most common source of fakes.
+    a: Official tickets are sold through Movistar Arena's own website. Tickets bought through informal resale channels are the most common source of fakes.
   - q: What is the best way to get home after the show?
     a: The Subte does not run all night, so most people use ride-hailing apps, taxis or night buses. Many walk a few blocks towards Corrientes or Palermo before calling a car, to get away from the gridlock right outside the arena.
   - q: Where should I eat or stay near the venue?
@@ -45,10 +45,11 @@ draft: false
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.lat/event/pitbull-i-m-back-buenos-aires-tickets-edp1709098
+updatedDate: '2026-12-31'
 ---
 ## One Saturday in February
 
-The date is Saturday, February 13, 2027. The venue is Movistar Arena, the indoor arena on Humboldt street in Villa Crespo, and the performer is Pitbull, the Miami rapper who has spent two decades billing himself as Mr. Worldwide.
+The date is Saturday, February 13, 2027. Doors open at 7pm and the show starts at 9pm. The venue is Movistar Arena, the indoor arena on Humboldt street in Villa Crespo, and the performer is Pitbull, the Miami rapper who has spent two decades billing himself as Mr. Worldwide.
 
 It is a single night. It is also the eve of Valentine's Day, and that shapes the crowd: couples, friend groups out for a big summer Saturday, and plenty of people who know every chorus without owning a single album.
 
@@ -64,21 +65,21 @@ Ticket categories usually split three ways:
 - **Platea:** numbered seats on the tiers, better for anyone who wants to sit between songs
 - **Upper levels:** a higher, wider view of the whole light show
 
-## Getting to Humboldt 450
+## Getting to Movistar Arena
 
-The Subte is the simplest way in. Take **Line B** to **Dorrego** station, under Avenida Corrientes. From there it is a short walk through Villa Crespo's grid to the arena. Malabia, one stop back towards downtown, is a workable alternative.
+The Subte is the simplest way in. Take **Line B** to **Dorrego** station, under Avenida Corrientes. From there it is a short walk through Villa Crespo's grid to the arena. Each section has its own assigned entrance. Malabia, one stop back towards downtown, is a workable alternative.
 
-Line B runs straight along Corrientes from the centre, passing Callao and Carlos Pellegrini. That makes it easy from hotels around Microcentro, San Nicolás and Balvanera. You need a **SUBE** card to ride, and the same card works on city buses.
+Line B runs straight along Corrientes from the centre, passing Callao and Carlos Pellegrini. That makes it easy from hotels around Microcentro, San Nicolás and Balvanera. A **SUBE** card works on both the Subte and city buses. You can also use a credit card, debit card or mobile phone on the Subte, and a contactless Visa or Mastercard on city buses.
 
 From Palermo Soho the arena is close enough to walk. Many concertgoers staying there skip public transport entirely. Ride-hailing apps such as Uber and Cabify operate in the city, along with the black-and-yellow licensed taxis.
 
 ## Tickets and where they live
 
-Movistar Arena sells its concerts through an authorised ticketing partner. The arena's own website lists its event calendar and links through to that seller. That chain, from the venue site to the official seller, is the reliable route to a valid ticket.
+Movistar Arena's own website is the official online sales channel, with the concert listed in its event calendar.
 
 Tickets that change hands on social media or informal resale groups are where fakes and duplicates usually turn up. Argentine venues normally scan tickets at the door, so a duplicated QR code only works for whoever gets there first.
 
-The seller's page sets out the price for each section. Ticket holders usually carry their ID along with the ticket, since entry names and documents can be cross-checked.
+A DNI isn't required at the entrance for this show. Under-14s must enter with an adult over 18.
 
 ## Mr. Worldwide in a reggaeton city
 
@@ -109,4 +110,4 @@ Leaving is the bottleneck. When the house lights come up, thousands of people po
 
 Regulars usually walk five or six blocks towards Corrientes or into Palermo before calling a car. Others ride a city bus, since many lines run through the night. The Subte does not run all night, so a late finish often rules it out for the trip home.
 
-Inside, the arena has its own rules on bags, food and cameras, which the venue's website sets out. Attendees usually travel light, keeping just a phone, an ID and a payment card in a pocket, since a crowded campo on a Saturday night is no place for a backpack.
+The arena prohibits bags and backpacks larger than 35 × 35 × 15 cm and has separate rules on food and cameras. Attendees usually travel light, keeping just a phone, an ID and a payment card in a pocket, since a crowded campo on a Saturday night is no place for a backpack.

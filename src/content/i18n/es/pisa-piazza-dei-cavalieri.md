@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: pisa-piazza-dei-cavalieri
-srcHash: '32acf581b074'
+srcHash: '4caaf7bee9f9'
 title: 'Piazza dei Cavalieri: Guía de viaje de Pisa (4,6★)'
-description: 'Piazza dei Cavalieri es la segunda plaza de Pisa, a cinco minutos a pie de la Torre Inclinada, y está más tranquila entre las 7 y las 9 de la mañana entre semana (de 7 a 10 los fines de semana) antes de que lleguen los grupos turísticos. 4,6★ (12.311 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: Piazza dei Cavalieri es la segunda plaza de Pisa, a cinco minutos a pie de la Torre Inclinada, y está más tranquila entre las 7 y las 9 de la mañana entre semana (de 7 a 10 los fines de semana) antes de que lleguen los grupos turísticos.
 quickAnswer: Piazza dei Cavalieri es la segunda plaza de Pisa, a cinco minutos a pie de la Torre Inclinada, y está más tranquila entre las 7 y las 9 de la mañana entre semana (de 7 a 10 los fines de semana) antes de que lleguen los grupos turísticos. Está abierta las 24 horas y es de acceso libre, aunque el Palazzo della Carovana y la iglesia de Santo Stefano tienen sus propios horarios de visita. Calcula entre 20 y 30 minutos, más si te quedas tomando un café en el borde de la plaza.
 faq:
   - q: ¿Cómo se llega a Piazza dei Cavalieri desde la Torre Inclinada?
@@ -28,11 +28,11 @@ Piazza dei Cavalieri se encuentra a pocas calles tierra adentro del Campo dei Mi
 
 La plaza fue en su día el corazón cívico medieval de Pisa, antes de que Cosme I de Médici, primer Gran Duque de Toscana, la transformara en el siglo XVI en la sede de su Orden de los Caballeros de San Esteban.
 
-Su estatua sigue en pie en el centro, con toga y expresión severa, mirando hacia el Palazzo della Carovana. La fachada de ese palacio es el verdadero espectáculo: una decoración de esgrafiado obra de Giorgio Vasari, con figuras alegóricas entrelazadas grabadas en el estuco, hoy sede de la prestigiosa universidad Scuola Normale Superiore.
+Su estatua sigue en pie en el centro, con expresión severa y armadura completa, con el Palazzo della Carovana a sus espaldas. El palacio es hoy sede de la universidad Scuola Normale Superiore. El verdadero espectáculo es su fachada, con las figuras alegóricas que Giorgio Vasari grabó en el estuco formando remolinos.
 
-A su lado se alza Santo Stefano dei Cavalieri, una iglesia de perfil bajo con una fachada de mármol a rayas y, en su interior, una colección de estandartes navales otomanos capturados en batalla siglos atrás. Levanta la vista hacia la torre del reloj cercana: está integrada en el antiguo Palazzo dell'Orologio y esconde una historia siniestra.
+A su lado se alza Santo Stefano dei Cavalieri, una iglesia de perfil bajo con una fachada de mármol a rayas y, en su interior, una colección de estandartes navales otomanos capturados en batalla siglos atrás. Levanta la vista hacia el reloj del cercano Palazzo dell'Orologio. En el ala noreste del palacio está integrada la Torre del Hambre, que esconde una historia siniestra.
 
-Dante la menciona en el *Infierno*: fue la Torre del Hambre, donde, según se cuenta, un conde pisano y sus hijos murieron de inanición tras una traición política.
+Dante menciona la torre en el *Infierno*. Según se cuenta, tras una traición política dejaron morir de hambre allí a un conde pisano y a sus hijos.
 
 ## Cómo llegar
 
@@ -53,15 +53,15 @@ Si llegas en ese horario, es probable que tengas la estatua de Cosme y la fachad
 
 ## Qué comer y ver cerca
 
-Cafés y pequeños bares bordean la plaza: un buen lugar para sentarse con un espresso y simplemente contemplar la arquitectura, en lugar de pasar de largo. El ambiente universitario mantiene las calles de alrededor genuinamente locales: aparcabicis, librerías de segunda mano, estudiantes que cruzan la plaza con mochilas en lugar de cámaras.
+Cafés y pequeños bares bordean la plaza. Es un buen lugar para sentarte con un espresso y contemplar la arquitectura. El ambiente universitario mantiene las calles de alrededor genuinamente locales: aparcabicis, librerías de segunda mano, estudiantes que cruzan la plaza con mochilas en lugar de cámaras.
 
 Desde aquí, es fácil llegar al Jardín Botánico (uno de los más antiguos de Europa) o volver hacia el río por Via Ulisse Dini, pasando junto a pequeñas trattorias que sirven clásicos pisanos como la *cecina* y la *pasta al pesto*, la versión pisana sin albahaca, elaborada con una mezcla distinta de hierbas.
 
 ## Cómo visitarla como un local
 
-Evita por completo los grupos con guía ajustando tu visita a la franja tranquila de primera hora de la mañana: las 7 de la mañana entre semana es tu mejor opción para fotos sin desconocidos de por medio.
+Ve a primera hora de la mañana para evitar los grupos con guía. Si quieres hacer fotos sin que aparezcan desconocidos en el encuadre, procura ir a las 7 de la mañana entre semana.
 
-Al tratarse de una plaza y no de una atracción de pago, no hay nada que reservar ni entradas que comprar para acceder a ella; simplemente entra caminando. Si quieres ver el interior del Palazzo della Carovana o de la iglesia, consulta los horarios de visita vigentes en el lugar, ya que funcionan de forma independiente a la plaza y no están abiertos las 24 horas.
+Al tratarse de una plaza y no de una atracción de pago, no hay nada que reservar ni entradas que comprar para acceder a ella; simplemente entra caminando. Las visitas al interior del Palazzo della Carovana se hacen en grupos acompañados y en horarios establecidos. Cada adulto debe reservar individualmente en línea. En el caso de los menores, un adulto debe hacer la reserva por ellos y acompañarlos. Consulta por separado los horarios de visita de la iglesia.
 
 El pago apenas entra en juego aquí: no hay que comprar nada para acceder, solo si te sientas en un café, donde las tarjetas se aceptan ampliamente.
 

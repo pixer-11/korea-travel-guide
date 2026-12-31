@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tandil-cruce-tandilia
-srcHash: '46cb733b1445'
+srcHash: 'bb3f02ce5607'
 title: 'Cruce Tandilia: fechas, inscripción y sede (Tandil)'
 description: El Cruce Tandilia 2027 es la XVII edición de esta carrera de trail running en Tandil, provincia de Buenos Aires, y sus fechas son del 8 al 10 de enero de 2027.
-quickAnswer: El Cruce Tandilia 2027 es la XVII edición de esta carrera de trail running en Tandil, provincia de Buenos Aires, y sus fechas son del 8 al 10 de enero de 2027. El programa reúne el desafío Tandil Vertical y las distancias de 8km, 15km, 30km y 50km. La inscripción y el cronograma de la carrera se publican en crucetandilia.com.ar.
+quickAnswer: El Cruce Tandilia 2027 es la XVII edición de esta carrera de trail running en Tandil, provincia de Buenos Aires, y sus fechas son del 8 al 10 de enero de 2027. El programa incluye el desafío Tandil Vertical el viernes, las carreras de 8km y 15km el sábado y las de 30km y 50km en dos etapas, el sábado y el domingo. La inscripción y el cronograma de la carrera se publican en crucetandilia.com.ar.
 faq:
   - q: ¿Cuándo es el Cruce Tandilia 2027?
     a: Las fechas de la XVII edición son del 8 al 10 de enero de 2027, en Tandil, provincia de Buenos Aires, Argentina.
   - q: ¿Qué distancias ofrece el Cruce Tandilia?
-    a: El programa de 2027 incluye el desafío Tandil Vertical y recorridos de trail de 8km, 15km, 30km y 50km.
+    a: Las distancias de trail son 8km, 15km, 30km y 50km. Las dos carreras más cortas son el sábado 9 de enero y las de 30km y 50km se dividen en dos etapas de igual distancia, una el sábado y otra el domingo. El desafío Tandil Vertical del viernes 8 de enero es exclusivo para corredores inscritos en alguna de esas distancias.
   - q: ¿Dónde puedo inscribirme y consultar el cronograma de la carrera?
     a: La inscripción, los precios y el cronograma se publican en el sitio oficial, crucetandilia.com.ar, en su página de inscripciones.
   - q: ¿Cómo se llega a Tandil desde Buenos Aires?
@@ -28,11 +28,11 @@ El Cruce Tandilia 2027 corresponde a la XVII edición del evento. Tras diecisiet
 
 Las fechas de la edición de 2027 son del 8 al 10 de enero de 2027. En esos tres días hay cinco modalidades de competición:
 
-- **Tandil Vertical**: un desafío breve y empinado, siempre cuesta arriba
-- **8km**: la distancia de iniciación al trail
-- **15km**: un paso intermedio para adentrarse en las sierras
-- **30km**: una larga jornada entre granito y pastizales
-- **50km**: el recorrido estrella, con longitud de ultra
+- **Tandil Vertical**: un desafío breve y empinado, siempre cuesta arriba, el viernes 8 de enero, solo para corredores inscritos en alguna de las distancias que figuran a continuación
+- **8km**: la distancia de iniciación al trail, el sábado 9 de enero
+- **15km**: un paso intermedio para adentrarse en las sierras, también el sábado
+- **30km**: dos etapas de 15km entre granito y pastizales, una el sábado y otra el domingo
+- **50km**: el recorrido estrella, en dos etapas de 25km, una el sábado y otra el domingo
 
 El cronograma día por día, los horarios de largada y la inscripción figuran en el sitio oficial de la organización, crucetandilia.com.ar, que incluye la página de *inscripciones*. Allí se publican también los precios de participación.
 
@@ -40,7 +40,7 @@ El cronograma día por día, los horarios de largada y la inscripción figuran e
 
 Las sierras rodean Tandil por el sur y el oeste. Como varios de sus cerros quedan a pocos minutos del centro, la ciudad resulta una base excepcionalmente cómoda para una carrera de montaña.
 
-En crucetandilia.com.ar se publican los puntos de largada y llegada, la información sobre la villa de la carrera y los mapas de cada recorrido. El terreno combina caminos de tierra, subidas rocosas y laderas abiertas. Enero es pleno verano en el hemisferio sur, por lo que hacia el mediodía el calor puede apretar en los largos tramos de granito descubierto. Por eso, quienes corren las distancias más largas suelen llevar más agua de la que cargarían en un recorrido a la sombra del bosque.
+En crucetandilia.com.ar se publican los puntos de largada y la información sobre la villa de la carrera. El terreno combina caminos de tierra, subidas rocosas y laderas abiertas. Enero es pleno verano en el hemisferio sur, por lo que hacia el mediodía el calor puede apretar en los largos tramos de granito descubierto. Por eso, quienes corren las distancias más largas suelen llevar más agua de la que cargarían en un recorrido a la sombra del bosque.
 
 ## Cómo llegar a Tandil
 
@@ -52,13 +52,13 @@ Ya en la ciudad, el centro se recorre a pie y se organiza en torno a la Plaza In
 
 En Tandil se vive con horarios argentinos, y eso condiciona todo lo que rodea a la competición.
 
-- **Se cena tarde.** Los restaurantes se llenan después de las 9pm, un detalle importante si se quiere dormir temprano antes de una largada al amanecer. Muchos corredores comen en su cabaña o compran algo en una fiambrería.
+- **Se cena tarde.** Los restaurantes se llenan después de las 9pm, un detalle importante si se quiere acostarse temprano antes de una etapa de la carrera. Muchos corredores comen en su cabaña o compran algo en una fiambrería.
 - **Los comercios hacen una pausa por la tarde.** Buena parte de los negocios pequeños cierra durante un largo descanso al mediodía y vuelve a abrir hasta la noche.
 - **Pagos:** lo habitual es pagar en efectivo en pesos, por transferencia bancaria o con la aplicación Mercado Pago; los comercios pequeños no siempre aceptan tarjetas extranjeras.
 - **El mate se comparte.** Si en la llegada alguien le pasa el mate, tómelo entero y devuélvalo. Diga *gracias* solo cuando ya no quiera más.
 - **Aliento:** el público grita *¡Vamos!* y *¡Dale!* a todos los corredores, no solo a los que van en cabeza.
 
-Al retirar el kit, unas pocas palabras clave resultan muy útiles: el *dorsal* es el número que se lleva en el pecho, la *largada* es la salida y la *llegada*, la meta.
+El retiro del kit es en Posta Natural Resort, Bulewski 2550, y los corredores necesitan un certificado de aptitud física (*apto médico*) para recibir el dorsal. Allí, saber un poco de español resulta muy útil: el *dorsal* es el número que se lleva en el pecho, la *largada* es la salida y la *llegada*, la meta.
 
 ## Antes y después de correr
 

@@ -37,7 +37,7 @@ tags:
 quickAnswer: The Dubai Tennis Championships (WTA) dates are February 14-20, 2027, and the venue is the Dubai Duty Free Tennis Stadium in Al Garhoud, Dubai, with tickets and the order of play published on dubaidutyfreetennischampionships.com. This is the WTA 1000 women's week of the Dubai Duty Free Tennis Championships, with a draw of top international players including East Asian stars. The stadium sits close to Dubai International Airport, and most fans get there by taxi.
 faq:
   - q: When is the Dubai Tennis Championships (WTA) in 2027?
-    a: The women's WTA 1000 week of the Dubai Duty Free Tennis Championships covers February 14-20, 2027, and the final is on February 20. The men's ATP event at the same venue traditionally follows straight after.
+    a: The WTA 1000 main draw runs from February 14 to 20, 2027, with the finals on February 20. Women's qualifying is on February 12 and 13 and requires a registration day pass. Men's qualifying at the same venue starts on the morning of February 20.
   - q: Where is the tournament played and how do I get there?
     a: The venue is the Dubai Duty Free Tennis Stadium at the Aviation Club in Al Garhoud, close to Dubai International Airport and beside the Irish Village. Most fans take a taxi or ride-hail car and ask for the Aviation Club or the Irish Village. The tournament's site gives the public transport route.
   - q: Where are tickets and the order of play published?
@@ -48,21 +48,22 @@ faq:
     a: The Irish Village is right next to the stadium and is the traditional spot for fans between and after matches. Dubai Creek, the abra boats and the Deira souks are a short taxi ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A week of women's tennis in Garhoud
 
-This is tennis at close range. The Dubai Duty Free Tennis Stadium is a compact bowl. It is far smaller than a Grand Slam show court, so the upper rows still feel near the baseline. You hear the ball off the strings and the squeak of shoes on the hard court.
+This is tennis at close range. The Dubai Duty Free Tennis Stadium is a compact bowl. It is far smaller than a Grand Slam show court, so the upper rows still feel near the baseline. The Upper Grandstand has no lift or step-free access. You hear the ball off the strings and the squeak of shoes on the hard court.
 
 The women's event is the WTA 1000 week of the Dubai Duty Free Tennis Championships. Dubai Duty Free organises it, and the airport retailer's name is on the tournament, the stadium and the scoreboards. Women's tennis has been played here since the early 2000s. In that time the honour roll has collected Grand Slam champions, and the draw pulls in top international players, East Asian stars among them.
 
 ## How the 2027 week is laid out
 
-The dates for this edition are February 14-20, 2027. The programme covers seven days, and the final is on February 20. In the women's week the main draw is cut down from a full field to a single champion.
+The main draw covers seven days, February 14 to 20, 2027, with finals sessions provisionally scheduled for 4:30pm and 7pm on February 20. Qualifying is at 10am on February 12 and 13 and requires a registration day pass. In the women's week the main draw is cut down from a full field to a single champion.
 
-The early days are the busiest on court. Several matches run across the show court and the smaller outside courts at once, so you can wander between them. By the quarter-finals everything is on the stadium court. The atmosphere tightens as the seats fill around the few matches left.
+The early days are the busiest on court. Several matches run across the show court and the smaller outside courts at once. A Court 1 ticket does not include access to Centre Court. On quarter-final day, February 18, entry to Court 1 is free, subject to capacity. The atmosphere tightens as the seats fill around the few matches left.
 
-The men's ATP event shares the venue and traditionally follows straight after the women's week. If you want both tours, look at the dates that follow. The organiser publishes the full schedule, venue details and ticket links on dubaidutyfreetennischampionships.com.
+The men's ATP event shares the venue, with qualifying starting on the morning of the women's finals. If you want both tours, the two overlap on February 20. The organiser publishes the full schedule, venue details and ticket links on dubaidutyfreetennischampionships.com.
 
 ## The stadium beside the Irish Village
 
@@ -100,12 +101,12 @@ Tennis has firm crowd rules, and a small stadium makes every lapse visible. Here
 - **Dress for two temperatures.** February afternoons in Dubai are usually around 24°C (75°F) with strong sun. Evenings can drop to the mid-teens Celsius (around 60°F), and the open stadium feels cool after dark.
 - **Bring sun protection for day sessions.** Some stands catch full sun for much of the afternoon.
 
-Tickets are issued through the official site, and fans typically keep them on their phones. Card and mobile payment are standard across Dubai, including at food outlets around the venue. Tipping in Dubai is customary but modest. Around a tenth on a sit-down bill is the common habit, and rounding up a taxi fare is normal.
+Mobile or PDF tickets are exchanged for a wristband at the stadium gate. Card and mobile payment are standard across Dubai, including at food outlets around the venue. Tipping in Dubai is customary but modest. Around a tenth on a sit-down bill is the common habit, and rounding up a taxi fare is normal.
 
 ## Tickets and where the schedule lives
 
 Dubai Duty Free sells tickets for the women's week on dubaidutyfreetennischampionships.com. The same site carries the session structure, the daily order of play and the visitor information. Prices differ by session and seat, and they are posted there alongside each session.
 
-Early-round sessions are where you get the most tennis for your time. You can watch a match on the stadium court, then drift outside to catch a seeded player on a side court. Semi-final and final days have fewer matches but bigger names. These are the sessions regulars usually pick when they can only come once.
+Early-round sessions are where you get the most tennis for your time. You can watch a match on the stadium court, then drift outside to a side court. A Court 1 ticket on its own does not cover the stadium court. Semi-final and final days have fewer matches but bigger names. These are the sessions regulars usually pick when they can only come once.
 
 A full day session, with a break at the Irish Village between matches, makes an easy half day to a full day. Many visitors combine one session with a morning on the Creek or in Deira. Garhoud's location keeps the travel time between them short.

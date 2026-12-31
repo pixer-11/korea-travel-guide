@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: inglewood-super-bowl-lxi
-srcHash: '9d74bb02a4f6'
+srcHash: 'd108e2c02d04'
 title: 'Super Bowl LXI: fechas, entradas y sede (Inglewood)'
 description: El Super Bowl LXI, el partido por el campeonato de la NFL, tiene como fecha el 14 de febrero de 2027 y como sede el SoFi Stadium de Inglewood (California). Es el segundo Super Bowl que acoge el SoFi.
 quickAnswer: El Super Bowl LXI es el partido por el campeonato de la NFL, con fecha el 14 de febrero de 2027 y sede en el SoFi Stadium de Inglewood (California). Es el segundo Super Bowl que acoge el SoFi. La National Football League publica en nfl.com el calendario y los enlaces oficiales para comprar entradas.
 faq:
   - q: ¿Cuándo y dónde es el Super Bowl LXI?
-    a: La fecha es el domingo 14 de febrero de 2027, y la sede, el SoFi Stadium de Inglewood (California). Es el segundo Super Bowl del estadio, tras el Super Bowl LVI de febrero de 2022.
+    a: La fecha es el domingo 14 de febrero de 2027, y la sede, el SoFi Stadium de Inglewood (California). La apertura del recinto del estadio es a las 11:30 y la patada inicial, a las 15:30, en ambos casos en horario del Pacífico. Es el segundo Super Bowl del estadio, tras el Super Bowl LVI de febrero de 2022.
   - q: ¿Dónde se venden las entradas oficiales del Super Bowl LXI?
     a: En nfl.com, la National Football League indica sus canales oficiales de venta y reventa. Las entradas son digitales, y comprar por los canales de la liga es la forma habitual de que los aficionados eviten las falsificaciones que aparecen cada año.
   - q: ¿Cómo llegan los aficionados al SoFi Stadium sin coche?
-    a: Muchos aficionados van en el tren de Metro. La línea K para en la estación Downtown Inglewood y la línea C da servicio a Hawthorne/Lennox; en las jornadas de grandes eventos, unos autobuses lanzadera suelen unir las estaciones cercanas con el estadio. Los vehículos con conductor por aplicación utilizan zonas de recogida designadas.
+    a: Muchos aficionados van en el tren de Metro. Las líneas C y K paran en LAX/Metro Transit Center, desde donde sale el SoFi Stadium Express, en la dársena 8 (Bus Bay 8). Los vehículos con conductor por aplicación utilizan zonas de recogida designadas.
   - q: ¿Qué se puede llevar al SoFi Stadium?
     a: En los partidos de la NFL rige la política de bolsa transparente, por lo que no se permiten mochilas, y las entradas se escanean desde el teléfono. El recinto no acepta efectivo, así que la comida y la bebida se pagan con tarjeta o con monedero digital.
   - q: ¿Qué hay cerca del SoFi Stadium en Inglewood?
@@ -48,7 +48,7 @@ Cada año aparecen entradas falsas para el Super Bowl. Quienes compran por los c
 
 Las normas del SoFi para los partidos de la NFL marcan el tono en la entrada, y en el Super Bowl la seguridad es aún más estricta. Esto es lo que los aficionados suelen llevar y lo que pueden esperar:
 
-- **Entradas digitales** en el teléfono, que se escanean en la puerta. Conviene tener la batería cargada.
+- **Entradas digitales** en el teléfono, que se escanean en la puerta. Todo el mundo necesita entrada, incluidos los bebés. Conviene tener la batería cargada.
 - **Una bolsa transparente** que respete los límites de tamaño de la NFL, o un bolso de mano pequeño. No se admiten mochilas.
 - **Una tarjeta o un monedero digital en el teléfono.** El SoFi no acepta efectivo, así que en los puestos de comida y bebida se paga con tarjeta o por móvil.
 - **Varias capas de ropa.** En febrero, las noches de Inglewood refrescan al oscurecer, y los laterales abiertos del estadio dejan pasar la brisa.
@@ -61,11 +61,11 @@ El estadio está a unos 5 km al este del LAX, tan cerca que muchos visitantes ll
 
 La mayoría de los aficionados opta por alguna de estas vías:
 
-- **Tren de Metro.** La línea K para en la estación Downtown Inglewood, y la línea C da servicio a Hawthorne/Lennox. En las jornadas de grandes eventos, unos autobuses lanzadera suelen unir el estadio con las estaciones cercanas.
+- **Tren de Metro.** Las líneas C y K paran en LAX/Metro Transit Center, y el SoFi Stadium Express sale de la dársena 8 (Bus Bay 8) de esa estación.
 - **Vehículos con conductor por aplicación.** La recogida y el descenso de pasajeros solo se permiten en zonas designadas, y la espera al terminar el partido es larga.
 - **Coche propio.** Para aparcar en el Super Bowl normalmente se necesita un pase comprado por adelantado, y en los aparcamientos no se deja entrar a quien no lo tenga.
 
-Al acabar el partido, todo el público sale a la vez. Muchos aficionados se quedan un rato en la plaza o en algún bar antes de dirigirse a los trenes.
+Al acabar el partido, todo el público sale a la vez. El servicio de lanzaderas de vuelta funciona durante los 90 minutos posteriores al partido o hasta que hayan subido todos los aficionados que estén esperando.
 
 ## Inglewood más allá de la zona de anotación
 

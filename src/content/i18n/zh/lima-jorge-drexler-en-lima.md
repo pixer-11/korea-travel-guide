@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: lima-jorge-drexler-en-lima
-srcHash: 'f30aa2029857'
+srcHash: 'd61a76a17ae3'
 title: 豪尔赫·德雷克斯勒利马演唱会：日期、门票与场地（利马）
 description: 豪尔赫·德雷克斯勒利马演唱会（Jorge Drexler en Lima）的日期为2027年2月12日（星期五），场地是利马市中心的博览会公园露天剧场（Anfiteatro del Parque de la Exposición）。
-quickAnswer: 豪尔赫·德雷克斯勒利马演唱会（Jorge Drexler en Lima）的日期为2027年2月12日（星期五），场地是利马市中心的博览会公园露天剧场（Anfiteatro del Parque de la Exposición）。剧场为露天设计，位于公园内部，夹在哥伦布大道（Paseo Colón）与快速路（Vía Expresa）之间，从利马快速公交（Metropolitano）国家体育场站（Estadio Nacional）步行过去不远。票档和票价以主办方售票页面公布的为准，本文不作列出。
+quickAnswer: 豪尔赫·德雷克斯勒利马演唱会（Jorge Drexler en Lima）的日期为2027年2月12日（星期五），场地是利马市中心的博览会公园露天剧场（Anfiteatro del Parque de la Exposición）。剧场为露天设计，位于公园内部，夹在哥伦布大道（Paseo Colón）与快速路（Vía Expresa）之间，从利马快速公交（Metropolitano）国家体育场站（Estadio Nacional）步行过去不远。开演时间为晚上8点，门票仅通过Ticketmaster发售。
 faq:
   - q: 豪尔赫·德雷克斯勒的利马演唱会在什么时间、什么地点举行？
-    a: 演出日期为2027年2月12日（星期五），场地是利马市中心的博览会公园露天剧场（Anfiteatro del Parque de la Exposición），地处利马老城区（Cercado）与圣贝亚特丽斯（Santa Beatriz）交界处。
+    a: 开演时间为2027年2月12日（星期五）晚上8点，场地是利马市中心的博览会公园露天剧场（Anfiteatro del Parque de la Exposición），地处利马老城区（Cercado）与圣贝亚特丽斯（Santa Beatriz）交界处。
   - q: 去博览会公园最方便的方式是什么？
     a: 可乘利马快速公交（Metropolitano）到国家体育场站（Estadio Nacional），下车后步行不远即到。从米拉弗洛雷斯（Miraflores）或巴兰科（Barranco）出发，路况通畅时经快速路（Vía Expresa）开车约需20–30分钟，但周五晚上通常会慢得多。
   - q: 场地是室内还是室外？
@@ -22,11 +22,11 @@ faq:
 
 豪尔赫·德雷克斯勒（Jorge Drexler）走上音乐道路之前，曾在蒙得维的亚接受耳鼻喉科医生的专业训练。2005年，他凭电影《摩托日记》中的歌曲《河的对岸》（Al otro lado del río）摘得奥斯卡最佳原创歌曲奖，成为乌拉圭历史上第一位奥斯卡得主。
 
-他的歌爱玩文字游戏，常融入科学意象，吉他声也总是轻柔克制，可放到万人现场同样极具感染力。2022年的专辑《墨与时光》（Tinta y tiempo）为他赢得拉丁格莱美年度专辑。利马的歌迷对他的作品如数家珍，从《Todo se transforma》《Movimiento》，到《Universos paralelos》以及与C. Tangana合作的《Tocarte》，都能张口就唱。不过曲目安排由艺人自己决定，以上歌曲都不保证会出现在演出中。
+他的歌爱玩文字游戏，常融入科学意象，吉他声也总是轻柔克制，可放到万人现场同样极具感染力。他在2022年发行了专辑《墨与时光》（Tinta y tiempo）。利马的歌迷对他的作品如数家珍，从《Todo se transforma》《Movimiento》，到《Universos paralelos》以及与C. Tangana合作的《Tocarte》，都能张口就唱。不过曲目安排由艺人自己决定，以上歌曲都不保证会出现在演出中。
 
 ## 2027年2月12日，相约露天剧场
 
-利马站的演出日期为2027年2月12日（星期五），场地是博览会公园露天剧场（Anfiteatro del Parque de la Exposición）。这座阶梯式看台环绕的露天剧场，坐落在利马历史最悠久的公园之一里。
+利马站的开演时间为2027年2月12日（星期五）晚上8点。门票仅通过Ticketmaster线上渠道及其服务中心发售。儿童须年满8岁，持有门票，并由负责照看的成年人陪同。场地是博览会公园露天剧场（Anfiteatro del Parque de la Exposición）。这座阶梯式看台环绕的露天剧场，坐落在利马历史最悠久的公园之一里。
 
 公园当年是为1872年利马国际博览会而建。园中那座铸铁时代风格的博览会宫（Palacio de la Exposición），如今是利马艺术博物馆（MALI）的所在地。走进园门，还能看到：
 

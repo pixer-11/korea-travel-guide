@@ -43,40 +43,41 @@ faq:
   - q: When is the best time to visit Bodbe to avoid crowds?
     a: It is a very popular pilgrimage and tour stop. Arriving right at opening on a weekday usually beats the tour groups. Hours are 10am–6pm, but they can change on feast days, so check before going.
   - q: Is there a dress code?
-    a: Yes, and it is enforced. Women need a head covering and a knee-length or longer skirt; wraps are usually available at the entrance. Men should wear long trousers and remove hats inside the church.
+    a: Yes, the convent asks visitors to dress modestly. Women should wear a knee-length or longer skirt, and a head covering is recommended when entering sacred spaces. Wraps are usually available at the entrance. Men should wear long trousers and remove hats inside the church.
   - q: How long should I spend there?
     a: 'Allow 1–2 hours: around 30 minutes for the church and gardens, plus 40 minutes or more for the steep stairway down to St. Nino''s spring and back up.'
   - q: Can you bathe at St. Nino's spring?
-    a: Many pilgrims do, in a small bathhouse at the bottom of the stairway. Bathing shirts are sold on site. Expect a queue at busy times.
+    a: Many pilgrims do, in a small bathhouse at the bottom of the stairway, from 10am to 5pm daily. You must change into a baptismal robe, and communal robes are available. Expect a queue at busy times.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A nun's garden above the Alazani Valley
 
 The road out of Sighnaghi drops south through cypresses and ends at a stone gateway. Inside, paths cut through clipped hedges and flowerbeds toward a low stone church and a separate bell tower. This is a working convent, and the nuns keep the grounds that way.
 
-The site dates back to the 9th century. Its real draw is far older: St. Nino, the woman credited with converting Georgia to Christianity in the 4th century, is buried in the church. Most of what you see now was rebuilt in later centuries.
+The convent was founded in the first half of the 4th century. Its real draw is the grave of St. Nino, the woman credited with converting Georgia to Christianity in the 4th century, who is buried in the church. Most of what you see now was rebuilt in later centuries.
 
 ## Inside the church and down to the spring
 
-The church is small and dim, lit by candles and hung with icons. St. Nino's tomb lies in a side chapel on the right, and pilgrims queue quietly to kneel and touch it. Photography inside is generally not welcome, so put the phone away at the door.
+The church is small and dim, lit by candles and hung with icons. St. Nino's tomb lies in a side chapel on the right, and pilgrims queue quietly to kneel and touch it. Photography and video recording are prohibited inside the churches, so put the phone away at the door.
 
 Outside, the terrace looks straight across the Alazani Valley to the Greater Caucasus. On a clear day the snow line is sharp, and cloud often hides it by afternoon.
 
 Then there is the spring:
 
 - A signed stone stairway leads steeply downhill from the grounds to St. Nino's spring, a small chapel above a holy well.
-- Many Georgians bathe there in a simple wooden bathhouse. Bathing shirts are sold on site, and the queue can be long.
+- Many Georgians bathe there in a simple wooden bathhouse, open for immersion from 10am to 5pm daily. You must change into a baptismal robe. Communal robes are available, and the queue can be long.
 - The climb back up is the hard part. Give yourself 40 minutes or more for the round trip, and bring water in summer.
 
 ## Dress code and conduct at Bodbe
 
-The rules are enforced at the gate, not just suggested.
+The convent asks visitors to dress modestly.
 
-- **Women:** cover your head and wear a skirt below the knee. Wraps and scarves usually hang near the entrance for visitors who arrive unprepared.
+- **Women.** Wear a knee-length or longer skirt. A head covering is recommended when entering sacred spaces. Wraps and scarves usually hang near the entrance for visitors who arrive unprepared.
 - **Men:** long trousers, no sleeveless tops, and take off your hat inside the church.
-- **Inside:** speak quietly, do not turn your back to the altar for photos, and step aside for worshippers at the tomb.
+- **Inside.** Speak quietly, leave your camera and phone tucked away, and step aside for worshippers at the tomb.
 - **Candles:** thin beeswax candles are sold by the entrance. Light one from an existing flame and set it in the sand tray.
 
 Georgians call it Bodbis Monasteri, or simply Bodbe. A soft *gamarjobat* (hello) to the nuns goes a long way. If a service is running, stand at the back and keep still. Weekends bring large family groups and church tours. Turning up when the gates open on a weekday usually gives you the tomb with only a short wait.

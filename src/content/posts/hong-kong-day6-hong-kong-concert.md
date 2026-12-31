@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: false
 eventVenue: AsiaWorld-Expo, Hall 3
 eventPerformer:
-  name: DAY6
-  kind: group
+  name: Young K
+  kind: person
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Even_of_day.png

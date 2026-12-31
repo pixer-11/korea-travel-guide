@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: phoenix-nba-all-star-game-2027
-srcHash: '1fd97d8729b0'
+srcHash: '7f3424039f3f'
 title: 'Juego de las Estrellas de la NBA 2027 en Phoenix: fechas, entradas y sede'
 description: El Fin de Semana de las Estrellas de la NBA 2027 en Phoenix abarca del 19 al 21 de febrero de 2027. El 76.º Juego de las Estrellas es el domingo 21 de febrero, en el Mortgage Matchup Center del centro de Phoenix.
 quickAnswer: El Fin de Semana de las Estrellas de la NBA 2027 en Phoenix abarca del 19 al 21 de febrero de 2027. El 76.º Juego de las Estrellas es el domingo 21 de febrero, en el Mortgage Matchup Center del centro de Phoenix. La National Basketball Association publica en nba.com las entradas, el programa completo del fin de semana y los detalles de cada evento. La mayoría de los visitantes se aloja en el centro o cerca del tren ligero de Valley Metro, que tiene paradas a pocos minutos a pie del pabellón.
 faq:
   - q: ¿Cuándo es el Juego de las Estrellas de la NBA 2027 en Phoenix?
-    a: Las fechas del Fin de Semana de las Estrellas son del 19 al 21 de febrero de 2027. El 76.º Juego de las Estrellas de la NBA es el domingo 21 de febrero.
+    a: Las fechas del Fin de Semana de las Estrellas son del 19 al 21 de febrero de 2027. El 76.º Juego de las Estrellas de la NBA es el domingo 21 de febrero a las 18:00, hora de Phoenix.
   - q: ¿Dónde está la sede?
     a: El partido se juega en el Mortgage Matchup Center, situado en 201 East Jefferson Street, en el centro de Phoenix. Es el pabellón de los Phoenix Suns y se encuentra un par de manzanas al oeste del Chase Field.
   - q: ¿Dónde se publican las entradas y el programa?
-    a: La National Basketball Association publica en nba.com el programa del fin de semana y los enlaces a sus vendedores autorizados de entradas. Los precios figuran allí, no en esta página.
+    a: La National Basketball Association publica en nba.com el programa del fin de semana y los enlaces a sus vendedores autorizados de entradas. Los precios de las entradas figuran en nba.com.
   - q: ¿Cómo se llega al pabellón desde el aeropuerto?
     a: Desde el aeropuerto Phoenix Sky Harbor, el PHX Sky Train enlaza con Valley Metro Rail en la estación 44th Street/Washington. Tome el tren hacia el oeste hasta 3rd Street/Washington, a poca distancia a pie del pabellón, y para volver hacia el este suba en 3rd Street/Jefferson.
   - q: ¿Qué tiempo hace en Phoenix en febrero?
@@ -32,9 +32,9 @@ El formato del Juego de las Estrellas ocupa todo un fin de semana largo. El part
 
 Tradicionalmente, el fin de semana se reparte así:
 
-- **Viernes:** la exhibición de jóvenes promesas y el partido de famosos, una velada más distendida y con mucho bullicio en las gradas
-- **Sábado:** las pruebas de habilidad, el concurso de triples y el concurso de mates, que muchos aficionados valoran incluso más que el propio partido
-- **Domingo:** el Juego de las Estrellas, con las figuras de la liga elegidas por votación o por selección
+- **Viernes:** el Celebrity Game a las 17:00 en el Phoenix Convention Center y el Rising Stars a las 19:00 en el Mortgage Matchup Center, ambos en horario de Phoenix
+- **Sábado:** el HBCU Classic a las 12:00 del mediodía, hora de Phoenix, en el Phoenix Convention Center, además de las pruebas de habilidad, el concurso de triples y el concurso de mates, que muchos aficionados valoran incluso más que el propio partido
+- **Domingo:** el Juego de las Estrellas a las 18:00, hora de Phoenix, en el Mortgage Matchup Center, con las figuras de la liga elegidas por votación o por selección
 
 En los últimos años la liga ha ido modificando los formatos, por lo que el orden exacto de cada noche figura en nba.com. Durante los tres días, las manzanas del centro que rodean el pabellón suelen llenarse de actividades para aficionados, sesiones de firmas y acciones de los patrocinadores.
 
@@ -69,9 +69,9 @@ La mayoría de los visitantes plantea el fin de semana como un evento en el cent
 Algunas costumbres hacen que los tres días transcurran con más fluidez:
 
 - **Entradas por canales oficiales.** La NBA indica en nba.com cuáles son los vendedores autorizados. Como las estafas de reventa abundan en torno a los grandes eventos, los aficionados con experiencia se ciñen a esos enlaces.
-- **Bolsos pequeños.** Los pabellones de la NBA aplican normas sobre bolsas transparentes y de tamaño reducido, de modo que casi todos los aficionados llegan solo con el móvil, la cartera y una chaqueta.
+- **Bolsos pequeños.** El Mortgage Matchup Center admite bolsos de mano pequeños y bandoleras, pero prohíbe las mochilas de tamaño normal.
 - **Pago digital.** Las entradas van en el teléfono y en los puestos de comida y bebida de los pabellones de la liga apenas se acepta efectivo, así que importa más llevar el móvil cargado que dinero en metálico.
-- **Ritmo pausado.** El domingo es el día de mayor afluencia, y muchos visitantes pasan la tarde del sábado en las zonas gratuitas para aficionados antes de los concursos de la noche.
+- **Ritmo pausado.** El domingo es el día de mayor afluencia, y muchos visitantes pasan la tarde del sábado en el centro de la ciudad antes de los concursos de la noche.
 
 En cuanto a las propinas, rige la costumbre estadounidense habitual: los camareros de barra y de mesa esperan una propina además del importe de la cuenta, y los datáfonos suelen pedirla automáticamente.
 

@@ -1,6 +1,6 @@
 ---
 title: 'German Hygiene Museum: Dresden Travel Guide (4.5★)'
-description: The German Hygiene Museum stands on Lingnerplatz in Dresden-Altstadt, beside the Großer Garten, and opens Tuesday to Sunday from 10am to 5pm. 4.5★ (10,321 reviews). What visitors say, hours, and tips.
+description: The German Hygiene Museum stands on Lingnerplatz in Dresden-Altstadt, beside the Großer Garten, and opens Wednesday to Sunday, 10am to 5pm. 4.5★ (10,321 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: attraction
@@ -19,62 +19,41 @@ gallery: []
 place:
   id: ChIJI6TiDFnPCUcRqtdIbtUIINs
   name: German Hygiene Museum
-  address: 'Lingnerpl. 1, 01069 Dresden-Altstadt, Germany'
+  address: Lingnerpl. 1, 01069 Dresden-Altstadt, Germany
   rating: 4.5
   userRatingsTotal: 10321
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15789630006332282794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15789630006332282794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.0442685
   lng: 13.747303299999999
   phone: +49 351 4846400
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 10:00 AM – 5:00 PM'
-    - 'Sunday: 10:00 AM – 5:00 PM'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 10:00 AM – 5:00 PM'
+    - 'Thursday: 10:00 AM – 5:00 PM'
+    - 'Friday: 10:00 AM – 5:00 PM'
+    - 'Saturday: 10:00 AM – 5:00 PM'
+    - 'Sunday: 10:00 AM – 5:00 PM'
+  hoursSource: https://www.dhmd.de/besuch/zeiten-preise
 tags:
   - dresden
   - museum
-quickAnswer: >-
-  The German Hygiene Museum stands on Lingnerplatz in Dresden-Altstadt, beside
-  the Großer Garten, and opens Tuesday to Sunday from 10am to 5pm. It is closed
-  on Mondays. Give it two to three hours for the permanent exhibition, the glass
-  Transparent Man and the children's section, and arrive near 10am on a weekday,
-  which usually gets you in ahead of the families.
+quickAnswer: The German Hygiene Museum stands on Lingnerplatz in Dresden-Altstadt, beside the Großer Garten, and opens Wednesday to Sunday, 10am to 5pm. It normally closes on Mondays and Tuesdays. Give it two to three hours for the permanent exhibition, the two Transparent Women and the children's section, and arrive near 10am from Wednesday to Friday, which usually gets you in ahead of the families.
 faq:
   - q: When is the German Hygiene Museum open?
-    a: >-
-      Tuesday to Sunday, 10am to 5pm. It is closed every Monday, so plan your
-      Dresden days around that.
+    a: The museum opens Wednesday to Sunday from 10am to 5pm. It normally opens at the same times on public holidays, including Mondays, but closes on 1 January, 24 December and 25 December. Ticket sales end at 4:30pm.
   - q: How long do I need at the German Hygiene Museum?
-    a: >-
-      Allow two to three hours for the permanent exhibition 'Adventure Human'
-      and the Transparent Man. Add more time if you visit the children's section
-      or a temporary exhibition. Arrive by early afternoon so you are not rushed
-      by the 5pm closing.
+    a: Allow two to three hours for the permanent exhibition 'Adventure Human' and the two Transparent Women. Allow two to three hours including the children's section, and add more time for a temporary exhibition. Arrive by early afternoon so you are not rushed by the 5pm closing.
   - q: Is the German Hygiene Museum good for children?
-    a: >-
-      Yes. It has a dedicated Children's Museum themed on the five senses, with
-      hands-on stations. Note that the sexuality room in the main exhibition is
-      explicit, so look ahead with younger kids.
+    a: Yes. It has a dedicated Children's Museum themed on the five senses, with hands-on stations. Children under ten must visit the exhibitions with an adult. Note that the sexuality room in the main exhibition is explicit, so look ahead with younger kids.
   - q: How do I get to the German Hygiene Museum from Dresden's old town?
-    a: >-
-      It is at Lingnerplatz 1, a walk of roughly a quarter of an hour southeast
-      from the Frauenkirche or Altmarkt. Dresden Hauptbahnhof is also within
-      walking distance. There is a tram stop called 'Deutsches Hygiene-Museum';
-      check the DVB planner for current lines.
+    a: It is at Lingnerplatz 1, a walk of roughly a quarter of an hour southeast from the Frauenkirche or Altmarkt. Dresden Hauptbahnhof is also within walking distance. There is a tram stop called 'Deutsches Hygiene-Museum'; check the DVB planner for current lines.
   - q: What is near the German Hygiene Museum?
-    a: >-
-      The Großer Garten, Dresden's largest park, begins right behind the museum
-      and has the Baroque Palais at its centre. The Altmarkt, Rathaus and
-      Frauenkirche are a short walk northwest.
+    a: The Großer Garten, Dresden's largest park, begins right behind the museum and has the Baroque Palais at its centre. The Altmarkt, Rathaus and Frauenkirche are a short walk northwest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2026-12-31'
 ---
 
 ## A museum about you
@@ -83,15 +62,15 @@ This museum's subject is the visitor's own body. The permanent exhibition is bui
 
 Its home is a long, pale 1930 building by the architect Wilhelm Kreis on Lingnerplatz. It looks like a government ministry and holds displays on digestion, sex, ageing and death. That contrast is part of the appeal. The building also has a darker past, and the museum tells that history openly, which most science museums never have to do.
 
-It is one of Dresden's most-reviewed museums and consistently well rated. Expect company, especially on weekends and during school holidays.
+ Expect company, especially on weekends and during school holidays.
 
-## The Transparent Man
+## The transparent figures
 
-The museum's best-known exhibit is a life-size human figure you can see straight through. The Transparent Man (*Der Gläserne Mensch*) was first shown here in 1930. His skin is a clear shell, and inside it the skeleton, organs, nerves and blood vessels are laid out in their real positions.
+The museum's best-known exhibits are life-size human figures you can see straight through. The Transparent Man (*Der Gläserne Mensch*) was first shown here in 1930. His skin is a clear shell, and inside it the skeleton, organs, nerves and blood vessels are laid out in their real positions.
 
-He became an export product. The museum built further transparent figures, including a Transparent Woman, and sent them to exhibitions around the world. For decades they shaped how ordinary people pictured their insides. The figure in Dresden is a design object as much as a medical model, and it still pulls a crowd.
+He became an export product. The museum built further transparent figures, including a Transparent Woman, and sent them to exhibitions around the world. For decades they shaped how ordinary people pictured their insides. The figures in Dresden are design objects as much as medical models, and they still pull a crowd.
 
-You will find him inside the permanent exhibition. Many visitors photograph him and walk on. Stay a few minutes and look at how the circulatory system is threaded through the body. That detail is what made the figure famous.
+You will find two Transparent Women inside the permanent exhibition, including one from 1936. Many visitors photograph them and walk on. Stay a few minutes and look at how the circulatory system is threaded through the body. That detail is what made the figure famous.
 
 ## Walking through "Adventure Human"
 
@@ -113,7 +92,7 @@ The museum also runs large temporary exhibitions alongside the permanent rooms. 
 
 The kids' section is the Children's Museum, themed around the five senses. It is built for touching. Children test sight, hearing, smell, taste and touch at hands-on stations, and nobody asks them to stand back from a display case.
 
-It works best for roughly primary-school ages. Older children often prefer the main exhibition. A family can split up easily: one adult stays with the younger ones among the senses while the other goes through *Abenteuer Mensch*, then you swap.
+It works best for roughly primary-school ages. Children under ten must be accompanied by an adult in the exhibitions. Older children often prefer the main exhibition. A family can split up easily: one adult stays with the younger ones among the senses while the other goes through *Abenteuer Mensch*, then you swap.
 
 ## Built on mouthwash money
 
@@ -135,13 +114,13 @@ Use the German name when you ask for directions or search maps: *Deutsches Hygie
 
 ## Timing the doors and the Großer Garten
 
-The schedule is simple, but it catches people out. The museum is **closed every Monday**. From Tuesday to Sunday it opens from 10am to 5pm. If you only have a Monday in Dresden, plan this visit for another trip.
+The schedule is simple, but it catches people out. The museum is normally **closed on Mondays and Tuesdays**. From Wednesday to Sunday it opens from 10am to 5pm. Public holidays, including Mondays, normally have the same opening hours, except on 1 January, 24 December and 25 December, when the museum closes.
 
-Do not treat 5pm as an arrival deadline. With the permanent exhibition, the Transparent Man and the children's floor, you realistically need two to three hours. Arriving after about 2pm means rushing the later rooms. Arriving close to 10am gives you the full day, and an early start on a weekday usually beats the weekend family crowd.
+Do not treat 5pm as an arrival deadline. Ticket sales end at 4:30pm. With the permanent exhibition, the two Transparent Women and the children's floor, you realistically need two to three hours. Arriving after about 2pm means rushing the later rooms. Arriving close to 10am gives you the full day, and an early start from Wednesday to Friday usually beats the weekend family crowd.
 
 A few habits make the visit smoother:
 
-- **Leave big bags and coats at the entrance.** German museums generally expect this, and gallery staff will send you back if you bring a backpack in.
+- **Leave all bags, backpacks and coats at the entrance.** Even small bags are not allowed in the exhibition rooms.
 - **Ask about English material at the desk.** The exhibition is presented in German, and English support is available for international visitors.
 - **Check the current ticket prices on the official museum website or at the ticket desk.** Do the same for combined family tickets and special-exhibition entry before you set out.
 - **Keep your voice down in the heavier rooms.** The sections on death and on the museum's Nazi-era history are meant to be read slowly.

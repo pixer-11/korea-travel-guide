@@ -1,6 +1,6 @@
 ---
 title: 'Arashiyama: Kyoto Travel Guide (4.5★)'
-description: Arashiyama is Kyoto's riverside district in western Ukyo Ward, known for the Sagano bamboo grove, Tenryu-ji temple, Togetsukyo Bridge and the wild macaques of Iwatayama Monkey Park. 4.5★ (7,771 reviews). What visitors say, hours, and tips.
+description: Arashiyama in western Kyoto spans Ukyo and Nishikyo wards, known for the Sagano bamboo grove, Tenryu-ji temple, Togetsukyo Bridge and the wild macaques of Iwatayama Monkey Park. 4.5★ (7,771 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kyoto
 category: attraction
@@ -36,12 +36,7 @@ place:
 tags:
   - kyoto
   - night view
-quickAnswer: >-
-  Arashiyama is Kyoto's riverside district in western Ukyo Ward, known for the
-  Sagano bamboo grove, Tenryu-ji temple, Togetsukyo Bridge and the wild macaques
-  of Iwatayama Monkey Park. It is one of the busiest sights in the city, so the
-  best time to go is early morning, ideally on a weekday. Plan a half day for
-  the main loop, or a full day if you add the northern temples or a river trip.
+quickAnswer: Arashiyama in western Kyoto spans Ukyo and Nishikyo wards, known for the Sagano bamboo grove, Tenryu-ji temple, Togetsukyo Bridge and the wild macaques of Iwatayama Monkey Park. It is one of the busiest sights in the city, so the best time to go is early morning, ideally on a weekday. Plan a half day for the main loop, or a full day if you add the northern temples or a river trip.
 faq:
   - q: How do I get to Arashiyama from Kyoto Station?
     a: >-
@@ -73,14 +68,14 @@ faq:
       post their current fees at the gate and on their official sites.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-31'
 ---
 
 ## Where Kyoto meets the mountains
 
-The city simply ends here. Low, forested hills rise straight from the far bank of the Katsura River, and the long wooden-railed span of Togetsukyo Bridge crosses toward them. Above the river this stretch is called the Hozu, and below it the Oi. Rowing boats are tied along the bank. Rickshaw pullers wait at the end of the bridge.
+The city simply ends here. Low, forested hills rise straight from the far bank of the Katsura River, and the long wooden-railed span of Togetsukyo Bridge crosses toward them. Upstream of Togetsukyo Bridge the river is called the Hozu, and downstream it's called the Oi. Rowing boats are tied along the bank. Rickshaw pullers wait at the end of the bridge.
 
-Arashiyama spreads across both banks of the river, in Kyoto's Ukyo Ward. The north side, Sagano, holds the bamboo grove and most of the temples. The south side climbs into the hills of Iwatayama. Expect crowds from the start: this is one of the most visited corners of Kyoto, and nobody will mistake it for a secret.
+Arashiyama spreads across both banks of the river, in Kyoto's Ukyo and Nishikyo wards. The north side, Sagano, holds the bamboo grove and most of the temples. The south side climbs into the hills of Iwatayama. Expect crowds from the start: this is one of the most visited corners of Kyoto, and nobody will mistake it for a secret.
 
 ## The bamboo grove at first light
 
@@ -141,6 +136,6 @@ The main street is lined with food stalls. Eat beside the stall where you bought
 
 The best time to visit depends on the river. Early April brings cherry blossom along the banks. In November, maples turn the hillsides red and the grove path draws its biggest crowds of the year. Summer evenings bring cormorant fishing (ukai) on the river, with boats lit by fire baskets. Winter is the quietest season.
 
-The best arrival is by water. The **Sagano Scenic Railway**, an open-sided sightseeing train, runs up the gorge to Kameoka. From there, **Hozugawa river boats** bring you back down the rapids to Arashiyama, polled by boatmen. Both run seasonally and book up in autumn, so reserve ahead.
+The best arrival is by water. The **Sagano Scenic Railway** runs up the gorge to Kameoka. Cars 1 to 4 have windows, and only car 5 is open-sided. From there, **Hozugawa river boats** bring you back down the rapids to Arashiyama, poled by boatmen. Passengers must be at least 80 cm tall to board. Both run seasonally and book up in autumn, so reserve ahead.
 
 For a meal, the Saga area is known for **yudofu**, tofu simmered at the table in a pot of kombu broth. Tenryu-ji's Shigetsu restaurant serves shojin ryori, Buddhist vegetarian cuisine, within the temple grounds. Prices for both are posted at the door and on their official sites.

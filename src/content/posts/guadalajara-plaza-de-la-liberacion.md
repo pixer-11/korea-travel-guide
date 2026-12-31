@@ -53,7 +53,7 @@ faq:
     a: The Catedral de Guadalajara (west), Teatro Degollado (east), Palacio de Gobierno with the Orozco murals (south) and Palacio Legislativo (north). Plaza de Armas and the Rotonda de los Jaliscienses Ilustres are steps away, and Plaza Tapatía leads to Hospicio Cabañas.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Cathedral spires behind you, theatre columns ahead
@@ -64,7 +64,7 @@ This is Plaza de la Liberación. Most Guadalajarans also call it the Plaza de la
 
 It's open all day and night with no ticket. You'll walk across it at some point on any centro visit. It's worth slowing down when you do.
 
-## The two cups and the broken chain
+## Hidalgo and the history of the square
 
 The "liberation" in the name refers to Miguel Hidalgo. A statue of him stands in the square. In December 1810, early in the War of Independence, Hidalgo issued his decree abolishing slavery here in Guadalajara. The plaza commemorates that act, which explains why his figure faces out across the stone and not toward the cathedral.
 
@@ -118,4 +118,4 @@ Because this is one of the most-visited spots in the city, don't expect quiet. T
 
 Midday sun on the open stone is harsh. Shade is scarce here compared with the tree-lined Plaza de Armas next door. If you're out in the middle of the day, do the quick photos here, then retreat under the trees.
 
-Late afternoon is the sweet spot. The low western light hits the theatre's columns directly, and the cathedral spires stand out against the eastern sky. After dark, the cathedral, the Palacio de Gobierno and Teatro Degollado are lit up. The square is open around the clock, but stick to the main lit axis between the cathedral and Plaza Tapatía late at night. Use rideshare for your way back rather than wandering the side streets.
+Late afternoon is the sweet spot. The low western light hits the theatre's columns directly, and the cathedral spires stand out against the western sky. After dark, the cathedral, the Palacio de Gobierno and Teatro Degollado are lit up. The square is open around the clock, but stick to the main lit axis between the cathedral and Plaza Tapatía late at night. Use rideshare for your way back rather than wandering the side streets.

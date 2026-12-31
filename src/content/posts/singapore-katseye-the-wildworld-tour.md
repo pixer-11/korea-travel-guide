@@ -33,29 +33,29 @@ tags:
 quickAnswer: KATSEYE The Wildworld Tour's Singapore date is February 10, 2027, and the venue is the Singapore Indoor Stadium in Kallang. Tickets and seating plans are published on Ticketmaster Singapore (ticketmaster.sg), and Stadium MRT on the Circle Line is the closest station.
 faq:
   - q: When is KATSEYE's Singapore concert on The Wildworld Tour?
-    a: The Singapore date is February 10, 2027, at the Singapore Indoor Stadium in Kallang.
+    a: The Singapore date is February 10, 2027, at the Singapore Indoor Stadium in Kallang. Doors open at 6:30pm and the concert starts at 8pm.
   - q: Where are tickets sold?
-    a: Tickets are sold through Ticketmaster Singapore at ticketmaster.sg. That page carries the seating plan, the price categories and the purchase links.
+    a: Tickets are sold through Ticketmaster Singapore at ticketmaster.sg. Children under six cannot enter. That page carries the seating plan, the price categories and the purchase links.
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
     a: Stadium MRT (CC6) on the Circle Line is the closest, a short covered walk away. Kallang MRT (EW10) on the East-West Line is a longer walk and is often less crowded after a show.
   - q: Where can I eat near the venue?
     a: Kallang Wave Mall is in The Kallang and has chains and casual restaurants. For hawker food, Old Airport Road Food Centre is a short taxi ride east.
   - q: What can I bring into the stadium?
-    a: The venue's prohibited-items list, covering items like professional cameras and large bags, is posted on The Kallang website. Most fans use e-tickets on the Ticketmaster app.
+    a: The venue prohibits bags larger than 35 × 20 × 30 cm, and the full list of prohibited items is on The Kallang website. Most fans use e-tickets on the Ticketmaster app.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One night in Kallang
 
-The Singapore date is February 10, 2027. The venue is the Singapore Indoor Stadium, the arena under the sloping, pagoda-style roof beside the Kallang Basin. It is KATSEYE's stop on The Wildworld Tour, the group's run of arena shows.
+The Singapore date is February 10, 2027. Doors open at 6:30pm and the concert starts at 8pm. The venue is the Singapore Indoor Stadium, the arena under the sloping, pagoda-style roof beside the Kallang Basin. It is KATSEYE's stop on The Wildworld Tour, the group's run of arena shows.
 
 KATSEYE is the global girl group that came out of *The Debut: Dream Academy*, the audition series run by HYBE and Geffen Records. Its members come from several countries, and the songs are sung in English. That makes a Singapore crowd a mix of K-pop regulars and fans who found the group through short-form video clips of "Touch" and "Gnarly".
 
 ## Where the tickets live
 
-Tickets are sold through Ticketmaster Singapore. The tour's Singapore page sits on ticketmaster.sg, which carries the seating map, the price categories and the purchase links. Prices are listed there, not here.
+Tickets are sold through Ticketmaster Singapore. Children under six cannot enter. The tour's Singapore page sits on ticketmaster.sg, which carries the seating map, the price categories and the purchase links. 
 
 Singapore Indoor Stadium shows usually split the floor into standing pens or seated blocks, with tiered seating curving around three sides. The seating plan on ticketmaster.sg shows which layout this show uses. Resale outside the official platform is where most ticket scams in Singapore happen, so fans generally stick to Ticketmaster's own channels.
 
@@ -84,7 +84,7 @@ Common habits on show nights:
 - **Freebies and photocards:** fan-organised giveaways usually gather on the open concourse around The Kallang before doors.
 - **Fanchants:** regulars learn the chants for the bigger singles before the night, and the room is loud during "Gabriela" and "Touch".
 - **Payment:** contactless cards and mobile wallets work across Kallang Wave Mall and most food outlets nearby.
-- **House rules:** the venue's prohibited-items list, covering professional cameras and large bags, is posted on The Kallang site.
+- **House rules:** bags larger than 35 × 20 × 30 cm are prohibited. The full list of prohibited items is on The Kallang site.
 
 Filming whole songs on a raised phone blocks the people behind you. Short clips are the usual courtesy here.
 

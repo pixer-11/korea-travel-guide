@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-waibaidu-bridge
-srcHash: '808a9699ff0d'
+srcHash: 'f18e014ff3c7'
 title: 'Puente Waibaidu: guía de viaje de Shanghái (4.6★)'
 description: En el extremo norte del Bund, en el distrito shanghainés de Huangpu, se alza el puente Waibaidu, un puente público de acero. 4.6★ (362 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: El puente Waibaidu es un puente público de acero situado en el extremo norte del Bund, en el distrito de Huangpu de Shanghái. Cruza el río Suzhou justo antes de que este desemboque en el río Huangpu. Se puede recorrer a pie gratuitamente a cualquier hora. Para fotografiar con tranquilidad el horizonte de Lujiazui conviene ir a primera hora de la mañana; si se prefiere ver la iluminación LED de colores, lo mejor es acudir tras la puesta de sol. En ambos casos, calcule entre 30 y 45 minutos para el puente y los edificios de sus dos extremos.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: A primera hora de la mañana las aceras están vacías y la luz del día permite fotografiar el acero con nitidez. Al atardecer y ya de noche, en cambio, se puede contemplar la iluminación LED de colores con el horizonte de Lujiazui de fondo. El ayuntamiento fija el horario de la iluminación, que puede variar según la estación.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Cruzarlo a pie lleva unos 15 minutos. Si quiere hacer fotos desde ambas orillas y ver Broadway Mansions y el hotel Astor House, reserve entre 30 y 45 minutos. La mayoría de los visitantes lo combina con un paseo por el Bund.
+    a: Cruzarlo a pie lleva unos 15 minutos. Si quiere hacer fotos desde ambas orillas y ver Broadway Mansions y el antiguo hotel Astor House, reserve entre 30 y 45 minutos. La mayoría de los visitantes lo combina con un paseo por el Bund.
   - q: ¿Qué hay cerca del puente Waibaidu?
-    a: En la orilla norte se encuentran Broadway Mansions, el hotel Astor House (hotel Pujiang) y el Consulado de Rusia. En el extremo sur están el parque Huangpu y el Monumento a los Héroes del Pueblo, y más allá se extiende el resto del Bund.
+    a: En la orilla norte se encuentran Broadway Mansions, el Museo de Valores de China, instalado en el antiguo hotel Astor House, y el Consulado de Rusia. En el extremo sur están el parque Huangpu y el Monumento a los Héroes del Pueblo, y más allá se extiende el resto del Bund.
 ---
 
 ## Acero sobre el río Suzhou
@@ -31,7 +31,7 @@ El puente pone el punto final al Bund por el norte. Quien recorra el paseo hacia
 A su alrededor se concentran algunos de los nombres más ilustres del viejo Shanghái:
 
 - **Broadway Mansions**, la torre escalonada de ladrillo que se eleva en la orilla norte
-- **El hotel Astor House** (hotel Pujiang), uno de los más antiguos de la ciudad, justo al otro lado del río
+- **El antiguo hotel Astor House**, también conocido como hotel Pujiang, que alberga el Museo de Valores de China justo al otro lado del río
 - **El Consulado de Rusia**, en la orilla norte, allí donde confluyen ambos ríos
 - **El parque Huangpu** y el **Monumento a los Héroes del Pueblo**, en el extremo sur
 
@@ -66,4 +66,4 @@ En comparación con el paseo principal del Bund, el puente resulta bastante tran
 
 Ver el puente lleva unos 15 minutos, aunque conviene calcular entre 30 y 45 si quiere fotografiarlo desde ambas orillas y contemplar los edificios de sus dos extremos. Más que una visita en sí misma, funciona mejor como punto de retorno de un paseo por el Bund.
 
-Desde aquí hay dos buenas alternativas. La primera consiste en cruzar a Hongkou, pasear junto a Broadway Mansions y el Astor House y seguir después el río hacia el oeste por su malecón, más tranquilo. La segunda es quedarse al sur del agua, atravesar el parque Huangpu y volver por el Bund hacia Nanjing Road para contemplar de nuevo el horizonte mientras cambia la luz.
+Desde aquí hay dos buenas alternativas. La primera consiste en cruzar a Hongkou, pasear junto a Broadway Mansions y el antiguo hotel Astor House y seguir después el río hacia el oeste por su malecón, más tranquilo. La segunda es quedarse al sur del agua, atravesar el parque Huangpu y volver por el Bund hacia Nanjing Road para contemplar de nuevo el horizonte mientras cambia la luz.

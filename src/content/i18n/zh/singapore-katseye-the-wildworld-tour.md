@@ -1,32 +1,32 @@
 ---
 lang: zh
 slug: singapore-katseye-the-wildworld-tour
-srcHash: '0409583421fa'
+srcHash: '822fb7c8f9a8'
 title: KATSEYE The Wildworld Tour新加坡站：日期、门票与场馆
 description: KATSEYE The Wildworld Tour新加坡站日期为2027年2月10日，场馆为位于加冷（Kallang）的新加坡室内体育馆。
 quickAnswer: KATSEYE The Wildworld Tour新加坡站日期为2027年2月10日，场馆为位于加冷（Kallang）的新加坡室内体育馆（Singapore Indoor Stadium）。门票与座位图在Ticketmaster新加坡官网（ticketmaster.sg）发布，距离最近的是环线上的体育场地铁站（Stadium MRT）。
 faq:
   - q: KATSEYE The Wildworld Tour新加坡站是哪天？
-    a: 新加坡站日期为2027年2月10日，地点是加冷的新加坡室内体育馆。
+    a: 新加坡站日期为2027年2月10日，地点是加冷的新加坡室内体育馆。入场时间为下午6点30分，开演时间为晚上8点。
   - q: 门票在哪里出售？
-    a: 门票通过Ticketmaster新加坡官网ticketmaster.sg发售。座位图、票价档位和购票链接都在该页面上。
+    a: 门票通过Ticketmaster新加坡官网ticketmaster.sg发售。未满6岁的儿童不得入场。座位图、票价档位和购票链接都在该页面上。
   - q: 离新加坡室内体育馆最近的地铁站是哪个？
     a: 最近的是环线上的体育场地铁站（Stadium MRT，CC6），经有顶棚的通道步行很快就能到。东西线上的加冷地铁站（Kallang MRT，EW10）离场馆稍远，散场后往往没那么拥挤。
   - q: 场馆附近有什么吃饭的地方？
     a: 加冷波浪购物中心（Kallang Wave Mall）位于The Kallang园区内，里面有连锁餐厅和休闲餐馆。想吃小贩美食，可以打车往东不远去旧机场路熟食中心（Old Airport Road Food Centre）。
   - q: 哪些物品可以带进场馆？
-    a: 场馆的违禁物品清单公布在The Kallang官网上，专业相机、大型包袋等都在其列。大多数粉丝使用Ticketmaster应用里的电子票入场。
+    a: 场馆禁止携带尺寸超过35 × 20 × 30 cm的包袋入场，完整的违禁物品清单公布在The Kallang官网上。大多数粉丝使用Ticketmaster应用里的电子票入场。
 ---
 
 ## 加冷的一夜
 
-新加坡站日期为2027年2月10日，场馆是新加坡室内体育馆（Singapore Indoor Stadium）。这座场馆紧挨加冷内湾（Kallang Basin），斜坡状的宝塔式屋顶十分醒目。这一场属于KATSEYE的The Wildworld Tour，也就是这支组合的体育馆级巡演。
+新加坡站日期为2027年2月10日，入场时间为下午6点30分，开演时间为晚上8点。场馆是新加坡室内体育馆（Singapore Indoor Stadium）。这座场馆紧挨加冷内湾（Kallang Basin），斜坡状的宝塔式屋顶十分醒目。这一场属于KATSEYE的The Wildworld Tour，也就是这支组合的体育馆级巡演。
 
 KATSEYE是一支全球化女子组合，出身于HYBE与格芬唱片（Geffen Records）联合打造的选秀节目《The Debut: Dream Academy》。成员来自多个国家，歌曲以英文演唱。正因如此，新加坡的观众里既有K-pop老粉，也有不少是刷到“Touch”和“Gnarly”的短视频才入坑的新粉。
 
 ## 门票去哪儿买
 
-门票通过Ticketmaster新加坡发售。巡演的新加坡站页面就在ticketmaster.sg上，座位图、票价档位和购票链接一应俱全。具体票价以该页面为准，本文不作列出。
+门票通过Ticketmaster新加坡发售。未满6岁的儿童不得入场。巡演的新加坡站页面就在ticketmaster.sg上，座位图、票价档位和购票链接一应俱全。
 
 在新加坡室内体育馆举办的演出，内场通常划分为站席区或坐席区，三面则环绕着阶梯式看台。本场具体采用哪种布局，ticketmaster.sg上的座位图标得很清楚。新加坡的门票诈骗大多出在官方平台以外的转售渠道，所以粉丝一般只走Ticketmaster自己的渠道。
 
@@ -55,7 +55,7 @@ KATSEYE是一支全球化女子组合，出身于HYBE与格芬唱片（Geffen Re
 - **应援物与小卡**：粉丝自发组织的派发活动，通常在开场前聚集在The Kallang周边的开阔广场上。
 - **应援口号**：老粉会提前学好几首主打单曲的应援口号，唱到“Gabriela”和“Touch”时全场格外热烈。
 - **支付**：加冷波浪购物中心及周边大部分餐饮店都能用非接触式银行卡和手机钱包付款。
-- **场馆规定**：违禁物品清单公布在The Kallang官网上，专业相机、大型包袋等都在其列。
+- **场馆规定**：禁止携带尺寸超过35 × 20 × 30 cm的包袋入场。完整的违禁物品清单公布在The Kallang官网上。
 
 把手机高高举起录完整首歌，会挡住后排观众的视线。在这里，只拍短片段是大家默认的礼貌。
 

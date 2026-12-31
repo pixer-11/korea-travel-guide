@@ -34,7 +34,7 @@ faq:
   - q: Who organises the festival?
     a: The Necessary Stage, which founded the Fringe in 2005, presents it in collaboration with Esplanade – Theatres on the Bay.
   - q: Are the shows suitable for children?
-    a: Not always. Fringe work is often contemporary and confrontational, and some performances carry age advisories under Singapore's classification rules. The minimum admission age can differ from the content advisory. Best Of Us and Jamil Sekadar Nama admit audiences aged 13 and over, while Second Class Queer is restricted to those aged 18 and over.
+    a: Not always. Fringe work is often contemporary and confrontational, and some performances carry age advisories under Singapore's classification rules. The minimum admission age can differ from the content advisory. Best Of Us and Jamil Sekadar Nama admit audiences aged 13 and over, while Second Class Queer and WILMA are restricted to those aged 18 and over.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
@@ -69,7 +69,7 @@ Singapore theatres are strict about timing. Latecomers are often held outside un
 
 A few habits worth knowing:
 
-- **Admission ages matter.** Singapore classifies performances by age, and some Fringe works carry mature-content ratings. Best Of Us and Jamil Sekadar Nama admit audiences from age 13, even though Jamil Sekadar Nama carries an Advisory 16 rating. Second Class Queer is restricted to audiences aged 18 and over.
+- **Admission ages matter.** Singapore classifies performances by age, and some Fringe works carry mature-content ratings. Best Of Us and Jamil Sekadar Nama admit audiences from age 13, even though Jamil Sekadar Nama carries an Advisory 16 rating. Second Class Queer and WILMA are restricted to audiences aged 18 and over.
 - **Payment is cashless.** Cards and mobile wallets are standard at box offices and Esplanade's cafés.
 - **Air-conditioning is cold.** Studio theatres run chilly, so locals typically carry a light layer.
 - **Stay for the talk.** Some productions hold post-show dialogues with the artists. Audiences treat these as part of the evening, not an optional extra.

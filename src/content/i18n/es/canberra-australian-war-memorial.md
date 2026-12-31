@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-australian-war-memorial
-srcHash: '0845c2a5697f'
+srcHash: '5cd3a19a8f6d'
 title: 'Memorial de Guerra Australiano (Australian War Memorial): guía de viaje de Canberra (4.8★)'
 description: 'En lo alto de Anzac Parade, en el barrio de Campbell (Canberra), el Memorial de Guerra Australiano reúne un santuario nacional y uno de los mayores museos del país, con entrada general gratuita. 4.8★ (14,612 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de Anzac Parade, en el barrio de Campbell (Canberra), el Memorial de Guerra Australiano (Australian War Memorial) reúne un santuario nacional y uno de los mayores museos del país, con entrada general gratuita. Los días laborables entre las 10am y las 4pm son los más tranquilos; los fines de semana conviene evitar la franja de 11am–3pm, cuando hay más afluencia. Reserve al menos tres horas para la visita y quédese hasta el final de la jornada para asistir a la ceremonia del Last Post.
@@ -43,7 +43,7 @@ Los datos de afluencia no dejan lugar a dudas: los días laborables entre las 10
 
 Si va en sábado, llegue a la hora de apertura, recorra primero el Área Conmemorativa y deje las galerías para después. Consulte el horario de apertura vigente en la web oficial antes de ir.
 
-Las galerías van cerrando a partir de las 4pm. La ceremonia del Last Post (Last Post Ceremony) se celebra en el Área Conmemorativa a las 4:30pm todos los días que abre el Memorial. En ella se relata la historia de una de las personas inscritas en la Lista y a continuación interviene un corneta. El acto atrae a su propio público, así que, si desea situarse en primera fila, acuda con antelación al Estanque de la Reflexión.
+Las galerías abren de 10am a 5pm y van cerrando a partir de las 4pm. La ceremonia del Last Post (Last Post Ceremony) se celebra en el Área Conmemorativa a las 4:30pm todos los días que abre el Memorial. En ella se relata la historia de una de las personas inscritas en la Lista y a continuación interviene un corneta. El acto atrae a su propio público, así que, si desea situarse en primera fila, acuda con antelación al Estanque de la Reflexión.
 
 ## Normas de conducta junto al Estanque de la Reflexión
 

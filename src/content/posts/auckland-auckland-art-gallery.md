@@ -54,7 +54,7 @@ place:
 tags:
   - "auckland"
   - "museum"
-quickAnswer: Auckland Art Gallery (Toi o Tāmaki) sits on Kitchener Street in Auckland CBD, at the edge of Albert Park. It holds New Zealand's largest public art collection, including major Māori portraiture, and it is open 10am–5pm. Arrive 10am–11am any day, or 4pm–5pm on a weekday, to miss the weekend crush between 12pm and 4pm.
+quickAnswer: Auckland Art Gallery (Toi o Tāmaki) sits on Kitchener Street in Auckland CBD, at the edge of Albert Park. It holds New Zealand's largest public art collection, including major Māori portraiture, and it is open from 10am to 5pm every day except Christmas Day. Arrive between 10am and 11am, or between 4pm and 5pm on a weekday, to miss the weekend crush between 12pm and 4pm.
 faq:
   - q: When is the quietest time to visit Auckland Art Gallery?
     a: On weekdays it's quietest 10am–11am and 4pm–5pm. At weekends, come 10am–11am. Avoid 12pm–4pm on Saturdays and Sundays, which are the busiest hours.
@@ -63,12 +63,12 @@ faq:
   - q: How long should I spend at the gallery?
     a: 'Allow two to three hours for the permanent collection and one exhibition. An hour covers the highlights: the Goldie and Lindauer Māori portraits and the award-winning timber atrium.'
   - q: What are the opening hours?
-    a: It opens 10am–5pm daily. Hours can change for holidays and events, so check the official website before you go.
+    a: It opens from 10am to 5pm every day except Christmas Day. Hours can change for holidays and events, so check the official website before you go.
   - q: What is near Auckland Art Gallery?
     a: Albert Park is right outside, and Auckland Central City Library is next door on Lorne Street. Queen Street is a block west, and the Sky Tower is about a 10-minute walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Stone Château, Timber Canopy
@@ -88,7 +88,7 @@ Rooms worth finding first:
 - **Frances Hodgkins.** The gallery holds a strong body of work by the expatriate painter.
 - **Contemporary Māori and Pacific artists**, shown in rotating displays on the upper levels.
 
-Major touring exhibitions change through the year. The official website lists what is on and whether a show needs a separate ticket. Entry details are posted there too.
+Major touring exhibitions change through the year. The official website lists what is on and whether a show needs a separate ticket. Entry details are posted there too. Children under 14 must be accompanied by an adult.
 
 ## Getting to Kitchener Street
 
@@ -98,9 +98,9 @@ Buses along Queen Street and Wellesley Street stop within a few minutes' walk. P
 
 ## Timing Your Visit
 
-The gallery opens 10am–5pm every day. Hours can change for holidays and special events, so check the official site before you set out.
+The gallery opens from 10am to 5pm every day except Christmas Day. Hours can change for holidays and special events, so check the official site before you set out.
 
-The numbers on crowds are clear. On weekdays it's calmest from 10am to 11am and again from 4pm to 5pm. At weekends, the only quiet window is 10am–11am. Avoid arriving between 12pm and 4pm on a Saturday or Sunday. That's when the popular exhibitions fill up and the timber-roofed atrium gets loud.
+ On weekdays it's calmest from 10am to 11am and again from 4pm to 5pm. At weekends, the only quiet window is 10am–11am. Avoid arriving between 12pm and 4pm on a Saturday or Sunday. That's when the popular exhibitions fill up and the timber-roofed atrium gets loud.
 
 Plan on two to three hours for the collection plus one exhibition. A focused hour can cover the Māori portraits and the architecture. If you have a free weekday afternoon, arriving at 4pm gives you a quiet final hour, though not enough time for a big show.
 

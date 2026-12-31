@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-kenshi-yonezu-concert-mexico-city
-srcHash: 'b522e4192aec'
+srcHash: 'f2ca5a8f783b'
 title: 'Concierto de Kenshi Yonezu en Ciudad de México: fecha, entradas y recinto (Ciudad de México)'
 description: El concierto de Kenshi Yonezu en Ciudad de México tiene fecha el martes 9 de febrero de 2027 en el Palacio de los Deportes. La venta de entradas corre a cargo de ticketmaster.com.mx.
 quickAnswer: El concierto de Kenshi Yonezu en Ciudad de México tiene fecha el martes 9 de febrero de 2027 a las 20:00 en el Palacio de los Deportes, y las entradas se venden en ticketmaster.com.mx. Esta parada de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST supone su primera actuación en la capital mexicana.
@@ -33,7 +33,7 @@ Antes de cantar sus propios temas, se dio a conocer como productor de Vocaloid c
 
 ## Entradas en Ticketmaster México
 
-La venta de entradas para esta fecha, junto con los planos de asientos, está en ticketmaster.com.mx, en la página del artista Kenshi Yonezu. Allí se detallan también las distintas categorías de precios y la distribución de cada sección del recinto.
+Las entradas para esta fecha se venden en la página del artista Kenshi Yonezu en ticketmaster.com.mx. El plano de asientos muestra la distribución de cada sección del recinto.
 
 Ticketmaster es la boletera habitual del Palacio de los Deportes. En los grandes conciertos de Ciudad de México abunda la reventa no oficial en los alrededores del recinto, y las entradas compradas por esa vía no ofrecen ninguna garantía en el acceso. La mayoría de los asistentes lleva la entrada en la aplicación de Ticketmaster del teléfono en lugar de confiar en una captura de pantalla.
 
@@ -41,7 +41,7 @@ Ticketmaster es la boletera habitual del Palacio de los Deportes. En los grandes
 
 El recinto se encuentra en la alcaldía Iztacalco, dentro de la Ciudad Deportiva Magdalena Mixiuhca. En el mismo predio se ubican el Autódromo Hermanos Rodríguez y el gran estadio de conciertos al aire libre de la ciudad.
 
-Es fácil de reconocer. Su cúpula, revestida de paneles de cobre, se construyó para albergar el baloncesto de los Juegos Olímpicos de 1968 y hoy es una de las estructuras modernas más emblemáticas de la capital. En el interior, las gradas rodean una pista que, según la configuración de cada espectáculo, se habilita con zonas de pie o con asientos.
+Es fácil de reconocer. Construido como sede del baloncesto de los Juegos Olímpicos de 1968, el recinto es una de las estructuras modernas más reconocibles de la capital, con su cúpula de paneles revestidos de cobre. En el interior, las gradas rodean una pista que, según la configuración de cada espectáculo, se habilita con zonas de pie o con asientos.
 
 La Ciudad Deportiva cuenta con servicio de Metro, y en el sitio web del propio recinto aparece la ruta desde cada estación cercana. Entre semana, los trenes van llenos en hora punta, por lo que muchos asistentes prefieren pedir un coche por aplicación.
 
@@ -56,4 +56,4 @@ Lo que suelen hacer los asistentes:
 - **Regreso:** al terminar el bis, los coches de Uber y DiDi se acumulan en las salidas. Muchos asistentes caminan unas cuantas cuadras para alejarse del complejo antes de pedir el suyo.
 - **Alojamiento:** quienes vienen de fuera suelen hospedarse en la Roma, la Condesa o el Centro Histórico y cruzan la ciudad en coche o en Metro.
 
-Las normas sobre bolsos y el horario de apertura de puertas de cada evento figuran en la página del evento en Ticketmaster y en el sitio web del recinto. Al caer en martes, muchos fans de la ciudad llegan directamente del trabajo, y a ello se suma el tráfico habitual de un día laborable en las calles que rodean el complejo.
+Está prohibido entrar con mochilas o bolsos de mano de tamaño normal. Los bolsos de mano pequeños y las riñoneras no pueden superar los 11 × 16 cm. Las bolsas transparentes de plástico, vinilo o PVC no pueden superar los 30 × 15 × 30 cm. Al caer en martes, muchos fans de la ciudad llegan directamente del trabajo, y a ello se suma el tráfico habitual de un día laborable en las calles que rodean el complejo.

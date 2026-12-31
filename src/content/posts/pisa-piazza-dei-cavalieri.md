@@ -1,6 +1,6 @@
 ---
 title: 'Piazza dei Cavalieri: Pisa Travel Guide (4.6★)'
-description: Piazza dei Cavalieri is Pisa's second square, a five-minute walk from the Leaning Tower, and it's calmest between 7am and 9am on weekdays (7am–10am weekends) before tour groups arrive. 4.6★ (12,311 reviews). What visitors say, hours, and tips.
+description: Piazza dei Cavalieri is Pisa's second square, a five-minute walk from the Leaning Tower, and it's calmest between 7am and 9am on weekdays (7am–10am weekends) before tour groups arrive.
 country: Italy
 region: Pisa
 category: hidden-gem
@@ -92,7 +92,7 @@ faq:
     a: The Botanical Garden of Pisa, one of Europe's oldest, is a short walk away, along with student cafés and trattorias serving local dishes like cecina.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-31'
 ---
 
 ## Why bother with a second square
@@ -105,11 +105,11 @@ Piazza dei Cavalieri sits a few streets inland from the Field of Miracles, and t
 
 The square was once Pisa's medieval civic heart before Cosimo I de' Medici, first Grand Duke of Tuscany, remade it in the 16th century as headquarters for his Knights of St. Stephen.
 
-His statue still stands at the center, robed and stern, facing the Palazzo della Carovana. That palace's facade is the real showstopper, sgraffito decoration by Giorgio Vasari, all swirling allegorical figures etched into plaster, now home to the elite Scuola Normale Superiore university.
+His statue still stands at the centre, stern and in full armour, with the Palazzo della Carovana behind it. The palace is now home to the Scuola Normale Superiore university. Its facade is the real showstopper, with Giorgio Vasari's swirling allegorical figures etched into the plaster.
 
-Beside it rises Santo Stefano dei Cavalieri, a squat church with a striped marble front and, inside, a collection of Ottoman naval banners captured in battle centuries ago. Look up at the clock tower nearby. It's built into the old Palazzo dell'Orologio, and it hides a grim story.
+Beside it rises Santo Stefano dei Cavalieri, a squat church with a striped marble front and, inside, a collection of Ottoman naval banners captured in battle centuries ago. Look up at the clock on the nearby Palazzo dell'Orologio. The palace's north-eastern wing incorporates the Tower of Hunger, which hides a grim story.
 
-Dante mentions it in the *Inferno*: this was the Tower of Hunger, where a Pisan count and his sons were reportedly starved to death after a political betrayal.
+Dante mentions the tower in the *Inferno*. A Pisan count and his sons were reportedly starved to death there after a political betrayal.
 
 ## Getting there
 
@@ -130,15 +130,15 @@ Arrive then and you'll likely have Cosimo's statue and the Vasari facade almost 
 
 ## What to eat and see nearby
 
-Cafés and small bars line the square's edges. A good spot to sit with an espresso and just look up at the architecture rather than rush through. The university buzz keeps the surrounding streets genuinely local: bike racks, secondhand bookshops, students cutting across the piazza with backpacks rather than cameras.
+Cafés and small bars line the square's edges. The square is a good place to sit with an espresso and take in the architecture. The university buzz keeps the surrounding streets genuinely local: bike racks, secondhand bookshops, students cutting across the piazza with backpacks rather than cameras.
 
 From here, it's an easy loop to the Botanical Garden (one of Europe's oldest) or back toward the river along Via Ulisse Dini, past small trattorias serving Pisan classics like *cecina* and *pasta al pesto*, Pisa's own basil-free version, made with a different blend of herbs.
 
 ## How to visit like a local
 
-Skip the guided tour groups entirely by timing your visit to the early morning quiet window, 7am on a weekday is your best bet for photos without strangers in frame.
+Visit early in the morning to avoid guided tour groups. For photos without strangers in the frame, aim for 7am on a weekday.
 
-Since it's a plaza rather than a paid attraction, there's nothing to book and no tickets to buy for the square itself; just walk in. If you want to see inside Palazzo della Carovana or the church, check current visiting hours locally, as these operate separately from the square and aren't open around the clock.
+Since it's a plaza rather than a paid attraction, there's nothing to book and no tickets to buy for the square itself; just walk in. Visits inside Palazzo della Carovana are in accompanied groups at scheduled times. Each adult must book individually online, and an adult must book for and accompany any minors. Check the church's visiting hours separately.
 
 Payment barely factors in here. You're not buying anything to enter, only if you sit down at a café, where cards are widely accepted.
 

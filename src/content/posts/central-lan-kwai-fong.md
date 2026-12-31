@@ -71,7 +71,7 @@ faq:
       and D'Aguilar Street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2026-12-31'
 ---
 ## A lane that tilts uphill
 
@@ -96,7 +96,7 @@ Nearby landmarks to orient by:
 
 Before the 1980s, these lanes held hawkers and small businesses. Things changed when restaurants aimed at the expat and office crowd started opening, and entrepreneur Allan Zeman became closely tied to that growth. Today his Lan Kwai Fong Group is still the name most associated with the area.
 
-The district has a sobering chapter too. On New Year's Eve 1992, a crowd crush on the sloping lane killed 21 people. That is why police now manage the big holiday nights firmly, with barriers, one-way foot traffic and closed entrances.
+The district has a sobering chapter too. Just after midnight on January 1, 1993, a crush in the New Year crowd on the sloping lane killed 21 people. That is why police now manage the big holiday nights firmly, with barriers, one-way foot traffic and closed entrances.
 
 ## Drinking on the pavement
 
@@ -135,6 +135,6 @@ Keep your bag zipped in the thickest part of the crowd. The slope makes pushing 
 
 Once the lane gets too loud, walk a block in any direction. Wing Wah Lane, just off D'Aguilar Street, has a cluster of casual Asian restaurants with outdoor tables. It suits a slower meal before the night gets going.
 
-Head west and uphill to SoHo, where the Central–Mid-Levels Escalator passes Staunton and Elgin Streets. Those streets have more restaurants and fewer crowds. Hollywood Road then takes you back toward Sheung Wan, past galleries and antique shops, and ends at Man Mo Temple, which makes a calm daytime contrast.
+Head west and uphill to SoHo, where the Central–Mid-Levels Escalator passes Staunton and Elgin Streets. Those streets have more restaurants and fewer crowds. Hollywood Road then takes you back toward Sheung Wan, past galleries and antique shops, and continues past Man Mo Temple to Queen's Road West. The temple makes a calm daytime contrast.
 
 Plan on two to three hours for a normal night: dinner nearby, a drink on the street, then either a club or the walk home. In daylight, 20 minutes is enough to see the lane's layout, although the place only really wakes up after dark.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-enhypen-blood-saga-world-tour
-srcHash: '8c8497b7de59'
+srcHash: '1dc668dab557'
 title: 'ENHYPEN Blood Saga World Tour en Berlín: fechas, entradas y recinto'
 description: Las entradas de la gira mundial Blood Saga de ENHYPEN en Berlín corresponden a dos noches, el 5 y el 6 de marzo de 2027, en el Uber Arena de Friedrichshain.
 quickAnswer: Las entradas de la gira mundial Blood Saga de ENHYPEN en Berlín corresponden a dos noches, el 5 y el 6 de marzo de 2027, en el Uber Arena de Friedrichshain. La segunda es una función adicional (Zusatzshow) que se añadió por la gran demanda. El propio recinto publica las entradas y los detalles del evento en su web, uber-arena.de.
@@ -55,7 +55,8 @@ Ir en coche rara vez compensa. Las calles de alrededor se colapsan antes y despu
 Algunas costumbres locales hacen la velada más llevadera.
 
 - **Billetes de transporte:** los billetes de papel de la BVG deben validarse antes de subir al tren en las pequeñas máquinas de los andenes. En Berlín, los revisores multan en el acto, por lo que muchos visitantes compran el billete en la aplicación de la BVG.
-- **Normas sobre bolsos:** los recintos alemanes suelen limitar el tamaño de los bolsos; el Uber Arena publica su normativa vigente en uber-arena.de.
+- **Normas sobre bolsos:** los bolsos deben ser más pequeños que una hoja A4 (21 × 29,7 cm) y la entrada pierde su validez en cuanto su titular sale del recinto.
+- **Menores de 16 años:** deben ir acompañados de uno de sus padres, de su tutor o de un adulto autorizado. El acompañante también debe tener entrada.
 - **Depósito por los vasos:** en muchos recintos alemanes se cobra un *Pfand*, es decir, un depósito por el vaso de la bebida, que se devuelve al entregarlo.
 - **Barras de luz:** los ENGENE llevan la barra de luz oficial, y las conectadas suelen sincronizarse con la iluminación del espectáculo.
 - **Productos oficiales:** las colas para comprarlos suelen formarse en la plaza horas antes de que se abran las puertas, y es habitual que los seguidores se repartan las tareas: uno hace esa cola mientras otro guarda el sitio en la de entrada.

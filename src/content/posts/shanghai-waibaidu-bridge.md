@@ -29,18 +29,19 @@ tags:
   - "night view"
 quickAnswer: "Waibaidu Bridge is a public steel bridge at the northern end of the Bund in Shanghai's Huangpu district. It crosses Suzhou Creek just before the creek joins the Huangpu River. It is free to walk at any hour. Come early in the morning for quiet photos of the Lujiazui skyline, or after dark to see the coloured LED lighting, then add 30–45 minutes for the bridge and the buildings at each end."
 faq:
-  - q: "Where exactly is Waibaidu Bridge?"
-    a: "It is at the northern end of the Bund (Waitan) in Huangpu district. It crosses Suzhou Creek where the creek meets the Huangpu River, linking the Bund to Hongkou."
-  - q: "How do I get to Waibaidu Bridge?"
-    a: "Take the metro to East Nanjing Road Station, walk to the Bund waterfront and follow the promenade north until it ends at the creek. If you take a taxi, show the driver the Chinese name 外白渡桥."
-  - q: "When is the best time to visit?"
-    a: "Come early in the morning for empty pavements and clear daylight photos of the steel, or at dusk and after dark to see the coloured LED lighting with the Lujiazui skyline. Lighting times are set by the city and can change with the season."
-  - q: "How long should I spend there?"
-    a: "Allow 15 minutes to walk across, or 30–45 minutes to take photos from both banks and see Broadway Mansions and the Astor House Hotel. Most people combine it with a walk along the Bund."
-  - q: "What is near Waibaidu Bridge?"
-    a: "Broadway Mansions, the Astor House (Pujiang) Hotel and the Russian Consulate are on the north bank. Huangpu Park and the Monument to the People's Heroes are at the southern end, with the rest of the Bund beyond."
+  - q: Where exactly is Waibaidu Bridge?
+    a: It is at the northern end of the Bund (Waitan) in Huangpu district. It crosses Suzhou Creek where the creek meets the Huangpu River, linking the Bund to Hongkou.
+  - q: How do I get to Waibaidu Bridge?
+    a: Take the metro to East Nanjing Road Station, walk to the Bund waterfront and follow the promenade north until it ends at the creek. If you take a taxi, show the driver the Chinese name 外白渡桥.
+  - q: When is the best time to visit?
+    a: Come early in the morning for empty pavements and clear daylight photos of the steel, or at dusk and after dark to see the coloured LED lighting with the Lujiazui skyline. Lighting times are set by the city and can change with the season.
+  - q: How long should I spend there?
+    a: Allow 15 minutes to walk across, or 30–45 minutes to take photos from both banks and see Broadway Mansions and the former Astor House Hotel. Most people combine it with a walk along the Bund.
+  - q: What is near Waibaidu Bridge?
+    a: Broadway Mansions, the China Securities Museum in the former Astor House Hotel and the Russian Consulate are on the north bank. Huangpu Park and the Monument to the People's Heroes are at the southern end, with the rest of the Bund beyond.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Steel over Suzhou Creek
@@ -56,7 +57,7 @@ The bridge is the full stop at the top of the Bund. Walk north along the promena
 Its neighbours are a who's who of old Shanghai:
 
 - **Broadway Mansions**, the stepped brick tower rising on the north bank
-- **Astor House Hotel** (the Pujiang Hotel), one of the city's oldest hotels, just across the creek
+- **The former Astor House Hotel**, also known as the Pujiang Hotel, which houses the China Securities Museum just across the creek
 - **The Russian Consulate**, on the north bank where creek and river meet
 - **Huangpu Park** and the **Monument to the People's Heroes** at the southern end
 
@@ -91,4 +92,4 @@ Compared with the main Bund promenade, the bridge stays fairly calm. Most visito
 
 The bridge itself takes about 15 minutes. Allow 30–45 if you photograph it from both banks and look at the buildings at each end. It works best as the turning point of a Bund walk, not as a trip on its own.
 
-From here you have two good options. One is to cross into Hongkou and wander past Broadway Mansions and the Astor House, then follow the creek west along its quieter embankment. The other is to stay south of the water, cut through Huangpu Park and walk the Bund back towards Nanjing Road for a second look at the skyline as the light changes.
+From here you have two good options. One is to cross into Hongkou and wander past Broadway Mansions and the former Astor House Hotel, then follow the creek west along its quieter embankment. The other is to stay south of the water, cut through Huangpu Park and walk the Bund back towards Nanjing Road for a second look at the skyline as the light changes.

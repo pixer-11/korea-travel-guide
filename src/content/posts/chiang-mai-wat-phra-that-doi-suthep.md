@@ -27,30 +27,21 @@ gallery:
 place:
   id: ChIJtd3x37U52jARIX7FrlxMhp0
   name: Wat Phra That Doi Suthep
-  address: 'Suthep, Mueang Chiang Mai District, Chiang Mai 50200, Thailand'
+  address: Suthep, Mueang Chiang Mai District, Chiang Mai 50200, Thailand
   rating: 4.7
   userRatingsTotal: 12405
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11350843871786794529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11350843871786794529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 18.804988899999998
   lng: 98.92163370000002
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet:
-      - 7
-      - 8
-      - 19
-      - 20
+    weekdayQuiet: [7, 8, 19]
     weekdayBusy:
       - 11
       - 12
       - 13
-    weekendQuiet:
-      - 7
-      - 8
-      - 19
-      - 20
+    weekendQuiet: [7, 8, 19]
     weekendBusy:
       - 10
       - 11
@@ -63,23 +54,18 @@ place:
     venueId: ven_3070684d786c724637584952416a3235553733783364744a496843
   phone: +66 53 295 003
   openingHours:
-    - 'Monday: 5:00 AM – 9:00 PM'
-    - 'Tuesday: 5:00 AM – 9:00 PM'
-    - 'Wednesday: 5:00 AM – 9:00 PM'
-    - 'Thursday: 5:00 AM – 9:00 PM'
-    - 'Friday: 5:00 AM – 9:00 PM'
-    - 'Saturday: 5:00 AM – 9:00 PM'
-    - 'Sunday: 5:00 AM – 9:00 PM'
+    - 'Monday: 6:00 AM – 8:00 PM'
+    - 'Tuesday: 6:00 AM – 8:00 PM'
+    - 'Wednesday: 6:00 AM – 8:00 PM'
+    - 'Thursday: 6:00 AM – 8:00 PM'
+    - 'Friday: 6:00 AM – 8:00 PM'
+    - 'Saturday: 6:00 AM – 8:00 PM'
+    - 'Sunday: 6:00 AM – 8:00 PM'
+  hoursSource: https://www.touristpolice.go.th/en/chiangmai
 tags:
   - chiang mai
   - Doi Suthep Temple
-quickAnswer: >-
-  Wat Phra That Doi Suthep sits on a forested mountain about 15 km (roughly
-  30–45 minutes by road) northwest of Chiang Mai's Old City, crowned by a
-  gleaming gold chedi and wide views over the valley. Plan on 1.5–2 hours for
-  the temple itself, more if you climb the 306-step naga staircase instead of
-  taking the cable car. Go early morning (before 9am) or late afternoon to avoid
-  tour-bus crowds and the midday heat.
+quickAnswer: Wat Phra That Doi Suthep sits on a forested mountain about 15 km (roughly 30–45 minutes by road) northwest of Chiang Mai's Old City, crowned by a gleaming gold chedi and wide views over the valley. Plan on 1.5–2 hours for the temple itself, more if you climb the 306-step naga staircase instead of taking the cable car. Go between 6am and 9am or in the late afternoon to avoid tour-bus crowds and the midday heat.
 faq:
   - q: How do I get to Wat Phra That Doi Suthep from Chiang Mai Old City?
     a: >-
@@ -108,12 +94,12 @@ faq:
       Suthep–Pui National Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-Wat Phra That Doi Suthep is Chiang Mai's most sacred temple and, at 4.7 stars across nearly 12,000 reviews, one of northern Thailand's most consistently praised sights. Founded in 1383 under King Keu Naone of the Lanna kingdom, legend holds that a white elephant carrying a Buddha relic climbed the mountain, trumpeted three times, and died on the spot chosen for the temple, hence the name Doi Suthep ("Suthep Mountain").
+Wat Phra That Doi Suthep is Chiang Mai's most sacred temple. The temple was founded in 1383 under King Keu Naone of the Lanna kingdom. Legend holds that a white elephant carrying a Buddha relic climbed the mountain, trumpeted three times and died on the spot chosen for the temple.
 
 The centerpiece is a copper-plated gold chedi housing that relic, surrounded by smaller pagodas, bells, a small museum, and a terrace that opens onto sweeping views of Chiang Mai city and the surrounding valley on clear days.
 
@@ -126,7 +112,7 @@ The temple is in Suthep subdistrict, Mueang Chiang Mai District, about 15 km fro
 - **Rented scooter or car**: The road climbs steadily with switchbacks, manageable for confident riders, but go slow and mind descending buses.
 - **Organized half-day tour**: Many bundle Doi Suthep with the Bhubing Palace gardens or a Hmong hill-tribe village further up the mountain.
 
-From the parking area, you'll reach the temple base either by climbing the famous 306-step staircase flanked by a multi-headed naga (serpent) balustrade, or by taking the funicular cable car for a small fee if you'd rather save your knees for the grounds themselves.
+From the car park, climb the 306-step naga staircase or take the funicular cable car. Check the cable car's hours before you go, and be prepared to climb the stairs if you arrive after 6pm.
 
 ## What to see and do
 
@@ -140,7 +126,7 @@ Modest dress is required: shoulders and knees covered, shoes removed before ente
 
 ## When to go
 
-Cooler months (November to February) bring the clearest skies for the viewpoint and the most comfortable hiking conditions if you're climbing the stairs. The rainy season (June to October) turns the mountain forest lush and green but views can be obscured by cloud. Arriving before 9am or after 4pm avoids the bulk of tour groups and the harshest sun; the temple itself is active well into early evening, and the golden chedi is especially striking lit up around dusk.
+Cooler months (November to February) bring the clearest skies for the viewpoint and the most comfortable hiking conditions if you're climbing the stairs. The rainy season (June to October) turns the mountain forest lush and green but views can be obscured by cloud. The temple opens daily from 6am to 8pm. Arriving between 6am and 9am or after 4pm avoids the bulk of tour groups and the harshest sun, and the golden chedi is especially striking lit up around dusk.
 
 ## Nearby & tips
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: singapore-stray-kids-world-tour-run-it
-srcHash: '86eeda453e0a'
+srcHash: 'cf17b40aa49f'
 title: 'Stray Kids World Tour <Run It> en Singapur: fechas, entradas y recinto'
 description: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro del Singapore Sports Hub.
 quickAnswer: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro del Singapore Sports Hub. Las entradas y los planos de asientos están a la venta en ticketmaster.sg. Para llegar, el público suele tomar la estación de MRT Stadium, en la Circle Line.
 faq:
   - q: ¿Cuándo y dónde actúa Stray Kids World Tour <Run It> en Singapur?
-    a: Las fechas en Singapur son el 6 y el 7 de marzo de 2027, y los dos conciertos empiezan a las 18:00. Ambas noches tienen como escenario el Singapore Indoor Stadium, situado en el Singapore Sports Hub de Kallang.
+    a: Las fechas en Singapur son el 6 y el 7 de marzo de 2027, con apertura de puertas a las 16:00 e inicio del concierto a las 18:00 ambos días. El recinto de ambas noches es el Singapore Indoor Stadium, situado en el Singapore Sports Hub de Kallang.
   - q: ¿Dónde se venden las entradas?
-    a: En Ticketmaster Singapore (ticketmaster.sg) figuran las entradas, los planos de asientos y los precios de cada categoría. Comprar en cualquier otro sitio, y sobre todo a revendedores de las redes sociales, supone arriesgarse a recibir entradas falsas o duplicadas.
+    a: En Ticketmaster Singapore (ticketmaster.sg) figuran las entradas y los planos de asientos. No se admite a bebés en brazos ni a niños menores de tres años. Comprar en cualquier otro sitio, y sobre todo a revendedores de las redes sociales, supone arriesgarse a recibir entradas falsas o duplicadas.
   - q: ¿Cómo llega el público al Singapore Indoor Stadium?
     a: La mayoría va en MRT hasta la estación Stadium, de la Circle Line, que da servicio directo al Sports Hub. En los tornos del MRT se aceptan tarjetas bancarias sin contacto y monederos móviles. Los taxis y los vehículos de VTC utilizan los puntos de bajada del Sports Hub.
   - q: ¿Qué suele llevar el público?
-    a: Lo habitual es llevar el lightstick cargado, una batería externa, un paraguas pequeño por las tormentas de marzo y algo para combatir el calor, ya que durante el día se ronda los 31 °C. Las normas del recinto prohíben las bolsas grandes, las cámaras profesionales y la comida del exterior.
+    a: Lo habitual es llevar el lightstick cargado, una batería externa, un paraguas pequeño por las tormentas de marzo y algo para combatir el calor, ya que durante el día se ronda los 31 °C. Se prohíben las bolsas de más de 35 × 20 × 30 cm, las cámaras profesionales y la comida del exterior.
   - q: ¿Dónde se puede comer cerca del recinto?
     a: Junto al pabellón se encuentra el centro comercial Kallang Wave Mall, con una amplia oferta de restaurantes. Está en obras hasta 2028, así que algunos locales están cerrados. En el mismo distrito, a un corto trayecto en taxi, está Old Airport Road Food Centre, un conocido hawker centre muy frecuentado después del concierto.
 ---
@@ -30,7 +30,7 @@ Obra del arquitecto japonés Kenzo Tange, el Singapore Indoor Stadium abrió sus
 
 El pabellón forma parte del Singapore Sports Hub y se levanta junto al National Stadium, mucho mayor y coronado por su cúpula. Entre ambos se extiende una amplia explanada que, las noches de concierto, se llena de seguidores vestidos con atuendos inspirados en los miembros, con lightsticks y pancartas hechas a mano.
 
-- **Pista (de pie o con asiento, según el plano):** la zona más próxima al escenario, aunque la visibilidad depende de la estatura
+- **Zonas de pie:** son las más próximas al escenario, aunque la visibilidad depende de la estatura. No pueden acceder a ellas los menores de 12 años ni quienes midan menos de 1,2 metros.
 - **Gradas inferiores:** el mejor equilibrio entre visibilidad y distancia para la mayoría
 - **Gradas superiores:** una vista completa del espectáculo de luces y del mar de lightsticks que inunda el pabellón
 
@@ -38,7 +38,7 @@ El pabellón forma parte del Singapore Sports Hub y se levanta junto al National
 
 Las entradas de las dos noches en Singapur se venden a través de Ticketmaster Singapore, en ticketmaster.sg. En esa página aparecen el plano de asientos, las categorías y las condiciones de venta. Es, además, el único canal seguro: en Singapur, las ofertas de reventa en redes sociales son una vía habitual de entradas falsas o duplicadas para los conciertos de K-pop.
 
-En ticketmaster.sg figura el precio de cada categoría. El público suele guardar la entrada electrónica en la aplicación de Ticketmaster y asegurarse de que el nombre de la cuenta coincide con el de su documento de identidad, ya que el personal del pabellón puede pedir ambos en el acceso.
+No se admite a bebés en brazos ni a niños menores de tres años. El público suele guardar la entrada electrónica en la aplicación de Ticketmaster y asegurarse de que el nombre de la cuenta coincide con el de su documento de identidad, ya que el personal del pabellón puede pedir ambos en el acceso.
 
 ## Cómo llegar al Sports Hub
 
@@ -59,7 +59,7 @@ La mercancía oficial se vende en puestos propios, donde las colas suelen formar
 
 ## Así es una noche de concierto en Kallang
 
-Las normas de Singapur son estrictas y el pabellón las aplica. El Sports Hub publica la lista de objetos prohibidos, entre ellos las cámaras profesionales, las bolsas grandes y la comida del exterior, y el personal la hace cumplir en el control de bolsos. Quienes conocen el recinto van ligeros de equipaje para pasar antes por los controles de seguridad.
+Las normas de Singapur son estrictas y el pabellón las aplica. El Sports Hub prohíbe las cámaras profesionales, las bolsas de más de 35 × 20 × 30 cm y la comida del exterior, y el personal hace cumplir estas normas en el control de bolsos. Quienes conocen el recinto van ligeros de equipaje para pasar antes por los controles de seguridad.
 
 El calor pesa tanto como la cola. En marzo, las temperaturas diurnas rondan los 31 °C, con una humedad muy alta. Hasta que se abre su puerta, el público suele esperar a la sombra de los voladizos del Kallang Wave Mall o dentro del centro comercial, con aire acondicionado. Las botellas de agua se rellenan en el interior; no se entra con ellas llenas.
 

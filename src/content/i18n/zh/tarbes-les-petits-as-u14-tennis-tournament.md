@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tarbes-les-petits-as-u14-tennis-tournament
-srcHash: '9fa558ce8976'
+srcHash: '124c8cca7fc8'
 title: 塔布小王牌网球赛（Les Petits As，U14青少年网球赛）：日期、门票与场馆
 description: 2027年塔布小王牌网球赛（Les Petits As）的日程为1月21日至31日，比赛地点为塔布会展中心（Parc des Expositions de Tarbes）。
 quickAnswer: 2027年塔布小王牌网球赛（Les Petits As）的日程为1月21日至31日，比赛地点为塔布会展中心（Parc des Expositions de Tarbes）。1月21日先进行全国资格赛，正赛决赛日期为1月31日。各场次赛程和门票信息均公布在主办方官网上。
@@ -20,7 +20,7 @@ faq:
 
 ## 十一天的U14网球盛会
 
-本届是小王牌网球赛（Les Petits As – Le Mondial Wilson）的第45届，这项赛事在青少年网坛名气极大。参赛者全部未满14岁，来自世界各地的男孩女孩齐聚比利牛斯山脚下这座小城。
+本届是小王牌网球赛（Les Petits As – Le Mondial Wilson）的第45届，这项赛事在青少年网坛名气极大。参赛者的年龄都不超过14岁，来自世界各地的男孩女孩齐聚比利牛斯山脚下这座小城。
 
 2027年的赛程为1月21日至31日。1月21日先进行全国资格赛，正赛决赛日期为1月31日。多年来，这项赛事一向以发掘未来球星著称：纳达尔和辛吉斯都曾在此夺冠，日后打进大满贯的众多球员，少年时也都在这里的签表上出现过。
 

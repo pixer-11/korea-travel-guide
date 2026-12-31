@@ -10,8 +10,6 @@ eventEndDate: '2027-03-14'
 eventVerifiedOn: '2026-12-23'
 eventRecurring: true
 eventVenue: Bloomage Biotech Biohyalux ECM Arena
-eventOffers:
-  url: https://www.koobit.com/wtt-champions-chongqing-e39091
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chongqing_Skyline_At_Night.png/3840px-Chongqing_Skyline_At_Night.png'
@@ -25,12 +23,12 @@ gallery: []
 tags:
   - chongqing
   - event
-quickAnswer: WTT Champions Chongqing 2027 runs on the dates March 9–14, 2027, and the venue for all six days is the Bloomage Biotech Biohyalux ECM Arena in Chongqing, China. Tickets and the session schedule are published on the event's page at koobit.com, which is also where prices are shown. It is a singles-only stop on the WTT Series, so the field is drawn mostly from the top of the world rankings.
+quickAnswer: WTT Champions Chongqing 2027 runs on the dates March 9–14, 2027, and the venue for all six days is the Bloomage Biotech Biohyalux ECM Arena in Chongqing, China. The event page at koobit.com shows the session schedule and links to ticket sellers. Koobit itself compares sellers and does not sell tickets. WTT Champions Chongqing is a singles-only stop on the WTT Series, so the field is drawn mostly from the top of the world rankings.
 faq:
   - q: What are the dates and venue of WTT Champions Chongqing 2027?
     a: The dates are March 9–14, 2027. All six days are at the Bloomage Biotech Biohyalux ECM Arena in Chongqing, China.
   - q: Where are tickets for WTT Champions Chongqing 2027 sold?
-    a: Tickets are sold through Koobit, on the event's page at koobit.com. That page also shows the schedule and the prices for each session and seating area.
+    a: Koobit compares sellers and does not sell tickets itself. Its event page at koobit.com shows the schedule and links to them.
   - q: What kind of tournament is a WTT Champions event?
     a: It is a singles-only event on the WTT Series, run by World Table Tennis, with one men's draw and one women's draw. Players get in mainly by world ranking, so there are no qualifying rounds, and the tier sits just below the Grand Smashes.
   - q: Do I need my passport to get into the arena?
@@ -39,6 +37,10 @@ faq:
     a: Chongqing Jiangbei International Airport (CKG) is on Rail Transit Lines 3 and 10. High-speed trains stop at Chongqing North and Chongqing West, and both stations connect to the metro. Within the city, people use the metro for longer trips and the Didi app for short hops on the hills.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
+eventOrganizer:
+  name: World Table Tennis
+  url: https://www.worldtabletennis.com
 ---
 
 ## Six days of elite singles
@@ -53,17 +55,17 @@ Champions tournaments are singles only, with one men's draw and one women's draw
 
 The opening days fit more matches into each session. Later in the week the programme narrows to quarterfinals, semifinals and the two finals. World Table Tennis publishes the daily order of play on worldtabletennis.com, including which match is on which table.
 
-## Tickets on koobit.com
+## Comparing tickets on koobit.com
 
-Tickets for WTT Champions Chongqing 2027 are sold through Koobit. The event page is at koobit.com, and it holds both the tickets and the schedule. Prices vary by session and seating area, and they are shown on that page.
+The event page for WTT Champions Chongqing 2027 at koobit.com shows the schedule and links to ticket sellers, including resellers.
 
 Finals sessions are the hardest seats to get at any Chinese table tennis event. Fans who mainly want to see a lot of top players often pick the early days. Those sessions offer more matches for one ticket, and the big names still have to play their opening rounds.
 
 ## Cheering, silence and the ticket check
 
-The crowd follows a set of etiquette that visitors pick up quickly:
+The crowd follows a few rules that visitors pick up quickly:
 
-- **Real-name entry.** Big sporting events in China usually tie each ticket to an ID document. Foreign fans normally carry the passport they used to buy.
+- **Real-name entry.** Big sporting events in China usually tie each ticket to an ID document. Foreign fans normally carry the passport they used to buy their ticket.
 - **Stillness during rallies.** People stay in their seats while the ball is in play. They walk the aisles between points or when players change ends.
 - **No flash.** A flash going off near the court distracts the players, and stewards act on it.
 - **The chant.** The cheer you hear most is *jiāyóu* (加油), roughly "come on!" It is shouted for home players and visiting favourites alike.

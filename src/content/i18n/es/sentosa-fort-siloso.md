@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sentosa-fort-siloso
-srcHash: 'ed7bcbfeae51'
+srcHash: '2e6b219b22d8'
 title: 'Fort Siloso: Guía de viaje de Sentosa (4,6★)'
 description: 'Fort Siloso, el fuerte costero de la Segunda Guerra Mundial restaurado en Sentosa, se encuentra en el extremo occidental de Siloso Road y abre todos los días de 9:00 a 18:00. 4,6★ (2.672 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Fort Siloso, el fuerte costero de la Segunda Guerra Mundial restaurado en Sentosa, se encuentra en el extremo occidental de Siloso Road y abre todos los días de 9:00 a 18:00. Las mañanas de fin de semana entre las 9:00 y las 11:00 son el momento más tranquilo, así que aprovecha esa franja si quieres tener las baterías de artillería y los túneles para ti solo. Reserva al menos dos horas para recorrer todo el recinto, y más si te apasiona la historia militar.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es Fort Siloso adecuado para niños?
     a: Sí, las pantallas táctiles interactivas, la artillería real a la que se puede acceder y la pasarela Skywalk mantienen entretenidos a la mayoría de los niños, aunque las Cámaras de la Rendición, por su temática bélica, resultan más apropiadas para niños mayores.
   - q: ¿Qué más hay cerca de Fort Siloso?
-    a: Siloso Beach está a un corto paseo, y el Sentosa Merlion y la estación del teleférico se pueden alcanzar en la misma ruta de autobús lanzadera gratuito.
+    a: Siloso Beach está a un corto paseo, y a la estación del teleférico se puede llegar en la misma línea de autobús lanzadera gratuito.
 ---
 
 Se llega a Fort Siloso caminando, en bicicleta o en el autobús gratuito Sentosa Bus A hasta el final de Siloso Road, donde el dosel de la jungla se espesa y la costa se adentra hacia el estrecho de Singapur. Se trata del único fuerte costero completamente conservado que queda en el país, construido por los británicos en la década de 1880 y ampliado durante las dos guerras mundiales para proteger el acceso al puerto.
@@ -52,6 +52,6 @@ La entrada se compra en la puerta o con antelación por internet; conviene consu
 
 ## Paradas cercanas que vale la pena combinar
 
-Fort Siloso está lo bastante cerca de Siloso Beach como para llegar caminando desde la entrada del fuerte hasta la arena en pocos minutos, lo que lo convierte en una combinación sencilla para un itinerario de medio día. El Sentosa Merlion y la estación del teleférico se alcanzan en un breve trayecto por la misma ruta de autobús gratuito.
+Fort Siloso está lo bastante cerca de Siloso Beach como para llegar caminando desde la entrada del fuerte hasta la arena en pocos minutos, lo que lo convierte en una combinación sencilla para un itinerario de medio día. La estación del teleférico queda a un breve trayecto en la misma línea de autobús gratuito.
 
 Si la historia militar te ha enganchado, las exhibiciones cercanas de Images of Singapore y el sendero Sentosa Nature Discovery añaden contexto sobre el pasado bélico y ecológico de la isla, sin necesidad de organizar una salida aparte.

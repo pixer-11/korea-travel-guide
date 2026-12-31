@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: sapporo-hokkaido-jingu
-srcHash: '38e885504953'
+srcHash: '41ca81667853'
 title: 'Hokkaido Jingu: Guía de viaje de Sapporo (4.6★)'
-description: 'Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, dentro de los terrenos boscosos del parque Maruyama. 4.6★ (17.068 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, dentro de los terrenos boscosos del parque Maruyama. Abre todos los días de 6:00 a 17:00, y el momento más tranquilo para visitarlo es entre las 7:00 y las 8:00 cualquier día, o de 16:00 a 17:00 entre semana, ya que los fines de semana la afluencia de visitantes aumenta rápidamente de 9:00 a 16:00. Conviene reservar entre 45 minutos y una hora, más si después se pasea por el parque o se sube al monte Maruyama.
+description: 'Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, junto al frondoso parque Maruyama. 4.6★ (17.068 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, junto al frondoso parque Maruyama. Abre todos los días, de 6:00 a 17:00 de abril a octubre y de 7:00 a 16:00 de noviembre a febrero. Los momentos más tranquilos para visitarlo son de 7:00 a 8:00 cualquier día o, de marzo a octubre, de 16:00 a 17:00 entre semana, ya que los fines de semana la afluencia de visitantes aumenta rápidamente de 9:00 a 16:00. Conviene reservar entre 45 minutos y una hora, más si después se pasea por el parque o se sube al monte Maruyama.
 faq:
   - q: ¿Cómo se llega a Hokkaido Jingu?
     a: Hay que tomar la línea de metro Tozai hasta la estación Maruyama Koen y caminar unos 15 minutos cuesta arriba a través del parque Maruyama hasta llegar al torii principal del santuario.
   - q: ¿Cuál es el horario de apertura?
-    a: Hokkaido Jingu abre todos los días de 6:00 a 17:00 y no tiene día de cierre semanal.
+    a: Hokkaido Jingu abre todos los días. El horario es de 6:00 a 17:00 de abril a octubre, de 7:00 a 17:00 en marzo y de 7:00 a 16:00 de noviembre a febrero. En torno a Año Nuevo se aplica un horario especial.
   - q: ¿Cuándo hay menos afluencia de visitantes?
-    a: Entre semana, las franjas más tranquilas son de 7:00 a 8:00 y de 16:00 a 17:00, con más afluencia de 10:00 a 12:00. Los fines de semana conviene ir entre las 7:00 y las 8:00, ya que a partir de las 9:00 la afluencia aumenta rápidamente y se mantiene alta hasta aproximadamente las 16:00.
+    a: Entre semana, las franjas más tranquilas son de 7:00 a 8:00 y, de marzo a octubre, de 16:00 a 17:00, con más afluencia de 10:00 a 12:00. Los fines de semana conviene ir entre las 7:00 y las 8:00, ya que a partir de las 9:00 la afluencia aumenta rápidamente y se mantiene alta hasta aproximadamente las 16:00.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Para recorrer solo los terrenos del santuario basta con 45 minutos a una hora; si se añade un paseo por el parque Maruyama o la subida al monte Maruyama, conviene calcular medio día.
   - q: ¿Hay que pagar entrada?
@@ -30,15 +30,15 @@ En el salón principal, el ritual es sencillo: se lanza una moneda a la caja de 
 
 ## El parque Maruyama y la montaña que lo domina
 
-Hokkaido Jingu se encuentra dentro del parque Maruyama, uno de los espacios verdes más queridos de Sapporo y un lugar célebre para el hanami cuando florecen los cerezos, a finales de abril o principios de mayo. Por los senderos más tranquilos del parque suelen aparecer ardillas salvajes e incluso, de vez en cuando, algún zorro rojo de Ezo.
+Hokkaido Jingu se encuentra junto al parque Maruyama, uno de los espacios verdes más queridos de Sapporo y un lugar célebre para el hanami cuando florecen los cerezos, a finales de abril o principios de mayo. Por los senderos más tranquilos del parque suelen aparecer ardillas salvajes e incluso, de vez en cuando, algún zorro rojo de Ezo.
 
-A quien le sobre energía, cerca del santuario comienza el sendero que sube al monte Maruyama, con un recorrido de ida y vuelta de entre 60 y 90 minutos hasta una cima con amplias vistas sobre Sapporo. Es un camino constante y bien señalizado, no una ruta técnica, así que se puede hacer con calzado de calle normal.
+Si aún le quedan energías, cerca del santuario comienza el sendero que sube al monte Maruyama. Reserve entre 60 y 90 minutos para la ida y vuelta a la cima, desde donde se disfruta de amplias vistas de Sapporo. Es un camino constante y bien señalizado, no una ruta técnica, así que se puede hacer con calzado de calle normal.
 
 ## Cuándo ir
 
-Hokkaido Jingu abre todos los días de 6:00 a 17:00 y no cierra ningún día de la semana. Dada su popularidad, elegir bien el momento de la visita importa más que en un santuario menos concurrido.
+Hokkaido Jingu abre todos los días y el horario varía según la época del año: de 6:00 a 17:00 de abril a octubre, de 7:00 a 17:00 en marzo y de 7:00 a 16:00 de noviembre a febrero. Dada su popularidad, elegir bien el momento de la visita importa más que en un santuario menos concurrido.
 
-Entre semana, las franjas de 7:00 a 8:00 y de 16:00 a 17:00 suelen mantenerse relativamente tranquilas, mientras que de 10:00 a 12:00 es el tramo más concurrido. Los fines de semana son distintos: ir temprano por la mañana es la mejor opción para disfrutar de una visita más tranquila, ya que la afluencia tiende a aumentar conforme avanza el día.
+Entre semana, la franja de 7:00 a 8:00 suele ser relativamente tranquila, al igual que la de 16:00 a 17:00 de marzo a octubre, mientras que el tramo de 10:00 a 12:00 es el más concurrido. Los fines de semana son distintos: ir temprano por la mañana es la mejor opción para disfrutar de una visita más tranquila, ya que la afluencia tiende a aumentar conforme avanza el día.
 
 Año Nuevo es la excepción a todo esto. El hatsumode, la primera visita del año al santuario, provoca aquí filas enormes a principios de enero, y en esas fechas los patrones habituales de afluencia dejan de aplicarse.
 

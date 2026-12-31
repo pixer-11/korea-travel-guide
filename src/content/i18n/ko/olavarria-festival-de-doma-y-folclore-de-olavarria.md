@@ -1,17 +1,17 @@
 ---
 lang: ko
 slug: olavarria-festival-de-doma-y-folclore-de-olavarria
-srcHash: '8040645fed88'
+srcHash: '75b3c8f76f1c'
 title: '올라바리아 도마·민속 축제: 일정, 티켓, 장소 안내 (올라바리아)'
-description: 2027년 올라바리아 도마·민속 축제(Festival de Doma y Folclore de Olavarría)의 일정은 2월 12~14일이며, 장소는 부에노스아이레스주의 올라바리아 농촌협회 행사장입니다. 티켓 판매처는 festivalolavarria.com.ar입니다.
-quickAnswer: 2027년 올라바리아 도마·민속 축제(Festival de Doma y Folclore de Olavarría)의 일정은 2월 12~14일입니다. 장소는 부에노스아이레스주에 있는 올라바리아 농촌협회 행사장(Predio Sociedad Rural de Olavarría)이며, 티켓은 festivalolavarria.com.ar에서 판매합니다. 23회째를 맞는 이번 전국 축제의 출연진에는 아벨 핀토스(Abel Pintos)와 에우헤니아 케베도(Eugenia Quevedo)가 이름을 올렸습니다. 가우초들이 야생마를 길들이는 도마 경기와 민속 음악 공연을 한 행사장에서 모두 즐길 수 있습니다.
+description: 2027년 올라바리아 도마·민속 축제(Festival de Doma y Folclore de Olavarría)의 일정은 2월 12~14일이며, 장소는 부에노스아이레스주의 올라바리아 농촌협회 행사장입니다. festivalolavarria.com.ar의 경품 추첨 패키지에는 사흘 내내 사용할 수 있는 입장권 2장이 포함되어 있습니다.
+quickAnswer: 2027년 올라바리아 도마·민속 축제(Festival de Doma y Folclore de Olavarría)의 일정은 2월 12~14일입니다. 장소는 부에노스아이레스주에 있는 올라바리아 농촌협회 행사장(Predio Sociedad Rural de Olavarría)입니다. festivalolavarria.com.ar의 경품 추첨 패키지에는 사흘 내내 사용할 수 있는 입장권 2장이 포함되어 있습니다. 23회째를 맞는 이번 전국 축제의 출연진에는 아벨 핀토스(Abel Pintos)와 에우헤니아 케베도(Eugenia Quevedo)가 이름을 올렸습니다. 가우초들이 야생마를 길들이는 도마 경기와 민속 음악 공연을 한 행사장에서 모두 즐길 수 있습니다.
 faq:
   - q: 2027년 올라바리아 도마·민속 축제의 일정은 어떻게 되나요?
     a: 제23회 축제의 일정은 2027년 2월 12~14일, 사흘입니다. 사흘 모두 장소는 올라바리아 농촌협회 행사장(Predio Sociedad Rural de Olavarría)입니다.
   - q: 2027년 출연진은 누구인가요?
-    a: 2027년 출연진에는 아벨 핀토스(Abel Pintos)와 에우헤니아 케베도(Eugenia Quevedo)가 이름을 올렸습니다. 날짜별 전체 프로그램은 festivalolavarria.com.ar에 나와 있습니다.
+    a: 2027년 출연진에는 아벨 핀토스(Abel Pintos)와 에우헤니아 케베도(Eugenia Quevedo)가 이름을 올렸습니다. 아벨 핀토스의 출연일은 2월 13일 토요일입니다. 축제 웹사이트에서 전체 출연진을 한눈에 확인할 수 있습니다.
   - q: 티켓은 어디에서 판매하나요?
-    a: 티켓은 공식 페이지인 festivalolavarria.com.ar/page/compra에서 판매합니다. 날짜별 가격도 같은 페이지에 게시되어 있습니다.
+    a: festivalolavarria.com.ar/page/compra의 경품 추첨 패키지에는 사흘 내내 사용할 수 있는 입장권 2장이 포함되어 있습니다.
   - q: 부에노스아이레스에서 올라바리아까지는 어떻게 가나요?
     a: 올라바리아는 부에노스아이레스에서 남서쪽으로 약 350km 떨어져 있습니다. 레티로(Retiro) 터미널에서 장거리 버스가 운행합니다. 자동차로 갈 때는 보통 국도 3호선(Ruta Nacional 3)을 타다가 올라바리아 방면으로 빠지며, 도시 안으로는 국도 226호선(Ruta Nacional 226)이 지나갑니다. 행사장까지 마지막 구간은 택시나 레미스(remis)로 이동할 수 있습니다.
   - q: 도마란 무엇이며, 스페인어를 몰라도 즐길 수 있나요?
@@ -36,7 +36,7 @@ faq:
 
 도마(doma)는 가우초식으로 야생마를 타는 경기입니다. 히네테(jinete)라 불리는 기수는 길들지 않은 말 위에서 경적이 울릴 때까지 버텨야 합니다. 그동안 아파드리나도르(apadrinador)들이 옆에서 말을 타고 나란히 달리다가 기수를 안전하게 끌어냅니다. 주(州) 단위 도마 축제에서는 보통 안장 종류에 따라 종목을 나눕니다. 갈기를 움켜쥐고 안장 없이 타는 크리나 림피아(crina limpia), 구루파 수레라(gurupa surera), 바스토스 콘 엔시메라(bastos con encimera)가 대표적입니다. 심판은 말 위에서 버틴 시간뿐 아니라 기승 내용과 자세까지 함께 채점합니다.
 
-경기 해설은 렐라토르(relator)의 몫입니다. 렐라토르는 운율을 맞추고 농담을 곁들인 스페인어로 확성기를 통해 모든 경기를 중계합니다. 도마 축제에서는 대개 오후에 경기가, 밤에는 민속 음악 무대가 이어집니다. 날짜별 진행 순서는 티켓 구매 링크와 함께 festivalolavarria.com.ar에 게시됩니다.
+경기 해설은 렐라토르(relator)의 몫입니다. 렐라토르는 운율을 맞추고 농담을 곁들인 스페인어로 확성기를 통해 모든 경기를 중계합니다. 도마 축제에서는 대개 오후에 경기가, 밤에는 민속 음악 무대가 이어집니다. 축제 웹사이트에는 전체 출연진이 한데 나와 있으며, 아벨 핀토스의 출연일은 2월 13일 토요일입니다.
 
 ## 올라바리아 사람들처럼 축제 즐기기
 
@@ -45,5 +45,5 @@ faq:
 - **옷차림:** 2월의 팜파스는 한여름입니다. 현지 사람들은 낮에는 경기장에서 모자를 쓰고, 밤 공연을 위해 가벼운 겉옷을 챙겨 옵니다.
 - **문화로서의 옷:** 관객들 사이에서 보이나(boina), 봄바차스 데 캄포(bombachas de campo), 알파르가타(alpargata)를 자주 보게 됩니다. 분장용 의상이 아니라 가우초들이 평소에 입는 옷입니다.
 - **박수:** 관객들은 득점한 기수와 똑같이 낙마한 기수에게도 힘찬 박수를 보냅니다. 말이 날뛸 때 환호하는 것도 자연스러운 일입니다.
-- **티켓:** 공식 판매 페이지는 festivalolavarria.com.ar/page/compra이며, 날짜별 가격도 이 페이지에 나와 있습니다.
+- **티켓:** festivalolavarria.com.ar/page/compra의 경품 추첨 패키지에는 사흘 내내 사용할 수 있는 입장권 2장이 포함되어 있습니다.
 - **숙소:** 축제 기간에 외지에서 온 방문객들은 대개 코로넬 올라바리아 광장(Plaza Coronel Olavarría) 주변의 올라바리아 시내나, 차로 동쪽으로 조금만 가면 닿는 아술(Azul)에 묵습니다.

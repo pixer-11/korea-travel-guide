@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-pantheon
-srcHash: 'a57784410c77'
+srcHash: '24e96a65ff9d'
 title: 'Panteón de París: guía de viaje (4.6★)'
 description: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Con 4.6★ y 69,926 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Abre de 10:00 a 18:30 de abril a septiembre y de 10:00 a 18:00 de octubre a marzo, salvo el primer lunes laborable de cada mes, cuando abre a mediodía. Los días en que abre a las 10:00, la hora más tranquila es de 10:00 a 11:00. Conviene evitar los sábados y domingos de 13:00 a 18:00, cuando se concentra la mayor afluencia. Para recorrer la nave, ver el péndulo de Foucault y bajar a la cripta donde reposan Voltaire, Victor Hugo y Marie Curie, calcule unos 90 minutos.
@@ -20,7 +20,7 @@ faq:
 
 ## De iglesia a mausoleo
 
-El frontón descansa sobre veintidós columnas corintias. Encima, grabada en mayúsculas, se lee la inscripción *Aux grands hommes la patrie reconnaissante*: «A los grandes hombres, la patria agradecida». Fue Luis XV quien encargó el edificio como iglesia dedicada a Santa Genoveva, patrona de París. Su arquitecto, Jacques-Germain Soufflot, murió en 1780 sin verlo terminado. En 1791, la Revolución convirtió aquella iglesia inacabada en mausoleo nacional.
+El frontón descansa sobre veintidós columnas corintias. Encima, grabada en mayúsculas, se lee la inscripción *Aux grands hommes la patrie reconnaissante*: «A los grandes hombres, la patria agradecida». Fue Luis XV quien encargó el edificio como iglesia dedicada a Santa Genoveva, patrona de París. Su arquitecto, Jacques-Germain Soufflot, murió en 1780 sin verlo terminado. En 1791, la Revolución convirtió el edificio recién terminado en mausoleo nacional antes de que fuera consagrado como iglesia.
 
 El edificio corona la Montaña de Santa Genoveva (Montagne Sainte-Geneviève), el punto más alto de la Orilla Izquierda. Desde la escalinata, la rue Soufflot desciende en línea recta hacia el Jardín de Luxemburgo (Jardin du Luxembourg), y en los días despejados se distingue al fondo la Torre Eiffel.
 

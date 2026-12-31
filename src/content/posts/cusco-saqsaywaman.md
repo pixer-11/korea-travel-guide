@@ -68,14 +68,14 @@ faq:
   - q: Can I walk to Saqsaywaman from central Cusco?
     a: Yes. From the Plaza de Armas, take Calle Suecia or go via the Church of San Cristóbal. It's a steep 20–30 minute climb at around 3,700 metres, so take a taxi if you have only just arrived in Cusco.
   - q: Do I need a separate ticket?
-    a: No. Entry is on the Boleto Turístico del Cusco, which also covers Q'enqo, Puka Pukara and Tambomachay. It's sold at the official COSITUC office and at the entrance, where current prices are posted.
+    a: No. Entry is on the Boleto Turístico del Cusco, which also covers Q'enqo, Puka Pukara and Tambomachay. You must show your ID with your ticket. It's sold at the official COSITUC office and at the entrance, where current prices are posted.
   - q: How long should I spend there?
     a: Allow 1.5–2 hours for the site. Allow half a day if you add Cristo Blanco, Q'enqo and the sites further up the road.
   - q: What are the opening hours?
     a: It is open 7am–5:30pm every day. Hours can change, so check the Ministry of Culture's official site before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-22'
+updatedDate: '2026-12-31'
 ---
 
 ## Walls that swallow a person
@@ -114,6 +114,6 @@ How entry works:
 
 - Admission is on the **Boleto Turístico del Cusco**, sold at the official COSITUC office in town and at the site's entrance. Current prices and versions are posted there.
 - The partial ticket for this circuit also covers Q'enqo, Puka Pukara and Tambomachay, so plan them for the same day.
-- Keep your ticket handy, because it gets stamped at each site.
+- Keep your personal tourist ticket handy. You must show your ID with it.
 
 Locals in traditional dress, often with a llama or alpaca, pose near the entrance. They expect a tip for each photo, so ask first. Stay on the marked paths and off the walls themselves. Guards enforce this. A brimmed hat and water matter here: the esplanade has almost no shade, and the sun at this altitude burns quickly.

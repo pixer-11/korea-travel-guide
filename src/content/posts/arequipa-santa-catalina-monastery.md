@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJvQaEStk3B5ERkAXTm611nwY
   name: Santa Catalina Monastery
-  address: 'Santa Catalina 301, Arequipa 04001, Peru'
+  address: Santa Catalina 301, Arequipa 04001, Peru
   rating: 4.7
   userRatingsTotal: 10620
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=477229474028651920&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=477229474028651920&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -16.396109499999998
   lng: -71.5365771
   phone: +51 54 221213
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
     updated: 2026-10-22T00:00:00.000Z
     weekdayQuiet:
@@ -53,44 +44,33 @@ place:
       - 12
       - 13
     venueId: ven_59776e3131366d5458416b52453542336b7453456151764a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 8:00 PM'
+    - 'Wednesday: 9:00 AM – 8:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://santacatalina.org.pe/
 tags:
   - arequipa
   - Santa Catalina Monastery
-quickAnswer: >-
-  Santa Catalina Monastery sits at Santa Catalina 301 in Arequipa's historic
-  centre, a short walk north of the Plaza de Armas. It's a 16th-century
-  Dominican convent that works like a small walled town, and you need two to
-  three hours to see it properly. Go between 9am and 10am on any day, or 4pm–5pm
-  on weekends, and stay away from weekends between 12pm and 2pm.
+quickAnswer: Santa Catalina Monastery sits at Santa Catalina 301 in Arequipa's historic centre, a short walk north of the Plaza de Armas. It's a 16th-century Dominican convent that works like a small walled town, and you need two to three hours to see it properly. Go between 9am and 10am on any opening day for a full visit, or from 4pm to 5pm on weekends for a short look round. Avoid weekends between noon and 2pm.
 faq:
   - q: When is the quietest time to visit Santa Catalina Monastery?
-    a: >-
-      Between 9am and 10am on any day of the week, and also 4pm–5pm on weekends.
-      Avoid weekends from 12pm to 2pm, which is the busiest window.
+    a: Between 9am and 10am on any opening day, and also from 4pm to 5pm on weekends. The monastery closes on Good Friday, Christmas Day and New Year's Day. Avoid weekends from 12pm to 2pm, which is the busiest window.
   - q: How long should I spend inside?
-    a: >-
-      Plan on two to three hours. A guided tour covers the main cloisters and
-      cells. Allow extra time to walk the painted lanes and go up to the walkway
-      with the El Misti view.
+    a: Plan on two to three hours. A guided tour covers the main cloisters and cells. Allow extra time to walk the painted lanes and go up to the walkway with the El Misti view.
   - q: Where is it and how do I get there?
-    a: >-
-      It's at Santa Catalina 301, a few blocks north of the Plaza de Armas in
-      Arequipa's historic centre. Most visitors staying in the centre walk
-      there. Taxis know it by name.
+    a: It's at Santa Catalina 301, a few blocks north of the Plaza de Armas in Arequipa's historic centre. Most visitors staying in the centre walk there. Taxis know it by name.
   - q: Is a guided tour worth it?
-    a: >-
-      Yes, on a first visit. The complex has little signage, and a guide
-      explains the cells, the novice system and the history of the order. Guides
-      are arranged at the entrance, and the ticket desk can tell you how they're
-      paid.
+    a: Yes, on a first visit. The complex has little signage, and a guide explains the cells, the novice system and the history of the order. Guides are arranged at the entrance, and the ticket desk can tell you how they're paid.
   - q: What is there to see nearby?
-    a: >-
-      Museo Santuarios Andinos (the Juanita mummy), the Basilica Cathedral and
-      Iglesia de la Compañía are all a short walk away. The Mirador de
-      Yanahuara, across the river, is a quick taxi ride.
+    a: Museo Santuarios Andinos (the Juanita mummy), the Basilica Cathedral and Iglesia de la Compañía are all a short walk away. The Mirador de Yanahuara, across the river, is a quick taxi ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-22'
+updatedDate: '2026-12-31'
 ---
 
 ## A town behind a single wall
@@ -99,7 +79,7 @@ From Calle Santa Catalina you see a long, high wall of pale stone and very littl
 
 The monastery was founded in the late 16th century. For almost four hundred years it stayed closed to outsiders, and it only opened to the public in 1970. A community of nuns still lives in one part of the complex, which stays off limits. The rest is yours to walk.
 
-It's one of the most visited sights in Arequipa and one of the most reviewed. Don't expect it to yourself. Expect a place big enough that the crowd thins once you leave the first courtyards.
+It's one of the most visited sights in Arequipa. Don't expect it to yourself. Expect a place big enough that the crowd thins once you leave the first courtyards.
 
 ## Calle Toledo, Calle Granada and the colours of the walls
 
@@ -107,7 +87,7 @@ The lanes inside carry the names of Spanish cities: Toledo, Granada, Córdoba, S
 
 What makes them so photographed is the paint. Some stretches are washed a deep indigo blue. Others are a strong terracotta red, with geraniums in pots set against the plaster. The colours are block-sized, so each turn takes you from one into the other.
 
-Calle Córdoba is the lane most people come back to, with its blue walls and potted flowers. Follow the lanes in order rather than heading for one famous spot, because the layout makes more sense once you've walked it as a town.
+Calle Córdoba is the lane most people come back to, with its long white wall, barred windows and potted geraniums. Follow the lanes in order rather than heading for one famous spot, because the layout makes more sense once you've walked it as a town.
 
 ## Cells, kitchens and the laundry
 
@@ -128,9 +108,9 @@ There's also a raised walkway on the upper level. From it you look over the tile
 
 Timing matters more here than at most sights. The quietest window is 9am–10am, on weekdays and weekends alike. On weekends, 4pm–5pm is quiet too.
 
-Don't arrive on a weekend between 12pm and 2pm. That's when the entrance area and the best-known lanes are at their fullest, and the slow photo queues on Calle Córdoba get longer. The monastery opens at 9am and closes at 5pm, so the late weekend window gives you only an hour.
+Don't arrive on a weekend between 12pm and 2pm. That's when the entrance area and the best-known lanes are at their fullest, and the slow photo queues on Calle Córdoba get longer. The monastery opens at 9am. Last entry is at 5pm on most days, and a visit on your own takes one and a half to two hours.
 
-Hours at museums like this one shift through the year, and the monastery has held evening openings on some nights. Check the official site for this month's schedule, last entry included. Morning light is softer on the white stone. Late-afternoon sun brings out the reds and blues.
+On Tuesdays and Wednesdays it stays open until 8pm, with last entry at 7pm. The monastery closes on Good Friday, Christmas Day and New Year's Day. Morning light is softer on the white stone. Late-afternoon sun brings out the reds and blues.
 
 ## Hiring a guide at the gate
 
@@ -140,6 +120,7 @@ How the guides are paid isn't fixed, so ask at the ticket desk when you buy your
 
 Some practical points:
 
+- **Bring identification.** Foreign adults should bring a passport or identity document, and foreign visitors aged 7 to 18 need ID showing their age.
 - **Respect the cloister.** One section is still a working convent, and the doors there stay closed.
 - **Keep your voice down** in the chapel and the cells.
 - **Ask before you use a tripod.** Photography is part of the visit, but the rules can change.

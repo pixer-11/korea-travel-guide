@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-ben-nghe-street-food
-srcHash: 'ffc8a5cc881a'
+srcHash: '7f4e55b44a9a'
 title: 'Ben Nghe Street Food: dónde comer en Ho Chi Minh'
 description: 'Ben Nghe Street Food (134 Nam Kỳ Khởi Nghĩa, Distrito 1) es un extenso patio de comidas al aire libre que reúne decenas de puestos de comida callejera vietnamita en un espacio techado y adaptado para turistas: carnes a la parrilla, mariscos, pho, banh xeo y cocos frescos incluidos.'
 quickAnswer: 'Ben Nghe Street Food (134 Nam Kỳ Khởi Nghĩa, Distrito 1) es un extenso patio de comidas al aire libre que reúne decenas de puestos de comida callejera vietnamita en un espacio techado y adaptado para turistas: carnes a la parrilla, mariscos, pho, banh xeo y cocos frescos incluidos. Es una buena opción si quieres variedad de comida callejera sin tener que ir de puesto en puesto por la calle, aunque los precios son algo más altos que comer en un solo carrito. Ve con hambre, ve en grupo para compartir platos, y prepárate para un ambiente animado, con humo y bancos de plástico, que se disfruta mejor por la noche.'
@@ -22,7 +22,7 @@ faq:
 
 Ben Nghe Street Food resuelve un problema real para los visitantes: la mejor comida callejera de Ho Chi Minh City suele estar dispersa en carritos sin marcar en las aceras, sin menús en inglés y con estándares de higiene irregulares. Este lugar reúne toda esa experiencia en una sola dirección: un patio de comidas semiabierto, al estilo mercado nocturno, en el Distrito 1, con hileras de puestos de parrilla, peceras con mariscos y mesas de hot pot.
 
-Con una calificación de 4.3 basada en casi 13,000 reseñas, es claramente una opción probada para los viajeros que quieren probar la cultura de comida callejera de Saigón sin tener que adivinar. Funciona menos como un restaurante único y más como una colección curada de vendedores bajo un mismo techo, lo que facilita probar una gran variedad en una sola visita.
+Es una forma práctica de probar la comida callejera de Saigón sin tener que ir buscando los puestos uno por uno. Funciona menos como un restaurante único y más como una colección curada de vendedores bajo un mismo techo, lo que facilita probar una gran variedad en una sola visita.
 
 ## Cómo llegar
 
@@ -40,7 +40,7 @@ Lo que encontrarás es una amplia variedad de clásicos callejeros vietnamitas, 
 - **Cocos frescos y jugo de caña de azúcar** – las bebidas favoritas para refrescarse entre plato y plato a la parrilla.
 - **Bo la lot** (carne de res a la parrilla envuelta en hoja de betel) y otros platos para asar uno mismo en algunos puestos.
 
-Al tratarse de un patio con múltiples vendedores, las porciones suelen ser de tamaño pequeño a mediano y se cobran por separado: lo habitual es pedir varios platos por persona y compartir. El nivel de precios es económico para lo que es la comida callejera en Ho Chi Minh City, aunque un poco más alto que lo que pagarías al parar a un vendedor callejero individual.
+Las porciones suelen ser de tamaño pequeño a mediano y cada plato tiene su propio precio. Pide varios platos por persona y compártelos, como hace la mayoría de los comensales. Calcula que gastarás un poco más que en un carrito callejero.
 
 ## Cuándo ir
 
@@ -51,5 +51,5 @@ Las noches, de aproximadamente 6 a 9 pm, son cuando el lugar está más animado:
 - Lleva algo de efectivo (dong vietnamitas) en pequeñas denominaciones, ya que no todos los puestos individuales aceptan tarjeta, aunque el lugar en general está acostumbrado a turistas.
 - Los menús en inglés y los carteles con fotos son comunes, pero señalar los platos o las fotos sigue siendo útil para cualquier cosa que no esté etiquetada.
 - Vale la pena llevar servilletas y toallitas húmedas: aquí se come mucho con las manos.
-- Combina la visita con un paseo nocturno hasta la cercana Catedral y la Oficina de Correos, ambas hermosamente iluminadas después del anochecer, o continúa hasta el Saigon Skydeck en la Torre Financiera Bitexco (Bitexco Financial Tower) para una vista desde la azotea que cierre bien la noche.
+- Combina la visita con un paseo nocturno hasta la cercana Catedral y la Oficina de Correos, ambas hermosamente iluminadas después del anochecer, o continúa hasta el Saigon Skydeck en la Torre Financiera Bitexco (Bitexco Financial Tower) para cerrar la noche disfrutando de una vista panorámica a través de sus ventanales de piso a techo.
 - Como en cualquier patio de comidas de alta rotación, los estándares y los vendedores específicos pueden cambiar con el tiempo, así que confirma localmente la oferta actual de puestos y los horarios en lugar de asumir que una visita anterior coincidirá exactamente con la de hoy.

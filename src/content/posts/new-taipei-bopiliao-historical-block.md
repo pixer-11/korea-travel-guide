@@ -1,9 +1,6 @@
 ---
 title: 'Bopiliao Historical Block: Taipei Travel Guide (4.2★)'
-description: >-
-  Bopiliao Historical Block sits in Wanhua District, Taipei City, a short walk
-  from the Ximending and Longshan Temple area. It's open Tuesday–Sunday 9am–6pm,
-  closed Mondays. 4.2★ (14,047 reviews). What visitors say, hours, and tips.
+description: Bopiliao Historical Block sits in Wanhua District, Taipei City, a short walk from the Ximending and Longshan Temple area. The outdoor lane is open Tuesday to Sunday from 9am to 9pm and the indoor rooms until 6pm. Both close on Mondays. 4.2★ (14,047 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: hidden-gem
@@ -19,61 +16,46 @@ gallery: []
 place:
   id: ChIJ3bYX0KipQjQR6Q_UrbthM_8
   name: Bopiliao Historical Block
-  address: >-
-    Lane 173, Kangding Rd, Fuyin Village, Wanhua District, Taipei City, Taiwan
-    108
+  address: Lane 173, Kangding Rd, Fuyin Village, Wanhua District, Taipei City, Taiwan 108
   rating: 4.2
   userRatingsTotal: 14047
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18389149162187001833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18389149162187001833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.036838
   lng: 121.50216479999999
   phone: +886 2 2302 3199
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 9:00 PM'
+    - 'Wednesday: 9:00 AM – 9:00 PM'
+    - 'Thursday: 9:00 AM – 9:00 PM'
+    - 'Friday: 9:00 AM – 9:00 PM'
+    - 'Saturday: 9:00 AM – 9:00 PM'
+    - 'Sunday: 9:00 AM – 9:00 PM'
+  hoursSource: https://www.bopiliao.taipei/Event_News/Detail/80
 tags:
   - taipei
   - old quarter
-quickAnswer: >-
-  Bopiliao Historical Block sits in Wanhua District, Taipei City, a short walk
-  from the Ximending and Longshan Temple area. It's open Tuesday–Sunday 9am–6pm,
-  closed Mondays. Give it 45–60 minutes, pairing it with nearby Longshan Temple.
-  Go on a weekday morning right at opening to beat tour groups and school trips.
+quickAnswer: Bopiliao Historical Block sits in Wanhua District, Taipei City, a short walk from the Ximending and Longshan Temple area. The outdoor lane is open Tuesday to Sunday from 9am to 9pm and the indoor rooms until 6pm. Both close on Mondays. Give it 45–60 minutes, pairing it with nearby Longshan Temple. Go on a weekday morning right at opening to beat tour groups and school trips.
 faq:
   - q: How do I get to Bopiliao Historical Block?
-    a: >-
-      It's in Taipei City's Wanhua District, a few minutes' walk from Longshan
-      Temple MRT Station (Blue Line), Exit 3.
+    a: It's in Taipei City's Wanhua District, a few minutes' walk from Longshan Temple MRT Station (Blue Line), Exit 3.
   - q: How much time should I budget?
-    a: >-
-      45 minutes covers a full walk-through; allow up to 90 minutes if you
-      linger in the education center's exhibitions.
+    a: 45 minutes covers a full walk-through; allow up to 90 minutes if you linger in the education center's exhibitions.
   - q: Is there an entrance fee?
-    a: >-
-      Walking through the outdoor historical block is free. Some indoor
-      exhibitions may occasionally have separate arrangements, so check posted
-      signage on arrival.
+    a: Walking through the outdoor historical block is free. Some indoor exhibitions may occasionally have separate arrangements, so check posted signage on arrival.
   - q: What are the opening hours?
-    a: 'Tuesday to Sunday, 9am–6pm. It''s closed all day Monday.'
+    a: The outdoor lane is open from 9am to 9pm and the indoor rooms from 9am to 6pm, Tuesday to Sunday. The whole block is closed on Mondays.
   - q: When is it quietest?
-    a: >-
-      Weekday mornings right at 9am opening, especially Tuesday to Thursday.
-      Weekend afternoons draw the biggest crowds.
+    a: Weekday mornings right at 9am opening, especially Tuesday to Thursday. Weekend afternoons draw the biggest crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-You come to Bopiliao for the layers. Red-brick arcades from the Qing dynasty butt up against Japanese-era wooden storefronts, all restored into a single, walkable street frozen somewhere between 1800 and 1950.
+You come to Bopiliao for the layers. The street retains its Qing-dynasty layout, with red-brick arcades, traditional shophouses, facades remodelled during Japanese rule and alterations made after the Second World War.
 
 This isn't a museum behind glass. It's an actual lane, Kangding Road's Lane 173, that you walk straight through, tracing the old commercial spine of Manka (Wanhua), one of Taipei's oldest settled districts.
 
@@ -100,7 +82,7 @@ Budget 45 minutes for a walk-through, closer to 90 if an exhibition catches you.
 
 The block is genuinely busy. It's one of Wanhua's most-visited heritage sites, and weekends bring steady streams of visitors alongside school groups on weekdays. There's no way to have it to yourself, so timing matters more than luck.
 
-It's closed Mondays. Tuesday through Sunday it runs 9am to 6pm, so plan around those hours, arriving near closing means exhibition rooms may already be winding down.
+It's closed Mondays. Tuesday through Sunday the outdoor lane runs from 9am to 9pm and the indoor rooms from 9am to 6pm, so arriving near 6pm means the exhibitions may already be winding down.
 
 ## How to visit like a local
 

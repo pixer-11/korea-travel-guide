@@ -68,6 +68,7 @@ No rail line serves Ciudad de Victoria, so fans travel by road. The route is the
 
 On a concert night, the drive is a different thing. Northbound traffic builds through the afternoon, and the exit roads clog when tens of thousands of people leave together. These are the usual options:
 
+- **The promoter's shuttle**, a round trip sold on pulptickets.com, with pickup points at Mall of Asia, Cubao and Ayala Malls Vertis North
 - **Chartered buses and vans** that fan groups organise from Manila pickup points
 - **Grab** both ways, though finding a ride home costs more and takes longer after the encore
 - **Private cars** using the event parking inside the complex

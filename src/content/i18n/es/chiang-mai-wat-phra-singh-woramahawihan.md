@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: chiang-mai-wat-phra-singh-woramahawihan
-srcHash: '51e19997d480'
+srcHash: '425ea443c860'
 title: 'Wat Phra Singh Woramahawihan: Guía de viaje de Chiang Mai (4.7★)'
 description: 'Wat Phra Singh, en la ciudad antigua (Old City) de Chiang Mai, en Samlarn Road, es uno de los templos más importantes de la ciudad, hogar de la venerada imagen de Buda Phra Singh y de los exquisitos murales de la capilla Lai Kham. 4.7★ (17,847 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Wat Phra Singh, en la ciudad antigua (Old City) de Chiang Mai, en Samlarn Road, es uno de los templos más importantes de la ciudad, hogar de la venerada imagen de Buda Phra Singh y de los exquisitos murales de la capilla Lai Kham. Ve justo a la apertura, entre las 7am y las 8am, cuando hay menos gente tanto entre semana como el fin de semana. Abre todos los días de 5:30am a 7:30pm (los domingos hasta las 11pm), y con una hora es suficiente para ver lo más destacado.
+quickAnswer: Wat Phra Singh, en la ciudad antigua (Old City) de Chiang Mai, en Samlarn Road, es uno de los templos más importantes de la ciudad, hogar de la venerada imagen de Buda Phra Singh y de los exquisitos murales de la capilla Lai Kham. Ve entre las 7am y las 8am, cuando hay menos gente tanto entre semana como el fin de semana. Abre todos los días de 5:30am a 7:30pm (los domingos hasta las 11pm), y con una hora es suficiente para ver lo más destacado.
 faq:
   - q: ¿Cuánto cuesta entrar a Wat Phra Singh?
     a: El recinto principal y el viharn suelen ser de entrada gratuita. En algunas zonas interiores, como la capilla Lai Kham, puede pedirse un pequeño donativo, así que lleva algo de efectivo en billetes pequeños.
   - q: ¿Cuál es el horario de apertura?
     a: De 5:30am a 7:30pm todos los días, excepto los domingos, cuando permanece abierto hasta las 11pm. Confirma los horarios localmente si visitas durante algún festival.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
-    a: Entre las 7am y las 8am, tanto entre semana como el fin de semana, antes de que lleguen los grupos turísticos y los visitantes de un día. Las tardes y noches de fin de semana, de 4pm a 11pm, son las más concurridas, así que evita ese horario si quieres espacio para recorrer con calma.
+    a: Entre las 7am y las 8am, tanto entre semana como el fin de semana, antes de que lleguen los grupos turísticos y los visitantes de un día. Los fines de semana, las horas de mayor afluencia van desde las 4pm hasta el cierre, así que evita ese horario si quieres recorrer el templo con calma.
   - q: ¿Cuánto tiempo debería quedarme?
     a: Alrededor de una hora es suficiente para ver el viharn principal, los murales de Lai Kham y los chedis. Añade más tiempo si quieres estudiar los murales con detalle.
   - q: ¿Qué más hay cerca?
@@ -36,7 +36,7 @@ Si estás haciendo una ruta a pie por los templos de la ciudad antigua, Wat Phra
 
 Dirígete primero a la capilla Lai Kham, escondida detrás del viharn principal. Sus murales interiores, pintados en el siglo XIX, representan dos cuentos populares —Sang Thong y Suwannahong— en escenas repletas de vida cotidiana lanna: mercados, botes, cortejos, chismes.
 
-El propio Buda Phra Singh se encuentra en el viharn principal, una imagen de bronce en estilo "Chiang Saen", envuelta en tela azafrán donada por los fieles. No te pierdas:
+El propio Buda Phra Singh se encuentra en la capilla Lai Kham. Es una imagen de bronce de estilo "Chiang Saen", envuelta en una tela de color azafrán donada por los fieles. No te pierdas:
 
 - La sala de las escrituras (ho trai), elevada sobre una base para proteger de insectos e inundaciones los antiguos manuscritos de hojas de palma
 - Los frontones de madera tallada de la sala de ordenación
@@ -46,11 +46,11 @@ Calcula alrededor de una hora. Más tiempo si te detienes a contemplar los mural
 
 ## Cuándo ir
 
-Este es un templo muy visitado, y así lo reflejan las cifras: está entre los sitios religiosos con más reseñas del norte de Tailandia. La afluencia es menor entre las 7am y las 8am, tanto entre semana como el fin de semana, antes de que lleguen los grupos turísticos.
+ La afluencia es menor entre las 7am y las 8am, tanto entre semana como el fin de semana, antes de que lleguen los grupos turísticos.
 
-Evita las tardes y noches de fin de semana, especialmente el tramo de 4pm a 11pm, cuando se concentran más visitantes. Los horarios de apertura varían según el día, así que conviene confirmarlos si planeas una visita al atardecer, una vez que bajan el calor y las multitudes.
+Evita las tardes y noches de fin de semana, especialmente desde las 4pm hasta el cierre, cuando se concentran más visitantes. Si quieres visitarlo al atardecer sin las multitudes del fin de semana, elige un día entre semana y llega antes de las 7:30pm, la hora de cierre.
 
-El festival de Songkran, en abril, trae consigo el baño ceremonial del Buda Phra Singh y multitudes mucho mayores: una experiencia llena de ambiente, pero no una visita tranquila.
+Durante el festival de Songkran, en abril, sacan al Buda Phra Singh de la capilla Lai Kham para llevarlo en una procesión que atrae a grandes multitudes.
 
 ## Cómo visitarlo como un local
 

@@ -35,7 +35,7 @@ faq:
   - q: When and where is Maroon 5 playing in Singapore in 2027?
     a: The Singapore date is February 12, 2027, and the venue is National Stadium at the Singapore Sports Hub in Kallang.
   - q: How do Maroon 5 Singapore tickets work?
-    a: Tickets are mobile-only and open in a mobile web browser through Ticketmaster.sg. Each transaction is limited to 6 tickets, during both the presales and the general sale. The official ticket page on ticketmaster.sg lists the seating plan, the categories and the prices.
+    a: Tickets are mobile-only and open in a mobile web browser through Ticketmaster.sg. Each transaction is limited to 6 tickets, during both the presales and the general sale. Children under six cannot enter. The official ticket page on ticketmaster.sg lists the seating plan, the categories and the prices.
   - q: What is the best way to get to National Stadium?
     a: Take the MRT. Stadium station on the Circle Line serves the Sports Hub directly, and Kallang station on the East-West Line is also close. The Sports Hub's site shows walking routes from each station. After the show, many fans use Mountbatten or Kallang to skip the longest queues at Stadium station.
   - q: What should I wear to a February concert in Singapore?
@@ -44,6 +44,7 @@ faq:
     a: Kallang Wave Mall, on the Sports Hub grounds, has casual restaurants and a supermarket. Old Airport Road Food Centre, near Dakota station, is one of Singapore's best-known hawker centres and the closest one to the stadium.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## One night under the dome in Kallang
@@ -79,7 +80,7 @@ Taxis and ride-hailing cars drop off around the precinct. After the encore, tens
 
 ## How Kallang does concert night
 
-Concert nights here follow a set pattern. Fans usually turn up well before doors and eat on the grounds, and the queues at the gates stay orderly. Phones come out at the entrance, so people make sure theirs are charged and the ticket opens quickly.
+Concert nights here follow a set pattern. Fans usually turn up well before doors and eat on the grounds, and the queues at the gates stay orderly. Phones come out at the entrance, so people make sure theirs are charged and the ticket opens quickly. Bags larger than 35 × 20 × 30 cm are prohibited, and re-entry is restricted.
 
 A few local habits help on the night:
 

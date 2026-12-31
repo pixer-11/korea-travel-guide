@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: buenos-aires-sin-bandera-reunion-tour
-srcHash: 'de866e7bd0e1'
+srcHash: '6bdfacf6935f'
 title: Sin Bandera“Escenas Tour”巡演布宜诺斯艾利斯站：日期、门票与场馆
 description: Sin Bandera“Escenas Tour”巡演的收官场日期为2027年2月27日（星期六），场馆是布宜诺斯艾利斯的Movistar Arena，晚上7点开门，晚上9点开演。
-quickAnswer: Sin Bandera“Escenas Tour”巡演的收官场日期为2027年2月27日（星期六），场馆是布宜诺斯艾利斯的Movistar Arena。晚上7点开门，晚上9点开演。门票在场馆官网movistararena.com.ar发售。场馆位于紧邻巴勒莫（Palermo）的比亚克雷斯波区（Villa Crespo），手提包和背包都不能带入场内。
+quickAnswer: Sin Bandera“Escenas Tour”巡演的收官场日期为2027年2月27日（星期六），场馆是布宜诺斯艾利斯的Movistar Arena。晚上7点开门，晚上9点开演。门票在场馆官网movistararena.com.ar发售。场馆位于紧邻巴勒莫（Palermo）的比亚克雷斯波区（Villa Crespo），尺寸超过35 × 35 × 15厘米的手提包和背包不能带入场内。
 faq:
   - q: Sin Bandera布宜诺斯艾利斯站在什么时间、什么地点？
     a: 2027年2月27日（星期六），在比亚克雷斯波区的Movistar Arena。晚上7点开门，晚上9点开演。这是组合“Escenas Tour”巡演的收官之夜。
   - q: 门票在哪里出售？
-    a: 门票在场馆官网movistararena.com.ar发售，每次最多买六张，购票需要在网站注册账号。电子票不记名，入口处不查证件。
+    a: 门票在场馆官网movistararena.com.ar发售，每次最多买六张，购票需要在网站注册账号。电子票不记名，入场时无需出示购票人的身份证件。
   - q: 怎样前往Movistar Arena？
     a: 最近的地铁（subte）站是B线的Dorrego站。大多数乐迷乘坐地铁、公交车（colectivo）或使用网约车，搭乘公共交通用的是可充值的SUBE卡。周五和周六B线通常会延长运营，末班车在凌晨1点以后。
   - q: 2月下旬天气如何？
@@ -28,7 +28,7 @@ faq:
 
 演出日期为2027年2月27日（星期六），场馆是Movistar Arena。晚上7点开门，晚上9点开演。“Escenas Tour”巡演于2026年2月从这里连续两晚售罄的演出开始，这一场则是巡演的收官场。这座室内体育馆位于比亚克雷斯波区，紧邻巴勒莫，周边以住宅和商铺为主。馆内中央是场地区，四周环绕阶梯看台，是流行乐体育馆演出的常见布局。
 
-门票在movistararena.com.ar发售，每次最多买六张，购票需要注册账号，座位图也在同一页面上。场馆有三个入口，分别在Humboldt街450号、科连特斯大道（Avenida Corrientes）6094号和Dorrego大道489号，从哪个入口进场以票面为准。
+门票在movistararena.com.ar发售，每次最多买六张，购票需要注册账号，座位图也在同一页面上。这场演出有两个入口，分别在Humboldt街450号和科连特斯大道（Avenida Corrientes）6094号，从哪个入口进场以票面为准。
 
 ## 乐迷冲着哪些歌而来
 
@@ -62,7 +62,7 @@ Sin Bandera的观众大多对早期专辑倒背如流。流传最广的几首包
 - **点单：**“cortado”是最常见的咖啡，即加少许牛奶的浓缩咖啡。“fugazzeta”是洋葱芝士披萨，夜里玩完之后人们常常按块买来吃。
 - **场内**：阿根廷观众在场地区都是站着跟唱，情歌一开始，看台上的乐迷往往也会纷纷起身。
 
-场内不准带手提包和背包。相机、平板电脑、笔记本电脑、自拍杆、雨伞、食物和饮料也都禁止携带。3岁以下儿童不得入场，14岁以下须由成年人陪同。
+尺寸超过35 × 35 × 15厘米的手提包和背包不得带入场内。专业摄影和摄像设备、平板电脑、笔记本电脑、自拍杆、雨伞、食物和饮料也都禁止携带。3岁以下儿童不得入场，14岁以下须由成年人陪同。
 
 ## 场馆周边好去处
 

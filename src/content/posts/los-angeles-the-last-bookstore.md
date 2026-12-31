@@ -22,23 +22,14 @@ gallery:
 place:
   id: ChIJ7YJ_IkrGwoARNak4CDihkYU
   name: The Last Bookstore
-  address: '453 S Spring St Ground Floor, Los Angeles, CA 90013, USA'
+  address: 453 S Spring St Ground Floor, Los Angeles, CA 90013, USA
   rating: 4.7
   userRatingsTotal: 13048
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9624651140695632181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9624651140695632181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.0476964
   lng: -118.24989640000001
   phone: +1 213-488-0599
-  openingHours:
-    - 'Monday: 11:00 AM – 8:00 PM'
-    - 'Tuesday: 11:00 AM – 8:00 PM'
-    - 'Wednesday: 11:00 AM – 11:00 PM'
-    - 'Thursday: 11:00 AM – 11:00 PM'
-    - 'Friday: 11:00 AM – 11:00 PM'
-    - 'Saturday: 11:00 AM – 11:00 PM'
-    - 'Sunday: 11:00 AM – 11:00 PM'
   busyness:
     updated: 2026-08-09T00:00:00.000Z
     weekdayQuiet:
@@ -59,15 +50,24 @@ place:
       - 16
       - 17
     venueId: ven_55596b68694443346b614e52416f7747726b495f4a59374a496843
+  openingHours:
+    - 'Monday: 11:00 AM – 8:00 PM'
+    - 'Tuesday: 11:00 AM – 8:00 PM'
+    - 'Wednesday: 10:00 AM – 11:00 PM'
+    - 'Thursday: 10:00 AM – 11:00 PM'
+    - 'Friday: 10:00 AM – 11:00 PM'
+    - 'Saturday: 10:00 AM – 11:00 PM'
+    - 'Sunday: 11:00 AM – 8:00 PM'
+  hoursSource: https://www.lastbookstorela.com/downtown-la
 tags:
   - los angeles
   - bookshop
-quickAnswer: 'The Last Bookstore sits inside a converted 1914 bank building at 453 S Spring St in Downtown LA''s Historic Core. Come for the spiral book tunnel, the vault-turned-horror-room, and floors of used and new titles. With over 12,000 reviews and a 4.7 rating, it''s well-visited, so aim for evenings: it''s calmest 7-11pm on weekdays and 8-11pm on weekends.'
+quickAnswer: The Last Bookstore sits inside a converted 1914 bank building at 453 S Spring St in Downtown LA's Historic Core. Come for the spiral book tunnel, the vault-turned-horror-room, and floors of used and new titles. For a quieter visit, aim for a weekday evening between 7pm and 8pm.
 faq:
   - q: How do I get to The Last Bookstore without a car?
     a: Take the Metro B or D Line to Pershing Square Station, then walk about five minutes to 453 S Spring St.
   - q: When is it least crowded?
-    a: Weekday evenings from 7-11pm and weekend evenings from 8-11pm are the quietest windows. Avoid 11am-6pm on weekends, when it's busiest.
+    a: Weekday evenings from 7pm to 8pm are a quiet time to browse. Avoid 11am-6pm on weekends, when it's busiest.
   - q: How long should I plan to spend there?
     a: Budget 45 minutes to an hour for a quick look at the book tunnel and vault room, or longer if you plan to actually browse and shop.
   - q: Is the book tunnel hard to find?
@@ -76,7 +76,7 @@ faq:
     a: Grand Central Market, the Bradbury Building, Pershing Square, and Broadway's historic theater row are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -99,25 +99,25 @@ Beyond it, the upstairs rooms sprawl into themed nooks curated by local artists,
 
 The store sits at 453 S Spring St, ground floor, in the Historic Core of Downtown LA. Pershing Square Station on the Metro B and D subway lines is about a five-minute walk away.
 
-If you're driving, street parking is scarce and metered; nearby paid lots on 4th and 5th Streets are the more reliable bet. This is a walkable pocket of downtown, Grand Central Market and the Bradbury Building are both a few blocks off.
+If you're driving, street parking is scarce and metered; nearby paid lots on 4th and 5th Streets are the more reliable bet. This is a walkable pocket of downtown. Grand Central Market and the Bradbury Building are both a few blocks away.
 
 ## When to go
 
-Hours run 11am to 8pm Monday and Tuesday, then stretch to 11pm Wednesday through Sunday. Give yourself 45 minutes to an hour if you just want the tunnel and a browse, longer if you actually shop.
+Hours run from 11am to 8pm on Sunday, Monday and Tuesday and from 10am to 11pm Wednesday through Saturday. Confirm the hours before an early or late visit from Wednesday to Saturday. Give yourself 45 minutes to an hour if you just want the tunnel and a browse, longer if you actually shop.
 
-Weekends between 11am and 6pm are the busiest stretch, tour groups, photo-seekers, and shoppers all converge then. For a calmer wander, aim for weekday evenings between 7pm and 11pm, or 8pm to 11pm on weekends.
+Weekends between 11am and 6pm are the busiest stretch. Tour groups, photo-seekers and shoppers all converge then. For a calmer wander, aim for weekday evenings between 7pm and 8pm.
 
-Since it's open late most nights, an after-dinner visit works well and beats fighting the daytime crowds.
+An early evening visit works well and beats fighting the daytime crowds.
 
 ## How to visit like a local
 
-Skip the late-morning-to-late-afternoon crush on weekends if you can. The store stays open until 11pm Wednesday through Sunday, and those last few hours are noticeably calmer for browsing and photos.
+Skip the late-morning-to-late-afternoon crush on weekends if you can. The last hour before 8pm on weekdays is noticeably calmer for browsing and photos.
 
-- Head straight upstairs first if the book tunnel is your priority, it backs up fastest, and shooting it early in your visit avoids the worst of the queue.
+- Head straight upstairs if the book tunnel is your priority. The queue builds fastest there, so take your photos early in your visit.
 - Payment is straightforward card-or-cash at the register; no reservations or tickets are needed to enter.
 - Browse the vault room even if horror isn't your genre. The steel door and dial lock are worth seeing regardless.
 - Used books here are shelved by genre, not always alphabetically, so ask staff if you're hunting something specific.
-- Don't rush the ground-floor vinyl bins, locals who do buy here are usually record shoppers, not tourists snapping the tunnel.
+- Don't rush the ground-floor vinyl bins. Locals who buy here are often looking for records.
 
 The most common misstep is treating this purely as a photo backdrop. Stop, flip through what's actually on the shelves, and it becomes a genuinely good used bookstore, not just a stairwell selfie.
 
@@ -128,6 +128,6 @@ Downtown's Historic Core rewards a slow afternoon built around the bookstore. A 
 - Grand Central Market, a few minutes' walk, for a food-hall lunch or coffee break
 - The Bradbury Building's cast-iron atrium, one of downtown's most photographed interiors
 - Pershing Square, useful as a transit anchor and a green break between stops
-- Broadway's historic theater row, several blocks north, for a look at LA's old movie-palace facades
+- Broadway's historic theater row, west of Spring Street between 3rd and 9th Streets, for a look at LA's old movie-palace facades
 
-None of these require much planning, this whole stretch of downtown is dense enough to wander between stops on foot.
+None of these require much planning. This whole stretch of downtown is compact enough to wander between stops on foot.

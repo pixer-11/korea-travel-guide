@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: rotorua-polynesian-spa
-srcHash: '8ee7ae4b9a45'
+srcHash: '5bb15a5a514f'
 title: 'Polynesian Spa: guía de viaje de Rotorua (4.5★)'
 description: Junto al lago, al final de Hinemoa Street y a pocos pasos del centro de Rotorua, se encuentra el Polynesian Spa. Con una valoración de 4.5★ (8,997 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En la zona de Lakeside, a pocos minutos a pie del centro de Rotorua, el Polynesian Spa ocupa el extremo de Hinemoa Street que da al lago. Cuenta con piscinas geotérmicas familiares, privadas y exclusivas para adultos, además de tratamientos de spa y una cafetería. Abre de 9am–11pm. Los momentos más tranquilos para bañarse son entre semana de 9am–1pm o cualquier noche de 10pm–11pm. Conviene evitar la franja de 3pm–8pm durante el fin de semana.
+quickAnswer: En la zona de Lakeside, a pocos minutos a pie del centro de Rotorua, el Polynesian Spa ocupa el extremo de Hinemoa Street que da al lago. Cuenta con piscinas familiares, las Pavilion Pools para personas de 12 años o más y piscinas geotérmicas privadas, además de tratamientos de spa y una cafetería. Abre de 9am a 11pm, con último acceso a las 10pm para las piscinas públicas y a las 9:45pm para las privadas. El baño termina a las 10:40pm. Los momentos más tranquilos para bañarse son entre semana de 9am a 1pm o los fines de semana de 9am a 11am. Conviene evitar la franja de 3pm a 8pm durante el fin de semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Polynesian Spa?
-    a: Entre semana, la mayor calma se da de 9am–1pm y de 10pm–11pm. El fin de semana hay menos gente de 9am–11am y de 10pm–11pm. La franja de mayor afluencia es la de 3pm–8pm los sábados y domingos, así que es mejor evitarla.
+    a: Entre semana, la mayor calma se da de 9am a 1pm. El fin de semana hay menos gente de 9am a 11am. La franja de mayor afluencia es la de 3pm–8pm los sábados y domingos, así que es mejor evitarla.
   - q: ¿Dónde está el Polynesian Spa y se puede llegar a pie?
     a: Su dirección es 1000 Hinemoa Street, Lakeside, Rotorua, justo donde la calle desemboca en el lago Rotorua, al lado de los Government Gardens. Desde la zona de restaurantes de Tūtānekai Street hay unos diez minutos andando en dirección este.
   - q: ¿Hace falta reservar con antelación?
-    a: Las piscinas privadas y los tratamientos funcionan por turnos, por lo que vale la pena reservarlos en la web oficial, sobre todo en fin de semana. Si tiene en mente una hora concreta, reserve también por esa vía.
+    a: Las piscinas privadas y los tratamientos funcionan por turnos, por lo que vale la pena reservarlos en la web oficial, sobre todo en fin de semana. Para reservar una piscina privada se necesitan al menos dos adultos de 16 años o más. Si tiene en mente una hora concreta, reserve también por esa vía.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para bañarse sin prisas y descansar entre baño y baño, calcule al menos dos horas. Si piensa recibir algún tratamiento o comer en la cafetería del recinto, añada algo más de tiempo.
   - q: ¿Pueden los niños usar las piscinas?
-    a: Sí, existe una zona pensada para familias. Las piscinas exclusivas para adultos y las que miran al lago están separadas, de modo que las familias deben elegir la entrada familiar.
+    a: Sí, existe una zona pensada para familias. El Deluxe Lake Spa, con vistas al lago, también admite a visitantes de todas las edades, mientras que las Pavilion Pools están abiertas a partir de los 12 años. Los menores de 12 años deben ir acompañados de un adulto y los menores de 8 deben llevar pulsera y estar bajo la vigilancia constante de un adulto en el agua.
 ---
 
 ## Donde la calle se encuentra con el lago
@@ -39,20 +39,21 @@ Cada piscina indica su origen y su temperatura. En lugar de lanzarse directament
 
 Hay varias modalidades de acceso, y la zona que se elija marcará la visita. El recinto reparte los baños en áreas separadas, cada una con su propia entrada:
 
-- **Zona familiar:** la única en la que se admiten niños y la más animada del complejo.
-- **Piscinas solo para adultos:** más tranquilas; son la opción adecuada si lo que se busca es la vista del lago.
-- **Piscinas privadas:** pequeñas y reservadas por un tiempo fijo, ideales para parejas o para quien prefiera no compartir.
+- **Zona familiar:** la más animada del complejo. Los menores de 12 años deben ir acompañados de un adulto y los menores de 8 deben llevar pulsera y estar bajo la vigilancia constante de un adulto en el agua.
+- **Pavilion Pools:** más tranquilas y abiertas a partir de los 12 años.
+- **Deluxe Lake Spa:** piscinas con vistas al lago para todas las edades.
+- **Piscinas privadas:** pequeñas, se reservan por un tiempo fijo para un mínimo de dos adultos de 16 años o más.
 - **Tratamientos:** masajes y terapias que se reservan aparte del baño.
 
-Los tipos de entrada y las tarifas vigentes figuran en la web oficial del Polynesian Spa y en la recepción. Como la oferta cambia, conviene consultarlos antes de ir. En caso de duda, las piscinas para adultos junto al lago son la experiencia que buscan la mayoría de los visitantes, mientras que las familias le sacarán más partido a la zona familiar.
+Los tipos de entrada y las tarifas vigentes figuran en la web oficial del Polynesian Spa y en la recepción. Como la oferta cambia, conviene consultarlos antes de ir. En caso de duda, las piscinas con vistas al lago son la experiencia que buscan la mayoría de los visitantes, mientras que las familias le sacarán más partido a la zona familiar.
 
 ## El reloj del vapor
 
-La afluencia sigue un patrón, y un fin de semana con mucho movimiento las piscinas se llenan enseguida. Según la afluencia habitual, entre semana la franja más tranquila es la de 9am–1pm. El fin de semana ese margen de calma se reduce a 9am–11am. Todos los días, además, la franja de 10pm–11pm es tranquila.
+La afluencia sigue un patrón, y un fin de semana con mucho movimiento las piscinas se llenan enseguida. Según la afluencia habitual, entre semana la franja más tranquila es la de 9am–1pm. El fin de semana ese margen de calma se reduce a 9am–11am. Si quiere bañarse a última hora, llegue antes del último acceso, a las 10pm para las piscinas públicas y a las 9:45pm para las privadas.
 
 Haga lo posible por no llegar entre las 3pm y las 8pm un fin de semana. Es la hora punta: los vestuarios se abarrotan y las piscinas con vistas al lago se llenan.
 
-Los habituales prefieren la última hora. Las piscinas abren hasta las 11pm, y un baño a partir de las 10pm, con el vapor iluminado sobre la oscuridad del lago, no se parece en nada al de media tarde. Como el horario puede variar en días festivos, compruébelo esa misma tarde en la web oficial.
+Los habituales prefieren la última hora. El baño termina a las 10:40pm, lo que deja tiempo para ducharse y cambiarse antes de que el spa cierre a las 11pm. Un baño a última hora, con el vapor iluminado sobre la oscuridad del lago, no se parece en nada al de media tarde. Como el horario puede variar en días festivos, compruébelo esa misma tarde en la web oficial.
 
 ## Cómo llegar a Hinemoa Street
 
@@ -81,4 +82,4 @@ Siguiendo la orilla del lago se atraviesa el terreno humeante que rodea la bahí
 
 Para cenar, puede volver por Hinemoa Street hasta Eat Streat, la manzana de restaurantes cubierta de Tūtānekai Street. Otra opción es caminar hacia el norte por la orilla hasta Ōhinemutu, una aldea maorí situada junto al lago. Allí se encuentra la iglesia de St Faith's, cuya vidriera conmemorativa mira hacia el agua. Ōhinemutu es una comunidad habitada, de modo que recórrala en silencio y respete los carteles que piden a los visitantes no pasar.
 
-Si solo dispone de una tarde en Rotorua, este orden funciona bien: un paseo por los jardines, la cena en Tūtānekai Street y, para terminar, un baño nocturno cuando las piscinas se vacían a partir de las 10pm.
+Si solo dispone de una tarde en Rotorua, dé un paseo por los jardines, cene en Tūtānekai Street y después diríjase al spa antes del último acceso, a las 10pm para las piscinas públicas y a las 9:45pm para las privadas.

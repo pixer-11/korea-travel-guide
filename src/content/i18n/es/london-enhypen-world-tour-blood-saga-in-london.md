@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-enhypen-world-tour-blood-saga-in-london
-srcHash: '56f0b7494464'
+srcHash: '2eee209196e8'
 title: 'ENHYPEN WORLD TOUR ''BLOOD SAGA'' IN LONDON: fechas, entradas y recinto (Londres)'
 description: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido.
 quickAnswer: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido. El recinto está a tres minutos a pie de la estación de North Greenwich, en la línea Jubilee. En la cartelera de eventos de The O2 figuran las entradas, la hora de apertura de puertas y las normas sobre bolsos de cada noche.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación más cercana a The O2?
     a: La de North Greenwich, en la línea Jubilee, cuya salida da a la explanada que hay frente al pabellón. Los barcos de Thames Clippers también paran junto al recinto, en el muelle de North Greenwich (North Greenwich Pier).
   - q: ¿Dónde se consulta la información sobre entradas y acceso?
-    a: En la cartelera de eventos de The O2 aparecen, para cada noche, los enlaces de venta de entradas, la hora de apertura de puertas y las normas del recinto, como el tamaño máximo de los bolsos.
+    a: En la cartelera de eventos de The O2 aparecen, para cada noche, los enlaces de venta de entradas, la hora de apertura de puertas y las normas del recinto. Los niños de 14 años o menos deben ir acompañados de un adulto de 18 años o más. Cada persona puede llevar un solo bolso que no supere el tamaño de una hoja A4.
   - q: ¿Dónde suelen alojarse los fans que asisten a las dos noches?
     a: Muchos se quedan en la propia península, por ejemplo en el InterContinental, que está junto a la cúpula. Otros eligen Canary Wharf, a una sola parada de la línea Jubilee.
   - q: ¿Qué se puede hacer en los alrededores entre un concierto y otro?
@@ -44,7 +44,7 @@ El coche es la peor alternativa. En la península hay poco aparcamiento y, las n
 
 ## Un cierre entre semana
 
-Que los dos conciertos caigan en lunes y martes condiciona todo el viaje. Muchos fans del Reino Unido y del resto de Europa piden días libres en el trabajo o faltan a clase, y quienes vienen de fuera suelen plantear la visita como una escapada corta: una noche en el pabellón, un día en Greenwich y, después, el segundo concierto.
+Que el primer concierto caiga en lunes y el segundo en martes condiciona todo el viaje. Muchos fans del Reino Unido y del resto de Europa piden días libres en el trabajo o faltan a clase, y quienes vienen de fuera suelen plantear la visita como una escapada corta: una noche en el pabellón, un día en Greenwich y, después, el segundo concierto.
 
 Quienes tienen entradas para ambas noches tienden a alojarse en la península o en Canary Wharf. El InterContinental está junto a la cúpula, y los hoteles de negocios de Canary Wharf quedan a una parada de metro. Entre semana, la mayoría de sus huéspedes son viajeros de empresa y no turistas, algo que juega a favor cuando se comparan sus habitaciones con las del centro de Londres.
 
@@ -59,7 +59,7 @@ En los conciertos de K-pop en grandes pabellones, la cultura fan gira en torno a
 - **Barras de luz**: se usa el modelo oficial de ENHYPEN, y los fans la traen de casa en lugar de confiar en el puesto de productos oficiales.
 - **Cánticos de fans**: se aprenden antes del concierto. En determinadas canciones se corean los nombres de los miembros con un ritmo fijo, y el pabellón retumba bastante más cuando la mayor parte del público se los sabe.
 
-En la web de The O2 figuran las normas generales de acceso al recinto, entre ellas el tamaño máximo de los bolsos. En cualquier pabellón de estas dimensiones, los bolsos grandes ralentizan las colas del control de seguridad.
+The O2 permite un solo bolso por persona, de tamaño no superior al de una hoja A4. Los niños de 14 años o menos deben ir acompañados de un adulto de 18 años o más. Una vez que salga del pabellón, no podrá volver a entrar.
 
 Tras el bis, la estación regula el flujo de gente con vallas y zonas de espera. Hay quien deja pasar la primera oleada y se queda a cenar dentro de la cúpula, que cuenta con una hilera de restaurantes y bares de cadena. Otros bajan andando hasta el muelle para tomar el barco y así se libran de las aglomeraciones del metro.
 
@@ -78,4 +78,4 @@ De vuelta en la cúpula, Up at The O2 organiza ascensos guiados por una pasarela
 
 La sala principal de The O2 es un recinto cerrado de gradas muy empinadas que rodean una pista central. Incluso desde el anfiteatro superior, el escenario se percibe más cerca que en muchos pabellones de capacidad parecida. Los planos de asientos de cada configuración aparecen junto a la venta de entradas.
 
-Al llegar desde el metro, encontrará un circuito de restaurantes y tiendas bajo el toldo interior de la carpa y podrá seguir las señales hasta su entrada al pabellón. El recorrido es más largo de lo que parece desde fuera, por lo que la mayoría de los fans deja un buen margen entre la cena y su hora de acceso.
+Al llegar desde el metro, pasará por un circuito de restaurantes y tiendas bajo el toldo interior de la carpa y podrá seguir las señales hasta su entrada al pabellón. El recorrido es más largo de lo que parece desde fuera, por lo que la mayoría de los fans deja un buen margen entre la cena y su hora de acceso.

@@ -11,10 +11,10 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: false
 eventVenue: Stadthalle Cottbus
 eventOrganizer:
-  name: Sweeney Production
-  url: https://www.sweeneyentertainments.co.uk/
+  name: Reset Production
+  url: https://www.resetproduction.de/k-pop-live/
 eventOffers:
-  url: https://www.berlin.de/en/tickets/rock-pop/k-pop-live-die-hits-die-moves-die-show/2027-01-20-k-pop-live-die-hits-die-moves-die-show-e2807c0e-3d15-428b-ad51-6ba467740d20/
+  url: https://www.cmt-cottbus.de/veranstaltungen/k-pop-live-die-hits-die-moves-die-show/
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Branitz%2C_Cottbus%2C_Germany%2C_20230812_1208_7630.jpg/1280px-Branitz%2C_Cottbus%2C_Germany%2C_20230812_1208_7630.jpg'
@@ -27,14 +27,14 @@ heroImage:
 tags:
   - cottbus
   - event
-quickAnswer: The Cottbus date for K-Pop Live! - Die Hits. Die Moves. Die Show. is January 20, 2027, and the venue is Stadthalle Cottbus on Berliner Platz in the city centre. It is a touring tribute stage show produced by Sweeney Production, built around hits and choreography inspired by acts like Blackpink and Twice. Tickets for the Cottbus date are sold through the event page on berlin.de.
+quickAnswer: The Cottbus date for K-Pop Live! - Die Hits. Die Moves. Die Show. is January 20, 2027, and the venue is Stadthalle Cottbus on Berliner Platz in the city centre. It is a touring tribute stage show produced by Sweeney Production, built around hits and choreography inspired by acts like Blackpink and Twice. The venue sells tickets for the Cottbus date through the show's page on its own website.
 faq:
   - q: When and where is K-Pop Live! in Cottbus?
     a: The Cottbus show runs from 6pm to 8:30pm on January 20, 2027, at Stadthalle Cottbus on Berliner Platz in the city centre.
   - q: Will Blackpink or Twice perform?
-    a: No. It is a tribute stage show by a touring cast, with hits and choreography inspired by acts like Blackpink and Twice. Sweeney Production runs the tour.
+    a: No. It is a tribute stage show by a touring cast, with hits and choreography inspired by acts like Blackpink and Twice. Sweeney Production from England stages the show, and Reset Production is the organiser in Cottbus.
   - q: Where are tickets sold?
-    a: Tickets for the Cottbus show are sold through the event's ticket page on berlin.de, which also shows the seating categories. Prices are listed there.
+    a: The Stadthalle Cottbus sells tickets through the show's page on its own website, where the prices are listed. A family ticket covers five people, at least one of them an adult.
   - q: How do I get to Stadthalle Cottbus?
     a: Take a regional train to Cottbus Hauptbahnhof. From Berlin the ride is around an hour and a half. From the station it's a walk through the centre or a short tram ride to Berliner Platz.
   - q: What else is near the venue?
@@ -48,7 +48,7 @@ updatedDate: '2026-12-31'
 
 Be clear on one thing first. This is a tribute production, so the members of Blackpink and Twice are not on stage. A touring cast performs songs and choreography inspired by those groups and the wider K-pop catalogue. The German subtitle sets out the deal: the hits, the moves, the show.
 
-Sweeney Production runs the tour. The Cottbus show runs from 6pm to 8:30pm on January 20, 2027. The show is best described as a night of dance numbers rather than a concert by any one artist.
+Sweeney Production from England stages the show, and Reset Production is the organiser in Cottbus. The Cottbus show runs from 6pm to 8:30pm on January 20, 2027. The show is best described as a night of dance numbers rather than a concert by any one artist.
 
 ## Stadthalle Cottbus on Berliner Platz
 

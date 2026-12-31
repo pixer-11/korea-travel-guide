@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cebu-magellan-s-cross
-srcHash: '548325be191d'
+srcHash: 'f226a5a7bbe5'
 title: 'La Cruz de Magallanes: guía de viaje de Cebú (4.4★)'
-description: 'La Cruz de Magallanes se encuentra en su propio kiosco octagonal en la calle P. Burgos, en el centro de Cebú, abierto todos los días de 8am a 6pm, con entrada libre. 4.4★ (12,382 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Cruz de Magallanes se encuentra en su propio kiosco octagonal en la calle P. Burgos, en el centro de Cebú, abierto todos los días de 8am a 6pm, con entrada libre para pasar y verla. Conviene ir justo a la apertura —entre semana, de 8 a 9am, es cuando hay menos gente— y aprovechar para combinar la visita con la cercana Basílica del Santo Niño y el Ayuntamiento de Cebú, todo a menos de 20 minutos caminando. Las tardes de fin de semana después de las 2pm son las más concurridas, así que conviene evitar ese horario si se busca tranquilidad.
+description: 'La Cruz de Magallanes se encuentra en su pequeño kiosco octagonal en la calle Magallanes, en el centro de Cebú, abierto todos los días de 8am a 6pm, con entrada libre. 4.4★ (12,382 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Cruz de Magallanes se encuentra en su pequeño kiosco octagonal en la calle Magallanes, en el centro de Cebú, abierto todos los días de 8am a 6pm, con entrada libre para pasar y verla. Conviene ir justo a la apertura —entre semana, de 8 a 9am, es cuando hay menos gente— y aprovechar para combinar la visita con la cercana Basílica del Santo Niño y el Ayuntamiento de Cebú, todo a menos de 20 minutos caminando. Las tardes de fin de semana después de las 2pm son las más concurridas, así que conviene evitar ese horario si se busca tranquilidad.
 faq:
   - q: ¿Hay que pagar entrada para ver la Cruz de Magallanes?
     a: No, ver la cruz dentro del kiosco es gratis. Solo se paga una pequeña cantidad, negociable, si se decide comprar una vela votiva a los vendedores cercanos.
@@ -13,28 +13,28 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 10 y 15 minutos junto a la cruz, aunque si se combina con la vecina Basílica del Santo Niño y el Fuerte San Pedro, la salida puede convertirse fácilmente en un paseo de medio día.
   - q: ¿Cómo se llega a la Cruz de Magallanes desde el centro de Cebú?
-    a: Está en la calle P. Burgos, en pleno centro, a entre 10 y 20 minutos en taxi o Grab desde la mayoría de los hoteles de la ciudad o desde la zona portuaria, y también se puede llegar caminando desde la histórica calle Colón.
+    a: Está en la calle Magallanes, en pleno centro, a entre 10 y 20 minutos en taxi o Grab desde la mayoría de los hoteles de la ciudad o desde la zona portuaria, y también se puede llegar caminando desde la histórica calle Colón.
   - q: ¿Es original la cruz que se exhibe, la de 1521?
-    a: 'No: la cruz que se ve hoy es una réplica de madera que, según se dice, encierra un fragmento de la original, la cual habría sido fragmentada y repartida como reliquia a lo largo de los siglos.'
+    a: La cruz que se ve hoy es una réplica de madera que, según se dice, encierra un fragmento de la original, aunque los historiadores no se ponen de acuerdo sobre si la original se ha conservado hasta nuestros días.
 ---
 
 ## Por qué visitarla
 
 Aquí, según se cuenta, comenzó el cristianismo en Filipinas. En abril de 1521, la expedición de Fernando de Magallanes plantó una cruz de madera en este lugar tras bautizar al rajá local y a su familia. Cinco siglos después, ese momento sigue atrayendo visitantes a diario.
 
-La cruz que puede verse hoy no es la original: se trata de una réplica de madera de tindalo que envuelve lo que se cree es un fragmento de aquella. Eso, sin embargo, no le resta ni un ápice de ambiente al lugar.
+La cruz que puede verse hoy no es la original. Se trata de una réplica de madera de tindalo que, según se dice, encierra un fragmento de aquella, aunque los historiadores no se ponen de acuerdo sobre si la original se ha conservado hasta nuestros días. Eso, sin embargo, no le resta ni un ápice de ambiente al lugar.
 
 ## Qué se puede ver
 
-Se entra en un kiosco octagonal de lados abiertos, con un techo pintado con un mural que representa la escena del bautismo y la llegada de la cruz por barco. La cruz en sí llega a la altura de la cintura, apoyada sobre un pedestal rodeado por una baja verja, junto al cual suele arder un grupo de velas.
+Se entra en un kiosco octagonal de lados abiertos, con un mural en el techo que representa el bautismo del rajá Humabon y su familia y el momento en que se plantó la cruz. La gran cruz de madera se alza sobre un pedestal rodeado por una verja baja, junto al cual suele arder un grupo de velas.
 
-Justo afuera, varios vendedores ofrecen velas alargadas de distintos colores; cada color, se dice, representa una intención o plegaria diferente: amor, salud, suerte. Es común ver a los lugareños encenderlas y musitar oraciones en voz baja, incluso en medio del bullicio turístico.
+En las inmediaciones, varios vendedores ofrecen velas de distintos colores que se estrechan hacia la punta. Se dice que cada color representa una intención o plegaria diferente, como el amor, la salud o la suerte. Es común ver a los lugareños encenderlas y musitar oraciones en voz baja, incluso en medio del bullicio turístico.
 
 Toda la visita toma entre 10 y 15 minutos, salvo que uno se detenga a observar los rituales de las velas o a leer las pequeñas placas informativas.
 
 ## Cómo llegar
 
-El sitio está en la calle P. Burgos, en el centro de Cebú, justo al lado de la Basílica del Santo Niño. La mayoría de los visitantes combina ambos lugares en una sola parada, ya que comparten prácticamente la misma plaza de entrada.
+El sitio está en la calle Magallanes, en el centro de Cebú, justo al lado de la Basílica del Santo Niño y frente al Ayuntamiento de Cebú. La mayoría de los visitantes combina ambos lugares en una sola parada, ya que comparten prácticamente la misma plaza de entrada.
 
 - Desde el centro de Cebú, un taxi o un Grab desde la zona portuaria o desde el SM City Cebú tarda entre 10 y 20 minutos, según el tráfico.
 - También pasan cerca jeepneys con destino a la calle Colón o a la Basílica.
@@ -56,9 +56,9 @@ Ya que se está en el centro, vale la pena extender la visita hasta convertirla 
 
 - **Basílica del Santo Niño**: justo al lado, alberga la venerada imagen del Santo Niño; conviene consultar por separado sus horarios y el calendario de misas.
 - **Fuerte San Pedro**: una fortaleza triangular de la época española, a unos 10 minutos caminando hacia el sur, con vistas al puerto desde sus murallas.
-- **Ayuntamiento de Cebú y calle Colón**: un breve paseo hacia el norte, ideal para hacerse una idea del antiguo distrito comercial.
+- **Ayuntamiento de Cebú**, justo enfrente del santuario, y **calle Colón**, a un breve paseo hacia el norte, ideales para hacerse una idea del antiguo distrito comercial.
 
-Conviene reservar medio día si se quieren ver los tres lugares sin prisas.
+Conviene reservar medio día si se quieren ver los cuatro lugares sin prisas.
 
 ## Cómo visitarla como un local
 

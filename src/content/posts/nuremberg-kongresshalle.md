@@ -1,6 +1,6 @@
 ---
 title: 'Kongresshalle: Nuremberg Travel Guide (4.4★)'
-description: 'The Kongresshalle in Nuremberg''s southeastern Rally Grounds, on Bayernstraße beside the Dutzendteich lake, is the largest surviving Nazi-era building in Germany: a roofless, unfinished granite horseshoe that the Documentation Center now uses to explain how the regime staged its power. 4.4★ (6,877 reviews). What visitors say, hours, and tips.'
+description: The Kongresshalle in Nuremberg's southeastern Rally Grounds, on Bayernstraße beside Dutzendteich lake, is Germany's second-largest surviving Nazi-era monumental building, a roofless, unfinished granite horseshoe where the Documentation Center explains how the regime staged its power. 4.4★ (6,877 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Nuremberg
 category: attraction
@@ -44,65 +44,42 @@ place:
 tags:
   - nuremberg
   - historic site
-quickAnswer: >-
-  The Kongresshalle in Nuremberg's southeastern Rally Grounds, on Bayernstraße
-  beside the Dutzendteich lake, is the largest surviving Nazi-era building in
-  Germany: a roofless, unfinished granite horseshoe that the Documentation
-  Center now uses to explain how the regime staged its power. Take tram 8 to the
-  Doku-Zentrum stop. Give it 2–3 hours if you also walk out to the Zeppelin
-  Tribune, and check the official site for current exhibition hours before you
-  go.
+quickAnswer: The Kongresshalle in Nuremberg's southeastern Rally Grounds, on Bayernstraße beside Dutzendteich lake, is Germany's second-largest surviving Nazi-era monumental building, a roofless, unfinished granite horseshoe where the Documentation Center explains how the regime staged its power. Take the U1 to Maffeiplatz or Frankenstraße and change to replacement bus E8 for Doku-Zentrum. Give it 2–3 hours if you also walk out to the Zeppelin Tribune, and check the official site for current exhibition hours before you go.
 faq:
   - q: How do I get to the Kongresshalle from Nuremberg Hauptbahnhof?
-    a: >-
-      Take tram 8 to the Doku-Zentrum stop, right by the entrance. You can also
-      take the S-Bahn S2 to Nürnberg-Dutzendteich and walk about 10 minutes past
-      the lake.
+    a: Take the U1 to Maffeiplatz or Frankenstraße and change to replacement bus E8 for Doku-Zentrum, right by the entrance. Tram 8 runs only as far as Schweiggerstraße in this direction until around early summer 2027. You can also take the S-Bahn S2 to Nürnberg-Dutzendteich and walk about 10 minutes past the lake.
   - q: How long should I spend there?
-    a: >-
-      Allow 2–3 hours: one to two hours for the Documentation Center's
-      exhibition, plus about an hour for the signed walk out to the Zeppelin
-      Tribune and back.
-  - q: Is the Documentation Center open during the renovation?
-    a: >-
-      The museum in the north wing has been undergoing a major redesign, with
-      interim exhibitions while the work goes on. Check the official
-      Documentation Center site for what is open and for current hours before
-      you travel.
+    a: 'Allow 2–3 hours: one to two hours for the Documentation Center''s exhibition, plus about an hour for the signed walk out to the Zeppelin Tribune and back.'
+  - q: Is the Documentation Center open after the redesign?
+    a: Yes, the whole museum in the north wing is open to visitors again. The new permanent exhibition opened on 4 November 2026. Check the official Documentation Center site for opening hours before you travel.
   - q: Can I walk around the Rally Grounds outside museum hours?
-    a: >-
-      Yes, the outdoor grounds around the Dutzendteich, the Great Road and the
-      Zeppelin Tribune sit in public parkland with information panels. Parts of
-      the Zeppelin Tribune may be fenced off for conservation.
+    a: Yes, the outdoor grounds around the Dutzendteich, the Great Road and the Zeppelin Tribune sit in public parkland with information panels. Only part of the Zeppelin Tribune is accessible. The Zeppelin Field and its surrounding embankments are closed to visitors.
   - q: What else is nearby?
-    a: >-
-      The Zeppelinfeld and Zeppelin Tribune, the Große Straße and the
-      Dutzendteich lake are all walkable from the Kongresshalle. Across town,
-      the Memorium Nuremberg Trials (U1 to Bärenschanze) completes the story.
+    a: The partly accessible Zeppelin Tribune, the Große Straße and the Dutzendteich lake are all walkable from the Kongresshalle. Across town, the Memorium Nuremberg Trials (U1 to Bärenschanze) completes the story.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-17'
+updatedDate: '2026-12-31'
 ---
 
 ## A coliseum that never got its roof
 
-From the tram stop, the curved granite wall seems to go on and on. The Kongresshalle was designed by the architects Ludwig and Franz Ruff and openly modelled on Rome's Colosseum. It was meant to seat around 50,000 Nazi Party delegates under a vast roof. Construction started in 1935 and stopped when the war came. The roof was never built.
+From the Doku-Zentrum stop, the curved granite wall seems to go on and on. The Kongresshalle was designed by the architects Ludwig and Franz Ruff and openly modelled on Rome's Colosseum. It was meant to seat around 50,000 Nazi Party delegates under a vast roof. Construction started in 1935, slowed sharply when war broke out in 1939 and stopped in 1942 apart from work to secure the building. The roof was never built.
 
-What stands today is a horseshoe of arcaded stone with an open, grassy courtyard inside. Above the regular rows of windows, the facade simply ends. The unfinished top edge is the most honest thing about the building: you are looking at an ambition that collapsed.
+What stands today is a horseshoe of arcaded stone around a courtyard where work on a new theatre building began in December 2024. Above the regular rows of windows, the facade simply ends. The unfinished top edge is the most honest thing about the building: you are looking at an ambition that collapsed.
 
 ## The glass spear through the north wing
 
 The Documentation Center Nazi Party Rally Grounds (Dokumentationszentrum Reichsparteitagsgelände) sits in the north wing. In 2001 the Austrian architect Günther Domenig drove a diagonal walkway of glass and steel straight through the old masonry. It is a deliberate act of vandalism against the building's symmetry, and the most photographed angle on the site.
 
-The museum covers the rallies, the propaganda behind them and their link to persecution and war. It has been going through a major redesign in recent years, with interim exhibitions while the work goes on. Check the official site to see what is open now.
+The museum covers the rallies, the propaganda behind them and their link to persecution and war. After a major redesign, the new permanent exhibition *Nürnberg und die Reichsparteitage* opened on 4 November 2026. The whole Documentation Center is open to visitors again.
 
 ## Walking the rest of the grounds
 
 The Kongresshalle is only one piece of the Reichsparteitagsgelände. Information panels along a signed loop let you read the landscape as you walk. The main stops:
 
 - **Dutzendteich lake**: the Kongresshalle's back wall faces the water, and that view shows its full size best.
-- **Große Straße (Great Road)**: a two-kilometre granite parade axis aimed at the old town's castle.
-- **Zeppelin Tribune and Zeppelinfeld**: the stand where Hitler spoke, now crumbling and partly fenced while it is being conserved.
+- **Große Straße (Great Road)**: a granite parade axis aimed at the old town's castle, planned to run two kilometres and built to 1.5.
+- **Zeppelin Tribune and Zeppelinfeld**: only part of the stand where Hitler spoke is accessible. The field and surrounding embankments are closed to visitors.
 - **Märzfeld**: the planned army parade ground, mostly built over, with only fragments left.
 
 The full loop takes roughly an hour at a steady pace. It is flat, open and exposed, so dress for the weather.
@@ -111,7 +88,7 @@ The full loop takes roughly an hour at a steady pace. It is flat, open and expos
 
 The site is southeast of the centre, not within walking distance of the old town. Your options:
 
-- **Tram 8** to the **Doku-Zentrum** stop, which lets you off almost at the entrance.
+- **U1** to **Maffeiplatz** or **Frankenstraße**, then replacement bus **E8** to **Doku-Zentrum**, almost at the entrance. Tram 8 runs only as far as Schweiggerstraße in this direction until around early summer 2027.
 - **S-Bahn S2** to **Nürnberg-Dutzendteich**, then a walk of about 10 minutes past the lake.
 - **Bus 36 or 65**, which also serve the area.
 

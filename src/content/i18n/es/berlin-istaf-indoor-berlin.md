@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-istaf-indoor-berlin
-srcHash: '49c9fe8cceff'
+srcHash: '428ddc5bb2ae'
 title: 'ISTAF Indoor Berlín: fechas, entradas y recinto (Berlín)'
 description: El ISTAF Indoor Berlín es una reunión anual de atletismo en pista cubierta que se celebra en el Uber Arena, en el barrio berlinés de Friedrichshain. La edición de 2027 tiene fecha del 5 de febrero de 2027.
 quickAnswer: El ISTAF Indoor Berlín es una reunión anual de atletismo en pista cubierta que se celebra en el Uber Arena, en el barrio berlinés de Friedrichshain. La fecha de la edición de 2027 es el 5 de febrero de 2027. El organizador publica en su web oficial tanto las fechas como los enlaces para comprar entradas. Desde la estación de Warschauer Straße (S-Bahn y U1) se llega al pabellón con un breve paseo.
@@ -50,7 +50,7 @@ Frente a la entrada se abre Uber Platz, una plaza peatonal con restaurantes, un 
 
 ## La noche de la reunión, por dentro
 
-Los aficionados suelen llegar con bastante antelación a la primera prueba. Así da tiempo a pasar el control de seguridad, dejar el abrigo en el guardarropa y comprar una salchicha o un pretzel en los puestos del vestíbulo. Como el vestíbulo rodea por completo las gradas, se puede ir de un sector a otro sin salir al exterior. Al salir, la entrada pierde su validez, salvo que el personal de seguridad registre electrónicamente la salida y autorice el reingreso.
+Los aficionados suelen llegar con bastante antelación a la primera prueba. Así da tiempo a pasar el control de seguridad, dejar el abrigo en el guardarropa y comprar una salchicha o un pretzel en los puestos del vestíbulo. Los bolsos deben ser más pequeños que una hoja A4. Como el vestíbulo rodea por completo las gradas, se puede ir de un sector a otro sin salir al exterior. Al salir, la entrada pierde su validez, salvo que el personal de seguridad registre electrónicamente la salida y autorice el reingreso.
 
 En febrero Berlín es frío y suele estar gris, así que abríguese para el paseo desde la estación. La mayoría acude con un abrigo grueso y lo deja en el guardarropa. Con el aforo lleno y las carreras a toda velocidad, el ambiente se caldea enseguida.
 

@@ -27,7 +27,7 @@ gallery:
 tags:
   - osaka
   - event
-quickAnswer: The Osaka Women's Marathon takes place in Osaka, Japan on January 31, 2027. It is an elite women's road race, so most visitors come to watch from the kerb, and roadside spectating doesn't need a ticket. Fans usually gather near the start and finish in Nagai Park, which is next to Nagai Station on the Osaka Metro Midosuji Line.
+quickAnswer: The Osaka Women's Marathon takes place in Osaka, Japan on January 31, 2027, with the start at 12:15pm. It is an elite women's road race, so most visitors come to watch from the kerb, and roadside spectating doesn't need a ticket. Fans usually gather near the start and finish in Nagai Park, which is next to Nagai Station on the Osaka Metro Midosuji Line.
 faq:
   - q: When is the Osaka Women's Marathon 2027?
     a: It takes place on January 31, 2027. The race is held in Osaka every year in late January.
@@ -55,7 +55,7 @@ Late January is Osaka's coldest stretch of the year. That is why runners like it
 
 ## Nagai Park and the course
 
-The race starts and finishes at the athletics stadium in Nagai Park, in Higashisumiyoshi Ward in southern Osaka. Between start and finish the course heads north into the city on wide main roads, which are closed to traffic for the morning.
+The race starts and finishes at the athletics stadium in Nagai Park, in Higashisumiyoshi Ward in southern Osaka. Between start and finish the course heads north into the city on wide main roads, which are closed to traffic section by section between about 11:20am and 3:40pm. The start is at 12:15pm.
 
 Getting to Nagai is straightforward:
 

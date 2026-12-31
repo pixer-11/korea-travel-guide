@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: buenos-aires-tan-bionica-en-buenos-aires
-srcHash: '7f46caa4dc99'
+srcHash: 'd0413301e449'
 title: 'Tan Biónica en Buenos Aires: fechas, entradas y sede (Buenos Aires)'
-description: Tan Biónica toca dos noches seguidas en el Movistar Arena de Villa Crespo, en Buenos Aires, el 11 y el 12 de febrero de 2027.
-quickAnswer: Tan Biónica toca dos noches seguidas en el Movistar Arena de Villa Crespo, en Buenos Aires, el 11 y el 12 de febrero de 2027. Las entradas y los detalles del evento figuran en la agenda del propio recinto. La mayoría del público llega en la línea B del subte hasta la estación Dorrego, o bien en taxi o con alguna aplicación de transporte.
+description: Los conciertos de Tan Biónica en el Movistar Arena de Villa Crespo, en Buenos Aires, son el 11 y el 12 de febrero y el 24 y el 25 de abril de 2027.
+quickAnswer: Los conciertos de Tan Biónica en el Movistar Arena de Villa Crespo, en Buenos Aires, son el 11 y el 12 de febrero y el 24 y el 25 de abril de 2027. Las entradas y los detalles del evento figuran en la agenda del propio recinto. La mayoría del público llega en la línea B del subte hasta la estación Dorrego, o bien en taxi o con alguna aplicación de transporte.
 faq:
   - q: ¿Cuándo y dónde son los conciertos de Tan Biónica en Buenos Aires?
-    a: Las fechas son el 11 y el 12 de febrero de 2027, es decir, un jueves y un viernes. Las dos noches son en el Movistar Arena, situado en la calle Humboldt del barrio porteño de Villa Crespo.
+    a: Las fechas son el 11 y el 12 de febrero y el 24 y el 25 de abril de 2027. Las cuatro noches son en el Movistar Arena, situado en la calle Humboldt del barrio porteño de Villa Crespo. En los dos conciertos de febrero, la apertura de puertas es a las 19:00 y el inicio del concierto, a las 21:00.
   - q: ¿Cómo se llega al Movistar Arena en transporte público?
     a: La línea B del subte recorre la avenida Corrientes. Bájese en la estación Dorrego y camine unas pocas cuadras hasta el recinto. Por Corrientes pasan también varias líneas de colectivo. Como el subte no funciona toda la noche, la mayoría del público vuelve en taxi o con una aplicación de transporte al terminar el concierto.
   - q: ¿Dónde se venden las entradas?
@@ -18,11 +18,11 @@ faq:
     a: Villa Crespo y el vecino Palermo son las bases más cercanas, y en ambos abundan los restaurantes que abren hasta tarde para cenar antes del show. Desde el centro, la línea B une directamente el microcentro con las estaciones próximas al recinto.
 ---
 
-## Dos noches para la banda de una ciudad
+## Cuatro noches para la banda de una ciudad
 
 Tan Biónica lleva Buenos Aires en el ADN. Este grupo de pop-rock nació en la ciudad a principios de la década de 2000 y, con Chano Moreno Charpentier al frente, conquistó a toda una generación gracias a temas como "Ella", "Arruinarse" y "La Melodía de Dios".
 
-Las fechas son el 11 y el 12 de febrero de 2027, un jueves y un viernes consecutivos, y ambas noches son en el Movistar Arena. Pocas sedes encajan mejor con una banda cuyas canciones están llenas de noches porteñas que esta sala cubierta, a unas cuadras de la avenida Corrientes.
+Los dos primeros conciertos son el 11 y el 12 de febrero de 2027, un jueves y un viernes consecutivos. Ambas noches, la apertura de puertas es a las 19:00 y el inicio del concierto, a las 21:00. Los otros dos conciertos son el sábado 24 y el domingo 25 de abril, y los cuatro son en el Movistar Arena. Pocas sedes encajan mejor con una banda cuyas canciones están llenas de noches porteñas que esta sala cubierta, a unas cuadras de la avenida Corrientes.
 
 ## El Movistar Arena por dentro
 
@@ -48,12 +48,12 @@ En Buenos Aires todo empieza tarde, y los conciertos no son la excepción. El p�
 
 Conviene conocer algunas costumbres:
 
-- **Las entradas** suelen ser digitales y se muestran en el teléfono mediante un código QR. Es habitual llevar también un documento de identidad, porque en el acceso pueden comprobar el nombre que figura en la entrada.
+- **Las entradas** suelen ser digitales y se muestran en el teléfono mediante un código QR. El personal de acceso no pide el DNI del comprador. Los menores de 14 años deben entrar acompañados de un adulto.
 - **Para pagar** dentro del recinto y en sus alrededores se usa sobre todo la tarjeta o el código QR de Mercado Pago. Aun así, algo de efectivo en pesos sigue siendo útil en los puestos callejeros y los quioscos.
 - **Con entrada de campo**, se pasa toda la noche de pie. Quienes quieren quedar cerca del escenario suelen hacer fila mucho antes de que se abran las puertas, a menudo bajo el calor del verano y con una botella de agua en la mano.
 - **Cantar** forma parte del ritual. El público argentino corea entre canción y canción con la misma fuerza que durante los temas, y los estribillos de Tan Biónica están hechos justamente para eso.
 
-En la entrada se revisan los bolsos, y las mochilas grandes resultan un estorbo en la fila. Los habituales prefieren ir ligeros de equipaje.
+En la entrada se revisan los bolsos y se prohíbe el ingreso con bolsos o mochilas de más de 35 × 35 × 15 cm. Los habituales prefieren ir ligeros de equipaje.
 
 ## Aprovechar el viaje
 
@@ -66,10 +66,10 @@ Con los conciertos por la noche, el día queda libre para otros planes:
 - **Tiendas de fábrica de la avenida Corrientes**: los locales de ropa se concentran en torno a Aguirre y Gurruchaga, en Villa Crespo.
 - **Cementerio de la Chacarita**: es enorme y mucho más tranquilo que el de la Recoleta.
 
-Con dos noches hay margen para elegir: ver ambos conciertos o asistir a uno y dedicar la otra velada a una parrilla. Los fans que vienen de las provincias suelen hacer las dos cosas.
+Con dos noches consecutivas hay margen para elegir entre ver ambos conciertos o asistir a uno y dedicar la otra velada a una parrilla.
 
 ## Dónde encontrar la información
 
-La web del Movistar Arena recoge las dos fechas con sus enlaces de venta, además de las categorías de ubicación y las normas del recinto. Allí figuran los precios de cada sector, no en los carteles de los revendedores de la puerta. Las cuentas oficiales de Tan Biónica en redes sociales también publican información sobre los conciertos de la banda.
+La web del Movistar Arena recoge las cuatro fechas con sus enlaces de venta, además de las categorías de ubicación y las normas del recinto. Allí figuran los precios de cada sector, no en los carteles de los revendedores de la puerta. Las cuentas oficiales de Tan Biónica en redes sociales también publican información sobre los conciertos de la banda.
 
 Comprar por el canal del propio recinto es la forma habitual en que el público local evita las entradas falsas que circulan en torno a los grandes conciertos de Buenos Aires.

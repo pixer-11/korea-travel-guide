@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJIVA6O_jdAGARLWCtv8iBqrY
   name: Shitennō-ji
-  address: '1-chōme-11-18 Shitennōji, Tennoji Ward, Osaka, 543-0051, Japan'
+  address: 1-chōme-11-18 Shitennōji, Tennoji Ward, Osaka, 543-0051, Japan
   rating: 4.4
   userRatingsTotal: 13302
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13162475560152948781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13162475560152948781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.6544581
   lng: 135.51652389999998
   phone: +81 6-6771-0066
-  openingHours:
-    - 'Monday: 8:30 AM – 4:00 PM'
-    - 'Tuesday: 8:30 AM – 4:00 PM'
-    - 'Wednesday: 8:30 AM – 4:00 PM'
-    - 'Thursday: 8:30 AM – 4:00 PM'
-    - 'Friday: 8:30 AM – 4:00 PM'
-    - 'Saturday: 8:30 AM – 4:00 PM'
-    - 'Sunday: 8:30 AM – 4:00 PM'
   busyness:
     updated: 2026-09-09T00:00:00.000Z
     weekdayQuiet:
@@ -51,53 +42,39 @@ place:
       - 13
       - 14
     venueId: ven_597271426938767443574c52414741646a5f4f364156494a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - osaka
   - historic site
-quickAnswer: >-
-  Shitennō-ji in Tennoji Ward is one of Japan's oldest officially administered
-  temples, founded in 593 by Prince Shōtoku, with a rebuilt five-story pagoda
-  you can still climb. It's open daily 8:30am–4pm, well-visited, and calmest on
-  weekdays between 9am and 10am; weekends fill up from 10am to 3pm. Budget 45–60
-  minutes for the central compound plus the turtle ponds.
+quickAnswer: Shitennō-ji in Tennoji Ward is one of Japan's oldest officially administered temples, founded in 593 by Prince Shōtoku, with a rebuilt five-story pagoda you can still climb. The halls, central compound and garden normally open daily from 8:30am to 4:30pm from April to September and from 8:30am to 4pm from October to March. It's well visited and calmest on weekdays between 9am and 10am, while weekends fill up from 10am to 3pm. Budget 45–60 minutes for the central compound plus the Turtle Pond in front of Rokujido Hall.
 faq:
   - q: How do I get to Shitennō-ji?
-    a: >-
-      Take the Tanimachi subway line to Shitennoji-mae Yuhigaoka Station; the
-      temple gate is a short walk away. JR Tennoji Station also works, about
-      15-20 minutes on foot.
+    a: Take the Tanimachi subway line to Shitennoji-mae Yuhigaoka Station; the temple gate is a short walk away. JR Tennoji Station also works, about 15-20 minutes on foot.
   - q: What are the opening hours?
-    a: >-
-      Daily, 8:30am to 4:00pm, with no weekly closing day. Confirm current hours
-      before visiting since temples occasionally adjust for events.
+    a: The halls, central compound and garden normally open daily from 8:30am to 4:30pm from April to September and from 8:30am to 4pm from October to March. On the 21st of each month and certain special days, hours are 8am to 5pm from April to October and 8am to 4:30pm from November to March. You can worship outside at any hour.
   - q: When is it least crowded?
-    a: >-
-      Weekdays between 9am and 10am are quietest. Weekends from 10am to 3pm draw
-      the heaviest crowds, so avoid that window if you can.
+    a: Weekdays between 9am and 10am are quietest. Weekends from 10am to 3pm draw the heaviest crowds, so avoid that window if you can.
   - q: How much time should I plan for?
-    a: >-
-      45 to 60 minutes covers the main garan (pagoda, Kondō, lecture hall) and
-      the Gokuraku-jōdo Garden with its turtle ponds.
+    a: 45 to 60 minutes covers the main garan, including the pagoda, Kondō and lecture hall, and the Gokuraku-jōdo Garden. The Turtle Pond is separate, in front of Rokujido Hall.
   - q: Is there an entry fee?
-    a: >-
-      The outer grounds are free. The inner garan and treasure house each charge
-      a separate small fee, paid in cash at their respective gates.
+    a: The outer grounds are free. The inner garan and treasure house each charge a separate small fee, paid in cash at their respective gates.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-17'
+updatedDate: '2026-12-31'
 ---
 
 ## What's actually here
 
 Shitennō-ji claims the title of Japan's oldest state-built Buddhist temple, founded in 593 under Prince Shōtoku. Fire, war and lightning have destroyed the original buildings repeatedly; what stands now is concrete reconstruction from the 1960s, styled after the Asuka-period layout. The five-story pagoda, main hall (Kondō), and lecture hall sit in a straight north-south line inside a walled courtyard, a design called Shitennō-ji-style garan, one of the oldest temple blueprints in the country.
 
-You can climb the pagoda's ground floor for a look at the central pillar and Buddhist relics, though upper floors are usually closed to visitors. The Kondō houses a seated Kannon statue. Outside the main courtyard, Gokuraku-jōdo Garden has ponds thick with turtles and koi, a smaller draw but genuinely restful after the compound's straight lines.
+You can go inside the pagoda and climb to the top floor for a view over the city. The Kondō houses a seated Kannon statue. Outside the main courtyard, Gokuraku-jōdo Garden is a smaller draw but genuinely restful after the compound's straight lines. The famous Turtle Pond is in front of Rokujido Hall, separate from the garden.
 
 ## Getting there and timing it right
 
 The temple sits in Tennoji Ward, a short walk from Shitennoji-mae Yuhigaoka Station on the Tanimachi subway line. It's also walkable from JR Tennoji Station, about 15-20 minutes on foot through quieter residential streets.
 
-- Open daily, 8:30am to 4:00pm; no day-of-week closures
+- The halls, central compound and garden normally open daily from 8:30am to 4:30pm from April to September and from 8:30am to 4pm from October to March
+- Hours are extended on the 21st of each month and certain special days, and outdoor worship is possible around the clock
 - Quietest window: weekdays, 9am to 10am
 - Avoid weekends between 10am and 3pm, when tour groups and school trips cluster around the pagoda
 - Allow 45-60 minutes for the main garan plus the garden
@@ -106,7 +83,7 @@ Arriving right at 8:30am on a weekday is the single best move here: you get the 
 
 ## Paying, praying, and the mistake first-timers make
 
-Entry to the outer temple grounds is free; the inner garan (pagoda, Kondō, lecture hall) and the treasure house each charge a separate small admission, paid in cash at the gate. There's no single combined ticket window, so decide in advance whether you want just the grounds or the paid inner areas too.
+Entry to the outer temple grounds is free; the inner garan (pagoda, Kondō, lecture hall) and the treasure house each charge a separate small admission, paid in cash at the gate. There's no single combined ticket window, so decide in advance whether you want just the grounds or the paid inner areas too. The treasure house opens only during exhibitions and can close for long periods between them.
 
 Visitors can ring the temple bell and pray at the main hall like at any working Japanese temple: a small coin in the offering box, a bow, hands together, no clapping (that's Shinto shrine etiquette, not Buddhist temple etiquette, and mixing the two is the most common mistake here). Photography is generally fine outdoors but restricted inside the Kondō itself.
 

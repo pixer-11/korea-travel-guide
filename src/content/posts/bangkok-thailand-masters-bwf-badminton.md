@@ -1,6 +1,6 @@
 ---
 title: 'Thailand Masters (BWF Badminton): Dates, Tickets & Venue (Bangkok)'
-description: Thailand Masters (BWF Badminton) 2027 runs from February 16 to 21 at Nimibutr Stadium in Bangkok, a BWF World Tour Super 300 tournament with tickets sold through the organiser's channels.
+description: Thailand Masters (BWF Badminton) 2027 runs from February 16 to 21 in Bangkok, a BWF World Tour Super 300 tournament with tickets sold through the organiser's channels.
 country: Thailand
 region: Bangkok
 category: event
@@ -8,7 +8,6 @@ pubDate: '2026-11-22'
 eventStartDate: '2027-02-16'
 eventEndDate: '2027-02-21'
 eventRecurring: true
-eventVenue: Nimibutr Stadium
 eventOrganizer:
   name: Badminton World Federation
   url: https://bwfworldtour.bwfbadminton.com
@@ -29,10 +28,10 @@ gallery:
 tags:
   - bangkok
   - event
-quickAnswer: Thailand Masters (BWF Badminton) 2027 runs from February 16 to 21 at Nimibutr Stadium in Bangkok, a BWF World Tour Super 300 tournament with tickets sold through the organiser's channels. The arena sits inside the National Stadium sports complex on Rama I Road, a short walk from BTS National Stadium station, and Sunday 21 February is finals day.
+quickAnswer: Thailand Masters (BWF Badminton) 2027 runs from February 16 to 21 in Bangkok, a BWF World Tour Super 300 tournament with tickets sold through the organiser's channels. The 2024, 2025 and 2026 editions were played at Nimibutr Stadium, a short walk from BTS National Stadium station. Sunday 21 February is finals day.
 faq:
   - q: When and where is the Thailand Masters 2027?
-    a: The tournament runs from Tuesday 16 to Sunday 21 February 2027 at Nimibutr Stadium, inside the National Stadium sports complex on Rama I Road in Bangkok's Pathum Wan district.
+    a: The tournament runs from Tuesday 16 to Sunday 21 February 2027 in Bangkok. The 2024, 2025 and 2026 editions were played at Nimibutr Stadium, inside the National Stadium sports complex on Rama I Road in Bangkok's Pathum Wan district, and the Badminton Association of Thailand's calendar carries the venue for 2027.
   - q: How do I get to Nimibutr Stadium by public transport?
     a: BTS National Stadium station, at the end of the Silom Line, sits next to the sports complex, and the arena is a short walk away. Sukhumvit Line riders change at Siam, one stop away.
   - q: Which day is best to attend?
@@ -44,12 +43,13 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
-## Six days of shuttles on Rama I Road
+## Six days of shuttles in Bangkok
 
-Badminton is loud up close. Inside Nimibutr Stadium the sound is a steady crack of smashes, the squeak of court shoes and a crowd that reacts to every long rally.
+Badminton is loud up close. Inside the arena the sound is a steady crack of smashes, the squeak of court shoes and a crowd that reacts to every long rally.
 
-The Thailand Masters is a BWF World Tour Super 300 event, the tier where established names, rising juniors and players chasing ranking points meet in the same draw. The 2027 edition runs from Tuesday 16 to Sunday 21 February. It is held at Nimibutr Stadium, an indoor arena inside Bangkok's National Stadium sports complex in Pathum Wan district.
+The Thailand Masters is a BWF World Tour Super 300 event, the tier where established names, rising juniors and players chasing ranking points meet in the same draw. The 2027 edition runs from Tuesday 16 to Sunday 21 February. The 2024, 2025 and 2026 editions were played at Nimibutr Stadium, an indoor arena inside Bangkok's National Stadium sports complex in Pathum Wan district.
 
 Five disciplines share the week:
 
@@ -75,11 +75,11 @@ Riders on the Sukhumvit Line change at Siam, one stop away, the city's main inte
 
 February falls in Bangkok's dry season. Days are hot and the evenings are mild, so the walk between the station and the arena is comfortable after dark.
 
-## Courtside manners at Nimibutr
+## Courtside manners
 
 Badminton crowds follow a few unwritten rules, and Thai spectators know them well.
 
-- **Stay put during rallies.** People move to and from their seats between points, at the mid-game interval, when the first side reaches 11 points, or between games. Ushers often hold latecomers at the aisle entrance until play stops.
+- **Stay put during rallies.** People move to and from their seats between points, at the 60-second mid-game interval when the leading side reaches eight points, or between games. Ushers often hold latecomers at the aisle entrance until play stops.
 - **Cheer between points, not during them.** The shuttle is light and players read it by sound and sight. Noise erupts after a winner, then drops to silence for the serve.
 - **No flash.** A flash in a player's eyeline mid-rally is the quickest way to annoy the whole row.
 - **Learn one chant.** Thai fans shout "Su su!" (fight on) for home players, and joining in is welcome.
@@ -101,4 +101,4 @@ The National Stadium sits in one of Bangkok's busiest shopping and culture distr
 - **Jim Thompson House:** the American silk merchant's teak house museum, a short walk north beside the Saen Saep canal.
 - **Siam Square and Siam Paragon:** one BTS stop east, with street-level shops, cafés and the city's large malls.
 
-Many visitors who come for several days stay around Siam or along the Silom Line. That keeps the arena a few minutes away by train and puts the evening sessions within easy reach of a late dinner.
+Many visitors who come for several days stay around Siam or along the Silom Line. That keeps Nimibutr Stadium a few minutes away by train and puts the evening sessions within easy reach of a late dinner.

@@ -1,30 +1,30 @@
 ---
 lang: es
 slug: cappadocia-pigeon-valley
-srcHash: 'ab6afaa7ed04'
+srcHash: '2f25b2c34295'
 title: 'Valle de las Palomas: Guía de viaje de Capadocia'
-description: El Valle de las Palomas (Güvercinlik Vadisi) une Uçhisar y Göreme mediante un sendero fácil, de 4-5 km y desnivel suave a llano, que atraviesa un cañón salpicado de palomares excavados en la blanda roca volcánica.
-quickAnswer: El Valle de las Palomas (Güvercinlik Vadisi) une Uçhisar y Göreme mediante un sendero fácil, de 4-5 km y desnivel suave a llano, que atraviesa un cañón salpicado de palomares excavados en la blanda roca volcánica. Entra desde el mirador situado bajo el Castillo de Uçhisar o desde el extremo de Göreme cerca de la estación de autobuses, calcula entre 1,5 y 2 horas de ida, y ve a primera hora de la mañana o última de la tarde para evitar tanto el calor como las multitudes de los tours.
+description: El Valle de las Palomas (Güvercinlik Vadisi) une Uçhisar y Göreme mediante un sendero de 4 km de dificultad moderada que atraviesa un cañón salpicado de palomares excavados en la blanda roca volcánica.
+quickAnswer: El Valle de las Palomas (Güvercinlik Vadisi) une Uçhisar y Göreme mediante un sendero de 4 km de dificultad moderada que atraviesa un cañón salpicado de palomares excavados en la blanda roca volcánica. Entra desde el mirador situado bajo el Castillo de Uçhisar o desde el extremo de Göreme cerca de la estación de autobuses, calcula entre 1,5 y 2 horas de ida, y ve a primera hora de la mañana o última de la tarde para evitar tanto el calor como las multitudes de los tours.
 faq:
   - q: ¿Cuánto dura la caminata por el Valle de las Palomas?
     a: Calcula entre 1,5 y 2 horas de ida entre Uçhisar y Göreme a un ritmo relajado, más si te detienes con frecuencia para hacer fotos o te desvías hacia el Castillo de Uçhisar.
   - q: ¿Hay tarifa de entrada?
     a: No se necesita taquilla ni entrada fija para recorrer el sendero; es un camino abierto a través del valle.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Temprano por la mañana (después de que aterricen los globos aerostáticos del amanecer, hacia las 7:30-8:30) o las dos últimas horas antes del atardecer son los momentos más tranquilos y frescos; al mediodía puede haber mucha afluencia de grupos turísticos y calor en verano.
+    a: Las primeras horas de la mañana, después de que aterricen los globos aerostáticos del amanecer, y las dos últimas horas antes del atardecer son los momentos más frescos para caminar. Al mediodía puede haber mucha afluencia de grupos turísticos y calor en verano.
   - q: ¿Cómo vuelvo al punto de partida?
-    a: Camina en una sola dirección (de Uçhisar a Göreme es más fácil, ya que es mayormente cuesta abajo) y regresa en taxi o en el dolmuş (minibús local), ya que el sendero es de un solo trayecto entre dos puntos, no un circuito.
+    a: Puedes caminar en ambos sentidos, aunque de Uçhisar a Göreme es más fácil porque la mayor parte del recorrido es cuesta abajo. El sendero no es circular, así que regresa en taxi o en el dolmuş (minibús local).
   - q: ¿Qué más hay cerca?
     a: El Castillo de Uçhisar se encuentra en un extremo del valle, el otogar (estación de autobuses) y el Museo al Aire Libre de Göreme están cerca del otro, y el Valle del Amor (Love Valley) y el Valle de las Rosas (Rose Valley) están a poca distancia en coche para caminatas adicionales.
 ---
 
 ## Por qué ir
 
-El Valle de las Palomas (Güvercinlik Vadisi) es una de las formas más fáciles de descubrir a pie el paisaje de toba volcánica de Capadocia, sin necesidad de equipo técnico de senderismo. El valle discurre entre Uçhisar y Göreme y debe su nombre a los cientos de palomares —pequeñas aberturas rectangulares talladas en la blanda pared rocosa por los aldeanos a lo largo de siglos—.
+El Valle de las Palomas (Güvercinlik Vadisi) ofrece una caminata de dificultad moderada por el paisaje de toba volcánica de Capadocia, sin necesidad de equipo técnico de senderismo. El valle discurre entre Uçhisar y Göreme y debe su nombre a los cientos de palomares —pequeñas aberturas rectangulares talladas en la blanda pared rocosa por los aldeanos a lo largo de siglos—.
 
 Los agricultores criaban palomas por sus excrementos, un fertilizante esencial para los viñedos y huertos de la región antes de que existieran alternativas químicas, y pintaban las entradas de blanco o las delineaban con ocre rojo para atraer a las aves.
 
-Con una valoración de 4,6 sobre casi 19.500 reseñas, forma parte firmemente del circuito más popular, pero la caminata sigue ofreciendo tramos de auténtica tranquilidad, formaciones rocosas de tonos miel y algunas de las mejores vistas a ras de suelo de las chimeneas de hadas que hacen famosa a esta región.
+La caminata es popular, pero sigue ofreciendo tramos tranquilos, formaciones rocosas de tonos miel y algunas de las mejores vistas a ras de suelo de las famosas chimeneas de hadas de la región.
 
 ## Cómo llegar
 
@@ -34,13 +34,13 @@ En Capadocia no hay tren ni metro; la mayoría de los visitantes se alojan en G�
 
 ## Qué ver y hacer
 
-El propio sendero es la principal atracción: un camino mayormente llano, con algún ligero desnivel, que atraviesa un estrecho desfiladero flanqueado por altas paredes rocosas repletas de palomares y antiguas viviendas rupestres. Fíjate en las puertas y marcos de ventanas tallados en lo alto de los acantilados, restos de viviendas que en su día se usaron como bodegas, refugios para animales o almacenes. En primavera, flores silvestres y pequeños huertos bordean parte del recorrido.
+El propio sendero es la principal atracción. Desde Uçhisar hacia Göreme, el recorrido es en general descendente y atraviesa un estrecho desfiladero flanqueado por altas paredes rocosas repletas de palomares y antiguas viviendas rupestres. Fíjate en las puertas y marcos de ventanas tallados en lo alto de los acantilados, restos de viviendas que en su día se usaron como bodegas, refugios para animales o almacenes. En primavera, flores silvestres y pequeños huertos bordean parte del recorrido.
 
 Aproximadamente a mitad de camino, senderos secundarios se desvían hacia el Castillo de Uçhisar, el mirador natural más alto de la región, que vale la pena combinar con la caminata si tienes tiempo y energía. Cerca del extremo de Göreme, el valle se abre y ofrece vistas hacia los propios grupos de chimeneas de hadas de Göreme y los tejados del pueblo. Calcula entre 1,5 y 2 horas para la caminata de ida a un ritmo tranquilo, más si te detienes a menudo para hacer fotos.
 
 ## Cuándo ir
 
-La primavera (abril-mayo) y el otoño (septiembre-octubre) ofrecen las temperaturas más agradables y el paisaje más verde. En verano, las mañanas antes de las 9:00 o las dos horas previas al atardecer son lo mejor para evitar tanto el calor del mediodía como las multitudes que se concentran en los miradores para ver el amanecer con los globos aerostáticos. El invierno es aún más tranquilo y a veces se cubre de un manto de nieve, lo que da lugar a fotos espectaculares, aunque el camino puede volverse embarrado o resbaladizo: en esta época del año, más que en casi cualquier otra, es fundamental llevar calzado resistente.
+La primavera (abril-mayo) y el otoño (septiembre-octubre) ofrecen las temperaturas más agradables y el paisaje más verde. En verano, las mañanas antes de las 9:00 o las dos horas previas al atardecer son lo mejor para evitar tanto el calor del mediodía como las multitudes que se concentran en los miradores para ver el amanecer con los globos aerostáticos. El invierno es aún más tranquilo y las nevadas ocasionales permiten sacar fotos espectaculares. El camino puede embarrarse o volverse resbaladizo, así que es especialmente importante llevar calzado resistente.
 
 ## Cómo visitarlo como un local
 

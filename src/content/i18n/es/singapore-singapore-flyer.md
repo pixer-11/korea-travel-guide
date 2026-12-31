@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: singapore-singapore-flyer
-srcHash: '108f96a5092c'
+srcHash: 'dc3a6825c780'
 title: 'Singapore Flyer: Guía de viaje'
 description: El Singapore Flyer es una noria de observación de 165 metros en Raffles Avenue, en Marina Bay, que ofrece vistas de 360 grados del perfil urbano de Marina Bay Sands, el Padang y, en días despejados, del estrecho hasta Indonesia.
-quickAnswer: El Singapore Flyer es una noria de observación de 165 metros en Raffles Avenue, en Marina Bay, que ofrece vistas de 360 grados del perfil urbano de Marina Bay Sands, el Padang y, en días despejados, del estrecho hasta Indonesia. Una vuelta completa dura unos 30 minutos, las entradas estándar cubren desde media tarde-noche hasta la calma de la última mañana, y es un lugar realmente muy visitado, así que reserva un horario en línea y procura ir un día laborable por la mañana o justo antes del atardecer para evitar lo peor de las aglomeraciones.
+quickAnswer: El Singapore Flyer es una noria de observación de 165 metros en Raffles Avenue, en Marina Bay, que ofrece vistas de 360 grados del perfil urbano de Marina Bay Sands, el Padang y, en días despejados, del estrecho hasta Indonesia. Una vuelta completa dura unos 30 minutos y las entradas estándar no requieren reservar una franja horaria. Es un lugar muy visitado, así que procura ir un día laborable por la mañana para evitar las mayores aglomeraciones.
 faq:
   - q: ¿Cuánto dura el recorrido en el Singapore Flyer?
     a: Una vuelta completa tarda aproximadamente 30 minutos, y el embarque es continuo, ya que la noria se mueve lentamente en lugar de detenerse por completo.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Las mañanas de días laborables, poco después de la apertura, suelen ser las más tranquilas; desde media tarde hasta el atardecer atrae a las mayores multitudes, así que reserva un horario en línea con antelación en lugar de hacer cola el mismo día.
+    a: El momento más tranquilo suele ser por la mañana los días laborables, poco después de la apertura. La mayor afluencia se concentra a última hora de la tarde y hasta la puesta de sol, así que compra las entradas en línea con antelación para evitar la cola de la taquilla. Con la entrada estándar no hace falta reservar una franja horaria.
   - q: ¿Cómo llego al Singapore Flyer en transporte público?
     a: Toma el MRT hasta la estación Promenade (Circle Line/Downtown Line) y camina unos 10 minutos por los puentes cubiertos; las estaciones Esplanade y Bugis quedan a 15-20 minutos a pie.
   - q: ¿Vale la pena el Singapore Flyer si ya subí al SkyPark de Marina Bay Sands?
@@ -26,7 +26,7 @@ Inaugurado en 2008, se construyó para darle a Singapur algo que no tenía del t
 
 ## Qué verás y sentirás
 
-El embarque se hace sobre una plataforma en movimiento, así que la noria apenas se detiene: entras en una cápsula con capacidad para hasta 28 personas, aunque la mayoría de las vueltas se sienten espaciosas en lugar de abarrotadas. A medida que la cápsula asciende, primero se encoge el edificio terminal, luego el Padang y el distrito colonial, después las tres torres de Marina Bay Sands con su SkyPark en forma de tabla de surf aparecen a la altura de los ojos y, finalmente, quedan debajo de ti.
+El embarque se hace sobre una plataforma en movimiento, así que la noria apenas se detiene. Entras en una cápsula con capacidad para 28 personas como máximo, aunque en la mayoría de las vueltas hay espacio de sobra y no se siente agobio. A medida que la cápsula asciende, primero se va haciendo más pequeño el edificio terminal y después les llega el turno al Padang y al distrito colonial. Luego aparecen las tres torres de Marina Bay Sands, con su SkyPark en forma de tabla de surf muy por encima de ti.
 
 La vuelta completa dura unos 30 minutos, tiempo suficiente para que la luz cambie de forma notable si la haces cerca del anochecer, con las torres de cristal pasando del resplandor al brillo. En un día despejado se pueden distinguir las islas Riau de Indonesia en el horizonte; en uno más brumoso, el espectáculo lo pone enteramente la propia ciudad: el río Singapur serpenteando junto a Boat Quay, el dosel verde de los Jardines Botánicos a lo lejos, y buques de carga fondeados frente a la costa.
 
@@ -44,13 +44,13 @@ Ninguna de estas opciones es económica, así que conviene decidir de antemano s
 
 ## Cómo visitarlo como un local
 
-Esta es una de las atracciones más visitadas de Singapur, con decenas de miles de reseñas, así que trátala como el concurrido hito que es y no como un descubrimiento tranquilo: el objetivo es adelantarse a las multitudes, no evitarlas por completo. Compra las entradas en línea con antelación para un horario específico en lugar de hacer cola en la taquilla; las filas sin reserva crecen rápido a última hora de la tarde y al anochecer, cuando confluyen los grupos turísticos y quienes persiguen el atardecer.
+Esta es una de las atracciones más visitadas de Singapur, así que prepárate para encontrar mucha gente. El objetivo es adelantarse a las multitudes, no evitarlas por completo. Compra las entradas en línea con antelación para evitar la cola de la taquilla. Con la entrada estándar no hace falta reservar una franja horaria, y las colas para comprar entradas en persona crecen rápido a última hora de la tarde y al anochecer, cuando coinciden los grupos turísticos y quienes vienen a ver la puesta de sol.
 
-Un horario de mañana en día laborable, poco después de la apertura, suele ser el más tranquilo, con esperas cortas en la plataforma de embarque y cápsulas poco llenas. Si quieres ver el perfil urbano iluminado, opta por una de las últimas vueltas antes del cierre en lugar de la concurrida franja del atardecer: tendrás la transición de la hora azul a las luces nocturnas sin el ajetreo de las horas pico.
+El momento más tranquilo suele ser por la mañana los días laborables, poco después de la apertura, cuando las esperas en la plataforma de embarque son cortas y las cápsulas no van llenas. Si quieres ver el perfil urbano iluminado, opta por una de las últimas vueltas antes del cierre en lugar de la concurrida franja del atardecer. El último acceso es a las 21:30 todos los días. Así podrás disfrutar del perfil urbano iluminado sin las aglomeraciones del atardecer.
 
 El pago se realiza con tarjeta estándar o pago móvil en las taquillas y en línea, y no se espera propina para el recorrido normal (los paquetes con servicio de mayordomo pueden incluir el servicio en el precio; conviene verificarlo al reservar). Vístete pensando en el fuerte contraste del aire acondicionado frente a la humedad de Singapur, y evita intentar coordinar tu visita con fuegos artificiales o eventos en Marina Bay Sands, a menos que hayas consultado el horario: las multitudes propias de la noria ya son suficientes sin competencia adicional.
 
-El error más común de los visitantes es llegar sin un horario reservado y suponer que podrán subir de inmediato; si compras la entrada el mismo día, deja al menos entre 30 y 45 minutos de margen.
+El error más común de los visitantes es suponer que podrán subir de inmediato. Si compras la entrada el mismo día, deja al menos entre 30 y 45 minutos de margen. Los niños de 12 años o menos deben estar acompañados y supervisados por un adulto durante toda la visita.
 
 ## Bien para combinar con
 

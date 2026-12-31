@@ -29,7 +29,7 @@ tags:
 quickAnswer: F1 Live Milan (2027 F1 Season Launch Show) covers three days in Milan, February 18-20, 2027, with the headline event, F1 The Show, on February 18 at the Unipol Dome in the Santa Giulia district. All 11 teams and 22 drivers are billed for the show. Formula 1 organises it, and its official site, formula1.com, carries the tickets and schedule.
 faq:
   - q: What are the dates of F1 Live Milan 2027?
-    a: The programme covers February 18-20, 2027. The main event, F1 The Show, is listed for February 18 at the Unipol Dome.
+    a: The programme covers February 18-20, 2027, and Casa F1 at Automobile Club Milano is open from February 17. The main event, F1 The Show, is on February 18 at the Unipol Dome.
   - q: Where is the Unipol Dome and how do you get there?
     a: It is in Santa Giulia, on Milan's south-eastern edge, about a 25-minute walk from Milano Rogoredo station. Rogoredo is on metro line M3, which runs directly from Milano Centrale and Duomo, and it is also served by regional and high-speed trains.
   - q: Who appears at F1 The Show?
@@ -40,7 +40,7 @@ faq:
     a: Many stay near Milano Centrale or elsewhere along metro line M3, which runs directly to Rogoredo, where you can catch the event shuttle to the arena.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One arena, the whole grid
@@ -51,9 +51,9 @@ The idea has a precedent. In February 2025, F1 75 Live at The O2 in London put e
 
 ## Getting to the Unipol Dome
 
-Unipol Dome is an indoor arena in Santa Giulia, a redevelopment district on Milan's south-eastern edge. It is a modern venue, nowhere near the old centre. From the nearest major hub, Milano Rogoredo, take the event shuttle or walk about 25 minutes to the arena. Tram 27 also serves the venue.
+Unipol Dome is an indoor arena in Santa Giulia, a redevelopment district on Milan's south-eastern edge. It is a modern venue, nowhere near the old centre. From the nearest major hub, Milano Rogoredo, take the event shuttle or walk about 25 minutes to the arena. Tram 27 also serves the venue. Bags and backpacks must be no larger than A4 size, 21 × 29.7 cm.
 
-Rogoredo works on two levels:
+Here are the main transport connections:
 
 - **Metro:** line M3, the yellow line, runs directly from Milano Centrale and Duomo to Rogoredo.
 - **Rail:** regional and high-speed trains stop at Rogoredo, so fans from Turin, Bologna or Rome can skip the change in the city centre.
@@ -65,7 +65,7 @@ Visitors usually stay near Centrale or along the M3 line. That gives a direct me
 
 Formula 1 is the organiser. It publishes the F1 Live Milan dates, venue details and ticket links on formula1.com. Ticket categories and prices appear on that ticketing page, and the official channel is the safe place to buy, given how much resale activity a sold-out-scale motorsport night attracts.
 
-The schedule puts F1 The Show on February 18. The wider programme spans February 19 and 20 as well. The running order and the format of each day are on the official site.
+The schedule puts F1 The Show on February 18. Casa F1 runs from February 17 to 20 at Automobile Club Milano, and F1 FanFest runs from February 18 to 20 at Allianz MiCo. The running order and the format of each day are on the official site.
 
 ## How the tifosi do launch night
 

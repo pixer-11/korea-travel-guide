@@ -41,7 +41,10 @@ faq:
   - q: Where can I eat near the venue?
     a: Liberty Village, just north of Exhibition Place, is the usual pre-show area for restaurants and pubs. King Street West and Queen Street West are a short streetcar ride away for later drinks.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: content
+heldFinal: 'the February 11, 2027 show at Coca-Cola Coliseum is 2hollis''s The Pirouette Tour, with Lucy Bedroque and Conceal as openers (The Fader, SeatGeek, uDiscover Music). It is not a LUCY world tour and the South Korean band LUCY this guide is about has no announced Toronto date. Do not release: the whole text, the title and the performer describe a different act. Decided 2026-12-31.'
+updatedDate: '2026-12-31'
 ---
 
 ## February 11 at the Coliseum

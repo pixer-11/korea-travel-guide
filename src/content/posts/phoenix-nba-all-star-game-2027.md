@@ -29,18 +29,18 @@ tags:
 quickAnswer: The NBA All-Star Game 2027 weekend in Phoenix covers February 19-21, 2027, and the 76th All-Star Game itself is on Sunday, February 21 at the Mortgage Matchup Center in downtown Phoenix. Tickets, the full weekend schedule and event-by-event details are published by the National Basketball Association on nba.com. Most visitors stay downtown or near the Valley Metro light rail, which stops within a short walk of the arena.
 faq:
   - q: When is the NBA All-Star Game 2027 in Phoenix?
-    a: The All-Star weekend dates are February 19-21, 2027. The 76th NBA All-Star Game itself is on Sunday, February 21.
+    a: The All-Star weekend dates are February 19-21, 2027. The 76th NBA All-Star Game itself is at 6pm Phoenix time on Sunday, February 21.
   - q: Where is the venue?
     a: The game is at the Mortgage Matchup Center, 201 East Jefferson Street in downtown Phoenix. It is the home arena of the Phoenix Suns, a couple of blocks west of Chase Field.
   - q: Where are tickets and the schedule published?
-    a: The National Basketball Association publishes the weekend schedule and its authorised ticket links on nba.com. Prices are listed there, not here.
+    a: The National Basketball Association publishes the weekend schedule and its authorised ticket links on nba.com. Ticket prices are on nba.com.
   - q: How do people get to the arena from the airport?
     a: From Phoenix Sky Harbor, the PHX Sky Train connects to Valley Metro Rail at 44th Street/Washington. Take a westbound train to 3rd Street/Washington, a short walk from the arena, and use 3rd Street/Jefferson for the eastbound return.
   - q: What is the weather like in Phoenix in February?
     a: Days are typically mild and sunny, with highs around 20–23°C (upper 60s to low 70s°F). Evenings cool off quickly to below 10°C (the 40s°F), so most fans bring a light jacket for after the game.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 ## Sunday, February 21, on Jefferson Street
@@ -57,9 +57,9 @@ The All-Star format spreads across a long weekend. Sunday's game is the headline
 
 Traditionally the weekend looks like this:
 
-- **Friday:** the younger-player showcase and the celebrity game, a looser night with a lot of noise in the stands
-- **Saturday:** the skills events, the three-point contest and the slam dunk contest, which many fans rate above the game itself
-- **Sunday:** the All-Star Game, with the league's voted and selected stars
+- **Friday:** the Celebrity Game at 5pm at Phoenix Convention Center and Rising Stars at 7pm at Mortgage Matchup Center, both Phoenix time
+- **Saturday:** the HBCU Classic at noon Phoenix time at Phoenix Convention Center, plus the skills events, the three-point contest and the slam dunk contest, which many fans rate above the game itself
+- **Sunday:** the All-Star Game at 6pm Phoenix time at Mortgage Matchup Center, with the league's voted and selected stars
 
 The league has adjusted formats in recent years, so the exact running order for each night sits on nba.com. Fan events, autograph sessions and sponsor activations usually fill the downtown blocks around the arena on all three days.
 
@@ -94,9 +94,9 @@ Most visitors treat the weekend as a downtown event and the car as optional. Hot
 A few habits make the three days smoother:
 
 - **Tickets come through official channels.** The NBA lists the authorised ticket sources on nba.com. With resale scams common around marquee events, experienced fans stick to those links.
-- **Bags stay small.** NBA arenas use clear-bag and small-bag rules, so most fans arrive with only a phone, a wallet and a jacket.
+- **Bags stay small.** Mortgage Matchup Center permits small clutches and crossbody bags but prohibits standard backpacks.
 - **Payment is digital.** Tickets live on phones, and arena concessions across the league are largely cashless, so a charged phone matters more than cash.
-- **Fans pace the days.** Sunday crowds are heaviest, and many visitors spend Saturday afternoon in the free fan zones before the evening contests.
+- **Fans pace the days.** Sunday crowds are heaviest, and many visitors spend Saturday afternoon downtown before the evening contests.
 
 Tipping follows normal US custom: bartenders and table servers expect a tip on top of the bill, and card terminals usually prompt for it.
 

@@ -72,14 +72,14 @@ faq:
   - q: What are the opening hours?
     a: It's open 7am–10pm every day. Hours can change, so check before you make a special trip.
   - q: How do I get there from the falls?
-    a: It's at 6768 Lundy's Lane, a few kilometres west of the Horseshoe Falls. Most people drive or take a taxi or rideshare from the Fallsview area. The seasonal WEGO bus also serves the Lundy's Lane corridor, so check the current route map first.
+    a: It's at 6768 Lundy's Lane, a few kilometres west of the Horseshoe Falls. Most people drive or take a taxi or rideshare from the Fallsview area. Niagara Region Transit routes 116 and 216 also run along Lundy's Lane.
   - q: What kind of food does it serve?
     a: 'Classic American diner food: breakfast plates, burgers, sandwiches and comfort-food dinners, all in a budget-friendly price range. The current menu and prices are on the restaurant''s menu and website.'
   - q: What else is nearby on Lundy's Lane?
     a: Drummond Hill Cemetery, the site of the War of 1812 Battle of Lundy's Lane, is a short drive east toward the falls. Clifton Hill and the Horseshoe Falls are a few minutes further on.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## A spaceship parked on Lundy's Lane
@@ -131,7 +131,7 @@ Take your photos of the exterior before you go in or after you've paid. The car 
 
 The address is 6768 Lundy's Lane, Niagara Falls, ON L2G 1V5. It sits on the main road heading west out of the tourist core, a few kilometres from the Horseshoe Falls. Most visitors drive, and the restaurant's frontage on Lundy's Lane makes it simple to find.
 
-Without a car, the seasonal WEGO visitor bus serves the Lundy's Lane corridor. Check the current WEGO route map and timetable before you go, since service changes with the season. Taxis and ride-hailing apps also cover the trip from Fallsview hotels in a few minutes.
+Without a car, take Niagara Region Transit along Lundy's Lane: route 116 on weekdays, or route 216 in the evenings and on weekends. Both connect with the WEGO Blue Line on Stanley Avenue. Taxis and ride-hailing apps also cover the trip from Fallsview hotels in a few minutes.
 
 If you're staying in one of the many Lundy's Lane motels, you may well be within walking distance. Look up your hotel's address on a map first: the strip is long, and the pavements are built for cars more than strolling.
 

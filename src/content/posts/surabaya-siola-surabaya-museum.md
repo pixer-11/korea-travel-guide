@@ -66,47 +66,34 @@ quickAnswer: >-
   you want the galleries to yourself.
 faq:
   - q: Where exactly is Siola Surabaya Museum located?
-    a: >-
-      It's at Jl. Tunjungan No.1 in Genteng district, central Surabaya, at the
-      corner where Tunjungan Street meets Jalan Gemblongan — an easy walk from
-      Tugu Pahlawan monument.
+    a: It's at Jl. Tunjungan No.1 in Genteng district, central Surabaya, at the corner where Tunjungan Street meets Jalan Gemblongan — an easy walk from Tugu Pahlawan monument.
   - q: What are the opening hours?
-    a: >-
-      Tuesday through Sunday, 8:00 AM to 3:00 PM. It's closed all day Monday, so
-      plan around that.
+    a: Tuesday through Sunday, 8:00 AM to 3:00 PM. It's closed all day Monday, so plan around that.
   - q: How much does it cost to enter?
-    a: >-
-      Admission is generally free, though it's worth bringing a little cash for
-      any donation box or special exhibits, and confirming current policy before
-      you go.
+    a: Admission is generally free, though it's worth bringing a little cash for any donation box or special exhibits, and confirming current policy before you go.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, the calmest window is 1pm–3pm. Try to avoid 10am–12pm on
-      Saturdays and Sundays, which is the busiest stretch.
+    a: On weekends, the calmest window is 1pm–3pm. Try to avoid 10am–12pm on Saturdays and Sundays, which is the busiest stretch.
   - q: How long should I plan for a visit?
-    a: >-
-      Most visitors spend 45 minutes to an hour, enough to cover both floors
-      without rushing.
+    a: Most visitors spend 45 minutes to an hour, enough to cover the ground-floor galleries without rushing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-31'
 ---
 
 You spot the building before you spot the sign: a pale, colonnaded facade with arched windows on Jalan Tunjungan, Surabaya's old commercial spine. This is Siola, once the city's grandest department store, now a free museum tracing how Surabaya grew from a colonial trading post into Indonesia's second-largest city.
 
 ## Why Siola matters
 
-The structure itself is the first exhibit. Built in 1877, it housed the Dutch retailer Whiteaway Laidlaw & Co. and later a string of Chinese-Indonesian department stores through the 20th century.
+The structure itself is the first exhibit. Built in 1877, it housed the British retailer Whiteaway Laidlaw & Co. and later a string of Chinese-Indonesian department stores through the 20th century.
 
 Inside, the ground floor holds interactive touchscreens and dioramas walking you through Surabaya's civic history, from Majapahit-era trade routes to the 1945 Battle of Surabaya, which gave the city its nickname "Kota Pahlawan," City of Heroes.
 
 ## What you'll see inside
 
-Climb to the upper floors and the tone shifts from battle history to everyday life. Glass cases hold vintage typewriters, batik textiles, old telephones, and photographs of Tunjungan Street in its department-store heyday.
+As you move through the ground-floor galleries, the tone shifts from battle history to everyday life. Glass cases hold vintage typewriters, batik textiles, old telephones, and photographs of Tunjungan Street in its department-store heyday.
 
-- Ground floor: civic and military history, digital timelines
-- Second floor: domestic artifacts, retro shopfronts, replica household scenes
-- Rooftop or upper terrace: views over Tunjungan's rooftops (availability varies)
+- Civic and military history and digital timelines
+- Domestic artefacts, retro shopfronts and replica household scenes
 
 Signage mixes Bahasa Indonesia and English, and most rooms are air-conditioned, a genuine relief after the humidity outside.
 
@@ -114,15 +101,15 @@ Signage mixes Bahasa Indonesia and English, and most rooms are air-conditioned, 
 
 Siola sits at Jl. Tunjungan No. 1, in Genteng district, right where Tunjungan Street meets Jalan Gemblongan. It's walkable from Surabaya's old town core, near Tugu Pahlawan monument and the Jembatan Merah bridge area.
 
-Grab (ride-hailing) drops you at the front steps. If you're coming from Gubeng or Pasar Turi train stations, a short taxi or app-based ride is far simpler than public bus routes, which don't run directly past the entrance.
+Grab (ride-hailing) drops you at the front steps. If you're coming from Gubeng or Pasar Turi train stations, a short taxi or app-based ride is straightforward. Suroboyo Bus route R1 also serves Halte Siola, the stop for the museum.
 
 ## When to go
 
-The museum runs Tuesday through Sunday, 8am to 3pm, and stays closed all day Monday. Because it's one of the most-reviewed heritage sites in the city, weekend mornings draw real crowds.
+The museum runs Tuesday through Sunday, 8am to 3pm, and stays closed all day Monday. Weekend mornings draw real crowds.
 
 Try to avoid arriving between 10am and noon on Saturday or Sunday. That's peak busy time, with tour groups and families filling the ground floor. The calmest window on weekends runs 1pm to 3pm, right before closing, when hallways thin out and you can actually read the placards.
 
-Weekdays tend to be quieter overall, though the forecast shows no single quiet hour, arriving soon after the 8am opening is a safe bet before school groups show up.
+Weekdays tend to be quieter overall, though the forecast shows no single quiet hour. Arriving soon after the 8am opening is a safe bet before school groups show up.
 
 ## How to visit like a local
 
@@ -138,4 +125,4 @@ Because the museum is genuinely popular rather than an under-the-radar stop, exp
 
 ## Nearby to pair with your visit
 
-Tunjungan Street itself rewards a slow walk, old shopfronts, street food carts, and colonial-era architecture line both sides. Pasar Genteng and the Kya-Kya Chinatown night market area are both within a short taxi ride, useful if you want to turn a museum stop into a fuller half-day loop through Surabaya's old town.
+Tunjungan Street itself rewards a slow walk. Old shopfronts, street food carts and colonial-era architecture line both sides. Pasar Genteng and the Kya-Kya Chinatown night market area are both within a short taxi ride, useful if you want to turn a museum stop into a fuller half-day loop through Surabaya's old town.

@@ -34,25 +34,26 @@ gallery:
 tags:
   - hong kong
   - event
-quickAnswer: Bruce Liu with the Orchestre symphonique de Montréal opens the 55th Hong Kong Arts Festival on February 18, 2027, at the Concert Hall, Hong Kong Cultural Centre, in Tsim Sha Tsui. Tickets are sold through URBTIX (urbtix.hk). The booking schedule set advance booking from 7 October 2026 and counter bookings from 3 December 2026.
+quickAnswer: Bruce Liu with the Orchestre symphonique de Montréal opens the 55th Hong Kong Arts Festival on February 18, 2027, at the Concert Hall, Hong Kong Cultural Centre, in Tsim Sha Tsui. Tickets are sold through URBTIX (urbtix.hk). Advance booking opened on October 7, 2026, and counter bookings began on December 3, 2026.
 faq:
   - q: When and where is Bruce Liu's concert with the Orchestre symphonique de Montréal in Hong Kong?
-    a: It is on February 18, 2027, in the Concert Hall at the Hong Kong Cultural Centre in Tsim Sha Tsui. It is the opening concert of the 55th Hong Kong Arts Festival.
+    a: It is at 8pm on Thursday, February 18, 2027, in the Concert Hall at the Hong Kong Cultural Centre in Tsim Sha Tsui. It is the opening concert of the 55th Hong Kong Arts Festival.
   - q: What is on the programme?
     a: Bruce Liu plays Rachmaninov's Piano Concerto No. 2 with the Orchestre symphonique de Montréal, conducted by Rafael Payare.
   - q: Where are tickets sold?
-    a: Tickets are sold through URBTIX at urbtix.hk, which also lists the seating plan and prices. The booking schedule set advance booking from 7 October 2026 and counter bookings from 3 December 2026.
+    a: Tickets are sold through URBTIX at urbtix.hk, which also lists the seating plan and prices. Advance booking opened on October 7, 2026, and counter bookings began on December 3, 2026.
   - q: How do I get to the Hong Kong Cultural Centre?
     a: It is on the Tsim Sha Tsui waterfront beside the Star Ferry pier and the Clock Tower. The ferry from Central or Wan Chai lands right next to it, and the Cultural Centre's site shows the walking route from the nearby MTR stations.
   - q: What else is near the venue?
     a: The Hong Kong Museum of Art, the Hong Kong Space Museum, the Clock Tower and the Avenue of Stars promenade are all next to the Cultural Centre or a short walk along the harbour.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Rachmaninov on opening night
 
-The date is February 18, 2027. That night is the opening concert of the 55th Hong Kong Arts Festival. Bruce Liu plays Rachmaninov's Piano Concerto No. 2 with the Orchestre symphonique de Montréal, conducted by Rafael Payare.
+The concert is at 8pm on February 18, 2027. That night is the opening concert of the 55th Hong Kong Arts Festival. Bruce Liu plays Rachmaninov's Piano Concerto No. 2 with the Orchestre symphonique de Montréal, conducted by Rafael Payare.
 
 Liu won the International Chopin Piano Competition in Warsaw in 2021. He was born in Paris to Chinese parents and grew up in Montreal, so he shares a home city with the orchestra that accompanies him here. The concerto is in C minor and has three movements. It starts with the piano alone, playing slow chords that build like a bell tolling before the strings come in. The big tune in the finale is one many listeners already know without being able to name it.
 
@@ -66,9 +67,9 @@ The station and walking route depend on which MTR line you take. The Cultural Ce
 
 ## URBTIX and the festival booking calendar
 
-URBTIX at urbtix.hk sells the tickets and also lists the seating plan and price zones. Prices are posted there and nowhere else. The Arts Festival's booking schedule set advance booking from 7 October 2026 and counter bookings from 3 December 2026.
+URBTIX at urbtix.hk sells the tickets and also lists the seating plan and price zones.  The Arts Festival opened advance booking on October 7, 2026, and URBTIX sales began on December 3, 2026. Children under six are not admitted unless the programme states otherwise. Student ticket holders must show valid proof that they are full-time local students.
 
-Opening nights of the festival have a reputation for selling well. A Chopin winner playing Rachmaninov is the kind of pairing that fills a concerto hall. URBTIX also runs ticket counters at city venues, including the Cultural Centre itself.
+Opening nights of the festival have a reputation for selling well. A Chopin winner playing Rachmaninov is the kind of pairing that fills a concert hall. URBTIX also runs ticket counters at city venues, including the Cultural Centre itself.
 
 ## A concert night in Tsim Sha Tsui
 
@@ -77,7 +78,7 @@ Hong Kong concertgoers are a quiet, attentive crowd. Phones go dark once the lig
 What concertgoers usually do around the performance:
 
 - **Before:** dinner in Tsim Sha Tsui, from the hotel restaurants along Salisbury Road to the noodle and congee shops inland around Nathan Road.
-- **At the interval:** a walk to the waterfront promenade beside the hall, for the view across Victoria Harbour to the Central skyline.
+- **At the interval:** a walk to the waterfront promenade beside the hall, for the view across Victoria Harbour to the Central skyline. The festival can refuse latecomers after the interval.
 - **After:** the Avenue of Stars promenade runs east along the water. The Star Ferry is a quick way back to Hong Kong Island.
 
 Dress is smart-casual. Suits and jeans both turn up on opening nights, and the hall's air conditioning is strong enough that many people bring a layer. The Hong Kong Museum of Art and the Hong Kong Space Museum are next to the Cultural Centre, so visitors in town for the festival often spend the afternoon in one of them before the concert.

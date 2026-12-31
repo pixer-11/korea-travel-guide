@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: buenos-aires-reik-buenos-aires
-srcHash: '12cdd88236bd'
+srcHash: '2aab62756526'
 title: 'Reik en Buenos Aires: fecha, entradas y estadio (Buenos Aires)'
 description: Reik toca en el Movistar Arena, el estadio cubierto de la calle Humboldt, en Villa Crespo. La fecha del concierto en Buenos Aires es el 14 de febrero de 2027.
 quickAnswer: Reik toca en el Movistar Arena, el estadio cubierto de la calle Humboldt, en Villa Crespo. La fecha del concierto en Buenos Aires es el 14 de febrero de 2027. El trío mexicano de pop-rock tiene programado su show de San Valentín para un domingo en pleno verano argentino. La mayoría del público llega en la línea B del Subte hasta la estación Dorrego y desde allí camina unas pocas cuadras.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Reik en Buenos Aires?
-    a: La fecha es el 14 de febrero de 2027, que cae en domingo y coincide con San Valentín. El escenario es el Movistar Arena, en la calle Humboldt, en Villa Crespo.
+    a: La fecha es el 14 de febrero de 2027, que cae en domingo y coincide con San Valentín. El escenario es el Movistar Arena, en la calle Humboldt, en Villa Crespo. La apertura de puertas es a las 19:00 y el inicio del show de Reik, a las 21:00.
   - q: ¿Cuál es la estación de Subte más cercana al Movistar Arena?
     a: La estación Dorrego de la línea B, sobre la avenida Corrientes, queda a varias cuadras a pie. Malabia, de la misma línea, está algo más lejos y resulta práctica para quienes se alojan en Palermo Soho.
   - q: ¿El Movistar Arena es cubierto?
@@ -46,7 +46,7 @@ En la misma calle, a pocos pasos, está la cancha del Club Atlético Atlanta. Ce
 
 ## Cómo llegar a la calle Humboldt
 
-El Subte es la opción más sencilla.
+El Subte es la opción más sencilla. La línea B solo prolonga el servicio hasta la 1:30 de la madrugada los viernes y sábados.
 
 - **Línea B hasta Dorrego:** la estación está sobre la avenida Corrientes. Desde allí hasta el estadio hay un trayecto corto de varias cuadras a pie.
 - **Línea B hasta Malabia:** esta parada queda algo más lejos, pero es cómoda para quienes se alojan en Palermo Soho.
@@ -59,9 +59,9 @@ En Buenos Aires todo empieza tarde, y los conciertos se adaptan a ese ritmo. Los
 
 Casi todo se paga de forma digital. Las tarjetas se aceptan en casi todas partes y muchos porteños pagan con código QR a través de Mercado Pago. Aun así, los puestos pequeños de las inmediaciones del estadio pueden preferir pesos en efectivo. En las mesas con servicio, la costumbre local es dejar alrededor de un 10%.
 
-En los shows de Reik el público canta durante toda la noche, así que conocer algunas letras en español enriquece mucho la experiencia. Los controles de documentos y las normas sobre bolsos dependen del estadio. En general, en los conciertos bajo techo solo se permiten bolsos pequeños, y muchos asistentes dejan las mochilas grandes en el hotel.
+En los shows de Reik el público canta durante toda la noche, así que conocer algunas letras en español enriquece mucho la experiencia. Los controles de documentos y las normas sobre bolsos dependen del estadio. Está prohibido ingresar con bolsos y mochilas de más de 35 × 35 × 15 cm, y muchos asistentes dejan las mochilas grandes en el hotel. Los menores de tres años no pueden ingresar.
 
-Las entradas para los espectáculos del Movistar Arena se venden en la boletería del estadio y a través de su ticketera oficial. Comprarlas en la reventa informal en la puerta implica un riesgo real de recibir entradas falsas. Los canales propios del estadio y de la banda son las fuentes oficiales de fechas, planos de ubicaciones y enlaces de venta.
+El canal de venta de entradas para Reik es la web del Movistar Arena. Comprarlas en la reventa informal en la puerta implica un riesgo real de recibir entradas falsas. Los canales propios del estadio y de la banda son las fuentes oficiales de fechas, planos de ubicaciones y enlaces de venta.
 
 ## Para aprovechar el fin de semana
 

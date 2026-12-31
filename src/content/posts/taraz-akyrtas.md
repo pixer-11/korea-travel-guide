@@ -44,18 +44,19 @@ tags:
   - "historic site"
 quickAnswer: "Akyrtas is a ruined medieval palace complex of massive red sandstone blocks in the foothills outside Taraz, near the village of Akchulak in Kazakhstan's Jambyl region. Hire a car and driver in Taraz for a half-day trip, and come in daylight, since hours shift with the season. It sees few visitors compared with its UNESCO status, so you'll often have the walls nearly to yourself."
 faq:
-  - q: "How do I get to Akyrtas from Taraz?"
-    a: "Hire a car and driver in Taraz, through your hotel or a local tour desk, and arrange for them to wait while you visit. The site is near the village of Akchulak, and a round trip with the visit takes about half a day."
-  - q: "How long should I spend at Akyrtas?"
-    a: "An hour to ninety minutes is enough to walk the courtyard plan, look at the carved blocks and take in the views of the Kyrgyz Range."
-  - q: "What is Akyrtas?"
-    a: "It's an unfinished medieval palace or caravanserai complex built of massive red sandstone blocks, usually dated to the 8th–9th centuries. It is part of the UNESCO Silk Roads: Chang'an-Tianshan Corridor World Heritage listing."
-  - q: "When is Akyrtas open?"
-    a: "The gate opens during daylight hours, and those hours change with the season. Check the regional tourism site or ask your driver for the current month's times before you set out."
-  - q: "What else can I see near Akyrtas?"
-    a: "Combine it with Taraz, where you'll find the Aisha Bibi and Babaji Khatun mausoleums and the excavated ancient settlement in the city centre."
+  - q: How do I get to Akyrtas from Taraz?
+    a: Hire a car and driver in Taraz, through your hotel or a local tour desk, and arrange for them to wait while you visit. The site is near the village of Akchulak, and a round trip with the visit takes about half a day.
+  - q: How long should I spend at Akyrtas?
+    a: An hour to ninety minutes is enough to walk the courtyard plan, look at the carved blocks and take in the views of the Kyrgyz Range.
+  - q: What is Akyrtas?
+    a: 'It''s an unfinished medieval palace or caravanserai complex built of massive red sandstone blocks, usually dated to the 8th–9th centuries. It is part of the UNESCO Silk Roads: Chang''an-Tianshan Corridor World Heritage listing.'
+  - q: When is Akyrtas open?
+    a: The gate opens during daylight hours, and those hours change with the season. Check the regional tourism site or ask your driver for the current month's times before you set out.
+  - q: What else can I see near Akyrtas?
+    a: Combine it with the excavated ancient settlement in Taraz city centre and a trip to the Aisha Bibi and Babaji Khatun mausoleums in Aisha Bibi village, 18km west of Taraz.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Red stone under the Kyrgyz Range
@@ -81,9 +82,9 @@ Akyrtas lies outside Taraz near Akchulak, and a hired car is the practical way t
 
 The site has a gate with set daytime opening hours. Those hours move with the season, so check the official Jambyl regional tourism site or ask your driver before you go. Plan on half a day for the round trip.
 
-Pair it with a day in Taraz itself. Good stops:
+Pair it with a day in and around Taraz. Good stops:
 
-- the Aisha Bibi and Babaji Khatun mausoleums, with their carved terracotta brickwork
+- the Aisha Bibi and Babaji Khatun mausoleums, with their carved terracotta brickwork, in Aisha Bibi village, 18km west of Taraz
 - the excavated ancient settlement of Taraz in the city centre
 
 ## Out on the plateau, the local way

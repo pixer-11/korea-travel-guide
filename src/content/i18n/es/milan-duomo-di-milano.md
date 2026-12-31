@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-duomo-di-milano
-srcHash: '9d460a7456d0'
+srcHash: 'a0b28ee3f1e4'
 title: 'Duomo di Milán: guía de viaje de Milán'
 description: El Duomo di Milano, la catedral gótica de Milán situada en la Piazza del Duomo, se visita mejor a primera hora de la mañana (antes de las 9:30h) para evitar aglomeraciones; conviene añadir una entrada a la terraza para disfrutar de vistas de los Alpes en días despejados.
 quickAnswer: 'El Duomo di Milano, la catedral gótica de Milán situada en la Piazza del Duomo, se visita mejor a primera hora de la mañana (antes de las 9:30h) para evitar aglomeraciones; conviene añadir una entrada a la terraza para disfrutar de vistas de los Alpes en días despejados. Calcule entre 1,5 y 2 horas para la catedral y la azotea, más tiempo si añade el Museo del Duomo. Reserve las entradas por internet con antelación: se trata de uno de los lugares más visitados de Italia y las colas para comprar la entrada en el momento pueden superar la hora de espera.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El Duomo di Milano es una de las catedrales más grandes del mundo y tardó cerca de seis siglos en completarse: las obras comenzaron en 1386 bajo Gian Galeazzo Visconti y los últimos retoques de la fachada se realizaron a principios del siglo XX. El resultado es un bosque casi abrumador de agujas de mármol blanco —135 en total— coronadas por más de 3.400 estatuas, entre ellas la Madonnina dorada que vigila la ciudad desde la aguja más alta desde 1774.
+El Duomo di Milano es una de las catedrales más grandes del mundo y tardó cerca de seis siglos en completarse: las obras comenzaron en 1386 bajo Gian Galeazzo Visconti y los últimos retoques de la fachada se realizaron a principios del siglo XX. El resultado es un bosque casi abrumador de agujas de mármol blanco —135 en total—, con unas 3.400 estatuas repartidas por todo el edificio, entre ellas la Madonnina dorada que desde 1774 vigila la ciudad desde la aguja más alta.
 
 Es el gran monumento imprescindible de la ciudad, con una estructura gótica francesa revestida de una ornamentación italiana de marcado carácter lombardo.
 

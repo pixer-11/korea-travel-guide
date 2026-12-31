@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mexico-city-edc-mexico-electric-daisy-carnival
-srcHash: 'b16857be6cc4'
+srcHash: '2ba9ec530c3f'
 title: 'EDC México (Electric Daisy Carnival): fechas, entradas y sede (Ciudad de México)'
-description: EDC México (Electric Daisy Carnival) 2027 es del 19 al 21 de febrero de 2027 en el Autódromo Hermanos Rodríguez de Ciudad de México. Las entradas de un día indican las 15:00.
-quickAnswer: Las fechas de EDC México (Electric Daisy Carnival) 2027 son del 19 al 21 de febrero de 2027, en el circuito del Autódromo Hermanos Rodríguez, en Ciudad de México. Las entradas de un día indican las 15:00 como hora de inicio en las tres jornadas. El festival lo organiza Insomniac Events y las entradas se venden en ticketmaster.com.mx. No hay reingreso, los menores de 16 años deben ir con un tutor legal y los bolsos no pueden pasar de 30 x 30 cm.
+description: 'EDC México (Electric Daisy Carnival) 2027 es del 19 al 21 de febrero de 2027 en el Autódromo Hermanos Rodríguez de Ciudad de México. Hora de inicio del festival: 15:00 cada día.'
+quickAnswer: 'Las fechas de EDC México (Electric Daisy Carnival) 2027 son del 19 al 21 de febrero de 2027, en el circuito del Autódromo Hermanos Rodríguez, en Ciudad de México. Hora de inicio del festival: 15:00 en las tres jornadas. El festival lo organiza Insomniac Events y las entradas se venden en ticketmaster.com.mx. No hay reingreso, los menores de 16 años deben ir con un tutor legal y los bolsos no pueden pasar de 30 x 30 cm.'
 faq:
   - q: ¿Cuáles son las fechas de EDC México 2027?
-    a: La edición de 2027 ocupa tres días, del 19 al 21 de febrero de 2027, en el Autódromo Hermanos Rodríguez de Ciudad de México. Las entradas de un día indican las 15:00 como hora de inicio en las tres jornadas.
+    a: 'La edición de 2027 ocupa tres días, del 19 al 21 de febrero de 2027, en el Autódromo Hermanos Rodríguez de Ciudad de México. Hora de inicio del festival: 15:00 en las tres jornadas.'
   - q: ¿Dónde se venden las entradas oficiales de EDC México?
-    a: 'Insomniac Events las vende a través de Ticketmaster México, en ticketmaster.com.mx. Hay abonos de tres días y entradas de un día, y en ambos casos tres modalidades: general, Comfort Pass (GA+) y Banamex Plus, la zona VIP para mayores de 18 años. Los pedidos hechos desde el extranjero se recogen en Will Call, en la Explanada OCESA, junto a la puerta 6 y cerca de la estación de metro Ciudad Deportiva.'
+    a: 'Insomniac Events las vende a través de Ticketmaster México, en ticketmaster.com.mx. Hay abonos de tres días y entradas de un día, y en ambos casos tres modalidades: general, Comfort Pass (GA+) y Banamex Plus, la zona VIP para mayores de 18 años. Los pedidos hechos desde el extranjero se recogen en Will Call, en la Explanada OCESA, una vez pasada la puerta 6, cerca de la estación de metro Ciudad Deportiva.'
   - q: ¿Cómo se llega al Autódromo Hermanos Rodríguez?
     a: El circuito se encuentra dentro de la Ciudad Deportiva Magdalena Mixhuca, en Iztacalco. Las estaciones de metro más cercanas son Velódromo, Ciudad Deportiva y Puebla, todas de la Línea 9, y la Línea 2 del Metrobús para en UPIICSA y El Rodeo. Cuando termina la música, la mayoría de los asistentes recurre a taxis o a coches de aplicaciones de transporte, de modo que conviene contar con tarifas dinámicas y colas en los puntos de recogida.
   - q: ¿Qué tiempo hace en febrero durante EDC México?
@@ -39,7 +39,7 @@ En la mayoría de los eventos de Insomniac se repiten algunos elementos:
 
 ## Entradas y dónde consultar la información
 
-Insomniac Events vende las entradas a través de Ticketmaster México, en ticketmaster.com.mx, donde también figuran los precios. Los pedidos hechos desde el extranjero no se envían: se recogen en Will Call, en la Explanada OCESA, junto a la puerta 6 del Autódromo y cerca de la estación de metro Ciudad Deportiva.
+Insomniac Events vende las entradas a través de Ticketmaster México, en ticketmaster.com.mx, donde también figuran los precios. Los pedidos hechos desde el extranjero no se envían: se recogen en Will Call, en la Explanada OCESA, una vez pasada la puerta 6 del Autódromo, cerca de la estación de metro Ciudad Deportiva.
 
 Tanto los abonos de tres días como las entradas de un día tienen tres modalidades: general, Comfort Pass (GA+) y Banamex Plus, la zona VIP, reservada a mayores de 18 años con identificación oficial con fotografía. Una entrada ya escaneada no puede pasarse a otra persona. Las entradas falsas suelen aparecer en la reventa ajena a los canales oficiales, y por eso la mayoría de los aficionados solo compra en la página de Ticketmaster o en su propio sistema de reventa.
 
@@ -61,7 +61,7 @@ Así suelen organizarse los asistentes habituales:
 - **Punto de encuentro.** Entre grandes multitudes la cobertura móvil falla, así que los grupos acuerdan un lugar de referencia fijo por si se separan.
 - **Español básico.** El personal y los vendedores están acostumbrados a los visitantes extranjeros, pero frases como *¿dónde está la salida?* y *agua, por favor* resultan útiles.
 
-El control de acceso es como el de un aeropuerto: hay que vaciar bolsillos y bolsos, y también hay un cacheo rápido. Los bolsos no pueden pasar de 30 x 30 cm ni tener más de un compartimento, y se admite una mochila de hidratación vacía. Están prohibidos los cigarrillos electrónicos, los aerosoles y desodorantes, los perfumes, las gotas para los ojos, los paraguas y las cámaras profesionales. A partir de los 3 años todo el mundo necesita entrada. El alcohol solo se vende a mayores de 18 años con un documento con fotografía, por ejemplo el pasaporte. Las filas de entrada avanzan por oleadas, y muchos aficionados procuran llegar a los accesos antes de las actuaciones estelares de la noche, que es cuando las colas alcanzan su máxima longitud.
+El control de acceso es como el de un aeropuerto: hay que vaciar bolsillos y bolsos, y también hay un cacheo rápido. Los bolsos no pueden pasar de 30 x 30 cm ni tener más de un compartimento, y se admite una mochila de hidratación vacía. Están prohibidos los cigarrillos electrónicos, los aerosoles y desodorantes, los perfumes, las gotas para los ojos, los paraguas y las cámaras profesionales. A partir de los 3 años todo el mundo necesita entrada. Todo el mundo debe presentar un documento de identidad para entrar y se aceptan pasaportes de cualquier país. El alcohol solo se vende a mayores de 18 años con un documento de identidad con fotografía. Las filas de entrada avanzan por oleadas, y muchos aficionados procuran llegar a los accesos antes de las actuaciones estelares de la noche, que es cuando las colas alcanzan su máxima longitud.
 
 ## Del festival a una escapada por la ciudad
 

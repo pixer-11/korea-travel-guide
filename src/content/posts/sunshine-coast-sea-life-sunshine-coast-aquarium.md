@@ -43,18 +43,19 @@ tags:
   - "top attraction"
 quickAnswer: "SEA LIFE Sunshine Coast Aquarium sits on Parkyn Parade at The Wharf in Mooloolaba, beside the mouth of the Mooloolah River and a short walk from Mooloolaba Beach. Plan on two to three hours for the shark tunnel, seal presentations and touch pools. Check the daily talk schedule and current hours on the official SEA LIFE website before you go."
 faq:
-  - q: "Where exactly is SEA LIFE Sunshine Coast Aquarium?"
-    a: "It's on Parkyn Parade, Mooloolaba QLD 4557, at The Wharf precinct beside the Mooloolah River mouth. That's about a 15-minute flat walk from the Mooloolaba Esplanade and beach."
-  - q: "How long should I spend there?"
-    a: "Allow two to three hours. That covers the underwater tunnel, the touch pools and galleries, and at least one seal presentation. Time your visit around the scheduled talks."
-  - q: "When is the best time to visit?"
-    a: "Arrive at opening, on a weekday outside Queensland school holidays if you can. Rainy days get busier because it's the area's main indoor attraction. Check current hours on the official SEA LIFE website."
-  - q: "How do I get there without a car?"
-    a: "No train runs to Mooloolaba. Sunbus local buses serve Mooloolaba, including connections from hinterland rail stations. From Sunshine Coast Airport at Marcoola, a taxi or rideshare takes around 20 to 25 minutes."
-  - q: "What else is nearby?"
-    a: "The Wharf's restaurants and the Parkyn Parade seafood outlets are right beside it. Mooloolaba Beach and the Spit are a short walk away. Between June and November, whale-watching cruises leave from the Mooloolaba harbour area."
+  - q: Where exactly is SEA LIFE Sunshine Coast Aquarium?
+    a: It's on Parkyn Parade, Mooloolaba QLD 4557, at The Wharf precinct beside the Mooloolah River mouth. That's about a 15-minute flat walk from the Mooloolaba Esplanade and beach.
+  - q: How long should I spend there?
+    a: Allow two to three hours. That covers the underwater tunnel, the touch pools and galleries, and at least one seal presentation. Time your visit around the scheduled talks.
+  - q: When is the best time to visit?
+    a: Arrive at opening, on a weekday outside Queensland school holidays if you can. Rainy days get busier because it's the area's main indoor attraction. The aquarium closes on 25 April and 25 December. Check opening hours and last entry for your date on the official SEA LIFE website.
+  - q: How do I get there without a car?
+    a: No train runs to Mooloolaba. Kinetic local buses serve Mooloolaba, including connections from hinterland rail stations. From Sunshine Coast Airport at Marcoola, a taxi or rideshare takes around 20 to 25 minutes.
+  - q: What else is nearby?
+    a: The Wharf's restaurants and the Parkyn Parade seafood outlets are right beside it. Mooloolaba Beach and the Spit are a short walk away. Between June and November, whale-watching cruises leave from the Mooloolaba harbour area.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Down by the Mooloolah River
@@ -82,13 +83,13 @@ Around the rest of the building you'll find:
 - **Smaller themed tanks** of reef fish, turtles and other local marine life
 - **Keeper talks and feeds** through the day, listed on the schedule at the entrance
 
-The educational programs mentioned in the aquarium's own description are real, not an add-on. Staff at the touch pools and talks know their animals well and answer questions happily.
+Educational programmes are part of the visit. Staff at the touch pools and talks know their animals well and answer questions happily.
 
 ## Reaching Parkyn Parade
 
 Mooloolaba sits at the centre of the Sunshine Coast. It is roughly 90 minutes' drive north of Brisbane via the Bruce Highway and the Sunshine Motorway. Sunshine Coast Airport at Marcoola is around 20 to 25 minutes away by car.
 
-No train line reaches Mooloolaba itself. If you arrive by rail, local buses connect from the hinterland stations, and Sunbus routes also run along the coast into Mooloolaba. Most visitors drive.
+No train line reaches Mooloolaba itself. If you arrive by rail, local buses connect from the hinterland stations, and Kinetic routes also run along the coast into Mooloolaba. Most visitors drive.
 
 Parking is at The Wharf precinct. It fills up during school holidays, so arrive early or park along the Esplanade and walk. From the beachfront shops, the aquarium is a flat stroll of about 15 minutes along the river.
 
@@ -98,11 +99,11 @@ The aquarium is all indoors, and that makes it the Sunshine Coast's classic rain
 
 On a clear morning the beach empties the aquarium instead. Arriving at opening usually means fewer prams in the tunnel and a front-row spot at the first seal presentation. Weekday visits outside school holidays tend to feel calmer than weekends.
 
-Hours and presentation times change with the season. Check the official SEA LIFE Sunshine Coast website on the day rather than relying on an old listing.
+Hours and presentation times change with the season. The aquarium closes on 25 April and 25 December. Check the official SEA LIFE Sunshine Coast website on the day.
 
 ## Tickets, Talks and Moving Through the Building
 
-A little planning makes the visit smoother.
+A little planning makes the visit smoother. Children aged 15 and under must be accompanied and supervised by an adult aged 18 or over.
 
 - **Book online.** SEA LIFE sells tickets through its official website, and buying ahead saves you standing at the desk with restless children. The current price is listed there.
 - **Photograph the schedule.** When you walk in, take a photo of the board of talk and presentation times. Then plan the tunnel and the smaller galleries around them.

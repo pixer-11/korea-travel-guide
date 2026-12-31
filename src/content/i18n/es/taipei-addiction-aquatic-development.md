@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-addiction-aquatic-development
-srcHash: '398180c4e61e'
+srcHash: 'f25f504e44b0'
 title: 'Addiction Aquatic Development: dónde comer en Taipéi (4.0★)'
-description: 'Addiction Aquatic Development (地下海鮮 / 上引水產) es un enorme mercado de mariscos convertido en restaurante en el distrito de Zhongshan, abierto todos los días de 7:00 a 22:30, donde se puede tomar una bandeja en la barra de sushi, asar marisco por cuenta propia o sentarse a comer un menú completo. 4.0★ (13.492 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Addiction Aquatic Development (地下海鮮 / 上引水產) es un enorme mercado de mariscos convertido en restaurante en el distrito de Zhongshan, abierto todos los días de 7:00 a 22:30. Allí se puede tomar una bandeja en la barra de sushi, asar marisco por cuenta propia o sentarse a disfrutar de un menú completo. El lugar suele estar realmente concurrido —los fines de semana de 9:00 a 15:00 se forman las colas más largas—, así que conviene ir un día de semana por la mañana o después de las 21:00 para moverse con rapidez. Los precios son de rango medio para la ciudad, y dependen de la cantidad de sashimi fresco y marisco que uno decida acumular en la bandeja.
+description: 'Addiction Aquatic Development (地下海鮮 / 上引水產) es un enorme mercado de mariscos y restaurante en el distrito de Zhongshan, abierto todos los días de 7:00 a 22:00, donde se puede tomar una bandeja en la barra de sushi, servirse marisco a la parrilla o sentarse a comer un menú completo. 4.0★ (13.492 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Addiction Aquatic Development (地下海鮮 / 上引水產) es un enorme mercado de mariscos y restaurante en el distrito de Zhongshan, abierto todos los días de 7:00 a 22:00. Allí se puede tomar una bandeja en la barra de sushi, servirse marisco a la parrilla o sentarse a disfrutar de un menú completo. El lugar está realmente concurrido y las colas más largas se forman los fines de semana de 9:00 a 15:00, así que conviene ir entre semana por la mañana o entre las 21:00 y las 22:00 para moverse con rapidez. El gasto depende de la cantidad de sashimi fresco y marisco que se elija.
 faq:
   - q: ¿Cómo se llega a Addiction Aquatic Development sin coche?
-    a: 'Hay que tomar el metro (MRT) hasta la estación de Zhongshan o Minquan W. Road (línea Roja o Verde) y luego seguir en un breve trayecto de taxi de unos 10 a 15 minutos: el mercado está en un callejón que sale de Minzu E Road y no se puede llegar caminando directamente desde ninguna de las dos estaciones.'
+    a: Hay que tomar el metro (MRT) hasta la estación de Xingtian Temple o Zhongshan Junior High School. El mercado está en un callejón que sale de Minzu E Road.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
-    a: Las mañanas de días de semana son, con diferencia, el momento más tranquilo. Si solo se puede ir un fin de semana, conviene apuntar a la franja de 21:00 a 22:00, antes del cierre a las 22:30, ya que las horas de mayor afluencia el fin de semana van de 9:00 a 15:00.
+    a: Las mañanas entre semana están entre los momentos más tranquilos para visitar el mercado. Si solo se puede ir un fin de semana, conviene aprovechar la última hora antes del cierre a las 22:00. La sección de marisco vivo tiene un horario distinto, de 6:00 a 16:00. Las horas de mayor afluencia el fin de semana van de 9:00 a 15:00.
   - q: ¿Cuánto cuesta comer allí?
-    a: 'Los precios son de rango medio y se paga por consumo: se compra en cada mostrador por separado, así que una selección satisfactoria de sashimi, marisco a la parrilla y alguna ostra va sumando por persona según lo que se elija.'
+    a: Se paga en cada mostrador por separado, así que el total depende de la cantidad de sashimi, marisco a la parrilla y moluscos que se elija.
   - q: ¿Es necesario reservar?
     a: No hay reservas para los mostradores del mercado (barra de sushi, parrilla, barra de ostras); simplemente se hace fila en el momento. La sección de restaurante con mesas puede aceptar grupos, pero los mostradores funcionan por orden de llegada.
   - q: ¿Cuánto tiempo conviene planear para la visita?
@@ -22,7 +22,7 @@ faq:
 
 Más que "llegar" a Addiction Aquatic Development, uno se ve absorbido por él. Se trata de un mercado mayorista de mariscos en pleno funcionamiento que ha sido reconvertido en una zona de restauración, y el diseño del espacio todavía lo delata: a lo largo de un lado se alinean vitrinas refrigeradas con lomos de atún, camarones y ostras sobre hielo; un mostrador de sushi rodea la estación donde se despieza el pescado, y más allá se encuentran una barra de marisco crudo, una zona de parrilla y un restaurante propiamente dicho, con carta propia, para sentarse a comer.
 
-Aquí no existe una única experiencia de "mesa": cada persona compone su propia comida recorriendo los pasillos, bandeja en mano, como en un patio de comidas, solo que aquí los ingredientes todavía brillan por la subasta de esa misma mañana.
+Cada zona de restauración funciona de forma independiente, así que conviene elegir dónde comer mientras se recorren los pasillos entre ingredientes que aún relucen, recién llegados de la subasta de esa mañana.
 
 ## Qué comer
 
@@ -34,25 +34,25 @@ También hay una barra de ostras dedicada exclusivamente a comerlas crudas con l
 
 ## El ritmo del lugar
 
-Hacia el final de la mañana de los fines de semana, los pasillos entre las vitrinas de hielo se llenan de bandejas y codos, y la cola para el mostrador de sushi puede llegar a extenderse mucho más allá de la barra de ostras. Los datos de afluencia lo confirman: el momento de mayor aglomeración es entre las 9:00 y las 15:00 los sábados y domingos.
+Los fines de semana, las horas de mayor afluencia van de 9:00 a 15:00. A última hora de la mañana, los pasillos entre las vitrinas de hielo se llenan de bandejas y codos, y la cola para el mostrador de sushi puede llegar a extenderse mucho más allá de la barra de ostras.
 
 Las mañanas de los días de semana, en cambio, parecen pertenecer a otro edificio: pescaderos reponiendo las vitrinas, algunos vecinos haciendo la compra habitual y colas cortas o inexistentes en los mostradores.
 
-Si aun así se decide ir un fin de semana, la franja tranquila llega hacia el final del día, entre las 21:00 y el cierre a las 22:30, cuando la multitud ya se ha reducido y el pescado sigue siendo el mismo fresco de la rotación diaria.
+Si se tiene claro que se quiere ir un fin de semana, la franja más tranquila llega al final del día, desde las 21:00 aproximadamente hasta el cierre a las 22:00, cuando ya hay menos gente y el pescado sigue fresco gracias a la rotación del día. La sección de marisco vivo abre de 6:00 a 16:00.
 
 ## Cómo llegar
 
-El mercado se encuentra en el distrito de Zhongshan, en Minzu E Road, escondido en un callejón que sale de la vía principal. No se puede llegar a pie desde la salida de metro más cercana, así que conviene planear el trayecto en taxi, en las líneas de autobús que recorren Minzu/Zhongshan, o en un taxi de diez a quince minutos desde las estaciones de metro (MRT) de Zhongshan o Minquan W.
+El mercado se encuentra en el distrito de Zhongshan, en Minzu E Road, escondido en un callejón que sale de la vía principal. Las estaciones de metro (MRT) cercanas son Xingtian Temple y Zhongshan Junior High School.
 
-Road (ambas en las líneas Roja/Verde). Conviene confirmar la ruta con una aplicación de mapas antes de salir, ya que la entrada al callejón es fácil de pasar por alto a pie.
+También se puede llegar en taxi o en las líneas de autobús que recorren Minzu/Zhongshan. Conviene confirmar la ruta con una aplicación de mapas antes de salir, ya que la entrada al callejón es fácil de pasar por alto a pie.
 
 ## Cómo visitarlo como un local
 
-Conviene armarse de paciencia y tratarlo como lo que es, un mercado, no un restaurante con anfitrión en la puerta. No existe sistema de reservas para los mostradores de sushi o parrilla: simplemente hay que sumarse a la cola que parezca más corta y pagar en cada estación a medida que se avanza, principalmente con tarjeta o pago móvil (Line Pay y las tarjetas principales se aceptan ampliamente, aunque conviene llevar algo de efectivo para los puestos más pequeños).
+Conviene armarse de paciencia y tratarlo como lo que es, un mercado, no un restaurante con anfitrión en la puerta. Los mostradores de sushi y parrilla no admiten reservas, así que basta con sumarse a la cola que parezca más corta y pagar en cada puesto a medida que se avanza. Hay que llevar efectivo, ya que es el único medio de pago aceptado en todo el mercado.
 
-El error más común entre los turistas es intentar comer todo en un solo mostrador. Los locales, en cambio, van saltando de una estación a otra: un poco de sashimi aquí, una vieira a la parrilla allá, una ostra o dos en otro punto, y luego comen de pie en los mostradores compartidos o en las mesas dispersas. Conviene ir con hambre, pero pedir en pequeñas rondas para que nada se quede esperando y pierda el frío.
+Se puede ir de un puesto a otro y probar un poco de sashimi aquí, una vieira a la parrilla allá y una o dos ostras en otro sitio, pero hay que terminar cada plato antes de pasar al siguiente puesto. No se permite entrar en una zona de restauración con comida de otro mostrador o de fuera del mercado. Conviene ir con hambre, pero pedir en pequeñas rondas para que nada se quede esperando y pierda el frío.
 
-Como se trata de un lugar muy popular y a menudo abarrotado, más que de un hallazgo tranquilo, la mejor estrategia para evitar el gentío es la hora: las mañanas de días de semana justo después de la apertura a las 7:00, o la última hora antes del cierre a las 22:30, cuando los pasillos se recorren con mucha más facilidad que durante la avalancha del mediodía de fin de semana.
+Como se trata de un lugar muy popular y a menudo abarrotado, más que de un rincón tranquilo, lo mejor para evitar el gentío es ir entre semana por la mañana, justo después de la apertura a las 7:00, o en la última hora antes del cierre a las 22:00, cuando resulta mucho más fácil recorrer los pasillos que en plena hora punta del mediodía del fin de semana.
 
 ## Más allá del mercado
 

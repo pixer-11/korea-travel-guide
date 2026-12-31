@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: lima-galneryus-lima-2027
-srcHash: '59463d72cdc4'
+srcHash: '788e95241474'
 title: 'Galneryus en Lima 2027: fecha, entradas y recinto'
 description: Galneryus Lima 2027 es un concierto único de la banda japonesa de power metal en el Centro de Convenciones Barranco, en el distrito limeño de Barranco, con fecha del 12 de febrero de 2027.
-quickAnswer: Galneryus Lima 2027 es un concierto único de la banda japonesa de power metal en el Centro de Convenciones Barranco, en el distrito limeño de Barranco, con fecha del 12 de febrero de 2027. Los canales oficiales de venta del promotor ofrecen información sobre las entradas, los precios y el horario de apertura de puertas. La mayoría de los seguidores que vienen de fuera se alojan en Barranco o en el vecino Miraflores y llegan al concierto en taxi por aplicación.
+quickAnswer: Galneryus Lima 2027 es un concierto único de la banda japonesa de power metal en el Centro de Convenciones Barranco, en el distrito limeño de Barranco, con fecha del 12 de febrero de 2027. El concierto es a las 20:00 y las entradas se venden a través de Joinnus. La mayoría de los seguidores que vienen de fuera se alojan en Barranco o en el vecino Miraflores y llegan al concierto en taxi por aplicación.
 faq:
   - q: ¿Cuándo y dónde toca Galneryus en Lima?
-    a: La fecha es el 12 de febrero de 2027, y el recinto, el Centro de Convenciones Barranco, en el distrito de Barranco, en la costa sur de Lima.
+    a: El concierto es el 12 de febrero de 2027 a las 20:00 en el Centro de Convenciones Barranco, en el distrito de Barranco, en la costa sur de Lima.
   - q: ¿Cómo se llega al Centro de Convenciones Barranco?
     a: La mayoría del público recurre a Uber, Cabify o InDrive, aplicaciones muy extendidas en Lima. Barranco limita con Miraflores, de modo que quienes se alojan allí también pueden hacer un trayecto corto en coche o caminar por el malecón que bordea el acantilado. El aeropuerto está en el Callao y, por carretera, suele quedar a más de una hora.
-  - q: ¿Dónde se venden las entradas y cuánto cuestan?
-    a: Las entradas se venden a través de los socios oficiales de venta en línea del promotor, que publican los precios, las zonas y el horario de apertura de puertas. Comprar a desconocidos en redes sociales supone un riesgo real de acabar con entradas falsas.
+  - q: ¿Dónde se venden las entradas y cuáles son las normas de acceso?
+    a: Las entradas se venden a través de Joinnus. El concierto es para personas de 18 años o más, y la entrada para el encuentro con la banda requiere además una entrada para el concierto. Comprar a desconocidos en redes sociales supone un riesgo real de acabar con entradas falsas.
   - q: ¿Qué tiempo hace en Lima en febrero?
     a: 'Febrero es pleno verano en Lima: hace calor, el ambiente es húmedo y casi siempre luce el sol, con lluvias prácticamente inexistentes en la costa. Una sala de conciertos llena se calienta mucho, por lo que lo habitual es llevar ropa ligera.'
   - q: ¿Qué se puede hacer cerca del recinto antes del concierto?
-    a: En Barranco se encuentran el Puente de los Suspiros, el sendero de la Bajada de Baños que desciende hasta el mar, el Parque Municipal, el MATE (el museo de Mario Testino) y el Museo Pedro de Osma. Los restaurantes del distrito sirven ceviche, anticuchos y pisco sour.
+    a: En Barranco se encuentran el Puente de los Suspiros, el sendero de la Bajada de Baños que desciende hasta el mar, el Parque Municipal y el Museo Pedro de Osma. Los restaurantes del distrito sirven ceviche, anticuchos y pisco sour.
 ---
 
 ## Una noche, un recinto
 
-La fecha es el viernes 12 de febrero de 2027, y el recinto, el Centro de Convenciones Barranco. Se encuentra en el distrito limeño asomado al acantilado que casi todos los visitantes conocen ya por sus murales, sus antiguas casonas frente al mar y sus bares.
+El concierto es el viernes 12 de febrero de 2027 a las 20:00 en el Centro de Convenciones Barranco. Se encuentra en el distrito limeño asomado al acantilado que casi todos los visitantes conocen ya por sus murales, sus antiguas casonas frente al mar y sus bares.
 
 Se trata de una única fecha: en el calendario no figura un segundo concierto en Lima. Para los seguidores peruanos del metal japonés, es por tanto la noche en que se reúne toda la escena local, desde los veteranos habituales de los foros hasta quienes descubrieron a la banda a través del anime y de las listas de reproducción de rock japonés.
 
@@ -50,7 +50,7 @@ Ese clima marca el ritmo de la velada. Antes de los conciertos, los seguidores s
 
 ## Entradas y funcionamiento de los conciertos en Lima
 
-Las entradas para los conciertos internacionales de rock y metal en Lima se venden a través de los socios en línea del promotor. Es allí donde se publican los precios, las zonas y el horario de apertura de puertas de esta fecha.
+Las entradas para este concierto se venden a través de Joinnus. Solo se permite el acceso a personas de 18 años en adelante. Si se reserva el encuentro con la banda, también se necesita una entrada aparte para el concierto.
 
 En la mayoría de los conciertos limeños se repiten algunas pautas:
 
@@ -81,7 +81,6 @@ Junto al puente se encuentran la Iglesia La Ermita y el Parque Municipal, la pla
 
 Para quien disponga de un día más, estas son algunas opciones diurnas:
 
-- **MATE:** el museo de Mario Testino, instalado en una casona colonial restaurada de la avenida Pedro de Osma.
 - **Museo Pedro de Osma:** arte virreinal en una casa de playa de principios del siglo XX.
 - **Los murales de Barranco:** arte urbano en las paredes de las callejuelas que rodean el puente.
 

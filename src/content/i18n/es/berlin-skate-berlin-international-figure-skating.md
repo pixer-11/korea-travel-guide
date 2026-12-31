@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: berlin-skate-berlin-international-figure-skating
-srcHash: '491e4efa1ff1'
+srcHash: '4098b7d6b57d'
 title: 'Skate Berlin International (patinaje artístico): fechas, entradas y sede (Berlín)'
 description: Las fechas de Skate Berlin International (patinaje artístico) son del 9 al 13 de febrero de 2027, en Berlín (Alemania), dentro de la temporada internacional de patinaje artístico 2026–27.
-quickAnswer: Las fechas de Skate Berlin International (patinaje artístico) son del 9 al 13 de febrero de 2027, en Berlín (Alemania), dentro de la temporada internacional de patinaje artístico 2026–27. La sede, el programa y los enlaces de venta de entradas figuran en los canales oficiales del organizador. Lo habitual entre el público es reservar una jornada completa de competición en la pista y abrigarse bien, porque tanto el pabellón como la ciudad son fríos.
+quickAnswer: Las fechas de Skate Berlin International (patinaje artístico) son del 9 al 13 de febrero de 2027, en Berlín (Alemania), dentro de la temporada internacional de patinaje artístico 2026–27. La sede es el Wellblechpalast del Sportforum Berlin, en Hohenschönhausen, y el programa y los enlaces de venta de entradas figuran en los canales oficiales del organizador. Lo habitual entre el público es reservar una jornada completa de competición en la pista y abrigarse bien, porque tanto el pabellón como la ciudad son fríos.
 faq:
   - q: ¿Cuándo es Skate Berlin International 2027?
     a: Las fechas son del 9 al 13 de febrero de 2027, en Berlín (Alemania). La competición forma parte del calendario de la temporada de patinaje artístico 2026–27.
   - q: ¿En qué pista se disputa Skate Berlin?
-    a: Los canales oficiales del organizador recogen la sede junto con el programa y los enlaces de venta de entradas. Todas las pistas de hielo de Berlín cuentan con acceso en transporte público.
+    a: La sede de las cinco jornadas es el Wellblechpalast del Sportforum Berlin, en Hohenschönhausen. La red de transporte público de Berlín llega hasta la pista.
   - q: ¿Cuánto tiempo conviene dedicar a la competición?
     a: La mayoría del público no asiste a los cinco días, sino que elige algunas sesiones. Suelen ser los programas libres y las danzas libres, en los que se decide la clasificación final. Contando los calentamientos y las pausas para repasar el hielo, una sola sesión puede prolongarse varias horas.
   - q: ¿Qué ropa llevar para ver patinaje artístico en Berlín en febrero?
@@ -26,7 +26,7 @@ Ese momento del año marca el carácter del evento. En febrero, los patinadores 
 
 ## Cómo es una jornada de competición
 
-Las competiciones de patinaje artístico siguen una estructura fija, y conocerla ayuda a seguir el día. En la categoría individual, los patinadores interpretan primero un programa corto y, más adelante, un programa libre más largo. Las parejas siguen el mismo esquema. En danza sobre hielo, en cambio, se baila primero una danza rítmica y después una danza libre.
+Las competiciones de patinaje artístico siguen una estructura fija, y conocerla ayuda a seguir el día. En la categoría individual, los patinadores interpretan primero un programa corto y, más adelante, un programa libre más largo. Las parejas siguen el mismo esquema. En danza sobre hielo, el programa del jueves 11 de febrero incluye las danzas de patrón de la categoría novice y las danzas rítmicas de las categorías júnior y sénior. Las danzas libres de todas las categorías son el viernes 12 de febrero.
 
 Entre grupo y grupo, una máquina recorre la pista y deja una capa de hielo nueva. Cada grupo calienta brevemente en conjunto y luego sus integrantes salen a patinar de uno en uno. Al acabar su programa, el patinador se sienta junto a la valla, en la zona conocida como «kiss and cry», y allí espera la puntuación.
 
@@ -34,9 +34,9 @@ Las notas aparecen en el marcador del pabellón. Se dividen en dos partes: una p
 
 ## Sede y entradas
 
-La sede, el programa sesión por sesión y los enlaces de venta de entradas están en los canales oficiales del organizador. Allí figura también cualquier información sobre abonos de día o entradas para sesiones sueltas.
+El organizador publica el programa sesión por sesión y los enlaces a Eveeno para comprar entradas de un día de competición y abonos de cinco días. Para la exhibición del sábado 13 de febrero a las 18:00 hace falta una entrada aparte.
 
-Berlín cuenta con varias pistas de hielo consolidadas, repartidas por distritos que van de Wedding a Hohenschönhausen. Sea cual sea la sede, la red de transporte público de la ciudad llega hasta ella, de modo que rara vez hace falta coche.
+La sede de las cinco jornadas es el Wellblechpalast del Sportforum Berlin, en Hohenschönhausen. La red de transporte público de la ciudad llega hasta allí, de modo que rara vez hace falta coche.
 
 ## Moverse por Berlín en invierno
 

@@ -65,6 +65,7 @@ faq:
     a: Robson Square and Robson Street are on its south side. The Bill Reid Gallery of Northwest Coast Art is a short walk up Hornby Street, and Christ Church Cathedral is at Burrard and Georgia.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A courthouse turned into a gallery
@@ -75,7 +76,7 @@ Galleries now fill the old courtrooms and corridors. The marble stair and the ce
 
 ## Steps, lions and the plaza
 
-Start outside, because downtown Vancouver uses this building as its front porch. The north side faces West Georgia Street, with broad granite steps, a fountain and the stone lions. On any dry day people sit on those steps eating lunch, waiting for friends or watching buskers.
+Start outside, because downtown Vancouver uses this building as its front porch. The north side faces West Georgia Street, with broad granite steps and the stone lions. On any dry day people sit on those steps eating lunch, waiting for friends or watching buskers.
 
 The south side opens onto Robson Square, Erickson's sunken plaza with its terraced steps. In winter part of it becomes a covered public skating rink. Walking the full perimeter takes ten minutes and shows you how the gallery anchors the city's civic centre.
 

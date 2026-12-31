@@ -22,13 +22,13 @@ tags:
 quickAnswer: Stray Kids World Tour <Run It> in Singapore is two nights, March 6-7, 2027, at the Singapore Indoor Stadium in Kallang, part of the Singapore Sports Hub. Tickets and seating plans are sold on ticketmaster.sg, and Stadium MRT station on the Circle Line is the usual way in for fans.
 faq:
   - q: When and where is Stray Kids World Tour <Run It> in Singapore?
-    a: The Singapore dates are March 6 and 7, 2027, with a 6pm start on both days, and the venue for both nights is the Singapore Indoor Stadium in the Singapore Sports Hub, Kallang.
+    a: The Singapore dates are March 6 and 7, 2027, with doors at 4pm and a 6pm start on both days, and the venue for both nights is the Singapore Indoor Stadium in the Singapore Sports Hub, Kallang.
   - q: Where are tickets sold?
-    a: Tickets, seating maps and category prices are on Ticketmaster Singapore at ticketmaster.sg. Buying anywhere else, especially through social-media resellers, risks fake or duplicated tickets.
+    a: Tickets and seating maps are on Ticketmaster Singapore at ticketmaster.sg. Infants in arms and children under three are not admitted. Buying anywhere else, especially through social-media resellers, risks fake or duplicated tickets.
   - q: How do fans get to the Singapore Indoor Stadium?
     a: Most take the MRT to Stadium station on the Circle Line, which serves the Sports Hub directly. Contactless bank cards and mobile wallets work at the MRT gates. Taxis and ride-hailing cars use the Sports Hub drop-off points.
   - q: What do fans usually bring?
-    a: Fans usually bring a charged lightstick, a power bank, a small umbrella for March thunderstorms and something to keep cool in the heat, around 31°C (88°F) by day. Large bags, professional cameras and outside food fall under the venue's banned-items rules.
+    a: Fans usually bring a charged lightstick, a power bank, a small umbrella for March thunderstorms and something to keep cool in the heat, around 31°C (88°F) by day. Bags larger than 35 × 20 × 30 cm, professional cameras and outside food are banned.
   - q: Where can I eat near the venue?
     a: Kallang Wave Mall sits right beside the arena and has plenty of places to eat. Some shops are shut during a renovation that runs until 2028. Old Airport Road Food Centre, a well-known hawker centre, is a short taxi ride away in the same district and is a popular stop after the show.
 aiGenerated: true
@@ -43,7 +43,7 @@ heroImage:
     'y': 27
     top: 15
     bottom: 38
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights in Kallang
@@ -58,7 +58,7 @@ The Singapore Indoor Stadium was designed by the Japanese architect Kenzo Tange 
 
 It sits inside the Singapore Sports Hub, beside the much larger National Stadium and its dome. Between the two runs a wide concourse. On concert nights it fills with fans in member-themed outfits, holding lightsticks and handmade banners.
 
-- **Floor (standing or seated, depending on the plan):** closest to the stage, with sightlines that depend on height
+- **Standing pens** are closest to the stage, with sightlines that depend on height. Under-12s and anyone under 1.2 metres tall cannot enter the pens.
 - **Lower tiers:** the best balance of view and distance for most people
 - **Upper tiers:** a full view of the light show and the sea of lightsticks across the bowl
 
@@ -66,7 +66,7 @@ It sits inside the Singapore Sports Hub, beside the much larger National Stadium
 
 Tickets for both Singapore nights are sold through Ticketmaster Singapore at ticketmaster.sg. The seating map, the categories and the sales terms all sit on that page. It is also the only safe place to buy: resale offers on social media are a common route to fake or duplicated tickets for K-pop shows in Singapore.
 
-Prices are shown on ticketmaster.sg for each category. Fans usually keep the e-ticket in the Ticketmaster app and make sure the account name matches their ID. Arena staff can ask for both at the gate.
+Infants in arms and children under three are not admitted. Fans usually keep the e-ticket in the Ticketmaster app and make sure the account name matches their ID. Arena staff can ask for both at the gate.
 
 ## Getting to the Sports Hub
 
@@ -87,7 +87,7 @@ Official merchandise has its own booths, and the queues there usually form well 
 
 ## How a Kallang concert night works
 
-Singapore's rules are strict, and the arena follows them. The Sports Hub publishes the list of banned items: professional cameras, large bags, outside food. Staff enforce it at the bag check. Fans who know the venue travel light so they get through the security lanes faster.
+Singapore's rules are strict, and the arena follows them. The Sports Hub bans professional cameras, bags larger than 35 × 20 × 30 cm and outside food. Staff enforce it at the bag check. Fans who know the venue travel light so they get through the security lanes faster.
 
 The heat matters as much as the queue. Daytime temperatures in March sit around 31°C (88°F) with heavy humidity. Fans usually wait in the shade of the Kallang Wave Mall overhangs or inside the air-conditioned mall until their gate opens. Water bottles are refilled inside, not carried in full.
 

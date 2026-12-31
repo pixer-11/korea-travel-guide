@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mount-bromo-sea-of-sand-bromo
-srcHash: 'f87012cb1bca'
+srcHash: '82947122fc2f'
 title: 'Mar de Arena de Bromo: Guía de viaje al Monte Bromo (4.8★)'
 description: El Mar de Arena (Lautan Pasir) es la llanura volcánica plana y gris que se cruza a pie o en jeep entre el estacionamiento del mirador de Bromo y el cráter mismo. 4.8★ (11,321 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: 'El Mar de Arena (Lautan Pasir) es la llanura volcánica plana y gris que se cruza a pie o en jeep entre el estacionamiento del mirador de Bromo y el cráter mismo. El parque nacional admite visitantes de un día desde medianoche hasta las 5pm, pero conviene planear en torno al amanecer: los jeeps pasan en convoy desde aproximadamente las 4am, y la llanura está más concurrida entre las 7am y las 12pm los fines de semana. Ve temprano, usa calzado cerrado y prepárate para un polvo fino que se cuela en todo.'
 faq:
   - q: ¿Cómo llego al Mar de Arena?
-    a: 'Aloja en Cemorolawang o Ngadisari y reserva un tour en jeep a través de tu homestay: te recogen antes del amanecer y te llevan a la llanura después de la parada en el mirador del amanecer.'
+    a: Alójate en Cemorolawang o Ngadisari y reserva un tour en jeep a través de tu homestay. Te recogen antes del amanecer y, después de parar en el mirador para ver salir el sol, bajan en jeep hasta la llanura. Debes comprar la entrada al parque en línea en bromotenggersemeru.id y presentar el comprobante de compra en la entrada.
   - q: ¿Cuál es el momento menos concurrido para visitar?
     a: Los días de semana son más tranquilos en general, y cualquier día conviene estar en la arena antes de las 7am; los fines de semana se llenan más entre las 7am y las 12pm cuando bajan las multitudes del amanecer.
   - q: ¿Cuánto dura una visita?
@@ -32,7 +32,7 @@ La mayoría de los visitantes se alojan en el pueblo de Cemorolawang, justo en e
 
 Desde ahí, los tours en jeep (organizados a través de tu homestay o una cooperativa local) te recogen de madrugada y te llevan directamente a la arena. Los excursionistas independientes también pueden caminar hasta allí, aunque es una caminata larga y polvorienta sin un vehículo.
 
-El parque nacional admite visitantes de un día desde medianoche hasta las 5pm, pero nadie viene a cualquier hora. Casi todos llegan para las excursiones al mirador antes del amanecer y luego descienden a través de la arena.
+El parque nacional admite visitantes de un día desde medianoche hasta las 5pm. Debes comprar la entrada al parque en línea en bromotenggersemeru.id y presentar el comprobante de compra en la entrada. Casi todos llegan para las excursiones al mirador antes del amanecer y luego descienden a través de la arena.
 
 ## La ruta del amanecer por la arena
 
@@ -55,17 +55,17 @@ La temperatura cambia drásticamente aquí. En el mirador antes del amanecer pue
 - Calzado cerrado: las sandalias se llenarán de ceniza de inmediato
 - Una bufanda o mascarilla para el polvo fino que levantan los jeeps
 - Protector solar y sombrero para la arena, donde no hay sombra
-- Efectivo en billetes pequeños de rupias para los paseos a caballo o las entradas
+- Efectivo en billetes pequeños de rupias para los paseos a caballo
 
 ## Cómo visitarlo como un local
 
 El horario más concurrido los fines de semana es de 7am a 12pm, cuando la multitud del amanecer baja a la arena y los jeeps hacen fila uno tras otro. Si puedes, cruza la llanura antes de las 7am o espera hasta después del mediodía, cuando las multitudes disminuyen.
 
-Los conductores de jeep trabajan dentro de un sistema fijo de cooperativa, no como taxis libres: tu homestay reserva un conductor y una ruta específicos, y el regateo ocurre antes de salir, no en la arena. Es costumbre dar una propina modesta al conductor al final, aunque no es obligatorio.
+Los conductores de jeep trabajan con un sistema fijo de cooperativas. Tu homestay reserva un conductor y una ruta específicos, y si quieres regatear, debes hacerlo antes de salir. Es costumbre dar una propina modesta al conductor al final, aunque no es obligatorio.
 
 Los caballos que esperan en la llanura son un verdadero sustento para la gente local, no un truco turístico; acuerda el precio antes de montar. El error común de los turistas es tomarse el volcán a la ligera. Puede haber explosiones de vapor sin previo aviso, así que no pases de las señales de advertencia aunque parezca tranquilo.
 
-Como este es uno de los sitios naturales más visitados de Java, no esperes soledad al amanecer. A cambio, obtienes una llanura genuinamente dramática y de otro mundo que se fotografía como en ningún otro lugar de Indonesia; llegar fuera del pico de la mañana es la mejor manera de sentir realmente esa inmensidad.
+Como este es uno de los sitios naturales más visitados de Java, no esperes soledad al amanecer. A cambio, te encuentras con una llanura espectacular, de otro mundo, donde puedes hacer fotos como en ningún otro lugar de Indonesia. Llegar fuera de la hora punta de la mañana es la mejor manera de apreciar esa inmensidad.
 
 ## Cuándo ir
 

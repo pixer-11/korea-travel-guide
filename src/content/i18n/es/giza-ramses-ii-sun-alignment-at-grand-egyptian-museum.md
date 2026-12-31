@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: giza-ramses-ii-sun-alignment-at-grand-egyptian-museum
-srcHash: '73696bff1a5a'
+srcHash: '7d10ebbeaf6d'
 title: 'Alineación solar de Ramsés II en el Gran Museo Egipcio: fechas, entradas y sede (Guiza)'
 description: En el atrio del Gran Museo Egipcio de Guiza, un haz de luz solar ilumina el rostro de la colosal estatua de Ramsés II durante la alineación solar.
-quickAnswer: En la alineación solar de Ramsés II del Gran Museo Egipcio (Grand Egyptian Museum), en Guiza, un haz de luz solar alcanza el rostro de la colosal estatua del faraón que preside el atrio del museo. El fenómeno reproduce la célebre alineación solar de Abu Simbel. La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027. La luz llega a primera hora de la mañana, poco después del amanecer, mientras que las salas suelen abrir a las 9:00. Todas las entradas se reservan por internet con antelación y con hora de acceso.
+quickAnswer: En la alineación solar de Ramsés II del Gran Museo Egipcio (Grand Egyptian Museum), en Guiza, un haz de luz solar alcanza el rostro de la colosal estatua del faraón que preside el atrio del museo. El fenómeno reproduce la célebre alineación solar de Abu Simbel. La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027. La luz llega poco después del amanecer, antes de la hora de acceso general al recinto del museo los domingos, que es a las 8:30. Las reservas por internet se hacen en la web oficial de venta de entradas del museo.
 faq:
   - q: ¿Cuándo es la alineación solar de Ramsés II de 2027 en el Gran Museo Egipcio?
-    a: La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027, que cae en domingo. La luz llega al rostro a primera hora de la mañana, poco después del amanecer, que en esas fechas es hacia las 6:30. Cada año hay dos alineaciones, y las nubes pueden ocultarlas, como ocurrió en 2023.
+    a: La fecha prevista para la alineación invernal de 2027 es en torno al 21 de febrero de 2027, que cae en domingo. La luz llega al rostro a primera hora de la mañana, poco después del amanecer, que en esas fechas es hacia las 6:30. Los domingos, el acceso general al recinto es a partir de las 8:30, una vez pasada la alineación, y las salas abren a las 9:00. Cada año hay dos alineaciones, y las nubes pueden ocultarlas, como ocurrió en 2023.
   - q: ¿Dónde tiene lugar la alineación?
     a: En el atrio del Gran Museo Egipcio de Guiza. Allí, junto a la entrada del museo, se alza la estatua de granito rojo de Ramsés II, de unos 11 m de altura.
   - q: ¿Es lo mismo que el festival del sol de Abu Simbel?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al museo?
     a: Al menos medio día. La alineación dura poco, pero las salas, entre ellas la colección de Tutankamón, dan para varias horas.
   - q: ¿Qué hay en los alrededores?
-    a: Las pirámides de Guiza se encuentran justo al lado, en la misma meseta. Muchos visitantes combinan el museo y las pirámides en una sola jornada.
+    a: Las pirámides de Guiza se encuentran justo al lado, en la misma meseta. Muchos visitantes combinan el museo y las pirámides en una sola jornada. La entrada normal del museo no permite volver a entrar una vez que se sale.
 ---
 
 ## Luz sobre un rey de granito
@@ -34,17 +34,17 @@ La tradición asocia esas fechas al cumpleaños y a la coronación del rey, aunq
 
 La sede es el Gran Museo Egipcio, situado en el borde de la meseta de Guiza; desde su recinto se ven las pirámides de Guiza. La mayoría de los visitantes que parten del centro de El Cairo llegan en taxi, mediante aplicaciones de transporte con conductor o en autocares turísticos. Como el tráfico de la ciudad cambia mucho según la hora, resulta difícil calcular la duración del trayecto.
 
-Las salas abren todos los días de 9:00 a 18:00, y hasta las 21:00 los sábados y miércoles; la venta de entradas termina una hora antes del cierre. Cuando abren, la luz ya ha pasado, así que una entrada normal no garantiza ver el rayo. El museo anuncia en su página web oficial, poco antes de la fecha, si habrá acceso a primera hora. Todas las entradas se reservan allí con antelación y con hora de acceso; en la puerta no se venden.
+Los domingos, las salas abren a las 9:00 y cierran a las 18:00. Los domingos, el acceso general al recinto es a partir de las 8:30, cuando el rayo de luz ya ha pasado. El museo anuncia en su página web oficial, poco antes de la fecha, si habrá acceso a primera hora. La web de venta de entradas del museo es el único canal oficial para comprarlas por internet.
 
 ## Cómo aprovechar el día de la alineación
 
 En los días de alineación acude más público que en un día laborable cualquiera, y la gente se concentra en el atrio. Esto es lo que suelen hacer los visitantes:
 
-- **Pasar el control de seguridad de la entrada.** Antes de llegar a las salas se inspeccionan los bolsos.
+- **Pasar el control de seguridad de la entrada.** Antes de llegar a las salas se inspeccionan los bolsos. Los bolsos, las mochilas, el equipaje y los paquetes que superen los 40 × 40 cm deben dejarse en consigna.
 - **Situarse frente al rostro de la estatua.** Lo esencial del rayo de luz es la cara de Ramsés, así que la mejor vista se obtiene delante de la estatua y no a un lado.
-- **Dedicarle la jornada entera.** La entrada incluye también las salas principales, y después del atrio el gran atractivo es la colección de Tutankamón.
-- **Combinarlo con las pirámides.** Muchas personas pasan la mañana en el museo y la tarde en la meseta contigua.
+- **Dedicarle la jornada entera.** La colección de Tutankamón es el gran atractivo de las salas principales, que los domingos abren a las 9:00.
+- **Combinarlo con las pirámides.** Muchas personas pasan la mañana en el museo y la tarde en la meseta contigua. La entrada normal del museo permite un único acceso.
 
 En Guiza lo habitual sigue siendo llevar billetes pequeños de libras egipcias para los taxistas y para las propinas de los guías. Muchos visitantes contratan a un egiptólogo con licencia de guía para recorrer las salas, ya que aporta un contexto que las cartelas no ofrecen.
 
-Solo para el museo conviene reservar al menos medio día. La alineación en sí dura poco, pero las salas que se extienden detrás de Ramsés II son lo bastante amplias para ocupar el resto de la jornada. De noche, la misma sala acoge Eternal Sun, un espectáculo de luz de 35 minutos con entrada aparte, a la venta en la web del museo.
+Solo para el museo conviene reservar al menos medio día. La alineación en sí dura poco, pero las salas que se extienden detrás de Ramsés II son lo bastante amplias para ocupar el resto de la jornada. El Gran Salón también acoge Eternal Sun, un espectáculo inmersivo independiente de 35 minutos.

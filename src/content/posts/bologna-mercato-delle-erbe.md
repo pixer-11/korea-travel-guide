@@ -1,6 +1,6 @@
 ---
 title: "Mercato delle Erbe: Bologna Travel Guide (4.3★)"
-description: Mercato delle Erbe is Bologna's covered food market at Via Ugo Bassi 25, a short walk west of Piazza Maggiore, with stalls selling produce, cured meats and cheeses, plus places to eat. 4.3★ (14,492 reviews). What visitors say, hours, and tips.
+description: Mercato delle Erbe is Bologna's covered food market at Via Ugo Bassi 25, a short walk west of Piazza Maggiore, with stalls selling produce, cured meats and cheeses, plus places to eat.
 country: "Italy"
 region: "Bologna"
 category: "hidden-gem"
@@ -68,27 +68,28 @@ place:
 tags:
   - "bologna"
   - "local market"
-quickAnswer: "Mercato delle Erbe is Bologna's covered food market at Via Ugo Bassi 25, a short walk west of Piazza Maggiore, with stalls selling produce, cured meats and cheeses, plus places to eat. It's open Monday to Saturday from 7am to 7:30pm and closed Sundays. Go between 7am and 9am for the calmest aisles, and avoid Saturdays from 11am to 7pm, when it's at its busiest."
+quickAnswer: Mercato delle Erbe is Bologna's covered food market at Via Ugo Bassi 25, a short walk west of Piazza Maggiore, with stalls selling produce, cured meats and cheeses, plus places to eat. The market stalls open Monday to Saturday from 7am to 7:30pm and close on Sundays. Restaurants keep separate hours, including Sunday service at Borgo delle Erbe in winter. Go between 7am and 9am for the calmest aisles, and avoid Saturdays from 11am to 7pm, when it's at its busiest.
 faq:
-  - q: "When is the quietest time to visit Mercato delle Erbe?"
-    a: "Between 7am and 9am, on weekdays and on Saturday. On Saturday it's busiest from 11am to 7pm, so avoid that stretch if you can."
-  - q: "Is Mercato delle Erbe open on Sunday?"
-    a: "No. It's closed all day Sunday. From Monday to Saturday it opens 7am to 7:30pm."
-  - q: "How do I get to Mercato delle Erbe?"
-    a: "It's at Via Ugo Bassi 25 in Bologna's historic centre, under ten minutes' walk west of Piazza Maggiore. From Bologna Centrale station it's around 15 minutes on foot."
-  - q: "How long should I spend there?"
-    a: "About 20 minutes to walk round the stalls. Allow an hour if you want to eat there or shop for a picnic."
-  - q: "What's nearby?"
-    a: "Piazza Maggiore and the Quadrilatero market lanes are both a short walk east. Together with the market they make a good morning of food shopping."
+  - q: When is the quietest time to visit Mercato delle Erbe?
+    a: Between 7am and 9am, on weekdays and on Saturday. On Saturday it's busiest from 11am to 7pm, so avoid that stretch if you can.
+  - q: Is Mercato delle Erbe open on Sunday?
+    a: The market stalls close on Sundays and open Monday to Saturday from 7am to 7:30pm. In winter, Borgo delle Erbe serves lunch, dinner and aperitifs on Sundays.
+  - q: How do I get to Mercato delle Erbe?
+    a: It's at Via Ugo Bassi 25 in Bologna's historic centre, under ten minutes' walk west of Piazza Maggiore. From Bologna Centrale station it's around 15 minutes on foot.
+  - q: How long should I spend there?
+    a: About 20 minutes to walk round the stalls. Allow an hour if you want to eat there or shop for a picnic.
+  - q: What's nearby?
+    a: Piazza Maggiore and the Quadrilatero market lanes are both a short walk east. Together with the market they make a good morning of food shopping.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Under the roof on Via Ugo Bassi
 
 Mercato delle Erbe is Bologna's main covered market. The entrance is on Via Ugo Bassi, a long arcaded street running west from Piazza Maggiore. Inside, one big hall holds rows of stalls selling fruit and vegetables, cured meats, cheeses and fish, with places to eat mixed in.
 
-It isn't a secret. The market is one of the most-reviewed food stops in the city and it's consistently well rated. Treat it as a working market that also gets plenty of visitors, and plan your timing around that.
+It isn't a secret. The market is a popular stop for food shopping in Bologna. Treat it as a working market that also gets plenty of visitors, and plan your timing around that.
 
 ## What to look for at the counters
 
@@ -98,13 +99,13 @@ The stalls are mostly about Emilia-Romagna produce. Bologna's own staples are th
 - **Parmigiano Reggiano**, sold by the wedge at different ages
 - **Squacquerone**, a soft fresh cheese from Romagna
 - **Fresh pasta** like tortellini and tagliatelle, if a pasta counter is trading
-- **Seasonal fruit and vegetables** from the green grocers' rows
+- **Seasonal fruit and vegetables** from the greengrocers' rows
 
 A single lap takes around 20 minutes. Give it an hour if you want to eat in the market or put together a picnic.
 
 ## Timing, and where it sits
 
-The market is open Monday to Saturday, 7am to 7:30pm, and **closed all day Sunday**. That catches out a lot of weekend visitors, so plan a Sunday food stop somewhere else.
+The market stalls are open Monday to Saturday from 7am to 7:30pm and **closed all day Sunday**. Restaurants keep separate hours. In winter, Borgo delle Erbe serves lunch from Tuesday to Sunday and dinner or aperitifs from Thursday to Sunday.
 
 The quietest window is 7am to 9am, on weekdays and on Saturday. That's also when the stalls are fully stocked. Don't turn up on a Saturday between 11am and 7pm unless you're happy to queue at every counter and squeeze down the aisles.
 

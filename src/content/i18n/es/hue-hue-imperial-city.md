@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hue-hue-imperial-city
-srcHash: 'b23b28ccfd67'
+srcHash: 'b065b9b69472'
 title: 'Ciudadela Imperial de Hue: Guía de viaje'
-description: La Ciudadela Imperial de Hue (Đại Nội) es un complejo amurallado de palacios y templos en la orilla norte del río de los Perfumes, construido a partir de 1805 bajo la dinastía Nguyen.
-quickAnswer: La Ciudadela Imperial de Hue (Đại Nội) es un complejo amurallado de palacios y templos en la orilla norte del río de los Perfumes, construido a partir de 1805 bajo la dinastía Nguyen. Reserva entre 2,5 y 4 horas para ver la Puerta Ngo Mon, el Palacio Thai Hoa, las ruinas de la Ciudad Púrpura Prohibida y varios templos ancestrales; ve a primera hora de la mañana o a última de la tarde para evitar el calor y las multitudes de excursiones organizadas. Es la visita esencial de medio día en Hue y forma parte del Patrimonio Mundial de la UNESCO (dentro del Conjunto de Monumentos de Hue).
+description: La Ciudadela Imperial de Hue (Đại Nội) es un complejo amurallado de palacios y templos en la orilla norte del río de los Perfumes, construido a partir de 1804 bajo la dinastía Nguyen.
+quickAnswer: La Ciudadela Imperial de Hue (Đại Nội) es un complejo amurallado de palacios y templos en la orilla norte del río de los Perfumes, construido a partir de 1804 bajo la dinastía Nguyen. Reserva entre 2,5 y 4 horas para ver la Puerta Ngo Mon, el Palacio Thai Hoa, las ruinas de la Ciudad Púrpura Prohibida y varios templos ancestrales; ve a primera hora de la mañana o a última de la tarde para evitar el calor y las multitudes de excursiones organizadas. Es la visita esencial de medio día en Hue y forma parte del Patrimonio Mundial de la UNESCO (dentro del Conjunto de Monumentos de Hue).
 faq:
   - q: ¿Cuánto tiempo debo reservar para la Ciudadela Imperial de Hue?
     a: Calcula entre 2,5 y 4 horas para una visita completa; los aficionados a la historia y la arquitectura tal vez quieran dedicar toda una mañana para ver también los templos y las residencias más allá del salón del trono principal.
   - q: ¿Cómo se llega a la Ciudadela Imperial desde el centro de Hue?
     a: Se encuentra en la orilla norte del río de los Perfumes, a 15–20 minutos a pie o a 5 minutos en taxi/Grab desde la zona hotelera al sur del río, cruzando el puente Trang Tien hasta llegar a la Puerta Ngo Mon.
   - q: ¿Cuál es la mejor época del día o del año para visitarla?
-    a: Ve a primera hora de la mañana (cerca de la apertura) o después de las 3pm para evitar el calor y los grupos turísticos. De octubre a enero hace más fresco, pero puede llover; de mayo a agosto hace calor y hay poca sombra dentro de las murallas.
+    a: Ve a la hora de apertura o después de las 3pm para evitar el calor y los grupos turísticos. Del 16 de marzo al 15 de octubre, las entradas se venden de 6:30am a 5:30pm y el complejo cierra a las 6:30pm. Del 16 de octubre al 15 de marzo, las entradas se venden de 7am a 5pm y el complejo cierra a las 6pm. De octubre a enero hace más fresco, pero puede llover; de mayo a agosto hace calor y hay poca sombra dentro de las murallas.
   - q: ¿Vale la pena combinar la Ciudadela Imperial con otros lugares?
     a: 'Sí: combina muy bien con un paseo en barco por el río de los Perfumes hasta las cercanas tumbas reales de la dinastía Nguyen (Tu Duc, Khai Dinh, Minh Mang) y con una parada gastronómica cerca del mercado Dong Ba para probar el bun bo Hue.'
   - q: ¿Necesito un guía dentro del complejo?
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-Hue fue la capital política y cultural de la dinastía Nguyen de Vietnam entre 1802 y 1945, y la Ciudadela Imperial (conocida localmente como Đại Nội) era su sede de poder amurallada, inspirada vagamente en la Ciudad Prohibida de Pekín pero adaptada a la geomancia y la escala vietnamitas. Dentro de sus murallas y foso, de aproximadamente 2 km por lado, se encuentran palacios, templos dinásticos, jardines y los restos de la Ciudad Púrpura Prohibida, donde antiguamente solo se permitía la entrada al emperador, su familia y los eunucos.
+Hue fue la capital política y cultural de la dinastía Nguyen de Vietnam entre 1802 y 1945, y la Ciudadela Imperial (conocida localmente como Đại Nội) era su sede de poder amurallada, inspirada vagamente en la Ciudad Prohibida de Pekín pero adaptada a la geomancia y la escala vietnamitas. Dentro del recinto delimitado por el foso y las murallas, que forman un cuadrado casi perfecto de unos 600 metros por lado, se encuentran palacios, templos dinásticos, jardines y los restos de la Ciudad Púrpura Prohibida, donde antiguamente solo se permitía la entrada al emperador, su familia y los eunucos.
 
-Gran parte del complejo resultó dañado durante la Ofensiva del Tet de 1968 y décadas de guerra y abandono, pero la restauración desde la década de 1990 (con el respaldo de la UNESCO) ha recuperado torres de acceso, salones del trono y detalles de tejados en vivos tonos rojos, dorados y azulejos vidriados. Con una calificación de 4.6 basada en más de 23,000 reseñas, se mantiene de forma constante como la principal atracción de Hue y es el eje central de la declaración más amplia de Patrimonio Mundial "Conjunto de Monumentos de Hue".
+Gran parte del complejo resultó dañado durante la Ofensiva del Tet de 1968 y décadas de guerra y abandono, pero la restauración desde la década de 1990 (con el respaldo de la UNESCO) ha recuperado torres de acceso, salones del trono y detalles de tejados en vivos tonos rojos, dorados y azulejos vidriados. La Ciudadela Imperial es el núcleo del "Conjunto de Monumentos de Hue", un conjunto más amplio inscrito en la Lista del Patrimonio Mundial.
 
 ## Cómo llegar
 
@@ -41,12 +41,12 @@ Hay ciclos (cyclos) y taxis con taxímetro esperando a lo largo de la calle ribe
 
 ## Cuándo ir y cuánto tiempo quedarse
 
-Reserva entre 2,5 y 4 horas para una visita sin prisas; los aficionados a la historia pueden dedicarle toda una mañana. Llega a la hora de apertura (normalmente temprano por la mañana, entre las 7 y las 8am) o después de las 3pm para evitar tanto el calor del mediodía como los grupos turísticos más numerosos, ya que el sol del verano en Hue (de mayo a agosto) puede ser intenso y hay poca sombra dentro de las murallas.
+Reserva entre 2,5 y 4 horas para una visita sin prisas; los aficionados a la historia pueden dedicarle toda una mañana. Llega a la hora de apertura o después de las 3pm para evitar tanto el calor del mediodía como los grupos turísticos más numerosos, ya que en Hue el sol del verano puede ser intenso de mayo a agosto y hay poca sombra dentro de las murallas. Del 16 de marzo al 15 de octubre, las entradas se venden de 6:30am a 5:30pm y el complejo cierra a las 6:30pm. Del 16 de octubre al 15 de marzo, las entradas se venden de 7am a 5pm y el complejo cierra a las 6pm.
 
 Los meses más húmedos y frescos (de octubre a enero) traen lluvias ocasionales pero temperaturas más agradables para caminar. Contrata un guía en el lugar o alquila una audioguía cerca de la taquilla: el sitio tiene una señalización en inglés limitada, y el contexto que aporta un guía sobre la historia de la dinastía Nguyen y la distribución según el feng shui enriquece considerablemente un recorrido por cuenta propia.
 
 ## Cerca de allí y consejos
 
-Usa calzado cómodo: el complejo es enorme y en su mayoría al aire libre, con senderos de grava y piedra irregular. Lleva agua y sombrero, ya que las zonas de descanso con sombra son limitadas. Después de la Ciudadela Imperial, vuelve hacia el río para probar los platos típicos de Hue —bun bo Hue (sopa picante de fideos con carne de res) y banh khoai (tortitas crujientes de cúrcuma)— en los puestos cerca del mercado Dong Ba, a poca distancia caminando hacia el este por la orilla del río.
+Usa calzado cómodo: el complejo es enorme y en su mayoría al aire libre, con senderos de grava y piedra irregular. Lleva agua y sombrero, ya que las zonas de descanso con sombra son limitadas. En los lugares de culto están prohibidos los pantalones cortos demasiado reveladores, las camisetas de tirantes y las faldas cortas. Después de la Ciudadela Imperial, vuelve hacia el río para probar los platos típicos de Hue —bun bo Hue (sopa picante de fideos con carne de res) y banh khoai (tortitas crujientes de cúrcuma)— en los puestos cerca del mercado Dong Ba, a poca distancia caminando hacia el este por la orilla del río.
 
 El propio mercado Dong Ba merece una visita para curiosear sombreros cónicos y textiles locales. Los fotógrafos deben tener en cuenta que la torre de la bandera y el foso son especialmente fotogénicos al atardecer desde el parque ribereño frente a la Puerta Ngo Mon. Confirma los horarios de apertura y las tarifas de entrada vigentes de forma local o a través del Centro Oficial de Conservación de Monumentos de Hue antes de visitar, ya que se ajustan periódicamente.

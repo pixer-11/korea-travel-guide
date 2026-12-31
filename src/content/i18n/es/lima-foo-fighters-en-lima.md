@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: lima-foo-fighters-en-lima
-srcHash: 'de8bd9c3f0fd'
+srcHash: '5c66cd4b1c78'
 title: 'Foo Fighters en Lima: fechas, entradas y recinto (Lima)'
 description: Foo Fighters en Lima es un único concierto de estadio, con fecha del 3 de marzo de 2027 en el Estadio San Marcos de Lima (Perú), dentro de la gira Take Cover Tour de la banda.
 quickAnswer: Foo Fighters en Lima es un único concierto de estadio, con fecha del 3 de marzo de 2027 en el Estadio San Marcos de Lima (Perú), dentro de la gira Take Cover Tour. Las entradas y los detalles del evento se publican en Ticketmaster Perú (ticketmaster.pe). El estadio se encuentra en el campus de la Universidad Nacional Mayor de San Marcos, por lo que la mayoría de los asistentes que salen de Miraflores o Barranco van en taxi o con una aplicación de transporte.
 faq:
   - q: ¿Cuándo y dónde es Foo Fighters en Lima?
-    a: La fecha es el miércoles 3 de marzo de 2027 y el recinto, el Estadio San Marcos. Este se ubica en la Ciudad Universitaria de la Universidad Nacional Mayor de San Marcos, en el oeste del centro de Lima, con frente a la avenida Universitaria y a la avenida Venezuela.
+    a: El concierto es el miércoles 3 de marzo de 2027 a las 20:00 en el Estadio San Marcos. Este se ubica en la Ciudad Universitaria de la Universidad Nacional Mayor de San Marcos, en el oeste del centro de Lima, con frente a la avenida Universitaria y a la avenida Venezuela.
   - q: ¿Dónde se venden las entradas?
-    a: La plataforma oficial de venta es Ticketmaster Perú (ticketmaster.pe). Allí se publican las categorías de entradas, el mapa del estadio y los precios en soles. Al comprador se le suele pedir el número de DNI o de pasaporte.
+    a: Las entradas se venden exclusivamente por internet a través de Ticketmaster Perú (ticketmaster.pe) y se entregan únicamente a través de Quentro. La edad mínima es de ocho años y los menores deben ir acompañados de un adulto responsable. Al comprador se le suele pedir el número de DNI o de pasaporte.
   - q: ¿Cómo se llega al Estadio San Marcos desde Miraflores?
     a: Ni la Línea 1 del Metro ni el Metropolitano tienen parada en el campus, así que la mayoría de los visitantes recurre al taxi o a aplicaciones como Uber, Cabify o InDrive. Entre semana, el tráfico de la tarde y la noche es intenso, y el público suele calcular bastante más tiempo del que haría pensar la distancia.
   - q: ¿Cómo vuelve el público a casa después del concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche, un estadio
 
-Lima tiene una sola fecha. La parada limeña de la gira Take Cover Tour de Foo Fighters es el 3 de marzo de 2027, en el Estadio San Marcos. Al tratarse de un miércoles, el público del concierto comparte calles con el tráfico habitual de la tarde.
+Lima tiene una sola fecha. La parada limeña de la gira Take Cover Tour de Foo Fighters es el 3 de marzo de 2027 a las 20:00, en el Estadio San Marcos. Al tratarse de un miércoles, el público del concierto comparte calles con el tráfico habitual de la tarde.
 
 La banda apenas necesita presentación. Dave Grohl fundó Foo Fighters a mediados de los noventa, tras la etapa de Nirvana, y desde entonces suman tres décadas de estribillos hechos para estadios. El público limeño suele saberse de memoria «Everlong», «Learn to Fly», «The Pretender» y «Best of You». El repertorio de la noche lo decide la banda, y nadie lo da a conocer de antemano.
 
@@ -34,7 +34,7 @@ Se trata de un estadio descubierto: entre el público y el cielo de Lima no hay 
 
 ## Entradas en ticketmaster.pe
 
-Toda la venta de entradas pasa por una única plataforma. Ticketmaster Perú, en **ticketmaster.pe**, publica las categorías, el mapa del estadio y la información del concierto. Los precios figuran allí en soles peruanos, junto con los posibles cargos por servicio.
+Las entradas se venden exclusivamente por internet a través de Ticketmaster Perú, en **ticketmaster.pe**, donde figuran las categorías, el mapa del estadio y la información del concierto. Las entradas se entregan únicamente a través de Quentro. La edad mínima es de ocho años y los menores deben ir acompañados de un adulto responsable.
 
 Algunas pautas sobre cómo funciona habitualmente la venta de entradas en el Perú:
 
@@ -56,7 +56,7 @@ Para el público limeño, un concierto de estadio es todo un acontecimiento. Las
 
 Lo que suelen hacer los asistentes esa noche:
 
-- **Llevar documento de identidad.** En los estadios de Lima, el control de entradas puede incluir la comprobación del nombre o del documento.
+- **Tener la entrada a mano.** Las entradas de este concierto no se emiten a nombre de cada asistente.
 - **Ir ligeros de equipaje.** Seguridad revisa los bolsos en la puerta. En los conciertos de estadio del Perú es habitual que no se permitan bolsos grandes, paraguas ni botellas traídas de fuera. La página del evento en ticketmaster.pe recoge las normas del recinto.
 - **Llevar algo de abrigo.** El día puede ser caluroso, pero al anochecer la brisa costera refresca el estadio descubierto.
 - **Contar con soles.** En Lima se paga mucho con tarjeta y con el móvil, pero tener billetes y monedas en soles facilita las compras en los puestos que hay fuera de las puertas.

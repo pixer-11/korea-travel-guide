@@ -21,26 +21,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4d9be2237ae554817cec4174"
 place:
-  id: "ChIJJU0y6J3IQzURZusDFIngutg"
-  name: "Mt.Sarakura observation deck.(Hobashira Park.)"
-  address: "Japan, 〒805-0057 Fukuoka, Kitakyushu, Yahatahigashi Ward, Ogura, １４８１−１ 2F"
+  id: ChIJJU0y6J3IQzURZusDFIngutg
+  name: Mt.Sarakura observation deck.(Hobashira Park.)
+  address: Japan, 〒805-0057 Fukuoka, Kitakyushu, Yahatahigashi Ward, Ogura, １４８１−１ 2F
   rating: 4.5
   userRatingsTotal: 3467
-  googleMapsUrl: "https://maps.google.com/?cid=15617041537211558758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15617041537211558758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 33.846732599999996
   lng: 130.7968029
-  phone: "+81 93-671-4761"
-  openingHours:
-    - "Monday: 10:00 AM – 9:40 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: 10:00 AM – 9:40 PM"
-    - "Thursday: 10:00 AM – 9:40 PM"
-    - "Friday: 10:00 AM – 9:40 PM"
-    - "Saturday: 10:00 AM – 9:40 PM"
-    - "Sunday: 10:00 AM – 9:40 PM"
+  phone: +81 93-671-4761
   busyness:
-    updated: 2026-12-28
+    updated: 2026-12-28T00:00:00.000Z
     weekdayBusy:
       - 16
       - 17
@@ -52,24 +44,26 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_677475676e49464473755a52557a5149334a367930554a4a496843"
+    venueId: ven_677475676e49464473755a52557a5149334a367930554a4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "fukuoka"
   - "night view"
-quickAnswer: "Mt.Sarakura observation deck.(Hobashira Park.) sits on the 622m summit of Sarakurayama in Yahatahigashi Ward, Kitakyushu, and its night view over the city and Dokai Bay is the main reason to go. It opens at 10am and usually closes on Tuesdays, but hours move with the season, so check the official site first. Weekends 4pm–9pm are the busiest, so a weekday evening gets you the lights with less waiting."
+quickAnswer: Mt.Sarakura observation deck.(Hobashira Park.) sits on the 622m summit of Sarakurayama in Yahatahigashi Ward, Kitakyushu, and its night view over the city and Dokai Bay is the main reason to go. It opens at 10am and closes at 9:40pm from April to October and 7:40pm from November to March. It's closed on Tuesdays except public holidays. Weekend evenings from 4pm are the busiest, so a weekday evening gets you the lights with less waiting.
 faq:
-  - q: "When is the quietest time to visit Mt. Sarakura observation deck?"
-    a: "Avoid weekends 4pm–9pm, which is the busiest stretch for the cable car and the deck. A weekday evening gives you the same night view with shorter queues and more space at the railing."
-  - q: "How do I get to the top of Sarakurayama?"
-    a: "Take the Sarakurayama cable car from the base station above Yahata, then the slope car for the final stretch to the summit. JR Yahata Station is the usual rail starting point, and the operator's official site shows the current route from there."
-  - q: "Is it better to go in the day or at night?"
-    a: "Night is the highlight: the summit is known for one of Japan's top city night views over Kitakyushu and Dokai Bay. Arrive before sunset to see the landmarks in daylight, then stay as the lights come on."
-  - q: "How long should I plan to spend?"
-    a: "Allow 1–2 hours at the summit if you want to watch sunset turn into the night view. A daytime look takes less, but leave time for the cable car queues on weekends."
-  - q: "What should I bring?"
-    a: "Bring an extra layer. At 622m the summit is cooler and windier than the city, especially after dark. If you hike up, take the cable car down at night, because the trails aren't lit."
+  - q: When is the quietest time to visit Mt. Sarakura observation deck?
+    a: Avoid weekend evenings from 4pm, when the cable car and the deck are busiest. A weekday evening when the deck is open gives you the same night view with shorter queues and more space at the railing. The observation building opens from 10am to 9:40pm from April to October and from 10am to 7:40pm from November to March, with Tuesdays closed except public holidays. The last cable car up leaves at 9:20pm from April to October and 7:20pm from November to March. The observation building, restaurant, cable car, slope car and shuttle bus close for maintenance from 15 to 26 February 2027 inclusive.
+  - q: How do I get to the top of Sarakurayama?
+    a: Take the Sarakurayama cable car from the base station above Yahata, then the slope car for the final stretch to the summit. JR Yahata Station is the usual rail starting point, and the operator's official site shows the current route from there.
+  - q: Is it better to go in the day or at night?
+    a: 'Night is the highlight: the summit is known for one of Japan''s top city night views over Kitakyushu and Dokai Bay. Arrive before sunset to see the landmarks in daylight, then stay as the lights come on.'
+  - q: How long should I plan to spend?
+    a: Allow 1–2 hours at the summit if you want to watch sunset turn into the night view. A daytime look takes less, but leave time for the cable car queues on weekends.
+  - q: What should I bring?
+    a: Bring an extra layer. At 622m the summit is cooler and windier than the city, especially after dark. If you hike up, take the cable car down at night, because the trails aren't lit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A city laid out under your feet
@@ -78,7 +72,7 @@ Kitakyushu looks like a map from up here. From the summit of Sarakurayama, 622m 
 
 Below you are the Yahata steelworks, the waterfront districts around Dokai Bay, and the long curve of Wakamatsu. Further off, Kokura spreads east toward the Kanmon Strait. On a clear day the view reaches the hills of Shimonoseki across the water in Yamaguchi.
 
-The deck is on the second floor of the summit building. It is one of the most-reviewed viewpoints in Fukuoka Prefecture and consistently well rated, so expect company.
+The outdoor deck is on the third floor of the summit building, with an indoor viewing room on the second floor. It is one of the most-reviewed viewpoints in Fukuoka Prefecture and consistently well rated, so expect company.
 
 ## Why the night view is the main event
 
@@ -103,7 +97,7 @@ Hiking trails also climb the mountain from the Yahata side. If you walk up, take
 
 ## Riding up for the lights
 
-Timing matters more here than at most viewpoints. Weekends 4pm–9pm are the busiest stretch, when the cable car queues build and the railings fill up two or three people deep. Try not to arrive in that window on a Saturday or Sunday unless you are happy to wait.
+Timing matters more here than at most viewpoints. Weekend evenings from 4pm are the busiest stretch, when the cable car queues build and the railings fill up two or three people deep. Try not to arrive in that window on a Saturday or Sunday unless you are happy to wait.
 
 A weekday evening gets you the same lights with more room to move. Arrive a little before sunset and you can claim a spot at the railing while it is still light. Then stay put through blue hour, when the city lights come on against a sky that still has some colour.
 
@@ -126,4 +120,4 @@ Sarakurayama makes a natural evening stop at the end of a day in the Yahata area
 
 Kokura is an easy rail trip away for dinner afterward. Its castle and Tanga Market are better visited earlier in the day. If you're travelling between Fukuoka city and Kitakyushu, the mountain fits neatly into an overnight stay rather than a day trip, because the best of it comes after dark.
 
-The deck opens at 10am and usually closes on Tuesdays. Its hours move with the season and with maintenance on the cable car, so the official site's schedule for the month is the one to trust.
+The deck opens at 10am and closes at 9:40pm from April to October and 7:40pm from November to March. It's closed on Tuesdays except public holidays. The last cable car up leaves at 9:20pm from April to October and 7:20pm from November to March. The observation building, restaurant, cable car, slope car and shuttle bus close for maintenance from 15 to 26 February 2027 inclusive.

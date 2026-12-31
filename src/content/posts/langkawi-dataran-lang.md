@@ -1,9 +1,6 @@
 ---
 title: 'Dataran Lang: Langkawi Travel Guide'
-description: >-
-  Dataran Lang (Eagle Square) sits on the Kuah waterfront in Langkawi, a
-  five-minute drive or 15-minute walk from the Kuah jetty where ferries from
-  Penang and the mainland dock.
+description: Dataran Lang (Eagle Square) sits on the Kuah waterfront in Langkawi, a five-minute drive or 15-minute walk from the Kuah jetty where ferries from the mainland dock.
 country: Malaysia
 region: Langkawi
 category: attraction
@@ -55,13 +52,7 @@ place:
 tags:
   - langkawi
   - top attraction
-quickAnswer: >-
-  Dataran Lang (Eagle Square) sits on the Kuah waterfront in Langkawi, a
-  five-minute drive or 15-minute walk from the Kuah jetty where ferries from
-  Penang and the mainland dock. It's a very popular, well-photographed stop
-  rather than a hidden find, so budget 30-45 minutes and aim for early morning
-  or just before sunset to shoot the giant eagle statue without a crowd of tour
-  groups in your frame.
+quickAnswer: Dataran Lang (Eagle Square) sits on the Kuah waterfront in Langkawi, a five-minute drive or 15-minute walk from the Kuah jetty where ferries from the mainland dock. It's a popular photo stop, so budget 30-45 minutes and aim for early morning to photograph the giant eagle statue without the crowds.
 faq:
   - q: How do I get to Dataran Lang from the ferry terminal?
     a: It's about a 10-15 minute walk from Kuah jetty, or a couple of minutes by taxi along Persiaran Putera.
@@ -70,23 +61,23 @@ faq:
   - q: How long should I spend there?
     a: Most visitors spend 30-45 minutes taking photos and walking the plaza; add more time if you continue to the adjacent Legenda Langkawi park or the Kuah waterfront.
   - q: When is the best time to visit to avoid crowds?
-    a: Go right at opening in the early morning or in the last hour before sunset. Mid-morning through early afternoon is when tour buses and coach groups tend to arrive in waves.
+    a: Go early in the morning. Mid-morning through early afternoon is when tour buses and coach groups tend to arrive in waves.
   - q: What else is nearby?
     a: Kuah's duty-free shopping strip is directly across the road, and the Kuah jetty with its waterfront cafes is a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2026-12-31'
 ---
 
-The eagle sees you before you see it. Coming along Persiaran Putera in Kuah, the road curves past shopfronts and duty-free warehouses, and then the plaza opens up and there it is: a concrete-and-fibreglass eagle with a 12-metre wingspan, wings thrown back, talons gripping a giant sculpted rock, looking out over the strait toward Thailand. It's the reason Langkawi ("island of the reddish-brown eagle" in old Malay, some say) uses the bird as its emblem, and it's been the island's unofficial welcome sign since the square was built in the 1990s.
+The eagle sees you before you see it. Coming along Persiaran Putera in Kuah, the road curves past shopfronts and duty-free warehouses, and then the plaza opens up and there it is, a 12-metre-tall concrete-and-fibreglass eagle, wings thrown back, talons gripping a giant sculpted rock, looking out over the strait toward Thailand. It's the reason Langkawi ("island of the reddish-brown eagle" in old Malay, some say) uses the bird as its emblem, and it's been the island's unofficial welcome sign since the square was built in the 1990s.
 
 ## Why go
 
-You go for the photo, honestly, and there's no shame in that, with a 4.4 rating across more than 18,000 reviews, Dataran Lang is one of the most consistently visited attractions on the island. But the square itself rewards a slow lap: fountains, wide paved terraces, flagpoles, and a clear sightline across the Andaman Sea toward the hills of Tuba Island. Vendors sell coconuts and grilled corn near the edges, and there's enough open space that kids can run around while you find your angle on the eagle.
+You go for the photo, honestly, and there's no shame in that. Dataran Lang is one of the island's most popular attractions. But the square itself rewards a slow lap: fountains, wide paved terraces, flagpoles, and a clear sightline across the Andaman Sea toward the hills of Tuba Island. Vendors sell coconuts and grilled corn near the edges, and there's enough open space that kids can run around while you find your angle on the eagle.
 
 ## Getting there
 
-Dataran Lang sits right on the Kuah waterfront, an easy 10-15 minute walk from the Kuah jetty (Jeti Kuah) where ferries arrive from Kuala Kedah, Kuala Perlis, and Penang. If you're driving or grabbing a taxi from Pantai Cenang or Pantai Tengah, it's roughly a 20-25 minute ride along the coastal road. There's roadside and lot parking nearby, and most island tour buses swing through here as a quick stop en route to duty-free shopping in Kuah town, so you'll often arrive alongside a coach or two.
+Dataran Lang sits right on the Kuah waterfront, an easy 10-15 minute walk from the Kuah jetty (Jeti Kuah) where ferries arrive from Kuala Kedah and Kuala Perlis. If you're driving or grabbing a taxi from Pantai Cenang or Pantai Tengah, it's roughly a 20-25 minute ride along the coastal road. There's roadside and lot parking nearby, and most island tour buses swing through here as a quick stop en route to duty-free shopping in Kuah town, so you'll often arrive alongside a coach or two.
 
 ## What to see and do
 
@@ -102,10 +93,10 @@ Midday sun here is harsh and the concrete plaza offers little shade, so if you'r
 
 ## How to visit like a local
 
-Because this is a well-known, heavily visited landmark rather than a quiet corner of the island, the smart move is timing, not secrecy. Arrive right as it opens or in the last light of the day to get the plaza closer to empty, mid-morning to early afternoon is when tour buses cycle through in waves. There's no admission fee to walk the square, so there's nothing to book in advance; just show up.
+Because this is a well-known, heavily visited landmark rather than a quiet corner of the island, the smart move is timing, not secrecy. Arrive early in the morning to get the plaza closer to empty. Mid-morning to early afternoon is when tour buses cycle through in waves. There's no admission fee to walk the square, so there's nothing to book in advance; just show up.
 
 If you want a coconut or snack from the roadside vendors, small cash in ringgit is the easiest way to pay. Card machines are inconsistent at these stalls. Dress is casual; this is an outdoor public plaza, not a temple, so there's no cover-up requirement, though sun protection matters more than modesty here. The mistake most visitors make is treating it as a 5-minute drive-by photo stop and missing the wider Kuah waterfront. Walk the extra few minutes to the jetty promenade and you get a longer, better view back at the eagle from across the water, plus a chance to watch the ferries come in.
 
 ## Nearby stops worth combining
 
-Beyond the duty-free shops across the road, Kuah town has a low-key seafront walk and a handful of local coffee shops (kopitiams) serving breakfast if you've come early for photos. Legenda Langkawi Dataran Lang, a mythology-themed park with sculpture gardens, sits adjacent to the square and makes a natural next stop if you want to extend the visit into a half-day out.
+Beyond the duty-free shops across the road, Kuah town has a low-key seafront walk and a handful of local coffee shops (kopitiams) serving breakfast if you've come early for photos. Legenda Langkawi, a mythology-themed park with sculpture gardens, sits adjacent to the square and makes a natural next stop if you want to extend the visit into a half-day out.

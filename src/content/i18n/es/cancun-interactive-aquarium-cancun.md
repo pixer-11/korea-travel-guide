@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: cancun-interactive-aquarium-cancun
-srcHash: 'c7e49808519d'
+srcHash: '546aa540d6ae'
 title: 'Interactive Aquarium Cancún: guía de viaje de Cancún (4.3★)'
-description: 'En el centro comercial La Isla, en el km 12.5 del bulevar Kukulcán (Zona Hotelera de Cancún), se encuentra el Interactive Aquarium Cancún, que abre todos los días de 9:30am a 8pm. Con 4.3★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Interactive Aquarium Cancún se encuentra dentro del centro comercial La Isla, en el km 12.5 del bulevar Kukulcán, en plena Zona Hotelera de Cancún, y abre todos los días de 9:30am a 8pm. Para recorrer los acuarios y ver los espectáculos bastan una o dos horas; si reserva un programa dentro del agua, cuente con media jornada. Quien quiera ver las exhibiciones antes de que lleguen las familias debe presentarse justo a la apertura, a las 9:30am.
+description: 'En el centro comercial La Isla, en el km 12.5 del bulevar Kukulcán (Zona Hotelera de Cancún), se encuentra el Interactive Aquarium Cancún, que abre todos los días hasta las 8pm. Con 4.3★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Interactive Aquarium Cancún se encuentra dentro del centro comercial La Isla, en el km 12.5 del bulevar Kukulcán, en plena Zona Hotelera de Cancún, y cierra todos los días a las 8pm. El acuario indica que abre a las 9:30am y la empresa que lo gestiona, a las 10:30am, así que confirme la hora de apertura antes de ir. Para recorrer los acuarios y ver los espectáculos bastan una o dos horas; si reserva un programa dentro del agua, cuente con media jornada. Quien quiera ver las exhibiciones antes de que lleguen las familias debe llegar justo cuando abran las puertas.
 faq:
   - q: ¿Dónde se encuentra exactamente el Interactive Aquarium Cancún?
     a: Está dentro del centro comercial La Isla, en el km 12.5 del bulevar Kukulcán, en la Zona Hotelera, del lado de la laguna Nichupté. Los taxistas lo conocen como La Isla.
   - q: ¿Cuál es su horario?
-    a: Abre todos los días de la semana de 9:30am a 8pm, sin día de cierre semanal.
+    a: Abre todos los días hasta las 8pm. Antes de planificar una visita por la mañana, confirme si abre a las 9:30am o a las 10:30am.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una o dos horas se recorren las exhibiciones y se ve un espectáculo. Si ha reservado un programa con delfines u otra actividad dentro del agua, reserve media jornada para el registro, la charla informativa y el cambio de ropa.
   - q: ¿Cuál es el mejor momento para ir?
-    a: El recorrido más tranquilo se hace a la apertura, a las 9:30am. Última hora de la tarde también es buena opción, pues la visita puede terminar con la puesta de sol sobre la laguna en La Isla. Los días de lluvia, conviene llegar temprano, antes de que la gente de la playa busque refugio bajo techo.
+    a: Para recorrer el acuario con la mayor tranquilidad, llegue justo cuando abran las puertas. Última hora de la tarde también es buena opción, pues la visita puede terminar con la puesta de sol sobre la laguna en La Isla. Los días de lluvia, conviene llegar temprano, antes de que la gente de la playa busque refugio bajo techo.
   - q: ¿Cómo se llega en transporte público?
     a: Tome el autobús R-1 o R-2 por el bulevar Kukulcán y pida bajar en La Isla. Estas líneas comunican el centro de Cancún con toda la Zona Hotelera, y los conductores cobran en efectivo, en pesos.
 ---
@@ -24,13 +24,13 @@ Este acuario no está en la playa. El Interactive Aquarium Cancún forma parte d
 
 El entorno dice mucho del lugar. Se trata de un acuario compacto, de corte urbano, pensado para acercarse a los animales. Aquí importan menos los grandes tanques que los encuentros, las zonas donde se puede tocar a los animales y los espectáculos programados; de ahí que su nombre empiece por «Interactive».
 
-Figura entre las atracciones más visitadas de la Zona Hotelera y mantiene una valoración alta de forma constante, respaldada por varios miles de reseñas. No espere estar solo: suele haber mucha gente, sobre todo familias con niños pequeños.
+Figura entre las atracciones más visitadas de la Zona Hotelera. No espere estar solo: suele haber mucha gente, sobre todo familias con niños pequeños.
 
 ## Qué hay tras el cristal
 
 El acuario exhibe una gran variedad de especies marinas. La mayoría de los visitantes acude por dos motivos: las exhibiciones que se recorren a pie y las experiencias y espectáculos que figuran en el programa del día.
 
-La visita general incluye los tanques de exhibición y los espectáculos. Aparte pueden reservarse programas que lo llevan a uno dentro del agua o justo al borde. Los más conocidos son los de delfines. Al planificar, conviene distinguir bien ambas modalidades, porque cada una exige un tiempo distinto:
+La visita general incluye los tanques de exhibición y los espectáculos. Aparte pueden reservarse programas que lo llevan a uno dentro del agua o justo al borde. Los más conocidos son los de delfines. Para nadar con ellos hay que medir al menos 1 metro, y los menores de ocho años deben nadar acompañados de un adulto. Al planificar, conviene distinguir bien ambas modalidades, porque cada una exige un tiempo distinto:
 
 - **Visita general:** de una a dos horas sin prisas, con uno o dos espectáculos incluidos.
 - **Con un programa dentro del agua:** cuente con media jornada, sumando el registro, la charla informativa y el cambio de ropa.
@@ -50,7 +50,7 @@ El acuario queda del lado de la laguna, de modo que, si se aloja en uno de los h
 
 ## La carta para días de lluvia y para la noche
 
-Su horario es lo que hace tan práctico este acuario: abre todos los días de la semana de 9:30am a 8pm, sin día de cierre. Por eso es una de las pocas atracciones marinas de Cancún que todavía pueden visitarse después de una jornada completa de playa.
+Su horario es lo que hace tan práctico este acuario: abre todos los días hasta las 8pm. Antes de planificar una visita por la mañana, confirme si abre a las 9:30am o a las 10:30am. Por eso es una de las pocas atracciones marinas de Cancún que todavía pueden visitarse después de una jornada completa de playa.
 
 Por esa misma razón se llena cuando hace mal tiempo. En cuanto llega una tormenta, a mucha gente en la Zona Hotelera se le ocurre lo mismo. Si el pronóstico empeora, vaya temprano, antes de que los bañistas se rindan y busquen refugio bajo techo.
 
@@ -61,6 +61,7 @@ La franja de la tarde tiene además otro atractivo. La Isla da a la laguna Nichu
 Esta es la parte que requiere planificación. Así suele funcionar:
 
 - **Reserve con antelación.** Las plazas por sesión son limitadas. Resérvelas en línea antes del viaje o, como mínimo, con un día de anticipación, sobre todo en temporada alta y durante las vacaciones escolares mexicanas.
+- **Aquarium Trek.** No pueden participar los menores de ocho años, las embarazadas ni las personas con afecciones cardíacas o pulmonares. Los menores de 18 años deben cumplir además los requisitos mínimos de estatura y anchura de hombros.
 - **Llegue temprano para el registro.** Los programas empiezan con una charla informativa, y quien se presenta a la hora exacta de inicio puede perder su turno.
 - **Normas sobre el protector solar.** En la Riviera Maya, las piscinas con animales suelen limitar o prohibir el protector solar convencional. Lea las condiciones de su programa antes de aplicarse ninguno.
 - **Fotografías.** En las piscinas de encuentro, las cámaras personales suelen estar restringidas, y los fotógrafos del personal venden las imágenes al terminar. Decida de antemano si las quiere para no tener que hacerlo bajo presión en el mostrador.

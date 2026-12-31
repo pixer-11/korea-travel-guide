@@ -58,17 +58,11 @@ place:
 tags:
   - clarke quay
   - park
-quickAnswer: >-
-  Fort Canning Park in Clarke Quay is a 24-hour hilltop green space in central
-  Singapore, a short walk from the Clarke Quay riverside and Fort Canning MRT
-  station. It's best visited in the early morning or after 6pm to dodge the heat
-  and the weekend crowds, which build steadily between 9am and 8pm. Budget one
-  to two hours to cover the main historical sites, longer if you linger in the
-  Spice Garden or catch an evening event.
+quickAnswer: Fort Canning Park in Clarke Quay is a 24-hour hilltop green space in central Singapore, a short walk from the Clarke Quay riverside and Fort Canning MRT station. Visit early in the morning to avoid the heat and weekend crowds, or come after 8pm for an evening walk. Budget one to two hours to cover the main historical sites, longer if you linger in the Spice Garden or catch an evening event.
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 Fort Canning Park sits on a low hill right above Clarke Quay, and you feel the change the moment you leave the riverside bars behind. The traffic noise drops away, the air cools under rain trees, and gravel paths replace pavement. It's one of the few spots in this part of Singapore where colonial history, ancient royal legend, and pure green space overlap on a single hillside.
 
@@ -91,7 +85,7 @@ Key things worth seeking out as you wander:
 - The ASEAN Sculpture Garden, with works from artists across the region
 - The old Christian cemetery gravestones set into a colonnade wall
 - Fort Canning Green, the open lawn used for events
-- The Battle Box, an underground WWII command bunker (separate paid entry, check current hours before visiting)
+- The Battlebox, an underground WWII command bunker, opens Tuesday to Sunday from 10am to 6pm, with last entry at 5pm. Basic Experience slots are limited each hour and can be reserved only through the Battlebox website. Children aged 12 and under must be accompanied by an adult.
 
 ## The Spice Garden, a quiet detour
 

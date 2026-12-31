@@ -1,6 +1,6 @@
 ---
 title: 'EVNNE Paris Concert: Dates, Tickets & Venue (Paris)'
-description: The EVNNE Paris Concert takes place on Sunday, February 14, 2027, and tickets, the venue and door times are published by the organiser on its official ticketing site.
+description: The EVNNE Paris Concert takes place on Sunday, February 14, 2027, at Le Bataclan, 50 Boulevard Voltaire, Paris.
 country: France
 region: Paris
 category: event
@@ -30,24 +30,26 @@ gallery:
 tags:
   - paris
   - event
-quickAnswer: The EVNNE Paris Concert takes place on Sunday, February 14, 2027, and tickets, the venue and door times are published by the organiser on its official ticketing site. Fans usually split between the standing pit (fosse) and the seated tiers (gradins). Most people use the Métro or RER to get there and the Noctilien night buses to get home after a late finish.
+quickAnswer: The EVNNE Paris Concert takes place on Sunday, February 14, 2027, at Le Bataclan, 50 Boulevard Voltaire, Paris. Fans usually split between the standing pit (fosse) and the seated tiers (gradins). Most people use the Métro or RER to get there and the Noctilien night buses to get home after a late finish.
 faq:
   - q: When is the EVNNE Paris concert?
-    a: It takes place on Sunday, February 14, 2027, which is Valentine's Day. The organiser publishes door and show times on its official ticketing page.
+    a: It takes place on Sunday, February 14, 2027, which is Valentine's Day. Le Bataclan lists 6:30pm for the concert.
   - q: Where do I find the venue and official tickets?
-    a: The organiser publishes the venue, door times and ticket links on its official site. French law bars reselling tickets without the organiser's permission, so its own resale service, where one exists, is the safe second-hand option.
+    a: The venue is Le Bataclan, 50 Boulevard Voltaire, 75011 Paris, and ticket links are on the organiser's official site. French law bars reselling tickets without the organiser's permission, so its own resale service, where one exists, is the safe second-hand option.
   - q: What is the difference between fosse and gradins tickets?
     a: Fosse is the unnumbered standing pit in front of the stage, where position depends on how early you queue. Gradins are numbered seats in the tiers with a fixed view, so seated fans usually arrive much closer to showtime.
   - q: How do people get home after a Sunday night concert in Paris?
-    a: The Métro closes earlier on Sunday nights than at weekends. After that, the Noctilien night buses run across the city from hubs such as Gare de Lyon, Châtelet and Gare de l'Est.
+    a: The Métro closes earlier on Sunday nights than on Fridays and Saturdays. After that, the Noctilien night buses run across the city from hubs such as Gare de Lyon, Châtelet and Gare de l'Est.
   - q: What can I bring into the venue?
-    a: Paris venues search bags under the Vigipirate security plan, so a small bag gets through fastest. Phones and the official lightstick are normal, but professional cameras with detachable lenses are routinely refused.
+    a: Le Bataclan prohibits bags and suitcases larger than 25 litres. Anyone aged 16 or 17 must carry parental authorisation. Phones and the official lightstick are normal, but professional cameras with detachable lenses are routinely refused.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Envol Prod
   url: https://www.envolprod.com/en/evnne
+eventVenue: Le Bataclan
+updatedDate: '2026-12-31'
 ---
 
 ## Valentine's night, K-pop style
@@ -58,7 +60,7 @@ The group came out of Mnet's survival show *Boys Planet* and debuted in 2023 wit
 
 ## Dates, tickets and the venue
 
-The date is the fixed point: February 14, 2027. The organiser publishes the venue, door times and ticket links on its official site. Use that page as your reference rather than fan reposts.
+The date is February 14, 2027, and Le Bataclan lists 6:30pm for the concert. The venue is Le Bataclan, 50 Boulevard Voltaire, 75011 Paris, and ticket links are on the organiser's official site. Use that page as your reference rather than fan reposts.
 
 Paris concert tickets usually come in two broad types:
 
@@ -82,7 +84,7 @@ Standing fans at K-pop shows in Paris often queue for hours before doors to get 
 What attendees typically sort out on the day:
 
 - **Merch**: the stand usually opens before doors, and its line can rival the entry queue
-- **Security**: Paris venues search bags under France's Vigipirate security plan, so a small bag gets through fastest
+- **Security**: Le Bataclan prohibits bags and suitcases larger than 25 litres and does not allow re-entry once you leave
 - **Cameras**: professional cameras with detachable lenses are routinely turned away, while phones are the norm
 - **Lightstick**: the official EVNNE lightstick is what fills the hall, and sometimes it syncs with the show's lighting
 

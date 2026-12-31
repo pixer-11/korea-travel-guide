@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: colmar-parc-du-champ-de-mars
-srcHash: 'b34acb9b38ab'
+srcHash: 'b2eef2203ee6'
 title: 'Parque del Champ de Mars: guía de viaje de Colmar (4,5★)'
-description: 'El Parque del Champ de Mars es el principal espacio verde de Colmar, situado a pocos minutos a pie al este del Casco Antiguo, en la Avenue de la République, y abierto las 24 horas. 4,5★ (7.450 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Parque del Champ de Mars es el principal espacio verde de Colmar, situado a pocos minutos a pie al este del Casco Antiguo, en la Avenue de la République, y abierto las 24 horas. El momento más tranquilo es por la mañana entre semana, de 7 a 8h (de 7 a 9h los fines de semana); conviene evitar la afluencia que se acumula de mediodía a las 21h los días de fin de semana. Calcule entre 30 y 60 minutos para el paseo, más tiempo si va con niños que quieran usar el parque infantil.
+description: 'El Parque del Champ de Mars es el principal espacio verde de Colmar, situado a un corto paseo al suroeste del Casco Antiguo, en la Avenue de la République, y abierto las 24 horas. 4,5★ (7.450 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Parque del Champ de Mars es el principal espacio verde de Colmar, situado a un corto paseo al suroeste del Casco Antiguo, en la Avenue de la République, y abierto las 24 horas. El momento más tranquilo es por la mañana entre semana, de 7 a 8h (de 7 a 9h los fines de semana); conviene evitar la afluencia que se acumula de mediodía a las 21h los días de fin de semana. Calcule entre 30 y 60 minutos para el paseo, más tiempo si va con niños que quieran usar el parque infantil.
 faq:
   - q: ¿Cómo se llega al Parque del Champ de Mars desde el centro de Colmar?
-    a: Caminando hacia el este desde el Casco Antiguo por la Avenue de la République se tardan unos 10-15 minutos; no hace falta autobús ni entrada.
+    a: Desde el Casco Antiguo son unos 10-15 minutos a pie hacia el suroeste por la Avenue de la République, sin necesidad de autobús ni entrada.
   - q: ¿Cuál es el horario de apertura?
     a: El parque permanece abierto las 24 horas todos los días, por lo que no hay un horario concreto de apertura o cierre que tener en cuenta.
   - q: ¿Cuándo hay menos gente?
@@ -26,9 +26,9 @@ Aquí no se viene a ver un monumento concreto, sino a disfrutar del conjunto: ca
 
 ## Cómo llegar
 
-El parque se encuentra en la Avenue de la République, en el extremo oriental del centro de Colmar, a solo 10-15 minutos a pie del Casco Antiguo o del Koifhus. Desde la estación de tren la distancia es similar pero en dirección contraria, lo que convierte al parque en una parada natural dentro de un recorrido circular por la ciudad.
+El parque se encuentra en la Avenue de la République, al suroeste del Casco Antiguo, a solo 10-15 minutos a pie del Casco Antiguo o del Koifhus. Desde la estación de tren la distancia es similar pero en dirección contraria, lo que convierte al parque en una parada natural dentro de un recorrido circular por la ciudad.
 
-No tiene verja ni horario de cierre —permanece abierto las 24 horas todos los días—, así que sirve igual de bien como paseo para despejarse antes de que abran las tiendas que como lugar para relajarse después de cenar.
+No tiene verja ni horario de cierre. El parque permanece abierto las 24 horas todos los días, así que es ideal tanto para dar un paseo matutino antes de que abran las tiendas como para relajarse después de cenar.
 
 ## Qué ver y hacer
 
@@ -39,7 +39,7 @@ El trazado del parque invita a pasear sin prisas más que a seguir una lista de 
 - Un parque infantil, útil si se viaja con niños pequeños y se necesita un descanso de los adoquines
 - Una densa cubierta de árboles añejos que hace que el parque se note notablemente más fresco que las calles en las tardes calurosas del verano alsaciano
 
-Nada de esto exige demasiado tiempo —con 30 a 45 minutos se completa el recorrido—, pero la sombra y la tranquilidad invitan a quedarse más de lo previsto.
+Nada de esto exige demasiado tiempo. Calcule entre 30 y 45 minutos para dar la vuelta al parque, aunque la sombra y la tranquilidad invitan a quedarse más de lo previsto.
 
 ## Cuándo ir
 
@@ -53,7 +53,7 @@ La primavera y el verano traen el follaje más frondoso y el ambiente más anima
 
 Conviene tratar la franja de primera hora de la mañana como el mejor secreto práctico del parque, aunque el parque en sí no lo sea. Los vecinos que pasean al perro o van al trabajo suelen cruzarlo antes de las 8h, cuando la luz entre los árboles es más suave y los bancos están vacíos.
 
-No hay entrada que pagar ni nada que reservar —es un parque público, así que basta con entrar directamente—. No hay que esperar puestos de comida ni más instalaciones que el parque infantil; no es un destino con servicios, sino un lugar para desconectar entre visita y visita de los puntos turísticos donde todo el mundo hace cola.
+No hay entrada que pagar ni nada que reservar —es un parque público, así que basta con entrar directamente—. Además del parque infantil, está el histórico Carrousel 1900 y, justo al lado, Les Délices du Carrousel, donde se venden dulces. Cada uno tiene su propio horario de apertura.
 
 El error más habitual de los visitantes es tratarlo como una parada rápida para hacer fotos, encajada entre la Petite Venise y el Casco Antiguo a mediodía, para luego sorprenderse de que resulte abarrotado y poco memorable. Mejor dedicarle esa hora tranquila, o pasar al atardecer, cuando los turistas de un día ya se han dispersado y las estatuas reciben la última luz.
 

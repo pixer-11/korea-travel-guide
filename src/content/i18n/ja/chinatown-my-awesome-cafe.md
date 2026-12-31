@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: chinatown-my-awesome-cafe
-srcHash: '983ce23ae6c3'
+srcHash: '53b0968d383c'
 title: My Awesome Cafe:チャイナタウン旅行ガイド
 description: My Awesome Cafeは、チャイナタウン(Chinatown)の202 Telok Ayer Stにある評判の高い終日営業のカフェで、手作りサラダやサンドイッチ、充実したワインリストが楽しめます。
 quickAnswer: My Awesome Cafeは、チャイナタウン(Chinatown)の202 Telok Ayer Stにある評判の高い終日営業のカフェで、手作りサラダやサンドイッチ、そして充実したワインリストを、居心地の良いリノベーション済みショップハウスの空間で楽しめることで知られています。非常に人気があり(評価4.7、レビュー数はほぼ8,000件)、平日のランチとディナーの合間の時間帯に訪れるのがおすすめです。週末は待ち時間を覚悟しましょう。滞在時間の目安は1時間から90分ほどで、Telok Ayer Streetに並ぶ歴史ある寺院やAmoy Streetの屋台街を巡る散策と組み合わせるのがおすすめです。
@@ -26,7 +26,7 @@ Telok Ayer Streetは、チャイナタウンの中でもショップハウス建
 
 ## アクセス
 
-カフェの所在地は202 Telok Ayer St, Singapore 068639で、チャイナタウンのTelok Ayer保存地区内に位置しています。最寄りのMRT駅はTelok Ayer駅(ダウンタウン線/Downlow Line)で、徒歩約5分です。出口Aを出て、Telok Ayer Street沿いを北へ進み、左手に天福宮(Thian Hock Keng Temple)を見ながら歩きます。もしくは、反対方向からはTanjong Pagar駅(東西線/East-West Line)からAmoy Street経由で徒歩約10分です。どちらのルートも平坦で、道の一部はショップハウスの軒先が日陰を作ってくれるため、通常の日中の暑さでも歩きやすいでしょう。
+カフェの所在地は202 Telok Ayer St, Singapore 068639で、チャイナタウンのTelok Ayer保存地区内に位置しています。最寄りのMRT駅はTelok Ayer駅(ダウンタウン線/Downlow Line)で、徒歩約5分です。出口Aを出て、Telok Ayer Street沿いを南西へ進むと、途中で天福宮(Thian Hock Keng Temple)の前を通ります。もしくは、反対方向からはTanjong Pagar駅(東西線/East-West Line)からAmoy Street経由で徒歩約10分です。どちらのルートも平坦で、道の一部はショップハウスの軒先が日陰を作ってくれるため、通常の日中の暑さでも歩きやすいでしょう。
 
 Telok Ayer StreetとAmoy Street沿いの路上駐車はメーター制で台数も限られているため、特にオフィスワーカーで賑わうランチタイムには、電車で向かう方が確実です。
 

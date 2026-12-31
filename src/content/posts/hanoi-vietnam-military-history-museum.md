@@ -39,13 +39,7 @@ place:
 tags:
   - hanoi
   - museum
-quickAnswer: >-
-  The Vietnam Military History Museum sits on the new Km6+500 site out toward
-  Xuân Phương, west of the Old Quarter, and is open Tuesday, Wednesday,
-  Thursday, Saturday and Sunday from 8am to 4:30pm — closed Monday and Friday.
-  Budget two to three hours to cover the outdoor aircraft yard and the
-  multi-floor galleries inside. It's genuinely popular, so aim for a morning
-  slot right after opening to beat tour-bus crowds.
+quickAnswer: The Vietnam Military History Museum sits on the new Km6+500 site out toward Xuân Phương, west of the Old Quarter, and is open Tuesday, Wednesday, Thursday, Saturday and Sunday from 8am to 4:30pm — closed Monday and Friday. Budget two to three hours to cover the outdoor aircraft yard and the first-floor galleries inside. It's genuinely popular, so aim for a morning slot right after opening to beat tour-bus crowds.
 faq:
   - q: How do I get to the Vietnam Military History Museum from Hanoi's Old Quarter?
     a: It's about 30–40 minutes by taxi or Grab to the current site on CT03 in Xuân Phương, Nam Tu Liem. Tell the driver 'Bảo tàng Lịch sử Quân sự Việt Nam'. Note this is a different, newer location than the old Dien Bien Phu Street address.
@@ -54,12 +48,12 @@ faq:
   - q: How long should I plan to spend there?
     a: Two to three hours is realistic if you want to see both the outdoor aircraft and tank yard and the indoor galleries properly.
   - q: When is it least crowded?
-    a: Weekday mornings (Tuesday through Thursday, right at 8am opening) are noticeably quieter than weekends, which draw heavy domestic tour group and school traffic.
+    a: Weekday mornings (Tuesday through Thursday, right at the 8am opening) are noticeably quieter than weekends, which draw large domestic tour groups and school parties.
   - q: What's the museum best known for?
     a: Its outdoor collection of tanks, artillery and aircraft, including a MiG-21 and a striking pile of wreckage from downed French and American planes, alongside indoor galleries covering Vietnam's military history from ancient dynasties to the American War.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -70,7 +64,7 @@ You come for the scale of it. A MiG-21 fighter jet sits wingtip to wingtip with 
 
 ## Getting there
 
-The museum relocated a few years ago to a much larger site on CT03 in Xuân Phương, out past the Nam Tu Liem area, not the old Dien Bien Phu Street address many guidebooks still list. It's roughly 30–40 minutes by taxi or ride-hailing app from the Old Quarter, depending on traffic.
+The museum relocated a few years ago to a much larger site on CT03 in Xuân Phương, west of the Old Quarter. Avoid the old Dien Bien Phu Street address. It's roughly 30–40 minutes by taxi or ride-hailing app from the Old Quarter, depending on traffic.
 
 Grab or a metered taxi is the simplest route; drivers know it by its Vietnamese name, Bảo tàng Lịch sử Quân sự Việt Nam. Public bus routes do serve the area, but with a group, ride-hailing saves time and hassle.
 
@@ -78,12 +72,13 @@ Grab or a metered taxi is the simplest route; drivers know it by its Vietnamese 
 
 Start outside. The aircraft and armor collection is the museum's signature draw and photographs best in the soft light of early morning. Look for the Soviet-made tanks, anti-aircraft guns, and the dramatic tower of French and American aircraft debris.
 
-Inside, the galleries run chronologically across several floors:
+The 45-meter Victory Tower stands in the front courtyard.
+
+Inside, the main exhibition runs chronologically through six sections on the first floor. Highlights include the following.
 
 - Ancient and dynastic weaponry and tactics
 - The French Indochina War, including artifacts from Dien Bien Phu
 - The American War, with captured equipment and personal soldier items
-- A newer flag tower and observation area with sweeping views over the grounds
 
 Give yourself real time here. The building is large and the collection is denser than it looks from outside.
 
@@ -97,7 +92,7 @@ Hanoi's dry, cooler months from October to April make the outdoor half of the vi
 
 ## How to visit like a local
 
-This museum draws heavy visitor numbers now, so treat crowd management as part of your plan rather than an afterthought. Arrive right at 8am opening on a weekday (Tuesday, Wednesday or Thursday) to walk the outdoor yard before tour buses unload.
+This museum draws heavy visitor numbers now, so treat crowd management as part of your plan rather than an afterthought. Arrive right at the 8am opening on a weekday (Tuesday, Wednesday or Thursday) to walk the outdoor yard before tour buses unload.
 
 Tickets are sold at the gate; card and cash payment are both generally accepted, but carrying some Vietnamese dong as backup is sensible since card systems at government-run sites occasionally go down. Photography is welcome throughout, including with the aircraft, but avoid climbing on parked hardware.
 

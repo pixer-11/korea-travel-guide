@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phillip-island-superbike-world-championship-phillip-island
-srcHash: '826257912cbf'
+srcHash: 'fc61cd446af7'
 title: 'Mundial de Superbike en Phillip Island: fechas, entradas y circuito (Phillip Island)'
 description: Las fechas de la ronda de Phillip Island del Campeonato Mundial de Superbike son del 19 al 21 de febrero de 2027. Es la cita que abre la temporada del WorldSBK y su escenario es el circuito de Phillip Island (Phillip Island Grand Prix Circuit), en la costa sur de esta isla del estado de Victoria, en Australia.
 quickAnswer: Las fechas de la ronda de Phillip Island del Campeonato Mundial de Superbike son del 19 al 21 de febrero de 2027. Con ella arranca la temporada del WorldSBK, y su escenario es el circuito de Phillip Island (Phillip Island Grand Prix Circuit), en la costa sur de esta isla del estado de Victoria, en Australia. Desde Melbourne hay unas dos horas en coche hacia el sudeste, y para llegar se cruza el puente de San Remo. En su web oficial, el organizador publica las entradas, el horario de las sesiones y la información sobre el recinto.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al circuito de Phillip Island desde Melbourne?
     a: La mayoría de los aficionados va en coche. Son unos 140 km y unas dos horas de trayecto por la autopista M1 Monash Freeway y la Bass Highway, hasta cruzar por último el puente de San Remo. También existe una conexión de V/Line que combina tren y autocar entre Melbourne y Cowes. Desde allí, el circuito queda a poca distancia en coche, en Back Beach Road.
   - q: ¿Qué conviene llevar al circuito?
-    a: El tiempo que llega del estrecho de Bass cambia con rapidez. Por eso los habituales llevan protector solar y gorra, además de una prenda cortavientos e impermeable. Sobre los taludes de hierba se agradece una silla o una manta, y unos protectores auditivos resultan útiles, sobre todo para los niños.
+    a: El tiempo que llega del estrecho de Bass cambia con rapidez. Por eso los habituales llevan protector solar y gorra, además de una prenda cortavientos e impermeable. Sobre los taludes de hierba se agradece una silla o una manta, y unos protectores auditivos resultan útiles, sobre todo para los niños. Los menores de 18 años deben estar acompañados en todo momento por un adulto responsable.
   - q: ¿Cuáles son los mejores puntos para ver la carrera?
     a: Entre los lugares más apreciados están la curva Doohan (Doohan Corner), al final de la recta de Gardner, para ver las salidas; la horquilla Honda (Honda Hairpin), por sus frenadas y adelantamientos, y Lukey Heights, que ofrece una amplia vista del trazado. Muchos aficionados van cambiando de curva a lo largo del fin de semana.
   - q: ¿Qué más se puede hacer en Phillip Island durante el fin de semana de carreras?
@@ -28,9 +28,9 @@ La prueba atrae a aficionados al motor de toda Australia y de mucho más lejos, 
 
 ## Cómo llegar a la isla
 
-A Phillip Island solo se accede por un puente de carretera. Une San Remo con Newhaven, y por él pasan todos los coches, autocares y motos que se dirigen al circuito. Desde Melbourne, la ruta habitual sigue la autopista M1 Monash Freeway y continúa por la South Gippsland Highway y la Bass Highway, con unos 140 km en total.
+A Phillip Island solo se accede por un puente de carretera. Une San Remo con Newhaven, y por él pasan todos los coches, autocares y motos que llegan por carretera desde el continente. Desde Melbourne, la ruta habitual sigue la autopista M1 Monash Freeway y continúa por la South Gippsland Highway y la Bass Highway, con unos 140 km en total.
 
-El circuito se encuentra en Back Beach Road, a poca distancia en coche de Cowes, la principal localidad de la isla. Una parte enorme del público acude en su propia moto, así que la mañana de carrera la carretera va repleta de motocicletas. Quien no tenga coche dispone de una conexión de V/Line que combina tren y autocar entre Melbourne y Cowes. El último tramo hasta la pista se cubre en taxi o con una larga caminata.
+El circuito se encuentra en Back Beach Road, a poca distancia en coche de Cowes, la principal localidad de la isla. Una parte enorme del público acude en su propia moto, así que la mañana de carrera la carretera va repleta de motocicletas. Si viaja sin coche, tome la conexión de V/Line que combina tren y autocar entre Melbourne y Cowes. Desde allí, tome un taxi o haga el largo trayecto a pie hasta la pista.
 
 Al caer la tarde de los días de carrera, el tráfico se acumula en dirección al puente. Muchos aficionados optan por marcharse durante la última carrera de apoyo o por quedarse hasta que se disuelve la cola.
 
@@ -63,9 +63,9 @@ El viento también influye en la carrera. En las zonas rápidas, los pilotos tie
 
 El fin de semana sigue un ritmo bien marcado. El viernes suele estar dedicado a los entrenamientos: las gradas están más tranquilas y es cuando resulta más fácil desplazarse entre curvas. Lo importante llega el sábado y el domingo. Con el formato actual del campeonato, la clasificación (Superpole) determina la parrilla, y las carreras que dan puntos se reparten entre ambas jornadas. Los huecos se completan con categorías de apoyo como el WorldSSP.
 
-El horario completo, los tipos de entrada y los planos del recinto figuran en la web oficial del organizador. Es allí, y no en una guía, donde corresponde consultar las horas exactas de cada sesión y la distancia de las carreras.
+El horario completo, los tipos de entrada y los planos del recinto figuran en la web oficial del organizador. Para volver a entrar el mismo día, hay que mostrar el sello de reingreso y una entrada válida para ese día. Las horas exactas de cada sesión y la distancia de las carreras figuran en la web del organizador.
 
-Los aficionados que asisten los tres días suelen acampar. Los campings y parques de caravanas de la isla y de San Remo se llenan de público de las carreras, y muchos se instalan cerca del circuito para poder llegar a pie. Quienes vienen a pasar el día desde Melbourne suelen procurar haber cruzado el puente mucho antes de la primera sesión, porque la cola matinal no deja de crecer.
+Los aficionados que asisten los tres días suelen acampar. Quienes acampan en el circuito deben mostrar la pulsera cada vez que entran en la zona de acampada. Los campings y parques de caravanas de la isla y de San Remo se llenan de público de las carreras, y muchos aficionados acampan cerca del circuito para poder llegar a pie. Quienes vienen a pasar el día desde Melbourne suelen procurar haber cruzado el puente mucho antes de la primera sesión, porque la cola matinal no deja de crecer.
 
 En el circuito, como en el resto de Australia, casi todo se paga con tarjeta o con el móvil. En los puestos de comida no se espera propina. La mayoría lleva botellas de agua y algo de picar para las largas horas en los taludes. Merece la pena pasear por el paddock y las zonas para aficionados, y muchos espectadores dedican parte de alguna sesión más tranquila a curiosear el merchandising de los equipos o las exposiciones de motos en lugar de seguir cada vuelta.
 

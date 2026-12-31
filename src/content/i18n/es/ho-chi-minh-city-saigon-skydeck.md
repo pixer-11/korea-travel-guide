@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: ho-chi-minh-city-saigon-skydeck
-srcHash: 'd85728844681'
+srcHash: '10348af60929'
 title: 'Saigon Skydeck: Guía de viaje de Ciudad Ho Chi Minh (4,4★)'
 description: 'El Saigon Skydeck ocupa el piso 49 de la Torre Financiera Bitexco, en 36 Hồ Tùng Mậu, abierto todos los días de 9:30 a 21:30. 4,4★ (12.769 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Saigon Skydeck ocupa el piso 49 de la Torre Financiera Bitexco, en 36 Hồ Tùng Mậu, y abre todos los días de 9:30 a 21:30. Conviene ir un día de semana entre las 10:00 y las 15:00 para evitar las multitudes, o llegar justo a la apertura, cuando la luz es más limpia y los cristales están casi vacíos de gente. Calcule una hora, o más si se queda un rato en el nivel del Café Bar Chill Skybar.
+quickAnswer: El Saigon Skydeck ocupa el piso 49 de la Torre Financiera Bitexco, en 36 Hồ Tùng Mậu, y abre todos los días de 9:30 a 21:30. Conviene ir un día de semana entre las 10:00 y las 15:00 para evitar las multitudes, o llegar justo a la apertura, cuando la luz es más limpia y los cristales están casi vacíos de gente. Calcule alrededor de una hora, o más si se queda un rato en alguno de los locales de EON de los pisos superiores.
 faq:
   - q: ¿Cuál es el horario del Saigon Skydeck?
-    a: Abre todos los días de la semana de 9:30 a 21:30, sin ningún día de cierre semanal indicado.
+    a: Abre todos los días de la semana de 9:30 a 21:30. El último acceso es alrededor de las 20:45.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los días de semana entre las 10:00 y las 15:00 son la franja más tranquila; los fines de semana, solo el tramo de 10:00 a 11:00 está tranquilo antes de que empiecen a llegar las multitudes.
   - q: ¿Qué horario conviene evitar?
     a: 'Evite las tardes-noches de fin de semana entre las 17:00 y las 21:00: es el momento de mayor afluencia, cuando coinciden quienes buscan el atardecer y quienes llegan después de cenar.'
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Entre 45 minutos y una hora bastan para recorrer todos los ventanales; añada tiempo extra si piensa parar en el Skybar, un piso más arriba.
+    a: Entre 45 minutos y una hora bastan para recorrer todos los ventanales. Añada tiempo extra si piensa parar en alguno de los locales de EON de los pisos superiores.
   - q: ¿Cómo se llega a la Torre Financiera Bitexco?
     a: Está muy céntrica, en 36 Hồ Tùng Mậu, en el Distrito 1, a 5-10 minutos a pie de la Ópera de Saigón y de la calle peatonal Nguyễn Huệ, con parada de Grab y taxis justo en la entrada.
 ---
@@ -28,9 +28,9 @@ Los ventanales van del suelo al techo y recorren todo el perímetro, así que en
 
 Al anochecer la ciudad cambia por completo. Los faros de las motocicletas forman ríos de luz a lo largo de Nguyễn Huệ y Lê Lợi, mientras la propia torre empieza a brillar contra la oscuridad.
 
-- Telescopios (de moneda) para ver de cerca el río y la península de Thu Thiêm
+- Binoculares de uso gratuito para ver de cerca el río y la península de Thu Thiêm
 - Un pequeño rincón de fotos y recuerdos cerca de la entrada
-- El Café Bar Chill Skybar, un piso más arriba, para quienes quieran prolongar la visita con una copa
+- Los locales de EON en los pisos 50, 51 y 52, para quienes quieran prolongar la visita con una copa
 
 ## Cómo llegar
 
@@ -40,7 +40,7 @@ Los taxis y las aplicaciones de transporte como Grab dejan a los pasajeros justo
 
 ## Cuándo ir
 
-La plataforma abre todos los días de 9:30 a 21:30, así que hay flexibilidad para encajarla dentro de un día completo de turismo. Las tardes de los días de semana entre las 10:00 y las 15:00 suelen ser el momento más tranquilo.
+La plataforma abre todos los días de 9:30 a 21:30, así que hay flexibilidad para encajarla dentro de un día completo de turismo. El último acceso es alrededor de las 20:45. Entre semana, la franja de las 10:00 a las 15:00 suele ser la más tranquila.
 
 Los fines de semana son más complicados: incluso la franja tranquila es corta, así que se llena rápido. Si es posible, conviene evitar por completo las tardes-noches de fin de semana entre las 17:00 y las 21:00, que es cuando la plataforma se llena más deprisa, ya que todos buscan la misma transición del atardecer a la noche.
 

@@ -116,7 +116,7 @@ Ocean Park is a major draw for both Hong Kong families and visitors, so beating 
 - **Arrive at opening.** The gates open at 10:00 AM sharp. Being there five minutes early gets you onto the cable car before the first wave forms.
 - **Go up, then down.** Take the cable car to the Summit first thing, tackle Hair Raiser before the queue builds, then work your way back down via the Ocean Express in the afternoon.
 - **Pay by card or mobile.** Octopus cards and major mobile wallets are widely accepted at food stalls and shops inside the park, so there's little need to carry much cash.
-- **Beat the queues at the giant panda exhibits.** Pandas are calmest and least visited right after opening or in the last hour before close.
+- **Beat the queues at the giant panda exhibits.** The exhibits are least visited right after opening. The panda twins at Giant Panda Adventure can be seen from 10am to 4:30pm.
 - **Eat outside peak lunch hours.** Aim for an earlier or later lunch to avoid the midday rush inside the park.
 - **The rookie mistake**: trying to do both levels via the same connector both ways. Locals loop it (cable car up, funicular down (or vice versa)), so you're not backtracking through the same queue twice.
 

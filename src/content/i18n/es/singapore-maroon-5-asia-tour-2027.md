@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-maroon-5-asia-tour-2027
-srcHash: '059a80524549'
+srcHash: 'af2c38a8a2df'
 title: 'Gira asiática de Maroon 5 en 2027: fecha, entradas y recinto en Singapur'
 description: La fecha de Maroon 5 en Singapur dentro de su gira asiática de 2027 es el 12 de febrero de 2027, en el National Stadium de Kallang. Las entradas se venden en Ticketmaster.sg y solo en formato móvil.
 quickAnswer: La fecha de Maroon 5 en Singapur dentro de su gira asiática de 2027 es el 12 de febrero de 2027, en el National Stadium de Kallang. Las entradas se venden en Ticketmaster.sg y solo en formato móvil. Tanto en las preventas como en la venta general, cada transacción admite un máximo de 6 entradas, que se abren en el navegador web del teléfono. El estadio pertenece al Singapore Sports Hub y tiene acceso por la estación de MRT Stadium, en la línea Circle (Circle Line).
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde toca Maroon 5 en Singapur en 2027?
     a: La fecha de Singapur es el 12 de febrero de 2027 y el recinto es el National Stadium, situado en el Singapore Sports Hub de Kallang.
   - q: ¿Cómo funcionan las entradas para Maroon 5 en Singapur?
-    a: Las entradas son exclusivamente móviles y se abren en el navegador web del teléfono a través de Ticketmaster.sg. Cada transacción tiene un límite de 6 entradas, tanto en las preventas como en la venta general. En la página oficial de venta de ticketmaster.sg figuran el plano de asientos, las categorías y los precios.
+    a: Las entradas son exclusivamente móviles y se abren en el navegador web del teléfono a través de Ticketmaster.sg. Cada transacción tiene un límite de 6 entradas, tanto en las preventas como en la venta general. Los menores de 6 años no pueden entrar. En la página oficial de venta de ticketmaster.sg figuran el plano de asientos, las categorías y los precios.
   - q: ¿Cuál es la mejor forma de llegar al National Stadium?
     a: El MRT. La estación Stadium, de la línea Circle, da servicio directo al Sports Hub, y la estación Kallang, de la línea East-West, también queda cerca. En la web del Sports Hub aparecen los itinerarios a pie desde cada estación. Al terminar el concierto, muchos asistentes se dirigen a Mountbatten o a Kallang para evitar las colas más largas de la estación Stadium.
   - q: ¿Qué ropa conviene llevar a un concierto en Singapur en febrero?
@@ -51,7 +51,7 @@ Los taxis y los vehículos de VTC dejan a los pasajeros en los alrededores del r
 
 ## Así se vive una noche de concierto en Kallang
 
-Las noches de concierto siguen aquí una pauta muy definida. El público suele llegar bastante antes de la apertura de puertas y cena en el propio recinto, y las colas de acceso se mantienen ordenadas. En la entrada todo el mundo saca el teléfono, así que la gente procura llevarlo cargado para que la entrada se abra con rapidez.
+Las noches de concierto siguen aquí una pauta muy definida. El público suele llegar bastante antes de la apertura de puertas y cena en el propio recinto, y las colas de acceso se mantienen ordenadas. En la entrada todo el mundo saca el teléfono, así que la gente procura llevarlo cargado y tener la entrada lista para abrirla con rapidez. Se prohíben los bolsos de más de 35 × 20 × 30 cm y hay restricciones para volver a entrar al recinto.
 
 Algunas costumbres locales facilitan la velada:
 

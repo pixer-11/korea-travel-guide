@@ -1,6 +1,6 @@
 ---
 title: 'Mehtab Bagh: Agra Travel Guide (4.2★)'
-description: Mehtab Bagh is a riverside Mughal garden on the Yamuna's opposite bank from the Taj Mahal in Agra, open daily 6am–6pm, and it's the spot for the classic straight-on Taj view at sunrise or sunset. 4.2★ (7,382 reviews). What visitors say, hours, and tips.
+description: Mehtab Bagh is a riverside Mughal garden opposite the Taj Mahal across the Yamuna in Agra, open daily from sunrise to sunset, and it's the spot for the classic straight-on Taj view at sunrise or sunset. 4.2★ (7,382 reviews). What visitors say, hours, and tips.
 country: India
 region: Agra
 category: attraction
@@ -23,56 +23,33 @@ gallery:
 place:
   id: ChIJLVpWKd5wdDkRfKYlTOV-x5w
   name: Mehtab Bagh
-  address: 'Nagla Devjit, Agra, Uttar Pradesh 282006, India'
+  address: Nagla Devjit, Agra, Uttar Pradesh 282006, India
   rating: 4.2
   userRatingsTotal: 7382
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11297137713572324988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11297137713572324988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 27.1800118
   lng: 78.040887
   phone: +91 89388 55159
-  openingHours:
-    - 'Monday: 6:00 AM – 6:00 PM'
-    - 'Tuesday: 6:00 AM – 6:00 PM'
-    - 'Wednesday: 6:00 AM – 6:00 PM'
-    - 'Thursday: 6:00 AM – 6:00 PM'
-    - 'Friday: 6:00 AM – 6:00 PM'
-    - 'Saturday: 6:00 AM – 6:00 PM'
-    - 'Sunday: 6:00 AM – 6:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - agra
   - park
-quickAnswer: >-
-  Mehtab Bagh is a riverside Mughal garden on the Yamuna's opposite bank from
-  the Taj Mahal in Agra, open daily 6am–6pm, and it's the spot for the classic
-  straight-on Taj view at sunrise or sunset. It's a well-visited site now, not a
-  secret, so arrive near opening to beat tour groups. Expect an hour on-site,
-  plus time for photos.
+quickAnswer: Mehtab Bagh is a riverside Mughal garden opposite the Taj Mahal across the Yamuna in Agra, open daily from sunrise to sunset, and it's the spot for the classic straight-on Taj view at sunrise or sunset. It's a well-visited site now, not a secret, so arrive near opening to beat tour groups. Expect an hour on-site, plus time for photos.
 faq:
   - q: What's the best time to visit Mehtab Bagh?
-    a: >-
-      Sunrise, right at the 6am opening, for the clearest air and the classic
-      mirrored Taj Mahal view before tour groups arrive.
+    a: Go at sunrise for the clearest air and the classic mirrored Taj Mahal view before tour groups arrive. The garden opens daily at sunrise and closes at sunset, so the times change with the season.
   - q: How do I get to Mehtab Bagh from the Taj Mahal?
-    a: >-
-      It's on the opposite riverbank; there's no direct bridge, so it's about a
-      20-minute drive or auto-rickshaw ride around the Yamuna.
+    a: It's on the opposite riverbank; there's no direct bridge, so it's about a 20-minute drive or auto-rickshaw ride around the Yamuna.
   - q: Is the Mehtab Bagh ticket included with the Taj Mahal ticket?
-    a: >-
-      No, it's a separate entry ticket purchased at the Mehtab Bagh gate, with a
-      higher rate typically charged to foreign visitors.
+    a: No, it's a separate entry ticket purchased at the Mehtab Bagh gate, with a higher rate typically charged to foreign visitors.
   - q: How long should I plan for the visit?
-    a: >-
-      About 45 minutes to an hour; the garden is compact and most visitors spend
-      the time photographing the Taj view.
+    a: About 45 minutes to an hour; the garden is compact and most visitors spend the time photographing the Taj view.
   - q: What else is nearby?
-    a: >-
-      Itmad-ud-Daulah's Tomb (the Baby Taj) is a short drive further along the
-      eastern riverbank and pairs well as a single morning outing.
+    a: Itmad-ud-Daulah's Tomb (the Baby Taj) is a short drive further along the eastern riverbank and pairs well as a single morning outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-31'
 ---
 
 ## What you're actually looking at
@@ -85,7 +62,7 @@ What remains is a grid of walking paths, an octagonal pool, and low brick founda
 
 The garden sits in Nagla Devjit, on the eastern bank, roughly a 20-minute drive or auto-rickshaw ride around the river from the Taj's main entrance. There's no direct bridge crossing nearby, so budget time for the loop.
 
-- Open daily, 6am to 6pm
+- Open daily from sunrise to sunset
 - Entry ticket is separate from the Taj Mahal ticket; buy it at the gate
 - Carry ID; foreign nationals typically pay a higher rate than domestic visitors
 - No security queues like the Taj; expect a quick bag check
@@ -98,4 +75,4 @@ Walk the central path toward the river and the Taj rises framed by the garden's 
 
 ## Timing your visit around the crowds
 
-This garden shows up on every serious Agra photography itinerary now, so it draws real crowds, particularly at sunrise. Getting to the gate at opening, 6am, beats the bulk of tour buses that arrive after breakfast. Weekday mornings run noticeably calmer than weekends. Bring small notes for the entry fee since gate staff often can't break large bills. Pair the visit with Itmad-ud-Daulah's Tomb, sometimes called the Baby Taj, a short drive further along the eastern bank, to make a full riverside morning of it without doubling back through central Agra traffic.
+This garden shows up on every serious Agra photography itinerary now, so it draws real crowds, particularly at sunrise. Getting to the gate at sunrise beats the bulk of tour buses that arrive after breakfast. Weekday mornings run noticeably calmer than weekends. Bring small notes for the entry fee since gate staff often can't break large bills. Pair the visit with Itmad-ud-Daulah's Tomb, sometimes called the Baby Taj, a short drive further along the eastern bank, to make a full riverside morning of it without doubling back through central Agra traffic.

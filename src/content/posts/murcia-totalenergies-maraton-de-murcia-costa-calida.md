@@ -30,7 +30,7 @@ faq:
   - q: Where does the race start?
     a: Both distances start on Paseo del Teniente Flomesta (Avenida Teniente Flomesta), the riverside promenade on the north bank of the Segura. It's beside the Ayuntamiento and the Glorieta de España in central Murcia.
   - q: How do runners register, and what does it cost?
-    a: The race entry is the ticket. The organiser publishes registration, entry fees, start times and bib collection details on the race's official site.
+    a: The race entry is the ticket. Registration is in advance through an official channel, with no race-day registration. Runners in both distances must be at least 18 on race day.
   - q: Do spectators need tickets?
     a: No. Spectators watch from the pavements along the course. The Glorieta de España and the riverbank near the Puente Viejo are popular spots near the start.
   - q: How do I get to the start from Murcia's train station?
@@ -39,7 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://inscripciones.chiplevante.com/es/evento/totalenergies-maraton-murcia-costa-calida-2027/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A start line on the riverbank
@@ -57,7 +57,7 @@ The 14th edition is on **Sunday, February 7, 2027**. It has two distances, both 
 
 TotalEnergies is the title sponsor, and Costa Cálida is the name the Región de Murcia gives its Mediterranean coastline. The race carries the region's branding as well as the city's.
 
-For runners, the "ticket" is a race entry, called an *inscripción*. The organiser publishes registration, entry fees, start times, the course map and bib collection details on the race's official site. Start times and the course belong to this edition, so the official runner information is the only source this guide points to for them.
+For runners, the "ticket" is a race entry, called an *inscripción*. The organiser publishes registration details, the course map and bib collection arrangements on the race's official site. The 2027 regulations give a 9am start for both distances, while the course pages say 9:30am. Marathon bibs are normally collected before February 7, not on race day. Belongings for the marathon baggage service go in the supplied runner's bag.
 
 ## Getting to Teniente Flomesta
 
@@ -98,7 +98,7 @@ Look for these on counters around Plaza de las Flores and Plaza de Santo Domingo
 - **Pastel de carne**: a round, flaky meat pie with a domed puff-pastry lid, sold in bakeries all over the city
 - **Caballitos**: prawns fried in a light batter
 
-The Huerta de Murcia, the irrigated farmland around the city, supplies much of the vegetables. That's why so many local tapas are built on courgette, peppers and tomato rather than only on meat.
+The Huerta de Murcia, the irrigated farmland around the city, supplies many of the vegetables. That's why so many local tapas are built on courgette, peppers and tomato rather than only on meat.
 
 ## Making a weekend of it
 

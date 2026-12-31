@@ -1,6 +1,6 @@
 ---
 title: '128th Golden Dragon Parade (LA Chinatown Lunar New Year Parade): Dates, Tickets & Venue (Los Angeles)'
-description: The 128th Golden Dragon Parade (LA Chinatown Lunar New Year Parade) is on Saturday, February 13, 2027, from 1pm to 4pm along North Broadway in Los Angeles Chinatown.
+description: The 128th Golden Dragon Parade (LA Chinatown Lunar New Year Parade) is on Saturday, February 13, 2027, from 1pm to 4pm along Hill, Bernard and Broadway in Chinatown.
 country: United States
 region: Los Angeles
 category: event
@@ -28,12 +28,12 @@ gallery: []
 tags:
   - los angeles
   - event
-quickAnswer: The 128th Golden Dragon Parade (LA Chinatown Lunar New Year Parade) is on Saturday, February 13, 2027, from 1pm to 4pm along North Broadway in Los Angeles Chinatown. The Chinese Chamber of Commerce of Los Angeles hosts it. Most people watch from the sidewalk and come in on Metro to Chinatown station, because street parking in the neighbourhood fills up on parade day.
+quickAnswer: The 128th Golden Dragon Parade (LA Chinatown Lunar New Year Parade) is on Saturday, February 13, 2027, from 1pm to 4pm along Hill, Bernard and Broadway in Chinatown. The Chinese Chamber of Commerce of Los Angeles hosts it. Most people watch from the sidewalk and come in on Metro to Chinatown station, because street parking in the neighbourhood fills up on parade day.
 faq:
   - q: When is the 128th Golden Dragon Parade?
     a: The date is Saturday, February 13, 2027, from 1pm to 4pm. That is one week after Lunar New Year on February 6, 2027.
   - q: Where does the parade go?
-    a: The route is North Broadway in Los Angeles Chinatown. The street is closed to traffic for the afternoon, and spectators line the sidewalks on both sides.
+    a: The parade starts at Hill and Temple, follows Hill Street to Bernard and turns right onto Bernard, then right onto North Broadway back to Temple. Broadway is closed to traffic for the afternoon, and spectators line the sidewalks on both sides.
   - q: Do I need a ticket?
     a: No. You need no ticket to watch from the sidewalk along North Broadway. Grandstand seating has been offered in past years through the host, the Chinese Chamber of Commerce of Los Angeles, which publishes the details and prices.
   - q: What's the easiest way to get there?
@@ -42,11 +42,12 @@ faq:
     a: Central Plaza, Thien Hau Temple, Olvera Street and El Pueblo, Philippe the Original and Los Angeles State Historic Park are all within a short walk of the route.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Date, time and route
 
-The date is Saturday, February 13, 2027. The parade runs from 1pm to 4pm along North Broadway, the main commercial street of Los Angeles Chinatown. It falls one week after Lunar New Year itself, which is February 6, 2027, the start of the Year of the Goat.
+The date is Saturday, February 13, 2027. The parade runs from 1pm to 4pm, starting at Hill and Temple, following Hill Street to Bernard and returning via Bernard and North Broadway to Temple. It falls one week after Lunar New Year itself, which is February 6, 2027, the start of the Year of the Goat.
 
 The Chinese Chamber of Commerce of Los Angeles hosts the event. This year is the 128th edition, which puts it among the longest-running Lunar New Year celebrations in the United States.
 
@@ -70,7 +71,7 @@ Most parade-goers come by train. Metro's Chinatown station sits on the light rai
 
 Union Station is also walkable. It takes roughly 15 minutes on foot past Olvera Street and El Pueblo de Los Angeles, which works well if you arrive by Metrolink, Amtrak or the B and D subway lines.
 
-Driving is the hard option. Broadway is closed, the side streets are narrow, and the neighbourhood's paid lots fill up with parade traffic. Rideshare drop-offs usually happen on Hill Street or Alameda Street rather than Broadway itself.
+Driving is the hard option. Broadway is closed, the side streets are narrow, and the neighbourhood's paid lots fill up with parade traffic. Hill Street between Ord and Temple is closed from 10am to 4pm, which rules out rideshare drop-offs there. The Hill Street entrance and exit for the 110 freeway are closed from 10:30am to 5pm.
 
 ## Seats, tickets and what's free
 

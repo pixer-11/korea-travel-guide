@@ -20,29 +20,31 @@ heroImage:
 place:
   id: ChIJe8P5p_LqcTURrVA5YOtPKRk
   name: Juknokwon
-  address: '119 Jungnogwon-ro, Damyang-eup, Damyang, Jeollanam-do, South Korea'
+  address: 119 Jungnogwon-ro, Damyang-eup, Damyang, Jeollanam-do, South Korea
   rating: 4.4
   userRatingsTotal: 11299
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1813068197343613101&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1813068197343613101&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.3266303
   lng: 126.9853868
   phone: +82 61-380-2680
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [9, 10, 17]
-    weekendQuiet: [9]
-    weekendBusy: [11, 12, 13, 14, 15, 16]
-    venueId: 'ven_6b524b50744f593541567252555463714c5f70355038654a496843'
+    weekdayQuiet:
+      - 9
+      - 10
+      - 17
+    weekendQuiet:
+      - 9
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+    venueId: ven_6b524b50744f593541567252555463714c5f70355038654a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - damyang
   - top attraction
@@ -61,16 +63,16 @@ faq:
   - q: When is the best time to visit to avoid crowds?
     a: Weekday mornings shortly after opening are calmest, before tour buses from Gwangju and Suncheon arrive; weekend afternoons see the heaviest foot traffic near the main entrance.
   - q: Is there a night walk?
-    a: Parts of the park have lights strung through the bamboo for evening walks, but this isn't guaranteed to run year-round. Confirm current hours and whether the light-up is active before planning around it.
+    a: Parts of the park have lights strung through the bamboo for evening walks, but this isn't guaranteed to run year-round. From March to October the park opens from 9am to 7pm, with last entry at 6pm. From November to February it opens from 9am to 6pm, with last entry at 5:30pm. Confirm whether the light-up is running before planning around it.
   - q: What else is nearby?
     a: The Korean Traditional Garden and Metasequoia-lined road sit right next to Juknokwon, and Gwanbangjerim forest walk plus Damyang's bamboo craft museum and tteokgalbi restaurant street are all within easy reach in Damyang-eup.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
-You step through the entrance gate and the temperature drops before you've walked ten meters (that's the bamboo doing its work, filtering the Jeolla sunlight into a shifting green-gold haze). Juknokwon isn't a single grove; it's a 31-hectare park stitched together from eight named paths (Unhyang-gil, Sasibudae-gil, Jeongsimpumseong-gil among them) that thread through stands of moso bamboo so dense the culms creak and knock together overhead when the wind picks up.
+You step through the entrance gate and the temperature drops before you've walked ten meters (that's the bamboo doing its work, filtering the Jeolla sunlight into a shifting green-gold haze). Juknokwon is a 31-hectare park with eight named paths, including Unsudaetong-gil, Jukmagou-gil and the Philosopher's Path. They thread through stands of moso bamboo so dense the culms creak and knock together overhead when the wind picks up.
 
 This is the reason Damyang calls itself Korea's bamboo capital, and Juknokwon is the place that claim is built on.
 
@@ -86,9 +88,9 @@ Several sections have hanging lights strung between the stalks for night walks, 
 
 ## When to go
 
-With over 11,000 reviews and a 4.4 rating, Juknokwon is firmly on the itinerary for domestic and international visitors alike. This is not an undiscovered corner of Korea, and you should plan around the crowds rather than expect to avoid them entirely. Late spring and early autumn bring the most comfortable walking temperatures; midsummer is humid and buggy under the canopy, while a light snow dusting in winter (rare but not unheard of) turns the paths almost monochrome.
+Juknokwon is popular with domestic and international visitors alike. This is not an undiscovered corner of Korea, and you should plan around the crowds rather than expect to avoid them entirely. Late spring and early autumn bring the most comfortable walking temperatures; midsummer is humid and buggy under the canopy, while a light snow dusting in winter (rare but not unheard of) turns the paths almost monochrome.
 
-Weekday mornings, before the tour buses arrive from Gwangju and Suncheon, are consistently calmer than weekend afternoons, when the main entrance path can bottleneck.
+Weekday mornings, before the tour buses arrive from Gwangju and Suncheon, are consistently calmer than weekend afternoons, when the main entrance path can bottleneck. From March to October the park opens from 9am to 7pm, with last entry at 6pm. From November to February it opens from 9am to 6pm, with last entry at 5:30pm.
 
 ## How to visit like a local
 

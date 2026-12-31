@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: osaka-osaka-women-s-marathon
-srcHash: '9fcfc82f8f20'
+srcHash: '1b366272a5fc'
 title: 'Maratón Femenino de Osaka: fechas, entradas y sede (Osaka)'
 description: La fecha del Maratón Femenino de Osaka (Osaka Women's Marathon) en su edición de 2027 es el 31 de enero de 2027, en Osaka (Japón).
-quickAnswer: La fecha del Maratón Femenino de Osaka (Osaka Women's Marathon) en su edición de 2027 es el 31 de enero de 2027, en Osaka (Japón). Se trata de una carrera de ruta femenina de élite, por lo que la mayoría de los visitantes acude a verla desde la acera. Para presenciarla junto al recorrido no hace falta entrada. El público suele concentrarse cerca de la salida y la meta, situadas en el parque Nagai (Nagai Park), junto a la estación de Nagai de la línea Midosuji del Metro de Osaka.
+quickAnswer: El Maratón Femenino de Osaka (Osaka Women's Marathon) es el 31 de enero de 2027 en Osaka (Japón), con salida a las 12:15. Se trata de una carrera de ruta femenina de élite, por lo que la mayoría de los visitantes acude a verla desde la acera. Para presenciarla junto al recorrido no hace falta entrada. El público suele concentrarse cerca de la salida y la meta, situadas en el parque Nagai (Nagai Park), junto a la estación de Nagai de la línea Midosuji del Metro de Osaka.
 faq:
   - q: ¿Cuándo es el Maratón Femenino de Osaka 2027?
     a: La fecha de la edición de 2027 es el 31 de enero de 2027. La carrera se disputa en Osaka todos los años a finales de enero.
@@ -28,7 +28,7 @@ Finales de enero es la época más fría del año en Osaka. Precisamente por eso
 
 ## El parque Nagai y el recorrido
 
-La salida y la meta están en el estadio de atletismo del parque Nagai (Nagai Park), en el distrito de Higashisumiyoshi, al sur de Osaka. Entre ambos puntos, el trazado se adentra en la ciudad hacia el norte por grandes avenidas que permanecen cerradas al tráfico durante la mañana.
+La salida y la meta están en el estadio de atletismo del parque Nagai (Nagai Park), en el distrito de Higashisumiyoshi, al sur de Osaka. Entre ambos puntos, el trazado se adentra en la ciudad hacia el norte por grandes avenidas que se cierran al tráfico por tramos entre las 11:20 y las 15:40 aproximadamente. La salida es a las 12:15.
 
 Llegar a Nagai es sencillo:
 

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bologna-giardini-margherita
-srcHash: 'f6efa93d0572'
+srcHash: 'ea099d3bc610'
 title: 'Giardini Margherita: guía de viaje de Bolonia (4,6★)'
-description: 'Los Giardini Margherita son el parque público más grande de Bolonia, situado en el extremo sureste del centro de la ciudad, cerca de Porta Santo Stefano y Porta Castiglione. 4,6★ (18.078 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: Los Giardini Margherita son el parque público más grande de Bolonia, situado en el extremo sureste del centro de la ciudad, cerca de Porta Santo Stefano y Porta Castiglione.
 quickAnswer: Los Giardini Margherita son el parque público más grande de Bolonia y se extienden por el extremo sureste del centro de la ciudad, cerca de Porta Santo Stefano y Porta Castiglione. Permanecen abiertos las 24 horas todos los días, la entrada es gratuita y el momento de mayor afluencia es el fin de semana entre las 11:00 y las 21:00, así que si quiere tener el camino del lago para usted solo, vaya entre las 7:00 y las 8:00 un sábado o domingo. Lo que encontrará no es un monumento único que visitar, sino corredores, paseadores de perros, familias con niños en los parques infantiles y un lago rodeado de plátanos de sombra.
 faq:
   - q: ¿Dónde están los Giardini Margherita y cuál es el punto de referencia más cercano?
@@ -28,19 +28,19 @@ Las zonas de juego se concentran cerca de las entradas principales e incluyen co
 
 ## Cómo llegar y orientarse
 
-Las puertas principales dan a Viale Giovanni Gozzadini, a poca distancia a pie, hacia el sureste, de Porta Santo Stefano, una de las puertas medievales que aún se conservan en Bolonia. Desde Piazza Maggiore el trayecto es de unos 20 minutos a pie, en gran parte bajo los pórticos de Strada Maggiore y luego de Via Santo Stefano.
+Las puertas principales dan a Viale Giovanni Gozzadini, a un corto paseo al sureste de Porta Santo Stefano, una puerta monumental construida en 1843 en el lugar que ocupaba una puerta anterior. Desde Piazza Maggiore el trayecto es de unos 20 minutos a pie, en gran parte bajo los pórticos de Strada Maggiore y luego de Via Santo Stefano.
 
 Varios autobuses que circulan por Viale Panzacchi y Viale Gozzadini paran a pocos minutos de las puertas del parque; conviene comprobar las líneas vigentes antes de ir, ya que los números pueden cambiar. Bolonia no tiene metro, así que caminar o tomar el autobús son las opciones más prácticas.
 
-Una vez dentro, el parque cuenta con varias entradas con puertas repartidas por el perímetro, no solo una. Si se llega desde las iglesias de Santo Stefano o desde la zona universitaria, las entradas del noroeste son las más cercanas.
+Hay varias puertas repartidas por el perímetro del parque. Si se llega desde las iglesias de Santo Stefano o desde la zona universitaria, las entradas del noroeste son las más cercanas.
 
 ## Cuándo ir
 
-El parque nunca cierra: los siete días de la semana se puede acceder las 24 horas, por lo que no hay un horario de apertura que planificar. Aun así, que esté "abierto" no significa que esté iluminado o concurrido a las 3 de la madrugada, y la mayoría de los visitantes prefiere ir durante las horas de luz.
+El parque está abierto las 24 horas del día, los siete días de la semana. Aun así, que esté "abierto" no significa que esté iluminado o concurrido a las 3 de la madrugada, y la mayoría de los visitantes prefiere ir durante las horas de luz.
 
 Los fines de semana concentran la mayor afluencia, con un flujo constante de gente entre las 11:00 y las 21:00. En ese horario son habituales las mantas de pícnic, los partidos de fútbol improvisados y los bancos ocupados.
 
-Para disfrutar de una vuelta más tranquila alrededor del lago, lo mejor es ir temprano los fines de semana, entre las 7:00 y las 8:00, antes de que llegue la multitud. Las mañanas y primeras horas de la tarde entre semana también suelen ser más tranquilas, aunque no se dispone de datos específicos para esos días.
+Para disfrutar de una vuelta más tranquila alrededor del lago, lo mejor es ir temprano los fines de semana, entre las 7:00 y las 8:00, antes de que llegue la multitud. Las mañanas y primeras horas de la tarde entre semana también suelen ser más tranquilas.
 
 ## Cómo integrarse con los habituales
 

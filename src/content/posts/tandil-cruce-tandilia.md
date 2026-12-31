@@ -21,12 +21,12 @@ gallery: []
 tags:
   - tandil
   - event
-quickAnswer: Cruce Tandilia 2027, the XVII edition of this trail running event in Tandil, Buenos Aires Province, takes place from January 8 to 10, 2027. Its programme is the Tandil Vertical challenge plus 8km, 15km, 30km and 50km distances. Registration and the race schedule are published on crucetandilia.com.ar.
+quickAnswer: Cruce Tandilia 2027, the XVII edition of this trail running event in Tandil, Buenos Aires Province, takes place from January 8 to 10, 2027. The programme is the Tandil Vertical challenge on Friday, the 8km and 15km races on Saturday, and the 30km and 50km races in two stages on Saturday and Sunday. Registration and the race schedule are published on crucetandilia.com.ar.
 faq:
   - q: When is Cruce Tandilia 2027?
     a: The XVII edition runs from January 8 to 10, 2027, in Tandil, Buenos Aires Province, Argentina.
   - q: What distances does Cruce Tandilia offer?
-    a: The 2027 programme includes the Tandil Vertical challenge plus trail distances of 8km, 15km, 30km and 50km.
+    a: The trail distances are 8km, 15km, 30km and 50km. The two shorter races are on Saturday, January 9, and the 30km and 50km are split into two equal stages on Saturday and Sunday. The Tandil Vertical challenge on Friday, January 8 is only for runners entered in one of those distances.
   - q: Where do I register and see the race schedule?
     a: Registration, entry fees and the schedule are published on the official site, crucetandilia.com.ar, on its inscripciones (registration) page.
   - q: How do I get to Tandil from Buenos Aires?
@@ -35,7 +35,7 @@ faq:
     a: Popular stops include the Piedra Movediza replica, the lookout in Parque Independencia, Lago del Fuerte and Cerro El Centinela, plus a picada of local salami and cheese.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Kumbre
@@ -54,11 +54,11 @@ Cruce Tandilia 2027 is the event's XVII edition. Seventeen editions have built i
 
 The event runs from January 8 to January 10, 2027. Across those three days it offers five ways to race:
 
-- **Tandil Vertical**: a short, steep uphill challenge
-- **8km**: the entry-level trail distance
-- **15km**: a middle step into the sierras
-- **30km**: a long day over granite and grassland
-- **50km**: the ultra-length headline course
+- **Tandil Vertical**: a short, steep uphill challenge on Friday, January 8, only for runners entered in one of the distances below
+- **8km**: the entry-level trail distance, on Saturday, January 9
+- **15km**: a middle step into the sierras, also on Saturday
+- **30km**: two 15km stages over granite and grassland, on Saturday and Sunday
+- **50km**: the headline course, run as two 25km stages on Saturday and Sunday
 
 The organiser publishes the day-by-day schedule, start times and registration on its official site, crucetandilia.com.ar, where the *inscripciones* (registration) page lives. Entry fees appear there too.
 
@@ -66,7 +66,7 @@ The organiser publishes the day-by-day schedule, start times and registration on
 
 The sierras ring Tandil on its southern and western edges. Several of the town's hills sit only minutes from the centre, which makes it an unusually easy base for a mountain race.
 
-Start and finish points, race village details and course maps for each distance are posted on crucetandilia.com.ar. Expect a mix of dirt tracks, rocky ascents and open hillside. January falls in the southern-hemisphere summer, so long stretches of exposed granite can run hot by midday. Runners on the longer distances usually carry more water than they would on a shaded forest course.
+Start points and race village details are posted on crucetandilia.com.ar. Expect a mix of dirt tracks, rocky ascents and open hillside. January falls in the southern-hemisphere summer, so long stretches of exposed granite can run hot by midday. Runners on the longer distances usually carry more water than they would on a shaded forest course.
 
 ## Getting to Tandil
 
@@ -78,13 +78,13 @@ Within town, the centre is walkable and built around Plaza Independencia. Taxis 
 
 The town runs on Argentine hours. That shapes everything around the racing.
 
-- **Dinner is late.** Restaurants fill after 9pm, which matters if you want an early night before a dawn start. Runners often eat at their cabin or pick up food from a deli.
+- **Dinner is late.** Restaurants fill after 9pm, which matters if you want an early night before a race stage. Runners often eat at their cabin or pick up food from a deli.
 - **Shops pause in the afternoon.** Many smaller businesses close for a long midday break and reopen into the evening.
 - **Paying:** cash in pesos, bank transfers and the Mercado Pago app are all common; smaller shops do not always take foreign cards.
 - **Mate is shared.** If someone at the finish passes you the gourd, drink it all and hand it back. Say *gracias* only when you've had enough.
 - **Cheering:** spectators shout *¡Vamos!* and *¡Dale!* at every runner, not just the leaders.
 
-A little Spanish goes a long way at packet pickup. *Dorsal* is your bib number, *largada* is the start and *llegada* the finish.
+Packet pickup is at Posta Natural Resort, Bulewski 2550, and runners need a medical fitness certificate (*apto médico*) to get their bib. A little Spanish goes a long way there. *Dorsal* is your bib number, *largada* is the start and *llegada* the finish.
 
 ## Before and after the run
 

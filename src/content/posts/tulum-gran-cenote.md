@@ -1,6 +1,6 @@
 ---
 title: "Gran Cenote: Tulum Travel Guide (4.3★)"
-description: Gran Cenote sits about 4 km west of Tulum town on the Tulum–Cobá highway. 4.3★ (8,298 reviews). What visitors say, hours, and tips.
+description: Gran Cenote sits about 4 km north of Tulum on the Tulum–Cobá highway. 4.3★ (8,298 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Tulum"
 category: "hidden-gem"
@@ -32,44 +32,45 @@ place:
 tags:
   - "tulum"
   - "hidden gem"
-quickAnswer: "Gran Cenote sits about 4 km west of Tulum town on the Tulum–Cobá highway. It is a limestone cenote and cavern with snorkelling areas, equipment rentals and wooden boardwalks. Plan on one to two hours, arrive at opening to get ahead of the tour vans, and check the current hours and entry price at the gate or on the official listing before you go."
+quickAnswer: Gran Cenote sits about 4 km north of Tulum on the Tulum–Cobá highway. It is a limestone cenote and cavern with snorkelling areas, equipment rentals and wooden boardwalks. Plan on one to two hours, check the current opening hours before you go and arrive at opening to get ahead of the tour vans.
 faq:
-  - q: "How do I get to Gran Cenote from Tulum town?"
-    a: "It is about 4 km west of town on Highway 109, the Tulum–Cobá road. You can cycle there, take a taxi for about ten minutes, or catch a colectivo heading toward Cobá and ask to get off at Gran Cenote. There is parking at the entrance if you drive."
-  - q: "When is the best time to visit Gran Cenote?"
-    a: "Arrive at opening. Tour vans from Tulum, Playa del Carmen and Cancún usually turn up mid-morning, so getting there early gives you the calmest water and the clearest views into the cavern. Check the current opening hours before you go."
-  - q: "Can I wear sunscreen at Gran Cenote?"
-    a: "Not before you swim. You have to shower before entering, and sunscreen and insect repellent are generally not allowed in the water, because the cenote is part of the region's freshwater aquifer. Wear a rash guard for sun protection instead."
-  - q: "Do I need to bring my own snorkel gear?"
-    a: "No. Snorkel gear, life jackets and lockers are available to rent on site. Bring your own mask if you prefer one that fits well. Water shoes help on the wet limestone steps."
-  - q: "How long should I spend at Gran Cenote?"
-    a: "Plan on one to two hours. That leaves time to shower, swim the cavern between the two pools, and watch the turtles from the boardwalk. It pairs well with the Tulum ruins or the Cobá ruins on the same day."
+  - q: How do I get to Gran Cenote from Tulum town?
+    a: It is about 4 km north of town on Highway 109, the Tulum–Cobá road. You can cycle there, take a taxi for about ten minutes, or catch a colectivo heading toward Cobá and ask to get off at Gran Cenote. There is parking at the entrance if you drive.
+  - q: When is the best time to visit Gran Cenote?
+    a: Arrive at opening. Tour vans from Tulum, Playa del Carmen and Cancún usually turn up mid-morning, so getting there early gives you the calmest water and the clearest views into the cavern. Check the current opening hours before you go.
+  - q: Can I wear sunscreen at Gran Cenote?
+    a: Not before you swim. You have to shower before entering, and sunscreen and insect repellent are generally not allowed in the water, because the cenote is part of the region's freshwater aquifer. Wear a rash guard for sun protection instead.
+  - q: Do I need to bring my own snorkel gear?
+    a: No. Snorkel gear, life jackets and lockers are available to rent on site. Bring your own mask if you prefer one that fits well. Water shoes help on the wet limestone steps.
+  - q: How long should I spend at Gran Cenote?
+    a: Plan on one to two hours. That leaves time to shower, swim the cavern between the two pools, and watch the turtles from the boardwalk. It pairs well with the Tulum ruins or the Cobá ruins on the same day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A sinkhole with a staircase
 
 Wooden steps take you down into a split in the limestone. At the bottom, two open pools are joined by a low cavern, and the water is clear enough that you can see your feet against the pale rock several metres down. Boardwalks run around the rim of the pools. Swimmers float between the light at either end.
 
-This is one of the most-visited cenotes on the Riviera Maya. Its draw is that you can snorkel straight from a shallow ledge into a cave. Gran Cenote is an opening into Sac Actun, one of the longest known underwater cave systems in the world. Cave divers use it as an entry point, and snorkellers get to look into the start of that system.
+This is one of the most-visited cenotes on the Riviera Maya. Its draw is that you can snorkel straight from a shallow ledge into a cave. Gran Cenote is an opening into Sac Actun, one of the longest known underwater cave systems in the world. Gran Cenote has been closed to diving since 2017, but snorkellers get to look into the start of that system.
 
 ## Getting out of Tulum town
 
-The cenote is on Highway 109, the road from Tulum to Cobá, about 4 km west of the town centre. That distance makes it easy to reach by any of these:
+The cenote is on Highway 109, the road from Tulum to Cobá, about 4 km north of the town centre. That distance makes it easy to reach by any of these:
 
 - **Bicycle:** a flat ride out of town, and rentals are everywhere on Avenida Tulum. The shoulder is narrow in places, so ride early, before the traffic builds.
 - **Colectivo:** the shared vans heading toward Cobá pass the entrance. Tell the driver "Gran Cenote" and he will stop at the turn-off.
 - **Taxi:** about ten minutes from town. Agree the fare before you get in, because Tulum taxis do not use meters.
 - **Car:** there is parking at the entrance, just off the highway.
 
-Lots of people pair it with the Tulum ruins in the morning or with the Cobá ruins further up the same road. It also sits on the way to Cenote Calavera, a smaller sinkhole closer to town.
+Lots of people pair it with the Tulum ruins in the morning or with the Cobá ruins further up the same road. Cenote Calavera is a smaller sinkhole closer to town.
 
 ## Under the stalactites
 
 The swim-through is what sets this cenote apart. A short stretch of the cavern links the two pools, and the ceiling drops low enough that you notice it. Stalactites hang above the water, and stalagmites rise from the bottom. In some spots the two have joined into columns.
 
-Inside, the light turns blue-green, and you will often hear bats moving in the shadowed corners of the roof. Ropes mark the area where snorkellers may swim. Past them, the cave keeps going into flooded passages that are only for certified cave divers with a guide. Keep to the roped side. The darkness beyond is real cave, not scenery.
+Inside, the light turns blue-green, and you will often hear bats moving in the shadowed corners of the roof. Ropes mark the area where snorkellers may swim. Past them, the cave keeps going into flooded passages that are off limits even to certified cave divers with a guide. Keep to the roped side. The darkness beyond is real cave, not scenery.
 
 ## Turtles, fish and the boardwalk ledge
 

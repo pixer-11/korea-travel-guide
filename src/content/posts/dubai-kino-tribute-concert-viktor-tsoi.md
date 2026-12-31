@@ -83,7 +83,7 @@ A few things are typical of concerts at this venue:
 
 - **Security screening** at the entrance, with bag checks. Backpacks are banned, and other bags must be no larger than 30cm by 30cm. 
 - **Digital tickets** on phones are the norm, so attendees keep their battery charged for the gate.
-- **Children under 16** must be accompanied by an adult aged 18 or over.
+- **Children under 16** must be accompanied by an adult aged 18 or over. The standing floor, the Elevate area and the cocktail tables are for ages 21 and over only.
 - **Re-entry** is not allowed once you leave the arena.
 - **Card and phone payments** work at the food and drink counters. Dubai is a near-cashless city for this kind of spending.
 - **Dress** is casual. Black band T-shirts with Tsoi's face are the unofficial uniform.

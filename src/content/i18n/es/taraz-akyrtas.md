@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taraz-akyrtas
-srcHash: 'ed1417f20176'
+srcHash: 'adde66872a86'
 title: 'Akyrtas: guía de viaje de Taraz (4,6★)'
 description: En las estribaciones cercanas a Taraz, junto a la aldea de Akchulak (región de Zhambyl, Kazajistán), se alzan las ruinas de Akyrtas, un palacio medieval levantado con enormes bloques de arenisca roja. Tiene una valoración de 4,6★ en 171 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En las estribaciones de las afueras de Taraz, cerca de la aldea de Akchulak (región de Zhambyl, Kazajistán), se conservan las ruinas de Akyrtas, un complejo palaciego medieval construido con enormes bloques de arenisca roja. Lo más práctico es contratar en Taraz un coche con conductor para una excursión de media jornada. Conviene ir de día, ya que el horario cambia según la estación. Pese a figurar en la lista de la UNESCO, recibe pocos visitantes, así que no es raro tener los muros casi para usted solo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el horario de Akyrtas?
     a: La puerta abre durante las horas de luz, y el horario cambia según la estación. Antes de salir, consulte el de ese mes en la web de turismo de la región o pregunte a su conductor.
   - q: ¿Qué más se puede ver cerca de Akyrtas?
-    a: La visita se combina bien con Taraz, donde se encuentran los mausoleos de Aisha Bibi y Babaji Khatun, así como el antiguo asentamiento excavado en el centro de la ciudad.
+    a: Combine la visita con un recorrido por el antiguo asentamiento excavado en el centro de Taraz y una excursión a los mausoleos de Aisha Bibi y Babaji Khatun, en el pueblo de Aisha Bibi, a 18 km al oeste de Taraz.
 ---
 
 ## Piedra roja al pie de la cordillera de Kirguistán
@@ -41,9 +41,9 @@ Akyrtas se encuentra fuera de Taraz, cerca de Akchulak, y la forma más práctic
 
 El acceso se realiza por una puerta que abre en un horario diurno fijo, aunque este varía según la estación. Consulte antes de ir la web oficial de turismo de la región de Zhambyl o pregunte a su conductor. Calcule media jornada para la ida y la vuelta.
 
-La excursión puede completarse con un día en la propia Taraz, donde conviene visitar:
+La excursión puede completarse con un día en Taraz y sus alrededores, donde conviene visitar:
 
-- los mausoleos de Aisha Bibi y Babaji Khatun, con su decoración de ladrillo de terracota tallado
+- los mausoleos de Aisha Bibi y Babaji Khatun, con su decoración de ladrillo de terracota tallado, en el pueblo de Aisha Bibi, a 18 km al oeste de Taraz
 - el antiguo asentamiento excavado de Taraz, en el centro de la ciudad
 
 ## En la meseta, a la manera local

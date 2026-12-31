@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: goa-naval-aviation-museum
-srcHash: '78e8fa0b8c68'
+srcHash: '5d94966287f4'
 title: 'Museo de Aviación Naval: Guía de viaje de Goa (4.6★)'
 description: 'El Museo de Aviación Naval se encuentra en Bogmalo Road, cerca de Dabolim, a un breve trayecto del aeropuerto de Goa, y es el único museo de su tipo en Asia. 4.6★ (7,705 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Museo de Aviación Naval se encuentra en Bogmalo Road, cerca de Dabolim, a un breve trayecto del aeropuerto de Goa, y es el único museo de su tipo en Asia. Reserva entre 90 minutos y dos horas: un parque de aviones al aire libre con cazas y helicópteros retirados del servicio, además de una galería interior que recorre la historia de la aviación naval india desde 1947. Cierra los lunes, y los fines de semana se llena entre las 11am y las 5pm, así que lo ideal es ir un día de semana por la mañana, justo después de la apertura a las 9:30am.'
+quickAnswer: El Museo de Aviación Naval se encuentra en Bogmalo Road, cerca de Dabolim, a un breve trayecto del aeropuerto de Goa, y es el único museo de su tipo en Asia. Reserva entre 90 minutos y dos horas para recorrer el parque de aviones al aire libre, con cazas y helicópteros retirados del servicio, y la galería interior que repasa la historia de la aviación naval india desde 1951. Cierra los lunes, y los fines de semana se llena entre las 11am y las 5pm, así que lo ideal es ir un día de semana por la mañana, justo después de la apertura a las 9:30am.
 faq:
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Entre 90 minutos y dos horas alcanzan para recorrer con calma tanto el parque de aviones al aire libre como la galería interior.
@@ -36,7 +36,7 @@ La mayoría de los visitantes llega en taxi, en scooter alquilado o como parte d
 
 ## Qué hay dentro
 
-La galería interior es donde se despliega la historia. Fotografías, uniformes, instrumentos de cabina y maquetas a escala recorren la historia de la aviación naval india desde 1947, incluyendo su papel en la guerra de 1971.
+La galería interior es donde se despliega la historia. Fotografías, uniformes, instrumentos de cabina y maquetas a escala recorren la historia de la aviación naval india desde 1951, incluyendo su papel en la guerra de 1971.
 
 Afuera, el parque de aviones es el verdadero atractivo. Encontrarás:
 
@@ -60,12 +60,12 @@ Esta es una parada muy visitada y bien valorada dentro del circuito de Goa, no u
 
 - **Ve temprano en día de semana**: las mañanas justo después de la apertura a las 9:30am son tu mejor oportunidad de fotografiar los aviones sin gente alrededor.
 - **Evita el sábado y domingo de 11am a 5pm**: esa es la franja de mayor concurrencia prevista, cuando se juntan grupos turísticos y familias.
-- **Paga en la puerta**: consulte en el lugar las tarifas de entrada y las formas de pago vigentes antes de ir; lleve billetes pequeños por si acaso.
+- **Paga en la puerta**: consulta las formas de pago al llegar y lleva billetes pequeños por si acaso.
 - **Usa calzado cerrado**: el parque de aviones está al aire libre, sobre asfalto y grava, y hay que caminar bastante entre las exhibiciones.
 - **Pregunta por el acceso a las cabinas**: en algunos aviones se permite subir brevemente; el personal cercano puede indicarte cuáles ese día.
 - **Combínalo con la playa de Bogmalo**: los locales y quienes repiten la visita suelen combinar el museo con una tarde en la playa, que está a poca distancia, ya que el calor alcanza su punto máximo justo cuando el museo está más concurrido.
 
-El error más común de los turistas es tratarlo como una parada rápida de fotos de 20 minutos. Reserva los 90 minutos completos: la galería interior premia una lectura pausada, y pasar de largo significa perderse la mayor parte de la historia real.
+El error más común de los turistas es tratarlo como una parada rápida de fotos de 20 minutos. Reserva los 90 minutos completos. Vale la pena leer con calma los textos de la galería interior, y si pasas de largo te perderás la mayor parte de la historia que cuentan.
 
 ## Bueno saber antes de ir
 

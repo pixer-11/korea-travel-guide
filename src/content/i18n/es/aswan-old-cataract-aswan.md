@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-old-cataract-aswan
-srcHash: '96f7641a3180'
+srcHash: '9e0f06cb12de'
 title: 'Old Cataract: guía de viaje de Asuán (4.9★)'
 description: En el extremo sur de la Corniche de Asuán, sobre la calle Abtal Al Tahrir, se alza el Old Cataract, un palacio victoriano convertido en hotel cuya terraza mira de frente a la isla Elefantina, al otro lado del Nilo. Con 4.9★ (9,951 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el extremo sur de la Corniche de Asuán, sobre la calle Abtal Al Tahrir, se alza el Old Cataract, un palacio victoriano convertido en hotel cuya terraza mira de frente a la isla Elefantina, al otro lado del Nilo. Conviene reservar habitación o mesa en la terraza con mucha antelación y llegar a última hora de la tarde, cuando el sol se oculta tras las dunas de la orilla occidental.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay algún código de vestimenta?
     a: Para la terraza y los restaurantes, lo más seguro es un estilo arreglado pero informal. Evite la ropa de playa.
   - q: ¿Qué se puede visitar en los alrededores?
-    a: El Museo Nubio está a pocos minutos cuesta arriba. Desde la Corniche salen las barcas hacia la isla Elefantina y los paseos en faluca, y enfrente, en la orilla occidental, se encuentra el Mausoleo del Aga Khan. El templo de Filae queda a poca distancia en coche, hacia el sur.
+    a: El Museo Nubio está a pocos minutos cuesta arriba. Desde la Corniche salen las barcas hacia la isla Elefantina y los paseos en faluca, y enfrente, en la orilla occidental, se encuentra el Mausoleo del Aga Khan. Para llegar al templo de Filae, vaya en coche hacia el sur hasta Shellal y tome allí una lancha motora.
 ---
 
 ## Un palacio sobre la Primera Catarata
@@ -24,7 +24,7 @@ El nombre del hotel procede del río que corre a sus pies. En este punto, el Nil
 
 Se trata de un alargado edificio victoriano de color terracota, levantado sobre un promontorio rocoso. Desde su terraza, orientada al oeste, la vista pasa por encima de las falucas y alcanza la isla Elefantina y las dunas que hay detrás. Agatha Christie se alojó aquí y el hotel sale en *Muerte en el Nilo*, un vínculo literario que explica en buena medida la gran afluencia de visitantes.
 
-Hoy funciona como un hotel de lujo con todas las comodidades: cuatro restaurantes y bares, piscina, spa y gimnasio. En el Alto Egipto, pocos alojamientos acumulan tantas reseñas ni elogios tan constantes. Como no es ningún secreto, organice su visita contando con que habrá más gente.
+El hotel permanece abierto con capacidad reducida durante las obras de renovación de las alas Nile y Palace, y se puede comer en Al Saraya y The Terrace. La finalización de las obras está prevista para julio de 2027. Es un alojamiento popular en el Alto Egipto. Como no es ningún secreto, organice su visita contando con que habrá más gente.
 
 ## Cómo llegar a la calle Abtal Al Tahrir
 
@@ -32,7 +32,7 @@ El hotel se encuentra en el punto donde la Corniche gira hacia el sur, cerca del
 
 - **Desde la estación de Asuán:** hay unos 3km hacia el sur por la Corniche. Puede tomar un taxi para un trayecto corto o dar un largo paseo llano junto a los amarres de las falucas.
 - **Desde el Aeropuerto Internacional de Asuán:** son aproximadamente 25km en dirección suroeste por la carretera de la presa. Reserve un traslado o, si opta por un taxi, pacte la tarifa antes de subir.
-- **Desde el Museo Nubio:** basta con cruzar la calzada y subir la cuesta; en pocos minutos estará allí.
+- **Desde el Museo Nubio:** cruce la calzada y baje la cuesta. Son pocos minutos a pie.
 
 Los cruceros suelen atracar más al norte, a lo largo de la Corniche, así que desde el barco el trayecto hasta el hotel es corto.
 
@@ -44,9 +44,9 @@ La mayoría de quienes no se alojan en el hotel vienen por la terraza. Estas son
 - **Elija la última hora de la tarde.** Es cuando la orilla occidental se tiñe de dorado y regresan las falucas. Como todo el mundo quiere esa misma hora, reservar resulta imprescindible.
 - **Vístase a la altura de un gran hotel.** La opción más segura es el estilo arreglado pero informal. En los comedores desentonan los pantalones de playa y la ropa polvorienta de una jornada de templos.
 - **Pagos y propinas.** En el hotel se paga habitualmente con tarjeta. Lleve, no obstante, algunas libras egipcias en billetes pequeños para los mozos y los patrones de faluca, porque en todo Asuán se espera propina (el llamado *bakshish*).
-- **Precios:** figuran en las cartas y en la web oficial del hotel. Cuente con tarifas propias de un hotel de lujo.
+- **Precios:** figuran en las cartas y en la web oficial del hotel.
 
-Aquí no se indican horarios fijos para los restaurantes y la terraza, de modo que le recomendamos confirmarlos al hacer la reserva.
+The Terrace abre de 12:30 a 21:00 y sirve el té de la tarde de 16:00 a 18:30.
 
 ## Qué hay alrededor del hotel
 

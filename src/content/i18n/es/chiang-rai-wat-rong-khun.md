@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-rai-wat-rong-khun
-srcHash: 'b114b53e5127'
+srcHash: 'ce6f22abb380'
 title: 'Wat Rong Khun: guía de viaje de Chiang Rai'
 description: Wat Rong Khun, más conocido como el Templo Blanco, se encuentra a unos 13 km (20–25 minutos en coche) al sur del centro de Chiang Rai, en la carretera hacia Bangkok, y lo mejor es visitarlo justo a la apertura (alrededor de las 8am), antes de que lleguen los autobuses turísticos.
 quickAnswer: Wat Rong Khun, más conocido como el Templo Blanco, se encuentra a unos 13 km (20–25 minutos en coche) al sur del centro de Chiang Rai, en la carretera hacia Bangkok, y lo mejor es visitarlo justo a la apertura (alrededor de las 8am), antes de que lleguen los autobuses turísticos. Reserva entre 1 y 1.5 horas para cruzar el puente de espejos sobre el "Ciclo del Renacimiento", ver los murales del Ubosot y recorrer el pabellón dorado de los baños y la tienda de regalos. Se exige vestimenta modesta (hombros y rodillas cubiertos), y hay que tener en cuenta que sigue siendo un proyecto artístico activo y en evolución del artista Chalermchai Kositpipat, no una ruina antigua.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué vale la pena visitar Wat Rong Khun
 
-Wat Rong Khun, conocido universalmente como el Templo Blanco, es uno de los lugares religiosos más fotografiados de Tailandia y se cuenta constantemente entre las principales atracciones de Chiang Rai (4.6 estrellas en casi 25,000 reseñas). A diferencia de los templos centenarios de Chiang Mai o Ayutthaya, este es una obra de arte viva: el artista tailandés Chalermchai Kositpipat comenzó a reconstruir un templo local en ruinas en 1997, financiándolo íntegramente con recursos propios y donaciones, y la construcción continúa hasta hoy.
+Wat Rong Khun, conocido universalmente como el Templo Blanco, es uno de los lugares religiosos más fotografiados de Tailandia. A diferencia de los templos centenarios de Chiang Mai o Ayutthaya, este es una obra de arte viva: el artista tailandés Chalermchai Kositpipat comenzó a reconstruir un templo local en ruinas en 1997, financiándolo íntegramente con recursos propios y donaciones, y la construcción continúa hasta hoy.
 
 El yeso completamente blanco, incrustado con fragmentos de vidrio espejado, busca simbolizar la pureza de Buda, mientras que la superficie brillante representa la sabiduría iluminando el universo. Es realmente distinto a cualquier otro wat del país: una mezcla de santuario budista, instalación de arte surrealista y curiosidad de la cultura pop (busca las figuras de Predator, Kung Fu Panda y Superman incorporadas en los murales).
 
@@ -29,7 +29,7 @@ El yeso completamente blanco, incrustado con fragmentos de vidrio espejado, busc
 Wat Rong Khun está ubicado en el subdistrito de Pa O Don Chai, distrito de Mueang Chiang Rai, aproximadamente 13 km al sur del centro de Chiang Rai, justo al lado de la Highway 1 en dirección a Bangkok. No hay servicio de tren a Chiang Rai, así que la mayoría de los visitantes llega de las siguientes formas:
 - **Songthaew o minivan compartida** desde la Terminal de Autobuses 1 de Chiang Rai (en la ciudad): económico pero con salidas poco frecuentes.
 - **Grab o taxi con taxímetro**: alrededor de 20–25 minutos por trayecto; conviene pedirle al conductor que espere o coordinar el regreso, ya que no siempre hay taxis disponibles a la salida.
-- **Scooter o auto de alquiler**: trayecto sencillo por la Highway 1, con estacionamiento de pago en el lugar.
+- **Scooter o auto de alquiler**: trayecto sencillo por la Highway 1, con una amplia zona de estacionamiento cerca del templo.
 - **Tours organizados de un día** desde Chiang Rai o incluso desde Chiang Mai (unas 3 horas de trayecto desde Chiang Mai) que suelen incluir también el Templo Azul (Wat Rong Suea Ten) y la Casa Negra (Baan Dam Museum), ambos también recomendables.
 
 ## Qué ver y hacer
@@ -42,7 +42,7 @@ Reserva entre 60 y 90 minutos para recorrer el recinto con calma, sin apresurart
 
 ## Cuándo ir
 
-Llega a la hora de apertura, generalmente alrededor de las 8am, para evitar tanto el calor como los grupos turísticos: a media mañana el puente de entrada se llena de visitantes buscando la misma foto. La temporada fresca (de noviembre a febrero) ofrece las temperaturas más agradables y cielos más despejados para las fotos; en marzo y abril puede haber neblina regional por las quemas agrícolas. Los días de semana son notablemente más tranquilos que los fines de semana y los feriados tailandeses.
+Llega a la hora de apertura, generalmente alrededor de las 8am, para evitar tanto el calor como los grupos turísticos. A media mañana, el puente de entrada se llena de visitantes que buscan la misma foto. La temporada fresca (de noviembre a febrero) ofrece las temperaturas más agradables y cielos más despejados para las fotos; en marzo y abril puede haber neblina regional por las quemas agrícolas. Los días de semana son notablemente más tranquilos que los fines de semana y los feriados tailandeses.
 
 ## Consejos prácticos
 

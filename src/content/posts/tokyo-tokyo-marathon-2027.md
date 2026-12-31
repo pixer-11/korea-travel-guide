@@ -19,11 +19,11 @@ tags:
 quickAnswer: The Tokyo Marathon 2027, the race's 20th edition, is on Sunday, March 7, 2027, with the start at the Tokyo Metropolitan Government Building in Shinjuku and the finish near Tokyo Station. Watching from the roadside is free and needs no ticket. Runner entries, the schedule and participant information are published on marathon.tokyo.
 faq:
   - q: When and where is the Tokyo Marathon 2027?
-    a: The date is Sunday, March 7, 2027, and it is the 20th edition. The start is at the Tokyo Metropolitan Government Building in Shinjuku and the finish is near Tokyo Station, on Gyoko-dori in Marunouchi.
+    a: The date is Sunday, March 7, 2027, and it is the 20th edition. The wheelchair marathon runs from 9:05am to 11:35am and the marathon from 9:10am to 4:10pm. The start is at the Tokyo Metropolitan Government Building in Shinjuku and the finish is near Tokyo Station, on Gyoko-dori in Marunouchi.
   - q: Do spectators need tickets to watch?
     a: No. Watching from the roadside is free and open. The only entries are race entries for runners, which are listed on the participants page at marathon.tokyo/en/participants.
   - q: How do runners get an entry?
-    a: In recent editions, routes have included a heavily oversubscribed general lottery, charity entries, official overseas tour packages and elite or qualifying-time categories. Current categories, fees and deadlines are published on marathon.tokyo.
+    a: In recent editions, routes have included a heavily oversubscribed general lottery, charity entries, official overseas tour packages and elite or qualifying-time categories. For 2027, charity applications closed on August 13, 2026, and general lottery applications on August 28, 2026, both at 5pm Japan time. Marathon runners must be at least 19 on race day.
   - q: What is the nearest station to the start and the finish?
     a: Tochōmae Station on the Toei Ōedo Line sits beneath the start at the Tokyo Metropolitan Government Building, and Shinjuku Station is a 10–15 minute walk away. For the finish, Tokyo Station's Marunouchi exits open onto Gyoko-dori, and Nijūbashimae (Chiyoda Line) and Ōtemachi are close by.
   - q: Where are the best spots to watch along the course?
@@ -40,11 +40,12 @@ heroImage:
     'y': 20
     top: 15
     bottom: 25
+updatedDate: '2026-12-31'
 ---
 
 Two grey granite towers rise over Shinjuku's west side, and on race morning the avenue beneath them fills with runners. The Tokyo Metropolitan Government Building, known locally as Tochō, is where the Tokyo Marathon starts. Kenzo Tange designed it, and its twin-spired silhouette is the backdrop to every start-line photo.
 
-The 2027 race date is **Sunday, March 7, 2027**, and this is the race's **20th edition**. It begins at Tochō and finishes near Tokyo Station. The organiser publishes the schedule, rules and entry details on **marathon.tokyo**.
+The 2027 race date is **Sunday, March 7, 2027**, and this is the race's **20th edition**. It begins at Tochō and finishes near Tokyo Station. The wheelchair marathon runs from 9:05am to 11:35am and the marathon from 9:10am to 4:10pm. The organiser publishes the schedule, rules and entry details on **marathon.tokyo**.
 
 ## A twentieth start under the Tochō towers
 
@@ -60,12 +61,12 @@ Spectators need no tickets. For runners, the only "ticket" is a race entry, and 
 
 In recent editions, entry has come through a few routes:
 
-- **General entry lottery**: heavily oversubscribed, so most applicants miss out
-- **Charity entries**: guaranteed places linked to a fundraising commitment
+- **General entry lottery** is heavily oversubscribed, so most applicants miss out. Applications for 2027 closed at 5pm Japan time on August 28, 2026.
+- **Charity entries** guarantee places linked to a fundraising commitment. Applications for 2027 closed at 5pm Japan time on August 13, 2026.
 - **Overseas tour and partner packages**: sold through official travel partners
 - **Elite and qualifying-time categories**: for runners with fast certified marks
 
-Fees and deadlines appear only on the official site. Third-party resale of bibs breaks the race rules, and entries are tied to identity checks when runners collect them.
+Marathon runners must be at least 19 on March 7, 2027. Third-party resale of bibs breaks the race rules, and entries are tied to identity checks when runners collect them.
 
 ## From Tochō to the red brick
 
@@ -106,11 +107,11 @@ Rail is the only sensible way to move on race day, because roads along the cours
 - **Tokyo Station**, Marunouchi exits, open onto Gyoko-dori
 - **Nijūbashimae Station** (Chiyoda Line) and **Ōtemachi Station** are both a few minutes' walk away
 
-Runners heading to the start usually travel in their race kit under throwaway layers. Bag drop and start corrals around Tochō follow the times printed in each runner's participant guide.
+Runners heading to the start usually travel in their race kit under throwaway layers. Runners cannot add bag drop after completing their entry. Runners must request bag drop when they enter the race.
 
 ## Around the race weekend
 
-The days before the race centre on the official expo, where runners collect bibs in person; picking them up there is mandatory. The expo also has stands from shoe brands, international marathons and sponsors, and many visiting runners spend a pre-race afternoon there.
+Runners must collect their bibs in person at the expo in the South Exhibition Halls at Tokyo Big Sight. Registration runs from 10am to 8:30pm on Thursday, March 4 and Friday, March 5, and from 10am to 5:30pm on Saturday, March 6. There is no race-day collection. Runners must bring photo ID to registration and wear their security wristband from bib collection through the finish. The expo also has stands from shoe brands, international marathons and sponsors, and many visiting runners spend a pre-race afternoon there.
 
 After the finish, Marunouchi works well for recovery. The KITTE building beside Tokyo Station has a free rooftop garden overlooking the station's tracks and roof. The basement food halls under Tokyo Station are a short walk from the finish area. The Imperial Palace East Gardens sit just west of Gyoko-dori for a slow, stiff-legged walk.
 

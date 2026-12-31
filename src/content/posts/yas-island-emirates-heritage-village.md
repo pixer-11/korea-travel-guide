@@ -51,13 +51,14 @@ faq:
     a: Marina Mall is next door. The Corniche beach and promenade run east from the Breakwater, and Emirates Palace and Qasr Al Watan are a short drive west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Palm fronds against a glass skyline
 
 Behind you, the towers of the Corniche line up across the water. In front of you are low walls the colour of sand, houses roofed with palm fronds, and a watchtower. Emirates Heritage Village rebuilds the coastal and desert settlements that came before oil, and it does this on reclaimed land that looks straight at the city those settlements turned into.
 
-It is one of the most-reviewed cultural stops in Abu Dhabi and it is consistently well rated. It also draws a steady flow of school groups, families and tour coaches. Don't expect a quiet corner. Expect a compact, walkable lesson in how people lived here before air conditioning.
+ It also draws a steady flow of school groups, families and tour coaches. Don't expect a quiet corner. Expect a compact, walkable lesson in how people lived here before air conditioning.
 
 ## What you'll find inside the walls
 
@@ -69,13 +70,13 @@ The village is small and you can walk it in a loop. Look for these:
 - **Small museum rooms** with pottery, jewellery, weapons, fishing gear and household objects.
 - **Craft workshops and souq stalls**, where artisans often demonstrate weaving, pottery or metalwork.
 
-The village describes itself as a venue for a "regular roster of events and exhibitions". What's on changes, especially around National Day and the winter festival season. Check the Emirates Heritage Club's channels before you go if you want to catch a specific demonstration.
+The village describes itself as a venue for a "regular roster of events and exhibitions". What's on changes, especially around National Day and the winter festival season. Check the Abu Dhabi Heritage Authority's channels before you go if you want to catch a specific demonstration.
 
 Allow 60 to 90 minutes. Add another half hour if you plan to walk the seafront afterwards.
 
 ## Getting there
 
-Abu Dhabi has no metro, so you'll be driving or taking a car. A taxi or a Careem or Uber ride is the simplest way to reach the Breakwater. Coming from Yas Island, the ride follows the E12 and the Corniche west, and without heavy traffic it takes 30 to 40 minutes.
+Abu Dhabi has no metro, and a car is usually the quickest way to reach the Breakwater from Yas Island. A taxi or a Careem or Uber ride is the simplest way to reach the Breakwater. Coming from Yas Island, the ride follows the E12 and the Corniche west, and without heavy traffic it takes 30 to 40 minutes.
 
 Ask for Marina Mall or the Abu Dhabi Theatre. The village is on Breakwater Road next to both, so drivers know the turn-off. If you're driving yourself, Marina Mall's car park is the easiest place to leave the car before walking over. Public buses run along the Corniche, but from Yas they take far longer than a car.
 
@@ -83,20 +84,20 @@ Ask for Marina Mall or the Abu Dhabi Theatre. The village is on Breakwater Road 
 
 Six days a week, the hours are simple: 9am to 4pm. Friday is split into two sessions, 7:30am to 12pm and then 3pm to 9pm. The gap covers midday Friday prayers. Turn up at 1pm on a Friday and the gates will be closed.
 
-That split timetable actually helps you. Weekday visits finish at 4pm, before sunset, so Friday's evening session is the only time you can be inside as the skyline lights up across the water. The rest of the week, go early. From October to April, mornings are comfortable. In summer, the shade among the huts disappears by late morning.
+That split timetable actually helps you. From Saturday to Thursday, visits finish at 4pm, before sunset. Friday's evening session is the only time you can be inside as the skyline lights up across the water. The rest of the week, go early. From October to April, mornings are comfortable. In summer, the shade among the huts disappears by late morning.
 
 Ramadan and public holidays can change the hours. Confirm them before you set off.
 
 ## Manners in a working heritage site
 
-This is a cultural site run by the Emirates Heritage Club, not a theme park. A few habits make the visit go better:
+This is a cultural site run by the Abu Dhabi Heritage Authority. A few habits make the visit go better:
 
 - **Dress modestly.** Cover your shoulders and knees, as you would in the old souqs. It also protects you from the sun.
 - **Ask before photographing people.** The craftspeople at the workshops are working. A quick gesture toward your camera and a nod back is usually all it takes, and the answer is often yes.
 - **Accept the coffee if it's offered.** Hosts sometimes pour *gahwa*, cardamom-scented Arabic coffee, from a brass *dallah*. Take the small cup with your right hand. When you've had enough, give the cup a gentle shake.
 - **Learn one greeting.** "As-salamu alaykum" gets a warm reply. "Shukran" means thank you.
 
-Check the official listing for admission prices or ask at the gate. Souq stall owners set their own prices, so keep some small notes for little purchases.
+Ask at the gate about admission. Souq stall owners set their own prices, so keep some small notes for little purchases.
 
 ## Pairing it with the Breakwater
 

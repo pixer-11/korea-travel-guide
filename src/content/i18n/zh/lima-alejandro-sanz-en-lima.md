@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: lima-alejandro-sanz-en-lima
-srcHash: '14913a955a5a'
+srcHash: '8056528a9fff'
 title: 亚历杭德罗·桑斯利马演唱会：日期、门票与场馆（利马）
-description: 西班牙歌手亚历杭德罗·桑斯利马演唱会的日期为2027年2月13日（星期六），地点为圣马科斯体育场。这是他“¿Y Ahora Qué +?”巡演秘鲁站的收官场。
-quickAnswer: 西班牙歌手亚历杭德罗·桑斯（Alejandro Sanz）的利马演唱会日期为2027年2月13日（星期六），地点为圣马科斯体育场（Estadio San Marcos）。这是他“¿Y Ahora Qué +?”巡演秘鲁站的收官场。门票及座位分区信息发布在teleticket.com.pe上。体育场位于利马大学城（Ciudad Universitaria），大多数歌迷打车或用网约车前往。周六利马全城交通通常十分拥堵。
+description: 西班牙歌手亚历杭德罗·桑斯利马演唱会的日期为2027年2月13日（星期六），地点为圣马科斯体育场。这是他“¿Y Ahora Qué +?”巡演在秘鲁的其中一场演出。
+quickAnswer: 西班牙歌手亚历杭德罗·桑斯（Alejandro Sanz）的利马演唱会日期为2027年2月13日（星期六），地点为圣马科斯体育场（Estadio San Marcos）。这是他“¿Y Ahora Qué +?”巡演在秘鲁的其中一场演出。门票及座位分区信息发布在teleticket.com.pe上。体育场位于利马大学城（Ciudad Universitaria），大多数歌迷打车或用网约车前往。周六利马全城交通通常十分拥堵。
 faq:
   - q: 亚历杭德罗·桑斯利马演唱会的时间和地点是？
-    a: 演出日期为2027年2月13日（星期六），场馆是圣马科斯体育场。体育场位于圣马科斯国立大学校园内，夹在委内瑞拉大道（Avenida Venezuela）与大学大道（Avenida Universitaria）之间。这是他“¿Y Ahora Qué +?”巡演在秘鲁的最后一场。
+    a: 演出日期为2027年2月13日（星期六），场馆是圣马科斯体育场。体育场位于圣马科斯国立大学校园内，夹在委内瑞拉大道（Avenida Venezuela）与大学大道（Avenida Universitaria）之间。这是他“¿Y Ahora Qué +?”巡演在秘鲁的其中一场演出。
   - q: 门票在哪里出售？
     a: 门票和座位分区图发布在teleticket.com.pe的音乐板块。多年来，Teleticket在Wong和Metro超市内也设有售票柜台。利马本地歌迷常提醒大家，不要在社交媒体上从非官方渠道购买转售票。
   - q: 从米拉弗洛雷斯怎么去圣马科斯体育场？
@@ -22,7 +22,7 @@ faq:
 
 有的演唱会是为新专辑而开，这一场却属于四万名能把《Corazón partío》从头唱到尾的观众。
 
-演出日期为2027年2月13日（星期六），地点为利马的圣马科斯体育场（Estadio San Marcos）。这是亚历杭德罗·桑斯（Alejandro Sanz）“¿Y Ahora Qué +?”巡演秘鲁站的收官之夜。当天恰逢情人节前夕，看台上坐的是哪些人也就不难想见：情侣、结伴而来的朋友，还有当年从磁带里第一次听到他歌声的父母一辈。
+演出日期为2027年2月13日（星期六），地点为利马的圣马科斯体育场（Estadio San Marcos）。亚历杭德罗·桑斯（Alejandro Sanz）的“¿Y Ahora Qué +?”巡演还有阿雷基帕一站，日期为2027年2月17日。利马演唱会恰逢情人节前一天晚上，看台上坐的是哪些人也就不难想见：情侣、结伴而来的朋友，还有当年从磁带里第一次听到他歌声的父母一辈。
 
 桑斯出生于马德里，是一位创作型歌手，代表作有《Amiga mía》《Y si fuera ella》《Mi soledad y yo》，以及与夏奇拉合唱的《La tortura》。他斩获的拉丁格莱美奖数量在所有艺人中名列前茅。当晚唱哪些歌由他本人决定，歌单不会提前公布。
 

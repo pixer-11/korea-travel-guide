@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: llandudno-welsh-open-snooker
-srcHash: 'fdc4e319f4c7'
+srcHash: '5b4182ad05aa'
 title: 'Abierto de Gales de snooker (Welsh Open): fechas, entradas y sede en Llandudno'
 description: El Abierto de Gales (Welsh Open) es un torneo de ranking del World Snooker Tour que se disputa en Venue Cymru, frente al mar de Llandudno. Las fechas de la edición de 2027 son del 8 al 14 de febrero de 2027.
 quickAnswer: El Abierto de Gales (Welsh Open) es un torneo de ranking del World Snooker Tour con sede en Venue Cymru, en el paseo marítimo de Llandudno. Las fechas de la edición de 2027 son del 8 al 14 de febrero de 2027. Las entradas y el horario de las sesiones se publican en worldsnooker.com. La sede queda a pocos minutos a pie de la estación de tren de Llandudno, y lo habitual entre el público es comprar sesiones sueltas en lugar de la semana completa.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Puede el público moverse durante el juego?
     a: Solo entre frames. Mientras se disputa uno, los acomodadores retienen a la gente en las puertas, y el público guarda silencio cuando un jugador prepara su tiro.
   - q: ¿Qué se puede hacer en los alrededores entre sesiones?
-    a: El Great Orme con su tranvía, el muelle de Llandudno (Llandudno Pier) y el paseo marítimo quedan muy cerca de Venue Cymru.
+    a: El Great Orme, el muelle de Llandudno (Llandudno Pier) y el paseo marítimo quedan muy cerca de Venue Cymru. El tranvía del Great Orme funciona de marzo a principios de noviembre.
 ---
 
 ## Una semana de ranking frente al mar del norte de Gales
@@ -38,7 +38,7 @@ Llandudno se encuentra al final de un breve ramal que parte de Llandudno Junctio
 - **Por carretera:** la autovía A55 recorre la costa y la A470 la une con la ciudad.
 - **Alojamiento:** a lo largo del paseo marítimo se suceden hoteles y casas de huéspedes de época victoriana, la mayoría a poca distancia a pie de la sede.
 
-El Great Orme con su tranvía y el muelle de Llandudno (Llandudno Pier) están muy cerca, así que ofrecen una buena forma de llenar las horas entre la sesión de tarde y la de noche. En febrero, el frío y el viento azotan esta costa, por lo que el paseo junto al mar rara vez resulta apacible.
+El Great Orme y el muelle de Llandudno (Llandudno Pier) están muy cerca, así que ofrecen una buena forma de llenar las horas entre la sesión de tarde y la de noche. El tranvía no funciona en febrero. En febrero, el frío y el viento azotan esta costa, por lo que el paseo junto al mar rara vez resulta apacible.
 
 ## Cómo se vive una sesión
 

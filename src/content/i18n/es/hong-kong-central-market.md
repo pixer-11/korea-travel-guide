@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-central-market
-srcHash: '492eb6dfe8d1'
+srcHash: '6551db643e59'
 title: 'Central Market: guía de viaje de Hong Kong (4,1★)'
 description: 'El Central Market, en el distrito de Central de Hong Kong, es el antiguo mercado Bauhaus de los años treinta en Queen''s Road Central, hoy reconvertido en un centro de tiendas, puestos de comida y espacio de eventos con entrada gratuita, abierto todos los días de 10:00 a 22:00. 4,1★ (9.895 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Central Market, en el distrito de Central de Hong Kong, es el antiguo mercado Bauhaus de los años treinta situado en Queen's Road Central, hoy convertido en un centro de tiendas, puestos de comida y espacio de eventos con entrada gratuita, abierto todos los días de 10:00 a 22:00. Es muy popular tanto entre visitantes como entre oficinistas a la hora del almuerzo, así que el momento más tranquilo es cualquier mañana de un día laborable justo después de la apertura; los fines de semana se llena entre las 13:00 y las 17:00. Conviene reservar una hora, más si coincide con un día de mercado o de exposición temporal.
@@ -18,9 +18,9 @@ faq:
     a: La escalera mecánica de Central-Mid-Levels conecta casi directamente con el edificio y sube hacia SoHo y el templo Man Mo, mientras que el muelle del Star Ferry y el IFC Mall quedan a un paseo llano en la dirección contraria.
 ---
 
-Desde la calle, el Central Market no parece un centro comercial. Parece lo que fue durante casi noventa años: un bloque de hormigón bajo y aerodinámico, de esquinas redondeadas y franjas de ventanas horizontales, ese tipo de arquitectura Streamline Moderne de inspiración Bauhaus que Hong Kong construyó en algunas ocasiones durante los años treinta y que, en su mayoría, terminó demoliendo.
+Desde la calle, el Central Market no parece un centro comercial. Conserva el aspecto del mercado que fue durante unos 64 años, un bloque de hormigón bajo y de líneas aerodinámicas, con esquinas redondeadas y franjas horizontales de ventanas. Es un ejemplo de la arquitectura Streamline Moderne de inspiración Bauhaus de la que se construyeron unos pocos edificios en Hong Kong en los años treinta, casi todos demolidos posteriormente.
 
-Este edificio sobrevivió: cerró en 2003, permaneció vacío durante más de una década y reabrió como un espacio público "conservado y revitalizado" que mantiene la fachada original y vacía el interior para crear tres plantas abiertas.
+Este edificio sobrevivió. El mercado de productos frescos cerró en marzo de 2003, pero la segunda planta siguió albergando locales comerciales en alquiler y exposiciones. El edificio reabrió como un espacio público "conservado y revitalizado", con la fachada original intacta y el interior vaciado para crear tres plantas diáfanas.
 
 ## Qué hay realmente dentro
 
@@ -41,11 +41,11 @@ Vale la pena conocer una particularidad antes de ir: la escalera mecánica exter
 
 El Central Market se encuentra en el número 93 de Queen's Road Central, en el distrito de Central de la isla de Hong Kong, a poca distancia a pie del frente marítimo. Conecta directamente con Hong Kong Station y Central Station, por lo que cualquier persona que use el Airport Express, la línea Tung Chung o la línea Island puede llegar casi por completo bajo techo, ya sea subterráneo o mediante paso cubierto.
 
-La señalización de las salidas en ambas estaciones indica explícitamente "Central Market", y el enlace con la escalera mecánica mencionado antes lo deja a apenas dos minutos a pie de la entrada inferior de la escalera de Central-Mid-Levels, en Des Voeux Road.
+La señalización de las salidas en ambas estaciones indica explícitamente "Central Market", y el enlace con la escalera mecánica mencionado antes lo deja a apenas dos minutos a pie de la entrada inferior de la escalera de Central-Mid-Levels, en Queen's Road Central.
 
 ## Cuándo ir
 
-El mercado abre todos los días de la semana, de 10:00 a 22:00, sin reducir su horario ningún día, por lo que no es necesario organizar la visita en torno a un cierre anticipado. Se le considera un lugar muy popular, algo que confirman los datos de afluencia durante los fines de semana: el tramo de mayor ocupación es de 13:00 a 17:00 los sábados y domingos, cuando coinciden compradores y el público de la hora del almuerzo de las oficinas.
+El mercado abre todos los días de la semana, de 10:00 a 22:00, sin reducir su horario ningún día, por lo que no es necesario organizar la visita en torno a un cierre anticipado. El mercado registra su mayor afluencia los sábados y domingos de 13:00 a 17:00.
 
 Para encontrar el edificio casi vacío, lo mejor es ir un día laborable, idealmente a la apertura de las 10:00 o poco después, antes de que la hora del almuerzo de las oficinas de Central llene los puestos de comida. Si no es posible acudir en día laborable, las mañanas de fin de semana antes del mediodía son la siguiente mejor opción.
 
@@ -65,4 +65,4 @@ Al tratarse de un antiguo mercado público y no de un centro comercial privado, 
 
 La ubicación del Central Market facilita incorporarlo a un paseo más largo en lugar de visitarlo como parada única. El enlace con la escalera mecánica de Central-Mid-Levels lleva, en unos diez o quince minutos entre trayecto y caminata, hacia las calles de restaurantes de SoHo y la zona del templo Man Mo. En la dirección contraria, se llega caminando en llano hasta el muelle del Star Ferry y el paseo marítimo, o hasta el IFC Mall y las calles del distrito financiero de Central.
 
-Dada la entrada gratuita del edificio y su ubicación céntrica, la mayoría de los visitantes lo tratan como una parada de entre cuarenta y cinco minutos y una hora entre otros puntos de interés de la isla de Central, más que como un destino en sí mismo, aunque un día de mercado o exposición en las plantas superiores puede alargar fácilmente esa visita.
+La entrada gratuita y la ubicación céntrica del mercado hacen que sea fácil dedicarle entre 45 minutos y una hora mientras recorre otros puntos de interés de Central. Si hay un mercado o una exposición en las plantas superiores, es posible que se quede más tiempo.

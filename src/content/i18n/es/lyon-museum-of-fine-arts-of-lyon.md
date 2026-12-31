@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lyon-museum-of-fine-arts-of-lyon
-srcHash: '69cb1226df35'
+srcHash: '2d64153192f2'
 title: 'Museo de Bellas Artes de Lyon: Guía de viaje (4,5★)'
 description: 'El Musée des Beaux-Arts de Lyon, en la Place des Terreaux, alberga una de las mayores colecciones de bellas artes de Francia fuera del Louvre, instalada en una antigua abadía benedictina del siglo XVII. 4,5★ (9.526 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: El Musée des Beaux-Arts de Lyon, en la Place des Terreaux, alberga una de las mayores colecciones de bellas artes de Francia fuera del Louvre, instalada en una antigua abadía benedictina del siglo XVII. Reserva entre dos y tres horas, ve a primera hora de la mañana entre semana si puedes, y ten en cuenta que cierra todo el día los martes. Los fines de semana se llena rápido entre las 11:00 y las 18:00, así que llega justo a la apertura para evitar las aglomeraciones.
+quickAnswer: El Musée des Beaux-Arts de Lyon, en la Place des Terreaux, alberga una de las mayores colecciones de bellas artes de Francia fuera del Louvre, instalada en una antigua abadía benedictina del siglo XVII. Reserva entre dos y tres horas, ve una mañana entre semana si puedes y ten en cuenta que cierra los martes y los días festivos. Los fines de semana se llena rápido entre las 11:00 y las 18:00, así que llega justo a la apertura para evitar las aglomeraciones.
 faq:
   - q: ¿Cuánto tiempo debería dedicar al Museo de Bellas Artes de Lyon?
     a: Cuenta con dos a tres horas para una buena visión general; los amantes del arte pueden dedicarle fácilmente medio día dado el tamaño de la colección.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas entre semana justo a la apertura (10:00, o 10:30 los viernes) suelen ser las más tranquilas. Los fines de semana hay mucha afluencia de 11:00 a 18:00, así que llega temprano si visitas en esos días.
   - q: ¿Cierra el museo algún día?
-    a: Sí, cierra todo el día los martes. Abre de 10:00 a 18:00 los lunes, miércoles, jueves, sábados y domingos, y de 10:30 a 18:00 los viernes.
+    a: Sí, cierra los martes y los días festivos. Abre de 10:00 a 18:00 los lunes, miércoles, jueves, sábados y domingos, y de 10:30 a 18:00 los viernes. Los días de apertura habitual, las taquillas cierran a las 17:30 y los visitantes empiezan a salir de las salas a las 17:50.
   - q: ¿Cómo llego en metro?
     a: Toma la Línea A del metro hasta la estación Hôtel de Ville – Louis Pradel; la entrada del museo está justo en la Place des Terreaux, a pocos pasos.
   - q: ¿Qué hay cerca para combinar la visita con otros lugares de interés?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Al llegar a la Place des Terreaux, la fachada de piedra dorada del museo ya parece un palacio, porque lo fue en cierto modo: era una abadía benedictina antes de que la Revolución le diera un nuevo uso. En el interior, los patios de claustro dan paso a grandes escaleras y sala tras sala de impresionistas, antigüedades egipcias y escultura medieval. Pocos museos fuera de París reúnen tanta variedad bajo un mismo techo.
+Al entrar en la Place des Terreaux, la fachada de piedra color miel del museo parece la de un palacio. Antes de la Revolución, el edificio era una abadía benedictina. En el interior, los patios de claustro dan paso a grandes escaleras y sala tras sala de impresionistas, antigüedades egipcias y escultura medieval. Pocos museos fuera de París reúnen tanta variedad bajo un mismo techo.
 
 ## Cómo llegar
 
@@ -34,13 +34,13 @@ El museo se encuentra en 20 Place des Terreaux, en el distrito 1 de Lyon, justo 
 
 Empieza en la planta baja por el jardín del claustro lleno de esculturas, un rincón realmente tranquilo antes de que las salas de arriba se llenen de gente. Las antigüedades egipcias y del Próximo Oriente ocupan varias salas y merecen un recorrido pausado.
 
-Arriba, las galerías de pintura avanzan cronológicamente desde los paneles del Renacimiento italiano, pasando por Rubens y Rembrandt, hasta una sólida colección de obras impresionistas y postimpresionistas: Monet, Gauguin, Degas. Tampoco te apresures en el ala de artes decorativas; la cerámica y los objetos medievales rara vez reciben la atención que merecen.
+Arriba, las galerías de pintura avanzan cronológicamente desde los paneles del Renacimiento italiano, pasando por Rubens y Rembrandt, hasta una sólida colección de obras impresionistas y postimpresionistas: Monet, Gauguin, Degas. Las salas del siglo XX están cerradas y aún no se ha anunciado la fecha de reapertura. Tampoco te apresures en el ala de artes decorativas; la cerámica y los objetos medievales rara vez reciben la atención que merecen.
 
 Dedícale al menos dos o tres horas. Los amantes del arte más entusiastas pueden pasarse fácilmente medio día.
 
 ## Cuándo ir
 
-El museo abre todos los días excepto los martes, que cierra por completo.
+El museo cierra los martes y los días festivos. Los días de apertura habitual, las taquillas cierran a las 17:30 y los visitantes deben empezar a salir de las salas a las 17:50.
 
 - Lunes, miércoles, jueves, sábado y domingo: 10:00–18:00
 - Viernes: 10:30–18:00
@@ -62,7 +62,7 @@ Este es uno de los atractivos más visitados de Lyon, así que actúa en consecu
 
 ## Qué ver cerca después de la visita
 
-La propia Place des Terreaux merece que te quedes un rato al salir: los cafés rodean la plaza y la fuente funciona durante todo el día.
+Al salir, merece la pena quedarse un rato en la propia Place des Terreaux. Los cafés rodean la plaza y la fuente funciona durante todo el día.
 
 - Las traboules (pasajes ocultos) del Vieux Lyon están a 15-20 minutos a pie cruzando el Saona.
 - El Musée Gadagne, dedicado a la historia de Lyon y a las marionetas, se encuentra cerca, en el casco antiguo.

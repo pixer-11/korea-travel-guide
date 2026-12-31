@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manila-nct-wish-face-our-wish-concert-manila
-srcHash: 'c3fe72e753e5'
+srcHash: 'ccd869faed42'
 title: 'Concierto de NCT WISH «Face Our Wish» en Manila: fechas, entradas y recinto'
 description: 'El concierto «Face Our Wish» de NCT WISH en Manila es la parada filipina de la segunda gira de conciertos del grupo, «INTO THE WISH: Face Our WISH». La fecha es el 13 de febrero de 2027 y el escenario, el Smart Araneta Coliseum de Cubao, en Ciudad Quezón.'
 quickAnswer: 'El concierto «Face Our Wish» de NCT WISH en Manila corresponde a la parada filipina de «INTO THE WISH: Face Our WISH», la segunda gira de conciertos del grupo. La fecha es el 13 de febrero de 2027 y el recinto, el Smart Araneta Coliseum de Cubao, en Ciudad Quezón. Las entradas y la información del evento están en TicketNet (ticketnet.com.ph). Lo más cómodo para llegar es el tren: las estaciones Araneta Center–Cubao de las líneas MRT-3 y LRT-2 quedan a pocos minutos a pie de la cúpula.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto de NCT WISH en Manila?
     a: 'La fecha es el 13 de febrero de 2027, en el Smart Araneta Coliseum de Araneta City (Cubao, Ciudad Quezón). Se trata de la parada en Manila de «INTO THE WISH: Face Our WISH», la segunda gira de conciertos del grupo.'
   - q: ¿Dónde se venden las entradas?
-    a: La venta corre a cargo de TicketNet. En la página del evento en ticketnet.com.ph figuran el plano de asientos y los enlaces de compra, mientras que la venta presencial se hace en los puntos de TicketNet de Araneta City.
+    a: La venta corre a cargo de TicketNet. En la venta general, el límite es de cuatro entradas por persona y por tarjeta de crédito. Los pedidos que superen ese límite pueden cancelarse aunque se hayan hecho por separado con los mismos datos de cliente o de pago. En la página del evento en ticketnet.com.ph figuran el plano de asientos y los enlaces de compra, mientras que la venta presencial se hace en los puntos de TicketNet de Araneta City.
   - q: ¿Cómo se llega en tren al Smart Araneta Coliseum?
     a: Hay que tomar la MRT-3 o la LRT-2 hasta Araneta Center–Cubao. Ambas estaciones están conectadas con Araneta City mediante pasarelas y centros comerciales como el Gateway Mall, y desde allí el Coliseum queda a un corto paseo.
   - q: ¿Dónde alojarse cerca del recinto?
@@ -39,7 +39,7 @@ Tradicionalmente, las localidades del Araneta se dividen en varios niveles:
 - **Upper Box**: un nivel más arriba, con vista completa del escenario y la iluminación
 - **General Admission**: el nivel superior, al que se llega tras la subida más empinada
 
-En la página del evento en TicketNet aparece el plano de asientos de este concierto, con los nombres de cada sección y su disponibilidad.
+En la página del evento en TicketNet aparece el plano de asientos de este concierto, con los nombres de cada sección y su disponibilidad. Se prohíbe la entrada con bolsos grandes o mochilas de tamaño excesivo y, una vez fuera del Coliseum, no se permite volver a entrar.
 
 ## Entradas e información oficial
 

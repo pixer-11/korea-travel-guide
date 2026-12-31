@@ -28,23 +28,14 @@ gallery:
 place:
   id: ChIJZWyJwnifH2ARoJVAqbtWNBg
   name: Edo Wonderland Nikko Edomura
-  address: '470-2 Karakura, Nikko, Tochigi 321-2524, Japan'
+  address: 470-2 Karakura, Nikko, Tochigi 321-2524, Japan
   rating: 4.3
   userRatingsTotal: 6877
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1744114319697679776&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1744114319697679776&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.7908146
   lng: 139.6973346
   phone: +81 288-77-1777
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: Closed'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
     updated: 2026-09-25T00:00:00.000Z
     weekdayBusy:
@@ -58,46 +49,25 @@ place:
       - 14
       - 15
     venueId: ven_67424e5774627141564a6f5241324866696e774a79575a4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - nikko
   - local market
-quickAnswer: >-
-  Edo Wonderland Nikko Edomura is an Edo-period theme park in Karakura, Nikko, a
-  short hop from Kinugawa Onsen. Staff in costume run the streets, and the day
-  is built around live shows and workshops. It opens 9am to 5pm and closes on
-  Wednesdays; on weekends it's busiest between 10am and 4pm, so get there at the
-  9am opening.
+quickAnswer: Edo Wonderland Nikko Edomura is an Edo-period theme park in Karakura, Nikko, a short hop from Kinugawa Onsen. Staff in costume run the streets, and the day is built around live shows and workshops. It opens from 9am to 5pm from 20 March to 30 November and from 9:30am to 4pm from 1 December to 19 March, with Wednesdays usually closed. On weekends it's busiest between 10am and 4pm, so get there at opening.
 faq:
   - q: When is the quietest time to visit Edo Wonderland Nikko Edomura?
-    a: >-
-      On weekends it's busiest between 10am and 4pm, so avoid arriving
-      mid-morning on a Saturday or Sunday. Your best move is to arrive at the
-      9am opening, before the crowds build. There's no quiet-hour data for
-      weekdays, but remember the park is closed on Wednesdays.
+    a: On weekends it's busiest between 10am and 4pm, so avoid arriving mid-morning on a Saturday or Sunday. Your best move is to arrive at opening, 9am in the regular season or 9:30am in winter, before the crowds build. The park usually closes on Wednesdays, so check the operating calendar before a midweek visit.
   - q: How do I get there from Tokyo?
-    a: >-
-      Take a Tobu limited express from Asakusa to Kinugawa-Onsen Station, about
-      two hours. From there it's a short bus or taxi ride to Karakura.
-      Shin-Takatoku Station, one stop earlier on the Tobu Kinugawa Line, is the
-      closest station for walking.
+    a: Take a Tobu limited express from Asakusa to Kinugawa-Onsen Station, about two hours. From there it's a short bus or taxi ride to Karakura. Buses for the park use stop No. 3 at the station.
   - q: What days and hours is it open?
-    a: >-
-      It opens 9am to 5pm on Monday, Tuesday and Thursday through Sunday. It is
-      closed on Wednesdays.
+    a: It opens from 9am to 5pm from 20 March to 30 November and from 9:30am to 4pm from 1 December to 19 March. Wednesdays are usually closed, so check the operating calendar for your dates.
   - q: Are the shows understandable without Japanese?
-    a: >-
-      Most dialogue is in Japanese, but the ninja action, sword fights,
-      slapstick and the oiran procession are visual enough to enjoy without it.
-      Grab the show schedule at the entrance to plan your day.
+    a: Most dialogue is in Japanese, but the ninja action, sword fights, slapstick and the oiran procession are visual enough to enjoy without it. Grab the show schedule at the entrance to plan your day.
   - q: What else is nearby?
-    a: >-
-      Tobu World Square, the miniatures park, is a few minutes along the same
-      valley, and the hot-spring town of Kinugawa Onsen is next door. Nikko's
-      shrine area, including Toshogu, is further west and works better as its
-      own day.
+    a: Tobu World Square, the miniatures park, is a few minutes along the same valley, and the hot-spring town of Kinugawa Onsen is next door. Nikko's shrine area, including Toshogu, is further west and works better as its own day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-31'
 ---
 
 ## A town that stays in character
@@ -106,13 +76,13 @@ Walk through the gate and the century changes. Wooden merchant houses line unpav
 
 Edo Wonderland Nikko Edomura recreates Japan's Edo period, the roughly 260 years of Tokugawa rule from 1603 to 1868. It sits in Karakura, in the Kinugawa side of Nikko city. Plenty of people drive up from Tokyo for the day, so don't expect it to be empty.
 
-The park is well visited and consistently well rated. Most of the praise comes from people who went to the shows and joined in, not from those who only wandered around. Treat it as a timetable of performances with a town around them.
+The park is well visited and consistently well rated. Make time for the shows and join in with the activities as you explore the town. Treat it as a timetable of performances with a town around them.
 
 ## Getting to Karakura from Kinugawa Onsen
 
 Tobu Railway runs the obvious route. Limited express trains leave Asakusa in Tokyo for Kinugawa-Onsen Station on the Tobu Kinugawa Line, and the trip takes about two hours. Some trains also run through from JR Shinjuku.
 
-From Kinugawa-Onsen Station, local buses and taxis cover the short run to the park. Shin-Takatoku Station, one stop back on the same line, is the closest station on foot. The walk from there is manageable if you don't mind a bit of road.
+From Kinugawa-Onsen Station, local buses and taxis cover the short run to the park. Buses for the park use stop No. 3 at the station. The park also runs its own shuttle bus from JR Nikko Station, with the timetable on its website.
 
 A car is easy too. The park is at 470-2 Karakura, and it pairs well with Tobu World Square, the miniatures park a few minutes along the valley. Nikko's shrine area, including Toshogu, is a separate trip further west. Don't try to fit it in the same afternoon.
 
@@ -120,7 +90,7 @@ A car is easy too. The park is at 470-2 Karakura, and it pairs well with Tobu Wo
 
 The performances are why you come. The theatres here stage ninja action, comedy and period drama, and most shows are in Japanese. The stunts, sword work and slapstick still land without the dialogue.
 
-Pick up the day's show schedule at the entrance and circle what matters before you set off. Sets run through the day, and the popular theatres fill before start time. Arriving just as the doors close usually means standing at the back.
+Pick up the day's show schedule at the entrance and circle what matters before you set off. Sets run through the day, and the popular theatres fill before start time. At the Ninja Theater, you can't get in once the performance has started.
 
 Between shows, the workshops and games fill the gaps. Expect hands-on activities like:
 
@@ -145,7 +115,7 @@ Rent early if this is on your list. Changing takes time, and you want the costum
 
 ## Playing along with the townsfolk
 
-Everyone here is performing, and the day improves when you perform back. Staff speak in period style and sometimes pull visitors into a bit. A small bow and going along with the joke gets more out of them than a blank stare.
+Everyone here is performing, and the day improves when you perform back. Staff speak in period style and sometimes pull visitors into a bit. A small bow and a willingness to go along with the joke get more out of them than a blank stare.
 
 A few habits that help:
 
@@ -156,10 +126,10 @@ A few habits that help:
 
 Tipping isn't done in Japan, and that includes performers. Applause and laughing at the right moments are the currency.
 
-## Timing a day: Wednesdays and weekends
+## Timing your day at the park
 
-Opening hours are 9am to 5pm, and the park is closed every Wednesday. That trips up people who plan a midweek Nikko loop, so check your dates.
+Opening hours are 9am to 5pm from 20 March to 30 November and 9:30am to 4pm from 1 December to 19 March. Wednesdays are usually closed, which can trip up people planning a midweek Nikko loop, so check the operating calendar for your dates.
 
 Weekends are busiest between 10am and 4pm, which is most of the day. Try not to arrive at 10:30 on a Saturday. By then the first theatres are filling and the costume desk has a queue.
 
-Be at the gate for the 9am opening instead. You can do rentals and the first show before the crowd builds. Give it at least half a day, and a full day if you want most of the shows. Stay overnight in Kinugawa Onsen and a soak in the river-valley ryokan baths closes out the trip.
+Be at the gate for the 9am opening, or 9:30am in winter, instead. You can do rentals and the first show before the crowd builds. Give it at least half a day, and a full day if you want most of the shows. Stay overnight in Kinugawa Onsen and a soak in the river-valley ryokan baths closes out the trip.

@@ -1,6 +1,6 @@
 ---
 title: 'Palacio de las Dueñas: Seville Travel Guide (4.4★)'
-description: Palacio de las Dueñas is a privately owned 15th-century palace in Seville's Casco Antiguo, still part-occupied by the Alba family, open daily 10am to 7pm. 4.4★ (12,131 reviews). What visitors say, hours, and tips.
+description: Palacio de las Dueñas is a privately owned 15th-century palace in Seville's Casco Antiguo, still part-occupied by the Alba family, opening at 10am. 4.4★ (12,131 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Seville
 category: attraction
@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJLYzAbARsEg0RY6dLRhmk4P4
   name: Palacio de las Dueñas
-  address: 'C. Dueñas, 5, Casco Antiguo, 41003 Sevilla, Spain'
+  address: C. Dueñas, 5, Casco Antiguo, 41003 Sevilla, Spain
   rating: 4.4
   userRatingsTotal: 12131
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18365859708877383523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18365859708877383523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.394849199999996
   lng: -5.9893635
   phone: +34 954 21 48 28
-  openingHours:
-    - 'Monday: 10:00 AM – 7:00 PM'
-    - 'Tuesday: 10:00 AM – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 7:00 PM'
-    - 'Thursday: 10:00 AM – 7:00 PM'
-    - 'Friday: 10:00 AM – 7:00 PM'
-    - 'Saturday: 10:00 AM – 7:00 PM'
-    - 'Sunday: 10:00 AM – 7:00 PM'
   busyness:
     updated: 2026-09-20T00:00:00.000Z
     weekdayQuiet:
@@ -55,43 +46,25 @@ place:
       - 16
       - 17
     venueId: ven_3450346b6d68524c6436595230674573524162417a594c4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - seville
   - historic site
-quickAnswer: >-
-  Palacio de las Dueñas is a privately owned 15th-century palace in Seville's
-  Casco Antiguo, still part-occupied by the Alba family, open daily 10am to 7pm.
-  It's genuinely popular, so weekends between 11am and 6pm get busy; the calmest
-  slot on weekdays is the last hour before closing, 6pm to 7pm. Plan on 60-90
-  minutes to see the courtyards, chapel and the rooms tied to poet Antonio
-  Machado.
+quickAnswer: Palacio de las Dueñas is a privately owned 15th-century palace in Seville's Casco Antiguo, still part-occupied by the Alba family, opening at 10am. It closes at 7pm from April to September and 6pm from October to March, with last admission 45 minutes before closing. It's genuinely popular, so weekends between 11am and 6pm get busy. For a quieter weekday visit, arrive at 6pm from April to September. Plan on 60-90 minutes to see the courtyards, chapel and the rooms tied to poet Antonio Machado.
 faq:
   - q: What are the opening hours for Palacio de las Dueñas?
-    a: >-
-      It's open daily, including weekends, from 10am to 7pm, with no midday
-      closure.
+    a: It's open from 10am to 7pm from April to September and from 10am to 6pm from October to March, with no midday closure. Last admission is at 6:15pm and 5:15pm respectively. The palace closes on January 1 and 6 and December 25.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 6pm and 7pm, right before closing, is calmest. Weekends
-      get busy from 11am to 6pm, so aim for right at opening if you're going on
-      a Saturday or Sunday.
+    a: From April to September, the calmest time is the last hour on weekdays, so arrive at 6pm before last admission at 6:15pm. Weekends get busy from 11am to 6pm, so aim for right at opening if you're going on a Saturday or Sunday.
   - q: How long should I spend at Palacio de las Dueñas?
-    a: >-
-      Most visitors take 60 to 90 minutes, including the included audio guide,
-      which covers the courtyards, chapel and the Antonio Machado room.
+    a: Most visitors take 60 to 90 minutes with the audio guide included in the ticket, which covers the courtyards, chapel and the Antonio Machado room.
   - q: Is there parking near the palace?
-    a: >-
-      No dedicated parking; it sits in Seville's pedestrianized old town (Casco
-      Antiguo), so plan to walk in or take a taxi to the edge of the historic
-      center.
+    a: No dedicated parking; it sits in Seville's pedestrianized old town (Casco Antiguo), so plan to walk in or take a taxi to the edge of the historic center.
   - q: What's nearby if I want to combine the visit with other sights?
-    a: >-
-      The Real Alcázar, Casa de Pilatos and Plaza del Salvador are all within
-      easy walking distance, along with the tapas bars of the Alfalfa
-      neighborhood.
+    a: The Real Alcázar, Casa de Pilatos and Plaza del Salvador are all within easy walking distance, along with the tapas bars of the Alfalfa neighborhood.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-31'
 ---
 
 Most of Seville's grand houses have been museums for a century or more. Palacio de las Dueñas hasn't: the Alba family still keeps rooms here, and you can feel it in the way the place is arranged, more like a lived-in home with some doors opened to the public than a stage set for tourists.
@@ -115,15 +88,15 @@ The Machado connection matters here more than at almost any other Seville palace
 
 The palace sits in Casco Antiguo, Seville's old town, on Calle Dueñas, a short walk northeast of the cathedral and Plaza del Salvador, easily combined with a wander through the Alfalfa neighborhood. There's no dedicated parking; the historic center is largely pedestrianized, so most visitors arrive on foot from a hotel nearby or by taxi to the edge of the old town.
 
-It's open every day of the week, 10am to 7pm, with no midday closure. Because it's a well-visited landmark rather than a quiet local spot, weekends fill up between 11am and 6pm; if you're coming on a Saturday or Sunday, try to arrive right at 10am or hold off until later afternoon. On weekdays, the calmest hour is 6pm to 7pm, right before closing, which also happens to be a good time to catch softer light in the courtyard.
+It's open from 10am to 7pm from April to September and from 10am to 6pm from October to March, with no midday closure. Last admission is 45 minutes before closing. The palace closes on January 1 and 6 and December 25, and shuts at 3pm on January 5 and on December 24 and 31. Because it's a well-visited landmark rather than a quiet local spot, weekends fill up between 11am and 6pm; if you're coming on a Saturday or Sunday, try to arrive right at 10am or hold off until later afternoon. From April to September, arrive at 6pm on weekdays for the calmest hour before closing, which also happens to be a good time to catch softer light in the courtyard.
 
-Budget 60 to 90 minutes. It's a compact route compared to the Alcázar, so it doesn't demand a half day, but the audio guide rewards slowing down rather than rushing the loop.
+Free Monday afternoon tickets, offered on non-holiday Mondays, must be booked online in advance. Children under 14 must be accompanied by an adult. Budget 60 to 90 minutes. It's a compact route compared to the Alcázar, so it doesn't demand a half day, but the audio guide rewards slowing down rather than rushing the loop.
 
 ## Reading the courtyard like the family does
 
 The main patio is the heart of the visit, and it's designed to be walked around, not just photographed from one spot. Circle the full arcade rather than stopping at the first good angle; the tile patterns and carved capitals change as you go, and the far corners are usually less crowded.
 
-Because rooms here are still used by the family, some areas rotate or close without much notice. If a room mentioned on the audio guide is roped off, it isn't a mistake, just the reality of a private home doubling as a visit.
+Because rooms here are still used by the family, some areas rotate or close without much notice. If a room mentioned on the audio guide is roped off, it isn't a mistake, just the reality of a private home doubling as a visitor attraction.
 
 Photography is generally fine in the courtyards; check signage before using a flash indoors, where furnishings and paintings are original pieces rather than replicas.
 

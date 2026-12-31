@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-taipei-pingxi-sky-lantern-festival
-srcHash: '851bba127ce3'
+srcHash: '5be27c92fdb0'
 title: 'Festival de los Faroles Celestes de Pingxi: fechas, entradas y recintos (Nuevo Taipéi)'
 description: La edición de 2027 del Festival de los Faroles Celestes, en el distrito de Pingxi (Nuevo Taipéi), consta de dos noches, el 20 y el 27 de febrero. Las sueltas masivas de faroles tienen lugar en la plaza de los Faroles Celestes de Shifen y en la escuela secundaria de Pingxi.
 quickAnswer: La edición de 2027 del Festival de los Faroles Celestes, en el distrito de Pingxi (Nuevo Taipéi), consta de dos noches, el 20 y el 27 de febrero. Las sueltas masivas de faroles tienen lugar en la plaza de los Faroles Celestes de Shifen y en la escuela secundaria de Pingxi. El festival lo organiza el Departamento de Turismo y Viajes del Gobierno de la Ciudad de Nuevo Taipéi, al que corresponden las consultas sobre entradas o turnos de suelta. La mayoría de los visitantes llega en la línea de Pingxi y dedica el día a recorrer el valle antes de que, ya de noche, los faroles empiecen a elevarse.
 faq:
   - q: ¿Cuándo es el Festival de los Faroles Celestes de Pingxi de 2027?
-    a: 'Las fechas de la edición de 2027 son dos noches de sábado: el 20 y el 27 de febrero. Las sueltas masivas de faroles tienen lugar en la plaza de los Faroles Celestes de Shifen y en la escuela secundaria de Pingxi.'
+    a: 'Las fechas de la edición de 2027 son dos noches de sábado: el 20 y el 27 de febrero. Las sueltas masivas de faroles son el 20 de febrero en la plaza de los Faroles Celestes de Shifen y el 27 de febrero en la escuela secundaria de Pingxi.'
   - q: ¿Cómo se llega al festival desde Taipéi?
     a: La mayoría de los visitantes toma el tren hasta Ruifang y allí hace transbordo a la línea de Pingxi. La estación de Shifen da servicio a la calle antigua de Shifen, y la de Pingxi, al pueblo del mismo nombre. En estos trenes se puede pagar con la tarjeta EasyCard. Como las carreteras del valle son estrechas, pocos van en coche las noches del festival.
   - q: ¿Quién organiza el festival y gestiona las entradas?
@@ -28,7 +28,7 @@ La costumbre se remonta a los colonos que poblaron estas colinas en la época Qi
 
 ## Dónde se elevan los faroles
 
-El festival cuenta con dos recintos: la **plaza de los Faroles Celestes de Shifen (Shifen Sky Lantern Square)** y la **escuela secundaria de Pingxi (Pingxi Junior High School)**. En ambos se realizan sueltas masivas, en las que el personal enciende tandas enteras de faroles al mismo tiempo para que asciendan juntos y no uno tras otro.
+El festival es el 20 de febrero en la **plaza de los Faroles Celestes de Shifen (Shifen Sky Lantern Square)** y el 27 de febrero en la **escuela secundaria de Pingxi (Pingxi Junior High School)**. En ambos se realizan sueltas masivas, en las que el personal enciende tandas enteras de faroles al mismo tiempo para que asciendan juntos y no uno tras otro.
 
 De las dos localidades, Shifen es la más concurrida y la que más visitantes conocen. Su calle antigua discurre junto a la propia vía del tren: las tiendas se alinean a ambos lados y el tren pasa por en medio. Más arriba en la línea, el pueblo de Pingxi es más pequeño y empinado. El organizador, el Departamento de Turismo y Viajes del Gobierno de la Ciudad de Nuevo Taipéi, se encarga del calendario de sueltas y de cualquier venta de entradas o inscripción para los lanzamientos masivos.
 
@@ -64,4 +64,4 @@ Como los faroles se lanzan de noche, las horas de luz quedan libres para recorre
 - **La calle antigua de Pingxi**, un callejón corto y empinado que pasa bajo el viaducto del ferrocarril.
 - **Houtong**, en la línea principal cerca de Ruifang, una antigua aldea minera hoy famosa por los gatos que la habitan.
 
-Si se recorren en ese orden, la jornada termina donde se congrega la multitud: de vuelta en los recintos de suelta, a la espera de que se eleve la primera tanda de papel.
+Después de visitar Houtong, para las sueltas de la noche hay que volver a la plaza de los Faroles Celestes de Shifen si es el 20 de febrero o a la escuela secundaria de Pingxi si es el 27 de febrero.

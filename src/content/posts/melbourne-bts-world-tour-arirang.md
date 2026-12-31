@@ -34,11 +34,11 @@ tags:
 quickAnswer: BTS World Tour Arirang plays Marvel Stadium in Melbourne's Docklands on February 10, 12 and 13, 2027, with tickets sold through the organiser's official channels. The stadium is a short walk from Southern Cross Station and sits inside the city's Free Tram Zone. After Melbourne, the tour moves on to Sydney.
 faq:
   - q: When does BTS play Melbourne on the Arirang tour?
-    a: BTS World Tour Arirang plays Marvel Stadium in Melbourne on February 10, 12 and 13, 2027. There is no show on the 11th. The tour then continues to Sydney.
+    a: BTS World Tour Arirang plays Marvel Stadium in Melbourne on February 10, 12 and 13, 2027. Doors open at 5pm and the show starts at 8pm each night. There is no show on the 11th. The tour then continues to Sydney.
   - q: Where is Marvel Stadium and how do I get there?
     a: Marvel Stadium is in Docklands, on the western edge of Melbourne's CBD. It is a few minutes' walk from Southern Cross Station via the Bourke Street pedestrian bridge, and the trams nearby are inside the Free Tram Zone.
   - q: Where are tickets sold?
-    a: The organiser publishes the dates, venue details and ticket links on its official site, along with seat maps and resale rules.
+    a: Ticketmaster Australia handles admission, and you need a signed-in account to access your ticket. Tickets are available only through the Ticketmaster app.
   - q: Will the weather affect the show?
     a: Marvel Stadium has a retractable roof, so a February show can go ahead in heat, wind or rain, and the roof keeps the sound in.
   - q: Where do fans usually stay?
@@ -51,15 +51,16 @@ eventOffers:
 eventOrganizer:
   name: Live Nation Australia
   url: https://www.livenation.com.au/bts-tickets-adp830746
+updatedDate: '2026-12-31'
 ---
 
 ## Arirang comes to Docklands
 
 The tour's name is a song older than any stadium. "Arirang" is the Korean folk melody many people call the country's unofficial anthem. Naming a comeback world tour after it is BTS planting a flag.
 
-In Melbourne, that flag goes up at Marvel Stadium. It is the steel-and-glass bowl on the western edge of the CBD, where the city meets Victoria Harbour. The three shows are on Wednesday, February 10, Friday, February 12 and Saturday, February 13, 2027, and the tour then heads north to Sydney.
+In Melbourne, that flag goes up at Marvel Stadium. It is the steel-and-glass bowl on the western edge of the CBD, where the city meets Victoria Harbour. The three shows are on Wednesday, February 10, Friday, February 12 and Saturday, February 13, 2027, and the tour then heads north to Sydney. Doors open at 5pm and the show starts at 8pm each night.
 
-The organiser publishes the dates, venue details and ticket links on its official site. That page is the reference point for seat maps and resale rules.
+Ticketmaster Australia handles admission, and you need to sign in to your account to access your ticket. The organiser's official site has seat maps and resale rules. You need the Ticketmaster app to access your mobile ticket.
 
 ## The stadium itself
 
@@ -104,7 +105,8 @@ A few practical habits work here:
 
 - **Payment:** card and phone payments are the norm at Melbourne venues and on public transport top-ups
 - **Myki:** outside the Free Tram Zone, trains and trams need a myki card or mobile myki
-- **Bags:** the stadium's bag and item rules are posted on the Marvel Stadium website
+- **Bags:** nothing larger than A3 is allowed in
+- **Re-entry:** tickets are scanned on the way out and again at the gate printed on them
 - **Merch:** official merchandise queues tend to be longest on show days, so many fans shop on a non-show day if a pre-sale booth runs
 
 ## After the encore

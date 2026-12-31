@@ -93,12 +93,12 @@ faq:
       in Santa Lucía and the Plaza Grande.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2026-12-31'
 ---
 
 ## A plaza built around a church
 
-Start at the church steps and look south. The Iglesia de Santa Ana closes off one side of the square: a pale stone facade with a single bell tower. Shade trees and benches fill the rest of the park, and food stalls line its edge. It is small enough to cross in a minute, and people sit in it for hours.
+Start at the church steps and look south. The Iglesia de Santa Ana closes off one side of the square, with a bell tower at each end of its pale stone facade. Shade trees and benches fill the rest of the park, and food stalls line its edge. It is small enough to cross in a minute, and people sit in it for hours.
 
 The church went up in the 1730s on the orders of Antonio de Figueroa y Silva, a colonial governor of Yucatán. Tradition holds that he is buried inside. The barrio of Santa Ana grew up around it on the northern edge of the old city. The neighbourhood still feels that way, with low colonial houses painted in faded colours along Calle 60.
 

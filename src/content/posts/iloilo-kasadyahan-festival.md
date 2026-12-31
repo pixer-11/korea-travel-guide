@@ -11,7 +11,6 @@ eventRecurring: true
 eventOffers:
   free: true
   currency: PHP
-  url: https://iloilodirectory.com/dinagyang-2027-tickets/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Kasadyahan.jpg

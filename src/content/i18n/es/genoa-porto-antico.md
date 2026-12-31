@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: genoa-porto-antico
-srcHash: 'e3447ff4780c'
+srcHash: 'b718593bd011'
 title: 'Porto Antico: Guía de viaje de Génova (4,5★)'
-description: 'El Porto Antico es el viejo puerto revitalizado de Génova, sede del segundo acuario más grande de Europa, el elevador panorámico Bigo y un paseo marítimo bordeado de palmeras. 4,5★ (14.825 reseñas): lo que opinan los visitantes, horarios y consejos.'
+description: El Porto Antico es el viejo puerto revitalizado de Génova, sede del segundo acuario más grande de Europa, el elevador panorámico Bigo y un paseo marítimo bordeado de palmeras.
 quickAnswer: El Porto Antico es el viejo puerto revitalizado de Génova, sede del segundo acuario más grande de Europa, el elevador panorámico Bigo y un paseo marítimo bordeado de palmeras. Permanece abierto las 24 horas, aunque el acuario y los museos tienen horarios diurnos que conviene consultar con antelación. Las mañanas de fin de semana entre las 7:00 y las 9:00 son las más tranquilas; conviene evitar el tramo de 14:00 a 23:00 los sábados y domingos, cuando la afluencia alcanza su punto máximo.
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle al Porto Antico?
     a: 'Conviene reservar al menos medio día: de dos a tres horas solo para el acuario, más el tiempo para el elevador Bigo, el Galata Museo del Mare y el paseo marítimo.'
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Según los datos habituales de afluencia de visitantes, las mañanas de fin de semana entre las 7:00 y las 9:00 son las más tranquilas. Es mejor evitar las tardes de sábado y domingo de 14:00 a 23:00, cuando se concentran las multitudes.
+    a: Las mañanas de fin de semana entre las 7:00 y las 9:00 son las más tranquilas. Es mejor evitar la franja de 14:00 a 23:00 los sábados y domingos, cuando la afluencia alcanza su punto máximo.
   - q: ¿Está abierto el Porto Antico por la noche?
     a: El puerto al aire libre y el paseo marítimo son accesibles las 24 horas del día. El acuario, los museos y la biosfera tienen su propio horario diurno, así que conviene revisar los horarios oficiales antes de ir.
   - q: ¿Cómo se llega al Porto Antico desde la estación de tren de Génova?
@@ -38,25 +38,25 @@ El acuario es la atracción principal y merece al menos entre dos y tres horas. 
 - Un hábitat recreado de la selva amazónica
 - Pingüinos visibles tanto por encima como por debajo del agua
 
-Más allá del acuario, el Porto Antico premia a quien se anima a pasear sin rumbo fijo. El elevador Bigo se eleva sobre el puerto deportivo y ofrece una vista aérea del puerto y de los edificios de colores pastel que se apilan detrás. El Galata Museo del Mare, el mayor museo marítimo de Europa, se encuentra a poca distancia caminando junto al agua y recorre la historia marinera de Génova, desde las galeras hasta los transatlánticos.
+Más allá del acuario, el Porto Antico premia a quien se anima a pasear sin rumbo fijo. El elevador Bigo se eleva sobre el puerto deportivo y ofrece una vista aérea del puerto y de los edificios de colores pastel que se apilan detrás. El Galata Museo del Mare, el mayor museo marítimo del Mediterráneo, se encuentra a poca distancia caminando junto al agua y recorre la historia marinera de Génova, desde las galeras hasta los transatlánticos.
 
 En verano se instala una piscina flotante justo sobre el agua, una experiencia extraña y maravillosa: nadar largos con buques portacontenedores y viejos faros de fondo. Los niños suelen sentirse atraídos por la biosfera, una esfera de cristal amarrada frente a la costa que alberga plantas tropicales y mariposas.
 
-En cuanto a comida, el paseo marítimo está lleno de restaurantes informales y heladerías. La focaccia genovesa, el pan plano empapado en aceite de oliva por el que la ciudad es famosa, aparece en casi todas las panaderías de la zona; conviene llevarse un trozo para comer mientras se camina.
+En cuanto a comida, el paseo marítimo está lleno de restaurantes informales y heladerías. La focaccia genovesa, el pan plano empapado en aceite de oliva por el que la ciudad es famosa, se encuentra en los mostradores de casi todas las panaderías de la zona. Llévate un trozo para comer mientras paseas.
 
 ## Cuándo ir
 
 El Porto Antico como tal nunca cierra: el paseo al aire libre es accesible las 24 horas del día. Sin embargo, el acuario, los museos y la biosfera funcionan con su propio horario diurno, así que conviene confirmar los horarios antes de ir, especialmente fuera de temporada alta.
 
-Los fines de semana se llenan rápido. Los datos de afluencia muestran que el momento más tranquilo es a primera hora de la mañana del fin de semana, antes de que lleguen los excursionistas de un día. A partir de ahí, la afluencia aumenta de manera constante, y los fines de semana son cuando se concentran las mayores multitudes; conviene organizar la visita teniendo esto en cuenta.
+Los fines de semana se llenan rápido. El momento más tranquilo es a primera hora de la mañana los fines de semana, antes de que lleguen los excursionistas de un día. A partir de ahí, la afluencia aumenta de manera constante y alcanza su punto máximo los fines de semana. Para una visita más tranquila, procura ir el sábado o el domingo entre las 7:00 y las 9:00.
 
 Las mañanas entre semana suelen ser más tranquilas en general, sobre todo si se puede visitar fuera de los períodos de vacaciones escolares italianas de primavera y verano.
 
 ## Cómo visitarlo como un local
 
-El Porto Antico es uno de los lugares más visitados de Génova, no un rincón tranquilo, así que conviene planear la visita en función de las multitudes en lugar de esperar evitarlas por completo. Es recomendable reservar las entradas del acuario en línea con antelación, ya que la fila en la taquilla puede llevarse hasta una hora las tardes de fin de semana.
+El Porto Antico es uno de los lugares más visitados de Génova, no un rincón tranquilo, así que conviene planear la visita en función de las multitudes en lugar de esperar evitarlas por completo. Para entrar al acuario es obligatorio reservar fecha y franja horaria, incluso con una entrada flexible. Reservar en línea con antelación puede ahorrar una hora de cola en la taquilla las tardes de fin de semana.
 
-La mayoría de los restaurantes y comercios de la zona aceptan tarjeta, aunque algunos puestos pequeños de helados prefieren el efectivo para agilizar las transacciones. En Italia no se espera propina como en otros países; basta con redondear la cuenta o dejar el cambio.
+La mayoría de los restaurantes y comercios de la zona aceptan tarjeta, aunque algunos puestos pequeños de helados prefieren el efectivo para agilizar las transacciones. En Italia no se espera propina como en otros países. Basta con redondear la cuenta al alza o dejar unas monedas.
 
 El error habitual de quienes visitan por primera vez es tratar este lugar como una simple parada rápida para hacerse fotos. Vale la pena dedicarle tiempo al malecón a primera hora de la tarde, cuando las multitudes de excursionistas empiezan a disminuir y las luces del puerto deportivo comienzan a reflejarse en el agua. Los habitantes de Génova aprovechan este tramo para dar una passeggiata nocturna, un paseo tranquilo después de cenar, en lugar de recorrerlo con prisa durante el día.
 

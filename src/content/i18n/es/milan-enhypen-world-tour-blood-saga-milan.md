@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-enhypen-world-tour-blood-saga-milan
-srcHash: 'cdeb0f03600a'
+srcHash: '93c7a48e44ae'
 title: 'ENHYPEN World Tour: BLOOD SAGA en Milán: fechas, entradas y recinto (Milán)'
 description: 'La gira ENHYPEN World Tour: BLOOD SAGA tiene una sola fecha en Milán, el 24 de febrero de 2027, y su escenario es el Unipol Dome, en Santa Giulia, al sureste de Milán.'
 quickAnswer: 'La gira ENHYPEN World Tour: BLOOD SAGA tiene una sola fecha en Milán, el 24 de febrero de 2027, y su escenario es el Unipol Dome, en Santa Giulia, al sureste de Milán. Tome la M3 amarilla hasta Rogoredo FS y continúe en el autobús lanzadera del evento. Los precios de las entradas y la hora de apertura de puertas proceden de la venta oficial de la gira y de los canales del propio recinto, nunca de los anuncios de reventa.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el Unipol Dome y cómo se llega?
     a: Está en Santa Giulia, en el sureste de Milán. Tome la M3 amarilla hasta Rogoredo FS y allí suba a la lanzadera del evento.
   - q: ¿Dónde se venden las entradas?
-    a: En la venta oficial de la gira y en los canales del recinto. Los precios figuran allí, y no en las publicaciones de reventa que circulan por las redes sociales.
+    a: En la venta oficial de la gira y en los canales del recinto. Las entradas son nominativas y, para acceder, debe presentar un documento de identidad válido cuyo nombre coincida con el de la entrada. Los precios figuran allí, y no en las publicaciones de reventa que circulan por las redes sociales.
   - q: ¿Qué cabe esperar del espectáculo?
     a: Una producción de K-pop a escala de gran pabellón, construida sobre la narrativa vampírica de ENHYPEN, con coreografías sincronizadas, cánticos coreados por el público y un mar de barras de luz. Además, a las puertas del recinto los fans intercambian tarjetas fotográficas y pegatinas gratuitas.
   - q: ¿Dónde suelen alojarse los asistentes?
@@ -46,8 +46,8 @@ Desde Milano Centrale, tome la M3 amarilla en dirección a San Donato hasta Rogo
 Al ser un miércoles, los fans comparten los trenes con quienes vuelven del trabajo. Para volver sin transbordos desde Rogoredo FS, alójese cerca de la M3.
 
 - **Billetes:** los tornos de ATM en Milán aceptan tarjetas bancarias sin contacto. Si usa billete, prevea la vuelta desde Rogoredo FS.
-- **Colas:** quienes tienen entrada de pista suelen esperar ante las puertas durante horas antes de la apertura. Quienes tienen localidad con asiento acostumbran a llegar más cerca de esa hora.
-- **Productos oficiales:** las colas más largas del puesto de productos oficiales suelen formarse antes del concierto. Las barras de luz y los artículos de la gira se agotan talla a talla.
+- **Colas:** quienes tienen entrada de pista suelen esperar ante las puertas durante horas antes de la apertura. Quienes tienen localidad con asiento acostumbran a llegar más cerca de esa hora. No se permite entrar con bolsos grandes ni mochilas.
+- **Productos oficiales:** las colas más largas del puesto de productos oficiales suelen formarse antes del concierto. Las barras de luz y los artículos de la gira pueden agotarse.
 - **Cultura fan:** a las puertas del pabellón, los fans de ENGENE intercambian pequeños obsequios, como tarjetas fotográficas, pegatinas y otros impresos. Es una cultura del regalo: se ofrece, pero nadie vende.
 - **La vuelta:** tras el bis, diríjase a Milano Rogoredo para tomar el metro o el tren. La M3 vuelve a Centrale pasando por Duomo.
 - **Idioma:** el personal habla ante todo italiano. Con «uscita» (salida) y «biglietto» (billete) se entienden la mayoría de los carteles.

@@ -80,7 +80,7 @@ faq:
     a: Johannapark adjoins the north end and leads back to the Neues Rathaus. The Südvorstadt's Karl-Liebknecht-Straße to the east has bars and restaurants, Schleußig lies across the flood channel to the west, and the Scheibenholz racecourse is on the southern edge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 Leipzig's centre is ringed by trams and traffic. Walk south-west for a quarter of an hour, though, and the city gives way to old trees, wide lawns and slow water. Clara-Zetkin-Park is where the city spends its free time: joggers on the gravel loops, students on blankets, families heading for the bandstand. It is open around the clock and costs nothing to enter.
@@ -122,7 +122,7 @@ The park's social life gathers at one spot. The Sachsenbrücke is the bridge whe
 
 People sit along the railings and on the steps leading down to the water. Buskers and small groups with guitars set up here, and the bridge fills as the light drops. This is the clearest picture of how Leipzig uses the park. Nobody comes to look at the scenery; people come to sit in it with friends.
 
-If you're only in town for one evening, walk the allee to the bridge and stay a while. It also sits at the edge of the quieter time window described below.
+If you're only in town for one evening, walk the allee to the bridge and stay a while. 
 
 ## Timing your visit around the crowds
 
@@ -140,7 +140,7 @@ On weekdays, the park tends to be busiest from 3pm to 7pm. Spring blossom and th
 Germans treat parks as shared outdoor rooms, and a few unwritten rules keep them working.
 
 - **Bottles:** most glass and plastic bottles carry a Pfand (deposit). Leave empties standing next to a bin rather than inside it, because collectors come by to take them.
-- **Barbecues:** grilling is a big part of summer here, but only on designated areas. Check the signs before you light anything.
+- **Barbecues:** grilling is a big part of summer here and is generally allowed in Leipzig's parks. Check the signs for local restrictions before you light anything.
 - **Bikes:** many paths are shared. Keep to the right and listen for bells, since cyclists ride through at commuting speed.
 - **Litter:** take everything out with you. On busy weekends the bins overflow, and carrying your rubbish home is normal.
 - **The café:** have some cash on you as well as a card. Smaller outdoor kiosks in Germany don't always take cards.

@@ -82,18 +82,18 @@ tags:
 quickAnswer: Higashi Chaya District in Kanazawa is a preserved geisha teahouse quarter east of the Asano River, easily reached by bus or taxi from Kanazawa Station. It's a district, not a ticketed site, so it's open around the clock, but for the atmospheric wooden-lattice streets without crowds, come before 10am. Weekends from 10am to 6pm are when tour groups pack the main lane.
 faq:
   - q: How do I get to Higashi Chaya District from Kanazawa Station?
-    a: Take the Kanazawa Loop Bus or a city bus toward Hashiba-cho, then walk about 5 minutes across the Asano River. A taxi takes roughly 10–15 minutes.
+    a: Take the Kanazawa Loop Bus or a city bus towards Hashiba-cho, then head towards Asanogawa Ohashi Bridge for the short walk to the district. The exact stop depends on the bus route. A taxi takes roughly 10–15 minutes.
   - q: Is there an entrance fee for Higashi Chaya District?
     a: No, it's a public street district, open 24/7 with no admission. Individual sights like Shima Teahouse or Kaikaro charge a small entry fee to go inside.
   - q: When is the quietest time to visit?
     a: Foot traffic is calmest from 7am to 8am and again late in the evening, 8pm to 11pm on weekdays and 9pm to 11pm on weekends. For the emptiest streets, aim for right around 7am; avoid 10am–6pm on weekends, which is the busiest window.
   - q: How long should I spend here?
-    a: Two to three hours covers the main street, a teahouse museum or two, and a gold-leaf shop stop. Add 20–30 minutes if you walk across to Kazuemachi district as well.
+    a: Two to three hours covers the main street, a teahouse or two, and a gold-leaf shop stop. Add 20–30 minutes if you walk across to Kazuemachi district as well.
   - q: Can I see a real geisha performance?
     a: A few teahouses still host performances, but these are typically by reservation and limited in seating — arrange this in advance rather than expecting a walk-in show.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-31'
 ---
 You turn off a fairly ordinary street and the pavement changes first, smooth wood-toned tiles replacing concrete, and suddenly the buildings lean in close, dark timber lattices called kimusuko screening every window.
 
@@ -103,30 +103,30 @@ This is Higashi Chaya, Kanazawa's largest preserved geisha teahouse district, a 
 
 Kanazawa escaped the bombing that flattened most of Japan's historic castle towns in 1945. That accident of history is why this district survives essentially intact.
 
-The two-story wooden ochaya here date largely to the 1820s, when the shogunate formally designated this as one of the city's licensed pleasure quarters. Walk the main street, Higashiyama-Chayagai, and you're looking at real urban fabric, not a reconstruction.
+The two-storey wooden ochaya here date largely to the 1820s, when the Kaga domain established this district alongside Nishi Chaya. Walk the main street, Higashiyama-Chayagai, and you're looking at real urban fabric, not a reconstruction.
 
 ## What you'll actually see and do
 
 The architecture is the headline act, but there's plenty to fill two or three hours here.
 
-- **Shima Teahouse and Kaikaro** – two former ochaya open to the public, showing tatami performance rooms, red-lacquered stairs, and geisha instruments up close
+- **Shima Teahouse and Kaikaro** open to daytime visitors, showing tatami performance rooms, red-lacquered stairs and geisha instruments up close. Kaikaro also hosts private evening performances
 - **Gold-leaf shops** – Kanazawa produces nearly all of Japan's gold leaf, and stores along the main lane sell leaf-dusted ice cream, sake, and cosmetics
 - **Hakuza Hikari Kura** – a gold-leaf shop with a startling gilded room you can step inside
 - **Kanazawa lacquerware and craft boutiques** tucked into side alleys running off the main street
 
-Budget an hour just for the two teahouse museums if you want to sit and look properly rather than just glance through doorways.
+Budget an hour just for the two teahouses if you want to sit and look properly rather than just glance through doorways.
 
 ## Getting there
 
-From Kanazawa Station, hop on the Kanazawa Loop Bus or a city bus toward Hashiba-cho, then walk about five minutes across the Asano River via Tenjinbashi bridge.
+From Kanazawa Station, hop on the Kanazawa Loop Bus or a city bus towards Hashiba-cho, then head towards Asanogawa Ohashi Bridge for the short walk to the district.
 
-A taxi from the station costs a bit more but skips any bus-timing guesswork. Either way, the river crossing itself is worth slowing down for, willow trees lean over the water and the district's rooftops come into view gradually rather than all at once.
+A taxi from the station costs a bit more but skips any bus-timing guesswork. Either way, the river crossing itself is worth slowing down for. Willow trees lean over the water and the district's rooftops come into view gradually rather than all at once.
 
 ## When to go
 
 The district is outdoors and unticketed, so it's technically accessible 24 hours a day, every day. That doesn't mean every hour is equal.
 
-Foot traffic data shows things stay calm from 7am to 8am and again from 8pm to 11pm on weekdays (9pm to 11pm on weekends), but weekends between 10am and 6pm are when tour buses and day-trippers fill the main lane shoulder to shoulder. If you want photos of the empty lattice-fronted street, avoid that window entirely.
+The streets are calm from 7am to 8am and again from 8pm to 11pm on weekdays (9pm to 11pm on weekends), but weekends between 10am and 6pm are when tour buses and day-trippers fill the main lane shoulder to shoulder. If you want photos of the empty lattice-fronted street, avoid that window entirely.
 
 Early morning, especially around 7am, gives you soft light on the dark wood facades and almost nobody else around. Evening after the shops close down brings a quieter, moodier version of the same streets, with lanterns lit outside a few teahouses.
 

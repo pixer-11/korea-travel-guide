@@ -45,40 +45,21 @@ place:
 tags:
   - nagoya
   - historic site
-quickAnswer: >-
-  Osu Kannon is a rebuilt 14th-century Buddhist temple in the Osu neighborhood
-  of Naka Ward, Nagoya, right at the edge of the Osu Shopping District arcade.
-  It's open daily from 6am to 7pm and free to enter, with the calmest visits
-  early morning before the market stalls and shoppers arrive. Pair it with an
-  hour or two wandering the surrounding covered arcades for the fullest picture
-  of the area.
+quickAnswer: Osu Kannon is a rebuilt 14th-century Buddhist temple in the Osu neighborhood of Naka Ward, Nagoya, right at the edge of the Osu Shopping District arcade. The main hall normally opens daily from 6am to 7pm and is free to enter. Early mornings are calmest, before the market stalls and shoppers arrive. Pair it with an hour or two wandering the surrounding covered arcades for the fullest picture of the area.
 faq:
   - q: Is Osu Kannon free to visit?
-    a: >-
-      Yes, entering the temple grounds and main hall is free. There's no
-      admission fee, though donations at the offering box are customary.
+    a: Yes, entering the temple grounds and main hall is free. There's no admission fee, though donations at the offering box are customary.
   - q: How do I get to Osu Kannon by subway?
-    a: >-
-      Take the Tsurumai Line to Osu Kannon Station, Exit 2 — it puts you right
-      at the temple gate. From Nagoya Station, transfer at Fushimi from the
-      Higashiyama Line, about 15 minutes total.
+    a: Take the Tsurumai Line to Osu Kannon Station, Exit 2 — it puts you right at the temple gate. From Nagoya Station, transfer at Fushimi from the Higashiyama Line, about 15 minutes total.
   - q: What are the opening hours?
-    a: >-
-      Osu Kannon is open daily from 6:00 AM to 7:00 PM, with no variation across
-      the week.
+    a: The main hall normally opens daily from 6am to 7pm.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right after opening, before 9am, especially on a weekday. Late morning
-      through afternoon, particularly weekends, brings the heaviest foot traffic
-      from the surrounding shopping district.
+    a: Go right after opening, before 9am, especially on a weekday. Late morning through afternoon, particularly weekends, brings the heaviest foot traffic from the surrounding shopping district.
   - q: What else is nearby worth combining with the temple?
-    a: >-
-      The Osu Shopping District's covered arcades surround the temple with over
-      1,200 shops, plus a flea/antique market on the 18th and 28th of each
-      month.
+    a: The Osu Shopping District's covered arcades surround the temple with over 1,200 shops, plus a flea/antique market on the 18th and 28th of each month.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-31'
 ---
 You smell the incense before you see the gate. Cut through the covered arcades of Osu Shopping District and the vermilion-and-white temple hall appears almost abruptly, its curved roofline rising above the electronics shops and used-kimono stores that crowd right up to its edge.
 
@@ -100,11 +81,11 @@ If you're coming from Nagoya Station, take the Higashiyama Line to Fushimi and t
 
 ## What to see and do
 
-The main hall is the obvious anchor, and it's worth pausing at the incense burner out front, locals waft the smoke over themselves for good health before heading in.
+The main hall is the obvious anchor, and it's worth pausing at the incense burner out front. Locals waft the smoke over themselves for good health before heading in.
 
 Beyond the hall itself:
 
-- A five-story pagoda-style structure and smaller shrines dot the grounds
+- Smaller shrines dot the grounds
 - A flea market/antique market sets up on the 18th and 28th of each month
 - The surrounding Osu Shopping District has over 1,200 shops across covered arcades
 - Nearby Bansho-ji temple and the Osu Kannon manga/anime shops make good add-ons
@@ -113,7 +94,7 @@ Give the temple itself 20 to 30 minutes. Give the surrounding arcades an hour or
 
 ## When to go
 
-The temple is open every day from 6am to 7pm, so there's flexibility. Early morning, right after opening, is when you'll find the courtyard closest to empty, commuters and monks going about their routine, not yet the daytime crush of shoppers and tour groups.
+The main hall normally opens daily from 6am to 7pm, so there's flexibility. Early morning, right after opening, is when you'll find the courtyard closest to empty, commuters and monks going about their routine, not yet the daytime crush of shoppers and tour groups.
 
 By late morning through afternoon, especially on weekends, the courtyard fills with a steady stream of visitors and the arcades around it get genuinely busy. If you want photos of the hall without a crowd in frame, aim for before 9am.
 
@@ -123,7 +104,7 @@ Since this is one of Nagoya's most-visited religious sites, don't expect a hidde
 
 - Go before 9am on a weekday for the emptiest courtyard
 - Bowing once before entering the hall and once before leaving is standard etiquette
-- Coins for the offering box are the norm, small change is fine, no need to break a large bill
+- Coins are the norm for the offering box. Small change is fine, so there's no need to break a large note.
 - Skip the shoe-removal confusion: the main worship area is walk-up, no need to remove shoes at the courtyard level
 - Combine your visit with the 18th or 28th flea market day if your dates line up. That's when the grounds feel most alive with local shoppers rather than tourists
 - The most common mistake is treating it as a five-minute photo stop and missing the arcades. The shopping streets around the temple are as much the destination as the building itself

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-setas-de-sevilla
-srcHash: '491763768502'
+srcHash: 'c3c9ad344db4'
 title: 'Setas de Sevilla: guía de viaje de Sevilla (4.4★)'
 description: En pleno Casco Antiguo de Sevilla, las Setas forman la enorme sombrilla de madera que cubre la Plaza de la Encarnación. Con una valoración de 4.4★ (114,094 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos útiles.
 quickAnswer: Sobre la Plaza de la Encarnación, en el Casco Antiguo de Sevilla, se alza la enorme sombrilla de madera conocida como Setas de Sevilla. Bajo ella se conservan ruinas romanas y andalusíes, y en lo alto recorre la cubierta una pasarela sinuosa con vistas al casco histórico. Cualquier día de la semana, la franja más tranquila suele ser de 10am a 12pm. Conviene evitar los fines de semana de 3pm a 11pm, cuando se forman colas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 45 y 90 minutos. Es tiempo suficiente para ver las ruinas romanas y andalusíes del Antiquarium y recorrer sin prisa la pasarela de la cubierta. Si también quiere curiosear por el Mercado de la Encarnación, a pie de calle, reserve algo más.
   - q: ¿Cómo se llega a las Setas de Sevilla?
-    a: Se encuentran en la Plaza de la Encarnación, dentro del Casco Antiguo. Desde la Catedral de Sevilla hay unos 15 minutos a pie en dirección norte, y desde la parada de tranvía de Plaza Nueva, unos 10. Por el casco histórico, lo más cómodo suele ser ir andando.
+    a: Se encuentran en la Plaza de la Encarnación, dentro del Casco Antiguo. Desde la Catedral de Sevilla y la parada de tranvía de Archivo de Indias, situada junto a ella, hay unos 15 minutos a pie en dirección norte. Por el casco histórico, lo más cómodo suele ser ir andando.
   - q: ¿Dónde se compran las entradas para la cubierta?
     a: Las entradas se venden en la web oficial y en el nivel inferior, desde donde salen los ascensores hacia la pasarela. El precio vigente figura tanto en la web oficial como en la taquilla. Para el atardecer y las tardes de fin de semana, conviene reservar con antelación.
 ---
@@ -56,7 +56,7 @@ La cubierta abre todos los días a las 9:30am y permanece abierta hasta alrededo
 
 Las Setas se encuentran en la parte norte del Casco Antiguo, por lo que lo más sencillo es llegar a pie. Desde la Catedral de Sevilla hay unos 15 minutos hacia el norte por las calles comerciales que rodean la Calle Sierpes. Desde la Alameda de Hércules, el paseo hacia el sur dura entre 10 y 15 minutos.
 
-La parada del tranvía Metrocentro en Plaza Nueva queda a unos 10 minutos andando. Los taxis pueden dejarle en el borde de la plaza, pero las calles de alrededor son estrechas y suelen estar concurridas, de modo que desde cualquier punto céntrico rara vez compensa frente a ir caminando.
+Como la parada de Plaza Nueva está cerrada por obras, el tranvía Metrocentro termina su recorrido en Archivo de Indias, junto a la catedral, a unos 15 minutos andando de las Setas. Los taxis pueden dejarle en el borde de la plaza, pero las calles de alrededor son estrechas y suelen estar concurridas, de modo que desde cualquier punto céntrico rara vez compensa frente a ir caminando.
 
 ## Entradas, ascensor y cola
 

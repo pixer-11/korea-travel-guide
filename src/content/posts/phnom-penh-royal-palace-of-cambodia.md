@@ -1,6 +1,6 @@
 ---
 title: 'Royal Palace of Cambodia: Phnom Penh Travel Guide (4.3★)'
-description: The Royal Palace of Cambodia is open daily from 8am to 5pm; go right at opening, since it's very popular and weekend crowds build fast after 10am. 4.3★ (13,883 reviews). What visitors say, hours, and tips.
+description: The Royal Palace of Cambodia opens in two daily sessions, from about 8am to 11am and from 2pm to 5pm. Go right at opening, since it's very popular and weekend crowds build fast after 10am. 4.3★ (13,883 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Phnom Penh
 category: attraction
@@ -55,12 +55,12 @@ place:
 tags:
   - phnom penh
   - Royal Palace
-quickAnswer: The Royal Palace of Cambodia is open daily from 8am to 5pm; go right at opening, since it's very popular and weekend crowds build fast after 10am. Budget about 1–1.5 hours for the Throne Hall, Silver Pagoda and palace gardens. Dress modestly (shoulders and knees covered) or you'll be turned away at the gate.
+quickAnswer: The Royal Palace of Cambodia opens in two daily sessions, from about 8am to 11am and from 2pm to 5pm. Go right at opening, since it's very popular and weekend crowds build fast after 10am. Budget about 1–1.5 hours for the Throne Hall, Silver Pagoda and palace gardens. Dress modestly (shoulders and knees covered) or you'll be turned away at the gate.
 faq:
   - q: What are the opening hours?
-    a: The Royal Palace is open daily from 8am to 5pm, including weekends. It can close for official ceremonies at short notice. Last entry is typically before closing, so aim to arrive with at least 1.5 hours to spare.
+    a: The Royal Palace is open every day, including weekends, from about 8am to 11am and again from 2pm to 5pm. It closes over midday. It can close for official ceremonies at short notice. Ticket sales usually stop about half an hour before each session ends, so aim to arrive with at least 1.5 hours to spare.
   - q: When is the quietest time to visit?
-    a: On weekends, the calmest window is 8am–9am, right after opening. Crowds build steadily and peak from 10am to 5pm as tour groups arrive.
+    a: On weekends, the calmest window is 8am–9am, right after opening. Crowds build steadily from 10am as tour groups arrive, and the afternoon session is busy too.
   - q: How long should I spend at the palace?
     a: Plan on 1 to 1.5 hours to see the Throne Hall, Silver Pagoda, Napoleon III Villa, and gardens at a comfortable pace.
   - q: Is there a dress code?
@@ -94,9 +94,9 @@ Photography is fine outdoors but banned inside the Silver Pagoda and throne room
 
 ## When to go
 
-The palace opens daily from 8am to 5pm, with last entry generally before closing. Official ceremonies can close the palace to visitors at short notice. On weekends, the quiet window is 8–9am, right after the gates open. Arrive then and you'll have the courtyards nearly to yourself.
+The palace opens daily in two sessions, from about 8am to 11am and from 2pm to 5pm, and closes over midday. Official ceremonies can close the palace to visitors at short notice. On weekends, the quiet window is 8–9am, right after the gates open. Arrive then and you'll have the courtyards nearly to yourself.
 
-By mid-morning, especially 10am to 5pm on weekends, tour groups arrive in waves and the Silver Pagoda entrance can bottleneck. Weekday mornings are calmer year-round, and the cooler dry season (November to February) makes the shadeless courtyards far more bearable.
+By mid-morning, especially on weekends, tour groups arrive in waves and the Silver Pagoda entrance can bottleneck. Weekday mornings are calmer year-round, and the cooler dry season (November to February) makes the shadeless courtyards far more bearable.
 
 ## How to visit like a local
 

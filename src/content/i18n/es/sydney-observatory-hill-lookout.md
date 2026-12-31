@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-observatory-hill-lookout
-srcHash: 'a00d4f28b75b'
+srcHash: '2356e800d060'
 title: 'Mirador de Observatory Hill: guía de viaje de Sídney (4.8★)'
 description: En Millers Point, en lo alto del parque que domina The Rocks, el mirador de Observatory Hill ofrece gratis y al aire libre una vista del Harbour Bridge, de la parte occidental de la bahía y del perfil urbano de Sídney. 4.8★ (184 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En Millers Point, en lo alto del parque que domina The Rocks, el mirador de Observatory Hill ofrece gratis y al aire libre una vista del Harbour Bridge, de la parte occidental de la bahía y del perfil urbano de Sídney. Los momentos más tranquilos son los fines de semana de 7am–9am y de 1pm–3pm. Conviene no llegar los fines de semana de 10am–1pm, la franja en que el césped se llena.
@@ -36,13 +36,13 @@ Casi todo el mundo sube a pie desde The Rocks. El parque corona Millers Point y 
 
 ## Cuándo subir a la colina
 
-Como parque público, permanece abierto a cualquier hora. La mayor tranquilidad se encuentra los fines de semana de 7am–9am: la suave luz de la mañana baña el puente y los bancos quedan libres. La otra franja serena es la de los fines de semana de 1pm–3pm.
+El parque suele estar abierto a cualquier hora. La mayor tranquilidad se encuentra los fines de semana de 7am–9am: la suave luz de la mañana baña el puente y los bancos quedan libres. La otra franja serena es la de los fines de semana de 1pm–3pm.
 
 Es preferible evitar los fines de semana de 10am–1pm, cuando el césped se llena de grupos de pícnic, sesiones de fotos y visitas guiadas a pie.
 
-El verdadero reclamo de la colina es el atardecer. Desde el mirador, orientado al oeste sobre la bahía, se ve cómo el cielo se apaga tras Balmain mientras el puente se ilumina a la derecha. En Nochevieja la colina se convierte en un punto oficial para ver los fuegos artificiales, con su propio sistema de acceso, que el Ayuntamiento de Sídney (City of Sydney) publica cada año en su web.
+El verdadero reclamo de la colina es el atardecer. Desde el mirador, orientado al oeste sobre la bahía, se ve cómo el sol se pone tras Balmain mientras el puente se ilumina a la derecha. En Nochevieja la colina se convierte en un punto oficial para ver los fuegos artificiales, con su propio sistema de acceso, que el Ayuntamiento de Sídney (City of Sydney) publica cada año en su web.
 
-Para la vista bastan entre 30 y 45 minutos, aunque si se suma el observatorio hará falta más tiempo. El observatorio tiene su propio horario y organiza observaciones nocturnas con entrada; ambos aparecen en su página web.
+Para la vista bastan entre 30 y 45 minutos, aunque si se suma el observatorio hará falta más tiempo. El observatorio tiene su propio horario y organiza observaciones nocturnas con entrada. Ambos se pueden consultar en su página web. Las visitas ordinarias son para personas de 12 años en adelante y hay visitas familiares aparte pensadas para niños a partir de 6 años.
 
 ## Lo que hacen en el césped los habituales
 

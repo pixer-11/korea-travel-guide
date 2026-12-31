@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tarbes-les-petits-as-u14-tennis-tournament
-srcHash: '9fa558ce8976'
+srcHash: '124c8cca7fc8'
 title: 'Les Petits As (torneo de tenis sub-14): fechas, entradas y sede (Tarbes)'
 description: Las fechas de la edición de 2027 de Les Petits As, el torneo de tenis sub-14 de Tarbes, son del 21 al 31 de enero, en el Parc des Expositions de Tarbes.
 quickAnswer: Las fechas de la edición de 2027 de Les Petits As, el torneo de tenis sub-14 de Tarbes, son del 21 al 31 de enero, y su sede es el Parc des Expositions de Tarbes. El programa arranca el 21 de enero con las clasificaciones nacionales, y la final del cuadro principal es el 31 de enero. El orden de juego y la información sobre entradas figuran en la web del organizador.
@@ -20,7 +20,7 @@ faq:
 
 ## Once días de tenis sub-14
 
-Les Petits As – Le Mondial Wilson llega a su 45.ª edición. Se trata de uno de los torneos juveniles más prestigiosos de este deporte. Todos los participantes tienen menos de 14 años, y chicos y chicas de todo el mundo acuden a esta pequeña ciudad situada al pie de los Pirineos.
+Les Petits As – Le Mondial Wilson llega a su 45.ª edición. Se trata de uno de los torneos juveniles más prestigiosos de este deporte. Todos los participantes tienen 14 años o menos, y chicos y chicas de todo el mundo acuden a esta pequeña ciudad situada al pie de los Pirineos.
 
 El programa de 2027 abarca del 21 al 31 de enero. Las clasificaciones nacionales abren la competición el 21 de enero, y la final del cuadro principal es el 31 de enero. El torneo tiene una larga trayectoria como cantera de futuras estrellas: entre sus antiguos campeones figuran Rafael Nadal y Martina Hingis, y por sus cuadros pasaron de niños muchos tenistas que después brillarían en los Grand Slam.
 

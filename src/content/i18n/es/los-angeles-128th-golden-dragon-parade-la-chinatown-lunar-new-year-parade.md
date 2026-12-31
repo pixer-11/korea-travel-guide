@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: los-angeles-128th-golden-dragon-parade-la-chinatown-lunar-new-year-parade
-srcHash: '91e8eb4708c4'
+srcHash: '8e94c3cb9663'
 title: '128.º Desfile del Dragón Dorado (desfile del Año Nuevo Lunar en el barrio chino de Los Ángeles): fechas, entradas y recorrido'
-description: El 128.º Desfile del Dragón Dorado (Golden Dragon Parade), con el que el barrio chino de Los Ángeles festeja el Año Nuevo Lunar, es el sábado 13 de febrero de 2027, de 1pm a 4pm, por North Broadway.
-quickAnswer: El 128.º Desfile del Dragón Dorado (Golden Dragon Parade), con el que el barrio chino de Los Ángeles festeja el Año Nuevo Lunar, es el sábado 13 de febrero de 2027, de 1pm a 4pm, por North Broadway. Lo organiza la Cámara de Comercio China de Los Ángeles (Chinese Chamber of Commerce of Los Angeles). La mayoría del público lo sigue desde la acera y llega en Metro hasta la estación Chinatown, ya que el día del desfile no queda sitio para aparcar en las calles del barrio.
+description: El 128.º Desfile del Dragón Dorado (Golden Dragon Parade), con el que el barrio chino de Los Ángeles festeja el Año Nuevo Lunar, es el sábado 13 de febrero de 2027, de 1pm a 4pm, por Hill, Bernard y Broadway, en el barrio chino.
+quickAnswer: El 128.º Desfile del Dragón Dorado (Golden Dragon Parade), con el que el barrio chino de Los Ángeles festeja el Año Nuevo Lunar, es el sábado 13 de febrero de 2027, de 1pm a 4pm, por Hill, Bernard y Broadway, en el barrio chino. Lo organiza la Cámara de Comercio China de Los Ángeles (Chinese Chamber of Commerce of Los Angeles). La mayoría del público lo sigue desde la acera y llega en Metro hasta la estación Chinatown, ya que el día del desfile no queda sitio para aparcar en las calles del barrio.
 faq:
   - q: ¿Cuándo es el 128.º Desfile del Dragón Dorado?
     a: La fecha es el sábado 13 de febrero de 2027, de 1pm a 4pm, justo una semana después del Año Nuevo Lunar, que cae el 6 de febrero de 2027.
   - q: ¿Por dónde pasa el desfile?
-    a: Recorre North Broadway, en el barrio chino de Los Ángeles. Durante toda la tarde la calle permanece cerrada al tráfico y el público se agolpa en las aceras de ambos lados.
+    a: El punto de partida es el cruce de Hill y Temple. El recorrido sigue por Hill Street hasta Bernard, gira a la derecha por Bernard y de nuevo a la derecha por North Broadway para volver a Temple. Durante toda la tarde Broadway permanece cerrada al tráfico y el público se agolpa en las aceras de ambos lados.
   - q: ¿Hace falta entrada?
     a: No. Para verlo desde las aceras de North Broadway no se necesita entrada. En años anteriores, la organizadora, la Cámara de Comercio China de Los Ángeles, ha ofrecido asientos en gradas; los detalles y los precios los publica la propia entidad.
   - q: ¿Cuál es la forma más sencilla de llegar?
@@ -20,7 +20,7 @@ faq:
 
 ## Fecha, horario y recorrido
 
-La fecha es el sábado 13 de febrero de 2027. De 1pm a 4pm, el desfile avanza por North Broadway, la principal calle comercial del barrio chino de Los Ángeles. Llega una semana después del propio Año Nuevo Lunar, que este año cae el 6 de febrero de 2027 y abre el año de la Cabra.
+La fecha es el sábado 13 de febrero de 2027. El horario del desfile es de 1pm a 4pm. El recorrido parte del cruce de Hill y Temple, sigue por Hill Street hasta Bernard y vuelve a Temple por Bernard y North Broadway. Llega una semana después del propio Año Nuevo Lunar, que este año cae el 6 de febrero de 2027 y abre el año de la Cabra.
 
 Detrás del evento está la Cámara de Comercio China de Los Ángeles (Chinese Chamber of Commerce of Los Angeles). Con esta 128.ª edición, figura entre las celebraciones del Año Nuevo Lunar más antiguas de Estados Unidos.
 
@@ -44,7 +44,7 @@ Casi todo el público llega en tren. La estación Chinatown del Metro está en l
 
 También es posible ir andando desde Union Station. El trayecto dura unos 15 minutos y pasa por Olvera Street y El Pueblo de Los Ángeles, lo que resulta práctico para quien llega en Metrolink, en Amtrak o en las líneas B y D del metro.
 
-El coche es la opción más complicada. Broadway está cortada, las calles laterales son estrechas y los aparcamientos de pago del barrio se llenan con el tráfico del desfile. Los vehículos de transporte con conductor suelen dejar a los pasajeros en Hill Street o en Alameda Street, y no en el propio Broadway.
+El coche es la opción más complicada. Broadway está cortada, las calles laterales son estrechas y los aparcamientos de pago del barrio se llenan con el tráfico del desfile. El tramo de Hill Street entre Ord y Temple está cerrado al tráfico de 10am a 4pm, por lo que los vehículos de transporte con conductor no pueden dejar pasajeros allí. La entrada y la salida de la autopista 110 por Hill Street están cerradas de 10:30am a 5pm.
 
 ## Asientos, entradas y qué es gratuito
 

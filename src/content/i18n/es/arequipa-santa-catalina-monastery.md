@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: arequipa-santa-catalina-monastery
-srcHash: '2436eb1e2b56'
+srcHash: '8aeaa8486566'
 title: 'Monasterio de Santa Catalina: guía de viaje de Arequipa (4.7★)'
 description: El Monasterio de Santa Catalina se encuentra en Santa Catalina 301, en el centro histórico de Arequipa y a pocos pasos al norte de la Plaza de Armas. Tiene una valoración de 4.7★ con 10,618 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Monasterio de Santa Catalina se encuentra en Santa Catalina 301, en pleno centro histórico de Arequipa y a pocos pasos al norte de la Plaza de Armas. Este convento dominico del siglo XVI funciona como una pequeña ciudad amurallada, y para recorrerlo con calma hacen falta entre dos y tres horas. Los mejores momentos son de 9am a 10am cualquier día y, los fines de semana, de 4pm a 5pm. Conviene evitar los fines de semana entre las 12pm y las 2pm.
+quickAnswer: El Monasterio de Santa Catalina se encuentra en Santa Catalina 301, en pleno centro histórico de Arequipa y a pocos pasos al norte de la Plaza de Armas. Este convento dominico del siglo XVI funciona como una pequeña ciudad amurallada, y para recorrerlo con calma hacen falta entre dos y tres horas. Para una visita completa, vaya de 9am a 10am cualquier día de apertura. Para un recorrido breve, vaya de 4pm a 5pm los fines de semana. Evite los fines de semana entre el mediodía y las 2pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Monasterio de Santa Catalina?
-    a: Cualquier día de la semana entre las 9am y las 10am. Los fines de semana, la franja de 4pm a 5pm también es tranquila. La de mayor afluencia es la de los fines de semana entre las 12pm y las 2pm, así que más vale evitarla.
+    a: Cualquier día de apertura entre las 9am y las 10am. Los fines de semana, la franja de 4pm a 5pm también es tranquila. El monasterio cierra el Viernes Santo, el día de Navidad y el día de Año Nuevo. La de mayor afluencia es la de los fines de semana entre las 12pm y las 2pm, así que más vale evitarla.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Calcule entre dos y tres horas. La visita guiada recorre los claustros y las celdas principales. Reserve algo más de tiempo para pasear por las calles pintadas y subir al mirador con vistas al Misti.
   - q: ¿Dónde está y cómo se llega?
@@ -24,7 +24,7 @@ Desde la calle Santa Catalina apenas se distingue otra cosa que un muro largo y 
 
 El monasterio se fundó a finales del siglo XVI. Permaneció cerrado al mundo exterior durante casi cuatrocientos años y no abrió sus puertas al público hasta 1970. En una parte del recinto, a la que no se permite el acceso, todavía reside una comunidad de religiosas. Por el resto se puede pasear libremente.
 
-Figura entre los lugares más visitados de Arequipa y entre los que acumulan más reseñas. No cuente con tenerlo para usted solo. Eso sí, es tan grande que la multitud se dispersa en cuanto se dejan atrás los primeros patios.
+Figura entre los lugares más visitados de Arequipa. No cuente con tenerlo para usted solo. Eso sí, es tan grande que la multitud se dispersa en cuanto se dejan atrás los primeros patios.
 
 ## Calle Toledo, calle Granada y el color de los muros
 
@@ -32,7 +32,7 @@ Las calles interiores llevan nombres de ciudades españolas: Toledo, Granada, C�
 
 Lo que las convierte en uno de los rincones más fotografiados es la pintura. Algunos tramos están teñidos de un azul añil intenso. Otros lucen un rojo terracota muy vivo, y sobre el enlucido destacan los geranios plantados en macetas. Como los colores cambian de una manzana a otra, cada esquina lleva de un tono al siguiente.
 
-La calle Córdoba, con sus paredes azules y sus macetas floridas, es la que más visitantes vuelven a recorrer. En lugar de ir directamente a un rincón famoso, conviene seguir las calles en orden, porque el trazado se entiende mucho mejor cuando se recorre como una ciudad.
+La calle Córdoba, con su largo muro blanco, sus ventanas enrejadas y sus macetas de geranios, es la que más visitantes vuelven a recorrer. En lugar de ir directamente a un rincón famoso, conviene seguir las calles en orden, porque el trazado se entiende mucho mejor cuando se recorre como una ciudad.
 
 ## Celdas, cocinas y lavandería
 
@@ -53,9 +53,9 @@ En el nivel superior hay además una pasarela elevada. Desde allí la vista se e
 
 Aquí el horario importa más que en la mayoría de los monumentos. Tanto entre semana como en fin de semana, la franja más tranquila es la de 9am a 10am. Los fines de semana también hay calma de 4pm a 5pm.
 
-No llegue un fin de semana entre las 12pm y las 2pm. A esas horas la zona de entrada y las calles más conocidas están en su momento de mayor afluencia, y en la calle Córdoba se alargan las ya lentas colas para hacer fotos. El monasterio abre a las 9am y cierra a las 5pm, de modo que la franja de la tarde del fin de semana se reduce a una sola hora.
+No llegue un fin de semana entre las 12pm y las 2pm. A esas horas la zona de entrada y las calles más conocidas están en su momento de mayor afluencia, y en la calle Córdoba se alargan las ya lentas colas para hacer fotos. El monasterio abre a las 9am. La mayoría de los días, el último acceso es a las 5pm y la visita por cuenta propia lleva entre una hora y media y dos horas.
 
-Como en otros museos de este tipo, el horario varía a lo largo del año, y algunas noches el monasterio ha abierto en horario nocturno. Consulte en la web oficial el horario del mes en curso, incluida la hora del último acceso. Por la mañana, la luz se posa con más suavidad sobre la piedra blanca, mientras que el sol de última hora de la tarde realza los rojos y los azules.
+Los martes y miércoles permanece abierto hasta las 8pm, con último acceso a las 7pm. El monasterio cierra el Viernes Santo, el día de Navidad y el día de Año Nuevo. Por la mañana, la luz se posa con más suavidad sobre la piedra blanca, mientras que el sol de última hora de la tarde realza los rojos y los azules.
 
 ## Un guía desde la puerta
 
@@ -65,6 +65,7 @@ La forma de pago de los guías no es fija, así que pregunte en la taquilla al c
 
 Algunos consejos prácticos:
 
+- **Lleve identificación.** Los adultos extranjeros deberían llevar pasaporte o documento de identidad, y los visitantes extranjeros de 7 a 18 años necesitan un documento de identidad que acredite su edad.
 - **Respete la clausura.** Una parte del recinto sigue funcionando como convento, y sus puertas permanecen cerradas.
 - **Hable en voz baja** en la capilla y en las celdas.
 - **Pregunte antes de usar trípode.** Las fotografías forman parte de la visita, pero las normas pueden cambiar.

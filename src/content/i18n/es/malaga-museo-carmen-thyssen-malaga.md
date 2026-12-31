@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: malaga-museo-carmen-thyssen-malaga
-srcHash: '411524c2c1ad'
+srcHash: '1a2bb1b6967d'
 title: 'Museo Carmen Thyssen Málaga: Guía de viaje de Málaga (4,6★)'
-description: 'El Museo Carmen Thyssen Málaga se encuentra en la Calle Compañía, en el Centro Histórico, dentro de un palacio del siglo XVI restaurado, junto a la Plaza de la Merced. 4,6★ (10.419 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Carmen Thyssen Málaga se encuentra en la Calle Compañía, en el Centro Histórico, dentro de un palacio del siglo XVI restaurado, junto a la Plaza de la Merced. Abre de martes a domingo, de 10:00 a 20:00 (cierra los lunes), y dada su popularidad, conviene ir en la primera hora tras la apertura o en las dos últimas horas antes del cierre para evitar los grupos turísticos más numerosos. Calcule entre 90 minutos y dos horas para recorrer la colección permanente de pintura española y andaluza del siglo XIX.
+description: 'El Museo Carmen Thyssen Málaga se encuentra en la Calle Compañía, en el Centro Histórico, dentro de un palacio del siglo XVI restaurado, junto a la Plaza de la Constitución. 4,6★ (10.419 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo Carmen Thyssen Málaga se encuentra en la Calle Compañía, en el Centro Histórico, dentro de un palacio del siglo XVI restaurado, junto a la Plaza de la Constitución. Abre de martes a domingo, de 10:00 a 20:00 (cierra los lunes), y dada su popularidad, conviene ir en la primera hora tras la apertura o en las dos últimas horas antes del cierre para evitar los grupos turísticos más numerosos. Calcule entre 90 minutos y dos horas para recorrer la colección permanente de pintura española y andaluza del siglo XIX.
 faq:
   - q: ¿Cuál es el horario del Museo Carmen Thyssen Málaga?
-    a: De martes a domingo, de 10:00 a 20:00. Los lunes permanece cerrado todo el día, así que conviene organizarse en torno a esto si dispone de poco tiempo en Málaga.
+    a: De martes a domingo, de 10:00 a 20:00. Normalmente cierra los lunes, aunque abre algunos lunes festivos. El último acceso es 30 minutos antes del cierre. El museo cierra a las 15:00 los días 24 y 31 de diciembre y permanece cerrado el 25 de diciembre, el 1 de enero y el 6 de enero.
   - q: ¿Cuánto tiempo debería dedicar al museo?
     a: Unos 90 minutos solo para la colección permanente, y casi dos horas si además hay alguna exposición temporal en curso.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?

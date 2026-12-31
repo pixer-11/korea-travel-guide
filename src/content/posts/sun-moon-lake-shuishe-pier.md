@@ -1,6 +1,6 @@
 ---
 title: "Shuishe Pier: Sun Moon Lake Travel Guide (4.4★)"
-description: Shuishe Pier is the main ferry dock in Shuishe Village, Sun Moon Lake, on the lake's west shore. 4.4★ (15,023 reviews). What visitors say, hours, and tips.
+description: Shuishe Pier is the main ferry dock in Shuishe Village, Sun Moon Lake, on its north shore. 4.4★ (15,023 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Sun Moon Lake"
 category: "hidden-gem"
@@ -19,47 +19,41 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%88%E6%BD%AD%E6%B0%B4%E7%A4%BE%E7%A2%BC%E9%A0%AD_View_of_Shuishe_Pier_from_Sun_Moon_Lake_20151213.jpg"
 place:
-  id: "ChIJu123aQ7WaDQRmiZQuTKv0IU"
-  name: "Shuishe Pier"
-  address: "No. 11號, Mingsheng St, Shuishe Village, Yuchi Township, Nantou County, Taiwan 555"
+  id: ChIJu123aQ7WaDQRmiZQuTKv0IU
+  name: Shuishe Pier
+  address: No. 11號, Mingsheng St, Shuishe Village, Yuchi Township, Nantou County, Taiwan 555
   rating: 4.4
   userRatingsTotal: 15023
-  googleMapsUrl: "https://maps.google.com/?cid=9642399434592495258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9642399434592495258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 23.8645269
   lng: 120.91177019999998
-  phone: "+886 49 285 5668"
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+  phone: +886 49 285 5668
+  hoursOmitted: Pier hours change with the season, see the guide
 tags:
   - "sun moon lake"
   - "local market"
-quickAnswer: "Shuishe Pier is the main ferry dock in Shuishe Village, Sun Moon Lake, on the lake's west shore. It's where most visitors start the boat loop to Xuanguang and Ita Thao piers, and the Xiangshan cycling path begins nearby. The pier itself is open 24 hours, and early morning is the best time to see the lake before the day-trip buses pull in."
+quickAnswer: Shuishe Pier is the main ferry dock in Shuishe Village, Sun Moon Lake, on its north shore. It's where most visitors start the boat loop to Xuanguang and Ita Thao piers, and the Xiangshan cycling path begins nearby. Plan your pier visit between 7am and 6pm from April to October or 8am and 5pm from November to March. Go near opening to see the lake before the day-trip buses pull in.
 faq:
-  - q: "How do I get to Shuishe Pier from Taichung?"
-    a: "Take a Nantou Bus service from Taichung High Speed Rail Station or Taichung city to Sun Moon Lake. It ends in Shuishe Village, a short walk from the pier on Mingsheng Street. Most of these buses accept EasyCard."
-  - q: "Where do the ferries from Shuishe Pier go?"
-    a: "They run a loop to Xuanguang Pier, for Xuanguang Temple and its famous tea eggs, and Ita Thao Pier, for the Thao village and the Sun Moon Lake Ropeway. Loop tickets are usually hop-on, hop-off with the company you bought from."
-  - q: "Is Shuishe Pier open at night?"
-    a: "The pier is open 24 hours, and the waterfront bar and lakeside restaurants stay lively in the evening. Ferries don't run around the clock, though, so check first and last departures at the ticket booths."
-  - q: "When is the best time to visit Shuishe Pier?"
-    a: "Early morning. The pier faces east, so you see sunrise over the ridges and often mist on the water, and early boats come before the midday tour-bus crowds. Weekends and public holidays are the busiest days."
-  - q: "How long should I spend at Shuishe Pier and around the lake?"
-    a: "Allow half a day for the three-pier boat loop with stops. Add a couple of hours for the bike path south to the Xiangshan Visitor Center. An overnight stay lets you see the lake at dawn and after the day-trippers leave."
+  - q: How do I get to Shuishe Pier from Taichung?
+    a: Take a Nantou Bus service from Taichung High Speed Rail Station or Taichung city to Sun Moon Lake. It ends in Shuishe Village, a short walk from the pier on Mingsheng Street. Most of these buses accept EasyCard.
+  - q: Where do the ferries from Shuishe Pier go?
+    a: They run a loop to Xuanguang Pier, for Xuanguang Temple and its famous tea eggs, and Ita Thao Pier, for the Thao village and the Sun Moon Lake Ropeway. Loop tickets are usually hop-on, hop-off with the company you bought from.
+  - q: Is Shuishe Pier open at night?
+    a: No, the pier closes overnight. The posted hours are 7am to 6pm from April to October and 8am to 5pm from November to March. The waterfront bar and lakeside restaurants stay lively in the evening. Ferries don't run around the clock, though, so check first and last departures at the ticket booths.
+  - q: When is the best time to visit Shuishe Pier?
+    a: Go shortly after the pier opens. The pier faces east, so you can often see morning mist on the water, and early boats come before the midday tour-bus crowds. Weekends and public holidays are the busiest days.
+  - q: How long should I spend at Shuishe Pier and around the lake?
+    a: Allow half a day for the three-pier boat loop with stops. Add a couple of hours for the bike path south to the Xiangshan Visitor Center. An overnight stay lets you see the lake at dawn and after the day-trippers leave.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 ## A dock that works as the lake's front door
 
-Shuishe Pier is where Sun Moon Lake starts for most people. It sits on Mingsheng Street in Shuishe Village, on the lake's western shore. Floating walkways run out from the shore to a row of moored passenger boats. Across the water, forested ridges rise straight out of the lake and fold back into the mountains of Nantou County.
+Shuishe Pier is where Sun Moon Lake starts for most people. It sits on Mingsheng Street in Shuishe Village, on the lake's northern shore. Floating walkways run out from the shore to a row of moored passenger boats. Across the water, forested ridges rise straight out of the lake and fold back into the mountains of Nantou County.
 
-This is not a quiet corner. It's among the most-reviewed spots on the lake, and it's consistently well rated. Buses unload here, bike shops line the streets behind it, and restaurants plus a waterfront bar face the water. Come for the boats and the views, and plan your timing around everyone else doing the same.
+This is not a quiet corner.  Buses unload here, bike shops line the streets behind it, and restaurants plus a waterfront bar face the water. Come for the boats and the views, and plan your timing around everyone else doing the same.
 
 ## The three-pier loop
 
@@ -81,7 +75,7 @@ Some bus and ferry companies sell combined passes that bundle the boat loop with
 
 ## South on the Xiangshan bike path
 
-The shore path is the best thing to do without a boat. From Shuishe, a dedicated cycling track follows the water south toward Xiangshan. Stretches of it run on boardwalks built out over the lake, and it has often been listed among the most scenic bike routes in Asia.
+The shore path is the best thing to do without a boat. From Shuishe, a dedicated cycling track follows the water south toward Xiangshan. Stretches of the route run on boardwalks built out over the lake.
 
 Rental shops cluster in the streets just behind the pier, with standard and electric bikes. The ride ends at the Xiangshan Visitor Center, designed by Norihiko Dan. It's a long, curving concrete building with a grassed roof you can walk up for a view back across the lake. There and back takes a relaxed couple of hours with stops.
 
@@ -89,9 +83,9 @@ If you'd rather walk, the first boardwalk section south of the pier is pleasant 
 
 ## After the day boats stop
 
-The pier never closes, even when the ferries aren't running. That changes how you should use it. Once the tour groups head back to Taichung in the late afternoon, the walkways clear out and the village slows down. The waterfront bar and the restaurants facing the lake become the main event.
+The pier closes overnight, and opening hours vary with the season. Typhoons and dense fog can also close the pier. Once the tour groups head back to Taichung in the late afternoon, the walkways clear out and the village slows down. The waterfront bar and the restaurants facing the lake become the main event.
 
-Shuishe is on the west shore, so dawn is the other reward. The sun comes up behind the eastern ridges and lights the water in front of you. Morning mist often lies on the lake here, especially in the cooler months. If you're staying in the village, walking down before breakfast is the easiest win of the trip.
+Dawn is the other reward of staying in Shuishe on the north shore. The sun comes up behind the eastern ridges and lights the water in front of you. Morning mist often lies on the lake here, especially in the cooler months. If you're staying in the village, walk down to the waterfront before breakfast and head onto the pier once it opens.
 
 Ferry schedules change by season, so confirm the first and last departures at the ticket booths or on the operators' posted boards. Don't assume a boat is running just because the pier is open.
 

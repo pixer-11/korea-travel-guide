@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: kanazawa-higashi-chaya-district
-srcHash: '58986e079a94'
+srcHash: '9e351a8827e2'
 title: 'Barrio de Higashi Chaya: Guía de viaje de Kanazawa (4.2★)'
 description: 'El barrio de Higashi Chaya, en Kanazawa, es un conjunto histórico de casas de té de geishas al este del río Asano, de fácil acceso en autobús o taxi desde la estación de Kanazawa. 4.2★ (24.548 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El barrio de Higashi Chaya, en Kanazawa, es un conjunto histórico de casas de té de geishas al este del río Asano, de fácil acceso en autobús o taxi desde la estación de Kanazawa. Al tratarse de un barrio y no de un lugar con entrada, permanece abierto todo el día, pero conviene llegar antes de las 10:00 para disfrutar de sus calles de celosías de madera sin aglomeraciones. Los fines de semana, entre las 10:00 y las 18:00, los grupos turísticos copan la calle principal.
 faq:
   - q: ¿Cómo se llega al barrio de Higashi Chaya desde la estación de Kanazawa?
-    a: Tome el Kanazawa Loop Bus o un autobús urbano en dirección a Hashiba-cho y camine unos 5 minutos cruzando el río Asano. En taxi, el trayecto dura aproximadamente entre 10 y 15 minutos.
+    a: Tome el Kanazawa Loop Bus o un autobús urbano en dirección a Hashiba-cho y, al bajar, diríjase hacia el puente Asanogawa Ohashi. Desde allí hay un breve paseo hasta el barrio. La parada exacta depende de la línea de autobús. En taxi, el trayecto dura aproximadamente entre 10 y 15 minutos.
   - q: ¿Hay que pagar entrada para visitar el barrio de Higashi Chaya?
     a: 'No: se trata de un barrio de calles públicas, abierto las 24 horas y sin coste de acceso. Algunos lugares concretos, como la casa de té Shima o Kaikaro, cobran una pequeña tarifa para entrar.'
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: El flujo de visitantes se mantiene bajo entre las 7:00 y las 8:00 y de nuevo por la noche, entre las 20:00 y las 23:00 entre semana y entre las 21:00 y las 23:00 los fines de semana. Para encontrar las calles más vacías, lo ideal es llegar justo sobre las 7:00; conviene evitar la franja de 10:00 a 18:00 los fines de semana, que es la de mayor afluencia.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con dos o tres horas es suficiente para recorrer la calle principal, visitar uno o dos museos de casas de té y detenerse en alguna tienda de pan de oro. Si además se cruza a pie hasta el barrio de Kazuemachi, hay que sumar entre 20 y 30 minutos.
+    a: Con dos o tres horas es suficiente para recorrer la calle principal, visitar una o dos casas de té y detenerse en alguna tienda de pan de oro. Si además se cruza a pie hasta el barrio de Kazuemachi, hay que sumar entre 20 y 30 minutos.
   - q: ¿Se puede presenciar una actuación real de geishas?
     a: Algunas casas de té todavía ofrecen actuaciones, pero suelen ser con reserva previa y con aforo limitado, así que conviene organizarlo con antelación en lugar de esperar poder entrar sin más.
 ---
@@ -26,30 +26,30 @@ Este es Higashi Chaya, el mayor barrio de casas de té de geishas que se conserv
 
 Kanazawa se libró de los bombardeos que arrasaron la mayoría de las históricas ciudades castillo de Japón en 1945. Ese azar histórico explica que el barrio haya sobrevivido prácticamente intacto.
 
-Las ochaya de madera de dos plantas que aquí se conservan datan en su mayoría de la década de 1820, cuando el shogunato designó oficialmente esta zona como uno de los barrios de placer autorizados de la ciudad. Al recorrer la calle principal, Higashiyama-Chayagai, uno se encuentra ante tejido urbano auténtico, no ante una reconstrucción.
+Las ochaya de madera de dos plantas que aquí se conservan datan en su mayoría de la década de 1820, cuando el dominio de Kaga fundó este barrio junto con el de Nishi Chaya. Al recorrer la calle principal, Higashiyama-Chayagai, uno se encuentra ante tejido urbano auténtico, no ante una reconstrucción.
 
 ## Qué se puede ver y hacer realmente
 
 La arquitectura es la gran protagonista, pero hay suficientes atractivos como para llenar dos o tres horas.
 
-- **Las casas de té Shima y Kaikaro**: dos antiguas ochaya abiertas al público donde se pueden ver de cerca salas de tatami para actuaciones, escaleras lacadas en rojo e instrumentos de geisha
+- **Las casas de té Shima y Kaikaro**: abiertas a las visitas durante el día, permiten ver de cerca las salas de tatami donde se ofrecen actuaciones, las escaleras lacadas en rojo y los instrumentos de las geishas. Kaikaro también ofrece actuaciones privadas por la noche
 - **Tiendas de pan de oro**: Kanazawa produce casi la totalidad del pan de oro de Japón, y los comercios de la calle principal venden helado, sake y cosméticos espolvoreados con oro
 - **Hakuza Hikari Kura**: una tienda de pan de oro con una sorprendente sala dorada en la que se puede entrar
 - **Boutiques de lacas y artesanía de Kanazawa** escondidas en los callejones laterales que salen de la calle principal
 
-Conviene reservar al menos una hora solo para los dos museos-casas de té si se quiere contemplarlos con calma, en lugar de asomarse desde la puerta.
+Conviene reservar una hora solo para las dos casas de té si se quiere tomar asiento y contemplarlas con calma en lugar de limitarse a echar un vistazo desde la puerta.
 
 ## Cómo llegar
 
-Desde la estación de Kanazawa, se puede tomar el Kanazawa Loop Bus o un autobús urbano en dirección a Hashiba-cho, y luego caminar unos cinco minutos cruzando el río Asano por el puente Tenjinbashi.
+Desde la estación de Kanazawa, tome el Kanazawa Loop Bus o un autobús urbano en dirección a Hashiba-cho y, al bajar, diríjase hacia el puente Asanogawa Ohashi para llegar al barrio tras un breve paseo.
 
-Un taxi desde la estación cuesta algo más, pero evita cualquier cálculo sobre los horarios del autobús. En cualquier caso, vale la pena aminorar el paso al cruzar el río: los sauces se inclinan sobre el agua y los tejados del barrio van apareciendo poco a poco, en lugar de revelarse de golpe.
+Un taxi desde la estación cuesta algo más, pero evita cualquier cálculo sobre los horarios del autobús. En cualquier caso, vale la pena aminorar el paso al cruzar el río. Los sauces se inclinan sobre el agua y los tejados del barrio van apareciendo poco a poco, en lugar de revelarse de golpe.
 
 ## Cuándo ir
 
 Al ser un barrio al aire libre y sin entrada, en teoría se puede visitar las 24 horas del día, todos los días. Eso no significa que todas las horas sean iguales.
 
-Los datos de afluencia muestran que el ambiente se mantiene tranquilo entre las 7:00 y las 8:00 y de nuevo entre las 20:00 y las 23:00 entre semana (entre las 21:00 y las 23:00 los fines de semana); sin embargo, los sábados y domingos entre las 10:00 y las 18:00 son el momento en que los autobuses turísticos y los excursionistas de un día llenan la calle principal de punta a punta. Quien quiera fotografiar la calle de celosías vacía debería evitar por completo esa franja.
+Las calles están tranquilas entre las 7:00 y las 8:00 y de nuevo entre las 20:00 y las 23:00 entre semana (entre las 21:00 y las 23:00 los fines de semana). En cambio, los sábados y domingos entre las 10:00 y las 18:00, los grupos que llegan en autobús turístico y los excursionistas de un día abarrotan la calle principal hasta el punto de que se camina hombro con hombro. Quien quiera fotografiar la calle de celosías vacía debería evitar por completo esa franja.
 
 Muy temprano, especialmente hacia las 7:00, la luz suave ilumina las oscuras fachadas de madera y apenas hay nadie más alrededor. Por la noche, una vez cerradas las tiendas, las mismas calles adquieren una versión más tranquila y evocadora, con farolillos encendidos frente a algunas casas de té.
 

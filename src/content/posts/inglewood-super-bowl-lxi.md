@@ -29,17 +29,18 @@ tags:
 quickAnswer: Super Bowl LXI is the NFL's championship game at SoFi Stadium in Inglewood, California, on February 14, 2027. This is the second Super Bowl at SoFi. The National Football League publishes the schedule and official ticket links on nfl.com.
 faq:
   - q: When and where is Super Bowl LXI?
-    a: The date is February 14, 2027, a Sunday, and the venue is SoFi Stadium in Inglewood, California. This is the stadium's second Super Bowl, after Super Bowl LVI in February 2022.
+    a: The date is February 14, 2027, a Sunday, and the venue is SoFi Stadium in Inglewood, California. The stadium campus opens at 11:30am and kickoff is at 3:30pm Pacific time. This is the stadium's second Super Bowl, after Super Bowl LVI in February 2022.
   - q: Where are official Super Bowl LXI tickets sold?
     a: The National Football League lists its official ticketing and resale channels on nfl.com. Tickets are mobile, and buying through the league's channels is the usual way fans avoid the counterfeits that turn up every year.
   - q: How do fans get to SoFi Stadium without a car?
-    a: Many fans take Metro rail. The K Line stops at Downtown Inglewood station and the C Line serves Hawthorne/Lennox, and shuttle buses usually connect nearby stations to the stadium on big event days. Rideshare uses designated pickup zones.
+    a: Many fans take Metro rail. The C and K Lines stop at LAX/Metro Transit Center, where the SoFi Stadium Express leaves from Bus Bay 8. Rideshare uses designated pickup zones.
   - q: What can you bring into SoFi Stadium?
     a: NFL games use a clear-bag policy, so backpacks are not allowed, and tickets are scanned from a phone. The venue is cashless, so food and drink are paid for by card or mobile wallet.
   - q: What is near SoFi Stadium in Inglewood?
     a: The YouTube Theater is next door, and the Kia Forum is across the street. Randy's Donuts on Manchester Boulevard is a short ride away, and LAX is about three miles west, with a strip of hotels along Century Boulevard.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A stadium sunk below the flight path
@@ -72,7 +73,7 @@ Counterfeit Super Bowl tickets turn up every year. Fans who buy through the leag
 
 SoFi's rules for NFL games set the tone at the entrance, and Super Bowl security is stricter again. What fans usually carry and expect:
 
-- **Mobile tickets** on a phone, scanned at the gate. A charged battery matters.
+- **Mobile tickets** on a phone, scanned at the gate. Everyone needs a ticket, including infants. A charged battery matters.
 - **A clear bag** within the NFL's size limits, or a small clutch. Backpacks are turned away.
 - **A card or phone wallet.** SoFi operates as a cashless venue, so concession stands take cards and mobile payments.
 - **Layers.** February evenings in Inglewood turn cool after dark, and the stadium's open sides let the breeze in.
@@ -85,11 +86,11 @@ The stadium is about three miles east of LAX, close enough that many visitors fl
 
 Most fans use one of these routes:
 
-- **Metro rail.** The K Line stops at Downtown Inglewood station, and the C Line serves Hawthorne/Lennox. On big event days, shuttle buses usually link the stadium with nearby stations.
+- **Metro rail.** The C and K Lines stop at LAX/Metro Transit Center, and the SoFi Stadium Express leaves from Bus Bay 8 there.
 - **Rideshare.** Pickup and drop-off are confined to designated zones, and the post-game wait is long.
 - **Driving.** Super Bowl parking normally runs on passes bought in advance, and lots without one turn cars away.
 
-When the game ends, the crowd leaves all at once. Plenty of fans stay a while in the plaza or at a bar before heading for the trains.
+When the game ends, the crowd leaves all at once. Return shuttles run for 90 minutes after the game or until all waiting fans have boarded.
 
 ## Inglewood beyond the end zone
 

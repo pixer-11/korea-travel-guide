@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-penanjakan-bromo
-srcHash: '300912bb1512'
+srcHash: '91a58c30f686'
 title: 'Penanjakan Bromo: guía de viaje del monte Bromo (4.8★)'
 description: 'En la vertiente de Pasuruan del monte Bromo, en Java Oriental, Penanjakan Bromo es el principal mirador para ver amanecer sobre la caldera de Tengger. Conviene llegar antes del alba en la estación seca, más o menos de mayo a octubre. Valoración de 4.8★ (8,546 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En la vertiente de Pasuruan del monte Bromo, en Java Oriental, se encuentra Penanjakan Bromo, el principal mirador para contemplar el amanecer sobre la caldera de Tengger. El mejor momento para subir es antes del alba durante la estación seca, que va aproximadamente de mayo a octubre. Casi todo el mundo llega de madrugada en un todoterreno desde Cemoro Lawang o Tosari. Lleve ropa de abrigo de verdad y no espere estar solo, porque es uno de los miradores más concurridos de Indonesia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto frío hace y qué conviene llevar?
     a: A unos 2,700 metros de altitud y antes del alba, la temperatura puede rondar los cero grados. Lleve una chaqueta de abrigo, gorro, guantes y una bufanda o mascarilla para protegerse de la arena y del azufre. Si se le olvida algo, arriba hay vendedores que alquilan chaquetas y venden gorros de lana.
   - q: ¿El mirador está siempre abierto?
-    a: El parque nacional admite visitantes de un día desde medianoche hasta las 17:00. Restringe el acceso en caso de alerta volcánica y cierra durante las ceremonias tengger; el próximo cierre va de las 17:00 del 6 de enero de 2027 hasta el final del día siguiente, así que consulte la web oficial del parque antes de ir. Allí también se publican las tarifas de entrada vigentes.
+    a: El parque nacional admite visitantes de un día desde medianoche hasta las 17:00. Restringe el acceso en caso de alerta volcánica y cierra durante las ceremonias tengger, así que consulte la web oficial del parque antes de ir. Debe comprar la entrada al parque por internet en bromotenggersemeru.id y presentar el comprobante de compra en la entrada.
 ---
 
 ## Sobre la caldera con las primeras luces
@@ -24,7 +24,7 @@ Aquí el amanecer llega por capas. Al principio solo se distingue el cielo negro
 
 El cráter del Bromo aparece bajo y gris, del que brota sin cesar una columna de vapor. A su lado se alza el cono estriado del monte Batok. Al fondo, el Semeru, la cumbre más alta de Java, suele soltar una pequeña nube de ceniza. Todo el conjunto se encuentra dentro de la antigua caldera de Tengger, una inmensa depresión con el suelo cubierto de arena volcánica.
 
-Penanjakan es el borde elevado desde el que mejor se alinea esa vista. Pertenece al Parque Nacional de Bromo Tengger Semeru y se encuentra a unos 2,700 metros de altitud, por lo que el aire es frío y escasea el oxígeno. Miles de visitantes le dan muy buena nota en sus reseñas, aunque casi ninguno cuenta haberlo disfrutado en soledad.
+Penanjakan es el borde elevado desde el que mejor se alinea esa vista. Pertenece al Parque Nacional de Bromo Tengger Semeru y se encuentra a unos 2,700 metros de altitud, por lo que el aire es frío y escasea el oxígeno. Rara vez tendrá el mirador para usted solo.
 
 ## La subida a la montaña
 
@@ -35,7 +35,7 @@ Prácticamente todo el mundo sube en todoterreno. El vehículo habitual es el vi
 
 Los todoterrenos no llegan hasta arriba. El último tramo se hace a pie, cuesta arriba y entre puestos de comida. A esta altitud es normal quedarse sin aliento, así que tómeselo con calma.
 
-El parque nacional admite visitantes de un día desde medianoche hasta las 17:00. Aun así, el acceso al parque puede cerrarse por alertas volcánicas o ceremonias, por lo que conviene consultar la web oficial del parque nacional antes del viaje. Las tarifas de entrada se publican allí y en las puertas del parque.
+El parque nacional admite visitantes de un día desde medianoche hasta las 17:00. Aun así, el acceso al parque puede cerrarse por alertas volcánicas o ceremonias, por lo que conviene consultar la web oficial del parque nacional antes del viaje. Debe comprar la entrada al parque por internet en bromotenggersemeru.id y presentar el comprobante de compra en la entrada.
 
 ## Cómo hacerse con un sitio en la barandilla
 
@@ -46,7 +46,7 @@ La zona de observación consiste en varias terrazas escalonadas de hormigón ori
 - **Lleve billetes pequeños de rupias.** En los warung venden té y café calientes y fideos instantáneos. También hay vendedores que alquilan chaquetas y venden gorros de lana y guantes, y casi todo se paga en efectivo.
 - **Cierre el plan del todoterreno la noche anterior.** Las excursiones suelen incluir Penanjakan y el mar de arena. Confirme las paradas y el punto de encuentro, porque cientos de vehículos casi idénticos aparcan en la misma ladera.
 
-Si la plataforma principal está abarrotada, pregunte a su conductor por los miradores más bajos que hay a lo largo de la carretera, como Seruni Point o King Kong Hill. Desde ellos se contempla el Bromo y el Batok desde un ángulo parecido.
+Si la plataforma principal está abarrotada, pregunte a su conductor por King Kong Hill, un mirador situado más abajo, junto a la carretera, desde el que se contemplan el Bromo y el Batok desde un ángulo parecido. Seruni Point está en la otra ruta de acceso, en Ngadisari, en la vertiente de Probolinggo.
 
 ## Descenso al mar de arena
 
@@ -68,4 +68,4 @@ Reserve la mañana entera. Pasará alrededor de una hora en Penanjakan para ver 
 
 Conviene saber de antemano a qué se apunta: mucha gente, un madrugón y una espera a la intemperie con frío.
 
-A cambio, se obtiene un panorama que apenas ha cambiado desde que la gente empezó a subir hasta aquí para contemplarlo: tres volcanes, uno de ellos activo, que se elevan sobre un mar de nubes. Asuma que no estará solo y prepare bien el equipaje. Merece la pena vivirlo al menos una vez.
+A cambio, se obtiene un panorama que apenas ha cambiado desde que la gente empezó a subir hasta aquí para contemplar cómo tres volcanes, dos de ellos activos, se elevan sobre un mar de nubes. Asuma que no estará solo y prepare bien el equipaje. Merece la pena vivirlo al menos una vez.

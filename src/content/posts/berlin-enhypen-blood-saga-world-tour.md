@@ -42,7 +42,7 @@ faq:
     a: The East Side Gallery murals are directly across the road, the Oberbaum Bridge is at its eastern end, and the bars and restaurants around Simon-Dach-Straße are just north of Warschauer Straße station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights on the Spree
@@ -82,7 +82,8 @@ Driving rarely makes sense. Streets around the arena clog up before and after bi
 A few local habits make the evening smoother.
 
 - **Transport tickets:** paper BVG tickets need stamping in the small machines on platforms before boarding. Ticket inspectors in Berlin fine on the spot. Many visitors buy tickets in the BVG app instead.
-- **Bag rules:** German arenas usually restrict bag size, and the arena publishes its current rules on uber-arena.de.
+- **Bag rules:** bags have to be smaller than A4 (21 × 29.7 cm), and a ticket is no longer valid once its holder leaves the arena.
+- **Under-16s:** they need a parent, guardian or authorised adult with them, who needs a ticket too.
 - **Cup deposits:** many German venues charge a *Pfand* (deposit) on drinks cups, refunded when the cup goes back.
 - **Lightsticks:** ENGENE bring the official lightstick, and connected lightsticks often sync to the show's lighting.
 - **Merch:** queues for official merchandise often form on the plaza hours before doors, and fans typically split up so one person queues while another holds a place in the entry line.

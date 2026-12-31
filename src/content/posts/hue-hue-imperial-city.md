@@ -1,8 +1,6 @@
 ---
 title: 'Hue Imperial City: Travel Guide'
-description: >-
-  The Hue Imperial City (Đại Nội) is a walled palace-and-temple complex on the
-  north bank of the Perfume River, built from 1805 under the Nguyen Dynasty.
+description: The Hue Imperial City (Đại Nội) is a walled palace-and-temple complex on the north bank of the Perfume River, built from 1804 under the Nguyen Dynasty.
 country: Vietnam
 region: Hue
 category: attraction
@@ -23,54 +21,40 @@ gallery:
 place:
   id: ChIJ-zZHO4GhQTER8_Eb9kDoaEE
   name: Hue Imperial City
-  address: 'Huế, Hue, Vietnam'
+  address: Huế, Hue, Vietnam
   rating: 4.6
   userRatingsTotal: 24910
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4713272375747801587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4713272375747801587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 16.469527
   lng: 107.577432
   phone: +84 234 3523 237
-  openingHours:
-    - 'Monday: 7:00 AM – 5:30 PM'
-    - 'Tuesday: 7:00 AM – 5:30 PM'
-    - 'Wednesday: 7:00 AM – 5:30 PM'
-    - 'Thursday: 7:00 AM – 5:30 PM'
-    - 'Friday: 7:00 AM – 5:30 PM'
-    - 'Saturday: 7:00 AM – 5:30 PM'
-    - 'Sunday: 7:00 AM – 5:30 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - hue
   - top attraction
-quickAnswer: >-
-  The Hue Imperial City (Đại Nội) is a walled palace-and-temple complex on the
-  north bank of the Perfume River, built from 1805 under the Nguyen Dynasty.
-  Plan on 2.5–4 hours to see the Ngo Mon Gate, Thai Hoa Palace, the Forbidden
-  Purple City ruins, and several ancestral temples; go early morning or late
-  afternoon to avoid heat and tour-bus crowds. It's Hue's essential half-day
-  sight and a UNESCO World Heritage Site (part of the Complex of Hue Monuments).
+quickAnswer: The Hue Imperial City (Đại Nội) is a walled palace-and-temple complex on the north bank of the Perfume River, built from 1804 under the Nguyen Dynasty. Plan on 2.5–4 hours to see the Ngo Mon Gate, Thai Hoa Palace, the Forbidden Purple City ruins, and several ancestral temples; go early morning or late afternoon to avoid heat and tour-bus crowds. It's Hue's essential half-day sight and a UNESCO World Heritage Site (part of the Complex of Hue Monuments).
 faq:
   - q: How much time should I budget for the Hue Imperial City?
     a: Plan on 2.5–4 hours for a thorough visit; enthusiasts of history and architecture may want a full morning to also see the temples and residences beyond the main throne hall.
   - q: How do I get to the Imperial City from central Hue?
     a: It's on the north bank of the Perfume River, a 15–20 minute walk or 5-minute taxi/Grab ride from the hotel district south of the river, crossing Trang Tien Bridge to reach Ngo Mon Gate.
   - q: What's the best time of day or year to visit?
-    a: Go early morning (around opening time) or after 3pm to avoid heat and tour groups. October–January is cooler but can be rainy; May–August is hot with little shade inside the walls.
+    a: Go at opening or after 3pm to avoid heat and tour groups. From March 16 to October 15, tickets are sold from 6:30am to 5:30pm and the complex closes at 6:30pm. From October 16 to March 15, tickets are sold from 7am to 5pm and the complex closes at 6pm. October–January is cooler but can be rainy; May–August is hot with little shade inside the walls.
   - q: Is the Imperial City worth combining with other sights?
     a: Yes, it pairs naturally with a Perfume River boat trip to the nearby Nguyen royal tombs (Tu Duc, Khai Dinh, Minh Mang) and with a food stop near Dong Ba Market for bun bo Hue.
   - q: Do I need a guide inside the complex?
     a: English signage is limited, so hiring a guide or audio guide near the ticket entrance helps make sense of the Nguyen Dynasty history, especially in the Forbidden Purple City ruins.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-Hue served as the political and cultural capital of Vietnam's Nguyen Dynasty from 1802 to 1945, and the Imperial City (locally called Đại Nội) was its walled seat of power, modeled loosely on Beijing's Forbidden City but adapted to Vietnamese geomancy and scale. Inside its roughly 2km-per-side ramparts and moat sit palaces, dynastic temples, gardens, and the remnants of the Forbidden Purple City, where only the emperor, his family, and eunuchs were once permitted.
+Hue served as the political and cultural capital of Vietnam's Nguyen Dynasty from 1802 to 1945, and the Imperial City (locally called Đại Nội) was its walled seat of power, modeled loosely on Beijing's Forbidden City but adapted to Vietnamese geomancy and scale. Inside its nearly square ramparts, roughly 600 meters on each side, and moat sit palaces, dynastic temples, gardens, and the remnants of the Forbidden Purple City, where only the emperor, his family, and eunuchs were once permitted.
 
-Much of it was damaged during the 1968 Tet Offensive and decades of war and neglect, but restoration since the 1990s (with UNESCO backing) has brought back gate towers, throne halls, and roof details in vivid reds, golds, and glazed tile. With a 4.6 rating across more than 23,000 reviews, it's consistently rated Hue's top attraction, and it's the anchor of the wider "Complex of Hue Monuments" World Heritage listing.
+Much of it was damaged during the 1968 Tet Offensive and decades of war and neglect, but restoration since the 1990s (with UNESCO backing) has brought back gate towers, throne halls, and roof details in vivid reds, golds, and glazed tile. It's the anchor of the wider "Complex of Hue Monuments" World Heritage listing.
 
 ## Getting there
 
@@ -89,12 +73,12 @@ Cyclos and metered taxis wait along the riverfront road (Le Duan Street); agree 
 
 ## When to go and how long to stay
 
-Budget 2.5 to 4 hours for an unhurried visit; history enthusiasts can spend a full morning. Arrive at opening time (typically early morning, roughly 7–8am) or after 3pm to dodge both the midday heat and the largest tour groups, since Hue's summer sun (May–August) can be intense with little shade inside the walls. The wetter, cooler months (October–January) bring occasional rain but more comfortable walking temperatures.
+Budget 2.5 to 4 hours for an unhurried visit; history enthusiasts can spend a full morning. Arrive at opening time or after 3pm to dodge both the midday heat and the largest tour groups, since Hue's summer sun can be intense from May to August with little shade inside the walls. From March 16 to October 15, tickets are sold from 6:30am to 5:30pm and the complex closes at 6:30pm. From October 16 to March 15, tickets are sold from 7am to 5pm and the complex closes at 6pm. The wetter, cooler months (October–January) bring occasional rain but more comfortable walking temperatures.
 
 Hire an on-site guide or rent an audio guide near the ticket booth. The site has limited English signage, and a guide's context on Nguyen Dynasty history and feng shui layout adds considerably to a self-guided walk.
 
 ## Nearby & tips
 
-Wear comfortable shoes: the complex is vast and mostly outdoors with gravel paths and uneven stone. Bring water and a hat, since shaded rest areas are limited. After the Imperial City, cross back toward the river to try Hue's signature dishes, bun bo Hue (spicy beef noodle soup), and banh khoai (crispy turmeric pancakes), at stalls near Dong Ba Market, a short walk east along the riverbank.
+Wear comfortable shoes: the complex is vast and mostly outdoors with gravel paths and uneven stone. Bring water and a hat, since shaded rest areas are limited. Revealing shorts, tank tops and short skirts are prohibited in places of worship. After the Imperial City, cross back toward the river to try Hue's signature dishes, bun bo Hue (spicy beef noodle soup), and banh khoai (crispy turmeric pancakes), at stalls near Dong Ba Market, a short walk east along the riverbank.
 
 Dong Ba itself is worth a browse for conical hats and local textiles. Photographers should note the flag tower and moat are especially photogenic near sunset from the riverside park opposite Ngo Mon Gate. Confirm current opening hours and admission fees locally or through the official Hue Monuments Conservation Centre before visiting, as these are periodically adjusted.

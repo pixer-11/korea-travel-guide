@@ -1,6 +1,6 @@
 ---
 title: "Gaya Street Market: Kota Kinabalu Travel Guide (4.4★)"
-description: 'Gaya Street Market takes over Gaya Street (Jalan Gaya) in central Kota Kinabalu on three days only: Friday and Saturday evenings from 5pm to midnight, and Sunday from 5am to 12:45pm. 4.4★ (8,991 reviews). What visitors say, hours, and tips.'
+description: Gaya Street Market takes over Gaya Street (Jalan Gaya) in central Kota Kinabalu on Friday and Saturday evenings from 6pm to midnight and Sunday from 6am to 1pm. 4.4★ (8,991 reviews). What visitors say, hours, and tips.
 country: "Malaysia"
 region: "Kota Kinabalu"
 category: "hidden-gem"
@@ -20,42 +20,44 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Cake_in_Gaya_Street_Market,_Kota_Kinabalu_(2).jpg"
 place:
-  id: "ChIJtTcGh49pOzIRbVb66G8asPs"
-  name: "Gaya Street Market"
-  address: "Gaya Street, Kota Kinabalu, 88000 Kota Kinabalu, Sabah, Malaysia"
+  id: ChIJtTcGh49pOzIRbVb66G8asPs
+  name: Gaya Street Market
+  address: Gaya Street, Kota Kinabalu, 88000 Kota Kinabalu, Sabah, Malaysia
   rating: 4.4
   userRatingsTotal: 8991
-  googleMapsUrl: "https://maps.google.com/?cid=18136024767373399661&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=18136024767373399661&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 5.9823001
   lng: 116.0763432
-  phone: "+60 10-954 3651"
+  phone: +60 10-954 3651
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: Closed"
-    - "Thursday: Closed"
-    - "Friday: 5:00 PM – 12:00 AM"
-    - "Saturday: 5:00 PM – 12:00 AM"
-    - "Sunday: 5:00 AM – 12:45 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: Closed'
+    - 'Thursday: Closed'
+    - 'Friday: 6:00 PM – 12:00 AM'
+    - 'Saturday: 6:00 PM – 12:00 AM'
+    - 'Sunday: 6:00 AM – 1:00 PM'
+  hoursSource: https://sabahtourism.com/article/gaya-street-the-sensational-weekend-street/?locale=zh_cn
 tags:
   - "kota kinabalu"
   - "local market"
-quickAnswer: "Gaya Street Market takes over Gaya Street (Jalan Gaya) in central Kota Kinabalu on three days only: Friday and Saturday evenings from 5pm to midnight, and Sunday from 5am to 12:45pm. For the classic Sunday market of produce, plants, crafts and breakfast snacks, come soon after dawn, before the heat and the heaviest crowds. Monday to Thursday there is no market at all."
+quickAnswer: Gaya Street Market takes over Gaya Street (Jalan Gaya) in central Kota Kinabalu on Friday and Saturday evenings from 6pm to midnight and Sunday from 6am to 1pm. For the classic Sunday market of produce, plants, crafts and breakfast snacks, come soon after dawn, before the heat and the heaviest crowds. Monday to Thursday there is no market at all.
 faq:
-  - q: "What days is Gaya Street Market open?"
-    a: "It runs only three days a week: Friday and Saturday from 5pm to midnight, and Sunday from 5am to 12:45pm. It is closed Monday to Thursday."
-  - q: "Should I go on Sunday morning or a weekend evening?"
-    a: "Go on Sunday morning for the classic market of produce, plants, crafts and souvenirs. Choose Friday or Saturday evening if you mainly want street food and a cooler stroll after a day on the islands."
-  - q: "What is the best time to go on a Sunday?"
-    a: "Come in the first few hours after the 5am opening, before the late-morning heat and before the crowd builds. The market packs up at 12:45pm, so don't leave it until the afternoon."
-  - q: "How do I get to Gaya Street Market?"
-    a: "It runs along Gaya Street in central Kota Kinabalu. Walk from a central hotel or take a Grab and get dropped off at one end, because the stalls take over the road and parking nearby is difficult."
-  - q: "What else is nearby?"
-    a: "Atkinson Clock Tower and the Signal Hill Observatory Platform are close by. Jesselton Point, where boats leave for Tunku Abdul Rahman Park, is a short walk away, so the market fits well before an island trip."
+  - q: What days is Gaya Street Market open?
+    a: The street closes for the night market from 6pm to midnight on Friday and Saturday, and the Sunday market runs from 6am to 1pm. It is closed Monday to Thursday.
+  - q: Should I go on Sunday morning or a weekend evening?
+    a: Go on Sunday morning for the classic market of produce, plants, crafts and souvenirs. Choose Friday or Saturday evening if you mainly want street food and a cooler stroll after a day on the islands.
+  - q: What is the best time to go on a Sunday?
+    a: Come in the first few hours after the 6am opening, before the late-morning heat and before the crowd builds. The market packs up at 1pm, so don't leave it until the afternoon.
+  - q: How do I get to Gaya Street Market?
+    a: It runs along Gaya Street in central Kota Kinabalu. Walk from a central hotel or take a Grab and get dropped off at one end, because the stalls take over the road and parking nearby is difficult.
+  - q: What else is nearby?
+    a: Atkinson Clock Tower and the Signal Hill trail are close by. The observatory platform is closed to visitors, and no reopening date has been announced. Jesselton Point, where boats leave for Tunku Abdul Rahman Park, is a short walk away, so the market fits well before an island trip.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A street that changes shape three times a week
@@ -68,15 +70,15 @@ What you walk into is a long, straight corridor of canopies running down the mid
 
 The schedule is the thing most visitors get wrong. Gaya Street hosts two quite different events, and it matters which one you come for.
 
-- **Friday and Saturday, 5pm to midnight:** the evening edition. It leans towards cooked food, snacks, drinks and casual browsing once the day's heat has gone.
-- **Sunday, 5am to 12:45pm:** the long-running Sunday market. This is the one Kota Kinabalu is known for, with fresh produce, plants, household goods, handicrafts and souvenirs.
+- **Friday and Saturday evenings.** The street closes for the night market from 6pm to midnight. It leans towards cooked food, snacks, drinks and casual browsing once the day's heat has gone.
+- **Sunday.** The long-running Sunday market runs from 6am to 1pm. This is the one Kota Kinabalu is known for, with fresh produce, plants, household goods, handicrafts and souvenirs.
 - **Monday to Thursday:** closed. You'll find the street and its shops, but no stalls.
 
 If you are only in town midweek, you haven't missed a hidden trick. There is simply nothing on. Build the market into a weekend, or rearrange your island day around it.
 
 ## The Sunday dawn shift
 
-Sunday is an early-riser's market, and the 5am start is real. Vendors set up in the half-dark. The first people browsing are shoppers with baskets, buying greens, fruit and plants for the week before the sun gets hot.
+Sunday is an early-riser's market, and the 6am start is real. Vendors set up in the half-dark. The first people browsing are shoppers with baskets, buying greens, fruit and plants for the week before the sun gets hot.
 
 Get there early. Kota Kinabalu is close to the equator, so by late morning the heat is heavy. Tour groups and late breakfasters also build up as the hours pass. Aim for the first few hours, eat breakfast from the stalls, and you can be finished before the heat sets in.
 
@@ -109,7 +111,7 @@ Gaya Street is in the city centre, on the flat grid between the waterfront and S
 Parking nearby is hard on market days, because the stalls fill the road itself. Get dropped off at one end and walk the length. You can easily tie the market to nearby sights:
 
 - **Atkinson Clock Tower**, built in 1905 and one of the few structures that survived the Second World War, sits at the foot of Signal Hill
-- **Signal Hill Observatory Platform**, above it, for a view over the town and the islands
+- **Signal Hill trail**, above it, remains open, but the observatory platform is closed and no reopening date has been announced
 - **Jesselton Point**, the ferry terminal for Tunku Abdul Rahman Park, a short walk away
 
 A Sunday that pairs an early market with a late-morning boat to the islands makes good use of the day. Check the ferry times first.
@@ -130,4 +132,4 @@ Some Sunday stalls sell live animals, and some visitors find this uncomfortable.
 
 An hour is enough for a single walk down and back with a snack. Two hours is better if you want to shop for crafts properly or eat your way through a meal. Many people make the Sunday market their whole morning and then head for the coffee shops in the old town.
 
-Whichever day you choose, check the time before you set off. Friday and Saturday stalls don't open until 5pm. On Sunday the market is finished by early afternoon, closing at 12:45pm, and arriving after lunch means walking down an empty street.
+Whichever day you choose, check the time before you set off. On Friday and Saturday the street closes for the night market at 6pm. On Sunday the market is finished by early afternoon, closing at 1pm, and arriving after lunch means walking down an empty street.

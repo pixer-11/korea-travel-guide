@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-sixdays-berlin-berlin-six-day-race
-srcHash: 'f8b3219aea1c'
+srcHash: 'd993f7d9010f'
 title: 'SixDays Berlin (Seis Días de Berlín): fechas, entradas y sede (Berlín)'
 description: Las fechas de SixDays Berlin (Seis Días de Berlín) son el 29 y el 30 de enero de 2027, y la sede es el Velodrom, en el barrio berlinés de Prenzlauer Berg.
 quickAnswer: Las fechas de SixDays Berlin (Seis Días de Berlín) son el 29 y el 30 de enero de 2027, y la sede es el Velodrom, en el barrio berlinés de Prenzlauer Berg. El organizador vende las entradas a través de su tienda oficial de SixDays Berlin y publica el programa de carreras. Desde la estación de S-Bahn Landsberger Allee, en la línea circular (Ring), hasta el Velodrom hay un breve paseo a pie.
@@ -59,7 +59,7 @@ A finales de enero, Berlín es una ciudad fría que a media tarde suele estar ya
 
 ## Cómo aprovechar la velada: gradas, zona central y cola de la barra
 
-La tienda oficial de entradas de SixDays Berlin, gestionada por el organizador, vende entradas para varias categorías de asiento. Los menores de 16 años deben acudir acompañados de uno de sus padres, de su tutor o de un adulto autorizado. El tamaño máximo de los bolsos es A4 (20 × 30 cm) y los más grandes deben dejarse en consigna. Desde las gradas se domina todo el óvalo y se aprecia mejor que en ningún otro sitio el relevo de una Madison. Con acceso a la zona central, la experiencia es la inversa: los ciclistas pasan zumbando por todos lados y el griterío del público rebota en las paredes del cuenco.
+La tienda oficial de entradas de SixDays Berlin, gestionada por el organizador, vende entradas para varias categorías de asiento. El público debe presentar un documento de identidad junto con la entrada, y los menores de 16 años deben acudir acompañados de uno de sus padres, de su tutor o de un adulto autorizado. El tamaño máximo de los bolsos es A4 (20 × 30 cm) y los más grandes deben dejarse en consigna. Desde las gradas se domina todo el óvalo y se aprecia mejor que en ningún otro sitio el relevo de una Madison. Con acceso a la zona central, la experiencia es la inversa: los ciclistas pasan zumbando por todos lados y el griterío del público rebota en las paredes del cuenco.
 
 Algunas costumbres de los habituales:
 

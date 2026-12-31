@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ibiza-las-dalias-de-ibiza
-srcHash: '6fafdd3b1cd0'
+srcHash: '94501f7e4123'
 title: 'Las Dalias de Ibiza: guía de viaje (4,2★)'
 description: 'Las Dalias de Ibiza es un mercadillo hippy artesanal situado en el kilómetro 12 de la carretera hacia Sant Carles de Peralta, en el noreste de Ibiza. 4,2★ (12.949 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Las Dalias de Ibiza es un mercadillo hippy artesanal situado en el kilómetro 12 de la carretera hacia Sant Carles de Peralta, en el noreste de Ibiza. En los puestos se venden jabones artesanales, joyas y ropa, con zonas de comida y música de DJ, y el sábado es el día tradicional de mercado. Es muy popular, así que conviene llegar temprano, reservar unas dos horas y consultar la web oficial para conocer el horario vigente y los posibles mercadillos nocturnos de verano antes de ponerse en marcha.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Se recomienda reservar unas dos horas para recorrer todas las filas de puestos, comparar precios y hacer una pausa para comer o tomar algo. Conviene añadir más tiempo si se piensa visitar después el pueblo de Sant Carles o alguna cala cercana.
   - q: ¿Hay aparcamiento en Las Dalias?
-    a: El aparcamiento se realiza en zonas informales y a lo largo de la carretera cercana. Se llena pronto en los días de más afluencia, así que llegar a la hora de apertura ofrece la mejor opción de encontrar sitio cerca de la entrada.
+    a: Las Dalias cuenta con un aparcamiento junto a la entrada principal del mercado y hay otros dos aparcamientos cerca. Se llena pronto en los días de más afluencia, así que llegar a la hora de apertura ofrece la mejor opción de encontrar sitio cerca de la entrada.
   - q: ¿Qué más hay cerca?
     a: El pueblo de Sant Carles está a un breve trayecto por la carretera. Las calas de Cala Llenya y Cala Mastella, así como la playa de Aigües Blanques, se encuentran a poca distancia en coche, y el mercadillo hippy de Punta Arabí, en Es Canar, se celebra los miércoles en temporada.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Los coches se detienen en el arcén mucho antes de llegar a la entrada. La gente recorre a pie el último tramo de la carretera de Sant Carles, cargando bolsas y preguntándose con qué las llenarán. Tras la puerta, el mercado se extiende por un jardín de árboles y paredes encaladas: puesto tras puesto bajo toldos, telas colgando por encima y plata dispuesta sobre paños.
 
-Esto es Las Dalias de Ibiza, el mercadillo hippy más conocido de la isla. No es un secreto ni pretende serlo. Atrae a mucha gente, cosecha muy buenas reseñas y vive de lo artesanal, lo aromático y lo ligeramente bohemio. Un poco de estrategia hace que la visita resulte mucho más agradable.
+Esto es Las Dalias de Ibiza, el mercadillo hippy más conocido de la isla. No es un secreto ni pretende serlo. Atrae a mucha gente y vive de lo artesanal, lo aromático y lo ligeramente bohemio. Un poco de estrategia hace que la visita resulte mucho más agradable.
 
 ## Qué se encuentra en los puestos
 
@@ -49,7 +49,7 @@ El mercadillo nació de aquel ambiente y comenzó en 1985. Los puestos artesanal
 
 La dirección es simplemente *Carretera, Km. 12*, en la vía que va hacia el norte desde Santa Eulària des Riu hasta el pueblo de Sant Carles de Peralta. En coche, el trayecto es corto desde Santa Eulària y de aproximadamente media hora desde Ibiza ciudad, según el tráfico.
 
-- **En coche:** el aparcamiento se hace en zonas informales y a lo largo de la carretera cercana. En los días de más afluencia se llena pronto, y caminar desde un lugar alejado puede hacerse largo bajo el sol en el arcén.
+- **En coche:** el aparcamiento de Las Dalias está junto a la entrada principal del mercado y tiene capacidad para 700 coches y 100 motos. En los días de más afluencia se llena pronto, y caminar desde un lugar alejado puede hacerse largo bajo el sol en el arcén.
 - **En autobús:** hay líneas públicas entre Santa Eulària y Sant Carles. Conviene consultar el horario vigente con la compañía de autobuses de la isla, ya que la frecuencia varía según la temporada.
 - **En taxi:** resulta práctico para la vuelta, sobre todo si se ha comprado más de lo previsto. En el campo escasean las paradas de taxi, así que es mejor acordar la hora de recogida con antelación.
 

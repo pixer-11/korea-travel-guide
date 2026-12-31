@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-10km-des-champs-elysees
-srcHash: '213f9e7ad19d'
+srcHash: 'a12d10c47e5e'
 title: '10km des Champs-Élysées: fechas, dorsales y lugar de salida (París)'
 description: La 10km des Champs-Élysées es el domingo 7 de febrero de 2027, con la primera salida a las 10:30. Los dorsales se recogen el viernes o el sábado, nunca el mismo día.
 quickAnswer: La fecha de la 10km des Champs-Élysées es el domingo 7 de febrero de 2027. La primera salida es a las 10:30 en la avenida de los Campos Elíseos (Avenue des Champs-Élysées), junto al Pavillon Ledoyen, en el distrito 8 de París. Los dorsales se recogen allí el viernes 5 o el sábado 6 de febrero; la mañana de la carrera no se entrega ninguno. Esta quinta edición de la carrera cuenta con el patrocinio de FULFIL y forma parte del Paris Masters Circuit 2027. La estación de metro más próxima a la salida es Champs-Élysées–Clemenceau (líneas 1 y 13).
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está exactamente la salida?
     a: La salida está en la avenida de los Campos Elíseos, junto al Pavillon Ledoyen, en los jardines del tramo bajo de la avenida, el más cercano a la plaza de la Concordia, en el distrito 8. La estación de metro más próxima es Champs-Élysées–Clemenceau (líneas 1 y 13), y la de Concorde queda a pocos minutos a pie.
   - q: ¿Necesitan certificado médico los corredores extranjeros?
-    a: No. Los adultos necesitan una licencia de la Fédération Française d'Athlétisme o el certificado del Parcours Prévention Santé (PPS), un curso de salud en línea que se hace en pps.athle.fr. El PPS vale tres meses, así que hay que hacerlo en los tres meses anteriores a la carrera.
+    a: No. Los adultos necesitan una licencia de la Fédération Française d'Athlétisme o un Pass Prévention Santé (PPS), que se obtiene en pps.athle.fr. El PPS tiene una validez de un año a partir de la fecha de emisión.
   - q: ¿Cómo es el firme del recorrido?
     a: Casi todo son calles de la ciudad. El tramo de los Campos Elíseos, entre los kilómetros seis y ocho, no es de asfalto liso, sino de adoquines de granito. Sube suavemente desde el Rond-Point hacia el Arco de Triunfo y luego vuelve a bajar.
   - q: ¿Qué se puede hacer cerca de la salida después de la carrera?
@@ -64,22 +64,22 @@ El plano y un archivo GPX del recorrido están en la web de la organización, 10
 
 ## Dorsales, inscripción y documentos exigidos en Francia
 
-En una carrera de ruta, la «entrada» es el dorsal, que en francés se llama *dossard*. Las plazas se venden en la web de inscripciones Klikego, enlazada desde 10kmchampselysees.fr, y la camiseta de la carrera está incluida.
+En una carrera de ruta, la «entrada» es el dorsal, que en francés se llama *dossard*. Las plazas se venden en la web de inscripciones Klikego, a la que se accede desde 10kmchampselysees.fr. Klikego también gestiona el intercambio de dorsales. Los dorsales solidarios se ofrecen por separado y la camiseta de la carrera está incluida.
 
-**La mañana de la carrera no se entregan dorsales, sin excepciones.** Se recogen el viernes 5 de febrero de 13:00 a 19:00 o el sábado 6 de febrero de 10:00 a 18:30, en la vía lateral del extremo bajo de la avenida, frente al Pavillon Ledoyen. Hay que mostrar un documento de identidad y el código QR que Klikego envía por correo electrónico el miércoles 3 de febrero. Otra persona puede recoger el dorsal con ese código y una copia del documento del corredor. Está prohibido correr con el dorsal de otra persona.
+**La mañana de la carrera no se entregan dorsales, sin excepciones.** El horario de recogida es el viernes 5 de febrero de 13:00 a 19:00 o el sábado 6 de febrero de 10:00 a 18:30, en la Avenue des Champs-Élysées, a la altura del Pavillon Ledoyen. Hay que mostrar un documento de identidad y el código QR que Klikego envía por correo electrónico el miércoles 3 de febrero. Otra persona puede recoger el dorsal con ese código y una copia del documento del corredor. Está prohibido correr con el dorsal de otra persona.
 
 Los trámites sorprenden a muchos corredores extranjeros. Ya no se pide certificado médico. Los adultos necesitan uno de estos dos documentos:
 
 - una licencia de atletismo de la Fédération Française d'Athlétisme
-- el certificado del *Parcours Prévention Santé* (PPS), un curso de salud en línea que se hace en pps.athle.fr y vale tres meses
+- un *Pass Prévention Santé* (PPS), que se obtiene en pps.athle.fr y tiene una validez de un año a partir de la fecha de emisión
 
-El documento se sube a la cuenta de Klikego del corredor, y el dorsal solo se entrega cuando el expediente está completo. Se puede participar desde la categoría francesa *cadet*, que empieza a los 16 años. Los menores de 18 presentan en su lugar una autorización de los padres y una declaración firmada.
+El documento se sube a la cuenta de Klikego del corredor, y el dorsal solo se entrega cuando el expediente está completo. Se puede participar desde la categoría francesa *cadet*, que empieza a los 16 años. Los menores de 18 años presentan una autorización de los padres, una declaración firmada y el certificado que se obtiene al cumplimentar el cuestionario de salud de la federación. Deben rellenarlo con uno de sus padres antes de cada carrera.
 
 ## La mañana de la carrera en los Campos Elíseos
 
 Los corredores suelen llegar a la zona de salida mucho antes de su tanda. La consigna gratuita, en camiones, está en la Avenue Winston-Churchill de 9:30 a 13:30 y admite bolsas de hasta 40 × 60 cm. El color del dorsal indica a qué zona de salida hay que ir. Las liebres de 40, 45, 50, 55 y 60 minutos corren con una bandera a la espalda, y unos 20 minutos antes de la salida hay un calentamiento con música. Muchos acuden con una prenda vieja encima y se la quitan justo antes del pistoletazo.
 
-A lo largo del recorrido, el público grita *«Allez!»* seguido del nombre del corredor, si lo lleva impreso en el dorsal. Con los desconocidos basta un aplauso y un *«bon courage»*. **Durante el recorrido no hay agua.** Los envases desechables están prohibidos, así que la comida y la bebida esperan solo en la meta, y quien necesite beber por el camino lo lleva encima. Pasada 1 hora y 30 minutos, las calles se reabren al tráfico y la organización ya no responde de quien siga corriendo.
+A lo largo del recorrido, el público grita *«Allez!»* seguido del nombre del corredor, si lo lleva impreso en el dorsal. Con los desconocidos bastan un aplauso y un *«bon courage»*. **Durante el recorrido no hay agua.** Los envases desechables están prohibidos, así que la comida y la bebida esperan solo en la meta, y quien necesite beber por el camino lo lleva encima. Pasada 1 hora y 30 minutos, las calles se reabren al tráfico y la organización ya no responde de quien siga corriendo.
 
 Para quienes van a mirar, algunas costumbres facilitan las cosas:
 

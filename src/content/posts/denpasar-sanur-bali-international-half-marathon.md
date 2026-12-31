@@ -18,7 +18,7 @@ faq:
   - q: When is the Sanur Bali International Half Marathon?
     a: The race takes place on February 7, 2027, in Sanur, Denpasar, Bali.
   - q: What distances can I enter?
-    a: 'There are three distances: 5K, 10K and the half marathon (21.1K). Registration details and tickets are on the event''s official site.'
+    a: There are three distances, the 5K, 10K and half marathon (21.1K). Runners must be at least 12 for the 5K, 14 for the 10K and 16 for the half marathon on race day. Registration details and tickets are on the event's official site. Entries are personal, so another runner cannot take a registered place.
   - q: How do I get to Sanur from Bali's airport?
     a: Sanur is roughly 15–20 km from I Gusti Ngurah Rai International Airport along the Ngurah Rai Bypass. The drive usually takes 30–45 minutes by Grab, Gojek or Bluebird taxi.
   - q: What is the weather like in February?
@@ -36,6 +36,7 @@ heroImage:
     x: 50
     'y': 50
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 ## Three distances on Bali's east coast
@@ -44,15 +45,15 @@ Sanur faces sunrise. This stretch of Denpasar looks east across the Badung Strai
 
 The Sanur Bali International Half Marathon takes place on February 7, 2027. It is an annual international race with three distances:
 
-- **5K**: the entry point for first-timers and families
-- **10K**: the mid-distance most travelling runners pair with a holiday
+- **5K**: the entry point for first-timers and families with runners aged 12 or over
+- **10K**: the mid-distance for runners aged 14 or over that most travelling runners pair with a holiday
 - **Half marathon (21.1K)**: the headline race
 
-The organiser publishes registration, route and start-time details on the event's official site.
+The organiser publishes registration, route and start-time details on the event's official site. Race packs are collected before race day, and there is no collection on Sunday, February 7. Anyone collecting for another runner needs printed proof of identity for both people.
 
 ## Heat, humidity and February
 
-February falls in Bali's wet season. Mornings are humid even before the sun clears the horizon, and heavy showers usually arrive in the afternoon. Road races in Bali typically start before dawn, which keeps the half marathon field out of the worst heat.
+February falls in Bali's wet season. Mornings are humid even before the sun clears the horizon, and heavy showers usually arrive in the afternoon. Road races in Bali typically start before dawn to stay out of the worst heat.
 
 Runners coming from colder climates usually treat 21K here as harder than the same distance at home. Many pick a target pace slower than their personal best. Hydration matters more than kit. Lightweight, quick-drying clothing copes with both sweat and a passing downpour.
 
@@ -64,7 +65,7 @@ Most international runners stay in Sanur itself, so they can walk to the start. 
 
 ## Race-weekend habits in Sanur
 
-Sanur goes to bed early and wakes early. On ordinary mornings the paved beach path fills with walkers and cyclists before 7am, and race morning starts even earlier.
+Sanur goes to bed early and wakes early. On ordinary mornings the paved beach path fills with walkers and cyclists before 7am.
 
 - **Watch your feet.** Small palm-leaf offerings called *canang sari*, with flowers and incense, sit on pavements and doorsteps every day. Step around them.
 - **Carry some rupiah.** Card payment works in hotels and larger cafés. Beachfront warung and street stalls usually want cash.

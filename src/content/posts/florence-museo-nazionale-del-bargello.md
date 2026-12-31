@@ -63,7 +63,7 @@ faq:
   - q: When is the quietest time to visit the Bargello?
     a: BestTime's forecast doesn't name a single quietest hour. It does show weekends from 10am to 6pm as typically the busiest time, so avoid that window. Come on a weekday, or arrive at the 8:15am opening on a Saturday or Sunday, before the usual peak.
   - q: Is the Bargello open on Mondays?
-    a: No. It's closed on Mondays and open Tuesday to Sunday, 8:15am–6:50pm. State museum hours change through the year and around holidays, so check the official Musei del Bargello site for this month's times.
+    a: No. It's closed on Mondays and open Tuesday to Sunday from 8:15am to 6:50pm. Last admission is at 6:10pm. State museum hours change through the year and around holidays, so check the official Musei del Bargello site for this month's times.
   - q: How long do I need at the Bargello?
     a: About two hours covers the courtyard, the ground-floor Michelangelo room and Donatello's hall on the first floor. Sculpture enthusiasts can easily spend longer upstairs with the della Robbia terracottas and the chapel frescoes.
   - q: What are the must-see works at the Bargello?
@@ -72,11 +72,12 @@ faq:
     a: Walk south along Via del Proconsolo for about five minutes. The entrance is at number 4, opposite the Badia Fiorentina. From Santa Maria Novella train station, allow 15–20 minutes on foot.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
-Florence's great sculpture museum looks like a fortress because, for most of its life, it was one. It has rough stone walls, a crenellated roofline and a slim tower rising over Via del Proconsolo. Behind that front, Michelangelo's first major statue shares the building with Donatello's bronze David.
+Florence's great sculpture museum looks like a fortress, though it began life as a civic palace. It has rough stone walls, a crenellated roofline and a slim tower rising over Via del Proconsolo. Behind that front, Michelangelo's first major statue shares the building with Donatello's bronze David.
 
-It is one of the most-reviewed museums in a city full of them. Still, it rarely gets the crowd pressure of the Uffizi or the Accademia, and that's the reason to come.
+It is one of Florence's best-known museums. Still, it rarely gets the crowd pressure of the Uffizi or the Accademia, and that's the reason to come.
 
 ## A palace built to keep order
 
@@ -111,7 +112,7 @@ His earlier marble David is in the same space. So is the original St George, bro
 
 Don't skip the two small bronze panels on the wall. In 1401, Brunelleschi and Ghiberti each made a Sacrifice of Isaac for the competition to design the Baptistery doors. Ghiberti won.
 
-Seen side by side, they are the start of the Florentine Renaissance in two square-ish frames. Upstairs again, you'll find Verrocchio's David, glazed blue-and-white terracottas by the della Robbia family, and the chapel frescoes from Giotto's circle.
+Seen side by side, they are the start of the Florentine Renaissance in two square-ish frames. On the same floor, look for the chapel frescoes from Giotto's circle. Upstairs again, you'll find Verrocchio's David and glazed blue-and-white terracottas by the della Robbia family.
 
 ## Getting to Via del Proconsolo
 
@@ -127,7 +128,7 @@ The entrance is at Via del Proconsolo 4, across the street from the Badia Fioren
 
 The forecast pattern here is simple. Weekends from 10am to 6pm are typically the busiest stretch, so try not to arrive in that window on a Saturday or Sunday.
 
-On a weekend, come right at the 8:15am opening, which falls before the peak. Better still, come on a weekday. The museum is closed on Mondays, which catches out many visitors on short trips.
+On a weekend, come right at the 8:15am opening, which falls before the peak. Better still, come on a weekday. The museum is closed on Mondays, which catches out many visitors on short trips. Last admission is at 6:10pm, 40 minutes before closing.
 
 Opening times at Italian state museums change through the year and around holidays. Check this month's hours on the official Musei del Bargello site before you set out. That site also lists current ticket prices and lets you book a timed slot.
 

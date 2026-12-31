@@ -24,25 +24,23 @@ gallery:
 place:
   id: ChIJSV9bFcd8TDAR1VNW4V90W-Q
   name: Kilim Geoforest Park
-  address: >-
-    Kilim River Tourism Jetty, Mukim Kampung Kilim, 07000 Langkawi, Kedah,
-    Malaysia
+  address: Kilim River Tourism Jetty, Mukim Kampung Kilim, 07000 Langkawi, Kedah, Malaysia
   rating: 4.7
   userRatingsTotal: 6945
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16454873618679485397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16454873618679485397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 6.4050671
   lng: 99.85834799999999
   phone: +60 4-959 2323
   openingHours:
-    - 'Monday: 8:30 AM – 5:00 PM'
-    - 'Tuesday: 8:30 AM – 5:00 PM'
-    - 'Wednesday: 8:30 AM – 5:00 PM'
-    - 'Thursday: 8:30 AM – 5:00 PM'
-    - 'Friday: 8:30 AM – 5:00 PM'
-    - 'Saturday: 8:30 AM – 5:00 PM'
-    - 'Sunday: 8:30 AM – 5:00 PM'
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://kilimgeoforestpark.com/contact-us/
 tags:
   - langkawi
   - hidden gem
@@ -56,7 +54,7 @@ quickAnswer: >-
   lunch at the floating restaurant.
 faq:
   - q: How do I get to Kilim Geoforest Park?
-    a: Head to the Kilim River Tourism Jetty in Mukim Kampung Kilim, about a 30-40 minute drive from Pantai Cenang or 20 minutes from Kuah town/the Cable Car base. Most visitors arrive by rental car, Grab, or a hotel-arranged transfer, then join a boat tour from the jetty.
+    a: For the cooperative's tours, head to the Kilim River Tourism Jetty in Mukim Kampung Kilim, about a 30-40 minute drive from Pantai Cenang or 20 minutes from Kuah town/the Cable Car base. Some tours leave from Tanjung Rhu Jetty, so confirm your departure point with your operator. Most visitors arrive by rental car, Grab, or a hotel-arranged transfer, then join a boat tour from the jetty.
   - q: How long does a Kilim mangrove tour take?
     a: The standard boat tour runs about two hours, covering mangrove channels, a fish-feeding stop, a limestone cave, and open-lagoon eagle watching. Add extra time if you want to kayak or eat at the floating restaurant.
   - q: When is the quietest time to visit?
@@ -67,17 +65,17 @@ faq:
     a: Yes, you stay on the boat for most of the tour, life jackets are provided and required, and the pace is gentle. The cave stop and fish-feeding are usually the highlights for younger visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
 The moment your boat noses out of the Kilim River Tourism Jetty and under the limestone bluffs, you understand why this stretch of northeast Langkawi carries UNESCO Global Geopark status. Grey karst towers, pocked and streaked with mineral stains, rise straight out of the mangroves; hornbills clatter overhead; and the water beneath you turns from muddy brown to a strange jade-green where the river meets the Andaman Sea.
 
-Kilim Geoforest Park isn't a single site you walk through. It's a network of tidal channels, mangrove boardwalks, limestone caves, and open lagoons that you experience mostly from a boat, with a few stops on foot. At a 4.7 rating from nearly 6,800 reviews, it's firmly on the Langkawi must-do list, and it earns that reputation on scenery alone.
+Kilim Geoforest Park isn't a single site you walk through. It's a network of tidal channels, mangrove boardwalks, limestone caves, and open lagoons that you experience mostly from a boat, with a few stops on foot. The scenery alone makes this one of Langkawi's most rewarding excursions.
 
 ## Getting there
 
-Kilim sits on the northeastern coast of Langkawi, roughly a 30-40 minute drive from the main tourist strip at Pantai Cenang, and closer still, about 20 minutes, if you're coming from Kuah town or the Langkawi Cable Car base in Oriental Village. Most visitors arrive by rented car, Grab, or hotel-arranged transfer straight to the Kilim River Tourism Jetty, the departure point for every boat tour.
+Kilim sits on the northeastern coast of Langkawi, roughly a 30-40 minute drive from the main tourist strip at Pantai Cenang, and closer still, about 20 minutes, if you're coming from Kuah town or the Langkawi Cable Car base in Oriental Village. Most visitors arrive by rented car, Grab, or hotel-arranged transfer straight to the Kilim River Tourism Jetty, the departure point for the cooperative's boat tours. Some operators leave from Tanjung Rhu Jetty, so check your booking before setting off.
 
 There's no public bus route built for tourists here, so you'll want your own wheels or a pre-booked pickup. Boat tours are run cooperatively by local operators at the jetty and typically run around two hours, covering the mangrove channels, a fish-feeding stop, an eagle-watching zone, and the Bat Cave or Crocodile Cave depending on the route and tide.
 
@@ -99,4 +97,4 @@ Because Kilim is genuinely one of the most popular excursions on the island, the
 
 Life jackets are provided and expected to be worn the whole trip. Don't skip this even in calm water. The most common visitor mistake is treating it as a passive photo cruise: ask your boatman questions about the geology and mangrove ecology, since most are locally trained guides who know the tidal patterns and wildlife intimately and will happily point out things you'd otherwise miss, like camouflaged kingfishers or the different mangrove species by their root structure.
 
-Bring a dry bag or waterproof phone case, spray comes over the bow more than you'd expect once you're in open water near Hole in the Wall.
+Bring a dry bag or waterproof phone case because more spray comes over the bow than you'd expect once you're in open water near Hole in the Wall.

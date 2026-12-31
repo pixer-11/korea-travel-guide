@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: sun-moon-lake-shuishe-pier
-srcHash: '0ac6023eeef5'
+srcHash: 'f2dae70f9500'
 title: 'Muelle de Shuishe: guía de viaje del Lago del Sol y la Luna (4,4★)'
-description: 'El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla oeste del Lago del Sol y la Luna. 4,4★ (15.023 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla oeste del Lago del Sol y la Luna. Desde aquí la mayoría de los visitantes inicia el recorrido en barco hacia los muelles de Xuanguang e Ita Thao, y cerca de aquí empieza también la ruta ciclista de Xiangshan. El muelle en sí permanece abierto las 24 horas, y la mañana temprano es el mejor momento para ver el lago antes de que lleguen los autobuses de excursionistas de un día.
+description: 'El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla norte del Lago del Sol y la Luna. 4,4★ (15.023 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla norte del Lago del Sol y la Luna. Desde aquí la mayoría de los visitantes inicia el recorrido en barco hacia los muelles de Xuanguang e Ita Thao, y cerca de aquí empieza también la ruta ciclista de Xiangshan. Conviene planificar la visita al muelle entre las 7:00 y las 18:00 de abril a octubre o entre las 8:00 y las 17:00 de noviembre a marzo. Para ver el lago antes de que lleguen los autobuses de excursionistas de un día, lo mejor es ir a la hora de apertura.
 faq:
   - q: ¿Cómo se llega al muelle de Shuishe desde Taichung?
     a: Hay que tomar un autobús de Nantou Bus desde la estación de tren de alta velocidad de Taichung (Taichung High Speed Rail Station) o desde la propia ciudad de Taichung hasta el Lago del Sol y la Luna. El trayecto termina en el pueblo de Shuishe, a poca distancia a pie del muelle, en la calle Mingsheng (Mingsheng Street). La mayoría de estos autobuses aceptan tarjeta EasyCard.
   - q: ¿Adónde van los ferris que salen del muelle de Shuishe?
     a: Hacen un recorrido circular que pasa por el muelle de Xuanguang, punto de acceso al templo de Xuanguang y a sus famosos huevos de té, y por el muelle de Ita Thao, donde se encuentran el poblado del pueblo Thao y el teleférico del Lago del Sol y la Luna (Sun Moon Lake Ropeway). Por lo general, los billetes del circuito permiten subir y bajar cuantas veces se quiera con la misma compañía en la que se compraron.
   - q: ¿Está abierto el muelle de Shuishe por la noche?
-    a: El muelle permanece abierto las 24 horas, y el bar frente al lago junto con los restaurantes de la orilla mantienen ambiente animado por la noche. Sin embargo, los ferris no operan todo el día, así que conviene consultar los primeros y últimos horarios de salida en las taquillas.
+    a: No, el muelle cierra por la noche. El horario anunciado es de 7:00 a 18:00 de abril a octubre y de 8:00 a 17:00 de noviembre a marzo. El bar frente al lago y los restaurantes de la orilla siguen animados por la noche. Sin embargo, los ferris no operan todo el día, así que conviene consultar los primeros y últimos horarios de salida en las taquillas.
   - q: ¿Cuál es el mejor momento para visitar el muelle de Shuishe?
-    a: La mañana temprano. Como el muelle mira hacia el este, desde allí se ve el amanecer sobre las crestas montañosas, y con frecuencia hay niebla sobre el agua; además, los primeros barcos salen antes de que lleguen las multitudes de los autobuses turísticos del mediodía. Los fines de semana y días festivos son los momentos de mayor afluencia.
+    a: Lo mejor es ir poco después de que abra el muelle. Como está orientado al este, a menudo se ve la bruma matutina sobre el agua, y los primeros barcos salen antes de que lleguen las multitudes de los autobuses turísticos del mediodía. Los fines de semana y días festivos son los momentos de mayor afluencia.
   - q: ¿Cuánto tiempo conviene dedicar al muelle de Shuishe y sus alrededores?
     a: Conviene reservar medio día para el circuito en barco por los tres muelles, incluyendo las paradas. Si se quiere recorrer también el carril bici hacia el sur, hasta el Centro de Visitantes de Xiangshan (Xiangshan Visitor Center), hay que sumar un par de horas más. Pasar la noche en la zona permite ver el lago al amanecer y también después de que se marchen los excursionistas de un día.
 ---
 
 ## Un muelle que funciona como la puerta de entrada al lago
 
-Para la mayoría de los visitantes, el Lago del Sol y la Luna empieza en el muelle de Shuishe. Se encuentra en la calle Mingsheng, en el pueblo de Shuishe, sobre la orilla occidental del lago. Desde la orilla salen pasarelas flotantes que llevan hasta una hilera de embarcaciones de pasajeros amarradas. Al otro lado del agua, crestas boscosas se levantan directamente desde el lago y se pliegan hacia las montañas del condado de Nantou.
+Para la mayoría de los visitantes, el Lago del Sol y la Luna empieza en el muelle de Shuishe. Se encuentra en la calle Mingsheng, en el pueblo de Shuishe, sobre la orilla norte del lago. Desde la orilla salen pasarelas flotantes que llevan hasta una hilera de embarcaciones de pasajeros amarradas. Al otro lado del agua, crestas boscosas se levantan directamente desde el lago y se pliegan hacia las montañas del condado de Nantou.
 
-No se trata de un rincón tranquilo. Es uno de los lugares con más reseñas de todo el lago, y su valoración se mantiene consistentemente alta. Aquí descargan los autobuses, las calles de detrás están llenas de tiendas de alquiler de bicicletas, y frente al agua se alinean restaurantes y un bar con vistas al lago. Se viene por los barcos y las vistas, así que conviene organizar los horarios pensando en que todos los demás vienen por lo mismo.
+No se trata de un rincón tranquilo. Aquí descargan los autobuses, las calles de detrás están llenas de tiendas de alquiler de bicicletas, y frente al agua se alinean restaurantes y un bar con vistas al lago. Se viene por los barcos y las vistas, así que conviene organizar los horarios pensando en que todos los demás vienen por lo mismo.
 
 ## El circuito de los tres muelles
 
@@ -44,7 +44,7 @@ Algunas compañías de autobuses y ferris venden pases combinados que incluyen e
 
 ## Hacia el sur por el carril bici de Xiangshan
 
-La ruta junto a la orilla es lo mejor que se puede hacer sin subirse a un barco. Desde Shuishe, un carril bici dedicado sigue la línea del agua hacia el sur, en dirección a Xiangshan. Algunos tramos discurren sobre pasarelas de madera construidas por encima del lago, y con frecuencia esta ruta ha aparecido en listas de los recorridos en bicicleta más bellos de Asia.
+La ruta junto a la orilla es lo mejor que se puede hacer sin subirse a un barco. Desde Shuishe, un carril bici dedicado sigue la línea del agua hacia el sur, en dirección a Xiangshan. Algunos tramos de la ruta discurren por pasarelas de madera construidas sobre el lago.
 
 Las tiendas de alquiler se concentran en las calles justo detrás del muelle, con bicicletas convencionales y eléctricas. El recorrido termina en el Centro de Visitantes de Xiangshan, obra del arquitecto Norihiko Dan: un edificio de hormigón, largo y curvo, con un tejado ajardinado por el que se puede caminar para disfrutar de una vista de vuelta hacia el lago. Ida y vuelta, con paradas incluidas, se puede hacer con calma en un par de horas.
 
@@ -52,9 +52,9 @@ Para quienes prefieran caminar, el primer tramo de pasarela al sur del muelle re
 
 ## Cuando dejan de salir los barcos de día
 
-El muelle nunca cierra, ni siquiera cuando los ferris dejan de operar. Esto cambia el modo en que conviene aprovecharlo. A última hora de la tarde, cuando los grupos turísticos regresan a Taichung, las pasarelas se vacían y el pueblo baja el ritmo. Es entonces cuando el bar frente al agua y los restaurantes junto al lago se convierten en el centro de la actividad.
+El muelle cierra por la noche y el horario de apertura varía según la temporada. También puede cerrar por tifones o niebla densa. A última hora de la tarde, cuando los grupos turísticos regresan a Taichung, las pasarelas se vacían y el pueblo baja el ritmo. Es entonces cuando el bar frente al agua y los restaurantes junto al lago se convierten en el centro de la actividad.
 
-Como Shuishe está en la orilla oeste, el amanecer es la otra gran recompensa. El sol sale por detrás de las crestas orientales e ilumina el agua justo enfrente. En esta zona suele haber niebla matutina sobre el lago, sobre todo en los meses más fríos. Para quienes se alojan en el pueblo, bajar hasta el muelle antes del desayuno es probablemente el momento más gratificante de todo el viaje, y el que menos esfuerzo requiere.
+El amanecer es la otra gran recompensa de alojarse en Shuishe, en la orilla norte. El sol sale por detrás de las crestas orientales e ilumina el agua justo enfrente. En esta zona suele haber niebla matutina sobre el lago, sobre todo en los meses más fríos. Para quienes se alojan en el pueblo, lo recomendable es bajar a pie hasta la orilla antes del desayuno y entrar en el muelle en cuanto abra.
 
 Los horarios de los ferris cambian según la temporada, así que conviene confirmar las primeras y últimas salidas en las taquillas o en los tablones que publican los operadores. No hay que dar por hecho que un barco está en funcionamiento solo porque el muelle esté abierto.
 

@@ -75,7 +75,7 @@ faq:
     a: Most visitors go first to Caspar David Friedrich's The Monk by the Sea and Abbey in the Oakwood. Menzel's The Iron Rolling Mill, Manet's In the Conservatory, Böcklin's Isle of the Dead and Schadow's Princesses Group are the other highlights. Ask at the desk in case a work has been moved or loaned out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2026-12-31'
 ---
 
 ## A temple on a plinth
@@ -106,7 +106,7 @@ Museum Island is easy to reach from anywhere in central Berlin.
 - **S-Bahn**: Hackescher Markt (S3, S5, S7, S9), then a short walk over the Spree.
 - **U-Bahn**: Museumsinsel on the U5 comes up beside the Lustgarten, a few minutes south.
 - **Tram**: M1 and 12 stop at Am Kupfergraben, just across the water.
-- **Bus**: lines 100 and 300 stop at Lustgarten.
+- **Bus.** Lines 100 and 300 stop at U Museumsinsel.
 
 Expect to spend 1.5 to 2.5 hours inside. Add more if you sit in the colonnade courtyard afterwards.
 
@@ -118,7 +118,7 @@ A weekday is the easier choice. If a weekend is your only option, be at the door
 
 ## Tickets, bags and gallery manners
 
-Tickets are sold by the Staatliche Museen zu Berlin. Booking a timed slot on their website is the easiest way to skip the ticket desk on busy days. Prices are listed there and at the entrance. If you plan to see several museums on the island, compare single tickets with the Museum Island combined ticket on the same site.
+Tickets are sold by the Staatliche Museen zu Berlin. Booking a day ticket on their website is the easiest way to skip the ticket desk on busy days. Timed tickets are available for selected special exhibitions. Prices are listed there and at the entrance. If you plan to see several museums on the island, compare single tickets with the Museum Island combined ticket on the same site.
 
 A few habits help the visit go smoothly:
 

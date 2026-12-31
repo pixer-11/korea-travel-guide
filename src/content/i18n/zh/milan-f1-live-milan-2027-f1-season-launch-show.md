@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: milan-f1-live-milan-2027-f1-season-launch-show
-srcHash: 'c1ea7f88c973'
+srcHash: 'ea5495b7470a'
 title: F1 Live Milan（2027赛季F1揭幕秀）：日期、门票与场馆（米兰）
 description: F1 Live Milan（2027赛季F1揭幕秀）在米兰举办，为期三天，日程为2027年2月18日至20日。重头戏F1 The Show安排在2月18日，地点为圣朱利亚区（Santa Giulia）的Unipol Dome。
 quickAnswer: F1 Live Milan（2027赛季F1揭幕秀）在米兰举办，为期三天，日程为2027年2月18日至20日。重头戏F1 The Show安排在2月18日，地点为圣朱利亚区（Santa Giulia）的Unipol Dome。按照官方公布的阵容，全部11支车队、22位车手都会在这场演出中亮相。活动由一级方程式（Formula 1）主办，门票和日程均发布在其官网formula1.com上。
 faq:
   - q: 2027年F1 Live Milan的日期是哪几天？
-    a: 整个活动的日程为2027年2月18日至20日。主场活动F1 The Show排在2月18日，地点为Unipol Dome。
+    a: 活动日程为2027年2月18日至20日，设在Automobile Club Milano的Casa F1从2月17日起开放。重头戏F1 The Show的日期为2月18日，地点为Unipol Dome。
   - q: Unipol Dome在哪里？怎么去？
     a: 场馆位于米兰东南边缘的圣朱利亚区，从米兰罗戈雷多站（Milano Rogoredo）步行约需25分钟。地铁M3号线经停罗戈雷多站，从米兰中央车站和大教堂站（Duomo）都能直达；区域列车和高铁也在这里停靠。
   - q: F1 The Show有哪些车队和车手出场？
@@ -26,9 +26,9 @@ faq:
 
 ## 如何前往Unipol Dome
 
-Unipol Dome是一座室内体育馆，坐落在米兰东南边缘的新开发片区圣朱利亚区（Santa Giulia）。场馆十分现代，离老城区相当远。从最近的大型交通枢纽米兰罗戈雷多站（Milano Rogoredo）出发，可乘活动日专线接驳车或步行约25分钟到达场馆。也可乘27路有轨电车前往。
+Unipol Dome是一座室内体育馆，坐落在米兰东南边缘的新开发片区圣朱利亚区（Santa Giulia）。场馆十分现代，离老城区相当远。从最近的大型交通枢纽米兰罗戈雷多站（Milano Rogoredo）出发，可乘活动日专线接驳车或步行约25分钟到达场馆。也可乘27路有轨电车前往。随身包和背包的尺寸不得超过A4纸大小，即21 × 29.7厘米。
 
-罗戈雷多站兼具两种交通方式：
+主要交通接驳方式如下：
 
 - **地铁**：黄色的M3号线从米兰中央车站（Milano Centrale）和大教堂站（Duomo）直达罗戈雷多站。
 - **铁路**：区域列车和高铁都在罗戈雷多站停靠，从都灵、博洛尼亚或罗马赶来的车迷不必在市中心换乘。
@@ -40,7 +40,7 @@ Unipol Dome是一座室内体育馆，坐落在米兰东南边缘的新开发片
 
 活动主办方是一级方程式。F1 Live Milan的日期、场馆信息和购票链接都发布在formula1.com上，票档和票价也列在该网站的售票页面。这类规模足以一票难求的赛车之夜向来引来大量转售，官方渠道才是稳妥的购票途径。
 
-按照日程，F1 The Show安排在2月18日，整个活动还延续到2月19日和20日。每天的流程安排和活动形式，官网上都有说明。
+按照日程，F1 The Show的日期为2月18日。Casa F1的日程为2月17日至20日，地点为Automobile Club Milano。F1 FanFest的日程为2月18日至20日，地点为Allianz MiCo。每天的流程安排和活动形式，官网上都有说明。
 
 ## 意大利车迷的发布之夜
 

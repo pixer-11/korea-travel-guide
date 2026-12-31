@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: manila-nct-wish-face-our-wish-concert-manila
-srcHash: 'c3fe72e753e5'
+srcHash: 'ccd869faed42'
 title: NCT WISH“Face Our WISH”马尼拉演唱会：日期、门票与场馆（马尼拉）
 description: 'NCT WISH第二轮巡回演唱会“INTO THE WISH: Face Our WISH”马尼拉站的演出日期为2027年2月13日，场地是奎松市Cubao的阿拉内塔体育馆（Smart Araneta Coliseum）。'
 quickAnswer: 'NCT WISH第二轮巡回演唱会“INTO THE WISH: Face Our WISH”马尼拉站的演出日期为2027年2月13日，场地是奎松市Cubao的阿拉内塔体育馆（Smart Araneta Coliseum）。门票和演出详情均发布在TicketNet官网ticketnet.com.ph上。前往场馆最方便的是乘坐MRT-3或LRT-2，在Araneta Center–Cubao站下车，两座车站离这座圆顶场馆都只有几步路。'
@@ -9,7 +9,7 @@ faq:
   - q: NCT WISH马尼拉演唱会的时间和地点是？
     a: '演出日期为2027年2月13日，场地是奎松市Cubao阿拉内塔城内的阿拉内塔体育馆（Smart Araneta Coliseum）。本场是第二轮巡回演唱会“INTO THE WISH: Face Our WISH”的马尼拉站。'
   - q: 门票在哪里销售？
-    a: 门票通过TicketNet销售。座位图和购票链接都在ticketnet.com.ph的活动页面上，阿拉内塔城内的TicketNet售票点也提供现场购票。
+    a: 门票通过TicketNet销售。公开售票阶段，每人限购4张，每张信用卡也限购4张。即使用相同的购票人信息或支付信息分开下单，超过限购数量的订单也可能被取消。座位图和购票链接都在ticketnet.com.ph的活动页面上，阿拉内塔城内的TicketNet售票点也提供现场购票。
   - q: 坐轨道交通怎么去阿拉内塔体育馆？
     a: 乘坐MRT-3或LRT-2，在Araneta Center–Cubao站下车即可。两座车站都通过连廊和Gateway Mall等商场与阿拉内塔城相连，步行到体育馆只需很短时间。
   - q: 场馆附近有哪些住宿选择？
@@ -39,7 +39,7 @@ faq:
 - **Upper Box区**：位置更高，舞台与灯光效果尽收眼底
 - **General Admission区**：最顶层，爬坡最陡
 
-本场演唱会的座位图，包括各区名称和余票情况，都可以在TicketNet的活动页面上查到。
+本场演唱会的座位图，包括各区名称和余票情况，都可以在TicketNet的活动页面上查到。大件提包和超大背包禁止带入场馆，离开体育馆后不得再次入场。
 
 ## 门票与演出详情
 

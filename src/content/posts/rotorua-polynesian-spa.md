@@ -66,34 +66,21 @@ place:
 tags:
   - rotorua
   - Polynesian Spa
-quickAnswer: Polynesian Spa sits at the lake end of Hinemoa Street in Rotorua's Lakeside area, a short walk from the city centre. It has family, adult-only and private geothermal pools, plus spa therapies and a café. It opens 9am–11pm. For the calmest soak, go 9am–1pm on a weekday or 10pm–11pm any night, and avoid 3pm–8pm on weekends.
+quickAnswer: Polynesian Spa sits at the lake end of Hinemoa Street in Rotorua's Lakeside area, a short walk from the city centre. It has family pools, Pavilion Pools for ages 12 and over, and private geothermal pools, plus spa therapies and a café. It opens from 9am to 11pm, with last entry at 10pm for public pools and 9:45pm for private pools. Bathing ends at 10:40pm. For the calmest soak, go from 9am to 1pm on a weekday or from 9am to 11am on weekends, and avoid 3pm to 8pm on weekends.
 faq:
   - q: When is the quietest time to visit Polynesian Spa?
-    a: >-
-      On weekdays it is calmest 9am–1pm and 10pm–11pm. On weekends the quiet
-      windows are 9am–11am and 10pm–11pm. Avoid 3pm–8pm on weekends, the busiest
-      stretch.
+    a: On weekdays it is calmest from 9am to 1pm. On weekends the quiet window is from 9am to 11am. Avoid 3pm–8pm on weekends, the busiest stretch.
   - q: Where is Polynesian Spa and can I walk there?
-    a: >-
-      It is at 1000 Hinemoa Street, Lakeside, Rotorua, where the street meets
-      Lake Rotorua next to Government Gardens. From the Tūtānekai Street
-      restaurant area it is roughly a ten-minute walk east.
+    a: It is at 1000 Hinemoa Street, Lakeside, Rotorua, where the street meets Lake Rotorua next to Government Gardens. From the Tūtānekai Street restaurant area it is roughly a ten-minute walk east.
   - q: Do I need to book in advance?
-    a: >-
-      Private pools and spa therapies run on time slots and are worth reserving
-      on the official website, especially at weekends. Book the same way if you
-      have a fixed time in mind.
+    a: Private pools and spa therapies run on time slots and are worth reserving on the official website, especially at weekends. Private pool bookings require at least two adults aged 16 or over. Book the same way if you have a fixed time in mind.
   - q: How long should I spend there?
-    a: >-
-      Allow at least two hours for bathing at a relaxed pace, with breaks
-      between soaks. Add time for a treatment or a meal at the on-site café.
+    a: Allow at least two hours for bathing at a relaxed pace, with breaks between soaks. Add time for a treatment or a meal at the on-site café.
   - q: Can children use the pools?
-    a: >-
-      Yes, there is a dedicated family area. The adult-only and lake-facing
-      pools are separate, so families should choose the family entry.
+    a: Yes, there is a dedicated family area. The lake-facing Deluxe Lake Spa also welcomes all ages, while the Pavilion Pools are for ages 12 and over. Children under 12 must be accompanied by an adult, and under-eights need wristbands and active supervision in the water.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-31'
 ---
 
 ## Where the street runs out at the lake
@@ -117,20 +104,21 @@ The pools are labelled by source and temperature. Work your way from cooler to h
 
 There is more than one way in, and the zone you choose shapes your visit. The site groups its bathing into separate areas, each with its own entry:
 
-- **Family area:** where children are allowed. It is the liveliest part of the complex.
-- **Adult-only pools:** quieter, and the zone to pick if the lake view is the point.
-- **Private pools:** small pools booked for a set block of time, good for couples or anyone who would rather not share.
+- **Family area:** the liveliest part of the complex. Children under 12 must be accompanied by an adult, and under-eights need wristbands and active supervision in the water.
+- **Pavilion Pools:** quieter and open to guests aged 12 and over.
+- **Deluxe Lake Spa:** lake-facing pools open to all ages.
+- **Private pools:** small pools booked for a set block of time for at least two adults aged 16 or over.
 - **Therapies:** massages and treatments, booked separately from bathing.
 
-Entry types and current prices are on the official Polynesian Spa website and at the front desk. Check there before you go, because the options change. If you are torn, the adult-only lake pools are the experience most visitors come for. Families get more out of the family area.
+Entry types and current prices are on the official Polynesian Spa website and at the front desk. Check there before you go, because the options change. If you are torn, the lake-facing pools are the experience most visitors come for. Families get more out of the family area.
 
 ## Reading the steam clock
 
-Crowds follow a pattern, and on a busy weekend the pools fill fast. Typical foot traffic puts the quietest weekday stretch at 9am–1pm. On weekends the calm window is shorter, 9am–11am. Every day, 10pm–11pm is quiet too.
+Crowds follow a pattern, and on a busy weekend the pools fill fast. Typical foot traffic puts the quietest weekday stretch at 9am–1pm. On weekends the calm window is shorter, 9am–11am. For a late soak, arrive before last entry at 10pm for the public pools or 9:45pm for the private pools.
 
 Try hard not to arrive between 3pm and 8pm on a weekend. That is the peak. Changing rooms get busy and the lake-facing pools fill up.
 
-The late window is the one regulars rate. The pools stay open until 11pm. A soak from 10pm, with steam lit up against the dark lake, is a very different place from mid-afternoon. Opening hours can shift on holidays, so confirm on the official site that evening.
+The late window is the one regulars rate. Bathing ends at 10:40pm, leaving time to shower and change before the spa closes at 11pm. A late soak, with steam lit up against the dark lake, feels very different from mid-afternoon. Opening hours can shift on holidays, so confirm on the official site that evening.
 
 ## Getting to Hinemoa Street
 
@@ -159,4 +147,4 @@ Walk along the lake edge and you pass the steaming ground around Sulphur Bay. Th
 
 For dinner, head back up Hinemoa Street to Eat Streat on Tūtānekai Street, the covered restaurant block. Or walk north along the shore to Ōhinemutu. This Māori village sits beside the lake and has St Faith's Church, whose memorial window looks out towards the water. Ōhinemutu is a living community, so walk through quietly and respect any signs asking visitors to keep out.
 
-If you only have one evening in Rotorua, this order works: a walk round the gardens, dinner on Tūtānekai Street, then a late soak once the pools go quiet after 10pm.
+If you only have one evening in Rotorua, walk round the gardens, have dinner on Tūtānekai Street, then head to the spa before last entry at 10pm for the public pools or 9:45pm for the private pools.

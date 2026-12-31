@@ -1,6 +1,6 @@
 ---
 title: 'Seokguram: Gyeongju Travel Guide (4.4★)'
-description: Seokguram is the Silla-dynasty grotto shrine on Mt. Tohamsan, famous for its serene granite Buddha overlooking the East Sea, and it's open daily 9am–6pm. 4.4★ (8,082 reviews). What visitors say, hours, and tips.
+description: Seokguram is the Silla-dynasty grotto shrine on Mt. Tohamsan, famous for its serene granite Buddha overlooking the East Sea, and it opens daily at 9am. 4.4★ (8,082 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
 category: attraction
@@ -17,23 +17,14 @@ heroImage:
 place:
   id: ChIJCQ6QQNqyZzUR0ujHdOUux88
   name: Seokguram
-  address: '238 Seokgul-ro, Gyeongju, Gyeongsangbuk-do, South Korea'
+  address: 238 Seokgul-ro, Gyeongju, Gyeongsangbuk-do, South Korea
   rating: 4.4
   userRatingsTotal: 8082
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14971987049258150098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14971987049258150098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.7951981
   lng: 129.3503599
   phone: +82 54-746-9933
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
     updated: 2026-08-07T00:00:00.000Z
     weekdayQuiet:
@@ -51,15 +42,16 @@ place:
       - 15
       - 16
     venueId: ven_38387875554f64486a753052557a5a79714e51513651434a496843
+  hoursOmitted: Last admission changes with the season, see the guide
 tags:
   - gyeongju
   - historic site
-quickAnswer: Seokguram is the Silla-dynasty grotto shrine on Mt. Tohamsan, famous for its serene granite Buddha overlooking the East Sea, and it's open daily 9am–6pm. Go right at 9am or after 5pm to dodge the tour buses. Weekends fill up hard between 10am and 5pm. Pair it with nearby Bulguksa Temple and budget a half-day for both.
+quickAnswer: Seokguram is the Silla-dynasty grotto shrine on Mt. Tohamsan, famous for its serene granite Buddha overlooking the East Sea, and it opens daily at 9am. Last entry is at 5pm from November to January, 5:30pm in February and October, and 6pm from March to September. Go right at 9am to dodge the tour buses. Weekends fill up hard between 10am and 5pm. Pair it with nearby Bulguksa Temple and budget a half-day for both.
 faq:
   - q: What are Seokguram's opening hours?
-    a: It's open every day from 9:00 AM to 6:00 PM, with no weekday/weekend variation in hours.
+    a: Seokguram opens every day at 9am. Last admission is at 5pm from November to January, 5:30pm in February and October, and 6pm from March to September.
   - q: When is the quietest time to visit?
-    a: Weekdays are calm throughout the day. On weekends, the quietest window is 5–6pm, right before closing; try to avoid 10am–5pm on Saturday and Sunday when crowds peak.
+    a: Weekdays are calm throughout the day. On weekends, go right at 9am or, from March to September, after 5pm but before last admission at 6pm. Try to avoid 10am to 5pm on Saturday and Sunday when crowds peak.
   - q: How do I get to Seokguram from central Gyeongju?
     a: It's about a 20-minute drive; most visitors go by taxi, rental car, or local bus. Check current bus timetables locally, as routes can shift seasonally.
   - q: How much time should I budget?
@@ -67,7 +59,7 @@ faq:
   - q: Can I go inside and touch the Buddha statue?
     a: No, a protective glass barrier separates visitors from the sculpture, installed to prevent humidity and touch damage, so you view it from just outside the chamber.
 aiGenerated: true
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-31'
 ---
 
 You climb through pine forest before you see it. The road up Mt. Tohamsan switchbacks through cool shade, cicadas buzzing in summer, and then the shrine appears almost without ceremony, a low stone structure set into the hillside, facing east toward a hidden slice of ocean.
@@ -82,25 +74,25 @@ UNESCO listed it alongside Bulguksa Temple in 1995. Art historians still marvel 
 
 Seokguram sits at 238 Seokgul-ro, about a 20-minute drive from central Gyeongju. Most visitors arrive by taxi, rental car, or a local bus that also stops at Bulguksa Temple lower on the mountain.
 
-If you're relying on public transit, check current bus schedules in Gyeongju before you go, routes and timetables shift seasonally. Many travelers hire a taxi for the full loop, since the grotto sits well above Bulguksa and a return taxi saves real time.
+If you're relying on public transport, check current bus schedules in Gyeongju before you go, as routes and timetables shift seasonally. Many travelers hire a taxi for the full loop, since the grotto sits well above Bulguksa and a return taxi saves real time.
 
 ## What you'll actually see
 
-You don't walk right up to the Buddha. A glass barrier protects the sculpture, installed decades ago after humidity and tourist breath began damaging the stone.
+You don't walk right up to the Buddha. A glass barrier was installed decades ago to protect the sculpture after humidity and visitors' breath began damaging the stone.
 
 Standing there, you look through the glass into a dim, domed chamber. The Buddha's face is calm, almost heavy-lidded, lit by soft ambient light rather than direct sun.
 
-Around him, smaller relief carvings line the walls, guardians, disciples, a thousand-armed Avalokiteshvara. Take a few minutes outside on the terrace too, where on a clear day you can see toward the East Sea through the trees.
+Around him, smaller relief carvings of guardians and disciples line the walls, with the Eleven-Faced Avalokiteshvara directly behind the Buddha. Take a few minutes outside on the terrace too, where on a clear day you can see toward the East Sea through the trees.
 
 Plan for 30–45 minutes at the grotto itself, more if you linger on the terrace or walk the connecting trail down to Bulguksa.
 
 ## When to go
 
-Seokguram opens daily from 9am to 6pm, no variation by day of the week. On weekdays it stays relatively even-paced across those hours.
+Seokguram opens daily at 9am. Last admission is at 5pm from November to January, 5:30pm in February and October, and 6pm from March to September. On weekdays it stays relatively even-paced across those hours.
 
 Weekends are a different story. Crowds build steadily from 10am and stay heavy until around 5pm. That's the window to avoid if you want breathing room in front of the Buddha.
 
-The last hour before closing, 5pm to 6pm, is consistently the quietest weekend stretch. Early morning right at 9am works well any day of the week.
+From March to September, the hour from 5pm to 6pm is consistently the quietest weekend stretch. Early morning right at 9am works well any day of the week.
 
 Spring and autumn bring the mildest hiking weather and clearer coastal views; summer adds humidity and haze that can dull the sea view from the terrace.
 
@@ -108,11 +100,11 @@ Spring and autumn bring the mildest hiking weather and clearer coastal views; su
 
 Seokguram draws heavy tour-bus traffic, so timing your visit matters more than almost anywhere else in Gyeongju.
 
-- **Arrive at opening (9am) or in the final hour (5–6pm)** to skip the worst of the crowds, especially on weekends.
-- **Combine it with Bulguksa Temple**, most people visit both in one trip, either driving to each separately or hiking the trail between them.
+- **Arrive at 9am or, from March to September, between 5pm and 6pm** to skip the worst of the crowds, especially on weekends.
+- **Combine it with Bulguksa Temple**. Most people visit both in one trip, either driving to each separately or hiking the trail between them.
 - **Dress modestly and keep voices low** near the grotto entrance; it remains an active place of worship, not just a museum piece.
-- **Don't expect to touch or closely photograph the Buddha**. The protective glass means phone photos through it often turn out glare-heavy, so temper your expectations.
-- **Pay in cash or card at the ticket booth**; there's no elaborate reservation system, but expect a short walk from the parking or bus drop-off to the grotto itself.
+- **Don't touch or photograph the Buddha**. Photography inside the grotto is prohibited to protect the carvings.
+- **Admission is free**. Expect a short walk from the parking or bus drop-off to the grotto itself.
 
 The most common mistake: treating Seokguram as a quick five-minute stop. The setting (the climb, the forest, the terrace view) is as much the experience as the sculpture itself, so budget real time rather than rushing through.
 

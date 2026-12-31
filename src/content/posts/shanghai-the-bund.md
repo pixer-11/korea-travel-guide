@@ -37,14 +37,7 @@ place:
 tags:
   - shanghai
   - The Bund
-quickAnswer: >-
-  The Bund is Shanghai's 1,500-meter riverside promenade along Zhongshan Dong Yi
-  Road in Huangpu District, lined with 1920s–30s colonial-era buildings on one
-  side and facing the futuristic Pudong skyline (Oriental Pearl Tower, Jin Mao
-  Tower, Shanghai Tower) across the Huangpu River. Go at dusk to see both sides
-  lit up, and budget 1–2 hours for the walk plus photos. It's free, open 24
-  hours, and best reached via East Nanjing Road (Line 2/10) or Nanjing East Road
-  exits toward the river.
+quickAnswer: The Bund is Shanghai's 1,500-meter riverside promenade along Zhongshan Dong Yi Road in Huangpu District, lined with 1920s–30s colonial-era buildings on one side and facing the futuristic Pudong skyline (Oriental Pearl Tower, Jin Mao Tower, Shanghai Tower) across the Huangpu River. Go at dusk to see both sides lit up, and budget 1–2 hours for the walk plus photos. It's free, open 24 hours, and best reached via East Nanjing Road Station on Metro Lines 2 and 10, following the signs toward the river.
 faq:
   - q: Is there an entrance fee for the Bund?
     a: No, it's a free, open public promenade accessible 24 hours a day. Only side attractions like the Bund Sightseeing Tunnel or river cruises charge separately.
@@ -53,12 +46,12 @@ faq:
   - q: How long should I plan to spend there?
     a: Most visitors spend 1–2 hours walking the full 1,500-meter promenade and taking photos; add extra time if combining with a river cruise or a rooftop bar visit at the Peace Hotel.
   - q: What's the best time of day to visit?
-    a: Just before and after sunset, when the colonial buildings and Pudong's skyline are both illuminated; early morning is the quietest alternative.
+    a: Arrive just before sunset and stay until the colonial buildings and Pudong's skyline light up shortly afterward. Early morning is the quietest alternative.
   - q: What else is nearby?
     a: Nanjing Road Pedestrian Street connects directly to the Bund, and Yuyuan Garden and the Old City God Temple area are a short taxi ride to the south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -69,7 +62,7 @@ On the eastern side, across the Huangpu River, rises Pudong's skyline: the Orien
 
 ## Getting there
 
-The most convenient stop is **East Nanjing Road Station**, served by Metro Line 2 and Line 10. From there, walk east along Nanjing Road, Shanghai's famous pedestrian shopping street, for roughly 10–15 minutes until it opens onto the river. Alternatively, **Nanjing East Road Station's** exits are signposted toward Waitan (the Bund). Taxis and ride-hailing apps are simple options too, though weekend traffic near the riverfront can be slow; expect drop-off a short walk from the promenade itself due to pedestrian-only sections.
+The most convenient stop is **East Nanjing Road Station**, served by Metro Line 2 and Line 10. From there, walk east along Nanjing Road, Shanghai's famous pedestrian shopping street, for roughly 10–15 minutes until it opens onto the river. Look for the station exits signposted toward Waitan, the Bund. Taxis and ride-hailing apps are simple options too, though weekend traffic near the riverfront can be slow; expect drop-off a short walk from the promenade itself due to pedestrian-only sections.
 
 The area is flat and walkable, with no admission fee or gate. It's an open public promenade accessible around the clock.
 
@@ -89,6 +82,6 @@ Early morning (before 8am) is the quiet alternative, favored by locals doing tai
 
 ## Nearby & tips
 
-Nanjing Road Pedestrian Street connects directly to the Bund's northern end, making it easy to combine shopping and sightseeing in one outing. The Bund Finance Center and nearby Yuyuan Garden / Old City God Temple area (a short taxi ride south) are common pairings for a fuller half-day itinerary. Public benches and railings along the promenade fill up fast at peak viewing times, so those wanting a clear photo spot should stake out a position early.
+Nanjing Road Pedestrian Street connects directly to the Bund south of Waibaidu Bridge, making it easy to combine shopping and sightseeing in one outing. The Bund Finance Center and nearby Yuyuan Garden / Old City God Temple area (a short taxi ride south) are common pairings for a fuller half-day itinerary. Public benches and railings along the promenade fill up fast at peak viewing times, so those wanting a clear photo spot should stake out a position early.
 
-Restrooms and cafés are available in the buildings set back from the water, including some restored heritage sites now housing restaurants and bars with river-facing terraces. A good option for a sit-down view rather than standing at the railing.
+Restrooms and cafés are available in the buildings set back from the water, including some restored heritage sites now housing restaurants and bars with river-facing terraces. The terraces are a good option if you'd prefer to sit down and enjoy the view.

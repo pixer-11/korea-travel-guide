@@ -49,33 +49,18 @@ quickAnswer: >-
   between Masses.
 faq:
   - q: How do I get to Templo de Santo Domingo de Guzmán?
-    a: >-
-      Walk north from the Zócalo up the pedestrian Andador Macedonio Alcalá. The
-      church sits at the top of the street in Oaxaca's Centro, about 10 minutes
-      on foot.
+    a: Walk north from the Zócalo up the pedestrian Andador Macedonio Alcalá. The church sits at the top of the street in Oaxaca's Centro, about 10 minutes on foot.
   - q: How long should I spend there?
-    a: >-
-      Allow 30 to 45 minutes for the church itself. Add about two hours for the
-      Museo de las Culturas de Oaxaca in the former monastery, plus extra time
-      if you join a guided tour of the ethnobotanical garden.
-  - q: Can I visit the ethnobotanical garden on my own?
-    a: >-
-      No. The Jardín Etnobotánico is open by guided tour only, and some tours
-      run in English. Check the schedule at the gate on Calle Reforma, ideally a
-      day in advance.
+    a: Allow 30 to 45 minutes for the church itself. Add about two hours for the Museo de las Culturas de Oaxaca in the former monastery, plus extra time if you join a guided tour of the Jardín Etnobiológico de Oaxaca.
+  - q: Can I visit the Jardín Etnobiológico on my own?
+    a: No. The Jardín Etnobiológico is open by guided tour only, and some tours run in English. Check the schedule at the gate on Calle Reforma, ideally a day in advance.
   - q: What is the best time to visit?
-    a: >-
-      Weekday mornings tend to beat the tour groups. Hours shift around Masses
-      and events, so confirm before you go. Come back after dark too, when the
-      green stone façade is lit up.
+    a: Weekday mornings tend to beat the tour groups. Hours shift around Masses and events, so confirm before you go. Come back after dark too, when the green stone façade is lit up.
   - q: What should I wear and can I take photos?
-    a: >-
-      Cover your shoulders and knees, and take your hat off inside. Photos
-      without flash are fine in the church when no service is on. The museum's
-      photo rules are posted at its entrance.
+    a: Cover your shoulders and knees, and take your hat off inside. Photos without flash are fine in the church when no service is on. The museum's photo rules are posted at its entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2026-12-31'
 ---
 
 ## Green stone at the end of Alcalá
@@ -88,7 +73,7 @@ The plaza in front is planted with agaves and edged by low walls. People sit the
 
 ## Under the gold ceiling
 
-Step through the doors and the plain stone gives way completely. Nearly every surface of the nave is covered in gilded stucco: saints, angels, vines and medallions climbing the vaults. The editorial shorthand calls it opulent. That undersells it.
+Step through the doors and the plain stone gives way completely. Nearly every surface of the nave is covered in gilded stucco: saints, angels, vines and medallions climbing the vaults. Opulent is one word for it. That undersells it.
 
 Stop just inside the entrance and look straight up at the underside of the choir loft. The carved, painted tree there is the genealogy of Santo Domingo de Guzmán, founder of the Dominican order. His relatives sprout from its branches as half-length figures, crowned and robed.
 
@@ -106,7 +91,7 @@ The star exhibit is the treasure of Tomb 7 from Monte Albán. It is a Mixtec bur
 
 ## The garden behind the walls
 
-From the museum windows you will see rows of cacti, agaves and trees. That is the Jardín Etnobotánico de Oaxaca, laid out on the old monastery grounds. It shows plants native to the state and how people have used them.
+From the museum windows you will see rows of cacti, agaves and trees. That is the Jardín Etnobiológico de Oaxaca, laid out on the old monastery grounds. It shows plants native to the state and how people have used them.
 
 You cannot wander in on your own. Entry is by guided tour only, with set times and some tours in English. Check the current schedule at the garden gate on Calle Reforma, ideally a day ahead, because tours fill up.
 
@@ -115,9 +100,9 @@ You cannot wander in on your own. Entry is by guided tour only, with set times a
 Santo Domingo is a busy parish, not just a monument. Masses, weddings and baptisms run through the week, and visitors are expected to work around them.
 
 - **During Mass:** stay at the back or come back later. Walking the aisles with a camera mid-service is the one thing that gets people quietly told off.
-- **Dress:** shoulders and knees covered is respectful. Hats come off inside.
+- **Dress:** keeping your shoulders and knees covered is respectful. Hats come off inside.
 - **Photos:** fine in the church without flash when no service is on. The museum sets its own rules, posted at the ticket desk.
-- **Weekends:** expect weddings. Couples often leave behind a calenda, a street procession with a brass band and giant papier-mâché puppets. Step aside and enjoy it.
+- **Weekends:** expect weddings. Couples often leave the church in a calenda, a street procession with a brass band and giant papier-mâché puppets. Step aside and enjoy it.
 
 Admission to the museum is paid, with the current rate posted at the entrance. The church itself is a place of worship. A coin in the donation box for upkeep is customary but never demanded.
 

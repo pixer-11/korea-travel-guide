@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-mt-sarakura-observation-deck-hobashira-park
-srcHash: '3c31e2bbc0d3'
+srcHash: '26cb27cd5857'
 title: 'Mirador del monte Sarakura (parque Hobashira): guía de viaje de Fukuoka'
 description: En la cima del Sarakurayama, a 622m de altura en el distrito de Yahatahigashi (Kitakyushu), el mirador del monte Sarakura (parque Hobashira) atrae sobre todo por sus vistas nocturnas de la ciudad y de la bahía de Dokai. 4.5★ (3,467 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: El mirador del monte Sarakura (Mt.Sarakura observation deck, en el parque Hobashira) corona los 622m del Sarakurayama, en el distrito de Yahatahigashi de Kitakyushu. Lo que de verdad justifica la visita es su panorámica nocturna de la ciudad y de la bahía de Dokai. Abre a las 10:00 y suele cerrar los martes, aunque el horario cambia según la temporada, así que conviene consultar antes la web oficial. Los fines de semana, entre las 16:00 y las 21:00, se concentra la mayor afluencia; si sube una tarde entre semana, disfrutará de las luces con menos esperas.
+quickAnswer: El mirador del monte Sarakura (Mt.Sarakura observation deck, en el parque Hobashira) corona los 622m del Sarakurayama, en el distrito de Yahatahigashi de Kitakyushu. Lo que de verdad justifica la visita es su panorámica nocturna de la ciudad y de la bahía de Dokai. Abre a las 10:00 y cierra a las 21:40 de abril a octubre y a las 19:40 de noviembre a marzo. Cierra los martes, salvo festivos. La mayor afluencia se concentra las tardes de los fines de semana a partir de las 16:00, así que si sube una tarde entre semana disfrutará de las luces con menos esperas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador del monte Sarakura?
-    a: Conviene evitar los fines de semana entre las 16:00 y las 21:00, cuando el teleférico y el mirador registran más visitantes. Una tarde entre semana ofrece la misma vista nocturna con colas más cortas y más espacio junto a la barandilla.
+    a: Conviene evitar las tardes de los fines de semana a partir de las 16:00, cuando el teleférico y el mirador registran más visitantes. Si elige una tarde entre semana en que el mirador esté abierto, disfrutará de la misma vista nocturna con colas más cortas y más espacio junto a la barandilla. El edificio del mirador abre de 10:00 a 21:40 de abril a octubre y de 10:00 a 19:40 de noviembre a marzo. Cierra los martes, salvo festivos. El último teleférico de subida sale a las 21:20 de abril a octubre y a las 19:20 de noviembre a marzo. Del 15 al 26 de febrero de 2027, ambos inclusive, el edificio del mirador, el restaurante, el teleférico, el ascensor inclinado y el autobús lanzadera permanecen fuera de servicio por mantenimiento.
   - q: ¿Cómo se sube a la cima del Sarakurayama?
     a: Primero se toma el teleférico del Sarakurayama en la estación base, situada por encima de Yahata, y después el funicular que cubre el último tramo hasta la cumbre. Lo habitual es llegar en tren a la estación JR de Yahata; la web oficial del operador indica el itinerario vigente desde allí.
   - q: ¿Es mejor ir de día o de noche?
@@ -24,7 +24,7 @@ Desde aquí arriba, Kitakyushu parece un mapa. En la cima del Sarakurayama, a 62
 
 Abajo se distinguen la siderurgia de Yahata, los barrios ribereños que rodean la bahía de Dokai y la amplia curva de Wakamatsu. Más lejos, Kokura se prolonga hacia el este, en dirección al estrecho de Kanmon. Los días despejados, la vista alcanza incluso las colinas de Shimonoseki, en la orilla de enfrente, ya en la prefectura de Yamaguchi.
 
-El mirador ocupa la segunda planta del edificio de la cumbre. Figura entre los miradores con más reseñas de la prefectura de Fukuoka y recibe valoraciones excelentes de forma constante, de modo que difícilmente lo tendrá para usted solo.
+El mirador al aire libre está en la tercera planta del edificio de la cumbre y en la segunda hay una sala de observación interior. Figura entre los miradores con más reseñas de la prefectura de Fukuoka y recibe valoraciones excelentes de forma constante, de modo que difícilmente lo tendrá para usted solo.
 
 ## La vista nocturna, el verdadero espectáculo
 
@@ -49,7 +49,7 @@ También hay senderos que suben a la montaña desde la vertiente de Yahata. Quie
 
 ## Subir para ver las luces
 
-Aquí la elección del momento importa más que en la mayoría de los miradores. Los fines de semana, entre las 16:00 y las 21:00, se registra la máxima afluencia: se forman colas en el teleférico y junto a la barandilla se acumulan dos o tres filas de personas. Salvo que no le importe esperar, procure no llegar en esa franja un sábado o un domingo.
+Aquí la elección del momento importa más que en la mayoría de los miradores. La máxima afluencia se registra las tardes de los fines de semana a partir de las 16:00, cuando se forman colas en el teleférico y junto a la barandilla se acumulan dos o tres filas de personas. Salvo que no le importe esperar, procure no llegar en esa franja un sábado o un domingo.
 
 Una tarde entre semana ofrece las mismas luces con más espacio para moverse. Si llega poco antes de la puesta de sol, podrá hacerse con un buen sitio en la barandilla mientras aún hay claridad. Quédese después durante la hora azul, cuando las luces de la ciudad se encienden bajo un cielo que todavía conserva algo de color.
 
@@ -72,4 +72,4 @@ El Sarakurayama es el broche natural de una jornada por la zona de Yahata. Puede
 
 Para cenar, Kokura queda a un corto trayecto en tren. Su castillo y el mercado de Tanga se disfrutan mejor a primera hora del día. Si viaja entre la ciudad de Fukuoka y Kitakyushu, la montaña encaja mejor en una estancia con noche incluida que en una excursión de ida y vuelta, porque lo mejor llega cuando ya ha oscurecido.
 
-El mirador abre a las 10:00 y suele cerrar los martes. Su horario varía según la temporada y los trabajos de mantenimiento del teleférico, así que la referencia fiable es el calendario mensual de la web oficial.
+El mirador abre a las 10:00 y cierra a las 21:40 de abril a octubre y a las 19:40 de noviembre a marzo. Cierra los martes, salvo festivos. El último teleférico de subida sale a las 21:20 de abril a octubre y a las 19:20 de noviembre a marzo. Del 15 al 26 de febrero de 2027, ambos inclusive, el edificio del mirador, el restaurante, el teleférico, el ascensor inclinado y el autobús lanzadera permanecen fuera de servicio por mantenimiento.

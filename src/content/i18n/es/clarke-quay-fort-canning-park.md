@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: clarke-quay-fort-canning-park
-srcHash: 'c2e5d8adc7de'
+srcHash: 'cae29c8965b3'
 title: 'Fort Canning Park: Guía de viaje de Clarke Quay (4,6★)'
 description: 'Fort Canning Park, en Clarke Quay, es un espacio verde en lo alto de una colina, abierto las 24 horas, en el centro de Singapur, a poca distancia a pie del río en Clarke Quay y de la estación de MRT Fort Canning. 4,6★ (12.163 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Fort Canning Park, en Clarke Quay, es un espacio verde en lo alto de una colina, abierto las 24 horas, en el centro de Singapur, a poca distancia a pie del río en Clarke Quay y de la estación de MRT Fort Canning. Lo mejor es visitarlo temprano por la mañana o después de las 6 de la tarde, para evitar el calor y las multitudes de fin de semana, que aumentan progresivamente entre las 9 de la mañana y las 8 de la noche. Conviene reservar entre una y dos horas para recorrer los principales puntos históricos, más si uno se detiene en el Jardín de las Especias o coincide con algún evento nocturno.
+quickAnswer: Fort Canning Park, en Clarke Quay, es un espacio verde en lo alto de una colina, abierto las 24 horas, en el centro de Singapur, a poca distancia a pie del río en Clarke Quay y de la estación de MRT Fort Canning. Para evitar el calor y las multitudes de fin de semana, conviene visitarlo temprano por la mañana. Para dar un paseo nocturno, lo mejor es ir después de las 8 de la noche. Conviene reservar entre una y dos horas para recorrer los principales puntos históricos, más si uno se detiene en el Jardín de las Especias o coincide con algún evento nocturno.
 faq: []
 ---
 
@@ -29,7 +29,7 @@ Algunos puntos clave que vale la pena buscar durante el paseo:
 - El Jardín de Esculturas de la ASEAN, con obras de artistas de toda la región
 - Las lápidas del antiguo cementerio cristiano, incrustadas en un muro con columnata
 - Fort Canning Green, el amplio césped abierto que se usa para eventos
-- El Battle Box, un búnker subterráneo de mando de la Segunda Guerra Mundial (entrada de pago aparte; conviene verificar el horario vigente antes de la visita)
+- El Battlebox, un búnker subterráneo de mando de la Segunda Guerra Mundial, abre de martes a domingo de 10 de la mañana a 6 de la tarde, con último acceso a las 5 de la tarde. Las plazas para la Basic Experience son limitadas cada hora y solo se pueden reservar en la web del Battlebox. Los niños de 12 años o menos deben ir acompañados de un adulto.
 
 ## El Jardín de las Especias, un desvío tranquilo
 

@@ -37,9 +37,10 @@ faq:
   - q: Can spectators move around during play?
     a: Only between frames. Stewards hold people at the doors while a frame is in progress, and the crowd stays silent while a player is on a shot.
   - q: What is there to do nearby between sessions?
-    a: The Great Orme and its tramway, Llandudno Pier and the Promenade are all close to Venue Cymru.
+    a: The Great Orme, Llandudno Pier and the Promenade are all close to Venue Cymru. The Great Orme Tramway runs from March to early November.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A ranking week on the North Wales seafront
@@ -62,7 +63,7 @@ Llandudno sits at the end of a short branch line from Llandudno Junction, on the
 - **By road:** the A55 expressway runs along the coast; the A470 links it to the town.
 - **Staying over:** the seafront is lined with Victorian hotels and guesthouses, most within walking distance of the venue.
 
-The Great Orme, its tramway and Llandudno Pier are all nearby, which fills the hours between afternoon and evening sessions. February on this coast is cold and windy, so the walk along the Promenade is rarely a gentle one.
+The Great Orme and Llandudno Pier are both nearby, which fills the hours between afternoon and evening sessions. The tramway is closed in February. February on this coast is cold and windy, so the walk along the Promenade is rarely a gentle one.
 
 ## Sitting through a session
 

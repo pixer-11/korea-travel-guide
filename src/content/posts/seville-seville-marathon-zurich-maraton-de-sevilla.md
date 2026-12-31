@@ -29,49 +29,50 @@ heroImage:
 tags:
   - seville
   - event
-quickAnswer: The Seville Marathon (Zurich Maratón de Sevilla) 2027 date is Sunday, February 21, 2027, with an 8:30am start on Avenida de María Luisa and the finish on Paseo de las Delicias. All 20,000 bibs were gone by April 2026, so a waiting list is the only remaining way in. Entry, the waiting list and race information are on zurichmaratonsevilla.es.
+quickAnswer: The Seville Marathon (Zurich Maratón de Sevilla) 2027 date is Sunday, February 21, 2027, with an 8:30am start on Avenida de María Luisa and the finish on Paseo de las Delicias. Wheelchair competitors start at 8:29am, one minute before the general start. Race information is on zurichmaratonsevilla.es.
 faq:
   - q: When is the 2027 Seville Marathon?
-    a: The XLII Zurich Maratón de Sevilla is on Sunday, February 21, 2027. The start time is 8:30am.
+    a: The XLII Zurich Maratón de Sevilla is on Sunday, February 21, 2027. Wheelchair competitors start at 8:29am and the general field at 8:30am. The finish closes at 3pm.
   - q: Where do the start and finish of the Seville Marathon take place?
     a: The race starts on Avenida de María Luisa and ends on Paseo de las Delicias at Glorieta de Buenos Aires. Nearby Line 1 stations include Prado de San Sebastián and Puerta Jerez.
-  - q: Can I still get a bib for the 2027 race?
-    a: All 20,000 bibs for 2027 had been claimed by April 2026. The only remaining way in is the waiting list on the official site, zurichmaratonsevilla.es.
+  - q: Who can enter and where do I collect my bib?
+    a: The race is open to adults only. Bib collection is at FIBES on February 19 and 20, from 10am to 8pm, with the registration confirmation and official ID. No bibs are issued on race day.
   - q: Who organises the Seville Marathon?
     a: The Instituto Municipal de Deportes of the Ayuntamiento de Sevilla (the town hall's sports department) organises it with Sport Life Ibérica. The regulations and race information are on zurichmaratonsevilla.es.
   - q: Is the Seville Marathon a good race for a personal best?
     a: Yes. It is known as one of the flattest big-city marathons in Europe, and February mornings in Seville are usually cool and dry. That combination is why runners chasing fast times fill the field so early.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
-## Avenida de María Luisa at 8:30am
+## From Avenida de María Luisa to Paseo de las Delicias
 
 Paseo de las Delicias is a long, tree-lined avenue running south of the city centre. The Guadalquivir is on one side and the gardens of Parque de María Luisa are on the other. On an ordinary Sunday it carries buses and cyclists along the river.
 
-For the XLII Zurich Maratón de Sevilla, 20,000 runners set off from Avenida de María Luisa at 8:30am on Sunday, February 21, 2027, and finish here on Paseo de las Delicias. In late February that start comes not long after sunrise, so the field sets off in a cool morning.
+For the XLII Zurich Maratón de Sevilla on Sunday, February 21, 2027, wheelchair competitors set off from Avenida de María Luisa at 8:29am and the general field at 8:30am. Both finish here on Paseo de las Delicias. In late February that start comes not long after sunrise, so the field sets off in a cool morning.
 
 ## The 2027 edition at a glance
 
 These are the core facts for this year's race:
 
 - **Date:** Sunday, February 21, 2027
-- **Start time:** 8:30am
+- **Start times:** 8:29am for wheelchair competitors and 8:30am for the general field
+- **Finish closes:** 3pm
 - **Start and finish:** Avenida de María Luisa to Paseo de las Delicias, Seville
 - **Edition:** the 42nd (XLII)
 - **Field size:** 20,000 bibs
 - **Organisers:** the Instituto Municipal de Deportes of the Ayuntamiento de Sevilla (the town hall's sports department), with Sport Life Ibérica
 - **Official site:** zurichmaratonsevilla.es
 
-The town hall runs the race itself rather than a private promoter. That explains how much of the city gets handed over to it for the morning. The official regulations, entry details and race-week information are on zurichmaratonsevilla.es.
+The town hall's sports department runs the race with Sport Life Ibérica. That explains how much of the city gets handed over to it for the morning. The official regulations, entry details and race-week information are on zurichmaratonsevilla.es.
 
-## Twenty thousand bibs, gone by April
+## Entry and bib collection
 
-Seville's marathon fills up faster than almost any other in Spain. All 20,000 bibs for 2027 had been claimed by April 2026. That was ten months before the start, and after that the only way in was the waiting list on the official site.
+Seville's marathon fills up faster than almost any other in Spain. Only adults can enter. The organiser opened a waiting list for places released through cancellations.
 
 International runners who want Seville usually treat it as a race booked a year out. They commit soon after the previous edition and sort out flights and hotels around it. Hotels near the centre and near the river fill fast for the race weekend.
 
-The waiting list is the only option for anyone without a bib. Transfers and lists are handled through the organiser's own site, not resale groups.
+Bib collection is at FIBES on Friday, February 19 and Saturday, February 20, from 10am to 8pm, with the registration confirmation and official ID. Someone collecting for you needs your confirmation, a copy of your ID and your signed authorisation. No bibs are issued on race day.
 
 ## Flat as the riverbank: why runners chase a PB here
 

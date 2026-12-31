@@ -31,9 +31,9 @@ tags:
 quickAnswer: BTS World Tour ARIRANG Sydney plays two shows at Accor Stadium in Sydney Olympic Park on February 20–21, 2027, and tickets come through the organiser's official tour channels. Most fans reach the stadium by train to Olympic Park station, a short walk from the gates.
 faq:
   - q: When and where are BTS's ARIRANG shows in Sydney?
-    a: There are two shows, on February 20 and 21, 2027, at Accor Stadium in Sydney Olympic Park, Homebush. The stadium is about 14km west of the Sydney CBD.
+    a: There are two shows, both at 5pm, on February 20 and 21, 2027, at Accor Stadium in Sydney Olympic Park, Homebush. The stadium is about 14km west of the Sydney CBD.
   - q: Where are tickets sold?
-    a: The organiser publishes the ticket links on its official site, alongside the dates and venue details. Resale outside the authorised channels carries a real risk of invalid tickets.
+    a: The organiser publishes the ticket links on its official site, alongside the dates and venue details. Tickets for both shows are mobile-only and can only be accessed through the Ticketmaster app. Resale outside the authorised channels carries a real risk of invalid tickets.
   - q: What is the easiest way to get to Accor Stadium?
     a: Take the train to Olympic Park station, a few minutes' walk from the gates. Special event services run from Central on major event days, and on other days the T7 shuttle runs from Lidcombe. Pay with an Opal card or tap a contactless card or phone, and tap off at the end.
   - q: What is the weather like in Sydney in late February?
@@ -43,15 +43,16 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights at Homebush
 
-BTS brings the ARIRANG world tour to Sydney for two nights. The shows take place on Saturday, February 20 and Sunday, February 21, 2027, at Accor Stadium. The tour takes its name from "Arirang", Korea's best-known folk song.
+BTS brings the ARIRANG world tour to Sydney for two nights. The shows are at 5pm on Saturday, February 20 and Sunday, February 21, 2027, at Accor Stadium. The tour takes its name from "Arirang", Korea's best-known folk song.
 
 The stadium sits in Sydney Olympic Park at Homebush, roughly 14km west of the CBD. It was built as the main venue of the 2000 Olympic Games. Its tiered bowl rises steeply on all sides, so the upper levels still look straight down onto the stage.
 
-The organiser publishes the dates, venue details and ticket links on its official site.
+The organiser publishes the dates, venue details and ticket links on its official site. You'll need the Ticketmaster app on your phone to show your ticket at the gate.
 
 ## Getting to Sydney Olympic Park
 
@@ -70,9 +71,9 @@ Sydney's transport is tap-and-go. An Opal card, a contactless bank card or a pho
 What fans usually do:
 
 - **Carry the ARMY Bomb.** The official light stick syncs to the show's lighting. Fans pair it to their seat before the first song so the colour patterns run across the whole bowl.
-- **Learn the fanchants.** Korean fan chants shout members' names in set places during the songs. Australian ARMY usually knows them, and the stands carry them.
+- **Learn the fanchants.** In Korean fan chants, fans shout members' names at set points during the songs. Australian ARMY usually knows them, and the stands carry them.
 - **Treat merch as a separate trip.** Merch queues at stadium shows often form hours before doors, and plenty of fans shop on the first day and come back for the show.
-- **Pack light.** Stadium bag rules limit size. Most attendees bring a small clear or soft bag and leave large camera gear behind.
+- **Pack light.** Bag restrictions are on the stadium's website. Most attendees bring a small clear or soft bag and leave large camera gear behind.
 
 Both nights draw fans from across Australia, New Zealand and Asia. Exchanging photocards and freebies along Olympic Boulevard before the show is part of the ritual.
 

@@ -45,7 +45,7 @@ eventOrganizer:
   url: https://ime.co/blog/tour/boynextdoor-tour-knock-on-vol-2-in-singapore/
 updatedDate: '2026-12-31'
 eventOffers:
-  url: https://help.ticketmaster.sg/hc/en-us/articles/18966351291153-BOYNEXTDOOR-TOUR-KNOCK-ON-VOL-2-IN-SINGAPORE
+  url: https://ticketmaster.sg/activity/detail/27sg_boynextdoor
 ---
 
 Kallang on a concert Saturday runs on two colours: the green-and-grey concrete of the stadium complex and the glow of a few thousand lightsticks waiting to be switched on. BoyNextDoor bring their 'Knock On Vol.2' tour to the **Singapore Indoor Stadium on January 23, 2027**. That's one night under the arena's pagoda-style roof, beside the Kallang Basin.

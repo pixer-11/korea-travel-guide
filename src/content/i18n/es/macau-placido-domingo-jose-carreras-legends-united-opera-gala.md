@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: macau-placido-domingo-jose-carreras-legends-united-opera-gala
-srcHash: 'dc0d7144ee26'
+srcHash: '4995be3b4e42'
 title: 'Plácido Domingo y José Carreras: Legends United Opera Gala, con fechas, entradas y recinto (Macao)'
 description: 'Plácido Domingo y José Carreras: Legends United Opera Gala es un concierto de San Valentín en Macao.'
 quickAnswer: 'Plácido Domingo y José Carreras: Legends United Opera Gala es un concierto de San Valentín en Macao. La fecha es el 14 de febrero de 2027 y el recinto es el Galaxy International Convention Center (GICC), en Cotai. Galaxy Resort Macau, la entidad organizadora, publica las entradas y el programa en galaxymacau.com. La sala se encuentra dentro del complejo Galaxy Macau, de modo que la cena, la habitación de hotel y la gala caben en una misma velada sin necesidad de salir del recinto.'
 faq:
   - q: ¿Cuándo y dónde es la Legends United Opera Gala en Macao?
-    a: La fecha es el 14 de febrero de 2027, día de San Valentín. El recinto es el Galaxy International Convention Center (GICC), dentro del complejo Galaxy Macau, en Cotai.
+    a: La gala es el 14 de febrero de 2027, día de San Valentín, a las 17:00. El recinto es el Galaxy International Convention Center (GICC), dentro del complejo Galaxy Macau, en Cotai.
   - q: ¿Dónde se venden las entradas para la gala de Plácido Domingo y José Carreras?
-    a: Galaxy Resort Macau, la entidad organizadora, publica la ficha del evento, la distribución de localidades y los enlaces de compra en su web de venta de entradas, galaxymacau.com. Allí figura el precio de cada categoría de localidad.
+    a: Galaxy Resort Macau, la entidad organizadora, publica la ficha del evento, la distribución de localidades y los enlaces de compra en su web de venta de entradas, galaxymacau.com. No se admite a menores de seis años. Allí figura el precio de cada categoría de localidad.
   - q: ¿Cómo se llega al Galaxy International Convention Center?
     a: El GICC forma parte del complejo Galaxy Macau, en Cotai, en el lado de Taipa. La mayoría de los visitantes llega en taxi o en alguno de los autobuses lanzadera gratuitos que los complejos ofrecen desde las terminales de ferri y los pasos fronterizos de Macao. Una vez dentro del complejo, se accede al recinto por pasillos interiores.
   - q: ¿Qué incluirá el programa?
@@ -70,7 +70,7 @@ Algunas costumbres locales hacen la velada más llevadera.
 - **Propinas:** no se esperan como en Norteamérica. Los restaurantes del complejo suelen incluir un cargo por servicio en la cuenta.
 - **Salas de juego:** según la legislación de Macao, solo pueden acceder los mayores de 21 años. Los padres que van con hijos adolescentes rodean los casinos por los pasillos de camino al GICC.
 
-Dentro de la sala rigen las normas de un concierto clásico, con algunas licencias propias de una gala. Es normal aplaudir después de cada aria, aunque el público suele contenerse durante los últimos compases. Las ovaciones en pie a Carreras y Domingo se han convertido en parte del ritual. Los teléfonos se guardan mientras se canta, y en las salas de Macao los acomodadores suelen hacer cumplir con firmeza la prohibición de hacer fotografías.
+Dentro de la sala rigen las normas de un concierto clásico, con algunas licencias propias de una gala. Se puede denegar el acceso a quienes lleguen tarde o salgan de la sala durante la actuación. Es normal aplaudir después de cada aria, aunque el público suele contenerse durante los últimos compases. Las ovaciones en pie a Carreras y Domingo se han convertido en parte del ritual. Los teléfonos se guardan mientras se canta, y en las salas de Macao los acomodadores suelen hacer cumplir con firmeza la prohibición de hacer fotografías.
 
 ## Fechas, entradas y dónde consultarlas
 
@@ -80,6 +80,6 @@ Galaxy Resort Macau publica los detalles en su web de venta de entradas, galaxym
 - las categorías de localidades
 - los enlaces oficiales de compra
 
-En la agenda de esa misma web, la gala aparece junto a los demás espectáculos del complejo. Es el único lugar que reúne la información propia de la organización. La reventa fuera de esa plataforma conlleva los riesgos habituales, por lo que los asistentes suelen limitarse al canal oficial.
+En la agenda de esa misma web, la gala aparece junto a los demás espectáculos del complejo. Entre los puntos de venta oficiales figuran Galaxy Ticketing, MacauTicket.com, Damai y HK Ticketing. Las reservas hechas a través de HK Ticketing o Cityline se canjean por entradas en la taquilla del recinto. Para recoger las entradas de Cityline, el nombre de la confirmación debe coincidir con el que figura en el documento de identidad de Hong Kong (HKID) o en el documento de viaje en vigor.
 
 Lo esencial es sencillo. La fecha es el 14 de febrero de 2027 y los intérpretes son Plácido Domingo y José Carreras. El recinto es el Galaxy International Convention Center, dentro del complejo Galaxy Macau, en Cotai.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: gangneung-ojukheon
-srcHash: 'b0e962991d8e'
+srcHash: '6c499dd918dd'
 title: 'Ojukheon: Guía de viaje de Gangneung (4,4★)'
 description: 'Ojukheon es la casa-museo histórica más importante de Gangneung, lugar de nacimiento del erudito Yi Yulgok y de su madre, la artista Shin Saimdang. 4,4★ (10.801 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Ojukheon es la casa-museo histórica más importante de Gangneung, lugar de nacimiento del erudito Yi Yulgok y de su madre, la artista Shin Saimdang. Abre todos los días de 9:00 a 17:00, con la última entrada normalmente una hora antes del cierre, así que reserva entre 60 y 90 minutos. Es un lugar muy visitado más que un secreto tranquilo, así que procura ir un día laborable por la mañana, poco después de la apertura, para evitar los grupos turísticos.
+quickAnswer: Ojukheon es la casa-museo histórica más importante de Gangneung, lugar de nacimiento del erudito Yi Yulgok y de su madre, la artista Shin Saimdang. Abre todos los días de 9:00 a 18:00, con la última entrada a las 17:00, así que reserva entre 60 y 90 minutos. Es un lugar muy visitado más que un secreto tranquilo, así que procura ir un día laborable por la mañana, poco después de la apertura, para evitar los grupos turísticos.
 faq:
   - q: ¿Cómo llego a Ojukheon desde la estación de Gangneung?
     a: Está a unos 15–20 minutos en taxi o autobús local desde la estación de Gangneung o la terminal de autobuses interurbanos. Hay aparcamiento en el propio recinto si vas en coche.
   - q: ¿Cuánto tiempo debería dedicar a Ojukheon?
-    a: Calcula entre 60 y 90 minutos para recorrer la casa histórica, el santuario y visitar con calma el museo del Salón Conmemorativo Yulgok.
+    a: Calcula entre 60 y 90 minutos para explorar la casa histórica y el santuario y visitar con calma el museo del Salón Conmemorativo Yulgok.
   - q: ¿Cuál es el horario de apertura?
-    a: Ojukheon abre todos los días de 9:00 a 17:00, sin día de cierre semanal. La última entrada suele ser aproximadamente una hora antes del cierre, así que llega como máximo a las 16:00.
+    a: Ojukheon abre todos los días de 9:00 a 18:00, con la última entrada a las 17:00. El 1 de enero, el día del Año Nuevo lunar y el día de Chuseok solo abre la Casa Ojukheon y las salas de exposición interiores permanecen cerradas.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Como es un lugar muy popular, ve justo a la apertura, a las 9:00, o después de las 15:00 entre semana. Los mediodías de fines de semana y festivos atraen grupos turísticos y excursiones escolares.
   - q: ¿Qué hay cerca que pueda combinar con la visita?
@@ -22,14 +22,14 @@ faq:
 
 Ojukheon no es solo una casa antigua: es lo más parecido que tiene Corea a un santuario dedicado a su pareja de madre e hijo más famosa. Shin Saimdang, célebre pintora y calígrafa, crió aquí a su hijo Yi Yulgok, quien llegaría a convertirse en uno de los eruditos confucianos más influyentes de la dinastía Joseon. Ambos aparecen hoy en los billetes coreanos, lo que da una idea de cuán arraigado está este lugar en la memoria nacional.
 
-Al cruzar la puerta, entras en un recinto residencial de 500 años de antigüedad, no en una reconstrucción pensada para turistas. El bambú negro que crece en la propiedad da nombre al lugar —"ojuk" significa bambú negro— y podrás ver sus tallos meciéndose junto a los edificios de madera originales.
+Al cruzar la puerta, entras en un recinto residencial de 500 años de antigüedad, no en una reconstrucción pensada para turistas. El bambú negro que crece en la propiedad da nombre al lugar. "Ojuk" significa bambú negro, y podrás ver cómo sus tallos se mecen con un suave susurro junto a los edificios de madera originales.
 
 ## Qué verás
 
 El recinto se extiende por varias construcciones, cada una con su propio papel en la historia familiar.
 
 - **Mongryongsil**: la pequeña habitación donde nació Yi Yulgok, señalada de forma sencilla y discreta.
-- **Santuario Munseongsa**: alberga su tablilla conmemorativa, aún utilizada en ritos ancestrales.
+- **Santuario Munseongsa**: alberga su tablilla conmemorativa y sigue siendo escenario de ritos en honor a los antepasados.
 - **Casa Ojukheon**: el edificio de madera más antiguo, con su oscuro bosquecillo de bambú rozando los aleros.
 - **Salón Conmemorativo Yulgok (museo)**: réplicas y paneles informativos sobre las pinturas de Saimdang y los escritos de Yulgok.
 
@@ -45,11 +45,11 @@ Hay un aparcamiento en el propio recinto si vas en coche o has contratado un tax
 
 ## Cuándo ir
 
-El lugar abre todos los días, sin día de cierre indicado, algo poco frecuente en un sitio histórico coreano, así que no te encontrarás con la puerta cerrada un lunes como suele pasar en muchos palacios.
+La Casa Ojukheon abre todos los días de 9:00 a 18:00, con la última entrada a las 17:00, así que no te encontrarás con la puerta cerrada un lunes como suele pasar en muchos palacios. Las salas de exposición interiores cierran el 1 de enero, el día del Año Nuevo lunar y el día de Chuseok.
 
 Al tratarse de un destino muy conocido y concurrido, al mediodía de los fines de semana y festivos suelen llegar autobuses turísticos y grupos escolares. Evita esas horas punta del mediodía para disfrutar de un paseo más tranquilo por el recinto.
 
-La primavera y el otoño son las estaciones más agradables: el bambú y los pinos destacan bajo cielos despejados, y aún no se ha instalado la humedad del verano de Gangneung.
+La primavera y el otoño son las estaciones más agradables. El bambú y los pinos destacan contra el cielo despejado y te ahorras la humedad del verano de Gangneung.
 
 Reserva entre 60 y 90 minutos si quieres ver la casa, el santuario y el museo sin prisas.
 
@@ -65,7 +65,7 @@ Algunos hábitos que siguen los locales y visitantes habituales:
 - Habla en voz baja cerca del santuario Munseongsa: sigue siendo un lugar de culto activo, no solo un escenario para fotos.
 - No toques ni te subas al bambú negro; forma parte del terreno protegido, no es un elemento decorativo.
 
-El error más común entre los turistas es tratarlo como una simple parada rápida para hacer fotos y saltarse el museo. El salón conmemorativo es donde realmente cobran vida la obra artística de Saimdang y el pensamiento de Yulgok; sin él, la casa por sí sola puede resultar un poco escueta.
+El error más común entre los turistas es tratarlo como una simple parada rápida para hacer fotos y saltarse el museo. El salón conmemorativo es donde realmente cobran vida la obra artística de Saimdang y el pensamiento de Yulgok. Si te lo saltas, la casa por sí sola puede resultar un poco escueta.
 
 Si sabes coreano o llevas una aplicación de traducción, los textos de los paneles aportan una profundidad real sobre la estructura familiar confuciana y la relación entre madre e hijo que dio importancia histórica a este lugar.
 

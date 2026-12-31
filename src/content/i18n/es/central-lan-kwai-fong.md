@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-lan-kwai-fong
-srcHash: '51c51e1ea9c4'
+srcHash: '8f74394fde33'
 title: 'Lan Kwai Fong: guía de viaje de Central (4.2★)'
 description: 'A poca distancia a pie al este de Sheung Wan, Lan Kwai Fong concentra la vida nocturna más intensa de Central: bares, discotecas y restaurantes se suceden en una callejuela en pendiente con forma de L y en la vecina D''Aguilar Street. 4.2★ (10,381 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A poca distancia a pie al este de Sheung Wan, Lan Kwai Fong concentra la vida nocturna más intensa de Central: bares, discotecas y restaurantes se suceden en una callejuela en pendiente con forma de L y en la vecina D''Aguilar Street. Las calles están abiertas las 24 horas, pero cada bar fija su propio horario, así que conviene consultarlo antes de ir. Es una zona muy concurrida. Si busca sitio para sentarse, llegue a primera hora de la noche; si prefiere el bullicio completo de la fiesta callejera, venga tarde un fin de semana.'
@@ -41,7 +41,7 @@ Puntos de referencia cercanos para orientarse:
 
 Antes de los años ochenta, estas callejuelas albergaban vendedores ambulantes y pequeños comercios. Todo cambió con la apertura de restaurantes dirigidos a expatriados y oficinistas, un crecimiento al que quedó estrechamente ligado el empresario Allan Zeman. Su Lan Kwai Fong Group sigue siendo hoy el nombre que más se asocia a la zona.
 
-El barrio guarda también un capítulo trágico. En la Nochevieja de 1992, una avalancha humana en la callejuela en pendiente se cobró la vida de 21 personas. Por eso la policía controla hoy con firmeza las grandes noches festivas, con vallas, circulación peatonal en un solo sentido y accesos cerrados.
+El barrio guarda también un capítulo trágico. Poco después de la medianoche del 1 de enero de 1993, una avalancha humana entre quienes celebraban el Año Nuevo en la callejuela en pendiente se cobró la vida de 21 personas. Por eso la policía controla hoy con firmeza las grandes noches festivas, con vallas, circulación peatonal en un solo sentido y accesos cerrados.
 
 ## Copas en la acera
 
@@ -80,6 +80,6 @@ En las zonas de mayor aglomeración, mantenga el bolso bien cerrado. Con la pend
 
 Cuando el ruido resulte excesivo, basta con alejarse una manzana en cualquier dirección. Junto a D'Aguilar Street, Wing Wah Lane reúne varios restaurantes asiáticos informales con mesas al aire libre, ideales para una cena pausada antes de que empiece la noche.
 
-Hacia el oeste y cuesta arriba se llega a SoHo, donde la escalera mecánica Central–Mid-Levels pasa por Staunton Street y Elgin Street, con más restaurantes y menos gente. Desde allí, Hollywood Road conduce de vuelta hacia Sheung Wan entre galerías y tiendas de antigüedades hasta desembocar en el templo Man Mo, un sereno contraste para visitar de día.
+Hacia el oeste y cuesta arriba se llega a SoHo, donde la escalera mecánica Central–Mid-Levels pasa por Staunton Street y Elgin Street, con más restaurantes y menos gente. Desde allí, Hollywood Road conduce de vuelta hacia Sheung Wan entre galerías y tiendas de antigüedades, pasa por delante del templo Man Mo y continúa hasta Queen's Road West. De día, la tranquilidad del templo ofrece un agradable contraste con el bullicio nocturno.
 
 Para una noche normal, reserve entre dos y tres horas: cena en los alrededores, una copa en la calle y, después, discoteca o regreso a pie. De día bastan 20 minutos para hacerse una idea del trazado de la callejuela, aunque el lugar solo cobra vida de verdad cuando anochece.

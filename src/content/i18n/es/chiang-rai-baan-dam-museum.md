@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chiang-rai-baan-dam-museum
-srcHash: '46cdea417750'
+srcHash: '4a3121111edf'
 title: 'Museo Baan Dam: Guía de viaje de Chiang Rai (4.1★)'
 description: 'El Museo Baan Dam (la "Casa Negra") se encuentra a unos 13 km al norte de la ciudad de Chiang Rai, en Nang Lae, y conviene visitarlo apenas abre en vez de a primera hora de la tarde, cuando las multitudes del fin de semana alcanzan su punto máximo entre la 1pm y las 4pm. 4.1★ (14.121 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Baan Dam (la "Casa Negra") se encuentra a unos 13 km al norte de la ciudad de Chiang Rai, en Nang Lae, y conviene visitarlo apenas abre en vez de a primera hora de la tarde, cuando las multitudes del fin de semana alcanzan su punto máximo entre la 1pm y las 4pm. Calcule entre 1.5 y 2 horas para recorrer sus cerca de 40 estructuras de madera de teca oscura, repletas de huesos, pieles y tallas de animales creadas por el fallecido Thawan Duchanee. Combínelo con el Wat Rong Khun (Templo Blanco), sobre la misma carretera, para completar un circuito de medio día.
+quickAnswer: El Museo Baan Dam (la "Casa Negra") se encuentra a unos 13 km al norte de la ciudad de Chiang Rai, en Nang Lae, y conviene visitarlo apenas abre en vez de a primera hora de la tarde, cuando las multitudes del fin de semana alcanzan su punto máximo entre la 1pm y las 4pm. Calcule entre 1.5 y 2 horas para recorrer sus cerca de 40 estructuras de madera de teca oscura, repletas de huesos, pieles y tallas de animales creadas por el fallecido Thawan Duchanee. Combínelo con el Wat Rong Khun, el Templo Blanco situado al sur de Chiang Rai, para completar un circuito de medio día.
 faq:
   - q: ¿Cuánto tiempo debo dedicar al Museo Baan Dam?
     a: Calcule entre 1.5 y 2 horas para recorrer con calma los cerca de 40 edificios; los aficionados a la fotografía quizá quieran quedarse más tiempo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a Baan Dam desde la ciudad de Chiang Rai?
     a: Está a unos 20-25 minutos en auto hacia el norte, en Nang Lae. La mayoría de los visitantes llega en scooter alquilado, en auto o con un conductor o tour contratado, a menudo combinando la visita con el Templo Blanco y el Templo Azul.
   - q: ¿Vale la pena visitar el Museo Baan Dam junto con el Templo Blanco?
-    a: 'Sí: ambos se encuentran en la zona norte de Chiang Rai y suelen combinarse en un circuito de medio día junto con el Templo Azul (Wat Rong Suea Ten).'
+    a: Sí. Baan Dam está al norte de Chiang Rai y el Templo Blanco se encuentra a unos 13 km al sur de la ciudad. Ambos suelen combinarse en un circuito de medio día junto con el Templo Azul (Wat Rong Suea Ten).
   - q: ¿Es necesario reservar entradas con anticipación?
     a: No hace falta reservar; el pago de la entrada se realiza en la puerta al llegar. Conviene llevar efectivo por si no se puede pagar con tarjeta.
 ---
@@ -24,7 +24,7 @@ Y ese es precisamente el efecto buscado. Thawan Duchanee, uno de los artistas mo
 
 ## Por qué ir
 
-A diferencia de la energía de multitudes y cámaras del Templo Blanco, a apenas veinte minutos de aquí, Baan Dam premia el paseo pausado. Se camina entre unas cuarenta construcciones de madera independientes (algunas son grandes salones de teca con tejados curvos que se elevan hacia el cielo, otras son pequeñas cabañas sobre pilotes) repartidas por terrenos ajardinados con estanques y árboles que dan sombra.
+A diferencia del concurrido Templo Blanco, al sur de Chiang Rai, Baan Dam se disfruta más si se recorre sin prisa. Se camina entre unas cuarenta construcciones de madera independientes (algunas son grandes salones de teca con tejados curvos que se elevan hacia el cielo, otras son pequeñas cabañas sobre pilotes) repartidas por terrenos ajardinados con estanques y árboles que dan sombra.
 
 En su interior, el material predominante es el hueso: pieles de pitón estiradas sobre largas mesas, cráneos de búfalo apilados en pirámides, colmillos de elefante, pieles de cocodrilo y cuernos de animales dispuestos a modo de tronos y altares.
 
@@ -42,7 +42,7 @@ No se limite a echar un vistazo al gran salón negro cerca de la entrada y march
 
 Mire tanto hacia arriba como a la altura de los ojos, ya que las propias estructuras de los tejados, con sus múltiples niveles y remates en forma de dragón, son tan parte del arte como cualquier pieza en el interior.
 
-Resérvese al menos 90 minutos, más si le gusta la fotografía: el contraste entre la madera negra, el césped verde y el cielo azul es la toma que todos buscan, y la luz es mejor a media mañana, antes de que el sol quede directamente sobre el lugar.
+Resérvese al menos 90 minutos, más si le gusta la fotografía. El contraste entre la madera negra, el césped verde y el cielo azul es la toma que todos buscan, y la luz es mejor a media mañana.
 
 ## Cuándo ir
 
@@ -54,4 +54,4 @@ No hace falta reservar con anticipación: no es un sitio con entradas por horari
 
 Use algo que no le moleste quitarse al entrar, ya que algunos interiores lo exigen, y vista de manera recatada: el lugar se trata con el mismo respeto que un templo, aunque no lo sea.
 
-Los visitantes tailandeses suelen llamarlo simplemente "Baan Dam", es decir, Casa Negra, así que conviene usar ese nombre con un conductor en lugar de decir "museo". El error de etiqueta más común entre los turistas es recorrer el lugar en apenas 20 minutos solo para tomar fotos, dejando de lado por completo los edificios más pequeños del fondo. Los locales y quienes repiten la visita saben que el verdadero carácter del lugar está en esos salones laterales más tranquilos, no en el salón principal que todos fotografían primero.
+Los visitantes tailandeses suelen llamarlo simplemente "Baan Dam", es decir, Casa Negra, así que conviene usar ese nombre con un conductor en lugar de decir "museo". El error más común entre los turistas es recorrer el lugar a toda prisa en 20 minutos solo para tomar fotos y pasar por alto los edificios más pequeños del fondo. Los locales y quienes repiten la visita saben que el verdadero carácter del lugar está en esos salones laterales más tranquilos.

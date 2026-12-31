@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: melbourne-bruno-mars-melbourne
-srcHash: 'd10de94349e2'
+srcHash: 'a165f6e6d0c8'
 title: 'Bruno Mars - Melbourne: fechas, entradas y recinto (Melbourne)'
 description: Bruno Mars - Melbourne consta de cuatro conciertos en el Marvel Stadium de Docklands, los días 19, 20, 23 y 24 de febrero de 2027.
-quickAnswer: Bruno Mars - Melbourne consta de cuatro conciertos en el Marvel Stadium de Docklands, los días 19, 20, 23 y 24 de febrero de 2027. Live Nation Australia publica las entradas y toda la información del evento en livenation.com.au. Como el estadio está junto a la estación Southern Cross (Southern Cross Station), la mayoría del público llega en tren o en tranvía, y no en coche.
+quickAnswer: Bruno Mars - Melbourne consta de cuatro conciertos en el Marvel Stadium de Docklands, los días 19, 20, 23 y 24 de febrero de 2027. Live Nation Australia publica los detalles del evento en livenation.com.au y Ticketmaster se encarga de las reservas. Como el estadio está junto a la estación Southern Cross (Southern Cross Station), la mayoría del público llega en tren o en tranvía, y no en coche.
 faq:
   - q: ¿Qué fechas tiene Bruno Mars en Melbourne?
     a: En Melbourne, las fechas son el 19, 20, 23 y 24 de febrero de 2027, es decir, un viernes, un sábado, un martes y un miércoles. Los cuatro conciertos son en el Marvel Stadium.
@@ -26,9 +26,9 @@ Estas actuaciones forman parte de su gira por Australia. Dos noches caen en fin 
 
 ## Entradas e información oficial
 
-El promotor es Live Nation Australia. En su página del evento, en livenation.com.au, figuran los enlaces de venta, las fechas y el recinto de los conciertos de Melbourne.
+El promotor es Live Nation Australia. En su página del evento, en livenation.com.au, figuran los enlaces de venta, las fechas y el recinto de los conciertos de Melbourne. No se admiten capturas de pantalla de las entradas para acceder al recinto.
 
-Los precios dependen de la zona y de la noche; las cifras vigentes aparecen en esa página y no en esta guía. Quienes compran entradas de reventa suelen limitarse a la plataforma que enlaza Live Nation. Los vendedores no oficiales que rondan las puertas son un riesgo conocido en los grandes conciertos de estadio, y un código de barras anulado significa quedarse sin entrar.
+Los precios dependen de la zona y de la noche. Quienes compran entradas de reventa suelen limitarse a la plataforma que enlaza Live Nation. Los vendedores no oficiales que rondan las puertas son un riesgo conocido en los grandes conciertos de estadio, y un código de barras anulado significa quedarse sin entrar.
 
 ## El Marvel Stadium por dentro
 

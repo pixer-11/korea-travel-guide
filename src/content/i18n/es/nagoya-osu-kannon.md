@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nagoya-osu-kannon
-srcHash: '2b2ae82d2f62'
+srcHash: 'd18366a3defc'
 title: 'Osu Kannon: Guía de viaje de Nagoya (4.2★)'
 description: 'Osu Kannon es un templo budista del siglo XIV, reconstruido tras un incendio, situado en el barrio de Osu, en el distrito de Naka, Nagoya, justo en el límite de la galería comercial de Osu Shopping District. 4.2★ (12.507 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Osu Kannon es un templo budista del siglo XIV reconstruido, ubicado en el barrio de Osu, en el distrito de Naka, Nagoya, justo en el límite de la galería comercial de Osu Shopping District. Abre todos los días de 6:00 a 19:00 y la entrada es gratuita; las visitas más tranquilas son a primera hora de la mañana, antes de que lleguen los puestos del mercado y los compradores. Conviene combinarlo con una o dos horas paseando por las galerías cubiertas de los alrededores para hacerse una idea completa de la zona.
+quickAnswer: Osu Kannon es un templo budista del siglo XIV reconstruido, ubicado en el barrio de Osu, en el distrito de Naka, Nagoya, justo en el límite de la galería comercial de Osu Shopping District. El salón principal suele abrir todos los días de 6:00 a 19:00 y la entrada es gratuita. Las visitas más tranquilas son a primera hora de la mañana, antes de que se instalen los puestos del mercado y lleguen los compradores. Conviene combinarlo con una o dos horas paseando por las galerías cubiertas de los alrededores para hacerse una idea completa de la zona.
 faq:
   - q: ¿Es gratis visitar Osu Kannon?
     a: Sí, tanto el acceso al recinto del templo como al salón principal es gratuito. No hay tarifa de entrada, aunque es costumbre dejar una donación en la caja de ofrendas.
   - q: ¿Cómo se llega a Osu Kannon en metro?
     a: Toma la línea Tsurumai hasta la estación de Osu Kannon, salida 2, que te deja justo en la puerta del templo. Desde la estación de Nagoya, haz transbordo en Fushimi desde la línea Higashiyama; el trayecto completo dura unos 15 minutos.
   - q: ¿Cuál es el horario de apertura?
-    a: Osu Kannon abre todos los días de 6:00 a 19:00, sin variación a lo largo de la semana.
+    a: El salón principal suele abrir todos los días de 6:00 a 19:00.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Ve justo después de la apertura, antes de las 9:00, sobre todo en día laborable. De media mañana a la tarde, especialmente los fines de semana, es cuando más afluencia hay procedente del barrio comercial cercano.
   - q: ¿Qué más hay cerca para combinar con la visita al templo?
@@ -38,11 +38,11 @@ Si se viene desde la estación de Nagoya, hay que tomar la línea Higashiyama ha
 
 ## Qué ver y hacer
 
-El salón principal es el punto central obvio, y merece la pena detenerse ante el quemador de incienso de la entrada: los lugareños se abanican el humo hacia el cuerpo por salud antes de entrar.
+El salón principal es el centro indiscutible de la visita, y merece la pena detenerse ante el quemador de incienso de la entrada. Antes de entrar, los lugareños se acercan el humo al cuerpo con las manos para pedir buena salud.
 
 Más allá del salón:
 
-- Una pagoda de cinco pisos y varios santuarios más pequeños salpican el recinto
+- Varios santuarios pequeños salpican el recinto
 - Un mercadillo de antigüedades se instala los días 18 y 28 de cada mes
 - El barrio comercial de Osu que rodea el templo suma más de 1.200 tiendas repartidas por galerías cubiertas
 - El cercano templo Bansho-ji y las tiendas de manga y anime de Osu Kannon son un buen complemento
@@ -51,7 +51,7 @@ Conviene reservar entre 20 y 30 minutos para el templo en sí, y una hora o dos 
 
 ## Cuándo ir
 
-El templo abre todos los días de 6:00 a 19:00, así que hay margen para organizarse. A primera hora de la mañana, justo tras la apertura, el patio está casi vacío, con trabajadores y monjes en su rutina diaria, antes de que llegue la avalancha de compradores y grupos turísticos.
+El salón principal suele abrir todos los días de 6:00 a 19:00, así que hay margen para organizarse. A primera hora de la mañana, justo tras la apertura, el patio está casi vacío, con trabajadores y monjes en su rutina diaria, antes de que llegue la avalancha de compradores y grupos turísticos.
 
 De media mañana en adelante, y especialmente los fines de semana, el patio se llena de un flujo constante de visitantes y las galerías de alrededor se animan de verdad. Para fotografiar el salón sin gente de por medio, lo mejor es ir antes de las 9:00.
 
@@ -61,7 +61,7 @@ Al tratarse de uno de los lugares religiosos más visitados de Nagoya, no hay qu
 
 - Ir antes de las 9:00 en día laborable para encontrar el patio lo más vacío posible
 - Hacer una reverencia antes de entrar en el salón y otra al salir es la etiqueta habitual
-- Lo normal es dejar monedas en la caja de ofrendas; sirve con calderilla, no hace falta cambiar un billete grande
+- Lo normal es dejar monedas en la caja de ofrendas. Basta con llevar calderilla, así que no hace falta cambiar un billete grande.
 - Para evitar confusiones con el calzado: la zona principal de culto es de acceso directo, sin necesidad de descalzarse en el patio
 - Si las fechas coinciden, conviene combinar la visita con el mercadillo del día 18 o 28: es cuando el recinto se llena de compradores locales más que de turistas
 - El error más común es tratarlo como una parada fotográfica de cinco minutos y pasar por alto las galerías; las calles comerciales que rodean el templo son tan parte del destino como el propio edificio

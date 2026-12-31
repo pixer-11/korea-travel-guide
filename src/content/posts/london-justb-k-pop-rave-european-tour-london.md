@@ -42,7 +42,7 @@ faq:
     a: Granary Square and Coal Drops Yard by the Regent's Canal have restaurants and bars a short walk from the venue, and the British Library is on Euston Road nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## One Sunday at Scala
@@ -59,7 +59,7 @@ Stand on the main floor and the stage is close enough to read faces without a sc
 
 ## Tickets and the official page
 
-Everything official sits on one page. Scala sells and lists the show at scala.co.uk/events/justb/, which carries the ticket link and the event details. The age limit is strict: nobody under 16 gets in. Scala scans IDs at the door and only accepts an original, physical photo ID, not a picture on a phone.
+Everything official sits on one page. Scala's event page at scala.co.uk/events/justb/ has the show details and a link to buy tickets through DICE. The age limit is strict: nobody under 16 gets in. Scala scans IDs at the door and only accepts an original, physical photo ID, not a picture on a phone. Scala does not allow re-entry unless the event specifically permits it.
 
 K-pop shows in rooms of this size often sell through quickly. Resale outside the official channel is where fans most often lose money, so attendees usually stick to the venue's own listing or the ticket agent it links to.
 

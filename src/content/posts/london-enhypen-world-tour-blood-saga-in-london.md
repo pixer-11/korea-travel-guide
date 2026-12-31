@@ -43,7 +43,7 @@ faq:
   - q: What is the nearest station to The O2?
     a: North Greenwich on the Jubilee line, which opens onto the plaza in front of the arena. Thames Clippers boats also stop at North Greenwich Pier next to the venue.
   - q: Where can I find ticket and entry details?
-    a: The O2's event listings carry the ticket links, door times and venue rules such as bag size limits for each night.
+    a: The O2's event listings carry the ticket links, door times and venue rules for each night. Children aged 14 or under must come with an adult aged 18 or over. Each person may bring one bag no larger than A4.
   - q: Where do fans usually stay for both nights?
     a: Many stay on the peninsula itself, including the InterContinental beside the dome, or in Canary Wharf, one stop away on the Jubilee line.
   - q: What is there to do nearby between the two shows?
@@ -51,7 +51,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights under the white tent
@@ -80,7 +80,7 @@ Driving is the weakest option. Parking on the peninsula is limited and traffic a
 
 ## The weeknight finale
 
-Both shows fall on a Monday and a Tuesday. That shapes the whole trip. Many fans in the UK and Europe take time off work or school around them, and those travelling in often treat the pair as a short break: one night in the arena, a day in Greenwich, then the second show.
+The first show falls on a Monday and the second on a Tuesday. That shapes the whole trip. Many fans in the UK and Europe take time off work or school around them, and those travelling in often treat the pair as a short break: one night in the arena, a day in Greenwich, then the second show.
 
 Fans who hold tickets to both nights tend to stay on the peninsula or in Canary Wharf. The InterContinental sits beside the dome, and Canary Wharf's business hotels are one Tube stop away. On weeknights those hotels mostly fill with office travellers rather than tourists, which helps when you are comparing rooms against central London.
 
@@ -95,7 +95,7 @@ At K-pop arena shows, fan culture runs on a few habits that are worth knowing. A
 - **Lightsticks** are the ENHYPEN official model. Fans bring them from home rather than counting on the merch stand.
 - **Fanchants** are learned before the show. Members' names are called in set rhythms during certain songs, and the bowl sounds noticeably louder when most of the crowd knows them.
 
-The O2's website carries the venue's general entry rules, including bag size limits. Large bags slow down security lines at every arena of this size.
+The O2 allows one bag per person, no larger than A4. Children aged 14 or under must come with an adult aged 18 or over. Once you leave the arena, you cannot get back in.
 
 After the encore, the station manages the crowd with barriers and holding pens. Some people let the first wave go and have food inside the dome, which has a strip of chain restaurants and bars. Others walk down to the pier for the boat, which avoids the Tube crush.
 
@@ -114,4 +114,4 @@ Back at the dome, Up at The O2 runs guided climbs over the roof fabric on a walk
 
 The O2's main room is a steep, enclosed bowl wrapped around a central floor. Even the upper tier feels closer to the stage than in many arenas of similar size. Seating plans for each configuration appear with the ticket listings.
 
-Coming in from the Tube, the circuit of restaurants and shops sits under the tent's inner canopy. Follow the signs to your arena entrance. The walk is longer than it looks from outside, so most fans leave plenty of slack between dinner and their entry time.
+Coming in from the Tube, you pass a circuit of restaurants and shops under the tent's inner canopy. Follow the signs to your arena entrance. The walk is longer than it looks from outside, so most fans leave plenty of slack between dinner and their entry time.

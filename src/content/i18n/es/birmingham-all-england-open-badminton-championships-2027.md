@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: birmingham-all-england-open-badminton-championships-2027
-srcHash: 'a2e71a211d77'
+srcHash: '2f4de406a899'
 title: 'All England Open de Bádminton 2027: fechas, entradas y sede (Birmingham)'
 description: Las fechas del All England Open de Bádminton 2027 son del 4 al 14 de marzo de 2027, en el Utilita Arena Birmingham. Las entradas y el calendario de sesiones se publican en utilitaarenabham.co.uk.
 quickAnswer: Las fechas del All England Open de Bádminton 2027 son del 4 al 14 de marzo de 2027, en el Utilita Arena Birmingham. Las entradas y el calendario de sesiones se publican en utilitaarenabham.co.uk. Esta edición ofrece once días de competición, frente a los seis habituales, y la jornada de clausura es el domingo 14 de marzo. El pabellón se encuentra en King Edward's Road, junto al barrio de los canales de Brindleyplace. Desde la estación de Birmingham New Street se llega a pie en unos 15–20 minutos.
 faq:
   - q: ¿Cuáles son las fechas del All England Open de Bádminton 2027?
-    a: 'Las fechas son del 4 al 14 de marzo de 2027: once días de competición, frente a los seis tradicionales. La jornada de clausura es el domingo 14 de marzo.'
+    a: 'Las fechas son del 4 al 14 de marzo de 2027: once días de competición, frente a los seis tradicionales. La apertura de puertas es a las 9:00 y el inicio de los partidos, a las 10:00 todos los días. La jornada de clausura es el domingo 14 de marzo.'
   - q: ¿Dónde se publican las entradas y el calendario de sesiones?
-    a: Las entradas y el calendario diario del YONEX All England Open Badminton Championships 2027 se publican en la web del Utilita Arena Birmingham, utilitaarenabham.co.uk.
+    a: Las entradas y el calendario diario del YONEX All England Open Badminton Championships 2027 se publican en la web del Utilita Arena Birmingham, utilitaarenabham.co.uk. Los menores de 14 años deben ir acompañados de un adulto de 18 años o más con una entrada válida.
   - q: ¿Cómo se llega al Utilita Arena Birmingham?
     a: Desde Birmingham New Street hay unos 15–20 minutos a pie en dirección oeste, cruzando Centenary Square y pasando junto a la Biblioteca de Birmingham. Otras opciones habituales son la parada de tranvía Library, del West Midlands Metro, y la estación de Five Ways, en la línea Cross-City.
   - q: ¿Conviene ir a una ronda temprana o al fin de semana final?
@@ -22,7 +22,7 @@ faq:
 
 La edición de 2027 dura casi el doble de lo habitual. Sus fechas son del 4 al 14 de marzo de 2027. Esta vez el YONEX All England Open abarca once días de competición, cuando tradicionalmente ocupaba seis.
 
-La competición arranca en jueves y la jornada de clausura es el domingo 14 de marzo, de modo que el programa incluye dos fines de semana completos. Las entradas y el calendario diario de sesiones se publican en la web del pabellón, utilitaarenabham.co.uk, cuya página del evento recoge el torneo con su nombre oficial: YONEX All England Open Badminton Championships 2027.
+La primera jornada es un jueves y la de clausura es el domingo 14 de marzo, de modo que el programa incluye dos fines de semana completos. La apertura de puertas es a las 9:00 y el inicio de los partidos, a las 10:00 todos los días. Las entradas y el calendario diario de sesiones se publican en la web del pabellón, utilitaarenabham.co.uk.
 
 ## El título más antiguo de este deporte
 
@@ -42,7 +42,7 @@ En 1994 se trasladó de Londres a Birmingham, y desde entonces no ha abandonado 
 
 Los vecinos de cierta edad siguen llamando al edificio «el NIA». Se inauguró como National Indoor Arena y desde entonces ha cambiado de nombre varias veces. Hoy se llama Utilita Arena Birmingham y se encuentra en King Edward's Road, en la parte del centro de la ciudad que da a Ladywood.
 
-La parte trasera del pabellón linda con la red de canales de Birmingham (Birmingham Canal Navigations). Su fachada mira hacia los caminos de sirga y las pasarelas que lo comunican con Brindleyplace. En el interior, bajo la cubierta, se juega sobre una plataforma elevada de pistas desmontables. Las gradas se alzan por los cuatro costados, así que incluso desde los anfiteatros superiores se ven las líneas desde arriba, sin obstáculos.
+La parte trasera del pabellón linda con la red de canales de Birmingham (Birmingham Canal Navigations). Su fachada mira hacia los caminos de sirga y las pasarelas que lo comunican con Brindleyplace. En el interior, bajo la cubierta, se juega sobre una plataforma elevada de pistas desmontables. Las gradas se alzan por los cuatro costados, así que incluso desde los anfiteatros superiores se ven las líneas desde arriba, sin obstáculos. Los menores de 14 años deben ir acompañados de un adulto de 18 años o más con una entrada válida. Los bolsos no pueden superar los 21 × 30 × 19 cm y las mochilas están prohibidas.
 
 ## Cómo llegar a King Edward's Road
 
@@ -72,7 +72,7 @@ Algunas costumbres que respetan los habituales:
 
 - **Moverse entre puntos, nunca durante ellos.** Los acomodadores suelen retener al público al final del pasillo hasta que termina el juego o los jugadores llegan al descanso de los 11 puntos.
 - **Desactivar el flash.** Ya resulta bastante difícil seguir un volante de plumas lanzado a toda velocidad como para que encima se dispare un flash en las gradas.
-- **Animar a la selección propia, y con fuerza.** Los seguidores de Indonesia, Malasia, la India, Dinamarca, Japón y otros países traen banderas, tambores y cánticos. Sumarse a ellos entre punto y punto es bienvenido.
+- **Animar a la selección propia, y con fuerza.** Los seguidores de Indonesia, Malasia, la India, Dinamarca, Japón y otros países traen banderas y tambores y se suman a los cánticos. Sumarse a ellos entre punto y punto es bienvenido.
 - **Contar con sesiones largas.** Una sesión puede incluir muchos partidos, y los aficionados suelen tomársela como una jornada de críquet: comida, asiento y una larga estancia.
 
 En un recinto cubierto, las corrientes de aire también importan. La climatización del pabellón se mantiene estable porque cualquier corriente desvía la trayectoria del volante. Para quien se sienta en los anfiteatros superiores, la solución habitual al fresco es llevar una chaqueta.

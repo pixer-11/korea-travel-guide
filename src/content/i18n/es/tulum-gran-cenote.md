@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tulum-gran-cenote
-srcHash: '4ea651cb6eb9'
+srcHash: '7db50d5ff39f'
 title: 'Gran Cenote: guía de viaje de Tulum (4.3★)'
-description: A unos 4 km al oeste del pueblo de Tulum, sobre la carretera Tulum–Cobá, se encuentra el Gran Cenote. Con 4.3★ (8,298 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: A unos 4 km al oeste del pueblo de Tulum, junto a la carretera Tulum–Cobá, se halla el Gran Cenote. Se trata de un cenote con caverna de roca caliza que cuenta con zonas de esnórquel, alquiler de equipo y pasarelas de madera. Calcule entre una y dos horas de visita y procure llegar a la hora de apertura para adelantarse a las camionetas de excursiones. Antes de ir, confirme el horario y el precio de entrada vigentes en la taquilla o en la ficha oficial.
+description: A unos 4 km al norte de Tulum, sobre la carretera Tulum–Cobá, se encuentra el Gran Cenote. Con 4.3★ (8,298 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+quickAnswer: A unos 4 km al norte de Tulum, junto a la carretera Tulum–Cobá, se halla el Gran Cenote. Se trata de un cenote con caverna de roca caliza que cuenta con zonas de esnórquel, alquiler de equipo y pasarelas de madera. Calcule entre una y dos horas de visita, confirme el horario de apertura vigente antes de ir y llegue a la hora de apertura para adelantarse a las camionetas de excursiones.
 faq:
   - q: ¿Cómo se llega al Gran Cenote desde el pueblo de Tulum?
-    a: Está a unos 4 km al oeste del pueblo, sobre la carretera 109, que une Tulum con Cobá. Puede ir en bicicleta o en taxi, en un trayecto de unos diez minutos. Otra opción es subir a un colectivo con destino a Cobá y pedir al conductor que le deje en el Gran Cenote. Si va en coche, encontrará estacionamiento en la entrada.
+    a: Está a unos 4 km al norte del pueblo, sobre la carretera 109, que une Tulum con Cobá. Puede ir en bicicleta o en taxi, en un trayecto de unos diez minutos. Otra opción es subir a un colectivo con destino a Cobá y pedir al conductor que le deje en el Gran Cenote. Si va en coche, encontrará estacionamiento en la entrada.
   - q: ¿Cuál es el mejor momento para visitar el Gran Cenote?
     a: Lo ideal es llegar a la hora de apertura. Las camionetas de excursiones procedentes de Tulum, Playa del Carmen y Cancún suelen presentarse a media mañana, así que madrugar le garantiza el agua más tranquila y la mejor visibilidad dentro de la caverna. Consulte el horario vigente antes de salir.
   - q: ¿Se puede usar protector solar en el Gran Cenote?
@@ -22,24 +22,24 @@ faq:
 
 Unos escalones de madera descienden hasta una grieta abierta en la roca caliza. Abajo aparecen dos pozas al aire libre comunicadas por una caverna de techo bajo. El agua es tan transparente que, varios metros más abajo, se distinguen los propios pies recortados sobre la roca clara. Las pasarelas bordean las pozas y los bañistas flotan de un extremo iluminado al otro.
 
-Pocos cenotes de la Riviera Maya reciben tantas visitas como este. Su gran atractivo es la posibilidad de pasar directamente, con el esnórquel puesto, de una repisa poco profunda al interior de una cueva. El Gran Cenote es una de las bocas de Sac Actun, uno de los sistemas de cuevas subacuáticas más largos que se conocen en el mundo. Los espeleobuceadores lo utilizan como punto de acceso, mientras que quienes practican esnórquel pueden asomarse al comienzo de esa red de galerías.
+Pocos cenotes de la Riviera Maya reciben tantas visitas como este. Su gran atractivo es la posibilidad de pasar directamente, con el esnórquel puesto, de una repisa poco profunda al interior de una cueva. El Gran Cenote es una de las bocas de Sac Actun, uno de los sistemas de cuevas subacuáticas más largos que se conocen en el mundo. Desde 2017 está prohibido bucear en el Gran Cenote, pero quienes practican esnórquel pueden asomarse al comienzo de esa red de galerías.
 
 ## Cómo salir del pueblo de Tulum
 
-El cenote se encuentra sobre la carretera 109, que va de Tulum a Cobá, a unos 4 km al oeste del centro. A esa distancia, llegar resulta sencillo con cualquiera de estos medios:
+El cenote se encuentra sobre la carretera 109, que va de Tulum a Cobá, a unos 4 km al norte del centro. A esa distancia, llegar resulta sencillo con cualquiera de estos medios:
 
 - **Bicicleta:** el trayecto es llano, y en la Avenida Tulum abundan los lugares de alquiler. Como el arcén se estrecha en algunos tramos, conviene salir temprano, antes de que aumente el tráfico.
 - **Colectivo:** las camionetas compartidas que van hacia Cobá pasan frente a la entrada. Basta con decirle al conductor «Gran Cenote» para que pare en el desvío.
 - **Taxi:** el viaje dura unos diez minutos desde el pueblo. Los taxis de Tulum no llevan taxímetro, así que acuerde la tarifa antes de subir.
 - **Coche:** hay estacionamiento en la entrada, a pocos metros de la carretera.
 
-Muchos visitantes combinan el cenote con las ruinas de Tulum por la mañana o con las de Cobá, más adelante por la misma carretera. De camino queda también el Cenote Calavera, una dolina más pequeña y más cercana al pueblo.
+Muchos visitantes combinan el cenote con las ruinas de Tulum por la mañana o con las de Cobá, más adelante por la misma carretera. El Cenote Calavera es una dolina más pequeña y más cercana al pueblo.
 
 ## Bajo las estalactitas
 
 Lo que distingue a este cenote es el paso a nado por la caverna. Las dos pozas están unidas por un breve tramo de cueva cuyo techo baja lo suficiente como para notarlo. Sobre el agua cuelgan estalactitas y desde el fondo se elevan estalagmitas; en algunos puntos ambas se han unido hasta formar columnas.
 
-Dentro, la luz adquiere un tono verdeazulado y es habitual oír a los murciélagos moverse en los rincones en penumbra del techo. Unas cuerdas delimitan la zona reservada al esnórquel. Más allá, la cueva continúa por galerías inundadas a las que solo pueden acceder espeleobuceadores certificados acompañados de un guía. No cruce las cuerdas: esa oscuridad no es un decorado, sino una cueva de verdad.
+Dentro, la luz adquiere un tono verdeazulado y es habitual oír a los murciélagos moverse en los rincones en penumbra del techo. Unas cuerdas delimitan la zona reservada al esnórquel. Más allá, la cueva continúa por galerías inundadas a las que ni siquiera pueden acceder los espeleobuceadores certificados acompañados de un guía. No cruce las cuerdas: esa oscuridad no es un decorado, sino una cueva de verdad.
 
 ## Tortugas, peces y la repisa de la pasarela
 

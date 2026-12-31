@@ -42,7 +42,7 @@ faq:
     a: There's no dress code. Many fans dress up a little for the occasion, and in late January most people travel in a warm coat and hand it in at the cloakroom.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A waltz night in an East Berlin arena
@@ -82,8 +82,8 @@ What attendees usually do:
 
 - **They come early.** Doors open two hours before the start, which leaves time for security and the queue at the cloakroom (*Garderobe*).
 - **Most hand in their coats at the Garderobe.** Bulky winter coats make tight rows harder to pass through, and Germans check theirs as a matter of habit.
-- **Regulars travel light.** The arena's bag-size rules are on uber-arena.de, and large bags slow the entrance checks.
-- **Many eat on Uber Platz first.** The restaurants around the square fill with concertgoers before the show.
+- **Regulars travel light.** The arena allows one small bag per person, no bigger than A4 (21 × 29.7 cm). Anything larger has to go to the bag deposit outside, where space is limited.
+- **Many eat on Uber Platz first.** The restaurants around the square fill with concertgoers before the show, because a ticket is no longer valid once its holder leaves the arena.
 
 Inside, people stay seated during the music and save applause for the end of a piece. The exception is when Rieu invites the hall to clap along or stand up, which he usually does several times.
 

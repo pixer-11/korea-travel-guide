@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bologna-mercato-delle-erbe
-srcHash: '4ed294d2ebca'
+srcHash: 'bc21bfdc9fde'
 title: 'Mercato delle Erbe: Guía de viaje de Bolonia (4,3★)'
-description: 'El Mercato delle Erbe es el mercado cubierto de Bolonia, situado en Via Ugo Bassi 25, a pocos minutos a pie al oeste de la Piazza Maggiore, con puestos de fruta y verdura, embutidos y quesos, además de sitios donde comer. 4,3★ (14.492 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Mercato delle Erbe es el mercado cubierto de Bolonia, situado en Via Ugo Bassi 25, a pocos minutos a pie al oeste de la Piazza Maggiore, con puestos de fruta y verdura, embutidos y quesos, además de sitios donde comer. Abre de lunes a sábado de 7:00 a 19:30 y cierra los domingos. Conviene ir entre las 7:00 y las 9:00 para encontrar los pasillos más tranquilos, y evitar el sábado de 11:00 a 19:00, que es cuando hay más gente.
+description: El Mercato delle Erbe es el mercado cubierto de Bolonia, situado en Via Ugo Bassi 25, a pocos minutos a pie al oeste de la Piazza Maggiore, con puestos de fruta y verdura, embutidos y quesos, además de sitios donde comer.
+quickAnswer: El Mercato delle Erbe es el mercado cubierto de Bolonia, situado en Via Ugo Bassi 25, a pocos minutos a pie al oeste de la Piazza Maggiore, con puestos de fruta y verdura, embutidos y quesos, además de sitios donde comer. Los puestos del mercado abren de lunes a sábado de 7:00 a 19:30 y cierran los domingos. Los restaurantes tienen sus propios horarios y, en invierno, Borgo delle Erbe también abre los domingos. Conviene ir entre las 7:00 y las 9:00 para encontrar los pasillos más tranquilos, y evitar el sábado de 11:00 a 19:00, que es cuando hay más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Mercato delle Erbe?
     a: Entre las 7:00 y las 9:00, tanto entre semana como el sábado. El sábado es cuando más gente hay, de 11:00 a 19:00, así que conviene evitar ese tramo horario si es posible.
   - q: ¿Abre el Mercato delle Erbe los domingos?
-    a: No, permanece cerrado todo el día. De lunes a sábado el horario es de 7:00 a 19:30.
+    a: Los puestos del mercado cierran los domingos y abren de lunes a sábado de 7:00 a 19:30. En invierno, Borgo delle Erbe sirve almuerzos, cenas y aperitivos los domingos.
   - q: ¿Cómo se llega al Mercato delle Erbe?
     a: Se encuentra en Via Ugo Bassi 25, en el centro histórico de Bolonia, a menos de diez minutos a pie al oeste de la Piazza Maggiore. Desde la estación de Bologna Centrale, el trayecto a pie es de unos 15 minutos.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -22,7 +22,7 @@ faq:
 
 El Mercato delle Erbe es el principal mercado cubierto de Bolonia. Su entrada se encuentra en Via Ugo Bassi, una larga calle porticada que parte hacia el oeste desde la Piazza Maggiore. En el interior, una gran nave alberga hileras de puestos de fruta y verdura, embutidos, quesos y pescado, con algunos sitios para comer intercalados entre ellos.
 
-No se trata de ningún secreto: es uno de los puestos de comida más reseñados de la ciudad y mantiene una valoración constantemente alta. Conviene tenerlo presente, ya que sigue siendo un mercado de uso cotidiano que además recibe a muchos visitantes, así que conviene organizar la visita en función de eso.
+El mercado es un lugar popular para comprar alimentos en Bolonia. Conviene tenerlo presente, ya que sigue siendo un mercado de uso cotidiano que además recibe a muchos visitantes, así que conviene organizar la visita en función de eso.
 
 ## Qué buscar en los puestos
 
@@ -38,7 +38,7 @@ Recorrer el mercado de un tirón lleva unos 20 minutos. Si se quiere comer allí
 
 ## Horarios y ubicación
 
-El mercado abre de lunes a sábado, de 7:00 a 19:30, y **permanece cerrado todo el domingo**. Esto sorprende a muchos visitantes que llegan en fin de semana, así que conviene buscar otra opción para comer ese día.
+Los puestos del mercado abren de lunes a sábado, de 7:00 a 19:30, y **permanecen cerrados todo el domingo**. Los restaurantes tienen sus propios horarios. En invierno, Borgo delle Erbe sirve almuerzos de martes a domingo y cenas o aperitivos de jueves a domingo.
 
 El momento más tranquilo es entre las 7:00 y las 9:00, tanto entre semana como el sábado, y además es cuando los puestos están mejor surtidos. Conviene evitar el sábado entre las 11:00 y las 19:00, a menos que no importe hacer cola en cada puesto y abrirse paso entre los pasillos.
 

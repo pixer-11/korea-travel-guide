@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-kino-tribute-concert-viktor-tsoi
-srcHash: '362541a0f857'
+srcHash: '389bc0424b6f'
 title: 'Concierto homenaje a KINO (Víktor Tsoi): fechas, entradas y recinto (Dubái)'
 description: El concierto homenaje a KINO (Víktor Tsoi) es el 6 de enero de 2027 en el Coca-Cola Arena, situado en City Walk (Dubái).
 quickAnswer: El concierto homenaje a KINO (Víktor Tsoi) es el 6 de enero de 2027 en el Coca-Cola Arena, situado en City Walk (Dubái). Sobre las grabaciones originales de la voz de Víktor Tsoi, la banda de KINO toca en directo. El recinto está junto al centro comercial al aire libre de City Walk, en el barrio de Al Wasl, y la mayoría del público llega en taxi o con aplicaciones de transporte.
@@ -54,7 +54,7 @@ En los conciertos de este recinto suele ocurrir lo siguiente:
 
 - **Control de seguridad** en la entrada, con revisión de bolsos. No se admiten mochilas y las demás bolsas no pueden superar los 30 cm por 30 cm.
 - **Entradas digitales** en el móvil, que son lo habitual; por eso los asistentes procuran llevar batería suficiente para el acceso.
-- **Menores de 16 años** acompañados obligatoriamente por un adulto de 18 años o más.
+- **Menores de 16 años** acompañados obligatoriamente por un adulto de 18 años o más. La pista de pie, la zona Elevate y las mesas de cóctel están reservadas exclusivamente a personas de 21 años o más.
 - **Reingreso** no permitido una vez que se sale del recinto.
 - **Pago con tarjeta o con el móvil** en los puestos de comida y bebida. Para este tipo de gastos, Dubái es una ciudad casi sin efectivo.
 - **Vestimenta** informal. Las camisetas negras con la cara de Tsoi son el uniforme oficioso.

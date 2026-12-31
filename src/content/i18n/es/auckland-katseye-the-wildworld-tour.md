@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'e85ca52ded96'
+srcHash: '015e7d29da32'
 title: 'KATSEYE: The Wildworld Tour en Auckland: fechas, entradas y recinto'
 description: The Wildworld Tour de KATSEYE tiene dos fechas en Auckland, el 5 y el 6 de marzo de 2027. Ambos conciertos son en el Spark Arena de Mahuhu Crescent, a poca distancia a pie al este de Britomart.
-quickAnswer: 'The Wildworld Tour de KATSEYE tiene dos fechas en Auckland: el 5 y el 6 de marzo de 2027. Los dos conciertos son en el Spark Arena, situado en Mahuhu Crescent, a un corto paseo al este de Britomart. La promotora es Live Nation New Zealand, y tanto la venta de entradas como los horarios se gestionan a través de ticketmaster.co.nz.'
+quickAnswer: 'The Wildworld Tour de KATSEYE tiene dos fechas en Auckland: el 5 y el 6 de marzo de 2027. Los dos conciertos son en el Spark Arena, situado en Mahuhu Crescent, a un corto paseo al este de Britomart. La promotora es Live Nation New Zealand. Ticketmaster se encarga de la venta de entradas y publica los horarios en ticketmaster.co.nz.'
 faq:
   - q: ¿Cuándo son los conciertos de KATSEYE en Auckland?
-    a: Las fechas de Auckland son el 5 y el 6 de marzo de 2027. Ambos conciertos forman parte de The Wildworld Tour y son en el Spark Arena.
+    a: Las fechas de Auckland son el 5 y el 6 de marzo de 2027. Ambos conciertos forman parte de The Wildworld Tour y son a las 19:00 en el Spark Arena.
   - q: ¿Dónde se venden las entradas?
-    a: La página oficial de venta es ticketmaster.co.nz, y Live Nation New Zealand actúa como promotora. Ticketmaster publica los precios, las zonas de asientos y los horarios de cada noche.
+    a: La página oficial de venta es ticketmaster.co.nz, y Live Nation New Zealand actúa como promotora. Los menores de 14 años deben estar bajo la supervisión de un adulto responsable de 18 años o más.
   - q: ¿Cómo se llega al Spark Arena?
     a: La mayoría del público va en transporte público. Desde la estación de Waitematā, en Britomart, camine por Britomart Place y Beach Road hasta Mahuhu Crescent. En las noches de concierto, los aparcamientos de los alrededores de Quay Park se llenan enseguida.
   - q: ¿La pista es de pie o con asientos?
@@ -20,13 +20,13 @@ faq:
 
 ## Dos noches en Mahuhu Crescent
 
-Las fechas de KATSEYE en Auckland son el 5 y el 6 de marzo de 2027. En ambas noches el grupo encabeza el cartel con un concierto completo en el Spark Arena. Es su primera parada en Nueva Zelanda dentro de The Wildworld Tour, y la promotora es Live Nation New Zealand.
+Las fechas de KATSEYE en Auckland son el 5 y el 6 de marzo de 2027, con inicio a las 19:00 ambas noches. En ambas noches el grupo encabeza el cartel con un concierto completo en el Spark Arena. Es su primera parada en Nueva Zelanda dentro de The Wildworld Tour, y la promotora es Live Nation New Zealand.
 
 KATSEYE nació de un concurso de telerrealidad de HYBE y Geffen, cuyo proceso siguió a sus integrantes en un documental de Netflix. El grupo canta en inglés, pero su formación y sus coreografías siguen el modelo del K-pop. Sus seguidores lo conocen por «Touch» y «Gnarly», dos temas en los que el baile pesa tanto como la voz.
 
 ## Entradas: dónde se venden
 
-La venta de entradas y los horarios de ambas noches se gestionan en **ticketmaster.co.nz**, la página oficial. Allí figuran los precios, las zonas de asientos y los posibles paquetes VIP. En Nueva Zelanda, Ticketmaster suele enviar las entradas a su aplicación móvil, y en la puerta se escanea el código de barras.
+La página oficial de venta de entradas para ambas noches, **ticketmaster.co.nz**, también recoge los horarios. Allí figuran los precios, las zonas de asientos y los posibles paquetes VIP. En Nueva Zelanda, Ticketmaster suele enviar las entradas a su aplicación móvil, y en la puerta se escanea el código de barras. Los menores de 14 años deben estar bajo la supervisión de un adulto responsable de 18 años o más.
 
 Al haber dos noches, quienes se quedan sin entrada para una fecha suelen probar suerte con la otra. En los conciertos de grandes recintos en Nueva Zelanda, la mayoría de las estafas proceden de la reventa al margen de la plataforma oficial, por lo que el público suele limitarse al servicio de reventa del propio Ticketmaster.
 
@@ -47,6 +47,6 @@ A principios de marzo, Auckland está a finales del verano. A la hora de apertur
 
 Los horarios de apertura de puertas y de las actuaciones figuran en la entrada y en la ficha del evento en Ticketmaster. Quienes tienen entrada de pista suelen hacer cola en Mahuhu Crescent desde varias horas antes de la apertura. En cambio, quienes tienen asiento asignado acostumbran a llegar más cerca del inicio del espectáculo.
 
-Los puestos de productos oficiales abren al mismo tiempo que las puertas, y sus colas suelen ser más largas durante la primera hora y justo después del bis. Muchos seguidores llevan barras de luz, carteles hechos a mano y conjuntos a juego, algo habitual en un concierto de K-pop de esta envergadura. Las normas sobre el tamaño de los bolsos y las cámaras las fija el Spark Arena, no la promotora, y el personal registra los bolsos en la entrada.
+Los puestos de productos oficiales abren al mismo tiempo que las puertas, y sus colas suelen ser más largas durante la primera hora y justo después del bis. Muchos seguidores llevan barras de luz y visten conjuntos a juego, algo habitual en un concierto de K-pop de esta envergadura. El Spark Arena prohíbe los carteles, los pósteres, las pancartas y las banderas. Los bolsos no pueden superar los 30 × 30 cm y el personal los registra en la entrada.
 
 Al terminar, el público baja en masa por Beach Road hacia Britomart. Quienes no tienen prisa suelen parar antes a comer en el Viaduct o en los callejones de Britomart, y así encuentran los trenes menos llenos. Los taxis y los vehículos con conductor recogen a los pasajeros lejos del recinto, porque al acabar el concierto las calles de alrededor están abarrotadas.

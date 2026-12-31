@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buenos-aires-sin-bandera-reunion-tour
-srcHash: 'de866e7bd0e1'
+srcHash: '6bdfacf6935f'
 title: 'Escenas Tour de Sin Bandera en Buenos Aires: fecha, entradas y recinto'
 description: Sin Bandera cierra su Escenas Tour en el Movistar Arena de Buenos Aires el sábado 27 de febrero de 2027. Las puertas abren a las 19:00 y el concierto empieza a las 21:00.
-quickAnswer: Sin Bandera cierra su Escenas Tour el sábado 27 de febrero de 2027 en el Movistar Arena de Buenos Aires. Las puertas abren a las 19:00 y el concierto empieza a las 21:00. Las entradas se venden en el sitio web del propio estadio, movistararena.com.ar. El recinto está en Villa Crespo, junto a Palermo, y no se puede entrar con bolsos ni mochilas.
+quickAnswer: Sin Bandera cierra su Escenas Tour el sábado 27 de febrero de 2027 en el Movistar Arena de Buenos Aires. Las puertas abren a las 19:00 y el concierto empieza a las 21:00. Las entradas se venden en el sitio web del propio estadio, movistararena.com.ar. El recinto está en Villa Crespo, junto a Palermo, y no se puede entrar con bolsos ni mochilas que superen los 35 × 35 × 15 cm.
 faq:
   - q: ¿Cuándo y dónde toca Sin Bandera en Buenos Aires?
     a: El sábado 27 de febrero de 2027, en el Movistar Arena, en Villa Crespo. Las puertas abren a las 19:00 y el concierto empieza a las 21:00. Es la noche de cierre del Escenas Tour del dúo.
   - q: ¿Dónde se venden las entradas?
-    a: En el sitio web del propio estadio, movistararena.com.ar, con un máximo de seis entradas por compra. Para comprar hay que crear una cuenta. Las entradas digitales no son nominativas, así que en la puerta no se pide el documento.
+    a: En el sitio web del propio estadio, movistararena.com.ar, con un máximo de seis entradas por compra. Para comprar hay que crear una cuenta. Las entradas digitales no son nominativas, así que en la puerta no hace falta presentar el documento del comprador.
   - q: ¿Cómo se llega al Movistar Arena?
     a: La estación de subte más cercana es Dorrego, de la línea B. La mayoría del público va en subte, en colectivo o con una aplicación de transporte. El transporte público se paga con la tarjeta recargable SUBE. Los viernes y sábados la línea B suele alargar su horario, con los últimos trenes pasada la 1 de la madrugada.
   - q: ¿Qué tiempo hace a finales de febrero?
@@ -28,7 +28,7 @@ Tras separarse en 2008, volvieron a reunirse años después. Para Schajris, un c
 
 El concierto es el sábado 27 de febrero de 2027 en el Movistar Arena. Las puertas abren a las 19:00 y el concierto empieza a las 21:00. El Escenas Tour arrancó aquí en febrero de 2026 con dos noches agotadas, y esta es su función de cierre. El recinto es un estadio cubierto situado en Villa Crespo, barrio residencial y comercial vecino de Palermo. Su disposición es la habitual en los conciertos de pop en grandes recintos: una pista central rodeada de gradas escalonadas.
 
-Las entradas se venden en movistararena.com.ar, con un máximo de seis por compra, y para comprar hay que crear una cuenta. El plano de ubicaciones está en la misma página. El edificio tiene tres accesos: Humboldt 450, avenida Corrientes 6094 y avenida Dorrego 489. En la entrada figura cuál corresponde.
+Las entradas se venden en movistararena.com.ar, con un máximo de seis por compra, y para comprar hay que crear una cuenta. El plano de ubicaciones está en la misma página. Para este concierto hay dos accesos: Humboldt 450 y avenida Corrientes 6094. En la entrada figura cuál corresponde.
 
 ## Las canciones que el público viene a escuchar
 
@@ -62,7 +62,7 @@ Conviene conocer algunas costumbres:
 - **Pedidos:** el «cortado» es el café exprés con un poco de leche que se pide por defecto. La «fugazzeta» es la pizza de cebolla y queso que se come por porciones al final de una noche de salida.
 - **Dentro del recinto:** en la pista, el público argentino permanece de pie y canta. En las gradas también suele levantarse en cuanto empiezan las baladas.
 
-En el estadio no se puede entrar con bolsos ni mochilas. Tampoco se admiten cámaras, tabletas, computadoras portátiles, palos de selfi, paraguas, comida ni bebida. Los menores de 3 años no pueden entrar, y los menores de 14 deben ir acompañados por un adulto.
+En el estadio no se puede entrar con bolsos ni mochilas que superen los 35 × 35 × 15 cm. Tampoco se admiten equipos profesionales de fotografía y vídeo, tabletas, computadoras portátiles, palos de selfi, paraguas, comida ni bebida. Los menores de 3 años no pueden entrar, y los menores de 14 deben ir acompañados por un adulto.
 
 ## Los alrededores del estadio, antes y después
 

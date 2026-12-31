@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-maluma-buenos-aires
-srcHash: '0feed29b717e'
+srcHash: '593cec0db341'
 title: 'Maluma en Buenos Aires: fechas, entradas y recinto (Buenos Aires)'
 description: 'Las fechas de Maluma en Buenos Aires son el 19 y el 20 de febrero de 2027: dos conciertos en el Movistar Arena de Villa Crespo dentro de su Loco X Volver World Tour.'
 quickAnswer: Las fechas de Maluma en Buenos Aires son el 19 y el 20 de febrero de 2027. Son dos conciertos en el Movistar Arena de Villa Crespo y forman parte de su Loco X Volver World Tour. Para llegar, lo habitual es bajar en la estación Dorrego de la línea B del Subte. Las entradas de ambas noches se venden por los canales de venta autorizados de la gira.
@@ -50,7 +50,7 @@ En Buenos Aires operan aplicaciones de transporte como Uber y Cabify. Como subir
 
 ## Dónde se venden las entradas
 
-Las entradas para ambos conciertos se venden a través de la plataforma de venta autorizada de la gira, que publica además el horario de apertura de puertas y el plano de ubicaciones de cada noche. Es la fuente fiable para todos esos datos.
+Las entradas para ambos conciertos se venden a través de la plataforma de venta autorizada de la gira, que publica además el horario de apertura de puertas y el plano de ubicaciones de cada noche. Es la fuente fiable para todos esos datos. Los menores de 3 años no pueden entrar y los menores de 14 deben ir acompañados de un adulto de 18 años o más.
 
 En Buenos Aires la reventa es muy activa. Los códigos QR falsos o duplicados suelen aparecer en ventas informales por redes sociales y en los alrededores del recinto, no en la reventa oficial. El personal escanea cada entrada en el acceso, y un código duplicado no pasa el molinete.
 
@@ -59,9 +59,9 @@ En Buenos Aires la reventa es muy activa. Los códigos QR falsos o duplicados su
 Pocos públicos cantan tan fuerte como el de Buenos Aires, y los artistas extranjeros lo comentan a menudo desde el escenario. Entre canción y canción, los cánticos de estilo futbolero recorren las gradas, y el «Olé, olé, olé» con el nombre del artista es aquí casi un ritual.
 
 - **Apréndase los estribillos.** A nadie le molesta que se cante con los grandes éxitos; lo que de verdad desentona es quedarse callado.
-- **El público de campo entra pronto.** Quienes quieren un lugar junto a la valla suelen hacer fila en Humboldt mucho antes de la apertura de puertas.
+- **El público de campo entra pronto.** Quienes quieren un lugar junto a la valla suelen ponerse en la fila de su sector mucho antes de la apertura de puertas. El recinto tiene accesos en Humboldt 450 y Avenida Corrientes 6094.
 - **Pago con tarjeta o con el móvil.** Dentro del recinto, las barras aceptan tarjetas y pago sin contacto. Fuera, los vendedores ambulantes cobran sobre todo en efectivo o por transferencia de Mercado Pago.
-- **Bolsos pequeños.** En los recintos de la ciudad se revisan los bolsos en la entrada, y con uno pequeño se pasa más rápido.
+- **Bolsos pequeños.** El personal del recinto revisa los bolsos en la entrada y está prohibido ingresar con bolsos o mochilas de más de 35 × 35 × 15 cm.
 
 Hablar español ayuda, pero no es imprescindible. Con «¿Dónde queda la entrada de mi sector?» se resuelven casi todas las dudas en el acceso.
 

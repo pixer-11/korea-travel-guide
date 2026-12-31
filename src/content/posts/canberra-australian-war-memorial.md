@@ -89,7 +89,7 @@ Crowd data points one way: weekdays between 10am and 4pm are the calmest. On wee
 
 On a Saturday, come at opening, walk the Commemorative Area first and leave the galleries until later. Check the official site for current opening hours before you go.
 
-The galleries close progressively from 4pm. The Last Post Ceremony is at 4:30pm every day the Memorial is open, in the Commemorative Area. It tells the story of one person named on the Roll, followed by a bugler, and it draws a crowd of its own. Get to the Pool of Reflection early if you want to stand near the front.
+The galleries are open from 10am to 5pm and close progressively from 4pm. The Last Post Ceremony is at 4:30pm every day the Memorial is open, in the Commemorative Area. It tells the story of one person named on the Roll, followed by a bugler, and it draws a crowd of its own. Get to the Pool of Reflection early if you want to stand near the front.
 
 ## Conduct at the Pool of Reflection
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bulacan-iu-world-tour-manila
-srcHash: '0b7cf3809c85'
+srcHash: '2f1502abe6f7'
 title: IU世界巡演马尼拉站：日期、门票与场馆（布拉干）
 description: IU世界巡演马尼拉站的日程为2027年1月30日和31日，地点为布拉干省的菲律宾体育场，两晚演出均由PULP Live World主办。
 quickAnswer: IU世界巡演马尼拉站的日程为2027年1月30日和31日，地点为布拉干省的菲律宾体育场（Philippine Sports Stadium），两晚演出均由PULP Live World主办。体育场位于博卡韦（Bocaue）的Ciudad de Victoria园区，在马尼拉大都会以北约30公里处，紧邻北吕宋高速公路（NLEX）。园区不通火车，大多数歌迷选择自驾、打Grab或乘坐包车前往。
@@ -38,6 +38,7 @@ Ciudad de Victoria不通铁路，歌迷只能走公路。路线是北吕宋高�
 
 到了演出当晚，情况就完全不同了。北上车流从下午起越积越多，散场时数万人同时离开，出口道路随之堵死。常见的出行方式有以下几种：
 
+- **主办方接驳车**：往返车票在pulptickets.com发售，上车地点为Mall of Asia、Cubao和Ayala Malls Vertis North
 - **包车和面包车**：由粉丝团组织，从马尼拉各接驳点发车
 - **Grab**：往返均可，但安可结束后叫车回程更贵，也更费时间
 - **私家车**：可停在园区内的活动停车场

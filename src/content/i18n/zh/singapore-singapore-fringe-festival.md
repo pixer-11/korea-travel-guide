@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-singapore-fringe-festival
-srcHash: '552af5e59df7'
+srcHash: '3ab9bd8bb69f'
 title: 新加坡艺穗节：日期、门票与场地（新加坡）
 description: 2027年新加坡艺穗节日程为2027年1月13日至24日。演出在滨海艺术中心及新加坡多处场地举行，其中包括百胜一带的滑铁卢街艺术街区。
 quickAnswer: 2027年新加坡艺穗节日程为2027年1月13日至24日。演出在滨海艺术中心（Esplanade – Theatres on the Bay）及新加坡多处场地举行，百胜（Bras Basah）一带的滑铁卢街（Waterloo Street）艺术街区也是演出地点之一。艺穗节由必要剧场（The Necessary Stage）与滨海艺术中心联合主办，完整节目单和购票链接均发布在艺穗节官网上。
@@ -15,7 +15,7 @@ faq:
   - q: 艺穗节由谁主办？
     a: 必要剧场于2005年创办了艺穗节，如今与滨海艺术中心联合主办。
   - q: 演出适合儿童观看吗？
-    a: 不一定。艺穗节的作品多为当代创作，风格往往尖锐直接，部分演出按新加坡的分级规定设有年龄限制。最低入场年龄可能与演出内容分级建议的观看年龄不同。《Best Of Us》和《Jamil Sekadar Nama》允许年满13岁的观众入场，《Second Class Queer》则仅限年满18岁的观众入场。
+    a: 不一定。艺穗节的作品多为当代创作，风格往往尖锐直接，部分演出按新加坡的分级规定设有年龄限制。最低入场年龄可能与演出内容分级建议的观看年龄不同。《Best Of Us》和《Jamil Sekadar Nama》允许年满13岁的观众入场，《Second Class Queer》和《WILMA》则仅限年满18岁的观众入场。
 ---
 
 ## 十二天的当代艺术之旅
@@ -47,7 +47,7 @@ faq:
 
 以下几条习惯值得了解：
 
-- **留意最低入场年龄**。新加坡对演出实行年龄分级，部分艺穗节作品被列为含成人内容。虽然《Jamil Sekadar Nama》的分级为 Advisory 16，但《Best Of Us》和《Jamil Sekadar Nama》都允许年满13岁的观众入场。《Second Class Queer》则仅限年满18岁的观众入场。
+- **留意最低入场年龄**。新加坡对演出实行年龄分级，部分艺穗节作品被列为含成人内容。虽然《Jamil Sekadar Nama》的分级为 Advisory 16，但《Best Of Us》和《Jamil Sekadar Nama》都允许年满13岁的观众入场。《Second Class Queer》和《WILMA》则仅限年满18岁的观众入场。
 - **无现金支付**。售票处和滨海艺术中心的咖啡馆普遍使用银行卡和手机钱包付款。
 - **空调很冷**。小剧场里冷气开得足，本地人一般会随身带件薄外套。
 - **留下来参加对谈**。部分剧目在演出结束后安排与艺术家的对谈。观众把这看作当晚演出的一部分，而不是可有可无的附加环节。

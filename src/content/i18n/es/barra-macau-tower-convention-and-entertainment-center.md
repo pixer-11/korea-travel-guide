@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barra-macau-tower-convention-and-entertainment-center
-srcHash: '444fbc8285f8'
+srcHash: 'fa470b894977'
 title: 'Torre de Macao (Macau Tower Convention and Entertainment Center): guía de viaje de Barra'
 description: 'Frente al lago Sai Van, en Barra, en el extremo sur de la península de Macao, se alza el Macau Tower Convention and Entertainment Center, cuya torre de 338 metros ofrece el mirador más alto de la ciudad. 4.4★ (8,492 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el paseo del lago Sai Van, en Barra, en el extremo sur de la península de Macao, se encuentra el Macau Tower Convention and Entertainment Center. Su torre de 338 metros es el mirador más alto de la ciudad. La franja más tranquila suele ir de 10am a 12pm, cualquier día de la semana; conviene evitar los fines de semana de 3pm a 8pm. Para recorrer los miradores bastan 1–2 horas, aunque necesitará más tiempo si reserva el salto de puenting o una comida en el restaurante giratorio.
@@ -30,7 +30,7 @@ Aunque la mayoría acude por las vistas, también hay quien se cuelga del exteri
 
 - **Mirador interior:** está rodeado de ventanales por completo. Hacia la península se ven las torres del Lisboa y el Macao antiguo; del otro lado, los puentes Sai Van y de la Amistad, que cruzan hasta Taipa.
 - **Mirador exterior:** es una planta al aire libre situada justo encima de la principal. Los días de viento se oyen silbar los cables.
-- **Aventuras de AJ Hackett:** el salto de puenting desde 233 metros ostenta el récord Guinness como el puenting comercial más alto del mundo. Con el Skywalk se rodea con arnés el borde exterior, y con el Tower Climb se asciende por el mástil.
+- **Aventuras de AJ Hackett:** el salto de puenting desde 233 metros ostenta el récord Guinness del salto de puenting comercial más alto del mundo desde un edificio. Con el Skywalk se rodea con arnés el borde exterior, y con el Tower Climb se asciende por el mástil.
 - **Restaurante giratorio:** mientras usted come, el 360 Café gira lentamente sobre la ciudad.
 
 Los precios de los miradores, los saltos y el restaurante figuran en la taquilla y en la web oficial.
@@ -51,7 +51,7 @@ Desde el templo de A-Ma, el monumento más antiguo de Barra, se llega en unos 20
 
 Algunas costumbres prácticas le facilitarán la visita:
 
-- **Reserva del puenting:** AJ Hackett vende plazas por internet con antelación y las tardes de fin de semana se llenan. Es mejor reservar que presentarse con la esperanza de encontrar sitio.
+- **Reserva del puenting:** AJ Hackett vende plazas por internet con antelación y las tardes de fin de semana se llenan. Es mejor reservar que presentarse con la esperanza de encontrar sitio. Para hacer puenting, el Skywalk o el Tower Climb, presente en el mostrador la confirmación de la reserva y un documento de identidad en vigor, y firme una exención de responsabilidad. Los menores de 18 años necesitan autorización de uno de sus padres o de su tutor legal.
 - **Pago:** en las taquillas se admiten tarjetas. En toda la ciudad se aceptan tanto patacas de Macao como dólares de Hong Kong, aunque el cambio suele darse en patacas.
 - **Entradas con restaurante:** comer en el 360 Café suele incluir el acceso a la planta del mirador, de modo que, si piensa comer allí, no necesitará comprar aparte la entrada al mirador. Confírmelo al hacer la reserva.
 - **Para pedir indicaciones:** en cantonés, la torre se llama 澳門旅遊塔 (Ou Mun Lui Yau Tap). Si la pronunciación no le sale, enséñeselo por escrito al conductor.

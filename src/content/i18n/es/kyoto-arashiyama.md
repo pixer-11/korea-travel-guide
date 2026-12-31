@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kyoto-arashiyama
-srcHash: '888815176d24'
+srcHash: 'b7d5e0fdfb79'
 title: 'Arashiyama: guía de viaje de Kioto (4.5★)'
-description: 'En el oeste del distrito de Ukyo, Arashiyama es el barrio ribereño de Kioto famoso por el bosque de bambú de Sagano, el templo Tenryu-ji, el puente Togetsukyo y los macacos en libertad del parque de monos de Iwatayama. 4.5★ (7,771 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el oeste del distrito de Ukyo, a orillas del río, se encuentra Arashiyama, el barrio de Kioto famoso por el bosque de bambú de Sagano, el templo Tenryu-ji, el puente Togetsukyo y los macacos en libertad del parque de monos de Iwatayama. Figura entre los lugares más concurridos de la ciudad, por lo que conviene ir a primera hora de la mañana y, a ser posible, entre semana. El recorrido principal requiere media jornada; si se suman los templos del norte o una excursión por el río, hará falta el día entero.
+description: 'Arashiyama, en el oeste de Kioto, se extiende por los distritos de Ukyo y Nishikyo y es famoso por el bosque de bambú de Sagano, el templo Tenryu-ji, el puente Togetsukyo y los macacos en libertad del parque de monos de Iwatayama. 4.5★ (7,771 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el oeste de Kioto, Arashiyama se extiende por los distritos de Ukyo y Nishikyo y es famoso por el bosque de bambú de Sagano, el templo Tenryu-ji, el puente Togetsukyo y los macacos en libertad del parque de monos de Iwatayama. Figura entre los lugares más concurridos de la ciudad, por lo que conviene ir a primera hora de la mañana y, a ser posible, entre semana. El recorrido principal requiere media jornada; si se suman los templos del norte o una excursión por el río, hará falta el día entero.
 faq:
   - q: ¿Cómo se llega a Arashiyama desde la estación de Kioto?
     a: La opción más directa es la línea JR Sagano (línea San-in) hasta la estación de Saga-Arashiyama; desde allí, el bosque de bambú queda a unos 10 minutos a pie. También puede tomar el tranvía Randen de Keifuku hasta la estación de Arashiyama, o bien la línea Hankyu, con transbordo en Katsura, hasta Hankyu Arashiyama, en la orilla sur.
@@ -20,9 +20,9 @@ faq:
 
 ## Donde Kioto se encuentra con las montañas
 
-Aquí la ciudad se acaba sin más. En la otra orilla del río Katsura se alzan de golpe unas colinas bajas cubiertas de bosque, y hacia ellas se tiende el largo puente Togetsukyo con su barandilla de madera. Río arriba, este tramo recibe el nombre de Hozu; río abajo, el de Oi. Junto a la orilla hay barcas de remos amarradas, y en la cabecera del puente aguardan los conductores de rickshaw.
+Aquí la ciudad se acaba sin más. En la otra orilla del río Katsura se alzan de golpe unas colinas bajas cubiertas de bosque, y hacia ellas se tiende el largo puente Togetsukyo con su barandilla de madera. Aguas arriba del puente Togetsukyo, el río recibe el nombre de Hozu y, aguas abajo, el de Oi. Junto a la orilla hay barcas de remos amarradas, y en la cabecera del puente aguardan los conductores de rickshaw.
 
-Arashiyama, que pertenece al distrito de Ukyo, se extiende por ambas márgenes del río. En la orilla norte, Sagano, se concentran el bosque de bambú y la mayoría de los templos, mientras que la orilla sur asciende hacia las colinas de Iwatayama. Cuente con encontrar gente desde el primer momento: es uno de los rincones más visitados de Kioto y nadie lo confundiría con un secreto.
+Arashiyama se extiende por ambas márgenes del río, en los distritos de Ukyo y Nishikyo de Kioto. En la orilla norte, Sagano, se concentran el bosque de bambú y la mayoría de los templos, mientras que la orilla sur asciende hacia las colinas de Iwatayama. Cuente con encontrar gente desde el primer momento: es uno de los rincones más visitados de Kioto y nadie lo confundiría con un secreto.
 
 ## El bosque de bambú al amanecer
 
@@ -83,6 +83,6 @@ La calle principal está llena de puestos de comida. Coma junto al puesto donde 
 
 La mejor época para la visita depende del río. A principios de abril, los cerezos florecen a lo largo de las orillas. En noviembre, los arces tiñen de rojo las laderas y el sendero del bosque registra las mayores aglomeraciones del año. Las noches de verano traen la pesca con cormoranes (ukai), con las barcas iluminadas por cestas de fuego. El invierno es la estación más tranquila.
 
-La mejor forma de llegar es por el agua. El **tren panorámico de Sagano**, un tren turístico de vagones abiertos, remonta el desfiladero hasta Kameoka. Desde allí, las **barcas del río Hozugawa** devuelven al viajero a Arashiyama bajando por los rápidos, impulsadas con pértiga por los barqueros. Ambos servicios funcionan por temporadas y en otoño se agotan, así que reserve con antelación.
+La mejor forma de llegar es por el agua. El **tren panorámico de Sagano** remonta el desfiladero hasta Kameoka. Los vagones del 1 al 4 tienen ventanas y solo el vagón 5 está abierto por los lados. Desde allí, las **barcas del río Hozugawa** devuelven al viajero a Arashiyama bajando por los rápidos, impulsadas con pértiga por los barqueros. Para embarcar hay que medir al menos 80 cm. Ambos servicios funcionan por temporadas y en otoño se agotan, así que reserve con antelación.
 
 Para comer, la zona de Saga es conocida por el **yudofu**, tofu que se cuece en la propia mesa en una olla de caldo de kombu. Dentro del recinto del Tenryu-ji, el restaurante Shigetsu sirve shojin ryori, la cocina vegetariana budista. Ambos exponen sus precios en la entrada y en sus webs oficiales.

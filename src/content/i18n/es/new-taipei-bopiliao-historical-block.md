@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-taipei-bopiliao-historical-block
-srcHash: '849ff0aedce3'
+srcHash: '3dc5bf657e52'
 title: 'Barrio histórico de Bopiliao: guía de viaje de Taipéi (4.2★)'
-description: En el distrito de Wanhua, a pocos pasos de Ximending y del templo Longshan, el barrio histórico de Bopiliao abre de martes a domingo, 9am–6pm, y cierra los lunes. Tiene una valoración de 4.2★ con 13,774 reseñas. Aquí encontrará horarios, consejos y la opinión de los visitantes.
-quickAnswer: El barrio histórico de Bopiliao está en el distrito de Wanhua, en la ciudad de Taipéi, a pocos pasos de Ximending y del templo Longshan. Abre de martes a domingo, 9am–6pm, y cierra los lunes. La visita lleva entre 45–60 minutos, y conviene combinarla con el cercano templo Longshan. Para adelantarse a los grupos organizados y a las excursiones escolares, lo mejor es llegar a primera hora de la mañana de un día laborable, justo cuando abre.
+description: El barrio histórico de Bopiliao está en el distrito de Wanhua, a pocos pasos de Ximending y del templo Longshan. De martes a domingo, el callejón al aire libre abre de 9am a 9pm y las salas interiores hasta las 6pm. Ambos espacios cierran los lunes. Tiene una valoración de 4.2★ con 13,774 reseñas. Aquí encontrará horarios, consejos y la opinión de los visitantes.
+quickAnswer: El barrio histórico de Bopiliao está en el distrito de Wanhua, en la ciudad de Taipéi, a pocos pasos de Ximending y del templo Longshan. De martes a domingo, el callejón al aire libre abre de 9am a 9pm y las salas interiores hasta las 6pm. Ambos espacios cierran los lunes. La visita lleva entre 45–60 minutos, y conviene combinarla con el cercano templo Longshan. Para adelantarse a los grupos organizados y a las excursiones escolares, lo mejor es llegar a primera hora de la mañana de un día laborable, justo cuando abre.
 faq:
   - q: ¿Cómo se llega al barrio histórico de Bopiliao?
     a: Está en el distrito de Wanhua, en la ciudad de Taipéi. Desde la salida 3 de la estación de metro Templo Longshan (Longshan Temple, línea azul) se llega en pocos minutos a pie.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: Pasear por el recinto histórico exterior es gratis. Algunas exposiciones interiores pueden tener ocasionalmente condiciones propias, así que conviene consultar los carteles al llegar.
   - q: ¿Cuál es el horario?
-    a: Abre de martes a domingo, 9am–6pm. Los lunes permanece cerrado todo el día.
+    a: De martes a domingo, el callejón al aire libre abre de 9am a 9pm y las salas interiores de 9am a 6pm. Los lunes cierra todo el barrio histórico.
   - q: ¿Cuándo hay menos gente?
     a: Por la mañana en días laborables, justo a la apertura de las 9am, sobre todo de martes a jueves. Las tardes de fin de semana son las más concurridas.
 ---
 
 ## Por qué ir
 
-Lo que atrae de Bopiliao es su superposición de épocas. Los soportales de ladrillo rojo de la dinastía Qing conviven, pared con pared, con fachadas comerciales de madera de la época japonesa. La restauración las ha unido en una sola calle peatonal que parece haberse detenido en algún momento entre 1800 y 1950.
+Lo que atrae de Bopiliao es su superposición de épocas. La calle conserva el trazado de la dinastía Qing, con soportales de ladrillo rojo, casas-tienda tradicionales, fachadas remodeladas durante el dominio japonés y modificaciones posteriores a la Segunda Guerra Mundial.
 
 Aquí no hay vitrinas como en un museo. Se recorre de punta a punta un callejón de verdad, el 173 de la calle Kangding (Kangding Road, Lane 173), que sigue el antiguo eje comercial de Manka (Wanhua), uno de los primeros distritos poblados de Taipéi.
 
@@ -47,7 +47,7 @@ Calcule unos 45 minutos para recorrerlo, y hasta 90 si alguna exposición le atr
 
 El barrio está realmente concurrido. Es uno de los lugares patrimoniales más visitados de Wanhua: los fines de semana el flujo de visitantes es constante y entre semana llegan los grupos escolares. Tenerlo para usted solo es imposible, de modo que acertar con el momento cuenta más que la suerte.
 
-Los lunes permanece cerrado. De martes a domingo abre de 9am a 6pm, así que organícese en función de ese horario: si llega cerca del cierre, puede que las salas de exposición ya estén recogiendo.
+Los lunes permanece cerrado. De martes a domingo, el callejón al aire libre abre de 9am a 9pm y las salas interiores de 9am a 6pm. Si llega cerca de las 6pm, puede que las exposiciones ya estén llegando a su fin por ese día.
 
 ## Cómo visitarlo como un local
 

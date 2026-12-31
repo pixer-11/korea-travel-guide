@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: verona-piazza-delle-erbe
-srcHash: '2fd0fc687992'
+srcHash: '911dd7515213'
 title: 'Piazza delle Erbe: guía de viaje de Verona (4.7★)'
 description: La plaza más antigua de Verona es Piazza delle Erbe, un alargado espacio de mercado del centro histórico levantado sobre el antiguo foro romano. Con 4.7★ (21,207 reseñas), recogemos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: La plaza más antigua de Verona es Piazza delle Erbe, un alargado espacio de mercado del centro histórico levantado sobre el antiguo foro romano. Se puede recorrer a cualquier hora, y todos los días de la semana el momento más tranquilo va de las 7am a las 9am. Los fines de semana conviene evitar la franja de 11am–11pm, cuando la afluencia aumenta y se prolonga hasta tarde.
@@ -22,7 +22,7 @@ faq:
 
 Bajo sus pies se acumulan dos mil años de historia de Verona. Piazza delle Erbe ocupa el lugar donde estuvo el foro romano de la ciudad y desde entonces nunca ha dejado de ser un mercado. No forma un rectángulo perfecto, sino que es alargada y ligeramente curva, y los puestos se alinean a lo largo de su eje central.
 
-Unas sombrillas de lona blanca protegen los puestos del mercado. A su alrededor se suceden fachadas con frescos, una lonja medieval de mercaderes, un palacio barroco coronado de estatuas y una torre de ladrillo a la que se puede subir. Las mesas de los cafés llegan hasta el borde mismo de los puestos. Pocos espacios públicos de Verona reúnen tantas reseñas, y basta pasar por aquí una tarde de fin de semana para entender el motivo.
+Unas sombrillas de lona blanca protegen los puestos del mercado. A su alrededor se suceden fachadas con frescos, una lonja medieval de mercaderes, un palacio barroco coronado de estatuas y una torre de ladrillo a la que se puede subir. Las mesas de los cafés llegan hasta el borde mismo de los puestos. La plaza atrae a una multitud especialmente numerosa las tardes de los fines de semana.
 
 ## La plaza, de punta a punta
 
@@ -32,7 +32,7 @@ Merece la pena recorrerla sin prisa, de un extremo al otro. Casi todos los visit
 - **Columna de San Marcos**: delante del palacio se alza esta columna de piedra rematada por el león alado de Venecia, recuerdo de los siglos en que Verona estuvo bajo el dominio de la República de Venecia.
 - **Fuente de la Madonna Verona**: se construyó en 1368, en tiempos de Cansignorio della Scala. La estatua que la corona es una figura romana reaprovechada y, por tanto, anterior a la propia fuente.
 - **Casa dei Mercanti**: en el lado oeste se encuentra esta lonja de mercaderes de ladrillo y almenada, que data de 1301.
-- **Case Mazzanti**: en la esquina con Via Mazzini, estas casas conservan en sus fachadas unos frescos renacentistas ya desvaídos.
+- **Case Mazzanti**: estas casas se extienden desde Volto Barbaro hasta Corso Sant'Anastasia y sus fachadas están cubiertas de frescos renacentistas ya desvaídos.
 - **Torre del Gardello**: una torre del reloj de ladrillo del siglo XIV.
 - **La Tribuna**: en pleno mercado se levanta este pequeño baldaquino de piedra, donde juraban su cargo las autoridades de la ciudad y se leían los bandos ante el pueblo.
 
@@ -67,7 +67,7 @@ Hoy en día la mayoría de los puestos del mercado venden recuerdos, además de 
 
 La plaza se encuentra en el corazón peatonal del casco antiguo, así que no entre en coche. Casi todo el centro es una ZTL (zona de tráfico limitado) vigilada por cámaras que multan a los vehículos sin permiso; lo mejor es aparcar fuera de ella.
 
-Desde la estación de Verona Porta Nuova, el paseo dura unos 25 minutos: se atraviesa Porta Nuova y se sube hasta Piazza Bra. También hay autobuses urbanos que van de la estación a Piazza Bra. Desde allí, basta con subir por Via Mazzini, la principal calle comercial de Verona, para desembocar en menos de diez minutos en la esquina de las Case Mazzanti.
+Desde la estación de Verona Porta Nuova, el paseo dura unos 25 minutos: se atraviesa Porta Nuova y se sube hasta Piazza Bra. También hay autobuses urbanos que van de la estación a Piazza Bra. Desde Piazza Bra, basta con subir por Via Mazzini, la principal calle comercial de Verona, para desembocar en la plaza en menos de diez minutos.
 
 ## Un breve recorrido por los alrededores
 

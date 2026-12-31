@@ -44,40 +44,25 @@ quickAnswer: >-
   markets before you drive out.
 faq:
   - q: Where exactly is Las Dalias de Ibiza?
-    a: >-
-      At Km 12 on the road from Santa Eulària des Riu to Sant Carles de Peralta,
-      in Ibiza's northeast. It is a short drive from Santa Eulària and roughly
-      half an hour from Ibiza Town.
+    a: At Km 12 on the road from Santa Eulària des Riu to Sant Carles de Peralta, in Ibiza's northeast. It is a short drive from Santa Eulària and roughly half an hour from Ibiza Town.
   - q: Which day is the market on?
-    a: >-
-      Saturday is the traditional market day, and there have been evening
-      markets in summer. Schedules change by season, so confirm current dates
-      and hours on the official Las Dalias website before you go.
+    a: Saturday is the traditional market day, and there have been evening markets in summer. Schedules change by season, so confirm current dates and hours on the official Las Dalias website before you go.
   - q: How long should I spend there?
-    a: >-
-      Allow about two hours to walk every row, compare stalls and stop for food
-      or a drink. Add time if you plan to visit Sant Carles village or a nearby
-      cove afterwards.
+    a: Allow about two hours to walk every row, compare stalls and stop for food or a drink. Add time if you plan to visit Sant Carles village or a nearby cove afterwards.
   - q: Is there parking at Las Dalias?
-    a: >-
-      Parking is in informal areas and along the road nearby. It fills up early
-      on busy days, so arriving at opening gives you the best chance of a spot
-      close to the entrance.
+    a: Las Dalias has a car park beside the main market entrance, with two other car parks nearby. It fills up early on busy days, so arriving at opening gives you the best chance of a spot close to the entrance.
   - q: What else is nearby?
-    a: >-
-      Sant Carles village is just up the road. The coves of Cala Llenya and Cala
-      Mastella and the beach at Aigües Blanques are a short drive away, and the
-      Punta Arabí hippy market in Es Canar runs on Wednesdays in season.
+    a: Sant Carles village is just up the road. The coves of Cala Llenya and Cala Mastella and the beach at Aigües Blanques are a short drive away, and the Punta Arabí hippy market in Es Canar runs on Wednesdays in season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Saturday at kilometre 12
 
 Cars pull off onto the verge long before the entrance. People walk the last stretch along the Sant Carles road, carrying bags and waiting to see what fills them. Beyond the gate, the market spreads through a garden of trees and whitewashed walls: stall after stall under awnings, fabric overhead, silver laid out on cloth.
 
-This is Las Dalias de Ibiza, the best-known hippy market on the island. It is not a secret and does not pretend to be. It pulls a large crowd, gets very well reviewed, and runs on the handmade, the scented and the slightly bohemian. A little strategy makes it far more enjoyable.
+This is Las Dalias de Ibiza, the best-known hippy market on the island. It is not a secret and does not pretend to be. It pulls a large crowd and runs on the handmade, the scented and the slightly bohemian. A little strategy makes it far more enjoyable.
 
 ## What fills the stalls
 
@@ -104,11 +89,11 @@ The market grew out of that scene and began in 1985. The craft stalls, the music
 
 The address is simply *Carretera, Km. 12*, on the road that runs north from Santa Eulària des Riu to the village of Sant Carles de Peralta. By car it is a short drive from Santa Eulària and roughly half an hour from Ibiza Town, depending on traffic.
 
-- **Driving:** parking is in informal areas and along the road nearby. On busy days it fills early, and the walk from a distant spot can be long on a hot verge.
+- **Driving:** the Las Dalias car park is beside the main market entrance, with space for 700 cars and 100 motorcycles. On busy days it fills early, and the walk from a distant spot can be long on a hot verge.
 - **Bus:** public buses run between Santa Eulària and Sant Carles. Check the current timetable with the island's bus operator, as frequency changes with the season.
 - **Taxi:** handy for the return leg if you have bought more than you meant to. Ranks thin out in the countryside, so agree a pickup time in advance.
 
-Many visitors combine the trip with a stay in Santa Eulària or Es Canar, which puts the market within easy reach of the morning.
+Many visitors combine the trip with a stay in Santa Eulària or Es Canar, which puts the market within easy reach in the morning.
 
 ## Working the market without the crush
 

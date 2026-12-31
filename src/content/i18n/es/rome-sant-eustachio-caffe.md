@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-sant-eustachio-caffe
-srcHash: '88624703bad2'
+srcHash: 'b1d88adc951d'
 title: 'Sant'' Eustachio Caffè: Guía de viaje de Roma'
 description: Sant' Eustachio Caffè se encuentra en Piazza di Sant'Eustachio, a cinco minutos a pie al sur del Panteón, y es uno de los bares de café históricos más famosos de Roma, así que ve sabiendo que está concurrido, no que es un lugar desconocido.
 quickAnswer: Sant' Eustachio Caffè se encuentra en Piazza di Sant'Eustachio, a cinco minutos a pie al sur del Panteón, y es uno de los bares de café históricos más famosos de Roma, así que ve sabiendo que está concurrido, no que es un lugar desconocido. Pide primero en la caja y luego entrega tu recibo al personal de la barra y pide "un caffè" (asumirán que lo quieres endulzado a menos que digas "senza zucchero"). Quédate de pie en la barra como todo el mundo, bébetelo en dos sorbos y calcula entre 10 y 15 minutos, no un brunch sentado.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cómo se pide en Sant' Eustachio Caffè?
     a: 'Paga primero en la caja registradora, luego lleva tu recibo a la barra y dile al barista lo que quieres: di "un caffè" para un espresso normal o "un caffè speciale" para la versión endulzada de la casa. Di "senza zucchero" si no lo quieres endulzado, ya que aquí el dulce es lo predeterminado.'
   - q: ¿Es caro Sant' Eustachio Caffè?
-    a: Es un bar de café de gama media, así que un espresso tomado de pie cuesta aproximadamente lo mismo que en otros bares del centro de Roma, aunque sentarse en una mesa, si está disponible, suele llevar un recargo, como es habitual en toda Italia.
+    a: Un espresso tomado de pie cuesta aproximadamente lo mismo que en otros bares del centro de Roma, aunque sentarse a una mesa, si hay servicio de mesa, suele llevar un recargo.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Es una parada muy popular y bien valorada, así que espera colas desde media mañana hasta primera hora de la tarde, cuando los visitantes pasan entre el Panteón y Piazza Navona. Ir justo a la apertura o por la noche te acerca más al frente de la barra.
+    a: Es una parada muy popular y bien valorada, así que espera colas desde media mañana hasta primera hora de la tarde, cuando los visitantes pasan entre el Panteón y Piazza Navona. Si vas justo cuando abren o por la noche, te resultará más fácil llegar hasta la barra. El café abre a las 7:30 y cierra a la 1:00 de la madrugada de domingo a jueves, a la 1:30 los viernes y a las 2:00 los sábados. Cierra el 15 de agosto y el 25 de diciembre.
   - q: ¿A qué distancia está del Panteón?
     a: A unos cinco minutos a pie hacia el suroeste por Via della Palombella y Via degli Staderari, fácil de combinar con una visita al Panteón o un paseo hasta la cercana Piazza Navona.
   - q: ¿Cuánto tiempo debería planear pasar allí?
@@ -26,7 +26,7 @@ Se pueda o no notar el sabor del acueducto, lo que sí se nota sin duda es el tu
 
 ## Cómo llegar
 
-La dirección es Piazza di Sant'Eustachio, 82, escondida en la apretada cuadrícula de calles entre el Panteón y Piazza Navona, posiblemente la concentración más densa de lugares imprescindibles del centro histórico. No hay estación de metro cerca (esta parte de Roma es anterior al metro por un par de miles de años), así que llegarás caminando. Desde el Panteón, camina dos minutos hacia el suroeste por Via della Palombella y Via degli Staderari; desde Piazza Navona, cruza hacia el este por Corsia Agonale y pasando por Sant'Ivo alla Sapienza.
+La dirección es Piazza di Sant'Eustachio, 82, escondida en la apretada cuadrícula de calles entre el Panteón y Piazza Navona, posiblemente la concentración más densa de lugares imprescindibles del centro histórico. No hay estación de metro cerca (esta parte de Roma es anterior al metro por un par de miles de años), así que llegarás caminando. Desde el Panteón, camina unos cinco minutos hacia el suroeste por Via della Palombella y Via degli Staderari. Desde Piazza Navona, toma Corsia Agonale hacia el este y pasa junto a Sant'Ivo alla Sapienza.
 
 Los autobuses que circulan por Corso del Rinascimento o Corso Vittorio Emanuele II son el transporte público más cercano si vienes de más lejos.
 
@@ -40,15 +40,15 @@ Si lo quieres sin endulzar, dilo claramente, porque aquí lo predeterminado es d
 
 Es pequeño. Barra de mármol, herrajes de latón, personal moviéndose rápido con chaquetas blancas, el siseo de la máquina que apenas se detiene entre pedido y pedido. La mayoría de la gente bebe de pie en la barra: así es la costumbre romana, y además sale más barato, ya que el servicio de mesa (si está disponible) suele llevar un recargo.
 
-La plaza de fuera resulta poco vistosa comparada con sus vecinas: sin obelisco, sin fachada grandiosa, solo el costado de la iglesia de Sant'Eustachio con su curiosa cruz en forma de cabeza de ciervo sobre la cúpula, y estudiantes que cruzan hacia el campus original de la Universidad de La Sapienza, cerca de allí.
+La plaza de fuera resulta poco vistosa comparada con sus vecinas, sin obelisco ni fachada grandiosa, solo la iglesia de Sant'Eustachio con su curiosa cabeza de ciervo y la cruz sobre el frontón, y estudiantes que cruzan la plaza hacia el campus original de la Universidad de La Sapienza, cerca de allí.
 
 ## Cuándo ir
 
-Con una valoración de 4.1 sobre casi 13,000 reseñas, esta es una parada bien conocida en el circuito del café romano, no un secreto local tranquilo; espera encontrar gente en la barra durante buena parte del día, especialmente a media mañana y primera hora de la tarde, cuando pasan los grupos turísticos de camino al Panteón o a Navona. Si quieres experimentar el local tal como lo viven los habituales, ve justo a la apertura o más tarde por la noche; la aglomeración es peor entre el desayuno y el almuerzo.
+Esta es una parada bien conocida en el circuito del café romano. Espera encontrar gente en la barra durante buena parte del día, especialmente a media mañana y primera hora de la tarde, cuando pasan los grupos turísticos de camino al Panteón o a Navona. Si quieres disfrutar del ambiente del local como lo hacen los habituales, ve justo cuando abre, a las 7:30, o bien entrada la noche, ya que el mayor gentío se concentra entre el desayuno y el almuerzo. El café cierra todos los años el 15 de agosto y el 25 de diciembre.
 
 ## Cómo visitarlo como un local
 
-Entra, ve directo a la caja registradora (a menudo justo a la entrada o a un lado) y paga primero: se aceptan efectivo y tarjeta, pero llevar el cambio exacto agiliza las cosas. Lleva tu recibo ("scontrino") a la barra y colócalo sobre el mostrador o entrégaselo al barista mientras dices tu pedido con claridad: "un caffè" para un espresso normal, "un caffè speciale" si quieres la versión endulzada, "senza zucchero" si no la quieres.
+Entra, ve directo a la caja registradora (a menudo justo a la entrada o a un lado) y paga primero. Se aceptan efectivo y tarjeta, pero llevar el importe exacto agiliza las cosas. Lleva tu recibo ("scontrino") a la barra y colócalo sobre el mostrador o entrégaselo al barista mientras dices tu pedido con claridad: "un caffè" para un espresso normal, "un caffè speciale" si quieres la versión endulzada, "senza zucchero" si no la quieres.
 
 No se espera propina por un espresso rápido en la barra; dejar unas monedas en el platito de propinas es un gesto amable, no una obligación. Bébetelo de pie, hazlo rápido y no te quedes charlando en la barra una vez que hayas terminado; así no funciona este espacio, y dado el volumen de visitantes que recibe este bar, avanzar con prontitud es simplemente buena etiqueta.
 

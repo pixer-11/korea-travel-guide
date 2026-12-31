@@ -98,7 +98,7 @@ faq:
       full evening if you are staying for dinner at a waterside restaurant.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-31'
 ---
 ## Under the timber roof
 
@@ -106,7 +106,7 @@ Look up first. The alleys of Souk Madinat Jumeirah run beneath dark wooden beams
 
 Be clear about what this is before you go. It was purpose-built in the 2000s as part of the Madinat Jumeirah resort, next to the Al Qasr and Mina A'Salam hotels. It is a mall dressed as an old bazaar, not a working trading souk like the ones in Deira. That is the whole appeal: the look of a souk with none of the heat.
 
-It is also one of the most-reviewed places in Jumeirah, and well over 25,000 visitors have rated it consistently well. Expect company.
+It is also one of Jumeirah's most popular stops. Expect company.
 
 ## Getting to Al Sufouh
 
@@ -141,7 +141,7 @@ Restaurants and cafés line the canals and courtyards, and several have terraces
 
 For a terrace table at sunset, particularly on a weekend, book ahead. Walk-ins do much better during the quiet midday window. The canals themselves carry abra-style boats that serve the resort. Ask at the resort about current access rather than assuming you can get on.
 
-The Madinat Theatre is also inside the complex. Check its programme if you want to add a show to dinner.
+The Theatre of Digital Arts, also known as TODA, occupies the former Madinat Theatre inside the complex. Check its programme if you want to add a show to dinner.
 
 ## Beyond the souk walls
 

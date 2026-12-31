@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jumeirah-madinat-jumeirah
-srcHash: 'd01937b0659c'
+srcHash: 'af787d94afe8'
 title: 'Madinat Jumeirah: Guía de viaje (4.7★)'
 description: 'Madinat Jumeirah es el resort de estilo árabe surcado de canales de Dubái, en Jumeirah, con un zoco moderno, restaurantes junto al agua y vistas del Burj Al Arab al otro lado del canal. 4.7★ (12.940 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Madinat Jumeirah es el resort de estilo árabe surcado de canales de Dubái, en Jumeirah, con un zoco moderno, restaurantes junto al agua y vistas del Burj Al Arab al otro lado del canal. Ve al final de la tarde para recorrer los callejones sombreados del zoco antes del atardecer, y luego toma un abra hasta un bar frente al agua para ver el perfil de la ciudad iluminarse. Es un lugar muy visitado, así que procura ir un día laborable por la mañana o justo en esa hora dorada previa al atardecer para evitar las horas de más afluencia.
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-Madinat Jumeirah es Dubái disfrazado de antigua ciudad comercial árabe, y lo logra con creces. Torres de viento, fachadas de piedra arenisca y una red de canales artificiales conectan tres hoteles —Mina A'Salam, Al Qasr y las villas Dar Al Masyaf— con restaurantes, bares y un zoco cubierto.
+Madinat Jumeirah es Dubái disfrazado de antigua ciudad comercial árabe, y lo logra con creces. Torres de viento, fachadas de piedra arenisca y una red de canales artificiales conectan cuatro hoteles —Mina Al Salam, Al Qasr, Al Naseem y las villas Dar Al Masyaf— con restaurantes, bares y un zoco cubierto.
 
 Al cruzar una pasarela peatonal, el Burj Al Arab aparece enmarcado entre dos torres, tan cerca que sientes que te pertenece durante toda la tarde. Este no es un rincón tranquilo de Dubái: es uno de los lugares más fotografiados de la ciudad, y atrae multitudes en consecuencia.
 
 ## Cómo llegar
 
-El resort se encuentra en Al Sufouh Road, en Jumeirah, a poca distancia en taxi o coche de aplicación desde Dubai Marina o Downtown Dubai. No hay parada de metro directa en la puerta, así que la mayoría de los visitantes llega en taxi, en el traslado del hotel, o en tranvía hasta la zona de Mall of the Emirates y desde allí hace la conexión.
+El resort se encuentra en Al Sufouh Road, en Jumeirah, a poca distancia en taxi o coche de aplicación desde Dubai Marina o Downtown Dubai. No hay una parada de metro en la puerta, así que toma un taxi o el servicio de traslado del hotel, o viaja en la línea roja del metro de Dubái hasta Mall of the Emirates y continúa en taxi.
 
 Si te alojas en otra zona de Dubái, calcula entre 20 y 30 minutos desde Downtown con tráfico normal. Hay servicio de valet parking si conduces tú mismo, y funciona sin complicaciones incluso en las horas de más movimiento por la noche.
 

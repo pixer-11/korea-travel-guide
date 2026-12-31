@@ -49,47 +49,26 @@ place:
 tags:
   - calgary
   - Heritage Park Historical Village
-quickAnswer: >-
-  Heritage Park in southwest Calgary is a living-history village on the Glenmore
-  Reservoir, with a steam train, a sternwheeler, antique midway rides and
-  costumed interpreters. Give it a half day at minimum. Weekends are busiest
-  from 10am–5pm, so go on a weekday if you can, and check the official site for
-  this season's hours before you set out.
+quickAnswer: Heritage Park in southwest Calgary is a living-history village on the Glenmore Reservoir, with a steam train, a sternwheeler, antique midway rides and costumed interpreters. Give it a half day at minimum. Weekends are busiest from 10am to 5pm, so go on a summer weekday if you can, and check the official site for this season's hours before you set out.
 faq:
   - q: When is the quietest time to visit Heritage Park?
-    a: >-
-      We only have a crowd forecast for weekends, and it shows them busiest
-      from 10am–5pm. A weekday visit is the best way to avoid that. On a
-      weekend, book tickets online and start at the far end of the grounds.
+    a: Weekends are busiest from 10am to 5pm. A summer weekday visit is the best way to avoid that. On a weekend, book tickets online and start at the far end of the grounds.
   - q: How do I get to Heritage Park without a car?
-    a: >-
-      Take the CTrain Red Line to Heritage Station. In season, a Calgary Transit
-      bus links the station to the park gate. Check the current route before you
-      go, because the walk is long.
+    a: Take the CTrain Red Line to Heritage Station. In season, a Calgary Transit bus links the station to the park gate. Check the current route before you go, because the walk is long.
   - q: How long should I spend at Heritage Park?
-    a: >-
-      Allow at least four hours for the fort, the 1910 town, the train, the
-      sternwheeler and Gasoline Alley. With children or the midway rides, a full
-      day is realistic.
+    a: Allow at least four hours for the fort, the 1910 town, the train, the sternwheeler and Gasoline Alley. With children or the midway rides, a full day is realistic.
   - q: Is Heritage Park open year-round?
-    a: >-
-      The full historical village is seasonal: daily in summer and reduced into
-      autumn. Gasoline Alley and Heritage Town Square open beyond that, and
-      there are holiday events. Hours change through the year, so check the
-      official site.
+    a: The Historical Village is seasonal. It opens daily from mid-May to the end of August and on weekends until mid-October, then closes for winter. Gasoline Alley and Heritage Town Square open beyond that, and there are holiday events. Hours change through the year, so check the official site.
   - q: Are the rides included with admission?
-    a: >-
-      The steam train, the S.S. Moyie sternwheeler and the antique midway may
-      need a separate ride pass. The ticket options are listed at the gate and
-      on the official site.
+    a: Regular Historical Village admission includes the steam train, the S.S. Moyie sternwheeler and the antique midway rides when they're operating. The midway games are separate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-23'
+updatedDate: '2026-12-31'
 ---
 
 ## A village on the reservoir
 
-You step off the main gate path into the year 1910. Heritage Park sits at 1900 Heritage Dr SW, on the east shore of the Glenmore Reservoir. It is one of the most-reviewed attractions in Calgary and consistently well rated, and it calls itself Canada's largest living history museum.
+You step off the main gate path into the year 1910. Heritage Park sits at 1900 Heritage Dr SW, on the east shore of the Glenmore Reservoir. It calls itself Canada's largest living history museum.
 
 The grounds move forward in time as you walk:
 
@@ -102,18 +81,18 @@ The grounds move forward in time as you walk:
 
 The working antiques are the draw. A steam locomotive pulls carriages on a loop around the village, and you can board it at the station platforms. On the water, the S.S. Moyie, a sternwheeler paddleboat, takes passengers out onto the reservoir.
 
-There is also an antique midway with a carousel and a Ferris wheel. Rides can need their own pass on top of admission, so check the ticket options at the gate or on the official site. Current prices are posted there. Kids gravitate to the midway. Adults tend to linger in Gasoline Alley.
+There is also an antique midway with a carousel and a Ferris wheel. Regular Historical Village admission includes the midway rides, steam train and S.S. Moyie when they're operating. The midway games are separate. Children must be at least 33 inches (84 cm) tall for the Big Eli Ferris Wheel, Caterpillar and Whip, with an adult alongside up to 48 inches (122 cm). For the Dangler Swings they must be over 42 inches (107 cm). Kids gravitate to the midway. Adults tend to linger in Gasoline Alley.
 
 ## Getting in without the weekend crush
 
-The busiest window is weekends from 10am–5pm, which covers nearly the whole operating day. If your dates allow it, go on a weekday. If you can only do a Saturday or Sunday, accept the crowds and plan around them:
+The busiest window is weekends from 10am–5pm, which covers nearly the whole operating day. If your dates allow it, go on a summer weekday. If you can only do a Saturday or Sunday, accept the crowds and plan around them:
 
 - **Buy tickets online** before you leave so you skip the gate line.
 - **Walk to the far end first.** Most visitors work outward from the entrance, so start at the fort and the reservoir and come back toward Town Square.
 - **Time the train.** It runs on a loop, so ride it as transport across the grounds, not as a separate queue.
 - **Ask the interpreters questions.** They stay in character and will demonstrate their trade, which is the point of the place.
 
-The full historical village is seasonal. It runs daily in summer and on reduced days into autumn, while Gasoline Alley and Town Square stay open longer. Hours shift through the year and around holiday events, so the official site has this month's schedule.
+The Historical Village is seasonal. It opens daily from mid-May to the end of August and on weekends until mid-October, then closes for winter. Gasoline Alley Museum and Heritage Plaza stay open all year. Hours shift through the year and around holiday events, so the official site has this month's schedule.
 
 ## Reaching the park
 

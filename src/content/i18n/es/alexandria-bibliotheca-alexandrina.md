@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: alexandria-bibliotheca-alexandrina
-srcHash: '2e8be94518cf'
+srcHash: '0586e83556de'
 title: 'Biblioteca Alejandrina: guía de viaje de Alejandría (4.7★)'
 description: En la Corniche de Shatby, frente al Puerto Este de Alejandría, se alza la Biblioteca Alejandrina. Con 4.7★ (10,905 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: La Biblioteca Alejandrina (Bibliotheca Alexandrina) se levanta en la Corniche de Shatby, en Alejandría, de cara al Puerto Este. Su horario es de 10am–7pm de domingo a jueves y de 10am–2pm los sábados. Los viernes permanece cerrada. Entre semana, la franja más tranquila suele ser de 6pm–7pm. En fin de semana lo es de 2pm–7pm, aunque, como el sábado cierra a las 2pm, eso se traduce en la tarde del domingo. Para la sala de lectura y un museo conviene reservar entre 2–3 horas.
+quickAnswer: La Biblioteca Alejandrina (Bibliotheca Alexandrina) se levanta en la Corniche de Shatby, en Alejandría, de cara al Puerto Este. De domingo a jueves, el horario de visita general es de 9:30am a 5pm y la sala de lectura abre de 10am a 7pm. Los sábados, el horario de ambas es de 10am a 2pm y los viernes la biblioteca permanece cerrada. La sala de lectura suele estar más tranquila de 6pm a 7pm entre semana y de 2pm a 7pm los domingos. Para la sala de lectura y un museo conviene reservar entre 2–3 horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Biblioteca Alejandrina?
-    a: De lunes a jueves, la calma suele llegar entre las 6pm y las 7pm. En fin de semana, la franja más sosegada va de 2pm–7pm, lo que en la práctica se reduce al domingo, ya que la biblioteca cierra los sábados a las 2pm. Conviene evitar el fin de semana entre las 11am y las 2pm, cuando hay más afluencia.
+    a: Entre semana, la sala de lectura suele estar más tranquila de 6pm a 7pm. En fin de semana, la franja de mayor calma en la sala es la del domingo de 2pm a 7pm, ya que la biblioteca cierra los sábados a las 2pm. Para una visita general, pruebe a ir el domingo de 2pm a 5pm. Conviene evitar el fin de semana entre las 11am y las 2pm, cuando hay más afluencia.
   - q: ¿Abre la Biblioteca Alejandrina los viernes?
-    a: No. El viernes es día de cierre. De domingo a jueves abre de 10am–7pm, y los sábados de 10am–2pm. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
+    a: No. El viernes es día de cierre. De domingo a jueves, el horario de la visita general, los museos y el planetario es de 9:30am a 5pm, y la sala de lectura abre de 10am a 7pm. Los sábados, el horario es de 10am a 2pm. El Museo de Antigüedades cierra a las 4:45pm de domingo a jueves y a la 1:45pm los sábados, y su taquilla cierra 15 minutos antes. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo debo dedicarle?
     a: Para recorrer la sala de lectura principal y un museo, como el de Antigüedades, calcule entre 2–3 horas. Si además quiere asistir a una sesión del planetario o visitar un segundo museo, necesitará más tiempo.
   - q: ¿Dónde está y cómo se llega?
@@ -32,7 +32,7 @@ Atraviesan todos los niveles unas columnas de hormigón rematadas, justo bajo el
 
 ## Cuatro museos y un planetario
 
-Las colecciones complementarias merecen la pena. Cada una requiere su propia entrada, de modo que es mejor elegir antes de hacer cola:
+Las colecciones complementarias merecen la pena. La entrada general de la biblioteca incluye el Museo Sadat, así que decida qué otras colecciones quiere visitar antes de hacer cola.
 
 - **Museo de Antigüedades:** piezas que abarcan desde la época faraónica hasta la islámica, entre ellas hallazgos de las excavaciones realizadas en este mismo solar.
 - **Museo de Manuscritos:** libros raros y manuscritos para los amantes de los textos antiguos.
@@ -40,20 +40,21 @@ Las colecciones complementarias merecen la pena. Cada una requiere su propia ent
 - **Museo Sadat:** objetos personales del presidente Anwar el Sadat.
 - **Planetario:** la esfera oscura que se alza en la explanada, con sesiones a horas fijas.
 
-Si solo dispone de media jornada, combine la sala de lectura con el Museo de Antigüedades. Las sesiones del planetario siguen un horario establecido, así que, nada más llegar, consúltelo en la taquilla y organice el resto de la visita en función de él.
+Si solo dispone de media jornada, combine la sala de lectura con el Museo de Antigüedades. Su taquilla cierra a las 4:30pm de domingo a jueves y a la 1:30pm los sábados, 15 minutos antes del cierre del museo. Las sesiones del planetario siguen un horario establecido, así que, nada más llegar, consúltelo en la taquilla y organice el resto de la visita en función de él.
 
 ## Cómo esquivar las aglomeraciones
 
-En fin de semana, la franja que conviene evitar es la de 11am–2pm, cuando los grupos escolares y las familias abarrotan la entrada y las terrazas de la sala de lectura. El momento más tranquilo suele ir de 2pm–7pm, pero como la biblioteca cierra los sábados a las 2pm, en la práctica eso equivale a la tarde del domingo.
+En fin de semana, la franja que conviene evitar es la de 11am–2pm, cuando los grupos escolares y las familias abarrotan la entrada y las terrazas de la sala de lectura. En fin de semana, la sala de lectura suele estar más tranquila el domingo de 2pm a 7pm. Los domingos, la visita general termina a las 5pm y los sábados la biblioteca cierra a las 2pm.
 
-Entre semana, la hora de mayor calma suele ser la de 6pm–7pm. Al tratarse de la última hora antes del cierre, resulta más adecuada para volver a la sala de lectura que para una primera visita que incluya también los museos. El viernes es día de cierre. Puesto que los horarios cambian a lo largo del año y en los días festivos, consulte en la web oficial el calendario del mes.
+Entre semana, la hora de mayor calma en la sala de lectura suele ser la de 6pm a 7pm. De domingo a jueves, la sala de lectura abre de 10am a 7pm, mientras que el horario de la visita general, los museos y el planetario es de 9:30am a 5pm. El viernes es día de cierre. Puesto que los horarios cambian a lo largo del año y en los días festivos, consulte en la web oficial el calendario del mes.
 
 ## El acceso, paso a paso
 
 La entrada sigue una rutina fija que se agiliza bastante cuando se conoce de antemano:
 
 - **Primero, la seguridad:** en la entrada se revisan los bolsos, y antes de acceder a la sala de lectura hay que dejar los bultos grandes en el guardarropa.
-- **Entradas por zonas:** la biblioteca, cada uno de los museos y el planetario tienen entradas independientes. Los precios figuran en la taquilla y en la web oficial.
+- **Límites de edad:** los menores de 4 años no pueden entrar en la biblioteca. Los visitantes de 4 a 15 años solo pueden acceder al triángulo de Calímaco. La zona principal de lectura está abierta a partir de los 16 años.
+- **Entradas por zonas:** la entrada general de la biblioteca incluye el Museo Sadat. El Museo de Antigüedades, el Museo de Manuscritos y el planetario tienen entradas independientes. Los precios figuran en la taquilla y en la web oficial.
 - **Lleve documentación:** a los visitantes extranjeros pueden pedirles el pasaporte, y los estudiantes deben llevar su carné, ya que existen tarifas diferenciadas.
 - **Vestimenta:** aquí, como en el resto de Alejandría, lo apropiado es una indumentaria discreta que cubra hombros y rodillas.
 

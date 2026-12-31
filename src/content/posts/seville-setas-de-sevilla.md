@@ -71,7 +71,7 @@ faq:
   - q: How long should I spend there?
     a: Allow 45–90 minutes. That covers the Antiquarium's Roman and Moorish ruins and an unhurried loop of the rooftop walkway. Add time if you want to browse the Mercado de la Encarnación at street level.
   - q: How do I get to Setas de Sevilla?
-    a: It's on Plaza de la Encarnación in the Casco Antiguo. It's about a 15-minute walk north of Seville Cathedral and about 10 minutes from the Plaza Nueva tram stop. Walking is usually the easiest option in the old town.
+    a: It's on Plaza de la Encarnación in the Casco Antiguo. It's about a 15-minute walk north of Seville Cathedral and the Archivo de Indias tram stop beside it. Walking is usually the easiest option in the old town.
   - q: Where do I buy tickets for the rooftop?
     a: Tickets are sold at the lower level, where the lifts to the walkway leave from, and on the official website. The current price is posted on the official site and at the ticket office. Booking ahead helps at sunset and on weekend afternoons.
 aiGenerated: true
@@ -118,7 +118,7 @@ The rooftop opens at 9:30am and stays open until around midnight every day. Hour
 
 The Setas are in the northern part of the Casco Antiguo, so walking is the easiest way in. From Seville Cathedral it takes roughly 15 minutes north through the shopping streets around Calle Sierpes. From the Alameda de Hércules it's a 10–15 minute walk south.
 
-The Metrocentro tram stops at Plaza Nueva, about a 10-minute walk away. Taxis can drop you on the edge of the plaza. The streets around it are narrow and often busy, so a taxi rarely beats walking from anywhere central.
+The Metrocentro tram ends at Archivo de Indias, by the cathedral and about a 15-minute walk away, because the Plaza Nueva stop is closed for works. Taxis can drop you on the edge of the plaza. The streets around it are narrow and often busy, so a taxi rarely beats walking from anywhere central.
 
 ## Tickets, the lift and the queue
 

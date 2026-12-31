@@ -1,12 +1,12 @@
 ---
 title: 'Tan Biónica en Buenos Aires: Dates, Tickets & Venue (Buenos Aires)'
-description: Tan Biónica en Buenos Aires is a two-night stand at Movistar Arena in Villa Crespo, Buenos Aires, on February 11 and 12, 2027.
+description: Tan Biónica plays Movistar Arena in Villa Crespo, Buenos Aires, on February 11 and 12 and April 24 and 25, 2027.
 country: Argentina
 region: Buenos Aires
 category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-02-11'
-eventEndDate: '2027-02-12'
+eventEndDate: '2027-04-25'
 eventVerifiedOn: '2026-12-06'
 eventRecurring: false
 eventVenue: Movistar Arena
@@ -28,10 +28,10 @@ gallery: []
 tags:
   - buenos aires
   - event
-quickAnswer: Tan Biónica en Buenos Aires is a two-night stand at Movistar Arena in Villa Crespo, Buenos Aires, on February 11 and 12, 2027. Tickets and event details sit on the venue's own calendar. Most fans reach the arena on subte Line B to Dorrego station, or by taxi or ride-hailing app.
+quickAnswer: Tan Biónica plays Movistar Arena in Villa Crespo, Buenos Aires, on February 11 and 12 and April 24 and 25, 2027. Tickets and event details sit on the venue's own calendar. Most fans reach the arena on subte Line B to Dorrego station, or by taxi or ride-hailing app.
 faq:
   - q: When and where are the Tan Biónica shows in Buenos Aires?
-    a: The dates are February 11 and 12, 2027, a Thursday and Friday. Both nights are at Movistar Arena, on Humboldt street in Villa Crespo, Buenos Aires.
+    a: The dates are February 11 and 12 and April 24 and 25, 2027. All four nights are at Movistar Arena, on Humboldt street in Villa Crespo, Buenos Aires. For both February shows, doors open at 7pm and the concert starts at 9pm.
   - q: How do I get to Movistar Arena by public transport?
     a: Take subte Line B along Avenida Corrientes to Dorrego station, then walk a few blocks to the arena. Several bus lines also run along Corrientes. After the show, most people leave by taxi or ride-hailing app because the subte does not run all night.
   - q: Where are tickets sold?
@@ -42,14 +42,14 @@ faq:
     a: Villa Crespo and neighbouring Palermo are the closest bases, with plenty of restaurants open late for a pre-show dinner. From the centre, Line B links downtown directly to the stations near the arena.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
-## Two nights, one city's band
+## Four nights, one city's band
 
 Tan Biónica is a Buenos Aires band at heart. The pop-rock group formed in the city in the early 2000s. Fronted by Chano Moreno Charpentier, it built a generation of fans on singles like "Ella", "Arruinarse" and "La Melodía de Dios".
 
-The dates are February 11 and 12, 2027: a Thursday and a Friday, back to back. Both nights are at Movistar Arena. For a band whose songs are full of the city's own nights, an indoor hall a few blocks from Avenida Corrientes is a fitting place to play.
+The first two shows are on February 11 and 12, 2027, a Thursday and a Friday, back to back. Doors open at 7pm and the shows start at 9pm both nights. Two more shows follow on Saturday, April 24 and Sunday, April 25, all four at Movistar Arena. For a band whose songs are full of the city's own nights, an indoor hall a few blocks from Avenida Corrientes is a fitting place to play.
 
 ## Inside Movistar Arena
 
@@ -75,12 +75,12 @@ Buenos Aires runs late, and concert crowds do too. Fans usually eat before the s
 
 A few habits worth knowing:
 
-- **Tickets** are usually digital, with a QR code on the phone. Fans tend to carry ID along with them, since the name on the ticket can be checked at the gate.
+- **Tickets** are usually digital, with a QR code on the phone. The gate staff do not ask for the purchaser's DNI. Children under 14 must enter with an adult.
 - **Paying** inside and around the venue is mostly by card or Mercado Pago QR code. A few pesos in cash still help with street vendors and kiosks.
 - **Floor tickets** put you on your feet all night. Fans who want a spot near the stage usually queue well before doors open, often in the summer heat with water bottles in hand.
 - **Singing along** is expected. Argentine crowds chant between songs as loudly as during them, and Tan Biónica's choruses are built for exactly that.
 
-Bags are searched at entry, and large backpacks are a nuisance in the queue. Most regulars travel light.
+Bags are searched at entry, and bags or backpacks larger than 35 × 35 × 15 cm are prohibited. Most regulars travel light.
 
 ## Making a trip of it
 
@@ -93,8 +93,8 @@ Daytime fits in easily around evening concerts:
 - **Avenida Corrientes outlets**, the clothing stores clustered around Aguirre and Gurruchaga in Villa Crespo
 - **Chacarita Cemetery**, large and much quieter than Recoleta's
 
-A second night gives you room to choose between watching both shows or seeing one and spending the other evening in a parrilla. Fans who come in from the provinces often do both.
+Back-to-back nights give you room to choose between watching both shows or seeing one and spending the other evening in a parrilla. 
 
 ## Where the details live
 
-Movistar Arena's website lists both dates with their ticket links, along with seating categories and venue rules. Prices are shown there per section, not on any reseller sign outside. Tan Biónica's official social media accounts post about the band's shows as well. Buying through the venue's own channel is the usual way local fans avoid the fake tickets that appear around big Buenos Aires concerts.
+Movistar Arena's website lists all four dates with their ticket links, along with seating categories and venue rules. Prices are shown there per section, not on any reseller sign outside. Tan Biónica's official social media accounts post about the band's shows as well. Buying through the venue's own channel is the usual way local fans avoid the fake tickets that appear around big Buenos Aires concerts.

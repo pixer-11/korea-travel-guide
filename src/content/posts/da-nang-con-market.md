@@ -1,9 +1,6 @@
 ---
 title: 'Con Market: Da Nang Travel Guide (4.3★)'
-description: >-
-  Con Market (Chợ Cồn) is the big covered market in Hải Châu district, central
-  Da Nang, at 90 Hùng Vương, open daily 7am to 7pm. 4.3★ (23,964 reviews). What
-  visitors say, hours, and tips.
+description: Con Market (Chợ Cồn) is the big covered market in Hải Châu ward, central Da Nang, at 290 Hùng Vương, open daily 7am to 7:30pm. 4.3★ (23,964 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Da Nang
 category: hidden-gem
@@ -27,61 +24,45 @@ gallery:
 place:
   id: ChIJu6FQjzUYQjER39TMpgQVRUs
   name: Con Market
-  address: '90 Hùng Vương, Hải Châu, Đà Nẵng 550000, Vietnam'
+  address: 290 Hùng Vương, Hải Châu ward, Da Nang, Vietnam
   rating: 4.3
   userRatingsTotal: 23964
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5423764435960124639&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5423764435960124639&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 16.0677927
   lng: 108.21448339999999
   openingHours:
-    - 'Monday: 7:00 AM – 7:00 PM'
-    - 'Tuesday: 7:00 AM – 7:00 PM'
-    - 'Wednesday: 7:00 AM – 7:00 PM'
-    - 'Thursday: 7:00 AM – 7:00 PM'
-    - 'Friday: 7:00 AM – 7:00 PM'
-    - 'Saturday: 7:00 AM – 7:00 PM'
-    - 'Sunday: 7:00 AM – 7:00 PM'
+    - 'Monday: 7:00 AM – 7:30 PM'
+    - 'Tuesday: 7:00 AM – 7:30 PM'
+    - 'Wednesday: 7:00 AM – 7:30 PM'
+    - 'Thursday: 7:00 AM – 7:30 PM'
+    - 'Friday: 7:00 AM – 7:30 PM'
+    - 'Saturday: 7:00 AM – 7:30 PM'
+    - 'Sunday: 7:00 AM – 7:30 PM'
+  hoursSource: https://danangfantasticity.com/en/discovery/famous-local-markets-in-danang
 tags:
   - da nang
   - local market
-quickAnswer: >-
-  Con Market (Chợ Cồn) is the big covered market in Hải Châu district, central
-  Da Nang, at 90 Hùng Vương, open daily 7am to 7pm. It's one of the city's
-  most-visited markets, so go right at 7am or after 5pm if you want room to move
-  rather than a wall of shoulders. Come for the ground-floor food stalls, dried
-  seafood, and the clothing and housewares floors upstairs.
+quickAnswer: Con Market (Chợ Cồn) is the big covered market in Hải Châu ward, central Da Nang, at 290 Hùng Vương, open daily 7am to 7:30pm. It's one of the city's most-visited markets, so go right at 7am or after 5pm if you want room to move rather than a wall of shoulders. Come for the ground-floor food stalls, dried seafood, and the clothing and housewares floors upstairs.
 faq:
   - q: What are Con Market's opening hours?
-    a: >-
-      It's open every day from 7:00 AM to 7:00 PM, with no midday closure
-      listed.
+    a: It's open every day from 7am to 7:30pm, with no midday closure.
   - q: When is the quietest time to visit Con Market?
-    a: >-
-      Weekday mornings right at the 7am opening, or the last hour or so before
-      the 7pm close, tend to be calmer. Weekends and midday are the busiest,
-      since it's one of Da Nang's most-visited markets.
+    a: Weekday mornings right at the 7am opening, or the last hour or so before the 7:30pm close, tend to be calmer. Weekends and midday are the busiest, since it's one of Da Nang's most-visited markets.
   - q: Can I bargain at Con Market?
-    a: >-
-      Yes, especially on the upper clothing, fabric and souvenir floor, where
-      prices aren't fixed. A calm counter-offer is normal and expected.
+    a: Yes, especially on the upper clothing, fabric and souvenir floor, where prices aren't fixed. A calm counter-offer is normal and expected.
   - q: How do I pay at the stalls?
-    a: >-
-      Cash, in Vietnamese dong, is the standard way to pay at almost every
-      individual stall; card machines are rare among vendors.
+    a: Over 90% of market businesses accept some form of cashless payment, but don't count on using a foreign card. Bring Vietnamese dong as a backup.
   - q: What's nearby if I want to combine the visit with other sights?
-    a: >-
-      The Han River and the Da Nang Cathedral (Con Ga Church) are both a short
-      walk away, making Con Market an easy stop to slot into a downtown morning.
+    a: The Han River and the Da Nang Cathedral (Con Ga Church) are both a short walk away, making Con Market an easy stop to slot into a downtown morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## What Con Market actually is
 
-Con Market, known locally as Chợ Cồn, is Da Nang's largest traditional market, a multi-storey concrete building at 90 Hùng Vương in Hải Châu district. Thousands of individual vendor stalls pack the ground floor and upper levels: fresh produce, raw meat and seafood, dry goods, fabric, shoes, kitchenware, souvenirs.
+Con Market, known locally as Chợ Cồn, is Da Nang's largest traditional market, a multi-storey concrete building at 290 Hùng Vương in Hải Châu ward. Thousands of individual vendor stalls pack the ground floor and upper levels: fresh produce, raw meat and seafood, dry goods, fabric, shoes, kitchenware, souvenirs.
 
 It isn't a curated food hall or a tourist-built night market. It's the place Da Nang residents have shopped for decades, which means narrow aisles, stacked crates, and vendors calling out prices rather than posted menus. Expect it to feel dense and a little chaotic on first entry.
 
@@ -101,15 +82,15 @@ The ground-floor food section is where Con Market earns its reputation beyond sh
 
 ## Bargaining on the clothing floor
 
-Upstairs, prices on clothing, fabric, and souvenirs are rarely fixed. Vendors expect a counter-offer, and the opening price quoted to a foreign visitor is usually higher than what a local pays. A polite, unhurried back-and-forth is normal and not considered rude; walking away is a legitimate negotiating move and often brings the price down before you've left the stall. Cash, preferably Vietnamese dong in small denominations, is the default currency here; card readers are essentially nonexistent among individual stall vendors.
+Upstairs, prices on clothing, fabric, and souvenirs are rarely fixed. Vendors expect a counter-offer, and the opening price quoted to a foreign visitor is usually higher than what a local pays. A polite, unhurried back-and-forth is normal and not considered rude; walking away is a legitimate negotiating move and often brings the price down before you've left the stall. Over 90% of market businesses accept some form of cashless payment, but bring small Vietnamese dong notes in case you can't use your card.
 
 ## Beating the crowds, not the market
 
-Con Market is a very popular stop on Da Nang itineraries, not a quiet backstreet find, so the aisles fill with both shoppers and tour groups through the middle of the day. Weekday mornings right at the 7am opening are calmer, before both local shoppers and visiting groups build up. Late afternoon, roughly the last hour or two before the 7pm close, is another workable window, when some stalls are already packing up but the aisles have thinned out. Weekends are the busiest stretch overall, so if your schedule allows it, save Con Market for a weekday.
+Con Market is a very popular stop on Da Nang itineraries, not a quiet backstreet find, so the aisles fill with both shoppers and tour groups through the middle of the day. Weekday mornings right at the 7am opening are calmer, before both local shoppers and visiting groups build up. The last hour or two before the 7:30pm close is another workable window, when some stalls are already packing up but the aisles have thinned out. Weekends are the busiest stretch overall, so if your schedule allows it, save Con Market for a weekday.
 
 ## What the stall system expects of you
 
-Nobody hands you a shopping basket or a receipt here. Each stall is its own small business, so you pay that vendor directly and in cash before moving to the next one.
+Nobody hands you a shopping basket or a receipt here. Each stall is its own small business, so you pay that vendor directly before moving to the next one.
 
 - Bring small dong notes; large bills slow down every transaction
 - A short phrase of Vietnamese, even just "cảm ơn" (thank you), goes further than English

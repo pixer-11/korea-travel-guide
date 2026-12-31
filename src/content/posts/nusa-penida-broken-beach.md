@@ -45,18 +45,18 @@ faq:
     a: Arrive before 9am. Broken Beach is a fixed stop on nearly every Nusa Penida day-trip itinerary, so it fills up fast by mid-morning.
   - q: How much time should I plan for?
     a: 30 to 45 minutes is typical, more if you want to walk the full cliff rim or combine it with Angel's Billabong nearby.
-  - q: Is there an entrance fee?
-    a: Yes, a small parking/access fee is usually collected in cash at the site. Amounts can change, so bring small bills and don't expect card payment.
+  - q: Do I need an admission ticket?
+    a: Yes, one admission ticket covers Broken Beach and Angel's Billabong. You can pay digitally.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
 Broken Beach earns its name honestly. A ring of limestone cliffs encloses a pool of impossibly turquoise water, and the sea has carved a natural arch through one wall so waves surge in and out like the island is breathing.
 
-You don't walk down to the water here, you stand above it, on a horseshoe of cliff, watching the arch flood and drain. It's less a beach, more a geological spectacle, and photos genuinely undersell the scale of it.
+You don't walk down to the water here. You stand above it on a horseshoe of cliff, watching the arch flood and drain. It's less a beach, more a geological spectacle, and photos genuinely undersell the scale of it.
 
 ## Getting there
 
@@ -66,11 +66,11 @@ Once on the island, there's no public transport worth mentioning. Renting a scoo
 
 ## What you'll actually see
 
-There's no descent to the water, access is fenced off for safety, and the currents inside the lagoon are genuinely dangerous. Instead, you walk a dirt path along the cliff rim to a viewpoint directly over the arch.
+There's no descent to the water. Access is fenced off for safety, and the currents inside the lagoon are genuinely dangerous. Instead, you walk a dirt path along the cliff rim to a viewpoint directly over the arch.
 
 Some travelers pay local guides to help them scramble down a steep, informal track partway toward the water; this isn't official and comes with real risk on wet rock. Most people stick to the marked viewpoint, which is plenty.
 
-A handful of warungs and drink stalls sit near the parking area, along with makeshift swings and photo platforms that have become an attraction in their own right. Expect entry to involve a small parking or access fee, paid in cash, that can change year to year.
+A handful of warungs and drink stalls sit near the parking area, along with makeshift swings and photo platforms that have become an attraction in their own right. One admission ticket covers Broken Beach and Angel's Billabong, and you can pay digitally.
 
 ## When to go
 
@@ -85,7 +85,7 @@ Arrive as close to opening as you can manage, ideally before 9am, when the light
 This is a firmly well-visited spot, not a hidden find, so managing the crowds is the whole game. Drivers who work the island daily aim to hit Broken Beach first, before Kelingking, precisely to dodge the mid-morning rush.
 
 - Go early: before 9am is noticeably quieter than late morning.
-- Pay entry and parking fees in small cash denominations, card isn't reliably accepted.
+- You can pay digitally for the admission ticket covering both Broken Beach and Angel's Billabong.
 - Wear closed shoes with grip; the cliff path has loose gravel and no railings in places.
 - Don't cross barriers toward the water. The undertow inside the arch has caused serious accidents.
 - Pair it in one loop with Angel's Billabong, a five-minute drive away, to save on scooter time.

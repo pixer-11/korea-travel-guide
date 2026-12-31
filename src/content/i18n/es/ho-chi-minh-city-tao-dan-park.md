@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ho-chi-minh-city-tao-dan-park
-srcHash: '00cfd3cb3d1a'
+srcHash: '0a2155b9769a'
 title: 'Parque Tao Dan: Guía de viaje de Ciudad Ho Chi Minh (4,5★)'
 description: 'El parque Tao Dan es un espacio público arbolado y umbrío en el Distrito 1, a 10-15 minutos a pie del mercado Ben Thanh, ideal para un paseo tranquilo o para observar la vida local. Lo mejor es visitarlo entre semana por la mañana (de 7:00 a 15:00 h está más tranquilo) o, los fines de semana, durante el respiro de 13:00 a 15:00 h. 4,5★ (15.737 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El parque Tao Dan es un espacio público arbolado y umbrío en el Distrito 1, a 10-15 minutos a pie del mercado Ben Thanh, ideal para un paseo tranquilo o para observar la vida local. Lo mejor es visitarlo entre semana por la mañana (de 7:00 a 15:00 h está más tranquilo) o, los fines de semana, durante el respiro de 13:00 a 15:00 h. Abre todos los días de 7:00 a 22:00 h y la entrada es gratuita.
 faq:
   - q: ¿Cómo se llega al parque Tao Dan?
-    a: Se encuentra en el barrio de Ben Thanh, en el Distrito 1, a unos 10-15 minutos a pie del mercado Ben Thanh o del Palacio de la Reunificación. Todavía no hay ninguna línea de metro cerca, así que la mayoría de los visitantes van caminando, en bicicleta o en Grab/taxi.
+    a: Se encuentra en el barrio de Ben Thanh, en el Distrito 1, a unos 10-15 minutos a pie del mercado Ben Thanh o del Palacio de la Reunificación. La línea 1 del metro para en la estación de Ben Thanh, a unos 10 minutos a pie del parque.
   - q: ¿Cuál es el horario de apertura?
     a: El parque Tao Dan abre todos los días de 7:00 a 22:00 h.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
@@ -28,19 +28,19 @@ Los vecinos lo llaman simplemente "Tao Đàn", y funciona menos como atracción 
 
 El parque se organiza en zonas sueltas más que en un recorrido evidente. Basta con pasear para toparse con la mayoría de ellas.
 
-- Un pequeño templo budista escondido entre los árboles, con el humo del incienso flotando entre las ramas
+- El templo de los Reyes Hung, en el centro del parque, con el humo del incienso flotando entre las ramas
 - Parterres bien cuidados y setos ornamentales cerca de las entradas principales, que suelen cambiarse por montajes temáticos en torno al Tet
 - Una zona infantil con toboganes y columpios, generalmente animada a última hora de la tarde
 - Canchas deportivas y zonas de ejercicio al aire libre: redes de bádminton, aparatos de gimnasio exterior y sendas para correr
 - Una exposición rotativa de bonsáis y plantas ornamentales que atrae a su propio público de aficionados
 
-Los caminos tienen tanta sombra que se puede recorrer todo el parque sin necesidad de gafas de sol, algo poco frecuente en Ciudad Ho Chi Minh.
+Los caminos tienen suficiente sombra para caminar sin necesidad de gafas de sol, algo menos habitual de lo que parece en Ciudad Ho Chi Minh. Siga los senderos señalizados para rodear las zonas valladas de las obras del metro.
 
 ## Cómo llegar
 
 El parque Tao Dan se ubica en el barrio de Ben Thanh, en el Distrito 1, a solo 10-15 minutos a pie del mercado Ben Thanh o del Palacio de la Reunificación. La mayoría de los visitantes lo incluyen dentro de una ruta a pie por el centro, en lugar de convertirlo en una salida aparte.
 
-Si viene desde más lejos, tome un Grab (la aplicación local de transporte) o un taxi con taxímetro, ya que el tráfico en las vías que rodean el parque puede ser denso en horas punta. Todavía no hay ninguna línea de metro (MRT) que dé servicio a esta zona de la ciudad, así que el taxi, la bicicleta o una caminata decidida son las principales opciones.
+Si viene desde más lejos, tome un Grab o un taxi con taxímetro. El tráfico alrededor del parque puede ser denso en horas punta. También puede tomar la línea 1 del metro hasta la estación de Ben Thanh y caminar unos 10 minutos hasta el parque.
 
 El parque cuenta con varios accesos repartidos por su perímetro, así que basta con dirigirse a la entrada más cercana al punto de partida.
 
@@ -58,12 +58,12 @@ El parque Tao Dan lo utiliza todo el vecindario; no es un rincón tranquilo que 
 
 - Vaya temprano entre semana (antes de las 9:00 h) para disfrutar del paseo más fresco y tranquilo
 - Si el fin de semana es la única opción, aproveche el respiro de 13:00 a 15:00 h
-- Lleve algo de efectivo si quiere tomar un coco o un jugo de caña de azúcar en algún carrito cerca de las entradas, ya que los vendedores ambulantes no aceptan tarjeta
+- Lleve billetes de baja denominación si quiere tomar un coco o un jugo de caña de azúcar en algún carrito cerca de las entradas, ya que los vendedores ambulantes no aceptan tarjeta
 - No atraviese las canchas deportivas mientras haya partidas en curso; lo habitual aquí es rodearlas
 - Mantenga la voz baja cerca del templo, ya que sigue siendo un lugar de culto activo y no solo un punto para hacer fotos
 - Use ropa ligera y transpirable: hay sombra, pero la humedad de Ciudad Ho Chi Minh igual se hace notar
 
-El error más común entre los visitantes es tratarlo como una parada de cinco minutos para hacer fotos. Lo mejor es bajar el ritmo, sentarse en un banco y dejar que el parque cumpla su función: darle a la ciudad un lugar donde poder respirar.
+El error más común entre los visitantes es tratarlo como una parada de cinco minutos para hacer fotos. Baje el ritmo, siéntese en un banco y observe cómo el parque le da a la ciudad un lugar donde tomar un respiro.
 
 ## Qué combinar con la visita
 

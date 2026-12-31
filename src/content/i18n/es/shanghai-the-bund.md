@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: shanghai-the-bund
-srcHash: '7a73a4cfcc5a'
+srcHash: 'a66937227dc9'
 title: 'El Bund: Guía de viaje de Shanghái'
 description: El Bund es el paseo ribereño de 1.500 metros de Shanghái a lo largo de Zhongshan Dong Yi Road, en el distrito de Huangpu, flanqueado por edificios de la era colonial de las décadas de 1920 y 1930 en un lado, con vistas al futurista horizonte de Pudong (la Torre de la Perla Oriental, la Torre Jin Mao, la Torre de Shanghái) al otro lado del río Huangpu.
-quickAnswer: El Bund es el paseo ribereño de 1.500 metros de Shanghái a lo largo de Zhongshan Dong Yi Road, en el distrito de Huangpu, flanqueado por edificios de la era colonial de las décadas de 1920 y 1930 en un lado, con vistas al futurista horizonte de Pudong (la Torre de la Perla Oriental, la Torre Jin Mao, la Torre de Shanghái) al otro lado del río Huangpu. Ve al atardecer para ver ambos lados iluminados, y calcula entre 1 y 2 horas para el paseo y las fotos. Es gratuito, está abierto las 24 horas, y se llega mejor por East Nanjing Road (Líneas 2/10) o por las salidas de Nanjing East Road hacia el río.
+quickAnswer: El Bund es el paseo ribereño de 1.500 metros de Shanghái a lo largo de Zhongshan Dong Yi Road, en el distrito de Huangpu, flanqueado por edificios de la era colonial de las décadas de 1920 y 1930 en un lado, con vistas al futurista horizonte de Pudong (la Torre de la Perla Oriental, la Torre Jin Mao, la Torre de Shanghái) al otro lado del río Huangpu. Ve al atardecer para ver ambos lados iluminados, y calcula entre 1 y 2 horas para el paseo y las fotos. Es gratuito y está abierto las 24 horas. Lo más cómodo es bajar en la estación East Nanjing Road de las líneas 2 y 10 de metro y seguir las indicaciones hacia el río.
 faq:
   - q: ¿Hay que pagar entrada para visitar el Bund?
     a: 'No: es un paseo público gratuito, accesible las 24 horas del día. Solo las atracciones adicionales, como el Túnel Turístico del Bund o los cruceros por el río, tienen un coste aparte.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes dedica entre 1 y 2 horas a recorrer todo el paseo de 1.500 metros y hacer fotos; añade tiempo extra si lo combinas con un crucero por el río o una visita al bar en la azotea del Peace Hotel.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Justo antes y después de la puesta de sol, cuando tanto los edificios coloniales como el horizonte de Pudong están iluminados; la mañana temprano es la alternativa más tranquila.
+    a: Llega justo antes de la puesta de sol y quédate hasta que, poco después, se iluminen los edificios coloniales y el horizonte de Pudong. La alternativa más tranquila es ir a primera hora de la mañana.
   - q: ¿Qué más hay cerca?
     a: La calle peatonal de Nanjing Road conecta directamente con el Bund, y el Jardín Yuyuan y la zona del Templo del Dios de la Ciudad Antigua están a un corto trayecto en taxi hacia el sur.
 ---
@@ -26,7 +26,7 @@ En el lado oriental, al otro lado del río Huangpu, se eleva el horizonte de Pud
 
 ## Cómo llegar
 
-La parada más conveniente es la **estación East Nanjing Road**, servida por las Líneas 2 y 10 de metro. Desde allí, camina hacia el este por Nanjing Road —la famosa calle comercial peatonal de Shanghái— durante unos 10 a 15 minutos, hasta que se abre paso hacia el río. Otra opción son las salidas de la **estación Nanjing East Road**, señalizadas hacia Waitan (el Bund).
+La parada más conveniente es la **estación East Nanjing Road**, servida por las Líneas 2 y 10 de metro. Desde allí, camina hacia el este por Nanjing Road —la famosa calle comercial peatonal de Shanghái— durante unos 10 a 15 minutos, hasta que se abre paso hacia el río. Busca las salidas de la estación señalizadas hacia Waitan (el Bund).
 
 Los taxis y las aplicaciones de transporte también son opciones sencillas, aunque el tráfico cerca de la ribera puede ser lento los fines de semana; espera que te dejen a poca distancia caminando del paseo, debido a los tramos exclusivos para peatones. La zona es llana y fácil de recorrer a pie, sin entrada ni acceso restringido: es un paseo público abierto las 24 horas.
 
@@ -46,6 +46,6 @@ Las tardes entre semana son notablemente más tranquilas que los fines de semana
 
 ## Alrededores y consejos
 
-La calle peatonal de Nanjing Road conecta directamente con el extremo norte del Bund, lo que facilita combinar compras y turismo en una sola salida. El Bund Finance Center y la cercana zona del Jardín Yuyuan / Templo del Dios de la Ciudad Antigua (a un corto trayecto en taxi hacia el sur) son combinaciones habituales para una jornada más completa de medio día.
+La calle peatonal de Nanjing Road conecta directamente con el Bund al sur del puente Waibaidu, lo que facilita combinar compras y turismo en una sola salida. El Bund Finance Center y la cercana zona del Jardín Yuyuan / Templo del Dios de la Ciudad Antigua (a un corto trayecto en taxi hacia el sur) son combinaciones habituales para una jornada más completa de medio día.
 
-Los bancos públicos y las barandillas a lo largo del paseo se llenan rápido en las horas punta de observación, así que quienes quieran un buen lugar para fotos deberían reservarlo con antelación. Hay baños y cafés disponibles en los edificios algo retirados del agua, incluidos algunos sitios patrimoniales restaurados que hoy albergan restaurantes y bares con terrazas frente al río, una buena opción para disfrutar de la vista sentado en lugar de quedarse de pie junto a la barandilla.
+Los bancos públicos y las barandillas a lo largo del paseo se llenan rápido en las horas punta de observación, así que quienes quieran un buen lugar para fotos deberían reservarlo con antelación. Hay baños y cafés disponibles en los edificios algo retirados del agua, incluidos algunos sitios patrimoniales restaurados que hoy albergan restaurantes y bares con terrazas frente al río. Las terrazas son una buena opción si prefieres sentarte a disfrutar de las vistas.

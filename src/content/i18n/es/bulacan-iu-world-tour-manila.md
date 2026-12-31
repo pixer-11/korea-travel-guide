@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bulacan-iu-world-tour-manila
-srcHash: '0b7cf3809c85'
+srcHash: '2f1502abe6f7'
 title: 'IU World Tour Manila: fechas, entradas y recinto (Bulacan)'
 description: Los dos conciertos de IU World Tour Manila, ambos presentados por PULP Live World, son el 30 y el 31 de enero de 2027 en el Philippine Sports Stadium de Bulacan.
 quickAnswer: Los dos conciertos de IU World Tour Manila, ambos presentados por PULP Live World, son el 30 y el 31 de enero de 2027 en el Philippine Sports Stadium de Bulacan. El estadio está en Ciudad de Victoria (Bocaue), a unos 30 km al norte de la Gran Manila (Metro Manila) y junto a la autopista NLEX. Como ningún tren llega al complejo, la mayoría del público acude en coche, en Grab o en autobús fletado.
@@ -38,6 +38,7 @@ Ninguna línea ferroviaria llega a Ciudad de Victoria, así que el trayecto se h
 
 La noche de un concierto, sin embargo, la cosa cambia. El tráfico en dirección norte se va intensificando a lo largo de la tarde, y las vías de salida se colapsan cuando decenas de miles de personas se marchan a la vez. Estas son las opciones habituales:
 
+- **Autobús lanzadera del promotor**, con billete de ida y vuelta a la venta en pulptickets.com y puntos de recogida en Mall of Asia, Cubao y Ayala Malls Vertis North
 - **Autobuses y furgonetas fletados** por grupos de fans desde distintos puntos de recogida en Manila
 - **Grab** a la ida y a la vuelta, aunque tras el bis conseguir un coche de regreso resulta más caro y lleva más tiempo
 - **Coche particular**, con el aparcamiento habilitado para el evento dentro del complejo

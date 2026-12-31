@@ -31,7 +31,7 @@ tags:
 quickAnswer: Reik Buenos Aires is a concert at Movistar Arena, the indoor arena on Humboldt street in Villa Crespo, and the date is February 14, 2027. The Mexican pop-rock trio's Valentine's Day show falls on a Sunday in the middle of the Argentine summer. Most fans reach it by Subte Line B to Dorrego station, then walk a few blocks.
 faq:
   - q: When and where is Reik's Buenos Aires concert?
-    a: The date is February 14, 2027, a Sunday and Valentine's Day. The venue is Movistar Arena on Humboldt street in Villa Crespo.
+    a: The date is February 14, 2027, a Sunday and Valentine's Day. The venue is Movistar Arena on Humboldt street in Villa Crespo. Doors open at 7pm and Reik starts at 9pm.
   - q: What is the nearest Subte station to Movistar Arena?
     a: Dorrego station on Line B, on Avenida Corrientes, is a walk of several blocks. Malabia, also on Line B, is a little farther and suits people staying in Palermo Soho.
   - q: Is Movistar Arena indoors?
@@ -42,6 +42,7 @@ faq:
     a: Locals usually eat after concerts, and kitchens in Villa Crespo and Palermo stay open late. Avenida Corrientes nearby has pizzerias and parrillas, and Palermo Soho's bars are one neighbourhood over.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Valentine's Day show from a band built on love songs
@@ -72,7 +73,7 @@ Club Atlético Atlanta's football ground is just along the same street. Avenida 
 
 ## Getting to Humboldt street
 
-The Subte is the simplest way in.
+The Subte is the simplest way in. Line B's extended service until 1:30am runs only on Fridays and Saturdays.
 
 - **Line B to Dorrego:** the station is on Avenida Corrientes. From there it's a short walk of several blocks to the arena.
 - **Line B to Malabia:** this stop is a little farther away, but it's handy if you're staying in Palermo Soho.
@@ -85,9 +86,9 @@ Buenos Aires runs late, and a concert fits around that. Locals tend to eat after
 
 Paying is mostly digital. Cards are accepted widely, and many locals pay by QR code through Mercado Pago. Small stalls outside a venue may still prefer pesos in cash. Leaving about 10% for table service is the local custom.
 
-People at Reik shows sing along all night, so some Spanish lyrics will add a lot to your evening. Concert ID checks and bag rules are set by the venue. Arena shows generally only allow small bags, and many fans leave large backpacks at their hotel.
+People at Reik shows sing along all night, so some Spanish lyrics will add a lot to your evening. Concert ID checks and bag rules are set by the venue. Bags and backpacks larger than 35 × 35 × 15 cm are prohibited, and many fans leave large backpacks at their hotel. Children under three cannot enter.
 
-Tickets for Movistar Arena shows are sold through the venue's box office and its official ticketing partner. Resale through informal channels outside the arena carries a real risk of fake tickets. For dates, seating plans and ticket links, the official sources are the arena's own channels and the band's.
+Tickets for Reik are available through Movistar Arena's website. Resale through informal channels outside the arena carries a real risk of fake tickets. For dates, seating plans and ticket links, the official sources are the arena's own channels and the band's.
 
 ## Making a weekend of it
 

@@ -1,6 +1,6 @@
 ---
 title: 'Porto Antico: Genoa Travel Guide (4.5★)'
-description: Porto Antico is Genoa's revitalized old harbor, home to Europe's second-largest aquarium, the Bigo panoramic lift, and a palm-lined waterfront promenade. 4.5★ (14,825 reviews). What visitors say, hours, and tips.
+description: Porto Antico is Genoa's revitalized old harbor, home to Europe's second-largest aquarium, the Bigo panoramic lift, and a palm-lined waterfront promenade.
 country: Italy
 region: Genoa
 category: hidden-gem
@@ -61,33 +61,18 @@ tags:
 quickAnswer: Porto Antico is Genoa's revitalized old harbor, home to Europe's second-largest aquarium, the Bigo panoramic lift, and a palm-lined waterfront promenade. It's open 24 hours, but the aquarium and museums keep daytime hours you should check ahead. Weekend mornings between 7am and 9am are calmest. Avoid 2pm to 11pm on Saturday and Sunday when crowds peak.
 faq:
   - q: How long should I spend at Porto Antico?
-    a: >-
-      Budget at least half a day: two to three hours for the aquarium alone,
-      plus time for the Bigo lift, Galata Museo del Mare, and the waterfront
-      promenade.
+    a: 'Budget at least half a day: two to three hours for the aquarium alone, plus time for the Bigo lift, Galata Museo del Mare, and the waterfront promenade.'
   - q: When is the quietest time to visit?
-    a: >-
-      Weekend mornings between 7am and 9am are calmest, based on typical
-      foot-traffic data. Avoid Saturday and Sunday afternoons from 2pm to 11pm,
-      when crowds peak.
+    a: Weekend mornings between 7am and 9am are calmest. Avoid 2pm to 11pm on Saturdays and Sundays, when crowds peak.
   - q: Is Porto Antico open at night?
-    a: >-
-      The outdoor harbor and promenade are accessible 24 hours a day. The
-      aquarium, museums, and biosphere follow their own daytime hours, so check
-      official times before you go.
+    a: The outdoor harbor and promenade are accessible 24 hours a day. The aquarium, museums, and biosphere follow their own daytime hours, so check official times before you go.
   - q: How do I get to Porto Antico from Genoa's train station?
-    a: >-
-      From Genova Piazza Principe station it's about a 15-minute walk downhill
-      through the historic caruggi lanes. Buses also stop at Genova Piazzale
-      Marinai d'Italia and Genova Porta Siberia nearby.
+    a: From Genova Piazza Principe station it's about a 15-minute walk downhill through the historic caruggi lanes. Buses also stop at Genova Piazzale Marinai d'Italia and Genova Porta Siberia nearby.
   - q: Is the aquarium worth the cost?
-    a: >-
-      It's on the pricier side for an Italian attraction, but it's the largest
-      aquarium in Italy and one of Europe's biggest, easily filling a couple of
-      hours.
+    a: It's on the pricier side for an Italian attraction, but it's the largest aquarium in Italy and one of Europe's biggest, easily filling a couple of hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -109,25 +94,25 @@ The aquarium is the anchor attraction, and it deserves two to three hours minimu
 - A recreated Amazon rainforest habitat
 - Penguins visible both above and below water
 
-Beyond the aquarium, Porto Antico rewards wandering. The Bigo lift raises you above the marina for a rooftop view of the port and the pastel-colored buildings stacked behind it. Galata Museo del Mare, Europe's largest maritime museum, sits a short walk along the water and covers Genoa's seafaring history from galleys to transatlantic liners.
+Beyond the aquarium, Porto Antico rewards wandering. The Bigo lift raises you above the marina for a rooftop view of the port and the pastel-colored buildings stacked behind it. Galata Museo del Mare, the largest maritime museum in the Mediterranean, sits a short walk along the water and covers Genoa's seafaring history from galleys to transatlantic liners.
 
 In summer, a floating swimming pool opens right on the water, a strange, wonderful thing, swimming laps with container ships and old lighthouses as your backdrop. Kids gravitate to the biosphere, a glass globe housing tropical plants and butterflies, moored just offshore.
 
-For food, the promenade is lined with casual restaurants and gelato counters. Focaccia genovese, the flat, olive-oil-soaked bread the city is famous for, turns up at nearly every bakery counter nearby, grab a slice to eat while you walk.
+For food, the promenade is lined with casual restaurants and gelato counters. Focaccia genovese, the flat, olive-oil-soaked bread the city is famous for, turns up at nearly every bakery counter nearby. Grab a slice to eat while you walk.
 
 ## When to go
 
 Porto Antico itself never closes; the outdoor promenade is accessible 24 hours a day. But the aquarium, museums, and biosphere run on their own daytime schedules, so confirm hours before you go, especially outside peak season.
 
-Weekends get busy fast. Crowd data shows the calmest window is early weekend mornings, before the day-trippers arrive. Things build steadily from there, with weekends seeing the heaviest crowds. Try to time your visit around that stretch.
+Weekends get busy fast. Early weekend mornings are calmest, before the day-trippers arrive. Things build steadily from there, with weekends seeing the heaviest crowds. For a quieter visit, aim for 7am to 9am on Saturday or Sunday.
 
 Weekday mornings tend to be gentler across the board, especially if you can visit outside Italian school holiday periods in spring and summer.
 
 ## How to visit like a local
 
-Porto Antico is one of Genoa's most visited spots, not a quiet corner, so plan around the crowds rather than expecting to dodge them. Book aquarium tickets online in advance; the ticket line at the entrance can eat an hour on weekend afternoons.
+Porto Antico is one of Genoa's most visited spots, not a quiet corner, so plan around the crowds rather than expecting to dodge them. You must reserve a date and time slot for the aquarium, even with a flexible ticket. Booking online in advance can save you an hour in the ticket queue on weekend afternoons.
 
-Most restaurants and shops here take cards, though small gelato stands sometimes prefer cash for quick transactions. Tipping isn't expected in Italy the way it is elsewhere, rounding up or leaving small change is plenty.
+Most restaurants and shops here take cards, though small gelato stands sometimes prefer cash for quick transactions. Tipping isn't expected in Italy the way it is elsewhere. Rounding up or leaving small change is plenty.
 
 The mistake first-timers make is treating this as a quick photo stop. Give the boardwalk time in early evening, when the day-trip crowds thin and the marina lights start reflecting off the water. Locals use this stretch for an evening passeggiata, a leisurely after-dinner walk, rather than a daytime rush.
 

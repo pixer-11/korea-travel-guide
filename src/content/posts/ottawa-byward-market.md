@@ -58,21 +58,21 @@ place:
 tags:
   - ottawa
   - local market
-quickAnswer: ByWard Market is Ottawa's oldest public market, trading since 1826 in Lowertown a short walk from Rideau Station on the O-Train Line 1. The market building at 55 Byward Market Square opens 10am–6pm every day. Go on a weekday between 10am and 12pm, or 5pm and 6pm, for the calmest aisles, and avoid weekends from 12pm to 6pm.
+quickAnswer: ByWard Market is Ottawa's oldest public market, trading since 1826 in Lowertown a short walk from Rideau Station on the O-Train Line 1. The market building at 55 Byward Market Square usually opens from 10am to 6pm daily, with extended hours until 8pm Thursday to Saturday in December. Go on a weekday between 10am and 12pm, or 5pm and 6pm, for the calmest aisles, and avoid weekends from 12pm to 6pm.
 faq:
   - q: When is the quietest time to visit ByWard Market?
     a: On weekdays it is calmest between 10am and 12pm and again between 5pm and 6pm. Avoid weekends from 12pm to 6pm, the busiest stretch.
   - q: How do I get to ByWard Market by transit?
     a: Take the O-Train Confederation Line (Line 1) to Rideau Station, exit through CF Rideau Centre and walk a few minutes north into Lowertown.
   - q: What are the market building's hours?
-    a: The building at 55 Byward Market Square opens 10am–6pm every day. Hours can shift with holidays and seasons, so check before going. Surrounding restaurants and bars keep their own hours.
+    a: The building at 55 Byward Market Square usually opens from 10am to 6pm daily. In December it opens from 10am to 6pm Sunday to Wednesday and from 10am to 8pm Thursday to Saturday. Hours can shift with holidays and seasons, so check before going. Surrounding restaurants and bars keep their own hours.
   - q: How long should I spend there?
     a: Allow 1–2 hours for the market. Pair it with Notre-Dame Cathedral Basilica, the National Gallery of Canada and Parliament Hill, all walkable, for a half day.
   - q: Is ByWard Market worth visiting in winter?
     a: Yes, though outdoor stalls are reduced. The indoor building, the district's restaurants and nearby skating on the Rideau Canal (when conditions allow) make it a solid winter stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Four blocks older than the country
@@ -98,7 +98,7 @@ Give the market itself 1–2 hours. Add the basilica and gallery and you have ha
 
 ## Timing the crowds
 
-The market is one of Ottawa's most-visited stops, and it fills fast. The market building opens 10am–6pm daily. Check before you go, because hours can change on holidays and with the seasons.
+The market is one of Ottawa's most-visited stops, and it fills fast. The market building usually opens from 10am to 6pm daily, with extended hours until 8pm Thursday to Saturday in December. Check before you go, because hours can change on holidays and with the seasons.
 
 It is calmest on weekdays from 10am to 12pm, and again from 5pm to 6pm. Weekends are the problem. Try not to arrive between 12pm and 6pm on Saturday or Sunday. That stretch is the busiest of the week, with packed aisles and lines at the food counters.
 
@@ -106,10 +106,10 @@ If a weekend is your only option, come right at 10am, eat early, and be heading 
 
 ## Eating and paying in a bilingual market
 
-Most visitors come for BeaverTails. The fried, hand-stretched pastry is sold from its stand in the market district, and the brand began in this area. Order the classic cinnamon sugar first, then decide whether you need the toppings.
+Most visitors come for BeaverTails. The fried, hand-stretched pastry is sold from its stand in the market district, where BeaverTails opened its first permanent store in 1980. The brand began in Killaloe, Ontario, in 1978. Order the classic cinnamon sugar first, then decide whether you need the toppings.
 
 - **Paying:** tap-to-pay cards work almost everywhere. Carry a little cash for smaller outdoor stalls.
-- **Tipping:** at sit-down restaurants and bars, tip about 15–20% of the bill. Counter service is optional, and the card terminal will prompt you.
+- **Tipping:** at sit-down restaurants and bars, tip about 15–20% of the bill. Tipping at the counter is optional, and the card terminal will prompt you.
 - **Language:** Ottawa sits on the Quebec border. Staff often greet you with "Bonjour, hi". Answer in whichever language you want, and they will carry on in it.
 - **Patios:** in summer, the terraces on George and York streets fill by early evening. Book sit-down dinners in the district rather than walking up.
 

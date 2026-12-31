@@ -23,100 +23,55 @@ gallery:
 place:
   id: ChIJ6VnfP3ldcDERHoQBNdIRQhs
   name: Long Son Pagoda
-  address: '22 Đ. 23 Tháng 10, Tây Nha Trang, Khánh Hòa 650000, Vietnam'
+  address: 22 Đ. 23 Tháng 10, Tây Nha Trang, Khánh Hòa 650000, Vietnam
   rating: 4.3
   userRatingsTotal: 15590
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1964151982017053726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1964151982017053726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 12.2501803
   lng: 109.1801753
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
   busyness:
     updated: 2026-08-31T00:00:00.000Z
-    weekdayQuiet:
-      - 21
-      - 22
-    weekdayBusy:
-      - 9
-      - 10
-      - 11
-      - 12
-      - 13
-      - 14
-      - 15
-      - 16
-      - 17
-    weekendQuiet:
-      - 20
-      - 21
-      - 22
-    weekendBusy:
-      - 8
-      - 9
-      - 10
-      - 11
-      - 12
-      - 13
-      - 14
-      - 15
-      - 16
-      - 17
+    weekdayBusy: [9, 10, 11, 12, 13, 14, 15, 16]
+    weekendBusy: [8, 9, 10, 11, 12, 13, 14, 15, 16]
     venueId: ven_7368515249644e42516f4852454463646c3350666e56364a496843
+  openingHours:
+    - 'Monday: 7:00 AM – 5:30 PM'
+    - 'Tuesday: 7:00 AM – 5:30 PM'
+    - 'Wednesday: 7:00 AM – 5:30 PM'
+    - 'Thursday: 7:00 AM – 5:30 PM'
+    - 'Friday: 7:00 AM – 5:30 PM'
+    - 'Saturday: 7:00 AM – 5:30 PM'
+    - 'Sunday: 7:00 AM – 5:30 PM'
+  hoursSource: https://dulichso.khanhhoa.gov.vn/en/article/long-son-pagoda-b4e
 tags:
   - nha trang
   - historic site
-quickAnswer: >-
-  Long Son Pagoda in Nha Trang sits on Đ. 23 Tháng 10 in the Tây Nha Trang area,
-  a short taxi or bike ride west of the city center. It's open 24 hours, though
-  the main hall and staircase to the giant hilltop Buddha are really a daytime
-  visit; weekends get packed from 8am to 6pm, so if you want the grounds quiet,
-  come after 8pm. Budget 45–60 minutes, more if you climb all the way up for the
-  view.
+quickAnswer: Long Son Pagoda in Nha Trang sits on Đ. 23 Tháng 10 in the Tây Nha Trang area, a short taxi or bike ride west of the city center. It's open daily from 7am to 5:30pm. Weekends get packed from 8am onwards, so if you want the grounds quiet, come at opening. Budget 45–60 minutes, more if you climb all the way up for the view.
 faq:
   - q: Is there an entrance fee for Long Son Pagoda?
-    a: >-
-      No official ticket is charged, but donation boxes are placed at the
-      entrance and along the staircase, and a small contribution is customary.
+    a: There's no admission fee, but donation boxes are placed at the entrance and along the staircase, and a small contribution is customary.
   - q: How long should I spend at Long Son Pagoda?
-    a: >-
-      Plan on 45–60 minutes for the temple and full staircase climb to the
-      hilltop Buddha, longer if you linger at the viewpoint.
+    a: Plan on 45–60 minutes for the temple and full staircase climb to the hilltop Buddha, longer if you linger at the viewpoint.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 9pm and 11pm, or weekends between 8pm and 11pm, see the
-      fewest visitors; weekends from 8am to 6pm are the busiest and best avoided
-      if you dislike crowds.
+    a: Aim for the 7am opening, before the tour groups arrive. The pagoda closes at 5:30pm, and weekends from 8am onwards are best avoided if you dislike crowds.
   - q: Do I need to dress a certain way?
-    a: >-
-      Yes. Cover your shoulders and knees, remove shoes before entering the main
-      hall, and dress modestly as this is an active Buddhist temple, not just a
-      tourist site.
+    a: Yes. Cover your shoulders and knees, remove shoes before entering the main hall, and dress modestly as this is an active Buddhist temple, not just a tourist site.
   - q: What else is nearby?
-    a: >-
-      Nha Trang Cathedral and the Po Nagar Cham Towers are both a short ride
-      away and pair well with Long Son Pagoda for a half-day of inland
-      sightseeing.
+    a: Nha Trang Cathedral and the Po Nagar Cham Towers are both a short ride away and pair well with Long Son Pagoda for a half-day of inland sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-31'
 ---
 Long Son Pagoda doesn't try to be subtle. From the road on Đ. 23 Tháng 10, the first thing you register is scale: a dragon-flanked staircase climbing a hillside behind the temple roofs, leading your eye up to a huge white concrete Buddha seated against the sky.
 
-That statue, a towering presence visible from much of western Nha Trang, is the reason most people come. The pagoda itself dates to the late 19th century and has been rebuilt more than once, most recently after storm damage in the mid-20th century, so what you see at ground level is a working, active temple rather than a museum piece.
+That statue, a towering presence visible from much of western Nha Trang, is the reason most people come. The pagoda itself dates to the late 19th century and was relocated after a cyclone destroyed the original hilltop temple in 1900. Restoration began in 1971 after wartime damage in 1968. What you see at ground level is a working, active temple rather than a museum piece.
 
 ## The ground-level temple
 
 Before you climb anything, spend time at the main sanctuary. Its tiled roof curves upward with dragon motifs at the eaves, and the entrance is often flanked by incense urns thick with smoke and ash.
 
-Inside, a large seated Buddha presides over the altar, and you'll usually find monks or caretakers moving quietly through morning or evening rituals. This is a functioning place of worship, not a photo backdrop, so keep voices low and don't step directly in front of anyone praying.
+Inside, a large seated Buddha presides over the altar, and you'll usually find monks or caretakers moving quietly through morning rituals. This is a functioning place of worship, not a photo backdrop, so keep voices low and don't step directly in front of anyone praying.
 
 ## Climbing to the giant Buddha
 
@@ -130,11 +85,11 @@ At the top, the statue's base offers the pagoda's best panorama: red-tiled roofs
 
 ## Timing your visit around the crowds
 
-Long Son Pagoda is officially open around the clock, but there's a practical difference between "open" and "worth visiting." The statue and stairs are a daylight experience; after dark there's little lighting for the climb.
+Long Son Pagoda is open daily from 7am to 5:30pm. Allow enough time before closing for the climb to the statue.
 
-The site is genuinely one of Nha Trang's most-visited landmarks, so weekends between 8am and 6pm bring steady tour groups and can make the staircase feel congested. If you want it calmer, aim for evenings after the tour groups clear out, when foot traffic drops off noticeably, though you'll be viewing the grounds rather than climbing in full light.
+The site is genuinely one of Nha Trang's most-visited landmarks, so weekends from 8am until closing bring steady tour groups and can make the staircase feel congested. If you want it calmer, aim for the first hour of the day.
 
-For a daytime visit without the peak squeeze, arriving right after sunrise usually beats both the heat and the tour buses that start rolling in mid-morning.
+Arriving at the 7am opening usually beats both the heat and the tour buses that start rolling in mid-morning.
 
 ## Dress and conduct at the entrance
 
@@ -146,6 +101,6 @@ There's no admission fee, though donation boxes sit near the main entrance and a
 
 ## Nearby and getting there
 
-Long Son Pagoda sits close enough to central Nha Trang that a taxi or Grab ride from the beachfront hotels runs a short, inexpensive trip. Many visitors combine it with Nha Trang Cathedral, the pink stone church about ten minutes away, or the Po Nagar Cham Towers on the other side of the Cai River.
+Long Son Pagoda is a short, inexpensive taxi or Grab ride from the beachfront hotels in central Nha Trang. Many visitors combine it with Nha Trang Cathedral, the pink stone church about ten minutes away, or the Po Nagar Cham Towers on the other side of the Cai River.
 
 Parking for motorbikes is available near the entrance for a small fee; if you're on a rented scooter, this is an easy stop to fold into a half-day loop of the city's inland sights before heading back to the coast for sunset.

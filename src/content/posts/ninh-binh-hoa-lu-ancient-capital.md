@@ -1,6 +1,6 @@
 ---
 title: 'Hoa Lu Ancient Capital: Ninh Binh Travel Guide (4.3★)'
-description: Hoa Lu Ancient Capital, about 12km northwest of Ninh Binh city, is the 10th-century seat of Vietnam's first independent dynasties, with two rebuilt temples (Dinh Tien Hoang and Le Dai Hanh) set against limestone karsts. 4.3★ (12,402 reviews). What visitors say, hours, and tips.
+description: Hoa Lu Ancient Capital, about 12km northwest of Ninh Binh city, is the 10th-century capital of Dai Co Viet, with two rebuilt temples (Dinh Tien Hoang and Le Dai Hanh) set against limestone karsts. 4.3★ (12,402 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ninh Binh
 category: attraction
@@ -59,16 +59,10 @@ place:
 tags:
   - ninh binh
   - historic site
-quickAnswer: >-
-  Hoa Lu Ancient Capital, about 12km northwest of Ninh Binh city, is the
-  10th-century seat of Vietnam's first independent dynasties, with two rebuilt
-  temples (Dinh Tien Hoang and Le Dai Hanh) set against limestone karsts. It's
-  open daily 7am–5pm; go right at opening on weekends (7am–8am) to beat the
-  9am–2pm tour-bus crush. Budget 1–1.5 hours, and pair it with a Trang An or Tam
-  Coc boat ride the same day.
+quickAnswer: Hoa Lu Ancient Capital, about 12km northwest of Ninh Binh city, is the 10th-century capital of Dai Co Viet, with two rebuilt temples (Dinh Tien Hoang and Le Dai Hanh) set against limestone karsts. It's open daily 7am–5pm; go right at opening on weekends (7am–8am) to beat the 9am–2pm tour-bus crush. Budget 1–1.5 hours, and pair it with a Trang An or Tam Coc boat ride the same day.
 faq:
   - q: How long should I spend at Hoa Lu Ancient Capital?
-    a: Plan for 1 to 1.5 hours to see both main temples and the citadel remains; add 30–45 minutes if you climb to the Yen Ngua Mountain viewpoint.
+    a: Plan for 1 to 1.5 hours to see both main temples and the citadel remains. Add 30–45 minutes if you climb to the Mã Yên Mountain viewpoint.
   - q: What's the quietest time to visit?
     a: Weekdays are calm 7am–9am and 4pm–5pm. On weekends, go right at opening, 7am–8am, before tour buses arrive between 9am and 2pm.
   - q: How do I get to Hoa Lu from Ninh Binh city?
@@ -79,13 +73,13 @@ faq:
     a: There's typically a modest entrance and parking fee payable in cash (Vietnamese dong); confirm the current amount locally as it can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2026-12-31'
 ---
-You feel it before you see it: the road narrows, rice paddies open up flat and green on both sides, and suddenly limestone karsts rise straight out of the earth like something drawn rather than formed. This is Hoa Lu, capital of Vietnam a thousand years before Hanoi took the title.
+You feel it before you see it: the road narrows, rice paddies open up flat and green on both sides, and suddenly limestone karsts rise straight out of the earth like something drawn rather than formed. This is Hoa Lu, Vietnam's capital for 42 years before the capital moved to present-day Hanoi in 1010.
 
 ## Why Hoa Lu matters
 
-Short version: this was Vietnam's first independent capital. Two 10th-century kings, Dinh Tien Hoang and Le Dai Hanh, ruled from here after centuries of Chinese domination ended.
+Hoa Lu became the capital of Dai Co Viet in 968. Two 10th-century kings, Dinh Tien Hoang and Le Dai Hanh, ruled from here after centuries of Chinese domination ended.
 
 The original citadel is mostly gone now, worn down by a millennium of monsoons. What you actually walk through are 17th-century temples rebuilt on the old foundations, plus scattered ramparts and tombs climbing the hillsides.
 
@@ -101,7 +95,7 @@ The site is compact, and you can cover the essentials in about an hour to ninety
 
 - **Dinh Tien Hoang Temple** – the main shrine, with a stone dragon-carved staircase and worn courtyard flagstones
 - **Le Dai Hanh Temple** – smaller, quieter, a short walk beyond
-- **Yen Ngua Mountain viewpoint** – a steep climb (skip if it's midday heat) for a full view of the valley
+- **Mã Yên Mountain viewpoint** involves a steep climb for a full view of the valley, best avoided in the midday heat
 - **Old citadel wall traces** – low earthen mounds easy to miss if you don't know to look
 
 Inside the temples, dim light filters through wooden lattice screens onto lacquered altars and incense coils hanging from the rafters. Outside, the karst peaks frame every photo whether you plan it or not.
@@ -126,7 +120,7 @@ This is a well-visited, well-trodden stop on the Ninh Binh circuit, not a quiet 
 
 The mistake most first-timers make is treating Hoa Lu as a quick photo stop between bigger sights and rushing through in fifteen minutes. Slow down at Le Dai Hanh Temple instead, where the crowds thin out fastest and the carving detail rewards a closer look.
 
-Bring water; there's little shade between the parking area and the temple courtyards, and the walk up to Yen Ngua Mountain has none at all.
+Bring water, as there's little shade between the parking area and the temple courtyards, and the walk up to Mã Yên Mountain has none at all.
 
 ## Nearby to pair with your visit
 

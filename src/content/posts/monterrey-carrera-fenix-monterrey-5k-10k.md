@@ -23,27 +23,32 @@ gallery: []
 tags:
   - monterrey
   - event
-quickAnswer: Carrera Fenix Monterrey (5K/10K) has its 2027 date on Sunday, February 14, with start and finish at Plaza Zaragoza in Monterrey's city centre. Tickets and registration are handled by the organiser, Club Deportivo El Fénix, and the course follows the Vía Deportiva Monterrey. Pick the 5K or the 10K, and after the medal the Macroplaza and Barrio Antiguo are a short walk away.
+quickAnswer: Carrera Fenix Monterrey (5K/10K) has its 2027 date on Sunday, February 14, with start and finish at Plaza Zaragoza in Monterrey's city centre. Asdeporte handles online registration for the organiser, Club Deportivo El Fénix, and the course follows the Vía Deportiva Monterrey. Pick the 5K or the 10K, and after the medal the Macroplaza and Barrio Antiguo are a short walk away.
 faq:
   - q: When and where is Carrera Fenix Monterrey (5K/10K)?
-    a: The date is Sunday, February 14, 2027. The start and finish are both at Plaza Zaragoza, at the Macroplaza in central Monterrey.
+    a: Both distances start at 7am on Sunday, February 14, 2027. The start and finish are both at Plaza Zaragoza, at the Macroplaza in central Monterrey.
   - q: What distances can I run?
     a: There are two distances, a 5K and a 10K. Both use the Vía Deportiva Monterrey, and both start and finish at Plaza Zaragoza.
   - q: Who runs the race and handles registration?
-    a: The organiser is Club Deportivo El Fénix. Registration, start times and race-kit details come from the club, and 2027 is the race's first edition.
+    a: The organiser is Club Deportivo El Fénix. Asdeporte handles online registration, which closes at 3pm on Friday, February 12, or earlier if places run out. This is the race's first edition.
   - q: How do runners usually get to Plaza Zaragoza?
     a: The nearest Metrorrey station is Zaragoza, beside the Macroplaza. Many runners take a taxi or ride-hail car to the edge of the road closures and walk the rest. Others stay in Centro or Barrio Antiguo and walk over.
   - q: What is there to do near the finish?
     a: The Catedral Metropolitana, the Palacio Municipal and the Faro del Comercio all stand around Plaza Zaragoza. Barrio Antiguo is a short walk away for a machacado con huevo breakfast. The Paseo Santa Lucía riverwalk leads on to Parque Fundidora.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
+eventOffers:
+  url: https://www.asdeporte.com/evento/5k-10k-club-deportivo-el-fe-nix-2027-inv/datos-del-evento
+eventOrganizer:
+  name: Club Deportivo El Fénix
 ---
 
 ## A first edition on Valentine's Sunday
 
-The date is Sunday, February 14, 2027. This is the first edition of the Carrera Club Deportivo El Fénix, so it has no earlier results, course records or past finisher photos to look at. Runners choose between two distances, 5K and 10K, and both share the same start and finish.
+Both distances start at 7am on Sunday, February 14, 2027. This is the first edition of the Carrera Club Deportivo El Fénix, so it has no earlier results, course records or past finisher photos to look at. Runners choose between two distances, 5K and 10K, and both share the same start and finish.
 
-February 14 is the Día del Amor y la Amistad in Mexico, a day for friends as much as for couples. That makes a morning race and a long breakfast afterwards an easy plan for a group. Registration, start times and race-kit details belong to the organiser, Club Deportivo El Fénix. The organiser sets the prices too.
+February 14 is the Día del Amor y la Amistad in Mexico, a day for friends as much as for couples. That makes a morning race and a long breakfast afterwards an easy plan for a group. Asdeporte handles online registration for the organiser, Club Deportivo El Fénix. Race-kit collection is beneath Monterrey City Hall, at Zaragoza and Ocampo, on Saturday, February 13, from 10am to 5pm. Runners need a printed or digital registration confirmation and a copy of their ID.
 
 ## Plaza Zaragoza and the Vía Deportiva
 

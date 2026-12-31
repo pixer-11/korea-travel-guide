@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: dubai-dubai-tennis-championships-wta
-srcHash: 'ab471deb6d53'
+srcHash: 'c35f17b094ca'
 title: 'Dubai Tennis Championships (WTA): fechas, entradas y sede (Dubái)'
 description: Las fechas del Dubai Tennis Championships (WTA) son del 14 al 20 de febrero de 2027. La sede es el Dubai Duty Free Tennis Stadium, en Al Garhoud (Dubái), y tanto las entradas como el orden de juego se publican en dubaidutyfreetennischampionships.com.
 quickAnswer: Las fechas del Dubai Tennis Championships (WTA) son del 14 al 20 de febrero de 2027. La sede es el Dubai Duty Free Tennis Stadium, en Al Garhoud (Dubái), y tanto las entradas como el orden de juego se publican en dubaidutyfreetennischampionships.com. Se trata de la semana femenina, de categoría WTA 1000, de los Dubai Duty Free Tennis Championships, cuyo cuadro reúne a grandes figuras internacionales, entre ellas varias estrellas de Asia oriental. El estadio queda muy cerca del Aeropuerto Internacional de Dubái, y la mayoría de los aficionados llega en taxi.
 faq:
   - q: ¿Cuándo es el Dubai Tennis Championships (WTA) en 2027?
-    a: La semana femenina WTA 1000 de los Dubai Duty Free Tennis Championships abarca del 14 al 20 de febrero de 2027, y la final es el 20 de febrero. Por tradición, el torneo masculino ATP se disputa en la misma sede justo a continuación.
+    a: Las fechas del cuadro principal del WTA 1000 son del 14 al 20 de febrero de 2027, con las finales el 20 de febrero. La fase previa femenina es el 12 y el 13 de febrero y para asistir se necesita un pase de día que se obtiene mediante registro. El inicio de la fase previa masculina en la misma sede es el 20 de febrero por la mañana.
   - q: ¿Dónde se juega el torneo y cómo se llega?
     a: La sede es el Dubai Duty Free Tennis Stadium, situado en el Aviation Club de Al Garhoud, junto al Irish Village y muy cerca del Aeropuerto Internacional de Dubái. La mayoría de los aficionados va en taxi o en coche de aplicación y pide que lo lleven al Aviation Club o al Irish Village. En la web del torneo figura la ruta en transporte público.
   - q: ¿Dónde se publican las entradas y el orden de juego?
@@ -20,17 +20,17 @@ faq:
 
 ## Una semana de tenis femenino en Garhoud
 
-Aquí el tenis se vive de cerca. El Dubai Duty Free Tennis Stadium es un recinto recogido, mucho más pequeño que cualquier pista central de un Grand Slam, de modo que incluso desde las filas más altas la línea de fondo parece estar al alcance de la mano. Se oye el golpe de la pelota en el cordaje y el chirrido de las zapatillas sobre la pista dura.
+Aquí el tenis se vive de cerca. El Dubai Duty Free Tennis Stadium es un recinto recogido, mucho más pequeño que cualquier pista central de un Grand Slam, de modo que incluso desde las filas más altas la línea de fondo parece estar al alcance de la mano. La grada superior (Upper Grandstand) no dispone de ascensor ni de acceso sin escalones. Se oye el golpe de la pelota en el cordaje y el chirrido de las zapatillas sobre la pista dura.
 
 La prueba femenina corresponde a la semana WTA 1000 de los Dubai Duty Free Tennis Championships. La organiza Dubai Duty Free, la cadena de tiendas del aeropuerto, cuyo nombre aparece en el torneo, en el estadio y en los marcadores. Desde comienzos de la década de 2000 se juega aquí tenis femenino, y en todo este tiempo el palmarés ha ido sumando campeonas de Grand Slam. El cuadro atrae a las mejores jugadoras internacionales, entre ellas varias estrellas de Asia oriental.
 
 ## Así se organiza la semana de 2027
 
-Las fechas de esta edición son del 14 al 20 de febrero de 2027. El programa ocupa siete días y la final es el 20 de febrero. A lo largo de la semana femenina, el cuadro principal pasa de un plantel completo a una única campeona.
+El cuadro principal ocupa siete días, del 14 al 20 de febrero de 2027, con las sesiones de las finales previstas provisionalmente para las 16:30 y las 19:00 del 20 de febrero. La fase previa es el 12 y el 13 de febrero a las 10:00 y para asistir se necesita un pase de día que se obtiene mediante registro. A lo largo de la semana femenina, el cuadro principal pasa de un plantel completo a una única campeona.
 
-Los primeros días son los de mayor actividad en pista. Varios partidos se disputan a la vez en la pista central y en las pistas exteriores, más pequeñas, por lo que es posible pasear de una a otra. A partir de los cuartos de final, todo se juega en la pista del estadio, y el ambiente se vuelve más intenso a medida que las gradas se llenan para los pocos partidos que quedan.
+Los primeros días son los de mayor actividad en pista. Varios partidos se disputan a la vez en la pista central y en las pistas exteriores, más pequeñas. La entrada de la pista 1 no incluye el acceso a la pista central. El 18 de febrero, día de los cuartos de final, el acceso a la pista 1 es gratuito hasta completar el aforo. El ambiente se vuelve más intenso a medida que las gradas se llenan para los pocos partidos que quedan.
 
-El torneo masculino ATP comparte sede y, por tradición, empieza justo cuando termina la semana femenina. A quien le interesen ambos circuitos le conviene tener en cuenta las fechas siguientes. La organización publica el calendario completo, la información sobre la sede y los enlaces de venta de entradas en dubaidutyfreetennischampionships.com.
+El torneo masculino ATP comparte sede y el inicio de su fase previa coincide con la mañana de las finales femeninas. Para quien quiera ver ambos circuitos, la fecha en que coinciden es el 20 de febrero. La organización publica el calendario completo, la información sobre la sede y los enlaces de venta de entradas en dubaidutyfreetennischampionships.com.
 
 ## El estadio junto al Irish Village
 
@@ -68,12 +68,12 @@ El tenis exige al público unas reglas estrictas, y en un estadio tan pequeño c
 - **Vestirse para dos temperaturas.** En febrero, las tardes de Dubái suelen rondar los 24 °C con un sol intenso. Por la noche pueden bajar hasta unos 15 °C, y en el estadio, que es descubierto, se nota el fresco después del anochecer.
 - **Llevar protección solar en las sesiones diurnas.** Algunas gradas reciben sol directo durante buena parte de la tarde.
 
-Las entradas se emiten a través de la web oficial y los aficionados suelen llevarlas en el móvil. En todo Dubái lo habitual es pagar con tarjeta o con el móvil, también en los puestos de comida del recinto. La propina es costumbre, aunque moderada: en un restaurante con servicio de mesa se suele dejar alrededor de un diez por ciento, y en el taxi es normal redondear la tarifa.
+Las entradas para móvil o en formato PDF se canjean por una pulsera en la puerta del estadio. En todo Dubái lo habitual es pagar con tarjeta o con el móvil, también en los puestos de comida del recinto. La propina es costumbre, aunque moderada: en un restaurante con servicio de mesa se suele dejar alrededor de un diez por ciento, y en el taxi es normal redondear la tarifa.
 
 ## Entradas y calendario
 
 Dubai Duty Free vende las entradas de la semana femenina en dubaidutyfreetennischampionships.com, donde también figuran la estructura de las sesiones, el orden de juego diario y la información para el visitante. Los precios varían según la sesión y la localidad, y aparecen publicados junto a cada sesión.
 
-Las primeras rondas son las que más tenis ofrecen por el tiempo invertido: se puede ver un partido en la pista del estadio y luego salir a una pista lateral para seguir a una cabeza de serie. Las jornadas de semifinales y final tienen menos partidos, pero nombres más destacados, y son las que suelen elegir los habituales cuando solo pueden acudir una vez.
+Las primeras rondas son las que más tenis ofrecen por el tiempo invertido: se puede ver un partido en la pista del estadio y luego salir a una pista lateral. La entrada de la pista 1 por sí sola no da acceso a la pista del estadio. Las jornadas de semifinales y final tienen menos partidos, pero nombres más destacados, y son las que suelen elegir los habituales cuando solo pueden acudir una vez.
 
 Una sesión de día completa, con una pausa en el Irish Village entre partidos, ocupa cómodamente entre media jornada y una jornada entera. Muchos visitantes la combinan con una mañana junto a la ría o en Deira, y la ubicación de Garhoud hace que el trayecto entre ambos puntos sea corto.

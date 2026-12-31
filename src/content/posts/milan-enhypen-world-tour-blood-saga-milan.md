@@ -35,7 +35,7 @@ faq:
   - q: Where is the Unipol Dome and how do I get there?
     a: It is in Santa Giulia in southeast Milan. Take the yellow M3 to Rogoredo FS and change there for the event shuttle.
   - q: Where are tickets sold?
-    a: Through the tour's official ticketing and the venue's channels. Prices appear there, not in resale posts on social media.
+    a: Through the tour's official ticketing and the venue's channels. Tickets carry a name, and entry needs valid ID that matches it. Prices appear there, not in resale posts on social media.
   - q: What should I expect at the show?
     a: An arena K-pop production built on ENHYPEN's vampire storyline, with synchronised choreography, fanchants and a crowd of lightsticks. Fans also swap free photocards and stickers outside the venue.
   - q: Where do concertgoers usually stay?
@@ -45,7 +45,7 @@ draft: false
 eventOrganizer:
   name: D'Alessandro e Galli
   url: https://dalessandroegalli.com/events/34470/enhypen/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One night in Santa Giulia
@@ -76,8 +76,8 @@ From Milano Centrale, take the yellow M3 toward San Donato to Rogoredo FS.
 Wednesday shows mean commuters and fans share the same trains. For a direct ride from Rogoredo FS, stay near an M3 stop.
 
 - **Fares:** Milan's ATM gates take contactless bank cards. If you use a ticket, plan for the return trip from Rogoredo FS.
-- **Queues:** fans holding standing tickets usually gather outside the doors for hours before opening. Seated ticket holders tend to arrive closer to doors.
-- **Merch:** the official merchandise stand usually draws its longest lines before the show. Lightsticks and tour goods sell out size by size.
+- **Queues:** fans holding standing tickets usually gather outside the doors for hours before opening. Seated ticket holders tend to arrive closer to doors. Large bags and rucksacks are not allowed inside.
+- **Merch:** the official merchandise stand usually draws its longest lines before the show. Lightsticks and tour goods can sell out.
 - **Fan culture:** ENGENE fans swap freebies (photocards, stickers, small printed items) outside the arena. It is a gift culture: people offer, and nobody sells.
 - **Going home:** after the encore, head to Milano Rogoredo for the metro or a train. The M3 runs back to Centrale via Duomo.
 - **Language:** staff speak Italian first. "Uscita" (exit) and "biglietto" (ticket) cover most signs.

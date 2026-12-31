@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: sydney-katseye-sydney
-srcHash: 'a9f012af8ef2'
+srcHash: '4650819e9f9d'
 title: 'KATSEYE en Sídney: fechas, entradas y recinto'
 description: KATSEYE ofrece dos conciertos en Sídney (Australia), el 28 de febrero y el 1 de marzo de 2027, en el Afterpay Arena.
-quickAnswer: KATSEYE ofrece dos conciertos en Sídney (Australia), el 28 de febrero y el 1 de marzo de 2027, en el Afterpay Arena. Ambas noches forman parte de la gira mundial del grupo femenino. Las entradas y la información del recinto se gestionan a través del pabellón y de los canales oficiales de la gira, que también publican los horarios de los conciertos.
+quickAnswer: KATSEYE ofrece dos conciertos en Sídney (Australia), el 28 de febrero y el 1 de marzo de 2027, en el Afterpay Arena. Ambas noches forman parte de la gira mundial del grupo femenino. Ticketek es el único vendedor de entradas autorizado por el pabellón y ambos conciertos son a las 20:00.
 faq:
   - q: ¿Qué fechas tiene KATSEYE en Sídney?
-    a: Las fechas son el 28 de febrero y el 1 de marzo de 2027, un domingo y un lunes. Los dos conciertos forman parte de la gira mundial de KATSEYE y tienen lugar en el Afterpay Arena.
+    a: Las fechas son el 28 de febrero y el 1 de marzo de 2027, un domingo y un lunes. Los dos conciertos forman parte de la gira mundial de KATSEYE y son en el Afterpay Arena. Ambos son a las 20:00.
   - q: ¿Dónde se venden las entradas?
-    a: El recinto y los canales oficiales de la gira son quienes publican las entradas y los horarios. Por lo general, las entradas son digitales y están vinculadas a la cuenta del comprador, de modo que la reventa no oficial supone un riesgo real.
+    a: Ticketek es el único vendedor de entradas autorizado por el Afterpay Arena. Los menores de 16 años deben ir acompañados de un adulto. Por lo general, las entradas son digitales y están vinculadas a la cuenta del comprador, de modo que la reventa no oficial supone un riesgo real.
   - q: ¿Cómo llega el público al concierto?
     a: 'La mayoría de los seguidores recurre al transporte público de Sídney. En trenes, autobuses y tranvías se puede pagar con tarjeta sin contacto o con el móvil a través del sistema Opal: basta con validar al subir y al bajar. Tras los grandes eventos suele haber servicios de refuerzo.'
   - q: ¿Qué conviene llevar?
-    a: Lo habitual es llevar el móvil con la entrada cargada, un bolso pequeño que cumpla las normas de tamaño del recinto y la barra luminosa del grupo. Con el calor de finales del verano, muchos también llevan una botella de agua reutilizable, siempre que esté permitida.
+    a: Lo habitual es llevar el móvil con la entrada cargada, un bolso de 30 × 20 cm como máximo y la barra luminosa del grupo. Con el calor de finales del verano, muchos también llevan una botella de agua reutilizable, siempre que esté permitida. Las mochilas están prohibidas sea cual sea su tamaño.
   - q: ¿Qué noche resulta más cómoda para quienes viajan?
     a: Los seguidores de otros estados y del extranjero suelen elegir el domingo 28 de febrero para poder volver a casa el lunes. El concierto del 1 de marzo cae en día laborable.
 ---
@@ -38,13 +38,14 @@ La gira no da a conocer el repertorio de antemano. Los seguidores suelen dar por
 
 ## Entradas y acceso
 
-El recinto y los canales oficiales de la gira publican las entradas y los horarios de los conciertos. Comprar en reventa fuera de la plataforma oficial implica el riesgo habitual de recibir entradas no válidas o duplicadas. En Australia, lo normal es que las entradas sean digitales, se guarden en una aplicación y queden vinculadas a la cuenta del comprador.
+Ticketek es el único vendedor de entradas autorizado por el pabellón. Ambos conciertos son a las 20:00. Quienes tengan 15 años o menos deben ir acompañados de un adulto. Comprar en reventa fuera de la plataforma oficial implica el riesgo habitual de recibir entradas no válidas o duplicadas. En Australia, lo normal es que las entradas sean digitales, se guarden en una aplicación y queden vinculadas a la cuenta del comprador.
 
 Los conciertos en pabellones de Sídney siguen una pauta conocida:
 
 - Las puertas se abren con bastante antelación respecto al primer artista, y en ese momento empiezan a formarse las colas para comprar artículos oficiales
-- En la entrada se aplican normas sobre el tamaño de los bolsos, y a menudo no se admiten los grandes
+- Se prohíben las mochilas de cualquier tamaño y los bolsos de más de 30 × 20 cm
 - La pista y las gradas con asiento tienen accesos distintos
+- Una vez que sales del pabellón, no puedes volver a entrar
 
 En cuanto al transporte, los trenes, autobuses y tranvías de Sídney aceptan tarjetas sin contacto y pagos con el móvil a través del sistema Opal. Basta con validar al subir y al bajar. Tras los grandes eventos suele haber servicios de refuerzo, y a los pocos minutos del bis ya se forman colas en los andenes.
 

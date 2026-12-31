@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gangneung-gyeongpo-beach
-srcHash: '6c72c1c9e471'
+srcHash: '85ffed78904f'
 title: 'Playa de Gyeongpo: Guía de viaje de Gangneung'
 description: La playa de Gyeongpo (Gyeongpo Beach) es el tramo de arena insignia de Gangneung en la costa este de Corea del Sur, una playa ancha y de suave pendiente respaldada por un pinar y bordeada de cafés, restaurantes de mariscos y hoteles.
 quickAnswer: La playa de Gyeongpo (Gyeongpo Beach) es el tramo de arena insignia de Gangneung en la costa este de Corea del Sur, una playa ancha y de suave pendiente respaldada por un pinar y bordeada de cafés, restaurantes de mariscos y hoteles. Es más concurrida de finales de junio a agosto, pero merece la pena visitarla durante todo el año por sus vistas del amanecer, la ruta circular junto al lago Gyeongpo (Gyeongpo Lake) y un grupo de museos y cafés cercanos. Calcula entre 2 y 3 horas para la playa y el lago, o medio día si le sumas los cafés de la calle del café y Ojukheon.
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-La playa de Gyeongpo (Gyeongpo Beach) es la playa más conocida de la provincia de Gangwon-do, y no es casualidad: unos 6 kilómetros de arena ancha y firme orientada directamente al este, respaldada por un denso bosque de pinos (el pinar de Gyeongpo, Gyeongpo Pine Grove) que le da sombra y protección contra el viento, algo que la mayoría de los pueblos costeros de Corea no tiene.
+La playa de Gyeongpo (Gyeongpo Beach) es la playa más conocida de la provincia de Gangwon-do, y no es casualidad. Su amplia franja de arena firme se extiende a lo largo de 1,8 kilómetros y mira directamente al este. A sus espaldas, el denso pinar de Gyeongpo (Gyeongpo Pine Grove) ofrece a la costa sombra y protección contra el viento, algo que falta en la mayoría de los pueblos costeros de Corea.
 
-Tiene una calificación de 4.4 con más de 8,000 reseñas, y es uno de los lugares más fiables de la costa este para ver el amanecer, ya que la playa mira a mar abierto sin ningún cabo que bloquee el horizonte. Los locales también acuden por el lago Gyeongpo (Gyeongpo Lake) contiguo, una laguna tierra adentro separada del mar por una fina franja de dunas y pinos, una rara combinación de paisaje lacustre y marino a poca distancia a pie el uno del otro.
+Es uno de los lugares más fiables de la costa este para ver el amanecer, ya que la playa mira a mar abierto sin ningún cabo que bloquee el horizonte. Los locales también acuden por el lago Gyeongpo (Gyeongpo Lake) contiguo, una laguna tierra adentro separada del mar por una fina franja de dunas y pinos, una rara combinación de paisaje lacustre y marino a poca distancia a pie el uno del otro.
 
 ## Cómo llegar
 
-La playa de Gyeongpo se encuentra en Gangmun-dong, en el extremo norte de la ciudad de Gangneung, a unos 6-7 km de la estación de KTX de Gangneung. La línea Gyeonggang del KTX conecta Gangneung directamente con Seúl (Cheongnyangni o la estación de Seúl) en aproximadamente 1 hora y 50 minutos, lo que hace factible una excursión de un día o de una noche desde la capital.
+La playa de Gyeongpo se extiende por Gangmun-dong y Anhyeon-dong, a unos seis kilómetros al norte del centro de Gangneung. La línea Gyeonggang del KTX conecta Gangneung directamente con Seúl (Cheongnyangni o la estación de Seúl) en aproximadamente 1 hora y 50 minutos, lo que hace factible una excursión de un día o de una noche desde la capital.
 
 Desde la estación de Gangneung o la terminal de autobuses interurbanos, los autobuses urbanos (busca rutas señalizadas hacia Gyeongpo/Gangmun, como la serie 300 o los autobuses 202/300) van a Gyeongpo cada 15-20 minutos aproximadamente y tardan unos 20-25 minutos; un taxi cubre la misma distancia en unos 15 minutos. Si conduces, hay estacionamiento pavimentado a lo largo de la vía frente a la playa, aunque se llena rápido los fines de semana de verano.
 
@@ -35,7 +35,7 @@ Desde la estación de Gangneung o la terminal de autobuses interurbanos, los aut
 - **Camina por el paseo entablado del pinar**: Un sendero de madera atraviesa el pinar de Gyeongpo (Gyeongpo Pine Grove) entre el área de estacionamiento y la arena, con sombra y perfecto para un paseo tranquilo incluso en las horas de más calor.
 - **Recorre el lago Gyeongpo**: Un camino plano y pavimentado de unos 4 km rodea el lago, popular entre ciclistas y caminantes; pasa junto a estanques de loto, un pequeño jardín botánico y el pabellón Gyeongpodae (Gyeongpodae Pavilion), un pabellón de la era Joseon en una colina con vistas al lago, celebrado desde hace mucho tiempo en la poesía coreana por sus vistas del reflejo de la luna.
 - **Casa Ojukheon**: A poca distancia del lago, este conjunto de hanok conservado es el lugar de nacimiento de Yi I (Yulgok), uno de los eruditos confucianos más influyentes de Corea, y de su madre Sin Saimdang, reconocida pintora y calígrafa; vale la pena dedicarle 30-45 minutos si te interesa la historia de la dinastía Joseon.
-- **Calle del café de Gangneung (Anmok)**: Un poco más al sur, siguiendo la costa, la "calle del café" de la playa de Anmok (Anmok Beach) tiene decenas de tostadurías y cafés independientes con asientos con vista al mar; Gangneung se ha promocionado como capital del café, y esta zona (a 10-15 minutos en coche o autobús desde Gyeongpo) es la razón.
+- **Calle del café de Gangneung (Anmok)**: Un poco más al sur, siguiendo la costa, la calle del café de la playa de Anmok (Anmok Beach) reúne decenas de tostadurías y cafeterías independientes con mesas con vista al mar. Esta calle está a 10–15 minutos en coche o autobús desde Gyeongpo y es la razón por la que Gangneung se autodenomina capital del café.
 - **Mariscos y comida local**: Las calles detrás de la playa están llenas de restaurantes que sirven pescado a la parrilla, *hoe* (pescado crudo) y *makguksu* (fideos fríos de trigo sarraceno), una especialidad de Gangwon que vale la pena probar.
 - **Nadar o simplemente meter los pies**: El agua es poco profunda hasta bastante lejos de la orilla, lo que la hace manejable para familias, aunque la vigilancia de salvavidas generalmente se limita a la temporada oficial de verano.
 

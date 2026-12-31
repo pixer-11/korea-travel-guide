@@ -1,6 +1,6 @@
 ---
 title: 'Baguio Botanical Garden: Travel Guide (4.5★)'
-description: Baguio Botanical Garden is a free, open-air park on Leonard Wood Road, best known for its pine-shaded paths, Cordillera-style native huts, and flower gardens. 4.5★ (8,478 reviews). What visitors say, hours, and tips.
+description: Baguio Botanical Garden is an open-air park on Leonard Wood Road, best known for its pine-shaded paths, Cordillera-style native huts, and flower gardens. 4.5★ (8,478 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Baguio
 category: attraction
@@ -61,31 +61,21 @@ place:
 tags:
   - baguio
   - park
-quickAnswer: Baguio Botanical Garden is a free, open-air park on Leonard Wood Road, best known for its pine-shaded paths, Cordillera-style native huts, and flower gardens. It's open daily 6am–6pm and gets busy fast. Go on a weekday, or before 8am on weekends, to have the paths to yourself.
+quickAnswer: Baguio Botanical Garden is an open-air park on Leonard Wood Road, best known for its pine-shaded paths, Cordillera-style native huts, and flower gardens. It's open daily 6am–6pm and gets busy fast. Go on a weekday, or before 8am on weekends, to have the paths to yourself.
 faq:
   - q: How much does it cost to enter Baguio Botanical Garden?
-    a: >-
-      There's no official admission fee, though donation boxes and small charges
-      for photo props or vendor stalls are common inside.
+    a: There is an entrance fee, with different rates for Baguio City residents and visitors from elsewhere. Some visitors are exempt.
   - q: What are the opening hours?
-    a: >-
-      The garden is open daily from 6:00 AM to 6:00 PM, with no weekly closing
-      day.
+    a: The garden is open daily from 6:00 AM to 6:00 PM, with no weekly closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm throughout the day. On weekends, arrive between 7am and
-      8am — crowds build quickly from 9am to 5pm.
+    a: Weekdays are calm throughout the day. On weekends, arrive between 7am and 8am — crowds build quickly from 9am to 5pm.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour walking the full loop, including
-      the native huts and upper pine paths.
+    a: Most visitors spend 45 minutes to an hour walking the full loop, including the native huts and upper pine paths.
   - q: What's nearby?
-    a: >-
-      Wright Park and the Mansion House gate are both a short walk downhill,
-      making an easy combined half-day visit.
+    a: Wright Park and the Mansion House gate are both a short walk downhill, making an easy combined half-day visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -97,7 +87,7 @@ Locals call it Igorot Garden as often as its official name, a nod to the cluster
 
 The garden sits on Leonard Wood Road, a short jeepney or taxi ride from central Baguio. Most visitors combine it with nearby Wright Park, just a few minutes' walk downhill, and the Mansion House gate.
 
-If you're coming from Session Road or Burnham Park, a taxi takes about 10–15 minutes depending on traffic. Jeepneys marked "Mines View" or "Loakan" pass close by. Ask the driver to drop you at the botanical garden gate. There's no admission fee, though small donation boxes sometimes appear near the huts.
+If you're coming from Session Road or Burnham Park, a taxi takes about 10–15 minutes depending on traffic. Jeepneys marked "Mines View" or "Loakan" pass close by. Ask the driver to drop you at the botanical garden gate. Small donation boxes sometimes appear near the huts.
 
 ## What to see and do
 
@@ -114,7 +104,7 @@ Wear shoes with grip. The stone paths get slick after Baguio's frequent afternoo
 
 The garden is open every day from 6am to 6pm, so early mornings are your best window before tour groups arrive. Weekdays stay relatively calm from opening to close.
 
-Weekends are a different story. Crowds build fast before 8am and stay heavy through the late afternoon, when families and day-trippers pack the main paths and hut area. If you want the quiet version of the garden on a Saturday or Sunday, arrive right at 7am. You'll have barely an hour before it fills in.
+Weekends are a different story. Crowds build fast from 9am and stay heavy through the late afternoon, when families and day-trippers pack the main paths and hut area. If you want the quiet version of the garden on a Saturday or Sunday, arrive right at 7am. You'll have time to walk the full loop before the 9am rush.
 
 Baguio's cool climate means midday visits are comfortable even in the dry season, but bring a light jacket for early mornings, when temperatures can dip into the mid-teens Celsius.
 
@@ -123,7 +113,7 @@ Baguio's cool climate means midday visits are comfortable even in the dry season
 This is a very popular stop on the Baguio circuit, not a hidden find, so plan around the crowds rather than expecting to avoid them entirely.
 
 - **Time it right**: weekdays are calm start to finish; on weekends, come between 7 and 8am before the 9am rush
-- **Pay as you go**: entry is free, but vendors and hut photo-ops often ask small cash amounts. Keep loose bills and coins handy
+- **Carry some cash** for vendors and hut photo-ops. Keep loose bills and coins handy
 - **Skip the group-tour pace**: many visitors arrive by van in large tour groups and move quickly through the huts; hang back and you'll get the paths to yourself
 - **Don't just photograph the huts and leave**: the upper pine paths, past the main flower beds, are where the garden feels genuinely peaceful
 - **Combine your trip**: pair it with a walk down to Wright Park or a stop at Mansion House, both a few minutes away on foot, so you're not making a special trip just for the garden

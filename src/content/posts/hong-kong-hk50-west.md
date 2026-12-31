@@ -28,9 +28,9 @@ tags:
 quickAnswer: HK50 West is a trail race at Shing Mun Reservoir in the New Territories, Hong Kong, on Saturday, February 20, 2027, with 54km, 25km and 11km distances. Action Asia Events organises it, and entries and the race schedule are on actionasiaevents.com.
 faq:
   - q: When is HK50 West 2027?
-    a: The race date is Saturday, February 20, 2027. Start and finish are at Shing Mun Reservoir in the New Territories.
+    a: The race date is Saturday, February 20, 2027. Start and finish are at Shing Mun Reservoir in the New Territories. The two longer races start at 6:30am and the 11km race at 7am.
   - q: What distances are offered?
-    a: 'There are three: 54km, 25km and 11km. Course details and entry are on the organiser''s site, actionasiaevents.com.'
+    a: Runners must be at least 18 on race day for the 54km and 25km races. For the 11km race, runners under 16 must be accompanied by an adult aged 18 or over. Course details and entry are on the organiser's site, actionasiaevents.com.
   - q: How do people get to Shing Mun Reservoir?
     a: Most take the MTR to Tsuen Wan, the end of the Tsuen Wan Line. From there they go up to the reservoir by green minibus or taxi. Parking at the reservoir is limited.
   - q: What is the weather like in February?
@@ -39,6 +39,7 @@ faq:
     a: There are the paperbark trees along the reservoir and the 1930s Jubilee dam. Above the dam are the Second World War tunnels of the Shing Mun Redoubt. Needle Hill and Tai Mo Shan rise nearby.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A start line beside a 1930s dam
@@ -57,7 +58,7 @@ The programme offers three distances:
 - **25km**, the middle option for runners with some trail experience
 - **11km**, the shortest course and the usual first step into trail racing
 
-The start and finish for all three is Shing Mun Reservoir. Registration, the race-day schedule and the course details are on actionasiaevents.com, on the page for the 2027 edition.
+All three races start and finish at Shing Mun Reservoir. The two longer races start at 6:30am and the 11km race at 7am. Registration, the race-day schedule and the course details are on actionasiaevents.com, on the page for the 2027 edition.
 
 ## Shing Mun Reservoir as race base
 
@@ -89,6 +90,6 @@ The trails stay open to the public on race day, so runners share them with weeke
 
 February is cool in Hong Kong. Lowland daytime temperatures usually sit around 15–19°C (59–66°F), and it is noticeably colder and windier on the high ground. Mornings can bring low cloud and drizzle that soak the rock steps and roots.
 
-Runners on the longer courses usually carry a light windproof layer. Supporters waiting by the water bring something warm to wear while they wait for finishers.
+Runners must bring their own refillable flasks or hydration system with a capacity of at least one litre. Runners on the longer courses usually carry a light windproof layer. Supporters waiting by the water bring something warm to wear while they wait for finishers.
 
 After the finish, most people head back down to Tsuen Wan. The streets around the MTR station are full of cha chaan teng cafés and noodle shops, and they fill up at weekends with hikers coming off the hills. Tsuen Wan's waterfront promenade is a flat walk for tired legs before the train home.

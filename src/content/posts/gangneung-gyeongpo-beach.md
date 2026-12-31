@@ -78,25 +78,25 @@ faq:
       drive or bus ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-Gyeongpo Beach is the best-known beach in Gangwon-do for good reason: roughly 6 kilometers of wide, firm sand facing due east, backed by a dense pine forest (the Gyeongpo Pine Grove) that gives the shoreline shade and a windbreak most Korean beach towns lack. It's rated 4.4 by over 8,000 reviewers, and it's one of the more reliable spots on the east coast to watch a sunrise, since the beach faces open water with no headland blocking the horizon.
+Gyeongpo Beach is the best-known beach in Gangwon-do for good reason. Its 1.8 kilometers of wide, firm sand face due east, backed by the dense Gyeongpo Pine Grove that gives the shoreline shade and a windbreak most Korean beach towns lack. It's one of the more reliable spots on the east coast to watch a sunrise, since the beach faces open water with no headland blocking the horizon.
 
 Locals also come for the adjoining Gyeongpo Lake, a lagoon just inland separated from the sea by a thin strip of dunes and pines, a rare pairing of lake and ocean scenery within walking distance of each other.
 
 ## Getting there
 
-Gyeongpo Beach sits in Gangmun-dong, on the northern edge of Gangneung city, about 6-7 km from Gangneung KTX Station. The KTX Gyeonggang Line connects Gangneung directly to Seoul (Cheongnyangni or Seoul Station) in roughly 1 hour 50 minutes, making this a realistic day trip or overnight from the capital. From Gangneung Station or the Intercity Bus Terminal, city buses (look for routes signed toward Gyeongpo/Gangmun, such as 300-series or 202/300 buses) run to Gyeongpo roughly every 15-20 minutes and take about 20-25 minutes; a taxi covers the same distance in around 15 minutes. If driving, there's paved parking along the beachfront road, though it fills up fast on summer weekends.
+Gyeongpo Beach stretches across Gangmun-dong and Anhyeon-dong, about six kilometers north of central Gangneung. The KTX Gyeonggang Line connects Gangneung directly to Seoul (Cheongnyangni or Seoul Station) in roughly 1 hour 50 minutes, making this a realistic day trip or overnight from the capital. From Gangneung Station or the Intercity Bus Terminal, city buses (look for routes signed toward Gyeongpo/Gangmun, such as 300-series or 202/300 buses) run to Gyeongpo roughly every 15-20 minutes and take about 20-25 minutes; a taxi covers the same distance in around 15 minutes. If driving, there's paved parking along the beachfront road, though it fills up fast on summer weekends.
 
 ## What to see and do
 
 - **Walk the pine grove boardwalk**: A wooden path runs through the Gyeongpo Pine Grove between the parking area and the sand, shaded and good for a slow stroll even in midday heat.
 - **Circle Gyeongpo Lake**: A flat, paved path of about 4 km rings the lake, popular with cyclists and walkers; it passes lotus ponds, a small botanical garden, and Gyeongpodae Pavilion, a Joseon-era pavilion on a hill overlooking the lake, long celebrated in Korean poetry for its reflected-moon views.
 - **Ojukheon House**: A short distance from the lake, this preserved hanok complex is the birthplace of Yi I (Yulgok), one of Korea's most influential Confucian scholars, and his mother Sin Saimdang, the noted painter and calligrapher, worth 30-45 minutes if you're interested in Joseon-dynasty history.
-- **Gangneung coffee street (Anmok)**: Just south along the coast, Anmok Beach's "coffee street" has dozens of independent roasteries and cafés with sea-view seating, Gangneung has branded itself a coffee capital, and this strip (a 10-15 minute drive or bus ride from Gyeongpo) is the reason.
+- **Gangneung coffee street (Anmok)**: Just south along the coast, Anmok Beach's coffee street has dozens of independent roasteries and cafés with sea-view seating. The strip is a 10–15 minute drive or bus ride from Gyeongpo and is the reason Gangneung calls itself a coffee capital.
 - **Seafood and local eats**: The streets behind the beach are packed with restaurants serving grilled fish, *hoe* (raw fish), and *makguksu* (cold buckwheat noodles), a Gangwon specialty worth seeking out.
 - **Swim or just wade**: The water is shallow for a good distance out, making it manageable for families, though lifeguard-patrolled swimming is generally limited to the official summer season.
 

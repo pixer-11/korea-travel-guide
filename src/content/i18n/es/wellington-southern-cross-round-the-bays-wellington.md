@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: wellington-southern-cross-round-the-bays-wellington
-srcHash: 'cd706157e7bf'
+srcHash: '8a08eda73859'
 title: 'Southern Cross Round the Bays Wellington: fechas, inscripciones y recorrido (Wellington)'
 description: La edición de 2027 de la Southern Cross Round the Bays Wellington corresponde al domingo 14 de febrero de 2027. Su recorrido de 8.4km parte de Waitangi Park, en el paseo marítimo de Wellington, y termina en Kilbirnie Park.
 quickAnswer: La edición de 2027 de la Southern Cross Round the Bays Wellington corresponde al domingo 14 de febrero de 2027. Su recorrido principal, de 8.4km, sale de Waitangi Park, en el paseo marítimo de Wellington, y llega a Kilbirnie Park. Existe además la opción de media maratón. La organización corre a cargo de Stuff Limited, que publica las inscripciones y el horario de la jornada en roundthebays.co.nz.
 faq:
   - q: ¿Qué día es la Southern Cross Round the Bays Wellington 2027?
-    a: La fecha es el domingo 14 de febrero de 2027. En roundthebays.co.nz figuran los horarios de salida de cada categoría.
+    a: La fecha es el domingo 14 de febrero de 2027. La salida de la media maratón es a las 7:45 y la de la prueba de 8.4km, a las 9:00. Los participantes de la media maratón deben llegar a más tardar a las 7:15 y todos los de la prueba de 8.4km deben estar en la línea de salida a más tardar a las 8:15.
   - q: ¿Dónde están la salida y la meta?
     a: El recorrido de 8.4km sale de Waitangi Park, junto al museo Te Papa, en pleno paseo marítimo de Wellington, y termina en Kilbirnie Park, en los barrios del este de la ciudad.
   - q: ¿Hay alguna distancia más larga que la de 8.4km?
-    a: 'Sí: también existe la opción de media maratón. Su información aparece en roundthebays.co.nz junto a la de la prueba de 8.4km.'
+    a: Sí, también existe la opción de media maratón para participantes de 16 años en adelante. Su información aparece en roundthebays.co.nz junto a la de la prueba de 8.4km.
   - q: ¿Se puede hacer caminando en lugar de corriendo?
     a: Sí. En el recorrido de 8.4km participan muchos caminantes y familias. Quienes caminan suelen ir por la izquierda para que los corredores más rápidos puedan adelantar.
   - q: ¿Cómo se vuelve desde Kilbirnie Park?
-    a: La mayoría de los participantes regresa al centro de Wellington en autobús o en taxi desde Kilbirnie. Tanto la estación de autobuses del barrio como sus comercios quedan a pocos minutos a pie del parque.
+    a: El horario de los autobuses de regreso es de 10:00 a 14:00, con destino a Courtenay Place y, previa solicitud, a la estación de tren de Wellington (Wellington Railway Station). Para subir es necesario presentar el dorsal. Tanto la estación de autobuses del barrio como sus comercios quedan a pocos minutos a pie del parque.
 ---
 
 ## Fecha y recorrido de 2027
@@ -24,13 +24,13 @@ La edición de 2027 corresponde al domingo 14 de febrero de 2027. Al coincidir c
 
 El recorrido principal tiene 8.4km. La salida está en Waitangi Park, una amplia zona verde del paseo marítimo situada junto al museo Te Papa, y la meta, en Kilbirnie Park, en los barrios del este. Entre ambos puntos, el trazado bordea las bahías siguiendo la orilla del puerto, con el perfil de la ciudad a la espalda y el monte Victoria (Mount Victoria) alzándose a la derecha.
 
-Para quien busque una distancia mayor existe la opción de media maratón. En la prueba de 8.4km se mezclan corredores aguerridos, aficionados que trotan a su ritmo, caminantes y familias con cochecitos de bebé. En la cola del pelotón nadie desentona.
+Para quien busque una distancia mayor existe la opción de media maratón. En la prueba de 8.4km se mezclan corredores aguerridos, aficionados que trotan a su ritmo, caminantes y familias con cochecitos de bebé. Quienes lleven un cochecito de bebé deben inscribirse en el grupo Walker. En la cola del pelotón nadie desentona.
 
 ## Inscripciones e información oficial
 
 La organización de la Round the Bays corre a cargo de Stuff Limited. En roundthebays.co.nz se publican las categorías, los horarios de salida de la jornada y la información de la media maratón, y es ahí también donde se formaliza la inscripción.
 
-Las cuotas y las distintas categorías figuran en esa misma web. Lo habitual es recoger el dorsal antes del día de la carrera; el procedimiento se explica en el sitio oficial. Los equipos de empresas y colegios aportan una parte importante de los participantes, de modo que muchos se inscriben a través de su lugar de trabajo.
+Las cuotas y las distintas categorías figuran en esa misma web. La recogida del dorsal es antes del día de la carrera en Public Trust Hall, en Lambton Quay, con el código QR del correo de confirmación. Los equipos de empresas y colegios aportan una parte importante de los participantes, de modo que muchos se inscriben a través de su lugar de trabajo.
 
 ## De la salida a la meta: de Waitangi Park a Kilbirnie Park
 

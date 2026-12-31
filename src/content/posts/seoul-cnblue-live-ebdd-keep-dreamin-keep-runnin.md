@@ -34,12 +34,12 @@ gallery:
 tags:
   - seoul
   - event
-quickAnswer: CNBLUE Live 'EBDD - KEEP DREAMIN', KEEP RUNNIN' is CNBLUE's 2027 Seoul concert at KSPO Dome in Olympic Park, Songpa-gu, on February 20 and 21, 2027, with tickets on Ticketlink (ticketlink.co.kr). Both nights are sold out, gone the moment general sale opened. Ticketlink handles any official ticket information, and the subway stop for the venue is Olympic Park Station on Line 5.
+quickAnswer: CNBLUE Live 'EBDD - KEEP DREAMIN', KEEP RUNNIN' is CNBLUE's 2027 Seoul concert at KSPO Dome in Olympic Park, Songpa-gu, on February 20 and 21, 2027, with tickets on Ticketlink (ticketlink.co.kr). The Saturday show is at 6pm and the Sunday show at 5pm. Ticketlink handles any official ticket information, and the subway stop for the venue is Olympic Park Station on Line 5.
 faq:
   - q: When and where is the CNBLUE 'KEEP DREAMIN', KEEP RUNNIN'' Seoul concert?
-    a: The Seoul dates are February 20 and 21, 2027, and the venue for both nights is KSPO Dome in Olympic Park, Songpa-gu.
+    a: The Seoul dates are February 20 and 21, 2027, and the venue for both nights is KSPO Dome in Olympic Park, Songpa-gu. The Saturday show is at 6pm and the Sunday show at 5pm.
   - q: Where are tickets sold?
-    a: Ticketlink (ticketlink.co.kr) is the official ticketing platform. Both nights sold out the moment general sale opened, so Ticketlink is the only official channel for any returned seats.
+    a: Ticketlink (ticketlink.co.kr) is the official ticketing platform. Ticketlink also handles any returned seats.
   - q: How do I get to KSPO Dome by subway?
     a: Olympic Park Station on Line 5 is the stop for Olympic Park, and KSPO Dome stands inside the park. Olympic Park's own site shows the routes from each nearby station.
   - q: What should I bring to the concert?
@@ -48,34 +48,35 @@ faq:
     a: Olympic Park itself has the Mongchontoseong fortress walls and the Hanseong Baekje Museum. Bangi-dong's restaurant alleys sit next to the park, and Jamsil, with Lotte World Tower and Seokchon Lake, is a short ride west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights for a band that plays its own instruments
 
 CNBLUE has never needed backing dancers. Since their 2010 debut with "I'm a Loner", the band has stood out on the K-pop circuit for doing something most acts don't: writing songs and playing guitar, bass and drums live on stage. Jung Yong-hwa, Kang Min-hyuk and Lee Jung-shin front a catalogue built on rock riffs and singalong choruses.
 
-This show is their first solo concert at KSPO Dome. For a band whose fans, BOICE, have filled smaller Seoul halls for more than a decade, the step up to one of the city's biggest indoor arenas is the headline. The full title is '2027 CNBLUE LIVE EBATWICON - KEEP DREAMIN', KEEP RUNNIN''.
+This show is their first solo concert at KSPO Dome. For a band whose fans, BOICE, have filled smaller Seoul halls for more than a decade, the step up to one of the city's biggest indoor arenas is the headline. The concert's official abbreviation is EBDD.
 
-## Dates, tickets and the sell-out
+## Dates and tickets
 
 The Seoul dates are February 20 and 21, 2027, and the venue for both nights is KSPO Dome. Ticketlink (ticketlink.co.kr) is the official ticketing platform, and it carries the seat maps and ticket details for the run.
 
-Both nights are sold out, gone the moment general sale opened. That leaves Ticketlink as the only official channel for any seats that come back. Resale through unofficial sites is a risk at Korean arenas, where tickets are often tied to the buyer's booking.
+The Saturday show is at 6pm and the Sunday show at 5pm. Ticketlink also handles any seats that come back. Resale through unofficial sites is a risk at Korean arenas, where tickets are often tied to the buyer's booking.
 
 - **Dates:** February 20 and 21, 2027
 - **Venue:** KSPO Dome, Olympic Park, Seoul
 - **Tickets:** ticketlink.co.kr
-- **Status:** sold out on general sale
+- **Start times:** 6pm on Saturday and 5pm on Sunday
 
 ## Inside KSPO Dome
 
-KSPO Dome sits inside Olympic Park in Songpa-gu, the green expanse built around the 1988 Seoul Olympics. The arena is a broad, low dome. Seating rises steeply on all sides of the floor, so even the upper tiers look down onto the stage instead of across at it.
+KSPO Dome sits inside Olympic Park in Songpa-gu, the green expanse built around the 1988 Seoul Olympics. The arena is a broad, low dome. Railings or production equipment may obstruct the view from some of the additional seats, and there are no refunds for these restrictions.
 
-It is one of the standard arenas for big K-pop and rock shows in Seoul. For a three-piece band, that bowl shape works well. The sound comes from one end, and the seated ring gives each section a clear view of the drum riser.
+It is one of the standard arenas for big K-pop and rock shows in Seoul. For a three-piece band, that bowl shape works well. The sound comes from one end, and some seats have restricted views.
 
 ## Reaching Olympic Park
 
-The settled subway stop is Olympic Park Station on Line 5, and from there you walk into the park itself. The arena sits among the park's paths and sculpture lawns. On concert nights, crowds carrying lightsticks show the way in.
+Take Line 5 to Olympic Park Station and walk into the park from there. The arena sits among the park's paths and sculpture lawns. On concert nights, crowds carrying lightsticks show the way in.
 
 Fans coming from the city centre usually take the subway rather than a taxi. Roads around the park clog after the final encore, and the station queues move faster than the traffic. Olympic Park's own site shows the routes from each nearby station.
 

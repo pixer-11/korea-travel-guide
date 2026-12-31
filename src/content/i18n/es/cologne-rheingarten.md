@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cologne-rheingarten
-srcHash: '523a49f5d4db'
+srcHash: '6c920063a1c1'
 title: 'Rheingarten: guía de viaje de Colonia (4.5★)'
-description: 'El Rheingarten es una franja de parque junto al río, en el Rheinpromenade del casco antiguo de Colonia (Altstadt), que se extiende a orillas del Rin entre el puente Hohenzollern y el barrio situado bajo Groß St. Martin. 4.5★ (8,242 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A orillas del Rin, en el Rheinpromenade del casco antiguo de Colonia (Altstadt), el Rheingarten es una franja de parque que va desde el puente Hohenzollern hasta el barrio antiguo que se extiende a los pies de Groß St. Martin. Está abierto las 24 horas y pasear por él es gratis. Los momentos más tranquilos son de 7am a 10am entre semana y de 7am a 9am los fines de semana. Si quiere encontrar sitio en el césped, procure no llegar un fin de semana entre las 11am y las 11pm.
+description: 'El Rheingarten es una franja de parque junto al río, en el Rheinpromenade del casco antiguo de Colonia (Altstadt), que se extiende a orillas del Rin entre el puente Hohenzollern y el puente de Deutz. 4.5★ (8,242 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: A orillas del Rin, en el Rheinpromenade del casco antiguo de Colonia (Altstadt), el Rheingarten es una franja de parque que va desde el puente Hohenzollern hasta el puente de Deutz. Está abierto las 24 horas y pasear por él es gratis. Los momentos más tranquilos son de 7am a 10am entre semana y de 7am a 9am los fines de semana. Si quiere encontrar sitio en el césped, procure no llegar un fin de semana entre las 11am y las 11pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Rheingarten?
     a: A primera hora de la mañana. Hay más calma de 7am a 10am entre semana y de 7am a 9am los fines de semana. La franja de mayor afluencia va de las 11am a las 11pm los fines de semana, así que conviene evitarla si busca sitio en el césped.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al Rheingarten?
     a: Recorrerlo de punta a punta lleva entre 20 y 30 minutos. Si quiere sentarse a contemplar el ir y venir de barcos, cuente con una hora aproximadamente. La mayoría de los visitantes lo combina con la catedral, Groß St. Martin y un paseo por el puente Hohenzollern.
   - q: ¿Se puede atravesar el Rheingarten en bicicleta?
-    a: Sí. El paseo cuenta con sendas peatonales y carriles bici, y forma parte del trazado ribereño que sigue la ruta ciclista del Rin. Tenga cuidado con los peatones, sobre todo en las horas punta del fin de semana.
+    a: Sí. El paseo es una zona peatonal en la que se permite circular en bicicleta y forma parte del trazado ribereño que sigue la ruta ciclista del Rin. Tenga cuidado con los peatones, sobre todo en las horas punta del fin de semana.
 ---
 
 ## Donde la ciudad se encuentra con el agua
 
-Al bajar desde la catedral, Colonia se abre de pronto a un paisaje de césped y árboles frente a las aguas pardas y rápidas del Rin. El Rheingarten es la franja verde que bordea la orilla del casco antiguo (Altstadt). Ofrece sendas para pasear y para ir en bicicleta, praderas donde sentarse y una amplia panorámica de las barcazas que remontan el río frente a la orilla de Deutz.
+Al bajar desde la catedral, Colonia se abre de pronto a un paisaje de césped y árboles frente a las aguas pardas y rápidas del Rin. El Rheingarten es la franja verde que bordea la orilla del casco antiguo (Altstadt). Ofrece un paseo peatonal compartido con los ciclistas, praderas donde sentarse y una amplia panorámica de las barcazas que remontan el río frente a la orilla de Deutz.
 
 Su origen se debe a una carretera. A principios de los años ochenta, el tráfico de la ribera se desvió al Rheinufertunnel y el casco antiguo recuperó así su río. El paseo que se extiende sobre el túnel es hoy uno de los espacios abiertos más visitados de la ciudad, de modo que no espere encontrar soledad: lo habitual es estar acompañado.
 
@@ -47,7 +47,7 @@ No hay verjas, ni entradas, ni hora de cierre: el parque permanece abierto a tod
 
 ## Compartir la ribera como los propios coloneses
 
-Por las mismas sendas circulan a la vez paseantes, corredores y ciclistas. Como las bicicletas pasan a buena velocidad, conviene mantenerse en la zona peatonal y mirar antes de apartarse para fotografiar el puente. A quienes reciben los timbrazos suele ser a los grupos que ocupan todo el ancho del camino.
+Por las mismas sendas circulan a la vez paseantes, corredores y ciclistas. Como las bicicletas pasan a buena velocidad, conviene mirar antes de dar un paso hacia el paseo para fotografiar el puente. A quienes reciben los timbrazos suele ser a los grupos que ocupan todo el ancho del camino.
 
 En Alemania está permitido beber al aire libre, y aquí tomarse una botella de Kölsch sobre la hierba es una forma de lo más corriente de pasar la tarde. Algunas costumbres ayudan a la convivencia:
 

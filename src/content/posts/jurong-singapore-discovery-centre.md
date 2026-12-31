@@ -1,6 +1,6 @@
 ---
 title: 'Singapore Discovery Centre: Jurong Travel Guide (4.7★)'
-description: Singapore Discovery Centre in Jurong opens weekdays noon–6pm and weekends 11am–7pm, and it's calmest on weekday afternoons between 5pm and 6pm or on weekend mornings between 11am and 1pm. 4.7★ (9,214 reviews). What visitors say, hours, and tips.
+description: Singapore Discovery Centre in Jurong opens weekdays noon–6pm and weekends and public and school holidays 11am–7pm. It's calmest at 5pm on weekdays or from 11am to 1pm on weekends. 4.7★ (9,214 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Jurong
 category: attraction
@@ -55,45 +55,28 @@ place:
 tags:
   - jurong
   - museum
-quickAnswer: >-
-  Singapore Discovery Centre in Jurong opens weekdays noon–6pm and weekends
-  11am–7pm, and it's calmest on weekday afternoons between 5pm and 6pm or on
-  weekend mornings between 11am and 1pm. Budget two to three hours for the
-  interactive exhibits on Singapore's defence, history and future. It's
-  well-visited, so aim for those quieter windows rather than weekend early
-  afternoon.
+quickAnswer: Singapore Discovery Centre in Jurong opens weekdays noon–6pm and weekends and public and school holidays 11am–7pm. It's calmest at 5pm on weekdays or from 11am to 1pm on weekends. Budget two to three hours for the interactive exhibits on Singapore's defence, history and future. It's well-visited, so aim for those quieter windows rather than weekend early afternoon.
 faq:
   - q: What are the opening hours for Singapore Discovery Centre?
-    a: >-
-      Monday to Friday it's open noon–6pm; Saturday and Sunday it opens earlier
-      and runs 11am–7pm. Hours can shift for holidays, so confirm before
-      visiting.
+    a: On ordinary weekdays it's open from noon to 6pm, with last entry at 5:30pm. On weekends, public holidays and school term holidays it opens from 11am to 7pm, with last entry at 6:30pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays, 5pm–6pm is the calmest stretch. On weekends, go between 11am and
-      1pm before afternoon family crowds build up.
+    a: On ordinary weekdays, arrive at 5pm for a quiet hour before closing, or come earlier if you want to spend two to three hours inside. On weekends, go between 11am and 1pm before afternoon family crowds build up.
   - q: How do I get to Singapore Discovery Centre?
-    a: >-
-      It's at 510 Upper Jurong Rd, not directly served by MRT, so most visitors
-      arrive by car, taxi, or ride-hail. On-site parking is available.
+    a: It's at 510 Upper Jurong Rd, within walking distance of Exit B at Joo Koon MRT. Follow Joo Koon Circle and Benoi Road, then cross Upper Jurong Road. On-site parking is available.
   - q: How long should I plan for a visit?
-    a: >-
-      Most visitors spend two to three hours covering the simulators, galleries,
-      and the large-format theatre film.
+    a: Most visitors spend two to three hours covering the simulators, galleries, and the large-format theatre film.
   - q: Is it good for kids?
-    a: >-
-      Yes, it's popular with families and school groups, with hands-on zones and
-      simulators aimed at children and teens.
+    a: Yes, it's popular with families and school groups, with hands-on zones and simulators aimed at children and teens.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-31'
 ---
 
 Tucked off Upper Jurong Road near the western edge of the island, Singapore Discovery Centre is built around one big idea: showing how a small, resource-poor country engineered its own survival. The building itself is a hulking, angular structure that looks more like a research facility than a typical museum, which fits its subject matter.
 
 ## What's actually inside
 
-The core draws are interactive rather than glass-case exhibits. Expect flight and driving simulators, a shooting gallery styled around Singapore Armed Forces training, and galleries tracing the country's path from colonial port to defence-focused nation-state.
+The core draws are interactive rather than glass-case exhibits. Expect flight and driving simulators, bookable Crossfire team activities and galleries tracing the country's path from colonial port to defence-focused nation-state.
 
 A large-format theatre runs short films on Singapore's future planning and technology. Kids' zones lean hands-on: motion games, puzzle-based exhibits, and stations explaining how the SAF trains and operates. Most visitors spend two to three hours moving through the full building.
 
@@ -101,21 +84,21 @@ A large-format theatre runs short films on Singapore's future planning and techn
 
 Hours differ sharply by day, so check which one applies before you go:
 
-- Monday to Friday: 12:00pm–6:00pm
-- Saturday and Sunday: 11:00am–7:00pm
+- Ordinary weekdays from noon to 6pm, with last entry at 5:30pm
+- Weekends, public holidays and school term holidays from 11am to 7pm, with last entry at 6:30pm
 
-That short weekday window means arriving right at noon gives you the fullest run of the afternoon. Typical foot traffic shows the quietest stretch on weekdays falls between 5pm and 6pm, right before closing. On weekends, 11am to 1pm is the calm patch, before family groups pack the simulators through the afternoon. With a 4.7-star average across more than 9,000 reviews, this is a well-visited attraction, so timing around those windows matters more than at a quieter museum.
+That short weekday window means arriving right at noon gives you the fullest run of the afternoon. The quietest stretch on ordinary weekdays is the final hour from 5pm to 6pm, with last entry at 5:30pm. Come earlier for a full visit. On weekends, 11am to 1pm is the calm patch, before family groups pack the simulators through the afternoon. The centre is popular, so it pays to plan around the quieter hours.
 
 ## Getting there and planning the visit
 
-Singapore Discovery Centre sits at 510 Upper Jurong Rd, a distance from the MRT network; most visitors drive or take a taxi/ride-hail, since it's not an easy walk from any station. On-site parking is available, which is the main reason many locals choose to drive rather than bus in.
+Singapore Discovery Centre sits at 510 Upper Jurong Rd, within walking distance of Joo Koon MRT. Take Exit B, follow Joo Koon Circle and Benoi Road along the sheltered pathway, then cross Upper Jurong Road. On-site parking is available, which is the main reason many locals choose to drive rather than bus in.
 
-Because it's popular with school groups and families, weekday mornings before opening sometimes see coach buses queuing at the door for the noon start. If you're not on a school trip, skip that opening rush and arrive an hour or two later instead, or aim for the 5-6pm quiet window if a shorter visit suits you.
+Because it's popular with school groups and families, weekday mornings before opening sometimes see coach buses queuing at the door for the noon start. If you're not on a school trip, skip that opening rush and arrive an hour or two later instead, or aim for 5pm if a shorter visit suits you.
 
-Pair it with the nearby Jurong area rather than treating it as a standalone stop. Combine it with a half-day that includes other western Singapore attractions to make the drive out worthwhile.
+Pair it with the nearby Jurong area rather than treating it as a standalone stop. 
 
 ## Visiting like a repeat local
 
-Buy tickets and check current showtimes for the theatre film before you commit to a full loop through the building; the simulators and shooting gallery often have the longest waits, so tackle those first if you arrive during a busier period. Payment on-site is standard card and cashless, in line with most Singapore attractions. Wear closed shoes if you plan to use the physical activity zones, since some involve movement-based games rather than passive viewing.
+Buy tickets and check showtimes for the theatre film before you commit to a full loop through the building. Book Crossfire Paintball at least a week ahead, bearing in mind that it is unavailable on public and school holidays. Crossfire Blaster runs only at weekends and requires a booking. Payment on-site is standard card and cashless, in line with most Singapore attractions. Wear closed shoes if you plan to use the physical activity zones, since some involve movement-based games rather than passive viewing.
 
 Group visits and school trips concentrate around the noon opening on weekdays, so a mid-afternoon or late-day visit gives simulators and theatre seats without a wait.

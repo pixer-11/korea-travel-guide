@@ -73,11 +73,11 @@ heroImage:
   focus:
     x: 45
     'y': 35
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 ## Why this branch, specifically
 
-Taipei has a dozen Din Tai Fung locations, but the Xinyi branch (tucked into the basement of the Taipei 101 mall) is the one most visitors end up at, whether they planned to or not. It's in the same building, so after you've ridden the elevator up 101 or wandered through the surrounding department stores, this is the obvious place to land when your legs give out and you want soup dumplings.
+Taipei has a dozen Din Tai Fung locations, but the Taipei 101 branch, tucked into the basement of the mall, is the one most visitors end up at, whether they planned to or not. It's in the same building, so after you've ridden the elevator up 101 or wandered through the surrounding department stores, this is the obvious place to land when your legs give out and you want soup dumplings.
 
 Walk down the stairs from street level and the transformation is immediate: fluorescent-lit prep counters visible through glass, cooks in white caps pleating dumplings in unison, steam curling off stacked bamboo baskets. The dining room itself is brisk and bright rather than atmospheric, white tablecloths, efficient staff moving fast, ticket numbers called over the din. You're not here for ambience. You're here to watch the number of pleats on a xiaolongbao get counted by the table next to you.
 

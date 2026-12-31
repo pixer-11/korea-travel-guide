@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: '5cffbbe84f5e'
+srcHash: 'd4f962c2ec68'
 title: 'aespa“Synk: Complæxity”世界巡演柏林站：日期、门票与场馆（柏林）'
 description: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区的Uber Arena，门票通过场馆官网的活动页面发售。'
 quickAnswer: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区（Friedrichshain）的Uber Arena，门票通过场馆官网的活动页面发售。场馆紧邻东边画廊（East Side Gallery），从城铁和U1线的华沙大街站（Warschauer Straße）步行过去不远。'
@@ -28,7 +28,7 @@ aespa是SM娱乐旗下的女子组合，成员为柳智敏（Karina）、内永�
 
 这座场馆多年来一直叫作梅赛德斯-奔驰体育馆（Mercedes-Benz Arena）。它是冰球俱乐部柏林北极熊队（Eisbären Berlin）和篮球队柏林阿尔巴队（Alba Berlin）的主场，所以看台坡度很陡，从上层看台可以直接俯瞰场地。
 
-演唱会通常采用内场站区加三面阶梯看台的布局。比起内场后排，靠近舞台的侧面看台往往视野更清楚。场馆官网上有活动日历、座位图和购票链接。未满6岁的儿童不得入场，6至15岁的观众须由父母一方、法定监护人或获授权的成年人陪同。
+演唱会通常采用内场站区加三面阶梯看台的布局。比起内场后排，靠近舞台的侧面看台往往视野更清楚。场馆官网上有活动日历、座位图和购票链接。未满6岁的儿童不得入场，6至15岁的观众须由父母一方、法定监护人或获授权的成年人陪同。每位观众仅可携带一个不超过A4纸大小的小包入场。
 
 ## 如何前往优步广场
 

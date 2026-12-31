@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: olavarria-festival-de-doma-y-folclore-de-olavarria
-srcHash: '8040645fed88'
+srcHash: '75b3c8f76f1c'
 title: 奥拉瓦里亚驯马与民俗音乐节：日期、门票与场地（奥拉瓦里亚）
-description: 2027年奥拉瓦里亚驯马与民俗音乐节（Festival de Doma y Folclore de Olavarría）日程为2月12日至14日，地点在布宜诺斯艾利斯省的奥拉瓦里亚农业协会展场（Predio Sociedad Rural de Olavarría），门票通过festivalolavarria.com.ar发售。
-quickAnswer: 2027年奥拉瓦里亚驯马与民俗音乐节（Festival de Doma y Folclore de Olavarría）日程为2月12日至14日，地点在布宜诺斯艾利斯省的奥拉瓦里亚农业协会展场（Predio Sociedad Rural de Olavarría），门票通过festivalolavarria.com.ar发售。本届是第23届全国性音乐节，阵容包括阿贝尔·平托斯（Abel Pintos）和欧赫尼娅·克韦多（Eugenia Quevedo）。高乔驯马与民俗音乐在同一片展场上轮番登场。
+description: 2027年奥拉瓦里亚驯马与民俗音乐节（Festival de Doma y Folclore de Olavarría）日程为2月12日至14日，地点在布宜诺斯艾利斯省的奥拉瓦里亚农业协会展场（Predio Sociedad Rural de Olavarría）。festivalolavarria.com.ar上的抽奖套餐包含两张三天通票。
+quickAnswer: 2027年奥拉瓦里亚驯马与民俗音乐节（Festival de Doma y Folclore de Olavarría）日程为2月12日至14日，地点在布宜诺斯艾利斯省的奥拉瓦里亚农业协会展场（Predio Sociedad Rural de Olavarría）。festivalolavarria.com.ar上的抽奖套餐包含两张三天通票。本届是第23届全国性音乐节，阵容包括阿贝尔·平托斯（Abel Pintos）和欧赫尼娅·克韦多（Eugenia Quevedo）。高乔驯马与民俗音乐在同一片展场上轮番登场。
 faq:
   - q: 2027年奥拉瓦里亚驯马与民俗音乐节的日期是哪几天？
     a: 第23届日程为2027年2月12日至14日，共三天，全部在奥拉瓦里亚农业协会展场（Predio Sociedad Rural de Olavarría）举行。
   - q: 2027年的演出阵容有哪些人？
-    a: 2027年的阵容包括阿贝尔·平托斯（Abel Pintos）和欧赫尼娅·克韦多（Eugenia Quevedo）。每晚的完整节目单公布在festivalolavarria.com.ar上。
+    a: 2027年的阵容包括阿贝尔·平托斯（Abel Pintos）和欧赫尼娅·克韦多（Eugenia Quevedo）。阿贝尔·平托斯的演出日期为2月13日（星期六）。音乐节官网汇总了三天的演出阵容。
   - q: 门票在哪里购买？
-    a: 门票在官方页面festivalolavarria.com.ar/page/compra发售，每晚的票价也公布在该页面上。
+    a: festivalolavarria.com.ar/page/compra上的抽奖套餐包含两张三天通票。
   - q: 从布宜诺斯艾利斯怎么去奥拉瓦里亚？
     a: 奥拉瓦里亚位于布宜诺斯艾利斯西南约350 km处。雷蒂罗（Retiro）客运站有长途大巴开往当地。自驾的话，一般先走3号国道（Ruta Nacional 3），再转向奥拉瓦里亚；226号国道（Ruta Nacional 226）也穿城而过。到展场的最后一段路可以乘坐出租车或预约制包车（remis）。
   - q: 驯马是什么？不懂西班牙语能看得尽兴吗？
@@ -36,7 +36,7 @@ faq:
 
 驯马（doma）就是高乔风格的烈马骑乘比赛。骑手（jinete）要骑在未经驯服的马背上，一直坚持到号角响起；旁边有护驾骑手（apadrinador）并骑而行，负责把他拉离马背。省级驯马节通常按鞍具把骑手分组：crina limpia（无鞍，紧抓马鬃）、gurupa surera 和 bastos con encimera。裁判打分时不只看在鞍上坚持多久，也看骑乘表现和风格。
 
-赛场解说由解说员（relator）担任，他通过扩音器用押韵又满是笑料的西班牙语讲述每一轮骑乘。驯马节一般下午比驯马、晚上唱民谣。每天的节目顺序和购票链接一起公布在festivalolavarria.com.ar上。
+赛场解说由解说员（relator）担任，他通过扩音器用押韵又满是笑料的西班牙语讲述每一轮骑乘。驯马节一般下午比驯马、晚上唱民谣。音乐节官网汇总了三天的演出阵容，阿贝尔·平托斯的演出日期为2月13日（星期六）。
 
 ## 像奥拉瓦里亚人一样过节
 
@@ -45,5 +45,5 @@ faq:
 - **穿着**：2月正值潘帕斯草原的盛夏。当地人白天在赛场戴帽子，晚上看演出时多带一件薄外套。
 - **服饰即文化**：人群中随处可见贝雷帽（boina）、高乔灯笼裤（bombachas de campo）和草编布鞋（alpargata），这些都是高乔人的日常穿着，并非演出服装。
 - **鼓掌**：骑手落马，观众的掌声和给得分骑手的一样响亮；为烈马尥蹶子喝彩也再正常不过。
-- **门票**：官方售票页面为festivalolavarria.com.ar/page/compra，每晚的票价也列在该页面上。
+- **门票**：festivalolavarria.com.ar/page/compra上的抽奖套餐包含两张三天通票。
 - **住宿**：音乐节期间，外地游客通常住在奥拉瓦里亚市中心的奥拉瓦里亚上校广场（Plaza Coronel Olavarría）一带，或住在往东开车不远的阿苏尔（Azul）。

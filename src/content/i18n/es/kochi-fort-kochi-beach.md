@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kochi-fort-kochi-beach
-srcHash: '4d9f975dbac7'
+srcHash: 'f5532e98edd1'
 title: 'Playa de Fort Kochi: Guía de viaje (4,3★)'
 description: 'Más que para nadar, la playa de Fort Kochi es para vivir el ambiente: las siluetas de las enormes redes de pesca chinas recortadas contra el mar Arábigo, el gentío del atardecer, los puestos de comida y un paseo tranquilo por el malecón. 4,3★ (7.733 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Más que para nadar, la playa de Fort Kochi es para vivir el ambiente: las siluetas de las enormes redes de pesca chinas recortadas contra el mar Arábigo, el gentío del atardecer, los puestos de comida y un paseo tranquilo por el malecón. Conviene ir a la hora dorada; con una o dos horas es suficiente, y se puede combinar con un paseo por las callejuelas históricas de los alrededores. Al ser un lugar muy visitado, es mejor llegar temprano o tarde para evitar las horas de mayor afluencia.'
+quickAnswer: 'Más que para nadar, la playa de Fort Kochi es para vivir el ambiente: las siluetas de las enormes redes de pesca chinas recortadas contra el mar Arábigo, el gentío del atardecer, los puestos de comida y un paseo tranquilo por el malecón. Conviene ir a la hora dorada y combinar la visita con un paseo por las callejuelas históricas de los alrededores. Con una o dos horas es suficiente. Al ser un lugar muy visitado, es mejor llegar temprano o tarde para evitar las horas de mayor afluencia.'
 faq:
   - q: ¿Se puede nadar en la playa de Fort Kochi?
     a: 'En realidad no: el agua no está lo bastante limpia ni tranquila para nadar. La mayoría de los visitantes viene por las redes de pesca chinas, las vistas del atardecer y el ambiente del malecón, más que por la playa en sí.'
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-La playa de Fort Kochi no es la típica postal tropical: la arena es de un tono gris-marrón y el agua no invita a nadar. Lo que atrae aquí es la silueta de las enormes redes de pesca chinas en voladizo, conocidas localmente como *cheena vala*, dispuestas a lo largo de la orilla como las varillas de una cometa gigante.
+La playa de Fort Kochi no es la típica postal tropical: la arena es de un tono gris-marrón y el agua no es apta para nadar. Lo que atrae aquí es la silueta de las enormes redes de pesca chinas en voladizo, conocidas localmente como *cheena vala*, dispuestas a lo largo de la orilla como las varillas de una cometa gigante.
 
-Cuando el sol comienza a hundirse en el mar Arábigo, las redes se bajan y se suben mediante contrapesos de madera, mientras los pescadores tiran de cuerdas pulidas por generaciones de manos. Es una costa de trabajo que, además, resulta ser uno de los rincones más fotografiados de Kerala.
+Cuando el sol comienza a hundirse en el mar Arábigo, las redes se bajan y se suben mediante contrapesos de piedra, mientras los pescadores tiran de cuerdas pulidas por generaciones de manos. Es una costa de trabajo que, además, resulta ser uno de los rincones más fotografiados de Kerala.
 
 ## Qué ver y hacer
 
@@ -37,7 +37,7 @@ Frente a la costa se balancean algunos barcos, y es habitual ver a familias posa
 
 ## Cómo llegar
 
-Fort Kochi se encuentra en una península, a poca distancia en ferry o a un trayecto algo más largo en coche desde Ernakulam, el distrito comercial del continente. Los ferris que salen del muelle de Ernakulam o de Vypeen son la forma más económica y con más ambiente de llegar: la propia travesía ya ofrece un adelanto del tráfico portuario.
+Fort Kochi se encuentra en una península, a poca distancia en ferry o a un trayecto algo más largo en coche desde Ernakulam, el distrito comercial del continente. Los ferris que salen del muelle de Ernakulam o de Vypeen son la forma más económica y con más ambiente de llegar. La propia travesía ya ofrece un adelanto del tráfico portuario.
 
 Por carretera, un autorickshaw o un taxi desde Ernakulam tarda entre 30 y 45 minutos, según el tráfico. Una vez en Fort Kochi, la playa queda a poca distancia a pie de la mayoría de los alojamientos del casco antiguo, un barrio compacto y llano, hecho para pasear sin prisa.
 
@@ -45,7 +45,7 @@ Por carretera, un autorickshaw o un taxi desde Ernakulam tarda entre 30 y 45 min
 
 La franja horaria clásica va desde media tarde hasta el atardecer, cuando la luz tiñe el agua de tonos cobrizos y las redes están en pleno funcionamiento. Las mañanas son más tranquilas y frescas, ideales si se buscan fotos sin la multitud de la tarde.
 
-Los fines de semana y las tardes atraen a la mayor cantidad de gente, sobre todo cerca del atardecer; para disfrutar de las redes con más calma, conviene optar por una mañana entre semana. La temporada de monzones, aproximadamente de junio a septiembre, regala cielos espectaculares, pero también aguaceros repentinos, algo a tener en cuenta si el plan es un paseo a la hora dorada.
+Los fines de semana y las tardes son los momentos de mayor afluencia, sobre todo cerca del atardecer. Para disfrutar de las redes con más calma, conviene optar por una mañana entre semana. La temporada de monzones, aproximadamente de junio a septiembre, regala cielos espectaculares, pero también aguaceros repentinos, algo a tener en cuenta si el plan es un paseo a la hora dorada.
 
 ## Más allá de la playa
 
@@ -57,6 +57,6 @@ El Kashi Art Café y las callejuelas estrechas de Jew Town están lo bastante ce
 
 Este es un tramo turístico genuinamente concurrido, no un rincón tranquilo de Kochi, así que conviene planificar en torno a las multitudes en lugar de esperar soledad. La primera hora de la mañana ofrece la mejor oportunidad para pasear junto a las redes sin aglomeraciones.
 
-Los vendedores y los conductores de rickshaw suelen manejar efectivo, aunque los pagos móviles por UPI son cada vez más comunes en tiendas y cafés; conviene llevar billetes pequeños de rupias para los bocadillos y las "propinas" que algunos pescadores piden a cambio de fotos junto a las redes. Regatear un poco es habitual en los puestos de bisutería, siempre con buen humor.
+Los vendedores y los conductores de rickshaw suelen manejar efectivo, aunque los pagos móviles por UPI son cada vez más comunes en tiendas y cafés. Conviene llevar billetes pequeños de rupias para los bocadillos y los donativos que algunos pescadores piden a los visitantes cuando estos hacen fotos. Regatear un poco es habitual en los puestos de bisutería, siempre con buen humor.
 
-El error más común entre los visitantes es tratar este lugar como una simple playa para nadar o tomar el sol: el atractivo no está en el agua ni en la arena, sino en las redes y en el ambiente. Conviene evitar las "demostraciones de redes" de pago si el precio parece exagerado, ya que el mismo proceso puede verse gratis un poco más adelante en la costa. No hace falta reservar: basta con presentarse y pasear.
+El mayor error que cometen los visitantes es tratar este lugar como una simple playa para nadar o tomar el sol. El verdadero atractivo son las redes y el ambiente. Conviene evitar las "demostraciones de redes" de pago si el precio parece exagerado, ya que el mismo proceso puede verse gratis un poco más adelante en la costa. No hace falta reservar: basta con presentarse y pasear.

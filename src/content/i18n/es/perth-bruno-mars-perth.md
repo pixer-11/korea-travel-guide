@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: perth-bruno-mars-perth
-srcHash: '1f61097396ff'
+srcHash: '6d6914cea7ad'
 title: 'Bruno Mars en Perth: fechas, entradas y recinto (Perth)'
 description: Bruno Mars actúa dos noches en el Optus Stadium de Perth, el sábado 13 y el domingo 14 de febrero de 2027, dentro de The Romantic Tour. Abren los conciertos Tyla y Anderson .Paak, este último bajo el nombre de DJ Pee .Wee.
 quickAnswer: Bruno Mars ofrece en Perth dos conciertos en el Optus Stadium, el sábado 13 y el domingo 14 de febrero de 2027, como parte de The Romantic Tour. Tyla y Anderson .Paak, que actúa como DJ Pee .Wee, son los teloneros. La venta de entradas y la ficha oficial del evento están en ticketmaster.com.au. La mayoría del público llega en tren hasta la estación Perth Stadium o cruza a pie el puente Matagarup (Matagarup Bridge) desde East Perth.
 faq:
   - q: ¿Qué días actúa Bruno Mars en Perth?
-    a: Las fechas en Perth son el sábado 13 y el domingo 14 de febrero de 2027, ambas en el Optus Stadium y dentro de The Romantic Tour. El concierto del domingo coincide con el día de San Valentín.
+    a: Las fechas en Perth son el sábado 13 y el domingo 14 de febrero de 2027, ambas en el Optus Stadium y dentro de The Romantic Tour. El concierto del domingo coincide con el día de San Valentín. La apertura de puertas es a las 17:00 ambos días.
   - q: ¿Dónde se venden las entradas?
     a: La venta de entradas y la ficha oficial del evento están en Ticketmaster Australia, en ticketmaster.com.au. En esa misma página figuran los precios vigentes y las opciones de localidades.
   - q: ¿Quiénes son los teloneros de Bruno Mars en Perth?
@@ -26,7 +26,7 @@ Ambos conciertos tienen lugar en el Optus Stadium, el gran estadio de la peníns
 
 ## El cartel
 
-Los teloneros justifican por sí solos llegar con tiempo. Abre la noche Tyla, la cantante sudafricana que dio la vuelta al mundo con «Water», un sencillo de pop con aires de amapiano. También aparece Anderson .Paak, aunque esta vez como DJ Pee .Wee, el alias que emplea en sus sesiones como DJ.
+Los teloneros justifican por sí solos llegar con tiempo. Entre los teloneros figura Tyla, la cantante sudafricana que dio la vuelta al mundo con «Water», un sencillo de pop con aires de amapiano. También aparece Anderson .Paak, aunque esta vez como DJ Pee .Wee, el alias que emplea en sus sesiones como DJ.
 
 La pareja no es casual. Bruno Mars y Anderson .Paak grabaron juntos como Silk Sonic, y su álbum de soul setentero *An Evening with Silk Sonic* les valió un buen puñado de premios Grammy. Por su parte, el repertorio de Bruno acumula años de himnos coreados en estadios:
 
@@ -35,7 +35,7 @@ La pareja no es casual. Bruno Mars y Anderson .Paak grabaron juntos como Silk So
 - «Locked Out of Heaven»
 - «Just the Way You Are»
 
-Los horarios y el orden de las actuaciones figuran en la página del evento en Ticketmaster.
+La apertura de puertas es a las 17:00 en ambos conciertos.
 
 ## Cómo llegar al Optus Stadium
 
@@ -58,7 +58,7 @@ En Perth es costumbre aprovechar la tarde antes de que abran las puertas. El Che
 En el propio recinto:
 
 - **Pagos:** en los bares y puestos de comida lo habitual es pagar con tarjeta o con el móvil.
-- **Acceso:** el estadio publica en su web las condiciones de entrada, incluidas las normas sobre bolsos.
+- **Acceso:** el estadio publica en su web las condiciones de entrada, incluidas las normas sobre bolsos. Para ambos conciertos es obligatorio presentar la entrada en el móvil. No se admiten capturas de pantalla.
 - **Salida:** tras los bises, quienes van al tren se suman a una cola organizada. Volver a pie por el puente hacia East Perth suele ser más rápido que esperar.
 - **Alojamiento:** quienes vienen de fuera suelen alojarse en el centro financiero (CBD), en Northbridge o en East Perth. Los hoteles de Crown Perth están en el lado de Burswood, a un corto paseo del estadio.
 

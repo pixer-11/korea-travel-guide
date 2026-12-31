@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: krabi-emerald-pool
-srcHash: '3ea327eba23a'
+srcHash: '99b520eb673e'
 title: 'Emerald Pool (Sa Morakot): guía de viaje de Krabi (4.3★)'
 description: A cerca de una hora en coche al sureste de Krabi Town y Ao Nang, en el distrito de Khlong Thom (Krabi), se encuentra la Emerald Pool (Sa Morakot). Con una valoración de 4.3★ (14,002 reseñas), le contamos qué opinan los visitantes, cuál es el horario y le damos algunos consejos.
 quickAnswer: La Emerald Pool (Sa Morakot) se encuentra en el distrito de Khlong Thom, en Krabi, a cerca de una hora en coche al sureste de Krabi Town y Ao Nang. Se trata de una poza mineral que se alimenta de un manantial y que está en plena selva de tierras bajas. Se llega a ella por una pasarela de madera y abre todos los días de 8:30am a 4:30pm. La franja más tranquila de cada día va de las 9am a las 10am, así que le conviene llegar entonces. Evite los fines de semana entre las 11am y las 3pm, porque es cuando llegan en masa las furgonetas de las excursiones.
@@ -9,29 +9,29 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Emerald Pool?
     a: De 9am a 10am, tanto entre semana como en fin de semana. Los sábados y domingos, procure no llegar entre las 11am y las 3pm, porque es cuando los grupos de las excursiones abarrotan la poza.
   - q: ¿Qué horario tiene la Emerald Pool?
-    a: Abre todos los días de 8:30am a 4:30pm, sin ningún día de cierre semanal.
+    a: La Emerald Pool abre todos los días de 8:30am a 4:30pm. La Blue Pool abre de 10am a 3:30pm de noviembre a abril y permanece cerrada de mayo a octubre por la temporada de reproducción de las aves.
   - q: ¿Cómo se llega a la Emerald Pool desde Ao Nang o Krabi Town?
     a: Se encuentra en el distrito de Khlong Thom, a una hora o más por carretera. Lo habitual es apuntarse a una excursión de un día, contratar un conductor privado o alquilar un coche o una moto. En la entrada hay aparcamiento.
   - q: ¿También se puede nadar en la Blue Pool?
     a: No. En la Emerald Pool sí está permitido bañarse, pero la Blue Pool (Sa Nam Phut), situada más arriba en el sendero, es solo para contemplarla. Además, su color cambia según la luz y las lluvias recientes.
   - q: ¿Cuánto tiempo conviene dedicarle y qué hay cerca?
-    a: Calcule entre dos y tres horas para recorrer la pasarela, darse un baño y ver la Blue Pool. Las aguas termales de Khlong Thom quedan a poca distancia en coche, y muchas excursiones incluyen también el Wat Tham Suea (Templo de la Cueva del Tigre).
+    a: Calcule entre dos y tres horas para recorrer la pasarela, darse un baño y ver la Blue Pool cuando esté abierta. Las aguas termales de Khlong Thom quedan a poca distancia en coche, y muchas excursiones incluyen también el Wat Tham Suea (Templo de la Cueva del Tigre).
 ---
 
 ## Un agua tan verde como su nombre
 
 La poza es verde de verdad. El agua del manantial atraviesa un lecho de roca caliza, se carga de minerales disueltos y acaba reposando en una cubeta poco profunda. En las zonas donde da el sol adquiere un tono jade lechoso, mientras que bajo los árboles se oscurece. Ese color se debe al fondo, formado por depósitos minerales de tono claro.
 
-El lugar se encuentra en un bosque de tierras bajas de Khlong Thom Nuea, dentro de los terrenos protegidos que rodean el Santuario de Vida Silvestre de Khao Phra Bang Khram. Sobre su cabeza, los altos dipterocarpos forman una bóveda cerrada. Junto al sendero asoman las enormes raíces tabulares y las cigarras no dejan de cantar en todo el día. Muchos visitantes le dan una buena valoración, aunque también es una de las excursiones de un día más concurridas de Krabi, por lo que conviene organizarse para esquivar las multitudes.
+El lugar se encuentra en un bosque de tierras bajas de Khlong Thom Nuea, dentro de los terrenos protegidos que rodean el Santuario de Vida Silvestre de Khao Phra Bang Khram. Sobre su cabeza, los altos dipterocarpos forman una bóveda cerrada. Junto al sendero asoman las enormes raíces tabulares y las cigarras no dejan de cantar en todo el día. Es una de las excursiones de un día más concurridas de Krabi, por lo que conviene organizarse para esquivar las multitudes.
 
 ## El camino hasta la poza
 
 Desde la entrada y la taquilla hay dos maneras de llegar a la poza:
 
-- **La pasarela principal:** es un camino de madera elevado entre los árboles, llano y cómodo, que no plantea dificultad alguna a niños ni a personas mayores.
-- **El sendero natural:** este circuito por el bosque es más largo y accidentado, y termina en la misma poza. Por él se aprecia mejor el sotobosque y se cruza uno con menos gente.
+- **El camino más corto** recorre unos 800 metros hasta la poza.
+- **El sendero natural** sigue una pasarela elevada de madera que atraviesa el bosque durante un kilómetro aproximadamente hasta llegar a la misma poza. Por este camino verá más del suelo del bosque y se cruzará con menos gente.
 
-Los dos recorridos bordean pequeños arroyos que se deslizan sobre terrazas minerales. Más allá de la Emerald Pool, un camino cuesta arriba conduce a la **Blue Pool** (Sa Nam Phut). Su color varía según la luz y las lluvias de los días previos, así que no dé por hecho que la verá en su máximo esplendor. Como allí está prohibido bañarse, es un lugar solo para contemplar.
+Los dos recorridos bordean pequeños arroyos que se deslizan sobre terrazas minerales. Más allá de la Emerald Pool, un camino cuesta arriba conduce a la **Blue Pool** (Sa Nam Phut). Abre de 10am a 3:30pm de noviembre a abril y permanece cerrada de mayo a octubre por la temporada de reproducción de las aves. Su color varía según la luz y las lluvias de los días previos, así que no dé por hecho que la verá en su máximo esplendor. Como allí está prohibido bañarse, es un lugar solo para contemplar.
 
 ## Cómo esquivar las furgonetas
 
@@ -47,7 +47,7 @@ Conocer cómo funcionan aquí las cosas le facilitará la visita.
 - **Entre en el agua con cuidado.** La poza es poco profunda y el fondo mineral puede resultar resbaladizo y blando al pisarlo. La gente se mete caminando en lugar de saltar.
 - **No se ponga protector solar ni cremas antes del baño.** El agua forma un delicado sistema mineral y los guardas piden a los bañistas que la mantengan limpia.
 - **Cámbiese en las instalaciones y no junto a la poza.** Aquí también se bañan familias tailandesas, y lo habitual es llevar un bañador discreto o una camiseta encima.
-- **Guarde bien la comida.** En la zona viven monos que saben perfectamente lo que significa una bolsa de plástico.
+- **Deje la comida fuera de la reserva.** En la zona viven monos que saben perfectamente lo que significa una bolsa de plástico.
 
 Los guardas hacen sonar el silbato a quien trepe por las terrazas o se bañe en las zonas cerradas. Y lo dicen en serio.
 
@@ -59,7 +59,7 @@ La poza está bastante hacia el interior, a una hora o más por carretera desde 
 - **Contratar un conductor privado o un taxi para todo el día.** Así podrá llegar a las 8:30am y decidir usted mismo el orden de las visitas.
 - **Alquilar un coche o una moto.** Desde Krabi Town, las carreteras principales se dirigen hacia el este, en dirección a Khlong Thom. El último tramo está señalizado y en la entrada hay aparcamiento.
 
-Reserve unas dos o tres horas para la visita. Así tendrá tiempo de hacer el recorrido de ida, darse un buen baño, desviarse hasta la Blue Pool y secarse antes de emprender el regreso.
+Reserve unas dos o tres horas para la visita. Así tendrá tiempo de hacer el recorrido de ida, darse un buen baño, desviarse hasta la Blue Pool cuando esté abierta y secarse antes de emprender el regreso en coche.
 
 ## Una visita combinada con las aguas termales
 

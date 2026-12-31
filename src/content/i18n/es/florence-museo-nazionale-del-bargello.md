@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-museo-nazionale-del-bargello
-srcHash: '814d43a8e031'
+srcHash: '22d24d16fb7e'
 title: 'Museo Nacional del Bargello: guía de viaje de Florencia (4.7★)'
 description: En pleno centro de Florencia, sobre la Via del Proconsolo y a pocos minutos a pie de la Piazza della Signoria y del Duomo, se alza el Museo Nazionale del Bargello. Tiene una valoración de 4.7★ (9,359 reseñas); aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En pleno centro de Florencia, sobre la Via del Proconsolo y a pocos minutos a pie de la Piazza della Signoria y del Duomo, se encuentra el Museo Nacional del Bargello (Museo Nazionale del Bargello). Este palacio del siglo XIII reúne la mejor escultura renacentista de la ciudad, con obras de Miguel Ángel y Donatello. Abre de martes a domingo, de 8:15am a 6:50pm, y cierra los lunes. Los fines de semana, entre las 10am y las 6pm, suele haber más afluencia, por lo que conviene llegar a la hora de apertura o elegir un día laborable. Calcule unas dos horas para la visita.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Bargello?
     a: Las previsiones de BestTime no señalan una única hora de menor afluencia. Sí indican que los fines de semana, de 10am a 6pm, suele haber más gente, así que es mejor evitar esa franja. Vaya entre semana o, si es sábado o domingo, llegue a la apertura de las 8:15am, antes de la hora punta habitual.
   - q: ¿Abre el Bargello los lunes?
-    a: No. Cierra los lunes y abre de martes a domingo, de 8:15am a 6:50pm. Los horarios de los museos estatales cambian a lo largo del año y en torno a los días festivos, por lo que conviene consultar los de este mes en la web oficial de los Musei del Bargello.
+    a: No. Cierra los lunes y abre de martes a domingo de 8:15am a 6:50pm. La última entrada es a las 6:10pm. Los horarios de los museos estatales cambian a lo largo del año y en torno a los días festivos, por lo que conviene consultar los de este mes en la web oficial de los Musei del Bargello.
   - q: ¿Cuánto tiempo hace falta para visitar el Bargello?
     a: Con unas dos horas basta para ver el patio, la sala de Miguel Ángel de la planta baja y la sala de Donatello de la primera planta. Los amantes de la escultura pueden prolongar fácilmente la visita en los pisos superiores, entre las terracotas de los Della Robbia y los frescos de la capilla.
   - q: ¿Qué obras del Bargello no hay que perderse?
@@ -18,9 +18,9 @@ faq:
     a: Basta con caminar unos cinco minutos hacia el sur por la Via del Proconsolo. La entrada está en el número 4, frente a la Badia Fiorentina. Desde la estación de tren de Santa Maria Novella, calcule entre 15 y 20 minutos a pie.
 ---
 
-Si el gran museo de escultura de Florencia parece una fortaleza, es porque lo fue durante la mayor parte de su historia. Sobre la Via del Proconsolo asoman sus muros de piedra tosca, su remate almenado y una esbelta torre. Tras esa fachada conviven la primera gran estatua de Miguel Ángel y el David de bronce de Donatello.
+El gran museo de escultura de Florencia parece una fortaleza, aunque en sus orígenes fue un palacio municipal. Sobre la Via del Proconsolo asoman sus muros de piedra tosca, su remate almenado y una esbelta torre. Tras esa fachada conviven la primera gran estatua de Miguel Ángel y el David de bronce de Donatello.
 
-En una ciudad repleta de museos, pocos acumulan tantas reseñas como este. Aun así, rara vez sufre las aglomeraciones de los Uffizi o de la Galería de la Academia, y precisamente por eso merece la visita.
+Es uno de los museos más conocidos de Florencia. Aun así, rara vez sufre las aglomeraciones de los Uffizi o de la Galería de la Academia, y precisamente por eso merece la visita.
 
 ## Un palacio levantado para imponer orden
 
@@ -55,7 +55,7 @@ En la misma sala están su David de mármol, anterior, y el San Jorge original, 
 
 No pase por alto los dos pequeños paneles de bronce de la pared. En 1401, Brunelleschi y Ghiberti realizaron cada uno un Sacrificio de Isaac para el concurso de las puertas del Baptisterio, que acabó ganando Ghiberti.
 
-Contemplados uno junto al otro, estos dos marcos casi cuadrados encierran el nacimiento del Renacimiento florentino. En la planta superior le esperan el David de Verrocchio, las terracotas vidriadas en azul y blanco de la familia Della Robbia y los frescos de la capilla, obra del círculo de Giotto.
+Contemplados uno junto al otro, estos dos marcos casi cuadrados encierran el nacimiento del Renacimiento florentino. En esta misma planta, busque los frescos de la capilla, obra del círculo de Giotto. Una planta más arriba le esperan el David de Verrocchio y las terracotas vidriadas en azul y blanco de la familia Della Robbia.
 
 ## Cómo llegar a la Via del Proconsolo
 
@@ -71,7 +71,7 @@ La entrada está en Via del Proconsolo 4, enfrente del campanario de la Badia Fi
 
 Las previsiones dibujan un patrón sencillo: los sábados y domingos, la franja de mayor afluencia suele ir de las 10am a las 6pm, de modo que conviene no llegar en ese horario.
 
-Si va en fin de semana, preséntese justo a la apertura, a las 8:15am, antes de que empiece la hora punta. Mejor aún es ir entre semana. Tenga en cuenta que el museo cierra los lunes, un detalle que pilla desprevenidos a muchos viajeros con poco tiempo.
+Si va en fin de semana, preséntese justo a la apertura, a las 8:15am, antes de que empiece la hora punta. Mejor aún es ir entre semana. Tenga en cuenta que el museo cierra los lunes, un detalle que pilla desprevenidos a muchos viajeros con poco tiempo. La última entrada es a las 6:10pm, 40 minutos antes del cierre.
 
 Los horarios de los museos estatales italianos varían a lo largo del año y en torno a los días festivos. Antes de salir, consulte los de este mes en la web oficial de los Musei del Bargello, donde también figuran las tarifas vigentes y puede reservarse la entrada con hora.
 

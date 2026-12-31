@@ -33,7 +33,7 @@ tags:
 quickAnswer: Bruno Mars - Perth means two nights at Optus Stadium on Saturday 13 and Sunday 14 February 2027, part of The Romantic Tour, with Tyla and Anderson .Paak (as DJ Pee .Wee) in support. Tickets and the official event listing are on ticketmaster.com.au. Most fans get there by train to Perth Stadium Station or on foot over the Matagarup Bridge from East Perth.
 faq:
   - q: When are the Bruno Mars Perth shows?
-    a: The Perth dates are Saturday 13 February and Sunday 14 February 2027 at Optus Stadium, part of The Romantic Tour. The Sunday show falls on Valentine's Day.
+    a: The Perth dates are Saturday 13 February and Sunday 14 February 2027 at Optus Stadium, part of The Romantic Tour. The Sunday show falls on Valentine's Day. Gates open at 5pm on both days.
   - q: Where are tickets sold?
     a: Tickets and the official event listing are on Ticketmaster Australia, at ticketmaster.com.au. That page is also where the current prices and seating options are shown.
   - q: Who is supporting Bruno Mars in Perth?
@@ -44,7 +44,7 @@ faq:
     a: It's summer, so afternoons are usually hot. The evening sea breeze, known as the Fremantle Doctor, often cools things down. Fans typically bring sun protection for the support sets and a light layer for later.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights, one of them Valentine's
@@ -55,7 +55,7 @@ The venue for both nights is Optus Stadium, the big bowl on the Burswood peninsu
 
 ## Who's on the bill
 
-The support line-up is worth getting there for. Tyla, the South African singer whose amapiano-pop single "Water" became a global hit, opens the night. Anderson .Paak also appears, here as DJ Pee .Wee, the alias he uses for his DJ sets.
+The support line-up is worth getting there for. Tyla, the South African singer whose amapiano-pop single "Water" became a global hit, is one of the support acts. Anderson .Paak also appears, here as DJ Pee .Wee, the alias he uses for his DJ sets.
 
 That pairing has history. Bruno Mars and Anderson .Paak recorded together as Silk Sonic, whose 70s-soul album *An Evening with Silk Sonic* won them a stack of Grammys. Bruno's own catalogue covers years of stadium singalongs:
 
@@ -64,7 +64,7 @@ That pairing has history. Bruno Mars and Anderson .Paak recorded together as Sil
 - "Locked Out of Heaven"
 - "Just the Way You Are"
 
-Ticketmaster's event page lists the set times and running order.
+Gates open at 5pm on both nights.
 
 ## Getting to Optus Stadium
 
@@ -87,7 +87,7 @@ Perth concertgoers tend to make an evening of it before the gates open. The Chev
 At the venue itself:
 
 - **Paying:** card and phone payments are the norm at the bars and food stands.
-- **Getting in:** the stadium posts its conditions of entry, including bag rules, on its own website.
+- **Getting in:** the stadium posts its conditions of entry, including bag rules, on its own website. Both shows require a mobile ticket, and screenshots are refused.
 - **Leaving:** fans heading for the train join a managed queue after the encore. Walking back over the bridge to East Perth is often quicker than waiting.
 - **Staying over:** visitors from out of town usually stay in the CBD, Northbridge or East Perth. Crown Perth's hotels are on the Burswood side, a short walk from the ground.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daytona-beach-daytona-500
-srcHash: '196b5f8a389b'
+srcHash: 'a754b36ee257'
 title: 'Daytona 500: fechas, entradas y sede (Daytona Beach)'
 description: La fecha de la Daytona 500 es el 21 de febrero de 2027, y su sede es el Daytona International Speedway, en Daytona Beach (Florida).
 quickAnswer: La fecha de la Daytona 500 es el 21 de febrero de 2027, y su sede es el Daytona International Speedway, en Daytona Beach (Florida). NASCAR publica en nascar.com el calendario de la carrera y los enlaces para comprar entradas. Son 200 vueltas a un óvalo peraltado de 4 km y la prueba suele superar con holgura las tres horas, por lo que los aficionados le dedican la jornada entera.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué asientos ofrecen la mejor vista?
     a: Desde las filas altas de las tribunas de la recta principal se domina todo el circuito de 4 km, recta opuesta incluida. Las filas bajas quedan más cerca del pit lane y del estruendo, pero desde ellas se pierden de vista los coches en las curvas peraltadas.
   - q: ¿Qué suelen llevar los aficionados a la carrera?
-    a: Casi todos los habituales llevan protección auditiva, un escáner con auriculares para seguir las comunicaciones de radio de los equipos, protección solar y alguna prenda de abrigo para la tarde. El autódromo detalla en sus páginas oficiales su política de bolsos y la lista de objetos prohibidos.
+    a: Casi todos los habituales llevan protección auditiva, un escáner con auriculares para seguir las comunicaciones de radio de los equipos, protección solar y alguna prenda de abrigo para la tarde. Se pueden llevar hasta dos bolsos por persona al pasar por los accesos.
 ---
 
 ## El 21 de febrero de 2027, en los grandes peraltes
@@ -28,7 +28,7 @@ Por tradición, la 500 pone el broche a un periodo de competición en el circuit
 
 ## El Daytona International Speedway por dentro
 
-Desde su inauguración en 1959, el circuito ha acogido todas las ediciones de la 500. Se trata de un trióvalo de 4 km con curvas peraltadas a 31 grados. Al pie de una de ellas, el asfalto se levanta ante el espectador como si fuera un muro.
+Desde su inauguración en 1959, el circuito ha acogido todas las ediciones de la 500. Se trata de un trióvalo de 4 km con curvas peraltadas a 31 grados. Al situarse al pie de una de las curvas, se ve cómo el asfalto se levanta como un muro.
 
 Ese peralte explica el aspecto tan particular de las carreras. Los coches ruedan en grupos compactos, pegados unos a otros y aprovechando el rebufo a velocidades cercanas a las 200 mph. Basta un leve toque para que una docena de vehículos acabe implicada en el accidente múltiple que los aficionados llaman «the Big One». No es raro que el liderato cambie de manos en la última vuelta.
 
@@ -57,7 +57,7 @@ Esto es lo que suelen llevar los aficionados veteranos:
 - **Protección solar:** en una tribuna descubierta, el sol de Florida en febrero se nota a lo largo de 200 vueltas.
 - **Una prenda de abrigo para la tarde:** la temperatura baja en cuanto el sol se oculta tras las gradas.
 
-En sus páginas oficiales, el autódromo publica su política de bolsos y la lista de objetos prohibidos. Los aficionados leen esas normas con atención, ya que se aplican en los accesos. Como muy pocos se marchan antes del final, la salida tras la carrera avanza con lentitud.
+El autódromo permite entrar con un máximo de dos bolsos por persona. Para volver a entrar, se escanea la entrada al salir y de nuevo al regresar. Como muy pocos se marchan antes del final, la salida tras la carrera avanza con lentitud.
 
 ## Dónde alojarse el fin de semana de la carrera
 

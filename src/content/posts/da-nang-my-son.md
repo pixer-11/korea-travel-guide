@@ -19,11 +19,10 @@ gallery: []
 place:
   id: ChIJH1VVVYEAQjERe2ifm4aiugg
   name: My Son
-  address: 'Thánh địa Mỹ Sơn, Duy Xuyên District, Quảng Nam, Vietnam'
+  address: Mỹ Sơn village, Thu Bồn commune, Da Nang, Vietnam
   rating: 4.5
   userRatingsTotal: 13228
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=628993796991838331&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=628993796991838331&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 15.7687821
   lng: 108.11931539999999
@@ -64,14 +63,14 @@ faq:
   - q: What's the quietest time to visit?
     a: The foot-traffic forecast shows 7am–8am and 4pm–5pm on both weekdays and weekends are generally calm, but the real crush hits weekends between 9am and 1pm when tour buses cluster. Arrive soon after opening (6am), around 7am, for the emptiest towers and softest light.
   - q: How long should I spend at My Son?
-    a: Budget at least an hour walking the site itself, plus the on-site museum, and factor in 1.5–3 hours of transit each way depending on your starting point. Many visitors treat it as a half-day trip combined with Hoi An.
+    a: Budget at least an hour walking the site itself, plus time for the on-site museum. Allow around 40 minutes each way from Hoi An or 1.5 hours from Da Nang. Many visitors treat it as a half-day trip combined with Hoi An.
   - q: Is My Son worth visiting if I've already seen Angkor Wat or similar ruins?
     a: Yes, though temper expectations on scale. My Son is smaller and more weathered, its charm lying in the intimate jungle setting, Cham-specific carving style, and visible bomb damage that tells its own history.
   - q: What should I wear or bring?
     a: Closed, sturdy shoes for uneven brick and dirt paths, a hat and water since shade is limited among the towers, and cash in Vietnamese dong for entrance fees and any small vendors on site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 ---
 ## Why My Son matters
 
@@ -89,7 +88,7 @@ Sunrise tours leaving Hoi An early enough to arrive right at opening, 6am, exist
 
 ## What you'll actually see
 
-The site is broken into groups labeled A through H by early French archaeologists, scattered across a short walking loop through the valley. Group B/C/D holds the densest, best-preserved cluster of towers, with sandstone lintels and brick relief carvings still legible up close.
+Early French archaeologists divided the site into 13 groups with labels running from A to N. A short walking loop through the valley takes you past the towers. Group B/C/D holds the densest, best-preserved cluster of towers, with sandstone lintels and brick relief carvings still legible up close.
 
 Much of My Son was damaged by American bombing in the late 1960s. One crater near Group B is still visible. It's a stark reminder of how much was lost. UNESCO listed the site in 1999, and restoration work continues, so you'll likely see scaffolding somewhere on your visit.
 
@@ -107,9 +106,9 @@ Weather-wise, aim for the drier months roughly from February to July. Central Vi
 
 My Son is very popular, and it will feel that way if you arrive mid-morning on a weekend. Plan around the crowds rather than the calendar.
 
-- Aim for 7am–8am or 4pm–5pm, the site's quietest forecast windows on both weekdays and weekends
+- Aim for 7am–8am or arrive before 4pm to allow time for the museum and at least an hour among the towers
 - Skip the 9am–1pm weekend rush entirely if your schedule allows
-- Wear closed shoes with real tread, paths are uneven brick, tree roots and gravel, not paved walkway
+- Wear closed shoes with good tread as the paths are uneven, with exposed brick, tree roots and gravel
 - Bring water and a hat; there's little shade once you're among the towers themselves
 - Hire a guide at the entrance if you didn't book one. The carvings mean far more with context than without
 

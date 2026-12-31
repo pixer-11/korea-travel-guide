@@ -1,32 +1,32 @@
 ---
 lang: es
 slug: barcelona-barcelona-half-marathon
-srcHash: '971c04452a1b'
+srcHash: 'ff41c52bb667'
 title: 'Media Maratón de Barcelona: fechas, entradas y lugar (Barcelona)'
 description: La Media Maratón de Barcelona corresponde al domingo 14 de febrero de 2027, en Barcelona (España).
-quickAnswer: La fecha de la Media Maratón de Barcelona en su edición de 2027 es el domingo 14 de febrero de 2027, en Barcelona (España). Con esta edición la carrera cumple 35 años, y en ella toman la salida más de 23.000 corredores llegados de todo el mundo. El recorrido es un circuito llano por las calles de la ciudad y el frente marítimo. En la web oficial de la prueba figuran la información sobre la inscripción y el mapa del recorrido.
+quickAnswer: La fecha de la Media Maratón de Barcelona en su edición de 2027 es el domingo 14 de febrero de 2027, en Barcelona (España). Es la 37.ª edición de la carrera, con 40.000 plazas para corredores de todo el mundo. El recorrido es un circuito llano por las calles de la ciudad y el frente marítimo. En la web oficial de la prueba figuran la información sobre la inscripción y el mapa del recorrido.
 faq:
   - q: ¿Cuándo es la Media Maratón de Barcelona en 2027?
-    a: La fecha de esta edición es el domingo 14 de febrero de 2027, día de San Valentín. Con ella, la carrera conmemora su 35.º aniversario.
+    a: La fecha de esta edición es el domingo 14 de febrero de 2027, día de San Valentín. Es la 37.ª edición de la carrera. La salida de los atletas en silla de ruedas es a las 8:25 y la de la prueba principal, a las 8:30.
   - q: ¿Dónde están la salida y la meta?
     a: En las últimas ediciones, la zona de salida y llegada ha estado junto al Parc de la Ciutadella y el Arc de Triomf. Desde allí, el recorrido se dirige hacia el este y atraviesa el Poblenou, la Diagonal y el frente marítimo cercano al Fòrum. El mapa oficial del recorrido está disponible en la web de la carrera.
   - q: ¿Cómo se llega a la salida la mañana de la carrera?
     a: Como las calles del entorno del recorrido están cortadas al tráfico, la mayoría de la gente va en metro. Las estaciones más próximas son Arc de Triomf (Línea 1) y Ciutadella | Vila Olímpica (Línea 4).
   - q: ¿Cómo se participa? ¿Necesita entrada el público?
-    a: Los corredores se apuntan mediante inscripción en línea, cuyos detalles aparecen en la web oficial de la prueba. Para el público, seguir la carrera desde la acera es gratuito y no requiere entrada.
+    a: Los corredores se apuntan mediante inscripción en línea, cuyos detalles aparecen en la web oficial de la prueba. Es necesario tener al menos 18 años el día de la carrera. Para el público, seguir la carrera desde la acera es gratuito y no requiere entrada.
   - q: ¿Cuántos días conviene pasar en Barcelona con motivo de la carrera?
     a: Los corredores que vienen del extranjero suelen llegar el viernes o el sábado, de modo que les dé tiempo a recoger el dorsal en la feria del corredor. Muchos alargan la estancia uno o dos días después de la prueba para conocer la ciudad con la carrera ya terminada.
 ---
 
 ## Un domingo de San Valentín junto al mar
 
-La cita es el domingo 14 de febrero de 2027. Durante una mañana, las calles del este de la ciudad dejan de ser de los coches para ser de los corredores, y el 35.º aniversario convierte esta edición en una fecha señalada.
+La cita es el domingo 14 de febrero de 2027. Durante una mañana, las calles del este de la ciudad dejan de ser de los coches para ser de los corredores.
 
 A la línea de salida acuden más de 23.000 participantes procedentes de todo el mundo, y muchos de ellos viajan a Barcelona expresamente para este fin de semana. En los cajones de salida se oye hablar castellano, catalán, inglés, francés e italiano. Son muchas las parejas que corren juntas, algo que en el día de San Valentín salta a la vista.
 
 ## El recorrido y por qué aquí se buscan marcas
 
-Esta prueba tiene fama de ser una de las medias maratones más rápidas de Europa. El trazado es llano, discurre al nivel del mar y aprovecha grandes avenidas en lugar de las estrechas callejuelas del casco antiguo. En las últimas ediciones, la salida y la meta se han situado junto al Parc de la Ciutadella y el Arc de Triomf, de ladrillo rojo, y desde allí la carrera ha puesto rumbo al este.
+Esta prueba tiene fama de ser una de las medias maratones más rápidas de Europa. El trazado es llano, discurre al nivel del mar y aprovecha grandes avenidas en lugar de las estrechas callejuelas del casco antiguo. En las últimas ediciones, la carrera ha salido de las inmediaciones del Parc de la Ciutadella y el Arc de Triomf, de ladrillo rojo, ha puesto rumbo al este y ha regresado a la misma zona para la llegada.
 
 A partir de ese punto, el recorrido suele pasar por:
 
@@ -47,7 +47,7 @@ La mayoría de los corredores llevan al cajón de salida una prenda desechable, 
 
 Aquí no se venden entradas para el público: la participación se gestiona mediante inscripción en línea. La organización publica en la web de la carrera la información sobre la inscripción, las categorías y el mapa oficial del recorrido. Seguir la prueba desde la acera es gratuito y está al alcance de cualquiera.
 
-En fines de semana de carrera como este, los participantes recogen el dorsal en la feria del corredor durante los días previos a la salida. Por eso los inscritos que vienen del extranjero suelen llegar a Barcelona el viernes o el sábado. Así, además, tienen ocasión de recorrer a pie parte del trazado y de tener claro el camino hasta la salida antes del domingo.
+La recogida de dorsales es en la feria del corredor el viernes 12 y el sábado 13 de febrero, de 9:00 a 20:00 ambos días. El día de la carrera no se entregan dorsales. Por eso los inscritos que vienen del extranjero suelen llegar a Barcelona el viernes o el sábado. Así, además, tienen ocasión de recorrer a pie parte del trazado y de tener claro el camino hasta la salida antes del domingo.
 
 ## Cómo llegar a la línea de salida
 

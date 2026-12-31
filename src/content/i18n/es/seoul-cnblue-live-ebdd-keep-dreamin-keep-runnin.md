@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: seoul-cnblue-live-ebdd-keep-dreamin-keep-runnin
-srcHash: 'c0dbbd4e7d70'
+srcHash: '47e2583ca284'
 title: 'CNBLUE Live ''EBDD - KEEP DREAMIN'', KEEP RUNNIN'': fechas, entradas y recinto (Seúl)'
 description: CNBLUE Live 'EBDD - KEEP DREAMIN', KEEP RUNNIN' es el concierto que CNBLUE ofrece en Seúl en 2027, el 20 y el 21 de febrero, en el KSPO Dome del Parque Olímpico (Songpa-gu). Las entradas se venden en Ticketlink (ticketlink.co.kr).
-quickAnswer: CNBLUE Live 'EBDD - KEEP DREAMIN', KEEP RUNNIN' es el concierto que CNBLUE ofrece en Seúl en 2027, el 20 y el 21 de febrero, en el KSPO Dome del Parque Olímpico (Songpa-gu). Las entradas se venden en Ticketlink (ticketlink.co.kr). Las dos noches se agotaron en cuanto se abrió la venta general. Toda la información oficial sobre entradas corresponde a Ticketlink, y la parada de metro más cercana al recinto es la estación Olympic Park, en la línea 5.
+quickAnswer: CNBLUE Live 'EBDD - KEEP DREAMIN', KEEP RUNNIN' es el concierto que CNBLUE ofrece en Seúl en 2027, el 20 y el 21 de febrero, en el KSPO Dome del Parque Olímpico (Songpa-gu). Las entradas se venden en Ticketlink (ticketlink.co.kr). El concierto del sábado es a las 18:00 y el del domingo, a las 17:00. Toda la información oficial sobre entradas corresponde a Ticketlink, y la parada de metro más cercana al recinto es la estación Olympic Park, en la línea 5.
 faq:
   - q: ¿Cuándo y dónde es el concierto de CNBLUE 'KEEP DREAMIN', KEEP RUNNIN'' en Seúl?
-    a: Las fechas en Seúl son el 20 y el 21 de febrero de 2027, y el recinto de ambas noches es el KSPO Dome, en el Parque Olímpico de Songpa-gu.
+    a: Las fechas en Seúl son el 20 y el 21 de febrero de 2027, y el recinto de ambas noches es el KSPO Dome, en el Parque Olímpico de Songpa-gu. El concierto del sábado es a las 18:00 y el del domingo, a las 17:00.
   - q: ¿Dónde se venden las entradas?
-    a: La plataforma oficial de venta es Ticketlink (ticketlink.co.kr). Las dos noches se agotaron en cuanto se abrió la venta general, así que Ticketlink es el único canal oficial para cualquier localidad que vuelva a quedar libre.
+    a: La plataforma oficial de venta es Ticketlink (ticketlink.co.kr). Ticketlink también gestiona las localidades que vuelvan a quedar libres.
   - q: ¿Cómo se llega en metro al KSPO Dome?
     a: La parada del Parque Olímpico es la estación Olympic Park, en la línea 5, y el KSPO Dome se encuentra dentro del parque. En la web del propio Parque Olímpico se indican los itinerarios desde cada estación cercana.
   - q: ¿Qué conviene llevar al concierto?
@@ -22,28 +22,28 @@ faq:
 
 CNBLUE nunca ha necesitado bailarines. Desde su debut en 2010 con «I'm a Loner», el grupo se ha distinguido en el circuito del K-pop por algo que pocos artistas hacen: componer sus canciones y tocar en directo la guitarra, el bajo y la batería. Jung Yong-hwa, Kang Min-hyuk y Lee Jung-shin encabezan un repertorio construido sobre riffs de rock y estribillos para corear.
 
-Este es su primer concierto en solitario en el KSPO Dome. Sus fans, conocidos como BOICE, llevan más de una década llenando salas más pequeñas de Seúl, de modo que el salto a uno de los mayores recintos cubiertos de la ciudad es la gran noticia. El título completo es '2027 CNBLUE LIVE EBATWICON - KEEP DREAMIN', KEEP RUNNIN''.
+Este es su primer concierto en solitario en el KSPO Dome. Sus fans, conocidos como BOICE, llevan más de una década llenando salas más pequeñas de Seúl, de modo que el salto a uno de los mayores recintos cubiertos de la ciudad es la gran noticia. La abreviatura oficial del concierto es EBDD.
 
-## Fechas, entradas y lleno absoluto
+## Fechas y entradas
 
 Las fechas en Seúl son el 20 y el 21 de febrero de 2027, y el KSPO Dome acoge ambas noches. La plataforma oficial de venta es Ticketlink (ticketlink.co.kr), donde figuran los planos de asientos y los detalles de las entradas para las dos funciones.
 
-Las entradas de las dos noches están agotadas: desaparecieron en cuanto se abrió la venta general. Por eso, Ticketlink es el único canal oficial para cualquier localidad que vuelva a quedar libre. En los grandes recintos coreanos, las entradas suelen ir vinculadas a la reserva del comprador, así que la reventa en páginas no oficiales entraña riesgos.
+El concierto del sábado es a las 18:00 y el del domingo, a las 17:00. Ticketlink también gestiona las localidades que vuelvan a quedar libres. En los grandes recintos coreanos, las entradas suelen ir vinculadas a la reserva del comprador, así que la reventa en páginas no oficiales entraña riesgos.
 
 - **Fechas:** 20 y 21 de febrero de 2027
 - **Recinto:** KSPO Dome, Parque Olímpico, Seúl
 - **Entradas:** ticketlink.co.kr
-- **Estado:** agotadas en la venta general
+- **Horarios de inicio:** sábado a las 18:00 y domingo a las 17:00
 
 ## El KSPO Dome por dentro
 
-El KSPO Dome se encuentra en el Parque Olímpico de Songpa-gu, la gran zona verde creada con motivo de los Juegos Olímpicos de Seúl de 1988. Se trata de una cúpula amplia y baja. Las gradas se elevan con fuerte pendiente en torno a la pista, de manera que incluso desde los niveles superiores el escenario se ve desde arriba y no de frente.
+El KSPO Dome se encuentra en el Parque Olímpico de Songpa-gu, la gran zona verde creada con motivo de los Juegos Olímpicos de Seúl de 1988. Se trata de una cúpula amplia y baja. En algunas de las localidades adicionales, las barandillas o los equipos de producción pueden obstaculizar la vista, y no se admiten devoluciones por estas limitaciones de visibilidad.
 
-Es uno de los recintos habituales de Seúl para los grandes conciertos de K-pop y de rock. Su forma de cuenco favorece a un trío: el sonido sale de un extremo y el anillo de asientos ofrece a cada sector una vista despejada de la tarima de la batería.
+Es uno de los recintos habituales de Seúl para los grandes conciertos de K-pop y de rock. Su forma de cuenco favorece a un trío. El sonido sale de un extremo y algunas localidades tienen visibilidad reducida.
 
 ## Cómo llegar al Parque Olímpico
 
-La parada de metro de referencia es la estación Olympic Park, en la línea 5; desde allí se entra a pie en el propio parque. El recinto se alza entre los senderos y los jardines de esculturas, y las noches de concierto basta con seguir a la multitud de bastones luminosos para llegar.
+Tome la línea 5 de metro hasta la estación Olympic Park y desde allí entre a pie en el parque. El recinto se alza entre los senderos y los jardines de esculturas, y las noches de concierto basta con seguir a la multitud de bastones luminosos para llegar.
 
 Quienes vienen desde el centro suelen preferir el metro al taxi. Tras el último bis, las calles que rodean el parque se colapsan, y las colas de la estación avanzan más deprisa que el tráfico. En la web del propio Parque Olímpico se indican los itinerarios desde cada estación cercana.
 

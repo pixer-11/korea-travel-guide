@@ -1,34 +1,34 @@
 ---
 lang: es
 slug: seville-el-rinconcillo
-srcHash: '3cf7d1d09768'
+srcHash: 'b8c7c69ac57c'
 title: 'El Rinconcillo: dónde comer en Sevilla (4,3★)'
-description: 'El Rinconcillo, en el Casco Antiguo cerca de la Alameda de Hércules, es el bar de tapas más antiguo de Sevilla, con historia desde 1670: ve por las espinacas con garbanzos, el salmorejo y los embutidos cortados en la barra de mármol, todo regado con una copa de su extensa carta de vinos de Jerez y Rioja. 4,3★ (15.169 reseñas). Qué dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Rinconcillo, en el Casco Antiguo cerca de la Alameda de Hércules, es el bar de tapas más antiguo de Sevilla, con historia desde 1670: ve por las espinacas con garbanzos, el salmorejo y los embutidos cortados en la barra de mármol, todo regado con una copa de su extensa carta de vinos de Jerez y Rioja. Es un lugar muy popular y muy bien valorado, así que el consejo honesto es contar con esperar y ver el ritual de la cuenta anotada con tiza en la barra como parte del espectáculo, no como una molestia.'
+description: El Rinconcillo, en Santa Catalina, en el Casco Antiguo, es el bar de tapas más antiguo de Sevilla y data de 1670. Prueba las espinacas con garbanzos, el salmorejo y los embutidos cortados en la barra de caoba, todo regado con una copa de su extensa carta de vinos de Jerez y Rioja. 4,3★ (15.169 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: El Rinconcillo, en Santa Catalina, en el Casco Antiguo, es el bar de tapas más antiguo de Sevilla y data de 1670. Prueba las espinacas con garbanzos, el salmorejo y los embutidos cortados en la barra de caoba, todo regado con una copa de su extensa carta de vinos de Jerez y Rioja. Es un lugar muy popular, así que cuenta con tener que esperar y disfruta del ritual de ver cómo anotan tu cuenta con tiza en la barra como parte del espectáculo.
 faq:
   - q: ¿Necesito reserva?
-    a: 'El Rinconcillo no funciona con un sistema de reservas típico para su zona de barra: la mayoría de los visitantes simplemente llega y busca sitio en la barra o espera una mesa. Llegar más temprano dentro del horario de servicio reduce la espera.'
+    a: Puedes reservar mesa en el restaurante. En el bar de tapas, la mayoría de los visitantes llega sin más y busca sitio en la barra o espera a que quede libre una mesa. Llegar más temprano dentro del horario de servicio reduce la espera.
   - q: ¿Cuál es el plato imprescindible?
     a: Las espinacas con garbanzos son la especialidad de la casa, junto con el jamón cortado en la barra y un salmorejo frío en los meses de más calor.
   - q: ¿Cuánto debo esperar gastar?
-    a: 'Se sitúa en un rango medio para los bares de tapas de Sevilla: ni barato ni con precios de alta cocina. Lo habitual es compartir varias tapas más vino por persona, en lugar de pedir un plato individual completo.'
+    a: Lo habitual es compartir varias tapas más vino por persona, en lugar de pedir un plato individual completo.
   - q: ¿Cuál es el horario de apertura?
-    a: 'Los horarios pueden variar, y este local es conocido por cerrar varios días de la semana: confirma siempre el horario actual directamente antes de cruzar la ciudad para ir.'
+    a: El horario habitual es de 13:00 a 1:30 todos los días. El Rinconcillo cierra el 25 de diciembre, el 1 de enero y el 6 de enero.
   - q: ¿Está a distancia a pie de los principales lugares de interés?
     a: 'Sí: está a unos 10-12 minutos a pie de la Catedral de Sevilla y del Metropol Parasol, y cerca de la zona de ambiente nocturno de la Alameda de Hércules, lo que facilita combinarlo con una visita al casco antiguo.'
 ---
 
 ## Por qué ir
 
-Algunos restaurantes venden comida; El Rinconcillo vende continuidad. El edificio funciona como taberna desde 1670, y la sala en sí ya cuenta gran parte de la historia antes de que llegue el primer plato: estanterías de madera oscura repletas de botellas hasta el techo, azulejos pintados a mano suavizados por el paso del tiempo, jamones colgando sobre la barra de zinc, y siglo y medio de cuentas de los camareros que aún se anotan con tiza sobre el mostrador de madera en lugar de imprimirse en un ticket.
+Algunos restaurantes venden comida; El Rinconcillo vende continuidad. El edificio funciona como taberna desde 1670 y, antes de que llegue el primer plato, la propia sala ya cuenta gran parte de su historia, con estanterías de madera oscura repletas de botellas hasta el techo, azulejos pintados a mano cuyos bordes ha suavizado el paso del tiempo, jamones colgados sobre la barra de caoba y una tradición de siglo y medio que los camareros mantienen viva al anotar las cuentas con tiza en el mostrador de madera en lugar de imprimirlas en un ticket.
 
 Aquí no se viene buscando novedad, sino porque este es el modelo que todos los demás bares de tapas históricos de Andalucía llevan generaciones copiando.
 
 ## Cómo llegar
 
-El Rinconcillo se encuentra en Calle Gerona, 40, en el Casco Antiguo, en el extremo norte del casco histórico, donde este se funde con el barrio de la Alameda de Hércules. Está a un cómodo paseo de 10-12 minutos de la Catedral y del Metropol Parasol (Las Setas), y a una distancia similar de la plaza llena de bares de la Alameda si vienes de pasear por esa zona.
+El Rinconcillo se encuentra en Calle Gerona, 40, en el barrio de Santa Catalina, en el Casco Antiguo. Está a un cómodo paseo de 10-12 minutos de la Catedral y del Metropol Parasol (Las Setas), y a una distancia similar de la plaza llena de bares de la Alameda si vienes de pasear por esa zona.
 
-No hay una parada de metro justo encima: el centro histórico de Sevilla es lo bastante compacto y de baja altura como para que caminar o tomar un taxi corto desde donde te alojes sea la forma habitual de llegar. Si vienes de más lejos, las líneas de autobús urbano C1/C2 bordean las rondas del casco antiguo, pero, sinceramente, la mayoría de los visitantes llega caminando como parte de un recorrido más amplio por el barrio antiguo.
+No hay una parada de metro justo a la puerta. El centro histórico de Sevilla es lo bastante compacto como para que lo habitual sea llegar a pie o en un breve trayecto en taxi. Si vienes de más lejos, las líneas de autobús urbano C1/C2 bordean las rondas del casco antiguo, pero, sinceramente, la mayoría de los visitantes llega caminando como parte de un recorrido más amplio por el barrio antiguo.
 
 ## Qué comer
 
@@ -36,7 +36,7 @@ Empieza por los clásicos en lugar de improvisar: las espinacas con garbanzos (e
 
 ## Cuándo ir
 
-Este es un local genuinamente concurrido y muy querido —acumula miles de reseñas y una valoración alta por buenas razones—, así que no hay realmente ninguna hora "secreta" por descubrir. Lo que sí puedes controlar es llegar justo cuando abre el servicio en lugar de a la clásica hora punta española de las 21 o 22h, cuando la zona de barra se llena hasta los topes y las mesas rotan lentamente.
+Es un local muy concurrido y muy querido, así que ya no queda ninguna hora secreta por descubrir. Lo que sí puedes controlar es llegar justo cuando abre el servicio en lugar de a la clásica hora punta española de las 21 o 22h, cuando la zona de barra se llena hasta los topes y las mesas rotan lentamente.
 
 Comprueba siempre los días y horarios de apertura actuales antes de ir, ya que los restaurantes españoles —incluso instituciones como esta— cambian su horario semanal, y no querrás cruzar todo el casco antiguo para encontrarte las persianas bajadas.
 
@@ -44,9 +44,9 @@ Comprueba siempre los días y horarios de apertura actuales antes de ir, ya que 
 
 Pide en la barra en español, aunque sea con unas pocas palabras —"una de espinacas", "un poco de jamón"— y no te sorprendas ni te ofendas si el camarero anota tu cuenta directamente con tiza sobre el mostrador de madera frente a ti; es el sistema centenario de la casa, no un error, y se suma con toda honestidad cuando llega el momento de pagar.
 
-Quedarse de pie en la barra en lugar de esperar una mesa es más rápido y también más fiel a cómo funciona realmente el lugar: las mesas se llenan y rotan despacio, mientras que la barra se mueve rápido y te permite pedir por tandas. No es obligatorio dejar propina como en Estados Unidos; lo habitual es redondear la cuenta o dejar algo de cambio.
+Tomar las tapas de pie en la barra es más rápido y encaja mejor con la forma en que funciona el local. Las mesas se llenan y tardan en quedar libres, mientras que en la barra todo va más rápido y puedes ir pidiendo por tandas. No es obligatorio dejar propina como en Estados Unidos; lo habitual es redondear la cuenta o dejar algo de cambio.
 
-El error más común de los visitantes es tratarlo como un restaurante con servicio de mesa y sistema de reservas: en realidad no es ese tipo de sitio, y llegar esperando que te sienten de inmediato, carta en mano, hace perder el sentido de un bar pensado para recorrerse de pie, plato a plato, entre la multitud.
+Si quieres comer sentado, puedes reservar mesa en el restaurante. Para tomar tapas en la barra, basta con que te acerques y vayas probando la carta de pie, plato a plato, entre la gente.
 
 ## Qué combinar cerca
 

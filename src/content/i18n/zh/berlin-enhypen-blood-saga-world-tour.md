@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-enhypen-blood-saga-world-tour
-srcHash: '8c8497b7de59'
+srcHash: '1dc668dab557'
 title: ENHYPEN BLOOD SAGA世界巡演柏林站：日期、门票与场馆
 description: ENHYPEN BLOOD SAGA世界巡演柏林站共两场，日程为2027年3月5日和6日，地点为弗里德里希斯海因（Friedrichshain）的Uber Arena。
 quickAnswer: ENHYPEN BLOOD SAGA世界巡演柏林站共两场，日程为2027年3月5日和6日，地点为弗里德里希斯海因（Friedrichshain）的Uber Arena。第二场是因需求旺盛而加开的加场（德语称Zusatzshow）。门票和演出详情由场馆在其官网uber-arena.de上发布。
@@ -55,7 +55,8 @@ faq:
 了解几条当地习惯，整晚会顺利不少。
 
 - **交通票**：纸质BVG车票上车前需在站台上的小型打票机打票。柏林的查票员会当场罚款。许多游客改用BVG应用程序购票。
-- **箱包规定**：德国的体育馆通常对包的尺寸有所限制，场馆在uber-arena.de上公布现行规定。
+- **箱包规定**：随身携带的包必须比A4纸（21 × 29.7厘米）小，持票人一旦离开场馆，门票即作废。
+- **未满16岁的观众**：须由父母一方、监护人或获授权的成年人陪同，陪同者也须持有门票。
 - **杯子押金**：德国许多场馆对饮料杯收取押金（*Pfand*），归还杯子即可退还。
 - **应援棒**：ENGENE会带上官方应援棒，联网的应援棒往往能与演出灯光同步。
 - **周边**：官方周边的队伍常常在开门前几小时就在广场上排起，粉丝一般会分头行动，一人排周边，另一人在入场队伍里占位。

@@ -31,9 +31,9 @@ tags:
 quickAnswer: Foo Fighters en Lima is a single stadium show on March 3, 2027, at Estadio San Marcos in Lima, Peru, as part of the band's Take Cover Tour. Tickets and event details are published on Ticketmaster Peru (ticketmaster.pe). The stadium is on the Universidad Nacional Mayor de San Marcos campus, so most fans coming from Miraflores or Barranco travel by taxi or ride-hailing app.
 faq:
   - q: When and where is Foo Fighters en Lima?
-    a: The date is March 3, 2027, a Wednesday, and the venue is Estadio San Marcos. The stadium is on the Ciudad Universitaria campus of Universidad Nacional Mayor de San Marcos, which fronts Avenida Universitaria and Avenida Venezuela in western central Lima.
+    a: The show is at 8pm on Wednesday, March 3, 2027, at Estadio San Marcos. The stadium is on the Ciudad Universitaria campus of Universidad Nacional Mayor de San Marcos, which fronts Avenida Universitaria and Avenida Venezuela in western central Lima.
   - q: Where are tickets sold?
-    a: Ticketmaster Peru (ticketmaster.pe) is the official ticketing platform. It publishes the ticket categories, stadium map and prices in soles. Buyers are usually asked for a DNI or passport number.
+    a: Tickets are sold exclusively online through Ticketmaster Peru at ticketmaster.pe and delivered only through Quentro. The minimum age is eight, and minors must come with a responsible adult. Buyers are usually asked for a DNI or passport number.
   - q: How do people get to Estadio San Marcos from Miraflores?
     a: Most visitors use a taxi or a ride-hailing app such as Uber, Cabify or InDrive, because neither Metro Line 1 nor the Metropolitano stops at the campus. Weekday evening traffic is heavy, so fans usually allow much longer than the distance suggests.
   - q: How do fans get home after the show?
@@ -42,11 +42,12 @@ faq:
     a: 'Early March is the end of Lima''s summer: warm, often sunny days and very little rain on the coast. Evenings in the open-air stadium cool down with the sea breeze, so many fans bring a light layer.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## One night, one stadium
 
-Lima gets one date. Foo Fighters' Take Cover Tour reaches Estadio San Marcos on March 3, 2027. That is a Wednesday, so the city's evening traffic and the concert crowd share the same roads.
+Lima gets one date. Foo Fighters' Take Cover Tour reaches Estadio San Marcos on March 3, 2027, with an 8pm start. That is a Wednesday, so the city's evening traffic and the concert crowd share the same roads.
 
 The band needs little introduction. Dave Grohl started Foo Fighters in the mid-1990s after Nirvana, and three decades of stadium-sized choruses followed. "Everlong", "Learn to Fly", "The Pretender" and "Best of You" are the songs a Lima crowd usually knows word for word. The night's actual setlist is the band's call, and nobody publishes it in advance.
 
@@ -60,13 +61,13 @@ The ground is an open-air bowl. There is no roof between you and the Lima sky. O
 
 ## Tickets on ticketmaster.pe
 
-All ticketing runs through one platform. Ticketmaster Peru, at **ticketmaster.pe**, publishes the ticket categories, the stadium map and the event information for this show. Prices are listed there in Peruvian soles, along with any service fees.
+Tickets are sold exclusively online through Ticketmaster Peru at **ticketmaster.pe**, which publishes the ticket categories, the stadium map and the event information for this show. Tickets are delivered only through Quentro. The minimum age is eight, and minors must come with a responsible adult.
 
 A few practical points about how Peruvian ticketing usually works:
 
 - Accounts and purchases normally ask for an ID number: a DNI for Peruvians, a passport number for foreign visitors.
 - Stadium shows in Lima are usually split into sections by distance from the stage, often with a standing field area and seated stands behind.
-- Resale sold outside the official platform is a common source of fake tickets at big Lima concerts. Fans usually stick to Ticketmaster.
+- Tickets resold outside the official platform are a common source of fake tickets at big Lima concerts. Fans usually stick to Ticketmaster.
 
 ## Crossing Lima to Avenida Universitaria
 
@@ -82,7 +83,7 @@ Lima crowds treat stadium shows as an occasion. The lines along the campus perim
 
 What attendees usually do on the night:
 
-- **Carry ID.** Ticket checks at Lima stadiums can include matching a name or document.
+- **Have your ticket ready.** Tickets for this show are not issued in individual attendees' names.
 - **Travel light.** Security checks bags at the gate. Large bags, umbrellas and outside bottles are commonly refused at Peruvian stadium concerts. The event page on ticketmaster.pe lists the venue's rules.
 - **Bring a layer.** The day can be hot, but the coastal breeze cools the open bowl after dark.
 - **Expect soles.** Cards and mobile payment are common in Lima, but small cash in soles makes vendor stalls outside the gates easier.

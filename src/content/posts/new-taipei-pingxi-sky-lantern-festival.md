@@ -29,7 +29,7 @@ tags:
 quickAnswer: The Pingxi Sky Lantern Festival in Pingxi District, New Taipei, has two evenings in 2027, February 20 and 27, with mass lantern releases at Shifen Sky Lantern Square and Pingxi Junior High School. The organiser is the New Taipei City Government's Tourism and Travel Department, and questions about tickets or release slots go there. Most visitors arrive on the Pingxi Line and make a day of the valley before the lanterns go up after dark.
 faq:
   - q: When is the 2027 Pingxi Sky Lantern Festival?
-    a: The 2027 dates are two Saturday evenings, February 20 and February 27. Mass lantern releases are held at Shifen Sky Lantern Square and Pingxi Junior High School.
+    a: The 2027 dates are two Saturday evenings, February 20 and February 27. Mass lantern releases are held at Shifen Sky Lantern Square on February 20 and Pingxi Junior High School on February 27.
   - q: How do I get to the festival from Taipei?
     a: Most visitors take the train to Ruifang and change to the Pingxi Line. Shifen Station serves Shifen Old Street and Pingxi Station serves Pingxi village. EasyCard works on these trains. Roads into the valley are narrow, so few people drive on festival nights.
   - q: Who organises the festival and handles tickets?
@@ -40,6 +40,7 @@ faq:
     a: Shifen Waterfall is within walking distance of Shifen. Jingtong at the end of the Pingxi Line has an old wooden station. Houtong, near Ruifang on the main line, is a former mining village known for its cats.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 Paper, a bamboo frame, a wire ring and a wad of fuel-soaked paper: that is all a sky lantern is. Put a few hundred of them on a school sports field in a narrow mountain valley, light them together, and the night sky above Pingxi fills with slow orange squares. That moment is why people ride a single-track branch line into the hills in February.
@@ -52,7 +53,7 @@ The custom here goes back to the Qing-era settlers of these hills. When bandits 
 
 ## Where the lanterns go up
 
-The festival has two venues: **Shifen Sky Lantern Square** and **Pingxi Junior High School**. Both host mass releases, where staff light batches of lanterns at once so they rise together rather than one by one.
+The festival takes place at **Shifen Sky Lantern Square** on February 20 and **Pingxi Junior High School** on February 27. Both host mass releases, where staff light batches of lanterns at once so they rise together rather than one by one.
 
 Shifen is the busier of the two settlements and the one most visitors know. Its old street runs along the railway itself, with shops on both sides and the train passing between them. Pingxi village, further up the line, is smaller and steeper. The organiser, the New Taipei City Government's Tourism and Travel Department, handles the release schedule and any ticketing or registration for the mass launches.
 
@@ -88,4 +89,4 @@ The lanterns are an evening affair, which leaves daylight for the rest of the li
 - **Pingxi Old Street**, a short, steep lane under the railway viaduct.
 - **Houtong**, on the main line near Ruifang, a former mining village now known for its resident cats.
 
-Seen in that order, the day ends where the crowd gathers: back at the release grounds, waiting for the first batch of paper to lift.
+After Houtong, head back to Shifen Sky Lantern Square on February 20 or Pingxi Junior High School on February 27 for the evening releases.

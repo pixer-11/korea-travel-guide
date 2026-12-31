@@ -52,13 +52,7 @@ place:
 tags:
   - goa
   - museum
-quickAnswer: >-
-  The Naval Aviation Museum sits on Bogmalo Road near Dabolim, a short hop from
-  Goa's airport, and is the only museum of its kind in Asia. Give it 90 minutes
-  to two hours: an outdoor aircraft park with retired fighter jets and
-  helicopters, plus an indoor gallery tracing Indian naval aviation back to
-  1947. It's closed Mondays, and weekends fill up between 11am and 5pm, so aim
-  for a weekday morning right after the 9:30am opening.
+quickAnswer: The Naval Aviation Museum sits on Bogmalo Road near Dabolim, a short hop from Goa's airport, and is the only museum of its kind in Asia. Give it 90 minutes to two hours for an outdoor aircraft park with retired fighter jets and helicopters, plus an indoor gallery tracing Indian naval aviation back to 1951. It's closed Mondays, and weekends fill up between 11am and 5pm, so aim for a weekday morning right after the 9:30am opening.
 faq:
   - q: How much time should I plan for the visit?
     a: About 90 minutes to two hours covers both the outdoor aircraft park and the indoor gallery at a comfortable pace.
@@ -72,7 +66,7 @@ faq:
     a: Yes, Bogmalo Beach is just down the road and pairs well with a morning museum visit followed by an afternoon at the beach.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -92,7 +86,7 @@ Most visitors arrive by taxi, rented scooter, or as part of a Bogmalo Beach day 
 
 ## What's inside
 
-The indoor gallery is where the story unfolds. Photographs, uniforms, cockpit instruments and scale models walk you through Indian naval aviation since 1947, including its role in the 1971 war.
+The indoor gallery is where the story unfolds. Photographs, uniforms, cockpit instruments and scale models walk you through Indian naval aviation since 1951, including its role in the 1971 war.
 
 Outside, the aircraft park is the real draw. You'll find:
 
@@ -114,14 +108,14 @@ The outdoor park has little shade, so an early slot also means cooler air and so
 
 This is a well-visited, well-reviewed stop on the Goa circuit, not a quiet find, so timing your visit matters more than finding a secret entrance.
 
-- **Go early on a weekday**: mornings right after 9:30am opening are your best shot at empty aircraft for photos.
+- **Go early on a weekday**: mornings right after the 9:30am opening are your best shot at empty aircraft for photos.
 - **Avoid Saturday/Sunday 11am-5pm**: that's the forecast peak window, when tour groups and families cluster.
-- **Pay at the gate**: check current entry fees and payment options on-site before you go; carry small notes just in case.
+- **Pay at the gate**: check payment options when you arrive and carry small notes just in case.
 - **Wear closed shoes**: the aircraft park is outdoors on tarmac and gravel, and there's genuine walking involved between exhibits.
 - **Ask about cockpit access**: some aircraft allow you to climb in briefly. Staff nearby can tell you which ones on the day.
 - **Combine it with Bogmalo Beach**: locals and repeat visitors often pair the museum with an afternoon at the beach just down the road, since the heat peaks right when the museum gets busiest.
 
-The most common tourist mistake is treating it as a quick 20-minute photo stop. Budget the full 90 minutes, the indoor gallery rewards slow reading, and rushing past it means missing most of the actual history.
+The most common tourist mistake is treating it as a quick 20-minute photo stop. Budget the full 90 minutes. The indoor gallery rewards slow reading, and rushing past it means missing most of the actual history.
 
 ## Good to know before you leave
 

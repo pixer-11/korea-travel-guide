@@ -62,11 +62,12 @@ faq:
   - q: How do I get there from Canberra's city centre?
     a: It's at Parkes Place East in the Parliamentary Triangle, about a 30–40 minute flat walk south from Civic over the Commonwealth Avenue Bridge. Transport Canberra buses also serve the area, and there are visitor car parks nearby. Check the journey planner for routes and the signs at the car park entry for current parking rates.
   - q: What are the must-see works?
-    a: Start with The Aboriginal Memorial, the 200 painted hollow log coffins near the entrance. Then see Jackson Pollock's Blue Poles, Monet's Waterlilies and Sidney Nolan's Ned Kelly series. Outside, visit James Turrell's Skyspace and Fujiko Nakaya's fog sculpture. Displays rotate, so check the website if you're coming for one work.
+    a: Start with The Aboriginal Memorial, the 200 painted hollow log coffins. Then see Jackson Pollock's Blue Poles, Monet's Waterlilies and Sidney Nolan's Ned Kelly series. Outside, visit James Turrell's Skyspace. Fujiko Nakaya's fog sculpture is closed for maintenance until mid-2027. Building works run until 2030 and Blue Poles is due to spend five months in Western Australia in 2027, so check the website if you're coming for one work.
   - q: What else is nearby?
     a: The High Court of Australia is next door, and the National Portrait Gallery is just across the lawn. Questacon is a short walk along Lake Burley Griffin. Old Parliament House and Parliament House are a little further south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A concrete fortress on the lake
@@ -100,14 +101,14 @@ The collection rotates, so check the website if one particular work is the reaso
 
 ## Out the back: fog, sky and sculpture
 
-The Sculpture Garden runs from the building down towards Lake Burley Griffin. Paths wind through native planting, past large bronzes and steel pieces. You can walk it before or after your gallery visit.
+The Sculpture Garden runs from the building down towards Lake Burley Griffin. Paths wind through native planting, past large bronzes and steel pieces, though parts of the garden are closed during the building works. You can walk it before or after your gallery visit.
 
 Two works here are unique to this site:
 
-- **Fujiko Nakaya's fog sculpture** releases artificial mist over a marshy pond at scheduled times. Ask at the information desk when the next release is.
-- **James Turrell's *Within without***, a Skyspace. You walk through a turquoise-walled pool and up a ramp into a domed chamber with an open oculus. Sit on the stone bench and the sky becomes a framed, flat field of colour.
+- **Fujiko Nakaya's fog sculpture** releases artificial mist over a marshy pond. It is closed for maintenance until mid-2027.
+- **James Turrell's *Within without***, a Skyspace in the Australian Garden on the south side of the building. You walk into a pyramid with soft red ochre walls, past turquoise water, and on into a domed chamber with an open oculus. Sit on the stone bench and the sky becomes a framed, flat field of colour.
 
-Both depend on the weather. The Skyspace works best on a clear day.
+The Skyspace works best on a clear day.
 
 ## Getting to Parkes Place
 

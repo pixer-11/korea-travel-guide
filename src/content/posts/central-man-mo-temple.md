@@ -1,6 +1,6 @@
 ---
 title: 'Man Mo Temple: Sheung Wan Travel Guide (4.3★)'
-description: Man Mo Temple on Hollywood Road in Sheung Wan is open daily 8am–6pm, and the calmest visit is right at opening on a weekend (8–9am) or really any weekday hour, since crowds build fast between 11am and 4pm on Saturdays and Sundays. 4.3★ (7,314 reviews). What visitors say, hours, and tips.
+description: Man Mo Temple on Hollywood Road in Sheung Wan usually opens from 8am to 6pm, and the calmest visit is from 8am to 9am on a weekend or really any weekday hour, since crowds build fast between 11am and 4pm on Saturdays and Sundays. 4.3★ (7,314 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sheung Wan
 category: attraction
@@ -58,38 +58,21 @@ place:
 tags:
   - sheung wan
   - historic site
-quickAnswer: >-
-  Man Mo Temple on Hollywood Road in Sheung Wan is open daily 8am–6pm, and the
-  calmest visit is right at opening on a weekend (8–9am) or really any weekday
-  hour, since crowds build fast between 11am and 4pm on Saturdays and Sundays.
-  Budget 20-30 minutes to take in the incense spirals and the two altars to Man
-  (literature) and Mo (war). It's free to enter, though a small donation is
-  customary.
+quickAnswer: Man Mo Temple on Hollywood Road in Sheung Wan usually opens from 8am to 6pm, and the calmest visit is from 8am to 9am on a weekend or really any weekday hour, since crowds build fast between 11am and 4pm on Saturdays and Sundays. Budget 20-30 minutes to take in the incense spirals and the two altars to Man (literature) and Mo (war). It's free to enter, though a small donation is customary.
 faq:
   - q: How much does it cost to enter Man Mo Temple?
-    a: >-
-      Entry is free, though a small donation is customary, especially if you're
-      taking photos or lighting incense.
+    a: Entry is free, though a small donation is customary, especially if you're taking photos or lighting incense.
   - q: What are the opening hours?
-    a: >-
-      The temple is open daily from 8am to 6pm, with no variation across the
-      week.
+    a: The temple usually opens daily from 8am to 6pm. On the first and fifteenth days of each lunar month and on temple festival days, it opens from 7am to 6pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday visits are calm throughout the day. On weekends, go right at
-      opening, between 8am and 9am, and avoid 11am–4pm when it's busiest.
+    a: Weekday visits are calm throughout the day. On weekends, go between 8am and 9am and avoid 11am to 4pm when it's busiest.
   - q: How do I get there by MTR?
-    a: >-
-      Take the Island Line to Sheung Wan Station, Exit A2, then walk about 10
-      minutes uphill on Hollywood Road. Central Station's Exit D2 via the
-      Mid-Levels escalator also works.
+    a: Take the Island Line to Sheung Wan Station, Exit A2, then walk about 10 minutes uphill on Hollywood Road. Central Station's Exit D2 via the Mid-Levels escalator also works, but you'll need to walk uphill before 10am while the escalator runs downhill.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 20-30 minutes taking in the two main altars, the
-      incense spirals, and the antique sedan chairs.
+    a: Most visitors spend 20-30 minutes taking in the two main altars, the incense spirals, and the antique sedan chairs.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -116,15 +99,15 @@ Bring a wide-angle lens or just your phone's ultrawide setting if you want the s
 
 The temple sits at 124-130 Hollywood Road in Sheung Wan, an easy walk from Central.
 
-From Sheung Wan MTR station (Island Line), take Exit A2 and walk roughly 10 minutes uphill through the antique shops on Hollywood Road. Alternatively, from Central Station, Exit D2 leads to the Mid-Levels escalator, which drops you close to the temple entrance around Tai Ping Shan Street.
+From Sheung Wan MTR station (Island Line), take Exit A2 and walk roughly 10 minutes uphill through the antique shops on Hollywood Road. Alternatively, from Central Station, Exit D2 leads to the Mid-Levels escalator, which drops you close to the temple entrance around Tai Ping Shan Street. It runs downhill from 6am to 10am and uphill from 10am to midnight, so walk uphill for an early visit.
 
 Either route works well if you're already exploring the antique and art galleries clustered along Hollywood Road and neighboring Cat Street.
 
 ## When to go
 
-The temple keeps the same hours every day of the week: 8am to 6pm.
+The temple usually opens from 8am to 6pm. On the first and fifteenth days of each lunar month and on temple festival days, it opens an hour earlier at 7am.
 
-Crowds are heaviest on weekends between 11am and 4pm, when tour groups tend to funnel through alongside independent travelers. If you're visiting on a Saturday or Sunday, aim to arrive right at opening, around 8am, instead.
+Crowds are heaviest on weekends between 11am and 4pm, when tour groups tend to funnel through alongside independent travelers. If you're visiting on a Saturday or Sunday, aim to arrive around 8am instead.
 
 On weekdays, the flow stays manageable across the whole day, so there's no real need to rush there at dawn if you're coming Monday through Friday.
 
@@ -135,13 +118,13 @@ This is a working place of worship first, an attraction second, so a few habits 
 - Keep your voice low and don't step directly in front of anyone who's bowing or lighting incense
 - A small donation (a few Hong Kong dollars in the collection box) is customary if you take photos or simply want to be respectful, though entry itself is free
 - Photography is generally tolerated in the main hall, but avoid using flash near worshippers or altars
-- Skip weekend late-mornings if you can, that 11am–4pm stretch is when it feels most crowded and least contemplative
+- Avoid 11am to 4pm at weekends if you can. That's when the temple feels most crowded and least contemplative.
 - The biggest mistake visitors make is treating it as a five-minute photo stop; slow down, let your eyes adjust to the dim light, and the smoke-and-spiral atmosphere reveals itself gradually
 
-Because Man Mo Temple draws heavy year-round foot traffic, don't expect a quiet, undiscovered corner of the city. It's firmly on the well-trodden path, and rightly so. The trick isn't finding it empty, it's timing your visit around the hours when it thins out.
+Because Man Mo Temple draws heavy year-round foot traffic, don't expect a quiet, undiscovered corner of the city. It's firmly on the well-trodden path, and rightly so. The trick is to time your visit for when the crowds thin out.
 
 ## Nearby to combine with your visit
 
 Pair the temple with a wider stroll through Sheung Wan.
 
-Hollywood Road itself is lined with antique dealers and small galleries worth browsing before or after. A few minutes further west, Tai Ping Shan Street has quieter, smaller shrines and a cluster of cafes if you want a coffee break post-visit. The Central–Mid-Levels Escalator is also nearby, useful if you want to continue uphill toward SoHo's restaurants afterward.
+Hollywood Road itself is lined with antique dealers and small galleries worth browsing before or after. A few minutes further west, Tai Ping Shan Street has quieter, smaller shrines and a cluster of cafes if you want a coffee break post-visit. The Central–Mid-Levels Escalator is also nearby, useful from 10am if you want to continue uphill toward SoHo's restaurants afterward.

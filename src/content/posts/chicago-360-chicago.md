@@ -83,7 +83,7 @@ faq:
     a: You're steps from the Magnificent Mile's shopping strip, the Wrigley Building, Tribune Tower, and Oak Street Beach on Lake Michigan — easy to combine with the observatory visit before or after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -99,13 +99,13 @@ If you're coming from downtown or the Loop, it's an easy walk up the Mag Mile, p
 
 ## What to see and do up there
 
-The main deck wraps the tower with floor-to-ceiling glass, and digital markers along the windows point out landmarks and tell you how far you're looking, on a clear day the sightline stretches into three neighboring states across the lake. The signature feature is TILT, a glass-walled platform that tips forward and lowers you outward over the edge of the building, face to the glass, cars 1,000 feet straight down.
+The main deck wraps the tower with floor-to-ceiling glass, and digital markers along the windows point out landmarks and tell you how far you're looking. On a clear day the view stretches into three neighboring states across the lake. The signature feature is TILT, a glass-walled platform that tips forward and lowers you outward over the edge of the building, face to the glass, cars 1,000 feet straight down.
 
 It's a separate, timed add-on with its own short line, so if you want to do it, head there first before the deck gets busy. There's also a bar on the level, pouring cocktails with the same view, which makes this one of the few observation decks where you can reasonably linger rather than snap a photo and leave.
 
 ## When to go
 
-Check the current opening hours before you go, since they can vary by season, but there's typically enough of a window to catch sunset, blue hour, and full night skyline without rushing. The crowd forecast shows weekdays stay fairly even from open to close, so any weekday hour is a reasonably safe bet. Weekends are different: the calm window is early, 9–11am, right after opening, while things build steadily and peak hard between 2pm and 10pm.
+Check the current opening hours before you go, since they can vary by season, but there's typically enough of a window to catch sunset, blue hour, and full night skyline without rushing. Crowds stay fairly even on weekdays, so any weekday hour is a reasonably safe bet. Weekends are different: the calm window is early, 9–11am, right after opening, while things build steadily and peak hard between 2pm and 10pm.
 
 If you're visiting on a Saturday or Sunday, aim to be through the doors by mid-morning, or accept a wait if you'd rather come for sunset.
 
@@ -113,10 +113,10 @@ If you're visiting on a Saturday or Sunday, aim to be through the doors by mid-m
 
 This is one of the most visited attractions on Michigan Avenue, so don't expect a quiet, undiscovered corner. The smart move is timing, not secrecy. Buy tickets online in advance; it saves a ticket-counter line on arrival and lets you walk straight to security. If TILT interests you, do it early in your visit, since the line for it lengthens independently of the main deck's crowd.
 
-Tickets and any bar tab are paid the way you'd expect at any major U.S. attraction (card is standard, cash is rarely needed). There's no real dress code or etiquette quirk here, but do give the window space to people trying to line up a photo without your reflection in it. With a deck this popular, a little patience at the glass goes a long way.
+Pay for tickets and any bar tab by card or mobile payment. Cash isn't accepted for purchases, but there are cash-to-card kiosks on site. There's no real dress code or etiquette quirk here, but do give the window space to people trying to line up a photo without your reflection in it. With a deck this popular, a little patience at the glass goes a long way.
 
 The mistake most first-timers make is treating this purely as a photo op and rushing through in fifteen minutes; the bar and the rotating light of early evening reward slowing down. Pair the visit with a walk to nearby Oak Street Beach or the shops of the Mag Mile so the trip up doesn't feel like the entire afternoon's plan.
 
 ## Good to know before you book
 
-Check current admission prices and any timed-entry requirements before you go, since these are adjusted periodically and aren't worth quoting here as fixed numbers. Allow roughly 60–90 minutes total if you want the deck, TILT, and a drink at the bar; closer to 45 minutes if you're just doing the windows. Bring a light layer even in summer. The air conditioning up top runs cold against all that glass.
+You must choose a visit time when buying your general admission ticket. Join the queue within 30 minutes of your booked time, as entry isn't guaranteed if you're later. Allow roughly 60–90 minutes total if you want the deck, TILT, and a drink at the bar; closer to 45 minutes if you're just doing the windows. Bring a light layer even in summer. The air conditioning up top runs cold against all that glass.

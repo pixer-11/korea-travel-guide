@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-my-son
-srcHash: '523f404ec9ef'
+srcHash: '32f6d5893979'
 title: 'My Son: guía de viaje desde Da Nang (4.5★)'
 description: 'My Son es un conjunto de templos hinduistas de ladrillo rojo, ya erosionados por el tiempo, construidos por el reino de Champa entre los siglos IV y XIV, a unos 40 minutos de Hoi An o 1.5 horas al suroeste de Da Nang. 4.5★ (13,228 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: My Son es un conjunto de templos hinduistas de ladrillo rojo, ya erosionados por el tiempo, construidos por el reino de Champa entre los siglos IV y XIV, a unos 40 minutos de Hoi An o 1.5 horas al suroeste de Da Nang. Abre todos los días de 6am a 5pm; conviene llegar justo a la apertura o después de las 3pm para evitar la avalancha de autobuses turísticos que se concentra entre las 9am y la 1pm los fines de semana. Calcule medio día, contando el traslado, y use calzado adecuado, ya que el terreno es selva irregular y piedra rota.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario más tranquilo para visitar?
     a: La previsión de afluencia muestra que, tanto entre semana como los fines de semana, las franjas de 7am a 8am y de 4pm a 5pm suelen ser tranquilas, pero la verdadera avalancha llega los fines de semana entre las 9am y la 1pm, cuando se concentran los autobuses turísticos. Llegar poco después de la apertura (6am), hacia las 7am, garantiza las torres más vacías y la luz más suave.
   - q: ¿Cuánto tiempo debería dedicarle a My Son?
-    a: Calcule al menos una hora para recorrer el sitio en sí, más el museo que hay en el lugar, y sume entre 1.5 y 3 horas de traslado en cada trayecto, según su punto de partida. Muchos visitantes lo tratan como una excursión de medio día combinada con Hoi An.
+    a: Calcule al menos una hora para recorrer el sitio a pie y reserve tiempo adicional para visitar el museo del recinto. Para cada trayecto, prevea unos 40 minutos desde Hoi An o 1.5 horas desde Da Nang. Muchos visitantes lo tratan como una excursión de medio día combinada con Hoi An.
   - q: ¿Vale la pena visitar My Son si ya conozco Angkor Wat u otras ruinas similares?
     a: 'Sí, aunque conviene moderar las expectativas en cuanto a escala: My Son es más pequeño y está más desgastado por el tiempo, y su encanto radica en el entorno selvático e íntimo, el estilo de talla propio de los cham y los daños de bombas todavía visibles, que cuentan su propia historia.'
   - q: ¿Qué debería llevar o usar?
@@ -34,7 +34,7 @@ Existen tours al amanecer que salen de Hoi An lo bastante temprano como para lle
 
 ## Qué vas a ver realmente
 
-El sitio está dividido en grupos, etiquetados de la A a la H por los primeros arqueólogos franceses, distribuidos a lo largo de un breve circuito a pie por el valle. El grupo B/C/D reúne el conjunto de torres más denso y mejor conservado, con dinteles de piedra arenisca y relieves de ladrillo todavía legibles de cerca.
+Los primeros arqueólogos franceses dividieron el sitio en 13 grupos, identificados con letras de la A a la N. Un breve circuito a pie por el valle pasa junto a las torres. El grupo B/C/D reúne el conjunto de torres más denso y mejor conservado, con dinteles de piedra arenisca y relieves de ladrillo todavía legibles de cerca.
 
 Gran parte de My Son quedó dañada por los bombardeos estadounidenses a finales de los años sesenta; cerca del grupo B todavía puede verse un cráter. Es un recordatorio contundente de todo lo que se perdió. La UNESCO declaró el sitio Patrimonio de la Humanidad en 1999, y los trabajos de restauración continúan, así que es probable que durante la visita se vean andamios en algún punto.
 
@@ -52,9 +52,9 @@ En cuanto al clima, conviene apuntar a los meses más secos, aproximadamente de 
 
 My Son es un sitio muy popular, y se nota especialmente si se llega a media mañana un fin de semana. Conviene planear en función de las multitudes, más que del calendario.
 
-- Apuntar a las franjas de 7am a 8am o de 4pm a 5pm, los horarios más tranquilos según la previsión, tanto entre semana como en fin de semana
+- Procurar llegar entre las 7am y las 8am o antes de las 4pm para tener tiempo de visitar el museo y pasar al menos una hora entre las torres
 - Evitar por completo, si el itinerario lo permite, la avalancha del fin de semana entre las 9am y la 1pm
-- Usar calzado cerrado y con buen agarre, ya que los senderos son de ladrillo irregular, raíces y grava, no un camino pavimentado
+- Usar calzado cerrado y con buen agarre, ya que los senderos son irregulares, con ladrillos y raíces al descubierto y tramos de grava
 - Llevar agua y sombrero, porque la sombra escasea una vez entre las torres
 - Contratar un guía en la entrada si no se reservó uno antes, ya que las tallas cobran mucho más sentido con contexto que sin él
 

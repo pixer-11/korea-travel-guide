@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-al-fahidi-historical-neighbourhood
-srcHash: '8d8b06a3b44b'
+srcHash: 'ed6e6735cede'
 title: 'Barrio Histórico de Al Fahidi: Guía de Viaje de Dubái'
 description: El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Sharaf DG (línea verde, antes Al Fahidi), es el casco antiguo mejor conservado de Dubái.
 quickAnswer: 'El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Sharaf DG (línea verde, antes Al Fahidi), es el casco antiguo mejor conservado de Dubái: un laberinto de casas de coral y yeso con torres de viento, hoy repleto de museos, galerías y cafés. Reserva entre 2 y 3 horas, ve en las horas más frescas de la mañana o después del atardecer, y combínalo con un paseo hasta el Zoco Textil y un paseo en abra cruzando el Creek.'
@@ -22,7 +22,7 @@ faq:
 
 Al Fahidi (también llamado Bastakiya) es uno de los pocos rincones que sobreviven del Dubái anterior al petróleo, construido a partir de la década de 1890 por familias de comerciantes persas de Bastak que se establecieron a orillas del Creek para comerciar con textiles y perlas. Los edificios bajos de arena y yeso, los cimientos de piedra coralina y las torres de viento (barjeel) fueron diseñados para captar la brisa y refrescar los interiores mucho antes de la llegada del aire acondicionado; la zona es prácticamente una lección al aire libre de arquitectura del desierto.
 
-Con una calificación de 4.6 sobre casi 17,000 reseñas, es una de las atracciones más elogiadas de la ciudad de forma constante, así que espera encontrar bastante gente, sobre todo al mediodía y los fines de semana.
+Espera encontrar bastante gente, sobre todo al mediodía y los fines de semana.
 
 ## Cómo llegar
 
@@ -34,13 +34,13 @@ Si vienes de Deira, al otro lado del Creek, un **abra** (ferry tradicional de ma
 
 Reserva **2-3 horas** para recorrerlo con calma. Los puntos de referencia incluyen:
 
-- El **Fuerte Al Fahidi**, el edificio más antiguo que se conserva en la ciudad, del año 1787. El antiguo Museo de Dubái que alberga reabrió en noviembre de 2026 tras una larga renovación; abre todos los días de 10:00 a 20:00, con última entrada a las 19:00.
+- El **Fuerte Al Fahidi**, el edificio más antiguo que se conserva en la ciudad, del año 1787. El antiguo Museo de Dubái que alberga reabrió en noviembre de 2026 tras una larga renovación. Abre todos los días de 10:00 a 20:00, con última entrada a las 19:00. Los menores de 12 años deben estar acompañados y supervisados por un adulto en todo momento.
 - El **Museo del Café**, una parada pequeña y muy bien curada que recorre la cultura del café desde Etiopía hasta Arabia.
 - El **Museo de Monedas** y el **Centro Sheij Mohammed para el Entendimiento Cultural (SMCCU)**, que organiza desayunos culturales, tours de patrimonio y las sesiones "Open Doors, Open Minds", donde los visitantes pueden hacer preguntas directas a anfitriones emiratíes sobre la vida local y el Islam.
 - La **Galería XVA**, un espacio de arte contemporáneo y hotel boutique instalado en una casa-patio restaurada; vale la pena verla aunque no pienses comprar nada.
 - Callejuelas estrechas flanqueadas por techos con torres de viento, pequeñas tiendas de artesanos y exposiciones temporales durante la **Feria de Arte Sikka**, que suele celebrarse hacia marzo.
 
-Justo a las afueras del barrio, el **Zoco Textil** y el cruce en abra hacia los zocos **del Oro** y de las **Especias** en Deira encajan de forma natural con la visita; mucha gente combina los tres en un recorrido de medio día.
+Justo a las afueras del barrio, el **Zoco Textil** y el cruce en abra hacia los zocos **del Oro** y de las **Especias** en Deira encajan de forma natural con la visita. Mucha gente combina los tres en un recorrido de medio día.
 
 ## Cuándo ir
 
@@ -54,4 +54,4 @@ Este es un lugar emblemático muy visitado y conocido, no un rincón por descubr
 
 La mayoría de los museos y las sesiones del SMCCU piden o se benefician de una reserva anticipada en línea, en particular los desayunos culturales y los tours de patrimonio, que funcionan con horario fijo y no se pueden simplemente iniciar sin reserva. El efectivo es útil para el cruce en abra y compras pequeñas de artesanía, aunque en los cafés y museos más grandes se puede pagar con tarjeta o pago móvil.
 
-Si buscas una introducción honesta y sin guion a las costumbres emiratíes, las sesiones del SMCCU son lo más cercano que hay disponible: sentarse en el suelo del majlis para una ronda de preguntas y respuestas es la forma habitual y respetuosa de participar, en lugar de fotografiar a los residentes o los patios privados sin invitación. El error más común de los visitantes es tratarlo como una parada fotográfica de cinco minutos entre el Zoco del Oro y el Burj Khalifa; tomarse el tiempo de entrar a dos o tres de los museos pequeños es lo que realmente hace valer la pena el desvío.
+Si buscas conocer las costumbres emiratíes de forma sincera y sin guion, las sesiones del SMCCU son lo más cercano a esa experiencia. Sentarte en el suelo del majlis para participar en una ronda de preguntas y respuestas es una forma respetuosa de relacionarte con la gente del lugar. Evita fotografiar a los residentes o los patios privados sin permiso. El error más común de los visitantes es tratarlo como una parada fotográfica de cinco minutos entre el Zoco del Oro y el Burj Khalifa; tomarse el tiempo de entrar a dos o tres de los museos pequeños es lo que realmente hace valer la pena el desvío.

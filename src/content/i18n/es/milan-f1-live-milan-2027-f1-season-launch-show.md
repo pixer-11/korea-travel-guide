@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: milan-f1-live-milan-2027-f1-season-launch-show
-srcHash: 'c1ea7f88c973'
+srcHash: 'ea5495b7470a'
 title: 'F1 Live Milan (presentación de la temporada 2027 de F1): fechas, entradas y recinto en Milán'
 description: F1 Live Milan, la presentación de la temporada 2027 de F1, ocupa tres días en Milán, del 18 al 20 de febrero de 2027. Su acto principal, F1 The Show, está programado para el 18 de febrero en el Unipol Dome, en el barrio de Santa Giulia.
 quickAnswer: F1 Live Milan, la presentación de la temporada 2027 de F1, ocupa tres días en Milán, del 18 al 20 de febrero de 2027. Su acto principal, F1 The Show, está programado para el 18 de febrero en el Unipol Dome, en el barrio de Santa Giulia. El cartel del espectáculo anuncia a los 11 equipos y a los 22 pilotos. La organización corre a cargo de la Fórmula 1, cuya web oficial, formula1.com, recoge las entradas y el programa.
 faq:
   - q: ¿Cuáles son las fechas de F1 Live Milan 2027?
-    a: El programa abarca del 18 al 20 de febrero de 2027. El acto principal, F1 The Show, figura en el calendario el 18 de febrero en el Unipol Dome.
+    a: El programa abarca del 18 al 20 de febrero de 2027 y Casa F1, en el Automobile Club Milano, está abierta desde el 17 de febrero. El acto principal, F1 The Show, es el 18 de febrero en el Unipol Dome.
   - q: ¿Dónde está el Unipol Dome y cómo se llega?
     a: Se encuentra en Santa Giulia, en el extremo sureste de Milán, a unos 25 minutos a pie de la estación de Milano Rogoredo. Rogoredo pertenece a la línea M3 del metro, que llega directamente desde Milano Centrale y Duomo, y en ella paran además trenes regionales y de alta velocidad.
   - q: ¿Quién participa en F1 The Show?
@@ -26,9 +26,9 @@ La fórmula ya tiene antecedentes. En febrero de 2025, con motivo del 75.º aniv
 
 ## Cómo llegar al Unipol Dome
 
-El Unipol Dome es un pabellón cubierto de Santa Giulia, un barrio de nueva urbanización en el extremo sureste de Milán. Se trata de un recinto moderno y bastante alejado del casco antiguo. Desde Milano Rogoredo, el gran nudo de transporte más cercano, tome la lanzadera del evento o camine unos 25 minutos hasta el pabellón. También puede llegar en el tranvía 27.
+El Unipol Dome es un pabellón cubierto de Santa Giulia, un barrio de nueva urbanización en el extremo sureste de Milán. Se trata de un recinto moderno y bastante alejado del casco antiguo. Desde Milano Rogoredo, el gran nudo de transporte más cercano, tome la lanzadera del evento o camine unos 25 minutos hasta el pabellón. También puede llegar en el tranvía 27. Los bolsos y las mochilas no pueden superar el tamaño A4 (21 × 29,7 cm).
 
-Rogoredo ofrece dos tipos de conexión:
+Estas son las principales conexiones de transporte:
 
 - **Metro:** la línea M3, la amarilla, va directamente a Rogoredo desde Milano Centrale y desde Duomo.
 - **Tren:** en Rogoredo paran trenes regionales y de alta velocidad, de modo que los aficionados que vienen de Turín, Bolonia o Roma pueden ahorrarse el transbordo en el centro.
@@ -40,7 +40,7 @@ Lo habitual es alojarse cerca de Centrale o en algún punto de la línea M3. As�
 
 La organizadora es la Fórmula 1, que publica en formula1.com las fechas de F1 Live Milan, la información sobre el recinto y los enlaces de venta. Las categorías y los precios de las entradas figuran en esa página de venta. Dado el volumen de reventa que generan las grandes noches del motor con aforo completo, el canal oficial es el lugar seguro para comprarlas.
 
-Según el calendario, F1 The Show corresponde al 18 de febrero, y el programa completo se extiende también a los días 19 y 20. El orden de los actos y el formato de cada jornada aparecen en la web oficial.
+La fecha de F1 The Show es el 18 de febrero. Las de Casa F1 son del 17 al 20 de febrero en el Automobile Club Milano y las de F1 FanFest, del 18 al 20 de febrero en Allianz MiCo. El orden de los actos y el formato de cada jornada aparecen en la web oficial.
 
 ## Cómo viven los tifosi la noche de presentación
 

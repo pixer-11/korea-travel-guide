@@ -31,14 +31,14 @@ gallery:
 tags:
   - paris
   - event
-quickAnswer: 'The Paris Half Marathon (HOKA Semi de Paris) date is Sunday, March 7, 2027. The route is new: it starts on Pont Alexandre III, facing Les Invalides, and finishes on the Champs-Élysées, passing through 12 of the city''s arrondissements. Places were drawn by ballot in autumn 2026, so the ways in are now the official second-chance waiting list and charity entries, both on hokasemimarathondeparis.com. Bibs are collected at Place de la Concorde on March 5 and 6, not on race day.'
+quickAnswer: 'The Paris Half Marathon (HOKA Semi de Paris) date is Sunday, March 7, 2027. The route is new: it starts on Pont Alexandre III, facing Les Invalides, and finishes on the Champs-Élysées, passing through 12 of the city''s arrondissements. Places were drawn by ballot in autumn 2026, with separate registration for the second-chance waiting list and charity entries on hokasemimarathondeparis.com. Bibs are collected at Place de la Concorde on March 5 and 6, not on race day.'
 faq:
   - q: When is the Paris Half Marathon 2027?
     a: The date is Sunday, March 7, 2027. The event is officially called the HOKA Semi de Paris.
   - q: Where are the start and finish?
     a: The start is on Pont Alexandre III, facing Les Invalides, and the finish is on the Champs-Élysées. The 2027 route is new and passes through 12 arrondissements of Paris.
   - q: How do runners enter the race?
-    a: The ballot closed on September 30, 2026. Places that runners give up are offered on the official second-chance platform, and charity entries come with a fundraising target. Every adult runner also needs a number from the Pass Prévention Santé (PPS), done online at pps.athle.fr, or from a French athletics licence, entered by February 28, 2027. Licences from other countries aren't accepted, and a medical certificate isn't enough.
+    a: Runners must have been born on or before December 31, 2009. The ballot closed on September 30, 2026. Unsuccessful applicants must register separately for the second-chance waiting list and have 72 hours to confirm any place offered. Charity runners must reach their fundraising target by February 15, 2027. By February 28, 2027, every adult runner must enter a number from the Pass Prévention Santé (PPS), completed online at pps.athle.fr, or from a 2026–27 FFA Athlé Compétition, Athlé Entreprise or Athlé Running licence. Licences from other countries aren't accepted, and a medical certificate isn't enough.
   - q: Do spectators need tickets?
     a: No. The course runs on public streets, so spectators can watch from the barriers anywhere along the route. The start on Pont Alexandre III and the finish on the Champs-Élysées draw the biggest crowds.
   - q: What is the weather like in Paris in early March?
@@ -48,7 +48,7 @@ draft: false
 eventOrganizer:
   name: HOKA Semi de Paris
   url: https://www.hokasemimarathondeparis.com/en
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A gilded bridge as the start line
@@ -72,9 +72,11 @@ For runners, a few things are true of any Paris course:
 
 ## Entries, bibs and the official site
 
-The race has its own site, hokasemimarathondeparis.com, separate from the Paris Marathon's. Places were drawn by ballot, and that closed on September 30, 2026. Runners who can't start give their place back on the official platform, which offers it to the waiting list. Selling a bib privately isn't allowed. Charity entries are the other way in. Bibs are collected at the race village on Place de la Concorde on Friday, March 5 from 10am to 8pm and Saturday, March 6 from 9am to 7pm, with the QR code from the organiser's email and an ID. None are given out on race day.
+The race has its own site, hokasemimarathondeparis.com, separate from the Paris Marathon's. Runners must have been born on or before December 31, 2009. Places were drawn by ballot, and that closed on September 30, 2026. Runners who can't start give their place back on the official platform, which offers it to the waiting list. Unsuccessful ballot applicants must join the waiting list separately and have 72 hours to confirm any place offered. Selling a bib privately isn't allowed. Charity entries are the other way in, with a fundraising target to reach by February 15, 2027.
 
-French road races no longer ask adults for a medical certificate. Instead, runners complete the Pass Prévention Santé (PPS) online at pps.athle.fr, or use a licence from the French athletics federation. The number has to be in the runner's account by February 28, 2027. A licence from another country isn't accepted, so foreign runners need the PPS. It must be less than a year old on race day.
+Bibs are collected at the race village on Place de la Concorde on Friday, March 5 from 10am to 8pm and Saturday, March 6 from 9am to 7pm, with the QR code from the organiser's email and an ID. None are given out on race day. The baggage drop accepts bags no larger than 45 × 36 × 20 cm.
+
+French road races no longer ask adults for a medical certificate. Instead, runners complete the Pass Prévention Santé (PPS) online at pps.athle.fr, or use a 2026–27 FFA Athlé Compétition, Athlé Entreprise or Athlé Running licence. The number has to be in the runner's account by February 28, 2027. A licence from another country isn't accepted, so adult runners without one of the qualifying FFA licences need the PPS. It must be less than a year old on race day.
 
 ## Watching from the pavement
 

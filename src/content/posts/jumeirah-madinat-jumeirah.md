@@ -52,18 +52,18 @@ faq:
     a: Burj Al Arab and Jumeirah Beach are essentially next door, and Wild Wadi Waterpark sits right beside the resort complex.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-Madinat Jumeirah is Dubai playing dress-up as an old Arabian trading town, and it's convincing. Wind towers, sandstone facades, and a network of manmade waterways link three hotels (Mina A'Salam, Al Qasr, and the Dar Al Masyaf villas) with restaurants, bars, and a covered souk.
+Madinat Jumeirah is Dubai playing dress-up as an old Arabian trading town, and it's convincing. Wind towers, sandstone facades, and a network of manmade waterways link four hotels, Mina Al Salam, Al Qasr, Al Naseem and the Dar Al Masyaf villas, with restaurants, bars, and a covered souk.
 
 Cross a footbridge and Burj Al Arab appears framed between two towers, close enough to feel like it belongs to you for the afternoon. This isn't a quiet corner of Dubai. It's one of the city's most photographed spots, and it draws crowds accordingly.
 
 ## Getting there
 
-The resort sits on Al Sufouh Road in Jumeirah, a short taxi or rideshare from Dubai Marina or Downtown Dubai. There's no direct metro stop at the door, so most visitors take a taxi, hotel shuttle, or the tram to Mall of the Emirates area and connect from there.
+The resort sits on Al Sufouh Road in Jumeirah, a short taxi or rideshare from Dubai Marina or Downtown Dubai. There's no direct metro stop at the door, so take a taxi or hotel shuttle, or take the Dubai Metro Red Line to Mall of the Emirates and continue by taxi.
 
 If you're staying elsewhere in Dubai, budget 20-30 minutes from Downtown in normal traffic. Valet parking is available if you're driving yourself, and it's straightforward even during busy evening hours.
 

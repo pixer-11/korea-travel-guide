@@ -1,6 +1,6 @@
 ---
 title: 'L''Isle-sur-la-Sorgue Market: Avignon Travel Guide (4.5★)'
-description: L'Isle-sur-la-Sorgue Market fills the quays of this river town about 25 km east of Avignon on Thursday (7am to 1:30pm) and Sunday (7am to 2pm) mornings only. 4.5★ (12,178 reviews). What visitors say, hours, and tips.
+description: L'Isle-sur-la-Sorgue Market fills the centre of this river town about 25 km east of Avignon on Thursday and Sunday mornings from 7am to 1pm. 4.5★ (12,178 reviews). What visitors say, hours, and tips.
 country: France
 region: Avignon
 category: hidden-gem
@@ -24,11 +24,10 @@ gallery:
 place:
   id: ChIJ8fyXx_D1tRIRznKlk6lr5oo
   name: L'Isle-sur-la-Sorgue Market
-  address: 'Quai Jean Jaurès, 84800 L''Isle-sur-la-Sorgue, France'
+  address: Quai Jean Jaurès, 84800 L'Isle-sur-la-Sorgue, France
   rating: 4.5
   userRatingsTotal: 12178
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10008805597948244686&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10008805597948244686&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.919240099999996
   lng: 5.0539182
@@ -37,52 +36,34 @@ place:
     - 'Monday: Closed'
     - 'Tuesday: Closed'
     - 'Wednesday: Closed'
-    - 'Thursday: 7:00 AM – 1:30 PM'
+    - 'Thursday: 7:00 AM – 1:00 PM'
     - 'Friday: Closed'
     - 'Saturday: Closed'
-    - 'Sunday: 7:00 AM – 2:00 PM'
+    - 'Sunday: 7:00 AM – 1:00 PM'
+  hoursSource: https://islesurlasorguetourisme.com/marche-provencal-de-l-isle-sur-la-sorgue-218622
 tags:
   - avignon
   - local market
-quickAnswer: >-
-  L'Isle-sur-la-Sorgue Market fills the quays of this river town about 25 km
-  east of Avignon on Thursday (7am to 1:30pm) and Sunday (7am to 2pm) mornings
-  only. Go on Sunday if you want the full antiques-and-brocante spread alongside
-  the food. Arrive close to 7am, before the day-trippers from Avignon and the
-  tour coaches get there.
+quickAnswer: L'Isle-sur-la-Sorgue Market fills the centre of this river town about 25 km east of Avignon on Thursday and Sunday mornings from 7am to 1pm. Go on Sunday for the separate antiques and brocante market on Avenue des Quatre Otages, open from 9am to 6pm. For the food stalls, arrive close to 7am, before the day-trippers from Avignon and the tour coaches get there.
 faq:
   - q: Which days is L'Isle-sur-la-Sorgue Market held?
-    a: >-
-      Thursday from 7am to 1:30pm and Sunday from 7am to 2pm. It's closed every
-      other day of the week.
+    a: Thursday and Sunday from 7am to 1pm. It's closed every other day of the week and on 1 January and 25 December. The separate Sunday brocante runs from 9am to 6pm on Avenue des Quatre Otages.
   - q: Is Thursday or Sunday better?
-    a: >-
-      Sunday is the full market, with antiques, brocante and art alongside the
-      food stalls. Thursday is smaller and mostly food. If antiques are what
-      you're after, go on Sunday.
+    a: Sunday is the full market, with food and art stalls in the historic centre and a separate antiques and brocante market on Avenue des Quatre Otages. Thursday is smaller and mostly food. If antiques are what you're after, go on Sunday.
   - q: How do I get there from Avignon without a car?
-    a: >-
-      Take a regional TER train from Avignon Centre to
-      L'Isle-Fontaine-de-Vaucluse station, about half an hour. It's then a short
-      walk to the quays. Sunday trains are less frequent, so check the SNCF
-      timetable ahead of time.
+    a: Take a regional TER train from Avignon Centre to L'Isle-Fontaine-de-Vaucluse station, about half an hour. It's then a short walk to the quays. Sunday trains are less frequent, so check the SNCF timetable ahead of time.
   - q: How long should I spend at the market?
-    a: >-
-      Allow two to three hours for the market. Add the afternoon on a Sunday if
-      you want to browse the permanent antiques dealers or drive to
-      Fontaine-de-Vaucluse.
+    a: Allow two to three hours for the market. Add the afternoon on a Sunday if you want to browse the permanent antiques dealers or drive to Fontaine-de-Vaucluse.
   - q: Can I bargain with the sellers?
-    a: >-
-      With antiques and brocante dealers, yes: a polite counter-offer is normal.
-      At food stalls, prices are fixed.
+    a: 'With antiques and brocante dealers, yes: a polite counter-offer is normal. At food stalls, prices are fixed.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Stalls along the river
 
-At this market, you're shopping beside water. L'Isle-sur-la-Sorgue is built on branches of the Sorgue, which split and wrap around the old town. The market follows the channels along Quai Jean Jaurès and into the streets that run off it.
+At this market, you're shopping beside water. L'Isle-sur-la-Sorgue is built on branches of the Sorgue, which split and wrap around the old town. On Thursday, head for Place de l'Église and Rose Goudard. On Sunday the market spreads throughout the historic centre.
 
 Awnings line the quays. The river runs clear and fast a few steps from the tables, and at the bridges the old wooden waterwheels turn, furred green with moss. Lanes branch off toward the town centre and fill with more stalls. The place is well known and well visited, so plan your morning around the crowds rather than hoping to miss them.
 
@@ -96,9 +77,9 @@ What you'll find on a full market day:
 
 ## Thursday or Sunday: pick your morning
 
-The market runs on only two mornings. It opens at 7am on Thursday and packs up at 1:30pm. On Sunday it opens at 7am and runs until 2pm. For the other five days of the week, the quays are simply quays.
+The market runs on only two mornings. It opens at 7am and packs up at 1pm on both Thursday and Sunday. It closes on 1 January and 25 December. For the other five days of the week, the quays are simply quays.
 
-Sunday is the big one. That's the day the antiques and brocante dealers spread out beside the food stalls, and when the town fills most. Thursday is smaller and centred on food, closer to a weekly shop than a spectacle. If antiques are your reason for the trip, it has to be Sunday.
+Sunday is the big one. That's the day the antiques and brocante dealers set up on Avenue des Quatre Otages from 9am to 6pm, and when the town fills most. Thursday is smaller and centred on food, closer to a weekly shop than a spectacle. If antiques are your reason for the trip, it has to be Sunday.
 
 ## Reaching the quays from Avignon
 
@@ -117,7 +98,7 @@ A few habits make the morning smoother:
 - **Bring a basket or tote.** You'll need it for cheese, bread and flowers.
 - **Ask about shipping.** Before you fall for a sideboard, ask the dealer whether they can arrange delivery abroad.
 
-Timing comes down to how the day fills up. Stalls are set up by opening, but visitors from Avignon and the coach tours tend to arrive mid-morning. Being on the quays soon after 7am gets you the best produce and room to browse. Don't aim for the last hour, because many stalls start packing away before the official close.
+Timing comes down to how the day fills up. Stalls are set up by opening, but visitors from Avignon and the coach tours tend to arrive mid-morning. Getting to the food stalls soon after 7am gets you the best produce and room to browse. Don't aim for the last hour, because many stalls start packing away before the official close.
 
 ## After the last awning comes down
 

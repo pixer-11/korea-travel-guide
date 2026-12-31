@@ -1,6 +1,6 @@
 ---
 title: 'La Chaya Maya: Where to Eat in Merida (4.5★)'
-description: La Chaya Maya is a very popular Yucatecan-style restaurant on Calle 57 at Calle 62, beside Parque Santa Lucía in Mérida's Centro, and it is open 7am to 11pm every day. 4.5★ (26,319 reviews). What visitors say, hours, and tips.
+description: La Chaya Maya is a very popular Yucatecan-style restaurant on Calle 57 at Calle 62, near Parque Santa Lucía in Mérida's Centro, and it is open 7am to 11pm every day. 4.5★ (26,319 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Merida
 category: restaurant
@@ -41,46 +41,30 @@ place:
 tags:
   - merida
   - local restaurant
-quickAnswer: >-
-  La Chaya Maya is a very popular Yucatecan-style restaurant on Calle 57 at
-  Calle 62, beside Parque Santa Lucía in Mérida's Centro, and it is open 7am to
-  11pm every day. Come for breakfast or a mid-afternoon meal to skip the main
-  dinner wait. Then walk a few blocks south to the Plaza Grande.
+quickAnswer: La Chaya Maya is a very popular Yucatecan-style restaurant on Calle 57 at Calle 62, near Parque Santa Lucía in Mérida's Centro, and it is open 7am to 11pm every day. Come for breakfast or a mid-afternoon meal to skip the main dinner wait. Then walk a few blocks south to the Plaza Grande.
 faq:
   - q: Where exactly is La Chaya Maya in Mérida?
-    a: >-
-      It's at Calle 57 and Calle 62, beside Parque Santa Lucía in the Centro.
-      That's a short walk north of the Plaza Grande along Calle 60.
+    a: It's at Calle 57 and Calle 62, a short walk from Parque Santa Lucía in the Centro. That's a short walk north of the Plaza Grande along Calle 60.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 7:00 AM to 11:00 PM, so you can come for breakfast,
-      lunch or dinner any day of the week.
+    a: It's open daily from 7:00 AM to 11:00 PM, so you can come for breakfast, lunch or dinner any day of the week.
   - q: How do I avoid waiting for a table?
-    a: >-
-      Breakfast and mid-afternoon are usually easier than peak lunch or dinner,
-      because this is one of Mérida's most-reviewed restaurants. At busy times
-      you give your name to the host at the door and wait to be called.
+    a: Breakfast and mid-afternoon are usually easier than peak lunch or dinner, because this is one of Mérida's most-reviewed restaurants. At busy times you give your name to the host at the door and wait to be called.
   - q: How much time should I allow?
-    a: >-
-      About an hour for a full meal. Add more on a Thursday night if you plan to
-      stay for the Serenata Yucateca in Parque Santa Lucía.
+    a: About an hour for a full meal. Add more on a Thursday night if you plan to stay for the Serenata Yucateca in Parque Santa Lucía.
   - q: What is nearby?
-    a: >-
-      Parque Santa Lucía and its stone love seats are right outside. The Plaza
-      Grande, the cathedral and Parque Hidalgo are a few blocks south along
-      Calle 60.
+    a: Parque Santa Lucía and its stone love seats are a short walk away. The Plaza Grande, the cathedral and Parque Hidalgo are a few blocks south along Calle 60.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-31'
 ---
 
 ## A corner of Santa Lucía
 
-Mérida's street grid makes this easy to find. La Chaya Maya sits at Calle 57 and Calle 62, at the edge of Parque Santa Lucía. The park is a small arcaded square known for its *sillas confidentes*, the S-shaped stone "love seats" built for two people to sit facing each other.
+Mérida's street grid makes this easy to find. La Chaya Maya sits at Calle 57 and Calle 62, a short walk from Parque Santa Lucía on Calle 60 between Calles 53 and 55. The park is a small arcaded square known for its *sillas confidentes*, the S-shaped stone "love seats" built for two people to sit facing each other.
 
 The Plaza Grande and the cathedral are a short walk south along Calle 60. Paseo de Montejo starts farther north. That puts lunch here within walking distance of most first-day sightseeing in the Centro.
 
-The prices are mid-range, and it is one of the most-reviewed restaurants in the city. Expect visitors from all over, not a quiet neighbourhood spot.
+It is one of the city's most popular restaurants. Expect visitors from all over, not a quiet neighbourhood spot.
 
 ## What to look for on a Yucatecan menu
 
@@ -101,7 +85,7 @@ The doors open at 7am and close at 11pm, seven days a week. A place this well kn
 
 At busy times you put your name down with the host at the door and wait outside. Groups get seated faster if they're willing to split across two tables. Don't take an empty table without asking.
 
-If the Thursday evening dates line up, plan around the park itself. Parque Santa Lucía hosts the long-running Serenata Yucateca on Thursday nights, with trova music and folk dance. Eat early, then walk out the door to it.
+If the Thursday evening dates line up, plan around the park itself. Parque Santa Lucía hosts the long-running Serenata Yucateca on Thursday nights, with trova music and folk dance. Eat early, then take the short walk to the park.
 
 ## Paying, tipping and ordering in Spanish
 

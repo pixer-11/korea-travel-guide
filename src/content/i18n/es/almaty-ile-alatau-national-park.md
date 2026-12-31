@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-ile-alatau-national-park
-srcHash: '3acd858c593a'
+srcHash: '0b9f33ca57db'
 title: 'Parque Nacional Ile-Alatau: guía de viaje de Almaty (4,7★)'
 description: El Parque Nacional Ile-Alatau, en el extremo sur de Almaty, es un parque de montaña al que se accede por gargantas como la del Gran Almaty o la de Medeu. Los fines de semana conviene ir de 9:00 a 12:00. Tiene una valoración de 4,7★ (19.205 reseñas). Aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: En el extremo sur de Almaty se extiende el Parque Nacional Ile-Alatau, un parque de montaña al que se entra por gargantas como la del Gran Almaty o la de Medeu. Los fines de semana, la mejor franja para visitarlo va de 9:00 a 12:00. Las tardes del sábado y del domingo, entre las 12:00 y las 18:00, las carreteras y los miradores se llenan de gente. Lo más sensato es elegir una sola garganta, abonar la tasa ecológica en el puesto de control de los guardas y reservar como mínimo medio día. Para el Gran Lago de Almaty hace falta una jornada completa, ya que no se puede subir hasta él en coche particular ni en taxi.
@@ -50,7 +50,7 @@ Como el lago abastece de agua potable a Almaty, está prohibido bañarse y tampo
 
 En el límite del parque, cada garganta cuenta con un puesto de control de los guardas, donde se abona la tasa ecológica. La tarifa vigente figura en la caseta y en la web oficial del parque. Lleve consigo el pasaporte durante toda la visita.
 
-Casi todo el mundo llega en un taxi pedido por aplicación (en Almaty, la más habitual es Yandex Go) o en un microbús turístico que sale del centro. Los conductores conocen mejor los nombres de las gargantas que cualquier dirección, así que no les indique como destino la oficina del parque en la calle Abay. Si va al lago, pida ir al «BAO», abreviatura de Bolshoe Almatinskoe Ozero, y tenga en cuenta que lo dejarán en la barrera. Antes de reservar una excursión al lago, pregunte hasta dónde llega el vehículo y qué parte del trayecto tendrá que hacer a pie.
+Casi todo el mundo llega en un taxi pedido por aplicación (en Almaty, la más habitual es Yandex Go) o en un microbús turístico que sale del centro. Los conductores conocen mejor los nombres de las gargantas que cualquier dirección, así que no les indique como destino la dirección de la oficina del parque, en el número 1 de la calle Sanzhar Zhandosov. Si va al lago, pida ir al «BAO», abreviatura de Bolshoe Almatinskoe Ozero, y tenga en cuenta que lo dejarán en la barrera. Antes de reservar una excursión al lago, pregunte hasta dónde llega el vehículo y qué parte del trayecto tendrá que hacer a pie.
 
 Lo complicado es encontrar coche para bajar. Acuerde con el conductor un tiempo de espera o reserve la vuelta antes de quedarse sin cobertura. En los senderos, las normas son sencillas:
 

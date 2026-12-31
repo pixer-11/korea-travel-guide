@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sydney-bts-world-tour-arirang-sydney
-srcHash: '9d3fcec2411c'
+srcHash: '82bca861a757'
 title: 'BTS World Tour ARIRANG en Sídney: fechas, entradas y recinto (Sídney)'
 description: El BTS World Tour ARIRANG llega a Sídney con dos conciertos en el Accor Stadium de Sydney Olympic Park los días 20 y 21 de febrero de 2027. Las entradas se venden a través de los canales oficiales de la gira.
 quickAnswer: El BTS World Tour ARIRANG llega a Sídney con dos conciertos en el Accor Stadium de Sydney Olympic Park los días 20 y 21 de febrero de 2027. Las entradas se venden a través de los canales oficiales que gestiona el organizador. La mayoría de los fans va en tren hasta la estación Olympic Park, situada a un breve paseo de los accesos del estadio.
 faq:
   - q: ¿Cuándo y dónde son los conciertos de ARIRANG de BTS en Sídney?
-    a: Son dos conciertos, el 20 y el 21 de febrero de 2027, en el Accor Stadium de Sydney Olympic Park, en Homebush. El estadio está a unos 14km al oeste del centro de Sídney (CBD).
+    a: Son dos conciertos, el 20 y el 21 de febrero de 2027, ambos a las 17:00, en el Accor Stadium de Sydney Olympic Park, en Homebush. El estadio está a unos 14km al oeste del centro de Sídney (CBD).
   - q: ¿Dónde se venden las entradas?
-    a: El organizador publica en su web oficial los enlaces de venta junto con las fechas y la información sobre el recinto. Comprar en reventa fuera de los canales autorizados conlleva un riesgo real de acabar con entradas no válidas.
+    a: El organizador publica en su web oficial los enlaces de venta junto con las fechas y la información sobre el recinto. Las entradas para ambos conciertos son exclusivamente para móvil y solo se puede acceder a ellas a través de la aplicación de Ticketmaster. Comprar en reventa fuera de los canales autorizados conlleva un riesgo real de acabar con entradas no válidas.
   - q: ¿Cuál es la forma más sencilla de llegar al Accor Stadium?
     a: El tren hasta la estación Olympic Park, que queda a pocos minutos a pie de los accesos. Los días de grandes eventos hay servicios especiales desde la estación Central; el resto de los días, la lanzadera T7 sale de Lidcombe. Se paga con la tarjeta Opal o acercando al lector una tarjeta bancaria sin contacto o el móvil, y hay que volver a validar al final del trayecto.
   - q: ¿Qué tiempo hace en Sídney a finales de febrero?
@@ -20,11 +20,11 @@ faq:
 
 ## Dos noches en Homebush
 
-La gira mundial ARIRANG de BTS hace parada en Sídney durante dos noches. Los conciertos son el sábado 20 y el domingo 21 de febrero de 2027 en el Accor Stadium. El nombre de la gira procede de «Arirang», la canción popular más conocida de Corea.
+La gira mundial ARIRANG de BTS hace parada en Sídney durante dos noches. Los conciertos son el sábado 20 y el domingo 21 de febrero de 2027, ambos a las 17:00, en el Accor Stadium. El nombre de la gira procede de «Arirang», la canción popular más conocida de Corea.
 
 El estadio se encuentra en Sydney Olympic Park, en Homebush, a unos 14km al oeste del centro (CBD). Se construyó como sede principal de los Juegos Olímpicos de 2000. Sus gradas se elevan con fuerte pendiente por los cuatro costados, de modo que incluso desde los niveles superiores se ve el escenario justo debajo.
 
-En su web oficial, el organizador publica las fechas, la información sobre el recinto y los enlaces de venta de entradas.
+En su web oficial, el organizador publica las fechas, la información sobre el recinto y los enlaces de venta de entradas. Para mostrar la entrada en la puerta es necesario tener instalada la aplicación de Ticketmaster en el móvil.
 
 ## Cómo llegar a Sydney Olympic Park
 
@@ -43,9 +43,9 @@ En Sídney, el transporte funciona con validación sin contacto. En trenes, ferr
 Esto es lo que suelen hacer los fans:
 
 - **Llevar el ARMY Bomb.** La varita de luz oficial se sincroniza con la iluminación del espectáculo. Los fans la vinculan a su asiento antes de la primera canción para que los juegos de colores recorran todo el estadio.
-- **Aprenderse los cánticos.** En los cánticos de fans coreanos se gritan los nombres de los miembros en momentos concretos de cada canción. El público ARMY australiano suele conocerlos, y las gradas los corean al unísono.
+- **Aprenderse los cánticos.** En los cánticos de estilo coreano, los fans gritan los nombres de los miembros en momentos concretos de las canciones. El público ARMY australiano suele conocerlos, y las gradas los corean al unísono.
 - **Dedicar otra visita a la mercancía oficial.** En los conciertos de estadio, las colas para la mercancía suelen formarse horas antes de que abran las puertas, y muchos fans compran el primer día y regresan después para el concierto.
-- **Viajar ligero.** Las normas del estadio limitan el tamaño de los bolsos. La mayoría lleva una bolsa pequeña, transparente o flexible, y deja en casa el equipo fotográfico voluminoso.
+- **Viajar ligero.** Las restricciones sobre los bolsos figuran en la web del estadio. La mayoría lleva una bolsa pequeña, transparente o flexible, y deja en casa el equipo fotográfico voluminoso.
 
 Ambas noches atraen a fans de toda Australia, de Nueva Zelanda y de Asia. Forma parte del ritual intercambiar fotocartas y pequeños obsequios a lo largo de Olympic Boulevard antes del concierto.
 

@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJrSTbF0CLMW0RfKhojQI8NEE
   name: Riverside Market
-  address: '96 Oxford Terrace, Christchurch Central City, Christchurch 8011, New Zealand'
+  address: 96 Oxford Terrace, Christchurch Central City, Christchurch 8011, New Zealand
   rating: 4.7
   userRatingsTotal: 7693
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4698446292914317436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4698446292914317436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -43.533841699999996
   lng: 172.6339121
   phone: +64 27 770 5599
-  openingHours:
-    - 'Monday: 7:30 AM – 8:00 PM'
-    - 'Tuesday: 7:30 AM – 8:00 PM'
-    - 'Wednesday: 7:30 AM – 8:00 PM'
-    - 'Thursday: 7:30 AM – 9:00 PM'
-    - 'Friday: 7:30 AM – 9:00 PM'
-    - 'Saturday: 7:30 AM – 9:00 PM'
-    - 'Sunday: 7:30 AM – 8:00 PM'
   busyness:
     updated: 2026-11-04T00:00:00.000Z
     weekdayQuiet:
@@ -65,6 +56,15 @@ place:
       - 17
       - 18
     venueId: ven_45454e3849516a6f684b665230574d4c433046625453724a496843
+  openingHours:
+    - 'Monday: 7:30 AM – 8:00 PM'
+    - 'Tuesday: 7:30 AM – 8:00 PM'
+    - 'Wednesday: 7:30 AM – 8:00 PM'
+    - 'Thursday: 7:30 AM – 10:00 PM'
+    - 'Friday: 7:30 AM – 10:00 PM'
+    - 'Saturday: 7:30 AM – 10:00 PM'
+    - 'Sunday: 7:30 AM – 8:00 PM'
+  hoursSource: https://riverside.nz/visiting
 tags:
   - christchurch
   - local market
@@ -77,7 +77,7 @@ faq:
   - q: When is the quietest time to visit Riverside Market?
     a: 8am to 10am is quietest every day. On Thursday, Friday and Saturday, 8pm to 9pm is also quiet. Weekends from 11am to 7pm are busiest.
   - q: What are Riverside Market's opening hours?
-    a: It opens at 7:30am daily. It closes at 8pm Sunday to Wednesday and at 9pm Thursday to Saturday. Check the official site before you go, as hours can change.
+    a: It opens at 7:30am daily. It closes at 8pm Sunday to Wednesday and at 10pm Thursday to Saturday. Check the official site before you go, as hours can change.
   - q: Where is Riverside Market and how do I get there?
     a: It's at 96 Oxford Terrace in Christchurch Central City, beside the Avon River. It's a short walk from the Bus Interchange on Lichfield Street and from the Bridge of Remembrance.
   - q: How long should I spend at Riverside Market?
@@ -86,17 +86,17 @@ faq:
     a: The Bridge of Remembrance, Cashel Street and Cathedral Square are all a short walk away. The Botanic Gardens are further west along the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-31'
 ---
 ## Under one roof on Oxford Terrace
 
-Riverside Market is one of the most-reviewed places in central Christchurch, so you won't have it to yourself. It sits at 96 Oxford Terrace, facing the Avon River, which Māori call Ōtākaro. Under one roof you'll find retailers selling locally sourced food alongside sit-down restaurants, cafes and bars.
+Riverside Market is a popular stop in central Christchurch, so you won't have it to yourself. It sits at 96 Oxford Terrace, facing the Avon River, which Māori call Ōtākaro. Under one roof you'll find retailers selling locally sourced food alongside sit-down restaurants, cafes and bars.
 
 That mix sets the day's pattern. In the morning people come for coffee and groceries. At lunch the crowd shifts to the eateries, and in the evening the bars take over. You can buy dinner ingredients and then stay for a drink without going back out on the street.
 
 ## Timing it around the crowds
 
-The doors open at 7:30am every day. The building closes at 8pm Sunday to Wednesday and at 9pm Thursday to Saturday. Hours can change, so check the market's official site before a late visit.
+The doors open at 7:30am every day. The building closes at 8pm Sunday to Wednesday and at 10pm Thursday to Saturday. Hours can change, so check the market's official site before a late visit.
 
 - **Quietest:** 8am–10am, weekdays and weekends alike.
 - **Also quiet:** 8pm–9pm on Thursday, Friday and Saturday, when the building stays open later.
@@ -123,6 +123,6 @@ Walk along the river after you eat. These are all within walking distance:
 - **Bridge of Remembrance:** the memorial arch where Cashel Street crosses the Avon, a few minutes south along Oxford Terrace.
 - **Cashel Street:** the pedestrian shopping strip that runs east from the bridge.
 - **Cathedral Square:** a short walk north-east.
-- **Christchurch Botanic Gardens:** further west along the river, past Hagley Park, if you have a few hours.
+- **Christchurch Botanic Gardens:** further west along the river, between North and South Hagley Park, if you have a few hours.
 
 On a dry day, take your food out to the riverbank. In winter, do the opposite: start with a walk by the Avon and finish indoors with a hot meal.

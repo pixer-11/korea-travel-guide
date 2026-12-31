@@ -71,7 +71,7 @@ faq:
     a: Booking ahead online with AJ Hackett is the safer choice, especially for weekend afternoons, which fill first.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 ## A concrete needle over Sai Van Lake
 
@@ -85,7 +85,7 @@ Most visitors come for the views, but people hang off the outside of the tower t
 
 - **Indoor observation deck:** a full ring of windows. On the peninsula side you see the Lisboa towers and old Macau. On the other side are the Sai Van and Friendship bridges running to Taipa.
 - **Outdoor deck:** an open-air level just above the main one. On windy days you hear the cables.
-- **AJ Hackett adventures:** the Bungy Jump from 233 metres holds the Guinness record for the world's highest commercial bungy. The Skywalk loops around the outer rim with a harness, and the Tower Climb goes up the mast.
+- **AJ Hackett adventures:** the Bungy Jump from 233 metres holds the Guinness record for the world's highest commercial bungy jump from a building. The Skywalk loops around the outer rim with a harness, and the Tower Climb goes up the mast.
 - **Revolving restaurant:** 360 Café turns slowly over the city while you eat.
 
 Prices for the decks, jumps and dining are posted at the ticket counter and on the official site.
@@ -106,7 +106,7 @@ The walk from A-Ma Temple, Barra's oldest landmark, is flat and takes about 20 m
 
 A few practical habits help:
 
-- **Booking the bungy:** AJ Hackett sells slots ahead online, and weekend afternoons fill up. Book rather than turning up hoping for a space.
+- **Booking the bungy:** AJ Hackett sells slots ahead online, and weekend afternoons fill up. Book rather than turning up hoping for a space. For the bungy, Skywalk or Tower Climb, bring your booking confirmation and valid ID to the counter and sign a waiver. Under-18s need permission from a parent or legal guardian.
 - **Paying:** the counters take cards. Macau patacas and Hong Kong dollars are both accepted across the city, but change usually comes back in patacas.
 - **Restaurant tickets:** a meal at 360 Café normally includes access to the observation level, so if you plan to eat, you don't need a separate deck ticket. Confirm this when you reserve.
 - **Asking directions:** the Cantonese name is 澳門旅遊塔 (Ou Mun Lui Yau Tap). Show it to a driver if your pronunciation fails.

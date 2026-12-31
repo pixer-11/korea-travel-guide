@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ottawa-byward-market
-srcHash: '2ef997c8edbb'
+srcHash: 'e95d75e57054'
 title: 'Mercado ByWard: guía de viaje de Ottawa (4.4★)'
 description: Desde 1826, el mercado ByWard (ByWard Market) es el mercado público más antiguo de Ottawa. Se encuentra en Lowertown, a pocos minutos a pie de la estación Rideau (línea 1 del O-Train). Con una valoración de 4.4★ (8,653 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Desde 1826, el mercado ByWard (ByWard Market) es el mercado público más antiguo de Ottawa. Está en el barrio de Lowertown, a poca distancia a pie de la estación Rideau (Rideau Station), en la línea 1 del O-Train. El edificio del mercado, situado en 55 Byward Market Square, abre todos los días de 10am–6pm. Si busca pasillos tranquilos, vaya entre semana de 10am a 12pm o de 5pm a 6pm. Los fines de semana conviene evitar la franja de 12pm a 6pm.
+quickAnswer: Desde 1826, el mercado ByWard (ByWard Market) es el mercado público más antiguo de Ottawa. Está en el barrio de Lowertown, a poca distancia a pie de la estación Rideau (Rideau Station), en la línea 1 del O-Train. El edificio del mercado, situado en 55 Byward Market Square, suele abrir todos los días de 10am a 6pm y en diciembre amplía el horario hasta las 8pm de jueves a sábado. Si busca pasillos tranquilos, vaya entre semana de 10am a 12pm o de 5pm a 6pm. Los fines de semana conviene evitar la franja de 12pm a 6pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mercado ByWard?
     a: Entre semana, la calma es mayor de 10am a 12pm y de nuevo de 5pm a 6pm. Los fines de semana, la franja de 12pm a 6pm es la más concurrida y conviene evitarla.
   - q: ¿Cómo se llega al mercado ByWard en transporte público?
     a: Tome la línea Confederation del O-Train (línea 1) hasta la estación Rideau y salga por el centro comercial CF Rideau Centre. Desde allí basta con caminar unos minutos hacia el norte para llegar a Lowertown.
   - q: ¿Qué horario tiene el edificio del mercado?
-    a: El edificio de 55 Byward Market Square abre todos los días de 10am–6pm. El horario puede variar en festivos y según la temporada, así que le recomendamos comprobarlo antes de ir. Los restaurantes y bares de los alrededores tienen su propio horario.
+    a: El edificio de 55 Byward Market Square suele abrir todos los días de 10am a 6pm. En diciembre abre de 10am a 6pm de domingo a miércoles y de 10am a 8pm de jueves a sábado. El horario puede variar en festivos y según la temporada, así que le recomendamos comprobarlo antes de ir. Los restaurantes y bares de los alrededores tienen su propio horario.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Reserve entre 1 y 2 horas para el mercado. Para completar media jornada, combínelo con la basílica-catedral de Notre-Dame, la Galería Nacional de Canadá y la colina del Parlamento, ya que todas quedan a poca distancia a pie.
   - q: ¿Vale la pena visitar el mercado ByWard en invierno?
@@ -41,7 +41,7 @@ Calcule entre 1 y 2 horas para el mercado. Si añade la basílica y la galería,
 
 ## Cuándo ir para evitar las aglomeraciones
 
-Pocos lugares de Ottawa reciben tantos visitantes como el mercado, que se llena enseguida. El edificio abre todos los días de 10am–6pm. Compruebe el horario antes de ir, porque puede cambiar en festivos y según la temporada.
+Pocos lugares de Ottawa reciben tantos visitantes como el mercado, que se llena enseguida. El edificio del mercado suele abrir todos los días de 10am a 6pm y en diciembre amplía el horario hasta las 8pm de jueves a sábado. Compruebe el horario antes de ir, porque puede cambiar en festivos y según la temporada.
 
 Entre semana, la mayor tranquilidad se da de 10am a 12pm y, de nuevo, de 5pm a 6pm. Los fines de semana son otra historia. Procure no llegar entre las 12pm y las 6pm del sábado o del domingo, que es la franja más concurrida de la semana. A esas horas los pasillos están abarrotados y se forman colas en los mostradores de comida.
 
@@ -49,7 +49,7 @@ Si solo puede ir en fin de semana, llegue a las 10am en punto y coma pronto. As�
 
 ## Comer y pagar en un mercado bilingüe
 
-La mayoría de los visitantes viene por las BeaverTails, una masa estirada a mano y frita que se vende en su puesto del barrio del mercado. La marca nació precisamente en esta zona. Empiece por la clásica de azúcar y canela y decida después si le apetece probar otros ingredientes.
+La mayoría de los visitantes viene por las BeaverTails, una masa estirada a mano y frita que se vende en su puesto del barrio del mercado, donde BeaverTails abrió su primer local permanente en 1980. La marca nació en Killaloe, Ontario, en 1978. Empiece por la clásica de azúcar y canela y decida después si le apetece probar otros ingredientes.
 
 - **Pago:** casi todos los comercios aceptan tarjetas sin contacto. Lleve algo de efectivo para los puestos exteriores más pequeños.
 - **Propinas:** en los restaurantes y bares con servicio de mesa se suele dejar entre un 15 y un 20 % de la cuenta. En el servicio de mostrador la propina es opcional, y el propio terminal de pago le preguntará si desea dejarla.

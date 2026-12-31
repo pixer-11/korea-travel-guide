@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kenshi-yonezu-world-tour
-srcHash: '67ef2451e7f4'
+srcHash: '34b83dbf6d27'
 title: 'Gira mundial de Kenshi Yonezu: fechas, entradas y recinto (Toronto)'
 description: El concierto de Kenshi Yonezu en Toronto, dentro de su 2026-2027 World Tour / GHOST, es el 14 de febrero de 2027 en el Scotiabank Arena.
 quickAnswer: El concierto de Kenshi Yonezu en Toronto, dentro de su 2026-2027 World Tour / GHOST, es el 14 de febrero de 2027 en el Scotiabank Arena. El comienzo está previsto a las 20:00, y las entradas las vende Ticketmaster. El pabellón se encuentra en el extremo sur del centro de la ciudad y comunica con Union Station por un paso cubierto.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde actúa Kenshi Yonezu en Toronto?
     a: La fecha es el domingo 14 de febrero de 2027 a las 20:00 y el recinto, el Scotiabank Arena, situado en 40 Bay Street, en pleno centro de Toronto. El concierto forma parte de su 2026-2027 World Tour / GHOST.
   - q: ¿Dónde se encuentran las entradas para el concierto de Toronto?
-    a: Las vende Ticketmaster, y en su página del evento aparecen los precios y el plano de asientos. Los anuncios de reventa no ofrecen garantías.
+    a: Las vende Ticketmaster, y en su página del evento aparece el plano de asientos. Las entradas solo están disponibles en formato móvil. Los anuncios de reventa no ofrecen garantías.
   - q: ¿Cuál es la forma más sencilla de llegar al Scotiabank Arena?
     a: A través de Union Station, donde paran la línea 1 del TTC, los trenes de GO Transit y el UP Express procedente del aeropuerto Pearson. Desde la estación, el paso peatonal cubierto PATH conduce hasta el pabellón, toda una ventaja en una noche de febrero.
   - q: ¿Cuáles son sus canciones más conocidas?
@@ -53,9 +53,9 @@ Quien vaya en coche se encontrará con el tráfico propio de las noches de event
 
 ## Apertura de puertas, merchandising y salida
 
-En las paradas de las giras japonesas, el merchandising oficial despierta un enorme interés. Los seguidores suelen hacer cola en los puestos en cuanto se abren las puertas, y las tallas más solicitadas a menudo se agotan antes de que empiece el concierto. Por eso la fila para el merchandising suele formarse con bastante antelación.
+En las paradas de las giras japonesas, el merchandising oficial despierta un enorme interés. Los seguidores suelen hacer cola en los puestos en cuanto se abren las puertas, y las tallas más solicitadas a menudo se agotan antes de que empiece el concierto.
 
-Frente a la entrada oeste, Maple Leaf Square es el punto de encuentro habitual de los grupos antes de entrar. La plaza está flanqueada por bares y restaurantes. En febrero, los abrigos son todo un problema: casi todo el mundo opta por capas de ropa que pueda llevar sobre las rodillas antes que hacer cola en el guardarropa.
+Frente a la entrada oeste, Maple Leaf Square es el punto de encuentro habitual de los grupos antes de entrar. La plaza está flanqueada por bares y restaurantes. Una vez que se sale por las puertas del pabellón, no se permite volver a entrar. En febrero, los abrigos son todo un problema: casi todo el mundo opta por capas de ropa que pueda llevar sobre las rodillas antes que hacer cola en el guardarropa. Los bolsos pequeños, los bolsos de mano y las riñoneras deben medir menos de 16,5 × 11,5 cm.
 
 En los niveles superiores, el público canta casi todo el concierto y permanece sentado. Las normas sobre grabar con el móvil las fija esa misma noche el equipo del artista, y el personal del pabellón se encarga de hacerlas cumplir.
 

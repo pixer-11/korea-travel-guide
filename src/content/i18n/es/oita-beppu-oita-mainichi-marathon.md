@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: oita-beppu-oita-mainichi-marathon
-srcHash: '1b9c076814e8'
+srcHash: '7066e1550e2d'
 title: 'Maratón Mainichi de Beppu-Oita: fechas, entradas y sede (Oita)'
 description: La fecha del Maratón Mainichi de Beppu-Oita es el 7 de febrero de 2027. Su recorrido discurre por las carreteras que unen Beppu con la ciudad de Oita, en la prefectura de Oita (Kyushu).
-quickAnswer: La fecha del Maratón Mainichi de Beppu-Oita es el 7 de febrero de 2027. El recorrido sigue las carreteras que unen Beppu con la ciudad de Oita, en la prefectura de Oita (Kyushu). Se trata de un veterano maratón masculino de élite, así que la mayoría del público lo sigue gratis desde el borde de la carretera, a orillas de la bahía de Beppu. Las bases habituales son la estación de Beppu y la de Oita, ambas en la línea principal JR Nippo.
+quickAnswer: La fecha del Maratón Mainichi de Beppu-Oita es el 7 de febrero de 2027. El recorrido sigue las carreteras que unen Beppu con la ciudad de Oita, en la prefectura de Oita (Kyushu). Se trata de un maratón de larga tradición para mujeres y hombres que cumplen los requisitos de participación, y la mayoría del público lo sigue desde el borde de la carretera, a orillas de la bahía de Beppu, sin comprar entrada. Las bases habituales son la estación de Beppu y la de Oita, ambas en la línea principal JR Nippo.
 faq:
   - q: ¿Cuándo es el Maratón Mainichi de Beppu-Oita en 2027?
-    a: La edición de 2027 corresponde al domingo 7 de febrero de 2027. En la web oficial de la carrera, la organización publica la hora de salida, el mapa del recorrido y los cortes de tráfico.
+    a: La fecha de la carrera es el domingo 7 de febrero de 2027 y la salida de las cuatro categorías es a las 12:05. En la web oficial de la carrera, la organización publica el mapa del recorrido y los cortes de tráfico.
   - q: ¿Hace falta entrada para ver la carrera?
     a: No. Casi todo el público la sigue desde el borde de la carretera, un espacio abierto a cualquiera. Para ver el recorrido no existe ningún acceso de pago.
   - q: ¿Pueden inscribirse corredores aficionados en el Betsudai?
-    a: No es una carrera popular con sorteo de dorsales, sino un maratón masculino de élite con marcas mínimas de acceso. Los requisitos de inscripción figuran en la web oficial de la carrera.
+    a: Sí. En la categoría 4 pueden inscribirse mujeres y hombres de 19 años o más con una marca de maratón de 3 horas y 30 minutos o menos, estén o no federados en atletismo. Si las solicitudes superan el cupo, las plazas se adjudican por sorteo.
   - q: ¿Cuál es el mejor lugar para verla?
-    a: La carretera de la costa (Ruta Nacional 10), entre Beppu y Oita, ofrece amplias vistas de la bahía. Uno de sus puntos más conocidos es el tramo próximo a Takasakiyama y al acuario Umitamago. Donde más público se concentra es en los extremos del recorrido, cerca de ambos centros urbanos.
+    a: La carretera de la costa (Ruta Nacional 10), entre Beppu y Oita, ofrece amplias vistas de la bahía. Uno de sus puntos más conocidos es el tramo próximo a Takasakiyama y al acuario Umitamago. La salida está junto a Takasakiyama y Umitamago, y la meta, en el J-Lease Stadium de Oita.
   - q: ¿Cómo se va de Beppu a Oita el día de la carrera?
     a: Entre la estación de Beppu y la de Oita circula la línea principal JR Nippo, y el trayecto es corto. Como las carreteras del recorrido permanecen cortadas durante la prueba, el público suele ir a pie desde la estación más cercana hasta su punto de observación.
 ---
@@ -24,7 +24,7 @@ No hay mucha distancia por carretera entre Beppu y Oita. A sus espaldas, en las 
 
 ## Una carrera con décadas de historia
 
-El Betsudai figura entre los maratones masculinos de élite con más solera de Japón. Sus orígenes se remontan a principios de los años cincuenta, y el nombre del diario *Mainichi Shimbun* ha formado parte de su denominación desde siempre. Pertenece al circuito invernal de carreras en ruta que vertebra el fondo japonés.
+El Betsudai figura entre los maratones con más solera de Japón y está abierto a mujeres y hombres que cumplen los requisitos de participación. Sus orígenes se remontan a principios de los años cincuenta, y el nombre del diario *Mainichi Shimbun* ha formado parte de su denominación desde siempre. Pertenece al circuito invernal de carreras en ruta que vertebra el fondo japonés.
 
 Esa tradición marca el ambiente de la jornada. Buena parte del público sigue este deporte muy de cerca. No es raro ver a corredores de equipos de empresa con la camiseta de su compañía, y desde hace tiempo los maratones de élite como este intervienen en la selección de los atletas del equipo nacional japonés.
 
@@ -39,7 +39,7 @@ En ese trayecto hay dos paradas muy conocidas:
 - **Jardín Zoológico Natural de Takasakiyama**, un parque en la ladera famoso por sus macacos japoneses en libertad
 - **Umitamago**, el Acuario Marine Palace de Oita, situado justo enfrente, junto al agua
 
-Al tratarse de un recorrido entre dos ciudades, es posible ver pasar a los corredores en un punto, tomar el tren por la costa y volver a verlos más adelante. Los aficionados suelen repartirse a lo largo de la bahía, aunque las mayores aglomeraciones se forman en los extremos del recorrido, cerca de los centros urbanos.
+Al tratarse de un recorrido entre dos ciudades, es posible ver pasar a los corredores en un punto, tomar el tren por la costa y volver a verlos más adelante. Los aficionados suelen repartirse a lo largo de la bahía. El recorrido tiene la salida junto a Takasakiyama y Umitamago y la meta en el J-Lease Stadium de Oita.
 
 En la web oficial de la carrera, la organización publica el mapa exacto del recorrido, los puntos de salida y llegada y los cortes de tráfico.
 
@@ -47,13 +47,13 @@ En la web oficial de la carrera, la organización publica el mapa exacto del rec
 
 En la mayor parte de esta prueba no hay estadio ni acceso de pago. Cualquiera puede verla desde el borde de la carretera, y así la sigue casi todo el público.
 
-Correrla ya es otra historia. El Betsudai reúne a un pelotón de élite con estrictas marcas mínimas, de modo que no es un maratón popular con sorteo de dorsales. Los requisitos de inscripción y la lista de participantes figuran en la web oficial de la carrera.
+Correrla ya es otra historia. El Betsudai exige marcas mínimas estrictas, pero los aficionados que las acrediten pueden inscribirse en la categoría 4, en la que las plazas se adjudican por sorteo si las solicitudes superan el cupo. Los requisitos de inscripción y la lista de participantes figuran en la web oficial de la carrera. La acreditación de los corredores es el sábado 6 de febrero, de 13:00 a 18:00.
 
-Para los aficionados de fuera de Japón, conviene saber que la televisión japonesa lleva mucho tiempo retransmitiendo en directo, de principio a fin, los grandes maratones de invierno. Muchos visitantes extranjeros que esa mañana están en Oita siguen la emisión en el móvil mientras esperan junto al bordillo. Así saben quién va en cabeza antes de que llegue el grupo.
+Para los aficionados de fuera de Japón, conviene saber que la televisión japonesa lleva mucho tiempo retransmitiendo en directo, de principio a fin, los grandes maratones de invierno. Muchos visitantes extranjeros que esa tarde están en Oita siguen la emisión en el móvil mientras esperan junto al bordillo. Así saben quién va en cabeza antes de que llegue el grupo.
 
 ## Animar desde la acera en Japón
 
-En un maratón japonés, el público se comporta en la acera de forma silenciosa, ordenada y generosa. Los espectadores se colocan detrás de la línea marcada o de la valla y no se mueven de allí; nadie cruza la calzada durante la carrera. En los cruces hay comisarios y policías que indican a los peatones por dónde pueden pasar.
+En un maratón japonés, el público se comporta en la acera de forma silenciosa, ordenada y generosa. Los espectadores se mantienen detrás de la línea marcada o de la valla y solo cruzan la calzada por donde les indican los comisarios o la policía. En los cruces hay comisarios y policías que indican a los peatones por dónde pueden pasar.
 
 Lo que suele hacer la gente:
 

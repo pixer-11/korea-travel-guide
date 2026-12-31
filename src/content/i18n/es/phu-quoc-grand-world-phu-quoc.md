@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: phu-quoc-grand-world-phu-quoc
-srcHash: 'ed53c92f503e'
+srcHash: '3c74ee6e5ad0'
 title: 'Grand World: Guía de viaje de Phu Quoc'
-description: Grand World Phu Quoc es un complejo de entretenimiento y compras de entrada gratuita en Bãi Dài (la costa norte de Long Beach), ideal para visitar desde media tarde hasta la noche, cuando los canales estilo "Venecia", los espectáculos de luces y el Teddy Bear Museum cobran vida.
-quickAnswer: Grand World Phu Quoc es un complejo de entretenimiento y compras de entrada gratuita en Bãi Dài (la costa norte de Long Beach), ideal para visitar desde media tarde hasta la noche, cuando los canales estilo "Venecia", los espectáculos de luces y el Teddy Bear Museum cobran vida. Reserva entre medio día y una noche completa, lleva efectivo o tarjeta para la comida y los espectáculos de pago (como las funciones de marionetas o de fuego), y combínalo con el cercano Vinpearl Safari o Corona Casino, ya que todos están dentro de la misma zona de Phu Quoc United Center.
+description: Grand World Phu Quoc es un complejo de entretenimiento y compras de entrada gratuita en Bãi Dài, en el noroeste de Phu Quoc, ideal para visitar desde última hora de la tarde hasta la noche, cuando los canales estilo "Venecia", los espectáculos de luces y el Teddy Bear Museum cobran vida.
+quickAnswer: Grand World Phu Quoc es un complejo de entretenimiento y compras de entrada gratuita en Bãi Dài, en el noroeste de Phu Quoc, ideal para visitar desde última hora de la tarde hasta la noche, cuando los canales estilo "Venecia", los espectáculos de luces y el Teddy Bear Museum cobran vida. Reserva entre medio día y una noche completa, lleva efectivo o tarjeta para la comida y los espectáculos de pago (como las funciones de marionetas o de fuego), y combínalo con el cercano Vinpearl Safari o Corona Casino, ya que todos están dentro de la misma zona de Phu Quoc United Center.
 faq:
   - q: ¿Hay que pagar entrada para ir a Grand World Phu Quoc?
     a: Recorrer el recinto principal y la zona de canales suele ser gratis; atracciones concretas como el Teddy Bear Museum, los paseos en barca o algunos espectáculos especiales pueden tener un coste aparte, así que conviene llevar algo de efectivo o tarjeta para los extras.
@@ -15,18 +15,18 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Con dos a cuatro horas es suficiente para recorrer la zona de los canales, visitar el Teddy Bear Museum, ver un espectáculo nocturno y comer algo; los más noctámbulos pueden alargarlo fácilmente hasta ocupar toda la noche.
   - q: ¿Qué más hay cerca?
-    a: Vinpearl Safari Phu Quoc, el parque de atracciones Vinpearl Land y Corona Casino se encuentran dentro de la misma zona de Phu Quoc United Center, en Bãi Dài, por lo que es fácil combinarlos con una visita a Grand World.
+    a: Vinpearl Safari Phu Quoc, el parque de atracciones VinWonders Phu Quoc y Corona Casino se encuentran dentro de la misma zona de Phu Quoc United Center, en Bãi Dài, por lo que es fácil combinarlos con una visita a Grand World.
 ---
 
 ## Por qué ir
 
-Grand World Phu Quoc es la respuesta de la isla a una ciudad de entretenimiento al estilo europeo, construida alrededor de una red de canales inspirados libremente en Venecia, con góndolas, puentes en arco y villas de colores pastel que se iluminan al caer la noche. Forma parte del desarrollo más amplio de Phu Quoc United Center, en Bãi Dài, en la costa noroeste de la isla, y se ha convertido en una de las atracciones con más reseñas de Phu Quoc (calificación de 4,5 con casi 14.000 reseñas), en gran parte gracias a su entrada gratuita y su arquitectura fotogénica.
+Grand World Phu Quoc es la respuesta de la isla a una ciudad de entretenimiento al estilo europeo, construida alrededor de una red de canales inspirados libremente en Venecia, con góndolas, puentes en arco y villas de colores pastel que se iluminan al caer la noche. Forma parte del proyecto más amplio de Phu Quoc United Center, en Bãi Dài, en la costa noroeste de la isla, y atrae a los visitantes por su entrada gratuita y su arquitectura fotogénica.
 
-A diferencia de un museo o un templo, Grand World funciona más como un distrito de entretenimiento autónomo: se recorre por zonas en lugar de seguir una ruta fija, lo que lo hace flexible para familias, parejas y grupos con ritmos distintos.
+Grand World funciona como un distrito de entretenimiento autónomo. Puedes pasear de una zona a otra sin seguir una ruta fija, lo que permite a familias, parejas y grupos recorrerlo a su propio ritmo.
 
 ## Cómo llegar
 
-Grand World se encuentra en Bãi Dài, a unos 20-30 minutos en coche al norte de la ciudad de Duong Dong y a unos 25-30 minutos del Aeropuerto Internacional de Phu Quoc, según el tráfico. Los taxis (Mai Linh y Vinasun son las opciones fiables con taxímetro) y Grab son la forma más sencilla de llegar, ya que la isla no cuenta con una red de autobuses públicos orientada a turistas.
+Grand World se encuentra en Bãi Dài, a unos 20-30 minutos en coche al norte de la ciudad de Duong Dong y a unos 25-30 minutos del Aeropuerto Internacional de Phu Quoc, según el tráfico. Los taxis y Grab son formas sencillas de llegar. Si prefieres un taxi con taxímetro, Mai Linh y Vinasun son opciones fiables. Las líneas 17 y 19 de VinBus también conectan el Aeropuerto Internacional de Phu Quoc con Grand World.
 
 Muchos resorts a lo largo de Bãi Dài y de la costa norte —incluidos establecimientos de las marcas Vinpearl y Corona— ofrecen servicios de traslado a Grand World, así que vale la pena preguntar primero en la recepción de tu hotel. Si te alojas en Duong Dong o en An Thoi, al sur, ten en cuenta el trayecto más largo y considera programar tu visita para media tarde, de modo que no tengas que ir y volver con el calor del mediodía.
 
@@ -46,6 +46,6 @@ La temporada seca (aproximadamente de noviembre a abril) es, en general, el mome
 
 ## Alrededores y consejos
 
-Grand World forma parte de un conjunto de atracciones en el norte de Phu Quoc, por lo que combina de forma natural con un día más amplio en Bãi Dài. Vinpearl Safari Phu Quoc y el parque de atracciones Vinpearl Land están cerca, y Corona Casino se encuentra dentro del mismo complejo Phu Quoc United Center, lo que facilita combinar una visita diurna al safari con una noche en Grand World.
+Grand World forma parte de un conjunto de atracciones en el norte de Phu Quoc, por lo que combina de forma natural con un día más amplio en Bãi Dài. Vinpearl Safari Phu Quoc y el parque de atracciones VinWonders Phu Quoc están cerca, y Corona Casino se encuentra dentro del mismo complejo Phu Quoc United Center, lo que facilita combinar una visita diurna al safari con una noche en Grand World.
 
-Usa ropa ligera y transpirable —la humedad es alta durante todo el año— y lleva una capa fina si piensas quedarte para los espectáculos nocturnos, ya que la brisa marina de Bãi Dài puede refrescar el ambiente después del anochecer. La fotografía es una parte importante del atractivo del lugar, así que llega con la batería del móvil cargada, y considera reservar al menos entre dos y cuatro horas si quieres ver el barrio de los canales, disfrutar de un espectáculo y comer con calma sin tener que apresurarte.
+Usa ropa transpirable, ya que la humedad es alta durante todo el año, y lleva una prenda ligera de abrigo para los espectáculos nocturnos, porque la brisa marina de Bãi Dài puede refrescar el ambiente después del anochecer. La fotografía es una parte importante del atractivo del lugar, así que llega con la batería del móvil cargada, y considera reservar al menos entre dos y cuatro horas si quieres ver el barrio de los canales, disfrutar de un espectáculo y comer con calma sin tener que apresurarte.

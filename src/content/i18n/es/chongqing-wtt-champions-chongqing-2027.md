@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chongqing-wtt-champions-chongqing-2027
-srcHash: '9472200706c2'
+srcHash: 'a3b3bd60a4ff'
 title: 'WTT Champions Chongqing 2027: fechas, entradas y sede (Chongqing)'
 description: Las fechas del WTT Champions Chongqing 2027 son del 9 al 14 de marzo de 2027, y las seis jornadas tienen como sede el Bloomage Biotech Biohyalux ECM Arena de Chongqing (China).
-quickAnswer: Las fechas del WTT Champions Chongqing 2027 son del 9 al 14 de marzo de 2027, y las seis jornadas tienen como sede el Bloomage Biotech Biohyalux ECM Arena de Chongqing (China). En la página del evento en koobit.com se publican las entradas y el calendario de sesiones, y allí figuran también los precios. Al tratarse de una parada del WTT Series reservada a los individuales, la mayoría de los participantes procede de la parte alta de la clasificación mundial.
+quickAnswer: Las fechas del WTT Champions Chongqing 2027 son del 9 al 14 de marzo de 2027, y las seis jornadas tienen como sede el Bloomage Biotech Biohyalux ECM Arena de Chongqing (China). En la página del evento en koobit.com figuran el calendario de sesiones y los enlaces a los vendedores de entradas. Koobit compara vendedores y no vende entradas directamente. El WTT Champions Chongqing es una parada del WTT Series reservada a los individuales, por lo que la mayoría de los participantes procede de la parte alta de la clasificación mundial.
 faq:
   - q: ¿Cuáles son las fechas y la sede del WTT Champions Chongqing 2027?
     a: Las fechas son del 9 al 14 de marzo de 2027. Las seis jornadas se disputan en el Bloomage Biotech Biohyalux ECM Arena de Chongqing (China).
   - q: ¿Dónde se venden las entradas del WTT Champions Chongqing 2027?
-    a: La venta corre a cargo de Koobit, a través de la página del evento en koobit.com. En esa misma página aparecen el calendario y los precios de cada sesión y de cada zona de asientos.
+    a: Koobit compara vendedores y no vende entradas directamente. En la página del evento en koobit.com figuran el calendario y los enlaces a los vendedores.
   - q: ¿Qué tipo de torneo es un WTT Champions?
     a: Es una prueba del WTT Series organizada por World Table Tennis en la que solo se juegan individuales, con un cuadro masculino y otro femenino. El acceso depende sobre todo de la clasificación mundial, de modo que no hay rondas previas. En la jerarquía del circuito, esta categoría queda justo por debajo de los Grand Smashes.
   - q: ¿Necesito el pasaporte para entrar en el pabellón?
@@ -30,17 +30,17 @@ En los torneos Champions solo se disputan individuales: hay un cuadro masculino 
 
 En los primeros días, cada sesión concentra un mayor número de partidos. A medida que avanza la semana, el programa se reduce a los cuartos de final, las semifinales y las dos finales. World Table Tennis publica en worldtabletennis.com el orden de juego de cada día, con la mesa asignada a cada partido.
 
-## Entradas en koobit.com
+## Comparar entradas en koobit.com
 
-Koobit se encarga de la venta de entradas del WTT Champions Chongqing 2027. En la página del evento, alojada en koobit.com, se encuentran tanto las entradas como el calendario. Los precios cambian según la sesión y la zona de asientos, y todos figuran en esa misma página.
+En la página del WTT Champions Chongqing 2027 en koobit.com figuran el calendario y los enlaces a los vendedores de entradas, incluidos los de reventa.
 
 En cualquier torneo de tenis de mesa en China, las sesiones de las finales son las más difíciles de conseguir. Quienes buscan ante todo ver a muchos jugadores de élite suelen optar por los primeros días: con una sola entrada se presencian más partidos, y las grandes figuras todavía tienen que jugar sus rondas iniciales.
 
 ## Ánimos, silencio y control de entradas
 
-El público sigue unas normas de comportamiento que el visitante aprende enseguida:
+El público sigue unas pocas normas que el visitante aprende enseguida:
 
-- **Entrada nominativa.** En China, los grandes acontecimientos deportivos suelen vincular cada entrada a un documento de identidad. Los aficionados extranjeros suelen llevar el pasaporte con el que realizaron la compra.
+- **Entrada nominativa.** En China, los grandes acontecimientos deportivos suelen vincular cada entrada a un documento de identidad. Los aficionados extranjeros suelen llevar el pasaporte con el que compraron su entrada.
 - **Quietud durante los puntos.** Mientras la pelota está en juego, nadie se levanta del asiento. Para moverse por los pasillos se aprovechan las pausas entre puntos o los cambios de lado.
 - **Nada de flash.** Un destello cerca de la pista desconcentra a los jugadores, y el personal de sala interviene.
 - **El grito de ánimo.** El más repetido es *jiāyóu* (加油), algo así como «¡vamos!». Se dedica por igual a los jugadores locales y a los favoritos que vienen de fuera.

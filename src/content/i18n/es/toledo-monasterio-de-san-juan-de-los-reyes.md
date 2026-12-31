@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: toledo-monasterio-de-san-juan-de-los-reyes
-srcHash: '8e27f45daf2e'
+srcHash: '871248e3ed43'
 title: 'Monasterio de San Juan de los Reyes: Guía de Viaje de Toledo'
 description: San Juan de los Reyes es la gran joya gótico-flamenca de Toledo, construida por Isabel y Fernando en la antigua judería, famosa por su claustro de dos niveles y las cadenas colgadas en su fachada. 4.7★ (9,753 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: San Juan de los Reyes es la gran joya gótico-flamenca de Toledo, construida por Isabel y Fernando en la antigua judería, famosa por su claustro de dos niveles y las cadenas colgadas en su fachada. Abre todos los días, de 10am a 6:45pm. Ve justo a la apertura, entre las 10am y las 11am en días de semana, para evitar las multitudes. Los fines de semana se llenan de mediodía a las 6pm.
+quickAnswer: San Juan de los Reyes es la gran joya gótico-flamenca de Toledo, construida por Isabel y Fernando en la antigua judería, famosa por su claustro de dos niveles y las cadenas colgadas en su fachada. Abre a las 10am y cierra a las 6:45pm del 1 de marzo al 15 de octubre y a las 5:45pm del 16 de octubre al 28 de febrero. Ve justo a la apertura, entre las 10am y las 11am en días de semana, para evitar las multitudes. Los fines de semana se llena desde el mediodía hasta el cierre.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: Todos los días, de 10:00am a 6:45pm, sin cierre a mediodía. Confirma antes de visitar en fechas cercanas a festivos, ya que el horario puede cambiar.
+    a: El monasterio abre de 10:00am a 6:45pm del 1 de marzo al 15 de octubre y de 10:00am a 5:45pm del 16 de octubre al 28 de febrero, sin cierre a mediodía. La taquilla cierra 20 minutos antes, a las 6:25pm y a las 5:25pm, respectivamente. El monasterio cierra a las 2pm el 24 y el 31 de diciembre y permanece cerrado el 25 de diciembre y el 1 de enero.
   - q: ¿Cuál es el momento con menos gente para visitar?
     a: Entre semana, de 10am a 11am, justo a la apertura. Los fines de semana se mantiene la afluencia desde el mediodía hasta el cierre, así que si vas un sábado o domingo, procura ir por la mañana.
   - q: ¿Cuánto tiempo debería planear pasar ahí?
@@ -40,7 +40,7 @@ Si vienes desde la estación de tren de Toledo, un taxi o el autobús local hast
 
 ## Cuándo ir
 
-El monasterio abre todos los días a las 10am y cierra a las 6:45pm, sin cierre a mediodía, lo que facilita incluirlo en un día de recorrido por el casco antiguo. Los datos habituales de afluencia peatonal muestran que la franja más tranquila es de 10am a 11am entre semana. Llega justo a la apertura y a menudo tendrás el claustro superior casi para ti solo.
+El monasterio abre a las 10am y cierra a las 6:45pm del 1 de marzo al 15 de octubre y a las 5:45pm del 16 de octubre al 28 de febrero. No cierra a mediodía, lo que facilita incluirlo en un día de recorrido a pie por el casco antiguo. La taquilla cierra 20 minutos antes que el monasterio. El monasterio cierra a las 2pm el 24 y el 31 de diciembre y permanece cerrado el 25 de diciembre y el 1 de enero. El momento más tranquilo para visitarlo es entre las 10am y las 11am entre semana. Llega justo a la apertura y a menudo tendrás el claustro superior casi para ti solo.
 
 Los fines de semana son otra historia: las multitudes aumentan de forma constante desde el mediodía y se mantienen densas hasta el cierre, así que si visitas un sábado o domingo, procura llegar antes del mediodía.
 

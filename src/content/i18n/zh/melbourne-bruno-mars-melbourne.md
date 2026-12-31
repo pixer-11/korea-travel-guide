@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: melbourne-bruno-mars-melbourne
-srcHash: 'd10de94349e2'
+srcHash: 'a165f6e6d0c8'
 title: 布鲁诺·马尔斯墨尔本演唱会：日期、门票与场馆（墨尔本）
 description: 布鲁诺·马尔斯墨尔本站共四场体育场演出，日期为2027年2月19日、20日、23日和24日，地点为达克兰（Docklands）的漫威体育场（Marvel Stadium）。
-quickAnswer: 布鲁诺·马尔斯墨尔本站共四场体育场演出，日期为2027年2月19日、20日、23日和24日，地点为达克兰（Docklands）的漫威体育场（Marvel Stadium）。门票及演出详情由Live Nation Australia在其官网livenation.com.au发布。体育场紧邻南十字星站（Southern Cross Station），大多数歌迷都乘火车或电车前往，开车的人不多。
+quickAnswer: 布鲁诺·马尔斯墨尔本站共四场体育场演出，日期为2027年2月19日、20日、23日和24日，地点为达克兰（Docklands）的漫威体育场（Marvel Stadium）。演出详情可在Live Nation Australia的官网livenation.com.au查看，订票由Ticketmaster负责。体育场紧邻南十字星站（Southern Cross Station），大多数歌迷都乘火车或电车前往，开车的人不多。
 faq:
   - q: 布鲁诺·马尔斯墨尔本站的演出日期是哪几天？
     a: 墨尔本站日期为2027年2月19日、20日、23日和24日，分别是周五、周六、周二和周三。四场演出均在漫威体育场举行。
@@ -26,9 +26,9 @@ faq:
 
 ## 门票与演出信息
 
-本次演出由Live Nation Australia主办。墨尔本站的购票链接、日期和场馆信息都发布在其活动页面livenation.com.au上。
+本次演出由Live Nation Australia主办。墨尔本站的购票链接、日期和场馆信息都发布在其活动页面livenation.com.au上。门票截图不能用来入场。
 
-票价因区域和场次而异，最新价格以该页面为准，本文不作罗列。购买转售票的歌迷通常只认Live Nation链接的平台。大型体育场演出时，场外常有非官方票贩出没，这是众所周知的风险；一旦条形码作废，就无法入场。
+票价因区域和场次而异。购买转售票的歌迷通常只认Live Nation链接的平台。大型体育场演出时，场外常有非官方票贩出没，这是众所周知的风险；一旦条形码作废，就无法入场。
 
 ## 漫威体育场内部
 

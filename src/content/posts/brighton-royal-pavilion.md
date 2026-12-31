@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:The_Royal_Pavilion_Brighton_UK.jpg"
 place:
-  id: "ChIJV_NqeaCFdUgRIRGsq71iyNI"
-  name: "Royal Pavilion"
-  address: "4/5 Pavilion Buildings, Brighton and Hove, Brighton BN1 1EE, UK"
+  id: ChIJV_NqeaCFdUgRIRGsq71iyNI
+  name: Royal Pavilion
+  address: 4/5 Pavilion Buildings, Brighton and Hove, Brighton BN1 1EE, UK
   rating: 4.6
   userRatingsTotal: 13676
-  googleMapsUrl: "https://maps.google.com/?cid=15188498310075519265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15188498310075519265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 50.8223517
   lng: -0.1376855
-  phone: "+44 300 029 0900"
-  openingHours:
-    - "Monday: 10:00 AM – 5:15 PM"
-    - "Tuesday: 10:00 AM – 5:15 PM"
-    - "Wednesday: 10:00 AM – 5:15 PM"
-    - "Thursday: 10:00 AM – 5:15 PM"
-    - "Friday: 10:00 AM – 5:15 PM"
-    - "Saturday: 10:00 AM – 5:15 PM"
-    - "Sunday: 10:00 AM – 5:15 PM"
+  phone: +44 300 029 0900
   busyness:
-    updated: 2026-10-02
+    updated: 2026-10-02T00:00:00.000Z
     weekdayQuiet:
       - 10
     weekendBusy:
@@ -47,24 +39,26 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_494e7969313771734752495267556446436165714e5f564a496843"
+    venueId: ven_494e7969313771734752495267556446436165714e5f564a496843
+  hoursOmitted: Hours and last admission change with the season. See the guide.
 tags:
   - "brighton"
   - "museum"
-quickAnswer: "The Royal Pavilion in Brighton is a Regency seaside palace built for King George IV, with onion domes and minarets outside and dragon-filled Chinese-style rooms inside. It opens daily from 10am to 5:15pm. For the fewest people, go between 10am and 11am on a weekday and avoid weekends from 12pm to 5pm."
+quickAnswer: The Royal Pavilion in Brighton is a Regency seaside palace built for King George IV, with onion domes and minarets outside and dragon-filled Chinese-style rooms inside. It opens daily from 9:30am to 5:45pm from April to September and from 10am to 5:15pm from October to March. For the fewest people, go between 10am and 11am on a weekday and avoid weekends from 12pm to 5pm.
 faq:
-  - q: "When is the quietest time to visit the Royal Pavilion?"
-    a: "The quietest window is 10am to 11am on weekdays, right after opening. Weekends from 12pm to 5pm are the busiest, so avoid them if you can."
-  - q: "What are the Royal Pavilion's opening hours?"
-    a: "It is open every day from 10am to 5:15pm. Last admission is before closing, so check the official website and don't arrive at the last minute."
-  - q: "How long do I need at the Royal Pavilion?"
-    a: "Plan on about 90 minutes for the state rooms and the Great Kitchen. Add time for the Pavilion Garden and the Brighton Museum next door."
-  - q: "How do I get to the Royal Pavilion from Brighton station?"
-    a: "It is roughly a 15-minute walk downhill from Brighton station, via Queen's Road or through North Laine to the Old Steine. Central parking is limited, so the train is usually easier."
-  - q: "What is near the Royal Pavilion?"
-    a: "Brighton Museum & Art Gallery and the Dome share its garden. North Laine and The Lanes are a few minutes' walk away, and Brighton Palace Pier is about ten minutes south."
+  - q: When is the quietest time to visit the Royal Pavilion?
+    a: The quietest window is 10am to 11am on weekdays, early in the visiting day. Weekends from 12pm to 5pm are the busiest, so avoid them if you can.
+  - q: What are the Royal Pavilion's opening hours?
+    a: From April to September the palace opens daily from 9:30am to 5:45pm, with last admission at 5pm. From October to March it opens daily from 10am to 5:15pm, with last admission at 4:30pm.
+  - q: How long do I need at the Royal Pavilion?
+    a: Plan on about 90 minutes for the state rooms and the Great Kitchen. Add time for the Pavilion Garden and the Brighton Museum next door.
+  - q: How do I get to the Royal Pavilion from Brighton station?
+    a: It is roughly a 15-minute walk downhill from Brighton station, via Queen's Road or through North Laine to the Old Steine. Central parking is limited, so the train is usually easier.
+  - q: What is near the Royal Pavilion?
+    a: Brighton Museum & Art Gallery and the Dome share its garden. North Laine and The Lanes are a few minutes' walk away, and Brighton Palace Pier is about ten minutes south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 ## Domes Above the Old Steine
 
@@ -101,14 +95,14 @@ The most moving chapter came during the First World War. From 1914 the Pavilion 
 
 This is one of Brighton's most visited attractions, and the rooms are narrow enough that crowds slow the whole route. Weekends between 12pm and 5pm are the busiest time. If you arrive then, you will shuffle through the Banqueting Room behind other groups.
 
-The quietest window is 10am to 11am on weekdays, which lines up with opening time. Here's how to make the most of it:
+The quietest window is 10am to 11am on weekdays, which lines up with opening time from October to March. Here's how to make the most of it:
 
 - **Book a timed ticket online** before you travel. The current price is on the official Royal Pavilion & Garden website, where you can also check for concessions.
-- **Arrive for the 10am opening** and go straight through. Get the Banqueting Room and Music Room done before the late-morning groups catch up.
-- **Leave the garden until last.** It is free to walk through and you can come back to it later.
+- **Arrive at 10am** and go straight through. Get the Banqueting Room and Music Room done before the late-morning groups catch up.
+- **Leave the garden until last.** It is free to walk through and you can come back to it later. Sections close in turn for restoration until late 2027, with the rest of the garden open.
 - **Check photography rules at the door.** Flash and tripods are generally not welcome around fragile painted surfaces.
 
-The palace opens 10am to 5:15pm every day of the week. Last admission comes before closing time, so don't turn up at 5pm expecting to get in.
+From April to September the palace opens daily from 9:30am to 5:45pm, with last admission at 5pm. From October to March it opens daily from 10am to 5:15pm, with last admission at 4:30pm. Children under 14 must be accompanied by someone aged 16 or over.
 
 ## Planning Your Time
 
@@ -118,7 +112,7 @@ The **Pavilion Garden** has been replanted to John Nash's Regency design, with w
 
 ## Getting There and What's Next Door
 
-**Brighton station** is roughly a 15-minute walk away, downhill all the way. Walk down Queen's Road or cut through North Laine, then head towards the Old Steine. Trains from London Victoria and London Bridge run frequently, so a day trip is easy. Parking in central Brighton is limited, which makes the train the simpler choice.
+The walk from **Brighton station** takes roughly 15 minutes and is downhill all the way. Walk down Queen's Road or cut through North Laine, then head towards the Old Steine. Trains from London Victoria and London Bridge run frequently, so a day trip is easy. Parking in central Brighton is limited, which makes the train the simpler choice.
 
 Within a short walk you have:
 

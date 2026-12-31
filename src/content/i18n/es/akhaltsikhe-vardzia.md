@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: akhaltsikhe-vardzia
-srcHash: '93988597f9b3'
+srcHash: 'f73262e16521'
 title: 'Vardzia: guía de viaje desde Ajaltsije (4.8★)'
 description: 'Excavado en los acantilados del monte Erusheti sobre el río Kura, Vardzia es un monasterio rupestre del siglo XII situado a 1–1.5 horas en coche al sur de Ajaltsije, pasando por Aspindza. 4.8★ (8,382 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Vardzia es un monasterio rupestre del siglo XII excavado en los acantilados del monte Erusheti, sobre el río Kura (Mtkvari). Se llega en 1–1.5 horas en coche desde Ajaltsije (Akhaltsikhe), en dirección sur y pasando por Aspindza. Abre todos los días de 10am–7pm, aunque el horario varía a lo largo del año, por lo que conviene consultar la información oficial antes de salir. Calcule entre 2 y 3 horas para recorrer el acantilado y procure llegar poco después de la apertura para adelantarse a los grupos organizados.
+quickAnswer: Vardzia es un monasterio rupestre del siglo XII excavado en los acantilados del monte Erusheti, sobre el río Kura (Mtkvari). Se llega en 1–1.5 horas en coche desde Ajaltsije (Akhaltsikhe), en dirección sur y pasando por Aspindza. Abre a las 10am y cierra a las 7pm de mayo a septiembre, a las 6pm en marzo y abril y del 1 de octubre al 14 de noviembre, y a las 5pm del 15 de noviembre a finales de febrero. Si piensa ir un lunes, confirme antes que esté abierto. Calcule entre 2 y 3 horas para recorrer el acantilado y procure llegar poco después de la apertura para adelantarse a los grupos organizados.
 faq:
   - q: ¿Cómo se llega a Vardzia desde Ajaltsije?
     a: En coche o en taxi, en dirección sur por el desfiladero del Kura y pasando por Aspindza; el trayecto dura entre 1 y 1.5 horas. Desde la estación de autobuses de Ajaltsije salen marshrutkas (microbuses), pero son pocas, así que confirme la hora de regreso antes de partir.
   - q: ¿Cuál es el mejor momento del día para visitar Vardzia?
-    a: Lo ideal es llegar poco después de la apertura, a las 10am. Las excursiones de un día desde Tiflis y Borjomi suelen llegar más avanzada la mañana, y a última hora de la tarde la afluencia disminuye cuando se marchan. Abre todos los días de 10am–7pm, pero el horario cambia según la estación, por lo que conviene consultarlo antes de ir.
+    a: Lo ideal es llegar poco después de la apertura, a las 10am. Las excursiones de un día desde Tiflis y Borjomi suelen llegar más avanzada la mañana, y a última hora de la tarde la afluencia disminuye cuando se marchan. El horario es de 10am a 7pm de mayo a septiembre, de 10am a 6pm en marzo y abril y del 1 de octubre al 14 de noviembre, y de 10am a 5pm del 15 de noviembre a finales de febrero. Si piensa ir un lunes, confirme antes que esté abierto.
   - q: ¿Cuánto tiempo hay que dedicar a Vardzia?
     a: Calcule entre 2 y 3 horas para recorrer el acantilado, visitar la Iglesia de la Dormición y bajar por el túnel. Si se detiene por el camino en la fortaleza de Jertvisi, añada unos 45 minutos.
   - q: ¿Hay que respetar alguna norma de vestimenta en Vardzia?
@@ -36,7 +36,7 @@ El sendero recorre la pared y entra y sale continuamente de las cuevas. Se conse
 - **Canales de agua**, parte del sistema que abastecía el conjunto desde un manantial
 - **Pasadizos defensivos**, estrechos y bajos, concebidos para que unos pocos pudieran defenderlos
 
-La joya del conjunto es la **Iglesia de la Dormición**, un templo excavado en la roca con un pórtico de arcos de piedra. En sus muros se conservan frescos de la época de Tamar, entre ellos un retrato de la propia reina junto a su padre, una de las escasas imágenes suyas realizadas en vida. La iluminación es tenue, así que la vista necesita un minuto para acostumbrarse antes de poder apreciar las pinturas.
+La joya del conjunto es la **Iglesia de la Dormición**, un templo excavado en la roca con un pórtico de arcos de piedra. En sus muros se conservan frescos de la época de Tamar, entre ellos un retrato de la propia reina junto a su padre, una de las escasas imágenes suyas realizadas en vida. La iluminación se mantiene tenue, así que deje que la vista se acostumbre durante un minuto antes de contemplar las pinturas.
 
 ## «Ak var, dzia»: el nombre que guarda el acantilado
 
@@ -58,7 +58,7 @@ Muchos visitantes llegan también en excursiones de un día desde Borjomi o Tifl
 
 ## Subir al acantilado sin aglomeraciones
 
-Vardzia figura entre los lugares más visitados del sur de Georgia y recibe valoraciones excelentes de forma constante. Más que esperar encontrarlo vacío, lo sensato es organizarse para esquivar a los grupos.
+Vardzia figura entre los lugares más visitados del sur de Georgia. Más que esperar encontrarlo vacío, lo sensato es organizarse para esquivar a los grupos.
 
 **Llegue poco después de la apertura, a las 10am.** Los grupos que vienen de Tiflis o de Borjomi rara vez llegan tan temprano, de modo que durante la primera hora suelen poder contemplarse los frescos con más calma. A última hora de la tarde también disminuye la afluencia, cuando las excursiones emprenden el regreso.
 
@@ -72,7 +72,7 @@ Vardzia figura entre los lugares más visitados del sur de Georgia y recibe valo
 
 ## Cómo organizar el día
 
-El recinto abre de 10am–7pm todos los días de la semana. En lugares de este tipo el horario cambia según la estación y en algunos festivos, de modo que es recomendable consultar en la información oficial el horario del mes antes de ponerse en camino.
+El recinto abre a las 10am y cierra a las 7pm de mayo a septiembre, a las 6pm en marzo y abril y del 1 de octubre al 14 de noviembre, y a las 5pm del 15 de noviembre a finales de febrero. Si va en coche un lunes, confirme que esté abierto antes de ponerse en camino.
 
 Para recorrer el itinerario completo, entrar en la iglesia y bajar sin prisas, calcule entre 2 y 3 horas. Si a eso se suman el trayecto y alguna parada por el camino, la visita a Vardzia ocupa casi un día entero desde Ajaltsije.
 
@@ -83,7 +83,7 @@ La primavera y el otoño son las estaciones más agradables para la subida. En p
 Hay tres lugares que redondean la excursión.
 
 - La **fortaleza de Jertvisi** se alza sobre un espolón rocoso en la confluencia de dos ríos, junto a la misma carretera que lleva a Vardzia. Es una de las fortalezas más antiguas que se conservan en Georgia, y subir y recorrerla lleva entre 30 y 45 minutos.
-- **Vanis Kvabebi** es un monasterio rupestre más antiguo, situado poco antes de Vardzia en la misma ladera del valle. Es más pequeño y empinado, y una muralla defensiva atraviesa el acantilado.
+- **Vanis Kvabebi** es un monasterio rupestre más antiguo, situado poco antes de Vardzia, en la orilla opuesta del río Kura (Mtkvari). Es más pequeño y empinado, y una muralla defensiva atraviesa el acantilado.
 - El **castillo de Rabati**, en Ajaltsije, es un conjunto fortificado muy restaurado que alberga entre sus murallas una mezquita, una iglesia y un barrio de la época de la sinagoga. Es un buen paseo para la tarde, a la vuelta.
 
 Si se aloja dos noches en Ajaltsije, dedique un día a Vardzia y Jertvisi, y reserve el otro para Rabati y el **monasterio de Sapara**, rodeado de bosques.

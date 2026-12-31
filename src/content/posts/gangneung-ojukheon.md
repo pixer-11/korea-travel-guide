@@ -20,72 +20,54 @@ gallery:
 place:
   id: ChIJKQ8jYrnlYTURKf8PKysmjgA
   name: Ojukheon
-  address: '24 Yulgok-ro 3139beon-gil, Gangneung, Gangwon-do, South Korea'
+  address: 24 Yulgok-ro 3139beon-gil, Gangneung, Gangwon-do, South Korea
   rating: 4.4
   userRatingsTotal: 10801
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=40011413540831017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=40011413540831017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.779235299999996
   lng: 128.8775226
   phone: +82 33-660-3301
   openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
+  hoursSource: https://access.visitkorea.or.kr/ms/detail.do?cotId=b4e76408-f34d-4778-8641-dbcceb340ece
 tags:
   - gangneung
   - historic site
-quickAnswer: >-
-  Ojukheon is Gangneung's most important historic house-museum, the birthplace
-  of scholar Yi Yulgok and his mother, the artist Shin Saimdang. It's open daily
-  9am–5pm, with the last entry usually about an hour before close, so give
-  yourself 60–90 minutes. It's a well-visited landmark rather than a quiet
-  secret, so aim for a weekday morning shortly after opening to avoid tour
-  groups.
+quickAnswer: Ojukheon is Gangneung's most important historic house-museum, the birthplace of scholar Yi Yulgok and his mother, the artist Shin Saimdang. It's open daily from 9am to 6pm, with last entry at 5pm, so give yourself 60–90 minutes. It's a well-visited landmark rather than a quiet secret, so aim for a weekday morning shortly after opening to avoid tour groups.
 faq:
   - q: How do I get to Ojukheon from Gangneung Station?
-    a: >-
-      It's about a 15–20 minute taxi or local bus ride from Gangneung Station or
-      the intercity bus terminal. There's on-site parking if you're driving.
+    a: It's about a 15–20 minute taxi or local bus ride from Gangneung Station or the intercity bus terminal. There's on-site parking if you're driving.
   - q: How long should I spend at Ojukheon?
-    a: >-
-      Plan for 60–90 minutes to walk the historic house, shrine, and take in the
-      Yulgok Memorial Hall museum properly.
+    a: Plan for 60–90 minutes to explore the historic house and shrine and take in the Yulgok Memorial Hall museum properly.
   - q: What are the opening hours?
-    a: >-
-      Ojukheon is open daily from 9am to 5pm, with no weekly closing day. Last
-      entry is generally about an hour before closing, so arrive by 4pm at the
-      latest.
+    a: Ojukheon is open daily from 9am to 6pm, with last entry at 5pm. On January 1, Lunar New Year's Day and Chuseok, only Ojukheon House opens and the indoor exhibition halls close.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Since it's a very popular landmark, go right at 9am opening or after 3pm
-      on weekdays. Weekend and holiday middays draw tour groups and school
-      trips.
+    a: Since it's a very popular landmark, go right at 9am opening or after 3pm on weekdays. Weekend and holiday middays draw tour groups and school trips.
   - q: What's nearby that I can combine with a visit?
-    a: >-
-      Gyeongpo Beach and Gyeongpodae Pavilion are a short ride away and pair
-      naturally with Ojukheon for a half-day Gangneung itinerary.
+    a: Gyeongpo Beach and Gyeongpodae Pavilion are a short ride away and pair naturally with Ojukheon for a half-day Gangneung itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
 Ojukheon isn't just an old house. It's the closest thing Korea has to a shrine for its most famous mother-son pair. Shin Saimdang, celebrated painter and calligrapher, raised her son Yi Yulgok here, and he went on to become one of the Joseon Dynasty's most influential Confucian scholars. Both now appear on Korean banknotes, which tells you how deeply this site sits in the national memory.
 
-Walk through the gate and you're stepping into a 500-year-old residential compound, not a reconstruction dressed up for tourists. The black bamboo growing along the property gives the site its name, "ojuk" means black bamboo, and you'll spot the stalks rustling near the original wooden buildings.
+Walk through the gate and you're stepping into a 500-year-old residential compound, not a reconstruction dressed up for tourists. The black bamboo growing along the property gives the site its name. "Ojuk" means black bamboo, and you'll spot the stalks rustling near the original wooden buildings.
 
 ## What you'll see
 
 The compound spreads across several structures, each with its own role in the family's story.
 
 - **Mongryongsil**. The small room where Yi Yulgok was born, marked simply and quietly.
-- **Munseongsa Shrine**, houses his memorial tablet, still used for ancestral rites.
+- **Munseongsa Shrine** houses his memorial tablet and is still used for ancestral rites.
 - **Ojukheon House**, the oldest wooden building, its dark bamboo grove pressing right up against the eaves.
 - **Yulgok Memorial Hall (museum)**, replicas and information panels covering Saimdang's paintings and Yulgok's writings.
 
@@ -101,11 +83,11 @@ There's an on-site parking lot if you're driving or have arranged a taxi for the
 
 ## When to go
 
-The site is open daily, with no listed closing day, a rarity for a Korean historic site, so you're not locked out on a Monday like at many palaces.
+Ojukheon House is open daily from 9am to 6pm, with last entry at 5pm, so you're not locked out on a Monday like at many palaces. The indoor exhibition halls close on January 1, Lunar New Year's Day and Chuseok.
 
 Because it's a well-known, heavily visited landmark, midday on weekends and holidays brings tour buses and school groups. Visit outside those peak midday hours for a calmer walk through the grounds.
 
-Spring and autumn are the most comfortable seasons, the bamboo and pine trees look sharp against clear skies, and Gangneung's summer humidity hasn't set in yet.
+Spring and autumn are the most comfortable seasons. The bamboo and pine trees look sharp against clear skies, and you avoid Gangneung's summer humidity.
 
 Plan for 60 to 90 minutes if you want to see the house, shrine, and museum without rushing.
 
@@ -121,7 +103,7 @@ A few habits locals and frequent visitors follow:
 - Keep voices low near Munseongsa Shrine. It's still an active memorial site, not just a photo backdrop.
 - Don't touch or climb on the black bamboo; it's part of the protected grounds, not a prop.
 
-The most common tourist mistake is treating this as a quick photo stop and skipping the museum. The memorial hall is where Saimdang's artwork and Yulgok's philosophy actually come alive, without it, the house alone can feel a little bare.
+The most common tourist mistake is treating this as a quick photo stop and skipping the museum. The memorial hall is where Saimdang's artwork and Yulgok's philosophy actually come alive. Without it, the house alone can feel a little bare.
 
 If you read Korean or have a translation app, the panel texts add real depth on Confucian family structure and the mother-son relationship that made this site historically significant.
 

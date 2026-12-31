@@ -77,13 +77,14 @@ faq:
     a: "Piazza dei Signori and the Scaliger Tombs are just through Arco della Costa. Juliet's House on Via Cappello is a few minutes' walk away. The Arena on Piazza Bra is at the other end of Via Mazzini."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Standing on the Roman forum
 
 Underfoot is two thousand years of Verona. Piazza delle Erbe sits on the site of the city's Roman forum, and it has been a marketplace ever since. The square is long and slightly bent rather than a neat rectangle, and the stalls run down its middle.
 
-White canvas umbrellas cover the market stalls. Around them stand frescoed house fronts, a medieval merchants' hall, a baroque palace topped with statues and a brick tower you can climb. The cafés push their tables out to the edge of the stalls. It is one of the most-reviewed public spaces in Verona, and on a weekend afternoon you will see why.
+White canvas umbrellas cover the market stalls. Around them stand frescoed house fronts, a medieval merchants' hall, a baroque palace topped with statues and a brick tower you can climb. The cafés push their tables out to the edge of the stalls. The square draws a particularly large crowd on weekend afternoons.
 
 ## Reading the square end to end
 
@@ -93,7 +94,7 @@ Walk the square slowly, from one end to the other. Most visitors only look at wh
 - **Column of St Mark**: the stone column in front of it, topped by the winged lion of Venice. It marks the centuries when Verona answered to the Venetian Republic.
 - **Madonna Verona fountain**: built in 1368 under Cansignorio della Scala. The statue on top is a Roman figure that was reused, so it's older than the fountain.
 - **Casa dei Mercanti**: the crenellated brick merchants' hall from 1301, on the western side.
-- **Case Mazzanti**: the houses at the corner with Via Mazzini, their fronts covered in faded Renaissance frescoes.
+- **Case Mazzanti**: the houses extending from Volto Barbaro to Corso Sant'Anastasia, their fronts covered in faded Renaissance frescoes.
 - **Torre del Gardello**: the 14th-century brick clock tower.
 - **The Tribuna**: a small stone canopy in the middle of the market. City officials were sworn in here, and proclamations were read out to the crowd.
 
@@ -128,7 +129,7 @@ Most of the market stalls sell souvenirs now, along with some fruit and snacks. 
 
 The square is in the pedestrian heart of the old town. Don't drive in. Most of the centre is a ZTL (limited traffic zone), and cameras fine cars that enter without a permit, so park outside it.
 
-From Verona Porta Nuova station, the walk takes about 25 minutes through Porta Nuova and up to Piazza Bra. City buses also run from the station to Piazza Bra. From Bra, walk up Via Mazzini, Verona's main shopping street, and you come out at the Case Mazzanti corner of the square in under ten minutes.
+From Verona Porta Nuova station, the walk takes about 25 minutes through Porta Nuova and up to Piazza Bra. City buses also run from the station to Piazza Bra. From Bra, walk up Via Mazzini, Verona's main shopping street, and you come out on the square in under ten minutes.
 
 ## A short loop from the square
 

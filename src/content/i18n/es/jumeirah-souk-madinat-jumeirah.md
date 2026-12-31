@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jumeirah-souk-madinat-jumeirah
-srcHash: '218bd9c74f20'
+srcHash: 'b53abd78e745'
 title: 'Souk Madinat Jumeirah: guía de viaje (4,5★)'
 description: 'Souk Madinat Jumeirah es un zoco cubierto de estilo árabe situado en Al Sufouh, Jumeirah, abierto todos los días de 10:00 a 23:00, con tiendas y restaurantes bajo galerías de madera junto a canales con vistas al Burj Al Arab. 4,5★ (25.889 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Souk Madinat Jumeirah es un zoco cubierto de estilo árabe situado en Al Sufouh, Jumeirah, abierto todos los días de 10:00 a 23:00, con tiendas y restaurantes bajo galerías de madera junto a canales con vistas al Burj Al Arab. El momento de menor afluencia es de 10:00 a 14:00 entre semana y de 10:00 a 13:00 los fines de semana. Conviene evitar los fines de semana de 16:00 a 23:00, cuando la afluencia es máxima.
@@ -24,7 +24,7 @@ Lo primero, mire hacia arriba. Los callejones de Souk Madinat Jumeirah discurren
 
 Conviene tener claro de qué se trata antes de ir. Se construyó especialmente en la década de 2000 como parte del resort Madinat Jumeirah, junto a los hoteles Al Qasr y Mina A'Salam. Es, en realidad, un centro comercial disfrazado de antiguo bazar, no un zoco de comercio real como los de Deira. Y ese es precisamente su atractivo: la apariencia de un zoco sin el calor que lo acompaña.
 
-Es también uno de los lugares con más reseñas de Jumeirah: más de 25.000 visitantes lo han valorado de forma consistentemente positiva. Hay que contar con encontrar bastante gente.
+Es también uno de los lugares más populares de Jumeirah. Hay que contar con encontrar bastante gente.
 
 ## Cómo llegar a Al Sufouh
 
@@ -59,7 +59,7 @@ Restaurantes y cafés se alinean junto a los canales y los patios, y varios cuen
 
 Para conseguir una mesa en terraza al atardecer, especialmente en fin de semana, conviene reservar con antelación. Sin reserva, las opciones son mucho mejores durante la franja tranquila del mediodía. Por los propios canales circulan embarcaciones al estilo abra que dan servicio al resort. Es mejor preguntar en el resort por las condiciones de acceso vigentes en lugar de dar por hecho que se puede subir.
 
-Dentro del complejo también se encuentra el Madinat Theatre. Vale la pena consultar su programación si se quiere completar la cena con un espectáculo.
+El Theatre of Digital Arts, también conocido como TODA, ocupa el antiguo Madinat Theatre dentro del complejo. Vale la pena consultar su programación si se quiere completar la cena con un espectáculo.
 
 ## Más allá de los muros del zoco
 

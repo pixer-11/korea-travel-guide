@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: lima-foo-fighters-en-lima
-srcHash: 'de8bd9c3f0fd'
+srcHash: '5c66cd4b1c78'
 title: 喷火战机利马演唱会：日期、门票与场馆（利马）
 description: 喷火战机（Foo Fighters）Take Cover巡演利马站只有一场体育场演出，日期为2027年3月3日，地点为秘鲁利马的圣马科斯体育场（Estadio San Marcos）。
 quickAnswer: 喷火战机（Foo Fighters）Take Cover巡演利马站只有一场体育场演出，日期为2027年3月3日，地点为秘鲁利马的圣马科斯体育场（Estadio San Marcos）。门票和演出详情由秘鲁Ticketmaster（ticketmaster.pe）发布。体育场位于圣马科斯国立大学校园内，从米拉弗洛雷斯（Miraflores）或巴兰科（Barranco）出发的乐迷大多打车或使用网约车前往。
 faq:
   - q: 喷火战机利马演唱会的时间和地点是什么？
-    a: 演出日期为2027年3月3日（星期三），场馆为圣马科斯体育场。体育场坐落在圣马科斯国立大学（Universidad Nacional Mayor de San Marcos）的大学城（Ciudad Universitaria）校区内，位于利马市中心西侧，临大学大道（Avenida Universitaria）和委内瑞拉大道（Avenida Venezuela）。
+    a: 演出时间为2027年3月3日（星期三）晚上8点，场馆为圣马科斯体育场。体育场坐落在圣马科斯国立大学（Universidad Nacional Mayor de San Marcos）的大学城（Ciudad Universitaria）校区内，位于利马市中心西侧，临大学大道（Avenida Universitaria）和委内瑞拉大道（Avenida Venezuela）。
   - q: 门票在哪里出售？
-    a: 官方售票平台是秘鲁Ticketmaster（ticketmaster.pe），票档、体育场座位图以及以索尔标价的票价都在该平台公布。购票时通常需要填写DNI（秘鲁身份证）号码或护照号码。
+    a: 门票仅通过秘鲁Ticketmaster（ticketmaster.pe）在线发售，且只能通过Quentro接收电子票。入场年龄下限为8岁，未成年人必须由能承担监护责任的成年人陪同。购票时通常需要填写DNI（秘鲁身份证）号码或护照号码。
   - q: 从米拉弗洛雷斯怎么去圣马科斯体育场？
     a: 利马地铁1号线和Metropolitano快速公交都不在校园停靠，所以大多数游客选择出租车，或使用Uber、Cabify、InDrive等网约车。工作日傍晚交通十分拥堵，乐迷通常会预留比实际距离所需长得多的路上时间。
   - q: 散场后乐迷怎么回去？
@@ -20,7 +20,7 @@ faq:
 
 ## 一晚，一座体育场
 
-利马站只有一场。喷火战机Take Cover巡演的利马站日期为2027年3月3日，地点为圣马科斯体育场。当天是星期三，城里的晚高峰车流和赶去看演出的人潮挤在同一批道路上。
+利马站只有一场。喷火战机Take Cover巡演的利马站日期为2027年3月3日，开演时间为晚上8点，地点为圣马科斯体育场。当天是星期三，城里的晚高峰车流和赶去看演出的人潮挤在同一批道路上。
 
 这支乐队无需多作介绍。涅槃乐队之后，戴夫·格罗尔（Dave Grohl）于上世纪90年代中期组建了喷火战机，此后三十年间写下了无数适合体育场大合唱的副歌。《Everlong》《Learn to Fly》《The Pretender》《Best of You》这几首，利马观众通常能一字不差地跟唱。当晚具体唱哪些歌由乐队自己决定，事先没有人会公布曲目单。
 
@@ -34,7 +34,7 @@ faq:
 
 ## 在ticketmaster.pe购票
 
-所有票务都通过同一个平台进行。本场演出的票档、体育场座位图和活动信息均由秘鲁Ticketmaster（**ticketmaster.pe**）发布，票价以秘鲁索尔标示，服务费也一并列出。
+门票仅通过秘鲁Ticketmaster（**ticketmaster.pe**）在线发售，本场演出的票档、体育场座位图和活动信息也都在该平台公布。购票者只能通过Quentro接收门票。入场年龄下限为8岁，未成年人必须由能承担监护责任的成年人陪同。
 
 秘鲁的票务一般有以下几个特点：
 
@@ -56,7 +56,7 @@ faq:
 
 观众当晚通常会这样做：
 
-- **随身带证件**。利马体育场验票时可能会核对姓名或证件。
+- **提前备好门票**。本场演出的门票不按每位观众的姓名分别出票。
 - **轻装出行**。入口处有安检查包，秘鲁的体育场演唱会通常不允许携带大包、雨伞和外带饮料瓶。ticketmaster.pe的活动页面列有场馆规定。
 - **带件外套**。白天可能很热，但天黑后海风会让露天的体育场凉下来。
 - **备些索尔**。利马刷卡和手机支付都很普遍，不过在大门外的小摊买东西，带点小面额索尔现金更方便。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-riverside-market
-srcHash: '739081871434'
+srcHash: '8ec19c42bf4f'
 title: 'Riverside Market: guía de viaje de Christchurch (4.7★)'
 description: En el número 96 de Oxford Terrace, en pleno centro de Christchurch y a orillas del río Avon, el Riverside Market reúne bajo techo puestos de comida local, restaurantes, cafeterías y bares. Con una valoración de 4.7★ (7,693 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el número 96 de Oxford Terrace, en pleno centro de Christchurch (Christchurch Central City) y a orillas del río Avon, el Riverside Market es un mercado cubierto que reúne puestos de comida local, restaurantes, cafeterías y bares. Todos los días, la franja más tranquila va de 8am a 10am. Conviene evitar los fines de semana entre las 11am y las 7pm, que es cuando hay más gente.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Riverside Market?
     a: Todos los días, la franja con menos gente es la de 8am a 10am. Los jueves, viernes y sábados también suele estar tranquilo entre las 8pm y las 9pm. La mayor afluencia se da los fines de semana de 11am a 7pm.
   - q: ¿Qué horario tiene el Riverside Market?
-    a: Abre a diario a las 7:30am. De domingo a miércoles cierra a las 8pm, y de jueves a sábado, a las 9pm. Como los horarios pueden variar, le recomendamos consultar la web oficial antes de ir.
+    a: Abre a diario a las 7:30am. De domingo a miércoles cierra a las 8pm, y de jueves a sábado, a las 10pm. Como los horarios pueden variar, le recomendamos consultar la web oficial antes de ir.
   - q: ¿Dónde está el Riverside Market y cómo se llega?
     a: Se encuentra en el número 96 de Oxford Terrace, en el centro de Christchurch, junto al río Avon. Tanto el intercambiador de autobuses (Bus Interchange) de Lichfield Street como el Puente del Recuerdo (Bridge of Remembrance) quedan a pocos minutos a pie.
   - q: ¿Cuánto tiempo se necesita para visitar el Riverside Market?
@@ -20,13 +20,13 @@ faq:
 
 ## Todo bajo un mismo techo en Oxford Terrace
 
-Pocos lugares del centro de Christchurch acumulan tantas reseñas como el Riverside Market, así que no espere encontrarlo vacío. El mercado ocupa el número 96 de Oxford Terrace, frente al río Avon, al que los maoríes llaman Ōtākaro. En un único edificio conviven tiendas de alimentos de producción local con restaurantes de mesa, cafeterías y bares.
+El Riverside Market es una parada popular en el centro de Christchurch, así que no espere encontrarlo vacío. El mercado ocupa el número 96 de Oxford Terrace, frente al río Avon, al que los maoríes llaman Ōtākaro. En un único edificio conviven tiendas de alimentos de producción local con restaurantes de mesa, cafeterías y bares.
 
 Esa combinación marca el ritmo de la jornada. Por la mañana, la gente acude a tomar café y a hacer la compra. A mediodía el público se desplaza hacia los locales de comida, y por la noche el protagonismo pasa a los bares. Es posible comprar los ingredientes de la cena y quedarse después a tomar algo sin volver a salir a la calle.
 
 ## Cómo esquivar las aglomeraciones
 
-Abre sus puertas todos los días a las 7:30am. De domingo a miércoles cierra a las 8pm, y de jueves a sábado, a las 9pm. Dado que los horarios pueden cambiar, si piensa ir a última hora consulte antes la web oficial del mercado.
+Abre sus puertas todos los días a las 7:30am. El edificio cierra a las 8pm de domingo a miércoles y a las 10pm de jueves a sábado. Dado que los horarios pueden cambiar, si piensa ir a última hora consulte antes la web oficial del mercado.
 
 - **Horario más tranquilo:** de 8am a 10am, tanto entre semana como en fin de semana.
 - **También tranquilo:** de 8pm a 9pm los jueves, viernes y sábados, cuando el edificio cierra más tarde.
@@ -53,6 +53,6 @@ Después de comer, vale la pena pasear junto al río. Todos estos lugares se enc
 - **Puente del Recuerdo (Bridge of Remembrance):** este arco conmemorativo, situado en el punto donde Cashel Street cruza el Avon, está a unos minutos al sur siguiendo Oxford Terrace.
 - **Cashel Street:** desde el puente parte hacia el este esta calle comercial peatonal.
 - **Cathedral Square:** se llega con un breve paseo en dirección noreste.
-- **Jardines Botánicos de Christchurch (Christchurch Botanic Gardens):** si dispone de unas horas, siga el río hacia el oeste más allá de Hagley Park.
+- **Jardines Botánicos de Christchurch (Christchurch Botanic Gardens):** si dispone de unas horas, siga el río hacia el oeste hasta llegar a los jardines, entre North Hagley Park y South Hagley Park.
 
 Los días sin lluvia, llévese la comida a la orilla del río. En invierno, haga justo lo contrario: empiece con un paseo junto al Avon y termine a cubierto con un plato caliente.

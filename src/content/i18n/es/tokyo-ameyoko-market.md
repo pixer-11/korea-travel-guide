@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-ameyoko-market
-srcHash: 'a9f49bcb3042'
+srcHash: '8409ce4a4db2'
 title: 'Mercado Ameyoko: Guía de viaje de Tokio (4,3★)'
 description: 'El mercado Ameyoko ocupa una franja densa de puestos entre las estaciones de Ueno y Okachimachi, en el distrito de Taito, Tokio, con marisco, snacks secos, zapatillas y artículos militares de segunda mano. 4,3★ (13.079 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado Ameyoko ocupa una franja densa de puestos entre las estaciones de Ueno y Okachimachi, en el distrito de Taito, Tokio, con marisco, snacks secos, zapatillas y artículos militares de segunda mano. Es una parada muy popular y muy transitada, no un rincón tranquilo por descubrir, así que conviene ir un día laborable por la mañana si se quiere espacio para moverse. Calcule entre 45 minutos y dos horas, según cuánto explore los callejones laterales.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al mercado Ameyoko?
     a: Salga de la estación de Ueno por la salida Hirokoji, en el lado de la línea Yamanote/Keihin-Tohoku; la entrada al mercado está justo ahí. También se llega caminando poco desde la estación de Okachimachi, hacia el norte.
   - q: ¿Por qué es conocido el mercado Ameyoko?
-    a: Por el marisco fresco y seco, la fruta barata, las zapatillas y la ropa urbana con descuento, y las tiendas de artículos militares de segunda mano, todo concentrado en una galería cubierta y en callejones laterales bajo las vías del tren de JR.
+    a: Por el marisco fresco y seco, la fruta barata, las zapatillas y la ropa urbana con descuento, y las tiendas de artículos militares de segunda mano, todo concentrado en la calle del mercado, en parte al aire libre, y en los callejones laterales a lo largo de las vías del tren de JR.
   - q: ¿Cuándo hay menos gente en el mercado Ameyoko?
     a: Las mañanas de días laborables son más tranquilas que los fines de semana y las tardes. Se trata de una parada muy popular en la mayoría de los itinerarios por Tokio, así que hay que contar con aglomeraciones, sobre todo en la zona de comida, salvo que se llegue temprano.
   - q: ¿Cuánto tiempo conviene dedicarle a Ameyoko?
@@ -22,7 +22,7 @@ Ameyoko es la franja de tiendas y puestos que se extiende bajo las vías elevada
 
 ## Cómo orientarse
 
-La entrada más sencilla está justo frente a la salida Hirokoji de la estación de Ueno, en el lado de la línea JR Yamanote/Keihin-Tohoku. Desde ahí, la galería cubierta se extiende varias manzanas hacia el sur, en dirección a la estación de Okachimachi, con callejones más estrechos que se desprenden bajo el propio puente ferroviario.
+La entrada más sencilla está justo frente a la salida Hirokoji de la estación de Ueno, en el lado de la línea JR Yamanote/Keihin-Tohoku. Desde ahí, la calle del mercado, en parte al aire libre, se extiende varias manzanas hacia el sur, en dirección a la estación de Okachimachi, con callejones más estrechos y pasajes cubiertos bajo las propias vías del tren.
 
 Más que un mapa, aquí hace falta una dirección: basta con seguir caminando hacia el sur para atravesar todo el mercado en quince minutos, si no se para en ningún puesto. La mayoría de la gente, sin embargo, se detiene constantemente.
 
@@ -57,7 +57,7 @@ Nadie espera que hable japonés: señalar con el dedo y levantar los dedos para 
 
 ## Comer sobre la marcha
 
-Más allá del marisco crudo, hay una buena oferta de comida informal: mostradores de sushi para comer de pie, ventanillas de pollo frito al estilo coreano y tiendas que venden castañas asadas en temporada. Nada de esto es para sentarse a comer con calma; está pensado para ir picando algo mientras se recorre la franja.
+Más allá del marisco crudo, hay una buena oferta de comida informal: mostradores de sushi para comer de pie, ventanillas de pollo frito al estilo coreano y tiendas que venden castañas asadas en temporada. Buena parte de la oferta está pensada para ir picando algo mientras se recorre la calle, aunque también hay sitios donde sentarse a comer.
 
 Si después se busca una comida como es debido, el parque de Ueno y sus museos quedan a cinco minutos a pie hacia el norte, y las callejuelas laterales de Ameyoko esconden algunos izakayas que cobran vida cuando los puestos del mercado empiezan a cerrar por la tarde.
 
@@ -65,4 +65,4 @@ Si después se busca una comida como es debido, el parque de Ueno y sus museos q
 
 Los horarios de los puestos varían mucho, ya que esto no es un mercado con gestión única, así que no conviene contar con una hora fija de apertura o cierre. Llegar cerca de la apertura permite escoger primero el pescado más fresco, antes de que llegue la multitud del mediodía.
 
-Reserve unos 45 minutos para un simple recorrido, o cerca de dos horas si piensa comer por el camino y entrar en las tiendas de artículos militares y zapatillas que van apareciendo.
+Reserve 15 minutos para atravesar el mercado sin detenerse, 45 minutos para curiosear o cerca de dos horas si piensa comer y explorar las tiendas de artículos militares y zapatillas.

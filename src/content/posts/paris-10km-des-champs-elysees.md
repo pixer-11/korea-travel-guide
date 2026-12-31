@@ -29,7 +29,7 @@ faq:
   - q: Where exactly is the start?
     a: The start is on Avenue des Champs-Élysées near Pavillon Ledoyen, in the gardens at the lower, Concorde end of the avenue in the 8th arrondissement. The nearest metro is Champs-Élysées–Clemenceau (Lines 1 and 13), and Concorde is a few minutes' walk away.
   - q: Do foreign runners need a medical certificate?
-    a: No. Adults need either a licence from the Fédération Française d'Athlétisme or a Parcours Prévention Santé (PPS) attestation, an online health course at pps.athle.fr. The PPS is valid for three months, so it has to be done within the three months before the race.
+    a: No. Adults need either a licence from the Fédération Française d'Athlétisme or a Pass Prévention Santé (PPS) from pps.athle.fr. The PPS is valid for one year from the date of issue.
   - q: What is the course surface like?
     a: Mostly city streets. The stretch on the Champs-Élysées, between the sixth and eighth kilometres, is paved with granite setts, not smooth asphalt. It climbs gently from the Rond-Point toward the Arc de Triomphe, then turns back down.
   - q: What is there to do near the start after the race?
@@ -41,7 +41,7 @@ eventOffers:
 eventOrganizer:
   name: Sport Concept Organisation
   url: https://www.10kmchampselysees.fr/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A winter Sunday on the Champs-Élysées
@@ -90,22 +90,22 @@ The map and a GPX file of the route are on the organiser's site, 10kmchampselyse
 
 ## Bibs, registration and the paperwork French races ask for
 
-At a road race, the "ticket" is a race bib, known in French as a *dossard*. Places are sold on the registration site Klikego, linked from 10kmchampselysees.fr, and the race T-shirt is included.
+At a road race, the "ticket" is a race bib, known in French as a *dossard*. Places are sold on the registration site Klikego, linked from 10kmchampselysees.fr, which also runs the bib exchange. Charity bibs are offered separately, and the race T-shirt is included.
 
-**No bibs are handed out on race morning, without exception.** They are collected on Friday 5 February from 1pm to 7pm or Saturday 6 February from 10am to 6:30pm, on the side lane at the bottom of the avenue, opposite Pavillon Ledoyen. Runners show an ID and the QR code that Klikego e-mails on Wednesday 3 February. A friend can collect the bib with that code and a copy of the runner's ID. Running on somebody else's bib is forbidden.
+**No bibs are handed out on race morning, without exception.** They are collected on Friday 5 February from 1pm to 7pm or Saturday 6 February from 10am to 6:30pm, on Avenue des Champs-Élysées at Pavillon Ledoyen. Runners show an ID and the QR code that Klikego e-mails on Wednesday 3 February. A friend can collect the bib with that code and a copy of the runner's ID. Running on somebody else's bib is forbidden.
 
 Paperwork catches out a lot of foreign runners. A medical certificate is no longer asked for. Adults need one of two documents:
 
 - a running licence from the Fédération Française d'Athlétisme
-- a *Parcours Prévention Santé* (PPS) attestation, an online health course at pps.athle.fr that is valid for three months
+- a *Pass Prévention Santé* (PPS) from pps.athle.fr, valid for one year from the date of issue
 
-The document goes into the runner's Klikego account, and the bib is released only when the file is complete. The race is open from the French *cadet* age group, which starts at 16. Runners under 18 hand in a parental authorisation and a signed declaration instead.
+The document goes into the runner's Klikego account, and the bib is released only when the file is complete. The race is open from the French *cadet* age group, which starts at 16. Runners under 18 hand in a parental authorisation, a signed declaration and the certificate from the federation's health questionnaire, which they complete with a parent before each race.
 
 ## Race morning on the Champs-Élysées: how it works
 
 Runners usually arrive at the start area well before their wave. The free bag drop is in trucks on Avenue Winston-Churchill from 9:30am to 1:30pm and takes bags up to 40 by 60 cm. The colour of the bib shows which start zone to go to. Pacers for 40, 45, 50, 55 and 60 minutes run with a flag on their backs, and a warm-up with music begins about 20 minutes before the start. Many runners wear an old layer to the line and peel it off just before the gun.
 
-Along the course, spectators shout *"Allez!"* followed by the runner's name if it is printed on the bib. A clap and *"bon courage"* works for strangers. **There is no water along the route.** Disposable cups and bottles are banned, so food and drink wait only at the finish, and anyone who needs a drink on the way carries it. After 1 hour 30 minutes the roads reopen to traffic, and the organiser is no longer responsible for anybody still running.
+Along the course, spectators shout *"Allez!"* followed by the runner's name if it is printed on the bib. A clap and *"bon courage"* work for strangers. **There is no water along the route.** Disposable cups and bottles are banned, so food and drink wait only at the finish, and anyone who needs a drink on the way carries it. After 1 hour 30 minutes the roads reopen to traffic, and the organiser is no longer responsible for anybody still running.
 
 For people watching, a few habits keep things smooth:
 

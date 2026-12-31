@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-justb-k-pop-rave-european-tour-london
-srcHash: '24bc57e9f11b'
+srcHash: 'a424e9e5a9e2'
 title: 'JUSTB K-POP RAVE European Tour – London: fechas, entradas y recinto (Londres)'
 description: JUSTB actúan en Scala, en el barrio londinense de King's Cross, el domingo 28 de febrero de 2027. Puertas a las 18:30, final a las 22:00 y sin acceso para menores de 16 años.
 quickAnswer: JUSTB K-POP RAVE European Tour – London es un concierto único en Scala, en el barrio londinense de King's Cross, el domingo 28 de febrero de 2027. Las puertas abren a las 18:30 y el evento termina a las 22:00. Los menores de 16 años no pueden entrar, y en la puerta se escanea un documento con fotografía, original y físico. El recinto es un antiguo cine de varias plantas situado justo enfrente de la estación de King's Cross, por lo que llegar en metro o en tren resulta muy sencillo.
@@ -32,7 +32,7 @@ Desde la pista principal, el escenario queda tan cerca que se distinguen las car
 
 ## Entradas y página oficial
 
-Toda la información oficial está reunida en una única página. Scala vende y anuncia el concierto en scala.co.uk/events/justb/, donde figuran el enlace de compra y los detalles del evento. El límite de edad es estricto: los menores de 16 años no entran. En la puerta se escanean los documentos y solo se acepta un original físico con fotografía, no una imagen en el móvil.
+Toda la información oficial está reunida en una única página. En la página del concierto de Scala, scala.co.uk/events/justb/, figuran los detalles del espectáculo y un enlace para comprar entradas a través de DICE. El límite de edad es estricto: los menores de 16 años no entran. En la puerta se escanean los documentos y solo se acepta un original físico con fotografía, no una imagen en el móvil. Scala no permite volver a entrar salvo que el evento lo autorice expresamente.
 
 En salas de esta capacidad, las entradas para conciertos de K-pop suelen agotarse rápido. La reventa fuera del canal oficial es donde los fans pierden dinero con más frecuencia, de modo que el público suele limitarse a la página del propio recinto o a la ticketera a la que esta remite.
 

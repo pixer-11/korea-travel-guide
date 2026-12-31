@@ -30,7 +30,7 @@ gallery: []
 tags:
   - melbourne
   - event
-quickAnswer: Bruno Mars - Melbourne is four stadium shows at Marvel Stadium in Docklands, on February 19, 20, 23 and 24, 2027. Tickets and the event details are published on Live Nation Australia at livenation.com.au. The stadium sits next to Southern Cross Station, so most fans arrive by train or tram rather than car.
+quickAnswer: Bruno Mars - Melbourne is four stadium shows at Marvel Stadium in Docklands, on February 19, 20, 23 and 24, 2027. Live Nation Australia has the event details at livenation.com.au, and Ticketmaster handles bookings. The stadium sits next to Southern Cross Station, so most fans arrive by train or tram rather than car.
 faq:
   - q: What are the dates for Bruno Mars in Melbourne?
     a: The Melbourne dates are February 19, 20, 23 and 24, 2027. That is a Friday, Saturday, Tuesday and Wednesday, and all four shows are at Marvel Stadium.
@@ -44,6 +44,7 @@ faq:
     a: Most fans stay in the CBD near Spencer and Collins streets, or across the river in Southbank. Both are a short walk or tram ride from Docklands.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Four nights in Docklands
@@ -54,9 +55,9 @@ The shows are part of his Australian tour. Two nights land on a weekend and two 
 
 ## Tickets and where the details live
 
-Live Nation Australia is the promoter. Its event page at livenation.com.au carries the ticket links, the dates and the venue for the Melbourne run.
+Live Nation Australia is the promoter. Its event page at livenation.com.au carries the ticket links, the dates and the venue for the Melbourne run. Screenshots of tickets are not accepted for entry.
 
-Prices vary by section and night, and the current figures sit on that page rather than here. Fans buying resale tickets usually stick to the platform Live Nation links to. Unofficial sellers outside the gate are a known risk at big stadium shows, and a voided barcode means no entry.
+Prices vary by section and night. Fans buying resale tickets usually stick to the platform Live Nation links to. Unofficial sellers outside the gate are a known risk at big stadium shows, and a voided barcode means no entry.
 
 ## Inside Marvel Stadium
 

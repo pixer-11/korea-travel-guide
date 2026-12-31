@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: paris-paris-half-marathon
-srcHash: 'e6b95c2d48f7'
+srcHash: 'f376797f0292'
 title: 'Medio Maratón de París: fechas, inscripciones y recorrido (París)'
 description: El Medio Maratón de París (HOKA Semi de Paris) es el domingo 7 de marzo de 2027. Las plazas se sortearon; las que quedan libres van a la lista de espera oficial.
-quickAnswer: 'El Medio Maratón de París (HOKA Semi de Paris) tiene como fecha el domingo 7 de marzo de 2027. La edición de 2027 estrena recorrido: la salida está en el puente Alejandro III (Pont Alexandre III), frente a los Inválidos (Les Invalides), y la meta, en los Campos Elíseos (Champs-Élysées). Entre ambos puntos, el trazado atraviesa 12 distritos de la ciudad. Las plazas se sortearon en otoño de 2026, así que quedan la lista de espera oficial de segunda oportunidad y los dorsales solidarios, ambos en hokasemimarathondeparis.com. El dorsal se recoge en la plaza de la Concordia el 5 y el 6 de marzo, no el día de la carrera.'
+quickAnswer: 'El Medio Maratón de París (HOKA Semi de Paris) tiene como fecha el domingo 7 de marzo de 2027. La edición de 2027 estrena recorrido: la salida está en el puente Alejandro III (Pont Alexandre III), frente a los Inválidos (Les Invalides), y la meta, en los Campos Elíseos (Champs-Élysées). Entre ambos puntos, el trazado atraviesa 12 distritos de la ciudad. Las plazas se sortearon en otoño de 2026, con inscripciones independientes para la lista de espera de segunda oportunidad y los dorsales solidarios en hokasemimarathondeparis.com. El dorsal se recoge en la plaza de la Concordia el 5 y el 6 de marzo, no el día de la carrera.'
 faq:
   - q: ¿Cuándo es el Medio Maratón de París 2027?
     a: La fecha es el domingo 7 de marzo de 2027. El nombre oficial de la prueba es HOKA Semi de Paris.
   - q: ¿Dónde están la salida y la meta?
     a: La salida está en el puente Alejandro III, frente a los Inválidos, y la meta, en los Campos Elíseos. El recorrido de 2027 es nuevo y atraviesa 12 distritos de París.
   - q: ¿Cómo se inscriben los corredores?
-    a: El sorteo se cerró el 30 de septiembre de 2026. Las plazas a las que renuncian otros corredores se ofrecen en la plataforma oficial de segunda oportunidad, y hay dorsales solidarios con un objetivo de recaudación. Todo corredor adulto necesita además el número del Pass Prévention Santé (PPS), que se hace por internet en pps.athle.fr, o el de una licencia francesa de atletismo, y debe registrarlo a más tardar el 28 de febrero de 2027. No se aceptan licencias de otros países, y un certificado médico no basta.
+    a: 'Para participar hay que haber nacido el 31 de diciembre de 2009 o antes. El sorteo se cerró el 30 de septiembre de 2026. Quienes no obtuvieron plaza deben inscribirse por separado en la lista de espera de segunda oportunidad y disponen de 72 horas para confirmar cualquier plaza que se les ofrezca. Los corredores con dorsal solidario deben alcanzar su objetivo de recaudación a más tardar el 15 de febrero de 2027. A más tardar el 28 de febrero de 2027, todo corredor adulto debe registrar el número del Pass Prévention Santé (PPS), que se completa por internet en pps.athle.fr, o el de una licencia de la FFA de la temporada 2026–27 de una de las siguientes modalidades: Athlé Compétition, Athlé Entreprise o Athlé Running. No se aceptan licencias de otros países, y un certificado médico no basta.'
   - q: ¿Necesitan entrada los espectadores?
     a: No. Al discurrir por la vía pública, la carrera puede seguirse desde las vallas en cualquier punto del recorrido. Donde más público se concentra es en la salida, sobre el puente Alejandro III, y en la meta de los Campos Elíseos.
   - q: ¿Qué tiempo hace en París a principios de marzo?
@@ -39,9 +39,11 @@ Hay algunas características que el corredor encuentra en cualquier recorrido pa
 
 ## Inscripciones, dorsales y web oficial
 
-La carrera tiene su propia web, hokasemimarathondeparis.com, distinta de la del maratón de París. Las plazas se asignaron por sorteo y la inscripción se cerró el 30 de septiembre de 2026. Quien no puede correr devuelve su plaza en la plataforma oficial, que la ofrece a la lista de espera; vender el dorsal entre particulares está prohibido. La otra vía son los dorsales solidarios. El dorsal se recoge en el recinto de la carrera, en la plaza de la Concordia (Place de la Concorde), el viernes 5 de marzo de 10:00 a 20:00 y el sábado 6 de marzo de 9:00 a 19:00, con el código QR que envía la organización por correo y un documento de identidad. El día de la carrera no se entregan dorsales.
+La carrera tiene su propia web, hokasemimarathondeparis.com, distinta de la del maratón de París. Para participar hay que haber nacido el 31 de diciembre de 2009 o antes. Las plazas se asignaron por sorteo y la inscripción se cerró el 30 de septiembre de 2026. Quien no puede correr devuelve su plaza en la plataforma oficial, que la ofrece a la lista de espera. Quienes no obtuvieron plaza en el sorteo deben apuntarse por separado a la lista de espera y disponen de 72 horas para confirmar cualquier plaza que se les ofrezca. Vender el dorsal entre particulares está prohibido. La otra vía son los dorsales solidarios, con un objetivo de recaudación que debe alcanzarse a más tardar el 15 de febrero de 2027.
 
-Las carreras de ruta francesas ya no piden certificado médico a los adultos. En su lugar hay que completar por internet el Pass Prévention Santé (PPS), en pps.athle.fr, o tener una licencia de la federación francesa de atletismo. El número debe figurar en la cuenta del corredor a más tardar el 28 de febrero de 2027. Las licencias de otros países no se aceptan, de modo que los corredores extranjeros necesitan el PPS, que el día de la carrera debe tener menos de un año.
+El dorsal se recoge en el recinto de la carrera, en la plaza de la Concordia (Place de la Concorde), el viernes 5 de marzo de 10:00 a 20:00 y el sábado 6 de marzo de 9:00 a 19:00, con el código QR que envía la organización por correo y un documento de identidad. El día de la carrera no se entregan dorsales. En el guardarropa solo se admiten bolsas de 45 × 36 × 20 cm como máximo.
+
+Las carreras de ruta francesas ya no piden certificado médico a los adultos. En su lugar hay que completar por internet el Pass Prévention Santé (PPS), en pps.athle.fr, o tener una licencia de la federación francesa de atletismo (FFA) de la temporada 2026–27 de la modalidad Athlé Compétition, Athlé Entreprise o Athlé Running. El número debe figurar en la cuenta del corredor a más tardar el 28 de febrero de 2027. Las licencias de otros países no se aceptan, de modo que los corredores adultos que no tengan una de las licencias de la FFA admitidas necesitan el PPS, que el día de la carrera debe tener menos de un año.
 
 ## La carrera vista desde la acera
 

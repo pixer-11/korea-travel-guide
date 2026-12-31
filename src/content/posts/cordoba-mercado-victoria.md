@@ -31,22 +31,23 @@ place:
   lng: -4.7852631
   phone: +34 957 29 07 07
   openingHours:
-    - 'Monday: 9:00 AM – 2:00 AM'
-    - 'Tuesday: 9:00 AM – 1:00 AM'
-    - 'Wednesday: 9:00 AM – 1:00 AM'
-    - 'Thursday: 9:00 AM – 1:00 AM'
-    - 'Friday: 9:00 AM – 2:00 AM'
-    - 'Saturday: 9:00 AM – 2:00 AM'
-    - 'Sunday: 9:00 AM – 1:00 AM'
+    - 'Monday: 12:00 PM – 12:30 AM'
+    - 'Tuesday: 12:00 PM – 12:30 AM'
+    - 'Wednesday: 12:00 PM – 12:30 AM'
+    - 'Thursday: 12:00 PM – 12:30 AM'
+    - 'Friday: 12:00 PM – 2:00 AM'
+    - 'Saturday: 12:00 PM – 2:00 AM'
+    - 'Sunday: 12:00 PM – 12:30 AM'
+  hoursSource: https://mercadovictoria.com/contacto-y-horario/
 tags:
   - cordoba
   - local market
-quickAnswer: Mercado Victoria is a gastro market on Paseo de la Victoria in Córdoba's Centro, on the edge of the Jardines de la Victoria and a short walk from the Judería. Its stands sell Andalusian tapas, deli plates and sherry-style wines, and it's open every day from 9am until 1am (2am on Mondays, Fridays and Saturdays). It's very popular, so plan around Spanish meal times if you want a table.
+quickAnswer: Mercado Victoria is a gastro market on Paseo de la Victoria in Córdoba's Centro, on the edge of the Jardines de la Victoria and a short walk from the Judería. Its stands sell Andalusian tapas, deli plates and sherry-style wines. The cafeteria serves breakfast from 9am, and the food hall opens at noon and closes at 12:30am, or 2am on Fridays, Saturdays and evenings before public holidays. It's very popular, so plan around Spanish meal times if you want a table.
 faq:
   - q: Where exactly is Mercado Victoria in Córdoba?
     a: It's on Paseo de la Victoria in the Centro district (postcode 14004), next to the Jardines de la Victoria on the western edge of the historic centre. The Puerta de Almodóvar and the Judería are a short walk south.
   - q: What are the opening hours?
-    a: It opens at 9am every day. It closes at 1am Tuesday to Thursday and on Sunday, and at 2am on Monday, Friday and Saturday.
+    a: The cafeteria serves breakfast from 9am every day. The food hall opens at noon and closes at 12:30am from Sunday to Thursday and at 2am on Fridays, Saturdays and evenings before public holidays. The kitchens stop serving 30 minutes before closing.
   - q: How does ordering work?
     a: Each stand is separate. You order and pay at every counter you use, then carry your food to the shared tables in the middle. Seating is first come, first served.
   - q: How long should I spend there?
@@ -55,6 +56,7 @@ faq:
     a: The Mezquita-Catedral is about 15 minutes' walk through the Judería. Córdoba's main railway and bus stations are roughly 15 minutes' walk north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## An iron pavilion beside the gardens
@@ -63,7 +65,7 @@ Mercado Victoria sits on a gravel promenade. Plane trees and the formal beds of 
 
 Inside is a single open hall with counters around the edges and shared tables in the middle. Each stand does its own thing. One slices cured ham, another fries fish, another pours wine by the glass. You walk the loop, point at what you want and build a meal from several counters.
 
-This isn't somewhere to go looking for a quiet local secret. It's one of the most-reviewed food spots in Córdoba, and the regular price level is mid-range. It works best as a grazing stop between sights, or as a late base when the rest of the old town has closed its kitchens.
+This isn't somewhere to go looking for a quiet local secret. It's a popular place to eat in Córdoba. It works best as a grazing stop between sights, or as a late base when the rest of the old town has closed its kitchens.
 
 ## What to put on your tray
 
@@ -87,9 +89,9 @@ Cards are widely accepted in Spanish food halls. Tipping is modest in Spain and 
 
 ## Choosing when to go
 
-The doors open at 9am every day. It closes at 1am from Sunday to Thursday, except Monday, when it stays open until 2am. On Fridays and Saturdays it also runs until 2am.
+The cafeteria serves breakfast from 9am every day. The food hall opens at noon and closes at 12:30am from Sunday to Thursday. On Fridays, Saturdays and evenings before public holidays it stays open until 2am.
 
-Córdoba keeps Spanish hours. Lunch starts around 2pm and dinner rarely before 9pm. The hall fills around those windows, and on weekend evenings you'll likely be hunting for a seat. Mid-morning or late afternoon usually gives you more room, simply because most people aren't eating then.
+Córdoba keeps Spanish hours. Lunch starts around 2pm and dinner rarely before 9pm. The hall fills around those windows, and on weekend evenings you'll likely be hunting for a seat. Late afternoon usually gives you more room, simply because most people aren't eating then.
 
 In high summer the city gets very hot in the afternoon. A cold salmorejo and a glass of fino under cover, then a walk through the gardens once the heat drops, fits the way the city already moves.
 
@@ -105,4 +107,4 @@ It's an easy place to start or finish a day in the old town. Close by on foot:
 - **Mezquita-Catedral**: about 15 minutes' walk through the Judería.
 - **Alcázar de los Reyes Cristianos**: south towards the river, with its terraced gardens.
 
-A good loop is the Mezquita in the morning, lunch back at the market, then the Alcázar gardens later in the day. Late hours also make it a reliable dinner fallback after a flamenco show in the old town.
+A good loop is the Mezquita in the morning, lunch back at the market, then the Alcázar gardens later in the day. If you're coming for dinner after a flamenco show in the old town, the kitchens stop serving at midnight from Sunday to Thursday and at 1:30am on Fridays, Saturdays and evenings before public holidays.

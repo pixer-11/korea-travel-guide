@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-singapore-fringe-festival
-srcHash: '552af5e59df7'
+srcHash: '3ab9bd8bb69f'
 title: 'Singapore Fringe Festival: fechas, entradas y sede (Singapur)'
 description: Las fechas del Singapore Fringe Festival 2027 son del 13 al 24 de enero de 2027. Las funciones tienen lugar en Esplanade – Theatres on the Bay y en otros espacios de Singapur, entre ellos el corredor artístico de Waterloo Street, en Bras Basah.
 quickAnswer: Las fechas del Singapore Fringe Festival 2027 son del 13 al 24 de enero de 2027. Esplanade – Theatres on the Bay acoge buena parte de las funciones, y el resto se reparte por otros espacios de Singapur, entre ellos el corredor artístico de Waterloo Street, en Bras Basah. El festival lo presentan The Necessary Stage y Esplanade, y en su web oficial figuran el programa completo y los enlaces para la compra de entradas.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Quién organiza el festival?
     a: Lo presenta The Necessary Stage, compañía que fundó el Fringe en 2005, en colaboración con Esplanade – Theatres on the Bay.
   - q: ¿Son espectáculos aptos para niños?
-    a: No siempre. Las obras del Fringe suelen ser contemporáneas y provocadoras, y algunas llevan advertencias por edad conforme a la normativa de clasificación de Singapur. La edad mínima de acceso puede diferir de la recomendada por el contenido de la obra. A Best Of Us y Jamil Sekadar Nama se puede entrar a partir de los 13 años, mientras que Second Class Queer está reservado a personas de 18 años o más.
+    a: No siempre. Las obras del Fringe suelen ser contemporáneas y provocadoras, y algunas llevan advertencias por edad conforme a la normativa de clasificación de Singapur. La edad mínima de acceso puede diferir de la recomendada por el contenido de la obra. A Best Of Us y Jamil Sekadar Nama se puede entrar a partir de los 13 años, mientras que Second Class Queer y WILMA están reservados a personas de 18 años o más.
 ---
 
 ## Doce días de creación contemporánea
@@ -47,7 +47,7 @@ Los teatros de Singapur son muy estrictos con la puntualidad. A quien llega tard
 
 Algunas costumbres que conviene conocer:
 
-- **La edad mínima de acceso cuenta.** En Singapur los espectáculos se clasifican por edades y algunas obras del Fringe llevan calificación para público adulto. A Best Of Us y Jamil Sekadar Nama se puede entrar a partir de los 13 años, aunque Jamil Sekadar Nama lleva la calificación Advisory 16. Second Class Queer está reservado a personas de 18 años o más.
+- **La edad mínima de acceso cuenta.** En Singapur los espectáculos se clasifican por edades y algunas obras del Fringe llevan calificación para público adulto. A Best Of Us y Jamil Sekadar Nama se puede entrar a partir de los 13 años, aunque Jamil Sekadar Nama lleva la calificación Advisory 16. Second Class Queer y WILMA están reservados a personas de 18 años o más.
 - **Se paga sin efectivo.** En las taquillas y en las cafeterías de Esplanade lo normal es pagar con tarjeta o con el móvil.
 - **El aire acondicionado está muy fuerte.** En las salas de estudio hace frío, por lo que el público local suele llevar una prenda ligera de abrigo.
 - **Quédese al coloquio.** Algunas producciones organizan después de la función un encuentro con los artistas. El público lo considera parte de la velada, no un añadido opcional.

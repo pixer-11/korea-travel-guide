@@ -51,39 +51,24 @@ quickAnswer: >-
   minutes to two hours depending on how much of the side alleys you explore.
 faq:
   - q: How do I get to Ameyoko market?
-    a: >-
-      Exit Ueno Station via the Hirokoji exit on the Yamanote/Keihin-Tohoku line
-      side; the market entrance is right there. It's also a short walk north
-      from Okachimachi Station.
+    a: Exit Ueno Station via the Hirokoji exit on the Yamanote/Keihin-Tohoku line side; the market entrance is right there. It's also a short walk north from Okachimachi Station.
   - q: What is Ameyoko market known for?
-    a: >-
-      Fresh and dried seafood, cheap fruit, discount sneakers and streetwear,
-      and army-surplus stores, all packed into a covered arcade and side lanes
-      under the JR rail tracks.
+    a: Fresh and dried seafood, cheap fruit, discount sneakers and streetwear, and army-surplus stores, all packed into a partly open-air market street and side lanes along the JR rail tracks.
   - q: When is Ameyoko market quietest?
-    a: >-
-      Weekday mornings are calmer than weekends and afternoons. It's a very
-      popular stop on most Tokyo itineraries, so expect crowds, especially in
-      the food section, unless you arrive early.
+    a: Weekday mornings are calmer than weekends and afternoons. It's a very popular stop on most Tokyo itineraries, so expect crowds, especially in the food section, unless you arrive early.
   - q: How long should I spend at Ameyoko?
-    a: >-
-      A straight walk-through takes about 15 minutes, but budget 45 minutes to
-      two hours if you want to browse stalls, eat street snacks, and duck into
-      the surplus or sneaker shops.
+    a: A straight walk-through takes about 15 minutes, but budget 45 minutes to two hours if you want to browse stalls, eat street snacks, and duck into the surplus or sneaker shops.
   - q: What's nearby Ameyoko market?
-    a: >-
-      Ueno Park and its museums, zoo, and temples are about a five-minute walk
-      north, making it easy to pair a market visit with a longer day in the Ueno
-      area.
+    a: Ueno Park and its museums, zoo, and temples are about a five-minute walk north, making it easy to pair a market visit with a longer day in the Ueno area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 Ameyoko is the strip of shops and stalls that runs under and alongside the elevated JR tracks between Ueno and Okachimachi stations. The name is short for Ameya Yokocho, "candy shop alley," a nod to the black-market sweets trade that started here after the war. What's left today is louder and more crowded than candy: crates of frozen tuna, bins of dried fish, sneaker walls, and vendors shouting prices over each other.
 
 ## Finding your way in
 
-The easiest entrance is right outside Ueno Station's Hirokoji exit, on the JR Yamanote/Keihin-Tohoku line side. From there the covered arcade runs south for several blocks toward Okachimachi Station, with narrower side lanes branching off under the rail bridge itself.
+The easiest entrance is right outside Ueno Station's Hirokoji exit, on the JR Yamanote/Keihin-Tohoku line side. From there the partly open-air market street runs south for several blocks toward Okachimachi Station, with narrower side lanes and covered passages under the railway itself.
 
 You don't need a map so much as a direction: keep walking south and you'll pass through the whole market in fifteen minutes if you don't stop. Most people stop constantly.
 
@@ -118,7 +103,7 @@ Nobody expects you to speak Japanese, but pointing and holding up fingers for qu
 
 ## Eating on the move
 
-Beyond the raw seafood there's a decent stretch of casual eating: standing sushi counters, Korean-style fried chicken windows, and shops selling roasted chestnuts in season. None of it is sit-down dining; it's built for grazing your way down the strip.
+Beyond the raw seafood there's a decent stretch of casual eating: standing sushi counters, Korean-style fried chicken windows, and shops selling roasted chestnuts in season. Much of it is built for grazing your way down the strip, but there are sit-down places too.
 
 If you want a proper meal after, Ueno Park and its museums are a five-minute walk north, and the Ameyoko side streets hide a few izakayas that get going once the market stalls start closing for the evening.
 
@@ -126,4 +111,4 @@ If you want a proper meal after, Ueno Park and its museums are a five-minute wal
 
 Stall hours vary widely since this isn't a single managed market, so don't count on any fixed opening or closing time. Arriving close to opening gives you first pick of the fresh fish before the midday crowd arrives.
 
-Give yourself 45 minutes for a walk-through, or closer to two hours if you plan to eat as you go and duck into the surplus and sneaker shops along the way.
+Allow 15 minutes to walk straight through, 45 minutes for a browse or closer to two hours if you plan to eat and explore the surplus and sneaker shops.

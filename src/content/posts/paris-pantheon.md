@@ -70,7 +70,7 @@ updatedDate: '2026-12-31'
 
 ## A church that became a tomb
 
-Twenty-two Corinthian columns hold up the pediment. Above them, carved in capitals, is the line *Aux grands hommes la patrie reconnaissante*: "To its great men, a grateful nation." Louis XV commissioned the building as a church for Sainte-Geneviève, the patron saint of Paris. The architect was Jacques-Germain Soufflot, who died in 1780. The Revolution turned the unfinished church into a national mausoleum in 1791.
+Twenty-two Corinthian columns hold up the pediment. Above them, carved in capitals, is the line *Aux grands hommes la patrie reconnaissante*: "To its great men, a grateful nation." Louis XV commissioned the building as a church for Sainte-Geneviève, the patron saint of Paris. The architect was Jacques-Germain Soufflot, who died in 1780. The Revolution turned the newly finished building into a national mausoleum in 1791, before it had been consecrated as a church.
 
 The site is the summit of the Montagne Sainte-Geneviève, the highest ground on the Left Bank. From the steps, rue Soufflot runs straight downhill toward the Jardin du Luxembourg, and on clear days the Eiffel Tower sits at the far end.
 

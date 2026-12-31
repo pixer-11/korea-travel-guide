@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-national-gallery-of-australia
-srcHash: 'fb33c8f3d2fc'
+srcHash: '5e3c339d2958'
 title: 'Galería Nacional de Australia: guía de viaje de Canberra (4.6★)'
 description: Junto al lago Burley Griffin, en Parkes Place East (Parkes), dentro del Triángulo Parlamentario de Canberra, se levanta la Galería Nacional de Australia. Con 4.6★ (7,349 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En Parkes Place East (Parkes), dentro del Triángulo Parlamentario de Canberra y a orillas del lago Burley Griffin, se encuentra la Galería Nacional de Australia (National Gallery of Australia). Reúne arte australiano e internacional, además de una de las mayores colecciones de arte de las Primeras Naciones del mundo. La colección permanente es de acceso gratuito. La franja de 4pm–5pm suele ser la más tranquila todos los días, mientras que los fines de semana entre las 12pm y las 4pm conviene evitarla, porque es cuando más gente hay.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega desde el centro de Canberra?
     a: 'La galería está en Parkes Place East, dentro del Triángulo Parlamentario. Desde Civic se llega a pie en unos 30–40 minutos por un trayecto llano: basta con caminar hacia el sur y cruzar el puente de Commonwealth Avenue. La zona también cuenta con autobuses de Transport Canberra y con aparcamientos para visitantes en los alrededores. Consulte las rutas en el planificador de viajes. Las tarifas vigentes del aparcamiento figuran en los carteles de la entrada.'
   - q: ¿Qué obras no hay que perderse?
-    a: Empiece por The Aboriginal Memorial, que reúne cerca de la entrada 200 ataúdes de troncos huecos pintados. Después vaya a ver Blue Poles de Jackson Pollock, los Nenúfares de Monet y la serie Ned Kelly de Sidney Nolan. Ya en el exterior, visite el Skyspace de James Turrell y la escultura de niebla de Fujiko Nakaya. Las obras expuestas van rotando, de modo que si viene por una en concreto, le conviene consultar antes el sitio web.
+    a: Empiece por The Aboriginal Memorial, que reúne 200 ataúdes de troncos huecos pintados. Después vaya a ver Blue Poles de Jackson Pollock, los Nenúfares de Monet y la serie Ned Kelly de Sidney Nolan. Ya en el exterior, visite el Skyspace de James Turrell. La escultura de niebla de Fujiko Nakaya permanece cerrada por mantenimiento hasta mediados de 2027. Las obras del edificio se prolongan hasta 2030 y está previsto que Blue Poles pase cinco meses en Australia Occidental en 2027, de modo que si viene por una obra en concreto, le conviene consultar antes el sitio web.
   - q: ¿Qué más hay en los alrededores?
     a: El Tribunal Superior de Australia (High Court of Australia) se encuentra justo al lado, y la Galería Nacional de Retratos (National Portrait Gallery) queda al otro lado del césped. Un breve paseo a orillas del lago Burley Griffin le llevará hasta Questacon. Algo más al sur se encuentran el Antiguo Parlamento (Old Parliament House) y el Parlamento (Parliament House).
 ---
@@ -49,14 +49,14 @@ La colección va rotando, así que si una obra concreta es el motivo de su visit
 
 ## En la parte trasera: niebla, cielo y escultura
 
-Desde el edificio, el Jardín de Esculturas desciende hacia el lago Burley Griffin. Sus senderos serpentean entre vegetación autóctona y pasan junto a grandes bronces y piezas de acero. Puede recorrerlo antes o después de visitar la galería.
+Desde el edificio, el Jardín de Esculturas desciende hacia el lago Burley Griffin. Sus senderos serpentean entre vegetación autóctona y pasan junto a grandes bronces y piezas de acero, aunque algunas zonas del jardín permanecen cerradas durante las obras del edificio. Puede recorrerlo antes o después de visitar la galería.
 
 Aquí hay dos obras que solo pueden verse en este lugar:
 
-- **La escultura de niebla de Fujiko Nakaya**: a horas programadas, una neblina artificial cubre un estanque pantanoso. En el mostrador de información le dirán cuándo será la próxima.
-- ***Within without*, de James Turrell**: es un Skyspace. Para llegar a él hay que cruzar un estanque de paredes turquesa y subir por una rampa hasta una cámara abovedada que tiene un óculo abierto. Siéntese en el banco de piedra y verá cómo el cielo se transforma en un plano de color enmarcado.
+- **La escultura de niebla de Fujiko Nakaya** libera una neblina artificial sobre un estanque pantanoso. Permanece cerrada por mantenimiento hasta mediados de 2027.
+- ***Within without*, de James Turrell** es un Skyspace situado en el Jardín Australiano, en el lado sur del edificio. Se entra en una pirámide de paredes de un suave tono ocre rojizo, se pasa junto al agua de color turquesa y se llega a una cámara abovedada con un óculo abierto. Siéntese en el banco de piedra y verá cómo el cielo se transforma en un plano de color enmarcado.
 
-Ambas obras dependen del tiempo, y el Skyspace luce más en los días despejados.
+El Skyspace luce más en los días despejados.
 
 ## Cómo llegar a Parkes Place
 

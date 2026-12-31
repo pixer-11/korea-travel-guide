@@ -1,6 +1,6 @@
 ---
 title: 'Giardini Margherita: Bologna Travel Guide (4.6★)'
-description: Giardini Margherita is Bologna's largest public park, spread across the southeastern edge of the city center near Porta Santo Stefano and Porta Castiglione. 4.6★ (18,078 reviews). What visitors say, hours, and tips.
+description: Giardini Margherita is Bologna's largest public park, spread across the southeastern edge of the city center near Porta Santo Stefano and Porta Castiglione.
 country: Italy
 region: Bologna
 category: attraction
@@ -96,7 +96,7 @@ faq:
       pits near the main entrances, plus open lawns for running around.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-31'
 ---
 
 ## What's actually here
@@ -109,19 +109,19 @@ Play areas cluster near the main entrances, with swings, slides, and shaded sand
 
 ## Getting there and getting oriented
 
-The main gates open onto Viale Giovanni Gozzadini, a short walk southeast of Porta Santo Stefano, one of Bologna's surviving medieval gates. From Piazza Maggiore it's about a 20-minute walk, mostly under the portico along Strada Maggiore then Via Santo Stefano.
+The main gates open onto Viale Giovanni Gozzadini, a short walk southeast of Porta Santo Stefano, a monumental gateway built in 1843 on the site of an earlier gate. From Piazza Maggiore it's about a 20-minute walk, mostly under the portico along Strada Maggiore then Via Santo Stefano.
 
 Buses running along Viale Panzacchi and Viale Gozzadini stop within a few minutes of the gates; check current routes before you go, since numbers change. There's no metro in Bologna, so walking or the bus are the practical options.
 
-Once inside, the park has multiple gated entrances along its perimeter, not just one. If you're coming from the Santo Stefano churches or the university district, the northwest entrances are closest.
+There are several gates around the park's perimeter. If you're coming from the Santo Stefano churches or the university district, the northwest entrances are closest.
 
 ## When to go
 
-The park never closes; all seven days show 24-hour access, so there's no gate schedule to plan around. That said, "open" doesn't mean well-lit or busy at 3am, and most visitors stick to daylight hours.
+The park is open 24 hours a day, seven days a week. That said, "open" doesn't mean well-lit or busy at 3am, and most visitors stick to daylight hours.
 
 Weekends draw the heaviest crowds, with foot traffic staying high from 11am straight through to 9pm. Picnic blankets, football games, and full benches are the norm in that window.
 
-For a quieter lap around the lake, aim for early weekend mornings between 7am and 8am, before the crowds arrive. Weekday mornings and early afternoons tend to be calmer too, though no specific weekday data is available here.
+For a quieter lap around the lake, aim for early weekend mornings between 7am and 8am, before the crowds arrive. Weekday mornings and early afternoons tend to be calmer too.
 
 ## Blending in with the regulars
 

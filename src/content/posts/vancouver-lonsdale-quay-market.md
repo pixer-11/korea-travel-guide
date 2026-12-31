@@ -58,14 +58,14 @@ place:
 tags:
   - "vancouver"
   - "local market"
-quickAnswer: Lonsdale Quay Market sits on the North Vancouver waterfront beside the Lonsdale Quay SeaBus terminal, a short ferry ride across Burrard Inlet from Waterfront Station downtown. It's open 9am–7pm every day. Come between 9am and 11am, when it's usually quietest, and try to avoid weekends from 12pm to 7pm, when the crowds are heaviest.
+quickAnswer: Lonsdale Quay Market sits on the North Vancouver waterfront beside the Lonsdale Quay SeaBus terminal, a short ferry ride across Burrard Inlet from Waterfront Station downtown. The market level opens daily from 9am to 7pm and the upstairs shops from 10am to 6pm. Come between 9am and 11am, when it's usually quietest, and try to avoid weekends from 12pm to 7pm, when the crowds are heaviest.
 faq:
   - q: How do I get to Lonsdale Quay Market from downtown Vancouver?
     a: Take the SeaBus from Waterfront Station across Burrard Inlet. The crossing takes about a quarter of an hour, and it docks right across from the market. You can pay with a Compass Card or tap a contactless bank card at the gates.
   - q: When is the quietest time to visit Lonsdale Quay Market?
     a: It's usually quietest from 9am to 11am on both weekdays and weekends. Try not to visit on a weekend between 12pm and 7pm, when it's busiest.
   - q: What are the opening hours?
-    a: The market is open 9am–7pm every day of the week. Hours can change, so check before a late visit.
+    a: The market level opens daily from 9am to 7pm and the upstairs shops from 10am to 6pm. The food hall and bar open from 10am to 9pm Sunday to Thursday and from 10am to 11pm Friday and Saturday.
   - q: How long should I spend there?
     a: Allow an hour to an hour and a half for the food floor, the upstairs shops and the boardwalk. Add the Shipyards District and Lower Lonsdale and you have a half day.
   - q: What's nearby?
@@ -73,6 +73,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
+updatedDate: '2026-12-31'
 ---
 
 ## Cross the inlet first
@@ -100,7 +101,7 @@ Take your food outside. Eating on the boardwalk, facing the skyline across the w
 
 ## Upstairs, slower browsing
 
-The upper level is calmer than the food floor. Shops here lean towards independent retailers rather than chains, which suits gift shopping or a slow wander. Leave this floor for after lunch, once the ground-floor queues have built up and you want a break from them.
+The upper level is calmer than the food floor. The shops here open daily from 10am to 6pm. Shops here lean towards independent retailers rather than chains, which suits gift shopping or a slow wander. Leave this floor for after lunch, once the ground-floor queues have built up and you want a break from them.
 
 The hotel is part of the same complex. Staying here puts you on the SeaBus doorstep, handy if you plan early starts up the North Shore mountains.
 
@@ -115,7 +116,7 @@ A few habits that help here:
 - **Pay by card.** Cards and tap payments are accepted almost everywhere in Canada, including at market counters.
 - **Tipping at counters is optional.** The card machine may prompt you for a tip. For counter service it's your choice; for table service, 15–20% is the norm in Canada.
 - **Tap on for the SeaBus.** You can use a Compass Card or tap a contactless bank card at the fare gates. The current fare is posted on the TransLink website and at the terminal.
-- **Keep track of closing time.** The market closes at 7pm, so a late-evening crossing means the shutters may be down when you arrive.
+- **Keep track of closing time.** The market level closes at 7pm, but the food hall and bar stay open until 9pm Sunday to Thursday and 11pm Friday and Saturday.
 
 ## The SeaBus as part of the outing
 

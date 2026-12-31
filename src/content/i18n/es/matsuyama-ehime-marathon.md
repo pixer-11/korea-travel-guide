@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matsuyama-ehime-marathon
-srcHash: '32fba2118000'
+srcHash: '391410e84324'
 title: 'Maratón de Ehime: fechas, entradas y sede (Matsuyama)'
 description: La 64.ª edición del Maratón de Ehime, en Matsuyama, es el domingo 7 de febrero de 2027.
 quickAnswer: La 64.ª edición del Maratón de Ehime, en Matsuyama, es el domingo 7 de febrero de 2027. La salida es a las 10:00 desde la sede del Gobierno de la Prefectura de Ehime (Ehime Prefectural Office), y la meta está en el parque Shiroyama (Horinouchi), a los pies del castillo de Matsuyama, donde la carrera se cierra a las 16:00. La información para corredores está en la web de la organización, ehimemarathon.jp. Para ver la carrera desde la calle no hace falta entrada.
@@ -39,7 +39,7 @@ Los puntos de control se cierran uno tras otro, desde las 11:05 en el kilómetro
 
 En un maratón, quienes miran no pagan entrada. El público se agolpa gratis a lo largo de las calles, y lo único que se compra es la inscripción de los corredores.
 
-Las inscripciones se tramitan en la web oficial, y para la carrera de 2027 la inscripción general fue por sorteo en agosto de 2026. Cada corredor recoge en persona su dorsal en el parque Shiroyama, con el código QR que envía la organización. La recogida está prevista para el sábado, de 13:00 a 18:00, y para la mañana de la carrera, de 7:30 a 9:00. Nadie puede recogerlo por otra persona, y no hay aparcamiento para corredores. Las páginas en inglés de ehimemarathon.jp/english/ están dirigidas a los corredores extranjeros. El fin de semana de la carrera, el centro de Matsuyama se llena de corredores, familiares y equipos de apoyo. La mayoría se aloja cerca de la estación JR Matsuyama, junto a las galerías comerciales de Ōkaidō y Gintengai o algo más lejos, en Dogo.
+La inscripción general para la carrera de 2027 fue por sorteo a través de RUNNET en agosto de 2026. Para optar a una plaza general hay que haber nacido el 1 de abril de 2009 o antes. Cada corredor recoge en persona su dorsal en el parque Shiroyama, con el código QR que envía la organización. La recogida está prevista para el sábado, de 13:00 a 18:00, y para la mañana de la carrera, de 7:30 a 9:00. Nadie puede recogerlo por otra persona, y no hay aparcamiento para corredores. El guardarropa solo admite pertenencias dentro de la bolsa de consigna que especifica la organización. Las páginas en inglés de ehimemarathon.jp/english/ están dirigidas a los corredores extranjeros. El fin de semana de la carrera, el centro de Matsuyama se llena de corredores, familiares y equipos de apoyo. La mayoría se aloja cerca de la estación JR Matsuyama, junto a las galerías comerciales de Ōkaidō y Gintengai o algo más lejos, en Dogo.
 
 ## Bajo la colina del castillo: la meta de Horinouchi
 

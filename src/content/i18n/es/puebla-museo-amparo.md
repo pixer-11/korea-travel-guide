@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puebla-museo-amparo
-srcHash: 'b7286625e3fe'
+srcHash: 'ec0408e03813'
 title: 'Museo Amparo: guía de viaje de Puebla (4.8★)'
 description: A dos cuadras al sur del Zócalo, en Calle 2 Sur 708, en pleno Centro de Puebla, el Museo Amparo reúne más de 3,500 piezas que abarcan desde la escultura prehispánica hasta la pintura virreinal y el arte contemporáneo. Con 4.8★ (11,564 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En Calle 2 Sur 708, a dos cuadras al sur del Zócalo y en pleno Centro de Puebla, se encuentra el Museo Amparo. Su acervo supera las 3,500 piezas, que van desde la escultura prehispánica hasta la pintura virreinal y el arte contemporáneo. Abre todos los días de 10am a 6pm, salvo los martes, que permanece cerrado. Como las tardes de fin de semana, de 12pm a 6pm, son el momento de mayor afluencia, conviene llegar a la apertura de las 10am o ir entre semana.
@@ -18,9 +18,9 @@ faq:
     a: Junto al Zócalo se encuentran la Catedral de Puebla y la Biblioteca Palafoxiana. Unas cuadras al este está la zona de antigüedades del Callejón de los Sapos, y justo al norte de la plaza, en el Templo de Santo Domingo, se halla la Capilla del Rosario.
 ---
 
-## Dos casonas coloniales y un largo recorrido por el tiempo
+## Un antiguo hospital, casas históricas y un largo recorrido por el tiempo
 
-Visto desde la Calle 2 Sur, el Museo Amparo no se distingue del resto de la calle: una fachada colonial, un portón macizo y unos cuantos escalones de piedra. Al cruzar la entrada, sin embargo, los antiguos patios dan paso a unas salas de un blanco impecable unidas por estructuras de vidrio y acero. Son fruto de una renovación a cargo del despacho del arquitecto Enrique Norten, concluida en 2013.
+Visto desde la Calle 2 Sur, el Museo Amparo no se distingue del resto de la calle: una fachada colonial, un portón macizo y unos cuantos escalones de piedra. Al cruzar la entrada, sin embargo, los antiguos patios dan paso a unas salas de un blanco impecable unidas por estructuras de vidrio y acero. Son fruto de una renovación a cargo del despacho del arquitecto Enrique Norten. La primera etapa se inauguró en febrero de 2013 y la tercera, con las salas de arte precolombino renovadas, en abril de 2015.
 
 El museo abrió sus puertas en 1991. Lo fundó el banquero y filántropo Manuel Espinosa Yglesias en memoria de su esposa, Amparo Rugarcía de Espinosa, cuyo nombre es el que figura en la entrada. Se trata de una colección amplia, de más de 3,500 piezas, organizada de modo que pueda recorrerse de principio a fin.
 

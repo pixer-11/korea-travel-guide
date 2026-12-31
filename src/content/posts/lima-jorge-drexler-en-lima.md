@@ -32,10 +32,10 @@ gallery:
 tags:
   - lima
   - event
-quickAnswer: Jorge Drexler en Lima is a concert on February 12, 2027, a Friday, and the venue is the Anfiteatro del Parque de la Exposición in central Lima. The amphitheatre is open-air and sits inside the park between Paseo Colón and the Vía Expresa, a short walk from the Metropolitano's Estadio Nacional station. Ticket categories and prices appear on the promoter's ticketing page, not here.
+quickAnswer: Jorge Drexler en Lima is a concert on February 12, 2027, a Friday, and the venue is the Anfiteatro del Parque de la Exposición in central Lima. The amphitheatre is open-air and sits inside the park between Paseo Colón and the Vía Expresa, a short walk from the Metropolitano's Estadio Nacional station. The concert starts at 8pm and tickets are sold exclusively through Ticketmaster.
 faq:
   - q: When and where is Jorge Drexler's Lima concert?
-    a: The date is Friday, February 12, 2027, and the venue is the Anfiteatro del Parque de la Exposición in central Lima, on the Cercado–Santa Beatriz edge.
+    a: The concert starts at 8pm on Friday, February 12, 2027, at the Anfiteatro del Parque de la Exposición in central Lima, on the Cercado–Santa Beatriz edge.
   - q: What's the easiest way to reach the Parque de la Exposición?
     a: The Metropolitano bus rapid transit stops at Estadio Nacional station, a short walk away. From Miraflores or Barranco, a car takes roughly 20–30 minutes along the Vía Expresa in light traffic. Friday evenings are usually much slower.
   - q: Is the venue indoors or outdoors?
@@ -48,17 +48,18 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.ticketmaster.pe/event/jorge-drexler-venta-general
+updatedDate: '2026-12-31'
 ---
 
 ## A Uruguayan doctor turned Oscar winner
 
 Jorge Drexler trained as an ear, nose and throat doctor in Montevideo before music took over. In 2005 he won the Academy Award for Best Original Song with "Al otro lado del río" from *The Motorcycle Diaries*. That made him the first Uruguayan to win an Oscar.
 
-His songs lean on wordplay, science and quiet guitar. They also travel well to a big crowd. *Tinta y tiempo* (2022) earned him Latin Grammy Album of the Year. Fans in Lima know the catalogue by heart, from "Todo se transforma" and "Movimiento" to "Universos paralelos" and "Tocarte", his track with C. Tangana. The running order is the artist's to choose, so none of these is promised.
+His songs lean on wordplay, science and quiet guitar. They also travel well to a big crowd. He released *Tinta y tiempo* in 2022. Fans in Lima know the catalogue by heart, from "Todo se transforma" and "Movimiento" to "Universos paralelos" and "Tocarte", his track with C. Tangana. The running order is the artist's to choose, so none of these is promised.
 
 ## February 12, 2027 at the Anfiteatro
 
-The Lima date is Friday, February 12, 2027. The venue is the Anfiteatro del Parque de la Exposición, an open-air bowl of tiered seating inside one of the city's oldest parks.
+The Lima concert starts at 8pm on Friday, February 12, 2027. Tickets are sold exclusively through Ticketmaster online and at its service centres. Children must be at least eight, have a ticket and attend with a responsible adult. The venue is the Anfiteatro del Parque de la Exposición, an open-air bowl of tiered seating inside one of the city's oldest parks.
 
 The park was laid out for Lima's 1872 International Exhibition. Its cast-iron-era Palacio de la Exposición now houses the Museo de Arte de Lima (MALI). Inside the gates you also find:
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: moroleon-maraton-internacional-moroleon
-srcHash: 'baf957283bfc'
+srcHash: '5b06535462bd'
 title: 'Maratón Internacional Moroleón: fechas, inscripción y sede (Moroleón)'
 description: La fecha del Maratón Internacional Moroleón es el 10 de enero de 2027. La sede es Moroleón, una localidad textil del sur de Guanajuato, en México.
-quickAnswer: La fecha del Maratón Internacional Moroleón es el 10 de enero de 2027, y la sede es Moroleón, una localidad textil del sur de Guanajuato, en México. Las distancias van desde los 5K hasta el maratón completo de 42K, por lo que la prueba conviene tanto a quienes debutan en el asfalto como a los maratonistas. El comité organizador publica la información sobre la inscripción, la cuota y los detalles del recorrido.
+quickAnswer: La fecha del Maratón Internacional Moroleón es el 10 de enero de 2027, y la sede es Moroleón, una localidad textil del sur de Guanajuato, en México. Las distancias son 5K, 10K, medio maratón y maratón. Los corredores deben tener 18 años o más, salvo los jóvenes de 15 a 17 años, que pueden participar en los 5K con una carta firmada por su padre, madre o tutor. La entrega de paquetes es únicamente el 8 y el 9 de enero. No hay entrega el día de la carrera.
 faq:
   - q: ¿Cuándo es el Maratón Internacional Moroleón 2027?
-    a: La fecha de la carrera es el 10 de enero de 2027, en Moroleón (Guanajuato). Los horarios y el lugar de salida corresponden al comité organizador.
+    a: La fecha de la carrera es el 10 de enero de 2027, en Moroleón (Guanajuato), con salida y meta en el Centro de Convenciones. La salida del maratón es a las 6:05, la del medio maratón a las 6:15 y la de los 5K y 10K a las 6:45 de la mañana.
   - q: ¿Qué distancias se pueden correr?
-    a: La prueba ofrece distancias que van desde los 5K hasta el maratón completo de 42K. Pueden inscribirse, por tanto, tanto caminantes y corredores ocasionales como maratonistas experimentados.
+    a: 'Hay cuatro distancias: 5K, 10K, medio maratón y maratón. Los corredores deben tener 18 años cumplidos el día de la carrera. La excepción es la categoría juvenil, de 15 a 17 años, limitada a los 5K y para la que se exige una carta firmada por el padre, la madre o el tutor.'
   - q: ¿Cómo se llega a Moroleón?
     a: El aeropuerto importante más cercano es el de Morelia, a poco más de una hora por carretera hacia el sur. El Aeropuerto Internacional del Bajío, en León/Silao, ofrece más vuelos, aunque el trayecto en coche es más largo. Hay autobuses foráneos que comunican Moroleón con Morelia, Celaya y otras ciudades del Bajío.
   - q: ¿Qué tiempo hace el día de la carrera?
@@ -22,7 +22,7 @@ faq:
 
 Media República se viste con ropa hecha en Moroleón. Sus calles están llenas de tiendas con los escaparates repletos de suéteres, pantalones de mezclilla y uniformes escolares, y el día de la carrera son corredores, y no compradores, quienes ocupan esas mismas calles.
 
-La fecha del Maratón Internacional Moroleón es el **10 de enero de 2027**. Se trata de una carrera anual de ruta con varias distancias, desde los 5K hasta el maratón completo de 42K. Gracias a esa variedad, el pelotón es de lo más diverso: maratonistas de club que persiguen una marca, familias que recorren juntas el circuito corto y muchísima gente a medio camino entre unos y otras.
+La fecha del Maratón Internacional Moroleón es el **10 de enero de 2027**. Se trata de una carrera anual de ruta con varias distancias, desde los 5K hasta el maratón completo de 42K. Gracias a esa variedad, el pelotón es de lo más diverso: maratonistas de club que persiguen una marca, debutantes en los 5K y muchísima gente a medio camino entre unos y otros.
 
 El entorno es el gran atractivo. No hablamos de un destino turístico, sino de una población trabajadora de las tierras altas del Bajío, donde las mañanas de enero empiezan frías y luego se abren a un sol radiante.
 
@@ -30,11 +30,11 @@ El entorno es el gran atractivo. No hablamos de un destino turístico, sino de u
 
 La carrera ofrece una escalera de distancias que culmina en los 42K. Por eso resulta un viaje sencillo para un grupo en el que no todos corren al mismo ritmo.
 
-- **5K:** la puerta de entrada. Es ideal para caminantes, para niños que corren con sus padres y para quien viaja sobre todo con la idea de pasar un fin de semana de compras.
-- **Distancias intermedias:** las pruebas situadas entre los 5K y los 42K están pensadas para corredores habituales que buscan un esfuerzo serio sin someterse a todo un ciclo de preparación de maratón.
+- **5K:** la puerta de entrada y la única distancia en la que pueden participar los jóvenes de 15 a 17 años, con una carta firmada por su padre, madre o tutor. Los menores de 15 años no pueden participar.
+- **Distancias intermedias:** los 10K y el medio maratón están pensados para corredores habituales que buscan un esfuerzo serio sin someterse a todo un ciclo de preparación de maratón.
 - **Maratón de 42K:** la prueba estrella y la razón por la que la carrera lleva el apellido de internacional.
 
-El recorrido exacto, el lugar de salida y los horarios dependen del comité organizador. Este se encarga también de la inscripción y de las categorías por distancia, y publica las cuotas en su página de registro.
+La salida y la meta están en el Centro de Convenciones. La salida del maratón es a las 6:05, la del medio maratón a las 6:15 y la de los 5K y 10K a las 6:45 de la mañana. El comité organizador se encarga de las inscripciones y publica las cuotas en su página de registro. No hay inscripciones los días de entrega de paquetes ni el día de la carrera.
 
 ## Cómo llegar a Moroleón
 
@@ -57,7 +57,7 @@ Los corredores procedentes de ciudades bajas suelen tomarse con flexibilidad su 
 
 ## Costumbres del fin de semana de carrera en Moroleón
 
-El fin de semana sigue el ritmo propio de las carreras de ruta mexicanas. La entrega de kits, que aquí se conocen como *kit* o *paquete*, suele hacerse durante los días previos a la salida. Normalmente es ahí donde los corredores recogen el número, el chip de cronometraje y la camiseta oficial.
+El fin de semana sigue el ritmo propio de las carreras de ruta mexicanas. La entrega del material de carrera, conocido aquí como *kit* o *paquete*, es el 8 y el 9 de enero, de 9:30 de la mañana a 6:00 de la tarde, en el Centro de Convenciones. No hay entrega el día de la carrera. Los corredores necesitan una copia de una identificación oficial vigente, un certificado médico, el comprobante de inscripción impreso y la carta de exoneración de responsabilidad y el aviso de privacidad, ambos firmados.
 
 Algunas costumbres locales que vale la pena conocer:
 

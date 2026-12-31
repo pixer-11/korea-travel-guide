@@ -48,7 +48,7 @@ faq:
   - q: How do I get to Old Ebbitt Grill without a car?
     a: Take the Metro to Metro Center (Red, Orange, Silver or Blue lines) and use the 13th & G Streets exit. It's about a two-minute walk from there, and the restaurant is a block and a half from the White House.
   - q: What's the best time to visit to avoid crowds?
-    a: Go for a late breakfast between 9:30 and 10:30am, or arrive after 9:30pm for dinner. Weekday lunch (noon-2pm) and dinner (6-9pm) draw the biggest crowds from nearby offices and tourists.
+    a: Go for a late breakfast between 9:30 and 10:30am, or arrive after 9:30pm for dinner. The kitchen closes at 1am every day. Weekday lunch (noon-2pm) and dinner (6-9pm) draw the biggest crowds from nearby offices and tourists.
   - q: Do I need a reservation?
     a: Reservations are recommended for dinner, especially in busy tourist seasons like spring cherry blossom time, but the bar area takes walk-ins and is a great option for solo diners or small groups wanting the raw bar.
   - q: What should I order?
@@ -57,7 +57,7 @@ faq:
     a: 'It''s mid-range for DC: expect moderate entree prices rather than budget diner rates or high-end fine-dining prices. Confirm current menu prices on the restaurant''s website before you go.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -78,7 +78,7 @@ Portions run generous rather than delicate, and the wine and cocktail list leans
 
 ## When to go
 
-Old Ebbitt Grill runs long hours (8am to 2am on weekdays, 9am to 2am on weekends), which makes it unusually flexible for downtown DC, where most kitchens shut mid-afternoon. That said, it's a genuinely busy restaurant near major government offices and tourist landmarks, so lunch (roughly noon to 2pm), and dinner from 6pm to 9pm are when the wait is longest, especially on weekdays when the surrounding office towers empty out.
+Old Ebbitt Grill normally opens from 8am to 2am on weekdays and 9am to 2am on weekends, and the kitchen closes at 1am every day. It is closed for maintenance from January 3 to 8, 2027, and reopens at 4:30pm on January 9. That said, it's a genuinely busy restaurant near major government offices and tourist landmarks, so lunch (roughly noon to 2pm), and dinner from 6pm to 9pm are when the wait is longest, especially on weekdays when the surrounding office towers empty out.
 
 A late breakfast around 9:30-10:30am or a post-9:30pm dinner tends to be far calmer, with tables opening up and the raw bar staff having more time to talk you through the oyster selection.
 

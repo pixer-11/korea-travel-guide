@@ -20,41 +20,35 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/582347621632354d9f08c430"
 place:
-  id: "ChIJ28ArUq8xeUgRI_hhMsOTWTM"
-  name: "Shambles Market"
-  address: "5 Silver St, York YO1 8RY, UK"
+  id: ChIJ28ArUq8xeUgRI_hhMsOTWTM
+  name: Shambles Market
+  address: 5 Silver St, York YO1 8RY, UK
   rating: 4.6
   userRatingsTotal: 15083
-  googleMapsUrl: "https://maps.google.com/?cid=3700151035434760227&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=3700151035434760227&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 53.9593054
   lng: -1.0804897
-  phone: "+44 1904 952190"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +44 1904 952190
+  hoursOmitted: The market closes earlier in winter. See the guide.
 tags:
   - "york"
   - "local market"
-quickAnswer: "Shambles Market is an open-air market in York city centre on Silver Street, just behind the medieval lane called The Shambles. It trades 9am to 5pm every day of the week and sells fresh produce, crafts, clothing and street food. Allow 30 to 60 minutes, and get there close to 9am if you want space between the stalls."
+quickAnswer: Shambles Market is an open-air market in York city centre on Silver Street, just behind the medieval lane called The Shambles. It trades daily from 9am to 5pm, closing at 4pm in winter, and sells fresh produce, crafts, clothing and street food. It closes on Christmas Day, Boxing Day and New Year's Day. Allow 30 to 60 minutes, and get there close to 9am if you want space between the stalls.
 faq:
-  - q: "Is Shambles Market on The Shambles street?"
-    a: "No. It's in the square directly behind The Shambles, at 5 Silver Street. Narrow alleys called snickelways connect the two, and it only takes a few steps to get through."
-  - q: "What are the opening hours of Shambles Market?"
-    a: "It's open 9am to 5pm every day of the week, Saturday and Sunday included."
-  - q: "How do I get to Shambles Market from York railway station?"
-    a: "Walk about 15 minutes. Cross the River Ouse at Lendal Bridge and head towards the Minster, then go south to Parliament Street. If you're driving, use York's Park & Ride rather than trying to park inside the city walls."
-  - q: "How long should I spend at Shambles Market?"
-    a: "Allow 30 to 60 minutes, or longer if you're having lunch at the street-food stalls. It's easy to combine with The Shambles, York Minster and the Jorvik Viking Centre, which are all within about five minutes' walk."
-  - q: "Can I pay by card at Shambles Market?"
-    a: "Most traders take contactless cards. A few smaller produce and craft stalls prefer cash, so carry some coins."
+  - q: Is Shambles Market on The Shambles street?
+    a: No. It's in the square directly behind The Shambles, at 5 Silver Street. Narrow alleys called snickelways connect the two, and it only takes a few steps to get through.
+  - q: What are the opening hours of Shambles Market?
+    a: It's open daily from 9am to 5pm, or from 9am to 4pm in winter, including weekends. It closes on Christmas Day, Boxing Day and New Year's Day.
+  - q: How do I get to Shambles Market from York railway station?
+    a: Walk about 15 minutes. Cross the River Ouse at Lendal Bridge and head towards the Minster, then go south to Parliament Street. If you're driving, use York's Park & Ride rather than trying to park inside the city walls.
+  - q: How long should I spend at Shambles Market?
+    a: Allow 30 to 60 minutes, or longer if you're having lunch at the street-food stalls. It's easy to combine with The Shambles, York Minster and the Jorvik Viking Centre, which are all within about five minutes' walk.
+  - q: Can I pay by card at Shambles Market?
+    a: Most traders take contactless cards. A few smaller produce and craft stalls prefer cash, so carry some coins.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Not on The Shambles, but just behind it
@@ -63,14 +57,14 @@ First-time visitors often get this wrong. Shambles Market isn't on The Shambles 
 
 Snickelways run between the two. That's the York word for the narrow alleys that cut between buildings. A few paces through one takes you from overhanging medieval shopfronts to rows of canopied stalls.
 
-This is the city's long-established general market, once known as Newgate Market. It's one of the most-reviewed stops in central York, so it's no secret. It works best as a practical break from the sightseeing.
+This is the city's long-established general market, once known as Newgate Market. It's a well-known stop in central York. It works best as a practical break from the sightseeing.
 
 ## What's under the canopies
 
 The stalls are outdoors, with roofs over the pitches and open-air aisles between them. Here's what you'll find:
 
 - **Fresh produce:** fruit and vegetables, often sold by the bowl.
-- **Crafts and gifts:** handmade items, prints and souvenirs that cost less than on the tourist-facing Shambles shops.
+- **Crafts and gifts:** handmade items, prints and souvenirs that cost less than similar goods in the tourist-facing shops on The Shambles.
 - **Clothing and accessories:** everyday wear, scarves and bags.
 - **Street food:** a food-court area at the market's edge, with shared seating.
 
@@ -87,7 +81,7 @@ At the street-food stalls you order and pay at the counter, then find a seat at 
 On timing:
 
 - **Arrive near the 9am opening.** You'll usually get in before the day-trippers walk up from York station and the tour groups finish at the Minster.
-- **Come back late in the afternoon for produce.** Fruit and veg traders at UK markets often cut prices to clear stock before the 5pm close.
+- **Come back late in the afternoon for produce.** Fruit and veg traders at UK markets often cut prices to clear stock before closing at 5pm, or 4pm in winter.
 - **Check the weather.** The stalls have cover but the aisles don't, so bring a jacket if it looks like rain.
 
 The snickelways are single-file. Step out into the square before you stop for photos. People stopping in the alleys is what causes most of the jams around here.
@@ -104,4 +98,4 @@ Everything worth pairing with the market is within a short walk:
 
 Don't drive into the centre. Streets inside the city walls are narrow and partly restricted to traffic. York's Park & Ride buses drop you within walking distance of the market.
 
-The hours are the same every day, 9am to 5pm, Sundays included. That makes the market an easy fallback when you're in York on a Sunday or Monday and other places have shorter hours or are closed. A good plan is the Minster first thing, the market for lunch, then Jorvik or Clifford's Tower in the afternoon.
+The market opens daily from 9am to 5pm, or from 9am to 4pm in winter, Sundays included. It closes on Christmas Day, Boxing Day and New Year's Day. That makes the market an easy fallback when you're in York on a Sunday or Monday and other places have shorter hours or are closed. A good plan is the Minster first thing, the market for lunch, then Jorvik or Clifford's Tower in the afternoon.

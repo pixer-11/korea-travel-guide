@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: okayama-okayama-korakuen
-srcHash: 'd7589bba67e3'
+srcHash: '1fafbf78013c'
 title: 'Okayama Korakuen: guía de viaje (4.4★)'
 description: 'Okayama Korakuen, uno de los Tres Grandes Jardines de Japón, es un jardín de paseo situado en el distrito de Kita (Okayama), al que se llega desde la estación JR de Okayama con un breve trayecto en tranvía y un corto paseo. 4.4★ (17,008 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Okayama Korakuen es un jardín de paseo del distrito de Kita, en Okayama, y figura entre los Tres Grandes Jardines de Japón. Desde la estación JR de Okayama se llega con un breve trayecto en tranvía y un corto paseo a pie. Del 20 de marzo al 30 de septiembre abre de 7:30am a 6pm, y del 1 de octubre al 19 de marzo, de 8am a 5pm. Entre semana hay poca gente durante todo el día. Los fines de semana conviene llegar en la primera hora tras la apertura, porque entre las 10am y las 4pm se llena. Calcule entre 1.5 y 2 horas de visita, o más si piensa cruzar el puente hasta el castillo de Okayama.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Okayama Korakuen?
-    a: Entre semana hay poca gente durante todo el día, de 8am a 5pm. Los fines de semana, llegue entre las 8am y las 9am y evite la franja de 10am a 4pm, que es la de mayor afluencia.
+    a: Entre semana hay poca gente durante todo el horario de apertura. Los fines de semana, llegue entre las 8am y las 9am y evite la franja de 10am a 4pm, que es la de mayor afluencia.
   - q: ¿Cómo se llega a Korakuen desde la estación JR de Okayama?
     a: Tome el tranvía de Okaden (línea Higashiyama) hasta Shiroshita y camine unos 10 minutos. También puede ir en un autobús de Okaden hasta Korakuen-mae o recorrer a pie los unos 25 minutos que lo separan de la estación.
   - q: ¿Cuánto tiempo conviene dedicar a Korakuen?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se pueden ver las grullas?
     a: Sí, normalmente se pueden ver, porque las grullas de corona roja viven en un cercado dentro del jardín. Por tradición, el día de Año Nuevo se las suelta en las praderas; consulte las fechas de este año en la web oficial.
   - q: ¿Cuál es el horario de apertura?
-    a: Del 20 de marzo al 30 de septiembre, de 7:30am a 6pm; del 1 de octubre al 19 de marzo, de 8am a 5pm. En algunos meses hay iluminaciones nocturnas con horario ampliado, cuyas fechas se publican en la web oficial de Korakuen.
+    a: Del 20 de marzo al 30 de septiembre, el jardín abre de 7:30am a 6pm, con última entrada a las 5:45pm. Del 1 de octubre al 19 de marzo, abre de 8am a 5pm, con última entrada a las 4:45pm. En algunos meses hay iluminaciones nocturnas con horario ampliado, cuyas fechas se publican en la web oficial de Korakuen.
 ---
 
 ## Un jardín señorial en una isla fluvial
@@ -47,9 +47,9 @@ La bandada mantiene un vínculo antiguo con el jardín. Por tradición, el día 
 
 ## Cuándo hacer el recorrido
 
-Entre semana todo resulta más sencillo. La afluencia se mantiene en su nivel más bajo durante toda la jornada, de 8am a 5pm, y un martes por la tarde es tan tranquilo como un martes por la mañana.
+Entre semana todo resulta más sencillo. La afluencia se mantiene en su nivel más bajo durante todo el horario de apertura, y un martes por la tarde es tan tranquilo como un martes por la mañana.
 
-Los fines de semana la cosa cambia. La franja tranquila es breve: solo de 8am a 9am. Procure no llegar entre las 10am y las 4pm un sábado o un domingo, ya que los senderos del estanque y la cima de Yuishinzan se llenan de gente. Del 20 de marzo al 30 de septiembre el jardín abre de 7:30am a 6pm, y del 1 de octubre al 19 de marzo, de 8am a 5pm. En algunos meses se organizan iluminaciones nocturnas con horario ampliado; consulte las fechas en la web oficial.
+Los fines de semana la cosa cambia. La franja tranquila es breve: solo de 8am a 9am. Procure no llegar entre las 10am y las 4pm un sábado o un domingo, ya que los senderos del estanque y la cima de Yuishinzan se llenan de gente. Del 20 de marzo al 30 de septiembre el jardín abre de 7:30am a 6pm, y del 1 de octubre al 19 de marzo, de 8am a 5pm. La última entrada es 15 minutos antes del cierre. En algunos meses se organizan iluminaciones nocturnas con horario ampliado; consulte las fechas en la web oficial.
 
 Cada estación tiene su atractivo:
 
@@ -69,7 +69,7 @@ Los autobuses de Okaden que paran en **Korakuen-mae** le dejan más cerca de la 
 Algunas costumbres facilitan la visita, tanto a usted como a los jardineros.
 
 - **Compre la entrada en la puerta.** Si piensa visitar también el castillo de Okayama, pregunte por la entrada combinada. Los precios figuran en la taquilla.
-- **No pise el césped.** Está acordonado o señalizado, y se cuida para la contemplación, no para hacer pícnics.
+- **Respete las indicaciones de los carteles del césped.** Puede sentarse y hacer un pícnic en las zonas habilitadas, pero evite pisar el resto del césped.
 - **Recorra el circuito en un solo sentido.** Algunos tramos del sendero son estrechos, y así evitará tener que apartarse continuamente para dejar paso a los grupos que vienen de frente.
 - **Siéntese un rato en Ryūten.** La gente se detiene aquí para escuchar el arroyo. En los pabellones de descanso se espera que se hable en voz baja.
 - **Incluya el castillo en sus planes.** Salga por la puerta sur y cruce el puente Tsukimi: en pocos minutos estará en el castillo de Okayama.
@@ -77,7 +77,7 @@ Algunas costumbres facilitan la visita, tanto a usted como a los jardineros.
 
 ## Más allá de los muros del jardín
 
-Korakuen forma parte de un núcleo cultural compacto cuyos demás puntos de interés pueden visitarse a pie.
+Korakuen es uno de los varios lugares de interés cultural de la zona que se encuentran a poca distancia a pie unos de otros.
 
 Justo al otro lado del río se alza el castillo de Okayama, apodado *U-jō* o «castillo del Cuervo» por su revestimiento negro. Cerca de la puerta principal del jardín se encuentra el Museo Prefectural de Okayama, dedicado a la historia local. Algo más al norte está el Museo de Arte Yumeji, consagrado al pintor Takehisa Yumeji.
 

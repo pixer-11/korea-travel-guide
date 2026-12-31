@@ -52,7 +52,7 @@ place:
 tags:
   - new york
   - bookshop
-quickAnswer: Strand Bookstore at 828 Broadway (18 miles of shelves, at East 12th Street) is open daily 10am–9pm. It's genuinely busiest 12pm–7pm on weekends, so mornings right at opening or weekday visits are your calmest bet. Budget an hour minimum (three if you're a real browser) and head straight for the basement Rare Book Room and the red carts out front.
+quickAnswer: Strand Bookstore at 828 Broadway (18 miles of shelves, at East 12th Street) is open daily 10am–9pm. It's genuinely busiest 12pm–7pm on weekends, so mornings right at opening or weekday visits are your calmest bet. Budget an hour minimum (three if you're a real browser) and head straight for the third-floor Rare Book Room and the red carts out front.
 faq:
   - q: What are Strand Bookstore's hours?
     a: Open every day, 10am to 9pm, with no variation by day of the week.
@@ -61,12 +61,12 @@ faq:
   - q: How do I get to Strand Bookstore by subway?
     a: Take the 4, 5, 6, N, Q, R, W, or L to Union Square, then walk about three minutes east to 828 Broadway at East 12th Street.
   - q: How long should I plan to spend there?
-    a: An hour is enough for a focused loop through new releases and the carts outside. Serious browsers often spend two to three hours across all floors, including the basement Rare Book Room.
+    a: An hour is enough for a focused loop through new releases and the carts outside. Serious browsers often spend two to three hours across all floors, including the third-floor Rare Book Room.
   - q: Is Strand good for gifts and souvenirs?
     a: Yes, the ground floor stocks its well-known canvas totes, pins, and bookish gifts, and the sidewalk carts are worth a dig for budget-friendly paperbacks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-31'
 ---
 ## Why Strand still matters
 
@@ -76,16 +76,16 @@ The claim "18 miles of books" is printed on the tote bags for a reason. It's not
 
 ## Getting there
 
-Strand sits at 828 Broadway, right at East 12th Street, on the border of Greenwich Village and the East Village. The closest subway is Union Square (4, 5, 6, N, Q, R, W, L), about a three-minute walk east.
+Strand sits at 828 Broadway, right at East 12th Street, on the border of Greenwich Village and the East Village. The closest subway is Union Square (4, 5, 6, N, Q, R, W, L), about a three-minute walk from the shop.
 
-Above ground, you'll pass the red rolling carts of dollar and clearance books lined along the sidewalk. That's a good sign you've arrived, dig through them before you even go inside.
+Above ground, you'll pass the red rolling carts of dollar and clearance books lined along the sidewalk. That's a good sign you've arrived. Dig through them before you even go inside.
 
 ## What to see and browse
 
 The ground floor handles new releases, bestsellers, and the tote bags and pins that fund most people's souvenir budget. Head upstairs for review copies and advance editions at a discount.
 
-- Basement: the Rare Book Room, with first editions and signed copies behind glass
-- Third floor: art, photography, and design books, plus a quieter reading nook
+- Third floor: the Rare Book Room, with first editions and signed copies behind glass
+- Second floor: art, photography and graphic design books
 - Ground floor: new fiction, staff picks, and the famous canvas totes
 - Sidewalk carts: budget-friendly used paperbacks, restocked constantly
 
@@ -103,7 +103,7 @@ If you can only come on a Saturday, arrive at 10am sharp or wait until closer to
 
 Strand is a well-known New York institution now, not an undiscovered spot, so plan around its popularity rather than expecting solitude. The trick locals use is timing: weekday mornings or the first hour after opening on weekends, before tour groups arrive.
 
-Cash and card both work fine, and nobody expects tipping at a bookstore counter. There's no reservation system, you just walk in, though during peak hours you may queue briefly for the register near the door.
+Cash and card both work fine, and nobody expects tipping at a bookstore counter. There's no reservation system. You just walk in, though during peak hours you may queue briefly for the till near the door.
 
 - Ask staff for a "staff pick" recommendation. The handwritten shelf cards are a genuine Strand tradition
 - Check the review-copy section upstairs for steep discounts on books not yet released

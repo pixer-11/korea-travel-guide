@@ -52,10 +52,10 @@ faq:
   - q: How cold is it, and what should I bring?
     a: At around 2,700 metres before dawn, temperatures can get close to freezing. Bring a warm jacket, a hat, gloves and a scarf or mask for the sand and sulphur. Vendors at the top rent jackets and sell beanies if you forget.
   - q: Is the viewpoint always open?
-    a: The national park admits day visitors from midnight to 5pm. It restricts access during volcanic alerts and closes for Tengger ceremonies, next from 5pm on 6 January 2027 until the end of the following day, so check the official park site before you go. Current entry fees are posted there too.
+    a: The national park admits day visitors from midnight to 5pm. It restricts access during volcanic alerts and closes for Tengger ceremonies, so check the official park site before you go. You must buy your park ticket online at bromotenggersemeru.id and show proof of purchase at the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Above the caldera at first light
@@ -64,7 +64,7 @@ Dawn here comes in layers. At first you see only black sky and a long line of ph
 
 Bromo's crater sits low and grey, venting a steady plume. Beside it rises the ribbed cone of Mount Batok. Behind both, Semeru, Java's highest peak, often puffs a small cloud of ash. The whole scene sits inside the old Tengger caldera, a vast basin floored with volcanic sand.
 
-Penanjakan is the high rim where that view lines up best. It's part of Bromo Tengger Semeru National Park and stands at roughly 2,700 metres, so the air is thin and cold. Thousands of reviewers rate it highly. Very few of them describe having it to themselves.
+Penanjakan is the high rim where that view lines up best. It's part of Bromo Tengger Semeru National Park and stands at roughly 2,700 metres, so the air is thin and cold.  You'll rarely have the viewpoint to yourself.
 
 ## Getting up the mountain
 
@@ -73,9 +73,9 @@ Nearly everyone comes up in a jeep. Old Toyota Land Cruisers are the standard ve
 - **Cemoro Lawang** (Probolinggo side): the village on the caldera rim, with the most guesthouses and jeep operators.
 - **Tosari / Wonokitri** (Pasuruan side): closer to Penanjakan's road, and a common route from Surabaya or Malang.
 
-Jeeps drop you below the top. You walk the last stretch uphill past food stalls. Short of breath is normal at this altitude, so take it slowly.
+Jeeps drop you below the top. You walk the last stretch uphill past food stalls. Feeling short of breath is normal at this altitude, so take it slowly.
 
-The national park admits day visitors from midnight to 5pm. Access can close during volcanic alerts or ceremonies, though, so check the official national park site before you travel. Entry fees are posted there and at the park gates.
+The national park admits day visitors from midnight to 5pm. Access can close during volcanic alerts or ceremonies, though, so check the official national park site before you travel. You must buy your park ticket online at bromotenggersemeru.id and show proof of purchase at the entrance.
 
 ## Claiming your place on the rail
 
@@ -86,7 +86,7 @@ The viewing area is a set of stepped concrete terraces facing the caldera. The f
 - **Carry small rupiah notes.** The warung sell hot tea, coffee and instant noodles. Vendors also rent jackets and sell beanies and gloves, and cash is how most of that gets paid.
 - **Agree on the jeep plan the night before.** Tours usually bundle Penanjakan and the sand sea. Confirm the stops and your meeting point, because hundreds of nearly identical jeeps park on the same slope.
 
-If the main deck is packed, ask your driver about the lower viewpoints along the road, such as Seruni Point or King Kong Hill. They give a similar angle on Bromo and Batok.
+If the main deck is packed, ask your driver about King Kong Hill, a lower viewpoint along the road with a similar angle on Bromo and Batok. Seruni Point is on the other approach, in Ngadisari on the Probolinggo side.
 
 ## Down into the sand sea
 
@@ -108,4 +108,4 @@ Plan for a full morning. You'll spend about an hour at Penanjakan for sunrise, t
 
 Be clear about what you're signing up for. This is a crowd, an early alarm and a cold wait.
 
-The reward is a view that has barely changed since people started climbing up here to watch it: three volcanoes, one of them active, lifting out of a sea of cloud. Accept the company and pack properly. It's worth doing once.
+The reward is a view that has barely changed since people started climbing up here to watch three volcanoes, two of them active, lifting out of a sea of cloud. Accept the company and pack properly. It's worth doing once.

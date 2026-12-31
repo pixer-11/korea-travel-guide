@@ -35,7 +35,7 @@ faq:
   - q: When and where is NCT WISH's Manila concert?
     a: 'The date is February 13, 2027, and the venue is the Smart Araneta Coliseum in Araneta City, Cubao, Quezon City. It is the Manila stop of the 2nd concert tour, "INTO THE WISH: Face Our WISH."'
   - q: Where are tickets sold?
-    a: Tickets are sold through TicketNet. The event page at ticketnet.com.ph has the seat plan and purchase links, and TicketNet outlets in Araneta City handle in-person sales.
+    a: Tickets are sold through TicketNet. The general sale limit is four tickets per person and per credit card, and orders over the limit may be cancelled even if placed separately using the same customer or payment details. The event page at ticketnet.com.ph has the seat plan and purchase links, and TicketNet outlets in Araneta City handle in-person sales.
   - q: How do I get to the Smart Araneta Coliseum by train?
     a: Take the MRT-3 or the LRT-2 to Araneta Center–Cubao. Both stations connect to Araneta City through walkways and malls such as Gateway Mall, and the Coliseum is a short walk away.
   - q: Where can I stay near the venue?
@@ -44,6 +44,7 @@ faq:
     a: Gateway Mall has food courts and restaurants, and Farmers Market next door serves Filipino dishes and grilled seafood. Cubao Expo, a short walk north, has small bars and cafés open late.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Valentine's Eve show under the Big Dome
@@ -67,7 +68,7 @@ Araneta seating is traditionally split into tiers:
 - **Upper Box**: higher up, with a full view of the stage and lighting
 - **General Admission**: the top level, the steepest climb
 
-The seat map for this concert, with section names and availability, is on the TicketNet event page.
+The seat map for this concert, with section names and availability, is on the TicketNet event page. Large bags and oversized backpacks are prohibited, and there is no re-entry once you leave the Coliseum.
 
 ## Tickets and where the details live
 

@@ -55,14 +55,14 @@ faq:
     a: The Textile Souk sits right at the edge of the quarter, and an abra ride across the Creek leads to the Spice Souk and Gold Souk in Deira, making a natural half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
 Al Fahidi (also called Bastakiya) is one of the few surviving pockets of pre-oil Dubai, built from the 1890s onward by Persian merchant families from Bastak who settled along the Creek to trade textiles and pearls. The low sand-and-gypsum buildings, coral-stone foundations, and barjeel wind towers were engineered to catch breezes and cool interiors long before air conditioning. The area is essentially an open-air lesson in desert architecture.
 
-With a 4.6 rating across nearly 17,000 reviews, it's one of the most consistently praised attractions in the city, so expect company, especially midday and on weekends.
+Expect company, especially at midday and on weekends.
 
 ## Getting there
 
@@ -74,13 +74,13 @@ The crossing costs a token fare and is itself one of the city's most atmospheric
 
 Budget **2-3 hours** to wander properly. Anchor points include:
 
-- **Al Fahidi Fort**, the city's oldest existing building, dating to 1787. The former Dubai Museum inside reopened in November 2026 after a long renovation and is open daily from 10am to 8pm, with last entry at 7pm.
+- **Al Fahidi Fort**, the city's oldest existing building, dating to 1787. The former Dubai Museum inside reopened in November 2026 after a long renovation and is open daily from 10am to 8pm, with last entry at 7pm. Children under 12 must be accompanied and supervised by an adult at all times.
 - **Coffee Museum**, a small, well-curated stop tracing coffee culture from Ethiopia to Arabia.
 - **Coin Museum** and **Sheikh Mohammed Centre for Cultural Understanding (SMCCU)**, which runs cultural breakfasts, heritage tours, and the "Open Doors, Open Minds" sessions where visitors can ask Emirati hosts direct questions about local life and Islam.
 - **XVA Gallery**, a contemporary art space and boutique hotel tucked into a restored courtyard house, worth a look even if you're not buying.
 - Narrow lanes lined with wind-tower rooftops, small artisan shops, and pop-up exhibitions during **Sikka Art Fair**, usually held around March.
 
-Just beyond the quarter, the **Textile Souk** and the abra crossing to the **Gold** and **Spice Souks** in Deira pair naturally with a visit, many people combine all three into a half-day loop.
+Just beyond the quarter, the **Textile Souk** and the abra crossing to the **Gold** and **Spice Souks** in Deira pair naturally with a visit. Many people combine all three into a half-day loop.
 
 ## When to go
 
@@ -90,6 +90,6 @@ Outdoor walking is most comfortable **October to April**, in the early morning (
 
 This is a heavily visited, well-known landmark rather than an undiscovered corner, so plan around the crowds instead of expecting to avoid them: arrive right at opening or in the last hour of daylight, when tour groups have dispersed. Dress modestly out of respect, shoulders and knees covered for both men and women, since this remains a lived-in, conservative area, not a theme park.
 
-Most museums and the SMCCU sessions request or benefit from advance online booking, particularly the cultural breakfasts and heritage tours, which run on a schedule rather than a walk-up basis. Cash is useful for the abra crossing and small artisan purchases, though cards and mobile payment work at the cafés and larger museums. If you want an honest, unscripted introduction to Emirati customs, the SMCCU sessions are the closest thing on offer, sitting on the majlis floor for a Q&A is the standard, respectful way to engage rather than photographing residents or private courtyards uninvited.
+Most museums and the SMCCU sessions request or benefit from advance online booking, particularly the cultural breakfasts and heritage tours, which run on a schedule rather than a walk-up basis. Cash is useful for the abra crossing and small artisan purchases, though cards and mobile payment work at the cafés and larger museums. If you want an honest, unscripted introduction to Emirati customs, the SMCCU sessions are the closest thing on offer. Sitting on the majlis floor for a Q&A is a respectful way to engage. Avoid photographing residents or private courtyards uninvited.
 
 The most common visitor mistake is treating it as a five-minute photo stop between the Gold Souk and Burj Khalifa; slowing down to enter two or three of the small museums is what actually rewards the detour.

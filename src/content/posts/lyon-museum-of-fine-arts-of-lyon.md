@@ -53,43 +53,26 @@ place:
 tags:
   - lyon
   - museum
-quickAnswer: >-
-  The Musée des Beaux-Arts de Lyon, on Place des Terreaux, is one of France's
-  largest fine art collections outside the Louvre, housed in a former
-  17th-century Benedictine abbey. Plan for two to three hours, go on a weekday
-  morning if you can, and note it's closed all day Tuesday. Weekends fill up
-  fast between 11am and 6pm, so arrive right at opening to beat the crowds.
+quickAnswer: The Musée des Beaux-Arts de Lyon, on Place des Terreaux, is one of France's largest fine art collections outside the Louvre, housed in a former 17th-century Benedictine abbey. Plan for two to three hours, go on a weekday morning if you can, and note it's closed on Tuesdays and public holidays. Weekends fill up fast between 11am and 6pm, so arrive right at opening to beat the crowds.
 faq:
   - q: How long should I spend at the Museum of Fine Arts of Lyon?
-    a: >-
-      Plan on two to three hours for a good overview; art lovers can easily
-      spend half a day given the size of the collection.
+    a: Plan on two to three hours for a good overview; art lovers can easily spend half a day given the size of the collection.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekday mornings right at opening (10am, or 10:30am on Fridays) tend to be
-      calmest. Weekends get busy from 11am to 6pm, so arrive early if visiting
-      then.
+    a: Weekday mornings right at opening (10am, or 10:30am on Fridays) tend to be calmest. Weekends get busy from 11am to 6pm, so arrive early if visiting then.
   - q: Is the museum closed on any day?
-    a: >-
-      Yes, it's closed all day Tuesday. It's open 10am–6pm Monday, Wednesday,
-      Thursday, Saturday and Sunday, and 10:30am–6pm on Friday.
+    a: Yes, it's closed on Tuesdays and public holidays. It's open from 10am to 6pm Monday, Wednesday, Thursday, Saturday and Sunday, and from 10:30am to 6pm on Friday. On regular opening days the ticket offices close at 5:30pm and visitors start leaving the galleries at 5:50pm.
   - q: How do I get there by metro?
-    a: >-
-      Take Metro Line A to Hôtel de Ville – Louis Pradel station; the museum
-      entrance is right on Place des Terreaux, a few steps away.
+    a: Take Metro Line A to Hôtel de Ville – Louis Pradel station; the museum entrance is right on Place des Terreaux, a few steps away.
   - q: What's nearby if I want to combine the visit with other sights?
-    a: >-
-      The traboules of Vieux Lyon are a 15–20 minute walk across the Saône, and
-      the Musée Gadagne and Rue de la République shopping street are both close
-      by.
+    a: The traboules of Vieux Lyon are a 15–20 minute walk across the Saône, and the Musée Gadagne and Rue de la République shopping street are both close by.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-You walk into Place des Terreaux and the museum's honey-stone facade already looks like a palace, because it was one, a Benedictine abbey before the Revolution repurposed it. Inside, cloistered courtyards give way to grand staircases and gallery after gallery of Impressionists, Egyptian antiquities, and medieval sculpture. Few museums outside Paris pack this much range under one roof.
+As you walk into Place des Terreaux, the museum's honey-stone facade looks like a palace. The building was a Benedictine abbey before the Revolution. Inside, cloistered courtyards give way to grand staircases and gallery after gallery of Impressionists, Egyptian antiquities, and medieval sculpture. Few museums outside Paris pack this much range under one roof.
 
 ## Getting there
 
@@ -103,13 +86,13 @@ The museum sits at 20 Place des Terreaux, in Lyon's 1st arrondissement, right be
 
 Start on the ground floor with the sculpture-filled cloister garden, a genuinely calm pocket before the crowds thicken upstairs. The Egyptian and Near Eastern antiquities occupy several rooms and reward a slow pace.
 
-Upstairs, the painting galleries move chronologically from Italian Renaissance panels through Rubens and Rembrandt to a strong run of Impressionist and Post-Impressionist canvases, Monet, Gauguin, Degas. Don't rush the decorative arts wing either; the ceramics and medieval objects rarely get the attention they deserve.
+Upstairs, the painting galleries move chronologically from Italian Renaissance panels through Rubens and Rembrandt to a strong run of Impressionist and Post-Impressionist canvases, Monet, Gauguin, Degas. The 20th-century galleries are closed and no reopening date has been announced. Don't rush the decorative arts wing either; the ceramics and medieval objects rarely get the attention they deserve.
 
 Give yourself two to three hours minimum. Serious art lovers can easily spend half a day.
 
 ## When to go
 
-The museum is open daily except Tuesday, when it's closed entirely.
+The museum is closed on Tuesdays and public holidays. On regular opening days the ticket offices close at 5:30pm and visitors must start leaving the galleries at 5:50pm.
 
 - Monday, Wednesday, Thursday, Saturday, Sunday: 10am–6pm
 - Friday: 10:30am–6pm
@@ -131,7 +114,7 @@ This is one of Lyon's most-visited attractions, so treat it accordingly rather t
 
 ## Nearby after your visit
 
-Place des Terreaux itself is worth lingering in once you step back outside, cafés ring the square and the fountain runs through the day.
+Place des Terreaux itself is worth lingering in once you step back outside. Cafés ring the square and the fountain runs through the day.
 
 - Traboules (hidden passageways) of Vieux Lyon are a 15–20 minute walk across the Saône.
 - The Musée Gadagne, covering Lyon's history and puppetry, sits in the old town nearby.

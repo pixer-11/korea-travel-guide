@@ -103,10 +103,10 @@ faq:
       pier and IFC Mall are a flat walk in the other direction.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
-Central Market doesn't look like a mall from the street. It looks like what it was for nearly ninety years: a squat, streamlined concrete block with rounded corners and horizontal window bands, the kind of Bauhaus-influenced Streamline Moderne architecture Hong Kong built a handful of times in the 1930s and mostly tore down. This one survived, closed in 2003, sat empty for over a decade, and reopened as a "conserved and revitalised" public space that keeps the shell and guts the middle into three open floors.
+Central Market doesn't look like a mall from the street. It looks like the market it was for about 64 years, a squat, streamlined concrete block with rounded corners and horizontal window bands, the kind of Bauhaus-influenced Streamline Moderne architecture Hong Kong built a handful of times in the 1930s and mostly tore down. This one survived. The wet market closed in March 2003, but the second floor remained in use by commercial tenants and for exhibitions. The building reopened as a "conserved and revitalised" public space that keeps the shell and guts the middle into three open floors.
 
 ## What's actually inside
 
@@ -125,11 +125,11 @@ One quirk worth knowing before you go: the outdoor Central–Mid-Levels escalato
 
 ## Getting there
 
-Central Market sits at 93 Queen's Road Central, in the Central district on Hong Kong Island, a short walk from the harbourfront. It connects directly to Hong Kong Station and Central Station, so anyone on the Airport Express, Tung Chung Line or Island Line can reach it largely underground or via covered walkway. Exit signage inside both stations points toward "Central Market" by name, and the escalator link mentioned above puts it within a two-minute walk of the Central–Mid-Levels escalator's lower entrance on Des Voeux Road.
+Central Market sits at 93 Queen's Road Central, in the Central district on Hong Kong Island, a short walk from the harbourfront. It connects directly to Hong Kong Station and Central Station, so anyone on the Airport Express, Tung Chung Line or Island Line can reach it largely underground or via covered walkway. Exit signage inside both stations points toward "Central Market" by name, and the escalator link mentioned above puts it within a two-minute walk of the Central–Mid-Levels escalator's lower entrance on Queen's Road Central.
 
 ## When to go
 
-The market is open every day of the week, 10am to 10pm, with no day running shorter hours, so there's no need to plan around an early closing. It's classified as very popular, and the crowd data backs that up on weekends: the busiest window is 1pm to 5pm on Saturday and Sunday, when both shoppers and the lunchtime office crowd overlap.
+The market is open every day of the week, 10am to 10pm, with no day running shorter hours, so there's no need to plan around an early closing. The market is busiest between 1pm and 5pm on Saturdays and Sundays.
 
 If you want the building closer to empty, aim for a weekday, ideally at or soon after the 10am opening, before the Central office lunch rush fills the food stalls. Weekend mornings before midday are the next best option if a weekday isn't possible.
 
@@ -149,4 +149,4 @@ Because it's a former public market and not a private mall, there's no dominant 
 
 Central Market's location makes it easy to fold into a longer walk rather than a standalone stop. The Central–Mid-Levels escalator link takes you up toward SoHo's restaurant streets and the Man Mo Temple area in about ten to fifteen minutes of riding and walking. Heading the other way, it's a flat walk down to the Star Ferry pier and the harbourfront promenade, or into the IFC Mall and Central's financial district streets.
 
-Given the building's free entry and central position, most visitors treat it as a forty-five-minute to hour-long stop between other Central Island sights rather than a destination on its own, though a market or exhibition day upstairs can easily stretch that longer.
+With free entry and a central location, the market makes an easy stop of 45 minutes to an hour between other sights in Central, though a market or exhibition upstairs can keep you longer.

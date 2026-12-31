@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: genting-highlands-chin-swee-caves-temple
-srcHash: 'bbc4a6ed46cd'
+srcHash: '52c539b06c9a'
 title: 'Templo de las Cuevas Chin Swee: guía de viaje de Genting Highlands'
 description: 'El Templo de las Cuevas Chin Swee es un complejo budista de 11 hectáreas aferrado a una ladera a 1.400 metros de altitud, justo debajo de Genting Highlands, abierto todos los días de 7:00 a 19:00. 4,6★ (11.413 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Templo de las Cuevas Chin Swee es un complejo budista de 11 hectáreas aferrado a una ladera a 1.400 metros de altitud, justo debajo de Genting Highlands, abierto todos los días de 7:00 a 19:00. Conviene reservar entre 45 y 90 minutos para recorrerlo: la pagoda escalonada, el arqueado Puente del Arcoíris y los empinados tramos de escaleras que pasan junto a santuarios y estanques de koi son lo más destacado. Los fines de semana, entre las 10:00 y las 18:00, se llena de verdad, así que llegar temprano o al final del horario de apertura es la mejor forma de disfrutar de una visita más tranquila.'
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Templo de las Cuevas Chin Swee?
-    a: Calcula unos 45 minutos para ver la pagoda principal y las salas del santuario, o hasta 90 minutos si quieres subir todos los niveles y disfrutar con calma de las terrazas superiores, más tranquilas.
+    a: Calcula unos 45 minutos para ver la pagoda principal y las salas del santuario, o hasta 90 minutos si quieres subir algunos pisos de la pagoda y disfrutar con calma de las terrazas superiores, más tranquilas.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: El templo abre todos los días de 7:00 a 19:00 y se mantiene relativamente tranquilo de 7:00 a 10:00 y de 18:00 a 19:00 entre semana, y de 7:00 a 9:00 y de 18:00 a 19:00 los fines de semana. El único momento que conviene evitar es la avalancha de visitantes del fin de semana, entre las 10:00 y las 18:00.
   - q: ¿Cómo llegar al Templo de las Cuevas Chin Swee sin coche?
-    a: No hay ningún autobús público que llegue directamente hasta la puerta, en la salida 68, cerca de Genting Sempah. Los taxis y las aplicaciones de transporte privado desde Genting Highlands o Kuala Lumpur son las opciones más fiables.
+    a: No hay ningún autobús público que llegue directamente hasta la puerta, en la salida 68, cerca de Genting Sempah. Toma el teleférico desde Genting Highlands o Awana hasta la estación de Chin Swee y sigue las escaleras mecánicas hasta el recinto del templo. Desde Genting Highlands o Kuala Lumpur también puedes tomar un taxi o usar una aplicación de transporte privado.
   - q: ¿Hay que pagar entrada?
     a: Las condiciones de acceso y las posibles tarifas pueden cambiar, así que conviene confirmar los detalles actuales en el propio lugar o con tu hotel antes de la visita. Las donaciones para incienso u ofrendas suelen hacerse en efectivo.
   - q: ¿Se puede combinar con una excursión de un día a Genting Highlands?
@@ -28,7 +28,7 @@ Aquí el entorno lo es todo. La niebla envuelve las colinas de los alrededores d
 
 El templo se encuentra junto a la salida 68, cerca de Genting Sempah, en la antigua carretera que sube a Genting Highlands, en Bentong, Pahang. La mayoría de los visitantes lo incluyen como parada de camino a la zona turística o de vuelta, ya sea en coche de alquiler, taxi o Grab.
 
-Quienes ya se alojan en Genting pueden pedir en la recepción del hotel o a algún taxista que lo añadan como un breve desvío en lugar de organizarlo como una salida aparte. No existe una línea de autobús público que llegue directamente hasta la puerta del templo, así que el coche o las aplicaciones de transporte privado son la opción más práctica.
+Quienes ya se alojan en Genting pueden pedir en la recepción del hotel o a algún taxista que lo añadan como un breve desvío en lugar de organizarlo como una salida aparte. No hay una línea de autobús público específica que llegue directamente hasta la puerta del templo, pero puedes tomar el teleférico Genting Highlands Premium Outlets Cable Car desde el complejo turístico o Awana hasta la estación de Chin Swee. Las escaleras mecánicas llevan directamente al recinto del templo. El teleférico permanece cerrado por mantenimiento del 18 al 22 de enero de 2027.
 
 ## Qué ver
 
@@ -54,8 +54,8 @@ Si puedes elegir, aprovecha las primeras horas justo después de la apertura o e
 
 Se trata de una parada muy frecuentada dentro del circuito de Genting, no de un rincón escondido, así que conviene organizar la visita en función de las multitudes en lugar de esperar evitarlas por completo.
 
-- Llega cerca de la apertura, a las 7:00, o después de las 16:00-17:00, para esquivar el pico del fin de semana entre las 10:00 y las 18:00
-- Viste de forma recatada: se agradece cubrir hombros y rodillas dentro de las salas del santuario, como en cualquier templo budista en activo
+- Llega cerca de la hora de apertura, a las 7:00, o entre las 18:00 y las 19:00 para evitar las aglomeraciones del fin de semana
+- Viste de forma recatada y mantén los hombros y las rodillas cubiertos dentro de las salas del santuario
 - Descálzate donde así lo indiquen los carteles antes de entrar en las zonas de oración cerradas
 - Habla en voz baja cerca del altar principal; este es un lugar de culto en funcionamiento, no solo un punto para hacer fotos
 - Lleva billetes pequeños si quieres hacer una donación o encender incienso, ya que los puestos informales de ofrendas suelen aceptar solo efectivo

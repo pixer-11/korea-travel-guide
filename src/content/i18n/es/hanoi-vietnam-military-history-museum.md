@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hanoi-vietnam-military-history-museum
-srcHash: '8098e10e8bce'
+srcHash: 'c5a5e9517184'
 title: 'Museo de Historia Militar de Vietnam: guía de viaje de Hanói (4,5★)'
 description: 'El Museo de Historia Militar de Vietnam se encuentra en su nueva sede del Km6+500, camino a Xuân Phương, al oeste del Casco Antiguo, y abre martes, miércoles, jueves, sábado y domingo de 8:00 a 16:30, permaneciendo cerrado los lunes y viernes. 4,5★ (13.268 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Historia Militar de Vietnam se encuentra en su nueva sede del Km6+500, camino a Xuân Phương, al oeste del Casco Antiguo, y abre martes, miércoles, jueves, sábado y domingo de 8:00 a 16:30, permaneciendo cerrado los lunes y viernes. Conviene reservar entre dos y tres horas para recorrer tanto el patio exterior con los aviones como las galerías interiores repartidas en varios pisos. Es un museo realmente popular, así que lo mejor es ir a primera hora de la mañana, justo al abrir, para evitar las aglomeraciones de los autobuses turísticos.
+quickAnswer: El Museo de Historia Militar de Vietnam se encuentra en su nueva sede del Km6+500, camino a Xuân Phương, al oeste del Casco Antiguo, y abre martes, miércoles, jueves, sábado y domingo de 8:00 a 16:30, permaneciendo cerrado los lunes y viernes. Conviene reservar entre dos y tres horas para recorrer tanto el patio exterior con los aviones como las galerías de la primera planta del museo. Es un museo realmente popular, así que lo mejor es ir a primera hora de la mañana, justo al abrir, para evitar las aglomeraciones de los autobuses turísticos.
 faq:
   - q: ¿Cómo se llega al Museo de Historia Militar de Vietnam desde el Casco Antiguo de Hanói?
     a: El trayecto hasta la sede actual, en la CT03, en Xuân Phương, Nam Tu Liem, dura entre 30 y 40 minutos en taxi o en Grab. Basta con decirle al conductor 'Bảo tàng Lịch sử Quân sự Việt Nam'; conviene tener en cuenta que se trata de una ubicación distinta y más nueva que la antigua dirección de la calle Dien Bien Phu.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Lo más realista es dedicarle entre dos y tres horas si se quiere ver con calma tanto el patio exterior de tanques y aviones como las galerías interiores.
   - q: ¿Cuándo hay menos afluencia de público?
-    a: Las mañanas entre semana —de martes a jueves, justo a las 8:00, a la hora de apertura— resultan notablemente más tranquilas que los fines de semana, cuando aumenta mucho el tráfico de grupos turísticos nacionales y excursiones escolares.
+    a: Las mañanas entre semana —de martes a jueves, justo a las 8:00, a la hora de apertura— resultan notablemente más tranquilas que los fines de semana, cuando llegan grandes grupos de turistas nacionales y grupos escolares.
   - q: ¿Por qué es conocido principalmente el museo?
     a: Por su colección exterior de tanques, artillería y aviones, entre ellos un MiG-21 y un llamativo montón de restos de aviones franceses y estadounidenses derribados, además de las galerías interiores que recorren la historia militar de Vietnam desde las antiguas dinastías hasta la guerra de Vietnam.
 ---
@@ -26,7 +26,7 @@ Se viene aquí por la magnitud de la colección. Un caza MiG-21 comparte espacio
 
 ## Cómo llegar
 
-El museo se trasladó hace unos años a una sede mucho más amplia en la CT03, en Xuân Phương, más allá de la zona de Nam Tu Liem; ya no está en la antigua dirección de la calle Dien Bien Phu que todavía aparece en muchas guías. Desde el Casco Antiguo se tarda entre 30 y 40 minutos en taxi o aplicación de transporte, según el tráfico.
+El museo se trasladó hace unos años a una sede mucho más amplia en la CT03, en Xuân Phương, al oeste del Casco Antiguo. Conviene evitar la antigua dirección de la calle Dien Bien Phu. Desde el Casco Antiguo se tarda entre 30 y 40 minutos en taxi o aplicación de transporte, según el tráfico.
 
 La forma más sencilla de llegar es en Grab o en un taxi con taxímetro; los conductores lo conocen por su nombre en vietnamita, Bảo tàng Lịch sử Quân sự Việt Nam. También hay líneas de autobús público que cubren la zona, pero si se viaja en grupo, pedir un coche por aplicación ahorra tiempo y complicaciones.
 
@@ -34,12 +34,13 @@ La forma más sencilla de llegar es en Grab o en un taxi con taxímetro; los con
 
 Conviene empezar por el exterior: la colección de aviones y blindados es la gran atracción del museo y luce mejor con la luz suave de la mañana. No hay que perderse los tanques de fabricación soviética, los cañones antiaéreos y la imponente torre formada con restos de aviones franceses y estadounidenses.
 
-En el interior, las galerías siguen un orden cronológico repartido en varios pisos:
+En el patio delantero se alza la Torre de la Victoria, de 45 metros de altura.
+
+En el interior, la exposición principal ocupa seis secciones de la primera planta, organizadas en orden cronológico. Entre lo más destacado se encuentra lo siguiente.
 
 - Armamento y tácticas de la época antigua y dinástica
 - La guerra de Indochina francesa, con piezas procedentes de Dien Bien Phu
 - La guerra de Vietnam, con equipo capturado y objetos personales de los soldados
-- Una torre de banderas más reciente, con una zona de observación desde la que se disfrutan amplias vistas de todo el recinto
 
 Conviene dedicarle tiempo de verdad: el edificio es grande y la colección resulta más densa de lo que parece desde fuera.
 

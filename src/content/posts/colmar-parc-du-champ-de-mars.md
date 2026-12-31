@@ -1,6 +1,6 @@
 ---
 title: 'Parc du Champ de Mars: Colmar Travel Guide (4.5★)'
-description: Parc du Champ de Mars is Colmar's main green space, a few minutes' walk east of the Old Town on Avenue de la République, open around the clock. 4.5★ (7,450 reviews). What visitors say, hours, and tips.
+description: Parc du Champ de Mars is Colmar's main green space, a short walk southwest of the Old Town on Avenue de la République, open around the clock. 4.5★ (7,450 reviews). What visitors say, hours, and tips.
 country: France
 region: Colmar
 category: hidden-gem
@@ -58,35 +58,21 @@ place:
 tags:
   - colmar
   - hidden gem
-quickAnswer: >-
-  Parc du Champ de Mars is Colmar's main green space, a few minutes' walk east
-  of the Old Town on Avenue de la République, open around the clock. It's
-  calmest on weekday mornings between 7am and 8am (7am–9am on weekends); avoid
-  the crowds that build from noon to 9pm on weekend days. Budget 30–60 minutes
-  for a stroll, longer if you bring kids for the playground.
+quickAnswer: Parc du Champ de Mars is Colmar's main green space, a short walk southwest of the Old Town on Avenue de la République, open around the clock. It's calmest on weekday mornings between 7am and 8am (7am–9am on weekends); avoid the crowds that build from noon to 9pm on weekend days. Budget 30–60 minutes for a stroll, longer if you bring kids for the playground.
 faq:
   - q: How do I get to Parc du Champ de Mars from central Colmar?
-    a: >-
-      It's about a 10–15 minute walk east of the Old Town along Avenue de la
-      République — no bus or ticket needed.
+    a: It's about a 10–15 minute walk southwest of the Old Town along Avenue de la République, with no bus or ticket needed.
   - q: What are the opening hours?
-    a: >-
-      The park is open 24 hours every day, so there's no specific opening or
-      closing time to plan around.
+    a: The park is open 24 hours every day, so there's no specific opening or closing time to plan around.
   - q: When is it quietest?
-    a: >-
-      Weekday mornings between 7am and 8am are calmest; on weekends the quiet
-      window runs 7am to 9am. Avoid weekend afternoons from noon to 9pm, when
-      it's busiest.
+    a: Weekday mornings between 7am and 8am are calmest; on weekends the quiet window runs 7am to 9am. Avoid weekend afternoons from noon to 9pm, when it's busiest.
   - q: How much time should I spend there?
-    a: >-
-      30 to 45 minutes covers the main paths, fountain and statues; add extra
-      time if you're visiting with kids for the playground.
+    a: 30 to 45 minutes covers the main paths, fountain and statues; add extra time if you're visiting with kids for the playground.
   - q: Is there an entry fee?
-    a: 'No, it''s a free, open public park with no ticket or reservation required.'
+    a: No, it's a free, open public park with no ticket or reservation required.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -96,9 +82,9 @@ You come here not for a single monument but for the whole picture, gravel paths 
 
 ## Getting there
 
-The park sits on Avenue de la République, on the eastern edge of central Colmar, an easy 10–15 minute walk from the Old Town or the Koifhus. If you're coming from the train station, it's roughly the same distance the other direction, making it a natural stop on a loop through town.
+The park sits on Avenue de la République, southwest of the Old Town, an easy 10–15 minute walk from the Old Town or the Koifhus. If you're coming from the train station, it's roughly the same distance the other direction, making it a natural stop on a loop through town.
 
-There's no gate and no closing time, it's open 24 hours every day, so it works equally well as a morning warm-up before the shops open or a place to unwind after dinner.
+There's no gate and no closing time. The park is open 24 hours every day, so it works equally well as a morning warm-up before the shops open or a place to unwind after dinner.
 
 ## What to see and do
 
@@ -109,7 +95,7 @@ The layout rewards unhurried wandering rather than a checklist, but a few things
 - A children's playground, useful if you're traveling with young kids and need a break from cobblestones
 - Mature tree cover that makes the park noticeably cooler than the streets on hot Alsace summer afternoons
 
-None of it demands much time, 30 to 45 minutes covers the loop, but the shade and the quiet make it easy to linger longer than planned.
+None of it demands much time. Allow 30 to 45 minutes for the loop, though the shade and the quiet make it easy to linger longer than planned.
 
 ## When to go
 
@@ -123,7 +109,7 @@ Spring and summer bring the fullest tree canopy and the liveliest atmosphere; au
 
 Treat the early morning slot as the park's best-kept practical secret, even if the park itself isn't one. Locals walking dogs or heading to work tend to pass through before 8am, when the light through the trees is softest and the benches are empty.
 
-There's no entry fee and nothing to book. It's a public park, so you simply walk in. Don't expect food vendors or facilities beyond the playground; this isn't a destination with amenities, it's a place to decompress between the sights everyone else is queuing for.
+There's no entry fee and nothing to book. It's a public park, so you simply walk in. Besides the playground, there's the historic Carrousel 1900 and a place selling sweet snacks next door, Les Délices du Carrousel. Both have their own opening hours.
 
 The most common visitor mistake is treating it as a quick photo-stop squeezed between Petite Venise and the Old Town at midday, then wondering why it feels crowded and unremarkable. Give it the quiet hour instead, or swing through at dusk when the day-trippers have thinned out and the statues catch the last light.
 

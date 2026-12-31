@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-saqsaywaman
-srcHash: 'f2f56abde450'
+srcHash: '731fa7157357'
 title: 'Sacsayhuamán: guía de viaje de Cusco (4.7★)'
 description: 'Sacsayhuamán se alza en la colina que domina la Plaza de Armas de Cusco, a unos 20–30 minutos de subida a pie, y la entrada está incluida en el Boleto Turístico del Cusco, sin boleto aparte. 4.7★ (20,580 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Sacsayhuamán se alza en la colina que domina la Plaza de Armas de Cusco, a unos 20–30 minutos de subida a pie, y para entrar no hace falta un boleto aparte, ya que el acceso está incluido en el Boleto Turístico del Cusco. Todos los días de la semana, el momento más tranquilo es de 7am a 9am. Los fines de semana conviene no llegar entre las 10am y la 1pm ni entre las 2pm y las 4pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Se puede ir a pie a Sacsayhuamán desde el centro de Cusco?
     a: Sí. Desde la Plaza de Armas, suba por la calle Suecia o pase por la iglesia de San Cristóbal. Es una subida empinada de 20–30 minutos a unos 3,700 metros de altitud, así que, si acaba de llegar a Cusco, es mejor tomar un taxi.
   - q: ¿Hace falta un boleto aparte?
-    a: No. La entrada está incluida en el Boleto Turístico del Cusco, que también da acceso a Q'enqo, Puka Pukara y Tambomachay. Se vende en la oficina oficial de COSITUC y en la entrada del recinto, donde se publican los precios vigentes.
+    a: No. La entrada está incluida en el Boleto Turístico del Cusco, que también da acceso a Q'enqo, Puka Pukara y Tambomachay. Debe presentar su documento de identidad junto con el boleto. Se vende en la oficina oficial de COSITUC y en la entrada del recinto, donde se publican los precios vigentes.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1.5 y 2 horas para el recinto. Si añade Cristo Blanco, Q'enqo y los sitios que hay más arriba por la carretera, reserve medio día.
   - q: ¿Cuál es el horario de apertura?
@@ -54,6 +54,6 @@ Cómo funciona la entrada:
 
 - El acceso está incluido en el **Boleto Turístico del Cusco**, que se vende en la oficina oficial de COSITUC en la ciudad y en la entrada del recinto. Allí se publican los precios y las modalidades vigentes.
 - El boleto parcial de este circuito incluye también Q'enqo, Puka Pukara y Tambomachay, así que conviene visitarlos el mismo día.
-- Tenga el boleto siempre a mano, porque se sella en cada sitio.
+- Tenga siempre a mano su boleto turístico personal. Debe presentar su documento de identidad junto con el boleto.
 
 Cerca de la entrada, vecinos vestidos con trajes tradicionales posan para las fotos, a menudo acompañados de una llama o una alpaca. Esperan una propina por cada foto, de modo que pregunte antes. No se salga de los senderos señalizados ni se suba a los muros: los vigilantes velan por que se cumpla. Aquí son imprescindibles un sombrero de ala y agua, ya que la explanada apenas tiene sombra y a esta altitud el sol quema enseguida.

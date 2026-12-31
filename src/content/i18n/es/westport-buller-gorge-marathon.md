@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: westport-buller-gorge-marathon
-srcHash: '2f5d2c1ff61e'
+srcHash: '880a5bfbe96c'
 title: 'Buller Gorge Marathon: fechas, inscripciones y sede (Westport)'
 description: La fecha del Buller Gorge Marathon 2027 es el sábado 13 de febrero de 2027, en Westport, en la Costa Oeste de Nueva Zelanda. Todas las pruebas terminan en Victoria Square, en Brougham Street.
 quickAnswer: La fecha del Buller Gorge Marathon 2027 es el sábado 13 de febrero de 2027, en Westport, en la Costa Oeste de Nueva Zelanda. Todas las pruebas terminan en Victoria Square, en Brougham Street. El programa consta de un maratón, un medio maratón, un relevo por equipos y una carrera de 10km. Las inscripciones y el horario de la jornada corren a cargo de la organización.
@@ -24,20 +24,20 @@ Es el río Buller el que marca el rumbo de esta carrera. Nace en las montañas, 
 
 En el tramo bajo de la garganta, la carretera estatal 6 (State Highway 6) discurre a orillas del agua, entre paredes cubiertas de bosque. En Hawks Crag, la calzada está tallada directamente en la roca, suspendida sobre el río. Pocos tramos de carretera de la Isla Sur resultan tan espectaculares, y recorrerlo a pie, con la vía reservada para la carrera, no tiene nada que ver con atravesarlo en coche.
 
-## La fecha de 2027 y las cuatro distancias
+## La fecha de 2027 y las cuatro pruebas
 
 Todo se concentra en una única jornada. La fecha de la edición de 2027 es el sábado 13 de febrero de 2027, y el programa consta de cuatro pruebas:
 
-- **Maratón**: la distancia completa y el recorrido más largo por la garganta
-- **Medio maratón**: la mitad de la distancia, con la misma meta
-- **Relevo por equipos**: la distancia de maratón repartida entre los miembros del equipo
-- **10km**: la opción más corta, que suelen elegir quienes debutan y las familias
+- **Maratón**: la distancia completa, con salida en Hawks Crag a las 8:30
+- **Medio maratón**: la mitad de la distancia, con salida cerca del puente sobre el río Ohikaiti a las 8:30
+- **Relevo por equipos**: la distancia de maratón repartida entre los miembros del equipo, con salida en Hawks Crag a las 8:35
+- **10km**: la opción más corta, con salida en la zona de pícnic de Buller Bridge a las 9:30
 
 Las cuatro terminan en Victoria Square. Al confluir todos los participantes en un mismo punto, el público se concentra en la recta final. La organización publica las inscripciones, los horarios de salida y los recorridos en la web oficial de la carrera.
 
 ## Victoria Square, Brougham Street
 
-La meta está en el corazón del pueblo. Victoria Square, el principal espacio verde de Westport, se encuentra en Brougham Street, a pocos minutos a pie de Palmerston Street, la calle comercial más importante. Es una explanada de césped llana y despejada, con sitio de sobra para el embudo de llegada, para el público y para que los corredores se tumben en la hierba al terminar.
+La meta está en el corazón del pueblo. El día de la carrera, el tramo de Brougham Street entre Palmerston Street y Queen Street está cerrado al tráfico de 9:30 a 13:30. Victoria Square, el principal espacio verde de Westport, se encuentra en Brougham Street, a pocos minutos a pie de Palmerston Street, la calle comercial más importante. Es una explanada de césped llana y despejada, con sitio de sobra para el embudo de llegada, para el público y para que los corredores se tumben en la hierba al terminar.
 
 Acabar en el centro tiene además sus ventajas prácticas. Las cafeterías, el supermercado y la mayor parte del alojamiento quedan a un paseo, de modo que entre la línea de meta y una ducha caliente acompañada de un pastel de carne no hace falta coche. Westport es un pueblo pequeño, y el día de la carrera todo el mundo acaba, como es lógico, en la plaza.
 
@@ -55,8 +55,9 @@ A las afueras del pueblo hay también un pequeño aeropuerto regional con vuelos
 
 Al tratarse de un recorrido lineal, corredores y acompañantes suelen organizarse de maneras parecidas. Así transcurre normalmente el día:
 
-- **Traslado a la salida**: como la meta queda muy lejos del punto de partida, lo habitual es llegar a la salida, en plena garganta, en el transporte organizado o en coche compartido
-- **Cambios de relevo**: los equipos suelen decidir de antemano quién conduce en cada tramo, ya que en cada punto de relevo tiene que haber un compañero esperando
+- **Traslado a la salida**: los corredores del maratón y del medio maratón que utilicen los autobuses deben estar en la cola de Victoria Square a más tardar a las 6:30. Las salidas de los autobuses son a partir de las 6:45. Los participantes de los 10 km, tanto si corren como si caminan, deben llegar por su cuenta a la zona de pícnic de Buller Bridge.
+- **Corte de carretera**: la carretera estatal 6 está cerrada al tráfico general entre Inangahua Junction y Four Mile Junction de 8:00 a 10:00.
+- **Cambios de relevo**: cada equipo puede disponer de un solo vehículo de asistencia y debe colocar el pase en el lado derecho del parabrisas delantero.
 - **Jejenes**: en la Costa Oeste los jejenes no son ninguna leyenda, y quien espera inmóvil en una salida o en un punto de relevo suele ponerse repelente
 - **Meteorología**: en la costa caen fuertes lluvias en cualquier estación, así que los corredores veteranos llevan un cortavientos ligero aunque la carrera sea en febrero
 - **Pagos**: en Nueva Zelanda casi todo se paga con tarjeta sin contacto o EFTPOS, y en las cafeterías no se espera propina

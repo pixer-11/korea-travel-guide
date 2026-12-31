@@ -79,12 +79,12 @@ faq:
     a: Paddy's Markets on Hay Street, the Chinese Garden of Friendship and the Darling Harbour waterfront are all within a short walk. So are the Thai restaurants around Campbell Street and the Capitol Theatre.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Dixon Street, gate to gate
 
-Start under a red-and-gold gate. Dixon Street is a pedestrian mall in Haymarket, with a traditional paifang archway at each end. Between them the paving runs past glass-fronted restaurants, Chinese bakeries, grocers and souvenir shops. The listed address, 82/84 Dixon St, sits in the middle of the strip.
+Start under a red-and-gold gate. Dixon Street is a pedestrian mall in Haymarket, with a traditional paifang archway at each end. Between them the paving runs past glass-fronted restaurants, Chinese bakeries, grocers and souvenir shops. You'll find 82/84 Dixon St in the middle of the strip.
 
 Roast ducks hang in rows behind shop windows. Menus in Chinese and English are taped beside the doors. Above street level, signs in hanzi stack up the facades. The strip is short enough to walk end to end in a few minutes, but the food is the reason people stay for hours.
 
@@ -111,7 +111,7 @@ This area is one of Sydney's most-visited, and the busiest hours are long. On we
 
 The calmest window is 7am–9am, on weekdays and weekends alike. Bakeries are already selling buns and egg tarts, and you can photograph the gates without anyone in the frame. A weekday dinner usually beats a weekend one.
 
-Friday nights have long meant a night market on Dixon Street, with food stalls lining the mall. Check the current schedule before you plan around it. Lunar New Year, usually in late January or February, brings lion dances and the city-wide Sydney Lunar Festival, along with the biggest crowds of the year.
+The Friday night market runs from 5pm to 10pm at its temporary home on the corner of Hay Street and Harbour Street. A return to Dixon Street is planned for 2027, so check the location before you go. Lunar New Year, usually in late January or February, brings lion dances and the city-wide Sydney Lunar Festival, along with the biggest crowds of the year.
 
 ## Eating your way down Dixon Street
 

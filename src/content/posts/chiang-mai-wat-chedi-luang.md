@@ -65,7 +65,7 @@ place:
 tags:
   - chiang mai
   - Chiang Mai Old City Temples
-quickAnswer: Wat Chedi Luang, in the heart of Chiang Mai's Old City on Prapokklao Road, is a must-see for its massive partially-ruined 15th-century chedi and the city pillar (lak mueang) shrine in its grounds. Plan 45–90 minutes, go early morning or late afternoon to avoid heat and crowds, and combine it with a walk to nearby Wat Phra Singh or the Sunday Walking Street market. Entry is a modest, cash-only fee at the gate. Bring small bills and shoulders/knees covered.
+quickAnswer: Wat Chedi Luang, in the heart of Chiang Mai's Old City on Prapokklao Road, is a must-see for its massive partially-ruined 15th-century chedi and the city pillar (lak mueang) shrine in its grounds. Plan 45–90 minutes, go early morning or late afternoon to avoid heat and crowds, and combine it with a walk to nearby Wat Phra Singh or the Sunday Walking Street market. Entry is a modest, cash-only fee at the gate. Bring small notes and cover your shoulders and knees.
 faq:
   - q: How much does it cost to enter Wat Chedi Luang?
     a: >-
@@ -93,13 +93,13 @@ faq:
       temple-hopping route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
 Wat Chedi Luang is one of the most historically important temples in northern Thailand, built around a colossal chedi (stupa) that once stood over 80 meters tall before a 16th-century earthquake, and possibly cannon fire during a later Burmese siege, brought down its upper section. What remains is still an imposing, weathered brick-and-stucco mass ringed by naga serpent staircases and elephant sculptures at its base, giving it a gravitas that Chiang Mai's more polished, gilded temples don't quite match.
 
-The complex also houses the city's *lak mueang*, the guardian pillar believed to protect Chiang Mai, sheltered in a small structure beside a sacred gum tree (*sadeu mueang*) said to be as old as the city itself. Rated 4.7 from over 18,500 reviews, it's consistently one of the highest-regarded sights in the Old City.
+The complex also houses the city's *lak mueang*, the guardian pillar believed to protect Chiang Mai, sheltered in a small structure beside one of three sacred resin trees planted by King Kawila when he moved the pillar here in 1800. 
 
 ## Getting there
 
@@ -109,9 +109,9 @@ There's no train or BTS-style system in Chiang Mai, so taxis, songthaews, or a r
 
 ## What to see and do
 
-- **The Lanna-style viharn (assembly hall)** at the front houses the principal Buddha image and is where locals come to make merit, worth pausing here before heading to the ruined chedi behind it.
+- **The Lanna-style viharn (assembly hall)** at the front houses the principal Buddha image and is where locals come to make merit. It's worth pausing here before heading to the ruined chedi behind it.
 - **The Great Chedi itself**: walk the full perimeter to see the different restoration states, one side rebuilt with UNESCO-consulted work in the 1990s, others left deliberately weathered to preserve historical authenticity. Look for the elephant caryatids and naga balustrades flanking the staircases.
-- **The city pillar shrine**: tucked to one side, marked by a large gum tree. Local belief holds that if this tree falls, misfortune will befall the city. It's fenced and protected accordingly. Non-Buddhists can view but sometimes access to the inner shrine building is restricted to men only or closed to visitors on certain days; check signage on arrival.
+- **The city pillar shrine**: tucked to one side, marked by a large gum tree. Local belief holds that if this tree falls, misfortune will befall the city. It's fenced and protected accordingly. Only men may enter the city pillar shrine building. Women can worship outside it and visit the surrounding temple grounds.
 - **Monk Chat**: on many afternoons, young monks studying English sit in a designated area to converse with visitors, a low-key, genuinely interesting way to ask questions about temple life.
 - Photographers should note the chedi is at its most atmospheric in soft early or late light, when the brickwork's texture and shadow play are most visible.
 

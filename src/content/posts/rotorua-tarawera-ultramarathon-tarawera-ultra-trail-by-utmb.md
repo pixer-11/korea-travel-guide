@@ -29,13 +29,14 @@ faq:
   - q: Where is the event venue?
     a: The event hub is the Village Green on Lakefront Drive, Rotorua, beside Lake Rotorua at the northern edge of the city centre. It is within walking distance of most central accommodation and Eat Streat on Tutanekai Street.
   - q: How do race entries work?
-    a: Entries go through the UTMB World Series registration system. The organiser's official site lists the distances, entry requirements, mandatory gear and pricing. The longer races usually have experience or qualification requirements.
+    a: Entries go through the UTMB World Series registration system. The organiser's official site lists the distances, entry requirements, mandatory gear and pricing. TMiler entrants who do not qualify are automatically moved to the T102, which has no previous race requirement. The minimum age on race day is 14 for the T14, 16 for the T21 and 18 for the T50, T102 and TMiler.
   - q: How do I get to Rotorua for the race?
     a: Rotorua is about three hours' drive from Auckland, mostly via State Highway 1 and State Highway 5. Rotorua Airport has domestic flights from Auckland, Wellington and Christchurch, and it is a short drive from the lakefront.
   - q: What is there to do nearby after the race?
     a: Government Gardens and the Rotorua Museum's Bath House building are a short walk from the Village Green. So is the lakeside village of Ōhinemutu. Te Puia's geysers and the Polynesian Spa's hot pools are popular for recovery days.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 Lake Rotorua lies flat and pale at the end of Lakefront Drive. Steam drifts up from vents around the town, and black-headed gulls work the shoreline. In mid-February the Village Green beside the water becomes base camp for one of the Southern Hemisphere's best-known trail races. Finish arches, timing mats and crew tents take over a lawn that normally hosts picnics.
@@ -44,8 +45,8 @@ Lake Rotorua lies flat and pale at the end of Lakefront Drive. Steam drifts up f
 
 The dates are February 13-14, 2027. The venue for the event hub is the Village Green, Lakefront Drive, Rotorua. Saturday is the big day:
 
-- **Saturday 13 February:** T21, T50, T102 and TMiler
-- **Sunday 14 February:** T14
+- **Saturday 13 February:** TMiler at 4am at Te Puia, T102 from 7am to 7:20am at Firmin Field in Kawerau, T50 from 7am to 7:36am at Te Puia and T21 from 10am to 10:30am at Lake Tikitapu Reserve
+- **Sunday 14 February:** T14 from 7:30am to 7:50am at Te Puia
 
 The number in each name is roughly the distance in kilometres. The TMiler is the 100-mile race, and its field runs through the night. The T14 on Sunday is the entry point for newer trail runners, or for anyone who wants a taste of the forest without a full ultra.
 
@@ -61,13 +62,15 @@ Expect fern-lined singletrack, pumice-grey dirt underfoot and long forestry road
 
 For a race like this, tickets mean race entries. The organiser publishes the dates, distances, entry information and rules on its official site. Registration for by-UTMB events goes through the UTMB World Series platform.
 
-The bigger distances usually have qualification or experience requirements, plus a mandatory gear list. Runners typically sort these out months before February. Prices and cut-off times appear only on the official pages, and those pages are the reference for both.
+TMiler entrants who do not qualify are automatically moved to the T102, which requires no previous race result. TMiler and T102 runners must have their mandatory gear checked.
+
+Runners must collect their own race packs at the Village Green. Check-in for all distances runs from 2pm to 8pm on Thursday 11 February and from 9am to 8pm on Friday 12 February. Saturday check-in is for the T21 and T14 only, with T14 collection closing at 9pm. Prices and cut-off times appear only on the official pages, and those pages are the reference for both.
 
 ## Getting to Rotorua and the lakefront
 
 Rotorua sits in the central North Island, about three hours' drive south-east of Auckland, mostly on State Highway 1 and State Highway 5. Rotorua Airport has domestic flights from Auckland, Wellington and Christchurch. It is a short drive from the lakefront.
 
-The Village Green is at the northern end of the central city, so it is easy to walk to from the motels and hotels around Fenton Street and the CBD. Tutanekai Street's restaurant strip, known as Eat Streat, is a few minutes away on foot. Most runners and crews stay within walking distance of the green. A car is still useful for crews driving between aid stations on the long races.
+The Village Green is at the northern end of the central city, so it is easy to walk to from the motels and hotels around Fenton Street and the CBD. Tutanekai Street's restaurant strip, known as Eat Streat, is a few minutes away on foot. Most runners and crews stay within walking distance of the green. The optional bus to the T102 start leaves the Village Green between 5am and 5:30am on Saturday. Lake Okataina Road is closed to event traffic throughout the event. T50 spectators can reach the Puarenga aid station only by shuttle bus.
 
 ## Crewing and cheering on Lakefront Drive
 

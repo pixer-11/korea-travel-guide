@@ -1,6 +1,6 @@
 ---
 title: 'Alderdi Eder Park: San Sebastian Travel Guide (4.6★)'
-description: Alderdi Eder Park sits in San Sebastián's old town, right where Playa de la Concha meets the Ayuntamiento (old casino building). 4.6★ (17,781 reviews). What visitors say, hours, and tips.
+description: Alderdi Eder Park lies by San Sebastián's old town, right where Playa de la Concha meets the Ayuntamiento (old casino building). 4.6★ (17,781 reviews). What visitors say, hours, and tips.
 country: Spain
 region: San Sebastian
 category: attraction
@@ -68,12 +68,7 @@ place:
 tags:
   - san sebastian
   - park
-quickAnswer: >-
-  Alderdi Eder Park sits in San Sebastián's old town, right where Playa de la
-  Concha meets the Ayuntamiento (old casino building). It's open 24 hours, free
-  to enter, and best seen early: quietest 7–8am weekdays, 7–9am weekends, before
-  the crowds pack in from 11am to 11pm on weekends. Budget 20–30 minutes on your
-  way to or from La Concha.
+quickAnswer: 'Alderdi Eder Park lies by San Sebastián''s old town, right where Playa de la Concha meets the Ayuntamiento (old casino building). It''s open 24 hours, free to enter, and best seen early: quietest 7–8am weekdays, 7–9am weekends, before the crowds pack in from 11am to 11pm on weekends. Budget 20–30 minutes on your way to or from La Concha.'
 faq:
   - q: Is Alderdi Eder Park free to visit?
     a: >-
@@ -100,7 +95,7 @@ faq:
       quiet early-morning times.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-31'
 ---
 ## What you're looking at
 
@@ -118,7 +113,7 @@ Because it's essentially a corridor between the old town, the Ayuntamiento, and 
 
 ## When to come
 
-This is one of San Sebastián's most-visited green spaces, rated highly by tens of thousands of reviewers, and it shows: weekends bring dense pedestrian traffic, especially with beach crowds spilling in. If you want the gardens and palms without the crush, arrive early in the morning, before the crowds build. Early light also suits photos of the Ayuntamiento's facade without people crossing the frame.
+This is one of San Sebastián's most-visited green spaces, and weekends bring dense pedestrian traffic, especially with beach crowds spilling in. If you want the gardens and palms without the crush, arrive early in the morning, before the crowds build. Early light also suits photos of the Ayuntamiento's facade without people crossing the frame.
 
 Midday in high summer means shade is scarce; the tamarind trees give some cover, but the open lawns don't. Late afternoon into evening is when the carousel draws families, so expect more noise and slower walking pace near the seafront path.
 

@@ -59,37 +59,21 @@ place:
 tags:
   - tsim sha tsui
   - museum
-quickAnswer: >-
-  The Hong Kong Space Museum sits on Salisbury Road in Tsim Sha Tsui, right on
-  the Kowloon harbourfront. Its windowless egg-shaped dome houses a planetarium,
-  Omnimax theatre and space exhibits, and it's closed Tuesdays. Weekends draw
-  the biggest crowds between 12pm and 7pm, so aim for a morning slot right at
-  10am opening.
+quickAnswer: The Hong Kong Space Museum sits on Salisbury Road in Tsim Sha Tsui, right on the Kowloon harbourfront. Its windowless egg-shaped dome houses a planetarium, Omnimax theatre and space exhibits, and it's closed on Tuesdays except public holidays. Weekends draw the biggest crowds between 12pm and 7pm, so aim for a morning slot right at 10am opening.
 faq:
   - q: Where is the Hong Kong Space Museum?
-    a: >-
-      On Salisbury Road in Tsim Sha Tsui, Kowloon. It sits right on the
-      harbourfront next to the Hong Kong Cultural Centre.
+    a: On Salisbury Road in Tsim Sha Tsui, Kowloon. It sits right on the harbourfront next to the Hong Kong Cultural Centre.
   - q: What are the opening hours?
-    a: >-
-      1pm–9pm Monday, Wednesday, Thursday and Friday; 10am–9pm Saturday and
-      Sunday; closed all day Tuesday.
+    a: The museum opens from 1pm to 9pm on Monday and Wednesday to Friday, and from 10am to 9pm on weekends and public holidays. It closes on Tuesdays except public holidays and on the first two days of Chinese New Year. It closes at 5pm on Christmas Eve and Chinese New Year's Eve.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Weekends get busiest from 12pm to 7pm, so arrive right at the 10am
-      Saturday or Sunday opening, or visit on a quieter weekday afternoon.
+    a: Weekends get busiest from 12pm to 7pm, so arrive right at the 10am Saturday or Sunday opening, or visit on a quieter afternoon on Monday or Wednesday to Friday.
   - q: How long should I plan for a visit?
-    a: >-
-      About 1.5 to 2 hours covers both exhibition halls and one Sky Show
-      planetarium screening.
+    a: About 1.5 to 2 hours covers both exhibition halls and one Sky Show planetarium screening. Children under three cannot enter the Space Theatre.
   - q: How do I get there by public transport?
-    a: >-
-      Take the MTR to Tsim Sha Tsui station and use exit E or J, following signs
-      to the Cultural Centre; alternatively, the Star Ferry from Central lands
-      within walking distance.
+    a: Use Exit E at Tsim Sha Tsui Station or Exit J3 at East Tsim Sha Tsui Station, following signs to the Cultural Centre. Alternatively, the Star Ferry from Central lands within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-31'
 ---
 ## Finding the egg on the harbourfront
 
@@ -97,37 +81,38 @@ You won't mistake the building. It's a windowless, pale dome wedged between the 
 
 The museum sits right on the Kowloon waterfront. That's good news: it means you can pair a visit with the harbour promenade and the Avenue of Stars without any extra travel.
 
-The dome shape isn't decorative flourish. It's structural logic, wrapping tightly around the planetarium's projection sphere so the theatre inside needs no interior support columns.
+The dome shape isn't a decorative flourish. It's structural logic, wrapping tightly around the planetarium's projection sphere so the theatre inside needs no interior support columns.
 
-## What's inside the dome
+## What's inside the museum
 
-The museum splits into two halls connected by the central Sky Show theatre. One side covers the Space Science Hall, with exhibits on rockets, satellites and the mechanics of spaceflight pitched at a general audience rather than specialists.
+The Space Theatre and the Hall of the Cosmos sit beneath the dome in the east wing. The west wing houses the Hall of Space Exploration, with exhibits on rockets, satellites and the mechanics of spaceflight pitched at a general audience rather than specialists.
 
-The other half, the Hall of Astronomy, walks through telescopes, the solar system and how astronomers have mapped the sky across centuries. Interactive stations let you handle models and try simple experiments rather than just read wall text.
+The Hall of the Cosmos walks through telescopes, the solar system and how astronomers have mapped the sky across centuries. Interactive stations let you handle models and try simple experiments rather than just read wall text.
 
-The real draw is the Sky Show: a planetarium and Omnimax program screened onto the dome's interior surface. Shows run on a schedule through the day, often mixing astronomy documentaries with occasional feature-format films, so check the day's programme board when you arrive since showtimes and titles rotate.
+The real draw is the Sky Show, a planetarium and Omnimax programme screened onto the dome's interior surface. Children under three cannot enter the Space Theatre. Shows run on a schedule through the day, often mixing astronomy documentaries with occasional feature-format films, so check the day's programme board when you arrive since showtimes and titles rotate.
 
 ## Working around the opening hours
 
 The museum keeps a specific rhythm worth knowing before you plan your day:
 
-- Monday, Wednesday, Thursday, Friday: 1:00pm–9:00pm
-- Saturday and Sunday: 10:00am–9:00pm
-- Tuesday: closed all day
+- Monday and Wednesday to Friday from 1pm to 9pm
+- Weekends and public holidays from 10am to 9pm
+- Closed on Tuesdays except public holidays and on the first two days of Chinese New Year
+- Closing at 5pm on Christmas Eve and Chinese New Year's Eve
 
-Because weekday hours start at 1pm, this isn't a morning stop except on weekends. If you're touring Tsim Sha Tsui in the morning, save the museum for early afternoon on weekdays, or make it your first stop at 10am on a Saturday or Sunday.
+Because regular weekday hours start at 1pm, this is a morning stop only on weekends and public holidays. If you're touring Tsim Sha Tsui in the morning, save the museum for early afternoon on Monday or Wednesday to Friday, or make it your first stop at 10am on a weekend or public holiday.
 
 ## Beating the weekend crush
 
 This is one of Kowloon's most visited museums, and it draws heavy weekend traffic rather than staying under the radar. Saturdays and Sundays tend to get busiest around midday into the early afternoon.
 
-Arriving right at the 10am weekend opening is your best move: you'll beat the tour groups and family crowds that build through midday. If you can only come on a weekday, the 1pm opening naturally spreads out the crowd since there's no early rush.
+Arriving right at the 10am weekend opening is your best move: you'll beat the tour groups and family crowds that build through midday. On Monday and Wednesday to Friday outside public holidays, the 1pm opening naturally spreads out the crowd since there's no early rush.
 
 Sky Show tickets are sold separately from general admission and can sell out for popular time slots, especially on weekend afternoons. Buying your Sky Show ticket as soon as you arrive, even before browsing the exhibit halls, avoids missing your preferred showtime.
 
 ## Getting there and paying your way
 
-The museum sits a short walk from Tsim Sha Tsui MTR station, then following signs toward the Cultural Centre and Star Ferry pier. If you're coming from Hong Kong Island, the Star Ferry from Central drops you almost at the museum's front steps.
+The museum sits a short walk from Exit E at Tsim Sha Tsui MTR Station or Exit J3 at East Tsim Sha Tsui Station. Follow signs towards the Cultural Centre and Star Ferry pier. If you're coming from Hong Kong Island, the Star Ferry from Central drops you almost at the museum's front steps.
 
 Admission and Sky Show tickets are typically bought at the counter or via the museum's ticketing machines, with both cash and card accepted. Prices are modest by museum standards, but confirm current rates before you go since they do get revised.
 

@@ -1,9 +1,6 @@
 ---
 title: 'Shinjuku Golden-Gai: Tokyo Travel Guide (4.3★)'
-description: >-
-  Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 200
-  tiny bars just northeast of Kabukicho in Tokyo's Shinjuku district. 4.3★
-  (13,447 reviews). What visitors say, hours, and tips.
+description: Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 280 tiny bars in Kabukicho in Tokyo's Shinjuku district. 4.3★ (13,447 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Tokyo
 category: hidden-gem
@@ -76,65 +73,44 @@ place:
 tags:
   - tokyo
   - old quarter
-quickAnswer: >-
-  Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 200
-  tiny bars just northeast of Kabukicho in Tokyo's Shinjuku district. It's open
-  around the clock, but the bars themselves keep their own hours, mostly evening
-  into the small hours, and the district is calmest on weekdays between 7am and
-  3pm. Go after 11pm on a weekend and you'll be shoulder to shoulder in a
-  corridor barely wide enough for two people.
+quickAnswer: Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 280 tiny bars in Kabukicho in Tokyo's Shinjuku district. It's open around the clock, but the bars themselves keep their own hours, mostly evening into the small hours, and the district is calmest on weekdays between 7am and 3pm. Go after 11pm on a weekend and you'll be shoulder to shoulder in a corridor barely wide enough for two people.
 faq:
   - q: How do I get to Shinjuku Golden-Gai?
-    a: >-
-      Walk from Shinjuku Station's east exit toward Kabukicho, or use Seibu
-      Shinjuku Station, which is even closer. The alleys sit at the northeast
-      edge of Kabukicho, near Hanazono Shrine.
+    a: Walk from Shinjuku Station's east exit toward Kabukicho, or use Seibu Shinjuku Station, which is even closer. The alleys are in Kabukicho 1-chome, near Hanazono Shrine.
   - q: When is Golden-Gai least crowded?
-    a: >-
-      Weekdays between 7am and 3pm, or weekend mornings before 2pm, are quietest
-      since most bars haven't opened yet. Avoid weekend evenings between 7pm and
-      11pm, when the alleys are at their busiest.
+    a: Weekdays between 7am and 3pm, or weekend mornings before 2pm, are quietest since most bars haven't opened yet. Avoid weekend evenings between 7pm and 11pm, when the alleys are at their busiest.
   - q: Do I need to speak Japanese to get into a bar?
-    a: >-
-      Not always. Some bars post English signs welcoming visitors; if there's no
-      English signage at the door, it's often a sign the owner isn't expecting
-      non-Japanese-speaking walk-ins that night.
+    a: Not always. Some bars are for members only. Others post English signs welcoming visitors, and if there's no English signage at the door, it's often a sign the owner isn't expecting non-Japanese-speaking walk-ins that night.
   - q: How long should I spend at Golden-Gai?
-    a: >-
-      An hour or two is enough to walk the six alleys and settle into one bar.
-      Most visitors pick a single spot for the evening rather than hopping
-      between bars, since seating is limited to a handful of stools each.
+    a: An hour or two is enough to walk the six alleys and settle into one bar. Most visitors pick a single spot for the evening rather than hopping between bars, since seating is limited to a handful of stools each.
   - q: What's nearby if Golden-Gai is full?
-    a: >-
-      Omoide Yokocho, another postwar alley cluster known for yakitori, is on
-      the opposite side of Shinjuku Station. Hanazono Shrine is a short walk
-      east of Golden-Gai.
+    a: Omoide Yokocho, another postwar alley cluster known for yakitori, is on the opposite side of Shinjuku Station. Hanazono Shrine is a short walk east of Golden-Gai.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
-Six alleys, maybe two hundred bars, most of them fitting five or six people if everyone breathes in. That's Golden-Gai in one sentence, and it's the reason the district feels like nowhere else in Shinjuku.
+Six alleys, roughly 280 bars, most of them fitting five or six people if everyone breathes in. That's Golden-Gai in one sentence, and it's the reason the district feels like nowhere else in Shinjuku.
 
 ## What the alleys actually look like
 
 The buildings are two-storey, timber-framed, thrown up in the postwar decades and never rebuilt into anything bigger. Walk the lanes and you're reading a wall of hand-painted signs, most in Japanese only, stacked in narrow doorways with steep stairs to second-floor rooms.
 
-Each bar has its own theme, owner and regulars: one might be devoted to 1980s Japanese rock, another to a single mama-san's decades of collected vinyl. There's no unifying decor because there's no single owner behind Golden-Gai; it's roughly 200 independent, often one-person operations.
+Each bar has its own theme, owner and regulars: one might be devoted to 1980s Japanese rock, another to a single mama-san's decades of collected vinyl. There's no unifying decor because there's no single owner behind Golden-Gai. It's roughly 280 independent, often one-person operations.
 
 ## Finding it from Kabukicho
 
-Golden-Gai sits at the northeast edge of Kabukicho, a short walk from Shinjuku Station's east exit. Seibu Shinjuku Station is even closer, just a few minutes on foot.
+Golden-Gai sits in Kabukicho 1-chome, a short walk from Shinjuku Station's east exit. Seibu Shinjuku Station is even closer, just a few minutes on foot.
 
 Look for the gap between Kabukicho's neon towers and the quieter Hanazono Shrine grounds; the alleys are tucked into that seam, easy to miss if you're not looking for a low, dim row of doorways.
 
 ## When to go
 
-The district itself never closes, since it's a public street grid, not a single venue. But the bars run their own clocks, typically opening in the evening and running late.
+The district itself never closes, though some of the lanes are private roads. But the bars run their own clocks, typically opening in the evening and running late.
 
 Weekends between 7pm and 11pm are the busiest window by far; expect shoulder-to-shoulder alleys and queues outside the smaller bars. If you want to actually see the architecture and read the signage without a crowd, come on a weekday between 7am and 3pm, or a weekend morning before 2pm, when most shutters are down and the lanes are nearly empty.
 
-That daytime quiet is also the best time for photos: the paper lanterns and hand-painted signs without a wall of shoulders in front of them.
+You need permission to take photos in Golden-Gai, even in daylight when you can see the paper lanterns and hand-painted signs without a wall of shoulders in front of them.
 
 ## Picking a bar without wasting your night
 

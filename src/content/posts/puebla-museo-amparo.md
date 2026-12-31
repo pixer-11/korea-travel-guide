@@ -92,12 +92,12 @@ faq:
       del Rosario at the Templo de Santo Domingo is just north of the square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-31'
 ---
 
-## Two colonial houses, one long walk through time
+## A former hospital and historic houses, one long walk through time
 
-From Calle 2 Sur, Museo Amparo looks like the rest of the street. You see a colonial façade, a heavy doorway and a few stone steps. Inside, the old courtyards open into crisp white galleries joined by glass and steel. These came from a renovation led by architect Enrique Norten's firm, finished in 2013.
+From Calle 2 Sur, Museo Amparo looks like the rest of the street. You see a colonial façade, a heavy doorway and a few stone steps. Inside, the old courtyards open into crisp white galleries joined by glass and steel. These came from a renovation led by architect Enrique Norten's firm. The first stage opened in February 2013 and the third, with renewed pre-Columbian galleries, in April 2015.
 
 The museum opened in 1991. Banker and philanthropist Manuel Espinosa Yglesias founded it in memory of his wife, Amparo Rugarcía de Espinosa. That name is the one on the door. The collection is large, with over 3,500 pieces, and it is laid out so you can walk it from beginning to end.
 

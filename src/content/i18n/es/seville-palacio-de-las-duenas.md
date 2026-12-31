@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seville-palacio-de-las-duenas
-srcHash: '79b94bb3d90d'
+srcHash: 'ac350c1f7d52'
 title: 'Palacio de las Dueñas: guía de viaje de Sevilla (4,4★)'
-description: 'El Palacio de las Dueñas es un palacio de propiedad privada del siglo XV situado en el Casco Antiguo de Sevilla, aún habitado en parte por la familia Alba, y abre todos los días de 10:00 a 19:00. 4,4★ (12.131 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Palacio de las Dueñas es un palacio de propiedad privada del siglo XV situado en el Casco Antiguo de Sevilla, aún habitado en parte por la familia Alba, y abre todos los días de 10:00 a 19:00. Es un lugar realmente popular, así que los fines de semana se llena entre las 11:00 y las 18:00; entre semana, el momento más tranquilo es la última hora antes del cierre, de 18:00 a 19:00. Conviene reservar entre 60 y 90 minutos para recorrer los patios, la capilla y las salas vinculadas al poeta Antonio Machado.
+description: 'El Palacio de las Dueñas es un palacio de propiedad privada del siglo XV situado en el Casco Antiguo de Sevilla, aún habitado en parte por la familia Alba, y abre a las 10:00. 4,4★ (12.131 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Palacio de las Dueñas es un palacio de propiedad privada del siglo XV situado en el Casco Antiguo de Sevilla, aún habitado en parte por la familia Alba, y abre a las 10:00. Cierra a las 19:00 de abril a septiembre y a las 18:00 de octubre a marzo, con el último acceso 45 minutos antes del cierre. Es un lugar realmente popular, así que los fines de semana se llena entre las 11:00 y las 18:00. Para una visita más tranquila entre semana, de abril a septiembre conviene llegar a las 18:00. Conviene reservar entre 60 y 90 minutos para recorrer los patios, la capilla y las salas vinculadas al poeta Antonio Machado.
 faq:
   - q: ¿Cuál es el horario del Palacio de las Dueñas?
-    a: Abre todos los días, incluidos los fines de semana, de 10:00 a 19:00, sin cierre al mediodía.
+    a: Abre de 10:00 a 19:00 de abril a septiembre y de 10:00 a 18:00 de octubre a marzo, sin cierre al mediodía. El último acceso es a las 18:15 y a las 17:15, respectivamente. El palacio cierra el 1 y el 6 de enero y el 25 de diciembre.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: Entre semana, de 18:00 a 19:00, justo antes del cierre, es cuando hay menos gente. Los fines de semana se llena entre las 11:00 y las 18:00, así que conviene ir justo a la apertura si se visita en sábado o domingo.
+    a: De abril a septiembre, el momento más tranquilo es la última hora antes del cierre entre semana, así que conviene llegar a las 18:00, antes del último acceso a las 18:15. Los fines de semana se llena entre las 11:00 y las 18:00, así que conviene ir justo a la apertura si se visita en sábado o domingo.
   - q: ¿Cuánto tiempo hay que dedicar al Palacio de las Dueñas?
-    a: La mayoría de los visitantes tarda entre 60 y 90 minutos, incluyendo la audioguía incluida en la entrada, que abarca los patios, la capilla y la sala de Antonio Machado.
+    a: La mayoría de los visitantes tarda entre 60 y 90 minutos en hacer el recorrido con la audioguía incluida en la entrada, que abarca los patios, la capilla y la sala de Antonio Machado.
   - q: ¿Hay aparcamiento cerca del palacio?
     a: No cuenta con aparcamiento propio; se encuentra en el casco antiguo peatonal de Sevilla, así que lo recomendable es llegar a pie o en taxi hasta el borde del centro histórico.
   - q: ¿Qué hay cerca para combinar la visita con otros lugares de interés?
@@ -39,9 +39,9 @@ El vínculo con Machado importa aquí más que en casi cualquier otro palacio de
 
 El palacio se encuentra en el Casco Antiguo de Sevilla, en la calle Dueñas, a poca distancia a pie hacia el noreste de la catedral y de la Plaza del Salvador, por lo que resulta fácil combinarlo con un paseo por el barrio de la Alfalfa. No dispone de aparcamiento propio; como el centro histórico es en gran parte peatonal, la mayoría de los visitantes llega caminando desde un hotel cercano o en taxi hasta el borde del casco antiguo.
 
-Abre todos los días de la semana, de 10:00 a 19:00, sin cierre al mediodía. Al tratarse de un monumento muy visitado y no de un rincón tranquilo, los fines de semana se llena entre las 11:00 y las 18:00; si se va en sábado o domingo, conviene llegar justo a las 10:00 o esperar hasta última hora de la tarde. Entre semana, la hora más tranquila es de 18:00 a 19:00, justo antes del cierre, que además coincide con una luz más suave en el patio.
+Abre de 10:00 a 19:00 de abril a septiembre y de 10:00 a 18:00 de octubre a marzo, sin cierre al mediodía. El último acceso es 45 minutos antes del cierre. El palacio permanece cerrado el 1 y el 6 de enero y el 25 de diciembre, y cierra a las 15:00 el 5 de enero y el 24 y el 31 de diciembre. Al tratarse de un monumento muy visitado y no de un rincón tranquilo, los fines de semana se llena entre las 11:00 y las 18:00; si se va en sábado o domingo, conviene llegar justo a las 10:00 o esperar hasta última hora de la tarde. De abril a septiembre, conviene llegar a las 18:00 entre semana para disfrutar de la hora más tranquila antes del cierre, que también es un buen momento para apreciar la luz más suave del patio.
 
-Conviene calcular entre 60 y 90 minutos. Es un recorrido compacto en comparación con el Alcázar, así que no exige medio día, aunque la audioguía premia a quien recorre el circuito con calma en lugar de apresurarse.
+Las entradas gratuitas para los lunes por la tarde, disponibles los lunes no festivos, deben reservarse online con antelación. Los menores de 14 años deben ir acompañados de un adulto. Conviene calcular entre 60 y 90 minutos. Es un recorrido compacto en comparación con el Alcázar, así que no exige medio día, aunque la audioguía premia a quien recorre el circuito con calma en lugar de apresurarse.
 
 ## Cómo leer el patio como lo hace la familia
 

@@ -49,7 +49,7 @@ faq:
     a: It's dry season. Afternoons usually reach about 32°C (90°F), while the arena itself is strongly air-conditioned.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## One night at IMPACT Arena
@@ -60,7 +60,7 @@ Expect the catalogue a stadium-pop band has built over two decades. That runs fr
 
 ## Tickets only on ticketmaster.co.th
 
-Live Nation Tero is the promoter, and its page for the show on livenationtero.co.th links to the sale. The tickets themselves are sold only on ticketmaster.co.th, where you need an account. You get an e-ticket for the gate. No paper tickets are issued, and ThaiTicketMajor outlets don't carry this show.
+Live Nation Tero is the promoter, and its page for the show on livenationtero.co.th links to the sale. The tickets themselves are sold only on ticketmaster.co.th, where you need an account. Entry is with a live mobile ticket shown at the gate. Ticket transfers close at 11:59pm on February 8, 2027. No paper tickets are issued, and ThaiTicketMajor outlets don't carry this show.
 
 Tickets bought through anyone else carry the usual resale risk. Thai arenas scan tickets at the gate, and a duplicated code only lets in whoever reaches the turnstile first.
 
@@ -79,7 +79,7 @@ The routine at IMPACT is predictable, and knowing it saves time.
 - **Food before doors:** most concertgoers eat at the food courts and stalls around the complex. Vendors line the walkways on big show nights.
 - **Paying:** Thai stalls and Grab drivers mostly take PromptPay QR or cash. Some small vendors don't take foreign cards at all.
 - **Merch:** the official merchandise tables usually have the longest queues before the show. After the encore they thin out quickly.
-- **Phones and ID:** e-tickets are usually shown on a phone at the gate. Some zones also ask for photo ID matching the booking name.
+- **Phones and ID:** entry is with a live mobile ticket on a phone, and screenshots are not accepted. Some zones also ask for photo ID matching the booking name.
 - **The ride home:** taxi and Grab queues after an arena show can take an hour. Many fans walk to a hotel lobby or a quieter road on the edge of the complex before calling a car.
 
 Thai crowds are good-natured and they sing along. Phone torches go up for the ballads. Shoving at the barrier is rare, and security moves people out through set exits in a calm, orderly way.

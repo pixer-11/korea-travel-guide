@@ -26,16 +26,16 @@ gallery: []
 tags:
   - sydney
   - event
-quickAnswer: KATSEYE Sydney is two arena dates, February 28 and March 1, 2027, at Afterpay Arena in Sydney, Australia. Both nights are stops on the girl group's world tour. Tickets and venue details come through the arena and the tour's official channels, which also publish the show times.
+quickAnswer: KATSEYE Sydney is two arena dates, February 28 and March 1, 2027, at Afterpay Arena in Sydney, Australia. Both nights are stops on the girl group's world tour. Ticketek is the arena's only authorised ticket seller, and both shows are at 8pm.
 faq:
   - q: What are the KATSEYE Sydney dates?
-    a: The dates are February 28 and March 1, 2027, a Sunday and a Monday, both at Afterpay Arena as part of KATSEYE's world tour.
+    a: The dates are February 28 and March 1, 2027, a Sunday and a Monday, both at Afterpay Arena as part of KATSEYE's world tour. Both shows are at 8pm.
   - q: Where are tickets sold?
-    a: Tickets and show times come through the venue and the tour's official channels. Tickets are typically mobile and linked to the buyer's account, so unofficial resale carries a real risk.
+    a: Ticketek is the only authorised ticket seller for Afterpay Arena. Anyone aged 15 or under must come with an adult. Tickets are typically mobile and linked to the buyer's account, so unofficial resale carries a real risk.
   - q: How do people get to the show?
     a: Most fans use Sydney's public transport. Trains, buses and light rail all accept contactless cards and phones via Opal, so you tap on and tap off. Extra services usually run after large events.
   - q: What should I bring?
-    a: Fans usually bring a phone with the ticket loaded, a small bag that meets the venue's size rules, a lightstick and, in late-summer heat, a refillable water bottle where it's permitted.
+    a: Fans usually bring a phone with the ticket loaded, a bag no larger than 30 × 20 cm, a lightstick and, in late-summer heat, a refillable water bottle where it's permitted. Backpacks of any size are banned.
   - q: Which night suits travellers best?
     a: Interstate and overseas fans often choose the Sunday, February 28, so they can travel home on Monday. The March 1 show falls on a weeknight.
 aiGenerated: true
@@ -45,6 +45,7 @@ eventOffers:
 eventOrganizer:
   name: Live Nation Australia
   url: https://www.livenation.com.au/katseye-tickets-adp1609340
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights at Afterpay Arena
@@ -67,13 +68,14 @@ The tour does not publish a setlist in advance. Fans usually expect the choreogr
 
 ## Tickets and getting in
 
-The venue and the official tour channels publish tickets and show times. Resale outside the official platform carries the usual risk of invalid or duplicate tickets. Australian ticketing typically uses mobile tickets in an app, linked to the buyer's account.
+Ticketek is the arena's only authorised ticket seller. Both shows are at 8pm. Anyone aged 15 or under must come with an adult. Resale outside the official platform carries the usual risk of invalid or duplicate tickets. Australian ticketing typically uses mobile tickets in an app, linked to the buyer's account.
 
 Arena shows in Sydney follow a familiar pattern:
 
 - Doors open well before the first act, and merch lines form at that point
-- Bag size rules apply at the gate, and large bags are often turned away
+- Backpacks of any size and bags larger than 30 × 20 cm are banned
 - Floor sections and seated tiers have separate entry points
+- Once you leave the arena, you cannot get back in
 
 For transport, Sydney trains, buses and light rail all take contactless cards and phones through the Opal system. You tap on and tap off. After big events, extra services usually run, and platform queues build within minutes of the encore.
 

@@ -1,50 +1,51 @@
 ---
 lang: es
 slug: seville-seville-marathon-zurich-maraton-de-sevilla
-srcHash: '1bf34f335a6e'
+srcHash: '8325bda349c3'
 title: 'Maratón de Sevilla (Zurich Maratón de Sevilla): fechas, inscripción y recorrido (Sevilla)'
 description: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30 en la avenida de María Luisa y la meta está en el paseo de las Delicias.
-quickAnswer: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30 en la avenida de María Luisa y la meta está en el paseo de las Delicias. Los 20.000 dorsales se agotaron en abril de 2026, de modo que ya solo queda la lista de espera. En zurichmaratonsevilla.es están la inscripción, la lista de espera y la información de la carrera.
+quickAnswer: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30 en la avenida de María Luisa y la meta está en el paseo de las Delicias. La salida de los participantes en silla de ruedas es a las 8:29, un minuto antes de la salida general. La información de la carrera está en zurichmaratonsevilla.es.
 faq:
   - q: ¿Cuándo es el Maratón de Sevilla de 2027?
-    a: El XLII Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027, con salida a las 8:30am.
+    a: El XLII Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida de los participantes en silla de ruedas es a las 8:29am y la general, a las 8:30am. El cierre de meta es a las 3pm.
   - q: ¿Dónde están la salida y la meta del Maratón de Sevilla?
     a: La salida está en la avenida de María Luisa y la meta en el paseo de las Delicias, a la altura de la glorieta de Buenos Aires. Entre las estaciones cercanas de la línea 1 están Prado de San Sebastián y Puerta Jerez.
-  - q: ¿Todavía es posible conseguir dorsal para la edición de 2027?
-    a: En abril de 2026 ya se habían adjudicado los 20.000 dorsales de 2027. La única vía que queda es la lista de espera de la web oficial, zurichmaratonsevilla.es.
+  - q: ¿Quién puede participar y dónde recojo el dorsal?
+    a: Solo pueden participar mayores de edad. La recogida de dorsales es en FIBES los días 19 y 20 de febrero, de 10am a 8pm, con el justificante de inscripción y un documento oficial de identidad. No se entregan dorsales el día de la carrera.
   - q: ¿Quién organiza el Maratón de Sevilla?
     a: Lo organiza el Instituto Municipal de Deportes del Ayuntamiento de Sevilla junto con Sport Life Ibérica. El reglamento y la información de la carrera están en zurichmaratonsevilla.es.
   - q: ¿Es el Maratón de Sevilla una buena carrera para hacer marca personal?
     a: Sí. Tiene fama de ser uno de los maratones urbanos más llanos de Europa, y las mañanas de febrero en Sevilla suelen ser frescas y secas. Esa combinación explica que los corredores que buscan tiempos rápidos agoten las plazas tan pronto.
 ---
 
-## La avenida de María Luisa a las 8:30
+## De la avenida de María Luisa al paseo de las Delicias
 
 Al sur del centro de Sevilla se extiende el Paseo de las Delicias, una larga avenida arbolada con el Guadalquivir a un lado y los jardines del Parque de María Luisa al otro. Cualquier otro domingo, por ella solo circulan autobuses y ciclistas a la orilla del río.
 
-Los 20.000 corredores del XLII Zurich Maratón de Sevilla saldrán de la avenida de María Luisa a las 8:30 del domingo 21 de febrero de 2027 y cruzarán la meta en el paseo de las Delicias. A finales de febrero, a esa hora hace poco que ha amanecido, así que el pelotón arranca con el fresco de la mañana.
+El XLII Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027, con salida en la avenida de María Luisa a las 8:29 para los participantes en silla de ruedas y a las 8:30 para el resto del pelotón. La meta para ambos grupos está aquí, en el paseo de las Delicias. A finales de febrero, a esa hora hace poco que ha amanecido, así que el pelotón arranca con el fresco de la mañana.
 
 ## La edición de 2027, en resumen
 
 Estos son los datos esenciales de la carrera de este año:
 
 - **Fecha:** domingo 21 de febrero de 2027
-- **Hora de salida:** 8:30am
+- **Horas de salida:** 8:29am para los participantes en silla de ruedas y 8:30am para el resto del pelotón
+- **Cierre de meta:** 3pm
 - **Salida y meta:** de la avenida de María Luisa al paseo de las Delicias, Sevilla
 - **Edición:** la 42.ª (XLII)
 - **Participación:** 20.000 dorsales
 - **Organización:** Instituto Municipal de Deportes del Ayuntamiento de Sevilla, junto con Sport Life Ibérica
 - **Web oficial:** zurichmaratonsevilla.es
 
-Detrás de la carrera no hay un promotor privado, sino el propio ayuntamiento, y eso explica que buena parte de la ciudad quede a su disposición durante la mañana. En zurichmaratonsevilla.es están el reglamento oficial, los detalles de la inscripción y la información de la semana de la prueba.
+El Instituto Municipal de Deportes del Ayuntamiento de Sevilla organiza la carrera junto con Sport Life Ibérica, y eso explica que buena parte de la ciudad quede a su disposición durante la mañana. En zurichmaratonsevilla.es están el reglamento oficial, los detalles de la inscripción y la información de la semana de la prueba.
 
-## Veinte mil dorsales agotados en abril
+## Inscripción y recogida de dorsales
 
-Pocos maratones en España llenan su cupo tan deprisa como el de Sevilla. En abril de 2026, diez meses antes de la salida, ya se habían adjudicado los 20.000 dorsales de 2027. A partir de entonces, solo quedaba la lista de espera de la web oficial.
+Pocos maratones en España llenan su cupo tan deprisa como el de Sevilla. Solo pueden inscribirse mayores de edad. La organización abrió una lista de espera para cubrir las plazas que quedaran libres por cancelaciones.
 
 Los corredores extranjeros que quieren correr en Sevilla suelen plantearse la carrera con un año de antelación: se apuntan poco después de la edición anterior y organizan los vuelos y el alojamiento en función de ella. Los hoteles del centro y de la ribera se llenan rápidamente el fin de semana del maratón.
 
-Quien no tenga dorsal solo cuenta con la lista de espera. Tanto los cambios de titularidad como las listas se gestionan en la web del organizador, no en grupos de reventa.
+La recogida de dorsales es en FIBES el viernes 19 y el sábado 20 de febrero, de 10am a 8pm, con el justificante de inscripción y un documento oficial de identidad. Para recoger el dorsal en nombre de otra persona se necesitan el justificante de inscripción de esa persona, una copia de su documento de identidad y una autorización firmada por ella. No se entregan dorsales el día de la carrera.
 
 ## Llano como la orilla del río: por qué aquí se buscan marcas personales
 

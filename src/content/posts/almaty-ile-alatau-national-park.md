@@ -69,7 +69,7 @@ faq:
     a: No. The lake supplies Almaty's drinking water, so swimming is banned, and you may not go near the shore or the dam either. You look at it from the viewpoints above.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Where Almaty's streets give out
@@ -104,7 +104,7 @@ The lake supplies Almaty's drinking water, so swimming is banned and you may not
 
 Every gorge has a ranger checkpoint at the park boundary. That's where you pay the ecological fee. The current rate is posted at the booth and on the park's official site. Keep your passport on you while you're in the park.
 
-Most people get there by ride-hailing taxi, with Yandex Go the usual app in Almaty, or on a tour minibus from the centre. Drivers know the gorge names better than any street address, so don't give them the park office on Abay Street. For the lake, say "BAO", short for Bolshoe Almatinskoe Ozero, and expect to be dropped at the barrier. Before you book a tour to the lake, ask how far its vehicle goes and how much of the way you walk.
+Most people get there by ride-hailing taxi, with Yandex Go the usual app in Almaty, or on a tour minibus from the centre. Drivers know the gorge names better than any street address, so don't give them the park office address at 1 Sanzhar Zhandosov Street. For the lake, say "BAO", short for Bolshoe Almatinskoe Ozero, and expect to be dropped at the barrier. Before you book a tour to the lake, ask how far its vehicle goes and how much of the way you walk.
 
 Getting a car back down is the hard part. Agree a waiting time with your driver, or book the return before you lose signal. On the trails, the expectations are simple:
 

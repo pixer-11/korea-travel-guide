@@ -26,30 +26,30 @@ gallery: []
 tags:
   - hong kong
   - event
-quickAnswer: The World Grand Prix (Snooker) 2027 dates are February 21–27, 2027, and the venue is Kai Tak Arena in Kai Tak, Kowloon, Hong Kong. World Snooker Tour publishes the daily schedule and ticket links on worldsnooker.com.
+quickAnswer: The World Grand Prix (Snooker) 2027 dates are February 21–27, 2027, and the venue is Kai Tak Arena in Kai Tak, Kowloon, Hong Kong. World Snooker Tour publishes the daily schedule and ticket links on wst.tv.
 faq:
   - q: When is the 2027 World Grand Prix in Hong Kong?
-    a: The dates are February 21–27, 2027, a week later than the event's original slot. World Snooker Tour publishes the session-by-session schedule on worldsnooker.com.
+    a: The dates are February 21–27, 2027, five days later than the original start date. World Snooker Tour publishes the session-by-session schedule on wst.tv.
   - q: Where is Kai Tak Arena and which MTR station is closest?
     a: Kai Tak Arena is part of Kai Tak Sports Park in Kowloon, on the old airport site. Kai Tak and Sung Wong Toi stations, both on the Tuen Ma Line, are the nearest stops.
   - q: Where are tickets sold?
-    a: World Snooker Tour, the organiser, publishes ticket links and session details on worldsnooker.com. Prices are posted there too.
+    a: World Snooker Tour, the organiser, publishes ticket links and session details on wst.tv.
   - q: Who plays in the World Grand Prix?
-    a: The field is drawn from the top of the one-year ranking list, so it rewards players in recent form. The draw is published by World Snooker Tour on worldsnooker.com.
+    a: The field is drawn from the top of the one-year ranking list, so it rewards players in recent form. The draw is published by World Snooker Tour on wst.tv.
   - q: What is there to do near the venue between sessions?
     a: Kowloon City's restaurant streets and Kowloon Walled City Park are close by. Kai Tak Runway Park and the Cruise Terminal sit at the end of the old runway, with views across Victoria Harbour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Seven days of snooker at Kai Tak
 
-The dates are February 21–27, 2027. The venue for all seven days is Kai Tak Arena, part of the Kai Tak Sports Park complex on the old airport site in Kowloon. These dates are a week later than the event's original slot.
+The dates are February 21–27, 2027. The venue for all seven days is Kai Tak Arena, part of the Kai Tak Sports Park complex on the old airport site in Kowloon. The tournament starts five days later than originally planned.
 
 The World Grand Prix is a ranking event on the World Snooker Tour. It belongs to the Players Series, alongside the Players Championship and the Tour Championship. Entry depends on form: the field is drawn from the top of the one-year ranking list, not the long-term standings. Expect a draw packed with players who have won recently, and no qualifiers or wildcards.
 
-World Snooker Tour publishes the session times, the draw and ticket links on worldsnooker.com. Early-round days usually split into afternoon and evening sessions. The final day decides the title.
+World Snooker Tour publishes the session times, the draw and ticket links on wst.tv. Early-round days usually split into afternoon and evening sessions. The final day decides the title.
 
 ## Reaching Kai Tak Arena
 

@@ -1,6 +1,6 @@
 ---
 title: 'Alejandro Sanz en Lima: Dates, Tickets & Venue (Lima)'
-description: Alejandro Sanz en Lima is the Spanish singer's concert at Estadio San Marcos on Saturday, February 13, 2027, the closing Peru date of his '¿Y Ahora Qué +?
+description: Alejandro Sanz en Lima is the Spanish singer's concert at Estadio San Marcos on Saturday, February 13, 2027, a Peru date on his '¿Y Ahora Qué +?
 country: Peru
 region: Lima
 category: event
@@ -34,10 +34,10 @@ gallery:
 tags:
   - lima
   - event
-quickAnswer: Alejandro Sanz en Lima is the Spanish singer's concert at Estadio San Marcos on Saturday, February 13, 2027, the closing Peru date of his '¿Y Ahora Qué +?' tour. Tickets and seating sections are published on teleticket.com.pe. The stadium sits in Lima's Ciudad Universitaria, so most fans come by taxi or app ride, and Saturday traffic across the city is typically heavy.
+quickAnswer: Alejandro Sanz en Lima is the Spanish singer's concert at Estadio San Marcos on Saturday, February 13, 2027, a Peru date on his '¿Y Ahora Qué +?' tour. Tickets and seating sections are published on teleticket.com.pe. The stadium sits in Lima's Ciudad Universitaria, so most fans come by taxi or app ride, and Saturday traffic across the city is typically heavy.
 faq:
   - q: When and where is Alejandro Sanz in Lima?
-    a: The date is Saturday, February 13, 2027, and the venue is Estadio San Marcos, on the Universidad Nacional Mayor de San Marcos campus between Avenida Venezuela and Avenida Universitaria. It is the closing Peru show of his '¿Y Ahora Qué +?' tour.
+    a: The date is Saturday, February 13, 2027, and the venue is Estadio San Marcos, on the Universidad Nacional Mayor de San Marcos campus between Avenida Venezuela and Avenida Universitaria. It is one of the Peru shows on his '¿Y Ahora Qué +?' tour.
   - q: Where are tickets sold?
     a: Tickets and the seating zone map are published on teleticket.com.pe, in its music section. Teleticket has also long sold tickets at counters inside Wong and Metro supermarkets. Fans in Lima warn against unofficial resale on social media.
   - q: How do people get to Estadio San Marcos from Miraflores?
@@ -48,14 +48,14 @@ faq:
     a: Pueblo Libre, a short ride away, has the Antigua Taberna Queirolo, known for pisco and butifarra sandwiches. The Plaza San Miguel mall on Avenida La Marina has a food court and chain restaurants closer to the venue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One Saturday, one stadium
 
 Some concerts are about the new record. This one is about forty thousand people who know every word of "Corazón partío".
 
-The date is Saturday, February 13, 2027, and the venue is Estadio San Marcos in Lima. The night is the closing show of Alejandro Sanz's '¿Y Ahora Qué +?' tour in Peru. It also falls the evening before Valentine's Day, which says plenty about who fills the stands: couples, groups of friends, and parents who first heard him on cassette.
+The date is Saturday, February 13, 2027, and the venue is Estadio San Marcos in Lima. Alejandro Sanz's '¿Y Ahora Qué +?' tour continues in Arequipa on February 17, 2027. The Lima concert falls on the evening before Valentine's Day, which says plenty about who fills the stands: couples, groups of friends, and parents who first heard him on cassette.
 
 Sanz is the Madrid-born singer-songwriter behind "Amiga mía", "Y si fuera ella", "Mi soledad y yo" and "La tortura", his duet with Shakira. He has one of the biggest Latin Grammy tallies of any artist. What makes the setlist on the night is his call, and it is not public in advance.
 

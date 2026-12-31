@@ -71,6 +71,7 @@ faq:
     a: "Yes. It is an official vantage point with its own entry arrangements, and the City of Sydney publishes those details each year."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Grass, figs and the Bridge at eye level
@@ -91,13 +92,13 @@ Most people walk up from The Rocks. The park sits at the top of Millers Point, w
 
 ## Picking your hour on the hill
 
-The park is open public parkland at all hours. It is quietest on weekends 7am–9am, when you get the bridge in soft morning light and the benches to yourself. The other calm window is weekends 1pm–3pm.
+The park is normally open at all hours. It is quietest on weekends 7am–9am, when you get the bridge in soft morning light and the benches to yourself. The other calm window is weekends 1pm–3pm.
 
 Avoid weekends 10am–1pm. Picnic groups, photo shoots and walking tours spread across the lawn in those hours.
 
-Sunset is the hill's real draw. The lookout faces west across the harbour, so the sky drops behind Balmain while the bridge lights up to your right. On New Year's Eve the hill becomes an official fireworks vantage point with its own entry arrangements, which the City of Sydney publishes on its site each year.
+Sunset is the hill's real draw. The lookout faces west across the harbour, so the sun drops behind Balmain while the bridge lights up to your right. On New Year's Eve the hill becomes an official fireworks vantage point with its own entry arrangements, which the City of Sydney publishes on its site each year.
 
-Allow 30–45 minutes for the view, or longer if you add the Observatory. The Observatory keeps its own hours and runs ticketed night viewings, and both are posted on its website.
+Allow 30–45 minutes for the view, or longer if you add the Observatory. The Observatory keeps its own hours and runs ticketed night viewings, and both are posted on its website. Standard tours are for ages 12 and over, with separate family tours designed for ages six and over.
 
 ## What regulars do with the lawn
 

@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: cottbus-k-pop-live-die-hits-die-moves-die-show
-srcHash: '19d7a0e8fc4c'
+srcHash: '940262bc3b6a'
 title: 《K-Pop Live! - Die Hits. Die Moves. Die Show.》科特布斯站：日期、门票与场馆
 description: 《K-Pop Live! - Die Hits. Die Moves. Die Show.》科特布斯（Cottbus）站演出信息一览。
-quickAnswer: 《K-Pop Live! - Die Hits. Die Moves. Die Show.》科特布斯站的演出日期为2027年1月20日，场馆是位于市中心柏林广场（Berliner Platz）的科特布斯市政厅（Stadthalle Cottbus）。这是一台由Sweeney Production制作的巡演致敬舞台秀，以Blackpink、Twice等组合为灵感，呈现热门金曲与舞蹈编排。科特布斯站门票通过berlin.de上的活动页面发售。
+quickAnswer: 《K-Pop Live! - Die Hits. Die Moves. Die Show.》科特布斯站的演出日期为2027年1月20日，场馆是位于市中心柏林广场（Berliner Platz）的科特布斯市政厅（Stadthalle Cottbus）。这是一台由Sweeney Production制作的巡演致敬舞台秀，以Blackpink、Twice等组合为灵感，呈现热门金曲与舞蹈编排。科特布斯站门票由场馆方通过其官网上的演出页面发售。
 faq:
   - q: 科特布斯站K-Pop Live!的演出时间和地点是什么？
     a: 科特布斯站的演出时间为2027年1月20日下午6点至晚上8点30分，场馆是位于市中心柏林广场的科特布斯市政厅。
   - q: Blackpink或Twice会亲自登台吗？
-    a: 不会。这是一台由巡演班底出演的致敬舞台秀，歌曲和舞蹈以Blackpink、Twice等组合为灵感。巡演由Sweeney Production负责。
+    a: 不会。这是一台由巡演班底出演的致敬舞台秀，歌曲和舞蹈以Blackpink、Twice等组合为灵感。这台演出由来自英格兰的Sweeney Production制作，科特布斯站的主办方是Reset Production。
   - q: 门票在哪里购买？
-    a: 科特布斯站的门票通过berlin.de上的活动售票页面发售，该页面同时列出了各座位分区，票价也公布在那里。
+    a: 科特布斯城市会堂（Stadthalle Cottbus）通过其官网上的演出页面发售门票，票价也列在该页面上。一张家庭票可供5人使用，其中至少要有1名成人。
   - q: 怎样前往科特布斯市政厅？
     a: 乘坐区域列车到达科特布斯中央火车站（Cottbus Hauptbahnhof），从柏林出发车程约一个半小时。出站后可以步行穿过市中心，也可以搭乘有轨电车，坐几站就到柏林广场。
   - q: 场馆附近还有什么可逛？
@@ -22,7 +22,7 @@ faq:
 
 有一点要先说明：这是一台致敬演出，Blackpink和Twice的成员并不会登台。台上是一支巡演班底，演绎以这些组合乃至更广泛的K-pop曲库为灵感的歌曲和舞蹈。德语副标题已经把内容讲得很清楚：金曲、舞步、演出。
 
-巡演由Sweeney Production负责，科特布斯站的演出时间为2027年1月20日下午6点至晚上8点30分。与其说这是某位歌手的演唱会，不如把它看作一场以舞蹈为主的演出之夜。
+这台演出由来自英格兰的Sweeney Production制作，科特布斯站的主办方是Reset Production。科特布斯站的演出时间为2027年1月20日下午6点至晚上8点30分。与其说这是某位歌手的演唱会，不如把它看作一场以舞蹈为主的演出之夜。
 
 ## 柏林广场上的科特布斯市政厅
 

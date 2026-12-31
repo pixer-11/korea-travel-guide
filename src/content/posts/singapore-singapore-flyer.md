@@ -50,43 +50,21 @@ place:
 tags:
   - singapore
   - top attraction
-quickAnswer: >-
-  The Singapore Flyer is a 165-metre observation wheel on Raffles Avenue in
-  Marina Bay, offering 360-degree views over the Marina Bay Sands skyline, the
-  Padang, and (on clear days) across the Strait to Indonesia. A single rotation
-  takes about 30 minutes, standard tickets run mid-evening to late-morning
-  quiet, and it's genuinely well-visited, so book a timed slot online and aim
-  for a weekday morning or just before sunset to dodge the worst crowds.
+quickAnswer: The Singapore Flyer is a 165-metre observation wheel on Raffles Avenue in Marina Bay, offering 360-degree views over the Marina Bay Sands skyline, the Padang, and (on clear days) across the Strait to Indonesia. A single rotation takes about 30 minutes, and standard tickets don't require a reserved time slot. It's genuinely well-visited, so aim for a weekday morning to dodge the worst crowds.
 faq:
   - q: How long does the Singapore Flyer ride last?
-    a: >-
-      One full rotation takes approximately 30 minutes, and boarding is
-      continuous since the wheel moves slowly rather than stopping fully.
+    a: One full rotation takes approximately 30 minutes, and boarding is continuous since the wheel moves slowly rather than stopping fully.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings shortly after opening tend to be quietest; late afternoon
-      through sunset draws the biggest crowds, so book a timed slot online in
-      advance rather than queuing on the day.
+    a: Weekday mornings shortly after opening tend to be quietest. Late afternoon through sunset draws the biggest crowds, so buy tickets online in advance to avoid the ticket queue. Standard admission doesn't require a reserved time slot.
   - q: How do I get to the Singapore Flyer by public transport?
-    a: >-
-      Take the MRT to Promenade Station (Circle Line/Downtown Line) and walk
-      about 10 minutes via the covered link bridges; Esplanade and Bugis
-      stations are 15–20 minutes on foot.
-  - q: >-
-      Is the Singapore Flyer worth it if I've already been up Marina Bay Sands'
-      SkyPark?
-    a: >-
-      Yes for a different perspective — the Flyer gives a 360-degree view that
-      includes Marina Bay Sands itself in the skyline, plus the colonial
-      district and the Strait, whereas the SkyPark looks out from one building.
+    a: Take the MRT to Promenade Station (Circle Line/Downtown Line) and walk about 10 minutes via the covered link bridges; Esplanade and Bugis stations are 15–20 minutes on foot.
+  - q: Is the Singapore Flyer worth it if I've already been up Marina Bay Sands' SkyPark?
+    a: Yes for a different perspective — the Flyer gives a 360-degree view that includes Marina Bay Sands itself in the skyline, plus the colonial district and the Strait, whereas the SkyPark looks out from one building.
   - q: What else is nearby to combine with a visit?
-    a: >-
-      Gardens by the Bay, Merlion Park, and the Marina Bay Sands SkyPark are all
-      within easy walking distance, making it easy to build a half-day loop
-      around Marina Bay.
+    a: Gardens by the Bay, Merlion Park, and the Marina Bay Sands SkyPark are all within easy walking distance, making it easy to build a half-day loop around Marina Bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -97,7 +75,7 @@ Opened in 2008, it was built to give Singapore what it didn't quite have: a sing
 
 ## What you'll see and feel
 
-Boarding happens on a moving platform, so the wheel barely pauses, you step into a capsule that seats up to 28 people, though most rotations feel spacious rather than crowded. As the capsule lifts off, the terminal building shrinks first, then the Padang and the colonial district, then Marina Bay Sands' three towers with their surfboard-shaped SkyPark come into view at eye level and, eventually, below you.
+Boarding happens on a moving platform, so the wheel barely pauses. You step into a capsule that seats up to 28 people, though most rotations feel spacious rather than crowded. As the capsule lifts off, the terminal building shrinks first, then the Padang and the colonial district, then Marina Bay Sands' three towers come into view with their surfboard-shaped SkyPark high above you.
 
 The full rotation takes around 30 minutes, long enough that the light changes noticeably if you catch it near dusk, the glass towers flipping from glare to glow. On a clear day you can pick out Indonesia's Riau islands on the horizon; on a hazier one, the show is entirely the city itself: the Singapore River threading past Boat Quay, the green canopy of the Botanic Gardens in the distance, cargo ships stacked at anchor offshore.
 
@@ -113,11 +91,11 @@ Beyond the standard rotation, the Flyer runs a butler-serviced private capsule o
 
 ## How to visit like a local
 
-This is one of Singapore's most visited attractions, with tens of thousands of reviews, so treat it like a busy landmark rather than a quiet find. The goal is beating the crowds, not avoiding them entirely. Buy tickets online in advance for a specific time slot rather than queuing at the counter; walk-up lines build fast in the late afternoon and early evening, when tour groups and sunset-chasers converge.
+This is one of Singapore's most visited attractions, so expect crowds. The goal is beating the crowds, not avoiding them entirely. Buy tickets online in advance to avoid queuing at the counter. Standard admission doesn't require a reserved time slot, and walk-up lines build fast in the late afternoon and early evening, when tour groups and sunset-chasers converge.
 
-A weekday morning slot, shortly after opening, tends to be calmest, with short waits at the boarding platform and capsules that aren't packed. If you want the skyline lit up, go for one of the last rotations before closing instead of the crowded sunset window. You'll get the blue-hour transition into night lights without the peak crush. Payment is standard card or mobile pay at the ticket counters and online. There's no tipping expected for the regular ride; butler-service packages may include service in the price, so check when booking.
+A weekday morning shortly after opening tends to be calmest, with short waits at the boarding platform and capsules that aren't packed. If you want the skyline lit up, go for one of the last rotations before closing instead of the crowded sunset window. Last admission is at 9:30pm daily. You'll see the skyline lit up without the sunset crowds. Payment is standard card or mobile pay at the ticket counters and online. There's no tipping expected for the regular ride; butler-service packages may include service in the price, so check when booking.
 
-Dress for a strong air-conditioning contrast against Singapore's humidity, and skip trying to time your visit around fireworks or events at Marina Bay Sands unless you've checked the schedule. The wheel's own crowds don't need the extra competition. The most common mistake visitors make is arriving without a booked slot and assuming they'll walk straight on; build in at least a 30–45 minute buffer if you're ticketing on the day.
+Dress for a strong air-conditioning contrast against Singapore's humidity, and skip trying to time your visit around fireworks or events at Marina Bay Sands unless you've checked the schedule. The wheel's own crowds don't need the extra competition. The most common mistake visitors make is assuming they'll walk straight on. Build in at least a 30–45 minute buffer if you're ticketing on the day. Children aged 12 and under must be accompanied and supervised by an adult throughout the visit.
 
 ## Good to combine with
 

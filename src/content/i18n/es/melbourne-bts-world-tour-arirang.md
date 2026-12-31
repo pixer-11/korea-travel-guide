@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: melbourne-bts-world-tour-arirang
-srcHash: 'ff6b9ccee3a6'
+srcHash: '4e9eab608415'
 title: 'BTS World Tour Arirang en Melbourne: fechas, entradas y estadio'
 description: Los días 10, 12 y 13 de febrero de 2027, la gira BTS World Tour Arirang llega al Marvel Stadium, en el barrio de Docklands (Melbourne). Las entradas se venden a través de los canales oficiales del organizador.
 quickAnswer: Los días 10, 12 y 13 de febrero de 2027, la gira BTS World Tour Arirang llega al Marvel Stadium, en el barrio de Docklands (Melbourne). Las entradas se venden a través de los canales oficiales del organizador. Se llega al estadio dando un breve paseo desde la estación Southern Cross, y además queda dentro de la zona de tranvía gratuito de la ciudad (Free Tram Zone). La siguiente parada de la gira tras Melbourne es Sídney.
 faq:
   - q: ¿Cuándo actúa BTS en Melbourne dentro de la gira Arirang?
-    a: La gira BTS World Tour Arirang pasará por el Marvel Stadium de Melbourne los días 10, 12 y 13 de febrero de 2027. El 11 no hay concierto. Después seguirá rumbo a Sídney.
+    a: Las fechas de la gira BTS World Tour Arirang en el Marvel Stadium de Melbourne son el 10, el 12 y el 13 de febrero de 2027. Las tres noches, la apertura de puertas es a las 17:00 y el inicio del concierto, a las 20:00. El 11 no hay concierto. Después seguirá rumbo a Sídney.
   - q: ¿Dónde está el Marvel Stadium y cómo se llega?
     a: El Marvel Stadium se encuentra en Docklands, en el extremo occidental del centro financiero de Melbourne (CBD). Desde la estación Southern Cross se llega a pie en pocos minutos cruzando la pasarela peatonal de Bourke Street, y los tranvías de los alrededores circulan dentro de la Free Tram Zone.
   - q: ¿Dónde se venden las entradas?
-    a: En su web oficial, el organizador publica las fechas, la información sobre el recinto y los enlaces de venta, así como los planos de asientos y las normas de reventa.
+    a: Ticketmaster Australia gestiona el acceso al recinto y necesitas iniciar sesión en tu cuenta para consultar tu entrada. Las entradas solo están disponibles en la aplicación de Ticketmaster.
   - q: ¿Puede afectar el tiempo al concierto?
     a: El Marvel Stadium cuenta con techo retráctil. Gracias a él, un concierto en febrero puede celebrarse aunque haga calor, viento o llueva, y además el sonido no se escapa.
   - q: ¿Dónde suelen alojarse los fans?
@@ -22,9 +22,9 @@ faq:
 
 La gira toma su nombre de una canción mucho más antigua que cualquier estadio. «Arirang» es una melodía popular coreana que muchos consideran el himno oficioso del país. Al bautizar con ella la gira mundial de su regreso, BTS deja clara su declaración de intenciones.
 
-En Melbourne, esa bandera se izará en el Marvel Stadium, un gran recinto de acero y cristal situado en el extremo occidental del CBD, justo donde la ciudad se asoma a Victoria Harbour. Los tres conciertos son el miércoles 10, el viernes 12 y el sábado 13 de febrero de 2027, y luego la gira pondrá rumbo al norte, hacia Sídney.
+En Melbourne, esa bandera se izará en el Marvel Stadium, un gran recinto de acero y cristal situado en el extremo occidental del CBD, justo donde la ciudad se asoma a Victoria Harbour. Los tres conciertos son el miércoles 10, el viernes 12 y el sábado 13 de febrero de 2027, y la siguiente parada de la gira es Sídney, al norte. Las tres noches, la apertura de puertas es a las 17:00 y el inicio del concierto, a las 20:00.
 
-En su web oficial, el organizador publica las fechas, la información sobre el recinto y los enlaces de venta. Esa página es la referencia para consultar los planos de asientos y las normas de reventa.
+Ticketmaster Australia gestiona el acceso al recinto y necesitas iniciar sesión en tu cuenta para consultar tu entrada. En la web oficial del organizador figuran los planos de asientos y las normas de reventa. Para consultar tu entrada móvil necesitas la aplicación de Ticketmaster.
 
 ## El estadio
 
@@ -69,7 +69,8 @@ Algunos consejos prácticos resultan útiles:
 
 - **Pago:** en los recintos de Melbourne y para recargar el transporte público lo habitual es pagar con tarjeta o con el móvil
 - **Myki:** fuera de la Free Tram Zone, para tomar trenes y tranvías se necesita una tarjeta myki o la versión móvil de myki
-- **Bolsos:** las normas del estadio sobre bolsos y objetos permitidos están publicadas en la web del Marvel Stadium
+- **Bolsos:** no se permite introducir nada que supere el tamaño A3
+- **Reingreso:** la entrada se escanea al salir y de nuevo al volver a entrar por la puerta indicada en ella
 - **Merchandising:** las colas para el material oficial suelen ser más largas los días de concierto, así que muchos fans compran en un día sin espectáculo si se instala un puesto de preventa
 
 ## Después del bis

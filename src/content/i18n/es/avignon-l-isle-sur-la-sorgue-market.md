@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: avignon-l-isle-sur-la-sorgue-market
-srcHash: '8d583acb8e72'
+srcHash: '74b9821513fa'
 title: 'Mercado de L''Isle-sur-la-Sorgue: Guía de viaje desde Aviñón (4,5★)'
-description: 'Los muelles de esta localidad fluvial, a unos 25 km al este de Aviñón, se llenan con el mercado de L''Isle-sur-la-Sorgue únicamente las mañanas de jueves (7:00 a 13:30) y domingo (7:00 a 14:00). 4,5★ (12.178 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Los muelles de esta localidad fluvial, a unos 25 km al este de Aviñón, se llenan con el mercado de L'Isle-sur-la-Sorgue únicamente las mañanas de jueves (7:00 a 13:30) y domingo (7:00 a 14:00). Si quieres encontrar toda la oferta de antigüedades y objetos de segunda mano junto con los puestos de comida, ve el domingo. Llega cerca de las 7:00, antes de que aparezcan los excursionistas de Aviñón y los autocares turísticos.
+description: 'El mercado de L''Isle-sur-la-Sorgue llena el centro de esta localidad fluvial, a unos 25 km al este de Aviñón, los jueves y domingos de 7:00 a 13:00. 4,5★ (12.178 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El mercado de L'Isle-sur-la-Sorgue llena el centro de esta localidad fluvial, a unos 25 km al este de Aviñón, los jueves y domingos de 7:00 a 13:00. Ve el domingo para visitar el mercado independiente de antigüedades y objetos de segunda mano de la Avenue des Quatre Otages, abierto de 9:00 a 18:00. Para recorrer los puestos de comida, llega cerca de las 7:00, antes de que aparezcan los excursionistas de Aviñón y los autocares turísticos.
 faq:
   - q: ¿Qué días se celebra el mercado de L'Isle-sur-la-Sorgue?
-    a: Los jueves de 7:00 a 13:30 y los domingos de 7:00 a 14:00. El resto de la semana permanece cerrado.
+    a: Los jueves y domingos de 7:00 a 13:00. Permanece cerrado el resto de la semana y los días 1 de enero y 25 de diciembre. El mercado independiente de objetos de segunda mano de los domingos abre de 9:00 a 18:00 en la Avenue des Quatre Otages.
   - q: ¿Qué día conviene más, el jueves o el domingo?
-    a: El domingo es el mercado completo, con antigüedades, objetos de segunda mano y arte además de los puestos de comida. El jueves es más pequeño y se centra sobre todo en productos alimenticios. Si buscas antigüedades, el domingo es la mejor opción.
+    a: El domingo es cuando el mercado ofrece la mayor variedad, con puestos de comida y arte en el casco antiguo y un mercado independiente de antigüedades y objetos de segunda mano en la Avenue des Quatre Otages. El jueves es más pequeño y se centra sobre todo en productos alimenticios. Si buscas antigüedades, el domingo es la mejor opción.
   - q: ¿Cómo llegar desde Aviñón sin coche?
     a: Toma un tren regional TER desde Avignon Centre hasta la estación de L'Isle-Fontaine-de-Vaucluse; el trayecto dura media hora aproximadamente. Desde allí, los muelles quedan a poca distancia a pie. Los domingos hay menos frecuencia de trenes, así que conviene consultar antes el horario de la SNCF.
   - q: ¿Cuánto tiempo hay que dedicarle al mercado?
@@ -20,7 +20,7 @@ faq:
 
 ## Puestos a orillas del río
 
-En este mercado se compra junto al agua. L'Isle-sur-la-Sorgue está construida sobre varios brazos del río Sorgue, que se dividen y envuelven el casco antiguo. El mercado sigue el curso de los canales a lo largo del Quai Jean Jaurès y se adentra en las calles que nacen de él.
+En este mercado se compra junto al agua. L'Isle-sur-la-Sorgue está construida sobre varios brazos del río Sorgue, que se dividen y envuelven el casco antiguo. El jueves, dirígete a la Place de l'Église y a Rose Goudard. El domingo, el mercado se extiende por todo el casco antiguo.
 
 Los toldos se suceden a lo largo de los muelles. A pocos pasos de las mesas corre el río, claro y rápido, y junto a los puentes giran las viejas ruedas de agua de madera, cubiertas de musgo verde. Desde ahí, callejuelas se ramifican hacia el centro y se llenan de más puestos. Se trata de un mercado célebre y muy concurrido, así que conviene planear la mañana contando con las multitudes, no esperando evitarlas.
 
@@ -34,9 +34,9 @@ Esto es lo que puedes encontrar en un día de mercado completo:
 
 ## Jueves o domingo: elige tu mañana
 
-El mercado solo funciona dos mañanas a la semana. Abre a las 7:00 el jueves y recoge a las 13:30. El domingo abre también a las 7:00, pero se prolonga hasta las 14:00. El resto de la semana, los muelles son simplemente muelles.
+El mercado solo funciona dos mañanas a la semana. Tanto el jueves como el domingo abre a las 7:00 y los puestos se recogen a las 13:00. Cierra el 1 de enero y el 25 de diciembre. El resto de la semana, los muelles son simplemente muelles.
 
-El domingo es el gran día: es cuando los anticuarios y vendedores de objetos de segunda mano despliegan sus puestos junto a los de comida, y cuando la localidad se llena más. El jueves, en cambio, es más reducido y se centra en la comida, más parecido a una compra semanal que a un espectáculo. Si el motivo del viaje son las antigüedades, el domingo es la única opción.
+El domingo es el gran día. Es cuando los anticuarios y vendedores de objetos de segunda mano instalan sus puestos en la Avenue des Quatre Otages de 9:00 a 18:00 y cuando más se llena la localidad. El jueves, en cambio, es más reducido y se centra en la comida, más parecido a una compra semanal que a un espectáculo. Si el motivo del viaje son las antigüedades, el domingo es la única opción.
 
 ## Cómo llegar a los muelles desde Aviñón
 
@@ -55,7 +55,7 @@ Algunos hábitos hacen que la mañana resulte más sencilla:
 - **Trae una cesta o una bolsa de tela.** La necesitarás para el queso, el pan y las flores.
 - **Pregunta por el envío.** Antes de dejarte tentar por un aparador, consulta con el vendedor si puede organizar el envío al extranjero.
 
-El momento ideal depende de cómo se va llenando el día. Los puestos ya están montados a la hora de apertura, pero los visitantes procedentes de Aviñón y los autocares turísticos suelen llegar a media mañana. Estar en los muelles poco después de las 7:00 permite acceder a los mejores productos y moverse con más espacio. Conviene evitar la última hora, ya que muchos puestos empiezan a recoger antes del cierre oficial.
+El momento ideal depende de cómo se va llenando el día. Los puestos ya están montados a la hora de apertura, pero los visitantes procedentes de Aviñón y los autocares turísticos suelen llegar a media mañana. Llegar a los puestos de comida poco después de las 7:00 te permite elegir los mejores productos frescos y recorrer el mercado con espacio de sobra. Conviene evitar la última hora, ya que muchos puestos empiezan a recoger antes del cierre oficial.
 
 ## Cuando se recoge el último toldo
 

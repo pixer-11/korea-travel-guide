@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: denpasar-sanur-bali-international-half-marathon
-srcHash: 'b4e48c5f93b4'
+srcHash: 'efdc68081ca8'
 title: 'Media Maratón Internacional de Sanur Bali: fechas, inscripciones y sede (Denpasar)'
 description: La fecha de la Media Maratón Internacional de Sanur Bali es el 7 de febrero de 2027, y su sede es Sanur, el distrito playero de la costa este de Denpasar, en Bali.
 quickAnswer: 'La fecha de la Media Maratón Internacional de Sanur Bali (Sanur Bali International Half Marathon) es el 7 de febrero de 2027, y su sede es Sanur, el distrito playero de la costa este de Denpasar, en Bali. La prueba ofrece tres distancias: 5K, 10K y media maratón. La organización gestiona las inscripciones y los dorsales a través de la web oficial del evento.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es la Media Maratón Internacional de Sanur Bali?
     a: La fecha de la carrera es el 7 de febrero de 2027, en Sanur (Denpasar, Bali).
   - q: ¿En qué distancias puedo inscribirme?
-    a: 'Hay tres distancias: 5K, 10K y media maratón (21.1K). La información sobre inscripciones y dorsales figura en la web oficial del evento.'
+    a: 'Hay tres distancias: 5K, 10K y media maratón (21.1K). La edad mínima el día de la carrera es de 12 años para los 5K, 14 para los 10K y 16 para la media maratón. La información sobre inscripciones y dorsales figura en la web oficial del evento. Las inscripciones son personales e intransferibles, por lo que ningún otro corredor puede ocupar la plaza de quien se haya inscrito.'
   - q: ¿Cómo se llega a Sanur desde el aeropuerto de Bali?
     a: Sanur está a unos 15–20 km del Aeropuerto Internacional I Gusti Ngurah Rai por la Ngurah Rai Bypass. En Grab, Gojek o taxi Bluebird, el trayecto suele durar 30–45 minutos.
   - q: ¿Qué tiempo hace en febrero?
@@ -24,15 +24,15 @@ Sanur mira hacia el amanecer. Desde este tramo de Denpasar, la vista se abre al 
 
 La fecha de la Media Maratón Internacional de Sanur Bali es el 7 de febrero de 2027. Esta prueba internacional de carácter anual ofrece tres distancias:
 
-- **5K**: la puerta de entrada para debutantes y familias
-- **10K**: la distancia intermedia que la mayoría de los corredores viajeros combinan con unas vacaciones
+- **5K**: la puerta de entrada para debutantes y familias con corredores de 12 años o más
+- **10K**: la distancia intermedia para corredores de 14 años o más que la mayoría de los corredores viajeros combinan con unas vacaciones
 - **Media maratón (21.1K)**: la prueba estrella
 
-En la web oficial del evento, la organización publica la información sobre inscripciones, recorrido y horarios de salida.
+En la web oficial del evento, la organización publica la información sobre inscripciones, recorrido y horarios de salida. La bolsa del corredor se recoge antes del día de la carrera. El domingo 7 de febrero no hay recogida. Quien recoja la bolsa en nombre de otro corredor debe presentar copias impresas de los documentos de identidad de ambos.
 
 ## Calor, humedad y febrero
 
-Febrero cae en plena estación de lluvias en Bali. La humedad ya se nota por la mañana, incluso antes de que el sol asome del todo por el horizonte, y los chaparrones fuertes suelen llegar por la tarde. En Bali, las carreras en ruta acostumbran a arrancar antes del amanecer, lo que libra a los participantes de la media maratón de las horas de más calor.
+Febrero cae en plena estación de lluvias en Bali. La humedad ya se nota por la mañana, incluso antes de que el sol asome del todo por el horizonte, y los chaparrones fuertes suelen llegar por la tarde. En Bali, las carreras en ruta acostumbran a arrancar antes del amanecer para evitar las horas de más calor.
 
 Para quienes llegan de climas más fríos, unos 21K aquí suelen resultar más duros que la misma distancia en casa, y muchos se fijan un ritmo objetivo más lento que su marca personal. La hidratación importa más que el equipamiento. Con ropa ligera y de secado rápido se lleva bien tanto el sudor como un aguacero pasajero.
 
@@ -44,7 +44,7 @@ La mayoría de los corredores internacionales se alojan en el propio Sanur para 
 
 ## Costumbres de Sanur en fin de semana de carrera
 
-En Sanur la gente se acuesta temprano y madruga. Cualquier mañana normal, antes de las 7am, el paseo pavimentado junto a la playa ya está lleno de paseantes y ciclistas; el día de la carrera, la actividad empieza todavía antes.
+En Sanur la gente se acuesta temprano y madruga. Cualquier mañana normal, antes de las 7am, el paseo pavimentado junto a la playa ya está lleno de paseantes y ciclistas.
 
 - **Mire dónde pisa.** Cada día aparecen en aceras y umbrales unas pequeñas ofrendas de hoja de palma con flores e incienso, llamadas *canang sari*. Lo correcto es rodearlas.
 - **Lleve algunas rupias.** En los hoteles y las cafeterías más grandes se puede pagar con tarjeta, pero los warung de la playa y los puestos callejeros suelen pedir efectivo.

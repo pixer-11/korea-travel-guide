@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sanremo-sanremo-music-festival-2027
-srcHash: 'e9db0c3fd792'
+srcHash: '66c408efe893'
 title: 'Festival de Sanremo 2027: fechas, entradas y sede (Sanremo)'
 description: Las fechas del Festival de Sanremo 2027 son del 16 al 20 de febrero de 2027, en el Teatro Ariston de Sanremo, en la Riviera de Liguria (Italia). La organización corre a cargo de la RAI.
-quickAnswer: Las fechas del Festival de Sanremo 2027 son del 16 al 20 de febrero de 2027, con sede en el Teatro Ariston de Sanremo, en la Riviera de Liguria (Italia), y la organización corre a cargo de la RAI. El ganador de la gran final del 20 de febrero obtiene el puesto de representante de Italia en el Festival de Eurovisión 2027. Como las butacas del Ariston escasean, la mayoría de los visitantes pasa la semana en la Via Matteotti, a las puertas del teatro, y sigue la retransmisión por Rai 1.
+quickAnswer: Las fechas del Festival de Sanremo 2027 son del 16 al 20 de febrero de 2027, con sede en el Teatro Ariston de Sanremo, en la Riviera de Liguria (Italia), y la organización corre a cargo de la RAI. El ganador de la cuarta velada, la del 19 de febrero, representa a Italia en el Festival de Eurovisión 2027. La final del 20 de febrero decide quién es el ganador absoluto del Festival de Sanremo. Como las butacas del Ariston escasean, la mayoría de los visitantes pasa la semana en la Via Matteotti, a las puertas del teatro, y sigue la retransmisión por Rai 1.
 faq:
   - q: ¿Cuándo es el Festival de Sanremo 2027?
-    a: Las fechas son del 16 al 20 de febrero de 2027, y la final es el 20 de febrero. Quien gana la final obtiene el puesto de representante de Italia en el Festival de Eurovisión 2027.
+    a: Las fechas son del 16 al 20 de febrero de 2027, y la final es el 20 de febrero. Quien gana la cuarta velada, la del 19 de febrero, obtiene el puesto de representante de Italia en el Festival de Eurovisión 2027.
   - q: ¿Cuál es la sede del festival?
     a: Las cinco veladas transcurren en el Teatro Ariston, situado en la Via Matteotti, la principal calle peatonal de Sanremo. Desde la estación de tren de Sanremo se llega a pie en unos 15 minutos.
   - q: ¿Cómo siguen el festival quienes no tienen entrada?
@@ -22,7 +22,7 @@ faq:
 
 En persona, el festival resulta más pequeño de lo que parece en televisión. El Teatro Ariston no es ningún estadio, sino un cine y teatro en pleno funcionamiento en la Via Matteotti, la calle comercial peatonal de Sanremo. Su marquesina asoma entre tiendas de ropa y cafeterías, y frente a la entrada la calle se llena de aficionados, unidades móviles de televisión y fotógrafos.
 
-Las fechas de la edición de 2027 son del 16 al 20 de febrero, y las cinco veladas tienen como escenario el Teatro Ariston. La organización corre a cargo de la RAI, que emite cada velada en directo por Rai 1. Según el programa, la final es el 20 de febrero; esa noche se elige al ganador que representará a Italia en el Festival de Eurovisión 2027.
+Las fechas de la edición de 2027 son del 16 al 20 de febrero, y las cinco veladas tienen como escenario el Teatro Ariston. La organización corre a cargo de la RAI, que emite cada velada en directo por Rai 1. El ganador de la cuarta velada, la del viernes 19 de febrero, representa a Italia en el Festival de Eurovisión 2027. La final del sábado 20 de febrero decide quién es el ganador absoluto del Festival de Sanremo.
 
 ## El Teatro Ariston y cómo llegar a la ciudad
 
@@ -35,7 +35,7 @@ Cómo llegar:
 
 ## Entradas y retransmisión
 
-La organización corresponde a la RAI, y el aforo del teatro es reducido para un acontecimiento de alcance nacional. Por eso, conseguir butaca para las veladas, y sobre todo para la final, figura entre lo más difícil de la música italiana. La venta de entradas y abonos para las veladas se gestiona a través de los canales propios del Ariston, donde también se publican los precios.
+La organización corresponde a la RAI, y el aforo del teatro es reducido para un acontecimiento de alcance nacional. Por eso, conseguir butaca para las veladas, y sobre todo para la final, figura entre lo más difícil de la música italiana. La inscripción para conseguir entradas se realiza exclusivamente en sanremo2027rai.vivaticket.it y el plazo termina el 7 de enero de 2027 a las 12:00 del mediodía. Para acceder al teatro es necesario presentar la entrada nominativa, en papel o en el móvil, junto con el documento de identidad o el pasaporte en vigor indicado al inscribirse.
 
 Quien no tiene butaca hace lo mismo que casi toda Italia: seguir el festival por televisión. Cada noche, los bares de la ciudad sintonizan Rai 1 en sus pantallas, y las galas suelen prolongarse hasta bien pasada la medianoche. La de la final es la más larga.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Festival de Doma y Folclore de Olavarría: Dates, Tickets & Venue (Olavarría)'
-description: The Festival de Doma y Folclore de Olavarría 2027 dates are February 12–14, at the Predio Sociedad Rural de Olavarría in Buenos Aires province, and tickets are sold through festivalolavarria.com.ar.
+description: The Festival de Doma y Folclore de Olavarría 2027 dates are February 12–14, at the Predio Sociedad Rural de Olavarría in Buenos Aires province, and the raffle package on festivalolavarria.com.ar includes two tickets for all three days.
 country: Argentina
 region: Olavarría
 category: event
@@ -24,20 +24,21 @@ heroImage:
 tags:
   - olavarría
   - event
-quickAnswer: The Festival de Doma y Folclore de Olavarría 2027 dates are February 12–14, at the Predio Sociedad Rural de Olavarría in Buenos Aires province, and tickets are sold through festivalolavarria.com.ar. This 23rd national edition features Abel Pintos and Eugenia Quevedo, with gaucho horse-breaking and folk music sharing the same showground.
+quickAnswer: The Festival de Doma y Folclore de Olavarría 2027 dates are February 12–14, at the Predio Sociedad Rural de Olavarría in Buenos Aires province, and the raffle package on festivalolavarria.com.ar includes two tickets for all three days. This 23rd national edition features Abel Pintos and Eugenia Quevedo, with gaucho horse-breaking and folk music sharing the same showground.
 faq:
   - q: What are the dates of the Festival de Doma y Folclore de Olavarría 2027?
     a: The 23rd edition covers three days, February 12–14, 2027. All three days are at the Predio Sociedad Rural de Olavarría.
   - q: Who is in the 2027 lineup?
-    a: The 2027 bill features Abel Pintos and Eugenia Quevedo. The full programme for each night is on festivalolavarria.com.ar.
+    a: The 2027 bill features Abel Pintos and Eugenia Quevedo. Abel Pintos performs on Saturday, February 13. The festival website gives the combined lineup.
   - q: Where are tickets sold?
-    a: Tickets are sold on the official page, festivalolavarria.com.ar/page/compra. Prices for each night are posted there too.
+    a: The raffle package at festivalolavarria.com.ar/page/compra includes two tickets covering all three days.
   - q: How do I get to Olavarría from Buenos Aires?
     a: It's about 350 km southwest of Buenos Aires. Long-distance buses run from Retiro terminal. Drivers usually take Ruta Nacional 3 and then head toward Olavarría, and Ruta Nacional 226 runs through the city. Taxis and remises cover the last stretch to the showground.
   - q: What is doma, and do I need Spanish to enjoy it?
     a: 'Doma is gaucho bronc riding: riders try to stay on an unbroken horse until the horn sounds. The commentary is in Spanish, but the riding needs no translation, and neither does the folk music at night.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Three nights of hooves and guitars
@@ -58,7 +59,7 @@ All three days are held at the Predio Sociedad Rural de Olavarría, the rural so
 
 Doma is competitive bronc riding, gaucho style. A jinete has to stay on an unbroken horse until the horn sounds, while apadrinadores ride alongside to pull him clear. Provincial doma festivals usually split riders into categories by saddle: crina limpia (bareback, gripping the mane), gurupa surera and bastos con encimera. Judges score the ride and the style as well as the time in the saddle.
 
-Commentary comes from a relator, who narrates every ride in rhyming, joke-filled Spanish over the loudspeakers. At doma festivals the riding usually takes the afternoon and the folk stage the night. The running order for each day is published on festivalolavarria.com.ar together with the ticket links.
+Commentary comes from a relator, who narrates every ride in rhyming, joke-filled Spanish over the loudspeakers. At doma festivals the riding usually takes the afternoon and the folk stage the night. The festival website gives the combined lineup, with Abel Pintos appearing on Saturday, February 13.
 
 ## Doing the festival the Olavarría way
 
@@ -67,5 +68,5 @@ Families treat the predio like a summer picnic ground. Mate gourds and thermoses
 - **Dress:** February is high summer on the pampa. Locals wear hats in the arena during the day and bring a light layer for the night show.
 - **Clothing as culture:** you'll see boinas, bombachas de campo and alpargatas in the crowd. They're everyday gaucho wear, not costume.
 - **Applause:** the crowd claps a rider who falls just as hard as one who scores. Cheering the horse's bucking is normal.
-- **Tickets:** the official sales page is festivalolavarria.com.ar/page/compra, and that page also lists the price for each night.
+- **Tickets:** the raffle package at festivalolavarria.com.ar/page/compra includes two tickets covering all three days.
 - **Rooms:** in festival week, out-of-town visitors usually stay in central Olavarría near Plaza Coronel Olavarría, or in Azul, a short drive east.

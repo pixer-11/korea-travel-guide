@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: cinque-terre-parco-naturale-regionale-di-porto-venere
-srcHash: 'ba4caba9efa9'
+srcHash: '66530b2bfa94'
 title: 'Parco Naturale Regionale di Porto Venere: guía de viaje de Cinque Terre'
 description: 'El Parco Naturale Regionale di Porto Venere abarca el promontorio, el litoral y las islas que rodean el pueblo de Porto Venere, justo al sur de Cinque Terre, y permanece abierto las 24 horas todos los días, sin entrada ni taquilla. 4.7★ (9.824 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parco Naturale Regionale di Porto Venere abarca el promontorio, el litoral y las islas que rodean el pueblo de Porto Venere, justo al sur de Cinque Terre, y permanece abierto las 24 horas todos los días, sin entrada ni taquilla. Recibe muchísimas visitas, así que conviene recorrer el sendero de la Gruta de Byron o subir al Castillo Doria antes de las 11:00, ya que los fines de semana el lugar se llena entre las 11:00 y las 19:00. Calcule entre dos y cuatro horas si además quiere curiosear por la iglesia de San Pietro y las ruinas del antiguo fuerte.
+quickAnswer: El Parco Naturale Regionale di Porto Venere abarca el promontorio, el litoral y las islas que rodean el pueblo de Porto Venere, justo al sur de Cinque Terre, y permanece abierto las 24 horas todos los días, sin entrada ni taquilla. Recibe muchísimas visitas, así que conviene recorrer el sendero de la Gruta de Byron antes de las 11:00 o visitar el Castillo Doria justo cuando abre, a las 10:00, los días de apertura, ya que los fines de semana el lugar se llena entre las 11:00 y las 19:00. Calcule entre dos y cuatro horas si además quiere curiosear por la iglesia de San Pietro y las ruinas del antiguo fuerte.
 faq:
   - q: ¿Hace falta entrada para acceder al parque?
     a: No. No hay entrada con control ni taquilla; la reserva es el promontorio abierto, los terrenos de la iglesia y los senderos costeros alrededor de Porto Venere, accesibles las 24 horas del día.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Entre dos y cuatro horas bastan para ver San Pietro, subir al castillo y pasear por el puerto. Si quiere llegar hasta la isla de Palmaria, añada un par de horas más, además del tiempo del ferry.
   - q: ¿Cuándo hay menos aglomeración?
-    a: Los fines de semana se llena mucho entre las 11:00 y las 19:00, cuando llegan los barcos de excursiones de un día. Ir antes de las 10:00, o visitar entre semana, permite un paseo mucho más tranquilo hasta la iglesia y el castillo.
+    a: Los fines de semana se llena mucho entre las 11:00 y las 19:00, cuando llegan los barcos de excursiones de un día. Ir antes de las 10:00 o entre semana permite dar un paseo mucho más tranquilo hasta la iglesia y el castillo. El Castillo Doria abre de abril a octubre todos los días de 10:00 a 18:00 y de noviembre a marzo solo los sábados, domingos y festivos de 10:00 a 17:00.
   - q: ¿Cómo se llega a Porto Venere desde los pueblos de Cinque Terre?
     a: No hay tren directo; se puede tomar un autobús o un ferry de temporada desde La Spezia, que conecta por ferrocarril con Cinque Terre, o bien un servicio de barco de verano que une Porto Venere directamente con los pueblos.
   - q: ¿Se pueden visitar las islas de Tino y Tinetto?
-    a: A Palmaria se llega fácilmente con un breve trayecto en ferry y se puede recorrer a pie todo el año. Tino tiene acceso muy restringido y por lo general solo abre al público en días fijos en torno a una fiesta religiosa de septiembre; a Tinetto, en general, no se puede acceder.
+    a: A Palmaria se llega fácilmente con un breve trayecto en ferry y se puede recorrer a pie todo el año. El acceso a Tino está muy restringido, pero la isla abre al público el 13 de septiembre por la festividad de San Venerio y también se puede visitar en excursiones organizadas por el parque. A Tinetto, en general, no se puede acceder.
 ---
 
 Porto Venere es en sí misma una cuña de casas de colores pastel apretadas sobre una lengua de roca en el extremo occidental del Golfo de La Spezia, y el parque la envuelve por completo: el promontorio, los acantilados bajo la iglesia de San Pietro y las tres islas frente a la costa, Palmaria, Tino y Tinetto. No existe un único centro de visitantes ni torniquete de entrada.
@@ -30,7 +30,7 @@ Aquí es también donde la tradición local sitúa la Gruta de Byron, llamada as
 
 ## Subida al Castillo Doria
 
-Sobre el pueblo, un sendero escalonado conduce hasta el Castello Doria, una fortaleza con raíces en el siglo XII que fue ampliada varias veces a lo largo del siglo XVI, cuando Génova fortificaba su frontera occidental en Liguria. La subida es corta pero empinada, entre diez y quince minutos desde el puerto según cuántas paradas se hagan para fotografiar el paisaje.
+Sobre el pueblo, un sendero escalonado conduce hasta el Castello Doria, una fortaleza con raíces en el siglo XII que fue ampliada varias veces a lo largo del siglo XVI, cuando Génova fortificaba su frontera occidental en Liguria. La subida es corta pero empinada, entre diez y quince minutos desde el puerto según cuántas paradas se hagan para fotografiar el paisaje. El castillo abre de abril a octubre todos los días de 10:00 a 18:00 y de noviembre a marzo solo los sábados, domingos y festivos de 10:00 a 17:00.
 
 Desde las murallas se obtiene una vista despejada de la costa hacia los pueblos de Cinque Terre y hacia la isla de Palmaria. En el interior, algunas salas pequeñas albergan a veces exposiciones temporales; los jardines escalonados bajo las murallas son un buen sitio para sentarse si los senderos están abarrotados.
 
@@ -38,13 +38,13 @@ Desde las murallas se obtiene una vista despejada de la costa hacia los pueblos 
 
 Palmaria es la isla grande situada justo enfrente, al otro lado del estrecho, a la que se llega en pocos minutos con un breve trayecto en ferry desde el puerto de Porto Venere. Cuenta con sus propios senderos de senderismo, un par de restaurantes cerca del embarcadero y calas tranquilas que se mantienen notablemente más apacibles que el pueblo principal incluso en los fines de semana de más afluencia.
 
-Tino y Tinetto son más pequeñas y en gran parte de acceso restringido: Tino abre a los visitantes solo en días concretos vinculados a una fiesta religiosa de septiembre, por lo que conviene consultar la información local antes de planear la visita en torno a esas fechas. La mayoría de los visitantes reserva la excursión de un día para Palmaria y deja las otras dos islas de lado.
+Tino y Tinetto son más pequeñas y en gran parte de acceso restringido, pero puede visitar Tino el 13 de septiembre por la festividad de San Venerio o en una excursión organizada por el parque. La mayoría de los visitantes reserva la excursión de un día para Palmaria y deja las otras dos islas de lado.
 
 ## Cómo evitar las aglomeraciones del sábado y el domingo
 
-El parque en sí nunca cierra, permanece abierto las 24 horas todos los días de la semana, pero eso no significa que esté nunca vacío. Los fines de semana la afluencia es mayor entre las 11:00 y las 19:00, cuando llegan los excursionistas de un día en barco desde La Spezia, Lerici y los propios pueblos de Cinque Terre.
+El parque en sí permanece abierto las 24 horas todos los días de la semana, pero eso no significa que en algún momento esté vacío. Los fines de semana la afluencia es mayor entre las 11:00 y las 19:00, cuando llegan los excursionistas de un día en barco desde La Spezia, Lerici y los propios pueblos de Cinque Terre.
 
-La solución más sencilla es llegar a San Pietro o subir al castillo antes de las 10:00. Los callejones todavía están a la sombra, los grupos del ferry aún no han desembarcado, y es posible fotografiar la iglesia sin que otras seis personas aparezcan en el encuadre.
+La solución más sencilla es llegar a San Pietro antes de las 10:00 y, los días que abre el castillo, subir después para llegar justo a la apertura, a las 10:00. Los callejones todavía están a la sombra, los grupos del ferry aún no han desembarcado, y es posible fotografiar la iglesia sin que otras seis personas aparezcan en el encuadre.
 
 ## Cómo llegar y cómo moverse por la zona
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: murcia-totalenergies-maraton-de-murcia-costa-calida
-srcHash: '2b5f9266c4cd'
+srcHash: '227425dc1310'
 title: 'TotalEnergies Maratón de Murcia Costa Cálida: fechas, inscripciones y lugar de salida (Murcia)'
 description: La 14.ª edición del TotalEnergies Maratón de Murcia Costa Cálida es el domingo 7 de febrero de 2027, en el centro de Murcia. Tanto el maratón como la media maratón salen del paseo del Teniente Flomesta, junto al río Segura.
 quickAnswer: La 14.ª edición del TotalEnergies Maratón de Murcia Costa Cálida es el domingo 7 de febrero de 2027, en el centro de Murcia. El maratón y la media maratón comparten salida en el paseo del Teniente Flomesta, a orillas del Segura. En esta prueba, la inscripción hace las veces de entrada, y es la organización quien la gestiona a través de la web oficial de la carrera. El público no necesita ninguna entrada para animar desde las aceras.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está la salida?
     a: Las dos distancias salen del paseo del Teniente Flomesta (avenida Teniente Flomesta), el paseo fluvial de la margen norte del Segura. Se encuentra en pleno centro de Murcia, junto al Ayuntamiento y la Glorieta de España.
   - q: ¿Cómo se inscriben los corredores y cuánto cuesta?
-    a: La inscripción es la entrada. En la web oficial de la carrera, la organización publica toda la información sobre inscripciones, precios, horarios de salida y recogida de dorsales.
+    a: La inscripción es la entrada. Hay que inscribirse con antelación a través de un canal oficial. No se admiten inscripciones el día de la carrera. En ambas distancias, los corredores deben tener al menos 18 años el día de la prueba.
   - q: ¿Necesita entrada el público?
     a: No. El público sigue la carrera desde las aceras del recorrido. Cerca de la salida, la Glorieta de España y la ribera junto al Puente Viejo son dos de los puntos más concurridos.
   - q: ¿Cómo se llega a la salida desde la estación de tren de Murcia?
@@ -33,7 +33,7 @@ La 14.ª edición es el **domingo 7 de febrero de 2027**. Cuenta con dos distanc
 
 TotalEnergies es el patrocinador principal. Costa Cálida, por su parte, es el nombre con el que la Región de Murcia denomina su litoral mediterráneo, de modo que la prueba lleva tanto la marca de la región como la de la ciudad.
 
-Para los corredores, la «entrada» es la *inscripción*. En la web oficial de la carrera, la organización publica las inscripciones, los precios, los horarios de salida, el plano del recorrido y la información sobre la recogida de dorsales. Como los horarios y el recorrido son propios de esta edición, esta guía remite únicamente a la información oficial para corredores en esos aspectos.
+Para los corredores, la «entrada» es la *inscripción*. En la web oficial de la carrera, la organización publica los detalles de la inscripción, el plano del recorrido y las instrucciones para recoger los dorsales. El reglamento de 2027 fija la salida de ambas distancias a las 9:00, mientras que las páginas de los recorridos indican las 9:30. Los dorsales del maratón se recogen normalmente antes del 7 de febrero y no el día de la carrera. Las pertenencias que se dejen en el guardarropa del maratón deben ir en la bolsa del corredor que entrega la organización.
 
 ## Cómo llegar al Teniente Flomesta
 

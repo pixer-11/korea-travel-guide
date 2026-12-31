@@ -1,30 +1,30 @@
 ---
 lang: es
 slug: hong-kong-world-grand-prix-snooker
-srcHash: 'c8f2c99b1843'
+srcHash: '76d65a1e3b1d'
 title: 'World Grand Prix de snooker: fechas, entradas y sede (Hong Kong)'
 description: Las fechas del World Grand Prix de snooker 2027 son del 21 al 27 de febrero de 2027, y la sede es el Kai Tak Arena, situado en Kai Tak (Kowloon, Hong Kong).
-quickAnswer: Las fechas del World Grand Prix de snooker 2027 son del 21 al 27 de febrero de 2027, y la sede es el Kai Tak Arena, situado en Kai Tak (Kowloon, Hong Kong). En worldsnooker.com, el World Snooker Tour publica el programa de cada jornada y los enlaces para la compra de entradas.
+quickAnswer: Las fechas del World Grand Prix de snooker 2027 son del 21 al 27 de febrero de 2027, y la sede es el Kai Tak Arena, situado en Kai Tak (Kowloon, Hong Kong). En wst.tv, el World Snooker Tour publica el programa de cada jornada y los enlaces para la compra de entradas.
 faq:
   - q: ¿Cuándo es el World Grand Prix 2027 de Hong Kong?
-    a: Las fechas son del 21 al 27 de febrero de 2027, una semana más tarde de lo que el torneo tenía previsto en un principio. El World Snooker Tour publica en worldsnooker.com el programa detallado de cada sesión.
+    a: Las fechas son del 21 al 27 de febrero de 2027, con el inicio del torneo cinco días después de la fecha prevista en un principio. El World Snooker Tour publica en wst.tv el programa detallado de cada sesión.
   - q: ¿Dónde está el Kai Tak Arena y cuál es la estación de MTR más cercana?
     a: El Kai Tak Arena forma parte del Kai Tak Sports Park, un complejo deportivo de Kowloon levantado sobre los terrenos del antiguo aeropuerto. Las paradas más próximas son las estaciones de Kai Tak y Sung Wong Toi, ambas de la línea Tuen Ma.
   - q: ¿Dónde se venden las entradas?
-    a: El World Snooker Tour, entidad organizadora, publica en worldsnooker.com los enlaces de venta y la información de cada sesión. En esa misma web figuran también los precios.
+    a: El World Snooker Tour, entidad organizadora, publica en wst.tv los enlaces de venta y la información de cada sesión.
   - q: ¿Quiénes juegan el World Grand Prix?
-    a: Los participantes salen de los primeros puestos de la clasificación de un año, de modo que el torneo premia a quienes llegan en buena racha. El World Snooker Tour publica el cuadro en worldsnooker.com.
+    a: Los participantes salen de los primeros puestos de la clasificación de un año, de modo que el torneo premia a quienes llegan en buena racha. El World Snooker Tour publica el cuadro en wst.tv.
   - q: ¿Qué se puede hacer cerca de la sede entre sesiones?
     a: Muy cerca quedan las calles de restaurantes de Kowloon City y el Parque de la Ciudad Amurallada de Kowloon (Kowloon Walled City Park). En el extremo de la antigua pista de aterrizaje se encuentran el Parque de la Pista de Kai Tak (Kai Tak Runway Park) y la terminal de cruceros, con vistas sobre el puerto Victoria (Victoria Harbour).
 ---
 
 ## Siete días de snooker en Kai Tak
 
-Las fechas de la edición de 2027 son del 21 al 27 de febrero de 2027. Durante las siete jornadas, la sede es el Kai Tak Arena, que pertenece al complejo del Kai Tak Sports Park, construido en Kowloon sobre los terrenos del antiguo aeropuerto. El torneo queda así una semana más tarde de lo previsto en un principio.
+Las fechas de la edición de 2027 son del 21 al 27 de febrero de 2027. Durante las siete jornadas, la sede es el Kai Tak Arena, que pertenece al complejo del Kai Tak Sports Park, construido en Kowloon sobre los terrenos del antiguo aeropuerto. La fecha de inicio del torneo es cinco días posterior a la prevista en un principio.
 
 El World Grand Prix es un torneo puntuable del World Snooker Tour. Junto con el Players Championship y el Tour Championship, integra las Players Series. Para entrar cuenta el estado de forma: los participantes salen de los primeros puestos de la clasificación de un año, y no de la general a largo plazo. Cabe esperar, por tanto, un cuadro repleto de jugadores con victorias recientes, sin fases previas ni invitaciones.
 
-En worldsnooker.com, el World Snooker Tour publica los horarios de cada sesión, el cuadro y los enlaces para comprar entradas. Las jornadas de las primeras rondas suelen dividirse en una sesión de tarde y otra de noche. El título se decide en la última jornada.
+En wst.tv, el World Snooker Tour publica los horarios de cada sesión, el cuadro y los enlaces para comprar entradas. Las jornadas de las primeras rondas suelen dividirse en una sesión de tarde y otra de noche. El título se decide en la última jornada.
 
 ## Cómo llegar al Kai Tak Arena
 

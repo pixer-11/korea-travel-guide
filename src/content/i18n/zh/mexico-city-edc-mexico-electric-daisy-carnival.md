@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: mexico-city-edc-mexico-electric-daisy-carnival
-srcHash: 'b16857be6cc4'
+srcHash: '2ba9ec530c3f'
 title: EDC México（电子雏菊嘉年华）：日期、门票与场地（墨西哥城）
-description: 2027年EDC México（电子雏菊嘉年华）日程为2027年2月19日至21日，地点为墨西哥城的罗德里格斯兄弟赛道。单日票标注的开始时间是下午3点。
-quickAnswer: 2027年EDC México（电子雏菊嘉年华）日程为2027年2月19日至21日，地点是墨西哥城的罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez）。单日票标注的开始时间三天都是下午3点。音乐节由Insomniac Events主办，门票在ticketmaster.com.mx发售。离场后不能再次入场，16岁以下须由法定监护人陪同，包的长宽都不能超过30厘米。
+description: 2027年EDC México（电子雏菊嘉年华）日程为2027年2月19日至21日，地点为墨西哥城的罗德里格斯兄弟赛道。音乐节每天的开始时间为下午3点。
+quickAnswer: 2027年EDC México（电子雏菊嘉年华）日程为2027年2月19日至21日，地点是墨西哥城的罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez）。音乐节三天的开始时间均为下午3点。音乐节由Insomniac Events主办，门票在ticketmaster.com.mx发售。离场后不能再次入场，16岁以下须由法定监护人陪同，包的长宽都不能超过30厘米。
 faq:
   - q: 2027年EDC México的日期是哪几天？
-    a: 2027年这一届为期三天，日程为2027年2月19日至21日，地点是墨西哥城的罗德里格斯兄弟赛道。单日票标注的开始时间三天都是下午3点。
+    a: 2027年这一届为期三天，日程为2027年2月19日至21日，地点是墨西哥城的罗德里格斯兄弟赛道。音乐节三天的开始时间均为下午3点。
   - q: EDC México的官方门票在哪里出售？
-    a: 门票由Insomniac Events通过墨西哥Ticketmaster（ticketmaster.com.mx）发售。票分三日通票和单日票，两种都有普通票、Comfort Pass（GA+）和仅限18岁以上的VIP区Banamex Plus三档。从海外下的订单在Will Call窗口领取，窗口位于6号门旁的Explanada OCESA广场，靠近地铁Ciudad Deportiva站。
+    a: 门票由Insomniac Events通过墨西哥Ticketmaster（ticketmaster.com.mx）发售。票分三日通票和单日票，两种都有普通票、Comfort Pass（GA+）和仅限18岁以上的VIP区Banamex Plus三档。从海外下的订单在Will Call窗口领取，窗口位于6号门内的Explanada OCESA广场，靠近地铁Ciudad Deportiva站。
   - q: 怎样前往罗德里格斯兄弟赛道？
     a: 赛道位于伊斯塔卡尔科区（Iztacalco）的马格达莱纳·米斯乌卡体育中心（Magdalena Mixhuca）内。最近的地铁站是Velódromo、Ciudad Deportiva和Puebla，都在9号线上；快速公交（Metrobús）2号线停靠UPIICSA和El Rodeo。散场后，大多数观众会叫网约车或打出租车，因此上车点难免排长队，车费也常有高峰加价。
   - q: 2月份EDC México期间天气怎么样？
@@ -39,7 +39,7 @@ Electric Daisy Carnival（电子雏菊嘉年华）是Insomniac Events从洛杉�
 
 ## 门票与信息发布渠道
 
-Insomniac Events通过墨西哥Ticketmaster（ticketmaster.com.mx）售票，票价也在该页面上。从海外下的订单不寄送，要到Will Call窗口领取。窗口位于赛道6号门旁的Explanada OCESA广场，靠近地铁Ciudad Deportiva站。
+Insomniac Events通过墨西哥Ticketmaster（ticketmaster.com.mx）售票，票价也在该页面上。从海外下的订单不寄送，要到Will Call窗口领取。窗口位于赛道6号门内的Explanada OCESA广场，靠近地铁Ciudad Deportiva站。
 
 三日通票和单日票都分三档：普通票、Comfort Pass（GA+）和VIP区Banamex Plus。Banamex Plus仅限持有带照片官方证件的18岁以上观众进入。票一经扫描，就不能再转给别人。假票大多出现在非官方的转售渠道，因此多数乐迷只在Ticketmaster页面或其自带的转售系统里买票。
 
@@ -61,7 +61,7 @@ Insomniac Events通过墨西哥Ticketmaster（ticketmaster.com.mx）售票，票
 - **集合点**。人潮密集时手机信号时有时无，所以结伴的人会约定一个固定地标，走散了就到那里会合。
 - **几句西班牙语**。工作人员和摊贩都习惯接待外地游客，不过会说*¿dónde está la salida?*（出口在哪里？）和*agua, por favor*（请给我水）还是很有用。
 
-入口处的安检和机场差不多：口袋和包都要掏空，还要简单搜身。包的长宽不能超过30厘米，而且只能有一个隔层；空的水袋背包可以带入。电子烟、喷雾和止汗剂、香水、眼药水、雨伞和专业相机都禁止携带。3岁以上人人都要有票。只有持护照等带照片证件的18岁以上观众才能买酒。入场队伍一阵一阵地涌动，晚间压轴艺人登台前排队最长，所以很多乐迷会赶在那之前到达入口。
+入口处的安检和机场差不多：口袋和包都要掏空，还要简单搜身。包的长宽不能超过30厘米，而且只能有一个隔层；空的水袋背包可以带入。电子烟、喷雾和止汗剂、香水、眼药水、雨伞和专业相机都禁止携带。3岁以上人人都要有票。所有人入场时都须出示身份证件，任何国家签发的护照均可使用。只有持带照片身份证件的18岁以上观众才能买酒。入场队伍一阵一阵地涌动，晚间压轴艺人登台前排队最长，所以很多乐迷会赶在那之前到达入口。
 
 ## 顺便来一趟城市之旅
 

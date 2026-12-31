@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chiang-mai-wat-phra-that-doi-suthep
-srcHash: 'b1de21272ba3'
+srcHash: 'd6537aa11853'
 title: 'Wat Phra That Doi Suthep: Guía de Viaje de Chiang Mai'
 description: Wat Phra That Doi Suthep se alza en una montaña boscosa a unos 15 km (entre 30 y 45 minutos en coche) al noroeste del casco antiguo de Chiang Mai, coronado por un reluciente chedi dorado con amplias vistas sobre el valle.
-quickAnswer: Wat Phra That Doi Suthep se alza en una montaña boscosa a unos 15 km (entre 30 y 45 minutos en coche) al noroeste del casco antiguo de Chiang Mai, coronado por un reluciente chedi dorado con amplias vistas sobre el valle. Calcula entre 1,5 y 2 horas para visitar el templo, más tiempo si subes por la escalinata naga de 306 escalones en lugar de tomar el funicular. Ve a primera hora de la mañana (antes de las 9 a. m.) o por la tarde para evitar las aglomeraciones de autobuses turísticos y el calor del mediodía.
+quickAnswer: Wat Phra That Doi Suthep se alza en una montaña boscosa a unos 15 km (entre 30 y 45 minutos en coche) al noroeste del casco antiguo de Chiang Mai, coronado por un reluciente chedi dorado con amplias vistas sobre el valle. Calcula entre 1,5 y 2 horas para visitar el templo, más tiempo si subes por la escalinata naga de 306 escalones en lugar de tomar el funicular. Ve entre las 6 y las 9 a. m. o a última hora de la tarde para evitar las aglomeraciones de los grupos que llegan en autobús y el calor del mediodía.
 faq:
   - q: ¿Cómo llego a Wat Phra That Doi Suthep desde el casco antiguo de Chiang Mai?
     a: Toma un songthaew rojo compartido o una furgoneta cerca de la puerta principal de la Universidad de Chiang Mai en Huay Kaew Road, reserva un Grab/taxi, o únete a un tour de medio día. El trayecto en coche hasta la cima de la montaña toma entre 30 y 45 minutos.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Wat Phra That Doi Suthep es el templo más sagrado de Chiang Mai y, con 4.7 estrellas en casi 12,000 reseñas, uno de los sitios mejor valorados del norte de Tailandia de forma constante. Fundado en 1383 bajo el rey Keu Naone del reino de Lanna, la leyenda cuenta que un elefante blanco que transportaba una reliquia de Buda subió la montaña, barritó tres veces y murió en el lugar elegido para el templo — de ahí el nombre Doi Suthep ("Montaña Suthep").
+Wat Phra That Doi Suthep es el templo más sagrado de Chiang Mai. El templo se fundó en 1383, durante el reinado de Keu Naone del reino de Lanna. Cuenta la leyenda que un elefante blanco que transportaba una reliquia de Buda subió la montaña, barritó tres veces y murió en el lugar elegido para el templo.
 
 El elemento central es un chedi dorado enchapado en cobre que alberga esa reliquia, rodeado de pagodas más pequeñas, campanas, un pequeño museo y una terraza que se abre a vistas panorámicas de la ciudad de Chiang Mai y el valle circundante en días despejados.
 
@@ -33,7 +33,7 @@ El templo está en el subdistrito de Suthep, distrito de Mueang Chiang Mai, a un
 - **Scooter o auto de alquiler**: La carretera sube de forma constante con curvas cerradas — manejable para conductores con confianza, pero hay que ir despacio y estar atento a los autobuses que bajan.
 - **Tour organizado de medio día**: Muchos combinan Doi Suthep con los jardines del Palacio Bhubing o un pueblo de la tribu montañesa hmong más arriba en la montaña.
 
-Desde el área de estacionamiento, se llega a la base del templo subiendo la famosa escalinata de 306 escalones flanqueada por una balaustrada de naga (serpiente) multicéfala, o tomando el funicular por una pequeña tarifa si prefieres ahorrarte el esfuerzo para recorrer los terrenos del templo.
+Desde el estacionamiento, sube por la escalinata naga de 306 escalones o toma el funicular. Consulta el horario del funicular antes de ir y prepárate para subir por las escaleras si llegas después de las 6 p. m.
 
 ## Qué ver y hacer
 
@@ -47,7 +47,7 @@ Se requiere vestimenta modesta: hombros y rodillas cubiertos, y hay que descalza
 
 ## Cuándo ir
 
-Los meses más frescos (de noviembre a febrero) traen los cielos más despejados para el mirador y las condiciones más cómodas para subir las escaleras. La temporada de lluvias (de junio a octubre) hace que el bosque de la montaña se vuelva exuberante y verde, pero las vistas pueden quedar cubiertas por nubes. Llegar antes de las 9 a. m. o después de las 4 p. m. evita la mayor parte de los grupos turísticos y el sol más intenso; el templo permanece activo hasta bien entrada la tarde, y el chedi dorado luce especialmente impresionante iluminado al anochecer.
+Los meses más frescos (de noviembre a febrero) traen los cielos más despejados para el mirador y las condiciones más cómodas para subir las escaleras. La temporada de lluvias (de junio a octubre) hace que el bosque de la montaña se vuelva exuberante y verde, pero las vistas pueden quedar cubiertas por nubes. El templo abre todos los días de 6 a. m. a 8 p. m. Si llegas entre las 6 y las 9 a. m. o después de las 4 p. m., evitarás a la mayoría de los grupos turísticos y las horas de sol más intenso. El chedi dorado luce especialmente impresionante iluminado al anochecer.
 
 ## Cerca de allí y consejos
 

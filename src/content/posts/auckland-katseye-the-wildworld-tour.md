@@ -33,12 +33,12 @@ gallery: []
 tags:
   - auckland
   - event
-quickAnswer: 'KATSEYE: The Wildworld Tour has two Auckland dates, March 5 and 6, 2027, and both shows are at Spark Arena on Mahuhu Crescent, a short walk east of Britomart. Live Nation New Zealand is the promoter. Tickets and the schedule are sold and listed through ticketmaster.co.nz.'
+quickAnswer: 'KATSEYE: The Wildworld Tour has two Auckland dates, March 5 and 6, 2027, and both shows are at Spark Arena on Mahuhu Crescent, a short walk east of Britomart. Live Nation New Zealand is the promoter. Ticketmaster handles ticket sales and shows the schedule at ticketmaster.co.nz.'
 faq:
   - q: When are the KATSEYE Auckland shows?
-    a: The Auckland dates are March 5 and 6, 2027. Both shows are at Spark Arena and are part of The Wildworld Tour.
+    a: The Auckland dates are March 5 and 6, 2027. Both shows are at 7pm at Spark Arena and are part of The Wildworld Tour.
   - q: Where are tickets sold?
-    a: The official ticketing page is ticketmaster.co.nz, and Live Nation New Zealand is the promoter. Ticketmaster lists prices, seating sections and set times for each night.
+    a: The official ticketing page is ticketmaster.co.nz, and Live Nation New Zealand is the promoter. Children under 14 must be supervised by a responsible adult aged 18 or over.
   - q: How do I get to Spark Arena?
     a: Most people go by public transport. From Waitematā Station in Britomart, walk via Britomart Place and Beach Road to Mahuhu Crescent. Parking around Quay Park fills up quickly on show nights.
   - q: Is the floor standing or seated?
@@ -47,18 +47,18 @@ faq:
     a: Britomart's laneways and the Viaduct Harbour waterfront are a 10–15 minute walk from the arena. Both are full of restaurants and bars.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights on Mahuhu Crescent
 
-KATSEYE's Auckland dates are March 5 and 6, 2027. Both are full headline shows at Spark Arena, and they make up the group's first New Zealand stop, part of The Wildworld Tour. Live Nation New Zealand is the promoter.
+KATSEYE's Auckland dates are March 5 and 6, 2027, with a 7pm start both nights. Both are full headline shows at Spark Arena, and they make up the group's first New Zealand stop, part of The Wildworld Tour. Live Nation New Zealand is the promoter.
 
 The group came out of HYBE and Geffen's reality competition, and a Netflix documentary followed the members through it. KATSEYE sings in English with K-pop-style training and choreography behind it. Fans know them for "Touch" and "Gnarly", where the choreography matters as much as the vocals.
 
 ## Tickets and where they live
 
-Tickets and the schedule are sold and listed through **ticketmaster.co.nz**, the official ticketing page for both nights. Prices, seating sections and any VIP packages appear there. Ticketmaster in New Zealand usually delivers tickets to its mobile app, and the barcode is scanned at the door.
+The official ticketing page for both nights, **ticketmaster.co.nz**, also shows the schedule. Prices, seating sections and any VIP packages appear there. Ticketmaster in New Zealand usually delivers tickets to its mobile app, and the barcode is scanned at the door. Children under 14 must be supervised by a responsible adult aged 18 or over.
 
 Because there are two nights, fans who miss out on one date usually look at the other. Resale tickets from outside the official platform are the usual source of scams for arena shows in New Zealand. Fans generally stick to Ticketmaster's own resale feature.
 
@@ -79,6 +79,6 @@ Early March is late summer in Auckland. Evenings are usually warm and still ligh
 
 Doors and set times are printed on the ticket and in the Ticketmaster event listing. Standing-floor fans usually start queuing along Mahuhu Crescent hours before doors. Seated ticket holders typically arrive nearer showtime, because their seat is fixed.
 
-Merchandise stands open when doors do. Queues at them are usually longest in the first hour and just after the encore. Many fans bring light sticks, handmade signs and matching outfits, which is normal at a K-pop-scale show. Bag size and camera rules come from Spark Arena, not the promoter, and staff search bags at the entrance.
+Merchandise stands open when doors do. Queues at them are usually longest in the first hour and just after the encore. Many fans bring light sticks and wear matching outfits, which is normal at a K-pop-scale show. Spark Arena bans signs, posters, banners and flags. Bags must be no larger than 30 × 30 cm, and staff search them at the entrance.
 
 After the show the crowd heads back down Beach Road toward Britomart all at once. People who aren't in a hurry often stop for food at the Viaduct or around Britomart's laneways first, so the trains have thinned out by the time they get there. Taxis and rideshares pick up away from the arena, because the streets right outside are packed when the show finishes.

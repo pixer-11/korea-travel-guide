@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daegu-daegu-marathon
-srcHash: 'f2d409cb0fab'
+srcHash: '6c5a1bff9309'
 title: 'Maratón de Daegu: fechas, inscripciones y sede (Daegu)'
 description: La fecha del Maratón de Daegu es el 28 de febrero de 2027, con salida a las 8:00 a.m.
 quickAnswer: La fecha del Maratón de Daegu es el 28 de febrero de 2027, con salida a las 8:00 a.m. Tanto la salida como la meta están en el Parque Conmemorativo Gukchae-bosang (Movimiento de Amortización de la Deuda Nacional), y el recorrido atraviesa el centro de Daegu, en Corea del Sur. La organización publica las inscripciones, el programa y el recorrido en su web, daegumarathon.daegu.go.kr.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde están la salida y la meta del Maratón de Daegu?
     a: Ambas están en el Parque Conmemorativo Gukchae-bosang (Movimiento de Amortización de la Deuda Nacional), en el centro de Daegu. El recorrido discurre por las calles céntricas que lo rodean.
   - q: ¿Dónde puedo inscribirme o consultar las condiciones de participación?
-    a: La organización publica la inscripción, las categorías, las cuotas y el reglamento en su web, daegumarathon.daegu.go.kr. El formulario de inscripción está en la misma web.
+    a: La organización publica la inscripción, las categorías, las cuotas y el reglamento en su web, daegumarathon.daegu.go.kr. El último plazo de inscripción fue el 22 de diciembre de 2026, de las 10:00 a las 18:00, y la fecha límite de pago fue el 24 de diciembre de 2026 a las 23:59.
   - q: ¿Cómo se llega a la línea de salida?
     a: Como las calles del centro se cortan durante la carrera, el metro de Daegu es la opción más sencilla. Tanto la estación de Jungangno (línea 1) como la de Banwoldang (líneas 1 y 2) quedan a poca distancia a pie del parque. Quien llega en KTX a la estación de Dongdaegu puede tomar allí la línea 1 hasta el centro.
   - q: ¿Qué tiempo hace la mañana de la carrera?
@@ -34,9 +34,9 @@ Desde allí, el recorrido traza un circuito por el centro de Daegu. En lugar de 
 
 ## Inscripciones, resultados y web oficial
 
-La organización lo gestiona todo a través de una única web. En daegumarathon.daegu.go.kr se publican la inscripción, los detalles de cada categoría, los mapas del recorrido y el reglamento del día de la carrera. El formulario de inscripción está en la misma web.
+La organización lo gestiona todo a través de una única web. En daegumarathon.daegu.go.kr se publican la inscripción, los detalles de cada categoría, los mapas del recorrido y el reglamento del día de la carrera. El último plazo de inscripción fue el 22 de diciembre de 2026, de las 10:00 a las 18:00, y la fecha límite de pago fue el 24 de diciembre de 2026 a las 23:59.
 
-La web está sobre todo en coreano, y los corredores extranjeros suelen recurrir a la función de traducción del navegador para rellenar los formularios. En esa misma web figuran las cuotas de inscripción y los cupos por categoría; ninguna otra fuente tiene carácter oficial.
+La web está sobre todo en coreano, y los corredores extranjeros suelen recurrir a la función de traducción del navegador para rellenar los formularios. Las cuotas de inscripción y los cupos por categoría figuran en la web de la organización.
 
 ## Cómo llegar al centro con las calles cortadas
 

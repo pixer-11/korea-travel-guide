@@ -41,9 +41,10 @@ faq:
   - q: Which seats give the best view?
     a: Higher rows in the frontstretch grandstands let you see the whole 2.5-mile circuit, including the backstretch. Lower rows are closer to pit road and the noise but lose sight of the cars through the banked turns.
   - q: What do fans usually bring to the race?
-    a: Most regulars bring ear protection, a scanner with headset to listen to team radio, sun protection and a warm layer for the evening. The speedway lists its bag policy and prohibited items on its official pages.
+    a: Most regulars bring ear protection, a scanner with headset to listen to team radio, sun protection and a warm layer for the evening. You can bring up to two bags per person through the gates.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## February 21, 2027 on the high banks
@@ -56,7 +57,7 @@ The 500 traditionally caps a stretch of racing at the track known as Speedweeks.
 
 ## Inside Daytona International Speedway
 
-The track opened in 1959 and has hosted the 500 ever since. It is a 2.5-mile tri-oval, and the turns are banked at 31 degrees. Standing at the bottom of one, the asphalt rises like a wall.
+The track opened in 1959 and has hosted the 500 ever since. It is a 2.5-mile tri-oval, and the turns are banked at 31 degrees. Stand at the bottom of one of the turns and the asphalt rises like a wall.
 
 That banking is why the racing looks the way it does. Cars run in tight packs, nose to tail, drafting off each other at speeds near 200 mph. A single bump can collect a dozen cars, a pileup fans call "the Big One." Lead changes often come on the final lap.
 
@@ -85,9 +86,9 @@ What seasoned fans usually carry:
 - **Sun protection:** Florida's February sun on an open grandstand adds up over a 200-lap race.
 - **A layer for the evening:** temperatures drop once the sun goes behind the stands.
 
-The speedway publishes its bag policy and prohibited items on its official pages. Fans read those rules carefully, as they're enforced at the gates. Few people leave before the finish, so the post-race exit queue moves slowly.
+The speedway allows up to two bags per person through the gates. For re-entry, tickets are scanned on the way out and again on the way back in. Few people leave before the finish, so the post-race exit queue moves slowly.
 
-## Where race weekend stays
+## Where to stay for race weekend
 
 Hotels along the Daytona Beach oceanfront on A1A fill with race fans. Rates and minimum stays rise sharply for 500 week. Visitors also spread out to Ormond Beach to the north, Daytona Beach Shores and New Smyrna Beach to the south. Some stay inland near Orlando and drive in.
 

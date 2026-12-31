@@ -79,38 +79,23 @@ quickAnswer: >-
   you add the adjacent Hallim Park or a Biyangdo ferry trip.
 faq:
   - q: How do I get to Hyeopjae Beach without a car?
-    a: >-
-      Take public bus 202 from Jeju City toward Hallim-eup; it stops within
-      walking distance of the beach, though the ride takes about 1 to 1.5 hours.
-      A taxi or rental car cuts this to roughly 30–40 minutes.
+    a: Take public bus 202 from Jeju City toward Hallim-eup; it stops within walking distance of the beach, though the ride takes about 1 to 1.5 hours. A taxi or rental car cuts this to roughly 30–40 minutes.
   - q: Is there an entrance fee?
-    a: >-
-      No, Hyeopjae Beach is free to access. Parking may carry a small fee in
-      peak season, and paid rentals (parasols, tubes) are available near the
-      entrance in summer.
+    a: No, Hyeopjae Beach is free to access. Parking may carry a small fee in peak season, and paid rentals (parasols, tubes) are available near the entrance in summer.
   - q: What's the best time of year to visit?
-    a: >-
-      June through August for swimming, when official lifeguard and beach
-      facilities operate. For photography and a quieter atmosphere without
-      swimming, spring and autumn afternoons are excellent too.
+    a: Late June to early September for swimming, when lifeguards are on duty from 10am to 7pm, and until 9pm in midsummer. For photography and a quieter atmosphere without swimming, spring and autumn afternoons are excellent too.
   - q: How long should I plan to stay?
-    a: >-
-      Budget 1.5–3 hours for the beach itself. Add another 1–2 hours if visiting
-      neighboring Hallim Park, or a half-day if taking a boat out to Biyangdo
-      Island.
+    a: Budget 1.5–3 hours for the beach itself. Add another 1–2 hours if visiting neighboring Hallim Park, or a half-day if taking a boat out to Biyangdo Island.
   - q: What's nearby if I want to see more of the area?
-    a: >-
-      Hallim Park (gardens and lava tube caves) is a few minutes away, Biyangdo
-      Island is reachable by seasonal boat from Hallim Port, and quieter
-      Geumneung Eutteum Beach sits just south along the coast.
+    a: Hallim Park (gardens and lava tube caves) is a few minutes away, ferries leave Hallim Port for Biyangdo Island four times a day, weather permitting, and quieter Geumneung Eutteum Beach sits just south along the coast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-Hyeopjae is consistently ranked among Jeju's best beaches (a 4.6 rating across thousands of reviews isn't a fluke), and it earns the reputation honestly. The sand is fine and pale, made partly of crushed shell rather than volcanic basalt, which is why the water reads as a bright turquoise rather than the darker tones typical elsewhere on the island. The bay is shallow and calm for a long stretch from shore, making it one of the more swim-friendly beaches in Jeju rather than a wave-heavy surf spot.
+Hyeopjae is one of Jeju's best-known beaches. The sand is fine and pale, made partly of crushed shell rather than volcanic basalt, which is why the water reads as a bright turquoise rather than the darker tones typical elsewhere on the island. The bay is shallow and calm for a long stretch from shore, making it one of the more swim-friendly beaches in Jeju rather than a wave-heavy surf spot.
 
 The postcard element is Biyangdo Island, a small, flat-topped volcanic island sitting a few kilometers offshore that frames nearly every photo taken here, especially at sunset when the sky and water pick up the same orange-pink light.
 
@@ -124,13 +109,13 @@ Parking is available near the beach entrance, though it fills up quickly on summ
 
 The main draw is simply the water: wade out along the shallow shelf, or bring snorkel gear to look at the seagrass and small fish near the rocks at the bay's edges. The beach is flanked by a pine grove that provides shade for picnic mats, a common local habit rather than lounging directly on the sand at midday. Photographers should walk to the northern end of the beach, where the sightline to Biyangdo Island is cleanest and least obstructed by beach umbrellas.
 
-For an active add-on, small boats occasionally run from nearby Hallim Port out to Biyangdo, where a short hiking loop leads up to a lighthouse and panoramic views back toward Jeju's coastline. Check current ferry schedules locally, as they're seasonal and weather-dependent. Just a few minutes' walk or drive from Hyeopjae is Hallim Park, a long-established botanical and cave park with subtropical gardens, palm groves, and the Hyeopjae and Ssangyong lava tube caves, a good complement if you want shade and a change of pace from sand and sun.
+For an active add-on, ferries run four times a day from nearby Hallim Port out to Biyangdo, where a short hiking loop leads up to a lighthouse and panoramic views back toward Jeju's coastline. Check locally on the day, as sailings depend on the weather. Just a few minutes' walk or drive from Hyeopjae is Hallim Park, a long-established botanical and cave park with subtropical gardens, palm groves, and the Hyeopjae and Ssangyong lava tube caves, a good complement if you want shade and a change of pace from sand and sun.
 
 Food-wise, the streets just back from the beach have simple seafood restaurants serving Jeju specialties like grilled mackerel (godeungeo gui) and abalone porridge (jeonbokjuk), along with cafés facing the water that make a good perch for the sunset.
 
 ## When to go
 
-Swimming season officially runs from June to August, when Jeju's official beaches open with lifeguards, changing facilities, and rented parasols; outside these months the water is cold and services scale back, though the beach itself stays open and scenic year-round. Early morning (before 9am) or late afternoon into sunset are the best windows to avoid both crowds and the harshest midday sun, Jeju's UV index climbs fast in summer. Weekday visits are noticeably calmer than weekends, when day-trippers from Jeju City and package tours arrive by the busload.
+The supervised swimming season runs from late June to early September, when the beach has lifeguards, changing facilities and rented parasols. Supervised hours are 10am to 7pm, and until 9pm in midsummer. Outside the season the water is cold and services scale back, though the beach itself stays open and scenic year-round. Early morning (before 9am) and late afternoon into sunset are the best windows to avoid both crowds and the harshest midday sun. Jeju's UV index climbs fast in summer. Weekday visits are noticeably calmer than weekends, when day-trippers from Jeju City and package tours arrive by the busload.
 
 ## Nearby & tips
 

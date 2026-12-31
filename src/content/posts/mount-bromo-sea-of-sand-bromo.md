@@ -55,7 +55,7 @@ tags:
 quickAnswer: 'The Sea of Sand (Lautan Pasir) is the flat, grey volcanic plain you cross on foot or by jeep between the Bromo viewpoint parking area and the crater itself. The national park admits day visitors from midnight to 5pm, but plan around sunrise: the jeeps roll through in convoy from roughly 4am, and the plain gets busiest between 7am and 12pm on weekends. Go early, wear closed shoes, and expect a fine dust that gets into everything.'
 faq:
   - q: How do I get to the Sea of Sand?
-    a: Base yourself in Cemorolawang or Ngadisari and book a jeep tour through your homestay — they collect you before dawn and drive down onto the plain after the sunrise viewpoint stop.
+    a: Base yourself in Cemorolawang or Ngadisari and book a jeep tour through your homestay. They collect you before dawn and drive down onto the plain after the sunrise viewpoint stop. You must buy your park ticket online at bromotenggersemeru.id and show proof of purchase at the entrance.
   - q: When is the quietest time to visit?
     a: Weekdays are calmer overall, and on any day try to be on the sand before 7am. Weekends get busiest from 7am to 12pm as sunrise crowds descend.
   - q: How long does a visit take?
@@ -66,7 +66,7 @@ faq:
     a: Layers — it's cold at the pre-dawn viewpoint and hot and shadeless by mid-morning on the open sand. Closed shoes are essential for the volcanic ash.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## What the Sea of Sand actually is
@@ -83,7 +83,7 @@ Most visitors base themselves in Cemorolawang village, right on the caldera rim,
 
 From here, jeep tours (organized through your homestay or a local cooperative) pick you up in the small hours and drive down onto the sand itself. Independent hikers can also walk in, though it's a long, dusty trek without a vehicle.
 
-The national park admits day visitors from midnight to 5pm, but nobody visits at random times. Nearly everyone comes for the pre-dawn viewpoint runs, then descends through the sand afterward.
+The national park admits day visitors from midnight to 5pm. You must buy your park ticket online at bromotenggersemeru.id and show proof of purchase at the entrance. Nearly everyone comes for the pre-dawn viewpoint runs, then descends through the sand afterward.
 
 ## The sunrise route across the sand
 
@@ -106,17 +106,17 @@ The temperature swings hard here. At the viewpoint before dawn it can feel close
 - Closed shoes, sandals will fill with ash immediately
 - A scarf or mask for the fine dust the jeeps throw up
 - Sunscreen and a hat for the open sand
-- Cash in small rupiah notes for horse rides or entrance fees
+- Cash in small rupiah notes for horse rides
 
 ## How to visit like a local
 
 The busiest window on weekends is 7am to 12pm, once the sunrise crowd descends onto the sand and jeeps queue nose to tail. If you can, be crossing the plain before 7am or linger until the crowds thin past noon.
 
-Jeep drivers work in a fixed cooperative system rather than free-for-all taxis, your homestay books a specific driver and route, and haggling happens before you leave, not on the sand. Tipping the driver a modest amount at the end is customary but not obligatory.
+Jeep drivers work through a fixed cooperative system. Your homestay books a specific driver and route, and any haggling happens before you leave. Tipping the driver a modest amount at the end is customary but not obligatory.
 
 The horses waiting on the plain are a genuine local livelihood, not a tourist gimmick; agree the price before mounting. The common tourist mistake is treating the volcano casually. Steam blasts can come without warning, so stay behind the warning signs even when it looks calm.
 
-Because this is one of Java's most-visited natural sites, don't expect solitude at sunrise. The trade-off is a genuinely dramatic, otherworldly plain that photographs like nowhere else in Indonesia, arriving outside the peak morning rush is the best way to actually feel that scale.
+Because this is one of Java's most-visited natural sites, don't expect solitude at sunrise. The trade-off is a genuinely dramatic, otherworldly plain that photographs like nowhere else in Indonesia. Arriving outside the peak morning rush is the best way to feel that scale.
 
 ## When to go
 

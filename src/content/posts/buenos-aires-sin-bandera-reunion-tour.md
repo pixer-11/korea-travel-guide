@@ -32,12 +32,12 @@ gallery:
 tags:
   - buenos aires
   - event
-quickAnswer: Sin Bandera close their Escenas Tour on Saturday, February 27, 2027, at Movistar Arena in Buenos Aires. Doors open at 7pm and the show starts at 9pm. Tickets are sold on the arena's own website, movistararena.com.ar. The arena is in Villa Crespo, next to Palermo, and bags and backpacks aren't allowed inside.
+quickAnswer: Sin Bandera close their Escenas Tour on Saturday, February 27, 2027, at Movistar Arena in Buenos Aires. Doors open at 7pm and the show starts at 9pm. Tickets are sold on the arena's own website, movistararena.com.ar. The arena is in Villa Crespo, next to Palermo, and bags and backpacks larger than 35 × 35 × 15 cm aren't allowed inside.
 faq:
   - q: When and where is Sin Bandera playing in Buenos Aires?
     a: On Saturday, February 27, 2027, at Movistar Arena in Villa Crespo. Doors open at 7pm and the show starts at 9pm. It is the closing night of the duo's Escenas Tour.
   - q: Where are tickets sold?
-    a: On the arena's own website, movistararena.com.ar, with a limit of six tickets per purchase. Buyers need an account there. The e-tickets carry no name, so nobody asks for ID at the door.
+    a: On the arena's own website, movistararena.com.ar, with a limit of six tickets per purchase. Buyers need an account there. The e-tickets carry no name, so you don't need the buyer's ID at the door.
   - q: How do people get to Movistar Arena?
     a: The closest subte station is Dorrego on Line B. Most fans take the subte, colectivo buses or a ride-hailing app, paying for public transport with a rechargeable SUBE card. On Fridays and Saturdays Line B usually runs late, with last trains after 1am.
   - q: What is the weather like in late February?
@@ -48,7 +48,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.movistararena.com.ar/show/66a7cd0b-572d-42d8-bf00-d8a4e714f766
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A duo with half its roots here
@@ -61,7 +61,7 @@ They split in 2008, then came back together years later. A show in Argentina is 
 
 The concert is on Saturday, February 27, 2027, at Movistar Arena. Doors open at 7pm and the show starts at 9pm. The Escenas Tour began here in February 2026 with two sold-out nights, and this is its closing show. The venue is a covered indoor arena in Villa Crespo, a residential and shopping neighbourhood next to Palermo. It holds tiered seating around a central floor, the usual layout for arena pop shows.
 
-Tickets are sold on movistararena.com.ar, up to six per purchase, and buyers need an account there. The seating map is on the same page. The building has three entrances, at Humboldt 450, Avenida Corrientes 6094 and Avenida Dorrego 489, and the ticket says which one to use.
+Tickets are sold on movistararena.com.ar, up to six per purchase, and buyers need an account there. The seating map is on the same page. There are two entrances for this show, at Humboldt 450 and Avenida Corrientes 6094, and the ticket says which one to use.
 
 ## The songs people come for
 
@@ -95,7 +95,7 @@ A few habits worth knowing:
 - **Ordering:** a "cortado" is the default espresso with a little milk. "Fugazzeta" is the onion-and-cheese pizza people eat by the slice after a night out.
 - **In the arena:** Argentine crowds stand and sing along on the floor. Fans in the stands tend to stand up too once the ballads start.
 
-Bags and backpacks aren't allowed inside the arena. Cameras, tablets, laptops, selfie sticks, umbrellas, food and drinks are also on its list of banned items. Children under 3 can't enter, and anyone under 14 must come with an adult.
+Bags and backpacks larger than 35 × 35 × 15 cm aren't allowed inside the arena. Professional photography and video equipment, tablets, laptops, selfie sticks, umbrellas, food and drinks are also on its list of banned items. Children under 3 can't enter, and anyone under 14 must come with an adult.
 
 ## Around the arena before and after
 

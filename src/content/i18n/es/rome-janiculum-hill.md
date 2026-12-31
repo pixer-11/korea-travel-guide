@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-janiculum-hill
-srcHash: '1c7862675b75'
+srcHash: 'be26380f7c8c'
 title: 'Colina del Janículo: Guía de viaje de Roma (4.7★)'
 description: El Janículo (Gianicolo) es una terraza panorámica gratuita y abierta las 24 horas en la orilla oeste de Roma, a la que se llega mejor en taxi, en el autobús 115 o con una empinada caminata de 15 minutos desde Trastevere. 4.7★ (26.300 opiniones). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Janículo (Gianicolo) es una terraza panorámica gratuita y abierta las 24 horas en la orilla oeste de Roma, a la que se llega mejor en taxi, en el autobús 115 o con una empinada caminata de 15 minutos desde Trastevere. Ve entre las 7 y las 9 de la mañana para disfrutar solo de la vista, la fuente y el punto donde dispara el cañón antes de que lleguen las multitudes, que se mantienen densas hasta las 23:00 los fines de semana. Reserva medio día para combinar la colina con un paseo por Trastevere, abajo.
@@ -24,7 +24,7 @@ Este es el Gianicolo, uno de los puntos más altos de Roma, y a diferencia del C
 
 ## Por qué ir
 
-La colina del Janículo no forma parte de las siete colinas oficiales de la Roma antigua —está justo al otro lado del Tíber—, y precisamente por eso se convirtió en el mejor balcón panorámico de la ciudad: nadie construyó encima. La estatua ecuestre de Garibaldi domina la terraza principal, espada en mano, mirando hacia la ciudad que luchó por unificar.
+La colina del Janículo no forma parte de las siete colinas oficiales de la Roma antigua. Está justo al otro lado del Tíber y precisamente por eso se convirtió en el mejor balcón panorámico de la ciudad: nadie construyó encima. La estatua ecuestre de Garibaldi domina la terraza principal, espada en mano, mirando hacia la ciudad que luchó por unificar.
 
 Debajo de él, la cúpula de San Pedro marca el horizonte hacia el noroeste, y en una tarde despejada se distinguen la curva gris del Panteón, el mármol blanco del Altare della Patria y, más lejos, los Montes Albanos. Al mediodía, todavía dispara un cañón desde la terraza: una tradición que data del siglo XIX, cuando servía para que los romanos pusieran en hora sus relojes.
 
@@ -36,7 +36,7 @@ Si vienes desde el lado del Vaticano, la subida es más suave por Via delle Forn
 
 ## Qué ver una vez arriba
 
-Además de la terraza de Garibaldi, camina por el paseo arbolado hacia el Fontanone dell'Acqua Paola, una fuente barroca alimentada por un antiguo acueducto romano que los romanos apodaron "il Fontanone" —la fuente grande— por sus cinco arcos de agua que brotan con fuerza. Un poco más adelante, el Faro degli Italiani, un faro regalado por emigrantes italianos en Argentina, parece casi fuera de lugar entre los pinos, pero al atardecer proyecta los colores de Italia en el cielo.
+Una vez pasada la terraza de Garibaldi, camina por el paseo arbolado hacia el Fontanone dell'Acqua Paola, una fuente barroca alimentada por un antiguo acueducto romano. Los romanos apodaron a la fuente "il Fontanone" —la fuente grande— por sus cinco arcos, de los que brota el agua con fuerza. Un poco más adelante, el Faro degli Italiani, un faro donado por los emigrantes italianos en Argentina, parece casi fuera de lugar entre los pinos, pero en las fiestas nacionales y en ocasiones especiales se ilumina con los colores de la bandera italiana.
 
 Corredores, paseadores de perros y parejas sentadas en los bancos comparten el espacio con los grupos turísticos agrupados en el mirador principal, y si sigues caminando más allá de la multitud, el camino se despeja enseguida.
 
@@ -50,6 +50,6 @@ El atardecer es la famosa alternativa —realmente espectacular, con la cúpula 
 
 Sáltate el aglomeramiento del atardecer si de verdad quieres espacio para respirar: ven a las 7 de la mañana, cuando la terraza está casi vacía y toda la ciudad todavía se despierta bajo una neblina suave. Aquí no hay nada que comprar ni taquilla, así que no hay ninguna etiqueta de cola que seguir: esto es un parque público, no una atracción con puerta.
 
-Si vienes al mediodía, colócate cerca del cañón unos minutos antes; hace mucho ruido, y el momento reúne cada día a un pequeño grupo de móviles en alto. Lleva zapatos de verdad —la subida y los caminos empedrados castigan a las chanclas— y trae agua, ya que arriba solo hay un par de quioscos y no siempre están abiertos a primera hora.
+Si vienes al mediodía, colócate cerca del cañón unos minutos antes; hace mucho ruido, y el momento reúne cada día a un pequeño grupo de móviles en alto. Lleva calzado resistente, porque la subida y los caminos empedrados se hacen duros en chanclas. Lleva también agua, ya que arriba solo hay un par de quioscos y no siempre están abiertos a primera hora.
 
 Combina la visita con el Tempietto y el Orto Botanico en el camino de subida, ya que ambos están justo en la ruta desde Trastevere y apenas añaden tiempo.

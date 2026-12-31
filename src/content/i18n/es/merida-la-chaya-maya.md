@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: merida-la-chaya-maya
-srcHash: '744cf29693cd'
+srcHash: '193b325ea695'
 title: 'La Chaya Maya: dónde comer en Mérida (4.5★)'
-description: Frente al Parque Santa Lucía, en el Centro de Mérida, La Chaya Maya es un restaurante de cocina yucateca muy concurrido que abre todos los días de 7am a 11pm, en la esquina de la Calle 57 con la Calle 62. Con 4.5★ (26,319 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
-quickAnswer: En la esquina de la Calle 57 con la Calle 62, junto al Parque Santa Lucía, en el Centro de Mérida, se encuentra La Chaya Maya, un restaurante de cocina yucateca muy concurrido que abre todos los días de 7am a 11pm. Para ahorrarse la espera de la hora de la cena, conviene ir a desayunar o a media tarde. Después, basta con caminar unas cuadras hacia el sur para llegar a la Plaza Grande.
+description: La Chaya Maya es un restaurante de cocina yucateca muy concurrido situado en la esquina de la Calle 57 con la Calle 62, cerca del Parque Santa Lucía, en el Centro de Mérida. Abre todos los días de 7am a 11pm. Con 4.5★ (26,319 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
+quickAnswer: En la esquina de la Calle 57 con la Calle 62, cerca del Parque Santa Lucía, en el Centro de Mérida, se encuentra La Chaya Maya, un restaurante de cocina yucateca muy concurrido que abre todos los días de 7am a 11pm. Para ahorrarse la espera de la hora de la cena, conviene ir a desayunar o a media tarde. Después, basta con caminar unas cuadras hacia el sur para llegar a la Plaza Grande.
 faq:
   - q: ¿Dónde se encuentra exactamente La Chaya Maya en Mérida?
-    a: En la esquina de la Calle 57 con la Calle 62, junto al Parque Santa Lucía, en el Centro. Desde la Plaza Grande se llega con un breve paseo hacia el norte por la Calle 60.
+    a: En la esquina de la Calle 57 con la Calle 62, a pocos minutos a pie del Parque Santa Lucía, en el Centro. Desde la Plaza Grande se llega con un breve paseo hacia el norte por la Calle 60.
   - q: ¿Cuál es su horario?
     a: Abre todos los días de 7:00 AM a 11:00 PM, de modo que puede ir a desayunar, comer o cenar cualquier día de la semana.
   - q: ¿Cómo puedo evitar la espera para conseguir mesa?
@@ -15,16 +15,16 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar?
     a: Una comida completa lleva alrededor de una hora. Si es jueves por la noche y piensa quedarse a la Serenata Yucateca del Parque Santa Lucía, cuente con algo más de tiempo.
   - q: ¿Qué hay cerca?
-    a: Justo en la puerta está el Parque Santa Lucía, con sus sillas confidentes de piedra. Unas cuadras al sur por la Calle 60 se encuentran la Plaza Grande, la catedral y el Parque Hidalgo.
+    a: A pocos minutos a pie está el Parque Santa Lucía, con sus sillas confidentes de piedra. Unas cuadras al sur por la Calle 60 se encuentran la Plaza Grande, la catedral y el Parque Hidalgo.
 ---
 
 ## Una esquina de Santa Lucía
 
-Gracias a la cuadrícula de calles de Mérida, encontrarlo no tiene ninguna dificultad. La Chaya Maya ocupa la esquina de la Calle 57 con la Calle 62, en un costado del Parque Santa Lucía. Esta pequeña plaza porticada es famosa por sus *sillas confidentes*: unos asientos de piedra en forma de S, pensados para que dos personas se sienten frente a frente.
+Gracias a la cuadrícula de calles de Mérida, encontrarlo no tiene ninguna dificultad. La Chaya Maya ocupa la esquina de la Calle 57 con la Calle 62, a pocos minutos a pie del Parque Santa Lucía, situado en la Calle 60 entre las Calles 53 y 55. Esta pequeña plaza porticada es famosa por sus *sillas confidentes*: unos asientos de piedra en forma de S, pensados para que dos personas se sienten frente a frente.
 
 Bajando un poco por la Calle 60 hacia el sur se llega enseguida a la Plaza Grande y a la catedral, mientras que el Paseo de Montejo arranca algo más al norte. Por eso, comer aquí resulta muy práctico durante el primer día de visita, ya que casi todo lo que hay que ver en el Centro queda a pocos pasos.
 
-Sus precios son moderados y figura entre los restaurantes con más reseñas de la ciudad. No espere un rincón tranquilo de barrio: aquí se reúnen visitantes llegados de todas partes.
+Es uno de los restaurantes más populares de la ciudad. No espere un rincón tranquilo de barrio: aquí se reúnen visitantes llegados de todas partes.
 
 ## Qué buscar en una carta yucateca
 
@@ -45,7 +45,7 @@ El restaurante abre los siete días de la semana, de 7am a 11pm. Siendo tan cono
 
 Cuando hay mucha gente, se deja el nombre al encargado de la puerta y se espera fuera. Los grupos que acepten repartirse en dos mesas se sentarán antes. No ocupe una mesa vacía sin preguntar.
 
-Si su visita coincide con un jueves, organice la velada en torno al propio parque. Cada jueves por la noche, el Parque Santa Lucía acoge la Serenata Yucateca, una tradición de larga trayectoria con música de trova y bailes folclóricos. Cene temprano y, al salir, ya estará en pleno espectáculo.
+Si su visita coincide con un jueves, organice la velada en torno al propio parque. Cada jueves por la noche, el Parque Santa Lucía acoge la Serenata Yucateca, una tradición de larga trayectoria con música de trova y bailes folclóricos. Cene temprano y dé un breve paseo hasta el parque.
 
 ## Pagar, dejar propina y pedir en español
 

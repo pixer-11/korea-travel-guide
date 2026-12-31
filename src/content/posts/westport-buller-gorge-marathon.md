@@ -37,6 +37,7 @@ faq:
     a: The Cape Foulwind Walkway and the Tauranga Bay seal colony are about 15 minutes west of town. The Punakaiki Pancake Rocks are about 45 minutes south. The Denniston Plateau and Westport's Coaling Town Museum both cover the area's coal-mining history.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Down the river to the sea
@@ -45,20 +46,20 @@ The Buller River sets this race's direction. It drains out of the mountains, cut
 
 State Highway 6 runs through the lower gorge beside the water. Bush-covered walls rise on either side, and at Hawks Crag the road is cut straight into the rock face above the river. It is one of the more dramatic stretches of highway on the South Island. Running it with the road given over to a race is a very different experience from driving it.
 
-## The 2027 date and the four distances
+## The 2027 date and the four events
 
 There is one race day. The 2027 date is Saturday 13 February 2027, and the programme covers four events:
 
-- **Marathon**: the full distance, the longest run down the gorge
-- **Half marathon**: half the distance, finishing at the same place
-- **Team relay**: the marathon distance split between team members
-- **10km**: the shortest option, and the usual choice for first-timers and families
+- **Marathon**: the full distance, starting at Hawks Crag at 8:30am
+- **Half marathon**: half the distance, starting near Ohikaiti River Bridge at 8:30am
+- **Team relay**: the marathon distance split between team members, starting at Hawks Crag at 8:35am
+- **10km**: the shortest option, starting at the Buller Bridge picnic area at 9:30am
 
 All four finish at Victoria Square. That keeps the whole field heading to one place, so the final stretch is where the supporters gather. Entries, start times and course details come from the event organiser through its official race site.
 
 ## Victoria Square, Brougham Street
 
-The finish is right in town. Victoria Square is Westport's main green space, on Brougham Street a short walk from Palmerston Street, the town's main shopping street. It is flat, open grass with room for a finish chute, a crowd and runners lying down on the lawn afterwards.
+The finish is right in town. Brougham Street closes between Palmerston Street and Queen Street from 9:30am to 1:30pm on race day. Victoria Square is Westport's main green space, on Brougham Street a short walk from Palmerston Street, the town's main shopping street. It is flat, open grass with room for a finish chute, a crowd and runners lying down on the lawn afterwards.
 
 Finishing in the town centre is practical too. Cafés, the supermarket and most accommodation are within walking distance, so you can get from the finish line to a hot shower and a pie without needing a car. Westport is a small town, and on race day the square is the obvious place to be.
 
@@ -76,8 +77,9 @@ Westport also has a small regional airport just outside town, with scheduled fli
 
 Runners and supporters handle a point-to-point course in a few common ways. Here is how the day usually goes:
 
-- **Transport to the start**: runners usually get to the start in the gorge by organised transport or a shared car, because the course ends a long way from where it begins
-- **Relay changeovers**: relay teams typically decide in advance who drives which leg, since teammates need to be waiting at each handover point
+- **Transport to the start**: full and half marathon runners taking the buses must line up at Victoria Square by 6:30am for departures from 6:45am. The 10km runners and walkers must make their own way to the Buller Bridge picnic area.
+- **Road closure**: State Highway 6 closes to ordinary traffic between Inangahua Junction and Four Mile Junction from 8am to 10am.
+- **Relay changeovers**: each team is limited to one support vehicle and must display its pass on the right front windscreen.
 - **Sandflies**: West Coast sandflies are real, and anyone standing still at a start or changeover point usually wears repellent
 - **Weather**: the coast gets heavy rain in any season, so experienced runners pack a light shell even for a February race
 - **Paying**: New Zealand runs almost entirely on contactless cards and EFTPOS, and tipping in cafés is not expected

@@ -40,11 +40,12 @@ draft: false
 eventOrganizer:
   name: Les Petits As
   url: https://www.lespetitsas.com
+updatedDate: '2026-12-31'
 ---
 
 ## Eleven days of under-14 tennis
 
-This is the 45th edition of Les Petits As – Le Mondial Wilson. It is one of the best-known junior events in the sport. The players are all under 14, and the field draws boys and girls from across the world to a small town at the foot of the Pyrenees.
+This is the 45th edition of Les Petits As – Le Mondial Wilson. It is one of the best-known junior events in the sport. The players are all 14 or younger, and the field draws boys and girls from across the world to a small town at the foot of the Pyrenees.
 
 The 2027 programme covers January 21-31. National qualifications come first, on January 21. The main draw final is on January 31. The tournament has a long record of spotting future stars. Rafael Nadal and Martina Hingis are both former champions, and plenty of later Grand Slam players came through its draws as children.
 

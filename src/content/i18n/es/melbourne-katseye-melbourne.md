@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-katseye-melbourne
-srcHash: '39fb55f9156d'
+srcHash: 'e00d10afbc53'
 title: 'KATSEYE en Melbourne: fechas, entradas y recinto (Melbourne)'
 description: Las fechas de KATSEYE en Melbourne son el 23, 24 y 25 de febrero de 2027. Los tres conciertos son en el Rod Laver Arena, dentro de Melbourne Park, a poca distancia a pie al este del centro y de la estación de Flinders Street.
 quickAnswer: Las fechas de KATSEYE en Melbourne son el 23, 24 y 25 de febrero de 2027. Los tres conciertos son en el Rod Laver Arena, dentro de Melbourne Park, a un corto paseo al este del centro y de la estación de Flinders Street. En la página de eventos del sitio de Melbourne & Olympic Parks figuran los espectáculos del Rod Laver Arena con sus enlaces de venta de entradas. La mayoría del público llega en tranvía o en tren, ya que en las noches de evento los aparcamientos del recinto se llenan.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Rod Laver Arena?
     a: Desde la estación de Flinders Street, atraviese Birrarung Marr y cruce el puente Tanderrum para entrar en Melbourne Park. La línea 70 del tranvía para justo delante del recinto, y las estaciones de Richmond y Jolimont quedan a poca distancia a pie. En las noches de concierto, las plazas de aparcamiento del recinto son escasas.
   - q: ¿Dónde se publican las entradas y la información de los conciertos?
-    a: En el sitio web de Melbourne & Olympic Parks figuran los eventos del Rod Laver Arena, junto con los enlaces de venta y las normas del recinto, como la política de bolsos.
+    a: En el sitio web de Melbourne & Olympic Parks figuran los eventos del Rod Laver Arena, junto con los enlaces de venta y las normas del recinto, como la política de bolsos. Los menores de 12 años deben ir acompañados de su padre, madre o tutor, que debe ser mayor de 18 años.
   - q: ¿Qué tiempo hace en Melbourne a finales de febrero?
     a: 'Es el final del verano: hace calor, a veces mucho, y el tiempo es muy cambiante, ya que al anochecer puede entrar un viento fresco del sur. Como el recinto está cubierto, el tiempo solo influye en las colas y en el trayecto a pie de ida y vuelta. La mayoría de los habitantes de la ciudad lleva una prenda ligera de abrigo.'
   - q: ¿Dónde se puede comer cerca del Rod Laver Arena?
@@ -50,7 +50,7 @@ Como el recinto está cubierto, la lluvia no detiene el concierto. Sí influye, 
 
 ## El acceso a Melbourne Park
 
-Melbourne & Olympic Parks gestiona multitudes como estas durante todo el año y tiene la rutina muy rodada. Algunas costumbres locales hacen la noche más sencilla:
+Melbourne & Olympic Parks gestiona multitudes como estas durante todo el año y tiene la rutina muy rodada. Dentro del recinto, los menores de 12 años deben ir acompañados de su padre, madre o tutor, que debe ser mayor de 18 años. Algunas costumbres locales hacen la noche más sencilla:
 
 - **Las entradas van en el móvil.** Antes de llegar a los tornos, el público suele tener ya la entrada abierta y el brillo de la pantalla al máximo, porque la cobertura junto a los accesos falla en cuanto se concentran allí miles de personas.
 - **Se paga con tarjeta o con el móvil.** En los puestos de comida y los bares del recinto lo habitual es el pago sin contacto, y en Australia no se espera propina.
@@ -68,6 +68,6 @@ Hacia el oeste, en cambio, se llega a los callejones del centro en torno a Flind
 
 ## Cuando se encienden las luces
 
-Al acabar un concierto con el Rod Laver Arena lleno, todo el mundo sale a la vez. El público se reparte entre el puente Tanderrum hacia la estación de Flinders Street, el camino hacia el este hasta la estación de Richmond y el tranvía 70 en la parada 7B. En las noches de grandes eventos suele haber servicios adicionales, pero aun así los andenes se abarrotan durante los primeros veinte minutos.
+Al acabar un concierto en el Rod Laver Arena, todo el mundo sale a la vez. El público se reparte entre el puente Tanderrum hacia la estación de Flinders Street, el camino hacia el este hasta la estación de Richmond y el tranvía 70 en la parada 7B. En las noches de grandes eventos suele haber servicios adicionales, pero aun así los andenes se abarrotan durante los primeros veinte minutos.
 
 Quienes no tienen prisa suelen bajar hasta el río o acercarse a Richmond para tomar algo tarde mientras la aglomeración se disipa. Con tres noches seguidas, muchos repiten exactamente lo mismo al día siguiente.

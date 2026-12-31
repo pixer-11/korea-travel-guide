@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: baguio-baguio-city-market
-srcHash: 'fa9bee0c4462'
+srcHash: 'd1e49e2d011c'
 title: 'Mercado de la Ciudad de Baguio: Guía de Viaje (4.3★)'
 description: El Mercado de la Ciudad de Baguio (Baguio City Market) se extiende por Magsaysay Avenue y abre todos los días de 4am a 7pm; lo mejor es ir temprano. De 7am a 9am entre semana o de 7am a 8am los fines de semana es cuando está más tranquilo. 4.3★ (11,851 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Mercado de la Ciudad de Baguio (Baguio City Market) se extiende por Magsaysay Avenue y abre todos los días de 4am a 7pm; lo mejor es ir temprano. De 7am a 9am entre semana o de 7am a 8am los fines de semana es cuando está más tranquilo. Evita el horario de mediodía a 6pm los fines de semana, cuando se llena de gente. Ve por las fresas, verduras de montaña, mermelada de ube, textiles tejidos y café de Benguet, y calcula una hora o dos para recorrer bien las secciones techadas.
 faq:
   - q: ¿Cuál es el horario del Mercado de la Ciudad de Baguio?
-    a: Abre todos los días de 4:00 AM a 7:00 PM, los siete días de la semana, sin días de cierre indicados.
+    a: Abre todos los días de 4:00 AM a 7:00 PM.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, de 7am a 9am es cuando hay más calma; los fines de semana la ventana tranquila es más corta, aproximadamente de 7am a 8am, antes de que se acumule la gente.
   - q: ¿Qué horario debería evitar?
     a: Trata de evitar el horario de mediodía a 6pm los fines de semana. Es el tramo de más movimiento, cuando tanto compradores como grupos turísticos llenan los pasillos.
   - q: ¿Cómo se llega al Mercado de la Ciudad de Baguio?
-    a: Está en Magsaysay Avenue, a 10–15 minutos caminando cuesta abajo desde Session Road, o un corto trayecto en jeepney o Grab marcado como 'Market' desde cualquier punto del centro de la ciudad.
+    a: Está en Magsaysay Avenue, a 10–15 minutos caminando cuesta abajo desde Session Road. Desde el centro de la ciudad, toma un jeepney con el letrero 'Market' o pide un auto por Grab.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Planea al menos una hora, idealmente dos, ya que el mercado abarca secciones de productos frescos, mercado húmedo, textiles y productos secos que es fácil pasar por alto si vas con prisa.
 ---
@@ -28,7 +28,7 @@ No es un solo edificio, sino todo un distrito — mercado húmedo, productos sec
 
 El mercado está justo sobre Magsaysay Avenue, a 10–15 minutos caminando cuesta abajo desde Session Road, la principal arteria comercial de Baguio. Los jeepneys marcados como "Market" circulan constantemente desde el centro de la ciudad y te dejan en la entrada principal.
 
-Si vienes desde Burnham Park, simplemente sigue el flujo de gente hacia el noroeste. Todos en esa dirección se dirigen al mismo lugar. Los taxis y los conductores de Grab lo conocen simplemente como "Baguio Public Market".
+Si vienes desde Burnham Park, sigue a la gente hacia el noroeste, en dirección al mercado. Los taxis y los conductores de Grab lo conocen simplemente como "Baguio Public Market".
 
 ## Qué ver y comer
 
@@ -39,7 +39,7 @@ Además de la comida, busca:
 - **Mermelada de ube y conservas de fresa**: los souvenirs comestibles clásicos de Baguio
 - **Granos de café arábica y de Benguet**, a menudo tostados localmente
 - **Textiles tejidos ikat y artesanías de la Cordillera**: bolsos, caminos de mesa, ponchos
-- **Mangos deshidratados, garrapiñada de maní (peanut kisses) y pasteles de arroz**
+- **Mangos deshidratados, garrapiñada de maní y pasteles de arroz**
 - **Secciones de pescado y carne del mercado húmedo**, si quieres la experiencia completa y sin filtros del mercado
 
 El olor cambia de cuadra en cuadra — intenso y salado cerca de los puestos de pescado, dulce y a levadura cerca de las panaderías, y a tierra donde los sacos de arroz y tubérculos se apilan hasta la altura del pecho.
@@ -62,4 +62,4 @@ Usa calzado que no te importe que se moje o se ensucie un poco cerca de las secc
 
 El error más grande que cometen los visitantes es tratar esto como un mercado de fotos rápidas. Es enorme y como un laberinto. Reserva tiempo de verdad, o te perderás secciones enteras (el área de textiles y los pisos superiores de productos secos son fáciles de pasar por alto sin darte cuenta).
 
-Dado que este es uno de los lugares más visitados de Baguio, no esperes una experiencia tranquila y poco concurrida. Planifica según los datos de afluencia mencionados arriba en lugar de esperar pasillos vacíos. La mañana temprano es tu mejor estrategia cualquier día de la semana.
+Dado que este es uno de los lugares más visitados de Baguio, no esperes una experiencia tranquila y poco concurrida. Evita las horas de mayor afluencia si quieres tener espacio para recorrer los puestos con calma. La mañana temprano es tu mejor estrategia cualquier día de la semana.

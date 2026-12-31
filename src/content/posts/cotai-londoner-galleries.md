@@ -44,10 +44,10 @@ faq:
   - q: What are the opening hours?
     a: Small galleries often change their opening hours between exhibitions. Check online or ask the hotel concierge before making a special trip.
   - q: What else is nearby?
-    a: The Venetian Macao, with its indoor canals and gondolas, and The Parisian Macao, with its half-scale Eiffel Tower, are both close by. Taipa Village, with Rua do Cunha and the Taipa Houses–Museum, is a short taxi ride away.
+    a: The Venetian Macao, with its indoor canals, and The Parisian Macao, with its half-scale Eiffel Tower, are both close by. Taipa Village, with Rua do Cunha and the Taipa Houses–Museum, is a short taxi ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Art behind a Westminster façade
@@ -90,7 +90,7 @@ A gallery inside a casino resort mixes two sets of norms, and it helps to know b
 
 The gallery fits neatly into a loop of the Strip's biggest sights. Within walking distance or a short shuttle ride:
 
-- **The Venetian Macao.** It has indoor canals with gondolas under a painted sky, plus a huge shopping arcade.
+- **The Venetian Macao.** It has indoor canals under a painted sky, plus a huge shopping arcade.
 - **The Parisian Macao.** Its half-scale Eiffel Tower replica is the Strip's main photo stop after dark.
 - **The Londoner's own façade.** Step back outside to see the clock tower and Westminster-style frontage properly. It looks very different from the street than from inside.
 

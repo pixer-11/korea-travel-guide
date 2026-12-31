@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: jordan-hong-kong-heritage-museum
-srcHash: '2e01d6758eeb'
+srcHash: '008624063218'
 title: 'Museo del Patrimonio de Hong Kong: guía de viaje de Sha Tin (4.3★)'
 description: 'El Museo del Patrimonio de Hong Kong se encuentra en Sha Tin, Nuevos Territorios, junto al río Shing Mun, y es uno de los museos más grandes y visitados del territorio. 4.3★ (7.982 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: El Museo del Patrimonio de Hong Kong se encuentra en Sha Tin, Nuevos Territorios, junto al río Shing Mun, y es uno de los museos más grandes y visitados del territorio. La mejor hora para ir es un día de semana por la mañana, justo a la apertura de las 10:00, ya que los fines de semana recibe multitudes y permanece cerrado todo el martes. Conviene reservar entre dos y tres horas para recorrer con calma la galería de Bruce Lee, la sala de ópera cantonesa y las galerías de diseño.
+quickAnswer: El Museo del Patrimonio de Hong Kong se encuentra en Sha Tin, Nuevos Territorios, junto al río Shing Mun, y es uno de los museos más grandes y visitados del territorio. Lo mejor es ir el lunes o de miércoles a viernes, justo cuando abre a las 10:00, ya que los fines de semana recibe multitudes y los martes cierra, salvo que sean festivos. Conviene reservar entre dos y tres horas para recorrer con calma la galería de Bruce Lee, la sala de ópera cantonesa y las galerías de diseño.
 faq:
   - q: ¿Está el Museo del Patrimonio de Hong Kong realmente en Jordan?
     a: 'No: se encuentra en Sha Tin, Nuevos Territorios, a unos 30-40 minutos de Jordan pasando por la estación de Che Kung Temple, en la línea Tuen Ma.'
   - q: ¿Cuál es el horario de apertura?
-    a: De 10:00 a 18:00 de miércoles a viernes, de 10:00 a 19:00 los fines de semana, y de 10:00 a 18:00 el lunes. Permanece cerrado todo el martes.
+    a: El museo abre de 10:00 a 18:00 los lunes y de miércoles a viernes, y de 10:00 a 19:00 los fines de semana y festivos. Cierra los martes, salvo que sean festivos, y los dos primeros días del Año Nuevo chino. En Nochebuena y la víspera del Año Nuevo chino, el horario es de 10:00 a 17:00. La taquilla cierra 30 minutos antes que el museo.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Hay que prever entre dos y tres horas para ver bien la exposición de Bruce Lee, la Sala del Patrimonio de la Ópera Cantonesa y las galerías de los Nuevos Territorios.
+    a: Hay que prever entre dos y tres horas para ver bien la exposición de Bruce Lee, la Sala del Patrimonio de la Ópera Cantonesa y las galerías de diseño.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Las mañanas de días de semana, justo a la apertura de las 10:00, son el momento más tranquilo. Se trata de un museo muy popular, así que las tardes de fin de semana y los períodos de vacaciones escolares se llenan rápidamente.
+    a: El momento más tranquilo es justo a la apertura de las 10:00, los lunes y de miércoles a viernes. Se trata de un museo muy popular, así que las tardes de fin de semana y los períodos de vacaciones escolares se llenan rápidamente.
   - q: ¿Qué hay cerca para combinar la visita con otra actividad?
     a: El centro comercial New Town Plaza y el paseo del río Shing Mun están ambos a poca distancia a pie del museo, cerca de la estación de Sha Tin.
 ---
@@ -32,29 +32,28 @@ Otra opción es viajar hasta la estación de Sha Tin y tomar un taxi o la red de
 
 ## Qué ver dentro, y por qué merece la pena
 
-La exposición permanente sobre Bruce Lee es el mayor atractivo del museo: llena una galería con sus notas manuscritas, vestuario de películas y nunchakus, y resulta absorbente incluso para quien solo sea un aficionado ocasional. Solo esta sala merece 30 a 40 minutos.
+La exposición sobre Bruce Lee, que puede visitarse hasta julio de 2029, es el mayor atractivo del museo. Sus notas manuscritas, el vestuario de sus películas y sus nunchakus llenan una galería que resulta fascinante incluso para los aficionados ocasionales. Solo esta sala merece 30 a 40 minutos.
 
 Más allá de Bruce Lee, no conviene perderse:
 
 - La Sala del Patrimonio de la Ópera Cantonesa, con un escenario recreado y elaborados trajes bordados bajo una iluminación tenue y teatral
-- La Sala del Patrimonio de los Nuevos Territorios, que recorre la vida de los clanes rurales, los pueblos de pescadores y los asentamientos amurallados de antes de que la ciudad los absorbiera
 - Las galerías rotativas de diseño y arte contemporáneo del piso superior, que cambian cada pocos meses
 
 La mayoría de los visitantes recorre el museo completo en dos o tres horas. Si el tiempo apremia, conviene priorizar Bruce Lee y la ópera cantonesa: son las dos salas de las que más se habla después de la visita.
 
 ## Cuándo ir
 
-El museo permanece cerrado todo el martes, así que no conviene planear una visita ese día. De miércoles a viernes abre de 10:00 a 18:00; los fines de semana amplía el horario hasta las 19:00.
+El museo cierra los martes, salvo que sean festivos, y los dos primeros días del Año Nuevo chino. Abre de 10:00 a 18:00 los lunes y de miércoles a viernes, y de 10:00 a 19:00 los fines de semana y festivos. En Nochebuena y la víspera del Año Nuevo chino abre de 10:00 a 17:00. La taquilla cierra 30 minutos antes que el museo.
 
-Dada la popularidad de este museo tanto entre los visitantes como entre los grupos escolares, las mañanas de días de semana, justo después de la apertura, son notablemente más tranquilas que las tardes o cualquier franja de fin de semana. Si solo se puede ir un sábado o domingo, es mejor llegar cerca de las 10:00 que después del almuerzo, cuando los grupos turísticos y las familias con niños llenan las galerías.
+Dada la popularidad de este museo tanto entre los visitantes como entre los grupos escolares, los lunes y de miércoles a viernes, justo después de abrir por la mañana, hay bastante menos gente que por las tardes o a cualquier hora del fin de semana. Si solo se puede ir un sábado o domingo, es mejor llegar cerca de las 10:00 que después del almuerzo, cuando los grupos turísticos y las familias con niños llenan las galerías.
 
 ## Cómo visitarlo como un local
 
-Conviene pagar la entrada con tarjeta Octopus si se dispone de una: es la forma habitual en que los residentes de Hong Kong pagan casi todo, incluida la entrada al museo, y evita tener que buscar efectivo en la taquilla.
+Si se visita una exposición especial de pago, conviene usar la tarjeta Octopus si se dispone de una. Es la forma habitual en que los residentes de Hong Kong pagan casi todo y evita tener que buscar efectivo en la taquilla.
 
-El error más común entre quienes visitan el museo por primera vez es tratarlo como un complemento rápido de una salida de compras por Sha Tin y recorrerlo a las carreras en menos de una hora. Tanto la galería de Bruce Lee como la sala de ópera cantonesa premian la calma: conviene leer los textos de las paredes, ver los breves videos en bucle y no limitarse a fotografiar y seguir de largo.
+El error más común entre quienes visitan el museo por primera vez es tratarlo como un complemento rápido de una salida de compras por Sha Tin y recorrerlo a las carreras en menos de una hora. Tanto la galería de Bruce Lee como la sala de ópera cantonesa merecen una visita pausada. Antes de seguir, conviene leer los textos de las paredes y ver los breves videos que se reproducen en bucle.
 
-Como se trata de un museo realmente concurrido y no de un secreto tranquilo entre locales, la mejor táctica para evitar las multitudes es el horario, no el itinerario: mañanas de días de semana, justo a la apertura de las 10:00, antes de que lleguen los grupos escolares a media mañana. Por lo general, se permite fotografiar sin flash en la mayoría de las galerías permanentes, aunque algunas exposiciones rotativas lo restringen; los carteles a la entrada de cada sala lo indican.
+Como se trata de un museo muy concurrido y no de un rincón tranquilo que solo conocen los vecinos, lo mejor para evitar las multitudes es llegar el lunes o de miércoles a viernes a las 10:00, justo cuando abre, antes de que lleguen los grupos escolares a media mañana. Por lo general, se permite fotografiar sin flash en la mayoría de las galerías permanentes, aunque algunas exposiciones rotativas restringen la fotografía. Conviene consultar los carteles a la entrada de cada sala.
 
 Conviene completar la visita con un paseo posterior por el malecón del río Shing Mun, un tramo realmente agradable y sin prisas que la mayoría de los turistas se saltan por completo al volver hacia la estación.
 

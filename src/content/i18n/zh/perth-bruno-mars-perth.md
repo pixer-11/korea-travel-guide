@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: perth-bruno-mars-perth
-srcHash: '1f61097396ff'
+srcHash: '6d6914cea7ad'
 title: 布鲁诺·马尔斯珀斯演唱会：日期、门票与场馆（珀斯）
 description: 布鲁诺·马尔斯（Bruno Mars）「浪漫巡演」（The Romantic Tour）珀斯站在Optus体育场（Optus Stadium）连演两晚，日程为2027年2月13日（周六）和14日（周日），嘉宾为Tyla和以DJ Pee .Wee身份登台的安德森·帕克（Anderson .Paak）。
 quickAnswer: 布鲁诺·马尔斯（Bruno Mars）「浪漫巡演」（The Romantic Tour）珀斯站在Optus体育场（Optus Stadium）连演两晚，日程为2027年2月13日（周六）和14日（周日），暖场嘉宾为Tyla和以DJ Pee .Wee身份登台的安德森·帕克（Anderson .Paak）。门票及官方活动信息均发布在ticketmaster.com.au。大多数歌迷乘火车到珀斯体育场站（Perth Stadium Station），或从东珀斯步行经马塔加鲁普桥（Matagarup Bridge）前往。
 faq:
   - q: 布鲁诺·马尔斯珀斯演唱会是哪天？
-    a: 珀斯站日程为2027年2月13日（周六）和2月14日（周日），地点为Optus体育场，属于「浪漫巡演」（The Romantic Tour）的一站。周日那场恰逢情人节。
+    a: 珀斯站日程为2027年2月13日（周六）和2月14日（周日），地点为Optus体育场，属于「浪漫巡演」（The Romantic Tour）的一站。周日那场恰逢情人节。两天的入场时间均为下午5点。
   - q: 门票在哪里出售？
     a: 门票及官方活动信息均发布在澳大利亚Ticketmaster网站，网址为ticketmaster.com.au。当前票价和座位选项也在该页面上显示。
   - q: 珀斯站的暖场嘉宾是谁？
@@ -26,7 +26,7 @@ faq:
 
 ## 演出阵容
 
-暖场阵容本身就值得早点入场。率先登台的是南非歌手Tyla，她那首融合amapiano曲风的流行单曲《Water》曾风靡全球。安德森·帕克（Anderson .Paak）也会亮相，这次用的是他打碟时的艺名DJ Pee .Wee。
+暖场阵容本身就值得早点入场。南非歌手Tyla是暖场嘉宾之一，她那首融合amapiano曲风的流行单曲《Water》曾风靡全球。安德森·帕克（Anderson .Paak）也会亮相，这次用的是他打碟时的艺名DJ Pee .Wee。
 
 两人的合作渊源颇深。布鲁诺·马尔斯与安德森·帕克曾以组合Silk Sonic的名义合作录音，那张70年代灵魂乐风格的专辑《An Evening with Silk Sonic》为他们拿下了一大把格莱美奖。布鲁诺自己的作品更是多年来体育场全场大合唱的保留曲目：
 
@@ -35,7 +35,7 @@ faq:
 - 《Locked Out of Heaven》
 - 《Just the Way You Are》
 
-各环节的开演时间和出场顺序以Ticketmaster活动页面为准。
+两晚的入场时间均为下午5点。
 
 ## 如何前往Optus体育场
 
@@ -58,7 +58,7 @@ faq:
 场馆内的情况：
 
 - **付款**：酒吧和餐饮摊位普遍使用银行卡和手机支付。
-- **入场**：体育场在其官网上公布入场须知，包括箱包规定。
+- **入场**：体育场在其官网上公布入场须知，包括箱包规定。两场演出均须出示手机电子票，不接受屏幕截图。
 - **离场**：返场结束后，乘火车的歌迷需按引导排队进站。走回桥对面的东珀斯，往往比排队等车更快。
 - **住宿**：外地游客通常住在中央商务区、北桥（Northbridge）或东珀斯。皇冠珀斯（Crown Perth）旗下的酒店就在伯斯伍德一侧，步行到球场很近。
 

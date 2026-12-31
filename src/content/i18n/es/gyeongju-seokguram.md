@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: gyeongju-seokguram
-srcHash: 'f57694329a83'
+srcHash: '6cacd7238bf4'
 title: 'Seokguram: Guía de viaje de Gyeongju (4,4★)'
-description: 'Seokguram es la gruta-santuario de la dinastía Silla en el monte Tohamsan, famosa por su sereno Buda de granito con vistas al mar del Este, y abre todos los días de 9:00 a 18:00. 4,4★ (8.082 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Seokguram es la gruta-santuario de la dinastía Silla en el monte Tohamsan, famosa por su sereno Buda de granito con vistas al mar del Este, y abre todos los días de 9:00 a 18:00. Ve justo a las 9:00 o después de las 17:00 para evitar los autobuses turísticos: los fines de semana se llena mucho entre las 10:00 y las 17:00. Combínalo con el cercano templo Bulguksa (Bulguksa Temple) y reserva medio día para los dos.'
+description: 'Seokguram es la gruta-santuario de la dinastía Silla en el monte Tohamsan, famosa por su sereno Buda de granito con vistas al mar del Este, y abre todos los días a las 9:00. 4,4★ (8.082 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Seokguram es la gruta-santuario de la dinastía Silla en el monte Tohamsan, famosa por su sereno Buda de granito con vistas al mar del Este, y abre todos los días a las 9:00. La última entrada es a las 17:00 de noviembre a enero, a las 17:30 en febrero y octubre y a las 18:00 de marzo a septiembre. Ve justo a las 9:00 para evitar los autobuses turísticos. Los fines de semana se llena mucho entre las 10:00 y las 17:00. Combínalo con el cercano templo Bulguksa (Bulguksa Temple) y reserva medio día para los dos.
 faq:
   - q: ¿Cuál es el horario de Seokguram?
-    a: Abre todos los días de 9:00 a 18:00, sin diferencias entre días laborables y fines de semana.
+    a: Seokguram abre todos los días a las 9:00. La última entrada es a las 17:00 de noviembre a enero, a las 17:30 en febrero y octubre y a las 18:00 de marzo a septiembre.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
-    a: Entre semana está tranquilo durante todo el día. Los fines de semana, el momento más tranquilo es de 17:00 a 18:00, justo antes del cierre; intenta evitar de 10:00 a 17:00 los sábados y domingos, cuando hay más aglomeración.
+    a: Entre semana está tranquilo durante todo el día. Los fines de semana, ve justo a las 9:00 o, de marzo a septiembre, después de las 17:00 pero antes de la última entrada a las 18:00. Intenta evitar la franja de 10:00 a 17:00 los sábados y domingos, cuando hay más aglomeraciones.
   - q: ¿Cómo llego a Seokguram desde el centro de Gyeongju?
     a: Está a unos 20 minutos en coche; la mayoría de los visitantes va en taxi, coche de alquiler o autobús local. Consulta los horarios de autobús vigentes en el lugar, ya que las rutas pueden cambiar según la temporada.
   - q: ¿Cuánto tiempo debo reservar para la visita?
@@ -34,21 +34,21 @@ Si dependes del transporte público, consulta los horarios de autobús vigentes 
 
 ## Lo que realmente verás
 
-No te acercas directamente al Buda. Una barrera de cristal protege la escultura, instalada hace décadas después de que la humedad y el aliento de los turistas comenzaran a dañar la piedra.
+No te acercas directamente al Buda. Hace décadas se instaló una barrera de cristal para proteger la escultura después de que la humedad y el aliento de los visitantes empezaran a dañar la piedra.
 
 Desde allí, miras a través del cristal hacia una cámara tenue y abovedada. El rostro del Buda es sereno, casi con los párpados entornados, iluminado por una luz ambiental suave en lugar de luz solar directa.
 
-A su alrededor, relieves más pequeños recorren las paredes: guardianes, discípulos, un Avalokiteshvara de mil brazos. Dedica también unos minutos a la terraza exterior, donde en un día despejado se puede ver el mar del Este entre los árboles.
+A su alrededor, relieves más pequeños de guardianes y discípulos recorren las paredes, y justo detrás del Buda se encuentra el Avalokiteshvara de once rostros. Dedica también unos minutos a la terraza exterior, donde en un día despejado se puede ver el mar del Este entre los árboles.
 
 Calcula entre 30 y 45 minutos en la gruta en sí, más si te demoras en la terraza o recorres el sendero que baja hasta Bulguksa.
 
 ## Cuándo ir
 
-Seokguram abre todos los días de 9:00 a 18:00, sin variación según el día de la semana. Entre semana, el ritmo se mantiene bastante uniforme durante todo el horario.
+Seokguram abre todos los días a las 9:00. La última entrada es a las 17:00 de noviembre a enero, a las 17:30 en febrero y octubre y a las 18:00 de marzo a septiembre. Entre semana, el ritmo se mantiene bastante uniforme durante todo el horario.
 
 Los fines de semana son otra historia. La afluencia aumenta de forma constante desde las 10:00 y se mantiene alta hasta aproximadamente las 17:00; ese es el tramo que conviene evitar si quieres tener espacio frente al Buda.
 
-La última hora antes del cierre, de 17:00 a 18:00, es sistemáticamente el momento más tranquilo del fin de semana. Ir temprano, justo a las 9:00, funciona bien cualquier día de la semana.
+De marzo a septiembre, la hora de 17:00 a 18:00 es siempre la más tranquila del fin de semana. Ir temprano, justo a las 9:00, funciona bien cualquier día de la semana.
 
 La primavera y el otoño ofrecen el clima más agradable para caminar y vistas costeras más despejadas; el verano añade humedad y neblina que pueden empañar la vista al mar desde la terraza.
 
@@ -56,11 +56,11 @@ La primavera y el otoño ofrecen el clima más agradable para caminar y vistas c
 
 Seokguram atrae mucho tráfico de autobuses turísticos, así que elegir bien el momento de la visita importa más que en casi cualquier otro lugar de Gyeongju.
 
-- **Llega a la apertura (9:00) o en la última hora (17:00–18:00)** para evitar lo peor de la aglomeración, especialmente los fines de semana.
-- **Combínalo con el templo Bulguksa**: la mayoría de la gente visita ambos en una sola salida, ya sea yendo en coche a cada uno por separado o caminando por el sendero que los conecta.
+- **Llega a las 9:00 o, de marzo a septiembre, entre las 17:00 y las 18:00** para evitar las mayores aglomeraciones, especialmente los fines de semana.
+- **Combínalo con el templo Bulguksa**. La mayoría de la gente visita ambos en una sola salida, ya sea yendo en coche a cada uno por separado o caminando por el sendero que los conecta.
 - **Viste con recato y habla en voz baja** cerca de la entrada de la gruta; sigue siendo un lugar de culto activo, no solo una pieza de museo.
-- **No esperes poder tocar ni fotografiar de cerca al Buda**: la barrera de cristal protectora hace que las fotos con el móvil a través de ella suelan salir con mucho reflejo, así que no esperes demasiado.
-- **Paga en efectivo o con tarjeta en la taquilla**; no hay un sistema de reservas elaborado, pero cuenta con una breve caminata desde el aparcamiento o la parada de autobús hasta la gruta.
+- **No toques ni fotografíes al Buda**. Para proteger las tallas, está prohibido hacer fotos en el interior de la gruta.
+- **La entrada es gratuita**. Cuenta con una breve caminata desde el aparcamiento o la parada de autobús hasta la gruta.
 
 El error más común: tratar Seokguram como una parada rápida de cinco minutos. El entorno —la subida, el bosque, la vista desde la terraza— forma parte de la experiencia tanto como la propia escultura, así que reserva tiempo de verdad en lugar de ir con prisas.
 

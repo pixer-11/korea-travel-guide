@@ -62,18 +62,12 @@ place:
 tags:
   - nagoya
   - museum
-quickAnswer: >-
-  The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's
-  Nishi Ward, inside a red-brick former Toyoda spinning mill near Sako Station.
-  It's open Tuesday to Sunday, 9:30am–5pm, closed Mondays, and gets busiest
-  10am–5pm on weekends, so aim for a weekday morning. Budget two to three hours
-  to see the working textile looms and the origins of the car company that grew
-  from them.
+quickAnswer: The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's Nishi Ward, inside a red-brick former Toyoda spinning mill near Sako Station. It's normally open Tuesday to Sunday from 9:30am to 5pm, with the Monday closure moving to Tuesday when Monday is a national holiday. It gets busiest from 10am to 5pm on weekends, so aim for a weekday morning. Budget two to three hours to see the working textile looms and the origins of the car company that grew from them.
 faq:
   - q: How do I get to the Toyota Commemorative Museum of Industry and Technology?
     a: Take the Meitetsu Nagoya Main Line to Sako Station, one stop from Meitetsu Nagoya, then walk about 5 minutes. JR trains don't stop there.
   - q: What are the opening hours?
-    a: Tuesday to Sunday, 9:30am–5pm. It's closed all day Monday, so plan around that if you're building a Nagoya itinerary.
+    a: The museum opens from 9:30am to 5pm, with last admission at 4:30pm. It closes on Mondays, or the following Tuesday when Monday is a national holiday, and over the year-end and New Year holidays. A renovation closure is planned from October 10, 2027, with no reopening date announced.
   - q: When is the quietest time to visit?
     a: Weekday mornings right after the 9:30am opening are calmest. Weekends see heavy crowds between 10am and 5pm, so avoid that window if possible.
   - q: How long should I spend there?
@@ -82,7 +76,7 @@ faq:
     a: Noritake Garden, the ceramics maker's former factory site turned public park, is an easy walk away and makes a good pairing for a half-day out in Nishi Ward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -111,7 +105,7 @@ Signage is in Japanese and English throughout, and the live demonstrations are t
 
 ## When to go
 
-The museum is closed every Monday, open Tuesday through Sunday from 9:30am to 5pm. Weekends get busy, with families and tour groups filling the textile hall by late morning.
+The museum opens from 9:30am to 5pm, with last admission at 4:30pm. It closes on Mondays, or the following Tuesday when Monday is a national holiday, and over the year-end and New Year holidays. Renovations are due to close the museum from October 10, 2027, with no reopening date announced. Check the official website before planning a visit around that date. Weekends get busy, with families and tour groups filling the textile hall by late morning.
 
 If you can, come on a weekday and arrive close to opening. You'll get the loom demonstrations with more room to actually see the machinery, rather than craning over shoulders. Plan for two to three hours, longer if you're mechanically inclined and want to read every panel.
 
@@ -128,4 +122,4 @@ The most common mistake is treating this as a quick photo-op car museum and blow
 
 ## Nearby
 
-Noritake Garden, the ceramics company's leafy former factory grounds, is a short walk away and pairs naturally with a museum visit, both sites share the same industrial-heritage thread running through Nishi Ward. If you have a full day, combine the two before heading back toward central Nagoya for dinner.
+Noritake Garden, the ceramics company's leafy former factory grounds, is a short walk away and pairs naturally with a museum visit. Both sites tell part of Nishi Ward's industrial history. If you have a full day, combine the two before heading back toward central Nagoya for dinner.

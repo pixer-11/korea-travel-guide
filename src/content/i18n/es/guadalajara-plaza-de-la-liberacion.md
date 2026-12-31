@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-plaza-de-la-liberacion
-srcHash: '27c96d8b4963'
+srcHash: '1866db333777'
 title: 'Plaza de la Liberación: guía de viaje de Guadalajara (4.7★)'
 description: 'En la Zona Centro de Guadalajara, la Plaza de la Liberación es una amplia explanada de piedra que une la parte posterior de la Catedral con la fachada de columnas del Teatro Degollado. 4.7★ (14,440 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Zona Centro de Guadalajara, la Plaza de la Liberación es una amplia explanada de piedra que une la parte posterior de la Catedral con la fachada de columnas del Teatro Degollado. Al tratarse de una plaza pública, permanece abierta las 24 horas y la entrada es gratuita. Basta con dedicarle entre 30 y 60 minutos, aunque la visita puede ocupar media jornada si se suman los murales de Orozco del Palacio de Gobierno y el paseo hasta el Hospicio Cabañas.
@@ -26,7 +26,7 @@ Esta es la Plaza de la Liberación. La mayoría de los tapatíos la conocen tamb
 
 Puede recorrerse a cualquier hora del día o de la noche, sin necesidad de boleto. Cualquier paseo por el centro acaba pasando por ella, así que conviene no atravesarla con prisa.
 
-## Las dos copas y la cadena rota
+## Hidalgo y la historia de la plaza
 
 La «liberación» del nombre alude a Miguel Hidalgo, cuya estatua se levanta en la plaza. Fue aquí, en Guadalajara, donde Hidalgo promulgó en diciembre de 1810, en los primeros meses de la Guerra de Independencia, su decreto de abolición de la esclavitud. La plaza conmemora aquel acto, y por eso la figura del prócer mira hacia la explanada y no hacia la catedral.
 
@@ -80,4 +80,4 @@ Al ser uno de los rincones más visitados de la ciudad, no espere tranquilidad. 
 
 Al mediodía, el sol cae con dureza sobre la piedra descubierta, y aquí la sombra escasea en comparación con la vecina Plaza de Armas, bordeada de árboles. Si pasa por la plaza en las horas centrales del día, tome rápidamente sus fotos y vaya a refugiarse bajo los árboles.
 
-El mejor momento es el final de la tarde. La luz baja del poniente incide de lleno en las columnas del teatro, y las torres de la catedral destacan contra el cielo del este. Al caer la noche se iluminan la catedral, el Palacio de Gobierno y el Teatro Degollado. Aunque la plaza está abierta a todas horas, a altas horas de la noche conviene no salirse del eje principal iluminado entre la catedral y la Plaza Tapatía. Para volver, es preferible recurrir a una aplicación de transporte antes que deambular por las calles laterales.
+El mejor momento es el final de la tarde. La luz baja del poniente incide de lleno en las columnas del teatro, y las torres de la catedral destacan contra el cielo del oeste. Al caer la noche se iluminan la catedral, el Palacio de Gobierno y el Teatro Degollado. Aunque la plaza está abierta a todas horas, a altas horas de la noche conviene no salirse del eje principal iluminado entre la catedral y la Plaza Tapatía. Para volver, es preferible recurrir a una aplicación de transporte antes que deambular por las calles laterales.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-kenshi-yonezu-concert-mexico-city
-srcHash: 'b522e4192aec'
+srcHash: 'f2ca5a8f783b'
 title: 米津玄师墨西哥城演唱会：日期、门票与场馆（墨西哥城）
 description: 米津玄师墨西哥城演唱会的日期为2027年2月9日（星期二），地点是体育宫（Palacio de los Deportes），门票通过ticketmaster.com.mx发售。
 quickAnswer: 米津玄师墨西哥城演唱会的日期为2027年2月9日（星期二）晚上8点，地点是体育宫（Palacio de los Deportes），门票通过ticketmaster.com.mx发售。这场演出属于KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST巡演，也是他在墨西哥城的首场演出。
@@ -33,7 +33,7 @@ faq:
 
 ## 在Ticketmaster México购票
 
-本场演出的门票在ticketmaster.com.mx的米津玄师艺人页面发售，座位图也一并公布。该页面还列出了各档票价和场馆内各区域的布局。
+本场演出的门票在ticketmaster.com.mx的米津玄师艺人页面发售。座位图展示了场馆内各区域的布局。
 
 Ticketmaster是体育宫常用的票务合作方。在墨西哥城的大型演出中，场馆外常有非官方渠道倒卖门票，这类门票入场时不受任何保障。大多数歌迷会把门票存在手机上的Ticketmaster应用里，而不是只靠一张截图。
 
@@ -56,4 +56,4 @@ Ticketmaster是体育宫常用的票务合作方。在墨西哥城的大型演�
 - **返程**：返场曲目结束后，Uber和滴滴的接客车辆会扎堆在出口附近。许多人会先步行离开体育中心几个街区再叫车。
 - **住宿**：外地歌迷一般住在罗马区（Roma）、孔德萨区（Condesa）或历史中心区（Centro Histórico），再搭车或乘地铁穿城前往。
 
-每场活动的携包规定和开门时间，都公布在Ticketmaster的活动页面和场馆官网上。演出在星期二，不少本地歌迷下班后直接赶来，加上工作日的车流，体育中心周边的街道会相当拥挤。
+禁止携带双肩背包和普通手提包入场。小型手提包和腰包的尺寸不得超过11 × 16厘米。透明塑料、乙烯基或PVC材质的包尺寸不得超过30 × 15 × 30厘米。演出在星期二，不少本地歌迷下班后直接赶来，加上工作日的车流，体育中心周边的街道会相当拥挤。

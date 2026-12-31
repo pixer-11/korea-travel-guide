@@ -67,32 +67,18 @@ quickAnswer: >-
   whole site, longer if you're into military history.
 faq:
   - q: How do I get to Fort Siloso?
-    a: >-
-      Take the free Sentosa Bus A to its last stop on Siloso Road, or walk/cycle
-      along the coastal path from Siloso Beach; it's about a 10-15 minute walk
-      from the beach entrance.
+    a: Take the free Sentosa Bus A to its last stop on Siloso Road, or walk/cycle along the coastal path from Siloso Beach; it's about a 10-15 minute walk from the beach entrance.
   - q: How long should I spend at Fort Siloso?
-    a: >-
-      Plan on at least two hours to see the Surrender Chambers, gun batteries,
-      tunnels, and Skywalk without rushing; history buffs often stay closer to
-      three.
+    a: Plan on at least two hours to see the Surrender Chambers, gun batteries, tunnels, and Skywalk without rushing; history buffs often stay closer to three.
   - q: When is Fort Siloso least crowded?
-    a: >-
-      Weekdays are quiet 9am-10am and 5pm-6pm during the 9am-6pm opening hours.
-      On weekends, arrive between 9am and 11am before tour groups build up; try
-      to avoid the 2pm-6pm stretch.
+    a: Weekdays are quiet 9am-10am and 5pm-6pm during the 9am-6pm opening hours. On weekends, arrive between 9am and 11am before tour groups build up; try to avoid the 2pm-6pm stretch.
   - q: Is Fort Siloso good for kids?
-    a: >-
-      Yes, the interactive touchscreens, real artillery you can approach, and
-      the Skywalk boardwalk keep most kids engaged, though the Surrender
-      Chambers' wartime themes suit older children better.
+    a: Yes, the interactive touchscreens, real artillery you can approach, and the Skywalk boardwalk keep most kids engaged, though the Surrender Chambers' wartime themes suit older children better.
   - q: What else is near Fort Siloso?
-    a: >-
-      Siloso Beach is a short walk away, and the Sentosa Merlion and cable car
-      station are reachable on the same free shuttle bus route.
+    a: Siloso Beach is a short walk away, and the cable car station is reachable on the same free shuttle bus route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-31'
 ---
 You reach Fort Siloso by walking, cycling, or taking the free Sentosa Bus A to the very end of Siloso Road, where the jungle canopy thickens and the coastline juts out toward the Strait of Singapore. This is the only fully preserved coastal fort left in the country, built by the British in the 1880s and expanded through both World Wars to guard the harbour approach.
 
@@ -128,6 +114,6 @@ Entry is ticketed at the gate or in advance online; check current admission pric
 
 ## Nearby stops worth combining
 
-Fort Siloso sits close enough to Siloso Beach that you can walk from the fort's entrance to the sand in a few minutes, making it an easy pairing for a half-day itinerary. The Sentosa Merlion and cable car station are a short ride away on the same free shuttle bus route.
+Fort Siloso sits close enough to Siloso Beach that you can walk from the fort's entrance to the sand in a few minutes, making it an easy pairing for a half-day itinerary. The cable car station is a short ride away on the same free shuttle bus route.
 
 If military history has hooked you, the nearby Images of Singapore exhibits and the Sentosa Nature Discovery trail add context to the island's wartime and ecological past without requiring a separate trip out.

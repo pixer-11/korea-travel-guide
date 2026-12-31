@@ -60,13 +60,7 @@ place:
 tags:
   - chinatown
   - street food
-quickAnswer: >-
-  Chinatown Complex on Smith Street is Singapore's largest hawker centre, with
-  hundreds of stalls on the second floor above a wet market. Go on a weekday
-  morning (before 11am) or mid-afternoon (2-4pm) to skip the lunch crush, bring
-  small cash, and target famous names like Liao Fan Hawker Chai Tow Kway and the
-  queue-heavy Hong Kong Soya Sauce Chicken Rice stall. Budget 45-90 minutes and
-  expect to share a table.
+quickAnswer: Chinatown Complex on Smith Street is Singapore's largest hawker centre, with hundreds of stalls on the second floor above a wet market. Go on a weekday morning before 11am or between 2pm and 4pm to skip the lunch crush, and bring small notes. For Liao Fan Soya Sauce Chicken Rice & Noodle, go from 10:30am to 3:30pm Monday to Saturday. Budget 45-90 minutes and expect to share a table.
 faq:
   - q: How do I get to Chinatown Complex by MRT?
     a: Take the North-East Line or Downtown Line to Chinatown Station, use Exit A, then walk about 5-8 minutes along Pagoda Street to Smith Street. Outram Park Station is a bit further but works if you're coming from the East-West or Thomson-East Coast lines.
@@ -75,15 +69,15 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings before 11am or mid-afternoon (2-4pm) are quietest. Avoid weekday lunch (12-1:30pm) and weekend late mornings, when both the market and food stalls are at their busiest.
   - q: How long should I plan to spend there?
-    a: Budget 45-90 minutes for a meal, longer if you want to browse the ground-floor wet market or queue for a Michelin-listed stall like the soya sauce chicken rice counter.
+    a: Budget 45–90 minutes for a meal, longer if you want to browse the basement wet market or queue for Liao Fan's soya sauce chicken rice.
   - q: What else is nearby to combine with a meal?
     a: Buddha Tooth Relic Temple and Sri Mariamman Temple are both within easy walking distance, and Amoy Street Food Centre offers a second hawker option if you want to keep exploring Chinatown's food scene.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
-Chinatown Complex is not a polished food hall. It's a working wet market with a sprawling hawker centre stacked above it, and that's exactly the appeal. With hundreds of stalls spread across the second floor, it's widely regarded as Singapore's biggest hawker centre, and its 4.2 rating from nearly 9,000 reviews reflects sheer density of good, cheap options rather than any single showstopper. This is where you eat like the neighborhood does: fast, plastic stools, one dish at a time.
+Chinatown Complex is not a polished food hall. It's a working wet market with a sprawling hawker centre stacked above it, and that's exactly the appeal. With hundreds of stalls spread across the second floor, it's widely regarded as Singapore's biggest hawker centre, with plenty of good, inexpensive food to choose from. This is where you eat like the neighborhood does: fast, plastic stools, one dish at a time.
 
 ## Getting there
 
@@ -91,17 +85,17 @@ The complex sits at 335 Smith Street, in Chinatown. The closest MRT stop is Chin
 
 ## What to eat
 
-Head straight to the second floor for cooked food; the ground floor is the wet market (produce, meat, dry goods), worth a walk-through but not where you'll sit down to eat. Stalls worth seeking out by name include Liao Fan Hawker Chai Tow Kway, a Michelin-recognized operation known for its char siu and soya sauce chicken rice lineage, and the perennially long-queued Hong Kong Soya Sauce Chicken Rice & Noodle stall. Both have drawn Michelin Bib Gourmand attention in past years.
+Head straight to the second floor for cooked food. The wet market (produce, meat, dry goods) is in the basement, worth a walk-through but not where you'll sit down to eat. One stall worth seeking out by name is Liao Fan Soya Sauce Chicken Rice & Noodle at #02-126, where the queue is often long. The original stall earned a Michelin star each year from 2016 to 2019.
 
 Beyond the headline names, look for stalls specializing in single dishes done well: fish soup, oyster omelette, carrot cake (chai tow kway, both the black sugar-glazed and white versions), popiah, and claypot rice. As with most hawker centres, the rule of thumb is to follow the stall with the visible queue of locals, not tourists. It's usually a sign the kitchen is turning out a single specialty fast and fresh rather than a broad, mediocre menu.
 
 ## When to go
 
-Weekday mornings before 11am are calmest, since the market and food stalls open early and the lunch office crowd hasn't arrived yet. The worst crush is weekday lunch (12-1:30pm) and weekend late mornings, when both tourists and residents converge. A mid-afternoon visit tends to be calmer if you want to try the famous stalls without a long wait, though be aware some vendors sell out or close once their day's batch is gone, especially the Michelin-listed ones.
+Weekday mornings before 11am are calmest, since the market and food stalls open early and the lunch office crowd hasn't arrived yet. The worst crush is weekday lunch (12-1:30pm) and weekend late mornings, when both tourists and residents converge. A mid-afternoon visit tends to be calmer, though some vendors sell out or close once their day's batch is gone, especially the Michelin-listed ones. Liao Fan opens from 10:30am to 3:30pm Monday to Saturday and closes on Sundays.
 
 ## How to visit like a local
 
-Given how popular and frequently written-up this hawker centre now is, don't expect a quiet, undiscovered find, it draws heavy tourist traffic on top of its market-day regulars, so the practical local move is timing, not secrecy. Locals eat in shifts: an early market run, then a fast lunch, rarely lingering. Payment is mostly cash at older stalls, though a growing number now accept PayNow or card via QR code, carry small bills to avoid holdups at the till.
+The hawker centre draws plenty of tourists alongside its market-day regulars, so time your visit to avoid the rush. Locals eat in shifts: an early market run, then a fast lunch, rarely lingering. Older stalls mostly take cash, though a growing number now accept PayNow or card via QR code. Carry small notes to avoid delays at the till.
 
 There's no tipping. Claim a table first if the hall is busy (leaving a packet of tissue on the seat is the customary way locals reserve a spot), then order at individual stalls and carry your own tray. There's no table service. Split dishes across two or three stalls between your group rather than ordering a full meal from one counter; that's how regulars sample more for less.
 

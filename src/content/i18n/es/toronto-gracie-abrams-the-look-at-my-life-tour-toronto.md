@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: toronto-gracie-abrams-the-look-at-my-life-tour-toronto
-srcHash: '5625336229c7'
+srcHash: '962c182890ae'
 title: 'Gracie Abrams en Toronto con The Look at My Life Tour: fechas, entradas y recinto'
 description: Las fechas de Gracie Abrams en Toronto dentro de The Look at My Life Tour son el 18 y el 19 de febrero de 2027. Ambas noches tienen como escenario el Scotiabank Arena, en 40 Bay Street, junto a Union Station.
-quickAnswer: Las fechas de Gracie Abrams en Toronto dentro de The Look at My Life Tour son el 18 y el 19 de febrero de 2027. Las dos noches tienen lugar en el Scotiabank Arena, situado en 40 Bay Street, junto a Union Station. La información sobre entradas y horarios figura en el calendario de eventos del pabellón y en los canales oficiales de la artista. La mayoría del público llega a través de Union Station y de los pasillos cubiertos del PATH, lo que le permite resguardarse del frío de febrero.
+quickAnswer: Las fechas de Gracie Abrams en Toronto dentro de The Look at My Life Tour son el 18 y el 19 de febrero de 2027. Las dos noches tienen lugar en el Scotiabank Arena, situado en 40 Bay Street, junto a Union Station. La información sobre entradas y horarios figura en el calendario de eventos del pabellón y en los canales oficiales de la artista. La mayoría del público llega al pabellón a través de Union Station y de los pasillos cubiertos del PATH, pero quienes tengan una entrada de admisión general deben acceder por la Premium Entrance de Bay Street.
 faq:
   - q: ¿Cuáles son las fechas de Gracie Abrams en Toronto?
-    a: Dentro de The Look at My Life Tour, a Toronto le corresponden el 18 y el 19 de febrero de 2027. Ambos conciertos son en el Scotiabank Arena.
+    a: Dentro de The Look at My Life Tour, a Toronto le corresponden el 18 y el 19 de febrero de 2027. Ambos conciertos son a las 20:00 en el Scotiabank Arena.
   - q: ¿Dónde está el Scotiabank Arena y cómo se llega?
     a: El Scotiabank Arena se encuentra en 40 Bay Street, en pleno centro de Toronto y al lado de Union Station. A esta estación llegan la línea 1 de la TTC, los trenes de GO Transit y el UP Express procedente del aeropuerto Pearson. Un pasillo cubierto del PATH une la estación con el pabellón.
   - q: ¿Dónde se publican las entradas y los detalles de los conciertos?
-    a: Los enlaces de venta y la información de los conciertos aparecen en el calendario de eventos del Scotiabank Arena y en los canales oficiales de Gracie Abrams. Allí figuran también los precios.
+    a: Los enlaces de venta y la información de los conciertos aparecen en el calendario de eventos del Scotiabank Arena y en los canales oficiales de Gracie Abrams. Para ambos conciertos es obligatorio llevar la entrada en el móvil.
   - q: ¿Qué ropa conviene llevar a un concierto en febrero?
-    a: Lo más práctico es vestir por capas. En febrero, las temperaturas en Toronto quedan muy por debajo de cero, pero el pabellón lleno resulta caluroso. Quien llega por el PATH cubierto desde Union Station puede prescindir a menudo del abrigo más grueso.
+    a: Lo más práctico es vestir por capas. En febrero, las temperaturas en Toronto quedan muy por debajo de cero, pero el pabellón lleno resulta caluroso. Quien llega por el PATH cubierto desde Union Station puede prescindir a menudo del abrigo más grueso, pero quienes tengan una entrada de admisión general deberían abrigarse para caminar por la calle hasta la Premium Entrance de Bay Street.
   - q: ¿Qué se puede hacer cerca del pabellón antes del concierto?
     a: A pocos minutos a pie hacia el oeste se encuentran la Torre CN y el acuario Ripley's Aquarium of Canada. El Salón de la Fama del Hockey (Hockey Hall of Fame) está en el cruce de Yonge con Front, y el mercado St. Lawrence (St. Lawrence Market) queda a unos diez minutos hacia el este, aunque este último solo abre de día.
 ---
 
 ## Dos noches de febrero en Bay Street
 
-Toronto no tendrá un concierto, sino dos. La cantautora estadounidense Gracie Abrams ofrece dos actuaciones consecutivas dentro de The Look at My Life Tour, con fechas el 18 y el 19 de febrero de 2027. Ambas son en el Scotiabank Arena.
+Toronto no tendrá un concierto, sino dos. La cantautora estadounidense Gracie Abrams ofrece dos actuaciones consecutivas dentro de The Look at My Life Tour, con fechas el 18 y el 19 de febrero de 2027. Ambas son a las 20:00 en el Scotiabank Arena.
 
 Abrams compone canciones íntimas, casi como páginas de un diario. En el disco suenan a veces como un susurro, y ella misma ha contado que nacen de su propia vida. En un pabellón, esa intimidad se convierte en miles de voces que devuelven al escenario cada verso de «I Love You, I'm Sorry» o «That's So True». Su trayectoria, desde los primeros temas de *bedroom pop* hasta abrir los conciertos del Eras Tour de Taylor Swift, explica en buena medida que hoy encabece carteles en recintos de este tamaño.
 
@@ -32,7 +32,7 @@ En el exterior, el pabellón da a Maple Leaf Square. Las noches de partido, una 
 
 En los conciertos, la pista suele adaptarse al espectáculo. El nivel 100 rodea el anillo inferior, mientras que el nivel 300 asciende hasta casi tocar el techo. Desde las localidades superiores situadas frente al escenario se domina toda la producción. Las laterales más próximas al escenario, en cambio, sacrifican esa visión de conjunto a cambio de ver mejor a la artista.
 
-## Cómo llegar sin pisar la calle
+## Cómo llegar desde Union Station
 
 En Toronto, febrero trae noches bajo cero y aceras cubiertas de nieve sucia. Por eso tiene tanta importancia el trayecto desde Union Station.
 
@@ -40,6 +40,7 @@ En Toronto, febrero trae noches bajo cero y aceras cubiertas de nieve sucia. Por
 - **GO Transit:** los trenes de GO que recorren toda la región tienen su terminal en Union. Gracias a ello, desplazarse en el día desde Oakville, Hamilton, Barrie u Oshawa resulta perfectamente factible.
 - **Desde el aeropuerto Pearson:** el UP Express llega directamente a Union Station.
 - **Bajo techo:** un pasillo cubierto une Union Station con el pabellón. Forma parte del PATH, la red subterránea y cerrada que se extiende bajo el centro de la ciudad.
+- **Admisión general:** quienes tengan este tipo de entrada deben acceder por la Premium Entrance de Bay Street.
 
 Ir en coche supone enfrentarse al tráfico del centro y a las tarifas de los aparcamientos cercanos en noches de evento. La mayoría de los asistentes prefiere el tren.
 
@@ -48,11 +49,11 @@ Ir en coche supone enfrentarse al tráfico del centro y a las tarifas de los apa
 Se trata de un pabellón lleno, y los alrededores de los accesos se abarrotan. Lo habitual es que los seguidores lleguen una hora o más antes de la apertura de puertas; las primeras colas son las de los puestos de *merchandising*. El público de la primera noche suele ser el más impaciente por ocupar las gradas.
 
 - **Abrigos:** en un pabellón caldeado y repleto, una parka gruesa se convierte en un estorbo. Quienes tienen entrada de pista suelen vestir capas ligeras y dejan el abrigo pesado en el hotel.
-- **Bolsos:** el pabellón publica en su web oficial su política sobre bolsos y sus normas de acceso. Quienes llevan bolsos pequeños pasan antes el control de seguridad.
+- **Bolsos:** la normativa general solo permite bolsos pequeños, bolsos de mano tipo cartera o riñoneras de tamaño inferior a 16,5 × 11,5 cm.
 - **Pagos:** en los puestos de comida y de *merchandising*, lo normal es pagar con tarjeta o sin contacto.
-- **Salida:** tras el bis, todo el mundo se dirige a la vez hacia Union. Quienes esperan unos minutos o caminan hacia el norte por Bay Street suelen librarse de lo peor de la aglomeración en los andenes.
+- **Salida:** una vez que se cruzan las puertas del pabellón para salir, no se puede volver a entrar. Tras el bis, todo el mundo se dirige a la vez hacia Union. Quienes esperan unos minutos o caminan hacia el norte por Bay Street suelen librarse de lo peor de la aglomeración en los andenes.
 
-En la mayoría de los grandes conciertos en los pabellones de Toronto, las entradas son digitales. Con el móvil cargado y la entrada ya guardada en la aplicación de cartera, se cruzan los tornos con mayor rapidez.
+Para ambos conciertos es obligatorio llevar la entrada en el móvil. Con el móvil cargado y la entrada ya guardada en la aplicación de cartera, se cruzan los tornos con mayor rapidez.
 
 ## Dónde suelen alojarse y comer los asistentes
 

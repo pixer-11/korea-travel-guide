@@ -35,7 +35,7 @@ faq:
   - q: How do I get to Rod Laver Arena?
     a: From Flinders Street Station, walk through Birrarung Marr and cross Tanderrum Bridge into Melbourne Park. Tram Route 70 stops right at the arena, and Richmond and Jolimont stations are short walks away. Parking in the precinct is limited on concert nights.
   - q: Where are tickets and show details listed?
-    a: The Melbourne & Olympic Parks website lists Rod Laver Arena's events, with ticket links and venue rules such as the bag policy.
+    a: The Melbourne & Olympic Parks website lists Rod Laver Arena's events, with ticket links and venue rules such as the bag policy. Children under 12 must be accompanied by a parent or guardian over 18.
   - q: What's the weather like in Melbourne in late February?
     a: 'It''s late summer, warm to hot, and changeable: a cool southerly can arrive by evening. The arena has a roof, so the weather only matters for queues and the walk to and from the venue. Most locals bring a light layer.'
   - q: Where can I eat near Rod Laver Arena?
@@ -47,7 +47,7 @@ eventOffers:
 eventOrganizer:
   name: Live Nation Australia
   url: https://www.livenation.com.au/katseye-tickets-adp1609340
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Three nights under the Australian Open roof
@@ -82,7 +82,7 @@ Because the arena has a roof, rain won't stop the show. It does matter for the q
 
 ## Getting through the gates at Melbourne Park
 
-Melbourne & Olympic Parks runs these crowds all year, and the routine is well practised. A few local habits make the night easier:
+Melbourne & Olympic Parks runs these crowds all year, and the routine is well practised. Children under 12 must be accompanied inside the arena by a parent or guardian over 18. A few local habits make the night easier:
 
 - **Tickets are on your phone.** Fans usually have the ticket loaded and the screen brightness up before reaching the turnstiles, because phone signal around the gates gets patchy once thousands of people are standing there.
 - **Pay by card or phone.** Tap-to-pay is the norm at precinct food stalls and bars, and tipping isn't expected in Australia.
@@ -100,6 +100,6 @@ Heading west instead puts you in the CBD laneways around Flinders Lane and Degra
 
 ## When the lights come up
 
-At the end of a sold-out Rod Laver Arena show, everyone leaves at the same moment. The crowd splits three ways: over Tanderrum Bridge toward Flinders Street Station, east to Richmond Station or onto the Route 70 tram at stop 7B. Extra services usually run on big event nights, but the platforms still pack out for the first twenty minutes.
+At the end of a Rod Laver Arena show, everyone leaves at the same moment. The crowd splits three ways: over Tanderrum Bridge toward Flinders Street Station, east to Richmond Station or onto the Route 70 tram at stop 7B. Extra services usually run on big event nights, but the platforms still pack out for the first twenty minutes.
 
 Fans in no hurry often wander down to the river or into Richmond for a late bite until the crush thins out. With three nights in a row, plenty of people do exactly the same thing the next evening.

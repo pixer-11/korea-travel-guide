@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-royal-bc-museum
-srcHash: '76aa4fd57d9f'
+srcHash: '242bb063dabd'
 title: 'Royal BC Museum: guía de viaje de Victoria (4.5★)'
 description: En la calle Belleville (Belleville Street), junto al Inner Harbour de Victoria, se alza el Royal BC Museum, vecino de los edificios del Parlamento de la Columbia Británica y a pocos pasos del Fairmont Empress. Con una valoración de 4.5★ en 11,483 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Royal BC Museum se encuentra en la calle Belleville (Belleville Street), a orillas del Inner Harbour de Victoria. Tiene al lado los edificios del Parlamento de la Columbia Británica (BC Parliament Buildings) y queda a un corto paseo del Fairmont Empress. Tanto entre semana como en fin de semana, la franja más tranquila es de 10am a 11am. Los fines de semana conviene no llegar entre las 12pm y las 4pm, porque es cuando más gente hay en las salas y en el vestíbulo del IMAX.
@@ -22,7 +22,7 @@ faq:
 
 En una misma esquina de la calle Belleville (Belleville Street) conviven una torre de carillón, un conjunto de postes de cedro tallado y un largo edificio de líneas modernistas. Esa esquina es el Royal BC Museum. Al otro lado del césped asoman las cúpulas de cobre de los edificios del Parlamento de la Columbia Británica (BC Parliament Buildings). Si mira en dirección contraria, verá los muelles de los hidroaviones y la fachada cubierta de hiedra del Fairmont Empress.
 
-Figura entre los lugares más visitados de la Columbia Británica y goza de excelentes reseñas, así que no espere estar solo. Reserve de dos a tres horas para las salas y añada otra hora si piensa ver una película IMAX.
+Figura entre los lugares más visitados de la Columbia Británica, así que no espere estar solo. Reserve de dos a tres horas para las salas y añada otra hora si piensa ver una película IMAX.
 
 ## Qué encontrará en las salas
 
@@ -36,7 +36,7 @@ Dentro del edificio se encuentra el cine IMAX Victoria, donde se proyectan docum
 
 Parte de lo mejor del museo está al aire libre. En la esquina de las calles Belleville y Douglas, Thunderbird Park reúne un grupo de tótems tallados por artistas indígenas. Junto a ellos se levanta Wawaditła, la gran casa comunal que el jefe y tallista kwakwaka'wakw Mungo Martin construyó en 1953.
 
-A pocos pasos se encuentra la Helmcken House. Construida en 1852, es una de las casas más antiguas de la Columbia Británica que aún se conservan en su emplazamiento original. Sobre el césped se eleva la torre del carillón del Centenario de los Países Bajos (Netherlands Centennial Carillon), regalo de la comunidad neerlandesa de Victoria. El acceso a los jardines es libre, de modo que son una buena manera de aprovechar veinte minutos mientras llega su hora de entrada.
+A pocos pasos se encuentra la Helmcken House. Construida en 1852, es una de las casas más antiguas de la Columbia Británica que aún se conservan en su emplazamiento original. Sobre el césped se eleva la torre del carillón del Centenario de los Países Bajos (Netherlands Centennial Carillon), regalo de la comunidad neerlandesa de la Columbia Británica. El acceso a los jardines es libre, de modo que son una buena manera de aprovechar veinte minutos mientras llega su hora de entrada.
 
 ## Cómo adelantarse a las multitudes
 
@@ -46,7 +46,7 @@ Aquí lo decisivo es elegir bien el momento. Tanto entre semana como en fin de s
 - **Compre las entradas por internet.** Así se ahorra pasar por taquilla; además, en los días de lluvia las sesiones de IMAX con horario fijo pueden agotarse.
 - **Empiece por la sala más concurrida.** Vaya directamente a la planta de historia natural y deje para después las exposiciones más tranquilas.
 - **Pague con tarjeta.** Se acepta en todas partes, y en una visita al museo no se dan propinas.
-- **Última entrada.** El cierre es a las 5pm. Si llega después de las 3:30pm, no le dará tiempo a ver las salas y una película.
+- **Hora de cierre.** El museo cierra a las 5pm. Si llega después de las 3:30pm, no le dará tiempo a ver las salas y una película.
 
 ## Cómo llegar a pie, en ferri o en hidroavión
 

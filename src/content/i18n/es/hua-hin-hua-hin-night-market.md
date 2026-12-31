@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hua-hin-hua-hin-night-market
-srcHash: '2c3da106ad3b'
+srcHash: '10c94fca4c2c'
 title: 'Mercado Nocturno de Hua Hin: Guía de Viaje (4.2★)'
-description: 'El Mercado Nocturno de Hua Hin abre todas las noches de 18:00 a medianoche en Soi 72 (Dechanuchit Road), en el centro de Hua Hin, a poca distancia a pie de la Torre del Reloj en Phetkasem Road. 4.2★ (25.774 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Mercado Nocturno de Hua Hin abre todas las noches de 18:00 a medianoche en Soi 72 (Dechanuchit Road), en el centro de Hua Hin, a poca distancia a pie de la Torre del Reloj en Phetkasem Road. Los fines de semana, entre las 19:00 y las 22:00 es cuando más gente hay, así que conviene llegar cerca de las 18:00 si se quiere espacio para caminar y poder elegir mesa en los puestos de marisco.
+description: 'El Mercado Nocturno de Hua Hin abre todas las noches de 17:00 a 23:00 en Soi 72 (Dechanuchit Road), en el centro de Hua Hin, a poca distancia a pie de la Torre del Reloj en Phetkasem Road. 4.2★ (25.774 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Mercado Nocturno de Hua Hin abre todas las noches de 17:00 a 23:00 en Soi 72 (Dechanuchit Road), en el centro de Hua Hin, a poca distancia a pie de la Torre del Reloj en Phetkasem Road. Los fines de semana, entre las 19:00 y las 22:00 es cuando más gente hay, así que conviene llegar cerca de las 18:00 si se quiere espacio para caminar y poder elegir mesa en los puestos de marisco.
 faq:
   - q: ¿Cuál es el horario del Mercado Nocturno de Hua Hin?
-    a: Abre todos los días de 18:00 a medianoche, de lunes a domingo.
+    a: Abre todos los días de 17:00 a 23:00, de lunes a domingo.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Conviene evitar el horario de 19:00 a 22:00 los fines de semana, cuando hay más gente. Llegar a la apertura, a las 18:00, permite adelantarse a esa afluencia, y entre semana suele ser más tranquilo.
+    a: Conviene evitar el horario de 19:00 a 22:00 los fines de semana, cuando hay más gente. Llegar a la apertura, a las 17:00, permite adelantarse a esa afluencia, y entre semana suele ser más tranquilo.
   - q: ¿Dónde está exactamente?
     a: Se encuentra en Soi 72 (Dechanuchit Road), en el centro de Hua Hin, comenzando cerca de la Torre del Reloj en Phetkasem Road, a poca distancia a pie de la estación de tren de Hua Hin.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -20,7 +20,7 @@ faq:
 
 ## Una calle de marisco sobre hielo y puestos de souvenirs
 
-Cada noche, a las 18:00, una única calle del centro de Hua Hin se transforma en mercado. Se trata de una hilera continua de puestos a lo largo de Soi 72, también conocida como Dechanuchit Road. La calle comienza cerca del cruce de la Torre del Reloj, en Phetkasem Road.
+Cada tarde, a las 17:00, una única calle del centro de Hua Hin se transforma en mercado. Se trata de una hilera continua de puestos a lo largo de Soi 72, también conocida como Dechanuchit Road. La calle comienza cerca del cruce de la Torre del Reloj, en Phetkasem Road.
 
 Los restaurantes de marisco ocupan el frente de la calle. Sus gambas, cangrejos y pescados enteros reposan sobre camas de hielo picado, y junto a los expositores se despliegan mesas de plástico. Detrás de ellos se alinean hileras de puestos que venden:
 
@@ -29,11 +29,11 @@ Los restaurantes de marisco ocupan el frente de la calle. Sus gambas, cangrejos 
 - Aperitivos como brochetas a la parrilla, roti y arroz con mango
 - Masajes de pies en sillones reclinables
 
-Este es uno de los lugares con más reseñas de Hua Hin y su valoración se mantiene constante. No hay que esperar un rincón secreto: hay que esperar mucha gente.
+ No hay que esperar un rincón secreto: hay que esperar mucha gente.
 
 ## Cómo calcular el momento de la visita
 
-El mercado abre a las 18:00 y cierra a medianoche, los siete días de la semana. Conviene evitar llegar entre las 19:00 y las 22:00 los fines de semana, que es cuando el paseo se llena hombro con hombro y las mejores mesas de marisco se ocupan enseguida.
+El mercado abre a las 17:00 y cierra a las 23:00, los siete días de la semana. Conviene evitar llegar entre las 19:00 y las 22:00 los fines de semana, que es cuando el paseo se llena hombro con hombro y las mejores mesas de marisco se ocupan enseguida.
 
 Llegar justo a las 18:00 permite adelantarse a la afluencia del fin de semana. Entre semana se puede llegar más tarde sin tanta presión. Una hora basta para recorrer los puestos; conviene reservar dos si se va a cenar marisco sentado.
 
@@ -55,4 +55,4 @@ Los precios figuran en los carteles del menú o se indican si se preguntan. Conv
 
 La comida y la ropa se pagan en efectivo, en baht tailandeses. Los billetes pequeños son mucho más prácticos que los grandes. En los puestos de comida el precio es fijo. En los puestos de ropa y souvenirs, un pequeño regateo educado es habitual, sobre todo si se compran varios artículos. Conviene mantener el tono ligero y sonreír; si el precio no baja, lo mejor es seguir caminando, porque el mismo pantalón suele aparecer tres puestos más adelante.
 
-En los carritos de aperitivos no se espera propina. En los restaurantes de marisco con mesa, dejar el cambio pequeño es una cortesía habitual. Para el masaje de pies, es costumbre dar una pequeña propina al terapeuta. Al terminar un aperitivo, conviene buscar los cubos de basura cerca de los carritos: la calle es estrecha y se despeja muy rápido a medianoche.
+En los carritos de aperitivos no se espera propina. En los restaurantes de marisco con mesa, dejar el cambio pequeño es una cortesía habitual. Para el masaje de pies, es costumbre dar una pequeña propina al terapeuta. Al terminar un aperitivo, conviene buscar los cubos de basura cerca de los carritos. La calle es estrecha y el mercado cierra a las 23:00.

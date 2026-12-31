@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lima-jorge-drexler-en-lima
-srcHash: 'f30aa2029857'
+srcHash: 'd61a76a17ae3'
 title: 'Jorge Drexler en Lima: fechas, entradas y recinto (Lima)'
 description: La fecha del concierto de Jorge Drexler en Lima es el viernes 12 de febrero de 2027, y el escenario es el Anfiteatro del Parque de la Exposición, en el centro de la ciudad.
-quickAnswer: La fecha del concierto de Jorge Drexler en Lima es el viernes 12 de febrero de 2027, y el escenario es el Anfiteatro del Parque de la Exposición, en el centro de la ciudad. Este anfiteatro al aire libre se encuentra dentro del parque, entre el Paseo Colón y la Vía Expresa, y desde la estación Estadio Nacional del Metropolitano se llega con un breve paseo. Las categorías y los precios de las entradas figuran en la página de venta del promotor, no en esta guía.
+quickAnswer: La fecha del concierto de Jorge Drexler en Lima es el viernes 12 de febrero de 2027, y el escenario es el Anfiteatro del Parque de la Exposición, en el centro de la ciudad. Este anfiteatro al aire libre se encuentra dentro del parque, entre el Paseo Colón y la Vía Expresa, y desde la estación Estadio Nacional del Metropolitano se llega con un breve paseo. El concierto es a las 20:00 y las entradas se venden exclusivamente a través de Ticketmaster.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Jorge Drexler en Lima?
-    a: La fecha es el viernes 12 de febrero de 2027, y el escenario es el Anfiteatro del Parque de la Exposición, en el centro de Lima, en el límite entre el Cercado y Santa Beatriz.
+    a: El concierto es el viernes 12 de febrero de 2027 a las 20:00 en el Anfiteatro del Parque de la Exposición, en el centro de Lima, en el límite entre el Cercado y Santa Beatriz.
   - q: ¿Cuál es la forma más sencilla de llegar al Parque de la Exposición?
     a: El Metropolitano, el sistema de autobuses de tránsito rápido, para en la estación Estadio Nacional, a poca distancia a pie. Desde Miraflores o Barranco, el trayecto en coche por la Vía Expresa dura entre 20 y 30 minutos aproximadamente si hay poco tráfico. Los viernes por la tarde suele ser mucho más lento.
   - q: ¿El recinto es cubierto o al aire libre?
@@ -22,11 +22,11 @@ faq:
 
 Antes de dedicarse por completo a la música, Jorge Drexler se formó en Montevideo como médico otorrinolaringólogo. En 2005, «Al otro lado del río», de la película *Diarios de motocicleta*, le valió el Óscar a la mejor canción original. Con ese premio se convirtió en el primer uruguayo en ganar un Óscar.
 
-Sus canciones se apoyan en los juegos de palabras, la ciencia y una guitarra serena, y aun así funcionan muy bien ante un público multitudinario. Con *Tinta y tiempo* (2022) obtuvo el Grammy Latino al Álbum del Año. En Lima, sus seguidores se saben de memoria todo el repertorio: desde «Todo se transforma» y «Movimiento» hasta «Universos paralelos» o «Tocarte», el tema que grabó con C. Tangana. Como el orden de las canciones lo decide el propio artista, ninguna de ellas está garantizada.
+Sus canciones se apoyan en los juegos de palabras, la ciencia y una guitarra serena, y aun así funcionan muy bien ante un público multitudinario. En 2022 publicó *Tinta y tiempo*. En Lima, sus seguidores se saben de memoria todo el repertorio: desde «Todo se transforma» y «Movimiento» hasta «Universos paralelos» o «Tocarte», el tema que grabó con C. Tangana. Como el orden de las canciones lo decide el propio artista, ninguna de ellas está garantizada.
 
 ## El 12 de febrero de 2027, en el Anfiteatro
 
-La fecha limeña es el viernes 12 de febrero de 2027. El recinto es el Anfiteatro del Parque de la Exposición, una gradería al aire libre en forma de cuenco situada dentro de uno de los parques más antiguos de la ciudad.
+El concierto de Lima es el viernes 12 de febrero de 2027 a las 20:00. Las entradas se venden exclusivamente a través de Ticketmaster, tanto en línea como en sus centros de atención. Los niños deben tener al menos 8 años, contar con entrada y acudir acompañados de un adulto responsable. El recinto es el Anfiteatro del Parque de la Exposición, una gradería al aire libre en forma de cuenco situada dentro de uno de los parques más antiguos de la ciudad.
 
 El parque se diseñó para la Exposición Internacional de Lima de 1872. Su Palacio de la Exposición, construido en la época del hierro fundido, alberga hoy el Museo de Arte de Lima (MALI). Una vez cruzada la entrada, el visitante encuentra además:
 

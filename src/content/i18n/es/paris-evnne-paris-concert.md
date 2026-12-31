@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: paris-evnne-paris-concert
-srcHash: 'd5a9c17322e6'
+srcHash: 'b730d563c6ff'
 title: 'Concierto de EVNNE en París: fechas, entradas y recinto'
-description: El concierto de EVNNE en París es el domingo 14 de febrero de 2027. El organizador publica las entradas, el recinto y el horario de apertura de puertas en su web oficial de venta.
-quickAnswer: El concierto de EVNNE en París es el domingo 14 de febrero de 2027. El organizador publica las entradas, el recinto y el horario de apertura de puertas en su web oficial de venta. El público suele repartirse entre la pista de pie, que en Francia se llama fosse, y las gradas con asiento, conocidas como gradins. Para llegar, la mayoría recurre al metro o al RER. Si el concierto acaba tarde, la vuelta a casa se hace en los autobuses nocturnos Noctilien.
+description: El concierto de EVNNE en París es el domingo 14 de febrero de 2027 en Le Bataclan, en el número 50 del boulevard Voltaire de París.
+quickAnswer: El concierto de EVNNE en París es el domingo 14 de febrero de 2027 en Le Bataclan, en el número 50 del boulevard Voltaire de París. El público suele repartirse entre la pista de pie, que en Francia se llama fosse, y las gradas con asiento, conocidas como gradins. Para llegar, la mayoría recurre al metro o al RER. Si el concierto acaba tarde, la vuelta a casa se hace en los autobuses nocturnos Noctilien.
 faq:
   - q: ¿Cuándo es el concierto de EVNNE en París?
-    a: Es el domingo 14 de febrero de 2027, día de San Valentín. El organizador publica la hora de apertura de puertas y la del espectáculo en su página oficial de venta de entradas.
+    a: Es el domingo 14 de febrero de 2027, día de San Valentín. Según Le Bataclan, el concierto es a las 18:30.
   - q: ¿Dónde se consultan el recinto y las entradas oficiales?
-    a: El organizador publica el recinto, la hora de apertura de puertas y los enlaces de venta en su web oficial. La ley francesa prohíbe revender entradas sin su permiso, de modo que su propio servicio de reventa, cuando existe, es la opción segura para comprar de segunda mano.
+    a: El recinto es Le Bataclan, en 50 Boulevard Voltaire, 75011 París, y los enlaces de venta figuran en la web oficial del organizador. La ley francesa prohíbe revender entradas sin su permiso, de modo que su propio servicio de reventa, cuando existe, es la opción segura para comprar de segunda mano.
   - q: ¿Qué diferencia hay entre las entradas de fosse y las de gradins?
     a: La fosse es la pista de pie sin numerar situada delante del escenario, donde la posición depende de lo pronto que se haga cola. Los gradins son asientos numerados en las gradas con una vista fija, por lo que quienes tienen asiento suelen llegar mucho más cerca de la hora del espectáculo.
   - q: ¿Cómo vuelve la gente a casa tras un concierto un domingo por la noche en París?
-    a: Las noches de domingo el metro cierra antes que los fines de semana. A partir de entonces, los autobuses nocturnos Noctilien recorren la ciudad desde nudos como Gare de Lyon, Châtelet y Gare de l'Est.
+    a: Las noches de domingo el metro cierra antes que las de viernes y sábado. A partir de entonces, los autobuses nocturnos Noctilien recorren la ciudad desde nudos como Gare de Lyon, Châtelet y Gare de l'Est.
   - q: ¿Qué se puede llevar al recinto?
-    a: Las salas de París registran los bolsos en aplicación del plan de seguridad Vigipirate, así que con un bolso pequeño se pasa antes. El móvil y la barra luminosa oficial son lo habitual, pero las cámaras profesionales de objetivos intercambiables se rechazan sistemáticamente.
+    a: Le Bataclan prohíbe el acceso con bolsos y maletas de más de 25 litros. Quienes tengan 16 o 17 años deben llevar una autorización de sus padres. El móvil y la barra luminosa oficial son lo habitual, pero las cámaras profesionales de objetivos intercambiables se rechazan sistemáticamente.
 ---
 
 ## San Valentín en clave de K-pop
@@ -26,7 +26,7 @@ El grupo nació del programa de supervivencia *Boys Planet*, de Mnet, y debutó 
 
 ## Fechas, entradas y recinto
 
-El único dato fijo es la fecha: el 14 de febrero de 2027. En su web oficial, el organizador publica el recinto, la hora de apertura de puertas y los enlaces de venta. Esa página es la referencia, no lo que los fans vuelven a compartir en redes.
+La fecha es el 14 de febrero de 2027 y, según Le Bataclan, el concierto es a las 18:30. El recinto es Le Bataclan, en 50 Boulevard Voltaire, 75011 París, y los enlaces de venta figuran en la web oficial del organizador. Esa página es la referencia, no lo que los fans vuelven a compartir en redes.
 
 En los conciertos de París, las entradas suelen ser de dos grandes tipos:
 
@@ -50,7 +50,7 @@ En los conciertos de K-pop en París, el público de pie suele hacer horas de co
 Esto es lo que los asistentes suelen tener en cuenta ese día:
 
 - **Productos oficiales**: el puesto suele abrir antes que las puertas, y su cola puede ser tan larga como la de entrada
-- **Seguridad**: en virtud del plan de seguridad francés Vigipirate, las salas de París registran los bolsos, así que con uno pequeño se pasa antes
+- **Seguridad**: Le Bataclan prohíbe el acceso con bolsos y maletas de más de 25 litros y no permite volver a entrar una vez que se ha salido
 - **Cámaras**: lo habitual es usar el móvil, mientras que las cámaras profesionales de objetivos intercambiables se rechazan sistemáticamente
 - **Barra luminosa**: la barra oficial de EVNNE es la que llena la sala de luz, y a veces se sincroniza con la iluminación del espectáculo
 

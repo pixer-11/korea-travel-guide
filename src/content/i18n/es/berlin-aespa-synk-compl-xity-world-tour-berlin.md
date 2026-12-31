@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: '5cffbbe84f5e'
+srcHash: 'd4f962c2ec68'
 title: 'Gira mundial ''Synk: Complæxity'' de Aespa en Berlín: fechas, entradas y recinto (Berlín)'
 description: 'El concierto berlinés de la gira mundial ''Synk: Complæxity'' de Aespa es el 26 de enero de 2027 en el Uber Arena, en el barrio de Friedrichshain, y las entradas se venden a través de la programación del propio recinto.'
 quickAnswer: 'El concierto berlinés de la gira mundial ''Synk: Complæxity'' de Aespa es el 26 de enero de 2027 en el Uber Arena, en el barrio de Friedrichshain, y las entradas se venden a través de la programación del propio recinto. Desde la estación de Warschauer Straße, con servicio de S-Bahn y de la línea U1, se llega al pabellón en un corto paseo; junto a él se extiende la East Side Gallery.'
@@ -28,7 +28,7 @@ Karina, Giselle, Winter y Ningning integran este grupo de SM Entertainment, que 
 
 Durante años, el pabellón se llamó Mercedes-Benz Arena. En él juegan el club de hockey sobre hielo Eisbären Berlin y el equipo de baloncesto Alba Berlin, por lo que las gradas son muy empinadas y desde los anfiteatros superiores se mira la pista casi en vertical.
 
-En los conciertos, la disposición habitual combina una pista de pie con gradas escalonadas en tres de los lados. Los asientos de los sectores laterales más cercanos al escenario suelen ofrecer mejor visibilidad que el fondo de la pista. En la web del propio recinto figuran su calendario de eventos, los planos de asientos y los enlaces de venta de entradas. Los menores de seis años no pueden asistir y los de seis a 15 años deben ir acompañados de uno de sus padres, de su tutor legal o de un adulto autorizado.
+En los conciertos, la disposición habitual combina una pista de pie con gradas escalonadas en tres de los lados. Los asientos de los sectores laterales más cercanos al escenario suelen ofrecer mejor visibilidad que el fondo de la pista. En la web del propio recinto figuran su calendario de eventos, los planos de asientos y los enlaces de venta de entradas. Los menores de seis años no pueden asistir y los de seis a 15 años deben ir acompañados de uno de sus padres, de su tutor legal o de un adulto autorizado. Cada asistente puede llevar un solo bolso pequeño que no supere el tamaño A4.
 
 ## Cómo llegar a la Uber Platz
 

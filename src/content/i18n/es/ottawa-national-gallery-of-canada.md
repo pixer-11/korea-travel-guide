@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: ottawa-national-gallery-of-canada
-srcHash: '3f6e2c4c609c'
+srcHash: '9d599acaa0a9'
 title: 'Galería Nacional de Canadá: guía de viaje de Ottawa (4.7★)'
 description: 'En el 380 de Sussex Drive, en Ottawa, a pocos pasos del mercado ByWard y de la Colina del Parlamento, se alza la Galería Nacional de Canadá. 4.7★ (10,958 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Galería Nacional de Canadá se encuentra en el 380 de Sussex Drive, en Ottawa, a poca distancia a pie del mercado ByWard (ByWard Market) y de la Colina del Parlamento (Parliament Hill). Abre de martes a domingo a partir de las 9:30am y cierra los lunes; los jueves prolonga su horario hasta las 8pm. Los momentos de mayor tranquilidad son el sábado o el domingo de 10am–11am, o el jueves después de las 5pm. La mayor afluencia se concentra los fines de semana de 1pm–4pm.
+quickAnswer: La Galería Nacional de Canadá se encuentra en el 380 de Sussex Drive, en Ottawa, a poca distancia a pie del mercado ByWard (ByWard Market) y de la Colina del Parlamento (Parliament Hill). Abre de martes a domingo a partir de las 9:30am, los jueves prolonga su horario hasta las 8pm y, desde principios de mayo hasta mediados de octubre, también abre los lunes. Los momentos de mayor tranquilidad son el sábado o el domingo de 10am–11am, o el jueves después de las 5pm. La mayor afluencia se concentra los fines de semana de 1pm–4pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Galería Nacional de Canadá?
     a: Durante el fin de semana, la franja más tranquila es la de 10am–11am. Entre semana, la hora de menor afluencia es de 5pm–6pm, algo que solo resulta posible los jueves, cuando la galería permanece abierta hasta las 8pm. Conviene evitar los fines de semana entre la 1pm y las 4pm, el tramo de mayor afluencia.
   - q: ¿Abre la Galería Nacional de Canadá los lunes?
-    a: No. Cierra los lunes, y de martes a domingo abre a las 9:30am. La mayoría de los días cierra a las 5pm, y los jueves, a las 8pm. Como el horario puede variar en torno a los días festivos, consulte antes el sitio web oficial.
+    a: Sí, desde principios de mayo hasta mediados de octubre abre los lunes de 9:30am a 5pm. El resto del año cierra la mayoría de los lunes y abre de martes a domingo a las 9:30am. La mayoría de los días cierra a las 5pm, y los jueves, a las 8pm. Como el horario puede variar en torno a los días festivos, consulte antes el sitio web oficial.
   - q: ¿Cómo se llega a la Galería Nacional en transporte público?
     a: Tome la Línea 1 del O-Train (Confederation Line) hasta la estación Rideau (Rideau Station). Desde allí, camine unos 10–15 minutos hacia el norte, atravesando el mercado ByWard, hasta el 380 de Sussex Drive.
   - q: ¿Cuánto tiempo conviene dedicar a la galería?
     a: Calcule entre dos y tres horas para recorrer las salas de arte canadiense e indígena, la colección internacional y la Capilla Rideau. Si hay una gran exposición temporal o desea hacer una pausa en alguna de las dos cafeterías, reserve algo más de tiempo.
   - q: ¿Qué se puede ver en los alrededores?
-    a: Justo al lado se encuentran la Basílica Catedral de Notre-Dame, al otro lado de Sussex Drive; la Real Casa de la Moneda de Canadá (Royal Canadian Mint), en el edificio contiguo; Nepean Point y el parque Major's Hill, detrás de la galería, y el mercado ByWard, a pocos minutos a pie en dirección sur. La Colina del Parlamento queda a menos de 20 minutos andando.
+    a: En los alrededores encontrará la Basílica Catedral de Notre-Dame, al otro lado de Sussex Drive, y la Real Casa de la Moneda de Canadá (Royal Canadian Mint), en el edificio contiguo. Detrás de la galería están Kìwekì Point y el parque Major's Hill, y a pocos minutos a pie en dirección sur queda el mercado ByWard. La Colina del Parlamento queda a menos de 20 minutos andando.
 ---
 
 ## Cristal, granito y una larga rampa
@@ -30,7 +30,7 @@ En lo alto espera el Gran Salón, una sala de cristal de techos altos con vistas
 
 Antes de cruzar la puerta, aguarda la araña. En la explanada de la entrada se alza *Maman*, el gigantesco bronce de Louise Bourgeois. Sus patas son tan largas que los visitantes pasan por debajo sin agacharse. De su cuerpo cuelga un saco con huevos de mármol.
 
-Es la fotografía de Ottawa que nadie se pierde, así que a cualquier hora razonable habrá un pequeño grupo posando entre sus patas. Para captar la silueta completa recortada contra el cristal, dispare desde las escaleras; si prefiere ver detrás las dos agujas plateadas de la Basílica Catedral de Notre-Dame, colóquese del lado de Sussex Drive.
+Es la fotografía de Ottawa que nadie se pierde, así que a cualquier hora razonable habrá un pequeño grupo posando entre sus patas. Para captar la silueta completa recortada contra el cristal, dispare desde el lado de Sussex Drive. Si prefiere ver detrás las dos agujas plateadas de la Basílica Catedral de Notre-Dame, colóquese del lado de la galería.
 
 ## Las salas que guardan el país
 
@@ -47,7 +47,7 @@ Hay una sala que sorprende a casi todos. La Capilla Rideau reproduce el interior
 
 ## La larga tarde de los jueves
 
-El horario esconde una particularidad que merece la pena tener en cuenta. La galería abre de martes a domingo a las 9:30am y permanece cerrada los lunes. Casi todos los días cierra a las 5pm, pero los jueves alarga la jornada hasta las 8pm.
+El horario esconde una particularidad que merece la pena tener en cuenta. La galería abre de martes a domingo a las 9:30am. Desde principios de mayo hasta mediados de octubre también abre los lunes, pero el resto del año cierra la mayoría de los lunes. Casi todos los días cierra a las 5pm, pero los jueves alarga la jornada hasta las 8pm.
 
 Esa tarde del jueves es clave. Entre semana, la franja más tranquila va de 5pm–6pm, y el jueves es el único día laborable en que las puertas siguen abiertas a esa hora. Las multitudes del día se dispersan y la luz sobre el río va cambiando a través del cristal de la Columnata. No hay mejor momento para recorrer sin prisas las salas de arte canadiense.
 
@@ -55,7 +55,7 @@ Los museos modifican su calendario en torno a los días festivos y las exposicio
 
 ## Cómo llegar al 380 de Sussex Drive
 
-La galería ocupa un tramo de Sussex Drive en el límite del barrio de Lowertown, entre el mercado ByWard y Nepean Point.
+La galería ocupa un tramo de Sussex Drive en el límite del barrio de Lowertown, entre el mercado ByWard y Kìwekì Point.
 
 - **En O-Train:** tome la Línea 1 (Confederation Line) hasta la estación Rideau. Desde allí hay unos 10–15 minutos a pie hacia el norte por las calles del mercado.
 - **A pie desde la Colina del Parlamento:** cruce el canal Rideau a la altura del Château Laurier y atraviese el parque Major's Hill. En menos de 20 minutos llegará al lateral de la galería.
@@ -81,4 +81,4 @@ Los pagos funcionan como en el resto de Canadá: en las cafeterías y en la tien
 
 Al salir, se encontrará en una de las mejores zonas de Ottawa para pasear. Cruce Sussex para conocer el interior de la Basílica Catedral de Notre-Dame y su techo azul salpicado de estrellas. O bien camine cinco minutos hacia el sur, hasta el mercado ByWard, para almorzar.
 
-Si quiere contemplar la vista con la que dialoga el edificio, suba a Nepean Point, detrás de la galería. Desde allí se abarcan a la vez la estatua de Samuel de Champlain, el río y los edificios del Parlamento. En verano, el vecino parque Major's Hill es el lugar ideal para sentarse tras unas horas en el interior. Para la galería en sí, calcule entre dos y tres horas, y algo más si coincide con una gran exposición.
+Si quiere contemplar la vista con la que dialoga el edificio, suba a Kìwekì Point, detrás de la galería. Desde allí se abarcan a la vez la estatua de Samuel de Champlain, el río y los edificios del Parlamento. En verano, el vecino parque Major's Hill es el lugar ideal para sentarse tras unas horas en el interior. Para la galería en sí, calcule entre dos y tres horas, y algo más si coincide con una gran exposición.

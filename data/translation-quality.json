@@ -1876,7 +1876,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/chinatown-chinatown-complex": {
-  "hash": "035749282426",
+  "hash": "2cd69fa6faca",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1939,7 +1939,7 @@
   "at": "2026-08-15T03:18:23.432Z"
  },
  "es/clarke-quay-fort-canning-park": {
-  "hash": "d8d7865caa44",
+  "hash": "8075ef68f068",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2758,7 +2758,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/ho-chi-minh-city-ben-nghe-street-food": {
-  "hash": "6c3c1f6f2c74",
+  "hash": "fe6e54f779f5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3451,7 +3451,7 @@
   "at": "2026-08-15T03:24:49.697Z"
  },
  "es/kampong-glam-sultan-mosque": {
-  "hash": "21050158c693",
+  "hash": "d79b7700ec7d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3878,7 +3878,7 @@
   "at": "2026-08-15T03:26:09.096Z"
  },
  "es/langkawi-kilim-geoforest-park": {
-  "hash": "33943d58d697",
+  "hash": "21d65a038b3d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5733,7 +5733,7 @@
   "at": "2026-08-15T03:33:22.777Z"
  },
  "es/rome-janiculum-hill": {
-  "hash": "6cf0ea4952b9",
+  "hash": "fbd9fb7b578d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5761,7 +5761,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/rome-sant-eustachio-caffe": {
-  "hash": "2357d8cf110c",
+  "hash": "1d3e41ea0771",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6069,7 +6069,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/sentosa-skyline-luge-singapore": {
-  "hash": "87100d74aa5b",
+  "hash": "96afcbbdf9cf",
   "score": 1,
   "registerBreak": false,
   "worst": "...al estilo local pasa por elegir",
@@ -6370,7 +6370,7 @@
   "at": "2026-09-09T14:41:15.058Z"
  },
  "es/siem-reap-pub-street": {
-  "hash": "deec956d2502",
+  "hash": "625d58efee07",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7042,7 +7042,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "es/ubud-campuhan-ridge-walk": {
-  "hash": "226704fdf114",
+  "hash": "cec5a80e3484",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7210,7 +7210,7 @@
   "at": "2026-08-15T03:39:38.844Z"
  },
  "es/washington-dc-old-ebbitt-grill": {
-  "hash": "a2d43b532e56",
+  "hash": "da4c4552cf98",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9142,7 +9142,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/chinatown-chinatown-complex": {
-  "hash": "ac0cb3453e91",
+  "hash": "8ebe2847ab5e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9212,7 +9212,7 @@
   "at": "2026-08-15T06:24:43.671Z"
  },
  "ja/clarke-quay-fort-canning-park": {
-  "hash": "6235a64ca384",
+  "hash": "03271be04c8d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9989,7 +9989,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/ho-chi-minh-city-ben-nghe-street-food": {
-  "hash": "d8c651b5a75c",
+  "hash": "fc7027d83934",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10668,7 +10668,7 @@
   "at": "2026-08-15T02:56:02.859Z"
  },
  "ja/kampong-glam-sultan-mosque": {
-  "hash": "c2d486d01608",
+  "hash": "5ef89dff3372",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11095,7 +11095,7 @@
   "at": "2026-08-15T02:57:33.637Z"
  },
  "ja/langkawi-kilim-geoforest-park": {
-  "hash": "cd333a07ea74",
+  "hash": "280dd00f829c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12845,7 +12845,7 @@
   "at": "2026-08-15T03:05:04.378Z"
  },
  "ja/rome-janiculum-hill": {
-  "hash": "8b23bedf28bc",
+  "hash": "8e5649b5609c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12873,7 +12873,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ja/rome-sant-eustachio-caffe": {
-  "hash": "1db39e21969a",
+  "hash": "eef19f0b9ba6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13181,7 +13181,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/sentosa-skyline-luge-singapore": {
-  "hash": "d9a1af2277a1",
+  "hash": "4bf69276ecda",
   "score": 1,
   "registerBreak": false,
   "worst": "評価は4.5、レビュー数は約9,800件にのぼり、これはこのアトラクションならではの新鮮さと、混雑する日でも大勢の客をスムーズにさばく運営の効率の良さを物語っています。",
@@ -13461,7 +13461,7 @@
   "at": "2026-09-09T14:41:27.233Z"
  },
  "ja/siem-reap-pub-street": {
-  "hash": "4a19fcd201f8",
+  "hash": "d224f90867e3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14084,7 +14084,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ja/ubud-campuhan-ridge-walk": {
-  "hash": "111f2791959a",
+  "hash": "ff74fcbcba2f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14245,7 +14245,7 @@
   "at": "2026-08-15T03:12:27.656Z"
  },
  "ja/washington-dc-old-ebbitt-grill": {
-  "hash": "61c5dede3c9a",
+  "hash": "f2b3e41871ec",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14490,7 +14490,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/agra-mehtab-bagh": {
-  "hash": "c6966e6acb48",
+  "hash": "1ee1a9ad7cbd",
   "score": 1,
   "registerBreak": false,
   "worst": "무굴 황제 바부르가 1500년대에 이 강변을 따라 조성한 열한 개의 정원 중 하나로 원래의 정원을 처음 만들었습니다.",
@@ -16065,7 +16065,7 @@
   "at": "2026-09-21T08:01:49.047Z"
  },
  "ko/cappadocia-pigeon-valley": {
-  "hash": "f1fb0c6bf2da",
+  "hash": "a4978733ce4f",
   "score": 1,
   "registerBreak": false,
   "worst": "여름철에는 오전 9시 이전이나 일몰 전 두 시간이 한낮의 더위와 일출 열기구를 보기 위해 전망대에 몰리는 인파를 모두 피할 수 있는 최적의",
@@ -16485,7 +16485,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/chinatown-chinatown-complex": {
-  "hash": "a12a8fbe0adf",
+  "hash": "740b9bf9f075",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16576,7 +16576,7 @@
   "at": "2026-09-21T14:27:05.124Z"
  },
  "ko/clarke-quay-fort-canning-park": {
-  "hash": "1273565a559e",
+  "hash": "1a53164f4b43",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16947,7 +16947,7 @@
   "at": "2026-09-28T17:14:57.044Z"
  },
  "ko/gangneung-gyeongpo-beach": {
-  "hash": "7befcd93a1f0",
+  "hash": "993f9cdacf37",
   "score": 1,
   "registerBreak": false,
   "worst": "현지인들은 해변과 이어지는 경포호에도 즐겨 찾는데, 이 호수는 바다와 얇은 모래언덕 및 소나무숲으로 나뉜 내륙의 석호로...",
@@ -18193,7 +18193,7 @@
   "at": "2026-08-15T06:13:33.260Z"
  },
  "ko/langkawi-kilim-geoforest-park": {
-  "hash": "82ad67d4a22d",
+  "hash": "abe7267b5874",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19992,7 +19992,7 @@
   "at": "2026-08-15T02:32:55.505Z"
  },
  "ko/rome-janiculum-hill": {
-  "hash": "797dfeeab0ba",
+  "hash": "d01972b1fdcd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20013,7 +20013,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ko/rome-sant-eustachio-caffe": {
-  "hash": "9500980022f4",
+  "hash": "1771c2af18b1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20314,7 +20314,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/sentosa-skyline-luge-singapore": {
-  "hash": "1261eb04560a",
+  "hash": "1a5c6d24fd56",
   "score": 1,
   "registerBreak": false,
   "worst": "이곳은 조용히 숨겨진 명소라기보다 워낙 인기가 많아 많은 인파를 빠르게 소화하는 곳이기 때문에",
@@ -20587,7 +20587,7 @@
   "at": "2026-09-09T14:41:33.457Z"
  },
  "ko/siem-reap-pub-street": {
-  "hash": "a5e130114f5d",
+  "hash": "1abcb77dfc08",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21203,7 +21203,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ko/ubud-campuhan-ridge-walk": {
-  "hash": "b17c97519b0e",
+  "hash": "52ffba08bd82",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21371,7 +21371,7 @@
   "at": "2026-08-15T02:42:31.780Z"
  },
  "ko/washington-dc-old-ebbitt-grill": {
-  "hash": "73bc6268737d",
+  "hash": "3f85789e439a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23170,7 +23170,7 @@
   "at": "2026-08-15T03:47:49.788Z"
  },
  "zh/chinatown-chinatown-complex": {
-  "hash": "9bc3e7affcfb",
+  "hash": "7734c5e6f1c5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23233,7 +23233,7 @@
   "at": "2026-08-15T03:48:25.114Z"
  },
  "zh/clarke-quay-fort-canning-park": {
-  "hash": "0be89fe0ef8d",
+  "hash": "5e6d4ae9458c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23947,7 +23947,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/ho-chi-minh-city-ben-nghe-street-food": {
-  "hash": "f6adfcb2a375",
+  "hash": "bee3e394c1aa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24584,7 +24584,7 @@
   "at": "2026-08-15T03:58:34.330Z"
  },
  "zh/kampong-glam-sultan-mosque": {
-  "hash": "79384b5d4d32",
+  "hash": "beaa26d94d4b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24997,7 +24997,7 @@
   "at": "2026-08-15T04:00:43.678Z"
  },
  "zh/langkawi-kilim-geoforest-park": {
-  "hash": "db786906ae2a",
+  "hash": "66f2df2f1027",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26740,7 +26740,7 @@
   "at": "2026-08-15T04:11:08.969Z"
  },
  "zh/rome-janiculum-hill": {
-  "hash": "7c208174868c",
+  "hash": "224ec41cdf06",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26761,7 +26761,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/rome-sant-eustachio-caffe": {
-  "hash": "4f7e60f11fbb",
+  "hash": "847b3e5a4f15",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27342,7 +27342,7 @@
   "at": "2026-09-09T14:41:49.438Z"
  },
  "zh/siem-reap-pub-street": {
-  "hash": "c353ee89c68d",
+  "hash": "6f05149f8851",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27930,7 +27930,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/ubud-campuhan-ridge-walk": {
-  "hash": "b3047840e9e8",
+  "hash": "1799affb96bc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28238,7 +28238,7 @@
   "at": "2026-09-22T00:46:56.112Z"
  },
  "es/tokyo-shinjuku-golden-gai": {
-  "hash": "09644b22aab4",
+  "hash": "348334a05c48",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28259,7 +28259,7 @@
   "at": "2026-09-22T00:47:07.196Z"
  },
  "ja/tokyo-shinjuku-golden-gai": {
-  "hash": "2d0ef914a6e3",
+  "hash": "af995cf6bddb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28280,7 +28280,7 @@
   "at": "2026-09-22T00:47:16.782Z"
  },
  "ko/tokyo-shinjuku-golden-gai": {
-  "hash": "22fd62ed0a55",
+  "hash": "a20cc96e8deb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28959,7 +28959,7 @@
   "at": "2026-09-28T07:59:38.667Z"
  },
  "ko/cordoba-mercado-victoria": {
-  "hash": "c06e6a853586",
+  "hash": "0a56de9c4110",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -30142,7 +30142,7 @@
   "at": "2026-10-05T07:59:31.846Z"
  },
  "es/cologne-rheingarten": {
-  "hash": "6f5439d244b4",
+  "hash": "6bae3f2b5684",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -30191,7 +30191,7 @@
   "at": "2026-10-05T07:59:43.093Z"
  },
  "zh/cologne-rheingarten": {
-  "hash": "581d6ac9d55f",
+  "hash": "03f9c0690593",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31815,7 +31815,7 @@
   "at": "2026-10-12T01:47:33.897Z"
  },
  "ko/cologne-rheingarten": {
-  "hash": "b0a89cf9639f",
+  "hash": "edfd922917e3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -33355,7 +33355,7 @@
   "at": "2026-10-12T09:17:24.981Z"
  },
  "ko/ho-chi-minh-city-ben-nghe-street-food": {
-  "hash": "1ff628eacde6",
+  "hash": "463e9d19e376",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -34125,7 +34125,7 @@
   "at": "2026-10-12T12:40:57.248Z"
  },
  "ko/kampong-glam-sultan-mosque": {
-  "hash": "862c3a244a9c",
+  "hash": "d19578a9c9d0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36113,7 +36113,7 @@
   "at": "2026-10-24T09:59:41.740Z"
  },
  "ko/akhaltsikhe-vardzia": {
-  "hash": "b681a5e487b1",
+  "hash": "b49f8c327c66",
   "score": 1,
   "registerBreak": false,
   "worst": "그래서 첫 한 시간 동안은 대개 여유롭게 프레스코화를 감상할 수 있습니다.",
@@ -38339,7 +38339,7 @@
   "at": "2026-12-21T07:35:09.250Z"
  },
  "ko/barcelona-barcelona-half-marathon": {
-  "hash": "812dfd075199",
+  "hash": "9b54079a8aba",
   "score": 0,
   "registerBreak": false,
   "worst": "",
@@ -40551,7 +40551,7 @@
   "at": "2026-11-23T07:43:57.438Z"
  },
  "ko/abu-simbel-abu-simbel-sun-festival": {
-  "hash": "767b3e9a1db2",
+  "hash": "8f3c7b431114",
   "score": 1,
   "registerBreak": false,
   "worst": "프타만 그늘에 남는데, 흔히 이를 의도된 설계로 해석합니다.",
@@ -40635,7 +40635,7 @@
   "at": "2026-11-23T07:44:14.295Z"
  },
  "ko/bangkok-thailand-masters-bwf-badminton": {
-  "hash": "85ea28ad5538",
+  "hash": "087693334bdf",
   "score": 1,
   "registerBreak": false,
   "worst": "이름난 강자와 떠오르는 유망주, 랭킹 포인트가 절실한 선수들이 한 대진표 안에서 맞붙는 등급입니다.",
@@ -43414,14 +43414,14 @@
   "at": "2026-12-14T07:50:01.971Z"
  },
  "ko/buenos-aires-maluma-buenos-aires": {
-  "hash": "36f60359272c",
+  "hash": "c065e42e5934",
   "score": 1,
   "registerBreak": false,
   "worst": "내한하듯 이곳을 찾는 해외 아티스트들도 무대 위에서 입을 모아 그렇게 말합니다.",
   "at": "2026-12-14T07:50:02.258Z"
  },
  "ko/buenos-aires-reik-buenos-aires": {
-  "hash": "8da3fbd983fb",
+  "hash": "e0dc7957d90f",
   "score": 1,
   "registerBreak": false,
   "worst": "공연장 밖에서 비공식 경로로 되파는 티켓은 위조 티켓일 위험이 실제로 있습니다.",
@@ -43981,7 +43981,7 @@
   "at": "2026-12-21T07:35:18.284Z"
  },
  "ko/berlin-sixdays-berlin-berlin-six-day-race": {
-  "hash": "9d3ef25059d4",
+  "hash": "96555407c3d5",
   "score": 1,
   "registerBreak": false,
   "worst": "단골 관중이 흔히 하는 몇 가지를 소개합니다.",
@@ -47495,28 +47495,28 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/almaty-ile-alatau-national-park": {
-  "hash": "803563090c0d",
+  "hash": "d0f1daf1d492",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/almaty-ile-alatau-national-park": {
-  "hash": "439e1746109d",
+  "hash": "f29ba8aa6248",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/almaty-ile-alatau-national-park": {
-  "hash": "306adf038449",
+  "hash": "3794db521640",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/almaty-ile-alatau-national-park": {
-  "hash": "05f67a1b898d",
+  "hash": "0b49f59efb20",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47761,21 +47761,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/cordoba-mercado-victoria": {
-  "hash": "b4f6ef84e00f",
+  "hash": "e10a74c2be86",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/cordoba-mercado-victoria": {
-  "hash": "b5c0dc0f825a",
+  "hash": "279bac4c637f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/cordoba-mercado-victoria": {
-  "hash": "3dcd9c0ead69",
+  "hash": "59a4a90636ef",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49434,7 +49434,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/tokyo-shinjuku-golden-gai": {
-  "hash": "67564e94f6df",
+  "hash": "5c2ac6623fd7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56007,7 +56007,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/cologne-rheingarten": {
-  "hash": "6f0dfbf9914a",
+  "hash": "02b6b2b4b6b2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -57120,56 +57120,56 @@
   "at": "2026-12-28T01:54:08.403Z"
  },
  "ko/macau-lisa-viva-la-lisa-macao": {
-  "hash": "f3e877610d60",
+  "hash": "84834b3478d2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:01:31.499Z"
  },
  "ja/macau-lisa-viva-la-lisa-macao": {
-  "hash": "ed204ba5cc70",
+  "hash": "0da7cb9a30d7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:01:31.499Z"
  },
  "es/macau-lisa-viva-la-lisa-macao": {
-  "hash": "76ba91e23261",
+  "hash": "d2ccb5b3de58",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:01:31.499Z"
  },
  "zh/macau-lisa-viva-la-lisa-macao": {
-  "hash": "f129f4c7dd38",
+  "hash": "20dca7574ac0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:01:31.499Z"
  },
  "ko/matsuyama-ehime-marathon": {
-  "hash": "0b6468b14c4c",
+  "hash": "2a638b516e80",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:05:30.364Z"
  },
  "ja/matsuyama-ehime-marathon": {
-  "hash": "8fa9226f58fe",
+  "hash": "e572184d840c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:05:30.364Z"
  },
  "es/matsuyama-ehime-marathon": {
-  "hash": "d7145340d220",
+  "hash": "a5f0e865d4e7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:05:30.364Z"
  },
  "zh/matsuyama-ehime-marathon": {
-  "hash": "bc0308e0f42e",
+  "hash": "6f7f436dfbb2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -57288,28 +57288,28 @@
   "at": "2026-12-27T23:35:36.181Z"
  },
  "ko/berlin-andre-rieu-berlin-concert": {
-  "hash": "94710a651b7a",
+  "hash": "dd379e985e04",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:54:08.403Z"
  },
  "ja/berlin-andre-rieu-berlin-concert": {
-  "hash": "471e3704cb5e",
+  "hash": "07db027aca3d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:54:08.403Z"
  },
  "es/berlin-andre-rieu-berlin-concert": {
-  "hash": "1ed3a597f01a",
+  "hash": "9a64c5a7732d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:54:08.403Z"
  },
  "zh/berlin-andre-rieu-berlin-concert": {
-  "hash": "d720df895f7e",
+  "hash": "94f3b39ae171",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -57456,28 +57456,28 @@
   "at": "2026-12-27T23:57:06.058Z"
  },
  "ko/bangkok-maroon-5-asia-2027": {
-  "hash": "845072738e92",
+  "hash": "75c14f01be8e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "ja/bangkok-maroon-5-asia-2027": {
-  "hash": "d43303385454",
+  "hash": "c5b655fbf2f2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "es/bangkok-maroon-5-asia-2027": {
-  "hash": "a5354803cce4",
+  "hash": "70ca9c37047c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "zh/bangkok-maroon-5-asia-2027": {
-  "hash": "7fd9ec591d56",
+  "hash": "b5c97f9476b6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -57568,84 +57568,84 @@
   "at": "2026-12-27T23:57:06.058Z"
  },
  "ko/mexico-city-kenshi-yonezu-concert-mexico-city": {
-  "hash": "ce14a996e6fb",
+  "hash": "9ab57b273207",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:57:06.058Z"
  },
  "ja/mexico-city-kenshi-yonezu-concert-mexico-city": {
-  "hash": "44ab947a4420",
+  "hash": "5a299d0ed4c8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:57:06.058Z"
  },
  "es/mexico-city-kenshi-yonezu-concert-mexico-city": {
-  "hash": "30ddc2e8d2dd",
+  "hash": "bb8e2852d1e0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:57:06.058Z"
  },
  "zh/mexico-city-kenshi-yonezu-concert-mexico-city": {
-  "hash": "e481a440c804",
+  "hash": "90d1cd86378f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:57:06.058Z"
  },
  "ko/paris-kenshi-yonezu-world-tour-paris": {
-  "hash": "e3056ca0349b",
+  "hash": "d892e86ce5f4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:57:06.058Z"
  },
  "ja/paris-kenshi-yonezu-world-tour-paris": {
-  "hash": "619115ab0004",
+  "hash": "9969a0fcffb6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:57:06.058Z"
  },
  "es/paris-kenshi-yonezu-world-tour-paris": {
-  "hash": "72c6c852b19b",
+  "hash": "b30b9969641e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:57:06.058Z"
  },
  "zh/paris-kenshi-yonezu-world-tour-paris": {
-  "hash": "e6cf9a2de96f",
+  "hash": "f82ab69dd264",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T23:57:06.058Z"
  },
  "ko/toronto-kenshi-yonezu-world-tour": {
-  "hash": "73e057cb3fbe",
+  "hash": "16da54268913",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "ja/toronto-kenshi-yonezu-world-tour": {
-  "hash": "c927ae0e5296",
+  "hash": "b52c692dd4d7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "es/toronto-kenshi-yonezu-world-tour": {
-  "hash": "31e61ff1f883",
+  "hash": "77a3d079d997",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:15:24.849Z"
  },
  "zh/toronto-kenshi-yonezu-world-tour": {
-  "hash": "c021ff607583",
+  "hash": "93d415903a80",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -57792,28 +57792,28 @@
   "at": "2026-12-28T00:11:39.460Z"
  },
  "ko/buenos-aires-sin-bandera-reunion-tour": {
-  "hash": "b43c697465d6",
+  "hash": "6e3c1e71c857",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:46:03.421Z"
  },
  "ja/buenos-aires-sin-bandera-reunion-tour": {
-  "hash": "282d25437858",
+  "hash": "89759c4d63d7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:46:03.421Z"
  },
  "es/buenos-aires-sin-bandera-reunion-tour": {
-  "hash": "c1c00c016136",
+  "hash": "c940e6091d9a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T00:46:03.421Z"
  },
  "zh/buenos-aires-sin-bandera-reunion-tour": {
-  "hash": "f657229ac7a9",
+  "hash": "9c27620c3221",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -57904,28 +57904,28 @@
   "at": "2026-12-28T01:08:31.468Z"
  },
  "ko/mexico-city-edc-mexico-electric-daisy-carnival": {
-  "hash": "1caa6c130e65",
+  "hash": "18f3d8725aff",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:08:31.468Z"
  },
  "ja/mexico-city-edc-mexico-electric-daisy-carnival": {
-  "hash": "07f10d124515",
+  "hash": "56bc1a1b6f30",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:08:31.468Z"
  },
  "es/mexico-city-edc-mexico-electric-daisy-carnival": {
-  "hash": "04a62a66ae8d",
+  "hash": "1f07ac83931d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:08:31.468Z"
  },
  "zh/mexico-city-edc-mexico-electric-daisy-carnival": {
-  "hash": "5503b2cba60c",
+  "hash": "3dcd88b1ffbf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -57988,84 +57988,84 @@
   "at": "2026-12-28T01:08:31.468Z"
  },
  "ko/giza-ramses-ii-sun-alignment-at-grand-egyptian-museum": {
-  "hash": "3b4fdacb03aa",
+  "hash": "485198816aec",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "ja/giza-ramses-ii-sun-alignment-at-grand-egyptian-museum": {
-  "hash": "29e96c6329f5",
+  "hash": "7954b659bff7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "es/giza-ramses-ii-sun-alignment-at-grand-egyptian-museum": {
-  "hash": "44f2f12b02a1",
+  "hash": "2f015685d936",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "zh/giza-ramses-ii-sun-alignment-at-grand-egyptian-museum": {
-  "hash": "5992b0b2d091",
+  "hash": "b529420fae67",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "ko/london-justb-k-pop-rave-european-tour-london": {
-  "hash": "aed2c92e804c",
+  "hash": "bd32cfc8ecc2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "ja/london-justb-k-pop-rave-european-tour-london": {
-  "hash": "8ae1a57e38d2",
+  "hash": "dad80527031f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "es/london-justb-k-pop-rave-european-tour-london": {
-  "hash": "6e634597daad",
+  "hash": "fba347cb8620",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "zh/london-justb-k-pop-rave-european-tour-london": {
-  "hash": "a1cc20128406",
+  "hash": "085d42e933ba",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "ko/castellon-de-la-plana-castellon-marathon-marato-bp-castello": {
-  "hash": "cce118c9e7fa",
+  "hash": "91d9de90a91e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "ja/castellon-de-la-plana-castellon-marathon-marato-bp-castello": {
-  "hash": "be5527313873",
+  "hash": "d9d5ea79c9bc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "es/castellon-de-la-plana-castellon-marathon-marato-bp-castello": {
-  "hash": "b0f7e74fdc24",
+  "hash": "8a3e24c6107a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:14:59.339Z"
  },
  "zh/castellon-de-la-plana-castellon-marathon-marato-bp-castello": {
-  "hash": "e6ebb9d006b2",
+  "hash": "2ad593831a6b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58100,28 +58100,28 @@
   "at": "2026-12-28T01:14:59.339Z"
  },
  "ko/paris-paris-half-marathon": {
-  "hash": "8d06ca2edeb0",
+  "hash": "9b5ee52a8d95",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:50:54.304Z"
  },
  "ja/paris-paris-half-marathon": {
-  "hash": "cc870b5805bd",
+  "hash": "126fb5c20d47",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:50:54.304Z"
  },
  "es/paris-paris-half-marathon": {
-  "hash": "5c5fca4e5477",
+  "hash": "a1d98c3bf88a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:50:54.304Z"
  },
  "zh/paris-paris-half-marathon": {
-  "hash": "6423caed6573",
+  "hash": "1d01d4879bd5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58212,28 +58212,28 @@
   "at": "2026-12-28T01:48:48.290Z"
  },
  "ko/singapore-stray-kids-world-tour-run-it": {
-  "hash": "9235ff2b2ca2",
+  "hash": "28a38df80064",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:48:48.290Z"
  },
  "ja/singapore-stray-kids-world-tour-run-it": {
-  "hash": "97e098775b8d",
+  "hash": "83b3d2f92c27",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:48:48.290Z"
  },
  "es/singapore-stray-kids-world-tour-run-it": {
-  "hash": "b8908320d7be",
+  "hash": "d06c18d4232d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:48:48.290Z"
  },
  "zh/singapore-stray-kids-world-tour-run-it": {
-  "hash": "ce0f46e20149",
+  "hash": "1c2492473190",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58296,56 +58296,56 @@
   "at": "2026-12-28T01:48:48.290Z"
  },
  "ko/singapore-wtt-singapore-smash": {
-  "hash": "c1c0c77df0cc",
+  "hash": "b24e9bfb04f4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:48:48.290Z"
  },
  "ja/singapore-wtt-singapore-smash": {
-  "hash": "f82933b9c5e5",
+  "hash": "8062e4c9e3b3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:48:48.290Z"
  },
  "es/singapore-wtt-singapore-smash": {
-  "hash": "143388aefece",
+  "hash": "70e06a4d3ed5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:48:48.290Z"
  },
  "zh/singapore-wtt-singapore-smash": {
-  "hash": "62220ee38bbe",
+  "hash": "42bd4fdb9ea2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T01:48:48.290Z"
  },
  "ko/paris-10km-des-champs-elysees": {
-  "hash": "e227f378d66e",
+  "hash": "ca886365497f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T02:58:58.337Z"
  },
  "ja/paris-10km-des-champs-elysees": {
-  "hash": "a3c825572cfb",
+  "hash": "baf0b7eed90c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T02:58:58.337Z"
  },
  "es/paris-10km-des-champs-elysees": {
-  "hash": "b6141114e442",
+  "hash": "f944b2dde0f3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T02:58:58.337Z"
  },
  "zh/paris-10km-des-champs-elysees": {
-  "hash": "b34f80a6b3f4",
+  "hash": "d16442f4193e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -58919,28 +58919,28 @@
   "at": "2026-12-28T05:51:49.139Z"
  },
  "es/fukuoka-mt-sarakura-observation-deck-hobashira-park": {
-  "hash": "4cfef94ae055",
+  "hash": "7f5de70ad2c4",
   "score": 1,
   "registerBreak": false,
   "worst": "El último trayecto de bajada se llena. Al comprar el billet",
   "at": "2026-12-28T07:33:45.554Z"
  },
  "ja/fukuoka-mt-sarakura-observation-deck-hobashira-park": {
-  "hash": "0011084da28b",
+  "hash": "3163a3328b92",
   "score": 1,
   "registerBreak": false,
   "worst": "待つのが苦にならない人でなければ、土日のこの時間帯に着くのは避けたほうがよいでしょう。",
   "at": "2026-12-28T07:33:49.888Z"
  },
  "ko/fukuoka-mt-sarakura-observation-deck-hobashira-park": {
-  "hash": "8945b31a2569",
+  "hash": "39a96deb33e3",
   "score": 1,
   "registerBreak": false,
   "worst": "맑은 날에는 바다 건너 야마구치현 시모노세키의 산자락까지 보입니다.",
   "at": "2026-12-28T07:33:51.018Z"
  },
  "zh/fukuoka-mt-sarakura-observation-deck-hobashira-park": {
-  "hash": "62d6eb97b2b6",
+  "hash": "97d8d1d9be81",
   "score": 1,
   "registerBreak": false,
   "worst": "除非不介意等待，周六周日尽量避开这个时间段。",
@@ -59276,28 +59276,28 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/seville-seville-marathon-zurich-maraton-de-sevilla": {
-  "hash": "a830de121659",
+  "hash": "d6968654d699",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/seville-seville-marathon-zurich-maraton-de-sevilla": {
-  "hash": "b1f1d69ea143",
+  "hash": "51825b522609",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/seville-seville-marathon-zurich-maraton-de-sevilla": {
-  "hash": "56e453cbf429",
+  "hash": "45db0929cf04",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/seville-seville-marathon-zurich-maraton-de-sevilla": {
-  "hash": "a1d078767947",
+  "hash": "0c52fe1d1c71",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59360,7 +59360,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/washington-dc-old-ebbitt-grill": {
-  "hash": "5228a3b65f0f",
+  "hash": "97059b7fb3c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59605,28 +59605,28 @@
   "at": "2026-12-28T07:29:14.683Z"
  },
  "es/taraz-akyrtas": {
-  "hash": "f198a75b6aa2",
+  "hash": "746e95aef120",
   "score": 0,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T08:18:55.140Z"
  },
  "ja/taraz-akyrtas": {
-  "hash": "f2767642edd9",
+  "hash": "2255e90a4fc7",
   "score": 1,
   "registerBreak": false,
   "worst": "同時代の都市の多くが粘土で築かれたシルクロードにあって、この点だけでも異彩を放っています。",
   "at": "2026-12-28T08:18:59.724Z"
  },
  "ko/taraz-akyrtas": {
-  "hash": "282ead2de698",
+  "hash": "86e748f5cb9d",
   "score": 1,
   "registerBreak": false,
   "worst": "주변에 마을 하나 없어서, 고요함 자체가 이곳 여행의 큰 부분을 차지합니다.",
   "at": "2026-12-28T08:19:03.253Z"
  },
  "zh/taraz-akyrtas": {
-  "hash": "7b07ed824bcf",
+  "hash": "e32aa54c4f7c",
   "score": 1,
   "registerBreak": false,
   "worst": "仅凭这一点，它就显得与众不同。",
@@ -59815,84 +59815,84 @@
   "at": "2026-12-28T11:50:30.718Z"
  },
  "es/shanghai-waibaidu-bridge": {
-  "hash": "75d47a44d7c3",
+  "hash": "9e1f9177f42c",
   "score": 1,
   "registerBreak": false,
   "worst": "Quien recorra el paseo hacia el norte desde los antiguos bancos... verá cómo la ribera gira",
   "at": "2026-12-29T07:33:21.445Z"
  },
  "es/sydney-observatory-hill-lookout": {
-  "hash": "ff350acb4e82",
+  "hash": "638aaddf4394",
   "score": 1,
   "registerBreak": false,
   "worst": "Casi todo el mundo sube a pie desde The Rocks. El parque corona Millers Point y lo bordea Watson Road.",
   "at": "2026-12-29T07:33:22.578Z"
  },
  "ja/shanghai-waibaidu-bridge": {
-  "hash": "1bd253c053a1",
+  "hash": "d667cdb9df29",
   "score": 1,
   "registerBreak": false,
   "worst": "この橋は、外灘の北端に打たれた「句点」のような存在です。",
   "at": "2026-12-29T07:33:23.408Z"
  },
  "ja/sydney-observatory-hill-lookout": {
-  "hash": "2a39b946c441",
+  "hash": "603ef5053d6f",
   "score": 1,
   "registerBreak": false,
   "worst": "橋に面した低い塀沿いには三脚がずらりと並びます。場所を確保したいなら、光が金色に変わる前に着いておくことです。",
   "at": "2026-12-29T07:33:24.613Z"
  },
  "ko/shanghai-waibaidu-bridge": {
-  "hash": "8ed0f9591766",
+  "hash": "d69431215d60",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-29T07:33:28.473Z"
  },
  "ko/sydney-observatory-hill-lookout": {
-  "hash": "0a886fd8770b",
+  "hash": "960c78693efd",
   "score": 1,
   "registerBreak": false,
   "worst": "오르막길은 짧지만 경사가 가파릅니다.",
   "at": "2026-12-29T07:33:29.355Z"
  },
  "zh/shanghai-waibaidu-bridge": {
-  "hash": "df1cab50fc54",
+  "hash": "a611e1c640b2",
   "score": 1,
   "registerBreak": false,
   "worst": "为了找个好角度在桥中段横穿车道，既危险，又会招来交警的哨声。",
   "at": "2026-12-29T07:33:30.270Z"
  },
  "zh/sydney-observatory-hill-lookout": {
-  "hash": "1b5d8ce241e5",
+  "hash": "8bee85e818df",
   "score": 1,
   "registerBreak": false,
   "worst": "这段上坡路不长，但很陡。",
   "at": "2026-12-29T07:33:31.066Z"
  },
  "es/paris-pantheon": {
-  "hash": "d915e7f65876",
+  "hash": "bac2a41b75c9",
   "score": 1,
   "registerBreak": false,
   "worst": "Como el último acceso se permite antes del cierre, una visita a última hora de la",
   "at": "2026-12-30T07:29:46.587Z"
  },
  "ja/paris-pantheon": {
-  "hash": "9dde6298495d",
+  "hash": "26273ab32163",
   "score": 0,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-30T07:29:47.194Z"
  },
  "ko/paris-pantheon": {
-  "hash": "8df6e4137911",
+  "hash": "969e15ebdca4",
   "score": 1,
   "registerBreak": false,
   "worst": "공간이 무척 넓고 대부분 비어 있습니다.",
   "at": "2026-12-30T07:29:50.160Z"
  },
  "zh/paris-pantheon": {
-  "hash": "39d00430986f",
+  "hash": "75c5e513388f",
   "score": 1,
   "registerBreak": false,
   "worst": "柱顶之上用大写字母刻着一行铭文：*伟人们，祖国感谢你们*。",

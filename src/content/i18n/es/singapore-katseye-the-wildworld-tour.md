@@ -1,32 +1,32 @@
 ---
 lang: es
 slug: singapore-katseye-the-wildworld-tour
-srcHash: '0409583421fa'
+srcHash: '822fb7c8f9a8'
 title: 'KATSEYE The Wildworld Tour: fechas, entradas y recinto (Singapur)'
 description: La fecha de KATSEYE The Wildworld Tour en Singapur es el 10 de febrero de 2027, y el recinto es el Singapore Indoor Stadium, en Kallang.
 quickAnswer: La fecha de KATSEYE The Wildworld Tour en Singapur es el 10 de febrero de 2027, y el recinto es el Singapore Indoor Stadium, en Kallang. Las entradas y los planos de asientos se publican en Ticketmaster Singapore (ticketmaster.sg). La estación más cercana es Stadium MRT, en la línea Circle (Circle Line).
 faq:
   - q: ¿Cuándo es el concierto de KATSEYE en Singapur dentro de The Wildworld Tour?
-    a: La fecha de Singapur es el 10 de febrero de 2027, en el Singapore Indoor Stadium de Kallang.
+    a: La fecha de Singapur es el 10 de febrero de 2027, en el Singapore Indoor Stadium de Kallang. La apertura de puertas es a las 18:30 y el inicio del concierto, a las 20:00.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden a través de Ticketmaster Singapore, en ticketmaster.sg. En esa página figuran el plano de asientos, las categorías de precios y los enlaces de compra.
+    a: Las entradas se venden a través de Ticketmaster Singapore, en ticketmaster.sg. Los menores de 6 años no pueden entrar. En esa página figuran el plano de asientos, las categorías de precios y los enlaces de compra.
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
     a: La más cercana es Stadium MRT (CC6), en la línea Circle, a un breve paseo a cubierto. Kallang MRT (EW10), en la línea Este-Oeste, queda más lejos a pie y suele estar menos concurrida al terminar los conciertos.
   - q: ¿Dónde se puede comer cerca del recinto?
     a: El Kallang Wave Mall, en The Kallang, reúne cadenas y restaurantes informales. Para la comida de puestos callejeros, el Old Airport Road Food Centre está a un corto trayecto en taxi hacia el este.
   - q: ¿Qué se puede llevar al estadio?
-    a: La lista de objetos prohibidos del recinto, que incluye cámaras profesionales y bolsos grandes, está publicada en el sitio web de The Kallang. La mayoría de los fans utiliza entradas electrónicas en la aplicación de Ticketmaster.
+    a: El recinto prohíbe los bolsos de más de 35 × 20 × 30 cm y la lista completa de objetos prohibidos está publicada en el sitio web de The Kallang. La mayoría de los fans utiliza entradas electrónicas en la aplicación de Ticketmaster.
 ---
 
 ## Una noche en Kallang
 
-La fecha de Singapur es el 10 de febrero de 2027. El recinto es el Singapore Indoor Stadium, el pabellón que se alza junto a la bahía de Kallang (Kallang Basin) bajo un tejado inclinado al estilo de una pagoda. Es la parada de KATSEYE en The Wildworld Tour, la serie de conciertos en grandes pabellones con la que el grupo recorre distintas ciudades.
+La fecha de Singapur es el 10 de febrero de 2027. La apertura de puertas es a las 18:30 y el inicio del concierto, a las 20:00. El recinto es el Singapore Indoor Stadium, el pabellón que se alza junto a la bahía de Kallang (Kallang Basin) bajo un tejado inclinado al estilo de una pagoda. Es la parada de KATSEYE en The Wildworld Tour, la serie de conciertos en grandes pabellones con la que el grupo recorre distintas ciudades.
 
 KATSEYE es el grupo femenino internacional surgido de *The Debut: Dream Academy*, el programa de audiciones de HYBE y Geffen Records. Sus integrantes proceden de varios países y cantan en inglés. Por eso el público de Singapur mezcla a seguidores habituales del K-pop con fans que descubrieron al grupo a través de vídeos cortos de «Touch» y «Gnarly».
 
 ## Dónde se venden las entradas
 
-La venta de entradas corre a cargo de Ticketmaster Singapore. En ticketmaster.sg se encuentra la página de la gira dedicada a Singapur, con el plano de asientos, las categorías de precios y los enlaces de compra. Los precios figuran allí, no en esta guía.
+La venta de entradas corre a cargo de Ticketmaster Singapore. Los menores de 6 años no pueden entrar. En ticketmaster.sg se encuentra la página de la gira dedicada a Singapur, con el plano de asientos, las categorías de precios y los enlaces de compra.
 
 En los conciertos del Singapore Indoor Stadium, la pista suele dividirse en zonas de pie o en bloques de asientos, mientras que las gradas escalonadas rodean el escenario por tres lados. La distribución que corresponde a este concierto aparece en el plano de ticketmaster.sg. La mayoría de las estafas con entradas en Singapur se producen en la reventa fuera de la plataforma oficial, de modo que los fans suelen limitarse a los canales propios de Ticketmaster.
 
@@ -55,7 +55,7 @@ Costumbres habituales en las noches de concierto:
 - **Regalos y tarjetas con fotos:** los repartos organizados por los propios fans suelen concentrarse antes de la apertura de puertas en la explanada abierta que rodea The Kallang.
 - **Cánticos de fans:** los seguidores veteranos se aprenden de antemano los cánticos de los sencillos más conocidos, y el pabellón retumba con «Gabriela» y «Touch».
 - **Pagos:** en el Kallang Wave Mall y en la mayoría de los locales de comida de la zona se aceptan tarjetas sin contacto y monederos móviles.
-- **Normas del recinto:** la lista de objetos prohibidos, entre los que figuran las cámaras profesionales y los bolsos grandes, está publicada en el sitio web de The Kallang.
+- **Normas del recinto:** se prohíben los bolsos de más de 35 × 20 × 30 cm. La lista completa de objetos prohibidos está publicada en el sitio web de The Kallang.
 
 Grabar canciones enteras con el móvil en alto tapa la vista a quienes están detrás. Lo habitual por cortesía es limitarse a vídeos breves.
 

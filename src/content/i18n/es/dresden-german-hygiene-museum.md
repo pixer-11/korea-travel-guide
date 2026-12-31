@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: dresden-german-hygiene-museum
-srcHash: 'ba40075fb901'
+srcHash: '20a4357d957c'
 title: 'Museo Alemán de la Higiene: guía de viaje de Dresde (4.5★)'
-description: 'En la Lingnerplatz de Dresden-Altstadt, junto al Großer Garten, el Museo Alemán de la Higiene abre de martes a domingo de 10:00 a 17:00. 4.5★ (10,321 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo Alemán de la Higiene se encuentra en la Lingnerplatz, en Dresden-Altstadt, junto al Großer Garten. Abre de martes a domingo de 10:00 a 17:00 y cierra los lunes. Para recorrer la exposición permanente, ver el Hombre de Cristal y pasar por la sección infantil hacen falta entre dos y tres horas. Si llega hacia las 10:00 un día laborable, normalmente se adelantará a las familias.
+description: 'En la Lingnerplatz de Dresden-Altstadt, junto al Großer Garten, el Museo Alemán de la Higiene abre de miércoles a domingo de 10:00 a 17:00. 4.5★ (10,321 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Museo Alemán de la Higiene se encuentra en la Lingnerplatz, en Dresden-Altstadt, junto al Großer Garten. Abre de miércoles a domingo de 10:00 a 17:00 y normalmente cierra los lunes y martes. Calcule entre dos y tres horas para recorrer la exposición permanente, ver las dos Mujeres de Cristal y pasar por la sección infantil. Si llega hacia las 10:00 entre el miércoles y el viernes, normalmente se adelantará a las familias.
 faq:
   - q: ¿Qué horario tiene el Museo Alemán de la Higiene?
-    a: Abre de martes a domingo, de 10:00 a 17:00. Cierra todos los lunes, así que téngalo en cuenta al organizar sus días en Dresde.
+    a: El museo abre de miércoles a domingo, de 10:00 a 17:00. Los festivos, incluidos los que caen en lunes, suele abrir en el mismo horario, pero cierra el 1 de enero, el 24 de diciembre y el 25 de diciembre. La venta de entradas termina a las 16:30.
   - q: ¿Cuánto tiempo hace falta para visitar el Museo Alemán de la Higiene?
-    a: Calcule entre dos y tres horas para la exposición permanente «Aventura Humana» y el Hombre de Cristal. Si piensa ver la sección infantil o alguna exposición temporal, necesitará más. Procure llegar como muy tarde a primera hora de la tarde para que el cierre de las 17:00 no le obligue a ir con prisas.
+    a: Calcule entre dos y tres horas para la exposición permanente «Aventura Humana» y las dos Mujeres de Cristal. Calcule entre dos y tres horas con la sección infantil incluida y reserve más tiempo si piensa ver alguna exposición temporal. Procure llegar como muy tarde a primera hora de la tarde para que el cierre de las 17:00 no le obligue a ir con prisas.
   - q: ¿Es un buen museo para ir con niños?
-    a: Sí. Cuenta con un Museo Infantil dedicado a los cinco sentidos, con puestos interactivos. Tenga en cuenta que la sala de sexualidad de la exposición principal es explícita, por lo que conviene revisarla antes si va con niños pequeños.
+    a: Sí. Cuenta con un Museo Infantil dedicado a los cinco sentidos, con puestos interactivos. Los menores de diez años deben visitar las exposiciones acompañados de un adulto. Tenga en cuenta que la sala de sexualidad de la exposición principal es explícita, por lo que conviene revisarla antes si va con niños pequeños.
   - q: ¿Cómo se llega al Museo Alemán de la Higiene desde el casco antiguo de Dresde?
     a: Está en Lingnerplatz 1, a unos quince minutos a pie en dirección sureste desde la Frauenkirche o el Altmarkt. A la Dresden Hauptbahnhof también se puede ir caminando. Hay una parada de tranvía llamada «Deutsches Hygiene-Museum»; consulte el planificador de DVB para conocer las líneas actuales.
   - q: ¿Qué hay cerca del Museo Alemán de la Higiene?
@@ -24,15 +24,15 @@ El tema de este museo es el propio cuerpo de quien lo visita. La exposición per
 
 Ocupa un edificio largo y de tonos claros que el arquitecto Wilhelm Kreis levantó en 1930 en la Lingnerplatz. Tiene aspecto de ministerio, pero en su interior se habla de digestión, sexo, envejecimiento y muerte. Buena parte de su encanto está en ese contraste. El edificio arrastra además un pasado sombrío, y el museo lo cuenta abiertamente, algo que casi ningún museo de ciencias se ve obligado a hacer.
 
-Es uno de los museos de Dresde con más reseñas y recibe valoraciones altas de forma constante. Cuente con encontrar gente, sobre todo los fines de semana y en vacaciones escolares.
+ Cuente con encontrar gente, sobre todo los fines de semana y en vacaciones escolares.
 
-## El Hombre de Cristal
+## Las figuras transparentes
 
-La pieza más célebre del museo es una figura humana de tamaño natural a través de la cual se puede ver. El Hombre de Cristal (*Der Gläserne Mensch*) se presentó aquí por primera vez en 1930. Su piel es una carcasa transparente que deja ver el esqueleto, los órganos, los nervios y los vasos sanguíneos, todos colocados en su posición real.
+Las piezas más célebres del museo son unas figuras humanas de tamaño natural a través de las cuales se puede ver. El Hombre de Cristal (*Der Gläserne Mensch*) se presentó aquí por primera vez en 1930. Su piel es una carcasa transparente que deja ver el esqueleto, los órganos, los nervios y los vasos sanguíneos, todos colocados en su posición real.
 
-La figura acabó convirtiéndose en un producto de exportación. El museo fabricó otras figuras transparentes, entre ellas una Mujer de Cristal, y las envió a exposiciones de todo el mundo. Durante décadas determinaron la idea que la gente corriente tenía de su propio interior. El ejemplar de Dresde es tanto un objeto de diseño como un modelo médico, y sigue atrayendo a multitudes.
+La figura acabó convirtiéndose en un producto de exportación. El museo fabricó otras figuras transparentes, entre ellas una Mujer de Cristal, y las envió a exposiciones de todo el mundo. Durante décadas determinaron la idea que la gente corriente tenía de su propio interior. Las figuras de Dresde son tanto objetos de diseño como modelos médicos, y siguen atrayendo a multitudes.
 
-Se encuentra dentro de la exposición permanente. Muchos visitantes le hacen una foto y siguen adelante. Merece la pena detenerse unos minutos para observar cómo el sistema circulatorio recorre todo el cuerpo: ese detalle es lo que hizo famosa a la figura.
+En la exposición permanente encontrará dos Mujeres de Cristal, una de ellas de 1936. Muchos visitantes les hacen una foto y siguen adelante. Merece la pena detenerse unos minutos para observar cómo el sistema circulatorio recorre todo el cuerpo: ese detalle es lo que hizo famosa a la figura.
 
 ## Un recorrido por «Aventura Humana»
 
@@ -54,7 +54,7 @@ Además de las salas permanentes, el museo organiza grandes exposiciones tempora
 
 La sección para los más pequeños es el Museo Infantil, dedicado a los cinco sentidos. Aquí todo está pensado para tocarse. Los niños experimentan con la vista, el oído, el olfato, el gusto y el tacto en puestos prácticos, y nadie les pide que se aparten de una vitrina.
 
-Funciona mejor para niños en edad de primaria, más o menos. Los mayores suelen preferir la exposición principal. Las familias pueden repartirse sin problema: un adulto se queda con los pequeños en el espacio de los sentidos mientras el otro recorre *Abenteuer Mensch*, y después se turnan.
+Funciona mejor para niños en edad de primaria, más o menos. Los menores de diez años deben ir acompañados de un adulto en las exposiciones. Los mayores suelen preferir la exposición principal. Las familias pueden repartirse sin problema: un adulto se queda con los pequeños en el espacio de los sentidos mientras el otro recorre *Abenteuer Mensch*, y después se turnan.
 
 ## Fundado con el dinero de un enjuague bucal
 
@@ -76,13 +76,13 @@ Para preguntar por el camino o buscarlo en un mapa, utilice el nombre alemán: *
 
 ## Horarios y el Großer Garten
 
-El horario es sencillo, pero pilla desprevenido a más de uno: el museo **cierra todos los lunes**. De martes a domingo abre de 10:00 a 17:00. Si solo dispone de un lunes en Dresde, deje esta visita para otro viaje.
+El horario es sencillo, pero pilla desprevenido a más de uno: el museo normalmente **cierra los lunes y martes**. De miércoles a domingo abre de 10:00 a 17:00. Los festivos, incluidos los que caen en lunes, suele mantener el mismo horario, salvo el 1 de enero, el 24 de diciembre y el 25 de diciembre, cuando permanece cerrado.
 
-No tome las 17:00 como hora límite de llegada. Entre la exposición permanente, el Hombre de Cristal y la planta infantil, se necesitan en la práctica entre dos y tres horas. Si llega pasadas las 14:00, tendrá que ver las últimas salas con prisas. Llegar hacia las 10:00 le da toda la jornada, y empezar temprano un día laborable suele ser la mejor forma de evitar a las familias del fin de semana.
+No tome las 17:00 como hora límite de llegada. La venta de entradas termina a las 16:30. Entre la exposición permanente, las dos Mujeres de Cristal y la planta infantil, se necesitan en la práctica entre dos y tres horas. Si llega pasadas las 14:00, tendrá que ver las últimas salas con prisas. Llegar hacia las 10:00 le deja toda la jornada por delante, y empezar temprano entre el miércoles y el viernes suele permitirle evitar la afluencia de familias del fin de semana.
 
 Algunas costumbres hacen la visita más llevadera:
 
-- **Deje las bolsas grandes y los abrigos a la entrada.** En los museos alemanes es lo habitual, y el personal de sala le hará volver si entra con mochila.
+- **Deje todos los bolsos, bolsas, mochilas y abrigos a la entrada.** En las salas de exposición no se permiten ni siquiera los bolsos pequeños.
 - **Pregunte en el mostrador por el material en inglés.** La exposición se presenta en alemán, aunque hay apoyo en inglés para los visitantes internacionales.
 - **Consulte los precios vigentes en la web oficial del museo o en taquilla.** Haga lo mismo con las entradas combinadas para familias y con el acceso a las exposiciones temporales antes de salir.
 - **Hable en voz baja en las salas más duras.** Las secciones dedicadas a la muerte y a la historia del museo durante el nazismo están pensadas para leerse con calma.

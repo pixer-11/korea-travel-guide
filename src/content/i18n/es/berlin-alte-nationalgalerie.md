@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-alte-nationalgalerie
-srcHash: 'a23af090bb37'
+srcHash: 'd51600e28764'
 title: 'Alte Nationalgalerie: guía de viaje de Berlín (4.5★)'
 description: En la Isla de los Museos, en el distrito berlinés de Mitte, se alza la Alte Nationalgalerie, un museo de arte con forma de templo que alberga obras de Caspar David Friedrich, Adolph Menzel y una notable selección de impresionistas franceses. Con 4.5★ (10,303 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la Isla de los Museos, dentro del distrito berlinés de Mitte, se levanta la Alte Nationalgalerie, un museo de arte con forma de templo que custodia obras de Caspar David Friedrich, Adolph Menzel y una notable selección de impresionistas franceses. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Como los fines de semana entre las 11:00 y las 18:00 suelen ser las horas de mayor afluencia, conviene ir entre semana o presentarse en la puerta a las 10:00.
@@ -46,7 +46,7 @@ Desde cualquier punto del centro de Berlín se llega con facilidad a la Isla de 
 - **S-Bahn**: estación de Hackescher Markt (S3, S5, S7, S9); desde allí basta un breve paseo cruzando el Spree.
 - **U-Bahn**: la estación de Museumsinsel, en la U5, tiene su salida junto al Lustgarten, a pocos minutos hacia el sur.
 - **Tranvía**: las líneas M1 y 12 paran en Am Kupfergraben, en la orilla de enfrente.
-- **Autobús**: las líneas 100 y 300 tienen parada en Lustgarten.
+- **Autobús.** Las líneas 100 y 300 tienen parada en U Museumsinsel.
 
 Calcule entre 1.5 y 2.5 horas para la visita, y algo más si después quiere sentarse en el patio de las columnatas.
 
@@ -58,7 +58,7 @@ Lo más cómodo es ir entre semana. Si solo puede acudir en fin de semana, pres�
 
 ## Entradas, bolsos y normas de comportamiento
 
-La venta de entradas corre a cargo de los Museos Estatales de Berlín (Staatliche Museen zu Berlin). En los días de mayor afluencia, la forma más sencilla de evitar la taquilla es reservar en su web una franja horaria. Los precios figuran tanto en esa página como en la entrada. Si piensa visitar varios museos de la isla, compare en la misma web el precio de las entradas individuales con el de la entrada combinada de la Isla de los Museos.
+La venta de entradas corre a cargo de los Museos Estatales de Berlín (Staatliche Museen zu Berlin). En los días de mayor afluencia, la forma más sencilla de evitar la taquilla es reservar en su web una entrada de día. Para algunas exposiciones temporales hay entradas con hora asignada. Los precios figuran tanto en esa página como en la entrada. Si piensa visitar varios museos de la isla, compare en la misma web el precio de las entradas individuales con el de la entrada combinada de la Isla de los Museos.
 
 Algunas costumbres le ayudarán a disfrutar de una visita sin contratiempos:
 

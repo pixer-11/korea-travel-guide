@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: singapore-wtt-singapore-smash
-srcHash: '399bdf6b3ef3'
+srcHash: '653ed71a44b0'
 title: 'WTT Singapore Smash: fechas, entradas y sede (Singapur)'
 description: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio de Kallang (Singapur).
-quickAnswer: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio singapurense de Kallang. Pertenece a la categoría Grand Smash, la más alta del circuito World Table Tennis, por lo que reúne durante once días a los mejores jugadores del mundo. La parada más cercana es la estación Stadium, en la línea circular del MRT (Circle Line). Las entradas están a la venta general en AXS desde el 20 de noviembre de 2026.
+quickAnswer: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio singapurense de Kallang. Pertenece a la categoría Grand Smash, la más alta del circuito World Table Tennis. La fase previa es el 18 y el 19 de febrero y el cuadro principal comienza el 20 de febrero. La parada más cercana es la estación Stadium, en la línea circular del MRT (Circle Line). La fecha de apertura de la venta general de entradas en AXS es el 20 de noviembre de 2026.
 faq:
   - q: ¿Cuándo y dónde es el WTT Singapore Smash 2027?
     a: Las fechas son del 18 al 28 de febrero de 2027, en el OCBC Arena, un pabellón cubierto de The Kallang, en Kallang.
   - q: ¿Cuál es la estación de MRT más cercana al OCBC Arena?
     a: La más cercana es Stadium (CC6), en la línea circular, a unos 4 minutos a pie por la salida B, frente a unos 19 desde la salida A de Kallang (EW10), en la línea este-oeste.
   - q: ¿Dónde se consultan el calendario y las entradas?
-    a: Las entradas se venden en AXS, sesión por sesión, y la venta general se abrió el 20 de noviembre de 2026. Cada pedido admite hasta 6. Las sesiones numeradas de AXS empiezan el sábado 20 de febrero a las 12:00 y a las 18:00. World Table Tennis publica el calendario de partidos en su web oficial.
+    a: Las entradas se venden en AXS, sesión por sesión, y la venta general se abrió el 20 de noviembre de 2026. Cada pedido admite hasta 6. Las sesiones de la fase previa son el 18 y el 19 de febrero a las 10:00 y a las 18:00 ambos días. Las primeras sesiones numeradas de AXS son el sábado 20 de febrero a las 12:00 y a las 18:00. World Table Tennis publica el calendario de partidos en su web oficial.
   - q: ¿Conviene ir en los primeros días o en el último fin de semana?
     a: En las primeras jornadas suele haber varias mesas en juego a la vez, de modo que en una sola sesión se ven más partidos. Durante el último fin de semana, el 27 y el 28 de febrero, el cuadro se reduce a los partidos por el título, que se disputan en una única mesa.
   - q: ¿Dónde se puede comer cerca del recinto?
@@ -22,7 +22,7 @@ faq:
 
 Si los grandes torneos de tenis tienen sus Grand Slams, el tenis de mesa tiene su equivalente, y es este.
 
-El WTT Singapore Smash pertenece a la categoría Grand Smash, la más alta del calendario de World Table Tennis. Durante once días, desde el jueves 18 hasta el domingo 28 de febrero de 2027, los mejores jugadores del mundo llenan el OCBC Arena de The Kallang. Toda la competición transcurre en un pabellón cubierto y climatizado, mientras en el exterior Kallang soporta el calor de febrero.
+El WTT Singapore Smash pertenece a la categoría Grand Smash, la más alta del calendario de World Table Tennis. El torneo tiene una duración de once días, del jueves 18 al domingo 28 de febrero de 2027, y su sede es el OCBC Arena de The Kallang. Los dos primeros días corresponden a la fase previa y la fecha de inicio del cuadro principal es el 20 de febrero. Toda la competición transcurre en un pabellón cubierto y climatizado, mientras en el exterior Kallang soporta el calor de febrero.
 
 Los torneos Grand Smash abarcan todas las modalidades:
 
@@ -34,7 +34,7 @@ Esa amplitud explica que el torneo dure tanto. El cuadro arranca con muchos part
 
 ## El OCBC Arena y el recinto de Kallang
 
-El OCBC Arena es un pabellón cubierto de The Kallang, el complejo deportivo construido alrededor del Estadio Nacional, junto a la bahía de Kallang.
+El OCBC Arena es un pabellón cubierto de The Kallang, el complejo deportivo construido alrededor del Estadio Nacional y su cúpula, junto a la bahía de Kallang. No se admite a menores de tres años, incluidos los bebés en brazos. Los niños de 12 años o menos deben estar acompañados por un adulto en todo momento.
 
 En torno al pabellón se encuentran la enorme cubierta del estadio, el centro acuático OCBC Aquatic Centre y el centro comercial Kallang Wave Mall, todos ellos unidos por pasarelas techadas. A poca distancia a pie se alza el Singapore Indoor Stadium. Un pabellón así le sienta muy bien al tenis de mesa: las gradas, muy empinadas, rodean la pista por los cuatro costados, de modo que incluso desde las filas más altas se domina la mesa azul.
 
@@ -62,7 +62,8 @@ El público del tenis de mesa no se comporta como el del fútbol. La pelota pesa
 
 - **Ruido:** los espectadores animan entre punto y punto, nunca durante el juego. La ovación tras un peloteo largo forma parte del espectáculo; gritar durante un saque, no.
 - **Cambiar de asiento:** lo habitual es esperar a que termine el punto, o a la pausa entre juegos, antes de recorrer una fila.
-- **Fotos:** a la altura de la mesa el flash distrae, y los habituales lo llevan siempre apagado.
+- **Fotos:** no se permite entrar con cámaras profesionales, cámaras GoPro ni otros equipos fotográficos o de grabación.
+- **Bolsas y mochilas:** no se permite entrar con bolsas, bolsos ni mochilas de más de 35 × 20 × 30 cm.
 - **Cómo se cuenta:** cada juego se gana a 11 puntos, con dos de ventaja. Los partidos se disputan al mejor de varios juegos, así que un jugador que pierde por dos juegos nunca está descartado.
 
 En Singapur se paga con tarjeta o con el móvil casi en cualquier sitio, incluidos los puestos de comida y bebida del pabellón, y no se espera propina. Los aficionados suelen ir preparados para el frío del interior: después de la humedad de la calle, el aire acondicionado se nota enseguida, por lo que muchos llevan una prenda ligera de abrigo.

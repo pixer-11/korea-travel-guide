@@ -32,25 +32,26 @@ gallery:
 tags:
   - lima
   - event
-quickAnswer: Galneryus Lima 2027 is a single concert by the Japanese power metal band at Centro de Convenciones Barranco in Lima's Barranco district, dated February 12, 2027. Tickets, door times and prices are available through the promoter's official sales channels. Most visiting fans stay in Barranco or neighbouring Miraflores and take an app taxi to the show.
+quickAnswer: Galneryus Lima 2027 is a single concert by the Japanese power metal band at Centro de Convenciones Barranco in Lima's Barranco district, dated February 12, 2027. The concert starts at 8pm and tickets are sold through Joinnus. Most visiting fans stay in Barranco or neighbouring Miraflores and take an app taxi to the show.
 faq:
   - q: When and where is Galneryus playing in Lima?
-    a: The date is February 12, 2027, and the venue is Centro de Convenciones Barranco, in the Barranco district on Lima's southern coast.
+    a: The concert starts at 8pm on February 12, 2027, at Centro de Convenciones Barranco, in the Barranco district on Lima's southern coast.
   - q: How do people get to Centro de Convenciones Barranco?
     a: Most concertgoers use Uber, Cabify or InDrive, all widely used in Lima. Barranco borders Miraflores, so visitors staying there can also take a short ride or walk along the clifftop malecón. The airport is in Callao and often more than an hour away by road.
-  - q: Where are tickets sold and how much do they cost?
-    a: Tickets are sold through the promoter's official online sales partners, which publish the prices, sections and door times. Buying from strangers on social media carries a real risk of fake tickets.
+  - q: Where are tickets sold and what are the admission rules?
+    a: Tickets are sold through Joinnus. The concert is for ages 18 and over, and a meet-and-greet ticket requires a separate concert ticket. Buying from strangers on social media carries a real risk of fake tickets.
   - q: What is the weather like in Lima in February?
     a: 'February is midsummer in Lima: warm, humid and usually sunny, with almost no rain on the coast. A crowded concert hall runs hot, so light clothing is the norm.'
   - q: What is there to do near the venue before the show?
-    a: The Puente de los Suspiros, the Bajada de Baños path down to the sea, Parque Municipal, MATE (the Mario Testino museum) and Museo Pedro de Osma are all in Barranco. The district's restaurants serve ceviche, anticuchos and pisco sours.
+    a: The Puente de los Suspiros, the Bajada de Baños path down to the sea, Parque Municipal and Museo Pedro de Osma are all in Barranco. The district's restaurants serve ceviche, anticuchos and pisco sours.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## One Night, One Venue
 
-The date is Friday, February 12, 2027. The venue is Centro de Convenciones Barranco, in the clifftop district of Lima that most visitors already know for its murals, its old seaside mansions and its bars.
+The concert starts at 8pm on Friday, February 12, 2027. The venue is Centro de Convenciones Barranco, in the clifftop district of Lima that most visitors already know for its murals, its old seaside mansions and its bars.
 
 This is a one-night booking. No second Lima show sits on the calendar. For Peruvian fans of Japanese metal, that makes it the night the whole local scene turns out for, from long-time forum regulars to people who found the band through anime and J-rock playlists.
 
@@ -80,7 +81,7 @@ That shapes how the evening goes. Before shows, fans usually drift through Barra
 
 ## Tickets and How Lima Concerts Work
 
-Tickets for international rock and metal shows in Lima are sold through the promoter's online partners. That is where the prices, seating sections and door times for this date are published.
+Tickets for this show are sold through Joinnus. Admission is restricted to ages 18 and over. If you book the meet-and-greet, you'll also need a separate concert ticket.
 
 A few patterns hold for most Lima concerts:
 
@@ -111,7 +112,6 @@ Near the bridge are the Iglesia La Ermita and the Parque Municipal, Barranco's m
 
 Daytime options for those with an extra day:
 
-- **MATE:** the Mario Testino museum, in a restored colonial mansion on Avenida Pedro de Osma.
 - **Museo Pedro de Osma:** viceregal art in an early 20th-century seaside house.
 - **The Barranco murals:** street art on walls throughout the lanes around the bridge.
 

@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: kota-kinabalu-gaya-street-market
-srcHash: '6d90c0709375'
+srcHash: '51e820fd688d'
 title: 'Mercado de Gaya Street: guía de viaje de Kota Kinabalu (4,4★)'
-description: 'El mercado de Gaya Street ocupa Gaya Street (Jalan Gaya), en el centro de Kota Kinabalu, solo tres días: viernes y sábado por la tarde-noche, de 17:00 a 24:00, y domingo de 5:00 a 12:45. 4,4★ (8.991 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El mercado de Gaya Street ocupa Gaya Street (Jalan Gaya), en el centro de Kota Kinabalu, solo tres días: viernes y sábado por la tarde-noche, de 17:00 a 24:00, y domingo de 5:00 a 12:45. Para vivir el mercado dominical clásico de productos frescos, plantas, artesanía y desayunos callejeros, conviene llegar poco después del amanecer, antes del calor y de las multitudes más densas. De lunes a jueves no hay mercado en absoluto.'
+description: 'El mercado de Gaya Street ocupa Gaya Street (Jalan Gaya), en el centro de Kota Kinabalu, los viernes y sábados por la tarde-noche, de 18:00 a 24:00, y los domingos de 6:00 a 13:00. 4,4★ (8.991 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El mercado de Gaya Street ocupa Gaya Street (Jalan Gaya), en el centro de Kota Kinabalu, los viernes y sábados por la tarde-noche, de 18:00 a 24:00, y los domingos de 6:00 a 13:00. Para vivir el mercado dominical clásico de productos frescos, plantas, artesanía y desayunos callejeros, conviene llegar poco después del amanecer, antes del calor y de las multitudes más densas. De lunes a jueves no hay mercado en absoluto.
 faq:
   - q: ¿Qué días abre el mercado de Gaya Street?
-    a: 'Funciona solo tres días a la semana: viernes y sábado de 17:00 a 24:00, y domingo de 5:00 a 12:45. Permanece cerrado de lunes a jueves.'
+    a: Los viernes y sábados se cierra la calle al tráfico de 18:00 a 24:00 para el mercado nocturno, y el mercado dominical abre de 6:00 a 13:00. Permanece cerrado de lunes a jueves.
   - q: ¿Conviene ir el domingo por la mañana o una tarde de fin de semana?
     a: Ve el domingo por la mañana si buscas el mercado clásico de productos frescos, plantas, artesanía y recuerdos. Elige el viernes o el sábado por la tarde-noche si lo que te interesa es sobre todo la comida callejera y un paseo más fresco tras un día en las islas.
   - q: ¿Cuál es el mejor momento para ir un domingo?
-    a: Acude en las primeras horas tras la apertura, a las 5:00, antes de que llegue el calor de media mañana y antes de que se acumule la multitud. El mercado recoge a las 12:45, así que no lo dejes para la tarde.
+    a: Acude en las primeras horas tras la apertura, a las 6:00, antes de que llegue el calor de media mañana y de que se llene de gente. Los puestos se recogen a las 13:00, así que no lo dejes para la tarde.
   - q: ¿Cómo se llega al mercado de Gaya Street?
     a: Se extiende a lo largo de Gaya Street, en el centro de Kota Kinabalu. Puedes ir caminando desde un hotel céntrico o tomar un Grab y bajarte en uno de los extremos, ya que los puestos ocupan toda la calle y aparcar cerca resulta difícil.
   - q: ¿Qué más hay cerca?
-    a: La Torre del Reloj Atkinson (Atkinson Clock Tower) y la plataforma de observación de Signal Hill están muy próximas. Jesselton Point, desde donde salen los botes hacia el Parque Tunku Abdul Rahman, queda a poca distancia a pie, por lo que el mercado encaja bien antes de una excursión a las islas.
+    a: La Torre del Reloj Atkinson (Atkinson Clock Tower) y el sendero de Signal Hill están muy cerca. La plataforma de observación está cerrada al público y no se ha anunciado ninguna fecha de reapertura. Jesselton Point, desde donde salen los botes hacia el Parque Tunku Abdul Rahman, queda a poca distancia a pie, por lo que el mercado encaja bien antes de una excursión a las islas.
 ---
 
 ## Una calle que cambia de forma tres veces por semana
@@ -28,15 +28,15 @@ Lo que uno encuentra al entrar es un largo pasillo recto de toldos que corre por
 
 El horario es lo que más suele confundir a los visitantes. En Gaya Street conviven dos eventos bastante distintos, y conviene saber cuál se quiere visitar.
 
-- **Viernes y sábado, de 17:00 a 24:00:** la edición nocturna, más centrada en comida cocinada, tentempiés, bebidas y un paseo informal una vez que ha pasado el calor del día.
-- **Domingo, de 5:00 a 12:45:** el histórico mercado dominical, el que ha dado fama a Kota Kinabalu, con productos frescos, plantas, artículos para el hogar, artesanía y recuerdos.
+- **Viernes y sábado por la tarde-noche.** La calle se cierra al tráfico de 18:00 a 24:00 para el mercado nocturno. Esta edición se centra más en la comida cocinada, los tentempiés, las bebidas y un paseo informal una vez que ha pasado el calor del día.
+- **Domingo.** El histórico mercado dominical abre de 6:00 a 13:00. Es el que ha dado fama a Kota Kinabalu, con productos frescos, plantas, artículos para el hogar, artesanía y recuerdos.
 - **De lunes a jueves:** cerrado. La calle y sus comercios siguen ahí, pero sin puestos.
 
 Si solo estás en la ciudad entre semana, no te has perdido ningún truco oculto: simplemente no hay nada que ver. Conviene encajar la visita al mercado dentro de un fin de semana, o reorganizar el día de isla en torno a él.
 
 ## El turno del amanecer dominical
 
-El domingo es un mercado para madrugadores, y el inicio a las 5:00 va en serio. Los vendedores montan sus puestos todavía a media luz. Los primeros en curiosear son compradores con cestas, que buscan verduras, fruta y plantas para la semana antes de que apriete el sol.
+El mercado del domingo es para madrugadores, y lo de empezar a las 6:00 va en serio. Los vendedores montan sus puestos todavía a media luz. Los primeros en curiosear son compradores con cestas, que buscan verduras, fruta y plantas para la semana antes de que apriete el sol.
 
 Conviene llegar temprano: Kota Kinabalu está muy cerca del ecuador, y a media mañana el calor ya pesa de verdad. Además, a medida que avanzan las horas se suman los grupos turísticos y quienes desayunan tarde. Si acudes en las primeras horas y desayunas en los puestos, puedes terminar tu visita antes de que arrecie el calor.
 
@@ -69,7 +69,7 @@ Gaya Street se encuentra en el centro de la ciudad, dentro de la trama llana que
 Aparcar cerca resulta complicado los días de mercado, porque los puestos ocupan la propia calzada. Lo más práctico es que te dejen en un extremo y recorras la calle a pie. Además, es fácil combinar el mercado con otros puntos de interés cercanos:
 
 - La **Torre del Reloj Atkinson** (Atkinson Clock Tower), construida en 1905 y una de las pocas estructuras que sobrevivieron a la Segunda Guerra Mundial, se alza al pie de Signal Hill
-- La **plataforma de observación de Signal Hill**, justo encima, ofrece vistas sobre la ciudad y las islas
+- El **sendero de Signal Hill**, justo encima, sigue abierto, pero la plataforma de observación está cerrada y no se ha anunciado ninguna fecha de reapertura
 - **Jesselton Point**, la terminal de ferris hacia el Parque Tunku Abdul Rahman, queda a poca distancia a pie
 
 Un domingo que combine el mercado temprano con un barco a media mañana hacia las islas aprovecha muy bien el día. Conviene consultar antes los horarios del ferry.
@@ -90,4 +90,4 @@ Algunos puestos del domingo venden animales vivos, algo que puede incomodar a ci
 
 Una hora basta para un solo recorrido de ida y vuelta con algún tentempié. Dos horas son mejor opción si se quiere comprar artesanía con calma o comer bien a lo largo del paseo. Muchos visitantes dedican toda la mañana del domingo al mercado y después se dirigen a las cafeterías del casco antiguo.
 
-Sea cual sea el día elegido, conviene comprobar el horario antes de salir. Los puestos de viernes y sábado no abren hasta las 17:00. El domingo, en cambio, el mercado termina a primera hora de la tarde, a las 12:45, y llegar después del almuerzo significa encontrarse con una calle vacía.
+Sea cual sea el día elegido, conviene comprobar el horario antes de salir. Los viernes y sábados la calle se cierra al tráfico a las 18:00 para el mercado nocturno. El domingo, el mercado termina a primera hora de la tarde, a las 13:00, y llegar después del almuerzo significa recorrer una calle vacía.

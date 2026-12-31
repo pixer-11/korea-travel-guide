@@ -30,12 +30,12 @@ gallery: []
 tags:
   - lima
   - event
-quickAnswer: Pitbull in Lima is a single concert dated Tuesday, February 9, 2027, at Multiespacio Costa 21, the open-air venue on the Costa Verde seafront in the San Miguel district. Tickets and the event listing are published on Teleticket at teleticket.com.pe. Most visitors stay in Miraflores or Barranco and take a taxi or ride-hailing car along the coastal highway.
+quickAnswer: Pitbull in Lima is a single concert dated Tuesday, February 9, 2027, at Multiespacio Costa 21, the open-air venue on the Costa Verde seafront in the San Miguel district. Tickets are sold online only through Teleticket at teleticket.com.pe. Most visitors stay in Miraflores or Barranco and take a taxi or ride-hailing car along the coastal highway.
 faq:
   - q: When and where is Pitbull playing in Lima?
-    a: The date is Tuesday, February 9, 2027. The venue is Multiespacio Costa 21, an open-air events ground on the Costa Verde seafront in the San Miguel district.
+    a: The concert is at 9pm on Tuesday, February 9, 2027. The venue is Multiespacio Costa 21, an open-air events ground on the Costa Verde seafront in the San Miguel district.
   - q: Where are tickets for Pitbull in Lima sold?
-    a: Tickets are sold through Teleticket, and the event is listed in its music section at teleticket.com.pe. That page carries the ticket zones and current prices. Tickets resold on social media carry no guarantee.
+    a: Tickets are sold online only through the music section of Teleticket at teleticket.com.pe. That page carries the ticket zones and current prices. Tickets resold on social media carry no guarantee.
   - q: How do people get to Multiespacio Costa 21?
     a: Almost everyone goes by car along the Circuito de Playas, the coastal highway below the cliffs. Ride-hailing apps such as Uber, Cabify and InDrive operate in Lima, and licensed taxis are another option. No metro line serves the Costa Verde.
   - q: What is the weather like in Lima for a February concert?
@@ -44,6 +44,7 @@ faq:
     a: Most stay in Miraflores or Barranco, which have the most hotels and restaurants and are connected to San Miguel by the coastal highway. San Isidro is a quieter business-district alternative.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Mr. Worldwide at the edge of the Pacific
@@ -54,9 +55,9 @@ His catalogue is mostly choruses that whole stadiums can shout back. "I Know You
 
 ## February 9, 2027: the date and the tickets
 
-There is one date: Tuesday, February 9, 2027. The venue is Multiespacio Costa 21 in Lima. It is a weeknight show, which affects how you get there more than it affects the concert itself.
+The one show is at 9pm on Tuesday, February 9, 2027. The venue is Multiespacio Costa 21 in Lima. It is a weeknight show, which affects how you get there more than it affects the concert itself.
 
-Tickets are sold through Teleticket, one of Peru's main ticketing platforms. The event appears in its music section at teleticket.com.pe. That page carries the ticket zones, the prices and any door-time details. Lima concerts are normally sold by zone, from general standing areas up to premium sections close to the stage.
+Tickets are sold online only through Teleticket, one of Peru's main ticketing platforms. Children must be at least five and attend with a responsible adult. The event appears in its music section at teleticket.com.pe. That page carries the ticket zones, the prices and any door-time details. Lima concerts are normally sold by zone, from general standing areas up to premium sections close to the stage.
 
 Fans in Peru usually stick to the official platform. Tickets resold on social media are a known risk at big Lima shows, and a ticket bought anywhere other than Teleticket comes with no guarantee.
 
@@ -70,7 +71,7 @@ Expect a flat, open field facing a temporary stage, with food and drink stalls a
 
 February is the height of the Lima summer, and that matters here. The grey winter fog Lima is known for, the *garúa*, has long gone by then. Days are hot, humid and usually sunny, and rain is rare enough that an outdoor show is a safe bet.
 
-Evenings by the sea are another story. Once the sun goes down the breeze off the Pacific cools the esplanade noticeably. A lot of concertgoers tie a light layer round their waist for the walk out after midnight. During the day the Costa Verde beaches fill with *limeños* escaping the heat, so the coastal road is busy from the afternoon onwards.
+Evenings by the sea are another story. Once the sun goes down the breeze off the Pacific cools the esplanade noticeably. A lot of concertgoers tie a light layer round their waist for the walk out after the show. During the day the Costa Verde beaches fill with *limeños* escaping the heat, so the coastal road is busy from the afternoon onwards.
 
 ## Getting down to San Miguel and back up again
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-flying-saucer-restaurant
-srcHash: 'ccc0ca6fd1cc'
+srcHash: '6c09ac5af478'
 title: 'Flying Saucer Restaurant: dónde comer en Niagara Falls'
 description: 'En el 6768 de Lundy''s Lane, en Niagara Falls (Ontario), a pocos minutos en coche al oeste de las cataratas y de Clifton Hill, se alza Flying Saucer Restaurant, un diner americano con forma de ovni. Valoración de 4.4★ (9,783 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 6768 de Lundy's Lane, en Niagara Falls (Ontario), a pocos minutos en coche al oeste de las cataratas y de Clifton Hill, se encuentra Flying Saucer Restaurant, un diner americano con forma de ovni. Abre todos los días de 7am a 10pm. Si no quiere hacer cola, vaya entre semana de 7am a 9am o a partir de las 8pm. Los fines de semana, la franja de 9am a 9pm es la de mayor afluencia y conviene evitarla.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días de 7am a 10pm. Como el horario puede cambiar, consulte la ficha del restaurante antes de desplazarse expresamente.
   - q: ¿Cómo se llega desde las cataratas?
-    a: Se encuentra en el 6768 de Lundy's Lane, a pocos kilómetros al oeste de las cataratas de la Herradura (Horseshoe Falls). La mayoría de la gente va en coche, en taxi o con una aplicación de VTC desde la zona de Fallsview. El autobús de temporada WEGO también cubre el eje de Lundy's Lane, aunque conviene consultar antes el plano de rutas vigente.
+    a: Se encuentra en el 6768 de Lundy's Lane, a pocos kilómetros al oeste de las cataratas de la Herradura (Horseshoe Falls). La mayoría de la gente va en coche, en taxi o con una aplicación de VTC desde la zona de Fallsview. Las líneas 116 y 216 de Niagara Region Transit también recorren Lundy's Lane.
   - q: ¿Qué tipo de comida sirven?
     a: 'La cocina clásica de un diner americano: platos de desayuno, hamburguesas, sándwiches y cenas reconfortantes, todo a precios económicos. La carta y los precios actualizados pueden consultarse en el menú y en la web del restaurante.'
   - q: ¿Qué más hay cerca en Lundy's Lane?
@@ -67,7 +67,7 @@ Fotografíe el exterior antes de entrar o después de pagar. Todo el mundo encua
 
 La dirección es 6768 Lundy's Lane, Niagara Falls, ON L2G 1V5. El local se encuentra en la vía principal que sale hacia el oeste desde el núcleo turístico, a pocos kilómetros de las cataratas de la Herradura (Horseshoe Falls). La mayoría de los visitantes llega en coche, y como la fachada da directamente a Lundy's Lane, no tiene pérdida.
 
-Quien no disponga de vehículo cuenta con WEGO, el autobús de temporada para visitantes, que cubre el eje de Lundy's Lane. El servicio varía según la época del año, de modo que conviene consultar antes el plano de rutas y los horarios vigentes de WEGO. Los taxis y las aplicaciones de VTC también hacen el trayecto desde los hoteles de Fallsview en pocos minutos.
+Si no dispone de vehículo, tome uno de los autobuses de Niagara Region Transit que recorren Lundy's Lane: la línea 116 entre semana o la 216 por la noche y los fines de semana. Ambas enlazan con la línea azul de WEGO en Stanley Avenue. Los taxis y las aplicaciones de VTC también hacen el trayecto desde los hoteles de Fallsview en pocos minutos.
 
 Si se aloja en alguno de los numerosos moteles de Lundy's Lane, es muy posible que pueda llegar a pie. Compruebe antes en un mapa la dirección de su hotel, porque la avenida es larga y las aceras están pensadas más para los coches que para pasear.
 

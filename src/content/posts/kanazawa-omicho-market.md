@@ -1,6 +1,6 @@
 ---
 title: 'Omicho Market: Kanazawa Travel Guide (4.0★)'
-description: Omicho Market in central Kanazawa is open daily from 9am to 5pm, and it's a well-visited spot (not a hidden secret), so the trick is timing your visit right at opening. 4.0★ (19,885 reviews). What visitors say, hours, and tips.
+description: Omicho Market in central Kanazawa generally runs from 9am to 4pm, and it's a well-visited spot (not a hidden secret), so the trick is timing your visit for 9am. 4.0★ (19,885 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kanazawa
 category: hidden-gem
@@ -26,46 +26,42 @@ gallery:
 place:
   id: ChIJ0xPT93Az-F8RpTSlbHwo9L8
   name: Omicho Market
-  address: '50-1 Kamiōmichō, Kanazawa, Ishikawa 920-0905, Japan'
+  address: 50-1 Kamiōmichō, Kanazawa, Ishikawa 920-0905, Japan
   rating: 4
   userRatingsTotal: 19885
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13831724870425457829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13831724870425457829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.5717335
   lng: 136.6558651
   phone: +81 76-231-1462
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
     updated: 2026-08-24T00:00:00.000Z
-    weekdayQuiet:
-      - 9
-      - 16
-    weekendQuiet:
-      - 9
-      - 16
+    weekdayQuiet: [9]
+    weekendQuiet: [9]
     weekendBusy:
       - 11
       - 12
       - 13
       - 14
     venueId: ven_384c396f7748626c5354705238462d7a413339545078304a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 4:00 PM'
+    - 'Tuesday: 9:00 AM – 4:00 PM'
+    - 'Wednesday: 9:00 AM – 4:00 PM'
+    - 'Thursday: 9:00 AM – 4:00 PM'
+    - 'Friday: 9:00 AM – 4:00 PM'
+    - 'Saturday: 9:00 AM – 4:00 PM'
+    - 'Sunday: 9:00 AM – 4:00 PM'
+  hoursSource: https://visitkanazawa.jp/en/shops/detail_10030.html
 tags:
   - kanazawa
   - local market
-quickAnswer: Omicho Market in central Kanazawa is open daily from 9am to 5pm, and it's a well-visited spot (not a hidden secret), so the trick is timing your visit right at opening. Come as the shutters roll up rather than between 11am and 3pm on weekends, when the covered lanes fill shoulder-to-shoulder with tourists chasing crab and uni bowls. Budget an hour to wander, plus more if you sit down for a seafood-rice-bowl breakfast.
+quickAnswer: Omicho Market in central Kanazawa generally runs from 9am to 4pm, and it's a well-visited spot (not a hidden secret), so the trick is timing your visit for 9am. Come as the shutters roll up rather than between 11am and 3pm on weekends, when the covered lanes fill shoulder-to-shoulder with tourists chasing crab and uni bowls. Budget an hour to wander, plus more if you sit down for a seafood-rice-bowl breakfast.
 faq:
   - q: What are Omicho Market's opening hours?
-    a: It's open daily from 9:00 AM to 5:00 PM, with no variation across the week, so there's no early-morning window before opening to beat the gates.
+    a: General market hours are from 9am to 4pm, though individual businesses set their own hours and closing days. Some seafood restaurants open at 7am.
   - q: When is the quietest time to visit Omicho Market?
-    a: Right at opening, 9am, on either a weekday or weekend, is calmest. Avoid 11am to 3pm on weekends, when it's busiest with tour groups and day-trippers.
+    a: Around 9am, on either a weekday or weekend, is calmest. Avoid 11am to 3pm on weekends, when it's busiest with tour groups and day-trippers.
   - q: How do I get to Omicho Market from Kanazawa Station?
     a: Take the Kanazawa Loop Bus from the station's east exit to the Omicho Market stop, about 10 minutes. Walking takes 15-20 minutes.
   - q: How much time should I budget for a visit?
@@ -74,7 +70,7 @@ faq:
     a: Try kaisendon (seafood rice bowls), fresh-shucked oysters, nodoguro (blackthroat sea perch), and Kaga vegetables specific to the Kanazawa region.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-31'
 ---
 ## Why Omicho Market is worth the detour
 
@@ -100,7 +96,7 @@ Several upstairs and side-alley counters turn the morning's catch into breakfast
 
 ## When to go
 
-The market runs 9am to 5pm every day of the week, so there's no early-bird loophole before opening. The calmest stretch is right at opening on either weekday or weekend mornings, before the tour groups arrive. Avoid 11am to 3pm on weekends specifically. That's when the lanes bottleneck with cameras and shopping bags. A weekday morning right after 9am is your best bet for actually seeing the stallholders work rather than the backs of other visitors' heads.
+The market generally runs from 9am to 4pm, though individual businesses set their own hours and closing days. Some seafood restaurants, including Kaisen Tsuraya, open at 7am. The calmest stretch is around 9am on either weekday or weekend mornings, before the tour groups arrive. Avoid 11am to 3pm on weekends specifically. That's when the lanes bottleneck with cameras and shopping bags. A weekday morning right after 9am is your best bet for actually seeing the stallholders work rather than the backs of other visitors' heads.
 
 ## How to visit like a local
 
@@ -108,12 +104,12 @@ Omicho isn't a quiet, undiscovered corner of Kanazawa. It's one of the city's mo
 
 - Arrive at or just after 9am, especially on a weekday, for elbow room and fresher morning selections
 - Bring cash for smaller stalls; many now take IC cards or credit cards, but not all do
-- Point and ask "kore, kudasai" (this, please) if you don't speak Japanese, vendors are used to it
+- Point and ask "kore, kudasai" (this, please) if you don't speak Japanese. Vendors are used to it
 - Skip the urge to haggle; prices are generally fixed, unlike some Asian markets
-- Eat where you buy, many stalls sell single oysters or skewers meant to be eaten standing right there, not carried off
+- Eat where you buy. Many stalls sell single oysters or skewers meant to be eaten standing right there, not carried off
 - Watch for the second, quieter arcade past the main covered street, where locals still buy daily groceries alongside the tourist-facing seafood counters
 
-The biggest mistake visitors make is treating Omicho purely as a photo op and rushing the food stalls near the entrance. Push a little further in, the crowd thins, the produce stalls appear, and you start to see the market that actually feeds Kanazawa's restaurants and households, not just its visitors.
+The biggest mistake visitors make is treating Omicho purely as a photo op and rushing the food stalls near the entrance. Push a little further in and the crowd thins, the produce stalls appear, and you start to see the market that actually feeds Kanazawa's restaurants and households, not just its visitors.
 
 ## Nearby to pair with your visit
 

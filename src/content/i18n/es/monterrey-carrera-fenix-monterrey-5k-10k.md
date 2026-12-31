@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: monterrey-carrera-fenix-monterrey-5k-10k
-srcHash: 'c5f582a3c141'
+srcHash: 'da0b45a3ce4d'
 title: 'Carrera Fenix Monterrey (5K/10K): fechas, inscripciones y sede (Monterrey)'
 description: La fecha de la edición de 2027 de la Carrera Fenix Monterrey (5K/10K) es el domingo 14 de febrero. La salida y la meta están en la Plaza Zaragoza, en el centro de Monterrey.
-quickAnswer: La fecha de la edición de 2027 de la Carrera Fenix Monterrey (5K/10K) es el domingo 14 de febrero. La salida y la meta están en la Plaza Zaragoza, en pleno centro de Monterrey. El organizador, el Club Deportivo El Fénix, gestiona las inscripciones, y el recorrido sigue la Vía Deportiva Monterrey. Hay dos distancias, 5K y 10K. Una vez colgada la medalla, la Macroplaza y el Barrio Antiguo quedan a pocos pasos.
+quickAnswer: La fecha de la edición de 2027 de la Carrera Fenix Monterrey (5K/10K) es el domingo 14 de febrero. La salida y la meta están en la Plaza Zaragoza, en pleno centro de Monterrey. Asdeporte gestiona las inscripciones en línea por cuenta del organizador, el Club Deportivo El Fénix, y el recorrido sigue la Vía Deportiva Monterrey. Hay dos distancias, 5K y 10K. Una vez colgada la medalla, la Macroplaza y el Barrio Antiguo quedan a pocos pasos.
 faq:
   - q: ¿Cuándo y dónde es la Carrera Fenix Monterrey (5K/10K)?
-    a: La fecha es el domingo 14 de febrero de 2027. Tanto la salida como la meta se sitúan en la Plaza Zaragoza, dentro de la Macroplaza, en el centro de Monterrey.
+    a: La salida de ambas distancias es el domingo 14 de febrero de 2027 a las 7:00. Tanto la salida como la meta se sitúan en la Plaza Zaragoza, dentro de la Macroplaza, en el centro de Monterrey.
   - q: ¿Qué distancias se pueden correr?
     a: 'Hay dos opciones: 5K y 10K. Las dos discurren por la Vía Deportiva Monterrey y comparten salida y meta en la Plaza Zaragoza.'
   - q: ¿Quién organiza la carrera y gestiona las inscripciones?
-    a: El organizador es el Club Deportivo El Fénix, que se encarga de las inscripciones, los horarios de salida y la información sobre el kit de corredor. La de 2027 es la primera edición de la carrera.
+    a: El organizador es el Club Deportivo El Fénix. Asdeporte gestiona las inscripciones en línea, cuyo plazo termina el viernes 12 de febrero a las 15:00 o antes si se agotan las plazas. Esta es la primera edición de la carrera.
   - q: ¿Cómo suelen llegar los corredores a la Plaza Zaragoza?
     a: La estación de Metrorrey más cercana es Zaragoza, junto a la Macroplaza. Muchos corredores toman un taxi o un vehículo de aplicación hasta el límite de los cierres viales y recorren a pie el resto del camino. Otros se alojan en el Centro o en el Barrio Antiguo y llegan caminando.
   - q: ¿Qué se puede hacer cerca de la meta?
@@ -20,9 +20,9 @@ faq:
 
 ## Una primera edición en domingo de San Valentín
 
-La fecha es el domingo 14 de febrero de 2027. Al tratarse de la primera edición de la Carrera Club Deportivo El Fénix, no existen resultados anteriores, récords del recorrido ni fotos de otros años que consultar. Los corredores pueden elegir entre dos distancias, 5K y 10K, con la misma salida y la misma meta.
+La salida de ambas distancias es el domingo 14 de febrero de 2027 a las 7:00. Al tratarse de la primera edición de la Carrera Club Deportivo El Fénix, no existen resultados anteriores, récords del recorrido ni fotos de otros años que consultar. Los corredores pueden elegir entre dos distancias, 5K y 10K, con la misma salida y la misma meta.
 
-En México, el 14 de febrero es el Día del Amor y la Amistad, una fecha que se celebra tanto con los amigos como en pareja. Por eso, correr por la mañana y alargar después el desayuno resulta un plan muy sencillo para ir en grupo. Las inscripciones, los horarios de salida y los detalles del kit de corredor corresponden al organizador, el Club Deportivo El Fénix, que también fija los precios.
+En México, el 14 de febrero es el Día del Amor y la Amistad, una fecha que se celebra tanto con los amigos como en pareja. Por eso, correr por la mañana y alargar después el desayuno resulta un plan muy sencillo para ir en grupo. Asdeporte gestiona las inscripciones en línea por cuenta del organizador, el Club Deportivo El Fénix. La entrega del kit de corredor es en los bajos del Palacio Municipal de Monterrey, en el cruce de Zaragoza y Ocampo, el sábado 13 de febrero de 10:00 a 17:00. Los corredores deben presentar la confirmación de inscripción impresa o en formato digital y una copia de su documento de identidad.
 
 ## La Plaza Zaragoza y la Vía Deportiva
 

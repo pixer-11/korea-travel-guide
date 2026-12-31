@@ -85,7 +85,7 @@ updatedDate: '2026-12-31'
 
 ## Why go
 
-The Duomo di Milano is one of the largest cathedrals on earth and took roughly six centuries to complete, from its start in 1386 under Gian Galeazzo Visconti to the final touches on the facade in the early 20th century. The result is an almost overwhelming forest of white marble spires, 135 of them, topped with more than 3,400 statues, including the gilded Madonnina that has watched over the city from the highest spire since 1774.
+The Duomo di Milano is one of the largest cathedrals on earth and took roughly six centuries to complete, from its start in 1386 under Gian Galeazzo Visconti to the final touches on the facade in the early 20th century. The result is an almost overwhelming forest of white marble spires, 135 of them, with some 3,400 statues spread across the whole building, including the gilded Madonnina that has watched over the city from the highest spire since 1774.
 
 It's the unmissable centrepiece of the city, with French Gothic bones dressed in distinctly Lombard, Italian ornamentation.
 

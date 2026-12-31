@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: olavarria-festival-de-doma-y-folclore-de-olavarria
-srcHash: '8040645fed88'
+srcHash: '75b3c8f76f1c'
 title: 'Festival de Doma y Folclore de Olavarría: fechas, entradas y sede (Olavarría)'
-description: Las fechas del Festival de Doma y Folclore de Olavarría 2027 son del 12 al 14 de febrero, en el Predio Sociedad Rural de Olavarría (provincia de Buenos Aires). Las entradas se venden en festivalolavarria.com.ar.
-quickAnswer: Las fechas del Festival de Doma y Folclore de Olavarría 2027 son del 12 al 14 de febrero, en el Predio Sociedad Rural de Olavarría (provincia de Buenos Aires). Las entradas se venden en festivalolavarria.com.ar. En esta 23.ª edición nacional, Abel Pintos y Eugenia Quevedo encabezan la cartelera, y la doma gaucha y el folclore comparten el mismo predio.
+description: Las fechas del Festival de Doma y Folclore de Olavarría 2027 son del 12 al 14 de febrero, en el Predio Sociedad Rural de Olavarría (provincia de Buenos Aires). El paquete de la rifa que figura en festivalolavarria.com.ar incluye dos entradas válidas para los tres días.
+quickAnswer: Las fechas del Festival de Doma y Folclore de Olavarría 2027 son del 12 al 14 de febrero, en el Predio Sociedad Rural de Olavarría (provincia de Buenos Aires). El paquete de la rifa que figura en festivalolavarria.com.ar incluye dos entradas válidas para los tres días. En esta 23.ª edición nacional, Abel Pintos y Eugenia Quevedo encabezan la cartelera, y la doma gaucha y el folclore comparten el mismo predio.
 faq:
   - q: ¿Cuáles son las fechas del Festival de Doma y Folclore de Olavarría 2027?
     a: 'La 23.ª edición dura tres días: del 12 al 14 de febrero de 2027. Las tres jornadas son en el Predio Sociedad Rural de Olavarría.'
   - q: ¿Quiénes integran la cartelera de 2027?
-    a: Abel Pintos y Eugenia Quevedo encabezan la cartelera de 2027. En festivalolavarria.com.ar figura el programa completo de cada noche.
+    a: Abel Pintos y Eugenia Quevedo encabezan la cartelera de 2027. La actuación de Abel Pintos es el sábado 13 de febrero. En la web del festival figura la cartelera conjunta de los tres días.
   - q: ¿Dónde se venden las entradas?
-    a: La venta de entradas se hace en la página oficial, festivalolavarria.com.ar/page/compra, donde también aparecen los precios de cada noche.
+    a: El paquete de la rifa que figura en festivalolavarria.com.ar/page/compra incluye dos entradas válidas para los tres días.
   - q: ¿Cómo se llega a Olavarría desde Buenos Aires?
     a: La ciudad queda a unos 350 km al suroeste de Buenos Aires. Desde la terminal de Retiro salen micros de larga distancia. Quienes viajan en coche suelen tomar la Ruta Nacional 3 y luego desviarse hacia Olavarría; la Ruta Nacional 226, por su parte, atraviesa la ciudad. Para el último tramo hasta el predio hay taxis y remises.
   - q: ¿Qué es la doma y hace falta saber español para disfrutarla?
@@ -36,7 +36,7 @@ Las tres jornadas son en el Predio Sociedad Rural de Olavarría, el recinto de l
 
 La doma es una competición de monta de potros al estilo gaucho. El jinete debe aguantar sobre un caballo sin domar hasta que suena la bocina, mientras los apadrinadores cabalgan a su lado para sacarlo a tiempo. En los festivales de doma provinciales, los jinetes suelen competir en categorías según la montura: crina limpia (en pelo, agarrados a la crin), gurupa surera y bastos con encimera. Los jurados no solo puntúan el tiempo sobre el lomo, sino también la monta y el estilo.
 
-Por los altavoces, un relator narra cada monta en un español rimado y lleno de humor. En los festivales de doma, la tarde suele quedar para las montas y la noche para el escenario folclórico. El orden de cada jornada se publica en festivalolavarria.com.ar junto con los enlaces de venta de entradas.
+Por los altavoces, un relator narra cada monta en un español rimado y lleno de humor. En los festivales de doma, la tarde suele quedar para las montas y la noche para el escenario folclórico. La web del festival recoge la cartelera conjunta de los tres días, con la actuación de Abel Pintos el sábado 13 de febrero.
 
 ## El festival a la manera de Olavarría
 
@@ -45,5 +45,5 @@ Para las familias, el predio es como un gran pícnic de verano. En las tribunas 
 - **Ropa:** en febrero es pleno verano en la pampa. De día, en el ruedo, la gente del lugar lleva sombrero, y para el espectáculo nocturno trae algo ligero de abrigo.
 - **La vestimenta como cultura:** entre el público se ven boinas, bombachas de campo y alpargatas. No son disfraces, sino la ropa cotidiana del gaucho.
 - **Aplausos:** el público aplaude con la misma fuerza al jinete que cae que al que puntúa. Festejar los corcoveos del caballo es lo normal.
-- **Entradas:** la página oficial de venta es festivalolavarria.com.ar/page/compra, donde también figura el precio de cada noche.
+- **Entradas:** el paquete de la rifa que figura en festivalolavarria.com.ar/page/compra incluye dos entradas válidas para los tres días.
 - **Alojamiento:** durante la semana del festival, quienes vienen de fuera suelen alojarse en el centro de Olavarría, cerca de la Plaza Coronel Olavarría, o en Azul, a poca distancia en coche hacia el este.

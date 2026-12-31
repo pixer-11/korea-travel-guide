@@ -83,7 +83,7 @@ Late January in Berlin is cold and often dark by late afternoon. The walk from t
 
 ## Working the night: stands, infield and the bar queue
 
-The organiser's SixDays Berlin ticket shop sells tickets in several seating categories. Under-16s must come with a parent, guardian or authorised adult. Bags are limited to A4 size, 20 × 30 cm, and larger bags must be deposited. Seats in the stands give you the full sweep of the oval and the best view of a Madison changeover. Anyone with infield access gets the reverse: riders whipping past on every side, and the noise of the crowd bouncing off the bowl.
+The organiser's SixDays Berlin ticket shop sells tickets in several seating categories. Visitors need an ID card with their ticket, and under-16s must come with a parent, guardian or authorised adult. Bags are limited to A4 size, 20 × 30 cm, and larger bags must be deposited. Seats in the stands give you the full sweep of the oval and the best view of a Madison changeover. Anyone with infield access gets the reverse: riders whipping past on every side, and the noise of the crowd bouncing off the bowl.
 
 A few things regulars usually do:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-parque-de-santa-ana
-srcHash: '983256326d50'
+srcHash: '5e00df20c136'
 title: 'Parque de Santa Ana: guía de viaje de Mérida (4.6★)'
 description: 'En el Centro de Mérida, en la esquina de la Calle 60 con la Calle 45, el Parque de Santa Ana es una plaza con sombra situada frente a la Iglesia de Santa Ana, del siglo XVIII, y junto a las cocinas del mercado de Santa Ana. 4.6★ (13,068 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el Centro de Mérida, en la esquina de la Calle 60 con la Calle 45, el Parque de Santa Ana es una plaza con sombra situada frente a la Iglesia de Santa Ana, del siglo XVIII, y junto a las cocinas del mercado de Santa Ana. Está abierto las 24 horas y la entrada es gratuita. Los fines de semana hay mucha gente de 9am a 11pm. Si quiere sentarse en una banca sin tener que buscarla, conviene ir entre semana.
@@ -20,7 +20,7 @@ faq:
 
 ## Una plaza que gira en torno a su iglesia
 
-Lo ideal es empezar en la escalinata de la iglesia y mirar hacia el sur. Uno de los lados de la plaza lo cierra la Iglesia de Santa Ana, con su fachada de piedra clara y una única torre campanario. El resto del parque está ocupado por árboles frondosos y bancas, y las cocinas se alinean en uno de sus bordes. Se cruza en un minuto, pero la gente se queda horas sentada.
+Lo ideal es empezar en la escalinata de la iglesia y mirar hacia el sur. Uno de los lados de la plaza lo cierra la Iglesia de Santa Ana, con una torre campanario en cada extremo de su fachada de piedra clara. El resto del parque está ocupado por árboles frondosos y bancas, y las cocinas se alinean en uno de sus bordes. Se cruza en un minuto, pero la gente se queda horas sentada.
 
 La iglesia se levantó en la década de 1730 por orden de Antonio de Figueroa y Silva, gobernador colonial de Yucatán, quien, según la tradición, está enterrado en su interior. A su alrededor creció el barrio de Santa Ana, en el extremo norte de la antigua ciudad. Esa atmósfera se conserva todavía en las casas coloniales bajas, de colores desvaídos, que bordean la Calle 60.
 

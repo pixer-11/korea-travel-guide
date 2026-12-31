@@ -35,19 +35,19 @@ faq:
   - q: Where are tickets sold?
     a: Ticketmaster and Fnac Spectacles sell them; the promoter is Live Nation. Fosse means standing floor, gradins means seated tiers.
   - q: Can I bring a backpack?
-    a: Bags are screened at entry and large bags and backpacks are generally refused at Accor Arena, so most fans bring only a small bag.
+    a: Bags are screened at entry and backpacks of any size are banned from the auditorium. You can usually leave a backpack in the cloakroom, but it does not accept suitcases or travel bags.
   - q: What is near the venue for before or after the show?
     a: Parc de Bercy, Bercy Village's restaurants on Cour Saint-Émilion, the Cinémathèque française, and the Passerelle Simone-de-Beauvoir across the Seine are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## One night, one arena
 
 Paris gets exactly one show. The KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST lists a single Paris date: Friday, 26 February 2027, at 8pm at Accor Arena. There is no second night, so the whole French and much of the wider European fanbase converges on one building.
 
-Yonezu's catalogue explains the pull. He started as the Vocaloid producer Hachi, behind "Matryoshka" and "Sand Planet". Then came "Lemon", one of the biggest Japanese singles of its decade. Anime viewers know him from "Kick Back", the *Chainsaw Man* opening, and film audiences from "Spinning Globe" in *The Boy and the Heron*. The promoter is Live Nation, and Ticketmaster and Fnac Spectacles sell the tickets.
+Yonezu's catalogue explains the pull. He started as the Vocaloid producer Hachi, behind "Matryoshka" and "Sand Planet". Then came "Lemon", one of the biggest Japanese singles of its decade. Anime viewers know him from "Kick Back", the *Chainsaw Man* opening, and film audiences from "Spinning Globe" in *The Boy and the Heron*. The promoter is Live Nation, and Ticketmaster and Fnac Spectacles sell the tickets. Under-16s who come without an adult and have no parental authorisation may be refused entry.
 
 ## Inside Accor Arena
 
@@ -73,7 +73,7 @@ Learn two French words before buying. **Fosse** is the standing floor in front o
 
 Merchandise follows the Japanese arena-tour pattern. Official stands draw long lines from the moment they open, and many fans buy before the show rather than after.
 
-- **Security:** bags are screened at entry, and large bags and backpacks are generally refused, so most attendees travel light
+- **Security:** bags are screened at entry, and backpacks of any size are banned from the auditorium, so most attendees travel light
 - **Payment:** card and contactless are the norm at Paris venues and on metro ticket machines
 - **Phones:** Japanese tours often restrict filming, and the rules for this show are printed on the ticket terms
 - **Food:** the brasseries along Rue de Bercy and in Bercy Village are where pre-show crowds usually eat

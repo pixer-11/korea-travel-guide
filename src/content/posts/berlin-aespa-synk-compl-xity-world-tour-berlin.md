@@ -63,7 +63,7 @@ The group is Karina, Giselle, Winter and Ningning, an SM Entertainment act that 
 
 For years the arena carried the name Mercedes-Benz Arena. It hosts ice hockey club Eisbären Berlin and basketball side Alba Berlin, so the bowl is steep and the upper tiers look straight down onto the floor.
 
-Concert layouts usually split into a standing floor and tiered seating on three sides. Seats in the side blocks closest to the stage often give a clearer view than the back of the floor. The arena's own website carries its event calendar, seating plans and ticket links. Children under six cannot attend, and those aged six to 15 must come with a parent, legal guardian or authorised adult.
+Concert layouts usually split into a standing floor and tiered seating on three sides. Seats in the side blocks closest to the stage often give a clearer view than the back of the floor. The arena's own website carries its event calendar, seating plans and ticket links. Children under six cannot attend, and those aged six to 15 must come with a parent, legal guardian or authorised adult. Each visitor may bring one small bag no bigger than A4.
 
 ## Getting to Uber Platz
 

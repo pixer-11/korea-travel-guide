@@ -68,47 +68,34 @@ quickAnswer: >-
   and stay clear of weekends from 11am to 3pm, when the tour vans pile in.
 faq:
   - q: When is the quietest time to visit Emerald Pool?
-    a: >-
-      9am to 10am, on weekdays and at weekends. On weekends, try not to arrive
-      between 11am and 3pm, when tour groups crowd the pool.
+    a: 9am to 10am, on weekdays and at weekends. On weekends, try not to arrive between 11am and 3pm, when tour groups crowd the pool.
   - q: What are Emerald Pool's opening hours?
-    a: >-
-      It's open every day from 8:30am to 4:30pm. It doesn't close on any day of
-      the week.
+    a: Emerald Pool is open every day from 8:30am to 4:30pm. The Blue Pool opens from 10am to 3:30pm from November to April and closes from May to October for the bird breeding season.
   - q: How do I get to Emerald Pool from Ao Nang or Krabi Town?
-    a: >-
-      It's in Khlong Thom District, roughly an hour or more by road. Most people
-      join a day tour, hire a private driver, or rent a car or scooter. There's
-      parking at the entrance.
+    a: It's in Khlong Thom District, roughly an hour or more by road. Most people join a day tour, hire a private driver, or rent a car or scooter. There's parking at the entrance.
   - q: Can you swim in the Blue Pool as well?
-    a: >-
-      No. You can swim at Emerald Pool, but the Blue Pool (Sa Nam Phut) further
-      up the trail is for looking only. Its colour also changes with the light
-      and recent rain.
-  - q: 'How long should I spend there, and what''s nearby?'
-    a: >-
-      Allow two to three hours for the boardwalk, a swim and the Blue Pool. The
-      Khlong Thom hot springs are a short drive away, and many tours also add
-      Wat Tham Suea (Tiger Cave Temple).
+    a: No. You can swim at Emerald Pool, but the Blue Pool (Sa Nam Phut) further up the trail is for looking only. Its colour also changes with the light and recent rain.
+  - q: How long should I spend there, and what's nearby?
+    a: Allow two to three hours for the boardwalk, a swim and the Blue Pool when it's open. The Khlong Thom hot springs are a short drive away, and many tours also add Wat Tham Suea (Tiger Cave Temple).
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2026-12-31'
 ---
 
 ## Water the colour of its name
 
 The pool really is green. Spring water runs through limestone bedrock, picks up dissolved minerals and settles into a shallow basin. Where the sun reaches it, the water turns milky jade; under the trees it goes darker. The bottom is pale mineral deposit, which is where the colour comes from.
 
-You're in lowland forest in Khlong Thom Nuea, part of the protected land around Khao Phra Bang Khram Wildlife Sanctuary. Tall dipterocarp trees close in overhead. Buttress roots flare out beside the path, and there's cicada noise in the background all day. Many visitors rate the place well, but it's also one of Krabi's busiest day trips, so plan around the crowds.
+You're in lowland forest in Khlong Thom Nuea, part of the protected land around Khao Phra Bang Khram Wildlife Sanctuary. Tall dipterocarp trees close in overhead. Buttress roots flare out beside the path, and there's cicada noise in the background all day. It's one of Krabi's busiest day trips, so plan around the crowds.
 
 ## The walk in
 
 From the entrance and ticket area, there are two ways to reach the pool:
 
-- **The main boardwalk:** a raised wooden path through the trees, flat and easy, and fine for children and older walkers.
-- **The nature trail:** a longer, rougher loop through the forest that ends at the same pool. You'll see more of the forest floor and meet fewer people.
+- **The shorter path** runs for about 800 metres to the pool.
+- **The nature trail** follows a raised wooden walkway for about a kilometre through the forest to the same pool. You'll see more of the forest floor and meet fewer people.
 
-Both take you past small streams running over mineral terraces. If you keep going past Emerald Pool, a path leads uphill to the **Blue Pool** (Sa Nam Phut). Its colour depends on the light and the recent rain, so don't count on seeing it at its brightest. Swimming isn't allowed there, so treat it as somewhere to look.
+Both take you past small streams running over mineral terraces. If you keep going past Emerald Pool, a path leads uphill to the **Blue Pool** (Sa Nam Phut). It opens from 10am to 3:30pm from November to April and closes from May to October for the bird breeding season. Its colour depends on the light and the recent rain, so don't count on seeing it at its brightest. Swimming isn't allowed there, so treat it as somewhere to look.
 
 ## Beating the vans
 
@@ -124,7 +111,7 @@ Knowing how things work here makes the visit easier.
 - **Get in gently.** The pool is shallow, and the mineral bottom can be slippery and soft underfoot. People wade in rather than jump.
 - **Skip the sunscreen and lotion before you swim.** The water is a fragile mineral system, and rangers ask swimmers to keep it clean.
 - **Change in the facilities, not by the pool.** Thai families swim here too, and modest swimwear or a T-shirt over it is normal.
-- **Keep your snacks packed away.** Monkeys live in the area and they know what a plastic bag means.
+- **Leave food outside the reserve.** Monkeys live in the area and they know what a plastic bag means.
 
 Rangers blow whistles at anyone climbing the terraces or swimming in closed areas. They mean it.
 
@@ -136,7 +123,7 @@ The pool is well inland, roughly an hour or more by road from Ao Nang, so nobody
 - **Hire a private driver or taxi for the day.** This lets you arrive at 8:30am and set your own order.
 - **Rent a car or scooter.** Main roads run east from Krabi Town towards Khlong Thom. The final stretch is signposted, and there's parking at the entrance.
 
-Give the site itself about two to three hours. That covers the walk in, a proper swim, the detour to the Blue Pool and drying off before the drive back.
+Give the site itself about two to three hours. That covers the walk in, a proper swim, the detour to the Blue Pool when it's open and drying off before the drive back.
 
 ## Pairing it with the hot springs
 

@@ -21,12 +21,12 @@ gallery: []
 tags:
   - berlin
   - event
-quickAnswer: Skate Berlin International (Figure Skating) takes place in Berlin, Germany, from February 9 to 13, 2027, as part of the 2026–27 international figure skating season. The organiser's official channels carry the venue, schedule and ticket links. Spectators usually plan around a full competition day at the rink and dress for a cold arena in a cold city.
+quickAnswer: Skate Berlin International (Figure Skating) takes place in Berlin, Germany, from February 9 to 13, 2027, as part of the 2026–27 international figure skating season. The venue is the Wellblechpalast at Sportforum Berlin in Hohenschönhausen, and the organiser's official channels carry the schedule and ticket links. Spectators usually plan around a full competition day at the rink and dress for a cold arena in a cold city.
 faq:
   - q: When is Skate Berlin International 2027?
     a: It runs from February 9 to 13, 2027, in Berlin, Germany, as part of the 2026–27 figure skating season calendar.
   - q: Which rink hosts Skate Berlin?
-    a: The organiser's official channels list the venue along with the schedule and ticket links. Berlin's public transport reaches all of the city's ice venues.
+    a: The Wellblechpalast at Sportforum Berlin in Hohenschönhausen hosts all five days. Berlin's public transport network reaches the rink.
   - q: How long should I spend at the competition?
     a: Most spectators choose a few sessions rather than all five days, often the free skates and free dances, where the final placings are decided. A single session can run for several hours once you add warm-ups and resurfacing breaks.
   - q: What should I wear to watch figure skating in Berlin in February?
@@ -36,6 +36,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventVenue: Wellblechpalast at Sportforum Berlin
+updatedDate: '2026-12-31'
 ---
 
 ## Five days of ice in a February city
@@ -46,7 +48,7 @@ That timing shapes the event. By February, skaters have been performing these pr
 
 ## What a competition day looks like
 
-Figure skating competitions follow a fixed structure, and knowing it makes the day easier to read. Singles skaters perform a short programme first and a longer free skate later. Pairs follow the same pattern. Ice dancers perform a rhythm dance and then a free dance.
+Figure skating competitions follow a fixed structure, and knowing it makes the day easier to read. Singles skaters perform a short programme first and a longer free skate later. Pairs follow the same pattern. On Thursday, February 11, novice ice dancers perform pattern dances and junior and senior dancers perform rhythm dances. All levels skate their free dances on Friday, February 12.
 
 Between groups, a resurfacing machine circles the rink and leaves a fresh sheet of ice. Each group gets a short warm-up together before skating one at a time. When a programme ends, the skater sits in the "kiss and cry" area beside the boards and waits there for the score.
 
@@ -54,9 +56,9 @@ Scores appear on the arena display. They are split into a technical score for ju
 
 ## Where it happens and how tickets work
 
-The organiser's official channels are where the venue, the session-by-session schedule and ticket links live. That is also where any detail about day passes or single sessions sits.
+The organiser publishes the session-by-session schedule and links to Eveeno for competition day tickets and five-day passes. The exhibition at 6pm on Saturday, February 13 requires a separate ticket.
 
-Berlin has several established ice venues, spread across districts from Wedding to Hohenschönhausen. Whichever one hosts, the city's public transport network covers it, so a car is rarely needed.
+All five days are at the Wellblechpalast at Sportforum Berlin in Hohenschönhausen. The city's public transport network covers it, so a car is rarely needed.
 
 ## Getting across Berlin in winter
 

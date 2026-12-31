@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: toledo-mirador-del-valle
-srcHash: '3ea04c6381e8'
+srcHash: 'a89fd627f6c9'
 title: 'Mirador del Valle: guía de viaje de Toledo (4,8★)'
-description: 'Al otro lado del tajo del río Tajo, sobre la Ctra. Circunvalación y a unos 20 minutos a pie (o un corto trayecto en taxi o autobús) desde el casco antiguo de Toledo, el Mirador del Valle regala la mejor panorámica de la ciudad amurallada. 4,8★ (14.813 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Al otro lado del tajo del río Tajo, sobre la Ctra. Circunvalación y a unos 20 minutos a pie (o un corto trayecto en taxi o autobús) desde el casco antiguo de Toledo, el Mirador del Valle regala la mejor panorámica de la ciudad amurallada. Conviene ir al atardecer, pero llegando al menos una hora antes para hacerse con un sitio junto a la barandilla: con casi 14.300 reseñas y una valoración de 4,8, este lugar ya no es ningún secreto, y cada día confluyen aquí autobuses urbanos y de turistas. Para la visita hacen falta entre 30 y 45 minutos, más si se come algo en la terraza-cafetería.'
+description: 'Al otro lado de la garganta del río Tajo, en la Ctra. Circunvalación y a unos 4 km a pie (o un corto trayecto en taxi) desde el centro de Toledo, el Mirador del Valle regala la mejor panorámica de la ciudad amurallada. 4,8★ (14.813 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Al otro lado de la garganta del río Tajo, en la Ctra. Circunvalación y a unos 4 km a pie (o un corto trayecto en taxi) desde el centro de Toledo, el Mirador del Valle regala la mejor panorámica de la ciudad amurallada. Ve al atardecer, pero llega entre 45 y 60 minutos antes para hacerte con un sitio junto a la barandilla, ya que cada día confluyen aquí autobuses urbanos y autocares turísticos. Para la visita hacen falta entre 30 y 45 minutos, más si se come algo en la terraza-cafetería.
 faq:
   - q: ¿Cómo se llega al Mirador del Valle sin coche?
-    a: 'En autobús urbano, línea 71, desde el casco antiguo, o en taxi (unos 10 minutos desde la Plaza de Zocodover). A pie se tarda entre 20 y 25 minutos: cuesta abajo, cruzando un puente y luego de nuevo cuesta arriba.'
+    a: Toma la línea 71 del autobús urbano hasta la parada 9, Ctra. Circunvalación (H. Cigarrales), y camina unos 10 minutos hasta el mirador más alto. En taxi se tarda unos 10 minutos desde la Plaza de Zocodover. A pie desde el centro son unos 4 km, primero cuesta abajo, luego cruzando un puente y, por último, de nuevo cuesta arriba.
   - q: ¿Cuál es el mejor momento para hacer fotos?
     a: El atardecer ofrece la luz más espectacular sobre la catedral y el Alcázar, aunque conviene llegar entre 45 y 60 minutos antes para conseguir sitio junto a la barandilla. Si se prefiere evitar las multitudes, al amanecer hay menos gente y la luz es más suave.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -24,11 +24,11 @@ Toledo se recoge en un meandro del río Tajo, y el Mirador del Valle es el únic
 
 ## Cómo llegar
 
-El mirador se encuentra en la Ctra. Circunvalación, en la orilla opuesta del Tajo, frente al centro histórico. Desde la Plaza de Zocodover se llega caminando en unos 20-25 minutos: cuesta abajo, cruzando el Puente de San Martín o el Puente de Alcántara, y de nuevo cuesta arriba por el otro lado.
+El mirador se encuentra en la Ctra. Circunvalación, en la orilla opuesta del Tajo, frente al centro histórico. Desde el centro son unos 4 km a pie, primero cuesta abajo, cruzando el Puente de San Martín o el Puente de Alcántara, y de nuevo cuesta arriba por el otro lado.
 
 La mayoría de los visitantes prefiere en cambio:
 
-- El autobús urbano línea 71, que hace un recorrido circular desde el casco antiguo hasta el mirador
+- La línea 71 del autobús urbano hasta la parada 9, Ctra. Circunvalación (H. Cigarrales), a unos 10 minutos a pie del mirador más alto
 - Un taxi (unos 10 minutos desde el centro)
 - Coche de alquiler o autobús turístico, ya que hay una zona de aparcamiento justo en el mirador
 
@@ -51,9 +51,9 @@ Para una visita más tranquila, ve mejor en la hora posterior al amanecer, cuand
 Este mirador recibe mucho tráfico de tour organizados, así que aquí el momento y la posición importan más que en un lugar menos concurrido.
 
 - Llega entre 45 y 60 minutos antes del atardecer para conseguir un sitio junto a la barandilla con vista despejada, ya que el mejor tramo se llena rápido
-- Lleva efectivo o tarjeta para los puestos del mercado y el local de comida: los pequeños vendedores de aquí suelen preferir el efectivo para compras rápidas
+- Lleva efectivo o tarjeta para los puestos del mercado y el local de comida, teniendo en cuenta que los pequeños vendedores suelen preferir el efectivo para compras rápidas
 - Camina un poco más allá del grueso de la multitud, siguiendo la barandilla: la vista es igual de buena unos 50 metros a cualquiera de los dos lados, y hay mucha menos gente
-- Evita el tumulto de trípodes y palos de selfi junto a la barandilla central: los locales y quienes repiten visita suelen fotografiar desde el extremo sur, más tranquilo
+- Evita el tumulto de trípodes y palos de selfi junto a la barandilla central y dirígete al extremo sur, más tranquilo, donde suelen hacer fotos los vecinos y quienes repiten visita
 - Si vas en coche, planea la salida antes de que termine el atardecer, ya que el pequeño aparcamiento se vacía despacio cuando todo el mundo se va a la vez
 
-El error más común de los visitantes es tratar este lugar como una parada de cinco minutos para la foto. La vista premia la paciencia: observar cómo cambia el color durante 20-30 minutos dice mucho más sobre la forma y la historia de la ciudad que cualquier foto rápida. Combínalo con un paseo por uno de los puentes históricos en el camino de vuelta, para que cruzar el río forme parte de la experiencia y no sea solo un trámite.
+El error más común de los visitantes es tratar este lugar como una parada de cinco minutos para la foto. La vista premia la paciencia. Observar cómo cambia el color durante 20–30 minutos dice mucho más sobre la forma y la historia de la ciudad que cualquier foto rápida. Combínalo con un paseo por uno de los puentes históricos en el camino de vuelta, para que cruzar el río forme parte de la experiencia y no sea solo un trámite.

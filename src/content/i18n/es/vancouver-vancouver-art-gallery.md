@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-vancouver-art-gallery
-srcHash: '7b5caee42250'
+srcHash: '9e0f0ce5e121'
 title: 'Galería de Arte de Vancouver: guía de viaje (4.3★)'
 description: En el antiguo tribunal provincial, entre Robson Square y West Georgia Street, se encuentra la Galería de Arte de Vancouver (750 Hornby St, centro de Vancouver). Con 4.3★ en 9,445 reseñas, reunimos aquí las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En pleno centro de Vancouver, en el 750 Hornby St, la Galería de Arte de Vancouver (Vancouver Art Gallery) ocupa el antiguo tribunal provincial, entre Robson Square y West Georgia Street. Es el lugar indicado para contemplar las pinturas de Emily Carr, además de exposiciones itinerantes y una destacada colección de fotografía. Cierra los martes, y los viernes abre hasta las 8pm. Las salas están más tranquilas los viernes entre las 5pm y las 6pm; conviene evitar, en cambio, las tardes de fin de semana entre las 12pm y las 5pm.
@@ -26,7 +26,7 @@ Hoy las antiguas salas de audiencias y los pasillos están ocupados por espacios
 
 ## Escalinata, leones y plaza
 
-Conviene empezar por fuera, ya que el centro de Vancouver utiliza este edificio a modo de vestíbulo. Por el norte da a West Georgia Street, donde se encuentran la amplia escalinata de granito, una fuente y los leones de piedra. Cualquier día sin lluvia hay gente sentada en esos escalones: unos almuerzan, otros esperan a sus amigos y otros escuchan a los músicos callejeros.
+Conviene empezar por fuera, ya que el centro de Vancouver utiliza este edificio a modo de vestíbulo. Por el norte da a West Georgia Street, donde se encuentran la amplia escalinata de granito y los leones de piedra. Cualquier día sin lluvia hay gente sentada en esos escalones: unos almuerzan, otros esperan a sus amigos y otros escuchan a los músicos callejeros.
 
 Por el sur se abre a Robson Square, la plaza hundida de Erickson con sus gradas escalonadas. En invierno, una parte se convierte en una pista de patinaje pública y cubierta. Bastan diez minutos para rodear el edificio entero y comprobar que la galería es el eje del centro cívico de la ciudad.
 

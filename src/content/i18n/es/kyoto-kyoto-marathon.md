@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kyoto-kyoto-marathon
-srcHash: '561e1c7d1c6f'
+srcHash: '89f0465e928a'
 title: 'Maratón de Kioto: fechas, inscripciones y sede (Kioto)'
 description: La edición de 2027 del Maratón de Kioto tiene fecha el domingo 21 de febrero de 2027. La salida está en el Takebishi Stadium Kyoto, dentro del parque deportivo Nishikyogoku, y la meta, frente al santuario Heian (Heian-jingu), en el barrio de Okazaki.
-quickAnswer: La edición de 2027 del Maratón de Kioto tiene fecha el domingo 21 de febrero de 2027. La salida está en el Takebishi Stadium Kyoto, dentro del parque deportivo Nishikyogoku (Nishikyogoku Athletic Park), y la meta, frente al santuario Heian (Heian-jingu), en el barrio kiotense de Okazaki. Las inscripciones de corredores y el programa del evento se publican en RUNNET (runnet.jp). El público no necesita entrada, ya que el recorrido discurre por calles abiertas de toda la ciudad.
+quickAnswer: La edición de 2027 del Maratón de Kioto tiene fecha el domingo 21 de febrero de 2027. La salida está en el Takebishi Stadium Kyoto, dentro del parque deportivo Nishikyogoku (Nishikyogoku Athletic Park), y la meta, frente al santuario Heian (Heian-jingu), en el barrio kiotense de Okazaki. La salida es a las 9:00 y el tiempo límite es de seis horas. El público no necesita entrada, ya que el recorrido discurre por calles abiertas de toda la ciudad.
 faq:
   - q: ¿Cuándo es el Maratón de Kioto 2027?
-    a: La fecha es el domingo 21 de febrero de 2027. En RUNNET (runnet.jp) se publican el programa de la jornada y la información para los corredores.
+    a: La fecha es el domingo 21 de febrero de 2027. La salida es a las 9:00 y la hora límite para llegar a meta es a las 15:00.
   - q: ¿Dónde están la salida y la meta del Maratón de Kioto?
     a: La salida está en el Takebishi Stadium Kyoto, dentro del parque deportivo Nishikyogoku, junto a la estación de Nishikyogoku de la línea Hankyu Kioto. La meta se sitúa frente al santuario Heian, en Okazaki, a unos diez minutos a pie de la estación de Higashiyama, en la línea Tozai del metro.
   - q: ¿Cómo se consigue un dorsal?
-    a: Las inscripciones se gestionan a través de RUNNET, en runnet.jp. En ediciones anteriores, las plazas generales se han adjudicado por sorteo, de modo que presentar la solicitud no garantiza el dorsal.
+    a: Las 3.000 plazas para corredores del extranjero se adjudicaron por orden de inscripción y el plazo de solicitud terminó el 30 de septiembre de 2026 a las 17:00, hora de Japón. Para recoger el dorsal en Miyako-Messe el 19 o el 20 de febrero, los corredores deben presentar un documento de identidad original. No hay acreditación el día de la carrera.
   - q: ¿El público necesita entrada para ver la carrera?
     a: No. Como el circuito discurre por vías públicas, cualquiera puede seguirla desde la acera. Para ver la llegada, el lugar más concurrido es el entorno del santuario Heian y de las explanadas de los museos de Okazaki.
   - q: ¿Qué tiempo suele hacer el día de la carrera?
@@ -22,20 +22,20 @@ faq:
 
 El recorrido une dos Kiotos muy distintas. Arranca en un parque deportivo del llano extremo suroeste de la ciudad, donde las calles, amplias y modernas, se trazaron sobre la vega del río Katsura. Termina en el lado oriental, cerca de las colinas de Higashiyama, bajo el gigantesco torii bermellón del santuario Heian.
 
-Lo que hay entre ambos puntos es precisamente lo que atrae a los corredores. El trazado se cuela por callejuelas residenciales, orillas de río y barrios de templos que la mayoría de los visitantes solo conoce desde la ventanilla de un autobús. En una sola mañana, y a pie, se recorre un terreno que a un turista le llevaría tres o cuatro días de visitas.
+Lo que hay entre ambos puntos es precisamente lo que atrae a los corredores. El trazado se cuela por callejuelas residenciales, orillas de río y barrios de templos que la mayoría de los visitantes solo conoce desde la ventanilla de un autobús. En un solo día, y a pie, se recorre un terreno que a un turista le llevaría tres o cuatro días de visitas.
 
 ## Fecha, salida y meta de 2027
 
 La fecha es el domingo 21 de febrero de 2027. La salida está en el Takebishi Stadium Kyoto, dentro del parque deportivo Nishikyogoku, y la meta, frente al santuario Heian.
 
-Los detalles de inscripción, el programa de la jornada y la información para corredores se publican en RUNNET (runnet.jp), el portal japonés de carreras populares que gestiona las inscripciones. Tradicionalmente, las plazas generales del Maratón de Kioto se han adjudicado por sorteo y no por orden de llegada, así que presentar la solicitud no garantiza el dorsal.
+La salida es a las 9:00 y los corredores tienen hasta las 15:00 para llegar a meta. Las 3.000 plazas para corredores del extranjero se adjudicaron por orden de inscripción y el plazo de solicitud terminó el 30 de septiembre de 2026 a las 17:00, hora de Japón.
 
 Lo esencial, de un vistazo:
 
 - **Fecha:** domingo 21 de febrero de 2027
 - **Salida:** Takebishi Stadium Kyoto, parque deportivo Nishikyogoku
 - **Meta:** frente al santuario Heian, Okazaki
-- **Inscripciones y programa:** runnet.jp
+- **Inscripciones:** el plazo para corredores del extranjero terminó el 30 de septiembre de 2026
 - **Para el público:** gratis, desde las aceras a lo largo del recorrido
 
 ## De templo en templo: el tramo del Patrimonio Mundial
@@ -78,7 +78,7 @@ En Japón, las carreras en ruta tienen su propio ritmo a pie de calle. Estas cos
 - **Desplazarse:** las calles del recorrido permanecen cortadas durante horas y las líneas de autobús urbano se desvían. Quien quiere ver la carrera en varios puntos suele moverse entre ellos en metro o en los trenes de Hankyu y Keihan, y no en autobús o taxi.
 - **Reencontrarse:** las familias quedan en un punto de referencia cercano al santuario Heian, como el propio torii o la explanada de delante de los museos, porque junto a una gran zona de meta la cobertura móvil puede fallar.
 
-Los corredores suelen llegar a Kioto uno o dos días antes para recoger el dorsal y descansar. Los hoteles del entorno de la estación de Kioto y de la línea Hankyu son muy solicitados porque facilitan el trayecto hasta Nishikyogoku.
+Los corredores deben acreditarse en Miyako-Messe con un documento de identidad original el viernes 19 de febrero de 13:30 a 20:00 o el sábado 20 de febrero de 10:30 a 19:00. No hay acreditación el día de la carrera. Los hoteles del entorno de la estación de Kioto y de la línea Hankyu son muy solicitados porque facilitan el trayecto hasta Nishikyogoku.
 
 ## Después de la meta
 

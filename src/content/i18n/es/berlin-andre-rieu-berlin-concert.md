@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-andre-rieu-berlin-concert
-srcHash: '9461bf5bbc7e'
+srcHash: '747811b757a6'
 title: 'Concierto de André Rieu en Berlín: fechas, entradas y recinto (Berlín)'
 description: El concierto de André Rieu en Berlín está fechado el 27 de enero de 2027 en el Uber Arena, en el distrito berlinés de Friedrichshain, dentro de su gira alemana de 2027.
 quickAnswer: El concierto de André Rieu en Berlín está fechado el 27 de enero de 2027 en el Uber Arena, situado en el distrito berlinés de Friedrichshain. Es una de las paradas de su gira alemana de 2027. Las puertas abren a las 17:30 y el comienzo está previsto a las 19:30. En uber-arena.de figuran las entradas y la página oficial del evento.
@@ -55,8 +55,8 @@ Esto es lo que suelen hacer los asistentes:
 
 - **Llegan con tiempo.** Las puertas abren dos horas antes del comienzo, lo que deja margen para el control de seguridad y la cola del guardarropa (*Garderobe*).
 - **La mayoría deja el abrigo en la Garderobe.** Con un voluminoso abrigo de invierno cuesta más pasar por filas estrechas, y los alemanes lo dejan allí por pura costumbre.
-- **Los habituales van ligeros de equipaje.** Las normas sobre el tamaño de los bolsos figuran en uber-arena.de, y los bolsos grandes retrasan los controles de acceso.
-- **Muchos cenan antes en Uber Platz.** Antes del espectáculo, los restaurantes de la plaza se llenan de público del concierto.
+- **Los habituales van ligeros de equipaje.** El pabellón permite un solo bolso pequeño por persona, de tamaño no superior al A4 (21 × 29,7 cm). Los bolsos más grandes deben dejarse en la consigna exterior, donde el espacio es limitado.
+- **Muchos cenan antes en Uber Platz.** Antes del espectáculo, los restaurantes de la plaza se llenan de público del concierto porque la entrada pierde su validez en cuanto su titular sale del pabellón.
 
 Dentro, la gente permanece sentada mientras suena la música y reserva los aplausos para el final de cada pieza. La excepción llega cuando Rieu invita al pabellón a acompañar con palmas o a ponerse en pie, algo que suele hacer varias veces.
 

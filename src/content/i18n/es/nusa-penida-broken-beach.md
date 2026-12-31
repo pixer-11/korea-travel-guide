@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nusa-penida-broken-beach
-srcHash: 'f3ac6d5184a1'
+srcHash: '46422520337a'
 title: 'Broken Beach: Guía de Viaje a Nusa Penida (4.6★)'
 description: 'Broken Beach (Pasih Uug) es un arco de roca natural en la costa oeste de Nusa Penida, donde el mar ha horadado los acantilados de piedra caliza hasta formar una laguna turquesa. 4.6★ (8.236 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Broken Beach (Pasih Uug) es un arco de roca natural en la costa oeste de Nusa Penida, donde el mar ha horadado los acantilados de piedra caliza hasta formar una laguna turquesa. Es una de las paradas más fotografiadas de la isla, así que conviene ir temprano, antes de las 9 de la mañana, para evitar las aglomeraciones de los tours en autobús. Lleva calzado resistente: no hay acceso a la playa, solo se puede ver desde el borde del acantilado.'
@@ -14,15 +14,15 @@ faq:
     a: Llega antes de las 9 de la mañana. Broken Beach es una parada fija en casi todos los itinerarios de excursiones de un día por Nusa Penida, así que se llena rápido a media mañana.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Lo habitual es entre 30 y 45 minutos, más si quieres recorrer todo el borde del acantilado o combinarlo con Angel's Billabong, que está cerca.
-  - q: ¿Hay tarifa de entrada?
-    a: Sí, normalmente se cobra una pequeña tarifa de estacionamiento o acceso en efectivo en el mismo lugar. Los montos pueden cambiar, así que lleva billetes pequeños y no esperes poder pagar con tarjeta.
+  - q: ¿Necesito una entrada?
+    a: Sí, una sola entrada te da acceso a Broken Beach y Angel's Billabong. Puedes pagar por medios digitales.
 ---
 
 ## Por qué ir
 
 Broken Beach lleva bien puesto su nombre. Un anillo de acantilados de piedra caliza rodea una piscina de un turquesa casi irreal, y el mar ha excavado un arco natural en una de sus paredes, por donde las olas entran y salen como si la isla respirara.
 
-Aquí no se baja hasta el agua: se observa desde arriba, de pie sobre una herradura de roca, viendo cómo el arco se inunda y se vacía una y otra vez. Más que una playa, es un espectáculo geológico, y las fotos realmente no le hacen justicia a su escala real.
+Aquí no bajas hasta el agua. Desde lo alto del acantilado en forma de herradura, ves cómo el agua inunda el arco y se retira una y otra vez. Más que una playa, es un espectáculo geológico, y las fotos realmente no le hacen justicia a su escala real.
 
 ## Cómo llegar
 
@@ -32,11 +32,11 @@ Una vez en la isla, no existe transporte público que valga la pena mencionar. L
 
 ## Qué vas a ver realmente
 
-No hay manera de bajar hasta el agua: el acceso está cerrado por seguridad, ya que las corrientes dentro de la laguna son realmente peligrosas. En su lugar, se camina por un sendero de tierra a lo largo del borde del acantilado hasta un mirador situado justo encima del arco.
+No hay manera de bajar hasta el agua. El acceso está cerrado con una valla por seguridad y las corrientes dentro de la laguna son realmente peligrosas. En su lugar, se camina por un sendero de tierra a lo largo del borde del acantilado hasta un mirador situado justo encima del arco.
 
 Algunos viajeros pagan a guías locales para que los ayuden a descender por una senda empinada e informal que se adentra parcialmente hacia el agua; esto no es una ruta oficial y conlleva riesgos reales cuando la roca está mojada. La mayoría de la gente se queda en el mirador señalizado, que resulta más que suficiente.
 
-Cerca de la zona de estacionamiento hay algunos warungs y puestos de bebidas, junto con columpios improvisados y plataformas para fotos que se han convertido en una atracción por sí mismas. Hay que contar con pagar una pequeña tarifa de acceso o estacionamiento, en efectivo, cuyo monto puede variar de un año a otro.
+Cerca de la zona de estacionamiento hay algunos warungs y puestos de bebidas, junto con columpios improvisados y plataformas para fotos que se han convertido en una atracción por sí mismas. Una sola entrada te da acceso a Broken Beach y Angel's Billabong, y puedes pagar por medios digitales.
 
 ## Cuándo ir
 
@@ -51,7 +51,7 @@ Conviene llegar lo más cerca posible de la hora de apertura, idealmente antes d
 Este es un lugar claramente muy visitado, no un rincón escondido, así que todo el juego consiste en esquivar a las multitudes. Los conductores que trabajan a diario en la isla procuran llegar primero a Broken Beach, antes que a Kelingking, precisamente para evitar la avalancha de media mañana.
 
 - Ve temprano: antes de las 9 de la mañana se nota mucho menos concurrido que a media mañana.
-- Paga la entrada y el estacionamiento en efectivo y en billetes pequeños; no siempre se acepta tarjeta.
+- Puedes pagar por medios digitales la entrada conjunta para Broken Beach y Angel's Billabong.
 - Usa calzado cerrado y con buen agarre: el sendero del acantilado tiene grava suelta y en algunos tramos no hay barandillas.
 - No cruces las barreras hacia el agua: la resaca dentro del arco ha provocado accidentes graves.
 - Combínalo en un mismo recorrido con Angel's Billabong, a solo cinco minutos en auto, para ahorrar tiempo de scooter.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-londoner-galleries
-srcHash: '5e1f44b6a8c3'
+srcHash: 'e4f96553192b'
 title: 'Londoner Galleries: guía de viaje de Cotai'
 description: En The Londoner Macao, sobre el Cotai Strip de Macao, se encuentra Londoner Galleries, un pequeño espacio de arte muy bien valorado que casi nunca figura en los itinerarios de los visitantes.
 quickAnswer: En The Londoner Macao, sobre el Cotai Strip de Macao, se encuentra Londoner Galleries, un pequeño espacio de arte muy bien valorado que casi nunca figura en los itinerarios de los visitantes. Para llegar, introduzca su plus code (4HW7+FX) en Google Maps. Antes de ir, consulte el horario vigente y la exposición en curso, y aproveche para combinar la visita con un paseo por el Strip o una breve escapada a la Vila da Taipa (Taipa Village).
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Las galerías pequeñas suelen modificar su horario de una exposición a otra. Antes de hacer el desplazamiento expresamente, consúltelo en internet o pregunte al conserje del hotel.
   - q: ¿Qué más hay cerca?
-    a: Muy cerca se encuentran The Venetian Macao, famoso por sus canales interiores con góndolas, y The Parisian Macao, con su torre Eiffel a media escala. A un breve trayecto en taxi queda la Vila da Taipa, donde se encuentran la Rua do Cunha y el Museo Casas de Taipa (Taipa Houses–Museum).
+    a: Muy cerca se encuentran The Venetian Macao, famoso por sus canales interiores, y The Parisian Macao, con su torre Eiffel a media escala. A un breve trayecto en taxi queda la Vila da Taipa, donde se encuentran la Rua do Cunha y el Museo Casas de Taipa (Taipa Houses–Museum).
 ---
 
 ## Arte tras una fachada de Westminster
@@ -58,7 +58,7 @@ En una galería situada dentro de un complejo con casino conviven dos códigos d
 
 La galería se integra fácilmente en un recorrido por los grandes atractivos del Strip. Estos quedan a poca distancia a pie o a un breve trayecto en lanzadera:
 
-- **The Venetian Macao.** Además de una enorme galería comercial, cuenta con canales interiores recorridos por góndolas bajo un cielo pintado.
+- **The Venetian Macao.** Además de una enorme galería comercial, cuenta con canales interiores bajo un cielo pintado.
 - **The Parisian Macao.** Su réplica de la torre Eiffel a media escala es la parada fotográfica por excelencia del Strip cuando cae la noche.
 - **La propia fachada de The Londoner.** Salga al exterior para contemplar como es debido la torre del reloj y su frente al estilo de Westminster. Vista desde la calle, la impresión es muy distinta a la que se tiene desde dentro.
 

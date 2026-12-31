@@ -62,18 +62,18 @@ quickAnswer: >-
   an hour or two to wander the covered sections properly.
 faq:
   - q: What are the opening hours of Baguio City Market?
-    a: It's open daily from 4:00 AM to 7:00 PM, every day of the week, with no listed closing days.
+    a: It's open daily from 4am to 7pm.
   - q: When is the quietest time to visit?
     a: Weekdays between 7am and 9am are calmest; on weekends the quiet window is shorter, roughly 7am to 8am, before crowds build.
   - q: What time should I avoid?
     a: Try to skip noon to 6pm on weekends. That's the busiest stretch, when both shoppers and tour groups pack the aisles.
   - q: How do I get to Baguio City Market?
-    a: It's on Magsaysay Avenue, a 10–15 minute walk downhill from Session Road, or a short jeepney or Grab ride marked 'Market' from anywhere in the city center.
+    a: It's on Magsaysay Avenue, a 10–15 minute walk downhill from Session Road. From the city center, take a jeepney marked 'Market' or book a Grab ride.
   - q: How long should I spend there?
     a: Plan for at least an hour, ideally two, since the market spans produce, wet market, textiles, and dry goods sections that are easy to miss if you rush.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -86,7 +86,7 @@ It's not a single building but a whole district (wet market, dry goods, textiles
 
 The market sits right on Magsaysay Avenue, an easy 10–15 minute walk downhill from Session Road, Baguio's main commercial spine. Jeepneys marked "Market" run constantly from around the city center and drop you at the main entrance.
 
-If you're coming from Burnham Park, just follow the crowd flow northwest, everyone in that direction is headed to the same place. Taxis and Grab cars know it simply as "Baguio Public Market."
+If you're coming from Burnham Park, follow the crowds north-west toward the market. Taxis and Grab cars know it simply as "Baguio Public Market."
 
 ## What to see and eat
 
@@ -97,7 +97,7 @@ Beyond food, look for:
 - **Ube jam and strawberry preserves**, Baguio's classic edible souvenirs
 - **Arabica and Benguet coffee beans**, often roasted locally
 - **Ikat-woven textiles and Cordillera handicrafts**, bags, table runners, ponchos
-- **Dried mangoes, peanut brittle (peanut kisses), and rice cakes**
+- **Dried mangoes, peanut brittle, and rice cakes**
 - **Wet market fish and meat sections**, if you want the full, unfiltered market experience
 
 The smell shifts block by block, sharp and briny near the fish stalls, sweet and yeasty near the bakeries, earthy where the sacks of rice and root vegetables are stacked chest-high.
@@ -114,10 +114,10 @@ Baguio's cool climate means even midday visits are comfortable temperature-wise,
 
 Cash is essential. Most stalls have no card or QR payment setup, and prices are often per kilo or per small unit, not fixed retail. Small bills help; vendors rarely have change for large notes.
 
-Bargaining is common but keep it friendly and modest, a little negotiation on textiles or souvenirs is normal, but haggling hard over a basket of strawberries isn't the local style. For produce, prices are usually already fair and fixed.
+Bargaining is common, but keep it friendly and modest. A little negotiation on textiles or souvenirs is normal, but haggling hard over a basket of strawberries isn't the local style. For produce, prices are usually already fair and fixed.
 
 Wear shoes you don't mind getting a bit wet or muddy near the wet market sections, and carry your own reusable bag. Many vendors still use plastic, but bringing your own is appreciated and practical for the amount you'll likely buy.
 
 The biggest mistake visitors make is treating this like a quick photo-op market. It's enormous and maze-like. Budget real time, or you'll miss entire sections (the textile area and the upper dry-goods floors are easy to walk past without noticing).
 
-Since this is one of Baguio's most-visited landmarks, don't expect a quiet, undiscovered experience. Plan around the crowd data above instead of hoping for empty aisles. Early morning is your best strategy any day of the week.
+Since this is one of Baguio's most-visited landmarks, don't expect a quiet, undiscovered experience. Avoid the busiest hours if you want room to browse. Early morning is your best strategy any day of the week.

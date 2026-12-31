@@ -42,7 +42,7 @@ draft: false
 eventOrganizer:
   name: Ehime Marathon Executive Committee
   url: https://ehimemarathon.jp/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 Look up from almost anywhere on the Ehime Marathon course through central Matsuyama and you will see the castle. Matsuyama Castle sits on Katsuyama, the wooded hill in the middle of the city, and the race starts and finishes at its foot. The race goes out from the government district, runs north to Hojo and comes back to lawns where the castle's outer grounds once stood.
@@ -66,13 +66,13 @@ The checkpoints close one after another, from 11:05am at 5.9 km to 3:47pm at 40.
 
 A marathon has no tickets for the people watching it. Spectators line the public roads for free, and the only thing anyone buys is a runner's entry.
 
-Entries go through the official site, and for the 2027 race general entry was a lottery in August 2026. Runners collect their bib in person in Shiroyama Park, with the QR code the organiser sends them. Collection is planned for Saturday from 1pm to 6pm and race morning from 7:30am to 9am. Nobody can collect a bib for someone else, and there is no car park for runners. The English pages at ehimemarathon.jp/english/ are for overseas runners. On race weekend, central Matsuyama fills with runners, their families and support crews. Most of them stay near JR Matsuyama Station, along the Ōkaidō and Gintengai arcades, or out in Dogo.
+General entry for the 2027 race was by lottery through RUNNET in August 2026. General entrants must have been born on or before April 1, 2009. Runners collect their bib in person in Shiroyama Park, with the QR code the organiser sends them. Collection is planned for Saturday from 1pm to 6pm and race morning from 7:30am to 9am. Nobody can collect a bib for someone else, and there is no car park for runners. The baggage check accepts belongings only in the organiser's designated storage bag. The English pages at ehimemarathon.jp/english/ are for overseas runners. On race weekend, central Matsuyama fills with runners, their families and support crews. Most of them stay near JR Matsuyama Station, along the Ōkaidō and Gintengai arcades, or out in Dogo.
 
 ## Under the castle hill: the Horinouchi finish
 
 The finish is the part of the race most worth seeing up close. Shiroyama Park's Horinouchi section is the flat, open ground at the base of Katsuyama. It was once the castle's outer enclosure and still has fragments of stone wall and moat around its edges.
 
-Most days it is broad lawn where office workers eat lunch and families walk dogs. On race day those lawns hold the finish area. With the old castle walls behind them, finishers come out of the city traffic and into what feels like a courtyard.
+Most days it is a broad lawn where office workers eat lunch and families walk dogs. On race day those lawns hold the finish area. With the old castle walls behind them, finishers come out of the city traffic and into what feels like a courtyard.
 
 The start at Ehime Prefectural Office is just a short way along the same castle-side streets. That makes it easy to see runners leave, walk to Horinouchi and wait for them to come back. For supporters, this compact layout is the race's best practical feature.
 

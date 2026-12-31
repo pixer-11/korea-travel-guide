@@ -26,10 +26,10 @@ gallery: []
 tags:
   - giza
   - event
-quickAnswer: The Ramses II Sun Alignment at Grand Egyptian Museum in Giza is the day a beam of sunlight reaches the face of the colossal Ramses II statue in the museum's atrium. It recreates the solar alignment at Abu Simbel, and the date for the 2027 winter alignment is around February 21, 2027. The light comes in the early morning, soon after sunrise, while the galleries normally open at 9am. All tickets are booked online in advance, with an entry time.
+quickAnswer: The Ramses II Sun Alignment at Grand Egyptian Museum in Giza is the day a beam of sunlight reaches the face of the colossal Ramses II statue in the museum's atrium. It recreates the solar alignment at Abu Simbel, and the date for the 2027 winter alignment is around February 21, 2027. The light comes soon after sunrise, before ordinary Sunday admission to the museum complex begins at 8:30am. Online booking is on the museum's official ticketing website.
 faq:
   - q: When is the 2027 Ramses II sun alignment at the Grand Egyptian Museum?
-    a: The date for the 2027 winter alignment is around February 21, 2027, a Sunday. The light reaches the face in the early morning, soon after sunrise, which is at about 6:30am at that time of year. There are two alignments a year, and clouds can hide them, as they did in 2023.
+    a: The date for the 2027 winter alignment is around February 21, 2027, a Sunday. The light reaches the face in the early morning, soon after sunrise, which is at about 6:30am at that time of year. Ordinary Sunday admission to the complex starts at 8:30am, after the alignment, and the galleries open at 9am. There are two alignments a year, and clouds can hide them, as they did in 2023.
   - q: Where does the alignment happen?
     a: It happens in the atrium of the Grand Egyptian Museum in Giza. The roughly 11m red granite statue of Ramses II stands there, at the museum's entrance.
   - q: Is this the same as the Abu Simbel sun festival?
@@ -37,10 +37,10 @@ faq:
   - q: How long should I spend at the museum?
     a: Allow at least half a day. The alignment is short, but the galleries, including the Tutankhamun collection, fill several hours.
   - q: What is nearby?
-    a: The Pyramids of Giza are right next door on the same plateau. Many visitors pair the museum with the pyramids on the same day.
+    a: The Pyramids of Giza are right next door on the same plateau. Many visitors pair the museum with the pyramids on the same day. An ordinary museum ticket doesn't allow you back in once you leave.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Light on a granite king
@@ -59,17 +59,17 @@ Tradition links those dates to the king's birthday and coronation. Scholars stil
 
 The Grand Egyptian Museum is the venue. It stands at the edge of the Giza plateau, and the Pyramids of Giza are visible from its grounds. Most visitors from central Cairo arrive by taxi, ride-hailing app or tour coach. Traffic across Cairo varies widely by hour, so the drive time is hard to predict.
 
-The galleries are open daily from 9am to 6pm, and until 9pm on Saturdays and Wednesdays, with the last tickets an hour before closing. By opening time the light has already passed, so an ordinary ticket doesn't promise the beam. The museum announces any early entry shortly before the day, on its official website. All tickets have to be booked there in advance, with a fixed entry time, and none are sold at the door.
+On Sundays the galleries open at 9am and close at 6pm. Ordinary Sunday admission to the complex starts at 8:30am, by which time the light has already passed. The museum announces any early entry shortly before the day, on its official website. The museum's ticketing website is the only official place to buy tickets online.
 
 ## Making the most of alignment day
 
 People come in larger numbers on alignment days than on an ordinary weekday, and the atrium is where they gather. Here is what visitors typically do:
 
-- **Go through security at the entrance.** Bags are screened before you reach the halls.
+- **Go through security at the entrance.** Bags are screened before you reach the halls. Bags, backpacks, luggage and parcels over 40 × 40 cm must go into storage.
 - **Stand facing the statue's face.** The beam is about Ramses's face, so the best view is in front of the statue, not beside it.
-- **Make a full day of it.** The ticket also covers the main galleries, and the Tutankhamun collection is the big draw after the atrium.
-- **Pair it with the pyramids.** Plenty of people spend the morning at the museum and the afternoon on the plateau next door.
+- **Make a full day of it.** The Tutankhamun collection is the big draw in the main galleries, which open at 9am on Sundays.
+- **Pair it with the pyramids.** Plenty of people spend the morning at the museum and the afternoon on the plateau next door. An ordinary museum ticket allows only one entry.
 
 Carrying small Egyptian pound notes is still the norm in Giza for taxi drivers and for tipping guides. Many visitors hire a licensed Egyptologist guide for the galleries, which adds context the labels don't give.
 
-Allow at least half a day for the museum alone. The alignment itself is short, but the galleries behind Ramses II are big enough to fill the rest of the day. After dark the same hall hosts Eternal Sun, a 35-minute light show with its own ticket, sold on the museum's website.
+Allow at least half a day for the museum alone. The alignment itself is short, but the galleries behind Ramses II are big enough to fill the rest of the day. The Grand Hall also hosts Eternal Sun, a separate 35-minute immersive show.

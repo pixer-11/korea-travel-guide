@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-din-tai-fung-101
-srcHash: '74d1c6bb7950'
+srcHash: '205282a04c37'
 title: 'Din Tai Fung 101: Dónde comer en Taipéi'
 description: Esta sucursal de Din Tai Fung está en el sótano del centro comercial Taipéi 101 (Taipei 101), en el distrito de Xinyi, lo que la convierte en la parada natural para almorzar o cenar después de la torre o de los centros comerciales de los alrededores.
 quickAnswer: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Taipéi 101 (Taipei 101), en el distrito de Xinyi, lo que la convierte en la parada natural para almorzar o cenar después de la torre o de los centros comerciales de los alrededores. Abre todos los días de 10:45 a 20:30, pero conviene ir justo a la apertura en un día de semana (10:45–12:00) o justo a la apertura del sábado/domingo (10:45–11:45) si quieres evitar la cola, ya que las tardes de 13:00 hasta el cierre los fines de semana se convierten en una espera larga. De todos modos hay que contar con esperar, sea cual sea el horario: es una de las sucursales de Din Tai Fung más concurridas de la ciudad de forma constante.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué esta sucursal en concreto
 
-Taipéi tiene una docena de locales de Din Tai Fung, pero la sucursal de Xinyi (situada en el sótano del centro comercial Taipéi 101) es donde termina la mayoría de los visitantes, lo hayan planeado o no. Está en el mismo edificio, así que después de subir en el ascensor de la torre 101 o de recorrer los grandes almacenes de alrededor, este es el lugar obvio donde aterrizar cuando las piernas ya no dan más y apetecen unos dumplings de sopa.
+Taipéi tiene una docena de locales de Din Tai Fung, pero la sucursal de Taipéi 101, situada en el sótano del centro comercial, es donde termina la mayoría de los visitantes, lo hayan planeado o no. Está en el mismo edificio, así que después de subir en el ascensor de la torre 101 o de recorrer los grandes almacenes de alrededor, este es el lugar obvio donde aterrizar cuando las piernas ya no dan más y apetecen unos dumplings de sopa.
 
 Bajas las escaleras desde la calle y la transformación es inmediata: mostradores de preparación iluminados con fluorescentes visibles a través del cristal, cocineros con gorros blancos plegando dumplings al unísono, vapor que se eleva de las cestas de bambú apiladas. El comedor en sí es ágil y luminoso más que evocador: manteles blancos, personal eficiente que se mueve rápido, números de turno anunciados por encima del bullicio. No vienes aquí por el ambiente. Vienes a ver cómo cuentan los pliegues de un xiaolongbao en la mesa de al lado.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: baguio-baguio-botanical-garden
-srcHash: '45840e0ccd66'
+srcHash: '1f53e4ff983d'
 title: 'Jardín Botánico de Baguio: Guía de viaje (4,5★)'
-description: 'El Jardín Botánico de Baguio es un parque al aire libre y gratuito situado en Leonard Wood Road, conocido por sus senderos entre pinos, sus cabañas típicas de estilo cordillerano y sus jardines florales. 4,5★ (8.478 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Botánico de Baguio es un parque al aire libre y gratuito situado en Leonard Wood Road, conocido por sus senderos entre pinos, sus cabañas típicas de estilo cordillerano y sus jardines florales. Abre todos los días de 6:00 a 18:00 y se llena rápido, así que conviene ir entre semana, o antes de las 8:00 los fines de semana, para tener los senderos casi para uno solo.
+description: 'El Jardín Botánico de Baguio es un parque al aire libre situado en Leonard Wood Road, conocido por sus senderos entre pinos, sus cabañas típicas de estilo cordillerano y sus jardines florales. 4,5★ (8.478 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Botánico de Baguio es un parque al aire libre situado en Leonard Wood Road, conocido por sus senderos entre pinos, sus cabañas típicas de estilo cordillerano y sus jardines florales. Abre todos los días de 6:00 a 18:00 y se llena rápido, así que conviene ir entre semana, o antes de las 8:00 los fines de semana, para tener los senderos casi para uno solo.
 faq:
   - q: ¿Cuánto cuesta entrar al Jardín Botánico de Baguio?
-    a: No existe una tarifa de entrada oficial, aunque es habitual encontrar cajas de donativos y pequeños cobros por accesorios para fotos o puestos de vendedores dentro del jardín.
+    a: La entrada es de pago, con tarifas distintas para los residentes de la ciudad de Baguio y los visitantes de otros lugares. Algunos visitantes están exentos de pago.
   - q: ¿Cuál es el horario de apertura?
     a: El jardín abre todos los días de 6:00 a 18:00, sin ningún día de cierre semanal.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
@@ -28,7 +28,7 @@ Los lugareños lo llaman tanto Jardín Igorot como por su nombre oficial, en ref
 
 El jardín se encuentra en Leonard Wood Road, a poca distancia en jeepney o taxi desde el centro de Baguio. La mayoría de los visitantes lo combina con el cercano Wright Park, a solo unos minutos cuesta abajo, y con la entrada de Mansion House.
 
-Si vienes desde Session Road o Burnham Park, un taxi tarda entre 10 y 15 minutos según el tráfico. Los jeepneys con el letrero "Mines View" o "Loakan" pasan cerca; pide al conductor que te deje en la entrada del jardín botánico. No se cobra entrada, aunque a veces aparecen pequeñas cajas de donativos cerca de las cabañas.
+Si vienes desde Session Road o Burnham Park, un taxi tarda entre 10 y 15 minutos según el tráfico. Los jeepneys con el letrero "Mines View" o "Loakan" pasan cerca; pide al conductor que te deje en la entrada del jardín botánico. A veces aparecen pequeñas cajas de donativos cerca de las cabañas.
 
 ## Qué ver y hacer
 
@@ -45,7 +45,7 @@ Usa calzado con buen agarre: los senderos de piedra se vuelven resbaladizos tras
 
 El jardín abre todos los días de 6:00 a 18:00, así que las primeras horas de la mañana son la mejor opción antes de que lleguen los grupos turísticos. Entre semana, el ambiente se mantiene tranquilo durante toda la jornada, de apertura a cierre.
 
-Los fines de semana son otra historia. Las multitudes aumentan rápidamente después de las 8:00 y se mantienen densas de 9:00 a 17:00, cuando familias y visitantes de un día llenan los senderos principales y la zona de las cabañas. Si quieres disfrutar del jardín en calma un sábado o domingo, llega justo a las 7:00: apenas tendrás una hora antes de que se llene.
+Los fines de semana son otra historia. A partir de las 9:00 empieza a llegar mucha gente y, hasta bien entrada la tarde, las familias y los excursionistas llenan los senderos principales y la zona de las cabañas. Si quieres disfrutar del jardín en calma un sábado o domingo, llega justo a las 7:00. Tendrás tiempo de recorrer todo el circuito antes de la avalancha de las 9:00.
 
 El clima fresco de Baguio hace que las visitas al mediodía sean agradables incluso en temporada seca, pero conviene llevar una chaqueta ligera por la mañana temprano, cuando las temperaturas pueden bajar hasta mediados de los diez grados Celsius.
 
@@ -54,7 +54,7 @@ El clima fresco de Baguio hace que las visitas al mediodía sean agradables incl
 Esta es una parada muy popular dentro del circuito de Baguio, no un hallazgo secreto, así que conviene organizar la visita en torno a las multitudes en lugar de esperar evitarlas por completo.
 
 - **Elige bien el horario**: entre semana el ambiente es tranquilo de principio a fin; los fines de semana, ve entre las 7:00 y las 8:00, antes de la avalancha de las 9:00
-- **Paga sobre la marcha**: la entrada es gratuita, pero los vendedores y las sesiones de fotos en las cabañas suelen pedir pequeñas cantidades en efectivo, así que conviene llevar billetes y monedas sueltas
+- **Lleva algo de efectivo** para comprar en los puestos y hacerte fotos en las cabañas. Ten a mano billetes pequeños y monedas sueltas
 - **Evita el ritmo de los tours grupales**: muchos visitantes llegan en furgonetas formando grandes grupos y recorren las cabañas a paso rápido; si te quedas rezagado, tendrás los senderos para ti solo
 - **No te limites a fotografiar las cabañas y marcharte**: los senderos altos del pinar, más allá de los parterres principales, son donde el jardín transmite una paz auténtica
 - **Combina la visita**: complétala con una caminata hasta Wright Park o una parada en Mansion House, ambos a pocos minutos a pie, para aprovechar el desplazamiento y no ir solo por el jardín

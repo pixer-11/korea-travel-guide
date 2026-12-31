@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: agra-mehtab-bagh
-srcHash: 'b5921c55ff70'
+srcHash: '403e825dff9d'
 title: 'Mehtab Bagh: guía de viaje de Agra (4,2★)'
-description: 'Mehtab Bagh es un jardín mogol junto al río, situado en la orilla opuesta del Yamuna frente al Taj Mahal en Agra, abierto todos los días de 6:00 a 18:00. Es el lugar ideal para la clásica vista frontal del Taj al amanecer o al atardecer. 4,2★ (7.382 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Mehtab Bagh es un jardín mogol junto al río, situado en la orilla opuesta del Yamuna frente al Taj Mahal en Agra, abierto todos los días de 6:00 a 18:00. Es el lugar ideal para la clásica vista frontal del Taj al amanecer o al atardecer. Hoy en día es un sitio muy visitado, ya no un secreto, así que conviene llegar cerca de la apertura para adelantarse a los grupos turísticos. Calcule una hora en el lugar, más el tiempo dedicado a las fotos.
+description: 'Mehtab Bagh es un jardín mogol a orillas del Yamuna, frente al Taj Mahal, al otro lado del río, en Agra. Abre todos los días desde la salida hasta la puesta del sol y es el lugar ideal para disfrutar de la clásica vista frontal del Taj al amanecer o al atardecer. 4,2★ (7.382 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Mehtab Bagh es un jardín mogol a orillas del Yamuna, frente al Taj Mahal, al otro lado del río, en Agra. Abre todos los días desde la salida hasta la puesta del sol y es el lugar ideal para disfrutar de la clásica vista frontal del Taj al amanecer o al atardecer. Hoy en día es un sitio muy visitado, ya no un secreto, así que conviene llegar cerca de la apertura para adelantarse a los grupos turísticos. Calcule una hora en el lugar, más el tiempo dedicado a las fotos.
 faq:
   - q: ¿Cuál es el mejor momento para visitar Mehtab Bagh?
-    a: El amanecer, justo a la apertura de las 6:00, ofrece el aire más limpio y la clásica vista especular del Taj Mahal antes de que lleguen los grupos turísticos.
+    a: Vaya al amanecer, cuando el aire está más limpio, para disfrutar de la clásica vista del Taj Mahal reflejado en el agua antes de que lleguen los grupos turísticos. El jardín abre todos los días a la salida del sol y cierra a la puesta del sol, por lo que el horario varía según la estación.
   - q: ¿Cómo se llega a Mehtab Bagh desde el Taj Mahal?
     a: Se encuentra en la orilla opuesta del río; como no hay un puente directo, hay que bordear el Yamuna, lo que supone unos 20 minutos en coche o en auto-rickshaw.
   - q: ¿La entrada a Mehtab Bagh está incluida en el boleto del Taj Mahal?
@@ -28,7 +28,7 @@ Lo que queda hoy es una red de senderos, una piscina octogonal y bajos cimientos
 
 El jardín se ubica en Nagla Devjit, en la orilla oriental, a unos 20 minutos en coche o en auto-rickshaw bordeando el río desde la entrada principal del Taj. Como no hay ningún puente que cruce directamente cerca de allí, conviene reservar tiempo para ese rodeo.
 
-- Abierto todos los días, de 6:00 a 18:00
+- Abierto todos los días desde la salida hasta la puesta del sol
 - La entrada es independiente de la del Taj Mahal; se compra en la puerta
 - Hay que llevar identificación, ya que los extranjeros suelen pagar una tarifa más alta que los visitantes nacionales
 - No hay colas de seguridad como en el Taj; solo un control rápido de bolsos
@@ -43,6 +43,6 @@ Conviene dedicarle entre 45 minutos y una hora al sitio: es pequeño, y la mayor
 
 ## Cómo organizar la visita en función de las multitudes
 
-Este jardín figura hoy en día en todo itinerario fotográfico serio de Agra, por lo que atrae multitudes considerables, especialmente al amanecer. Llegar a la puerta a la hora de apertura, las 6:00, permite adelantarse a la mayoría de los autobuses turísticos, que llegan después del desayuno. Las mañanas entre semana son notablemente más tranquilas que los fines de semana.
+Este jardín figura hoy en día en todo itinerario fotográfico serio de Agra, por lo que atrae multitudes considerables, especialmente al amanecer. Llegar a la puerta al amanecer permite adelantarse a la mayoría de los autobuses turísticos, que llegan después del desayuno. Las mañanas entre semana son notablemente más tranquilas que los fines de semana.
 
 Conviene llevar billetes pequeños para la entrada, ya que el personal de la puerta a menudo no puede cambiar billetes grandes. Combine la visita con la Tumba de Itmad-ud-Daulah, a veces llamada el Pequeño Taj, a poca distancia en coche más adelante por la orilla oriental, para completar una mañana entera junto al río sin tener que volver a cruzar el tráfico del centro de Agra.

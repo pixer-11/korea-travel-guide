@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJR8dCX7vDG5QR56Cq8v8iRCY
   name: Catedral Basílica de Salta
-  address: 'España 558, A4400 Salta, Argentina'
+  address: España 558, A4400 Salta, Argentina
   rating: 4.8
   userRatingsTotal: 9211
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2757367354540859623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2757367354540859623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -24.7884361
   lng: -65.4104676
   phone: +54 387 609-3870
-  openingHours:
-    - 'Monday: 6:30 AM – 1:30 PM, 4:30 – 9:00 PM'
-    - 'Tuesday: 6:30 AM – 1:30 PM, 4:30 – 9:00 PM'
-    - 'Wednesday: 6:30 AM – 1:30 PM, 5:00 – 9:00 PM'
-    - 'Thursday: 6:30 AM – 1:30 PM, 4:30 – 9:00 PM'
-    - 'Friday: 6:30 AM – 1:30 PM, 5:00 – 8:30 PM'
-    - 'Saturday: 7:30 AM – 1:30 PM, 4:30 – 9:00 PM'
-    - 'Sunday: 7:30 AM – 1:00 PM, 5:30 – 9:30 PM'
   busyness:
     updated: 2026-10-31T00:00:00.000Z
     weekdayBusy:
@@ -59,29 +50,25 @@ place:
       - 19
       - 20
     venueId: ven_59435269387638714336355251354744763758436438524a496843
+  hoursOmitted: The cathedral closes at midday and Saturday afternoon hours vary, see the guide
 tags:
   - salta
   - historic site
-quickAnswer: >-
-  The Catedral Basílica de Salta stands on the north side of Plaza 9 de Julio,
-  the main square of central Salta, at España 558. It's a working cathedral with
-  a pink facade and a gilded interior, and it shuts at midday. On weekends it's
-  quietest from 8am–9am and 5pm–6pm, and you'll want to avoid 10am–12pm and
-  7pm–9pm.
+quickAnswer: The Catedral Basílica de Salta stands on the north side of Plaza 9 de Julio, the main square of central Salta, at España 558. It's a working cathedral with a pink facade and a gilded interior, and it shuts at noon, or 1pm on Sunday. On weekends it's quietest from 8am to 9am and 5pm to 6pm, and you'll want to avoid 10am to noon and 7pm to closing time.
 faq:
   - q: When is the quietest time to visit the Catedral Basílica de Salta?
-    a: On weekends it's quietest between 8am and 9am and between 5pm and 6pm. On Sunday it reopens at 5:30pm, so that window is shorter. Avoid 10am–12pm and 7pm–9pm on weekends, the busiest hours.
+    a: On weekends it's quietest between 8am and 9am and between 5pm and 6pm. On Sunday it reopens at 5pm. Avoid 10am to noon and 7pm to closing time on weekends, the busiest hours.
   - q: Is the cathedral open all day?
-    a: No. It closes at midday, from 1:30pm (1pm on Sunday) until the afternoon reopening. That's 4:30pm on most days, 5pm on Wednesday and Friday, and 5:30pm on Sunday. Times can change on holidays and during the September festival.
+    a: No. It opens from 6:30am to noon on weekdays, from 7:30am to noon on Saturday and from 7:30am to 1pm on Sunday. Afternoon hours are 5pm to 8pm Monday to Thursday, 4:30pm to 8pm on Friday and 5pm to 9:30pm on Sunday. Check Saturday afternoon hours before you go, as they can be 4:30pm to 8pm or 5pm to 8:15pm. Times can change on holidays and during the September festival.
   - q: How long do I need inside?
     a: Allow 30–45 minutes to walk the nave and side chapels and see the Panteón de las Glorias del Norte. A quick look from the back takes about ten.
   - q: What is the Fiesta del Milagro?
-    a: It's Salta's biggest religious festival, held each September. It honours the Señor and Virgen del Milagro, whose images are kept in the cathedral. It peaks on 15 September with a procession around Plaza 9 de Julio. Expect big crowds and book your accommodation early.
+    a: It's Salta's biggest religious festival, held each September. It honours the Señor and Virgen del Milagro, whose images are kept in the cathedral. It peaks on 15 September with a procession to the Monumento 20 de Febrero. Expect big crowds and book your accommodation early.
   - q: What else is near the cathedral?
     a: The Cabildo de Salta and MAAM are both on Plaza 9 de Julio. Iglesia San Francisco is a couple of blocks east, and the Teleférico San Bernardo is a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## A pink front on Plaza 9 de Julio
@@ -99,15 +86,15 @@ Give yourself 30–45 minutes if you want to walk the whole aisle slowly. A quic
 - The high altar and its gilded surround
 - The painted ceiling over the nave
 - The side chapels, each dedicated to a different saint
-- The chapel holding the images of the Señor and Virgen del Milagro
+- The separate altars holding the images of the Señor and Virgen del Milagro
 
 ## The Señor y la Virgen del Milagro
 
-To understand Salta, find the two images in their side chapel. The crucifix of the Señor del Milagro and the statue of the Virgen del Milagro came from Spain in the late 1500s. Local tradition credits them with ending a run of earthquakes in 1692. Since then they have been the city's most venerated religious objects.
+To understand Salta, find the two images on separate altars at the ends of the side aisles. The crucifix of the Señor del Milagro and the statue of the Virgen del Milagro came from Spain in the late 1500s. Local tradition credits them with ending a run of earthquakes in 1692. Since then they have been the city's most venerated religious objects.
 
-Every September the cathedral is the centre of the Fiesta del Milagro. Pilgrims walk in from across the province, some for several days, and the city fills up. The celebration builds through the first half of the month. It peaks on 15 September, when both images are carried through the streets around the plaza in a huge procession.
+Every September the cathedral is the centre of the Fiesta del Milagro. Pilgrims walk in from across the province, some for several days, and the city fills up. The celebration builds through the first half of the month. It peaks on 15 September, when both images are carried through the streets to the Monumento 20 de Febrero in a huge procession.
 
-Visiting in early to mid September means you see the cathedral at its most meaningful and its most crowded. Hotels go fast, and the nave can be packed from end to end. Any other month, you'll often find the chapel with only a few people praying.
+Visiting in early to mid September means you see the cathedral at its most meaningful and its most crowded. Hotels go fast, and the nave can be packed from end to end. Any other month, you'll often find only a few people praying at the two altars.
 
 ## Güemes and the Pantheon
 
@@ -117,9 +104,9 @@ For Salteños, Güemes is a source of real local pride. You'll see his name on s
 
 ## Planning around the midday closure
 
-The cathedral closes in the middle of the day, so plan your visit around that gap. It opens at 6:30am on weekdays and 7:30am on weekends. The morning session ends at 1:30pm, or 1pm on Sunday. It reopens in the late afternoon: 4:30pm on most days, 5pm on Wednesday and Friday, and 5:30pm on Sunday. Holidays and the September festival can change these times.
+The cathedral closes in the middle of the day, so plan your visit around that gap. It opens at 6:30am on weekdays and 7:30am on weekends. The morning session ends at noon, or 1pm on Sunday. It reopens from 5pm to 8pm Monday to Thursday, from 4:30pm to 8pm on Friday and from 5pm to 9:30pm on Sunday. On Saturday, plan to visit between 5pm and 8pm to be sure of finding the doors open. Holidays and the September festival can change these times.
 
-On weekends, foot traffic is lightest between 8am and 9am and between 5pm and 6pm. On Sunday the doors don't reopen until 5:30pm, so that afternoon window is half an hour shorter. Try not to arrive between 10am and 12pm or between 7pm and 9pm on weekends. Those are the busiest hours, partly because they overlap with services.
+On weekends, foot traffic is lightest between 8am and 9am and between 5pm and 6pm. On Sunday the doors reopen at 5pm. Try not to arrive between 10am and noon or between 7pm and closing time on weekends. Those are the busiest hours, partly because they overlap with services.
 
 On weekdays, a visit soon after the afternoon reopening fits neatly between lunch and dinner.
 
@@ -130,7 +117,7 @@ This is a working cathedral first. A few habits will keep you on the right side 
 - **Check whether a service is on.** If Mass has started, stay at the back or come back later instead of walking up the aisle.
 - **Cover up a little.** Shoulders covered and no beachwear is the norm. A light layer is useful anyway, since the nave stays cool.
 - **No flash, and keep your voice down.** Many people only take photos outside service times.
-- **Leave the Milagro chapel to the faithful.** People kneel there for long stretches, so give them room.
+- **Leave room at the Milagro altars for the faithful.** People kneel there for long stretches, so give them room.
 - **Donations are voluntary.** There's an offering box if you want to contribute to upkeep.
 
 A little Spanish helps if you ask a sacristan anything. The building is la Catedral, and the Pantheon is el Panteón.

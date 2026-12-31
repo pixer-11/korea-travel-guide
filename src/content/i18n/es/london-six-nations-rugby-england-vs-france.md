@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: london-six-nations-rugby-england-vs-france
-srcHash: 'f99413a423fd'
+srcHash: '2c9c743fdc18'
 title: 'Seis Naciones de rugby, Inglaterra-Francia: fechas, entradas y estadio (Londres)'
 description: El Inglaterra-Francia del Seis Naciones 2027 (Guinness Six Nations), conocido como «Le Crunch», tiene fecha el domingo 14 de febrero de 2027 en el Allianz Stadium de Twickenham, al suroeste de Londres.
 quickAnswer: El Inglaterra-Francia del Seis Naciones 2027 (Guinness Six Nations), el célebre «Le Crunch», tiene fecha el domingo 14 de febrero de 2027 en el Allianz Stadium de Twickenham, al suroeste de Londres. La RFU publica las entradas en su web oficial de venta, eticketing.co.uk/rfu, y el calendario del torneo figura en sixnationsrugby.com. La mayoría de los aficionados llega en tren desde London Waterloo hasta la estación de Twickenham y recorre a pie el último tramo.
 faq:
   - q: ¿Cuándo y dónde es el Inglaterra-Francia del Seis Naciones 2027?
-    a: El partido tiene fecha el domingo 14 de febrero de 2027 en el Allianz Stadium de Twickenham, al suroeste de Londres. Six Nations Rugby publica los horarios de los partidos del torneo en sixnationsrugby.com.
+    a: 'El partido tiene fecha el domingo 14 de febrero de 2027 en el Allianz Stadium de Twickenham, al suroeste de Londres. Hora de inicio del partido: 15:10.'
   - q: ¿Dónde se venden las entradas oficiales?
     a: Las entradas para los partidos de Inglaterra como local se venden en la plataforma oficial de la RFU, eticketing.co.uk/rfu. En ella figuran también los precios, las categorías de asiento y el canal oficial de reventa de la RFU.
   - q: ¿Cómo se llega a Twickenham desde el centro de Londres?
@@ -32,7 +32,7 @@ El campo se encuentra en el distrito de Richmond upon Thames, a unos 16 km al su
 
 ## Entradas y cómo llegar
 
-Las entradas para los partidos de Inglaterra como local se venden en la plataforma oficial de la RFU, eticketing.co.uk/rfu, donde también se publican los precios y las categorías de asiento. Los partidos contra Francia figuran entre los más solicitados de la temporada, y desde esa misma web la RFU remite a su propio canal oficial de reventa.
+Las entradas para los partidos de Inglaterra como local se venden en la plataforma oficial de la RFU, eticketing.co.uk/rfu, y se reciben a través de la aplicación Allianz Stadium App. En la plataforma también se publican los precios y las categorías de asiento. Los partidos contra Francia figuran entre los más solicitados de la temporada, y desde esa misma web la RFU remite a su propio canal oficial de reventa.
 
 La mayoría de los aficionados viaja en tren:
 
@@ -48,7 +48,7 @@ Twickenham tiene sus propios rituales. Los aparcamientos que rodean el estadio s
 
 Conviene conocer algunas costumbres:
 
-- La seguridad del estadio limita el tamaño de los bolsos, y la RFU publica las normas vigentes en sus páginas dedicadas a los días de partido.
+- Los bolsos no pueden superar el tamaño A4 y, una vez que se sale del estadio, no se permite volver a entrar.
 - Los bares del interior se llenan sobre todo en el descanso, por eso los habituales hacen cola en los últimos minutos de la primera parte.
 - En el rugby las aficiones no se separan, sino que se mezclan. Es posible que le toque sentarse junto a seguidores franceses, y las pullas siempre se mantienen en un tono cordial.
 - Cuando un jugador se prepara para patear a palos, se espera silencio por parte de ambas aficiones.

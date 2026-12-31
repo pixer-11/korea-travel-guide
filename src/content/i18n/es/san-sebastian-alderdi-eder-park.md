@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: san-sebastian-alderdi-eder-park
-srcHash: '80385bfd6d69'
+srcHash: 'eab3cd96befd'
 title: 'Parque de Alderdi Eder: Guía de Viaje de San Sebastián (4,6★)'
-description: 'El parque de Alderdi Eder se encuentra en el casco antiguo de San Sebastián, justo donde la playa de la Concha se encuentra con el Ayuntamiento (antiguo edificio del casino). 4,6★ (17.781 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El parque de Alderdi Eder se encuentra en el casco antiguo de San Sebastián, justo donde la playa de la Concha se une con el Ayuntamiento (antiguo edificio del casino). Está abierto las 24 horas, la entrada es gratuita y lo mejor es visitarlo temprano: los momentos de mayor tranquilidad son entre las 7 y las 8 de la mañana entre semana, y entre las 7 y las 9 los fines de semana, antes de que llegue la afluencia de gente que se prolonga de 11 de la mañana a 11 de la noche los fines de semana. Calcula entre 20 y 30 minutos de camino hacia o desde La Concha.'
+description: 'El parque de Alderdi Eder está junto al casco antiguo de San Sebastián, justo donde la playa de la Concha se encuentra con el Ayuntamiento (antiguo edificio del casino). 4,6★ (17.781 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El parque de Alderdi Eder se encuentra junto al casco antiguo de San Sebastián, justo donde la playa de la Concha se une con el Ayuntamiento (antiguo edificio del casino). Está abierto las 24 horas, la entrada es gratuita y lo mejor es visitarlo temprano: los momentos de mayor tranquilidad son entre las 7 y las 8 de la mañana entre semana, y entre las 7 y las 9 los fines de semana, antes de que llegue la afluencia de gente que se prolonga de 11 de la mañana a 11 de la noche los fines de semana. Calcula entre 20 y 30 minutos de camino hacia o desde La Concha.'
 faq:
   - q: ¿Es gratis visitar el parque de Alderdi Eder?
     a: Sí, es un parque público sin coste de entrada, abierto las 24 horas todos los días. El carrusel del interior funciona con su propio horario diurno independiente.
@@ -36,7 +36,7 @@ Al tratarse esencialmente de un corredor entre el casco antiguo, el Ayuntamiento
 
 ## Cuándo venir
 
-Este es uno de los espacios verdes más visitados de San Sebastián, valorado muy positivamente por decenas de miles de reseñas, y se nota: los fines de semana traen una densa afluencia peatonal, sobre todo cuando el gentío de la playa se desborda hacia el parque. Si quieres disfrutar de los jardines y las palmeras sin las aglomeraciones, llega a primera hora de la mañana, antes de que se forme el gentío. La luz temprana también favorece las fotos de la fachada del Ayuntamiento sin gente cruzando el encuadre.
+Este es uno de los espacios verdes más visitados de San Sebastián y los fines de semana hay mucho tránsito peatonal, sobre todo cuando el gentío de la playa se desborda hacia el parque. Si quieres disfrutar de los jardines y las palmeras sin las aglomeraciones, llega a primera hora de la mañana, antes de que se forme el gentío. La luz temprana también favorece las fotos de la fachada del Ayuntamiento sin gente cruzando el encuadre.
 
 Al mediodía, en pleno verano, la sombra escasea; los tamarindos ofrecen algo de cobijo, pero los prados abiertos no. Al final de la tarde y entrando la noche es cuando el carrusel atrae a las familias, así que hay que esperar más ruido y un paso más lento por el camino junto al mar.
 

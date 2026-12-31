@@ -30,7 +30,7 @@ tags:
 quickAnswer: 'Six Nations Rugby: England vs France, the ''Le Crunch'' fixture of the 2027 Guinness Six Nations, is dated Sunday 14 February 2027 at Allianz Stadium, Twickenham, in south-west London. Tickets are published on the RFU''s ticketing site, eticketing.co.uk/rfu, and the tournament schedule sits on sixnationsrugby.com. Most fans reach the ground by train from London Waterloo to Twickenham station, then walk.'
 faq:
   - q: When and where is England vs France in the 2027 Six Nations?
-    a: The fixture is dated Sunday 14 February 2027 at Allianz Stadium, Twickenham, in south-west London. Kick-off times for the tournament are published by Six Nations Rugby on sixnationsrugby.com.
+    a: The fixture is dated Sunday 14 February 2027 at Allianz Stadium, Twickenham, in south-west London. Kick-off is at 3:10pm.
   - q: Where are official tickets sold?
     a: England home tickets are sold through the RFU's official platform at eticketing.co.uk/rfu, which also lists prices, seat categories and the RFU's official resale route.
   - q: How do I get to Twickenham from central London?
@@ -40,6 +40,7 @@ faq:
   - q: What is there to do nearby on matchday?
     a: Fans gather in the pubs on Church Street and London Road in Twickenham, or around Richmond Green. The car parks host car-boot picnics, and the World Rugby Museum is inside the stadium.
 aiGenerated: true
+updatedDate: '2026-12-31'
 ---
 
 ## Le Crunch on Valentine's Day
@@ -56,7 +57,7 @@ The ground sits in the borough of Richmond upon Thames, about 10 miles south-wes
 
 ## Tickets and getting there
 
-Tickets for England home matches are sold through the RFU's official platform at eticketing.co.uk/rfu. Prices and seat categories are posted there. Demand for France fixtures is among the highest of the season, and the RFU links to its own official resale route from the same site.
+Tickets for England home matches are sold through the RFU's official platform at eticketing.co.uk/rfu and delivered through the Allianz Stadium App. Prices and seat categories are posted there. Demand for France fixtures is among the highest of the season, and the RFU links to its own official resale route from the same site.
 
 Most supporters come by rail:
 
@@ -72,7 +73,7 @@ Twickenham has its own rituals. The car parks around the stadium are famous for 
 
 A few habits are worth knowing:
 
-- Stadium security limits bag sizes, and the RFU posts the current rules on its matchday pages.
+- Bags must be A4 size or smaller, and there is no re-entry once you leave the stadium.
 - Bars inside the ground are busiest at half-time, so regulars queue in the final minutes of the first half.
 - Rugby crowds are mixed, not segregated. You may sit next to French fans, and the banter stays good-natured.
 - Silence is expected while a player lines up a kick at goal, from both sets of supporters.

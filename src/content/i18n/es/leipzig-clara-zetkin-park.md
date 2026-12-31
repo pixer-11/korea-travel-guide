@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leipzig-clara-zetkin-park
-srcHash: 'ea11aead624c'
+srcHash: '02ee40589d6c'
 title: 'Clara-Zetkin-Park: guía de viaje de Leipzig (4.7★)'
 description: El Clara-Zetkin-Park es el gran parque central de Leipzig. Se llega dando un paseo corto hacia el suroeste desde el centro (Innenstadt), entre los barrios de Südvorstadt y Schleußig, y permanece abierto las 24 horas con entrada gratuita. Tiene una valoración de 4.7★ (10,029 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A un paseo corto al suroeste del centro (Innenstadt), entre los barrios de Südvorstadt y Schleußig, se extiende el Clara-Zetkin-Park, el gran parque central de Leipzig. Abre las 24 horas y la entrada es gratuita. Entre sus atractivos figuran senderos boscosos, un templete histórico donde se celebran conciertos en verano, un café al aire libre y un monumento a Schubert. Los fines de semana suele haber más gente de 11am a 8pm. Si quiere tener más espacio en el césped, venga antes de las 11am.
@@ -57,7 +57,7 @@ La vida social del parque se concentra en un único punto: la Sachsenbrücke, el
 
 La gente se sienta junto a las barandillas y en los escalones que bajan hasta el agua. Aquí se instalan músicos callejeros y pequeños grupos con guitarras, y el puente se va llenando a medida que cae la luz. Pocas escenas reflejan mejor cómo vive Leipzig su parque: nadie viene a contemplar el paisaje, sino a sentarse en él con los amigos.
 
-Si solo dispone de una tarde en la ciudad, recorra la avenida hasta el puente y quédese un rato. Además, el lugar coincide con uno de los extremos de la franja horaria más tranquila, que se describe a continuación.
+Si solo dispone de una tarde en la ciudad, recorra la avenida hasta el puente y quédese un rato.
 
 ## Cómo planificar la visita según la afluencia
 
@@ -75,7 +75,7 @@ Entre semana, el parque suele llenarse más de 3pm a 7pm. Las mejores épocas so
 Los alemanes conciben los parques como estancias compartidas al aire libre, y su buen funcionamiento depende de unas cuantas normas no escritas.
 
 - **Botellas:** la mayoría de las botellas de vidrio y plástico llevan depósito (Pfand). Deje los envases vacíos de pie junto a la papelera, no dentro, porque hay personas que pasan a recogerlos.
-- **Barbacoas:** asar a la parrilla forma parte esencial del verano local, pero solo está permitido en las zonas habilitadas. Consulte la señalización antes de encender nada.
+- **Barbacoas:** asar a la parrilla forma parte esencial del verano local y, por lo general, está permitido en los parques de Leipzig. Antes de encender nada, consulte la señalización para comprobar si hay restricciones en la zona.
 - **Bicicletas:** muchos caminos son de uso compartido. Circule por la derecha y esté atento a los timbres, ya que los ciclistas pasan a la velocidad de quien va al trabajo.
 - **Basura:** llévese todo al marcharse. Los fines de semana con mucha gente las papeleras se desbordan, y lo habitual es cargar con los propios residuos hasta casa.
 - **El café:** lleve algo de efectivo además de la tarjeta, pues en Alemania los quioscos al aire libre más pequeños no siempre aceptan pago con tarjeta.

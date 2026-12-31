@@ -53,39 +53,21 @@ place:
 tags:
   - chiang mai
   - historic site
-quickAnswer: >-
-  Wat Phra Singh, in Chiang Mai's Old City on Samlarn Road, is one of the city's
-  most important temples, home to the revered Phra Singh Buddha image and the
-  exquisite Lai Kham chapel murals. Go right at opening, 7am–8am, when it's
-  quietest on both weekdays and weekends. It's open daily 5:30am–7:30pm (Sundays
-  until 11pm), and an hour is enough to see the highlights.
+quickAnswer: Wat Phra Singh, in Chiang Mai's Old City on Samlarn Road, is one of the city's most important temples, home to the revered Phra Singh Buddha image and the exquisite Lai Kham chapel murals. Go between 7am and 8am, when it's quietest on both weekdays and weekends. It's open daily 5:30am–7:30pm (Sundays until 11pm), and an hour is enough to see the highlights.
 faq:
   - q: How much does it cost to enter Wat Phra Singh?
-    a: >-
-      The main grounds and viharn are typically free to enter. Some inner areas,
-      like the Lai Kham chapel, may request a small donation, so carry some cash
-      in small denominations.
+    a: The main grounds and viharn are typically free to enter. Some inner areas, like the Lai Kham chapel, may request a small donation, so carry some cash in small denominations.
   - q: What are the opening hours?
-    a: >-
-      5:30am to 7:30pm daily, except Sundays when it stays open until 11pm.
-      Confirm hours locally if visiting during a festival.
+    a: 5:30am to 7:30pm daily, except Sundays when it stays open until 11pm. Confirm hours locally if visiting during a festival.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 7am and 8am, on both weekdays and weekends, before tour groups and
-      day-trippers arrive. Weekend afternoons and evenings from 4pm to 11pm are
-      the busiest, so avoid that window if you want space to look around.
+    a: Between 7am and 8am, on both weekdays and weekends, before tour groups and day-trippers arrive. Weekend afternoons and evenings from 4pm until closing are the busiest, so avoid that window if you want space to look around.
   - q: How long should I spend there?
-    a: >-
-      About an hour covers the main viharn, the Lai Kham murals, and the chedis.
-      Add extra time if you want to study the murals closely.
+    a: About an hour covers the main viharn, the Lai Kham murals, and the chedis. Add extra time if you want to study the murals closely.
   - q: What else is nearby?
-    a: >-
-      Wat Chedi Luang is roughly a 10-minute walk away, and the Three Kings
-      Monument is about 10-15 minutes on foot, making it easy to build a walking
-      loop of Old City sights.
+    a: Wat Chedi Luang is roughly a 10-minute walk away, and the Three Kings Monument is about 10-15 minutes on foot, making it easy to build a walking loop of Old City sights.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -105,7 +87,7 @@ If you're doing a walking loop of Old City temples, Wat Phra Singh pairs natural
 
 Head first for the Lai Kham chapel, tucked behind the main viharn. Its interior murals, painted in the 19th century, depict two folk tales, Sang Thong and Suwannahong, in scenes rich with everyday Lanna life: markets, boats, courtship, gossip.
 
-The Phra Singh Buddha itself sits in the main viharn, a bronze image in the "Chiang Saen" style, draped in saffron cloth donated by worshippers. Look for:
+The Phra Singh Buddha itself sits in the Lai Kham chapel, a bronze image in the "Chiang Saen" style, draped in saffron cloth donated by worshippers. Look for:
 
 - The scripture hall (ho trai), raised on a base to protect ancient palm-leaf manuscripts from insects and flood
 - The ordination hall's carved wooden gables
@@ -115,11 +97,11 @@ Give yourself roughly an hour. Longer if you linger over the murals, which rewar
 
 ## When to go
 
-This is a well-visited temple, and it shows in the numbers. It's among the most-reviewed religious sites in northern Thailand. Foot traffic is lightest between 7am and 8am, on both weekdays and weekends, before tour groups arrive.
+  Foot traffic is lightest between 7am and 8am, on both weekdays and weekends, before tour groups arrive.
 
-Avoid weekend afternoons and evenings, especially the 4pm-11pm stretch, when crowds peak. Opening hours vary by day, so check ahead if you're planning an evening visit once the heat and crowds have eased.
+Avoid weekend afternoons and evenings, especially from 4pm until closing, when crowds peak. For an evening visit without the weekend crowds, choose a weekday and arrive before the 7:30pm closing time.
 
-April's Songkran festival brings ceremonial bathing of the Phra Singh Buddha and much larger crowds, atmospheric, but not a quiet visit.
+During April's Songkran festival, the Phra Singh Buddha is brought out of the Lai Kham chapel for a procession that draws large crowds.
 
 ## How to visit like a local
 

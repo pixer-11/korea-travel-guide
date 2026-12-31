@@ -21,12 +21,12 @@ gallery: []
 tags:
   - moroleón
   - event
-quickAnswer: The Maratón Internacional Moroleón takes place on January 10, 2027, in Moroleón, a textile town in southern Guanajuato, Mexico. Distances run from a 5K up to the full 42K marathon, so it suits first-time road racers as well as marathoners. The race organiser publishes registration information, the entry fee and course details.
+quickAnswer: The Maratón Internacional Moroleón takes place on January 10, 2027, in Moroleón, a textile town in southern Guanajuato, Mexico. The distances are 5K, 10K, half marathon and marathon. Runners must be 18 or over, apart from ages 15 to 17 in the 5K with a signed letter from a parent or guardian. Kit pickup is on January 8 and 9 only, with none on race day.
 faq:
   - q: When is the Maratón Internacional Moroleón 2027?
-    a: The race takes place on January 10, 2027, in Moroleón, Guanajuato. The organiser sets the start times and start location.
+    a: The race takes place on January 10, 2027, in Moroleón, Guanajuato, with the start and finish at the Centro de Convenciones. The marathon start is at 6:05am, the half marathon at 6:15am and the 5K and 10K at 6:45am.
   - q: What distances can I run?
-    a: The event offers distances from a 5K up to the full 42K marathon, so walkers, casual runners and experienced marathoners can all enter.
+    a: 'There are four distances: 5K, 10K, half marathon and marathon. Runners must be 18 or over on race day. The exception is the youth category for ages 15 to 17, which covers the 5K only and needs a signed letter from a parent or guardian.'
   - q: How do I get to Moroleón?
     a: The closest major airport is Morelia, roughly an hour or so south by road. Bajío International at León/Silao has more flights but means a longer drive. Intercity buses connect Moroleón with Morelia, Celaya and other Bajío cities.
   - q: What is the weather like on race day?
@@ -36,7 +36,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://maratonmoroleon.metaxpro.com/
 ---
@@ -45,7 +45,7 @@ eventOffers:
 
 Moroleón makes clothes for half of Mexico. Its streets are lined with shop fronts stacked with knitwear, jeans and school uniforms, and on race day those same streets fill with runners instead of shoppers.
 
-The Maratón Internacional Moroleón is held on **January 10, 2027**. It is an annual road race with several distances, from a 5K up to the full 42K marathon. That spread gives it a mixed field: club marathoners chasing a time, families doing the short loop together, and plenty of people in between.
+The Maratón Internacional Moroleón is held on **January 10, 2027**. It is an annual road race with several distances, from a 5K up to the full 42K marathon. That spread gives it a mixed field: club marathoners chasing a time, first-timers on the 5K, and plenty of people in between.
 
 The setting is the main attraction. This is a working town in the Bajío highlands, not a resort, and a January morning here starts cold and clears into bright sun.
 
@@ -53,11 +53,11 @@ The setting is the main attraction. This is a working town in the Bajío highlan
 
 The race covers a ladder of distances, topped by the 42K. That makes it an easy trip for a group where not everyone runs the same pace.
 
-- **5K:** the entry point. It suits walkers, children running with parents, and anyone using the trip mainly as a shopping weekend.
-- **Middle distances:** the races between 5K and 42K are for regular runners who want a proper effort without a full marathon block of training.
+- **5K:** the entry point, and the only distance open to ages 15 to 17, who need a signed letter from a parent or guardian. Children under 15 can't enter.
+- **Middle distances:** the 10K and the half marathon are for regular runners who want a proper effort without a full marathon block of training.
 - **42K marathon:** the headline event, and the reason the race calls itself international.
 
-The organiser sets the exact course, start location and start times. The race organiser handles registration and distance categories, and fees are posted on its registration page.
+The start and finish are at the Centro de Convenciones, with the marathon at 6:05am, the half marathon at 6:15am and the 5K and 10K at 6:45am. The organiser handles registration and posts the fees on its registration page. There is no sign-up on the kit days or on race day.
 
 ## Getting to Moroleón
 
@@ -80,7 +80,7 @@ Runners from lowland cities typically treat their goal time loosely here. Many g
 
 ## Race-weekend habits in Moroleón
 
-Race weekend follows the rhythm of Mexican road races. Race kits, known locally as the *kit* or *paquete*, are usually handed out over the days leading up to the start. That's normally where runners get their bib, timing chip and race shirt.
+Race weekend follows the rhythm of Mexican road races. Pickup for the race kit, known locally as the *kit* or *paquete*, is on January 8 and 9 from 9:30am to 6pm at the Centro de Convenciones, and there is none on race day. Runners need a copy of a valid official ID, a medical certificate, the printed registration receipt, and the signed waiver and privacy notice.
 
 A few local habits worth knowing:
 

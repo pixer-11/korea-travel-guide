@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: castellon-de-la-plana-castellon-marathon-marato-bp-castello
-srcHash: '5da0055c3f62'
+srcHash: 'c75595c0cb12'
 title: 'Maratón de Castellón (Marató BP Castelló): fechas, inscripciones y ubicación (Castellón de la Plana)'
 description: La XVII Maratón de Castellón (Marató BP Castelló), en Castellón de la Plana, es el domingo 14 de febrero de 2027.
-quickAnswer: La XVII Maratón de Castellón (Marató BP Castelló), en Castellón de la Plana, es el domingo 14 de febrero de 2027. Primero sale la carrera de 10 km y, hacia las 9:15, el maratón, desde la avenida Vila-real y con meta en el Parque Ribalta. Los dorsales se entregan solo el viernes y el sábado anteriores, en la feria del corredor del Grau, y nunca el día de la prueba. Las inscripciones están en rockthesport.com.
+quickAnswer: La XVII Maratón de Castellón (Marató BP Castelló), en Castellón de la Plana, es el domingo 14 de febrero de 2027. La salida de la carrera de 10 km es a las 8:30 y la del maratón, a partir de las 9:17 en la avenida Vila-real, con meta en el Parque Ribalta. Los dorsales se entregan solo el viernes y el sábado anteriores, en la feria del corredor del Grau, y nunca el día de la prueba. Las inscripciones están en rockthesport.com.
 faq:
   - q: ¿Cuándo es la Maratón de Castellón 2027?
-    a: La XVII Marató BP Castelló es el domingo 14 de febrero de 2027. Primero sale la carrera de 10 km y, hacia las 9:15, el maratón.
+    a: La XVII Marató BP Castelló es el domingo 14 de febrero de 2027. La salida de la carrera de 10 km es a las 8:30 y la del maratón, a partir de las 9:17.
   - q: ¿Dónde están la salida y la meta?
     a: La salida está en la avenida Vila-real. La meta se sitúa en el Parque Ribalta (Parc Ribalta), el parque histórico próximo al centro de Castellón de la Plana.
   - q: ¿Dónde se publican las inscripciones y el horario de la carrera?
-    a: Las inscripciones y los precios están en la página del evento en rockthesport.com. Para correr el maratón hay que tener 18 años cumplidos el día de la prueba, y quien no tenga licencia española de atletismo paga una licencia de día al inscribirse. El reglamento y los horarios figuran en maratonbpcastellon.com.
+    a: Las inscripciones y los precios están en la página del evento en rockthesport.com. Para correr el maratón hay que haber cumplido 18 años antes del 14 de febrero de 2027. Es necesaria una licencia de día, salvo que se disponga de una licencia de atletismo nacional o valenciana que cumpla los requisitos o de un Carnet del Corredor Plus en vigor. El reglamento y los horarios figuran en maratonbpcastellon.com.
   - q: ¿Es un recorrido apto para hacer buena marca?
     a: La carrera cuenta con una etiqueta World Athletics Label y su recorrido tiene fama de ser llano. Muchos corredores la eligen a finales del invierno como carrera objetivo para batir su marca personal.
   - q: ¿Cómo suelen llegar a Castellón los visitantes que acuden a la carrera?
@@ -22,7 +22,7 @@ faq:
 
 La carrera se disputa un domingo de mediados de febrero. La 17.ª Marató BP Castelló es el 14 de febrero de 2027. Los corredores toman la salida en la avenida Vila-real y cruzan la meta dentro del Parque Ribalta, el antiguo parque arbolado que se encuentra junto al centro de Castellón de la Plana.
 
-Esa mañana comparten las calles dos pruebas: una carrera de 10 km y, justo después, hacia las 9:15, el maratón completo. Gracias a esa combinación, la cita es tan popular como de élite. Atletas de clubes de toda la Comunidad Valenciana se colocan en la línea de salida junto a quienes debutan en la distancia, y las familias llenan las aceras con pancartas hechas a mano.
+Esa mañana comparten las calles dos pruebas, con la salida de los 10 km a las 8:30 y la del maratón completo a partir de las 9:17. Gracias a esa combinación, la cita es tan popular como de élite. Atletas de clubes de toda la Comunidad Valenciana se colocan en la línea de salida junto a quienes debutan en la distancia, y las familias llenan las aceras con pancartas hechas a mano.
 
 Febrero es un buen mes en esta costa. El Mediterráneo suaviza las mañanas de invierno, de modo que a la hora de la salida suele haber unos 10 °C, y al mediodía la temperatura ya es más agradable. Precisamente por eso acuden tantos corredores del norte de Europa.
 
@@ -34,10 +34,10 @@ Las inscripciones se hacen en la página del evento en rockthesport.com, y el re
 
 - **Recogida del dorsal:** solo en la feria del corredor, en la sala El Grau, junto al Casino de Puerto Azahar, el viernes 12 de febrero de 17:00 a 20:00 y el sábado 13 de febrero de 10:00 a 14:00 y de 16:00 a 20:00. El día de la prueba no se entregan dorsales.
 - **Qué llevar:** el justificante de la inscripción y un documento de identidad. Otra persona puede recoger el dorsal con una autorización firmada.
-- **Edad y licencia:** el maratón exige 18 años cumplidos el día de la prueba, y quien no tenga licencia española necesita la licencia de día.
+- **Edad y licencia:** para correr el maratón hay que haber cumplido 18 años antes del 14 de febrero de 2027 y contar con una licencia de día, salvo que se disponga de una licencia de atletismo nacional o valenciana que cumpla los requisitos o de un Carnet del Corredor Plus en vigor.
 - **Guardarropa:** en el colegio Gaetà Huguet, de 7:45 a 15:00.
 
-El maratón de Castellón es conocido por su recorrido llano, y buena parte de su atractivo reside ahí. Muchos participantes lo eligen como carrera objetivo de primavera con la vista puesta en mejorar su marca personal.
+El maratón de Castellón es conocido por su recorrido llano, y buena parte de su atractivo reside ahí. Muchos participantes lo eligen como carrera objetivo de finales de invierno con la vista puesta en mejorar su marca personal.
 
 ## Llegada bajo los árboles del Parque Ribalta
 
@@ -61,7 +61,7 @@ La señalización de las calles aparece tanto en valenciano como en castellano, 
 
 La ciudad se asienta en la llanura litoral que se extiende entre Valencia y Tarragona, a poca distancia del mar. La estación de Castelló de la Plana pertenece a la principal línea ferroviaria del Mediterráneo, por lo que en ella paran los trenes procedentes de Valencia y de Barcelona.
 
-Muchos corredores llegan en avión a Valencia y siguen el viaje en tren. Dentro de la ciudad, tanto la salida como la meta quedan cerca del centro, de modo que desde la mayoría de los hoteles céntricos se puede ir a pie el día de la carrera.
+Muchos corredores llegan en avión a Valencia y siguen el viaje en tren. Desde la mayoría de los hoteles del centro se puede ir a pie tanto a la salida como a la meta.
 
 Los cortes de tráfico del recorrido los publican la organización y el ayuntamiento. Los vecinos que no corren suelen dejar el coche en casa esa mañana.
 

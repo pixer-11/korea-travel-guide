@@ -31,7 +31,7 @@ faq:
   - q: When and where is Kenshi Yonezu's Toronto show?
     a: The date is Sunday, February 14, 2027, at 8pm, and the venue is Scotiabank Arena, 40 Bay Street, in downtown Toronto. It is part of his 2026-2027 World Tour / GHOST.
   - q: Where do tickets for the Toronto date come from?
-    a: Ticketmaster sells them, and its event page shows the prices and the seat map. Resale listings are not a reliable source.
+    a: Ticketmaster sells them, and its event page shows the seat map. Tickets are mobile only. Resale listings are not a reliable source.
   - q: What's the easiest way to reach Scotiabank Arena?
     a: Union Station, served by TTC Line 1, GO Transit and the UP Express from Pearson Airport. The indoor PATH walkway connects the station to the arena, which helps on a February night.
   - q: Which songs is he known for?
@@ -43,7 +43,7 @@ draft: false
 eventOrganizer:
   name: Live Nation
   url: https://news.livenationentertainment.com/news/kenshi-yonezu-announces-dates-in-north-america-asia-europe-and-the-uk-on-ghost-world-tour
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## February 14 at Scotiabank Arena
@@ -81,9 +81,9 @@ Drivers face event-night traffic on the Gardiner Expressway and Lake Shore Boule
 
 ## Doors, merch and the walk out
 
-Tour merchandise is a big draw at Japanese tour stops. Fans typically line up for the stands as soon as doors open, and popular sizes often go before the show starts. For that reason, the merch queue usually forms well ahead of doors.
+Tour merchandise is a big draw at Japanese tour stops. Fans typically line up for the stands as soon as doors open, and popular sizes often go before the show starts. 
 
-Maple Leaf Square, the plaza outside the west entrance, is the usual meeting point for groups. It is lined with bars and restaurants. Coats are a real issue in February, and most people wear layers they can hold on their lap rather than queue for coat check.
+Maple Leaf Square, the plaza outside the west entrance, is the usual meeting point for groups. It is lined with bars and restaurants. There is no re-entry once you leave the arena gates. Coats are a real issue in February, and most people wear layers they can hold on their lap rather than queue for coat check. Small handbags, clutches and waist bags must be smaller than 16.5 × 11.5 cm.
 
 The crowd mostly sings along and stays seated in the upper levels. Phone filming rules come from the artist's team on the night, and arena staff enforce them.
 

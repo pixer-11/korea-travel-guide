@@ -1,6 +1,6 @@
 ---
 title: 'Hokkaido Jingu: Sapporo Travel Guide (4.6★)'
-description: Hokkaido Jingu is a Shinto shrine in Maruyama, central Sapporo, set inside the forested grounds of Maruyama Park. 4.6★ (17,068 reviews). What visitors say, hours, and tips.
+description: Hokkaido Jingu is a Shinto shrine in Maruyama, central Sapporo, set beside the forested Maruyama Park. 4.6★ (17,068 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Sapporo
 category: attraction
@@ -63,35 +63,21 @@ place:
 tags:
   - sapporo
   - historic site
-quickAnswer: >-
-  Hokkaido Jingu is a Shinto shrine in Maruyama, central Sapporo, set inside the
-  forested grounds of Maruyama Park. It's open daily from 6am to 5pm, and it's
-  calmest between 7am and 8am on any day, or 4pm to 5pm on weekdays, since
-  weekend crowds build fast from 9am to 4pm. Budget 45 minutes to an hour,
-  longer if you wander into the park or up Mt. Maruyama afterward.
+quickAnswer: Hokkaido Jingu is a Shinto shrine in Maruyama, central Sapporo, set beside the forested Maruyama Park. It opens every day, from 6am to 5pm between April and October and from 7am to 4pm between November and February. It's calmest between 7am and 8am on any day, or 4pm to 5pm on weekdays from March to October, since weekend crowds build fast from 9am to 4pm. Budget 45 minutes to an hour, longer if you wander into the park or up Mt. Maruyama afterward.
 faq:
   - q: How do I get to Hokkaido Jingu?
-    a: >-
-      Take the Tozai subway line to Maruyama Koen Station, then walk about 15
-      minutes uphill through Maruyama Park to the shrine's main torii gate.
+    a: Take the Tozai subway line to Maruyama Koen Station, then walk about 15 minutes uphill through Maruyama Park to the shrine's main torii gate.
   - q: What are the opening hours?
-    a: 'Hokkaido Jingu is open daily from 6am to 5pm, with no weekly closing day.'
+    a: Hokkaido Jingu opens every day. The hours are 6am to 5pm from April to October, 7am to 5pm in March and 7am to 4pm from November to February. Special hours apply around New Year.
   - q: When is it least crowded?
-    a: >-
-      Weekdays are calmest from 7am to 8am and from 4pm to 5pm, with a busier
-      stretch from 10am to noon. On weekends, go between 7am and 8am; crowds
-      build fast from 9am and stay heavy until around 4pm.
+    a: Weekdays are calmest from 7am to 8am and, from March to October, from 4pm to 5pm, with a busier stretch from 10am to noon. On weekends, go between 7am and 8am; crowds build fast from 9am and stay heavy until around 4pm.
   - q: How much time should I set aside?
-    a: >-
-      Plan on 45 minutes to an hour for the shrine grounds alone, or half a day
-      if you add a walk in Maruyama Park or the hike up Mt. Maruyama.
+    a: Plan on 45 minutes to an hour for the shrine grounds alone, or half a day if you add a walk in Maruyama Park or the hike up Mt. Maruyama.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry to the shrine grounds is free; you'll only spend money if you
-      buy an omamori charm or make an offering.
+    a: No, entry to the shrine grounds is free; you'll only spend money if you buy an omamori charm or make an offering.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-31'
 ---
 Walk through the first torii gate at Hokkaido Jingu and the city noise from Sapporo's grid streets drops away almost immediately. Tall Katsura and oak trees line the approach, planted when the shrine was founded in 1869 as Sapporo's guardian shrine for the newly settled island of Hokkaido. The gravel path bends twice before the main hall comes into view, a deliberate layout meant to slow your steps and clear your head before you arrive.
 
@@ -105,15 +91,15 @@ At the main hall, the routine is simple: toss a coin into the offertory box, bow
 
 ## Maruyama Park and the mountain behind it
 
-Hokkaido Jingu sits inside Maruyama Park, one of Sapporo's most-loved green spaces and a famous hanami spot when the cherry blossoms open in late April or early May. Wild squirrels and even the occasional Ezo red fox turn up along the park's quieter trails.
+Hokkaido Jingu sits beside Maruyama Park, one of Sapporo's most-loved green spaces and a famous hanami spot when the cherry blossoms open in late April or early May. Wild squirrels and even the occasional Ezo red fox turn up along the park's quieter trails.
 
-If you have energy left, the trailhead for Mt. Maruyama starts near the shrine and climbs roughly 60 to 90 minutes round trip to a summit with wide views over Sapporo. It's a steady, well-marked path rather than a technical hike, doable in ordinary walking shoes.
+If you have energy left, the trail up Mt. Maruyama starts near the shrine. Allow 60 to 90 minutes for the round trip to the summit, which has wide views over Sapporo. It's a steady, well-marked path rather than a technical hike, doable in ordinary walking shoes.
 
 ## When to go
 
-Hokkaido Jingu is open every day from 6am to 5pm, with no weekly closure. Given how popular it is, timing your visit matters more than at a quieter shrine.
+Hokkaido Jingu opens every day, and the hours follow the season: 6am to 5pm from April to October, 7am to 5pm in March and 7am to 4pm from November to February. Given how popular it is, timing your visit matters more than at a quieter shrine.
 
-On weekdays, 7am to 8am and 4pm to 5pm tend to stay relatively calm, while 10am to noon is the busiest stretch. Weekends are different: going early in the morning is your best bet for a quieter visit, since crowds tend to build up as the day goes on.
+On weekdays, 7am to 8am tends to stay relatively calm, and so does 4pm to 5pm from March to October, while 10am to noon is the busiest stretch. Weekends are different: going early in the morning is your best bet for a quieter visit, since crowds tend to build up as the day goes on.
 
 New Year's is the exception to all of this. Hatsumode, the first shrine visit of the year, draws enormous lines here in early January, and normal crowd patterns don't apply.
 

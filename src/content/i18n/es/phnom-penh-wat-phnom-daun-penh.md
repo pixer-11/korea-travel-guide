@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-wat-phnom-daun-penh
-srcHash: '4e495c3f236d'
+srcHash: 'd54d22dd7f59'
 title: 'Wat Phnom Daun Penh: Guía de viaje de Phnom Penh (4,4★)'
 description: 'Wat Phnom Daun Penh es el templo sobre la colina que da nombre a Phnom Penh, ubicado en un pequeño montículo en el extremo norte de la cuadrícula urbana junto al río. 4,4★ (9.667 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Wat Phnom Daun Penh es el templo sobre la colina que da nombre a Phnom Penh, ubicado en un pequeño montículo en el extremo norte de la cuadrícula urbana junto al río. Abre todos los días de 7:00 a 19:00, y el momento más tranquilo es entre las 7:00 y las 9:00, antes de que lleguen los grupos turísticos y los monos; conviene evitar el horario de 17:00 a 19:00 los fines de semana, cuando hay más afluencia. Conviene reservar entre 45 minutos y una hora, además de una pequeña tarifa de entrada para visitantes extranjeros.
@@ -34,11 +34,11 @@ El complejo es compacto pero está lleno de matices, y cada rincón tiene su pro
 - Vistas panorámicas sobre los tejados hacia la confluencia del Mekong y el Tonlé Sap
 - Los macacos residentes, que patrullan los terrenos y las escaleras; resultan divertidos, pero no dudan en arrebatar comida
 
-Al tratarse de la estructura religiosa más alta del centro de la ciudad, la propia subida ya merece la pena, incluso antes de contar los santuarios.
+Solo por las vistas ya merece la pena subir a la colina, incluso sin contar los santuarios.
 
 ## Cómo llegar
 
-Wat Phnom se encuentra en lo alto del bulevar Norodom, a un cómodo paseo de 15 a 20 minutos desde el Palacio Real o desde el paseo ribereño de Sisowath Quay. Los conductores de tuk-tuk y de moto-taxi lo conocen por su nombre —basta con decir "Wat Phnom"— y las tarifas desde la mayoría de los alojamientos del centro son cortas y económicas.
+Wat Phnom se encuentra en lo alto del bulevar Norodom, a un cómodo paseo de 15 a 20 minutos desde el Palacio Real o desde el paseo ribereño de Sisowath Quay. Basta con decirle "Wat Phnom" al conductor del tuk-tuk o de la moto-taxi. El trayecto desde la mayoría de los alojamientos del centro es corto y económico.
 
 También es una parada natural si se recorre a pie la orilla del río desde el Mercado Nocturno hacia el Barrio Francés, ya que queda casi a medio camino entre ambos.
 
@@ -46,7 +46,7 @@ También es una parada natural si se recorre a pie la orilla del río desde el M
 
 La colina permanece abierta todos los días de 7:00 a 19:00, y la luz cambia por completo la experiencia de la visita. Por la mañana temprano se pueden ver monjes con túnicas azafranadas haciendo sus rondas y a los vecinos encendiendo incienso antes de ir a trabajar; este suele ser el momento más tranquilo para la visita. Las tardes de fin de semana, en cambio, atraen autobuses turísticos y a paseantes vespertinos que llenan las escaleras y la plataforma de la cima, así que conviene planear la visita teniendo esto en cuenta.
 
-En la temporada de lluvias (de junio a octubre), los días nublados mantienen la piedra fresca bajo los pies; en la temporada seca (de noviembre a febrero), las vistas del río desde lo alto son más claras.
+En la temporada de lluvias, de mayo a octubre, los días nublados mantienen la piedra fresca bajo los pies. En la temporada seca, de noviembre a abril, las vistas del río desde lo alto son más claras.
 
 ## Cómo visitarlo como un local
 
@@ -56,7 +56,7 @@ Los locales suelen caminar en sentido horario alrededor de la estupa, siguiendo 
 
 Se trata de un lugar muy visitado, no de un rincón escondido y tranquilo, así que la clave está en elegir bien el momento, no en evitarlo. Llegar justo a la hora de apertura permite adelantarse tanto a las multitudes como al calor del mediodía. Conviene mantener las bolsas cerradas y la comida fuera de la vista cerca de los macacos, que ya saben que los turistas suelen llevar bocadillos.
 
-Si algún "guía" improvisado ofrece pájaros para liberar como amuleto de buena suerte, hay que tener claro que se trata de una transacción pagada, no de una bendición gratuita: conviene acordar el precio de antemano o simplemente declinar la oferta con cortesía.
+Si alguien que se presenta como "guía" ofrece pájaros para soltarlos y atraer la buena suerte, hay que pagar por ello. Conviene acordar el precio de antemano o declinar la oferta con cortesía.
 
 ## Lugares cercanos para combinar con la visita
 

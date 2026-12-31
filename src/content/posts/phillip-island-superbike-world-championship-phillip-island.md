@@ -31,7 +31,7 @@ faq:
   - q: How do I get to Phillip Island Grand Prix Circuit from Melbourne?
     a: Most fans drive, a trip of about 140 km and roughly two hours via the M1 Monash Freeway and the Bass Highway, then over the San Remo bridge. V/Line runs a train-and-coach connection from Melbourne to Cowes, and from there it's a short drive to the circuit on Back Beach Road.
   - q: What should I bring to the circuit?
-    a: The weather off Bass Strait changes fast, so regulars bring sunscreen and a hat as well as a windproof, waterproof layer. A chair or blanket helps on the grass banks, and ear protection is useful, particularly for children.
+    a: The weather off Bass Strait changes fast, so regulars bring sunscreen and a hat as well as a windproof, waterproof layer. A chair or blanket helps on the grass banks, and ear protection is useful, particularly for children. Anyone under 18 must be accompanied by a responsible adult at all times.
   - q: Where are the best places to watch?
     a: Popular spots are Doohan Corner at the end of Gardner Straight for starts, Honda Hairpin for braking and overtakes, and Lukey Heights for a wide view over the circuit. Many fans move between corners during the weekend.
   - q: What else is there to do on Phillip Island during race weekend?
@@ -42,6 +42,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Phillip Island Grand Prix Circuit
   url: https://www.phillipislandcircuit.com.au/latest-news/worldsbk/worldsbk-phillip-island-2027-tickets-on-sale-now/
+updatedDate: '2026-12-31'
 ---
 
 ## A season opener on the edge of Bass Strait
@@ -54,9 +55,9 @@ The round draws motorsport fans from across Australia and well beyond, including
 
 ## Getting to the island
 
-There is one road bridge onto Phillip Island. It crosses from San Remo to Newhaven, and every car, coach and motorbike heading to the circuit uses it. From Melbourne the usual route is the M1 Monash Freeway, then the South Gippsland and Bass Highways, about 140 km in all.
+There is one road bridge onto Phillip Island. It crosses from San Remo to Newhaven, and every car, coach and motorbike arriving by road from the mainland uses it. From Melbourne the usual route is the M1 Monash Freeway, then the South Gippsland and Bass Highways, about 140 km in all.
 
-The circuit is on Back Beach Road, a short drive from Cowes, the island's main town. A huge share of spectators ride in on their own motorcycles, so expect the highway on race morning to be thick with bikes. Without a car, V/Line runs a train-and-coach connection from Melbourne to Cowes, and the last stretch to the track is a taxi or a long walk.
+The circuit is on Back Beach Road, a short drive from Cowes, the island's main town. A huge share of spectators ride in on their own motorcycles, so expect the highway on race morning to be thick with bikes. If you are travelling without a car, take the V/Line train-and-coach connection from Melbourne to Cowes, then take a taxi or make the long walk to the track.
 
 Race-day traffic backs up toward the bridge in the evening. Many fans either leave during the final support race or stay put until the queue clears.
 
@@ -89,9 +90,9 @@ The wind also matters to the racing. Riders deal with gusts on the fast sections
 
 The weekend has a clear rhythm. Friday is usually practice, when the stands are quieter and the walk between corners is easiest. Saturday and Sunday carry the main business: in the championship's current format, qualifying (Superpole) sets the grid, and the points races are split across the two days. Support classes such as WorldSSP fill the gaps.
 
-The organiser publishes the full timetable, ticket types and venue maps on its official site. Exact session times and race distances belong there, not in a guide.
+The organiser publishes the full timetable, ticket types and venue maps on its official site. To re-enter on the same day, you must show a stamp and a valid ticket for that day. Exact session times and race distances are on the organiser's site.
 
-Fans who come for all three days often camp. Campgrounds and caravan parks around the island and in San Remo fill with racing crowds, and many set up near the circuit so they can walk in. Day visitors from Melbourne usually aim to be over the bridge well before the first session, because the morning queue builds steadily.
+Fans who come for all three days often camp. At the circuit, campers must show their wristband every time they enter the campground. Campgrounds and caravan parks around the island and in San Remo fill with racing crowds, and many fans camp near the circuit so they can walk in. Day visitors from Melbourne usually aim to be over the bridge well before the first session, because the morning queue builds steadily.
 
 At the circuit, payment is mostly by card or phone, in line with the rest of Australia. Tipping is not expected at food stalls. Most people bring water bottles and snacks for the long hours on the banks. The paddock and fan areas reward wandering, and many spectators spend part of a quieter session browsing team merchandise or the bike displays rather than watching every lap.
 

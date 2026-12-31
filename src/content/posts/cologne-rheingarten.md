@@ -1,6 +1,6 @@
 ---
 title: "Rheingarten: Cologne Travel Guide (4.5★)"
-description: Rheingarten is the strip of riverside parkland on the Rheinpromenade in Cologne's Altstadt, running along the Rhine between the Hohenzollern Bridge and the old-town quarter below Groß St. Martin. 4.5★ (8,242 reviews). What visitors say, hours, and tips.
+description: Rheingarten is the strip of riverside parkland on the Rheinpromenade in Cologne's Altstadt, running along the Rhine between the Hohenzollern Bridge and the Deutzer Bridge. 4.5★ (8,242 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Cologne"
 category: "attraction"
@@ -69,25 +69,26 @@ place:
 tags:
   - "cologne"
   - "park"
-quickAnswer: "Rheingarten is the strip of riverside parkland on the Rheinpromenade in Cologne's Altstadt, running along the Rhine between the Hohenzollern Bridge and the old-town quarter below Groß St. Martin. It's open 24 hours, free to walk, and calmest between 7am and 10am on weekdays (7am to 9am at weekends). Try not to arrive between 11am and 11pm on a weekend if you want space on the lawns."
+quickAnswer: Rheingarten is the strip of riverside parkland on the Rheinpromenade in Cologne's Altstadt, running along the Rhine between the Hohenzollern Bridge and the Deutzer Bridge. It's open 24 hours, free to walk, and calmest between 7am and 10am on weekdays (7am to 9am at weekends). Try not to arrive between 11am and 11pm on a weekend if you want space on the lawns.
 faq:
-  - q: "When is the quietest time to visit Rheingarten?"
-    a: "Early morning. It's calmest from 7am to 10am on weekdays and 7am to 9am at weekends. The busiest stretch is 11am to 11pm on weekends, so avoid that window if you want space on the lawns."
-  - q: "How do I get to Rheingarten from Cologne's main station?"
-    a: "From Köln Hauptbahnhof, exit on the cathedral side and walk past the Dom towards Museum Ludwig, then down to the river. It's roughly five to ten minutes on foot. From the south, take the U-Bahn to Heumarkt (lines 1, 7 and 9) and walk east to the Rhine."
-  - q: "Is Rheingarten open at night?"
-    a: "Yes. It's a public riverside park, open 24 hours every day with no gate or ticket. Evenings are popular for views of the lit-up Hohenzollern Bridge and the Deutz bank."
-  - q: "How long should I spend at Rheingarten?"
-    a: "Walking the length takes 20 to 30 minutes. Allow about an hour if you want to sit and watch the river traffic. Most visitors combine it with the cathedral, Groß St. Martin and a walk across the Hohenzollern Bridge."
-  - q: "Can I cycle through Rheingarten?"
-    a: "Yes. The promenade has walking and cycling paths, and it's part of the riverbank route used by the Rhine cycle path. Watch for pedestrians, especially at busy weekend times."
+  - q: When is the quietest time to visit Rheingarten?
+    a: Early morning. It's calmest from 7am to 10am on weekdays and 7am to 9am at weekends. The busiest stretch is 11am to 11pm on weekends, so avoid that window if you want space on the lawns.
+  - q: How do I get to Rheingarten from Cologne's main station?
+    a: From Köln Hauptbahnhof, exit on the cathedral side and walk past the Dom towards Museum Ludwig, then down to the river. It's roughly five to ten minutes on foot. From the south, take the U-Bahn to Heumarkt (lines 1, 7 and 9) and walk east to the Rhine.
+  - q: Is Rheingarten open at night?
+    a: Yes. It's a public riverside park, open 24 hours every day with no gate or ticket. Evenings are popular for views of the lit-up Hohenzollern Bridge and the Deutz bank.
+  - q: How long should I spend at Rheingarten?
+    a: Walking the length takes 20 to 30 minutes. Allow about an hour if you want to sit and watch the river traffic. Most visitors combine it with the cathedral, Groß St. Martin and a walk across the Hohenzollern Bridge.
+  - q: Can I cycle through Rheingarten?
+    a: Yes. The promenade is a pedestrian zone where cycling is permitted, and it's part of the riverbank route used by the Rhine cycle path. Watch for pedestrians, especially at busy weekend times.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Where the city meets the water
 
-You walk down from the cathedral and Cologne opens out onto lawns, trees and the brown, fast-moving Rhine. Rheingarten is the green strip along the Altstadt bank. It has paths for walking and cycling, grass for sitting, and a long view of barges heading upstream past the Deutz side.
+You walk down from the cathedral and Cologne opens out onto lawns, trees and the brown, fast-moving Rhine. Rheingarten is the green strip along the Altstadt bank. It has a pedestrian promenade shared with cyclists, grass for sitting, and a long view of barges heading upstream past the Deutz side.
 
 It exists because of a road. Traffic on the riverbank was moved into the Rheinufertunnel in the early 1980s, which gave the old town its river back. The promenade on top is now one of the most-visited open spaces in the city. Expect company, not solitude.
 
@@ -114,7 +115,7 @@ There's no gate, no ticket and no closing time. The park is open around the cloc
 
 ## Sharing the riverbank like the Kölner do
 
-The paths carry walkers, joggers and cyclists at the same time. Bikes come through quickly, so keep to the walking side and look before you step out to photograph the bridge. Groups that spread across the full width are the ones that get rung at.
+The paths carry walkers, joggers and cyclists at the same time. Bikes come through quickly, so look before you step out to photograph the bridge. Groups that spread across the full width are the ones that get rung at.
 
 Drinking outdoors is legal in Germany, and a bottle of Kölsch on the grass is a normal evening here. A few habits help:
 

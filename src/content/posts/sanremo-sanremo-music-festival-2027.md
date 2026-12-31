@@ -28,10 +28,10 @@ gallery: []
 tags:
   - sanremo
   - event
-quickAnswer: The Sanremo Music Festival 2027 dates are February 16-20, 2027, at Teatro Ariston in Sanremo, on Italy's Ligurian Riviera, and RAI is the organiser. The winner of the final night on February 20 is selected to represent Italy at the Eurovision Song Contest 2027. Seats inside the Ariston are scarce, so most visitors spend the week on Via Matteotti outside and watch the broadcast on Rai 1.
+quickAnswer: The Sanremo Music Festival 2027 dates are February 16-20, 2027, at Teatro Ariston in Sanremo, on Italy's Ligurian Riviera, and RAI is the organiser. The winner of the fourth evening on February 19 represents Italy at the Eurovision Song Contest 2027. The February 20 final decides the overall Sanremo winner. Seats inside the Ariston are scarce, so most visitors spend the week on Via Matteotti outside and watch the broadcast on Rai 1.
 faq:
   - q: When is the Sanremo Music Festival 2027?
-    a: The dates are February 16-20, 2027, and the final is on February 20. The winner of the final is selected to represent Italy at the Eurovision Song Contest 2027.
+    a: The dates are February 16-20, 2027, and the final is on February 20. The winner of the fourth evening on February 19 is selected to represent Italy at the Eurovision Song Contest 2027.
   - q: Where is the festival held?
     a: All five evenings are at Teatro Ariston on Via Matteotti, Sanremo's main pedestrian street. It is about a 15-minute walk from Sanremo railway station.
   - q: How do people without tickets follow the festival?
@@ -42,14 +42,16 @@ faq:
     a: Rooms near the Ariston fill quickly, so many visitors stay in nearby coastal towns and come in each day by train from Bordighera or Imperia or by bus from Ospedaletti.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
+eventOffers:
+  url: https://sanremo2027rai.vivaticket.it
 ---
 
 ## Five nights in a cinema on Via Matteotti
 
 The festival is smaller than it looks on television. Teatro Ariston is a working cinema and theatre on Via Matteotti, Sanremo's pedestrian shopping street. It is not a stadium. The marquee sits between clothes shops and cafés, and the street outside fills with fans, broadcast vans and photographers.
 
-The dates for the 2027 edition are February 16-20, and the venue for all five evenings is Teatro Ariston. RAI is the organiser and broadcasts every evening live on Rai 1. The schedule lists the final on February 20, when the winner is selected to represent Italy at the Eurovision Song Contest 2027.
+The dates for the 2027 edition are February 16-20, and the venue for all five evenings is Teatro Ariston. RAI is the organiser and broadcasts every evening live on Rai 1. The winner of the fourth evening on Friday, February 19 represents Italy at the Eurovision Song Contest 2027. The final on Saturday, February 20 decides the overall Sanremo winner.
 
 ## Teatro Ariston and getting into town
 
@@ -62,7 +64,7 @@ Getting there:
 
 ## Tickets and the broadcast
 
-RAI is the organiser, and the theatre's capacity is small for a national event. That makes seats for the evenings, and the final above all, some of the hardest tickets in Italian music to get. Sales of tickets and evening passes are handled through the Ariston's own channels, and that is also where prices are published.
+RAI is the organiser, and the theatre's capacity is small for a national event. That makes seats for the evenings, and the final above all, some of the hardest tickets in Italian music to get. Ticket registration is exclusively through sanremo2027rai.vivaticket.it, with a deadline of noon on January 7, 2027. Entry is with a named ticket, on paper or on a phone, plus the valid identity card or passport given at registration.
 
 If you don't have a seat, the broadcast is how most of Italy follows the festival. Bars across town put Rai 1 on screens each evening, and the shows usually run well past midnight. The final night is the longest.
 
