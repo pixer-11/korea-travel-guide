@@ -68,13 +68,13 @@ faq:
       easily into one riverside walking route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2027-01-01'
 ---
 The hill looks exactly like its name promises, which is rarer than you'd think with these things. A karst outcrop rises from the riverbank and curves down into the water in one long grey-white sweep, and where the trunk would dip to drink, the rock has hollowed itself into a genuine arch you can see straight through, called Water-Moon Cave locally because the reflection under a full moon supposedly forms a perfect circle.
 
 ## Where it stands in the city
 
-Elephant Trunk Hill sits in Xiangshan District, at the point where the Taohua River flows into the Li River, close enough to central Guilin that it functions almost like a city park. It's one of the most photographed natural formations in Guangxi, printed on the back of the 20 yuan banknote, but the hill itself rarely feels overrun.
+Elephant Trunk Hill sits in Xiangshan District, at the point where the Taohua River flows into the Li River, close enough to central Guilin that it functions almost like a city park. It's one of the most photographed natural formations in Guangxi, and a symbol of the city, but the hill itself rarely feels overrun.
 
 Most visitors arrive from downtown hotels near Zhongshan Road or the Li River waterfront, a five to ten minute taxi ride or a longer walk along the river path. Bike-share is a genuine option here since the terrain is flat riverside road the whole way.
 
@@ -105,4 +105,4 @@ Locals and regular visitors treat the far riverbank, away from the main entrance
 
 Elephant Trunk Hill pairs naturally with a stroll along the Li River waterfront paths, and Fubo Hill and Diecai Hill are both close enough to combine into one riverside afternoon if you're not doing the full Li River cruise to Yangshuo.
 
-Because the hill sits almost in the city center, it also works as a bookend: a quick sunrise visit before a fuller day trip out to Yangshuo, or a wind-down walk after dinner when the pagoda and arch are lit and the crowds have mostly gone home. Confirm current opening hours and ticket prices before you go, since both are adjusted seasonally.
+Because the hill sits almost in the city center, it also works as a bookend: a quick sunrise visit before a fuller day trip out to Yangshuo, or a wind-down walk after dinner when the pagoda and arch are lit and the crowds have mostly gone home. Entry is free. Check the opening hours before you go, and whether you need to reserve a slot with your ID.

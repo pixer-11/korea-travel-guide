@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: cannes-la-malmaison
-srcHash: '06ee416eba7f'
+srcHash: '0f3f058043fd'
 title: 'La Malmaison: guía de viaje de Cannes (4,3★)'
-description: 'La Malmaison, en La Croisette de Cannes, es una pequeña galería de arte municipal instalada en un antiguo hotel de la Belle Époque, abierta de martes a domingo (cerrada los lunes) con un descanso al mediodía de 13:00 a 14:00. 4,3★ (505 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Malmaison, en La Croisette de Cannes, es una pequeña galería de arte municipal instalada en un antiguo hotel de la Belle Époque, abierta de martes a domingo (cerrada los lunes) con un descanso al mediodía de 13:00 a 14:00. Es una parada tranquila y con aire acondicionado dedicada a una exposición individual temporal, no a una colección permanente, y la mayoría de las visitas duran entre 45 minutos y una hora. Conviene ir un día laborable por la mañana, justo después de la apertura a las 10:00, si se quiere disfrutar de las salas casi vacías.
+description: 'La Malmaison, en La Croisette de Cannes, es un centro de arte municipal instalado en una villa que en su día estuvo vinculada al Grand Hôtel, abierto a diario de julio a septiembre y cerrado los lunes el resto del año. 4,3★ (505 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Malmaison, en La Croisette de Cannes, es un centro de arte municipal instalado en una villa que en su día estuvo vinculada al Grand Hôtel, abierto a diario de julio a septiembre y cerrado los lunes el resto del año. Es una parada tranquila y con aire acondicionado dedicada a una exposición individual temporal, no a una colección permanente, y la mayoría de las visitas duran entre 45 minutos y una hora. Conviene ir un día laborable por la mañana, justo después de la apertura a las 10:00, si se quiere disfrutar de las salas casi vacías.
 faq:
   - q: ¿Cuál es el horario de apertura de La Malmaison?
-    a: De martes a domingo, de 10:00 a 13:00 y de 14:00 a 18:00, con la galería cerrada todo el día los lunes y de nuevo durante esa hora de descanso al mediodía.
+    a: De octubre a junio, de martes a domingo, de 10:00 a 13:00 y de 14:00 a 18:00, y cierra los lunes. De julio a septiembre abre todos los días de 10:00 a 19:00. El último acceso es 30 minutos antes del cierre, y permanece cerrada mientras se montan o desmontan las exposiciones.
   - q: ¿La Malmaison es un museo permanente o un espacio de exposiciones temporales?
     a: Alberga una única exposición individual rotativa a la vez, normalmente de un artista del siglo XX o XXI, en lugar de una colección permanente fija, así que lo que se puede ver cambia cada pocos meses.
   - q: ¿Cuánto tiempo debería reservar para la visita?
-    a: La mayoría de las visitas duran entre 45 minutos y una hora, dado el tamaño modesto de las antiguas habitaciones de hotel que ocupa.
+    a: La mayoría de las visitas duran entre 45 minutos y una hora, dado el tamaño modesto de las antiguas estancias de la villa que ocupa.
   - q: ¿Dónde está exactamente y cómo se llega?
     a: Está en el número 47 del Boulevard de la Croisette, a 20-25 minutos a pie en línea recta desde la estación de tren de Cannes-Ville, o se puede llegar en taxi; el aparcamiento cercano es limitado, siendo el aparcamiento del Palais des Festivals la opción más fiable.
   - q: ¿Hay mucha afluencia en comparación con otras atracciones de Cannes?
     a: No, se mantiene bastante al margen del bullicio de La Croisette exterior, así que incluso en temporada alta rara vez hay mucha gente, aunque esto podría variar según la exposición que esté en cartel.
 ---
 
-La Malmaison se encuentra a mitad de La Croisette, entre los hoteles frente al mar y los clubes de playa, en un edificio que antiguamente fue un anexo hotelero real antes de que el ayuntamiento lo convirtiera en espacio dedicado al arte. Esa historia se percibe en la propia estructura del lugar: techos altos, ventanas con contraventanas que dan al Mediterráneo y salas que claramente se construyeron para huéspedes y no para exposiciones, lo que otorga a las muestras una escala curiosamente doméstica.
+La Malmaison se encuentra a mitad de La Croisette, entre los hoteles frente al mar y los clubes de playa, en una villa que en su día estuvo vinculada al Grand Hôtel y que el ayuntamiento compró más tarde. Esa historia se percibe en la propia estructura del lugar: techos altos, ventanas con contraventanas que dan al Mediterráneo y salas que claramente se construyeron para vivir en ellas y no como salas de exposición, lo que otorga a las muestras una escala curiosamente doméstica.
 
 Aquí no hay colección permanente. La Malmaison existe para albergar una única exposición individual a la vez, normalmente de un pintor, fotógrafo o escultor de los siglos XX o XXI, que rota cada pocos meses. Por eso, antes de ir, lo más útil no es comprobar la dirección, sino averiguar qué artista se expone en ese momento, ya que toda la visita gira en torno a esa única figura.
 
@@ -26,17 +26,17 @@ Aquí no hay colección permanente. La Malmaison existe para albergar una única
 
 Antes incluso de fijarse en las obras, conviene reparar en el espacio. Las salas son modestas y se suceden una tras otra, de modo que recorrerlas se parece más a atravesar un apartamento que un museo, con suelos de parqué o baldosa y ventanas que todavía dejan entrar la luz de la costa en lugar de una iluminación de galería completamente artificial.
 
-Esto favorece más a unas muestras que a otras. Un pintor con lienzos de gran formato y trazo audaz puede sentirse encajonado en este espacio; en cambio, un fotógrafo o un escultor que trabaje con piezas más pequeñas suele encontrar en la intimidad de las antiguas habitaciones del hotel el marco ideal. En cualquier caso, hay que contar con unos 45 minutos de visita más que con una tarde entera.
+Esto favorece más a unas muestras que a otras. Un pintor con lienzos de gran formato y trazo audaz puede sentirse encajonado en este espacio; en cambio, un fotógrafo o un escultor que trabaje con piezas más pequeñas suele encontrar en la intimidad de las antiguas estancias de la villa el marco ideal. En cualquier caso, hay que contar con unos 45 minutos de visita más que con una tarde entera.
 
 ## Horarios de apertura y el cierre del mediodía
 
-La Malmaison mantiene un horario partido todos los días que abre: de 10:00 a 13:00 y de 14:00 a 18:00, de martes a domingo. Los lunes permanece cerrada todo el día.
+De octubre a junio, La Malmaison mantiene un horario partido: de 10:00 a 13:00 y de 14:00 a 18:00, de martes a domingo, y los lunes permanece cerrada todo el día. De julio a septiembre abre todos los días de 10:00 a 19:00.
 
-El cierre de una hora al mediodía suele sorprender a más de uno, sobre todo a quienes están acostumbrados a que los museos franceses permanezcan abiertos durante la hora de comer. Quien llegue a las 13:15 esperando entrar directamente se encontrará esperando en La Croisette.
+El cierre de una hora al mediodía fuera del verano suele sorprender a más de uno, sobre todo a quienes están acostumbrados a que los museos franceses permanezcan abiertos durante la hora de comer. Quien llegue a las 13:15 esperando entrar directamente se encontrará esperando en La Croisette.
 
-- Abierto: de martes a domingo, de 10:00 a 13:00 y de 14:00 a 18:00
-- Cerrado: todo el día los lunes, y también entre las 13:00 y las 14:00 los días de apertura
-- Recomendación: llegar antes de las 10:00 o acudir después de las 14:00, evitando el intervalo intermedio
+- Abierto: de octubre a junio, de martes a domingo, de 10:00 a 13:00 y de 14:00 a 18:00; de julio a septiembre, a diario de 10:00 a 19:00
+- Cerrado de octubre a junio: todo el día los lunes, y entre las 13:00 y las 14:00 los días de apertura
+- Recomendación fuera del verano: llegar antes de las 10:00 o acudir después de las 14:00, evitando el intervalo intermedio
 
 Los horarios de las galerías municipales francesas suelen variar con los cambios de exposición y los días festivos, así que conviene comprobar la muestra vigente y el horario actual antes de acercarse, especialmente si la visita coincide con la semana del Festival de Cine de Cannes, cuando todo el bulevar funciona con un ritmo distinto.
 
@@ -58,10 +58,10 @@ Ese perfil discreto podría cambiar si llega una retrospectiva de mayor renombre
 
 Aquí no hay complicaciones con las entradas: normalmente se paga una única tarifa de acceso en la puerta, a veces con descuento para estudiantes o personas mayores, aunque el precio exacto varía con cada nueva exposición y conviene confirmarlo el mismo día. Se aceptan tanto tarjetas como efectivo, como en la mayoría de los espacios municipales de Cannes, así que no debería haber sorpresas.
 
-Las exposiciones suelen organizarse sala por sala siguiendo un orden sugerido, pero al ser un espacio pequeño resulta imposible perderse. La mayoría de los visitantes recorre el conjunto de un tirón y luego regresa sobre alguna pieza que les llamó especialmente la atención. Los textos de pared suelen estar en francés e inglés, lo cual ayuda cuando la muestra tiene un carácter más conceptual.
+Las exposiciones suelen organizarse sala por sala siguiendo un orden sugerido, pero al ser un espacio pequeño resulta imposible perderse. La mayoría de los visitantes recorre el conjunto de un tirón y luego regresa sobre alguna pieza que les llamó especialmente la atención. Los textos de pared suelen estar en francés e inglés, lo cual ayuda cuando la muestra tiene un carácter más conceptual. No se admiten equipajes voluminosos ni cochecitos de bebé.
 
 ## Cómo combinarla con el resto del bulevar
 
 Como la visita en sí es breve, La Malmaison funciona mejor integrada en un paseo más largo por La Croisette que como destino único. Se puede combinar con el cercano Palais des Festivals, con la playa a pocos pasos al otro lado de la calle, o con alguna de las callejuelas que se adentran hacia el casco antiguo (Le Suquet) para comer después.
 
-Para quienes quieran completar el recorrido por los espacios de arte de la Costa Azul, se puede combinar en el mismo día con el Musée de la Castre, en Le Suquet, que ofrece el contraste de una colección histórica permanente frente a las exposiciones contemporáneas rotativas de La Malmaison.
+Para quienes quieran completar el recorrido por los espacios de arte de la Costa Azul, se puede combinar en el mismo día con el Musée des explorations du monde (antes Musée de la Castre), en Le Suquet, que ofrece el contraste de una colección histórica permanente frente a las exposiciones contemporáneas rotativas de La Malmaison.

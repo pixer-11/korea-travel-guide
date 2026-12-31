@@ -58,14 +58,14 @@ faq:
   - q: What's the best time of day to visit?
     a: Arrive in late afternoon so you can explore while it's light out, then stay through dusk for the water-and-light show at the lake, which is the park's signature feature.
   - q: How do I get to Tang Paradise from central Xi'an?
-    a: Take Metro Line 3 toward the Big Wild Goose Pagoda area and continue by taxi or on foot (about 15-20 minutes walking), or take a taxi/ride-share directly using the Chinese name 大唐芙蓉园 (Dà Táng Fúróng Yuán).
+    a: Take Metro Line 4 to Datang Furongyuan station, about 5 minutes' walk from the park, or take a taxi/ride-share directly using the Chinese name 大唐芙蓉园 (Dà Táng Fúróng Yuán).
   - q: Is Tang Paradise crowded like the Terracotta Army?
     a: No, it's noticeably calmer than Xi'an's headline sites, especially on weekdays, making it a relaxed contrast if you've just come from a busier attraction.
   - q: What else is nearby?
-    a: The Big Wild Goose Pagoda and the Shaanxi History Museum are both a short taxi or walk away, making it easy to combine all three in one day in the Yanta District.
+    a: The Big Wild Goose Pagoda and the Shaanxi History Museum are both a short taxi or walk away, making it easy to combine all three in one day in the Yanta District. The museum closes on Mondays from mid-November to mid-March (except national holidays), opens daily the rest of the year, and needs a real-name booking in advance through its WeChat account.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2027-01-01'
 ---
 
 You come off the crowded plaza at the Big Wild Goose Pagoda expecting more of the same souvenir-stall crush, and instead find yourself at a lakeside gate with upturned eaves and vermillion columns, the noise dropping away almost immediately. That's the first surprise of Tang Paradise: for a 165-acre theme park built around China's most romanticized dynasty, it feels remarkably uncrowded, even on a clear afternoon in high season.
@@ -78,7 +78,7 @@ If you've already done the Terracotta Warriors and the City Wall, this is where 
 
 ## Getting there
 
-The park sits at 99 Fu Rong Xi Lu in Yanta District, in the same southeastern cultural corridor as the Big Wild Goose Pagoda and the Shaanxi History Museum. Metro Line 3 (Dayanta / Big Wild Goose Pagoda station area) gets you within a short taxi or e-bike ride; many visitors simply walk over from the Pagoda after lunch, since it's roughly 15-20 minutes on foot.
+The park sits at 99 Fu Rong Xi Lu in Yanta District, in the same southeastern cultural corridor as the Big Wild Goose Pagoda and the Shaanxi History Museum. Metro Line 4 has its own stop for the park, Datang Furongyuan station, about 5 minutes' walk away; many visitors simply walk over from the Pagoda after lunch, since it's roughly 15-20 minutes on foot.
 
 Taxis and ride-hailing apps know it as "大唐芙蓉园" (Dà Táng Fúróng Yuán), have that written down, since not every driver responds to the English name.
 
@@ -86,7 +86,7 @@ Taxis and ride-hailing apps know it as "大唐芙蓉园" (Dà Táng Fúróng Yu�
 
 Inside, the layout rewards slow wandering rather than a checklist. The Purple Cloud Pavilion (紫云楼) anchors the lake's northern edge and is the tallest structure in the park, climb it for a full view over the water and rooftops. Elsewhere you'll find a Tang-style opera house, a poetry-themed garden dedicated to Tang literary figures, and recreated imperial bathing quarters referencing Emperor Xuanzong and Yang Guifei, whose romance is one of the era's best-known stories.
 
-Costumed performers stage short cultural shows throughout the day. Look for schedules posted near the main pavilions rather than assuming a fixed time. After dark, the water screen and light show at the lake becomes the park's centerpiece, projecting onto a curtain of falling water with the illuminated pavilions as backdrop. This is the reason many visitors deliberately time their visit for dusk rather than midday.
+Costumed performers stage short cultural shows throughout the day. Look for schedules posted near the main pavilions rather than assuming a fixed time. After dark, the water screen and light show at the lake becomes the park's centerpiece, projecting onto a curtain of falling water with the illuminated pavilions as backdrop. This is the reason many visitors deliberately time their visit for dusk rather than midday. The big water-dance and light show, Datang Zhuimeng, is watched from a boat and needs a separate ticket.
 
 ## When to go
 

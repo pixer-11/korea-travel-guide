@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-chatuchak-weekend-market
-srcHash: '50b8d2b15303'
+srcHash: '2a8dde50cb98'
 title: 'Mercado de Chatuchak: guía de viaje de Bangkok'
 description: El mercado de fin de semana de Chatuchak (conocido localmente como "JJ Market") se extiende por 27 secciones y más de 15.000 puestos en el norte de Bangkok, y abre principalmente los sábados y domingos.
 quickAnswer: El mercado de fin de semana de Chatuchak (conocido localmente como "JJ Market") se extiende por 27 secciones y más de 15.000 puestos en el norte de Bangkok, y abre principalmente los sábados y domingos, aproximadamente de 9am a 6pm. Toma el MRT hasta la estación Kamphaeng Phet (la salida 1 lleva directo al mercado) o la estación Chatuchak Park, o toma el BTS hasta la estación Mo Chit. Consigue un mapa impreso de las secciones en un quiosco de información y reserva al menos 3–4 horas para explorar el mercado con cierta profundidad.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al mercado de fin de semana de Chatuchak en transporte público?
     a: Toma el MRT hasta la estación Kamphaeng Phet y usa la Salida 1, que da directamente al mercado. También puedes tomar el BTS hasta la estación Mo Chit, que te deja a poca distancia caminando a través de Chatuchak Park.
   - q: ¿Qué días y horarios abre el mercado?
-    a: El mercado principal funciona sábado y domingo, aproximadamente de 9am a 6pm, aunque muchos puestos abren más cerca de las 10am. Hay una sesión mayorista más pequeña, enfocada en plantas, los miércoles y jueves.
+    a: El mercado principal funciona sábado y domingo, aproximadamente de 9am a 6pm, aunque muchos puestos abren más cerca de las 10am. Los miércoles y jueves, de 7:00 a 18:00, abre solo la sección de plantas, y los viernes, de 18:00 a medianoche, el mercado es mayorista.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Reserva al menos 3–4 horas para un primer recorrido decente, o medio día si quieres explorar varias secciones y comer con calma. Con más de 15.000 puestos repartidos en 27 secciones, la mayoría de los visitantes no logra verlo todo en una sola visita.
   - q: ¿Puedo pagar con tarjeta o necesito efectivo?

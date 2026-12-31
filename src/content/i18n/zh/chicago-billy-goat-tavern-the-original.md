@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chicago-billy-goat-tavern-the-original
-srcHash: '4899282a935a'
+srcHash: '55b81cf16070'
 title: 比利山羊酒馆（原始店）：芝加哥美食指南
 description: 工作日早上7点到10点之间，趁烤炉刚刚升温、地下名店里人还不多的时候，去密歇根大道下方的比利山羊酒馆原始店尝尝鲜吧。4.5星（6,327条评价）。看看游客怎么说，营业时间与实用贴士都在这里。
 quickAnswer: 工作日早上7点到10点之间，趁烤炉刚刚升温、地下名店里人还不多的时候，去密歇根大道下方的比利山羊酒馆原始店转转。点一个（或两个）“芝士堡”，配一袋薯片和一杯可乐——现金、刷卡都行，虽然这里更习惯用现金，但绝不是只收现金。整趟下来花的钱比在环路（The Loop）其他地方坐下来吃顿午饭要少得多。预留30到45分钟就够了：这是个站着吃的柜台小店，不是能悠闲坐下慢慢吃的地方。
@@ -9,7 +9,7 @@ faq:
   - q: 什么时候去人最少？
     a: 根据通常的客流情况，工作日早上7点到10点是人最少的时段。周末几乎全天都很热闹，中午12点到晚上10点是人最多的高峰期。
   - q: 怎么去比利山羊酒馆原始店？
-    a: 它位于北密歇根大道（North Michigan Avenue）下层，靠近瑞格利大厦（Wrigley Building）和密歇根大道桥（Michigan Avenue Bridge）——留意标有“Lower Michigan Avenue”字样的楼梯口。从CTA的Grand红线站或Chicago棕线/紫线站步行过来，都大约需要10到12分钟。
+    a: 它位于北密歇根大道（North Michigan Avenue）下层，靠近瑞格利大厦（Wrigley Building）和密歇根大道桥（Michigan Avenue Bridge）——留意标有“Lower Michigan Avenue”字样的楼梯口。从CTA的Grand红线站步行过来很近。
   - q: 应该点什么？
     a: 经典点法是双层芝士堡（“cheezborger”），配一份薯片和一杯汽水。菜单上没有薯条，只有薯片。
   - q: 消费多少？怎么付款？
@@ -28,7 +28,7 @@ faq:
 
 ## 交通指南
 
-地下层入口位于北密歇根大道下方，靠近瑞格利大厦（Wrigley Building）和论坛报大楼（Tribune Tower），距密歇根大道桥（Michigan Avenue Bridge）不远。如果搭乘芝加哥公交系统（CTA），从Grand红线站或Chicago棕线/紫线站步行过来都要10到12分钟；不过有几条密歇根大道的公交线路停靠得更近。留意标着“Lower Michigan Avenue”的楼梯口——入口不止一处，第一次来的人常常要绕楼一圈，才能找到正确的那道楼梯下去。
+地下层入口位于北密歇根大道下方，靠近瑞格利大厦（Wrigley Building）和论坛报大楼（Tribune Tower），距密歇根大道桥（Michigan Avenue Bridge）不远。如果搭乘芝加哥公交系统（CTA），从Grand红线站步行过来很近；不过有几条密歇根大道的公交线路停靠得更近。留意标着“Lower Michigan Avenue”的楼梯口——入口不止一处，第一次来的人常常要绕楼一圈，才能找到正确的那道楼梯下去。
 
 ## 吃什么
 

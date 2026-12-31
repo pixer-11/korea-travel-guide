@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bath-museum-of-bath-at-work
-srcHash: 'ad4a2ae79e68'
+srcHash: '14e3e029b233'
 title: 'Museo del Trabajo de Bath: guía de viaje (4.6★)'
 description: 'En Julian Road, en la parte alta de Bath y a pocos minutos a pie al norte del Royal Crescent y del Circus, el Museo del Trabajo de Bath ocupa una antigua cancha de tenis real construida en 1777. Valoración de 4.6★ (242 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Julian Road, en la parte alta de Bath y a pocos minutos a pie al norte del Royal Crescent y del Circus, el Museo del Trabajo de Bath (Museum of Bath at Work) ocupa una antigua cancha de tenis real construida en 1777. En su interior se conservan una fábrica victoriana de refrescos reconstruida, el taller de un ebanista y un automóvil fabricado en la propia ciudad. De abril a octubre abre todos los días de 10:30am a 5pm, y en noviembre, febrero y marzo solo los fines de semana. Calcule unos 90 minutos de visita.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué se ve exactamente en su interior?
     a: El edificio es una cancha de tenis real de 1777. Dentro se han vuelto a montar las instalaciones de J.B. Bowler, ingeniero y fabricante victoriano de aguas minerales. Completan la visita el taller de un ebanista, un automóvil fabricado en Bath por Horstmann y una exposición sobre la extracción de la piedra de Bath.
   - q: ¿Qué más hay cerca?
-    a: El Royal Crescent, el Circus, los Assembly Rooms, el Royal Victoria Park y el Museo de Arquitectura de Bath quedan a un paseo corto. Por eso resulta muy fácil combinar la visita con media jornada por la parte alta de la ciudad.
+    a: El Royal Crescent, el Circus y el Royal Victoria Park quedan a un paseo corto. Por eso resulta muy fácil combinar la visita con media jornada por la parte alta de la ciudad. También están cerca los Assembly Rooms (cerrados por reformas, con reapertura prevista en 2027) y el Museo de Arquitectura de Bath (cerrado hasta nuevo aviso, según su web).
 ---
 
 ## Una cancha de tenis georgiana llena de tornos
@@ -71,8 +71,8 @@ El museo corona el tramo más célebre de la arquitectura georgiana de Bath, de 
 
 - **El Royal Crescent** y el césped que se extiende ante él, a un breve paseo hacia el oeste.
 - **El Circus**, el anillo de casas adosadas situado a pocos minutos hacia el sur.
-- **Los Assembly Rooms**, en Bennett Street, donde la alta sociedad georgiana celebraba sus bailes.
+- **Los Assembly Rooms**, en Bennett Street, donde la alta sociedad georgiana celebraba sus bailes. Están cerrados por reformas, con reapertura prevista en 2027.
 - **El Royal Victoria Park**, a los pies del Crescent, para disfrutar del aire libre después de una visita bajo techo.
-- **El Museo de Arquitectura de Bath (Museum of Bath Architecture)**, en the Vineyards, que profundiza en cómo se diseñó y construyó la ciudad.
+- **El Museo de Arquitectura de Bath (Museum of Bath Architecture)**, en the Vineyards, sobre cómo se diseñó y construyó la ciudad. Su web indica que está cerrado hasta nuevo aviso, así que conviene comprobarlo antes de ir.
 
 Empiece por el Museo del Trabajo de Bath y deje que la pendiente le lleve, pasando por el Circus, hasta el centro. Para entonces ya verá esa piedra con otros ojos.

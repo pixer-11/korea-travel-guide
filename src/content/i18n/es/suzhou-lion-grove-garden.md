@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suzhou-lion-grove-garden
-srcHash: '8c17cf139189'
+srcHash: 'bdfd666c652c'
 title: 'Jardín del Bosque de los Leones: Guía de viaje de Suzhou'
 description: En el número 23 de Yuan Lin Lu, en el distrito de Gusu, se encuentra el Jardín del Bosque de los Leones (Shizi Lin), uno de los jardines clásicos de Suzhou declarados Patrimonio de la Humanidad por la UNESCO, célebre por su laberinto de "rocallas" de piedra caliza gris que, según se dice, recuerdan a leones agazapados.
 quickAnswer: En el número 23 de Yuan Lin Lu, en el distrito de Gusu, se encuentra el Jardín del Bosque de los Leones (Shizi Lin), uno de los jardines clásicos de Suzhou declarados Patrimonio de la Humanidad por la UNESCO, célebre por su laberinto de "rocallas" de piedra caliza gris que, según se dice, recuerdan a leones agazapados. Conviene reservar entre 60 y 90 minutos para la visita; lo ideal es ir justo a la apertura o a última hora de la tarde para tener el laberinto de piedra casi para uno solo, y aprovechar para combinarlo con un paseo hasta el cercano Jardín del Administrador Humilde o el Museo de Suzhou, ambos a pocos minutos a pie.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Justo a la apertura por la mañana o a partir de las 16:00 aproximadamente suelen ser los momentos más apacibles; entre media mañana y primera hora de la tarde es cuando más grupos turísticos acuden.
   - q: ¿Cómo se llega al Jardín del Bosque de los Leones?
-    a: Está en el número 23 de Yuan Lin Lu, en el casco antiguo del distrito de Gusu. Lo más sencillo es ir en taxi o con una aplicación de viajes compartidos, usando el nombre chino 'Shizi Lin' (狮子林). Queda a menos de 10 minutos a pie del Jardín del Administrador Humilde y del Museo de Suzhou.
+    a: Está en el número 23 de Yuan Lin Lu, en el casco antiguo del distrito de Gusu. Se puede llegar a pie desde la estación Zhuozhengyuan Subo, de la línea 6 del metro, y también sirven el taxi o una aplicación de viajes compartidos, usando el nombre chino 'Shizi Lin' (狮子林). Queda a menos de 10 minutos a pie del Jardín del Administrador Humilde y del Museo de Suzhou.
   - q: ¿Cuál es la mejor época para ir?
     a: La primavera (abril-mayo) y el otoño (octubre-noviembre) ofrecen un clima templado y un follaje espléndido; el verano es caluroso y los estrechos pasillos de la rocalla de piedra retienen el calor, lo que hace incómodas las visitas al mediodía.
   - q: ¿Qué más hay cerca?
@@ -28,7 +28,7 @@ Si se mira con el ángulo justo, cerca de una puerta o al borde de un estanque, 
 
 El Jardín del Bosque de los Leones está en el número 23 de Yuan Lin Lu, en pleno distrito de Gusu, en el corazón del casco antiguo de Suzhou, encajado entre otras dos de las grandes atracciones de la ciudad. Se llega caminando sin problema —en menos de diez minutos— tanto desde el Jardín del Administrador Humilde como desde el Museo de Suzhou, por lo que la mayoría de los visitantes trata los tres lugares como un solo conjunto en vez de como visitas separadas.
 
-Para quienes lleguen en transporte público, lo más sencillo es tomar un taxi o pedir un coche por aplicación, ya que la entrada queda escondida en un callejón estrecho y no da directamente a una vía principal; basta con pedir "Shizi Lin" (狮子林), el nombre chino del jardín, y cualquier conductor lo reconocerá al instante. Las bicicletas y las bicicletas eléctricas también son habituales por la zona, con aparcamientos cerca de la mayoría de los callejones del casco antiguo.
+Quienes lleguen en transporte público pueden tomar la línea 6 del metro hasta la estación Zhuozhengyuan Subo y seguir a pie. También sirven el taxi y las aplicaciones de transporte; basta con pedir "Shizi Lin" (狮子林), el nombre chino del jardín, y cualquier conductor lo reconocerá al instante. Las bicicletas y las bicicletas eléctricas también son habituales por la zona, con aparcamientos cerca de la mayoría de los callejones del casco antiguo.
 
 ## Qué ver
 

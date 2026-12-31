@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bali-chai-of-the-tiger-indian-street-food
-srcHash: '26d66931b23c'
+srcHash: '9226ae48f1e7'
 title: 'CHAI OF THE TIGER (comida callejera india): dónde comer en Bali'
-description: CHAI OF THE TIGER es un pequeño local de comida callejera india en Tebesaya, Peliatan (justo al sureste del centro de Ubud), donde sirven chaat, kathi rolls y masala chai en un ambiente informal y sin pretensiones.
-quickAnswer: CHAI OF THE TIGER es un pequeño local de comida callejera india en Tebesaya, Peliatan (justo al sureste del centro de Ubud), donde sirven chaat, kathi rolls y masala chai en un ambiente informal y sin pretensiones. Ha conseguido una calificación de 4.6 con casi 800 reseñas sin convertirse en una atracción masiva para turistas, así que conviene ir a almorzar o a cenar temprano, esperar un menú compacto de clásicos callejeros indios en lugar de una carta completa de curry-house, y llevar efectivo de reserva aunque acepten tarjetas.
+description: CHAI OF THE TIGER es un pequeño local de comida callejera india en Tebesaya, Peliatan (justo al sureste del centro de Ubud), donde sirven chaat, thalis, curris y masala chai en un ambiente informal y sin pretensiones.
+quickAnswer: CHAI OF THE TIGER es un pequeño local de comida callejera india en Tebesaya, Peliatan (justo al sureste del centro de Ubud), donde sirven chaat, thalis, curris y masala chai en un ambiente informal y sin pretensiones. Ha conseguido una calificación de 4.6 con casi 800 reseñas sin convertirse en una atracción masiva para turistas, así que conviene ir a almorzar o a cenar temprano, contar con clásicos callejeros indios además de curris y thalis, y llevar efectivo de reserva aunque acepten tarjetas.
 faq:
   - q: ¿Cómo llego a CHAI OF THE TIGER desde el centro de Ubud?
     a: Está en Banjar Tebesaya, Peliatan, a unos 15-20 minutos a pie desde Monkey Forest Road, o a pocos minutos en moto, Grab o Gojek. No hay transporte público directo, así que lo más sencillo es el transporte privado.
   - q: ¿Qué tipo de comida sirven?
-    a: Comida callejera india (chaat, kathi rolls, samosas y masala chai) en lugar de una carta completa de restaurante de curry y biryani. Las porciones están pensadas para pedir varios platos y compartir.
+    a: Comida callejera india como chaat, wraps, samosas y masala chai, además de curris como el butter chicken y platos thali. Las porciones están pensadas para pedir varios platos y compartir.
   - q: ¿Cuánto cuesta una comida?
     a: Puedes esperar precios similares a los de un tentempié en los cafés de Ubud. Como los menús de comida callejera cambian, confirma los precios al llegar.
   - q: ¿Hay mucha gente y conviene reservar?
@@ -32,13 +32,13 @@ Si ya estás explorando las tiendas de arte de Peliatan o el cercano Pura Peliat
 
 ## Qué comer
 
-Espera el vocabulario de la comida callejera india, no una carta completa de restaurante con curries y biryanis. Busca el chaat (esa categoría de bocado ácido y especiado a base de arroz inflado, sev, tamarindo y yogur), los kathi rolls o wraps, las samosas y los sándwiches estilo pav — platos pensados para comerse rápido y con sazón intensa. El masala chai, preparado con leche y especias enteras, es la bebida estrella y vale la pena pedirla incluso si normalmente no tomas té.
+Espera el vocabulario de la comida callejera india, acompañado de curris como el butter chicken y el dahl. Busca el chaat (esa categoría de bocado ácido y especiado a base de arroz inflado, sev, tamarindo y yogur), los kathi rolls o wraps, las samosas y los sándwiches estilo pav — platos pensados para comerse rápido y con sazón intensa. El masala chai, preparado con leche y especias enteras, es la bebida estrella y vale la pena pedirla incluso si normalmente no tomas té.
 
 Las porciones en locales de estilo callejero como este suelen ser de pequeñas a medianas y con precios pensados para picar, así que pedir dos o tres platos para compartir es una opción razonable para dos personas. Como en cualquier lugar con precios variables, considera los precios concretos del menú como aproximados y confirma la oferta actual al llegar, en lugar de fiarte de fotos antiguas o reseñas.
 
 ## Cuándo ir
 
-El calor de Ubud aumenta a lo largo de la tarde, así que una visita a media mañana o para un almuerzo temprano (aproximadamente entre las 11:30 y las 13:00) suele ser más cómoda para comer comida callejera especiada que en pleno sol del mediodía. Una cena temprana, antes de las 19:00, es otra buena opción si quieres adelantarte a cualquier afluencia nocturna de las pensiones cercanas.
+El calor de Ubud aumenta a lo largo de la tarde, así que una visita para un almuerzo temprano (poco después de la apertura, a las 12:00) suele ser más cómoda para comer comida callejera especiada que hacerlo en pleno calor de la tarde. Una cena temprana, antes de las 19:00, es otra buena opción si quieres adelantarte a cualquier afluencia nocturna de las pensiones cercanas.
 
 Como los asientos en locales de estilo callejero suelen ser limitados e informales, evita la franja más concurrida del almuerzo indonesio (12:30-13:30) si quieres una mesa sin esperar. La temporada seca de Bali (abril-octubre) suele ser, en general, la época más cómoda para explorar Peliatan a pie o en moto, aunque esto no afecta al ritmo de apertura propio del restaurante.
 
@@ -46,7 +46,7 @@ Como los asientos en locales de estilo callejero suelen ser limitados e informal
 
 Trátalo como un lugar informal y de rotación rápida, no como una experiencia de restaurante para sentarse con calma. Pide en el mostrador o desde un menú breve en la mesa, espera que la comida llegue rápido y no te demores con un solo chai si hay gente esperando detrás. El efectivo sigue siendo un respaldo seguro incluso donde se aceptan tarjetas o pagos móviles QRIS, ya que las cocinas pequeñas en calles residenciales pueden tener problemas de conectividad.
 
-Dejar propina no es una costumbre muy arraigada en los locales informales de Bali; redondear la cuenta o dejar el cambio pequeño se agradece, pero no se espera. El error más común de los visitantes es presentarse esperando una carta completa de restaurante del norte de la India con salsas espesas — ven, en cambio, por los sabores más marcados e intensos de los tentempiés callejeros, y pide en pequeñas rondas en lugar de un solo plato grande.
+Dejar propina no es una costumbre muy arraigada en los locales informales de Bali; redondear la cuenta o dejar el cambio pequeño se agradece, pero no se espera. El butter chicken y los thalis de curry están en la carta junto a los tentempiés callejeros, así que pide en pequeñas rondas en lugar de un solo plato grande.
 
 Al ser un hallazgo más discreto y no un imán turístico abarrotado, apenas hace falta reservar; basta con entrar en horas de menor afluencia para conseguir sitio.
 

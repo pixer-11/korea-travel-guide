@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-hollyhock-house
-srcHash: '74e23c28c212'
+srcHash: '1ff35f68a674'
 title: 'Hollyhock House: guía de viaje de Los Ángeles (4.6★)'
 description: En lo alto del Barnsdall Art Park, en East Hollywood, se alza la Hollyhock House, la residencia que Frank Lloyd Wright terminó en 1921 para la empresaria petrolera Aline Barnsdall; solo abre de jueves a sábado, de 11am a 4pm. Con 4.6★ (686 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En lo alto del Barnsdall Art Park, en East Hollywood, se encuentra la Hollyhock House, la residencia que Frank Lloyd Wright concluyó en 1921 para la empresaria petrolera Aline Barnsdall. Solo abre de jueves a sábado, de 11am a 4pm. Calcule entre 45 y 60 minutos para recorrer la casa por libre y, después, pasee entre los olivares y las terrazas que la rodean para disfrutar de la vista del perfil urbano. Recibe todavía pocas visitas en comparación con otros monumentos de Los Ángeles, de modo que reservar a primera hora un jueves o un viernes es la mejor manera de tener las estancias casi para usted solo.
@@ -15,18 +15,18 @@ faq:
   - q: ¿Suele haber mucha gente en la Hollyhock House?
     a: Al ser mucho menos conocida que otros monumentos de Los Ángeles, rara vez se llena. Reservar a primera hora un jueves o un viernes le da la mejor oportunidad de encontrar la casa casi vacía.
   - q: ¿Hay algo más que hacer en los alrededores?
-    a: El propio Barnsdall Art Park es gratuito y abre todos los días. Cuenta con olivares, vistas panorámicas de la ciudad y la pequeña galería del Barnsdall Art Center, por lo que resulta fácil incluirlo en una jornada por Hollywood o Los Feliz.
+    a: El propio Barnsdall Art Park es gratuito y abre todos los días. Cuenta con olivares, vistas panorámicas de la ciudad y la Los Angeles Municipal Art Gallery (cerrada por montaje hasta el 11 de febrero de 2027), por lo que resulta fácil incluirlo en una jornada por Hollywood o Los Feliz.
 ---
 
 ## Por qué ir
 
 De todos los edificios de Frank Lloyd Wright en Los Ángeles, este es el único abierto al público y, por si fuera poco, figura en la lista del Patrimonio Mundial de la UNESCO. La casa se levantó entre 1919 y 1921 por encargo de Aline Barnsdall, heredera de una fortuna petrolera, y debía ser la pieza central de un complejo artístico que nunca llegó a completarse.
 
-Lo que sí se construyó resulta tan extraño como fascinante. Se trata de una casa de hormigón envuelta en motivos abstractos inspirados en la malvarrosa (*hollyhock*), a medio camino entre un templo maya y un bungalow californiano. Wright, en plena madurez profesional, tenía la cabeza puesta en el Hotel Imperial de Tokio, de modo que buena parte de la obra quedó bajo la supervisión de Rudolph Schindler y de su hijo Lloyd Wright.
+Lo que sí se construyó resulta tan extraño como fascinante. Se trata de una casa de hormigón envuelta en motivos abstractos inspirados en la malvarrosa (*hollyhock*), a medio camino entre un templo maya y un bungalow californiano. Wright, en plena madurez profesional, tenía la cabeza puesta en el Hotel Imperial de Tokio, de modo que buena parte de la obra quedó bajo la supervisión de su ayudante Rudolph Schindler y de su hijo Lloyd Wright.
 
 ## Cómo llegar
 
-La casa se halla dentro del Barnsdall Art Park, en 4800 Hollywood Blvd, muy cerca de Vermont Ave por el este. La parada de metro más próxima es Vermont/Sunset, en la línea B (Roja); desde allí quedan unos 10 minutos a pie, cuesta arriba.
+La casa se halla dentro del Barnsdall Art Park, en 4800 Hollywood Blvd, muy cerca de Vermont Ave por el oeste. La parada de metro más próxima es Vermont/Sunset, en la línea B (Roja); desde allí quedan unos 10 minutos a pie, cuesta arriba.
 
 Quien prefiera ahorrarse la subida dispone de un pequeño aparcamiento gratuito en el propio parque, con acceso desde Hollywood Blvd. También se puede aparcar en la calle a lo largo de Vermont, aunque los fines de semana las plazas se agotan enseguida.
 
@@ -42,7 +42,7 @@ La visita es libre y se realiza con audioguías gratuitas o con el propio teléf
 
 Al terminar, no vuelva corriendo al coche. El Barnsdall Art Park ocupa una colina cubierta de olivos, y desde las azoteas de la casa se abre una vista despejada del letrero de Hollywood y de los rascacielos del centro.
 
-En el recinto hay además una pequeña galería, el Barnsdall Art Center, que merece una visita rápida si está abierta. El parque es gratuito y abre todos los días, incluso cuando la casa está cerrada, así que es un lugar estupendo para hacer un pícnic sobre la hierba a la sombra de los olivos.
+En el recinto hay además una galería de arte, la Los Angeles Municipal Art Gallery. Está cerrada por montaje hasta el 11 de febrero de 2027 y merece una visita cuando reabra. El parque es gratuito y abre todos los días, incluso cuando la casa está cerrada, así que es un lugar estupendo para hacer un pícnic sobre la hierba a la sombra de los olivos.
 
 ## Cuándo ir
 

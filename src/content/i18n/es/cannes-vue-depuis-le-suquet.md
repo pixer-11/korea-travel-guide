@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cannes-vue-depuis-le-suquet
-srcHash: 'eb4b9f0f78ec'
+srcHash: '55dc92c8afd9'
 title: 'Vista desde Le Suquet: Guía de viaje de Cannes'
 description: 'Sube a Le Suquet, el antiguo barrio de Cannes en lo alto de la colina, y la recompensa es la vista junto al Musée de La Castre y su Tour du Suquet cuadrada: toda la Baie de Cannes desplegada abajo, La Croisette curvándose junto al agua, las Îles de Lérins flotando frente a la costa, y el macizo del Estérel tiñéndose de rojo al atardecer.'
 quickAnswer: 'Sube a Le Suquet, el antiguo barrio de Cannes en lo alto de la colina, y la recompensa es la vista junto al Musée de La Castre y su Tour du Suquet cuadrada: toda la Baie de Cannes desplegada abajo, La Croisette curvándose junto al agua, las Îles de Lérins flotando frente a la costa, y el macizo del Estérel tiñéndose de rojo al atardecer. Es gratis, se tarda unos 20-30 minutos en subir andando desde el puerto, y está más tranquilo temprano por la mañana o una hora antes del anochecer.'
@@ -28,7 +28,7 @@ De un solo vistazo captas la geografía de Cannes: lo compacta que es, cómo las
 
 Le Suquet es el asentamiento medieval original de Cannes, situado en la colina justo al oeste del Vieux Port. Desde el Palais des Festivals o la estación de tren (Cannes SNCF, en la línea costera principal), hay 10-15 minutos a pie: sigue la Rue Félix Faure a lo largo del puerto, y luego sube por la Rue Saint-Antoine o la Rue du Suquet, ambas flanqueadas por estrechas casas de piedra, restaurantes con las persianas bajadas hasta la hora de la cena, y escalones empinados que hacen la subida más llevadera.
 
-No hay funicular ni ascensor. Es una colina que se sube a pie, empedrada y a ratos empinada, así que unas sandalias planas están bien, pero las chanclas no son lo ideal. Al llegar arriba, desembocas en la Place de la Castre, junto a la Tour du Suquet del siglo XI y el Musée de La Castre, que ocupa un antiguo monasterio de Lérins y fortaleza de señores provenzales.
+No hay funicular ni ascensor. Es una colina que se sube a pie, empedrada y a ratos empinada, así que unas sandalias planas están bien, pero las chanclas no son lo ideal. Al llegar arriba, desembocas en la Place de la Castre, junto a la Tour du Suquet del siglo XI y el Musée de La Castre, rebautizado en 2021 como Musée des explorations du monde, que ocupa un antiguo monasterio de Lérins y fortaleza de señores provenzales.
 
 ## Qué estás viendo en realidad
 

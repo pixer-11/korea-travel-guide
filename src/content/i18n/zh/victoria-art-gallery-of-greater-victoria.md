@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: victoria-art-gallery-of-greater-victoria
-srcHash: '4ac894629408'
+srcHash: '1c37ec78019a'
 title: 大维多利亚美术馆旅游指南（4.6★）
 description: 大维多利亚美术馆（Art Gallery of Greater Victoria）位于维多利亚罗克兰区（Rockland）1040 Moss St，从市中心往上坡走一小段就到，离克雷格达罗克城堡也很近。评分4.6★（692条评价），这里整理了游客评价、开放时间和参观建议。
 quickAnswer: 大维多利亚美术馆（Art Gallery of Greater Victoria）位于维多利亚罗克兰区（Rockland）1040 Moss St，从市中心往上坡走一小段就到，离克雷格达罗克城堡（Craigdarroch Castle）也不远。馆内的加拿大艺术和亚洲艺术藏品值得细看，花园里还有一座日本神社，建议留出1.5–2小时。最好周四傍晚去：下午5点到6点通常人最少，而只有周四开到晚上9点。
@@ -59,7 +59,7 @@ faq:
 
 附近有两处景点，正好串成半日游：
 
-- **克雷格达罗克城堡**：一座建于19世纪90年代的大宅，位于琼新月街（Joan Crescent），步行几分钟即到
+- **克雷格达罗克城堡**：一座建于1887年至1890年间的大宅，位于琼新月街（Joan Crescent），步行几分钟即到
 - **总督府花园**：位于美术馆南面的罗克兰大道，公共庭园免费开放
 
 ## 小美术馆的逛法

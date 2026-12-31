@@ -89,7 +89,7 @@ The monastery works well as the other half of a Neuschwanstein day. The castles 
 The museum is quiet, but the basilica next door is a functioning parish church. Behave as you would at any Bavarian church:
 
 - **Check for services before entering the basilica.** Mass and weddings take priority. During a service, stay at the back or come back later.
-- **Look for the crypt.** Under the basilica's choir sits the crypt of St. Magnus, with frescoes from around the year 1000, among the oldest in Bavaria. Access can depend on the church's schedule.
+- **Ask about the crypt.** Under the basilica's choir sits the crypt of St. Magnus, with frescoes from around the year 1000, among the oldest in Bavaria. It is not open for casual visits, so plan to see it on a guided tour and ask for dates.
 - **Keep voices low in the chapels**, especially in St. Anne's, which is small and echoes.
 - **Ask before photographing**, and look for posted signs. Rules on photography and flash can differ between the museum rooms and the church.
 

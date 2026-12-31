@@ -34,19 +34,20 @@ tags:
   - "old quarter"
 quickAnswer: "Karlsplatz is a compact, tree-lined square in central Stuttgart, tucked behind the Altes Schloss and a few minutes' walk from Schlossplatz and Charlottenplatz. Go on a Saturday if you want the flea market, or any weekday for a quieter half hour by the Kaiser Wilhelm I statue before visiting the castle museum or the Markthalle next door."
 faq:
-  - q: "Where exactly is Karlsplatz in Stuttgart?"
-    a: "It is in the city centre (70173 Stuttgart), on the south side of the Altes Schloss and just off the Planie. Schlossplatz, Schillerplatz and the Markthalle are all a few minutes' walk away."
-  - q: "When is the Karlsplatz flea market?"
-    a: "It is traditionally held on Saturdays. Dates and times can change around holidays and city events, so check the City of Stuttgart's website or local listings before you go."
-  - q: "How do I get to Karlsplatz by public transport?"
-    a: "Take the Stadtbahn to Charlottenplatz, a major interchange, and walk a few minutes west along the Planie. The Rathaus stop is also nearby. From the Hauptbahnhof it is about a 15-minute walk via Königstraße."
-  - q: "How long should I spend at Karlsplatz?"
-    a: "About 20–30 minutes for the square and the Wilhelm I statue. Allow an hour or more on a flea-market Saturday, and longer if you add the Landesmuseum in the Altes Schloss."
-  - q: "What is there to see near Karlsplatz?"
-    a: "The Altes Schloss and Landesmuseum Württemberg, Markthalle Stuttgart, the Hotel Silber memorial, Schillerplatz with the Stiftskirche, and Schlossplatz with the Neues Schloss."
+  - q: Where exactly is Karlsplatz in Stuttgart?
+    a: It is in the city centre (70173 Stuttgart), on the east side of the Altes Schloss and just off the Planie. Schlossplatz, Schillerplatz and the Markthalle are all a few minutes' walk away.
+  - q: When is the Karlsplatz flea market?
+    a: It is traditionally held on Saturdays. Dates and times can change around holidays and city events, so check the City of Stuttgart's website or local listings before you go.
+  - q: How do I get to Karlsplatz by public transport?
+    a: Take the Stadtbahn to Charlottenplatz, a major interchange, and walk a few minutes west along the Planie. The Rathaus stop is also nearby. From the Hauptbahnhof it is about a 15-minute walk via Königstraße.
+  - q: How long should I spend at Karlsplatz?
+    a: About 20–30 minutes for the square and the Wilhelm I statue. Allow an hour or more on a flea-market Saturday, and longer if you add the Landesmuseum in the Altes Schloss.
+  - q: What is there to see near Karlsplatz?
+    a: The Altes Schloss and Landesmuseum Württemberg, Markthalle Stuttgart, the Hotel Silber memorial, Schillerplatz with the Stiftskirche, and Schlossplatz with the Neues Schloss.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'
+updatedDate: '2027-01-01'
 ---
 
 ## A square behind the castle
@@ -84,7 +85,7 @@ Good serious buys tend to go early, when dealers and collectors do their first r
 
 ## Getting there on foot or by Stadtbahn
 
-Karlsplatz is right in the city centre, so walking is usually easiest. From Stuttgart Hauptbahnhof, walk down Königstraße to Schlossplatz. Then go around the Altes Schloss to its south side, which takes about 15 minutes.
+Karlsplatz is right in the city centre, so walking is usually easiest. From Stuttgart Hauptbahnhof, walk down Königstraße to Schlossplatz. Then go around the Altes Schloss to its east side, which takes about 15 minutes.
 
 By Stadtbahn, get off at **Charlottenplatz**, one of the network's main interchanges, served by several U-lines. It is a few minutes' walk west along the Planie. The **Rathaus** stop also puts you close by.
 

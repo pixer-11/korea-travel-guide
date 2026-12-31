@@ -68,16 +68,16 @@ faq:
   - q: How long should I spend at Cape Merry?
     a: About 45 minutes to an hour for the battery and the view. Stay longer if belugas are surfacing.
   - q: Can I visit Prince of Wales Fort from Cape Merry?
-    a: No. You see it across the river, but you can only reach it by boat tour from Churchill's port.
+    a: No. You see it across the river, but you can only reach it by boat tour from Churchill's port, in July and August when weather and tides allow.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 ## Bare rock where the river meets the bay
 
-Cape Merry sits at the end of Cape Merry Road, on the west side of the Churchill River mouth. The ground is glacier-scoured Precambrian rock, rounded and cracked and patched with lichen. There are hardly any trees. Across the channel stands Prince of Wales Fort, the Hudson's Bay Company's 18th-century stone fortress.
+Cape Merry sits at the end of Cape Merry Road, on the east side of the Churchill River mouth. The ground is glacier-scoured Precambrian rock, rounded and cracked and patched with lichen. There are hardly any trees. Across the channel stands Prince of Wales Fort, the Hudson's Bay Company's 18th-century stone fortress.
 
-On the point is the Cape Merry Battery, a low stone gun emplacement built in the 1740s to cover the river entrance together with the fort. Cannon still sit in it. It's part of Prince of Wales Fort National Historic Site, run by Parks Canada.
+On the point is the Cape Merry Battery, a low stone gun emplacement built in the 1740s to cover the river entrance together with the fort. You can still see cannon there and the remnants of the powder magazine. It's part of Prince of Wales Fort National Historic Site, run by Parks Canada.
 
 ## What to look for from the point
 
@@ -91,7 +91,7 @@ There's more on the water than on the land.
 
 ## Bears, light and the quiet hours
 
-Don't walk out from town. Bears move along this shoreline, especially in October and November while they wait for the bay to freeze, and the rocks give them plenty of cover. Get here by car, taxi or tour van. In summer Parks Canada usually staffs the site. Outside that season, nobody is watching for you.
+Don't walk out from town. Bears move along this shoreline, especially in October and November while they wait for the bay to freeze, and the rocks give them plenty of cover. Get here by car, taxi or tour van. Parks Canada lists daily guided tours of Cape Merry in autumn, from mid-October to late November. Without a guide, nobody is watching for you.
 
 Cape Merry is open 24 hours a day. That only means it's an open outdoor site, not that staff are there. Parks Canada's website has this season's interpretive programme.
 

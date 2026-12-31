@@ -20,6 +20,7 @@ place:
   id: ChIJH1VVVYEAQjERe2ifm4aiugg
   name: My Son
   address: Mỹ Sơn village, Thu Bồn commune, Da Nang, Vietnam
+  addressSource: https://disanvanhoamyson.vn/tin-tuc/tham-do-khai-quat-khu-vuc-thap-k-khu-den-thap-my-son.html
   rating: 4.5
   userRatingsTotal: 13228
   googleMapsUrl: https://maps.google.com/?cid=628993796991838331&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA

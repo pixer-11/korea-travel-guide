@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-billy-goat-tavern-the-original
-srcHash: '4899282a935a'
+srcHash: '55b81cf16070'
 title: 'Billy Goat Tavern (el original): dónde comer en Chicago'
 description: 'Ve al Billy Goat Tavern original, bajo Michigan Avenue, un día entre semana por la mañana, entre las 7am y las 10am, cuando la parrilla apenas se está encendiendo y la famosa sala subterránea está casi vacía. 4.5★ (6,327 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Ve al Billy Goat Tavern original, bajo Michigan Avenue, un día entre semana por la mañana, entre las 7am y las 10am, cuando la parrilla apenas se está encendiendo y la famosa sala subterránea está casi vacía. Pide una "cheezborger" (o dos), una bolsa de papas fritas de bolsa y una Coca-Cola: se acepta efectivo y tarjeta, es un lugar cómodo para pagar en efectivo pero no exclusivo de efectivo, y toda la visita cuesta menos que un almuerzo sentado en cualquier otro lugar del Loop. Calcula entre 30 y 45 minutos; es una experiencia de mostrador para comer de pie, no una comida relajada sentado.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Las mañanas entre semana, entre las 7am y las 10am, son la franja más tranquila según la afluencia habitual de público. Los fines de semana se mantiene concurrido casi todo el día, con las mayores multitudes entre el mediodía y las 10pm.
   - q: ¿Cómo llego al Billy Goat Tavern original?
-    a: Está en el nivel inferior de North Michigan Avenue, cerca del Wrigley Building y del Michigan Avenue Bridge; busca una escalera señalizada hacia Lower Michigan Avenue. La parada Grand de la línea Red del CTA y la parada Chicago de las líneas Brown y Purple quedan cada una a unos 10–12 minutos a pie.
+    a: Está en el nivel inferior de North Michigan Avenue, cerca del Wrigley Building y del Michigan Avenue Bridge; busca una escalera señalizada hacia Lower Michigan Avenue. La parada Grand de la línea Red del CTA queda a poca distancia a pie.
   - q: ¿Qué debería pedir?
     a: El doble cheeseburger ('cheezborger') con una guarnición de papas fritas de bolsa y un refresco es el pedido clásico. No hay papas fritas tipo bastón en el menú, solo papas de bolsa.
   - q: ¿Cuánto cuesta y cómo se paga?
@@ -30,7 +30,7 @@ El menú es corto: cheeseburgers, hot dogs, papas de bolsa, quizás un tazón de
 
 ## Cómo llegar
 
-La entrada del nivel inferior se encuentra debajo de N Michigan Avenue, cerca del Wrigley Building y la Tribune Tower, a poca distancia a pie del Michigan Avenue Bridge. Si vas en el CTA, la parada de la línea Red en Grand o la parada de la línea Brown/Purple en Chicago quedan cada una a 10-12 minutos caminando; varias rutas de autobús de Michigan Avenue paran más cerca.
+La entrada del nivel inferior se encuentra debajo de N Michigan Avenue, cerca del Wrigley Building y la Tribune Tower, a poca distancia a pie del Michigan Avenue Bridge. Si vas en el CTA, la parada de la línea Red en Grand queda a poca distancia a pie; varias rutas de autobús de Michigan Avenue paran más cerca.
 
 Busca escaleras señalizadas como "Lower Michigan Avenue"; hay varios puntos de acceso, y quienes visitan por primera vez suelen dar una vuelta a la manzana antes de encontrar la escalera correcta.
 

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: miami-bayside-marketplace
-srcHash: '4cf6cebcd6ee'
+srcHash: 'e59c3a98e77d'
 title: 湾畔市场（Bayside Marketplace）迈阿密旅行指南（4.5星）
 description: 湾畔市场（Bayside Marketplace）是迈阿密市中心比斯坎湾（Biscayne Bay）畔的露天购物餐饮区，地址为401 Biscayne Blvd，就位于湾滨公园（Bayfront Park）与卡塞亚中心（Kaseya Center）之间。4.5星（81,203条点评）。游客怎么说、开放时间及实用建议，一并奉上。
 quickAnswer: 湾畔市场是迈阿密市中心比斯坎湾畔的一处露天购物餐饮区，地址为401 Biscayne Blvd，恰好夹在湾滨公园与卡塞亚中心之间。这里人气很旺，算不上什么私藏秘境，如果想避开人群、独享码头和步道，最好赶在早上10点开门后立刻前往。逛一逛大概预留一小时即可，若还想搭船游览或在水边用餐，不妨多留两三个小时。
 faq:
   - q: 湾畔市场具体在什么位置？
-    a: 地址为401 Biscayne Blvd，位于迈阿密市中心比斯坎湾畔，正对着湾滨公园，步行不远即可到达凯赛亚中心（Kaseya Center）球馆。
+    a: 地址为401 Biscayne Blvd，位于迈阿密市中心比斯坎湾畔，紧邻湾滨公园，步行不远即可到达凯赛亚中心（Kaseya Center）球馆。
   - q: 什么时段人最少？
     a: 工作日上午10点开门时段通常最为清静；周末从下午1点起一直到打烊都很热闹，所以如果恰好周六或周日前往，最好选在下午1点前的上午时段。
   - q: 没有车怎么去湾畔市场？
@@ -39,9 +39,9 @@ faq:
 
 ## 交通指南
 
-湾畔市场地址为401 Biscayne Blvd，正对着湾滨公园，步行不远即可到达迈阿密热火队（Miami Heat）的主场——卡塞亚中心（Kaseya Center）。迈阿密的免费自动轻轨Metromover在自由塔（Freedom Tower）站或College/Bayside站均设有停靠点，步行即可到达湾畔市场，对于没有自驾、住在市中心的游客来说，这是最便捷的抵达方式。
+湾畔市场地址为401 Biscayne Blvd，紧邻湾滨公园，步行不远即可到达迈阿密热火队（Miami Heat）的主场——卡塞亚中心（Kaseya Center）。迈阿密的免费自动轻轨Metromover在自由塔（Freedom Tower）站或College/Bayside站均设有停靠点，步行即可到达湾畔市场，对于没有自驾、住在市中心的游客来说，这是最便捷的抵达方式。
 
-园区内及附近车库均设有停车位，但邮轮靠岸的日子车位会被抢占一空。毕竟迈阿密港（Port of Miami）的几个码头就在往北不远处，不少邮轮乘客会在启航前后特意绕来湾畔市场逛逛。
+园区内及附近车库均设有停车位，但邮轮靠岸的日子车位会被抢占一空。毕竟迈阿密港（Port of Miami）的几个码头就在道奇岛（Dodge Island）上，开车很快就到，不少邮轮乘客会在启航前后特意绕来湾畔市场逛逛。
 
 ## 预订游船，不必被硬推销
 

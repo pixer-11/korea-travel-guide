@@ -58,17 +58,12 @@ place:
 tags:
   - sha tin
   - trendy cafe
-quickAnswer: >-
-  The Alchemist Cafe sits inside the Hong Kong Heritage Museum complex in Sha
-  Tin (shop G6, Man Lam Road), a bright, plant-filled spot for brunch or coffee
-  between museum galleries. Weekdays 10am–10pm are calmest, so go on a Tuesday
-  morning if you can. On weekends it opens earlier at 8:30am and stays busy
-  right through to 8pm, so aim for a late-afternoon coffee instead.
+quickAnswer: The Alchemist Cafe sits inside the Hong Kong Heritage Museum complex in Sha Tin (shop G6, Man Lam Road), a bright, plant-filled spot for brunch or coffee between museum galleries. Weekdays 10am–10pm are calmest, so go on a weekday morning if you can; the museum itself closes on Tuesdays except public holidays. On weekends it opens earlier at 8:30am and stays busy right through to 8pm, so aim for a late-afternoon coffee instead.
 faq:
   - q: How do I get to The Alchemist Cafe in Sha Tin?
-    a: Take the MTR Tuen Ma Line to Che Kung Temple Station, Exit B, then walk about 10 minutes along the river path to the Hong Kong Heritage Museum, where the cafe is on the ground floor (Shop G6).
+    a: Take the MTR Tuen Ma Line to Che Kung Temple Station, Exit A, then walk about 6 minutes to the Hong Kong Heritage Museum, where the cafe is on the ground floor (Shop G6).
   - q: What are the opening hours?
-    a: Monday to Friday it's open 10am–10pm. Saturday and Sunday it opens earlier at 8:30am, still closing at 10pm.
+    a: Monday to Friday it's open 10am–10pm. Saturdays, Sundays and public holidays it opens earlier at 8:30am, still closing at 10pm. It closes on the first two days of Chinese New Year.
   - q: When is the quietest time to visit?
     a: Weekdays are calm throughout the full 10am–10pm window. Weekends stay busy from about 9am to 8pm, so avoid that stretch if you want a quiet table.
   - q: Do I need a museum ticket to eat there?
@@ -77,7 +72,7 @@ faq:
     a: It's mid-range pricing, enough for a proper brunch or lunch. Most visitors spend 45 minutes to an hour, often bookending a museum visit or river walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -90,7 +85,7 @@ The room does a lot of the work. Light comes in low and even through big windows
 
 The address is Shop G6, Hong Kong Heritage Museum, 1 Man Lam Road, Sha Tin, so the easiest way in is through the museum itself.
 
-- **MTR**: Che Kung Temple Station (Tuen Ma Line), Exit B, about a 10-minute walk along the river path.
+- **MTR**: Che Kung Temple Station (Tuen Ma Line), Exit A, about a 6-minute walk.
 - **Alternative**: Sha Tin Station (East Rail Line) is a bit further, roughly 15–20 minutes on foot, but walkable if you're combining it with a stroll along the Shing Mun River.
 - You don't need a museum ticket to reach the cafe; it sits near the entrance level and functions as a standalone stop.
 
@@ -107,7 +102,7 @@ Portions and pricing sit in the everyday mid-range bracket, enough that it works
 
 ## When to go
 
-Hours shift slightly across the week, so it's worth knowing before you plan around it. Monday to Friday, the cafe runs 10am to 10pm. On Saturday and Sunday it opens earlier, at 8:30am, still closing at 10pm.
+Hours shift slightly across the week, so it's worth knowing before you plan around it. Monday to Friday, the cafe runs 10am to 10pm. On Saturdays, Sundays and public holidays it opens earlier, at 8:30am, still closing at 10pm.
 
 Crowd patterns follow a pretty clear rhythm. Weekdays stay calm across the whole 10am–10pm stretch, making any weekday visit a safe bet if you want space and quiet.
 
@@ -115,7 +110,7 @@ Weekends are the opposite story, busy from 9am through to around 8pm, likely fue
 
 ## What to see nearby
 
-Pair the cafe with the museum itself if you haven't already, the Hong Kong Heritage Museum's Cantonese opera and New Territories heritage galleries are worth the detour even on a quick visit. Outside, the Shing Mun River promenade is a pleasant, flat walk in either direction, popular with joggers and cyclists in the early morning and evening.
+Pair the cafe with the museum itself if you haven't already, the Hong Kong Heritage Museum's Cantonese Opera Heritage Hall and Jin Yong Gallery are worth the detour even on a quick visit. Outside, the Shing Mun River promenade is a pleasant, flat walk in either direction, popular with joggers and cyclists in the early morning and evening.
 
 Sha Tin Park sits a short walk further along the river if you want greenery beyond the museum grounds, and Sha Tin's New Town Plaza is a straightforward stop if you're heading back toward the MTR and want shopping or a bigger food court.
 

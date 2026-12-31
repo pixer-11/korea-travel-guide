@@ -24,6 +24,7 @@ place:
   id: ChIJcSSWkbywyhQRJLkb04VnrPM
   name: Pierre Loti
   address: Pierre Loti Tepesi Turistik Tesisleri, Merkez Mahallesi, İdris Köşkü Caddesi, Eyüpsultan, İstanbul
+  addressSource: https://www.pierrelotitepesi.com/
   rating: 4.3
   userRatingsTotal: 49024
   priceLevel: 2

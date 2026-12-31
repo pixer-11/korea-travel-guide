@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-skate-berlin-international-figure-skating
-srcHash: '4098b7d6b57d'
+srcHash: '71ae90770824'
 title: 'Skate Berlin International (patinaje artístico): fechas, entradas y sede (Berlín)'
 description: Las fechas de Skate Berlin International (patinaje artístico) son del 9 al 13 de febrero de 2027, en Berlín (Alemania), dentro de la temporada internacional de patinaje artístico 2026–27.
 quickAnswer: Las fechas de Skate Berlin International (patinaje artístico) son del 9 al 13 de febrero de 2027, en Berlín (Alemania), dentro de la temporada internacional de patinaje artístico 2026–27. La sede es el Wellblechpalast del Sportforum Berlin, en Hohenschönhausen, y el programa y los enlaces de venta de entradas figuran en los canales oficiales del organizador. Lo habitual entre el público es reservar una jornada completa de competición en la pista y abrigarse bien, porque tanto el pabellón como la ciudad son fríos.
@@ -74,6 +74,6 @@ En Alemania, los quioscos de los pabellones suelen cobrar un *Pfand*, es decir, 
 
 Cinco días de competición dejan tiempo para conocer la ciudad. La mayoría de los espectadores internacionales no asisten a todas las sesiones, sino que eligen unas pocas. Suelen ser los programas libres y las danzas libres, en los que se decide la clasificación final.
 
-En febrero, Berlín invita a los planes bajo techo. La Isla de los Museos (Museumsinsel), en Mitte, cuyas instituciones incluyen el Pergamon y el Neues Museum, requiere un día entero. La cúpula del Reichstag y la East Side Gallery, el tramo más largo que se conserva del Muro de Berlín, caben en un hueco breve entre sesiones.
+En febrero, Berlín invita a los planes bajo techo. La Isla de los Museos (Museumsinsel), en Mitte, cuyas instituciones incluyen el Neues Museum y la Alte Nationalgalerie, requiere un día entero. El Pergamonmuseum está cerrado por reformas. La cúpula del Reichstag y la East Side Gallery, el tramo más largo que se conserva del Muro de Berlín, caben en un hueco breve entre sesiones.
 
 Por la noche, cada distrito tiene su propia forma de comer. Kreuzberg y Neukölln son conocidos por la cocina turca y de Oriente Próximo. En Prenzlauer Berg abundan los cafés, y en Mitte están los bares que cierran tarde. Entre sesión y sesión, un döner caliente es una manera muy berlinesa de reponerse del frío de la pista.

@@ -74,7 +74,7 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings between 7am and 10am are the quietest window based on typical foot traffic. Weekends stay busy most of the day, with the heaviest crowds from noon to 10pm.
   - q: How do I get to the original Billy Goat Tavern?
-    a: It's on the lower level of North Michigan Avenue near the Wrigley Building and Michigan Avenue Bridge. Look for a stairwell marked for Lower Michigan Avenue. Grand on the CTA Red Line and Chicago on the Brown and Purple Lines are each about 10–12 minutes away on foot.
+    a: It's on the lower level of North Michigan Avenue near the Wrigley Building and Michigan Avenue Bridge. Look for a stairwell marked for Lower Michigan Avenue. Grand on the CTA Red Line is a short walk away.
   - q: What should I order?
     a: The double cheeseburger ('cheezborger') with a side of chips and a soda is the classic order. There are no french fries on the menu, only chips.
   - q: How much does it cost and how do I pay?
@@ -83,7 +83,7 @@ faq:
     a: Most visits run 30-45 minutes. It's a stand-and-eat or quick-table counter, not a lingering sit-down meal, and it's a popular stop so tables turn over fast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 You find it almost by accident. Walking along North Michigan Avenue near the river, you spot a small, easy-to-miss stairwell sign pointing down to Lower Michigan Avenue. Descend, and the light changes: fluorescent tubes instead of daylight, exposed pipes overhead, the low rumble of traffic passing on the level above. This is Billy Goat Tavern, the original location, tucked into Lower 430 North Michigan Avenue since the 1960s, and it looks like it hasn't redecorated since.
 
@@ -95,7 +95,7 @@ The menu is short: cheeseburgers, hot dogs, chips, maybe a bowl of chili. Nobody
 
 ## Getting there
 
-The lower-level entrance sits beneath N Michigan Avenue near the Wrigley Building and Tribune Tower, a short walk from the Michigan Avenue Bridge. If you're on the CTA, the Grand Red Line stop or the Chicago Brown/Purple Line stop each leave you a 10–12 minute walk away; several Michigan Avenue bus routes stop closer. Look for stairwells marked "Lower Michigan Avenue". There are a few access points, and first-timers often circle the block once before spotting the right staircase down.
+The lower-level entrance sits beneath N Michigan Avenue near the Wrigley Building and Tribune Tower, a short walk from the Michigan Avenue Bridge. If you're on the CTA, the Grand Red Line stop is a short walk away; several Michigan Avenue bus routes stop closer. Look for stairwells marked "Lower Michigan Avenue". There are a few access points, and first-timers often circle the block once before spotting the right staircase down.
 
 ## What to eat
 

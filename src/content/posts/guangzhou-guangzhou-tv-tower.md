@@ -40,12 +40,12 @@ place:
 tags:
   - guangzhou
   - viewpoint
-quickAnswer: Canton Tower (广州塔) stands on the south bank of the Pearl River in Haizhu District, 604 metres tall with its antenna, and visitors can go up to an open-air platform at 488 metres. It's open daily from 9:30am to 10:30pm, with last entry at 10pm. Take Metro Line 3 or the APM line to Canton Tower station. Go up about an hour before sunset, so you see the city by day and then lit. Allow two hours, more if you want the rides on the roof.
+quickAnswer: Canton Tower (广州塔) stands on the south bank of the Pearl River in Haizhu District, 604 metres tall with its antenna, and visitors can go up to an open-air platform at 488 metres. It's open daily from 9:30am to 10:30pm, with last entry at 10pm, though the 488-metre platform opens at 10am, and at midday or later on Mondays. Take Metro Line 3 or the APM line to Canton Tower station. Go up about an hour before sunset, so you see the city by day and then lit. Allow two hours, more if you want the rides on the roof.
 faq:
   - q: How do I get to Canton Tower?
     a: Take Metro Line 3 or the APM line to Canton Tower station (广州塔站), which comes out beside the tower.
   - q: What are the opening hours?
-    a: 9:30am to 10:30pm every day, with last entry at 10pm. The rides on the roof start later, at 10am. On Mondays they start in the afternoon.
+    a: 9:30am to 10:30pm every day, with last entry at 10pm. The 488-metre platform and the rides on the roof start later, at 10am. On Mondays the platform and Sky Drop open at midday and the Ferris wheel at 3pm; on the last Monday of the month all of them open at 5pm.
   - q: How high can you go?
     a: The highest point for visitors is the open-air platform at 488 metres. The enclosed observation halls are a little lower, at more than 400 metres. Tickets differ in how high they take you, so check which levels are included before you pay.
   - q: Is it worth going up in bad weather?
@@ -54,7 +54,7 @@ faq:
     a: From the north bank. Huacheng Square and the riverfront by Haixinsha face it straight across the water, two stops away on the APM line.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A tower with a waist
@@ -82,7 +82,7 @@ The Ferris wheel was marked as out of service in December 2026. Check that it's 
 
 Be at the entrance about an hour before sunset. The sun goes down between about 5:40pm in early December and 7:15pm in early July. After dark the tower's own lights run through their colours, and those look better from the ground than from inside.
 
-Evenings are the busiest time, above all at weekends and on public holidays. Buying a ticket ahead saves one of the queues. If you only want the view and not the lights, come on a weekday morning.
+Evenings are the busiest time, above all at weekends and on public holidays. Buying a ticket ahead saves one of the queues. Tickets are in your own name, so bring your ID. If you only want the view and not the lights, come on a morning from Tuesday to Friday.
 
 ## Before you go up
 

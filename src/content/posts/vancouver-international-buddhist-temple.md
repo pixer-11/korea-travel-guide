@@ -65,10 +65,11 @@ faq:
   - q: Is there a dress code?
     a: There is no formal uniform, but this is an active place of worship. Cover your shoulders, take off your hat inside the halls, keep your voice down and follow the posted photography signs.
   - q: Can I book a guided tour?
-    a: Group tours are offered by appointment, so contact the temple in advance. Individual visitors can walk in during opening hours, which are 9am–5pm daily but can change around festivals.
+    a: The temple normally offers tours by appointment, but at the start of 2027 its website said the tour service was suspended, so contact the temple before you plan around one. Individual visitors can walk in during opening hours, which are 9am–5pm daily but can change around festivals.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
+updatedDate: '2027-01-01'
 ---
 
 ## Yellow roofs over Steveston Highway
@@ -107,7 +108,7 @@ This is a working temple, not a museum. People come here to pray, so your behavi
 - **Leave offerings alone.** Fruit, flowers and incense on the altars are not props.
 - **Donation boxes** are the usual way visitors show thanks. Give what you like, quietly.
 
-Group tours are available by appointment only, so contact the temple ahead if you are bringing a class or club. Individual visitors can simply walk in during opening hours.
+Tours run by appointment only, and at the start of 2027 the temple's website listed them as suspended, so contact the temple ahead if you are bringing a class or club. Individual visitors can simply walk in during opening hours.
 
 ## When to go, and when not to
 

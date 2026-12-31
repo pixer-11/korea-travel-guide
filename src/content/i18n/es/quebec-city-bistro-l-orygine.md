@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-bistro-l-orygine
-srcHash: '33a7d0dc0d91'
+srcHash: 'f03fbe3323b0'
 title: 'Bistro L''Orygine: dónde comer en la ciudad de Quebec (4.7★)'
 description: Bistro L'Orygine es un restaurante de cenas de estilo rústico chic en el 36 ½ Rue Saint-Pierre, en el Viejo Puerto (Ciudad Baja) de Quebec. Con 4.7★ (963 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el 36 ½ Rue Saint-Pierre, en pleno Viejo Puerto (Ciudad Baja) de Quebec, se encuentra Bistro L'Orygine, un restaurante de cenas con estética rústica chic. Su cocina es refinada, ecológica y basada en productos locales, y cuenta con terraza. Los precios son algo elevados y solo abre para cenar, de 5–10pm todos los días. Conviene reservar con antelación y bajar directamente desde el Château Frontenac en el funicular o por la Côte de la Montagne.
@@ -78,10 +78,10 @@ Así transcurre la velada al estilo quebequés:
 
 ## Antes y después, a pie
 
-Las calles que rodean la Saint-Pierre completan la velada. Antes de cenar, acérquese a la Place Royale y a su pequeña iglesia de piedra, Notre-Dame-des-Victoires, cuya construcción comenzó en 1688 y que es una de las iglesias de piedra más antiguas de Norteamérica. Muy cerca de la plaza se encuentra la Fresque des Québécois, un gran mural en trampantojo.
+Las calles que rodean la Saint-Pierre completan la velada. Antes de cenar, acérquese a la Place Royale y a su pequeña iglesia de piedra, Notre-Dame-des-Victoires, cuya construcción comenzó en 1687 y que es una de las iglesias de piedra más antiguas de Norteamérica. Muy cerca de la plaza se encuentra la Fresque des Québécois, un gran mural en trampantojo.
 
 A una manzana, la Rue Saint-Paul está flanqueada de anticuarios y galerías. También queda cerca la Rue du Petit-Champlain, con sus tiendas y sus guirnaldas de luces; en verano, cuente con encontrarla llena de gente.
 
 Después de cenar, puede tomar el ferri Québec–Lévis, que zarpa junto a la Place Royale. El trayecto de ida y vuelta por el San Lorenzo ofrece la mejor vista de la ciudad: el Château Frontenac iluminado y el casco antiguo encaramado al acantilado.
 
-Si prefiere no dejar tierra firme, el funicular le subirá de nuevo a la terraza Dufferin, donde podrá recorrer el paseo de tablas con el río a sus pies.
+Si prefiere no dejar tierra firme, el funicular le subirá de nuevo a la terraza Dufferin hasta las 21:00, o hasta las 22:00 desde el día de San Juan Bautista (St-Jean-Baptiste Day) hasta el Día del Trabajo. Pasada esa hora, suba a pie por la Côte de la Montagne. Arriba podrá recorrer el paseo de tablas con el río a sus pies.

@@ -20,7 +20,7 @@ faq:
 
 Basta con cruzar Charles Street desde Boston Common para notar cómo cambia el terreno bajo los pies. Boston Common es césped pisoteado y explanadas abiertas; el Public Garden, trazado en 1837 como el primer jardín botánico público de Estados Unidos, es otra cosa: senderos de grava curvos, verjas de hierro fundido y parterres que de verdad se plantan siguiendo un calendario, con tulipanes en primavera y cannas y salvias hacia mediados de verano.
 
-Todo el parque es compacto, apenas unas 24 hectáreas, así que se puede recorrer cada sendero en menos de una hora. La mayoría de la gente, sin embargo, no lo hace de un tirón: se detiene en el estanque, junto a los patitos o bajo la sombra cercana al Ether Monument, y en realidad esa es precisamente la gracia del lugar.
+Todo el parque es compacto, apenas unas 10 hectáreas, así que se puede recorrer cada sendero en menos de una hora. La mayoría de la gente, sin embargo, no lo hace de un tirón: se detiene en el estanque, junto a los patitos o bajo la sombra cercana al Ether Monument, y en realidad esa es precisamente la gracia del lugar.
 
 ## El estanque y los botes-cisne
 

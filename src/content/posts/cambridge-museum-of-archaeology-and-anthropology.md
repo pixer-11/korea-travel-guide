@@ -43,29 +43,30 @@ tags:
   - "hidden gem"
 quickAnswer: "The Museum of Archaeology and Anthropology sits on Downing Street in central Cambridge, a few minutes' walk from the Grand Arcade and Lion Yard shops. It's open Tuesday to Saturday from 10am to 5pm and Sunday from 12pm to 5pm, and closed on Mondays. Allow 60 to 90 minutes, and plan your route around the towering Haida totem pole that rises through the stairwell."
 faq:
-  - q: "When is the Museum of Archaeology and Anthropology open?"
-    a: "Tuesday to Saturday from 10am to 5pm, and Sunday from 12pm to 5pm. It is closed every Monday."
-  - q: "How long should I spend at MAA?"
-    a: "Plan for 60 to 90 minutes to see the archaeology and anthropology galleries and the totem pole. Allow more if a temporary exhibition interests you."
-  - q: "How do I find the entrance?"
-    a: "Go through the archway on Downing Street into the Downing Site courtyard, then follow the signs. The Sedgwick Museum of Earth Sciences is on the same site."
-  - q: "How do I get there from Cambridge station?"
-    a: "Walk about 20 to 25 minutes via Hills Road and Regent Street, or take a bus to the Drummer Street or St Andrew's Street area, a few minutes' walk away. Parking in the centre is limited, so drivers should use Park and Ride."
-  - q: "What else is nearby?"
-    a: "The Sedgwick Museum shares the site. The Whipple Museum is on Free School Lane, the Fitzwilliam Museum is about ten minutes away on Trumpington Street, and Pembroke and Downing colleges are close by."
+  - q: When is the Museum of Archaeology and Anthropology open?
+    a: Tuesday to Saturday from 10am to 5pm, and Sunday from 12pm to 5pm. It is closed every Monday.
+  - q: How long should I spend at MAA?
+    a: Plan for 60 to 90 minutes to see the archaeology and anthropology galleries and the totem pole. Allow more if a temporary exhibition interests you.
+  - q: How do I find the entrance?
+    a: The main entrance is directly on Downing Street. The Sedgwick Museum of Earth Sciences is on the same site.
+  - q: How do I get there from Cambridge station?
+    a: Walk about 20 to 25 minutes via Hills Road and Regent Street, or take a bus to the Drummer Street or St Andrew's Street area, a few minutes' walk away. Parking in the centre is limited, so drivers should use Park and Ride.
+  - q: What else is nearby?
+    a: The Sedgwick Museum shares the site. The Whipple Museum is on Free School Lane, the Fitzwilliam Museum is about ten minutes away on Trumpington Street, and Pembroke and Downing colleges are close by.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A totem pole in a stairwell
 
-You climb a staircase and a carved Haida pole climbs beside you. It is one of the tallest objects in any British museum, and its painted cedar faces go up through several floors of a Victorian-era university building on the Downing Site. You come level with a new set of figures at every landing.
+You climb a staircase and a carved Haida pole climbs beside you. It is one of the tallest objects in any British museum, and its painted cedar faces go up through several floors of an early 20th-century university building on the Downing Site. You come level with a new set of figures at every landing.
 
 That pole sums up the Museum of Archaeology and Anthropology, which everyone in Cambridge calls MAA. The collection is serious university material, built from more than a century of fieldwork. The museum's own summary of it, "from totem poles to teapots", is accurate.
 
 ## Why it gets overlooked
 
-Most visitors to Cambridge head for King's College Chapel and the Backs. The rest go to the Fitzwilliam Museum on Trumpington Street. MAA is tucked behind an archway on Downing Street, inside a block of science departments, so it's easy to walk past.
+Most visitors to Cambridge head for King's College Chapel and the Backs. The rest go to the Fitzwilliam Museum on Trumpington Street. MAA sits on Downing Street, among a block of science departments, so it's easy to walk past.
 
 That works in your favour. The galleries tend to be calmer than the town's headline sights. You can stand at a case of Pacific barkcloth or Stone Age hand axes without anyone leaning over your shoulder. Visitors rate it highly, but far fewer people review it than the colleges a few streets away.
 
@@ -79,17 +80,17 @@ The building is arranged in layers, and the layout follows the collection:
 
 The cases are dense in the old university way. Labels are detailed and tend to explain where an object came from and how it reached Cambridge. More and more of them also cover the questions that history now raises.
 
-## Walking the Downing Site gate
+## Finding the entrance
 
-The entrance is easy to miss, so here's how it works:
+A few things to know before you go:
 
-- **Find the archway:** go in through the gateway on Downing Street into the Downing Site courtyard, then follow the MAA signs. The Sedgwick Museum of Earth Sciences shares the same site, so you can see both on one trip.
+- **Use the street entrance:** the main door is directly on Downing Street. The Sedgwick Museum of Earth Sciences shares the same site, so you can see both on one trip.
 - **Plan around Mondays:** MAA is closed every Monday. On Sundays it opens at 12pm instead of 10am, so a Sunday morning plan won't work.
 - **Admission:** entry has long been free. Donation points sit near the entrance, and the official website has current details for special exhibitions.
 - **Start high, finish low:** go up first so you see the totem pole from the top landing, then work down through the galleries.
 - **Photography:** rules can vary by gallery and exhibition, so read the signs before you raise a camera.
 
-Arriving at 10am on a weekday usually puts you ahead of any school groups, which tend to come mid-morning in term time. University term also changes the feel of the street outside. Lecture changeovers fill Downing Street with students on bikes, so look both ways at the archway.
+Arriving at 10am on a weekday usually puts you ahead of any school groups, which tend to come mid-morning in term time. University term also changes the feel of the street outside. Lecture changeovers fill Downing Street with students on bikes, so look both ways as you step out.
 
 ## Getting there on foot
 

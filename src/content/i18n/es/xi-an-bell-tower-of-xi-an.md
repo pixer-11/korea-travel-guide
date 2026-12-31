@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: xi-an-bell-tower-of-xi-an
-srcHash: '40939907c582'
+srcHash: '921c9b1ed99d'
 title: 'Torre de la Campana de Xi''an: Guía de Viaje (4.5★)'
-description: 'La Torre de la Campana de Xi''an se alza en el centro exacto de la ciudad amurallada, en el cruce de Beiyuanmen, Xi Dajie, Dong Dajie y Nan Dajie, y se llega a ella por un paso subterráneo peatonal con salidas sincronizadas con los semáforos. 4.5★ (829 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Torre de la Campana de Xi'an se alza en el centro exacto de la ciudad amurallada, en el cruce de Beiyuanmen, Xi Dajie, Dong Dajie y Nan Dajie, y se llega a ella por un paso subterráneo peatonal con salidas sincronizadas con los semáforos. Construida en 1384 durante la dinastía Ming, es más pequeña de lo que sugiere el bullicio del cercano Barrio Musulmán, y está realmente poco visitada teniendo en cuenta su ubicación. Basta con dedicarle entre 30 y 45 minutos, y se puede combinar con la Torre del Tambor, a cinco minutos a pie hacia el noroeste.
+description: 'La Torre de la Campana de Xi''an se alza en el centro exacto de la ciudad amurallada, en el cruce de Bei Dajie, Xi Dajie, Dong Dajie y Nan Dajie, y se llega a ella por un paso subterráneo peatonal. 4.5★ (829 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Torre de la Campana de Xi'an se alza en el centro exacto de la ciudad amurallada, en el cruce de Bei Dajie, Xi Dajie, Dong Dajie y Nan Dajie, y se llega a ella por un paso subterráneo peatonal. Construida en 1384 durante la dinastía Ming, es más pequeña de lo que sugiere el bullicio del cercano Barrio Musulmán, y está realmente poco visitada teniendo en cuenta su ubicación. Basta con dedicarle entre 30 y 45 minutos, y se puede combinar con la Torre del Tambor, a cinco minutos a pie hacia el noroeste.
 faq:
   - q: ¿Cómo se llega a la Torre de la Campana de Xi'an?
     a: Hay que tomar la Línea 2 del metro hasta la estación Bell Tower; las salidas conducen directamente al paso subterráneo peatonal bajo la torre. También se puede llegar caminando en 10 minutos desde la Puerta Sur de la muralla de la ciudad.
@@ -20,13 +20,13 @@ faq:
 
 ## Cómo encontrar la entrada
 
-La torre se levanta sobre una isleta de tráfico, así que no se puede acceder directamente desde la calle. Un paso subterráneo peatonal, al que se entra desde cualquiera de las cuatro esquinas circundantes, sale a la superficie justo debajo de la estructura. La señalización interior es bilingüe y el trayecto dura menos de tres minutos. Antes de subir, hay que buscar la ventanilla de venta de entradas en la base, ya que no existe una puerta a nivel de calle.
+La torre se levanta sobre una isleta de tráfico, así que no se puede acceder directamente desde la calle. Un paso subterráneo peatonal, al que se entra desde cualquiera de las cuatro esquinas circundantes, sale a la superficie justo debajo de la estructura. La señalización interior es bilingüe y el trayecto dura menos de tres minutos. Antes de subir, hay que buscar la ventanilla de venta de entradas en la base, ya que no existe una puerta a nivel de calle. Las salas interiores cerraron por obras el 11 de octubre de 2026 y estaba previsto que reabrieran después del 15 de noviembre de 2026, mientras que el mirador siguió abierto, así que conviene preguntar en la ventanilla si las salas están abiertas.
 
 ## Qué guarda la estructura de la dinastía Ming
 
 Construida en 1384, la torre se ubicaba originalmente medio kilómetro al oeste y fue trasladada a su emplazamiento actual en 1582 para marcar el verdadero centro de la ciudad. La superestructura de madera se asienta sobre una plataforma de ladrillo de unos 9 metros de altura, y el conjunto alcanza aproximadamente 36 metros.
 
-En el interior, un pequeño museo exhibe un conjunto de campanas de bronce que son réplicas (la campana Ming original, agrietada, se conserva por separado), además de mobiliario y caligrafía de la época Qing. Varias veces al día, a horas programadas —normalmente a media mañana y a primera hora de la tarde—, se reproducen grabaciones de toques de campana y tambor.
+En el interior, un pequeño museo exhibe un conjunto de campanas de bronce que son réplicas (la campana Jingyun de la dinastía Tang que antaño colgaba aquí está desde 1953 en el Museo del Bosque de Estelas, y en la torre cuelga una réplica), además de mobiliario y caligrafía de la época Qing. Varias veces al día, a horas programadas —normalmente a media mañana y a primera hora de la tarde—, se reproducen grabaciones de toques de campana y tambor.
 
 Para la mayoría de los visitantes, el verdadero atractivo es el balcón que rodea la torre. Desde allí se obtiene una vista en línea recta de las cuatro avenidas principales de Xi'an, además de una vista despejada del tejado de la Torre del Tambor, al otro lado de la plaza. Al atardecer, la torre se ilumina de dorado contra el cielo oscurecido y puede verse desde varias manzanas de distancia.
 

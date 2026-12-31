@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-museum-of-archaeology-and-anthropology
-srcHash: 'e74e03be24b6'
+srcHash: '0265a4f42c77'
 title: 'Museo de Arqueología y Antropología: guía de viaje de Cambridge'
 description: 'En pleno centro de Cambridge, en Downing Street y a pocos minutos a pie de los comercios de Grand Arcade y Lion Yard, se encuentra el Museo de Arqueología y Antropología. 4.7★ (487 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Cambridge, en Downing Street y a pocos minutos a pie de los comercios de Grand Arcade y Lion Yard, se encuentra el Museo de Arqueología y Antropología (Museum of Archaeology and Anthropology). Abre de martes a sábado de 10am a 5pm y los domingos de 12pm a 5pm. Los lunes permanece cerrado. Calcule entre 60 y 90 minutos para la visita y organice su recorrido en torno al imponente tótem haida que se eleva por el hueco de la escalera.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al MAA?
     a: Entre 60 y 90 minutos bastan para recorrer las salas de arqueología y antropología y contemplar el tótem. Si le atrae alguna exposición temporal, reserve más tiempo.
   - q: ¿Cómo se llega a la entrada?
-    a: Cruce el arco de Downing Street, entre en el patio del Downing Site y siga las indicaciones. En el mismo recinto se encuentra también el Museo Sedgwick de Ciencias de la Tierra (Sedgwick Museum of Earth Sciences).
+    a: La entrada principal está directamente en Downing Street. En el mismo recinto se encuentra también el Museo Sedgwick de Ciencias de la Tierra (Sedgwick Museum of Earth Sciences).
   - q: ¿Cómo se llega desde la estación de Cambridge?
     a: A pie se tarda unos 20 a 25 minutos por Hills Road y Regent Street. También puede tomar un autobús hasta la zona de Drummer Street o St Andrew's Street, a pocos minutos andando. Como en el centro apenas hay aparcamiento, a quienes viajen en coche les conviene utilizar los aparcamientos disuasorios Park and Ride.
   - q: ¿Qué más hay cerca?
@@ -20,13 +20,13 @@ faq:
 
 ## Un tótem en el hueco de la escalera
 
-A medida que sube la escalera, un tótem haida tallado asciende a su lado. Se trata de uno de los objetos más altos de cualquier museo británico: sus rostros pintados en madera de cedro atraviesan varias plantas de un edificio universitario de época victoriana situado en el Downing Site. En cada rellano, el visitante queda a la altura de un nuevo grupo de figuras.
+A medida que sube la escalera, un tótem haida tallado asciende a su lado. Se trata de uno de los objetos más altos de cualquier museo británico: sus rostros pintados en madera de cedro atraviesan varias plantas de un edificio universitario de principios del siglo XX situado en el Downing Site. En cada rellano, el visitante queda a la altura de un nuevo grupo de figuras.
 
 Ese tótem resume a la perfección el Museo de Arqueología y Antropología (Museum of Archaeology and Anthropology), al que en Cambridge todo el mundo llama MAA. Sus fondos son material universitario de primer orden, reunido a lo largo de más de un siglo de trabajo de campo. El propio museo los describe como una colección que va «de los tótems a las teteras», y no le falta razón.
 
 ## Por qué pasa desapercibido
 
-La mayoría de quienes visitan Cambridge se dirigen a la capilla del King's College y a los Backs, y el resto acude al Museo Fitzwilliam, en Trumpington Street. El MAA, en cambio, queda escondido tras un arco de Downing Street, dentro de un conjunto de departamentos científicos, de modo que es fácil pasar por delante sin reparar en él.
+La mayoría de quienes visitan Cambridge se dirigen a la capilla del King's College y a los Backs, y el resto acude al Museo Fitzwilliam, en Trumpington Street. El MAA, en cambio, está en Downing Street, entre un conjunto de departamentos científicos, de modo que es fácil pasar por delante sin reparar en él.
 
 Eso juega a su favor. Sus salas suelen estar más tranquilas que los grandes reclamos de la ciudad, y uno puede detenerse ante una vitrina de tejidos de corteza del Pacífico o de hachas de mano de la Edad de Piedra sin que nadie se le asome por encima del hombro. Los visitantes lo valoran muy bien, aunque recibe muchas menos reseñas que los colleges situados a pocas calles.
 
@@ -40,17 +40,17 @@ El edificio se organiza por niveles, y esa distribución refleja la propia colec
 
 Las vitrinas, repletas de piezas, responden a la tradición de los antiguos museos universitarios. Las cartelas son minuciosas y suelen explicar de dónde procede cada objeto y cómo llegó a Cambridge. Cada vez son más las que abordan también los interrogantes que hoy plantea esa historia.
 
-## La entrada por el Downing Site
+## Cómo encontrar la entrada
 
-Como la entrada pasa fácilmente inadvertida, conviene saber lo siguiente:
+Antes de ir, conviene saber lo siguiente:
 
-- **Busque el arco:** entre por el portalón de Downing Street hasta el patio del Downing Site y siga las señales del MAA. El Museo Sedgwick de Ciencias de la Tierra se encuentra en el mismo recinto, así que puede visitar ambos en una sola salida.
+- **Use la entrada de la calle:** la puerta principal está directamente en Downing Street. El Museo Sedgwick de Ciencias de la Tierra se encuentra en el mismo recinto, así que puede visitar ambos en una sola salida.
 - **Tenga en cuenta los lunes:** el MAA cierra todos los lunes. Los domingos no abre a las 10am, sino a las 12pm, por lo que no sirve para un plan de domingo por la mañana.
 - **Entrada:** desde hace tiempo es gratuita. Junto a la entrada hay puntos para dejar donativos, y en la web oficial figura la información actualizada sobre las exposiciones especiales.
 - **Empiece arriba y termine abajo:** suba primero para contemplar el tótem desde el último rellano y luego vaya descendiendo por las salas.
 - **Fotografía:** las normas pueden variar según la sala y la exposición, así que lea los carteles antes de sacar la cámara.
 
-Si llega a las 10am un día laborable, normalmente se adelantará a los grupos escolares, que durante el curso suelen aparecer a media mañana. El periodo lectivo de la universidad también transforma el ambiente de la calle: en los cambios de clase, Downing Street se llena de estudiantes en bicicleta, de modo que mire bien a ambos lados al salir por el arco.
+Si llega a las 10am un día laborable, normalmente se adelantará a los grupos escolares, que durante el curso suelen aparecer a media mañana. El periodo lectivo de la universidad también transforma el ambiente de la calle: en los cambios de clase, Downing Street se llena de estudiantes en bicicleta, de modo que mire bien a ambos lados al salir a la calle.
 
 ## Cómo llegar a pie
 

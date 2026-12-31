@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: heidelberg-kornmarkt
-srcHash: '13b8ec06fbc0'
+srcHash: 'a7862e75d748'
 title: 'Kornmarkt: guía de viaje de Heidelberg (4.7★)'
 description: A pocos pasos al este del Marktplatz, en pleno casco antiguo (Altstadt) de Heidelberg, se encuentra la pequeña plaza empedrada de Kornmarkt. Con una valoración de 4.7★ (393 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'En pleno casco antiguo (Altstadt) de Heidelberg, a pocos pasos al este del Marktplatz, se encuentra Kornmarkt, una pequeña plaza empedrada. Desde ella se contempla de cerca la imagen más clásica de la ciudad: el castillo de Heidelberg, que se alza en la ladera justo encima. Junto a la plaza está también la estación inferior del funicular Bergbahn. Al tratarse de un espacio público, se puede visitar a cualquier hora del día o de la noche; si prefiere disfrutarla casi en solitario, acuda a primera hora de la mañana o cuando ya haya anochecido.'
@@ -29,8 +29,8 @@ La plaza es pequeña, está empedrada y asciende suavemente hacia la colina. La 
 Encontrar la plaza no tiene ninguna dificultad. Queda a una manzana corta al este del Marktplatz, donde se levantan la iglesia del Espíritu Santo (Heiliggeistkirche) y el ayuntamiento (Rathaus).
 
 - **A pie:** recorra la Hauptstraße hasta el Marktplatz y siga hacia el este dejando atrás el ayuntamiento. El Puente Viejo (Alte Brücke) queda a unos cinco minutos hacia el norte.
-- **En autobús:** la parada más cercana es Rathaus/Bergbahn, en el lado del casco antiguo que da al Neckar.
-- **Hasta el castillo:** la estación Kornmarkt del Bergbahn se encuentra en un extremo de la plaza. El funicular sube hasta el castillo y continúa luego hasta Molkenkur y la cima del Königstuhl.
+- **En autobús:** la parada más cercana es Rathaus/Bergbahn, que da servicio a la estación Kornmarkt del funicular.
+- **Hasta el castillo:** la estación Kornmarkt del Bergbahn se encuentra en un extremo de la plaza. El funicular sube hasta el castillo y continúa luego hasta Molkenkur y la cima del Königstuhl. Del 4 de octubre de 2027 al 7 de abril de 2028 no funciona, y un autobús sustitutorio une Kornmarkt, el castillo y Molkenkur.
 - **Subida a pie:** muy cerca arranca el sendero del Burgweg, una subida corta y empinada sobre adoquines que lleva hasta los jardines del castillo.
 
 Para la plaza en sí, calcule entre 15 y 30 minutos. Es una parada lógica entre el Marktplatz y la subida al castillo, ya sea en funicular o a pie.

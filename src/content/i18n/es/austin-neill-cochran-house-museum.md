@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: austin-neill-cochran-house-museum
-srcHash: 'eaee58ccca06'
+srcHash: '823431b13908'
 title: 'Museo Casa Neill-Cochran: guía de viaje de Austin (4.6★)'
 description: En el barrio de West Campus de Austin, a pocas cuadras al oeste de la Universidad de Texas, se alza el Museo Casa Neill-Cochran (Neill-Cochran House Museum), una mansión neogriega de 1855 situada en 2310 San Gabriel St. Tiene una valoración de 4.6★ (238 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Museo Casa Neill-Cochran (Neill-Cochran House Museum) ocupa una mansión neogriega de 1855 en 2310 San Gabriel St, dentro del barrio de West Campus de Austin y a pocas cuadras al oeste de la Universidad de Texas. Abre de miércoles a domingo, de 11am a 4pm, y cierra los lunes y los martes. La visita dura aproximadamente una hora. Antes de ir, consulte en el sitio web oficial del museo la información sobre visitas guiadas y entradas.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Por qué tiene importancia arquitectónica la casa?
     a: Se trata de una mansión neogriega de 1855 obra de Abner Cook, el maestro constructor que levantó también la Mansión del Gobernador de Texas. En ella se aprecian el pórtico y la balaustrada que caracterizan su estilo.
   - q: ¿Qué más hay cerca?
-    a: El campus de la Universidad de Texas queda a pocas cuadras hacia el este y, más allá, se encuentran el Harry Ransom Center y el Museo de Arte Blanton (Blanton Museum of Art). Hacia el oeste está Pease Park. La Mansión del Gobernador se halla en el centro, junto al Capitolio.
+    a: El campus de la Universidad de Texas queda a pocas cuadras hacia el este; el Harry Ransom Center está en el lado más cercano del campus, en la calle 21, y el Museo de Arte Blanton (Blanton Museum of Art), en el bulevar Martin Luther King Jr. Hacia el oeste está Pease Park. La Mansión del Gobernador se halla en el centro, junto al Capitolio.
 ---
 
 ## Un pórtico entre bloques de apartamentos
@@ -59,6 +59,6 @@ Algunos consejos prácticos:
 
 ## Cómo combinarla con el resto del centro de Austin
 
-La visita encaja sin dificultad en una tarde por los alrededores del campus. Justo al este se extiende la Universidad de Texas. En el extremo opuesto del campus se encuentran el Harry Ransom Center y el Museo de Arte Blanton (Blanton Museum of Art), a los que se llega dando un paseo o tras un breve trayecto.
+La visita encaja sin dificultad en una tarde por los alrededores del campus. Justo al este se extiende la Universidad de Texas. El Harry Ransom Center está en el lado más cercano del campus, en la calle 21 junto a Guadalupe, y el Museo de Arte Blanton (Blanton Museum of Art), en el bulevar Martin Luther King Jr. A cualquiera de los dos se llega dando un paseo o tras un breve trayecto.
 
 Si, en cambio, se dirige hacia el oeste, llegará a Pease Park, una larga franja verde junto al arroyo Shoal Creek ideal para pasear después de la visita. Para completar la historia de Abner Cook, acérquese al centro y visite la Mansión del Gobernador de Texas, junto al Capitolio: allí se ve al mismo arquitecto trabajando a mayor escala un año después.

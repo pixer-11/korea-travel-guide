@@ -1,6 +1,6 @@
 ---
 title: "Times Square Ball: New York Travel Guide"
-description: "The Times Square Ball sits on top of One Times Square at 1471 Broadway in Midtown Manhattan, New York, and it drops at midnight every New Year's Eve."
+description: The Times Square Ball sits on top of One Times Square at 1475 Broadway in Midtown Manhattan, New York, and it drops at midnight every New Year's Eve.
 country: "United States"
 region: "New York"
 category: "attraction"
@@ -40,20 +40,21 @@ place:
 tags:
   - "new york"
   - "New Year's Eve"
-quickAnswer: "The Times Square Ball sits on top of One Times Square at 1471 Broadway in Midtown Manhattan, New York, and it drops at midnight every New Year's Eve. The rest of the year it stays up on its pole, and you can see it from the street at any hour without a ticket. The closest subway is Times Sq–42 St."
+quickAnswer: The Times Square Ball sits on top of One Times Square at 1475 Broadway in Midtown Manhattan, New York, and it drops at midnight every New Year's Eve. The rest of the year it stays at the top of the tower, where you can see it from the street without a ticket, though it is lowered at times for paying visitors on the deck. The closest subway is Times Sq–42 St.
 faq:
-  - q: "Can you see the Times Square Ball when it isn't New Year's Eve?"
-    a: "Yes. Since 2009 the ball has stayed on top of One Times Square all year, and it's lit at night. You can see it from the street at any hour. The TKTS red steps in Duffy Square give a clear view straight down the square."
-  - q: "Which subway station is closest?"
-    a: "Times Sq–42 St, served by the 1, 2, 3, 7, N, Q, R, W and S trains. On December 31, police close some exits and streets around the square, so many people walk in from Sixth or Eighth Avenue."
-  - q: "When does the ball actually drop?"
-    a: "It rises up the pole at 6pm on December 31 and starts its 60-second descent at 11:59pm. It reaches the bottom at midnight, when the new year's numerals light up and the confetti falls."
-  - q: "Do you need a ticket to watch the ball drop in person?"
-    a: "No. Watching from the public street is free. You go through NYPD screening and then into barricaded viewing pens. Large bags, backpacks, umbrellas and alcohol aren't allowed. If you leave your pen, you can't get back in."
-  - q: "How long do people wait on New Year's Eve?"
-    a: "People who want a view of the ball usually arrive in the early afternoon and stand for many hours. There are no public restrooms in the pens, so most eat beforehand and dress in warm layers."
+  - q: Can you see the Times Square Ball when it isn't New Year's Eve?
+    a: Yes. Since 2009 the ball has stayed on top of One Times Square nearly all year, and it's lit at night. It is lowered at times for visitors inside the building, but most of the time you can see it from the street. The TKTS red steps in Duffy Square give a clear view straight down the square.
+  - q: Which subway station is closest?
+    a: Times Sq–42 St, served by the 1, 2, 3, 7, N, Q, R, W and S trains. On December 31, police close some exits and streets around the square, so many people walk in from Sixth or Eighth Avenue.
+  - q: When does the ball actually drop?
+    a: It rises up the pole at 6pm on December 31 and starts its 60-second descent at 11:59pm. It reaches the bottom at midnight, when the new year's numerals light up and the confetti falls.
+  - q: Do you need a ticket to watch the ball drop in person?
+    a: No. Watching from the public street is free. You go through NYPD screening and then into barricaded viewing pens. Large bags, backpacks, umbrellas and alcohol aren't allowed. If you leave your pen, you can't get back in.
+  - q: How long do people wait on New Year's Eve?
+    a: People who want a view of the ball usually arrive in the early afternoon and stand for many hours. There are no public restrooms in the pens, so most eat beforehand and dress in warm layers.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Look up, past the billboards
@@ -64,11 +65,11 @@ From December 31 into January 1 it is the most-watched object in the city. On an
 
 ## Crystal, light and a long history
 
-The current ball is a geodesic sphere 12 feet across. Its surface is 2,688 Waterford crystal triangles, lit by 32,256 LEDs that can produce millions of colour combinations. It weighs close to six tons.
+The current ball, the Constellation Ball, is a sphere 12.5 feet across. Its surface carries 5,280 circular Waterford crystals, each lit by its own LED puck. It weighs 12,350 pounds.
 
 The tradition goes back to New Year's Eve 1907, when the first ball, made of iron and wood, came down the pole. That came three years after The New York Times began celebrating New Year on the square. The drop was paused in 1942 and 1943 because of wartime dimouts. Crowds still gathered for a minute of silence and chimes from a sound truck.
 
-Since 2009 the ball has stayed at the top of the tower all year. It glows over the square every night, not just one.
+Since 2009 the ball has stayed at the top of the tower nearly all year. It glows over the square every night, not just one.
 
 ## The ball drop and confetti shower
 
@@ -99,4 +100,4 @@ For most visitors, this is the better trip. The site is open around the clock, a
 
 The red glass steps over the TKTS booth in Duffy Square, between 46th and 47th Streets, are the classic place to stand. From the top you look straight down the square to One Times Square. Fifteen minutes is enough for photos.
 
-From there it's a short walk to Bryant Park and the New York Public Library on 42nd Street, or west into the Broadway theatre blocks. If you want a closer look at a ball, retired versions have been shown around Times Square and in the Alliance's displays over the years. The current ball stays at the top of its pole.
+From there it's a short walk to Bryant Park and the New York Public Library on 42nd Street, or west into the Broadway theatre blocks. If you want a closer look, ticketed visits inside One Times Square show the current ball and five historic balls up close.

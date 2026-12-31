@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: stuttgart-karlsplatz
-srcHash: '1b0e7108901f'
+srcHash: '7ea7d3ac1bb3'
 title: 'Karlsplatz: guía de viaje de Stuttgart (4.5★)'
 description: 'Arbolada y recogida, la Karlsplatz se esconde tras el Altes Schloss, en pleno centro de Stuttgart, a pocos minutos a pie de la Schlossplatz y la Charlottenplatz. 4.5★ (702 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Arbolada y recogida, la Karlsplatz se esconde tras el Altes Schloss, en pleno centro de Stuttgart, a pocos minutos a pie de la Schlossplatz y la Charlottenplatz. Si le interesa el mercadillo, vaya un sábado; si prefiere media hora de calma junto a la estatua del káiser Guillermo I, cualquier día laborable es bueno, antes de entrar en el museo del castillo o en la vecina Markthalle.
 faq:
   - q: ¿Dónde se encuentra exactamente la Karlsplatz de Stuttgart?
-    a: Está en el centro de la ciudad (70173 Stuttgart), en el lado sur del Altes Schloss y junto a la Planie. La Schlossplatz, la Schillerplatz y la Markthalle quedan a pocos minutos a pie.
+    a: Está en el centro de la ciudad (70173 Stuttgart), en el lado este del Altes Schloss y junto a la Planie. La Schlossplatz, la Schillerplatz y la Markthalle quedan a pocos minutos a pie.
   - q: ¿Cuándo se celebra el mercadillo de la Karlsplatz?
     a: Tradicionalmente tiene lugar los sábados. Como las fechas y los horarios pueden cambiar en torno a los festivos y los eventos municipales, conviene consultar la web del Ayuntamiento de Stuttgart o la agenda local antes de ir.
   - q: ¿Cómo se llega a la Karlsplatz en transporte público?
@@ -53,7 +53,7 @@ Las mejores piezas suelen desaparecer pronto, cuando comerciantes y coleccionist
 
 ## Cómo llegar a pie o en Stadtbahn
 
-Como la Karlsplatz está en pleno centro, lo más cómodo suele ser ir andando. Desde la estación central (Stuttgart Hauptbahnhof), baje por la Königstraße hasta la Schlossplatz y después rodee el Altes Schloss hasta su lado sur; en total, unos 15 minutos.
+Como la Karlsplatz está en pleno centro, lo más cómodo suele ser ir andando. Desde la estación central (Stuttgart Hauptbahnhof), baje por la Königstraße hasta la Schlossplatz y después rodee el Altes Schloss hasta su lado este; en total, unos 15 minutos.
 
 Si prefiere el Stadtbahn, bájese en **Charlottenplatz**, uno de los principales nudos de la red, donde paran varias líneas U. Desde allí hay unos minutos a pie hacia el oeste por la Planie. La parada **Rathaus** también le deja muy cerca.
 

@@ -58,13 +58,14 @@ faq:
   - q: How do I get to Old St Paul's in Wellington?
     a: It is at 34 Mulgrave Street, Pipitea. That is a few minutes' walk from Wellington Railway Station and a short walk north of Parliament and the Beehive. Parking nearby is limited, so walking or taking the train is easier.
   - q: What are the opening hours?
-    a: It opens 10am–4pm every day. Hours can change with the season, and the building can close for weddings, funerals or events, so check the Heritage New Zealand Old St Paul's page before you go.
+    a: It opens 10am–4pm daily, but is closed on Good Friday and Christmas Day and until 1pm on Anzac Day. Hours can change with the season, and the building can close for weddings, funerals or events, so check the Heritage New Zealand Old St Paul's page before you go.
   - q: How long should I spend there?
     a: About 30 minutes for a self-guided look, or up to an hour if you join a guided tour or read the memorial windows and plaques in detail.
   - q: What else is nearby?
     a: Parliament and the Beehive, Wellington Cathedral of St Paul and the National Library on Molesworth Street, Katherine Mansfield House & Garden in Thorndon, and the waterfront beyond the railway station.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Pull open the door on Mulgrave Street and the noise of government Wellington stops. Inside, everything is wood. Native timber columns rise into pointed arches, and dark beams cross the ceiling overhead. Coloured light falls from the stained glass onto the pews. This is a Gothic cathedral built in a country with plenty of forest and very little cut stone.
@@ -91,7 +92,7 @@ Parking in the government district is limited. Walking or arriving by train is t
 
 Thirty minutes is enough to walk the nave, read the windows and sit for a while. If you join a guided tour, or want to read the memorials and learn the building's history properly, plan on an hour.
 
-It opens 10am–4pm every day of the week. Heritage buildings change their hours through the year and close on some holidays. Because this is a working church, private weddings or funerals can also close it to visitors, so check the Heritage New Zealand Old St Paul's page on the day you plan to go.
+It opens 10am–4pm every day of the week. It is closed on Good Friday and Christmas Day, and until 1pm on Anzac Day. Because this is a working church, private weddings or funerals can also close it to visitors, so check the Heritage New Zealand Old St Paul's page on the day you plan to go.
 
 On weekends it is calmest between 10am and 1pm. Arriving at opening gives you the best chance of having the nave nearly to yourself. Afternoon light through the windows on the western side is a good reason to come back later, as long as you arrive well before the 4pm close.
 

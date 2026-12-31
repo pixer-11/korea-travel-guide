@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: guilin-reed-flute-cave
-srcHash: 'fc80a447fdd6'
+srcHash: '666b683a1f67'
 title: 'Cueva de la Flauta de Caña: Guía de viaje de Guilin'
-description: En el extremo noroeste de la ciudad de Guilin, la Cueva de la Flauta de Caña es una gruta de piedra caliza de 240 millones de años cuyas estalactitas y estanques reflejantes se transforman en un paisaje subterráneo casi irreal gracias a unas luces de neón.
-quickAnswer: En el extremo noroeste de la ciudad de Guilin, la Cueva de la Flauta de Caña es una gruta de piedra caliza de 240 millones de años cuyas estalactitas y estanques reflejantes se transforman en un paisaje subterráneo casi irreal gracias a unas luces de neón. Calcula entre 1 y 1.5 horas para el recorrido guiado a pie, y si prefieres tener las salas para ti solo en vez de ir detrás de una bandera turística, ve temprano en la mañana entre semana. Se entra comprando el boleto en la taquilla de la entrada del parque, en Lu Di Lu; lleva una chaqueta ligera, ya que la cueva se mantiene fresca y húmeda todo el año.
+description: En el extremo noroeste de la ciudad de Guilin, la Cueva de la Flauta de Caña es una gruta de piedra caliza cuyas estalactitas y estanques reflejantes se transforman en un paisaje subterráneo casi irreal gracias a unas luces de neón.
+quickAnswer: En el extremo noroeste de la ciudad de Guilin, la Cueva de la Flauta de Caña es una gruta de piedra caliza cuyas estalactitas y estanques reflejantes se transforman en un paisaje subterráneo casi irreal gracias a unas luces de neón. Calcula entre 1 y 1.5 horas para el recorrido guiado a pie, y si prefieres tener las salas para ti solo en vez de ir detrás de una bandera turística, ve temprano en la mañana entre semana. Se entra comprando el boleto en la taquilla de la entrada del parque, en Lu Di Lu; lleva una chaqueta ligera, ya que la cueva se mantiene fresca y húmeda todo el año.
 faq:
   - q: ¿Cuánto tiempo debo dedicarle a la Cueva de la Flauta de Caña?
     a: 'Calcula entre 1 y 1.5 horas: el circuito guiado a pie recorre unos 500 metros por las salas principales, a lo que hay que sumar el tiempo para ir y volver de la entrada.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El nombre viene de las cañas que antes crecían en la boca de la cueva y que se usaban para fabricar flautas, un detalle casi pintoresco que pierde todo su encanto ingenuo en cuanto uno entra, porque nada aquí dentro resulta pintoresco. La Cueva de la Flauta de Caña lleva formándose unos 240 millones de años, y la disolución kárstica que la esculpió ha dejado un paisaje genuinamente extraño de cortinas de piedra, columnas y formaciones de flujo calcáreo que los lugareños apodaron con razón "el Palacio de las Artes Naturales".
+El nombre viene de las cañas que antes crecían en la boca de la cueva y que se usaban para fabricar flautas, un detalle casi pintoresco que pierde todo su encanto ingenuo en cuanto uno entra, porque nada aquí dentro resulta pintoresco. La Cueva de la Flauta de Caña era un lago subterráneo hace más de 700.000 años, antes de que el terreno se elevara y el agua se retirara, y la disolución kárstica que la esculpió ha dejado un paisaje genuinamente extraño de cortinas de piedra, columnas y formaciones de flujo calcáreo que los lugareños apodaron con razón "el Palacio de las Artes Naturales".
 
 Lo que la distingue de otras cuevas kársticas de los alrededores de Guilin es la iluminación: los diseñadores han bañado las formaciones con rojos, verdes, morados y ámbares cambiantes, de modo que una simple columna de piedra caliza de pronto parece un bosque de jade o un arrecife de coral. Es teatral, sin disculpas de por medio, y funciona.
 

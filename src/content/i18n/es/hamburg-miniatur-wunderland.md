@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hamburg-miniatur-wunderland
-srcHash: '5ea88125c830'
+srcHash: 'af2c15dcb574'
 title: 'Miniatur Wunderland: guía de viaje de Hamburgo (4.9★)'
 description: En varias plantas de un almacén de ladrillo rojo situado en Kehrwieder 2, en la Speicherstadt de Hamburgo y a pocos minutos a pie de la estación de U-Bahn Baumwall (U3), se encuentra Miniatur Wunderland, la maqueta ferroviaria más grande del mundo. 4.9★ (116,940 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: La maqueta ferroviaria más grande del mundo, Miniatur Wunderland, ocupa varias plantas de un almacén de ladrillo rojo en Kehrwieder 2, en plena Speicherstadt de Hamburgo y a pocos minutos a pie de la estación de U-Bahn Baumwall (U3). Conviene comprar en línea una entrada con hora asignada y reservar entre tres y cuatro horas para la visita. Los fines de semana es mejor no ir entre las 11:00 y las 23:00. Los momentos más tranquilos son el sábado a primera hora, cuando abre a las 8:00, y la última hora del viernes, de 18:00 a 19:00.
+quickAnswer: La maqueta ferroviaria más grande del mundo, Miniatur Wunderland, ocupa varias plantas de un almacén de ladrillo rojo en Kehrwieder 2, en plena Speicherstadt de Hamburgo y a pocos minutos a pie de la estación de U-Bahn Baumwall (U3). Conviene comprar en línea una entrada con hora asignada y reservar entre tres y cuatro horas para la visita. Abre los 365 días del año, pero el horario cambia de un día a otro, así que consulte el calendario de su web. Los fines de semana es mejor evitar la franja de 11:00 a 23:00 o llegar a la hora de apertura.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Miniatur Wunderland?
-    a: Entre semana, la hora con menos público es de 18:00 a 19:00, aunque esto solo vale para el viernes, ya que de lunes a jueves el recinto cierra a las 18:00. El fin de semana lo ideal es llegar el sábado a las 8:00, a la hora de apertura. La franja de mayor afluencia es la de 11:00 a 23:00 del fin de semana, así que conviene evitarla.
+    a: Entre semana, la hora con menos público es de 18:00 a 19:00, los días en que el recinto cierra más tarde. El fin de semana lo ideal es llegar por la mañana, a la hora de apertura. La franja de mayor afluencia es la de 11:00 a 23:00 del fin de semana, así que conviene evitarla.
   - q: ¿Cómo se llega a Miniatur Wunderland en transporte público?
     a: Tome la U3 hasta Baumwall. Desde allí se tarda menos de diez minutos a pie en llegar a Kehrwieder 2/Block D, en la Speicherstadt, cruzando el puente sobre el canal. También puede bajarse en Messberg (U1), aunque el paseo es algo más largo.
   - q: ¿Es necesario comprar las entradas con antelación?
-    a: Sí, sobre todo para los fines de semana y los periodos de vacaciones escolares. Los turnos de acceso se agotan, por lo que es recomendable reservar una entrada con fecha en la página web oficial, donde además figuran los precios actualizados.
+    a: No es obligatorio, pero el recinto lo recomienda mucho, sobre todo para los fines de semana y las vacaciones escolares. Aunque se agoten los turnos en línea, puede presentarse sin entrada, si bien la espera puede ser muy larga. Los precios actualizados figuran en la página web oficial.
   - q: ¿Cuánto tiempo hay que dedicar a Miniatur Wunderland?
     a: Calcule un mínimo de tres horas. La mayoría de los visitantes pasa allí entre tres y cuatro, y los grandes aficionados al modelismo ferroviario suelen quedarse más tiempo.
   - q: ¿Qué hay cerca para completar la visita?
@@ -39,22 +39,23 @@ El recorrido desemboca entre almacenes neogóticos de ladrillo coronados por tej
 
 ## Cuándo ir
 
-El horario cambia bastante según el día:
+Abre los 365 días del año y el horario cambia de un día a otro. La página web oficial lo indica para cada fecha. El calendario de enero de 2027 muestra hasta qué punto varía:
 
-- **De lunes a jueves:** de 9:00 a 18:00
-- **Viernes:** de 9:00 a 19:00
-- **Sábado:** de 8:00 a 0:00
-- **Domingo:** de 8:30 a 20:00
+- **Vacaciones escolares, del 2 al 4 de enero:** de 7:00 a 1:00
+- **Días laborables tranquilos a mediados de enero:** de 8:30 a 16:00
+- **Viernes después de las vacaciones:** de 8:30 a 21:00 o a 1:00
+- **Sábados después de las vacaciones:** de 7:30 a 1:00
+- **Domingos después de las vacaciones:** abre a las 7:30 o a las 8:00 y cierra entre las 21:00 y las 23:00
 
-Al tratarse de uno de los lugares más visitados de Alemania, es importante esquivar las aglomeraciones. Los fines de semana, la mayor afluencia se concentra desde media mañana hasta primera hora de la tarde-noche. Si solo puede ir en sábado, llegue a la apertura de las 8:00 y recorra las salas grandes antes de que aumente el público a media mañana.
+Al tratarse de uno de los lugares más visitados de Alemania, es importante esquivar las aglomeraciones. Los fines de semana, la mayor afluencia se concentra desde media mañana hasta primera hora de la tarde-noche. Si solo puede ir en sábado, llegue a la hora de apertura y recorra las salas grandes antes de que aumente el público a media mañana.
 
-Entre semana, la franja más tranquila es la de 18:00 a 19:00. Como el viernes es el único día que cierra tan tarde, una entrada para esa tarde le permitirá terminar la visita en la hora más sosegada.
+Entre semana, la franja más tranquila es la de 18:00 a 19:00, los días en que cierra más tarde. En la web también se publica una previsión de los tiempos de espera.
 
-Para los noctámbulos, la otra opción es el sábado, que cierra a medianoche. El ciclo de día y noche luce especialmente bien cuando también ha oscurecido en la ciudad.
+Para los noctámbulos, la otra opción es el sábado, que cierra tarde. El ciclo de día y noche luce especialmente bien cuando también ha oscurecido en la ciudad.
 
 ## Cómo entrar sin hacer cola
 
-Los turnos se agotan, sobre todo los fines de semana y durante las vacaciones escolares alemanas. Antes de ir, reserve en la página web oficial de Miniatur Wunderland una entrada con fecha y hora, donde también encontrará los precios y los posibles descuentos. Si se presenta sin entrada, puede que le toque esperar mucho o, en los días de máxima afluencia, que no consiga entrar.
+Los turnos se agotan, sobre todo los fines de semana y durante las vacaciones escolares alemanas. Antes de ir, reserve en la página web oficial de Miniatur Wunderland una entrada con fecha y hora, donde también encontrará los precios y los posibles descuentos. Aunque se agoten los turnos en línea, puede presentarse sin entrada, pero la espera puede ser muy larga. Hay una sala de espera con bebidas gratuitas.
 
 Una vez dentro, estos consejos le serán útiles:
 

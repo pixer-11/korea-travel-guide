@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kota-kinabalu-sabah-art-gallery
-srcHash: 'ed0e0f4fe1e5'
+srcHash: 'c1e2511db599'
 title: 'Sabah Art Gallery: Guía de viaje de Kota Kinabalu (4.4★)'
 description: 'La Sabah Art Gallery está en Jalan Shantung, en Kota Kinabalu, y abre de 9:00 a 16:00 todos los días excepto los lunes. 4.4★ (817 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Sabah Art Gallery está en Jalan Shantung, en Kota Kinabalu, y abre de 9:00 a 16:00 todos los días excepto los lunes. Es una visita sencilla y poco conocida, ideal para pasar una hora o dos bajo techo en una tarde calurosa o como pausa entre días de playa, con obras de artistas locales de Borneo e internacionales dentro de un llamativo edificio en forma de pirámide. Conviene ir un día de semana por la mañana para recorrer las salas con más calma y menos gente.
+quickAnswer: La Sabah Art Gallery está en Jalan Shantung, en Kota Kinabalu, y abre de 9:00 a 16:00 todos los días excepto los lunes. Es una visita sencilla y poco conocida, ideal para pasar una hora o dos bajo techo en una tarde calurosa o como pausa entre días de playa, con obras de artistas locales de Borneo e internacionales dentro de un llamativo edificio en forma de cesta. Conviene ir un día de semana por la mañana para recorrer las salas con más calma y menos gente.
 faq:
   - q: ¿Cuál es el horario de la Sabah Art Gallery?
     a: Abre de martes a domingo, de 9:00 a 16:00, y permanece cerrada todo el lunes. Conviene confirmar siempre antes de ir, por posibles cierres en días festivos.
@@ -20,20 +20,20 @@ faq:
 
 ## Por qué ir
 
-Aquí se viene a pasar una hora tranquila y con aire acondicionado que la mayoría de los visitantes de Kota Kinabalu ni siquiera contempla. El propio edificio ya es la primera sorpresa: una estructura escalonada, de forma piramidal, con tejados inclinados que evocan las tradicionales casas comunales (longhouses) en lugar de las torres de cristal del paseo marítimo. Al entrar, el ruido de la ciudad desaparece casi de inmediato.
+Aquí se viene a pasar una hora tranquila y con aire acondicionado que la mayoría de los visitantes de Kota Kinabalu ni siquiera contempla. El propio edificio ya es la primera sorpresa: una estructura en forma de cesta decorada con paneles de motivos culturales de los pueblos indígenas de Sabah. Al entrar, el ruido de la ciudad desaparece casi de inmediato.
 
 La Sabah Art Gallery es el principal espacio del estado dedicado al arte contemporáneo de Borneo, y su tamaño no le impide destacar. Allí se pueden ver pinturas, esculturas y piezas de técnica mixta de artistas sabahenses y malasios, a menudo junto a exposiciones internacionales itinerantes. No es el Louvre: es lo bastante pequeña como para recorrerla bien en menos de dos horas, y precisamente ahí radica su atractivo.
 
 ## Qué se puede ver dentro
 
-La disposición cambia según la exposición, ya que la galería rota sus muestras entre varias salas en lugar de mantener una colección fija permanente.
+La galería cuenta con más de 3,000 pinturas, tallas y esculturas y organiza más de una docena de exposiciones al año, así que lo que se ve cambia de una visita a otra.
 
 Conviene prestar atención a:
 
 - Obras que exploran las culturas indígenas de Sabah, con motivos kadazan-dusun, bajau y murut reinterpretados en la pintura y el textil contemporáneos
 - Piezas de batik y talla en madera junto a lienzos al óleo y acrílico
 - Exposiciones rotativas de artistas visitantes malasios y del sudeste asiático
-- Instalaciones ocasionales de fotografía o técnica mixta en las salas laterales más pequeñas
+- Instalaciones ocasionales de fotografía o técnica mixta
 
 Los textos de las paredes suelen estar en bahasa malayo e inglés, así que no hace falta adivinar el contexto. Conviene reservar entre 60 y 90 minutos para recorrer las salas sin prisa.
 

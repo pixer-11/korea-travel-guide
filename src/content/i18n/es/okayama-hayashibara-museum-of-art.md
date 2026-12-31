@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: okayama-hayashibara-museum-of-art
-srcHash: '3ebc737be0c1'
+srcHash: 'd9e082bdf3e6'
 title: 'Museo de Arte Hayashibara: guía de viaje de Okayama (4.0★)'
 description: 'A pocos pasos del castillo de Okayama, en el barrio de Marunouchi, se encuentra el Museo de Arte Hayashibara. 4.0★ (326 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'A pocos pasos del castillo de Okayama, en el barrio de Marunouchi, se encuentra el Museo de Arte Hayashibara. En sus salas se exponen espadas japonesas, armaduras, trajes de teatro nō y objetos lacados, buena parte de ellos vinculados a los señores Ikeda, que gobernaron Okayama. Calcule alrededor de una hora de visita y llegue en tranvía hasta la parada de Shiroshita. Antes de ir, conviene consultar la web oficial: las exposiciones cambian periódicamente y el museo cierra entre una muestra y otra.'
+quickAnswer: 'A pocos pasos del castillo de Okayama, en el barrio de Marunouchi, se encuentra el Museo de Arte Hayashibara. En sus salas se exponen espadas japonesas, armaduras, trajes de teatro nō y objetos lacados, buena parte de ellos vinculados a los señores Ikeda, que gobernaron Okayama. Calcule alrededor de una hora de visita y llegue en tranvía hasta la parada de Kenchō-dōri. Antes de ir, conviene comprobar las fechas: el museo cierra los lunes y entre una muestra y otra.'
 faq:
   - q: ¿Cómo se llega al Museo de Arte Hayashibara desde la estación de Okayama?
-    a: Tome el tranvía eléctrico de Okayama (línea Higashiyama) hasta la parada de Shiroshita y, desde allí, camine unos cinco minutos hacia el este en dirección al castillo de Okayama. Si prefiere hacer todo el trayecto a pie desde la estación, tardará entre 20 y 25 minutos aproximadamente.
+    a: Tome el tranvía eléctrico de Okayama (línea Higashiyama) hasta la parada de Kenchō-dōri y, desde allí, camine unos siete minutos en dirección al castillo de Okayama. Si prefiere hacer todo el trayecto a pie desde la estación, tardará entre 20 y 25 minutos aproximadamente.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer una exposición normal basta con una hora, más o menos. Si lo combina con el castillo de Okayama y el jardín Kōrakuen, tendrá un plan de media jornada por la zona de Marunouchi.
   - q: ¿Qué se puede ver en su interior?
     a: Selecciones rotativas de espadas de samurái y sus guarniciones, armaduras, trajes de nō y lacas, en gran parte vinculadas a los señores Ikeda de Okayama. Las piezas más delicadas se van alternando, por lo que nunca se expone todo a la vez.
   - q: ¿Abre todos los días?
-    a: No. Permanece cerrado entre exposiciones y su horario varía a lo largo del año. Antes de ir, consulte en la web oficial cuál es la muestra en curso y el calendario del mes.
+    a: No. Cierra los lunes (si el lunes es festivo, cierra el día siguiente), en Año Nuevo y entre exposiciones. Abre de 10:00 a 17:00, con última entrada a las 16:30.
   - q: ¿Qué más hay en los alrededores?
     a: Al otro lado del foso se alza el castillo de Okayama; cruzando el río Asahi está el jardín Kōrakuen, y a poca distancia a pie hacia el norte se encuentran el Museo de Arte de la Prefectura de Okayama y el Museo de Oriente de Okayama.
 ---
@@ -39,7 +39,7 @@ Las cartelas están en su mayoría en japonés. Para los paneles más extensos r
 
 ## Cómo llegar a Marunouchi
 
-El acceso es sencillo. En la estación JR de Okayama, tome el tranvía eléctrico de Okayama (línea Higashiyama) hasta la parada de **Shiroshita**. Desde allí se tarda unos cinco minutos caminando hacia el este, en dirección al castillo. Quien prefiera ir andando desde la estación tardará entre 20 y 25 minutos aproximadamente por la avenida Momotarō-ōdōri.
+El acceso es sencillo. En la estación JR de Okayama, tome el tranvía eléctrico de Okayama (línea Higashiyama) hasta la parada de **Kenchō-dōri**. Desde allí se tarda unos siete minutos caminando en dirección al castillo. Quien prefiera ir andando desde la estación tardará entre 20 y 25 minutos aproximadamente por la avenida Momotarō-ōdōri.
 
 El museo se encuentra en el principal núcleo cultural de la ciudad, lo que facilita organizar un recorrido de media jornada:
 
@@ -49,7 +49,7 @@ El museo se encuentra en el principal núcleo cultural de la ciudad, lo que faci
 
 ## Visitar un museo de exposiciones rotativas
 
-Aquí importa más el calendario que el reloj. El museo cierra varios días cada vez que se desmonta una exposición y se instala la siguiente. Antes de salir, consulte en la web oficial la muestra en curso y el horario del mes. Como los horarios cambian a lo largo del año y en torno a los días festivos, no se fíe de los que aparezcan en cualquier directorio.
+Aquí importa más el calendario que el reloj. El museo cierra los lunes (si el lunes es festivo, cierra el día siguiente), en Año Nuevo y durante varios días cada vez que se desmonta una exposición y se instala la siguiente. Abre de 10:00 a 17:00, con última entrada a las 16:30. Antes de salir, consulte en la web oficial la muestra en curso.
 
 Dentro rigen las normas de cortesía habituales en los museos japoneses:
 

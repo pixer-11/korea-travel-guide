@@ -1,6 +1,6 @@
 ---
 title: 'Wan Chai Pak Tai Temple: Travel Guide (4.5★)'
-description: Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, a few minutes' walk from Tin Hau MTR exit, and it's open daily from 8am to 5pm. 4.5★ (421 reviews). What visitors say, hours, and tips.
+description: Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, an 8 to 10 minute walk from Wan Chai MTR station, and it's open daily from 8am to 5pm. 4.5★ (421 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Wan Chai
 category: attraction
@@ -63,38 +63,21 @@ place:
 tags:
   - wan chai
   - historic site
-quickAnswer: >-
-  Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, a few minutes'
-  walk from Tin Hau MTR exit, and it's open daily from 8am to 5pm. It's quietest
-  between 8am and 10am on both weekdays and weekends, so an early visit gets you
-  the incense smoke and quiet courtyard without the 2pm to 4pm weekday crowds or
-  the 11am to 4pm weekend ones. Plan on 20 to 30 minutes unless you linger to
-  watch the temple keepers at work.
+quickAnswer: Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, an 8 to 10 minute walk from Wan Chai MTR station, and it's open daily from 8am to 5pm. It's quietest between 8am and 10am on both weekdays and weekends, so an early visit gets you the incense smoke and quiet courtyard without the 2pm to 4pm weekday crowds or the 11am to 4pm weekend ones. Plan on 20 to 30 minutes unless you linger to watch the temple keepers at work.
 faq:
   - q: How do I get to Wan Chai Pak Tai Temple?
-    a: >-
-      It's on Lung On Street, about an 8 to 10 minute walk from Wan Chai MTR
-      station, or a short walk from the Tin Hau tram stop on Queen's Road East.
+    a: It's on Lung On Street, about an 8 to 10 minute walk from Wan Chai MTR station, or a short walk from the trams on Johnston Road.
   - q: What are the opening hours?
-    a: >-
-      The temple is open every day from 8am to 5pm, with no variation across the
-      week.
+    a: The temple is open every day from 8am to 5pm, with no variation across the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 8am and 10am. Weekend
-      afternoons from 11am to 4pm see the heaviest visitor numbers.
+    a: Both weekdays and weekends are calmest between 8am and 10am. Weekend afternoons from 11am to 4pm see the heaviest visitor numbers.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 20 to 30 minutes taking in the main hall, the Ming
-      dynasty bronze statue and the roof ceramics, longer if you linger in the
-      courtyard.
+    a: Most visitors spend 20 to 30 minutes taking in the main hall, the Ming dynasty bronze statue and the roof ceramics, longer if you linger in the courtyard.
   - q: Is there an entrance fee?
-    a: >-
-      No admission fee; a small donation toward upkeep is welcomed but not
-      required.
+    a: No admission fee; a small donation toward upkeep is welcomed but not required.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2027-01-01'
 ---
 
 Lung On Street is a short, narrow lane that most visitors to Wan Chai never turn down, which is exactly why the temple at its end feels like a discovery even though it's marked on every map. The building is low and dark-tiled, its roofline heavy with ceramic figures, wedged between residential blocks so you come upon it almost by accident.
@@ -103,7 +86,7 @@ This is one of Hong Kong Island's oldest temples still in daily use, dedicated t
 
 ## What you're actually looking at
 
-The temple's centrepiece is a Ming dynasty bronze statue of Pak Tai, one of the oldest such statues in Hong Kong. Look up and you'll see the roof ridge decorated with Shiwan ceramic figures depicting scenes from Chinese opera and folklore, added during a 19th-century restoration.
+The temple's centrepiece is a Ming dynasty bronze statue of Pak Tai, one of the oldest such statues in Hong Kong. Look up and you'll see the roof ridge decorated with Shiwan ceramic figures depicting scenes from Chinese opera and folklore, made in 1907.
 
 Side altars hold smaller deities associated with health, wealth and safe passage at sea, a reminder that Wan Chai was a fishing and boat-building district before land reclamation pushed the harbour back. Worshippers still bring offerings of fruit and burn joss paper in the courtyard urns.
 
@@ -115,7 +98,7 @@ Weekends between 11am and 4pm draw the heaviest footfall, mostly visitors combin
 
 ## Getting there
 
-The temple sits on Lung On Street, a side street off Queen's Road East in Wan Chai. It's a walkable 8 to 10 minutes from Wan Chai MTR station, or closer still from the Tin Hau tram stop on Hong Kong Tramways' east-west line running along Queen's Road East.
+The temple sits on Lung On Street, a side street off Queen's Road East in Wan Chai. It's a walkable 8 to 10 minutes from Wan Chai MTR station, and you can also come by tram and get off on Johnston Road.
 
 There's no dedicated parking at the temple itself; Wan Chai's street parking is limited and metered, so public transport or a short taxi ride from Causeway Bay or Central is the more practical option.
 

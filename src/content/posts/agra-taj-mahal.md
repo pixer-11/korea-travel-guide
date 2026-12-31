@@ -49,7 +49,7 @@ faq:
     a: Agra Cantt railway station is about 6 km away; take a prepaid taxi or auto-rickshaw to the Tajganj gates, as private vehicles can't approach the complex directly.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## First sight of the dome
@@ -60,7 +60,7 @@ The symmetry is the whole point. Four minarets lean slightly outward at the corn
 
 ## Inside the marble
 
-Close up, the marble isn't blank white. It's inlaid with semi-precious stones, carnelian, jasper, turquoise, in floral patterns using a technique called pietra dura. Run your eyes along the dado panels and you'll spot the same motif repeated with tiny variations, no two exactly alike.
+Close up, the marble isn't blank white. It's inlaid with semi-precious stones, carnelian, jasper, turquoise, in floral patterns using a technique called pietra dura. Run your eyes along the dado panels, carved with flowers in low relief, and you'll spot the same motif repeated with tiny variations, no two exactly alike.
 
 The inner chamber holds the cenotaphs of Shah Jahan and Mumtaz Mahal, though their actual tombs sit in a quieter crypt below, closed to the public. Entry to this inner sanctum usually requires an extra ticket and a separate queue that moves slowly.
 
@@ -71,7 +71,7 @@ Across the river, the unfinished Mehtab Bagh garden gives a flat, uncluttered vi
 - Foreign visitor tickets cost more than domestic ones; buy online in advance through the official ASI portal to skip the ticket-counter line.
 - Security is strict: no food, tripods, or large bags; only small clear bags and phones/cameras are generally allowed.
 - Closed on Fridays, historically kept for prayer at the on-site mosque; confirm this before planning your trip.
-- The nearest train station is Agra Cantt, about 6 km away; auto-rickshaws and prepaid taxis run to Tajganj.
+- Agra Fort station, near the fort, is closer than the bigger Agra Cantt station, which is about 6 km away; auto-rickshaws and prepaid taxis run to Tajganj.
 - Shoe covers are provided (or you go barefoot) before stepping onto the marble platform.
 
 Set aside two to three hours. The light on the dome changes from dawn to mid-morning, so photographers tend to use all three, which is as long as an ordinary ticket allows.

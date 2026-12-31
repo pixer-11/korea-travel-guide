@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: santiago-de-compostela-casco-historico-de-santiago-de-compostela
-srcHash: '9d77577bf171'
+srcHash: '6250ee2c4841'
 title: 'Casco Histórico de Santiago de Compostela: guía de viaje'
 description: 'El Casco Histórico de Santiago es el casco antiguo de granito que envuelve la catedral: un laberinto declarado Patrimonio de la Humanidad, con calles porticadas, plazas de peregrinos y claustros escondidos, ideal para recorrer a pie en medio día. 4.8★ (142 reseñas). Opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Casco Histórico de Santiago es el casco antiguo de granito que envuelve la catedral: un laberinto declarado Patrimonio de la Humanidad, con calles porticadas, plazas de peregrinos y claustros escondidos, ideal para recorrer a pie en medio día. Conviene evitar el gentío de autobuses turísticos que se concentra al mediodía junto a la catedral y pasear en cambio por las callejuelas que salen de la Rúa do Franco a primera hora de la mañana o después de cenar, cuando la piedra brilla bajo las farolas y apenas se cruza uno con algún peregrino rezagado.'
@@ -18,7 +18,7 @@ faq:
     a: La primavera tardía (mayo y junio) y el principio del otoño (septiembre) traen un clima más suave y menos aglomeraciones que el pico veraniego del Camino.
 ---
 
-El casco antiguo se huele antes de verse: humo de leña y pulpo a la brasa que se escapa de los portales de la Rúa do Franco, mezclado con ese aroma mineral y húmedo del granito mojado que nunca termina de secarse del todo en este rincón de Galicia. Ese olor es la primera señal de que uno ha llegado a un lugar distinto: una ciudad construida enteramente en piedra oscura, pulida por la lluvia y desgastada por nueve siglos de botas de peregrinos.
+El casco antiguo se huele antes de verse: humo de leña y pulpo en la olla que se escapa de los portales de la Rúa do Franco, mezclado con ese aroma mineral y húmedo del granito mojado que nunca termina de secarse del todo en este rincón de Galicia. Ese olor es la primera señal de que uno ha llegado a un lugar distinto: una ciudad construida enteramente en piedra oscura, pulida por la lluvia y desgastada por nueve siglos de botas de peregrinos.
 
 ## Por qué importa el Casco Histórico
 
@@ -50,7 +50,7 @@ Conviene tratar el Casco Histórico como un lugar para perderse sin ruta fija, m
 
 - Conviene llevar efectivo para los bares de tapas pequeños y los puestos del mercado; los datáfonos son comunes, pero no están en todas partes en los rincones más antiguos.
 - Si solo se busca probar el pulpo á feira (pulpo a la gallega), lo mejor es pedir una "tapa" o una "ración" en lugar de un plato entero.
-- En la misa del peregrino, en la catedral, la costumbre es guardar un respeto silencioso; conviene llegar temprano si se quiere conseguir asiento y vestir con sobriedad.
+- En la misa del peregrino, en la catedral, la costumbre es guardar un respeto silencioso; conviene llegar temprano si se quiere conseguir asiento, vestir con sobriedad y dejar la mochila, ya que no se permite entrar con mochilas.
 - El error más habitual entre los visitantes es limitarse a la Rúa do Franco y la plaza de la catedral; las calles paralelas, a solo una manzana, son más tranquilas y tienen el mismo encanto.
 
 Como esta parte del casco antiguo todavía pasa algo desapercibida frente a la propia catedral, no es raro encontrar un banco tranquilo en la Praza das Praterías incluso en temporada alta. Basta con sentarse diez minutos y observar: peregrinos que consultan el móvil buscando el albergue más cercano, una monja que cruza hacia la catedral, un músico callejero afinando en un portal. Ahí está la verdadera esencia del Casco Histórico, y disfrutarla no cuesta nada.

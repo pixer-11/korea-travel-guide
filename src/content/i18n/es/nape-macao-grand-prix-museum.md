@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nape-macao-grand-prix-museum
-srcHash: 'f235aa0b8fa8'
+srcHash: 'd4d129dd7e38'
 title: 'Museo del Gran Premio de Macao: guía de viaje por NAPE (4.3★)'
 description: En la Rua de Luís Gonzaga Gomes, dentro de NAPE (Macao), se encuentra el Museo del Gran Premio de Macao, a poca distancia a pie de la Terminal de Ferris del Puerto Exterior y de Fisherman's Wharf. Con 4.3★ (898 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos.
 quickAnswer: El Museo del Gran Premio de Macao (Macao Grand Prix Museum) está en la Rua de Luís Gonzaga Gomes, en el barrio de NAPE, a pocos minutos a pie de la Terminal de Ferris del Puerto Exterior (Outer Harbour Ferry Terminal) y de Macau Fisherman's Wharf. Reúne coches de carreras, motos y objetos de recuerdo que abarcan más de medio siglo de historia del Gran Premio de Macao, y cuenta además con un simulador de carreras. Frente a los casinos que lo rodean, resulta un descubrimiento mucho más tranquilo. Calcule entre 1.5 y 2 horas de visita y tenga presente que abre de 10am a 6pm todos los días salvo el martes, cuando permanece cerrado.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué días abre el Museo del Gran Premio de Macao?
     a: Abre de 10am a 6pm los lunes, miércoles, jueves, viernes, sábados y domingos. Los martes permanece cerrado.
   - q: ¿Cómo se llega al Museo del Gran Premio de Macao desde la terminal de ferris?
-    a: 'Desde la Terminal de Ferris del Puerto Exterior hay unos 15 minutos a pie en dirección sur. El recorrido pasa por Fisherman''s Wharf hasta llegar a la Rua de Luís Gonzaga Gomes, en NAPE. Si prefiere el taxi, enseñe al conductor el nombre en chino: 澳門大賽車博物館.'
+    a: 'Desde la Terminal de Ferris del Puerto Exterior hay unos 15 minutos a pie en dirección suroeste hasta la Rua de Luís Gonzaga Gomes, en NAPE. Si prefiere el taxi, enseñe al conductor el nombre en chino: 澳門大賽車博物館.'
   - q: ¿Cuánto tiempo conviene dedicar al museo?
     a: Reserve entre 1.5 y 2 horas para ver los coches, las motos y los objetos expuestos, y para probar el simulador de carreras. Los aficionados al motor suelen quedarse más tiempo, así que procure llegar antes de las 4pm.
   - q: ¿Se puede probar el simulador de carreras?
@@ -28,7 +28,7 @@ El edificio se alza en la Rua de Luís Gonzaga Gomes, sobre los terrenos ganados
 
 Tras una gran ampliación, el museo volvió a abrir sus puertas en 2021. Antes se apretujaba en una única sala del sótano; ahora ocupa varias plantas. Las máquinas acaparan la mayor parte del espacio y están dispuestas de manera que el visitante puede rodearlas por completo:
 
-- **Monoplazas** de la carrera de Fórmula 3, prueba estrella del Gran Premio desde 1983
+- **Monoplazas**, entre ellos coches de la carrera de Fórmula 3 que fue la prueba estrella del Gran Premio la mayoría de los años entre 1983 y 2023
 - **Motocicletas** del Gran Premio de Motociclismo de Macao, que se disputa desde 1967 en el mismo circuito encajonado entre muros
 - **Turismos y coches GT** de las carreras de apoyo
 - **Objetos de recuerdo**: cascos, monos de competición, trofeos, carteles y programas que se remontan a los primeros años de carreras de aficionados
@@ -45,7 +45,7 @@ Tanto la forma de reservar turno como los posibles límites de edad o estatura p
 
 Desde la mayoría de los puntos de llegada de la península de Macao, el museo queda a un paseo.
 
-- **Desde la Terminal de Ferris del Puerto Exterior**: diríjase hacia el sur atravesando la zona de Fisherman's Wharf hasta la cuadrícula de calles de NAPE. Son unos 15 minutos a pie.
+- **Desde la Terminal de Ferris del Puerto Exterior**: diríjase hacia el suroeste, hasta la cuadrícula de calles de NAPE. Son unos 15 minutos a pie.
 - **En taxi**: enseñe al conductor el nombre en chino, 澳門大賽車博物館. También sirve el nombre en portugués, Museu do Grande Prémio de Macau.
 - **Desde la Plaza del Senado (Largo do Senado) o la zona de Lisboa**: el paseo dura entre 20 y 25 minutos por la Avenida da Amizade, que forma parte del propio circuito.
 
@@ -72,7 +72,7 @@ Antes de ir, consulte la información sobre entradas y normas de acceso vigentes
 
 NAPE es una cuadrícula de amplias avenidas trazada sobre terrenos ganados al mar, y el museo encaja sin problema en una media jornada a pie.
 
-- **Macau Fisherman's Wharf**: complejo temático junto al agua situado justo al norte, en dirección a la terminal de ferris
+- **Macau Fisherman's Wharf**: complejo temático junto al agua situado a un corto paseo hacia el sureste
 - **Plaza del Loto Dorado (Golden Lotus Square)**: alberga la escultura de bronce en forma de loto regalada con motivo del traspaso de soberanía de 1999, a poca distancia hacia el interior
 - **Estatua de Kun Iam**: figura de bronce de la diosa de la misericordia erigida junto al mar, con vistas a Taipa
 - **Centro de Ciencia de Macao (Macao Science Center)**: edificio en forma de cono inclinado diseñado por I. M. Pei, algo más adelante por la misma orilla

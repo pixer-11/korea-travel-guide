@@ -19,52 +19,41 @@ gallery: []
 place:
   id: ChIJjWbeOzAGVDURx7jI51Mv7-o
   name: Hayashibara Museum of Art
-  address: '2-chōme-7-15 Marunouchi, Kita Ward, Okayama, 700-0823, Japan'
+  address: 2-chōme-7-15 Marunouchi, Kita Ward, Okayama, 700-0823, Japan
   rating: 4
   userRatingsTotal: 326
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16928801561726466247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16928801561726466247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.663542
   lng: 133.933314
   phone: +81 86-223-1733
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 5:00 PM'
+    - 'Wednesday: 10:00 AM – 5:00 PM'
+    - 'Thursday: 10:00 AM – 5:00 PM'
+    - 'Friday: 10:00 AM – 5:00 PM'
+    - 'Saturday: 10:00 AM – 5:00 PM'
+    - 'Sunday: 10:00 AM – 5:00 PM'
+  hoursSource: http://www.hayashibara-museumofart.jp/data/guide/
 tags:
   - okayama
   - Hayashibara Museum of Art
-quickAnswer: >-
-  The Hayashibara Museum of Art sits in Okayama's Marunouchi district, a short
-  walk from Okayama Castle. It shows Japanese swords, armour, Noh costumes and
-  lacquerware, much of it linked to the Ikeda lords who ruled Okayama. Plan
-  about an hour, take the tram to Shiroshita, and check the official site first,
-  because exhibitions rotate and the museum closes between shows.
+quickAnswer: The Hayashibara Museum of Art sits in Okayama's Marunouchi district, a short walk from Okayama Castle. It shows Japanese swords, armour, Noh costumes and lacquerware, much of it linked to the Ikeda lords who ruled Okayama. Plan about an hour, take the tram to Kenchō-dōri, and check the dates first, because it closes on Mondays and between shows.
 faq:
   - q: How do I get to the Hayashibara Museum of Art from Okayama Station?
-    a: >-
-      Take the Okayama Electric Tramway (Higashiyama line) to Shiroshita stop,
-      then walk about five minutes east toward Okayama Castle. Walking the whole
-      way from the station takes roughly 20–25 minutes.
+    a: Take the Okayama Electric Tramway (Higashiyama line) to Kenchō-dōri stop, then walk about seven minutes toward Okayama Castle. Walking the whole way from the station takes roughly 20–25 minutes.
   - q: How long should I spend there?
-    a: >-
-      About an hour covers a typical exhibition. Combine it with Okayama Castle
-      and Kōrakuen for a half-day in the Marunouchi area.
+    a: About an hour covers a typical exhibition. Combine it with Okayama Castle and Kōrakuen for a half-day in the Marunouchi area.
   - q: What will I see inside?
-    a: >-
-      Rotating selections of samurai swords and fittings, armour, Noh costumes
-      and lacquerware, much of it linked to the Ikeda lords of Okayama. Delicate
-      pieces are rotated, so not everything is on display at once.
+    a: Rotating selections of samurai swords and fittings, armour, Noh costumes and lacquerware, much of it linked to the Ikeda lords of Okayama. Delicate pieces are rotated, so not everything is on display at once.
   - q: Is it open every day?
-    a: >-
-      No. It closes between exhibitions, and its hours change through the year.
-      Check the official website for the current show and this month's schedule
-      before you go.
+    a: No. It closes on Mondays (the next day instead when Monday is a holiday), over New Year and between exhibitions. It opens 10am to 5pm, with last entry at 4:30pm.
   - q: What else is nearby?
-    a: >-
-      Okayama Castle is across the moat, Kōrakuen garden is over the Asahi
-      River, and the Okayama Prefectural Museum of Art and Okayama Orient Museum
-      are a short walk north.
+    a: Okayama Castle is across the moat, Kōrakuen garden is over the Asahi River, and the Okayama Prefectural Museum of Art and Okayama Orient Museum are a short walk north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Daimyo treasures on the castle side
@@ -88,7 +77,7 @@ Labels are mostly in Japanese. A translation app's camera mode helps with the lo
 
 ## Reaching Marunouchi
 
-Getting there is easy. From JR Okayama Station, take the Okayama Electric Tramway (Higashiyama line) to **Shiroshita** stop. The walk east toward the castle takes about five minutes. If you'd rather walk the whole way from the station, it takes roughly 20–25 minutes along Momotarō-ōdōri.
+Getting there is easy. From JR Okayama Station, take the Okayama Electric Tramway (Higashiyama line) to **Kenchō-dōri** stop. The walk toward the castle takes about seven minutes. If you'd rather walk the whole way from the station, it takes roughly 20–25 minutes along Momotarō-ōdōri.
 
 The museum sits in the city's main cultural cluster, which makes a half-day loop simple:
 
@@ -98,7 +87,7 @@ The museum sits in the city's main cultural cluster, which makes a half-day loop
 
 ## Visiting a rotating-exhibition museum
 
-The calendar matters more than the clock. The museum closes for days while one exhibition comes down and the next goes up. Check the current show and this month's hours on the official website before you set out. Hours change through the year and around holidays, so don't count on the times you see in a listing.
+The calendar matters more than the clock. The museum closes on Mondays (the next day instead when Monday is a holiday), over New Year, and for days while one exhibition comes down and the next goes up. It opens 10am to 5pm, with last entry at 4:30pm. Check the current show on the official website before you set out.
 
 Inside, the usual Japanese museum etiquette applies:
 

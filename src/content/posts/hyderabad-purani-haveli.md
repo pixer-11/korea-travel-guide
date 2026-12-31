@@ -19,41 +19,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Nizam%27_s_museum,_purani_haveli,_Hyderabad.jpg"
 place:
-  id: "ChIJi0ChFSSYyzsRdnHk9Qq8hLU"
-  name: "Purani Haveli"
-  address: "H.E.H., Horticultural Department and Museum, Zehra Nagar Colony, Nizam Colony, Pathar Gatti, Hyderabad, Telangana 500024, India"
+  id: ChIJi0ChFSSYyzsRdnHk9Qq8hLU
+  name: Purani Haveli
+  address: H.E.H., Horticultural Department and Museum, Zehra Nagar Colony, Nizam Colony, Pathar Gatti, Hyderabad, Telangana 500024, India
   rating: 4.4
   userRatingsTotal: 662
-  googleMapsUrl: "https://maps.google.com/?cid=13079785973051847030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=13079785973051847030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 17.3666724
   lng: 78.4828835
-  phone: "+91 1800 4254 6464"
-  openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: Closed"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: Closed"
+  phone: +91 1800 4254 6464
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - "hyderabad"
   - "old quarter"
-quickAnswer: "Purani Haveli is a 19th-century European-style palace in Hyderabad's Old City, near Pathar Gatti and about a kilometre from Charminar. It houses the Nizam's Museum, where the last Nizam's jubilee gifts and a famously long wooden wardrobe are on display. It opens 10am to 5pm on Monday to Thursday and Saturday, and it is closed on Fridays and Sundays, so plan around those two days."
+quickAnswer: Purani Haveli is a 19th-century European-style palace in Hyderabad's Old City, near Pathar Gatti and about a kilometre from Charminar. It houses the Nizam's Museum, where the last Nizam's jubilee gifts and a famously long wooden wardrobe are on display. It opens 10am to 5pm and is closed on Fridays. Published days differ for Sunday, so plan on a weekday other than Friday, or on Saturday.
 faq:
-  - q: "What days is Purani Haveli closed?"
-    a: "It is closed on Fridays and Sundays. On Monday to Thursday and Saturday it opens from 10am to 5pm."
-  - q: "How long should I spend at Purani Haveli?"
-    a: "Allow 45 minutes to an hour for the Nizam's Museum, plus some extra time if you want to walk the palace grounds."
-  - q: "How do I get to Purani Haveli from Charminar?"
-    a: "It is about a kilometre away in Pathar Gatti. You can walk it or take a short autorickshaw or app-cab ride. Search for \"Purani Haveli\" or \"Nizam's Museum\" in the app."
-  - q: "What is the main thing to see inside?"
-    a: "The Silver Jubilee gifts of the last Nizam, Mir Osman Ali Khan, including a gold tiffin box. There is also the sixth Nizam's two-level wooden wardrobe, often called the longest in the world."
-  - q: "Can I take photos inside the museum?"
-    a: "The rules are posted at the ticket counter by the entrance. Check there before photographing the galleries."
+  - q: What days is Purani Haveli closed?
+    a: 'It is closed on Fridays. Published days differ for Sunday: a January 2025 newspaper article says it opens every day except Friday, while other sources give Sunday as a closing day. On Monday to Thursday and on Saturday it opens from 10am to 5pm.'
+  - q: How long should I spend at Purani Haveli?
+    a: Allow 45 minutes to an hour for the Nizam's Museum, plus some extra time if you want to walk the palace grounds.
+  - q: How do I get to Purani Haveli from Charminar?
+    a: It is about a kilometre away in Pathar Gatti. You can walk it or take a short autorickshaw or app-cab ride. Search for "Purani Haveli" or "Nizam's Museum" in the app.
+  - q: What is the main thing to see inside?
+    a: The Silver Jubilee gifts of the last Nizam, Mir Osman Ali Khan, including a gold tiffin box. There is also the sixth Nizam's two-level wooden wardrobe, often called the longest in the world.
+  - q: Can I take photos inside the museum?
+    a: The rules are posted at the ticket counter by the entrance. Check there before photographing the galleries.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A palace the tour buses drive past
@@ -70,7 +64,7 @@ Part of the complex now holds a school, so expect children and uniforms around t
 
 ## Inside the Nizam's Museum
 
-This is a small museum, and a specific one. Most of the collection comes from the Silver Jubilee of Mir Osman Ali Khan, the seventh and last Nizam, in 1936. Dignitaries and citizens sent him gifts, and many of them are here.
+This is a small museum, and a specific one. Most of the collection comes from the Silver Jubilee of Mir Osman Ali Khan, the seventh and last Nizam, celebrated in 1937. Dignitaries and citizens sent him gifts, and many of them are here.
 
 Look for these:
 
@@ -83,7 +77,7 @@ The wardrobe is the reason many people come. Standing at one end and looking dow
 
 ## Getting in without getting lost
 
-Opening days catch people out. The museum opens 10am to 5pm on Monday, Tuesday, Wednesday, Thursday and Saturday. It is **closed on Friday and Sunday**. Several other Old City sights also shut on Fridays, so check each one if you are building a day around the district.
+Opening days catch people out. The museum opens 10am to 5pm from Monday to Thursday and on Saturday. It is **closed on Friday**, and published days differ for Sunday. Several other Old City sights also shut on Fridays, so check each one if you are building a day around the district.
 
 Tickets are sold at the counter by the entrance, and the current price is posted there. Photography rules are posted at the counter too. Ask before you raise a phone, because museums of this kind often restrict cameras in the galleries.
 

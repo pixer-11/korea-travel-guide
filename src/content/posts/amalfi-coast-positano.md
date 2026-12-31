@@ -25,7 +25,7 @@ place:
 tags:
   - amalfi coast
   - Positano
-quickAnswer: Positano is best visited as a 1–2 night stay or a well-timed day trip from Sorrento or Amalfi, arriving by SITA bus or ferry rather than car. Spend your time walking down (not up) Via dei Mulini to Spiaggia Grande, eat lakeside at a beach-club terrace, and go in May, June or late September to skip the August crush. Budget a full day minimum — the town rewards slow wandering more than a checklist visit.
+quickAnswer: Positano is best visited as a 1–2 night stay or a well-timed day trip from Sorrento or Amalfi, arriving by SITA bus or ferry rather than car. Spend your time walking down (not up) Via dei Mulini to Spiaggia Grande, eat by the sea on a beach-club terrace, and go in May, June or late September to skip the August crush. Budget a full day minimum — the town rewards slow wandering more than a checklist visit.
 faq:
   - q: How do I get to Positano without a car?
     a: Take the SITA Sud bus along the SS163 coastal road from Sorrento, Amalfi, or Salerno, or catch a seasonal ferry/hydrofoil (roughly April–October) from those same towns plus Naples and Capri. Ferries are often faster and give better views.
@@ -39,6 +39,7 @@ faq:
     a: Spiaggia Grande is the main beach right in town, with cafés and beach clubs; Spiaggia di Fornillo, a short walk or boat ride west, is smaller and less crowded.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Why Positano
@@ -49,13 +50,13 @@ John Steinbeck's 1953 essay for Harper's Bazaar, written after a stay here, help
 
 ## Getting there
 
-There's no train station in Positano. The nearest railway stops are Naples or Salerno, from which most visitors continue by road or sea. The classic approach is the SITA Sud bus along the SS163 Amalfitana coastal road, connecting Positano with Sorrento, Amalfi, and Salerno; buy tickets before boarding at a tabacchi or bar, since they aren't sold onboard. Between roughly April and October, ferries and hydrofoils run from Sorrento, Amalfi, Salerno, Naples, and Capri directly into Positano's small harbor, often faster and far more scenic than the bus, though seas can cancel sailings in bad weather.
+There's no train station in Positano. The nearest railway station is in Sorrento, on the line from Naples; many visitors also come through Naples or Salerno and continue by road or sea. The classic approach is the SITA Sud bus along the SS163 Amalfitana coastal road, connecting Positano with Sorrento, Amalfi, and Salerno; buy tickets before boarding at a tabacchi or bar, since they aren't sold onboard. Between roughly April and October, ferries and hydrofoils run from Sorrento, Amalfi, Salerno, Naples, and Capri directly into Positano's small harbor, often faster and far more scenic than the bus, though seas can cancel sailings in bad weather.
 
 Driving is possible but discouraged: parking is scarce and expensive, and the coastal road is narrow with switchbacks and heavy summer traffic. If you do drive, expect to leave the car in a paid garage near the top of town and walk down.
 
 ## What to see and eat
 
-Positano has two main "streets," both really staircases: Via Cristoforo Colombo and Via dei Mulini, which wind down through boutiques, ceramics shops, and the linen-and-sandal stores the town is known for. They lead to Spiaggia Grande, the main beach, lined with cafés and beach clubs renting loungers and umbrellas. From the harbor, boats and short walks reach Spiaggia di Fornillo, a quieter beach just west, and pathways continue toward the dramatic Fiordo di Furore.
+Positano has two main "streets," both really staircases: Via Cristoforo Colombo and Via dei Mulini, which wind down through boutiques, ceramics shops, and the linen-and-sandal stores the town is known for. They lead to Spiaggia Grande, the main beach, lined with cafés and beach clubs renting loungers and umbrellas. From the harbor, boats and short walks reach Spiaggia di Fornillo, a quieter beach just west. The dramatic Fiordo di Furore lies the other way, east along the coast in the town of Furore.
 
 Right on Spiaggia Grande, the Church of Santa Maria Assunta is worth ten minutes for its maiolica-tiled dome and the icon inside. For food, look for scialatielli ai frutti di mare (a thick hand-cut pasta with seafood), fresh anchovies, and the lemon everything, granita, sfusato amalfitano candied peel, and limoncello. Restaurants along the beach and up the staircases range from simple trattorias to higher-end terraces with sea views; a coffee or spritz with a view costs a premium here, which is part of the transaction.
 

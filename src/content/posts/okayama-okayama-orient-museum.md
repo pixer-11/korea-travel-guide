@@ -39,12 +39,12 @@ place:
 tags:
   - okayama
   - Okayama Orient Museum
-quickAnswer: Okayama Orient Museum sits in Tenjinchō, Kita Ward, a short walk from the Shiroshita tram stop and on the same street as the Okayama Prefectural Museum of Art. It holds thousands of historical artworks from the Middle East, and you can see it properly in about 60–90 minutes. It opens Tuesday to Sunday, 9am–5pm, and closes on Mondays, but check the official site before you go.
+quickAnswer: Okayama Orient Museum sits in Tenjinchō, Kita Ward, a short walk from the Shiroshita tram stop and on the same street as the Okayama Prefectural Museum of Art. It holds thousands of historical artworks from the Middle East, and you can see it properly in about 60–90 minutes. It opens Tuesday to Sunday, 9am–5pm, and closes on Mondays and over New Year, but check the official site before you go.
 faq:
   - q: How do I get to Okayama Orient Museum from Okayama Station?
     a: Take the Okayama Electric Tramway Higashiyama line from the stop outside the station's east exit, get off at Shiroshita, and walk a few minutes north to 9-31 Tenjinchō. Walking the whole way along Momotaro-dori takes about 15–20 minutes.
   - q: What days is the museum open?
-    a: It opens Tuesday to Sunday, 9am–5pm, and is closed on Mondays. Hours can change for holidays and exhibition changeovers, so check the official site before you go.
+    a: It opens Tuesday to Sunday, 9am–5pm (last entry 4:30pm). It closes on Mondays (when Monday is a holiday, the next weekday instead), over New Year (28 December to 4 January) and during exhibition changeovers.
   - q: How long should I spend there?
     a: Allow 60–90 minutes for the permanent collection, and more if a special exhibition is on.
   - q: Is there English information?
@@ -53,7 +53,7 @@ faq:
     a: The Okayama Prefectural Museum of Art is next door, the Hayashibara Museum of Art is a short walk away, and Okayama Castle and Korakuen garden are both within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Mesopotamia, ten minutes from the castle
@@ -96,7 +96,7 @@ The routine here is the same as at most Japanese public museums. Buy your ticket
 
 Gallery manners are strict but simple. Talk quietly, keep phone calls outside, and look for the camera symbols posted by each room, because photography rules can change between the permanent collection and special exhibitions. Staff will stop you politely but firmly if you lean on the cases.
 
-The one schedule mistake that costs you is Monday. The museum is currently closed that day, and Okayama's other museums often share the same day off. Plan your Tenjinchō morning for Tuesday to Sunday. Hours can shift for holidays and exhibition changeovers, so check this month's calendar on the official site.
+The one schedule mistake that costs you is Monday. The museum is closed that day (when Monday is a holiday, it closes on the next weekday instead), and Okayama's other museums often share the same day off. Plan your Tenjinchō morning for Tuesday to Sunday. Hours can shift for holidays and exhibition changeovers, so check this month's calendar on the official site.
 
 ## How long, and who it suits
 

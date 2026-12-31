@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sheung-wan-blake-garden
-srcHash: '88c40f9f07d2'
+srcHash: '7eced3044396'
 title: 'Blake Garden: guía de viaje de Sheung Wan (4.0★)'
 description: 'Blake Garden, en Sheung Wan, es un pequeño parque de barrio situado entre Kui In Fong y Po Hing Fong, abierto todos los días de 7:30 a 22:00. 4.0★ (528 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Blake Garden, en Sheung Wan, es un pequeño parque de barrio situado entre Kui In Fong y Po Hing Fong, abierto todos los días de 7:30 a 22:00. Está más tranquilo las mañanas de entre semana, entre las 8:00 y las 10:00, y más concurrido las tardes de fin de semana, entre las 16:00 y las 21:00, así que conviene visitarlo temprano si se quieren los bancos para uno mismo. Basta con 15 a 30 minutos, y combina bien con un paseo por las Ladder Streets o una parada en el cercano Templo Man Mo.
@@ -28,7 +28,7 @@ El nivel superior, al que se llega por un breve tramo de escalones, alberga asie
 
 ## Por qué lleva el nombre de un gobernador que nadie conoce
 
-El parque toma su nombre de Sir Henry Blake, gobernador de Hong Kong entre 1898 y 1903, época en la que la administración colonial trazaba pequeños espacios recreativos por los distritos de la ladera, entonces cada vez más densamente poblados. A diferencia de lo que ocurre con Hollywood Road o la cercana Possession Street, aquí no hay placa ni monumento alguno que resalte esta historia.
+El parque toma su nombre de Sir Henry Blake, gobernador de Hong Kong entre 1898 y 1903, época en la que la administración colonial trazaba pequeños espacios recreativos por los distritos de la ladera, entonces cada vez más densamente poblados. La placa del jardín cuenta una historia distinta: conmemora el brote de peste bubónica de 1894.
 
 El jardín se limita a llevar el nombre en sus señales de calle, uno más entre varios gobernadores de la era colonial conmemorados discretamente en pequeños parques de Sheung Wan. Conocer este dato añade algo de contexto, pero no es el motivo por el que vale la pena venir.
 

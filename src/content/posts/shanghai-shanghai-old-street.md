@@ -42,13 +42,14 @@ faq:
     a: "Yu Garden and the City God Temple are right at the eastern end. The Bund is roughly a 15 to 20 minute walk east."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Two centuries on one strip of Fangbang Road
 
 Shanghai Old Street is a single long lane. It follows Fangbang Middle Road through the old walled-city district of Huangpu. The frontages were rebuilt around the turn of the millennium in period styles. Walk from east to west and the architecture changes as you go.
 
-The eastern end, closest to Yu Garden, has upturned eaves, carved timber and dark roof tiles in the Ming and Qing manner. Further west the style shifts to later Qing and Republican-era shopfronts. Here you get stone facades, tall windows and painted signboards.
+The western section, from Henan Road to Guanyi Street, was newly built in the Ming and Qing manner, with red columns, dark roof tiles and upturned eaves. The eastern section keeps the look of late Qing and early Republican houses, with lattice windows and horse-head gable walls.
 
 It is a reconstruction, not a preserved quarter, and it doesn't pretend otherwise. What you get is a walkable run of teahouses, craft shops and snack counters. It tends to feel calmer than the packed bazaar lanes a few minutes away.
 

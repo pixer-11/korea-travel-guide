@@ -32,59 +32,60 @@ place:
 tags:
   - "tskaltubo"
   - "hidden gem"
-quickAnswer: "Sanatorium Metallurgist is an abandoned Stalin-era spa building in Tskaltubo, the old Soviet resort town about 20 minutes by road from Kutaisi in western Georgia. Plan on an hour or two for the colonnaded facade and the decaying halls. Go in daylight with sturdy shoes, and be ready to find parts fenced off, because the town's old sanatoria are slowly being sold and redeveloped."
+quickAnswer: Sanatorium Metallurgist is an abandoned Stalin-era spa building in Tskaltubo, the old Soviet resort town about 20 minutes by road from Kutaisi in western Georgia. Come for the colonnaded facade, and don't count on getting inside. In June 2026 the press reported that the building had been vacated and that preparations to rebuild it as a hotel were under way.
 faq:
-  - q: "How do I get from Kutaisi to Sanatorium Metallurgist?"
-    a: "Take a marshrutka (shared minibus) from Kutaisi to Tskaltubo, about 20 minutes, or use a taxi or Bolt. Put the plus code 8HGV+4FF into your maps app to find the building."
-  - q: "Can you go inside Sanatorium Metallurgist?"
-    a: "Often, but not reliably. It is an abandoned building with no official opening hours, and Tskaltubo's sanatoria are gradually being sold and fenced. Check locally before you go, and go only where floors look solid."
-  - q: "How long should I spend there?"
-    a: "An hour or two covers the facade, the main halls and the grounds. A half or full day lets you add the spa park, Bathhouse No. 6, other sanatoria and Prometheus Cave."
-  - q: "Is it safe to explore?"
-    a: "Treat it as a ruin. Wear sturdy boots, bring a torch, go in daylight with a companion, stay off damaged upper floors, and respect anyone living or keeping watch on site."
-  - q: "What else is near Sanatorium Metallurgist?"
-    a: "Tskaltubo Spa Resort Park and Bathhouse No. 6 are in town. Prometheus Cave is just outside, and Sataplia Nature Reserve is on the way back to Kutaisi."
+  - q: How do I get from Kutaisi to Sanatorium Metallurgist?
+    a: Take a marshrutka (shared minibus) from Kutaisi to Tskaltubo, about 20 minutes, or use a taxi or Bolt. Put the plus code 8HGV+4FF into your maps app to find the building.
+  - q: Can you go inside Sanatorium Metallurgist?
+    a: Don't count on it. In June 2026 Georgia Today reported that the building had been vacated ahead of a full reconstruction as a hotel. There is no official word on whether visitors are allowed in. Ask locally, and don't go past a fence, a closed door or a guard.
+  - q: How long should I spend there?
+    a: Don't plan much time for this building on its own, since you may not get in. A half or full day lets you add the spa park, Bathhouse No. 6, other sanatoria and Prometheus Cave.
+  - q: Is it safe to explore?
+    a: It was reported vacated for reconstruction, so treat it as a possible building site and do not enter without permission.
+  - q: What else is near Sanatorium Metallurgist?
+    a: Tskaltubo Spa Resort Park and Bathhouse No. 6 are in town. Prometheus Cave is just outside, and Sataplia Nature Reserve is on the way back to Kutaisi.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A palace built for steelworkers
 
 Columns come first. A row of pale pillars holds up a facade that looks like it was built for a ministry. In fact it was built for Soviet metallurgy workers, sent here to soak in Tskaltubo's mineral water as a reward for time spent at the furnaces.
 
-Today the stucco is flaking and trees are pushing up through the terraces. The building still keeps its proportions, though, and that is the reason to come. Grand staircases, tall window bays and moulded ceilings survive under the damp. Stand in the forecourt and you see the Stalinist neoclassical style at full scale, the kind usually kept for capitals.
+Today the stucco is flaking and trees are pushing up through the terraces. The building still keeps its proportions, though, and that is the reason to come. Grand staircases, tall window bays and moulded ceilings survived under the damp. This is Stalinist neoclassical style at full scale, the kind usually kept for capitals.
 
 ## Why Tskaltubo has so many empty palaces
 
 The town grew around its warm, mildly radioactive radon-carbonate springs. In the Soviet decades it became one of the union's best-known spa resorts, with direct trains from Moscow and sanatoria owned by ministries and industries. Metallurgist was one of them.
 
-After the Soviet collapse the guests stopped coming. In the early 1990s many sanatoria were used to house people displaced from Abkhazia, and some families stayed for decades. That history is why a few buildings in town are still partly lived in. Others, Metallurgist among them, were left to the weather.
+After the Soviet collapse the guests stopped coming. In the early 1990s many sanatoria were used to house people displaced from Abkhazia, and some families stayed for decades. That history is why a few buildings in town are still partly lived in. Others were left to the weather.
 
 It all makes Tskaltubo one of the strangest small towns in the Caucasus. The resort park is still kept up, and you can still take the waters. A few streets away, whole palaces stand open to the sky.
 
-## Inside the Metallurgist
+## What earlier visitors found inside
 
-Metallurgist rewards slow walking more than ticking off rooms. Expect:
+These are the features people came for while it stood open as a ruin. With reconstruction being prepared, don't expect to walk through them:
 
-- **The colonnade and front steps.** Shoot these from across the forecourt; up close you lose the scale.
-- **Stairwells and corridors.** Light from the broken windows falls across the long halls, and the plaster detail is clearest here.
-- **The main halls.** Look up. The ceilings carry most of the surviving decoration, with mould and moss slowly spreading over it.
-- **The grounds.** Overgrown paths and old terraces circle the building. Ivy and young trees have taken over much of the stonework.
+- **The colonnade and front steps.** They show their scale best from a distance.
+- **Stairwells and corridors.** Light from broken windows fell across the long halls, and the plaster detail was clearest here.
+- **The main halls.** The ceilings carried most of the surviving decoration, with mould and moss slowly spreading over it.
+- **The grounds.** Overgrown paths and old terraces circled the building. Ivy and young trees had taken over much of the stonework.
 
-Nothing is labelled, roped off or explained. That is the appeal, and also the risk. You are in a decaying structure with no maintenance, so treat every floor as untested.
+Don't build your trip around these interiors. You may find them closed off or changed.
 
-## Walking a ruin without getting hurt
+## Before you try to visit
 
-Metallurgist is not a managed attraction. There is no ticket office, no set opening hours and no promise you will get in. Status can change from one season to the next as sites are sold or fenced, so ask in Kutaisi or at your guesthouse before you set off.
+Metallurgist is not a managed attraction. There is no ticket office and there are no set opening hours. Since the building was reported vacated for reconstruction, ask in Kutaisi or at your guesthouse before you set off.
 
-If you do get in, a few habits matter:
+If you explore any of the town's old sanatoria where entry is allowed, a few habits matter:
 
 - **Wear boots with real soles.** You will meet broken glass, loose tiles and rusted rebar.
 - **Test before you step.** Keep to floors that are visibly solid, and skip upper levels where the ceiling below has given way.
 - **Bring a torch.** Interior rooms get dark quickly, even at midday.
 - **Come in daylight, with someone.** Phone signal can be patchy inside thick walls.
 
-At some abandoned sites around town a caretaker or resident may be on the grounds. Ask before you walk in, accept a "no", and keep your camera off anyone's laundry or windows. If a watchman lets you through and you want to thank him, small cash in lari is the usual courtesy. How much is up to you.
+At some abandoned sites around town a caretaker or resident may be on the grounds. Ask before you walk in, accept a "no", and keep your camera off anyone's laundry or windows.
 
 ## Getting to Tskaltubo
 
@@ -106,8 +107,8 @@ One building rarely satisfies anyone who makes the trip. Combine Metallurgist wi
 
 If you want to take the water yourself, the working spa facilities in town offer radon baths. Check current treatments and prices directly with them.
 
-## When the light is right
+## When to come
 
-Late spring and early autumn are the easy seasons. Western Georgia's summers are humid, and in high summer the overgrowth around the building is at its thickest. Winter strips the trees and shows off more of the facade, but the interiors are cold and wet.
+Late spring and early autumn are the easy seasons. Western Georgia's summers are humid, and in high summer the overgrowth around the building is at its thickest. Winter strips the trees and shows off more of the facade.
 
-Inside, mid-morning to mid-afternoon gives the most usable light through the window bays. Afterwards, walk back through the resort park in the evening and finish with dinner in Kutaisi. You will be in town in well under half an hour.
+After seeing the building, walk back through the resort park in the evening and finish with dinner in Kutaisi. You will be in town in well under half an hour.

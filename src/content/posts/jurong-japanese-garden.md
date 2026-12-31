@@ -57,7 +57,7 @@ quickAnswer: >-
   Chinese Garden for a fuller loop.
 faq:
   - q: How do I get to Japanese Garden in Jurong?
-    a: Take the East–West Line to Chinese Garden MRT station, then walk about 10–15 minutes through Jurong Lake Gardens to the causeway entrance on Yuan Ching Rd.
+    a: Take the East–West Line to Chinese Garden MRT station, then walk about 10–15 minutes through Jurong Lake Gardens and across the Chinese Garden to one of the bridges onto the island.
   - q: Is there an entrance fee?
     a: No, entry is free and there's no ticket booth. You can walk in anytime during opening hours.
   - q: When is the quietest time to visit?
@@ -68,11 +68,11 @@ faq:
     a: The Chinese Garden sits right next door across the lake, and Jurong Lake Gardens more broadly offers additional walking trails and picnic lawns.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-You come here for the quiet, not for a checklist of sights. Japanese Garden sits on its own island in Jurong Lake Gardens, linked by a short causeway that already slows your pace before you've read a single sign.
+You come here for the quiet, not for a checklist of sights. Japanese Garden sits on its own island in Jurong Lake Gardens, linked to the Chinese Garden by bridges that already slow your pace before you've read a single sign.
 
 Inside, gravel paths wind past clipped pines, stone lanterns and a still pond that mirrors whatever clouds happen to be passing. It's a small park, you can walk the whole loop in under an hour, but it rewards lingering rather than covering ground.
 
@@ -82,13 +82,13 @@ The layout follows classical Japanese garden principles: asymmetry, borrowed sce
 
 Benches are tucked into shaded corners facing the pond, clearly placed for sitting rather than passing through. Look for the koi drifting near the bridge pilings and the raked-gravel sections meant to be viewed, not walked on.
 
-There's no single "main attraction", the pond itself, ringed by pines and the occasional heron, is the draw.
+The rebuilt garden has Singapore's largest water lily collection, with cascading ponds and boardwalks. Some water lily displays and paths are closed for maintenance, with reopening expected by the second quarter of 2027.
 
 ## Getting there
 
-The garden sits at 60 Yuan Ching Rd, on the western edge of Jurong Lake Gardens. Chinese Garden MRT station on the East–West Line puts you within a 10–15 minute walk, crossing into the park before reaching the Japanese Garden's causeway entrance.
+The garden sits at 60 Yuan Ching Rd, on the western edge of Jurong Lake Gardens. Chinese Garden MRT station on the East–West Line puts you within a 10–15 minute walk, crossing the Chinese Garden and then a bridge to reach the Japanese Garden.
 
-Driving is straightforward too, with parking near the Chinese Garden side; from there it's a flat, shaded walk over to the island. Give yourself extra time if you're combining both gardens, since they're separate but adjacent.
+Driving is straightforward too: use the South Carpark on Japanese Garden Road. Give yourself extra time if you're combining both gardens, since they're separate but adjacent.
 
 ## When to go
 
@@ -104,7 +104,7 @@ This is still a quiet corner of Jurong Lake Gardens, not a tourist circuit stop,
 - **No entry fee**, so there's no ticket line or booking to worry about.
 - **Stay on the paths**. The raked gravel and moss beds are for viewing, not walking on; locals are strict about this unspoken rule.
 - **Bring water, not food**. There are few vendors inside, and eating spots are limited, so treat it as a walk-and-leave stop.
-- **Combine it with Chinese Garden**, most regulars walk both in one visit since they share the same lake and entrance area.
+- **Combine it with Chinese Garden**, most regulars walk both in one visit since they share the same lake and are joined by bridges.
 - **Keep noise down**. The appeal here is stillness; groups tend to speak quietly out of habit rather than any posted rule.
 
 The most common mistake visitors make is rushing through in fifteen minutes because they've mistaken it for a quick photo stop. Slow down, sit by the pond for a few minutes, and let the place do what it's designed to do.

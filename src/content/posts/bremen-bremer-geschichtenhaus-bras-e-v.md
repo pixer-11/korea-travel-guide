@@ -45,39 +45,21 @@ place:
 tags:
   - bremen
   - hidden gem
-quickAnswer: >-
-  Bremer Geschichtenhaus | bras e.V. is a living history museum at Wüstestätte
-  10 in Bremen's Schnoor quarter, where costumed actors walk you through the
-  city's story from the 1600s to the early 1900s. Combine it with the Schnoor
-  lanes, the Marktplatz and the cathedral, and check the official site for
-  current tour times and English-language options before you go.
+quickAnswer: Bremer Geschichtenhaus | bras e.V. is a living history museum at Wüstestätte 10 in Bremen's Schnoor quarter, where costumed actors walk you through the city's story from the 1600s to the early 1900s. Combine it with the Schnoor lanes, the Marktplatz and the cathedral, and check the official site for current tour times before you go.
 faq:
   - q: Where exactly is the Bremer Geschichtenhaus?
-    a: >-
-      It is at Wüstestätte 10, 28195 Bremen, inside the Schnoor old quarter. The
-      nearest tram stop is Domsheide, a few minutes' walk away, and the
-      Marktplatz is close by on foot.
+    a: It is at Wüstestätte 10, 28195 Bremen, inside the Schnoor old quarter. The nearest tram stop is Domsheide, a few minutes' walk away, and the Marktplatz is close by on foot.
   - q: Are the tours available in English?
-    a: >-
-      Most performances are in German. Check the official website for
-      English-language tours or special dates before you go.
+    a: No, the tours are in German, so you will need some German to fully enjoy your visit.
   - q: How long does a visit take?
-    a: >-
-      Allow roughly an hour for the guided performance, plus extra time to
-      explore the surrounding Schnoor lanes.
+    a: Allow roughly an hour for the guided performance, plus extra time to explore the surrounding Schnoor lanes.
   - q: Do I need to book in advance?
-    a: >-
-      It is a good idea if your dates are fixed, because visits are guided group
-      performances in small rooms. Check current tour times on the official
-      site, since hours change.
+    a: It is a good idea if your dates are fixed, because visits are guided group performances in small rooms. Check current tour times on the official site, since hours change.
   - q: What else is nearby?
-    a: >-
-      St. Petri Dom, the Marktplatz with the Rathaus, the Roland statue and the
-      Town Musicians statue, Böttcherstraße, and the Schlachte promenade along
-      the Weser are all within a short walk.
+    a: St. Petri Dom, the Marktplatz with the Rathaus, the Roland statue and the Town Musicians statue, Böttcherstraße, and the Schlachte promenade along the Weser are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-02'
+updatedDate: '2027-01-01'
 ---
 
 ## A museum that talks back
@@ -108,12 +90,12 @@ Plan on roughly an hour for the performance, then add time for the lanes outside
 
 ## Booking, language and getting the most from it
 
-Most performances are in German. If you speak it, the wordplay and the asides about Bremen will land much better. If you don't, look on the official website for English-language tours or special dates before you plan your day around a visit. Don't just turn up and hope.
+The tours are in German. If you speak it, the wordplay and the asides about Bremen will land much better. If you don't, expect to miss a good deal, so think about that before you plan your day around a visit.
 
 Some practical points:
 
 - **Book ahead** if your dates are fixed. Groups are small, and a popular time can fill up.
-- **Opening hours and tour times change.** Check them on the official site rather than relying on old listings.
+- **Opening hours and tour times change.** The house is closed on Mondays and some public holidays, and on Tuesdays general tours start at noon. Check the official site before you go.
 - **Prices are posted** on the official site and at the entrance.
 - **Answer when you're spoken to.** The actors expect you to. A shrug in character usually gets a laugh, but sitting there in silence makes the scene fall flat.
 - **Children** often enjoy being singled out. Younger ones may find the gloomier stories a bit much, though.
@@ -134,4 +116,4 @@ The order works well: Marktplatz and cathedral first, then the performance, then
 
 ## Who will love it
 
-People who usually get bored in museums tend to do best here. You learn by being entertained, so it works for families, friends who share a sense of humour, and anyone who wants to know why Bremen looks the way it does. If you prefer browsing artefacts quietly on your own, this is not that kind of place. Go to the Focke-Museum instead.
+People who usually get bored in museums tend to do best here. You learn by being entertained, so it works for families, friends who share a sense of humour, and anyone who wants to know why Bremen looks the way it does. If you prefer browsing artefacts quietly on your own, this is not that kind of place. The Focke-Museum's city history exhibition in its main building is closed for redesign until the building reopens in 2028, so check what else it is showing before you choose it instead.

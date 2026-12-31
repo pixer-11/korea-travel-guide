@@ -51,10 +51,10 @@ faq:
   - q: How long should I spend there?
     a: Allow 60 to 90 minutes for the fossils, minerals and crystals. Families using the hands-on displays may want longer.
   - q: What else is nearby?
-    a: The Barber Institute of Fine Arts is a short walk away on the same campus. The Old Joe clock tower stands just outside on Chancellor's Court.
+    a: The Barber Institute of Fine Arts is a short walk away on the same campus, though its galleries were closed for building work at the start of 2027. The Old Joe clock tower stands just outside on Chancellor's Court.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Under the dome on Chancellor's Court
 
@@ -88,4 +88,4 @@ Arriving by train is simple. Cross-City line trains run from Birmingham New Stre
 - Parking on campus is limited and controlled. Taking the train usually saves a lot of circling.
 - Keep your voice down near the teaching corridors, because lectures and exams take place in the same building.
 
-Pair the visit with the **Barber Institute of Fine Arts**, a few minutes' walk away on the same campus. It's a compact gallery with old-master paintings. With both, you have a full afternoon at Edgbaston without needing a bus.
+The **Barber Institute of Fine Arts**, a compact gallery with old-master paintings, is a few minutes' walk away on the same campus. Its galleries were closed for a building project at the start of 2027, so check its website first. With both open, you have a full afternoon at Edgbaston without needing a bus.

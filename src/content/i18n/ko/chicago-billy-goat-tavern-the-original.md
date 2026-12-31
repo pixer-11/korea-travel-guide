@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: chicago-billy-goat-tavern-the-original
-srcHash: '4899282a935a'
+srcHash: '55b81cf16070'
 title: '빌리 고트 태번(오리지널): 시카고 맛집 탐방'
 description: 미시간 애비뉴(Michigan Avenue) 지하에 있는 오리지널 빌리 고트 태번(Billy Goat Tavern)은 평일 오전 7시~10시, 그릴을 막 예열하기 시작하고 유명한 지하 공간이 거의 비어 있는 시간대에 찾아가는 것이 좋다. 4.5★(리뷰 6,327개). 방문객들의 후기, 영업시간, 팁을 소개한다.
 quickAnswer: 미시간 애비뉴(Michigan Avenue) 지하에 있는 오리지널 빌리 고트 태번(Billy Goat Tavern)은 평일 오전 7시~10시, 그릴을 막 예열하기 시작하고 유명한 지하 공간이 거의 비어 있는 시간대에 찾아가는 것이 좋다. "치즈보거(cheezborger)" 하나(또는 두 개), 감자칩 한 봉지, 콜라를 주문해보자. 현금과 카드 모두 사용 가능하며, 현금 결제가 편리하긴 하지만 현금만 받는 곳은 아니다. 전체 방문 비용은 루프(Loop) 지역의 다른 식당에서 앉아서 먹는 점심보다 저렴하다. 30~45분 정도 시간을 잡으면 되고, 앉아서 여유롭게 먹는 식사가 아니라 서서 먹는 카운터 방식이라는 점을 기억하자.
@@ -9,7 +9,7 @@ faq:
   - q: 붐비지 않게 방문하기 가장 좋은 시간은 언제인가요?
     a: 일반적인 유동인구 흐름을 기준으로 보면 평일 오전 7시~10시가 가장 조용한 시간대다. 주말에는 하루 종일 붐비는 편이며, 정오부터 오후 10시까지가 가장 혼잡하다.
   - q: 오리지널 빌리 고트 태번(Billy Goat Tavern)에 가는 방법은?
-    a: 노스 미시간 애비뉴(North Michigan Avenue)의 지하층, 리글리 빌딩(Wrigley Building)과 미시간 애비뉴 브리지(Michigan Avenue Bridge) 근처에 위치해 있다. '로어 미시간 애비뉴(Lower Michigan Avenue)'라고 표시된 계단을 찾으면 된다. CTA 레드 라인의 그랜드(Grand)역과 브라운·퍼플 라인의 시카고(Chicago)역에서 각각 도보로 약 10~12분 거리입니다.
+    a: 노스 미시간 애비뉴(North Michigan Avenue)의 지하층, 리글리 빌딩(Wrigley Building)과 미시간 애비뉴 브리지(Michigan Avenue Bridge) 근처에 위치해 있다. '로어 미시간 애비뉴(Lower Michigan Avenue)'라고 표시된 계단을 찾으면 된다. CTA 레드 라인의 그랜드(Grand)역에서 걸어서 금방입니다.
   - q: 무엇을 주문해야 하나요?
     a: 치즈를 곁들인 더블 치즈버거('치즈보거', cheezborger)에 감자칩과 탄산음료를 함께 주문하는 것이 클래식 메뉴다. 메뉴에 감자튀김(프렌치프라이)은 없고, 감자칩만 있다.
   - q: 가격은 얼마고 결제는 어떻게 하나요?
@@ -28,7 +28,7 @@ faq:
 
 ## 가는 방법
 
-지하층 입구는 노스 미시간 애비뉴(N Michigan Avenue) 아래, 리글리 빌딩(Wrigley Building)과 트리뷴 타워(Tribune Tower) 근처, 미시간 애비뉴 브리지(Michigan Avenue Bridge)에서 도보로 가까운 거리에 있다. CTA를 이용한다면 그랜드(Grand) 레드 라인 역이나 시카고(Chicago) 브라운/퍼플 라인 역에서 각각 도보로 10\~12분 거리이며, 미시간 애비뉴를 지나는 여러 버스 노선이 더 가까운 곳에 정차한다. "로어 미시간 애비뉴(Lower Michigan Avenue)"라고 표시된 계단을 찾아보자. 입구가 몇 군데 있어서, 처음 방문하는 사람들은 종종 제대로 된 계단을 찾기 전에 블록을 한 바퀴 돌게 된다.
+지하층 입구는 노스 미시간 애비뉴(N Michigan Avenue) 아래, 리글리 빌딩(Wrigley Building)과 트리뷴 타워(Tribune Tower) 근처, 미시간 애비뉴 브리지(Michigan Avenue Bridge)에서 도보로 가까운 거리에 있다. CTA를 이용한다면 그랜드(Grand) 레드 라인 역에서 걸어서 금방이며, 미시간 애비뉴를 지나는 여러 버스 노선이 더 가까운 곳에 정차한다. "로어 미시간 애비뉴(Lower Michigan Avenue)"라고 표시된 계단을 찾아보자. 입구가 몇 군데 있어서, 처음 방문하는 사람들은 종종 제대로 된 계단을 찾기 전에 블록을 한 바퀴 돌게 된다.
 
 ## 무엇을 먹을까
 

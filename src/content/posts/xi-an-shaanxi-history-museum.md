@@ -19,41 +19,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Shaanxi_Provincial_Museum,_Xi%27an_(9930029475).jpg"
 place:
-  id: "ChIJd1pQT2FwYzYR-Bcdx8lqHg0"
-  name: "Shaanxi History Museum"
-  address: "91 Xiao Zhai Dong Lu, Yan Ta Qu, Xi An Shi, Shan Xi Sheng, China, 710064"
+  id: ChIJd1pQT2FwYzYR-Bcdx8lqHg0
+  name: Shaanxi History Museum
+  address: 91 Xiao Zhai Dong Lu, Yan Ta Qu, Xi An Shi, Shan Xi Sheng, China, 710064
   rating: 4.3
   userRatingsTotal: 611
-  googleMapsUrl: "https://maps.google.com/?cid=945310386655926264&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=945310386655926264&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 34.22352
   lng: 108.955298
-  phone: "+86 29 8525 3806"
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 8:00 AM – 6:00 PM"
-    - "Wednesday: 8:00 AM – 6:00 PM"
-    - "Thursday: 8:00 AM – 6:00 PM"
-    - "Friday: 8:00 AM – 6:00 PM"
-    - "Saturday: 8:00 AM – 6:00 PM"
-    - "Sunday: 8:00 AM – 6:00 PM"
+  phone: +86 29 8525 3806
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "xi'an"
   - "art gallery"
-quickAnswer: The Shaanxi History Museum sits on Xiaozhai East Road in Xi'an's Yanta District, a short walk north of the Big Wild Goose Pagoda. Book a timed entry slot in advance with your passport, and plan on a half day. It opens 8am–6pm Tuesday to Sunday and closes on Mondays.
+quickAnswer: The Shaanxi History Museum sits on Xiaozhai East Road in Xi'an's Yanta District, a short walk north of the Big Wild Goose Pagoda. Book a timed entry slot in advance with your passport, and plan on a half day. In winter it closes on Mondays, except national holidays; summer hours are longer.
 faq:
   - q: Do I need to book the Shaanxi History Museum in advance?
     a: Yes. Entry runs on timed reservations with a daily quota, made through the museum's official WeChat channel or website. Foreign visitors register with a passport and must show it at the gate.
   - q: How do I get to the Shaanxi History Museum by metro?
-    a: Take Line 2 or Line 3 to Xiaozhai Station, then walk east along Xiaozhai East Road to number 91. The walk takes about ten to fifteen minutes.
+    a: Take Line 2 or Line 3 to Xiaozhai Station, then walk east along Xiaozhai East Road to number 91. The walk takes about seven or eight minutes.
   - q: Is the museum open on Mondays?
-    a: No, it is closed on Mondays. It opens 8am–6pm Tuesday to Sunday, but hours can change by season and around holidays, so check the official site before going.
+    a: It depends on the season. From mid-November to mid-March it closes on Mondays, except national holidays, and opens 9am–5:30pm on other days, with last entry at 4:30pm. From mid-March to mid-November it has opened daily, Mondays included, 8:30am–7pm, with last entry at 6pm. Check the official site before going.
   - q: How long should I spend there?
     a: Allow at least three hours for the main chronological galleries. Add extra time if you buy a separate ticket for the Tang tomb mural gallery.
   - q: What is nearby?
     a: The Big Wild Goose Pagoda and Da Ci'en Temple are about a 15–20 minute walk south. The Great Tang All Day Mall pedestrian street and the pagoda's north square fountains are next to them.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A palace roofline on Xiaozhai East Road
@@ -82,9 +76,9 @@ This hall needs its own ticket on top of the general reservation. The current pr
 
 ## Getting there and how long to stay
 
-Metro is the simplest route. Take Line 2 or Line 3 to Xiaozhai Station, then walk east along Xiaozhai East Road; the museum is at number 91. The walk is roughly ten to fifteen minutes.
+Metro is the simplest route. Take Line 2 or Line 3 to Xiaozhai Station, then walk east along Xiaozhai East Road; the museum is at number 91. The walk is roughly seven or eight minutes.
 
-Give it at least three hours for the main galleries, and more if you add the murals. The museum is closed on Mondays. It opens 8am–6pm Tuesday to Sunday, but museum hours shift through the year and around holidays, so check the official site for this month's times. Last entry falls before closing.
+Give it at least three hours for the main galleries, and more if you add the murals. From mid-November to mid-March the museum opens 9am–5:30pm and closes on Mondays except national holidays. From mid-March to mid-November it has opened daily, 8:30am–7pm. Check the official site for the season's notice before you go.
 
 ## Getting past the door: reservations and passports
 

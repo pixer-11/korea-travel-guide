@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: glasgow-category-is-books
-srcHash: '6625ce2df9ec'
+srcHash: '802e2b0e86c8'
 title: 'Category Is Books: guía de viaje de Glasgow (5.0★)'
 description: En el número 34 de Allison Street, en el barrio de Govanhill, al sur de Glasgow (el llamado Southside), se encuentra Category Is Books, una librería queer independiente que queda a pocos minutos a pie de la estación de Queens Park. Con una valoración de 5.0★ (260 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: En el número 34 de Allison Street, en el barrio de Govanhill, al sur de Glasgow (Southside), se encuentra Category Is Books, una librería queer independiente que queda a pocos minutos a pie de la estación de Queens Park. Solo abre de jueves a domingo, de 11am–5pm. La visita se completa bien con un paseo por Queen's Park o una comida en la propia Allison Street.
+quickAnswer: En el número 34 de Allison Street, en el barrio de Govanhill, al sur de Glasgow (Southside), se encuentra Category Is Books, una librería queer independiente que queda a pocos minutos a pie de la estación de Queens Park. Solo abre de jueves a domingo, de 11am–5pm, y hace una pausa aproximadamente cada 12 semanas, incluida una del 25 de diciembre a mediados de enero. La visita se completa bien con un paseo por Queen's Park o una comida en la propia Allison Street.
 faq:
   - q: ¿Dónde está Category Is Books y cómo se llega?
     a: La librería está en el número 34 de Allison Street, en Govanhill, al sur de Glasgow (Southside). Lo más cómodo es tomar en Glasgow Central un tren de la línea Cathcart Circle hasta la estación de Queens Park, un trayecto de unos diez minutos, y caminar luego un breve tramo hacia el este hasta Allison Street. También paran cerca los autobuses que recorren Victoria Road.
   - q: ¿Qué días abre Category Is Books?
-    a: Abre de jueves a domingo, de 11am–5pm, y cierra los lunes, martes y miércoles. Como los pequeños comercios independientes suelen cambiar el horario en época de vacaciones, conviene consultar los canales de la propia librería antes de desplazarse expresamente.
+    a: Abre de jueves a domingo, de 11am–5pm, y cierra los lunes, martes y miércoles. Además, hace una pausa aproximadamente cada 12 semanas, así que conviene consultar el calendario de la librería antes de desplazarse expresamente.
   - q: ¿Qué tipo de libros vende?
     a: 'Es una librería LGTBIQA+ especializada en literatura queer: ficción, ensayo y libros para lectores jóvenes. Si no encuentra un título en las estanterías, pregunte si pueden encargarlo.'
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para la librería en sí, calcule entre 30 minutos y una hora. Aunque el local es pequeño, invita a hojear sin prisa y a pedir recomendaciones. Si piensa combinar la visita con Queen's Park o con Govanhill Baths, añada un par de horas.
+    a: Para la librería en sí, calcule entre 30 minutos y una hora. Aunque el local es pequeño, invita a hojear sin prisa y a pedir recomendaciones. Si piensa combinar la visita con Queen's Park, añada un par de horas.
   - q: ¿Qué más hay cerca?
-    a: Queen's Park, con su colina desde la que se domina la ciudad; Govanhill Baths, en Calder Street; las tiendas de alimentación y cafeterías de Allison Street y Victoria Road, y, algo más al oeste, el barrio de Shawlands.
+    a: Queen's Park, con su colina desde la que se domina la ciudad; el edificio de Govanhill Baths, en Calder Street (cerrado por obras de rehabilitación); las tiendas de alimentación y cafeterías de Allison Street y Victoria Road, y, algo más al oeste, el barrio de Shawlands.
 ---
 
 ## Cuatro días a la semana en Allison Street
@@ -79,7 +79,7 @@ No lo deje para las 4:45pm. Si cierran a las 5pm y la librería invita a curiose
 Category Is Books luce más como una parada dentro de una tarde por la orilla sur del río. A poca distancia a pie se encuentran:
 
 - **Queen's Park**, un gran parque victoriano coronado por una colina con un mástil. Los días despejados ofrece una de las mejores vistas de la ciudad.
-- **Govanhill Baths**, en Calder Street: unas piscinas eduardianas que los vecinos se movilizaron para salvar tras su cierre y que hoy funcionan como proyecto comunitario.
+- **Govanhill Baths**, en Calder Street: unas piscinas eduardianas que los vecinos se movilizaron para salvar tras su cierre. Una fundación comunitaria trabaja para restaurarlas y el edificio está cerrado por obras de rehabilitación.
 - **Allison Street y Victoria Road**, para comer: tiendas de ultramarinos, panaderías, cafeterías y locales de comida para llevar que reflejan la presencia de las comunidades del sur de Asia, de Europa del Este y gitana del barrio.
 - **Shawlands**, al oeste, a un paseo o un corto trayecto en autobús, con más cafeterías y bares a lo largo de Kilmarnock Road.
 

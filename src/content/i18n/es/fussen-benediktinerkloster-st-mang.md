@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fussen-benediktinerkloster-st-mang
-srcHash: 'd4e8d5b5f660'
+srcHash: '4c454920546b'
 title: 'Monasterio benedictino de St. Mang: guía de viaje de Füssen (4.6★)'
 description: 'En el casco antiguo de Füssen, a pocos pasos del río Lech, el antiguo monasterio benedictino de St. Mang (Benediktinerkloster St. Mang) alberga hoy el museo municipal y su célebre colección de laúdes y violines históricos. Valoración de 4.6★ (747 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el casco antiguo de Füssen, a pocos pasos del río Lech, se alza el antiguo monasterio benedictino de St. Mang (Benediktinerkloster St. Mang). Hoy acoge el museo municipal, famoso por su colección de laúdes y violines históricos. Desde la primavera hasta finales de octubre abre de martes a domingo, de 10am a 5pm, y de noviembre a finales de marzo solo de viernes a domingo, de 1:30pm a 4pm. Conviene reservarle entre 1.5 y 2 horas y completar la visita con el Hohes Schloss, situado justo colina arriba.
@@ -56,7 +56,7 @@ El monasterio es el complemento ideal de una jornada en Neuschwanstein. Los cast
 En el museo reina la tranquilidad, pero la basílica contigua es una iglesia parroquial en funcionamiento. Compórtese como lo haría en cualquier templo bávaro:
 
 - **Antes de entrar en la basílica, compruebe si hay oficios.** Las misas y las bodas tienen prioridad. Si hay una celebración en curso, quédese al fondo o vuelva más tarde.
-- **No deje de buscar la cripta.** Bajo el coro de la basílica se encuentra la cripta de San Magno, cuyos frescos, de hacia el año 1000, figuran entre los más antiguos de Baviera. El acceso puede depender del calendario de la parroquia.
+- **Pregunte por la cripta.** Bajo el coro de la basílica se encuentra la cripta de San Magno, cuyos frescos, de hacia el año 1000, figuran entre los más antiguos de Baviera. No está abierta a visitas libres, así que prevea verla en una visita guiada y pregunte por las fechas.
 - **Hable en voz baja en las capillas**, sobre todo en la de Santa Ana, pequeña y con mucho eco.
 - **Pregunte antes de hacer fotografías** y fíjese en los carteles. Las normas sobre fotografía y flash pueden variar entre las salas del museo y la iglesia.
 

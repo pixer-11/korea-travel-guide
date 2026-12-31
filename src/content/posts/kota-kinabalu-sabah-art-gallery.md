@@ -45,12 +45,7 @@ place:
 tags:
   - kota kinabalu
   - museum
-quickAnswer: >-
-  Sabah Art Gallery sits on Jalan Shantung in Kota Kinabalu, open 9am–4pm daily
-  except Monday. It's an easy, under-the-radar hour or two indoors — good for a
-  hot afternoon or a break between beach days — showing local Bornean and
-  international artists inside a striking pyramid-shaped building. Go on a
-  weekday morning for the quietest, most unhurried look at the galleries.
+quickAnswer: Sabah Art Gallery sits on Jalan Shantung in Kota Kinabalu, open 9am–4pm daily except Monday. It's an easy, under-the-radar hour or two indoors — good for a hot afternoon or a break between beach days — showing local Bornean and international artists inside a striking basket-shaped building. Go on a weekday morning for the quietest, most unhurried look at the galleries.
 faq:
   - q: What are the opening hours for Sabah Art Gallery?
     a: It's open Tuesday to Sunday, 9:00 AM to 4:00 PM, and closed all day Monday. Always double-check before visiting in case of holiday closures.
@@ -64,25 +59,25 @@ faq:
     a: The Sabah State Museum is a short trip away and makes a natural pairing if you want to combine art with the region's natural history and ethnography.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-You come here for a quiet, air-conditioned hour that most visitors to Kota Kinabalu never bother with. The building itself is the first surprise: a tiered, pyramid-like structure with sloping roofs that nods to traditional longhouse rooflines rather than the glass towers along the waterfront. Step inside and the noise of the city drops away almost instantly.
+You come here for a quiet, air-conditioned hour that most visitors to Kota Kinabalu never bother with. The building itself is the first surprise: a basket-shaped structure decorated with cultural motif panels of Sabah's indigenous peoples. Step inside and the noise of the city drops away almost instantly.
 
 Sabah Art Gallery is the state's main venue for contemporary Bornean art, and it punches above its size. Expect paintings, sculpture, and mixed-media pieces from Sabahan and Malaysian artists, often alongside touring international shows. It's not the Louvre. It's small enough to see properly in under two hours, which is exactly its appeal.
 
 ## What you'll see inside
 
-Layout varies by exhibition, since the gallery rotates shows through several halls rather than keeping one fixed permanent display.
+The gallery has more than 3,000 paintings, carvings and sculptures and stages over a dozen exhibitions a year, so what you see changes between visits.
 
 Look out for:
 
 - Works exploring Sabah's indigenous cultures, Kadazan-Dusun, Bajau, Murut motifs reimagined in contemporary painting and textile
 - Batik and woodcarving pieces alongside oil and acrylic canvases
 - Rotating exhibitions from visiting Malaysian and Southeast Asian artists
-- Occasional photography or mixed-media installations in the smaller side galleries
+- Occasional photography or mixed-media installations
 
 Wall text is generally in both Bahasa Malaysia and English, so you're not left guessing at context. Give yourself 60–90 minutes to walk the halls without rushing.
 

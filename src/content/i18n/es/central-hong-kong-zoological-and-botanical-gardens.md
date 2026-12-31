@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: central-hong-kong-zoological-and-botanical-gardens
-srcHash: '6c0ae9f93a3f'
+srcHash: 'b56d680ce529'
 title: 'Jardines Zoológicos y Botánicos de Hong Kong: guía de viaje por Central'
-description: 'Los Jardines Zoológicos y Botánicos de Hong Kong, en Central, son gratuitos y abren todos los días de 6:00 a 19:00. Se dividen en una sección oriental con el zoológico y una terraza occidental con invernaderos y fuentes. 4.3★ (604 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Los Jardines Zoológicos y Botánicos de Hong Kong, en Central, son gratuitos y abren todos los días de 6:00 a 19:00, divididos en una sección oriental con el zoológico y una terraza occidental con invernaderos y fuentes. Conviene ir temprano en un día laborable, antes de las 9:00, cuando los senderos todavía pertenecen a quienes practican tai chi y pasean al perro, y no a los grupos turísticos. Basta con calcular entre 45 y 60 minutos, y se puede combinar con un paseo hasta Government House o hacia el Hong Kong Park.
+description: 'Los Jardines Zoológicos y Botánicos de Hong Kong, en Central, son gratuitos y abren todos los días de 6:00 a 19:00. Se dividen en una terraza oriental con invernaderos y fuentes y una sección occidental con el zoológico. 4.3★ (604 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Los Jardines Zoológicos y Botánicos de Hong Kong, en Central, son gratuitos y abren todos los días de 6:00 a 19:00, divididos en una terraza oriental con invernaderos y fuentes y una sección occidental con el zoológico. Conviene ir temprano en un día laborable, antes de las 9:00, cuando los senderos todavía pertenecen a quienes practican tai chi y pasean al perro, y no a los grupos turísticos. Basta con calcular entre 45 y 60 minutos, y se puede combinar con un paseo hasta Government House o hacia el Hong Kong Park.
 faq:
   - q: ¿Es gratuita la entrada a los Jardines Zoológicos y Botánicos de Hong Kong?
     a: 'Sí, la entrada es gratuita y no hace falta comprar boletos ni reservar: basta con entrar durante el horario de apertura.'
   - q: ¿Cuál es el horario de apertura?
-    a: Los jardines abren todos los días de 6:00 a 19:00, sin diferencia entre días laborables y fines de semana.
+    a: Los jardines abren todos los días de 6:00 a 19:00, sin diferencia entre días laborables y fines de semana. El jardín de la terraza de la fuente (Fountain Terrace Garden) abre de 5:00 a 22:00, y el invernadero, de 9:00 a 16:30.
   - q: ¿Cómo se llega desde la estación de MTR Central?
     a: Hay que salir por la Salida J2 y subir por Garden Road durante unos 10 a 15 minutos; desde la Salida C1 de la estación de Admiralty la distancia es similar.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -36,15 +36,15 @@ Cualquiera de las dos rutas implica una pendiente considerable, ya que se trata 
 
 ## Qué hay realmente dentro
 
-El lado oriental, frente a Government House, alberga la sección del zoológico: recintos pequeños para lémures, gibones y un jaguar, además de una de las mejores colecciones del mundo de aves del sudeste asiático, alojadas en pajareras transitables cuya malla es tan fina que se olvida que está ahí.
+El lado occidental alberga la sección del zoológico, donde viven mamíferos como lémures y gibones, además de reptiles.
 
-El lado occidental es más tranquilo: hay invernaderos, una terraza con una fuente sobre la que se arquean higueras, y un jardín de rocas donde se reúnen hombres mayores con jaulas de pájaros cantores. Los senderos están sombreados, los bancos miran hacia el invernadero en lugar de hacia el tráfico, y el aire huele a tierra húmeda y a frangipani, no a los gases de la ciudad.
+El lado oriental, frente a Government House, es más tranquilo: hay pajareras, un invernadero, una terraza con una fuente sobre la que se arquean higueras, y un jardín de rocas donde se reúnen hombres mayores con jaulas de pájaros cantores. Los senderos están sombreados, los bancos miran hacia el invernadero en lugar de hacia el tráfico, y el aire huele a tierra húmeda y a frangipani, no a los gases de la ciudad.
 
-Vale la pena buscar las ruinas del antiguo tribunal colonial (Old Colonial Courthouse), cerca de la terraza de la fuente, así como el monumento a Sun Yat-sen.
+Vale la pena buscar el arco conmemorativo (Chinese War Memorial) y la estatua de bronce del rey Jorge VI.
 
 ## Cuándo ir
 
-Los jardines abren todos los días, de 6:00 a 19:00, sin variaciones según la temporada. Es por la mañana temprano cuando el lugar muestra su verdadero carácter: personas corriendo por los senderos altos, pequeños grupos practicando tai chi en los prados cerca de la fuente, y las pajareras en su momento más ruidoso, con el canto de los pájaros, antes de que apriete el calor del día.
+Los jardines abren todos los días, de 6:00 a 19:00, sin variaciones según la temporada, aunque el invernadero solo abre de 9:00 a 16:30. Es por la mañana temprano cuando el lugar muestra su verdadero carácter: personas corriendo por los senderos altos, pequeños grupos practicando tai chi en los prados cerca de la fuente, y las pajareras en su momento más ruidoso, con el canto de los pájaros, antes de que apriete el calor del día.
 
 Al mediodía llegan grupos escolares y algunos turistas que cruzan de camino al Peak Tram o al Hong Kong Park, pero incluso entonces rara vez se siente abarrotado. Como es un lugar menos conocido que el Hong Kong Park o el Peak, es difícil que falte espacio a cualquier hora.
 
@@ -64,4 +64,4 @@ El error más común entre quienes visitan el lugar por primera vez es tratarlo 
 
 ## Cerca de aquí, para no tener que regresar sobre sus pasos
 
-Al terminar la visita, el Hong Kong Park queda a un corto paseo cuesta abajo hacia el este, con su propia pajarera y el Museo de Utensilios de Té Flagstaff House. Government House, la antigua residencia del gobernador colonial, se encuentra justo al otro lado de Albany Road; conviene verificar antes, ya que solo abre al público en fechas determinadas. La estación inferior del Peak Tram, en Garden Road, queda a 10 minutos caminando si se desea seguir subiendo.
+Al terminar la visita, el Hong Kong Park queda a un corto paseo cuesta abajo hacia el este, con su propia pajarera y el Museo de Utensilios de Té Flagstaff House. Government House, la antigua residencia del gobernador colonial, se encuentra justo al otro lado de Upper Albert Road; conviene verificar antes, ya que solo abre al público en fechas determinadas. La estación inferior del Peak Tram, en Garden Road, queda a 10 minutos caminando si se desea seguir subiendo.

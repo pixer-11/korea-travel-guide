@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-shanghai-old-street
-srcHash: '15f7405ce32e'
+srcHash: '50fe1f2782a1'
 title: 'Calle Antigua de Shanghái: guía de viaje (4.4★)'
 description: La Calle Antigua de Shanghái (上海老街) es una calle comercial restaurada del distrito de Huangpu que recorre la calle Fangbang Zhong hacia el oeste desde el bazar del Jardín Yuyuan. Con 4.4★ (877 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Calle Antigua de Shanghái (上海老街) es una calle comercial restaurada del distrito de Huangpu, en Shanghái. Discurre por la calle Fangbang Zhong (Fangbang Middle Road) y parte del bazar del Jardín Yuyuan en dirección oeste. Para llegar, tome las líneas 10 o 14 del metro hasta la estación Jardín Yuyuan (Yuyuan Garden Station). Calcule entre una y dos horas para recorrerla de punta a punta, antes o después de visitar el jardín.
@@ -22,7 +22,7 @@ faq:
 
 La Calle Antigua de Shanghái consiste en una única y larga calle que sigue el trazado de la calle Fangbang Zhong (Fangbang Middle Road) a través del antiguo recinto amurallado del distrito de Huangpu. Sus fachadas se reconstruyeron hacia el cambio de milenio imitando estilos de distintas épocas, de modo que la arquitectura va transformándose a medida que se avanza de este a oeste.
 
-En el tramo oriental, el más próximo al Jardín Yuyuan, predominan los aleros curvados hacia arriba, la madera tallada y las tejas oscuras propias de las dinastías Ming y Qing. Más hacia el oeste, el estilo da paso a los comercios de finales de la época Qing y del periodo republicano, con fachadas de piedra, ventanales altos y rótulos pintados.
+El tramo occidental, desde Henan Road hasta la calle Guanyi, se construyó de nueva planta al estilo Ming y Qing, con columnas rojas, tejas oscuras y aleros curvados hacia arriba. El tramo oriental conserva el aspecto de las casas de finales de la época Qing y principios de la República, con ventanas de celosía y hastiales en forma de cabeza de caballo.
 
 No se trata de un barrio conservado, sino de una reconstrucción, y en ningún momento pretende ser otra cosa. A cambio, ofrece un agradable paseo entre casas de té, tiendas de artesanía y puestos de comida. Además, suele respirarse más calma que en los abarrotados pasajes del bazar, a pocos minutos de allí.
 

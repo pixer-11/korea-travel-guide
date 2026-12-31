@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-lapworth-museum-of-geology
-srcHash: '1e86f9e6c476'
+srcHash: '0d95a8ec8382'
 title: 'Museo de Geología Lapworth: guía de viaje de Birmingham (4.7★)'
 description: En el edificio Aston Webb del campus de Edgbaston de la Universidad de Birmingham, a pocos minutos a pie de la estación University, se encuentra el Museo de Geología Lapworth. Con una valoración de 4.7★ (1,454 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: El Museo de Geología Lapworth (Lapworth Museum of Geology) ocupa parte del edificio Aston Webb, en el campus de Edgbaston de la Universidad de Birmingham, a pocos minutos a pie de la estación de tren University. Entre sus fondos destacan los fósiles silúricos de la caliza de Wenlock de Dudley, además de minerales, gemas y cristales. Para recorrerlo bastan una o dos horas. Entre semana abre a las 10am y cierra a las 4pm de septiembre a marzo y a las 5pm de abril a agosto. Los fines de semana abre de 12pm a 5pm, y toda esa franja es la más tranquila para visitarlo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 60 y 90 minutos para ver los fósiles, los minerales y los cristales. Las familias que aprovechen las instalaciones interactivas quizá necesiten más tiempo.
   - q: ¿Qué más hay cerca?
-    a: En el mismo campus, a pocos minutos a pie, se encuentra el Barber Institute of Fine Arts. La torre del reloj Old Joe se alza justo enfrente, en Chancellor's Court.
+    a: En el mismo campus, a pocos minutos a pie, se encuentra el Barber Institute of Fine Arts, aunque a principios de 2027 sus salas estaban cerradas por obras. La torre del reloj Old Joe se alza justo enfrente, en Chancellor's Court.
 ---
 
 ## Bajo la cúpula de Chancellor's Court
@@ -50,4 +50,4 @@ Llegar en tren no tiene complicación. Desde Birmingham New Street, los trenes d
 - El aparcamiento en el campus es escaso y está regulado. Ir en tren suele ahorrar muchas vueltas en busca de sitio.
 - Procure hablar en voz baja cerca de los pasillos docentes, pues en el mismo edificio se imparten clases y se celebran exámenes.
 
-Puede completar la visita con el **Barber Institute of Fine Arts**, situado en el mismo campus a pocos minutos a pie. Se trata de una pinacoteca de tamaño reducido con obras de grandes maestros antiguos. Entre ambos museos, tendrá una tarde completa en Edgbaston sin necesidad de tomar el autobús.
+El **Barber Institute of Fine Arts**, una pinacoteca de tamaño reducido con obras de grandes maestros antiguos, está en el mismo campus a pocos minutos a pie. A principios de 2027 sus salas estaban cerradas por obras, así que consulte antes su web. Si los dos museos están abiertos, tendrá una tarde completa en Edgbaston sin necesidad de tomar el autobús.

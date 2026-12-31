@@ -14,34 +14,19 @@ heroImage:
 place:
   id: ChIJXVVWnIRwYzYR6dmS_KAYg2U
   name: Xi'an Museum
-  address: '72 You Yi Xi Lu, Bei Lin Qu, Xi An Shi, Shan Xi Sheng, China, 710064'
+  address: 72 You Yi Xi Lu, Bei Lin Qu, Xi An Shi, Shan Xi Sheng, China, 710064
   rating: 4.6
   userRatingsTotal: 210
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7314717299491133929&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7314717299491133929&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.237311999999996
   lng: 108.94024999999999
   phone: +86 29 8780 3591
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - xi'an
   - museum
-quickAnswer: >-
-  Xi'an Museum, on Youyi Xi Lu in the Beilin District near the South Gate of the
-  old city wall, is a free, well-run museum covering 3,000+ years of Xi'an's
-  history, anchored by the Tang-dynasty Jianfu Temple and its Little Wild Goose
-  Pagoda in the same park. Budget 2-2.5 hours: an hour or so in the galleries,
-  then a slow walk through the surrounding gardens and pagoda grounds. Go on a
-  weekday morning to have the courtyards mostly to yourself before tour groups
-  arrive.
+quickAnswer: 'Xi''an Museum, on Youyi Xi Lu in the Beilin District near the South Gate of the old city wall, is a free, well-run museum covering 3,000+ years of Xi''an''s history, anchored by the Tang-dynasty Jianfu Temple and its Little Wild Goose Pagoda in the same park. Budget 2-2.5 hours: an hour or so in the galleries, then a slow walk through the surrounding gardens and pagoda grounds. Go on a weekday morning other than Tuesday, when the museum closes, to have the courtyards mostly to yourself before tour groups arrive.'
 faq:
   - q: How much does it cost to enter Xi'an Museum?
     a: Entry is typically free, as with most Chinese state museums, but you'll usually need to book a timed slot in advance online and bring your passport for registration at the entrance. Confirm the current booking process before you go, as it can change.
@@ -85,6 +70,8 @@ Locals use these gardens the way you'd use any city park: morning tai chi, a slo
 ## When to go
 
 Xi'an's spring (April-May) and autumn (late September-October) offer the mildest air and the best light on the pagoda's brickwork; summer is intensely humid and the gardens offer little shade at midday. Weekday mornings, shortly after opening, are consistently the calmest, tour buses tend to arrive from late morning onward, particularly on weekends and around Chinese public holidays, when both the galleries and courtyards fill up fast. If your schedule is flexible, that first hour of the day is the one to claim.
+
+From mid-November to mid-March the museum opens 9am–5:30pm, with last entry at 4:30pm; hours differ for the rest of the year. It closes on Tuesdays, except on national holidays. The basement galleries of the permanent display closed for fire-system work on 4 November 2026 for about two months, and on 25 December the museum posted another closure notice for them, so check whether they have reopened.
 
 ## How to visit like a local
 

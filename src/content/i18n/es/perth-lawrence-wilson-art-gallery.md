@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: perth-lawrence-wilson-art-gallery
-srcHash: 'fdc4524f6831'
+srcHash: '19913aa5793c'
 title: 'Lawrence Wilson Art Gallery: guía de viaje de Perth'
 description: La Lawrence Wilson Art Gallery es el museo público de arte de la Universidad de Australia Occidental (University of Western Australia). Se encuentra en 35 Stirling Hwy, en Crawley, a un breve trayecto en autobús del centro de Perth.
-quickAnswer: La Lawrence Wilson Art Gallery es el museo público de arte de la Universidad de Australia Occidental (University of Western Australia) y se encuentra en 35 Stirling Hwy, en Crawley, a un breve trayecto en autobús del centro de Perth. Abre de martes a sábado, de 11am–4pm, y cierra los domingos y los lunes. La visita lleva aproximadamente una hora; después merece la pena bajar dando un paseo hasta Matilda Bay.
+quickAnswer: La Lawrence Wilson Art Gallery es el museo público de arte de la Universidad de Australia Occidental (University of Western Australia) y se encuentra en 35 Stirling Hwy, en Crawley, a un breve trayecto en autobús del centro de Perth. Abre de martes a sábado, de 11am–4pm, y cierra los domingos y los lunes. Está cerrada por el receso de verano y un cambio de exposición, y reabre el 13 de febrero de 2027. La visita lleva aproximadamente una hora; después merece la pena bajar dando un paseo hasta Matilda Bay.
 faq:
   - q: ¿Dónde se encuentra exactamente la Lawrence Wilson Art Gallery?
     a: En 35 Stirling Hwy, Crawley, dentro del campus de la Universidad de Australia Occidental, a unos 5km al oeste del centro de Perth, entre Kings Park y el río Swan.
   - q: ¿Qué días abre?
-    a: Abre de martes a sábado, de 11am–4pm, y cierra los domingos y los lunes. El horario puede variar entre exposiciones y durante las vacaciones universitarias, por lo que conviene consultar la web oficial de la UWA antes de ir.
+    a: Abre de martes a sábado, de 11am–4pm, y cierra los domingos y los lunes. También cierra mientras se cambian las exposiciones; tras el receso de verano, reabre el 13 de febrero de 2027.
   - q: ¿Cómo se llega en transporte público?
     a: En cualquier autobús de Transperth con dirección a la UWA. La línea 950, de alta frecuencia, da servicio al campus, y otras líneas procedentes del centro paran en Stirling Highway o en Mounts Bay Road. Para validar el viaje sirven la tarjeta SmartRider o una tarjeta bancaria sin contacto.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -31,7 +31,7 @@ Reina aquí la tranquilidad. Buena parte de quienes visitan Perth ni siquiera sa
 Crawley queda a unos 5km al oeste del centro de la ciudad, entre Kings Park y el río Swan.
 
 - **Autobús:** la línea 950 de Transperth, de alta frecuencia, recorre este eje hasta la UWA. Desde el centro hay además otras líneas con parada en Stirling Highway o en Mounts Bay Road, junto al campus. Los lectores admiten tanto la tarjeta SmartRider como las tarjetas bancarias sin contacto.
-- **Coche:** el aparcamiento del campus es de pago y está vigilado. Conviene leer los carteles de la plaza antes de dejar el vehículo.
+- **Coche:** el aparcamiento del campus es de pago y está vigilado entre semana, y es gratuito los fines de semana. Conviene leer los carteles de la plaza antes de dejar el vehículo.
 - **A pie o en bicicleta:** desde la ciudad, el paseo ribereño de Mounts Bay Road es llano y discurre junto al agua durante todo el trayecto.
 
 Ya en el campus, basta con seguir la señalización de la galería o preguntar en la recepción de cualquier edificio. El recinto es extenso y la galería no se ve fácilmente desde la carretera.
@@ -40,7 +40,7 @@ Ya en el campus, basta con seguir la señalización de la galería o preguntar e
 
 El horario es reducido, así que conviene organizarse en función de él. La galería abre de martes a sábado, de 11am–4pm, y permanece cerrada los domingos y los lunes. Quien quiera visitarla en fin de semana tendrá que hacerlo, por tanto, en sábado.
 
-Es frecuente que las galerías universitarias modifiquen su horario entre una exposición y otra, así como durante las vacaciones de verano y de mitad de año. Antes de desplazarse, consulte en la web oficial de la galería de la UWA el horario del mes en curso.
+La galería cierra mientras se montan las nuevas exposiciones, así que consulte la web oficial de la galería de la UWA antes de desplazarse.
 
 - **Llegue hacia las 2:30pm** para disponer de una hora completa antes del cierre de las 4pm.
 - **Infórmese sobre las actividades abiertas al público.** La galería organiza charlas e inauguraciones vinculadas a sus exposiciones, y todas figuran en su web.

@@ -98,7 +98,7 @@ faq:
       Canal path starts at the port's western end.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-30'
+updatedDate: '2027-01-01'
 ---
 
 ## Where the city meets the river
@@ -115,7 +115,7 @@ The simplest way to see the whole port is one straight walk. Start at the east e
 - **Clock Tower Beach:** an urban beach with sand and parasols facing the water. It's for lounging, not swimming.
 - **Quai Jacques-Cartier:** the busiest pier, with food stands and the seasonal river shuttles to Parc Jean-Drapeau and Longueuil.
 - **La Grande Roue de Montréal:** the large Ferris wheel by the water, with enclosed gondolas.
-- **Montreal Science Centre:** on Quai King-Edward, with interactive exhibits and an IMAX screen. It's a good backup when it rains.
+- **Montreal Science Centre:** on Quai King-Edward, with interactive exhibits and an IMAX screen. It's a good backup when it rains, but a labour dispute had closed it at the start of 2027, so check its website first.
 - **Silo No. 5 and the Lachine Canal:** at the west end, the huge concrete grain silo marks the start of the canal path.
 
 Walking the full length at an easy pace takes about 45 minutes. Allow a half day if you're stopping at the attractions.

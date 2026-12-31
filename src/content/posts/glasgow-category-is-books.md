@@ -40,22 +40,22 @@ place:
 tags:
   - "glasgow"
   - "bookshop"
-quickAnswer: Category Is Books is an independent queer bookshop at 34 Allison Street in Govanhill, on Glasgow's Southside, a short walk from Queens Park station. It opens only Thursday to Sunday, 11am–5pm. Pair it with a walk through Queen's Park or a meal on Allison Street.
+quickAnswer: Category Is Books is an independent queer bookshop at 34 Allison Street in Govanhill, on Glasgow's Southside, a short walk from Queens Park station. It opens only Thursday to Sunday, 11am–5pm, and takes a break roughly every 12 weeks, including one from 25 December to mid-January. Pair it with a walk through Queen's Park or a meal on Allison Street.
 faq:
   - q: Where is Category Is Books and how do I get there?
     a: It's at 34 Allison Street in Govanhill, on Glasgow's Southside. The easiest route is a train on the Cathcart Circle from Glasgow Central to Queens Park station, about ten minutes, then a short walk east to Allison Street. Buses along Victoria Road also stop nearby.
   - q: What days is Category Is Books open?
-    a: It opens Thursday to Sunday, 11am–5pm, and is closed Monday, Tuesday and Wednesday. Hours at small independents can change around holidays, so check the shop's own channels before a special trip.
+    a: It opens Thursday to Sunday, 11am–5pm, and is closed Monday, Tuesday and Wednesday. It also takes a break roughly every 12 weeks, so check the shop's calendar before a special trip.
   - q: What kind of books does it sell?
     a: It's an LGBTQIA+ bookshop, focused on queer writing across fiction, non-fiction and books for younger readers. If something isn't on the shelf, ask whether they can order it in.
   - q: How long should I spend there?
-    a: Allow 30 minutes to an hour for the shop itself. It's small, but it's a place for slow browsing and asking for recommendations. Add a couple of hours if you're combining it with Queen's Park or Govanhill Baths.
+    a: Allow 30 minutes to an hour for the shop itself. It's small, but it's a place for slow browsing and asking for recommendations. Add a couple of hours if you're combining it with Queen's Park.
   - q: What else is nearby?
-    a: Queen's Park and its hilltop view of the city, Govanhill Baths on Calder Street, the food shops and cafés of Allison Street and Victoria Road, and Shawlands a little further west.
+    a: Queen's Park and its hilltop view of the city, the Govanhill Baths building on Calder Street (closed for refurbishment), the food shops and cafés of Allison Street and Victoria Road, and Shawlands a little further west.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-01'
 ---
 
 ## Four days a week on Allison Street
@@ -119,7 +119,7 @@ Don't leave it to 4:45pm. With a 5pm close and a shop that invites slow browsing
 Category Is Books works best as one stop in a wider afternoon south of the river. Within walking distance:
 
 - **Queen's Park**, a large Victorian park with a flagpole hill. On clear days you get one of the best views back across the city.
-- **Govanhill Baths** on Calder Street, the Edwardian swimming baths that residents campaigned to save after closure. It is now a community project.
+- **Govanhill Baths** on Calder Street, the Edwardian swimming baths that residents campaigned to save after closure. A community trust is working to restore it, and the building is closed for refurbishment.
 - **Allison Street and Victoria Road** for food: grocers, bakeries, cafés and takeaways that reflect the neighbourhood's South Asian, Eastern European and Roma communities.
 - **Shawlands**, a walk or short bus ride west, for more cafés and bars along Kilmarnock Road.
 

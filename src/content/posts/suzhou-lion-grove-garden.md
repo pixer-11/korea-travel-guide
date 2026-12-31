@@ -50,14 +50,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Right at opening in the morning or after about 4pm tend to be calmest; late morning through early afternoon draws the most tour groups.
   - q: How do I get to Lion Grove Garden?
-    a: It's at 23 Yuan Lin Lu in the Gusu District old town. Taxis and ride-hail apps are simplest. Use the Chinese name 'Shizi Lin' (狮子林). It's an under-10-minute walk from the Humble Administrator's Garden and Suzhou Museum.
+    a: It's at 23 Yuan Lin Lu in the Gusu District old town. Metro Line 6 to Zhuozhengyuan Subo station is within walking distance, and taxis and ride-hail apps also work. Use the Chinese name 'Shizi Lin' (狮子林). It's an under-10-minute walk from the Humble Administrator's Garden and Suzhou Museum.
   - q: What's the best season to go?
     a: Spring (April-May) and autumn (October-November) offer mild weather and good foliage; summer is hot and the stone rockery's narrow passages trap heat, making midday visits uncomfortable.
   - q: What else is nearby?
     a: The Humble Administrator's Garden and the I.M. Pei-designed Suzhou Museum are both a few minutes' walk away, making it easy to combine all three in one outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -69,7 +69,7 @@ Squint at the right angle near a doorway or a pond's edge and you really can pic
 
 Lion Grove Garden sits at 23 Yuan Lin Lu in the Gusu District, in the thick of Suzhou's old city, wedged between two of the city's other big draws. It's an easy walk, under ten minutes, from the Humble Administrator's Garden and the Suzhou Museum, so most visitors treat the three as one cluster rather than three separate trips.
 
-If you're coming by public transport, taxis and ride-hail apps are the simplest option since the entrance is tucked down a narrow lane rather than fronting a major road; ask for "Shizi Lin" (狮子林), the garden's Chinese name, and drivers will know it instantly. Bicycles and e-bikes are common here too, with racks near most of the old-town lanes.
+If you're coming by public transport, take Metro Line 6 to Zhuozhengyuan Subo station and walk from there. Taxis and ride-hail apps also work; ask for "Shizi Lin" (狮子林), the garden's Chinese name, and drivers will know it instantly. Bicycles and e-bikes are common here too, with racks near most of the old-town lanes.
 
 ## What to see
 

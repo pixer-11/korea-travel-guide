@@ -19,26 +19,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/559c68ba498e977eaf4c4e6c"
 place:
-  id: "ChIJNeHnX1hWN20RRKKgdCyQpcQ"
-  name: "Fyffe House"
-  address: "62 Avoca Street, Kaikōura 7300, New Zealand"
+  id: ChIJNeHnX1hWN20RRKKgdCyQpcQ
+  name: Fyffe House
+  address: 62 Avoca Street, Kaikōura 7300, New Zealand
   rating: 4.5
   userRatingsTotal: 302
-  googleMapsUrl: "https://maps.google.com/?cid=14169890323200778820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14169890323200778820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -42.4166744
   lng: 173.7069467
-  phone: "+64 3 319 5835"
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +64 3 319 5835
   busyness:
-    updated: 2026-10-24
+    updated: 2026-10-24T00:00:00.000Z
     weekdayBusy:
       - 13
     weekendBusy:
@@ -49,16 +41,17 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_51637051794364674b4b525230324e576831586e48654e4a496843"
+    venueId: ven_51637051794364674b4b525230324e576831586e48654e4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "kaikoura"
   - "hidden gem"
-quickAnswer: Fyffe House is Kaikōura's oldest surviving building, a small timber whaling-era cottage at 62 Avoca Street on the road out to the Kaikōura Peninsula, run as a museum by Heritage New Zealand. It opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Weekends are its busiest days right across those hours, so a Wednesday to Friday visit gives you the rooms with fewer people.
+quickAnswer: Fyffe House is Kaikōura's oldest surviving building, a small timber whaling-era cottage at 62 Avoca Street on the road out to the Kaikōura Peninsula, run as a museum by Heritage New Zealand. From October to April it opens Wednesday to Monday, 10am–5pm; from May to September, Friday to Monday, 10am–4pm. Weekends are its busiest days, so a weekday visit gives you the rooms with fewer people.
 faq:
   - q: When is the quietest time to visit Fyffe House?
-    a: Weekends are busiest across the whole 10am–5pm opening, so aim for Wednesday, Thursday or Friday. The house is closed Monday and Tuesday.
+    a: Weekends are busiest all day, so aim for a weekday when the house is open.
   - q: What days is Fyffe House open?
-    a: It opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Hours can change with the season and around holidays, so check Heritage New Zealand's website before you go.
+    a: From October to April it opens Wednesday to Monday, 10am–5pm; from May to September, Friday to Monday, 10am–4pm. It also closes on Christmas Eve, Anzac Day and most public holidays.
   - q: How do I get to Fyffe House from Kaikōura town?
     a: It's at 62 Avoca Street, where the Esplanade continues toward Point Kean. You can walk along the waterfront from the town centre or drive and park on the street.
   - q: How long should I spend at Fyffe House?
@@ -67,6 +60,7 @@ faq:
     a: It's Kaikōura's oldest surviving building. It dates back to the Waiopuka whaling station founded in 1842, and part of it stands on piles made from whale vertebrae.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A cottage standing on whale bones
@@ -87,14 +81,14 @@ Inside, the scale is what stays with you. Low ceilings, narrow rooms and plain f
 
 The house sits at 62 Avoca Street, where the Esplanade becomes the road out toward Point Kean. From the town centre it's a flat, easy walk along the waterfront. You can also drive and park along the street.
 
-Kaikōura itself is on State Highway 1, around two and a half hours' drive north of Christchurch. The Coastal Pacific train also stops in town on its scenic route between Christchurch and Picton, but check the timetable first because it doesn't run every day.
+Kaikōura itself is on State Highway 1, around two and a half hours' drive north of Christchurch. The Coastal Pacific train also stops in town on its scenic route between Christchurch and Picton, a seasonal service that runs daily from September to April, except Christmas Day.
 
 ## Visiting a house on whale bones
 
 Fyffe House is a heritage building, not a big gallery. Visiting takes a little patience.
 
-- **Timing:** It opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Hours can change with the season and around holidays, so check the Heritage New Zealand website for this month's times.
-- **Avoiding the crowds:** Weekends are busiest for the whole 10am–5pm opening. Come Wednesday to Friday if you want the small rooms mostly to yourself.
+- **Timing:** Days and hours change with the season: it is closed on Tuesdays from October to April, and Tuesday to Thursday from May to September.
+- **Avoiding the crowds:** Weekends are busiest all day. Come on a weekday if you want the small rooms mostly to yourself.
 - **Admission:** Prices are posted at the entrance and on the Heritage New Zealand site.
 - **Pace:** An unhurried visit takes 45 minutes to an hour. Allow longer if you read every panel and walk round the garden.
 - **Etiquette:** The floors and fittings are old. Move slowly, keep bags close in the narrow rooms, and ask staff before touching anything.

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: cambridge-museum-of-cambridge
-srcHash: 'df9d7c98eb91'
+srcHash: '19de107f2fb9'
 title: 'Museo de Cambridge (Museum of Cambridge): guía de viaje (4.3★)'
-description: 'En lo alto de la cuesta que sube desde el puente de Magdalene, una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, alberga hoy el Museo de Cambridge, un pequeño museo de costumbres populares con salón de té. Valoración de 4.3★ (333 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Cambridge (Museum of Cambridge) es un pequeño museo de costumbres populares con salón de té. Ocupa una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, en lo alto de la cuesta que sube desde el puente de Magdalene (Magdalene Bridge). Abre lunes, viernes y sábado de 10am–5pm y domingo de 11am–5pm, y cierra de martes a jueves. La visita dura alrededor de una hora y combina bien con Kettle's Yard y Castle Mound, a pocos pasos calle arriba.
+description: 'En lo alto de la cuesta que sube desde el puente de Magdalene, una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, alberga hoy el Museo de Cambridge, un pequeño museo de costumbres populares. Valoración de 4.3★ (333 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Museo de Cambridge (Museum of Cambridge) es un pequeño museo de costumbres populares. Ocupa una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, en lo alto de la cuesta que sube desde el puente de Magdalene (Magdalene Bridge). En periodo lectivo abre de viernes a lunes, y en vacaciones escolares de jueves a lunes, de 10am–5pm (los domingos desde las 11am). La visita dura alrededor de una hora y combina bien con Kettle's Yard y Castle Mound, a pocos pasos calle arriba.
 faq:
   - q: ¿Qué días abre el Museo de Cambridge?
-    a: Abre lunes, viernes y sábado de 10am–5pm y domingo de 11am–5pm. Martes, miércoles y jueves permanece cerrado. Como el horario puede variar según la temporada, conviene consultar la web oficial antes de ir.
+    a: En periodo lectivo abre de viernes a lunes, y en vacaciones escolares de jueves a lunes. El horario es de 10am–5pm, y los domingos de 11am–5pm. Puede variar según la disponibilidad de voluntarios, así que conviene consultar la web oficial antes de ir.
   - q: ¿Cómo se llega al Museo de Cambridge?
     a: La dirección es 2-3 Castle St, CB3 0AQ. Desde Market Square, baje por Bridge Street, cruce el puente de Magdalene y siga cuesta arriba por Castle Street; a pie se tarda unos 10–15 minutos. Si sale de la estación de tren, lo más práctico es tomar primero un autobús hasta el centro.
   - q: ¿Cuánto tiempo hay que dedicarle?
-    a: Para recorrer todas las salas basta con una hora, aproximadamente. Si quiere detenerse en el salón de té, reserve algo más de tiempo. También puede completar media jornada visitando Kettle's Yard y Castle Mound, que están muy cerca.
+    a: Para recorrer todas las salas basta con una hora, aproximadamente. Reserve algo más de tiempo para completar media jornada con Kettle's Yard (cerrado los lunes) y Castle Mound, que están muy cerca.
   - q: ¿Es accesible el museo para personas con movilidad reducida?
-    a: El museo ocupa una antigua posada del siglo XVII con entramado de madera, cuyas escaleras son estrechas y empinadas y cuyos suelos son irregulares. Antes de la visita, póngase en contacto con el museo para saber a qué zonas podrá acceder.
+    a: El edificio, una antigua posada del siglo XVII con entramado de madera, escaleras estrechas y suelos irregulares, tiene ascensor, pero el museo indica que no es accesible en silla de ruedas. La tienda tiene una entrada a nivel de calle; antes de la visita, póngase en contacto con el museo para saber a qué más podrá acceder.
   - q: ¿Qué más se puede ver en los alrededores?
     a: Justo al lado se encuentra Kettle's Yard. A un corto paseo, Castle Mound ofrece vistas sobre la ciudad, y la iglesia de St Peter's queda a un paso de Castle Street. Al pie de la cuesta están el puente de Magdalene y el río Cam.
 ---
@@ -51,13 +51,13 @@ Los días de apertura sorprenden a más de uno. El museo abre en este horario:
 - Viernes: 10am–5pm
 - Sábado: 10am–5pm
 - Domingo: 11am–5pm
-- Martes, miércoles y jueves: cerrado
+- Martes y miércoles: cerrado; jueves: abre solo en vacaciones escolares
 
 Si su viaje cae entre semana, organícese en consecuencia. En los pequeños museos independientes, los horarios cambian según la temporada y durante los días festivos, así que consulte la web oficial del museo antes de salir.
 
-Con una hora basta para ver todas las salas sin prisas, aunque necesitará algo más si piensa sentarse en el salón de té. Procure no llegar en la última hora de apertura: incluso una vuelta rápida por las escaleras y las salitas lleva más tiempo del que parece.
+Con una hora basta para ver todas las salas sin prisas. Procure no llegar en la última hora de apertura: incluso una vuelta rápida por las escaleras y las salitas lleva más tiempo del que parece.
 
-## Escaleras, entrada y salón de té
+## Escaleras y entrada
 
 La entrada se paga en el mostrador de recepción al llegar. El precio vigente figura en la web oficial del museo y en la puerta. En muchos museos británicos le preguntarán si desea añadir el Gift Aid, un sistema fiscal del Reino Unido que permite a las entidades benéficas recibir una cantidad adicional sobre el importe de su entrada. Acepte únicamente si paga impuestos en el Reino Unido.
 
@@ -65,15 +65,15 @@ En un edificio tan antiguo, conviene tener en cuenta algunos consejos:
 
 - Como las escaleras son estrechas, ceda el paso primero a quienes bajan
 - En las salas más estrechas, las mochilas grandes chocan con las vitrinas, por lo que es mejor preguntar en recepción si puede dejar la suya
-- Si tiene movilidad reducida, contacte con el museo con antelación para saber qué plantas son accesibles
+- El edificio no es accesible en silla de ruedas, así que, si tiene movilidad reducida, contacte con el museo con antelación para saber a qué podrá acceder
 
-El salón de té forma parte de la visita. Tomar un té bajo las viejas vigas es algo que este edificio ha ofrecido siempre, primero como posada y ahora como museo. Al tratarse de un lugar poco conocido, es difícil que tenga que disputarse una mesa, aunque los fines de semana pueden acudir familias y grupos pequeños.
+El museo no ofrece servicio de comida ni bebida, así que deje la pausa del té para una cafetería cercana. El museo en sí sigue pasando desapercibido, aunque los fines de semana pueden acudir familias y grupos pequeños.
 
 ## El resto de Castle Hill
 
 El museo se encuentra en uno de los rincones pequeños más gratificantes de Cambridge. A pocos minutos a pie encontrará:
 
-- **Kettle's Yard**, casa y galería de arte moderno situada en la misma esquina, justo al lado
+- **Kettle's Yard**, casa y galería de arte moderno situada en la misma esquina, justo al lado (cerrada los lunes)
 - **Castle Mound**, los restos cubiertos de hierba del castillo normando, desde donde se disfruta de una de las mejores vistas gratuitas de las agujas de la ciudad
 - **La iglesia de St Peter's**, un diminuto templo medieval escondido a un paso de Castle Street
 - **El puente de Magdalene y el Cam**, al pie de la cuesta, donde se concentran las bateas (punts)

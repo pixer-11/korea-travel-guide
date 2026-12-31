@@ -43,18 +43,19 @@ tags:
   - "old quarter"
 quickAnswer: "The Neill-Cochran House Museum is an 1855 Greek Revival mansion at 2310 San Gabriel St in Austin's West Campus neighbourhood, a few blocks west of the University of Texas. It opens Wednesday to Sunday, 11am to 4pm, and is closed Monday and Tuesday. Allow about an hour, and check the museum's official site for tours and admission before you go."
 faq:
-  - q: "When is the Neill-Cochran House Museum open?"
-    a: "Wednesday to Sunday, 11am to 4pm. It is closed on Mondays and Tuesdays."
-  - q: "How long should I spend there?"
-    a: "About an hour covers the rooms and the grounds. Allow more if you want to talk at length with the guides."
-  - q: "Where is it, and how do I get there?"
-    a: "It's at 2310 San Gabriel St in West Campus, a short walk west of Guadalupe Street and the University of Texas. Street parking nearby is limited and often restricted, so walking, the bus or a rideshare is easier."
-  - q: "Why is the house architecturally significant?"
-    a: "It's an 1855 Greek Revival mansion by Abner Cook, the master builder who also built the Texas Governor's Mansion. It shows his trademark portico and balustrade."
-  - q: "What else is nearby?"
-    a: "The UT campus is a few blocks east, with the Harry Ransom Center and the Blanton Museum of Art beyond it. Pease Park is to the west, and the Governor's Mansion is downtown near the Capitol."
+  - q: When is the Neill-Cochran House Museum open?
+    a: Wednesday to Sunday, 11am to 4pm. It is closed on Mondays and Tuesdays.
+  - q: How long should I spend there?
+    a: About an hour covers the rooms and the grounds. Allow more if you want to talk at length with the guides.
+  - q: Where is it, and how do I get there?
+    a: It's at 2310 San Gabriel St in West Campus, a short walk west of Guadalupe Street and the University of Texas. Street parking nearby is limited and often restricted, so walking, the bus or a rideshare is easier.
+  - q: Why is the house architecturally significant?
+    a: It's an 1855 Greek Revival mansion by Abner Cook, the master builder who also built the Texas Governor's Mansion. It shows his trademark portico and balustrade.
+  - q: What else is nearby?
+    a: The UT campus is a few blocks east, with the Harry Ransom Center on its near side at 21st Street and the Blanton Museum of Art on Martin Luther King Jr. Boulevard. Pease Park is to the west, and the Governor's Mansion is downtown near the Capitol.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A Portico Among the Apartment Blocks
@@ -98,6 +99,6 @@ Some practical points:
 
 ## Pairing It With the Rest of Central Austin
 
-The house combines easily with an afternoon near campus. The University of Texas lies just east. The Harry Ransom Center and the Blanton Museum of Art are on the far side of the campus, and a walk or short ride will get you there.
+The house combines easily with an afternoon near campus. The University of Texas lies just east. The Harry Ransom Center is on the near side of the campus, at 21st Street by Guadalupe, and the Blanton Museum of Art is on Martin Luther King Jr. Boulevard. A walk or short ride will get you to either.
 
 Head west instead and you reach Pease Park, a long green strip along Shoal Creek that suits a stroll after the tour. To round out the Abner Cook story, go downtown to see the Texas Governor's Mansion near the Capitol. It shows the same architect working on a grander scale a year later.

@@ -79,7 +79,7 @@ faq:
       inland for a fuller day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -96,7 +96,7 @@ Parking is a large paid lot a short walk from the entrance gate; from there it's
 
 ## What to see and do
 
-Beyond the main temple rock, the site includes several smaller shrines worth seeking out: Pura Batu Bolong, perched on a cliff with a natural rock arch, sits a short walk south along the coastal path and offers some of the best unobstructed sunset views without the crowd directly facing Tanah Lot itself. Non-Hindu visitors cannot enter the inner sanctum of the main temple, but at low tide you can walk across the exposed seabed to the base of the rock and look up at the thatched-roof shrine.
+Beyond the main temple rock, the site includes several smaller shrines worth seeking out: Pura Batu Bolong, perched on a cliff with a natural rock arch, sits a short walk north along the coastal path and offers some of the best unobstructed sunset views without the crowd directly facing Tanah Lot itself. Non-Hindu visitors cannot enter the inner sanctum of the main temple, but at low tide you can walk across the exposed seabed to the base of the rock and look up at the thatched-roof shrine.
 
 Local attendants near the base sometimes offer blessings with holy water for a donation. This is optional, not compulsory. Look also for the freshwater spring cave at the base of the cliff, said to be created by Nirartha himself, and small guardian sea snakes (venomous but non-aggressive) kept nearby, considered temple protectors in local legend. Budget 1.5-2.5 hours: enough time to walk the clifftop path, see both temple complexes, and settle in for sunset at one of the cliffside warungs or the terraced viewing areas.
 

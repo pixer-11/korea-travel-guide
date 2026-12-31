@@ -18,25 +18,23 @@ gallery: []
 place:
   id: ChIJ3fiD6BSc4jARS324hNeR8ZE
   name: Chatuchak Weekend Market
-  address: >-
-    587, 10 Kamphaeng Phet 2 Rd, Khwaeng Chatuchak, Khet Chatuchak, Krung Thep
-    Maha Nakhon 10900, Thailand
+  address: 587, 10 Kamphaeng Phet 2 Rd, Khwaeng Chatuchak, Khet Chatuchak, Krung Thep Maha Nakhon 10900, Thailand
   rating: 4.4
   userRatingsTotal: 57373
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10516346959717498187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10516346959717498187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.799781
   lng: 100.55042449999999
   phone: +66 2 272 4270
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 5:00 AM – 10:00 PM'
-    - 'Wednesday: 5:00 AM – 10:00 PM'
-    - 'Thursday: 5:00 AM – 10:00 PM'
-    - 'Friday: 5:00 AM – 12:00 AM'
-    - 'Saturday: 5:00 AM – 12:00 AM'
-    - 'Sunday: 5:00 AM – 12:00 AM'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 7:00 AM – 6:00 PM'
+    - 'Thursday: 7:00 AM – 6:00 PM'
+    - 'Friday: 6:00 PM – 12:00 AM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
+  hoursSource: https://www.chatuchakmarket.org/
 tags:
   - bangkok
   - Chatuchak Weekend Market
@@ -49,31 +47,17 @@ quickAnswer: >-
   least 3–4 hours to make a real dent in the market.
 faq:
   - q: How do I get to Chatuchak Weekend Market by public transport?
-    a: >-
-      Take the MRT to Kamphaeng Phet station and use Exit 1, which opens
-      directly onto the market. Alternatively, the BTS to Mo Chit station puts
-      you a short walk away through Chatuchak Park.
+    a: Take the MRT to Kamphaeng Phet station and use Exit 1, which opens directly onto the market. Alternatively, the BTS to Mo Chit station puts you a short walk away through Chatuchak Park.
   - q: What days and hours is the market open?
-    a: >-
-      The main market runs Saturday and Sunday, roughly 9am to 6pm, though many
-      stalls open closer to 10am. A smaller, plant-focused wholesale session
-      runs Wednesday and Thursday.
+    a: The main market runs Saturday and Sunday, roughly 9am to 6pm, though many stalls open closer to 10am. The plant section also opens on Wednesday and Thursday from 7am to 6pm, and Friday from 6pm to midnight is for wholesale.
   - q: How much time should I set aside?
-    a: >-
-      Budget at least 3–4 hours for a decent first pass, or a half day if you
-      want to explore multiple sections and eat properly. With 15,000+ stalls
-      across 27 sections, most visitors don't see it all in one visit.
-  - q: 'Can I pay by card, or do I need cash?'
-    a: >-
-      Cash is still the most reliable option at most stalls. Carry Thai baht in
-      small denominations, since card readers exist but aren't universal,
-      especially at food stands and smaller vendors.
+    a: Budget at least 3–4 hours for a decent first pass, or a half day if you want to explore multiple sections and eat properly. With 15,000+ stalls across 27 sections, most visitors don't see it all in one visit.
+  - q: Can I pay by card, or do I need cash?
+    a: Cash is still the most reliable option at most stalls. Carry Thai baht in small denominations, since card readers exist but aren't universal, especially at food stands and smaller vendors.
   - q: Is bargaining expected?
-    a: >-
-      Yes, at most clothing, antique, and craft stalls — starting around 20–30%
-      below the asking price is normal. Food stalls typically have fixed prices.
+    a: Yes, at most clothing, antique, and craft stalls — starting around 20–30% below the asking price is normal. Food stalls typically have fixed prices.
 aiGenerated: true
-updatedDate: '2026-12-30'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

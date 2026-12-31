@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-skate-berlin-international-figure-skating
-srcHash: '4098b7d6b57d'
+srcHash: '71ae90770824'
 title: 柏林国际花样滑冰赛（Skate Berlin International）：日期、门票与场馆（柏林）
 description: 柏林国际花样滑冰赛（Skate Berlin International）是2026–27国际花样滑冰赛季的一站，本届日程为2027年2月9日至13日，地点在德国柏林。
 quickAnswer: 柏林国际花样滑冰赛（Skate Berlin International）是2026–27国际花样滑冰赛季的一站，本届日程为2027年2月9日至13日，比赛地点在德国柏林。场馆为霍恩施豪森的柏林体育中心（Sportforum Berlin）内的Wellblechpalast冰场，赛程和购票链接由主办方在官方渠道公布。观众通常会在冰场待上一整个比赛日。冰场本身就冷，二月的柏林也冷，所以大家都会穿得很暖和。
@@ -74,6 +74,6 @@ faq:
 
 五天赛程，足够留出时间逛逛这座城市。大多数国际观众不会场场都看，而是挑几场，通常是决出最终名次的自由滑和自由舞。
 
-二月的柏林很适合室内活动。米特区（Mitte）的博物馆岛汇集了佩加蒙博物馆、新博物馆等机构，值得花上一整天。国会大厦穹顶和柏林墙现存最长的一段——东边画廊（East Side Gallery），两场比赛之间的短暂空档就能去看。
+二月的柏林很适合室内活动。米特区（Mitte）的博物馆岛汇集了新博物馆、老国家美术馆（Alte Nationalgalerie）等机构，值得花上一整天。佩加蒙博物馆因整修闭馆。国会大厦穹顶和柏林墙现存最长的一段——东边画廊（East Side Gallery），两场比赛之间的短暂空档就能去看。
 
 到了晚上，各个城区的饮食各有特色。克罗伊茨贝格（Kreuzberg）和新克尔恩（Neukölln）以土耳其菜和中东菜闻名，普伦茨劳贝格（Prenzlauer Berg）咖啡馆林立，米特区则有营业到深夜的酒吧。在冰场冻了半天，两场比赛之间来一份热乎乎的土耳其烤肉卷暖暖身子，是再地道不过的柏林做法。

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: wan-chai-wan-chai-pak-tai-temple
-srcHash: '5b2d70075e1e'
+srcHash: '0a27dab4d5ab'
 title: 'Templo Pak Tai de Wan Chai: guía de viaje (4,5★)'
-description: 'El templo Pak Tai de Wan Chai se encuentra en Lung On Street, a pocos minutos a pie de la salida del metro (MTR) de Tin Hau, y abre todos los días de 8:00 a 17:00. 4,5★ (421 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El templo Pak Tai de Wan Chai se encuentra en Lung On Street, a pocos minutos a pie de la salida del metro (MTR) de Tin Hau, y abre todos los días de 8:00 a 17:00. El momento de mayor calma es entre las 8:00 y las 10:00, tanto entre semana como los fines de semana, así que una visita temprana permite disfrutar del humo del incienso y del patio en silencio sin la afluencia de público que hay entre las 14:00 y las 16:00 entre semana y entre las 11:00 y las 16:00 los fines de semana. Calcule entre 20 y 30 minutos, salvo que se detenga a observar a los encargados del templo en su trabajo.
+description: 'El templo Pak Tai de Wan Chai se encuentra en Lung On Street, a unos 8 o 10 minutos a pie de la estación de metro (MTR) de Wan Chai, y abre todos los días de 8:00 a 17:00. 4,5★ (421 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El templo Pak Tai de Wan Chai se encuentra en Lung On Street, a unos 8 o 10 minutos a pie de la estación de metro (MTR) de Wan Chai, y abre todos los días de 8:00 a 17:00. El momento de mayor calma es entre las 8:00 y las 10:00, tanto entre semana como los fines de semana, así que una visita temprana permite disfrutar del humo del incienso y del patio en silencio sin la afluencia de público que hay entre las 14:00 y las 16:00 entre semana y entre las 11:00 y las 16:00 los fines de semana. Calcule entre 20 y 30 minutos, salvo que se detenga a observar a los encargados del templo en su trabajo.
 faq:
   - q: ¿Cómo se llega al templo Pak Tai de Wan Chai?
-    a: Está en Lung On Street, a unos 8 o 10 minutos a pie de la estación de metro (MTR) de Wan Chai, o a un corto paseo de la parada de tranvía de Tin Hau, en Queen's Road East.
+    a: Está en Lung On Street, a unos 8 o 10 minutos a pie de la estación de metro (MTR) de Wan Chai, o a un corto paseo de los tranvías de Johnston Road.
   - q: ¿Cuál es el horario de apertura?
     a: El templo abre todos los días de 8:00 a 17:00, sin variaciones a lo largo de la semana.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
@@ -24,7 +24,7 @@ Se trata de uno de los templos más antiguos de la isla de Hong Kong que todaví
 
 ## Qué se ve realmente allí
 
-La pieza central del templo es una estatua de bronce de Pak Tai de la dinastía Ming, una de las más antiguas de este tipo en Hong Kong. Si se mira hacia arriba, se aprecia la cumbrera del tejado decorada con figuras de cerámica de Shiwan que representan escenas de la ópera y el folclore chinos, añadidas durante una restauración del siglo XIX.
+La pieza central del templo es una estatua de bronce de Pak Tai de la dinastía Ming, una de las más antiguas de este tipo en Hong Kong. Si se mira hacia arriba, se aprecia la cumbrera del tejado decorada con figuras de cerámica de Shiwan que representan escenas de la ópera y el folclore chinos, realizadas en 1907.
 
 En los altares laterales hay deidades menores asociadas a la salud, la riqueza y la travesía segura por mar, un recordatorio de que Wan Chai fue un barrio de pesca y construcción naval antes de que la recuperación de terrenos hiciera retroceder el puerto. Los fieles siguen llevando ofrendas de fruta y queman papel de ofrenda en las urnas del patio.
 
@@ -36,7 +36,7 @@ Los fines de semana, entre las 11:00 y las 16:00, se concentra la mayor afluenci
 
 ## Cómo llegar
 
-El templo se encuentra en Lung On Street, una calle lateral que sale de Queen's Road East, en Wan Chai. Se puede llegar caminando en unos 8 o 10 minutos desde la estación de metro (MTR) de Wan Chai, o en menos tiempo aún desde la parada de tranvía de Tin Hau, en la línea este-oeste de Hong Kong Tramways que recorre Queen's Road East.
+El templo se encuentra en Lung On Street, una calle lateral que sale de Queen's Road East, en Wan Chai. Se puede llegar caminando en unos 8 o 10 minutos desde la estación de metro (MTR) de Wan Chai, y también se puede ir en tranvía y bajarse en Johnston Road.
 
 El templo no cuenta con aparcamiento propio; en Wan Chai el estacionamiento en la calle es limitado y de pago, así que resulta más práctico usar el transporte público o tomar un taxi corto desde Causeway Bay o Central.
 

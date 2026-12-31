@@ -36,12 +36,12 @@ place:
 tags:
   - "okinawa"
   - "art gallery"
-quickAnswer: Sakima Art Museum is a small private museum in Uehara, Ginowan, in central Okinawa, built on land returned from the edge of US Marine Corps Air Station Futenma. It holds the Maruki couple's huge Battle of Okinawa mural. Allow 1–1.5 hours, and remember it is closed on Tuesdays and opens 9:30am–5pm on other days.
+quickAnswer: Sakima Art Museum is a small private museum in Uehara, Ginowan, in central Okinawa, built on land returned from the edge of US Marine Corps Air Station Futenma. It holds the Maruki couple's huge Battle of Okinawa mural. Allow 1–1.5 hours, and remember it is closed on Tuesdays, for the old Bon festival and over New Year, and opens 9:30am–5pm on other days.
 faq:
   - q: How long should I spend at Sakima Art Museum?
     a: Most visitors spend 1–1.5 hours. That gives you time for the Battle of Okinawa mural, the smaller galleries and the rooftop overlooking Futenma Air Station.
   - q: Is Sakima Art Museum open on Mondays?
-    a: Yes. It opens 9:30am–5pm Monday and Wednesday through Sunday, and it is closed on Tuesdays. Hours can change, so check the official site before you go.
+    a: Yes. It opens 9:30am–5pm Monday and Wednesday through Sunday, and it is closed on Tuesdays. It also closes for the old Bon festival in summer and over New Year. Hours can change, so check the official site before you go.
   - q: How do I get to Sakima Art Museum from Naha?
     a: There's no train to Ginowan. Driving takes roughly 30–45 minutes, depending on traffic. Local buses run from Naha Bus Terminal toward Ginowan and Futenma; check the current route and nearest stop before you leave.
   - q: What is the museum best known for?
@@ -50,6 +50,7 @@ faq:
     a: Kakazu Takadai Park, a 1945 battle site with a viewpoint over the Futenma runway, and Futenma Shrine are both in Ginowan and easy to combine with the museum.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Look over the rooftop wall and there is a chain-link fence, and beyond it the runway of an American air base. That view is the reason Sakima Art Museum exists. Michio Sakima's family had owned this land in Uehara, Ginowan, before it was absorbed into Marine Corps Air Station Futenma. He negotiated to get a piece back, and in 1994 he opened a museum on it.
@@ -82,7 +83,7 @@ On any ordinary day, the rooftop is where you look out over the base and the cit
 
 ## Reaching Uehara without a train
 
-Okinawa's only railway, the Yui Rail monorail, stays within the Naha area and doesn't reach Ginowan. You have two realistic options:
+Okinawa's only railway, the Yui Rail monorail, runs only in Naha and neighbouring Urasoe and doesn't reach Ginowan. You have two realistic options:
 
 - **Rental car:** this is the simplest choice. Driving north from Naha usually takes about 30–45 minutes, depending on traffic on Route 58 or Route 330. Confirm parking with the museum before you go.
 - **Bus:** local buses from Naha Bus Terminal run toward Ginowan and Futenma. Check the current route and nearest stop on the museum's website or a transit app, then expect a short walk through residential streets in Uehara.
@@ -92,7 +93,7 @@ Okinawa's only railway, the Yui Rail monorail, stays within the Naha area and do
 
 This is a quiet, privately run museum, and visitors behave accordingly. Here is how a visit usually goes:
 
-- **Tuesdays:** the museum is closed on Tuesdays. It opens 9:30am–5pm on every other day, including Mondays, when many Japanese museums are shut. That makes Monday a useful day to come.
+- **Tuesdays:** the museum is closed on Tuesdays. Outside its holiday breaks it opens 9:30am–5pm on other days, including Mondays, when many Japanese museums are shut. That makes Monday a useful day to come.
 - **Tickets:** you buy admission at the reception desk. Fees are posted there and on the official site. If you rely on a card, ask whether they take one before you queue.
 - **Photos:** rules can vary by room and by artwork. Ask at the desk before you raise your phone, and look for signs.
 - **Volume:** keep your voice low in front of the mural. Some visitors are Okinawans with family connections to the battle.

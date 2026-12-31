@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: strasbourg-musee-de-l-uvre-notre-dame
-srcHash: '6efdf07fe6f8'
+srcHash: '5a466e0b6ec9'
 title: 'Musée de l''Œuvre-Notre-Dame: Guía de viaje de Estrasburgo'
 description: 'El Musée de l''Œuvre-Notre-Dame, escondido entre un grupo de casas medievales y renacentistas en el 3 Place du Château, justo al lado de la Catedral de Estrasburgo, es uno de los grandes atractivos menos visitados de la ciudad: un museo con calificación de 4.7 estrellas dedicado al arte medieval y renacentista, las vidrieras y la escultura catedralicia.'
 quickAnswer: 'El Musée de l''Œuvre-Notre-Dame, escondido entre un grupo de casas medievales y renacentistas en el 3 Place du Château, justo al lado de la Catedral de Estrasburgo, es uno de los grandes atractivos menos visitados de la ciudad: un museo con calificación de 4.7 estrellas dedicado al arte medieval y renacentista, las vidrieras y la escultura catedralicia. Dedícale entre 90 minutos y dos horas, ve una mañana entre semana y combínalo con la catedral y su reloj astronómico, justo al lado.'
 faq:
   - q: ¿Cómo llego al Musée de l'Œuvre-Notre-Dame?
-    a: Está en el 3 Place du Château, justo detrás de la Catedral de Estrasburgo, en el casco antiguo de la Grande Île. Toma el tranvía A, C o D hasta Langstross–Grand'Rue o Broglie y camina unos 10 minutos, o ve a pie desde la estación de tren en unos 20 minutos.
+    a: Está en el 3 Place du Château, en el lado sur de la Catedral de Estrasburgo, en el casco antiguo de la Grande Île. Toma el tranvía A, C o D hasta Langstross–Grand'Rue o Broglie y camina unos 10 minutos, o ve a pie desde la estación de tren en unos 20 minutos.
   - q: ¿Cuánto tiempo debería dedicarle?
-    a: Calcula 90 minutos para ver lo más destacado —la escultura original de la catedral y las salas de vidrieras— o hasta dos horas si quieres leer con detalle sobre la historia de los gremios de Estrasburgo y las exposiciones de la época revolucionaria.
+    a: Calcula 90 minutos para ver lo más destacado —la escultura original de la catedral y las salas de vidrieras— o hasta dos horas si quieres apreciar con detalle el arte de la ciudad desde el románico hasta 1681.
   - q: ¿Cuál es el momento menos concurrido para visitarlo?
     a: Las mañanas entre semana, poco después de la apertura, son las más tranquilas, antes de que los grupos turísticos de la catedral se dispersen por la plaza. Es una parada realmente poco conocida en comparación con la catedral, así que rara vez se siente concurrido, incluso en temporada alta.
   - q: ¿Vale la pena visitarlo si ya voy a ver la catedral?
@@ -24,9 +24,9 @@ Eso es lo primero que hace que este museo se sienta diferente a casi todo lo dem
 
 ## Por qué ir
 
-El Musée de l'Œuvre-Notre-Dame existe porque la Catedral de Estrasburgo necesitaba un lugar donde guardar aquello demasiado frágil, valioso o desplazado como para dejarlo a la intemperie. Las figuras de piedra originales, retiradas de la fachada de la catedral para protegerlas del clima y la contaminación, se exhiben aquí a la altura de los ojos en lugar de a cuarenta metros de altura en una torre: gárgolas, tallas de tímpano y las inquietantes estatuas originales de Ecclesia y Synagoga, cuyos rostros serenos y con los ojos vendados figuran entre las imágenes más reproducidas de la escultura medieval francesa.
+El Musée de l'Œuvre-Notre-Dame existe porque la Catedral de Estrasburgo necesitaba un lugar donde guardar aquello demasiado frágil, valioso o desplazado como para dejarlo a la intemperie. Las figuras de piedra originales, retiradas de la fachada de la catedral para protegerlas del clima y la contaminación, se exhiben aquí a la altura de los ojos en lugar de a cuarenta metros de altura en una torre: gárgolas, tallas de tímpano y las inquietantes estatuas originales de Ecclesia y Synagoga, esta última con los ojos vendados, cuyos rostros serenos figuran entre las imágenes más reproducidas de la escultura medieval francesa.
 
-Súmale a eso luminosas vidrieras de los siglos XII y XIII, una sala de retablos góticos renanos, y mobiliario y platería que trazan la vida ciudadana de Estrasburgo desde la Edad Media hasta la Revolución Francesa, y obtienes un museo que en realidad es un retrato de la propia ciudad, no solo una sala anexa a la catedral.
+Súmale a eso luminosas vidrieras de los siglos XII y XIII, una sala de retablos góticos renanos, y mobiliario y platería que trazan el arte de Estrasburgo hasta 1681, y obtienes un museo que en realidad es un retrato de la propia ciudad, no solo una sala anexa a la catedral.
 
 ## El edificio en sí
 
@@ -38,11 +38,11 @@ No se siente como un museo construido con ese propósito, y ese es precisamente 
 
 Reserva tiempo para las salas de escultura de la planta baja, donde la estatuaria original de la catedral —incluidas las célebres figuras del siglo XIII, replicadas más tarde en piedra en el exterior— permite ver marcas de herramientas y restos de pigmento invisibles desde la calle. En la planta superior, la colección de vidrieras incluye algunas de las vidrieras figurativas más antiguas de Francia, anteriores a la mayor parte de lo que sobrevive en la propia catedral.
 
-No te pierdas las salas más pequeñas de orfebrería y paneles pintados de talleres alsacianos; es ahí donde realmente se percibe la "historia social y política" por la que es conocido el museo, con el seguimiento de la vida gremial, las convulsiones religiosas y los cambios de la era revolucionaria en la ciudad.
+No te pierdas las salas más pequeñas de orfebrería y paneles pintados de talleres alsacianos; es ahí donde realmente se percibe la riqueza del arte en Estrasburgo y el Alto Rin.
 
 ## Cómo llegar
 
-El museo se encuentra en el 3 Place du Château, justo detrás (al este) de la Catedral de Estrasburgo, en pleno corazón del casco antiguo peatonal de la Grande Île, declarado Patrimonio de la Humanidad por la UNESCO. Estrasburgo no tiene metro, pero las líneas de tranvía A, D o C hasta Langstross–Grand'Rue o Broglie te dejan a una caminata de 10 minutos; muchos visitantes simplemente caminan desde Place Kléber o la estación de tren (unos 20 minutos a pie).
+El museo se encuentra en el 3 Place du Château, justo al sur de la Catedral de Estrasburgo, en pleno corazón del casco antiguo peatonal de la Grande Île, declarado Patrimonio de la Humanidad por la UNESCO. Estrasburgo no tiene metro, pero las líneas de tranvía A, D o C hasta Langstross–Grand'Rue o Broglie te dejan a una caminata de 10 minutos; muchos visitantes simplemente caminan desde Place Kléber o la estación de tren (unos 20 minutos a pie).
 
 Al estar encajado en el barrio de la catedral, no hay aparcamiento propio: usa uno de los aparcamientos públicos de la Grande Île y accede caminando.
 
@@ -50,7 +50,7 @@ Al estar encajado en el barrio de la catedral, no hay aparcamiento propio: usa u
 
 Las mañanas entre semana, poco después de la apertura, son sistemáticamente el momento más tranquilo, antes de que los grupos turísticos de la catedral se desborden hacia las calles cercanas. Las tardes y los fines de semana traen más tránsito peatonal a la plaza exterior, aunque la popularidad del museo queda muy por detrás de la de la catedral, así que incluso un pequeño esfuerzo por evitar las horas centrales del día merece la pena.
 
-Calcula 90 minutos si recorres los puntos destacados a paso ligero, dos horas si quieres leer con detalle los paneles sobre la historia política de Estrasburgo.
+Calcula 90 minutos si recorres los puntos destacados a paso ligero, dos horas si quieres leer con detalle los paneles.
 
 ## Cómo visitarlo como un local
 

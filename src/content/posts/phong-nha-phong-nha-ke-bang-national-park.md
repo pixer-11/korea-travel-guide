@@ -23,6 +23,7 @@ place:
   id: ChIJ1Qr0lk66ODERsFgeYSxKO10
   name: Phong Nha - Ke Bang National Park
   address: Phong Nha commune, Quảng Trị Province, Vietnam
+  addressSource: https://phongnhakebang.vn/travel/phong-nha-ky-quan-de-nhat-dong1-en
   rating: 4.6
   userRatingsTotal: 1618
   googleMapsUrl: https://maps.google.com/?cid=6718044823621621936&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA

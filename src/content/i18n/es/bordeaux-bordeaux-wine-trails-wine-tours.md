@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bordeaux-bordeaux-wine-trails-wine-tours
-srcHash: '79fd9e993196'
+srcHash: 'd93d9cdb8e03'
 title: 'Bordeaux Wine Trails - Tours de vino: Guía de viaje'
-description: Bordeaux Wine Trails organiza excursiones de un día en grupos reducidos desde el centro de la ciudad hasta los viñedos de los alrededores (Saint-Émilion, Médoc, Sauternes y Graves son los circuitos clásicos), combinando visitas a châteaux con catas y, por lo general, almuerzo.
-quickAnswer: 'Bordeaux Wine Trails organiza excursiones de un día en grupos reducidos desde el centro de la ciudad hasta los viñedos de los alrededores (Saint-Émilion, Médoc, Sauternes y Graves son los circuitos clásicos), combinando visitas a châteaux con catas y, por lo general, almuerzo. Conviene reservar con al menos unas semanas de antelación: es un operador con 4.9 estrellas y casi 750 reseñas, por lo que las fechas más solicitadas se agotan rápido. Además, hay que reservar el día completo (aproximadamente de 9:00 a 17:00) en vez de planear solo una salida de tarde.'
+description: Bordeaux Wine Trails organiza tours de media jornada y de jornada completa en grupos reducidos desde el centro de la ciudad hasta los viñedos de los alrededores (Saint-Émilion, Médoc, Sauternes y Graves son los circuitos clásicos), combinando visitas a châteaux con catas y, en algunos tours de jornada completa, almuerzo.
+quickAnswer: Bordeaux Wine Trails organiza tours de media jornada y de jornada completa en grupos reducidos desde el centro de la ciudad hasta los viñedos de los alrededores (Saint-Émilion, Médoc, Sauternes y Graves son los circuitos clásicos), combinando visitas a châteaux con catas y, en algunos tours de jornada completa, almuerzo. Conviene reservar con antelación, porque los grupos son reducidos, y elegir entre media jornada de unas cinco horas o una jornada completa.
 faq:
   - q: ¿Cuánto dura un tour de Bordeaux Wine Trails?
-    a: Hay que planear el día completo, en general unas 8 horas que incluyen un trayecto panorámico, visitas a dos o tres châteaux, catas y, con frecuencia, el almuerzo. Las salidas suelen ser a media mañana, con regreso a última hora de la tarde.
+    a: Depende del tour. Los tours compartidos de media jornada duran entre cinco y cinco horas y media, mientras que las excursiones de jornada completa duran más, unas nueve horas en el caso del tour en bicicleta eléctrica.
   - q: ¿Es necesario reservar con anticipación?
     a: Sí. Los tours se realizan en grupos reducidos con cupos limitados, y la alta calificación de este operador (4.9 sobre 748 reseñas) hace que las fechas más solicitadas, sobre todo entre semana durante la temporada de vendimia de septiembre-octubre, puedan agotarse con semanas de anticipación.
   - q: ¿Qué regiones vinícolas cubren los tours?
@@ -22,19 +22,19 @@ faq:
 
 La ciudad de Burdeos (Bordeaux) es compacta y se recorre fácilmente a pie, pero el vino que la hizo famosa crece fuera de la circunvalación, repartido entre denominaciones como Médoc, Saint-Émilion, Pessac-Léognan y Sauternes. Con un coche de alquiler y algunas nociones de los nombres de las denominaciones se puede llegar hasta allí, pero los châteaux más interesantes para las catas suelen exigir cita previa, un francés fluido, o ambas cosas.
 
-Bordeaux Wine Trails, con base en el centro de la ciudad, existe precisamente para salvar esa distancia: tours en grupos reducidos y en inglés que reúnen en un solo día el transporte, el acceso a los châteaux y las catas.
+Bordeaux Wine Trails, con base en el centro de la ciudad, existe precisamente para salvar esa distancia: tours en grupos reducidos y en inglés que reúnen en media jornada o en una jornada completa el transporte, el acceso a los châteaux y las catas.
 
-Con una calificación de 5.0 sobre 748 reseñas, es uno de los operadores mejor valorados de forma constante en la región, algo que importa en una ciudad donde la calidad de los tours de vino varía enormemente.
+Es uno de los operadores mejor valorados de forma constante en la región, algo que importa en una ciudad donde la calidad de los tours de vino varía enormemente.
 
 ## Cómo llegar y cómo reservar
 
-El punto de encuentro está en el centro de Burdeos, a poca distancia a pie o en tranvía de Place de la Bourse y del barrio de Saint-Pierre, así que la mayoría de los visitantes alojados cerca del centro histórico pueden llegar caminando hasta el punto de recogida. Los tours suelen salir a media mañana y duran el día completo, así que conviene planearlo como la actividad principal del día y no como algo que se encaja entre el desayuno y la cena.
+El punto de encuentro está en el centro de Burdeos, a poca distancia a pie o en tranvía de Place de la Bourse y del barrio de Saint-Pierre, así que la mayoría de los visitantes alojados cerca del centro histórico pueden llegar caminando hasta el punto de recogida. Los tours son de media jornada o de jornada completa, con opciones de mañana, tarde y noche para Saint-Émilion, así que conviene comprobar el horario del que se elija.
 
 Es recomendable reservar en línea con antelación: al tratarse de tours en grupos reducidos, los cupos por salida son limitados, y dado el volumen de reseñas positivas que recibe este operador, las fechas entre semana durante la temporada de vendimia (septiembre-octubre) pueden agotarse con semanas de anticipación. Si se tiene en mente una denominación en concreto —ya sea el pueblo medieval en lo alto de la colina de Saint-Émilion, los grandes châteaux de grand cru de Médoc, o el vino dulce de Sauternes—, conviene verificar qué itinerario la incluye, ya que los operadores suelen rotar entre unas pocas rutas fijas en lugar de personalizar cada salida.
 
 ## Cómo es un día de tour
 
-Lo habitual es que la recogida se haga en una furgoneta, seguida de un trayecto panorámico de entre 30 y 90 minutos según la denominación, con visitas a dos o tres propiedades en lugar de una sola. Un día típico incluye un paseo entre las vides con una explicación sobre el suelo local (las terrazas de grava de Médoc dan vinos muy distintos a los de la meseta calcárea de Saint-Émilion), un recorrido por la bodega y la sala de barricas, y una cata guiada de los vinos de la propiedad, con frecuencia entre tres y cinco copas por parada.
+Lo habitual es que la recogida se haga en una furgoneta, seguida de un trayecto panorámico de entre 30 y 90 minutos según la denominación, y, por lo general, visitas a dos o tres propiedades en lugar de una sola. Un tour típico incluye un paseo entre las vides con una explicación sobre el suelo local (las terrazas de grava de Médoc dan vinos muy distintos a los de la meseta calcárea de Saint-Émilion), un recorrido por la bodega y la sala de barricas, y una cata guiada de los vinos de la propiedad, con frecuencia entre tres y cinco copas por parada.
 
 Muchos itinerarios incluyen el almuerzo, ya sea en un bistró de algún pueblo vinícola o en forma de picnic entre las viñas; conviene confirmar al reservar si este está incluido o se paga aparte. Los tours a Saint-Émilion suelen añadir tiempo libre para pasear por el casco antiguo, declarado Patrimonio de la Humanidad por la UNESCO, con su iglesia monolítica subterránea excavada en la piedra caliza y las vistas sobre el valle cubierto de viñedos desde el campanario.
 

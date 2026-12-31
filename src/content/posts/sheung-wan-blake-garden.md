@@ -93,7 +93,7 @@ faq:
       park best combined with nearby stops like Man Mo Temple or PMQ.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2027-01-01'
 ---
 Blake Garden sits at the point where Kui In Fong meets Po Hing Fong, a pocket of paved terraces stepped into the slope above Hollywood Road. It's not a destination anyone flies to Hong Kong for, and that's exactly the point. This is a park built for the people who live on the hill above it, and visiting it means slowing down to their pace for half an hour.
 
@@ -105,7 +105,7 @@ The upper level, reached by a short flight of steps, holds shaded seating under 
 
 ## Why it's named for a governor you've never heard of
 
-The park takes its name from Sir Henry Blake, governor of Hong Kong from 1898 to 1903, a period when the colonial administration was laying out small recreation grounds across the newly dense hillside districts. Unlike Hollywood Road or Possession Street nearby, there's no plaque or monument making a fuss about this history.
+The park takes its name from Sir Henry Blake, governor of Hong Kong from 1898 to 1903, a period when the colonial administration was laying out small recreation grounds across the newly dense hillside districts. The plaque in the garden tells a different story: it commemorates the 1894 outbreak of bubonic plague.
 
 The garden simply carries the name on its street signs, one of several colonial-era governors quietly commemorated in small Sheung Wan parks. Knowing this adds a little context, but it's not why you'd come.
 

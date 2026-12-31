@@ -1,6 +1,6 @@
 ---
 title: 'Bell Tower of Xi''an: Travel Guide (4.5★)'
-description: The Bell Tower of Xi'an sits at the dead center of the old city walls, where Beiyuanmen, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a pedestrian underpass with exits timed to traffic lights. 4.5★ (829 reviews). What visitors say, hours, and tips.
+description: The Bell Tower of Xi'an sits at the dead center of the old city walls, where Bei Dajie, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a pedestrian underpass. 4.5★ (829 reviews). What visitors say, hours, and tips.
 country: China
 region: Xi'an
 category: attraction
@@ -35,13 +35,7 @@ place:
 tags:
   - xi'an
   - historic site
-quickAnswer: >-
-  The Bell Tower of Xi'an sits at the dead center of the old city walls, where
-  Beiyuanmen, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a
-  pedestrian underpass with exits timed to traffic lights. Built in 1384 under
-  the Ming dynasty, it's smaller in scale than nearby Muslim Quarter crowds
-  suggest and is genuinely under-visited given its location. Give it 30-45
-  minutes, and pair it with the Drum Tower a five-minute walk northwest.
+quickAnswer: The Bell Tower of Xi'an sits at the dead center of the old city walls, where Bei Dajie, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a pedestrian underpass. Built in 1384 under the Ming dynasty, it's smaller in scale than nearby Muslim Quarter crowds suggest and is genuinely under-visited given its location. Give it 30-45 minutes, and pair it with the Drum Tower a five-minute walk northwest.
 faq:
   - q: How do you get to the Bell Tower of Xi'an?
     a: >-
@@ -68,18 +62,18 @@ faq:
       with good grip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2027-01-01'
 ---
 
 ## Finding the entrance
 
-The tower stands on a traffic island, so you can't just walk up from the street. An underground pedestrian passage, entered from any of the four surrounding corners, surfaces directly beneath the structure. Signage inside is bilingual, and the walk takes under three minutes. Look for the ticket window at the base before heading up; there's no street-level door.
+The tower stands on a traffic island, so you can't just walk up from the street. An underground pedestrian passage, entered from any of the four surrounding corners, surfaces directly beneath the structure. Signage inside is bilingual, and the walk takes under three minutes. Look for the ticket window at the base before heading up; there's no street-level door. The indoor halls closed for works on 11 October 2026 and were due to reopen after 15 November 2026, while the viewing platform stayed open, so ask at the ticket window whether the halls are open.
 
 ## What the Ming dynasty structure holds
 
 Built in 1384, the tower originally stood half a mile west and was moved to its current spot in 1582 to mark the city's true center. The wooden superstructure sits on a brick platform roughly 9 meters high, with the whole structure reaching about 36 meters.
 
-Inside, a small museum displays a set of replica bronze bells (the original Ming bell, cracked, is preserved separately) plus Qing-era furniture and calligraphy. Recorded bell-ringing and drum performances run several times a day at scheduled intervals, usually mid-morning and early afternoon.
+Inside, a small museum displays a set of replica bronze bells (the Tang-dynasty Jingyun Bell that once hung here has been in the Stele Forest Museum since 1953, and a replica hangs at the tower) plus Qing-era furniture and calligraphy. Recorded bell-ringing and drum performances run several times a day at scheduled intervals, usually mid-morning and early afternoon.
 
 The real draw for most visitors is the encircling balcony. From it you get a straight-line view down all four of Xi'an's main avenues, plus a clear look at the Drum Tower's rooftop across the square. Come at dusk and the tower is lit gold against the darkening skyline, visible from blocks away.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: harbin-saint-sophia-s-church
-srcHash: '7e21ee8ef078'
+srcHash: '94b38d291267'
 title: 'Iglesia de Santa Sofía: guía de viaje de Harbin (4.5★)'
-description: 'En el distrito de Daoli, en la calle Toulong, 88, se alza la iglesia de Santa Sofía, un templo ortodoxo ruso de estilo neobizantino cuyos orígenes se remontan a 1907 y que hoy acoge un museo de historia local en lugar de oficios religiosos. 4.5★ (677 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En el distrito de Daoli de Harbin, en la calle Toulong, 88, se alza la iglesia de Santa Sofía, un templo ortodoxo ruso de estilo neobizantino cuyos orígenes se remontan a 1907. Ya no se celebran oficios en ella: hoy alberga un museo de historia local. Bastará con dedicarle una hora aproximadamente. Rodee primero desde la plaza su exterior de ladrillo y entre después a ver las fotografías antiguas de Harbin. La visita se combina fácilmente con un paseo por la cercana calle Central. Como los horarios de apertura cambian, conviene consultarlos antes de ir.'
+description: 'En el distrito de Daoli, en la calle Toulong, 88, se alza la iglesia de Santa Sofía, un templo ortodoxo ruso de estilo neobizantino cuyos orígenes se remontan a 1907 y que hoy funciona como sala de conciertos y espacio de exposiciones de arte en lugar de como iglesia. 4.5★ (677 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el distrito de Daoli de Harbin, en la calle Toulong, 88, se alza la iglesia de Santa Sofía, un templo ortodoxo ruso de estilo neobizantino cuyos orígenes se remontan a 1907. Hoy no funciona como iglesia, sino como sala de conciertos y espacio de exposiciones de arte. Bastará con dedicarle una hora aproximadamente. Rodee primero desde la plaza su exterior de ladrillo y entre después a ver las fotografías antiguas de Harbin. La visita se combina fácilmente con un paseo por la cercana calle Central. Como los horarios de apertura cambian, conviene consultarlos antes de ir.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar a la iglesia de Santa Sofía?
-    a: 'Con una hora aproximadamente es suficiente: entre 30–45 minutos para el museo y un rato más para recorrer el exterior y la plaza. Si después continúa hacia la calle Central y el río Songhua, sume un par de horas.'
+    a: 'Con una hora aproximadamente es suficiente: entre 30–45 minutos para el interior y un rato más para recorrer el exterior y la plaza. Si después continúa hacia la calle Central y el río Songhua, sume un par de horas.'
   - q: ¿Sigue funcionando como iglesia?
-    a: No. Este templo ortodoxo ruso, cuyos orígenes datan de 1907, alberga hoy un museo de historia local conocido sobre todo por sus fotografías antiguas de Harbin. Allí no se celebran oficios.
+    a: No. Este templo ortodoxo ruso, cuyos orígenes datan de 1907, funciona como Sala de Conciertos Sofía, con música en directo, pinturas y fotografías antiguas en su interior. Allí no se celebran oficios.
   - q: ¿Cómo se llega a la iglesia de Santa Sofía?
     a: Se encuentra en la calle Toulong, 88 (透笼街), en el distrito de Daoli, a poca distancia a pie al este de la calle Central (Zhongyang Dajie). Desde la estación de ferrocarril de Harbin o desde la mayoría de los hoteles, lo más práctico es tomar un taxi o un coche de una aplicación de transporte y mostrar al conductor el nombre 圣索菲亚教堂.
   - q: ¿Se puede ver la iglesia de noche?
-    a: Sí. Por la tarde-noche el edificio suele estar iluminado con focos, y puede contemplarse desde la plaza, que sigue abierta cuando el museo ya ha cerrado. Los horarios del museo varían, así que consúltelos si piensa visitar el interior.
+    a: Sí. Por la tarde-noche el edificio suele estar iluminado con focos, y puede contemplarse desde la plaza, que sigue abierta cuando la sala ya ha cerrado. Los horarios de apertura varían, así que consúltelos si piensa visitar el interior.
   - q: ¿Cuál es la mejor época para visitarla?
     a: En invierno la nieve cubre las cúpulas y en enero y febrero se celebran los festivales de hielo y nieve, aunque el frío es intensísimo. El verano, más templado, resulta más agradable para pasear por las calles de Daoli y la ribera del río.
 ---
@@ -26,11 +26,11 @@ Santa Sofía está construida en ladrillo rojo oscuro y responde al estilo neobi
 
 Sus orígenes se remontan a 1907, cuando Harbin era una ciudad ferroviaria poblada de rusos. En este solar se levantó primero una iglesia de madera destinada a los soldados. El edificio de ladrillo que hoy se contempla llegó más tarde, entre la década de 1920 y los primeros años treinta, y es el mayor templo ortodoxo que se conserva de aquella etapa de la historia de la ciudad.
 
-## Dentro: un museo bajo la cúpula
+## Dentro: música y cuadros bajo la cúpula
 
-En el interior no hay iconostasio ni sacerdotes, y tampoco se celebran oficios. La iglesia acoge ahora un museo de historia local, famoso sobre todo por su colección de fotografías del Harbin de antaño. En ellas aparecen las calles de la época rusa, los edificios del ferrocarril y las avenidas comerciales que valieron a la ciudad el apodo de «el Moscú de Oriente».
+En el interior no hay iconostasio ni sacerdotes, y tampoco se celebran oficios. El edificio funciona como Sala de Conciertos Sofía: los músicos tocan bajo la cúpula y se exponen pinturas y fotografías antiguas de Harbin. En ellas aparecen las calles de la época rusa, los edificios del ferrocarril y las avenidas comerciales que valieron a la ciudad el apodo de «el Moscú de Oriente».
 
-Merece la pena mirar hacia arriba tanto como a las vitrinas. El interior forma un único espacio de gran altura que asciende hasta la cúpula central, de cuyo centro cuelga una enorme lámpara de araña. Las pinturas murales están desvaídas y a trozos han desaparecido; ese desgaste revela cómo pasó el edificio las décadas posteriores al fin del culto.
+Merece la pena mirar tanto hacia arriba como hacia abajo. El interior forma un único espacio de gran altura que asciende hasta la cúpula central, de cuyo centro cuelga una enorme lámpara de araña. Las pinturas murales están desvaídas y a trozos han desaparecido; ese desgaste revela cómo pasó el edificio las décadas posteriores al fin del culto.
 
 Calcule entre 30–45 minutos para la visita interior. El precio vigente de la entrada figura en el acceso.
 
@@ -47,7 +47,7 @@ Para obtener la clásica imagen del edificio completo, retroceda hasta el extrem
 
 ## De noche y en pleno invierno
 
-Al caer la tarde, la iglesia suele iluminarse con focos. El ladrillo rojo adquiere un cálido tono anaranjado y la cúpula verde resplandece sobre el cielo negro. Como la plaza sigue abierta cuando el museo ya ha cerrado sus puertas, la visita nocturna no cuesta nada más que el paseo.
+Al caer la tarde, la iglesia suele iluminarse con focos. El ladrillo rojo adquiere un cálido tono anaranjado y la cúpula verde resplandece sobre el cielo negro. Como la plaza sigue abierta cuando las puertas ya se han cerrado, la visita nocturna no cuesta nada más que el paseo.
 
 El invierno es la temporada alta de Harbin gracias a los festivales de hielo y nieve de enero y febrero. En esas fechas lo normal son temperaturas muy por debajo de cero. Con las cúpulas nevadas, la iglesia parece sacada de una postal invernal rusa. El frío agota enseguida la batería del móvil, así que guárdelo en un bolsillo interior entre foto y foto.
 
@@ -68,7 +68,7 @@ Algunas costumbres prácticas facilitan la visita.
 - **Respete a los fotógrafos.** Es habitual ver trípodes o sesiones de boda orientados hacia la fachada. Pase por detrás de ellos y no por delante del objetivo.
 - **Cuidado al dar de comer a las palomas.** En la plaza a veces se vende grano. A los niños les encanta, pero cuente con que una bandada entera se le posará encima.
 
-Las aglomeraciones crecen con los grupos organizados y con quienes acuden por la tarde para ver la iluminación. Si llega poco después de la apertura del museo, normalmente encontrará el interior en su momento más tranquilo. La iglesia atrae menos multitudes que la calle Central o los parques de hielo invernales; aun así, en temporada de festivales la plaza se llena, de modo que conviene reservar las fotos para primera hora.
+Las aglomeraciones crecen con los grupos organizados y con quienes acuden por la tarde para ver la iluminación. Si llega poco después de que abran las puertas, normalmente encontrará el interior en su momento más tranquilo. La iglesia atrae menos multitudes que la calle Central o los parques de hielo invernales; aun así, en temporada de festivales la plaza se llena, de modo que conviene reservar las fotos para primera hora.
 
 ## Un paseo por Daoli que arranca en las cúpulas
 

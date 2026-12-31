@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cardiff-museum-of-cardiff
-srcHash: '07bc2270b60f'
+srcHash: '3ee1f41588cd'
 title: 'Museo de Cardiff: guía de viaje (4.4★)'
 description: 'En pleno centro de Cardiff, el Museo de Cardiff ocupa la Antigua Biblioteca de The Hayes, justo enfrente de las calles comerciales de St David''s y a pocos minutos a pie de la estación de Cardiff Central. 4.4★ (912 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Cardiff, el Museo de Cardiff (Museum of Cardiff) ocupa la Antigua Biblioteca (Old Library) de The Hayes, justo enfrente de las calles comerciales de St David's y a pocos minutos a pie de la estación de Cardiff Central. Sus expositores interactivos recorren la historia de la ciudad. Abre de lunes a sábado, de 10:00 a 16:00, y cierra los domingos. Calcule entre 60 y 90 minutos de visita y procure llegar antes de media tarde para que el cierre de las 16:00 no le obligue a salir con prisas.
+quickAnswer: En pleno centro de Cardiff, el Museo de Cardiff (Museum of Cardiff) ocupa la Antigua Biblioteca (Old Library) de The Hayes, justo enfrente de las calles comerciales de St David's y a pocos minutos a pie de la estación de Cardiff Central. Sus expositores interactivos recorren la historia de la ciudad. Normalmente abre de lunes a sábado, de 10:00 a 16:00, y cierra los domingos. A principios de 2027 una filtración de agua había obligado a cerrarlo, así que consulte su web antes de ir. Calcule entre 60 y 90 minutos de visita y procure llegar antes de media tarde para que el cierre de las 16:00 no le obligue a salir con prisas.
 faq:
   - q: ¿Dónde se encuentra exactamente el Museo de Cardiff?
-    a: Ocupa la Antigua Biblioteca de The Hayes, en la esquina con Trinity Street y frente al St David's Centre (código postal CF10 1BH). Al otro lado de la calle se alza la iglesia de San Juan Bautista.
+    a: Ocupa la Antigua Biblioteca de The Hayes, en la esquina con Trinity Street y frente al St David's Centre (código postal CF10 1BH). Debido a unas obras en el edificio, se entra por la puerta de Trinity Street. Al otro lado de la calle se alza la iglesia de San Juan Bautista.
   - q: ¿Qué horario tiene el Museo de Cardiff?
-    a: Abre de lunes a sábado, de 10:00 a 16:00. Como los domingos permanece cerrado, si piensa visitarlo en fin de semana, resérvele el sábado.
+    a: Abre de lunes a sábado, de 10:00 a 16:00. Como los domingos permanece cerrado, si piensa visitarlo en fin de semana, resérvele el sábado. A principios de 2027, su web indicaba que una filtración de agua había obligado a cerrar el museo, así que consúltela antes de ir.
   - q: ¿Cómo se llega desde la estación de Cardiff Central?
     a: Basta con caminar hacia el norte por St Mary Street o atravesar The Hayes; se tarda menos de diez minutos. Desde la estación de Queen Street, el trayecto hacia el suroeste, en dirección al St David's Centre, lleva más o menos lo mismo.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -20,7 +20,7 @@ faq:
 
 ## Una biblioteca que se quedó sin libros
 
-A diario pasan junto a este edificio multitud de compradores que nunca llegan a entrar. En el cruce de The Hayes con Trinity Street, la Antigua Biblioteca (Old Library) luce su fachada victoriana de piedra clara labrada. Para la mayoría de quienes se dirigen al St David's Centre no es más que un punto de referencia ante el que siguen de largo.
+A diario pasan junto a este edificio multitud de compradores que nunca llegan a entrar. En el cruce de The Hayes con Trinity Street, la Antigua Biblioteca (Old Library) luce su fachada victoriana de piedra clara labrada, y a causa de unas obras el acceso está en el lado de Trinity Street. Para la mayoría de quienes se dirigen al St David's Centre no es más que un punto de referencia ante el que siguen de largo.
 
 Se inauguró en la década de 1880 como biblioteca pública de Cardiff y en la de 1890 se amplió. Hace ya mucho que los libros se trasladaron a otro lugar. Hoy sus solemnes salas acogen el Museo de Cardiff (Museum of Cardiff), que narra la historia de la propia ciudad mediante expositores modernos y participativos.
 

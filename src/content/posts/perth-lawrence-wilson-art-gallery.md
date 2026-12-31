@@ -40,12 +40,12 @@ place:
 tags:
   - "perth"
   - "art gallery"
-quickAnswer: Lawrence Wilson Art Gallery is the University of Western Australia's public art museum, at 35 Stirling Hwy in Crawley, a short bus ride from the Perth CBD. It's open Tuesday to Saturday, 11am–4pm, and closed Sunday and Monday. Allow about an hour, then walk down to Matilda Bay.
+quickAnswer: Lawrence Wilson Art Gallery is the University of Western Australia's public art museum, at 35 Stirling Hwy in Crawley, a short bus ride from the Perth CBD. It's open Tuesday to Saturday, 11am–4pm, and closed Sunday and Monday. It is shut for the summer break and an exhibition changeover and reopens on 13 February 2027. Allow about an hour, then walk down to Matilda Bay.
 faq:
   - q: Where exactly is Lawrence Wilson Art Gallery?
     a: It's at 35 Stirling Hwy, Crawley, on the University of Western Australia campus, about 5km west of the Perth CBD between Kings Park and the Swan River.
   - q: What days is it open?
-    a: It's open Tuesday to Saturday, 11am–4pm, and closed Sunday and Monday. Hours can change between exhibitions and during university breaks, so check the official UWA site before you go.
+    a: It's open Tuesday to Saturday, 11am–4pm, and closed Sunday and Monday. It also closes while exhibitions are changed; after the summer break it reopens on 13 February 2027.
   - q: How do I get there by public transport?
     a: Take a Transperth bus towards UWA. The high-frequency 950 serves the campus, and other CBD routes stop on Stirling Highway or Mounts Bay Road. You can tap on with a SmartRider or a contactless bank card.
   - q: How long should I spend there?
@@ -54,6 +54,7 @@ faq:
     a: Winthrop Hall and the Sunken Garden are on campus. Below campus you'll find Matilda Bay Reserve and the Crawley Edge Boatshed, and Kings Park and the Botanic Garden are a short way uphill.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A gallery inside a university
@@ -69,7 +70,7 @@ It's a quiet place. A good number of Perth visitors never realise it's there, an
 Crawley is around 5km west of the city centre, between Kings Park and the Swan River.
 
 - **Bus:** Transperth's high-frequency 950 runs along this corridor to UWA. Several other routes from the CBD also stop on Stirling Highway or Mounts Bay Road by the campus. SmartRider cards and contactless bank cards work on the readers.
-- **Car:** campus parking is ticketed and enforced. Read the signs at the bay before you leave the car.
+- **Car:** campus parking is ticketed and enforced on weekdays and free at weekends. Read the signs at the bay before you leave the car.
 - **On foot or bike:** the riverside path from the city along Mounts Bay Road is flat and follows the water the whole way.
 
 Once you're on campus, follow the gallery signage or ask at any building reception. The grounds are big, and the gallery isn't obvious from the highway.
@@ -78,7 +79,7 @@ Once you're on campus, follow the gallery signage or ask at any building recepti
 
 The hours are short, so plan around them. The gallery opens 11am–4pm, Tuesday to Saturday, and is closed Sundays and Mondays. Weekend plans therefore have to use Saturday.
 
-University galleries often change their hours between exhibitions and over the summer and midyear breaks. Check the official UWA gallery site for this month's times before you make the trip.
+The gallery closes while new exhibitions are installed, so check the official UWA gallery site before you make the trip.
 
 - **Arrive by about 2:30pm** so you have a full hour before the 4pm close.
 - **Look for public programs.** The gallery runs talks and openings tied to its exhibitions, and the website lists them.

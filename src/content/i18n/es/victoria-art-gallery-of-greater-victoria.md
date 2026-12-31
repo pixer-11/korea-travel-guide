@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-art-gallery-of-greater-victoria
-srcHash: '4ac894629408'
+srcHash: '1c37ec78019a'
 title: 'Galería de Arte del Gran Victoria (Art Gallery of Greater Victoria): guía de viaje (4.6★)'
 description: 'En el barrio de Rockland, en el 1040 Moss St, a un breve paseo cuesta arriba desde el centro de Victoria y cerca del castillo de Craigdarroch, se encuentra la Galería de Arte del Gran Victoria. 4.6★ (692 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'La Galería de Arte del Gran Victoria (Art Gallery of Greater Victoria) se encuentra en el 1040 Moss St, en el barrio de Rockland, a un breve paseo cuesta arriba desde el centro y cerca del castillo de Craigdarroch. Conviene reservar entre 1.5 y 2 horas para recorrer sus colecciones de arte canadiense y asiático, así como el jardín, donde hay un santuario sintoísta japonés. El mejor momento es el jueves por la tarde: la franja más tranquila suele ser de 5pm a 6pm, y el jueves es el único día en que cierra a las 9pm.'
@@ -59,7 +59,7 @@ Varias líneas de BC Transit circulan por Fort Street. Bájese cerca de Moss y c
 
 Dos lugares vecinos completan un recorrido natural de media jornada:
 
-- **El castillo de Craigdarroch (Craigdarroch Castle)**, mansión de la década de 1890 situada a pocos minutos a pie, en Joan Crescent
+- **El castillo de Craigdarroch (Craigdarroch Castle)**, mansión construida entre 1887 y 1890, situada a pocos minutos a pie, en Joan Crescent
 - **Los jardines de Government House**, en Rockland Avenue, al sur de la galería, con terrenos públicos de acceso gratuito
 
 ## Cómo aprovechar al máximo una galería pequeña

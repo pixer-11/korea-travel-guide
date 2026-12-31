@@ -63,7 +63,7 @@ faq:
   - q: When is the quietest time to visit Kunstvilla Nürnberg?
     a: Weekdays are usually quietest between 6pm and 7pm. Since the museum closes at 6pm on other days, that window only works on Wednesday, when it stays open until 8pm. Weekends tend to be busy for the whole 11am–6pm opening.
   - q: Is Kunstvilla Nürnberg open on Mondays?
-    a: No. On the current schedule it is closed on Mondays. Tuesday to Sunday it opens at 11am and closes at 6pm, except Wednesday, when it closes at 8pm. Check the official site before you go, since hours can change on holidays.
+    a: No. It is closed on Mondays. Tuesday to Sunday it opens at 11am and closes at 6pm, except Wednesday, when it closes at 8pm. It also closes on some public holidays and while exhibitions are being changed, so check the official site before you go.
   - q: How do I get to Kunstvilla by public transport?
     a: Take the U2 or U3 to Wöhrder Wiese station, one stop from Nürnberg Hauptbahnhof, then walk about five minutes to Blumenstraße 17. You can also walk from the Hauptbahnhof in about 10 minutes, or from the eastern side of the old town.
   - q: How long should I spend at Kunstvilla?

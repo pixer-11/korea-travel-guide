@@ -32,20 +32,21 @@ place:
 tags:
   - "guangzhou"
   - "old quarter"
-quickAnswer: "Shangxiajiu Commercial Pedestrian Street is a car-free shopping street in Guangzhou's old Liwan District, lined with qilou arcade buildings, clothing shops, malls, Cantonese restaurants and traditional tea houses. Take Metro Line 1 to Changshou Lu Station and walk south a few minutes. Give it two to three hours, ideally paired with Shamian Island or the Xiguan lanes of Enning Road."
+quickAnswer: Shangxiajiu Commercial Pedestrian Street is a car-free shopping street in Guangzhou's old Liwan District, lined with qilou arcade buildings, clothing shops, malls, Cantonese restaurants and traditional tea houses. Take Metro Line 1 to Changshou Lu Station and walk south a few minutes, or Line 8 to Hualinsi Station, which is closer still. Give it two to three hours, ideally paired with Shamian Island or the Xiguan lanes of Enning Road.
 faq:
-  - q: "How do I get to Shangxiajiu Pedestrian Street by metro?"
-    a: "Take Metro Line 1 to Changshou Lu Station and walk a few minutes south. Huangsha Station (Lines 1 and 6) is another option, and handy if you are combining the street with Shamian Island."
-  - q: "How long should I spend at Shangxiajiu?"
-    a: "Two to three hours covers a walk along the arcades plus a dim sum meal or dessert stop. Make it a half day by adding Enning Road, Hualin Temple's jade market or Shamian Island."
-  - q: "What food is Shangxiajiu known for?"
-    a: "Cantonese dim sum at old tea houses such as Taotaoju, Lianxianglou's lotus-seed pastries, and milk desserts like double-skin milk and ginger milk curd. You'll also find wonton noodles and rice noodle rolls."
-  - q: "Can I pay with a foreign card at Shangxiajiu?"
-    a: "Malls and larger restaurants usually accept cards, but small stalls rely on WeChat Pay and Alipay. Both apps let you link an international card, so set them up before your trip and carry a little cash as backup."
-  - q: "What else is near Shangxiajiu?"
-    a: "Shamian Island is a short walk south. Enning Road and the Cantonese Opera Art Museum, Liwan Lake Park, Lychee Bay and Hualin Temple's jade market are all close by in the Xiguan area."
+  - q: How do I get to Shangxiajiu Pedestrian Street by metro?
+    a: Line 8 to Hualinsi Station is closest. You can also take Metro Line 1 to Changshou Lu Station and walk a few minutes south. Huangsha Station (Lines 1 and 6) is another option, and handy if you are combining the street with Shamian Island.
+  - q: How long should I spend at Shangxiajiu?
+    a: Two to three hours covers a walk along the arcades plus a dim sum meal or dessert stop. Make it a half day by adding Enning Road, Hualin Temple's jade market or Shamian Island.
+  - q: What food is Shangxiajiu known for?
+    a: Cantonese dim sum at old tea houses such as Taotaoju, Lianxianglou's lotus-seed pastries, and milk desserts like double-skin milk and ginger milk curd. You'll also find wonton noodles and rice noodle rolls.
+  - q: Can I pay with a foreign card at Shangxiajiu?
+    a: Malls and larger restaurants usually accept cards, but small stalls rely on WeChat Pay and Alipay. Both apps let you link an international card, so set them up before your trip and carry a little cash as backup.
+  - q: What else is near Shangxiajiu?
+    a: Shamian Island is a short walk south. Enning Road and the Cantonese Opera Art Museum, Liwan Lake Park, Lychee Bay and Hualin Temple's jade market are all close by in the Xiguan area.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 Look up before you look at the shop windows. Above the neon signs and racks of discounted trainers, Shangxiajiu runs under a continuous row of qilou: shophouses whose upper floors jut out over the pavement on columns, forming a covered arcade. It was built that way so you could shop through Guangzhou's downpours and midday heat. It still works exactly as designed.
 
@@ -104,7 +105,7 @@ Weekends draw more Guangzhou shoppers than weekdays. If you want room to stop an
 
 ## Getting there and what's around it
 
-Metro Line 1 is the simplest route. Get off at Changshou Lu Station and follow signs toward Shangxiajiu; the street starts a short walk south. Huangsha Station, also on Line 1 and on Line 6, works if you're arriving from the Shamian side.
+Hualinsi Station on Line 8 is the closest, with an exit on Xiajiu Road. Line 1 works well too. Get off at Changshou Lu Station and follow signs toward Shangxiajiu; the street starts a short walk south. Huangsha Station, also on Line 1 and on Line 6, works if you're arriving from the Shamian side.
 
 The best plan joins the street to its neighbours:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-huacheng-square
-srcHash: '56f65c3f6ead'
+srcHash: '3ad938483817'
 title: 'Plaza Huacheng (Huacheng Square): Guía de Viaje de Guangzhou'
 description: Huacheng Square es la extensa plaza pavimentada que ocupa el corazón del distrito financiero de Tianhe, rodeada por el Teatro de la Ópera de Guangzhou, el Museo de Guangdong, la Biblioteca de Guangzhou y la Torre de Cantón (Canton Tower).
 quickAnswer: Huacheng Square es la extensa plaza pavimentada que ocupa el corazón del distrito financiero de Tianhe, rodeada por el Teatro de la Ópera de Guangzhou, el Museo de Guangdong, la Biblioteca de Guangzhou y, al otro lado del río, la Torre de Cantón (Canton Tower). Es de acceso libre en cualquier momento del día, y resulta más atractiva a última hora de la tarde, antes de que se ilumine el perfil urbano. Es un complemento sencillo y poco visitado si ya tienes previsto ir al Teatro de la Ópera o a la Torre de Cantón, y la forma más cómoda de llegar es desde la estación de metro Zhujiang New Town, en las líneas 3 y 5.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para ir?
     a: De última hora de la tarde a primera hora de la noche, cuando baja el calor y las torres circundantes junto con la Torre de Cantón, al otro lado del río, empiezan a iluminarse; al mediodía en verano puede hacer mucho calor y hay poca sombra.
   - q: ¿Con qué otros lugares cercanos se puede combinar?
-    a: El Teatro de la Ópera de Guangzhou, el Museo de Guangdong y la Biblioteca de Guangzhou están justo en sus bordes, y la Torre de Cantón queda al otro lado del río de las Perlas (Pearl River), a unas paradas en la línea APM o a entre 20 y 30 minutos a pie por la pasarela peatonal Haixin.
+    a: El Teatro de la Ópera de Guangzhou, el Museo de Guangdong y la Biblioteca de Guangzhou están justo en sus bordes, y la Torre de Cantón queda al otro lado del río de las Perlas (Pearl River), a unas paradas en la línea APM, o se puede ir a pie por la isla de Ersha (Ersha Island) y la pasarela peatonal Haixin.
 ---
 
 ## Por qué ir
@@ -28,7 +28,7 @@ La plaza es el tejido conector entre todos ellos, y precisamente por eso vale la
 
 ## Cómo llegar
 
-La plaza se encuentra en el distrito de Tianhe, en pleno corazón del centro financiero de Zhujiang New Town. La forma más sencilla de llegar es tomar la Línea 3 o la Línea 5 del metro de Guangzhou hasta la estación Zhujiang New Town, a unos 10 minutos a pie de la plaza. La pequeña línea APM pasa justo por debajo de la plaza y para en Huacheng Dadao. Si vienes desde el lado del río donde está la Torre de Cantón, puedes cruzar caminando sin problema o dar un breve paseo por uno de los puentes cercanos.
+La plaza se encuentra en el distrito de Tianhe, en pleno corazón del centro financiero de Zhujiang New Town. La forma más sencilla de llegar es tomar la Línea 3 o la Línea 5 del metro de Guangzhou hasta la estación Zhujiang New Town, a unos 10 minutos a pie de la plaza. La pequeña línea APM pasa justo por debajo de la plaza y para en Huacheng Dadao. Si vienes desde el lado del río donde está la Torre de Cantón, puedes ir caminando por la pasarela Haixin y la isla de Ersha, o hacer un trayecto corto en la línea APM.
 
 Al tratarse de un espacio público al aire libre, no hay entrada ni horario fijo, así que puedes recorrerla en cualquier momento del día.
 
@@ -54,6 +54,6 @@ El error más común entre los visitantes es tratar la plaza como una parada fot
 
 ## Atracciones cercanas para combinar
 
-Como la plaza se encuentra en el centro de Zhujiang New Town, combina de forma natural con un recorrido de medio día: el Teatro de la Ópera de Guangzhou y el Museo de Guangdong flanquean directamente la plaza, la Biblioteca de Guangzhou se sitúa junto a ellos, y la Torre de Cantón queda al otro lado del río de las Perlas, a unas paradas en la línea APM o a entre 20 y 30 minutos a pie.
+Como la plaza se encuentra en el centro de Zhujiang New Town, combina de forma natural con un recorrido de medio día: el Teatro de la Ópera de Guangzhou y el Museo de Guangdong flanquean directamente la plaza, la Biblioteca de Guangzhou se sitúa junto a ellos, y la Torre de Cantón queda al otro lado del río de las Perlas, a unas paradas en la línea APM, o se puede ir a pie por la isla de Ersha y la pasarela Haixin.
 
 Si estás recorriendo la arquitectura moderna de Tianhe, Huacheng Square es el punto de partida natural al que volver entre una parada y otra.

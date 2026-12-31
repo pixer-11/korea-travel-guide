@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-tanah-lot
-srcHash: '46fad8585294'
+srcHash: 'f3761278d496'
 title: 'Tanah Lot: Guía de viaje de Bali'
 description: Tanah Lot es un templo marino del siglo XVI, encaramado sobre un islote rocoso frente a la costa de la Regencía de Tabanan, a unos 45-60 minutos al noroeste de Seminyak/Canggu.
 quickAnswer: Tanah Lot es un templo marino del siglo XVI, encaramado sobre un islote rocoso frente a la costa de la Regencía de Tabanan, a unos 45-60 minutos al noroeste de Seminyak/Canggu. Ve al atardecer (aproximadamente entre las 5:30 y las 6:30 p.m., según la temporada), pero llega 2-3 horas antes para adelantarte a las multitudes de los autobuses turísticos y explorar los senderos del acantilado y los puestos del mercado cercanos. Con marea baja puedes cruzar caminando sobre la arena hasta la base de la roca, aunque el interior del templo está reservado para los fieles hindúes.
@@ -32,7 +32,7 @@ El estacionamiento es un amplio lote de pago, a poca distancia a pie de la entra
 
 ## Qué ver y hacer
 
-Además de la roca principal del templo, el sitio incluye varios santuarios más pequeños que vale la pena buscar: el Pura Batu Bolong, ubicado en un acantilado con un arco de roca natural, se encuentra a poca distancia caminando hacia el sur por el sendero costero y ofrece algunas de las mejores vistas del atardecer sin obstáculos, sin la multitud que se concentra frente al propio Tanah Lot.
+Además de la roca principal del templo, el sitio incluye varios santuarios más pequeños que vale la pena buscar: el Pura Batu Bolong, ubicado en un acantilado con un arco de roca natural, se encuentra a poca distancia caminando hacia el norte por el sendero costero y ofrece algunas de las mejores vistas del atardecer sin obstáculos, sin la multitud que se concentra frente al propio Tanah Lot.
 
 Los visitantes no hindúes no pueden entrar al santuario interior del templo principal, pero con marea baja se puede caminar sobre el lecho marino expuesto hasta la base de la roca y contemplar desde abajo el santuario de techo de paja. Cerca de la base, algunos asistentes locales a veces ofrecen bendiciones con agua sagrada a cambio de un donativo; esto es opcional, no obligatorio.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: xi-an-small-wild-goose-pagoda
-srcHash: 'f13e475af5ef'
+srcHash: '3a96179e61c9'
 title: 'Pagoda de la Pequeña Oca Salvaje: guía de viaje de Xi''an (4.6★)'
 description: En el distrito de Beilin de Xi'an, en el 72 Youyi West Road, se alza la Pagoda de la Pequeña Oca Salvaje, a unos 15 minutos a pie de la estación de metro de Nanshaomen. Tiene una valoración de 4.6★ (579 reseñas). Le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
-quickAnswer: En el distrito de Beilin de Xi'an, en el 72 Youyi West Road, se alza la Pagoda de la Pequeña Oca Salvaje, a unos 15 minutos a pie de la estación de metro de Nanshaomen. Esta torre de ladrillo se levantó a comienzos del siglo VIII, durante la dinastía Tang, y comparte recinto con el Museo de Xi'an. Suele recibir muchos menos visitantes que su hermana mayor, la pagoda homónima. Reserve entre 1.5 y 2 horas para la visita y lleve el pasaporte, porque se lo pedirán en la entrada. Antes de ir, compruebe los horarios vigentes y el sistema de reservas en los canales oficiales.
+quickAnswer: En el distrito de Beilin de Xi'an, en el 72 Youyi West Road, se alza la Pagoda de la Pequeña Oca Salvaje, a unos 15 minutos a pie de la estación de metro de Nanshaomen. Esta torre de ladrillo se levantó a comienzos del siglo VIII, durante la dinastía Tang, y comparte recinto con el Museo de Xi'an. Suele recibir muchos menos visitantes que su hermana mayor, la pagoda homónima. Reserve entre 1.5 y 2 horas para la visita y lleve el pasaporte, porque se lo pedirán en la entrada. Evite los martes, día en que el Museo de Xi'an cierra salvo que sea festivo nacional, y consulte los horarios y el sistema de reservas en los canales oficiales.
 faq:
   - q: ¿Cómo se llega en metro a la Pagoda de la Pequeña Oca Salvaje?
     a: La estación más próxima es Nanshaomen, en las líneas 2 y 5. Desde allí hay que caminar unos 15 minutos por Youyi Road, primero hacia el oeste y luego hacia el sur, hasta la entrada del 72 Youyi West Road.
   - q: ¿Hace falta reservar con antelación?
-    a: Por lo general, sí. Para entrar se necesita una reserva nominativa asociada a un documento de identidad, que se tramita en la cuenta oficial de WeChat del Museo de Xi'an o en su sitio web. Los visitantes extranjeros reservan con el número de pasaporte y deben mostrar el documento en la puerta.
+    a: Por lo general, sí. Para entrar se necesita una reserva nominativa asociada a un documento de identidad, que se tramita en la cuenta oficial de WeChat del Museo de Xi'an o en su sitio web. Los visitantes extranjeros reservan con el número de pasaporte y recogen la entrada en la taquilla atendida por personal mostrando el pasaporte.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1.5 y 2 horas para pasear por el recinto, ver el pabellón de la campana y recorrer el Museo de Xi'an. Si la subida a la pagoda está abierta, necesitará algo más.
   - q: ¿Es la misma que la Pagoda de la Gran Oca Salvaje?
@@ -30,14 +30,14 @@ La pagoda no es más que una parte de un conjunto mayor. El recorrido incluye lo
 
 - **La pagoda.** Es de planta cuadrada y tiene múltiples aleros, una forma más antigua que la de los pisos escalonados de la Pagoda de la Gran Oca Salvaje. Sus caras están surcadas por largas grietas verticales. Según una leyenda local, los terremotos la partieron en dos y más tarde volvieron a cerrarla.
 - **La campana del templo.** En un pabellón propio cuelga una gran campana de hierro de la dinastía Jin. Su repique al amanecer era una de las tradicionales «Ocho Vistas de Guanzhong» (雁塔晨钟).
-- **El Museo de Xi'an.** Se encuentra en el extremo sur del recinto y recorre la historia de la ciudad desde la prehistoria hasta la dinastía Qing. Destacan sus colecciones de cerámica Tang y de escultura budista.
+- **El Museo de Xi'an.** Se encuentra en el extremo sur del recinto y recorre la historia de la ciudad desde la prehistoria hasta la dinastía Qing. Destacan sus colecciones de cerámica Tang y de escultura budista. Las salas del sótano de la exposición permanente se cerraron el 4 de noviembre de 2026 por obras en el sistema contra incendios durante unos dos meses, y el 25 de diciembre el museo publicó otro aviso de cierre de esas salas, así que compruebe si han reabierto.
 - **El parque.** Abundan los cipreses centenarios, las estelas de piedra y los caminos empedrados. Gracias a todo ello, el lugar tiene más de jardín que de cola de taquilla.
 
 La estrecha escalera interior de la pagoda se ha abierto y cerrado al público varias veces a lo largo de los años. Cuando está abierta, la subida se paga aparte de la entrada al recinto, y el precio aparece indicado en la base de la torre.
 
 ## Reservas y normas de comportamiento en el templo
 
-Para entrar se necesita una reserva vinculada a un documento de identidad. Los visitantes extranjeros reservan con el número de pasaporte en la cuenta oficial de WeChat del Museo de Xi'an o en su sitio web, y el personal lo comprueba en la puerta. En los periodos festivos las plazas se agotan, así que conviene reservar con un día de antelación.
+Para entrar se necesita una reserva vinculada a un documento de identidad. Los visitantes extranjeros reservan con el número de pasaporte en la cuenta oficial de WeChat del Museo de Xi'an o en su sitio web y después recogen la entrada en la taquilla atendida por personal mostrando el pasaporte. En los periodos festivos las plazas se agotan, así que conviene reservar con un día de antelación.
 
 - **Pagos:** dentro casi todo se paga con WeChat Pay o Alipay. Vincule una tarjeta extranjera a alguna de estas aplicaciones antes de llegar.
 - **Equipaje:** en la entrada hay un control de seguridad. Deje las maletas grandes en el hotel.
@@ -54,4 +54,4 @@ La pagoda queda justo al sur de la muralla Ming, de modo que encaja bien en un m
 - **Museo del Bosque de Estelas (Beilin):** se encuentra dentro de la muralla, cerca de la Puerta Sur, y conserva caligrafía Tang grabada en piedra.
 - **Pagoda de la Gran Oca Salvaje:** queda unos 3 km al sureste. Si la visita después de esta, podrá comparar en un solo día los dos estilos de pagoda Tang.
 
-Los horarios cambian a lo largo del año y en torno a los días festivos. Antes de salir, consulte en el sitio oficial del museo el calendario de este mes.
+De mediados de noviembre a mediados de marzo abre de 9:00 a 17:30, con último acceso a las 16:30; el resto del año el horario es distinto. El Museo de Xi'an cierra los martes, salvo los festivos nacionales. Consulte el sitio oficial antes de salir.

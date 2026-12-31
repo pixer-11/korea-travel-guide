@@ -40,7 +40,7 @@ faq:
   - q: Is Sheung Yiu Folk Museum on Lantau Island?
     a: No. It's in Sai Kung Country Park in the New Territories. If you specifically want Lantau, look at Tai O fishing village or the Big Buddha instead.
   - q: How do I get to Sheung Yiu Folk Museum?
-    a: Take a bus or taxi to Sai Kung town, then a minibus to Pak Tam Chung. From there it's a flat, roughly 20-minute walk along a paved path to the museum entrance.
+    a: From Sai Kung town, take KMB bus 94 (or 96R on Sundays and public holidays) or green minibus 7 or 9 to the Sheung Yiu stop. Cross the bridge and follow the Pak Tam Chung Nature Trail for about 15 minutes.
   - q: How much does it cost and how long should I spend there?
     a: Entry is free. Most visitors spend 30 to 45 minutes walking through the restored village buildings and reading the exhibits.
   - q: What days is it open?
@@ -56,15 +56,15 @@ Sheung Yiu Folk Museum is in Sai Kung Country Park, in the New Territories, near
 
 ## What you're actually looking at
 
-The museum occupies a walled Hakka village built in the late 1800s by the Wong clan, who worked the land here and fired bricks at a small kiln nearby. The Antiquities and Monuments Office restored it in the 1980s, keeping the original granite-block walls, the gated entrance, and the internal courtyard layout intact.
+The museum occupies a walled Hakka village built in the late 1800s by the Wong clan, who worked the land here and prospered from a lime kiln nearby. The Antiquities and Monuments Office restored it in the 1980s, keeping the original granite-block walls, the gated entrance, and the row of houses with its drying terrace intact.
 
 Inside the low, tile-roofed buildings you'll find the rooms laid out as a working household would have used them: a kitchen with a wood-fired stove, a bedroom with simple wooden furniture, and storage areas holding actual farming implements like ploughs, sieves, and grain baskets. Everything is labelled in English and Chinese, and the whole site is compact enough to see properly in under an hour.
 
 ## Getting there
 
-The museum sits inside Sai Kung Country Park, on the Pak Tam Chung Nature Trail, a short bus ride from Sai Kung town. Most visitors combine it with a walk from Pak Tam Chung, where minibuses from Sai Kung town (routes running from the Sai Kung bus terminus) drop off near the park entrance.
+The museum sits inside Sai Kung Country Park, on the Pak Tam Chung Nature Trail, a short bus ride from Sai Kung town. Take KMB bus 94 (or 96R on Sundays and public holidays) or green minibus 7 or 9 and get off at the Sheung Yiu stop.
 
-From Pak Tam Chung it's a flat, easy walk of about 20 minutes along a paved path to reach the museum. There's no MTR station nearby; the practical route from Hong Kong Island or Kowloon is bus or taxi to Sai Kung town, then minibus onward.
+From there, cross the bridge and follow the Pak Tam Chung Nature Trail for about 15 minutes to reach the museum. There's no MTR station nearby; the practical route from Hong Kong Island or Kowloon is bus or taxi to Sai Kung town, then KMB bus 94 or a green minibus onward.
 
 ## When to go
 
@@ -74,9 +74,9 @@ Weekends bring more foot traffic since the surrounding country park is a popular
 
 ## Reading the village like a local would
 
-There's no admission fee and no ticket booth to navigate, so the main skill here is pacing yourself. Walk the rooms in order rather than doubling back; the layout follows a logical progression from communal courtyard to private living quarters to storage and work areas.
+There's no admission fee and no ticket booth to navigate, so the main skill here is pacing yourself. Walk the rooms in order rather than doubling back; the layout follows a logical progression from the drying terrace to private living quarters to storage and work areas.
 
-- Look for the kiln remains near the entrance, easy to miss if you head straight for the main buildings
+- Look for the restored lime kiln, easy to miss if you head straight for the main buildings
 - Read the tool labels before guessing what each implement did; several look similar but served different farming stages
 - Keep voices low inside the smaller rooms, since acoustics carry in the stone-walled spaces
 - Bring water and sun protection if you're walking in from Pak Tam Chung, as the path has little shade

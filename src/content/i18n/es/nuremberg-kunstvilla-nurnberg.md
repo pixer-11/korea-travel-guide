@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nuremberg-kunstvilla-nurnberg
-srcHash: '3a094bb9e6c0'
+srcHash: 'f38418d11831'
 title: 'Kunstvilla Nürnberg: guía de viaje de Núremberg (4.5★)'
 description: Justo al este de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, el pequeño museo Kunstvilla Nürnberg reúne arte regional desde 1900 hasta hoy y organiza actividades y talleres. Con una valoración de 4.5★ (221 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Justo al este de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, se encuentra Kunstvilla Nürnberg, un pequeño museo dedicado al arte regional desde 1900 hasta nuestros días que también organiza actividades y talleres. Conviene reservar entre 1 y 1,5 horas para la visita. Cierra los lunes y los miércoles amplía su horario hasta las 8pm. Entre semana, la franja más tranquila suele ser de 6pm a 7pm, algo que solo puede aprovecharse el miércoles gracias a ese cierre más tardío.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Kunstvilla Nürnberg?
     a: Entre semana, la franja de menor afluencia suele ser de 6pm a 7pm. Como el resto de los días el museo cierra a las 6pm, solo puede aprovecharse el miércoles, cuando permanece abierto hasta las 8pm. Los fines de semana suele haber bastante público durante todo el horario de apertura, de 11am a 6pm.
   - q: ¿Abre Kunstvilla Nürnberg los lunes?
-    a: No. Según el horario vigente, el museo cierra los lunes. De martes a domingo abre de 11am a 6pm, salvo los miércoles, en que cierra a las 8pm. Antes de ir, consulte la web oficial, ya que los horarios pueden variar en días festivos.
+    a: No. El museo cierra los lunes. De martes a domingo abre de 11am a 6pm, salvo los miércoles, en que cierra a las 8pm. También cierra algunos festivos y durante los cambios de exposición, así que consulte la web oficial antes de ir.
   - q: ¿Cómo se llega a Kunstvilla en transporte público?
     a: Tome la línea U2 o la U3 hasta la estación Wöhrder Wiese, a una parada de la Nürnberg Hauptbahnhof, y camine unos cinco minutos hasta Blumenstraße 17. También puede llegar a pie desde la estación central en unos 10 minutos, o desde la zona este del casco antiguo.
   - q: ¿Cuánto tiempo conviene dedicar a Kunstvilla?

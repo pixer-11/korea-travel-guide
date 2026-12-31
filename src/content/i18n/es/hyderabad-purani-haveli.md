@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hyderabad-purani-haveli
-srcHash: '3cc2574dd058'
+srcHash: '745d578f6b89'
 title: 'Purani Haveli: guía de viaje de Hyderabad (4.4★)'
 description: 'A un kilómetro de Charminar, junto a Pathar Gatti, se alza Purani Haveli, un palacio de estilo europeo del siglo XIX situado en la Ciudad Vieja de Hyderabad. Valoración de 4.4★ (662 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la Ciudad Vieja de Hyderabad, cerca de Pathar Gatti y a un kilómetro de Charminar, se encuentra Purani Haveli, un palacio de estilo europeo del siglo XIX. Hoy alberga el Museo del Nizam (Nizam's Museum), donde se exponen los regalos que recibió el último nizam con motivo de su jubileo, además de un armario de madera célebre por su enorme longitud. Abre de lunes a jueves y los sábados, de 10am a 5pm. Como permanece cerrado los viernes y los domingos, conviene organizar la visita teniendo en cuenta esos dos días.
+quickAnswer: En la Ciudad Vieja de Hyderabad, cerca de Pathar Gatti y a un kilómetro de Charminar, se encuentra Purani Haveli, un palacio de estilo europeo del siglo XIX. Hoy alberga el Museo del Nizam (Nizam's Museum), donde se exponen los regalos que recibió el último nizam con motivo de su jubileo, además de un armario de madera célebre por su enorme longitud. Abre de 10am a 5pm y cierra los viernes. Las fuentes publicadas no coinciden sobre el domingo, así que conviene planear la visita para un día laborable que no sea viernes, o para el sábado.
 faq:
   - q: ¿Qué días cierra Purani Haveli?
-    a: Los viernes y los domingos permanece cerrado. De lunes a jueves y los sábados abre de 10am a 5pm.
+    a: 'Los viernes permanece cerrado. Las fuentes publicadas no coinciden sobre el domingo: un artículo de prensa de enero de 2025 dice que abre todos los días excepto los viernes, mientras que otras fuentes dan el domingo como día de cierre. De lunes a jueves y los sábados abre de 10am a 5pm.'
   - q: ¿Cuánto tiempo conviene dedicar a Purani Haveli?
     a: Para recorrer el Museo del Nizam bastan entre 45 minutos y una hora. Si además quiere pasear por los terrenos del palacio, reserve algo más de tiempo.
   - q: ¿Cómo se llega a Purani Haveli desde Charminar?
@@ -32,7 +32,7 @@ Una parte del conjunto acoge hoy un colegio, de modo que en periodo lectivo es h
 
 ## Dentro del Museo del Nizam
 
-Se trata de un museo pequeño y muy concreto. Casi toda la colección procede del Jubileo de Plata que celebró en 1936 Mir Osman Ali Khan, séptimo y último nizam. Tanto dignatarios como ciudadanos de a pie le enviaron regalos, y buena parte de ellos se exhibe aquí.
+Se trata de un museo pequeño y muy concreto. Casi toda la colección procede del Jubileo de Plata que celebró en 1937 Mir Osman Ali Khan, séptimo y último nizam. Tanto dignatarios como ciudadanos de a pie le enviaron regalos, y buena parte de ellos se exhibe aquí.
 
 No deje de fijarse en estas piezas:
 
@@ -45,7 +45,7 @@ Es precisamente este armario lo que atrae a muchos visitantes. Basta con situars
 
 ## Cómo entrar sin perderse
 
-Los días de apertura suelen pillar desprevenido al visitante. El museo abre los lunes, martes, miércoles, jueves y sábados, de 10am a 5pm, y **cierra los viernes y los domingos**. Como otros monumentos de la Ciudad Vieja tampoco abren los viernes, compruebe los horarios de cada uno si piensa dedicar una jornada entera al barrio.
+Los días de apertura suelen pillar desprevenido al visitante. El museo abre de lunes a jueves y los sábados, de 10am a 5pm. **Cierra los viernes**, y las fuentes publicadas no coinciden sobre el domingo. Como otros monumentos de la Ciudad Vieja tampoco abren los viernes, compruebe los horarios de cada uno si piensa dedicar una jornada entera al barrio.
 
 Las entradas se venden en la taquilla situada junto a la entrada, donde también figuran el precio vigente y las normas sobre fotografía. Pregunte antes de sacar el móvil: en los museos de este tipo es frecuente que se limite el uso de cámaras en las salas.
 

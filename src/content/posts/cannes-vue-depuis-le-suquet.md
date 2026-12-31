@@ -50,7 +50,7 @@ faq:
     a: The Vieux Port and its harborfront restaurants are a short walk downhill, and the Marché Forville food market and the Palais des Festivals are both within about 15 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-01'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Cannes_from_Suquet_Tower_03.jpg/3840px-Cannes_from_Suquet_Tower_03.jpg
@@ -72,7 +72,7 @@ You get the geography of Cannes in one glance: how compact it is, how the hills 
 
 Le Suquet is Cannes' original medieval settlement, sitting on the hill just west of the Vieux Port. From the Palais des Festivals or the train station (Cannes SNCF, on the main coastal line), it's a 10–15 minute walk: follow Rue Félix Faure along the port, then cut up Rue Saint-Antoine or Rue du Suquet, both lined with narrow stone houses, shuttered restaurants opening for dinner, and steep steps that do the climbing for you.
 
-There's no funicular or lift. This is a walk-up hill, cobbled and occasionally steep, so flat sandals are fine but flip-flops are not ideal. At the top, you land in Place de la Castre, next to the 11th-century Tour du Suquet and the Musée de La Castre, which occupies a former Lérins monastery and Provençal lords' fortress.
+There's no funicular or lift. This is a walk-up hill, cobbled and occasionally steep, so flat sandals are fine but flip-flops are not ideal. At the top, you land in Place de la Castre, next to the 11th-century Tour du Suquet and the Musée de La Castre, renamed the Musée des explorations du monde in 2021, which occupies a former Lérins monastery and Provençal lords' fortress.
 
 ## What you're actually looking at
 

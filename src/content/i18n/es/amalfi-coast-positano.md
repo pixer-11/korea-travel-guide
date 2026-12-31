@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: amalfi-coast-positano
-srcHash: '464c7471c11c'
+srcHash: '7de763cd4938'
 title: 'Positano: Guía de viaje de la Costa Amalfitana'
 description: Positano se disfruta mejor con una estancia de 1 a 2 noches o como excursión de un día bien planificada desde Sorrento o Amalfi, llegando en autobús SITA o en ferry en lugar de coche.
 quickAnswer: 'Positano se disfruta mejor con una estancia de 1 a 2 noches o como excursión de un día bien planificada desde Sorrento o Amalfi, llegando en autobús SITA o en ferry en lugar de coche. Dedica tu tiempo a bajar (no subir) por Via dei Mulini hasta Spiaggia Grande, come junto al mar en la terraza de un beach club, y ve en mayo, junio o finales de septiembre para evitar la avalancha de agosto. Reserva al menos un día completo: la ciudad premia el paseo tranquilo más que una visita de lista de tareas.'
@@ -26,7 +26,7 @@ El ensayo de John Steinbeck de 1953 para Harper's Bazaar, escrito tras una estan
 
 ## Cómo llegar
 
-Positano no tiene estación de tren; las paradas ferroviarias más cercanas son Nápoles o Salerno, desde donde la mayoría de los visitantes continúan por carretera o mar. El acceso clásico es el autobús SITA Sud por la carretera costera SS163 Amalfitana, que conecta Positano con Sorrento, Amalfi y Salerno; compra los billetes antes de subir en un tabacchi o bar, ya que no se venden a bordo.
+Positano no tiene estación de tren; la estación de tren más cercana está en Sorrento, en la línea que viene de Nápoles; muchos visitantes también pasan por Nápoles o Salerno y continúan por carretera o mar. El acceso clásico es el autobús SITA Sud por la carretera costera SS163 Amalfitana, que conecta Positano con Sorrento, Amalfi y Salerno; compra los billetes antes de subir en un tabacchi o bar, ya que no se venden a bordo.
 
 Entre aproximadamente abril y octubre, ferries e hidrofoils circulan desde Sorrento, Amalfi, Salerno, Nápoles y Capri directamente hasta el pequeño puerto de Positano, a menudo más rápidos y mucho más panorámicos que el autobús, aunque el mal tiempo puede cancelar las travesías. Conducir es posible pero no se recomienda: el aparcamiento es escaso y caro, y la carretera costera es estrecha, con curvas cerradas y mucho tráfico en verano.
 
@@ -34,7 +34,7 @@ Si conduces, prepárate para dejar el coche en un garaje de pago cerca de la par
 
 ## Qué ver y comer
 
-Positano tiene dos "calles" principales, en realidad ambas escaleras: Via Cristoforo Colombo y Via dei Mulini, que serpentean entre boutiques, tiendas de cerámica y los comercios de lino y sandalias por los que la ciudad es conocida. Llevan hasta Spiaggia Grande, la playa principal, bordeada de cafés y beach clubs que alquilan tumbonas y sombrillas. Desde el puerto, botes y cortos paseos a pie llevan a Spiaggia di Fornillo, una playa más tranquila justo al oeste, y los senderos continúan hacia el espectacular Fiordo di Furore.
+Positano tiene dos "calles" principales, en realidad ambas escaleras: Via Cristoforo Colombo y Via dei Mulini, que serpentean entre boutiques, tiendas de cerámica y los comercios de lino y sandalias por los que la ciudad es conocida. Llevan hasta Spiaggia Grande, la playa principal, bordeada de cafés y beach clubs que alquilan tumbonas y sombrillas. Desde el puerto, botes y cortos paseos a pie llevan a Spiaggia di Fornillo, una playa más tranquila justo al oeste. El espectacular Fiordo di Furore queda en la dirección contraria, hacia el este por la costa, en la localidad de Furore.
 
 Justo en Spiaggia Grande, la Iglesia de Santa Maria Assunta merece diez minutos por su cúpula de azulejos de maiolica y el icono que alberga en su interior. En cuanto a comida, busca los scialatielli ai frutti di mare (una pasta gruesa cortada a mano con marisco), anchoas frescas y todo lo relacionado con el limón: granita, cáscara confitada de sfusato amalfitano y delimoncello.
 

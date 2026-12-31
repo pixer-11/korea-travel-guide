@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: miami-bayside-marketplace
-srcHash: '4cf6cebcd6ee'
+srcHash: 'e59c3a98e77d'
 title: 'Bayside Marketplace: guía de viaje de Miami (4,5★)'
 description: 'Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, justo entre Bayfront Park y el Kaseya Center. 4,5★ (81.203 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, justo entre Bayfront Park y el Kaseya Center. Es un lugar muy visitado, nada escondido, así que conviene ir un día laborable a primera hora, justo después de la apertura a las 10 de la mañana, si se quiere tener los muelles y los paseos para uno solo. Calcule una hora para recorrerlo con calma, o dos o tres si añade un paseo en barco o una comida frente al agua.
 faq:
   - q: ¿Dónde está exactamente Bayside Marketplace?
-    a: Se encuentra en el 401 de Biscayne Blvd, en el centro de Miami, junto a la bahía de Biscayne, justo enfrente de Bayfront Park y a poca distancia a pie del recinto Kaseya Center.
+    a: Se encuentra en el 401 de Biscayne Blvd, en el centro de Miami, junto a la bahía de Biscayne, al lado de Bayfront Park y a poca distancia a pie del recinto Kaseya Center.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los días laborables, justo a la apertura de las 10 de la mañana, suelen ser los más tranquilos. Los fines de semana el ambiente se mantiene animado desde la 1 de la tarde hasta el cierre, así que si va un sábado o domingo, lo mejor es acudir por la mañana, antes de la 1.
   - q: ¿Cómo se llega a Bayside sin coche?
@@ -39,9 +39,9 @@ Para disfrutar de los muelles y los paseos sin agobios de gente, lo mejor es lle
 
 ## Cómo llegar y moverse por la zona
 
-Bayside está en el 401 de Biscayne Blvd, justo enfrente de Bayfront Park y a poca distancia a pie del Kaseya Center, donde juega el Miami Heat. El Metromover, el sistema automático y gratuito de transporte de Miami, tiene paradas a poca distancia a pie en las estaciones Freedom Tower o College/Bayside, la forma más sencilla de llegar si se aloja en el centro y no dispone de coche.
+Bayside está en el 401 de Biscayne Blvd, al lado de Bayfront Park y a poca distancia a pie del Kaseya Center, donde juega el Miami Heat. El Metromover, el sistema automático y gratuito de transporte de Miami, tiene paradas a poca distancia a pie en las estaciones Freedom Tower o College/Bayside, la forma más sencilla de llegar si se aloja en el centro y no dispone de coche.
 
-Hay aparcamiento tanto en el propio recinto como en garajes cercanos, aunque se llena rápido los días de crucero, ya que varias terminales del Puerto de Miami están a corta distancia en coche, hacia el norte, y muchos pasajeros de crucero pasan por Bayside antes o después de zarpar.
+Hay aparcamiento tanto en el propio recinto como en garajes cercanos, aunque se llena rápido los días de crucero, ya que varias terminales del Puerto de Miami están a corta distancia en coche, en Dodge Island, y muchos pasajeros de crucero pasan por Bayside antes o después de zarpar.
 
 ## Cómo reservar un paseo en barco sin dejarse presionar
 

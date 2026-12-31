@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-place-royale
-srcHash: '61cf55abdfe1'
+srcHash: '3993401dbf59'
 title: 'Place Royale: guía de viaje de la ciudad de Quebec (4.7★)'
 description: En la Ciudad Baja (Basse-Ville) del Viejo Quebec, sobre el terreno donde Samuel de Champlain fundó la ciudad en 1608, se encuentra Place Royale, una pequeña plaza empedrada. Con una valoración de 4.7★ (2,756 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y varios consejos.
 quickAnswer: Place Royale es una pequeña plaza empedrada de la Ciudad Baja (Basse-Ville) del Viejo Quebec. Ocupa el terreno donde Samuel de Champlain fundó la ciudad en 1608. Permanece abierta a todas horas, y los fines de semana los momentos más tranquilos son de 7am–8am y de 10pm–11pm. Conviene evitar la franja de 11am–8pm del fin de semana, cuando se llena de gente.
@@ -28,7 +28,7 @@ Todo el Viejo Quebec forma parte del Patrimonio de la Humanidad de la UNESCO des
 
 ## Una iglesia que debe su nombre a dos victorias
 
-Esa iglesia es Notre-Dame-des-Victoires. Su construcción comenzó en 1688 y suele considerarse la iglesia de piedra más antigua de Norteamérica. Se levanta en el mismo solar que ocupaba la Habitation de Champlain.
+Esa iglesia es Notre-Dame-des-Victoires. Su construcción comenzó en 1687 y suele considerarse la iglesia de piedra más antigua de Norteamérica. Se levanta en el mismo solar que ocupaba la Habitation de Champlain.
 
 Su nombre resume sus primeros años de historia. En un principio se consagró como Notre-Dame-de-la-Victoire, después de que la ciudad resistiera en 1690 el ataque de la flota inglesa al mando de William Phips. En 1711, una segunda flota inglesa, dirigida por el almirante Walker, naufragó en el San Lorenzo a causa de una tormenta antes de poder atacar. A partir de entonces, el nombre pasó al plural.
 

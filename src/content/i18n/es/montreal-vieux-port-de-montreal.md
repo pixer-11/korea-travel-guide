@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-vieux-port-de-montreal
-srcHash: 'e07ce9f7042c'
+srcHash: '3b84513ebcdb'
 title: 'Vieux-Port de Montréal: guía de viaje de Montreal (4.7★)'
 description: 'El Vieux-Port de Montréal es la franja ribereña que bordea la Rue de la Commune, en el Viejo Montreal: unos 2 km de muelles, paseos y atracciones a orillas del San Lorenzo. 4.7★ (53,500 reseñas). Opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Vieux-Port de Montréal es la franja ribereña que bordea la Rue de la Commune, en el Viejo Montreal: unos 2 km de muelles, paseos y atracciones a orillas del San Lorenzo. La franja más tranquila es la de 7am–9am, todos los días, y entre semana también la de 10pm–11pm. Conviene evitar los fines de semana de 12pm–10pm, cuando hay más gente. Para llegar, tome la Línea Naranja hasta Champ-de-Mars o Place-d''Armes y baje a pie hasta el agua.'
@@ -32,7 +32,7 @@ La forma más sencilla de conocer todo el puerto es recorrerlo de un tirón. Emp
 - **Playa de la Torre del Reloj:** una playa urbana frente al agua, con arena y sombrillas. Está pensada para descansar, no para bañarse.
 - **Quai Jacques-Cartier:** el muelle más concurrido. Aquí se encuentran los puestos de comida y zarpan las lanzaderas fluviales de temporada hacia el Parc Jean-Drapeau y Longueuil.
 - **La Grande Roue de Montréal:** la gran noria junto al agua, con cabinas cerradas.
-- **Centro de Ciencias de Montreal:** ocupa el Quai King-Edward y cuenta con exposiciones interactivas y una pantalla IMAX. Es una buena alternativa para los días de lluvia.
+- **Centro de Ciencias de Montreal:** ocupa el Quai King-Edward y cuenta con exposiciones interactivas y una pantalla IMAX. Es una buena alternativa para los días de lluvia, pero a principios de 2027 estaba cerrado por un conflicto laboral, así que consulte antes su web.
 - **Silo n.º 5 y canal de Lachine:** en el extremo occidental, el enorme silo de grano de hormigón señala el inicio del camino del canal.
 
 Recorrer el puerto entero a paso tranquilo lleva unos 45 minutos. Si piensa detenerse en las atracciones, reserve media jornada.

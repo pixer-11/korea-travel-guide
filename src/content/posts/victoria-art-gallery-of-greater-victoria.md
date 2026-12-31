@@ -66,6 +66,7 @@ faq:
     a: Craigdarroch Castle is a few minutes' walk away. The public grounds of Government House on Rockland Avenue are also close, so the three make an easy half-day loop.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A Victorian house, then a modern gallery behind it
@@ -109,7 +110,7 @@ Several BC Transit routes run along Fort Street. Get off near Moss and walk a bl
 
 Two neighbours make a natural half-day loop:
 
-- **Craigdarroch Castle**, the 1890s mansion a few minutes' walk away on Joan Crescent
+- **Craigdarroch Castle**, the mansion built between 1887 and 1890, a few minutes' walk away on Joan Crescent
 - **Government House gardens** on Rockland Avenue, south of the gallery, with free public grounds
 
 ## Getting the most from a small gallery

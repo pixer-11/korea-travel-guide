@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guilin-elephant-trunk-hill
-srcHash: 'c65ff91e1e6b'
+srcHash: 'ae915244be8c'
 title: 'Colina de la Trompa de Elefante: Guía de Viaje a Guilin (4,3★)'
 description: 'La Colina de la Trompa de Elefante se encuentra en el centro de Guilin, en el punto donde confluyen el río Li y el río Taohua (Flor de Melocotón), a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. 4,3★ (401 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: En el centro de Guilin, justo donde el río Taohua (Flor de Melocotón) desemboca en el río Li, se levanta la Colina de la Trompa de Elefante, a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. Se trata de la colina caliza con el arco natural que recuerda a un elefante hundiendo la trompa en el agua, y que mejor se fotografía a primera hora de la mañana o al final de la tarde, cuando la luz incide de lado sobre la roca. Calcule entre 45 minutos y una hora para la visita, menos si prescinde del ascenso hasta la cima.
@@ -24,7 +24,7 @@ Los lugareños lo llaman Cueva de la Luna en el Agua, porque se dice que, bajo l
 
 ## Su lugar en la ciudad
 
-La Colina de la Trompa de Elefante se encuentra en el distrito de Xiangshan, en el punto donde el río Taohua desemboca en el río Li, lo bastante cerca del centro de Guilin como para funcionar casi como un parque urbano. Es una de las formaciones naturales más fotografiadas de Guangxi —aparece impresa en el reverso del billete de 20 yuanes—, aunque la colina en sí rara vez da sensación de masificación.
+La Colina de la Trompa de Elefante se encuentra en el distrito de Xiangshan, en el punto donde el río Taohua desemboca en el río Li, lo bastante cerca del centro de Guilin como para funcionar casi como un parque urbano. Es una de las formaciones naturales más fotografiadas de Guangxi y un símbolo de la ciudad, aunque la colina en sí rara vez da sensación de masificación.
 
 La mayoría de los visitantes llega desde hoteles del centro cercanos a la calle Zhongshan o al paseo del río Li, con un trayecto en taxi de cinco a diez minutos o una caminata más larga por el camino ribereño. La bicicleta compartida es aquí una opción real, ya que todo el recorrido transcurre por una carretera ribereña completamente llana.
 
@@ -55,4 +55,4 @@ Tanto los habitantes de la zona como los visitantes habituales prefieren la oril
 
 La Colina de la Trompa de Elefante combina de forma natural con un paseo por los senderos ribereños del río Li, y tanto la Colina Fubo como la Colina Diecai están lo bastante cerca como para sumarlas a una misma tarde de paseo junto al río, si no se opta por el crucero completo hasta Yangshuo.
 
-Como la colina se encuentra prácticamente en el centro de la ciudad, también funciona bien como punto de partida o de cierre: una visita rápida al amanecer antes de una excursión más larga a Yangshuo, o un paseo relajado después de cenar, cuando la pagoda y el arco están iluminados y la mayoría de los visitantes ya se ha marchado. Antes de ir, conviene confirmar los horarios de apertura y los precios de entrada vigentes, ya que ambos se ajustan según la temporada.
+Como la colina se encuentra prácticamente en el centro de la ciudad, también funciona bien como punto de partida o de cierre: una visita rápida al amanecer antes de una excursión más larga a Yangshuo, o un paseo relajado después de cenar, cuando la pagoda y el arco están iluminados y la mayoría de los visitantes ya se ha marchado. La entrada es gratuita. Antes de ir, conviene consultar los horarios de apertura y si hace falta reservar una franja horaria con un documento de identidad.

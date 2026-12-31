@@ -1,6 +1,6 @@
 ---
 title: 'Librairie Passages: Lyon Travel Guide (4.8★)'
-description: Librairie Passages is an independent bookshop at 11 Rue de Brest in Lyon's 2nd arrondissement, open Tuesday to Saturday, closed Sunday and Monday. 4.8★ (838 reviews). What visitors say, hours, and tips.
+description: Librairie Passages is an independent bookshop at 11 Rue de Brest in Lyon's 2nd arrondissement, open Tuesday to Saturday and closed on Sunday, with Monday hours worth checking. 4.8★ (838 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: hidden-gem
@@ -16,46 +16,33 @@ gallery: []
 place:
   id: ChIJN2E7ilXq9EcRA16dAaD1czI
   name: Librairie Passages
-  address: '11 Rue de Brest, 69002 Lyon, France'
+  address: 11 Rue de Brest, 69002 Lyon, France
   rating: 4.8
   userRatingsTotal: 838
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3635519391788785155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3635519391788785155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.7639347
   lng: 4.8333354
   phone: +33 4 72 56 34 84
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
-    - 'Thursday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
-    - 'Friday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
-    - 'Saturday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
-    - 'Sunday: Closed'
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - lyon
   - bookshop
-quickAnswer: >-
-  Librairie Passages is an independent bookshop at 11 Rue de Brest in Lyon's 2nd
-  arrondissement, open Tuesday to Saturday, closed Sunday and Monday. Go on a
-  weekday mid-morning right after the 10am opening, before lunchtime browsers
-  arrive, for the quietest wander through its stacks. Budget 30–45 minutes, more
-  if you like to dig through the shelves.
+quickAnswer: Librairie Passages is an independent bookshop at 11 Rue de Brest in Lyon's 2nd arrondissement, open Tuesday to Saturday and closed on Sunday, with Monday hours worth checking. Go mid-morning from Tuesday to Friday, right after the 10am opening, before lunchtime browsers arrive, for the quietest wander through its stacks. Budget 30–45 minutes, more if you like to dig through the shelves.
 faq:
   - q: How do I get to Librairie Passages?
     a: It's at 11 Rue de Brest in Lyon's 2nd arrondissement, about five minutes' walk from Cordeliers station on metro Line A and ten from Bellecour (Lines A and D). From Vieux Lyon it's about a 15-minute walk across the Saône.
   - q: What are the opening hours?
-    a: Tuesday to Saturday, 10am–1pm and 2–7pm, with a midday closure for lunch. It's closed all day Sunday and Monday, so plan your visit around those hours.
+    a: Published hours differ, so check with the shop. It is open Tuesday to Saturday from 10am to 7pm, by some accounts with a break from 1pm to 2pm, and it may open on Monday from 1pm to 7pm. It is closed on Sunday.
   - q: When is the quietest time to visit?
-    a: Weekday mornings shortly after the 10am opening, particularly Tuesday or Wednesday, tend to be calmest before locals stop in after work or on Saturday errands.
+    a: Mornings shortly after the 10am opening from Tuesday to Friday, particularly Tuesday or Wednesday, tend to be calmest before locals stop in after work or on Saturday errands.
   - q: How much time should I set aside?
     a: 30 to 45 minutes covers a proper browse of the main sections. Add extra time if you like digging through the secondhand and used-book shelves.
   - q: Do they carry English-language books?
     a: Not much. This is primarily a French-language independent bookshop. If your French is limited, ask staff for illustrated books, graphic novels, or photography titles.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -87,15 +74,15 @@ Don't expect much English-language stock. This is a French bookshop for French r
 
 ## When to go
 
-The shop keeps a fairly tight schedule: Tuesday through Saturday, 10am–1pm and 2–7pm, closed both Sunday and Monday. Plan around the midday break, arriving right at 1pm means a locked door until 2pm.
+Published hours differ. The shop is open Tuesday to Saturday, but accounts disagree on whether it closes for lunch from 1pm to 2pm and whether it opens on Monday afternoon. It is closed on Sunday, so check with the shop before a Monday or lunchtime visit.
 
-Because it's currently under the radar rather than a tourist stop, there's no real "rush hour" to dodge here. Still, mid-morning on a weekday, shortly after the 10am opening, tends to be the calmest window before locals swing by after work.
+Because it's currently under the radar rather than a tourist stop, there's no real "rush hour" to dodge here. Still, mid-morning from Tuesday to Friday, shortly after the 10am opening, tends to be the calmest window before locals swing by after work.
 
 Saturdays draw a few more browsers doing their weekend errands, so if you want the shop closer to yourself, a Tuesday or Wednesday morning is your best bet.
 
 ## How to visit like a local
 
-Go on a quiet weekday morning and treat it as an actual browse, not a five-minute photo stop. This isn't a place built for a quick in-and-out.
+Go on a quiet morning from Tuesday to Friday and treat it as an actual browse, not a five-minute photo stop. This isn't a place built for a quick in-and-out.
 
 - Bring a little French vocabulary. Staff recommendations and shelf tags are in French, and asking for a genre or author by name goes a long way
 - Expect to pay by card or cash; independent bookshops in France skew traditional, so don't assume mobile pay is standard

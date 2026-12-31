@@ -69,7 +69,7 @@ tags:
 quickAnswer: Bayside Marketplace is the open-air shopping and dining complex on Biscayne Bay at 401 Biscayne Blvd in downtown Miami, right between Bayfront Park and Kaseya Center. It's a well-visited spot, so aim for a weekday morning right after the 10am opening if you want the docks and walkways to yourself. Budget an hour for a browse, two or three if you're adding a boat tour or a meal on the water.
 faq:
   - q: Where exactly is Bayside Marketplace located?
-    a: It's at 401 Biscayne Blvd in downtown Miami, on Biscayne Bay directly across from Bayfront Park and a short walk from the Kaseya Center arena.
+    a: It's at 401 Biscayne Blvd in downtown Miami, on Biscayne Bay next to Bayfront Park and a short walk from the Kaseya Center arena.
   - q: What is the quietest time to visit?
     a: Weekdays right at the 10am opening tend to be calmest; weekends stay busy from 1pm through closing, so mornings before 1pm are the better bet if you're there on a Saturday or Sunday.
   - q: How do I get to Bayside without a car?
@@ -80,7 +80,7 @@ faq:
     a: An hour covers a browse through the shops. Allow two or three hours in total if you're combining it with a boat tour, a meal on the water or a walk through adjacent Bayfront Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 Bayside Marketplace sits on the edge of Biscayne Bay, a two-story, open-air complex of roughly 150 stores and restaurants strung along a marina where charter boats and jet-ski outfits load passengers a few steps from the shops. It's less a mall than a waterfront promenade with a roof over the retail part. You can walk in from Biscayne Boulevard or straight off the water if you've come by boat.
 
@@ -103,9 +103,9 @@ If you want the docks and walkways without shoulder-to-shoulder foot traffic, ar
 
 ## Getting there and getting around
 
-Bayside sits at 401 Biscayne Blvd, directly across from Bayfront Park and a short walk from Kaseya Center, where the Miami Heat play. The Metromover, Miami's free automated people mover, stops within walking distance at Freedom Tower or College/Bayside stations, which is the easiest way in if you're staying downtown without a car.
+Bayside sits at 401 Biscayne Blvd, next to Bayfront Park and a short walk from Kaseya Center, where the Miami Heat play. The Metromover, Miami's free automated people mover, stops within walking distance at Freedom Tower or College/Bayside stations, which is the easiest way in if you're staying downtown without a car.
 
-Parking is available on-site and in nearby garages, though it fills fast on cruise-ship days, since several Port of Miami terminals are a short drive north and many cruise passengers detour through Bayside before or after sailing.
+Parking is available on-site and in nearby garages, though it fills fast on cruise-ship days, since several Port of Miami terminals are a short drive away on Dodge Island and many cruise passengers detour through Bayside before or after sailing.
 
 ## Booking a boat tour without the hard sell
 

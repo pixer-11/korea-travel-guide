@@ -56,31 +56,18 @@ quickAnswer: >-
   closed), and know that it opens 10am to 6pm.
 faq:
   - q: What days is the Macao Grand Prix Museum open?
-    a: >-
-      It opens 10am to 6pm on Monday, Wednesday, Thursday, Friday, Saturday and
-      Sunday. It is closed on Tuesdays.
+    a: It opens 10am to 6pm on Monday, Wednesday, Thursday, Friday, Saturday and Sunday. It is closed on Tuesdays.
   - q: How do I get to the Macao Grand Prix Museum from the ferry terminal?
-    a: >-
-      It's about a 15-minute walk south from the Outer Harbour Ferry Terminal,
-      past Fisherman's Wharf, to Rua de Luís Gonzaga Gomes in NAPE. By taxi,
-      show the driver the Chinese name, 澳門大賽車博物館.
+    a: It's about a 15-minute walk south-west from the Outer Harbour Ferry Terminal to Rua de Luís Gonzaga Gomes in NAPE. By taxi, show the driver the Chinese name, 澳門大賽車博物館.
   - q: How long should I spend at the museum?
-    a: >-
-      Allow 1.5 to 2 hours to see the cars, motorbikes and memorabilia and try
-      the race simulator. Racing fans often stay longer, so try to arrive by
-      4pm.
+    a: Allow 1.5 to 2 hours to see the cars, motorbikes and memorabilia and try the race simulator. Racing fans often stay longer, so try to arrive by 4pm.
   - q: Can I try the race simulator?
-    a: >-
-      Yes, the museum has a race simulator. Session arrangements and any age or
-      height limits can change, so ask at the front desk when you arrive.
+    a: Yes, the museum has a race simulator. Session arrangements and any age or height limits can change, so ask at the front desk when you arrive.
   - q: Is it worth visiting during Grand Prix week in November?
-    a: >-
-      It's the most atmospheric time, because the real race runs on the Guia
-      Circuit a few streets away. Road closures make getting around harder,
-      though, so check the official road-closure notices before you go.
+    a: It's the most atmospheric time, because the real race runs on the Guia Circuit a few streets away. Road closures make getting around harder, though, so check the official road-closure notices before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2027-01-01'
 ---
 
 ## Where the street circuit keeps its archive
@@ -93,7 +80,7 @@ It stands on the NAPE reclaimed land, on Rua de Luís Gonzaga Gomes. You're only
 
 The museum reopened in 2021 after a large expansion. It now fills several floors where it used to be squeezed into one basement hall. Most of the space goes to machines, set out so you can walk all the way around them:
 
-- **Single-seaters** from the Formula 3 race, which has been the Grand Prix's headline event since 1983
+- **Single-seaters**, including cars from the Formula 3 race that headlined the Grand Prix for most of the years from 1983 to 2023
 - **Motorcycles** from the Macau Motorcycle Grand Prix, run on the same walled circuit since 1967
 - **Touring and GT cars** from the support races
 - **Memorabilia**: helmets, race suits, trophies, posters and programmes going back to the early amateur years
@@ -110,7 +97,7 @@ How simulator sessions are booked, and any age or height limits, can change. Ask
 
 The museum is easy to reach on foot from most of the Macau peninsula's arrival points.
 
-- **From the Outer Harbour Ferry Terminal**: walk south through the Fisherman's Wharf area toward the NAPE grid. It takes about 15 minutes.
+- **From the Outer Harbour Ferry Terminal**: walk south-west toward the NAPE grid. It takes about 15 minutes.
 - **By taxi**: show the driver the Chinese name, 澳門大賽車博物館. The Portuguese name, Museu do Grande Prémio de Macau, also works.
 - **From Senado Square or the Lisboa area**: the walk takes 20 to 25 minutes along Avenida da Amizade, which is part of the circuit itself.
 
@@ -137,7 +124,7 @@ For tickets and current entry rules, check the posted information at the entranc
 
 NAPE is a grid of wide avenues on reclaimed land, and the museum fits easily into a half-day on foot.
 
-- **Macau Fisherman's Wharf**: the themed waterfront complex just north, toward the ferry terminal
+- **Macau Fisherman's Wharf**: the themed waterfront complex a short walk south-east
 - **Golden Lotus Square**: the bronze lotus sculpture gifted for the 1999 handover, a short walk inland
 - **Kun Iam Statue**: the bronze statue of the goddess of mercy on the waterfront, with views across to Taipa
 - **Macao Science Center**: the angled cone-shaped building designed by I. M. Pei, further along the same shoreline

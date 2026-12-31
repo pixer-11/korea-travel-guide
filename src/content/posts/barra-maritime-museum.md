@@ -39,18 +39,19 @@ tags:
   - museum
 quickAnswer: "The Maritime Museum is at 1 Largo do Pagode da Barra, on the Barra waterfront facing A-Ma Temple. It opens 10am to 6pm every day except Tuesday, when it is closed. Allow 1 to 1.5 hours, and pair it with A-Ma Temple just across the square."
 faq:
-  - q: "Where is the Maritime Museum?"
-    a: "At 1 Largo do Pagode da Barra, on the Barra waterfront opposite A-Ma Temple. Ask for A-Ma Temple (Ma Kok Miu) to get there."
-  - q: "What days is the Maritime Museum closed?"
-    a: "It closes on Tuesdays. Every other day, Monday included, it opens from 10am to 6pm."
-  - q: "How long should I spend there?"
-    a: "Most visitors take 60 to 90 minutes. Add about 30 to 45 minutes if you want to visit A-Ma Temple across the square too."
-  - q: "How do I get to the museum by public transport?"
-    a: "Take the Macau LRT to Barra Station, or any bus that stops at Barra / A-Ma Temple. From Senado Square it is about a 25 to 30 minute walk south through Lilau Square."
-  - q: "What else is nearby?"
-    a: "A-Ma Temple is directly opposite. The Moorish Barracks, Lilau Square, the Mandarin's House and Penha Hill are all within roughly 15 minutes on foot."
+  - q: Where is the Maritime Museum?
+    a: At 1 Largo do Pagode da Barra, on the Barra waterfront opposite A-Ma Temple. Ask for A-Ma Temple (Ma Kok Miu) to get there.
+  - q: What days is the Maritime Museum closed?
+    a: It closes on Tuesdays. Every other day, Monday included, it opens from 10am to 6pm.
+  - q: How long should I spend there?
+    a: Most visitors take 60 to 90 minutes. Add about 30 to 45 minutes if you want to visit A-Ma Temple across the square too.
+  - q: How do I get to the museum by public transport?
+    a: Take the Macau LRT to Barra Station, or any bus that stops at Barra / A-Ma Temple. From Senado Square it is about a 25 to 30 minute walk south through Lilau Square.
+  - q: What else is nearby?
+    a: A-Ma Temple is directly opposite. The Moorish Barracks, Lilau Square, the Mandarin's House and Penha Hill are all within roughly 15 minutes on foot. The Mandarin's House is closed on Wednesdays, except public holidays.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A white hull at the harbour mouth
 
@@ -109,7 +110,7 @@ Barra is the start of one of Macau's best walks. Several of the old city's quiet
 - **A-Ma Temple:** directly across the square, the oldest temple in the city.
 - **Moorish Barracks:** a short climb up Calçada da Barra, with yellow arcades designed for Indian police troops.
 - **Lilau Square:** a small, shaded plaza once famous for its spring water. It sits in the old Portuguese residential quarter.
-- **Mandarin's House:** the sprawling courtyard home of the reformer Zheng Guanying, just off Lilau Square.
+- **Mandarin's House:** the sprawling courtyard home of the reformer Zheng Guanying, just off Lilau Square. It is closed on Wednesdays, except public holidays.
 - **Penha Hill:** a steeper walk up to the hilltop chapel, with views over the Inner Harbour and towards the bridges.
 
 Do them in that order and the route climbs gently away from the water. It then winds back towards Senado Square by evening. The museum makes a good first stop: it gives you the backstory for everything else on the walk.

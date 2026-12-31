@@ -37,7 +37,7 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 eventVenue: Wellblechpalast at Sportforum Berlin
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Five days of ice in a February city
@@ -96,6 +96,6 @@ Arena kiosks in Germany often add a *Pfand*, a deposit, to drinks served in bott
 
 Five days of competition leave room for the city. Most international spectators choose a few sessions rather than all of them, often the free skates and free dances, where the final placings are decided.
 
-February in Berlin is good indoor weather. Museum Island in Mitte, with the Pergamon and Neues Museum among its institutions, takes a full day. The Reichstag dome and the East Side Gallery, the longest surviving section of the Berlin Wall, fit into a short gap between sessions.
+February in Berlin is good indoor weather. Museum Island in Mitte, with the Neues Museum and the Alte Nationalgalerie among its institutions, takes a full day. The Pergamonmuseum there is closed for renovation. The Reichstag dome and the East Side Gallery, the longest surviving section of the Berlin Wall, fit into a short gap between sessions.
 
 In the evenings, the city's districts each eat differently. Kreuzberg and Neukölln are known for Turkish and Middle Eastern food. Prenzlauer Berg has cafés and Mitte has the late bars. A warm döner between sessions is a very Berlin way to recover from a cold rink.

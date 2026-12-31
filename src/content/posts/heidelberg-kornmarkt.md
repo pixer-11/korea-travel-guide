@@ -76,8 +76,8 @@ The square itself is compact and cobbled, and it rises gently toward the hill. O
 The square is easy to find. It sits one short block east of the Marktplatz, the square with the Heiliggeistkirche (Church of the Holy Spirit) and the Rathaus.
 
 - **On foot:** walk the Hauptstraße to the Marktplatz, then continue east past the Rathaus. The Old Bridge (Alte Brücke) is about five minutes north.
-- **By bus:** the nearest stop is Rathaus/Bergbahn, on the Neckar side of the old town.
-- **To the castle:** the Bergbahn's Kornmarkt station is on the square's edge. The funicular climbs to the castle and continues to Molkenkur and the Königstuhl summit.
+- **By bus:** the nearest stop is Rathaus/Bergbahn, which serves the funicular's Kornmarkt station.
+- **To the castle:** the Bergbahn's Kornmarkt station is on the square's edge. The funicular climbs to the castle and continues to Molkenkur and the Königstuhl summit. From 4 October 2027 to 7 April 2028 it does not run, and a replacement bus links Kornmarkt, the castle and Molkenkur.
 - **Walking up:** the Burgweg footpath starts close by. It is a short, steep climb on cobbles to the castle gardens.
 
 Plan on 15–30 minutes for the square on its own. It makes a natural stop between the Marktplatz and the ride or walk up to the castle.

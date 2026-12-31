@@ -1,6 +1,6 @@
 ---
 title: "Otari-Wilton's Bush: Wellington Travel Guide (4.8★)"
-description: Otari-Wilton's Bush is a native-forest botanic garden at 150 Wilton Road in the Wilton suburb of Wellington. 4.8★ (1,468 reviews). What visitors say, hours, and tips.
+description: Otari-Wilton's Bush is a native-forest botanic garden at 160 Wilton Road in the Wilton suburb of Wellington. 4.8★ (1,468 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wellington"
 category: "hidden-gem"
@@ -21,7 +21,8 @@ gallery:
 place:
   id: ChIJ4XCk3MCxOG0RIKmdJGLvAA8
   name: Otari-Wilton's Bush
-  address: 150 Wilton Road, Wilton, Wellington 6012, New Zealand
+  address: 160 Wilton Road, Wilton, Wellington 6012, New Zealand
+  addressSource: https://wellingtongardens.nz/
   rating: 4.8
   userRatingsTotal: 1468
   googleMapsUrl: https://maps.google.com/?cid=1081127115369064736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -33,10 +34,10 @@ place:
 tags:
   - "wellington"
   - "hidden gem"
-quickAnswer: "Otari-Wilton's Bush is a native-forest botanic garden at 150 Wilton Road in the Wilton suburb of Wellington. It is the place to see old New Zealand forest and a collection of native plants about 10 minutes' drive from the CBD. Give it 1–2 hours, wear shoes that can handle damp tracks, and check the Wellington City Council website for current access and any track closures before you go."
+quickAnswer: Otari-Wilton's Bush is a native-forest botanic garden at 160 Wilton Road in the Wilton suburb of Wellington. It is the place to see old New Zealand forest and a collection of native plants about 10 minutes' drive from the CBD. Give it 1–2 hours, wear shoes that can handle damp tracks, and check the Wellington City Council website for current access and any track closures before you go.
 faq:
   - q: How do I get to Otari-Wilton's Bush from central Wellington?
-    a: The entrance is at 150 Wilton Road, Wilton, a short drive from the CBD with a small car park at the gate. Metlink buses stop near the entrance; check the Metlink journey planner for the current route. Walkers can arrive on the Northern Walkway.
+    a: The entrance is at 160 Wilton Road, Wilton, a short drive from the CBD with a small car park at the gate. Metlink buses stop near the entrance; check the Metlink journey planner for the current route. Walkers can arrive on the Northern Walkway.
   - q: How long should I spend there?
     a: Allow 1–2 hours for the Canopy Walkway, the Nature Trail and the track down to the old rimu. Allow longer if you're linking up with the Northern Walkway.
   - q: Is it open at night?
@@ -47,7 +48,7 @@ faq:
     a: The Wellington Botanic Garden and Tinakori Hill are linked by the Northern Walkway. Zealandia ecosanctuary in Karori is a short drive away and pairs well for birdwatching.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A garden that grows only one country's plants
@@ -94,7 +95,7 @@ It is well known in Wellington but still far less visited than the Botanic Garde
 
 ## Getting to Wilton Road
 
-The main entrance and information centre are at 150 Wilton Road. From the CBD it's a short drive up through Wadestown or Karori Road. There is a small car park at the entrance, and it can fill on fine weekends.
+The main entrance and information centre are at 160 Wilton Road. From the CBD it's a short drive up through Wadestown or Karori Road. There is a small car park at the entrance, and it can fill on fine weekends.
 
 Metlink buses run along Wilton Road and stop near the gate. Check the Metlink journey planner for the current route and times before you set off. If you're walking, the Northern Walkway connects Otari to the Botanic Garden and Tinakori Hill, so you can make it part of a longer day across the city's green belt.
 

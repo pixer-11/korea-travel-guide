@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: guangzhou-shangxiajiu-commercial-pedestrian-street
-srcHash: '40bf3c11c42a'
+srcHash: '4d7060272e13'
 title: 'Calle peatonal comercial de Shangxiajiu: guía de viaje de Guangzhou'
 description: 'En el antiguo distrito de Liwan, en Guangzhou, la calle peatonal de Shangxiajiu reúne edificios porticados de tipo qilou, tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales, todo ello sin coches. 4.3★ (709 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno casco antiguo de Guangzhou, dentro del distrito de Liwan, la calle de Shangxiajiu es una vía comercial cerrada al tráfico. A lo largo de sus soportales qilou se suceden tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales. Para llegar, tome la línea 1 del metro hasta la estación Changshou Lu y camine unos minutos hacia el sur. Conviene reservarle entre dos y tres horas y, a ser posible, combinar la visita con la isla de Shamian o con los callejones de Xiguan que rodean la calle Enning (Enning Road).
+quickAnswer: En pleno casco antiguo de Guangzhou, dentro del distrito de Liwan, la calle de Shangxiajiu es una vía comercial cerrada al tráfico. A lo largo de sus soportales qilou se suceden tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales. Para llegar, tome la línea 1 del metro hasta la estación Changshou Lu y camine unos minutos hacia el sur, o la línea 8 hasta la estación Hualinsi, que queda todavía más cerca. Conviene reservarle entre dos y tres horas y, a ser posible, combinar la visita con la isla de Shamian o con los callejones de Xiguan que rodean la calle Enning (Enning Road).
 faq:
   - q: ¿Cómo se llega en metro a la calle peatonal de Shangxiajiu?
-    a: Tome la línea 1 del metro hasta la estación Changshou Lu y camine unos minutos hacia el sur. También puede bajarse en la estación Huangsha (líneas 1 y 6), muy práctica si piensa combinar la visita con la isla de Shamian.
+    a: Lo más cercano es la estación Hualinsi, de la línea 8. También puede tomar la línea 1 del metro hasta la estación Changshou Lu y caminar unos minutos hacia el sur. También puede bajarse en la estación Huangsha (líneas 1 y 6), muy práctica si piensa combinar la visita con la isla de Shamian.
   - q: ¿Cuánto tiempo conviene dedicar a Shangxiajiu?
     a: Con dos o tres horas da tiempo a recorrer los soportales y a hacer una parada para comer dim sum o tomar un postre. Si añade la calle Enning, el mercado de jade del templo Hualin o la isla de Shamian, la visita se convierte en una excursión de media jornada.
   - q: ¿Por qué comida es famosa Shangxiajiu?
@@ -75,7 +75,7 @@ Los fines de semana acuden más compradores locales que entre semana. Si quiere 
 
 ## Cómo llegar y qué hay en los alrededores
 
-La forma más sencilla de llegar es la línea 1 del metro. Bájese en la estación Changshou Lu y siga las indicaciones hacia Shangxiajiu: la calle empieza a poca distancia, hacia el sur. Si viene desde Shamian, le conviene la estación Huangsha, que también pertenece a la línea 1 y además a la línea 6.
+La estación más cercana es Hualinsi, de la línea 8, con una salida a la calle Xiajiu (Xiajiu Road). La línea 1 también es una buena opción. Bájese en la estación Changshou Lu y siga las indicaciones hacia Shangxiajiu: la calle empieza a poca distancia, hacia el sur. Si viene desde Shamian, le conviene la estación Huangsha, que también pertenece a la línea 1 y además a la línea 6.
 
 Lo ideal es enlazar la calle con sus vecinos:
 

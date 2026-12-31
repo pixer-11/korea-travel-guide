@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: okayama-okayama-orient-museum
-srcHash: '790aea50169a'
+srcHash: '5c5b0c177d86'
 title: 'Museo de Oriente de Okayama: guía de viaje (4.3★)'
 description: El Museo de Oriente de Okayama se encuentra en Tenjinchō, en el distrito de Kita, a pocos pasos de la parada de tranvía Shiroshita y en la misma calle que el Museo de Arte de la Prefectura de Okayama. Con 4.3★ (623 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos para la visita.
-quickAnswer: En Tenjinchō, en el distrito de Kita, a pocos pasos de la parada de tranvía Shiroshita, se encuentra el Museo de Oriente de Okayama (Okayama Orient Museum), en la misma calle que el Museo de Arte de la Prefectura de Okayama. Sus fondos reúnen miles de obras de arte histórico de Oriente Próximo y Medio, y bastan unos 60–90 minutos para recorrerlo con calma. Abre de martes a domingo, de 9am a 5pm, y cierra los lunes, aunque conviene consultar la web oficial antes de ir.
+quickAnswer: En Tenjinchō, en el distrito de Kita, a pocos pasos de la parada de tranvía Shiroshita, se encuentra el Museo de Oriente de Okayama (Okayama Orient Museum), en la misma calle que el Museo de Arte de la Prefectura de Okayama. Sus fondos reúnen miles de obras de arte histórico de Oriente Próximo y Medio, y bastan unos 60–90 minutos para recorrerlo con calma. Abre de martes a domingo, de 9am a 5pm, y cierra los lunes y en Año Nuevo, aunque conviene consultar la web oficial antes de ir.
 faq:
   - q: ¿Cómo se llega al Museo de Oriente de Okayama desde la estación de Okayama?
     a: En la parada situada frente a la salida este de la estación, tome la línea Higashiyama del tranvía Okayama Electric Tramway y bájese en Shiroshita. Desde allí, unos minutos a pie hacia el norte le llevarán a 9-31 Tenjinchō. Si prefiere hacer todo el trayecto andando por la avenida Momotaro-dori, tardará unos 15–20 minutos.
   - q: ¿Qué días abre el museo?
-    a: Abre de martes a domingo, de 9am a 5pm, y cierra los lunes. El horario puede variar en festivos y durante el cambio de exposiciones, así que consulte la web oficial antes de ir.
+    a: Abre de martes a domingo, de 9am a 5pm (última entrada a las 4:30pm). Cierra los lunes (si el lunes es festivo, cierra el siguiente día laborable), en Año Nuevo (del 28 de diciembre al 4 de enero) y durante el cambio de exposiciones.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para la colección permanente bastan 60–90 minutos; si hay alguna exposición temporal, reserve algo más.
   - q: ¿Hay información en inglés?
@@ -58,7 +58,7 @@ El funcionamiento es el de la mayoría de los museos públicos japoneses. La ent
 
 Las normas de comportamiento son estrictas, pero sencillas: hable en voz baja, salga para atender llamadas y fíjese en los símbolos de cámara colocados en cada sala, ya que las normas sobre fotografía pueden variar entre la colección permanente y las exposiciones temporales. Si se apoya en las vitrinas, el personal le llamará la atención con amabilidad, pero con firmeza.
 
-El único error de calendario que puede salir caro es ir en lunes. El museo cierra ese día, y los demás museos de Okayama suelen descansar también los lunes. Reserve su mañana en Tenjinchō para algún día entre martes y domingo. Como el horario puede cambiar por festivos o por montaje de exposiciones, consulte el calendario del mes en la web oficial.
+El único error de calendario que puede salir caro es ir en lunes. El museo cierra ese día (si el lunes es festivo, cierra el siguiente día laborable), y los demás museos de Okayama suelen descansar también los lunes. Reserve su mañana en Tenjinchō para algún día entre martes y domingo. Como el horario puede cambiar por festivos o por montaje de exposiciones, consulte el calendario del mes en la web oficial.
 
 ## Cuánto tiempo dedicarle y a quién le gustará
 

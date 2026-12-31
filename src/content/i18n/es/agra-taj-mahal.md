@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-taj-mahal
-srcHash: '162d230bb21e'
+srcHash: '6422269c5eb1'
 title: 'Taj Mahal: guía de viaje de Agra (4,6★)'
 description: 'El Taj Mahal se encuentra en Agra, en el barrio de Tajganj, en la orilla sur del río Yamuna. 4,6★ (253.866 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Taj Mahal se encuentra en Agra, en el barrio de Tajganj, en la orilla sur del río Yamuna. Se trata de un monumento muy visitado, así que conviene reservar las entradas con horario fijo por internet y elegir el turno del amanecer para evitar tanto el calor como las aglomeraciones. Calcule entre dos y tres horas de visita, incluida la cola para entrar en la cámara interior del mausoleo. Con una entrada ordinaria puede permanecer en el recinto un máximo de tres horas.
@@ -26,7 +26,7 @@ La simetría lo es todo aquí. Los cuatro minaretes se inclinan levemente hacia 
 
 ## Dentro del mármol
 
-De cerca, el mármol no es blanco liso: está decorado con incrustaciones de piedras semipreciosas (cornalina, jaspe, turquesa) formando motivos florales mediante una técnica llamada pietra dura. Si recorre con la mirada los paneles del zócalo, notará que el mismo motivo se repite con pequeñas variaciones, sin que dos sean exactamente iguales.
+De cerca, el mármol no es blanco liso: está decorado con incrustaciones de piedras semipreciosas (cornalina, jaspe, turquesa) formando motivos florales mediante una técnica llamada pietra dura. Si recorre con la mirada los paneles del zócalo, tallados con flores en bajorrelieve, notará que el mismo motivo se repite con pequeñas variaciones, sin que dos sean exactamente iguales.
 
 En la cámara interior se encuentran los cenotafios de Shah Jahan y Mumtaz Mahal, aunque sus tumbas reales descansan en una cripta más discreta debajo, cerrada al público. Para entrar en este santuario interior suele hacer falta una entrada adicional y una cola aparte que avanza lentamente.
 
@@ -37,7 +37,7 @@ Al otro lado del río, el jardín inacabado de Mehtab Bagh ofrece una vista desp
 - Las entradas para visitantes extranjeros cuestan más que las de los ciudadanos indios; conviene comprarlas con antelación por internet, a través del portal oficial de la ASI, para evitar la cola en la taquilla.
 - La seguridad es estricta: no se permite entrar con comida, trípodes ni bolsos grandes; por lo general solo se admiten bolsas pequeñas transparentes y teléfonos o cámaras.
 - El monumento cierra los viernes, tradicionalmente reservados para la oración en la mezquita del recinto; conviene confirmar este dato antes de planificar el viaje.
-- La estación de tren más cercana es Agra Cantt, a unos 6 km de distancia; hay mototaxis (auto-rickshaws) y taxis de tarifa prepagada que llegan hasta Tajganj.
+- La estación de tren de Agra Fort, cerca del fuerte, queda más cerca que la estación de Agra Cantt, más grande, que está a unos 6 km; hay mototaxis (auto-rickshaws) y taxis de tarifa prepagada que llegan hasta Tajganj.
 - Antes de subir a la plataforma de mármol se entregan cubrezapatos, o bien hay que ir descalzo.
 
 Conviene reservar entre dos y tres horas para la visita. La luz sobre la cúpula cambia desde el amanecer hasta media mañana, así que los fotógrafos suelen aprovechar las tres horas completas que permite la entrada ordinaria.

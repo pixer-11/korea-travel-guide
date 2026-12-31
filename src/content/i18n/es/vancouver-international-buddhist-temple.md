@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-international-buddhist-temple
-srcHash: 'a3fc9b2f4461'
+srcHash: 'b0feeb286337'
 title: 'Templo Budista Internacional: guía de viaje de Vancouver (4.7★)'
 description: En el 9160 de Steveston Highway, en Richmond, a una media hora en coche al sur del centro de Vancouver, se alza el Templo Budista Internacional. Tiene una valoración de 4.7★ (1,694 reseñas); aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el 9160 de Steveston Highway, en Richmond, a una media hora en coche al sur del centro de Vancouver, se encuentra el Templo Budista Internacional (International Buddhist Temple). Construido al estilo imperial chino, cuenta con un patio ajardinado, y su visita lleva entre 60 y 90 minutos. Abre de 9am–5pm. Los momentos más tranquilos son los días laborables, entre las 9am y las 10am o entre las 4pm y las 5pm. Los fines de semana hay mucha afluencia desde las 10am hasta las 5pm.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay que seguir alguna norma de vestimenta?
     a: No se exige una indumentaria concreta, pero se trata de un lugar de culto en activo. Lleve los hombros cubiertos, quítese el sombrero dentro de las salas, hable en voz baja y respete los carteles sobre fotografía.
   - q: ¿Se puede reservar una visita guiada?
-    a: Las visitas en grupo se ofrecen con cita previa, así que conviene ponerse en contacto con el templo de antemano. Quienes acudan por su cuenta pueden entrar libremente dentro del horario de apertura, que es de 9am–5pm todos los días, aunque puede variar en torno a las festividades.
+    a: El templo suele ofrecer visitas guiadas con cita previa, pero a principios de 2027 su web indicaba que el servicio estaba suspendido, así que conviene consultarlo antes de contar con una. Quienes acudan por su cuenta pueden entrar libremente dentro del horario de apertura, que es de 9am–5pm todos los días, aunque puede variar en torno a las festividades.
 ---
 
 ## Tejados amarillos sobre Steveston Highway
@@ -54,7 +54,7 @@ No es un museo, sino un templo en pleno funcionamiento. Aquí la gente viene a r
 - **No toque las ofrendas.** La fruta, las flores y el incienso de los altares no son atrezo.
 - **Las huchas de donativos** son la forma habitual de mostrar agradecimiento. Deje lo que desee, con discreción.
 
-Las visitas en grupo solo se organizan con cita previa; si va a acudir con una clase o una asociación, póngase en contacto con el templo de antemano. Quienes vayan por su cuenta pueden entrar sin más dentro del horario de apertura.
+Las visitas guiadas solo se organizan con cita previa y, a principios de 2027, la web del templo las daba por suspendidas; si va a acudir con una clase o una asociación, póngase en contacto con el templo de antemano. Quienes vayan por su cuenta pueden entrar sin más dentro del horario de apertura.
 
 ## Cuándo ir y cuándo evitarlo
 

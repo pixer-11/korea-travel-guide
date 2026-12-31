@@ -51,42 +51,29 @@ quickAnswer: >-
   having the rooms nearly to yourself.
 faq:
   - q: What are Hollyhock House's opening hours?
-    a: >-
-      It's open Thursday, Friday, and Saturday only, from 11am to 4pm. It's
-      closed Sunday through Wednesday, so check the calendar before planning a
-      visit.
+    a: It's open Thursday, Friday, and Saturday only, from 11am to 4pm. It's closed Sunday through Wednesday, so check the calendar before planning a visit.
   - q: How do I get to Hollyhock House without a car?
-    a: >-
-      Take the Metro B (Red) Line to Vermont/Sunset station, then walk about 10
-      minutes uphill into Barnsdall Art Park at 4800 Hollywood Blvd.
+    a: Take the Metro B (Red) Line to Vermont/Sunset station, then walk about 10 minutes uphill into Barnsdall Art Park at 4800 Hollywood Blvd.
   - q: How long should I spend there?
-    a: >-
-      Plan for 45 minutes to an hour inside the house on the self-guided tour,
-      plus another 20-30 minutes wandering the surrounding park and terraces.
+    a: Plan for 45 minutes to an hour inside the house on the self-guided tour, plus another 20-30 minutes wandering the surrounding park and terraces.
   - q: Is Hollyhock House crowded?
-    a: >-
-      It's under-the-radar compared to other LA landmarks, so it rarely feels
-      crowded. An early Thursday or Friday slot gives you the best chance of a
-      near-empty house.
+    a: It's under-the-radar compared to other LA landmarks, so it rarely feels crowded. An early Thursday or Friday slot gives you the best chance of a near-empty house.
   - q: Is there anything else to do nearby?
-    a: >-
-      Barnsdall Art Park itself is free daily and includes olive groves, skyline
-      views, and the small Barnsdall Art Center gallery, making it easy to
-      combine with a Hollywood or Los Feliz day out.
+    a: Barnsdall Art Park itself is free daily and includes olive groves, skyline views, and the Los Angeles Municipal Art Gallery (closed for installation until February 11, 2027), making it easy to combine with a Hollywood or Los Feliz day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
 This is the only Frank Lloyd Wright building open to the public in Los Angeles, and it's a UNESCO World Heritage Site to boot. Built between 1919 and 1921 for oil heiress Aline Barnsdall, the house was meant as the centerpiece of an arts complex that never fully materialized.
 
-What did materialize is strange and wonderful: a concrete house wrapped in abstracted hollyhock flower motifs, part Mayan temple, part California bungalow. Wright was mid-career and distracted by the Imperial Hotel in Tokyo, so his son Rudolph Schindler and Lloyd Wright oversaw much of the construction.
+What did materialize is strange and wonderful: a concrete house wrapped in abstracted hollyhock flower motifs, part Mayan temple, part California bungalow. Wright was mid-career and distracted by the Imperial Hotel in Tokyo, so his assistant Rudolph Schindler and his son Lloyd Wright oversaw much of the construction.
 
 ## Getting there
 
-The house sits inside Barnsdall Art Park at 4800 Hollywood Blvd, just east of Vermont Ave. The closest Metro stop is Vermont/Sunset on the B (Red) Line, about a 10-minute uphill walk from there.
+The house sits inside Barnsdall Art Park at 4800 Hollywood Blvd, just west of Vermont Ave. The closest Metro stop is Vermont/Sunset on the B (Red) Line, about a 10-minute uphill walk from there.
 
 If you'd rather not climb, the park has a small free parking lot off Hollywood Blvd. Street parking along Vermont works too, though spaces thin out fast on weekends.
 
@@ -102,7 +89,7 @@ Self-guided tours use free audio devices or your phone, so you can linger over d
 
 Don't rush straight to your car afterward. Barnsdall Art Park spreads across an olive-grove hillside, and the roof terraces off the house frame a clean view toward the Hollywood Sign and downtown skyline.
 
-There's also a small gallery on the grounds, Barnsdall Art Center, worth a quick look if it's open. The park itself is free and open daily even when the house isn't, so it's a fine spot for a picnic on the grass under the olive trees.
+There's also an art gallery on the grounds, the Los Angeles Municipal Art Gallery. It is closed for installation until February 11, 2027, and is worth a look once it reopens. The park itself is free and open daily even when the house isn't, so it's a fine spot for a picnic on the grass under the olive trees.
 
 ## When to go
 

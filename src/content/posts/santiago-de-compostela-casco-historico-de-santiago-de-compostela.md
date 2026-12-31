@@ -56,10 +56,10 @@ faq:
     a: Late spring (May–June) and early autumn (September) bring milder weather and fewer crowds than the summer peak Camino season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2027-01-01'
 ---
 
-You smell the old town before you see it, woodsmoke and grilling octopus drifting from doorways on Rúa do Franco, mixing with the damp mineral scent of wet granite that never quite dries out in this corner of Galicia. That smell is the first clue you're somewhere different: a city built entirely from dark, rain-polished stone, worn smooth by nine centuries of pilgrims' boots.
+You smell the old town before you see it, woodsmoke and simmering octopus drifting from doorways on Rúa do Franco, mixing with the damp mineral scent of wet granite that never quite dries out in this corner of Galicia. That smell is the first clue you're somewhere different: a city built entirely from dark, rain-polished stone, worn smooth by nine centuries of pilgrims' boots.
 
 ## Why the Casco Histórico matters
 
@@ -91,7 +91,7 @@ Treat the Casco Histórico as a place to wander without a fixed route rather tha
 
 - Pay in cash at small tapas bars and market stalls; card readers are common but not universal in the oldest corners.
 - Order a "tapa" or "ración" of pulpo á feira (Galician-style octopus) rather than asking for a full plate if you just want a taste.
-- The etiquette at pilgrim mass in the cathedral is quiet respect. Arrive early if you want a seat and dress modestly.
+- The etiquette at pilgrim mass in the cathedral is quiet respect. Arrive early if you want a seat, dress modestly and leave your backpack behind, as backpacks are not allowed inside.
 - The mistake most visitors make is sticking only to Rúa do Franco and the cathedral square; the parallel streets one block over are calmer and just as atmospheric.
 
 Because this stretch of the old town still flies under the radar compared with the cathedral itself, you can often find a quiet bench in Praza das Praterías even in high season. Sit for ten minutes and just watch, pilgrims checking phones for the nearest albergue, a nun crossing toward the cathedral, a street musician tuning up in a doorway. That's the real texture of the Casco Histórico, and it costs nothing to enjoy it.

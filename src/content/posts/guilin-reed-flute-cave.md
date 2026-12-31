@@ -1,9 +1,6 @@
 ---
 title: 'Reed Flute Cave: Guilin Travel Guide'
-description: >-
-  Reed Flute Cave, on the northwest edge of Guilin city, is a
-  240-million-year-old limestone cave strung with neon-colored lights that turn
-  its stalactites and reflecting pools into surreal underground scenery.
+description: Reed Flute Cave, on the northwest edge of Guilin city, is a limestone cave strung with neon-colored lights that turn its stalactites and reflecting pools into surreal underground scenery.
 country: China
 region: Guilin
 category: attraction
@@ -39,14 +36,7 @@ place:
 tags:
   - guilin
   - top attraction
-quickAnswer: >-
-  Reed Flute Cave, on the northwest edge of Guilin city, is a
-  240-million-year-old limestone cave strung with neon-colored lights that turn
-  its stalactites and reflecting pools into surreal underground scenery. Plan on
-  1 to 1.5 hours including the walk-through guided route, and go early on a
-  weekday morning if you want the chambers to yourself rather than shuffling
-  behind a tour flag. Entry is via ticket counter at the cave's park entrance on
-  Lu Di Lu; bring a light jacket, as the cave stays cool and damp year-round.
+quickAnswer: Reed Flute Cave, on the northwest edge of Guilin city, is a limestone cave strung with neon-colored lights that turn its stalactites and reflecting pools into surreal underground scenery. Plan on 1 to 1.5 hours including the walk-through guided route, and go early on a weekday morning if you want the chambers to yourself rather than shuffling behind a tour flag. Entry is via ticket counter at the cave's park entrance on Lu Di Lu; bring a light jacket, as the cave stays cool and damp year-round.
 faq:
   - q: How long should I spend at Reed Flute Cave?
     a: 'Plan for 1 to 1.5 hours: the guided walking loop covers about 500 meters through the main chambers, plus time getting to and from the entrance gate.'
@@ -60,11 +50,11 @@ faq:
     a: Guangming Hill and Ludi Park's other scenic corners are right next door, and Elephant Trunk Hill and the Li River waterfront are an easy taxi ride back toward central Guilin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-The name comes from the reeds that once grew at the cave mouth, used to make flutes, a detail that feels almost quaint once you're inside, because nothing about this cave reads as quaint. Reed Flute Cave has been forming for roughly 240 million years, and the karst dissolution that carved it has left behind a genuinely strange landscape of stone curtains, columns, and flowstone that locals nicknamed "the Palace of Natural Arts" for a reason.
+The name comes from the reeds that once grew at the cave mouth, used to make flutes, a detail that feels almost quaint once you're inside, because nothing about this cave reads as quaint. Reed Flute Cave was an underground lake more than 700,000 years ago, before the land rose and the water drained away, and the karst dissolution that carved it has left behind a genuinely strange landscape of stone curtains, columns, and flowstone that locals nicknamed "the Palace of Natural Arts" for a reason.
 
 What sets it apart from other karst caves around Guilin is the lighting: designers have washed the formations in shifting reds, greens, purples, and ambers, so a plain limestone column suddenly reads as a jade forest or a coral reef. It's theatrical, unapologetically so, and it works.
 

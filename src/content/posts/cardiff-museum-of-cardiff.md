@@ -46,24 +46,25 @@ place:
 tags:
   - "cardiff"
   - "hidden gem"
-quickAnswer: "The Museum of Cardiff sits inside the Old Library on The Hayes in Cardiff city centre, a few minutes' walk from Cardiff Central station and directly opposite the St David's shopping streets. It tells the city's story with interactive displays and is open Monday to Saturday, 10am to 4pm, and closed on Sundays. Allow 60 to 90 minutes, and arrive before mid-afternoon so you aren't hurried out at 4pm."
+quickAnswer: The Museum of Cardiff sits inside the Old Library on The Hayes in Cardiff city centre, a few minutes' walk from Cardiff Central station and directly opposite the St David's shopping streets. It tells the city's story with interactive displays and is normally open Monday to Saturday, 10am to 4pm, and closed on Sundays. A leak had closed it at the start of 2027, so check its website before you go. Allow 60 to 90 minutes, and arrive before mid-afternoon so you aren't hurried out at 4pm.
 faq:
-  - q: "Where exactly is the Museum of Cardiff?"
-    a: "It is in the Old Library on The Hayes, at the corner with Trinity Street, opposite St David's Centre (postcode CF10 1BH). St John the Baptist Church stands just across the street."
-  - q: "When is the Museum of Cardiff open?"
-    a: "Monday to Saturday, 10am to 4pm. It is closed on Sundays, so plan any weekend visit for Saturday."
-  - q: "How do I get there from Cardiff Central station?"
-    a: "Walk north up St Mary Street or through The Hayes. It takes under ten minutes. From Queen Street station, walk south-west towards St David's Centre in about the same time."
-  - q: "How long should I spend there?"
-    a: "Allow 60 to 90 minutes, or up to two hours with children who want to try every interactive display. Arrive by about 2pm so the 4pm close doesn't rush you."
-  - q: "What's nearby to combine with a visit?"
-    a: "Cardiff Market, the Royal and Morgan arcades and St John the Baptist Church are all within a few minutes' walk. Cardiff Castle and the Principality Stadium are around ten minutes away on foot."
+  - q: Where exactly is the Museum of Cardiff?
+    a: It is in the Old Library on The Hayes, at the corner with Trinity Street, opposite St David's Centre (postcode CF10 1BH). Because of building work, you go in by the Trinity Street door. St John the Baptist Church stands just across the street.
+  - q: When is the Museum of Cardiff open?
+    a: Monday to Saturday, 10am to 4pm. It is closed on Sundays, so plan any weekend visit for Saturday. At the start of 2027 its website said a leak had closed the museum, so check there before you go.
+  - q: How do I get there from Cardiff Central station?
+    a: Walk north up St Mary Street or through The Hayes. It takes under ten minutes. From Queen Street station, walk south-west towards St David's Centre in about the same time.
+  - q: How long should I spend there?
+    a: Allow 60 to 90 minutes, or up to two hours with children who want to try every interactive display. Arrive by about 2pm so the 4pm close doesn't rush you.
+  - q: What's nearby to combine with a visit?
+    a: Cardiff Market, the Royal and Morgan arcades and St John the Baptist Church are all within a few minutes' walk. Cardiff Castle and the Principality Stadium are around ten minutes away on foot.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A library that outgrew its books
 
-Shoppers walk past this building every day without going in. The Old Library is a Victorian building of carved pale stone at the junction of The Hayes and Trinity Street. Most people heading into St David's Centre treat it as a landmark and keep walking.
+Shoppers walk past this building every day without going in. The Old Library is a Victorian building of carved pale stone at the junction of The Hayes and Trinity Street, and building work means the way in is on the Trinity Street side. Most people heading into St David's Centre treat it as a landmark and keep walking.
 
 It opened as Cardiff's public library in the 1880s and was extended in the 1890s. The books have long since moved out. Today the building holds the Museum of Cardiff, which tells the city's own story with modern, hands-on displays inside the grand old rooms.
 

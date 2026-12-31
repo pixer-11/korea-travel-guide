@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: churchill-cape-merry
-srcHash: 'f6bc190c9a05'
+srcHash: '679b8965d4e0'
 title: 'Cabo Merry: guía de viaje de Churchill (4.7★)'
 description: 'En la desembocadura del río Churchill, en Churchill (Manitoba), se alza Cabo Merry, un promontorio rocoso con una batería de cañones de piedra del siglo XVIII y vistas al fuerte Prince of Wales, en la orilla opuesta. Valoración de 4.7★ (132 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la desembocadura del río Churchill, en Churchill (Manitoba), se encuentra Cabo Merry (Cape Merry), un promontorio rocoso que conserva una batería de cañones de piedra del siglo XVIII y desde el que se divisa, al otro lado del agua, el fuerte Prince of Wales. En julio y agosto es uno de los mejores puntos en tierra firme para observar ballenas beluga. Por la presencia de osos polares, conviene llegar en vehículo y no a pie. Entre semana no suele haber una hora punta clara.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Cabo Merry?
     a: Para ver la batería y disfrutar del paisaje bastan entre 45 minutos y una hora. Si las belugas están saliendo a la superficie, merece la pena quedarse más.
   - q: ¿Se puede visitar el fuerte Prince of Wales desde Cabo Merry?
-    a: No. Desde aquí se ve en la otra orilla del río, pero solo se puede llegar a él con una excursión en barco desde el puerto de Churchill.
+    a: No. Desde aquí se ve en la otra orilla del río, pero solo se puede llegar a él con una excursión en barco desde el puerto de Churchill, en julio y agosto, cuando el tiempo y las mareas lo permiten.
 ---
 
 ## Roca desnuda donde el río se encuentra con la bahía
 
-Al final de Cape Merry Road, en la orilla oeste de la desembocadura del río Churchill, se encuentra Cabo Merry. Los glaciares pulieron aquí la roca precámbrica, que hoy aparece redondeada, agrietada y cubierta de manchas de líquenes. Apenas crece algún árbol. En la otra orilla del canal se levanta el fuerte Prince of Wales, la fortaleza de piedra que la Compañía de la Bahía de Hudson construyó en el siglo XVIII.
+Al final de Cape Merry Road, en la orilla este de la desembocadura del río Churchill, se encuentra Cabo Merry. Los glaciares pulieron aquí la roca precámbrica, que hoy aparece redondeada, agrietada y cubierta de manchas de líquenes. Apenas crece algún árbol. En la otra orilla del canal se levanta el fuerte Prince of Wales, la fortaleza de piedra que la Compañía de la Bahía de Hudson construyó en el siglo XVIII.
 
-En la punta se conserva la batería de Cabo Merry (Cape Merry Battery). Este emplazamiento de artillería, una construcción baja de piedra de la década de 1740, defendía la entrada del río junto con el fuerte, y todavía guarda sus cañones. Forma parte del Sitio Histórico Nacional del Fuerte Prince of Wales, que gestiona Parks Canada.
+En la punta se conserva la batería de Cabo Merry (Cape Merry Battery). Este emplazamiento de artillería, una construcción baja de piedra de la década de 1740, defendía la entrada del río junto con el fuerte, y todavía conserva cañones y restos del polvorín. Forma parte del Sitio Histórico Nacional del Fuerte Prince of Wales, que gestiona Parks Canada.
 
 ## Qué observar desde la punta
 
@@ -36,7 +36,7 @@ Lo más interesante está en el agua, más que en tierra.
 
 ## Osos, luz y horas tranquilas
 
-No salga a pie desde el pueblo. Los osos se desplazan por esta orilla, sobre todo en octubre y noviembre, mientras esperan a que se congele la bahía, y entre las rocas encuentran escondites de sobra. Lo mejor es venir en coche, en taxi o en la furgoneta de una excursión. En verano suele haber personal de Parks Canada en el lugar, pero fuera de esa temporada nadie vigila por usted.
+No salga a pie desde el pueblo. Los osos se desplazan por esta orilla, sobre todo en octubre y noviembre, mientras esperan a que se congele la bahía, y entre las rocas encuentran escondites de sobra. Lo mejor es venir en coche, en taxi o en la furgoneta de una excursión. Parks Canada anuncia visitas guiadas diarias a Cabo Merry en otoño, de mediados de octubre a finales de noviembre. Sin guía, nadie vigila por usted.
 
 Cape Merry está abierto las 24 horas. Esto solo significa que se trata de un espacio al aire libre de acceso libre, no que haya personal. El programa de actividades interpretativas de esta temporada figura en la web de Parks Canada.
 

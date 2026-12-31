@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: wellington-otari-wilton-s-bush
-srcHash: 'dcd27144636b'
+srcHash: 'f14039b5c054'
 title: 'Otari-Wilton''s Bush: guía de viaje de Wellington (4.8★)'
-description: En el barrio de Wilton, en el 150 de Wilton Road, Otari-Wilton's Bush es un jardín botánico de bosque autóctono en Wellington. Con una valoración de 4.8★ (1,468 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el 150 de Wilton Road, dentro del barrio de Wilton (Wellington), se encuentra Otari-Wilton's Bush, un jardín botánico de bosque autóctono. A unos 10 minutos en coche del centro, es el lugar indicado para conocer el bosque antiguo de Nueva Zelanda y una colección de plantas nativas. Conviene dedicarle entre 1 y 2 horas y llevar un calzado adecuado para senderos húmedos. Antes de ir, consulte en la web del Ayuntamiento de Wellington (Wellington City Council) las condiciones de acceso vigentes y si hay algún sendero cerrado.
+description: En el barrio de Wilton, en el 160 de Wilton Road, Otari-Wilton's Bush es un jardín botánico de bosque autóctono en Wellington. Con una valoración de 4.8★ (1,468 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: En el 160 de Wilton Road, dentro del barrio de Wilton (Wellington), se encuentra Otari-Wilton's Bush, un jardín botánico de bosque autóctono. A unos 10 minutos en coche del centro, es el lugar indicado para conocer el bosque antiguo de Nueva Zelanda y una colección de plantas nativas. Conviene dedicarle entre 1 y 2 horas y llevar un calzado adecuado para senderos húmedos. Antes de ir, consulte en la web del Ayuntamiento de Wellington (Wellington City Council) las condiciones de acceso vigentes y si hay algún sendero cerrado.
 faq:
   - q: ¿Cómo se llega a Otari-Wilton's Bush desde el centro de Wellington?
-    a: La entrada está en el 150 de Wilton Road, en Wilton, a pocos minutos en coche del centro. Junto a la puerta hay un pequeño aparcamiento. Los autobuses de Metlink paran cerca de la entrada; el planificador de trayectos de Metlink le indicará la línea vigente. A pie se puede llegar por el Northern Walkway.
+    a: La entrada está en el 160 de Wilton Road, en Wilton, a pocos minutos en coche del centro. Junto a la puerta hay un pequeño aparcamiento. Los autobuses de Metlink paran cerca de la entrada; el planificador de trayectos de Metlink le indicará la línea vigente. A pie se puede llegar por el Northern Walkway.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 1 y 2 horas bastan para recorrer la pasarela entre las copas (Canopy Walkway), el sendero de naturaleza (Nature Trail) y el camino que baja hasta el viejo rimu. Si piensa enlazar con el Northern Walkway, necesitará más tiempo.
   - q: ¿Se puede visitar de noche?
@@ -62,7 +62,7 @@ Aunque los habitantes de Wellington lo conocen bien, recibe muchas menos visitas
 
 ## Cómo llegar a Wilton Road
 
-La entrada principal y el centro de información se encuentran en el 150 de Wilton Road. Desde el centro se llega en poco tiempo en coche, subiendo por Wadestown o por Karori Road. En la entrada hay un pequeño aparcamiento que puede llenarse los fines de semana de buen tiempo.
+La entrada principal y el centro de información se encuentran en el 160 de Wilton Road. Desde el centro se llega en poco tiempo en coche, subiendo por Wadestown o por Karori Road. En la entrada hay un pequeño aparcamiento que puede llenarse los fines de semana de buen tiempo.
 
 Los autobuses de Metlink recorren Wilton Road y paran cerca de la puerta. Antes de salir, consulte en el planificador de trayectos de Metlink la línea y los horarios vigentes. Si prefiere ir a pie, el Northern Walkway une Otari con el Jardín Botánico y la colina Tinakori, de modo que la visita puede formar parte de una jornada más larga por el cinturón verde de la ciudad.
 

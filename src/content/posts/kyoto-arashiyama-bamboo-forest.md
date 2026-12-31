@@ -23,6 +23,7 @@ place:
   id: ChIJrYtcv-urAWAR3XzWvXv8n_s
   name: Arashiyama Bamboo Forest
   address: Saga Tenryuji Susukinobabacho, Ukyo Ward, Kyoto, Japan
+  addressSource: https://ja.kyoto.travel/tourism/single01.php?category_id=0&tourism_id=2683
   rating: 4.3
   userRatingsTotal: 27668
   googleMapsUrl: https://maps.google.com/?cid=18131488233213033693&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA

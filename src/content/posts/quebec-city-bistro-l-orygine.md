@@ -57,6 +57,7 @@ faq:
     a: Place Royale and the Notre-Dame-des-Victoires church, the Fresque des Québécois mural, the antique shops on Rue Saint-Paul, Rue du Petit-Champlain, and the Québec–Lévis ferry, which gives you a night view of the lit-up old town.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Rue Saint-Pierre is one of the stone streets of the Lower Town, where the old warehouse and merchant buildings sit close together beneath the cliff. Above you is the Château Frontenac. Down here the street is quieter, and doors open straight onto the narrow sidewalk.
@@ -119,10 +120,10 @@ Here's how the evening runs, Quebec style:
 
 ## Before and after, on foot
 
-The streets around Saint-Pierre make the evening. Before dinner, walk to Place Royale and its small stone church, Notre-Dame-des-Victoires, begun in 1688 and one of the oldest stone churches in North America. The large trompe-l'œil Fresque des Québécois mural is just off the square.
+The streets around Saint-Pierre make the evening. Before dinner, walk to Place Royale and its small stone church, Notre-Dame-des-Victoires, begun in 1687 and one of the oldest stone churches in North America. The large trompe-l'œil Fresque des Québécois mural is just off the square.
 
 Rue Saint-Paul, a block away, is lined with antique shops and galleries. Rue du Petit-Champlain is close by too, with its boutiques and strings of lights. Expect crowds there in summer.
 
 After dinner, the Québec–Lévis ferry leaves from beside Place Royale. The round trip across the St. Lawrence gives you the city's best view of the lit-up Château Frontenac and the cliffside old town.
 
-If you'd rather stay on land, the funicular takes you back up to Dufferin Terrace. Walk the boardwalk there with the river below you.
+If you'd rather stay on land, the funicular takes you back up to Dufferin Terrace until 9pm, or until 10pm from St-Jean-Baptiste Day to Labour Day. After that, walk up by the Côte de la Montagne. Walk the boardwalk there with the river below you.

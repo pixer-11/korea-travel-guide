@@ -25,6 +25,7 @@ place:
   id: ChIJu6FQjzUYQjER39TMpgQVRUs
   name: Con Market
   address: 290 Hùng Vương, Hải Châu ward, Da Nang, Vietnam
+  addressSource: https://danangfantasticity.com/en/kham-pha-am-thuc-da-nang-tai-6-khu-cho-dia-phuong-noi-tieng
   rating: 4.3
   userRatingsTotal: 23964
   googleMapsUrl: https://maps.google.com/?cid=5423764435960124639&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA

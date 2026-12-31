@@ -1,6 +1,6 @@
 ---
 title: 'Hong Kong Zoological and Botanical Gardens: Central Travel Guide'
-description: The Hong Kong Zoological and Botanical Gardens in Central are free and open daily from 6am to 7pm, split into an eastern zoo section and a western greenhouse-and-fountain terrace. 4.3★ (604 reviews). What visitors say, hours, and tips.
+description: The Hong Kong Zoological and Botanical Gardens in Central are free and open daily from 6am to 7pm, split into an eastern greenhouse-and-fountain terrace and a western zoo section. 4.3★ (604 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: attraction
@@ -45,18 +45,12 @@ place:
 tags:
   - central
   - park
-quickAnswer: >-
-  The Hong Kong Zoological and Botanical Gardens in Central are free and open
-  daily from 6am to 7pm, split into an eastern zoo section and a western
-  greenhouse-and-fountain terrace. Go early on a weekday, before 9am, when the
-  paths belong to tai chi practitioners and dog walkers rather than tour groups.
-  Budget 45–60 minutes, and pair it with a walk up to Government House or down
-  to Hong Kong Park.
+quickAnswer: The Hong Kong Zoological and Botanical Gardens in Central are free and open daily from 6am to 7pm, split into an eastern greenhouse-and-fountain terrace and a western zoo section. Go early on a weekday, before 9am, when the paths belong to tai chi practitioners and dog walkers rather than tour groups. Budget 45–60 minutes, and pair it with a walk up to Government House or down to Hong Kong Park.
 faq:
   - q: Is the Hong Kong Zoological and Botanical Gardens free?
     a: Yes, entry is free and there's no ticket or booking required. Just walk in during opening hours.
   - q: What are the opening hours?
-    a: The gardens are open daily from 6:00 AM to 7:00 PM, with no difference between weekdays and weekends.
+    a: The gardens are open daily from 6:00 AM to 7:00 PM, with no difference between weekdays and weekends. The Fountain Terrace Garden opens from 5am to 10pm, and the greenhouse from 9am to 4:30pm.
   - q: How do I get there from Central MTR station?
     a: Take Exit J2 and walk uphill along Garden Road for about 10–15 minutes; Admiralty Station's Exit C1 is a similar distance.
   - q: How long should I spend here?
@@ -65,7 +59,7 @@ faq:
     a: Early morning on a weekday is quietest, when tai chi practitioners and joggers use the grounds before tour groups arrive later in the day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2027-01-01'
 ---
 ## Why bother with a zoo you've never heard of
 
@@ -85,15 +79,15 @@ Expect a genuine incline either way. This is Central's hillside, not flat ground
 
 ## What's actually inside
 
-The eastern side, across from Government House, holds the zoo section: small enclosures for lemurs, gibbons, a jaguar, and one of the world's better collections of Southeast Asian birds, kept in walk-through aviaries where the mesh is fine enough that you forget it's there.
+The western side holds the zoo section, home to mammals such as lemurs and gibbons, and reptiles.
 
-The western side is calmer, greenhouses, a fountain terrace with fig trees arching overhead, and a rockery where old men gather with caged songbirds. Paths are shaded, benches face the greenhouse rather than the traffic, and the smell is damp soil and frangipani rather than city exhaust.
+The eastern side, across from Government House, is calmer: aviaries, a greenhouse, a fountain terrace with fig trees arching overhead, and a rockery where old men gather with caged songbirds. Paths are shaded, benches face the greenhouse rather than the traffic, and the smell is damp soil and frangipani rather than city exhaust.
 
-Look for the Old Colonial Courthouse ruins near the fountain terrace, and the memorial to Sun Yat-sen.
+Look for the Memorial Arch (Chinese War Memorial) and the bronze statue of King George VI.
 
 ## When to go
 
-The gardens are open every day, 6am to 7pm, with no seasonal variation to worry about. Early morning is when the place shows its real character: joggers on the upper paths, small groups practicing tai chi on the open lawns near the fountain, and the aviaries at their loudest with birdsong before the day heats up.
+The gardens are open every day, 6am to 7pm, with no seasonal variation to worry about, though the greenhouse opens only from 9am to 4:30pm. Early morning is when the place shows its real character: joggers on the upper paths, small groups practicing tai chi on the open lawns near the fountain, and the aviaries at their loudest with birdsong before the day heats up.
 
 Midday brings school groups and a scattering of tourists cutting through en route to the Peak Tram or Hong Kong Park, but even then it rarely feels crowded. Because it skews under-the-radar compared to Hong Kong Park or the Peak, you're unlikely to fight for space at any hour.
 
@@ -113,4 +107,4 @@ The mistake most first-time visitors make is treating it like a half-day zoo tri
 
 ## Nearby, so you're not backtracking
 
-Once you're done, Hong Kong Park is a short downhill walk east, with its own aviary and the Flagstaff House Museum of Tea Ware. Government House, the former colonial governor's residence, sits right across Albany Road. Check ahead, as it only opens to the public on select days. The Peak Tram lower terminus on Garden Road is a 10-minute walk if you want to continue uphill.
+Once you're done, Hong Kong Park is a short downhill walk east, with its own aviary and the Flagstaff House Museum of Tea Ware. Government House, the former colonial governor's residence, sits right across Upper Albert Road. Check ahead, as it only opens to the public on select days. The Peak Tram lower terminus on Garden Road is a 10-minute walk if you want to continue uphill.

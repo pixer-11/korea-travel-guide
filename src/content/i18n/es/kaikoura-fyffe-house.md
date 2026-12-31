@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kaikoura-fyffe-house
-srcHash: '411a2b9722ce'
+srcHash: '1c6ad11e6b1f'
 title: 'Fyffe House: guía de viaje de Kaikoura (4.5★)'
 description: Fyffe House es el edificio más antiguo que se conserva en Kaikōura. Esta pequeña casa de madera de la época ballenera, gestionada como museo por Heritage New Zealand, se encuentra en el 62 Avoca Street, junto a la carretera que lleva a la península de Kaikōura. Tiene una valoración de 4.5★ (302 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Fyffe House es el edificio más antiguo que se conserva en Kaikōura. Se trata de una pequeña casa de madera de la época ballenera, situada en el 62 Avoca Street, junto a la carretera que se adentra en la península de Kaikōura. Heritage New Zealand la gestiona como museo. Abre de miércoles a domingo, de 10am–5pm, y cierra los lunes y martes. Los fines de semana registran la mayor afluencia durante todo el horario. Si la visita entre miércoles y viernes, encontrará las salas con menos gente.
+quickAnswer: Fyffe House es el edificio más antiguo que se conserva en Kaikōura. Se trata de una pequeña casa de madera de la época ballenera, situada en el 62 Avoca Street, junto a la carretera que se adentra en la península de Kaikōura. Heritage New Zealand la gestiona como museo. De octubre a abril abre de miércoles a lunes, de 10am–5pm; de mayo a septiembre, de viernes a lunes, de 10am–4pm. Los fines de semana registran la mayor afluencia, así que en un día entre semana encontrará las salas con menos gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Fyffe House?
-    a: Los fines de semana hay más visitantes durante todo el horario de apertura, de 10am–5pm, así que conviene ir el miércoles, el jueves o el viernes. La casa cierra los lunes y martes.
+    a: Los fines de semana hay más visitantes durante todo el día, así que conviene ir un día entre semana en el que la casa esté abierta.
   - q: ¿Qué días abre Fyffe House?
-    a: Abre de miércoles a domingo, de 10am–5pm, y cierra los lunes y martes. El horario puede variar según la temporada y en torno a los días festivos, por lo que es recomendable consultar la web de Heritage New Zealand antes de ir.
+    a: De octubre a abril abre de miércoles a lunes, de 10am–5pm; de mayo a septiembre, de viernes a lunes, de 10am–4pm. También cierra en Nochebuena, el Día de Anzac y la mayoría de los festivos.
   - q: ¿Cómo se llega a Fyffe House desde el centro de Kaikōura?
     a: La casa está en el 62 Avoca Street, donde la Esplanade continúa hacia Point Kean. Desde el centro se puede ir a pie por el paseo marítimo o en coche y aparcar en la calle.
   - q: ¿Cuánto tiempo hay que dedicar a Fyffe House?
@@ -36,14 +36,14 @@ Lo que más impresiona en el interior son las dimensiones. Los techos bajos, las
 
 La casa se encuentra en el 62 Avoca Street, justo donde la Esplanade se convierte en la carretera que conduce a Point Kean. Desde el centro del pueblo se llega con un paseo cómodo y llano junto al mar. También puede ir en coche y aparcar en la misma calle.
 
-Kaikōura está en la State Highway 1, a unas dos horas y media en coche al norte de Christchurch. El tren Coastal Pacific, que cubre el pintoresco trayecto entre Christchurch y Picton, también para en el pueblo. Eso sí, no circula todos los días, así que consulte antes el horario.
+Kaikōura está en la State Highway 1, a unas dos horas y media en coche al norte de Christchurch. El tren Coastal Pacific, que cubre el pintoresco trayecto entre Christchurch y Picton, también para en el pueblo. Es un servicio de temporada que circula a diario de septiembre a abril, excepto el día de Navidad.
 
 ## La visita a una casa sobre huesos de ballena
 
 Fyffe House no es una gran galería, sino un edificio histórico, y conviene visitarla con algo de calma.
 
-- **Horario:** abre de miércoles a domingo, de 10am–5pm, y cierra los lunes y martes. Como el horario puede cambiar según la temporada y en torno a los festivos, consulte en la web de Heritage New Zealand el de este mes.
-- **Cómo evitar las aglomeraciones:** los fines de semana hay más gente durante todo el horario, de 10am–5pm. Si prefiere tener las pequeñas salas casi para usted, vaya de miércoles a viernes.
+- **Horario:** los días y las horas cambian según la temporada: cierra los martes de octubre a abril, y de martes a jueves de mayo a septiembre.
+- **Cómo evitar las aglomeraciones:** los fines de semana hay más gente durante todo el día. Si prefiere tener las pequeñas salas casi para usted, vaya un día entre semana.
 - **Entrada:** los precios figuran en la entrada y en la web de Heritage New Zealand.
 - **Ritmo:** una visita sin prisas dura entre 45 minutos y una hora. Si quiere leer todos los paneles y recorrer el jardín, reserve más tiempo.
 - **Normas de cortesía:** los suelos y los elementos de la casa son antiguos. Muévase despacio, mantenga el bolso pegado al cuerpo en las salas estrechas y pregunte al personal antes de tocar nada.

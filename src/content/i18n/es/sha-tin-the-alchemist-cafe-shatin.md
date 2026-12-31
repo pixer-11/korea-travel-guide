@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sha-tin-the-alchemist-cafe-shatin
-srcHash: '88204343fc80'
+srcHash: 'ff4c44192930'
 title: 'The Alchemist Cafe (Sha Tin): guía de viaje de Sha Tin (4.0★)'
 description: 'The Alchemist Cafe se encuentra dentro del complejo del Museo del Patrimonio de Hong Kong en Sha Tin (local G6, Man Lam Road), un espacio luminoso y lleno de plantas ideal para desayunar tarde o tomar un café entre galerías. 4.0★ (749 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: The Alchemist Cafe se encuentra dentro del complejo del Museo del Patrimonio de Hong Kong en Sha Tin (local G6, Man Lam Road), un espacio luminoso y lleno de plantas ideal para desayunar tarde o tomar un café entre galerías. Los días de semana, de 10:00 a 22:00, son los más tranquilos, así que si puede, vaya un martes por la mañana. Los fines de semana abre más temprano, a las 8:30, y se mantiene concurrido hasta las 20:00, por lo que conviene reservar la visita para un café a última hora de la tarde.
+quickAnswer: The Alchemist Cafe se encuentra dentro del complejo del Museo del Patrimonio de Hong Kong en Sha Tin (local G6, Man Lam Road), un espacio luminoso y lleno de plantas ideal para desayunar tarde o tomar un café entre galerías. Los días de semana, de 10:00 a 22:00, son los más tranquilos, así que si puede, vaya por la mañana un día entre semana; el museo en sí cierra los martes, excepto los festivos. Los fines de semana abre más temprano, a las 8:30, y se mantiene concurrido hasta las 20:00, por lo que conviene reservar la visita para un café a última hora de la tarde.
 faq:
   - q: ¿Cómo se llega a The Alchemist Cafe en Sha Tin?
-    a: Tome la línea Tuen Ma del MTR hasta la estación de Che Kung Temple, salida B, y camine unos 10 minutos por el camino junto al río hasta el Museo del Patrimonio de Hong Kong; el café está en la planta baja (local G6).
+    a: Tome la línea Tuen Ma del MTR hasta la estación de Che Kung Temple, salida A, y camine unos 6 minutos hasta el Museo del Patrimonio de Hong Kong; el café está en la planta baja (local G6).
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a viernes abre de 10:00 a 22:00. Los sábados y domingos abre antes, a las 8:30, y cierra igualmente a las 22:00.
+    a: De lunes a viernes abre de 10:00 a 22:00. Los sábados, domingos y festivos abre antes, a las 8:30, y cierra igualmente a las 22:00. Cierra los dos primeros días del Año Nuevo chino.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los días de semana son tranquilos durante todo el horario de 10:00 a 22:00. Los fines de semana se mantiene concurrido de aproximadamente las 9:00 a las 20:00, así que conviene evitar ese tramo si se busca una mesa tranquila.
   - q: ¿Hace falta entrada al museo para comer allí?
@@ -28,7 +28,7 @@ El propio espacio hace buena parte del trabajo: la luz entra baja y uniforme por
 
 La dirección es Local G6, Museo del Patrimonio de Hong Kong, 1 Man Lam Road, Sha Tin, así que lo más sencillo es acceder a través del propio museo.
 
-- **MTR**: estación de Che Kung Temple (línea Tuen Ma), salida B; unos 10 minutos a pie por el camino junto al río.
+- **MTR**: estación de Che Kung Temple (línea Tuen Ma), salida A; unos 6 minutos a pie.
 - **Alternativa**: la estación de Sha Tin (línea East Rail) queda algo más lejos, unos 15-20 minutos a pie, pero es una opción viable si se combina con un paseo por el río Shing Mun.
 - No se necesita entrada al museo para llegar al café: se encuentra cerca del nivel de acceso y funciona como parada independiente.
 
@@ -45,7 +45,7 @@ Las raciones y los precios se mantienen en el rango medio habitual, suficiente p
 
 ## Cuándo ir
 
-El horario varía ligeramente según el día de la semana, así que conviene tenerlo en cuenta antes de planear la visita. De lunes a viernes, el café abre de 10:00 a 22:00. Los sábados y domingos abre antes, a las 8:30, aunque sigue cerrando a las 22:00.
+El horario varía ligeramente según el día de la semana, así que conviene tenerlo en cuenta antes de planear la visita. De lunes a viernes, el café abre de 10:00 a 22:00. Los sábados, domingos y festivos abre antes, a las 8:30, aunque sigue cerrando a las 22:00.
 
 La afluencia de público sigue un patrón bastante claro. Durante la semana, el ambiente es tranquilo en todo el tramo de 10:00 a 22:00, por lo que cualquier visita entre semana es una apuesta segura si se busca espacio y silencio.
 
@@ -53,7 +53,7 @@ Los fines de semana la historia es la contraria: hay bastante gente desde las 9:
 
 ## Qué ver cerca
 
-Conviene combinar el café con una visita al propio museo, si aún no se ha hecho: las galerías de ópera cantonesa y de patrimonio de los Nuevos Territorios del Museo del Patrimonio de Hong Kong merecen el desvío incluso en una visita breve. En el exterior, el paseo junto al río Shing Mun ofrece un recorrido llano y agradable en cualquier dirección, muy frecuentado por corredores y ciclistas al amanecer y al atardecer.
+Conviene combinar el café con una visita al propio museo, si aún no se ha hecho: la sala del patrimonio de la ópera cantonesa (Cantonese Opera Heritage Hall) y la galería Jin Yong (Jin Yong Gallery) del Museo del Patrimonio de Hong Kong merecen el desvío incluso en una visita breve. En el exterior, el paseo junto al río Shing Mun ofrece un recorrido llano y agradable en cualquier dirección, muy frecuentado por corredores y ciclistas al amanecer y al atardecer.
 
 Un poco más allá, siguiendo el río, se encuentra el Parque de Sha Tin (Sha Tin Park), ideal si se busca algo de verde más allá del recinto del museo. El centro comercial New Town Plaza de Sha Tin es una parada práctica de camino de vuelta al MTR, tanto para ir de compras como para encontrar un patio de comidas más amplio.
 

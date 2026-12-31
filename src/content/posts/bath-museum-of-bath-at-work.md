@@ -44,10 +44,10 @@ faq:
   - q: What will I actually see inside?
     a: The building is a real tennis court from 1777. Inside are the reassembled premises of Victorian engineer and mineral water maker J.B. Bowler, a cabinet maker's workshop, a car built in Bath by Horstmann, and displays on quarrying Bath stone.
   - q: What else is nearby?
-    a: The Royal Crescent, the Circus, the Assembly Rooms, Royal Victoria Park and the Museum of Bath Architecture are all within easy walking distance. That makes it simple to combine with a half-day in the upper town.
+    a: The Royal Crescent, the Circus and Royal Victoria Park are all within easy walking distance. That makes it simple to combine with a half-day in the upper town. The Assembly Rooms (closed for renovation, due to reopen in 2027) and the Museum of Bath Architecture (closed until further notice, according to its website) are close by too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A Georgian Tennis Court Full of Lathes
@@ -103,8 +103,8 @@ The museum is at the top of Bath's best-known stretch of Georgian architecture, 
 
 - **The Royal Crescent** and the lawn in front of it, a short walk west.
 - **The Circus**, the ring of townhouses a few minutes south.
-- **The Assembly Rooms** on Bennett Street, where Georgian society held its balls.
+- **The Assembly Rooms** on Bennett Street, where Georgian society held its balls. They're closed for renovation and due to reopen in 2027.
 - **Royal Victoria Park**, below the Crescent, for open space after a visit spent indoors.
-- **The Museum of Bath Architecture** on the Vineyards, which goes deeper into how the city was designed and built.
+- **The Museum of Bath Architecture** on the Vineyards, about how the city was designed and built. Its website lists it as closed until further notice, so check before you walk over.
 
 Start at the Museum of Bath at Work, then let gravity carry you down past the Circus and into the centre. You'll be looking at that stone differently by then.

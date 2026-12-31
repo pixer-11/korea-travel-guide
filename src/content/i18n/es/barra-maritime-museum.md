@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barra-maritime-museum
-srcHash: '47136a84367c'
+srcHash: 'e059a03bf23a'
 title: 'Museo Marítimo: guía de viaje de Barra (4.3★)'
 description: 'En el paseo marítimo de Barra, frente al templo de A-Ma, se encuentra el Museo Marítimo (1 Largo do Pagode da Barra). Valoración de 4.3★ (249 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Marítimo se encuentra en el 1 Largo do Pagode da Barra, junto al agua en Barra y frente al templo de A-Ma. Abre todos los días de 10am a 6pm, salvo los martes, cuando permanece cerrado. Calcule entre 1 y 1,5 horas para la visita y aproveche para conocer también el templo de A-Ma, situado al otro lado de la plaza.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega al museo en transporte público?
     a: Puede tomar el Metro Ligero de Macao hasta la estación Barra o cualquier autobús que pare en Barra / Templo de A-Ma. Desde la plaza del Senado hay unos 25 a 30 minutos a pie en dirección sur, pasando por la plaza de Lilau.
   - q: ¿Qué más se puede ver en los alrededores?
-    a: Justo enfrente está el templo de A-Ma. El Cuartel de los Moros, la plaza de Lilau, la Casa del Mandarín y la colina de la Penha quedan a unos 15 minutos a pie como máximo.
+    a: Justo enfrente está el templo de A-Ma. El Cuartel de los Moros, la plaza de Lilau, la Casa del Mandarín y la colina de la Penha quedan a unos 15 minutos a pie como máximo. La Casa del Mandarín cierra los miércoles, salvo festivos.
 ---
 
 ## Un casco blanco en la boca del puerto
@@ -75,7 +75,7 @@ En Barra arranca uno de los mejores paseos de Macao. A menos de 15 minutos a pie
 - **Templo de A-Ma:** justo al otro lado de la plaza; es el templo más antiguo de la ciudad.
 - **Cuartel de los Moros (Moorish Barracks):** tras una breve subida por la Calçada da Barra aparecen sus arcadas amarillas, concebidas para las tropas de policía indias.
 - **Plaza de Lilau:** una placita sombreada, célebre en otro tiempo por su agua de manantial, en el antiguo barrio residencial portugués.
-- **Casa del Mandarín:** muy cerca de la plaza de Lilau, es la extensa residencia con patios del reformista Zheng Guanying.
+- **Casa del Mandarín:** muy cerca de la plaza de Lilau, es la extensa residencia con patios del reformista Zheng Guanying. Cierra los miércoles, salvo festivos.
 - **Colina de la Penha:** una subida más empinada lleva hasta la capilla de la cima, con vistas al Puerto Interior y a los puentes.
 
 Si sigue este orden, la ruta se aleja del agua con una suave pendiente y, al caer la tarde, regresa serpenteando hacia la plaza del Senado. El museo es un buen punto de partida, ya que le pondrá en antecedentes de todo lo que verá después.
