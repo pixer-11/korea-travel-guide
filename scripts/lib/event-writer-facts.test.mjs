@@ -58,3 +58,8 @@ test('the guidance tells the writer to use them, and never a price — one copy,
   const recheck = readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8');
   assert.match(recheck, /guidance: EVENT_GUIDANCE/, 'the re-check rewrites with the same string');
 });
+
+test('the writer says nothing about how ticket sales stand', async () => {
+  const { EVENT_GUIDANCE } = await import('./event-guidance.mjs');
+  assert.match(EVENT_GUIDANCE, /Say nothing about whether tickets or places are sold out, still available or going fast/);
+});

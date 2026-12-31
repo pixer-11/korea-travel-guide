@@ -17,15 +17,13 @@ eventOffers:
   url: https://www.eticketing.co.uk/rfu
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Italy_vs_Wales_Six_Nations_rugby.jpg
-  credit: 'Photo: ezioman / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Twickenham_Stadium_-_May_2012_%28cropped%29.jpg/3840px-Twickenham_Stadium_-_May_2012_%28cropped%29.jpg
+  credit: 'Photo: Diliff / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Italy_vs_Wales_Six_Nations_rugby.jpg
+  source: https://commons.wikimedia.org/wiki/File:Twickenham_Stadium_-_May_2012_(cropped).jpg
   focus:
-    x: 38
-    'y': 36
-    top: 32
-    bottom: 40
+    x: 50
+    'y': 60
 tags:
   - london
   - event

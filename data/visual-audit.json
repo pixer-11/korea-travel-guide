@@ -25201,6 +25201,12 @@
   "reason": "event publish gate: Stadium view during rugby event, plausible venue/match",
   "at": "2026-12-23T21:00:35.383Z"
  },
+ "london-six-nations-rugby-england-vs-france\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Twickenham_Stadium_-_May_2012_%28cropped%29.jpg/3840px-Twickenham_Stadium_-_May_2012_%28cropped%29.jpg": {
+  "slug": "london-six-nations-rugby-england-vs-france",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: Twickenham Stadium on a match day, seen from the stand behind the posts",
+  "at": "2026-12-31T00:45:35.108Z"
+ },
  "london-sky-garden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/The_Sky_Garden.jpg/3840px-The_Sky_Garden.jpg": {
   "slug": "london-sky-garden",
   "verdict": "MATCH",
@@ -42099,6 +42105,12 @@
   "reason": "event publish gate: Performer speaking at event, plausible hero shot",
   "at": "2026-12-09T21:00:14.271Z"
  },
+ "singkawang-chinese-new-year-celebrations-indonesia-cap-go-meh\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/FESTIVAL_CAP_GO_MEH_2020_at_SINGKAWANG.jpg/3840px-FESTIVAL_CAP_GO_MEH_2020_at_SINGKAWANG.jpg": {
+  "slug": "singkawang-chinese-new-year-celebrations-indonesia-cap-go-meh",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: Cap Go Meh 2020 street parade in Singkawang, masked figure and lion-dance team under red lanterns",
+  "at": "2026-12-31T00:45:24.151Z"
+ },
  "singkawang-chinese-new-year-celebrations-indonesia-cap-go-meh\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Chinese_New_Year_Celebration_%28Singapore_2014%29.jpg/3840px-Chinese_New_Year_Celebration_%28Singapore_2014%29.jpg": {
   "slug": "singkawang-chinese-new-year-celebrations-indonesia-cap-go-meh",
   "verdict": "MATCH",
@@ -46249,6 +46261,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: This shows Tbilisi, Georgia, not Tokyo, Japan",
   "at": "2026-09-17T22:26:11.616Z"
+ },
+ "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Heiseikan_of_the_Tokyo_National_Museum_20170323.jpg/3840px-Heiseikan_of_the_Tokyo_National_Museum_20170323.jpg": {
+  "slug": "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the Heiseikan of Tokyo National Museum, the exhibition venue, seen from the forecourt",
+  "at": "2026-12-31T00:45:29.620Z"
  },
  "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/%2820260604_134849390%29_Staatsbibliothek_zu_Berlin%2C_Unter_den_Linden.jpg/3840px-%2820260604_134849390%29_Staatsbibliothek_zu_Berlin%2C_Unter_den_Linden.jpg": {
   "slug": "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",

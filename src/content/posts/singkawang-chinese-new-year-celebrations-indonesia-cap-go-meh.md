@@ -14,13 +14,13 @@ eventOffers:
   currency: IDR
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Chinese_New_Year_Celebration_%28Singapore_2014%29.jpg/3840px-Chinese_New_Year_Celebration_%28Singapore_2014%29.jpg
-  credit: 'Photo: Zexsen Xie / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/FESTIVAL_CAP_GO_MEH_2020_at_SINGKAWANG.jpg/3840px-FESTIVAL_CAP_GO_MEH_2020_at_SINGKAWANG.jpg
+  credit: 'Photo: Liuzhary / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Chinese_New_Year_Celebration_(Singapore_2014).jpg
+  source: https://commons.wikimedia.org/wiki/File:FESTIVAL_CAP_GO_MEH_2020_at_SINGKAWANG.jpg
   focus:
-    x: 50
-    'y': 50
+    x: 48
+    'y': 45
 gallery: []
 tags:
   - singkawang

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mexico-city-hilary-duff-in-mexico
-srcHash: 'bafd555cfca8'
+srcHash: '70b431e780e1'
 title: 'Hilary Duff en México: fechas, entradas y recinto (Ciudad de México)'
-description: La gira The Lucky Me Tour de Hilary Duff llega a México con dos noches agotadas en el Palacio de los Deportes de Ciudad de México, el 12 y el 13 de febrero de 2027. Se suma una función en el Auditorio Telmex de Guadalajara el 15 de febrero de 2027.
-quickAnswer: La gira The Lucky Me Tour de Hilary Duff llega a México con dos noches agotadas en el Palacio de los Deportes de Ciudad de México, el 12 y el 13 de febrero de 2027. Se suma una función en el Auditorio Telmex de Guadalajara el 15 de febrero de 2027. La promotora, OCESA, publica en ocesa.com.mx las entradas, las fechas y los recintos de los tres conciertos.
+description: La gira The Lucky Me Tour de Hilary Duff llega a México con dos noches en el Palacio de los Deportes de Ciudad de México, el 12 y el 13 de febrero de 2027. Se suma una función en el Auditorio Telmex de Guadalajara el 15 de febrero de 2027.
+quickAnswer: La gira The Lucky Me Tour de Hilary Duff llega a México con dos noches en el Palacio de los Deportes de Ciudad de México, el 12 y el 13 de febrero de 2027. Se suma una función en el Auditorio Telmex de Guadalajara el 15 de febrero de 2027. La promotora, OCESA, publica en ocesa.com.mx las entradas, las fechas y los recintos de los tres conciertos.
 faq:
   - q: ¿Cuáles son las fechas de Hilary Duff en México?
-    a: En Ciudad de México, las fechas son el 12 y el 13 de febrero de 2027, en el Palacio de los Deportes, y ambas noches tienen las entradas agotadas. A ellas se suma una función en Guadalajara, fechada el 15 de febrero de 2027, en el Auditorio Telmex. Los tres conciertos forman parte de The Lucky Me Tour.
+    a: En Ciudad de México, las fechas son el 12 y el 13 de febrero de 2027, en el Palacio de los Deportes. OCESA añadió la segunda noche cuando la primera se agotó en la preventa. A ellas se suma una función en Guadalajara, fechada el 15 de febrero de 2027, en el Auditorio Telmex. Los tres conciertos forman parte de The Lucky Me Tour.
   - q: ¿Dónde se venden las entradas?
     a: La promotora, OCESA, anuncia los tres conciertos en ocesa.com.mx con enlaces a la venta general. El club de fans oficial en México recoge además las fechas en hilaryduffmexico.com, que dispone de una versión en inglés. Quienes compran a través de los enlaces oficiales se libran de los revendedores callejeros que operan a las puertas de los grandes conciertos de Ciudad de México.
   - q: ¿Cómo se llega al Palacio de los Deportes?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches bajo una cúpula de cobre
 
-Imagine el momento en que se apagan las luces del recinto y regresan de golpe veinte años de estribillos coreados. Hilary Duff tiene programadas dos noches en Ciudad de México, el 12 y el 13 de febrero de 2027, y las entradas de ambas están agotadas. Las dos fechas forman parte de The Lucky Me Tour y su escenario es el Palacio de los Deportes, el recinto de techo de cobre que se construyó para los Juegos Olímpicos de 1968.
+Imagine el momento en que se apagan las luces del recinto y regresan de golpe veinte años de estribillos coreados. Hilary Duff tiene programadas dos noches en Ciudad de México, el 12 y el 13 de febrero de 2027. La segunda se añadió cuando la primera se agotó en la preventa. Las dos fechas forman parte de The Lucky Me Tour y su escenario es el Palacio de los Deportes, el recinto de techo de cobre que se construyó para los Juegos Olímpicos de 1968.
 
 La tercera cita mexicana es en Guadalajara, el 15 de febrero de 2027, en el Auditorio Telmex. En total, el paso de la gira por México suma tres conciertos en cuatro días, del 12 al 15 de febrero de 2027.
 
@@ -28,13 +28,13 @@ La tercera cita mexicana es en Guadalajara, el 15 de febrero de 2027, en el Audi
 
 El calendario es tan breve que se recuerda sin esfuerzo:
 
-- **12 de febrero de 2027:** Palacio de los Deportes, Ciudad de México (agotado)
-- **13 de febrero de 2027:** Palacio de los Deportes, Ciudad de México (agotado)
+- **12 de febrero de 2027:** Palacio de los Deportes, Ciudad de México
+- **13 de febrero de 2027:** Palacio de los Deportes, Ciudad de México
 - **15 de febrero de 2027:** Auditorio Telmex, Guadalajara
 
 OCESA, la promotora, publica en ocesa.com.mx las fechas, los recintos y los enlaces para comprar entradas. El club de fans oficial en México lleva hilaryduffmexico.com, que ofrece las mismas fechas también en inglés. Los precios, la apertura de puertas y el posible telonero los comunica la promotora y constan en la propia entrada.
 
-Al estar agotadas las dos noches de la capital, la reventa se dispara. Quienes compran únicamente a través de los enlaces oficiales se libran de los *revendedores*, que hacen su agosto en las banquetas a las puertas de los grandes conciertos de Ciudad de México.
+El club de fans oficial da por agotadas las dos noches de la capital, y la reventa se dispara. Quienes compran únicamente a través de los enlaces oficiales se libran de los *revendedores*, que hacen su agosto en las banquetas a las puertas de los grandes conciertos de Ciudad de México.
 
 ## El Domo de Cobre
 
@@ -48,7 +48,7 @@ El Palacio se encuentra dentro de la Ciudad Deportiva Magdalena Mixhuca, un gran
 
 El complejo queda al oriente del centro histórico, a un trayecto en taxi o en metro de los barrios donde se aloja la mayoría de los visitantes. La Línea 9 del Metro da servicio a la zona, y su estación Ciudad Deportiva debe el nombre al propio complejo. La información oficial del recinto indica el recorrido a pie desde la estación hasta los accesos, distribuidos alrededor del edificio.
 
-Muchos asistentes llegan en aplicaciones de transporte como Uber o DiDi. Sin embargo, antes de un concierto agotado las avenidas cercanas se congestionan con los vehículos que dejan pasajeros, y al terminar el atasco es todavía mucho mayor. Por eso, buena parte del público va en metro y decide cómo volver cuando ve el tamaño de la multitud.
+Muchos asistentes llegan en aplicaciones de transporte como Uber o DiDi. Sin embargo, antes de un gran concierto las avenidas cercanas se congestionan con los vehículos que dejan pasajeros, y al terminar el atasco es todavía mucho mayor. Por eso, buena parte del público va en metro y decide cómo volver cuando ve el tamaño de la multitud.
 
 Lo habitual es hospedarse en la Roma, la Condesa o el Centro Histórico. Los tres barrios ofrecen numerosos sitios para comer antes del concierto y tienen fácil conexión con Iztacalco.
 
@@ -77,4 +77,4 @@ Muchos seguidores llegan además con camisetas a juego, carteles hechos a mano o
 
 La función del 15 de febrero de 2027 corresponde al Auditorio Telmex, en Zapopan, municipio de la zona metropolitana de Guadalajara. Se trata de un moderno auditorio cubierto, situado cerca del centro cultural de la Universidad de Guadalajara. La ciudad está a unos 460 km al oeste de la capital.
 
-Entre ambas ciudades hay un vuelo nacional corto o un largo trayecto en autobús de primera clase. Muchos de los que se quedaron sin entrada para las noches agotadas de la capital ponen la mirada en el oeste. Guadalajara compensa el desvío con sus *tortas ahogadas*, su centro antiguo en torno a la catedral y las tiendas de artesanía de Tlaquepaque. El enlace de venta de esta función también está en ocesa.com.mx.
+Entre ambas ciudades hay un vuelo nacional corto o un largo trayecto en autobús de primera clase. Muchos de los que se quedan sin entrada para las noches de la capital ponen la mirada en el oeste. Guadalajara compensa el desvío con sus *tortas ahogadas*, su centro antiguo en torno a la catedral y las tiendas de artesanía de Tlaquepaque. El enlace de venta de esta función también está en ocesa.com.mx.

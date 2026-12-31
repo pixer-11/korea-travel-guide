@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: mexico-city-hilary-duff-in-mexico
-srcHash: 'bafd555cfca8'
+srcHash: '70b431e780e1'
 title: 希拉里·达芙墨西哥演唱会：日期、门票与场馆（墨西哥城）
-description: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日，两场门票均已售罄。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。
-quickAnswer: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日，两场门票均已售罄。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。三场演出的门票、日期和场馆都列在主办方OCESA的官网ocesa.com.mx上。
+description: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。
+quickAnswer: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。三场演出的门票、日期和场馆都列在主办方OCESA的官网ocesa.com.mx上。
 faq:
   - q: 希拉里·达芙墨西哥演唱会是哪几天？
-    a: 墨西哥城两场的日期为2027年2月12日和13日，地点在体育宫（Palacio de los Deportes），两晚门票均已售罄。瓜达拉哈拉加开的一场日期为2027年2月15日，地点在Auditorio Telmex。三场都属于“The Lucky Me Tour”巡演。
+    a: 墨西哥城两场的日期为2027年2月12日和13日，地点在体育宫（Palacio de los Deportes）。首场在预售中售罄后，OCESA加开了第二晚。瓜达拉哈拉加开的一场日期为2027年2月15日，地点在Auditorio Telmex。三场都属于“The Lucky Me Tour”巡演。
   - q: 门票在哪里卖？
     a: 主办方OCESA在ocesa.com.mx上列出了三场演出和公开发售链接。墨西哥官方歌迷会的网站hilaryduffmexico.com也有演出日期，并设有英文版。通过官方链接买票的歌迷，就不必跟墨西哥城大型演出场外的街头黄牛打交道。
   - q: 怎么去体育宫？
@@ -20,7 +20,7 @@ faq:
 
 ## 铜穹顶下的两个夜晚
 
-想象一下：场灯暗下，二十年来跟着唱过的副歌一齐涌回耳边。希拉里·达芙墨西哥城两场的日期为2027年2月12日和13日，两晚门票均已售罄。演出属于“The Lucky Me Tour”巡演，场地是体育宫（Palacio de los Deportes）。这座铜顶场馆当年为1968年奥运会而建。
+想象一下：场灯暗下，二十年来跟着唱过的副歌一齐涌回耳边。希拉里·达芙墨西哥城两场的日期为2027年2月12日和13日，首场在预售中售罄后加开了第二晚。演出属于“The Lucky Me Tour”巡演，场地是体育宫（Palacio de los Deportes）。这座铜顶场馆当年为1968年奥运会而建。
 
 墨西哥第三场演出紧随其后，日期为2027年2月15日，地点在瓜达拉哈拉的Auditorio Telmex。这样算下来，巡演墨西哥站从2027年2月12日到15日，四天三场。
 
@@ -28,13 +28,13 @@ faq:
 
 日程很短，一眼就能记住：
 
-- **2027年2月12日**：墨西哥城体育宫（已售罄）
-- **2027年2月13日**：墨西哥城体育宫（已售罄）
+- **2027年2月12日**：墨西哥城体育宫
+- **2027年2月13日**：墨西哥城体育宫
 - **2027年2月15日**：瓜达拉哈拉Auditorio Telmex
 
 主办方OCESA在ocesa.com.mx上发布演出日期、场馆和购票链接。hilaryduffmexico.com是墨西哥官方歌迷会的网站，同样的日期也有英文版可看。票价、入场时间和暖场嘉宾，都以主办方和门票上的信息为准。
 
-首都两晚门票均已售罄，转售市场自然热闹。只走官方链接购票的歌迷，就不必跟街头黄牛打交道。这些当地人称为*revendedores*的票贩子，常在墨西哥城大型演出场外的人行道上兜售门票。
+官方歌迷会的网站把首都两晚都标为售罄，转售市场自然热闹。只走官方链接购票的歌迷，就不必跟街头黄牛打交道。这些当地人称为*revendedores*的票贩子，常在墨西哥城大型演出场外的人行道上兜售门票。
 
 ## 铜穹顶
 
