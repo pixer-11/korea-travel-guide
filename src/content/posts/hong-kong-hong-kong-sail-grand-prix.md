@@ -29,9 +29,9 @@ tags:
 quickAnswer: The Hong Kong Sail Grand Prix dates are January 23-24, 2027, with SailGP's F50 catamarans racing in Victoria Harbour from a base at Kai Tak Cruise Terminal in Kowloon. Ticket and schedule details sit with the organiser, SailGP, on its official channels.
 faq:
   - q: When is the Hong Kong Sail Grand Prix?
-    a: The dates are January 23-24, 2027, with racing in Victoria Harbour.
+    a: The dates are January 23-24, 2027, with racing in Victoria Harbour. On both days the stadium opens at noon, racing runs from 1:30pm to 3pm, last entry is at 2:30pm and the stadium closes at 4:30pm.
   - q: Where is the venue?
-    a: The event base is Kai Tak Cruise Terminal, at the tip of the former Kai Tak airport runway on the Kowloon side of Victoria Harbour.
+    a: The event base is Kai Tak Cruise Terminal, at the tip of the former Kai Tak airport runway on the Kowloon side of Victoria Harbour. Enter through Baggage Hall A at 33 Shing Fung Road.
   - q: How do people get to Kai Tak Cruise Terminal?
     a: Most take the MTR to Kai Tak Station (Tuen Ma Line) or Kowloon Bay Station (Kwun Tong Line), then a taxi or bus to the runway tip. Taxi drivers know it as 啟德郵輪碼頭.
   - q: Where are tickets and the race schedule published?
@@ -42,6 +42,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://sailgp.com/races/2027/hong-kong-sail-grand-prix/overview/
+updatedDate: '2026-12-31'
 ---
 
 ## Foiling boats on the old runway
@@ -52,21 +53,21 @@ The American Express Hong Kong Sail Grand Prix moves this circuit into Victoria 
 
 ## Dates and the Kai Tak base
 
-The dates are January 23-24, 2027. The venue for both days is Kai Tak Cruise Terminal.
+The dates are January 23-24, 2027. The venue for both days is Kai Tak Cruise Terminal. The stadium opens at noon and closes at 4:30pm, with racing from 1:30pm to 3pm and last entry at 2:30pm.
 
-The terminal sits at the tip of the former Kai Tak airport runway, a long finger of reclaimed land pointing into the harbour on the Kowloon side. Kai Tak Runway Park runs along the same strip, and Kwun Tong's waterfront faces it across the water. Race-day ticketing, hospitality and the schedule sit with SailGP on its official channels.
+The terminal sits at the tip of the former Kai Tak airport runway, a long finger of reclaimed land pointing into the harbour on the Kowloon side. Kai Tak Runway Park runs along the same strip, and Kwun Tong's waterfront faces it across the water. Race-day ticketing, hospitality and the schedule sit with SailGP on its official channels. Anyone under 18 must be accompanied by an adult throughout the event. There is no re-entry.
 
 In a SailGP weekend, fleet races run across both days and a final decides the event winner. Each race is short, usually over in well under half an hour, so the action comes in quick bursts and not as one long session.
 
 ## Reaching the terminal
 
-The runway tip is a long way from any MTR platform, so most people finish the trip by road.
+The runway tip is a long way from any MTR platform, so most people finish the trip by road. The main entrance is at Baggage Hall A, 33 Shing Fung Road.
 
 - **MTR:** Kai Tak Station (Tuen Ma Line) and Kowloon Bay Station (Kwun Tong Line) are the closest rail stops. From either, spectators usually carry on by taxi or bus.
 - **Taxi:** red urban taxis cover Kowloon. Ask for "Kai Tak Cruise Terminal" or show the Chinese name, 啟德郵輪碼頭.
 - **Stay:** visitors usually base themselves in Tsim Sha Tsui or Kowloon Bay. Taxi rides from either are short.
 
-January in Hong Kong is cool and mostly dry. The northeast monsoon brings the steady breeze sailing needs, and it gets cold on an open runway, so spectators tend to carry a windproof layer.
+Each spectator can bring one small bag measuring no more than 30cm by 30cm plus one clutch or purse. January in Hong Kong is cool and mostly dry. The northeast monsoon brings the steady breeze sailing needs, and it gets cold on an open runway, so spectators tend to carry a windproof layer.
 
 ## Race day in Hong Kong
 

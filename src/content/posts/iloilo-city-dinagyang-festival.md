@@ -1,6 +1,6 @@
 ---
 title: 'Dinagyang Festival: Dates, Tickets & Venue (Iloilo)'
-description: The Dinagyang Festival in Iloilo City takes place on Sunday, January 24, 2027, the fourth Sunday of January, when its street dancing competition fills the downtown streets.
+description: The Dinagyang Festival in Iloilo City runs from January 22 to 24, 2027, with its main street dancing competition on Sunday, January 24.
 country: Philippines
 region: Iloilo
 category: event
@@ -33,12 +33,12 @@ gallery:
 tags:
   - iloilo
   - event
-quickAnswer: The Dinagyang Festival in Iloilo City takes place on Sunday, January 24, 2027, the fourth Sunday of January, when its street dancing competition fills the downtown streets. It honours the Santo Niño, the Child Jesus. Watching from the street along the route is free; the stands around the judging areas are the part that usually needs a ticket.
+quickAnswer: The Dinagyang Festival in Iloilo City runs from January 22 to 24, 2027, with its main street dancing competition on Sunday, January 24. It honours the Santo Niño, the Child Jesus. Watching from the three designated streets is free, while the stands at the judging areas need a ticket.
 faq:
   - q: When is Dinagyang Festival 2027?
     a: The main street dancing day is Sunday, January 24, 2027. Dinagyang is always held on the fourth Sunday of January, and religious events take place in the days before it.
   - q: Do I need a ticket to watch Dinagyang?
-    a: No ticket is needed to watch from the street along the route. Seats in the stands at the judging areas are ticketed and sold through the festival organiser, which also publishes the official schedule.
+    a: No ticket is needed to watch from the three streets designated for public viewing on January 24. Seats in the stands at the judging areas are ticketed and sold through the festival organiser, which also publishes the official schedule.
   - q: Where does Dinagyang take place?
     a: Mostly in downtown Iloilo City. Tribes dance along a route with judging areas, and the religious events centre on San Jose Placer Church at Plaza Libertad and the Iloilo River.
   - q: How do I get to Iloilo City for the festival?
@@ -48,6 +48,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Drums on the fourth Sunday
@@ -68,7 +69,7 @@ The religious side happens mostly in the days before Sunday:
 
 ## Seats, sidewalks and the heat
 
-Most people watch for free from the sidewalk along the route. The covered and uncovered stands at the judging areas are ticketed. They give you the full routines, which tribes perform at the judging points and not between them. The festival organiser handles seat sales and publishes the schedule and route on its official channels.
+Three streets are designated for free public viewing of the street dancing competition on January 24: parts of JM Basa, Quezon and Guanco streets. The covered and uncovered stands at the judging areas are ticketed. They give you the full routines, which tribes perform at the judging points and not between them. The festival organiser handles seat sales and publishes the schedule and route on its official channels.
 
 Locals who watch from the street usually claim a spot hours before the first tribe arrives, since the curbs fill up fast. They bring the following:
 

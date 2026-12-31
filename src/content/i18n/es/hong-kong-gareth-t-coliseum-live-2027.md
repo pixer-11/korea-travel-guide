@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hong-kong-gareth-t-coliseum-live-2027
-srcHash: '661c8f3e94b0'
+srcHash: 'fac96c2125ac'
 title: 'Gareth.T Coliseum Live 2027: fechas, entradas y recinto (Hong Kong)'
 description: Gareth.T Coliseum Live 2027 son cuatro noches de conciertos en el Hong Kong Coliseum de Hung Hom, del 20 al 23 de enero de 2027. Con ellos, el cantautor se estrena en este recinto.
 quickAnswer: Gareth.T Coliseum Live 2027 son cuatro noches de conciertos en el Hong Kong Coliseum de Hung Hom, del 20 al 23 de enero de 2027. Con ellos, el cantautor se estrena en este recinto. URBTIX publica las entradas y el programa en urbtix.hk. Desde la estación de Hung Hom del MTR, por la salida D4/D5, se llega a pie en 3-4 minutos.
 faq:
   - q: ¿Cuáles son las fechas de Gareth.T Coliseum Live 2027?
-    a: Son cuatro noches, del 20 al 23 de enero de 2027. Los cuatro conciertos tienen como escenario el Hong Kong Coliseum de Hung Hom.
+    a: Son cuatro noches, del 20 al 23 de enero de 2027. Los cuatro conciertos son a las 20:15 en el Hong Kong Coliseum de Hung Hom. No se admite a menores de 6 años.
   - q: ¿Dónde se venden las entradas?
     a: La venta de entradas corre a cargo de URBTIX, en urbtix.hk. En esa misma web se publican también los planos de asientos, los precios y el programa de cada noche.
   - q: ¿Cómo se llega al Hong Kong Coliseum?
@@ -20,7 +20,7 @@ faq:
 
 ## Cuatro noches en Hung Hom
 
-Las fechas son del 20 al 23 de enero de 2027. Los cuatro conciertos tienen lugar en el Hong Kong Coliseum y suponen el estreno de Gareth.T en este recinto. Para un cantautor de Hong Kong, encadenar varias noches en el Coliseum es un auténtico salto de categoría. No son pocas las carreras locales que se miden por la primera vez que un artista llega hasta aquí.
+Las fechas son del 20 al 23 de enero de 2027, con inicio de cada concierto a las 20:15. Los cuatro conciertos tienen lugar en el Hong Kong Coliseum y suponen el estreno de Gareth.T en este recinto. Para un cantautor de Hong Kong, encadenar varias noches en el Coliseum es un auténtico salto de categoría. No son pocas las carreras locales que se miden por la primera vez que un artista llega hasta aquí.
 
 Cuatro noches seguidas significan, además, cuatro públicos distintos. Quienes no consiguen asiento para el fin de semana suelen fijarse en las fechas entre semana. Las entradas de cada noche se venden por separado.
 
@@ -32,7 +32,7 @@ Esa planta de cuatro lados explica por qué la mayoría de los conciertos se mon
 
 ## Entradas y acceso
 
-Las entradas de las cuatro noches se venden a través de URBTIX, la principal red de venta de Hong Kong para espectáculos y grandes recintos, en urbtix.hk. Allí se publican también los planos de asientos, los precios y el programa de cada fecha. URBTIX es el canal oficial, y el público de conciertos de Hong Kong suele desconfiar de la reventa en cualquier otro sitio.
+Las entradas de las cuatro noches se venden a través de URBTIX, la principal red de venta de Hong Kong para espectáculos y grandes recintos, en urbtix.hk. Allí se publican también los planos de asientos, los precios y el programa de cada fecha. URBTIX es el canal oficial. Las entradas adjudicadas por sorteo se recogen en los puntos de venta o en los terminales de autoservicio de URBTIX con la tarjeta de crédito utilizada para comprarlas. No se admite a menores de 6 años. El público de conciertos de Hong Kong suele desconfiar de la reventa en cualquier otro sitio.
 
 Llegar es sencillo:
 

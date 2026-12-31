@@ -35,13 +35,14 @@ faq:
   - q: How do people usually get there?
     a: Most attendees use Gojek or Grab, or park in the mall's car park. Weekend traffic around Jalan Casablanca is heavy, and ride-hailing gets busy right after the 21:00 finish.
   - q: Where are tickets sold?
-    a: Ticket categories, seating plans and prices are listed on the tour promoter's official ticketing page.
+    a: Tickets are sold through LOKET, which lists the ticket categories and the seating plan. The concert is at 7pm.
   - q: Is Jakarta the only stop?
     a: No. Jakarta is one of nine cities on the AKMU Asia Tour 2027 [AKDONGDEUL].
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.loket.com/event/akmu-asia-tour-2027-akdongdeul-in-jakarta_wJDg
+updatedDate: '2026-12-31'
 ---
 
 ## The Jakarta date
@@ -63,7 +64,7 @@ The Kasablanka Hall is a convention-style hall built into the Kota Kasablanka ma
 
 The hall itself is a flat-floored, indoor room with no open-air section. Its stage-to-back distance is short compared with Jakarta's stadiums. For a duo whose sets lean on acoustic guitar and piano ballads, that scale suits the music.
 
-Seating plans and ticket categories come from the promoter's official ticketing page. Prices are listed there and nowhere else.
+Tickets are sold through LOKET, which lists the seating plan and the ticket categories. The concert is at 7pm local time.
 
 ## Getting to Kokas on a Saturday night
 

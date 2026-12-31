@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Ellerslie Racecourse
 eventOrganizer:
-  name: New Zealand Bloodstock
-  url: https://www.nzb.co.nz/
+  name: Auckland Thoroughbred Racing
+  url: https://www.aucklandracing.co.nz/racedays/karaka-millions/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/9/98/Ellerslie_Racecourse_Main_Stands.jpg
@@ -26,36 +26,36 @@ gallery: []
 tags:
   - auckland
   - event
-quickAnswer: TAB Karaka Millions is a Thoroughbred race meeting at Ellerslie Racecourse in Auckland, and the 2027 date is Saturday, January 23, 2027. The organiser, New Zealand Bloodstock, publishes tickets and the race card on its official channels. Most racegoers reach Ellerslie by train, taking the South City line to Ellerslie or Greenlane station.
+quickAnswer: TAB Karaka Millions is a Thoroughbred race meeting at Ellerslie Racecourse in Auckland, and the 2027 date is Saturday, January 23, 2027. The organiser, Auckland Thoroughbred Racing, sells tickets through Flicket. Racegoers coming by train use Greenlane station on the South City line.
 faq:
   - q: When is the TAB Karaka Millions 2027?
-    a: The date for the 2027 edition is Saturday, January 23, 2027, at Ellerslie Racecourse in Auckland. New Zealand Bloodstock, the organiser, publishes the race card and start times on its official channels.
+    a: The date for the 2027 edition is Saturday, January 23, 2027, at Ellerslie Racecourse in Auckland. Auckland Thoroughbred Racing organises the race day.
   - q: Where is the TAB Karaka Millions held?
     a: At Ellerslie Racecourse in the suburb of Ellerslie, about 8km southeast of central Auckland. It is not held at Karaka itself. Karaka is where the yearling sales happen, about 35km south of the city.
   - q: How do I get to Ellerslie Racecourse by public transport?
     a: Take the South City line from Waitematā (Britomart) to Greenlane station, which is a short walk from the course. Ellerslie station is a slightly longer walk and comes out in Ellerslie village, where there are bars and cafés.
   - q: Where are tickets sold?
-    a: Tickets and hospitality packages are sold through New Zealand Bloodstock's official channels and the racecourse. The prices for each enclosure are listed there.
+    a: Auckland Thoroughbred Racing sells general admission tickets through Flicket.
   - q: What do people wear to the Karaka Millions?
     a: 'Racegoers dress smart for midsummer: linen suits, summer dresses, hats and fascinators. Each enclosure has its own dress standards, set by the racecourse. Sun protection and shoes that cope with grass make the day easier.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://aucklandthoroughbredracing.flicket.co.nz/events/6535bc3c-9255-493a-8e41-5690c2bd059c/reservation
 ---
 
 ## A race day built on a sale ring
 
-The Karaka Millions starts at an auction. The horses running here are graduates of New Zealand Bloodstock's yearling sales, held at the Karaka sales complex in south Auckland. That is why the meeting carries the name of a rural township rather than the racecourse it runs at.
+The Karaka Millions starts at an auction. The horses running in the Karaka Millions features are graduates of New Zealand Bloodstock's yearling sales, held at the Karaka sales complex in south Auckland. That is why the meeting carries the name of a rural township rather than the racecourse it runs at.
 
-Restricting entry to sales graduates gives the day its particular tension. Breeders, buyers and syndicate owners turn up to see whether the young horses they bought or sold can actually run. The prize money puts these among New Zealand's richest races, and the feature for two-year-olds is the one most of the crowd comes to watch.
+Restricting entry to sales graduates gives the Karaka Millions features their particular tension. The day's programme also includes the Group One Shaw's Railway. Breeders, buyers and syndicate owners turn up to see whether the young horses they bought or sold can actually run. The prize money puts these among New Zealand's richest races, and the feature for two-year-olds is the one most of the crowd comes to watch.
 
 ## Date and venue for 2027
 
-The 2027 edition is dated Saturday, January 23, 2027. The venue is Ellerslie Racecourse, Auckland's main Thoroughbred track and the home of Auckland Thoroughbred Racing. The organiser is New Zealand Bloodstock.
+The 2027 edition is dated Saturday, January 23, 2027. The venue is Ellerslie Racecourse, Auckland's main Thoroughbred track and the home of Auckland Thoroughbred Racing. The organiser is Auckland Thoroughbred Racing.
 
-Late January is midsummer in Auckland. Most of the year's yearling sales week falls around this point in the calendar, which keeps the racing and the trading close together. Start times, the full race card and fields are published on New Zealand Bloodstock's official channels and through the racecourse.
+Late January is midsummer in Auckland. Most of the year's yearling sales week falls around this point in the calendar, which keeps the racing and the trading close together. Start times, the full race card and fields are published through the racecourse.
 
 ## Inside Ellerslie
 
@@ -69,7 +69,7 @@ The parade ring is where the serious form students gather. The horses are led ar
 
 The train is the straightforward option. Here are the stations to know on Auckland's South City line:
 
-- **Greenlane station**: a short walk to the Green Lane East side of the course, and the stop most racegoers use.
+- **Greenlane station**: the racecourse's recommended stop, a short walk from the Green Lane East side of the course.
 - **Ellerslie station**: in Ellerslie village, a little further on foot, with cafés and bars along Main Highway for after the last race.
 - **Waitematā (Britomart)**: a city-centre station on the South City line's loop.
 

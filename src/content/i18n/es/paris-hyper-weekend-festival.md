@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-hyper-weekend-festival
-srcHash: '860228be7ad3'
+srcHash: '36936fd5947d'
 title: 'Hyper Weekend Festival en París: fechas, entradas y sede'
 description: El Hyper Weekend Festival es el fin de semana de música contemporánea de Radio France en París. Las fechas de su sexta edición son del 22 al 24 de enero de 2027, en la Maison de la Radio et de la Musique del distrito XVI.
 quickAnswer: El Hyper Weekend Festival es el fin de semana que Radio France dedica en París a la música contemporánea. Las fechas de su sexta edición son del 22 al 24 de enero de 2027, y la sede es la Maison de la Radio et de la Musique, en el distrito XVI. Los conciertos se reparten entre las salas y los estudios del edificio, y en la web de Radio France figuran el programa y los enlaces para comprar entradas. La estación más cercana es Avenue du Président Kennedy, de la línea C del RER, y Ranelagh, de la línea 9 del metro, también queda cerca.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a la Maison de la Radio et de la Musique?
     a: La parada más cercana es Avenue du Président Kennedy, de la línea C del RER. Ranelagh, en la línea 9, queda cerca y desde Passy, en la línea 6, hay que caminar algo más. Desde la orilla izquierda, la estación de Bir-Hakeim, de la línea 6, está al otro lado del puente de Bir-Hakeim.
   - q: ¿Dónde se consultan el programa y las entradas?
-    a: El festival lo organiza Radio France, y en su web figuran el programa y los enlaces de venta de entradas de cada concierto. La taquilla situada en el interior de la Maison de la Radio et de la Musique vende las entradas de los conciertos de Radio France. Los precios aparecen en la página de venta de cada concierto.
+    a: El festival lo organiza Radio France, y en su web figuran el programa y los enlaces de venta de entradas de cada concierto. La taquilla situada en el interior de la Maison de la Radio et de la Musique vende las entradas de los conciertos de Radio France. Se necesita una entrada distinta para cada sala que exija entrada. Para los conciertos de Déjà Demain en el Foyer C no hace falta entrada.
   - q: ¿Qué parte del fin de semana conviene reservarse para el festival?
     a: A lo largo de los tres días, los conciertos se reparten entre varias salas y estudios. Hay quien asiste a una sola velada en el Auditorium, mientras que otros encadenan varios conciertos más breves y pasan una jornada completa en el edificio.
   - q: ¿Qué se puede hacer en los alrededores entre concierto y concierto?
@@ -36,7 +36,7 @@ El festival nació en enero de 2022 y desde entonces ha conservado su lugar a co
 
 El organizador es Radio France, y en su web figuran el programa del festival y los enlaces de venta de entradas. Al formar parte de la temporada de la sede, los conciertos aparecen junto al resto de la actividad de la Maison de la Radio et de la Musique. La taquilla del propio edificio vende también entradas para los conciertos de Radio France.
 
-Los precios de cada concierto aparecen en las páginas de venta. Radio France suele fijar unas tarifas pensadas para atraer a un público amplio en sus citas de música contemporánea, y no solo a los melómanos habituales. Hay quien elige un único gran concierto nocturno; otros prefieren encadenar varias propuestas más breves hasta completar una jornada entera.
+Se necesita una entrada distinta para cada sala que exija entrada. Para los conciertos de Déjà Demain en el Foyer C no hace falta entrada. Hay quien elige un único gran concierto nocturno; otros prefieren encadenar varias propuestas más breves hasta completar una jornada entera.
 
 ## Cómo llegar a la avenue du Président Kennedy
 
@@ -59,7 +59,7 @@ Radio France cuenta además con sus propias formaciones: el Orchestre National d
 
 ## Cómo entrar en la Maison de la Radio
 
-Algunas costumbres ayudan a que el fin de semana transcurra sin contratiempos. En la mayoría de los recintos de París se revisan los bolsos a la entrada, y este edificio no es una excepción. Quienes asisten a varios conciertos en un mismo día suelen ir con poco equipaje.
+Algunas costumbres ayudan a que el fin de semana transcurra sin contratiempos. A la entrada se revisan los bolsos y no se admite equipaje de ningún tamaño. Para asistir a un concierto, los niños deben ser mayores de 3 años.
 
 - **Saludar primero.** En París, decir «bonjour» antes de dirigir cualquier pregunta a los acomodadores o a la taquilla no es opcional: se da por hecho.
 - **Fijarse en el tipo de localidad.** Las entradas con la indicación *placement libre* corresponden a asientos no numerados, y es entonces cuando se forma cola a la puerta del estudio. Con localidades numeradas desaparece esa presión.

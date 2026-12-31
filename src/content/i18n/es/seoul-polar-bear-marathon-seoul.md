@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-polar-bear-marathon-seoul
-srcHash: '0761e2ad8515'
+srcHash: '980cdb770a4a'
 title: 'Polar Bear Marathon Seoul: fechas, inscripciones y lugar de salida (Seúl)'
 description: 'La Polar Bear Marathon Seoul es una carrera invernal con tres distancias: media maratón, 10K y 5K.'
 quickAnswer: 'La Polar Bear Marathon Seoul es una carrera invernal con tres distancias: media maratón, 10K y 5K. La fecha de la edición de 2027 es el sábado 23 de enero de 2027. La salida es a las 09:00 desde la explanada Yeongrongi Eokssae (Yeongrongi Eokssae Field), situada bajo el puente Sinjeong, junto al arroyo Anyangcheon, en el suroeste de Seúl. Las cuotas de inscripción, los tiempos de corte y el mapa del recorrido figuran en la página de inscripción del organizador.'
@@ -9,16 +9,16 @@ faq:
   - q: ¿Cuándo es la Polar Bear Marathon Seoul de 2027?
     a: La fecha es el sábado 23 de enero de 2027, con salida a las 09:00.
   - q: ¿Dónde está la salida?
-    a: La salida está en la explanada Yeongrongi Eokssae, bajo el puente Sinjeong (신정교), a orillas del arroyo Anyangcheon, en el suroeste de Seúl, entre los distritos de Yangcheon-gu y Guro-gu. Si busca 신정교 en Naver Map o KakaoMap, obtendrá la ruta a pie para bajar hasta la explanada.
+    a: La salida está en la explanada Yeongrongi Eokssae, bajo el puente Sinjeong (신정교), en la orilla del arroyo Anyangcheon que corresponde a Yeongdeungpo, en el suroeste de Seúl. Si busca 신정교 en Naver Map o KakaoMap, obtendrá la ruta a pie para bajar hasta la explanada.
   - q: ¿Qué distancias hay?
     a: 'Hay tres: media maratón, 10K y 5K. Las tres parten de la misma explanada junto al río.'
   - q: ¿Cuánto frío hace y qué ropa llevan los corredores?
     a: A finales de enero suele darse el periodo más frío del año en Seúl, y a las 9 de la mañana las orillas despejadas del arroyo están a menudo bajo cero. Lo habitual es llevar guantes, un cuello térmico y, hasta la salida, una prenda desechable sobre la equipación de carrera.
   - q: ¿Cómo llega allí la mayoría de la gente?
-    a: La mayoría de los corredores va en metro. El ramal Sinjeong de la Línea 2 da servicio a esta zona de Yangcheon-gu, y desde las estaciones cercanas se llega a pie hasta el terraplén, desde donde se baja al paseo. Las mañanas de carrera hay poco aparcamiento cerca de la explanada.
+    a: La mayoría de los corredores va en metro. La estación más cercana es Dorimcheon, en el ramal Sinjeong de la Línea 2, y la salida 2 conduce al puente Sinjeong y a la explanada del lado de Yeongdeungpo. Las mañanas de carrera hay poco aparcamiento cerca de la explanada.
 ---
 
-## Salida a las 9 de la mañana en pleno invierno
+## Salida por la mañana en pleno invierno
 
 El nombre no es casual. La Polar Bear Marathon de 2027 cae en sábado 23 de enero de 2027, con salida a las 09:00. Finales de enero suele ser la época más fría del año en Seúl, y a esa hora la ribera del río a menudo sigue bajo cero.
 
@@ -37,7 +37,7 @@ El tablero del puente protege en parte la zona de salida del viento y del aguani
 
 ## El Anyangcheon en enero
 
-El recorrido es el propio Anyangcheon. Este arroyo, uno de los principales afluentes de Seúl, atraviesa hacia el norte el suroeste de la ciudad hasta desembocar en el río Han. En este tramo marca la frontera entre Yangcheon-gu, donde se levantan las torres de viviendas de Mokdong, y Guro-gu.
+El recorrido es el propio Anyangcheon. Este arroyo, uno de los principales afluentes de Seúl, atraviesa hacia el norte el suroeste de la ciudad hasta desembocar en el río Han. La explanada de la carrera está en la orilla del arroyo que corresponde a Yeongdeungpo.
 
 Por ambas orillas discurren paseos asfaltados pensados para peatones y ciclistas. Son prácticamente llanos, algo que favorece a una carrera de invierno. El aire frío y en calma y un terreno sin desniveles se acercan a las condiciones ideales para correr, y muchos corredores aprovechan las pruebas de enero para medir su forma a principios de temporada.
 
@@ -57,7 +57,7 @@ Las cuotas de inscripción, los tiempos de corte, la recogida de dorsales y el t
 
 Desde la calle hay que caminar hasta la explanada, así que el destino es el arroyo y no la puerta de una estación. Busque **신정교 (puente Sinjeong)** en Naver Map o KakaoMap. En Corea, ambas aplicaciones resuelven el transporte público de Seúl y las rutas a pie mucho mejor que Google Maps.
 
-El ramal Sinjeong de la Línea 2 da servicio a este lado de Yangcheon-gu. Varias de sus estaciones quedan a poca distancia a pie del terraplén del Anyangcheon, y el último tramo consiste en bajar por escaleras o rampas hasta el paseo.
+La estación más cercana es Dorimcheon, en el ramal Sinjeong de la Línea 2, y la salida 2 lleva al puente Sinjeong. Varias de sus estaciones quedan a poca distancia a pie del terraplén del Anyangcheon, y el último tramo consiste en bajar por escaleras o rampas hasta el paseo.
 
 La mayoría de los corredores va en metro, pagando con la tarjeta T-money o con una tarjeta bancaria sin contacto. En Seúl, las mañanas de carrera apenas hay aparcamiento cerca de las áreas de carrera ribereñas. Los sábados el metro funciona con su horario habitual de fin de semana desde primera hora, por lo que llegar en tren a una salida a las 9 resulta sencillo.
 

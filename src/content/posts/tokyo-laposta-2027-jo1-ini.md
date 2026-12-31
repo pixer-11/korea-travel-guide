@@ -29,26 +29,27 @@ tags:
 quickAnswer: LAPOSTA 2027 (JO1 & INI) has two dates, January 23 and 24, 2027, and the tickets are for Tokyo Dome in Bunkyo, Tokyo. The festival belongs to the LAPONE Entertainment label, and LAPONE publishes the ticket and schedule details through its own official channels. JR Suidobashi Station and Korakuen Station on the Tokyo Metro both sit a few minutes' walk from the dome.
 faq:
   - q: What are the dates and venue for LAPOSTA 2027?
-    a: The dates are January 23 and 24, 2027. Tokyo Dome in Bunkyo, Tokyo, is the venue for both nights.
+    a: The dates are January 23 and 24, 2027. Tokyo Dome in Bunkyo, Tokyo, is the venue for both nights. Saturday is doors at 4pm and show at 6pm, and Sunday is doors at 3pm and show at 5pm.
   - q: Which station is closest to Tokyo Dome?
     a: JR Suidobashi Station on the Chuo-Sobu Line is closest, and its east exit opens towards Tokyo Dome City. Korakuen Station (Marunouchi and Namboku lines) and Kasuga Station (Oedo and Mita lines) are also within a few minutes' walk.
   - q: How are tickets for LAPOSTA 2027 sold?
-    a: LAPONE Entertainment, the organiser, publishes the ticketing details through its official channels. Japanese concerts like this one are usually sold by lottery, with fan-club rounds first, and the tickets are often digital and tied to the buyer's name.
+    a: LAPONE Entertainment, the organiser, publishes the ticketing details through its official channels. Japanese concerts like this one are usually sold by lottery, with fan-club rounds first. Children under three can't enter, and everyone aged three and over needs a ticket.
   - q: Who is on the LAPOSTA 2027 bill?
-    a: LAPOSTA is the label festival of LAPONE Entertainment. The 2027 bill lists JO1 and INI.
+    a: LAPOSTA is the label festival of LAPONE Entertainment. The 2027 bill lists JO1, INI, DXTEEN, KO1KEYZ, ME:I and IS:SUE.
   - q: What is there to do near Tokyo Dome before the show?
     a: Tokyo Dome City surrounds the stadium, with shops, restaurants and amusement rides. Koishikawa Korakuen, a 17th-century landscape garden, sits just west of the dome.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://lapone.jp/feature/laposta2027
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights, one label
 
-LAPOSTA is LAPONE Entertainment's own festival. Its bill pairs the label's two big boy groups: JO1, formed through the first season of *Produce 101 Japan*, and INI, formed through the second. The 2027 dates are January 23 and 24, and the venue for both nights is Tokyo Dome.
+LAPOSTA is LAPONE Entertainment's own festival. Its six-group bill includes JO1, formed through the first season of *Produce 101 Japan*, and INI, formed through the second. DXTEEN, KO1KEYZ, ME:I and IS:SUE complete the line-up. The 2027 dates are January 23 and 24, and the venue for both nights is Tokyo Dome. Doors are at 4pm for a 6pm show on Saturday and at 3pm for a 5pm show on Sunday.
 
-The label format sets it apart from a solo tour. The audience mixes both fandoms, JO1's JAM and INI's MINI. Many fans carry merchandise for both groups.
+The label format sets it apart from a solo tour. The audience mixes fans of all six groups, including JO1's JAM and INI's MINI. Many fans carry merchandise for both JO1 and INI.
 
 ## Inside Tokyo Dome
 
@@ -72,9 +73,9 @@ After the encore, staff usually release the crowd in blocks. Suidobashi platform
 Japanese arena shows run on habits that surprise first-timers. LAPONE publishes ticketing details for LAPOSTA through its official channels. These habits are common at Tokyo Dome concerts:
 
 - **Lottery, not first-come.** Japanese concert tickets are usually allocated by lottery. Fan-club members get the earliest rounds, followed by general public rounds.
-- **Named, digital tickets.** Digital tickets tied to a phone app are common, and photo ID checks at the gate are routine. Seat numbers often appear only on the day.
+- **Named, digital tickets.** Companions each need a Plus member ID and normally receive their own ticket through the Tixplus app before the day. Seat numbers often appear only on the day.
 - **Goods lines.** Official merchandise stalls typically open hours before the show. Queues for limited items can stretch around Tokyo Dome City.
-- **Penlights and fan fans.** The official penlight is part of the show. Fans usually keep uchiwa (hand fans) below head height so the people behind can see.
+- **Penlights and hand fans.** The official penlight is part of the show. Fans usually keep uchiwa (hand fans) below head height so the people behind can see.
 - **No filming.** Taking photos or video during the performance is generally prohibited. Staff do enforce it.
 - **Coin lockers fill fast.** Lockers at Suidobashi and inside Tokyo Dome City run out on big concert days, and large bags are a nuisance in the stands.
 

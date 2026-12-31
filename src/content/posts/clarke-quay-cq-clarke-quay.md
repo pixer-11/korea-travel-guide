@@ -30,62 +30,43 @@ place:
 tags:
   - clarke quay
   - top attraction
-quickAnswer: >-
-  CQ @ Clarke Quay is the cluster of restored 19th-century godowns (riverside
-  warehouses) at 3 River Valley Road that anchors Clarke Quay's restaurant and
-  nightlife scene along the Singapore River. Come for riverside dining and bars
-  by day or evening, expect a lively, crowded scene after dark (especially
-  Thursday–Saturday), and pair it with a river walk to Boat Quay or Fort Canning
-  Park. Nearest MRT is Clarke Quay (North East Line), Exit E, right at the site.
+quickAnswer: CQ @ Clarke Quay is the cluster of restored 19th-century godowns (riverside warehouses) at 3 River Valley Road that anchors Clarke Quay's restaurant and nightlife scene along the Singapore River. Come for riverside dining and bars by day or evening, expect a lively, crowded scene after dark (especially Thursday–Saturday), and pair it with a river walk to Boat Quay or Fort Canning Park. Clarke Quay MRT on the North East Line and Fort Canning MRT are both about five minutes away on foot.
 faq:
   - q: What is the nearest MRT station to CQ @ Clarke Quay?
-    a: >-
-      Clarke Quay Station on the North East Line — take Exit E, which puts you
-      right at the riverside cluster.
+    a: Clarke Quay Station on the North East Line is about a five-minute walk from the riverside cluster. Fort Canning MRT is about the same distance away.
   - q: How much does it cost to visit?
-    a: >-
-      There's no entry fee to walk around the district; costs come from dining,
-      drinks, or activities like the reverse bungy. Prices vary by outlet, so
-      check menus on-site or the venue's listing before committing.
+    a: You can walk around the district without a ticket. Dining, drinks and activities such as Slingshot are separate. Prices vary by outlet, so check the menu before you order.
   - q: What's the best time of day to go?
-    a: >-
-      Late afternoon through early evening, so you catch daylight over the river
-      and the lantern-lit atmosphere after dark. Weeknights are calmer than
-      Thursday–Saturday, when the area gets busy with nightlife crowds.
+    a: Late afternoon through early evening, so you catch daylight over the river and the lantern-lit atmosphere after dark. Monday to Wednesday evenings are calmer than Thursday to Saturday nights, when the area gets busy with nightlife crowds.
   - q: How long should I plan to spend there?
-    a: >-
-      An hour or two is enough for a walk and photos; half a day if you're
-      combining a riverside meal with walking to Boat Quay or Fort Canning Park.
+    a: An hour or two is enough for a walk and photos; half a day if you're combining a riverside meal with walking to Boat Quay or Fort Canning Park.
   - q: What else is nearby worth visiting?
-    a: >-
-      Boat Quay is about a 10-minute riverside walk away with more restaurant
-      options, and Fort Canning Park offers a quieter, green escape a short walk
-      uphill from the river.
+    a: Boat Quay is about a 10-minute riverside walk away with more restaurant options, and Fort Canning Park offers a quieter, green escape a short walk uphill from the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
 CQ @ Clarke Quay is the commercial heart of one of Singapore's most photographed riverside districts, a row of shophouse-style godowns built in the 19th century as warehouses for goods moving along the Singapore River, now repurposed into restaurants, bars, and nightlife venues. The pastel-colored facades, covered walkways, and riverfront promenade make it a reliable spot for an evening out, whether you're after cocktails, seafood, or simply a walk along the water with the Central Business District skyline as backdrop.
 
-With a 4.5 rating across nearly 46,000 reviews, it's firmly on the well-trodden tourist circuit rather than a quiet find. Plan around that rather than expecting solitude.
+It's a popular stop on Singapore's tourist circuit. Plan around that rather than expecting solitude.
 
 ## Getting there
 
-The site sits at 3 River Valley Road, directly served by Clarke Quay MRT station (North East Line, purple line). Take Exit E and you emerge almost at the doorstep. If you're coming from Dhoby Ghaut or Chinatown, it's one of the more convenient stations on the network. Alternatively, it's a 10–15 minute walk from Raffles Place or City Hall MRT along the river, which is a pleasant route in the early evening once the heat breaks.
+The site sits at 3 River Valley Road, about a five-minute walk from Clarke Quay MRT station on the purple North East Line. Fort Canning MRT is also about five minutes away on foot. If you're coming from Dhoby Ghaut or Chinatown, it's one of the more convenient stations on the network. Alternatively, it's a 10–15 minute walk from Raffles Place or City Hall MRT along the river, which is a pleasant route in the early evening once the heat breaks.
 
-Taxis and ride-hail drop-offs cluster along Read Bridge and Unity Street; traffic here gets heavy on weekend nights, so factor in extra time. Bumboats and river cruises also stop nearby, linking Clarke Quay to Boat Quay and Robertson Quay.
+The designated taxi stand is C01 on River Valley Road. Allow extra time for traffic on weekend nights. Bumboats and river cruises also stop nearby, linking Clarke Quay to Boat Quay and Robertson Quay.
 
 ## What to see and do
 
-The godowns themselves are worth a slow look, many retain original timber shutters, five-foot ways, and loading-bay architecture even after conversion into restaurants and bars. Riverside tables are the main draw: expect a mix of Singaporean, Thai, Japanese, and Western dining options, plus late-night bars and clubs that give the district its nightlife reputation. The Read Bridge and Elgin Bridge frame good photo spots over the water, and the G-MAX Reverse Bungy and Zorb ball (when operating) are the area's quirkier, kid-friendly draws.
+The godowns themselves are worth a slow look. Many retain original timber shutters, five-foot ways and loading-bay architecture even after conversion into restaurants and bars. Riverside tables are the main draw: expect a mix of Singaporean, Thai, Japanese, and Western dining options, plus late-night bars and clubs that give the district its nightlife reputation. The Read Bridge and Elgin Bridge frame good photo spots over the water, and Slingshot and the GX-5 Extreme Swing are the area's quirkier draws. Slingshot riders must be at least 125 cm tall, and single riders must weigh at least 60 kg.
 
 Beyond CQ itself, the Singapore River promenade connects to Boat Quay's more restaurant-dense strip in about 10 minutes on foot, and Fort Canning Park is a short uphill walk away for a green, quieter contrast. Budget half a day if you're combining a river walk with a meal; an hour or two if you're just passing through for photos and a drink.
 
 ## When to go
 
-Late afternoon into early evening is the sweet spot, you get daylight for photos over the river, then watch the lanterns and building lights switch on as the sun sets. Weeknights are calmer for a sit-down meal; Thursday through Saturday nights the area shifts into full nightlife mode, with crowds, music, and queues at popular bars. Singapore's heat and humidity make midday visits less comfortable outdoors, so the riverside tables are more comfortable once the evening cools down. The district is roofed in sections, so it remains a workable option even during the frequent afternoon showers.
+Late afternoon into early evening is the sweet spot. You get daylight for photos over the river, then watch the lanterns and building lights switch on as the sun sets. Monday to Wednesday evenings are calmer for a sit-down meal. From Thursday to Saturday nights, expect crowds, music and queues at popular bars. Singapore's heat and humidity make midday visits less comfortable outdoors, so the riverside tables are more comfortable once the evening cools down. The district is roofed in sections, so it remains a workable option even during the frequent afternoon showers.
 
 ## How to visit like a local
 

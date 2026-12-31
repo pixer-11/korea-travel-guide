@@ -35,7 +35,7 @@ faq:
   - q: When and where is Young K's YOUNGEST show in Singapore?
     a: The Singapore date is January 23, 2027, and the venue is The Star Theatre at The Star Performing Arts Centre, 1 Vista Exchange Green, in Buona Vista.
   - q: Where are tickets sold for Young K YOUNGEST in Singapore?
-    a: Tickets are sold through Ticketmaster Singapore at ticketmaster.sg. Seat maps, ticket categories and entry conditions are listed there too.
+    a: Tickets are sold through Ticketmaster Singapore at ticketmaster.sg. Seat maps, ticket categories and entry conditions are listed there too. Children under three can't enter.
   - q: What is the nearest MRT station to The Star Theatre?
     a: Buona Vista MRT, on the East-West Line (EW21) and Circle Line (CC22). From Exit C a covered walkway reaches The Star Vista in about five to seven minutes. From one-north MRT (CC23), take the Circle Line one stop to Buona Vista.
   - q: How big is The Star Theatre and what are the seats like?
@@ -44,7 +44,7 @@ faq:
     a: The Star Vista mall below the theatre has casual restaurants and cafés. Holland Village, one Circle Line stop away, has a hawker centre and bars. Rochester Commons is a short walk from Buona Vista station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A bassist steps to the front
@@ -82,7 +82,7 @@ For most people the train is the easiest way in. The Star sits in Buona Vista, p
 - **one-north MRT** (Circle Line CC23) is farther away, so take the Circle Line one stop to Buona Vista for the shorter walk.
 - **From the city:** Raffles Place to Buona Vista takes around 20 minutes on the East-West Line, with no changes.
 
-Arriving by car, The Star Vista has a basement car park. Pick-up and drop-off happen at the building's taxi bays. After a sold-out show, cars back up there quickly.
+If you're arriving by car, The Star Vista has a basement car park. Pick-up and drop-off happen at the building's taxi bays. After a sold-out show, cars back up there quickly.
 
 ## Merch, freebies and the concourse ritual
 
@@ -94,7 +94,7 @@ A few habits make the evening easier:
 
 - **Payment:** Singapore is close to cashless. Cards and contactless payments are accepted almost everywhere in the mall, and usually at merch booths too.
 - **Bags:** keep them small. Large bags slow the security check at the theatre doors.
-- **Venue rules:** the conditions printed on Ticketmaster set the policy on photography, recording and lightsticks. Singapore venues do enforce those rules.
+- **Venue rules:** photography, video, audio recording and livestreaming are prohibited at this show. 
 - **Queues:** lines in Singapore form in an orderly way, and pushing in is noticed and called out.
 
 ## Eating at The Star Vista

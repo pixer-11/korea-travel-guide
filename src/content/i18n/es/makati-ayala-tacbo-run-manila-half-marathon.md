@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: makati-ayala-tacbo-run-manila-half-marathon
-srcHash: '7c22c1d63e54'
+srcHash: '80ac576bce23'
 title: 'Ayala tACbo Run - Manila Half Marathon: fechas, inscripciones y sede (Makati)'
 description: La Ayala tACbo Run - Manila Half Marathon corre por Makati el domingo 17 de enero de 2027, con base en los Ayala Triangle Gardens, en pleno Distrito Central de Negocios.
-quickAnswer: 'La fecha de la Ayala tACbo Run - Manila Half Marathon en Makati es el domingo 17 de enero de 2027, y su centro neurálgico son los Ayala Triangle Gardens, en el Distrito Central de Negocios. Hay tres distancias: 5K, 10K y 21K (media maratón). El organizador, RUNRIO, publica las inscripciones y los detalles de la carrera en su web oficial. Como las grandes avenidas de Makati quedan reservadas para el recorrido esa mañana, los corredores suelen llegar en la línea MRT-3 hasta la estación Ayala o en un vehículo de Grab.'
+quickAnswer: La fecha de la Ayala tACbo Run - Manila Half Marathon en Makati es el domingo 17 de enero de 2027, y su centro neurálgico son los Ayala Triangle Gardens, en el Distrito Central de Negocios. Hay distancias de 1K, 3K, 5K, 10K y 21K (media maratón), además de una carrera con perros de 1K (Dog Run) por separado. El organizador, RUNRIO, publica las inscripciones y los detalles de la carrera en su web oficial. Como las grandes avenidas de Makati quedan reservadas para el recorrido esa mañana, los corredores suelen llegar en la línea MRT-3 hasta la estación Ayala o en un vehículo de Grab.
 faq:
   - q: ¿Cuándo y dónde es la Ayala tACbo Run - Manila Half Marathon?
-    a: La fecha es el domingo 17 de enero de 2027, y la sede, los Ayala Triangle Gardens, en el Distrito Central de Negocios de Makati. El recorrido aprovecha las avenidas de alrededor, entre ellas la Ayala Avenue.
+    a: El inicio de la prueba es el domingo 17 de enero de 2027 a las 3:00 en los Ayala Triangle Gardens, en el Distrito Central de Negocios de Makati. El recorrido aprovecha las avenidas de alrededor, entre ellas la Ayala Avenue.
   - q: ¿Qué distancias hay?
-    a: 'Son tres: 5K, 10K y 21K, es decir, la media maratón. En su web oficial, el organizador, RUNRIO, publica las categorías, los mapas del recorrido y los enlaces de inscripción.'
+    a: 'Hay seis categorías: 1K, 3K, 5K, 10K, 21K (media maratón) y una carrera con perros de 1K (Dog Run) por separado. La edad mínima es de 18 años para la media maratón y de 16 para los 10K. En su web oficial, el organizador, RUNRIO, publica las categorías, los mapas del recorrido y los enlaces de inscripción.'
   - q: ¿Cómo se llega a los Ayala Triangle Gardens la mañana de la carrera?
     a: La parada de tren más cercana es la estación Ayala de la línea MRT-3. Desde allí, unas pasarelas atraviesan los centros comerciales de Ayala Center hasta la Ayala Avenue. Como la salida antes del amanecer puede coincidir con una hora en que los trenes aún no funcionan, muchos corredores piden un Grab o van a pie desde los hoteles de Legazpi o Salcedo Village.
   - q: ¿Qué tiempo hace el día de la carrera?
@@ -22,9 +22,11 @@ faq:
 
 Entre semana, por los ocho carriles de la Ayala Avenue circulan autobuses, turismos y motos. La mañana de la carrera, en cambio, el asfalto que discurre entre las torres de cristal del Distrito Central de Negocios de Makati es solo para corredores con dorsal.
 
-La fecha de la Ayala tACbo Run - Manila Half Marathon es el **domingo 17 de enero de 2027**. Su nombre juega con *takbo*, que en filipino significa «correr». Se trata de una carrera anual en ruta con tres distancias, de modo que los debutantes comparten zona de salida con los mediofondistas más curtidos:
+La fecha de la Ayala tACbo Run - Manila Half Marathon es el **domingo 17 de enero de 2027**. Su nombre juega con *takbo*, que en filipino significa «correr». Se trata de una carrera anual en ruta con seis categorías, de modo que los debutantes comparten zona de salida con los corredores más curtidos en la media maratón:
 
-- **5K**: la distancia más corta, muy apreciada por quienes se estrenan y por los grupos de compañeros de oficina
+- **1K**: la distancia más corta, con una carrera con perros de 1K (Dog Run) por separado
+- **3K**: otra opción de corta distancia
+- **5K**: muy apreciada por quienes se estrenan y por los grupos de compañeros de oficina
 - **10K**: la opción intermedia
 - **21K**: la media maratón, plato fuerte de la prueba
 
@@ -32,7 +34,7 @@ La fecha de la Ayala tACbo Run - Manila Half Marathon es el **domingo 17 de ener
 
 La sede de la prueba son los **Ayala Triangle Gardens**, una cuña de césped y árboles altos encajada entre la Ayala Avenue, el Paseo de Roxas y la Makati Avenue. Un día cualquiera, los oficinistas cruzan sus senderos con el café en la mano. El día de la carrera, el parque y las calles que lo rodean se convierten en el punto donde los corredores se reúnen, calientan y llegan a meta.
 
-La organización corre a cargo de **RUNRIO**, una de las empresas de carreras en ruta más conocidas de Filipinas. En su web oficial y en sus redes sociales, RUNRIO publica los mapas del recorrido, las categorías por distancia, los horarios de salida y los enlaces de inscripción de la Ayala tACbo Run. El trazado exacto y las horas de salida son los que figuran allí, no los que circulan como suposiciones.
+La organización corre a cargo de **RUNRIO**, una de las empresas de carreras en ruta más conocidas de Filipinas. En su web oficial y en sus redes sociales, RUNRIO publica los mapas del recorrido, las categorías por distancia, los horarios de salida y los enlaces de inscripción de la Ayala tACbo Run. La salida de cada categoría se cierra 15 minutos después de su pistoletazo de salida.
 
 ## Cómo llegar a la salida
 

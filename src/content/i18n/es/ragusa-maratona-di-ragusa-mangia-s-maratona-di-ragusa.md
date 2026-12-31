@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ragusa-maratona-di-ragusa-mangia-s-maratona-di-ragusa
-srcHash: 'd35dca0a225b'
+srcHash: 'ca32bb9622bb'
 title: 'Maratona di Ragusa (Mangia''s Maratona di Ragusa): fechas, entradas y lugar (Ragusa)'
 description: La Maratona di Ragusa (Mangia's Maratona di Ragusa) es el 17 de enero de 2027 en Ragusa (Sicilia). Ofrece un maratón y un medio maratón por las calles barrocas de la ciudad, declaradas Patrimonio de la Humanidad por la UNESCO.
 quickAnswer: La Maratona di Ragusa (Mangia's Maratona di Ragusa) es el 17 de enero de 2027 en Ragusa (Sicilia). Ofrece un maratón y un medio maratón por las calles barrocas de la ciudad, declaradas Patrimonio de la Humanidad por la UNESCO. Para los corredores, la inscripción hace las veces de entrada, y la organización publica las condiciones de participación en la web oficial de la prueba. El público no necesita nada para seguir la carrera desde la acera.
 faq:
   - q: ¿Cuándo es la Maratona di Ragusa 2027?
-    a: Es el domingo 17 de enero de 2027, en Ragusa (Sicilia), con un maratón y un medio maratón. La organización publica el recorrido y las condiciones de inscripción en la web oficial de la prueba.
+    a: Es el domingo 17 de enero de 2027, en Ragusa (Sicilia), con un maratón y un medio maratón. Según el programa publicado, la concentración de los corredores del maratón es a las 7:00 y la salida, a las 8:00. La organización publica el recorrido y las condiciones de inscripción en la web oficial de la prueba.
   - q: ¿Necesita entrada el público?
-    a: No. Seguir la carrera desde la acera es gratis. La única «entrada» es la inscripción de los corredores, y en las carreras italianas también suele exigirse un certificado médico de aptitud para el deporte de competición o una RunCard de la FIDAL.
+    a: No. Seguir la carrera desde la acera es gratis. La única «entrada» es la inscripción de los corredores. Para participar en la categoría competitiva con una RunCard de la FIDAL hay que tener al menos 20 años y contar con un certificado médico vigente de aptitud para el atletismo de competición.
   - q: ¿Cómo se llega a Ragusa para la carrera?
     a: El aeropuerto más cercano es el de Comiso, aunque en invierno tiene pocos vuelos. La mayoría de los visitantes vuela a Catania Fontanarossa y desde allí recorre unas dos horas en coche o en autobús. En Ragusa Superiore hay también una estación de ferrocarril regional, pero los trenes son poco frecuentes.
   - q: ¿Es llano el recorrido de Ragusa?
@@ -32,11 +32,11 @@ La fecha de esta edición es el **domingo 17 de enero de 2027**. El «Mangia's»
 - **«Entradas»:** para los corredores equivalen a la inscripción; el público no necesita ninguna
 - **Información:** la organización publica el recorrido, la zona de salida y las condiciones de inscripción en la web oficial de la prueba
 
-Las carreras en ruta italianas que se disputan bajo la federación nacional de atletismo (FIDAL) suelen exigir un certificado médico de aptitud para el deporte de competición. Los corredores extranjeros acostumbran a inscribirse con una RunCard o con un certificado médico expedido en su país, y normalmente resuelven ese trámite en el mismo momento de la inscripción.
+Las carreras en ruta italianas que se disputan bajo la federación nacional de atletismo (FIDAL) suelen exigir un certificado médico de aptitud para el deporte de competición. Para participar en la categoría competitiva con una RunCard hay que tener al menos 20 años y contar con un certificado médico vigente de aptitud para el atletismo de competición. Los corredores extranjeros residentes fuera de Italia pueden optar por la categoría turística no competitiva y firmar una exención de responsabilidad al recoger la bolsa del corredor. La recogida de dorsales es el sábado 16 de enero de 2027 en el Auditorium San Vincenzo Ferrei.
 
 ## Dos ciudades en una colina: Superiore e Ibla
 
-Este apartado ayuda a entender el aspecto de la ciudad. En realidad, Ragusa son dos lugares distintos. El casco antiguo, **Ragusa Ibla**, ocupa un espolón más bajo. Sobre la cresta que lo domina se extiende **Ragusa Superiore**, la parte nueva, trazada en cuadrícula tras el terremoto de 1693.
+ En realidad, Ragusa son dos lugares distintos. El casco antiguo, **Ragusa Ibla**, ocupa un espolón más bajo. Sobre la cresta que lo domina se extiende **Ragusa Superiore**, la parte nueva, trazada en cuadrícula tras el terremoto de 1693.
 
 Entre ambas mitades se abre un barranco. Las unen largos tramos de escaleras y una carretera que baja serpenteando por la ladera. Desde lo alto de la escalinata, junto a **Santa Maria delle Scale**, se domina Ibla entera: una sola masa de piedra color miel y tejados de terracota sobre la que destaca la cúpula verde del **Duomo di San Giorgio**.
 

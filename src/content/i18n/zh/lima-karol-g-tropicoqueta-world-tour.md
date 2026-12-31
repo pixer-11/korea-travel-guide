@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: lima-karol-g-tropicoqueta-world-tour
-srcHash: 'd309edb5ac03'
-title: Karol G“Tropicoqueta世界巡演”利马站：日程、门票与场馆
-description: Karol G“Tropicoqueta世界巡演”利马站仅此一晚：日程为2027年1月22日，场馆是圣马科斯体育场（Estadio San Marcos）。这座大学体育场位于利马中心区（Cercado de Lima）的大学城内。
-quickAnswer: Karol G“Tropicoqueta世界巡演”利马站仅此一晚：日程为2027年1月22日，场馆是圣马科斯体育场（Estadio San Marcos）。这座大学体育场位于利马中心区（Cercado de Lima）的大学城内。门票通过巡演官方票务合作平台发售。由于没有轨道交通直达场馆入口，大多数歌迷乘出租车或用网约车软件叫车前往。
+srcHash: '43c986452027'
+title: Karol G“Viajando por el Mundo Tropitour”利马站：日程、门票与场馆
+description: Karol G“Viajando por el Mundo Tropitour”利马站的日程为2027年1月22日，场馆是圣马科斯体育场（Estadio San Marcos）。这座大学体育场位于利马中心区（Cercado de Lima）的大学城内。
+quickAnswer: Karol G“Viajando por el Mundo Tropitour”利马站的日程为2027年1月22日，场馆是圣马科斯体育场（Estadio San Marcos）。这座大学体育场位于利马中心区（Cercado de Lima）的大学城内。门票通过巡演官方票务合作平台发售。由于没有轨道交通直达场馆入口，大多数歌迷乘出租车或用网约车软件叫车前往。
 faq:
   - q: Karol G利马站演唱会在什么时间、什么地点举行？
-    a: Tropicoqueta世界巡演利马站的日程为2027年1月22日，地点是圣马科斯体育场。体育场位于利马中心区，在圣马科斯国立大学（Universidad Nacional Mayor de San Marcos）的大学城校园内。
+    a: “Viajando por el Mundo Tropitour”利马站的日程为2027年1月22日，地点是圣马科斯体育场。体育场位于利马中心区，在圣马科斯国立大学（Universidad Nacional Mayor de San Marcos）的大学城校园内。
   - q: 怎么去圣马科斯体育场？
     a: 场馆入口没有地铁或轨道交通直达，所以大多数歌迷会用Uber、Cabify、InDrive叫车，或者请酒店代叫出租车。从米拉弗洛雷斯或巴兰科出发，几乎要横穿半个城市，演出当晚路上又堵，车程很慢。散场后，人们一般先从入口步行几个街区，再叫车。
   - q: 门票在哪里买？
-    a: 门票通过巡演官方票务合作平台发售，平台上也列出了各座位分区和票价。在利马的演唱会上，从陌生人手里买来的转售票常常是假票，或者二维码被重复使用。
+    a: 门票通过Teleticket发售。未满6岁的儿童不得入场。在利马的演唱会上，从陌生人手里买来的转售票常常是假票，或者二维码被重复使用。
   - q: 去体育场要带些什么？
     a: 护照或身份证件、存好离线电子票的手机、一个小包，再加一件晚上穿的薄外套。大双肩包、雨伞和专业相机在利马的体育场安检处通常不让带入。
   - q: 来看演唱会的游客一般住哪里？
@@ -44,7 +44,7 @@ faq:
 
 ## 门票与随身物品
 
-门票通过巡演官方票务合作平台发售，各分区和票价都在该平台上。在利马的大型演唱会上，从陌生人手里买转售票风险众所周知：入口处常会出现假票和被重复使用的二维码，因此大多数歌迷只认官方渠道。
+门票通过Teleticket发售，平台上也列出了各座位分区。未满6岁的儿童不得入场。所有观众离开体育场后均不得再次入场。在利马的大型演唱会上，从陌生人手里买转售票风险众所周知：入口处常会出现假票和被重复使用的二维码，因此大多数歌迷只认官方渠道。
 
 体育场安检会对每个人进行检查。歌迷通常会带上：
 

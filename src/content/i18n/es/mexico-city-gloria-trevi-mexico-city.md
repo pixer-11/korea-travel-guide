@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-gloria-trevi-mexico-city
-srcHash: '502546df0061'
+srcHash: '655e5fc006ad'
 title: 'Gloria Trevi en Ciudad de México: fecha, boletos y recinto'
 description: El concierto de Gloria Trevi en Ciudad de México es el 22 de enero de 2027 en el Auditorio Nacional. El recinto está sobre Paseo de la Reforma, en el límite del Bosque de Chapultepec.
 quickAnswer: El concierto de Gloria Trevi en Ciudad de México es el 22 de enero de 2027 en el Auditorio Nacional. El recinto está sobre Paseo de la Reforma, en el límite del Bosque de Chapultepec. La estación de Metro más cercana es Auditorio, de la Línea 7, cuya salida queda prácticamente al pie de la escalinata. En su propio sitio, auditorio.com.mx, el recinto publica su calendario de eventos y la lista de vendedores autorizados.
@@ -11,9 +11,9 @@ faq:
   - q: ¿Cómo se llega en Metro al Auditorio Nacional?
     a: La estación Auditorio, de la Línea 7 (naranja), tiene su salida sobre Reforma, justo al lado del recinto. Desde el Centro hay que transbordar en Tacubaya (Línea 1) o en Tacuba (Línea 2).
   - q: ¿Dónde se venden los boletos?
-    a: En su sitio, auditorio.com.mx, el recinto publica su calendario e indica cuáles son sus vendedores autorizados. El edificio cuenta además con taquilla propia. Muchos de los boletos falsos provienen de revendedores callejeros.
+    a: Los boletos se venden a través de Ticketmaster México y en la taquilla del propio recinto. Los niños deben ser mayores de 3 años y contar con su propio boleto. Muchos de los boletos falsos provienen de revendedores callejeros.
   - q: ¿Cuáles son los mejores lugares del Auditorio Nacional?
-    a: La luneta es la planta principal y la más cercana al escenario, y detrás de ella se eleva la zona preferente. Los dos balcones quedan más arriba y más lejos. Aun así, como la sala tiene pendiente y está orientada de frente al escenario, la visibilidad desde los niveles superiores sigue siendo directa.
+    a: La luneta es la planta principal y la más cercana al escenario, y detrás de ella se eleva la zona preferente. Balcón, Primer piso y Segundo piso son tres zonas distintas, situadas más arriba y más atrás. Aun así, como la sala tiene pendiente y está orientada de frente al escenario, la visibilidad desde los niveles superiores sigue siendo directa.
   - q: ¿Qué se puede hacer cerca del recinto antes del concierto?
     a: Los restaurantes de Polanco quedan justo al otro lado de Reforma. Caminando poco hacia el oriente por la avenida se llega al Museo Nacional de Antropología, al Museo Tamayo y a la primera sección del Bosque de Chapultepec.
 ---
@@ -36,7 +36,9 @@ Las zonas, cuyos nombres aparecen en los boletos, son las siguientes:
 
 - **Luneta**: la planta principal y la más cercana al escenario
 - **Preferente**: la sección elevada que queda detrás y por encima de la luneta
-- **Balcón primer piso** y **balcón segundo piso**: los dos balcones superiores, más empinados y alejados
+- **Balcón**
+- **Primer piso**
+- **Segundo piso**
 
 La acústica de la sala es célebre por su claridad, algo fundamental para una cantante cuyo espectáculo en vivo depende tanto de su voz como de la puesta en escena.
 
@@ -46,7 +48,7 @@ En auditorio.com.mx, el Auditorio Nacional publica su calendario y nombra a los 
 
 Las noches de concierto, los revendedores recorren la banqueta de Reforma y las salidas del Metro. Por esa vía llegan a las puertas, temporada tras temporada, boletos falsos y duplicados. Quienes ya han sufrido un engaño se limitan a los canales autorizados del recinto y a la reservación a su nombre.
 
-El acceso se hace por la explanada, donde hay un filtro de seguridad con revisión de bolsos. En los recintos de Ciudad de México, lo que más suele rechazarse son las bolsas grandes y las cámaras profesionales.
+El acceso se hace por la explanada, donde hay un filtro de seguridad con revisión de bolsos. No se permite entrar a la sala con mochilas. Los niños deben ser mayores de 3 años y contar con su propio boleto.
 
 ## Cómo llegar a Chapultepec la noche del concierto
 
@@ -77,6 +79,6 @@ Algunas costumbres de los asiduos:
 
 ## El regreso tras el último bis
 
-El final del concierto es el momento logísticamente más complicado de la noche. Cerca de 10,000 personas salen a la vez hacia un mismo tramo de Reforma, las tarifas de los autos de aplicación se disparan y los puntos de recogida se saturan.
+Volver a casa después del concierto es lo más complicado de la noche. Cerca de 10,000 personas salen a la vez hacia un mismo tramo de Reforma, las tarifas de los autos de aplicación se disparan y los puntos de recogida se saturan.
 
 El Metro es el que mejor absorbe a la multitud, siempre que el concierto termine dentro de su horario de servicio, que el propio Metro publica en su sitio. Muchos seguidores evitan el embotellamiento caminando diez o quince minutos hacia Polanco para pedir un auto desde una calle lateral más tranquila. Si prefiere un taxi, recurra a un *sitio* autorizado o a una aplicación en lugar de pararlo en la calle. Es el mismo consejo que dan los capitalinos para cualquier noche en la ciudad.

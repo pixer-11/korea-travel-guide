@@ -31,7 +31,7 @@ tags:
 quickAnswer: Gareth.T Coliseum Live 2027 is four nights of concerts at the Hong Kong Coliseum in Hung Hom, January 20-23, 2027, the singer-songwriter's debut at the arena. Tickets and the schedule are published on URBTIX at urbtix.hk. The venue is a 3-4 minute walk from MTR Hung Hom Station via Exit D4/D5.
 faq:
   - q: What are the dates for Gareth.T Coliseum Live 2027?
-    a: There are four nights, January 20-23, 2027. All four concerts are at the Hong Kong Coliseum in Hung Hom.
+    a: There are four nights, January 20-23, 2027. All four concerts start at 8:15pm at the Hong Kong Coliseum in Hung Hom. Children under six are not admitted.
   - q: Where are tickets sold?
     a: Tickets are sold through URBTIX at urbtix.hk. Seating plans, prices and the schedule for each night are published there too.
   - q: How do I get to the Hong Kong Coliseum?
@@ -42,11 +42,12 @@ faq:
     a: Before the show, fans usually eat in the Hung Hom and Whampoa shopping arcades and local cha chaan teng. After it, many walk along the harbourfront towards Tsim Sha Tsui for a late meal.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Four nights in Hung Hom
 
-The dates are January 20-23, 2027. All four concerts are at the Hong Kong Coliseum, and they are Gareth.T's first shows at the arena. For a Hong Kong singer-songwriter, a Coliseum run is a real step up. Plenty of local careers are measured by the first time an act gets there.
+The dates are January 20-23, 2027, with each concert starting at 8:15pm. All four concerts are at the Hong Kong Coliseum, and they are Gareth.T's first shows at the arena. For a Hong Kong singer-songwriter, a Coliseum run is a real step up. Plenty of local careers are measured by the first time an act gets there.
 
 A four-night run also means four separate audiences. Fans who can't get a seat on a weekend night usually look at the midweek dates. Each night is ticketed on its own.
 
@@ -58,7 +59,7 @@ Most concerts here use a centre stage, and the four-sided layout explains why. E
 
 ## Tickets and the way in
 
-Tickets for all four nights are sold through URBTIX, Hong Kong's main ticketing network for arts and arena events, at urbtix.hk. Seating plans, prices and the schedule for each date are published there as well. URBTIX is the official channel. Hong Kong concert fans tend to be wary of resale listings anywhere else.
+Tickets for all four nights are sold through URBTIX, Hong Kong's main ticketing network for arts and arena events, at urbtix.hk. Seating plans, prices and the schedule for each date are published there as well. URBTIX is the official channel. Ballot tickets are collected at URBTIX outlets or self-service kiosks with the credit card used to buy them. Children under six are not admitted. Hong Kong concert fans tend to be wary of resale listings anywhere else.
 
 Getting there is simple:
 

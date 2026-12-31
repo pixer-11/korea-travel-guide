@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-evnne-one-take-tour-chicago
-srcHash: 'd521a6c4de50'
+srcHash: 'dbb2033e2cbf'
 title: 'EVNNE ONE TAKE Tour en Chicago: fecha, entradas y recinto'
 description: La parada de Chicago del EVNNE ONE TAKE Tour es el viernes 22 de enero de 2027, en el Copernicus Center de Lawrence Avenue, en el barrio de Jefferson Park.
 quickAnswer: La parada de Chicago del EVNNE ONE TAKE Tour es el viernes 22 de enero de 2027, y el escenario es el Copernicus Center, situado en Lawrence Avenue, en el barrio de Jefferson Park. Este concierto para fans forma parte de la etapa norteamericana de la gira. Los enlaces de venta de entradas y el horario de apertura de puertas los publican el organizador y el propio recinto. La línea azul (Blue Line) de la CTA llega hasta Jefferson Park, a pocos minutos a pie del teatro.
@@ -26,7 +26,7 @@ Poco tiene que ver este escenario con los grandes pabellones del centro. El Cope
 
 ## EVNNE y el formato ONE TAKE
 
-EVNNE es un grupo masculino de K-pop de la agencia Jellyfish Entertainment. Debutó en septiembre de 2023 con integrantes que se dieron a conocer en el programa de supervivencia *Boys Planet*. Sus seguidores se hacen llamar ENNVE, nombre que aparece en las pancartas y los eslóganes que llenan el vestíbulo.
+EVNNE es un grupo masculino de K-pop de la agencia Jellyfish Entertainment. Debutó en septiembre de 2023 con integrantes que se dieron a conocer en el programa de supervivencia *Boys Planet*. Sus seguidores se hacen llamar ENNVE.
 
 Un concierto para fans no es igual que un concierto de K-pop al uso. En giras de este tipo suelen combinarse las actuaciones en directo con charlas, juegos y momentos pensados para el público, así que cabe esperar más conversación e interacción que en un espectáculo basado únicamente en el repertorio. El orden concreto del programa depende del organizador y varía de una ciudad a otra, por lo que nadie puede anticipar con exactitud el contenido de la velada de Chicago.
 
@@ -58,7 +58,7 @@ Esto es lo que suelen llevar los asiduos:
 
 - **El bastón de luz oficial de EVNNE**, con la batería completamente cargada, porque con la sala a oscuras el público se convierte en un mar de colores sincronizados
 - **El teléfono con la entrada lista para escanear**, ya que la cola avanza más deprisa cuando nadie tiene que rebuscar en el correo
-- **Eslóganes o pancartas hechos por los propios fans**, de un tamaño discreto para no tapar la vista a quien está detrás
+- **Un bolso pequeño**, de 13 × 4 × 9 pulgadas (33 × 10 × 23 cm) como máximo. Los demás bolsos deben dejarse en consigna y no se permite entrar con carteles ni pancartas, ni siquiera los pequeños hechos por los propios fans
 
 Conviene adoptar algunas costumbres. Merece la pena aprenderse los cánticos de las canciones principales del grupo, porque durante las introducciones el público corea a ritmo los nombres de los integrantes. Las normas sobre fotografías y vídeos las establece el organizador en cada gira, y el personal las hace cumplir. En las zonas con butacas, la gente suele ponerse de pie en las canciones más animadas y sentarse durante las charlas; lo mejor es imitar a la fila que uno tiene alrededor.
 

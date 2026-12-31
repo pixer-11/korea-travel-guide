@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alanya-damlatas-cave
-srcHash: '903c1ed8f901'
+srcHash: '933308103ebf'
 title: 'Cueva de Damlataş: guía de viaje de Alanya (4,2★)'
 description: 'La Cueva de Damlataş se encuentra justo detrás de la playa de Damlataş, en Alanya, a cinco minutos a pie del puerto, y abre todos los días de 9:00 a 19:00. 4,2★ (28.069 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Cueva de Damlataş se encuentra justo detrás de la playa de Damlataş, en Alanya, a cinco minutos a pie del puerto, y abre todos los días de 9:00 a 19:00. Basta con dedicarle entre 20 y 30 minutos, ya que se trata de una sola sala, famosa por sus estalactitas y por el aire cálido y húmedo que, según los lugareños, alivia el asma. Es una parada muy popular, así que conviene ir a primera hora de la mañana para evitar las aglomeraciones de los autobuses turísticos.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicar a la Cueva de Damlataş?
     a: Con 20 o 30 minutos es suficiente, ya que se trata de una sola sala y no de un gran sistema de cuevas, aunque muchos visitantes se quedan más tiempo para sentarse y respirar el aire húmedo.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9:00 a 19:00, los siete días de la semana, sin ningún día de cierre indicado.
+    a: Abre todos los días de 9:00 a 19:00.
   - q: ¿Cuándo es el momento menos concurrido para visitarla?
     a: Conviene ir justo a la apertura (9:00) o más cerca del cierre, hacia las 18:00, ya que a media mañana y por la tarde, en temporada alta, llegan los grupos turísticos que se desplazan entre el castillo y el puerto.
   - q: ¿Cómo se llega a la Cueva de Damlataş?
@@ -32,11 +32,11 @@ Se trata de una sola sala, no de una red extensa de galerías: no hay que espera
 
 La iluminación es suave y, en algunos puntos, de color, resaltando los relieves de las formaciones rocosas. Hay bancos repartidos por el interior, y no es raro ver a la gente simplemente sentada en silencio, respirando, más que sacando fotografías.
 
-Esa es la tradición local en acción: esta cueva tiene una reputación genuina como refugio para las vías respiratorias, no solo como parada fotográfica.
+Así se manifiesta la tradición local. La cueva goza de una sólida reputación como refugio para las vías respiratorias.
 
 ## Cómo llegar
 
-La Cueva de Damlataş está en la calle Damlataş Caddesi, número 81, en pleno distrito de Çarşı (el bazar) de Alanya, justo detrás de la playa de Damlataş.
+La Cueva de Damlataş está en el número 1 de Damlataş Caddesi, en el céntrico distrito de Çarşı de Alanya, justo detrás de la playa de Damlataş.
 
 - **A pie:** son unos 5-10 minutos de caminata desde el puerto de Alanya y desde la base de la colina del castillo de Alanya.
 - **En dolmuş o taxi:** cualquier conductor del centro de Alanya conocerá el lugar por su nombre, "Damlataş Mağarası".
@@ -46,7 +46,7 @@ Al estar en un barrio junto a la playa, la visita se puede convertir fácilmente
 
 ## Cuándo ir
 
-La cueva mantiene el mismo horario todos los días de la semana, de 9:00 a 19:00, sin ningún día de cierre semanal indicado. Ese amplio margen ofrece flexibilidad, aunque no todas las horas son iguales.
+La cueva abre de 9:00 a 19:00 todos los días de la semana. Ese amplio margen ofrece flexibilidad, aunque no todas las horas son iguales.
 
 Se trata de una parada muy popular dentro del recorrido de Alanya, y los grupos turísticos que se desplazan entre el castillo, el puerto y el casco antiguo suelen concentrarse aquí, sobre todo a media mañana y por la tarde durante la temporada alta (de junio a septiembre).
 
@@ -56,15 +56,15 @@ En primavera y otoño el calor exterior es más suave, lo que hace que el contra
 
 ## Cómo visitarla como un local
 
-Los residentes de Alanya no la consideran un simple lugar para hacerse fotos: para muchos está realmente ligada a la salud respiratoria, así que conviene visitarla con esa mentalidad tranquila.
+Los residentes de Alanya no la consideran un simple lugar turístico para hacerse fotos. Para muchos está ligada a la salud respiratoria, así que conviene visitarla con esa misma actitud de calma.
 
 - **Marque su propio ritmo dentro de la cueva:** los lugareños suelen quedarse entre 15 y 20 minutos, simplemente sentados y respirando, en lugar de tomar fotos e irse enseguida.
 - **Forma de pago:** conviene llevar efectivo en liras turcas para la entrada, ya que la aceptación de tarjeta en las pequeñas taquillas de la zona puede ser irregular.
 - **Colas:** no existe un sistema formal de reservas, la entrada es por orden de llegada, así que la mejor estrategia para evitar filas es acudir fuera de las horas punta de los autobuses turísticos.
-- **Combine su entrada:** conviene preguntar en la taquilla si ese día se ofrece una entrada conjunta con el Museo Arqueológico vecino, ya que varía.
+- **Combine su entrada:** pregunte en la taquilla si ese día se ofrece una entrada conjunta con el Museo Arqueológico vecino, ya que la disponibilidad varía.
 - **Calzado:** el suelo puede estar húmedo y algo resbaladizo por la condensación, así que es mejor evitar suelas demasiado lisas.
 - **No hay que apresurar la "cura":** tanto si se es asmático como simplemente curioso, la idea es quedarse quieto un rato, no recorrer la cueva a paso rápido.
 
 Como este lugar está firmemente dentro del circuito turístico habitual y no es un hallazgo poco conocido, la estrategia más inteligente de un local no es buscar el secretismo, sino simplemente calcular bien el horario para esquivar a los grupos.
 
-Después, conviene combinar la visita con un paseo por la playa de Damlataş: el contraste entre el silencio fresco de la cueva y la luz abierta de la costa es la mitad de la experiencia.
+Después de la visita, dé un paseo por la playa de Damlataş. El contraste entre el frescor silencioso de la cueva y la luz deslumbrante de la costa a cielo abierto es la mitad de la experiencia.

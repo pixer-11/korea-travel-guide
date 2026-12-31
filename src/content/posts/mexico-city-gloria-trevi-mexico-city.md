@@ -39,14 +39,14 @@ faq:
   - q: How do I get to the Auditorio Nacional by Metro?
     a: Auditorio station on Metro Line 7 (orange) comes up on Reforma right next to the venue. From the Centro, change at Tacubaya (Line 1) or Tacuba (Line 2).
   - q: Where are tickets sold?
-    a: The venue's site, auditorio.com.mx, carries its calendar and names its authorised sellers, and the building has its own taquilla. Tickets bought from resellers on the street are a common source of fakes.
+    a: Tickets are sold through Ticketmaster Mexico and the venue's own taquilla. Children must be over 3 and have their own ticket. Tickets bought from resellers on the street are a common source of fakes.
   - q: Which seats are best at the Auditorio Nacional?
-    a: Luneta is the main floor closest to the stage and preferente rises behind it. The two balconies sit higher and further back, but the hall is raked and faces the stage head-on, so sightlines from the upper levels are still direct.
+    a: Luneta is the main floor closest to the stage and preferente rises behind it. Balcón, Primer piso and Segundo piso are separate sections higher up and further back, but the hall is raked and faces the stage head-on, so sightlines from the upper levels are still direct.
   - q: What is there to do near the venue before the show?
     a: Polanco's restaurants are directly across Reforma. The Museo Nacional de Antropología, the Museo Tamayo and the first section of Chapultepec Park are a short walk east along the avenue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A Monterrey Rebel on Reforma
@@ -67,7 +67,9 @@ Seating runs in tiers you will see named on tickets:
 
 - **Luneta**: the main floor, closest to the stage
 - **Preferente**: the raised section behind and above luneta
-- **Balcón primer piso** and **balcón segundo piso**: the two upper balconies, steeper and further back
+- **Balcón**
+- **Primer piso**
+- **Segundo piso**
 
 The sound in the room is famously clear. That matters for a singer whose live show leans as hard on her voice as on the spectacle.
 
@@ -77,7 +79,7 @@ The Auditorio Nacional publishes its calendar on auditorio.com.mx, and the site 
 
 On concert nights, resellers (*revendedores*) work the pavement along Reforma and the Metro exits. Fake and duplicated tickets reach the doors this way every season. Fans who have been burned before stick to the venue's authorised channels and the name on the booking.
 
-Entry is through security at the forecourt with a bag check. Large bags and professional cameras are the usual things turned back at Mexico City venues.
+Entry is through security at the forecourt with a bag check. Backpacks are not allowed in the auditorium. Children must be over 3 and have their own ticket.
 
 ## Getting to Chapultepec on a Show Night
 
@@ -108,6 +110,6 @@ A few things regulars tend to do:
 
 ## The Ride Home After the Encore
 
-The end of the show is the hardest logistics of the night. Close to 10,000 people leave at once onto a single stretch of Reforma. Ride-hailing prices surge, and pickup points jam up.
+Getting home after the show is the hardest part of the night. Close to 10,000 people leave at once onto a single stretch of Reforma. Ride-hailing prices surge, and pickup points jam up.
 
 The Metro handles the crowd best, as long as the show finishes inside the system's operating hours. The Metro posts its hours on its own site. Many fans skip the jam by walking ten or fifteen minutes into Polanco and calling a car from a quieter side street. If you want a taxi, use an authorised *sitio* stand or an app rather than flagging one on the street. Locals give the same advice for any late night in the city.

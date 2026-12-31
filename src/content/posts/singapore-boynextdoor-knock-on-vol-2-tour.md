@@ -28,11 +28,11 @@ tags:
 quickAnswer: BoyNextDoor 'Knock On Vol.2' Tour plays Singapore on Saturday, January 23, 2027, at the Singapore Indoor Stadium in Kallang. The arena sits inside The Kallang, formerly Singapore Sports Hub, a short covered walk from Stadium MRT on the Circle Line, so most fans arrive and leave by train.
 faq:
   - q: When and where does BoyNextDoor perform in Singapore?
-    a: BoyNextDoor play the Singapore Indoor Stadium in Kallang on Saturday, January 23, 2027, as part of the 'Knock On Vol.2' tour.
+    a: BoyNextDoor play the Singapore Indoor Stadium in Kallang on Saturday, January 23, 2027, as part of the 'Knock On Vol.2' tour. Doors are at 3:30pm and the concert is at 5pm.
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
     a: Stadium MRT (CC6) on the Circle Line is the closest, a short and mostly sheltered walk away. Kallang MRT (EW10) on the East-West Line is a longer walk across Nicoll Highway and often less crowded after the show.
   - q: Where do I find tickets and show times?
-    a: Ticketing, seat maps, show times and entry rules are handled by the tour's official promoter and ticketing partner. BoyNextDoor's official channels link to them.
+    a: Ticketing, seat maps, show times and entry rules are handled by the tour's official promoter and ticketing partner. BoyNextDoor's official channels link to them. Children under six can't enter.
   - q: What is the weather like in Singapore in January?
     a: 'It''s the northeast monsoon season: warm, humid, with frequent heavy showers. Fans usually carry a compact umbrella for outdoor merch queues. The arena itself is air-conditioned.'
   - q: Where can I eat near the venue?
@@ -43,7 +43,7 @@ eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: iMe
   url: https://ime.co/blog/tour/boynextdoor-tour-knock-on-vol-2-in-singapore/
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://help.ticketmaster.sg/hc/en-us/articles/18966351291153-BOYNEXTDOOR-TOUR-KNOCK-ON-VOL-2-IN-SINGAPORE
 ---
@@ -56,7 +56,7 @@ The date is a single Saturday show. That shapes everything around it.
 
 BoyNextDoor are a six-member group under KOZ Entertainment, a HYBE label, and they debuted in 2023. The members are Sungho, Riwoo, Jaehyun, Taesan, Leehan and Woonhak. Their sound leans bright and conversational: songs written like messages to a friend rather than arena anthems. "Vol.2" in the tour name marks it as the follow-up to an earlier Knock On run.
 
-The city, venue and concert date are confirmed.
+Doors are at 3:30pm and the concert is at 5pm.
 
 ## Inside the Indoor Stadium
 
@@ -85,7 +85,8 @@ BoyNextDoor's fandom is called ONEDOOR, and on show night you'll see the officia
 - **Freebies:** fans often trade or hand out small photocards and stickers on the concourse before doors open. It's informal, friendly, and usually happens near the entrances.
 - **Queues:** merchandise lines at K-pop shows here typically form hours before doors. Attendees who just want the lightstick usually join early in the day.
 - **Payment:** Singapore runs heavily cashless. Cards and mobile wallets work almost everywhere around The Kallang.
-- **Cameras:** professional cameras with detachable lenses are commonly barred at K-pop concerts. Phone filming rules vary by promoter and are printed on the ticket terms.
+- **Bags:** bags larger than 35 × 20 × 30 cm are prohibited.
+- **Cameras:** professional cameras, including digital, video, Polaroid and film cameras, are prohibited, along with GoPros and tablets. Phone filming rules vary by promoter and are printed on the ticket terms.
 
 Singapore crowds are orderly. Pushing toward the barrier on the floor is frowned on, and staff hold queues firmly by section.
 

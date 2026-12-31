@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pasay-westlife-25-the-anniversary-world-tour
-srcHash: '468ce96a2c3c'
+srcHash: 'fd26f3cf2ca0'
 title: 'Westlife - 25: The Anniversary World Tour: fechas, entradas y recinto (Pasay)'
 description: 'La gira Westlife - 25: The Anniversary World Tour llega al SM Mall of Asia Arena de Pasay con dos conciertos junto a la bahía de Manila, programados para el 20-21 de enero de 2027.'
 quickAnswer: 'La gira Westlife - 25: The Anniversary World Tour llega al SM Mall of Asia Arena de Pasay con dos conciertos junto a la bahía de Manila, programados para el 20-21 de enero de 2027. El recinto forma parte del complejo Mall of Asia, en Bay City, muy cerca del aeropuerto NAIA. La mayoría del público llega en Grab o en taxi. También se puede tomar la LRT-1 hasta la estación EDSA y completar el último tramo con un breve trayecto de enlace.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al SM Mall of Asia Arena en transporte público?
     a: Se puede tomar la LRT-1 hasta la estación EDSA o la MRT-3 hasta la contigua Taft Avenue. Desde allí, un jeepney o un autobús con el letrero MOA recorre EDSA hasta el complejo. Los vehículos de Grab y los taxis dejan a los pasajeros junto a las entradas del recinto y del centro comercial.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas para los conciertos del SM Mall of Asia Arena suelen venderse a través de SM Tickets, tanto por internet como en sus puntos de venta dentro de los centros comerciales SM. El promotor y SM Tickets publican el plano de asientos y las normas de acceso para estas fechas.
+    a: Las entradas para los conciertos del SM Mall of Asia Arena suelen venderse a través de SM Tickets, tanto por internet como en sus puntos de venta dentro de los centros comerciales SM. Solo el titular de la tarjeta utilizada para comprar las entradas por internet puede recogerlas, y el nombre de la cuenta de SM Tickets debe coincidir con el de la tarjeta de crédito y el del documento oficial de identidad.
   - q: ¿A qué distancia está el recinto del aeropuerto?
     a: El NAIA queda justo al sureste del complejo Mall of Asia, de modo que el trayecto es corto cuando hay poco tráfico. Muchos aficionados de fuera se alojan en los hoteles del Macapagal Boulevard o de los alrededores del centro comercial.
   - q: ¿Qué se puede hacer por la zona antes del concierto?
@@ -32,11 +32,11 @@ El SM Mall of Asia Arena es un gran pabellón cubierto situado en el complejo Ma
 
 Visto desde fuera, parece una carcasa curva de vidrio y metal. Las amplias explanadas que lo rodean absorben a la multitud a la entrada y a la salida. Tanto el SMX Convention Center como el propio SM Mall of Asia, uno de los mayores centros comerciales del país, quedan a pocos minutos a pie. Por eso, durante la espera nunca faltan comida, aseos ni aire acondicionado cerca.
 
-En el interior, las gradas superiores tienen una pendiente pronunciada. Incluso desde los asientos más alejados se mira al escenario desde arriba, en lugar de verlo al fondo de una sala alargada. Para un grupo de baladas, cuyos grandes momentos dependen de cuatro voces y un cambio de tonalidad, el espacio funciona muy bien.
+En el interior, las gradas superiores tienen una pendiente pronunciada. Incluso desde los asientos más alejados se mira al escenario desde arriba, en lugar de verlo al fondo de una sala alargada. Para un grupo de baladas, cuyos grandes momentos dependen de tres voces y un cambio de tonalidad, el espacio funciona muy bien.
 
 ## Dónde se venden las entradas
 
-Las entradas para los conciertos del SM Mall of Asia Arena suelen venderse a través de SM Tickets. Esta plataforma tiene puntos de venta en los centros comerciales SM de todo el país, incluido el Mall of Asia, y también vende por internet. El promotor de la gira y SM Tickets publican el plano de asientos, las categorías de entradas y las normas de acceso para estas dos fechas.
+Las entradas para los conciertos del SM Mall of Asia Arena suelen venderse a través de SM Tickets. Esta plataforma tiene puntos de venta en los centros comerciales SM de todo el país, incluido el Mall of Asia, y también vende por internet. El promotor de la gira y SM Tickets publican el plano de asientos, las categorías de entradas y las normas de acceso para estas dos fechas. Solo el titular de la tarjeta utilizada para comprar las entradas por internet puede recogerlas, y el nombre de la cuenta debe coincidir con el de la tarjeta de crédito y el del documento oficial de identidad.
 
 Los asientos del recinto suelen dividirse en varias categorías:
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: puebla-africam-safari
-srcHash: '26e2c6930a74'
+srcHash: 'f5f668364af5'
 title: 'Africam Safari: guía de viaje en Puebla (4.6★)'
 description: En el kilómetro 16.5 del camino a Valsequillo, al sur de la ciudad de Puebla, Africam Safari es un parque de fauna que se recorre en vehículo y alberga más de 450 especies. Con 4.6★ (43,999 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Africam Safari se encuentra en el kilómetro 16.5 del camino a Valsequillo, al sur de la ciudad de Puebla. En este parque de fauna, que se recorre en vehículo, viven más de 450 especies. Puede hacer el recorrido en su propio automóvil o en el autobús del parque. De lunes a viernes abre a las 10am y los fines de semana a las 9am; cierra todos los días a las 5pm. Lo ideal es llegar a la hora de apertura y reservar entre tres y cinco horas para la visita.
+quickAnswer: Africam Safari se encuentra en el kilómetro 16.5 del camino a Valsequillo, al sur de la ciudad de Puebla. En este parque de fauna, que se recorre en vehículo, viven más de 450 especies. Puede hacer el recorrido en su propio automóvil o en el autobús del parque, pero no se permiten los convertibles ni los autos con techo de lona. De lunes a viernes abre a las 10am y los fines de semana a las 9am; cierra todos los días a las 5pm. Lo ideal es llegar a la hora de apertura y reservar entre tres y cinco horas para la visita.
 faq:
   - q: ¿Puedo recorrer Africam Safari en mi propio automóvil?
-    a: Sí. La ruta del safari puede hacerse en su propio vehículo o a bordo del autobús del parque. Los animales llegan a acercarse a los autos e incluso a tocarlos, así que, si conduce un auto de alquiler, revise antes qué dice el contrato sobre daños causados por fauna.
+    a: Sí. La ruta del safari puede hacerse en su propio vehículo o a bordo del autobús del parque. No se permiten los convertibles, los vehículos con techo de lona ni las motocicletas, y los autos deben tener los cristales intactos y las puertas en buen funcionamiento. Los animales llegan a acercarse a los autos e incluso a tocarlos, así que, si conduce un auto de alquiler, revise antes qué dice el contrato sobre daños causados por fauna.
   - q: ¿Cuál es el horario de Africam Safari?
     a: Abre a las 10am de lunes a viernes y a las 9am sábados y domingos. Cierra todos los días a las 5pm. Conviene llegar a la hora de apertura para que le alcance el tiempo tanto para el recorrido en vehículo como para la zona peatonal.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
@@ -30,7 +30,7 @@ De esta decisión depende cómo será el día. Puede recorrer la ruta del safari
 
 **En el autobús**, un guía va comentando el recorrido, y desde los asientos, más altos, se ve mejor por encima de la vegetación. A cambio, usted no decide cuándo parar. Si nadie del grupo quiere manejar o si llegó en transporte público, el autobús es la opción evidente.
 
-Un auto de alquiler sirve perfectamente. Eso sí, antes de entrar lea lo que dice el contrato sobre los daños causados por fauna.
+Puede entrar con un auto de alquiler siempre que tenga los cristales intactos, las puertas funcionen bien y no sea convertible ni tenga techo de lona. También están prohibidas las motocicletas. Eso sí, antes de entrar lea lo que dice el contrato sobre los daños causados por fauna.
 
 ## El camino al sur, hacia Valsequillo
 

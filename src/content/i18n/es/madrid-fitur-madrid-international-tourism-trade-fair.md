@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: madrid-fitur-madrid-international-tourism-trade-fair
-srcHash: 'cb536c65025b'
+srcHash: '969092aedbd2'
 title: 'FITUR Madrid (Feria Internacional de Turismo): fechas, entradas y recinto'
 description: Las fechas de FITUR Madrid (Feria Internacional de Turismo) en su edición de 2027 son del 20 al 24 de enero, y su sede es IFEMA Madrid, el recinto ferial del Campo de las Naciones, junto al aeropuerto de Barajas.
-quickAnswer: Las fechas de FITUR Madrid (Feria Internacional de Turismo) en su edición de 2027 son del 20 al 24 de enero, y su sede es IFEMA Madrid, el recinto ferial del Campo de las Naciones, junto al aeropuerto de Barajas. En ifema.es/en/fitur figuran las entradas, sus modalidades y los planos de los pabellones. En ediciones anteriores, los primeros días estaban reservados a los profesionales del sector y el fin de semana de clausura quedaba abierto al público general.
+quickAnswer: Las fechas de FITUR Madrid (Feria Internacional de Turismo) en su edición de 2027 son del 20 al 24 de enero, y su sede es IFEMA Madrid, el recinto ferial del Campo de las Naciones, junto al aeropuerto de Barajas. En ifema.es/en/fitur figuran las entradas, sus modalidades y los planos de los pabellones. Del 20 al 22 de enero, el acceso está reservado a los profesionales acreditados, y el público general puede asistir los días 23 y 24 de enero.
 faq:
   - q: ¿Cuáles son las fechas y la sede de FITUR 2027?
     a: Las fechas de esta edición son del 20 al 24 de enero de 2027, y la sede es IFEMA Madrid, en la zona del Campo de las Naciones, cerca del aeropuerto de Barajas. El organizador publica en ifema.es/en/fitur las entradas, sus modalidades y los planos de los pabellones.
   - q: ¿Puede asistir a FITUR el público general?
-    a: En ediciones anteriores, los primeros días eran exclusivos para profesionales y el fin de semana de clausura se abría al público. En 2027, ese fin de semana corresponde al 23 y 24 de enero. En la página de entradas de ifema.es/en/fitur se indica qué días cubre cada modalidad.
+    a: Del 20 al 22 de enero, el acceso está reservado a los profesionales acreditados. El horario para el público general es el sábado 23 de enero de 10:00 a 20:00 y el domingo 24 de enero de 10:00 a 18:00. Cada entrada de público general permite el acceso de una persona una sola vez durante un único día, sin posibilidad de volver a entrar.
   - q: ¿Cómo se llega a IFEMA Madrid para visitar FITUR?
     a: La mejor opción es la Línea 8 del Metro, que une Nuevos Ministerios con las terminales del aeropuerto de Barajas y tiene parada en el recinto ferial. Desde el centro de Madrid, la mayoría de los visitantes hace transbordo a la Línea 8 en Nuevos Ministerios. También hay taxis en las entradas de la feria, e IFEMA dispone de aparcamientos propios.
   - q: ¿Cuánto tiempo conviene dedicar a FITUR?
@@ -24,13 +24,13 @@ Imagine toda la promoción turística de un país levantada con contrachapado, m
 
 Las fechas de esta edición son del 20 al 24 de enero de 2027, y su sede es IFEMA Madrid, el principal recinto ferial de la ciudad. El organizador, IFEMA MADRID, publica el programa, las modalidades de entrada y los planos de los pabellones en ifema.es/en/fitur.
 
-La primera edición de FITUR data de 1980, y su cita habitual es enero, justo cuando arranca el año para el sector. Aquí se firman contratos y se presentan campañas, y los destinos aprovechan para mostrar a la prensa sus nuevas rutas y sus nuevos hoteles.
+La primera edición de FITUR data de 1981, y su cita habitual es enero, justo cuando arranca el año para el sector. Aquí se firman contratos y se presentan campañas, y los destinos aprovechan para mostrar a la prensa sus nuevas rutas y sus nuevos hoteles.
 
 ## Jornadas profesionales y fin de semana para el público
 
-En realidad, FITUR son dos ferias distintas. En ediciones anteriores, los primeros días quedaban en manos de los profesionales: turoperadores, aerolíneas, cadenas hoteleras, organismos de promoción turística y periodistas de viajes. El fin de semana de clausura, en cambio, se abría a todo el mundo.
+En realidad, FITUR son dos ferias distintas. Del 20 al 22 de enero, el acceso está reservado a los profesionales acreditados, entre ellos turoperadores, representantes de aerolíneas, cadenas hoteleras y organismos de promoción turística, y periodistas de viajes. El horario de los pabellones esos días es de 10:00 a 19:00.
 
-En 2027, ese fin de semana corresponde al sábado 23 y al domingo 24 de enero. En la página de entradas de ifema.es/en/fitur se detalla qué días cubre cada modalidad.
+El horario para profesionales y público general es el sábado 23 de enero de 10:00 a 20:00 y el domingo 24 de enero de 10:00 a 18:00. Cada entrada de público general permite el acceso de una persona una sola vez durante un único día, sin posibilidad de volver a entrar.
 
 Cada mitad tiene su propio aspecto y su propio ambiente:
 

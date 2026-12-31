@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: Liwa desert, Al Dhafra Region (Tal Moreeb)
 eventOrganizer:
-  name: Liwa Sports Club
-  url: https://lsc.ae/
+  name: Department of Culture and Tourism – Abu Dhabi (DCT Abu Dhabi)
+  url: https://liwainternationalfestival.ae/en
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Liwa_Sports_Club_Car_Sand_Race_in_Liwa_International_Festival_2022.jpg/3840px-Liwa_Sports_Club_Car_Sand_Race_in_Liwa_International_Festival_2022.jpg

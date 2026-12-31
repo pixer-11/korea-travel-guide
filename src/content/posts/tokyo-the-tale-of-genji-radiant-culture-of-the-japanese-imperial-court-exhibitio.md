@@ -22,9 +22,9 @@ tags:
 quickAnswer: 'The Tale of Genji: Radiant Culture of the Japanese Imperial Court Exhibition has Tokyo dates of January 19 to March 14, 2027, and its venue is the Heiseikan at Tokyo National Museum in Ueno Park. Tickets, the list of works and the display schedule are on the official site, genjiten.jp. The nearest station is JR Ueno (Park Exit), about a 10-minute walk away.'
 faq:
   - q: What are the dates and venue of the Tokyo Genji exhibition?
-    a: The Tokyo dates are January 19 to March 14, 2027. The venue is the Heiseikan, the special-exhibition building of Tokyo National Museum in Ueno Park. The earlier run of the exhibition was in Kyoto.
+    a: The Tokyo dates are January 19 to March 14, 2027. The exhibition is closed on Mondays except February 22. Opening hours are 9:30am to 5pm, with last admission 30 minutes before closing, and the exhibition's official site adds late opening to 8pm on Fridays and Saturdays. The venue is the Heiseikan, the special-exhibition building of Tokyo National Museum in Ueno Park. The earlier run of the exhibition was in Kyoto.
   - q: Where are tickets and the list of works published?
-    a: Tickets, the works list and the display schedule are on the official site, genjiten.jp. Fragile works are commonly rotated during Japanese exhibitions, and the works list shows which pieces are on view in which period.
+    a: Tickets, the works list and the display schedule are on the official site, genjiten.jp. ePlus Smart Tickets are shown on the phone, and printouts and screenshots of them are invalid. Convenience-store tickets have to be printed at the store before the visit. Fragile works are commonly rotated during Japanese exhibitions, and the works list shows which pieces are on view in which period.
   - q: How do I get to the Heiseikan?
     a: Take the JR Park Exit (Koen-guchi) at Ueno Station and walk north through Ueno Park to the museum's main gate, about 10 minutes. JR Uguisudani Station is a similar walk away. Inside the gate, the Heiseikan is to the left of and behind the main Honkan building.
   - q: How long should I allow for the exhibition?
@@ -41,6 +41,7 @@ heroImage:
   focus:
     x: 55
     'y': 55
+updatedDate: '2026-12-31'
 ---
 
 ## A thousand-year-old novel, unrolled in Ueno
@@ -51,7 +52,7 @@ The Tale of Genji: Radiant Culture of the Japanese Imperial Court Exhibition bri
 
 ## Dates, tickets and the official site
 
-Here are the essentials. The Tokyo dates are January 19 to March 14, 2027. The venue for the whole run is the Heiseikan at Tokyo National Museum, which is also the organiser.
+Here are the essentials. The Tokyo dates are January 19 to March 14, 2027. The exhibition is closed on Mondays except February 22. Opening hours are 9:30am to 5pm, with last admission 30 minutes before closing, and the exhibition's official site adds late opening to 8pm on Fridays and Saturdays. The venue for the whole run is the Heiseikan at Tokyo National Museum, which is also the organiser.
 
 Tickets, the full list of works and the exhibition schedule are published on genjiten.jp, the official site. Japanese museums commonly rotate fragile paintings and manuscripts partway through a show to limit their exposure to light. The scroll in a case in January may not be the one there in March, and the works list on genjiten.jp shows which piece belongs to which period.
 

@@ -12,7 +12,7 @@ eventRecurring: true
 eventVenue: Accor Arena
 eventOrganizer:
   name: NBA
-  url: https://www.nba.com
+  url: https://nbaevents.nba.com/paris
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Waxx_lors_du_NBA_Paris_Game_2020.jpg

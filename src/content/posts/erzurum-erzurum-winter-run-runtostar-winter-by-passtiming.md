@@ -10,8 +10,8 @@ eventEndDate: '2027-01-16'
 eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventOrganizer:
-  name: PassTiming
-  url: https://www.passtiming.org
+  name: RunToStars
+  url: https://www.runtostars.com/events/
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/c/c9/Erzurum_Ulu_Camii_d%C4%B1%C5%9F_g%C3%B6r%C3%BCn%C3%BCm.jpg'
@@ -40,6 +40,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
+eventOffers:
+  url: https://www.hermesentry.com/en/r/run-to-stars-winter-run/
 ---
 
 Erzurum in January is a city of packed snow, low sun and breath you can see. Rooftops along Cumhuriyet Caddesi carry snow for weeks. The Palandöken ridge stands white above the southern suburbs. This edition of the race is a winter mountain run at Palandöken, and its date is **January 16, 2027**.

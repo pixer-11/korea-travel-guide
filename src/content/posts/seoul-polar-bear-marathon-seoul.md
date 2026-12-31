@@ -23,25 +23,26 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: The Polar Bear Marathon Seoul is a winter half marathon, 10K and 5K. The 2027 date is Saturday, January 23, 2027, with a 09:00 start from Yeongrongi Eokssae Field under Sinjeong Bridge on the Anyangcheon stream in southwest Seoul. Entry fees, cut-off times and the course map are on the organiser's registration page.
+quickAnswer: The Polar Bear Marathon Seoul is a winter half marathon, 10K and 5K. The 2027 date is Saturday, January 23, 2027, with a 9am start from Yeongrongi Eokssae Field under Sinjeong Bridge on the Anyangcheon stream in southwest Seoul. Entry fees, cut-off times and the course map are on the organiser's registration page.
 faq:
   - q: When is the 2027 Polar Bear Marathon Seoul?
-    a: The date is Saturday, January 23, 2027, and the start time is 09:00.
+    a: The date is Saturday, January 23, 2027, and the start time is 9am.
   - q: Where does the race start?
-    a: The start is at Yeongrongi Eokssae Field under Sinjeong Bridge (신정교), on the Anyangcheon stream in southwest Seoul, between Yangcheon-gu and Guro-gu. Search 신정교 in Naver Map or KakaoMap for walking directions down to the field.
+    a: The start is at Yeongrongi Eokssae Field under Sinjeong Bridge (신정교), on the Yeongdeungpo side of the Anyangcheon stream in southwest Seoul. Search 신정교 in Naver Map or KakaoMap for walking directions down to the field.
   - q: What distances are there?
     a: 'There are three: a half marathon, a 10K and a 5K. All three start from the same riverside field.'
   - q: How cold is it, and what do runners wear?
     a: Late January is usually Seoul's coldest stretch, and at 9am it is often below freezing on the open stream banks. Runners typically wear gloves, a neck gaiter and a throwaway layer over their race kit until the start.
   - q: How do most people get there?
-    a: Most runners take the subway. The Line 2 Sinjeong branch serves this part of Yangcheon-gu, and from the nearby stations it is a walk to the embankment and down to the path. Parking near the field is limited on race mornings.
+    a: Most runners take the subway. Dorimcheon station on the Line 2 Sinjeong branch is the nearest stop, and Exit 2 leads to Sinjeong Bridge and the field on the Yeongdeungpo side. Parking near the field is limited on race mornings.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
-## A 9am start in deep winter
+## A morning start in deep winter
 
-The name is there for a reason. The 2027 Polar Bear Marathon falls on Saturday, January 23, 2027, and the start time is 09:00. Late January is usually the coldest stretch of the Seoul year. At that hour the riverbank is often still below freezing.
+The name is there for a reason. The 2027 Polar Bear Marathon falls on Saturday, January 23, 2027, and the start time is 9am. Late January is usually the coldest stretch of the Seoul year. At that hour the riverbank is often still below freezing.
 
 Three distances share the morning: a half marathon, a 10K and a 5K. Everyone leaves from the same field beside the water, so the start area mixes runners chasing a winter half with people doing their first 5K in a borrowed buff.
 
@@ -58,7 +59,7 @@ The bridge deck overhead gives the start area some shelter from wind and sleet. 
 
 ## The Anyangcheon in January
 
-The Anyangcheon is the course. It is one of Seoul's main tributary streams, flowing north through the city's southwest until it meets the Han River. In this stretch it forms the border between Yangcheon-gu, home to the Mokdong apartment towers, and Guro-gu.
+The Anyangcheon is the course. It is one of Seoul's main tributary streams, flowing north through the city's southwest until it meets the Han River. The race field is on the Yeongdeungpo side of the stream.
 
 Paved paths run along both banks, built for walkers and cyclists. They are almost dead flat, which suits a winter race. Cold, still air and level ground are close to ideal for running, and plenty of runners use January races to test early-season fitness.
 
@@ -78,7 +79,7 @@ Entry fees, cut-off times, bib collection and the exact course route are on the 
 
 The field is a walk from the street, so you'll be heading for the stream rather than a station door. Search **신정교 (Sinjeong Bridge)** in Naver Map or KakaoMap. Both handle Seoul public transport and walking routes much better than Google Maps does in Korea.
 
-The Line 2 Sinjeong branch serves this side of Yangcheon-gu. Several stations sit within walking distance of the Anyangcheon embankment, and the last stretch is a set of stairs or ramps down to the path.
+Dorimcheon station on the Line 2 Sinjeong branch is the nearest stop, with Exit 2 for Sinjeong Bridge. Several stations sit within walking distance of the Anyangcheon embankment, and the last stretch is a set of stairs or ramps down to the path.
 
 Most runners travel by subway with a T-money card or a contactless bank card. Parking near riverside race villages in Seoul is limited on race mornings. On Saturdays the subway runs normal weekend service from early morning, so a 9am start is easy to reach by train.
 

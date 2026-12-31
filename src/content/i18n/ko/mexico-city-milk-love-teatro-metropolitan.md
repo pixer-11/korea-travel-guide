@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: mexico-city-milk-love-teatro-metropolitan
-srcHash: 'd266d9f0f22c'
+srcHash: '2cc962ec8afc'
 title: '밀크 러브 테아트로 메트로폴리탄 공연: 일정·티켓·공연장 안내 (멕시코시티)'
 description: 태국 배우 밀크와 러브로 이루어진 밀크러브(MilkLove)의 첫 멕시코 공식 팬 미팅입니다. 일정은 2027년 1월 20일 수요일, 장소는 멕시코시티 역사지구의 테아트로 메트로폴리탄입니다.
 quickAnswer: 밀크 러브 테아트로 메트로폴리탄 행사는 태국 배우 밀크(Pansa Vosbein)와 러브(Pattranite Limpatiyakorn)로 이루어진 밀크러브(MilkLove)의 첫 멕시코 공식 팬 미팅입니다. 일정은 2027년 1월 20일 수요일 오후 9시이며, 장소는 역사지구(Centro Histórico) 인데펜덴시아 대로(Avenida Independencia)에 자리한 테아트로 메트로폴리탄(Teatro Metropólitan)입니다. 티켓은 티켓마스터 멕시코(Ticketmaster México)에서 판매합니다. 전 좌석 지정석으로 운영되는 극장이며, 알라메다 센트럴(Alameda Central) 공원과 베야스아르테스 궁전(Palacio de Bellas Artes)이 가까이 있습니다.
@@ -50,7 +50,7 @@ faq:
 
 ## 메트로폴리탄 공연 날의 일반적인 풍경
 
-팬들은 대개 입장 시작 한참 전부터 모여듭니다. 굿즈를 사고 극장 간판 아래에서 기념사진을 찍기도 합니다.
+팬들은 대개 입장 시작 한참 전부터 모여듭니다. 굿즈를 사고 극장 간판 아래에서 기념사진을 찍기도 합니다. 가방과 백팩은 30 × 30cm 이하만 반입할 수 있으며, 우산과 피켓, 표지판, 현수막은 반입이 금지됩니다.
 
 - **식사는 역사지구에서 미리 해결합니다.** 5 데 마요 대로(Avenida 5 de Mayo)의 바 라 오페라(Bar La Ópera)와 타쿠바 거리(Calle Tacuba)의 카페 데 타쿠바(Café de Tacuba)는 구시가지에서 오랜 세월 자리를 지켜 온 명소로, 극장에서 조금만 걸으면 닿습니다.
 - **보도에는 노점이 줄지어 섭니다.** 멕시코시티 공연장 앞에서는 상인들이 타코와 에스키테스, 비공식 팬 상품을 팝니다. 공식 굿즈 판매대는 보통 극장 안에 있습니다.

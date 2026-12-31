@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-central-market-of-valencia
-srcHash: '4db716c3edd2'
+srcHash: '7a047c8cbd38'
 title: 'Mercado Central de Valencia: guía de viaje (4,7★)'
 description: 'El Mercado Central de Valencia se encuentra en Ciutat Vella, en la calle de Palafox, frente a la Lonja de la Seda, y abre de 7:30 a 15:00 de lunes a sábado, cerrado los domingos. 4,7★ (98.281 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Central de Valencia se encuentra en Ciutat Vella, en la calle de Palafox, frente a la Lonja de la Seda, y abre de 7:30 a 15:00 de lunes a sábado, permaneciendo cerrado los domingos. Se trata de una parada muy popular, así que la visita más tranquila es justo a la apertura, antes de que llegue el ajetreo del fin de semana entre las 10:00 y las 15:00. Conviene reservar una hora para recorrer los puestos y comer algo de pie.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle al mercado?
     a: Una hora es suficiente para dar una buena vuelta por los puestos y comer algo de pie. Si se quiere sentar en el Central Bar o detenerse a contemplar la arquitectura, conviene sumar entre 20 y 30 minutos más.
   - q: ¿Es buen sitio para comer sentado, más allá de picar algo?
-    a: El Central Bar, dentro del mercado y a cargo del chef Ricard Camarena, ofrece tapas elaboradas con los productos frescos del día, aunque el aforo es limitado y cierra a la vez que el mercado, a las 15:00.
+    a: El Central Bar, dentro del mercado y a cargo del chef Ricard Camarena, ofrece tapas elaboradas con los productos frescos del día, aunque hay pocos asientos. Abre de lunes a sábado de 9:00 a 15:00.
   - q: ¿Qué hay cerca para alargar la visita?
     a: La Lonja de la Seda, lonja gótica de la seda y Patrimonio de la Humanidad por la UNESCO, está justo enfrente, al otro lado de la plaza. Las Torres de Serranos y la Plaza Redonda quedan también a poca distancia a pie, dentro de Ciutat Vella.
 ---
 
-Bajo la cúpula, la luz atraviesa vidrieras con forma de naranjas y proyecta manchas de color sobre el suelo de baldosas. Ese detalle es lo que distingue al Mercado Central de Valencia de un mercado de alimentación cualquiera: se trata de un edificio modernista en funcionamiento de principios del siglo XX, no de una recreación temática, con cerchas de hierro forjado que sostienen un techo de paneles de vidrio y una veleta con forma de perdiz en lo más alto.
+Bajo la cúpula, la luz atraviesa vidrieras con forma de naranjas y proyecta manchas de color sobre el suelo de baldosas. Ese detalle es lo que distingue al Mercado Central de Valencia de un mercado de alimentación cualquiera. Se trata de un edificio modernista de principios del siglo XX que sigue en funcionamiento, no de una recreación temática, con cerchas de hierro forjado que sostienen un techo de paneles de vidrio y una veleta con forma de loro en lo más alto.
 
-El edificio está organizado por categorías, y eso es lo primero que conviene entender antes de empezar a recorrerlo. El pescado y el marisco ocupan su propia ala, los embutidos y quesos otra, los puestos de fruta y verdura llenan los pasillos centrales, y aquí y allá hay mostradores que venden solo huevos, o solo aceitunas, o solo frutos secos y fruta deshidratada. En total operan aquí más de mil puestos, aunque no todos abren cada día.
+El edificio está organizado por categorías, y eso es lo primero que conviene entender antes de empezar a recorrerlo. El pescado y el marisco ocupan su propia ala, los embutidos y quesos otra, los puestos de fruta y verdura llenan los pasillos centrales, y aquí y allá hay mostradores que venden solo huevos, o solo aceitunas, o solo frutos secos y fruta deshidratada. Hay 250 puestos en total, aunque no todos abren cada día.
 
 ## Cómo orientarse por las distintas zonas
 
@@ -47,15 +47,15 @@ Vale la pena detenerse bajo la cúpula central y mirar hacia arriba antes de emp
 
 ## Cómo evitar el ajetreo del sábado
 
-Esta es una parada muy popular en cualquier itinerario por Valencia, y los datos de afluencia lo confirman: los fines de semana el mercado se llena de verdad entre las 10:00 y las 15:00, cuando coinciden los grupos turísticos que llegan a media mañana con los vecinos que hacen la compra semanal de verdad. Llegar cerca de la apertura, a las 7:30, permite recorrer los puestos casi en compañía solo de los vendedores y los primeros madrugadores, antes de que los pasillos se llenen.
+Los sábados el mercado se llena entre las 10:00 y las 15:00, cuando los grupos turísticos que llegan a media mañana coinciden con los vecinos que hacen la compra semanal. Llegar cerca de la apertura, a las 7:30, permite recorrer los puestos casi en compañía solo de los vendedores y los primeros madrugadores, antes de que los pasillos se llenen.
 
-Los días laborables son, en general, más tranquilos que el sábado, y visitar el mercado en domingo no es posible en absoluto, ya que permanece cerrado. Si el sábado es la única opción, conviene llegar a la apertura, ya que la última hora antes del cierre a las 15:00 suele ser una carrera frenética, con los vendedores recogiendo el género.
+Entre semana hay menos gente que los sábados y los domingos el mercado está cerrado. Si el sábado es la única opción, conviene llegar a la apertura, ya que la última hora antes del cierre a las 15:00 suele ser una carrera frenética, con los vendedores recogiendo el género.
 
 ## Sentarse en el Central Bar
 
 El Central Bar, a cargo del chef Ricard Camarena, está dentro del propio mercado y merece mencionarse aparte del simple recorrido por los puestos. Ofrece una carta compacta de tapas elaboradas con lo que se vende esa misma mañana a pocos metros, cosas como alcachofas fritas o pescado de temporada, cocinadas al momento y no expuestas bajo un cristal.
 
-El aforo es limitado y se llena rápido en cuanto el mercado se anima, así que conviene planteárselo como parada justo después de la apertura y no como plan de recambio para el almuerzo. Cierra a la vez que el mercado, de modo que no se trata de una comida tranquila de dos horas, sino de una sentada dentro del horario del mercado.
+Hay pocos asientos y se ocupan enseguida en cuanto el mercado se anima, así que conviene llegar a las 9:00, cuando abre el bar, en vez de dejarlo como alternativa para el almuerzo. Cierra a la vez que el mercado, así que conviene dejar tiempo suficiente para terminar de comer antes de las 15:00.
 
 ## Qué conviene no llevarse a casa
 

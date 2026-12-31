@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-tamsui-old-street
-srcHash: '4f1bd4bf396c'
+srcHash: '8b0dbb8ae9de'
 title: 'Calle Vieja de Tamsui: guía de viaje por Taipéi (4.4★)'
 description: En el distrito de Tamsui, en Nuevo Taipéi, la Calle Vieja es un breve tramo peatonal con puestos de comida, tiendas y artistas callejeros. Se llega en pocos minutos a pie desde la estación de metro de Tamsui, última parada de la línea roja Tamsui-Xinyi. Con una valoración de 4.4★ (34,433 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el distrito de Tamsui, en Nuevo Taipéi, la Calle Vieja es un breve tramo peatonal con puestos de comida, tiendas y artistas callejeros. Queda a pocos minutos a pie de la estación de metro de Tamsui, donde termina la línea roja Tamsui-Xinyi. Lo ideal es llegar a última hora de la tarde, ir picando de puesto en puesto por la calle Zhongzheng y bajar después a la orilla del río para ver cómo se pone el sol tras el monte Guanyin. Como atrae a muchísima gente, entre semana resulta mucho más cómoda que en fin de semana.
@@ -18,13 +18,13 @@ faq:
     a: En la colina que domina la calle se encuentran el Fuerte de Santo Domingo y el Oxford College, y en la calle Zhongzheng está el templo Fuyou. Desde el muelle salen ferris hacia Bali y hacia el Muelle de Pescadores, donde el Puente de los Enamorados (Lover's Bridge) es un lugar muy concurrido para ver el atardecer.
 ---
 
-Nada más salir de la estación de metro de Tamsui se encuentra con el río, ancho y de aguas pardas, y con el monte Guanyin elevándose en la otra orilla. La Calle Vieja discurre paralela a él, a pocos minutos a pie hacia la izquierda. Aquí no se viene a ver un monumento concreto, sino a pasear sin prisa e ir picando entre frituras, calamares a la brasa, incienso de templo y músicos callejeros.
+Nada más salir de la estación de metro de Tamsui se encuentra con el río, ancho y de aguas pardas, y con el monte Guanyin elevándose en la otra orilla. La Calle Vieja discurre paralela al río y queda a un corto paseo a la derecha de la salida 1. Aquí no se viene a ver un monumento concreto, sino a pasear sin prisa e ir picando entre frituras, calamares a la brasa, incienso de templo y músicos callejeros.
 
 ## Por qué Tamsui atrae a tanta gente
 
 Tamsui fue en su día el principal puerto del norte de Taiwán, y las huellas de cada época siguen a la vista. Los comerciantes españoles y neerlandeses levantaron la fortaleza que acabaría siendo el Fuerte de Santo Domingo. En 1872 llegó el misionero canadiense George Leslie Mackay, que fundó iglesias, escuelas y un dispensario. Entre unos y otros, pescadores y mercaderes fueron llenando las callejuelas.
 
-Lo que queda hoy es una calle bulliciosa que a veces parece más una feria gastronómica que un museo, y precisamente ahí reside su encanto. Es uno de los lugares con más reseñas de todo el área metropolitana de Taipéi y sus valoraciones son siempre altas, así que no espere un rincón tranquilo. Vaya preparado para compartir espacio.
+Lo que queda hoy es una calle bulliciosa que a veces parece más una feria gastronómica que un museo, y precisamente ahí reside su encanto. Es una de las atracciones más populares del área metropolitana de Taipéi.
 
 ## Cómo llegar en la línea roja
 
@@ -36,7 +36,7 @@ Llegar es muy sencillo, y eso explica en parte tanta afluencia.
 
 ## Un paseo por sus tres calles
 
-La dirección oficial menciona tres vías, y cada una tiene su propio carácter.
+La Calle Vieja abarca tres calles, y cada una tiene su propio carácter.
 
 **La calle Zhongzheng (Zhongzheng Road)** es el eje principal y concentra la mayor parte de la comida. Los locales dan directamente a la calle y la acera se estrecha allí donde se forman colas. A mitad de recorrido aparece el templo Fuyou, dedicado a Mazu y levantado en el siglo XVIII, uno de los más antiguos de Tamsui. En el cruce próximo al extremo oriental se alza un busto de Mackay.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: abu-dhabi-iifa-awards-2027
-srcHash: '86cefdb4fc75'
+srcHash: 'a81b9e56e581'
 title: 'Premios IIFA 2027: fechas, entradas y sede (Abu Dabi)'
 description: Las fechas de los Premios IIFA 2027 son el 22 y el 23 de enero de 2027, y la sede es el Etihad Arena, en la isla de Yas (Abu Dabi).
-quickAnswer: Las fechas de los Premios IIFA 2027 son el 22 y el 23 de enero de 2027, y la sede es el Etihad Arena, en la isla de Yas (Yas Island), en Abu Dabi. Ese fin de semana reúne los IIFA Digital Awards y la gala principal de los Premios IIFA. Tanto las entradas como el orden del programa dependen del organizador, la IIFA.
+quickAnswer: Las fechas de los Premios IIFA 2027 son el 22 y el 23 de enero de 2027, y la sede es el Etihad Arena, en la isla de Yas (Yas Island), en Abu Dabi. Los IIFA Digital Awards son el viernes 22 de enero y la gala principal de los Premios IIFA es el sábado 23 de enero. El Etihad Arena vende las entradas de cada noche por separado y la IIFA publica el orden del programa.
 faq:
   - q: ¿Cuáles son las fechas y la sede de los Premios IIFA 2027?
-    a: Las fechas son el 22 y el 23 de enero de 2027. Tanto los IIFA Digital Awards como la gala principal de los Premios IIFA tienen lugar en el Etihad Arena, situado en Yas Bay, en la isla de Yas (Abu Dabi).
+    a: Los IIFA Digital Awards son el viernes 22 de enero de 2027 y la gala principal de los Premios IIFA es el sábado 23 de enero. La sede de ambas galas es el Etihad Arena, situado en Yas Bay, en la isla de Yas (Abu Dabi).
   - q: ¿Quién vende las entradas de la IIFA 2027?
-    a: Las entradas proceden del organizador, la IIFA, que es también quien fija los horarios de inicio, el orden de las dos noches y el cartel de artistas. En las páginas de venta figuran los precios de cada categoría de asiento.
+    a: El Etihad Arena tiene una página de reserva distinta para cada noche. La IIFA publica los horarios de inicio y el cartel de artistas. Las entradas digitales aparecen en la aplicación Yas Island y su código QR se activa en el recinto.
   - q: ¿Cómo suele llegar el público al Etihad Arena?
     a: La mayoría de los asistentes llega a Yas Bay en taxi o en un vehículo de plataforma como Uber o Careem. Desde el centro de Abu Dabi el trayecto ronda la media hora; desde Dubái, una hora o algo más. Para esquivar el tráfico de la salida, muchos aficionados se alojan en hoteles de la propia isla de Yas.
   - q: ¿Qué ropa se lleva a los Premios IIFA?
@@ -22,16 +22,16 @@ faq:
 
 Imagine un enorme recinto cubierto levantado justo al borde de Yas Bay. Durante el fin de semana de la IIFA, sus gradas se llenan de aficionados con saris de lentejuelas, bandhgalas de terciopelo y elegantes trajes negros. Casi todos acuden por el mismo motivo: ver reunidas en una sola sala a las mayores estrellas del cine hindi.
 
-Los premios de la Academia Internacional de Cine Indio, conocidos en todas partes como IIFA, recorren el mundo desde su primera edición, celebrada en Londres en 2000. Abu Dabi y la isla de Yas han acogido varias de las ediciones más recientes. Con los años, el formato se ha consolidado como un espectáculo completo: la entrega de galardones se alterna con números de baile y con presentadores de tono humorístico, y todo arranca con una alfombra roja.
+Los premios de la Academia Internacional de Cine Indio, conocidos en todas partes como IIFA, recorren el mundo desde su primera edición, celebrada en Londres en 2000. Abu Dabi y la isla de Yas han acogido varias de las ediciones más recientes. Con los años, el formato se ha consolidado como un espectáculo completo, con la Green Carpet como preludio y una entrega de galardones en la que se intercalan números de baile e intervenciones humorísticas de los presentadores.
 
 ## Fechas y formato de dos noches
 
 Las fechas son el 22 y el 23 de enero de 2027, y ambas noches comparten sede en el Etihad Arena. El fin de semana reúne dos ceremonias:
 
-- **IIFA Digital Awards**, que distinguen películas y series de plataformas de streaming
-- **Premios IIFA**, la gran noche del cine, con actuaciones de las estrellas
+- **IIFA Digital Awards**, el viernes 22 de enero, que distinguen películas y series de plataformas de streaming
+- **Premios IIFA**, el sábado 23 de enero, la gran noche del cine, con actuaciones de las estrellas
 
-Muchos aficionados compran entrada para las dos noches; otros se quedan solo con la gala principal. La IIFA, como organizadora, es quien determina el orden de las noches, los horarios de inicio y el cartel de artistas, y quien facilita los enlaces de venta. La organización es la única fuente fiable sobre el cartel de artistas y los precios de las entradas.
+Muchos aficionados compran entrada para las dos noches; otros se quedan solo con la gala principal. La IIFA, como organizadora, publica los horarios de inicio y el cartel de artistas. El Etihad Arena tiene una página de reserva distinta para cada noche. Ambas noches, los menores de 16 años deben ir acompañados de un adulto de 21 años o más.
 
 ## El Etihad Arena por dentro y por fuera
 
@@ -62,12 +62,13 @@ Finales de enero es, además, temporada alta de visitantes en los Emiratos, y lo
 
 ## Así vive la noche el público de la IIFA
 
-Una entrada de la IIFA da derecho a algo más que un asiento: supone una velada larga. Los aficionados suelen llegar con mucha antelación a la ceremonia para empaparse del ambiente de la alfombra roja en los alrededores. Muchos se fotografían unos a otros, luciendo sus atuendos, en el paseo marítimo que se extiende ante las puertas del recinto.
+Una entrada de la IIFA da derecho a algo más que un asiento: supone una velada larga. Los aficionados suelen llegar con mucha antelación a la ceremonia para empaparse del ambiente de la Green Carpet en los alrededores del recinto. Muchos se fotografían unos a otros, luciendo sus atuendos, en el paseo marítimo que se extiende ante las puertas del recinto.
 
 Esto es lo que suelen hacer los habituales:
 
 - **Vestirse para la ocasión.** Lo normal es la ropa de noche, ya sea india u occidental. En los Emiratos se espera una vestimenta recatada en los lugares públicos, de modo que los atuendos muy reveladores llaman la atención.
-- **Contar con los controles de seguridad.** Es habitual revisar los bolsos como en cualquier gran recinto, y con un bolso pequeño se entra más rápido.
+- **Contar con los controles de seguridad.** Se prohíben los bolsos de más de 30 × 30 × 15 cm y no hay consigna ni guardarropa.
+- **Permanecer dentro una vez que se ha entrado.** Ninguna de las dos noches se permite volver a entrar.
 - **Armarse de paciencia.** Las galas grabadas para televisión incluyen pausas, repeticiones y cambios de escenario entre bloques.
 - **Volver sin prisas.** Tras el número final, miles de personas buscan coche al mismo tiempo. Muchos aprovechan para pasear por Yas Bay o quedarse a cenar mientras se despejan las colas.
 

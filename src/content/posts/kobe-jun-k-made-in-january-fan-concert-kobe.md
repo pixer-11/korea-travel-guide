@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: false
 eventVenue: Kobe Bunka Hall (Hyogo Kobe Culture Hall)
 eventOrganizer:
-  name: JYP Entertainment
-  url: https://www.jype.com
+  name: HUB JAPAN
+  url: https://www.sonymusic.co.jp/artist/2pm/info/588980
 eventPerformer:
   name: JUN. K
   kind: person

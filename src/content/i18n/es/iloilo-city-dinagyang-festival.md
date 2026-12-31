@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: iloilo-city-dinagyang-festival
-srcHash: '2b5035bf2b40'
+srcHash: '46b0368e722a'
 title: 'Festival Dinagyang: fechas, entradas y lugar (Iloilo)'
-description: El domingo 24 de enero de 2027, cuarto domingo de enero, es la jornada del Festival Dinagyang en la ciudad de Iloilo, cuyo concurso de danza callejera llena las calles del centro.
-quickAnswer: El domingo 24 de enero de 2027, cuarto domingo de enero, es la jornada del Festival Dinagyang en la ciudad de Iloilo, cuyo concurso de danza callejera llena las calles del centro. La fiesta está dedicada al Santo Niño, es decir, al Niño Jesús. Verlo desde la calle, a lo largo del recorrido, no cuesta nada. Lo que normalmente exige entrada son las gradas situadas junto a las zonas de jurado.
+description: Las fechas del Festival Dinagyang en la ciudad de Iloilo son del 22 al 24 de enero de 2027. El concurso principal de danza callejera es el domingo 24 de enero.
+quickAnswer: Las fechas del Festival Dinagyang en la ciudad de Iloilo son del 22 al 24 de enero de 2027. El concurso principal de danza callejera es el domingo 24 de enero. La fiesta está dedicada al Santo Niño, es decir, al Niño Jesús. Verlo desde las tres calles designadas es gratis, mientras que para las gradas de las zonas de jurado hace falta entrada.
 faq:
   - q: ¿Cuándo es el Festival Dinagyang 2027?
     a: La gran jornada de danza callejera es el domingo 24 de enero de 2027. Dinagyang cae siempre en el cuarto domingo de enero, y los actos religiosos ocupan los días anteriores.
   - q: ¿Hace falta entrada para ver Dinagyang?
-    a: Para verlo desde la calle, a lo largo del recorrido, no se necesita entrada. Los asientos de las gradas junto a las zonas de jurado sí son de pago y los vende la organización del festival, que también publica el programa oficial.
+    a: No se necesita entrada para verlo desde las tres calles habilitadas para el público el 24 de enero. Los asientos de las gradas junto a las zonas de jurado sí son de pago y los vende la organización del festival, que también publica el programa oficial.
   - q: ¿Dónde se desarrolla Dinagyang?
     a: Sobre todo en el centro de la ciudad de Iloilo. Las tribus bailan por un recorrido con varias zonas de jurado, mientras que los actos religiosos giran en torno a la iglesia de San José Placer (San Jose Placer Church), en la Plaza Libertad, y al río Iloilo.
   - q: ¿Cómo se llega a la ciudad de Iloilo para el festival?
@@ -36,7 +36,7 @@ La vertiente religiosa se concentra sobre todo en los días previos al domingo:
 
 ## Gradas, aceras y calor
 
-La mayoría del público disfruta gratis del desfile desde las aceras del recorrido. Las gradas de las zonas de jurado, tanto cubiertas como descubiertas, son de pago. Desde ellas se ven las coreografías enteras, porque las tribus solo las interpretan completas ante el jurado y no en los tramos intermedios. La organización del festival se encarga de la venta de asientos y publica el programa y el recorrido en sus canales oficiales.
+Las zonas habilitadas para ver gratis el concurso de danza callejera del 24 de enero son tramos de tres calles, JM Basa, Quezon y Guanco. Las gradas de las zonas de jurado, tanto cubiertas como descubiertas, son de pago. Desde ellas se ven las coreografías enteras, porque las tribus solo las interpretan completas ante el jurado y no en los tramos intermedios. La organización del festival se encarga de la venta de asientos y publica el programa y el recorrido en sus canales oficiales.
 
 Como los bordillos se llenan enseguida, quienes lo ven desde la calle suelen coger sitio horas antes de que llegue la primera tribu. Esto es lo que suelen llevar:
 

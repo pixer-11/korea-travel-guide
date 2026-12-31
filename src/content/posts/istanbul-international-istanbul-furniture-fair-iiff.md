@@ -11,7 +11,8 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventVenue: Tüyap Fair and Congress Center & Istanbul Expo Center (İFM)
 eventOrganizer:
-  name: TOBB
+  name: Tüyap Fairs and Exhibitions Organization and MOS Fair
+  url: https://www.istanbulfurniturefair.com/en
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/6/63/Istanbul_skyline_at_night.jpg'
@@ -25,10 +26,10 @@ gallery: []
 tags:
   - istanbul
   - event
-quickAnswer: The International Istanbul Furniture Fair (IIFF) 2027 dates are January 19-23, 2027, and the fair is split across two Istanbul venues, the Tüyap Fair and Congress Center in Büyükçekmece and the Istanbul Expo Center (İFM) in Yeşilköy. The organiser, TOBB, publishes visitor ticket and registration details on the official IIFF website. Most trade visitors give it at least two days, one for each venue.
+quickAnswer: The International Istanbul Furniture Fair (IIFF) 2027 dates are January 19-23, 2027, and the fair is split across two Istanbul venues, the Tüyap Fair and Congress Center in Büyükçekmece and the Istanbul Expo Center (İFM) in Yeşilköy. Visitors fill in the registration form on the official IIFF website and receive their ticket by email. Most trade visitors give it at least two days, one for each venue.
 faq:
   - q: When and where is IIFF 2027?
-    a: The dates are January 19-23, 2027. The fair is split between the Tüyap Fair and Congress Center in Büyükçekmece and the Istanbul Expo Center (İFM) in Yeşilköy, and both venues are open for all five days.
+    a: The dates are January 19-23, 2027. The fair is split between the Tüyap Fair and Congress Center in Büyükçekmece and the Istanbul Expo Center (İFM) in Yeşilköy, and both venues are open for all five days. Visiting hours are from 10am to 7pm on January 19-22 and from 10am to 6pm on Saturday, January 23.
   - q: How do I get to the Istanbul Expo Center (İFM)?
     a: Take the M1A metro line to DTM-İstanbul Fuar Merkezi station, which serves the exhibition halls next to the former Atatürk Airport in Yeşilköy.
   - q: How do I get to Tüyap Fair and Congress Center?
@@ -41,12 +42,12 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.istanbulfurniturefair.com/en/visitor-registration-form
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two halls, one fair
 
-Two exhibition complexes share one furniture fair. The 2027 edition covers five days, January 19-23, 2027, and both venues are open for the whole run: the Tüyap Fair and Congress Center and the Istanbul Expo Center (İFM). TOBB, the Union of Chambers and Commodity Exchanges of Türkiye, is the organiser named for the event.
+Two exhibition complexes share one furniture fair. The 2027 edition covers five days, January 19-23, 2027, and both venues are open for the whole run: the Tüyap Fair and Congress Center and the Istanbul Expo Center (İFM). Tüyap Fairs and Exhibition Organization and MOS Fair organise the event with support from the Furniture Associations Federation, MOSFED. Both venues open from 10am to 7pm on January 19-22 and from 10am to 6pm on January 23.
 
 Turkey is one of the larger furniture producers between Europe and the Middle East. IIFF is the trade's showroom: sofas, bedroom sets, office systems, kitchens and the fabrics, fittings and machinery behind them. Expect long aisles of full room sets, not single pieces. Most stands are run by manufacturers who want export orders.
 
@@ -74,6 +75,6 @@ Trade visitors usually stay near the halls rather than downtown. Beylikdüzü ho
 
 ## Tickets and registration
 
-TOBB publishes the dates, venue details and visitor ticket and registration information on the official IIFF website. That is also where entry conditions for trade visitors and the general public sit. IIFF is mainly a business-to-business event, and the people walking the aisles are mostly retailers, importers, architects and interior designers.
+Visitors fill in the registration form on the official IIFF website and receive their ticket by email. That is also where entry conditions for trade visitors and the general public sit. IIFF is mainly a business-to-business event, and the people walking the aisles are mostly retailers, importers, architects and interior designers.
 
 Hall maps and exhibitor lists matter here more than at most fairs. Visitors heading for a particular manufacturer usually look up which of the two venues it is in before crossing the city.

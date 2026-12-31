@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-ludovico-einaudi-uae-national-orchestra
-srcHash: '614c72f18e30'
+srcHash: '773e483f394c'
 title: 'Ludovico Einaudi y la Orquesta Nacional de los EAU: fechas, entradas y recinto (Abu Dabi)'
 description: El piano del compositor italiano Ludovico Einaudi se une a una orquesta completa, la Orquesta Nacional de los Emiratos Árabes Unidos, en el Etihad Arena de la isla de Yas, en Abu Dabi, el domingo 24 de enero de 2027.
 quickAnswer: El piano del compositor italiano Ludovico Einaudi se une a una orquesta completa, la Orquesta Nacional de los Emiratos Árabes Unidos (UAE National Orchestra), en el Etihad Arena de la isla de Yas (Yas Island), en Abu Dabi, el domingo 24 de enero de 2027. El recinto se levanta frente al mar, en el paseo de Yas Bay. Queda a pocos minutos en coche del aeropuerto internacional de Abu Dabi y a una media hora del centro de la ciudad. El recinto publica los precios de las entradas y los horarios del concierto en sus canales oficiales.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde actúa Ludovico Einaudi con la Orquesta Nacional de los Emiratos Árabes Unidos?
     a: La fecha del concierto es el domingo 24 de enero de 2027, en el Etihad Arena, situado en el frente marítimo de Yas Bay, en la isla de Yas (Abu Dabi).
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas para los espectáculos del Etihad Arena suelen venderse en la página web oficial del recinto, donde figuran las categorías de entrada, los planos de asientos y las normas de acceso. Los precios vigentes figuran en la ficha oficial del concierto.
+    a: Las entradas para los espectáculos del Etihad Arena suelen venderse en la página web oficial del recinto, donde figuran las categorías de entrada, los planos de asientos y las normas de acceso. Los menores de 16 años deben ir acompañados de un adulto de 21 años o más. Las entradas son de uso personal y no se pueden transferir ni cambiar.
   - q: ¿Cómo se llega al Etihad Arena desde Abu Dabi o desde Dubái?
     a: La mayoría del público llega en coche, en taxi o con Careem o Uber. Desde el centro de Abu Dabi hay unos 30 minutos, y desde el aeropuerto, un trayecto corto. Desde Dubái, por carretera suele tardarse algo más de una hora. Alrededor de Yas Bay hay aparcamiento.
   - q: ¿El público está sentado? ¿Qué ropa conviene llevar?
@@ -65,14 +65,14 @@ Quienes se quedan a dormir suelen alojarse en alguno de los hoteles de la propia
 
 Este público guarda un silencio que no se ve en los conciertos de rock en grandes recintos. Algunas costumbres hacen la velada más agradable para todos:
 
-- **El móvil, guardado durante las piezas.** Lo habitual es grabar, como mucho, unos segundos al final. En un recinto a oscuras, una pantalla en alto tapa la vista a las filas de detrás.
+- **El móvil, guardado durante todo el concierto.** Está prohibido hacer fotos y grabar vídeos durante todo el concierto, también con el móvil. En un recinto a oscuras, una pantalla en alto tapa la vista a las filas de detrás.
 - **Los aplausos, entre pieza y pieza.** La música de Einaudi suele apagarse lentamente. Los asiduos esperan a que sus manos se separen del teclado para aplaudir.
 - **Quien llega tarde, espera.** En los conciertos orquestales con público sentado, los acomodadores suelen retener a los rezagados hasta una pausa entre piezas.
 - **Vestimenta, elegante pero informal.** En Abu Dabi se espera una indumentaria recatada en los lugares públicos, y con el aire acondicionado del recinto conviene llevar una prenda ligera de abrigo.
 
-La venta de entradas para los espectáculos del Etihad Arena suele hacerse a través de la página web oficial del recinto. Allí figuran las categorías de entrada, los planos de asientos y las normas de acceso de este concierto. Los precios vigentes figuran en la ficha oficial del concierto. La reventa fuera de los canales oficiales es donde los aficionados se llevan más disgustos.
+La venta de entradas para los espectáculos del Etihad Arena suele hacerse a través de la página web oficial del recinto. Allí figuran las categorías de entrada, los planos de asientos y las normas de acceso de este concierto. Las entradas se venden en la página web del recinto. Las ofertas de reventa fuera de los canales oficiales son las que más disgustos causan a los aficionados.
 
-Las normas sobre bolsos en los grandes recintos de los Emiratos suelen ser estrictas. Lo más práctico es llevar solo un bolso pequeño, porque una mochila llena o un equipo fotográfico retrasan el paso por el control de seguridad.
+Las normas sobre bolsos en los grandes recintos de los Emiratos suelen ser estrictas. Están prohibidos los bolsos y mochilas de más de 30 × 30 × 15 cm y no hay consigna ni guardarropa. Una vez fuera del recinto, no se puede volver a entrar.
 
 ## Una velada completa en Yas Bay
 

@@ -31,28 +31,28 @@ tags:
 quickAnswer: Tokyo eSports Festa 2027 takes place from Friday January 22 to Sunday January 24, 2027, at Tokyo International Forum (Halls E and B7) in Marunouchi, Tokyo. The tournament line-up includes Street Fighter 6, eFootball, Gran Turismo 7, Puyo Puyo eSports, Taiko no Tatsujin and Puzzle & Dragons. The Tokyo eSports Festa Executive Committee publishes the schedule and admission details on its official site.
 faq:
   - q: When and where is Tokyo eSports Festa 2027?
-    a: It runs from Friday January 22 to Sunday January 24, 2027, at Tokyo International Forum (Halls E and B7) in Marunouchi, Tokyo.
+    a: It runs from Friday January 22 to Sunday January 24, 2027, at Tokyo International Forum (Halls E and B7) in Marunouchi, Tokyo. Friday is Business Day from 10am to 5pm, and Saturday and Sunday are Open Days from 10am to 6pm.
   - q: Which games are featured?
     a: The tournaments include Street Fighter 6, eFootball, Gran Turismo 7, Puyo Puyo eSports, Taiko no Tatsujin and Puzzle & Dragons. The organiser publishes the per-day schedule on its official site.
   - q: What is the nearest station?
     a: Yurakucho Station (JR Yamanote and Keihin-Tohoku lines, plus the Tokyo Metro Yurakucho Line) is right next to the Forum. Tokyo Station is about a 5-minute walk away.
   - q: How long do people usually spend there?
-    a: Most visitors pick one or two tournaments they care about and stay for a few hours per day. Dedicated fans attend across all three days.
+    a: Most visitors pick one or two tournaments they care about and stay for a few hours per day. The six tournament finals take place on Saturday and Sunday.
   - q: Where can I eat nearby?
     a: The Forum has its own cafés and restaurants. The izakaya under the JR tracks at Yurakucho and the basement food halls in Ginza are both within a few minutes' walk.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Six games, three days, one forum
 
-This is the 8th edition of 東京eスポーツフェスタ. It runs from Friday January 22 to Sunday January 24, 2027, and the Tokyo eSports Festa Executive Committee organises it.
+This is the 8th edition of 東京eスポーツフェスタ. It runs from Friday January 22 to Sunday January 24, 2027, and the Tokyo eSports Festa Executive Committee organises it. Friday is Business Day from 10am to 5pm, with the tournament finals on Saturday and Sunday during the Open Days from 10am to 6pm.
 
 The tournament roster mixes global titles with Japanese favourites:
 
-- **Street Fighter 6**: one-on-one fighting, with the loudest crowds
+- **Street Fighter 6**: five-a-side team fighting in the TOPANGA Charity Cup, with the loudest crowds
 - **eFootball** and **Gran Turismo 7**: football and racing sims
 - **Puyo Puyo eSports**: competitive falling-block puzzles
 - **Taiko no Tatsujin**: rhythm drumming on big physical drums
@@ -82,6 +82,6 @@ At Japanese esports events, audiences cheer loudly for big plays and stay seated
 
 You don't have to go far to eat. On weekdays, food trucks often park in the Forum's tree-lined courtyard at lunchtime. The Forum also has cafés and restaurants on its ground and basement levels.
 
-Under the elevated JR tracks at Yurakucho, small yakitori and izakaya counters fill the brick arches. It's the classic after-work spot for a skewer and a beer once Friday's matches end. Ginza starts just across the tracks, a short walk away, and its department-store food halls are in the basements.
+Under the elevated JR tracks at Yurakucho, small yakitori and izakaya counters fill the brick arches. It's the classic after-work spot for a skewer and a beer once Friday's Business Day ends. Ginza starts just across the tracks, a short walk away, and its department-store food halls are in the basements.
 
 For a quieter walk, follow the palace moats along Hibiya-dori or head farther on to Ote-mon Gate for the Imperial Palace East Gardens, which are closed on Fridays. Visitors coming from outside Tokyo usually stay around Tokyo Station, Ginza or Yurakucho, which puts both halls within walking distance all three days.

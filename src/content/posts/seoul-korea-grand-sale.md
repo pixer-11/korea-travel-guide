@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventVenue: Myeong-dong Noon Square and nationwide (online & offline vendors)
 eventOrganizer:
-  name: Korea Tourism Organization
-  url: https://www.visitkorea.or.kr/
+  name: Visit Korea Committee
+  url: https://www.koreagrandsale.co.kr/
 eventOffers:
   free: true
   currency: KRW

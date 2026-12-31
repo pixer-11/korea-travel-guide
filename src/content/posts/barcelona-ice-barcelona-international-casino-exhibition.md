@@ -28,9 +28,9 @@ tags:
 quickAnswer: ICE Barcelona (International Casino Exhibition) 2027 dates are January 18–20, 2027, and the venue is Fira Barcelona Gran Via in L'Hospitalet de Llobregat, as part of World Gaming Week (January 17–21, 2027). Ticket types and the show schedule are published on icegaming.com, and the halls are a short ride from the airport and Plaça d'Espanya on metro Line 9 Sud or the FGC trains.
 faq:
   - q: When and where is ICE Barcelona 2027?
-    a: The dates are January 18–20, 2027, and the venue is Fira Barcelona Gran Via in L'Hospitalet de Llobregat. It is part of World Gaming Week, which covers January 17–21, 2027.
+    a: The dates are January 18–20, 2027, and the venue is Fira Barcelona Gran Via in L'Hospitalet de Llobregat. The exhibition opens from 10am to 6pm on Monday and Tuesday and from 10am to 4pm on Wednesday. It is part of World Gaming Week, which covers January 17–21, 2027.
   - q: Where are ICE Barcelona tickets published?
-    a: Ticket types and registration are on icegaming.com, at its ticket-type page. The price for each pass is shown there. The show is aimed at gaming-industry professionals, not the general public.
+    a: Ticket types and registration are on icegaming.com, at its ticket-type page. The price for each pass is shown there. The show is aimed at gaming-industry professionals, and visitors must be at least 18.
   - q: How do I get to Fira Barcelona Gran Via from the airport?
     a: Metro Line 9 Sud runs directly from Aeroport T1 and T2 to Fira and Europa | Fira stations with no change. From the city centre, FGC trains run from Plaça d'Espanya to Europa | Fira.
   - q: How long do people usually spend at ICE?
@@ -39,6 +39,7 @@ faq:
     a: Hotels along Gran Via in L'Hospitalet are within walking distance of the halls. Plaça d'Espanya and Sants are one short train ride away and closer to central Barcelona's restaurants.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Three days inside the gaming industry's trade floor
@@ -49,7 +50,7 @@ The aisles look like any big industry fair, only louder. Stands are built two st
 
 ## Dates, venue and World Gaming Week
 
-The dates are January 18–20, 2027. The venue for all three days is Fira Barcelona Gran Via, and the exhibition sits inside World Gaming Week, which covers January 17–21, 2027.
+The dates are January 18–20, 2027. The exhibition runs from 10am to 6pm on January 18 and 19 and from 10am to 4pm on January 20. The venue for all three days is Fira Barcelona Gran Via, and the exhibition sits inside World Gaming Week, which covers January 17–21, 2027.
 
 That wider week matters if you're planning travel. The extra days on either side give room for conference sessions and side meetings, so many delegates fly in on the 17th and leave on the 21st.
 
@@ -59,7 +60,7 @@ ICE spent years as a London fixture at ExCeL before it moved to Barcelona. The S
 
 The organiser publishes ticket types and registration on icegaming.com, at its ticket-type page. You'll find the different passes listed there, and the price for each is shown on that page too.
 
-ICE is aimed at industry professionals. Attendees are typically operators, suppliers, affiliates, investors, regulators and the press, and the show is not a public gaming event. Registration is done online and tied to a named badge, which attendees wear for all three days.
+ICE is aimed at industry professionals. Attendees are typically operators, suppliers, affiliates, investors, regulators and the press, and the show is not a public gaming event. Registration is done online and tied to a named badge, which attendees wear for all three days. Under-18s cannot enter during exhibition hours.
 
 ## Finding your way to Fira Gran Via
 
@@ -80,7 +81,7 @@ The city's clock runs late, and seasoned ICE visitors plan around it. Lunch in C
 A few habits that make the week easier:
 
 - **Paying:** contactless card works almost everywhere, from metro gates to tapas bars. Tipping is modest; rounding up or leaving small change is normal.
-- **Getting around:** regular visitors tend to buy a T-casual multi-trip card at a metro machine. It covers the metro, FGC and buses inside the fare zone.
+- **Getting around:** regular visitors tend to buy a T-casual multi-trip card at a metro machine. It covers the metro, FGC and buses inside the fare zone, but not the Aeroport T1 and Aeroport T2 metro stations on Line 9 Sud, which need an airport ticket.
 - **Language:** Catalan and Spanish are both spoken. A "bon dia" at a hotel desk or café counter is always appreciated.
 - **Pickpockets:** the airport line and Plaça d'Espanya draw them, especially at rush hour. Delegates usually keep phones and badges zipped away on the train.
 

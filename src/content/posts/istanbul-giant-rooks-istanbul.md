@@ -34,9 +34,9 @@ tags:
 quickAnswer: Giant Rooks Istanbul is a concert by the German indie rock band at Zorlu PSM, the performing arts centre inside Zorlu Center in Istanbul's Beşiktaş district, on January 22, 2027. Zorlu PSM sells tickets for its programme through its own website and box office. The quickest way there is the M2 metro to Gayrettepe or the Metrobüs to Zincirlikuyu.
 faq:
   - q: When and where is Giant Rooks playing in Istanbul?
-    a: Giant Rooks play Zorlu PSM, the performing arts centre inside Zorlu Center in Beşiktaş, on January 22, 2027.
+    a: Giant Rooks play Zorlu PSM, the performing arts centre inside Zorlu Center in Beşiktaş, on January 22, 2027. Doors are at 8pm, Julie Kuhl is on at 8:30pm and Giant Rooks at 9:30pm. Entry may be restricted or stopped once the show starts at 8:30pm.
   - q: Where are tickets sold?
-    a: Zorlu PSM sells tickets for its programme through its own website and box office. The listing also carries the door time and the hall used for the show. Prices are on the ticket listing.
+    a: Zorlu PSM sells tickets for its programme through its own website and box office. The minimum age is 18, and entry takes physical ID, as screenshots and digital images are not accepted.
   - q: What is the nearest metro to Zorlu PSM?
     a: Gayrettepe on the M2 line is a short walk away and also connects to the M11 from Istanbul Airport. The Zincirlikuyu Metrobüs stop is right beside Zorlu Center.
   - q: What is the weather like for a January concert in Istanbul?
@@ -46,7 +46,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.passo.com.tr/en/event/giant-rooks-zorlu-psm-studio-konser-bilet-passo/13207320
 ---
@@ -55,7 +55,7 @@ eventOffers:
 
 Giant Rooks play Zorlu PSM on January 22, 2027. That puts a German five-piece built on chiming guitars and big, sing-back choruses inside one of Istanbul's best-equipped concert venues, in the middle of winter.
 
-The venue is part of Zorlu Center, the glass-and-steel complex where Büyükdere Avenue meets the Bosphorus Bridge approach. Zorlu PSM sells tickets for its programme through its own website and box office. The ticket listing is also where the door time and any age rules appear.
+The venue is part of Zorlu Center, the glass-and-steel complex where Büyükdere Avenue meets the Bosphorus Bridge approach. Zorlu PSM sells tickets for its programme through its own website and box office. The minimum age is 18, and physical ID is needed at the door. Doors are at 8pm, Julie Kuhl is on at 8:30pm and Giant Rooks at 9:30pm. Entry may be restricted or stopped from 8:30pm.
 
 ## Who you're hearing
 
@@ -65,7 +65,7 @@ Songs like "Wild Stare" and "100mg" built their following online and on festival
 
 ## Inside Zorlu PSM
 
-PSM stands for Performing Arts Center, and the building runs several halls under one roof. These range from a large main auditorium to smaller studio-style rooms. The tour listing names the hall used for this show.
+PSM stands for Performing Arts Center, and the building runs several halls under one roof. These range from a large main auditorium to smaller studio-style rooms. 
 
 Reaching the halls means walking through the mall first. Escalators take you down past shopfronts and restaurants to the venue level, where the foyers open out. The PSM halls are built for theatre and musicals as well as gigs. That shows in the sightlines and the sound, which is noticeably cleaner than in Istanbul's older club venues.
 
@@ -91,6 +91,6 @@ Most of the evening runs the way it does at any modern Istanbul venue. A few loc
 
 ## Before and after the show
 
-Zorlu Center has plenty of restaurants and cafés, and many ticket holders simply eat downstairs before the doors open. It's convenient and close to warm, which counts for a lot on a January evening.
+Zorlu Center has plenty of restaurants and cafés, and many ticket holders simply eat downstairs before the doors open. It's convenient and warm, which counts for a lot on a January evening.
 
 To get out of the mall, take the M2 two stops south to Osmanbey. That puts you at the edge of Nişantaşı, with its bistros and late-opening bars along Abdi İpekçi and Teşvikiye. Downhill toward the water, Ortaköy and Beşiktaş are a short taxi ride away. Both stay busy late, and Beşiktaş in particular is packed with student bars on a Friday.

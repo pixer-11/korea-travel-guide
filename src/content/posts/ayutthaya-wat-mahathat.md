@@ -25,13 +25,10 @@ gallery:
 place:
   id: ChIJ-UkaTEl04jAR2QgEGFAM1dU
   name: Wat Mahathat
-  address: >-
-    Soi Chikun, Tambon Pratuchai, Amphoe Phra Nakhon Si Ayutthaya, Chang Wat
-    Phra Nakhon Si Ayutthaya 13000, Thailand
+  address: Soi Chikun, Tambon Pratuchai, Amphoe Phra Nakhon Si Ayutthaya, Chang Wat Phra Nakhon Si Ayutthaya 13000, Thailand
   rating: 4.7
   userRatingsTotal: 26610
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15408235238257854681&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15408235238257854681&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 14.3569443
   lng: 100.5675112
@@ -53,23 +50,18 @@ place:
     venueId: ven_5564314d4146474567513252416a34306c4554616b552d4a496843
   phone: +66 35 242 286
   openingHours:
-    - 'Monday: 8:00 AM – 6:30 PM'
-    - 'Tuesday: 8:00 AM – 6:30 PM'
-    - 'Wednesday: 8:00 AM – 6:30 PM'
-    - 'Thursday: 8:00 AM – 6:30 PM'
-    - 'Friday: 8:00 AM – 6:30 PM'
-    - 'Saturday: 8:00 AM – 6:30 PM'
-    - 'Sunday: 8:00 AM – 6:30 PM'
+    - 'Monday: 8:00 AM – 6:00 PM'
+    - 'Tuesday: 8:00 AM – 6:00 PM'
+    - 'Wednesday: 8:00 AM – 6:00 PM'
+    - 'Thursday: 8:00 AM – 6:00 PM'
+    - 'Friday: 8:00 AM – 6:00 PM'
+    - 'Saturday: 8:00 AM – 6:00 PM'
+    - 'Sunday: 8:00 AM – 6:00 PM'
+  hoursSource: https://go.ayutthaya.go.th/tourist-attraction/wat-mahathat-mahathat-temple/
 tags:
   - ayutthaya
   - top attraction
-quickAnswer: >-
-  Wat Mahathat, in the heart of Ayutthaya's historic island, is famous for the
-  sandstone Buddha head cradled in tree roots near the temple's east side —
-  arguably the single most photographed sight in the city. Go early (before 8am)
-  or late afternoon to beat both heat and crowds, and budget 45–60 minutes to
-  walk the ruined prangs and monastery platforms. It's a short walk or tuk-tuk
-  ride from most guesthouses on Soi Chao Phrom.
+quickAnswer: Wat Mahathat, in the heart of Ayutthaya's historic island, is famous for the sandstone Buddha head cradled in tree roots near the temple's east side — arguably the single most photographed sight in the city. Go at opening time at 8am or in the late afternoon to beat both heat and crowds, and budget 45–60 minutes to walk the ruined prangs and monastery platforms. It's a short walk or tuk-tuk ride from most guesthouses on Soi Chao Phrom.
 faq:
   - q: How do I get to Wat Mahathat from Bangkok?
     a: Take a train or minivan from Bangkok to Ayutthaya (about 1.5–2 hours), then a short tuk-tuk ride or bicycle to Soi Chikun on the historic island where the temple sits.
@@ -78,26 +70,26 @@ faq:
   - q: Is there an entrance fee?
     a: Yes, a small admission fee applies, sometimes combined with tickets to other Ayutthaya historical park sites. Check current prices locally since they change periodically.
   - q: What's the best time of day to visit?
-    a: Early morning (before 8am) or after 3:30pm avoids both the heat and the large tour groups that arrive around midday.
+    a: Arriving at 8am or after 3:30pm avoids both the heat and the large tour groups that arrive around midday.
   - q: What else is nearby?
     a: Wat Ratchaburana sits directly across the street, and Wat Phra Si Sanphet with its three famous chedis is only a few minutes away — both are easily combined in one visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
-Wat Mahathat isn't just another crumbling temple in a city full of them. It was one of the most important religious sites in the Ayutthaya Kingdom, believed to have been founded in the late 14th century under King Borommarachathirat I or King Ramesuan, and once housed a relic of the Buddha in its central prang. What draws over 25,000 reviewers and a steady stream of day-trippers today, though, is a single, almost accidental image: a sandstone Buddha head, entwined and lifted by the roots of a bodhi tree, believed to have fallen from its body when the temple was sacked by Burmese forces in 1767 and left there as the tree grew around it over the following century. It's become an unofficial symbol of Ayutthaya itself.
+Wat Mahathat isn't just another crumbling temple in a city full of them. It was one of the most important religious sites in the Ayutthaya Kingdom, believed to have been founded in the late 14th century under King Borommarachathirat I or King Ramesuan, and once housed a relic of the Buddha in its central prang. What draws a steady stream of day-trippers today is a sandstone Buddha head entwined in the roots of a bodhi tree. It's believed to have fallen from its body when Burmese forces sacked the temple in 1767 and to have remained there as the tree grew around it over the following century. It's become an unofficial symbol of Ayutthaya itself.
 
 ## Getting there
 
 Wat Mahathat sits on Soi Chikun in Tambon Pratuchai, on Ayutthaya's historic island, directly across the road from Wat Ratchaburana. The two are often visited together since they face each other. If you're coming from Ayutthaya Railway Station, the temple is roughly a 15–20 minute tuk-tuk ride (crossing the river via Pridi Damrong Bridge) or about a 25-minute walk.
 
-Most travelers base themselves near Chao Phrom Market or Soi Farang, both within a 5–10 minute tuk-tuk of the site. Bicycles are a popular way to cover Wat Mahathat along with the other central ruins (Wat Phra Si Sanphet and Wat Ratchaburana are both within a 5-minute ride), since the historic park is largely flat and closed to heavy traffic in the core zone.
+Most travellers base themselves near Chao Phrom Market or Soi Farang, both a 5–10 minute tuk-tuk ride from the site. Bicycles are a popular way to cover Wat Mahathat along with the other central ruins (Wat Phra Si Sanphet and Wat Ratchaburana are both within a 5-minute ride), since the historic park is largely flat and closed to heavy traffic in the core zone.
 
 ## What to see
 
-- **The tree-root Buddha head**: located near the eastern boundary wall, low to the ground. There's usually a small barrier and a sign asking visitors to crouch rather than stand for photos, kneeling or crouching is expected out of respect since it's still a sacred image.
+- **The tree-root Buddha head**: located near the eastern boundary wall, low to the ground. There's usually a small barrier and a sign asking visitors to crouch rather than stand for photos. Kneeling or crouching is expected out of respect for the sacred image.
 - **The central prang**: now partially collapsed, but the base and surrounding laterite structure give a sense of the original scale of the monastery complex.
 - **Rows of headless Buddha statues**: lining the viharn platforms, a stark visual reminder of the 1767 Burmese invasion, when Buddha images were beheaded for their bronze or precious inlays.
 - **Ordination hall (ubosot) remains and boundary stones (bai sema)**: scattered around the grounds, worth a slow walk rather than a rushed loop.
@@ -109,8 +101,8 @@ Ayutthaya's cool season (November–February) brings the most comfortable temper
 
 ## Nearby & tips
 
-- Wear clothing that covers shoulders and knees; this is an active religious site, not just a ruin.
-- Because the Buddha head is treated as sacred, standing over it for a photo is considered disrespectful, crouch down to its level, and be patient, as there's often a short queue for photos.
+- Wear clothing that covers shoulders and knees, as the Buddha images in the ruined monastery remain sacred.
+- Because the Buddha head is sacred, standing over it for a photo is considered disrespectful. Crouch down to its level and be patient, as there's often a short queue for photos.
 - Combine the visit with the nearby Ayutthaya Historical Study Centre for context on the kingdom before the ruins, or Wat Phra Si Sanphet for the three iconic Ceylonese-style chedis a few minutes away.
 - Entry typically requires a small admission fee (often bundled with other historical park sites); confirm current pricing and hours locally, as these are periodically adjusted.
 - Bring your own water, as there's little shade inside the grounds.

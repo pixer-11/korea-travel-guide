@@ -1,9 +1,6 @@
 ---
 title: 'Dakeng Scenic Area: Taichung Travel Guide'
-description: >-
-  Dakeng Scenic Area is a network of numbered hiking trails (Trails 1–10) in the
-  forested hills of Beitun District, about 30–40 minutes from central Taichung
-  by taxi or scooter.
+description: Dakeng Scenic Area is a network of hiking trails numbered up to 11 in the forested hills of Beitun District, about 30–40 minutes from central Taichung by taxi or scooter.
 country: Taiwan
 region: Taichung
 category: hidden-gem
@@ -57,18 +54,12 @@ place:
 tags:
   - taichung
   - hidden gem
-quickAnswer: >-
-  Dakeng Scenic Area is a network of numbered hiking trails (Trails 1–10) in the
-  forested hills of Beitun District, about 30–40 minutes from central Taichung
-  by taxi or scooter. It's a well-visited spot, not a hidden secret, so go on a
-  weekday morning if you can — weekends see steady crowds from 7am to 6pm. Trail
-  4 with its wooden ladder-and-rope sections is the signature route; budget 2–4
-  hours depending on which trail you pick.
+quickAnswer: Dakeng Scenic Area is a network of hiking trails numbered up to 11 in the forested hills of Beitun District, about 30–40 minutes from central Taichung by taxi or scooter. It's a well-visited spot, not a hidden secret, so go on a weekday morning if you can — weekends see steady crowds from 7am to 6pm. Trail 4 with its wooden ladder-and-rope sections is the signature route; budget 2–4 hours depending on which trail you pick.
 faq:
   - q: How do I get to Dakeng Scenic Area without a car?
-    a: Local buses run from central Taichung toward Dakeng, but service is infrequent. Check current routes before you go. Most visitors instead take a taxi or rent a scooter, about a 30–40 minute ride to the trailhead area on Lane 383, Section 1, Dongshan Road.
+    a: Local buses run from central Taichung toward Dakeng, but service is infrequent. Check current routes before you go. Most visitors instead take a taxi or rent a scooter, about a 30–40 minute ride from central Taichung. For Trail 4, head to Changqing Bridge via Hengkeng Lane and Liankeng Lane.
   - q: Which trail should I pick if it's my first time?
-    a: Trail 4 is the famous one, with wooden ladders and rope sections and big views, but it's physically demanding. Trails 9 and 10 are gentler, shadier, and better for families or shorter visits.
+    a: Trail 4 is the famous one, with wooden ladders and rope sections and big views, but it's physically demanding. Trails 9 and 10 are gentler, shadier, and better for families or shorter visits. Trails 2, 3-1 and 7 are closed, with no reopening date announced.
   - q: When is the quietest time to visit?
     a: Weekends are consistently busy from 7am to 6pm, so a weekday morning is your best bet for a quieter trail experience. Early arrival also means cooler temperatures for the climb.
   - q: How long should I plan to spend at Dakeng?
@@ -77,23 +68,23 @@ faq:
     a: The scenic area itself is free to enter; confirm any parking fees or shuttle costs locally, as these can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
-You come around a bend on Dongshan Road and the city noise just drops away. One minute you're in Taichung traffic, the next you're staring up at a wall of green, betel palm groves, bamboo stands, and forested ridgeline folding back into the Central Mountain Range. Dakeng isn't one trail, it's a whole system of them, numbered 1 through 10ish, scattered across the hills of Beitun District on the city's northeastern edge.
+You come around a bend on Dongshan Road and the city noise just drops away. One minute you're in Taichung traffic, the next you're staring up at a wall of green, betel palm groves, bamboo stands, and forested ridgeline folding back into the Central Mountain Range. Dakeng has a whole system of trails numbered 1 through 11, with branches including 5-1 and 9-1, scattered across the hills of Beitun District on the city's northeastern edge.
 
 Locals come here to sweat, tourists come here for the views, and on a clear morning you can see why both keep coming back: the air smells like wet earth and crushed leaves, cicadas roar in summer, and every switchback opens onto another slice of the Taichung basin spread out below.
 
 ## Getting there
 
-Dakeng sits inland from central Taichung, roughly a 30–40 minute taxi or scooter ride, and there's no MRT line out here. This is very much a drive-or-bus destination. Local buses run from Taichung's downtown area toward Dakeng, but schedules are infrequent and confirming the current route number before you go will save you a wasted wait. Most visitors rent a scooter or grab a taxi, both of which drop you at the trailhead cluster near Lane 383, Section 1, Dongshan Road. This lane is the spine of the whole scenic area, lined with small parking lots, fruit stands, and the shops that rent hiking poles and gloves.
+Dakeng sits inland from central Taichung, roughly a 30–40 minute taxi or scooter ride, and there's no MRT line out here. This is very much a drive-or-bus destination. Local buses run from Taichung's downtown area toward Dakeng, but schedules are infrequent and confirming the current route number before you go will save you a wasted wait. Most visitors rent a scooter or grab a taxi, but the trailheads are spread out. For Trail 4, take Hengkeng Lane and Liankeng Lane past the Zhongzheng camping area to Changqing Bridge. For Trail 10, walk from Jingbuku car park along Jingbu Road and cross Bridge 99. Lane 383, Section 1, Dongshan Road serves a different group of trails and has small parking lots, fruit stands and shops that rent hiking poles and gloves.
 
 ## What to see and do
 
 Trail 4 is the one everyone talks about, and for good reason: it climbs through sections of wooden ladders and taut ropes bolted into the rock face, more scramble than stroll in places, rewarding you with wide-open views back over Taichung's rooftops and, on a clear day, out toward the coast. It's strenuous (steep, humid, and unshaded in stretches), so it's not the trail to underestimate in July.
 
-If you want something gentler, Trails 9 and 10 offer more forested, shaded walking with less climbing, better suited to families or anyone short on time. Wildlife-watching is part of the appeal too: butterflies drift across the paths in spring and summer, and you'll hear (even if you don't see) plenty of birdlife in the canopy. Whichever trail you choose, this is a half-day commitment at minimum, figure two to four hours depending on distance and how many ladder sections you're willing to tackle.
+If you want something gentler, Trails 9 and 10 offer more forested, shaded walking with less climbing, better suited to families or anyone short on time. Trails 2, 3-1 and 7 are closed, with no reopening date announced. Wildlife-watching is part of the appeal too: butterflies drift across the paths in spring and summer, and you'll hear (even if you don't see) plenty of birdlife in the canopy. Whichever trail you choose, allow at least half a day. Expect two to four hours of walking depending on the distance and how many ladder sections you're willing to tackle.
 
 ## When to go
 
@@ -103,7 +94,7 @@ Early morning is the move here, both for temperature and for light. The hills ar
 
 Wear proper hiking shoes with grip, not sneakers. The rope-and-ladder sections on Trail 4 punish anything with a smooth sole, and gloves (sold cheaply at the trailhead stalls) save your palms on the rope climbs. Bring more water than you think you need; there's minimal shade and the humidity makes the climbs feel harder than the distance suggests. Cash is still king at the roadside fruit and drink stands along Lane 383. Don't count on card machines out here.
 
-Since this is a genuinely popular attraction rather than a quiet local secret, the real strategy is timing: arrive as close to opening light as you can manage, especially on weekends, and you'll beat both the heat and the trailhead traffic. The mistake first-timers make is picking Trail 4 without realizing how physical it is, read the trail markers at the entrance, which indicate difficulty, and match it honestly to your fitness level rather than following whichever group looks most photogenic. Pack out your trash; there are few bins once you're past the entrance area.
+Arrive as close to first light as you can manage, especially on weekends, and you'll beat both the heat and the trailhead traffic. First-timers often pick Trail 4 without realising how physically demanding it is. Read the difficulty ratings on the trail markers at the entrance and choose a route that suits your fitness level. Pack out your trash; there are few bins once you're past the entrance area.
 
 ## Good to know before you leave
 

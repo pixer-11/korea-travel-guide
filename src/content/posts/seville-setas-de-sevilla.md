@@ -67,7 +67,7 @@ faq:
   - q: When is the quietest time to visit Setas de Sevilla?
     a: BestTime's forecast puts the quietest window at 10am–12pm, on both weekdays and weekends. Avoid weekends between 3pm and 11pm, which is usually the busiest stretch, with long lines for the lift.
   - q: What are the opening hours?
-    a: It opens at 9:30am and closes at 11:45pm every day. Hours change with the season and on holidays, so check the official site for this month's schedule before you go.
+    a: The rooftop opens at 9:30am and stays open until around midnight every day, with last admission at least half an hour before closing. Hours change with the season and on holidays, so check the official site for this month's schedule before you go. The Antiquarium opens from 10am to 8pm Tuesday to Saturday and from 10am to 2pm on Sundays and public holidays, with last admission 30 minutes before closing. It closes on Mondays, December 25, January 1 and January 6.
   - q: How long should I spend there?
     a: Allow 45–90 minutes. That covers the Antiquarium's Roman and Moorish ruins and an unhurried loop of the rooftop walkway. Add time if you want to browse the Mercado de la Encarnación at street level.
   - q: How do I get to Setas de Sevilla?
@@ -77,6 +77,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'
+updatedDate: '2026-12-31'
 ---
 
 ## A wooden waffle over the old town
@@ -93,7 +94,7 @@ Visitors use it on three levels:
 
 ## Roman floors under the mushrooms
 
-Start below ground. The square was meant to get an underground car park, but the digging turned up a whole layer of the city's past. The structure was redesigned around it.
+Start below ground when the Antiquarium opens at 10am. It's closed on Mondays, and last admission is at 7:30pm Tuesday to Saturday and 1:30pm on Sundays and public holidays. The square was meant to get an underground car park, but the digging turned up a whole layer of the city's past. The structure was redesigned around it.
 
 The Antiquarium keeps those ruins where they were found. You walk on raised paths above the remains of Roman houses, mosaic floors and fragments of Moorish-era buildings, with the excavated streets laid out below you. It's dim, cool and much quieter than the rooftop. Most people rush through it, but it's worth 20–30 minutes on its own.
 
@@ -111,7 +112,7 @@ Timing matters here more than at most sights. BestTime's forecast puts the quiet
 
 Try not to arrive on a weekend between **3pm and 11pm**, the busiest stretch. Sunset is when everyone wants to be up top, so on Saturdays and Sundays expect a crowded rail. If you want golden hour, a weekday gives you a better chance of space.
 
-It opens at 9:30am and closes at 11:45pm every day. Hours for landmarks like this change with the season and on holidays, so check the official site for this month's times. After dark the old town is lit up below you and the timber glows under its own lights.
+The rooftop opens at 9:30am and stays open until around midnight every day. Hours for landmarks like this change with the season and on holidays, so check the official site for this month's times. After dark the old town is lit up below you and the timber glows under its own lights.
 
 ## Getting to Plaza de la Encarnación
 
@@ -140,4 +141,4 @@ The Mercado de la Encarnación is right under your feet. Its stalls of fish, mea
 - **Palacio de las Dueñas:** the Alba family's palace, a short walk north-east
 - **Calle Regina and Calle Feria:** small shops and bars heading north towards the Alameda de Hércules
 
-A good half-day plan: Antiquarium and walkway at opening time, the market straight after, then lunch near El Salvador before the afternoon heat sets in.
+For a good half-day plan from Tuesday to Saturday, start at the Antiquarium at 10am, take the walkway, visit the market straight after, then have lunch near El Salvador before the afternoon heat sets in.

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: pasay-home-credit-takbo-para-sa-life-2027-manila-leg
-srcHash: 'f65630df40a9'
+srcHash: '4416d450ca8a'
 title: 'Home Credit Takbo Para sa Life 2027, etapa de Manila: fechas, inscripciones y sede (Pasay)'
 description: La cita para la etapa de Manila de la Home Credit Takbo Para sa Life 2027 es el 17 de enero de 2027 en el SM MOA Complex de Pasay, con recorridos de 16K, 10K, 5K y 3K.
 quickAnswer: La cita para la etapa de Manila de la Home Credit Takbo Para sa Life 2027 es el 17 de enero de 2027 en el SM MOA Complex de Pasay, con recorridos de 16K, 10K, 5K y 3K. Los enlaces de inscripción y los detalles de la prueba se publican en los canales oficiales del organizador. Para llegar a este complejo junto a la bahía, la mayoría de los corredores recurre a Grab o al autobús EDSA Carousel.
 faq:
   - q: ¿Cuándo y dónde se celebra la etapa de Manila de la Home Credit Takbo Para sa Life 2027?
-    a: La fecha es el 17 de enero de 2027 y la sede es el SM MOA Complex de Pasay, a orillas de la bahía de Manila.
+    a: El inicio de la prueba es el domingo 17 de enero de 2027 a las 3:00 en el SM MOA Complex de Pasay, a orillas de la bahía de Manila.
   - q: ¿Qué distancias pueden elegirse?
     a: 'Hay cuatro: 16K, 10K, 5K y 3K. La de 3K resulta idónea para familias y caminantes, mientras que la de 16K es la más larga.'
   - q: ¿Cómo se llega al SM MOA Complex para una salida antes del amanecer?
     a: Como el transporte público escasea antes de que salga el sol, la mayoría de los corredores opta por Grab o por un taxi. El autobús EDSA Carousel tiene una parada en Mall of Asia, y las estaciones EDSA y Baclaran de la LRT-1 quedan a poca distancia en vehículo. Quienes se alojan en los hoteles del entorno del complejo suelen ir a pie.
   - q: ¿Dónde se puede consultar la información sobre la inscripción?
-    a: El organizador publica los detalles de la carrera y los enlaces de inscripción en sus canales oficiales.
+    a: El organizador publica los detalles de la carrera y los enlaces de inscripción en sus canales oficiales. Los menores de 18 años necesitan el consentimiento de uno de sus padres o de su tutor.
   - q: ¿Qué tiempo hace en enero?
     a: Enero forma parte de la temporada fresca y seca del amihan, por lo que sus mañanas figuran entre las más agradables del año. Aun así, la humedad procedente de la bahía aumenta con rapidez después del amanecer.
 ---
@@ -44,9 +44,9 @@ Los corredores que vienen de fuera suelen alojarse en los hoteles del propio com
 
 Las carreras de asfalto en Filipinas siguen una rutina que los habituales conocen bien.
 
-- **Recogida del kit**: los dorsales y las camisetas se retiran en un punto de recogida fijado de antemano, durante los días previos a la carrera. Es frecuente que los corredores lleven puesta la camiseta oficial el día de la prueba.
-- **Horarios de salida**: para evitar el calor, en Manila las carreras suelen comenzar antes del amanecer. Primero salen las distancias largas y después, las cortas.
-- **Colocación del dorsal**: sujételo en la parte delantera y sin doblar, para que puedan leerlo tanto el chip de cronometraje como los fotógrafos.
+- **Recogida del kit**: los dorsales y las camisetas se pueden recoger antes de la carrera. Los kits que no se hayan recogido también se pueden retirar en el recinto el día de la prueba. Es frecuente que los corredores lleven puesta la camiseta oficial el día de la prueba.
+- **Horarios de salida**: para evitar el calor, en Manila las carreras suelen comenzar antes del amanecer. Primero salen las distancias largas y después, las cortas. La salida de cada categoría se cierra 15 minutos después de su pistoletazo de salida y el barrido del recorrido comienza a las 7:00.
+- **Colocación del dorsal**: en el reverso del dorsal figura el teléfono de un familiar que vive en Manila como contacto de emergencia. El dorsal se coloca en la parte delantera, sin doblar, para que puedan leerlo tanto el chip de cronometraje como los fotógrafos.
 - **Adelantamientos**: para pedir paso a un grupo más lento se dice «padaan po», una forma cortés de decir «con permiso».
 - **Avituallamientos**: los vasos se toman sin detenerse y se tiran en los contenedores situados después de cada mesa, nunca en la calzada.
 - **Pagos**: en los puestos de comida y en el centro comercial lo habitual es pagar con GCash o Maya. Para los vendedores ambulantes del exterior conviene llevar billetes de pesos de poco valor.

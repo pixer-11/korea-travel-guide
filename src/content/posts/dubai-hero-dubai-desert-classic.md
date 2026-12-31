@@ -28,9 +28,9 @@ faq:
   - q: What are the dates of the 2027 Hero Dubai Desert Classic?
     a: The 2027 dates are January 21-24, with four rounds over four days at the Majlis Course, Emirates Golf Club.
   - q: Where are tickets and the daily schedule published?
-    a: The organiser publishes tickets, the daily schedule and the field on dubaidesertclassic.com, which is also where current ticket prices are posted.
+    a: The organiser publishes tickets, the daily schedule and the field on dubaidesertclassic.com. Everyone needs a separate registered ticket for each day, including Thursday and Friday. Visitors aged 17 and under need their own registered ticket and must come with an adult.
   - q: How do people usually get to Emirates Golf Club?
-    a: Most spectators take a taxi or ride-hailing app to the club, which sits between Sheikh Zayed Road and Al Khail Road near Dubai Marina. The Dubai Metro Red Line runs nearby along Sheikh Zayed Road, with a short taxi ride from the stations to the gates.
+    a: Most spectators take a taxi or ride-hailing app to the club, which sits between Sheikh Zayed Road and Al Khail Road near Dubai Marina. Al Fardan Exchange station on the Dubai Metro Red Line is directly outside Emirates Golf Club.
   - q: Which day is best to attend?
     a: Thursday and Friday show the full field before the cut. Saturday and Sunday focus on the leaders, and the final-round crowd gathers around the 18th green.
   - q: Where do visitors usually stay?
@@ -39,11 +39,14 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://dubaidesertclassic.com/event-tickets
+updatedDate: '2026-12-31'
 ---
 
 ## Four rounds on the Majlis
 
-The dates are January 21-24, 2027. Across those four days, a DP World Tour field plays the Majlis Course at Emirates Golf Club in Dubai. The organiser publishes tickets, daily schedules and the field on dubaidesertclassic.com.
+The dates are January 21-24, 2027. Across those four days, a DP World Tour field plays the Majlis Course at Emirates Golf Club in Dubai. The organiser publishes tickets, daily schedules and the field on dubaidesertclassic.com. Everyone needs a separate registered ticket for each day, including Thursday and Friday, and visitors aged 17 and under must come with an adult.
+
+Entry takes the original ticket and matching photo ID, and screenshots and photocopies are refused. Same-day re-entry requires express permission.
 
 The tournament has been on the calendar since 1989, which makes it one of the longest-standing professional events in the Gulf. Tiger Woods won it twice, and Rory McIlroy took his first professional title here in 2009. The winners' board reads like a roll call of the modern game.
 
@@ -61,7 +64,7 @@ For spectators, the key spots are:
 
 ## Reaching Emirates Golf Club
 
-The club sits between Sheikh Zayed Road and Al Khail Road, beside the Emirates Hills and Dubai Marina districts. Most spectators come by taxi or ride-hailing app, and drop-off is simple from Sheikh Zayed Road. The Dubai Metro Red Line runs along Sheikh Zayed Road nearby. Its stations around Dubai Internet City and the Marina are a short taxi hop from the gates.
+The club sits between Sheikh Zayed Road and Al Khail Road, beside the Emirates Hills and Dubai Marina districts. Most spectators come by taxi or ride-hailing app, and drop-off is simple from Sheikh Zayed Road. The Dubai Metro Red Line runs along Sheikh Zayed Road nearby. Al Fardan Exchange station is directly outside Emirates Golf Club.
 
 Visitors usually stay in Dubai Marina, JBR or Al Sufouh, which keeps the daily trip to a few minutes. January daytime weather in Dubai is warm rather than hot. Evenings cool off noticeably after sunset, so fans who stay into the late afternoon tend to carry a light layer.
 

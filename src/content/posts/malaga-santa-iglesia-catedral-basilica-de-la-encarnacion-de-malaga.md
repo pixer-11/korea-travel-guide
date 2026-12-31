@@ -2,7 +2,7 @@
 title: >-
   Santa Iglesia Catedral Basílica de la Encarnación de Málaga: Malaga Travel
   Guide
-description: The Santa Iglesia Catedral Basílica de la Encarnación de Málaga, known locally as "La Manquita" (the one-armed lady) because its second tower was never finished, sits on Calle Molina Lario in the Distrito Centro. 4.6★ (38,132 reviews). What visitors say, hours, and tips.
+description: The Santa Iglesia Catedral Basílica de la Encarnación de Málaga, known locally as "La Manquita" (the one-armed lady) because its second tower was never finished, sits on Calle Molina Lario in the Distrito Centro.  What visitors say, hours, and tips.
 country: Spain
 region: Malaga
 category: attraction
@@ -28,62 +28,33 @@ gallery:
 place:
   id: ChIJjanOEZX3cg0R-hlvsHnCw_w
   name: Santa Iglesia Catedral Basílica de la Encarnación de Málaga
-  address: 'C. Molina Lario, 9, Distrito Centro, 29015 Málaga, Spain'
+  address: C. Molina Lario, 9, Distrito Centro, 29015 Málaga, Spain
   rating: 4.6
   userRatingsTotal: 38132
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18213615145923320314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18213615145923320314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.7201678
   lng: -4.419310600000001
   phone: +34 617 50 05 82
-  openingHours:
-    - 'Monday: 10:30 AM – 8:00 PM'
-    - 'Tuesday: 10:30 AM – 8:00 PM'
-    - 'Wednesday: 10:30 AM – 8:00 PM'
-    - 'Thursday: 10:30 AM – 8:00 PM'
-    - 'Friday: 10:30 AM – 8:00 PM'
-    - 'Saturday: 10:30 AM – 6:00 PM'
-    - 'Sunday: 2:00 – 6:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - malaga
   - historic site
-quickAnswer: >-
-  The Santa Iglesia Catedral Basílica de la Encarnación de Málaga, known locally
-  as "La Manquita" (the one-armed lady) because its second tower was never
-  finished, sits on Calle Molina Lario in the Distrito Centro. It's one of the
-  most visited sites in Malaga, so arrive close to opening to beat tour groups
-  and cruise-ship crowds. Budget an hour for the nave and choir stalls, longer
-  if you climb the rooftop terraces.
+quickAnswer: The Santa Iglesia Catedral Basílica de la Encarnación de Málaga, known locally as "La Manquita" (the one-armed lady) because its second tower was never finished, sits on Calle Molina Lario in the Distrito Centro. It's one of the most visited sites in Malaga, so arrive close to opening to beat tour groups and cruise-ship crowds. Budget an hour for the nave and choir stalls. Rooftop visits are suspended during roof works.
 faq:
   - q: How do I get to the Malaga Cathedral?
-    a: >-
-      It's in the pedestrian centre of Malaga at Calle Molina Lario 9, about a
-      10-12 minute walk from the Muelle Uno waterfront and steps from Plaza del
-      Obispo and the Alcazaba.
+    a: It's in the pedestrian centre of Malaga at Calle Molina Lario 9, about a 10-12 minute walk from the Muelle Uno waterfront and steps from Plaza del Obispo and the Alcazaba.
   - q: How long should I spend there?
-    a: >-
-      Plan on about an hour for the nave, choir stalls and chapels. Add 45
-      minutes if you book the rooftop terrace tour, plus 10-15 minutes for the
-      small museum.
+    a: Plan on about an hour for the nave, choir stalls and chapels. Add 10-15 minutes for the small museum. Rooftop tours are suspended during roof works, and no reopening date has been announced.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Arrive in the first hour after opening on a weekday. This is one of the
-      most visited sites in Malaga, and cruise and coach tour groups tend to
-      fill it up by midday.
+    a: Arrive in the first hour after opening on a weekday. This is one of the most visited sites in Malaga, and cruise and coach tour groups tend to fill it up by midday.
   - q: Why is it called 'La Manquita'?
-    a: >-
-      It's the local nickname, meaning 'the one-armed woman,' because the south
-      tower was never completed and the cathedral has stood with one finished
-      tower for centuries.
+    a: It's the local nickname, meaning 'the one-armed woman,' because the south tower was never completed and the cathedral has stood with one finished tower for centuries.
   - q: What's nearby if I want to combine the visit?
-    a: >-
-      Plaza de la Constitución and the Alcazaba fortress are both within easy
-      walking distance, making it simple to fold the cathedral into a single
-      morning of sightseeing in Distrito Centro.
+    a: Plaza de la Constitución and the Alcazaba fortress are both within easy walking distance, making it simple to fold the cathedral into a single morning of sightseeing in Distrito Centro.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-31'
 ---
 
 Locals call it La Manquita, "the one-armed woman," because the south tower stops abruptly at the roofline while the north tower rises to over 80 metres. Money meant for finishing it reportedly went to help American colonists fight the British in the 1780s, or so the popular story goes. Either way, the lopsided silhouette is now the thing people photograph from Calle Molina Lario before they've even bought a ticket.
@@ -94,15 +65,13 @@ Construction dragged on for over 250 years, starting in 1528 on the site of a fo
 
 Once you're through the entrance on Molina Lario, the scale is what registers first. The vaulted ceilings run nearly 40 metres high, and the central nave stretches back toward a gilded main altar flanked by columns.
 
-The real showpiece is the choir stalls, carved in mahogany and cedar by Pedro de Mena and other 17th-century sculptors. Look for the 42 individual figures of saints, each face distinct, worked into the seat backs and armrests over decades.
+The real showpiece is the choir stalls, carved in mahogany and cedar by Pedro de Mena and other 17th-century sculptors. Look for the religious figures carved into the choir stalls, including the 40 sculptures completed by Pedro de Mena.
 
 Side chapels branch off the ambulatory, each with its own retablo, painting, or tomb. The Capilla del Rosario and the Capilla de la Encarnación are worth slowing down for; both hold significant devotional art tied to the cathedral's original 16th-century commissions.
 
 ## The rooftop terraces
 
-A separate ticket (usually bookable at the entrance or online) gets you onto the roof, where you walk between the buttresses and domes at close range. This is the best way to understand how the unfinished tower actually looks up close, stone scaffolding included.
-
-The terrace route is guided and takes about 45 minutes on top of your nave visit. Wear flat shoes; the walkway is uneven stone and there are stairs with no lift access.
+Rooftop visits are suspended because of roof works, and no reopening date has been announced. The terrace route runs between the buttresses and domes and gives a close view of the unfinished tower.
 
 ## The bell tower and museum
 
@@ -118,9 +87,9 @@ The cathedral sits in the pedestrian core of Distrito Centro, a short walk from 
 - On foot: 10-12 minutes from Malaga's Muelle Uno waterfront
 - By bus: several city lines stop near Calle Molina Lario and Calle Cister
 
-Because this is one of the most-reviewed religious sites in Spain, midday and early afternoon get dense with cruise excursion groups and coach tours. Mornings right after opening tend to be calmer, before the tour buses unload.
+Cruise excursion groups and coach tours fill the cathedral around midday and in the early afternoon. Weekday mornings right after opening tend to be calmer, before the tour buses unload.
 
-Always check the official website for current opening hours before you go, since they shift seasonally and for religious holidays like Holy Week, when the cathedral's schedule changes significantly.
+Weekday visits end at 6:30pm in winter, 7:30pm in spring and 8pm in summer. Saturday visits end at 6pm, and Sunday visits run from 2pm to 6pm. Last admission is 45 minutes before closing. The cathedral closes to sightseeing on 1 January and 25 December, and its website lists the hours for each date.
 
 ## Visiting respectfully
 
@@ -131,4 +100,4 @@ This is an active place of worship as well as a monument, and that shapes how yo
 - Buy tickets at the counter or online in advance; queues form fast once tour groups arrive
 - Cash and card are both accepted at the ticket desk
 
-If you want the building almost to yourself, aim for the first hour after opening on a weekday rather than a weekend morning, when local families and tourists both tend to arrive later in the day.
+If you want the building almost to yourself, aim for the first hour after opening on a weekday.

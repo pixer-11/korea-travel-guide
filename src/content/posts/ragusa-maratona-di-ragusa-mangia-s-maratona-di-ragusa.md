@@ -24,9 +24,9 @@ tags:
 quickAnswer: Maratona di Ragusa (Mangia's Maratona di Ragusa) takes place on January 17, 2027 in Ragusa, Sicily, with a full marathon and a half-marathon through the city's UNESCO-listed baroque streets. Registration works as the race's ticket, and the organiser publishes entry details on the race's official site. Spectators don't need anything to watch from the roadside.
 faq:
   - q: When is the Maratona di Ragusa 2027?
-    a: It takes place on Sunday, January 17, 2027, in Ragusa, Sicily, with both a marathon and a half-marathon. The organiser publishes the course and registration details on the race's official site.
+    a: It takes place on Sunday, January 17, 2027, in Ragusa, Sicily, with both a marathon and a half-marathon. In the published programme, marathon runners gather at 7am for an 8am start. The organiser publishes the course and registration details on the race's official site.
   - q: Do spectators need tickets?
-    a: No. Watching from the roadside is free. The only "ticket" is race registration for runners, and Italian races usually also require a medical certificate for competitive sport or a FIDAL RunCard.
+    a: No. Watching from the roadside is free. The only "ticket" is race registration for runners. Competitive entry with a FIDAL RunCard takes a minimum age of 20 and a valid medical certificate for competitive athletics.
   - q: How do I get to Ragusa for the race?
     a: Comiso airport is the closest but has few flights in winter. Most visitors fly into Catania Fontanarossa and drive or take a bus for about two hours. There is also a regional railway station in Ragusa Superiore, but trains are infrequent.
   - q: Is the Ragusa course flat?
@@ -40,7 +40,8 @@ eventOrganizer:
   name: ASD Atletica No al Doping
   url: https://maratonadiragusa.com/
 eventOffers:
-  url: https://maratonadiragusa.com/regolamento-maratona-e-straragusa-2025/
+  url: https://maratonadiragusa.com/
+updatedDate: '2026-12-31'
 ---
 
 ## A marathon through a rebuilt city
@@ -57,11 +58,11 @@ This edition takes place on **Sunday, January 17, 2027**. The "Mangia's" in the 
 - **"Tickets":** for runners, that means race registration; spectators don't need one
 - **Information:** the organiser publishes the course, start area and registration details on the race's official site
 
-Italian road races run under the national athletics federation (FIDAL) usually require a medical certificate for competitive sport. Non-Italian runners typically enter with a RunCard or a medical certificate from home. Foreign entrants usually sort that paperwork out at the same time as registering.
+Italian road races run under the national athletics federation (FIDAL) usually require a medical certificate for competitive sport. Competitive entry with a RunCard takes a minimum age of 20 and a valid medical certificate for competitive athletics. Foreign runners living abroad can enter the non-competitive tourist category instead and sign a waiver when they collect their race pack. Bib collection is at Auditorium San Vincenzo Ferrei on Saturday, January 16, 2027.
 
 ## Two towns on one hill: Superiore and Ibla
 
-This section explains why the city looks the way it does. Ragusa is really two places. **Ragusa Ibla** is the old town, sitting on a lower spur. **Ragusa Superiore** is the newer grid on the ridge above it, laid out after the 1693 earthquake.
+ Ragusa is really two places. **Ragusa Ibla** is the old town, sitting on a lower spur. **Ragusa Superiore** is the newer grid on the ridge above it, laid out after the 1693 earthquake.
 
 A ravine separates the two halves, and they are linked by long flights of steps and a road that winds down the slope. From the top of the stairs near **Santa Maria delle Scale** you can look across the whole of Ibla. It's a single mass of honey-coloured stone and terracotta roofs, with the green dome of the **Duomo di San Giorgio** above everything else.
 

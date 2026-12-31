@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kaohsiung-nct-wish-tour-into-the-wish-face-our-wish
-srcHash: '24788a4a6a81'
+srcHash: 'e41b0f06b3bb'
 title: 'Gira de NCT WISH (INTO THE WISH: Face Our WISH): fechas, entradas y recinto en Kaohsiung'
 description: 'La gira INTO THE WISH: Face Our WISH de NCT WISH tiene una única fecha en Kaohsiung: el 23 de enero de 2027, en el Kaohsiung Arena, situado en el distrito de Zuoying.'
 quickAnswer: 'La gira INTO THE WISH: Face Our WISH de NCT WISH tiene una única fecha en Kaohsiung: el 23 de enero de 2027, en el Kaohsiung Arena, situado en el distrito de Zuoying. El recinto queda a pocos pasos de la estación Kaohsiung Arena (R14), en la línea roja del metro (MRT). Quienes llegan en tren de alta velocidad solo tienen que recorrer dos paradas de metro desde Zuoying.'
 faq:
   - q: ¿Cuándo y dónde es el concierto de NCT WISH en Kaohsiung?
-    a: La fecha es el sábado 23 de enero de 2027, y el recinto es el Kaohsiung Arena (高雄巨蛋), en el distrito de Zuoying.
+    a: La cita es el sábado 23 de enero de 2027 a las 17:00, hora local, en el Kaohsiung Arena (高雄巨蛋), en el distrito de Zuoying.
   - q: ¿Cuál es la estación de metro más cercana al Kaohsiung Arena?
     a: La estación Kaohsiung Arena (R14), en la línea roja del MRT. Desde las salidas de la avenida Bo'ai, el recinto queda a pocos minutos a pie.
   - q: ¿Cómo se llega desde el tren de alta velocidad?
@@ -20,7 +20,7 @@ faq:
 
 ## Una sola noche bajo la cúpula
 
-La cita en Kaohsiung es el sábado 23 de enero de 2027. NCT WISH es la subunidad de seis integrantes de SM Entertainment y reúne a miembros coreanos y japoneses: Sion, Riku, Yushi, Jaehee, Ryo y Sakuya. *INTO THE WISH: Face Our WISH* es su segunda gira mundial, y en esta parada el escenario elegido es el Kaohsiung Arena.
+La cita en Kaohsiung es el sábado 23 de enero de 2027 a las 17:00, hora local. NCT WISH es la subunidad de seis integrantes de SM Entertainment y reúne a miembros coreanos y japoneses: Sion, Riku, Yushi, Jaehee, Ryo y Sakuya. *INTO THE WISH: Face Our WISH* es su segunda gira mundial, y en esta parada el escenario elegido es el Kaohsiung Arena.
 
 En la ciudad todos lo conocen como 高雄巨蛋, es decir, «la Cúpula de Kaohsiung». Su techo ovalado se distingue fácilmente desde la avenida Bo'ai (Bo'ai Road). En el interior, las gradas envuelven muy de cerca la pista, de modo que incluso desde los niveles superiores el escenario no queda demasiado lejos. El promotor anuncia el repertorio, el horario de apertura de puertas y las categorías de entradas.
 
@@ -42,7 +42,7 @@ El día del concierto, la cola principal se forma ante el puesto de productos of
 - **Barras de luz:** casi todo el público lleva la barra de luz oficial de NCT. En la mayoría de los conciertos de K-pop en grandes recintos de Taiwán, una vez emparejada se sincroniza con la iluminación del escenario.
 - **Regalos entre fans:** en los alrededores del recinto, los aficionados taiwaneses suelen repartir gratis pancartas fotográficas, pegatinas y pequeños obsequios. Lo normal es aceptarlos con un «謝謝» (xièxie, gracias).
 - **Tarjetas de transporte:** la iPASS (一卡通) es la tarjeta propia de Kaohsiung. La EasyCard (悠遊卡) también sirve en el metro, y con ambas se puede pagar en las tiendas de conveniencia. Recargarla durante el día evita hacer cola en las máquinas expendedoras después del bis.
-- **Entradas:** en Taiwán, las entradas para conciertos suelen venderse en plataformas locales como KKTIX, tixCraft y los quioscos ibon de los 7-Eleven. Los planos de asientos y las categorías de precios de este concierto figuran en la página de venta del promotor.
+- **Entradas:** en Taiwán, las entradas para conciertos suelen venderse en plataformas locales como KKTIX, tixCraft y los quioscos ibon de los 7-Eleven. Las entradas para este concierto se venden a través de ibon.
 
 Dejar propina no es costumbre, ni en el recinto ni en los puestos de comida cercanos.
 
@@ -50,6 +50,6 @@ Dejar propina no es costumbre, ni en el recinto ni en los puestos de comida cerc
 
 El barrio está preparado para recibir a un público de estas dimensiones. Hanshin Arena, el centro comercial adosado a uno de los lados del recinto, cuenta en el sótano con una zona de restauración con abundantes mesas a cubierto, lo que lo convierte en el punto de encuentro más cómodo para los grupos.
 
-A poca distancia a pie hacia el suroeste se encuentra el mercado nocturno de Ruifeng (瑞豐夜市), uno de los más conocidos de Kaohsiung. Es una cuadrícula de pasillos estrechos repletos de puestos donde se venden, entre otras cosas, calamar a la parrilla, batido de papaya con leche y tofu fermentado. Solo abre determinadas noches de la semana; los listados de sus puestos indican cuáles.
+A poca distancia a pie hacia el suroeste se encuentra el mercado nocturno de Ruifeng (瑞豐夜市), uno de los más conocidos de Kaohsiung. Es una cuadrícula de pasillos estrechos repletos de puestos donde se venden, entre otras cosas, calamar a la parrilla, batido de papaya con leche y tofu fermentado. El mercado solo abre determinadas noches de la semana.
 
 Quienes disponen de un día libre suelen ir al Estanque del Loto (Lotus Pond), en Zuoying, para ver las Pagodas del Dragón y del Tigre. Otros prefieren bajar por la línea roja hasta la estación Formosa Boulevard y contemplar el techo de vidrio de la Cúpula de la Luz (Dome of Light). Ambos lugares quedan a un trayecto sencillo en metro desde el recinto, así que el concierto puede servir de eje para un fin de semana en Kaohsiung.

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: london-london-short-film-festival
-srcHash: 'df6b726ed075'
+srcHash: 'c211b991aa89'
 title: 'London Short Film Festival: fechas, entradas y sede (Londres)'
-description: Las fechas del London Short Film Festival 2027 son del 22 al 31 de enero. Su sede principal es el BFI Southbank, en la orilla sur del Támesis (South Bank), y las entradas se venden por sesión.
-quickAnswer: Las fechas del London Short Film Festival 2027 son del 22 al 31 de enero. Su sede principal es el BFI Southbank, en la orilla sur del Támesis (South Bank), y las entradas se venden por sesión. Esta es la 24.ª edición del festival, cuyas proyecciones se extienden también a otros cines de Londres. En la web oficial del festival, la organización publica el programa completo, la lista de sedes y los enlaces para comprar entradas.
+description: Las fechas del London Short Film Festival 2027 son del 22 al 31 de enero. Hay proyecciones en cines de todo Londres y las entradas se venden por sesión.
+quickAnswer: Las fechas del London Short Film Festival 2027 son del 22 al 31 de enero. Hay proyecciones en cines de todo Londres y las entradas se venden por sesión. Esta es la 24.ª edición del festival, y la sede de la noche inaugural y de la proyección de los cortos premiados es el Curzon Soho. En la web oficial del festival, la organización publica el programa completo, la lista de sedes y los enlaces para comprar entradas.
 faq:
   - q: ¿Cuáles son las fechas del London Short Film Festival 2027?
     a: Las fechas de esta edición son del 22 al 31 de enero de 2027. Se trata de la 24.ª edición del festival.
   - q: ¿Dónde tiene su sede el London Short Film Festival?
-    a: La sede principal es el BFI Southbank, situado bajo el puente de Waterloo, en la orilla sur (South Bank). Hay además proyecciones en otras salas repartidas por Londres, y en la ficha de cada programa figura el cine correspondiente.
+    a: Hay proyecciones en cines de todo Londres, entre ellos el BFI Southbank, situado bajo el puente de Waterloo. En el Curzon Soho, la sesión inaugural es el 22 de enero a las 18:20 y la proyección de los cortos premiados, el 31 de enero a las 15:00. En la ficha de cada programa figura el cine correspondiente.
   - q: ¿Cuál es la estación más cercana al BFI Southbank?
     a: A unos cinco minutos a pie queda Waterloo, con servicio de las líneas Jubilee, Northern, Bakerloo y Waterloo & City. La otra alternativa cómoda es Embankment, al otro lado de las pasarelas Golden Jubilee.
   - q: ¿Cómo funcionan las entradas?
-    a: Las entradas se venden por programa, y cada programa suele reunir varios cortometrajes. Junto a cada ficha, la organización publica los enlaces de compra y los precios. Los socios del BFI disponen de reserva preferente para las sesiones del BFI Southbank.
+    a: Las entradas se venden por programa, y cada programa suele reunir varios cortometrajes. Los enlaces de compra del festival llevan a la web del cine que acoge cada programa. Salvo indicación en contrario, la edad mínima para todas las proyecciones y actividades es de 18 años. Los socios del BFI disponen de reserva preferente para las sesiones del BFI Southbank.
   - q: ¿Qué se puede hacer cerca del BFI Southbank entre sesión y sesión?
     a: Justo al lado se encuentran el Southbank Centre y el National Theatre. Los puestos de libros de segunda mano que se instalan bajo el puente de Waterloo quedan a las mismas puertas del BFI, y el paseo junto al Támesis pasa por delante de la entrada.
 ---
@@ -22,13 +22,13 @@ faq:
 
 Las fechas de esta edición son del 22 al 31 de enero de 2027. El London Short Film Festival llega así a su 24.ª edición, y esa larga trayectoria lo ha convertido en una cita fija del calendario cinematográfico de la ciudad. Ocupa el tramo más gris del invierno londinense, cuando la luz del día se apaga hacia las cuatro y media de la tarde.
 
-Antes de elegir entrada, conviene entender el formato. Los cortos se proyectan agrupados en programas temáticos, de modo que con una sola entrada se ve un bloque de varias películas. Cuando se encienden las luces, es habitual que los cineastas se queden para un coloquio con el público.
+Antes de elegir entrada, conviene entender el formato. Los cortos se proyectan agrupados en programas temáticos, de modo que con una sola entrada se ve un bloque de varias películas. Salvo indicación en contrario, la edad mínima para todas las proyecciones y actividades es de 18 años. Algunos cines no permiten la entrada una vez iniciada la sesión. Cuando se encienden las luces, es habitual que los cineastas se queden para un coloquio con el público.
 
 ## El BFI Southbank y las demás salas
 
-La sede principal es el BFI Southbank, el cine del British Film Institute. Se esconde bajo el extremo sur del puente de Waterloo, en pleno paseo ribereño del Támesis. A sus salas se accede desde un vestíbulo bajo de hormigón con bar, y en la BFI Shop se venden DVD, Blu-ray y libros de cine.
+Una de las sedes del festival es el BFI Southbank, el cine del British Film Institute. Se esconde bajo el extremo sur del puente de Waterloo, en pleno paseo ribereño del Támesis. A sus salas se accede desde un vestíbulo bajo de hormigón con bar, y en la BFI Shop se venden DVD, Blu-ray y libros de cine.
 
-El resto de las proyecciones tiene lugar en distintas salas de Londres. Como en la ficha de cada programa figura el cine, vale la pena fijarse en la dirección antes de salir: entre una velada en el Southbank y una sesión en otro distrito puede haber un largo trayecto en metro.
+En el Curzon Soho, la sesión inaugural es el viernes 22 de enero a las 18:20 y la ceremonia de entrega de premios y la proyección de los cortos galardonados, el domingo 31 de enero a las 15:00. Como en la ficha de cada programa figura el cine, vale la pena fijarse en la dirección antes de salir: entre una velada en el Southbank y una sesión en otro distrito puede haber un largo trayecto en metro.
 
 ## Cómo llegar al río en invierno
 

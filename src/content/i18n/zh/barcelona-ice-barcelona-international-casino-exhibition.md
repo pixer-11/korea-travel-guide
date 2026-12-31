@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: barcelona-ice-barcelona-international-casino-exhibition
-srcHash: '177dd4c8fd1e'
+srcHash: '5a2b57c3b8bc'
 title: ICE Barcelona国际博彩展（International Casino Exhibition）：日期、门票与场馆（巴塞罗那）
 description: 2027年ICE Barcelona国际博彩展（International Casino Exhibition）日程为2027年1月18日至20日，场馆为奥斯皮塔莱特德略夫雷加特（L'Hospitalet de Llobregat）的巴塞罗那格兰大道会展中心（Fira Barcelona Gran Via），展会属于2027年1月17日至21日的世界博彩周（World Gaming Week）。
 quickAnswer: 2027年ICE Barcelona国际博彩展（International Casino Exhibition）日程为2027年1月18日至20日，场馆为奥斯皮塔莱特德略夫雷加特（L'Hospitalet de Llobregat）的巴塞罗那格兰大道会展中心（Fira Barcelona Gran Via），是2027年1月17日至21日世界博彩周（World Gaming Week）的一部分。各类门票和展会日程均在icegaming.com上公布。从机场或西班牙广场（Plaça d'Espanya）出发，乘地铁L9南线（Line 9 Sud）或FGC列车，不久即可抵达展馆。
 faq:
   - q: 2027年ICE Barcelona的举办时间和地点是什么？
-    a: 日程为2027年1月18日至20日，场馆为奥斯皮塔莱特德略夫雷加特（L'Hospitalet de Llobregat）的巴塞罗那格兰大道会展中心（Fira Barcelona Gran Via）。展会隶属于世界博彩周（World Gaming Week），整个活动周为2027年1月17日至21日。
+    a: 日程为2027年1月18日至20日，场馆为奥斯皮塔莱特德略夫雷加特（L'Hospitalet de Llobregat）的巴塞罗那格兰大道会展中心（Fira Barcelona Gran Via）。展会开放时间为周一和周二上午10点至下午6点，周三上午10点至下午4点。展会隶属于世界博彩周（World Gaming Week），整个活动周为2027年1月17日至21日。
   - q: ICE Barcelona的门票信息在哪里公布？
-    a: 门票类型和注册入口都在icegaming.com的门票类型页面上，各类通行证的价格也一并列在该页。展会面向博彩行业从业者，不对普通公众开放。
+    a: 门票类型和注册入口都在icegaming.com的门票类型页面上，各类通行证的价格也一并列在该页。展会面向博彩行业从业者，入场者须年满18岁。
   - q: 从机场怎么去巴塞罗那格兰大道会展中心？
     a: 地铁L9南线（Line 9 Sud）从Aeroport T1和T2站直达Fira站和Europa | Fira站，中途无需换乘。从市中心出发，可在西班牙广场（Plaça d'Espanya）搭乘FGC列车前往Europa | Fira站。
   - q: 参展者一般在ICE停留多久？
@@ -26,7 +26,7 @@ faq:
 
 ## 日期、场馆与世界博彩周
 
-本届展会日程为2027年1月18日至20日，三天均在巴塞罗那格兰大道会展中心（Fira Barcelona Gran Via）举行。展会隶属于世界博彩周（World Gaming Week），整个活动周为2027年1月17日至21日。
+本届展会日程为2027年1月18日至20日。展会开放时间为1月18日和19日上午10点至下午6点，1月20日上午10点至下午4点。三天的场馆均为巴塞罗那格兰大道会展中心（Fira Barcelona Gran Via）。展会隶属于世界博彩周（World Gaming Week），整个活动周为2027年1月17日至21日。
 
 规划行程时，这个更长的活动周值得留意。展期前后多出的几天可以用来参加会议论坛和场外洽谈，因此不少代表17日飞抵，21日才离开。
 
@@ -36,7 +36,7 @@ ICE多年来一直是伦敦ExCeL展览中心的固定展会，之后才移师巴
 
 主办方在icegaming.com的门票类型页面公布门票种类和注册入口。各类通行证都列在该页，每种的价格也一并标明。
 
-ICE面向行业从业者，参展者通常是运营商、供应商、联盟营销商、投资者、监管机构和媒体，并非对公众开放的博彩活动。注册须在线完成，并与实名胸卡绑定，三天展期内参展者都要佩戴这张胸卡。
+ICE面向行业从业者，参展者通常是运营商、供应商、联盟营销商、投资者、监管机构和媒体，并非对公众开放的博彩活动。注册须在线完成，并与实名胸卡绑定，三天展期内参展者都要佩戴这张胸卡。展会开放时段内，未满18岁者不得入场。
 
 ## 如何前往格兰大道会展中心
 
@@ -57,7 +57,7 @@ ICE面向行业从业者，参展者通常是运营商、供应商、联盟营�
 几个让这一周更顺利的小习惯：
 
 - **付款**：从地铁闸机到小吃吧，几乎处处都能刷卡闪付。小费给得不多，凑个整数或留点零钱就够了。
-- **出行**：常来的参展者一般会在地铁售票机买一张T-casual多次卡，票价区内的地铁、FGC列车和公交车都能使用。
+- **出行**：常来的参展者一般会在地铁售票机买一张T-casual多次卡，票价区内的地铁、FGC列车和公交车都能使用，但地铁9号线南段（9 Sud）的Aeroport T1站和Aeroport T2站除外，这两站需要机场专用票。
 - **语言**：当地通用加泰罗尼亚语和西班牙语。在酒店前台或咖啡馆柜台用加泰罗尼亚语道一声“早上好”（bon dia），总会让人心生好感。
 - **扒手**：机场线和西班牙广场一带扒手较多，高峰时段尤甚。代表们在车上通常会把手机和胸卡收进拉好拉链的包里。
 

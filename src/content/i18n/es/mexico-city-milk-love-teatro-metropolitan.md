@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-milk-love-teatro-metropolitan
-srcHash: 'd266d9f0f22c'
+srcHash: '2cc962ec8afc'
 title: 'Milk Love en el Teatro Metropólitan: fecha, boletos y recinto (Ciudad de México)'
 description: MilkLove, la dupla de actrices tailandesas Milk y Love, celebra su primer fan meeting oficial en México el miércoles 20 de enero de 2027 en el Teatro Metropólitan de Ciudad de México.
 quickAnswer: MilkLove es la dupla que forman las actrices tailandesas Pansa «Milk» Vosbein y Pattranite «Love» Limpatiyakorn. Su primer fan meeting oficial en México es el miércoles 20 de enero de 2027 a las 21:00 en el Teatro Metropólitan, ubicado en la avenida Independencia del Centro Histórico. Los boletos los vende Ticketmaster México. Todas las localidades del teatro son con asiento, y el edificio se encuentra cerca de la Alameda Central y del Palacio de Bellas Artes.
@@ -50,7 +50,7 @@ Varias estaciones de Metro y de Metrobús dan servicio a la zona de la Alameda, 
 
 ## Cómo transcurre normalmente una noche en el Metropólitan
 
-Los seguidores suelen presentarse con mucha antelación a la apertura de puertas para comprar artículos y fotografiarse bajo la marquesina.
+Los seguidores suelen presentarse con mucha antelación a la apertura de puertas para comprar artículos y fotografiarse bajo la marquesina. Las bolsas y mochilas no pueden superar los 30 × 30 cm, y no se permite entrar con paraguas, pancartas, letreros ni mantas.
 
 - **Cenar antes en el Centro.** A pocos pasos se encuentran el Bar La Ópera, en la avenida 5 de Mayo, y el Café de Tacuba, en la calle Tacuba, dos direcciones de larga tradición en el casco antiguo.
 - **Puestos callejeros en la banqueta.** A las puertas de los espectáculos capitalinos, los vendedores ofrecen tacos, esquites y artículos no oficiales para fans. La mesa de artículos oficiales suele estar en el interior.

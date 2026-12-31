@@ -28,10 +28,10 @@ gallery: []
 tags:
   - london
   - event
-quickAnswer: The London show of the Five Finger Death Punch UK Tour is on 23 January 2027 at The O2 on the Greenwich Peninsula, and it closes the UK leg of the band's 20th-anniversary arena run. Tickets for the arena are sold through The O2's own website and its ticketing partners. North Greenwich station on the Jubilee line is the usual way in and out.
+quickAnswer: The London show of the Five Finger Death Punch UK Tour is on 23 January 2027 at The O2 on the Greenwich Peninsula, and it closes the UK leg of the band's 20th-anniversary arena run. The O2's website links to AXS for tickets. North Greenwich station on the Jubilee line is the usual way in and out.
 faq:
   - q: When and where is the Five Finger Death Punch London show?
-    a: The London date is Saturday 23 January 2027, and the venue is The O2 on the Greenwich Peninsula. It is the last night of the band's 20th-anniversary UK leg.
+    a: The London date is Saturday 23 January 2027, and the venue is The O2 on the Greenwich Peninsula. Doors are at 6:30pm. It is the last night of the band's 20th-anniversary UK leg.
   - q: What is the nearest station to The O2?
     a: North Greenwich on the Jubilee line, which opens onto the plaza in front of the dome. Uber Boat by Thames Clippers also stops at North Greenwich Pier, right beside the venue.
   - q: Is the show standing or seated?
@@ -45,6 +45,7 @@ draft: false
 eventOrganizer:
   name: Live Nation UK
   url: https://www.livenation.co.uk/event/five-finger-death-punch-20th-anniversary-world-tour-london-tickets-edp1665538
+updatedDate: '2026-12-31'
 ---
 
 ## Twenty years of Las Vegas groove metal under one roof
@@ -63,7 +64,7 @@ The arena itself is a standard bowl:
 - **Lower tier** seating close around the floor
 - **Upper tier** seating, steep and high, with a full view of the stage production
 
-Your ticket names an entrance and block. The arena doors are numbered around the bowl, and staff direct people by those numbers. The O2's website hosts the venue seating plan, the bag policy and the entry rules.
+Your ticket names an entrance and block. Standing ticket holders usually queue at Entrance E, but the entrance can change. The O2's website hosts the venue seating plan, the bag policy and the entry rules. You can bring one small bag no bigger than A4. Once you leave the arena, you can't get back in.
 
 ## Getting to North Greenwich and back
 
@@ -97,7 +98,7 @@ People heading for the standing floor tend to arrive well before doors, since ba
 - Expect a wall of death or circle pit if the band calls for one, and step to the edge if you don't want in
 - Wear earplugs; arena metal shows are loud at the barrier
 
-The O2's website lists the support acts and stage times for each show.
+Lamb of God and Bleed From Within are the support acts. Exact stage times are usually available only on the day of the show.
 
 ## Before and after in Greenwich
 

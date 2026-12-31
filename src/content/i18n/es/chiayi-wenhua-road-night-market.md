@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-wenhua-road-night-market
-srcHash: '02c1a2221964'
+srcHash: '589feb568b72'
 title: 'Mercado nocturno de Wenhua Road: guía de viaje de Chiayi (4,2★)'
 description: 'El mercado nocturno de Wenhua Road es una franja de puestos de comida al aire libre de 500 metros en el distrito West de Chiayi, abierta todos los días de 15:30 a 23:00 (23:30 los miércoles y sábados). Valoración de 4,2★ (33.027 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado nocturno de Wenhua Road es una franja de puestos de comida al aire libre de 500 metros en el distrito West de Chiayi, abierta todos los días de 15:30 a 23:00 (23:30 los miércoles y sábados). Si puedes, ve un día de semana, ya que entre las 16:00 y las 23:00 hay menos ambiente que los fines de semana. Evita los fines de semana entre las 17:00 y las 23:00, cuando la afluencia es máxima.
@@ -24,7 +24,7 @@ Wenhua Road no tiene entrada ni techo. Es una calle corriente del distrito West 
 
 En total, el recorrido mide unos 500 metros, así que se puede caminar de punta a punta en pocos minutos. Sin embargo, nadie lo hace así. Uno se detiene cada pocos pasos, porque cada pocos pasos aparece una vaporera, una plancha o una pila de cajas para llevar esperando al visitante.
 
-Este es uno de los mercados nocturnos con más opiniones del sur de Taiwán y su valoración es constantemente buena, así que no esperes tenerlo para ti solo. Junto a los puestos de comida hay tiendas que venden especialidades locales. También encontrarás ropa y artículos varios, pero la mayoría de la gente viene aquí a comer.
+Es un mercado nocturno popular, así que no esperes tenerlo para ti solo. Junto a los puestos de comida hay tiendas que venden especialidades locales. También encontrarás ropa y artículos varios, pero la mayoría de la gente viene aquí a comer.
 
 ## Empieza con un cuenco de arroz con pavo
 
@@ -57,7 +57,7 @@ Unos cuantos hábitos hacen que la noche fluya mejor:
 - **Señala con el dedo y muestra la cantidad con los dedos.** La mayoría de los puestos tiene un menú con fotos o una pizarra de precios, y ahí es donde figuran los precios vigentes.
 - **Pide en el mostrador y luego apártate.** Muchos puestos dan un número o llaman en voz alta cuando el pedido está listo, así que espera cerca sin bloquear la fila.
 - **Guarda tu basura.** Las papeleras públicas escasean en las calles taiwanesas. Busca el cubo del propio vendedor o conserva el vaso hasta encontrar uno.
-- **Presta atención a las motos.** A lo largo de toda Wenhua Road desembocan calles laterales, y el tráfico no se detiene por el mercado.
+- **Presta atención a las motos.** A lo largo de toda Wenhua Road desembocan calles laterales, aunque el tramo sur se convierte en zona peatonal por la noche.
 
 El nombre en mandarín es 文化路夜市 (Wénhuà Lù Yèshì). Mostrárselo a un taxista funciona mejor que cualquier transcripción en alfabeto latino.
 
@@ -65,7 +65,7 @@ El nombre en mandarín es 文化路夜市 (Wénhuà Lù Yèshì). Mostrárselo a
 
 El mercado se encuentra en el centro de Chiayi, a poca distancia a pie de la estación de Chiayi de la TRA (TRA Chiayi Station). Hay que dirigirse hacia el este a través del entramado de calles, en dirección a la glorieta de la Fuente Central (Central Fountain). Wenhua Road atraviesa esa zona, y el paseo dura entre 15 y 20 minutos aproximadamente.
 
-¿Llegas en tren de alta velocidad? La estación THSR Chiayi Station está en Taibao, bastante alejada del centro. Desde allí, toma el autobús lanzadera BRT hacia la ciudad, que finaliza en la estación de la TRA. Conviene reservar tiempo extra para el trasbordo.
+¿Llegas en tren de alta velocidad? La estación THSR Chiayi Station está en Taibao, bastante alejada del centro. Desde allí, toma el autobús lanzadera BRT hacia el centro y baja en la última parada, la estación de la TRA. Conviene reservar tiempo extra para el trasbordo.
 
 ## Cómo encajarlo en un día en Chiayi
 

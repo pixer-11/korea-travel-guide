@@ -38,47 +38,28 @@ place:
 tags:
   - marina bay
   - historic site
-quickAnswer: >-
-  Marina Bay Sands Singapore, in the Marina Bay district, is the three-tower
-  hotel topped by the SkyPark and its famous infinity pool, best known from
-  postcard shots of the Singapore skyline. Rooftop pool access is restricted to
-  hotel guests only, but the SkyPark Observation Deck sells separate tickets to
-  everyone. Go right at sunset for the best light on the Marina Bay skyline and
-  the least crowded rail along the deck.
+quickAnswer: Marina Bay Sands Singapore, in the Marina Bay district, is the three-tower hotel topped by the SkyPark and its famous infinity pool, best known from postcard shots of the Singapore skyline. Rooftop pool access is restricted to hotel guests only, but the SkyPark Observation Deck sells separate tickets to everyone. Go at opening for fewer crowds, or book ahead for sunset light on the Marina Bay skyline. A timed reservation is required for entry after 5pm.
 faq:
   - q: Can non-guests access the rooftop infinity pool?
-    a: >-
-      No. The pool is reserved for registered hotel guests only, checked by room
-      key card at the entrance. Day passes aren't sold.
+    a: No. The pool is reserved for registered hotel guests only, checked by room key card at the entrance. Day passes aren't sold.
   - q: How do I see the view without booking a room?
-    a: >-
-      Buy a ticket to the SkyPark Observation Deck on the 57th floor, open to
-      the public separately from the pool, or take in the skyline for free from
-      the waterfront promenade below.
+    a: Buy a ticket to the SkyPark Observation Deck on Level 56 of Hotel Tower 3, open to the public separately from the pool, or take in the skyline for free from the waterfront promenade below.
   - q: What's the nearest MRT station?
-    a: >-
-      Bayfront station on the Downtown and Circle lines exits straight into the
-      mall basement, about five minutes' walk from the towers.
+    a: Bayfront station on the Downtown and Circle lines exits straight into the mall basement, about five minutes' walk from the towers.
   - q: When is the best time to visit for photos and fewer crowds?
-    a: >-
-      Arrive right at opening to beat the daytime queues at the Observation
-      Deck, or come at dusk for the Spectra light and water show at the bayfront
-      event plaza.
+    a: Arrive right at opening to beat the daytime queues at the Observation Deck, or come at dusk for the Spectra light and water show at the bayfront event plaza.
   - q: What else is nearby?
-    a: >-
-      Gardens by the Bay and its Supertree Grove sit a short walk east; the
-      ArtScience Museum and Merlion Park are both within walking distance across
-      the bay.
+    a: Gardens by the Bay and its Supertree Grove sit a short walk east. The ArtScience Museum is beside The Shoppes at Marina Bay Sands, and Merlion Park is within walking distance across the bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-31'
 ---
 
-Three curved towers, fifty-seven storeys each, holding up a 340-metre boat-shaped deck: that's the shape everyone recognises before they've ever set foot in Singapore. Marina Bay Sands opened in 2010 and sits at 10 Bayfront Ave, directly across the water from the Merlion and the Gardens by the Bay domes.
+Three curved towers, fifty-seven storeys each, holding up a 340-metre boat-shaped deck: that's the shape everyone recognises before they've ever set foot in Singapore. Marina Bay Sands opened in 2010 and sits at 10 Bayfront Ave, across the water from the Merlion and a short walk west of Gardens by the Bay.
 
 ## What's actually up there
 
-The SkyPark deck holds the hotel's rooftop infinity pool, reserved strictly for registered guests with a room key card. Everyone else uses the separate SkyPark Observation Deck, a public ticketed viewpoint on the 57th floor.
+The SkyPark deck holds the hotel's rooftop infinity pool, reserved strictly for registered guests with a room key card. Everyone else uses the separate SkyPark Observation Deck, a public ticketed viewpoint on Level 56 of Hotel Tower 3.
 
 - Observation deck: paid entry, open to all, no room required
 - Infinity pool: hotel guests only, key-card checked at the entrance
@@ -88,13 +69,13 @@ Ground level connects to The Shoppes, a mall with a canal running through it, an
 
 ## Getting there and around
 
-Bayfront MRT station (Downtown and Circle lines) exits directly into the mall's basement, a five-minute walk from the towers. Taxis and ride-hail drop off at the hotel's main lobby entrance on Bayfront Avenue.
+Bayfront MRT station (Downtown and Circle lines) exits directly into the mall's basement, a five-minute walk from the towers. Taxis and ride-hail drop off at the hotel's main lobby entrance on Bayfront Avenue. From 6 January to the end of July 2027, the Tower 3 lobby and driveway are closed for renovation, so use the external walkway near Tower 1 for the Observation Deck.
 
-The casino occupies its own wing with a separate entrance; Singapore citizens and permanent residents pay a levy to enter, foreign passport holders do not. Free walkways link the hotel, the mall, and the Bayfront waterfront promenade, so you don't need transport between them.
+The casino occupies its own wing with a separate entrance. All visitors must be at least 21 to enter, and Singapore citizens and permanent residents pay a levy. Free walkways link the hotel, the mall, and the Bayfront waterfront promenade, so you don't need transport between them.
 
 ## Seeing the skyline without a room
 
-Book Observation Deck tickets online ahead of a visit; the venue is consistently one of the busiest in Singapore and walk-up queues at the ticket counter run long, especially late afternoon before sunset. Arriving right at opening usually beats the queue that builds through the day.
+Book Observation Deck tickets online ahead of a visit, as a timed reservation is compulsory for entry after 5pm. The venue is consistently one of the busiest in Singapore and walk-up queues at the ticket counter run long, especially late afternoon before sunset. Arriving right at opening usually beats the queue that builds through the day.
 
 If you want the pool photo you've seen online, staying at the hotel is the only route in; day passes are not sold. Non-guests get the same skyline from the Observation Deck one floor below, just without the water.
 
@@ -104,4 +85,4 @@ For the free version, the Marina Bay waterfront promenade below the towers gives
 
 The Shoppes hold restaurant outposts from several well-known chefs alongside the mall's canal, plus food courts on the basement level for a faster, cheaper meal. Rooftop bar Ce La Vi sits on the SkyPark itself and takes walk-ins for its bar area, no room key needed, though it fills fast after work hours.
 
-Because this is one of the most-reviewed hotels in Southeast Asia, expect crowds at check-in, the Observation Deck lift, and the mall on weekends. Weekday mornings are calmer across all three.
+Expect crowds at check-in, the Observation Deck lift and the mall on weekends. Weekday mornings are calmer across all three.

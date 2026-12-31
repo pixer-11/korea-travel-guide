@@ -37,7 +37,7 @@ faq:
   - q: Where do FRINGE WORLD tickets come from?
     a: Tickets are sold per show through FRINGE WORLD's own website, which lists each performance with its venue, session times and current prices. There is no single all-access pass.
   - q: Which venues host FRINGE WORLD shows?
-    a: The venues include The Pleasure Garden, the outdoor festival hub with tents, food and bars, and Subiaco Arts Centre on Hamersley Road in Subiaco. Other shows are spread across bars and pop-up rooms in the inner city.
+    a: The venues include The Pleasure Garden, the outdoor festival hub with tents, food and bars, and Subiaco Arts Centre on Hamersley Road in Subiaco. The Pleasure Garden is closed on Mondays and Tuesdays. Other shows are spread across bars and pop-up rooms in the inner city.
   - q: How do people get to Subiaco Arts Centre?
     a: Most take the Transperth train to Subiaco Station, which is a short walk from the centre. SmartRider cards and contactless bank cards both work on the network.
   - q: How long is a typical FRINGE WORLD show?
@@ -46,6 +46,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://fringeworld.com.au
+updatedDate: '2026-12-31'
 ---
 
 ## Four weeks of shows, one ticket at a time
@@ -60,7 +61,7 @@ Fringe festivals are open-access by tradition: artists register, so the programm
 
 The festival spreads across multiple venues in Perth. Two anchor it:
 
-- **The Pleasure Garden:** the festival's outdoor hub, with pop-up performance tents, food and bars in one fenced precinct. Many people spend a whole evening here without leaving.
+- **The Pleasure Garden:** the festival's outdoor hub, with pop-up performance tents, food and bars in one fenced precinct. Many people spend a whole evening here without leaving. The Pleasure Garden is closed on Mondays and Tuesdays. Under-18s must be accompanied and supervised by a responsible adult.
 - **Subiaco Arts Centre:** a permanent theatre complex on Hamersley Road in Subiaco, a short walk from Subiaco Station on the Transperth train network. Its indoor stages suit theatre and longer-form work.
 
 Other shows land in bars, studios and pop-up rooms across the inner city. Each listing on FRINGE WORLD's website names its venue, so the address comes with the ticket.
@@ -69,8 +70,8 @@ Other shows land in bars, studios and pop-up rooms across the inner city. Each l
 
 Locals treat Fringe as a string of short outings rather than one big event. The usual pattern looks like this:
 
-- **Pair shows by location.** People pick a 7pm and a 9pm in the same hub, with dinner from the food stalls in between.
-- **Read the content notes.** Listings carry age guidance and warnings for language, nudity or audience participation, and the front row is where performers go looking for volunteers.
+- **Pair shows by location.** People pick a 7pm and a 9pm in the same hub, with dinner from the food stalls in between. Allow time for travel and queues, as some shows refuse latecomers.
+- **Read the content notes.** Some shows are for people aged 18 and over only. Listings carry age guidance and warnings for language, nudity or audience participation, and the front row is where performers go looking for volunteers.
 - **Pay by card or phone.** Tap payment is standard across Perth bars and food stalls, and tipping performers or bar staff is not expected in Australia.
 - **Lean on word of mouth.** Regulars swap recommendations in queues and bars, and a strong first week often lifts a show's later sessions.
 
@@ -80,6 +81,6 @@ Weeknight sessions in the first fortnight tend to feel looser than the final wee
 
 Transperth trains, buses and ferries cover the inner suburbs. Subiaco Station puts the Subiaco Arts Centre within walking distance, and Perth Station and Perth Underground serve the city-centre venues. SmartRider cards and contactless bank cards both work on the network.
 
-Summer heat lingers after dark, so outdoor hubs are dressed for it: light clothing, water and hats before sunset are the norm. Rideshare pickups near the busiest precincts get congested at show changeover times, and many people walk a few blocks out before calling a car.
+Summer heat lingers after dark, so visitors to outdoor hubs usually wear light clothing, carry water and bring a hat for the hours before sunset. Rideshare pickups near the busiest precincts get congested at show changeover times, and many people walk a few blocks out before calling a car.
 
 For a full day, the Perth Cultural Centre, home to the Art Gallery of Western Australia and the WA Museum Boola Bardip, sits beside Perth Station and fills the hours before the first curtain. Kings Park, a short bus ride west of the city, is the usual spot for sunset before an evening of shows.

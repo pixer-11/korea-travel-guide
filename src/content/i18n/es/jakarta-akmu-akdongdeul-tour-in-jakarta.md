@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-akmu-akdongdeul-tour-in-jakarta
-srcHash: 'dc36bda42ec1'
+srcHash: 'f7579c388a56'
 title: 'Gira ''AKDONGDEUL'' de AKMU en Yakarta: fecha, entradas y recinto (Yakarta)'
 description: La fecha de la gira 'AKDONGDEUL' de AKMU en Yakarta es el sábado 23 de enero de 2027, en The Kasablanka Hall, dentro del centro comercial Kota Kasablanka de Yakarta Sur.
 quickAnswer: La fecha de la gira 'AKDONGDEUL' de AKMU en Yakarta es el sábado 23 de enero de 2027, y el escenario es The Kasablanka Hall, dentro del centro comercial Kota Kasablanka de Yakarta Sur. El horario anunciado del concierto es 19:00–21:00 WIB. Yakarta figura entre las nueve ciudades del AKMU Asia Tour 2027 [AKDONGDEUL].
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo suele llegar el público?
     a: La mayoría utiliza Gojek o Grab, o aparca en el aparcamiento del centro comercial. Los fines de semana hay mucho tráfico en los alrededores de Jalan Casablanca, y las aplicaciones de transporte se saturan justo después del final, a las 21:00.
   - q: ¿Dónde se venden las entradas?
-    a: Las categorías de entradas, los planos de asientos y los precios figuran en la página oficial de venta del promotor de la gira.
+    a: Las entradas se venden a través de LOKET, donde figuran las categorías de entradas y el plano de asientos. El concierto es a las 19:00.
   - q: ¿Es Yakarta la única parada?
     a: No. Yakarta es una de las nueve ciudades del AKMU Asia Tour 2027 [AKDONGDEUL].
 ---
@@ -37,7 +37,7 @@ The Kasablanka Hall es una sala de tipo convenciones integrada en el centro come
 
 La sala es un espacio cubierto de suelo plano, sin ninguna zona al aire libre. Comparada con los estadios de Yakarta, la distancia entre el escenario y el fondo es corta. Esa escala le sienta bien a un dúo cuyos conciertos giran en torno a la guitarra acústica y las baladas al piano.
 
-Los planos de asientos y las categorías de entradas proceden de la página oficial de venta del promotor, que es también el único lugar donde se publican los precios.
+Las entradas se venden a través de LOKET, donde figuran el plano de asientos y las categorías de entradas. El concierto es a las 19:00, hora local.
 
 ## Cómo llegar a Kokas un sábado por la noche
 

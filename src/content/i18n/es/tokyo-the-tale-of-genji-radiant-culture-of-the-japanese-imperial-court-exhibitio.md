@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio
-srcHash: 'd4f3450abfd2'
+srcHash: '30f38524c6d0'
 title: 'Exposición «La historia de Genji: la cultura radiante de la corte imperial japonesa»: fechas, entradas y sede (Tokio)'
 description: 'Las fechas de la exposición «La historia de Genji: la cultura radiante de la corte imperial japonesa» en Tokio son del 19 de enero al 14 de marzo de 2027, y su sede es el Heiseikan del Museo Nacional de Tokio, en el Parque de Ueno.'
 quickAnswer: 'Las fechas de la exposición «La historia de Genji: la cultura radiante de la corte imperial japonesa» en Tokio son del 19 de enero al 14 de marzo de 2027, y su sede es el Heiseikan del Museo Nacional de Tokio, en el Parque de Ueno. En la web oficial, genjiten.jp, se publican las entradas, la lista de obras y el calendario de exhibición. La estación más cercana es la de JR Ueno (salida del Parque), a unos 10 minutos a pie.'
 faq:
   - q: ¿Cuáles son las fechas y la sede de la exposición de Genji en Tokio?
-    a: En Tokio, las fechas son del 19 de enero al 14 de marzo de 2027. La sede es el Heiseikan, el edificio que el Museo Nacional de Tokio dedica a las exposiciones temporales dentro del Parque de Ueno. Antes, la muestra pasó por Kioto.
+    a: En Tokio, las fechas son del 19 de enero al 14 de marzo de 2027. Los días de cierre son los lunes, salvo el 22 de febrero. El horario es de 9:30 a 17:00, con último acceso 30 minutos antes del cierre. La web oficial de la exposición indica además un horario ampliado hasta las 20:00 los viernes y sábados. La sede es el Heiseikan, el edificio que el Museo Nacional de Tokio dedica a las exposiciones temporales dentro del Parque de Ueno. Antes, la muestra pasó por Kioto.
   - q: ¿Dónde se publican las entradas y la lista de obras?
-    a: Las entradas, la lista de obras y el calendario de exhibición figuran en la web oficial, genjiten.jp. En las exposiciones japonesas es habitual que las piezas frágiles se vayan alternando, y la lista de obras indica qué pieza puede verse en cada periodo.
+    a: Las entradas, la lista de obras y el calendario de exhibición figuran en la web oficial, genjiten.jp. Las Smart Tickets de ePlus se presentan en el móvil y no son válidas las impresiones ni las capturas de pantalla. Las entradas de tiendas de conveniencia deben imprimirse en la propia tienda antes de la visita. En las exposiciones japonesas es habitual que las piezas frágiles se vayan alternando, y la lista de obras indica qué pieza puede verse en cada periodo.
   - q: ¿Cómo se llega al Heiseikan?
     a: En la estación de Ueno, tome la salida del Parque de JR (Koen-guchi) y atraviese el Parque de Ueno hacia el norte hasta la puerta principal del museo; son unos 10 minutos a pie. Desde la estación de JR Uguisudani el paseo es parecido. Una vez cruzada la puerta, el Heiseikan queda a la izquierda del edificio principal, el Honkan, y algo más atrás.
   - q: ¿Cuánto tiempo conviene dedicar a la exposición?
@@ -26,7 +26,7 @@ La exposición «La historia de Genji: la cultura radiante de la corte imperial 
 
 ## Fechas, entradas y web oficial
 
-Vamos a lo esencial. En Tokio, las fechas son del 19 de enero al 14 de marzo de 2027. Durante todo ese periodo, la sede es el Heiseikan del Museo Nacional de Tokio, que además organiza la exposición.
+Vamos a lo esencial. En Tokio, las fechas son del 19 de enero al 14 de marzo de 2027. Los días de cierre son los lunes, salvo el 22 de febrero. El horario es de 9:30 a 17:00, con último acceso 30 minutos antes del cierre. La web oficial de la exposición indica además un horario ampliado hasta las 20:00 los viernes y sábados. Durante todo ese periodo, la sede es el Heiseikan del Museo Nacional de Tokio, que además organiza la exposición.
 
 En la web oficial, genjiten.jp, se publican las entradas, la lista completa de obras y el calendario de la exposición. Para limitar su exposición a la luz, los museos japoneses suelen sustituir a mitad de muestra las pinturas y los manuscritos más frágiles. Así, el rollo que ocupa una vitrina en enero puede no ser el mismo en marzo; la lista de obras de genjiten.jp indica a qué periodo corresponde cada pieza.
 

@@ -29,17 +29,18 @@ tags:
 quickAnswer: The NSQK Mexico City Concert date is Saturday, January 23, 2027, and the venue is Estadio GNP Seguros. The stadium sits in the Iztacalco borough, inside the Autódromo Hermanos Rodríguez racetrack complex, and Metro Line 9 (Ciudad Deportiva or Puebla stations) is how most fans get there. January nights at this altitude are dry but cold, so concertgoers usually bring a warm layer.
 faq:
   - q: When and where is the NSQK Mexico City Concert?
-    a: The date is Saturday, January 23, 2027, and the venue is Estadio GNP Seguros. The stadium is inside the Autódromo Hermanos Rodríguez in the Magdalena Mixhuca sports complex, in Mexico City's Iztacalco borough.
+    a: The concert is at 9pm on Saturday, January 23, 2027, at Estadio GNP Seguros. The stadium is inside the Autódromo Hermanos Rodríguez in the Magdalena Mixhuca sports complex, in Mexico City's Iztacalco borough.
   - q: How do most people get to Estadio GNP Seguros?
     a: By Metro Line 9. Fans get off at Ciudad Deportiva or Puebla station and walk south to the gate printed on their ticket. Ride-hail drop-offs usually happen a few blocks away because of traffic around the complex.
   - q: Where are tickets sold?
-    a: Concerts at this stadium are typically ticketed through Ticketmaster México, which publishes the seating map and ticket categories. Street touts sell outside the Metro exits, but fake tickets are a known risk at large Mexico City shows.
+    a: Tickets are sold through Ticketmaster México and the stadium box office. The NSQK merchandise upgrade alone won't get you into the concert. Street touts sell outside the Metro exits, but fake tickets are a known risk at large Mexico City shows.
   - q: What is the weather like for a January concert in Mexico City?
     a: January falls in the dry season, so rain is unlikely. At around 2,240 metres the evenings get cold, though, and people in the open stands usually bring a jacket or hoodie.
   - q: What is there to do near the stadium?
     a: The Palacio de los Deportes is in the same sports complex. Most visitors spend the day in the Centro Histórico or in Roma and Condesa, then take the Metro east to the show.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Saturday night on the racetrack
@@ -50,7 +51,7 @@ The show has been billed as one of the most anticipated of January 2027. That te
 
 ## Dates, tickets and where the details live
 
-There is one date, Saturday, January 23, 2027. Doors and start times, support acts and the seating map belong to the promoter and the ticketing platform, so you won't find them here.
+There is one date, Saturday, January 23, 2027. The concert is at 9pm. The promoter and the ticketing platform publish the door times, support acts and seating map.
 
 Concerts at this stadium are typically sold through Ticketmaster México, which publishes the seating plan and ticket categories for each show. Prices sit with the official seller as well. The ticket categories split into two broad zones:
 
@@ -77,7 +78,7 @@ What people commonly bring:
 
 - A warm layer for after dark
 - A phone charged to full, since the walk out and the ride home both depend on it
-- A small bag only, because entry involves a security search and the venue posts its list of prohibited items
+- A bag or backpack no bigger than 10 × 15 × 30 cm, or a small handbag no bigger than 11 × 16 cm
 
 ## Inside the gates: how a stadium night works here
 

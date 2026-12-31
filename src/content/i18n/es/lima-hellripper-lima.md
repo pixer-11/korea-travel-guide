@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lima-hellripper-lima
-srcHash: '98bd836f540b'
+srcHash: '8b5a2d6f8675'
 title: 'Hellripper en Lima: fechas, entradas y recinto'
 description: Hellripper, la banda escocesa de metal extremo, ofrece en Lima (Perú) un único concierto con fecha del jueves 21 de enero de 2027 en Vichama Conciertos.
-quickAnswer: Hellripper, la banda escocesa de metal extremo, ofrece en Lima (Perú) un único concierto con fecha del jueves 21 de enero de 2027 en Vichama Conciertos. El propio promotor anuncia los detalles de las entradas y la hora de apertura de puertas. Para cruzar la ciudad de noche, la mayoría del público recurre a una aplicación de transporte, ya que el tráfico limeño es lento y el concierto coincide con el verano cálido y seco de la capital.
+quickAnswer: Hellripper, la banda escocesa de metal extremo, ofrece en Lima (Perú) un único concierto con fecha del jueves 21 de enero de 2027 en Vichama Conciertos. La hora de inicio del concierto es a las 21:00 y solo se permite la entrada a personas de 18 años en adelante. Ticketmaster Perú es el único vendedor autorizado. Para cruzar la ciudad de noche, la mayoría del público recurre a una aplicación de transporte, ya que el tráfico limeño es lento y el concierto coincide con el verano cálido y seco de la capital.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Hellripper en Lima?
-    a: La fecha es el jueves 21 de enero de 2027 y el recinto es Vichama Conciertos, en Lima (Perú).
+    a: El concierto es el jueves 21 de enero de 2027 a las 21:00 en Vichama Conciertos, en Lima (Perú). Solo se permite la entrada a personas de 18 años en adelante.
   - q: ¿Quiénes son Hellripper?
     a: Hellripper es una banda escocesa de speed metal con tintes de black metal. Nació como proyecto en solitario de James McBain y sale de gira con una formación completa en directo. Entre sus discos figuran Coagulating Darkness (2017), The Affair of the Poisons (2020) y Warlocks Grim & Withered Hags (2023).
   - q: ¿Cómo suele llegar el público al recinto?
@@ -19,8 +19,6 @@ faq:
 ---
 
 Imagine un escenario bañado en luz roja, una muralla de chalecos cubiertos de parches delante y una guitarra que corre más deprisa de lo que nadie en la sala es capaz de sacudir la cabeza. Así es un concierto de Hellripper: speed metal ennegrecido, con canciones pensadas para desatar el pogo desde el principio y no dejar que se apague. La cita limeña tiene fecha del **jueves 21 de enero de 2027**, y el recinto es **Vichama Conciertos**.
-
-En esta guía se explica quiénes son Hellripper, cómo es la noche, de qué manera llega el público al recinto y vuelve a casa, y cómo suele desarrollarse un concierto de metal en Lima.
 
 ## La banda detrás del estruendo
 
@@ -36,7 +34,7 @@ Si solo conoce un disco, sepa que los estribillos de *The Affair of the Poisons*
 
 ## La fecha, el recinto y la ciudad
 
-Estos son los datos esenciales. La fecha es el jueves 21 de enero de 2027: un concierto entre semana en pleno verano limeño. El recinto es Vichama Conciertos, una sala de conciertos de Lima. El cabeza de cartel es Hellripper.
+Estos son los datos esenciales. El concierto es el jueves 21 de enero de 2027 a las 21:00, una noche entre semana en pleno verano limeño. El recinto es Vichama Conciertos, una sala de conciertos de Lima. El cabeza de cartel es Hellripper.
 
 Los enlaces de venta de entradas, el horario de apertura de puertas y los posibles grupos de apoyo se difunden a través de los anuncios del promotor y de los canales del propio recinto. En Lima es habitual que bandas locales toquen antes del grupo principal.
 
@@ -60,7 +58,7 @@ Existe transporte público, aunque resulta más práctico de día. El Metropolit
 
 Los conciertos en las salas limeñas suelen seguir una pauta conocida, y conocerla de antemano hace la noche más llevadera.
 
-- **Entradas:** la mayoría se vende por internet a través de una plataforma peruana y se presenta en la puerta como código QR o como entrada electrónica impresa. Los aficionados suelen guardar una captura de pantalla por si falla la cobertura en la cola.
+- **Entradas:** Ticketmaster Perú es el único vendedor autorizado, tanto por internet como en sus centros de experiencia. Los aficionados suelen guardar una captura de pantalla por si falla la cobertura en la cola.
 - **Documentación:** en los conciertos de Lima, el personal de la puerta pide a menudo un documento de identidad. Los visitantes suelen llevar el pasaporte original o una copia, ya que el permiso de conducir extranjero no siempre se acepta.
 - **Pagos dentro:** en Lima son habituales la tarjeta y Yape, la aplicación peruana de pagos móviles. En los conciertos underground, los puestos de mercancía oficial suelen preferir efectivo en soles, así que el público acostumbra a llevar algo encima.
 - **Bolsos:** en las salas pequeñas es habitual el registro de bolsos. Dejar la mochila grande en el hotel agiliza la entrada.
@@ -80,4 +78,4 @@ La comida es el otro motivo para alargar el viaje. Antes del concierto, la tradi
 
 Los enlaces de venta, el horario de puertas y los grupos de apoyo proceden del promotor del concierto y de Vichama Conciertos.
 
-Es en esas fuentes oficiales donde aparecen la hora exacta de apertura y cualquier restricción de edad. Todo lo anterior sobre desplazamientos, clima y funcionamiento de la entrada sigue siendo válido para este concierto, sea cual sea el orden definitivo de las actuaciones.
+Solo se permite la entrada a personas de 18 años en adelante. Las 21:00 corresponden al inicio del concierto. La hora de apertura de puertas es distinta.

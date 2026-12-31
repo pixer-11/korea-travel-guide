@@ -42,6 +42,7 @@ eventOffers:
 eventOrganizer:
   name: Vietnam MTB Series
   url: https://vietnammtbseries.com/en/event/dat-thep-city-trail-2027
+updatedDate: '2026-12-31'
 ---
 
 ## Two days on the "Land of Steel"
@@ -51,11 +52,11 @@ The name comes straight from the war years. Củ Chi earned the title *Đất Th
 The dates are January 23-24, 2027. The format is city-to-forest, and the course leaves the paved streets of the commune for the dirt tracks and tree cover beyond them. Four distances make up the programme:
 
 - **7K**, the entry point for first-time trail runners
-- **10K**, a short race over mixed surfaces
-- **21K**, the half-marathon trail distance
-- **42K**, the full marathon distance and the longest course
+- **10K**, a short race over mixed surfaces, with children aged 7 to 13 required to run with a guardian
+- **21K**, the half-marathon trail distance for runners aged 18 and over
+- **42K**, the full marathon distance and the longest course, for runners aged 18 and over
 
-The organiser publishes the split between the two days, the start times and the registration links on its official site.
+The organiser publishes the split between the two days, the start times and the registration links on its official site. Regular registration ends on January 10, 2027.
 
 ## The venue: Tân An Hội, Củ Chi
 

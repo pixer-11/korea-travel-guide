@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-la-lonja-de-la-seda-de-valencia
-srcHash: '7963d3c8fce6'
+srcHash: '7b2b0ba975d9'
 title: 'La Lonja de la Seda de Valencia: Guía de viaje'
 description: La Lonja de la Seda, la antigua lonja de comercio de seda de Valencia declarada Patrimonio de la Humanidad por la UNESCO, se encuentra en Ciutat Vella, en C/ de la Llotja, 2, justo enfrente del Mercado Central.
 quickAnswer: 'La Lonja de la Seda, la antigua lonja de comercio de seda de Valencia declarada Patrimonio de la Humanidad por la UNESCO, se encuentra en Ciutat Vella, en C/ de la Llotja, 2, justo enfrente del Mercado Central. Dedícale entre 45 y 60 minutos, céntrate en las columnas retorcidas de estilo corintio de la Sala de Contratación y en el artesonado del Consulado del Mar, y ve temprano un día laborable para evitar las aglomeraciones: es una parada muy popular y las colas se forman rápido en cuanto llegan los grupos turísticos.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo debo reservar para visitar La Lonja de la Seda?
     a: La mayoría de los visitantes pasan entre 45 y 60 minutos recorriendo la Sala de Contratación, el Consulado del Mar y el patio de los naranjos. Añade más tiempo si quieres leer los paneles informativos.
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
-    a: Ve un día laborable justo a la hora de apertura. Es uno de los monumentos más visitados de Valencia, y los grupos turísticos y las excursiones de cruceros se acumulan hacia el mediodía, especialmente los fines de semana y en temporada alta.
+    a: Ve un día laborable justo a la hora de apertura. De martes a sábado, la Lonja abre de 10:00 a 19:00 del 15 de marzo al 15 de octubre y de 10:00 a 18:00 del 16 de octubre al 14 de marzo. Los lunes, domingos y festivos abre de 10:00 a 15:00 durante todo el año. Cierra el 1 de enero, el 1 de mayo y el 25 de diciembre, así como las tardes del 24 y el 31 de diciembre. Es uno de los monumentos más visitados de Valencia, y los grupos turísticos y las excursiones de cruceros se acumulan hacia el mediodía, especialmente los fines de semana y en temporada alta.
   - q: ¿Cómo llego a La Lonja de la Seda en transporte público?
     a: Toma el metro hasta la estación de Xàtiva (Líneas 3, 5 y 9) y camina unos 10 minutos hasta Ciutat Vella. La mayoría de los viajeros simplemente caminan desde la Plaza del Ayuntamiento o la Plaza de la Reina, ambas a menos de 10 minutos.
   - q: ¿Qué hay cerca que pueda combinar con esta visita?
@@ -26,11 +26,11 @@ Entras y es el propio espacio el que habla: piedra que se eleva, sombras marcada
 
 ## Qué ver
 
-El edificio se divide en salas diferenciadas, cada una con su propio carácter. La Sala de Contratación es la gran protagonista: ocho columnas de fuste helicoidal se retuercen hacia arriba como cuerdas antes de abrirse en un techo de bóvedas estrelladas, pensado para evocar los mástiles y el aparejo de los barcos que traían la seda. Aquí los mercaderes sellaban antaño sus acuerdos con un simple apretón de manos y su palabra; un friso que recorre la sala advertía, según cuentan, con la vergüenza pública a mentirosos y morosos.
+El edificio se divide en salas diferenciadas, cada una con su propio carácter. La Sala de Contratación es la gran protagonista: ocho columnas de fuste helicoidal se retuercen hacia arriba como cuerdas antes de abrirse en un techo de bóvedas estrelladas, pensado para evocar los mástiles y el aparejo de los barcos que traían la seda. Aquí los mercaderes sellaban antaño sus acuerdos con un simple apretón de manos y su palabra. Una inscripción que recorre la sala recuerda a los mercaderes su deber de comerciar con honradez.
 
-Si miras hacia abajo, notarás que el suelo está formado por lápidas incrustadas: esta sala también hacía las veces de cementerio.
+Si miras hacia abajo, verás estrellas de seis puntas rodeadas de cuadrados en el suelo de mármol negro, blanco y de color canela.
 
-Al cruzar al Consulado del Mar, el ambiente cambia por completo: techos artesonados dorados, retratos y una sala del tribunal marítimo donde se juzgaban las disputas comerciales medievales, uno de los tribunales más antiguos de este tipo en el Mediterráneo. Fuera, el pequeño patio de los naranjos ofrece un respiro tranquilo y un buen ángulo para fotografiar la torre almenada, que originalmente se usaba para encarcelar a los mercaderes que no pagaban sus deudas.
+Al cruzar al Consulado del Mar, el ambiente cambia por completo. Encontrarás artesonados dorados, retratos y la sala donde uno de los primeros tribunales marítimos del Mediterráneo resolvía las disputas comerciales de la Edad Media. Fuera, el pequeño patio de los naranjos ofrece un respiro tranquilo y un buen ángulo para fotografiar la torre almenada, que originalmente se usaba para encarcelar a los mercaderes que no pagaban sus deudas.
 
 ## Cómo llegar
 
@@ -38,16 +38,16 @@ La Lonja se encuentra en pleno corazón de Ciutat Vella, justo enfrente del Merc
 
 ## Cuándo ir
 
-Las mañanas de los días laborables son tu mejor opción, antes de que lleguen los autobuses turísticos y los grupos de excursiones de cruceros hacia el mediodía. Al tratarse de uno de los monumentos más visitados de Valencia —con una afluencia que crece notablemente en temporada alta (especialmente en primavera y a principios de otoño)—, llegar justo a la apertura te da una posibilidad real de tener la Sala de Contratación casi para ti solo durante unos minutos, algo que cambia por completo la experiencia.
+Las mañanas de los días laborables son tu mejor opción, antes de que lleguen los autobuses turísticos y los grupos de excursiones de cruceros hacia el mediodía. La Lonja abre a las 10:00 y los lunes, domingos y festivos cierra a las 15:00. De martes a sábado cierra a las 19:00 del 15 de marzo al 15 de octubre y a las 18:00 del 16 de octubre al 14 de marzo. Cierra el 1 de enero, el 1 de mayo y el 25 de diciembre, así como las tardes del 24 y el 31 de diciembre. Al tratarse de uno de los monumentos más visitados de Valencia —con una afluencia que crece notablemente en temporada alta (especialmente en primavera y a principios de otoño)—, llegar justo a la apertura te da una posibilidad real de tener la Sala de Contratación casi para ti solo durante unos minutos, algo que cambia por completo la experiencia.
 
 Por las tardes, sobre todo los fines de semana, tendrás que sortear los móviles de otros visitantes y los paraguas de los guías turísticos. La lluvia no es un problema aquí, ya que el recorrido es mayoritariamente interior, lo que lo convierte en una buena opción para los días de mal tiempo.
 
 ## Cómo visitarla como un local
 
-Compra tu entrada online con antelación si está disponible, o comprueba si la Valencia Tourist Card o los abonos combinados de monumentos incluyen el acceso; así evitas la pequeña cola que se forma en la puerta en cuanto llegan los grupos. La entrada suele ser económica y los datáfonos son habituales en la taquilla, aunque siempre es buena idea llevar algo de efectivo como respaldo para otros lugares cercanos más pequeños.
+Compra tu entrada online con antelación si existe esa opción o comprueba si la Valencia Tourist Card o algún abono combinado de monumentos incluye el acceso. Así puedes ahorrarte la cola que se forma en la puerta en cuanto llegan los grupos. La entrada suele ser económica y los datáfonos son habituales en la taquilla, aunque siempre es buena idea llevar algo de efectivo como respaldo para otros lugares cercanos más pequeños.
 
 En monumentos españoles como este no existe la cultura de las propinas, así que no te sientas obligado. El nombre oficial del edificio en valenciano es "Llotja de la Seda", y lo verás escrito así en las señales de las calles y en algunas entradas, así que no te desconciertes si el mapa lo llama de forma ligeramente distinta a como aparece en el cartel de la puerta.
 
-El error que cometen la mayoría de los visitantes primerizos es tratarlo como una foto rápida de cinco minutos de camino al Mercado Central, justo al lado: hacen una foto del patio y de las columnas retorcidas y se van. Tómatelo con calma en su lugar: siéntate un minuto en el banco de piedra del patio de los naranjos, lee los pequeños paneles informativos del Consulado del Mar y levanta la vista hacia las claves de bóveda, talladas con escudos de armas individuales.
+El error que comete la mayoría de quienes visitan la Lonja por primera vez es considerarla una parada de cinco minutos para hacer fotos de camino al Mercado Central, justo al lado. Fotografían el patio y las columnas helicoidales y se van. Tómatelo con calma en su lugar: siéntate un minuto en el banco de piedra del patio de los naranjos, lee los pequeños paneles informativos del Consulado del Mar y levanta la vista hacia las claves de bóveda, talladas con escudos de armas individuales.
 
 Como se trata de un monumento genuinamente popular y muy visitado, y no de un secreto local tranquilo, la clave está en calcular bien el momento de la visita para aprovechar la hora tranquila justo después de la apertura, en lugar de esperar tenerlo para ti solo durante todo el día. Combina la visita de forma natural con el Mercado Central, justo enfrente, al otro lado de la plaza: ve primero a la Lonja y luego prémiate con una horchata fresca o un desayuno de mercado, cuando también las multitudes de fuera se hayan reducido.

@@ -31,11 +31,11 @@ tags:
 quickAnswer: Blaze Bayley Lima is a solo concert by the former Iron Maiden vocalist, and the date on the tickets is Sunday, January 17, 2027, at the Centro de Convenciones Festiva in Lima. Expect an indoor convention-hall show for a dedicated metal crowd. Most visitors stay in Miraflores or Barranco and reach the venue by taxi app.
 faq:
   - q: When and where is the Blaze Bayley concert in Lima?
-    a: The date is Sunday, January 17, 2027, and the venue is the Centro de Convenciones Festiva in Lima. It is an indoor convention hall, not a stadium.
+    a: The date is Sunday, January 17, 2027 at 7pm, and the venue is the Centro de Convenciones Festiva in Lima. It is an indoor convention hall, not a stadium.
   - q: Where are Blaze Bayley Lima tickets sold?
-    a: The promoter's ticket listing carries the definitive prices, zones and times. Concerts in Peru are usually sold through national platforms such as Teleticket and Joinnus, and fans usually carry photo ID matching the name on the ticket.
+    a: Tickets are sold through Ticketmaster Peru. Fans usually carry photo ID matching the name on the ticket.
   - q: Will he sing Iron Maiden songs?
-    a: The setlist is not public. His solo shows have long mixed his own material with songs from his Maiden era, such as "Man on the Edge", "Sign of the Cross" and "The Clansman", and fans come hoping for both.
+    a: The Lima set is dedicated to his Iron Maiden years. Songs from that era include "Man on the Edge", "Sign of the Cross" and "The Clansman".
   - q: How do visitors get to the venue?
     a: Most visitors stay in Miraflores or Barranco and use app taxis such as Uber, Cabify or inDrive. After the show, many walk a few blocks away from the venue and only then request a car, which avoids the worst of the surge pricing.
   - q: What is the weather like in Lima in January?
@@ -47,6 +47,7 @@ eventOrganizer:
   url: https://dragon-productions.com
 eventOffers:
   url: https://www.ticketmaster.pe/event/blaze-bayley
+updatedDate: '2026-12-31'
 ---
 
 Five years. Two studio albums. One of the most argued-about stretches in heavy metal history. Blaze Bayley fronted Iron Maiden between Bruce Dickinson's departure and his return, and the songs from that era have since gained the following they were denied at the time. In Lima, the people who defended them all along fill the room.
@@ -57,7 +58,7 @@ Bayley came up through the Midlands with the band Wolfsbane. In 1994 he took ove
 
 After Maiden he built a solo career, first under the name Blaze and then under his own name. He has toured relentlessly ever since, often in smaller rooms, often in Latin America. His voice sits lower and darker than Dickinson's, and that is exactly why his fans come.
 
-The running order for the Lima set is not something anyone outside the band knows. His solo shows have long mixed his own material with songs from his Maiden years, and audiences arrive hoping for both.
+His solo shows have long mixed his own material with songs from his Maiden years. The Lima set is dedicated to his time in Iron Maiden.
 
 ## January 17, 2027 at Centro de Convenciones Festiva
 
@@ -65,11 +66,11 @@ The Lima date is January 17, 2027, a Sunday. The venue is the Centro de Convenci
 
 That difference matters. Iron Maiden itself fills the Estadio Nacional on its Peruvian tours. A Bayley show is a different scale: a standing floor and a stage, with the crowd close enough to see the singer's face. For a voice built on drama and close-quarters intensity, that suits the material.
 
-Door and stage times appear on the ticket and in the promoter's announcements. A Sunday night show also means a Monday morning for most of the crowd, so the evening tends to end at a sensible hour.
+The advertised start is 7pm. A Sunday night show also means a Monday morning for most of the crowd, so the evening tends to end at a sensible hour.
 
 ## Tickets and where the details live
 
-The promoter's announcements and the ticket listing carry the definitive dates, times and prices. Concerts in Peru are usually sold through national ticketing platforms such as Teleticket and Joinnus. Peruvian promoters also tend to post set times and entry rules on their social media accounts in Spanish.
+Tickets for the Lima concert are sold through Ticketmaster Peru. Children of any age can attend with a responsible adult, and everyone needs a ticket. Peruvian promoters also tend to post set times and entry rules on their social media accounts in Spanish.
 
 Shows at this scale in Lima often sell tickets in tiers, with different zones of the floor priced separately. The tier names appear in Spanish on the ticket page. *General* is the standard floor, and *preferencial* or *VIP* sits closer to the stage. Fans usually carry the photo ID matching the ticket name, since Peruvian venues often ask for it at the door.
 

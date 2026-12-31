@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: barcelona-casa-batllo
-srcHash: '5af4b7eed9a4'
+srcHash: '379b709f2c1d'
 title: 'Casa Batlló: Guía de viaje de Barcelona (4,7★)'
 description: 'Casa Batlló, en el Passeig de Gràcia, en el distrito del Eixample de Barcelona, abre todos los días de 8:30 a 21:30, y las horas más tranquilas para recorrer sus pasillos ondulantes son justo después de la apertura, antes de la avalancha de fin de semana que se acumula desde el mediodía hasta las 20:00. 4,7★ (227.833 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: 'Casa Batlló, en el Passeig de Gràcia, en el distrito del Eixample de Barcelona, abre todos los días de 8:30 a 21:30, y las horas más tranquilas para recorrer sus pasillos ondulantes son justo después de la apertura, antes de la avalancha de fin de semana que se acumula desde el mediodía hasta las 20:00. Reserva una entrada con hora fija en línea con antelación: es uno de los monumentos más visitados de la ciudad, y las colas el mismo día en la puerta son habituales. Reserva entre 1 y 1,5 horas para la visita, más si te detienes en la azotea.'
+quickAnswer: Casa Batlló, en el Passeig de Gràcia, en el distrito del Eixample de Barcelona, abre todos los días de 8:30 a 21:30, y las horas más tranquilas para recorrer sus pasillos ondulantes son justo después de la apertura, antes de la avalancha de fin de semana que se acumula desde el mediodía hasta las 20:00. Reserva una entrada con hora fija en línea con antelación. El horario de entrada general es de 9:00 a 18:15, con entradas aparte para las visitas de primera hora de la mañana y las noches de invierno. Es uno de los monumentos más visitados de la ciudad, y las colas el mismo día en la puerta son habituales. Reserva entre 1 y 1,5 horas para la visita, más si tienes una entrada Silver, Gold o Platinum y quieres quedarte un rato en la azotea.
 faq:
   - q: ¿Cuánto dura una visita a Casa Batlló?
-    a: Calcula entre 1 y 1,5 horas para el recorrido autoguiado por el Piso Noble, el patio de luces, el ático y la azotea, más tiempo si quieres detenerte a hacer fotos en la terraza del tejado.
+    a: Calcula entre 1 y 1,5 horas para el recorrido autoguiado por el Piso Noble, el patio de luces y el ático, y algo más si quieres detenerte a hacer fotos en la terraza del tejado. Las entradas generales Silver, Gold y Platinum incluyen el acceso a la azotea, pero la Blue no.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Ir entre las 9:00 y las 10:00, poco después de la apertura a las 8:30, suele ser lo más tranquilo cualquier día. El tramo de 12:00 a 20:00 los fines de semana es la franja más concurrida y conviene evitarla si es posible.
+    a: Cualquier día de la semana, el momento más tranquilo suele ser entre las 9:00 y las 10:00, justo al comenzar el horario de entrada general. El tramo de 12:00 a 20:00 los fines de semana es la franja más concurrida y conviene evitarla si es posible.
   - q: ¿Cómo llego a Casa Batlló en transporte público?
     a: Toma las líneas de metro L2, L3 o L4 hasta la estación de Passeig de Gràcia, que está a un par de minutos a pie de la entrada, en Passeig de Gràcia, 43, en el distrito del Eixample.
   - q: ¿Debo reservar las entradas con antelación?
-    a: Sí. Es uno de los monumentos más visitados de Barcelona, así que se recomienda encarecidamente reservar en línea una franja horaria con antelación para evitar largas colas en la puerta.
+    a: Sí. Es uno de los monumentos más visitados de Barcelona, así que se recomienda encarecidamente reservar en línea una franja horaria con antelación para evitar largas colas en la puerta. Las visitas Be the First de las 8:30 y las 8:45 solo se pueden reservar en línea.
   - q: ¿Qué más merece la pena visitar cerca?
     a: La Casa Milà (La Pedrera) de Gaudí está a unos siete minutos a pie por el mismo bulevar, lo que facilita combinar ambos emblemas del Modernismo en una sola salida.
 ---
@@ -34,20 +34,20 @@ También se llega fácilmente en un paseo de 10 a 15 minutos desde la Plaça Cat
 
 El recorrido autoguiado (audioguía incluida) te lleva primero por la planta principal —el Piso Noble—, con su rincón de chimenea en forma de champiñón y su techo de escayola ondulado, que gira como el agua al caer por un desagüe; después pasa por el patio de luces interior, con su gradiente de azulejos azules, y sube hasta el desván, todo arcos de ladrillo parabólicos pensados para evocar la caja torácica de una ballena.
 
-El final es la azotea, donde las chimeneas llevan cascos de mosaico y las tejas de la cresta con forma de espina de dragón brillan contra el cielo. En los últimos años la visita ha incorporado paneles de realidad aumentada y proyecciones que animan los motivos inspirados en la naturaleza de Gaudí, así que no solo lees carteles, sino que ves cómo el techo parece ondularse. Calcula entre una hora y una hora y media; los fotógrafos en la azotea y quienes caminan despacio hacen fácil quedarse más tiempo.
+Con una entrada general Silver, Gold o Platinum, el recorrido termina en la azotea, donde las chimeneas llevan cascos de mosaico y las tejas de la cresta con forma de espina de dragón brillan contra el cielo. La entrada Blue no incluye el acceso a la azotea. En los últimos años, la visita ha dado protagonismo a las proyecciones que dan vida a los motivos que Gaudí tomó de la naturaleza, así que no te limitas a leer carteles. Las entradas Gold y Platinum incluyen la experiencia de realidad aumentada, que también está incluida para los niños de 12 años o menos. Calcula entre una hora y una hora y media; los fotógrafos en la azotea y quienes caminan despacio hacen fácil quedarse más tiempo.
 
 ## Cuándo ir
 
-El edificio abre todos los días, así que aquí no hay que planificar en torno a un día de cierre anticipado. Los patrones de afluencia son constantes y predecibles: tanto entre semana como el fin de semana, los momentos más tranquilos son justo a la apertura y por la tarde-noche, mientras que el tramo de mediodía a 20:00 los fines de semana es cuando el vestíbulo y el Piso Noble se congestionan de verdad.
+El edificio abre todos los días, con entrada general desde las 9:00 hasta el último turno de las 18:15. Hasta el 15 de marzo de 2027, la visita independiente A Winter Night ofrece turnos de entrada de 18:30 a 20:15. Los patrones de afluencia son constantes y predecibles: tanto entre semana como el fin de semana, los momentos más tranquilos son justo a la apertura y por la tarde-noche, mientras que el tramo de mediodía a 20:00 los fines de semana es cuando el vestíbulo y el Piso Noble se congestionan de verdad.
 
-Si puedes organizarte para ir una mañana entre semana cerca de la apertura, o volver después de cenar cuando la fachada está iluminada y las multitudes se reducen, tendrás una experiencia notablemente distinta y más tranquila de las mismas salas.
+Si puedes ir una mañana entre semana cerca de la apertura o reservar una visita nocturna de invierno para un turno anterior al último acceso de las 20:15, disfrutarás de las mismas salas de una forma muy distinta y mucho más tranquila.
 
 ## Cómo visitarla como un local
 
-Compra la entrada con hora fija en línea con bastante antelación: esto ya no es una atracción a la que se pueda llegar de forma espontánea, y con más de 200.000 reseñas registradas, está firmemente presente en todos los itinerarios turísticos de la ciudad, no es un rincón poco conocido. Elige tu franja horaria a la apertura o por la tarde-noche en lugar del tramo de mediodía a 20:00 los fines de semana, cuando los grupos turísticos se acumulan en el vestíbulo.
+Compra la entrada con hora fija en línea con bastante antelación. Casa Batlló es una parada popular en los recorridos turísticos de la ciudad, así que no cuentes con conseguir una entrada en la puerta. Elige el turno de entrada general de las 9:00 para evitar la franja de mediodía a 20:00 de los fines de semana, cuando los grupos turísticos se acumulan en el vestíbulo. Para entrar a las 8:30 o a las 8:45, reserva en línea la visita Be the First.
 
 Casi todo el mundo paga con tarjeta o mediante la entrada móvil comprada previamente; apenas hay motivo para llevar efectivo para la entrada.
 
-Evita a los vendedores ambulantes y a quienes ofrecen "saltarse la cola" cerca de la puerta; compra directamente por el canal oficial. Una vez dentro, resiste la tentación de correr directamente a la azotea: el edificio está diseñado como una secuencia, y la transición desde el cálido Piso Noble de madera y piedra hacia el fresco patio de luces azul y hasta los arcos blanquecinos del desván está pensada para sentirse en orden.
+Evita a los vendedores ambulantes y a quienes ofrecen "saltarse la cola" cerca de la puerta y compra directamente por el canal oficial. Si tu entrada incluye el acceso a la azotea, resiste la tentación de ir corriendo allí nada más entrar. El edificio está diseñado como una secuencia, y la transición desde el cálido Piso Noble de madera y piedra hasta el fresco patio de luces azul y los arcos de color blanco hueso del desván está pensada para disfrutarse en ese orden.
 
-Y mira hacia arriba constantemente: los tiradores de las puertas, las curvas de las barandillas y los pestillos de las ventanas están esculpidos para adaptarse a la mano humana, un detalle que la mayoría de los visitantes, con la vista fija en el techo, pasa por alto.
+Acuérdate de mirar también hacia abajo. Los tiradores de las puertas, las curvas de las barandillas y los pestillos de las ventanas están esculpidos para adaptarse a la mano humana, un detalle que la mayoría de los visitantes, con la vista fija en el techo, pasa por alto.

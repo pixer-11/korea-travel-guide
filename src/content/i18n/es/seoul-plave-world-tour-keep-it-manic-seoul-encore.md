@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-plave-world-tour-keep-it-manic-seoul-encore
-srcHash: 'bb9183327a3e'
+srcHash: 'b04e792ee96c'
 title: 'PLAVE World Tour: KEEP IT MANIC (Seoul Encore): fechas, entradas y recinto (Seúl)'
 description: 'Las fechas de PLAVE World Tour: KEEP IT MANIC (Seoul Encore) son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Gocheok Sky Dome, en el distrito seulense de Guro.'
 quickAnswer: 'Las fechas de PLAVE World Tour: KEEP IT MANIC (Seoul Encore) son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Gocheok Sky Dome, en el distrito seulense de Guro. Las entradas y el calendario están publicados en world.nol.com, y la gira corre a cargo de la promotora VLAST. Desde la estación de Guil (Guil Station), en la línea 1 del metro de Seúl, se llega al estadio en un paseo corto.'
@@ -36,7 +36,7 @@ El estadio se encuentra en el barrio de Gocheok-dong, dentro del distrito de Gur
 
 - **Metro:** estación de Guil (Guil Station), línea 1. Tome la salida 2 y siga recto unos 150 metros hasta el estadio.
 - **Alternativa:** la estación de Gaebong (Gaebong Station), también en la línea 1, obliga a caminar más.
-- **Coche:** en noches de concierto apenas hay aparcamiento en los alrededores, por lo que la mayoría del público llega en metro.
+- **Coche:** para estos conciertos, el estadio no ofrece aparcamiento al público general, por lo que la mayoría de los asistentes llega en metro.
 - **Pago:** con la tarjeta T-money se puede viajar tanto en metro como en autobús.
 
 La línea 1 comparte vías con los trenes de Korail, así que al terminar el concierto los andenes de Guil se llenan enseguida. Por eso muchos seguidores prefieren seguir caminando hasta Gaebong o esperar en las tiendas de conveniencia cercanas al estadio a que pase la primera avalancha. Los visitantes extranjeros suelen alojarse en Yeongdeungpo o en Sindorim. Ambas zonas están a pocas paradas de la línea 1 y ofrecen numerosos hoteles y sitios para comer hasta tarde.

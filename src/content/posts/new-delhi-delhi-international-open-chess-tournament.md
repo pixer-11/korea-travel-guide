@@ -29,27 +29,27 @@ tags:
 quickAnswer: The 22nd Delhi International Open Chess Tournament in New Delhi has its dates set for January 21–28, 2027, and the venue is Indira Gandhi Sports Complex at Inder Prastha Estate, near ITO. It is a rated open with Categories A, B and C and a prize fund that puts it among the richest opens on the Indian calendar. For players, getting in means registering with the organisers, not buying a ticket at the door.
 faq:
   - q: What are the dates of the Delhi International Open Chess Tournament 2027?
-    a: The 22nd edition has its dates set for January 21–28, 2027, with all three categories at Indira Gandhi Sports Complex, New Delhi.
+    a: The 22nd edition runs from January 21 to 28, 2027, at Indira Gandhi Sports Complex, New Delhi. Category A runs all eight days, Category B runs from January 21 to 24 and Category C from January 25 to 28.
   - q: Where exactly is the venue and how do I get there?
     a: Indira Gandhi Sports Complex (IG Stadium) is at Inder Prastha Estate near ITO, beside Raj Ghat. Indraprastha station on the Delhi Metro Blue Line is about 1.6 km from the sports complex. ITO on the Violet Line is another option.
   - q: Do I need a ticket?
-    a: It is a playing tournament, not a ticketed show. Players register with the organisers for Category A, B or C, and the fees, rating limits and deadlines are set out in the Delhi Chess Association's tournament regulations.
+    a: It is a playing tournament, not a ticketed show. Players register with the organisers for Category A, B or C. Indian players must have AICF registration for 2026–27, and foreign players need a valid FIDE ID under their country or a licensed FIDE-flag ID.
   - q: What is the prize fund?
     a: The prize fund is shared across Categories A, B and C, and puts this event among the richest opens on the Indian calendar.
   - q: What is there to see nearby?
     a: Raj Ghat is next to the complex. Purana Qila is a short ride south, and Delhi Gate, Daryaganj and Old Delhi lie just to the west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
-## Eight days, three sections, one hall
+## Eight days for Category A, four each for B and C
 
 Picture rows of tables, each with a clock between two silent players. That is the whole spectacle, repeated for eight days. The 2027 edition is the 22nd Delhi International Open Grandmasters Chess Tournament, and its dates are January 21–28, 2027.
 
-The field is split into three rating-based sections:
+The field is split into three rating-based sections. Category A runs all eight days, Category B runs from January 21 to 24 and Category C from January 25 to 28.
 
-- **Category A**: the grandmaster section, where titled players from India and abroad chase norms and the top prizes.
-- **Category B**: the middle band of rated players.
+- **Category A**: the grandmaster section, where titled players from India and abroad chase norms and the top prizes. Entrants must hold a standard rating on January 1, 2027.
+- **Category B**: unrated players and those whose FIDE rating has not exceeded 1899 in the preceding three years.
 - **Category C**: the lower-rated and developing players, often the biggest crowd of juniors.
 
 The combined prize fund puts it among the richest opens on the Indian calendar. The All India Chess Federation is the organiser, and the Delhi Chess Association is the state body behind the event.
@@ -66,7 +66,7 @@ Players coming from abroad usually stay in central areas such as Connaught Place
 
 ## Sitting quietly near the boards
 
-Spectators are guests in a working tournament hall, and they behave that way. Chess etiquette here follows FIDE norms. Phones are switched off near the playing area, because a ringing device can cost a player the game. Whispered analysis happens in corridors, never beside a board.
+Spectators are guests in a working tournament hall, and they behave that way. Chess etiquette here follows FIDE norms. Phones, other electronic items and all types of wristwatch are banned from the tournament hall, even when switched off. Whispered analysis happens in corridors, never beside a board.
 
 - Spectators stand back from the tables and don't lean over a game in progress.
 - Nobody signals or comments on a position, even after a blunder.

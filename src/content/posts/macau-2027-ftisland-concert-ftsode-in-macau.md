@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Broadway Macau
 eventOrganizer:
-  name: Broadway Macau
-  url: https://www.broadwaymacau.com.mo/
+  name: WanXing Entertainment
+  url: https://www.broadwaymacau.com.mo/event/2027-ftisland-concert-ftsode-macau/
 eventPerformer:
   name: FTISLAND
   kind: group

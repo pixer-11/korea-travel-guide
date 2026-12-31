@@ -50,58 +50,51 @@ place:
 tags:
   - seoul
   - Dongdaemun night market
-quickAnswer: >-
-  Dongdaemun Design Plaza (DDP) is Zaha Hadid's neofuturist, riveted-aluminium
-  landmark in Jung District, right above Dongdaemun History & Culture Park
-  Station (Lines 2, 4, and 5, exits 1 and 2). It's a very popular spot, so aim
-  for a weekday morning before 11am if you want the plaza's curves to yourself;
-  give yourself 2-3 hours to loop the exhibitions, Design Market, and LED Rose
-  Garden. Entry to the building and plaza is free, though ticketed exhibitions
-  inside vary and change seasonally.
+quickAnswer: Dongdaemun Design Plaza (DDP) is Zaha Hadid's neofuturist, riveted-aluminium landmark in Jung District, right above Dongdaemun History & Culture Park Station (Lines 2, 4, and 5, exits 1 and 2). It's a very popular spot, so aim for a weekday morning between 10am and 11am if you want the plaza's curves to yourself. Give yourself 2-3 hours to loop the exhibitions, Design Market and sunken plaza. Entry to the building and plaza is free, though ticketed exhibitions inside vary and change seasonally.
 faq:
   - q: Is DDP free to enter?
     a: Yes, the building and outdoor plaza are free to walk through. Only specific rotating exhibitions inside the Art Hall or Museum charge admission, and that price varies by show.
   - q: How do I get to DDP by subway?
-    a: Take Line 2, 4, or 5 to Dongdaemun History & Culture Park Station. Exit 1 puts you near the Art Hall and Design Lab; exit 2 brings you up into the sunken plaza and LED Rose Garden.
+    a: Take Line 2, 4, or 5 to Dongdaemun History & Culture Park Station. Exit 1 puts you near the Art Hall and Design Lab, and exit 2 brings you up into the sunken plaza.
   - q: How long should I plan to spend there?
-    a: Budget 2-3 hours for a full loop of the plaza, Design Market, and one exhibition. Add extra time if you plan to return after dark for the lit-up Rose Garden.
+    a: Budget 2-3 hours for a full loop of the plaza, Design Market, and one exhibition. Add extra time if you plan to return after dark for the lit-up façade.
   - q: When is DDP least crowded?
-    a: Weekday mornings are calmest. It's a very popular site overall, so weekend afternoons and the after-dark hours around the lighting displays draw the biggest crowds.
+    a: Weekday mornings from 10am are calmest. General opening hours are from 10am to 8pm, varying by space, with closures on 1 January, Lunar New Year's Day and Chuseok. It's a very popular site overall, so weekend afternoons and the after-dark hours around the lighting displays draw the biggest crowds.
   - q: What else is nearby?
-    a: Dongdaemun Market's wholesale fabric and clothing alleys are a short walk away, and the Cheonggyecheon stream walking path starts just north of the plaza.
+    a: Dongdaemun Market's wholesale fabric and clothing alleys are a short walk away, and you can join the Cheonggyecheon stream walking path just north of the plaza.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
 You come around the corner from the old Dongdaemun clothing wholesale blocks (low awnings, mannequins stacked three deep, the smell of tteokbokki carts), and then the street just opens up into this silver, windowless hull the size of a city block. There are no straight lines. No right angles. Zaha Hadid designed DDP to look like it was poured rather than built, and up close you notice the skin is actually 45,000 individual aluminum panels, each one a slightly different shape, riveted together like scales.
 
-It opened in 2014 on the site of the old Dongdaemun Stadium, and it still reads as something from twenty years in the future dropped into one of Seoul's oldest commercial districts, that contrast is the whole point of visiting.
+It opened in 2014 on the site of the old Dongdaemun Stadium, and it still reads as something from twenty years in the future dropped into one of Seoul's oldest commercial districts. That contrast is the whole point of visiting.
 
 ## Getting there
 
-The plaza sits directly over Dongdaemun History & Culture Park Station, served by subway Lines 2, 4, and 5. Take exit 1 for the Art Hall and Design Lab side, or exit 2 to come up right into the sunken plaza and LED Rose Garden. If you're coming from Myeongdong or Hongdae, it's a straightforward one-line ride with no transfer needed.
+The plaza sits directly over Dongdaemun History & Culture Park Station, served by subway Lines 2, 4, and 5. Take exit 1 for the Art Hall and Design Lab side, or exit 2 to come up right into the sunken plaza. If you're coming from Myeongdong or Hongdae, it's a straightforward one-line ride with no transfer needed.
 
-The building is at 281 Eulji-ro, Jung District, and it's easy to fold into a day that also covers Dongdaemun Market's fabric alleys and the Cheonggyecheon stream, which starts its walking path just a few minutes north.
+The building is at 281 Eulji-ro, Jung District, and it's easy to fold into a day that also covers Dongdaemun Market's fabric alleys and the Cheonggyecheon stream, whose walking path you can join just a few minutes north.
 
 ## What to see and do
 
-Start outside: the sunken plaza with its curved concrete amphitheater steps, and beside it the LED Rose Garden, a field of illuminated dome "roses" that turn the walkway into a light installation after dark. Inside, the building splits into five zones (Art Hall, Museum, Design Lab, Design Market, and the Dongdaemun History & Culture Park) connected by ramps and walkways that curve so gently you lose your sense of the floor plan almost immediately; that disorientation is deliberate, part of what Hadid called the building's "continuous flow."
+Start outside in the sunken plaza with its curved concrete amphitheatre steps. The permanent LED Rose Garden beside it closed on 30 April 2019. Inside, the building splits into five zones (Art Hall, Museum, Design Lab, Design Market, and the Dongdaemun History & Culture Park) connected by ramps and walkways that curve so gently you lose your sense of the floor plan almost immediately; that disorientation is deliberate, part of what Hadid called the building's "continuous flow."
 
 The Design Market on the underground level is the most approachable stop for casual visitors: rows of small Korean design studios selling ceramics, jewelry, stationery, and homeware you won't find in department stores. Exhibitions in the Art Hall and Museum rotate frequently, anything from fashion retrospectives to digital art shows, and typically carry their own separate ticket, so check what's showing before you go if there's something specific you want to see.
 
 ## When to go
 
-DDP is a very popular attraction, and weekend afternoons draw real crowds, especially around the plaza steps and Rose Garden when there's a market or pop-up event running. If you want the architecture without the foot traffic, go on a weekday morning. The plaza is genuinely different with soft raking light on the aluminum panels and almost no one on the steps.
+DDP is a very popular attraction, and weekend afternoons draw real crowds, especially around the plaza steps when there's a market or pop-up event running. General hours are from 10am to 8pm, varying by space, with closures on 1 January, Lunar New Year's Day and Chuseok. If you want the architecture without the foot traffic, go on a weekday morning. The plaza is genuinely different with soft raking light on the aluminum panels and almost no one on the steps.
 
-Evenings are worth a separate visit: the Rose Garden lighting and the building's own facade lighting turn on after sunset, and that's when the site is most photographed, so expect more people again around dusk. Spring and autumn are the most comfortable seasons to linger outside; midsummer visits are better spent mostly indoors given Seoul's humidity.
+Evenings are worth a separate visit. The building's façade lighting comes on after sunset, and that's when the site is most photographed, so expect more people again around dusk. Spring and autumn are the most comfortable seasons to linger outside; midsummer visits are better spent mostly indoors given Seoul's humidity.
 
 ## How to visit like a local
 
-Treat DDP as two separate visits rather than one long slog: a quick daytime pass to see the building and market, then come back after dark for the lit-up plaza, locals doing an evening walk along Cheonggyecheon often swing by DDP afterward rather than making it the single destination. Entry to the plaza and building is free; only specific ticketed exhibitions inside require payment, and those are usually bought at the door or via the venue's own site rather than pre-booked far in advance.
+Treat DDP as two separate visits. Make a quick daytime pass to see the building and market, then come back after dark for the lit-up plaza. Locals taking an evening walk along Cheonggyecheon often swing by DDP afterwards. Entry to the plaza and building is free. Only specific exhibitions inside require payment, and tickets are usually bought at the door or via the venue's own site.
 
-Payment everywhere on-site, from market stalls to the cafés, is overwhelmingly by card or mobile pay (Naver Pay, Kakao Pay), cash is rarely necessary. The mistake most first-time visitors make is treating DDP as a five-minute photo stop on the way to Dongdaemun Market; the building rewards a proper loop, including going underground to the Design Market and Design Lab, which most tour groups skip entirely.
+Payment everywhere on-site, from market stalls to the cafés, is overwhelmingly by card or mobile pay (Naver Pay, Kakao Pay). Cash is rarely necessary. The mistake most first-time visitors make is treating DDP as a five-minute photo stop on the way to Dongdaemun Market; the building rewards a proper loop, including going underground to the Design Market and Design Lab, which most tour groups skip entirely.
 
 If you want a quieter frame for photos, shoot from the sunken plaza looking up rather than from street level, where passing traffic on Eulji-ro crowds the edge of the shot.

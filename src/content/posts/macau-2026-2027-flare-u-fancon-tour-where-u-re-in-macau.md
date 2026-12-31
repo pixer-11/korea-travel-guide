@@ -11,12 +11,11 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: The Londoner Theatre
 eventOrganizer:
-  name: The Londoner Macao
-  url: https://www.londonermacao.com/macau-events-shows.html
+  name: WanXing Entertainment
 eventOffers:
-  url: https://www.londonermacao.com/macau-events-shows.html
+  url: https://www.cotaiticketing.com/shows/flareu2027.html
 eventPerformer:
-  name: U'RE
+  name: FLARE U
   kind: group
 eventFactsAsked: true
 tags:

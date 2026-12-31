@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-dat-thep-city-trail
-srcHash: 'b3c5ef99a996'
+srcHash: '9edbe6b8335e'
 title: 'Dat Thep City Trail: fechas, inscripciones y sede (Ciudad Ho Chi Minh)'
 description: La Dat Thep City Trail 2027 es una carrera por senderos que va de la ciudad al bosque en Củ Chi (Ciudad Ho Chi Minh). Las fechas son el 23 y el 24 de enero de 2027, con distancias de 7K, 10K, 21K y 42K.
 quickAnswer: 'La Dat Thep City Trail 2027 es una carrera por senderos que lleva a los corredores de la ciudad al bosque en Củ Chi, dentro de Ciudad Ho Chi Minh. Las fechas son el 23 y el 24 de enero de 2027, y hay cuatro distancias: 7K, 10K, 21K y 42K. El centro de la prueba es el Trung tâm cung ứng dịch vụ công xã Tân An Hội, en la zona de los túneles de Củ Chi. En su web oficial, la organización publica los enlaces de inscripción y de compra de dorsales.'
@@ -25,11 +25,11 @@ El nombre de la carrera se remonta directamente a los años de la guerra. Củ C
 Las fechas son el 23 y el 24 de enero de 2027. El recorrido lleva a los corredores de la ciudad al bosque: abandona las calles asfaltadas de la comuna y continúa por los caminos de tierra y las arboledas que se extienden más allá. El programa consta de cuatro distancias:
 
 - **7K**: la puerta de entrada para quienes corren por senderos por primera vez
-- **10K**: una carrera corta por terrenos variados
-- **21K**: la media maratón por senderos
-- **42K**: la distancia de maratón completa y el recorrido más largo
+- **10K**: una carrera corta por terrenos variados en la que los niños de 7 a 13 años deben correr acompañados de un tutor
+- **21K**: la media maratón por senderos, para corredores de 18 años en adelante
+- **42K**: la distancia de maratón completa y el recorrido más largo, para corredores de 18 años en adelante
 
-En su web oficial, la organización publica cómo se reparten las distancias entre los dos días, las horas de salida y los enlaces de inscripción.
+En su web oficial, la organización publica cómo se reparten las distancias entre los dos días, las horas de salida y los enlaces de inscripción. La fecha límite de inscripción ordinaria es el 10 de enero de 2027.
 
 ## La sede: Tân An Hội, en Củ Chi
 

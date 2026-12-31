@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: istanbul-gulhane-park
-srcHash: '1d5c96a1d299'
+srcHash: '1bc07a47f1a7'
 title: 'Parque Gülhane: Guía de Viaje de Estambul (4,7★)'
-description: 'El parque Gülhane, en el distrito de Fatih de Estambul, justo al otro lado de las murallas exteriores del Palacio de Topkapı, está abierto las 24 horas y su entrada es gratuita, lo que lo convierte en un complemento fácil antes o después de visitar el palacio. 4,7★ (70.185 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El parque Gülhane, en el distrito de Fatih de Estambul, justo al otro lado de las murallas exteriores del Palacio de Topkapı, está abierto las 24 horas y su entrada es gratuita, lo que lo convierte en un complemento fácil antes o después de visitar el palacio. Las mañanas de fin de semana entre las 7 y las 9 son el momento más tranquilo; en cambio, de mediodía a las 20:00 los fines de semana se llena rápido, sobre todo cerca de los parterres de tulipanes y del jardín de té con vistas al Bósforo. Basta con 45 minutos para recorrerlo, o algo más de una hora si además quiere sentarse junto a la fuente y visitar el Museo de Historia de la Ciencia y la Tecnología en el Islam.
+description: 'El parque Gülhane, en el distrito de Fatih de Estambul, justo al otro lado de las murallas exteriores del Palacio de Topkapı, abre de 6:00 a 22:00 y la entrada es gratuita, por lo que resulta fácil acercarse antes o después de visitar el palacio. 4,7★ (70.185 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El parque Gülhane, en el distrito de Fatih de Estambul, justo al otro lado de las murallas exteriores del Palacio de Topkapı, abre de 6:00 a 22:00 y la entrada es gratuita, por lo que resulta fácil acercarse antes o después de visitar el palacio. El momento más tranquilo es entre las 7 y las 9 de la mañana los fines de semana. De mediodía a las 20:00 los fines de semana, el parque se llena rápido, sobre todo cerca de los parterres de tulipanes y del jardín de té con vistas al Cuerno de Oro. Basta con 45 minutos para recorrerlo, o algo más de una hora si además quiere sentarse junto a la fuente y visitar el Museo de Historia de la Ciencia y la Tecnología en el Islam.
 faq:
   - q: ¿Es gratuita la entrada al parque Gülhane?
-    a: Sí, el parque en sí no cobra entrada y permanece abierto las 24 horas del día. El Museo de Historia de la Ciencia y la Tecnología en el Islam, ubicado dentro del parque, tiene su propio horario y entrada independientes, así que conviene confirmarlos antes de la visita.
+    a: Sí, el parque en sí es de entrada gratuita y abre todos los días de 6:00 a 22:00. El Museo de Historia de la Ciencia y la Tecnología en el Islam, ubicado dentro del parque, tiene su propio horario y entrada independientes, así que conviene confirmarlos antes de la visita.
   - q: ¿Cuándo hay menos gente en el parque Gülhane?
     a: Las mañanas de fin de semana entre las 7 y las 9 son el tramo más tranquilo. Conviene evitar el horario de mediodía a las 20:00 los fines de semana, cuando el parque está más concurrido, sobre todo alrededor de los parterres de tulipanes y del jardín de té.
   - q: ¿Cómo se llega al parque Gülhane?
@@ -65,7 +65,7 @@ Gülhane es un parque muy frecuentado, no un rincón escondido, y los fines de s
 
 Si piensa hacer un picnic sobre el césped, traiga sus propios snacks, ya que dentro del parque las opciones se limitan a algunos puestos de té y simit, sin vendedores de comida completa. Los locales lo tratan como un parque de paso hacia el agua, no como un sitio para pasar el día tumbados, así que es normal ver a la gente caminar de forma constante en lugar de instalarse durante horas.
 
-- No espere taquillas ni puertas de acceso: el parque es gratuito y permanece abierto las 24 horas
+- El parque abre todos los días de 6:00 a 22:00 y por el sur se accede a través de una gran puerta del palacio
 - Combínelo con una visita temprana al Palacio de Topkapı, ya que ambos comparten una zona de entrada junto a las mismas murallas
 - Lleve cambio o una tarjeta de transporte a mano para el tranvía si sale hacia Sirkeci
 - Evite llegar justo después de que atraque un crucero cerca, momento en que los senderos junto a la entrada principal se congestionan rápidamente

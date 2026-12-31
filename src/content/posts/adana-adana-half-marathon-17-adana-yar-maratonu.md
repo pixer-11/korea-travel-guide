@@ -9,8 +9,8 @@ eventStartDate: '2027-01-10'
 eventEndDate: '2027-01-10'
 eventRecurring: true
 eventOrganizer:
-  name: PassTiming
-  url: https://www.passtiming.org
+  name: Adana Metropolitan Municipality
+  url: https://adanakurtulusmaratonu.adana.bel.tr/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Adana_Half_Marathon_-_Post-marathon_Zumba.png
@@ -40,7 +40,7 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
 eventOffers:
-  url: https://kosu.taf.org.tr/yarisma_detay.php?slug=adana-yari-maratonu-10k&id=194
+  url: https://www.hermesentry.com/en/r/17uluslararasi-adana-kurtulus-yari-maratonu/
 updatedDate: '2026-12-31'
 ---
 ## A winter race in a summer city

@@ -26,10 +26,10 @@ gallery: []
 tags:
   - frankfurt
   - event
-quickAnswer: 1VERSE 2nd World Tour Europe - Frankfurt is on January 22, 2027, at ZOOM Frankfurt, a club at Carl-Benz-Straße 21, near the Dieselstraße tram stop. Tickets are sold through the tour organiser's official channels. The Frankfurt date is a Friday in mid-winter and part of the tour's German leg, so fans usually come by tram and plan their evening around the cloakroom and the cold.
+quickAnswer: 1VERSE 2nd World Tour Europe - Frankfurt is on January 22, 2027, at ZOOM Frankfurt, a club at Carl-Benz-Straße 21, near the Dieselstraße tram stop. Tickets are bought and held in the Moiio app. The Frankfurt date is a Friday in mid-winter and part of the tour's German leg, so fans usually come by tram and plan their evening around the cloakroom and the cold.
 faq:
   - q: When and where is the 1VERSE Frankfurt concert?
-    a: The date is Friday, January 22, 2027, and the venue is ZOOM Frankfurt, a club at Carl-Benz-Straße 21, 60386 Frankfurt am Main.
+    a: The date is Friday, January 22, 2027, and the venue is ZOOM Frankfurt, a club at Carl-Benz-Straße 21, 60386 Frankfurt am Main. General admission doors are at 6:20pm and the concert is from 7pm to 9pm.
   - q: What is the nearest station to ZOOM Frankfurt?
     a: For ZOOM, take tram 11 or 12 to Dieselstraße or bus 41 to Carl-Benz-Straße Nord.
   - q: How do I get from Frankfurt Airport to the venue?
@@ -42,7 +42,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.moiio.co/event/cmwvvk3g300092un1o3qr3z28
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One Friday night on Carl-Benz-Straße
@@ -60,21 +60,21 @@ ZOOM is at Carl-Benz-Straße 21, with tram and bus stops nearby.
 - **Frankfurt Hauptbahnhof**: take tram 11 to Dieselstraße and walk to ZOOM from there.
 - **Frankfurt Airport**: take the S8 or S9 to Hauptbahnhof, then tram 11 to Dieselstraße.
 
-Fares follow the RMV system. Tickets come from the red machines on the platforms or the RMVgo app, and you validate nothing: a ticket bought is a ticket valid. ZOOM has no car park of its own, so check the signs if you park on the streets nearby.
+Fares follow the RMV system. Tickets come from the red machines on the platforms or the RMVgo app and need no further validation. ZOOM has no car park of its own, so check the signs if you park on the streets nearby.
 
 ## Inside a club-sized room
 
-ZOOM is a club, not an arena. That shapes the whole night. Shows at venues this size are generally standing on the floor, so the people who reach the barrier are the ones who joined the line first.
+ZOOM is a club, not an arena. That shapes the whole night. Shows at venues this size are generally standing on the floor. Latecomers cannot join the fan events.
 
 It also means the stage is close. There are no giant screens doing the work and no upper tier miles from the action. Fans travelling from cities without a tour date often choose a club stop like Frankfurt for exactly that reason.
 
-Doors, set times and the entry rules for bags and light sticks are set by the venue and organiser for each show. Germany's clubs tend to be strict about large bags, and small crossbody bags get through the door faster than backpacks.
+General admission doors are at 6:20pm and the concert is from 7pm to 9pm. ZOOM does not allow light sticks. Germany's clubs tend to be strict about large bags, and small crossbody bags get through the door faster than backpacks.
 
 ## Garderobe, Pfand and the line outside
 
 A few German habits decide how smoothly your night goes.
 
-**The queue.** Fans of K-pop tours commonly start lining up hours before doors, and in late January that means standing on a cold street. Regulars bring a thermos, a foam sitting pad and layers they can peel off later. Friends usually take turns holding a place while the others warm up.
+**The queue.** Fans of K-pop tours commonly start lining up hours before doors, and in late January that means standing on a cold street. Regulars bring a foam sitting pad and layers they can peel off later. Insulated drink containers are not allowed in. Friends usually take turns holding a place while the others warm up.
 
 **The Garderobe.** German venues almost always run a staffed cloakroom, and it usually charges a fee per item. A winter coat on a packed standing floor is miserable, so most people check theirs. At the end of the night the cloakroom line can take a while, and people who leave a few songs into the encore often get out first.
 
@@ -91,7 +91,7 @@ Fans with a whole day in Frankfurt rarely spend it near the venue. You can walk 
 - **Main riverfront**: cross the Eiserner Steg footbridge for the classic skyline view, with the bank towers lined up behind the old town.
 - **Alt-Sachsenhausen**: across the river, the apple-wine taverns pour Apfelwein from grey stoneware jugs called Bembel into ribbed glasses known as Geripptes. It's a solid pre-show dinner if you'd rather sit than queue.
 
-Mid-January is past the Christmas market season, so the squares are quieter and the days are short. Darkness falls in the late afternoon, so you can see the towers light up on a walk along the riverfront.
+By late January the Christmas market season is over, so the squares are quieter and the days are short. Darkness falls in the late afternoon, so you can see the towers light up on a walk along the riverfront.
 
 ## Where fans base themselves
 
@@ -101,6 +101,6 @@ If you stay near the Zeil in the **Innenstadt**, plan to take public transport o
 
 ## Tickets and the official word
 
-Tickets for the Frankfurt show are sold through the tour organiser's official channels. Ticket tiers, doors and age rules for ZOOM are set by the organiser and venue for this date. For a club-sized room that's where fans look first, because there's no second release of seats to fall back on.
+Tickets for the Frankfurt show are bought and held in the Moiio app. Children under 8 cannot enter ZOOM, guests aged 8 to 15 need a parent, guardian or authorised adult, and everyone needs original photo ID.
 
 Resale outside official channels is where touring fans most often lose money in Germany. Personalised tickets and ID checks at the door are common at K-pop shows. A ticket bought from a stranger can end up as a useless screenshot.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lima-blaze-bayley-lima
-srcHash: 'fb9b0576958e'
+srcHash: 'a3c016b0e494'
 title: 'Blaze Bayley Lima: fechas, entradas y recinto (Lima)'
 description: Blaze Bayley Lima es un concierto en solitario del antiguo vocalista de Iron Maiden. Según las entradas, la fecha es el domingo 17 de enero de 2027, en el Centro de Convenciones Festiva de Lima.
 quickAnswer: Blaze Bayley Lima es un concierto en solitario del antiguo vocalista de Iron Maiden. Según las entradas, la fecha es el domingo 17 de enero de 2027, en el Centro de Convenciones Festiva de Lima. Se trata de un espectáculo bajo techo, en una sala de convenciones y ante un público metalero muy fiel. La mayoría de los visitantes se aloja en Miraflores o Barranco y llega al recinto en taxi por aplicación.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Blaze Bayley en Lima?
-    a: La fecha es el domingo 17 de enero de 2027 y el recinto, el Centro de Convenciones Festiva de Lima. No es un estadio, sino una sala de convenciones cubierta.
+    a: La fecha es el domingo 17 de enero de 2027 a las 19:00 y el recinto, el Centro de Convenciones Festiva de Lima. No es un estadio, sino una sala de convenciones cubierta.
   - q: ¿Dónde se venden las entradas de Blaze Bayley Lima?
-    a: Los precios, las zonas y los horarios definitivos figuran en la ficha de venta del promotor. En el Perú, las entradas para conciertos suelen venderse en plataformas nacionales como Teleticket y Joinnus, y los asistentes acostumbran llevar un documento de identidad con fotografía a nombre del titular de la entrada.
+    a: Las entradas se venden a través de Ticketmaster Perú. Los asistentes acostumbran llevar un documento de identidad con fotografía a nombre del titular de la entrada.
   - q: ¿Cantará temas de Iron Maiden?
-    a: El repertorio no se ha hecho público. Desde hace años, sus conciertos en solitario combinan material propio con canciones de su etapa en Maiden, como «Man on the Edge», «Sign of the Cross» o «The Clansman», y el público acude con la esperanza de escuchar ambas cosas.
+    a: El repertorio de Lima está dedicado a su etapa en Iron Maiden. Entre las canciones de aquella época figuran «Man on the Edge», «Sign of the Cross» y «The Clansman».
   - q: ¿Cómo llegan los visitantes al recinto?
     a: La mayoría se aloja en Miraflores o Barranco y se desplaza en taxis por aplicación como Uber, Cabify o inDrive. Al terminar el concierto, muchos se alejan unas cuadras del recinto antes de pedir el auto, y así se libran de las tarifas más infladas.
   - q: ¿Qué tiempo hace en Lima en enero?
@@ -26,7 +26,7 @@ Bayley se curtió en la escena de las Midlands inglesas con la banda Wolfsbane. 
 
 Tras dejar Maiden emprendió una carrera en solitario, primero con el nombre de Blaze y después con el suyo propio. Desde entonces no ha dejado de girar, a menudo por salas pequeñas y con frecuencia por América Latina. Su registro es más grave y oscuro que el de Dickinson, y precisamente por eso acuden sus seguidores.
 
-Nadie ajeno a la banda conoce el orden de las canciones del concierto de Lima. Desde hace años, sus actuaciones en solitario combinan material propio con temas de su etapa en Maiden, y el público llega con la esperanza de escuchar ambas cosas.
+Desde hace años, sus actuaciones en solitario combinan material propio con temas de su etapa en Maiden. El repertorio de Lima está dedicado a su paso por Iron Maiden.
 
 ## 17 de enero de 2027 en el Centro de Convenciones Festiva
 
@@ -34,11 +34,11 @@ La cita en Lima es el domingo 17 de enero de 2027. El recinto es el Centro de Co
 
 La diferencia no es menor. En sus giras por el Perú, Iron Maiden llena el Estadio Nacional. Un concierto de Bayley tiene otra escala: una pista de pie frente al escenario y un público lo bastante cerca como para ver el rostro del cantante. A una voz que vive del dramatismo y de la intensidad a corta distancia, ese formato le sienta bien.
 
-Los horarios de apertura de puertas y de salida al escenario figuran en la entrada y en los anuncios del promotor. Además, un concierto en domingo por la noche supone para casi todo el público madrugar el lunes, así que la velada suele terminar a una hora razonable.
+Hora de inicio anunciada: 19:00. Además, un concierto en domingo por la noche supone para casi todo el público madrugar el lunes, así que la velada suele terminar a una hora razonable.
 
 ## Entradas y dónde está la información
 
-Las fechas, los horarios y los precios definitivos figuran en los anuncios del promotor y en la ficha de venta. En el Perú, las entradas para conciertos suelen venderse en plataformas nacionales como Teleticket y Joinnus. Los promotores peruanos también acostumbran publicar en sus redes sociales, en español, los horarios de las actuaciones y las normas de acceso.
+Las entradas para el concierto de Lima se venden a través de Ticketmaster Perú. Los niños de cualquier edad pueden asistir acompañados de un adulto responsable y todos los asistentes necesitan entrada. Los promotores peruanos también acostumbran publicar en sus redes sociales, en español, los horarios de las actuaciones y las normas de acceso.
 
 En Lima, los conciertos de este tamaño suelen vender las entradas por categorías, con precios distintos para cada zona de la pista. Los nombres de las categorías aparecen en español en la página de venta: *General* corresponde a la pista estándar, mientras que *preferencial* o *VIP* quedan más cerca del escenario. Como los recintos peruanos piden a menudo el documento de identidad en la puerta, los asistentes suelen llevar uno con fotografía a nombre del titular de la entrada.
 

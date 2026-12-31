@@ -76,7 +76,7 @@ faq:
   - q: What is the best time of day to visit Mirador de San Nicolás?
     a: For a quiet visit, go between 7am and 10am, the quietest window in the forecast on both weekdays and weekends. For the famous view, sunset is spectacular but also the busiest stretch of the day. Arrive 45–60 minutes early to get a spot.
   - q: How do I get to the Mirador de San Nicolás?
-    a: It's a 20–25 minute uphill walk from Plaza Nueva through the Albaicín via Carrera del Darro and Cuesta del Chapiz. Alternatively, take the C1 minibus from Plaza Nueva, which is built for the neighborhood's narrow streets and stops a short walk from the square.
+    a: It's a 20–25 minute uphill walk from Plaza Nueva through the Albaicín via Carrera del Darro and Cuesta del Chapiz. Alternatively, take the C31 minibus from Plaza Nueva, which is built for the neighborhood's narrow streets and stops a short walk from the square.
   - q: Is there an entrance fee?
     a: No, it's a public square, open 24 hours every day, with no ticket or booking required.
   - q: How long should I spend there?
@@ -85,7 +85,7 @@ faq:
     a: It's genuinely one of Granada's most popular spots, so expect company, especially from noon to 11pm on weekends. Going in the early morning is your best bet for a calmer visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-31'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/488164379_-qjOvNLUV9PvvBSDrH7PjuWd4QNPGW8rFi3aj6PadtI.jpg
@@ -106,11 +106,11 @@ This is the view that ends up on every Granada postcard and Instagram feed, and 
 
 The Mirador sits at the top of the Albaicín, Granada's old Moorish quarter, a UNESCO World Heritage neighborhood of steep cobbled streets across the river from the Alhambra. Walking up from Plaza Nueva in the city center takes 20–25 minutes via Carrera del Darro and then the winding Cuesta del Chapiz/Camino del Sacromonte turnoff. It's a genuine climb, uneven cobblestones and all.
 
-If you'd rather not walk uphill, the C1 minibus (Granada's small red city buses built for these narrow streets) runs from Plaza Nueva up into the Albaicín and stops within a few minutes' walk of the square. Taxis can also get close, dropping you a short walk away since much of the immediate area is pedestrian.
+If you'd rather not walk uphill, the C31 minibus (one of Granada's small red city buses built for these narrow streets) runs from Plaza Nueva up into the Albaicín and stops within a few minutes' walk of the square. Taxis can also get close, dropping you a short walk away since much of the immediate area is pedestrian.
 
 ## What to see and do
 
-Beyond the view itself, the square is anchored by the Iglesia de San Nicolás, a modest whitewashed church whose forecourt is really the viewing platform everyone gathers on. Take a few minutes to walk the surrounding streets too, the Albaicín's Aljibe cisterns, tiled patios glimpsed through half-open doors, and small artisan shops selling ceramics and leather. Just below the mirador, the Carmen de los Mártires and the Paseo de los Tristes along the Darro make for a scenic approach or descent.
+Beyond the view itself, the square is anchored by the Iglesia de San Nicolás, a modest whitewashed church whose forecourt is really the viewing platform everyone gathers on. Take a few minutes to walk the surrounding streets too, the Albaicín's Aljibe cisterns, tiled patios glimpsed through half-open doors, and small artisan shops selling ceramics and leather. Below the mirador, the Paseo de los Tristes along the Darro makes for a scenic approach or descent. The gardens of the Carmen de los Mártires are across the valley, on the Alhambra hill.
 
 Many visitors combine the mirador with an evening at one of the tetería (Moroccan-style tea house) streets nearby, like Calle Calderería Nueva, for mint tea and pastries after watching the light change over the Alhambra.
 

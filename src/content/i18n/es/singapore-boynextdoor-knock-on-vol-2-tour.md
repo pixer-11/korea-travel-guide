@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: singapore-boynextdoor-knock-on-vol-2-tour
-srcHash: '0aa5623bac2e'
+srcHash: 'f244e8d62c3f'
 title: 'Gira ''Knock On Vol.2'' de BoyNextDoor en Singapur: fecha, entradas y recinto'
 description: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang.
 quickAnswer: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang. El pabellón forma parte del complejo The Kallang, antes Singapore Sports Hub, y queda a un breve paseo cubierto de la estación Stadium, en la línea Circle del MRT, por lo que la mayoría del público llega y se marcha en tren.
 faq:
   - q: ¿Cuándo y dónde actúa BoyNextDoor en Singapur?
-    a: Dentro de la gira 'Knock On Vol.2', BoyNextDoor actúa el sábado 23 de enero de 2027 en el Singapore Indoor Stadium, en el barrio de Kallang.
+    a: El concierto de BoyNextDoor en Singapur, parte de la gira 'Knock On Vol.2', es el sábado 23 de enero de 2027 en el Singapore Indoor Stadium, en el barrio de Kallang. La apertura de puertas es a las 15:30 y el concierto, a las 17:00.
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
     a: La más próxima es Stadium (CC6), en la línea Circle, desde donde se llega con un paseo corto y casi todo a cubierto. Para llegar a Kallang (EW10), en la línea East-West, hay que caminar algo más y cruzar Nicoll Highway, pero la estación suele estar menos concurrida al terminar el concierto.
   - q: ¿Dónde se consiguen las entradas y los horarios?
-    a: De la venta de entradas, los planos de asientos, los horarios y las normas de acceso se encargan el promotor oficial de la gira y su plataforma de venta asociada. Los canales oficiales de BoyNextDoor remiten a ambos.
+    a: De la venta de entradas, los planos de asientos, los horarios y las normas de acceso se encargan el promotor oficial de la gira y su plataforma de venta asociada. Los canales oficiales de BoyNextDoor remiten a ambos. Los menores de seis años no pueden entrar.
   - q: ¿Qué tiempo hace en Singapur en enero?
     a: Es la temporada del monzón del noreste, con calor, mucha humedad y chaparrones intensos frecuentes. Para las colas de productos oficiales al aire libre, el público suele llevar un paraguas plegable. El pabellón, en cambio, cuenta con aire acondicionado.
   - q: ¿Dónde se puede comer cerca del recinto?
@@ -26,7 +26,7 @@ La cita consiste en un único concierto en sábado, y eso condiciona todo lo que
 
 BoyNextDoor es un grupo de seis integrantes que debutó en 2023 bajo KOZ Entertainment, sello de HYBE. Lo forman Sungho, Riwoo, Jaehyun, Taesan, Leehan y Woonhak. Su sonido es luminoso y cercano, con canciones que parecen mensajes escritos a un amigo más que himnos para estadios. El «Vol.2» del nombre indica que esta gira continúa una etapa anterior de Knock On.
 
-La ciudad, el recinto y la fecha del concierto están confirmados.
+La apertura de puertas es a las 15:30 y el concierto, a las 17:00.
 
 ## Dentro del Indoor Stadium
 
@@ -55,7 +55,8 @@ La comunidad de fans de BoyNextDoor se llama ONEDOOR, y la noche del concierto l
 - **Regalos:** antes de que se abran las puertas, en la explanada es habitual que los fans intercambien o repartan pequeñas fotocartas y pegatinas. Es algo informal y cordial, y suele ocurrir cerca de los accesos.
 - **Colas:** en los conciertos de K-pop de este recinto, las filas para comprar productos oficiales suelen formarse horas antes de la apertura de puertas. Quien solo quiere la barra de luz suele ponerse a la cola a primera hora del día.
 - **Pago:** Singapur funciona casi por completo sin efectivo. En los alrededores de The Kallang se aceptan tarjetas y monederos móviles prácticamente en todas partes.
-- **Cámaras:** en los conciertos de K-pop suele prohibirse la entrada de cámaras profesionales con objetivos intercambiables. Las normas sobre grabar con el móvil dependen de cada promotor y figuran en las condiciones de la entrada.
+- **Bolsos:** se prohíben los bolsos de más de 35 × 20 × 30 cm.
+- **Cámaras:** se prohíben las cámaras profesionales, incluidas las digitales, de vídeo, Polaroid y de película, así como las GoPro y las tabletas. Las normas sobre grabar con el móvil dependen de cada promotor y figuran en las condiciones de la entrada.
 
 El público singapurense es ordenado. En la pista está mal visto empujar hacia la valla, y el personal controla las colas con firmeza por sectores.
 

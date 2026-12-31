@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: granada-mirador-de-san-nicolas
-srcHash: 'aea4cc6344e3'
+srcHash: '194ee22f6724'
 title: 'Mirador de San Nicolás: Guía de viaje de Granada'
 description: 'El Mirador de San Nicolás es la plaza del Albaicín con la clásica vista de postal de Granada: las murallas de la Alhambra recortadas contra Sierra Nevada.'
 quickAnswer: 'El Mirador de San Nicolás es la plaza del Albaicín con la clásica vista de postal de Granada: las murallas de la Alhambra recortadas contra Sierra Nevada. Está abierto todo el día, todos los días, pero conviene ir entre las 7:00 y las 10:00 si quieres tener la terraza para ti solo; desde el mediodía hasta casi la medianoche los fines de semana está abarrotado. El atardecer es mágico, pero también es el momento de mayor afluencia, así que llega al menos entre 45 y 60 minutos antes para hacerte con un sitio en la barandilla.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para visitar el Mirador de San Nicolás?
     a: 'Para una visita tranquila, ve entre las 7:00 y las 10:00, la franja más tranquila tanto entre semana como los fines de semana. Para la famosa vista, el atardecer es espectacular, pero también es el tramo más concurrido del día: llega entre 45 y 60 minutos antes para conseguir un sitio.'
   - q: ¿Cómo se llega al Mirador de San Nicolás?
-    a: Es una caminata cuesta arriba de 20 a 25 minutos desde la Plaza Nueva atravesando el Albaicín por la Carrera del Darro y la Cuesta del Chapiz. Como alternativa, toma el minibús C1 desde la Plaza Nueva, pensado para las calles estrechas del barrio, que para a poca distancia a pie de la plaza.
+    a: Es una caminata cuesta arriba de 20 a 25 minutos desde la Plaza Nueva atravesando el Albaicín por la Carrera del Darro y la Cuesta del Chapiz. Como alternativa, toma en la Plaza Nueva el minibús C31, diseñado para las calles estrechas del barrio y con parada a poca distancia a pie de la plaza.
   - q: ¿Hay que pagar entrada?
     a: 'No: es una plaza pública, abierta las 24 horas todos los días, sin necesidad de entrada ni reserva.'
   - q: ¿Cuánto tiempo se recomienda pasar allí?
@@ -28,13 +28,13 @@ Esta es la vista que termina en todas las postales y los feeds de Instagram de G
 
 El Mirador se encuentra en lo alto del Albaicín, el antiguo barrio morisco de Granada, declarado Patrimonio de la Humanidad por la UNESCO, con calles empedradas y empinadas al otro lado del río frente a la Alhambra. Subir a pie desde la Plaza Nueva, en el centro de la ciudad, lleva entre 20 y 25 minutos por la Carrera del Darro y luego el sinuoso desvío de la Cuesta del Chapiz/Camino del Sacromonte; es una subida en toda regla, con adoquines irregulares incluidos.
 
-Si prefieres no subir andando, el minibús C1 (los pequeños autobuses rojos de Granada, diseñados para estas calles estrechas) sale de la Plaza Nueva hacia el Albaicín y para a pocos minutos a pie de la plaza. Los taxis también pueden acercarte bastante, dejándote a un breve paseo, ya que gran parte de la zona inmediata es peatonal.
+Si prefieres no subir andando, el minibús C31 (uno de los pequeños autobuses urbanos rojos de Granada, diseñados para estas calles estrechas) sale de la Plaza Nueva, sube al Albaicín y para a pocos minutos a pie de la plaza. Los taxis también pueden acercarte bastante, dejándote a un breve paseo, ya que gran parte de la zona inmediata es peatonal.
 
 ## Qué ver y hacer
 
 Más allá de la propia vista, la plaza tiene como referencia la Iglesia de San Nicolás, un modesto templo encalado cuyo atrio es, en realidad, la plataforma desde la que todo el mundo contempla el paisaje. Dedica también unos minutos a recorrer las calles de alrededor: los aljibes del Albaicín, patios con azulejos que se entrevén por puertas entreabiertas, y pequeñas tiendas de artesanía con cerámica y cuero.
 
-Justo debajo del mirador, el Carmen de los Mártires y el Paseo de los Tristes junto al Darro ofrecen un recorrido pintoresco de subida o bajada.
+Por debajo del mirador, el Paseo de los Tristes, junto al Darro, ofrece un recorrido pintoresco de subida o bajada. Los jardines del Carmen de los Mártires están al otro lado del valle, en la colina de la Alhambra.
 
 Muchos visitantes combinan el mirador con una tarde en alguna de las calles de teterías (casas de té de estilo marroquí) cercanas, como la Calle Calderería Nueva, para tomar un té con menta y dulces después de ver cómo cambia la luz sobre la Alhambra.
 

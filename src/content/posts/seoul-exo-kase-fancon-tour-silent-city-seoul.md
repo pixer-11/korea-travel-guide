@@ -45,7 +45,7 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
 eventOffers:
-  url: https://tkglobal.melon.com/performance/index.htm?langCd=JP&prodId=214310
+  url: https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=214310
 ---
 
 ## Three nights at the Tiger Dome

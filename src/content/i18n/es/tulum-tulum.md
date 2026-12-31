@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tulum-tulum
-srcHash: 'f283422bfa41'
+srcHash: 'a39174dfb3d4'
 title: 'Tulum: guía de viaje (4.7★)'
 description: 'Sobre un acantilado de piedra caliza frente al Caribe, en el extremo norte de la Zona Hotelera, se alzan las ruinas de Tulum. Conviene llegar a las 8:00 AM, cuando abren, antes de que lleguen los autobuses de excursión desde Cancún y Playa del Carmen. 4.7★ (72,495 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Sobre un acantilado de piedra caliza frente al Caribe, en el extremo norte de la Zona Hotelera de Tulum, se alzan las ruinas mayas. El mejor momento para visitarlas es justo a la apertura, a las 8:00 AM, antes de que lleguen los autobuses de excursión desde Cancún y Playa del Carmen. El sitio abre todos los días de 8:00 AM a 5:00 PM. Calcule entre 1.5 y 2 horas de visita y lleve traje de baño por si está abierta la escalera que baja a la playa.
+quickAnswer: Sobre un acantilado de piedra caliza frente al Caribe, en el extremo norte de la Zona Hotelera de Tulum, se alzan las ruinas mayas. El mejor momento para visitarlas es justo a la apertura, a las 8:00 AM, antes de que lleguen los autobuses de excursión desde Cancún y Playa del Carmen. El sitio abre todos los días de 8:00 AM a 5:00 PM, con último acceso a las 3:30 PM. Calcule entre 1.5 y 2 horas de visita y lleve traje de baño por si está abierta la escalera que baja a la playa.
 faq:
   - q: ¿A qué hora abren y cierran las ruinas de Tulum?
-    a: Abren todos los días de la semana, de 8:00 AM a 5:00 PM. Durante la mayor parte del año cierran antes de la puesta de sol, de modo que no es posible verla desde el sitio.
+    a: Abren todos los días de la semana de 8:00 AM a 5:00 PM, con último acceso a las 3:30 PM. Durante la mayor parte del año cierran antes de la puesta de sol, de modo que no es posible verla desde el sitio.
   - q: ¿Cuánto tiempo hace falta para recorrer las ruinas de Tulum?
     a: Con 1.5 a 2 horas aproximadamente basta para caminar desde el estacionamiento, hacer el circuito por El Castillo y los frescos, y tomar fotos desde el acantilado. Si la playa de abajo está abierta, reserve algo más de tiempo.
   - q: ¿Se puede nadar en la playa que hay bajo las ruinas?
@@ -37,10 +37,10 @@ Apenas hay sombra. Conviene llevar sombrero, agua y protector solar biodegradabl
 
 ## Cómo adelantarse a los autobuses
 
-Tulum figura entre las zonas arqueológicas más visitadas de México, así que el secreto no está en buscar un rincón tranquilo, sino en elegir bien la hora. Los autobuses turísticos procedentes de Cancún y Playa del Carmen suelen llegar a media mañana. Quien esté en la puerta a las 8:00 AM, cuando abre, disfrutará de cerca de una hora con los senderos casi vacíos. El cierre es a las 5:00 PM todos los días, antes del atardecer durante buena parte del año.
+Tulum figura entre las zonas arqueológicas más visitadas de México, así que el secreto no está en buscar un rincón tranquilo, sino en elegir bien la hora. Los autobuses turísticos procedentes de Cancún y Playa del Carmen suelen llegar a media mañana. Quien esté en la puerta a las 8:00 AM, cuando abre, disfrutará de cerca de una hora con los senderos casi vacíos. El último acceso es a las 3:30 PM todos los días y las puertas cierran a las 5:00 PM, antes de la puesta de sol durante la mayor parte del año.
 
 - **Acceso:** el estacionamiento y la taquilla están junto a la carretera 307. Desde allí hasta la muralla hay aproximadamente un kilómetro a pie, aunque también puede tomarse el pequeño trenecito.
-- **Entradas:** el precio vigente aparece en la taquilla y en la página web del INAH, el instituto mexicano encargado del patrimonio. Es posible que el Parque Nacional del Jaguar, que rodea el sitio, cobre una tarifa aparte. Lleve algunos pesos por si fallan las terminales de tarjeta.
+- **Entradas:** el precio vigente aparece en la taquilla y en la página web del INAH, el instituto mexicano encargado del patrimonio. Salvo que tenga derecho a una exención, también deberá pagar por separado la entrada al Parque Nacional del Jaguar, que rodea el sitio. Lleve algunos pesos por si fallan las terminales de tarjeta.
 - **Guías:** junto a la entrada esperan guías autorizados. Acuerde la duración del recorrido antes de empezar.
 - **Normas:** los drones y las grabaciones comerciales requieren permiso, y el personal impide pasar al otro lado de las cuerdas.
 - **La playa:** una escalera de madera baja hasta una pequeña cala al pie de El Castillo. Se cierra cuando hay oleaje o se acumula el sargazo, de modo que el baño debe considerarse un regalo, no algo seguro.

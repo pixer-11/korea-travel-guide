@@ -30,9 +30,9 @@ tags:
 quickAnswer: 'Wonho NOCHE Tour - Chicago takes place at Cermak Hall in Chicago on Monday, January 18, 2027, the Chicago stop of his 2027 World Tour: NOCHE. The date falls on Martin Luther King Jr. Day, partway through a 10-city North American run that opens in Seattle on January 9 and closes in New York on January 29.'
 faq:
   - q: When and where is Wonho's NOCHE Tour stop in Chicago?
-    a: It takes place on Monday, January 18, 2027, at Cermak Hall in Chicago, Illinois. The date is Martin Luther King Jr. Day, a US federal holiday.
+    a: It takes place on Monday, January 18, 2027, at Cermak Hall in Chicago, Illinois. Doors are at 6:30pm and the show is at 7:30pm. The date is Martin Luther King Jr. Day, a US federal holiday.
   - q: Where does the Chicago date fall in the tour?
-    a: 'The 2027 World Tour: NOCHE is a 10-city North American run. It opens in Seattle on January 9 and closes in New York on January 29, so Chicago comes in the second half.'
+    a: 'The 2027 World Tour: NOCHE is a 10-city North American run. It opens in Seattle on January 9 and closes in New York on January 29, with Chicago the fifth of ten stops.'
   - q: Where are ticket prices, seat maps and door times listed?
     a: Ticket tiers, seat maps, door times and entry rules for the night sit with the official ticket listing for the Cermak Hall show.
   - q: What do fans usually bring to a Wonho concert?
@@ -47,6 +47,7 @@ eventOrganizer:
   url: https://aurispresents.com/listing/wonho-2027-world-tour-noche/
 eventOffers:
   url: https://www.axs.com/sg/events/1695026/wonho-2027-world-tour-noche-tickets
+updatedDate: '2026-12-31'
 ---
 ## A holiday Monday in deep winter
 
@@ -56,7 +57,7 @@ It also means January in Chicago. Daytime highs in the middle of the month usual
 
 ## Where Chicago sits on the NOCHE map
 
-The 2027 World Tour: NOCHE covers 10 North American cities in three weeks. It runs through several North American cities before and after Chicago. Chicago comes in the second half of the run, after a week and a half of shows.
+The 2027 World Tour: NOCHE covers 10 North American cities in three weeks. It runs through several North American cities before and after Chicago. Chicago is the fifth of ten stops, after Minneapolis and before Dallas.
 
 For fans across the Midwest, this is the stop within driving distance. People usually come in from Milwaukee, Indianapolis, Detroit and the Twin Cities. Others fly into O'Hare or Midway, the city's two airports, both linked to downtown by the CTA 'L' trains.
 
@@ -68,7 +69,7 @@ A NOCHE show is a Wonho solo concert, built on his own material and his own stag
 
 ## Cermak Hall on show night
 
-The concert is held at Cermak Hall. Seat maps, entry policy and bag rules for the night belong to the venue and the ticket seller. Details about the room's layout, like standing floor or reserved seats, sit with the ticket listing.
+The concert is held at Cermak Hall. Doors are at 6:30pm and the show is at 7:30pm. Entry takes valid federal or state-issued photo ID. Backpacks and bags larger than 16 by 16 by 8 inches (about 40 by 40 by 20 cm) are prohibited. Details about the room's layout, like standing floor or reserved seats, sit with the ticket listing.
 
 Indoor K-pop shows in the US follow a familiar order. Merch opens first, then doors, then a stretch of waiting before the lights drop. On a weeknight, even a holiday one, many people come straight from travel, so the coat check and bathrooms usually get busy right after doors.
 
@@ -82,7 +83,7 @@ A K-pop crowd has its own habits, and the Chicago crowd follows them. Fans usual
 - **Trade photocards and freebies.** Fans often hand out small handmade gifts like stickers or printed cards outside the venue. Trading is friendly and done by hand.
 - **Shoot on phones.** Most US venues ban professional cameras and detachable lenses, so phones are the norm.
 
-In January, the people who wait outside dress for it: a proper winter coat, gloves and a hat, plus a hand warmer or two in a pocket. Plenty of fans bring a small bag of snacks and a phone battery pack. A long merch line followed by a long show drains both.
+In January, the people who wait outside dress for it: a proper winter coat, gloves and a hat, plus a hand warmer or two in a pocket. Plenty of fans bring a phone battery pack for the long merch line and the show. The venue prohibits outside food, drinks and drinks containers, including reusable water bottles.
 
 ## Getting home after the encore
 

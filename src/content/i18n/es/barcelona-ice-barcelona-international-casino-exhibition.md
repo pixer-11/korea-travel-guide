@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: barcelona-ice-barcelona-international-casino-exhibition
-srcHash: '177dd4c8fd1e'
+srcHash: '5a2b57c3b8bc'
 title: 'ICE Barcelona (International Casino Exhibition): fechas, entradas y recinto (Barcelona)'
 description: Las fechas de ICE Barcelona (International Casino Exhibition) 2027 son del 18 al 20 de enero de 2027. El recinto es Fira Barcelona Gran Via, en L'Hospitalet de Llobregat, y la feria forma parte de la World Gaming Week (del 17 al 21 de enero de 2027).
 quickAnswer: Las fechas de ICE Barcelona (International Casino Exhibition) 2027 son del 18 al 20 de enero de 2027. El recinto es Fira Barcelona Gran Via, en L'Hospitalet de Llobregat, y la feria se integra en la World Gaming Week (del 17 al 21 de enero de 2027). En icegaming.com figuran los tipos de entrada y el programa de la feria. Desde el aeropuerto y desde Plaça d'Espanya, la Línea 9 Sud del metro y los trenes de FGC dejan en los pabellones tras un trayecto corto.
 faq:
   - q: ¿Cuándo y dónde es ICE Barcelona 2027?
-    a: Las fechas son del 18 al 20 de enero de 2027 y el recinto es Fira Barcelona Gran Via, en L'Hospitalet de Llobregat. La feria forma parte de la World Gaming Week, que abarca del 17 al 21 de enero de 2027.
+    a: Las fechas son del 18 al 20 de enero de 2027 y el recinto es Fira Barcelona Gran Via, en L'Hospitalet de Llobregat. El horario de la exposición es de 10:00 a 18:00 el lunes y el martes y de 10:00 a 16:00 el miércoles. La feria forma parte de la World Gaming Week, que abarca del 17 al 21 de enero de 2027.
   - q: ¿Dónde se publican las entradas de ICE Barcelona?
-    a: En icegaming.com, concretamente en su página de tipos de entrada, aparecen las modalidades y el registro. Allí se indica también el precio de cada pase. La feria está dirigida a profesionales del sector del juego y no al público general.
+    a: En icegaming.com, concretamente en su página de tipos de entrada, aparecen las modalidades y el registro. Allí se indica también el precio de cada pase. La feria está dirigida a profesionales del sector del juego y los visitantes deben tener al menos 18 años.
   - q: ¿Cómo se llega a Fira Barcelona Gran Via desde el aeropuerto?
     a: La Línea 9 Sud del metro une directamente Aeroport T1 y T2 con las estaciones de Fira y Europa | Fira, sin transbordos. Desde el centro de la ciudad, los trenes de FGC van de Plaça d'Espanya a Europa | Fira.
   - q: ¿Cuánto tiempo suele dedicarse a ICE?
@@ -26,7 +26,7 @@ Los pasillos recuerdan a los de cualquier gran feria sectorial, aunque con basta
 
 ## Fechas, recinto y World Gaming Week
 
-Las fechas de esta edición son del 18 al 20 de enero de 2027. Los tres días transcurren en Fira Barcelona Gran Via, y la exposición forma parte de la World Gaming Week, que abarca del 17 al 21 de enero de 2027.
+Las fechas de esta edición son del 18 al 20 de enero de 2027. El horario de la exposición es de 10:00 a 18:00 los días 18 y 19 de enero y de 10:00 a 16:00 el 20 de enero. Los tres días transcurren en Fira Barcelona Gran Via, y la exposición forma parte de la World Gaming Week, que abarca del 17 al 21 de enero de 2027.
 
 Conviene tener presente esa semana completa a la hora de organizar el viaje. Los días adicionales antes y después de la feria permiten asistir a las sesiones del congreso y a reuniones paralelas, por lo que muchos delegados llegan el día 17 y se marchan el 21.
 
@@ -36,7 +36,7 @@ Durante años, ICE fue una cita fija del ExCeL de Londres, hasta su traslado a B
 
 El organizador publica los tipos de entrada y el registro en icegaming.com, en su página dedicada a las modalidades de entrada. Allí aparecen los distintos pases junto con el precio de cada uno.
 
-ICE está pensada para profesionales del sector. Entre los asistentes suele haber operadores, proveedores, afiliados, inversores, reguladores y periodistas; no se trata de un evento de juego abierto al público. El registro se hace en línea y va asociado a una acreditación nominativa que cada asistente lleva durante los tres días.
+ICE está pensada para profesionales del sector. Entre los asistentes suele haber operadores, proveedores, afiliados, inversores, reguladores y periodistas; no se trata de un evento de juego abierto al público. El registro se hace en línea y va asociado a una acreditación nominativa que cada asistente lleva durante los tres días. Los menores de 18 años no pueden entrar durante el horario de la exposición.
 
 ## Cómo llegar a Fira Gran Via
 
@@ -57,7 +57,7 @@ En esta ciudad todo ocurre tarde, y los visitantes veteranos de ICE organizan su
 Algunas costumbres que facilitan la semana:
 
 - **Pagos:** la tarjeta sin contacto se acepta casi en todas partes, desde los tornos del metro hasta los bares de tapas. Las propinas son discretas: lo habitual es redondear la cuenta o dejar algunas monedas.
-- **Desplazamientos:** quienes vienen con frecuencia suelen comprar en las máquinas del metro la tarjeta multiviaje T-casual, válida para metro, FGC y autobuses dentro de la zona tarifaria.
+- **Desplazamientos:** quienes vienen con frecuencia suelen comprar en las máquinas del metro la tarjeta multiviaje T-casual, válida para metro, FGC y autobuses dentro de la zona tarifaria. Quedan excluidas las estaciones de metro Aeroport T1 y Aeroport T2 de la línea 9 Sud, para las que hace falta un billete de aeropuerto.
 - **Idioma:** se hablan tanto el catalán como el castellano. Un «bon dia» en la recepción del hotel o en la barra de una cafetería siempre se agradece.
 - **Carteristas:** abundan en la línea del aeropuerto y en Plaça d'Espanya, sobre todo en hora punta. En el tren, los delegados suelen llevar el móvil y la acreditación bien guardados en un bolsillo con cremallera.
 

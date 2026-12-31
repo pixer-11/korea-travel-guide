@@ -28,10 +28,10 @@ gallery: []
 tags:
   - lima
   - event
-quickAnswer: Hellripper Lima is a one-night show by the Scottish extreme metal act Hellripper, dated Thursday, January 21, 2027, at Vichama Conciertos in Lima, Peru. The promoter announces ticket details and door times. Most fans going across the city use a ride-hailing app at night, because Lima's traffic is slow and the show falls in the city's warm, dry summer.
+quickAnswer: Hellripper Lima is a one-night show by the Scottish extreme metal act Hellripper, dated Thursday, January 21, 2027, at Vichama Conciertos in Lima, Peru. The show starts at 9pm and admission is for ages 18 and over. Ticketmaster Peru is the only authorised seller. Most fans going across the city use a ride-hailing app at night, because Lima's traffic is slow and the show falls in the city's warm, dry summer.
 faq:
   - q: When and where is Hellripper's Lima show?
-    a: The date is Thursday, January 21, 2027, and the venue is Vichama Conciertos in Lima, Peru.
+    a: The show starts at 9pm on Thursday, January 21, 2027, at Vichama Conciertos in Lima, Peru. Admission is for ages 18 and over.
   - q: Who is Hellripper?
     a: Hellripper is a Scottish blackened speed metal act. It began as James McBain's solo project and tours with a full live band. Its albums include Coagulating Darkness (2017), The Affair of the Poisons (2020) and Warlocks Grim & Withered Hags (2023).
   - q: How do people usually get to the venue?
@@ -43,12 +43,11 @@ faq:
 aiGenerated: true
 draft: false
 eventOffers:
-  url: https://www.plugmusix.com/evento/lima-hellripper-96829
+  url: https://www.ticketmaster.pe/event/hellripper-en-lima-venta-general
+updatedDate: '2026-12-31'
 ---
 
 Picture a stage lit red, a wall of battle jackets in front of it, and a riff moving faster than anyone in the room can headbang. That's a Hellripper set: blackened speed metal with songs built to start a pit early and keep it going. The Lima date is **Thursday, January 21, 2027**, and the venue is **Vichama Conciertos**.
-
-This guide covers who Hellripper are, what the night is like, how people get to the venue and home again, and how a Lima metal show usually runs.
 
 ## The band behind the noise
 
@@ -64,7 +63,7 @@ If you only know one record, the choruses from *The Affair of the Poisons* tend 
 
 ## The date, the venue, the city
 
-Here are the facts in one place. The date is Thursday, January 21, 2027, a weeknight show in the middle of Lima's summer. The venue is Vichama Conciertos, a concert space in Lima. The performer is Hellripper, the headline act.
+Here are the facts in one place. The show starts at 9pm on Thursday, January 21, 2027, a weeknight in the middle of Lima's summer. The venue is Vichama Conciertos, a concert space in Lima. The performer is Hellripper, the headline act.
 
 The promoter's announcements and the venue's own channels carry the ticket links, door times and any support acts. Lima metal bills often put local bands before the headliner.
 
@@ -88,7 +87,7 @@ Public transport exists but suits daytime better. The Metropolitano bus rapid tr
 
 Shows at Lima venues usually run on a familiar pattern, and knowing it makes the night smoother.
 
-- **Tickets:** most are sold online through a Peruvian ticketing platform and shown as a QR code or printed e-ticket at the door. Fans usually keep a screenshot in case mobile signal drops in the queue.
+- **Tickets:** Ticketmaster Peru is the only authorised seller, online and at its experience centres. Fans usually keep a screenshot in case mobile signal drops in the queue.
 - **ID:** door staff at Lima concerts often ask for identification. Visitors usually carry a passport copy or the original, since a foreign driving licence isn't always accepted.
 - **Payment inside:** card and Yape (Peru's mobile payment app) are common in Lima. Merch tables at underground shows often prefer cash in soles, so fans tend to carry some.
 - **Bags:** small venues commonly search bags. Leaving the large backpack at the hotel makes entry quicker.
@@ -108,4 +107,4 @@ Food is the other reason to stretch the trip. Before a show, ceviche at lunch is
 
 Ticket links, door times and support acts all come from the show's promoter and from Vichama Conciertos.
 
-Those official sources are where the exact door time and any age restriction appear. Everything above about getting around, the weather and how the door works holds for this show whatever the final running order turns out to be.
+Admission is for ages 18 and over. The 9pm start time is separate from the door-opening time. 

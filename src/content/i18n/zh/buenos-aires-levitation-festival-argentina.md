@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: buenos-aires-levitation-festival-argentina
-srcHash: 'd45d24241226'
+srcHash: '1ea5aca41ce3'
 title: 阿根廷Levitation音乐节：日期、门票与场地（布宜诺斯艾利斯）
 description: 阿根廷Levitation音乐节是源自奥斯汀的迷幻与车库摇滚音乐节推出的单日专场，布宜诺斯艾利斯站日期为2027年1月20日（星期三），地点为阿巴斯托区的Konex文化城（Ciudad Cultural Konex）。
 quickAnswer: 阿根廷Levitation音乐节是源自奥斯汀的迷幻与车库摇滚音乐节推出的单日专场，布宜诺斯艾利斯站日期为2027年1月20日（星期三），地点为阿巴斯托区（Abasto）的Konex文化城（Ciudad Cultural Konex）。门票和活动日程都公布在venti.live上。从地铁B线（Línea B）卡洛斯·加德尔站（Carlos Gardel）步行到场地，只需几分钟。
 faq:
   - q: 阿根廷Levitation音乐节在什么时间、什么地点举办？
-    a: 日期为2027年1月20日（星期三），场地是Konex文化城（Ciudad Cultural Konex），位于布宜诺斯艾利斯阿巴斯托区的萨米恩托街（Calle Sarmiento）。
+    a: 音乐节开演时间为2027年1月20日（星期三）下午6点，场地是Konex文化城（Ciudad Cultural Konex），位于布宜诺斯艾利斯阿巴斯托区的萨米恩托街（Calle Sarmiento）。
   - q: 门票在哪里出售？
-    a: 门票通过Venti平台发售。venti.live的活动页面上列有各档票种、价格和活动日程。门票是存在手机里的二维码。
+    a: 门票通过Venti平台发售。venti.live的活动页面上列有各档票种、价格和活动日程。门票是存在手机里的二维码。每张门票只能入场一次，离场后不能凭同一张票再次入场。
   - q: 怎样前往Konex文化城？
     a: 乘地铁B线（Línea B）到卡洛斯·加德尔站（Carlos Gardel），车站就在阿巴斯托购物中心（Abasto Shopping）地下，出站后走几个街区即到。H线（Línea H）的科连特斯站（Corrientes）离场地也不远。深夜散场后，大多数人会打出租车或用网约车回去。
   - q: Levitation以哪类音乐著称？
@@ -26,7 +26,7 @@ faq:
 
 ## 日期、场地与门票
 
-日期为2027年1月20日（星期三），场地为布宜诺斯艾利斯的Konex文化城（Ciudad Cultural Konex）。
+音乐节开演时间为2027年1月20日（星期三）下午6点，场地为布宜诺斯艾利斯的Konex文化城（Ciudad Cultural Konex）。
 
 门票由阿根廷票务平台Venti发售。venti.live的活动页面上列有各档票种和日程，价格也只以那里公布的为准，别处的报价都不足为信。乐迷被假二维码坑骗，通常就发生在平台之外的转售网站上。
 

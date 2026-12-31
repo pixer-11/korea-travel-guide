@@ -95,7 +95,7 @@ faq:
       from October to December offer the best chance of a sunrise cloud sea.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Alishan pulls people up the mountain
@@ -108,13 +108,13 @@ The park's reputation rests on three things: the "sacred trees" (some cypress gi
 
 Most visitors reach Alishan by road from Chiayi city, a roughly two-and-a-half hour drive or bus ride up switchbacking mountain highways. Buses run from Chiayi High Speed Rail Station and Chiayi Train Station directly to the park entrance.
 
-Once inside, the recreation area is walkable, with a network of boardwalks connecting the main groves. For the sunrise trip to Zhushan, most people catch the small sunrise train from Alishan Station in the dark. Book that seat in advance if you can, since it sells out fast in high season.
+Once inside, the recreation area is walkable, with a network of boardwalks connecting the main groves. For the sunrise trip to Zhushan, most people catch the small sunrise train from Alishan Station in the dark. Buy your ticket in advance if you can, since tickets sell out fast in high season. Seating is unreserved.
 
 ## What to see and do inside the park
 
 Give yourself a full day here; a rushed half-day only scratches the surface.
 
-- **Giant Tree Trail (神木群棧道)** – a wooden boardwalk looping past the park's oldest cypress specimens, including the well-known "Sacred Tree" and the trunk-turned-shrine "Xianglin Sacred Tree"
+- **Giant Tree Trail (神木群棧道)**, a wooden boardwalk looping past the park's oldest cypress specimens, including the original Alishan Sacred Tree, laid down in June 1998, and the Xianglin Sacred Tree, a living red cypress beside Ciyun Temple
 - **Sisters Ponds (姊妹潭)** – two small forest ponds tied to a local legend, calm and mirror-still on windless mornings
 - **Chung Cheng Park and Shouzhen Temple** – ornamental gardens and a hillside temple with mountain views
 - **Alishan Forest Railway** – ride a stretch of the old logging line through switchbacks and spiral track
@@ -134,7 +134,7 @@ Alishan is a major domestic and international draw, not a quiet find, so timing 
 
 A few practical habits locals and frequent visitors follow:
 
-- Dress in layers, elevation here is around 2,200 meters, and mornings are cold even in summer
+- Dress in layers because the elevation is around 2,200 metres and mornings are cold even in summer
 - Buy the sunrise train ticket the moment it goes on sale online, not on arrival
 - Carry cash for small food stalls near the entrance and train stations, though larger vendors take cards
 - Don't rush straight to the sunrise platform and leave. The forest trails deeper in the park are far less crowded and just as striking

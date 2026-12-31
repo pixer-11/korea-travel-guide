@@ -36,7 +36,7 @@ faq:
   - q: When is CTM Festival 2027?
     a: The dates are January 22-31, 2027, across several venues in Berlin.
   - q: Where are tickets for CTM Festival sold?
-    a: The organiser sells them at ctm-festival.de/festival-2027/tickets. There is a festival pass, a pass for each of the two weekends, a joint pass with transmediale, and tickets for single events. The passes leave out a few events, and the page names them.
+    a: The organiser sells them at ctm-festival.de/festival-2027/tickets. There is a festival pass, a pass for each of the two weekends, a joint pass with transmediale, and tickets for single events. The passes leave out a few events, and the page names them. Pass buyers exchange their purchase confirmation for the pass at a festival information counter by January 30.
   - q: Where does CTM Festival happen?
     a: Events spread across Berlin clubs, theatres and arts spaces. For 2027 the organiser names Radialsystem, Berghain, RSO.Berlin, the Volksbühne am Rosa-Luxemburg-Platz, Morphine Raum and Haus der Visionäre, among others. The venue for each event is listed in the programme on ctm-festival.de.
   - q: What kind of music is at CTM?
@@ -45,7 +45,7 @@ faq:
     a: Many stay in Kreuzberg or Friedrichshain, since several venues are in or near those districts and night public transport links them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Ten nights of sound in a Berlin winter
@@ -70,11 +70,11 @@ The venue for each event is listed in the programme on ctm-festival.de. That sit
 
 ## Tickets and passes
 
-The organiser, CTM Festival, sells tickets at ctm-festival.de/festival-2027/tickets. You can choose a pass for the whole festival, for one of the two weekends (January 22-24 or 29-31) or a joint pass with transmediale.
+The organiser, CTM Festival, sells tickets at ctm-festival.de/festival-2027/tickets. Pass buyers exchange their purchase confirmation for the pass at Silent Green on January 22 to 24 (4pm to 10pm), or at Radialsystem on January 25 to 28 (4pm to 8pm) and January 29 to 30 (4pm to 10pm). You can choose a pass for the whole festival, for one of the two weekends (January 22-24 or 29-31) or a joint pass with transmediale.
 
-The passes don't cover everything. Among the exceptions are the workshops, the listening sessions at Bar Neiro, "Víddir" by Bára Gísladóttir in the Kaiser Wilhelm Memorial Church (Gedächtniskirche) on January 29 and "Death by Sun" by Tianzhuo Chen at HAU1 on January 28-31. The "Continuum" concerts cost extra too, though pass holders pay a reduced price. Films at Kino Arsenal are included, but pass holders have to reserve a seat.
+The passes don't cover everything. Among the exceptions are the workshops, the listening sessions at Bar Neiro, "Víddir" by Bára Gísladóttir in the Kaiser Wilhelm Memorial Church (Gedächtniskirche) on January 29 and "Death by Sun" by Tianzhuo Chen at HAU1 on January 28-31. The "Continuum" concerts require separate tickets, with a concession for CTM Pass and Connect Pass holders only. Films at Kino Arsenal are included, but pass holders have to reserve a seat.
 
-The programme mixes seated concerts with club nights. Smaller rooms have fixed capacity, so regulars usually pick the shows they care about most first and fill the rest of the ten days around them. Talks and daytime events often draw a different, slower crowd than the late sets.
+The programme mixes seated concerts with club nights. Club events are for ages 18 and over only. At HAU, Haus der Visionäre, Radialsystem, Silent Green and Volksbühne, under-16s must come with a legal guardian. Smaller rooms have fixed capacity, so regulars usually pick the shows they care about most first and fill the rest of the ten days around them. Talks and daytime events often draw a different, slower crowd than the late sets.
 
 ## Getting through a CTM night like a Berliner
 

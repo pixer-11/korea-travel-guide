@@ -27,7 +27,7 @@ faq:
   - q: When and where is Westlife's Jakarta concert?
     a: The Jakarta date is January 23, 2027, and the venue is Gelora Bung Karno Main Stadium in Senayan, Central Jakarta. The promoter is Sound Rhythm.
   - q: Where are tickets sold?
-    a: Sound Rhythm publishes tickets and show information on westlifestadiumshowjkt.com, the official ticket page. Seating categories and current prices are posted there.
+    a: Sound Rhythm publishes tickets and show information on westlifestadiumshowjkt.com, the official ticket page. The purchaser's name must match valid identification.
   - q: What is the easiest way to get to Gelora Bung Karno?
     a: Most fans use MRT Jakarta's North–South Line to the Istora or Senayan stations on Jalan Sudirman, or TransJakarta Corridor 1 along the same road. Traffic around Senayan slows badly on stadium nights.
   - q: Will rain affect the concert?
@@ -44,6 +44,7 @@ heroImage:
   focus:
     x: 50
     'y': 40
+updatedDate: '2026-12-31'
 ---
 
 ## The date, the stadium, the ticket site
@@ -90,7 +91,7 @@ Regular stadium-goers usually pack a thin plastic poncho, since umbrellas are co
 
 ## Moving through GBK on show night
 
-Indonesian stadium concerts have their own routines. The ticketing details on westlifestadiumshowjkt.com explain how entry works for this show, including any e-ticket or wristband steps. At many large Jakarta shows, entry involves a ticket exchange or a scan at a specific gate. Fans read their gate number carefully, because walking around the stadium to the right gate takes a while.
+Indonesian stadium concerts have their own routines. The ticketing details on westlifestadiumshowjkt.com explain how entry works for this show, including any e-ticket or wristband steps. The purchaser's name must match valid identification. Groups on a single booking enter together with the registered purchaser. Each ticket allows entry only once. At many large Jakarta shows, entry involves a ticket exchange or a scan at a specific gate. Fans read their gate number carefully, because walking around the stadium to the right gate takes a while.
 
 A few habits make the night easier:
 

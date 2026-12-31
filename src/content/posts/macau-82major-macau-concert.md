@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: false
 eventVenue: Studio City Event Center
 eventOrganizer:
-  name: Great M Entertainment
-  url: https://greatment.co.kr
+  name: WanXing Entertainment
+  url: https://www.studiocity-macau.com/en/events/2027-82major-82club-out-of-control-in-macau
 eventPerformer:
   name: 82Major
   kind: group

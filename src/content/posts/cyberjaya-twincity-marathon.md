@@ -21,14 +21,14 @@ gallery: []
 tags:
   - cyberjaya
   - event
-quickAnswer: 'The 2027 Twincity Marathon dates are Saturday, January 23, and Sunday, January 24, in Putrajaya, next door to Cyberjaya. Sunday''s races start at Dataran Putrajaya: 2:30am for the marathon, 3:45am for the half, 6:45am for the 12km and 7am for the 5km. The 10km and a 3km kids'' dash are on Saturday morning. On December 24, 2026, the race''s own site showed every category as sold out.'
+quickAnswer: 'The 2027 Twincity Marathon dates are Saturday, January 23, and Sunday, January 24, in Putrajaya, next door to Cyberjaya. Sunday''s races start at Dataran Putrajaya: 2:30am for the marathon, 3:45am for the half, 6:45am for the 12km and 7am for the 5km. The 3km Kids Dash starts at 7am and the 10km Friendship Run at 7:45am on Saturday. Saturday runners need to collect their race packs on Friday, January 22.'
 faq:
   - q: When is the Twincity Marathon 2027?
     a: The dates are Saturday, January 23, and Sunday, January 24, 2027. The marathon, half marathon, 12km and 5km are on Sunday. The 10km Friendship Run and the 3km Kids Dash are on Saturday.
   - q: What time do the races start?
     a: Sunday's start times are 2:30am for the marathon, 3:45am for the half marathon, 6:45am for the 12km and 7am for the 5km. Saturday's are 7am for the 3km Kids Dash and 7:45am for the 10km.
   - q: Where do the races start?
-    a: Sunday's distances start at Dataran Putrajaya. Saturday's two runs are at the Putrajaya International Convention Centre (PICC), where race packs are also handed out.
+    a: Sunday's distances start at Dataran Putrajaya. Saturday's two runs are at the Putrajaya International Convention Centre (PICC), where race packs are also handed out. Packs for Saturday's runners are handed out on Friday, January 22, from 11am to 8pm.
   - q: How do runners get there before dawn?
     a: The marathon and half marathon start before the first trains, so most runners drive, use Grab or sleep in a Putrajaya or Cyberjaya hotel. KLIA Transit (Putrajaya & Cyberjaya station) and the MRT Putrajaya Line are handy for arriving the day before.
   - q: What is the weather like for a January race here?
@@ -42,7 +42,7 @@ eventVenue: Dataran Putrajaya
 eventOrganizer:
   name: Ten Senses
   url: https://www.10senses.com.my/events/twincity-2027
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two planned cities, one race weekend
@@ -64,12 +64,12 @@ The 2027 dates are Saturday, January 23, and Sunday, January 24. The longest rac
 
 **Saturday, January 23, at the Putrajaya International Convention Centre (PICC)**
 
-- **3km Kids Dash:** 7am
+- **3km Kids Dash:** 7am, for children aged 15 and under
 - **10km Friendship Run:** 7:45am, 2-hour cut-off
 
-Race packs are handed out in Hall A of the PICC. The last day for them is Saturday, January 23, from 10am to 6pm.
+Race packs are handed out in Hall A of the PICC on Friday, January 22, from 11am to 8pm and Saturday, January 23, from 10am to 6pm. The Kids Dash and the Friendship Run start before Saturday collection opens, so their packs are collected on Friday. Collection takes a printed or digital confirmation slip and a MyKad, national ID or passport, and anyone collecting for someone else also needs a signed authorisation letter.
 
-On December 24, 2026, the race's own site, twincitymarathon.com, showed every category as sold out. The organiser, Ten Senses, still described slots as subject to availability on its event page.
+The official marketplace was the only permitted route for bib transfers, and the window closed on December 4, 2026. Private transfers are not recognised.
 
 ## Getting to the start before dawn
 
@@ -79,7 +79,7 @@ Rail still works for the rest of the weekend. KLIA Transit stops at Putrajaya & 
 
 Ride-hail pickups near the finish tend to pile up once the big waves of runners come in. A short walk away from the closed roads usually makes for a quicker pickup.
 
-## What a 2:30am start changes
+## What a pre-dawn start changes
 
 The tropical night sets the pace more than the course does. January nights in the Klang Valley stay warm and humid, and a passing shower is normal at this time of year. Starting in the dark spares runners the sun, not the heat.
 

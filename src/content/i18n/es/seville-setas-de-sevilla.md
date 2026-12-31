@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-setas-de-sevilla
-srcHash: '0db63205e39c'
+srcHash: '491763768502'
 title: 'Setas de Sevilla: guía de viaje de Sevilla (4.4★)'
 description: En pleno Casco Antiguo de Sevilla, las Setas forman la enorme sombrilla de madera que cubre la Plaza de la Encarnación. Con una valoración de 4.4★ (114,094 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos útiles.
 quickAnswer: Sobre la Plaza de la Encarnación, en el Casco Antiguo de Sevilla, se alza la enorme sombrilla de madera conocida como Setas de Sevilla. Bajo ella se conservan ruinas romanas y andalusíes, y en lo alto recorre la cubierta una pasarela sinuosa con vistas al casco histórico. Cualquier día de la semana, la franja más tranquila suele ser de 10am a 12pm. Conviene evitar los fines de semana de 3pm a 11pm, cuando se forman colas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar las Setas de Sevilla?
     a: Según la previsión de BestTime, la franja más tranquila va de 10am a 12pm, tanto entre semana como en fin de semana. Los fines de semana entre las 3pm y las 11pm suelen concentrar la mayor afluencia y largas colas para el ascensor, así que es mejor evitarlos.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9:30am a 11:45pm. Como el horario varía según la temporada y los festivos, antes de ir consulte en la web oficial el calendario de este mes.
+    a: La cubierta abre todos los días a las 9:30am y permanece abierta hasta alrededor de la medianoche. El último acceso es al menos media hora antes del cierre. Como el horario varía según la temporada y los festivos, antes de ir consulte en la web oficial el calendario de este mes. El Antiquarium abre de martes a sábado de 10am a 8pm y los domingos y festivos de 10am a 2pm, con último acceso 30 minutos antes del cierre. Cierra los lunes, el 25 de diciembre, el 1 de enero y el 6 de enero.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 45 y 90 minutos. Es tiempo suficiente para ver las ruinas romanas y andalusíes del Antiquarium y recorrer sin prisa la pasarela de la cubierta. Si también quiere curiosear por el Mercado de la Encarnación, a pie de calle, reserve algo más.
   - q: ¿Cómo se llega a las Setas de Sevilla?
@@ -32,7 +32,7 @@ El visitante la recorre en tres niveles:
 
 ## Suelos romanos bajo las setas
 
-Lo ideal es empezar por el subsuelo. En la plaza iba a construirse un aparcamiento subterráneo, pero las excavaciones sacaron a la luz todo un estrato del pasado de la ciudad, y el proyecto tuvo que rediseñarse en torno a él.
+Empiece por el subsuelo a las 10am, cuando abre el Antiquarium. Cierra los lunes y el último acceso es a las 7:30pm de martes a sábado y a la 1:30pm los domingos y festivos. En la plaza iba a construirse un aparcamiento subterráneo, pero las excavaciones sacaron a la luz todo un estrato del pasado de la ciudad, y el proyecto tuvo que rediseñarse en torno a él.
 
 El Antiquarium conserva esas ruinas en el mismo lugar donde aparecieron. Desde unas pasarelas elevadas se contemplan restos de casas romanas, suelos de mosaico y fragmentos de construcciones de época andalusí, con el trazado de las calles excavadas a sus pies. Es un espacio en penumbra, fresco y mucho más silencioso que la cubierta. Aunque la mayoría lo cruza a toda prisa, por sí solo merece entre 20 y 30 minutos.
 
@@ -50,7 +50,7 @@ Aquí el momento elegido importa más que en la mayoría de los monumentos. Seg�
 
 Procure no llegar en fin de semana entre las **3pm y las 11pm**, que es el tramo de mayor afluencia. Al atardecer todo el mundo quiere estar arriba, así que los sábados y domingos encontrará la barandilla abarrotada. Si busca la hora dorada, tendrá más posibilidades de hacerse un hueco un día laborable.
 
-Abre todos los días de 9:30am a 11:45pm. Como el horario de monumentos de este tipo varía según la temporada y los festivos, consulte en la web oficial el de este mes. Cuando cae la noche, el casco antiguo se ilumina a sus pies y la madera resplandece bajo su propia iluminación.
+La cubierta abre todos los días a las 9:30am y permanece abierta hasta alrededor de la medianoche. Como el horario de monumentos de este tipo varía según la temporada y los festivos, consulte en la web oficial el de este mes. Cuando cae la noche, el casco antiguo se ilumina a sus pies y la madera resplandece bajo su propia iluminación.
 
 ## Cómo llegar a la Plaza de la Encarnación
 
@@ -79,4 +79,4 @@ Justo bajo sus pies está el Mercado de la Encarnación. Por la mañana sus pues
 - **Palacio de las Dueñas:** el palacio de la Casa de Alba, a un corto paseo hacia el nordeste
 - **Calle Regina y Calle Feria:** pequeños comercios y bares camino de la Alameda de Hércules, hacia el norte
 
-Un buen plan para media jornada: el Antiquarium y la pasarela a primera hora, nada más abrir; a continuación, el mercado; y para terminar, almuerzo cerca de El Salvador antes de que apriete el calor de la tarde.
+Si dispone de media jornada de martes a sábado, empiece por el Antiquarium a las 10am, recorra la pasarela, visite el mercado justo después y termine con un almuerzo cerca de El Salvador antes de que apriete el calor de la tarde.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ras-al-khaimah-rak-art-2027-lost-in-translation
-srcHash: 'c0f3b693e8dd'
+srcHash: 'a5186f6090e9'
 title: 'RAK Art 2027: Lost in Translation: fechas, entradas y sede (Ras Al Khaimah)'
 description: 'RAK Art 2027: Lost in Translation es el festival de arte invernal de Ras Al Khaimah. Las fechas de esta edición son del 22 de enero al 14 de febrero de 2027, en la aldea patrimonial de Al Jazeera Al Hamra, un antiguo pueblo perlero de piedra coralina abandonado, situado justo al sur de la ciudad.'
-quickAnswer: 'RAK Art 2027: Lost in Translation es el festival de arte invernal de Ras Al Khaimah. Las fechas de la edición de 2027 son del 22 de enero al 14 de febrero de 2027, y su sede es la aldea patrimonial de Al Jazeera Al Hamra (Al Jazeera Al Hamra Heritage Village), un antiguo pueblo perlero de piedra coralina abandonado, situado justo al sur de la ciudad. El programa y la información sobre entradas, si la hay, figuran en la web y las redes sociales del propio festival. La mayoría de los visitantes le dedica entre dos y tres horas, normalmente a última hora de la tarde, cuando la luz se suaviza sobre los viejos muros.'
+quickAnswer: 'RAK Art 2027: Lost in Translation es el festival de arte invernal de Ras Al Khaimah. Las fechas de la edición de 2027 son del 22 de enero al 14 de febrero de 2027, y su sede es la aldea patrimonial de Al Jazeera Al Hamra (Al Jazeera Al Hamra Heritage Village), un antiguo pueblo perlero de piedra coralina abandonado, situado justo al sur de la ciudad. Cada visitante necesita una entrada registrada para el festival. La apertura del 22 de enero es a las 21:00 y los lunes el recinto permanece cerrado. Los demás días de apertura, la mayoría de los visitantes le dedica entre dos y tres horas, normalmente a última hora de la tarde, cuando la luz se suaviza sobre los viejos muros.'
 faq:
   - q: ¿Cuáles son las fechas y la sede de RAK Art 2027?
-    a: Las fechas son del 22 de enero al 14 de febrero de 2027, y todo el festival tiene como sede la aldea patrimonial de Al Jazeera Al Hamra, en Ras Al Khaimah. El tema de la edición de 2027 es «Lost in Translation» y el patrocinador principal es RAKBANK.
+    a: Las fechas son del 22 de enero al 14 de febrero de 2027, y todo el festival tiene como sede la aldea patrimonial de Al Jazeera Al Hamra, en Ras Al Khaimah. La apertura del viernes 22 de enero es a las 21:00 y los lunes el recinto permanece cerrado. Los demás días, el horario es de 10:00 a 22:00 y durante el Ramadán se amplía hasta la 1:00 de la madrugada. El tema de la edición de 2027 es «Lost in Translation» y el patrocinador principal es RAKBANK.
   - q: ¿Cómo se llega a la aldea patrimonial de Al Jazeera Al Hamra?
     a: La aldea se encuentra junto a la carretera costera E11, al sur de la ciudad de Ras Al Khaimah y cerca de la zona de Al Hamra. Como no hay metro, los visitantes llegan en coche o en taxi. Desde Dubái, el trayecto suele durar alrededor de una hora si el tráfico lo permite.
   - q: ¿Cuánto tiempo conviene dedicar al festival?
-    a: La mayoría de los visitantes pasa entre dos y tres horas recorriendo los callejones y las casas. Una de las franjas más concurridas va de última hora de la tarde al anochecer, cuando la luz es más suave y el aire más fresco.
+    a: La mayoría de los visitantes pasa entre dos y tres horas recorriendo los callejones y las casas. Pasada la noche inaugural, una de las franjas más concurridas de los días de apertura va de última hora de la tarde al anochecer, cuando la luz es más suave y el aire más fresco.
   - q: ¿Qué ropa es la adecuada?
     a: Lo apropiado es una vestimenta discreta que cubra hombros y rodillas, con calzado plano y cerrado para los callejones de arena y suelo irregular. A finales de enero y en febrero, las noches refrescan junto a la costa, de modo que resulta útil llevar una prenda ligera de abrigo.
   - q: ¿Qué más hay en los alrededores?
@@ -26,7 +26,7 @@ El tema de la edición de 2027 es «Lost in Translation», y su patrocinador pri
 
 ## Fechas, entradas y dónde consultar la información
 
-El calendario abarca del 22 de enero al 14 de febrero de 2027. El programa, los horarios de apertura y la información sobre entradas, si la hay, figuran en la web y las redes sociales del propio festival.
+El calendario abarca del 22 de enero al 14 de febrero de 2027. Cada visitante necesita una entrada registrada para el festival. La apertura del viernes 22 de enero es a las 21:00 y los lunes el recinto permanece cerrado. Los demás días, el horario es de 10:00 a 22:00 y durante el Ramadán se amplía hasta la 1:00 de la madrugada.
 
 Lo que sí es seguro:
 
@@ -84,4 +84,4 @@ La aldea se combina bien con el resto de la costa. El centro comercial Al Hamra 
 
 Quien quiera profundizar en la historia tiene el Museo Nacional de Ras Al Khaimah, instalado en un antiguo fuerte del casco viejo, que repasa el pasado perlero y arqueológico del emirato. Más hacia el interior, Jebel Jais, la montaña más alta de los Emiratos Árabes Unidos, merece una excursión de un día entero por sus miradores y su larga carretera de cresta.
 
-Una visita típica al festival dura entre dos y tres horas. Muchos visitantes prefieren llegar a última hora de la tarde para recorrer los callejones mientras la piedra coralina se tiñe de dorado y quedarse después, cuando el pueblo se refresca al caer la noche.
+Una visita típica al festival dura entre dos y tres horas. Pasada la noche inaugural, los días de apertura muchos visitantes prefieren llegar a última hora de la tarde para recorrer los callejones mientras la piedra coralina se tiñe de dorado y quedarse después, cuando el pueblo se refresca al caer la noche.

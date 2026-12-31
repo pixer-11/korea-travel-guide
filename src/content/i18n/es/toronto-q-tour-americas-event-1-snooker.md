@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-q-tour-americas-event-1-snooker
-srcHash: '2a4df0f4e1d6'
+srcHash: '755939d66eaf'
 title: 'Q Tour Americas Event 1 (snooker): fechas, entradas y sede en Toronto'
 description: Las fechas del Q Tour Americas Event 1 (snooker) en Toronto son del 22 al 24 de enero de 2027, con sede en The Corner Bank. El calendario, el cuadro y cualquier información sobre entradas los publica la WPBSA en wpbsa.com.
 quickAnswer: Las fechas del Q Tour Americas Event 1 (snooker) en Toronto son del 22 al 24 de enero de 2027, con sede en The Corner Bank. El calendario, el cuadro y cualquier información sobre entradas los publica la WPBSA en wpbsa.com. Se trata de la primera parada de 2027 del tramo americano del World Snooker Q Tour, un circuito clasificatorio en el que los aficionados aspiran a dar el salto al profesionalismo.
@@ -11,14 +11,14 @@ faq:
   - q: ¿Dónde está la sede?
     a: Las tres jornadas tienen lugar en The Corner Bank, una sala de billar de Toronto donde el público se sienta muy cerca de las mesas.
   - q: ¿Dónde se publica la información sobre entradas y acceso?
-    a: La entidad organizadora, la World Professional Billiards and Snooker Association, publica en wpbsa.com la información sobre entradas y acceso.
+    a: La Pan American Billiards & Snooker Association (PABSA) organiza el torneo y los jugadores se inscriben a través de CloudSnooker.
   - q: ¿Qué normas de comportamiento conviene conocer como espectador?
     a: El teléfono permanece en silencio y el flash, apagado. Mientras un jugador prepara un tiro, el público se queda quieto y callado, y solo cambia de mesa cuando el tiro ya se ha ejecutado. Se aplauden las buenas bolas entroneradas y los frames ganados, pero nunca el fallo de un rival.
   - q: ¿Cómo moverse por Toronto durante el torneo?
     a: El tren UP Express une el aeropuerto Pearson con Union Station. Las líneas 1 y 2 del metro de la TTC cubren el centro de Toronto, y la red de pasarelas subterráneas PATH permite a quienes se mueven por el centro protegerse del frío de enero.
 ---
 
-## Tres días en juego por una tarjeta profesional
+## Tres días camino de los Global Play-Offs
 
 Este es el snooker en el escalón donde nacen las carreras. La World Professional Billiards and Snooker Association (WPBSA) organiza el World Snooker Q Tour, su circuito clasificatorio. Gracias a su tramo americano, jugadores de todo el continente disponen de una vía de acceso al profesionalismo.
 
@@ -28,7 +28,7 @@ El Event 1 abre el calendario de 2027 de ese tramo. Nadie viene aquí por el din
 
 Las fechas son del 22 al 24 de enero de 2027, y las tres jornadas tienen como sede The Corner Bank, en Toronto. Un torneo puntuable de inscripción abierta suele durar precisamente tres días. Las primeras rondas reducen con rapidez un cuadro numeroso, y en las fases finales todo se concentra en una sola mesa.
 
-En wpbsa.com, la WPBSA publica el calendario, el cuadro, los resultados y cualquier información sobre entradas. Allí figuran también los horarios de los partidos y el orden de juego. Estos detalles los fija la organización, no la sala.
+En wpbsa.com, la WPBSA publica el calendario, el cuadro y los resultados. Allí figuran también los horarios de los partidos y el orden de juego. Estos detalles los fija la organización, no la sala.
 
 ## The Corner Bank en fin de semana de torneo
 
@@ -58,7 +58,7 @@ Desplazarse resulta sencillo. Estas son las rutas que utilizan la mayoría de lo
 - **Por la ciudad:** la línea 1 (Yonge–University) y la línea 2 (Bloor–Danforth) del metro de la TTC cubren la cuadrícula central, y los tranvías completan el resto.
 - **A pie por el centro:** el PATH, una red de pasarelas subterráneas, conecta numerosas torres de oficinas, hoteles y Union Station, de modo que es posible resguardarse del frío.
 
-Toronto cuenta con hoteles de todas las categorías, tanto en el centro como a lo largo de las líneas de metro. Los aficionados suelen alojarse cerca de la línea de la TTC que lleva más rápido a la sala. Entre sesiones, los barrios cercanos al metro ofrecen dónde comer: Kensington Market, el barrio chino de Spadina Avenue y el St. Lawrence Market, junto a Union Station.
+Toronto cuenta con hoteles tanto en el centro como a lo largo de las líneas de metro. Los aficionados suelen alojarse cerca de la línea de la TTC que lleva más rápido a la sala. Entre sesiones, los barrios cercanos al metro ofrecen dónde comer: Kensington Market, el barrio chino de Spadina Avenue y el St. Lawrence Market, junto a Union Station.
 
 ## Canadá y el snooker, una afinidad de largo recorrido
 

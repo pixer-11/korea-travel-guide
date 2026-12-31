@@ -61,10 +61,10 @@ faq:
   - q: What should I eat there?
     a: Head to East Coast Lagoon Food Village for barbecued stingray and satay, or one of the park's seafood restaurants for chilli crab and black pepper crab.
   - q: Is the park open at night?
-    a: Yes, East Coast Park is open 24 hours every day, and evenings are actually one of the more comfortable times to visit thanks to cooler air and sunset views.
+    a: Yes, East Coast Park is open 24 hours every day, and evenings are actually one of the more comfortable times to visit thanks to cooler air and sunset views. Parts of the beachfront are closed from November 2026 through October 2027 in Area C and through March 2027 in Area F. A section of the Area D footpath is closed from 10 December 2026 to 4 February 2027.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ You come here for the openness the rest of the city rarely offers. Container shi
 
 ## Getting there
 
-The park sits just south of Katong and Marine Parade, easiest reached by bike, taxi, or bus rather than MRT, no line runs directly along the coast here.
+The park sits just south of Katong and Marine Parade and is most easily reached by bike, taxi or bus. No MRT line runs directly along the coast here.
 
 From Katong, it's a short ride down Marine Parade Road or through the East Coast Park Service Road. Many visitors rent bikes at Bedok Jetty or the East Coast Recreation Centre and pedal a stretch instead of walking it.
 
@@ -87,24 +87,24 @@ The park is really several activities strung along one shoreline. The white-sand
 
 - Cycling and skating: a paved path runs the length of the park, with bike, skate, and inline rental kiosks scattered every kilometre or so
 - Water sports: kayaking, windsurfing, and wakeboarding operators cluster near the eastern end
-- Skate park: a concrete bowl and street course near Area C draws local skaters most evenings
+- Skate park: the concrete bowl and street course at Xtreme SkatePark in Area F, at 1 East Coast Terrace, draw local skaters most evenings
 - Barbecue pits: rentable in advance, a weekend ritual for Singaporean families and groups
 
-Cyclists and joggers share a separate track from pedestrians, stay in your lane, literally, since traffic moves briskly at dusk.
+Cyclists and joggers share a track separate from pedestrians. Stay in your lane, as traffic moves briskly at dusk.
 
 ## Where to eat
 
 Food is half the reason people linger. East Coast Lagoon Food Village, an open-air hawker centre near the water sports zone, is the park's best-known eating stop, known for barbecued stingray, satay, and fresh coconuts.
 
-For something sit-down, the park is famous for its seafood restaurants specializing in chilli crab and black pepper crab, a legacy of the old East Coast seafood strip that predates the park's current layout. Expect mid-range to slightly pricier bills if you order crab by weight.
+For something sit-down, the park is famous for its seafood restaurants specializing in chilli crab and black pepper crab, a legacy of the old East Coast seafood strip that predates the park's current layout. Check the weight before ordering crab sold by weight.
 
 Bring cash or a card for hawker stalls. Most now take PayNow or card, but small stalls can still be cash-only.
 
 ## When to go
 
-The park never closes; it's open 24 hours, every day. That said, "open" doesn't mean equally pleasant at all hours.
+The park is open 24 hours every day. Parts of the beachfront are closed from November 2026 through October 2027 in Area C and through March 2027 in Area F. A section of the Area D footpath is closed for upgrading from 10 December 2026 to 4 February 2027. That said, "open" doesn't mean equally pleasant at all hours.
 
-Weekends between 12pm and 11pm are by far the busiest stretch, barbecue smoke thickens, bike paths clog, and parking fills up. If you want space to breathe, come on a weekday morning before 10am, when the sand is nearly empty and the light is soft and low over the water.
+The busiest stretch is from noon to 11pm at weekends, when barbecue smoke thickens, bike paths clog and parking fills up. If you want space to breathe, come on a weekday morning before 10am, when the sand is nearly empty and the light is soft and low over the water.
 
 Evenings are the local sweet spot generally: cooler air, sunset over the ships, and the food villages lighting up for dinner.
 
@@ -115,7 +115,7 @@ East Coast Park is heavily used by Singaporeans of all ages, so timing and etiqu
 - Avoid weekend afternoons and evenings (roughly 12pm–11pm) if you dislike crowds. That's the peak window
 - Rent a bike by the hour rather than committing to a full-day rate unless you plan to ride the whole stretch
 - Book a barbecue pit ahead if you want one on a weekend; walk-ups often find them all taken
-- Keep to the correct lane on the cycling path, locals get territorial about pedestrians drifting into bike lanes
+- Keep to the correct lane on the cycling path, as locals get territorial about pedestrians drifting into bike lanes
 - Bring your own mat or chair; the sand has little natural shade, and umbrella rentals are limited
 
 The biggest mistake visitors make is treating this as a quick photo stop. It's built for lingering, a few hours minimum, ideally with a bike and an appetite.

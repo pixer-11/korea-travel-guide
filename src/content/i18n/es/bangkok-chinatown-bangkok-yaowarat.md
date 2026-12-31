@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-chinatown-bangkok-yaowarat
-srcHash: '837a2d9d9adf'
+srcHash: 'd103876c6b5d'
 title: 'Barrio chino de Bangkok (Yaowarat): guía de viaje (4.5★)'
 description: El antiguo barrio chino de Bangkok (Yaowarat) se extiende a lo largo de Yaowarat Road, en el distrito de Samphanthawong. Con 4.5★ (35,096 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El barrio chino de Bangkok (Yaowarat) es el antiguo enclave chino de la ciudad y se extiende a lo largo de Yaowarat Road, en el distrito de Samphanthawong. La calle no cierra nunca. Es famosa por sus joyerías de oro, sus letreros de neón y la comida callejera que aparece al caer la noche. La hora más tranquila es de 7am a 8am, todos los días. Conviene evitar las noches de fin de semana, de 5pm a 11pm, cuando se forman las mayores aglomeraciones. Para llegar, tome la línea azul del MRT hasta Wat Mangkon o el barco fluvial hasta el muelle de Ratchawong (Ratchawong Pier).
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al barrio chino de Bangkok en transporte público?
     a: Tome la línea azul del MRT hasta la estación de Wat Mangkon, cuya salida 1 desemboca en Charoen Krung Road, cerca de Yaowarat. Otra opción es el Chao Phraya Express Boat hasta el muelle de Ratchawong (Ratchawong Pier), para después adentrarse a pie en el barrio.
   - q: ¿Es mejor visitar Yaowarat por la mañana o por la noche?
-    a: Ambos momentos merecen la pena, cada uno por sus motivos. Las mañanas son tranquilas e ideales para Talat Mai y los templos. Por la noche se instalan los puestos de comida callejera a lo largo de Yaowarat Road.
+    a: Ambos momentos merecen la pena, cada uno por sus motivos. Las mañanas son tranquilas e ideales para Talat Mai y los templos. Los puestos de comida callejera suelen instalarse a lo largo de Yaowarat Road por las noches, de martes a domingo.
   - q: ¿Cuánto tiempo conviene dedicar al barrio chino?
     a: Calcule entre dos y tres horas, ya sea para un paseo matinal por los mercados y los templos o para una velada gastronómica por Yaowarat Road. Combinar ambos planes en un mismo día funciona muy bien.
   - q: ¿Qué hay cerca de Yaowarat Road?
@@ -56,7 +56,7 @@ Para una ruta matinal, calcule dos o tres horas. Combínela con los templos que 
 
 Por la tarde-noche, los puestos de comida ocupan los bordillos. Se despliegan mesas plegables sobre la acera, empiezan a chisporrotear los woks y los letreros tiñen toda la calle de naranja y rojo.
 
-Salvo que busque precisamente el bullicio, procure no llegar un fin de semana entre las 5pm y las 11pm, que es la franja de mayor afluencia. Las aceras se estrechan hasta obligar a caminar en fila india y en los puestos más populares se forman largas colas. Cualquier noche entre semana ofrece la misma comida con bastante más espacio.
+Salvo que busque precisamente el bullicio, procure no llegar un fin de semana entre las 5pm y las 11pm, que es la franja de mayor afluencia. Las aceras se estrechan hasta obligar a caminar en fila india y en los puestos más populares se forman largas colas. De martes a viernes por la noche podrá disfrutar de la misma comida con bastante más espacio. Los vendedores de las aceras suelen descansar los lunes.
 
 Platos que merece la pena buscar:
 
@@ -74,7 +74,7 @@ La mayoría de los puestos preparan solo uno o dos platos. Señale lo que desea,
 
 Pague en efectivo y lleve billetes pequeños, ya que los grandes lo ralentizan todo. Muchos vendedores muestran también un código QR tailandés, aunque suele estar pensado para aplicaciones de bancos locales. En los puestos no se espera propina; en los restaurantes con mesa, basta con dejar las monedas sueltas.
 
-Cuando la cola es larga, fíjese en si el dueño del puesto reparte números o va tomando nota de los pedidos a lo largo de la fila. En lugar de llamarlo a voces, espere su turno. Durante el Festival Vegetariano de cada octubre, unas banderas amarillas con la palabra «jay» señalan los puestos que sirven comida sin carne.
+Cuando la cola es larga, fíjese en si el dueño del puesto reparte números o va tomando nota de los pedidos a lo largo de la fila. En lugar de llamarlo a voces, espere su turno. Durante el Festival Vegetariano, en el noveno mes del calendario lunar chino, unas banderas amarillas con la palabra «jay» señalan los puestos que sirven comida sin carne.
 
 ## Más allá de la calle principal
 

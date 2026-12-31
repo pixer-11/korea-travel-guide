@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seoul-plave-world-tour-keep-it-manic-seoul-encore
-srcHash: 'bb9183327a3e'
+srcHash: 'b04e792ee96c'
 title: PLAVE世界巡演《KEEP IT MANIC》首尔安可场：日期、门票与场馆（首尔）
 description: PLAVE世界巡演《KEEP IT MANIC》首尔安可场的日程为2027年1月22日至24日，三晚均在首尔九老区的高尺天空巨蛋（Gocheok Sky Dome）举行。
 quickAnswer: PLAVE世界巡演《KEEP IT MANIC》首尔安可场的日程为2027年1月22日至24日，三晚均在首尔九老区的高尺天空巨蛋（Gocheok Sky Dome）举行。门票和场次信息发布在world.nol.com上，巡演由VLAST主办。从首尔地铁1号线九一站（Guil Station）步行不远即可到达巨蛋。
@@ -36,7 +36,7 @@ PLAVE共有五名成员：艺俊（Yejun）、诺亚（Noah）、斑比（Bamby�
 
 - **地铁**：在1号线九一站（Guil Station）下车，从2号出口直走约150米就到巨蛋。
 - **备选**：同在1号线上的开峰站（Gaebong Station），但步行距离更长。
-- **自驾**：演唱会当晚场馆周边车位有限，所以大多数观众乘地铁前往。
+- **自驾**：这几场演唱会的场馆不向普通观众提供停车位，所以大多数观众乘地铁前往。
 - **支付**：用一张T-money卡就能搭乘地铁和公交。
 
 1号线与韩国铁道公社（Korail）列车共用轨道，因此散场后九一站的站台很快就会挤满人。不少粉丝会干脆多走一段去开峰站坐车，或者先在场馆附近的便利店里等第一波人潮散去。海外游客通常住在永登浦或新道林。从九一站到两地坐1号线都只需几站，酒店多，深夜也有不少吃饭的地方。

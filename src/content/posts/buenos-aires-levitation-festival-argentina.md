@@ -27,9 +27,9 @@ tags:
 quickAnswer: Levitation Festival Argentina is a one-day edition of the psychedelic and garage rock festival from Austin, and the Buenos Aires date is Wednesday, January 20, 2027, at Ciudad Cultural Konex in the Abasto area. Tickets and the event schedule are published on venti.live, and the venue is a short walk from Carlos Gardel station on subte Línea B.
 faq:
   - q: When and where is Levitation Festival Argentina?
-    a: The date is Wednesday, January 20, 2027, and the venue is Ciudad Cultural Konex on Calle Sarmiento in the Abasto area of Buenos Aires.
+    a: The festival starts at 6pm on Wednesday, January 20, 2027, and the venue is Ciudad Cultural Konex on Calle Sarmiento in the Abasto area of Buenos Aires.
   - q: Where are tickets sold?
-    a: Tickets are sold through Venti. The event page on venti.live lists the ticket tiers, prices and the event schedule. Tickets are QR codes on your phone.
+    a: Tickets are sold through Venti. The event page on venti.live lists the ticket tiers, prices and the event schedule. Tickets are QR codes on your phone. Each ticket allows one entry, so you can't leave and return on the same ticket.
   - q: How do I get to Ciudad Cultural Konex?
     a: Take subte Línea B to Carlos Gardel station, under Abasto Shopping, and walk a few blocks. Corrientes station on Línea H is also close. Late at night, most people take a taxi or ride-hail.
   - q: What kind of music is Levitation known for?
@@ -38,6 +38,7 @@ faq:
     a: 'It is midsummer: hot, often humid, with warm evenings and the chance of sudden storms. That matters at Konex because its main patio is open-air.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Austin's psych festival lands in Abasto
@@ -48,7 +49,7 @@ Levitation Festival Argentina is its first edition in the country. That matters 
 
 ## Date, venue and tickets
 
-The date is Wednesday, January 20, 2027. The venue is Ciudad Cultural Konex, in Buenos Aires.
+The festival starts at 6pm on Wednesday, January 20, 2027. The venue is Ciudad Cultural Konex, in Buenos Aires.
 
 Tickets are sold through Venti, the Argentine ticketing platform. The event page on venti.live carries the ticket tiers and the schedule. Prices appear there and nowhere else worth trusting. Resale sites outside the platform are where fans usually get burned on fake QR codes.
 
@@ -83,7 +84,7 @@ A few habits make the night smoother:
 - **SUBE card:** the subte and colectivos run on the rechargeable SUBE card, tapped at the turnstile or by the bus driver. Visitors usually buy one at a subte ticket window or a kiosco.
 - **Tickets on the phone:** Venti tickets are QR codes, and most fans keep a screenshot in case the signal drops at the door.
 - **Water:** in January heat, regulars pace the beer and drink water between sets.
-- **Calm phone habits:** like any crowded venue in a big city, phones stay in a front pocket rather than a back one.
+- **Calm phone habits:** as at any crowded venue in a big city, keep your phone in a front pocket rather than a back one.
 
 Spanish is the working language at the bar and the door. "Una cerveza, por favor" and "¿Dónde está la salida?" (where's the exit?) cover most of the night.
 

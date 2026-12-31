@@ -26,12 +26,12 @@ gallery: []
 tags:
   - abu dhabi
   - event
-quickAnswer: The IIFA Awards 2027 dates are January 22-23, 2027, and the venue is Etihad Arena on Yas Island, Abu Dhabi. The weekend pairs the IIFA Digital Awards with the main IIFA Awards ceremony. Tickets and the running order come from the organiser, IIFA.
+quickAnswer: The IIFA Awards 2027 dates are January 22-23, 2027, and the venue is Etihad Arena on Yas Island, Abu Dhabi. The IIFA Digital Awards are on Friday, January 22 and the main IIFA Awards ceremony is on Saturday, January 23. Etihad Arena sells tickets for each night separately, and IIFA publishes the running order.
 faq:
   - q: What are the IIFA Awards 2027 dates and venue?
-    a: The dates are January 22-23, 2027. Both the IIFA Digital Awards and the main IIFA Awards are at Etihad Arena on Yas Bay, Yas Island, Abu Dhabi.
+    a: The IIFA Digital Awards are on Friday, January 22, 2027 and the main IIFA Awards are on Saturday, January 23. Both are at Etihad Arena on Yas Bay, Yas Island, Abu Dhabi.
   - q: Where do tickets for IIFA 2027 come from?
-    a: Tickets come from the organiser, IIFA, which is also the source for the start times, the order of the nights and the performer line-up. Prices for each seating category are shown on the ticketing pages.
+    a: Etihad Arena has separate booking pages for the two nights. IIFA publishes the start times and performer line-up. Digital tickets are shown in the Yas Island app, and their QR code activates at the venue.
   - q: How do people usually get to Etihad Arena?
     a: Most attendees take a taxi or a ride-hailing car (Uber or Careem) to Yas Bay. The drive is about half an hour from central Abu Dhabi and roughly an hour or more from Dubai. Many fans stay in Yas Island hotels to avoid the post-show traffic.
   - q: What do people wear to the IIFA Awards?
@@ -40,22 +40,23 @@ faq:
     a: The Yas Bay Waterfront restaurants sit beside the arena. Ferrari World, Yas Waterworld, Warner Bros. World, Yas Marina Circuit and Yas Mall are all a short drive away on Yas Island.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Bollywood weekend on the water at Yas Bay
 
 Picture a sprawling indoor arena built right on the edge of Yas Bay. On IIFA weekend it fills with fans in sequinned saris, velvet bandhgalas and sharp black suits. Most of them have come for one thing: the chance to see Hindi cinema's biggest names in a single room.
 
-The International Indian Film Academy Awards, known everywhere as IIFA, have travelled the world since the first edition in London in 2000. Abu Dhabi and Yas Island have hosted several recent editions. The format has hardened into a full show: award presentations interrupted by dance numbers and comedy hosting, with a red carpet before it all.
+The International Indian Film Academy Awards, known everywhere as IIFA, have travelled the world since the first edition in London in 2000. Abu Dhabi and Yas Island have hosted several recent editions. The format has hardened into a full show of award presentations interrupted by dance numbers and comedy hosting, with the Green Carpet before it all.
 
 ## Dates and the two-night format
 
 The dates are January 22-23, 2027, and the venue for both nights is Etihad Arena. The weekend combines two ceremonies:
 
-- **IIFA Digital Awards**, which honour streaming films and web series
-- **IIFA Awards**, the main film awards night, with celebrity performances
+- **IIFA Digital Awards** on Friday, January 22, honouring streaming films and web series
+- **IIFA Awards** on Saturday, January 23, the main film awards night, with celebrity performances
 
-Many fans buy tickets for both nights. Others pick only the main awards. IIFA, the organiser, is the source for the order of the nights, the start times, the performer line-up and the ticket links. The organiser is the only reliable source for the performer line-up and ticket prices.
+Many fans buy tickets for both nights. Others pick only the main awards. IIFA, the organiser, publishes the start times and performer line-up. Etihad Arena has a separate booking page for each night. On both nights, anyone under 16 must come with an adult aged 21 or over.
 
 ## Etihad Arena: the room itself
 
@@ -86,12 +87,13 @@ Late January is also high season for visitors to the Emirates. Hotels on Yas Isl
 
 ## How the IIFA crowd moves through the night
 
-An IIFA ticket buys more than a seat; it buys you a long evening. Fans typically arrive well before the ceremony to catch the red carpet buzz near the venue. Many photograph each other in their outfits along the waterfront outside the arena doors.
+An IIFA ticket buys more than a seat; it buys you a long evening. Fans typically arrive well before the ceremony to catch the Green Carpet buzz near the venue. Many photograph each other in their outfits along the waterfront outside the arena doors.
 
 What regulars usually do:
 
 - **Dress for the occasion.** Evening wear is the norm, Indian or Western. The UAE expects modest dress in public places, so very revealing outfits stand out.
-- **Expect security screening.** Arena-style bag checks are standard, and small bags make entry quicker.
+- **Expect security screening.** Bags larger than 30 × 30 × 15 cm are prohibited, and there's no storage or cloakroom.
+- **Stay inside once admitted.** Neither night allows re-entry.
 - **Settle in for the length.** Awards shows recorded for television have pauses, retakes and stage resets between segments.
 - **Take the ride home slowly.** After the finale, thousands of people want a car at the same moment. Many walk along Yas Bay or stay for a meal while the queue clears.
 

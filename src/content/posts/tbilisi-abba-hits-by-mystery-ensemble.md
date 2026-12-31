@@ -29,7 +29,7 @@ tags:
 quickAnswer: ABBA Hits by Mystery Ensemble is a tribute concert in Tbilisi on January 23, 2027, at the National Library of Georgia. The Mystery Ensemble performs ABBA's greatest hits. The library's main building stands a short walk from Freedom Square metro station on Line 1, in the old centre of the city.
 faq:
   - q: When and where is ABBA Hits by Mystery Ensemble in Tbilisi?
-    a: The concert date is January 23, 2027, and the venue is the National Library of Georgia in central Tbilisi, near Freedom Square.
+    a: The concert is at 8pm on January 23, 2027, at the National Library of Georgia in central Tbilisi, near Freedom Square.
   - q: What is the nearest metro station to the National Library of Georgia?
     a: Freedom Square (Tavisuplebis Moedani) station on Line 1 is the closest. From there it is a few minutes' walk to the library's main building on Gudiashvili Street.
   - q: What music does the concert cover?
@@ -45,11 +45,12 @@ eventOffers:
 eventOrganizer:
   name: RED EVENTS & Distribution Ltd
   url: https://redevents.ge/en/event/127-hity-abba-v-ispolnenii-mystery-ensemble.html?date=2027-01-23+20%3A00%3A00
+updatedDate: '2026-12-31'
 ---
 
 ## The date, the band, the building
 
-One night, one catalogue of songs. The concert date is January 23, 2027, and the performer is the Mystery Ensemble, a group that plays tribute to ABBA. The venue is the National Library of Georgia in central Tbilisi.
+One night, one catalogue of songs. The concert is at 8pm on January 23, 2027, and the performer is the Mystery Ensemble, a group that plays instrumental arrangements of ABBA's songs. The venue is the National Library of Georgia in central Tbilisi.
 
 The programme is built on ABBA's greatest hits. Nobody needs a setlist to know the territory: a band that won Eurovision with "Waterloo" in 1974 and went on to "Dancing Queen", "Mamma Mia" and "The Winner Takes It All" left behind plenty of choruses that a whole room can sing.
 
@@ -57,9 +58,9 @@ The programme is built on ABBA's greatest hits. Nobody needs a setlist to know t
 
 The library's main building is more than a concert hall that happens to hold books. It was built in the early twentieth century for the Nobility Land Bank, and the street front is dense with carved stone. Its ornament draws on Georgian motifs.
 
-Inside, you are in a working national institution: reading rooms, staircases and corridors that serve scholars during the day. Evening concerts in buildings like this feel closer to a recital than an arena show. You sit, the band is near, and four-part vocal harmonies, the core of any ABBA tribute, carry better here than they would in a stadium.
+Inside, you are in a working national institution: reading rooms, staircases and corridors that serve scholars during the day. Evening concerts in buildings like this feel closer to a recital than an arena show. You sit, the ensemble is near, and the instrumental harmonies carry better here than they would in a stadium.
 
-That intimacy suits the material. ABBA's arrangements depend on stacked voices and crisp piano lines. In a hall this size you hear each part.
+That intimacy suits the material. ABBA's original arrangements depend on stacked voices and crisp piano lines. Here the instruments carry the vocal parts.
 
 ## Reaching Gudiashvili Street
 
@@ -86,7 +87,7 @@ A pre-concert meal here usually means Georgian staples:
 
 ## Tickets, coats and singing along
 
-Tickets and the start time for this concert are listed by the event's organiser. Concerts in Georgia are commonly sold online through local ticketing platforms that issue e-tickets with a QR code, and scanning at the door from a phone is normal.
+The concert is at 8pm. Concerts in Georgia are commonly sold online through local ticketing platforms that issue e-tickets with a QR code, and scanning at the door from a phone is normal.
 
 A few habits make the night smoother:
 

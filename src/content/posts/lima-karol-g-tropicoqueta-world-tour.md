@@ -1,6 +1,6 @@
 ---
-title: 'Karol G - Tropicoqueta World Tour: Dates, Tickets & Venue (Lima)'
-description: 'Karol G - Tropicoqueta World Tour dates in Lima come down to one night: January 22, 2027, at Estadio San Marcos, the university stadium in the Ciudad Universitaria of Cercado de Lima.'
+title: 'Karol G: Viajando por el Mundo Tropitour: Dates, Tickets & Venue (Lima)'
+description: Karol G's Viajando por el Mundo Tropitour stops in Lima on January 22, 2027, at Estadio San Marcos, the university stadium in the Ciudad Universitaria of Cercado de Lima.
 country: Peru
 region: Lima
 category: event
@@ -29,14 +29,14 @@ gallery:
 tags:
   - lima
   - event
-quickAnswer: 'Karol G - Tropicoqueta World Tour dates in Lima come down to one night: January 22, 2027, at Estadio San Marcos, the university stadium in the Ciudad Universitaria of Cercado de Lima. Tickets are sold through the tour''s official ticketing partner. Most fans get there by taxi or ride-hailing app, because no rail line runs to the gates.'
+quickAnswer: Karol G's Viajando por el Mundo Tropitour stops in Lima on January 22, 2027, at Estadio San Marcos, the university stadium in the Ciudad Universitaria of Cercado de Lima. Tickets are sold through the tour's official ticketing partner. Most fans get there by taxi or ride-hailing app, because no rail line runs to the gates.
 faq:
   - q: When and where does Karol G play in Lima?
-    a: The Tropicoqueta World Tour plays Estadio San Marcos on January 22, 2027. The stadium is inside the Ciudad Universitaria campus of the Universidad Nacional Mayor de San Marcos, in Cercado de Lima.
+    a: The Viajando por el Mundo Tropitour plays Estadio San Marcos on January 22, 2027. The stadium is inside the Ciudad Universitaria campus of the Universidad Nacional Mayor de San Marcos, in Cercado de Lima.
   - q: How do I get to Estadio San Marcos?
     a: No metro or rail line reaches the gates, so most fans use Uber, Cabify, InDrive or a taxi booked through their hotel. From Miraflores or Barranco the drive crosses much of the city, and concert-night traffic makes it slow. After the show, people usually walk a few blocks from the gates before calling a car.
   - q: Where are tickets sold?
-    a: Tickets are sold through the tour's official ticketing partner, which also lists the seating categories and prices. Resold tickets from strangers are a known source of fakes and duplicated QR codes at Lima concerts.
+    a: Tickets are sold through Teleticket. Children under 6 cannot enter. Resold tickets from strangers are a known source of fakes and duplicated QR codes at Lima concerts.
   - q: What should I bring to the stadium?
     a: Bring your passport or ID, a phone with the ticket saved offline, a small bag and a light layer for the evening. Large backpacks, umbrellas and professional cameras are usually refused at Lima stadium security.
   - q: Where do visitors stay for the concert?
@@ -46,6 +46,7 @@ draft: false
 eventVerifiedOn: '2026-12-27'
 eventOffers:
   url: https://compra.teleticket.com.pe/karol-g
+updatedDate: '2026-12-31'
 ---
 
 ## One night, one stadium
@@ -74,7 +75,7 @@ After the show, cars back up around the campus exits. Lots of people walk a few 
 
 ## Tickets and what to carry
 
-Tickets are sold through the tour's official ticketing partner, and the categories and prices sit on that platform. Resold tickets from strangers are a well-known risk for big Lima concerts. Fakes and duplicated QR codes turn up at the gate, so most fans stick to the official channel.
+Tickets are sold through Teleticket, which also lists the seating categories. Children under 6 cannot enter, and there is no re-entry once you leave the stadium. Resold tickets from strangers are a well-known risk for big Lima concerts. Fakes and duplicated QR codes turn up at the gate, so most fans stick to the official channel.
 
 Stadium security searches everyone. Fans usually bring:
 

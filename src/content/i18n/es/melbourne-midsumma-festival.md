@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-midsumma-festival
-srcHash: 'ac8757e6434d'
+srcHash: 'f2ddccd7d7d4'
 title: 'Festival Midsumma: fechas, entradas y sedes (Melbourne)'
 description: Las fechas de la edición de 2027 del Festival Midsumma de Melbourne son del 17 de enero al 7 de febrero. El programa reúne más de 200 actividades de arte y cultura LGBTQIA+ en más de 130 sedes de Melbourne y del estado de Victoria.
 quickAnswer: Las fechas de la edición de 2027 del Festival Midsumma de Melbourne son del 17 de enero al 7 de febrero. En ese periodo hay más de 200 actividades de arte y cultura LGBTQIA+ repartidas por más de 130 sedes de Melbourne y del estado de Victoria. Las tres grandes jornadas son el Carnaval de Midsumma (Midsumma Carnival), el 17 de enero en Alexandra Gardens; la Marcha del Orgullo (Pride March), el 31 de enero en St Kilda, y la fiesta callejera del Orgullo de Victoria (Victoria's Pride Street Party), el 7 de febrero en Fitzroy/Collingwood. En su web oficial, la organización, Midsumma Festival, publica el programa, las sedes y los enlaces de venta de entradas.
@@ -9,11 +9,11 @@ faq:
   - q: ¿Cuáles son las fechas del Festival Midsumma 2027?
     a: Las fechas de la edición de 2027 son del 17 de enero al 7 de febrero. Son 22 días con más de 200 actividades en más de 130 sedes de Melbourne y del estado de Victoria.
   - q: ¿Cuándo y dónde son las grandes actividades al aire libre?
-    a: El Carnaval de Midsumma (Midsumma Carnival) es el 17 de enero en Alexandra Gardens. La Marcha del Orgullo (Pride March) es el 31 de enero en St Kilda, y la fiesta callejera del Orgullo de Victoria (Victoria's Pride Street Party), el 7 de febrero en Fitzroy/Collingwood.
+    a: El Carnaval de Midsumma (Midsumma Carnival) es el 17 de enero de 11:00 a 21:00 en Alexandra Gardens. La Marcha del Orgullo (Pride March) es el 31 de enero en St Kilda, de 10:00 a 13:00 aproximadamente, con celebraciones en Catani Gardens hasta las 15:00. La fiesta callejera del Orgullo de Victoria (Victoria's Pride Street Party) es el 7 de febrero en Fitzroy/Collingwood.
   - q: ¿Dónde aparecen las entradas y el programa completo?
     a: En su web oficial, la organización, Midsumma Festival, publica el programa, las sedes y los enlaces de venta de entradas. El precio de cada actividad figura en su ficha correspondiente.
   - q: ¿Cómo se llega a la Marcha del Orgullo en St Kilda?
-    a: Las líneas de tranvía 96 y 16 van desde el centro de Melbourne hasta Fitzroy Street, en St Kilda. La mayoría del público usa el tranvía, porque las calles cercanas están cortadas o abarrotadas.
+    a: Las líneas de tranvía 96 y 16 van desde el centro de Melbourne hasta Fitzroy Street, en St Kilda. El 31 de enero, día de la Marcha del Orgullo, no circulan tranvías por Fitzroy Street desde las 10:00 aproximadamente hasta las 14:30. La mayoría del público usa el tranvía, porque las calles cercanas están cortadas o abarrotadas.
   - q: ¿Cómo se llega a Alexandra Gardens para el Carnaval?
     a: Desde la estación de Flinders Street se va a pie, cruzando el puente Princes Bridge, hasta la margen sur del Yarra. Los jardines se extienden a lo largo del río, junto a Boathouse Drive.
 ---
@@ -32,9 +32,9 @@ Teatro, cabaré, artes visuales, charlas, fiestas y encuentros comunitarios conv
 
 Los trayectos no tienen complicación. A orillas del Yarra, en su margen sur y junto a Boathouse Drive, se extiende el césped de Alexandra Gardens. Desde la estación de Flinders Street hay que cruzar el puente Princes Bridge, dejando Federation Square a la espalda; los jardines aparecen entonces a la izquierda, a lo largo del río.
 
-La Marcha del Orgullo es cosa de St Kilda, barrio costero situado al sur del distrito central. Las líneas de tranvía 96 y 16 unen el centro con Fitzroy Street, la amplia avenida arbolada que baja hacia el paseo marítimo y que hace de calle principal. Mucho antes de que aparezcan los primeros grupos, el público suele abarrotar ya las aceras del recorrido.
+La Marcha del Orgullo es cosa de St Kilda, barrio costero situado al sur del distrito central. Las líneas de tranvía 96 y 16 unen el centro con Fitzroy Street, la amplia avenida arbolada que baja hacia el paseo marítimo y que hace de calle principal. El 31 de enero, ninguna de las dos circula por esta avenida desde las 10:00 aproximadamente hasta las 14:30. Mucho antes de que aparezcan los primeros grupos, el público suele abarrotar ya las aceras del recorrido.
 
-La fiesta callejera de clausura tiene lugar en la zona norte cercana al centro, donde Smith Street marca el límite entre Fitzroy y Collingwood. Desde el distrito central, la línea de tranvía 86 recorre Smith Street de punta a punta. En ambos barrios abundan las tabernas, los bares y las casas adosadas de estilo victoriano, de modo que, cuando la fiesta va terminando, la gente suele desbordarse hacia las manzanas de alrededor.
+La fiesta callejera de clausura tiene lugar en la zona norte cercana al centro, donde Smith Street marca el límite entre Fitzroy y Collingwood. Desde el distrito central, la línea de tranvía 86 recorre Smith Street de punta a punta. El 7 de febrero, día de la fiesta callejera, los autobuses sustituyen al tranvía entre la parada 11, junto al Museo de Melbourne, y la parada 25. En ambos barrios abundan las tabernas, los bares y las casas adosadas de estilo victoriano, de modo que, cuando la fiesta va terminando, la gente suele desbordarse hacia las manzanas de alrededor.
 
 ## Entradas, programa y sedes
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-diego-san-diego-open-atp-challenger
-srcHash: '78318e7c06a1'
+srcHash: '203cc478ba23'
 title: 'San Diego Open (ATP Challenger): fechas, entradas y sede (San Diego)'
 description: El San Diego Open (ATP Challenger) es un torneo Challenger 75 de pista dura en San Diego. Las fechas de la edición de 2027 son del 18 al 24 de enero de 2027.
 quickAnswer: El San Diego Open (ATP Challenger) es un torneo Challenger 75 de pista dura en San Diego. Las fechas de la edición de 2027 son del 18 al 24 de enero de 2027. En ediciones anteriores, la sede ha sido el Barnes Tennis Center, en West Point Loma Boulevard y cerca de Ocean Beach. El calendario, los cuadros y los resultados los publica el ATP Challenger Tour en atptour.com.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Dónde se publican los cuadros y el orden de juego?
     a: El ATP Challenger Tour publica el calendario, los cuadros y los resultados en directo en atptour.com. En los torneos Challenger, el orden de juego de cada jornada suele darse a conocer la tarde anterior.
   - q: ¿Qué se puede hacer en los alrededores?
-    a: Muy cerca están Dog Beach, Newport Avenue y el muelle de Ocean Beach. Al sur se alzan los acantilados del parque natural Sunset Cliffs (Sunset Cliffs Natural Park), y a pocos minutos en coche hacia el este se encuentran los restaurantes de Liberty Station.
+    a: Dog Beach y Newport Avenue, en Ocean Beach, están muy cerca, pero el muelle de Ocean Beach permanece cerrado al público hasta que se sustituya por uno nuevo. Al sur se alzan los acantilados del parque natural Sunset Cliffs (Sunset Cliffs Natural Park), y a pocos minutos en coche hacia el este se encuentran los restaurantes de Liberty Station.
 ---
 
 ## La semana en el calendario
@@ -48,6 +48,6 @@ Las entradas y el acceso los gestiona el propio torneo, y la web del ATP Challen
 
 ## Ocean Beach después del tenis
 
-Donde termina el tenis empieza Ocean Beach. La calle principal de OB es Newport Avenue, llena de puestos de tacos, bares y tiendas de antigüedades. Desemboca en el muelle de Ocean Beach (Ocean Beach Pier), uno de los muelles de hormigón más largos de la costa oeste.
+Donde termina el tenis empieza Ocean Beach. La calle principal de OB es Newport Avenue, llena de puestos de tacos, bares y tiendas de antigüedades. Desemboca en el muelle de Ocean Beach (Ocean Beach Pier), uno de los muelles de hormigón más largos de la costa oeste. El muelle permanece cerrado al público hasta que se sustituya por uno nuevo.
 
 Más al sur, los acantilados de arenisca del parque natural Sunset Cliffs (Sunset Cliffs Natural Park) miran directamente al oeste, y en invierno atraen a mucha gente al caer la tarde. Liberty Station, antiguo centro de instrucción de la Marina reconvertido en restaurantes y un mercado gastronómico, queda a pocos minutos en coche hacia el este, en dirección a la bahía. Allí cenan muchos visitantes durante las noches del torneo.

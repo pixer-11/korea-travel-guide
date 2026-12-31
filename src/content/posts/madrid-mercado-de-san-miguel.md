@@ -1,9 +1,6 @@
 ---
 title: 'Mercado de San Miguel: Madrid Travel Guide (4.4★)'
-description: >-
-  Mercado de San Miguel sits on Plaza de San Miguel in Madrid's Centro district,
-  a two-minute walk from Plaza Mayor. 4.4★ (168,549 reviews). What visitors say,
-  hours, and tips.
+description: Mercado de San Miguel sits on Plaza de San Miguel in Madrid's Centro district, a two-minute walk from Plaza Mayor.  What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: hidden-gem
@@ -65,41 +62,21 @@ place:
 tags:
   - madrid
   - local market
-quickAnswer: >-
-  Mercado de San Miguel sits on Plaza de San Miguel in Madrid's Centro district,
-  a two-minute walk from Plaza Mayor. With over 164,000 reviews and a
-  very-popular status, it's busiest from noon to 11pm on weekends, so the calm
-  window is right at opening, 10am to 11am. Go then for a slow lap of the
-  iron-and-glass hall before the crowds arrive.
+quickAnswer: Mercado de San Miguel sits on Plaza de San Miguel in Madrid's Centro district, a two-minute walk from Plaza Mayor. It's busiest from noon to 11pm on weekends, so the calmest time is right at opening, from 10am to 11am. Go then for a slow lap of the iron-and-glass hall before the crowds arrive.
 faq:
   - q: Where exactly is Mercado de San Miguel and what's the nearest metro?
-    a: >-
-      It's on Plaza de San Miguel in Madrid's Centro district, right beside
-      Plaza Mayor. Sol (Lines 1, 2, 3) and Ópera (Lines 2, 5, R) are both about
-      a 6-8 minute walk.
+    a: It's on Plaza de San Miguel in Madrid's Centro district, right beside Plaza Mayor. Sol (Lines 1, 2, 3) and Ópera (Lines 2, 5, R) are both about a 6-8 minute walk.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at opening, 10am to 11am, on both weekdays and weekends. Avoid
-      arriving after 12pm on weekends, when the market stays packed until around
-      11pm.
+    a: Right at opening, 10am to 11am, on both weekdays and weekends. Avoid arriving after 12pm on weekends, when the market stays packed until around 11pm.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visits run 45 to 90 minutes, enough time to work through three or
-      four counters at a standing table. It's built for grazing rather than a
-      single sit-down meal.
+    a: Most visits run 45 to 90 minutes, enough time to work through three or four counters at a standing table. It's built for grazing rather than a single sit-down meal.
   - q: Is it a place to buy groceries or just to eat?
-    a: >-
-      It's almost entirely a grazing market: jamón, pintxos, oysters, croquetas,
-      cava and vermouth by the glass, eaten standing at shared tables rather
-      than taken home to cook.
+    a: 'It''s almost entirely a grazing market: jamón, pintxos, oysters, croquetas, cava and vermouth by the glass, eaten standing at shared tables rather than taken home to cook.'
   - q: Can I get a table or make a reservation?
-    a: >-
-      There's no table service or reservation system. You order and pay at each
-      individual counter, then find open space at one of the shared standing
-      tables.
+    a: There's no table service, but you can reserve a table online. You order and pay at each individual counter, then head to your reserved table or find open space at one of the shared standing tables.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 The building itself is the first surprise: a wrought-iron and glass structure from 1916, restored and reopened in 2009, standing one block southwest of Plaza Mayor like a Victorian train shed that got lost and ended up selling jamón instead.
 
@@ -121,9 +98,9 @@ Portions are deliberately small so you can work your way around several counters
 
 ## Reading the room before you commit
 
-The market's own popularity is the main thing to plan around. This is one of the most-reviewed food markets in Spain, and on weekend afternoons and evenings the aisles between stalls fill shoulder to shoulder.
+The market's own popularity is the main thing to plan around. On weekend afternoons and evenings, the aisles between stalls fill shoulder to shoulder.
 
-The forecast quiet spell is 10am to 11am, both on weekdays and weekends, right as the doors open. The forecast rush runs from noon until the market closes, especially on weekends, covering lunch, the evening paseo, and most of the night.
+The forecast quiet spell is 10am to 11am, both on weekdays and weekends, right as the doors open. On weekends, the busiest stretch runs from noon to around 11pm, covering lunch and the evening paseo.
 
 If you want to actually see the stalls rather than shuffle past them, arriving within that first opening hour is the difference between a leisurely browse and a slow crawl through a crowd.
 
@@ -131,13 +108,13 @@ If you want to actually see the stalls rather than shuffle past them, arriving w
 
 Each stall runs its own till, so you pay per item at the counter where you order, not at a central checkout. Card machines are standard at nearly every counter, though it's worth carrying some small cash for faster transactions when a line is building.
 
-There's no table service and no reservation system: you find an open spot at a standing table, or you eat leaning against a barrel-top counter near the stall itself. Nobody holds tables, so grab space as you buy rather than after.
+There's no table service, but you can reserve a table online. Without a reservation, find an open spot at a standing table or eat leaning against a barrel-top counter near the stall itself. Grab space as you buy rather than after.
 
 A useful local habit: order one dish at a time from one stall, eat it standing near that counter, then move to the next, rather than trying to carry five plates from five different stalls at once.
 
 ## Timing it around the market's late hours
 
-Because Mercado de San Miguel keeps unusually late hours for a food market (open until midnight most nights, 1am on Fridays and Saturdays), it doubles as a late dinner or after-dinner stop rather than strictly a lunch venue.
+Because Mercado de San Miguel stays open until midnight most nights and until 1am on Fridays, Saturdays and the evenings before public holidays, it doubles as a late dinner or after-dinner stop rather than strictly a lunch venue.
 
 That late license changes how you should plan the visit:
 

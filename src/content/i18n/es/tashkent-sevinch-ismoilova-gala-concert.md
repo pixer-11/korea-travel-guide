@@ -1,32 +1,32 @@
 ---
 lang: es
 slug: tashkent-sevinch-ismoilova-gala-concert
-srcHash: 'f9a662ae1275'
-title: 'Concierto de gala de Sevinch Ismoilova: fechas, entradas y recinto (Taskent)'
-description: El concierto de gala de Sevinch Ismoilova en Taskent lleva por título «Melodías de la patria», y sus fechas son el 22 y el 23 de enero de 2027.
-quickAnswer: El concierto de gala de Sevinch Ismoilova en Taskent lleva por título «Melodías de la patria», y sus fechas son el 22 y el 23 de enero de 2027. Las dos funciones tienen lugar en el Palacio de la Amistad de los Pueblos (Xalqlar Do'stligi saroyi). Las entradas y el programa se publican en iticket.uz. La mayoría del público llega en metro o en un taxi de Yandex Go, y va bien abrigada para una fría noche de enero.
+srcHash: '1ca1550df9d1'
+title: 'Concierto en directo de Sevinch Ismoilova: fechas, entradas y recinto (Taskent)'
+description: El concierto en directo de Sevinch Ismoilova en Taskent es el viernes 22 de enero de 2027, de 19:30 a 21:30.
+quickAnswer: El concierto en directo de Sevinch Ismoilova en Taskent es el viernes 22 de enero de 2027, de 19:30 a 21:30. La sede es el Palacio de la Amistad de los Pueblos (Xalqlar Do'stligi saroyi). Las entradas y el programa se publican en iticket.uz. La mayoría del público llega en metro o en un taxi de Yandex Go, y va bien abrigada para una fría noche de enero.
 faq:
-  - q: ¿Cuáles son las fechas del concierto de gala de Sevinch Ismoilova?
-    a: Las fechas son el 22 y el 23 de enero de 2027. Ambas noches corresponden al Palacio de la Amistad de los Pueblos, en Taskent, y el concierto lleva por título «Melodías de la patria».
+  - q: ¿Cuándo es el concierto en directo de Sevinch Ismoilova?
+    a: El concierto de Sevinch Ismoilova es el viernes 22 de enero de 2027, de 19:30 a 21:30, en el Palacio de la Amistad de los Pueblos, en Taskent. «Melodías de la patria», el 23 de enero, es una gala aparte.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas y el programa se publican en iticket.uz, la principal taquilla en línea de Taskent. El sitio cuenta con versión en inglés y con un plano de los asientos de la sala, donde también figuran los precios de cada sección.
+    a: Las entradas y el programa se publican en iticket.uz, la principal taquilla en línea de Taskent. El sitio cuenta con versión en inglés y con un plano de los asientos de la sala.
   - q: ¿Cómo se llega al Palacio de la Amistad de los Pueblos?
     a: La línea Chilonzor (línea 1) del metro de Taskent lleva hasta la estación Xalqlar Doʻstligi, a pocos pasos del Palacio. La otra opción habitual son los taxis de Yandex Go, aunque al terminar el espectáculo cuesta mucho conseguir un coche en la explanada.
   - q: ¿Se puede disfrutar del concierto sin hablar uzbeko?
-    a: 'En las galas uzbekas de este tipo, tanto las canciones como las intervenciones desde el escenario son mayoritariamente en uzbeko. Sin embargo, un concierto de gala es ante todo un espectáculo visual: la puesta en escena, la iluminación y un público que corea las canciones permiten disfrutar de la velada a quien no conoce el idioma.'
+    a: En los conciertos uzbekos de este tipo, tanto las canciones como las intervenciones desde el escenario son mayoritariamente en uzbeko. Los conciertos en directo son todo un espectáculo visual y, gracias a la puesta en escena, la iluminación y el público que corea las canciones, quienes no conocen el idioma también pueden disfrutar de la velada.
   - q: ¿Qué tiempo hace en Taskent a finales de enero?
     a: 'Hace frío: al anochecer la temperatura suele rondar los cero grados, y a veces nieva. Lo habitual entre los asistentes es llevar un abrigo grueso y dejarlo en el guardarropa de la sala.'
 ---
 
-## Dos noches de invierno en una gran sala
+## Una noche de invierno en una gran sala
 
-Se trata de una gala temática. El concierto de la cantante uzbeka Sevinch Ismoilova lleva por título «Melodías de la patria», un nombre que ya anuncia una velada centrada en el hogar y el sentimiento de pertenencia. Nada que ver con una actuación en un club: es un espectáculo escenificado en uno de los auditorios más majestuosos de Taskent.
+El escenario del concierto en directo de la cantante uzbeka Sevinch Ismoilova es uno de los auditorios más majestuosos de Taskent. El horario del concierto es de 19:30 a 21:30.
 
-Las fechas son el 22 y el 23 de enero de 2027. Al tratarse de dos noches seguidas, el público puede elegir: el viernes suele atraer a quienes salen del trabajo, y el sábado, a las familias que llegan desde fuera de la capital.
+El concierto es el viernes 22 de enero de 2027. «Melodías de la patria», el sábado 23 de enero, es una gala aparte en la misma sala, con entrada propia.
 
 ## El Palacio de la Amistad de los Pueblos
 
-Ambas funciones tienen como escenario el Palacio de la Amistad de los Pueblos, llamado en uzbeko Xalqlar Do'stligi saroyi. Inaugurado en 1981, este monumental auditorio de la época soviética se alza al fondo de una amplia explanada de piedra, con una fachada larga y de líneas rectas concebida a la medida de los grandes actos de Estado.
+La sede es el Palacio de la Amistad de los Pueblos, llamado en uzbeko Xalqlar Do'stligi saroyi. Inaugurado en 1981, este monumental auditorio de la época soviética se alza al fondo de una amplia explanada de piedra, con una fachada larga y de líneas rectas concebida a la medida de los grandes actos de Estado.
 
 En su interior alberga una de las mayores salas de conciertos de Uzbekistán. Gracias a la pronunciada inclinación del graderío, incluso desde las filas más altas del fondo se ve el escenario por completo. Por esta sala pasan celebraciones nacionales, galas televisadas y estrellas del pop en gira, de modo que un montaje de gala con gran escenario e iluminación completa es aquí lo habitual.
 
@@ -36,7 +36,7 @@ Justo al lado se extiende el Parque Nacional Alisher Navoi. Basta cruzar la call
 
 Las entradas y el programa del concierto se publican en iticket.uz, la principal taquilla en línea de la ciudad para conciertos y teatro. El sitio dispone de interfaz en inglés y muestra la sala asiento por asiento, lo que permite comparar el patio de butacas, la zona más cercana al escenario, con los anfiteatros superiores.
 
-Los precios dependen de la sección y figuran en iticket.uz, no en esta guía. Cuando se trata de una cantante con tantos seguidores en su país, las butacas centrales próximas al pasillo suelen ser las primeras en agotarse. Quienes compran en iticket.uz reciben normalmente una entrada electrónica que se escanea en el acceso.
+ Cuando se trata de una cantante con tantos seguidores en su país, las butacas centrales próximas al pasillo suelen ser las primeras en agotarse. Quienes compran en iticket.uz reciben normalmente una entrada electrónica que se escanea en el acceso.
 
 ## Cómo llegar en enero
 
@@ -46,14 +46,14 @@ La mayoría de los visitantes alojados cerca de la plaza Amir Temur o en la zona
 
 En Taskent, enero es un mes frío: al anochecer la temperatura suele rondar los cero grados, y a veces nieva. Como la explanada está muy expuesta al viento, casi todos los asistentes acuden con un abrigo grueso.
 
-## Cómo transcurre una noche de gala en Taskent
+## Cómo transcurre una noche de concierto en Taskent
 
-Las galas uzbekas siguen su propio ritmo, y conocerlo ayuda a disfrutar más de la velada.
+Los conciertos uzbekos siguen su propio ritmo, y conocerlo ayuda a disfrutar más de la velada.
 
 - **Primero, el guardarropa.** Las salas de construcción soviética cuentan con un *garderob* atendido por personal, y lo normal es dejar allí el abrigo en lugar de llevarlo a la butaca. La cola más larga de la noche es la que se forma ahí tras la última canción.
 - **Las flores, al escenario.** Entre canción y canción, los admiradores se acercan a entregar ramos a la cantante, un gesto muy bien recibido. En las floristerías de toda la ciudad venden ramos ya envueltos.
-- **Vestimenta elegante.** En esta sala el público se arregla para las galas: muchos acuden con chaqueta, vestido y zapatos bien lustrados, no con ropa informal.
-- **Idioma.** En galas uzbekas como esta, las canciones y las intervenciones desde el escenario son mayoritariamente en uzbeko. Buena parte del público entiende el ruso. Unas pocas palabras, como *rahmat* (gracias), se agradecen en el guardarropa y en los taxis.
+- **Vestimenta elegante.** En esta sala el público se arregla para los conciertos: muchos acuden con chaqueta, vestido y zapatos bien lustrados, no con ropa informal.
+- **Idioma.** En conciertos uzbekos como este, las canciones y las intervenciones desde el escenario son mayoritariamente en uzbeko. Buena parte del público entiende el ruso. Unas pocas palabras, como *rahmat* (gracias), se agradecen en el guardarropa y en los taxis.
 - **Pago.** El efectivo en som uzbekos se acepta en todas partes. Las tarjetas locales Uzcard y Humo están muy extendidas, mientras que las extranjeras no siempre funcionan en los quioscos pequeños.
 
 Con los grandes temas aparecen los teléfonos móviles, y el público de aquí suele corear las canciones que conoce.

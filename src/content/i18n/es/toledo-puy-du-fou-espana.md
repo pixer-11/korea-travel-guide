@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: toledo-puy-du-fou-espana
-srcHash: 'd1837c2d6d9c'
+srcHash: '7bb10d11d348'
 title: 'Puy du Fou España: Guía de Viaje de Toledo (4,5★)'
-description: 'Puy du Fou España es un parque temático histórico a las afueras de Toledo, junto a la salida 13 de la CM-40, construido en torno a grandes espectáculos escénicos al aire libre en lugar de atracciones mecánicas. 4,5★ (35.576 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Puy du Fou España es un parque temático histórico a las afueras de Toledo, junto a la salida 13 de la CM-40, construido en torno a grandes espectáculos escénicos al aire libre en lugar de atracciones mecánicas. Cierra los lunes y martes, abre desde las 11:00 (9:30 los sábados) hasta bien entrada la madrugada, y los fines de semana son los momentos de mayor afluencia, de 10:00 a 23:00, por lo que visitarlo un miércoles o un jueves permite disfrutar de los mismos espectáculos con colas más cortas. Conviene reservar un día completo, o mejor dos si también se quiere ver el espectáculo nocturno.
+description: 'Puy du Fou España es un parque temático histórico a las afueras de Toledo, junto a la salida 13 de la CM-40, construido en torno a grandes espectáculos escénicos en lugar de atracciones mecánicas. 4,5★ (35.576 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Puy du Fou España es un parque temático histórico a las afueras de Toledo, junto a la salida 13 de la CM-40, construido en torno a grandes espectáculos escénicos en lugar de atracciones mecánicas. Los días y horarios de apertura varían según la fecha, así que conviene consultar el calendario del parque y elegir un miércoles o un jueves en que esté abierto para evitar las aglomeraciones del fin de semana. Conviene reservar un día completo, o mejor dos si también se quiere ver el espectáculo nocturno.
 faq:
   - q: ¿Cómo se llega a Puy du Fou España desde Madrid o Toledo?
     a: En coche, por la autovía CM-40, salida 13, que deja al visitante justo en el parque, con aparcamiento in situ. El trayecto desde Madrid dura aproximadamente una hora, y desde el centro de Toledo es un trayecto corto.
   - q: ¿Qué días cierra Puy du Fou España?
-    a: Los lunes y martes de cada semana. El parque funciona de miércoles a domingo, con un horario que se extiende desde la apertura hasta la 1:00 para dar cabida al espectáculo nocturno.
+    a: Los días y horarios de apertura varían según la fecha. Figuran en el calendario del parque en puydufouespana.com, así que conviene consultarlo antes de elegir el día de la visita.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Los fines de semana, especialmente el sábado, son los de mayor afluencia, aproximadamente de 10:00 a 23:00. Visitarlo un miércoles o un jueves permite ver los mismos espectáculos con mucha menos competencia por los asientos.
+    a: Los fines de semana, especialmente los sábados, son los días de mayor afluencia. Un miércoles o un jueves en que el parque esté abierto resulta mucho más fácil conseguir asiento.
   - q: ¿Tiene el sábado un horario de apertura distinto?
-    a: Sí, el sábado abre a las 9:30 en lugar de las 11:00 habituales, la apertura más temprana de la semana. Merece la pena aprovechar esos 90 minutos extra, ya que el sábado es también el día de mayor afluencia.
+    a: La hora de apertura de los sábados depende de la fecha. Merece la pena llegar justo cuando abren las puertas, ya que el sábado es también el día de mayor afluencia.
   - q: ¿Cuánto tiempo conviene reservar para visitar el parque?
-    a: Un día completo como mínimo, ya que el horario se organiza en torno a espectáculos programados y no a atracciones que se puedan recorrer deprisa. Si se quiere ver el gran final nocturno, conviene quedarse hasta la noche y planear la visita como una jornada completa que se prolonga hasta la noche.
+    a: Un día completo como mínimo, ya que el horario se organiza en torno a espectáculos programados y no a atracciones que se puedan recorrer deprisa. Si se quiere ver el gran final nocturno, conviene reservar el día entero para visitar el parque y quedarse hasta la noche. Para ver El Sueño de Toledo se necesita una entrada específica o una entrada combinada que incluya tanto el parque de día como el espectáculo.
 ---
 
-Puy du Fou España no tiene ni una sola montaña rusa. Lo que sí tiene es una sucesión de anfiteatros al aire libre, cada uno de ellos dedicado a un capítulo distinto de la historia de España, con actores en directo, caballos, aves rapaces y suficiente pirotecnia como para olvidar que se está sentado en una ladera a las afueras de Toledo y no presenciando un asedio o una batalla naval de verdad.
+Puy du Fou España no tiene ni una sola montaña rusa. Lo que sí tiene es una combinación de teatros cubiertos y anfiteatros al aire libre, en cada uno de los cuales se representa un capítulo distinto de la historia de España, con actores en directo, caballos, aves rapaces y suficiente pirotecnia como para olvidar que se está en una ladera a las afueras de Toledo y no presenciando un asedio o una batalla naval de verdad.
 
-El parque es la sede española del original francés de Vendée, y sigue la misma fórmula: nada de atracciones mecánicas ni salones recreativos, solo una serie de espectáculos de entre 30 y 50 minutos que se representan varias veces al día con un amplio elenco de actores y animales. El visitante se desplaza de un anfiteatro a otro siguiendo un horario, en una experiencia que se parece más a un pequeño festival de teatro que a un parque de atracciones convencional.
+El parque es la sede española del original francés de Vendée, y sigue la misma fórmula: nada de atracciones mecánicas ni salones recreativos, solo una serie de espectáculos de entre 30 y 50 minutos que se representan varias veces al día con un amplio elenco de actores y animales. El visitante se desplaza de un espacio escénico a otro siguiendo un horario, en una experiencia que se parece más a un pequeño festival de teatro que a un parque de atracciones convencional.
 
 ## Cómo llegar y orientarse
 
@@ -34,41 +34,41 @@ Hay aparcamiento en el recinto. Conviene llegar con el horario de espectáculos 
 
 ## Los espectáculos son la razón de ser del parque
 
-Cada anfiteatro está concebido para una única producción, de modo que las gradas, la iluminación e incluso el propio terreno (arena, agua, césped) se adaptan a esa historia en concreto. Cabe esperar caballos al galope, aves rapaces que sobrevuelan al público a baja altura y coreografías con todo el elenco, con espadas, tambores y fuego.
+Cada espacio escénico está concebido para una única producción, de modo que la disposición de los asientos, la iluminación e incluso el propio escenario se adaptan a esa historia en concreto. Cabe esperar caballos al galope, aves rapaces que sobrevuelan al público a baja altura y coreografías con todo el elenco, con espadas, tambores y fuego.
 
-Como aquí no hay colas de atracciones que consuman el tiempo, el verdadero reto logístico es la sincronización horaria: los espectáculos siguen un calendario fijo y no se puede estar en dos anfiteatros a la vez. Lo recomendable es coger el programa del día nada más entrar y organizar la ruta en torno a las dos o tres producciones que más interesen, completando los huecos con los espectáculos más breves.
+Como aquí no se pierde tiempo haciendo cola para las atracciones, el verdadero reto es cuadrar los horarios. Los espectáculos tienen un horario fijo y no se puede estar en dos espacios escénicos a la vez. Lo recomendable es coger el programa del día nada más entrar y organizar la ruta en torno a las dos o tres producciones que más interesen, completando los huecos con los espectáculos más breves.
 
 ## El gran final nocturno y cómo condiciona la jornada
 
-Los días en que se representa, el espectáculo de la noche es la razón por la que el horario se extiende hasta la 1:00. Se trata de un espectáculo nocturno a gran escala, con una iluminación y unos efectos que simplemente no funcionarían de día, y suele ser el último punto del programa.
+Los días en que se representa el espectáculo nocturno del parque, El Sueño de Toledo, para verlo se necesita una entrada específica o una entrada combinada que incluya también el acceso al parque de día. Se trata de un espectáculo nocturno a gran escala, con una iluminación y unos efectos que simplemente no funcionarían de día, y suele ser el último punto del programa.
 
 Quien quiera verlo debe planear quedarse hasta después de la cena, en lugar de plantear la visita como una escapada rápida de tarde. Esto implica asumir la jornada completa: llegar a la apertura, ir viendo los espectáculos diurnos, comer en el propio recinto y cerrar la noche con el gran final.
 
-## La apertura anticipada del sábado
+## Cómo planear una visita en sábado
 
-El sábado es el único día en que el parque abre a las 9:30 en lugar de a las 11:00, noventa minutos antes que el resto de los días de apertura. Esa apertura anticipada existe precisamente porque el sábado es también el día de mayor afluencia, con un aumento constante del público desde las 10:00 hasta las 23:00.
+El horario de los sábados depende de la fecha, así que conviene consultar el calendario en puydufouespana.com antes de salir. El sábado es también el día de mayor afluencia y el número de visitantes aumenta de forma constante desde la apertura.
 
-Para quien visite el parque en sábado, conviene aprovechar esa franja horaria temprana. Entrar justo a las 9:30 permite tomar ventaja en los primeros espectáculos del día antes de que llegue el grueso del público.
+Si se visita el parque en sábado, conviene llegar a la hora de apertura. Entrar en cuanto abren las puertas permite adelantarse al grueso del público para ver los primeros espectáculos del día.
 
-- De miércoles a viernes y domingo: apertura a las 11:00
-- Sábado: apertura a las 9:30, la más temprana de la semana
-- Lunes y martes: cierre total, así que no conviene planear una visita ninguno de estos dos días
-- Momento de mayor afluencia: los sábados, aproximadamente de 10:00 a 23:00
+- Comprobar qué días abre el parque durante el viaje
+- Consultar las horas de apertura y cierre de la fecha elegida
+- Comprobar si esa noche se representa El Sueño de Toledo
+- Prever más tiempo para las colas los sábados
 
 ## Elegir el día para esquivar las multitudes
 
-Tratándose de un parque tan popular y bien valorado, el consejo sincero no pasa por buscar una entrada secreta, sino por elegir bien el día. La larga franja de mayor afluencia del sábado (de 10:00 a 23:00) lo convierte en el día más difícil para moverse con soltura entre anfiteatros sin hacer cola por un asiento.
+En un parque tan popular como este, elegir bien el día importa más que encontrar una entrada secreta. La gran afluencia de público del sábado hace que sea el día más difícil para moverse con soltura entre espacios escénicos sin hacer cola para conseguir asiento.
 
-Visitarlo un miércoles o un jueves permite disfrutar de los mismos espectáculos con notablemente más margen, ya que el parque ha permanecido cerrado los dos días anteriores y todavía no ha llegado la avalancha del fin de semana. Si el sábado es la única opción posible, la apertura de las 9:30 es la mejor herramienta: conviene llegar justo cuando abren las puertas y no a media mañana.
+Visitar el parque un miércoles o un jueves en que esté abierto permite recorrerlo con mucha más tranquilidad, antes de que llegue la avalancha del fin de semana. Si el sábado es la única opción, conviene llegar justo cuando abren las puertas.
 
 ## Comer y sentarse según exige el horario de espectáculos
 
 Como la jornada se organiza en torno a horarios fijos de espectáculos y no a colas de atracciones que se recorren libremente, las comidas funcionan aquí de forma distinta a la de un parque temático convencional. Se come en los huecos entre producciones, así que conviene revisar el programa en busca de un descanso natural de una hora o más y encajar la comida en esa franja, en lugar de perder tiempo de un espectáculo que realmente se quería ver.
 
-Los restaurantes y puestos de comida del recinto están pensados para este ritmo, y muchos visitantes optan por un enfoque tipo pícnic para los huecos más cortos entre espectáculos consecutivos. Los asientos dentro de cada anfiteatro no suelen estar reservados dentro del grupo de entrada, así que llegar diez o quince minutos antes del espectáculo, en lugar de justo a la hora de inicio, garantiza una mejor vista de los caballos y la pirotecnia.
+Los restaurantes y puestos de comida del recinto se adaptan a este ritmo, y muchos visitantes llevan un pícnic para los huecos más cortos entre espectáculos. En cada espacio escénico, los espectadores de un mismo grupo de entrada suelen poder elegir asiento libremente, así que llegar diez o quince minutos antes del espectáculo, en lugar de justo a la hora de inicio, permite ver mejor los caballos y la pirotecnia.
 
 ## Antes de reservar
 
-Conviene confirmar el calendario vigente antes de fijar una fecha. Los parques construidos en torno a representaciones en vivo al aire libre suelen ajustar qué espectáculos se representan cada día, y el gran final nocturno en particular puede no representarse en todas las fechas de apertura.
+Conviene confirmar el calendario vigente antes de fijar una fecha. Los parques construidos en torno a representaciones en vivo suelen ajustar qué espectáculos se representan cada día, y el gran final nocturno en particular puede no representarse en todas las fechas de apertura.
 
-Conviene llevar ropa de abrigo por capas si se va a quedar para el espectáculo de la noche, ya que una noche en Toledo refresca rápido tras un día entero de sol, y los anfiteatros son al aire libre. El calzado cómodo importa aquí más que en un parque basado en atracciones, ya que se camina entre anfiteatros por un recinto grande y con desniveles durante todo el día.
+Si se piensa asistir al espectáculo nocturno, conviene llevar ropa para vestirse por capas, ya que en Toledo refresca rápido al caer la tarde y algunos espectáculos son al aire libre. El calzado cómodo importa aquí más que en un parque basado en atracciones, ya que se pasa el día caminando de un espacio escénico a otro por un recinto grande y con desniveles.

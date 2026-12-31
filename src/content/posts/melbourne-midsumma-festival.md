@@ -35,17 +35,18 @@ faq:
   - q: What are the Midsumma Festival 2027 dates?
     a: The 2027 dates are January 17 to February 7. That covers 22 days, with more than 200 events at over 130 venues in Melbourne and Victoria.
   - q: When and where are the big outdoor events?
-    a: Midsumma Carnival is at Alexandra Gardens on January 17. Pride March is in St Kilda on January 31, and Victoria's Pride Street Party is in Fitzroy/Collingwood on February 7.
+    a: Midsumma Carnival is at Alexandra Gardens on January 17 from 11am to 9pm. Pride March is in St Kilda on January 31 from 10am to about 1pm, with celebrations in Catani Gardens until 3pm. Victoria's Pride Street Party is in Fitzroy/Collingwood on February 7.
   - q: Where are tickets and the full programme listed?
     a: The organiser, Midsumma Festival, publishes the programme, venues and ticket links on its official site. Prices for each event are posted on that event's listing.
   - q: How do I get to Pride March in St Kilda?
-    a: Tram routes 96 and 16 run from central Melbourne to Fitzroy Street in St Kilda. Most spectators take the tram because the streets nearby are closed or crowded.
+    a: Tram routes 96 and 16 run from central Melbourne to Fitzroy Street in St Kilda. On the day of Pride March, January 31, trams do not run along Fitzroy Street from about 10am to 2:30pm. Most spectators take the tram because the streets nearby are closed or crowded.
   - q: How do I reach Alexandra Gardens for the Carnival?
     a: Walk from Flinders Street Station across Princes Bridge to the south bank of the Yarra. The gardens run along the river beside Boathouse Drive.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.midsumma.org.au
+updatedDate: '2026-12-31'
 ---
 
 ## Three weeks, 130-plus venues
@@ -62,9 +63,9 @@ The programme mixes theatre, cabaret, visual art, talks, parties and community e
 
 The routes are simple. Alexandra Gardens is a riverside lawn on the south bank of the Yarra, beside Boathouse Drive. From Flinders Street Station you cross Princes Bridge, with Federation Square behind you, and the gardens open up on your left along the water.
 
-Pride March belongs to St Kilda, the bayside suburb south of the CBD. Tram routes 96 and 16 run from the city to Fitzroy Street, the broad, tree-lined main road that leads down toward the foreshore. Spectators usually pack the footpaths along the route well before the first groups appear.
+Pride March belongs to St Kilda, the bayside suburb south of the CBD. Tram routes 96 and 16 run from the city to Fitzroy Street, the broad, tree-lined main road that leads down toward the foreshore. On January 31 they do not run along it between about 10am and 2:30pm. Spectators usually pack the footpaths along the route well before the first groups appear.
 
-The closing Street Party is in the inner north, where Smith Street forms the border between Fitzroy and Collingwood. Tram route 86 runs the length of Smith Street from the CBD. Both suburbs are dense with pubs, bars and terrace houses, so the crowd often spills into the surrounding blocks once the party winds down.
+The closing Street Party is in the inner north, where Smith Street forms the border between Fitzroy and Collingwood. Tram route 86 runs the length of Smith Street from the CBD. On February 7, the day of the street party, buses replace it between stop 11 at Melbourne Museum and stop 25. Both suburbs are dense with pubs, bars and terrace houses, so the crowd often spills into the surrounding blocks once the party winds down.
 
 ## Tickets, programme and venues
 

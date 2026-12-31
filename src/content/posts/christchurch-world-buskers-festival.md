@@ -26,12 +26,12 @@ gallery: []
 tags:
   - christchurch
   - event
-quickAnswer: The World Buskers Festival in Christchurch has dates of January 21-31, 2027, and its performances are spread across the central city. The programme covers circus, comedy, cabaret, music and street theatre. Ticketed shows are sold through Ticketek at premier.ticketek.co.nz, and many outdoor street shows run on the pass-the-hat model.
+quickAnswer: The World Buskers Festival in Christchurch has dates of January 21-31, 2027, and its performances are spread across the central city. The programme covers circus, comedy, cabaret, music and street theatre. Ticketed shows use Ticketek or Eventfinda, and outdoor street shows run on the pass-the-hat model from January 22.
 faq:
   - q: When is the World Buskers Festival in 2027?
-    a: The dates are January 21-31, 2027, in central Christchurch, New Zealand. The programme covers both weekends in that stretch.
+    a: The dates are January 21-31, 2027, in central Christchurch, New Zealand. The opening gala is at 7:30pm on Thursday January 21 at the Isaac Theatre Royal, and street performances run from Friday January 22 to Sunday January 31.
   - q: Where are World Buskers Festival tickets sold?
-    a: Ticketed shows are sold through Ticketek at premier.ticketek.co.nz, which lists each paid show's venue and session times. Outdoor street shows need no ticket and work on a pass-the-hat basis.
+    a: Ticketek sells tickets for the opening gala, while Eventfinda handles shows including Chooks. Children need their own tickets for ticketed shows. Outdoor street shows need no ticket and work on a pass-the-hat basis.
   - q: Do the street shows cost anything?
     a: There's no entry charge for outdoor shows. At the end the performer passes the hat, and audiences give what they feel the show was worth. Many buskers carry a card reader or QR code as well as taking cash.
   - q: How long do people usually spend at the festival?
@@ -40,6 +40,7 @@ faq:
     a: Riverside Market on Oxford Terrace is good for food between shows. The Margaret Mahy Family Playground sits on the Avon riverside, and the Botanic Gardens and Hagley Park are a short walk west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A circle forms on the pavement
@@ -50,17 +51,17 @@ The festival is one of the longest-running events of its kind in the Southern He
 
 ## Dates, tickets and the programme
 
-The dates are January 21-31, 2027. The programme covers both weekends of that stretch, so there are two Saturday-and-Sunday blocks for visitors who can only come at the weekend.
+The dates are January 21-31, 2027. The opening gala is at 7:30pm on Thursday January 21 at the Isaac Theatre Royal, and street performances run from Friday January 22. The programme covers both weekends of that stretch, so there are two Saturday-and-Sunday blocks for visitors who can only come at the weekend.
 
-Ticketed shows are sold through Ticketek, at premier.ticketek.co.nz. That listing is where the paid shows appear with their venues and session times. The outdoor street shows don't need a ticket. They run on the hat, which is explained below.
+Ticketek sells tickets for the opening gala, while Eventfinda handles shows including Chooks, and each show's page on the festival site links to the right seller. Children need their own tickets for ticketed shows. The outdoor street shows don't need a ticket. They run on the hat, which is explained below.
 
 - **Street shows:** walk up, sit down, pay what you think the show was worth at the end
-- **Ticketed shows:** sold on Ticketek, held at a fixed venue and time
+- **Ticketed shows:** booked through each show's own link, held at a fixed venue and time
 - **Full schedule:** the festival publishes the act list and pitch times in its programme
 
 ## Where the shows happen
 
-The festival is spread through the city centre, not fenced into one ground. Over the years that has meant pitches around the rebuilt central city, near the Avon River and the cultural precinct on Worcester Boulevard. The exact pitch map and indoor venues for this edition are printed in the programme. The Ticketek listing names the venue for each paid show.
+The festival is spread through the city centre, not fenced into one ground. Over the years that has meant pitches around the rebuilt central city, near the Avon River and the cultural precinct on Worcester Boulevard. The exact pitch map and indoor venues for this edition are printed in the programme. Each ticketed show's programme page gives its venue.
 
 Everything sits within a flat walk. Central Christchurch is low and level, laid out on a grid, with the Avon River winding through it. Most festival-goers move between pitches on foot and catch three or four shows in an afternoon. Wide pedestrian streets make that easy, even with a pushchair.
 

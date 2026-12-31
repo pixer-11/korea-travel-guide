@@ -1,6 +1,6 @@
 ---
 title: 'Tata Mumbai Marathon: Dates, Tickets & Venue (Mumbai)'
-description: The 22nd Tata Mumbai Marathon is on Sunday, January 17, 2027. Marathon and half start in waves from 5am, entries have closed, and bibs need a booked slot.
+description: The 22nd Tata Mumbai Marathon is on Sunday, January 17, 2027. Marathon and half start in waves from 5am, and bib collection needs a booked slot.
 country: India
 region: Mumbai
 category: event
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - mumbai
   - event
-quickAnswer: The 22nd Tata Mumbai Marathon takes place in Mumbai on Sunday, January 17, 2027. The marathon and the half marathon start in waves from 5am, and their start line closes at 5:30am. Entries have closed, and runners collect their bibs in person at the event's Expo from January 14 to 16, in time slots booked beforehand. Watching from the roadside is free, and Marine Drive is the classic place to stand.
+quickAnswer: The 22nd Tata Mumbai Marathon takes place in Mumbai on Sunday, January 17, 2027. The marathon and the half marathon start in waves from 5am, and their start line closes at 5:30am. Runners usually collect their own bibs at the event's Expo from January 14 to 16, in time slots booked beforehand. Watching from the roadside is free, and Marine Drive is the classic place to stand.
 faq:
   - q: When is the Tata Mumbai Marathon 2027?
     a: The 22nd edition takes place in Mumbai on Sunday, January 17, 2027. Marathon and half marathon runners set off in waves from 5am, before the day's heat and humidity build, and the start line closes at 5:30am.
   - q: How do entries and bib collection work?
-    a: Runners enter through the official Tata Mumbai Marathon site, run by organiser Procam International. For 2027 the half marathon closed on August 18, 2026 and the marathon on November 5. Bibs are collected in person at the Expo from January 14 to 16, in a time slot chosen beforehand. Spectators don't need tickets to watch from the roadside.
+    a: Runners enter through the official Tata Mumbai Marathon site, run by organiser Procam International. The registration deadlines for 2027 were August 18, 2026 for the half marathon and November 5, 2026 for the marathon. Runners normally collect their own bibs at the Expo from January 14 to 16, in a time slot chosen beforehand. A representative can collect for a runner who cannot attend. Spectators don't need tickets to watch from the roadside.
   - q: Where does the race start and finish?
     a: For 2027 the organiser names CSMT as start and finish of the elite marathon. In 2026 the amateur marathon also started there and ended on MG Road, near Bombay Gymkhana, while the half marathon went from Mahim Reti Bunder to OCS Chowki in South Mumbai. The full marathon runs along Marine Drive and past Haji Ali and, since 2026, over the Coastal Road as well as the Bandra-Worli Sea Link.
   - q: What is the best way to reach the course on race day?
@@ -41,7 +41,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-28'
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 eventVenue: Chhatrapati Shivaji Terminus (CSMT)
 ---
 
@@ -53,7 +53,7 @@ The marathon and the half marathon start in waves from 5am, in the dark, because
 
 ## Entries, categories and bibs
 
-Runners enter on the official Tata Mumbai Marathon site, run by organiser Procam International, and entries for 2027 have closed. The marathon and the half marathon take only runners with a timing certificate from an earlier race. The categories are:
+Runners enter on the official Tata Mumbai Marathon site, run by organiser Procam International. The 2027 registration deadlines were August 18, 2026 for the half marathon and November 5, 2026 for the marathon. The marathon and the half marathon take only runners with a timing certificate from an earlier race. The categories are:
 
 - Full marathon (42.195 km), from age 18
 - Half marathon (21.097 km), from age 18
@@ -64,7 +64,7 @@ Runners enter on the official Tata Mumbai Marathon site, run by organiser Procam
 
 The race carries a World Athletics label. That status brings elite East African and Indian fields to the front of the start, with tens of thousands of amateurs filling in behind them.
 
-Every runner collects their own bib at the event's Expo, from Thursday, January 14 to Saturday, January 16, in a time slot chosen beforehand. The organiser asks people who live in Mumbai, Navi Mumbai and Thane to take the first two days and leaves the 16th to runners from elsewhere. On race day the start line of the marathon and the half closes at 5:30am, and long queues form at the venue gates before that. The baggage counters take only bags with the official tag from the Expo.
+Runners normally collect their own bibs at the event's Expo at University Sports Ground in Kalina, Santacruz East, in a time slot chosen beforehand. The Expo opens from 10:30am to 7pm on Thursday, January 14, from 10am to 7pm on Friday, January 15 and from 10am to 5pm on Saturday, January 16. A representative can collect for a runner who cannot attend. The organiser asks people who live in Mumbai, Navi Mumbai and Thane to take the first two days and gives runners from elsewhere priority for slots on January 16. On race day the start line of the marathon and the half closes at 5:30am, and long queues form at the venue gates before that. The baggage counters take only bags with the official tag from the Expo.
 
 ## Where to stand and how to get there
 

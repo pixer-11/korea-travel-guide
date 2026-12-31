@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mumbai-tata-mumbai-marathon
-srcHash: 'ec303d979aaa'
+srcHash: '023165487186'
 title: 'Maratón Tata de Bombay: fechas, inscripciones y sede (Bombay)'
-description: El 22.º Maratón Tata de Bombay es el 17 de enero de 2027. El maratón y el medio salen por oleadas desde las 5:00; inscripciones cerradas y dorsal con hora reservada.
-quickAnswer: La 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon) es el domingo 17 de enero de 2027. El maratón y el medio maratón salen por oleadas desde las 5:00, y su línea de salida cierra a las 5:30. Las inscripciones están cerradas, y cada corredor recoge su dorsal en persona en la Expo de la carrera, del 14 al 16 de enero, en una franja horaria elegida de antemano. Seguir la prueba desde la calle es gratis, y el lugar clásico para hacerlo es Marine Drive.
+description: El 22.º Maratón Tata de Bombay es el 17 de enero de 2027. Las salidas por oleadas del maratón y del medio maratón son a partir de las 5:00 y para recoger el dorsal hay que reservar hora.
+quickAnswer: La 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon) es el domingo 17 de enero de 2027. El maratón y el medio maratón salen por oleadas desde las 5:00, y su línea de salida cierra a las 5:30. Los corredores suelen recoger su propio dorsal en la Expo de la carrera, del 14 al 16 de enero, en una franja horaria reservada de antemano. Seguir la prueba desde la calle es gratis, y el lugar clásico para hacerlo es Marine Drive.
 faq:
   - q: ¿Cuándo se celebra el Maratón Tata de Bombay 2027?
     a: La cita de la 22.ª edición es en Bombay el domingo 17 de enero de 2027. El maratón y el medio maratón salen por oleadas desde las 5:00, antes de que aprieten el calor y la humedad, y la línea de salida cierra a las 5:30.
   - q: ¿Cómo funcionan la inscripción y la recogida del dorsal?
-    a: Los corredores se inscriben en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora Procam International. Para 2027, el plazo del medio maratón terminó el 18 de agosto de 2026 y el del maratón, el 5 de noviembre. El dorsal se recoge en persona en la Expo, del 14 al 16 de enero, en una franja horaria elegida de antemano. El público no necesita entrada para ver la carrera desde la calle.
+    a: Los corredores se inscriben en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora Procam International. Las fechas límite de inscripción para la edición de 2027 fueron el 18 de agosto de 2026 para el medio maratón y el 5 de noviembre de 2026 para el maratón. Los corredores suelen recoger su propio dorsal en la Expo, del 14 al 16 de enero, en una franja horaria elegida de antemano. Si un corredor no puede acudir, un representante puede recogerlo en su nombre. El público no necesita entrada para ver la carrera desde la calle.
   - q: ¿Dónde están la salida y la meta?
     a: Para 2027, la organización señala la CSMT como salida y meta del maratón de élite. En 2026, el maratón popular también salió de allí y terminó en MG Road, cerca del Bombay Gymkhana, y el medio maratón fue de Mahim Reti Bunder a OCS Chowki, en el sur de Bombay. El maratón completo pasa por Marine Drive y Haji Ali y, desde 2026, recorre la Coastal Road además del puente marítimo Bandra-Worli (Bandra-Worli Sea Link).
   - q: ¿Cuál es la mejor manera de llegar al recorrido el día de la carrera?
@@ -26,7 +26,7 @@ Como la humedad de Bombay se dispara en cuanto amanece, el maratón y el medio m
 
 ## Inscripciones, categorías y dorsales
 
-La inscripción se hace en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora, Procam International, y la de 2027 está cerrada. El maratón y el medio maratón solo admiten a corredores con un certificado de tiempo de una carrera anterior. Las categorías son estas:
+La inscripción se hace en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora, Procam International. Las fechas límite de inscripción para la edición de 2027 fueron el 18 de agosto de 2026 para el medio maratón y el 5 de noviembre de 2026 para el maratón. El maratón y el medio maratón solo admiten a corredores con un certificado de tiempo de una carrera anterior. Las categorías son estas:
 
 - Maratón (42,195 km), desde los 18 años
 - Medio maratón (21,097 km), desde los 18 años
@@ -37,7 +37,7 @@ La inscripción se hace en la web oficial del Maratón Tata de Bombay, a cargo d
 
 La prueba cuenta con una etiqueta de World Athletics. Gracias a ella, en cabeza de la salida se sitúan atletas de élite del este de África y de la India, seguidos por decenas de miles de corredores aficionados.
 
-Cada corredor recoge su propio dorsal en la Expo de la carrera, del jueves 14 al sábado 16 de enero, en una franja horaria elegida de antemano. La organización pide a quienes viven en Bombay, Navi Mumbai y Thane que acudan los dos primeros días y reserva el 16 para los que vienen de fuera. El día de la carrera, la línea de salida del maratón y del medio maratón cierra a las 5:30, y antes se forman largas colas en los accesos al recinto. El guardarropa solo acepta bolsas con la etiqueta oficial que se entrega en la Expo.
+Los corredores suelen recoger su propio dorsal en la Expo de la carrera, en el University Sports Ground de Kalina, en Santacruz East, en una franja horaria elegida de antemano. El horario de la Expo es de 10:30 a 19:00 el jueves 14 de enero, de 10:00 a 19:00 el viernes 15 de enero y de 10:00 a 17:00 el sábado 16 de enero. Si un corredor no puede acudir, un representante puede recoger el dorsal en su nombre. La organización pide a quienes viven en Bombay, Navi Mumbai y Thane que acudan los dos primeros días y da prioridad a los corredores que vienen de fuera para reservar las franjas horarias del 16 de enero. El día de la carrera, la línea de salida del maratón y del medio maratón cierra a las 5:30, y antes se forman largas colas en los accesos al recinto. El guardarropa solo acepta bolsas con la etiqueta oficial que se entrega en la Expo.
 
 ## Dónde ponerse y cómo llegar
 

@@ -33,16 +33,17 @@ faq:
   - q: Where is the venue?
     a: All three days are at The Corner Bank in Toronto, a cue sports venue where spectators sit close to the tables.
   - q: Where is ticket and entry information published?
-    a: The organiser, the World Professional Billiards and Snooker Association, publishes ticket and entry information on wpbsa.com.
+    a: The Pan American Billiards & Snooker Association (PABSA) runs the event, and players enter through CloudSnooker.
   - q: What should spectators know about etiquette?
     a: Phones stay silent and flash stays off. Spectators keep still and quiet while a player is on a shot and move between tables only after the shot is played. Applause follows good pots and won frames, never an opponent's miss.
   - q: How do visitors get around Toronto during the event?
     a: The UP Express links Pearson Airport to Union Station. TTC subway Lines 1 and 2 cover central Toronto, and the underground PATH walkways help downtown visitors avoid the January cold.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
-## Three days for a professional tour card
+## Three days on the road to the Global Play-Offs
 
 This is snooker at the level where careers start. The World Snooker Q Tour is the qualifying circuit run by the World Professional Billiards and Snooker Association (WPBSA). Its Americas leg gives players from across the continent a route toward the professional ranks.
 
@@ -52,7 +53,7 @@ Event 1 is the first 2027 stop on that leg. Players aren't here for television m
 
 The dates are January 22-24, 2027, and the venue for all three days is The Corner Bank in Toronto. Three days is the usual length for an open-entry ranking event. Early rounds thin a large field quickly, and the later stages narrow to a single table.
 
-The WPBSA publishes the schedule, the draw, results and any ticket information on wpbsa.com. Match start times and the order of play sit there too. Those details are fixed by the organiser, not by the venue.
+The WPBSA publishes the schedule, the draw and results on wpbsa.com. Match start times and the order of play sit there too. Those details are fixed by the organiser, not by the venue.
 
 ## The Corner Bank on tournament weekend
 
@@ -82,7 +83,7 @@ Getting around is simple. Most out-of-town fans use these routes:
 - **Across the city:** the TTC subway's Line 1 (Yonge–University) and Line 2 (Bloor–Danforth) cover the central grid, and streetcars fill the gaps.
 - **Downtown on foot:** the PATH, a network of underground walkways, links many office towers, hotels and Union Station, so you can stay out of the cold.
 
-Toronto has hotels at every price level downtown and along the subway lines. Fans usually pick a base near the TTC line that reaches the venue fastest. Between sessions, there's food in the neighbourhoods along the subway: Kensington Market, Chinatown on Spadina Avenue and the St. Lawrence Market near Union Station.
+Toronto has hotels downtown and along the subway lines. Fans usually pick a base near the TTC line that reaches the venue fastest. Between sessions, there's food in the neighbourhoods along the subway: Kensington Market, Chinatown on Spadina Avenue and the St. Lawrence Market near Union Station.
 
 ## Why Canada and snooker fit
 

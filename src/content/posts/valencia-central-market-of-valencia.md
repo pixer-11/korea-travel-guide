@@ -72,36 +72,22 @@ quickAnswer: >-
   hour to wander the stalls and grab something to eat standing up.
 faq:
   - q: What are the opening hours for the Central Market of Valencia?
-    a: >-
-      It's open 7:30am to 3pm Monday through Saturday. It's closed all day
-      Sunday, so plan any visit around a weekday or Saturday morning.
+    a: It's open 7:30am to 3pm Monday through Saturday. It's closed all day Sunday, so plan any visit around a weekday or Saturday morning.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at the 7:30am opening on weekdays is calmest. Weekends get busy
-      between 10am and 3pm, so aim to arrive as close to opening as you can if
-      Saturday is your only option.
+    a: Right at the 7:30am opening on weekdays is calmest. Weekends get busy between 10am and 3pm, so aim to arrive as close to opening as you can if Saturday is your only option.
   - q: How long should I spend at the market?
-    a: >-
-      An hour covers a decent lap of the stalls plus a stand-up bite. Add 20-30
-      minutes if you want to sit down at Central Bar or linger over the
-      architecture.
-  - q: 'Is the market good for a sit-down meal, not just snacking?'
-    a: >-
-      Central Bar inside the market, run by chef Ricard Camarena, offers tapas
-      built around what's fresh that day, but seating is limited and it closes
-      when the market does at 3pm.
+    a: An hour covers a decent lap of the stalls plus a stand-up bite. Add 20-30 minutes if you want to sit down at Central Bar or linger over the architecture.
+  - q: Is the market good for a sit-down meal, not just snacking?
+    a: Central Bar inside the market, run by chef Ricard Camarena, offers tapas built around what's fresh that day, but seating is limited. It opens from 9am to 3pm Monday to Saturday.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Lonja de la Seda, a Gothic silk exchange and UNESCO site, is directly
-      across the square. The Torres de Serranos and Plaza Redonda are both a
-      short walk away in Ciutat Vella.
+    a: The Lonja de la Seda, a Gothic silk exchange and UNESCO site, is directly across the square. The Torres de Serranos and Plaza Redonda are both a short walk away in Ciutat Vella.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
-Under the dome, light comes through stained glass shaped like oranges and drops in coloured patches onto the tile floor. That's the detail that separates the Central Market of Valencia from a normal food hall: this is a working Modernista building from the early 1900s, not a themed re-creation of one, with wrought iron trusses holding up a ceiling of glass panels and a weathervane shaped like a partridge on top.
+Under the dome, light comes through stained glass shaped like oranges and drops in coloured patches onto the tile floor. That's the detail that separates the Central Market of Valencia from a normal food hall. This is a working Modernista building from the early 1900s, not a themed re-creation of one, with wrought iron trusses holding up a ceiling of glass panels and a weathervane shaped like a parrot on top.
 
-The building is arranged by category, which is the first thing to understand before you start wandering. Fish and seafood occupy their own wing, cured meats and cheeses another, fruit and vegetable stalls fill the central aisles, and a scatter of counters sell nothing but eggs, or nothing but olives, or nothing but dried fruit and nuts. Over a thousand stalls operate here in total, though not all are open every day.
+The building is arranged by category, which is the first thing to understand before you start wandering. Fish and seafood occupy their own wing, cured meats and cheeses another, fruit and vegetable stalls fill the central aisles, and a scatter of counters sell nothing but eggs, or nothing but olives, or nothing but dried fruit and nuts. There are 250 stalls in total, though not all are open every day.
 
 ## Finding your way around the wings
 
@@ -128,15 +114,15 @@ Stand under the central dome and look up before you start shopping. It's one of 
 
 ## Beating the Saturday crush
 
-This is a very popular stop on any Valencia itinerary, and the crowd data confirms it: weekends get genuinely busy between 10am and 3pm, with tour groups arriving mid-morning alongside locals doing their actual weekly shopping. Arriving close to 7:30am opening gives you the stalls with just the vendors and the early shoppers, before the aisles fill.
+Saturdays get busy between 10am and 3pm, with tour groups arriving mid-morning alongside locals doing their weekly shopping. Arriving close to 7:30am opening gives you the stalls with just the vendors and the early shoppers, before the aisles fill.
 
-Weekdays are calmer across the board than Saturday, and there is no Sunday visit possible at all, the market is closed. If Saturday is your only option, come at opening and expect the last hour before 3pm closing to be a mad scramble as vendors start packing produce away.
+Weekdays are calmer than Saturdays, and the market is closed on Sundays. If Saturday is your only option, come at opening and expect the last hour before 3pm closing to be a mad scramble as vendors start packing produce away.
 
 ## Sitting down at Central Bar
 
 Central Bar, run by chef Ricard Camarena, sits inside the market and is worth knowing about separately from the stall-hopping. It serves a compact tapas menu built from what's being sold twenty feet away that morning, things like fried artichokes or seasonal fish, cooked to order rather than displayed under glass.
 
-Seating is limited and it fills quickly once the market gets busy, so treat it as a stop for right after opening rather than a lunch backup plan. It closes when the market does, so this isn't a leisurely two-hour lunch, it's a market-hours sit-down.
+Seating is limited and it fills quickly once the market gets busy, so aim for the bar's 9am opening rather than treating it as a lunch backup plan. It closes when the market does, so leave yourself enough time to finish lunch before 3pm.
 
 ## What to skip carrying home
 

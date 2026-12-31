@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lima-karol-g-tropicoqueta-world-tour
-srcHash: 'd309edb5ac03'
-title: 'Karol G - Tropicoqueta World Tour en Lima: fechas, entradas y estadio'
-description: 'El paso del Karol G - Tropicoqueta World Tour por Lima se reduce a una sola noche: el 22 de enero de 2027, en el Estadio San Marcos, el estadio universitario de la Ciudad Universitaria, en el Cercado de Lima.'
-quickAnswer: 'El paso del Karol G - Tropicoqueta World Tour por Lima se reduce a una sola noche: el 22 de enero de 2027, en el Estadio San Marcos, el estadio universitario de la Ciudad Universitaria, en el Cercado de Lima. Las entradas se venden a través de la ticketera oficial de la gira. Como ninguna línea de tren llega hasta las puertas, la mayoría del público acude en taxi o con aplicaciones de transporte.'
+srcHash: '43c986452027'
+title: 'Karol G: Viajando por el Mundo Tropitour en Lima: fechas, entradas y estadio'
+description: La fecha en Lima de la gira Viajando por el Mundo Tropitour de Karol G es el 22 de enero de 2027, en el Estadio San Marcos, el estadio universitario de la Ciudad Universitaria, en el Cercado de Lima.
+quickAnswer: La fecha en Lima de la gira Viajando por el Mundo Tropitour de Karol G es el 22 de enero de 2027, en el Estadio San Marcos, el estadio universitario de la Ciudad Universitaria, en el Cercado de Lima. Las entradas se venden a través de la ticketera oficial de la gira. Como ninguna línea de tren llega hasta las puertas, la mayoría del público acude en taxi o con aplicaciones de transporte.
 faq:
   - q: ¿Cuándo y dónde actúa Karol G en Lima?
-    a: La fecha del Tropicoqueta World Tour en el Estadio San Marcos es el 22 de enero de 2027. El estadio se encuentra dentro de la Ciudad Universitaria de la Universidad Nacional Mayor de San Marcos, en el Cercado de Lima.
+    a: La fecha de Viajando por el Mundo Tropitour en el Estadio San Marcos es el 22 de enero de 2027. El estadio se encuentra dentro de la Ciudad Universitaria de la Universidad Nacional Mayor de San Marcos, en el Cercado de Lima.
   - q: ¿Cómo se llega al Estadio San Marcos?
     a: Ni el metro ni ninguna otra línea ferroviaria llegan hasta las puertas, de modo que la mayoría del público recurre a Uber, Cabify, InDrive o a un taxi solicitado desde el hotel. Desde Miraflores o Barranco hay que atravesar buena parte de la ciudad, y el tráfico de las noches de concierto hace el trayecto lento. A la salida, lo habitual es alejarse unas cuadras de las puertas antes de pedir un auto.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden a través de la ticketera oficial de la gira, que también publica las zonas y los precios. En los conciertos de Lima, la reventa entre desconocidos es una fuente conocida de entradas falsas y códigos QR duplicados.
+    a: Las entradas se venden a través de Teleticket. Los menores de 6 años no pueden ingresar. En los conciertos de Lima, la reventa entre desconocidos es una fuente conocida de entradas falsas y códigos QR duplicados.
   - q: ¿Qué conviene llevar al estadio?
     a: El pasaporte o el documento de identidad, un teléfono con la entrada guardada sin conexión, un bolso pequeño y una prenda ligera para la noche. En los controles de seguridad de los estadios limeños suelen rechazarse las mochilas grandes, los paraguas y las cámaras profesionales.
   - q: ¿Dónde se alojan los visitantes que van al concierto?
@@ -44,7 +44,7 @@ Al terminar el concierto, los autos se acumulan en torno a las salidas del campu
 
 ## Entradas y qué llevar
 
-Las entradas se venden a través de la ticketera oficial de la gira, en cuya plataforma figuran las categorías y los precios. En los grandes conciertos de Lima, comprar a desconocidos en la reventa es un riesgo conocido: en la puerta aparecen entradas falsas y códigos QR duplicados, por lo que la mayoría de los fans se limita al canal oficial.
+Las entradas se venden a través de Teleticket, en cuya plataforma también figuran las categorías de asientos. Los menores de 6 años no pueden ingresar y, una vez que se sale del estadio, no se permite el reingreso. En los grandes conciertos de Lima, comprar a desconocidos en la reventa es un riesgo conocido: en la puerta aparecen entradas falsas y códigos QR duplicados, por lo que la mayoría de los fans se limita al canal oficial.
 
 La seguridad del estadio revisa a todo el mundo. Esto es lo que suele llevar el público:
 

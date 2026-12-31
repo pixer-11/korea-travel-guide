@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-westlife-25-the-anniversary-world-tour-jakarta
-srcHash: '010da9a9ace6'
+srcHash: '4258cb0d78ad'
 title: 'Westlife 25: The Anniversary World Tour en Yakarta: fechas, entradas y recinto (Yakarta)'
 description: 'La parada en Yakarta de Westlife 25: The Anniversary World Tour es el 23 de enero de 2027 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Sound Rhythm, la promotora, publica las entradas y los detalles del espectáculo en westlifestadiumshowjkt.com.'
 quickAnswer: 'La parada en Yakarta de Westlife 25: The Anniversary World Tour es el 23 de enero de 2027 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Sound Rhythm, la promotora, publica las entradas y los detalles del espectáculo en westlifestadiumshowjkt.com. Como en noche de estadio el tráfico en coche hacia Senayan avanza con muchísima lentitud, el público suele llegar en MRT o en TransJakarta por la avenida Jalan Sudirman.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto de Westlife en Yakarta?
     a: La fecha en Yakarta es el 23 de enero de 2027 y el recinto es el estadio principal Gelora Bung Karno, situado en Senayan (Yakarta Central). Sound Rhythm es la promotora del concierto.
   - q: ¿Dónde se venden las entradas?
-    a: La página oficial de venta es westlifestadiumshowjkt.com, donde Sound Rhythm publica las entradas y la información del espectáculo. En ella figuran también las categorías de localidades y los precios vigentes.
+    a: La página oficial de venta es westlifestadiumshowjkt.com, donde Sound Rhythm publica las entradas y la información del espectáculo. El nombre del comprador debe coincidir con el que figura en un documento de identidad válido.
   - q: ¿Cuál es la forma más sencilla de llegar al Gelora Bung Karno?
     a: La mayoría de los asistentes toma la línea Norte–Sur del MRT de Yakarta hasta las estaciones de Istora o Senayan, ambas en Jalan Sudirman, o bien el Corredor 1 de TransJakarta, que recorre esa misma avenida. Las noches de concierto, el tráfico en los alrededores de Senayan se vuelve muy lento.
   - q: ¿Puede afectar la lluvia al concierto?
@@ -62,7 +62,7 @@ Los asiduos a los conciertos en estadios suelen guardar en la mochila un poncho 
 
 ## Cómo moverse por el GBK la noche del concierto
 
-Los conciertos en estadios de Indonesia tienen sus propias costumbres. En la información sobre entradas de westlifestadiumshowjkt.com se explica cómo funciona el acceso a este espectáculo, incluido cualquier trámite relacionado con la entrada electrónica o la pulsera. En muchos de los grandes conciertos de Yakarta, para entrar hay que canjear la entrada o escanearla en una puerta concreta. Los asistentes se fijan bien en su número de puerta, porque rodear el estadio hasta dar con la correcta lleva su tiempo.
+Los conciertos en estadios de Indonesia tienen sus propias costumbres. En la información sobre entradas de westlifestadiumshowjkt.com se explica cómo funciona el acceso a este espectáculo, incluido cualquier trámite relacionado con la entrada electrónica o la pulsera. El nombre del comprador debe coincidir con el que figura en un documento de identidad válido. Los grupos con una única reserva deben entrar juntos con la persona que figura como compradora. Cada entrada permite acceder una sola vez. En muchos de los grandes conciertos de Yakarta, para entrar hay que canjear la entrada o escanearla en una puerta concreta. Los asistentes se fijan bien en su número de puerta, porque rodear el estadio hasta dar con la correcta lleva su tiempo.
 
 Algunas costumbres hacen la noche más llevadera:
 

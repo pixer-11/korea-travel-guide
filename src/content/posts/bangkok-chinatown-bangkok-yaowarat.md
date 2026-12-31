@@ -75,33 +75,18 @@ quickAnswer: >-
   Ratchawong Pier.
 faq:
   - q: When is the quietest time to visit Yaowarat?
-    a: >-
-      Between 7am and 8am, weekdays and weekends alike. The busiest window is
-      weekend evenings from 5pm to 11pm, so arrive earlier or come on a
-      weeknight if you want space to walk.
+    a: Between 7am and 8am, weekdays and weekends alike. The busiest window is weekend evenings from 5pm to 11pm, so arrive earlier or come on a weeknight if you want space to walk.
   - q: How do I get to Chinatown Bangkok by public transport?
-    a: >-
-      Take the MRT Blue Line to Wat Mangkon station, where Exit 1 comes up on
-      Charoen Krung Road near Yaowarat. You can also take the Chao Phraya
-      Express Boat to Ratchawong Pier and walk inland.
+    a: Take the MRT Blue Line to Wat Mangkon station, where Exit 1 comes up on Charoen Krung Road near Yaowarat. You can also take the Chao Phraya Express Boat to Ratchawong Pier and walk inland.
   - q: Is Yaowarat better in the morning or at night?
-    a: >-
-      Both, for different reasons. Mornings are quiet and good for Talat Mai and
-      the temples. Evenings are when the street food stalls set up along
-      Yaowarat Road.
+    a: Both, for different reasons. Mornings are quiet and good for Talat Mai and the temples. Street food stalls normally set up along Yaowarat Road on evenings from Tuesday to Sunday.
   - q: How long should I spend in Chinatown?
-    a: >-
-      Plan on two to three hours for a morning walk covering the markets and
-      temples, or an evening of eating along Yaowarat Road. Doing both on the
-      same day works well.
+    a: Plan on two to three hours for a morning walk covering the markets and temples, or an evening of eating along Yaowarat Road. Doing both on the same day works well.
   - q: What is near Yaowarat Road?
-    a: >-
-      Wat Traimit and its gold Buddha by the Chinatown Gate, Wat Mangkon
-      Kamalawat on Charoen Krung, Sampeng Lane's wholesale market and Hua
-      Lamphong railway station at the eastern end.
+    a: Wat Traimit and its gold Buddha by the Chinatown Gate, Wat Mangkon Kamalawat on Charoen Krung, Sampeng Lane's wholesale market and Hua Lamphong railway station at the eastern end.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-18'
+updatedDate: '2026-12-31'
 ---
 ## A street that runs on gold and neon
 
@@ -141,7 +126,7 @@ Plan on two or three hours for a morning loop. Pair it with the temples below an
 
 Evening is when the food stalls fill the curbs. Folding tables go out on the pavement, woks start up and the signs light the whole road orange and red.
 
-Try not to arrive between 5pm and 11pm on a weekend unless the crowd is what you came for. That's the busiest window. The pavements narrow to single file and the popular stalls build long queues. A weeknight evening gives you the same food with more elbow room.
+Try not to arrive between 5pm and 11pm on a weekend unless the crowd is what you came for. That's the busiest window. The pavements narrow to single file and the popular stalls build long queues. An evening from Tuesday to Friday gives you the same food with more elbow room. Monday is normally the pavement vendors' day off.
 
 Dishes worth looking for:
 
@@ -159,7 +144,7 @@ Most stalls cook one or two dishes. Point at what you want, hold up fingers for 
 
 Pay in cash, and bring small notes, because large notes slow everything down. Many vendors also show a Thai QR code, but it's often set up for local bank apps. Tipping isn't expected at stalls. At sit-down restaurants, leaving the loose change is plenty.
 
-With a long queue, look for the stall owner who gives out numbers or takes orders down the line. Wait for that instead of calling out. In the Vegetarian Festival each October, yellow flags marked "jay" show the stalls serving meat-free food.
+With a long queue, look for the stall owner who gives out numbers or takes orders down the line. Wait for that instead of calling out. During the Vegetarian Festival in the ninth month of the Chinese lunar calendar, yellow flags marked "jay" show the stalls serving meat-free food.
 
 ## Beyond the main drag
 

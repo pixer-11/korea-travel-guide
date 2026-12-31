@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: christchurch-world-buskers-festival
-srcHash: '0c61fd633088'
+srcHash: '59edd90fc74a'
 title: 'World Buskers Festival de Christchurch: fechas, entradas y lugar'
 description: Las fechas del World Buskers Festival de Christchurch son del 21 al 31 de enero de 2027, con espectáculos repartidos por todo el centro de la ciudad.
-quickAnswer: Las fechas del World Buskers Festival de Christchurch son del 21 al 31 de enero de 2027, con espectáculos repartidos por todo el centro de la ciudad. El programa reúne circo, comedia, cabaré, música y teatro callejero. Las entradas de los espectáculos de pago se venden a través de Ticketek, en premier.ticketek.co.nz. Muchas de las funciones callejeras al aire libre funcionan, en cambio, a la gorra.
+quickAnswer: Las fechas del World Buskers Festival de Christchurch son del 21 al 31 de enero de 2027, con espectáculos repartidos por todo el centro de la ciudad. El programa reúne circo, comedia, cabaré, música y teatro callejero. Las entradas de los espectáculos de pago se venden a través de Ticketek o Eventfinda. Las funciones callejeras al aire libre son a partir del 22 de enero y funcionan a la gorra.
 faq:
   - q: ¿Cuáles son las fechas del World Buskers Festival en 2027?
-    a: Las fechas son del 21 al 31 de enero de 2027, en el centro de Christchurch (Nueva Zelanda). El programa abarca los dos fines de semana comprendidos en ese periodo.
+    a: Las fechas son del 21 al 31 de enero de 2027, en el centro de Christchurch (Nueva Zelanda). La gala inaugural es el jueves 21 de enero a las 19:30 en el Isaac Theatre Royal, y las fechas de las actuaciones callejeras son del viernes 22 al domingo 31 de enero.
   - q: ¿Dónde se venden las entradas del World Buskers Festival?
-    a: 'Las entradas de los espectáculos de pago se venden a través de Ticketek, en premier.ticketek.co.nz, donde figuran el lugar y los horarios de cada función. Para los espectáculos callejeros al aire libre no hace falta entrada: funcionan a la gorra.'
+    a: 'Ticketek vende las entradas de la gala inaugural y Eventfinda se encarga de las de espectáculos como Chooks. Para los espectáculos de pago, cada niño necesita su propia entrada. Para los espectáculos callejeros al aire libre no hace falta entrada: funcionan a la gorra.'
   - q: ¿Hay que pagar por ver los espectáculos callejeros?
     a: Las funciones al aire libre no cobran entrada. Al terminar, el artista pasa la gorra y cada espectador aporta lo que considere que ha valido el espectáculo. Además del efectivo, muchos artistas aceptan pagos con datáfono o mediante código QR.
   - q: ¿Cuánto tiempo suele dedicarse al festival?
@@ -26,17 +26,17 @@ Pocos acontecimientos de este tipo en el hemisferio sur tienen una trayectoria t
 
 ## Fechas, entradas y programa
 
-Las fechas son del 21 al 31 de enero de 2027. El programa abarca los dos fines de semana de ese periodo, de modo que quienes solo pueden acudir en sábado y domingo disponen de dos oportunidades.
+Las fechas son del 21 al 31 de enero de 2027. La gala inaugural es el jueves 21 de enero a las 19:30 en el Isaac Theatre Royal, y las actuaciones callejeras son a partir del viernes 22 de enero. El programa abarca los dos fines de semana de ese periodo, de modo que quienes solo pueden acudir en sábado y domingo disponen de dos oportunidades.
 
-Las entradas de los espectáculos de pago se venden a través de Ticketek, en premier.ticketek.co.nz. Allí aparecen las funciones de pago con su lugar y sus horarios. Para los espectáculos callejeros al aire libre no se necesita entrada, ya que funcionan a la gorra, un sistema que se explica más abajo.
+Ticketek vende las entradas de la gala inaugural y Eventfinda se encarga de las de espectáculos como Chooks. En la web del festival, la página de cada espectáculo incluye un enlace al vendedor correspondiente. Para los espectáculos de pago, cada niño necesita su propia entrada. Para los espectáculos callejeros al aire libre no se necesita entrada, ya que funcionan a la gorra, un sistema que se explica más abajo.
 
 - **Espectáculos callejeros:** basta con acercarse, sentarse y, al final, pagar lo que se considere que ha valido la función
-- **Espectáculos de pago:** a la venta en Ticketek, con lugar y horario fijos
+- **Espectáculos de pago:** reserva a través del enlace de cada espectáculo, con lugar y horario fijos
 - **Programación completa:** el festival publica en su programa la lista de artistas y los horarios de cada punto de actuación
 
 ## Dónde se celebran los espectáculos
 
-En lugar de concentrarse en un recinto cerrado, el festival se reparte por el centro de la ciudad. A lo largo de los años, los puntos de actuación se han situado en el reconstruido centro urbano, cerca del río Avon y del distrito cultural de Worcester Boulevard. El plano exacto de los puntos de actuación y los espacios cubiertos de esta edición figuran en el programa impreso. En Ticketek se indica el lugar de cada función de pago.
+En lugar de concentrarse en un recinto cerrado, el festival se reparte por el centro de la ciudad. A lo largo de los años, los puntos de actuación se han situado en el reconstruido centro urbano, cerca del río Avon y del distrito cultural de Worcester Boulevard. El plano exacto de los puntos de actuación y los espacios cubiertos de esta edición figuran en el programa impreso. El lugar de cada espectáculo de pago figura en su página del programa.
 
 Todo queda a poca distancia a pie y sin cuestas. El centro de Christchurch es llano y de trazado en cuadrícula, atravesado por los meandros del río Avon. La mayoría de los asistentes se desplaza a pie de un punto a otro y llega a ver tres o cuatro espectáculos en una tarde. Las amplias calles peatonales facilitan el recorrido, incluso con un cochecito de bebé.
 

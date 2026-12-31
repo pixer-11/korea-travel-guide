@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alishan-alishan-national-forest-recreation-area
-srcHash: '8927965a7364'
+srcHash: '219bf809c796'
 title: 'Área Recreativa del Bosque Nacional de Alishan: Guía de viaje (4,6★)'
 description: 'En las altas montañas del condado de Chiayi, el Área Recreativa del Bosque Nacional de Alishan es el gran refugio alpino de Taiwán: senderos entre cipreses y cedros, un ferrocarril de vía estrecha aún en funcionamiento y un mirador de amanecer célebre. 4,6★ (43.057 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'En las altas montañas del condado de Chiayi, el Área Recreativa del Bosque Nacional de Alishan es el gran refugio alpino de Taiwán: senderos entre cipreses y cedros, un ferrocarril de vía estrecha aún en funcionamiento y un mirador de amanecer célebre. El parque nunca cierra, pero conviene llegar antes de las 7:00-8:00 en día laborable para recorrer los senderos casi en silencio, antes de que los autobuses turísticos los llenen entre las 9:00 y las 17:00. Conviene reservar un día completo, o pasar la noche cerca para ver el amanecer.'
@@ -28,13 +28,13 @@ La fama del parque descansa en tres pilares: los "árboles sagrados" (algunos ci
 
 La mayoría de los visitantes llega a Alishan por carretera desde la ciudad de Chiayi, un trayecto de aproximadamente dos horas y media en coche o en autobús por carreteras de montaña llenas de curvas. Hay autobuses que van directos desde la estación de tren de alta velocidad de Chiayi y desde la estación de tren de Chiayi hasta la entrada del parque.
 
-Una vez dentro, el área recreativa se recorre a pie gracias a una red de pasarelas que conectan las principales arboledas. Para la excursión del amanecer hasta Zhushan, la mayoría toma el pequeño tren del amanecer desde la Estación de Alishan (Alishan Station) todavía de noche; conviene reservar ese asiento con antelación, ya que se agota rápido en temporada alta.
+Una vez dentro, el área recreativa se recorre a pie gracias a una red de pasarelas que conectan las principales arboledas. Para la excursión del amanecer hasta Zhushan, la mayoría toma el pequeño tren del amanecer desde la Estación de Alishan (Alishan Station) todavía de noche. Si es posible, conviene comprar el billete con antelación, ya que en temporada alta los billetes se agotan enseguida. Los asientos no están asignados.
 
 ## Qué ver y hacer dentro del parque
 
 Conviene reservarle un día completo; una visita apresurada de medio día solo permite ver la superficie.
 
-- **Sendero de los Árboles Gigantes (神木群棧道)**: una pasarela de madera que serpentea entre los ejemplares de ciprés más antiguos del parque, incluidos el conocido "Árbol Sagrado" y el tronco convertido en santuario "Árbol Sagrado Xianglin"
+- **Sendero de los Árboles Gigantes (神木群棧道)**: una pasarela de madera que traza un recorrido circular entre los cipreses más antiguos del parque, entre ellos el Árbol Sagrado de Alishan original, que se dejó tendido en el suelo en junio de 1998, y el Árbol Sagrado Xianglin, un ciprés rojo que sigue vivo junto al Templo Ciyun
 - **Estanques de las Hermanas (姊妹潭)**: dos pequeños estanques de bosque ligados a una leyenda local, de superficie tranquila y como un espejo en las mañanas sin viento
 - **Parque Chung Cheng y Templo Shouzhen**: jardines ornamentales y un templo en la ladera con vistas a la montaña
 - **Ferrocarril Forestal de Alishan**: un tramo de la antigua línea maderera que recorre curvas cerradas y tramos en espiral

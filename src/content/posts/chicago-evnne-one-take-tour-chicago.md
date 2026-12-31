@@ -44,6 +44,7 @@ draft: false
 eventVerifiedOn: '2026-12-30'
 eventOffers:
   url: https://copernicuscenter.org/evnne-fan-concert-one-take-north-america-at-the-gateway-theater-at-copernicus-center/
+updatedDate: '2026-12-31'
 ---
 
 ## A Friday night on Lawrence Avenue
@@ -54,7 +55,7 @@ This is a long way from the big arenas downtown. The Copernicus Center is a seat
 
 ## EVNNE and the ONE TAKE format
 
-EVNNE is a K-pop boy group under Jellyfish Entertainment. It debuted in September 2023 with members who first got noticed on the survival show *Boys Planet*. Their fans call themselves ENNVE, and you will see that name on banners and slogans around the lobby.
+EVNNE is a K-pop boy group under Jellyfish Entertainment. It debuted in September 2023 with members who first got noticed on the survival show *Boys Planet*. Their fans call themselves ENNVE.
 
 A fan concert is different from a standard K-pop concert. Tours like this usually mix live stage performances with talk segments, games and moments built around the audience. Expect more conversation and interaction than a pure setlist show. The specific running order is up to the organiser and changes from city to city, so nobody can say exactly what the Chicago set holds.
 
@@ -86,7 +87,7 @@ What regulars usually bring:
 
 - **The official EVNNE lightstick**, fully charged, because the darkened room turns into a field of coordinated colour
 - **A phone with your ticket ready to scan**, as the doors queue moves faster without people searching their inboxes
-- **Fan-made slogans or banners**, small enough that they don't block anyone behind you
+- **A small purse**, no larger than 13 by 4 by 9 inches (33 by 10 by 23 cm). Other bags must be checked, and signs and banners are not allowed in, even small fan-made ones
 
 A few habits are worth picking up. Learn the fan chants for the group's main songs, since the crowd shouts the members' names in rhythm during the intros. Photo and video rules are set by the organiser for each tour, and staff do enforce them. In the seated sections, people mostly stand during the up-tempo songs and sit for the talk segments. Follow the row around you.
 

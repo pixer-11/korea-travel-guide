@@ -46,34 +46,18 @@ quickAnswer: >-
   T1 tram to the Sultanahmet stop and you're a two-minute walk away.
 faq:
   - q: How do I get to Sultanahmet Square by public transport?
-    a: >-
-      Take the T1 tram (Kabataş–Bağcılar) to the Sultanahmet stop. Walk south
-      past Sultanahmet Park and you reach the German Fountain at the square's
-      north end within a couple of minutes.
+    a: Take the T1 tram (Kabataş–Bağcılar) to the Sultanahmet stop. Walk south past Sultanahmet Park and you reach the German Fountain at the square's north end within a couple of minutes.
   - q: How long should I spend at Sultanahmet Square?
-    a: >-
-      Allow 30 to 45 minutes to walk its length and look at the German Fountain,
-      the Obelisk of Theodosius, the Serpent Column and the Walled Obelisk. Add
-      the Blue Mosque, Hagia Sophia and the Basilica Cistern and you'll want
-      half a day.
+    a: Allow 30 to 45 minutes to walk its length and look at the German Fountain, the Obelisk of Theodosius, the Serpent Column and the Walled Obelisk. Add the Blue Mosque, Hagia Sophia and the Basilica Cistern and you'll want half a day.
   - q: What is the best time of day to visit?
-    a: >-
-      Early morning, before the tour groups head for Hagia Sophia and the Blue
-      Mosque, or evening, when the mosque is lit and day visitors have gone.
-      It's an open public square, so you can walk through at any hour.
+    a: Early morning, before the tour groups head for Hagia Sophia and the Blue Mosque, or evening, when the mosque is lit and day visitors have gone. It's an open public square, so you can walk through at any hour.
   - q: Why is the Egyptian obelisk sunk below the ground?
-    a: >-
-      The hollow around its base shows the original ground level of the
-      Byzantine Hippodrome. The city built up around it over the centuries. The
-      marble pedestal down there shows Theodosius watching the races.
+    a: The hollow around its base shows the original ground level of the Byzantine Hippodrome. The city built up around it over the centuries. The marble pedestal down there shows Theodosius watching the races.
   - q: What else is near Sultanahmet Square?
-    a: >-
-      The Blue Mosque borders it to the east and the Museum of Turkish and
-      Islamic Arts to the west. Hagia Sophia is just north across Sultanahmet
-      Park, and the Basilica Cistern is a short walk northwest.
+    a: The Blue Mosque borders it to the east and the Museum of Turkish and Islamic Arts to the west. Hagia Sophia is just north across Sultanahmet Park, and the Basilica Cistern is a short walk northeast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-31'
 ---
 
 ## A racetrack you can still trace
@@ -110,7 +94,7 @@ The square is the hinge of Istanbul's historic peninsula. Four major sights sit 
 - **The Blue Mosque (Sultan Ahmed Mosque)** lines the eastern side. Its six minarets rise just behind the trees.
 - **The Museum of Turkish and Islamic Arts** fills the İbrahim Pasha Palace along the western edge. Its carpet collection is one of the best anywhere.
 - **Hagia Sophia** faces the Blue Mosque across Sultanahmet Park, a short walk north past the fountain.
-- **The Basilica Cistern** is just northwest, across the tram line.
+- **The Basilica Cistern** is just northeast, across the tram line.
 
 Because so much sits this close together, most visitors pass through the square several times in a day without planning to.
 

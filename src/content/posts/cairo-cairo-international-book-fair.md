@@ -40,8 +40,9 @@ faq:
     a: Yes, but they are a minority. Most stock is Arabic, with some foreign-language publishers and international stands among the halls.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
-Picture a hangar-sized hall where the aisles are lined with books stacked spine-up on tables, most of them in Arabic. Publishers' banners hang over every stand. People push wheeled suitcases down the aisles, and those suitcases are for carrying books home, not clothes. This is the Cairo International Book Fair, which has been held every year since 1969 and is one of the largest book fairs in the Arab world.
+Picture a hangar-sized hall where the aisles are lined with books stacked spine-up on tables, most of them in Arabic. Publishers' banners hang over every stand. People push wheeled suitcases down the aisles, and those suitcases are for carrying books home, not clothes. This is the Cairo International Book Fair, which began in 1969 and is one of the largest book fairs in the Arab world.
 
 ## Fourteen days of paper in New Cairo
 

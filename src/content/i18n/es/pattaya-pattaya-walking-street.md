@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: pattaya-pattaya-walking-street
-srcHash: '1b2e75761cd1'
+srcHash: 'e94b5f4f2cde'
 title: 'Walking Street de Pattaya: guía de viaje (4.3★)'
-description: 'En el sur de Pattaya, entre el arco de Beach Road y el muelle de Bali Hai, la Walking Street es una calle peatonal de ocio nocturno cerrada al tráfico todas las noches de 7pm a 3am. Tiene una valoración de 4.3★ (54,225 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el sur de Pattaya, la Walking Street es una calle peatonal dedicada al ocio nocturno que se cierra al tráfico todas las noches de 7pm a 3am, desde el arco de Beach Road hasta el muelle de Bali Hai. Cualquier día de la semana, la franja más tranquila va de 7pm a 8pm. Los fines de semana conviene evitar el tramo de 9pm a 11pm, cuando se concentra la mayor cantidad de gente.
+description: 'En el sur de Pattaya, entre el arco de Beach Road y el muelle de Bali Hai, la Walking Street es una calle peatonal de ocio nocturno cerrada al tráfico todas las noches de 6pm a 4am. Tiene una valoración de 4.3★ (54,225 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el sur de Pattaya, la Walking Street es una calle peatonal dedicada al ocio nocturno que se cierra al tráfico todas las noches de 6pm a 4am, desde el arco de Beach Road hasta el muelle de Bali Hai. Cualquier día de la semana, la franja más tranquila va de 7pm a 8pm. Los fines de semana conviene evitar el tramo de 9pm a 11pm, cuando se concentra la mayor cantidad de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Walking Street de Pattaya?
-    a: Tanto entre semana como en fin de semana, la hora más tranquila es de 7pm a 8pm, es decir, la primera hora después de que la calle se cierre al tráfico. El tramo de mayor afluencia es el de 9pm a 11pm los fines de semana, así que es mejor evitarlo.
+    a: Tanto entre semana como en fin de semana, la hora más tranquila es de 7pm a 8pm, es decir, la segunda hora después de que la calle se cierre al tráfico. El tramo de mayor afluencia es el de 9pm a 11pm los fines de semana, así que es mejor evitarlo.
   - q: ¿En qué horario abre la Walking Street?
-    a: De lunes a domingo, la calle es exclusivamente peatonal de 7pm a 3am. Fuera de ese horario funciona como una vía normal y la mayoría de los locales permanecen cerrados.
+    a: El horario general de visita es de 6pm a 2am todos los días. La calle es exclusivamente peatonal todas las noches de 6pm a 4am. Fuera de ese horario funciona como una vía normal y la mayoría de los locales permanecen cerrados.
   - q: ¿Cómo se llega a la Walking Street?
     a: Lo más sencillo es subir a una songthaew azul (el llamado baht bus) que circule hacia el sur por Beach Road, ya que para en el arco de la Walking Street. Para bajar, pulse el timbre del techo y pague al conductor en efectivo. Desde Jomtien, los taxis pueden dejarle en el extremo del muelle de Bali Hai.
   - q: ¿Merece la pena ir a la Walking Street si no me interesan los bares?
@@ -22,15 +22,15 @@ faq:
 
 La Walking Street arranca en el sur de Pattaya, bajo un pórtico iluminado situado donde termina Beach Road. A partir de ahí se extiende una única franja de asfalto que llega hasta el muelle de Bali Hai. A ambos lados, los letreros de neón se amontonan hasta alcanzar dos y tres pisos de altura. En las puertas aguardan los empleados de los bares, la música de varios equipos de sonido se mezcla y la multitud avanza despacio por el centro de la calzada.
 
-Es el barrio rojo más conocido de Pattaya. No tiene nada de secreto ni de rincón escondido. Figura entre los lugares con más reseñas de la costa oriental de Tailandia, y quienes la valoran la puntúan bien teniendo en cuenta lo que es: una misma calle que reúne bares de gogós, bares de cerveza, discotecas, restaurantes de marisco y tentempiés callejeros.
+Es el barrio rojo más conocido de Pattaya. No tiene nada de secreto ni de rincón escondido. En una misma calle se reúnen bares de gogós, bares de cerveza, discotecas, restaurantes de marisco y tentempiés callejeros.
 
 Conviene saberlo antes de ir. Son muchas las parejas y los grupos de amigos que la recorren una vez por simple curiosidad. Pero su negocio principal son los bares de gogós, y aquí nadie finge lo contrario.
 
 ## Una calle peatonal al caer la tarde
 
-La calle se transforma cada tarde. De día es una vía corriente, con furgonetas de reparto y persianas bajadas. De 7pm a 3am, los siete días de la semana, se cierra a los vehículos, y es entonces cuando se convierte en la Walking Street.
+La calle se transforma cada tarde. De día es una vía corriente, con furgonetas de reparto y persianas bajadas. De 6pm a 4am, los siete días de la semana, se cierra a los vehículos, y es entonces cuando se convierte en la Walking Street.
 
-Lo ideal es llegar durante la primera hora. Tanto entre semana como en fin de semana, la franja más tranquila va de 7pm a 8pm. A esa hora los bares todavía están encendiendo sus letreros y los restaurantes colocan el marisco de la noche, de modo que puede recorrerse la calle entera sin quedarse atascado detrás de nadie.
+Lo ideal es llegar durante la segunda hora. Tanto entre semana como en fin de semana, la franja más tranquila va de 7pm a 8pm. A esa hora los bares todavía están encendiendo sus letreros y los restaurantes colocan el marisco de la noche, de modo que puede recorrerse la calle entera sin quedarse atascado detrás de nadie.
 
 Si es fin de semana, procure no llegar entre las 9pm y las 11pm, que es el momento de mayor afluencia. El centro de la calzada se convierte entonces en una masa de gente que apenas avanza, y en cada puerta hay alguien agitando una carta delante de usted.
 
@@ -43,7 +43,7 @@ Lo habitual es llegar en una de las *songthaews* azules de Pattaya, unas camione
 - **Para subir:** hágale una señal desde el borde de la carretera y suba a la parte de atrás. Si su destino está en la ruta, no hace falta indicárselo al conductor.
 - **Para bajar:** pulse el timbre del techo.
 - **Para pagar:** una vez abajo, entregue monedas o billetes pequeños por la ventanilla del copiloto. Pregunte la tarifa vigente al conductor o en su hotel. Solo se acepta efectivo.
-- **Para volver:** diríjase a Beach Road y tome una camioneta que vaya hacia el norte.
+- **Para volver:** diríjase a Second Road y tome una camioneta que vaya hacia el norte.
 
 Si viene desde Jomtien, los taxis y las aplicaciones de transporte le dejarán cerca del extremo del muelle de Bali Hai, que es la menos concurrida de las dos entradas.
 
@@ -85,6 +85,6 @@ Este plan funciona para la mayoría de los visitantes:
 3. Cene marisco en el extremo del muelle.
 4. Instálese en un bar de cerveza antes de que llegue la multitud de las 9pm del fin de semana.
 
-Con dos o tres horas se conoce bien la calle. Quedarse hasta el cierre de las 3am tiene sentido para ir de discotecas, no para hacer turismo.
+Con dos o tres horas se conoce bien la calle. Quedarse hasta las 2am, cuando termina el horario general de visita, tiene sentido para ir de discotecas, no para hacer turismo.
 
-Si bebe agua embotellada y no pierde de vista su copa, la noche transcurrirá sin complicaciones. Si lo que quiere ver es precisamente el gentío de los fines de semana entre las 9pm y las 11pm, vaya a esa hora. De lo contrario, la primera hora es el mejor momento para pasear por la calle.
+Si bebe agua embotellada y no pierde de vista su copa, la noche transcurrirá sin complicaciones. Si lo que quiere ver es precisamente el gentío de los fines de semana entre las 9pm y las 11pm, vaya a esa hora. De lo contrario, el mejor momento para pasear por la calle es de 7pm a 8pm.

@@ -25,20 +25,21 @@ gallery: []
 tags:
   - cosquín
   - event
-quickAnswer: The Festival Nacional de Folklore de Cosquín's 2027 dates are January 23-31, and every night is held at Plaza Próspero Molina in Cosquín, Córdoba province. Tickets and the nightly programme are published on aquicosquin.com.ar. Most visitors base themselves in town or along the Punilla Valley, since the shows run late into the night.
+quickAnswer: The Festival Nacional de Folklore de Cosquín's 2027 dates are January 23-31, and every night is held at Plaza Próspero Molina in Cosquín, Córdoba province. The nightly programme is published on aquicosquin.com.ar, and tickets are sold through Autoentrada. Most visitors base themselves in town or along the Punilla Valley, since the shows run late into the night.
 faq:
   - q: What are the 2027 dates of the Festival Nacional de Folklore de Cosquín?
     a: The 2027 edition covers nine nights, January 23-31, at Plaza Próspero Molina in Cosquín, Córdoba province.
   - q: Where are tickets and the line-up published?
-    a: The official site, aquicosquin.com.ar, publishes ticket sales and the nightly programme. The price for each seating area is posted there too.
+    a: The nightly programme is published on aquicosquin.com.ar, and tickets are sold through Autoentrada. Children aged six and over need a ticket, while those aged five and under enter without a seat of their own, and their DNI is checked at the entrance.
   - q: How do I get to Cosquín from Córdoba?
     a: Buses run from Córdoba's main bus terminal up the Punilla Valley to Cosquín, and the trip takes about an hour. Drivers take National Route 38 through Villa Carlos Paz.
   - q: How late do the shows go?
-    a: The shows usually start in the evening and run well past midnight, sometimes almost until dawn. After that, many people move on to the peñas around town.
+    a: The shows usually start at 10pm and run well past midnight, sometimes almost until dawn. After that, many people move on to the peñas around town.
   - q: Is it the same as Cosquín Rock?
     a: No. Cosquín Rock is a separate rock festival with its own dates and site. The Festival Nacional de Folklore is the folk music festival on Plaza Próspero Molina.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Nine nights on Plaza Próspero Molina
@@ -52,13 +53,13 @@ Every night opens with the same shouted line, "¡Aquí Cosquín, capital naciona
 - Andean music with charango and bombo legüero
 - dance troupes in gaucho and regional dress
 
-Shows usually start in the evening and carry on well past midnight. On the last nights they often end close to dawn.
+Shows usually start at 10pm and carry on well past midnight. On the last nights they often end close to dawn.
 
 ## The plaza and the stage
 
 The venue for all nine nights is Plaza Próspero Molina, an open-air square in the centre of town. Rows of seats face the main stage, named Escenario Atahualpa Yupanqui after the singer-guitarist who defined Argentine folk. Because the plaza has no roof, a summer storm in the sierras can soak a whole row of seats.
 
-National television broadcasts the festival, so the stage is lit and staged for cameras. Expect long changeovers between acts. The full nightly line-up, ticket sales and seating areas are published on aquicosquin.com.ar.
+National television broadcasts the festival, so the stage is lit and staged for cameras. Expect long changeovers between acts. The full nightly line-up is published on aquicosquin.com.ar, and tickets are sold through Autoentrada. Anyone aged six or over needs a ticket, and younger children show their DNI at the entrance.
 
 ## Peñas, ponchos and late dinners
 

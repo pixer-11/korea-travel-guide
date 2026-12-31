@@ -31,12 +31,12 @@ gallery:
 tags:
   - madrid
   - event
-quickAnswer: FITUR Madrid (International Tourism Trade Fair) has its 2027 dates set as January 20-24, and the venue is IFEMA Madrid, the fairground in the Campo de las Naciones district near Barajas Airport. Tickets, ticket types and hall plans are on ifema.es/en/fitur. In past editions the opening days were for trade professionals and the closing weekend was open to the general public.
+quickAnswer: FITUR Madrid (International Tourism Trade Fair) has its 2027 dates set as January 20-24, and the venue is IFEMA Madrid, the fairground in the Campo de las Naciones district near Barajas Airport. Tickets, ticket types and hall plans are on ifema.es/en/fitur. January 20-22 are reserved for accredited professionals, and the general public can attend on January 23 and 24.
 faq:
   - q: What are the dates and venue for FITUR 2027?
     a: The dates are January 20-24, 2027, and the venue is IFEMA Madrid in the Campo de las Naciones area, near Barajas Airport. The organiser publishes tickets, ticket types and hall plans on ifema.es/en/fitur.
   - q: Can the general public attend FITUR?
-    a: In past editions the opening days were for trade professionals only and the closing weekend was open to the public. For 2027 that weekend is January 23-24. The ticket page on ifema.es/en/fitur says which days each ticket type covers.
+    a: January 20-22 are reserved for accredited professionals. The public can attend on Saturday January 23 from 10am to 8pm and Sunday January 24 from 10am to 6pm. Each public ticket admits one person once on one day, with no re-entry.
   - q: How do I get to IFEMA Madrid for FITUR?
     a: Take Metro Line 8. It runs between Nuevos Ministerios and the Barajas Airport terminals and stops at the fairground on the way. From central Madrid, most visitors change onto Line 8 at Nuevos Ministerios. Taxis serve the fair entrances, and IFEMA has its own car parks.
   - q: How much time should I spend at FITUR?
@@ -45,6 +45,7 @@ faq:
     a: Parque Juan Carlos I is right next to the fairground and has olive groves and open-air sculptures. Central Madrid is a Metro ride away, with the Prado, Retiro Park and the January sales on Gran Vía and Calle Preciados.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A world map laid out in exhibition halls
@@ -53,13 +54,13 @@ Picture a country's whole tourism pitch built from plywood, carpet and LED walls
 
 This edition runs January 20-24, 2027, at IFEMA Madrid, the city's main exhibition centre. The organiser, IFEMA MADRID, publishes the schedule, ticket types and hall plans on ifema.es/en/fitur.
 
-FITUR was first held in 1980 and is normally staged in January, at the start of the industry's year. Contracts get signed here and campaigns get launched. Destinations also use it to show off new routes and hotels to the press.
+FITUR was first held in 1981 and is normally staged in January, at the start of the industry's year. Contracts get signed here and campaigns get launched. Destinations also use it to show off new routes and hotels to the press.
 
 ## Trade days and the public weekend
 
-FITUR is really two different fairs. In past editions the first days belonged to professionals: tour operators, airlines, hotel groups, tourism boards and travel journalists. The closing weekend opened to everyone else.
+FITUR is really two different fairs. January 20-22 are reserved for accredited professionals, including tour operators, airlines, hotel groups, tourism boards and travel journalists. The halls open from 10am to 7pm on those days.
 
-For 2027 that weekend is Saturday January 23 and Sunday January 24. The ticket page on ifema.es/en/fitur sets out which days each ticket type covers.
+Professionals and the public can attend on Saturday January 23 from 10am to 8pm and Sunday January 24 from 10am to 6pm. Each public ticket admits one person once on one day, with no re-entry.
 
 The two halves look and sound different:
 

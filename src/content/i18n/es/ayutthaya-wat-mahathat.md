@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ayutthaya-wat-mahathat
-srcHash: '2f2f32b9b2bf'
+srcHash: '72df019cbad6'
 title: 'Wat Mahathat: Guía de viaje de Ayutthaya'
 description: Wat Mahathat, en el corazón de la isla histórica de Ayutthaya, es famoso por la cabeza de Buda de piedra arenisca envuelta entre las raíces de un árbol cerca del lado este del templo, posiblemente la imagen más fotografiada de la ciudad.
-quickAnswer: Wat Mahathat, en el corazón de la isla histórica de Ayutthaya, es famoso por la cabeza de Buda de piedra arenisca envuelta entre las raíces de un árbol cerca del lado este del templo, posiblemente la imagen más fotografiada de la ciudad. Conviene ir temprano (antes de las 8 a. m.) o a última hora de la tarde para evitar tanto el calor como las multitudes, y hay que reservar entre 45 y 60 minutos para recorrer los prangs en ruinas y las plataformas del monasterio. Se llega caminando o en tuk-tuk en poco tiempo desde la mayoría de los alojamientos de Soi Chao Phrom.
+quickAnswer: Wat Mahathat, en el corazón de la isla histórica de Ayutthaya, es famoso por la cabeza de Buda de piedra arenisca envuelta entre las raíces de un árbol cerca del lado este del templo, posiblemente la imagen más fotografiada de la ciudad. Conviene ir a la hora de apertura, a las 8 a. m., o a última hora de la tarde para evitar tanto el calor como las multitudes, y hay que reservar entre 45 y 60 minutos para recorrer los prangs en ruinas y las plataformas del monasterio. Se llega caminando o en tuk-tuk en poco tiempo desde la mayoría de los alojamientos de Soi Chao Phrom.
 faq:
   - q: ¿Cómo llego a Wat Mahathat desde Bangkok?
     a: Toma un tren o una minivan desde Bangkok hasta Ayutthaya (entre 1.5 y 2 horas aproximadamente), y luego un breve trayecto en tuk-tuk o en bicicleta hasta Soi Chikun, en la isla histórica donde se encuentra el templo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay tarifa de entrada?
     a: Sí, se aplica una pequeña tarifa de admisión, que en ocasiones se combina con entradas a otros sitios del parque histórico de Ayutthaya; conviene verificar los precios actuales in situ, ya que cambian periódicamente.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Temprano por la mañana (antes de las 8 a. m.) o después de las 3:30 p. m. permite evitar tanto el calor como los grandes grupos turísticos que llegan alrededor del mediodía.
+    a: Llegar a las 8 a. m. o después de las 3:30 p. m. permite evitar tanto el calor como los grandes grupos turísticos que llegan alrededor del mediodía.
   - q: ¿Qué más hay cerca?
     a: Wat Ratchaburana está justo al otro lado de la calle, y Wat Phra Si Sanphet, con sus tres famosos chedis, está a solo unos minutos; ambos se combinan fácilmente en una sola visita.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Wat Mahathat no es solo otro templo en ruinas en una ciudad llena de ellos: fue uno de los sitios religiosos más importantes del Reino de Ayutthaya, y se cree que fue fundado a finales del siglo XIV bajo el reinado del rey Borommarachathirat I o el rey Ramesuan, y que en su momento albergó una reliquia de Buda en su prang central.
 
-Sin embargo, lo que atrae hoy a más de 25,000 reseñadores y un flujo constante de excursionistas es una sola imagen, casi accidental: una cabeza de Buda de piedra arenisca, entrelazada y elevada por las raíces de un árbol bodhi, que se cree cayó de su cuerpo cuando el templo fue arrasado por las fuerzas birmanas en 1767, y quedó allí mientras el árbol crecía a su alrededor durante el siglo siguiente. Se ha convertido en un símbolo no oficial de la propia Ayutthaya.
+Lo que atrae hoy a un flujo constante de excursionistas es una cabeza de Buda de piedra arenisca envuelta entre las raíces de un árbol bodhi. Se cree que se desprendió del cuerpo de la estatua cuando las fuerzas birmanas saquearon el templo en 1767 y que permaneció allí mientras el árbol crecía a su alrededor durante el siglo siguiente. Se ha convertido en un símbolo no oficial de la propia Ayutthaya.
 
 ## Cómo llegar
 
@@ -32,7 +32,7 @@ La mayoría de los viajeros se alojan cerca del mercado Chao Phrom (Chao Phrom M
 
 ## Qué ver
 
-- **La cabeza de Buda entre las raíces del árbol**: se encuentra cerca del muro perimetral este, a poca altura del suelo. Suele haber una pequeña barrera y un cartel que pide a los visitantes agacharse en lugar de ponerse de pie para las fotos; se espera que uno se arrodille o se agache por respeto, ya que sigue siendo una imagen sagrada.
+- **La cabeza de Buda entre las raíces del árbol**: se encuentra cerca del muro perimetral este, a poca altura del suelo. Suele haber una pequeña barrera y un cartel que pide a los visitantes que se agachen en vez de quedarse de pie para las fotos. Por respeto a la imagen sagrada, se espera que los visitantes se arrodillen o se agachen.
 - **El prang central**: hoy parcialmente derrumbado, pero la base y la estructura de laterita circundante dan una idea de la escala original del complejo monástico.
 - **Hileras de estatuas de Buda sin cabeza**: alineadas en las plataformas del viharn, un recordatorio visual contundente de la invasión birmana de 1767, cuando se decapitaban las imágenes de Buda para extraer su bronce o sus incrustaciones preciosas.
 - **Restos del salón de ordenación (ubosot) y piedras límite (bai sema)**: dispersos por todo el terreno, merecen un recorrido pausado en lugar de una vuelta apresurada.
@@ -46,8 +46,8 @@ La temporada de lluvias (junio–octubre) es más tranquila y verde, pero convie
 
 ## Cerca de allí y consejos
 
-- Usa ropa que cubra hombros y rodillas; se trata de un sitio religioso activo, no solo unas ruinas.
-- Como la cabeza de Buda se considera sagrada, ponerse de pie sobre ella para una foto se considera una falta de respeto: agáchate a su altura y ten paciencia, ya que suele haber una pequeña fila para las fotos.
+- Usa ropa que cubra los hombros y las rodillas, ya que las imágenes de Buda que quedan entre las ruinas del monasterio siguen siendo sagradas.
+- Como la cabeza de Buda es sagrada, quedarse de pie mirando hacia abajo para hacerle una foto se considera una falta de respeto. Agáchate a su altura y ten paciencia, ya que suele haber una pequeña fila para las fotos.
 - Combina la visita con el cercano Centro de Estudios Históricos de Ayutthaya (Ayutthaya Historical Study Centre) para obtener contexto sobre el reino antes de ver las ruinas, o con Wat Phra Si Sanphet, para ver los tres emblemáticos chedis de estilo cingalés a pocos minutos de distancia.
 - La entrada suele requerir el pago de una pequeña tarifa de admisión (a menudo combinada con otros sitios del parque histórico); confirma los precios y horarios actuales in situ, ya que se ajustan periódicamente.
 - Lleva tu propia agua, ya que hay poca sombra dentro del recinto.

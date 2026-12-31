@@ -10,10 +10,9 @@ eventEndDate: '2027-01-09'
 eventRecurring: false
 eventVenue: The Londoner Theatre, The Londoner Macao
 eventOrganizer:
-  name: The Londoner Macao
-  url: https://www.londonermacao.com/macau-events-shows.html
+  name: WanXing Entertainment
 eventOffers:
-  url: https://www.cotaiticketing.com/
+  url: https://www.cotaiticketing.com/shows/maxchangmin2026.html
 eventPerformer:
   name: Max Changmin
   kind: person

@@ -23,14 +23,14 @@ gallery: []
 tags:
   - ras al khaimah
   - event
-quickAnswer: 'RAK Art 2027: Lost in Translation is Ras Al Khaimah''s winter art festival, and its dates are January 22 to February 14, 2027, at Al Jazeera Al Hamra Heritage Village, an abandoned coral-stone pearling town just south of the city. The festival''s own website and social channels carry the programme and any ticket details. Most visitors give it two to three hours, usually in the late afternoon when the light softens on the old walls.'
+quickAnswer: 'RAK Art 2027: Lost in Translation is Ras Al Khaimah''s winter art festival, and its dates are January 22 to February 14, 2027, at Al Jazeera Al Hamra Heritage Village, an abandoned coral-stone pearling town just south of the city. Every visitor needs a registered festival ticket. The festival opens at 9pm on January 22 and closes on Mondays. On other opening days, most visitors give it two to three hours, usually in the late afternoon when the light softens on the old walls.'
 faq:
   - q: What are the dates and venue for RAK Art 2027?
-    a: The dates are January 22 to February 14, 2027, and the venue for the whole festival is Al Jazeera Al Hamra Heritage Village in Ras Al Khaimah. The 2027 theme is "Lost in Translation" and the presenting partner is RAKBANK.
+    a: The dates are January 22 to February 14, 2027, and the venue for the whole festival is Al Jazeera Al Hamra Heritage Village in Ras Al Khaimah. The festival opens at 9pm on Friday, January 22, and is closed on Mondays. Otherwise it opens from 10am to 10pm, extending to 1am during Ramadan. The 2027 theme is "Lost in Translation" and the presenting partner is RAKBANK.
   - q: How do I get to Al Jazeera Al Hamra Heritage Village?
     a: The village sits beside the E11 coastal road, south of Ras Al Khaimah city near the Al Hamra area. There is no metro, so visitors come by car or taxi; from Dubai the drive usually takes around an hour, traffic permitting.
   - q: How long should I spend at the festival?
-    a: Most visitors spend two to three hours walking the lanes and houses. Late afternoon into evening is a popular window, when the light is softer and the air cooler.
+    a: Most visitors spend two to three hours walking the lanes and houses. After opening night, late afternoon into evening is a popular window on days the festival opens, when the light is softer and the air cooler.
   - q: What should I wear?
     a: Modest clothing covering shoulders and knees, plus flat, closed shoes for the sandy, uneven lanes. Evenings in late January and February cool down by the coast, so a light layer is useful.
   - q: What else is nearby?
@@ -39,6 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://bookings.rakart.ae/events/MjI1Nw==
+updatedDate: '2026-12-31'
 ---
 
 ## A festival inside a ghost town
@@ -49,7 +50,7 @@ The 2027 edition carries the theme "Lost in Translation" and is presented by RAK
 
 ## Dates, tickets and where the details live
 
-The schedule covers January 22 to February 14, 2027. The festival's own website and its social channels are where the programme, opening hours and any ticketing details live.
+The schedule covers January 22 to February 14, 2027. Every visitor needs a registered festival ticket. The festival opens at 9pm on Friday, January 22, and is closed on Mondays. Otherwise it opens from 10am to 10pm, extending to 1am during Ramadan.
 
 What is certain:
 
@@ -88,7 +89,7 @@ The ground sets the pace. Lanes are packed sand and uneven stone, and the old ho
 
 A few habits that go down well here:
 
-- **Dress modestly.** Shoulders and knees covered is the norm at heritage sites across the UAE.
+- **Dress modestly.** Keeping your shoulders and knees covered is the norm at heritage sites across the UAE.
 - **Ask before photographing people.** Snapping the buildings and art is part of the visit; photographing local families without asking is not.
 - **Card is widely accepted** in Ras Al Khaimah, though small cash helps for food stalls and taxis.
 - **Respect the mosque.** It is a religious building as well as a heritage one.
@@ -107,4 +108,4 @@ The village pairs well with the rest of the coast. Al Hamra Mall is a few minute
 
 For more history, the National Museum of Ras Al Khaimah occupies a former fort in the old town and covers the emirate's pearling and archaeological past. Further inland, Jebel Jais, the highest mountain in the UAE, makes a full-day trip with its viewing decks and long ridge road.
 
-A typical festival visit runs two to three hours. Many visitors aim for late afternoon, walking the lanes as the coral stone turns gold, then staying on as the village cools down after dark.
+A typical festival visit runs two to three hours. After opening night, many visitors aim for late afternoon on days the festival opens, walking the lanes as the coral stone turns gold, then staying on as the village cools down after dark.

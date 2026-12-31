@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: madrid-mercado-de-san-miguel
-srcHash: '509166aa22e5'
+srcHash: 'f02782685fc2'
 title: 'Mercado de San Miguel: Guía de Viaje de Madrid (4,4★)'
-description: 'El Mercado de San Miguel se encuentra en la Plaza de San Miguel, en el distrito Centro de Madrid, a dos minutos a pie de la Plaza Mayor. 4,4★ (168.549 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Mercado de San Miguel se encuentra en la Plaza de San Miguel, en el distrito Centro de Madrid, a dos minutos a pie de la Plaza Mayor. Con más de 164.000 reseñas y un estatus de muy popular, los fines de semana el momento de mayor afluencia va de mediodía a las 23:00, así que el rato tranquilo es justo al abrir, de 10:00 a 11:00. Conviene ir entonces para recorrer con calma la nave de hierro y cristal antes de que lleguen las multitudes.
+description: El Mercado de San Miguel se encuentra en la Plaza de San Miguel, en el distrito Centro de Madrid, a dos minutos a pie de la Plaza Mayor. Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: El Mercado de San Miguel se encuentra en la Plaza de San Miguel, en el distrito Centro de Madrid, a dos minutos a pie de la Plaza Mayor. Los fines de semana, la mayor afluencia se registra desde el mediodía hasta las 23:00, así que el momento más tranquilo es justo al abrir, de 10:00 a 11:00. Conviene ir entonces para recorrer con calma la nave de hierro y cristal antes de que lleguen las multitudes.
 faq:
   - q: ¿Dónde está exactamente el Mercado de San Miguel y cuál es el metro más cercano?
     a: Está en la Plaza de San Miguel, en el distrito Centro de Madrid, justo al lado de la Plaza Mayor. Tanto Sol (líneas 1, 2, 3) como Ópera (líneas 2, 5, R) quedan a unos 6-8 minutos a pie.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es un sitio para comprar comida o solo para comer allí mismo?
     a: 'Es casi por completo un mercado para picar: jamón, pintxos, ostras, croquetas, cava y vermú por copas, que se comen de pie en mesas compartidas en lugar de llevarse a casa para cocinar.'
   - q: ¿Se puede conseguir una mesa o hacer una reserva?
-    a: No hay servicio de mesa ni sistema de reservas. Se pide y se paga en cada mostrador por separado, y luego se busca un hueco libre en una de las mesas altas compartidas.
+    a: No hay servicio de mesa, pero se puede reservar una mesa por internet. Se pide y se paga en cada mostrador por separado y luego se va a la mesa reservada o se busca un hueco libre en una de las mesas altas compartidas.
 ---
 
 El propio edificio ya es la primera sorpresa: una estructura de hierro forjado y cristal de 1916, restaurada y reabierta en 2009, que se alza una manzana al suroeste de la Plaza Mayor como si una nave ferroviaria victoriana se hubiera perdido y hubiera terminado vendiendo jamón.
@@ -38,9 +38,9 @@ Las raciones son deliberadamente pequeñas para poder ir pasando por varios most
 
 ## Cómo leer el ambiente antes de decidirse
 
-Lo primero a tener en cuenta al planificar la visita es la propia popularidad del mercado. Se trata de uno de los mercados gastronómicos más reseñados de España, y las tardes y noches de fin de semana los pasillos entre los puestos se llenan hombro con hombro.
+Lo primero a tener en cuenta al planificar la visita es la propia popularidad del mercado. Las tardes y noches de los fines de semana, los pasillos entre los puestos se llenan tanto que se avanza hombro con hombro.
 
-El momento de calma previsto va de 10:00 a 11:00, tanto entre semana como los fines de semana, justo cuando abren las puertas. La hora punta prevista se extiende desde el mediodía hasta el cierre del mercado, sobre todo los fines de semana, abarcando el almuerzo, el paseo vespertino y buena parte de la noche.
+El momento de calma previsto va de 10:00 a 11:00, tanto entre semana como los fines de semana, justo cuando abren las puertas. Los fines de semana, la franja de mayor afluencia va desde el mediodía hasta alrededor de las 23:00 e incluye la hora del almuerzo y la del paseo vespertino.
 
 Si lo que se busca es realmente ver los puestos y no solo abrirse paso entre ellos, llegar dentro de esa primera hora de apertura marca la diferencia entre un paseo tranquilo y un avance lento entre la multitud.
 
@@ -48,13 +48,13 @@ Si lo que se busca es realmente ver los puestos y no solo abrirse paso entre ell
 
 Cada puesto gestiona su propia caja, así que se paga por producto en el mostrador donde se pide, y no en una caja central. Los datáfonos son habituales en casi todos los puestos, aunque conviene llevar algo de efectivo suelto para agilizar el pago cuando se forma cola.
 
-No hay servicio de mesa ni sistema de reservas: se busca un hueco libre en una mesa alta o se come apoyado en un mostrador tipo barril cerca del propio puesto. Nadie reserva mesa, así que conviene hacerse con el sitio al comprar y no después.
+No hay servicio de mesa, pero se puede reservar una mesa por internet. Sin reserva, se busca un hueco libre en una mesa alta o se come apoyado en un mostrador tipo barril cerca del propio puesto. Conviene hacerse con el sitio al comprar y no después.
 
 Una costumbre local útil: pedir un plato de cada vez en un puesto, comerlo de pie junto a ese mostrador y luego pasar al siguiente, en lugar de intentar cargar con cinco platos de cinco puestos distintos a la vez.
 
 ## Cómo organizar la visita según el horario nocturno del mercado
 
-Como el Mercado de San Miguel mantiene un horario inusualmente tardío para ser un mercado gastronómico (abierto hasta medianoche la mayoría de las noches, y hasta la 1:00 los viernes y sábados), funciona también como parada para una cena tardía o después de cenar, y no solo como lugar de almuerzo.
+Como el Mercado de San Miguel abre hasta medianoche la mayoría de las noches y hasta la 1:00 los viernes, los sábados y las vísperas de festivo, es un buen lugar tanto para almorzar como para cenar tarde o hacer una parada después de cenar.
 
 Ese horario tan extendido cambia cómo conviene planificar la visita:
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-diego-san-diego-open-atp-challenger
-srcHash: '78318e7c06a1'
+srcHash: '203cc478ba23'
 title: 圣地亚哥公开赛（ATP挑战赛）：日程、门票与场馆（圣地亚哥）
 description: 圣地亚哥公开赛（ATP挑战赛）是在圣地亚哥举办的挑战赛75级别硬地赛事，本届日程为2027年1月18日至24日。
 quickAnswer: 圣地亚哥公开赛（ATP挑战赛）是在圣地亚哥举办的挑战赛75级别硬地赛事，本届日程为2027年1月18日至24日。往届比赛的举办地是巴恩斯网球中心（Barnes Tennis Center），位于西波因特洛马大道（West Point Loma Boulevard），离海洋海滩（Ocean Beach）不远。赛历、签表和赛果由ATP挑战赛巡回赛在atptour.com上发布。
@@ -15,7 +15,7 @@ faq:
   - q: 签表和赛程在哪里发布？
     a: 赛历、签表和实时比分由ATP挑战赛巡回赛在atptour.com上发布。挑战赛的每日赛程通常在前一天晚上公布。
   - q: 附近有什么好玩的？
-    a: 海洋海滩的狗狗海滩（Dog Beach）、纽波特大道（Newport Avenue）和海洋海滩栈桥（Ocean Beach Pier）都在附近。往南是日落悬崖自然公园（Sunset Cliffs Natural Park）的海边峭壁。往东开车不远就是自由站（Liberty Station），那里餐厅云集。
+    a: 海洋海滩的狗狗海滩（Dog Beach）和纽波特大道（Newport Avenue）都在附近，不过在新栈桥建成并取代旧栈桥之前，海洋海滩栈桥（Ocean Beach Pier）不对公众开放。往南是日落悬崖自然公园（Sunset Cliffs Natural Park）的海边峭壁。往东开车不远就是自由站（Liberty Station），那里餐厅云集。
 ---
 
 ## 赛历上的这一周
@@ -48,6 +48,6 @@ faq:
 
 ## 赛后逛逛海洋海滩
 
-网球场外便是海洋海滩。纽波特大道（Newport Avenue）是这里的主街，塔可小店、酒吧和古董店林立。顺着这条街一直走，就到了海洋海滩栈桥（Ocean Beach Pier），它是美国西海岸最长的混凝土栈桥之一。
+网球场外便是海洋海滩。纽波特大道（Newport Avenue）是这里的主街，塔可小店、酒吧和古董店林立。顺着这条街一直走，就到了海洋海滩栈桥（Ocean Beach Pier），它是美国西海岸最长的混凝土栈桥之一。在新栈桥建成并取代旧栈桥之前，这座栈桥不对公众开放。
 
 往南是日落悬崖自然公园（Sunset Cliffs Natural Park），砂岩峭壁正对西方。冬日傍晚，这里总会聚起不少人。往东朝海湾方向开车不远就是自由站（Liberty Station），这里原是海军训练中心，如今已改建成餐厅和美食广场。比赛日的晚上，不少游客都会到这里吃晚饭。

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: cosquin-festival-nacional-de-folklore-de-cosquin
-srcHash: '928f710c25e0'
+srcHash: '7bcb4a76dab4'
 title: 'Festival Nacional de Folklore de Cosquín: fechas, entradas y sede (Cosquín)'
 description: Las fechas de la edición de 2027 del Festival Nacional de Folklore de Cosquín son del 23 al 31 de enero, y todas las noches tienen como escenario la Plaza Próspero Molina de Cosquín, en la provincia de Córdoba.
-quickAnswer: Las fechas de la edición de 2027 del Festival Nacional de Folklore de Cosquín son del 23 al 31 de enero, y todas las noches tienen como escenario la Plaza Próspero Molina de Cosquín, en la provincia de Córdoba. En aquicosquin.com.ar se publican las entradas y la programación de cada noche. Como los espectáculos terminan muy tarde, la mayoría de los visitantes se aloja en el propio pueblo o en alguna localidad del valle de Punilla.
+quickAnswer: Las fechas de la edición de 2027 del Festival Nacional de Folklore de Cosquín son del 23 al 31 de enero, y todas las noches tienen como escenario la Plaza Próspero Molina de Cosquín, en la provincia de Córdoba. La programación de cada noche se publica en aquicosquin.com.ar y las entradas se venden a través de Autoentrada. Como los espectáculos terminan muy tarde, la mayoría de los visitantes se aloja en el propio pueblo o en alguna localidad del valle de Punilla.
 faq:
   - q: ¿Cuáles son las fechas de 2027 del Festival Nacional de Folklore de Cosquín?
     a: La edición de 2027 abarca nueve noches, del 23 al 31 de enero, en la Plaza Próspero Molina de Cosquín, en la provincia de Córdoba.
   - q: ¿Dónde se publican las entradas y la grilla de artistas?
-    a: En el sitio oficial, aquicosquin.com.ar, se publican tanto la venta de entradas como la programación de cada noche. Allí figura también el precio de cada sector de ubicaciones.
+    a: La programación de cada noche se publica en aquicosquin.com.ar y las entradas se venden a través de Autoentrada. Los niños de seis años en adelante necesitan entrada. Los de cinco años o menos ingresan sin ocupar una butaca propia y en el acceso se les controla el DNI.
   - q: ¿Cómo se llega a Cosquín desde Córdoba?
     a: Desde la terminal principal de ómnibus de Córdoba salen autobuses que suben por el valle de Punilla hasta Cosquín; el viaje dura alrededor de una hora. Quienes van en coche toman la Ruta Nacional 38, que pasa por Villa Carlos Paz.
   - q: ¿Hasta qué hora duran los espectáculos?
-    a: Por lo general empiezan al anochecer y se prolongan hasta mucho después de la medianoche, a veces casi hasta el amanecer. Al terminar, mucha gente sigue la noche en las peñas del pueblo.
+    a: Por lo general empiezan a las 22:00 y se prolongan hasta mucho después de la medianoche, a veces casi hasta el amanecer. Al terminar, mucha gente sigue la noche en las peñas del pueblo.
   - q: ¿Es lo mismo que el Cosquín Rock?
     a: No. El Cosquín Rock es un festival de rock distinto, con fechas y predio propios. El Festival Nacional de Folklore es el de música folclórica que tiene lugar en la Plaza Próspero Molina.
 ---
@@ -29,13 +29,13 @@ Cada noche arranca con el mismo grito: «¡Aquí Cosquín, capital nacional del 
 - la música andina, con charango y bombo legüero
 - los ballets vestidos de gaucho o con trajes típicos de cada región
 
-Los espectáculos suelen comenzar al anochecer y se extienden hasta bastante después de la medianoche. En las últimas noches es habitual que terminen cerca del amanecer.
+Los espectáculos suelen comenzar a las 22:00 y se extienden hasta bastante después de la medianoche. En las últimas noches es habitual que terminen cerca del amanecer.
 
 ## La plaza y el escenario
 
 Las nueve noches tienen la misma sede: la Plaza Próspero Molina, un espacio al aire libre en pleno centro del pueblo. Frente al escenario principal se alinean las filas de butacas. El escenario lleva el nombre de Atahualpa Yupanqui, el cantor y guitarrista que marcó para siempre el folclore argentino. Al no tener techo la plaza, basta una tormenta de verano en las sierras para empapar una fila entera de asientos.
 
-El festival se transmite por la televisión nacional, de modo que la iluminación y la puesta en escena están pensadas para las cámaras. Entre un artista y otro, los cambios de escenario suelen ser largos. En aquicosquin.com.ar se publican la grilla completa de cada noche, la venta de entradas y los sectores de ubicaciones.
+El festival se transmite por la televisión nacional, de modo que la iluminación y la puesta en escena están pensadas para las cámaras. Entre un artista y otro, los cambios de escenario suelen ser largos. La grilla completa de cada noche se publica en aquicosquin.com.ar y las entradas se venden a través de Autoentrada. A partir de los seis años se necesita entrada y los menores de esa edad presentan el DNI en el acceso.
 
 ## Peñas, ponchos y cenas tardías
 

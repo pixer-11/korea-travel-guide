@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buenos-aires-levitation-festival-argentina
-srcHash: 'd45d24241226'
+srcHash: '1ea5aca41ce3'
 title: 'Levitation Festival Argentina: fecha, entradas y sede en Buenos Aires'
 description: Levitation Festival Argentina es una edición de una sola jornada del festival de rock psicodélico y de garaje nacido en Austin. En Buenos Aires, la fecha es el miércoles 20 de enero de 2027, en la Ciudad Cultural Konex, en la zona del Abasto.
 quickAnswer: Levitation Festival Argentina es una edición de una sola jornada del festival de rock psicodélico y de garaje nacido en Austin. En Buenos Aires, la fecha es el miércoles 20 de enero de 2027, en la Ciudad Cultural Konex, en la zona del Abasto. Las entradas y el cronograma del evento se publican en venti.live. La sede queda a pocos minutos a pie de la estación Carlos Gardel, de la Línea B del subte.
 faq:
   - q: ¿Cuándo y dónde es Levitation Festival Argentina?
-    a: La fecha es el miércoles 20 de enero de 2027, y la sede es la Ciudad Cultural Konex, sobre la calle Sarmiento, en la zona del Abasto de Buenos Aires.
+    a: El inicio del festival es el miércoles 20 de enero de 2027 a las 18:00, y la sede es la Ciudad Cultural Konex, sobre la calle Sarmiento, en la zona del Abasto de Buenos Aires.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden a través de Venti. En la página del evento en venti.live figuran las categorías de entradas, los precios y el cronograma del evento. Las entradas son códigos QR que se llevan en el teléfono.
+    a: Las entradas se venden a través de Venti. En la página del evento en venti.live figuran las categorías de entradas, los precios y el cronograma del evento. Las entradas son códigos QR que se llevan en el teléfono. Cada entrada permite un solo acceso, así que si sales no puedes volver a entrar con la misma entrada.
   - q: ¿Cómo se llega a la Ciudad Cultural Konex?
     a: Hay que tomar la Línea B del subte hasta la estación Carlos Gardel, situada debajo del Abasto Shopping, y caminar unas pocas cuadras. La estación Corrientes, de la Línea H, también queda cerca. A altas horas de la noche, la mayoría de la gente vuelve en taxi o con aplicaciones de transporte.
   - q: ¿Por qué tipo de música es conocido Levitation?
@@ -26,7 +26,7 @@ Levitation Festival Argentina es su primera edición en el país, algo que tiene
 
 ## Fecha, sede y entradas
 
-La fecha es el miércoles 20 de enero de 2027, y la sede, la Ciudad Cultural Konex, en Buenos Aires.
+El inicio del festival es el miércoles 20 de enero de 2027 a las 18:00, y la sede, la Ciudad Cultural Konex, en Buenos Aires.
 
 Las entradas se venden a través de Venti, la plataforma argentina de venta de entradas. En la página del evento en venti.live figuran las distintas categorías de entradas y el cronograma. Es allí donde aparecen los precios, y ninguna otra fuente merece la misma confianza. Los sitios de reventa ajenos a la plataforma son, por lo general, el lugar donde los fanáticos terminan estafados con códigos QR falsos.
 
@@ -61,7 +61,7 @@ Algunas costumbres hacen que la noche transcurra sin contratiempos:
 - **Tarjeta SUBE:** para viajar en subte y en colectivo se usa la tarjeta recargable SUBE, que se apoya en el molinete o se presenta al chofer del colectivo. Los visitantes suelen comprarla en una boletería del subte o en un quiosco.
 - **Entradas en el teléfono:** las entradas de Venti son códigos QR, y la mayoría de los asistentes guarda una captura de pantalla por si falla la señal en el acceso.
 - **Agua:** con el calor de enero, los habituados beben la cerveza con moderación y toman agua entre una banda y otra.
-- **Prudencia con el teléfono:** como en cualquier lugar concurrido de una gran ciudad, el teléfono se lleva en un bolsillo delantero y no en uno trasero.
+- **Prudencia con el teléfono:** como en cualquier lugar concurrido de una gran ciudad, guarda el teléfono en un bolsillo delantero y no en uno trasero.
 
 En la barra y en la entrada se habla español. Con «Una cerveza, por favor» y «¿Dónde está la salida?» alcanza para casi toda la noche.
 

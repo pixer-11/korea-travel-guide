@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-young-k-youngest-solo-tour
-srcHash: 'd686d5578686'
+srcHash: '3169abec0259'
 title: Young K「YOUNGEST」个人巡演新加坡站：日期、门票与场馆
 description: DAY6贝斯手Young K的首次个人海外巡演「YOUNGEST」，新加坡站日期为2027年1月23日，地点为波那维斯达（Buona Vista）的星宇剧场（The Star Theatre）。
 quickAnswer: 「YOUNGEST」是DAY6贝斯手Young K的首次个人海外巡演，新加坡站日期为2027年1月23日，地点为波那维斯达（Buona Vista）的星宇剧场（The Star Theatre）。门票和日程公布在ticketmaster.sg上；距离最近的地铁站是波那维斯达站，东西线和环线均可到达。
@@ -9,7 +9,7 @@ faq:
   - q: Young K「YOUNGEST」新加坡站的时间和地点是？
     a: 新加坡站日期为2027年1月23日，场馆为波那维斯达（Buona Vista）星宇表演艺术中心（The Star Performing Arts Centre）内的星宇剧场（The Star Theatre），地址为1 Vista Exchange Green。
   - q: Young K「YOUNGEST」新加坡站的门票在哪里发售？
-    a: 门票通过Ticketmaster Singapore在ticketmaster.sg发售，座位图、票价分区和入场须知也都公布在该网站上。
+    a: 门票通过Ticketmaster Singapore在ticketmaster.sg发售，座位图、票价分区和入场须知也都公布在该网站上。未满3岁的儿童不能入场。
   - q: 离星宇剧场最近的地铁站是哪个？
     a: 波那维斯达地铁站，位于东西线（EW21）和环线（CC22）。从C出口沿有盖走廊步行约五到七分钟即可到达星宇购物中心（The Star Vista）。从纬壹地铁站（CC23）坐环线一站就到波那维斯达。
   - q: 星宇剧场有多大？座位是什么样的？
@@ -65,7 +65,7 @@ Young K在多伦多长大，在台上说英语毫不费力。这在新加坡相�
 
 - **付款**：新加坡几乎已经无现金化。商场里绝大多数地方都能刷卡或使用非接触支付，周边摊位通常也可以。
 - **背包**：尽量小巧。大包会拖慢剧院门口的安检速度。
-- **场馆规定**：关于拍照、录像和应援棒的规定，以Ticketmaster上列出的入场须知为准。新加坡的场馆是会严格执行这些规定的。
+- **场馆规定**：本场演出禁止拍照、录像、录音和直播。
 - **排队**：新加坡人排队井然有序，插队会被注意到，也会被当场指出。
 
 ## 在星宇购物中心吃饭

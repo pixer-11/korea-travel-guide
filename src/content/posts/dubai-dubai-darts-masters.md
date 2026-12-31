@@ -25,27 +25,28 @@ gallery: []
 tags:
   - dubai
   - event
-quickAnswer: The Dubai Darts Masters dates are January 22-23, 2027, and the venue is Coca-Cola Arena in Dubai's City Walk district. Sixteen international and regional players meet in a straight knockout, and tickets are sold on coca-cola-arena.com. Floor seats are for guests 21 and over; Level 1 is open to all ages.
+quickAnswer: The Dubai Darts Masters dates are January 22-23, 2027, and the venue is Coca-Cola Arena in Dubai's City Walk district. Sixteen international and regional players meet in a straight knockout, and tickets are sold on coca-cola-arena.com. Floor seats are for guests 21 and over. Level 1 is open to all ages, but under-16s must come with an adult aged 21 or over.
 faq:
   - q: When is the Dubai Darts Masters 2027?
     a: The dates are January 22-23, 2027, and both sessions are at Coca-Cola Arena, City Walk, Dubai.
   - q: Where are tickets sold?
     a: The official ticket page is on coca-cola-arena.com, under the World Series of Darts Dubai Darts Masters listing. It shows the seating categories and prices.
   - q: Can children attend?
-    a: Yes, on Level 1, which is open to all ages. The floor is for guests 21 and over only. Every guest over 12 months needs their own valid ticket.
+    a: Yes, on Level 1, which is open to all ages. Under-16s must come with an adult aged 21 or over. The floor is for guests 21 and over only. Every guest over 12 months needs their own valid ticket.
   - q: When do e-tickets arrive?
     a: E-tickets are sent 5 days before the event.
   - q: How do people usually get to Coca-Cola Arena?
     a: Most come by taxi or ride-hailing app to City Walk, off Al Wasl Road. The arena's website shows the way by metro and car and lists the parking.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights, sixteen players, one oche
 
 The draw is small and short. Sixteen international and regional competitors make up a knockout bracket: lose once and you are out. The dates are January 22-23, 2027, and both nights are at Coca-Cola Arena.
 
-The event belongs to the World Series of Darts, the PDC's run of invitational tournaments held outside Europe. It works like a travelling show. The touring stars come in for one weekend and face players who earned their places closer to home, and the bracket shrinks to a champion over two sessions.
+The event belongs to the World Series of Darts, the PDC's run of international invitational tournaments. It works like a travelling show. The touring stars come in for one weekend and face players who earned their places closer to home, and the bracket shrinks to a champion over two sessions.
 
 Inside, everything points at one lit stage. The board hangs at standard height, a big screen shows each dart in close-up, and a caller announces every score. A maximum 180 gets the loudest cheer of the night.
 
@@ -62,9 +63,11 @@ The streets around the arena are lined with restaurants and cafés. Fans usually
 These are the entry rules the organiser sets for both nights:
 
 - **Floor:** guests 21 and over only.
-- **Level 1:** open to all ages.
+- **Level 1** is open to all ages, but under-16s must come with an adult aged 21 or over.
 - **Tickets:** everyone needs a valid ticket, including children over 12 months.
-- **E-tickets:** sent 5 days before the event.
+- **E-tickets** are sent 5 days before the event.
+- **Bags** for reserved seats must be no larger than 30 × 30 × 15 cm. Backpacks of any size are banned.
+- **Re-entry** is prohibited once you leave the arena.
 
 The rules shape who sits where. Groups with teenagers or young children go to Level 1. Adult groups who want to be loud near the stage usually pick the floor.
 
@@ -77,7 +80,7 @@ Darts crowds sing, chant and hold up handmade signs. The noise drops a little as
 A few things the crowd usually does:
 
 - **Walk-ons:** the players' entrance music is part of the show, and fans are usually seated before the first walk-on so they don't miss it.
-- **Signs:** cardboard boards with 180s or players' names are a darts tradition. They tend to be held up between legs, when nobody behind is trying to watch a throw.
+- **Signs** with 180s or players' names are a darts tradition. Signs, banners and posters must be no larger than 30 × 30 cm. They tend to be held up between legs, when nobody behind is trying to watch a throw.
 - **Movement:** people go to the bars and food counters between matches rather than during them. The breaks between matches are when the concourse queues form.
 - **Dress code:** sports shirts and casual clothes are normal. Dubai's usual modest-dress expectations apply in the City Walk streets outside.
 

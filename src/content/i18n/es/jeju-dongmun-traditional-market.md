@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jeju-dongmun-traditional-market
-srcHash: 'e2896312c8eb'
+srcHash: '84a21b3676fd'
 title: 'Mercado tradicional de Dongmun: guía de viaje de Jeju (4,1★)'
 description: 'El mercado tradicional de Dongmun es el mercado permanente más antiguo de la ciudad de Jeju, a pocas calles tierra adentro desde el antiguo puerto. 4,1★ (35.695 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: El mercado tradicional de Dongmun es el mercado permanente más antiguo de la ciudad de Jeju, situado a pocas calles tierra adentro desde el antiguo puerto. Merece la pena ir por las mandarinas de Jeju, el pez sable y el tilefish, y por el sashimi para llevar. Abre todos los días de 8:00 a 21:00, así que conviene ir por la tarde si se busca los puestos de comida del mercado nocturno, y por la mañana si se quiere comprar pescado.
+quickAnswer: El mercado tradicional de Dongmun es el mercado permanente más antiguo de la ciudad de Jeju, situado a pocas calles tierra adentro desde el antiguo puerto. Merece la pena ir por las mandarinas de Jeju, el pez sable y el tilefish, y por el sashimi para llevar. El horario habitual es de 7:00 a 21:00 todos los días, aunque varía de un puesto a otro. Conviene ir por la tarde si se buscan los puestos de comida del mercado nocturno y por la mañana si se quiere comprar pescado.
 faq:
   - q: ¿Cuál es el horario del mercado de Dongmun?
-    a: El mercado abre de 8:00 a 21:00, los siete días de la semana. Los puestos de comida nocturnos, en la zona de mercado nocturno, tienen su propio horario, así que conviene comprobarlo in situ antes de planear cenar allí.
+    a: El horario habitual del mercado diurno es de 7:00 a 21:00 todos los días, incluidos los festivos, aunque varía de un puesto a otro. Los puestos de comida nocturnos, en la zona de mercado nocturno, tienen su propio horario, así que conviene comprobarlo in situ antes de planear cenar allí.
   - q: ¿Cómo se llega al mercado de Dongmun desde el aeropuerto de Jeju?
     a: El trayecto en taxi dura aproximadamente entre 15 y 20 minutos. Muchos autobuses urbanos y del aeropuerto paran en el mercado de Dongmun o en la rotonda de Dongmun; conviene consultar Kakao Map o Naver Map para conocer la ruta actual.
   - q: ¿Se puede llevar marisco o mandarinas en un vuelo?
@@ -22,7 +22,7 @@ faq:
 
 Lo primero que se ve al entrar es el naranja. El hallabong y otros cítricos de Jeju se apilan en pirámides y se empaquetan en cajas de marca listas para el vuelo de vuelta a casa. Detrás de la fruta, los pasillos de pescado funcionan con agua corriente. Cintas plateadas de *galchi* (pez sable) y ejemplares rosados de *okdom* (tilefish, un tipo de pargo) reposan sobre hielo, mientras los vendedores lavan el suelo de cemento con manguera entre cliente y cliente.
 
-El mercado se creó en 1945, justo después de la liberación de Corea, y es el mercado permanente más antiguo de la isla. Hoy es una cuadrícula techada de callejones con puertas numeradas, donde además de comida se vende ropa, productos secos y utensilios de cocina. Es uno de los lugares con más reseñas de la ciudad de Jeju, así que hay que contar con encontrar mucha gente en los pasillos.
+El mercado se creó en 1945, justo después de la liberación de Corea, y es el mercado permanente más antiguo de la isla. Hoy es una cuadrícula techada de callejones con puertas numeradas, donde además de comida se vende ropa, productos secos y utensilios de cocina.
 
 ## Qué comer y qué llevarse
 
@@ -42,7 +42,7 @@ Este es un mercado en funcionamiento y todo se mueve con decisiones rápidas. An
 
 Enviar compras a casa es algo habitual. Los vendedores de fruta pueden mandar cajas dentro de Corea mediante *taekbae*, así no hay que cargar con ellas. Los puestos de pescado empaquetan el marisco en cajas de hielo selladas para vuelos nacionales; basta con avisar de que se va a volar y cuándo. El sashimi conviene comprarlo al final, justo antes de salir, ya que no hay una gran zona con mesas para comerlo allí. Muchos visitantes lo llevan al hotel o se lo comen en el paseo marítimo de Tapdong.
 
-La mañana, poco después de la apertura a las 8:00, es el mejor momento para el pescado, porque el hielo está más fresco y la variedad es mayor. La tarde es para los carritos de comida. En la zona de marisco los pasillos son estrechos y están mojados, así que conviene llevar las bolsas grandes bien cerca del cuerpo y apartarse cuando pase un carrito.
+El mejor momento para comprar pescado es por la mañana, poco después de la hora habitual de apertura, las 7:00, porque el hielo está más fresco y la variedad es mayor. La tarde es para los carritos de comida. En la zona de marisco los pasillos son estrechos y están mojados, así que conviene llevar las bolsas grandes bien cerca del cuerpo y apartarse cuando pase un carrito.
 
 ## Cómo llegar y qué hay cerca
 

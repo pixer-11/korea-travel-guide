@@ -27,11 +27,11 @@ faq:
   - q: When is Lollapalooza India 2027?
     a: Lollapalooza India 2027 takes place on Saturday, January 23 and Sunday, January 24, 2027, at Mahalaxmi Race Course in Mumbai.
   - q: Where are Lollapalooza India tickets sold?
-    a: Tickets for the 2027 edition are sold exclusively through BookMyShow. Its festival page carries the ticket tiers and current prices. Passes from any other source are outside the official channel.
+    a: Tickets for the 2027 edition are sold exclusively through BookMyShow. Children born before January 23, 2022 need a ticket in the same category as their accompanying parent or guardian. Its festival page carries the ticket tiers and current prices. Passes from any other source are outside the official channel.
   - q: How do I get to Mahalaxmi Race Course?
     a: The closest rail stop is Mahalaxmi station on the Western Railway suburban line, a short walk away. Mumbai Central is one stop south. Autorickshaws don't operate in south Mumbai, so the options are local trains, black-and-yellow taxis or app cabs like Uber and Ola.
   - q: What is the weather like in Mumbai in late January?
-    a: Late January falls in Mumbai's dry season. Days are sunny and warm, and evenings are cooler. The infield has little shade and can get dusty, so festival-goers usually bring sun protection and closed shoes.
+    a: Late January falls in Mumbai's dry season. Days are sunny and warm, and evenings are cooler. The infield has little shade and can get dusty, so festival-goers usually bring sun protection and closed shoes. Bags must be smaller than 30 × 18 cm.
   - q: What can I see near the festival venue?
     a: Haji Ali Dargah, Mahalaxmi Temple and the Mahalaxmi Dhobi Ghat open-air laundry are all close to the race course. Worli Sea Face, with its views of the Bandra–Worli Sea Link, is just to the north.
 aiGenerated: true
@@ -39,6 +39,7 @@ draft: false
 eventVerifiedOn: '2026-12-30'
 eventOffers:
   url: https://lollaindia.com/tickets
+updatedDate: '2026-12-31'
 ---
 
 ## Two days on a racing oval
@@ -57,7 +58,7 @@ The facts that matter fit on one screen:
 - **Venue:** Mahalaxmi Race Course, Mahalaxmi, Mumbai
 - **Tickets:** sold exclusively through BookMyShow
 
-BookMyShow is the only ticketing channel for this edition. Its festival page carries the ticket tiers, the prices and the lineup information. A pass bought anywhere else is outside the official channel, which is the main risk with resale offers on social media and messaging groups.
+ Its festival page carries the ticket tiers, the prices and the lineup information. A pass bought anywhere else is outside the official channel, and that is a real risk with resale offers on social media and messaging groups. Late buyers collect their wristband at the venue with the digital ticket and valid government ID. The wristband stays on between the festival days, as lost or removed ones are not replaced, and it allows one entry a day.
 
 ## Mahalaxmi Race Course and how to reach it
 
@@ -110,4 +111,4 @@ The race course is central enough that most of south and central Mumbai works as
 - **Colaba and Fort:** the older, more walkable heart of the city, with more for the days before and after the festival
 - **Bandra:** the choice for people who want restaurants and nightlife, connected to Mahalaxmi by the Western line
 
-Visitors flying in usually land at Chhatrapati Shivaji Maharaj International Airport in the northern suburbs. In weekend traffic, the drive to south Mumbai can take a long time, so a hotel near the race course saves hours of road over the two days.
+Visitors flying in usually land at Chhatrapati Shivaji Maharaj International Airport in the northern suburbs. In weekend traffic, the drive to south Mumbai can take a long time, so a hotel near the race course saves hours on the road over the two days.

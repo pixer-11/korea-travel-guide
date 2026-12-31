@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: madrid-museo-nacional-del-prado
-srcHash: '2a0f30e7ac07'
+srcHash: '7cc6d14f1b30'
 title: 'Museo Nacional del Prado: Guía de viaje de Madrid'
 description: El Prado es el museo de arte imprescindible de Madrid, hogar de "Las Meninas" de Velázquez, las "Pinturas negras" de Goya y una de las mejores colecciones de El Greco del mundo.
-quickAnswer: El Prado es el museo de arte imprescindible de Madrid, hogar de "Las Meninas" de Velázquez, las "Pinturas negras" de Goya y una de las mejores colecciones de El Greco del mundo. Entra por la puerta de los Jerónimos, en el Paseo del Prado, reserva al menos 2,5-3 horas y compra las entradas con hora fija por internet con antelación para evitar colas. Ve temprano en una mañana entre semana o durante el horario de entrada gratuita por la tarde para disfrutar de una visita más tranquila.
+quickAnswer: El Prado es el museo de arte imprescindible de Madrid, hogar de "Las Meninas" de Velázquez, las "Pinturas negras" de Goya y una de las mejores colecciones de El Greco del mundo. Entra por la puerta de los Jerónimos, en la calle Felipe IV, reserva al menos 2,5-3 horas y compra las entradas con hora fija por internet con antelación para evitar colas. Para disfrutar de la visita con la mayor tranquilidad posible, ve entre semana por la mañana, justo a la hora de apertura.
 faq:
   - q: ¿Cómo llego al Prado en metro?
-    a: Toma la Línea 2 hasta la estación de Banco de España y camina unos 5 minutos hacia el sur por el Paseo del Prado hasta la puerta de los Jerónimos.
+    a: Toma la Línea 2 hasta la estación de Banco de España, camina unos 5 minutos hacia el sur por el Paseo del Prado y gira para subir por la calle Felipe IV hasta la puerta de los Jerónimos.
   - q: ¿Cuánto tiempo debería planear pasar en el Prado?
     a: Reserva al menos 2,5-3 horas para ver lo más destacado (Velázquez, Goya, El Greco, El Bosco); los grandes aficionados al arte suelen dedicarle medio día.
   - q: ¿Hay alguna forma de visitarlo gratis?
@@ -22,13 +22,13 @@ faq:
 
 El Museo Nacional del Prado, en el barrio del Retiro de Madrid, alberga una de las colecciones de pintura europea más profundas del mundo, que abarca desde el siglo XII hasta el XIX. Su reputación se apoya en tres maestros españoles: Diego Velázquez, cuyas "Las Meninas" presiden toda una sala y siguen siendo una de las pinturas más analizadas del arte occidental; Francisco Goya, representado a lo largo de toda su carrera, desde sus alegres cartones para tapices hasta las desgarradoras "Pinturas negras" y "El tres de mayo de 1808"; y El Greco, cuyas figuras alargadas y místicas llenan varias salas.
 
-Más allá del canon español, los fondos flamencos e italianos del Prado —"El jardín de las delicias" de El Bosco, Tiziano, Rubens, van der Weyden— son lo bastante sólidos como para sostener por sí solos grandes museos. Con una calificación de 4,7 sobre unas 155.000 reseñas, se sitúa constantemente entre los dos o tres mejores museos de arte del planeta, junto al Louvre y los Uffizi.
+Más allá del canon español, los fondos flamencos e italianos del Prado —"El jardín de las delicias" de El Bosco, Tiziano, Rubens, van der Weyden— son lo bastante sólidos como para sostener por sí solos grandes museos.
 
 ## Cómo llegar
 
 El museo se encuentra en el Paseo del Prado, en el barrio de Retiro, a poca distancia a pie del centro de Madrid. La parada de metro más cercana es **Banco de España (Línea 2)**, a unos 5 minutos caminando hacia el norte por el Paseo del Prado. **Atocha (Líneas 1 y trenes de Cercanías/AVE)** está a unos 10-15 minutos a pie hacia el sur y resulta muy práctica si llegas en tren desde el aeropuerto u otras ciudades.
 
-Estación del Arte es la parada de Cercanías (trenes de cercanías) más próxima, llamada así precisamente por el museo. Varias líneas de autobús (9, 10, 14, 19, 27, 34, 37, 45) paran justo en el Paseo del Prado, a la puerta del museo. La entrada principal para visitantes es la puerta de los Jerónimos, en el lado este, junto a la moderna ampliación de cristal diseñada por Rafael Moneo; también existe la puerta de Goya (Puerta de Goya), frente a la calle Ruiz de Alarcón, utilizada a menudo por quienes ya tienen entrada reservada.
+Estación del Arte pertenece a la Línea 1 de Metro. Si viajas en Cercanías, utiliza la estación de Atocha. Varias líneas de autobús (9, 10, 14, 19, 27, 34, 37, 45) paran justo en el Paseo del Prado, a la puerta del museo. La entrada principal para visitantes es la puerta de los Jerónimos, en el lado este, junto a la moderna ampliación de cristal diseñada por Rafael Moneo. Las taquillas están en la Puerta de Goya, también en la calle Felipe IV.
 
 ## Qué ver
 
@@ -40,12 +40,12 @@ Los planos gratuitos oficiales y las audioguías (de alquiler en el propio museo
 
 ## Cuándo ir
 
-Las mañanas entre semana, justo a la apertura, suelen ser el momento con menos afluencia, ya que los grupos organizados suelen llegar a media mañana. El Prado ofrece entrada gratuita en un horario limitado por las tardes la mayoría de los días de la semana (históricamente, en torno a las 18:00-20:00 h de lunes a sábado y de 17:00 a 19:00 h los domingos), lo que atrae a bastante público, pero sigue siendo una opción económica válida si no te importa recorrer el museo con más rapidez.
+Entre semana suele haber menos gente por la mañana, justo a la hora de apertura. Los grupos organizados suelen llegar a media mañana. El museo cierra el 1 de enero, el 1 de mayo y el 25 de diciembre, y el 6 de enero, el 24 de diciembre y el 31 de diciembre solo abre de 10:00 a 14:00 h. El Prado ofrece entrada gratuita en un horario limitado por las tardes la mayoría de los días de la semana (históricamente, en torno a las 18:00-20:00 h de lunes a sábado y de 17:00 a 19:00 h los domingos), lo que atrae a bastante público, pero sigue siendo una opción económica válida si no te importa recorrer el museo con más rapidez.
 
 Confirma en la web oficial del Prado los horarios de apertura actuales, las franjas de entrada gratuita y los precios de admisión antes de tu visita, ya que se ajustan periódicamente. Se recomienda encarecidamente reservar entrada con hora fija por internet durante todo el año, y resulta imprescindible en los meses de mayor afluencia turística (primavera y principios de otoño).
 
 ## Alrededores y consejos
 
-El Prado forma, junto con el Museo Thyssen-Bornemisza —a pocos minutos a pie hacia el sur, cerca de Atocha— y el Reina Sofía (hogar del "Guernica" de Picasso, a unos 10 minutos a pie), el llamado "Triángulo del Arte" de Madrid. El parque del Retiro, uno de los grandes espacios verdes de Madrid, limita con el museo por el este y es un lugar natural para relajarse después con un café o un paseo alrededor del Estanque Grande.
+El Prado forma el llamado "Triángulo del Arte" de Madrid junto con el Museo Thyssen-Bornemisza, a pocos minutos a pie hacia el noroeste, junto a la fuente de Neptuno, y el Reina Sofía, que alberga el "Guernica" de Picasso y está a unos 10 minutos a pie. El parque del Retiro, uno de los grandes espacios verdes de Madrid, limita con el museo por el este y es un lugar natural para relajarse después con un café o un paseo alrededor del Estanque Grande.
 
-Los controles de bolsos y las colas de seguridad pueden restar algo de tiempo, así que llega unos minutos antes de tu franja horaria. En general se permite fotografiar sin flash en la mayoría de las salas, aunque las normas pueden variar según la sala, así que conviene comprobar la señalización.
+Los controles de bolsos y las colas de seguridad pueden restar algo de tiempo, así que llega unos minutos antes de tu franja horaria. En las salas de exposición no se permite hacer fotos ni grabar vídeos, ni siquiera sin flash.

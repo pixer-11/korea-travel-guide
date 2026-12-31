@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: manchester-nba-manchester-game-2027
-srcHash: '2fb18b531913'
+srcHash: '885544873906'
 title: 'Partido de la NBA en Mánchester 2027: fecha, entradas y recinto'
-description: New Orleans Pelicans contra San Antonio Spurs en el Co-op Live de Mánchester, el domingo 17 de enero de 2027 a las 15:30. Entradas de venta general agotadas.
-quickAnswer: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live, en Mánchester, el domingo 17 de enero de 2027, con el salto inicial a las 15:30. Es el primer partido de temporada regular que la NBA disputa en la ciudad. Las entradas de venta general están agotadas; la NBA ofrece aparte paquetes prémium oficiales. El pabellón se encuentra en el Etihad Campus, al este de Mánchester, y lo habitual es llegar en el tranvía Metrolink hasta la parada Etihad Campus.
+description: New Orleans Pelicans contra San Antonio Spurs en el Co-op Live de Mánchester, el domingo 17 de enero de 2027 a las 15:30. NBA Experiences ofrece paquetes prémium.
+quickAnswer: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live, en Mánchester, el domingo 17 de enero de 2027, con el salto inicial a las 15:30. Es el primer partido de temporada regular que la NBA disputa en la ciudad. NBA Experiences es el proveedor oficial de entradas prémium. El pabellón se encuentra en el Etihad Campus, al este de Mánchester, y lo habitual es llegar en el tranvía Metrolink hasta la parada Etihad Campus.
 faq:
   - q: ¿Cuándo y dónde es el partido de la NBA en Mánchester 2027?
     a: La fecha es el domingo 17 de enero de 2027, con el salto inicial a las 15:30, y el escenario es el Co-op Live, situado en el Etihad Campus, al este de Mánchester. Se enfrentan los New Orleans Pelicans y los San Antonio Spurs.
-  - q: ¿Están agotadas las entradas del partido de la NBA en Mánchester?
-    a: Las de venta general sí, según la web de eventos de la NBA, nbaevents.nba.com/manchester. Esa misma web vende paquetes prémium oficiales, que añaden ventajas a la localidad. La NBA House, el evento para aficionados del 15 al 17 de enero en los Aviva Studios, es gratuita, pero exige registrarse en línea.
+  - q: ¿Dónde puedo conseguir entradas prémium para el partido de la NBA en Mánchester de 2027?
+    a: NBA Experiences vende paquetes prémium oficiales que, además de la localidad, incluyen otras ventajas. La NBA House, el evento para aficionados del 15 al 17 de enero en los Aviva Studios, es gratuita, pero exige registrarse en línea.
   - q: ¿Cómo se llega al Co-op Live en transporte público?
     a: Desde Piccadilly, el tranvía Metrolink de la línea de Ashton-under-Lyne lleva hasta la parada Etihad Campus, a pocos minutos a pie del pabellón. Para volver, utilice también Etihad Campus, ya que Velopark cierra al terminar los eventos.
   - q: ¿Es un partido oficial de la NBA o una exhibición?
@@ -30,7 +30,7 @@ Las dos franquicias tienen trayectorias muy distintas. San Antonio ha ganado cin
 
 La fecha es el domingo 17 de enero de 2027, con el salto inicial a las 15:30, y el recinto, el Co-op Live. La organización corre a cargo de la National Basketball Association.
 
-Las entradas de venta general están agotadas, según indica la web de eventos de la NBA, **nbaevents.nba.com/manchester**. Aparte, esa web ofrece paquetes prémium oficiales, que añaden ventajas a la localidad. Los partidos internacionales atraen a aficionados de toda Gran Bretaña y de la Europa continental, que suelen tomar como punto de partida la página de la propia liga, ya que remite a los vendedores autorizados.
+NBA Experiences vende paquetes prémium oficiales que, además de la localidad, incluyen otras ventajas. En el Co-op Live, los menores de 15 años deben ir acompañados de un adulto de 18 años o más. Los partidos internacionales atraen a aficionados de toda Gran Bretaña y de la Europa continental, que suelen tomar como punto de partida la página de la propia liga, ya que remite a los vendedores autorizados.
 
 Con el salto inicial a las 15:30, es un partido de tarde. Un encuentro de la NBA suele durar unas dos horas y media, así que el final llega hacia las 18:00.
 
@@ -79,7 +79,7 @@ Ambos quedan de camino hacia Piccadilly, lo que los hace ideales para almorzar a
 
 La NBA House Manchester es el evento para aficionados que la propia liga prepara para ese mismo fin de semana, del 15 al 17 de enero. La dirección es Aviva Studios, Water Street, M3 4JQ, en el extremo oeste del centro.
 
-- **Horario:** de 10:00 a 20:00 el viernes, de 12:00 a 20:00 el sábado y de 10:00 a 18:00 el domingo, con la última entrada más o menos una hora antes del cierre.
-- **Acceso:** la entrada es gratuita, pero cada adulto debe registrarse en línea. El código QR para la puerta llega por correo electrónico siete días antes. El registro no garantiza el acceso, que es por orden de llegada.
-- **Con niños:** cada adulto puede añadir a su pase hasta cuatro menores de 18 años.
+- **Horario:** de 10:00 a 20:00 el viernes, de 12:00 a 20:00 el sábado y de 10:00 a 18:00 el domingo.
+- **Acceso:** la entrada es gratuita, pero cada adulto debe registrarse en línea. El código QR para la puerta llega por correo electrónico siete días antes. El registro no garantiza el acceso, que es por orden de llegada. Quienes salen y quieren volver a entrar reciben una pulsera a la salida, ya que el código QR no se puede escanear dos veces.
+- **Con niños:** hay entradas para menores de 18 años. En la NBA House, los menores de 18 años deben ir acompañados de un adulto.
 - **Dentro:** retos de tiro, partidos 3 contra 3 de la Jr. NBA, fotos con el trofeo Larry O'Brien y encuentros con leyendas de la NBA.

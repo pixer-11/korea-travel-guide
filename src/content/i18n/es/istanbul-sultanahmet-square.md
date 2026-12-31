@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-sultanahmet-square
-srcHash: '4094487aa6e2'
+srcHash: '36fb16dc3641'
 title: 'Plaza de Sultanahmet: guía de viaje de Estambul (4.7★)'
 description: En el barrio de Sultanahmet, dentro del distrito de Fatih, la Plaza de Sultanahmet ocupa el solar del antiguo Hipódromo, entre la Mezquita Azul y el Museo de Arte Turco e Islámico. Con 4.7★ (36,801 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno barrio de Sultanahmet, en el distrito estambulí de Fatih, la Plaza de Sultanahmet (Sultanahmet Meydanı) se extiende sobre el solar del antiguo Hipódromo, entre la Mezquita Azul y el Museo de Arte Turco e Islámico. Al tratarse de un espacio público abierto, puede recorrerse a cualquier hora. Lo más recomendable es ir a primera hora de la mañana o al atardecer, es decir, antes o después de que lleguen los grupos organizados que se dirigen a Santa Sofía y a la Mezquita Azul. Desde la parada Sultanahmet del tranvía T1 se llega en apenas dos minutos a pie.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Por qué el obelisco egipcio está hundido por debajo del suelo?
     a: El hueco que rodea su base deja a la vista el nivel original del suelo del Hipódromo bizantino, porque con el paso de los siglos la ciudad fue creciendo en altura a su alrededor. En el pedestal de mármol que se ve abajo aparece Teodosio presenciando las carreras.
   - q: ¿Qué otros lugares hay cerca de la Plaza de Sultanahmet?
-    a: Al este linda con la Mezquita Azul y al oeste, con el Museo de Arte Turco e Islámico. Santa Sofía queda justo al norte, al otro lado del Parque de Sultanahmet, y la Cisterna Basílica está a poca distancia a pie en dirección noroeste.
+    a: Al este linda con la Mezquita Azul y al oeste, con el Museo de Arte Turco e Islámico. Santa Sofía queda justo al norte, al otro lado del Parque de Sultanahmet, y la Cisterna Basílica está a poca distancia a pie en dirección noreste.
 ---
 
 ## Un circuito de carreras que aún se adivina
@@ -52,7 +52,7 @@ La plaza actúa como bisagra de la península histórica de Estambul. A pocos mi
 - **La Mezquita Azul (Mezquita del Sultán Ahmed)** ocupa el lado oriental, y sus seis minaretes asoman justo detrás de los árboles.
 - **El Museo de Arte Turco e Islámico** se aloja en el Palacio de İbrahim Pachá, a lo largo del flanco occidental. Su colección de alfombras figura entre las mejores del mundo.
 - **Santa Sofía** se encuentra frente a la Mezquita Azul, al otro lado del Parque de Sultanahmet; se llega con un corto paseo hacia el norte dejando atrás la fuente.
-- **La Cisterna Basílica** queda justo al noroeste, al otro lado de las vías del tranvía.
+- **La Cisterna Basílica** queda justo al noreste, al otro lado de las vías del tranvía.
 
 Con tantos monumentos tan próximos entre sí, la mayoría de los visitantes acaba cruzando la plaza varias veces al día sin habérselo propuesto.
 

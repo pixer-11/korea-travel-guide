@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cottbus-k-pop-live-die-hits-die-moves-die-show
-srcHash: '66dfa51b1b60'
+srcHash: '19d7a0e8fc4c'
 title: 'K-Pop Live! - Die Hits. Die Moves. Die Show.: fechas, entradas y recinto (Cottbus)'
 description: Toda la información sobre la fecha de K-Pop Live! - Die Hits. Die Moves. Die Show. en Cottbus.
 quickAnswer: K-Pop Live! - Die Hits. Die Moves. Die Show. tiene fecha en Cottbus el 20 de enero de 2027, en la Stadthalle Cottbus, situada en la Berliner Platz, en pleno centro de la ciudad. Se trata de un espectáculo de homenaje en gira, producido por Sweeney Production, cuyos éxitos y coreografías se inspiran en grupos como Blackpink y Twice. Las entradas para Cottbus se venden en la página del evento en berlin.de.
 faq:
   - q: ¿Cuándo y dónde es K-Pop Live! en Cottbus?
-    a: La fecha de Cottbus es el 20 de enero de 2027, y el recinto es la Stadthalle Cottbus, en la Berliner Platz, en el centro de la ciudad.
+    a: La función de Cottbus es el 20 de enero de 2027, de 18:00 a 20:30, en la Stadthalle Cottbus, en la Berliner Platz, en el centro de la ciudad.
   - q: ¿Actúan Blackpink o Twice?
     a: No. Es un espectáculo de homenaje a cargo de un elenco en gira, con éxitos y coreografías inspirados en grupos como Blackpink y Twice. La gira corre a cargo de Sweeney Production.
   - q: ¿Dónde se venden las entradas?
@@ -22,7 +22,7 @@ faq:
 
 Conviene dejar algo claro desde el principio: esta es una producción de homenaje, de modo que sobre el escenario no estarán las integrantes de Blackpink ni de Twice. Un elenco en gira interpreta canciones y coreografías inspiradas en esos grupos y en el repertorio del K-pop en general. El subtítulo en alemán resume bien la propuesta: los éxitos, los movimientos, el espectáculo.
 
-La gira corre a cargo de Sweeney Production, y la fecha de Cottbus es el 20 de enero de 2027. La velada se parece más a una sucesión de números de baile que al concierto de un artista concreto.
+La gira corre a cargo de Sweeney Production, y la función de Cottbus es el 20 de enero de 2027, de 18:00 a 20:30. La velada se parece más a una sucesión de números de baile que al concierto de un artista concreto.
 
 ## La Stadthalle Cottbus, en la Berliner Platz
 
@@ -49,6 +49,6 @@ Las salas alemanas se rigen por unas cuantas costumbres que también se aplican 
 - **Formas de pago.** Cada vez se aceptan más las tarjetas, pero en los recintos del este de Alemania el efectivo sigue siendo habitual. Mucha gente lleva algo de dinero en metálico para la barra y el guardarropa.
 - **Numeración de los asientos.** En la entrada figuran el *Block* (sector), la *Reihe* (fila) y el *Platz* (asiento). Los acomodadores indican la puerta correspondiente.
 - **El ambiente del público.** Los seguidores suelen vestir los colores de su grupo favorito o llevar barras de luz. Cantar a coro y corear las consignas de los fans forma parte de la diversión, incluso en un espectáculo de homenaje.
-- **Familias.** Este tipo de espectáculos atrae a muchos padres con niños y adolescentes. El ambiente es el de una noche de baile, no el de un concierto de empujones.
+- **Familias.** Este tipo de espectáculos atrae a muchos padres con niños y adolescentes. No se admite a menores de 3 años y los menores de 16 deben acudir acompañados de un adulto autorizado por uno de sus padres o por su tutor legal. Conviene que el acompañante lleve una copia del documento de identidad vigente del progenitor o tutor que haya firmado la autorización. Los asistentes de 16 a 18 años deben presentar un documento de identidad vigente. El ambiente es el de una noche de baile, no el de un concierto de empujones.
 
-La información sobre entradas, categorías y asientos para el 20 de enero de 2027 figura en la página oficial del evento en berlin.de, que vende las entradas para la función de Cottbus.
+La información sobre entradas, categorías y asientos para el 20 de enero de 2027 figura en la página de reservas de berlin.de.

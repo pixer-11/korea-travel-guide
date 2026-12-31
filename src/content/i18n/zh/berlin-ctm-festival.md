@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-ctm-festival
-srcHash: 'ccaf1ee69f6c'
+srcHash: '585abfce0118'
 title: 柏林CTM音乐节：日期、门票与场地
 description: CTM音乐节是柏林一个以实验音乐、电子音乐和艺术为主题的节庆，2027年日程为1月22日至31日，活动分布在柏林俱乐部和艺术圈的多个场地。
 quickAnswer: CTM音乐节是柏林一个以实验音乐、电子音乐和艺术为主题的节庆，2027年日程为1月22日至31日，第28届的主题名为“Process...ing”。场地包括Radialsystem、Berghain、RSO.Berlin、人民剧院（Volksbühne）和Haus der Visionäre等。通票和单场票在ctm-festival.de/festival-2027/tickets发售。
@@ -9,7 +9,7 @@ faq:
   - q: 2027年CTM音乐节是什么时候？
     a: 日程为2027年1月22日至31日，活动在柏林多个场地举行。
   - q: CTM音乐节的门票在哪里售卖？
-    a: 主办方在ctm-festival.de/festival-2027/tickets发售，有全程通票、两个周末各自的周末通票、与transmediale的联票，以及单场票。有几场活动不包含在通票内，页面上都有注明。
+    a: 主办方在ctm-festival.de/festival-2027/tickets发售，有全程通票、两个周末各自的周末通票、与transmediale的联票，以及单场票。有几场活动不包含在通票内，页面上都有注明。购买通票的观众须在1月30日或之前到音乐节咨询台凭购票确认单换取通票。
   - q: CTM音乐节在哪里举办？
     a: 活动分散在柏林各处的俱乐部、剧院和艺术空间。主办方公布的2027年场地包括Radialsystem、Berghain、RSO.Berlin、罗莎·卢森堡广场的人民剧院（Volksbühne）、Morphine Raum和Haus der Visionäre等。每场活动的具体场地都列在ctm-festival.de的节目单上。
   - q: CTM上有哪些类型的音乐？
@@ -40,11 +40,11 @@ faq:
 
 ## 门票与通票
 
-主办方CTM音乐节在ctm-festival.de/festival-2027/tickets售票。可以选择全程通票、两个周末（1月22日至24日，或29日至31日）其中之一的通票，或与transmediale的联票。
+主办方CTM音乐节在ctm-festival.de/festival-2027/tickets售票。购买通票的观众凭购票确认单换取通票。Silent Green的换票时间为1月22日至24日下午4点至晚上10点，Radialsystem的换票时间为1月25日至28日下午4点至晚上8点，以及1月29日至30日下午4点至晚上10点。可以选择全程通票、两个周末（1月22日至24日，或29日至31日）其中之一的通票，或与transmediale的联票。
 
-通票并不包括所有活动。例外包括工作坊、Bar Neiro的聆听会、1月29日在威廉皇帝纪念教堂（Gedächtniskirche）上演的Bára Gísladóttir作品《Víddir》，以及1月28日至31日在HAU1上演的陈天灼（Tianzhuo Chen）作品《Death by Sun》。“Continuum”音乐会也要另外购票，不过持通票者可享优惠价。Kino Arsenal的电影包含在内，但持通票者需要预约座位。
+通票并不包括所有活动。例外包括工作坊、Bar Neiro的聆听会、1月29日在威廉皇帝纪念教堂（Gedächtniskirche）上演的Bára Gísladóttir作品《Víddir》，以及1月28日至31日在HAU1上演的陈天灼（Tianzhuo Chen）作品《Death by Sun》。“Continuum”音乐会须另行购票，仅限持CTM Pass或Connect Pass的观众享受优惠价。Kino Arsenal的电影包含在内，但持通票者需要预约座位。
 
-节目单上既有坐席音乐会，也有俱乐部之夜。小型场地容量固定，所以常客通常会先挑出自己最想看的几场，再围绕它们安排这十天里的其他时间。讲座和白天的活动吸引的观众，往往与深夜场不同，节奏也更舒缓。
+节目单上既有坐席音乐会，也有俱乐部之夜。俱乐部活动仅限年满18岁的观众参加。在HAU、Haus der Visionäre、Radialsystem、Silent Green和Volksbühne，未满16岁的观众须由法定监护人陪同。小型场地容量固定，所以常客通常会先挑出自己最想看的几场，再围绕它们安排这十天里的其他时间。讲座和白天的活动吸引的观众，往往与深夜场不同，节奏也更舒缓。
 
 ## 像柏林人一样度过CTM之夜
 

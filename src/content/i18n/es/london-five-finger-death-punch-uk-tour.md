@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: london-five-finger-death-punch-uk-tour
-srcHash: '8c13cbe748e3'
+srcHash: '01994fd86864'
 title: 'Gira de Five Finger Death Punch por el Reino Unido: fechas, entradas y recinto (Londres)'
 description: El 23 de enero de 2027, en The O2 de la península de Greenwich, Five Finger Death Punch pone fin en Londres al tramo británico de su gira por pabellones con motivo de su vigésimo aniversario.
-quickAnswer: La fecha londinense de la gira de Five Finger Death Punch por el Reino Unido es el 23 de enero de 2027, en The O2, dentro de la península de Greenwich (Greenwich Peninsula). Con ese concierto concluye el tramo británico de la gira por pabellones del vigésimo aniversario del grupo. Las entradas se venden en la web oficial de The O2 y a través de sus distribuidores asociados. Para llegar y volver, lo habitual es usar la estación de North Greenwich, en la línea Jubilee.
+quickAnswer: La fecha londinense de la gira de Five Finger Death Punch por el Reino Unido es el 23 de enero de 2027, en The O2, dentro de la península de Greenwich (Greenwich Peninsula). Con ese concierto concluye el tramo británico de la gira por pabellones del vigésimo aniversario del grupo. La web oficial de The O2 incluye un enlace a AXS para comprar las entradas. Para llegar y volver, lo habitual es usar la estación de North Greenwich, en la línea Jubilee.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Five Finger Death Punch en Londres?
-    a: La cita londinense es el sábado 23 de enero de 2027 en The O2, en la península de Greenwich. Esa noche cierra el tramo británico de la gira del vigésimo aniversario del grupo.
+    a: La cita londinense es el sábado 23 de enero de 2027 en The O2, en la península de Greenwich. La apertura de puertas es a las 18:30. Esa noche cierra el tramo británico de la gira del vigésimo aniversario del grupo.
   - q: ¿Cuál es la estación más cercana a The O2?
     a: La de North Greenwich, en la línea Jubilee, cuya salida da directamente a la explanada situada frente a la cúpula. El Uber Boat by Thames Clippers también para en el embarcadero de North Greenwich (North Greenwich Pier), justo al lado del recinto.
   - q: ¿El concierto es de pie o con asientos?
@@ -34,7 +34,7 @@ El pabellón tiene la clásica forma de anfiteatro:
 - **Grada inferior**, con asientos muy cercanos a la pista
 - **Grada superior**, alta y empinada, desde la que se abarca todo el montaje escénico
 
-En la entrada figuran el acceso y el bloque asignados. Las puertas del pabellón están numeradas a lo largo de todo el perímetro, y el personal orienta al público según esa numeración. En la web de The O2 se publican el plano de asientos, la normativa sobre bolsos y las condiciones de acceso.
+En la entrada figuran el acceso y el bloque asignados. Quienes tienen entrada de pista suelen hacer cola en el acceso E, aunque el acceso puede cambiar. En la web de The O2 se publican el plano de asientos, la normativa sobre bolsos y las condiciones de acceso. Solo se permite llevar un bolso pequeño de tamaño A4 como máximo. Una vez fuera del pabellón, no se puede volver a entrar.
 
 ## Cómo llegar a North Greenwich y cómo volver
 
@@ -68,7 +68,7 @@ Quienes van a la pista suelen llegar con bastante antelación a la apertura de p
 - Si el grupo lo pide, habrá muro de la muerte o pogo en círculo; quien no quiera participar se aparta hacia los bordes
 - Conviene llevar tapones para los oídos, porque junto a la valla los conciertos de metal en pabellón suenan muy fuerte
 
-En la web de The O2 se indican los teloneros y los horarios de cada concierto.
+Los teloneros son Lamb of God y Bleed From Within. Los horarios exactos de las actuaciones suelen conocerse el mismo día del concierto.
 
 ## Antes y después, en Greenwich
 

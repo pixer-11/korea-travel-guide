@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tbilisi-abba-hits-by-mystery-ensemble
-srcHash: '07d697f77042'
+srcHash: '7f75e52879bb'
 title: 'ABBA Hits by Mystery Ensemble en Tiflis: fecha, entradas y recinto'
 description: ABBA Hits by Mystery Ensemble es un concierto homenaje a ABBA en la Biblioteca Nacional de Georgia, en Tiflis, con fecha del 23 de enero de 2027.
 quickAnswer: ABBA Hits by Mystery Ensemble es un concierto homenaje a ABBA en Tiflis. La fecha es el 23 de enero de 2027 y el escenario es la Biblioteca Nacional de Georgia. El grupo Mystery Ensemble interpreta los grandes éxitos de ABBA. El edificio principal de la biblioteca está en el casco antiguo de la ciudad, a poca distancia a pie de la estación de metro Plaza de la Libertad, en la línea 1.
 faq:
   - q: ¿Cuándo y dónde es ABBA Hits by Mystery Ensemble en Tiflis?
-    a: La fecha del concierto es el 23 de enero de 2027. El recinto es la Biblioteca Nacional de Georgia, en el centro de Tiflis, cerca de la plaza de la Libertad.
+    a: El concierto es el 23 de enero de 2027 a las 20:00 en la Biblioteca Nacional de Georgia, en el centro de Tiflis, cerca de la plaza de la Libertad.
   - q: ¿Cuál es la estación de metro más cercana a la Biblioteca Nacional de Georgia?
     a: La más próxima es Plaza de la Libertad (Tavisuplebis Moedani), en la línea 1. Desde allí, el edificio principal de la biblioteca, en la calle Gudiashvili, queda a pocos minutos a pie.
   - q: ¿Qué música incluye el concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## La fecha, el grupo y el edificio
 
-Una sola noche y un solo repertorio. El concierto tiene fecha del 23 de enero de 2027 y corre a cargo de Mystery Ensemble, un grupo de homenaje a ABBA. El escenario es la Biblioteca Nacional de Georgia, en pleno centro de Tiflis.
+Una sola noche y un solo repertorio. El concierto es el 23 de enero de 2027 a las 20:00 y corre a cargo de Mystery Ensemble, un grupo que interpreta arreglos instrumentales de las canciones de ABBA. El escenario es la Biblioteca Nacional de Georgia, en pleno centro de Tiflis.
 
 El programa gira en torno a los grandes éxitos de ABBA. No hace falta conocer el repertorio para saber lo que se va a escuchar. Aquel grupo ganó Eurovisión con «Waterloo» en 1974 y después firmó «Dancing Queen», «Mamma Mia» y «The Winner Takes It All», así que dejó estribillos de sobra para que los cante toda una sala.
 
@@ -28,9 +28,9 @@ El programa gira en torno a los grandes éxitos de ABBA. No hace falta conocer e
 
 El edificio principal de la biblioteca es mucho más que una sala de conciertos rodeada de libros. Se construyó a principios del siglo XX para el Banco Agrario de la Nobleza, y su fachada está cubierta de piedra labrada con ornamentos de inspiración georgiana.
 
-En el interior funciona una institución nacional en plena actividad, con salas de lectura, escaleras y pasillos que de día recorren los investigadores. En edificios así, un concierto nocturno se parece más a un recital que a un espectáculo de estadio. El público está sentado y el grupo, muy cerca. Las armonías vocales a cuatro voces, alma de cualquier homenaje a ABBA, se aprecian aquí mucho mejor que en un estadio.
+En el interior funciona una institución nacional en plena actividad, con salas de lectura, escaleras y pasillos que de día recorren los investigadores. En edificios así, un concierto nocturno se parece más a un recital que a un espectáculo de estadio. El público está sentado y el conjunto, muy cerca. Las armonías instrumentales se aprecian aquí mejor que en un estadio.
 
-Esa cercanía le sienta bien al repertorio. Los arreglos de ABBA se apoyan en voces superpuestas y en líneas de piano muy nítidas, y en una sala de estas dimensiones se distingue cada una de ellas.
+Esa cercanía le sienta bien al repertorio. Los arreglos originales de ABBA se apoyan en voces superpuestas y en líneas de piano muy nítidas. Aquí los instrumentos se encargan de las partes vocales.
 
 ## Cómo llegar a la calle Gudiashvili
 
@@ -57,7 +57,7 @@ Antes del concierto, lo habitual es comer platos clásicos de la cocina georgian
 
 ## Entradas, abrigos y canciones a coro
 
-Las entradas y la hora de inicio de este concierto las publica el organizador del evento. En Georgia, los conciertos suelen venderse por internet a través de plataformas locales que emiten entradas electrónicas con código QR, y lo normal es mostrarlo en el móvil para que lo escaneen en la puerta.
+El concierto es a las 20:00. En Georgia, los conciertos suelen venderse por internet a través de plataformas locales que emiten entradas electrónicas con código QR, y lo normal es mostrarlo en el móvil para que lo escaneen en la puerta.
 
 Algunas costumbres hacen la velada más cómoda:
 

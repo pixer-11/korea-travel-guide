@@ -30,7 +30,7 @@ tags:
 quickAnswer: The DOH KYUNG SOO Concert Tour [DAY OFF] in Manila takes place on Saturday, January 23, 2027, at Smart Araneta Coliseum in Cubao, Quezon City. The arena sits inside Araneta City, a short walk from the Araneta Center-Cubao stations on MRT-3 and LRT-2. That rail link is how most fans get there and back on a Saturday night.
 faq:
   - q: When and where is D.O.'s [DAY OFF] concert in Manila?
-    a: It takes place on Saturday, January 23, 2027, at Smart Araneta Coliseum in Araneta City, Cubao, Quezon City.
+    a: It is at 6pm on Saturday, January 23, 2027, at Smart Araneta Coliseum in Araneta City, Cubao, Quezon City.
   - q: How do I get to Smart Araneta Coliseum by train?
     a: Take MRT-3 or LRT-2 to Araneta Center-Cubao station. Both stations connect on foot through Gateway Mall to the Coliseum, so you avoid the EDSA traffic.
   - q: Where can I find ticket details and the seat plan?
@@ -42,7 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A Saturday in Cubao for D.O.
@@ -67,7 +67,7 @@ The key facts are short:
 
 - **Artist:** D.O. (Doh Kyung-soo) of EXO, solo
 - **Tour:** 2026–2027 Concert Tour [DAY OFF]
-- **Date:** Saturday, January 23, 2027
+- **Date:** Saturday, January 23, 2027, at 6pm
 - **Venue:** Smart Araneta Coliseum, Araneta City, Cubao, Quezon City
 
 The organiser publishes ticket tiers, door times and the seat plan on its official site and ticketing pages.
@@ -92,7 +92,7 @@ Fan culture here runs on generosity and noise. Attendees usually do some version
 - **Fanchants.** Filipino crowds are loud and know the chants. Ballads get a hush; the call-and-response parts get the whole bowl.
 - **Paying.** Mall food courts and most shops take cards and GCash. Small street vendors around Cubao are more comfortable with cash.
 
-Bag rules and banned items follow the venue's security policy. Queues for entry form along the Coliseum's outer ring, and fans usually line up by gate according to their seat section.
+Large bags and oversized backpacks are prohibited. Once you leave the Coliseum, you can't get back in. Queues for entry form along the Coliseum's outer ring, and fans usually line up by gate according to their seat section.
 
 ## Before the lights go down: eating around Cubao
 

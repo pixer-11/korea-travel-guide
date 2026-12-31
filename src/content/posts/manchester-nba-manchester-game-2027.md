@@ -1,6 +1,6 @@
 ---
 title: 'NBA Manchester Game 2027: Dates, Tickets & Venue (Manchester)'
-description: New Orleans Pelicans against San Antonio Spurs at Co-op Live, Manchester, on Sunday 17 January 2027, tip-off 3:30pm. General-sale tickets have sold out.
+description: New Orleans Pelicans against San Antonio Spurs at Co-op Live, Manchester, on Sunday 17 January 2027, tip-off 3:30pm. NBA Experiences offers premium packages.
 country: United Kingdom
 region: Manchester
 category: event
@@ -28,12 +28,12 @@ gallery: []
 tags:
   - manchester
   - event
-quickAnswer: NBA Manchester Game 2027 is the New Orleans Pelicans against the San Antonio Spurs at Co-op Live, Manchester, on Sunday 17 January 2027, with tip-off at 3:30pm. It is the NBA's first-ever regular-season game in the city. General-sale tickets have sold out, leaving the NBA's official premium packages. The arena is on the Etihad Campus in east Manchester, and the Metrolink tram to Etihad Campus stop is the usual way in.
+quickAnswer: NBA Manchester Game 2027 is the New Orleans Pelicans against the San Antonio Spurs at Co-op Live, Manchester, on Sunday 17 January 2027, with tip-off at 3:30pm. It is the NBA's first-ever regular-season game in the city. NBA Experiences is the official premium ticket provider. The arena is on the Etihad Campus in east Manchester, and the Metrolink tram to Etihad Campus stop is the usual way in.
 faq:
   - q: When and where is the NBA Manchester Game 2027?
     a: The date is Sunday 17 January 2027, with tip-off at 3:30pm, and the venue is Co-op Live on the Etihad Campus in east Manchester. The New Orleans Pelicans face the San Antonio Spurs.
-  - q: Is the NBA Manchester Game 2027 sold out?
-    a: General-sale tickets have sold out, according to the NBA's event site, nbaevents.nba.com/manchester. The same site sells official premium packages, which come with extras beyond the seat. NBA House, the fan event at Aviva Studios from 15 to 17 January, is free but takes online registration.
+  - q: Where can I get premium tickets for the NBA Manchester Game 2027?
+    a: NBA Experiences sells official premium packages, which come with extras beyond the seat. NBA House, the fan event at Aviva Studios from 15 to 17 January, is free but takes online registration.
   - q: How do I get to Co-op Live by public transport?
     a: Take the Metrolink tram on the Ashton-under-Lyne line from Piccadilly to the Etihad Campus stop. The arena is a short walk from there. Use Etihad Campus for the return trip, as Velopark closes after events.
   - q: Is this a real NBA game or an exhibition?
@@ -42,7 +42,7 @@ faq:
     a: Hotels around Piccadilly, Deansgate and Salford Quays are the common bases. Ancoats and the Northern Quarter, between the arena and the city centre, are the usual places to eat and drink before and after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 A full regular-season NBA game, with points that count in the standings, is being played in Manchester, a city whose sporting identity has always been football. The New Orleans Pelicans face the San Antonio Spurs at Co-op Live on Sunday 17 January 2027. It is the first time the league has brought a regular-season game to Manchester.
@@ -57,7 +57,7 @@ The two franchises have very different histories. San Antonio has won five NBA c
 
 The date is Sunday 17 January 2027, with tip-off at 3:30pm, and the venue is Co-op Live. The organiser is the National Basketball Association.
 
-General-sale tickets have sold out, as the NBA's event site **nbaevents.nba.com/manchester** states. What the site sells besides are official premium packages, which come with extras beyond the seat. International games draw fans from across Britain and continental Europe. Supporters usually use the league's own page as their starting point, because it links to the authorised sellers.
+NBA Experiences sells official premium packages, which come with extras beyond the seat. At Co-op Live, anyone aged 14 or under must be accompanied by an adult aged 18 or over. International games draw fans from across Britain and continental Europe. Supporters usually use the league's own page as their starting point, because it links to the authorised sellers.
 
 With a 3:30pm start this is an afternoon game. NBA games usually run about two and a half hours, so the final buzzer comes at about 6pm.
 
@@ -106,7 +106,7 @@ Both are on the way back towards Piccadilly, so they suit lunch before the game 
 
 NBA House Manchester is the league's own fan event over the same weekend, 15 to 17 January. The address is Aviva Studios, Water Street, M3 4JQ, on the western edge of the city centre.
 
-- **Hours:** 10am to 8pm on Friday, noon to 8pm on Saturday and 10am to 6pm on Sunday, with last entry about an hour before closing.
-- **Getting in:** entry is free, but every adult registers online. The QR code for the door comes by email seven days before. Registration does not guarantee a place, because entry is first come, first served.
-- **Children:** an adult can add up to four under-18s to their own pass.
+- **Hours:** 10am to 8pm on Friday, noon to 8pm on Saturday and 10am to 6pm on Sunday.
+- **Getting in:** entry is free, but every adult registers online. The QR code for the door comes by email seven days before. Registration does not guarantee a place, because entry is first come, first served. Visitors who leave and come back get a wristband on the way out, because the QR code cannot be scanned twice.
+- **Children:** tickets are available for under-18s. Under-18s must be accompanied by an adult at NBA House.
 - **Inside:** shooting challenges, Jr. NBA 3v3 games, photos with the Larry O'Brien Trophy and meet-and-greets with NBA legends.

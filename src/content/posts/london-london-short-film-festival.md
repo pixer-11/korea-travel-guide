@@ -1,6 +1,6 @@
 ---
 title: 'London Short Film Festival: Dates, Tickets & Venue (London)'
-description: The London Short Film Festival 2027 dates are January 22–31, with BFI Southbank on London's South Bank as the main venue and tickets sold per screening.
+description: The London Short Film Festival 2027 dates are January 22–31, with screenings at cinemas across London and tickets sold per screening.
 country: United Kingdom
 region: London
 category: event
@@ -9,7 +9,7 @@ eventStartDate: '2027-01-22'
 eventEndDate: '2027-01-31'
 eventVerifiedOn: '2026-12-13'
 eventRecurring: true
-eventVenue: BFI Southbank
+eventVenue: Various cinemas across London, including Curzon Soho and BFI Southbank
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/6/6a/BFI_Southbank_2025-08-21.jpg'
@@ -23,35 +23,36 @@ gallery: []
 tags:
   - london
   - event
-quickAnswer: The London Short Film Festival 2027 dates are January 22–31, with BFI Southbank on London's South Bank as the main venue and tickets sold per screening. This is the festival's 24th edition, and screenings also spread to other cinemas across London. The organiser publishes the full programme, venue list and ticket links on the festival's own website.
+quickAnswer: The London Short Film Festival 2027 dates are January 22–31, with screenings at cinemas across London and tickets sold per screening. This is the festival's 24th edition, with opening night and the awards screening at Curzon Soho. The organiser publishes the full programme, venue list and ticket links on the festival's own website.
 faq:
   - q: When is the London Short Film Festival 2027?
     a: The dates are January 22–31, 2027. This is the festival's 24th edition.
   - q: Where is the London Short Film Festival held?
-    a: The main venue is BFI Southbank, under Waterloo Bridge on the South Bank. There are also screenings at other venues across London. Each programme listing names its cinema.
+    a: Screenings take place at cinemas across London, including BFI Southbank under Waterloo Bridge. Curzon Soho hosts opening night on January 22 at 6:20pm and the awards screening on January 31 at 3pm. Each programme listing names its cinema.
   - q: What is the nearest station to BFI Southbank?
     a: Waterloo (Jubilee, Northern, Bakerloo, and Waterloo & City lines) is about five minutes' walk. Embankment, across the Golden Jubilee footbridges, is the other easy option.
   - q: How do tickets work?
-    a: Tickets are sold per programme, and one programme usually holds several short films. The organiser publishes ticket links and prices beside each listing. BFI members get priority booking for BFI Southbank screenings.
+    a: Tickets are sold per programme, and one programme usually holds several short films. The festival's ticket links take you to the cinema hosting each programme. All screenings and events are for ages 18 and over unless otherwise specified. BFI members get priority booking for BFI Southbank screenings.
   - q: What is there to do near BFI Southbank between screenings?
     a: The Southbank Centre and the National Theatre are next door. The secondhand book tables under Waterloo Bridge sit right outside the BFI, and the Thames riverside walk runs past the entrance.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.shortfilms.org.uk/programme
+updatedDate: '2026-12-31'
 ---
 
 ## Ten days of shorts in the dead of January
 
 This edition's dates are January 22–31, 2027. It is the London Short Film Festival's 24th edition, and that long run has made it a fixed point in the city's film calendar. It fills the flattest stretch of the London winter, when daylight ends around half past four.
 
-The format matters before you pick a ticket. Shorts screen in themed programmes, so one ticket covers a block of several films. Filmmakers often stay for a Q&A once the lights come up.
+The format matters before you pick a ticket. Shorts screen in themed programmes, so one ticket covers a block of several films. All screenings and events are for ages 18 and over unless otherwise specified. Some cinemas refuse entry once a screening has started. Filmmakers often stay for a Q&A once the lights come up.
 
 ## BFI Southbank and the cinemas beyond it
 
-The main venue is BFI Southbank, the British Film Institute's cinema. It sits tucked under the southern end of Waterloo Bridge, on the Thames riverside walk. Its screens open off a low concrete foyer with a bar, and the BFI Shop sells DVDs, Blu-rays and film books.
+One of the festival venues is BFI Southbank, the British Film Institute's cinema. It sits tucked under the southern end of Waterloo Bridge, on the Thames riverside walk. Its screens open off a low concrete foyer with a bar, and the BFI Shop sells DVDs, Blu-rays and film books.
 
-Other screenings happen at venues across London. Each programme listing names its cinema, so it is worth reading the address before you set off. A Southbank evening and a screening in another borough can mean a long Tube ride apart.
+Curzon Soho hosts opening night on Friday, January 22, at 6:20pm and the awards ceremony and screening on Sunday, January 31, at 3pm. Each programme listing names its cinema, so it is worth reading the address before you set off. A Southbank evening and a screening in another borough can mean a long Tube ride apart.
 
 ## Reaching the river in winter
 

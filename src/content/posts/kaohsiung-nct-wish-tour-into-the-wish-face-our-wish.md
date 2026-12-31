@@ -31,7 +31,7 @@ tags:
 quickAnswer: 'NCT WISH Tour (INTO THE WISH: Face Our WISH) has one Kaohsiung date, January 23, 2027, at Kaohsiung Arena in the city''s Zuoying District. The venue is a short walk from Kaohsiung Arena Station (R14) on the MRT Red Line. Fans arriving by high-speed rail ride two stops on the MRT from Zuoying.'
 faq:
   - q: When and where is the NCT WISH Kaohsiung concert?
-    a: The date is Saturday, January 23, 2027, and the venue is Kaohsiung Arena (高雄巨蛋) in Zuoying District.
+    a: The date is Saturday, January 23, 2027, at 5pm local time, and the venue is Kaohsiung Arena (高雄巨蛋) in Zuoying District.
   - q: What is the nearest MRT station to Kaohsiung Arena?
     a: Kaohsiung Arena Station (R14) on the MRT Red Line. The arena is a few minutes' walk from the Bo'ai Road exits.
   - q: How do I get there from the high-speed rail?
@@ -42,12 +42,12 @@ faq:
     a: Usually near Zuoying, which is handy for THSR, or around Central Park and Formosa Boulevard for more dining. All three areas are on the same MRT Red Line as the arena.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One night at the dome
 
-The Kaohsiung date is Saturday, January 23, 2027. NCT WISH are SM Entertainment's six-member unit, with members from Korea and Japan: Sion, Riku, Yushi, Jaehee, Ryo and Sakuya. *INTO THE WISH: Face Our WISH* is the group's second world tour, and Kaohsiung Arena is the venue for this stop.
+The Kaohsiung date is Saturday, January 23, 2027, at 5pm local time. NCT WISH are SM Entertainment's six-member unit, with members from Korea and Japan: Sion, Riku, Yushi, Jaehee, Ryo and Sakuya. *INTO THE WISH: Face Our WISH* is the group's second world tour, and Kaohsiung Arena is the venue for this stop.
 
 Locals call the arena 高雄巨蛋, "the Kaohsiung Dome." Its oval roof is easy to spot from Bo'ai Road. Inside, the bowl wraps tightly around the floor, so upper-tier seats still sit fairly close to the stage. The promoter announces the setlist, door times and ticket tiers.
 
@@ -69,7 +69,7 @@ The main queue on show day forms at the merchandise booth, usually hours before 
 - **Light sticks:** most of the crowd carries the official NCT light stick. At most K-pop arena shows in Taiwan it syncs to the stage lighting once it's paired.
 - **Fan freebies:** Taiwanese fans often give out free photo slogans, stickers and small gifts near the arena. Taking one with a "謝謝" (xièxie, thank you) is normal.
 - **Fare cards:** an iPASS (一卡通) is Kaohsiung's home card. EasyCard (悠遊卡) works on the MRT too, and both pay at convenience stores. Topping one up during the day saves you queuing at ticket machines after the encore.
-- **Tickets:** Taiwanese concert tickets are generally sold through local platforms such as KKTIX, tixCraft and ibon kiosks in 7-Eleven. The seat maps and price tiers for this show come from the promoter's ticketing page.
+- **Tickets:** Taiwanese concert tickets are generally sold through local platforms such as KKTIX, tixCraft and ibon kiosks in 7-Eleven. Tickets for this show are sold through ibon.
 
 Tipping isn't a custom here, at the arena or at the food stalls around it.
 
@@ -77,6 +77,6 @@ Tipping isn't a custom here, at the arena or at the food stalls around it.
 
 The neighbourhood is ready for a crowd this size. Hanshin Arena, the department store attached to the arena's side, has a basement food court and plenty of indoor seating. That makes it the easy meeting point for groups.
 
-A short walk south-west is Ruifeng Night Market (瑞豐夜市), one of Kaohsiung's best-known night markets. It's a grid of narrow aisles packed with stalls selling things like grilled squid, papaya milk and stinky tofu. It opens on certain nights of the week only, and its stall listings show which.
+A short walk south-west is Ruifeng Night Market (瑞豐夜市), one of Kaohsiung's best-known night markets. It's a grid of narrow aisles packed with stalls selling things like grilled squid, papaya milk and stinky tofu. The market opens only on certain nights of the week.
 
 Fans with a spare day usually head to Lotus Pond in Zuoying for the Dragon and Tiger Pagodas. Others take the Red Line south to Formosa Boulevard Station to see the Dome of Light glass ceiling. Both are easy MRT trips from the arena, so the concert can anchor a weekend in Kaohsiung.

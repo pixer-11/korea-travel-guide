@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-lollapalooza-india
-srcHash: '4480cbdad661'
+srcHash: 'e2e54d9de493'
 title: 'Lollapalooza India: fechas, entradas y recinto en Bombay'
 description: Las fechas de Lollapalooza India 2027 son el 23 y el 24 de enero de 2027, en el hipódromo de Mahalaxmi de Bombay. Las entradas de esta edición se venden únicamente a través de BookMyShow.
 quickAnswer: Las fechas de Lollapalooza India 2027 son el 23 y el 24 de enero de 2027, y el escenario es el hipódromo de Mahalaxmi (Mahalaxmi Race Course), en Bombay (Mumbai). Las entradas de esta edición se venden únicamente a través de BookMyShow. El recinto es un óvalo de carreras con césped situado en el centro-sur de la ciudad, a poca distancia a pie de la estación de Mahalaxmi, en la línea suburbana del Western Railway. En enero, la ciudad ofrece días secos y cálidos y noches más templadas.
@@ -9,11 +9,11 @@ faq:
   - q: ¿Cuándo es Lollapalooza India 2027?
     a: Las fechas de Lollapalooza India 2027 son el sábado 23 y el domingo 24 de enero de 2027, en el hipódromo de Mahalaxmi, en Bombay.
   - q: ¿Dónde se venden las entradas de Lollapalooza India?
-    a: Las entradas de la edición de 2027 se venden en exclusiva a través de BookMyShow, cuya página del festival recoge las distintas categorías de entrada y los precios vigentes. Cualquier abono procedente de otra fuente queda fuera del canal oficial.
+    a: Las entradas de la edición de 2027 se venden en exclusiva a través de BookMyShow. Los niños nacidos antes del 23 de enero de 2022 necesitan una entrada de la misma categoría que la del padre, la madre o el tutor que los acompañe. En la página del festival de BookMyShow figuran las distintas categorías de entrada y los precios vigentes. Cualquier abono procedente de otra fuente queda fuera del canal oficial.
   - q: ¿Cómo se llega al hipódromo de Mahalaxmi?
     a: La parada de tren más cercana es la estación de Mahalaxmi, en la línea suburbana del Western Railway, a un breve paseo del recinto. Una parada más al sur se encuentra Mumbai Central. En el sur de Bombay no circulan mototaxis, de modo que las opciones son los trenes de cercanías, los taxis negros y amarillos o los vehículos con conductor que se piden por aplicación, como Uber y Ola.
   - q: ¿Qué tiempo hace en Bombay a finales de enero?
-    a: 'A finales de enero, Bombay está en plena estación seca: los días son soleados y cálidos, y las noches, más frescas. Como el interior del óvalo apenas tiene sombra y puede levantar bastante polvo, el público suele llevar protección solar y calzado cerrado.'
+    a: 'A finales de enero, Bombay está en plena estación seca: los días son soleados y cálidos, y las noches, más frescas. Como el interior del óvalo apenas tiene sombra y puede levantar bastante polvo, el público suele llevar protección solar y calzado cerrado. Los bolsos deben medir menos de 30 × 18 cm.'
   - q: ¿Qué se puede visitar cerca del recinto del festival?
     a: Muy cerca del hipódromo se encuentran el santuario de Haji Ali, el templo de Mahalaxmi y la gran lavandería al aire libre de Mahalaxmi Dhobi Ghat. Justo al norte se extiende el paseo marítimo de Worli Sea Face, con vistas al puente Bandra–Worli Sea Link.
 ---
@@ -34,7 +34,7 @@ Lo esencial se resume en pocas líneas:
 - **Recinto:** hipódromo de Mahalaxmi (Mahalaxmi Race Course), Mahalaxmi, Bombay
 - **Entradas:** a la venta en exclusiva en BookMyShow
 
-BookMyShow es el único canal de venta de esta edición. En su página del festival figuran las categorías de entrada, los precios y la información sobre el cartel. Todo abono adquirido en otro lugar queda fuera del canal oficial, y ese es el principal riesgo de las reventas que circulan por redes sociales y grupos de mensajería.
+ En su página del festival figuran las categorías de entrada, los precios y la información sobre el cartel. Todo abono adquirido en otro lugar queda fuera del canal oficial, y ese es un riesgo real de las reventas que circulan por redes sociales y grupos de mensajería. Quienes compran a última hora recogen la pulsera en el recinto presentando la entrada digital y un documento oficial de identidad en vigor. Hay que dejarse puesta la pulsera entre las dos jornadas del festival, ya que no se repone si se pierde o se quita. Permite una sola entrada al día.
 
 ## El hipódromo de Mahalaxmi y cómo llegar
 

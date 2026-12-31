@@ -36,7 +36,7 @@ faq:
   - q: When and where is Ludovico Einaudi performing with the UAE National Orchestra?
     a: The concert takes place on Sunday, January 24, 2027, at Etihad Arena on the Yas Bay waterfront, Yas Island, Abu Dhabi.
   - q: Where are tickets sold?
-    a: Tickets for Etihad Arena shows normally go through the arena's official website, which holds the ticket categories, seating plans and entry rules. Current ticket prices appear on the official event listing.
+    a: Tickets for Etihad Arena shows normally go through the arena's official website, which holds the ticket categories, seating plans and entry rules. Anyone under 16 must come with an adult aged 21 or over. Tickets are for personal use and can't be transferred or exchanged.
   - q: How do I get to Etihad Arena from Abu Dhabi city or Dubai?
     a: Most people come by car, taxi, Careem or Uber. It's about 30 minutes from central Abu Dhabi and a short drive from the airport. From Dubai it's usually a bit over an hour by road. There is parking around Yas Bay.
   - q: Is it a seated concert, and what should I wear?
@@ -51,7 +51,7 @@ eventOffers:
 eventOrganizer:
   name: Live Nation Middle East
   url: https://www.livenation.me/event/ludovico-einaudi-live-in-abu-dhabi-abu-dhabi-tickets-edp1706184
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A piano, an orchestra and an arena by the water
@@ -101,14 +101,14 @@ Visitors who stay over usually book one of the hotels on Yas Island itself. That
 
 This crowd keeps quiet in a way rock arena crowds don't. A few habits make the night better for everyone:
 
-- **Phones stay down during pieces.** People typically film a few seconds at the end, if at all. A raised screen in a dark arena blocks the view for the rows behind.
+- **Phones stay down throughout the performance.** Photography and filming are prohibited throughout the performance, including on phones. A raised screen in a dark arena blocks the view for the rows behind.
 - **Applause comes between pieces.** Einaudi's music often fades out slowly. Regulars wait until his hands leave the keys before they clap.
 - **Late arrivals wait.** Ushers at seated orchestral shows commonly hold latecomers until a break between pieces.
 - **Dress is smart-casual.** Abu Dhabi expects modest dress in public places, and the arena's air conditioning makes a light layer useful.
 
-Ticketing for Etihad Arena shows normally runs through the arena's official website. That's where ticket categories, seating plans and entry rules for this concert are held. Current ticket prices appear on the official listing, and resale outside official channels is where fans most often get caught out.
+Ticketing for Etihad Arena shows normally runs through the arena's official website. That's where ticket categories, seating plans and entry rules for this concert are held. The arena's website sells the tickets, and resale offers outside official channels are where fans most often get caught out.
 
-Bag rules at large UAE venues tend to be strict. Bring only a small bag; a full backpack or camera kit will slow you down at the security line.
+Bag rules at large UAE venues tend to be strict. Bags larger than 30 × 30 × 15 cm are prohibited, and there's no storage or cloakroom. Once you leave the arena, you can't get back in.
 
 ## Making an evening of Yas Bay
 

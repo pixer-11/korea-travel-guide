@@ -1,31 +1,31 @@
 ---
 lang: es
 slug: new-delhi-delhi-international-open-chess-tournament
-srcHash: '728a5d70f3d9'
+srcHash: '4696dc1d90a9'
 title: 'Abierto Internacional de Ajedrez de Delhi: fechas, entradas y sede (Nueva Delhi)'
 description: Las fechas de la 22.ª edición del Abierto Internacional de Ajedrez de Delhi son del 21 al 28 de enero de 2027. La sede es el Complejo Deportivo Indira Gandhi, situado en Inder Prastha Estate, cerca de ITO, en Nueva Delhi.
 quickAnswer: 'Las fechas de la 22.ª edición del Abierto Internacional de Ajedrez de Delhi (Delhi International Open Chess Tournament) son del 21 al 28 de enero de 2027. Todas las partidas se juegan en el Complejo Deportivo Indira Gandhi (Indira Gandhi Sports Complex), en Inder Prastha Estate, cerca de ITO, en Nueva Delhi. Se trata de un abierto válido para el rating, dividido en las categorías A, B y C, cuya bolsa de premios lo sitúa entre los abiertos mejor dotados del calendario indio. Los jugadores no compran una entrada en la puerta: para participar, se inscriben con los organizadores.'
 faq:
   - q: ¿Cuáles son las fechas del Abierto Internacional de Ajedrez de Delhi 2027?
-    a: Las fechas de la 22.ª edición son del 21 al 28 de enero de 2027. Las tres categorías se juegan en el Complejo Deportivo Indira Gandhi, en Nueva Delhi.
+    a: Las fechas de la 22.ª edición son del 21 al 28 de enero de 2027 y la sede es el Complejo Deportivo Indira Gandhi, en Nueva Delhi. La categoría A abarca los ocho días, la B va del 21 al 24 de enero y la C del 25 al 28 de enero.
   - q: ¿Dónde está exactamente la sede y cómo se llega?
     a: El Complejo Deportivo Indira Gandhi (IG Stadium) se encuentra en Inder Prastha Estate, cerca de ITO y junto a Raj Ghat. La estación de Indraprastha, en la línea Azul (Blue Line) del metro de Delhi, está a unos 1,6 km del complejo deportivo. Otra opción es la estación de ITO, en la línea Violeta (Violet Line).
   - q: ¿Hace falta entrada?
-    a: Es un torneo de competición, no un espectáculo con venta de entradas. Los jugadores se inscriben con los organizadores en la categoría A, B o C. Las cuotas, los límites de rating y los plazos figuran en el reglamento del torneo de la Asociación de Ajedrez de Delhi.
+    a: Es un torneo de competición, no un espectáculo con venta de entradas. Los jugadores se inscriben con los organizadores en la categoría A, B o C. Los jugadores indios deben estar inscritos en la Federación India de Ajedrez (AICF) para la temporada 2026–27. Los extranjeros necesitan un ID de la FIDE válido bajo la bandera de su país o un ID con licencia para competir bajo la bandera de la FIDE.
   - q: ¿Cuál es la bolsa de premios?
     a: La bolsa de premios se reparte entre las categorías A, B y C, y sitúa este torneo entre los abiertos mejor dotados del calendario indio.
   - q: ¿Qué se puede visitar en los alrededores?
     a: Raj Ghat está junto al complejo. Purana Qila queda a un corto trayecto hacia el sur, y Delhi Gate, Daryaganj y la Vieja Delhi se encuentran muy cerca, hacia el oeste.
 ---
 
-## Ocho días, tres secciones y una sola sala
+## Ocho días para la categoría A y cuatro para cada una de las categorías B y C
 
 Imagine hileras de mesas y, en cada una, dos jugadores en silencio con un reloj entre ellos. Ese es todo el espectáculo, y se repite durante ocho días. La edición de 2027 es la 22.ª del Abierto Internacional de Grandes Maestros de Ajedrez de Delhi, y sus fechas son del 21 al 28 de enero de 2027.
 
-Los participantes se reparten en tres secciones según su rating:
+Los participantes se reparten en tres secciones según su rating. La categoría A abarca los ocho días, la B va del 21 al 24 de enero y la C del 25 al 28 de enero.
 
-- **Categoría A**: es la sección de grandes maestros, en la que jugadores titulados de la India y del extranjero se disputan normas y los premios más altos.
-- **Categoría B**: reúne a los jugadores con rating de nivel intermedio.
+- **Categoría A**: es la sección de grandes maestros, en la que jugadores titulados de la India y del extranjero se disputan normas y los premios más altos. Para participar es necesario tener rating de ajedrez estándar a fecha de 1 de enero de 2027.
+- **Categoría B**: reúne a jugadores sin rating y a aquellos cuyo rating de la FIDE no haya superado los 1899 puntos en los tres años anteriores.
 - **Categoría C**: agrupa a los jugadores de rating más bajo y en formación; suele ser la sección con más juveniles.
 
 Gracias a la suma de sus premios, el torneo figura entre los abiertos mejor dotados del calendario indio. Lo organiza la Federación India de Ajedrez (All India Chess Federation), con el respaldo de la Asociación de Ajedrez de Delhi (Delhi Chess Association) como organismo estatal.
@@ -42,7 +42,7 @@ Los jugadores que vienen del extranjero suelen alojarse en zonas céntricas como
 
 ## En silencio junto a los tableros
 
-En una sala de torneo en plena competición, el público es un invitado y se comporta como tal. Aquí rige la etiqueta ajedrecística de la FIDE. Cerca de la zona de juego los teléfonos permanecen apagados, ya que un aparato que suena puede costarle la partida a un jugador. Los análisis se hacen en voz baja y en los pasillos, nunca al lado de un tablero.
+En una sala de torneo en plena competición, el público es un invitado y se comporta como tal. Aquí rige la etiqueta ajedrecística de la FIDE. Está prohibido introducir en la sala del torneo teléfonos, otros dispositivos electrónicos y relojes de pulsera de cualquier tipo, incluso si están apagados. Los análisis se hacen en voz baja y en los pasillos, nunca al lado de un tablero.
 
 - El público guarda distancia con las mesas y no se inclina sobre las partidas en curso.
 - Nadie hace gestos ni comenta una posición, ni siquiera después de un error garrafal.

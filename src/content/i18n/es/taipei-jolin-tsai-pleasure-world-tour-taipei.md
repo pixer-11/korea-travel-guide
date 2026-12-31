@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: taipei-jolin-tsai-pleasure-world-tour-taipei
-srcHash: '87b9054dbcfd'
+srcHash: '139b680fdd6b'
 title: 'Jolin Tsai en Taipéi con la gira mundial PLEASURE: fechas, entradas y recinto'
-description: La gira mundial PLEASURE de Jolin Tsai llega a Taipéi del 22 al 31 de enero de 2027. Son seis conciertos en el Domo de Taipéi (Taipei Dome), en el distrito de Xinyi, y las entradas de 2027 corresponden a las seis fechas.
-quickAnswer: La gira mundial PLEASURE de Jolin Tsai tiene en Taipéi seis conciertos, del 22 al 31 de enero de 2027, y las entradas de 2027 corresponden a las seis fechas. Todos son en el Domo de Taipéi (Taipei Dome), en el distrito de Xinyi. La parada de metro más próxima es la estación Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall), en la línea azul del MRT. Desde su salida 5, el estadio queda a pocos minutos a pie.
+description: Las fechas de la gira mundial PLEASURE de Jolin Tsai en Taipéi son del 22 al 24 y del 29 al 31 de enero de 2027. Son seis conciertos en el Domo de Taipéi (Taipei Dome), en el distrito de Xinyi.
+quickAnswer: Las fechas de la gira mundial PLEASURE de Jolin Tsai en Taipéi son del 22 al 24 y del 29 al 31 de enero de 2027. Los seis conciertos son en el Domo de Taipéi (Taipei Dome), en el distrito de Xinyi. La parada de metro más próxima es la estación Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall), en la línea azul del MRT. Desde su salida 5, el estadio queda a pocos minutos a pie.
 faq:
   - q: ¿Cuáles son las fechas y el recinto de la gira PLEASURE de Jolin Tsai en Taipéi?
-    a: En Taipéi hay seis conciertos en total, del 22 al 31 de enero de 2027. Los seis son en el Domo de Taipéi (Taipei Dome), en el distrito de Xinyi.
+    a: En Taipéi hay seis conciertos en total, del 22 al 24 y del 29 al 31 de enero de 2027. La hora de inicio es a las 19:30 ambos viernes y a las 18:00 los sábados y domingos. Los seis son en el Domo de Taipéi (Taipei Dome), en el distrito de Xinyi.
   - q: ¿Qué estación del MRT está más cerca del Domo de Taipéi?
     a: La estación Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall, BL17), en la línea azul. Su salida 5 es la más próxima, a pocos minutos a pie. Una parada más al este se encuentra la estación Ayuntamiento de Taipéi (Taipei City Hall, BL18), que suele estar menos concurrida al terminar el concierto.
   - q: ¿Cómo suele volver el público a casa después del concierto?
@@ -20,9 +20,9 @@ faq:
 
 ## Seis noches en su ciudad natal
 
-Con seis conciertos, la etapa de Taipéi es de las más largas de la gira. Las fechas son del 22 al 31 de enero de 2027 y las seis actuaciones tienen lugar en el Domo de Taipéi (Taipei Dome). Jolin Tsai duplica así el número de noches que ofreció en este mismo estadio durante su gira anterior.
+Con seis conciertos, la etapa de Taipéi es de las más largas de la gira. Las fechas son del 22 al 24 y del 29 al 31 de enero de 2027 y la sede de las seis actuaciones es el Domo de Taipéi (Taipei Dome). Jolin Tsai duplica así el número de noches que ofreció en este mismo estadio durante su gira anterior.
 
-La gira debe su nombre a *PLEASURE*, su álbum de estudio. Desde hace más de dos décadas, Tsai figura entre las grandes estrellas del mandopop, y sus conciertos en estadios son famosos por la precisión de las coreografías, los numerosos cambios de vestuario y una puesta en escena de gran formato. Los horarios exactos, las categorías de localidades y los enlaces de venta dependen del promotor de la gira y de su plataforma de venta de entradas.
+La gira debe su nombre a *PLEASURE*, su álbum de estudio. Desde hace más de dos décadas, Tsai figura entre las grandes estrellas del mandopop, y sus conciertos en estadios son famosos por la precisión de las coreografías, los numerosos cambios de vestuario y una puesta en escena de gran formato. La hora de inicio es a las 19:30 ambos viernes y a las 18:00 los sábados y domingos. Las entradas se venden a través de Ticket Plus.
 
 ## Cómo llegar al Domo de Taipéi en MRT
 
@@ -37,7 +37,7 @@ El Domo es un estadio completamente cubierto situado en la avenida Zhongxiao Est
 
 La mayoría del público paga el MRT con la tarjeta EasyCard o con una tarjeta bancaria sin contacto. Los fans suelen recargar la EasyCard durante el día, ya que después del concierto se forman colas en las máquinas de recarga de la BL17. En la zona de pago de todas las estaciones del MRT de Taipéi está prohibido comer y beber, y esto incluye el té de burbujas.
 
-En los grandes conciertos de Taiwán es cada vez más habitual que las entradas sean nominativas, por lo que sus titulares suelen llevar un documento de identidad que coincida con el nombre que figura en ellas. En espectáculos de estadio como este, las colas para comprar productos oficiales empiezan horas antes de la apertura de puertas. Por eso, muchos fans llegan por la tarde y lo primero que hacen es ir a por el merchandising.
+Las entradas son nominativas para los seis conciertos y en el acceso se comprueba que el documento de identidad original coincida con los datos registrados. En espectáculos de estadio como este, las colas para comprar productos oficiales empiezan horas antes de la apertura de puertas. Por eso, muchos fans llegan por la tarde y lo primero que hacen es ir a por el merchandising.
 
 Dentro del recinto se canta mucho. El público taiwanés se sabe de memoria los éxitos antiguos de Tsai y entona estribillos completos. En las baladas se encienden las barras de luz y las linternas de los móviles.
 

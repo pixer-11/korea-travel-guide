@@ -38,7 +38,7 @@ faq:
   - q: How do I get to SM Mall of Asia Arena by public transport?
     a: Take LRT-1 to EDSA station, or MRT-3 to Taft Avenue next door, then a jeepney or bus marked MOA along EDSA to the complex. Grab and taxis drop off right by the arena and mall entrances.
   - q: Where are tickets sold?
-    a: Concerts at SM Mall of Asia Arena are typically sold through SM Tickets, online and at its outlets inside SM malls. The promoter and SM Tickets publish the seat plan and entry rules for these dates.
+    a: Concerts at SM Mall of Asia Arena are typically sold through SM Tickets, online and at its outlets inside SM malls. Only the cardholder who bought tickets online can collect them, and the names on the SM Tickets account, credit card and government ID must match.
   - q: How far is the arena from the airport?
     a: NAIA is just southeast of the Mall of Asia complex, so the ride is short when traffic is light. Many visiting fans stay in hotels along Macapagal Boulevard or around the mall.
   - q: What is there to do nearby before the show?
@@ -46,7 +46,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.smtickets.com
 ---
@@ -65,11 +65,11 @@ SM Mall of Asia Arena is a large indoor bowl in the Mall of Asia complex, at the
 
 From outside it looks like a curved, glass-and-metal shell. Wide plazas around it handle the crowds coming in and out. The SMX Convention Center and SM Mall of Asia itself, one of the largest malls in the country, are both a short walk away. Food, toilets and air-conditioning are therefore never far from the queue.
 
-Inside, the upper tiers rake steeply, so even the far seats look down onto the stage rather than across a long hall. For a ballad group, where the big moments are four voices and a key change, the room works well.
+Inside, the upper tiers rake steeply, so even the far seats look down onto the stage rather than across a long hall. For a ballad group, where the big moments are three voices and a key change, the room works well.
 
 ## Where the Tickets Live
 
-Tickets for concerts at SM Mall of Asia Arena are typically sold through SM Tickets. Its outlets are inside SM malls nationwide, including the Mall of Asia, and it also sells online. The tour's promoter and SM Tickets publish the seat plan, ticket tiers and entry rules for these two dates.
+Tickets for concerts at SM Mall of Asia Arena are typically sold through SM Tickets. Its outlets are inside SM malls nationwide, including the Mall of Asia, and it also sells online. The tour's promoter and SM Tickets publish the seat plan, ticket tiers and entry rules for these two dates. Only the cardholder who bought tickets online can collect them, and the names on the account, credit card and government ID must match.
 
 Seating at the arena usually splits into several tiers:
 

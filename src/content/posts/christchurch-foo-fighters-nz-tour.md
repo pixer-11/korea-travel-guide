@@ -35,7 +35,7 @@ tags:
 quickAnswer: 'Foo Fighters NZ Tour: the Christchurch show is on Tuesday, January 19, 2027, at One New Zealand Stadium, the covered stadium in Christchurch''s central city. It is the first of two New Zealand stadium dates on the Take Cover tour. The second is Western Springs Stadium in Auckland on January 22, 2027.'
 faq:
   - q: When and where is the Foo Fighters show in Christchurch?
-    a: The Christchurch date is Tuesday, January 19, 2027, at One New Zealand Stadium (Te Kaha), the covered stadium on the eastern side of the central city.
+    a: The Christchurch date is Tuesday, January 19, 2027, at One New Zealand Stadium (Te Kaha), the covered stadium on the eastern side of the central city. Gates are at 4:30pm and performances are from 6:30pm.
   - q: Is there another New Zealand date on the tour?
     a: 'Yes. The Take Cover tour has two New Zealand stadium shows: Christchurch on January 19, 2027, and Western Springs Stadium in Auckland on January 22, 2027.'
   - q: How do people usually get to One New Zealand Stadium?
@@ -49,6 +49,7 @@ draft: false
 eventOrganizer:
   name: Frontier Touring
   url: https://www.frontiertouring.com
+updatedDate: '2026-12-31'
 ---
 
 ## A Tuesday in January, under a roof
@@ -78,9 +79,9 @@ Dave Grohl started Foo Fighters in the mid-1990s after Nirvana. The catalogue fa
 
 ## Midsummer on the Ōtākaro
 
-Timing is what makes this date unusual. In mid-January, Christchurch stays light until after 9pm. A Tuesday show leaves a whole summer evening before the gig for anything else you want to do.
+Timing is what makes this date unusual. In mid-January, Christchurch stays light until after 9pm. Gates are at 4:30pm and performances are from 6:30pm, which leaves the morning and early afternoon for sightseeing.
 
-The Ōtākaro Avon River winds through the central city a few blocks from the stadium. Willows hang low along its banks, and flat-bottomed punts move slowly past the Botanic Gardens and Hagley Park. On a January evening, the grassy banks of the river and the open lawns of the park are where people sit with takeaways before heading east.
+The Ōtākaro Avon River winds through the central city a few blocks from the stadium. Willows hang low along its banks, and flat-bottomed punts move slowly past the Botanic Gardens and Hagley Park. On a January afternoon, the grassy banks of the river and the open lawns of the park are where people sit with takeaways before heading east.
 
 On a Tuesday there are fewer weekend crowds in the city than for a Saturday concert. Hotels in the central city and around Riccarton fill quickly around big stadium nights all the same. Visitors from out of town usually stay within walking distance of the stadium so they don't need a car afterwards.
 
@@ -93,7 +94,7 @@ The central city is flat and compact, and that shapes how people arrive:
 - **By bike or scooter:** Christchurch's separated cycleways run through the central city, and hire e-scooters are common on the streets.
 - **From the airport:** Christchurch Airport is roughly 12km northwest of the centre, about a 20–25 minute drive outside rush hour.
 
-Inner-city car parks fill up on big event nights. Drivers usually park further out and walk the last stretch. The stadium's own site and Christchurch's Metro service carry the transport arrangements for event nights.
+Inner-city car parks fill up on big event nights. Drivers usually park further out and walk the last stretch. The stadium's own site and Christchurch's Metro service carry the transport arrangements for event nights. Metro's Event Direct buses, including any return journey, are booked online until 1pm on Monday, January 18.
 
 ## Show-night habits around Te Kaha
 
@@ -101,9 +102,9 @@ Kiwi concert crowds are relaxed, but a few local habits help.
 
 **Paying.** New Zealand runs on cards. EFTPOS and contactless payment are standard at bars, food trucks and merchandise stands, and you won't often need cash. Tipping isn't expected. A "cheers" at the bar is enough.
 
-**Tickets.** Fans who get caught out usually bought through unofficial resale sites or from strangers outside the gates. Seasoned concertgoers stick to the official seller and any authorised resale it runs.
+**Tickets.** Fans who get caught out usually bought through unofficial resale sites or from strangers outside the gates. Seasoned concertgoers stick to the official seller and any authorised resale it runs. Tickets are shown in the AXS app, and screenshots are refused at the gate.
 
-**Getting in.** Stadium shows here have bag-size limits and security checks at the gates. Regulars bring as little as they can, and they head for the gates well before the headliner. The queue at merchandise stands usually builds as soon as doors open.
+**Getting in.** Stadium shows here have bag-size limits and security checks at the gates. The gate to use is printed on the ticket. Anyone aged 14 or under must stay with a responsible adult throughout the concert. Regulars bring as little as they can, and they head for the gates well before the headliner. The queue at merchandise stands usually builds as soon as doors open.
 
 **Leaving.** When the last chorus ends, thousands of people pour out onto the same few streets. Locals who live nearby just walk home. Visitors often stop for a drink at a central bar while the crowd thins, and then get a taxi or rideshare.
 
@@ -115,4 +116,4 @@ The rebuilt central city has packed its food and drink into a few walkable strip
 - **New Regent Street:** a short pedestrian lane of pastel Spanish Mission shopfronts, with the city's heritage tram running right through it.
 - **The Terrace** on Oxford Terrace: bars and restaurants along the river, with outdoor seating facing the water.
 
-All three are a 10–20 minute walk from the stadium. Fans usually fit dinner into the long evening light and then head east with the crowd as the streets fill with band T-shirts.
+All three are a 10–20 minute walk from the stadium. Fans usually fit in an early dinner and then head east with the crowd as the streets fill with band T-shirts.

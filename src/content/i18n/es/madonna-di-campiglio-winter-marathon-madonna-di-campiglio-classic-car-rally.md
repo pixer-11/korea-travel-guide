@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: madonna-di-campiglio-winter-marathon-madonna-di-campiglio-classic-car-rally
-srcHash: 'f8614547eb02'
+srcHash: '5d428ff93f41'
 title: 'Winter Marathon (rally de coches clásicos de Madonna di Campiglio): fechas, entradas y sede (Madonna di Campiglio)'
 description: Las fechas de la Winter Marathon (rally de coches clásicos de Madonna di Campiglio) son del 21 al 24 de enero de 2027. Esta 39.ª edición tiene su base en Madonna di Campiglio, estación de esquí de las Dolomitas de Brenta, en el Trentino.
-quickAnswer: Las fechas de la Winter Marathon (rally de coches clásicos de Madonna di Campiglio) son del 21 al 24 de enero de 2027. Esta 39.ª edición tiene su base en Madonna di Campiglio, estación de esquí de las Dolomitas de Brenta, en el Trentino. El programa, el recorrido y las condiciones de inscripción los publica la organización en wintermarathon.it. Para el público, el espectáculo está en las carreteras nevadas de montaña y en el centro del pueblo, donde se concentran los vehículos históricos.
+quickAnswer: Las fechas de la Winter Marathon (rally de coches clásicos de Madonna di Campiglio) son del 21 al 24 de enero de 2027. Esta 39.ª edición tiene su base en Madonna di Campiglio, estación de esquí de las Dolomitas de Brenta, en el Trentino. El programa, el recorrido y las condiciones de inscripción los publica la organización en wintermarathon.it. Las etapas en carretera son los días 21 y 22 de enero, seguidas de la prueba sobre el lago helado el 23 de enero. El 24 de enero no hay competición.
 faq:
   - q: ¿Cuándo es la Winter Marathon 2027?
-    a: Sus fechas son del 21 al 24 de enero de 2027 y corresponden a la 39.ª edición. La base está en Madonna di Campiglio, en el Trentino.
+    a: Sus fechas son del 21 al 24 de enero de 2027 y corresponden a la 39.ª edición. La base está en Madonna di Campiglio, en el Trentino. Las etapas en carretera son los días 21 y 22 de enero, y la prueba sobre el lago helado es el 23 de enero a las 13:30. El 24 de enero solo hay un desayuno de despedida.
   - q: ¿Dónde se publican el programa y el recorrido?
     a: La organización publica el programa, el recorrido y la información sobre inscripciones en su web oficial, wintermarathon.it.
   - q: ¿Qué tipo de competición es?
@@ -26,7 +26,7 @@ En italiano, este tipo de prueba se denomina *gara di regolarità*, es decir, ra
 
 ## Madonna di Campiglio en enero
 
-Las cuatro jornadas tienen como escenario Madonna di Campiglio. Esta estación del oeste del Trentino se asienta a unos 1.500 metros de altitud, entre las Dolomitas de Brenta y el macizo del Adamello-Presanella. A finales de enero vive en plena temporada de esquí: las pistas bajan hasta las mismas afueras del pueblo y por la noche las temperaturas quedan muy por debajo de cero.
+Las salidas de las etapas en carretera son en la Piazza Righi, la tarde del jueves 21 de enero y la mañana del viernes 22 de enero. La prueba sobre el lago helado, en la que compiten los 32 primeros equipos de la clasificación, es el sábado 23 de enero a las 13:30. El domingo 24 de enero solo hay un desayuno de despedida en Madonna di Campiglio. Esta estación del oeste del Trentino se asienta a unos 1.500 metros de altitud, entre las Dolomitas de Brenta y el macizo del Adamello-Presanella. A finales de enero vive en plena temporada de esquí: las pistas bajan hasta las mismas afueras del pueblo y por la noche las temperaturas quedan muy por debajo de cero.
 
 El centro es pequeño y se recorre cómodamente a pie. En torno a la Piazza Righi se suceden hoteles, tiendas de esquí y cafeterías. Justo por encima del pueblo, el puerto de Campo Carlo Magno (Passo Campo Carlo Magno) comunica Campiglio con el Val di Sole. Hacia el sur, la carretera desciende por el Val Rendena en dirección a Pinzolo y Tione.
 
@@ -40,7 +40,7 @@ Los rallies de coches históricos como este suelen poder verse gratis desde la v
 
 Esto es lo que suelen hacer los vecinos y los seguidores habituales:
 
-- Colocarse en el exterior de una curva, con buena visibilidad y un arcén seguro. No pisan la calzada y se mantienen lejos de los montículos de nieve contra los que podrían deslizarse los coches.
+- Colocarse a suficiente distancia de la carretera, en un lugar con buena visibilidad y nunca en el exterior de una curva, que es hacia donde se deslizaría un coche si derrapara. No pisan la calzada y se mantienen lejos de los montículos de nieve contra los que podrían deslizarse los coches.
 - Llevar varias capas como para esquiar, botas aislantes y una linterna frontal para los tramos nocturnos. Quedarse quieto de noche en un puerto resulta mucho más frío que esquiar.
 - Ver la llegada de los coches en el pueblo y refugiarse después en un bar con un *vin brulé* (vino caliente especiado) o un *bombardino*, bebida caliente de licor de huevo y brandy muy típica de las estaciones alpinas.
 - Charlar con los equipos en la zona de asistencia cuando no corre el cronómetro. Muchos explican con gusto su equipo de medición, aunque justo antes de un tramo cronometrado están muy concentrados.
@@ -49,4 +49,4 @@ Esto es lo que suelen hacer los vecinos y los seguidores habituales:
 
 La organización publica en su web oficial, wintermarathon.it, el programa, el recorrido, las condiciones de inscripción y la información que haya para el público. Los posibles costes de inscripción o de hospitalidad figuran en esa página.
 
-El rally coincide con la temporada alta de esquí, así que los hoteles de Madonna di Campiglio también se llenan de esquiadores. Quienes encuentran la estación completa suelen alojarse valle abajo, en Pinzolo, conectado por remontes y por carretera, o al otro lado del puerto, en Folgarida y Marilleva, en el Val di Sole. Son muchos los aficionados que aprovechan para pasar unos días en las pistas de Skiarea Campiglio Dolomiti di Brenta: de día, esquí; por la noche, coches.
+El rally coincide con la temporada alta de esquí, así que los hoteles de Madonna di Campiglio también se llenan de esquiadores. Quienes encuentran la estación completa suelen alojarse valle abajo, en Pinzolo, conectado por remontes y por carretera, o al otro lado del puerto, en Folgarida y Marilleva, en el Val di Sole. Son muchos los aficionados que aprovechan para pasar unos días en las pistas de Skiarea Campiglio Dolomiti di Brenta. La mayor parte de la competición se concentra al caer la tarde y por la noche, y la prueba sobre el lago helado es el sábado por la tarde, así que el resto de las horas de luz queda para esquiar.

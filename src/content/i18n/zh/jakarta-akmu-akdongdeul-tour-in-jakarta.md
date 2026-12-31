@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-akmu-akdongdeul-tour-in-jakarta
-srcHash: 'dc36bda42ec1'
+srcHash: 'f7579c388a56'
 title: AKMU乐童音乐家“AKDONGDEUL”巡演雅加达站：日期、门票与场馆（雅加达）
 description: AKMU乐童音乐家“AKDONGDEUL”巡演雅加达站的日期为2027年1月23日（星期六），场地是南雅加达Kota Kasablanka商场内的The Kasablanka Hall。
 quickAnswer: AKMU乐童音乐家“AKDONGDEUL”巡演雅加达站的日期为2027年1月23日（星期六），场地是南雅加达Kota Kasablanka商场内的The Kasablanka Hall。公布的演出时间为西印尼时间（WIB）19:00–21:00。AKMU Asia Tour 2027 [AKDONGDEUL]巡演共有九座城市，雅加达是其中之一。
@@ -13,7 +13,7 @@ faq:
   - q: 观众一般怎么去？
     a: 多数观众乘坐Gojek或Grab，也有人开车停进商场停车场。周末Jalan Casablanca一带交通拥堵，21:00散场后网约车也很难叫。
   - q: 门票在哪里销售？
-    a: 票档、座位图和票价均公布在巡演主办方的官方售票页面上。
+    a: 门票通过LOKET发售，票档和座位图也可在该平台查看。开演时间为晚上7点。
   - q: 雅加达是唯一一站吗？
     a: 不是。AKMU Asia Tour 2027 [AKDONGDEUL]共有九座城市，雅加达只是其中之一。
 ---
@@ -37,7 +37,7 @@ The Kasablanka Hall是一座会展式场馆，建在Kota Kasablanka商场内部�
 
 场馆为室内平地场地，没有露天区域。与雅加达的体育场相比，这里从舞台到最后一排的距离很短。AKMU的演出以原声吉他和钢琴抒情曲为主，这样的规模恰好与他们的音乐相得益彰。
 
-座位图和票档以主办方官方售票页面为准，票价也只在该页面公布。
+门票通过LOKET发售，座位图和票档也可在该平台查看。开演时间为当地时间晚上7点。
 
 ## 星期六晚上如何前往Kokas
 

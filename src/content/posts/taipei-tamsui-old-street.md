@@ -45,15 +45,16 @@ faq:
     a: "Fort San Domingo and Oxford College sit on the hill above the street. Fuyou Temple is on Zhongzheng Road. Ferries leave from the pier for Bali and Fisherman's Wharf, where Lover's Bridge is a popular sunset spot."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
-Step out of Tamsui MRT Station and the river is right there. It is wide and brown, with Guanyin Mountain rising on the far bank. The Old Street runs along it, a few minutes' walk to the left. You don't come here for a single sight. You come for a long, slow graze past fried snacks, grilled squid, temple incense and buskers.
+Step out of Tamsui MRT Station and the river is right there. It is wide and brown, with Guanyin Mountain rising on the far bank. The Old Street runs along it, a short walk to the right from Exit 1. You don't come here for a single sight. You come for a long, slow graze past fried snacks, grilled squid, temple incense and buskers.
 
 ## Why Tamsui pulls a crowd
 
 Tamsui was once northern Taiwan's main port. Its layers still show. Spanish and Dutch traders built the fort that became Fort San Domingo. A Canadian missionary, George Leslie Mackay, arrived in 1872 and founded churches, schools and a clinic. Fishermen and merchants filled the lanes in between.
 
-What survives today is a busy street that can feel more like a snack festival than a museum. That's the appeal. This is one of the most-reviewed attractions in greater Taipei and consistently well rated, and it is not a quiet find. Go expecting company.
+What survives today is a busy street that can feel more like a snack festival than a museum. That's the appeal. This is one of greater Taipei's most popular attractions. Go expecting company.
 
 ## Getting there on the red line
 
@@ -65,7 +66,7 @@ The trip is easy, which is part of why it's so busy.
 
 ## Walking the three streets
 
-The address lists three roads, and each one feels different.
+The Old Street covers three roads, and each one feels different.
 
 **Zhongzheng Road** is the main drag, and it's where most of the food lives. The shopfronts are open to the street, and the pavement narrows where queues spill out. Partway along you'll find Fuyou Temple, a Mazu temple from the 18th century and one of the oldest in Tamsui. A bust of Mackay stands at the junction near the eastern end.
 

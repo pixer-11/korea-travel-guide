@@ -84,7 +84,7 @@ faq:
       afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Half a kilometre of kerbside kitchens
@@ -93,7 +93,7 @@ Wenhua Road has no gate and no roof. It's an ordinary city street in Chiayi's We
 
 The whole thing runs about 500 metres, so you can walk it end to end in minutes. Nobody does that, though. You stop every few steps, because every few steps there's a steamer, a griddle or a stack of takeaway boxes waiting for you.
 
-This is one of the most-reviewed night markets in southern Taiwan and it's consistently well rated, so don't expect to have it to yourself. The shops sell local specialities next to the food stalls. You'll pass clothing and small goods, but most people come here to eat.
+It's a popular night market, so don't expect to have it to yourself. The shops sell local specialities next to the food stalls. You'll pass clothing and small goods, but most people come here to eat.
 
 ## Start with a bowl of turkey rice
 
@@ -126,7 +126,7 @@ A few habits make the evening smoother:
 - **Point and hold up fingers** for quantity. Most stalls have a picture menu or a price board, and that's where current prices are posted.
 - **Order at the front, then step aside.** Many stalls give you a number or call your order out, so wait nearby rather than blocking the line.
 - **Keep your rubbish.** Public bins are scarce on Taiwanese streets. Look for a vendor's bin or hold on to your cup until you find one.
-- **Watch for scooters.** Side streets meet Wenhua Road all along its length, and traffic doesn't stop for the market.
+- **Watch for scooters.** Side streets meet Wenhua Road all along its length, though the southern section becomes a pedestrian zone at night.
 
 The Mandarin name is 文化路夜市 (Wénhuà Lù Yèshì). Showing it to a taxi driver works better than any romanisation.
 
@@ -134,7 +134,7 @@ The Mandarin name is 文化路夜市 (Wénhuà Lù Yèshì). Showing it to a tax
 
 The market sits in central Chiayi, walkable from Chiayi Station on the TRA line. Head east through the grid of streets towards the Central Fountain roundabout. Wenhua Road runs through that area, and the walk takes roughly 15 to 20 minutes.
 
-Arriving by high-speed rail? THSR Chiayi Station is in Taibao, well outside the city. Take the BRT shuttle bus into town from there, which ends at the TRA station. Budget extra time for the transfer.
+Arriving by high-speed rail? THSR Chiayi Station is in Taibao, well outside the city. From there, take the BRT shuttle bus into town to its final stop at the TRA station. Budget extra time for the transfer.
 
 ## Fitting it into a Chiayi day
 

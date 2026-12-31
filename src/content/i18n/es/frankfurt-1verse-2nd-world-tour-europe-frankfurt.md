@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: frankfurt-1verse-2nd-world-tour-europe-frankfurt
-srcHash: 'c45f525cf814'
+srcHash: 'fa4b807227cf'
 title: '1VERSE 2nd World Tour Europe - Frankfurt: fecha, entradas y recinto (Fráncfort)'
 description: El concierto 1VERSE 2nd World Tour Europe - Frankfurt es el 22 de enero de 2027 en ZOOM Frankfurt. Esta sala de conciertos se encuentra en Carl-Benz-Straße 21, cerca de la parada de tranvía Dieselstraße.
-quickAnswer: El concierto 1VERSE 2nd World Tour Europe - Frankfurt es el 22 de enero de 2027 en ZOOM Frankfurt. Esta sala de conciertos está en Carl-Benz-Straße 21, cerca de la parada de tranvía Dieselstraße. Las entradas se venden a través de los canales oficiales del organizador de la gira. La cita de Fráncfort cae en viernes, en pleno invierno, y forma parte del tramo alemán de la gira. Por eso el público suele llegar en tranvía y organiza la noche teniendo en cuenta el guardarropa y el frío.
+quickAnswer: El concierto 1VERSE 2nd World Tour Europe - Frankfurt es el 22 de enero de 2027 en ZOOM Frankfurt. Esta sala de conciertos está en Carl-Benz-Straße 21, cerca de la parada de tranvía Dieselstraße. Las entradas se compran y se guardan en la aplicación Moiio. La cita de Fráncfort cae en viernes, en pleno invierno, y forma parte del tramo alemán de la gira. Por eso el público suele llegar en tranvía y organiza la noche teniendo en cuenta el guardarropa y el frío.
 faq:
   - q: ¿Cuándo y dónde es el concierto de 1VERSE en Fráncfort?
-    a: La fecha es el viernes 22 de enero de 2027. El recinto es ZOOM Frankfurt, una sala situada en Carl-Benz-Straße 21, 60386 Frankfurt am Main.
+    a: La fecha es el viernes 22 de enero de 2027. El recinto es ZOOM Frankfurt, una sala situada en Carl-Benz-Straße 21, 60386 Frankfurt am Main. La apertura de puertas para el público general es a las 18:20 y el concierto es de 19:00 a 21:00.
   - q: ¿Cuál es la estación más cercana a ZOOM Frankfurt?
     a: Para llegar a ZOOM, tome el tranvía 11 o 12 hasta Dieselstraße. También puede tomar el autobús 41 hasta Carl-Benz-Straße Nord.
   - q: ¿Cómo se llega desde el aeropuerto de Fráncfort hasta la sala?
@@ -33,21 +33,21 @@ ZOOM se encuentra en Carl-Benz-Straße 21, cerca de paradas de tranvía y autob�
 - **Estación central (Frankfurt Hauptbahnhof)**: tome el tranvía 11 hasta Dieselstraße y siga a pie hasta ZOOM.
 - **Aeropuerto de Fráncfort**: tome la S8 o la S9 hasta la estación central y allí el tranvía 11 hasta Dieselstraße.
 
-Las tarifas son las del sistema RMV. Los billetes se compran en las máquinas rojas de los andenes o con la aplicación RMVgo, y no hace falta validarlos: el billete es válido desde el momento de la compra. ZOOM no tiene aparcamiento propio, así que fíjese en las señales si aparca en las calles cercanas.
+Las tarifas son las del sistema RMV. Los billetes se compran en las máquinas rojas de los andenes o con la aplicación RMVgo y no requieren ninguna validación adicional. ZOOM no tiene aparcamiento propio, así que fíjese en las señales si aparca en las calles cercanas.
 
 ## Dentro de una sala de tamaño club
 
-ZOOM es un club, no un estadio, y eso marca toda la noche. En salas de estas dimensiones el público suele estar de pie en la pista, de modo que a la valla llegan quienes se pusieron antes en la fila.
+ZOOM es un club, no un estadio, y eso marca toda la noche. En salas de estas dimensiones el público suele estar de pie en la pista. Quienes lleguen tarde no podrán participar en las actividades para los fans.
 
 Además, el escenario queda cerca. Aquí no hay pantallas gigantes que suplan la distancia ni gradas altas alejadísimas de la actuación. Precisamente por eso, muchos seguidores que viven en ciudades sin concierto de la gira escogen una parada en club como la de Fráncfort.
 
-La apertura de puertas, los horarios de actuación y las normas de acceso con bolsos y varitas luminosas los fijan la sala y el organizador para cada concierto. Los clubes alemanes suelen ser estrictos con los bolsos grandes, y en la entrada los bolsos pequeños cruzados pasan más rápido que las mochilas.
+La apertura de puertas para el público general es a las 18:20 y el concierto es de 19:00 a 21:00. ZOOM no permite la entrada con varitas luminosas. Los clubes alemanes suelen ser estrictos con los bolsos grandes, y en la entrada los bolsos pequeños cruzados pasan más rápido que las mochilas.
 
 ## Guardarropa, depósito de vasos y la fila de fuera
 
 Algunas costumbres alemanas determinan que la noche transcurra con más o menos fluidez.
 
-**La fila.** En las giras de K-pop es habitual que el público empiece a hacer cola horas antes de la apertura de puertas, lo que a finales de enero supone esperar en una calle fría. Los asiduos llevan un termo, una esterilla de espuma para sentarse y varias capas de ropa que luego puedan quitarse. Los amigos suelen turnarse para guardar el sitio mientras los demás entran en calor.
+**La fila.** En las giras de K-pop es habitual que el público empiece a hacer cola horas antes de la apertura de puertas, lo que a finales de enero supone esperar en una calle fría. Los asiduos llevan una esterilla de espuma para sentarse y varias capas de ropa que luego pueden quitarse. No se permite entrar con recipientes térmicos para bebidas. Los amigos suelen turnarse para guardar el sitio mientras los demás entran en calor.
 
 **El guardarropa.** Las salas alemanas casi siempre cuentan con un guardarropa atendido por personal, que suele cobrar una tarifa por prenda. Llevar un abrigo de invierno en una pista abarrotada es un suplicio, por lo que la mayoría lo deja allí. Al final de la noche la cola del guardarropa puede ser larga, y quienes se marchan a mitad de los bises suelen salir los primeros.
 
@@ -64,7 +64,7 @@ Quienes disponen de un día entero en Fráncfort rara vez lo pasan junto a la sa
 - **Ribera del Meno**: desde la pasarela Eiserner Steg se contempla la vista clásica del perfil urbano, con las torres de los bancos alineadas tras el casco antiguo.
 - **Alt-Sachsenhausen**: al otro lado del río, las tabernas sirven el vino de manzana (Apfelwein) desde unas jarras de gres gris llamadas Bembel en vasos estriados conocidos como Geripptes. Es una buena opción para cenar antes del concierto si se prefiere estar sentado a hacer cola.
 
-A mediados de enero ya ha pasado la temporada de mercadillos navideños, así que las plazas están más tranquilas y los días son cortos. Anochece a última hora de la tarde y puede disfrutar de las luces de las torres mientras pasea junto al río.
+A finales de enero ya ha terminado la temporada de mercadillos navideños, así que las plazas están más tranquilas y los días son cortos. Anochece a última hora de la tarde y puede disfrutar de las luces de las torres mientras pasea junto al río.
 
 ## Dónde se alojan los seguidores
 
@@ -74,6 +74,6 @@ Si se aloja cerca de la Zeil, en el **centro (Innenstadt)**, cuente con volver d
 
 ## Entradas e información oficial
 
-Las entradas para el concierto de Fráncfort se venden a través de los canales oficiales del organizador de la gira. Las categorías de entrada, la apertura de puertas y las restricciones de edad en ZOOM las establecen el organizador y la sala para esta fecha. En una sala de tamaño club, esa es la primera fuente que consulta el público, porque no existe una segunda tanda de localidades a la que recurrir.
+Las entradas para el concierto de Fráncfort se compran y se guardan en la aplicación Moiio. ZOOM no admite a menores de 8 años. Los asistentes de 8 a 15 años deben ir acompañados de uno de sus padres, un tutor o un adulto autorizado. Todos deben presentar un documento de identidad original con fotografía.
 
 La reventa fuera de los canales oficiales es la principal causa de que los seguidores que viajan detrás de una gira pierdan dinero en Alemania. En los conciertos de K-pop son habituales las entradas nominativas y la comprobación de identidad en la puerta, de modo que una entrada comprada a un desconocido puede acabar siendo una captura de pantalla sin ningún valor.

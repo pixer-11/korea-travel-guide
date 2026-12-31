@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-hero-dubai-desert-classic
-srcHash: 'a40f4cdcc12f'
+srcHash: 'df454453d857'
 title: 'Hero Dubai Desert Classic: fechas, entradas y sede (Dubái)'
 description: Las fechas del Hero Dubai Desert Classic 2027 son del 21 al 24 de enero, y la sede es el campo Majlis (Majlis Course) del Emirates Golf Club, en Dubái.
 quickAnswer: Las fechas del Hero Dubai Desert Classic 2027 son del 21 al 24 de enero, y la sede es el campo Majlis (Majlis Course) del Emirates Golf Club, en Dubái. El organizador publica las entradas y el programa del torneo en dubaidesertclassic.com.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cuáles son las fechas del Hero Dubai Desert Classic 2027?
     a: 'Las fechas de la edición de 2027 son del 21 al 24 de enero: cuatro jornadas con una vuelta diaria en el campo Majlis del Emirates Golf Club.'
   - q: ¿Dónde se publican las entradas y el programa diario?
-    a: En dubaidesertclassic.com, el sitio del organizador, figuran las entradas, el programa de cada jornada y la lista de participantes, así como los precios vigentes de las entradas.
+    a: En dubaidesertclassic.com, el organizador publica las entradas, el programa de cada jornada y la lista de participantes. Cada asistente necesita una entrada registrada distinta para cada día, incluidos el jueves y el viernes. Los visitantes de 17 años o menos necesitan su propia entrada registrada y deben ir acompañados de un adulto.
   - q: ¿Cómo suele llegar el público al Emirates Golf Club?
-    a: La mayoría de los espectadores va en taxi o con alguna aplicación de transporte con conductor. El club se encuentra entre Sheikh Zayed Road y Al Khail Road, cerca de Dubai Marina. Por Sheikh Zayed Road discurre también la línea roja del metro de Dubái (Red Line), y desde sus estaciones hasta los accesos hay un breve trayecto en taxi.
+    a: La mayoría de los espectadores va en taxi o con alguna aplicación de transporte con conductor. El club se encuentra entre Sheikh Zayed Road y Al Khail Road, cerca de Dubai Marina. La estación Al Fardan Exchange de la línea roja del metro de Dubái (Red Line) está justo delante del Emirates Golf Club.
   - q: ¿Qué día conviene más asistir?
     a: El jueves y el viernes juega la totalidad de los participantes, antes del corte. El sábado y el domingo la atención se centra en los líderes, y en la última vuelta el público se agolpa alrededor del green del hoyo 18.
   - q: ¿Dónde suelen alojarse los visitantes?
@@ -20,7 +20,9 @@ faq:
 
 ## Cuatro vueltas en el Majlis
 
-Las fechas de la edición de 2027 son del 21 al 24 de enero de 2027. Durante esas cuatro jornadas, los jugadores del DP World Tour recorren el campo Majlis (Majlis Course) del Emirates Golf Club, en Dubái. En dubaidesertclassic.com, el organizador publica las entradas, el programa de cada día y la lista de participantes.
+Las fechas de la edición de 2027 son del 21 al 24 de enero de 2027. Durante esas cuatro jornadas, los jugadores del DP World Tour recorren el campo Majlis (Majlis Course) del Emirates Golf Club, en Dubái. En dubaidesertclassic.com, el organizador publica las entradas, el programa de cada día y la lista de participantes. Cada asistente necesita una entrada registrada distinta para cada día, incluidos el jueves y el viernes, y los visitantes de 17 años o menos deben ir acompañados de un adulto.
+
+Para entrar hay que presentar la entrada original y un documento de identidad con foto cuyos datos coincidan con los de la entrada. No se admiten capturas de pantalla ni fotocopias. Para volver a entrar el mismo día hace falta autorización expresa.
 
 Presente en el calendario desde 1989, es uno de los torneos profesionales más veteranos del Golfo. Tiger Woods lo ganó en dos ocasiones, y aquí logró Rory McIlroy en 2009 su primer título como profesional. Basta repasar su palmarés para encontrar a buena parte de las grandes figuras del golf actual.
 
@@ -38,7 +40,7 @@ Para el espectador, estos son los puntos clave:
 
 ## Cómo llegar al Emirates Golf Club
 
-El club se encuentra entre Sheikh Zayed Road y Al Khail Road, junto a los barrios de Emirates Hills y Dubai Marina. La mayoría del público llega en taxi o con alguna aplicación de transporte con conductor, y bajarse del coche desde Sheikh Zayed Road no tiene complicación. Por esa misma avenida, muy cerca, discurre la línea roja del metro de Dubái (Red Line). Desde sus estaciones de la zona de Dubai Internet City y de la Marina, un breve trayecto en taxi lleva hasta los accesos.
+El club se encuentra entre Sheikh Zayed Road y Al Khail Road, junto a los barrios de Emirates Hills y Dubai Marina. La mayoría del público llega en taxi o con alguna aplicación de transporte con conductor, y bajarse del coche desde Sheikh Zayed Road no tiene complicación. Por esa misma avenida, muy cerca, discurre la línea roja del metro de Dubái (Red Line). La estación Al Fardan Exchange está justo delante del Emirates Golf Club.
 
 Los visitantes suelen alojarse en Dubai Marina, JBR o Al Sufouh, lo que reduce el desplazamiento diario a unos pocos minutos. En enero, las temperaturas diurnas en Dubái son agradables, más templadas que calurosas. Tras la puesta de sol, en cambio, refresca de forma notable, por lo que quienes se quedan hasta última hora de la tarde suelen llevar una prenda ligera de abrigo.
 

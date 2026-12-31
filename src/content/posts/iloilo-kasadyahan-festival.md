@@ -31,14 +31,14 @@ gallery:
 tags:
   - iloilo
   - event
-quickAnswer: 'Kasadyahan Festival in Iloilo City takes place on Saturday, January 23, 2027, the day before the main Dinagyang Festival weekend''s Sunday showdown. It''s a regional folk-dance competition: contingents from towns across Western Visayas perform on the streets of the city. Watching from the roadside is open to anyone, and seats at the judging areas are typically sold separately.'
+quickAnswer: Kasadyahan Festival in Iloilo City takes place on Saturday, January 23, 2027, the day before the main Dinagyang Festival weekend's Sunday showdown. It's a folk-dance competition in which 12 festivals from towns across Iloilo province take to the streets of the city. Watching from the roadside is open to anyone, and seats at the judging areas are typically sold separately.
 faq:
   - q: When is Kasadyahan Festival 2027?
-    a: It takes place on Saturday, January 23, 2027. That's the Saturday before Iloilo's Dinagyang Festival, which is held on the fourth weekend of January.
+    a: It takes place on Saturday, January 23, 2027. That's the Saturday of Iloilo's Dinagyang Festival weekend, the day before the tribes competition.
   - q: Do I need a ticket to watch Kasadyahan?
     a: Watching from the street along the parade route is open to the public. Seats at the judging areas, where groups perform their full routines, are typically ticketed and sold by the organisers, who also set the prices.
   - q: How is Kasadyahan different from Dinagyang?
-    a: Kasadyahan is a regional folk-dance competition featuring towns from across Western Visayas, each performing its own traditions. Dinagyang's main Sunday competition centres on Ati-inspired tribal performances honouring the Santo Niño.
+    a: Kasadyahan is a folk-dance competition featuring 12 festivals from across Iloilo province, each showcasing its own traditions. Dinagyang's main Sunday competition centres on Ati-inspired tribal performances honouring the Santo Niño.
   - q: How do I get to Iloilo City for the festival?
     a: Fly into Iloilo International Airport in Cabatuan, about 19 km from the city, then take a shuttle van or taxi. Alternatively, take a fast ferry from Bacolod, which crosses in about an hour. Roads near the route close on the day, so visitors usually walk the last stretch.
   - q: Where do visitors usually stay?
@@ -46,19 +46,20 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
+updatedDate: '2026-12-31'
 ---
 
 ## Saturday belongs to the towns
 
 Dinagyang gets the headlines. Kasadyahan gets the Saturday.
 
-It's a cultural dance competition held the Saturday before Iloilo's Dinagyang Festival. Dance groups from towns across the Western Visayas region bring their own folk performances into Iloilo City. Dinagyang's Sunday is about Ati-inspired warrior tribes and pounding drums. Kasadyahan is broader and more varied, with each contingent drawing on its home town's stories, harvests and local festivals.
+It's a cultural dance competition held on the Saturday of Iloilo's Dinagyang Festival weekend. Dance groups representing 12 festivals from across Iloilo province bring their own folk performances into Iloilo City. Dinagyang's Sunday is about Ati-inspired warrior tribes and pounding drums. Kasadyahan is broader and more varied, with each contingent drawing on its home town's stories, harvests and local festivals.
 
-The result plays like a sampler of the region. One group might perform a fishing ritual and the next a courtship dance. Costumes run from woven native fabrics to huge, many-layered headdresses. Groups usually carry props and backdrops built to be read from across a wide street.
+The result plays like a sampler of the province. One group might perform a fishing ritual and the next a courtship dance. Costumes run from woven native fabrics to huge, many-layered headdresses. Groups usually carry props and backdrops built to be read from across a wide street.
 
 ## Date and where it happens
 
-The 2027 edition takes place on **Saturday, January 23, 2027**. Dinagyang itself always falls on the fourth weekend of January, in honour of the Santo Niño. That makes Kasadyahan the opener of the city's biggest festival weekend.
+The 2027 edition takes place on **Saturday, January 23, 2027**. Dinagyang honours the Santo Niño and runs from January 22 to 24 in 2027. Kasadyahan falls between the start of the festival weekend on Friday, January 22, and the tribes competition on Sunday, January 24.
 
 The performances happen in the streets of Iloilo City. Contingents move along a set parade route and stop at designated judging areas to perform their full routines. The organisers set the exact route and the judging stations for each edition. For a first-timer, the main thing to know is that the judging areas are where you see a complete performance. Everywhere else, you mostly see groups passing through.
 
@@ -90,7 +91,7 @@ A few habits make the day easier:
 
 - **Carry small cash.** Street vendors selling water, grilled snacks and souvenirs deal in coins and small notes.
 - **Respect the performance space.** Groups need the full width of the street. Marshals clear anyone who steps in to take photos, so shoot from the line.
-- **Applaud loudly.** Crowds cheer for their own province's contingents, and cheering for the visiting towns goes down well too.
+- **Applaud loudly.** Crowds cheer for their own town's contingent, and cheering for the other towns goes down well too.
 - **Keep valuables zipped.** Packed festival crowds are where phones disappear.
 
 In local speech you'll hear *"Viva Señor Santo Niño!"* around the whole weekend. Shouting it back is welcome.

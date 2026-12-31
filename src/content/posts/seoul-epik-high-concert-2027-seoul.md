@@ -31,7 +31,7 @@ tags:
 quickAnswer: The Epik High Concert 2027 (Seoul) dates are January 22–24, 2027, and the venue is KSPO DOME in Olympic Park, Songpa-gu. Start times are 8pm on Friday the 22nd, 6pm on Saturday the 23rd and 4pm on Sunday the 24th. The arena is a short walk from Olympic Park Station (Lines 5 and 9).
 faq:
   - q: When and where is the Epik High Concert 2027 in Seoul?
-    a: The dates are January 22, 23 and 24, 2027, and the venue is KSPO DOME in Olympic Park, Songpa-gu. Shows start at 8pm on Friday, 6pm on Saturday and 4pm on Sunday.
+    a: The dates are January 22, 23 and 24, 2027, and the venue is KSPO DOME in Olympic Park, Songpa-gu. Shows start at 8pm on Friday, 6pm on Saturday and 4pm on Sunday. You must be at least 12 to attend.
   - q: Which subway station is closest to KSPO DOME?
     a: Olympic Park Station on Lines 5 and 9. Exit 3 comes out beside the park, and the dome is a few minutes' walk away. Mongchontoseong Station on Line 8 is a quieter option for leaving after the show.
   - q: Which show suits travellers leaving Seoul the same day?
@@ -42,7 +42,7 @@ faq:
     a: Olympic Park has the World Peace Gate, the Baekje-era Mongchontoseong earthen fortress, the lone tree known as Nahol Namu, and the Museum Hanseong Baekje. The Bangi-dong food alley and Songridan-gil near Jamsil are close by for food.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://ticket.melon.com/performance/index.htm?prodId=213943
 ---
@@ -59,9 +59,9 @@ Each start time is two hours earlier than the night before. That staggering shap
 
 - **Friday, January 22, 8pm:** the late show. Office workers from Gangnam and Jamsil can make it after work.
 - **Saturday, January 23, 6pm:** the classic weekend evening. Dinner happens after, not before.
-- **Sunday, January 24, 4pm:** the afternoon show. It ends early enough for out-of-town fans to catch KTX trains home.
+- **Sunday, January 24, 4pm:** the afternoon show. The earlier start makes Sunday the best option for fans hoping to catch a KTX train home.
 
-The Sunday slot matters if you're flying out of Incheon that evening or heading to Busan. It's also the show where you walk out into the last of the daylight. The other two let out into a park that has been dark for hours.
+The Sunday slot matters if you're flying out of Incheon that evening or heading to Busan.  The other two let out into a park that has been dark for hours.
 
 ## Inside the dome
 
@@ -87,7 +87,7 @@ After the show, Olympic Park Station gets packed. For Line 8, allow extra time t
 
 The organiser and its Korean ticketing partner hold the seating maps, ticket links and entry rules for all three dates. Large Seoul arena shows usually sell through Korean ticketing platforms, and international fans often use those platforms' global or English-language versions.
 
-There's no reliable price to quote here. The ticketing page lists the current price for each seat tier. Korean arena shows commonly match the ticket name to the holder's ID at pickup. Foreign visitors usually carry their passport to the box office for that reason.
+The minimum age for all three shows is 12. Korean arena shows commonly match the ticket name to the holder's ID at pickup. Foreign visitors usually carry their passport to the box office for that reason.
 
 ## How a Seoul arena crowd behaves
 

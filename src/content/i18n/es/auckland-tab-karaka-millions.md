@@ -1,34 +1,34 @@
 ---
 lang: es
 slug: auckland-tab-karaka-millions
-srcHash: '096446e60595'
+srcHash: 'fef8d5193db6'
 title: 'TAB Karaka Millions: fechas, entradas y sede (Auckland)'
 description: La TAB Karaka Millions es una reunión de carreras de purasangres en el hipódromo de Ellerslie (Ellerslie Racecourse), en Auckland, y la fecha de la edición de 2027 es el sábado 23 de enero de 2027.
-quickAnswer: La TAB Karaka Millions es una reunión de carreras de purasangres en el hipódromo de Ellerslie (Ellerslie Racecourse), en Auckland, y la fecha de la edición de 2027 es el sábado 23 de enero de 2027. New Zealand Bloodstock, entidad organizadora, publica las entradas y el programa de carreras en sus canales oficiales. La mayoría del público llega a Ellerslie en tren por la línea South City, con parada en las estaciones de Ellerslie o Greenlane.
+quickAnswer: La TAB Karaka Millions es una reunión de carreras de purasangres en el hipódromo de Ellerslie (Ellerslie Racecourse), en Auckland, y la fecha de la edición de 2027 es el sábado 23 de enero de 2027. Auckland Thoroughbred Racing, entidad organizadora, vende las entradas a través de Flicket. Quienes llegan en tren utilizan la estación de Greenlane, en la línea South City.
 faq:
   - q: ¿Cuándo es la TAB Karaka Millions 2027?
-    a: La fecha de la edición de 2027 es el sábado 23 de enero de 2027, en el hipódromo de Ellerslie, en Auckland. New Zealand Bloodstock, la entidad organizadora, publica en sus canales oficiales el programa de carreras y los horarios de salida.
+    a: La fecha de la edición de 2027 es el sábado 23 de enero de 2027, en el hipódromo de Ellerslie, en Auckland. Auckland Thoroughbred Racing organiza la jornada de carreras.
   - q: ¿Dónde se disputa la TAB Karaka Millions?
     a: 'En el hipódromo de Ellerslie, situado en el barrio del mismo nombre, a unos 8 km al sureste del centro de Auckland. No se corre en la propia Karaka: allí, a unos 35 km al sur de la ciudad, tienen lugar las subastas de potros de un año.'
   - q: ¿Cómo se llega al hipódromo de Ellerslie en transporte público?
     a: Desde Waitematā (antes Britomart), la línea South City lleva hasta la estación de Greenlane, a poca distancia a pie del hipódromo. Desde la estación de Ellerslie el paseo es algo más largo, pero se sale en el pueblo de Ellerslie, con sus bares y cafeterías.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas y los paquetes de hospitalidad se venden a través de los canales oficiales de New Zealand Bloodstock y del propio hipódromo, donde también figuran los precios de cada recinto.
+    a: Auckland Thoroughbred Racing vende las entradas generales a través de Flicket.
   - q: ¿Qué ropa se lleva a la Karaka Millions?
     a: 'El público viste con elegancia veraniega: trajes de lino, vestidos de verano, sombreros y tocados. Cada recinto tiene sus propias normas de vestimenta, fijadas por el hipódromo. Protegerse del sol y llevar un calzado apto para el césped hace la jornada más llevadera.'
 ---
 
 ## Una jornada de carreras nacida en una subasta
 
-Todo empieza en una subasta. Los caballos que compiten en la Karaka Millions proceden de las ventas de potros de un año que New Zealand Bloodstock organiza en el complejo de subastas de Karaka, al sur de Auckland. Por eso la reunión lleva el nombre de una pequeña localidad rural y no el del hipódromo donde se corre.
+Todo empieza en una subasta. Los caballos que compiten en las pruebas principales de la Karaka Millions proceden de las ventas de potros de un año que New Zealand Bloodstock organiza en el complejo de subastas de Karaka, en el sur de Auckland. Por eso la reunión lleva el nombre de una pequeña localidad rural y no el del hipódromo donde se corre.
 
-Al admitir solo a caballos salidos de esas ventas, la jornada adquiere una tensión muy particular. Criadores, compradores y propietarios de sindicatos acuden para comprobar si los ejemplares jóvenes que compraron o vendieron son realmente capaces de correr. Por su dotación económica, estas pruebas figuran entre las más ricas de Nueva Zelanda, y la carrera estelar para potros de dos años es la que atrae a la mayor parte del público.
+La participación exclusiva de caballos salidos de esas ventas da a las pruebas principales de la Karaka Millions una tensión muy particular. El programa de la jornada también incluye la Shaw's Railway, una carrera de Grupo 1. Criadores, compradores y propietarios de sindicatos acuden para comprobar si los ejemplares jóvenes que compraron o vendieron son realmente capaces de correr. Por su dotación económica, estas pruebas figuran entre las más ricas de Nueva Zelanda, y la carrera estelar para potros de dos años es la que atrae a la mayor parte del público.
 
 ## Fecha y sede en 2027
 
-La fecha de la edición de 2027 es el sábado 23 de enero de 2027. La sede es el hipódromo de Ellerslie, principal pista de purasangres de Auckland y casa de Auckland Thoroughbred Racing. La organización corre a cargo de New Zealand Bloodstock.
+La fecha de la edición de 2027 es el sábado 23 de enero de 2027. La sede es el hipódromo de Ellerslie, principal pista de purasangres de Auckland y casa de Auckland Thoroughbred Racing. La organización corre a cargo de Auckland Thoroughbred Racing.
 
-A finales de enero, Auckland está en pleno verano. Por estas mismas fechas suele caer la semana de subastas de potros del año, de modo que las carreras y las transacciones quedan muy próximas en el calendario. New Zealand Bloodstock publica en sus canales oficiales, y también a través del hipódromo, los horarios de salida, el programa completo y los participantes.
+A finales de enero, Auckland está en pleno verano. Por estas mismas fechas suele caer la semana de subastas de potros del año, de modo que las carreras y las transacciones quedan muy próximas en el calendario. Los horarios de salida, el programa completo de carreras y la lista de participantes se publican a través del hipódromo.
 
 ## El hipódromo de Ellerslie por dentro
 
@@ -42,7 +42,7 @@ Quienes estudian a fondo el historial de los caballos se reúnen en el paddock. 
 
 Lo más sencillo es ir en tren. Estas son las estaciones que conviene conocer en la línea South City de Auckland:
 
-- **Estación de Greenlane**: a poca distancia a pie del lado de Green Lane East del hipódromo, es la parada que utiliza la mayoría del público.
+- **Estación de Greenlane**: es la parada que recomienda el hipódromo, a poca distancia a pie del lado de Green Lane East.
 - **Estación de Ellerslie**: en el pueblo de Ellerslie, algo más alejada a pie; a lo largo de Main Highway hay cafeterías y bares para después de la última carrera.
 - **Waitematā (antes Britomart)**: una estación del tramo circular de la línea South City en el centro de la ciudad.
 

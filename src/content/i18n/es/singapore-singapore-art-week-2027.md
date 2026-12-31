@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: singapore-singapore-art-week-2027
-srcHash: '06096244d2d0'
+srcHash: 'd492ebe46fdb'
 title: 'Singapore Art Week 2027: fechas, entradas y sede (Singapur)'
 description: Las fechas de la Singapore Art Week 2027 son del 21 al 31 de enero de 2027. Su programa reúne más de 100 exposiciones, instalaciones y ferias de arte, entre ellas ART SG, repartidas por el Distrito Cívico (Civic District), Bras Basah, Gillman Barracks y Marina Bay Sands.
-quickAnswer: Las fechas de la Singapore Art Week 2027 son del 21 al 31 de enero de 2027. Su programa reúne más de 100 exposiciones, instalaciones y ferias de arte, entre ellas ART SG, repartidas por el Distrito Cívico (Civic District), Bras Basah, Gillman Barracks y Marina Bay Sands. La organización corre a cargo del Consejo Nacional de las Artes (National Arts Council), que publica el programa y los enlaces de venta de entradas en artweek.sg. La mayoría de los visitantes organiza sus recorridos en torno a la línea Circle (Circle Line) del MRT, que llega a las cuatro zonas.
+quickAnswer: Las fechas de la Singapore Art Week 2027 son del 21 al 31 de enero de 2027. Su programa reúne más de 100 exposiciones, instalaciones y ferias de arte, entre ellas ART SG, repartidas por el Distrito Cívico (Civic District), Bras Basah, Gillman Barracks y Marina Bay Sands. La organización corre a cargo del Consejo Nacional de las Artes (National Arts Council), que publica el programa y los enlaces de venta de entradas en artweek.sg. La línea Circle (Circle Line) del MRT llega a tres de las cuatro zonas recomendadas. Para el Distrito Cívico, la estación es City Hall, en las líneas Norte-Sur y Este-Oeste.
 faq:
   - q: ¿Cuándo es la Singapore Art Week 2027?
-    a: Las fechas de la edición de 2027 son del 21 al 31 de enero de 2027. Se trata de la 15.ª edición del festival, organizado por el Consejo Nacional de las Artes (National Arts Council).
+    a: Las fechas de la edición de 2027 son del 21 al 31 de enero de 2027. Se trata de la 15.ª edición del festival, organizado por el Consejo Nacional de las Artes (National Arts Council). ART SG solo está abierta al público del 22 al 24 de enero.
   - q: ¿Dónde se desarrolla la Singapore Art Week?
     a: 'Las actividades se reparten por la ciudad en cuatro zonas principales: el Distrito Cívico (Civic District), en torno a la National Gallery Singapore; Bras Basah; Gillman Barracks, y Marina Bay Sands, sede de la feria ART SG.'
   - q: ¿Cómo se va de una sede a otra?
-    a: La línea Circle (Circle Line) del MRT comunica las cuatro zonas. La estación de Bras Basah da servicio al barrio de las escuelas de arte; la de Bayfront, a Marina Bay Sands, y la de Labrador Park, a Gillman Barracks. Al Distrito Cívico se llega por la estación de City Hall, en las líneas Norte-Sur y Este-Oeste. En los tornos se puede pagar con tarjeta bancaria sin contacto.
+    a: La línea Circle (Circle Line) del MRT comunica Bras Basah, Gillman Barracks y Marina Bay Sands. La estación de Bras Basah da servicio al barrio de las escuelas de arte; la de Bayfront, a Marina Bay Sands, y la de Labrador Park, a Gillman Barracks. Al Distrito Cívico se llega por la estación de City Hall, en las líneas Norte-Sur y Este-Oeste. En los tornos se puede pagar con tarjeta bancaria sin contacto.
   - q: ¿Hace falta entrada para todo?
     a: No. La entrada a la mayoría de las exposiciones en galerías y de las instalaciones públicas es libre. Las ferias de arte, entre ellas ART SG, y algunas exposiciones de museos son de pago. El programa y los enlaces de venta de entradas se publican en artweek.sg.
   - q: ¿Cuántos días conviene reservar?
@@ -76,7 +76,7 @@ El equipo habitual para la semana:
 - **Un paraguas plegable** para los trayectos cortos entre edificios
 - **Una botella de agua**, que se rellena en las fuentes de centros comerciales y museos
 
-Los fines de semana registran la mayor afluencia, sobre todo en las ferias, porque es cuando salen los coleccionistas locales y las familias. Quienes disponen de días flexibles suelen reservar la gran feria para un día laborable y dejar los fines de semana para las instalaciones al aire libre.
+Los fines de semana registran la mayor afluencia, sobre todo en las ferias, porque es cuando salen los coleccionistas locales y las familias. El viernes 22 de enero es el único día laborable de apertura al público de ART SG, con horario de 12:00 a 19:00. El horario de la feria es de 11:00 a 19:00 el sábado 23 de enero y de 11:00 a 18:00 el domingo 24 de enero.
 
 ## Dónde comer entre exposición y exposición
 

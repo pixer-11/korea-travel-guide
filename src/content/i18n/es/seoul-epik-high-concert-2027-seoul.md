@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seoul-epik-high-concert-2027-seoul
-srcHash: 'f316c427cb24'
+srcHash: 'c55001666573'
 title: 'Concierto de Epik High 2027 (Seúl): fechas, entradas y recinto (Seúl)'
 description: Las fechas del concierto de Epik High 2027 en Seúl son del 22 al 24 de enero de 2027, y el recinto es el KSPO DOME, situado en el Parque Olímpico (Olympic Park) del distrito de Songpa-gu.
 quickAnswer: Las fechas del concierto de Epik High 2027 en Seúl son del 22 al 24 de enero de 2027, y el recinto es el KSPO DOME, en el Parque Olímpico (Olympic Park) de Songpa-gu. Los horarios de inicio son las 8 de la noche del viernes 22, las 6 de la tarde del sábado 23 y las 4 de la tarde del domingo 24. Desde la estación del Parque Olímpico (Olympic Park Station), con servicio de las líneas 5 y 9, se llega al pabellón en un breve paseo.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Epik High 2027 en Seúl?
-    a: Las fechas son el 22, el 23 y el 24 de enero de 2027, y el recinto es el KSPO DOME, en el Parque Olímpico (Olympic Park) de Songpa-gu. Los conciertos empiezan a las 8 de la noche el viernes, a las 6 de la tarde el sábado y a las 4 de la tarde el domingo.
+    a: Las fechas son el 22, el 23 y el 24 de enero de 2027, y el recinto es el KSPO DOME, en el Parque Olímpico (Olympic Park) de Songpa-gu. Las horas de inicio son las 8 de la noche el viernes, las 6 de la tarde el sábado y las 4 de la tarde el domingo. Para asistir hay que tener al menos 12 años.
   - q: ¿Cuál es la estación de metro más cercana al KSPO DOME?
     a: La estación del Parque Olímpico (Olympic Park Station), en las líneas 5 y 9. La salida 3 desemboca junto al parque, y desde allí se llega a la cúpula en pocos minutos a pie. Para marcharse después del concierto, la estación de Mongchontoseong, en la línea 8, es una alternativa más tranquila.
   - q: ¿Qué concierto conviene a quienes salen de Seúl ese mismo día?
@@ -30,9 +30,9 @@ Cada día, el concierto empieza dos horas antes que la víspera. Ese escalonamie
 
 - **Viernes 22 de enero, 8 de la noche:** la sesión tardía, pensada para que los oficinistas de Gangnam y Jamsil lleguen al salir del trabajo.
 - **Sábado 23 de enero, 6 de la tarde:** la clásica velada de fin de semana. La cena viene después, no antes.
-- **Domingo 24 de enero, 4 de la tarde:** la sesión de tarde. Termina con tiempo suficiente para que el público de fuera de la ciudad tome el KTX de vuelta a casa.
+- **Domingo 24 de enero, 4 de la tarde:** la sesión de tarde. Por su horario de inicio más temprano, la sesión del domingo es la mejor opción para quienes esperan tomar el KTX de vuelta a casa.
 
-El horario del domingo resulta decisivo para quien tenga un vuelo esa misma noche desde Incheon o vaya a viajar a Busan. Es, además, el único concierto a cuya salida todavía queda algo de luz. En los otros dos, el público sale a un parque que lleva horas a oscuras.
+El horario del domingo resulta decisivo para quien tenga un vuelo esa misma noche desde Incheon o vaya a viajar a Busan. En los otros dos, el público sale a un parque que lleva horas a oscuras.
 
 ## Dentro de la cúpula
 
@@ -58,7 +58,7 @@ Al terminar el concierto, la estación del Parque Olímpico se llena por complet
 
 Los planos de asientos, los enlaces de venta y las normas de acceso de las tres fechas están en manos del organizador y de su socio coreano de venta de entradas. Los grandes conciertos en pabellones de Seúl suelen venderse a través de plataformas coreanas, y el público internacional recurre a menudo a sus versiones globales o en inglés.
 
-No es posible indicar aquí un precio fiable. En la página de venta figura el precio vigente de cada categoría de asiento. En los conciertos coreanos en pabellón es habitual que, al recoger la entrada, se compruebe que el nombre coincida con el documento de identidad del titular. Por ese motivo, los visitantes extranjeros suelen llevar el pasaporte a la taquilla.
+La edad mínima para los tres conciertos es de 12 años. En los conciertos coreanos en pabellón es habitual que, al recoger la entrada, se compruebe que el nombre coincida con el documento de identidad del titular. Por ese motivo, los visitantes extranjeros suelen llevar el pasaporte a la taquilla.
 
 ## El comportamiento del público en un pabellón de Seúl
 

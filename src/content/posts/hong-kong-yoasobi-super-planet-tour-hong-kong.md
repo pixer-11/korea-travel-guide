@@ -38,7 +38,7 @@ faq:
   - q: When and where are YOASOBI's Hong Kong shows?
     a: The dates are January 21 and 22, 2027, and the venue for both nights is AsiaWorld-Arena at AsiaWorld-Expo, next to Hong Kong International Airport on Lantau Island.
   - q: Where are tickets sold?
-    a: Tickets and the schedule are published on ticketflap.com, the official ticketing platform for the shows. The shows are promoted by Neon Lit, Clockenflap Presents and Sony Music Hong Kong. Prices are posted on the Ticketflap event page.
+    a: Tickets and the schedule are published on ticketflap.com, the official ticketing platform for the shows. The shows are promoted by Neon Lit, Clockenflap Presents and Sony Music Hong Kong. Every attendee's registered name must match their ID exactly.
   - q: How do I get to AsiaWorld-Arena?
     a: Take the MTR Airport Express to AsiaWorld-Expo station, the last stop on the line, one stop past Airport. The trip from Hong Kong station in Central takes about 30 minutes. The slower alternative is the Tung Chung line to Tung Chung, then a bus or taxi.
   - q: What songs do fans hope to hear?
@@ -47,6 +47,7 @@ faq:
     a: The Hong Kong SkyCity Marriott is a short walk from AsiaWorld-Expo, and there are more hotels by the airport terminals. Many fans stay in Kowloon or Central instead and take the Airport Express.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights at the edge of the runway
@@ -72,7 +73,9 @@ The setlist for these shows is not public, so treat that list as the hits people
 
 The dates are January 21 and 22, 2027, and the venue for both nights is AsiaWorld-Arena. The promoters are Neon Lit, Clockenflap Presents and Sony Music Hong Kong. Clockenflap Presents is the concert arm of the team behind Hong Kong's Clockenflap music festival.
 
-Tickets and the schedule are published on ticketflap.com, the official ticketing platform for these shows. Showtimes, seating plans and the entry rules for each night sit on the Ticketflap event page. That page is also where price tiers are posted.
+Tickets and the schedule are published on ticketflap.com, the official ticketing platform for these shows. Showtimes, seating plans and the entry rules for each night sit on the Ticketflap event page. Each attendee needs ID that matches the name registered on the ticket. Standing ticket holders must be at least 12 years old and at least 140 cm tall.
+
+The queue number on a standing ticket expires once standing admission begins, two hours before showtime.
 
 ## Getting out to Chek Lap Kok
 
@@ -86,7 +89,7 @@ The station exit opens almost straight into the expo complex. The arena is signp
 
 ## Moving with the crowd at AsiaWorld
 
-A sold-out arena empties into one station. Fans who want a seat on the first trains back usually leave during the encore's final chord. Others wait half an hour in the halls until the platform queue thins. MTR staff typically marshal the queue in lines along the concourse after major concerts.
+The arena crowd empties into one station. Fans who want a seat on the first trains back usually leave during the encore's final chord. Others wait half an hour in the halls until the platform queue thins. MTR staff typically marshal the queue in lines along the concourse after major concerts.
 
 An Octopus card works on both the Airport Express and the Tung Chung line, and that saves you queuing at ticket machines. Visitors flying in or out around the show dates often stay at the Hong Kong SkyCity Marriott, a short walk from the venue, or at the hotels by the airport terminals.
 
@@ -94,4 +97,4 @@ An Octopus card works on both the Airport Express and the Tung Chung line, and t
 
 Japanese concert customs travel with this crowd. Many fans head out hours before the show to join the merchandise queue, which at J-pop tours often forms long before doors. Tour T-shirts and towels sell fast, and the Hong Kong crowd mixes Cantonese, Japanese and English while they wait.
 
-Inside, singing along is expected, and "Idol" has call-and-response chants that much of the audience shouts in Japanese. Phone rules differ from tour to tour. Venue staff enforce whatever the Ticketflap page and the signs at the door set out. Food options inside the expo are limited, so many fans eat at the airport terminals one stop back before the show.
+Inside, singing along is expected, and "Idol" has call-and-response chants that much of the audience shouts in Japanese. Phone rules differ from tour to tour. Bags are limited to 38 × 30 × 20 cm. Re-entry takes the original ticket, a re-entry token and any security wristband issued at the door. Food options inside the expo are limited, so many fans eat at the airport terminals one stop back before the show.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-young-k-youngest-solo-tour
-srcHash: 'd686d5578686'
+srcHash: '3169abec0259'
 title: 'Young K y su gira en solitario YOUNGEST: fecha, entradas y recinto en Singapur'
 description: El 23 de enero de 2027 es la fecha de Singapur de YOUNGEST, la primera gira internacional en solitario del bajista de DAY6, con The Star Theatre, en Buona Vista, como escenario.
 quickAnswer: YOUNGEST es la primera gira internacional en solitario de Young K, bajista de DAY6, y su fecha en Singapur es el 23 de enero de 2027, en The Star Theatre, en el barrio de Buona Vista. Las entradas y el horario se publican en ticketmaster.sg. La estación de tren más cercana es Buona Vista MRT, en la línea Este-Oeste (East-West Line) y en la línea Circular (Circle Line).
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto YOUNGEST de Young K en Singapur?
     a: La fecha de Singapur es el 23 de enero de 2027, y el recinto es The Star Theatre, en The Star Performing Arts Centre, 1 Vista Exchange Green, en Buona Vista.
   - q: ¿Dónde se venden las entradas de Young K YOUNGEST en Singapur?
-    a: Las entradas se venden a través de Ticketmaster Singapur, en ticketmaster.sg. Allí figuran también los planos de asientos, las categorías de entrada y las condiciones de acceso.
+    a: Las entradas se venden a través de Ticketmaster Singapur, en ticketmaster.sg. Allí figuran también los planos de asientos, las categorías de entrada y las condiciones de acceso. Los menores de tres años no pueden entrar.
   - q: ¿Cuál es la estación de MRT más cercana a The Star Theatre?
     a: Buona Vista MRT, en la línea Este-Oeste (EW21) y en la línea Circular (CC22). Desde la salida C, una pasarela cubierta lleva hasta The Star Vista en unos cinco o siete minutos. Desde one-north MRT (CC23), tome la línea Circular una parada hasta Buona Vista.
   - q: ¿Qué capacidad tiene The Star Theatre y cómo son sus asientos?
@@ -65,7 +65,7 @@ Algunos hábitos hacen la velada más llevadera:
 
 - **Pago:** Singapur funciona casi sin efectivo. En el centro comercial se aceptan tarjetas y pagos sin contacto prácticamente en todas partes, y por lo general también en los puestos de productos oficiales.
 - **Bolsos:** mejor pequeños, porque los grandes ralentizan el control de seguridad en las puertas del teatro.
-- **Normas del recinto:** las condiciones publicadas en Ticketmaster fijan la política sobre fotografías, grabaciones y barras luminosas, y los recintos de Singapur las hacen cumplir.
+- **Normas del recinto:** en este concierto está prohibido hacer fotos, grabar vídeo o audio y retransmitir en directo.
 - **Colas:** en Singapur se forman de manera ordenada, y a quien se cuela se le ve y se le llama la atención.
 
 ## Dónde comer en The Star Vista

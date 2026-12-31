@@ -1,6 +1,6 @@
 ---
 title: 'Jolin Tsai PLEASURE World Tour Taipei: Dates, Tickets & Venue (Taipei)'
-description: The Jolin Tsai PLEASURE World Tour Taipei dates are January 22–31, 2027, with six shows and 2027 tickets for all of them at Taipei Dome in Xinyi District.
+description: The Jolin Tsai PLEASURE World Tour Taipei dates are January 22–24 and 29–31, 2027, with six shows at Taipei Dome in Xinyi District.
 country: Taiwan
 region: Taipei
 category: event
@@ -32,10 +32,10 @@ gallery:
 tags:
   - taipei
   - event
-quickAnswer: The Jolin Tsai PLEASURE World Tour Taipei dates are January 22–31, 2027, with six shows and 2027 tickets for all of them at Taipei Dome in Xinyi District. The closest stop is Sun Yat-sen Memorial Hall Station on the MRT Blue Line, and Exit 5 is a few minutes' walk from the stadium.
+quickAnswer: The Jolin Tsai PLEASURE World Tour Taipei dates are January 22–24 and 29–31, 2027, with six shows at Taipei Dome in Xinyi District. The closest stop is Sun Yat-sen Memorial Hall Station on the MRT Blue Line, and Exit 5 is a few minutes' walk from the stadium.
 faq:
   - q: What are the dates and venue for Jolin Tsai's PLEASURE tour in Taipei?
-    a: The Taipei dates are January 22–31, 2027, with six shows in total. The venue for all six is Taipei Dome in Xinyi District.
+    a: The Taipei dates are January 22–24 and 29–31, 2027, with six shows in total. Both Friday shows start at 7:30pm and the Saturday and Sunday shows at 6pm. The venue for all six is Taipei Dome in Xinyi District.
   - q: Which MRT station is closest to Taipei Dome?
     a: Sun Yat-sen Memorial Hall Station (BL17) on the Blue Line. Exit 5 is the closest, a few minutes' walk. Taipei City Hall Station (BL18) is one stop east and usually less crowded after a show.
   - q: How do people usually get home after the concert?
@@ -46,14 +46,14 @@ faq:
     a: Songshan Cultural and Creative Park is next door. The park around Sun Yat-sen Memorial Hall is a short walk south (the hall itself is closed for renovation), the food lanes around Zhongxiao Dunhua are close by, and Taipei 101 is about 20 minutes away on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Six nights in her home city
 
-Six shows make this a long Taipei run. The dates are January 22–31, 2027, and the venue for all six is Taipei Dome. That is double the number of nights Jolin Tsai played on her previous run at the same stadium.
+Six shows make this a long Taipei run. The dates are January 22–24 and 29–31, 2027, and the venue for all six is Taipei Dome. That is double the number of nights Jolin Tsai played on her previous run at the same stadium.
 
-The tour takes its name from *PLEASURE*, her studio album. Tsai has been one of Mandopop's biggest names for more than two decades. Her stadium shows are known for tight choreography, multiple costume changes and large-scale staging. Exact show times, seating tiers and ticket links sit with the tour promoter and its ticketing partner.
+The tour takes its name from *PLEASURE*, her studio album. Tsai has been one of Mandopop's biggest names for more than two decades. Her stadium shows are known for tight choreography, multiple costume changes and large-scale staging. Both Friday shows start at 7:30pm and the Saturday and Sunday shows at 6pm. Tickets are sold through Ticket Plus.
 
 ## Reaching Taipei Dome by MRT
 
@@ -68,7 +68,7 @@ The Dome is a fully roofed stadium on Zhongxiao East Road in Xinyi District, so 
 
 Most attendees pay for the MRT with an EasyCard or a contactless bank card. Fans usually top up their EasyCards earlier in the day, because the reload machines at BL17 back up after a show. Eating and drinking are banned inside the paid area of every Taipei MRT station, and that includes bubble tea.
 
-Big Taiwanese concerts now often use real-name ticketing. Ticket holders usually carry the ID that matches the name on their ticket. Merchandise lines at stadium shows like this tend to form hours before doors, so many fans come in the afternoon and do the merch run first.
+All six concerts use real-name ticketing, and the original identity document matching the registered details is checked at entry. Merchandise lines at stadium shows like this tend to form hours before doors, so many fans come in the afternoon and do the merch run first.
 
 Inside, expect a lot of singing along. Taiwanese crowds know the lyrics to Tsai's older hits and sing whole choruses. Light sticks and phone torches come out for the ballads.
 

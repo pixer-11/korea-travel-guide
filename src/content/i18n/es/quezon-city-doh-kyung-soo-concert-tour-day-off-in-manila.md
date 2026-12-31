@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: quezon-city-doh-kyung-soo-concert-tour-day-off-in-manila
-srcHash: '55ff07903a19'
+srcHash: '636705448101'
 title: 'DOH KYUNG SOO en Manila con su gira [DAY OFF]: fechas, entradas y recinto (Quezon City)'
 description: La fecha del concierto de DOH KYUNG SOO en Manila, dentro de su gira [DAY OFF], es el sábado 23 de enero de 2027, en el Smart Araneta Coliseum de Cubao (Quezon City).
 quickAnswer: La fecha del concierto de DOH KYUNG SOO en Manila, dentro de su gira [DAY OFF], es el sábado 23 de enero de 2027, en el Smart Araneta Coliseum de Cubao (Quezon City). El pabellón se encuentra dentro de Araneta City, a pocos minutos a pie de las estaciones Araneta Center-Cubao de las líneas MRT-3 y LRT-2. La mayoría de los fans utiliza ese enlace ferroviario para ir y volver un sábado por la noche.
 faq:
   - q: ¿Cuándo y dónde es el concierto [DAY OFF] de D.O. en Manila?
-    a: La fecha es el sábado 23 de enero de 2027, en el Smart Araneta Coliseum de Araneta City, en Cubao (Quezon City).
+    a: El concierto es el sábado 23 de enero de 2027 a las 18:00 en el Smart Araneta Coliseum de Araneta City, en Cubao (Quezon City).
   - q: ¿Cómo se llega en tren al Smart Araneta Coliseum?
     a: Hay que tomar la MRT-3 o la LRT-2 hasta la estación Araneta Center-Cubao. Desde ambas estaciones se llega a pie al Coliseum a través del Gateway Mall, sin sufrir el tráfico de EDSA.
   - q: ¿Dónde se pueden consultar los detalles de las entradas y el plano de asientos?
@@ -40,7 +40,7 @@ Lo esencial cabe en pocas líneas:
 
 - **Artista:** D.O. (Doh Kyung-soo), de EXO, en solitario
 - **Gira:** 2026–2027 Concert Tour [DAY OFF]
-- **Fecha:** sábado 23 de enero de 2027
+- **Fecha:** sábado 23 de enero de 2027 a las 18:00
 - **Recinto:** Smart Araneta Coliseum, Araneta City, Cubao, Quezon City
 
 Las categorías de entradas, el horario de apertura de puertas y el plano de asientos los publica el organizador en su web oficial y en sus páginas de venta.
@@ -65,7 +65,7 @@ Aquí la cultura fan se alimenta de generosidad y de mucho ruido. Los asistentes
 - **Cánticos.** El público filipino es ruidoso y se sabe los cánticos de memoria. Durante las baladas se hace el silencio, mientras que en las partes de pregunta y respuesta participa todo el graderío.
 - **Pagos.** Los patios de comidas de los centros comerciales y la mayoría de las tiendas aceptan tarjeta y GCash. Los pequeños vendedores callejeros de Cubao prefieren el efectivo.
 
-Las normas sobre bolsos y objetos prohibidos dependen de la política de seguridad del recinto. Las colas de acceso se forman en el anillo exterior del Coliseum, y los fans suelen agruparse por puerta según la sección de su asiento.
+Se prohíbe la entrada con bolsos grandes y mochilas de tamaño excesivo. Una vez fuera del Coliseum, no se puede volver a entrar. Las colas de acceso se forman en el anillo exterior del Coliseum, y los fans suelen agruparse por puerta según la sección de su asiento.
 
 ## Antes de que se apaguen las luces: dónde comer en Cubao
 

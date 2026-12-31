@@ -1,11 +1,6 @@
 ---
 title: 'La Pedrera - Casa Milà: Barcelona Travel Guide (4.6★)'
-description: >-
-  La Pedrera (Casa Milà) is Gaudí's undulating stone apartment building on
-  Passeig de Gràcia 92, open daily 9am–11pm. Go right at 9am or after 7pm to
-  walk the rippling roof terrace and attic without the crowd crush that builds
-  between 11am and 7pm on weekends. 4.6★ (116,868 reviews). What visitors say,
-  hours, and tips.
+description: La Pedrera (Casa Milà) is Gaudí's undulating stone apartment building on Passeig de Gràcia 92, open from 9am to 6:30pm in winter and to 8:30pm from late February to early November. Go at opening to see the roof terrace and attic before the weekend crowds. 4.6★ (116,868 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: hidden-gem
@@ -32,23 +27,14 @@ gallery:
 place:
   id: ChIJ1eGKmZOipBIRah43T2Kjn8Q
   name: La Pedrera - Casa Milà
-  address: 'Pg. de Gràcia, 92, Eixample, 08008 Barcelona, Spain'
+  address: Pg. de Gràcia, 92, Eixample, 08008 Barcelona, Spain
   rating: 4.6
   userRatingsTotal: 116868
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14168222595362004586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14168222595362004586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.3952155
   lng: 2.1619024
   phone: +34 932 14 25 76
-  openingHours:
-    - 'Monday: 9:00 AM – 11:00 PM'
-    - 'Tuesday: 9:00 AM – 11:00 PM'
-    - 'Wednesday: 9:00 AM – 11:00 PM'
-    - 'Thursday: 9:00 AM – 11:00 PM'
-    - 'Friday: 9:00 AM – 11:00 PM'
-    - 'Saturday: 9:00 AM – 11:00 PM'
-    - 'Sunday: 9:00 AM – 11:00 PM'
   busyness:
     updated: 2026-08-04T00:00:00.000Z
     weekdayQuiet:
@@ -74,43 +60,25 @@ place:
       - 17
       - 18
     venueId: ven_51386e6a4b32543334686152494270694f5a6d4b4765314a496843
+  hoursOmitted: Hours change with the season and night visits are separate, see the guide
 tags:
   - barcelona
   - hidden gem
-quickAnswer: >-
-  La Pedrera (Casa Milà) is Gaudí's undulating stone apartment building on
-  Passeig de Gràcia 92, open daily 9am–11pm. Go right at 9am or after 7pm to
-  walk the rippling roof terrace and attic without the crowd crush that builds
-  between 11am and 7pm on weekends. Budget about 1.5–2 hours, and book your
-  timed-entry ticket online before you go since this is one of Barcelona's
-  most-visited sights, not a hidden find.
+quickAnswer: La Pedrera (Casa Milà) is Gaudí's undulating stone apartment building on Passeig de Gràcia 92, open from 9am to 6:30pm in winter and to 8:30pm from late February to early November. Go at opening to see the roof terrace and attic before the weekend crowds. Budget about 1.5–2 hours, and book your timed-entry ticket online before you go since this is one of Barcelona's most-visited sights, not a hidden find.
 faq:
   - q: What are the opening hours for La Pedrera?
-    a: >-
-      It's open every day of the week, 9:00 AM to 11:00 PM, with no weekly
-      closing day — one of the more flexible schedules among Barcelona's major
-      sights.
+    a: From early November to late February, daytime hours are 9am to 6:30pm, with separate night sessions from 7pm to 11pm. From late February to early November, daytime hours are 9am to 8:30pm, with night sessions from 8:40pm to 10:20pm. La Pedrera is closed from 11 to 17 January 2027 inclusive.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot-traffic data shows the calmest windows are right at opening (9am) and
-      in the evening; the busiest stretch, especially on weekends, is 11am to
-      7pm, so booking an early or late slot pays off.
+    a: The calmest times are right at opening and in the evening when night visits are available. The busiest stretch, especially on weekends, is 11am to 7pm, so booking an early slot pays off.
   - q: How do I get to La Pedrera by metro?
-    a: >-
-      Take Line 3 or 5 to Diagonal station, about a two-minute walk, or Lines
-      2/3/4 to Passeig de Gràcia station, a short walk down the same avenue.
+    a: Take Line 3 or 5 to Diagonal station, about a two-minute walk, or Lines 2/3/4 to Passeig de Gràcia station, a short walk down the same avenue.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 1.5 to 2 hours to see the attic exhibition, the restored apartment,
-      and the roof terrace without rushing.
+    a: Budget 1.5 to 2 hours to see the attic exhibition, the restored apartment, and the roof terrace without rushing.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes, this is one of the most-visited buildings in Barcelona, and online
-      timed-entry tickets let you skip the walk-up queue that forms during peak
-      midday hours.
+    a: Yes, this is one of the most-visited buildings in Barcelona, and online timed-entry tickets let you skip the walk-up queue that forms during peak midday hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -130,15 +98,15 @@ The building sits directly on Passeig de Gràcia, in the Eixample district, a fe
 
 ## When to go
 
-La Pedrera has no weekly closing day, which gives you more flexibility than most Barcelona sights. The typical foot-traffic pattern is consistent: things are calm right at opening and again in the evening, while the crush sets in from 11am to 7pm on weekends, exactly the window to avoid if you can. An early slot also gives you softer morning light on the roof terrace, and an evening visit (the building stays open into the night) means you get the chimneys and towers lit against a darkening sky, a completely different mood from the midday version.
+La Pedrera has no weekly closing day, which gives you more flexibility than most Barcelona sights. It is closed from 11 to 17 January 2027 inclusive. The typical foot-traffic pattern is consistent: things are calm right at opening and again in the evening, while the crush sets in from 11am to 7pm on weekends, exactly the window to avoid if you can. An early slot also gives you softer morning light on the roof terrace, and the separate guided Night Experience ends with a rooftop audiovisual show, a completely different mood from the midday version.
 
 ## How to visit like a local
 
-This is one of the most visited buildings in Spain, so don't expect a quiet, undiscovered corner. The smart move is timing, not secrecy. Book a timed-entry ticket online in advance rather than queuing at the door; walk-up lines routinely stretch long during the 11am–7pm peak, especially on weekends. If your schedule allows it, aim for the first entry slot after 9am or a late-afternoon/evening slot, when the crowd data shows the building noticeably quieter than midday.
+This is one of the most visited buildings in Spain, so don't expect a quiet, undiscovered corner. The smart move is timing, not secrecy. Book a timed-entry ticket online in advance rather than queuing at the door; walk-up lines routinely stretch long during the 11am–7pm peak, especially on weekends. If your schedule allows it, aim for the first entry slot at 9am or a separate evening visit for a quieter experience.
 
-Bring the audio guide or app commentary rather than rushing through, the engineering details in the attic reward a slow read of the small placards, and most visitors blow past them heading straight for the roof. Wear shoes with grip: the roof terrace floor is uneven stone and can be slick after rain. Payment is standard card/contactless at the ticket counters, though buying online avoids that altogether.
+Use the audio guide or app commentary and take your time. The engineering details in the attic reward a slow read of the small placards, which most visitors walk straight past on their way to the roof. Wear shoes with grip: the roof terrace floor is uneven stone and can be slick after rain. Payment is standard card/contactless at the ticket counters, though buying online avoids that altogether.
 
-The mistake most first-timers make is treating this as a five-minute photo stop on the way to Casa Batlló two blocks away, give it the full 90 minutes to two hours it needs, and try to visit the two Gaudí buildings on separate outings rather than back-to-back, since both reward unhurried attention.
+The mistake most first-timers make is treating this as a five-minute photo stop on the way to Casa Batlló two blocks away. Give it the full 90 minutes to two hours it needs, and try to visit the two Gaudí buildings on separate outings, since both reward unhurried attention.
 
 ## Nearby to combine
 

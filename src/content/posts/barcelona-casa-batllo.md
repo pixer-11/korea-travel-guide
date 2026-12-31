@@ -75,21 +75,21 @@ place:
 tags:
   - barcelona
   - top attraction
-quickAnswer: Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–9:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. Book a timed-entry ticket online in advance. This is one of the most-visited landmarks in the city, and same-day queues at the door are common. Give yourself 1–1.5 hours inside, more if you linger on the rooftop.
+quickAnswer: Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–9:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. Book a timed-entry ticket online in advance. General admission runs from 9am to 6:15pm, with separate tickets for early morning and winter evening visits. This is one of the most-visited landmarks in the city, and same-day queues at the door are common. Give yourself 1–1.5 hours inside, more if you linger on the rooftop with a Silver, Gold or Platinum ticket.
 faq:
   - q: How long does a visit to Casa Batlló take?
-    a: Plan on 1 to 1.5 hours for the self-guided route through the Noble Floor, lightwell, attic, and rooftop, longer if you want to linger for photos on the roof terrace.
+    a: Plan on 1 to 1.5 hours for the self-guided route through the Noble Floor, lightwell and attic, longer if you want to linger for photos on the roof terrace. Rooftop access is included with Silver, Gold and Platinum general tickets, but not Blue.
   - q: What's the quietest time to visit?
-    a: Coming between 9am and 10am, soon after the 8:30am opening, tends to be calmest on any day. Weekends between 12pm and 8pm are the busiest window and worth avoiding if you can.
+    a: Coming between 9am and 10am, just as general admission starts, tends to be calmest on any day. Weekends between 12pm and 8pm are the busiest window and worth avoiding if you can.
   - q: How do I get to Casa Batlló by public transport?
     a: Take metro lines L2, L3, or L4 to Passeig de Gràcia station, which is a couple of minutes' walk from the entrance at Passeig de Gràcia, 43, in the Eixample district.
   - q: Should I book tickets in advance?
-    a: Yes. It's one of Barcelona's most-visited landmarks, so booking a timed-entry slot online ahead of time is strongly recommended to avoid long queues at the door.
+    a: Yes. It's one of Barcelona's most-visited landmarks, so booking a timed-entry slot online ahead of time is strongly recommended to avoid long queues at the door. The 8:30am and 8:45am Be the First visits can only be booked online.
   - q: What else is nearby worth visiting?
     a: Gaudí's Casa Milà (La Pedrera) is about a seven-minute walk up the same boulevard, making it easy to combine both Modernisme landmarks in one outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -105,18 +105,18 @@ Casa Batlló sits directly on Passeig de Gràcia, at number 43, in the Eixample 
 
 The self-guided tour (audio guide included) moves you up through the main living floor, the Noble Floor, with its mushroom-shaped fireplace nook and undulating plaster ceiling swirled like water going down a drain, then past the internal lightwell with its gradient of blue tiles, and up to the loft, all parabolic brick arches meant to evoke a whale's ribcage.
 
-The finale is the rooftop, where the chimneys wear mosaic helmets and the dragon-spine ridge tiles glint against the sky. In recent years the visit has leaned into augmented-reality panels and projections that animate Gaudí's nature-inspired motifs, so you're not just reading placards. You're watching the ceiling seem to ripple. Budget an hour to ninety minutes; rooftop photographers and slow walkers make it easy to linger longer.
+With a Silver, Gold or Platinum general ticket, the finale is the rooftop, where the chimneys wear mosaic helmets and the dragon-spine ridge tiles glint against the sky. The Blue ticket excludes the rooftop. In recent years the visit has leaned into projections that animate Gaudí's nature-inspired motifs, so you're not just reading placards. Augmented reality is included with Gold and Platinum tickets and for children aged 12 and under. You're watching the ceiling seem to ripple. Budget an hour to ninety minutes; rooftop photographers and slow walkers make it easy to linger longer.
 
 ## When to go
 
-The building is open daily, so there's no early-closing day to plan around here. Crowd patterns are consistent and predictable: both weekdays and weekends are calmest right at opening and in the evening, while the stretch from noon to 8pm on weekends is when the entrance hall and the Noble Floor get genuinely congested.
+The building is open daily, with general admission from 9am to the last slot at 6:15pm. Through 15 March 2027, the separate A Winter Night visit has entry slots from 6:30pm to 8:15pm. Crowd patterns are consistent and predictable: both weekdays and weekends are calmest right at opening and in the evening, while the stretch from noon to 8pm on weekends is when the entrance hall and the Noble Floor get genuinely congested.
 
-If you can manage a weekday morning near opening time, or come back after dinner when the façade is lit and the crowds thin, you'll get a noticeably different, quieter experience of the same rooms.
+If you can manage a weekday morning near opening time, or book a winter evening visit before the last entry at 8:15pm, you'll get a noticeably different, quieter experience of the same rooms.
 
 ## How to visit like a local
 
-Buy a timed-entry ticket online well ahead. This isn't a spontaneous walk-up attraction anymore, and with well over 200,000 reviews logged, it's firmly on every tour itinerary in the city, not an under-the-radar stop. Choose your slot for opening time or evening rather than the midday-to-8pm weekend window, when tour groups stack up in the entrance hall. Almost everyone pays by card or via the pre-purchased mobile ticket; there's little reason to carry cash for entry.
+Buy a timed-entry ticket online well ahead. Casa Batlló is a popular stop on city tours, so don't count on getting a ticket at the door. Choose a 9am general admission slot to avoid the midday-to-8pm weekend window, when tour groups stack up in the entrance hall. For entry at 8:30am or 8:45am, book the Be the First visit online. Almost everyone pays by card or via the pre-purchased mobile ticket; there's little reason to carry cash for entry.
 
-Skip the street vendors and "skip the line" touts hovering near the door, buy directly through the official channel. Once inside, resist the urge to rush to the rooftop first: the building is designed as a sequence, and the transition from the warm wood-and-stone Noble Floor to the cool blue lightwell to the bone-white attic arches is meant to be felt in order.
+Skip the street vendors and "skip the line" touts hovering near the door and buy directly through the official channel. If your ticket includes the rooftop, resist the urge to rush there first. The building is designed as a sequence, and the transition from the warm wood-and-stone Noble Floor to the cool blue lightwell to the bone-white attic arches is meant to be felt in order.
 
-And look up constantly, door handles, banister curves, and window latches are all sculpted to fit the human hand, a detail most visitors, eyes fixed on the ceiling, walk straight past.
+Remember to look down too. Door handles, banister curves and window latches are all sculpted to fit the human hand, a detail most visitors with their eyes fixed on the ceiling walk straight past.

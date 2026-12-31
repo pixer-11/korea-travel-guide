@@ -1,9 +1,6 @@
 ---
 title: 'Egyptian Bazaar: Istanbul Travel Guide (4.5★)'
-description: >-
-  The Egyptian Bazaar (Mısır Çarşışı) in Eminönü is a 17th-century covered spice
-  market with well over 190,000 reviews and a 4.5-star rating. It's genuinely
-  popular, not a secret, so go early.
+description: The Egyptian Bazaar (Mısır Çarşısı) in Eminönü is a 17th-century covered spice market with well over 190,000 reviews and a 4.5-star rating. It's genuinely popular, not a secret, so go early.
 country: Turkey
 region: Istanbul
 category: hidden-gem
@@ -67,13 +64,7 @@ place:
 tags:
   - istanbul
   - local market
-quickAnswer: >-
-  The Egyptian Bazaar (Mısır Çarşışı) in Eminönü is a 17th-century covered spice
-  market with well over 190,000 reviews and a 4.5-star rating. It's genuinely
-  popular, not a secret, so go early. The calmest window is 8–11am on weekdays
-  or 8am–12pm on weekends; avoid the 1–7pm weekend crush. Budget 45–75 minutes,
-  pay in cash lira for the best haggling leverage, and pair it with a walk to
-  the nearby New Mosque or Grand Bazaar.
+quickAnswer: The Egyptian Bazaar (Mısır Çarşısı) in Eminönü is a 17th-century covered spice market with well over 190,000 reviews and a 4.5-star rating. It's genuinely popular, not a secret, so go early. The calmest window is 8–11am on weekdays or 8am–12pm on weekends; avoid the 1–7pm weekend crush. Budget 45–75 minutes, pay in cash lira for the best haggling leverage, and pair it with a walk to the nearby New Mosque or Grand Bazaar.
 faq:
   - q: How do I get to the Egyptian Bazaar?
     a: >-
@@ -100,7 +91,7 @@ faq:
       Bazaar leans toward jewelry, textiles, and antiques.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 

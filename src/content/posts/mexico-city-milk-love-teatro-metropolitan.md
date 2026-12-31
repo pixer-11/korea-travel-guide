@@ -45,7 +45,7 @@ draft: false
 eventOrganizer:
   name: OCESA
   url: https://www.ocesa.com.mx/todos-los-eventos/milklove-boletos-ae1713042
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## A Wednesday in the Centro
@@ -80,7 +80,7 @@ Several Metro and Metrobús stops serve the Alameda area. The venue's site shows
 
 ## How a Metropólitan night usually goes
 
-Fans usually turn up well before doors. They buy merch and take photos under the marquee.
+Fans usually turn up well before doors. They buy merch and take photos under the marquee. Bags and backpacks are limited to 30 × 30 cm, and umbrellas, placards, signs and banners are not allowed in.
 
 - **Eat beforehand in the Centro.** Bar La Ópera on Avenida 5 de Mayo and Café de Tacuba on Calle Tacuba are long-standing old-city addresses a short walk away.
 - **Street stalls line the pavement.** Vendors outside Mexico City shows sell tacos, esquites and unofficial fan merchandise. The official merch table is usually inside.

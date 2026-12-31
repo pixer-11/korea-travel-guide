@@ -37,10 +37,10 @@ faq:
   - q: Where are the draws and order of play published?
     a: The ATP Challenger Tour publishes the calendar, draws and live scores at atptour.com. At Challenger events the daily order of play normally goes up the evening before.
   - q: What is there to do nearby?
-    a: Dog Beach and Newport Avenue in Ocean Beach are close by, along with the Ocean Beach Pier. The bluffs of Sunset Cliffs Natural Park are to the south, and Liberty Station's restaurants are a short drive east.
+    a: Dog Beach and Newport Avenue in Ocean Beach are close by, but Ocean Beach Pier is closed to the public pending replacement. The bluffs of Sunset Cliffs Natural Park are to the south, and Liberty Station's restaurants are a short drive east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 ## The week on the calendar
@@ -73,6 +73,6 @@ Tickets and admission are handled by the tournament, and the ATP Challenger Tour
 
 ## Around Ocean Beach after play
 
-Ocean Beach starts where the tennis ends. Newport Avenue is OB's main street, with taco counters, bars and antique shops. It leads down to the Ocean Beach Pier, one of the longest concrete piers on the West Coast.
+Ocean Beach starts where the tennis ends. Newport Avenue is OB's main street, with taco counters, bars and antique shops. It leads down to Ocean Beach Pier, one of the longest concrete piers on the West Coast. The pier is closed to the public pending replacement.
 
 To the south, the sandstone bluffs of Sunset Cliffs Natural Park face due west, and late-afternoon crowds gather there in winter. Liberty Station is a former Naval Training Center turned into restaurants and a food hall. It is a short drive east toward the bay, and it is where many visitors eat dinner on tournament evenings.

@@ -27,14 +27,14 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: Singapore Art Week 2027 runs from January 21 to 31, 2027, with more than 100 exhibitions, installations and art fairs, ART SG among them, spread across the Civic District, Bras Basah, Gillman Barracks and Marina Bay Sands. The National Arts Council organises it and publishes the programme and ticket links at artweek.sg. Most visitors plan around the MRT Circle Line, which reaches all four areas.
+quickAnswer: Singapore Art Week 2027 runs from January 21 to 31, 2027, with more than 100 exhibitions, installations and art fairs, ART SG among them, spread across the Civic District, Bras Basah, Gillman Barracks and Marina Bay Sands. The National Arts Council organises it and publishes the programme and ticket links at artweek.sg. The MRT Circle Line serves three of the four recommended stops, with City Hall on the North-South and East-West lines for the Civic District.
 faq:
   - q: When is Singapore Art Week 2027?
-    a: It runs from January 21 to 31, 2027. This is the 15th edition of the festival, organised by the National Arts Council.
+    a: It runs from January 21 to 31, 2027. This is the 15th edition of the festival, organised by the National Arts Council. ART SG opens to the public from January 22 to 24 only.
   - q: Where does Singapore Art Week take place?
     a: 'Events are spread across the city in four main clusters: the Civic District (around National Gallery Singapore), Bras Basah, Gillman Barracks and Marina Bay Sands, where the ART SG fair is held.'
   - q: How do I get between the venues?
-    a: The MRT Circle Line links all four areas. Use Bras Basah station for the art-school quarter, Bayfront for Marina Bay Sands and Labrador Park for Gillman Barracks. City Hall station on the North-South and East-West lines serves the Civic District. Contactless bank cards work at the gates.
+    a: The MRT Circle Line links Bras Basah, Gillman Barracks and Marina Bay Sands. Use Bras Basah station for the art-school quarter, Bayfront for Marina Bay Sands and Labrador Park for Gillman Barracks. City Hall station on the North-South and East-West lines serves the Civic District. Contactless bank cards work at the gates.
   - q: Do I need tickets for everything?
     a: No. Most gallery exhibitions and public installations are open to walk into. The art fairs, including ART SG, and some museum exhibitions are ticketed. The programme and ticket links are published at artweek.sg.
   - q: How many days should I set aside?
@@ -42,7 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 Singapore Art Week has no front gate. It runs on a museum lawn, a gallery block on a former barracks hill and an expo hall under a hotel. For eleven days the city's visual arts calendar becomes one long programme. The 15th edition runs from **January 21 to 31, 2027**. It brings together more than 100 exhibitions, installations and art fairs, with Southeast Asian art at the centre.
@@ -101,7 +101,7 @@ The usual art-week kit:
 - **A compact umbrella** for the dash between buildings
 - **A water bottle**, refilled from the fountains in malls and museums
 
-Weekends draw the heaviest footfall, especially at the fairs, because local collectors and families come out then. Visitors with flexible days often save the big fair for a weekday and leave weekends for outdoor installations.
+Weekends draw the heaviest footfall, especially at the fairs, because local collectors and families come out then. Friday, January 22 is the only public weekday at ART SG, with doors open from noon to 7pm. The fair also opens from 11am to 7pm on Saturday, January 23 and from 11am to 6pm on Sunday, January 24.
 
 ## Eating between shows
 
@@ -112,7 +112,7 @@ Each cluster has its own food anchor, so there's no need to plan meals across to
 - **Marina Bay Sands:** the food court and restaurants inside The Shoppes, steps from the fair halls
 - **Gillman Barracks:** the cafés and restaurants on site, or a short ride to Tiong Bahru for its old market and hawker centre
 
-Hawker stalls usually take cash and an increasing number of local QR payments. A foreign card works better in malls and restaurants. Tipping isn't customary in Singapore, and many restaurants already add a service charge.
+Hawker stalls usually take cash, and an increasing number accept local QR payments. A foreign card works better in malls and restaurants. Tipping isn't customary in Singapore, and many restaurants already add a service charge.
 
 ## Making the eleven days fit a short trip
 

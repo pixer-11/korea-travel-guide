@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: istanbul-international-istanbul-furniture-fair-iiff
-srcHash: 'e8b20ae5cffa'
+srcHash: '5e16665939b1'
 title: 'Feria Internacional del Mueble de Estambul (IIFF): fechas, entradas y recintos (Estambul)'
 description: 'Las fechas de la Feria Internacional del Mueble de Estambul (IIFF) 2027 son del 19 al 23 de enero de 2027. La feria se reparte entre dos recintos de Estambul: el Centro de Ferias y Congresos Tüyap, en Büyükçekmece, y el Centro de Exposiciones de Estambul (İFM), en Yeşilköy.'
-quickAnswer: 'Las fechas de la Feria Internacional del Mueble de Estambul (IIFF) 2027 son del 19 al 23 de enero de 2027. La feria ocupa dos recintos de la ciudad: el Centro de Ferias y Congresos Tüyap (Tüyap Fair and Congress Center), en Büyükçekmece, y el Centro de Exposiciones de Estambul (Istanbul Expo Center, İFM), en Yeşilköy. En la web oficial de la IIFF, la entidad organizadora, TOBB, publica la información sobre entradas y acreditación de visitantes. La mayoría de los profesionales le dedican como mínimo dos días, uno para cada recinto.'
+quickAnswer: 'Las fechas de la Feria Internacional del Mueble de Estambul (IIFF) 2027 son del 19 al 23 de enero de 2027. La feria ocupa dos recintos de la ciudad: el Centro de Ferias y Congresos Tüyap (Tüyap Fair and Congress Center), en Büyükçekmece, y el Centro de Exposiciones de Estambul (Istanbul Expo Center, İFM), en Yeşilköy. Los visitantes rellenan el formulario de inscripción en la web oficial de la IIFF y reciben su entrada por correo electrónico. La mayoría de los profesionales le dedican como mínimo dos días, uno para cada recinto.'
 faq:
   - q: ¿Cuándo y dónde es la IIFF 2027?
-    a: Las fechas son del 19 al 23 de enero de 2027. La feria se reparte entre el Centro de Ferias y Congresos Tüyap, en Büyükçekmece, y el Centro de Exposiciones de Estambul (İFM), en Yeşilköy. Ambos recintos abren durante los cinco días.
+    a: Las fechas son del 19 al 23 de enero de 2027. La feria se reparte entre el Centro de Ferias y Congresos Tüyap, en Büyükçekmece, y el Centro de Exposiciones de Estambul (İFM), en Yeşilköy. Ambos recintos están abiertos los cinco días. El horario de visita es de 10:00 a 19:00 del 19 al 22 de enero y de 10:00 a 18:00 el sábado 23 de enero.
   - q: ¿Cómo se llega al Centro de Exposiciones de Estambul (İFM)?
     a: Con la línea M1A del metro hasta la estación DTM-İstanbul Fuar Merkezi, que da servicio a los pabellones situados junto al antiguo aeropuerto Atatürk, en Yeşilköy.
   - q: ¿Cómo se llega al Centro de Ferias y Congresos Tüyap?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos recintos para una sola feria
 
-Una misma feria del mueble ocupa dos complejos expositivos. La edición de 2027 dura cinco días, del 19 al 23 de enero de 2027, y durante todo ese tiempo permanecen abiertos tanto el Centro de Ferias y Congresos Tüyap (Tüyap Fair and Congress Center) como el Centro de Exposiciones de Estambul (Istanbul Expo Center, İFM). Figura como organizadora la Unión de Cámaras y Bolsas de Comercio de Turquía (TOBB).
+Una misma feria del mueble ocupa dos complejos expositivos. La edición de 2027 dura cinco días, del 19 al 23 de enero de 2027, y durante todo ese tiempo permanecen abiertos tanto el Centro de Ferias y Congresos Tüyap (Tüyap Fair and Congress Center) como el Centro de Exposiciones de Estambul (Istanbul Expo Center, İFM). La organización corre a cargo de Tüyap Fairs and Exhibition Organization y MOS Fair, con el apoyo de la Federación de Asociaciones del Mueble (MOSFED). El horario de ambos recintos es de 10:00 a 19:00 del 19 al 22 de enero y de 10:00 a 18:00 el 23 de enero.
 
 Turquía se cuenta entre los grandes fabricantes de muebles de la región comprendida entre Europa y Oriente Medio. La IIFF es el gran escaparate del sector, donde se exponen sofás, dormitorios completos, mobiliario de oficina y cocinas, además de los tejidos, herrajes y maquinaria que hay detrás de ellos. En sus largos pasillos predominan los ambientes completos más que las piezas sueltas. Al frente de la mayoría de los estands hay fabricantes en busca de pedidos para la exportación.
 
@@ -48,6 +48,6 @@ Los profesionales suelen alojarse cerca de los recintos y no en el centro. Los h
 
 ## Entradas y acreditación
 
-En la web oficial de la IIFF, TOBB publica las fechas, la información sobre los recintos y los datos relativos a entradas y acreditación de visitantes. Allí figuran también las condiciones de acceso para profesionales y para el público general. La IIFF es ante todo un encuentro entre empresas, y quienes recorren sus pasillos son en su mayoría minoristas, importadores, arquitectos e interioristas.
+Los visitantes rellenan el formulario de inscripción en la web oficial de la IIFF y reciben su entrada por correo electrónico. Allí figuran también las condiciones de acceso para profesionales y para el público general. La IIFF es ante todo un encuentro entre empresas, y quienes recorren sus pasillos son en su mayoría minoristas, importadores, arquitectos e interioristas.
 
 Los planos de los pabellones y los listados de expositores tienen aquí más peso que en la mayoría de las ferias. Quienes buscan a un fabricante concreto suelen consultar en cuál de los dos recintos se encuentra antes de cruzar la ciudad.

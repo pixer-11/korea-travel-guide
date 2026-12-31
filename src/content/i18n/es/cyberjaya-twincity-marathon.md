@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cyberjaya-twincity-marathon
-srcHash: 78e0e49eb967
+srcHash: 'de1c0c9c2997'
 title: 'Maratón Twincity: fechas, inscripciones y sede (Cyberjaya)'
 description: Las fechas del Maratón Twincity 2027 son el 23 y el 24 de enero, en Putrajaya, junto a Cyberjaya. El maratón sale a las 2:30 de la madrugada del domingo 24.
-quickAnswer: 'Las fechas del Maratón Twincity 2027 son el sábado 23 y el domingo 24 de enero, en Putrajaya, la ciudad vecina de Cyberjaya. Las pruebas del domingo salen de Dataran Putrajaya: a las 2:30 el maratón, a las 3:45 el medio maratón, a las 6:45 los 12km y a las 7:00 los 5km. Los 10km y una carrera infantil de 3km son el sábado por la mañana. El 24 de diciembre de 2026, la web oficial de la carrera mostraba todas las categorías como agotadas.'
+quickAnswer: 'Las fechas del Maratón Twincity 2027 son el sábado 23 y el domingo 24 de enero, en Putrajaya, la ciudad vecina de Cyberjaya. Las pruebas del domingo salen de Dataran Putrajaya: a las 2:30 el maratón, a las 3:45 el medio maratón, a las 6:45 los 12km y a las 7:00 los 5km. El sábado, la salida de los 3km infantiles (Kids Dash) es a las 7:00 y la de los 10km (Friendship Run), a las 7:45. Los participantes del sábado deben recoger la bolsa del corredor el viernes 22 de enero.'
 faq:
   - q: ¿Cuándo es el Maratón Twincity 2027?
     a: Las fechas son el sábado 23 y el domingo 24 de enero de 2027. El maratón, el medio maratón, los 12km y los 5km son el domingo; los 10km (Friendship Run) y los 3km infantiles (Kids Dash), el sábado.
   - q: ¿A qué hora salen las carreras?
     a: El domingo, el maratón sale a las 2:30, el medio maratón a las 3:45, los 12km a las 6:45 y los 5km a las 7:00. El sábado, los 3km infantiles salen a las 7:00 y los 10km a las 7:45.
   - q: ¿De dónde salen?
-    a: Las pruebas del domingo salen de Dataran Putrajaya. Las dos del sábado son en el Centro Internacional de Convenciones de Putrajaya (PICC), donde también se entrega la bolsa del corredor.
+    a: Las pruebas del domingo salen de Dataran Putrajaya. Las dos del sábado son en el Centro Internacional de Convenciones de Putrajaya (PICC), donde también se entrega la bolsa del corredor. Para los participantes del sábado, la recogida es el viernes 22 de enero, de 11:00 a 20:00.
   - q: ¿Cómo se llega antes del amanecer?
     a: El maratón y el medio maratón salen antes de los primeros trenes, así que la mayoría de los corredores va en coche, usa Grab o duerme en un hotel de Putrajaya o Cyberjaya. El KLIA Transit (estación Putrajaya & Cyberjaya) y la línea Putrajaya del MRT son cómodos para llegar el día anterior.
   - q: ¿Qué tiempo hace en una carrera de enero en esta zona?
@@ -39,12 +39,12 @@ Las fechas de 2027 son el sábado 23 y el domingo 24 de enero. Las distancias m�
 
 **Sábado 23 de enero, en el Centro Internacional de Convenciones de Putrajaya (PICC)**
 
-- **3km infantiles (Kids Dash):** 7:00
+- **3km infantiles (Kids Dash):** 7:00, para niños de hasta 15 años
 - **10km (Friendship Run):** 7:45, límite de 2 horas
 
-La bolsa del corredor se entrega en el pabellón A (Hall A) del PICC. El último día de recogida es el sábado 23 de enero, de 10:00 a 18:00.
+La recogida de la bolsa del corredor es en el pabellón A (Hall A) del PICC el viernes 22 de enero, de 11:00 a 20:00, y el sábado 23 de enero, de 10:00 a 18:00. Como la salida de la Kids Dash y la Friendship Run es anterior al inicio del horario de recogida del sábado, los participantes de ambas pruebas deben recoger la bolsa el viernes. Para recogerla hay que presentar el justificante de confirmación impreso o digital y el MyKad, un documento nacional de identidad o el pasaporte. Quien recoja la bolsa de otra persona necesita además una autorización firmada.
 
-El 24 de diciembre de 2026, la web oficial de la carrera (twincitymarathon.com) mostraba todas las categorías como agotadas. En la página del organizador, Ten Senses, las plazas seguían figurando como sujetas a disponibilidad.
+La única vía autorizada para ceder dorsales era la plataforma oficial de intercambio, y el plazo terminó el 4 de diciembre de 2026. No se reconocen las cesiones entre particulares.
 
 ## Cómo llegar a la salida antes del amanecer
 
@@ -54,7 +54,7 @@ Para el resto del fin de semana, el tren funciona bien. El KLIA Transit para en 
 
 Cuando entra en meta el grueso de los corredores, conseguir un coche cerca de la llegada se complica. Suele ser más rápido alejarse un poco a pie de las calles cortadas y pedirlo allí.
 
-## Qué cambia con una salida a las 2:30
+## Qué cambia con una salida antes del amanecer
 
 Más que el recorrido, lo que marca el ritmo es la noche tropical. En enero, las noches del valle del Klang siguen siendo cálidas y húmedas, y en esta época del año un chaparrón pasajero es lo normal. Salir de noche libra a los corredores del sol, pero no del calor.
 

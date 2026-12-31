@@ -25,12 +25,12 @@ gallery: []
 tags:
   - makati
   - event
-quickAnswer: The Ayala tACbo Run - Manila Half Marathon takes place in Makati on Sunday, January 17, 2027, centred on Ayala Triangle Gardens in the Central Business District. It offers 5K, 10K and 21K (half marathon) distances, and the organiser, RUNRIO, publishes registration and race details on its official site. Runners usually come in on the MRT-3 to Ayala Station or by Grab, because Makati's main avenues are given over to the course on race morning.
+quickAnswer: The Ayala tACbo Run - Manila Half Marathon takes place in Makati on Sunday, January 17, 2027, centred on Ayala Triangle Gardens in the Central Business District. It offers 1K, 3K, 5K, 10K and 21K (half marathon) distances, plus a separate 1K Dog Run, and the organiser, RUNRIO, publishes registration and race details on its official site. Runners usually come in on the MRT-3 to Ayala Station or by Grab, because Makati's main avenues are given over to the course on race morning.
 faq:
   - q: When and where is the Ayala tACbo Run - Manila Half Marathon?
-    a: It takes place on Sunday, January 17, 2027, at Ayala Triangle Gardens in Makati's Central Business District. The course uses the surrounding avenues, including Ayala Avenue.
+    a: The event begins at 3am on Sunday, January 17, 2027, at Ayala Triangle Gardens in Makati's Central Business District. The course uses the surrounding avenues, including Ayala Avenue.
   - q: What distances are offered?
-    a: 'There are three: 5K, 10K and 21K, the half marathon. RUNRIO, the organiser, publishes the categories, course maps and registration links on its official site.'
+    a: 'There are six categories: 1K, 3K, 5K, 10K, 21K (the half marathon) and a separate 1K Dog Run. The minimum age is 18 for the half marathon and 16 for the 10K. RUNRIO, the organiser, publishes the categories, course maps and registration links on its official site.'
   - q: How do I get to Ayala Triangle Gardens on race morning?
     a: The nearest rail stop is Ayala Station on the MRT-3. From there, walkways run through the Ayala Center malls to Ayala Avenue. Pre-dawn starts can fall before the trains run, so many runners take a Grab or walk from hotels in Legazpi or Salcedo Village.
   - q: What's the weather like for the race?
@@ -42,15 +42,18 @@ draft: false
 eventVerifiedOn: '2026-12-27'
 eventOffers:
   url: https://raceroster.com/events/2027/167060/tacbo-2027
+updatedDate: '2026-12-31'
 ---
 
 ## Makati's office towers, without the traffic
 
 On a weekday, Ayala Avenue is eight lanes of buses, sedans and motorbikes. Race morning swaps all of that for runners in bibs on the asphalt between the glass towers of the Makati Central Business District.
 
-The Ayala tACbo Run - Manila Half Marathon takes place on **Sunday, January 17, 2027**. The name plays on *takbo*, Filipino for "run". It is an annual road race with three distances, so first-timers and seasoned half-marathoners share the same start area:
+The Ayala tACbo Run - Manila Half Marathon takes place on **Sunday, January 17, 2027**. The name plays on *takbo*, Filipino for "run". It is an annual road race with six categories, so first-timers and seasoned half-marathoners share the same start area:
 
-- **5K**: the shortest distance, popular with first-timers and office groups
+- **1K**: the shortest distance, with a separate 1K Dog Run
+- **3K**: another short-distance option
+- **5K**: popular with first-timers and office groups
 - **10K**: the mid-distance option
 - **21K**: the half marathon, the race's headline distance
 
@@ -58,7 +61,7 @@ The Ayala tACbo Run - Manila Half Marathon takes place on **Sunday, January 17, 
 
 The race is held at **Ayala Triangle Gardens**. This wedge of lawn and tall trees is boxed in by Ayala Avenue, Paseo de Roxas and Makati Avenue. On a normal day, office workers cut across its paths with coffee. On race day, the park and the streets around it are where runners gather, warm up and come back in.
 
-The organiser is **RUNRIO**, one of the best-known road-race outfits in the Philippines. RUNRIO publishes the course maps, distance categories, start times and registration links for the Ayala tACbo Run on its official site and social channels. The exact route and gun times belong there, not in anyone's guesswork.
+The organiser is **RUNRIO**, one of the best-known road-race outfits in the Philippines. RUNRIO publishes the course maps, distance categories, start times and registration links for the Ayala tACbo Run on its official site and social channels. The start for each category closes 15 minutes after its gun.
 
 ## Reaching the start line
 

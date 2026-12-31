@@ -28,19 +28,19 @@ tags:
 quickAnswer: The Home Credit Takbo Para sa Life 2027 Manila Leg takes place on January 17, 2027, at the SM MOA Complex in Pasay, with 16K, 10K, 5K and 3K distances. The organiser publishes registration links and race details on its official channels. Most runners reach the bayside complex by Grab or the EDSA Carousel bus.
 faq:
   - q: When and where is the Home Credit Takbo Para sa Life 2027 Manila Leg?
-    a: It takes place on January 17, 2027, at the SM MOA Complex in Pasay, on the Manila Bay waterfront.
+    a: The event begins at 3am on Sunday, January 17, 2027, at the SM MOA Complex in Pasay, on the Manila Bay waterfront.
   - q: What race distances are offered?
     a: 'There are four: 16K, 10K, 5K and 3K. The 3K suits families and walkers, and the 16K is the longest option.'
   - q: How do runners get to the SM MOA Complex for a pre-dawn start?
     a: Most runners use Grab or a taxi, since public transport is limited before sunrise. The EDSA Carousel bus has a Mall of Asia stop, and LRT-1 EDSA or Baclaran stations are a short ride away. Runners staying in hotels around the complex usually walk.
   - q: Where is registration information?
-    a: The organiser publishes race details and registration links on its official channels.
+    a: The organiser publishes race details and registration links on its official channels. Under-18s need consent from a parent or guardian.
   - q: What is the weather like in January?
     a: January is part of the cool, dry amihan season, so mornings are among the most comfortable of the year. Humidity off the bay still rises quickly after sunrise.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://raceroster.com/events/2027/140706/home-credit-takbo-number-parasalife-2027
 ---
@@ -71,9 +71,9 @@ Out-of-town runners usually stay in the hotels around the complex or nearby in P
 
 Philippine road races follow a routine that regulars know well.
 
-- **Kit claiming**: bibs and race shirts are collected at a set claiming venue on days before the race. Runners often wear the event shirt on the day.
-- **Start times**: Manila road races usually start before sunrise to beat the heat. The longer distances go off first and the shorter ones follow.
-- **Bib placement**: pin it on the front, unfolded, so the timing chip and photographers can read it.
+- **Kit claiming**: bibs and race shirts can be collected before the race. Unclaimed kits can also be collected at the venue on race day. Runners often wear the event shirt on the day.
+- **Start times**: Manila road races usually start before sunrise to beat the heat. The longer distances go off first and the shorter ones follow. Each category's start closes 15 minutes after its gun, and the sweep of the course begins at 7am.
+- **Bib placement**: the back of the bib carries the emergency contact number of a family member based in Manila. The bib goes on the front, unfolded, so the timing chip and photographers can read it.
 - **Passing**: "padaan po" (excuse me, politely) is how you ask a slower group to let you by.
 - **Water stations**: runners grab cups on the move and drop them in the bins past each table, not on the road.
 - **Payment**: GCash and Maya are standard at food stalls and in the mall. Small peso notes cover street vendors outside.

@@ -33,14 +33,14 @@ faq:
   - q: How do I get to the Maison de la Radio et de la Musique?
     a: The closest stop is Avenue du Président Kennedy on RER C. Ranelagh on Line 9 is nearby, while Passy on Line 6 is a longer walk. From the Left Bank, Bir-Hakeim on Line 6 is across the Pont de Bir-Hakeim.
   - q: Where are the programme and tickets?
-    a: Radio France organises the festival, and its website carries the programme and ticket links for each concert. The box office inside the Maison de la Radio et de la Musique handles Radio France concerts. Prices appear on each concert's ticketing page.
+    a: Radio France organises the festival, and its website carries the programme and ticket links for each concert. The box office inside the Maison de la Radio et de la Musique handles Radio France concerts. You need a separate ticket for each ticketed room. The Déjà Demain concerts in Foyer C need no ticket.
   - q: How much of the weekend should I plan to attend?
     a: Concerts are spread across several halls and studios over the three days. Some people attend a single evening in the Auditorium, while others string several shorter concerts together into a full day in the building.
   - q: What is there to do nearby between concerts?
     a: Rue de Passy has cafés and brasseries. The Maison de Balzac is on rue Raynouard and the Musée Marmottan Monet is near Ranelagh. The Île aux Cygnes walkway is by the river, and the Trocadéro is about twenty minutes' walk along the Seine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Three days in a round building
@@ -61,7 +61,7 @@ The festival first appeared in January 2022 and has kept its place at the start 
 
 Radio France is the organiser, and its website carries the festival programme and ticket links. The concerts belong to the venue's season, so they are listed with the rest of what happens at the Maison de la Radio et de la Musique. The box office in the building also handles Radio France concerts.
 
-Prices are listed for each concert on the ticketing pages. Pricing for Radio France's contemporary events is usually set to draw a wide audience, not only regular concertgoers. Some festivalgoers pick one big evening concert. Others build a full day out of several shorter events.
+You need a separate ticket for each ticketed room. The Déjà Demain concerts in Foyer C need no ticket. Some festivalgoers pick one big evening concert. Others build a full day out of several shorter events.
 
 ## Getting to avenue du Président Kennedy
 
@@ -84,7 +84,7 @@ Radio France also has its own ensembles: the Orchestre National de France, the O
 
 ## Getting through the doors at the Maison de la Radio
 
-A few habits make the weekend run smoothly. Most venues in Paris check bags at the entrance, and this building is no exception. People attending several concerts in a day usually travel light.
+A few habits make the weekend run smoothly. Bags are checked at the entrance, and luggage of any size is prohibited. Children must be over 3 to attend a concert.
 
 - **Greet staff first.** A "bonjour" before any question to the ushers or the box office is expected in Paris, not optional.
 - **Watch the seating type.** Tickets marked *placement libre* mean unreserved seats, and that is when a queue builds at the studio door. Numbered seats take the pressure off.

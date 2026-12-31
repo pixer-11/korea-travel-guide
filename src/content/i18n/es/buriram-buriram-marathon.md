@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buriram-buriram-marathon
-srcHash: 'e67f07feb202'
+srcHash: 'fabfc45eebcf'
 title: 'Maratón de Buriram: fechas, inscripciones y sede (Buriram)'
-description: El Maratón de Buriram es una carrera en ruta de Tailandia con etiqueta Plata (Silver Label). La fecha de la edición de 2027 es el 23 de enero, en el Chang International Circuit.
-quickAnswer: 'El Maratón de Buriram es una carrera en ruta con etiqueta Plata (Silver Label) que se disputa en Buriram (Tailandia). La fecha de la edición de 2027 es el 23 de enero, con el Chang International Circuit como sede. Hay tres distancias: maratón, media maratón y 10 km. Toda la información sobre inscripciones y la prueba figura en burirammarathon.com. La mayoría de los corredores llega desde Bangkok en avión hasta el aeropuerto de Buriram o en tren por la línea del noreste, y se aloja después en la ciudad de Buriram, cerca del circuito.'
+description: El Maratón de Buriram es una carrera en ruta con etiqueta Plata (Silver Label) en Buriram (Tailandia). La fecha de la edición de 2027 es el 23 de enero y el punto de salida es el Chang International Circuit.
+quickAnswer: 'El Maratón de Buriram es una carrera en ruta con etiqueta Plata (Silver Label) en Buriram (Tailandia). La fecha de la edición de 2027 es el 23 de enero, con salida en el Chang International Circuit. Hay cuatro distancias: maratón, media maratón, 10 km y una carrera recreativa de 4,554 km. Toda la información sobre inscripciones y la prueba figura en burirammarathon.com. La mayoría de los corredores llega desde Bangkok en avión hasta el aeropuerto de Buriram o en tren por la línea del noreste, y se aloja después en la ciudad de Buriram, cerca del circuito.'
 faq:
   - q: ¿Cuándo es el Maratón de Buriram 2027?
-    a: La fecha de la edición de 2027 es el sábado 23 de enero. Cada año, la carrera se disputa a finales de enero en el Chang International Circuit de Buriram.
+    a: La edición de 2027 es la noche del sábado 23 de enero. La salida del maratón es en el Chang International Circuit de Buriram y la meta está en el Chang Arena.
   - q: ¿Qué distancias ofrece el Maratón de Buriram?
-    a: 'Son tres: maratón completo, media maratón y 10 km. En burirammarathon.com pueden consultarse los recorridos y los tiempos de corte de cada una.'
+    a: 'Son cuatro: maratón completo, media maratón, 10 km y una carrera recreativa de 4,554 km. En burirammarathon.com pueden consultarse los recorridos y los tiempos de corte de cada una.'
   - q: ¿Dónde se publican las inscripciones y las cuotas?
     a: La organizadora, Buriram United International Circuit Co., Ltd., publica en burirammarathon.com las inscripciones, las cuotas y el programa de la carrera.
   - q: ¿Cómo llegan los corredores a Buriram desde Bangkok?
@@ -18,15 +18,15 @@ faq:
     a: Las excursiones clásicas son el Parque Histórico de Phanom Rung, un templo jemer levantado sobre un volcán extinto a una hora y media al sur, y el cercano Prasat Muang Tam. Junto al circuito se alza además el Chang Arena, estadio del Buriram United.
 ---
 
-## Un maratón con meta en un circuito de MotoGP
+## Un maratón con salida en un circuito de MotoGP
 
-Imagine la llegada: un circuito de grado 1. El Chang International Circuit acoge el Gran Premio de Tailandia de MotoGP, y pocos corredores de ruta esperan encontrarse, al cabo de 42 kilómetros, con su asfalto amplio, sus pianos pintados y sus enormes tribunas. El Maratón de Buriram gira en torno a este circuito, lo que le aporta una envergadura y un acabado que muy pocas pruebas de provincias en Tailandia pueden igualar.
+Imagine la salida en un circuito de grado 1. El Chang International Circuit acoge el Gran Premio de Tailandia de MotoGP, y pocos corredores de ruta esperan encontrarse, al inicio de 42 kilómetros, con su amplia pista de asfalto, sus pianos pintados y sus enormes tribunas. El Maratón de Buriram gira en torno a este circuito, lo que le aporta una envergadura y un acabado que muy pocas pruebas de provincias en Tailandia pueden igualar.
 
-La fecha de la edición de 2027 es el 23 de enero. Patrocinada por Chang Mineral, la carrera ostenta la etiqueta Plata (Silver Label), una calificación que la sitúa entre las pruebas en ruta mejor organizadas de Asia. En la misma jornada se disputan tres distancias: maratón completo, media maratón y 10 km.
+La edición de 2027 es una carrera nocturna el 23 de enero. Patrocinada por Chang Mineral, la carrera ostenta la etiqueta Plata (Silver Label), una calificación que la sitúa entre las pruebas en ruta mejor organizadas de Asia. Las cuatro pruebas son el maratón completo, la media maratón, los 10 km y una carrera recreativa de 4,554 km.
 
 ## Fechas, distancias e inscripciones
 
-Cada año, la prueba se disputa a finales de enero; en 2027, la fecha es el sábado 23 de enero. La organiza Buriram United International Circuit Co., Ltd., la empresa que gestiona el circuito.
+La carrera de 2027 es la noche del sábado 23 de enero. La organiza Buriram United International Circuit Co., Ltd., la empresa que gestiona el circuito.
 
 Toda la información oficial está reunida en un único sitio, burirammarathon.com:
 
@@ -39,7 +39,7 @@ Toda la información oficial está reunida en un único sitio, burirammarathon.c
 
 El circuito se encuentra a las afueras de la ciudad de Buriram, en Isán, la región del noreste de Tailandia. A su lado se levanta el Chang Arena, estadio del club de fútbol Buriram United. Ambos forman un complejo deportivo sobre el que Buriram ha construido su identidad moderna.
 
-Las amplias escapatorias asfaltadas, los aseos permanentes y las gradas para el público ofrecen mucho espacio en una salida multitudinaria. Los familiares de los corredores suelen reunirse en las tribunas próximas a la recta de meta, desde donde se ve el último tramo sobre la propia pista.
+Las amplias escapatorias asfaltadas, los aseos permanentes y las gradas para el público ofrecen mucho espacio en una salida multitudinaria. Los familiares que esperan en la meta a los corredores del maratón se reúnen en el Chang Arena, el estadio de fútbol de al lado.
 
 A finales de enero, Isán vive su estación fresca y seca. A primera hora el aire puede ser frío, pero el sol de mediodía pega con fuerza incluso en invierno. Como el circuito, muy abierto, apenas ofrece sombra, el público suele llevar gorra y agua.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-milk-love-teatro-metropolitan
-srcHash: 'd266d9f0f22c'
+srcHash: '2cc962ec8afc'
 title: Milk Love墨西哥城大都会剧院粉丝见面会：日期、门票与场馆
 description: 泰国女演员组合MilkLove（Milk与Love）在墨西哥的首场官方粉丝见面会日期为2027年1月20日（星期三），地点是墨西哥城的大都会剧院（Teatro Metropólitan）。
 quickAnswer: MilkLove是泰国女演员Milk（Pansa Vosbein）与Love（Pattranite Limpatiyakorn）的组合。她们在墨西哥的首场官方粉丝见面会日期为2027年1月20日（星期三）晚上9点，地点是历史中心区（Centro Histórico）独立大道（Avenida Independencia）上的大都会剧院（Teatro Metropólitan）。门票由Ticketmaster México发售。剧院全场均为座位，离阿拉米达中央公园（Alameda Central）和艺术宫（Palacio de Bellas Artes）都不远。
@@ -50,7 +50,7 @@ MilkLove不是乐队，而是两位泰国女演员Milk（Pansa Vosbein）与Love
 
 ## 大都会剧院的演出之夜
 
-粉丝往往在开门前很久就已到场，买周边，在招牌灯箱下拍照留念。
+粉丝往往在开门前很久就已到场，买周边，在招牌灯箱下拍照留念。随身包和背包的尺寸不得超过30 × 30厘米，雨伞、手举牌、标语牌和横幅均不得带入场内。
 
 - **先在历史中心区吃饭。** 五月五日大道（Avenida 5 de Mayo）上的歌剧院酒吧（Bar La Ópera）和塔库巴街（Calle Tacuba）上的塔库巴咖啡馆（Café de Tacuba）都是老城里的老字号，走几步就到。
 - **人行道上摆满小摊。** 墨西哥城的演出场馆门外总有小贩叫卖塔可、玉米杯（esquites）和非官方的周边，官方周边柜台通常设在场内。

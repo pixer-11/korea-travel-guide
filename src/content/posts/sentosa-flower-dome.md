@@ -45,40 +45,21 @@ place:
 tags:
   - marina bay
   - park
-quickAnswer: >-
-  Flower Dome at Gardens by the Bay is the world's largest columnless
-  glasshouse, located at 18 Marina Gardens Dr on the Bay South side in Marina
-  Bay. It's open daily 9am to 9pm, and since it's very popular, aim for a
-  weekday morning right at opening or after 6pm to avoid tour groups. Expect to
-  spend 45-75 minutes wandering its themed gardens of olive trees, baobabs and
-  desert succulents.
+quickAnswer: Flower Dome at Gardens by the Bay is the world's largest columnless glasshouse, located at 18 Marina Gardens Dr on the Bay South side in Marina Bay. It's open from 9am to 9pm except on maintenance days, and since it's very popular, aim for a weekday morning right at opening or after 6pm but before last admission at 8:30pm to avoid tour groups. Expect to spend 45-75 minutes wandering its themed gardens of olive trees, baobabs and desert succulents.
 faq:
   - q: Is Flower Dome actually on Sentosa island?
-    a: >-
-      No. It's part of Gardens by the Bay on the Marina Bay waterfront, about a
-      20-minute trip from Sentosa via MRT or taxi. The address is 18 Marina
-      Gardens Dr.
+    a: No. It's part of Gardens by the Bay on the Marina Bay waterfront, about a 20-minute trip from Sentosa via MRT or taxi. The address is 18 Marina Gardens Dr.
   - q: What are the opening hours?
-    a: >-
-      Flower Dome is open every day, including weekends and public holidays,
-      from 9:00 AM to 9:00 PM, with no weekly closure.
+    a: Flower Dome is open daily from 9am to 9pm, including weekends and public holidays, with last admission at 8:30pm. It closes for scheduled maintenance days, so check the official website for your date.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings right at 9am opening, or after 6pm in the evening, tend
-      to be quieter. Weekend afternoons are the busiest and draw the most tour
-      groups.
+    a: Weekday mornings right at the 9am opening, or evenings after 6pm and before last admission at 8:30pm, tend to be quieter. Weekend afternoons are the busiest and draw the most tour groups.
   - q: Do I need a separate ticket from the outdoor Gardens?
-    a: >-
-      Yes. The outdoor areas like Supertree Grove are free, but Flower Dome
-      requires a paid ticket, usually sold as a combo with the neighbouring
-      Cloud Forest dome. Book online in advance to skip the counter queue.
+    a: Yes. The outdoor areas like Supertree Grove are free, but Flower Dome requires a paid ticket, usually sold as a combo with the neighbouring Cloud Forest dome. Book online in advance to skip the counter queue.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 to 75 minutes in Flower Dome alone. Pair it with
-      Cloud Forest next door for a half-day indoor visit.
+    a: Most visitors spend 45 to 75 minutes in Flower Dome alone. Pair it with Cloud Forest next door for a half-day indoor visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-31'
 ---
 
 Flower Dome sits in the Gardens by the Bay complex at 18 Marina Gardens Dr, on the Marina Bay waterfront across from the Marina Bay Sands hotel.
@@ -105,7 +86,7 @@ The olive trees nearby are older still, some reportedly centuries old, sourced f
 
 ## Timing it against the tour buses
 
-Flower Dome is open every day from 9am to 9pm, with no weekly closure, which gives you a wide window to plan around. Because it draws heavy year-round crowds, the middle of the day is when coach tours and school groups tend to cluster inside.
+Flower Dome is open daily from 9am to 9pm except on scheduled maintenance days, which gives you a wide window to plan around. Last admission is at 8:30pm. Because it draws heavy year-round crowds, the middle of the day is when coach tours and school groups tend to cluster inside.
 
 Arriving close to 9am usually means empty paths for the first hour, especially on weekdays. The other quiet stretch is after dinner, since the Dome stays open until 9pm and many day-trippers have already left for the Gardens' outdoor Supertree Grove light show instead.
 
@@ -113,13 +94,13 @@ Weekends, particularly Saturday and Sunday afternoons, are the busiest window; i
 
 ## Buying tickets without the queue
 
-Entry to Flower Dome requires a paid ticket separate from the free outdoor Gardens by the Bay areas like Supertree Grove and the Bay East Garden. It's commonly sold as a combo with the adjacent Cloud Forest dome, since most visitors do both in one visit.
+Entry to Flower Dome requires a separate ticket from the outdoor Gardens by the Bay areas like Supertree Grove. Bay East Garden is closed for development, but its promenade remains accessible. The Flower Dome ticket is commonly sold as a combo with the adjacent Cloud Forest dome, since most visitors do both in one visit.
 
 Buy tickets online in advance through the official Gardens by the Bay website or app rather than at the counter; this is standard practice here and skips the walk-up ticketing line entirely, especially useful on weekends. Prices and any seasonal promotions change periodically, so confirm current rates before you go.
 
 ## Getting there from Sentosa or the city
 
-If you're staying on Sentosa, take the Sentosa Express or a taxi off the island first, then connect to the MRT. The nearest station to Flower Dome is Bayfront on the Circle and Downtown lines; from Bayfront, it's a covered, air-conditioned walkway of about 10-15 minutes through Marina Bay Sands and past the Helix Bridge approach.
+If you're staying on Sentosa, take the Sentosa Express or a taxi off the island first, then connect to the MRT. From Bayfront station on the Circle and Downtown lines, take Exit B and follow the underground linkway, then go outside and cross Dragonfly Bridge or Meadow Bridge into Gardens by the Bay.
 
 Alternatively, Gardens by the Bay MRT station on the Thomson-East Coast Line drops you even closer, a short walk directly to the Bay South entrance. Taxis and ride-hailing apps can also drop off right at the Gardens' entrance plaza, which is easiest if you're coming straight from a Sentosa hotel with luggage or kids in tow.
 
