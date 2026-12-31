@@ -1067,7 +1067,11 @@
     "madrid-royal-palace-of-madrid": "1103100502535876110",
     "los-angeles-santa-monica-pier": "1103100502535876111",
     "varanasi-shri-kashi-vishwanath-temple": "1103100502535876114",
-    "fussen-neuschwanstein-castle": "1103100502535876115"
+    "fussen-neuschwanstein-castle": "1103100502535876115",
+    "milan-galleria-vittorio-emanuele-ii": "1103100502535919908",
+    "hamburg-miniatur-wunderland": "1103100502535919909",
+    "barcelona-la-pedrera-casa-mila": "1103100502535919910",
+    "florence-piazzale-michelangelo": "1103100502535919912"
   },
   "magnetPinned": {
     "magnet:itinerary:bangkok-3-days": "1103100502524165822",
@@ -1136,6 +1140,10 @@
     "madrid-royal-palace-of-madrid": "2026-12-31",
     "los-angeles-santa-monica-pier": "2026-12-31",
     "varanasi-shri-kashi-vishwanath-temple": "2026-12-31",
-    "fussen-neuschwanstein-castle": "2026-12-31"
+    "fussen-neuschwanstein-castle": "2026-12-31",
+    "milan-galleria-vittorio-emanuele-ii": "2026-12-31",
+    "hamburg-miniatur-wunderland": "2026-12-31",
+    "barcelona-la-pedrera-casa-mila": "2026-12-31",
+    "florence-piazzale-michelangelo": "2026-12-31"
   }
 }
