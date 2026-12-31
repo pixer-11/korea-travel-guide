@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wan-chai-golden-bauhinia-square
-srcHash: 'c2f6a83a2a0c'
+srcHash: '372b5049b1de'
 title: 'Golden Bauhinia Square: guía de viaje de Wan Chai (4,1★)'
 description: 'Golden Bauhinia Square se encuentra en el paseo marítimo de Wan Chai, junto al Centro de Convenciones y Exposiciones de Hong Kong, abierto las 24 horas, y merece entre 20 y 30 minutos por sus vistas del puerto y la estatua dorada que conmemora el traspaso de soberanía de 1997. 4,1★ (1.649 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Golden Bauhinia Square se encuentra en el paseo marítimo de Wan Chai, junto al Centro de Convenciones y Exposiciones de Hong Kong, abierto las 24 horas, y merece entre 20 y 30 minutos por sus vistas del puerto y la estatua dorada que conmemora el traspaso de soberanía de 1997. Conviene ir temprano: los fines de semana el momento más tranquilo va de las 7:00 a las 8:00, antes de que la afluencia aumente de forma constante entre las 11:00 y las 22:00. Si quiere presenciar el ritual completo, programe la visita para la ceremonia de izado de bandera a las 8:00.'
@@ -9,26 +9,26 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Golden Bauhinia Square?
     a: Entre 20 y 30 minutos bastan para las fotos y la vista del puerto. Más tiempo si se organiza la visita en torno a la ceremonia de izado de bandera de las 8:00.
   - q: ¿Cuál es la estación de MTR más cercana?
-    a: La estación de Wan Chai, en la línea Island, a unos 10-15 minutos a pie a través de las pasarelas elevadas hacia el complejo del Centro de Convenciones.
+    a: La estación Exhibition Centre, en la línea East Rail, es la opción más cercana, a unos 10 minutos a pie. Desde la estación de Wan Chai, en la línea Island, calcule algo más de 20 minutos.
   - q: ¿Cuándo hay menos afluencia?
     a: Los fines de semana, la franja de 7:00 a 8:00 es la más tranquila. La afluencia aumenta de forma constante a partir de las 11:00 y se mantiene alta hasta aproximadamente las 22:00.
   - q: ¿Hay que pagar entrada?
     a: No, es una plaza pública gratuita, abierta las 24 horas todos los días, sin necesidad de entrada.
   - q: ¿Con qué se puede combinar la visita en los alrededores?
-    a: El paseo marítimo de Wan Chai, el Centro de Convenciones y Exposiciones de Hong Kong justo al lado, o un trayecto en Star Ferry hasta Central.
+    a: El paseo marítimo de Wan Chai, el Centro de Convenciones y Exposiciones de Hong Kong justo al lado, o un trayecto en Star Ferry hasta Tsim Sha Tsui.
 ---
 
 ## Por qué ir
 
-Se viene aquí por una estatua dorada y un fragmento de puerto que en fotografía luce mejor de lo que sugiere el papel. La Golden Bauhinia —una versión estilizada de la flor emblema de Hong Kong, fundida en bronce y bañada en oro— señala el lugar donde la soberanía pasó de Gran Bretaña a China en 1997. Descansa baja sobre un pedestal de piedra, rodeada de mástiles, con el agua y el perfil urbano de Kowloon apilándose detrás.
+Se viene aquí por una estatua dorada y un fragmento de puerto que en fotografía luce mejor de lo que sugiere el papel. La Golden Bauhinia —una versión estilizada de la flor emblema de Hong Kong, fundida en bronce y bañada en oro— señala el lugar donde la soberanía pasó de Gran Bretaña a China en 1997. Mide seis metros de altura y se alza sobre una base de granito rojo, cerca de los mástiles, con el agua y el perfil urbano de Kowloon apilándose detrás.
 
-De cerca no es un monumento grandioso. Es pequeña, sencilla, casi modesta para lo que conmemora. Es el entorno el que hace todo el trabajo.
+De cerca es un monumento sencillo, casi modesto para lo que conmemora. Es el entorno el que hace todo el trabajo.
 
 ## Cómo llegar
 
-La plaza se ubica en 1 Expo Drive, encajada junto al Centro de Convenciones y Exposiciones de Hong Kong, en el paseo marítimo de Wan Chai. Se puede caminar desde la estación de MTR de Wan Chai (línea Island): son unos 10-15 minutos a través del sistema de pasarelas elevadas que cruza Gloucester Road y desemboca en el complejo del Centro de Convenciones.
+La plaza se ubica en 1 Expo Drive, encajada junto al Centro de Convenciones y Exposiciones de Hong Kong, en el paseo marítimo de Wan Chai. La parada de MTR más cercana es la estación Exhibition Centre (línea East Rail), a unos 10 minutos a pie. Desde la estación de Wan Chai (línea Island), calcule algo más de 20 minutos por las pasarelas elevadas que cruzan Gloucester Road.
 
-Otra opción es bajarse en el muelle del Star Ferry de Wan Chai y caminar un breve trecho hacia el norte por el paseo. Si viene directamente desde un hotel, los taxis pueden dejarlo justo en la entrada del Centro de Convenciones.
+Otra opción es tomar el Star Ferry desde Tsim Sha Tsui hasta el muelle de Wan Chai y caminar unos 10 minutos por el paseo. Si viene directamente desde un hotel, los taxis pueden dejarlo justo en la entrada del Centro de Convenciones.
 
 ## Qué ver y hacer
 
@@ -55,7 +55,7 @@ Golden Bauhinia Square no es un destino en torno al cual planear todo un día, s
 
 - **Centro de Convenciones y Exposiciones de Hong Kong**: justo al lado, merece un vistazo por su distintiva silueta de tejado curvo
 - **Paseo marítimo de Wan Chai**: se extiende en ambas direcciones y permite un paseo cómodo
-- **Central, vía Star Ferry**: una breve travesía del puerto si quiere seguir en movimiento
+- **Tsim Sha Tsui, vía Star Ferry**: una breve travesía del puerto si quiere seguir en movimiento
 - **Causeway Bay**: a 15-20 minutos a pie o un breve trayecto en MTR, ideal para tiendas y comida después
 
 ## Cómo visitarla como un local

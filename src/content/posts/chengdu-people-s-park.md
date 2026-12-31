@@ -39,29 +39,18 @@ quickAnswer: >-
   It's easy to combine with nearby Kuanzhai Alley for a half-day loop.
 faq:
   - q: How do I get to People's Park?
-    a: >-
-      Take Metro Line 2 to People's Park Station — the exit leads almost
-      directly to the park entrance. It's also a 10–15 minute walk from Tianfu
-      Square or Chunxi Road.
+    a: Take Metro Line 2 to People's Park Station — the exit leads almost directly to the park entrance. It's also a 10–15 minute walk from Tianfu Square, while Chunxi Road is two metro stops away.
   - q: How much does it cost to visit?
-    a: >-
-      Entry to the park itself is free. A jar of tea at Heming Teahouse
-      typically costs just a few yuan, paid directly to your server.
+    a: Entry to the park itself is free. A lidded bowl of tea at Heming Teahouse typically costs just a few yuan, paid directly to your server.
   - q: When is the best time to visit?
-    a: >-
-      Weekday mornings are calmest, before the teahouse fills up. Weekends after
-      midday get considerably busier around the pond and teahouse tables.
+    a: Weekday mornings are calmest, before the teahouse fills up. Weekends after midday get considerably busier around the pond and teahouse tables.
   - q: How long should I spend there?
-    a: >-
-      Budget at least an hour — more if you settle in for tea, which is the main
-      local experience here.
+    a: Budget at least an hour — more if you settle in for tea, which is the main local experience here.
   - q: What else is nearby?
-    a: >-
-      Kuanzhai Alley, one of Chengdu's best-known historic shopping streets, is
-      about a 15–20 minute walk away and pairs well with a park visit.
+    a: Kuanzhai Alley, one of Chengdu's best-known historic shopping streets, is about a 15–20 minute walk away and pairs well with a park visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -71,7 +60,7 @@ Walk through the gates off Ci Tang Jie and the city noise drops away almost imme
 
 ## What to see and do
 
-The heart of the park is Heming Teahouse, a rambling open-air pavilion of bamboo chairs and low wooden tables strung along the water's edge. This is where Chengdu's unhurried pace becomes visible: retirees nursing glass jars of tea for entire afternoons, cards slapping down on tables, someone's caged bird hung from a branch overhead.
+The heart of the park is Heming Teahouse, a rambling open-air pavilion of bamboo chairs and low wooden tables strung along the water's edge. This is where Chengdu's unhurried pace becomes visible: retirees nursing lidded bowls of tea for entire afternoons, cards slapping down on tables, someone's caged bird hung from a branch overhead.
 
 It's also the city's most famous spot to watch, or get, an ear cleaning. Practitioners walk the teahouse with tuning-fork tools, a strange and oddly soothing bit of local theatre that's been happening here for decades.
 
@@ -87,7 +76,7 @@ Beyond the teahouse:
 
 People's Park sits in Qing Yang District at 9 Ci Tang Jie, an easy walk from Chengdu's central grid. The closest metro stop is People's Park Station on Line 2, with an exit that puts you almost directly at the park entrance.
 
-From Chunxi Road or Tianfu Square, it's a 10–15 minute walk or a couple of stops on the metro. Kuanzhai Alley, one of Chengdu's best-known historic streets, is about 15–20 minutes away on foot, making it easy to string the two together into one outing.
+From Tianfu Square it's a 10–15 minute walk or one metro stop, and from Chunxi Road it's two stops. Kuanzhai Alley, one of Chengdu's best-known historic streets, is about 15–20 minutes away on foot, making it easy to string the two together into one outing.
 
 ## When to go
 
@@ -97,7 +86,7 @@ Spring and autumn bring the most comfortable weather for lingering outdoors, sum
 
 ## How to visit like a local
 
-Order tea the way regulars do: a server will come by, top up your glass jar with hot water from a long-spouted kettle, and leave you be. There's no rush, tables are held for hours, not turned over.
+Order tea the way regulars do: a server will come by, top up your lidded tea bowl with hot water from a long-spouted kettle, and leave you be. There's no rush, tables are held for hours, not turned over.
 
 Tea is paid for afterward, to the server rather than up front. Mobile payment via WeChat or Alipay is standard if you have a Chinese payment app set up; otherwise small cash works fine.
 

@@ -68,6 +68,7 @@ faq:
     a: You can see the whole Alice Springs town centre, including Todd Mall and the Todd River. Beyond them are the MacDonnell Ranges, with Heavitree Gap to the south and ridges stretching west towards Mount Gillen.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A whole town laid out below you
 
@@ -77,9 +78,9 @@ Look for the notch in that wall. That's Heavitree Gap, where the road, the railw
 
 ## The memorial and the name
 
-A stone obelisk stands on the summit. It was unveiled on Anzac Day in 1934, and plaques around it now remember Australians who served in later conflicts too. On 25 April, the town's Anzac Day dawn service is held right here, beside it.
+A stone obelisk stands on the summit. It was unveiled on Anzac Day in 1934, and plaques around it now remember Australians who served in later conflicts too. On 25 April the town marks Anzac Day, with the dawn service held at the Garden Cemetery war memorial rather than up here.
 
-The hill has an older name as well. Arrernte people, the Traditional Owners of Alice Springs, call it Untyeyetweleye, and you'll see that name on the signs next to the English one. Treat the summit as a place of remembrance, not only as a photo spot.
+The hill has an older name as well. Arrernte people, the Traditional Owners of Alice Springs, call it Untyeyetwelye, and you'll see that name on the signs next to the English one. Treat the summit as a place of remembrance, not only as a photo spot.
 
 ## Driving up or walking up
 

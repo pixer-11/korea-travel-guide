@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-boulangerie-du-palais
-srcHash: '73b037c1c9aa'
+srcHash: 'ad07891283cc'
 title: 'Boulangerie Du Palais: Guía de viaje de Lyon (4,3★)'
 description: Boulangerie Du Palais es una panadería económica y de horario continuo en el barrio de Vieux Lyon, en Rue du Palais de Justice, abierta todos los días de 7:00 a 19:00. 4,3★ (1.746 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: Boulangerie Du Palais es una panadería económica y de horario continuo en el barrio de Vieux Lyon de Lyon, en Rue du Palais de Justice, abierta todos los días de 7:00 a 19:00. Ve justo a la apertura (7:00–8:00) un día de semana para la visita más tranquila, o después de las 17:00 los fines de semana. Evita el ajetreo de 10:00 a 16:00 los fines de semana, cuando se forman colas. Encontrarás bollería, tartas, panes, porciones de pizza y sándwiches, todo fácil de llevar y comer junto al río.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es buena opción para un almuerzo rápido, no solo para bollería?
     a: Sí, además de croissants y tartas, vende porciones de pizza, sándwiches y panes, lo que la convierte en una parada práctica para almorzar, no solo en una tienda de postres.
   - q: ¿Qué hay cerca si quiero dedicarle toda la mañana?
-    a: La Cathédrale Saint-Jean está a cinco minutos a pie, y se puede llegar a la Basílica de Notre-Dame de Fourvière tomando el funicular desde la estación Vieux Lyon.
+    a: La Cathédrale Saint-Jean está a cinco minutos a pie, y se puede llegar a la Basílica de Notre-Dame de Fourvière tomando el funicular desde la estación Vieux Lyon cuando está en servicio.
 ---
 
 ## Por qué ir
@@ -52,9 +52,9 @@ Los fines de semana, evita el tramo de 10:00 a 16:00. Es cuando se forman colas 
 
 ## Qué ver cerca
 
-Vieux Lyon merece que te tomes tu tiempo. La Cathédrale Saint-Jean está a cinco minutos a pie, con su reloj astronómico que todavía marca las horas.
+Vieux Lyon merece que te tomes tu tiempo. La Cathédrale Saint-Jean está a cinco minutos a pie, con su reloj astronómico, cuyas figuras se ponen en movimiento a las 12, las 2, las 3 y las 4.
 
-Más arriba, la Basílica de Notre-Dame de Fourvière corona la colina. Se llega en funicular desde la estación Vieux Lyon, o mediante una caminata más empinada si prefieres ganarte el dulce. Fachadas renacentistas bordean las calles de alrededor, muchas escondiendo traboules que antes permitían a los trabajadores de la seda transportar mercancía sin ser vistos.
+Más arriba, la Basílica de Notre-Dame de Fourvière corona la colina. Se llega en funicular desde la estación Vieux Lyon (cerrado del 12 de abril al 14 de junio de 2027), o mediante una caminata más empinada si prefieres ganarte el dulce. Fachadas renacentistas bordean las calles de alrededor, muchas escondiendo traboules que antes permitían a los trabajadores de la seda transportar mercancía sin ser vistos.
 
 ## Cómo visitarla como un local
 

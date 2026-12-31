@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dusseldorf-marktplatz
-srcHash: '9cfe42ff6fc8'
+srcHash: 'ace46892f4d4'
 title: 'Marktplatz de Düsseldorf: guía de viaje (4.6★)'
 description: En pleno casco antiguo (Altstadt) de Düsseldorf, la vieja plaza del mercado reúne el ayuntamiento renacentista y la estatua ecuestre de bronce del príncipe elector Jan Wellem. Con una valoración de 4.6★ (1,690 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La Marktplatz es la antigua plaza del mercado del casco antiguo (Altstadt) de Düsseldorf. La presiden el ayuntamiento renacentista y la estatua ecuestre de bronce del príncipe elector Jan Wellem. Al tratarse de una plaza pública, se puede entrar a cualquier hora, y queda a pocos minutos a pie tanto de la estación de U-Bahn Heinrich-Heine-Allee como del paseo junto al Rin. Para recorrer la plaza bastan 20–30 minutos, aunque conviene reservar más tiempo si coincide con el mercado navideño o con el carnaval.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la Marktplatz?
     a: Con 20–30 minutos basta para ver la fachada del ayuntamiento y la estatua de Jan Wellem. Reserve más tiempo si piensa combinarla con la Burgplatz, el paseo junto al Rin y un Altbier en el casco antiguo.
   - q: ¿Cuándo empieza la temporada de carnaval en la Marktplatz?
-    a: El 11 de noviembre a las 11:11am, cuando se «despierta» al Hoppeditz frente al ayuntamiento. La temporada termina el Miércoles de Ceniza con su entierro ritual.
+    a: El 11 de noviembre a las 11:11am, cuando se «despierta» al Hoppeditz frente al ayuntamiento. La temporada termina el Miércoles de Ceniza, cuando se le quema y se le entierra en el jardín del Stadtmuseum.
   - q: ¿Qué merece la pena ver cerca de la Marktplatz?
     a: La Burgplatz con la Schlossturm, la Rheinuferpromenade, la iglesia de San Lamberto (St. Lambertus) con su aguja retorcida y la Bolkerstraße, donde se encuentran la casa natal de Heinrich Heine y varias cervecerías de Altbier.
 ---
@@ -40,7 +40,7 @@ Para los historiadores se trata de una leyenda y no de un hecho documentado. Aun
 
 La Marktplatz tiene una cita fija en el calendario. El 11 de noviembre a las 11:11am, frente al ayuntamiento, se inaugura oficialmente la temporada de carnaval con el despertar del Hoppeditz, el bufón que encarna el carnaval de Düsseldorf. Para la ocasión, el empedrado se llena de gente disfrazada.
 
-El mismo personaje recibe un «entierro» ritual el Miércoles de Ceniza, con el que se cierra la temporada. Entre ambas fechas, el casco antiguo se desborda en torno al Rosenmontag, el lunes del gran desfile. Si se encuentra en la ciudad en cualquiera de estos días, es en esta plaza donde el espíritu carnavalesco de Düsseldorf se vive con más intensidad.
+El mismo personaje recibe un «entierro» ritual el Miércoles de Ceniza en el jardín del Stadtmuseum, con el que se cierra la temporada. Entre ambas fechas, el casco antiguo se desborda en torno al Rosenmontag, el lunes del gran desfile. Si se encuentra en la ciudad el 11 de noviembre, es en esta plaza donde el espíritu carnavalesco de Düsseldorf se vive con más intensidad.
 
 ## El invierno sobre el empedrado
 

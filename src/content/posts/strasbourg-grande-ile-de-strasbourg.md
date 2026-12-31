@@ -43,18 +43,19 @@ tags:
   - "old quarter"
 quickAnswer: "Grande-Île de Strasbourg is the island at the centre of Strasbourg, France, ringed by the River Ill and the Fossé du Faux-Rempart canal, and it holds the cathedral, Petite France and Palais Rohan within about a 20-minute walk end to end. The island is a public quarter you can walk at any hour. Give it at least a full day, start early at the cathedral, and save Petite France for the evening."
 faq:
-  - q: "How do I get to Grande-Île by public transport?"
-    a: "Take the tram to Homme de Fer, next to Place Kléber, which several lines serve. From Strasbourg train station it's about a 15-minute walk east, crossing the Ill into Petite France."
-  - q: "How long do I need on Grande-Île?"
-    a: "One full day covers the cathedral, the astronomical clock, Petite France and one museum at Palais Rohan. Two days give you time for a boat tour and an evening walk."
-  - q: "Is Grande-Île open at night?"
-    a: "Yes. The island is a public city quarter, so you can walk it at any hour. Individual sights like the cathedral platform and the museums keep their own seasonal hours, so check their official sites."
-  - q: "When does the astronomical clock perform?"
-    a: "The automata in the cathedral's south transept perform daily at 12:30. Arrive a little early, because people gather well before it starts."
-  - q: "What's the best time of year to visit?"
-    a: "December is for the Christkindelsmarkt, but the streets are very full and hotels book up. Spring and early autumn are calmer and better for walking along the canals."
+  - q: How do I get to Grande-Île by public transport?
+    a: Take the tram to Homme de Fer, next to Place Kléber, which several lines serve. From Strasbourg train station it's about a 15-minute walk east, crossing the Ill into Petite France.
+  - q: How long do I need on Grande-Île?
+    a: One full day covers the cathedral, the astronomical clock, Petite France and one museum at Palais Rohan. Two days give you time for a boat tour and an evening walk.
+  - q: Is Grande-Île open at night?
+    a: Yes. The island is a public city quarter, so you can walk it at any hour. Individual sights like the cathedral platform and the museums keep their own seasonal hours, so check their official sites.
+  - q: When does the astronomical clock perform?
+    a: The automata in the cathedral's south transept perform daily at 12:30. From Monday to Saturday you need a ticket, sold on the day only, and you go in by the Saint-Michel door on Place du Château from 11:30.
+  - q: What's the best time of year to visit?
+    a: December is for the Christkindelsmarkt, but the streets are very full and hotels book up. Spring and early autumn are calmer and better for walking along the canals.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Water on every side
@@ -67,7 +68,7 @@ Inside that ring, the old city of Strasbourg is packed tight. Medieval lanes, ha
 
 Start with the Cathédrale Notre-Dame. It is built of pink-red Vosges sandstone, which shifts from rust to rose depending on the light. The single spire was finished in 1439, and for centuries it made this the tallest building in the Christian world.
 
-Inside, look for the astronomical clock in the south transept. Its parade of automata performs daily at 12:30, and people gather early to get a spot. Climbing to the viewing platform means more than 300 steps, and on a clear day the reward is a view across to the Black Forest in Germany.
+Inside, look for the astronomical clock in the south transept. Its parade of automata performs daily at 12:30; from Monday to Saturday you need a same-day ticket to watch it. Climbing to the viewing platform means more than 300 steps, and on a clear day the reward is a view across to the Black Forest in Germany.
 
 Step back out into Place de la Cathédrale and you'll see the Maison Kammerzell, a heavily carved timber house from the late Gothic era. A few minutes' walk takes you to:
 

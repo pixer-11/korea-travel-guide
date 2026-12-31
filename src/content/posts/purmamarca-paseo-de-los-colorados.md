@@ -40,10 +40,10 @@ place:
 tags:
   - "purmamarca"
   - "park"
-quickAnswer: "Paseo de los Colorados is a dirt-track loop of roughly 3 km through rust-red rock formations on the edge of Purmamarca, in Argentina's Jujuy province. You can walk it in about an hour to an hour and a half, starting from the village streets. Go in the early morning or late afternoon, when low sun deepens the reds and the heat at 2,300 metres is easier to bear."
+quickAnswer: Paseo de los Colorados is a dirt-track loop of roughly 3 km through rust-red rock formations on the edge of Purmamarca, in Argentina's Jujuy province. You can walk it in about an hour to an hour and a half, starting from the village streets. Visitors' vehicles are banned, and there is a small entry fee. Go in the early morning or late afternoon, when low sun deepens the reds and the heat at 2,300 metres is easier to bear.
 faq:
   - q: How long does it take to walk Paseo de los Colorados?
-    a: The loop is roughly 3 km and takes about 1–1.5 hours at an easy pace, longer if you stop often for photos. Driving it takes only a few minutes.
+    a: The loop is roughly 3 km and takes about 1–1.5 hours at an easy pace, longer if you stop often for photos. Visitors' vehicles are banned on the track, so plan to walk it.
   - q: What is the best time of day to walk it?
     a: Early morning or late afternoon, when low sun brings out the reds and the heat is easier. The path has no gate, but it has no lighting either, so finish before dark.
   - q: How do I get to the start from Purmamarca?
@@ -54,14 +54,14 @@ faq:
     a: In Purmamarca itself you have the plaza artisan market, the 17th-century Iglesia de Santa Rosa de Lima and the Cerro de los Siete Colores. Further away are Salinas Grandes via Ruta 52, and Tilcara and Humahuaca to the north on Ruta 9.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A red maze at the village edge
 
 Purmamarca's adobe houses stop and the earth turns red. That is where Paseo de los Colorados begins. A dirt road leaves the village and curls behind it, through towers, fins and gullies of iron-stained sediment that the wind and rare heavy rains have carved over a very long time.
 
-Tall cardón cacti stand on the slopes like fence posts. The track itself is packed earth and gravel, wide enough for a car. On foot, you are close enough to see the layered bands in the rock, from deep oxblood to pale ochre.
+Tall cardón cacti stand on the slopes like fence posts. The track itself is packed earth and gravel, and it is closed to visitors' vehicles. On foot, you are close enough to see the layered bands in the rock, from deep oxblood to pale ochre.
 
 Most visitors photograph the Cerro de los Siete Colores from the plaza and leave. The loop gets far less traffic, so walking it often feels like having the hills to yourself.
 
@@ -82,7 +82,7 @@ Look for:
 - Glimpses of the Cerro de los Siete Colores and its striped slopes
 - Rooftops of Purmamarca from above as the loop turns back towards town
 
-Allow 1–1.5 hours at an easy walking pace, more if you stop for every photo. A car does it in minutes. The ground is gentle, but the altitude makes every short rise feel steeper.
+Allow 1–1.5 hours at an easy walking pace, more if you stop for every photo. The ground is gentle, but the altitude makes every short rise feel steeper.
 
 ## Light, season and timing
 
@@ -90,17 +90,17 @@ The path is open 24 hours, but it has no lighting. Plan to be off it before dark
 
 The dry months, roughly April to November, are the most reliable. Summer brings the rainy season, when storms can turn the gullies into fast-running mud. Winter days are sunny and clear, but the temperature falls sharply once the sun drops behind the ridge.
 
-## On the track: pace, cars and the rock
+## On the track: pace, residents and the rock
 
 The loop is shared ground, so a few habits make it easier for everyone.
 
-- **Walk the edge.** Cars and tour vans use the same track. Keep to one side and expect dust when they pass.
+- **Leave the car in the village.** Visitors' vehicles are banned from the track to protect the rock. A few with an exemption still pass, so step to one side when you hear one.
 - **Stay off the formations.** The rock is soft sediment that breaks under a boot. Climbing it speeds up the erosion that made it, and loose pieces fall.
 - **Go slowly at altitude.** Purmamarca sits at about 2,300 metres. If you came up from Jujuy city that morning, walk slower than you want to and drink often.
 - **Carry everything.** There are no shops or taps along the loop. Bring water, a hat and sunscreen, because the sun is strong at this height even when the air feels cool.
 - **Greet people.** Some residents live along the edges of the route. A "buen día" goes a long way in a village this small.
 
-There is no ticket booth or ticket office, so no queue either. Just start walking.
+There is a small entry fee, introduced in 2024 and collected at a control point where the path leaves the village. Bring cash.
 
 ## Pairing it with the village
 

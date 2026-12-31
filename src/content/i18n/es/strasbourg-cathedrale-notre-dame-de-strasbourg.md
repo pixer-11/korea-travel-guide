@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-cathedrale-notre-dame-de-strasbourg
-srcHash: '4886e7274c3e'
+srcHash: '6905ead7c331'
 title: 'Catedral de Notre-Dame de Estrasburgo: Guía de viaje'
 description: La catedral de Estrasburgo es una iglesia parroquial en activo con un rosetón, un reloj astronómico y una aguja de 142 metros que dominó los skylines de Europa durante siglos, y la entrada para recorrerla es gratuita.
 quickAnswer: La catedral de Estrasburgo es una iglesia parroquial en activo con un rosetón, un reloj astronómico y una aguja de 142 metros que dominó los skylines de Europa durante siglos, y la entrada para recorrerla es gratuita. Visítala justo a la apertura, a las 8:30am, entre semana y siempre que no sea una festividad religiosa, para encontrar la nave casi vacía, ya que los fines de semana la plaza se llena de grupos turísticos de mediodía a 5pm. Reserva entre 45 minutos y una hora para el interior, más si subes a la plataforma o presencias la animación del reloj a las 12:30pm.
@@ -32,7 +32,7 @@ Si vienes desde la plaza Kléber, sigue a la multitud y guíate por la aguja. Aq
 
 ## Qué ver en el interior
 
-Cruza el pórtico oeste y la luz cambia al instante, filtrada en azul y rojo a través de algunas de las vidrieras más antiguas de Europa que aún conservan su tracería original, incluidas las ventanas románicas de los brazos del transepto y de la nave lateral norte. Camina hacia el crucero para ver el reloj astronómico, un artilugio de madera y latón con autómatas, esferas zodiacales y un gallo mecánico. Su caja del siglo XVI alberga un mecanismo construido por Jean-Baptiste Schwilgué entre 1838 y 1842. La película introductoria empieza a mediodía, excepto los domingos, y los autómatas entran en acción a las 12:30pm. Las entradas para esta visita aparte se venden en el pórtico sur y, en temporada alta, conviene reservar con antelación.
+Cruza el pórtico oeste y la luz cambia al instante, filtrada en azul y rojo a través de algunas de las vidrieras más antiguas de Europa que aún conservan su tracería original, incluidas las ventanas románicas de los brazos del transepto y de la nave lateral norte. Camina hacia el crucero para ver el reloj astronómico, un artilugio de madera y latón con autómatas, esferas zodiacales y un gallo mecánico. Su caja del siglo XVI alberga un mecanismo construido por Jean-Baptiste Schwilgué entre 1838 y 1842. La película introductoria empieza a mediodía, excepto los domingos, y los autómatas entran en acción a las 12:30pm. Las entradas para esta visita aparte se venden solo el mismo día y no se pueden reservar: de 10:00 a 11:00 en las tiendas de la catedral y, a partir de las 11:30, en la entrada Saint-Michel, en la Place du Château.
 
 Cerca de ahí, el Pilar de los Ángeles, tallado hacia 1230, muestra el Juicio Final en niveles de figuras que tocan trompetas. Si te animas a subir los 330 escalones de la escalera de caracol, la plataforma bajo la aguja ofrece vistas a la altura de los tejados sobre el barrio de Petite France y la llanura del Rin en dirección a la Selva Negra (Black Forest). Abre todo el año salvo el 1 de enero, el 1 de mayo y el 25 de diciembre: de octubre a marzo, de 10:00 a 13:00 y de 13:30 a 18:00; de abril a septiembre, de 9:30 a 13:00 y de 13:30 a 20:00. La última subida es 45 minutos antes del cierre de la tarde. Los menores de 18 años deben hacer la subida acompañados de un adulto responsable. La subida se paga aparte y no está incluida en la visita gratuita de la nave.
 

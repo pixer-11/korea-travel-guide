@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-toronto-skyline-viewpoint
-srcHash: '47433ab4a70c'
+srcHash: '7d55da03ba16'
 title: 'Mirador del horizonte de Toronto (Toronto Skyline Viewpoint): guía de viaje (4.8★)'
 description: 'En un embarcadero de las islas de Toronto, al otro lado de la bahía interior y frente al centro, este mirador ofrece el horizonte completo de la ciudad con la Torre CN en el medio. 4.8★ (1,500 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mirador del horizonte de Toronto (Toronto Skyline Viewpoint) se encuentra en un embarcadero de las islas de Toronto (Toronto Islands), al otro lado de la bahía interior y frente al centro. Desde allí se contempla el horizonte completo de la ciudad, con la Torre CN (CN Tower) en el centro. Para llegar hay que tomar uno de los ferris municipales en la terminal Jack Layton Ferry Terminal, situada al final de Bay Street; la estación Union Station, de la Línea 1, queda a pocos minutos a pie. Lo ideal es ir a última hora de la tarde y quedarse hasta el anochecer. Antes de salir, consulte el horario de ferris de la temporada.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Si solo le interesan la vista y el trayecto de ida y vuelta en ferri, bastará con una hora y media aproximadamente. Si además quiere recorrer a pie o en bicicleta Centre Island, Ward's Island y Hanlan's Point, calcule entre dos y cuatro horas.
   - q: ¿Funcionan los ferris todo el año?
-    a: Sí, aunque el horario varía según la temporada. En los meses fríos el servicio se reduce al mínimo y algunas rutas tienen menos salidas. Antes de ir, consulte el horario de ferris del Ayuntamiento de Toronto (City of Toronto) correspondiente al mes en curso, sobre todo si quiere organizar la visita en torno a la puesta de sol.
+    a: Sí, aunque el horario varía según la temporada. De mediados de abril a mediados de octubre hay barcos a Centre Island, Hanlan's Point y Ward's Island; el resto del año solo funciona la ruta de Ward's Island. Antes de ir, consulte el horario de ferris del Ayuntamiento de Toronto (City of Toronto) correspondiente al mes en curso, sobre todo si quiere organizar la visita en torno a la puesta de sol.
   - q: ¿Cómo se evitan las largas colas del ferri?
     a: Compre los billetes por adelantado en la web del Ayuntamiento de Toronto; así se ahorrará la cola de la taquilla. En las tardes concurridas de verano, emprenda el regreso un poco antes de que termine la puesta de sol o tome el barco en un embarcadero más tranquilo, como el de Ward's Island.
 ---
@@ -36,7 +36,7 @@ Cómo llegar en transporte público:
 - Camine hacia el sur por Bay Street, pasando bajo las vías del tren y la autopista Gardiner Expressway, hasta llegar a Queens Quay. Se tarda unos 10–15 minutos.
 - Los tranvías que recorren Queens Quay también paran cerca del final de Bay Street.
 
-Los ferris cubren tres embarcaderos de las islas: Centre Island, Ward's Island y Hanlan's Point. El trayecto es breve y suele durar alrededor de un cuarto de hora. A la vuelta, colóquese en la cubierta exterior: es entonces cuando el horizonte va creciendo ante sus ojos.
+De mediados de abril a mediados de octubre, los ferris cubren tres embarcaderos de las islas: Centre Island, Ward's Island y Hanlan's Point. El trayecto es breve y suele durar alrededor de un cuarto de hora. A la vuelta, colóquese en la cubierta exterior: es entonces cuando el horizonte va creciendo ante sus ojos.
 
 Desde los muelles de Harbourfront salen también taxis acuáticos privados. Son más caros, pero permiten evitar la cola principal del ferri.
 
@@ -56,7 +56,7 @@ El mirador es solo una parada dentro de una excursión más amplia. Las islas de
 - **Ward's Island**: más tranquila. Alberga una pequeña comunidad residencial de casitas y un paseo de tablas junto al lago.
 - **Hanlan's Point**: el extremo occidental. Tiene una larga playa de arena y desde ella se ven de cerca los aviones que aterrizan en el aeropuerto Billy Bishop Toronto City Airport.
 
-Las tres zonas están unidas por senderos, de modo que puede desembarcar en un muelle y regresar desde otro. A pie, el recorrido lleva bastante tiempo; en bicicleta resulta más sencillo cubrirlo entero.
+Las tres zonas están unidas por senderos, de modo que, cuando funcionan las tres rutas, puede desembarcar en un muelle y regresar desde otro. A pie, el recorrido lleva bastante tiempo; en bicicleta resulta más sencillo cubrirlo entero.
 
 Para una visita sin prisas que culmine con la vista, calcule entre dos y cuatro horas. Si solo quiere la foto del horizonte, el viaje de ida y vuelta le llevará alrededor de una hora y media.
 

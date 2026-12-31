@@ -34,18 +34,19 @@ tags:
   - "night view"
 quickAnswer: "Giant Wild Goose Pagoda stands inside Da Ci'en Temple in Xi'an's Yanta District, a short walk from Dayanta Station on Metro Lines 3 and 4. Plan on 1.5–2 hours for the temple courtyards and the climb. Stay into the evening for the fountain show in the North Square and the lit-up pedestrian avenue to the south."
 faq:
-  - q: "How do I get to the Giant Wild Goose Pagoda by metro?"
-    a: "Take Line 3 or Line 4 to Dayanta Station. The temple's South Square is a short walk away."
-  - q: "How long should I spend there?"
-    a: "Allow 1.5–2 hours for the temple halls, the Xuanzang Memorial Hall and the climb. Add time in the evening if you want to see the North Square fountain and walk Datang Everbright City."
-  - q: "Can you climb the pagoda?"
-    a: "Yes. A wooden stair goes up through all seven levels. The climb is ticketed separately from temple entry, and the booth at the gate shows current prices."
-  - q: "What is the best time of day to visit?"
-    a: "Arriving at opening usually beats the tour groups. Late afternoon also works well because you can stay on for the fountain and the lit avenue. Hours change with the season, so check the official listing first."
-  - q: "What else is nearby?"
-    a: "Shaanxi History Museum is about 1 km northwest. Tang Paradise is just east, and the Datang Everbright City pedestrian avenue runs south from the temple."
+  - q: How do I get to the Giant Wild Goose Pagoda by metro?
+    a: Take Line 3 or Line 4 to Dayanta Station. The temple's South Square is a short walk away.
+  - q: How long should I spend there?
+    a: Allow 1.5–2 hours for the temple halls, the Xuanzang Memorial Hall and the climb. Add time in the evening if you want to see the North Square fountain and walk Datang Everbright City.
+  - q: Can you climb the pagoda?
+    a: Yes. A wooden stair goes up through all seven levels. The climb is ticketed separately from temple entry, and the booth at the gate shows current prices.
+  - q: What is the best time of day to visit?
+    a: Arriving at opening usually beats the tour groups. Late afternoon also works well because you can stay on for the fountain and the lit avenue. Hours change with the season, so check the temple's own notices first.
+  - q: What else is nearby?
+    a: Shaanxi History Museum is about 1 km northwest. Tang Paradise is just east, and the Datang Everbright City pedestrian avenue runs south from the temple.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Seven storeys of Tang brick
@@ -67,7 +68,7 @@ Climbing the pagoda is ticketed separately from temple entry; the gate booth lis
 
 ## Getting there and what's around it
 
-Take the Metro to **Dayanta Station**, which is served by Lines 3 and 4. The temple's South Square is a few minutes' walk from the station. Opening hours shift through the year, so check the official listing before you go.
+Take the Metro to **Dayanta Station**, which is served by Lines 3 and 4. The temple's South Square is a few minutes' walk from the station. Opening hours shift through the year, so check the temple's own notices before you go.
 
 Nearby:
 

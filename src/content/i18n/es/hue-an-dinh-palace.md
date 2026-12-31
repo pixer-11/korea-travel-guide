@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hue-an-dinh-palace
-srcHash: '6634e5f10c5d'
+srcHash: '0d2b3dfb834f'
 title: 'Palacio An Dinh: guía de viaje de Hue (4.5★)'
 description: El Palacio An Dinh se encuentra en el 179 de Phan Đình Phùng, en el barrio de Thuận Hóa, al sur del río de los Perfumes, en Hue. Con 4.5★ (3,254 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
-quickAnswer: En el 179 de Phan Đình Phùng, en el barrio de Thuận Hóa y al sur del río de los Perfumes, se levanta el Palacio An Dinh de Hue. A comienzos del siglo XX fue la residencia de los últimos emperadores de Vietnam. Hoy el visitante puede recorrer sus estancias de época restauradas y contemplar obras de arte. Abre todos los días de 7am a 5pm. Los fines de semana la afluencia alcanza su punto máximo entre las 8am–11am, así que conviene evitar esa franja.
+quickAnswer: 'En el 179 de Phan Đình Phùng, en el barrio de Thuận Hóa y al sur del río de los Perfumes, se levanta el Palacio An Dinh de Hue. A comienzos del siglo XX fue la residencia de los últimos emperadores de Vietnam. Hoy el visitante puede recorrer sus estancias de época restauradas y contemplar obras de arte. Abre todos los días: a las 6:30am desde mediados de marzo hasta mediados de octubre y a las 7am el resto del año. Los fines de semana la afluencia alcanza su punto máximo entre las 8am–11am, así que conviene evitar esa franja.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Palacio An Dinh?
-    a: La previsión de afluencia solo señala una franja de mayor concurrencia, que va de 8am a 11am los fines de semana, y no identifica ningún periodo especialmente tranquilo. Para esquivar las horas punta, lo mejor es ir entre semana o, si va en fin de semana, llegar justo a la apertura de las 7am o pasadas las 11am.
+    a: La previsión de afluencia solo señala una franja de mayor concurrencia, que va de 8am a 11am los fines de semana, y no identifica ningún periodo especialmente tranquilo. Para esquivar las horas punta, lo mejor es ir entre semana o, si va en fin de semana, llegar justo a la apertura o pasadas las 11am.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 7am a 5pm todos los días de la semana y no cierra ningún día.
+    a: Abre todos los días de la semana. Desde mediados de marzo hasta mediados de octubre abre a las 6:30am y las entradas se venden hasta las 5:30pm; el resto del año abre a las 7am y las entradas se venden hasta las 5pm.
   - q: ¿Cuánto tiempo lleva la visita?
     a: La mayoría de los visitantes necesita entre 45 minutos y una hora. Es tiempo suficiente para ver el edificio principal, los murales, las exposiciones y el jardín.
   - q: ¿Cómo se llega desde la Ciudadela?
@@ -37,9 +37,9 @@ Quien haya visitado la tumba de Khải Định reconocerá aquí su gusto por la
 
 ## Cuándo cruzar la puerta de Phan Đình Phùng
 
-Las mañanas de fin de semana son el momento más concurrido. Según la previsión de afluencia, el pico se concentra entre las 8am–11am, y quien llegue entonces compartirá la sala de los murales con grupos. Si va en sábado o domingo, lo ideal es acudir después de las 11am o presentarse directamente a la apertura de las 7am, antes de que se forme la aglomeración.
+Las mañanas de fin de semana son el momento más concurrido. Según la previsión de afluencia, el pico se concentra entre las 8am–11am, y quien llegue entonces compartirá la sala de los murales con grupos. Si va en sábado o domingo, lo ideal es acudir después de las 11am o presentarse directamente a la apertura, antes de que se forme la aglomeración.
 
-El palacio abre todos los días de 7am a 5pm y no tiene día de cierre. Procure llegar hacia las 4pm para no tener que apresurarse en la última hora. Algunos consejos prácticos:
+El palacio abre a diario a las 6:30am desde mediados de marzo hasta mediados de octubre y a las 7am el resto del año, y no tiene día de cierre. Procure llegar hacia las 4pm para no tener que apresurarse al final del día. Algunos consejos prácticos:
 
 - **Entradas:** se compran en la taquilla situada junto a la entrada, donde figura el precio vigente. Lo más sencillo es pagar en đồng vietnamitas.
 - **Vestimenta:** al tratarse de una antigua residencia real, lo apropiado es llevar los hombros cubiertos.

@@ -56,7 +56,7 @@ quickAnswer: >-
   want a proper sit-down meal away from Sentosa's tourist strip.
 faq:
   - q: How do I get to Fiamma without a car?
-    a: Take the Sentosa Express monorail from VivoCity to Waterfront Station, then a taxi, ride-hail, or Sentosa shuttle to Capella Singapore at 1 The Knolls. It's on the island's quieter eastern side, away from the main monorail stops.
+    a: Take the Sentosa Express monorail from VivoCity to Resorts World Station, then a taxi, ride-hail, or Sentosa shuttle to Capella Singapore at 1 The Knolls. It's on the island's quieter eastern side, away from the main monorail stops.
   - q: Do I need a reservation?
     a: Yes. As a hotel restaurant inside Capella Singapore, Fiamma is best booked in advance directly through the hotel rather than relying on a walk-in table.
   - q: What kind of food does Fiamma serve?
@@ -67,7 +67,7 @@ faq:
     a: Tanjong Beach and Sentosa's eastern boardwalk trails are both close by and make a good calmer pairing with dinner, away from the busier western attractions like Siloso Beach and Universal Studios.
 aiGenerated: true
 galleryAddedOn: '2026-11-08'
-updatedDate: '2026-11-18'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -78,7 +78,7 @@ With a 4.8 rating across 842 reviews, it has built a loyal following without bec
 
 ## Getting there
 
-The address is 1 The Knolls, Singapore 098297, inside the Capella Singapore compound. If you're coming from mainland Singapore, take the Sentosa Express monorail from VivoCity (Level 3, HarbourFront) to Waterfront Station, then transfer to a Sentosa shuttle bus or taxi/ride-hail for the final stretch, Capella sits away from the main monorail loop, closer to Sentosa's quieter eastern coastline near Tanjong Beach.
+The address is 1 The Knolls, Singapore 098297, inside the Capella Singapore compound. If you're coming from mainland Singapore, take the Sentosa Express monorail from VivoCity (Level 3, HarbourFront) to Resorts World Station, then transfer to a Sentosa shuttle bus or taxi/ride-hail for the final stretch, Capella sits away from the main monorail loop, closer to Sentosa's quieter eastern coastline near Tanjong Beach.
 
 A taxi or private-hire car directly from HarbourFront or the airport is the simplest option and typically takes 20–30 minutes depending on traffic and the causeway queue onto the island. If you're already staying on Sentosa, ask your hotel concierge about the shuttle schedule to Capella, since public buses on the island run a fixed loop that doesn't stop right at the hotel gate.
 

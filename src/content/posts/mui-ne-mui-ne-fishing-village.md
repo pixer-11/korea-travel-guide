@@ -34,28 +34,18 @@ quickAnswer: >-
   budget 45–60 minutes, more if you eat at a nearby seafood stall.
 faq:
   - q: What time should I arrive at Mui Ne Fishing Village?
-    a: >-
-      Aim for 5:30am–7am, when boats return and the catch is unloaded and sold.
-      By mid-morning the harbor is much quieter and less active.
+    a: Aim for 5:30am–7am, when boats return and the catch is unloaded and sold. By mid-morning the harbor is much quieter and less active.
   - q: Is there an entrance fee?
-    a: >-
-      No, walking along the harbor and shoreline is free. You'll only spend
-      money if you buy fresh seafood or eat at one of the nearby stalls.
+    a: No, walking along the harbor and shoreline is free. You'll only spend money if you buy fresh seafood or eat at one of the nearby stalls.
   - q: How do I get there without a tour?
-    a: >-
-      Rent a motorbike or take a taxi to Huỳnh Thúc Kháng street in Mui Ne. It's
-      roughly 10–15 minutes from the main beach road, Nguyen Dinh Chieu.
+    a: Rent a motorbike or take a taxi to Huỳnh Thúc Kháng street in Mui Ne. It's roughly 10–15 minutes from the main beach road, Nguyen Dinh Chieu.
   - q: How long should I spend here?
-    a: >-
-      Plan for 45–60 minutes to walk the harbor and watch the unloading, longer
-      if you stop to eat freshly caught seafood at a stall nearby.
+    a: Plan for 45–60 minutes to walk the harbor and watch the unloading, longer if you stop to eat freshly caught seafood at a stall nearby.
   - q: What else can I see nearby?
-    a: >-
-      The Mui Ne sand dunes and Fairy Stream are both a short drive away, making
-      it easy to combine into one morning outing.
+    a: The red sand dunes and Fairy Stream are a short drive away and the white dunes are nearly 30 km out, so you can still combine them into one morning outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -79,7 +69,7 @@ The smell is briny and sharp, diesel, salt, and fish all at once. It's not manic
 
 ## Getting there
 
-The village sits along Huỳnh Thúc Kháng street in Mui Ne, Binh Thuan province, a short stretch of coast easy to reach from the town's main resort strip.
+The village sits along Huỳnh Thúc Kháng street in Mui Ne, Lam Dong province (formerly Binh Thuan), a short stretch of coast easy to reach from the town's main resort strip.
 
 Most visitors arrive by rented motorbike or taxi from their hotel. There's no train or bus stop directly at the harbor. If you're staying along Nguyen Dinh Chieu, the main beach road, it's typically a 10–15 minute ride.
 
@@ -115,7 +105,7 @@ Because this is a well-known stop on the Mui Ne circuit, expect other visitors a
 
 ## Nearby to combine
 
-The Mui Ne sand dunes (both red and white) and the Fairy Stream are both a short drive away, making this an easy add-on to a half-day loop.
+The red sand dunes and the Fairy Stream are a short drive away, while the white dunes are nearly 30 km out, so this works well as part of a half-day loop.
 
 Many visitors pair a sunrise harbor visit with breakfast at a beachside café before heading to the dunes while the light is still soft. Budget the whole loop as a morning excursion rather than squeezing it into a single stop.
 

@@ -46,12 +46,7 @@ place:
 tags:
   - leipzig
   - top attraction
-quickAnswer: >-
-  The Stadtgeschichtliches Museum Leipzig, Altes Rathaus, is the city history
-  museum inside the Renaissance town hall on the Markt, Leipzig's central
-  square, and Leipzig Markt S-Bahn station is directly beneath it. It's open
-  Tuesday to Sunday from 10am to 6pm and closed on Mondays. Plan on 90 minutes
-  to two hours for the historic rooms and the collection.
+quickAnswer: The Stadtgeschichtliches Museum Leipzig, Altes Rathaus, is the city history museum inside the Renaissance town hall on the Markt, Leipzig's central square, and Leipzig Markt S-Bahn station is directly beneath it. It's open Tuesday to Sunday from 10am to 6pm and closed on Mondays and on 24 and 31 December. Plan on 90 minutes to two hours for the historic rooms and the collection.
 faq:
   - q: Is the Stadtgeschichtliches Museum in the Altes Rathaus open on Mondays?
     a: 'No. It''s closed on Mondays and open Tuesday to Sunday, 10am to 6pm.'
@@ -75,7 +70,7 @@ faq:
       Thomaskirche and Nikolaikirche are each about five minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2027-01-01'
 ---
 
 ## A town hall that never quite lines up
@@ -108,7 +103,7 @@ Everything else in the centre is a short walk away:
 
 ## Planning around the Markt
 
-The opening hours are straightforward: 10am to 6pm every day from Tuesday to Sunday, and closed all day Monday. Monday is when travellers most often get caught out, so put the Thomaskirche or a walk through the arcades on that day instead.
+The opening hours are straightforward: 10am to 6pm from Tuesday to Sunday, and closed all day Monday and on 24 and 31 December. Monday is when travellers most often get caught out, so put the Thomaskirche or a walk through the arcades on that day instead.
 
 This is a well-known museum on the city's busiest square, so don't expect it to be empty. A visit in the morning works well with the area's rhythm. Do the museum first, then go to the Thomaskirche for the afternoon. Check the Thomanerchor's website for its motet performances.
 

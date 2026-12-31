@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: leipzig-stadtgeschichtliches-museum-leipzig-altes-rathaus
-srcHash: '61fe172bee3f'
+srcHash: 'bf2f33c841b5'
 title: 'Museo de Historia de la Ciudad de Leipzig (Stadtgeschichtliches Museum Leipzig), Antiguo Ayuntamiento: guía de viaje'
 description: 'El Museo de Historia de la Ciudad de Leipzig ocupa el Antiguo Ayuntamiento (Altes Rathaus), un edificio renacentista situado en el Markt, la plaza central de Leipzig, justo encima de la estación de S-Bahn Leipzig Markt. 4.7★ (1,790 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Historia de la Ciudad de Leipzig (Stadtgeschichtliches Museum Leipzig) se encuentra en el Antiguo Ayuntamiento (Altes Rathaus), un edificio renacentista que se alza en el Markt, la plaza central de la ciudad. Justo debajo está la estación de S-Bahn Leipzig Markt. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Para recorrer las salas históricas y la colección conviene reservar entre 90 minutos y dos horas.
+quickAnswer: El Museo de Historia de la Ciudad de Leipzig (Stadtgeschichtliches Museum Leipzig) se encuentra en el Antiguo Ayuntamiento (Altes Rathaus), un edificio renacentista que se alza en el Markt, la plaza central de la ciudad. Justo debajo está la estación de S-Bahn Leipzig Markt. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes y los días 24 y 31 de diciembre. Para recorrer las salas históricas y la colección conviene reservar entre 90 minutos y dos horas.
 faq:
   - q: ¿Abre los lunes el Museo de Historia de la Ciudad, en el Antiguo Ayuntamiento?
     a: No. Los lunes permanece cerrado; el resto de la semana, de martes a domingo, abre de 10am a 6pm.
@@ -48,7 +48,7 @@ Todo lo demás que ofrece el centro queda a un breve paseo:
 
 ## Cómo organizar la visita al Markt
 
-El horario no tiene complicación: abre de martes a domingo, de 10am a 6pm, y cierra los lunes durante todo el día. Es precisamente el lunes cuando más viajeros se llevan una sorpresa, así que reserve ese día para la Thomaskirche o para pasear por las galerías comerciales.
+El horario no tiene complicación: abre de martes a domingo, de 10am a 6pm, y cierra los lunes durante todo el día, así como el 24 y el 31 de diciembre. Es precisamente el lunes cuando más viajeros se llevan una sorpresa, así que reserve ese día para la Thomaskirche o para pasear por las galerías comerciales.
 
 Al tratarse de un museo muy conocido en la plaza más concurrida de la ciudad, no espere encontrarlo vacío. Visitarlo por la mañana encaja bien con el ritmo de la zona: primero el museo y, por la tarde, la Thomaskirche. Consulte en la web del Thomanerchor las fechas de sus motetes.
 

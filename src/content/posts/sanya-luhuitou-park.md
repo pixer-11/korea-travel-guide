@@ -28,18 +28,12 @@ place:
 tags:
   - sanya
   - top attraction
-quickAnswer: >-
-  Luhuitou Park sits on a hill on the south side of Sanya city, best visited in
-  the late afternoon when the heat eases and the light turns gold over Sanya
-  Bay. Give yourself 1.5–2 hours to walk the paths up to the deer statue, take
-  in the panoramic viewpoints, and watch for the resident macaques along the
-  wooded trails. Bring water, sun protection, and small change for the cable car
-  if you'd rather ride than climb.
+quickAnswer: Luhuitou Park sits on a hill on the south side of Sanya city, best visited in the late afternoon when the heat eases and the light turns gold over Sanya Bay. Give yourself 1.5–2 hours to walk the paths up to the deer statue, take in the panoramic viewpoints, and watch for the resident macaques along the wooded trails. Bring water, sun protection, and small change for the sightseeing cart if you'd rather ride than climb.
 faq:
   - q: How long should I plan for a visit to Luhuitou Park?
     a: About 1.5–2 hours covers the walk up, time at the deer statue and summit viewpoint, and a stroll along the lower paths.
-  - q: Is it better to walk up or take the cable car?
-    a: Walking is scenic but steep and hot midday; the cable car or shuttle is a common, practical choice if you're visiting outside the cooler morning or evening hours.
+  - q: Is it better to walk up or take the sightseeing cart?
+    a: Walking is scenic but steep and hot midday; the sightseeing cart is a common, practical choice if you're visiting outside the cooler morning or evening hours.
   - q: Are the monkeys in the park dangerous?
     a: They're generally used to people but still wild. Don't hand-feed them or dangle food and bags, and keep some distance.
   - q: What's the best time of day to see the view?
@@ -48,24 +42,24 @@ faq:
     a: Taxi or ride-hailing apps from Dadonghai or Sanya Bay take about 15–20 minutes; local buses also serve the area near the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
 Luhuitou Park is Sanya's hilltop balcony, the place locals point to when they want you to see the whole city at once. From the summit you get a 360-degree sweep: Sanya Bay curving into the South China Sea on one side, the city's high-rises and harbor on the other, and green ridges rolling off toward the horizon.
 
-The park's name means "deer turns its head," tied to a Li ethnic folk legend about a hunter, a deer, and a transformation into a beautiful woman. That story is carved into the giant bronze deer-and-hunter statue crowning the hill, which has become the unofficial symbol of Sanya itself.
+The park's name means "deer turns its head," tied to a Li ethnic folk legend about a hunter, a deer, and a transformation into a beautiful woman. That story is carved into the giant stone deer-and-hunter statue crowning the hill, which has become the unofficial symbol of Sanya itself.
 
 ## Getting there
 
-The park sits in Jiyang District, on 鹿岭路 (Luling Road), on the hill separating Sanya Bay from the Sanya River mouth. Most visitors arrive by taxi or ride-hailing app from downtown Sanya or the Dadonghai and Sanya Bay hotel strips, a ride of roughly 15–20 minutes.
+The park sits in Jiyang District, on 鹿岭路 (Luling Road), on a hill that juts into the sea south of the city center, across the Sanya River. Most visitors arrive by taxi or ride-hailing app from downtown Sanya or the Dadonghai and Sanya Bay hotel strips, a ride of roughly 15–20 minutes.
 
-Local buses also stop near the entrance if you're watching your budget. Once inside, you can walk the paved paths up, or pay for the cable car / sightseeing shuttle that shortens the climb considerably, worth it if you're visiting midday or with kids.
+Local buses also stop near the entrance if you're watching your budget. Once inside, you can walk the paved paths up, or pay for the sightseeing cart that shortens the climb considerably, worth it if you're visiting midday or with kids.
 
 ## What to see and do
 
-The main draw is the summit plaza with its huge bronze deer statue, framed against sea and skyline. It's the spot everyone photographs, and for good reason: on a clear day the view stretches from Luhuitou Peninsula to the Sanya city center.
+The main draw is the summit plaza with its huge stone deer statue, framed against sea and skyline. It's the spot everyone photographs, and for good reason: on a clear day the view stretches from Luhuitou Peninsula to the Sanya city center.
 
 On the way up, keep an eye out for the park's resident monkeys, which move through the trees along several stretches of trail. They're used to visitors but still wild, so:
 
@@ -85,7 +79,7 @@ Sunset is the park's signature moment. The bay turns copper and the city lights 
 
 Go in the late afternoon rather than late morning. The heat is brutal by 11am, and the summit viewpoint gets hazy in the middle of the day before clearing again near dusk.
 
-Entry is typically paid at a gate booth, with cash and mobile payment (Alipay/WeChat Pay) both accepted, confirm current ticket prices and hours before you go, since these can shift seasonally. If you're not up for the full climb, the cable car or shuttle is a normal, unremarkable choice here, not a tourist shortcut to feel embarrassed about.
+Entry has been free since July 2022, with tickets booked in the visitor's own name through the park's WeChat or Alipay mini program, so bring your ID or passport. If you're not up for the full climb, the sightseeing cart is a normal, unremarkable choice here, not a tourist shortcut to feel embarrassed about.
 
 Wear real shoes, not sandals. The paths are paved but steep in sections. Carry your own water rather than relying on vendors partway up, and pack it out; bins thin out near the top.
 

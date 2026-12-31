@@ -39,6 +39,7 @@ faq:
     a: Ban Hieu waterfall, Kho Muong cave, the bamboo water wheels near Ban Cong and the weekly Pho Doan market are all within the Pu Luong area. Lodges can arrange bicycles or guides.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Limestone towers rise straight out of rice paddies. Thai and Muong stilt houses sit on the slopes between them, and a single valley road follows the Luong river below. This is the course of the Vietnam Jungle Marathon: Pu Luong, a nature reserve in the western hills of Thanh Hoa province where the path is often dirt, stone or a raised paddy wall.
@@ -76,7 +77,7 @@ The second is the rice terraces. They step down the hillsides around villages su
 
 There is no airport or railway inside the reserve. Everything ends on a mountain road.
 
-- **From Hanoi:** about 160–180 km, usually 4–5 hours by car or minibus, often routed via Mai Chau in Hoa Binh province. Most homestays arrange private transfers or shared vans.
+- **From Hanoi:** about 160–180 km, usually 4–5 hours by car or minibus, often routed via Mai Chau in Phu Tho province (formerly Hoa Binh). Most homestays arrange private transfers or shared vans.
 - **From Thanh Hoa city:** the city sits on the North–South railway, and Tho Xuan Airport serves the province with domestic flights. From either one, the road climbs west toward Ba Thuoc in roughly 3 hours.
 - **Within the reserve:** motorbike taxis (xe ôm) and lodge vehicles cover the gaps between villages. There is no public transport worth relying on.
 

@@ -39,9 +39,9 @@ tags:
 quickAnswer: Sarmiento House is a small museum on an island in the Tigre Delta. It preserves the riverside cabin of Domingo Faustino Sarmiento, Argentina's 19th-century president, and you reach it only by passenger boat from Tigre's Estación Fluvial. It opens Wednesday to Sunday, 10am–6pm, and is closed Monday and Tuesday, so plan a half day around the boat.
 faq:
   - q: How do I get to Sarmiento House from Buenos Aires?
-    a: Take the Mitre line train from Retiro to Tigre. Then go to the Estación Fluvial and catch a lancha colectiva (shared passenger boat) up the Río Sarmiento. Ask the crew to stop at Casa de Sarmiento.
+    a: Take the Mitre line train from Retiro to Tigre (suspended from 4 January to 9 February 2027 for track works). Then go to the Estación Fluvial and catch a lancha colectiva (shared passenger boat) up the Río Sarmiento. Ask the crew to stop at Casa de Sarmiento.
   - q: What days is Sarmiento House open?
-    a: It opens Wednesday to Sunday, 10am–6pm, and is closed Monday and Tuesday. Hours can change by season and on holidays, so check the official listing before you go.
+    a: It opens Wednesday to Sunday, 10am–6pm, and is closed Monday and Tuesday. Hours can change by season and on holidays, so check with the museum before you go.
   - q: How long should I plan for the visit?
     a: Plan about two hours at the site. With the train and the boat ride each way, a round trip from Buenos Aires easily fills half a day.
   - q: What will I actually see there?
@@ -50,6 +50,7 @@ faq:
     a: Back in Tigre, the Puerto de Frutos market and the Museo de Arte Tigre are both close to the Estación Fluvial. Riverside recreos along the Río Sarmiento route are good places to eat.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A house kept under glass
@@ -62,7 +63,7 @@ Sarmiento was a writer, educator and president. He championed the delta islands 
 
 Getting there takes some planning, because no road reaches the house:
 
-- **To Tigre:** take the Mitre line train from Retiro to Tigre station. The Tren de la Costa is the slower, more scenic option.
+- **To Tigre:** take the Mitre line train from Retiro to Tigre station, unless the line is suspended for track works. The Tren de la Costa is the slower, more scenic option.
 - **To the house:** walk to the Estación Fluvial, the river boat terminal beside the station. Buy a ticket on a lancha colectiva, the shared passenger boat, going up the Río Sarmiento.
 - **Tell the crew** that you want the Casa de Sarmiento stop. Boats stop at private docks along the way only when someone asks.
 
@@ -70,7 +71,7 @@ The ride runs through the first section of the delta. You pass stilted houses, r
 
 ## Timing your visit
 
-It opens Wednesday to Sunday, 10am–6pm. It is closed Monday and Tuesday. Museum hours shift through the year and on public holidays, so check the official listing for the current month before you board a boat.
+It opens Wednesday to Sunday, 10am–6pm. It is closed Monday and Tuesday. Museum hours shift through the year and on public holidays, so check with the museum before you board a boat.
 
 Check the return boat times with the ticket office in Tigre before you leave, because evening boats run less often than daytime ones. Boats are generally busiest on weekends and holidays, when Buenos Aires day-trippers head upriver. A weekday visit makes for an easier trip, and in the summer heat of January and February the enclosure and shaded grounds are most pleasant in the morning.
 

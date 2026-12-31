@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alice-springs-anzac-hill
-srcHash: 'a9aff1b79f35'
+srcHash: 'd271431ae454'
 title: 'ANZAC Hill: guía de viaje de Alice Springs (4.6★)'
 description: En el extremo norte del centro de Alice Springs se alza ANZAC Hill, un mirador gratuito coronado por un monumento a los caídos que se inauguró el Día de Anzac de 1934. Con 4.6★ (1,206 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el extremo norte del centro de Alice Springs se alza ANZAC Hill, un mirador gratuito en lo alto de una colina. Lo corona un monumento a los caídos que se inauguró el Día de Anzac de 1934 y está abierto las 24 horas. El mejor momento para ir es el atardecer, cuando los MacDonnell Ranges se tiñen de color. Los fines de semana, las horas más tranquilas van de 7am a 9am. Se puede subir en coche hasta el aparcamiento de la cima o a pie por el empinado sendero Lions Walk, que parte de Wills Terrace.
@@ -26,9 +26,9 @@ Fíjese en la hendidura de esa muralla. Es Heavitree Gap, el paso por el que la 
 
 ## El monumento y el nombre
 
-En la cumbre se yergue un obelisco de piedra que se inauguró el Día de Anzac de 1934. Las placas que lo rodean rinden hoy homenaje también a los australianos que combatieron en conflictos posteriores. Cada 25 de abril, la ciudad celebra aquí mismo, junto al obelisco, la ceremonia del alba del Día de Anzac.
+En la cumbre se yergue un obelisco de piedra que se inauguró el Día de Anzac de 1934. Las placas que lo rodean rinden hoy homenaje también a los australianos que combatieron en conflictos posteriores. El 25 de abril la ciudad conmemora el Día de Anzac, y la ceremonia del alba es en el monumento a los caídos del cementerio Garden Cemetery, no aquí arriba.
 
-La colina tiene además un nombre más antiguo. Los arrernte, propietarios tradicionales de las tierras de Alice Springs, la llaman Untyeyetweleye, y así figura en los carteles junto al nombre en inglés. Recuerde que la cima es un lugar de memoria y no solo un rincón para hacer fotos.
+La colina tiene además un nombre más antiguo. Los arrernte, propietarios tradicionales de las tierras de Alice Springs, la llaman Untyeyetwelye, y así figura en los carteles junto al nombre en inglés. Recuerde que la cima es un lugar de memoria y no solo un rincón para hacer fotos.
 
 ## Subir en coche o a pie
 

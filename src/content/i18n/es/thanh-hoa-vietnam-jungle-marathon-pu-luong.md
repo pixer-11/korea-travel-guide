@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: thanh-hoa-vietnam-jungle-marathon-pu-luong
-srcHash: 'b059aca26409'
+srcHash: 'cb98d5351947'
 title: 'Vietnam Jungle Marathon (Pu Luong): fechas, inscripciones y sede (Thanh Hoa)'
 description: La Vietnam Jungle Marathon (Pu Luong) es una carrera de montaña que recorre la Reserva Natural de Pu Luong, en la provincia de Thanh Hoa, a unas 4–5 horas por carretera al suroeste de Hanói.
 quickAnswer: La Vietnam Jungle Marathon (Pu Luong) es una carrera de montaña que recorre la Reserva Natural de Pu Luong, en la provincia de Thanh Hoa, a unas 4–5 horas por carretera al suroeste de Hanói. Forma parte de la Vietnam Trail Series y cuenta con el respaldo del Comité Popular Provincial de Thanh Hoa. En su web oficial, el organizador del circuito publica la fecha, las distancias y las inscripciones. Los corredores suelen alojarse en casas de familia y ecoalojamientos del distrito de Ba Thuoc.
@@ -53,7 +53,7 @@ La segunda son las terrazas de arroz, que descienden escalonadas por las laderas
 
 Dentro de la reserva no hay aeropuerto ni ferrocarril: cualquier trayecto termina en una carretera de montaña.
 
-- **Desde Hanói:** unos 160–180 km, que en coche o minibús suelen llevar 4–5 horas, a menudo pasando por Mai Chau, en la provincia de Hoa Binh. La mayoría de las casas de familia organizan traslados privados o furgonetas compartidas.
+- **Desde Hanói:** unos 160–180 km, que en coche o minibús suelen llevar 4–5 horas, a menudo pasando por Mai Chau, en la provincia de Phu Tho (antes Hoa Binh). La mayoría de las casas de familia organizan traslados privados o furgonetas compartidas.
 - **Desde la ciudad de Thanh Hoa:** la ciudad está en la línea ferroviaria Norte–Sur, y el aeropuerto de Tho Xuan da servicio a la provincia con vuelos nacionales. Desde cualquiera de los dos, la carretera sube hacia el oeste, en dirección a Ba Thuoc, en unas 3 horas.
 - **Dentro de la reserva:** los mototaxis (xe ôm) y los vehículos de los alojamientos cubren los trayectos entre aldeas. No existe un transporte público con el que se pueda contar.
 

@@ -1,9 +1,6 @@
 ---
 title: 'The Coach Coffee Shop (Resorts World Sentosa WEAVE): Travel Guide'
-description: >-
-  The Coach Coffee Shop is a café inside Resorts World Sentosa's WEAVE precinct
-  at 26 Sentosa Gateway, on Sentosa island, best reached via Sentosa Express
-  (Waterfront Station) or on foot from Vivocity's Sentosa Boardwalk.
+description: The Coach Coffee Shop is a café inside Resorts World Sentosa's WEAVE precinct at 26 Sentosa Gateway, on Sentosa island, best reached via Sentosa Express (Resorts World Station) or on foot from Vivocity's Sentosa Boardwalk.
 country: Singapore
 region: Sentosa
 category: trendy
@@ -40,10 +37,10 @@ place:
 tags:
   - sentosa
   - trendy cafe
-quickAnswer: The Coach Coffee Shop is a café inside Resorts World Sentosa's WEAVE precinct at 26 Sentosa Gateway, on Sentosa island, best reached via Sentosa Express (Waterfront Station) or on foot from Vivocity's Sentosa Boardwalk. It's known for a coach/vintage-travel design theme, specialty coffee, and all-day brunch plates. Budget 45–75 minutes, and go on a weekday morning to avoid the resort's weekend crowds. With a 4.9 rating across 4,100+ reviews, it's genuinely well-visited, so plan around peak lunch and dinner rushes rather than expecting a quiet find.
+quickAnswer: The Coach Coffee Shop is a café inside Resorts World Sentosa's WEAVE precinct at 26 Sentosa Gateway, on Sentosa island, best reached via Sentosa Express (Resorts World Station) or on foot from Vivocity's Sentosa Boardwalk. It's known for a coach/vintage-travel design theme, specialty coffee, and all-day brunch plates. Budget 45–75 minutes, and go on a weekday morning to avoid the resort's weekend crowds. With a 4.9 rating across 4,100+ reviews, it's genuinely well-visited, so plan around peak lunch and dinner rushes rather than expecting a quiet find.
 faq:
   - q: How do I get to The Coach Coffee Shop without a car?
-    a: Take the Sentosa Express from Vivocity (Level 3, above HarbourFront MRT) to Waterfront Station, then walk a short distance to WEAVE at Resorts World Sentosa. Walking the Sentosa Boardwalk from HarbourFront is also an option, about 15–20 minutes.
+    a: Take the Sentosa Express from Vivocity (Level 3, above HarbourFront MRT) to Resorts World Station, then walk a short distance to WEAVE at Resorts World Sentosa. Walking the Sentosa Boardwalk from HarbourFront is also an option, about 15–20 minutes.
   - q: How much time should I budget for a visit?
     a: Around 45 minutes for coffee and a pastry, or 75–90 minutes if you're having a full brunch, plus extra time if visiting during a peak lunch or weekend rush.
   - q: Is it easy to get a table?
@@ -51,10 +48,10 @@ faq:
   - q: Do I need cash?
     a: No, card and mobile payment are standard across Resorts World Sentosa, and tipping isn't expected since service charge is usually included.
   - q: What's nearby if I want to combine the visit with other attractions?
-    a: The café is inside RWS's WEAVE precinct, close to Universal Studios Singapore, S.E.A. Aquarium, and the Sentosa Waterfront promenade, making it an easy stop before or after those attractions.
+    a: The café is inside RWS's WEAVE precinct, close to Universal Studios Singapore, the Singapore Oceanarium, and the Sentosa Waterfront promenade, making it an easy stop before or after those attractions.
 aiGenerated: true
 draft: true
-updatedDate: '2026-11-18'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -65,9 +62,9 @@ It works equally as a coffee stop between Sentosa attractions or as a sit-down b
 
 ## Getting there
 
-The address is 26 Sentosa Gateway, #01-224/225/226, Singapore 098138 — inside the WEAVE building at RWS, on Sentosa island. The simplest route from mainland Singapore is the Sentosa Express monorail from Vivocity (Level 3, above HarbourFront MRT interchange, served by the North East Line and Circle Line); alight at Waterfront Station, which puts you within a short walk of WEAVE.
+The address is 26 Sentosa Gateway, #01-224/225/226, Singapore 098138 — inside the WEAVE building at RWS, on Sentosa island. The simplest route from mainland Singapore is the Sentosa Express monorail from Vivocity (Level 3, above HarbourFront MRT interchange, served by the North East Line and Circle Line); alight at Resorts World Station, which puts you within a short walk of WEAVE.
 
-Alternatively, walk across the Sentosa Boardwalk from HarbourFront if you don't mind a 15–20 minute stroll, or take a taxi/ride-hail directly to RWS, where WEAVE is signposted among the resort's dining precincts. If you're combining the visit with Universal Studios Singapore, S.E.A. Aquarium, or the Waterfront promenade, the café makes a natural pause point since it's centrally placed within RWS rather than tucked off to one side.
+Alternatively, walk across the Sentosa Boardwalk from HarbourFront if you don't mind a 15–20 minute stroll, or take a taxi/ride-hail directly to RWS, where WEAVE is signposted among the resort's dining precincts. If you're combining the visit with Universal Studios Singapore, the Singapore Oceanarium, or the Waterfront promenade, the café makes a natural pause point since it's centrally placed within RWS rather than tucked off to one side.
 
 ## What to see / eat
 

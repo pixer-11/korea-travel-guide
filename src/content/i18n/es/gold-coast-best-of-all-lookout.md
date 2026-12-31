@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-best-of-all-lookout
-srcHash: '383d24d9699f'
+srcHash: '430e08d8e2b2'
 title: 'Best of All Lookout: guía de viaje de Gold Coast (4.8★)'
 description: En el interior montañoso de Gold Coast, al final de Repeater Station Road, en el Parque Nacional Springbrook, se encuentra Best of All Lookout, a una hora o algo más en coche desde la costa. Con 4.8★ (1,456 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el interior montañoso de Gold Coast, justo donde termina Repeater Station Road, en el Parque Nacional Springbrook, se encuentra Best of All Lookout. Desde la costa se llega en coche en una hora o algo más. Un breve paseo por la selva, de unos 600 metros entre ida y vuelta, pasa junto a centenarias hayas antárticas y desemboca en una plataforma con barandilla. Desde ella se contemplan el valle del Tweed, el Wollumbin (Mount Warning) y la costa en dirección a Byron Bay. Los fines de semana, entre las 9am y las 7pm, suele haber más gente, así que, si puede, vaya un día laborable por la mañana.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué se ve desde el mirador?
     a: Justo enfrente se alza el Wollumbin (Mount Warning), que surge del fondo de la caldera del antiguo volcán Tweed. A sus pies se extiende el valle del Tweed y, en los días despejados, la línea de costa se prolonga hacia Byron Bay. Las nubes bajas pueden ocultar todo el paisaje, así que consulte antes el pronóstico.
   - q: ¿Qué más hay cerca en Springbrook?
-    a: En la misma meseta se encuentran las cataratas Purling Brook, Canyon Lookout y las cataratas Goomoolahra. A la zona de Natural Bridge, conocida por su arco de roca y sus luciérnagas, se accede por otra carretera.
+    a: En la misma meseta se encuentran las cataratas Purling Brook (cerradas en parte por obras), Canyon Lookout y las cataratas Goomoolahra. A la zona de Natural Bridge, conocida por su arco de roca y sus luciérnagas, se accede por otra carretera.
 ---
 
 ## Al borde de la meseta
@@ -76,7 +76,7 @@ Los meses de invierno, más secos y despejados, suelen ofrecer las vistas lejana
 
 Best of All es la última parada lógica: como la carretera termina aquí, de camino se pasa por los demás atractivos de la meseta. Merece la pena combinar los siguientes:
 
-- **Cataratas Purling Brook:** una cascada de gran altura con un sendero circular que baja hasta la garganta.
+- **Cataratas Purling Brook:** una cascada de gran altura con un sendero circular que baja hasta la garganta. Parte del circuito, incluidos el paso elevado sobre la cascada y el mirador este, está cerrada por obras (del 30 de octubre de 2026 al 30 de septiembre de 2027).
 - **Canyon Lookout:** vistas que recorren el valle de arriba abajo en dirección a la costa.
 - **Cataratas Goomoolahra:** una parada breve, cerca de Repeater Station Road, donde el agua se precipita desde el borde de la meseta.
 - **Natural Bridge:** una zona independiente del parque a la que se llega por otra carretera, famosa por su arco de roca y por las luciérnagas que brillan al caer la noche.

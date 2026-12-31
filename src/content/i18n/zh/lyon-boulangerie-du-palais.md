@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lyon-boulangerie-du-palais
-srcHash: '73b037c1c9aa'
+srcHash: 'ad07891283cc'
 title: Boulangerie Du Palais：里昂旅行指南（4.3★）
 description: Boulangerie Du Palais 是里昂老城区（Vieux Lyon）一家亲民实惠、全天营业的面包店，位于法院街（Rue du Palais de Justice），每日 7:00–19:00 营业。4.3★（1,746 条评价）。游客怎么说、营业时间及实用建议，一文看懂。
 quickAnswer: Boulangerie Du Palais 是里昂老城区（Vieux Lyon）一家亲民实惠、全天营业的面包店，位于法院街（Rue du Palais de Justice），每日 7:00–19:00 营业。工作日刚开门时（7点到8点）人最少，周末则建议17点以后再去——务必避开周末10点到16点这段排队高峰。这里有各式糕点、水果挞、面包、披萨饼和三明治，方便带走，坐在河边慢慢享用。
@@ -15,7 +15,7 @@ faq:
   - q: 这里适合简单吃顿午饭吗，不只是买甜点？
     a: 没问题——除了牛角包和水果挞，这里还卖披萨饼、三明治和面包，完全可以当作一顿便捷的午餐，而不只是一家甜品店。
   - q: 如果想顺便安排一个上午的行程，附近有什么值得看的？
-    a: 圣让大教堂（Cathédrale Saint-Jean）步行五分钟即到，而富维耶圣母圣殿（Basilica of Notre-Dame de Fourvière）则可以从老城站乘坐缆车前往。
+    a: 圣让大教堂（Cathédrale Saint-Jean）步行五分钟即到，而富维耶圣母圣殿（Basilica of Notre-Dame de Fourvière）则可以在缆车运行时从老城站乘坐缆车前往。
 ---
 
 ## 为什么值得一去
@@ -52,9 +52,9 @@ faq:
 
 ## 附近还能看什么
 
-老城区（Vieux Lyon）值得慢慢闲逛。圣让大教堂（Cathédrale Saint-Jean）步行只要五分钟，教堂里的天文钟至今仍会准点报时。
+老城区（Vieux Lyon）值得慢慢闲逛。圣让大教堂（Cathédrale Saint-Jean）步行只要五分钟，教堂里的天文钟在12点、2点、3点和4点会启动人偶表演。
 
-再往山上走，富维耶圣母圣殿（Basilica of Notre-Dame de Fourvière）雄踞山顶，从老城站可以乘坐缆车前往，如果你想用步行“消耗”一下刚吃的糕点，也可以选择走一段更陡的山路上去。周边街道两旁是一栋栋文艺复兴风格的建筑，不少还藏着当年丝绸工人用来暗中运货的暗巷（traboules）。
+再往山上走，富维耶圣母圣殿（Basilica of Notre-Dame de Fourvière）雄踞山顶，从老城站可以乘坐缆车前往（2027年4月12日至6月14日停运），如果你想用步行“消耗”一下刚吃的糕点，也可以选择走一段更陡的山路上去。周边街道两旁是一栋栋文艺复兴风格的建筑，不少还藏着当年丝绸工人用来暗中运货的暗巷（traboules）。
 
 ## 像本地人一样逛面包店
 

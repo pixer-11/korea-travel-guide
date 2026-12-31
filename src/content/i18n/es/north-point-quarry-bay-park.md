@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: north-point-quarry-bay-park
-srcHash: 'e3104c06fe87'
+srcHash: 'dcef8b7c5ce5'
 title: 'Quarry Bay Park: Guía de viaje de North Point (4,2★)'
-description: 'Quarry Bay Park se encuentra en el paseo marítimo de North Point, junto a Hoi Tai Street, justo donde Quarry Bay se une al refugio para tifones de Kai Yuen Street. 4,2★ (1.658 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Quarry Bay Park se encuentra en el paseo marítimo de North Point, junto a Hoi Tai Street, justo donde Quarry Bay se une al refugio para tifones de Kai Yuen Street. Abre todos los días de 7:00 a 23:00, la entrada es gratuita y conviene visitarlo a primera hora de la mañana o después del atardecer, cuando la brisa del puerto suaviza la humedad. Vale la pena ir por las vistas del skyline hacia Kowloon, los bancos frente al puerto y las pistas deportivas, más que por jardines o flores.
+description: 'Quarry Bay Park se encuentra en el paseo marítimo de Quarry Bay, cerca de Hoi Tai Street, junto al complejo residencial Tai Koo Shing. 4,2★ (1.658 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Quarry Bay Park se encuentra en el paseo marítimo de Quarry Bay, cerca de Hoi Tai Street, junto al complejo residencial Tai Koo Shing. Abre todos los días de 7:00 a 23:00, la entrada es gratuita y conviene visitarlo a primera hora de la mañana o después del atardecer, cuando la brisa del puerto suaviza la humedad. Vale la pena ir por las vistas del skyline hacia Kowloon, los bancos frente al puerto y las pistas deportivas, más que por jardines o flores.
 faq:
   - q: ¿Cómo se llega a Quarry Bay Park?
-    a: 'Caminando unos 10-15 minutos desde la estación de metro Quarry Bay (líneas Island y Tseung Kwan O) por Kai Yuen Street, o bajando de un tranvía de King''s Road cerca de allí. No existe una entrada principal única: se puede acceder desde cualquier calle lateral en dirección a la barandilla del puerto.'
+    a: 'Caminando unos 10-15 minutos desde la estación Tai Koo (línea Island) o la estación de metro Quarry Bay (líneas Island y Tseung Kwan O), o bajando de un tranvía de King''s Road cerca de allí. No existe una entrada principal única: se puede acceder desde cualquier calle lateral en dirección a la barandilla del puerto.'
   - q: ¿Hay que pagar entrada?
     a: No. Es un parque público gratuito, abierto todos los días de 7:00 a 23:00.
   - q: ¿Cuál es el mejor momento para visitarlo?
@@ -15,10 +15,10 @@ faq:
   - q: ¿Puedo simplemente presentarme y usar las pistas de tenis o baloncesto?
     a: El uso informal funciona, en general, por orden de llegada, pero a través del Departamento de Servicios de Ocio y Culturales de Hong Kong se pueden reservar pistas de forma organizada, especialmente los fines de semana. Hay que traer el propio equipo.
   - q: ¿Qué hay cerca para comer después?
-    a: Tong Chong Street, en Quarry Bay, a poca distancia caminando hacia el sur, tiene cafés y una zona de mercado de agricultores los fines de semana que vale la pena combinar con la visita al parque.
+    a: Tong Chong Street, en Quarry Bay, a poca distancia caminando hacia el sur, tiene cafés y, algunos domingos, un mercado callejero que vale la pena combinar con la visita al parque.
 ---
 
-Quarry Bay Park se extiende como una larga franja a lo largo del paseo marítimo de North Point, encajada entre el refugio para tifones de Kai Yuen Street y el propio puerto. No es un remanso verde: es paseo de hormigón, pistas con vallas de tela metálica y cielo abierto, pensado para la gente que vive en las torres de alrededor y no para las postales.
+Quarry Bay Park se extiende como una larga franja a lo largo del paseo marítimo de Quarry Bay, entre el complejo residencial Tai Koo Shing y el puerto. No es un remanso verde: es paseo de hormigón, pistas con vallas de tela metálica y cielo abierto, pensado para la gente que vive en las torres de alrededor y no para las postales.
 
 El parque se organiza en zonas funcionales. En un extremo, las pistas de tenis y baloncesto suelen estar ocupadas por habituales casi todas las tardes. En el centro hay un campo de fútbol, vallado e iluminado con focos. Hacia el agua, los parques infantiles y las máquinas de ejercicio al aire libre (del tipo con barras de dominadas de acero y discos giratorios para la cintura) atraen a jubilados que practican tai chi al amanecer y a niños después del colegio.
 
@@ -26,7 +26,7 @@ El verdadero atractivo está en el borde del puerto. Una barandilla recorre el p
 
 ## Cómo llegar y orientarse
 
-La dirección del parque es Hoi Tai Street, Quarry Bay, en la isla de Hong Kong. La estación de metro Quarry Bay (líneas Island y Tseung Kwan O) es la parada más cercana, a unos 10-15 minutos caminando hacia el norte por Kai Yuen Street. Las paradas de tranvía en King's Road también dejan a una distancia similar. No hay una entrada principal única: se accede desde varias calles laterales, así que conviene buscar la barandilla frente al puerto en lugar de una puerta.
+La dirección del parque es Hoi Tai Street, Quarry Bay, en la isla de Hong Kong. Tanto la estación Tai Koo (línea Island) como la estación de metro Quarry Bay (líneas Island y Tseung Kwan O) sirven para llegar al parque, a unos 10-15 minutos a pie. Las paradas de tranvía en King's Road también dejan a una distancia similar. No hay una entrada principal única: se accede desde varias calles laterales, así que conviene buscar la barandilla frente al puerto en lugar de una puerta.
 
 ## Cuándo ir
 
@@ -43,4 +43,4 @@ Los vecinos lo consideran, ante todo, un polideportivo de barrio, y solo en segu
 - El campo de fútbol está vallado; los espectadores lo ven a través de la malla desde el camino perimetral.
 - Las máquinas de ejercicio junto al agua son gratuitas, no tienen supervisión y funcionan por orden de llegada.
 
-No hay que esperar puestos de comida ni baños agrupados de forma conveniente: las instalaciones son básicas y están repartidas a lo largo del parque, por lo que conviene localizarlas de camino en lugar de buscarlas una vez instalado en algún sitio. Cerca de allí, en las calles más antiguas de Quarry Bay alrededor de Tong Chong Street, hay cafés y el ambiente del mercado de agricultores que funciona de lunes a domingo, a poca distancia caminando hacia el sur, ideal para comer algo después del paseo por el puerto.
+No hay que esperar puestos de comida ni baños agrupados de forma conveniente: las instalaciones son básicas y están repartidas a lo largo del parque, por lo que conviene localizarlas de camino en lugar de buscarlas una vez instalado en algún sitio. Cerca de allí, en las calles de los alrededores de Tong Chong Street, hay cafés, a poca distancia caminando hacia el sur, ideal para comer algo después del paseo por el puerto.

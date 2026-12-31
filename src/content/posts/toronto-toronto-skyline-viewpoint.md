@@ -30,18 +30,19 @@ tags:
   - "viewpoint"
 quickAnswer: "Toronto Skyline Viewpoint sits at a ferry dock on the Toronto Islands, across the inner harbour from downtown, and it gives you the whole skyline with the CN Tower at its centre. Take a city ferry from Jack Layton Ferry Terminal at the foot of Bay Street (Union Station, Line 1, is a short walk away). Go for late afternoon into dusk, and check the seasonal ferry schedule before you set out."
 faq:
-  - q: "How do I get to Toronto Skyline Viewpoint?"
-    a: "Take Line 1 to Union Station and walk about 10–15 minutes south on Bay Street to Jack Layton Ferry Terminal on Queens Quay. From there, a city ferry crosses the inner harbour to the Toronto Islands, and the viewpoint is at the island ferry dock facing downtown."
-  - q: "What is the best time of day for skyline photos?"
-    a: "The late afternoon through blue hour. The towers catch the low western light before sunset, then the office windows and the CN Tower lighting come on while the sky is still deep blue. Midday light is flat."
-  - q: "How long should I plan for the visit?"
-    a: "About an hour and a half if you only want the view and the round-trip ferry. Allow two to four hours to walk or cycle between Centre Island, Ward's Island and Hanlan's Point as well."
-  - q: "Do the ferries run all year?"
-    a: "Ferries run year-round, but the schedule changes by season. Service is fewest in the colder months, when some routes run less often. Check the City of Toronto ferry schedule for the current month before you go, especially if you are planning around sunset."
-  - q: "How do I avoid the long ferry lines?"
-    a: "Buy tickets online from the City of Toronto beforehand, so you can skip the ticket-window line. On busy summer evenings, head back a little before sunset ends or leave from a quieter dock such as Ward's Island."
+  - q: How do I get to Toronto Skyline Viewpoint?
+    a: Take Line 1 to Union Station and walk about 10–15 minutes south on Bay Street to Jack Layton Ferry Terminal on Queens Quay. From there, a city ferry crosses the inner harbour to the Toronto Islands, and the viewpoint is at the island ferry dock facing downtown.
+  - q: What is the best time of day for skyline photos?
+    a: The late afternoon through blue hour. The towers catch the low western light before sunset, then the office windows and the CN Tower lighting come on while the sky is still deep blue. Midday light is flat.
+  - q: How long should I plan for the visit?
+    a: About an hour and a half if you only want the view and the round-trip ferry. Allow two to four hours to walk or cycle between Centre Island, Ward's Island and Hanlan's Point as well.
+  - q: Do the ferries run all year?
+    a: Ferries run year-round, but the schedule changes by season. From mid-April to mid-October boats serve Centre Island, Hanlan's Point and Ward's Island; the rest of the year only the Ward's Island route operates. Check the City of Toronto ferry schedule for the current month before you go, especially if you are planning around sunset.
+  - q: How do I avoid the long ferry lines?
+    a: Buy tickets online from the City of Toronto beforehand, so you can skip the ticket-window line. On busy summer evenings, head back a little before sunset ends or leave from a quieter dock such as Ward's Island.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Downtown, seen from the far side
@@ -62,7 +63,7 @@ To get there by transit:
 - Walk south on Bay Street, under the rail corridor and the Gardiner Expressway, to Queens Quay. It takes roughly 10–15 minutes.
 - The streetcars along Queens Quay also stop near the foot of Bay.
 
-Ferries run to three island docks: Centre Island, Ward's Island and Hanlan's Point. The ride is short, usually around a quarter of an hour. Take the outdoor deck on the way back, because that is when the skyline grows in front of you.
+From mid-April to mid-October, ferries run to three island docks: Centre Island, Ward's Island and Hanlan's Point. The ride is short, usually around a quarter of an hour. Take the outdoor deck on the way back, because that is when the skyline grows in front of you.
 
 Private water taxis also leave from the Harbourfront docks. They cost more but skip the main ferry line.
 
@@ -82,7 +83,7 @@ The viewpoint is one stop on a bigger outing. The Toronto Islands are a car-free
 - **Ward's Island**: quieter, with a small residential community of cottages and a boardwalk along the lake side.
 - **Hanlan's Point**: the western end, with a long sandy beach and a close view of planes landing at Billy Bishop Toronto City Airport.
 
-Paths link all three, so you can land at one dock and leave from another. On foot that takes a good while. Cycling is the easier way to cover the full length.
+Paths link all three, so when all three routes are running you can land at one dock and leave from another. On foot that takes a good while. Cycling is the easier way to cover the full length.
 
 Give yourself two to four hours for a relaxed visit with the view at the end. If you only want the skyline photo, you can do the round trip in about an hour and a half.
 

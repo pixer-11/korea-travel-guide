@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gold-coast-best-of-all-lookout
-srcHash: '383d24d9699f'
+srcHash: '430e08d8e2b2'
 title: 黄金海岸最佳观景台（Best of All Lookout）旅行指南（4.8★）
 description: 最佳观景台（Best of All Lookout）位于黄金海岸内陆的春溪国家公园，就在Repeater Station Road的尽头，从海边开车过去需要一小时或更久。这里评分4.8★（1,456条评价），本文汇总了游客评价、开放时间和游览建议。
 quickAnswer: 最佳观景台（Best of All Lookout）位于黄金海岸内陆的春溪国家公园（Springbrook National Park），就在Repeater Station Road的尽头，从海边开车过去需要一小时或更久。往返约600米的雨林小径会经过古老的南极山毛榉，尽头是一座带护栏的观景平台。站在平台上，特威德河谷、沃伦宾山（Wollumbin，又名警告山Mount Warning）以及延伸向拜伦湾的海岸线都能尽收眼底。周末上午9点到晚上7点通常人最多，有条件的话最好选工作日上午前往。
@@ -15,7 +15,7 @@ faq:
   - q: 从观景台能看到什么？
     a: 正前方的沃伦宾山（警告山）从远古特威德火山的破火山口底部拔地而起，山脚下是特威德河谷。天气晴朗时，还能望见一路延伸向拜伦湾的海岸线。不过低云有时会把整片景色遮住，出发前最好先查看天气预报。
   - q: 春溪附近还有哪些景点？
-    a: 同一片高原上还有珀林溪瀑布（Purling Brook Falls）、峡谷观景台（Canyon Lookout）和古穆拉拉瀑布（Goomoolahra Falls）。公园的天然桥（Natural Bridge）片区以岩石拱门和萤火虫闻名，不过要走另一条路才能到达。
+    a: 同一片高原上还有珀林溪瀑布（Purling Brook Falls，因施工部分关闭）、峡谷观景台（Canyon Lookout）和古穆拉拉瀑布（Goomoolahra Falls）。公园的天然桥（Natural Bridge）片区以岩石拱门和萤火虫闻名，不过要走另一条路才能到达。
 ---
 
 ## 高原的尽头
@@ -76,7 +76,7 @@ faq:
 
 道路在这里到头，前往最佳观景台的途中会经过高原上的其他景点，所以把这里安排为最后一站再合适不过。以下几处值得串联游览：
 
-- **珀林溪瀑布（Purling Brook Falls）：** 一道高耸的瀑布，有环形步道可以下到峡谷里。
+- **珀林溪瀑布（Purling Brook Falls）：** 一道高耸的瀑布，有环形步道可以下到峡谷里。步道的一部分（包括瀑布上方的堤道和东侧观景台）因施工关闭，关闭期为2026年10月30日至2027年9月30日。
 - **峡谷观景台（Canyon Lookout）：** 可以顺着河谷一直望向海岸。
 - **古穆拉拉瀑布（Goomoolahra Falls）：** 离Repeater Station Road很近，适合短暂停留，瀑布从高原边缘飞泻而下。
 - **天然桥（Natural Bridge）：** 属于公园的另一个片区，要走另一条路才能到达，以岩石拱门和夜间的萤火虫闻名。

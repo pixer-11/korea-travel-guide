@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: guilin-yangshuo-park
-srcHash: '2dff7abafc52'
+srcHash: '6a96b31c9a63'
 title: 'Parque de Yangshuo: guía de viaje de Guilin (4,5★)'
-description: 'El Parque de Yangshuo se encuentra en Diecui Lu, en el límite de la ciudad de Yangshuo; es gratuito y permanece abierto las 24 horas, así que no hay que hacer cola para entrar. 4,5★ (1.317 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Parque de Yangshuo se encuentra en Diecui Lu, en el límite de la ciudad de Yangshuo; es gratuito y permanece abierto las 24 horas, así que no hay que hacer cola para entrar. Si quiere tener los senderos para usted solo, vaya entre las 7:00 y las 13:00, cualquier día de la semana; los prados junto a los picos kársticos se llenan de vecinos de la zona desde alrededor de las 16:00 hasta las 23:00 los fines de semana. Calcule entre 45 minutos y una hora para dar una vuelta completa, o más tiempo si se queda a observar cómo se reúne el público al caer la tarde.
+description: 'El Parque de Yangshuo se encuentra en Diecui Lu, justo al oeste de West Street, en la ciudad de Yangshuo; es gratuito y permanece abierto las 24 horas, así que no hay que hacer cola para entrar. 4,5★ (1.317 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Parque de Yangshuo se encuentra en Diecui Lu, justo al oeste de West Street, en la ciudad de Yangshuo; es gratuito y permanece abierto las 24 horas, así que no hay que hacer cola para entrar. Si quiere tener los senderos para usted solo, vaya entre las 7:00 y las 13:00, cualquier día de la semana; los prados junto a los picos kársticos se llenan de vecinos de la zona desde alrededor de las 16:00 hasta las 23:00 los fines de semana. Calcule entre 45 minutos y una hora para dar una vuelta completa, o más tiempo si se queda a observar cómo se reúne el público al caer la tarde.
 faq:
   - q: ¿Hay que pagar entrada para acceder al Parque de Yangshuo?
     a: No, es un parque público gratuito y sin taquilla, a diferencia de las zonas turísticas de pago de Yangshuo, como la Colina de la Luna o los embarcaderos de cruceros por el río Li.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuándo conviene evitarlo si no me gustan las aglomeraciones?
     a: Las tardes y noches de los fines de semana, aproximadamente entre las 16:00 y las 23:00, se llenan de familias y de los grupos de baile en la plaza al atardecer.
   - q: ¿Cómo se llega al Parque de Yangshuo desde la calle West Street?
-    a: Son unos 15 a 20 minutos caminando hacia el noreste por Diecui Lu, o menos de 10 minutos en bicicleta de alquiler, que es la forma más habitual de moverse por Yangshuo.
+    a: Son unos 5 a 10 minutos caminando hacia el oeste desde West Street, o unos pocos minutos en bicicleta de alquiler, que es la forma más habitual de moverse por Yangshuo.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: La mayoría de los visitantes pasa entre 30 minutos y una hora aquí, tiempo suficiente para recorrer el sendero para correr y ver los monumentos y las vistas.
 ---
@@ -46,8 +46,8 @@ No hace falta participar para disfrutarlo. Busque un banco cerca del prado abier
 
 La ciudad de Yangshuo es lo bastante compacta como para que la mayoría de los visitantes llegue al parque a pie o en bicicleta, que es, en cualquier caso, la forma habitual de moverse por aquí.
 
-- Desde West Street, son unos 15 a 20 minutos caminando hacia el noreste por Diecui Lu.
-- Las tiendas de alquiler de bicicletas son comunes en toda la ciudad y cobran tarifas modestas por día; en bici, el trayecto lleva menos de 10 minutos.
+- Desde West Street, son unos 5 a 10 minutos caminando hacia el oeste.
+- Las tiendas de alquiler de bicicletas son comunes en toda la ciudad y cobran tarifas modestas por día; en bici, el trayecto lleva solo unos minutos.
 - También hay taxis y mototaxis de tres ruedas que cubren la zona, útiles si viene desde un hotel algo más alejado o si lleva equipaje.
 
 No existe un aparcamiento específico para turistas, así que quien conduzca deberá contar con aparcar en la calle, en las inmediaciones, en lugar de en un estacionamiento formal.

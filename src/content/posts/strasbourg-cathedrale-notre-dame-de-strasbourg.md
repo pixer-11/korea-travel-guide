@@ -66,7 +66,7 @@ faq:
     a: Monday to Saturday it's open from 8:30am to 11:15am and from 12:45pm to 5:45pm, with visits from 2pm to 5:15pm on Sundays and feast days. During the Christmas market, Monday to Saturday access is continuous from 8:30am to 5:45pm via Place du Château. Services can affect access.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -78,7 +78,7 @@ The cathedral sits at Place de la Cathédrale in the historic Grande Île, Stras
 
 ## What to see inside
 
-Push through the west portal and the light changes instantly, filtered blue and red through some of the oldest stained glass still in its original tracery in Europe, including the Romanesque windows in the transepts and north aisle. Walk towards the transept for the astronomical clock, a wood-and-brass contraption of automata, zodiac dials and a mechanical rooster. Its 16th-century case houses a mechanism built by Jean-Baptiste Schwilgué between 1838 and 1842. The introductory film starts at noon except on Sundays, and the automata perform at 12:30pm. Tickets for the separate viewing are sold at the south portal, and you'll want to book in advance in high season.
+Push through the west portal and the light changes instantly, filtered blue and red through some of the oldest stained glass still in its original tracery in Europe, including the Romanesque windows in the transepts and north aisle. Walk towards the transept for the astronomical clock, a wood-and-brass contraption of automata, zodiac dials and a mechanical rooster. Its 16th-century case houses a mechanism built by Jean-Baptiste Schwilgué between 1838 and 1842. The introductory film starts at noon except on Sundays, and the automata perform at 12:30pm. Tickets for the separate viewing are sold on the day only and can't be booked ahead: from 10am to 11am at the cathedral shops, then from 11:30am at the Saint-Michel entrance on Place du Château.
 
 Nearby, the Angels' Pillar carved around 1230 shows the Last Judgment in tiers of trumpeting figures. If you're up for 330 spiral steps, the platform below the spire gives you a rooftop-level view over the Petite France quarter and the Rhine plain toward the Black Forest. It's open all year except 1 January, 1 May and 25 December: from 10am to 1pm and 1:30pm to 6pm between October and March, and from 9:30am to 1pm and 1:30pm to 8pm between April and September. The last climb is 45 minutes before the evening closing time. Anyone under 18 must be accompanied by a responsible adult on the climb. This is a separate paid climb, not part of the free nave visit.
 

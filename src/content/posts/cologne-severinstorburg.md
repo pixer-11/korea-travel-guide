@@ -31,52 +31,34 @@ place:
 tags:
   - cologne
   - historic site
-quickAnswer: >-
-  Severinstorburg is a medieval city gate on Chlodwigplatz in Cologne's
-  Südstadt, at the southern end of Severinstraße. It's one of only three gates
-  left from the city's old ring of fortifications. You can see it from outside
-  at any time, but the inside is mostly used for private events, so check before
-  you count on getting in.
+quickAnswer: Severinstorburg is a medieval city gate on Chlodwigplatz in Cologne's Südstadt, at the southern end of Severinstraße. It's one of four medieval gates left from the city's old ring of fortifications. You can see it from outside at any time, but the inside is mostly used for private events, so check before you count on getting in.
 faq:
   - q: How do I get to Severinstorburg by public transport?
-    a: >-
-      Take Stadtbahn line 15 or 16 to Chlodwigplatz. The gate stands on the
-      square directly above the station.
+    a: Take Stadtbahn line 15 or 16, which stop at street level on Chlodwigplatz, or line 17 to the underground station beneath the square. The gate stands right there.
   - q: Can I go inside Severinstorburg?
-    a: >-
-      Not reliably. Its three rooms are mainly hired out for weddings, parties
-      and corporate events, so contact the venue before you go if seeing the
-      interior matters to you.
+    a: Not reliably. Its three rooms are mainly hired out for weddings, parties and corporate events, so contact the venue before you go if seeing the interior matters to you.
   - q: How long should I spend there?
-    a: >-
-      About 15 to 20 minutes covers a walk around the outside and some photos.
-      Combine it with Severinstraße, St. Severin and the Rheinauhafen for a
-      half-day in the Südstadt.
+    a: About 15 to 20 minutes covers a walk around the outside and some photos. Combine it with Severinstraße, St. Severin and the Rheinauhafen for a half-day in the Südstadt.
   - q: What else is nearby?
-    a: >-
-      St. Severin basilica is a few minutes up Severinstraße. The Volksgarten
-      park is just south-west, and the Rheinauhafen, the Chocolate Museum and
-      the Bayenturm are a short walk east towards the Rhine.
+    a: St. Severin basilica is a few minutes up Severinstraße. The Volksgarten park is just south-west, and the Rheinauhafen, the Chocolate Museum and the Bayenturm are a short walk east towards the Rhine.
   - q: Can I walk there from Cologne Cathedral?
-    a: >-
-      Yes. Head south down Hohe Straße and carry on along Severinstraße. It's
-      roughly a 30 to 40 minute walk and ends right at the gate.
+    a: Yes. Head south down Hohe Straße and carry on along Severinstraße. It's roughly a 30 to 40 minute walk and ends right at the gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2027-01-01'
 ---
 
 ## A gate that outlived its wall
 
-Stand on Chlodwigplatz and look north. A heavy stone gatehouse rises out of the traffic, with trams sliding past its flanks. This is Severinstorburg, the southern entrance to medieval Cologne, and its oldest fabric dates back to the 12th century.
+Stand on Chlodwigplatz and look north. A heavy stone gatehouse rises out of the traffic, with trams sliding past its flanks. This is Severinstorburg, the southern entrance to medieval Cologne, and it was built in the 13th century.
 
-Cologne once had twelve of these gates in its great semicircular wall. Most of the wall was pulled down in the late 19th century, when the city spread outward along the Ring boulevards. Only three gates survived: this one, the Eigelsteintorburg to the north and the Hahnentorburg to the west.
+Cologne once had twelve of these gates in its great semicircular wall. Most of the wall was pulled down in the late 19th century, when the city spread outward along the Ring boulevards. Only four gates survived: this one, the Eigelsteintorburg to the north, the Hahnentorburg to the west and the Ulrepforte on Sachsenring.
 
 ## Getting to Chlodwigplatz
 
 The address is Chlodwigplatz 19, 50678 Köln, and the gate is the square's centrepiece, so you can't miss it.
 
-- **By Stadtbahn:** Chlodwigplatz station sits right underneath, served by lines 15 and 16. Follow the exits up to street level and the tower is in front of you.
+- **By Stadtbahn:** lines 15 and 16 stop at street level on Chlodwigplatz, and line 17 uses the station underneath. From the line 17 platform, follow the exits up to the square.
 - **On foot from the Dom:** walk south down Hohe Straße and on into Severinstraße. It takes roughly 30 to 40 minutes, and the gate closes off the far end of the street like a full stop.
 - **From the river:** the Rheinauhafen and the Chocolate Museum are an easy walk east.
 

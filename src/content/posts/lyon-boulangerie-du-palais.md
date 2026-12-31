@@ -63,10 +63,10 @@ faq:
   - q: Is it good for a quick lunch, not just pastries?
     a: Yes, alongside croissants and tarts, it sells pizza slices, sandwiches and loaves, making it a practical lunch stop, not just a dessert shop.
   - q: What's nearby if I want to make a morning of it?
-    a: Cathédrale Saint-Jean is a five-minute walk, and the Basilica of Notre-Dame de Fourvière is reachable via the funicular from Vieux Lyon station.
+    a: Cathédrale Saint-Jean is a five-minute walk, and the Basilica of Notre-Dame de Fourvière is reachable via the funicular from Vieux Lyon station when it is running.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -103,9 +103,9 @@ On weekends, avoid the stretch from 10am to 4pm. That's when lines form and the 
 
 ## What to see nearby
 
-Vieux Lyon rewards lingering. The Cathédrale Saint-Jean is a five-minute walk, its astronomical clock still striking on the hour.
+Vieux Lyon rewards lingering. The Cathédrale Saint-Jean is a five-minute walk, its astronomical clock setting its figures in motion at 12, 2, 3 and 4 o'clock.
 
-Further up, the Basilica of Notre-Dame de Fourvière crowns the hill, reachable by funicular from Vieux Lyon station, or a steeper walk if you'd rather earn your pastry. Renaissance facades line the surrounding streets, many hiding traboules that once let silk workers move goods undercover.
+Further up, the Basilica of Notre-Dame de Fourvière crowns the hill, reachable by funicular from Vieux Lyon station (closed from 12 April to 14 June 2027), or a steeper walk if you'd rather earn your pastry. Renaissance facades line the surrounding streets, many hiding traboules that once let silk workers move goods undercover.
 
 ## How to visit like a local
 

@@ -38,18 +38,19 @@ tags:
   - "hidden gem"
 quickAnswer: "Alice Springs Telegraph Station Historical Reserve sits about 4 km north of the Alice Springs town centre in Stuart, NT. It holds the restored stone buildings of the 1872 Overland Telegraph repeater station, the waterhole the town is named after, a museum of communication equipment and a cafe. Go in the cooler months between April and September, arrive early in the day, and give it two to three hours."
 faq:
-  - q: "How do I get to Alice Springs Telegraph Station from town?"
-    a: "It is about 4 km north of the town centre via Herbert Heritage Drive, with parking at the entrance. You can also walk or cycle the flat riverside path along the Todd River. Walking takes about an hour each way."
-  - q: "When is the best time to visit?"
-    a: "April to September, when days are mild and mornings are cool. In summer, go as early as possible, because the precinct has a lot of exposed ground between buildings."
-  - q: "How long should I spend there?"
-    a: "About 90 minutes covers the historic buildings, museum and a guided tour. Allow two to three hours if you add the cafe, a picnic or a walk on the trails."
-  - q: "Are there guided tours, and do I need to pay?"
-    a: "Guided tours run on site. Check the schedule when you arrive. Entry to the historic precinct is ticketed, and the current price is posted at the entry and on the NT Parks website."
-  - q: "What else is nearby?"
-    a: "The Larapinta Trail starts at the reserve, and there are shorter walks on the surrounding hills. Anzac Hill, back towards town, is an easy lookout over Alice Springs and the MacDonnell Ranges."
+  - q: How do I get to Alice Springs Telegraph Station from town?
+    a: It is about 4 km north of the town centre via Herbert Heritage Drive, with parking at the entrance. You can also walk or cycle the flat riverside path along the Todd River. Walking takes about an hour each way.
+  - q: When is the best time to visit?
+    a: April to September, when days are mild and mornings are cool. In summer, go as early as possible, because the precinct has a lot of exposed ground between buildings.
+  - q: How long should I spend there?
+    a: About 90 minutes covers the historic buildings, museum and a guided tour. Allow two to three hours if you add the cafe, a picnic or a walk on the trails.
+  - q: Are there guided tours, and do I need to pay?
+    a: Guided tours run at 9:30am and 11:30am from March to November. Entry to the historic precinct is ticketed, and the current price is posted at the entry and on the NT Parks website.
+  - q: What else is nearby?
+    a: The Larapinta Trail starts at the reserve, and there are shorter walks on the surrounding hills. Anzac Hill, back towards town, is an easy lookout over Alice Springs and the MacDonnell Ranges.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Where the town got its name
@@ -71,7 +72,7 @@ The precinct's buildings are laid out around a central yard. Look for:
 - the barracks and kitchen, built of thick stone walls against the heat
 - the blacksmith's shop, which kept equipment and horses working
 
-The museum of communication tools gives the telegraph some context. You see how a message actually crossed the desert before radio. Guided tours run on site. They are the quickest way to understand what each room did, so check the day's tour schedule when you arrive.
+The museum of communication tools gives the telegraph some context. You see how a message actually crossed the desert before radio. Guided tours run at 9:30am and 11:30am from March to November. They are the quickest way to understand what each room did.
 
 ## The Bungalow years
 
@@ -89,7 +90,7 @@ A walking and cycling path also follows the Todd River from town up to the reser
 
 Your day here depends on the heat. Plan around it.
 
-- **Pay at the entry.** The ticketed part is the historic precinct. The current price is posted at the entry and on the NT Parks website.
+- **Pay at the Trail Station Café.** The ticketed part is the historic precinct, which is closed on Christmas Day, Boxing Day and New Year's Day. The current price is posted at the entry and on the NT Parks website.
 - **Start early.** Summer days in Alice Springs are fierce, and the precinct has plenty of open ground between buildings. From April to September, mornings are cool, even crisp.
 - **Carry water and a fly net.** Bush flies in the Centre are relentless in warm weather, and locals don't feel silly wearing a net.
 - **Stay on the marked paths near the waterhole.** It is a place of Arrernte significance, not just a photo backdrop.

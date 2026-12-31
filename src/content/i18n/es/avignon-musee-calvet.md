@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: avignon-musee-calvet
-srcHash: 'c234316a0ae1'
+srcHash: '3ce7d1a5ae07'
 title: 'Museo Calvet: Guía de viaje de Aviñón (4,5★)'
-description: 'El Museo Calvet está en la Rue Joseph Vernet, en pleno centro de Aviñón, a cinco minutos a pie de la Place de l''Horloge, y es uno de los grandes museos más tranquilos de la ciudad. 4,5★ (1.060 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo Calvet está en la Rue Joseph Vernet, en pleno centro de Aviñón, a cinco minutos a pie de la Place de l'Horloge, y es uno de los grandes museos más tranquilos de la ciudad. Abre todos los días de 10:00 a 17:30, salvo los lunes, que permanece cerrado por completo. Los fines de semana se llena entre las 11:00 y las 17:00, así que una visita en horario de mañana entre semana o a última hora de la tarde te permite tener las salas casi para ti solo.
+description: 'El Museo Calvet está en la Rue Joseph Vernet, en pleno centro de Aviñón, a cinco minutos a pie de la Place de l''Horloge, y es uno de los grandes museos más tranquilos de la ciudad. Desde el lunes 4 de enero de 2027 permanece cerrado por obras de reparación tras unas filtraciones de agua, y no se ha anunciado fecha de reapertura. 4,5★ (1.060 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Museo Calvet está en la Rue Joseph Vernet, en pleno centro de Aviñón, a cinco minutos a pie de la Place de l'Horloge, y es uno de los grandes museos más tranquilos de la ciudad. Desde el lunes 4 de enero de 2027 permanece cerrado por obras de reparación tras unas filtraciones de agua, y no se ha anunciado fecha de reapertura. Cuando está abierto, el horario es de martes a domingo hasta las 18:00, desde las 10:00 (desde las 11:00 de lunes a viernes entre noviembre y marzo). Los fines de semana se llena entre las 11:00 y las 17:00, así que una visita en horario de mañana entre semana o a última hora de la tarde te permite tener las salas casi para ti solo.
 faq:
   - q: ¿Cuál es el horario del Museo Calvet?
-    a: De martes a domingo, de 10:00 a 17:30. Permanece cerrado todo el lunes, así que conviene reservar ese día para otros museos de Aviñón.
+    a: Desde el lunes 4 de enero de 2027 permanece cerrado por obras de reparación tras unas filtraciones de agua, y no se ha anunciado fecha de reapertura. Cuando está abierto, el horario es de martes a domingo hasta las 18:00, desde las 10:00, o desde las 11:00 de lunes a viernes entre noviembre y marzo. El lunes es su día de cierre.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: Las mañanas entre semana, especialmente los martes o miércoles justo a la apertura, a las 10:00. Los fines de semana, entre las 11:00 y las 17:00, es cuando hay más gente, así que conviene evitar ese tramo horario si es posible.
+    a: Las mañanas entre semana, especialmente los martes o miércoles justo a la apertura. Los fines de semana, entre las 11:00 y las 17:00, es cuando hay más gente, así que conviene evitar ese tramo horario si es posible.
   - q: ¿Cuánto tiempo conviene dedicar al museo?
     a: Hay que calcular entre 90 minutos y dos horas para ver con calma las colecciones egipcia, griega y romana, además de las salas de pintura y la sala de hierro forjado.
   - q: ¿Cómo se llega al Museo Calvet desde el centro de Aviñón?
@@ -20,7 +20,7 @@ faq:
 
 Se podría pasar por delante de la entrada, en la Rue Joseph Vernet, sin siquiera reparar en ella. No hay cola serpenteando por la acera ni revendedores de entradas: solo una mansión del siglo XVIII de piedra clara, con verjas de hierro forjado y un patio en el que la mayoría de los turistas que se dirigen al Palais des Papes nunca se molestan en entrar.
 
-Ahí radica su encanto. El Museo Calvet es el museo de bellas artes y antigüedades de Aviñón, construido en torno a la colección privada de Esprit Calvet, un médico local que, al morir en 1810, legó a la ciudad sus libros, monedas, piezas de historia natural y obras de arte. Dos siglos y medio después, se ha convertido en uno de los museos provinciales más sólidos de Francia, y sigue sin recibir las multitudes que su colección merecería.
+Ahí radica su encanto. El Museo Calvet es el museo de bellas artes y antigüedades de Aviñón, construido en torno a la colección privada de Esprit Calvet, un médico local que, al morir en 1810, legó a la ciudad sus libros, monedas, piezas de historia natural y obras de arte. Más de dos siglos después, se ha convertido en uno de los museos provinciales más sólidos de Francia, y sigue sin recibir las multitudes que su colección merecería.
 
 ## Qué hay realmente dentro
 
@@ -38,7 +38,7 @@ Conviene reservar entre 90 minutos y dos horas si se quiere recorrer todo el edi
 
 ## Cuándo ir
 
-El Museo Calvet cierra los lunes, así que conviene no incluirlo ese día en el itinerario junto con otros museos de Aviñón, muchos de los cuales comparten ese cierre semanal. El resto de la semana abre de 10:00 a 17:30, siete horas para aprovechar la visita.
+El ayuntamiento ha dispuesto el cierre del museo desde el lunes 4 de enero de 2027 para reparar filtraciones de agua, y no se ha anunciado fecha de reapertura, así que conviene informarse antes de contar con él. Cuando está abierto, el lunes es su día de cierre, así que conviene no incluirlo ese día en el itinerario junto con otros museos de Aviñón, muchos de los cuales comparten ese cierre semanal. El resto de la semana cierra a las 18:00 y abre a las 10:00, o a las 11:00 de lunes a viernes entre noviembre y marzo.
 
 Los fines de semana, entre las 11:00 y las 17:00, es cuando más gente hay, sobre todo excursionistas de un día que lo combinan con el Palais des Papes o el Pont d'Avignon. Si es posible, conviene ir un martes o miércoles por la mañana, justo a la apertura.
 

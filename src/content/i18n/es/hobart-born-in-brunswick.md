@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-born-in-brunswick
-srcHash: 'a0e132ef8548'
+srcHash: '587e1ce1e0a8'
 title: 'Born In Brunswick: guía de viaje de Hobart (4.5★)'
 description: En el 410 de Elizabeth St, en North Hobart, Born In Brunswick sirve brunch a precios moderados. Tiene muy buenas valoraciones y abre todos los días de 8am a 2pm.
 quickAnswer: En el 410 de Elizabeth St, en North Hobart, Born In Brunswick sirve brunch a precios moderados. Tiene muy buenas valoraciones y abre todos los días de la semana de 8am a 2pm. Entre semana, la franja más tranquila va de 1pm a 2pm. El fin de semana conviene evitar el intervalo de 10am a 12pm, que es cuando más clientes hay.
@@ -40,7 +40,7 @@ Como la carta y los precios cambian, es mejor consultarlos en los canales del pr
 
 ## Cómo conseguir mesa: cuándo se vacía y cuándo se llena
 
-Contamos con datos de la afluencia habitual de público en esta dirección y son claros. Entre semana, la hora más tranquila va de 1pm a 2pm, cuando ya se ha marchado la clientela del desayuno y empieza a disminuir la de la comida.
+Aquí la pauta es clara. Entre semana, la hora más tranquila va de 1pm a 2pm, cuando ya se ha marchado la clientela del desayuno y empieza a disminuir la de la comida.
 
 El fin de semana es otra historia. La franja de mayor actividad va de 10am a 12pm, cuando medio Hobart sale a desayunar tarde por Elizabeth Street. No es buen momento para presentarse con un grupo de cuatro y esperar sentarse enseguida.
 
@@ -70,7 +70,7 @@ Ir en coche tampoco tiene complicación, aunque en esta calle el aparcamiento es
 
 Al estar tan cerca del centro, es fácil combinar el brunch con otros planes.
 
-- **El State Cinema** está a pocos portales, en la misma Elizabeth Street. Es el querido cine independiente de Hobart, con sesiones diurnas y una librería al lado.
+- **El State Cinema** está a pocos portales, en la misma Elizabeth Street. Es el querido cine de Hobart, con sesiones diurnas y una librería al lado.
 - **El mercado de Salamanca (Salamanca Market)** se instala los sábados a lo largo de Salamanca Place, junto al puerto. Si desayuna aquí a las 8am, tendrá tiempo de bajar antes de las aglomeraciones del mediodía.
 - **El kunanyi/monte Wellington (kunanyi/Mount Wellington)** se alza al oeste de la ciudad. Si dispone de coche y el día está despejado, un brunch matinal seguido de la subida hasta la cumbre es todo un clásico en Hobart.
 - **El estadio North Hobart Oval** queda a un corto paseo de la calle, algo práctico los fines de semana de partido.

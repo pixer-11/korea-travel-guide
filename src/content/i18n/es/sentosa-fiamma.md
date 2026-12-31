@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sentosa-fiamma
-srcHash: '49d32f7800c1'
+srcHash: 'e4e942dbb6cb'
 title: 'Fiamma: Dónde comer en Sentosa'
 description: Fiamma es un restaurante italiano de alta gama ubicado dentro del Capella Singapore, en 1 The Knolls, Sentosa, una alternativa más tranquila y refinada a las multitudes de los beach clubs de la isla.
 quickAnswer: Fiamma es un restaurante italiano de alta gama ubicado dentro del Capella Singapore, en 1 The Knolls, Sentosa, una alternativa más tranquila y refinada a las multitudes de los beach clubs de la isla. Ve para una cena sin prisas (reserva con antelación), espera cocina italiana moderna con una carta de vinos sólida, y calcula al menos entre 90 minutos y dos horas para una comida completa. Con una calificación de 4.8 sobre 842 reseñas, recompensa a los viajeros que buscan una comida formal, sentados a la mesa, lejos de la franja turística de Sentosa.
 faq:
   - q: ¿Cómo llego a Fiamma sin auto?
-    a: Toma el monorriel Sentosa Express desde VivoCity hasta Waterfront Station, y luego un taxi, un servicio de transporte con app o el shuttle de Sentosa hasta Capella Singapore, en 1 The Knolls. Está en el lado este de la isla, más tranquilo y alejado de las paradas principales del monorriel.
+    a: Toma el monorriel Sentosa Express desde VivoCity hasta Resorts World Station, y luego un taxi, un servicio de transporte con app o el shuttle de Sentosa hasta Capella Singapore, en 1 The Knolls. Está en el lado este de la isla, más tranquilo y alejado de las paradas principales del monorriel.
   - q: ¿Necesito reserva?
     a: Sí. Al ser un restaurante de hotel dentro de Capella Singapore, lo mejor es reservar con antelación directamente a través del hotel en lugar de confiar en conseguir mesa sin reserva.
   - q: ¿Qué tipo de comida sirve Fiamma?
@@ -26,7 +26,7 @@ Con una calificación de 4.8 sobre 842 reseñas, se ha ganado seguidores fieles 
 
 ## Cómo llegar
 
-La dirección es 1 The Knolls, Singapore 098297, dentro del complejo Capella Singapore. Si vienes desde la Singapur continental, toma el monorriel Sentosa Express desde VivoCity (Nivel 3, HarbourFront) hasta Waterfront Station, y luego cambia a un autobús shuttle de Sentosa o a un taxi/servicio de transporte con app para el tramo final. Capella está alejado del recorrido principal del monorriel, más cerca de la costa este de Sentosa, más tranquila, cerca de Tanjong Beach.
+La dirección es 1 The Knolls, Singapore 098297, dentro del complejo Capella Singapore. Si vienes desde la Singapur continental, toma el monorriel Sentosa Express desde VivoCity (Nivel 3, HarbourFront) hasta Resorts World Station, y luego cambia a un autobús shuttle de Sentosa o a un taxi/servicio de transporte con app para el tramo final. Capella está alejado del recorrido principal del monorriel, más cerca de la costa este de Sentosa, más tranquila, cerca de Tanjong Beach.
 
 Un taxi o un auto privado directamente desde HarbourFront o el aeropuerto es la opción más sencilla y suele tardar entre 20 y 30 minutos, según el tráfico y la fila en la calzada de acceso a la isla. Si ya te hospedas en Sentosa, consulta con la conserjería de tu hotel el horario del shuttle a Capella, ya que los autobuses públicos de la isla siguen un recorrido fijo que no se detiene justo en la puerta del hotel.
 

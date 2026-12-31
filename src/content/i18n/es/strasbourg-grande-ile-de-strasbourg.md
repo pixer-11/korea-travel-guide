@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-grande-ile-de-strasbourg
-srcHash: '2fa0d5d44e55'
+srcHash: '99f5919c27b1'
 title: 'Grande-Île de Estrasburgo: guía de viaje (4.7★)'
 description: 'En el corazón de Estrasburgo (Francia), la Grande-Île es una isla rodeada por el río Ill y el canal del Fossé du Faux-Rempart. Reúne la catedral, la Petite France y el Palacio Rohan, y se recorre de un extremo a otro en unos 20 minutos a pie. 4.7★ (1,180 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En el corazón de Estrasburgo (Francia), la Grande-Île es una isla rodeada por el río Ill y el canal del Fossé du Faux-Rempart. En ella se concentran la catedral, la Petite France y el Palacio Rohan, y bastan unos 20 minutos a pie para cruzarla de punta a punta. Como se trata de un barrio público, puede recorrerse a cualquier hora. Conviene dedicarle al menos un día entero: empiece temprano por la catedral y deje la Petite France para la tarde.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Se puede visitar la Grande-Île de noche?
     a: Sí. Al ser un barrio público de la ciudad, se puede pasear por él a cualquier hora. Eso sí, cada monumento, como la plataforma de la catedral o los museos, tiene su propio horario de temporada, así que conviene consultar sus páginas oficiales.
   - q: ¿A qué hora se pone en marcha el reloj astronómico?
-    a: Los autómatas del transepto sur de la catedral se ponen en movimiento todos los días a las 12:30. Es aconsejable llegar con algo de antelación, porque el público empieza a congregarse mucho antes.
+    a: Los autómatas del transepto sur de la catedral se ponen en movimiento todos los días a las 12:30. De lunes a sábado se necesita una entrada, que solo se vende el mismo día, y se accede por la puerta de Saint-Michel, en la Place du Château, a partir de las 11:30.
   - q: ¿Cuál es la mejor época del año para ir?
     a: Diciembre es el mes del Christkindelsmarkt, aunque entonces las calles se abarrotan y los hoteles se llenan. La primavera y el comienzo del otoño son más tranquilos y resultan ideales para pasear junto a los canales.
 ---
@@ -28,7 +28,7 @@ Dentro de ese anillo se apiña el casco antiguo de Estrasburgo. Callejuelas medi
 
 La visita debe empezar por la catedral de Notre-Dame. Su arenisca de los Vosgos, de un rojo rosado, cambia del óxido al rosa según la luz. La única aguja se terminó en 1439 y durante siglos convirtió al templo en el edificio más alto de la cristiandad.
 
-En el interior, busque el reloj astronómico del transepto sur. Su desfile de autómatas se pone en marcha a diario a las 12:30, y la gente acude con tiempo para coger sitio. Hasta la plataforma panorámica hay que subir más de 300 escalones; en los días despejados, la recompensa es una vista que alcanza la Selva Negra, ya en Alemania.
+En el interior, busque el reloj astronómico del transepto sur. Su desfile de autómatas se pone en marcha a diario a las 12:30; de lunes a sábado se necesita una entrada del mismo día para verlo. Hasta la plataforma panorámica hay que subir más de 300 escalones; en los días despejados, la recompensa es una vista que alcanza la Selva Negra, ya en Alemania.
 
 De vuelta en la plaza de la Catedral aparece la Maison Kammerzell, una casa de madera del gótico tardío profusamente tallada. A pocos minutos a pie se encuentran:
 

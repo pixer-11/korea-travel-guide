@@ -73,12 +73,12 @@ faq:
   - q: What time should I avoid?
     a: Skip Saturday and Sunday afternoons between 3pm and 7pm. That's the busiest stretch, with longer lines at the carving and noodle stations.
   - q: How do I get to The Astor?
-    a: It's at 380 Nathan Road in Jordan, a short walk from Jordan MTR Station (Tsuen Wan Line), Exit A or C.
+    a: It's at 380 Nathan Road in Jordan, about 5 minutes' walk from Jordan MTR Station (Tsuen Wan Line), Exit B2.
   - q: How long should I plan to stay?
     a: Most visits run 60–90 minutes, enough time for a couple of rounds through the stations without feeling rushed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -91,7 +91,7 @@ It's popular for a reason, a genuinely broad spread that pulls in both hotel gue
 
 ## Getting there
 
-The Astor sits at 380 Nathan Road, right in the thick of Jordan. It's a short walk from Jordan MTR Station on the Tsuen Wan Line. Take Exit A or C and head north along Nathan Road, and you'll spot the hotel entrance within a few minutes.
+The Astor sits at 380 Nathan Road, right in the thick of Jordan. It's a short walk from Jordan MTR Station on the Tsuen Wan Line. Take Exit B2 and head north along Nathan Road, and you'll spot the hotel entrance within a few minutes.
 
 If you're coming from Tsim Sha Tsui, it's an easy 15–20 minute walk up Nathan Road past the Jordan night market stalls and older neon-lit shopfronts that give this stretch of Kowloon its character.
 
@@ -119,7 +119,7 @@ Plan for 60 to 90 minutes at the table, long enough to work through a few rounds
 
 ## How to visit like a local
 
-Come early and come hungry, the breakfast session rewards both. Locals treat the 7am opening as the real start of the day here, before the tour groups and hotel guests filter down.
+Come early and come hungry, the breakfast session rewards both. Locals treat the early morning, from the 6.30am opening, as the real start of the day here, before the tour groups and hotel guests filter down.
 
 Payment is straightforward: card and mobile payment (Octopus, major apps) are accepted alongside cash, and tipping isn't expected beyond any service charge already added to the bill. There's no separate gratuity ritual to navigate.
 
@@ -131,6 +131,6 @@ If you're visiting with a group, ask for a table near the noodle or congee stati
 
 ## Nearby to pair with your visit
 
-Jordan rewards a wander after a heavy buffet meal. The Jade Market and the Ladies' Market in nearby Mong Kok are both walkable, and the Jordan waterfront and Tin Hau Temple offer a slower, more atmospheric contrast to Nathan Road's density.
+Jordan rewards a wander after a heavy buffet meal. The Jade Market in Yau Ma Tei and the Ladies' Market in Mong Kok are both walkable, and the Jordan waterfront and Tin Hau Temple offer a slower, more atmospheric contrast to Nathan Road's density.
 
 If you've eaten your fill in the morning session, an afternoon stroll through these spots is the natural way to walk it off before the evening crowds arrive back on Nathan Road.

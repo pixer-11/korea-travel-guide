@@ -41,7 +41,7 @@ place:
 tags:
   - "victoria"
   - "bookshop"
-quickAnswer: Munro's Books is an independent bookstore at 1108 Government St in downtown Victoria, set inside a former bank building a short walk north of the Inner Harbour. It was founded in 1963 by Jim and Alice Munro, and it opens daily at 9:30am, staying open until 7:30pm on Thursdays and Fridays. Give it 45 minutes to an hour, and come early or on a Thursday or Friday evening if you want room to browse.
+quickAnswer: Munro's Books is an independent bookstore at 1108 Government St in downtown Victoria, set inside a former bank building a short walk north of the Inner Harbour. It was founded in 1963 by Jim and Alice Munro, and it opens daily at 9:30am (closed 1 January), staying open until 7:30pm on Thursdays and Fridays. Give it 45 minutes to an hour, and come early or on a Thursday or Friday evening if you want room to browse.
 faq:
   - q: Where is Munro's Books and how do I get there?
     a: It's at 1108 Government St in downtown Victoria, between Fort Street and Bastion Square. From the Inner Harbour it's about a 10-minute walk north along Government Street. From the Swartz Bay ferry terminal, BC Transit route 70 runs into downtown.
@@ -56,6 +56,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
+updatedDate: '2027-01-01'
 ---
 
 ## A bank vault turned into a reading room
@@ -106,4 +107,4 @@ Munro's sits in the most walkable stretch of the old town. You can fit it into a
 
 Munro's works in any weather, and Victoria gets plenty of grey, damp days outside summer. That makes it a good rainy-morning stop between the harbour and the museums. Most people stay 45 minutes to an hour. Serious readers stay longer.
 
-The shop opens every day of the week, but check the store's own site around public holidays. If you can only fit in one bookstore on Vancouver Island, this building makes the choice easy.
+The shop opens every day of the week except 1 January, but check the store's own site around public holidays. If you can only fit in one bookstore on Vancouver Island, this building makes the choice easy.

@@ -29,34 +29,35 @@ place:
 tags:
   - "füssen"
   - "local restaurant"
-quickAnswer: "Restaurant Madame Plüsch is a traditional German restaurant at Drehergasse 48 in Füssen's old town, best known for sharing platters of spätzle, smoked sausages and sauerkraut. It serves lunch from 12 to 4pm and dinner from 5 to 11pm, Thursday to Monday, and is closed every Tuesday and Wednesday. Book dinner ahead, and plan castle days so you arrive before 4pm or after 5pm."
+quickAnswer: Restaurant Madame Plüsch is a traditional German restaurant at Drehergasse 48 in Füssen's old town, best known for sharing platters of spätzle, smoked sausages and sauerkraut. It serves lunch from 12 to 4pm and opens again from 5 to 11pm, with the dinner kitchen closing at 9pm, Thursday to Monday. It is closed every Tuesday and Wednesday. Book dinner ahead, and plan castle days so you arrive before 4pm or after 5pm.
 faq:
-  - q: "Which days is Restaurant Madame Plüsch closed?"
-    a: "It is closed every Tuesday and Wednesday. On Monday and from Thursday to Sunday, it serves lunch from 12 to 4pm and dinner from 5 to 11pm."
-  - q: "Can I eat there in the late afternoon?"
-    a: "Not between 4 and 5pm, when the kitchen breaks between lunch and dinner. Arrive well before 4pm for lunch, or from 5pm for dinner."
-  - q: "How do I get to Restaurant Madame Plüsch?"
-    a: "It is at Drehergasse 48 in Füssen's old town. You can walk there from Füssen station, the end of the regional line from Munich. If you are driving, park in a town car park and walk into the pedestrianised centre."
-  - q: "How long should I allow for a meal?"
-    a: "Allow about one and a half to two hours. The menu is built around sharing platters of spätzle, smoked sausages and sauerkraut, so the meal is meant to be slow."
-  - q: "Can I combine it with a visit to Neuschwanstein?"
-    a: "Yes, and dinner is the easiest way to do it. Visit Neuschwanstein and Hohenschwangau by bus from Füssen station during the day, then eat from 5pm. Castle days often bring you back during the 4 to 5pm break."
+  - q: Which days is Restaurant Madame Plüsch closed?
+    a: It is closed every Tuesday and Wednesday. On Monday and from Thursday to Sunday, it serves lunch from 12 to 4pm and dinner from 5pm.
+  - q: Can I eat there in the late afternoon?
+    a: Not between 4 and 5pm, when the kitchen breaks between lunch and dinner. Arrive well before 4pm for lunch, or from 5pm for dinner.
+  - q: How do I get to Restaurant Madame Plüsch?
+    a: It is at Drehergasse 48 in Füssen's old town. You can walk there from Füssen station, the end of the regional line from Munich. If you are driving, park in a town car park and walk into the pedestrianised centre.
+  - q: How long should I allow for a meal?
+    a: Allow about one and a half to two hours. The menu is built around sharing platters of spätzle, smoked sausages and sauerkraut, so the meal is meant to be slow.
+  - q: Can I combine it with a visit to Neuschwanstein?
+    a: Yes, and dinner is the easiest way to do it. Visit Neuschwanstein and Hohenschwangau by bus from Füssen station during the day, then eat from 5pm. Castle days often bring you back during the 4 to 5pm break.
 aiGenerated: true
 draft: false
 photoless: true
+updatedDate: '2027-01-01'
 ---
 
 ## A table that eats from the middle
 
 Order spätzle for yourself and you get a side dish. At Madame Plüsch, the dishes are built to be shared. The house's reputation rests on platters that go in the middle of the table: spätzle noodles, smoked sausages and sauerkraut, with everyone reaching in.
 
-That changes how a meal here works. Rather than ordering one main each, a group decides together, passes plates and lingers. The dining rooms are traditional in style. That suits the cooking, which belongs to the hearty end of the Bavarian and Swabian kitchen rather than anything light.
+That changes how a meal here works. Rather than ordering one main each, a group decides together, passes plates and lingers. The dining rooms are done in 1920s style. The cooking belongs to the hearty end of the Bavarian and Swabian kitchen rather than anything light.
 
 ## What arrives on the platter
 
 The three anchors are the ones the restaurant is known for. If you have not eaten in this corner of Germany before, here is what you are getting:
 
-- **Spätzle:** soft, irregular egg noodles, scraped or pressed into boiling water. This corner of Bavaria borders the Allgäu, where the classic version is Kässpatzen, layered with cheese and topped with fried onions.
+- **Spätzle:** soft, irregular egg noodles, scraped or pressed into boiling water. Füssen is in the Allgäu, where the classic version is Kässpatzen, layered with cheese and topped with fried onions.
 - **Smoked sausages:** dense and well seasoned, the kind that wants mustard beside it.
 - **Sauerkraut:** fermented cabbage, sharp enough to cut through the richness of the other two.
 
@@ -64,7 +65,7 @@ The menu is posted at the restaurant and changes, so check it on the day rather 
 
 ## The four o'clock gap
 
-The schedule is the thing most likely to catch you out. Madame Plüsch runs two separate services: lunch from 12 to 4pm, then dinner from 5 to 11pm. In that hour between them, the kitchen is not serving.
+The schedule is the thing most likely to catch you out. Madame Plüsch runs two separate services: lunch from 12 to 4pm, then dinner from 5pm, with the kitchen open until 9pm. In that hour between them, the kitchen is not serving.
 
 The weekly pattern matters just as much. The restaurant is **closed on Tuesdays and Wednesdays**. It opens Monday and Thursday through Sunday, with the same hours on each of those five days.
 
@@ -80,7 +81,7 @@ From **Füssen station**, the end of the regional line from Munich, the old town
 
 The sharing format and the pricier menu both suggest planning ahead, especially for dinner on Friday or Saturday. A few habits will smooth the evening:
 
-- **Reserve, especially in summer.** Füssen fills with castle visitors from late spring to autumn, and town restaurants feel it at dinner. Booking a table is normal in Germany and nobody will think it fussy.
+- **Reserve for dinner, especially in summer.** Lunch cannot be reserved. Füssen fills with castle visitors from late spring to autumn, and town restaurants feel it at dinner. Booking a table is normal in Germany and nobody will think it fussy.
 - **Order as a table.** Settle on the platters together, then add individual dishes if someone wants their own.
 - **Ask about card payment.** Plenty of Bavarian restaurants still prefer cash or take only some cards. Ask when you book, or carry cash as a backup.
 - **Tip the German way.** Service is included, but rounding up is customary. Rather than leaving coins on the table, tell the server the total you want to pay as they take your money. "Stimmt so" means "keep the change".
@@ -99,7 +100,7 @@ Dinner is the more natural fit. Do the castles, rest at your hotel, then walk ov
 The old town gives you plenty to fill the time before or after a meal. All of these are within easy walking distance:
 
 - **Hohes Schloss:** the former summer residence of the prince-bishops of Augsburg. Its painted courtyard facades are a trompe-l'oeil, and it now houses a state art gallery.
-- **St. Mang Abbey (Kloster St. Mang):** the former Benedictine monastery that is home to the Museum der Stadt Füssen. Its collection covers the town's history as a centre of lute and violin making.
+- **St. Mang Abbey (Kloster St. Mang):** the former Benedictine monastery that is home to the Museum der Stadt Füssen. Its collection covers the town's history as a centre of lute and violin making. From November to March it opens Friday to Sunday afternoons only.
 - **The Lech:** the river runs along the edge of the old town. A short walk south brings you to the **Lechfall**, a stepped weir where the water drops through a narrow gorge. It makes a good walk after a heavy meal.
 
 If you plan to see everything, the museums close earlier than the restaurant. Do the sights first and leave the platters for last.

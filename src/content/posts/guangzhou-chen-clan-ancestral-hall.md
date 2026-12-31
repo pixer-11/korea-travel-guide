@@ -31,15 +31,7 @@ place:
 tags:
   - guangzhou
   - hidden gem
-quickAnswer: >-
-  Chen Clan Ancestral Hall (陈家祠, Chan Sui Chi Study Hall) in Liwan District is
-  Guangzhou's finest surviving Qing-dynasty academic temple, built in 1894 by 72
-  branches of the Chen family as a clan academy and ancestral shrine. Give
-  yourself 1.5–2 hours to wander its nine halls, six courtyards and roofline
-  crowded with ceramic figurines, and go on a weekday morning right after
-  opening to see the carvings without a crowd blocking the shot. It sits
-  directly above Chen Clan Academy Station on Metro Line 1, so there's no need
-  for a taxi.
+quickAnswer: Chen Clan Ancestral Hall (陈家祠, Chan Sui Chi Study Hall) in Liwan District is Guangzhou's finest surviving Qing-dynasty academic temple, built in 1894 by 72 branches of the Chen family as a clan academy and ancestral shrine. Give yourself 1.5–2 hours to wander its nine halls, six courtyards and roofline crowded with ceramic figurines, and go on a weekday morning right after opening (closed Tuesdays except public holidays) to see the carvings without a crowd blocking the shot. It sits directly above Chen Clan Academy Station on Metro Line 1, so there's no need for a taxi.
 faq:
   - q: How do I get to Chen Clan Ancestral Hall?
     a: Take Guangzhou Metro Line 1 to Chen Clan Academy Station (陈家祠站); the exit leads almost directly to the entrance, a walk of just a couple of minutes on Zhongshan Qi/Ba Road in Liwan District.
@@ -48,12 +40,12 @@ faq:
   - q: When is the best time to visit to avoid crowds?
     a: Go on a weekday morning shortly after opening. It's a well-known stop for both tour groups and school trips, so courtyards get busy by mid-to-late morning and through weekend afternoons.
   - q: What's the entry fee and opening hours?
-    a: Admission is generally inexpensive for a national cultural relic site, but hours and prices can change seasonally. Confirm the current schedule and fee at the ticket counter or official listing before you go.
+    a: The hall opens at 9:00 AM and closes at 5:30 PM, or 6:00 PM from 15 April to 15 October, with last entry half an hour before closing. It is closed on Tuesdays except public holidays. Admission is generally inexpensive for a national cultural relic site. Confirm the current schedule and fee at the ticket counter or official listing before you go.
   - q: What else is nearby?
-    a: Liwan District's older streets, including Enping Road and the Shangxiajiu pedestrian shopping street with its arcaded qilou buildings, are within easy reach for continuing an old-Guangzhou themed day out.
+    a: Liwan District's older streets, including Enning Road and the Shangxiajiu pedestrian shopping street with its arcaded qilou buildings, are within easy reach for continuing an old-Guangzhou themed day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2027-01-01'
 ---
 
 You come up out of the metro stairwell already inside the experience, Chen Clan Academy Station's own platform is decorated with reproductions of the hall's woodcarving panels, a kind of warm-up act for what's above ground. Walk out the exit and the complex sits back from the road behind a low wall and a pond, its grey brick facade suddenly much quieter than the traffic on Zhongshan Qi Road behind you.
@@ -78,7 +70,7 @@ Plan on 90 minutes to two hours if you want to actually read the exhibit labels 
 
 ## Beyond the hall itself
 
-Liwan is one of Guangzhou's older, lower-rise districts, and the streets around the hall are worth folding into the same outing. Enping Road and the surrounding lanes have old shopfronts and small eateries; Shangxiajiu pedestrian street with its arcaded qilou buildings is a short ride or a longer walk away if you want to keep the old-Guangzhou theme going. The hall's own gift shop sells reproductions of the folk-art pieces on display, a better souvenir than most temple-adjacent stalls.
+Liwan is one of Guangzhou's older, lower-rise districts, and the streets around the hall are worth folding into the same outing. Enning Road and the surrounding lanes have old shopfronts and small eateries; Shangxiajiu pedestrian street with its arcaded qilou buildings is a short ride or a longer walk away if you want to keep the old-Guangzhou theme going. The hall's own gift shop sells reproductions of the folk-art pieces on display, a better souvenir than most temple-adjacent stalls.
 
 ## How to visit like a local
 

@@ -79,32 +79,18 @@ tags:
 quickAnswer: The Kalan Minaret rises 48 meters over Bukhara's old city at Khakikat Str. 9, next to the Kalan Mosque and Mir-i-Arab Madrasa. It's outdoor and open 24 hours, so go between 7am and 10am (the calmest window on both weekdays and weekends) before tour buses fill the square from 1pm onward. Bring a wide-angle lens or just tilt your head back; the minaret is best seen from ground level, not climbed.
 faq:
   - q: How do I get to the Kalan Minaret?
-    a: >-
-      It's in Bukhara's old city at Khakikat Str. 9, an easy 15-20 minute walk
-      from the Lyabi-Hauz plaza. Taxis and ride-hailing apps are cheap if you're
-      coming from the train station.
+    a: It's in Bukhara's old city at Khakikat Str. 9, an easy walk of about 10 minutes from the Lyabi-Hauz plaza. Taxis and ride-hailing apps are cheap if you're coming from the train station.
   - q: Is there an entrance fee for the Kalan Minaret?
-    a: >-
-      The minaret itself is viewed from the public square and is free and open
-      24 hours. The adjoining mosque or madrasa may charge a small cash entrance
-      fee to enter their interiors.
+    a: The minaret itself is viewed from the public square and is free and open 24 hours. The adjoining mosque or madrasa may charge a small cash entrance fee to enter their interiors.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 7am and 10am, on both weekdays and weekends. Avoid arriving after
-      1pm on weekends, when the plaza fills with tour groups and stays busy into
-      the evening.
+    a: Between 7am and 10am, on both weekdays and weekends. Avoid arriving after 1pm on weekends, when the plaza fills with tour groups and stays busy into the evening.
   - q: Can you climb the Kalan Minaret?
-    a: >-
-      No, it's not open for climbing. You view it from the plaza below,
-      alongside the Kalan Mosque and Mir-i-Arab Madrasa.
+    a: No, it's not open for climbing. You view it from the plaza below, alongside the Kalan Mosque and Mir-i-Arab Madrasa.
   - q: How much time should I budget?
-    a: >-
-      About 45 minutes to an hour covers the minaret and a walk through the
-      adjacent mosque courtyard. Add more time if you want tea at a nearby
-      teahouse or plan a loop to the Ark Fortress and Chor Minor.
+    a: About 45 minutes to an hour covers the minaret and a walk through the adjacent mosque courtyard. Add more time if you want tea at a nearby teahouse or plan a loop to the Ark Fortress and Chor Minor.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -119,14 +105,14 @@ At the top sits a gallery of sixteen arched windows, once used to spot approachi
 
 The minaret is flanked by two buildings that make the visit feel complete:
 
-- **Kalan Mosque**, a vast 15th-century courtyard mosque, one of the largest in Central Asia
+- **Kalan Mosque**, a vast courtyard mosque completed in 1514, one of the largest in Central Asia
 - **Mir-i-Arab Madrasa**, a working Islamic school with turquoise domes, still active today
 
 You can't climb the minaret itself; it's viewed from the plaza, not entered. Give the whole square 45 minutes to an hour if you're also stepping into the mosque courtyard.
 
 ## Getting there
 
-Bukhara's old city is compact and walkable, and the Poi Kalan complex sits right in the heart of it. Most travelers stay within a 15-20 minute walk of the Lyabi-Hauz plaza, and from there it's a straightforward stroll past the Ark Fortress and Bolo Hauz Mosque.
+Bukhara's old city is compact and walkable, and the Poi Kalan complex sits right in the heart of it. Many travelers stay near the Lyabi-Hauz plaza, and from there it's a straightforward stroll of about 10 minutes west to the complex, with the Ark Fortress and Bolo Hauz Mosque a little farther on.
 
 Taxis and ride-hailing apps operate cheaply throughout the city if you're coming from the train station or an outlying hotel. There's no metro system in Bukhara, everything here runs on foot, bicycle, or short taxi hops.
 

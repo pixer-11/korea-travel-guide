@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: battambang-bamboo-train-battambang
-srcHash: 'e7343eddc57a'
+srcHash: '4182076adce4'
 title: 'Tren de Bambú: Guía de Viaje a Battambang (4.0★)'
 description: 'El Tren de Bambú (norry) funciona a diario de 7:30 a 17:30 en un tramo de vía férrea antigua a las afueras de Battambang. 4.0★ (1.059 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Tren de Bambú (norry) funciona a diario de 7:30 a 17:30 en un tramo de vía férrea antigua a las afueras de Battambang. Conviene ir por la mañana, antes de que apriete el calor, y hay que contar con una tarifa por persona para el trayecto de ida y vuelta. Calcule entre una hora y 90 minutos en total, incluida la parada al final del recorrido. Tiene una valoración sólida de 4.0, aunque se trata de una atracción bastante peculiar y tranquila, no de esas imprescindibles que atraen multitudes.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Es necesario reservar con antelación?
     a: 'No hace falta reservar. Se paga en efectivo al llegar y se sale cuando el carro está listo: es un sistema de pago por persona sin cita previa.'
   - q: ¿Merece la pena combinarlo con algo más cercano?
-    a: 'Sí: la mayoría de los visitantes lo combina con Phnom Sampov, que alberga una cueva de murciélagos y las cuevas de la muerte, ya que ambos lugares están en la misma carretera de salida de la ciudad.'
+    a: 'Sí: la mayoría de los visitantes lo combina con Phnom Sampov, que alberga una cueva de murciélagos y las cuevas de la muerte. Phnom Sampov queda al suroeste de la ciudad y el tren de bambú al sureste, así que conviene reservar tiempo para el trayecto en coche entre ambos.'
 ---
 
 ## Por qué ir
 
-No existe otro paseo parecido a este. Sobre dos ejes con ruedas de coche descansa una plataforma plana de bambú, del tamaño aproximado de una puerta, impulsada por un pequeño motor de gasolina conectado al eje trasero mediante una correa de ventilador. Uno se sienta con las piernas cruzadas o dejándolas colgar por el borde, y el conductor acelera a fondo.
+No existe otro paseo parecido a este. Sobre dos ejes con ruedas metálicas descansa una plataforma plana de bambú, del tamaño aproximado de una puerta, impulsada por un pequeño motor de gasolina conectado al eje trasero mediante una correa de ventilador. Uno se sienta con las piernas cruzadas o dejándolas colgar por el borde, y el conductor acelera a fondo.
 
 El traqueteo empieza de inmediato. La vía está deformada, sin soldar en algunos tramos y tendida directamente sobre la tierra sin balasto, de modo que la plataforma se bambolea y bota a medida que coge velocidad. En cuestión de uno o dos minutos ya se avanza a un ritmo sorprendente entre palmeras de azúcar, arrozales y manchas de jungla achaparrada, con el viento en la cara y el polvo levantándose detrás.
 
@@ -34,13 +34,13 @@ Al final del trayecto, el carro se detiene junto a un pequeño grupo de puestos.
 
 ## Cómo llegar
 
-El tren de bambú arranca a pocos kilómetros del centro de Battambang, en dirección a Phnom Sampov. No existe ninguna línea de autobús público que llegue hasta allí, así que las opciones son:
+El tren de bambú arranca a pocos kilómetros del centro de Battambang, al sureste de la ciudad, en el pueblo de O Dambong. No existe ninguna línea de autobús público que llegue hasta allí, así que las opciones son:
 
 - Tuk-tuk desde la ciudad (la opción más sencilla; la mayoría de los conductores lo conocen como "norry" o "bamboo train")
 - Moto o bicicleta de alquiler, si se tiene soltura para circular por tramos sin asfaltar
 - Un tour guiado que lo combina con la cueva de los murciélagos y las cuevas de la muerte de Phnom Sampov
 
-La mayoría de los visitantes combina el paseo con esas paradas en Phnom Sampov dentro de un circuito de medio día, ya que quedan más o menos en la misma carretera.
+La mayoría de los visitantes combina el paseo con esas paradas en Phnom Sampov dentro de un circuito de medio día, aunque ambos lugares quedan en direcciones distintas desde la ciudad.
 
 ## Cuándo ir
 

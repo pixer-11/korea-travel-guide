@@ -33,41 +33,21 @@ place:
 tags:
   - purmamarca
   - Hill of Seven Colours
-quickAnswer: >-
-  Cerro de los Siete Colores is the striped hill directly behind the village of
-  Purmamarca in Jujuy Province's Quebrada de Humahuaca. The best time to see it
-  is morning, when the sun comes from the east and lights the hill's face. Give
-  it 2–3 hours: climb the small Cerro de la Cruz for the classic view, then walk
-  the Paseo de los Colorados loop around the village.
+quickAnswer: 'Cerro de los Siete Colores is the striped hill directly behind the village of Purmamarca in Jujuy Province''s Quebrada de Humahuaca. The best time to see it is morning, when the sun comes from the east and lights the hill''s face. Give it 2–3 hours: climb the small Cerro El Porito for the classic view, then walk the Paseo de los Colorados loop around the village.'
 faq:
   - q: What time of day is best to see Cerro de los Siete Colores?
-    a: >-
-      Morning. The hill's face points east, so morning sun lights it directly
-      and the colour bands look sharpest. By afternoon the face falls into shade
-      and the colours look flatter.
+    a: Morning. The hill's face points east, so morning sun lights it directly and the colour bands look sharpest. By afternoon the face falls into shade and the colours look flatter.
   - q: How do I get to Purmamarca from San Salvador de Jujuy?
-    a: >-
-      Drive about 65 km north on Ruta Nacional 9, then turn west onto Ruta
-      Nacional 52 for the last few kilometres. It takes a little over an hour.
-      Regular buses also run from the San Salvador de Jujuy bus terminal.
+    a: Drive about 65 km north on Ruta Nacional 9, then turn west onto Ruta Nacional 52 for the last few kilometres. It takes a little over an hour. Regular buses also run from the San Salvador de Jujuy bus terminal.
   - q: How long should I spend there?
-    a: >-
-      Plan 2–3 hours for the Cerro de la Cruz viewpoint, the roughly 3 km Paseo
-      de los Colorados loop and the plaza. Staying overnight lets you catch the
-      early light before the day tours arrive.
+    a: Plan 2–3 hours for the Cerro El Porito viewpoint, the roughly 3 km Paseo de los Colorados loop and the plaza. Staying overnight lets you catch the early light before the day tours arrive.
   - q: Is the altitude a problem?
-    a: >-
-      Purmamarca sits at about 2,300 m, so short climbs can leave you
-      breathless. Walk slowly and drink plenty of water. If you go on to Salinas
-      Grandes, the road over the Cuesta de Lipán climbs above 4,000 m.
+    a: Purmamarca sits at about 2,300 m, so short climbs can leave you breathless. Walk slowly and drink plenty of water. If you go on to Salinas Grandes, the road over the Cuesta de Lipán climbs above 4,000 m.
   - q: What else is near Purmamarca?
-    a: >-
-      Salinas Grandes salt flat lies west on Ruta 52. Tilcara, with its Pucará
-      fortress, and Humahuaca, gateway to the Serranía de Hornocal, are north
-      along Ruta 9 in the Quebrada de Humahuaca.
+    a: Salinas Grandes salt flat lies west on Ruta 52. Tilcara, with its Pucará fortress, and Humahuaca, gateway to the Serranía de Hornocal, are north along Ruta 9 in the Quebrada de Humahuaca.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-01'
 ---
 
 ## A mountain at the end of the street
@@ -96,8 +76,8 @@ Staying the night in Purmamarca is the easiest way to be there at the right hour
 
 You don't need a guide or any gear. There are two classic approaches, and most visitors do both.
 
-- **Cerro de la Cruz:** a short, steep path up the small hill topped by a cross on the edge of the village. The climb takes about 15–20 minutes. From the top you look across the rooftops to the full striped face, and this is the framing in most photographs.
-- **Paseo de los Colorados:** a loop of roughly 3 km on an unpaved track around the back of the village. It runs between eroded red rock walls and pinnacles and gives side-on, close views of the coloured layers. Allow an hour or more at a walking pace. Cars can drive it too, but it is far better on foot.
+- **Cerro El Porito:** a short, steep path up the small hill on the edge of the village. The climb takes about 15–20 minutes. From the top you look across the rooftops to the full striped face, and this is the framing in most photographs.
+- **Paseo de los Colorados:** a loop of roughly 3 km on an unpaved track around the back of the village. It runs between eroded red rock walls and pinnacles and gives side-on, close views of the coloured layers. Allow an hour or more at a walking pace. Car access has been restricted, with only limited exceptions, so plan to walk it.
 
 There's very little shade on either route. Midday sun at this altitude is strong, so carry water, a hat and sunscreen even in winter.
 
@@ -111,7 +91,7 @@ The village is compact. Once you're there, everything here is walkable from the 
 
 ## Moving through the village at 2,300 metres
 
-Purmamarca sits at roughly 2,300 m, high enough that a walk up Cerro de la Cruz can leave you short of breath if you've come up from sea level. Walk slowly, drink plenty of water and go easy on alcohol the first evening. Many locals chew coca leaves or drink coca tea for the altitude. You'll see both sold around town, and both are legal and normal in Jujuy.
+Purmamarca sits at roughly 2,300 m, high enough that a walk up Cerro El Porito can leave you short of breath if you've come up from sea level. Walk slowly, drink plenty of water and go easy on alcohol the first evening. Many locals chew coca leaves or drink coca tea for the altitude. You'll see both sold around town, and both are legal and normal in Jujuy.
 
 Some habits help:
 

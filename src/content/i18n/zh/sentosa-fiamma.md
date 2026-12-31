@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: sentosa-fiamma
-srcHash: '49d32f7800c1'
+srcHash: 'e4e942dbb6cb'
 title: Fiamma：圣淘沙美食指南
 description: Fiamma是一家隐藏在圣淘沙嘉佩乐酒店（Capella Singapore，地址1 The Knolls）内的高级意大利餐厅，比起岛上喧闹的海滩俱乐部，这里更显静谧精致。
 quickAnswer: Fiamma是一家隐藏在圣淘沙嘉佩乐酒店（地址1 The Knolls）内的高级意大利餐厅，比起岛上喧闹的海滩俱乐部，这里更显静谧精致。适合安排一顿从容不迫的晚餐（记得提前预订），菜式走现代意大利风格，酒单也十分讲究，建议至少留出90分钟到两小时享用整餐。这里的评分高达4.8分（842条评价），特别适合那些想远离圣淘沙游客扎堆区、正儿八经坐下来吃一顿饭的旅行者。
 faq:
   - q: 没有车的话怎么去Fiamma？
-    a: 可以从怡丰城（VivoCity）乘坐圣淘沙捷运（Sentosa Express）前往海滨站（Waterfront Station），再转乘出租车、网约车或圣淘沙穿梭巴士前往嘉佩乐酒店（Capella Singapore，地址1 The Knolls）。这里位于岛屿东侧较为安静的一带，并不在圣淘沙捷运主要停靠站附近。
+    a: 可以从怡丰城（VivoCity）乘坐圣淘沙捷运（Sentosa Express）前往名胜世界站（Resorts World Station），再转乘出租车、网约车或圣淘沙穿梭巴士前往嘉佩乐酒店（Capella Singapore，地址1 The Knolls）。这里位于岛屿东侧较为安静的一带，并不在圣淘沙捷运主要停靠站附近。
   - q: 需要提前预订吗？
     a: 需要。作为嘉佩乐酒店内的餐厅，Fiamma最好直接通过酒店提前订位，而不要指望临时到访能有位子。
   - q: Fiamma供应什么样的料理？
@@ -26,7 +26,7 @@ faq:
 
 ## 交通方式
 
-餐厅地址为1 The Knolls, Singapore 098297，位于嘉佩乐酒店园区内。若从新加坡本岛出发，可先乘坐圣淘沙捷运（Sentosa Express）从怡丰城（VivoCity，港湾地铁站Level 3）前往海滨站（Waterfront Station），再转乘圣淘沙穿梭巴士或出租车／网约车前往最后一段路程——嘉佩乐酒店并不在圣淘沙捷运主环线上，而是更靠近岛屿东侧较为宁静的丹戎海滩（Tanjong Beach）附近。
+餐厅地址为1 The Knolls, Singapore 098297，位于嘉佩乐酒店园区内。若从新加坡本岛出发，可先乘坐圣淘沙捷运（Sentosa Express）从怡丰城（VivoCity，港湾地铁站Level 3）前往名胜世界站（Resorts World Station），再转乘圣淘沙穿梭巴士或出租车／网约车前往最后一段路程——嘉佩乐酒店并不在圣淘沙捷运主环线上，而是更靠近岛屿东侧较为宁静的丹戎海滩（Tanjong Beach）附近。
 
 最省心的方式是从港湾地铁站或机场直接打车或叫网约车前往，视路况及进岛堤道排队情况，车程通常在20到30分钟左右。如果本身已入住圣淘沙岛上，建议向酒店礼宾部咨询前往嘉佩乐的班车时刻表，因为岛上的公共巴士走的是固定环线，并不会直接停靠酒店门口。
 

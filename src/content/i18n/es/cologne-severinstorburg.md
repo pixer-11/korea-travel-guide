@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cologne-severinstorburg
-srcHash: '7a29c8501490'
+srcHash: '36f04beaa670'
 title: 'Severinstorburg: guía de viaje de Colonia (4.5★)'
 description: En la Chlodwigplatz del Südstadt de Colonia, donde termina la Severinstraße por el sur, se alza la Severinstorburg, una puerta medieval de la ciudad. Con 4.5★ (1,210 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: En la Chlodwigplatz, en pleno Südstadt de Colonia y al final sur de la Severinstraße, se levanta la Severinstorburg, una puerta medieval de la ciudad. Es una de las tres únicas que quedan del antiguo cinturón de fortificaciones. El exterior puede contemplarse a cualquier hora; el interior, en cambio, se reserva casi siempre para eventos privados, así que conviene informarse antes de contar con poder entrar.
+quickAnswer: En la Chlodwigplatz, en pleno Südstadt de Colonia y al final sur de la Severinstraße, se levanta la Severinstorburg, una puerta medieval de la ciudad. Es una de las cuatro puertas medievales que quedan del antiguo cinturón de fortificaciones. El exterior puede contemplarse a cualquier hora; el interior, en cambio, se reserva casi siempre para eventos privados, así que conviene informarse antes de contar con poder entrar.
 faq:
   - q: ¿Cómo se llega a la Severinstorburg en transporte público?
-    a: Tome la línea 15 o la 16 de la Stadtbahn hasta Chlodwigplatz. La puerta se encuentra en la plaza, justo encima de la estación.
+    a: Tome la línea 15 o la 16 de la Stadtbahn, que paran a nivel de calle en Chlodwigplatz, o la línea 17 hasta la estación subterránea bajo la plaza. La puerta está ahí mismo.
   - q: ¿Se puede entrar en la Severinstorburg?
     a: No siempre. Sus tres salas se alquilan sobre todo para bodas, fiestas y eventos de empresa, así que, si le interesa ver el interior, póngase en contacto con el establecimiento antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -20,15 +20,15 @@ faq:
 
 ## Una puerta que sobrevivió a su muralla
 
-Desde la Chlodwigplatz, mire hacia el norte. Entre el tráfico emerge una maciza torre-puerta de piedra, y los tranvías se deslizan junto a sus costados. Es la Severinstorburg, antigua entrada meridional de la Colonia medieval, cuyas partes más antiguas se remontan al siglo XII.
+Desde la Chlodwigplatz, mire hacia el norte. Entre el tráfico emerge una maciza torre-puerta de piedra, y los tranvías se deslizan junto a sus costados. Es la Severinstorburg, antigua entrada meridional de la Colonia medieval, y se construyó en el siglo XIII.
 
-Hubo un tiempo en que la gran muralla semicircular de Colonia contaba con doce puertas como esta. A finales del siglo XIX, cuando la ciudad creció hacia fuera a lo largo de los bulevares del Ring, se derribó la mayor parte del recinto. Solo se salvaron tres puertas: esta, la Eigelsteintorburg, situada al norte, y la Hahnentorburg, al oeste.
+Hubo un tiempo en que la gran muralla semicircular de Colonia contaba con doce puertas como esta. A finales del siglo XIX, cuando la ciudad creció hacia fuera a lo largo de los bulevares del Ring, se derribó la mayor parte del recinto. Solo se salvaron cuatro puertas: esta, la Eigelsteintorburg, situada al norte, la Hahnentorburg, al oeste, y la Ulrepforte, en la Sachsenring.
 
 ## Cómo llegar a la Chlodwigplatz
 
 La dirección es Chlodwigplatz 19, 50678 Köln. Como la puerta ocupa el centro de la plaza, es imposible no verla.
 
-- **En Stadtbahn:** justo debajo se encuentra la estación de Chlodwigplatz, por la que pasan las líneas 15 y 16. Basta con seguir las salidas hasta la calle para tener la torre delante.
+- **En Stadtbahn:** las líneas 15 y 16 paran a nivel de calle en Chlodwigplatz, y la línea 17 usa la estación subterránea. Desde el andén de la línea 17, siga las salidas hasta la plaza.
 - **A pie desde la catedral (Dom):** hay que bajar hacia el sur por la Hohe Straße y continuar por la Severinstraße. El paseo dura entre 30 y 40 minutos, y la puerta cierra el otro extremo de la calle como un punto final.
 - **Desde el río:** el Rheinauhafen y el Museo del Chocolate (Schokoladenmuseum) quedan a un agradable paseo hacia el este.
 

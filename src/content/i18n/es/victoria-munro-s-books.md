@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: victoria-munro-s-books
-srcHash: '053d8133ca89'
+srcHash: '1dd4da4d4ba8'
 title: 'Munro''s Books: guía de viaje de Victoria (4.8★)'
 description: En pleno centro de Victoria, a poca distancia a pie al norte del puerto interior (Inner Harbour), la librería independiente Munro's Books ocupa un antiguo edificio bancario en 1108 Government St. Con una valoración de 4.8★ (1,854 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: Munro's Books es una librería independiente del centro de Victoria que ocupa un antiguo edificio bancario en 1108 Government St, a pocos minutos a pie al norte del puerto interior (Inner Harbour). Jim y Alice Munro la fundaron en 1963. Abre todos los días a las 9:30am y los jueves y viernes cierra a las 7:30pm. Calcule entre 45 minutos y una hora de visita. Si quiere curiosear con holgura, llegue temprano o vaya un jueves o un viernes por la tarde.
+quickAnswer: Munro's Books es una librería independiente del centro de Victoria que ocupa un antiguo edificio bancario en 1108 Government St, a pocos minutos a pie al norte del puerto interior (Inner Harbour). Jim y Alice Munro la fundaron en 1963. Abre todos los días a las 9:30am (excepto el 1 de enero) y los jueves y viernes cierra a las 7:30pm. Calcule entre 45 minutos y una hora de visita. Si quiere curiosear con holgura, llegue temprano o vaya un jueves o un viernes por la tarde.
 faq:
   - q: ¿Dónde está Munro's Books y cómo se llega?
     a: Se encuentra en 1108 Government St, en el centro de Victoria, entre Fort Street y Bastion Square. Desde el puerto interior (Inner Harbour) hay unos 10 minutos a pie hacia el norte por Government Street. Si llega en ferri a la terminal de Swartz Bay, la línea 70 de BC Transit le llevará hasta el centro.
@@ -66,4 +66,4 @@ Munro's está en la zona más agradable para pasear del casco antiguo, de modo q
 
 Munro's es buena opción haga el tiempo que haga, y fuera del verano en Victoria abundan los días grises y húmedos. Por eso resulta una parada ideal en una mañana de lluvia, entre el puerto y los museos. La mayoría de los visitantes pasa entre 45 minutos y una hora; los lectores empedernidos, bastante más.
 
-La librería abre todos los días de la semana, pero en días festivos conviene consultar su propia web. Si solo tiene tiempo para una librería en la isla de Vancouver, este edificio le pondrá fácil la elección.
+La librería abre todos los días de la semana excepto el 1 de enero, pero en días festivos conviene consultar su propia web. Si solo tiene tiempo para una librería en la isla de Vancouver, este edificio le pondrá fácil la elección.

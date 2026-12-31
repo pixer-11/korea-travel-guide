@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: guangzhou-chen-clan-ancestral-hall
-srcHash: 'db74776ec1cb'
+srcHash: 'd3feae160311'
 title: 'Salón Ancestral del Clan Chen: Guía de viaje de Guangzhou'
 description: El Salón Ancestral del Clan Chen (陈家祠, Chan Sui Chi Study Hall), en el distrito de Liwan, es el templo académico de la dinastía Qing mejor conservado de Guangzhou, construido en 1894 por 72 ramas de la familia Chen como academia clánica y santuario ancestral.
-quickAnswer: El Salón Ancestral del Clan Chen (陈家祠, Chan Sui Chi Study Hall), en el distrito de Liwan, es el templo académico de la dinastía Qing mejor conservado de Guangzhou, construido en 1894 por 72 ramas de la familia Chen como academia clánica y santuario ancestral. Dedica entre 1,5 y 2 horas a recorrer sus nueve salones, seis patios y una techumbre repleta de figurillas de cerámica, y ve un día laborable a primera hora de la mañana justo después de la apertura para admirar las tallas sin multitudes que arruinen la foto. Se encuentra justo encima de la estación Chen Clan Academy de la Línea 1 del metro, así que no hace falta tomar un taxi.
+quickAnswer: El Salón Ancestral del Clan Chen (陈家祠, Chan Sui Chi Study Hall), en el distrito de Liwan, es el templo académico de la dinastía Qing mejor conservado de Guangzhou, construido en 1894 por 72 ramas de la familia Chen como academia clánica y santuario ancestral. Dedica entre 1,5 y 2 horas a recorrer sus nueve salones, seis patios y una techumbre repleta de figurillas de cerámica, y ve un día laborable a primera hora de la mañana justo después de la apertura (cierra los martes, salvo festivos) para admirar las tallas sin multitudes que arruinen la foto. Se encuentra justo encima de la estación Chen Clan Academy de la Línea 1 del metro, así que no hace falta tomar un taxi.
 faq:
   - q: ¿Cómo se llega al Salón Ancestral del Clan Chen?
     a: Toma la Línea 1 del metro de Guangzhou hasta la estación Chen Clan Academy (陈家祠站); la salida lleva casi directamente a la entrada, apenas un par de minutos a pie por Zhongshan Qi/Ba Road, en el distrito de Liwan.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Ve un día laborable por la mañana, poco después de la apertura. Es una parada muy conocida tanto para grupos turísticos como para excursiones escolares, así que los patios se llenan hacia media mañana y durante las tardes de fin de semana.
   - q: ¿Cuál es el precio de entrada y el horario de apertura?
-    a: La entrada suele ser económica para tratarse de un sitio patrimonial nacional, pero el horario y el precio pueden cambiar según la temporada; confirma el horario y la tarifa vigentes en la taquilla o en la información oficial antes de ir.
+    a: El salón abre a las 9:00 y cierra a las 17:30, o a las 18:00 del 15 de abril al 15 de octubre, con último acceso media hora antes del cierre. Cierra los martes, salvo festivos. La entrada suele ser económica para tratarse de un sitio patrimonial nacional. Confirma el horario y la tarifa vigentes en la taquilla o en la información oficial antes de ir.
   - q: ¿Qué más hay cerca?
-    a: Las calles más antiguas del distrito de Liwan, incluyendo Enping Road y la calle peatonal comercial Shangxiajiu con sus edificios porticados qilou, están a poca distancia para seguir con una jornada de temática del viejo Guangzhou.
+    a: Las calles más antiguas del distrito de Liwan, incluyendo Enning Road y la calle peatonal comercial Shangxiajiu con sus edificios porticados qilou, están a poca distancia para seguir con una jornada de temática del viejo Guangzhou.
 ---
 
 Sales de las escaleras del metro y ya estás dentro de la experiencia: el propio andén de la estación Chen Clan Academy está decorado con reproducciones de los paneles tallados en madera del salón, una especie de aperitivo de lo que te espera en la superficie. Sales por la salida y el complejo se asienta apartado de la calle, tras un muro bajo y un estanque, con su fachada de ladrillo gris de pronto mucho más silenciosa que el tráfico de Zhongshan Qi Road a tus espaldas.
@@ -40,7 +40,7 @@ Calcula entre 90 minutos y dos horas si quieres leer de verdad las cartelas de l
 
 ## Más allá del salón
 
-Liwan es uno de los distritos más antiguos y de menor altura de Guangzhou, y merece la pena combinar la visita con un paseo por las calles cercanas al salón. Enping Road y las callejuelas de alrededor conservan fachadas antiguas de tiendas y pequeños restaurantes; la calle peatonal Shangxiajiu, con sus edificios porticados qilou, está a un corto trayecto o a una caminata algo más larga si quieres seguir con el ambiente del viejo Guangzhou.
+Liwan es uno de los distritos más antiguos y de menor altura de Guangzhou, y merece la pena combinar la visita con un paseo por las calles cercanas al salón. Enning Road y las callejuelas de alrededor conservan fachadas antiguas de tiendas y pequeños restaurantes; la calle peatonal Shangxiajiu, con sus edificios porticados qilou, está a un corto trayecto o a una caminata algo más larga si quieres seguir con el ambiente del viejo Guangzhou.
 
 La tienda de regalos del propio salón vende reproducciones de las piezas de arte popular expuestas, un mejor recuerdo que los de la mayoría de los puestos junto a los templos.
 

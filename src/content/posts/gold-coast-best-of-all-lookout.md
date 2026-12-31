@@ -75,10 +75,10 @@ faq:
   - q: What can you see from the lookout?
     a: Wollumbin (Mount Warning) rises straight ahead from the floor of the ancient Tweed volcano's caldera. Below it lies the Tweed Valley, and on clear days the coastline stretches towards Byron Bay. Low cloud can hide the whole view, so check the forecast first.
   - q: What else is nearby in Springbrook?
-    a: On the same plateau you'll find Purling Brook Falls, Canyon Lookout and Goomoolahra Falls. The Natural Bridge section of the park, known for its rock arch and glow-worms, is reached by a separate road.
+    a: On the same plateau you'll find Purling Brook Falls (partly closed for works), Canyon Lookout and Goomoolahra Falls. The Natural Bridge section of the park, known for its rock arch and glow-worms, is reached by a separate road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## The edge of the plateau
@@ -139,7 +139,7 @@ The drier, clearer months of winter usually give the sharpest long-distance view
 
 Best of All is a natural last stop: the road ends here, so you'll pass the plateau's other sights on the way. Worth linking together:
 
-- **Purling Brook Falls:** a tall waterfall with a circuit walk down into the gorge.
+- **Purling Brook Falls:** a tall waterfall with a circuit walk down into the gorge. Part of the circuit, including the causeway above the falls and the eastern lookout, is closed for works (30 October 2026 to 30 September 2027).
 - **Canyon Lookout:** views straight down the valley towards the coast.
 - **Goomoolahra Falls:** a short stop close to Repeater Station Road, where the water drops off the plateau edge.
 - **Natural Bridge:** a separate section of the park, reached by a different road. Famous for its rock arch and glow-worms after dark.

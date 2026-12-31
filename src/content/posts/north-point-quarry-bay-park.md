@@ -1,6 +1,6 @@
 ---
 title: 'Quarry Bay Park: North Point Travel Guide (4.2★)'
-description: Quarry Bay Park sits on the North Point waterfront along Hoi Tai Street, right where Quarry Bay meets Kai Yuen Street's typhoon shelter. 4.2★ (1,658 reviews). What visitors say, hours, and tips.
+description: Quarry Bay Park sits on the Quarry Bay waterfront near Hoi Tai Street, beside the Tai Koo Shing housing estate. 4.2★ (1,658 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: North Point
 category: attraction
@@ -43,41 +43,24 @@ place:
 tags:
   - north point
   - park
-quickAnswer: >-
-  Quarry Bay Park sits on the North Point waterfront along Hoi Tai Street, right
-  where Quarry Bay meets Kai Yuen Street's typhoon shelter. It's open daily 7am
-  to 11pm, free to enter, and best visited in early morning or after sunset when
-  the harbour breeze cuts the humidity. Come for skyline views across to
-  Kowloon, harbour benches, and courts rather than gardens or flowers.
+quickAnswer: Quarry Bay Park sits on the Quarry Bay waterfront near Hoi Tai Street, beside the Tai Koo Shing housing estate. It's open daily 7am to 11pm, free to enter, and best visited in early morning or after sunset when the harbour breeze cuts the humidity. Come for skyline views across to Kowloon, harbour benches, and courts rather than gardens or flowers.
 faq:
   - q: How do I get to Quarry Bay Park?
-    a: >-
-      Walk about 10-15 minutes from Quarry Bay MTR station (Island and Tseung
-      Kwan O lines) via Kai Yuen Street, or hop off a King's Road tram nearby.
-      There's no single main gate; approach from any side street toward the
-      harbour railing.
+    a: Walk about 10-15 minutes from Tai Koo station (Island line) or Quarry Bay station (Island and Tseung Kwan O lines), or hop off a King's Road tram nearby. There's no single main gate; approach from any side street toward the harbour railing.
   - q: Is there an entry fee?
-    a: 'No. It''s a free public park, open daily from 7am to 11pm.'
+    a: No. It's a free public park, open daily from 7am to 11pm.
   - q: What's the best time to visit?
-    a: >-
-      Early morning (around 7-8am) for cooler air and tai chi practitioners, or
-      after 6pm when the harbour lights up and temperatures drop. Midday sun on
-      the concrete promenade is harsh with little shade.
+    a: Early morning (around 7-8am) for cooler air and tai chi practitioners, or after 6pm when the harbour lights up and temperatures drop. Midday sun on the concrete promenade is harsh with little shade.
   - q: Can I just show up and use the tennis or basketball courts?
-    a: >-
-      Casual play is generally first-come, first-served, but organised bookings
-      through Hong Kong's Leisure and Cultural Services Department can reserve
-      courts, particularly on weekends. Bring your own equipment.
+    a: Casual play is generally first-come, first-served, but organised bookings through Hong Kong's Leisure and Cultural Services Department can reserve courts, particularly on weekends. Bring your own equipment.
   - q: What's nearby if I want food afterward?
-    a: >-
-      Tong Chong Street in Quarry Bay, a short walk south, has cafes and a
-      weekend farmers' market area worth combining with a park visit.
+    a: Tong Chong Street in Quarry Bay, a short walk south, has cafes and, on some Sundays, a street market worth combining with a park visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2027-01-01'
 ---
 
-Quarry Bay Park runs in a long strip along the North Point waterfront, squeezed between Kai Yuen Street's typhoon shelter and the harbour itself. It's not a green retreat: it's concrete promenade, chain-link courts, and open sky, built for people who live in the towers behind it rather than for postcard shots.
+Quarry Bay Park runs in a long strip along the Quarry Bay waterfront, between the Tai Koo Shing housing estate and the harbour. It's not a green retreat: it's concrete promenade, chain-link courts, and open sky, built for people who live in the towers behind it rather than for postcard shots.
 
 The park splits into functional zones. At one end, tennis and basketball courts get booked out by regulars most evenings. A soccer field sits mid-park, fenced and floodlit. Toward the water, playgrounds and outdoor exercise equipment, the kind with steel pull-up bars and waist-twist discs, draw retirees doing tai chi at dawn and kids after school.
 
@@ -85,7 +68,7 @@ The real draw is the harbour edge. Railings line a promenade facing directly acr
 
 ## Getting there and getting oriented
 
-The park address is Hoi Tai Street, Quarry Bay, on Hong Kong Island. Quarry Bay MTR station (Island and Tseung Kwan O lines) is the nearest stop, about a 10-15 minute walk north through Kai Yuen Street. Tram stops along King's Road also drop you within a similar walk. There's no single grand entrance; you'll filter in from several side streets, so look for the harbour railing rather than a gate.
+The park address is Hoi Tai Street, Quarry Bay, on Hong Kong Island. Tai Koo station (Island line) and Quarry Bay station (Island and Tseung Kwan O lines) both serve the park, about a 10-15 minute walk away. Tram stops along King's Road also drop you within a similar walk. There's no single grand entrance; you'll filter in from several side streets, so look for the harbour railing rather than a gate.
 
 ## When to go
 
@@ -100,4 +83,4 @@ Locals treat this as a neighbourhood sports ground first, view park second. Bask
 - The soccer field is fenced; spectators watch through the mesh from the perimeter path.
 - Exercise equipment near the water is free and unsupervised, first-come.
 
-Don't expect food stalls or restrooms clustered conveniently; facilities are basic and spread along the length of the park, so scout them on the walk in rather than after you've settled somewhere. Nearby, Quarry Bay's older streets around Tong Chong Street have cafes and the Monday-to-Sunday farmers' market crowd, a short walk south, if you want food after the harbour walk.
+Don't expect food stalls or restrooms clustered conveniently; facilities are basic and spread along the length of the park, so scout them on the walk in rather than after you've settled somewhere. Nearby, the streets around Tong Chong Street have cafes, a short walk south, if you want food after the harbour walk.

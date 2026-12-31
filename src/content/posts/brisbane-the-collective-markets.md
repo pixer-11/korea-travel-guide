@@ -53,20 +53,21 @@ place:
 tags:
   - "brisbane"
   - "local market"
-quickAnswer: "The Collective Markets runs on Little Stanley Street in South Bank, South Brisbane, selling locally made crafts, jewellery, art, homewares and clothing on Friday 5–9pm, Saturday 10am–9pm and Sunday 9am–4pm. It's closed Monday to Thursday. Weekends are busiest from 9am to 9pm, so Friday evening is the only session that avoids that window."
+quickAnswer: The Collective Markets runs on Little Stanley Street in South Bank, South Brisbane, selling locally made crafts, jewellery, art, homewares and clothing on Friday 5–9pm, Saturday 10am–9pm and Sunday 9am–4pm. It's closed Monday to Thursday, and also for Riverfire and New Year's Eve. Weekends are busiest from 9am to 9pm, so Friday evening is the only session that avoids that window.
 faq:
-  - q: "When is The Collective Markets open?"
-    a: "Friday 5:00–9:00pm, Saturday 10:00am–9:00pm and Sunday 9:00am–4:00pm. It's closed Monday to Thursday. Hours can change around holidays, so check the market's official channels before a special trip."
-  - q: "When is the quietest time to visit?"
-    a: "The forecast shows no quiet weekend window. On weekends the market is busiest from 9am to 9pm, which covers all of its trading hours. Friday evening, 5–9pm, is the only session outside that weekend peak, so it's the best choice if you want room to browse."
-  - q: "How do I get to The Collective Markets?"
-    a: "It's on Little Stanley Street in South Bank, South Brisbane. You can walk over the Victoria Bridge from Queen Street or the Goodwill Bridge from the Botanic Gardens. You can also take the train to South Bank or South Brisbane station, the bus to Cultural Centre busway station, or a river ferry to South Bank."
-  - q: "How long should I spend there?"
-    a: "Allow about an hour to browse properly, and longer if you like talking to the makers. Most people combine it with Streets Beach, the Grand Arbour or the galleries at the Cultural Centre, which can easily fill half a day."
-  - q: "Is it a food market?"
-    a: "No. It's mainly a makers' market selling locally made crafts, jewellery, art, home decor and clothing. Little Stanley Street is lined with cafés and restaurants, though, so it's easy to eat before or after you browse."
+  - q: When is The Collective Markets open?
+    a: Friday 5:00–9:00pm, Saturday 10:00am–9:00pm and Sunday 9:00am–4:00pm. It's closed Monday to Thursday, and also for Riverfire and New Year's Eve. Hours can change around holidays, so check the market's official channels before a special trip.
+  - q: When is the quietest time to visit?
+    a: The forecast shows no quiet weekend window. On weekends the market is busiest from 9am to 9pm, which covers all of its trading hours. Friday evening, 5–9pm, is the only session outside that weekend peak, so it's the best choice if you want room to browse.
+  - q: How do I get to The Collective Markets?
+    a: It's on Little Stanley Street in South Bank, South Brisbane. You can walk over the Victoria Bridge from Queen Street or the Goodwill Bridge from the Botanic Gardens. You can also take the train to South Bank or South Brisbane station, the bus to Cultural Centre busway station, or a river ferry to South Bank.
+  - q: How long should I spend there?
+    a: Allow about an hour to browse properly, and longer if you like talking to the makers. Most people combine it with Streets Beach, the Grand Arbour or the galleries at the Cultural Centre, which can easily fill half a day.
+  - q: Is it a food market?
+    a: No. It's mainly a makers' market selling locally made crafts, jewellery, art, home decor and clothing. Little Stanley Street is lined with cafés and restaurants, though, so it's easy to eat before or after you browse.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A street of makers beside the parklands
 

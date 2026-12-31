@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-lantau-south-country-park
-srcHash: '7bb8b1504b62'
+srcHash: 'f7220fe52f7a'
 title: 'Lantau South Country Park: Guía de viaje de la isla de Lantau (4,3★)'
 description: 'Lantau South Country Park ocupa la columna montañosa que recorre el sur de la isla de Lantau, desde Mui Wo hasta Pui O, Shek Pik y Fan Lau, y permanece abierto las 24 horas sin coste de entrada. 4,3★ (1.399 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Lantau South Country Park ocupa la columna montañosa que recorre el sur de la isla de Lantau, desde Mui Wo hasta Pui O, Shek Pik y Fan Lau, y permanece abierto las 24 horas sin coste de entrada. Es conocido sobre todo por algunos tramos del Lantau Trail y por sus vistas sobre el mar de China Meridional; los fines de semana entre las 9:00 y las 16:00 son cuando se concentra más gente, así que empezar temprano o más tarde por la jornada permite disfrutar de una caminata más tranquila. Conviene reservar entre medio día y una jornada completa, según el tramo que se elija.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: No, el parque es de acceso gratuito y permanece abierto las 24 horas, aunque conviene comprobar las condiciones meteorológicas antes de salir a caminar, ya que buena parte de la cresta está totalmente expuesta.
   - q: ¿Cuánto dura la caminata?
-    a: 'Depende del tramo: de Mui Wo a Chi Ma Wan se cubre en medio día, mientras que el recorrido completo de Mui Wo a Fan Lau puede llevar entre 6 y 8 horas a un excursionista en buena forma.'
+    a: 'Depende del tramo: de Mui Wo a Chi Ma Wan se cubre en medio día, mientras que ir de Mui Wo hasta Fan Lau es mucho más largo: solo los tramos del sendero entre Mui Wo y Shek Pik están calculados en unas 8 horas.'
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Los fines de semana entre las 9:00 y las 16:00 son los momentos de mayor afluencia, especialmente cerca de los accesos a las playas de Pui O y Cheung Sha. Empezar a primera hora de la mañana o a última de la tarde resulta notablemente más tranquilo.
   - q: ¿Qué conviene llevar?
@@ -20,7 +20,7 @@ faq:
 
 La mayoría de los visitantes llega a Lantau pensando en el teleférico y en el Gran Buda, y solo entonces descubre que el sur de la isla es harina de otro costal: un muro de crestas verdes que caen directamente hacia el mar, surcado por senderos que apenas han cambiado en décadas. Lantau South Country Park es precisamente esa cresta, y más que un lugar concreto es una larga columna vertebral salvaje que conecta varios de los puntos de partida más conocidos de la isla.
 
-El parque discurre, a grandes rasgos, desde Mui Wo, al este, hasta Fan Lau, al oeste, atravesando por el camino las colinas que dominan Pui O, Cheung Sha y el embalse de Shek Pik. Los tramos 3 a 8 del Lantau Trail lo cruzan de lleno, por lo que los excursionistas rara vez recorren el parque entero de una sola vez: lo habitual es elegir el segmento que mejor se ajuste a las piernas y al tiempo disponible.
+El parque discurre, a grandes rasgos, desde Mui Wo, al este, hasta Fan Lau, al oeste, atravesando por el camino las colinas que dominan Pui O, Cheung Sha y el embalse de Shek Pik. El Lantau Trail, de 12 tramos, atraviesa este parque y el vecino Lantau North Country Park, por lo que los excursionistas rara vez lo recorren entero de una sola vez: lo habitual es elegir el segmento que mejor se ajuste a las piernas y al tiempo disponible.
 
 ## Orientarse en el Lantau Trail
 
@@ -28,7 +28,7 @@ Conviene no imaginarlo como un sendero único con una sola entrada. Es más bien
 
 - **De Mui Wo a Chi Ma Wan**: más suave, ideal para una salida de medio día, con acceso directo desde el embarcadero de ferris de Mui Wo.
 - **De Pui O a Shek Pik**: la caminata clásica por la cresta, con amplias vistas sobre la larga playa de Cheung Sha.
-- **De Shek Pik a Fan Lau**: más tranquila, y termina cerca de un antiguo fuerte y las ruinas de un faro en el extremo suroccidental de la isla.
+- **De Shek Pik a Fan Lau**: más tranquila, y termina cerca de un antiguo fuerte y un faro en el extremo suroccidental de la isla.
 
 Los autobuses que circulan por South Lantau Road conectan todos estos tramos, de modo que se puede caminar en una dirección y volver en autobús sin necesidad de duplicar la distancia recorrida.
 

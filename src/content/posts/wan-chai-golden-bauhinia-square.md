@@ -70,40 +70,30 @@ tags:
 quickAnswer: Golden Bauhinia Square sits on the Wan Chai waterfront beside the Hong Kong Convention and Exhibition Centre, open 24 hours, and it's worth 20-30 minutes for the harbour views and the gilded flower statue marking the 1997 handover. Go early. Weekends are quietest from 7am to 8am, before the crowds build steadily from 11am through to 10pm. Time it for the flag-raising ceremony at 8am if you want the full ritual.
 faq:
   - q: How long should I spend at Golden Bauhinia Square?
-    a: >-
-      20-30 minutes is enough for photos and the harbour view. Longer if you
-      time it around the 8am flag-raising ceremony.
+    a: 20-30 minutes is enough for photos and the harbour view. Longer if you time it around the 8am flag-raising ceremony.
   - q: What's the nearest MTR station?
-    a: >-
-      Wan Chai station on the Island line, about a 10-15 minute walk via the
-      elevated footbridges into the Convention Centre complex.
+    a: Exhibition Centre station on the East Rail line is the closer choice, about 10 minutes' walk. From Wan Chai station on the Island line, allow a little over 20 minutes.
   - q: When is it least crowded?
-    a: >-
-      On weekends, 7am-8am is the quietest window. Crowds build steadily from
-      11am and stay heavy until around 10pm.
+    a: On weekends, 7am-8am is the quietest window. Crowds build steadily from 11am and stay heavy until around 10pm.
   - q: Is there an entry fee?
-    a: >-
-      No, it's a free public square, open 24 hours every day with no ticket
-      required.
+    a: No, it's a free public square, open 24 hours every day with no ticket required.
   - q: What else can I combine it with nearby?
-    a: >-
-      The Wan Chai waterfront promenade, the Hong Kong Convention and Exhibition
-      Centre next door, or a Star Ferry ride over to Central.
+    a: The Wan Chai waterfront promenade, the Hong Kong Convention and Exhibition Centre next door, or a Star Ferry ride over to Tsim Sha Tsui.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-You come here for one gold statue and a slice of harbour that photographs better than it sounds on paper. The Golden Bauhinia (a stylised version of Hong Kong's emblem flower, cast in bronze and gilded) marks the spot where sovereignty passed from Britain to China in 1997. It sits low on a stone plinth, ringed by flagpoles, with the water and Kowloon skyline stacked up behind it.
+You come here for one gold statue and a slice of harbour that photographs better than it sounds on paper. The Golden Bauhinia (a stylised version of Hong Kong's emblem flower, cast in bronze and gilded) marks the spot where sovereignty passed from Britain to China in 1997. It stands six metres high on a base of red granite, near the flagpoles, with the water and Kowloon skyline stacked up behind it.
 
-It's not a grand monument up close. It's small, plain, almost modest for what it commemorates. The setting does the heavy lifting.
+It's a plain monument up close, almost modest for what it commemorates. The setting does the heavy lifting.
 
 ## Getting there
 
-The square sits at 1 Expo Drive, wedged against the Hong Kong Convention and Exhibition Centre on the Wan Chai waterfront. Walk from Wan Chai MTR station (Island line). It's about 10-15 minutes through the elevated footbridge system that threads over Gloucester Road and into the Convention Centre complex.
+The square sits at 1 Expo Drive, wedged against the Hong Kong Convention and Exhibition Centre on the Wan Chai waterfront. The closer MTR stop is Exhibition Centre station (East Rail line), about 10 minutes' walk. From Wan Chai station (Island line), allow a little over 20 minutes on the elevated footbridges over Gloucester Road.
 
-Alternatively, take the Star Ferry pier at Wan Chai, a short stroll north along the promenade. Taxis can drop you right at the Convention Centre entrance if you're coming straight from a hotel.
+Alternatively, take the Star Ferry from Tsim Sha Tsui to Wan Chai pier, about 10 minutes' walk along the promenade. Taxis can drop you right at the Convention Centre entrance if you're coming straight from a hotel.
 
 ## What to see and do
 
@@ -130,7 +120,7 @@ Golden Bauhinia Square isn't a destination you build a whole day around. It's a 
 
 - **Hong Kong Convention and Exhibition Centre**, right next door, worth a glance at the distinctive swooping roofline
 - **Wan Chai waterfront promenade**, extends both directions for an easy walk
-- **Central, via Star Ferry**, a short harbour crossing if you want to keep moving
+- **Tsim Sha Tsui, via Star Ferry**, a short harbour crossing if you want to keep moving
 - **Causeway Bay**, a 15-20 minute walk or short MTR hop for shopping and food afterward
 
 ## How to visit like a local

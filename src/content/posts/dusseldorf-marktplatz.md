@@ -43,19 +43,20 @@ tags:
   - "local market"
 quickAnswer: "Marktplatz is the old market square of Düsseldorf's Altstadt (Old Town), framed by the Renaissance town hall and the bronze equestrian statue of Elector Jan Wellem. It's a public square you can walk onto at any hour, a few minutes on foot from Heinrich-Heine-Allee U-Bahn station and the Rhine promenade. Allow 20–30 minutes for the square itself, more if you visit during the Christmas market or carnival."
 faq:
-  - q: "How do I get to the Marktplatz in Düsseldorf?"
-    a: "Take the U-Bahn to Heinrich-Heine-Allee, served by lines including the U70 and U74–U79, then walk a few minutes through the Altstadt. From the Hauptbahnhof it's a short U-Bahn ride or about a 25-minute walk."
-  - q: "Is the Marktplatz open at night?"
-    a: "Yes. It's a public square, accessible at any hour. Seasonal events like the Christmas market run on their own schedules, so check the city's official pages for those dates and times."
-  - q: "How long should I spend at the Marktplatz?"
-    a: "20–30 minutes covers the Rathaus façade and the Jan Wellem statue. Plan longer if you combine it with Burgplatz, the Rhine promenade and an Altbier in the Altstadt."
-  - q: "When does the carnival season start at the Marktplatz?"
-    a: "On 11 November at 11:11am, when the Hoppeditz is 'awakened' in front of the Rathaus. The season closes with his ritual burial on Ash Wednesday."
-  - q: "What's near the Marktplatz worth seeing?"
-    a: "Burgplatz with the Schlossturm, the Rheinuferpromenade, St. Lambertus church with its twisted spire, and Bolkerstraße, home to Heinrich Heine's birthplace and several Altbier taverns."
+  - q: How do I get to the Marktplatz in Düsseldorf?
+    a: Take the U-Bahn to Heinrich-Heine-Allee, served by lines including the U70 and U74–U79, then walk a few minutes through the Altstadt. From the Hauptbahnhof it's a short U-Bahn ride or about a 25-minute walk.
+  - q: Is the Marktplatz open at night?
+    a: Yes. It's a public square, accessible at any hour. Seasonal events like the Christmas market run on their own schedules, so check the city's official pages for those dates and times.
+  - q: How long should I spend at the Marktplatz?
+    a: 20–30 minutes covers the Rathaus façade and the Jan Wellem statue. Plan longer if you combine it with Burgplatz, the Rhine promenade and an Altbier in the Altstadt.
+  - q: When does the carnival season start at the Marktplatz?
+    a: On 11 November at 11:11am, when the Hoppeditz is 'awakened' in front of the Rathaus. The season closes on Ash Wednesday, when he is burned and buried in the garden of the Stadtmuseum.
+  - q: What's near the Marktplatz worth seeing?
+    a: Burgplatz with the Schlossturm, the Rheinuferpromenade, St. Lambertus church with its twisted spire, and Bolkerstraße, home to Heinrich Heine's birthplace and several Altbier taverns.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'
+updatedDate: '2027-01-01'
 ---
 
 A horse and rider in dark bronze stand at the centre of the cobbles. Behind them rises a town hall with stepped gables and a slim tower. That pairing of Jan Wellem and the Rathaus is the Marktplatz, and it has been Düsseldorf's civic front room for more than four centuries.
@@ -80,7 +81,7 @@ Historians treat this as legend rather than record. It still explains something 
 
 The Marktplatz has a fixed role in the calendar. On 11 November at 11:11am, the carnival season is formally opened in front of the Rathaus with the awakening of the Hoppeditz, Düsseldorf's carnival jester figure. Crowds in costume pack the cobbles for it.
 
-The same figure is ritually "buried" on Ash Wednesday, closing the season. In between, the Altstadt swells around Rosenmontag, the Monday of the big parade. If you are in town on any of these dates, this square is where the city's carnival identity is most concentrated.
+The same figure is ritually "buried" on Ash Wednesday in the garden of the Stadtmuseum, closing the season. In between, the Altstadt swells around Rosenmontag, the Monday of the big parade. If you are in town on 11 November, this square is where the city's carnival identity is most concentrated.
 
 ## Winter on the Cobbles
 

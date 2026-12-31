@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-giant-wild-goose-pagoda
-srcHash: 'ac2113fd8186'
+srcHash: '6aeb9b71899b'
 title: 'Gran Pagoda de la Oca Salvaje: guía de viaje de Xi''an (4.5★)'
 description: En el distrito de Yanta, en Xi'an, la Gran Pagoda de la Oca Salvaje se alza dentro del templo Da Ci'en, a pocos pasos de la estación Dayanta (líneas 3 y 4 del metro). Con 4.5★ (1,098 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'La Gran Pagoda de la Oca Salvaje se encuentra dentro del templo Da Ci''en, en el distrito de Yanta de Xi''an, a poca distancia a pie de la estación Dayanta, por donde pasan las líneas 3 y 4 del metro. Para recorrer los patios del templo y subir a la pagoda conviene reservar entre 1.5 y 2 horas. Merece la pena quedarse hasta el anochecer: en la Plaza Norte hay un espectáculo de fuentes y, hacia el sur, se extiende un paseo peatonal que se ilumina por la noche.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Se puede subir a la pagoda?
     a: Sí. Una escalera de madera recorre sus siete niveles. La subida requiere una entrada distinta de la del templo; los precios vigentes figuran en la taquilla de la puerta.
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Quien llega a la hora de apertura suele adelantarse a los grupos organizados. A última hora de la tarde también es buena idea, porque así puede quedarse a ver la fuente y el paseo iluminado. Los horarios varían según la temporada, de modo que conviene consultar antes la información oficial.
+    a: Quien llega a la hora de apertura suele adelantarse a los grupos organizados. A última hora de la tarde también es buena idea, porque así puede quedarse a ver la fuente y el paseo iluminado. Los horarios varían según la temporada, de modo que conviene consultar antes los avisos del propio templo.
   - q: ¿Qué más hay en los alrededores?
     a: Aproximadamente a 1 km al noroeste se encuentra el Museo de Historia de Shaanxi. Justo al este está Tang Paradise, y el paseo peatonal de Datang Everbright City arranca del templo en dirección sur.
 ---
@@ -37,7 +37,7 @@ Para subir a la pagoda se necesita una entrada aparte de la del templo; en la ta
 
 ## Cómo llegar y qué hay cerca
 
-En metro, la parada es la **estación Dayanta**, con servicio de las líneas 3 y 4. Desde allí se llega en pocos minutos a pie a la Plaza Sur del templo. Como los horarios de apertura cambian a lo largo del año, es recomendable consultar la información oficial antes de ir.
+En metro, la parada es la **estación Dayanta**, con servicio de las líneas 3 y 4. Desde allí se llega en pocos minutos a pie a la Plaza Sur del templo. Como los horarios de apertura cambian a lo largo del año, es recomendable consultar los avisos del propio templo antes de ir.
 
 En los alrededores:
 

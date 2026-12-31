@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-museum-of-ho-chi-minh-city
-srcHash: '6913a79c1915'
+srcHash: 'e9450d88d8bf'
 title: 'Museo de Ho Chi Minh City: Guía de viaje (4.2★)'
 description: 'El Museo de Ho Chi Minh City ocupa un edificio colonial francés de color amarillo pálido en el número 65 de la calle Lý Tự Trọng, en el Distrito 1, y abre todos los días de 8:00 a 17:00. 4.2★ (3.374 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: El Museo de Ho Chi Minh City ocupa un edificio colonial francés de color amarillo pálido en el número 65 de la calle Lý Tự Trọng, en el Distrito 1, y abre todos los días de 8:00 a 17:00. Conviene reservar entre 60 y 90 minutos para recorrer sus dos plantas dedicadas a la historia de Saigón y la era revolucionaria. Los fines de semana se llena entre las 9:00 y las 13:00, así que lo mejor es visitarlo en día de semana o llegar justo a las 8:00 el sábado o el domingo para disfrutarlo con más calma.
@@ -30,7 +30,7 @@ En el interior, las salas siguen un orden cronológico —la colonización franc
 
 El museo se encuentra en el Distrito 1, a poca distancia a pie de la Catedral de Notre-Dame, el Palacio de la Reunificación y el mercado Bến Thành, todos ellos a unos 15 minutos caminando. Si se viene de más lejos, lo más sencillo es usar Grab o una aplicación de taxi; también son fiables los taxis con taxímetro de empresas como Vinasun o Mai Linh.
 
-Todavía no hay una estación de metro cercana, así que la mayoría de los visitantes lo incluyen en una ruta a pie por el centro histórico colonial. Combínalo con el palacio y la catedral para dedicar media jornada a la arquitectura de la época francesa.
+La estación Opera House de la línea 1 del metro está a una distancia que se puede recorrer a pie, y la mayoría de los visitantes incluyen el museo en una ruta a pie por el centro histórico colonial. Combínalo con el palacio y la catedral para dedicar media jornada a la arquitectura de la época francesa.
 
 ## Qué ver dentro
 

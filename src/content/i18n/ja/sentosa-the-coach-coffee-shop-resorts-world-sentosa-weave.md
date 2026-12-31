@@ -1,13 +1,13 @@
 ---
 lang: ja
 slug: sentosa-the-coach-coffee-shop-resorts-world-sentosa-weave
-srcHash: 'bb86372f546e'
+srcHash: '47f1a45e11b8'
 title: The Coach Coffee Shop（リゾート・ワールド・セントーサ WEAVE）旅行ガイド
 description: The Coach Coffee Shopは、セントーサ島(Sentosa)の26 Sentosa Gatewayにあるリゾート・ワールド・セントーサ(Resorts World Sentosa)のWEAVEエリア内にあるカフェで、セントーサ・エクスプレス(Sentosa Express)でのアクセスが便利です。
-quickAnswer: The Coach Coffee Shopは、セントーサ島(Sentosa)の26 Sentosa Gatewayにあるリゾート・ワールド・セントーサ(Resorts World Sentosa)のWEAVEエリア内にあるカフェです。セントーサ・エクスプレス(Sentosa Express、Waterfront駅下車)を利用するか、ヴィボシティ(Vivocity)のセントーサ・ボードウォーク(Sentosa Boardwalk)から徒歩で行くのが一番便利です。馬車・ヴィンテージトラベルをテーマにしたデザインと、スペシャルティコーヒー、終日楽しめるブランチプレートで知られています。所要時間の目安は45〜75分で、週末の混雑を避けるなら平日の午前中がおすすめです。4,100件以上のレビューで評価4.9と、実際によく利用されているカフェなので、静かな穴場を期待するのではなく、ランチやディナーのピーク時間を避けて計画するのが賢明です。
+quickAnswer: The Coach Coffee Shopは、セントーサ島(Sentosa)の26 Sentosa Gatewayにあるリゾート・ワールド・セントーサ(Resorts World Sentosa)のWEAVEエリア内にあるカフェです。セントーサ・エクスプレス(Sentosa Express、Resorts World駅下車)を利用するか、ヴィボシティ(Vivocity)のセントーサ・ボードウォーク(Sentosa Boardwalk)から徒歩で行くのが一番便利です。馬車・ヴィンテージトラベルをテーマにしたデザインと、スペシャルティコーヒー、終日楽しめるブランチプレートで知られています。所要時間の目安は45〜75分で、週末の混雑を避けるなら平日の午前中がおすすめです。4,100件以上のレビューで評価4.9と、実際によく利用されているカフェなので、静かな穴場を期待するのではなく、ランチやディナーのピーク時間を避けて計画するのが賢明です。
 faq:
   - q: 車を使わずにThe Coach Coffee Shopへ行くには?
-    a: ヴィボシティ(Vivocity、3階、HarbourFront MRT駅の上)からセントーサ・エクスプレス(Sentosa Express)に乗り、Waterfront駅で下車後、リゾート・ワールド・セントーサ(Resorts World Sentosa)内のWEAVEまで少し歩きます。HarbourFrontからセントーサ・ボードウォーク(Sentosa Boardwalk)を歩く方法もあり、所要時間は15〜20分程度です。
+    a: ヴィボシティ(Vivocity、3階、HarbourFront MRT駅の上)からセントーサ・エクスプレス(Sentosa Express)に乗り、Resorts World駅で下車後、リゾート・ワールド・セントーサ(Resorts World Sentosa)内のWEAVEまで少し歩きます。HarbourFrontからセントーサ・ボードウォーク(Sentosa Boardwalk)を歩く方法もあり、所要時間は15〜20分程度です。
   - q: 訪問にはどのくらいの時間を見ておけばいい?
     a: コーヒーとペイストリーだけなら45分程度、しっかりブランチを楽しむなら75〜90分ほど見ておきましょう。ランチのピーク時間や週末の混雑時にはさらに時間の余裕を持たせてください。
   - q: 席を確保するのは簡単?
@@ -15,7 +15,7 @@ faq:
   - q: 現金は必要?
     a: 必要ありません。リゾート・ワールド・セントーサ(Resorts World Sentosa)内ではカードやモバイル決済が一般的で、サービス料が通常すでに含まれているため、チップも不要です。
   - q: 他の観光スポットと組み合わせるなら、近くに何がある?
-    a: このカフェはRWSのWEAVEエリア内にあり、ユニバーサル・スタジオ・シンガポール(Universal Studios Singapore)やS.E.A.アクアリウム(S.E.A. Aquarium)、セントーサ・ウォーターフロント・プロムナード(Sentosa Waterfront promenade)にも近いため、これらの観光の前後に気軽に立ち寄れます。
+    a: このカフェはRWSのWEAVEエリア内にあり、ユニバーサル・スタジオ・シンガポール(Universal Studios Singapore)やシンガポール・オーシャナリウム(Singapore Oceanarium)、セントーサ・ウォーターフロント・プロムナード(Sentosa Waterfront promenade)にも近いため、これらの観光の前後に気軽に立ち寄れます。
 ---
 
 ## なぜ訪れるべきか
@@ -26,9 +26,9 @@ The Coach Coffee Shopは、リゾート・ワールド・セントーサ(Resorts
 
 ## アクセス方法
 
-住所は26 Sentosa Gateway, #01-224/225/226, Singapore 098138で、セントーサ島(Sentosa)にあるRWS内のWEAVE棟の中です。シンガポール本島からの最も簡単なルートは、ヴィボシティ(Vivocity、3階、North East LineとCircle Lineが乗り入れるHarbourFront MRT乗換駅の上)からセントーサ・エクスプレス(Sentosa Express)のモノレールに乗る方法です。Waterfront駅で下車すれば、WEAVEまでは徒歩ですぐです。15〜20分ほど歩くのが苦でなければ、HarbourFrontからセントーサ・ボードウォーク(Sentosa Boardwalk)を渡って行くこともできますし、タクシーや配車サービスでRWSまで直接向かうことも可能です。
+住所は26 Sentosa Gateway, #01-224/225/226, Singapore 098138で、セントーサ島(Sentosa)にあるRWS内のWEAVE棟の中です。シンガポール本島からの最も簡単なルートは、ヴィボシティ(Vivocity、3階、North East LineとCircle Lineが乗り入れるHarbourFront MRT乗換駅の上)からセントーサ・エクスプレス(Sentosa Express)のモノレールに乗る方法です。Resorts World駅で下車すれば、WEAVEまでは徒歩ですぐです。15〜20分ほど歩くのが苦でなければ、HarbourFrontからセントーサ・ボードウォーク(Sentosa Boardwalk)を渡って行くこともできますし、タクシーや配車サービスでRWSまで直接向かうことも可能です。
 
-WEAVEはリゾート内のダイニングエリアの一つとして案内表示されています。ユニバーサル・スタジオ・シンガポール(Universal Studios Singapore)やS.E.A.アクアリウム(S.E.A. Aquarium)、ウォーターフロント・プロムナード(Waterfront promenade)と組み合わせて訪れるなら、このカフェはRWSの一角ではなく中心的な位置にあるため、自然な休憩スポットになります。
+WEAVEはリゾート内のダイニングエリアの一つとして案内表示されています。ユニバーサル・スタジオ・シンガポール(Universal Studios Singapore)やシンガポール・オーシャナリウム(Singapore Oceanarium)、ウォーターフロント・プロムナード(Waterfront promenade)と組み合わせて訪れるなら、このカフェはRWSの一角ではなく中心的な位置にあるため、自然な休憩スポットになります。
 
 ## 見どころ・楽しみ方
 

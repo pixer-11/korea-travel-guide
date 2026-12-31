@@ -30,13 +30,7 @@ place:
 tags:
   - guangzhou
   - park
-quickAnswer: >-
-  Yuexiu Park is Guangzhou's largest green space — a hilly sprawl of lakes, old
-  city walls, and the landmark Five Rams statue, best explored on foot in the
-  early morning. Give yourself two to three hours, enter near the Zhenhai Tower
-  side if you want the museum, and go before 9am to have the paths mostly to
-  yourself. It's free to enter the park grounds, though the tower and museum
-  inside charge separate admission.
+quickAnswer: Yuexiu Park is Guangzhou's largest green space — a hilly sprawl of lakes, old city walls, and the landmark Five Rams statue, best explored on foot in the early morning. Give yourself two to three hours, enter near the Zhenhai Tower side if you want the museum (closed Mondays), and go before 9am to have the paths mostly to yourself. It's free to enter the park grounds, though the tower and museum inside charge separate admission.
 faq:
   - q: Is Yuexiu Park free to enter?
     a: Yes, the park grounds are free. Zhenhai Tower and its museum, along with a couple of smaller sights inside, charge separate admission. Confirm current fees before you go.
@@ -47,14 +41,14 @@ faq:
   - q: When is the park quietest?
     a: Before 9am, when mist still hangs over Beixiu Lake and only the local tai chi groups are out. It fills up by late morning, especially on weekends.
   - q: What else is nearby?
-    a: The Guangzhou Museum of Art and several other park entrances sit close by, and the area is a short metro ride from Canton Tower and Shamian Island.
+    a: The Nanyue King Museum, the Orchid Garden and the Sun Yat-sen Memorial Hall sit close by, and Canton Tower and Shamian Island are reachable by metro with a change of line.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-Yuexiu Park is where Guangzhou goes to breathe. Spread across three low hills in the northern part of the city, it mixes red-brick Ming-dynasty wall fragments, three interlinked lakes, and enough shaded footpaths that you can lose the traffic noise within five minutes of walking in.
+Yuexiu Park is where Guangzhou goes to breathe. Spread across seven low hills in the northern part of the city, it mixes red-brick Ming-dynasty wall fragments, three interlinked lakes, and enough shaded footpaths that you can lose the traffic noise within five minutes of walking in.
 
 It's the largest park in the city, and locals treat it as a working green space rather than a tourist checkbox, badminton games, tai chi circles, and retirees fishing along Beixiu Lake are the norm, not a show put on for visitors.
 
@@ -76,7 +70,7 @@ Beyond the monuments, the appeal is the walking itself:
 
 The park sits at 988 Jiefang Beilu in Yuexiu District, and the easiest approach is Metro Line 2, Yuexiu Park Station. Take Exit B1 and you're at one of the main gates within a few minutes' walk.
 
-If you're coming from the Canton Tower or Shamian Island, it's a straightforward ride with no transfers on Line 2. Several other gates dot the park's perimeter, so if you're arriving from the Guangzhou Museum of Art side, check which entrance lines up with what you want to see first. The site is large enough that entering on the wrong side adds real walking time.
+If you're coming from the Canton Tower or Shamian Island, you need to change lines, since neither is on Line 2. Several other gates dot the park's perimeter, so check which entrance lines up with what you want to see first. The site is large enough that entering on the wrong side adds real walking time.
 
 ## When to go
 
@@ -96,5 +90,5 @@ A few practical notes:
 
 - Wear shoes suited to hill paths. The terrain around Zhenhai Tower is genuinely uphill
 - Bring small bills or a payment app for boat rentals and snack stalls
-- Check current opening hours for the museum before you climb up, since park gates and the tower keep different schedules
+- The park is open from 6:00 AM to 10:00 PM, but the museum in the tower opens 9:00 AM to 5:30 PM and closes on Mondays
 - Budget two to three hours minimum if you want to see the wall, the tower, and a lake loop without rushing

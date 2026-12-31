@@ -59,14 +59,14 @@ faq:
   - q: What's the quietest time to visit?
     a: Between 9am and 11am, on both weekdays and weekends. You'll get real space at the railing rather than a wall of phones.
   - q: How do I get there by metro?
-    a: Take Line A to Barberini station, then walk about 10 minutes downhill, or use Spanish Steps station (also Line A) and walk through the shopping streets.
+    a: Take Line A to Barberini station, then walk about 10 minutes downhill, or use Spagna station (also Line A) and walk through the shopping streets.
   - q: How long should I spend at the fountain?
     a: 15 minutes covers the classic photo and coin toss; budget closer to an hour if you want to study the sculptures, grab gelato nearby, or wait out a crowd.
   - q: What time does Trevi Fountain open?
     a: Most days the basin area is open from 9am to 10pm, but on Mondays and Fridays it usually opens at 11:30am. Last admission is at 9pm every day. Check the official website for changes to opening times on your date.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -77,7 +77,7 @@ It's fed by the Acqua Vergine, an aqueduct route that's been delivering water in
 
 ## Getting there
 
-The fountain is tucked in the Quirinale/Trevi district, walkable from most of central Rome. The nearest metro stop is Barberini on Line A, about a 10-minute walk downhill. Spanish Steps station, also Line A, works almost as well and lets you thread through the shopping streets on the way. If you're coming by bus, several lines stop along Via del Tritone, one street over. From there, just follow the crowd noise and the signs pointing down the side alley into the piazza.
+The fountain is tucked in the Quirinale/Trevi district, walkable from most of central Rome. The nearest metro stop is Barberini on Line A, about a 10-minute walk downhill. Spagna station, by the Spanish Steps and also on Line A, works almost as well and lets you thread through the shopping streets on the way. If you're coming by bus, several lines stop along Via del Tritone, one street over. From there, just follow the crowd noise and the signs pointing down the side alley into the piazza.
 
 There's no vehicle access into the square itself; the surrounding streets are pedestrian lanes barely wide enough for two people to pass.
 

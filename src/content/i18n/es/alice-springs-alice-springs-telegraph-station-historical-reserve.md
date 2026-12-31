@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alice-springs-alice-springs-telegraph-station-historical-reserve
-srcHash: '754968df9a3f'
+srcHash: '5469bfc62622'
 title: 'Reserva Histórica de la Estación de Telégrafo de Alice Springs: guía de viaje'
 description: A unos 4 km al norte del centro de Alice Springs, en Stuart (Territorio del Norte), se encuentra la Reserva Histórica de la Estación de Telégrafo. Con una valoración de 4.5★ (1,640 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: La Reserva Histórica de la Estación de Telégrafo de Alice Springs (Alice Springs Telegraph Station Historical Reserve) se encuentra en Stuart (Territorio del Norte), a unos 4 km al norte del centro de Alice Springs. En su recinto se conservan los edificios de piedra restaurados de la estación repetidora de la Línea Telegráfica Terrestre de 1872, junto con la charca que dio nombre a la ciudad, un museo de aparatos de comunicación y una cafetería. Conviene ir en los meses más frescos, de abril a septiembre, llegar a primera hora y reservar entre dos y tres horas para la visita.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: En unos 90 minutos se pueden ver los edificios históricos y el museo y hacer una visita guiada. Si además quiere pasar por la cafetería, comer al aire libre o recorrer algún sendero, calcule entre dos y tres horas.
   - q: ¿Hay visitas guiadas? ¿Hay que pagar entrada?
-    a: Sí, en el propio recinto se organizan visitas guiadas; consulte el horario al llegar. El acceso al recinto histórico es de pago, y la tarifa vigente figura en la entrada y en el sitio web de NT Parks.
+    a: Sí, las visitas guiadas son a las 9:30 y a las 11:30, de marzo a noviembre. El acceso al recinto histórico es de pago, y la tarifa vigente figura en la entrada y en el sitio web de NT Parks.
   - q: ¿Qué más se puede ver en los alrededores?
     a: En la reserva comienza el sendero Larapinta (Larapinta Trail), y por las colinas cercanas discurren rutas más cortas. De regreso a la ciudad, Anzac Hill es un mirador de fácil acceso con vistas sobre Alice Springs y las cordilleras MacDonnell.
 ---
@@ -37,7 +37,7 @@ Los edificios del recinto se distribuyen en torno a un patio central. No deje de
 - los barracones y la cocina, cuyos gruesos muros de piedra protegían del calor
 - la herrería, donde se mantenían a punto los equipos y los caballos
 
-El museo de aparatos de comunicación sitúa el telégrafo en su contexto y muestra cómo cruzaba realmente un mensaje el desierto antes de la llegada de la radio. En el recinto se organizan visitas guiadas, que son la forma más rápida de entender para qué servía cada estancia; consulte el horario del día al llegar.
+El museo de aparatos de comunicación sitúa el telégrafo en su contexto y muestra cómo cruzaba realmente un mensaje el desierto antes de la llegada de la radio. Las visitas guiadas son a las 9:30 y a las 11:30, de marzo a noviembre. Son la forma más rápida de entender para qué servía cada estancia.
 
 ## La época de The Bungalow
 
@@ -55,7 +55,7 @@ También se puede llegar por un camino peatonal y ciclista que remonta el río T
 
 El calor marca el ritmo del día, así que conviene planificar la visita en función de él.
 
-- **Pague en la entrada.** La zona de pago es el recinto histórico. La tarifa vigente figura en la entrada y en el sitio web de NT Parks.
+- **Pague en el Trail Station Café.** La zona de pago es el recinto histórico, que cierra el día de Navidad, el Boxing Day y el día de Año Nuevo. La tarifa vigente figura en la entrada y en el sitio web de NT Parks.
 - **Llegue temprano.** Los días de verano en Alice Springs son implacables, y entre los edificios hay mucho terreno a pleno sol. De abril a septiembre, en cambio, las mañanas son frescas e incluso frías.
 - **Lleve agua y una red antimoscas.** Con el calor, las moscas del Centro no dan tregua, y a los lugareños no les da ningún reparo llevar red.
 - **No se salga de los caminos señalizados cerca de la charca.** Es un lugar significativo para el pueblo arrernte, no un simple decorado para fotos.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jordan-the-astor
-srcHash: '107f1356aa47'
+srcHash: '2af3184fc031'
 title: 'The Astor: Guía de viaje de Jordan (4.0★)'
 description: 'The Astor es un restaurante bufé dentro de un hotel en Nathan Road, en el barrio de Jordan, abierto todos los días de 6:30 a 21:30, y lo mejor es ir a desayunar, cuando hay más tranquilidad: de 7:00 a 9:00 entre semana o de 7:00 a 11:00 los fines de semana. 4.0★ (1.524 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'The Astor es un restaurante bufé dentro de un hotel en Nathan Road, en el barrio de Jordan, abierto todos los días de 6:30 a 21:30. Lo mejor es ir a desayunar, cuando hay más tranquilidad: de 7:00 a 9:00 entre semana o de 7:00 a 11:00 los fines de semana. Conviene evitar las tardes de sábado y domingo entre las 15:00 y las 19:00, cuando las mesas tardan más en liberarse y se forman colas en las estaciones de corte de carnes y de fideos. Hay que calcular entre 60 y 90 minutos, e ir con hambre y sin prisa.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué horario conviene evitar?
     a: 'Es mejor evitar las tardes de sábado y domingo entre las 15:00 y las 19:00: es el momento de mayor afluencia, con colas más largas en las estaciones de carnes y fideos.'
   - q: ¿Cómo se llega a The Astor?
-    a: Está en el 380 de Nathan Road, en Jordan, a poca distancia a pie de la estación de metro de Jordan (línea Tsuen Wan), Salida A o C.
+    a: Está en el 380 de Nathan Road, en Jordan, a unos 5 minutos a pie de la estación de metro de Jordan (línea Tsuen Wan), Salida B2.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de las visitas duran entre 60 y 90 minutos, tiempo suficiente para hacer un par de rondas por las estaciones sin sentirse apurado.
 ---
@@ -28,7 +28,7 @@ Es un lugar popular con motivo, gracias a una oferta realmente amplia que atrae 
 
 ## Cómo llegar
 
-The Astor se encuentra en el 380 de Nathan Road, en pleno corazón de Jordan. Queda a poca distancia a pie de la estación de metro de Jordan (línea Tsuen Wan): basta con salir por la Salida A o C y caminar hacia el norte por Nathan Road para ver la entrada del hotel en pocos minutos.
+The Astor se encuentra en el 380 de Nathan Road, en pleno corazón de Jordan. Queda a poca distancia a pie de la estación de metro de Jordan (línea Tsuen Wan): basta con salir por la Salida B2 y caminar hacia el norte por Nathan Road para ver la entrada del hotel en pocos minutos.
 
 Si se viene desde Tsim Sha Tsui, es un paseo sencillo de 15 a 20 minutos por Nathan Road, pasando junto a los puestos del mercado nocturno de Jordan y los antiguos escaparates de neón que le dan carácter a este tramo de Kowloon.
 
@@ -56,7 +56,7 @@ Lo recomendable es calcular entre 60 y 90 minutos en la mesa: tiempo suficiente 
 
 ## Cómo visitarlo como un local
 
-Conviene llegar temprano y con hambre: el turno de desayuno recompensa ambas cosas. Para los locales, la apertura a las 7:00 marca el verdadero inicio del día aquí, antes de que lleguen los grupos turísticos y los huéspedes del hotel.
+Conviene llegar temprano y con hambre: el turno de desayuno recompensa ambas cosas. Para los locales, las primeras horas de la mañana, desde la apertura a las 6:30, marcan el verdadero inicio del día aquí, antes de que lleguen los grupos turísticos y los huéspedes del hotel.
 
 El pago no presenta complicaciones: se aceptan tarjeta y pagos móviles (Octopus, las principales apps) además de efectivo, y no se espera propina más allá del cargo por servicio que ya suele venir incluido en la cuenta. No hay ningún ritual adicional de propinas que seguir.
 
@@ -68,6 +68,6 @@ Si se visita en grupo, conviene pedir una mesa cerca de la estación de fideos o
 
 ## Qué visitar cerca
 
-Jordan invita a dar un paseo después de una comida tan copiosa. El Mercado de Jade (Jade Market) y el Mercado de las Damas (Ladies' Market), en la cercana Mong Kok, quedan a poca distancia a pie, mientras que el paseo marítimo de Jordan y el Templo de Tin Hau ofrecen un contraste más pausado y con más ambiente frente a la densidad de Nathan Road.
+Jordan invita a dar un paseo después de una comida tan copiosa. El Mercado de Jade (Jade Market), en Yau Ma Tei, y el Mercado de las Damas (Ladies' Market), en Mong Kok, quedan a poca distancia a pie, mientras que el paseo marítimo de Jordan y el Templo de Tin Hau ofrecen un contraste más pausado y con más ambiente frente a la densidad de Nathan Road.
 
 Si se ha comido bien en el turno de la mañana, un paseo por la tarde por estos lugares es la manera natural de bajar la comida antes de que la multitud vuelva a Nathan Road al caer la noche.

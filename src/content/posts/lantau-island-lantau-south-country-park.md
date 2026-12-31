@@ -66,37 +66,23 @@ quickAnswer: >-
   Budget half a day to a full day depending on which stretch you tackle.
 faq:
   - q: How do I get to Lantau South Country Park?
-    a: >-
-      Take the ferry from Central to Mui Wo, then either walk straight onto the
-      trail from the pier or catch a New Lantau Bus along South Lantau Road to
-      trailheads near Pui O, Cheung Sha or Shek Pik.
+    a: Take the ferry from Central to Mui Wo, then either walk straight onto the trail from the pier or catch a New Lantau Bus along South Lantau Road to trailheads near Pui O, Cheung Sha or Shek Pik.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park is free to enter and open 24 hours, though you should still
-      check weather conditions before a hike since parts of the ridge are fully
-      exposed.
+    a: No, the park is free to enter and open 24 hours, though you should still check weather conditions before a hike since parts of the ridge are fully exposed.
   - q: How long does the hike take?
-    a: >-
-      Depends on the section: Mui Wo to Chi Ma Wan is a half-day walk, while the
-      full stretch from Mui Wo to Fan Lau can take 6-8 hours for a fit hiker.
+    a: 'Depends on the section: Mui Wo to Chi Ma Wan is a half-day walk, while going all the way from Mui Wo to Fan Lau is far longer: the trail stages between Mui Wo and Shek Pik alone are timed at about 8 hours.'
   - q: When is the best time to avoid crowds?
-    a: >-
-      Weekends between 9am and 4pm are busiest, especially near the beach access
-      points at Pui O and Cheung Sha. An early morning or late afternoon start
-      is noticeably quieter.
+    a: Weekends between 9am and 4pm are busiest, especially near the beach access points at Pui O and Cheung Sha. An early morning or late afternoon start is noticeably quieter.
   - q: What should I bring?
-    a: >-
-      Sturdy hiking shoes, plenty of water, sun protection and a fully charged
-      phone. Shade and water refill points are limited once you're past the
-      villages.
+    a: Sturdy hiking shoes, plenty of water, sun protection and a fully charged phone. Shade and water refill points are limited once you're past the villages.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-01'
 ---
 
 Most visitors reach Lantau expecting the cable car and the Big Buddha, then discover the island's south side is something else entirely: a wall of green ridges dropping straight into the sea, laced with paths that have barely changed in decades. Lantau South Country Park is that ridge, and it's less a single site than a long, wild backbone connecting several of the island's best-known trailheads.
 
-The park runs roughly from Mui Wo in the east to Fan Lau in the west, taking in the hills above Pui O, Cheung Sha and Shek Pik Reservoir along the way. Sections 3 to 8 of the Lantau Trail cut straight through it, so hikers rarely walk the whole park in one go; instead they pick a segment that matches their legs and their schedule.
+The park runs roughly from Mui Wo in the east to Fan Lau in the west, taking in the hills above Pui O, Cheung Sha and Shek Pik Reservoir along the way. The 12-stage Lantau Trail runs through this park and neighboring Lantau North Country Park, so hikers rarely walk it all in one go; instead they pick a segment that matches their legs and their schedule.
 
 ## Getting oriented on the Lantau Trail
 
@@ -104,7 +90,7 @@ Don't think of this as one trail with one entrance. It's a network, and where yo
 
 - **Mui Wo to Chi Ma Wan**: gentler, good for a half-day out, reachable straight from the Mui Wo ferry pier.
 - **Pui O to Shek Pik**: the classic ridge walk, with sweeping views back over Cheung Sha's long beach.
-- **Shek Pik to Fan Lau**: quieter, ending near an old fort and lighthouse ruin on the island's southwestern tip.
+- **Shek Pik to Fan Lau**: quieter, ending near an old fort and a lighthouse on the island's southwestern tip.
 
 Buses along South Lantau Road link all of these, so you can hike one direction and bus back rather than doubling your distance.
 

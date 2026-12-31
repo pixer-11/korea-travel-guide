@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-peyto-lake-viewpoint
-srcHash: '5c3fb714fb5d'
+srcHash: '311e9707b77a'
 title: 'Mirador del lago Peyto: guía de viaje de Lake Louise (4.9★)'
 description: El mirador del lago Peyto se encuentra en Bow Summit, junto a la Icefields Parkway (Highway 93 North), a unos 40 minutos en coche al norte del pueblo de Lake Louise, dentro del Parque Nacional de Banff. Con una valoración de 4.9★ (1,373 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'El mirador del lago Peyto está en Bow Summit, junto a la Icefields Parkway (Highway 93 North), a unos 40 minutos en coche al norte del pueblo de Lake Louise, en el Parque Nacional de Banff. Deje el coche en el aparcamiento de Bow Summit y suba a pie por el breve sendero asfaltado que conduce a la plataforma panorámica. Lo ideal es ir entre julio y agosto, a primera o a última hora del día: el agua de origen glaciar luce entonces su azul más intenso y los autocares turísticos ya se han marchado.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se pueden evitar las aglomeraciones?
     a: Las excursiones de un día suelen llegar en las horas centrales, así que es preferible ir a primera hora de la mañana o al caer la tarde. El aparcamiento resulta pequeño para tantos visitantes, y llegar a esas horas también facilita encontrar sitio.
   - q: ¿Qué más hay cerca?
-    a: A pocos minutos al sur se encuentran el lago Bow y el Num-Ti-Jah Lodge, y algo más allá, el mirador del glaciar Crowfoot. Hacia el norte están los lagos Waterfowl y el cañón Mistaya, dos paradas sencillas en la misma ruta.
+    a: A pocos minutos al sur se encuentran el lago Bow y The Lodge at Bow Lake (antes Num-Ti-Jah Lodge), y algo más allá, el mirador del glaciar Crowfoot. Hacia el norte están los lagos Waterfowl y el cañón Mistaya, dos paradas sencillas en la misma ruta.
 ---
 
 ## Una cabeza de lobo de azul glaciar
@@ -58,7 +58,7 @@ En septiembre, los alerces se tiñen de dorado en las laderas altas y hay menos 
 
 El lago Peyto encaja a la perfección en una jornada por la Icefields Parkway, y muy cerca hay otras paradas interesantes:
 
-- **Lago Bow (Bow Lake):** a pocos minutos al sur. En su orilla se alza el Num-Ti-Jah Lodge, con su tejado rojo, y por encima asoma el glaciar Bow.
+- **Lago Bow (Bow Lake):** a pocos minutos al sur. En su orilla se alza The Lodge at Bow Lake (antes Num-Ti-Jah), con su tejado rojo, y por encima asoma el glaciar Bow.
 - **Mirador del glaciar Crowfoot:** un apartadero junto a la carretera, justo al sur del lago Bow.
 - **Lagos Waterfowl (Waterfowl Lakes):** al norte de Bow Summit. En sus aguas se refleja el monte Chephren.
 - **Cañón Mistaya (Mistaya Canyon):** algo más al norte. Un breve paseo cuesta abajo lleva hasta una estrecha garganta de piedra caliza esculpida por el agua.

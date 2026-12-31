@@ -16,32 +16,27 @@ gallery: []
 place:
   id: ChIJmzA0NcAABDQRQL35gm6PY0o
   name: Yaumatei Tin Hau Temple
-  address: '56-58 Temple Street, 56-58 Temple St, Yau Ma Tei, Kowloon, Hong Kong'
+  address: 56-58 Temple Street, 56-58 Temple St, Yau Ma Tei, Kowloon, Hong Kong
   rating: 4.2
   userRatingsTotal: 1839
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5360285686307601728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5360285686307601728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.3098958
   lng: 114.1706135
   phone: +852 2915 3488
   openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursSource: https://temples.tungwahcsd.org/tin-hau-temple-yaumatei
 tags:
   - jordan
   - top attraction
-quickAnswer: >-
-  Yaumatei Tin Hau Temple is a compound of five linked temple halls on a raised
-  square just off Temple Street in Jordan, dedicated mainly to the sea goddess
-  Tin Hau. It's open 8am–5pm daily (from 9am Sundays), free to enter, and worth
-  20-30 minutes on your way to the Temple Street night market. Go in the morning
-  for quiet incense-lit halls and better light for photos.
+quickAnswer: Yaumatei Tin Hau Temple is a compound of five linked temple halls on a raised square just off Temple Street in Jordan, dedicated mainly to the sea goddess Tin Hau. It's open 8am–5pm daily, free to enter, and worth 20-30 minutes on your way to the Temple Street night market. Go in the morning for quiet incense-lit halls and better light for photos.
 faq:
   - q: How much time should I budget for the visit?
     a: 20 to 30 minutes is enough to walk through all five halls and the outer square, longer if you linger under the banyan trees or watch the fortune-tellers.
@@ -50,12 +45,12 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Go on a weekday morning shortly after it opens at 8am. By late afternoon the surrounding square fills with Temple Street market stalls being set up, which changes the mood considerably.
   - q: How do I get there by MTR?
-    a: Take the Tsuen Wan Line to Yau Ma Tei Station, use Exit C, and walk north about five minutes. Jordan Station on the same line is a similar walk from the south.
+    a: Take the Tsuen Wan Line to Yau Ma Tei Station, use Exit C, and walk south about five minutes. Jordan Station on the same line is a similar walk from the south.
   - q: Can I combine this with other nearby sights?
-    a: Yes, it sits right at the top of Temple Street night market, close to the Jade Market and the old shophouses along Shanghai Street, so it fits naturally into a Yau Ma Tei walking route.
+    a: Yes, it sits right beside Temple Street night market, close to the Jade Market and the old shophouses along Shanghai Street, so it fits naturally into a Yau Ma Tei walking route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -66,13 +61,13 @@ Five temple halls stand shoulder to shoulder under curved grey-tiled roofs, thei
 
 ## Getting there
 
-The temple sits at 56-58 Temple Street, right at the top of the market that shares its name.
+The temple sits at 56-58 Temple Street, right beside the market that shares its name.
 
-The nearest MTR stop is Yau Ma Tei Station on the Tsuen Wan Line. Take Exit C and walk north about five minutes. Jordan Station on the same line works too, a few minutes further south.
+The nearest MTR stop is Yau Ma Tei Station on the Tsuen Wan Line. Take Exit C and walk south about five minutes. Jordan Station on the same line works too, a few minutes further south.
 
 You'll likely pass the temple naturally if you're exploring the surrounding blocks:
 - Temple Street night market (stalls set up from late afternoon)
-- Jade Market, a short walk north
+- Jade Market, a short walk away on Shanghai Street
 - Shanghai Street's old shophouses and kitchenware stores
 
 ## What you'll see
@@ -85,7 +80,7 @@ Outside, under the old banyan trees along the square, a handful of fortune-telle
 
 ## When to go
 
-The temple is open Monday to Saturday from 8am to 5pm, and Sundays from 9am to 5pm. There's no admission fee.
+The temple is open daily from 8am to 5pm. There's no admission fee.
 
 Mornings are calmest, before the square fills with market vendors setting up for the evening. Weekday mornings, especially, give you the halls close to empty and the incense smoke hanging still in shafts of light through the doorways.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: guangzhou-yuexiu-park
-srcHash: 'be3741d8963c'
+srcHash: '4585495cf513'
 title: 'Parque Yuexiu: Guía de Viaje de Guangzhou (4.6★)'
 description: 'El Parque Yuexiu es el mayor espacio verde de Guangzhou: una extensión de colinas con lagos, restos de la antigua muralla y la emblemática estatua de las Cinco Cabras, ideal para recorrer a pie temprano por la mañana. 4.6★ (1.135 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Parque Yuexiu es el mayor espacio verde de Guangzhou: una extensión de colinas con lagos, restos de la antigua muralla y la emblemática estatua de las Cinco Cabras, ideal para recorrer a pie temprano por la mañana. Conviene reservar entre dos y tres horas, entrar por el lado de la Torre Zhenhai si se quiere visitar el museo, e ir antes de las 9 de la mañana para tener los senderos casi para uno solo. La entrada al recinto del parque es gratuita, aunque la torre y el museo del interior cobran entrada aparte.'
+quickAnswer: 'El Parque Yuexiu es el mayor espacio verde de Guangzhou: una extensión de colinas con lagos, restos de la antigua muralla y la emblemática estatua de las Cinco Cabras, ideal para recorrer a pie temprano por la mañana. Conviene reservar entre dos y tres horas, entrar por el lado de la Torre Zhenhai si se quiere visitar el museo (cerrado los lunes), e ir antes de las 9 de la mañana para tener los senderos casi para uno solo. La entrada al recinto del parque es gratuita, aunque la torre y el museo del interior cobran entrada aparte.'
 faq:
   - q: ¿La entrada al Parque Yuexiu es gratuita?
     a: 'Sí, el acceso al recinto del parque es gratuito. La Torre Zhenhai y su museo, junto con un par de atracciones menores del interior, cobran entrada aparte: conviene confirmar las tarifas vigentes antes de ir.'
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuándo está el parque más tranquilo?
     a: Antes de las 9 de la mañana, cuando la neblina todavía cubre el lago Beixiu y solo se ven los grupos locales de tai chi. Se llena hacia el final de la mañana, especialmente los fines de semana.
   - q: ¿Qué más hay cerca?
-    a: El Museo de Arte de Guangzhou y otras entradas del parque están muy próximos, y la zona queda a un corto trayecto en metro de la Torre de Cantón (Canton Tower) y la isla de Shamian.
+    a: El Museo del Rey de Nanyue, el Jardín de las Orquídeas y el Salón Conmemorativo de Sun Yat-sen están muy cerca, y a la Torre de Cantón (Canton Tower) y la isla de Shamian se puede llegar en metro con un cambio de línea.
 ---
 
 ## Por qué ir
 
-El Parque Yuexiu es el lugar al que Guangzhou acude para respirar. Repartido sobre tres colinas bajas en la parte norte de la ciudad, combina fragmentos de la muralla de ladrillo rojo de la dinastía Ming, tres lagos conectados entre sí y suficientes senderos sombreados como para perder el ruido del tráfico a los cinco minutos de haber entrado.
+El Parque Yuexiu es el lugar al que Guangzhou acude para respirar. Repartido sobre siete colinas bajas en la parte norte de la ciudad, combina fragmentos de la muralla de ladrillo rojo de la dinastía Ming, tres lagos conectados entre sí y suficientes senderos sombreados como para perder el ruido del tráfico a los cinco minutos de haber entrado.
 
 Es el parque más grande de la ciudad, y los habitantes lo tratan como un espacio verde de uso cotidiano y no como una atracción turística: partidos de bádminton, círculos de tai chi y jubilados pescando junto al lago Beixiu son parte de la rutina, no un espectáculo montado para los visitantes.
 
@@ -42,7 +42,7 @@ Más allá de los monumentos, el verdadero atractivo es el propio paseo:
 
 El parque se encuentra en 988 Jiefang Beilu, en el distrito de Yuexiu, y la manera más sencilla de llegar es por la Línea 2 del metro, estación de Yuexiu Park: hay que tomar la Salida B1, que deja al visitante a pocos minutos a pie de una de las puertas principales.
 
-Si se viene desde la Torre de Cantón (Canton Tower) o la isla de Shamian, el trayecto es directo por la Línea 2, sin transbordos. El perímetro del parque tiene varias puertas más, así que si se llega desde el lado del Museo de Arte de Guangzhou conviene comprobar qué entrada corresponde a lo que se quiere ver primero: el recinto es lo bastante grande como para que entrar por el lado equivocado suponga una buena caminata extra.
+Si se viene desde la Torre de Cantón (Canton Tower) o la isla de Shamian, hay que cambiar de línea, ya que ninguna de las dos está en la Línea 2. El perímetro del parque tiene varias puertas más, así que conviene comprobar qué entrada corresponde a lo que se quiere ver primero: el recinto es lo bastante grande como para que entrar por el lado equivocado suponga una buena caminata extra.
 
 ## Cuándo ir
 
@@ -62,5 +62,5 @@ Algunas notas prácticas:
 
 - Use calzado apto para senderos con pendiente: el terreno alrededor de la Torre Zhenhai realmente sube.
 - Lleve billetes pequeños o una aplicación de pago para el alquiler de botes y los puestos de comida.
-- Consulte los horarios vigentes del museo antes de subir, ya que las puertas del parque y la torre tienen horarios distintos.
+- El parque abre de 6:00 a 22:00, pero el museo de la torre abre de 9:00 a 17:30 y cierra los lunes.
 - Calcule al menos entre dos y tres horas si quiere ver la muralla, la torre y dar la vuelta a un lago sin prisas.

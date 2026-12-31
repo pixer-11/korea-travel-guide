@@ -71,7 +71,7 @@ faq:
     a: Yes, most visitors pair it with the Reunification Palace and Notre-Dame Cathedral for a half-day loop through the colonial core of District 1.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2027-01-01'
 ---
 
 You spot the building before you spot the sign: a mustard-yellow colonial pile with a squat clock tower, wide verandas, and shutters painted the same green as the tamarind trees lining Lý Tự Trọng street. This was once the Gia Long Palace, home to French governors and later South Vietnamese officials. Now it's a municipal museum tracing Ho Chi Minh City's path from colonial outpost to reunified Vietnam.
@@ -86,7 +86,7 @@ Inside, the exhibits move chronologically (French colonization, the fight for in
 
 The museum sits in District 1, an easy walk from Notre-Dame Cathedral, the Reunification Palace, and Bến Thành Market, all within about 15 minutes on foot. Grab and taxi apps are the simplest way in if you're coming from further out, and metered cabs from companies like Vinasun or Mai Linh are reliable.
 
-There's no dedicated metro stop yet, so most visitors combine this with a walking loop through the downtown colonial core. Pair it with the palace and cathedral for a half-day of French-era architecture.
+Opera House station on Metro Line 1 is within walking distance, and most visitors combine the museum with a walking loop through the downtown colonial core. Pair it with the palace and cathedral for a half-day of French-era architecture.
 
 ## What to see inside
 

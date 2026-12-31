@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hanoi-the-hanoi-cafe
-srcHash: 'c1d30649fef7'
+srcHash: '96714af35d11'
 title: 'The Hanoi Cafe: dónde comer (4,8★)'
-description: 'Escondido en un callejón estrecho de la calle P. Yên Thái, en el Barrio Antiguo de Hoan Kiem, The Hanoi Cafe es un local muy conocido por su café de huevo y su cocina casera vietnamita, abierto todos los días de 7:45 a 22:00. 4,8★ (2.515 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Escondido en un callejón estrecho de la calle P. Yên Thái, en el Barrio Antiguo de Hoan Kiem, The Hanoi Cafe es un local muy conocido por su café de huevo y su cocina casera vietnamita, abierto todos los días de 7:45 a 22:00. Los fines de semana se llena entre las 10:00 y las 14:00, así que conviene ir justo al abrir, entre las 8:00 y las 9:00, o cualquier mañana entre semana si se quiere mesa sin espera. Los precios son medios para el Barrio Antiguo, y la carta combina el cà phê trứng con auténticos platos del norte de Vietnam.
+description: 'Escondido en un callejón estrecho de la calle P. Yên Thái, en el Barrio Antiguo de Hoan Kiem, The Hanoi Cafe es un local muy conocido por su café de huevo y su brunch occidental y vietnamita, abierto todos los días de 7:45 a 22:00. 4,8★ (2.515 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Escondido en un callejón estrecho de la calle P. Yên Thái, en el Barrio Antiguo de Hoan Kiem, The Hanoi Cafe es un local muy conocido por su café de huevo y su brunch occidental y vietnamita, abierto todos los días de 7:45 a 22:00. Los fines de semana se llena entre las 10:00 y las 14:00, así que conviene ir justo al abrir, entre las 8:00 y las 9:00, o cualquier mañana entre semana si se quiere mesa sin espera. Los precios son medios para el Barrio Antiguo, y la carta combina el cà phê trứng con platos de brunch occidentales y vietnamitas.
 faq:
   - q: ¿Cómo encuentro la entrada de The Hanoi Cafe?
     a: Está en el callejón P. Yên Thái, en el Barrio Antiguo de Hoan Kiem. Conviene fijarse en las plantas colgantes y el cartel de pizarra, más que en los números de la calle, que en esta zona de Hanói son fáciles de pasar por alto.
@@ -34,7 +34,7 @@ Los ventiladores de techo giran despacio. Las paredes muestran el desorden discr
 
 El café de huevo es, para la mayoría, la razón de venir hasta aquí. Es la bebida emblemática de Hanói: yema de huevo batida con leche condensada hasta lograr una espuma cremosa, que se vierte sobre café robusta oscuro.
 
-Más allá del café, la cocina ofrece una carta genuinamente vietnamita, no una versión simplificada para turistas. Vale la pena pedir:
+Más allá del café, la cocina sirve desayunos, brunch y almuerzos tanto occidentales como vietnamitas, con opciones veganas. Vale la pena pedir:
 
 - **Cà phê trứng** (café de huevo), caliente o con hielo
 - **Bún chả**: cerdo a la parrilla con fideos y hierbas

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: purmamarca-cerro-de-los-siete-colores
-srcHash: '42f5713fae4c'
+srcHash: 'c6ea31ffb931'
 title: 'Cerro de los Siete Colores: guía de viaje de Purmamarca (4.8★)'
 description: Justo detrás del pueblo de Purmamarca, en la Quebrada de Humahuaca (provincia de Jujuy), se alza el cerro rayado de los Siete Colores. Con una valoración de 4.8★ (1,784 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: 'Justo detrás del pueblo de Purmamarca, en la Quebrada de Humahuaca (provincia de Jujuy), se alza el Cerro de los Siete Colores con sus franjas de tonos. Conviene verlo por la mañana, cuando el sol llega desde el este e ilumina de lleno su ladera. Reserve entre 2–3 horas: suba al pequeño Cerro de la Cruz para disfrutar de la vista clásica y después recorra a pie el circuito del Paseo de los Colorados, que rodea el pueblo.'
+quickAnswer: 'Justo detrás del pueblo de Purmamarca, en la Quebrada de Humahuaca (provincia de Jujuy), se alza el Cerro de los Siete Colores con sus franjas de tonos. Conviene verlo por la mañana, cuando el sol llega desde el este e ilumina de lleno su ladera. Reserve entre 2–3 horas: suba al pequeño Cerro El Porito para disfrutar de la vista clásica y después recorra a pie el circuito del Paseo de los Colorados, que rodea el pueblo.'
 faq:
   - q: ¿A qué hora del día se ve mejor el Cerro de los Siete Colores?
     a: Por la mañana. Como la ladera mira al este, el sol matinal la ilumina de frente y las franjas de color se distinguen con mayor nitidez. Por la tarde la cara del cerro queda en sombra y los colores pierden intensidad.
   - q: ¿Cómo se llega a Purmamarca desde San Salvador de Jujuy?
     a: En coche, hay que recorrer unos 65 km hacia el norte por la Ruta Nacional 9 y, para los últimos kilómetros, desviarse hacia el oeste por la Ruta Nacional 52. El trayecto dura algo más de una hora. También salen autobuses regulares desde la terminal de ómnibus de San Salvador de Jujuy.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Calcule entre 2–3 horas para el mirador del Cerro de la Cruz, el circuito de unos 3 km del Paseo de los Colorados y la plaza. Si pasa la noche en el pueblo, podrá aprovechar la primera luz del día antes de que lleguen las excursiones.
+    a: Calcule entre 2–3 horas para el mirador del Cerro El Porito, el circuito de unos 3 km del Paseo de los Colorados y la plaza. Si pasa la noche en el pueblo, podrá aprovechar la primera luz del día antes de que lleguen las excursiones.
   - q: ¿Supone un problema la altitud?
     a: Purmamarca se encuentra a unos 2,300 m, de modo que incluso una subida corta puede dejarle sin aliento. Camine despacio y beba abundante agua. Si continúa hacia las Salinas Grandes, tenga en cuenta que la carretera de la Cuesta de Lipán supera los 4,000 m.
   - q: ¿Qué más hay cerca de Purmamarca?
@@ -44,8 +44,8 @@ La forma más sencilla de estar allí a la hora adecuada es pasar la noche en Pu
 
 No hace falta guía ni equipo especial. Existen dos recorridos clásicos, y la mayoría de los visitantes hace ambos.
 
-- **Cerro de la Cruz:** un sendero corto y empinado asciende por esta pequeña colina coronada por una cruz, situada en las afueras del pueblo. La subida lleva unos 15–20 minutos. Desde la cima se domina, por encima de los tejados, toda la ladera rayada; es el encuadre que aparece en la mayoría de las fotografías.
-- **Paseo de los Colorados:** este circuito de unos 3 km sigue un camino de tierra por la parte trasera del pueblo. Discurre entre paredes y agujas de roca roja erosionada y permite observar de cerca y de lado los estratos de colores. A paso tranquilo, calcule una hora o más. Aunque también puede hacerse en coche, merece mucho más la pena a pie.
+- **Cerro El Porito:** un sendero corto y empinado asciende por esta pequeña colina situada en las afueras del pueblo. La subida lleva unos 15–20 minutos. Desde la cima se domina, por encima de los tejados, toda la ladera rayada; es el encuadre que aparece en la mayoría de las fotografías.
+- **Paseo de los Colorados:** este circuito de unos 3 km sigue un camino de tierra por la parte trasera del pueblo. Discurre entre paredes y agujas de roca roja erosionada y permite observar de cerca y de lado los estratos de colores. A paso tranquilo, calcule una hora o más. El acceso en coche está restringido, con muy pocas excepciones, así que cuente con hacerlo a pie.
 
 En ninguno de los dos recorridos hay apenas sombra. A esta altitud, el sol del mediodía es intenso, así que lleve agua, sombrero y protector solar incluso en invierno.
 
@@ -59,7 +59,7 @@ El pueblo es pequeño, y una vez allí todo queda a poca distancia a pie desde l
 
 ## Moverse por el pueblo a 2,300 metros
 
-Purmamarca se encuentra a unos 2,300 m de altitud, lo bastante como para que la subida al Cerro de la Cruz le deje sin aliento si viene del nivel del mar. Camine despacio, beba abundante agua y modere el alcohol la primera noche. Para combatir la altura, muchos lugareños mascan hojas de coca o toman té de coca. Ambos productos se venden por todo el pueblo y en Jujuy son legales y de uso habitual.
+Purmamarca se encuentra a unos 2,300 m de altitud, lo bastante como para que la subida al Cerro El Porito le deje sin aliento si viene del nivel del mar. Camine despacio, beba abundante agua y modere el alcohol la primera noche. Para combatir la altura, muchos lugareños mascan hojas de coca o toman té de coca. Ambos productos se venden por todo el pueblo y en Jujuy son legales y de uso habitual.
 
 Algunas costumbres conviene tenerlas en cuenta:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kennedy-town-belcher-bay-park
-srcHash: 'bd45292000ad'
+srcHash: '5b8ba6b13552'
 title: 'Belcher Bay Park: Guía de viaje de Kennedy Town (4.0★)'
 description: 'El Belcher Bay Park es una franja estrecha y arbolada junto al mar en Kennedy Town, perfecta para correr al amanecer, ver el atardecer sobre la bahía o dejar que los niños disfruten del parque infantil. 4.0★ (1,626 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Belcher Bay Park es una franja estrecha y arbolada junto al mar en Kennedy Town, perfecta para correr al amanecer, ver el atardecer sobre la bahía o dejar que los niños disfruten del parque infantil. Abre las 24 horas, y el momento más tranquilo es de 7:00 a 8:00 los fines de semana, antes de que los grupos de ejercicio y los paseadores de perros llenen los caminos desde media mañana. Calcula entre 30 y 45 minutos, a menos que quieras quedarte a hacer un pícnic.
@@ -31,14 +31,14 @@ No es un parque impecable pensado para el turismo: es un parque de barrio, uno q
 El parque se extiende justo por el paseo marítimo (praya) de Kennedy Town, a poca distancia a pie del metro (MTR).
 
 - **Estación Kennedy Town** (Línea Island, terminal oeste): sal por la Salida A y camina cuesta abajo hacia el mar, unos 8-10 minutos.
-- Los tranvías no llegan tan al oeste, pero hay autobuses que paran sobre Belcher's Street, a pocos minutos a pie.
+- Los tranvías recorren la Praya hasta la terminal de Kennedy Town, y los autobuses de Belcher's Street paran a pocos minutos a pie.
 - Como el parque es largo y estrecho, se puede entrar por varios puntos a lo largo de Praya Road.
 
 ## Qué ver y hacer
 
 El gran atractivo es el paseo con vista a la bahía: un camino pavimentado y largo, con sombra intermitente de árboles maduros y bancos orientados hacia el agua.
 
-Corredores y ciclistas comparten la ruta, así que conviene estar atento si paseas con niños. El parque infantil, situado más o menos a la mitad del parque, tiene toboganes y estructuras para trepar que se llenan de familias después de clases y los fines de semana.
+Los corredores usan la ruta, así que conviene estar atento si paseas con niños. El parque infantil, situado más o menos a la mitad del parque, tiene toboganes y estructuras para trepar que se llenan de familias después de clases y los fines de semana.
 
 Hay céspedes abiertos, buenos para extender una manta y traer un termo de té, aunque al mediodía la sombra escasea. Vale la pena fijarse en:
 
@@ -58,7 +58,7 @@ El parque abre las 24 horas todos los días, así que no hay riesgo de encontrar
 
 Si quieres espacio para moverte con calma, evita el tramo de media mañana a noche los fines de semana; entre las 10:00 y las 22:00 es cuando el parque se llena más rápido.
 
-Los vecinos lo usan como circuito de ejercicio, no como punto turístico: en el camino principal es normal encontrarse con corredores y ciclistas a buen ritmo, así que conviene caminar en fila junto a los bordes en lugar de ocupar todo el ancho.
+Los vecinos lo usan como circuito de ejercicio, no como punto turístico: en el camino principal es normal encontrarse con corredores a buen ritmo, así que conviene caminar en fila junto a los bordes en lugar de ocupar todo el ancho.
 
 No hay entrada ni reserva: simplemente se accede caminando por cualquiera de las entradas del lado de la Praya.
 
@@ -72,4 +72,4 @@ No esperes descubrir un lugar "secreto": es uno de los espacios verdes más cono
 
 El parque se conecta de forma natural con un paseo más largo por el frente marítimo de Kennedy Town.
 
-Un poco más adelante por la praya está el Sai Wan Swimming Shed, un muelle de madera envejecida muy popular entre los fotógrafos de atardeceres. Cuesta arriba desde la salida del MTR se encuentra la compacta cuadrícula de cafeterías, panaderías y locales de fideos de Kennedy Town, ideal para completar la visita al parque con algo de comer.
+El Sai Wan Swimming Shed, un muelle de madera envejecida muy popular entre los fotógrafos de atardeceres, está más al oeste, junto a Victoria Road. Cuesta arriba desde la salida del MTR se encuentra la compacta cuadrícula de cafeterías, panaderías y locales de fideos de Kennedy Town, ideal para completar la visita al parque con algo de comer.

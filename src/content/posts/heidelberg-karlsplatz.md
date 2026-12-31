@@ -45,12 +45,7 @@ place:
 tags:
   - heidelberg
   - local market
-quickAnswer: >-
-  Karlsplatz is an open square at the eastern end of Hauptstraße in Heidelberg's
-  Altstadt, directly below Heidelberg Castle. It's a public square open 24 hours
-  with no ticket. Come for one of the clearest views of the castle from the old
-  town, then take the Kurzer Buckel steps uphill or walk two minutes to
-  Kornmarkt for the Bergbahn funicular.
+quickAnswer: Karlsplatz is an open square at the eastern end of Hauptstraße in Heidelberg's Altstadt, directly below Heidelberg Castle. It's a public square open 24 hours with no ticket. Come for one of the clearest views of the castle from the old town, then take the Kurzer Buckel steps uphill or walk two minutes to Kornmarkt for the Bergbahn funicular (closed from 4 October 2027 to 7 April 2028).
 faq:
   - q: How do I get to Karlsplatz in Heidelberg?
     a: >-
@@ -78,7 +73,7 @@ faq:
       Kornmarkt. Check the city's official event pages for each year's dates.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2027-01-01'
 ---
 ## Where Hauptstraße finally opens up
 
@@ -90,8 +85,8 @@ Most visitors look at the castle from the river or the Old Bridge. From here you
 
 Karlsplatz is framed by buildings, not shops. That's why it feels calmer than the rest of the street. Look for these:
 
-- **Palais Boisserée** on the south side. This baroque town palace once held the Boisserée brothers' collection of medieval paintings and now belongs to Heidelberg University.
-- **The Grand Ducal Palace** on the east side. It's home to the Heidelberg Academy of Sciences and Humanities.
+- **Palais Boisserée** on the north side. This baroque town palace once held the Boisserée brothers' collection of medieval paintings and now belongs to Heidelberg University.
+- **The Grand Ducal Palace** on the south side. It's home to the Heidelberg Academy of Sciences and Humanities.
 - **The castle** above, its terraces and ruined towers clearly visible over the rooftops.
 - **Restaurant frontages** along the edges, where tables tend to move outdoors in warmer months.
 
@@ -106,7 +101,7 @@ If your legs need a break, buses stop at Rathaus/Bergbahn, a short walk away. Fr
 To go up to the castle, you have two options:
 
 - **Kurzer Buckel**: a steep stepped lane rising from the Karlsplatz side. It's short, tough and quiet.
-- **Bergbahn funicular**: from Kornmarkt station, a two-minute walk west. Tickets and times are posted at the station.
+- **Bergbahn funicular**: from Kornmarkt station, a two-minute walk west. It does not run from 4 October 2027 to 7 April 2028, when a replacement bus serves the castle. Tickets and times are posted at the station.
 
 ## Using the square well
 

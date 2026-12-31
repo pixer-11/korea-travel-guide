@@ -38,18 +38,19 @@ tags:
   - "hidden gem"
 quickAnswer: "Peyto Lake Viewpoint is at Bow Summit on the Icefields Parkway (Highway 93 North), roughly 40 minutes' drive north of Lake Louise village in Banff National Park. Park in the Bow Summit lot and walk the short paved trail up to the viewing platform. The best time is July to August, early or late in the day, when the glacier-fed water is at its brightest blue and the tour coaches have gone."
 faq:
-  - q: "How do I get to Peyto Lake Viewpoint from Lake Louise?"
-    a: "Drive north on the Icefields Parkway (Highway 93 North) for about 40 minutes to the Bow Summit turn-off, which is signed for Peyto Lake. You need a valid Parks Canada pass. Fill your tank in Lake Louise, because there's no fuel and little mobile signal on this stretch."
-  - q: "How long is the walk from the parking lot?"
-    a: "From the main Bow Summit lot it's a short paved uphill walk of roughly 10–15 minutes to the viewing platform. Plan 30–45 minutes in total, or longer if you continue on the trails higher up the ridge."
-  - q: "When is the best time to see the turquoise colour?"
-    a: "July and August, when glacial meltwater carrying rock flour is at its peak. In June the lake may still be partly frozen or a duller colour. September is quieter, with golden larches."
-  - q: "How do I avoid the crowds?"
-    a: "Day tours tend to arrive through the middle of the day, so come early in the morning or in the early evening. The parking lot is small for how many people visit, and arriving at those times also makes a space easier to find."
-  - q: "What else is nearby?"
-    a: "Bow Lake and Num-Ti-Jah Lodge are a few minutes south, with the Crowfoot Glacier viewpoint just beyond. To the north are Waterfowl Lakes and Mistaya Canyon, both easy stops on the same drive."
+  - q: How do I get to Peyto Lake Viewpoint from Lake Louise?
+    a: Drive north on the Icefields Parkway (Highway 93 North) for about 40 minutes to the Bow Summit turn-off, which is signed for Peyto Lake. You need a valid Parks Canada pass. Fill your tank in Lake Louise, because there's no fuel and little mobile signal on this stretch.
+  - q: How long is the walk from the parking lot?
+    a: From the main Bow Summit lot it's a short paved uphill walk of roughly 10–15 minutes to the viewing platform. Plan 30–45 minutes in total, or longer if you continue on the trails higher up the ridge.
+  - q: When is the best time to see the turquoise colour?
+    a: July and August, when glacial meltwater carrying rock flour is at its peak. In June the lake may still be partly frozen or a duller colour. September is quieter, with golden larches.
+  - q: How do I avoid the crowds?
+    a: Day tours tend to arrive through the middle of the day, so come early in the morning or in the early evening. The parking lot is small for how many people visit, and arriving at those times also makes a space easier to find.
+  - q: What else is nearby?
+    a: Bow Lake and The Lodge at Bow Lake (formerly Num-Ti-Jah Lodge) are a few minutes south, with the Crowfoot Glacier viewpoint just beyond. To the north are Waterfowl Lakes and Mistaya Canyon, both easy stops on the same drive.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A wolf's head in glacial blue
@@ -92,7 +93,7 @@ September brings golden larches on the higher slopes and thinner crowds, though 
 
 Peyto Lake fits neatly into a parkway day, and a few other stops sit close by:
 
-- **Bow Lake:** a few minutes south, with the red-roofed Num-Ti-Jah Lodge on its shore and Bow Glacier above.
+- **Bow Lake:** a few minutes south, with the red-roofed Lodge at Bow Lake (formerly Num-Ti-Jah) on its shore and Bow Glacier above.
 - **Crowfoot Glacier viewpoint:** a roadside pullout just south of Bow Lake.
 - **Waterfowl Lakes:** north of Bow Summit, with Mount Chephren reflected in the water.
 - **Mistaya Canyon:** further north again, a short walk down to a narrow, water-carved limestone gorge.

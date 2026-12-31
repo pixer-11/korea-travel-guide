@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jordan-yaumatei-tin-hau-temple
-srcHash: '827a42a49df3'
+srcHash: 'ed82930ea828'
 title: 'Templo de Tin Hau de Yaumatei: Guía de Viaje de Jordan (4.2★)'
 description: El Templo de Tin Hau de Yaumatei es un conjunto de cinco salas conectadas entre sí sobre una plaza elevada justo al lado de Temple Street, en Jordan, dedicado principalmente a la diosa del mar Tin Hau. 4.2★ (1,839 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: El Templo de Tin Hau de Yaumatei es un conjunto de cinco salas conectadas entre sí sobre una plaza elevada justo al lado de Temple Street, en Jordan, dedicado principalmente a la diosa del mar Tin Hau. Abre de 8am a 5pm todos los días (desde las 9am los domingos), la entrada es gratuita y vale la pena dedicarle entre 20 y 30 minutos de camino al mercado nocturno de Temple Street. Ve por la mañana para disfrutar de las salas tranquilas iluminadas por incienso y de mejor luz para las fotos.
+quickAnswer: El Templo de Tin Hau de Yaumatei es un conjunto de cinco salas conectadas entre sí sobre una plaza elevada justo al lado de Temple Street, en Jordan, dedicado principalmente a la diosa del mar Tin Hau. Abre de 8am a 5pm todos los días, la entrada es gratuita y vale la pena dedicarle entre 20 y 30 minutos de camino al mercado nocturno de Temple Street. Ve por la mañana para disfrutar de las salas tranquilas iluminadas por incienso y de mejor luz para las fotos.
 faq:
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
     a: De 20 a 30 minutos es suficiente para recorrer las cinco salas y la plaza exterior, más tiempo si te detienes bajo los banianos o para observar a los adivinos.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Ve un día de semana por la mañana, poco después de que abra a las 8am. Por la tarde, la plaza circundante se llena con los puestos del mercado de Temple Street que se están instalando, lo que cambia bastante el ambiente.
   - q: ¿Cómo llego en MTR?
-    a: Toma la línea Tsuen Wan hasta la estación de Yau Ma Tei, usa la Salida C y camina hacia el norte unos cinco minutos. La estación de Jordan, en la misma línea, queda a una distancia similar caminando desde el sur.
+    a: Toma la línea Tsuen Wan hasta la estación de Yau Ma Tei, usa la Salida C y camina hacia el sur unos cinco minutos. La estación de Jordan, en la misma línea, queda a una distancia similar caminando desde el sur.
   - q: ¿Puedo combinar esta visita con otros lugares cercanos?
-    a: Sí, se encuentra justo en la parte alta del mercado nocturno de Temple Street, cerca del Mercado de Jade (Jade Market) y de las antiguas tiendas de Shanghai Street, por lo que se integra naturalmente en una ruta a pie por Yau Ma Tei.
+    a: Sí, se encuentra justo al lado del mercado nocturno de Temple Street, cerca del Mercado de Jade (Jade Market) y de las antiguas tiendas de Shanghai Street, por lo que se integra naturalmente en una ruta a pie por Yau Ma Tei.
 ---
 
 ## Por qué ir
@@ -26,13 +26,13 @@ Cinco salas del templo se alzan una junto a otra bajo techos curvos de tejas gri
 
 ## Cómo llegar
 
-El templo se encuentra en el 56-58 de Temple Street, justo en la parte alta del mercado que lleva el mismo nombre.
+El templo se encuentra en el 56-58 de Temple Street, justo al lado del mercado que lleva el mismo nombre.
 
-La parada de MTR más cercana es la estación de Yau Ma Tei, en la línea Tsuen Wan. Toma la Salida C y camina hacia el norte unos cinco minutos. La estación de Jordan, en la misma línea, también sirve, apenas unos minutos más al sur.
+La parada de MTR más cercana es la estación de Yau Ma Tei, en la línea Tsuen Wan. Toma la Salida C y camina hacia el sur unos cinco minutos. La estación de Jordan, en la misma línea, también sirve, apenas unos minutos más al sur.
 
 Es probable que pases por el templo de forma natural si estás explorando las manzanas circundantes:
 - El mercado nocturno de Temple Street (los puestos se instalan desde última hora de la tarde)
-- El Mercado de Jade (Jade Market), a poca distancia caminando hacia el norte
+- El Mercado de Jade (Jade Market), a poca distancia caminando, en Shanghai Street
 - Las antiguas tiendas y ferreterías de Shanghai Street
 
 ## Qué verás
@@ -45,7 +45,7 @@ Afuera, bajo los antiguos banianos que bordean la plaza, todavía se instalan al
 
 ## Cuándo ir
 
-El templo abre de lunes a sábado de 8am a 5pm, y los domingos de 9am a 5pm. No hay tarifa de entrada.
+El templo abre todos los días de 8am a 5pm. No hay tarifa de entrada.
 
 Las mañanas son las más tranquilas, antes de que la plaza se llene de vendedores del mercado preparándose para la tarde. Las mañanas de días de semana, en particular, te permiten ver las salas casi vacías y el humo del incienso suspendido en los haces de luz que entran por las puertas.
 

@@ -62,6 +62,7 @@ faq:
     a: "State Cinema is a few doors along Elizabeth Street, and North Hobart Oval is a short walk away. Salamanca Market (on Saturdays) and the drive up kunanyi/Mount Wellington are both easy to add after brunch."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A daytime address on the North Hobart strip
@@ -86,7 +87,7 @@ The menu and prices change, so check them on the restaurant's own channels or at
 
 ## Timing a table: when the room empties and fills
 
-There is a foot-traffic forecast for this address, and it's clear. On weekdays the quietest hour is 1pm to 2pm. By then the breakfast crowd has left and the lunch trade is thinning out.
+The pattern here is clear. On weekdays the quietest hour is 1pm to 2pm. By then the breakfast crowd has left and the lunch trade is thinning out.
 
 Weekends are a different story. The busiest stretch is 10am to 12pm. Try not to arrive in that window with a group of four and expect to walk straight in. That's when late-breakfast Hobart is out in force along Elizabeth Street.
 
@@ -116,7 +117,7 @@ Driving is simple too, but on-street parking along the strip is metered and time
 
 Being so close to the city makes brunch here easy to pair with something else.
 
-- **State Cinema** is a few doors down Elizabeth Street. It's Hobart's much-loved independent cinema, with daytime sessions and a bookshop next door.
+- **State Cinema** is a few doors down Elizabeth Street. It's Hobart's much-loved cinema, with daytime sessions and a bookshop next door.
 - **Salamanca Market** runs on Saturdays along Salamanca Place on the waterfront. An 8am breakfast here gives you time to get down there before the midday crowds.
 - **kunanyi/Mount Wellington** rises above the city to the west. With a car, a morning brunch followed by the drive up to the summit is a classic Hobart day, if the weather is clear.
 - **North Hobart Oval** is a short walk from the strip, handy on a match weekend.

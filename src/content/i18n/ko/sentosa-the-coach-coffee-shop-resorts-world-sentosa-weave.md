@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: sentosa-the-coach-coffee-shop-resorts-world-sentosa-weave
-srcHash: 'bb86372f546e'
+srcHash: '47f1a45e11b8'
 title: '더 코치 커피숍 (리조트 월드 센토사 WEAVE): 여행 가이드'
 description: 더 코치 커피숍(The Coach Coffee Shop)은 센토사 섬(Sentosa) 26 Sentosa Gateway에 위치한 리조트 월드 센토사(Resorts World Sentosa) WEAVE 구역 안에 있는 카페로, 센토사 익스프레스를 이용해 가는 것이 가장 좋습니다
-quickAnswer: 더 코치 커피숍(The Coach Coffee Shop)은 센토사 섬(Sentosa) 26 Sentosa Gateway에 위치한 리조트 월드 센토사(Resorts World Sentosa) WEAVE 구역 안에 있는 카페로, 센토사 익스프레스(Waterfront Station)를 이용하거나 비보시티(Vivocity)의 센토사 보드워크(Sentosa Boardwalk)를 따라 걸어서 가는 것이 가장 좋습니다. 마차·빈티지 여행을 테마로 한 인테리어와 스페셜티 커피, 종일 브런치 메뉴로 잘 알려져 있으며, 방문에는 45~75분 정도를 예상하면 되고 주말 리조트 혼잡을 피하려면 평일 오전에 가는 것이 좋습니다. 4,100개 이상의 리뷰에서 평점 4.9를 기록할 만큼 실제로 방문객이 많은 곳이므로, 한적한 숨은 명소를 기대하기보다는 점심·저녁 피크 시간대를 피해 일정을 짜는 것이 좋습니다.
+quickAnswer: 더 코치 커피숍(The Coach Coffee Shop)은 센토사 섬(Sentosa) 26 Sentosa Gateway에 위치한 리조트 월드 센토사(Resorts World Sentosa) WEAVE 구역 안에 있는 카페로, 센토사 익스프레스(Resorts World Station)를 이용하거나 비보시티(Vivocity)의 센토사 보드워크(Sentosa Boardwalk)를 따라 걸어서 가는 것이 가장 좋습니다. 마차·빈티지 여행을 테마로 한 인테리어와 스페셜티 커피, 종일 브런치 메뉴로 잘 알려져 있으며, 방문에는 45~75분 정도를 예상하면 되고 주말 리조트 혼잡을 피하려면 평일 오전에 가는 것이 좋습니다. 4,100개 이상의 리뷰에서 평점 4.9를 기록할 만큼 실제로 방문객이 많은 곳이므로, 한적한 숨은 명소를 기대하기보다는 점심·저녁 피크 시간대를 피해 일정을 짜는 것이 좋습니다.
 faq:
   - q: 자가용 없이 더 코치 커피숍에 가려면 어떻게 해야 하나요?
-    a: 비보시티(Vivocity, 3층, 하버프론트 MRT역 위)에서 센토사 익스프레스(Sentosa Express)를 타고 워터프론트역(Waterfront Station)에서 내려 조금만 걸어가면 리조트 월드 센토사 내 WEAVE에 도착합니다. 하버프론트에서 센토사 보드워크(Sentosa Boardwalk)를 따라 걸어가는 방법도 있으며, 약 15~20분 정도 소요됩니다.
+    a: 비보시티(Vivocity, 3층, 하버프론트 MRT역 위)에서 센토사 익스프레스(Sentosa Express)를 타고 리조트 월드역(Resorts World Station)에서 내려 조금만 걸어가면 리조트 월드 센토사 내 WEAVE에 도착합니다. 하버프론트에서 센토사 보드워크(Sentosa Boardwalk)를 따라 걸어가는 방법도 있으며, 약 15~20분 정도 소요됩니다.
   - q: 방문 시 시간은 얼마나 잡아야 하나요?
     a: 커피와 페이스트리만 즐긴다면 약 45분, 제대로 된 브런치를 먹는다면 75~90분 정도 예상하면 됩니다. 점심 피크 시간대나 주말 혼잡 시간에 방문한다면 추가 시간을 여유 있게 잡아두세요.
   - q: 자리를 잡기 쉬운가요?
@@ -15,7 +15,7 @@ faq:
   - q: 현금이 꼭 필요한가요?
     a: 아니요, 리조트 월드 센토사 전역에서 카드와 모바일 결제가 일반적으로 사용되며, 서비스 차지가 대개 포함되어 있어 팁을 따로 줄 필요는 없습니다.
   - q: 다른 명소와 함께 방문하려면 근처에 무엇이 있나요?
-    a: 이 카페는 리조트 월드 센토사(RWS)의 WEAVE 구역 안에 있으며, 유니버설 스튜디오 싱가포르(Universal Studios Singapore), S.E.A. 아쿠아리움(S.E.A. Aquarium), 센토사 워터프론트 산책로(Sentosa Waterfront promenade)와 가까워 이들 명소를 방문하기 전후로 들르기 좋습니다.
+    a: 이 카페는 리조트 월드 센토사(RWS)의 WEAVE 구역 안에 있으며, 유니버설 스튜디오 싱가포르(Universal Studios Singapore), 싱가포르 오셔나리움(Singapore Oceanarium), 센토사 워터프론트 산책로(Sentosa Waterfront promenade)와 가까워 이들 명소를 방문하기 전후로 들르기 좋습니다.
 ---
 
 ## 가볼 만한 이유
@@ -24,9 +24,9 @@ faq:
 
 ## 가는 방법
 
-주소는 26 Sentosa Gateway, #01-224/225/226, Singapore 098138로, 센토사 섬(Sentosa) 내 리조트 월드 센토사(RWS)의 WEAVE 건물 안에 있습니다. 싱가포르 본섬에서 가장 간단한 방법은 비보시티(Vivocity, 3층, 하버프론트 MRT 환승역(HarbourFront MRT interchange) 위, 노스이스트선(North East Line)과 서클선(Circle Line)이 지나는 역)에서 센토사 익스프레스(Sentosa Express) 모노레일을 타는 것으로, 워터프론트역(Waterfront Station)에서 내리면 WEAVE까지 짧은 거리를 걸어갈 수 있습니다. 15\~20분 정도 걷는 것이 괜찮다면 하버프론트(HarbourFront)에서 센토사 보드워크(Sentosa Boardwalk)를 건너가는 방법도 있고, 택시나 라이드헤일링을 이용해 RWS로 바로 갈 수도 있으며, 이 경우 리조트 내 다이닝 구역들 사이에서 WEAVE 표지판을 따라가면 됩니다.
+주소는 26 Sentosa Gateway, #01-224/225/226, Singapore 098138로, 센토사 섬(Sentosa) 내 리조트 월드 센토사(RWS)의 WEAVE 건물 안에 있습니다. 싱가포르 본섬에서 가장 간단한 방법은 비보시티(Vivocity, 3층, 하버프론트 MRT 환승역(HarbourFront MRT interchange) 위, 노스이스트선(North East Line)과 서클선(Circle Line)이 지나는 역)에서 센토사 익스프레스(Sentosa Express) 모노레일을 타는 것으로, 리조트 월드역(Resorts World Station)에서 내리면 WEAVE까지 짧은 거리를 걸어갈 수 있습니다. 15\~20분 정도 걷는 것이 괜찮다면 하버프론트(HarbourFront)에서 센토사 보드워크(Sentosa Boardwalk)를 건너가는 방법도 있고, 택시나 라이드헤일링을 이용해 RWS로 바로 갈 수도 있으며, 이 경우 리조트 내 다이닝 구역들 사이에서 WEAVE 표지판을 따라가면 됩니다.
 
-유니버설 스튜디오 싱가포르(Universal Studios Singapore), S.E.A. 아쿠아리움(S.E.A. Aquarium), 워터프론트 산책로(Waterfront promenade)와 함께 방문할 계획이라면, 이 카페는 RWS 한쪽 구석이 아니라 중심부에 자리 잡고 있어 자연스러운 휴식 지점이 되어줍니다.
+유니버설 스튜디오 싱가포르(Universal Studios Singapore), 싱가포르 오셔나리움(Singapore Oceanarium), 워터프론트 산책로(Waterfront promenade)와 함께 방문할 계획이라면, 이 카페는 RWS 한쪽 구석이 아니라 중심부에 자리 잡고 있어 자연스러운 휴식 지점이 되어줍니다.
 
 ## 무엇을 보고 먹을까
 

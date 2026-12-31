@@ -82,7 +82,7 @@ faq:
     a: No, there are no kiosks inside. Bring your own water. Cafés and noodle shops are just outside on Belcher's Street and North Street, and Kennedy Town's main food streets are a short walk uphill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -98,14 +98,14 @@ It's not a manicured showpiece. It's a working neighborhood park, and that's exa
 The park sits right along Kennedy Town's waterfront praya, an easy walk from the MTR.
 
 - **Kennedy Town Station** (Island Line, western terminus), Exit A, then walk downhill toward the water, about 8–10 minutes.
-- Trams don't reach this far west, but buses along Belcher's Street stop within a few minutes' walk.
+- Trams run along the Praya to the Kennedy Town terminus, and buses along Belcher's Street stop within a few minutes' walk.
 - The park runs long and thin, so you can enter from several points along Praya Road.
 
 ## What to see and do
 
 The main draw is the bay-view promenade, a long paved path shaded intermittently by mature trees, with benches angled toward the water.
 
-Joggers and cyclists share the route, so keep half an eye out if you're strolling with kids. The playground, roughly midway along the park, has slides and climbing frames that get busy with families after school and on weekends.
+Joggers use the route, so keep half an eye out if you're strolling with kids. The playground, roughly midway along the park, has slides and climbing frames that get busy with families after school and on weekends.
 
 There are open lawns good for a mat and a thermos of tea, though shade is patchy at midday. Look out for:
 
@@ -125,7 +125,7 @@ The park is open 24 hours every day, so there's no risk of arriving to locked ga
 
 Skip the mid-morning-to-evening weekend rush if you want breathing room; that 10am–10pm stretch is when the park fills fastest.
 
-Locals treat this as an exercise circuit, not a sightseeing stop. Expect fast-moving joggers and cyclists on the main path, so walk single-file near the edges rather than spreading out.
+Locals treat this as an exercise circuit, not a sightseeing stop. Expect fast-moving joggers on the main path, so walk single-file near the edges rather than spreading out.
 
 There's no admission and nothing to book, you just walk in from any of the Praya-side entrances.
 
@@ -139,5 +139,5 @@ Don't expect a "hidden" find. This is one of the district's best-known green spa
 
 The park connects naturally with a wider walk along the Kennedy Town waterfront.
 
-Sai Wan Swimming Shed, a weathered wooden pier popular with sunset photographers, sits a short walk further along the praya. Kennedy Town's compact grid of cafés, bakeries, and noodle shops is just uphill from the MTR exit, making it easy to bookend your park visit with food.
+Sai Wan Swimming Shed, a weathered wooden pier popular with sunset photographers, is farther west, off Victoria Road. Kennedy Town's compact grid of cafés, bakeries, and noodle shops is just uphill from the MTR exit, making it easy to bookend your park visit with food.
 

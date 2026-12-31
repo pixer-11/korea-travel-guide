@@ -56,32 +56,18 @@ quickAnswer: >-
   crush.
 faq:
   - q: Where exactly is Dong Ba Market and how do I get there?
-    a: >-
-      It's at 2 Trần Hưng Đạo in Phú Xuân, Hue, on the north bank of the Perfume
-      River near the Citadel. Most visitors walk from the Citadel's Thuong Tu
-      Gate or take a short cyclo or taxi from a riverside hotel.
+    a: It's at 2 Trần Hưng Đạo in Phú Xuân, Hue, on the north bank of the Perfume River near the Citadel. Most visitors walk from the Citadel's Thuong Tu Gate or take a short cyclo or taxi from a riverside hotel.
   - q: What are Dong Ba Market's opening hours?
-    a: >-
-      It's open every day of the week from 7:00 AM to 7:00 PM, with no listed
-      variation for weekends.
+    a: It's open every day of the week from 7:00 AM to 7:00 PM, with no listed variation for weekends.
   - q: What should I eat or buy at Dong Ba Market?
-    a: >-
-      Look for bún bò Huế at the cooked-food stalls, steamed rice cakes like
-      bánh bèo and bánh nậm, mè xửng sesame candy to take home, and conical nón
-      lá hats sold outside the souvenir shops.
+    a: Look for bún bò Huế at the cooked-food stalls, steamed rice cakes like bánh bèo and bánh nậm, mè xửng sesame candy to take home, and conical nón lá hats sold outside the souvenir shops.
   - q: Is Dong Ba Market touristy or more of a local secret?
-    a: >-
-      It's well-known and sees a steady flow of visitors and tour groups, so
-      it's not an undiscovered spot. It's still a functioning local supply
-      market rather than a curated attraction.
+    a: It's well-known and sees a steady flow of visitors and tour groups, so it's not an undiscovered spot. It's still a functioning local supply market rather than a curated attraction.
   - q: What's nearby if I want to combine the market with other sights?
-    a: >-
-      The Hue Citadel and Imperial City are a short walk across the river,
-      making the market an easy add-on to a Citadel visit either before or
-      after.
+    a: The Hue Citadel and Imperial City are a short walk away on the same north bank, making the market an easy add-on to a Citadel visit either before or after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-01'
 ---
 
 ## What you're walking into

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bukhara-kalan-minaret
-srcHash: 'af3ec2975827'
+srcHash: '994b0562cb55'
 title: 'Minarete Kalan: guía de viaje de Bujará (4.9★)'
 description: Junto a la mezquita Kalan y la madrasa Mir-i-Arab, en Khakikat Str. 9, el minarete Kalan se alza 48 metros sobre la ciudad vieja de Bujará. Con 4.9★ (2,251 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En plena ciudad vieja de Bujará, en Khakikat Str. 9, el minarete Kalan se eleva 48 metros junto a la mezquita Kalan y la madrasa Mir-i-Arab. Como está al aire libre y abierto las 24 horas, lo ideal es acudir entre las 7am y las 10am, la franja más tranquila tanto entre semana como en fin de semana, antes de que los autobuses turísticos llenen la plaza a partir de la 1pm. Lleve un objetivo gran angular o, sencillamente, eche la cabeza hacia atrás: el minarete no se sube, sino que se admira desde abajo.'
 faq:
   - q: ¿Cómo se llega al minarete Kalan?
-    a: Se encuentra en la ciudad vieja de Bujará, en Khakikat Str. 9, a un agradable paseo de 15-20 minutos desde la plaza Lyabi-Hauz. Si llega desde la estación de tren, los taxis y las aplicaciones de transporte con conductor resultan económicos.
+    a: Se encuentra en la ciudad vieja de Bujará, en Khakikat Str. 9, a un agradable paseo de unos 10 minutos desde la plaza Lyabi-Hauz. Si llega desde la estación de tren, los taxis y las aplicaciones de transporte con conductor resultan económicos.
   - q: ¿Hay que pagar entrada para ver el minarete Kalan?
     a: El minarete se contempla desde la plaza pública, de modo que es gratuito y puede verse a cualquier hora del día. Para acceder al interior de la mezquita o de la madrasa contiguas, es posible que se cobre una pequeña entrada en efectivo.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -32,14 +32,14 @@ En lo alto se abre una galería con dieciséis ventanas en arco. Desde ella se v
 
 Dos edificios flanquean el minarete y completan la visita:
 
-- **Mezquita Kalan**: una enorme mezquita con patio del siglo XV, de las mayores de Asia Central
+- **Mezquita Kalan**: una enorme mezquita con patio terminada en 1514, de las mayores de Asia Central
 - **Madrasa Mir-i-Arab**: una escuela coránica de cúpulas turquesa que sigue en funcionamiento
 
 Al minarete no se puede subir ni entrar; se contempla desde la plaza. Si además piensa recorrer el patio de la mezquita, reserve entre 45 minutos y una hora para toda la plaza.
 
 ## Cómo llegar
 
-La ciudad vieja de Bujará es pequeña y se recorre fácilmente a pie, y el conjunto Poi Kalan se encuentra en su mismo corazón. La mayoría de los viajeros se aloja a no más de 15-20 minutos andando de la plaza Lyabi-Hauz, y desde allí basta un sencillo paseo que pasa por la fortaleza del Ark y la mezquita Bolo Hauz.
+La ciudad vieja de Bujará es pequeña y se recorre fácilmente a pie, y el conjunto Poi Kalan se encuentra en su mismo corazón. Muchos viajeros se alojan cerca de la plaza Lyabi-Hauz, y desde allí basta un sencillo paseo de unos 10 minutos hacia el oeste para llegar al conjunto; la fortaleza del Ark y la mezquita Bolo Hauz quedan un poco más allá.
 
 Si llega desde la estación de tren o desde un hotel alejado del centro, en toda la ciudad hay taxis y aplicaciones de transporte con conductor a buen precio. Bujará no tiene metro: aquí todo se hace a pie, en bicicleta o con breves trayectos en taxi.
 

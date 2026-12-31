@@ -1,6 +1,6 @@
 ---
 title: 'The Hanoi Cafe: Where to Eat (4.8★)'
-description: The Hanoi Cafe, tucked down a narrow lane on P. Yên Thái in Hoan Kiem's Old Quarter, is a well-known spot for egg coffee and Vietnamese home cooking, open daily 7:45am–10pm. 4.8★ (2,515 reviews). What visitors say, hours, and tips.
+description: The Hanoi Cafe, tucked down a narrow lane on P. Yên Thái in Hoan Kiem's Old Quarter, is a well-known spot for egg coffee and for Western and Vietnamese brunch, open daily 7:45am–10pm. 4.8★ (2,515 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
 category: restaurant
@@ -42,13 +42,7 @@ place:
 tags:
   - hanoi
   - breakfast
-quickAnswer: >-
-  The Hanoi Cafe, tucked down a narrow lane on P. Yên Thái in Hoan Kiem's Old
-  Quarter, is a well-known spot for egg coffee and Vietnamese home cooking, open
-  daily 7:45am–10pm. It's busiest on weekends between 10am and 2pm, so aim for
-  the 8–9am opening window or any weekday morning if you want a table without a
-  wait. Expect mid-range prices for the Old Quarter and a menu that mixes cà phê
-  trứng with proper north Vietnamese plates.
+quickAnswer: The Hanoi Cafe, tucked down a narrow lane on P. Yên Thái in Hoan Kiem's Old Quarter, is a well-known spot for egg coffee and for Western and Vietnamese brunch, open daily 7:45am–10pm. It's busiest on weekends between 10am and 2pm, so aim for the 8–9am opening window or any weekday morning if you want a table without a wait. Expect mid-range prices for the Old Quarter and a menu that mixes cà phê trứng with Western and Vietnamese brunch dishes.
 faq:
   - q: How do I find The Hanoi Cafe's entrance?
     a: >-
@@ -73,7 +67,7 @@ faq:
       streets) are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2027-01-01'
 photoless: true
 heroImage:
   url: >-
@@ -101,7 +95,7 @@ Ceiling fans turn slowly overhead. The walls carry the low-key clutter of a plac
 
 Egg coffee is the reason most people find this address in the first place. It's Hanoi's signature drink, egg yolk whipped with condensed milk into a custardy foam, floated over dark robusta coffee.
 
-Beyond the coffee, the kitchen runs a genuine Vietnamese menu rather than a tourist-simplified one. Worth ordering:
+Beyond the coffee, the kitchen serves both Western and Vietnamese breakfast, brunch and lunch, with vegan options. Worth ordering:
 
 - **Cà phê trứng** (egg coffee), hot or iced
 - **Bún chả**, grilled pork with noodles and herbs

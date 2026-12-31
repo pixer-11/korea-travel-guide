@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: heidelberg-karlsplatz
-srcHash: '97a96086a007'
+srcHash: 'bbcd3dbbef1a'
 title: 'Karlsplatz: guía de viaje de Heidelberg (4.6★)'
 description: 'En el extremo oriental de la Hauptstraße, en pleno casco antiguo (Altstadt) de Heidelberg y justo a los pies del castillo, se abre la plaza Karlsplatz. 4.6★ (1,487 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Karlsplatz es una plaza abierta situada en el extremo oriental de la Hauptstraße, en el casco antiguo (Altstadt) de Heidelberg, justo debajo del castillo. Por ser pública, se puede visitar las 24 horas y no requiere entrada. Merece la pena acercarse porque desde aquí se contempla el castillo como desde pocos rincones del casco antiguo. Después puede subir por la escalinata del Kurzer Buckel o caminar dos minutos hasta la Kornmarkt para tomar el funicular Bergbahn.
+quickAnswer: La Karlsplatz es una plaza abierta situada en el extremo oriental de la Hauptstraße, en el casco antiguo (Altstadt) de Heidelberg, justo debajo del castillo. Por ser pública, se puede visitar las 24 horas y no requiere entrada. Merece la pena acercarse porque desde aquí se contempla el castillo como desde pocos rincones del casco antiguo. Después puede subir por la escalinata del Kurzer Buckel o caminar dos minutos hasta la Kornmarkt para tomar el funicular Bergbahn (cerrado del 4 de octubre de 2027 al 7 de abril de 2028).
 faq:
   - q: ¿Cómo se llega a la Karlsplatz de Heidelberg?
     a: Recorra a pie la Hauptstraße hacia el este a través de la Altstadt. Desde la Bismarckplatz se tarda unos 25 minutos, y desde la Marktplatz, unos cinco. Los autobuses paran en Rathaus/Bergbahn, a poca distancia.
@@ -28,8 +28,8 @@ La mayoría de los visitantes contempla el castillo desde el río o desde el Pue
 
 En torno a la Karlsplatz no hay tiendas, sino edificios señoriales, y por eso reina aquí más calma que en el resto de la calle. Fíjese en lo siguiente:
 
-- **Palais Boisserée**, en el lado sur. En este palacete urbano barroco estuvo la colección de pintura medieval de los hermanos Boisserée; hoy pertenece a la Universidad de Heidelberg.
-- **El Palacio Granducal**, en el lado este. Alberga la Academia de Ciencias y Humanidades de Heidelberg.
+- **Palais Boisserée**, en el lado norte. En este palacete urbano barroco estuvo la colección de pintura medieval de los hermanos Boisserée; hoy pertenece a la Universidad de Heidelberg.
+- **El Palacio Granducal**, en el lado sur. Alberga la Academia de Ciencias y Humanidades de Heidelberg.
 - **El castillo**, en lo alto. Por encima de los tejados se distinguen con claridad sus terrazas y sus torres en ruinas.
 - **Las fachadas de los restaurantes**, a lo largo de los bordes de la plaza. Cuando llega el buen tiempo, las mesas suelen salir al exterior.
 
@@ -44,7 +44,7 @@ Si prefiere ahorrarse la caminata, los autobuses paran en Rathaus/Bergbahn, a po
 Para subir al castillo hay dos posibilidades:
 
 - **Kurzer Buckel**: un callejón escalonado y empinado que arranca del lado de la Karlsplatz. El trayecto es corto y tranquilo, aunque exigente.
-- **Funicular Bergbahn**: sale de la estación de la Kornmarkt, a dos minutos a pie hacia el oeste. En la propia estación se indican las tarifas y los horarios.
+- **Funicular Bergbahn**: sale de la estación de la Kornmarkt, a dos minutos a pie hacia el oeste. No funciona del 4 de octubre de 2027 al 7 de abril de 2028, periodo en el que un autobús de sustitución llega al castillo. En la propia estación se indican las tarifas y los horarios.
 
 ## Cómo aprovechar la plaza
 

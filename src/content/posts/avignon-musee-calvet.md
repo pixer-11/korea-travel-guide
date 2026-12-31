@@ -1,6 +1,6 @@
 ---
 title: 'Musée Calvet: Avignon Travel Guide (4.5★)'
-description: Musée Calvet sits on Rue Joseph Vernet in central Avignon, a five-minute walk from Place de l'Horloge, and it's one of the city's quieter big-ticket museums. 4.5★ (1,060 reviews). What visitors say, hours, and tips.
+description: Musée Calvet sits on Rue Joseph Vernet in central Avignon, a five-minute walk from Place de l'Horloge, and it's one of the city's quieter big-ticket museums. It is closed from Monday 4 January 2027 for repairs after water leaks, and no reopening date has been given. 4.5★ (1,060 reviews). What visitors say, hours, and tips.
 country: France
 region: Avignon
 category: attraction
@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJ0SSHcY_rtRIRw9sCcO5Mmlo
   name: Musée Calvet
-  address: '65 Rue Joseph Vernet, 84000 Avignon, France'
+  address: 65 Rue Joseph Vernet, 84000 Avignon, France
   rating: 4.5
   userRatingsTotal: 1060
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6528615196792118211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6528615196792118211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.9469953
   lng: 4.8034028
   phone: +33 4 90 86 33 84
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 10:00 AM – 5:30 PM'
-    - 'Wednesday: 10:00 AM – 5:30 PM'
-    - 'Thursday: 10:00 AM – 5:30 PM'
-    - 'Friday: 10:00 AM – 5:30 PM'
-    - 'Saturday: 10:00 AM – 5:30 PM'
-    - 'Sunday: 10:00 AM – 5:30 PM'
   busyness:
     updated: 2026-09-12T00:00:00.000Z
     weekdayBusy:
@@ -56,45 +47,29 @@ place:
       - 15
       - 16
     venueId: ven_6f6c6d4d354f634373397752495274725f5963485353304a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - avignon
   - museum
-quickAnswer: >-
-  Musée Calvet sits on Rue Joseph Vernet in central Avignon, a five-minute walk
-  from Place de l'Horloge, and it's one of the city's quieter big-ticket
-  museums. It's open daily 10am–5:30pm except Monday, when it's closed entirely.
-  Weekends fill up between 11am and 5pm, so a weekday morning or a
-  late-afternoon visit gets you the galleries almost to yourself.
+quickAnswer: Musée Calvet sits on Rue Joseph Vernet in central Avignon, a five-minute walk from Place de l'Horloge, and it's one of the city's quieter big-ticket museums. It is closed from Monday 4 January 2027 for repairs after water leaks, and no reopening date has been given. When it is open, it runs Tuesday to Sunday until 6pm, from 10am (11am on weekdays from November to March). Weekends fill up between 11am and 5pm, so a weekday morning or a late-afternoon visit gets you the galleries almost to yourself.
 faq:
   - q: What are Musée Calvet's opening hours?
-    a: >-
-      Tuesday through Sunday, 10am to 5:30pm. It's closed all day Monday, so
-      plan other Avignon museums for that day instead.
+    a: It is closed from Monday 4 January 2027 for repairs after water leaks, and no reopening date has been given. When it is open, it runs Tuesday to Sunday until 6pm, from 10am, or from 11am on weekdays between November and March. Monday is its closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings, especially Tuesday or Wednesday right at the 10am
-      opening. Weekends between 11am and 5pm are the busiest stretch, so avoid
-      that window if you can.
+    a: Weekday mornings, especially Tuesday or Wednesday right at opening. Weekends between 11am and 5pm are the busiest stretch, so avoid that window if you can.
   - q: How long should I spend at the museum?
-    a: >-
-      Budget 90 minutes to two hours to see the Egyptian, Greek and Roman
-      collections plus the painting galleries and the wrought-iron room
-      properly.
+    a: Budget 90 minutes to two hours to see the Egyptian, Greek and Roman collections plus the painting galleries and the wrought-iron room properly.
   - q: How do I get to Musée Calvet from central Avignon?
-    a: >-
-      It's at 65 Rue Joseph Vernet, a five-to-seven minute walk from Place de
-      l'Horloge, and about 15 minutes on foot from Avignon Centre train station.
+    a: It's at 65 Rue Joseph Vernet, a five-to-seven minute walk from Place de l'Horloge, and about 15 minutes on foot from Avignon Centre train station.
   - q: Is Musée Calvet crowded compared to the Palais des Papes?
-    a: >-
-      No. It stays under the radar for most visitors, so even Saturday
-      afternoons feel considerably calmer than Avignon's headline sights.
+    a: No. It stays under the radar for most visitors, so even Saturday afternoons feel considerably calmer than Avignon's headline sights.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2027-01-01'
 ---
 You could walk past the entrance on Rue Joseph Vernet without clocking it. There's no queue snaking down the pavement, no ticket touts, just a pale 18th-century mansion with wrought-iron gates and a courtyard that most tourists heading to the Palais des Papes never bother to detour into.
 
-That's the appeal. Musée Calvet is Avignon's fine arts and antiquities museum, built around the private collection of Esprit Calvet, a local doctor who left his books, coins, natural history specimens and art to the city when he died in 1810. Two and a half centuries later it's grown into one of the more substantial provincial museums in France, and it still doesn't get the crowds its collection deserves.
+That's the appeal. Musée Calvet is Avignon's fine arts and antiquities museum, built around the private collection of Esprit Calvet, a local doctor who left his books, coins, natural history specimens and art to the city when he died in 1810. More than two centuries later it's grown into one of the more substantial provincial museums in France, and it still doesn't get the crowds its collection deserves.
 
 ## What's actually inside
 
@@ -112,7 +87,7 @@ Give it 90 minutes to two hours if you want to see the whole building rather tha
 
 ## When to go
 
-Musée Calvet is closed Mondays, so don't build it into a Monday itinerary alongside the other Avignon museums, many of which share that closing day. The rest of the week it runs 10am to 5:30pm, seven hours to work with.
+The city has closed the museum from Monday 4 January 2027 to repair water leaks, and no reopening date has been given, so check before you plan around it. When it is open, Monday is its closing day, so don't build it into a Monday itinerary alongside the other Avignon museums, many of which share that closing day. The rest of the week it closes at 6pm, opening at 10am, or at 11am on weekdays from November to March.
 
 Weekend afternoons tend to be the busiest stretch, mostly with day-trippers combining it with the Palais des Papes or Pont d'Avignon. If you can, go on a Tuesday or Wednesday morning instead, right at opening.
 

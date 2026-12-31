@@ -61,15 +61,15 @@ faq:
   - q: Do I need to book in advance?
     a: No booking is needed. You pay cash on arrival and depart when your cart is ready. It's a walk-up, pay-per-person system.
   - q: Is it worth combining with anything else nearby?
-    a: Yes, most visitors pair it with Phnom Sampov, home to a bat cave and the killing caves, since both are along the same road out of town.
+    a: Yes, most visitors pair it with Phnom Sampov, home to a bat cave and the killing caves, since Phnom Sampov lies southwest of town and the bamboo train southeast, so allow time for the drive between them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-There's no other ride quite like this one. A flat bamboo platform, roughly the size of a door, sits on two axles with car wheels and gets powered by a small gasoline engine connected to the rear axle by a fan belt. You sit cross-legged or dangle your legs off the edge, and the driver guns it.
+There's no other ride quite like this one. A flat bamboo platform, roughly the size of a door, sits on two axles with metal wheels and gets powered by a small gasoline engine connected to the rear axle by a fan belt. You sit cross-legged or dangle your legs off the edge, and the driver guns it.
 
 The rattle starts immediately. The track is warped, unwelded in places, and laid straight onto the earth without ballast, so the platform sways and bounces as it picks up speed. Within a minute or two you're doing a surprising clip through sugar palms, rice paddies, and patches of scrubby jungle, wind in your face and dust kicking up behind.
 
@@ -83,13 +83,13 @@ At the far end, the cart stops near a small cluster of stalls. This is where the
 
 ## Getting there
 
-The bamboo train starts a few kilometers outside central Battambang, on the way toward Phnom Sampov. There's no public bus route to it, so your options are:
+The bamboo train starts a few kilometers outside central Battambang, southeast of town at O Dambong village. There's no public bus route to it, so your options are:
 
 - Tuk-tuk from town (easiest, most drivers know it as "norry" or "bamboo train")
 - Rented motorbike or bicycle if you're comfortable navigating unpaved sections
 - A guided tour that bundles it with Phnom Sampov's bat cave and killing caves
 
-Most visitors combine the ride with those Phnom Sampov stops in one half-day loop, since they're roughly along the same road.
+Most visitors combine the ride with those Phnom Sampov stops in one half-day loop, although the two lie in different directions from town.
 
 ## When to go
 

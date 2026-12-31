@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suwon-cafe-diaz
-srcHash: 'caedf6ac3669'
+srcHash: 'dfcf3f8126c9'
 title: 'Cafe Diaz: Guía de viaje de Suwon'
 description: Cafe Diaz es una cafetería grande y de diseño vanguardista en Paldal-gu, Suwon, conocida por su llamativo interior que combina lo industrial con lo botánico y sus altísimas valoraciones.
 quickAnswer: Cafe Diaz es una cafetería grande y de diseño vanguardista en Paldal-gu, Suwon, conocida por su llamativo interior que combina lo industrial con lo botánico y sus altísimas valoraciones (4.9 sobre más de 1,800 reseñas). Lo ideal es visitarla a media mañana o entre semana para conseguir asiento, calcular un gasto de gama media en café y postre, y combinar la visita con un paseo por las cercanas murallas de la Fortaleza Hwaseong de Suwon, ya que la cafetería está muy cerca del casco histórico.
@@ -26,7 +26,7 @@ Es el tipo de lugar que los locales tratan como una salida de medio día más qu
 
 ## Cómo llegar
 
-Cafe Diaz está ubicada en 48-7 Ingye-ro 166beon-gil, en Paldal-gu, el núcleo histórico de Suwon y hogar de la Fortaleza Hwaseong de Suwon (Suwon Hwaseong Fortress), declarada Patrimonio de la Humanidad por la UNESCO. Paldal-gu se puede recorrer a pie desde varios puntos a lo largo de la muralla de la fortaleza, y si viajas en transporte público, la estación de Suwon (Suwon Station) (en la línea Bundang y la línea Gyeongbu, con servicio de KTX) es el principal punto de acceso a la zona; desde allí, un taxi es la forma más sencilla de llegar a Ingye-dong, generalmente un trayecto de 10 a 15 minutos según el tráfico.
+Cafe Diaz está ubicada en 48-7 Ingye-ro 166beon-gil, en Paldal-gu, el núcleo histórico de Suwon y hogar de la Fortaleza Hwaseong de Suwon (Suwon Hwaseong Fortress), declarada Patrimonio de la Humanidad por la UNESCO. Paldal-gu se puede recorrer a pie desde varios puntos a lo largo de la muralla de la fortaleza, y si viajas en transporte público, la estación de Suwon (Suwon Station) (en la línea Suin-Bundang y la línea Gyeongbu, con servicio de KTX) es el principal punto de acceso a la zona; desde allí, un taxi es la forma más sencilla de llegar a Ingye-dong, generalmente un trayecto de 10 a 15 minutos según el tráfico.
 
 Si prefieres el autobús, busca rutas locales que pasen por Ingye-dong en dirección a las puertas sur de la fortaleza (Paldalmun), y desde allí camina hasta el lugar. Como la cafetería se encuentra en una calle secundaria más pequeña (un "beon-gil"), introduce la dirección exacta en una app de mapas coreana como Naver Map o Kakao Map en lugar de Google Maps, que puede no ser confiable para ubicar entradas exactas en Corea.
 

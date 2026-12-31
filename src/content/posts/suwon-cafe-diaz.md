@@ -81,7 +81,7 @@ faq:
     a: Cafe Diaz is close to Suwon Hwaseong Fortress, Hwaseong Haenggung Palace, and the Paldalmun Gate market area, making it an easy add-on to a fortress-focused day in Suwon.
 aiGenerated: true
 draft: true
-updatedDate: '2026-11-17'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Cafe Diaz stands out
@@ -90,7 +90,7 @@ Suwon has no shortage of café-hopping options, but Cafe Diaz has separated itse
 
 ## Getting there
 
-Cafe Diaz is located at 48-7 Ingye-ro 166beon-gil, in Paldal-gu, Suwon's historic core, home to the UNESCO-listed Suwon Hwaseong Fortress. Paldal-gu is walkable from several points along the fortress wall, and if you're coming by public transit, Suwon Station (on the Bundang Line and the Gyeongbu Line, with KTX service) is the main hub for the area; from there, a taxi is the simplest way to reach Ingye-dong, generally a 10–15 minute ride depending on traffic.
+Cafe Diaz is located at 48-7 Ingye-ro 166beon-gil, in Paldal-gu, Suwon's historic core, home to the UNESCO-listed Suwon Hwaseong Fortress. Paldal-gu is walkable from several points along the fortress wall, and if you're coming by public transit, Suwon Station (on the Suin–Bundang Line and the Gyeongbu Line, with KTX service) is the main hub for the area; from there, a taxi is the simplest way to reach Ingye-dong, generally a 10–15 minute ride depending on traffic.
 
 If you prefer buses, look for local routes running through Ingye-dong toward the fortress's southern gates (Paldalmun), then walk in from there. Because the café sits on a smaller side street (a "beon-gil" lane), punch the exact address into a Korean map app like Naver Map or Kakao Map rather than Google Maps, which can be unreliable for pinpointing exact entrances in Korea.
 

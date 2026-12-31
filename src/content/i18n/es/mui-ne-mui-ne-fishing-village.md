@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mui-ne-mui-ne-fishing-village
-srcHash: 'c9747bd2010e'
+srcHash: 'dd728d43c31a'
 title: 'Aldea de Pescadores de Mui Ne: Guía de Viaje (4.0★)'
 description: 'La Aldea de Pescadores de Mui Ne es un puerto en pleno funcionamiento donde cientos de barcas cesta azules y redondas se mecen ancladas mientras la pesca del día se descarga, se clasifica y se vende directamente sobre la arena. 4.0★ (3.620 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Aldea de Pescadores de Mui Ne es un puerto en pleno funcionamiento donde cientos de barcas cesta azules y redondas se mecen ancladas mientras la pesca del día se descarga, se clasifica y se vende directamente sobre la arena. Conviene ir al amanecer, entre las 5:30 y las 7:00 aproximadamente, que es cuando regresan los barcos y el mercado está más animado. Caminar por la orilla es gratis; hay que calcular entre 45 y 60 minutos, más si se come en algún puesto de mariscos cercano.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Conviene calcular entre 45 y 60 minutos para recorrer el puerto y ver la descarga, más tiempo si se decide comer marisco recién pescado en algún puesto cercano.
   - q: ¿Qué más se puede ver cerca?
-    a: Las dunas de arena de Mui Ne y el Arroyo de las Hadas (Fairy Stream) están a poca distancia en coche, por lo que es fácil combinarlos en una misma salida matutina.
+    a: Las dunas rojas y el Arroyo de las Hadas (Fairy Stream) están a poca distancia en coche y las dunas blancas quedan a casi 30 km, así que aun así se pueden combinar en una misma salida matutina.
 ---
 
 ## Por qué ir
@@ -39,7 +39,7 @@ El olor es salado e intenso —diésel, sal y pescado, todo a la vez—. No est�
 
 ## Cómo llegar
 
-La aldea se encuentra sobre la calle Huỳnh Thúc Kháng, en Mui Ne, provincia de Binh Thuan, un tramo corto de costa fácil de alcanzar desde la franja principal de resorts de la ciudad.
+La aldea se encuentra sobre la calle Huỳnh Thúc Kháng, en Mui Ne, provincia de Lam Dong (antes Binh Thuan), un tramo corto de costa fácil de alcanzar desde la franja principal de resorts de la ciudad.
 
 La mayoría de los visitantes llega en moto alquilada o en taxi desde su hotel, ya que no hay tren ni parada de autobús directamente en el puerto. Si te alojas sobre Nguyen Dinh Chieu, la calle principal de la playa, el trayecto suele durar entre 10 y 15 minutos.
 
@@ -75,6 +75,6 @@ Como se trata de una parada muy conocida dentro del circuito de Mui Ne, es norma
 
 ## Para combinar cerca
 
-Las dunas de arena de Mui Ne (tanto las rojas como las blancas) y el Arroyo de las Hadas (Fairy Stream) están a poca distancia en coche, lo que convierte a este lugar en un complemento fácil dentro de una salida de medio día.
+Las dunas rojas y el Arroyo de las Hadas (Fairy Stream) están a poca distancia en coche, mientras que las dunas blancas quedan a casi 30 km, así que este lugar encaja bien dentro de un circuito de medio día.
 
 Muchos visitantes combinan la visita al puerto al amanecer con un desayuno en algún café frente a la playa, antes de dirigirse a las dunas mientras la luz todavía es suave. Conviene planificar todo el recorrido como una excursión de mañana completa, en lugar de intentar encajarlo en una sola parada.
