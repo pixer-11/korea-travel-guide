@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pak-kret-katseye-the-wildworld-tour-bangkok
-srcHash: 'a9cb0fa7aa97'
+srcHash: '4fe381535962'
 title: 'KATSEYE The Wildworld Tour en Bangkok: fechas, entradas y recinto (Pak Kret)'
 description: La cita de KATSEYE The Wildworld Tour en Bangkok es el 12 de febrero de 2027 en el Impact Arena de Muang Thong Thani, en Pak Kret (provincia de Nonthaburi), justo al norte de Bangkok.
 quickAnswer: La cita de KATSEYE The Wildworld Tour en Bangkok es el 12 de febrero de 2027 en el Impact Arena de Muang Thong Thani, en Pak Kret (provincia de Nonthaburi), justo al norte de Bangkok. Las entradas se venden a través del distribuidor tailandés autorizado de la gira, y comprarlas en reventa fuera de ese canal implica los riesgos habituales. La mayoría de los fans llega al recinto en la línea Rosa del MRT (Pink Line) o con una aplicación de transporte, y la salida tras el concierto suele ser lenta.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Impact Arena en transporte público?
     a: Tome la línea Rosa del MRT (Pink Line) hasta Muang Thong Thani (PK10) y allí cambie al ramal que lleva a IMPACT Muang Thong Thani (MT01). Esta línea enlaza con la línea Sukhumvit del BTS en Wat Phra Sri Mahathat, con la línea Roja del SRT en Lak Si y con la línea Morada del MRT en Nonthaburi Civic Center. Muchos visitantes prefieren recurrir a Grab o Bolt.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden a través del distribuidor tailandés autorizado de la gira, que también muestra el plano de asientos, las zonas y los horarios del espectáculo. La reventa fuera de ese canal implica los riesgos habituales, y es frecuente que las entradas vayan a nombre del comprador.
+    a: Las entradas se venden a través del distribuidor tailandés autorizado de la gira, que también muestra el plano de asientos, las zonas y los horarios del espectáculo. Cada entrada debe llevar el nombre completo en inglés de un asistente distinto. Ese nombre debe coincidir con el que figura en un documento de identidad válido. No se puede cambiar el nombre ni transferir la titularidad.
   - q: ¿Es complicado salir del Impact Arena después del concierto?
     a: Por lo general, sí. Cuando el público abandona el recinto, la avenida Chaeng Watthana y los puntos de recogida se colapsan, las tarifas de las aplicaciones de transporte suelen dispararse y en el andén de la línea Rosa se forman largas colas. Muchos fans optan por esperar a que se despejen las calles antes de pedir un coche, o bien por alojarse en uno de los hoteles del propio complejo.
   - q: ¿Dónde suelen alojarse los fans que asisten a un concierto en el Impact?
@@ -58,7 +58,7 @@ El público de los conciertos tailandeses tiene sus propios rituales, y sumarse 
 
 Algunas costumbres facilitan la noche:
 
-- **Nombre y documentación.** Los promotores tailandeses suelen emitir las entradas a nombre del comprador. Los fans acostumbran a llevar el pasaporte o el documento de identidad con el que hicieron la compra, ya que el personal puede cotejar ambos en el acceso.
+- **Nombre y documentación.** En cada entrada figura el nombre completo en inglés de un asistente distinto, que debe coincidir con el del documento de identidad presentado en el recinto. No se puede cambiar el nombre ni transferir la titularidad, y si los nombres no coinciden, se puede denegar el acceso sin derecho a reembolso.
 - **Pagos.** En los puestos de productos oficiales, los compradores tailandeses pagan casi siempre escaneando un código QR de PromptPay. Los visitantes suelen pagar con tarjeta, y llevar algunos bahts en efectivo resulta útil en los puestos de comida más pequeños.
 - **Colas de productos oficiales.** La cola de la tienda oficial suele formarse horas antes de la apertura de puertas, y los artículos más populares pueden agotarse. Quien busca algo concreto suele ir allí primero.
 - **Pancartas y lemas.** Las acciones coordinadas de los fans, en las que todo el público levanta una tarjeta en el mismo momento, se organizan a través de las cuentas de los clubes en redes sociales. Cualquier asistente puede participar.

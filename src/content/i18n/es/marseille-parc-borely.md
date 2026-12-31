@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marseille-parc-borely
-srcHash: 'a94bc70a4f4b'
+srcHash: '60c86cb3d20d'
 title: 'Parc Borély: guía de viaje de Marsella (4,5★)'
 description: 'El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. 4,5★ (14.300 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. Merece la pena visitarlo por su château del siglo XVIII, su jardín francés clásico con rosaledas y fuentes, y su lago, donde se pueden alquilar botes de remo. Los fines de semana se llena mucho, así que si quiere tener los caminos para usted solo, lo mejor es ir entre las 7:00 y las 9:00.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas entre semana, entre las 7:00 y las 10:00, son las más tranquilas. Los fines de semana esa ventana de calma es más corta, aproximadamente de 7:00 a 9:00, antes de que aumente la afluencia a partir de las 10:00.
   - q: ¿Cómo llegar al Parc Borély sin coche?
-    a: La línea de tranvía 3 y varias líneas de autobús paran cerca del parque, y la parada Rond-Point du Prado conecta con el metro de Marsella si se viene desde el centro de la ciudad.
+    a: Tome la línea 2 de metro hasta Rond-Point du Prado y luego el autobús 19 u 83 hasta la parada Parc Borély.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Un recorrido tranquilo por el jardín francés, el lago y el jardín botánico lleva unos 90 minutos. Añada más tiempo si alquila un bote o hace una parada en la cafetería junto al lago. Reserve con antelación la visita al jardín botánico y muestre en la entrada el código QR del correo de confirmación.
   - q: ¿Qué más hay cerca?
@@ -22,7 +22,7 @@ faq:
 
 ## Qué es realmente este lugar
 
-El Parc Borély fue en su día una finca privada construida en torno a un château, hoy entregada por completo al uso público. El château data de la década de 1760 y fue encargado por los Borély, una acaudalada familia de comerciantes marselleses que hizo fortuna con el comercio con las Antillas.
+El Parc Borély fue en su día una finca privada construida en torno a un château, hoy entregada por completo al uso público. El château data de la década de 1760 y fue encargado por los Borély, una acaudalada familia de comerciantes marselleses que hizo fortuna gracias al comercio marítimo con Egipto y Oriente.
 
 El parque se fue ampliando a su alrededor a lo largo del siglo siguiente, hasta incorporar un jardín paisajista de estilo inglés, un jardín francés clásico, un jardín botánico y un hipódromo. Esa mezcla de estilos sigue siendo hoy el gran atractivo de la visita: en apenas unos cientos de metros se pasa de la simetría recortada a senderos más libres y arbolados.
 
@@ -44,7 +44,7 @@ Fuera de esos horarios, sobre todo en una tarde soleada de fin de semana, es pro
 
 ## Cómo llegar y moverse por el parque
 
-El parque está en Av. du Parc Borély, 13008 Marsella, cerca de las playas del Prado, en la costa sur de la ciudad. La línea de tranvía 3 y varias líneas de autobús dan servicio a la zona; la parada Rond-Point du Prado conecta con la red de metro para quienes lleguen desde el centro.
+El parque está en Av. du Parc Borély, 13008 Marsella, cerca de las playas del Prado, en la costa sur de la ciudad. Desde el centro, tome la línea 2 de metro hasta Rond-Point du Prado y luego el autobús 19 u 83 hasta la parada Parc Borély.
 
 Una vez dentro, el parque es llano y fácil de recorrer a pie, aunque tiene el tamaño suficiente para que un recorrido por el château, el jardín francés, el lago y el jardín botánico lleve alrededor de una hora y media si se hace sin prisas. Es habitual alquilar bicicletas o llevar la propia, ya que los caminos pavimentados recorren todo el recinto.
 

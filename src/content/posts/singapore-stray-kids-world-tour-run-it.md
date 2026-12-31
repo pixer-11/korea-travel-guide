@@ -66,7 +66,7 @@ It sits inside the Singapore Sports Hub, beside the much larger National Stadium
 
 Tickets for both Singapore nights are sold through Ticketmaster Singapore at ticketmaster.sg. The seating map, the categories and the sales terms all sit on that page. It is also the only safe place to buy: resale offers on social media are a common route to fake or duplicated tickets for K-pop shows in Singapore.
 
-Infants in arms and children under three are not admitted. Fans usually keep the e-ticket in the Ticketmaster app and make sure the account name matches their ID. Arena staff can ask for both at the gate.
+Infants in arms and children under three are not admitted. Tickets are mobile and open in the phone's web browser at ticketmaster.sg. Screenshots and photos of tickets are not accepted. Arena staff can ask for both at the gate.
 
 ## Getting to the Sports Hub
 

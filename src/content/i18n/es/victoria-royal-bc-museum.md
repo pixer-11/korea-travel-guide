@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-royal-bc-museum
-srcHash: '242bb063dabd'
+srcHash: '3a99f5f36cff'
 title: 'Royal BC Museum: guía de viaje de Victoria (4.5★)'
 description: En la calle Belleville (Belleville Street), junto al Inner Harbour de Victoria, se alza el Royal BC Museum, vecino de los edificios del Parlamento de la Columbia Británica y a pocos pasos del Fairmont Empress. Con una valoración de 4.5★ en 11,483 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Royal BC Museum se encuentra en la calle Belleville (Belleville Street), a orillas del Inner Harbour de Victoria. Tiene al lado los edificios del Parlamento de la Columbia Británica (BC Parliament Buildings) y queda a un corto paseo del Fairmont Empress. Tanto entre semana como en fin de semana, la franja más tranquila es de 10am a 11am. Los fines de semana conviene no llegar entre las 12pm y las 4pm, porque es cuando más gente hay en las salas y en el vestíbulo del IMAX.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo llego al Royal BC Museum desde el ferri?
     a: Tanto el Victoria Clipper como el ferri Coho atracan en la calle Belleville, muy cerca del museo. Si llega con BC Ferries a la terminal de Swartz Bay, tome un autobús de BC Transit hasta el centro y desde allí camine hacia el sur, dejando atrás el Fairmont Empress.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de la semana de 10am a 5pm. Como el horario varía a lo largo del año y en días festivos, consulte la web oficial antes de ir.
+    a: Abre todos los días de 10am a 5pm, excepto el 25 de diciembre y el 1 de enero. Como el horario varía a lo largo del año y en días festivos, consulte la web oficial antes de ir.
   - q: ¿Qué hay cerca del Royal BC Museum?
     a: Dentro del recinto del museo se encuentran los tótems de Thunderbird Park, la Helmcken House y el carillón del Centenario de los Países Bajos (Netherlands Centennial Carillon). Justo al lado están los edificios del Parlamento de la Columbia Británica, el Fairmont Empress queda enfrente y Beacon Hill Park está a unos diez minutos hacia el sur.
 ---

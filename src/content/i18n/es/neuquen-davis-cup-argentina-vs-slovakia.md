@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: neuquen-davis-cup-argentina-vs-slovakia
-srcHash: '275692bcdbf1'
+srcHash: '8f30f5f95338'
 title: 'Copa Davis: Argentina vs. Eslovaquia: fechas, entradas y sede (Neuquén)'
 description: En el Estadio Ruca Che de Neuquén (Argentina) se disputa la primera ronda de los Qualifiers de la Copa Davis entre Argentina y Eslovaquia. Las fechas oficiales de la serie son del 5 al 7 de febrero de 2027, y los partidos entre ambos equipos están programados para el 5 y el 6 de febrero, sobre polvo de ladrillo bajo techo.
-quickAnswer: En el Estadio Ruca Che de Neuquén (Argentina) se disputa la primera ronda de los Qualifiers de la Copa Davis entre Argentina y Eslovaquia. Las fechas oficiales de la serie son del 5 al 7 de febrero de 2027, y los partidos entre ambos equipos están programados para el 5 y el 6 de febrero, sobre polvo de ladrillo bajo techo. La Federación Internacional de Tenis organiza la competición y publica los calendarios y resultados de cada serie en su web oficial, daviscup.com.
+quickAnswer: En el Estadio Ruca Che de Neuquén (Argentina) se disputa la primera ronda de los Qualifiers de la Copa Davis entre Argentina y Eslovaquia. Las fechas oficiales de la serie son del 5 al 7 de febrero de 2027, y los partidos entre ambos equipos están programados para el 5 y el 6 de febrero, sobre polvo de ladrillo bajo techo. World Tennis, el nuevo nombre de la Federación Internacional de Tenis, organiza la competición y publica los calendarios y resultados de cada serie en su web oficial, daviscup.com.
 faq:
   - q: ¿Cuáles son las fechas de la serie de Copa Davis entre Argentina y Eslovaquia en Neuquén?
     a: Las fechas oficiales de la serie son del 5 al 7 de febrero de 2027. Los partidos entre Argentina y Eslovaquia están programados para el 5 y el 6 de febrero de 2027.
   - q: ¿Dónde se juega la serie?
     a: La sede es el Estadio Ruca Che, el principal recinto cubierto de Neuquén, en cuyo interior se instala una cancha de polvo de ladrillo para la ocasión.
   - q: ¿Dónde se encuentran el calendario oficial y las entradas?
-    a: La Federación Internacional de Tenis gestiona daviscup.com, donde se publican los calendarios de cada serie, las convocatorias de los equipos y los resultados. La venta de entradas para las series que Argentina juega como local suele estar a cargo de la Asociación Argentina de Tenis, y los precios oficiales figuran en la página de venta de entradas.
+    a: World Tennis gestiona daviscup.com, donde se publican los calendarios de cada serie, las convocatorias de los equipos y los resultados. La venta de entradas para las series que Argentina juega como local suele estar a cargo de la Asociación Argentina de Tenis, y los precios oficiales figuran en la página de venta de entradas.
   - q: ¿Cómo se llega a Neuquén?
     a: La mayoría de los visitantes llega en avión al Aeropuerto Internacional Presidente Perón (NQN), a unas dos horas de vuelo desde Buenos Aires. También hay autobuses de larga distancia que unen la ciudad con Buenos Aires, Bariloche y Mendoza.
   - q: ¿Qué se puede hacer en los alrededores?
@@ -31,11 +31,11 @@ El calendario es breve, así que aquí lo reunimos todo:
 - **Fechas oficiales de la serie:** del 5 al 7 de febrero de 2027
 - **Partidos Argentina–Eslovaquia:** 5 y 6 de febrero de 2027
 - **Superficie:** polvo de ladrillo bajo techo
-- **Organizador:** Federación Internacional de Tenis (ITF)
+- **Organizador:** World Tennis (hasta junio de 2026, Federación Internacional de Tenis, ITF)
 
 Las series de los Qualifiers se disputan al mejor de cinco partidos repartidos en dos jornadas. Lo habitual es que el primer día se jueguen dos individuales. En el segundo llegan el dobles y, a continuación, los individuales cruzados; avanza la primera nación que sume tres victorias.
 
-Este formato importa al espectador. Una serie puede quedar decidida antes del último partido y, cuando eso ocurre, los encuentros restantes a veces se acortan o se suprimen. La ITF gestiona daviscup.com, donde se publican las convocatorias de los equipos, el orden de juego y los resultados de todas las series.
+Este formato importa al espectador. Una serie puede quedar decidida antes del último partido y, cuando eso ocurre, los encuentros restantes a veces se acortan o se suprimen. World Tennis gestiona daviscup.com, donde se publican las convocatorias de los equipos, el orden de juego y los resultados de todas las series.
 
 ## El Estadio Ruca Che por dentro
 

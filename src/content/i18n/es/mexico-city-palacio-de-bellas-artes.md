@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-palacio-de-bellas-artes
-srcHash: '23cd8a5c1cc7'
+srcHash: 'da725b8ae73a'
 title: 'Palacio de Bellas Artes: guía de viaje de Ciudad de México (4.8★)'
 description: En el extremo oriente de la Alameda Central, en pleno Centro Histórico de Ciudad de México, se alza el Palacio de Bellas Artes. Con 4.8★ (197,929 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
 quickAnswer: En el extremo oriente de la Alameda Central, en pleno Centro Histórico de Ciudad de México, se alza el Palacio de Bellas Artes. Sus muros guardan murales de Diego Rivera, Orozco y Siqueiros, y la estación Bellas Artes del Metro (Líneas 2 y 8) queda a pocos pasos. El museo y los murales se pueden visitar de martes a domingo de 10:00 a 18:00. El museo cierra los lunes. Conviene ir de martes a viernes de 11:00 a 13:00 o el domingo de 10:00 a 11:00. Es mejor evitar las tardes del fin de semana, de 13:00 a 18:00.
@@ -33,7 +33,7 @@ Los murales ocupan los pisos superiores, abiertos en torno al atrio central. Res
 - **David Alfaro Siqueiros**: las figuras musculosas de su tríptico *Nueva democracia* parecen salirse del muro hacia el espectador.
 - **Rufino Tamayo**: dos paneles más serenos, *Nacimiento de nuestra nacionalidad* y *México de hoy*.
 
-En la sala principal cuelga un telón de cristal fabricado por Tiffany & Co. con los volcanes Popocatépetl e Iztaccíhuatl, que solo puede verse en determinadas visitas guiadas o asistiendo a una función.
+En la sala principal cuelga un telón de mosaico de vidrio fabricado por Tiffany Studios con los volcanes Popocatépetl e Iztaccíhuatl, que solo puede verse en determinadas visitas guiadas o asistiendo a una función.
 
 ## Cómo esquivar las multitudes en Bellas Artes
 

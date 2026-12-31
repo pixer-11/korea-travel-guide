@@ -10,7 +10,7 @@ eventEndDate: '2027-02-07'
 eventVerifiedOn: '2026-12-23'
 eventRecurring: true
 eventOrganizer:
-  name: International Tennis Federation
+  name: World Tennis
   url: https://www.daviscup.com
 eventFactsAsked: true
 heroImage:
@@ -25,12 +25,12 @@ gallery: []
 tags:
   - cairo
   - event
-quickAnswer: 'Davis Cup World Group II: Egypt vs Iran is a two-day Round 1 tie in Cairo within the February 5–7, 2027 window, with Egypt at home. The International Tennis Federation publishes the venue, order of play and ticket information on daviscup.com.'
+quickAnswer: 'Davis Cup World Group II: Egypt vs Iran is a two-day Round 1 tie in Cairo within the February 5–7, 2027 window, with Egypt at home. World Tennis, the new name of the International Tennis Federation, publishes the venue, order of play and ticket information on daviscup.com.'
 faq:
   - q: What are the dates of Egypt vs Iran in the Davis Cup?
     a: The tie takes place over two days in Cairo within the February 5–7, 2027 competition window. It is a World Group II Round 1 tie with Egypt as the host nation.
   - q: Where is the venue and where are tickets sold?
-    a: The International Tennis Federation lists the Cairo venue, the order of play and ticket links on daviscup.com. Prices appear on the ticketing page linked from there.
+    a: World Tennis lists the Cairo venue, the order of play and ticket links on daviscup.com. Prices appear on the ticketing page linked from there.
   - q: How does a Davis Cup tie work?
     a: A tie is a series of singles and doubles matches called rubbers, usually four singles and one doubles at this level. The first nation to win three rubbers wins the tie.
   - q: What is the weather like in Cairo in February?
@@ -44,7 +44,7 @@ updatedDate: '2026-12-31'
 
 ## Two nations, one court
 
-This is national-team tennis, so it plays differently from a tour event. Egypt hosts Iran in Round 1 of Davis Cup World Group II, the competition the International Tennis Federation bills as the World Cup of Tennis. Players wear national colours, a captain sits courtside, and each match counts toward one team result.
+This is national-team tennis, so it plays differently from a tour event. Egypt hosts Iran in Round 1 of Davis Cup World Group II, the competition its organiser bills as the World Cup of Tennis. Players wear national colours, a captain sits courtside, and each match counts toward one team result.
 
 A tie is a series of matches called rubbers, with singles and doubles. At World Group level the format usually runs to four singles and one doubles. The first nation to win three rubbers takes the tie. Results from this round decide each team's route through the rest of the Davis Cup season.
 
@@ -52,11 +52,11 @@ A tie is a series of matches called rubbers, with singles and doubles. At World 
 
 The Cairo tie takes place over two days within the February 5–7, 2027 competition window. February 5 falls on a Friday, so the window opens on Egypt's Friday–Saturday weekend, and Sunday the 7th is a working day locally.
 
-The ITF runs the competition and lists the venue, the daily order of play and ticket links on daviscup.com. Price details sit on the ticketing page linked from that site. The nominated players for each team appear on the tie page there too.
+World Tennis runs the competition and lists the venue, the daily order of play and ticket links on daviscup.com. Price details sit on the ticketing page linked from that site. The nominated players for each team appear on the tie page there too.
 
 For an overseas visitor, the useful facts are:
 
-- **Organiser:** International Tennis Federation
+- **Organiser:** World Tennis (the International Tennis Federation, ITF, until June 2026)
 - **Official site:** daviscup.com
 - **Stage:** World Group II, Round 1
 - **Home side:** Egypt

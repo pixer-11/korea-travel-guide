@@ -11,8 +11,8 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: Ruca Che Stadium
 eventOrganizer:
-  name: International Tennis Federation
-  url: https://www.itftennis.com
+  name: World Tennis
+  url: https://www.daviscup.com
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/2/28/Davis_Cup_Praha_%C4%8CRo_2012-11-28_cropped_1.jpg
@@ -26,21 +26,21 @@ gallery: []
 tags:
   - neuquén
   - event
-quickAnswer: 'Davis Cup: Argentina vs. Slovakia is a Davis Cup Qualifiers first-round tie at Estadio Ruca Che in Neuquén, Argentina, with official dates of February 5–7, 2027 and the Argentina–Slovakia matches set for February 5 and 6 on indoor clay. The International Tennis Federation runs the competition, and its official site, daviscup.com, carries tie schedules and results.'
+quickAnswer: 'Davis Cup: Argentina vs. Slovakia is a Davis Cup Qualifiers first-round tie at Estadio Ruca Che in Neuquén, Argentina, with official dates of February 5–7, 2027 and the Argentina–Slovakia matches set for February 5 and 6 on indoor clay. World Tennis, the new name of the International Tennis Federation, runs the competition, and its official site, daviscup.com, carries tie schedules and results.'
 faq:
   - q: 'What are the dates of Davis Cup: Argentina vs. Slovakia in Neuquén?'
     a: The official tie window is February 5–7, 2027. The Argentina–Slovakia matches themselves are set for February 5 and 6, 2027.
   - q: Where is the tie played?
     a: The venue is Estadio Ruca Che, Neuquén's main indoor arena, with a clay court laid inside for the tie.
   - q: Where are the official schedule and tickets?
-    a: The International Tennis Federation runs daviscup.com, which carries tie schedules, team nominations and results. Ticketing for Argentina's home ties is typically handled through the Asociación Argentina de Tenis, and official prices are listed on the ticketing page.
+    a: World Tennis runs daviscup.com, which carries tie schedules, team nominations and results. Ticketing for Argentina's home ties is typically handled through the Asociación Argentina de Tenis, and official prices are listed on the ticketing page.
   - q: How do I get to Neuquén?
     a: Most visitors fly into Presidente Perón International Airport (NQN), roughly two hours from Buenos Aires by air. Long-distance buses also connect the city with Buenos Aires, Bariloche and Mendoza.
   - q: What is there to do nearby?
     a: The Paseo Costero along the Limay River and the Isla 132 park are close to town. Villa El Chocón's dinosaur museum is about an hour away, and wineries line San Patricio del Chañar to the north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Clay under a roof in Patagonia
@@ -56,11 +56,11 @@ The schedule is short, so here it is in one place:
 - **Official tie window:** February 5–7, 2027
 - **Argentina–Slovakia matches:** February 5–6, 2027
 - **Surface:** indoor clay
-- **Organiser:** International Tennis Federation (ITF)
+- **Organiser:** World Tennis (the International Tennis Federation, ITF, until June 2026)
 
 Qualifier ties use a best-of-five-matches format across two days. The usual pattern puts two singles rubbers on the first day. The second day brings the doubles and then the reverse singles, and the first nation to three wins advances.
 
-That format matters to spectators. A tie can be settled before the final rubber, and when that happens the remaining matches are sometimes shortened or dropped. The ITF runs daviscup.com, where team nominations, order of play and results appear for every tie.
+That format matters to spectators. A tie can be settled before the final rubber, and when that happens the remaining matches are sometimes shortened or dropped. World Tennis runs daviscup.com, where team nominations, order of play and results appear for every tie.
 
 ## Inside Estadio Ruca Che
 

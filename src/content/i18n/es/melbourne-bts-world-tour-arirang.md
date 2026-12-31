@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-bts-world-tour-arirang
-srcHash: '4e9eab608415'
+srcHash: 'b7ac684565a7'
 title: 'BTS World Tour Arirang en Melbourne: fechas, entradas y estadio'
 description: Los días 10, 12 y 13 de febrero de 2027, la gira BTS World Tour Arirang llega al Marvel Stadium, en el barrio de Docklands (Melbourne). Las entradas se venden a través de los canales oficiales del organizador.
 quickAnswer: Los días 10, 12 y 13 de febrero de 2027, la gira BTS World Tour Arirang llega al Marvel Stadium, en el barrio de Docklands (Melbourne). Las entradas se venden a través de los canales oficiales del organizador. Se llega al estadio dando un breve paseo desde la estación Southern Cross, y además queda dentro de la zona de tranvía gratuito de la ciudad (Free Tram Zone). La siguiente parada de la gira tras Melbourne es Sídney.
@@ -68,7 +68,7 @@ Los cánticos forman parte del espectáculo. Durante determinadas canciones, los
 Algunos consejos prácticos resultan útiles:
 
 - **Pago:** en los recintos de Melbourne y para recargar el transporte público lo habitual es pagar con tarjeta o con el móvil
-- **Myki:** fuera de la Free Tram Zone, para tomar trenes y tranvías se necesita una tarjeta myki o la versión móvil de myki
+- **Tarifas:** fuera de la Free Tram Zone, en trenes y tranvías se puede pagar con una tarjeta myki, la versión móvil de myki o una tarjeta Visa o Mastercard sin contacto
 - **Bolsos:** no se permite introducir nada que supere el tamaño A3
 - **Reingreso:** la entrada se escanea al salir y de nuevo al volver a entrar por la puerta indicada en ella
 - **Merchandising:** las colas para el material oficial suelen ser más largas los días de concierto, así que muchos fans compran en un día sin espectáculo si se instala un puesto de preventa

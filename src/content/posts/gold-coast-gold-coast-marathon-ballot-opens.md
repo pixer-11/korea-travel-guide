@@ -81,7 +81,7 @@ July is winter in south-east Queensland. Mornings are cool and dry and days are 
 
 ## A whole weekend of distances
 
-The marathon is the headline race, but it is one event among several. The weekend usually includes a half marathon, a 10km, a short fun-run distance and junior dashes for children. The half marathon is on Saturday, July 3, 2027 and the full marathon is on Sunday, July 4, 2027.
+The marathon is the headline race, but it is one event among several. The weekend usually includes a half marathon, a 10km, a short fun-run distance and junior dashes for children. The 10km, the 5km, the 2km Junior Dash and the Wheelchair Marathon are outside the ballot, and entries for them open on February 2, 2027 at noon Queensland time. The half marathon is on Saturday, July 3, 2027 and the full marathon is on Sunday, July 4, 2027.
 
 The exact distances, start times and age rules for 2027 are on goldcoastmarathon.com.au. Families often split the weekend so that the children run on one day and a parent races on the other.
 

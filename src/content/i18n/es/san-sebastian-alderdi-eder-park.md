@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-alderdi-eder-park
-srcHash: 'eab3cd96befd'
+srcHash: 'f6daa10c7ac8'
 title: 'Parque de Alderdi Eder: Guía de Viaje de San Sebastián (4,6★)'
 description: 'El parque de Alderdi Eder está junto al casco antiguo de San Sebastián, justo donde la playa de la Concha se encuentra con el Ayuntamiento (antiguo edificio del casino). 4,6★ (17.781 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El parque de Alderdi Eder se encuentra junto al casco antiguo de San Sebastián, justo donde la playa de la Concha se une con el Ayuntamiento (antiguo edificio del casino). Está abierto las 24 horas, la entrada es gratuita y lo mejor es visitarlo temprano: los momentos de mayor tranquilidad son entre las 7 y las 8 de la mañana entre semana, y entre las 7 y las 9 los fines de semana, antes de que llegue la afluencia de gente que se prolonga de 11 de la mañana a 11 de la noche los fines de semana. Calcula entre 20 y 30 minutos de camino hacia o desde La Concha.'
@@ -20,7 +20,7 @@ faq:
 
 ## Qué vas a encontrar
 
-Alderdi Eder es la cuña verde situada entre el edificio del Ayuntamiento (el antiguo casino de San Sebastián, hoy sede municipal) y la curva de la playa de la Concha. Palmeras y tamarindos bordean los caminos de grava, mientras que los parterres de flores, recortados en patrones geométricos, cambian según la estación. Cerca del borde marítimo hay un pequeño carrusel que lleva generaciones instalado ahí.
+Alderdi Eder es la cuña verde situada entre el edificio del Ayuntamiento (el antiguo casino de San Sebastián, hoy sede municipal) y la curva de la playa de la Concha. Palmeras y tamariscos bordean los caminos de grava, mientras que los parterres de flores, recortados en patrones geométricos, cambian según la estación. Cerca del borde marítimo hay un pequeño carrusel que lleva generaciones instalado ahí.
 
 Todo el parque ocupa apenas unos pocos miles de metros cuadrados, por lo que funciona más como un umbral elegante que como un destino en sí mismo.
 
@@ -38,7 +38,7 @@ Al tratarse esencialmente de un corredor entre el casco antiguo, el Ayuntamiento
 
 Este es uno de los espacios verdes más visitados de San Sebastián y los fines de semana hay mucho tránsito peatonal, sobre todo cuando el gentío de la playa se desborda hacia el parque. Si quieres disfrutar de los jardines y las palmeras sin las aglomeraciones, llega a primera hora de la mañana, antes de que se forme el gentío. La luz temprana también favorece las fotos de la fachada del Ayuntamiento sin gente cruzando el encuadre.
 
-Al mediodía, en pleno verano, la sombra escasea; los tamarindos ofrecen algo de cobijo, pero los prados abiertos no. Al final de la tarde y entrando la noche es cuando el carrusel atrae a las familias, así que hay que esperar más ruido y un paso más lento por el camino junto al mar.
+Al mediodía, en pleno verano, la sombra escasea. Los tamariscos ofrecen algo de cobijo, pero los prados abiertos no. Al final de la tarde y entrando la noche es cuando el carrusel atrae a las familias, así que hay que esperar más ruido y un paso más lento por el camino junto al mar.
 
 ## Cómo aprovechar al máximo una visita corta
 

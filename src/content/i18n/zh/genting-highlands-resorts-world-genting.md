@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: genting-highlands-resorts-world-genting
-srcHash: 'a509a5666281'
+srcHash: '309cb8711180'
 title: 云顶世界(Resorts World Genting)：云顶高原(Genting Highlands)旅行指南（4.5★）
 description: 云顶世界（Resorts World Genting）是马来西亚坐落在云顶高原（Genting Highlands）山顶的云端赌场与主题乐园度假区，从靠近Gohtong Jaya的Gohtong Sentral搭乘云顶缆车（Genting SkyWay），15分钟即可到达。
 quickAnswer: 云顶世界（Resorts World Genting）是马来西亚坐落在云顶高原（Genting Highlands）山顶的云端赌场与主题乐园度假区，从靠近Gohtong Jaya的Gohtong Sentral搭乘云顶缆车（Genting SkyWay），15分钟即可到达。建议安排一整天或在山上住一晚，一早就乘缆车上山，记得穿暖一些。室外主题乐园云顶天城世界（Genting SkyWorlds）每周二闭园，马来西亚公共假期和学校假期除外。
@@ -13,7 +13,7 @@ faq:
   - q: 什么时候去人最少？
     a: 平日上午人流最少。云顶天城世界（Genting SkyWorlds）通常从上午10点开放至下午6点，每周二闭园，马来西亚公共假期和学校假期除外。周末、马来西亚学校假期以及公共假期期间，缆车和主题乐园都会出现最长的排队人潮。
   - q: 赌场有服装要求吗？
-    a: 有，需着商务休闲装（smart-casual），短裤、拖鞋和无袖上衣通常不被允许入场；此外还有最低年龄限制，请务必携带身份证件。
+    a: 有，需着商务休闲装（smart-casual），穿短裤、拖鞋或无袖上衣通常不能入场。此外，须年满21岁才能入场，请务必携带身份证件。马来西亚籍穆斯林不得入场。
   - q: 考虑到山上的海拔，应该带什么行李？
     a: 建议携带一件薄外套或毛衣——云顶高原海拔约1,800米，即便在热带的马来西亚，这里也明显比吉隆坡更凉爽、更多雾气。
 ---
@@ -32,7 +32,7 @@ faq:
 
 ## 游玩看点
 
-山顶的度假区大致分为三大区域：赌场与酒店核心区、Skytropolis室内主题乐园（Skytropolis Indoor Theme Park），以及设有游乐设施与观景点的室外主题乐园云顶天城世界（Genting SkyWorlds）。云顶天城世界通常从上午10点开放至下午6点，每周二闭园，马来西亚公共假期和学校假期除外。赌场全天24小时营业，要求穿着商务休闲装（smart-casual），并设有最低年龄限制，请务必携带身份证件。
+山顶的度假区大致分为三大区域：赌场与酒店核心区、Skytropolis室内主题乐园（Skytropolis Indoor Theme Park），以及设有游乐设施与观景点的室外主题乐园云顶天城世界（Genting SkyWorlds）。云顶天城世界通常从上午10点开放至下午6点，每周二闭园，马来西亚公共假期和学校假期除外。赌场全天24小时营业，要求穿着商务休闲装（smart-casual），且须年满21岁才能入场，请务必携带身份证件。
 
 除了赌场之外，在天气转凉或下雨的日子里，家庭游客往往更倾向于选择室内游乐设施，因为山顶天气变化很快，随时可能起雾或转雨。美食广场及各类商场式餐饮遍布数座相连的建筑之中，因此请预留足够时间在各区域之间步行往返。
 

@@ -70,7 +70,7 @@ updatedDate: '2026-12-31'
 ---
 ## Why go
 
-You come here for scale, not subtlety. A retired Sea Harrier fighter jet stands nose-up on a plinth by the entrance, and behind it a lawn is scattered with decommissioned helicopters, missiles and radar units you can walk right up to.
+You come here for scale, not subtlety. A huge Super Constellation aircraft greets you inside the main gate, and the lawn around it is scattered with decommissioned helicopters, fighter jets, missiles and radar units you can walk right up to.
 
 This is the only museum in Asia dedicated purely to naval aviation, and the setting does half the work, palm trees, sea-salt air, and the runway of Dabolim airport visible not far off.
 

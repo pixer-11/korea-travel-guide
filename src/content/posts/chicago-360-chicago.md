@@ -1,8 +1,6 @@
 ---
 title: '360 CHICAGO: Travel Guide'
-description: >-
-  360 CHICAGO sits on the 94th floor of the John Hancock building at 875 N
-  Michigan Ave, open daily 9am–11pm.
+description: 360 CHICAGO sits on the 94th floor of the John Hancock building at 875 N Michigan Ave, open daily 9am–11pm with last entry at 10pm.
 country: United States
 region: Chicago
 category: hidden-gem
@@ -64,12 +62,7 @@ place:
 tags:
   - chicago
   - hidden gem
-quickAnswer: >-
-  360 CHICAGO sits on the 94th floor of the John Hancock building at 875 N
-  Michigan Ave, open daily 9am–11pm. It's genuinely popular, not a secret, so go
-  right at 9am on a weekend (quietest window 9–11am) or really any weekday hour,
-  and budget about an hour, more if you queue for TILT, the glass platform that
-  leans out over Michigan Avenue.
+quickAnswer: 360 CHICAGO sits on the 94th floor of the John Hancock building at 875 N Michigan Ave, open daily 9am–11pm with last entry at 10pm. It's genuinely popular, not a secret, so go right at 9am on a weekend (quietest window 9–11am) or really any weekday hour, and budget about an hour, more if you queue for TILT, the glass platform that leans out over Michigan Avenue.
 faq:
   - q: How do I get to 360 CHICAGO?
     a: It's inside the John Hancock Center at 875 N Michigan Ave. The nearest CTA stop is Chicago Avenue on the Red Line, about a 10-minute walk east, or Chicago Avenue on the Brown/Purple Line a bit further west. It's also an easy walk up Michigan Avenue from downtown.

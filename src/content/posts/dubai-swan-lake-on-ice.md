@@ -34,7 +34,7 @@ faq:
   - q: What is the nearest Metro station to Dubai Opera?
     a: Burj Khalifa/Dubai Mall on the Red Line. A covered link bridge leads into The Dubai Mall, then it is a walk along Burj Lake to the Opera. Most people allow 15–20 minutes from the platform.
   - q: Is there a dress code?
-    a: Audiences usually dress smart-casual or slightly smarter. Black tie is uncommon, and people generally keep shoulders and knees covered in line with local norms.
+    a: Yes. Dubai Opera does not permit very casual clothing such as shorts, flip-flops, beachwear and sportswear. Audiences usually dress smart-casual or slightly smarter. Black tie is uncommon, and people generally keep shoulders and knees covered in line with local norms.
   - q: What is there to do nearby before or after the show?
     a: The Dubai Fountain plays on Burj Lake right outside, and Burj Khalifa is across the water. Souk Al Bahar and The Dubai Mall's restaurants are a short walk away.
 aiGenerated: true
@@ -80,7 +80,7 @@ Metro users need a Nol card, sold from the machines and counters in every statio
 
 ## Curtain-up manners at Dubai Opera
 
-A night at Dubai Opera has its own small rituals. Most audiences dress smart-casual or a notch above. Expect jackets, dresses and some national dress, though black tie is rare. Since Dubai is a conservative city, people usually keep shoulders and knees covered in public spaces.
+A night at Dubai Opera has its own small rituals. Dubai Opera does not permit shorts, flip-flops, beachwear or sportswear, and most audiences dress smart-casual or a notch above. Expect jackets, dresses and some national dress, though black tie is rare. Since Dubai is a conservative city, people usually keep shoulders and knees covered in public spaces.
 
 The auditorium doors open 30 minutes before the performance. Latecomers can enter only during the interval, if there is one. That is why regulars tend to be in the foyer well before the overture. Photography and filming during the show are generally not allowed. Phones go dark once the house lights drop.
 

@@ -37,6 +37,7 @@ faq:
     a: Daytime temperatures are usually around 5–10°C (41–50°F), and nights are near freezing. Spectators typically dress in layers for the walk outside and the warm hall.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two days of rhythmic gymnastics in Digomi
@@ -73,4 +74,4 @@ Rhythmic crowds are knowledgeable and quiet at the start of a routine. Gymnasts 
 - **Payment:** cards are accepted widely across Tbilisi, and the Georgian lari is the currency for any cash purchases.
 - **Language:** "gamarjoba" (hello) and "madloba" (thank you) go a long way with venue staff.
 
-The organiser publishes the session order, start times and ticket information. Group finals usually draw the biggest crowd and the loudest reactions in rhythmic competitions. For a single session, that is what most visitors choose.
+The organiser publishes the session order, start times and ticket information. Group routines are on both days, February 20 and 21, and there is no separate group final. The apparatus awards come from the all-around results.

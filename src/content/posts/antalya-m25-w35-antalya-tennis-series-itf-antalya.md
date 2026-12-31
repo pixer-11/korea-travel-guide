@@ -10,8 +10,8 @@ eventEndDate: '2027-01-17'
 eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventOrganizer:
-  name: International Tennis Federation (ITF)
-  url: https://www.itftennis.com
+  name: World Tennis
+  url: https://www.world.tennis
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/View_of_Konyaalt%C4%B1_Beach_and_Beyda%C4%9Flar%C4%B1_Mountains%2C_Antalya.jpg/3840px-View_of_Konyaalt%C4%B1_Beach_and_Beyda%C4%9Flar%C4%B1_Mountains%2C_Antalya.jpg'
@@ -59,7 +59,7 @@ The letters and numbers tell you how the week is built:
 - **Points**: wins earn ATP and WTA ranking points, so the matches count
 - **Format**: singles and doubles, with singles qualifying from January 10 and the singles main draws from January 12
 
-The organiser is the International Tennis Federation (ITF). Its tournament pages on itftennis.com carry the entry lists, draws, daily order of play and results for each Antalya week.
+The organiser is World Tennis, known until June 2026 as the International Tennis Federation (ITF). Its tournament pages on itftennis.com carry the entry lists, draws, daily order of play and results for each Antalya week.
 
 ## Where the courts are
 

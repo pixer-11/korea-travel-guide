@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-shitenno-ji
-srcHash: 'e682b92548ce'
+srcHash: '45b699bb0a53'
 title: 'Shitennō-ji: Guía de viaje de Osaka (4,4★)'
 description: 'Shitennō-ji, en el distrito de Tennoji, es uno de los templos más antiguos administrados oficialmente en Japón: fue fundado en 593 por el príncipe Shōtoku y conserva una pagoda de cinco pisos reconstruida a la que aún se puede subir. 4,4★ (13.302 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Shitennō-ji, en el distrito de Tennoji, es uno de los templos más antiguos administrados oficialmente en Japón: fue fundado en 593 por el príncipe Shōtoku y conserva una pagoda de cinco pisos reconstruida a la que aún se puede subir. Los salones, el recinto central y el jardín suelen abrir todos los días de 8:30 a 16:30 de abril a septiembre y de 8:30 a 16:00 de octubre a marzo. El templo recibe muchas visitas y el momento más tranquilo es entre semana, de 9:00 a 10:00, mientras que los fines de semana se llena de 10:00 a 15:00. Conviene reservar entre 45 y 60 minutos para el recinto central y el estanque de las Tortugas, situado frente al salón Rokujido.'
@@ -20,7 +20,7 @@ faq:
 
 ## Qué hay realmente aquí
 
-Shitennō-ji ostenta el título de templo budista más antiguo construido por el Estado en Japón, fundado en 593 bajo el mandato del príncipe Shōtoku. Los incendios, las guerras y los rayos han destruido en repetidas ocasiones las edificaciones originales; lo que se ve hoy es una reconstrucción de hormigón de la década de 1960, inspirada en la disposición del período Asuka.
+Shitennō-ji ostenta el título de templo budista más antiguo construido por el Estado en Japón, fundado en 593 bajo el mandato del príncipe Shōtoku. Los incendios, las guerras y los rayos han destruido en repetidas ocasiones las edificaciones originales. Lo que se ve hoy es una reconstrucción de posguerra inspirada en la disposición del período Asuka. La pagoda y los edificios centrales se reconstruyeron en hormigón armado en 1959 y el resto se terminó hacia 1963.
 
 La pagoda de cinco pisos, el salón principal (Kondō) y el salón de conferencias se alinean en un eje norte-sur dentro de un patio amurallado, según un diseño conocido como garan de estilo Shitennō-ji, uno de los trazados de templo más antiguos del país.
 

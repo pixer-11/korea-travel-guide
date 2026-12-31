@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-merida-open-wta-500
-srcHash: '41b96963797e'
+srcHash: 'e95db36a5166'
 title: 'Abierto de Mérida (WTA 500): fechas, entradas y sede (Mérida)'
 description: Las fechas del Abierto de Mérida (WTA 500) son del 22 al 28 de febrero de 2027. Esta quinta edición del torneo femenino se juega en el Yucatán Country Club, en el extremo norte de Mérida (México).
 quickAnswer: Las fechas del Abierto de Mérida (WTA 500) son del 22 al 28 de febrero de 2027. La sede de esta quinta edición del torneo femenino es el Yucatán Country Club, en el extremo norte de Mérida (México). Los enlaces para comprar entradas y el orden de juego diario se difunden por los canales oficiales del torneo y por el calendario de la WTA. La mayoría de los visitantes se aloja en el centro histórico de Mérida o en el Paseo de Montejo y llega al club en taxi o con una aplicación de transporte.
@@ -48,7 +48,7 @@ Desde el centro, el trayecto dura alrededor de media hora en cada sentido, y alg
 
 ## Entradas, sesiones y orden de juego
 
-La WTA, organismo que avala el torneo, incluye el Abierto de Mérida en su calendario de wtatennis.com. Los enlaces para comprar entradas se difunden por los canales oficiales del torneo. La plataforma de venta muestra los precios vigentes para cada sesión y cada zona de asientos.
+La WTA, organismo que avala el torneo, incluye el Abierto de Mérida en su calendario de wtatennis.com. Los enlaces para comprar entradas se difunden por los canales oficiales del torneo. La plataforma de venta muestra los precios vigentes para cada sesión y cada zona de asientos. Todos los visitantes necesitan entrada y no se admite a menores de tres años. No se permite volver a entrar ni introducir palos para selfis, mochilas voluminosas, botellas de PET, metal o vidrio, ni comida o bebida de fuera.
 
 El orden de juego diario sigue la práctica habitual de la WTA. Se publica la víspera, una vez terminados los partidos de esa jornada. Solo el primer partido de cada pista tiene hora fija de inicio. Los demás figuran como «a continuación», de modo que su comienzo depende de cuánto duren los anteriores.
 
@@ -75,9 +75,9 @@ Los espectadores habituales llegan preparados con:
 - Sombrero de ala y protector solar para las sesiones diurnas
 - Ropa ligera y transpirable, ya que la humedad aumenta a medida que avanza la tarde
 - Gafas de sol, porque las pistas duras reflejan mucho la luz
-- Una botella de agua rellenable, si el recinto las permite
+- Un medio de pago para comprar bebidas dentro, ya que no se permite introducir botellas ni bebidas de fuera
 
-Los partidos del final de la tarde suelen ser más llevaderos que los del mediodía. Cuando la programación lo permite, muchos aficionados pasan las horas de más calor a la sombra y vuelven para los partidos posteriores.
+Los partidos del final de la tarde suelen ser más llevaderos que los del mediodía. Como no se permite volver a entrar, muchos aficionados pasan las horas de más calor a la sombra dentro del recinto y luego regresan a sus asientos.
 
 ## Mérida entre partido y partido
 

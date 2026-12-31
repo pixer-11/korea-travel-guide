@@ -133,4 +133,4 @@ Berliners in galleries tend to be quiet and keep their distance from the canvase
 
 Everything around the gallery is within a few minutes' walk. The Neues Museum, home of the Nefertiti bust, is next door. The Altes Museum and its classical antiquities face the Lustgarten. The Bode-Museum sits on the island's northern tip, where the Spree splits.
 
-The domed Berliner Dom closes off the south end of the Lustgarten, and its roof walk looks back over the island. The James-Simon-Galerie, the colonnaded visitor centre, handles tickets and information for the whole island. For coffee and food, cross the river to the cafés around Hackescher Markt.
+The domed Berliner Dom stands on the east side of the Lustgarten, and its roof walk looks back over the island. The James-Simon-Galerie, the colonnaded visitor centre, handles tickets and information for the whole island. For coffee and food, cross the river to the cafés around Hackescher Markt.

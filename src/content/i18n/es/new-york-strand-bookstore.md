@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-strand-bookstore
-srcHash: '47df513f2d4e'
+srcHash: '2385cb24e3be'
 title: 'Strand Bookstore: guía de viaje de Nueva York (4,8★)'
 description: 'La librería Strand Bookstore, en el 828 de Broadway (29 km de estanterías, en la calle East 12th), abre todos los días de 10:00 a 21:00. 4,8★ (16.911 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La librería Strand Bookstore, en el 828 de Broadway (29 km de estanterías, en la calle East 12th), abre todos los días de 10:00 a 21:00. El tramo de mayor afluencia es realmente de 12:00 a 19:00 los fines de semana, así que la mejor apuesta para encontrar tranquilidad es ir justo a la apertura por la mañana o visitarla entre semana. Conviene reservar al menos una hora (tres si eres de los que disfrutan curioseando a fondo) y dirigirse directamente a la Sala de Libros Raros del tercer piso y a los carritos rojos de la entrada.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Las horas entre semana y las mañanas del fin de semana justo a la apertura, a las 10:00, son las más tranquilas. De 12:00 a 19:00 los fines de semana es el tramo de mayor afluencia, así que conviene evitarlo si quieres espacio para curiosear con calma.
   - q: ¿Cómo se llega a Strand Bookstore en metro?
-    a: Toma las líneas 4, 5, 6, N, Q, R, W o L hasta Union Square y camina unos tres minutos hacia el este hasta el 828 de Broadway, en la calle East 12th.
+    a: Toma las líneas 4, 5, 6, N, Q, R, W o L hasta Union Square y camina dos manzanas hacia el sur hasta el 828 de Broadway, en la esquina con la calle East 12th.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Una hora basta para un recorrido rápido por las novedades y los carritos de la entrada. Quienes disfrutan curioseando a fondo suelen pasar entre dos y tres horas recorriendo todas las plantas, incluida la Sala de Libros Raros del tercer piso.
   - q: ¿Es Strand un buen sitio para comprar regalos y recuerdos?

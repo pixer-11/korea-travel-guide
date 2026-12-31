@@ -66,7 +66,7 @@ The organiser publishes the day-by-day schedule, start times and registration on
 
 The sierras ring Tandil on its southern and western edges. Several of the town's hills sit only minutes from the centre, which makes it an unusually easy base for a mountain race.
 
-Start points and race village details are posted on crucetandilia.com.ar. Expect a mix of dirt tracks, rocky ascents and open hillside. January falls in the southern-hemisphere summer, so long stretches of exposed granite can run hot by midday. Runners on the longer distances usually carry more water than they would on a shaded forest course.
+Start points and race village details are posted on crucetandilia.com.ar. Expect a mix of dirt tracks, rocky ascents and open hillside. January falls in the southern-hemisphere summer, so long stretches of exposed granite can run hot by midday. Runners have to start with at least 1 litre of liquid in a backpack or waist pack.
 
 ## Getting to Tandil
 

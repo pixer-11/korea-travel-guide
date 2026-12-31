@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-m25-w35-antalya-tennis-series-itf-antalya
-srcHash: '17b8767cf905'
+srcHash: '51f5c3fb6bcf'
 title: 'M25/W35 Antalya Tennis Series (ITF Antalya): fechas, entradas y sede (Antalya)'
 description: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida.
 quickAnswer: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida. En esta categoría del ITF World Tennis Tour, la entrada suele ser gratuita. En las páginas del torneo en itftennis.com, la ITF publica la sede, los cuadros, el orden de juego y los resultados.
@@ -37,7 +37,7 @@ Las letras y los números describen cómo está organizada la semana:
 - **Puntos**: cada victoria otorga puntos para los rankings ATP y WTA, de modo que los partidos cuentan
 - **Formato**: individuales y dobles, con la fase previa de individuales a partir del 10 de enero y los cuadros principales de individuales a partir del 12 de enero
 
-El organizador es la Federación Internacional de Tenis (ITF). En las páginas de cada semana de Antalya en itftennis.com publica las listas de inscritos, los cuadros, el orden de juego diario y los resultados.
+El organizador es World Tennis, entidad conocida hasta junio de 2026 como Federación Internacional de Tenis (ITF). En las páginas de cada semana de Antalya en itftennis.com publica las listas de inscritos, los cuadros, el orden de juego diario y los resultados.
 
 ## Dónde están las pistas
 

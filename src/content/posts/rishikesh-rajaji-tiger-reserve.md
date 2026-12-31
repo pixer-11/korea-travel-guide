@@ -1,6 +1,6 @@
 ---
 title: 'Rajaji Tiger Reserve: Rishikesh Travel Guide (4.3★)'
-description: Rajaji Tiger Reserve near Rishikesh is a 820-square-kilometre forest straddling the Shivalik foothills, best visited on an early-morning or late-afternoon jeep safari through the Chilla or Motichur gates. 4.3★ (23,879 reviews). What visitors say, hours, and tips.
+description: Rajaji Tiger Reserve near Rishikesh is a forest of about 1,075 square kilometres straddling the Shivalik foothills, best visited on an early-morning or late-afternoon jeep safari through the Chilla or Motichur gates. 4.3★ (23,879 reviews). What visitors say, hours, and tips.
 country: India
 region: Rishikesh
 category: attraction
@@ -40,14 +40,7 @@ place:
 tags:
   - rishikesh
   - park
-quickAnswer: >-
-  Rajaji Tiger Reserve near Rishikesh is a 820-square-kilometre forest
-  straddling the Shivalik foothills, best visited on an early-morning or
-  late-afternoon jeep safari through the Chilla or Motichur gates. Gates run
-  6:30am to 5pm daily, and the best season is mid-November through mid-June,
-  before the monsoon closure. Book your safari slot ahead, since this is one of
-  the more heavily visited reserves in Uttarakhand and permits are capped by
-  zone.
+quickAnswer: Rajaji Tiger Reserve near Rishikesh is a forest of about 1,075 square kilometres straddling the Shivalik foothills, best visited on an early-morning or late-afternoon jeep safari through the Chilla or Motichur gates. Gates run 6:30am to 5pm daily, and the best season is mid-November through mid-June, before the monsoon closure. Book your safari slot ahead, since this is one of the more heavily visited reserves in Uttarakhand and permits are capped by zone.
 faq:
   - q: How do I book a safari at Rajaji Tiger Reserve from Rishikesh?
     a: >-
@@ -76,10 +69,10 @@ faq:
       cooler but requires warm layers for early jeep rides.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-31'
 ---
 
-Rajaji doesn't feel like a single park so much as three stitched-together forest blocks wrapped around the Ganga as it drops out of the Himalayas toward the plains. The reserve takes its name from Chakravarti Rajagopalachari, India's last Governor-General, and it merged three older sanctuaries, Rajaji, Motichur and Chilla, into one 820-square-kilometre protected area in 1983. Sal forest, riverine grassland and rocky ravines all sit inside its boundary, and Rishikesh itself is close enough to some entry gates that you can do a safari as a half-day trip without changing base.
+Rajaji doesn't feel like a single park so much as three stitched-together forest blocks wrapped around the Ganga as it drops out of the Himalayas toward the plains. The reserve takes its name from Chakravarti Rajagopalachari, India's last Governor-General, and it merged three older sanctuaries, Rajaji, Motichur and Chilla, into one 820-square-kilometre national park in 1983. With its buffer zone, the tiger reserve covers about 1,075 square kilometres. Sal forest, riverine grassland and rocky ravines all sit inside its boundary, and Rishikesh itself is close enough to some entry gates that you can do a safari as a half-day trip without changing base.
 
 ## Which gate to pick
 

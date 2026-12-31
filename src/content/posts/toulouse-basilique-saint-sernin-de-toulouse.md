@@ -25,25 +25,14 @@ gallery:
 place:
   id: ChIJkRk2cWC7rhIRx3ILZbNVPNk
   name: Basilique Saint-Sernin de Toulouse
-  address: >-
-    Basilique Saint-Sernin de Toulouse, 7 Pl. Saint-Sernin, 31000 Toulouse,
-    France
+  address: Basilique Saint-Sernin de Toulouse, 7 Pl. Saint-Sernin, 31000 Toulouse, France
   rating: 4.7
   userRatingsTotal: 16023
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15653480633815757511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15653480633815757511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.608315600000005
   lng: 1.4418039
   phone: +33 5 61 21 80 45
-  openingHours:
-    - 'Monday: 8:30 AM – 6:00 PM'
-    - 'Tuesday: 8:30 AM – 6:00 PM'
-    - 'Wednesday: 8:30 AM – 6:00 PM'
-    - 'Thursday: 8:30 AM – 6:00 PM'
-    - 'Friday: 8:30 AM – 6:00 PM'
-    - 'Saturday: 8:30 AM – 6:00 PM'
-    - 'Sunday: 10:00 AM – 5:30 PM'
   busyness:
     updated: 2026-08-17T00:00:00.000Z
     weekdayQuiet:
@@ -59,13 +48,14 @@ place:
       - 16
       - 17
     venueId: ven_6b4e50564e625a4c4933785249687237435763326b526b4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - toulouse
   - hidden gem
-quickAnswer: Basilique Saint-Sernin, near Toulouse's Capitole, is Europe's largest surviving Romanesque church and holds relics of 128 saints. It's open 8:30am–6pm Monday to Saturday and 10am–5:30pm Sunday. Go between 9am and 10am Monday to Saturday, the quietest window, since crowds build fast and stay heavy from 11am until closing on weekends.
+quickAnswer: Basilique Saint-Sernin, near Toulouse's Capitole, is Europe's largest surviving Romanesque church and holds relics of 128 saints. It's open daily from 8:30am, until 6pm from October to May and until 7pm from June to September. Go between 9am and 10am Monday to Saturday, the quietest window, since crowds build fast and stay heavy from 11am until closing on weekends.
 faq:
   - q: What are the opening hours for Basilique Saint-Sernin?
-    a: 8:30am–6pm Monday through Saturday, and 10am–5:30pm on Sunday. Sunday mornings can have restricted access during mass.
+    a: The basilica is open every day from 8:30am, until 6pm from October to May and until 7pm from June to September. It can't be visited during services. The crypt and ambulatory open from 10am to 5:30pm, until 6:30pm from June to September, and from 1pm to 5pm on Sundays.
   - q: When is the quietest time to visit?
     a: Between 9am and 10am, Monday to Saturday. Weekends are busiest from 11am until closing, so avoid that window if you can.
   - q: How do I get to the basilica by metro?
@@ -102,7 +92,7 @@ If you're coming from the train station, Gare Matabiau, it's roughly a 15-minute
 
 Weekday mornings between 9am and 10am are the calmest hours to visit, based on typical foot traffic, and the same quiet window holds true on Saturdays too. Weekend afternoons are a different story: from 11am until closing, tour groups and day-trippers fill the nave and the crowd noise rises with them.
 
-Sunday hours are shorter, 10am to 5:30pm, and mass services can restrict tourist access to parts of the church, so plan around that if photography or a quiet look at the crypt matters to you.
+The basilica keeps the same hours on Sundays, but it can't be visited during services, and the crypt and ambulatory open only from 1pm to 5pm that day, so plan around that if photography or a quiet look at the crypt matters to you.
 
 ## How to visit like a local
 
@@ -112,7 +102,7 @@ Saint-Sernin is one of the most-visited sites in Toulouse, so treat it like a bu
 - **Noise**: keep your voice low; services and private prayer happen throughout the day.
 - **Payment**: crypt entry and any donation boxes are typically cash or card. Bring a few euro coins just in case a machine is down.
 - **Photography**: usually fine in the nave without flash, but be discreet during any service.
-- **Timing tip**: pair your visit with an early walk to the Capitole before the square fills up, then loop back for the quiet crypt hour.
+- **Timing tip**: pair your visit with an early walk to the Capitole before the square fills up, then come back when the crypt opens at 10am, or at 1pm on a Sunday.
 
 The mistake most first-time visitors make is treating this as a five-minute photo stop. Slow down: circle the ambulatory, look at the carved capitals up close, and sit in a pew for a few minutes to actually feel the scale of the place. That's the difference between seeing Saint-Sernin and actually visiting it.
 

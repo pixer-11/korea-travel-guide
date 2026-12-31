@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-maroon-5-asia-2027
-srcHash: 'a808792f5742'
+srcHash: '3ebf01543944'
 title: 'Maroon 5 Asia 2027: fechas, entradas y recinto (Bangkok)'
 description: 'La gira Maroon 5 Asia 2027 tiene una sola fecha en Bangkok: el 9 de febrero de 2027, en el IMPACT Arena de Muang Thong Thani, a las afueras de la ciudad, en la provincia de Nonthaburi.'
 quickAnswer: 'La gira Maroon 5 Asia 2027 tiene una sola fecha en Bangkok: el 9 de febrero de 2027, en el IMPACT Arena de Muang Thong Thani, a las afueras de la ciudad, en la provincia de Nonthaburi. El organizador es Live Nation Tero. Las entradas se venden solo en ticketmaster.co.th, en formato electrónico, y hace falta una cuenta.'
@@ -45,7 +45,7 @@ La rutina en el IMPACT es previsible, y conocerla permite ganar tiempo.
 - **Comer antes de que abran las puertas:** la mayoría del público come en los patios de comidas y los puestos que rodean el complejo. Las noches de grandes conciertos, los vendedores se instalan a lo largo de los pasillos.
 - **Pagos:** en los puestos tailandeses y con los conductores de Grab se paga sobre todo en efectivo o con código QR de PromptPay. Algunos vendedores pequeños no aceptan ninguna tarjeta extranjera.
 - **Merchandising:** antes del concierto, las mesas de productos oficiales suelen acumular las colas más largas. Tras los bises, en cambio, se vacían enseguida.
-- **Móvil y documentación:** para entrar hay que mostrar en el teléfono la entrada móvil en tiempo real. No se aceptan capturas de pantalla. En algunas zonas se pide además un documento con fotografía a nombre de la persona que hizo la compra.
+- **Móvil y documentación:** para entrar hay que mostrar en el teléfono la entrada móvil en tiempo real. No se aceptan capturas de pantalla. En cada entrada figura el nombre completo en inglés de un asistente, que debe coincidir con el del documento nacional de identidad, el permiso de conducir o el pasaporte que se presente en el acceso.
 - **La vuelta a casa:** al terminar un concierto en el pabellón, la espera para conseguir un taxi o un Grab puede prolongarse una hora. Muchos asistentes caminan hasta el vestíbulo de algún hotel o hasta una calle más tranquila en el límite del complejo antes de pedir un coche.
 
 El público tailandés es afable y canta todas las canciones. En las baladas se alzan las linternas de los móviles. Los empujones contra la valla son poco frecuentes, y el personal de seguridad desaloja a la gente por salidas establecidas de forma tranquila y ordenada.

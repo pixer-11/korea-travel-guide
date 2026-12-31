@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cairo-davis-cup-world-group-ii-egypt-vs-iran
-srcHash: 'ecf08f830d22'
+srcHash: '6428d014394d'
 title: 'Grupo Mundial II de la Copa Davis, Egipto contra Irán: fechas, entradas y sede (El Cairo)'
 description: Egipto es el anfitrión de la eliminatoria contra Irán en El Cairo, correspondiente a la primera ronda del Grupo Mundial II de la Copa Davis. La eliminatoria ocupa dos días dentro del periodo de competición del 5 al 7 de febrero de 2027.
-quickAnswer: Egipto es el anfitrión de la eliminatoria contra Irán en El Cairo, correspondiente a la primera ronda del Grupo Mundial II de la Copa Davis. La eliminatoria ocupa dos días dentro del periodo de competición del 5 al 7 de febrero de 2027. La Federación Internacional de Tenis publica en daviscup.com la sede, el orden de juego y la información sobre las entradas.
+quickAnswer: Egipto es el anfitrión de la eliminatoria contra Irán en El Cairo, correspondiente a la primera ronda del Grupo Mundial II de la Copa Davis. La eliminatoria ocupa dos días dentro del periodo de competición del 5 al 7 de febrero de 2027. World Tennis, el nuevo nombre de la Federación Internacional de Tenis, publica en daviscup.com la sede, el orden de juego y la información sobre las entradas.
 faq:
   - q: ¿Cuáles son las fechas del Egipto contra Irán de la Copa Davis?
     a: La eliminatoria tiene una duración de dos días en El Cairo, dentro del periodo de competición del 5 al 7 de febrero de 2027. Corresponde a la primera ronda del Grupo Mundial II, y Egipto ejerce de anfitrión.
   - q: ¿Dónde está la sede y dónde se venden las entradas?
-    a: En daviscup.com, la Federación Internacional de Tenis indica la sede de El Cairo y el orden de juego, además de ofrecer los enlaces para comprar entradas. Los precios figuran en la página de venta a la que remite ese sitio.
+    a: En daviscup.com, World Tennis indica la sede de El Cairo y el orden de juego, además de ofrecer los enlaces para comprar entradas. Los precios figuran en la página de venta a la que remite ese sitio.
   - q: ¿Cómo funciona una eliminatoria de la Copa Davis?
     a: Una eliminatoria consta de varios partidos individuales y de dobles, que reciben el nombre de puntos. En esta categoría suelen disputarse cuatro individuales y un dobles. Gana la eliminatoria el primer país que se adjudica tres puntos.
   - q: ¿Qué tiempo hace en El Cairo en febrero?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos países frente a frente en una misma pista
 
-El tenis por selecciones nacionales tiene una dinámica muy distinta a la de un torneo del circuito. En esta ocasión, Egipto recibe a Irán en la primera ronda del Grupo Mundial II de la Copa Davis, la competición que la Federación Internacional de Tenis presenta como el Mundial del tenis. Los jugadores visten los colores de su país y cuentan con un capitán sentado junto a la pista. Cada partido suma para un único resultado por equipos.
+El tenis por selecciones nacionales tiene una dinámica muy distinta a la de un torneo del circuito. En esta ocasión, Egipto recibe a Irán en la primera ronda del Grupo Mundial II de la Copa Davis, la competición que su organizador presenta como el Mundial del tenis. Los jugadores visten los colores de su país y cuentan con un capitán sentado junto a la pista. Cada partido suma para un único resultado por equipos.
 
 La eliminatoria se compone de varios partidos, individuales y de dobles, que se denominan puntos. En el Grupo Mundial lo habitual son cuatro individuales y un dobles, y el primer país que logra tres puntos se lleva la eliminatoria. Lo que ocurra en esta ronda determina el camino de cada equipo durante el resto de la temporada de la Copa Davis.
 
@@ -28,11 +28,11 @@ La eliminatoria se compone de varios partidos, individuales y de dobles, que se 
 
 La eliminatoria de El Cairo ocupa dos días dentro del periodo de competición del 5 al 7 de febrero de 2027. Como el 5 de febrero cae en viernes, la eliminatoria arranca en pleno fin de semana egipcio, que va de viernes a sábado. El domingo 7, en cambio, es día laborable en el país.
 
-La ITF, organizadora de la competición, publica en daviscup.com la sede y el orden de juego de cada jornada, junto con los enlaces para adquirir entradas. Los precios aparecen en la página de venta a la que remite ese sitio, donde también figura la lista de jugadores convocados por cada equipo.
+World Tennis organiza la competición y publica en daviscup.com la sede y el orden de juego de cada jornada, junto con los enlaces para adquirir entradas. Los precios aparecen en la página de venta a la que remite ese sitio, donde también figura la lista de jugadores convocados por cada equipo.
 
 Estos son los datos que más interesan a quien viaja desde el extranjero:
 
-- **Organizador:** Federación Internacional de Tenis
+- **Organizador:** World Tennis (hasta junio de 2026, Federación Internacional de Tenis, ITF)
 - **Web oficial:** daviscup.com
 - **Fase:** Grupo Mundial II, primera ronda
 - **Anfitrión:** Egipto

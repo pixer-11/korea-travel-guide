@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Bloedel_Conservatory.jpg"
 place:
-  id: "ChIJnwmhxIpzhlQRr3heOBl69fg"
-  name: "Bloedel Conservatory"
-  address: "4600 Cambie St., Vancouver, BC V5Y 2M4, Canada"
+  id: ChIJnwmhxIpzhlQRr3heOBl69fg
+  name: Bloedel Conservatory
+  address: 4600 Cambie St., Vancouver, BC V5Y 2M4, Canada
   rating: 4.6
   userRatingsTotal: 8998
-  googleMapsUrl: "https://maps.google.com/?cid=17939378939438725295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17939378939438725295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 49.2420477
   lng: -123.11379869999999
-  phone: "+1 604-257-8584"
-  openingHours:
-    - "Monday: 10:00 AM – 4:00 PM"
-    - "Tuesday: 10:00 AM – 4:00 PM"
-    - "Wednesday: 10:00 AM – 4:00 PM"
-    - "Thursday: 10:00 AM – 4:00 PM"
-    - "Friday: 10:00 AM – 4:00 PM"
-    - "Saturday: 10:00 AM – 4:00 PM"
-    - "Sunday: 10:00 AM – 4:00 PM"
+  phone: +1 604-257-8584
   busyness:
-    updated: 2026-11-08
+    updated: 2026-11-08T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 11
@@ -48,11 +40,12 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_676639366c424f6568337252516c687a704978686d776e4a496843"
+    venueId: ven_676639366c424f6568337252516c687a704978686d776e4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "vancouver"
   - "park"
-quickAnswer: Bloedel Conservatory sits at the top of Queen Elizabeth Park in Vancouver, on Cambie Street. Inside its domed roof are 200+ free-flying exotic birds and 500+ plant species. It's open 10am–4pm, and it's calmest on weekdays between 10am and 1pm, so avoid weekend afternoons from 12pm to 4pm.
+quickAnswer: Bloedel Conservatory sits at the top of Queen Elizabeth Park in Vancouver, on Cambie Street. Inside its domed roof are 200+ free-flying exotic birds and 500+ plant species. It opens at 10am every day except December 25, and it's calmest on weekdays between 10am and 1pm, so avoid weekend afternoons from 12pm to 4pm.
 faq:
   - q: How do I get to Bloedel Conservatory by transit?
     a: Take the Canada Line to King Edward Station and walk about 15 minutes uphill into Queen Elizabeth Park. You can also take the number 15 bus along Cambie Street to get closer to the summit.
@@ -61,11 +54,12 @@ faq:
   - q: How long should I spend inside?
     a: Most visitors need 30–60 minutes for the loop. Add an hour or more if you want to see the Quarry Garden and the viewpoints in Queen Elizabeth Park.
   - q: What are the opening hours?
-    a: It's open 10am–4pm daily. Hours change with the season and around holidays, so check the Vancouver Park Board website before you visit.
+    a: It opens at 10am every day except December 25. Closing time is 5pm from November to February, 6pm in March, April, September and October, and 7pm from May to August. Last entry is 15 minutes before closing.
   - q: What else is nearby?
     a: The Quarry Garden, Henry Moore's Knife Edge Two Piece sculpture and the summit viewpoints are all in Queen Elizabeth Park. VanDusen Botanical Garden is a short trip west at Oak Street and 37th Avenue.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Under the bubble dome
@@ -78,7 +72,7 @@ Inside, one looping path takes you through three climate zones:
 - **Subtropical:** flowering shrubs and palms
 - **Desert:** cacti and succulents in dry beds
 
-More than 200 birds fly loose overhead, from macaws and parrots down to small finches. More than 500 plant species fill the beds.
+More than 200 small birds fly loose overhead, while the macaws and other large parrots, rescues with clipped wings, sit on perches. More than 500 plant species fill the beds.
 
 ## Reaching the summit
 
@@ -86,13 +80,13 @@ The address is 4600 Cambie St. The closest SkyTrain stop is King Edward Station 
 
 Drivers can use the pay parking loops near the summit plaza. On weekend afternoons they fill quickly.
 
-The conservatory opens 10am–4pm every day. Hours change through the year and around holidays, so check the Vancouver Park Board site before you go. Ticket prices are posted there and at the entrance.
+The conservatory opens at 10am every day except December 25. It closes at 5pm from November to February, at 6pm in March, April, September and October, and at 7pm from May to August, with last entry 15 minutes before closing. Ticket prices are posted on the Vancouver Park Board site and at the entrance.
 
 ## Timing around the crowds
 
 The building is small and very popular. When it's full, the path slows to a shuffle. On weekdays the quietest stretch is usually 10am–1pm. Try not to arrive between 12pm and 4pm on a weekend, which is the busiest window.
 
-On a winter weekday, arriving at the 10am opening means warm, humid air and room to stand under the macaws. Most people spend 30–60 minutes inside, so a 3pm entry is fine but leaves no slack before closing.
+On a winter weekday, arriving at the 10am opening means warm, humid air and room to look around. Most people spend 30–60 minutes inside, so entering an hour before closing is enough.
 
 ## Sharing the room with the birds
 

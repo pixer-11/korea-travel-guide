@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: mexico-city-pitbull-i-m-back-tour
-srcHash: '5871382ce288'
+srcHash: '4f37b5d8f0a3'
 title: 皮普保罗（Pitbull）“I'm Back”巡演墨西哥城站：日期、门票与场馆
-description: 皮普保罗“I'm Back”巡演墨西哥城站的演出日期为2027年2月17日（星期三），场馆为体育宫（Palacio de los Deportes）。官方门票由Live Nation拉美站livenation.lat发售。
-quickAnswer: 皮普保罗“I'm Back”巡演墨西哥城站的演出日期为2027年2月17日（星期三），场馆为体育宫（Palacio de los Deportes）。官方门票由Live Nation拉美站livenation.lat发售。此次巡演在墨西哥共有三站，墨西哥城是第一站，其后两站分别是2月19日的瓜达拉哈拉和2月21日的蒙特雷。
+description: 皮普保罗“I'm Back”巡演墨西哥城站的演出日期为2027年2月17日（星期三），场馆为体育宫（Palacio de los Deportes）。官方门票由Ticketmaster墨西哥站发售。
+quickAnswer: 皮普保罗“I'm Back”巡演墨西哥城站的演出日期为2027年2月17日（星期三），场馆为体育宫（Palacio de los Deportes）。官方门票由Ticketmaster墨西哥站发售。此次巡演在墨西哥共有三站，墨西哥城是第一站，其后两站分别是2月19日的瓜达拉哈拉和2月21日的蒙特雷。
 faq:
   - q: 皮普保罗“I'm Back”巡演墨西哥城站是哪一天？
     a: 墨西哥城站的演出日期为2027年2月17日（星期三），地点为体育宫（Palacio de los Deportes）。这是墨西哥三站中的第一站，之后两站分别是2月19日的瓜达拉哈拉和2月21日的蒙特雷。
   - q: 官方门票在哪里买？
-    a: 门票由Live Nation在其拉美站livenation.lat发售。墨西哥城站的活动页面上列有座位分区和票价。
+    a: 门票由Ticketmaster墨西哥站发售。Live Nation在livenation.lat上的活动页面和OCESA的页面都有链接通往该售票网站。墨西哥城站的活动页面上列有座位分区和票价。
   - q: 去体育宫一般怎么走？
     a: 大多数歌迷乘地铁9号线前往，最常用的是自行车馆站（Velódromo）。场馆位于伊斯塔卡尔科区（Iztacalco）的玛格达莱纳·米希乌卡体育城（Ciudad Deportiva Magdalena Mixiuhca）。打车或网约车也可以，但散场时周边交通非常拥堵。
   - q: 当晚需要带些什么？
@@ -44,9 +44,9 @@ faq:
 
 ## 门票与官方页面
 
-墨西哥城站门票由Live Nation在livenation.lat发售，网站上有本场演出的活动页面和座位分区，票价和座位图也都列在那里。
+墨西哥城站门票由Ticketmaster墨西哥站发售，Live Nation在livenation.lat上的活动页面有链接通往该售票网站。票价和座位图也都列在那里。
 
-首都每逢大型场馆演出，社交媒体上总有转售信息流传。Live Nation页面才是官方渠道，在别处买票的歌迷到了检票闸机前能否顺利入场，只能看运气。
+首都每逢大型场馆演出，社交媒体上总有转售信息流传。在别处买票的歌迷到了检票闸机前能否顺利入场，只能看运气。
 
 瓜达拉哈拉站和蒙特雷站同样由这家主办方发布。周三去不了首都的歌迷，有时会转而考虑周末的那两场。
 

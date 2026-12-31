@@ -20,7 +20,7 @@ faq:
   - q: What are the dates of the Angoulême comics festival in 2027?
     a: The public dates are Thursday 28 to Sunday 31 January 2027. Wednesday 27 January is reserved for accredited professionals and the press.
   - q: Where are tickets and the programme published?
-    a: The organiser publishes tickets, prices, the exhibition list and the daily programme on angouleme-bandedessinee.com.
+    a: The organiser publishes tickets, prices, the exhibition list and the daily programme on angouleme-bandedessinee.com. Every ticket has to be exchanged for a wristband at one of the festival's ticket offices.
   - q: Is the festival in one venue?
     a: 'No. It is spread across Angoulême: marquees and civic buildings on the old town''s plateau, the Cité internationale de la bande dessinée et de l''image by the Charente river, and bookshops, theatres and cafés around the centre.'
   - q: How do I get to Angoulême?
@@ -68,7 +68,7 @@ Getting between the two levels means climbing. Streets and stairways run steeply
 
 ## Tickets and the programme
 
-The organiser publishes tickets, the exhibition list and the daily programme on its official site, angouleme-bandedessinee.com. Passes cover the public days, and the site also has the map of exhibition spaces for the edition.
+The organiser publishes tickets, the exhibition list and the daily programme on its official site, angouleme-bandedessinee.com. Every ticket has to be exchanged for a wristband at one of the festival's ticket offices. Passes cover the public days, and the site also has the map of exhibition spaces for the edition.
 
 A pass usually gets you into the publishers' pavilions and the main exhibitions. Some talks, awards events and screenings have their own access arrangements, and the programme on the site sets out which is which. Prices are posted there too.
 

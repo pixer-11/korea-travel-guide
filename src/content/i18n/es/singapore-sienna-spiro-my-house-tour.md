@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-sienna-spiro-my-house-tour
-srcHash: 'a846e80ab3b9'
+srcHash: 'f3faf0acb5ee'
 title: 'Sienna Spiro en Singapur con el My House Tour: fecha, entradas y recinto'
 description: 'El My House Tour de Sienna Spiro tiene en Singapur una única noche: un concierto en el Capitol Theatre, en Stamford Road, con fecha del 11 de enero de 2027.'
 quickAnswer: 'El My House Tour de Sienna Spiro tiene en Singapur una única noche: un concierto en el Capitol Theatre, en Stamford Road, con fecha del 11 de enero de 2027. Las entradas y la información del evento figuran en Ticketmaster Singapur (ticketmaster.sg), y lo habitual es llegar en metro hasta la estación City Hall MRT.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la estación de MRT más cercana al Capitol Theatre?
     a: City Hall MRT, en las líneas Norte-Sur y Este-Oeste, está a pocos minutos a pie. También quedan cerca Esplanade y Bras Basah, ambas en la línea Circular (Circle Line).
   - q: ¿En el Capitol Theatre se está sentado o de pie?
-    a: Es un teatro histórico con butacas escalonadas, anfiteatros y un techo pintado con el zodiaco. Al ser mucho más pequeño que los grandes pabellones de Singapur, el escenario suele verse de cerca.
+    a: El Capitol Theatre es un teatro histórico de varios niveles, con anfiteatros y un techo pintado con el zodiaco. Para este concierto, la categoría 1 es una zona de pie. Al ser mucho más pequeño que los grandes pabellones de Singapur, el escenario suele verse de cerca.
   - q: ¿Dónde se puede comer cerca del recinto antes del concierto?
     a: A un corto paseo se encuentra Chijmes, con un patio lleno de restaurantes y bares. Raffles City cuenta con un patio de comidas en el sótano, y el propio Capitol Singapore tiene locales para comer a pie de calle y en las plantas inferiores.
 ---
@@ -34,7 +34,7 @@ Inaugurado como cine hacia 1930, el Capitol Theatre es una de las salas de espec
 
 El teatro forma parte de Capitol Singapore, un conjunto de edificios históricos restaurados entre los que también figuran el Capitol Building y Stamford House, con tiendas y restaurantes a pie de calle y en las plantas inferiores. La entrada está en el lado de Stamford Road y North Bridge Road. Incluso en las noches de concierto, la galería comercial exterior sirve de lugar cubierto para esperar.
 
-Las localidades están escalonadas y no hay pista de pie, lo que cambia por completo la experiencia. Durante la actuación del telonero y la pausa para ir al bar, el público se acomoda en sus asientos en lugar de pasarse horas apretado contra la valla.
+Para este concierto, la categoría 1 es una zona de pie y el resto de la sala cuenta con butacas escalonadas.
 
 ## Entradas y dónde se publica cada información
 
@@ -69,4 +69,4 @@ Enero coincide con el monzón del nordeste, y en esta época del año los chapar
 
 Dentro, como en la mayoría de los recintos de Singapur, el aire acondicionado está muy fuerte, y los habituales llevan una prenda ligera de abrigo. En Capitol Singapore y en los centros comerciales vecinos se puede pagar con tarjeta o con el móvil casi en cualquier sitio. En bares y restaurantes no se espera propina, ya que muchas cuentas incluyen un cargo por servicio.
 
-En un teatro histórico con butacas, el público tiende a llevar el móvil más bajo que en los conciertos de grandes pabellones, y suele ponerse de pie cuando la artista lo invita a hacerlo, no desde la primera nota. En salas de este tipo, los puestos de merchandising registran su mayor afluencia en el descanso y justo después de los bises, así que quienes buscan una talla concreta suelen pasar por ellos antes del concierto.
+En un teatro histórico, el público tiende a llevar el móvil más bajo que en los conciertos de grandes pabellones. Quienes tienen asiento suelen ponerse de pie cuando la artista los invita a hacerlo, no desde la primera nota. En salas de este tipo, los puestos de merchandising registran su mayor afluencia en el descanso y justo después de los bises, así que quienes buscan una talla concreta suelen pasar por ellos antes del concierto.

@@ -74,7 +74,7 @@ Walk in and the space itself does the talking: soaring stone, sharp shadows, and
 
 ## What to see
 
-The building splits into distinct rooms, each with its own character. The Sala de Contratación (Trading Hall) is the showstopper: eight spiral-fluted columns twist upward like rope before fanning into a star-vaulted ceiling, meant to evoke the masts and rigging of the ships that brought the silk. Merchants once sealed deals here on nothing but a handshake and their word. An inscription around the hall reminds merchants of their duty to trade honestly. Look down and you'll notice six-pointed stars surrounded by squares in the black, white and cinnamon-coloured marble floor.
+The building splits into distinct rooms, each with its own character. The Sala de Contratación (Trading Hall) is the showstopper: eight spiral-fluted columns twist upward like rope before fanning into a star-vaulted ceiling, often read as palm trunks rising into the vault of heaven. Merchants once sealed deals here on nothing but a handshake and their word. An inscription around the hall reminds merchants of their duty to trade honestly. Look down and you'll notice six-pointed stars surrounded by squares in the black, white and cinnamon-coloured marble floor.
 
 Cross into the Consulado del Mar (Consulate of the Sea) and the mood shifts entirely. You'll find gilded coffered ceilings, portraits and a maritime tribunal room where one of the Mediterranean's earliest such courts settled medieval trade disputes. Outside, the small orange-tree courtyard offers a quiet breather and a good angle for photos of the crenellated tower, which was originally used to jail merchants who defaulted on debts.
 

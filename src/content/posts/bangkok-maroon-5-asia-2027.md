@@ -79,7 +79,7 @@ The routine at IMPACT is predictable, and knowing it saves time.
 - **Food before doors:** most concertgoers eat at the food courts and stalls around the complex. Vendors line the walkways on big show nights.
 - **Paying:** Thai stalls and Grab drivers mostly take PromptPay QR or cash. Some small vendors don't take foreign cards at all.
 - **Merch:** the official merchandise tables usually have the longest queues before the show. After the encore they thin out quickly.
-- **Phones and ID:** entry is with a live mobile ticket on a phone, and screenshots are not accepted. Some zones also ask for photo ID matching the booking name.
+- **Phones and ID:** entry is with a live mobile ticket on a phone, and screenshots are not accepted. Each ticket carries one attendee's full name in English, which has to match a national ID card, driving licence or passport at the door.
 - **The ride home:** taxi and Grab queues after an arena show can take an hour. Many fans walk to a hotel lobby or a quieter road on the edge of the complex before calling a car.
 
 Thai crowds are good-natured and they sing along. Phone torches go up for the ballads. Shoving at the barrier is rare, and security moves people out through set exits in a calm, orderly way.

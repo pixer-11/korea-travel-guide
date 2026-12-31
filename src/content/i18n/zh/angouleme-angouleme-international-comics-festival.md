@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: angouleme-angouleme-international-comics-festival
-srcHash: 'bcbf6ac59b1f'
+srcHash: '256de2e2cb85'
 title: 昂古莱姆国际漫画节：日期、门票与场地（昂古莱姆）
 description: 昂古莱姆国际漫画节现名Angoulême Bande Dessinée。2027年的公众开放日为1月28日（星期四）至31日（星期日），地点在法国夏朗德省的昂古莱姆。
 quickAnswer: 昂古莱姆国际漫画节现名Angoulême Bande Dessinée。2027年的公众开放日为1月28日（星期四）至31日（星期日），地点在法国夏朗德省的昂古莱姆。1月27日（星期三）仅限经认证的专业人士和媒体人员入场。主办方在angouleme-bandedessinee.com上发布门票和活动日程。节庆期间，高地上的老城和山下的河畔都是活动场地。
@@ -9,7 +9,7 @@ faq:
   - q: 2027年昂古莱姆漫画节的日期是哪几天？
     a: 2027年的公众开放日为1月28日（星期四）至31日（星期日）。1月27日（星期三）仅限经认证的专业人士和媒体人员入场。
   - q: 门票和活动日程在哪里发布？
-    a: 门票、票价、展览清单和每日日程都由主办方发布在angouleme-bandedessinee.com上。
+    a: 门票、票价、展览清单和每日日程都由主办方发布在angouleme-bandedessinee.com上。每张门票都须在漫画节的任一售票处兑换成入场腕带。
   - q: 漫画节只有一个场地吗？
     a: 不是。活动遍布昂古莱姆全城：老城高地上有临时展棚和市政建筑，夏朗德河畔有国际漫画与图像城（Cité internationale de la bande dessinée et de l'image），市中心一带的书店、剧院和咖啡馆里也有活动。
   - q: 怎样前往昂古莱姆？
@@ -44,7 +44,7 @@ faq:
 
 ## 门票与日程
 
-门票、展览清单和每日日程都由主办方发布在官网angouleme-bandedessinee.com上。通票涵盖各公众开放日，官网上还有本届各展区的地图。
+门票、展览清单和每日日程都由主办方发布在官网angouleme-bandedessinee.com上。每张门票都须在漫画节的任一售票处兑换成入场腕带。通票涵盖各公众开放日，官网上还有本届各展区的地图。
 
 持通票一般可以进入各出版社展馆和主要展览。部分讲座、颁奖活动和放映另有入场规定，官网日程上有具体说明，票价也一并公布在那里。
 

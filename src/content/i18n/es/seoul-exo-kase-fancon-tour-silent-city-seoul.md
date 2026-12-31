@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-exo-kase-fancon-tour-silent-city-seoul
-srcHash: 'e12e42a0b170'
+srcHash: 'da9555aa4350'
 title: 'EXO-KaSe Fancon Tour: SILENT CITY (Seúl): fechas, entradas y recinto (Seúl)'
 description: 'Las fechas del EXO-KaSe Fancon Tour: SILENT CITY en Seúl son el 8, el 9 y el 10 de enero de 2027. El recinto es el Korea University Hwajeong Tiger Dome, en el barrio seulense de Anam-dong.'
 quickAnswer: 'Las fechas del EXO-KaSe Fancon Tour: SILENT CITY en Seúl son el 8, el 9 y el 10 de enero de 2027, y el recinto es el Korea University Hwajeong Tiger Dome, en el barrio de Anam-dong. Con estas tres noches arranca la gira. La organización corre a cargo de SM Entertainment, cuyos avisos oficiales recogen toda la información sobre la venta de entradas.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el recinto y cómo se llega?
     a: Las tres funciones tienen lugar en el Korea University Hwajeong Tiger Dome (Hwajeong Gymnasium), dentro del campus de Anam de la Universidad de Corea, en el distrito de Seongbuk-gu. Tome la línea 6 del metro de Seúl hasta Anam y camine unos 12 minutos desde la salida 1 hasta el pabellón.
   - q: ¿Quién gestiona la venta de entradas y las normas de acceso?
-    a: La organización corre a cargo de SM Entertainment y la venta de entradas, de Melon Ticket. La edad mínima para asistir es de 7 años, es decir, pueden entrar los nacidos en 2020 o antes. Las normas de acceso y la política sobre grabaciones figuran en los avisos oficiales de SM para los fans.
+    a: La organización corre a cargo de SM Entertainment y la venta de entradas, de Melon Ticket. En Melon Ticket Global solo se pueden comprar entradas para estos conciertos con una cuenta en la que se haya completado la verificación del pasaporte. La edad mínima para asistir es de 7 años, es decir, pueden entrar los nacidos en 2020 o antes. Las normas de acceso y la política sobre grabaciones figuran en los avisos oficiales de SM para los fans.
   - q: ¿Hace falta documento de identidad para entrar?
     a: En los eventos para fans de SM, el personal suele comprobar que el nombre de la entrada coincide con el del documento de identidad de su titular. Los fans extranjeros normalmente llevan el pasaporte.
   - q: ¿Dónde se puede comer cerca del recinto?
@@ -39,7 +39,7 @@ Se trata de un pabellón cubierto de tamaño medio y parada habitual de encuentr
 
 El acceso a los eventos para fans en Corea sigue un ritual fijo, y quien lo conoce entra con más rapidez.
 
-- **Comprobación de identidad:** en los eventos para fans de SM, el personal suele cotejar el nombre del titular de la entrada con su pasaporte o documento de identidad coreano. La mayoría de los fans extranjeros lleva consigo el pasaporte.
+- **Comprobación de identidad:** en los eventos para fans de SM, el personal suele cotejar el nombre del titular de la entrada con su pasaporte o documento de identidad coreano. En Melon Ticket Global solo se pueden comprar entradas para estos conciertos con una cuenta en la que se haya completado la verificación del pasaporte, por lo que la mayoría de los fans extranjeros lleva consigo el pasaporte.
 - **Prueba de sonido:** las entradas VIP incluyen el acceso a la prueba de sonido previa al concierto. Después, todos salen de la sala y vuelven a entrar para el concierto.
 - **Varita luminosa:** los fans alzan la varita oficial de EXO, conocida como Eribong. Las varitas oficiales pueden conectarse con el sistema de control del espectáculo para que los colores cambien de forma sincronizada.
 - **Productos oficiales:** los puestos de venta suelen abrir varias horas antes que las puertas. En las jornadas de gira en Corea, la cola para comprar productos oficiales es a menudo más larga que la de acceso.

@@ -35,7 +35,7 @@ faq:
   - q: How do people get to Impact Arena by public transport?
     a: Take the MRT Pink Line to Muang Thong Thani (PK10) and change to the branch line for IMPACT Muang Thong Thani (MT01). It connects with the BTS Sukhumvit Line at Wat Phra Sri Mahathat, the SRT Red Line at Lak Si and the MRT Purple Line at Nonthaburi Civic Center. Many visitors use Grab or Bolt instead.
   - q: Where are tickets sold?
-    a: Tickets are sold through the tour's authorised Thai ticketing partner, which also shows the seat map, zones and show-time details. Resale outside that channel carries the usual risk, and tickets are often registered to the buyer's name.
+    a: Tickets are sold through the tour's authorised Thai ticketing partner, which also shows the seat map, zones and show-time details. Each ticket needs a different attendee's full name in English, matching a valid ID, and names cannot be changed or transferred.
   - q: Is it hard to leave Impact Arena after the concert?
     a: Usually, yes. Chaeng Watthana Road and the pickup points jam as the arena empties, ride-hailing prices often surge, and the Pink Line platform gets a long queue. Many fans either wait for the roads to clear and then call a car, or stay at a hotel on the complex.
   - q: Where do fans usually stay for a show at Impact?
@@ -45,7 +45,7 @@ draft: false
 eventOrganizer:
   name: Live Nation Tero
   url: https://www.livenationtero.co.th/en/event/katseye-the-wildworld-tour-bangkok-tickets-edp1708903
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One night in Muang Thong Thani
@@ -86,7 +86,7 @@ Thai concert crowds have a routine, and joining in is half the fun. Fan clubs se
 
 A few habits make the night easier:
 
-- **Name and ID.** Thai promoters often register tickets to a buyer's name. Fans usually bring the passport or ID the ticket was bought under, because staff may match the two at entry.
+- **Name and ID.** Each ticket carries a different attendee's full name in English, and it has to match the ID shown at the event. Names cannot be changed or transferred, and entry can be refused without a refund if they don't match.
 - **Paying.** Thai buyers mostly pay at merch booths with a PromptPay QR scan. Visitors usually pay by card, and a little Thai baht helps at the smaller food stalls.
 - **Merch queues.** The official merchandise line often forms hours before doors and can sell through popular items. Fans who want something specific usually head there first.
 - **Banners and slogans.** Coordinated fan banner events, where everyone raises a card at one moment, are organised through fan social accounts. Anyone in the crowd can join in.

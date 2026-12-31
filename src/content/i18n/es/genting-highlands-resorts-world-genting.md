@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genting-highlands-resorts-world-genting
-srcHash: 'a509a5666281'
+srcHash: '309cb8711180'
 title: 'Resorts World Genting: Guía de viaje de Genting Highlands (4.5★)'
 description: Resorts World Genting es el resort de casino y parque temático de Malasia situado entre las nubes, en lo alto de Genting Highlands, al que se llega en 15 minutos en el Genting SkyWay desde Gohtong Sentral, cerca de Gohtong Jaya.
 quickAnswer: Resorts World Genting es el resort de casino y parque temático de Malasia situado entre las nubes, en lo alto de Genting Highlands, al que se llega en 15 minutos en el Genting SkyWay desde Gohtong Sentral, cerca de Gohtong Jaya. Planifica una visita de un día completo o una escapada con una noche de estancia, sube temprano en el SkyWay y abrígate bien. El parque temático al aire libre Genting SkyWorlds cierra los martes, excepto los días festivos y durante las vacaciones escolares de Malasia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas entre semana son las más tranquilas. Genting SkyWorlds normalmente abre de 10:00 a 18:00 y cierra los martes, excepto los días festivos y durante las vacaciones escolares de Malasia. Los fines de semana, las vacaciones escolares de Malasia y los días festivos traen las colas más largas, tanto para el teleférico como para los parques temáticos.
   - q: ¿Hay código de vestimenta para el casino?
-    a: Sí, se exige vestimenta semiformal (smart-casual) y normalmente no se permiten pantalones cortos, sandalias ni camisetas sin mangas; también hay una edad mínima requerida, así que lleva tu identificación.
+    a: Sí, se exige vestimenta semiformal (smart-casual) y normalmente no se permiten pantalones cortos, sandalias ni camisetas sin mangas. También tienes que tener al menos 21 años, así que lleva tu identificación. No se permite la entrada a los ciudadanos musulmanes de Malasia.
   - q: ¿Qué debería llevar teniendo en cuenta la altitud de la montaña?
     a: 'Una chaqueta ligera o un suéter: a una altitud de aproximadamente 1,800 metros, Genting Highlands es notablemente más fresco y neblinoso que Kuala Lumpur, incluso dentro de la Malasia tropical.'
 ---
@@ -34,7 +34,7 @@ También puedes subir directamente por la carretera de montaña si prefieres evi
 
 ## Qué ver y hacer
 
-En la cima, el resort se divide, en términos generales, en una zona central de casino y hoteles, Skytropolis Indoor Theme Park y Genting SkyWorlds, el parque temático al aire libre con atracciones y miradores. Genting SkyWorlds normalmente abre de 10:00 a 18:00 y cierra los martes, excepto los días festivos y durante las vacaciones escolares de Malasia. El casino funciona las 24 horas y exige un código de vestimenta semiformal, además de una edad mínima, así que lleva tu identificación.
+En la cima, el resort se divide, en términos generales, en una zona central de casino y hoteles, Skytropolis Indoor Theme Park y Genting SkyWorlds, el parque temático al aire libre con atracciones y miradores. Genting SkyWorlds normalmente abre de 10:00 a 18:00 y cierra los martes, excepto los días festivos y durante las vacaciones escolares de Malasia. El casino funciona las 24 horas y exige vestimenta semiformal y una edad mínima de 21 años, así que lleva tu identificación.
 
 Más allá de la sala de juego, las familias suelen dirigirse hacia las atracciones bajo techo en los días más frescos o lluviosos, ya que el clima en la cima de la montaña puede volverse neblinoso o húmedo sin previo aviso. Los patios de comidas y restaurantes tipo centro comercial se extienden por varios edificios conectados, así que reserva tiempo simplemente para caminar entre zonas.
 

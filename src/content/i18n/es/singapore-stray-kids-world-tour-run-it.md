@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-stray-kids-world-tour-run-it
-srcHash: 'cf17b40aa49f'
+srcHash: '54d427b1b983'
 title: 'Stray Kids World Tour <Run It> en Singapur: fechas, entradas y recinto'
 description: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro del Singapore Sports Hub.
 quickAnswer: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro del Singapore Sports Hub. Las entradas y los planos de asientos están a la venta en ticketmaster.sg. Para llegar, el público suele tomar la estación de MRT Stadium, en la Circle Line.
@@ -38,7 +38,7 @@ El pabellón forma parte del Singapore Sports Hub y se levanta junto al National
 
 Las entradas de las dos noches en Singapur se venden a través de Ticketmaster Singapore, en ticketmaster.sg. En esa página aparecen el plano de asientos, las categorías y las condiciones de venta. Es, además, el único canal seguro: en Singapur, las ofertas de reventa en redes sociales son una vía habitual de entradas falsas o duplicadas para los conciertos de K-pop.
 
-No se admite a bebés en brazos ni a niños menores de tres años. El público suele guardar la entrada electrónica en la aplicación de Ticketmaster y asegurarse de que el nombre de la cuenta coincide con el de su documento de identidad, ya que el personal del pabellón puede pedir ambos en el acceso.
+No se admite a bebés en brazos ni a niños menores de tres años. Las entradas son para móvil y se abren en ticketmaster.sg desde el navegador del teléfono. No se aceptan capturas de pantalla ni fotografías de las entradas.
 
 ## Cómo llegar al Sports Hub
 

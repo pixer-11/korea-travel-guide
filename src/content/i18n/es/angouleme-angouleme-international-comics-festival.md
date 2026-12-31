@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: angouleme-angouleme-international-comics-festival
-srcHash: 'bcbf6ac59b1f'
+srcHash: '256de2e2cb85'
 title: 'Festival Internacional del Cómic de Angulema: fechas, entradas y sedes'
 description: Las fechas de la edición de 2027 del Festival Internacional del Cómic de Angulema, que ahora se llama Angoulême Bande Dessinée, son del jueves 28 al domingo 31 de enero para el público, en la localidad francesa de Angulema (departamento de Charente).
 quickAnswer: Las fechas de la edición de 2027 del Festival Internacional del Cómic de Angulema, rebautizado como Angoulême Bande Dessinée, son del jueves 28 al domingo 31 de enero para el público. La sede es Angulema, en el departamento francés de Charente. El miércoles 27 de enero es una jornada reservada a los profesionales acreditados y a la prensa. Las entradas y el programa se publican en angouleme-bandedessinee.com. El festival ocupa todo el casco antiguo, situado sobre una meseta, y también la ribera que se extiende a sus pies.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas del festival de cómic de Angulema en 2027?
     a: Para el público, las fechas son del jueves 28 al domingo 31 de enero de 2027. El miércoles 27 de enero es una jornada reservada a los profesionales acreditados y a la prensa.
   - q: ¿Dónde se publican las entradas y el programa?
-    a: En angouleme-bandedessinee.com. Allí publica la organización las entradas, los precios, la lista de exposiciones y el programa de cada día.
+    a: En angouleme-bandedessinee.com. Allí publica la organización las entradas, los precios, la lista de exposiciones y el programa de cada día. Cada entrada debe canjearse por una pulsera en cualquiera de las taquillas del festival.
   - q: ¿El festival tiene una sola sede?
     a: No. Se reparte por toda Angulema. En la meseta del casco antiguo hay carpas y edificios municipales, junto al río Charente está la Cité internationale de la bande dessinée et de l'image, y en el centro participan librerías, teatros y cafés.
   - q: ¿Cómo se llega a Angulema?
@@ -44,7 +44,7 @@ Pasar de un nivel a otro obliga a subir. Desde el río hasta las murallas, las c
 
 ## Entradas y programa
 
-En su web oficial, angouleme-bandedessinee.com, la organización publica las entradas, la lista de exposiciones y el programa de cada día. Los pases dan acceso a las jornadas abiertas al público, y en la misma web figura el plano de los espacios expositivos de la edición.
+En su web oficial, angouleme-bandedessinee.com, la organización publica las entradas, la lista de exposiciones y el programa de cada día. Cada entrada debe canjearse por una pulsera en cualquiera de las taquillas del festival. Los pases dan acceso a las jornadas abiertas al público, y en la misma web figura el plano de los espacios expositivos de la edición.
 
 Por lo general, el pase permite entrar en los pabellones de las editoriales y en las exposiciones principales. Algunas charlas, entregas de premios y proyecciones tienen su propio sistema de acceso, que el programa de la web detalla en cada caso. Allí aparecen también los precios.
 

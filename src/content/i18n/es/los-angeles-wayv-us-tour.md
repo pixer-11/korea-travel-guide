@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-wayv-us-tour
-srcHash: 'fa2d1fac861f'
+srcHash: '1e165c606faa'
 title: 'Gira de WayV por Estados Unidos: fechas, entradas y recinto (Los Ángeles)'
 description: La gira de WayV por Estados Unidos pasa por Los Ángeles el 4 de febrero de 2027, en el Shrine Auditorium. Las entradas se venden a través de AXS (axs.com).
 quickAnswer: La gira de WayV por Estados Unidos pasa por Los Ángeles el 4 de febrero de 2027, en el Shrine Auditorium. Las entradas se venden a través de AXS (axs.com). Con la cita de Los Ángeles arranca la primera gira norteamericana de WayV, que forma parte del 2026 WayV CONCERT TOUR [BORN THIS Way]. Después vienen San José, Grand Prairie y Nueva York.
@@ -33,7 +33,7 @@ WayV, la unidad en chino del proyecto NCT de SM Entertainment, debutó en 2019. 
 
 ## Entradas en AXS
 
-Toda la venta de entradas pasa por AXS. En la página del grupo en axs.com aparecen las fechas estadounidenses, los planos de asientos y las categorías de entradas, así como enlaces al resto de ciudades.
+AXS vende las entradas para los conciertos de Los Ángeles, San José y Grand Prairie, y Ticketmaster las del concierto de Nueva York. En la página del grupo en axs.com aparecen las fechas estadounidenses, los planos de asientos y las categorías de entradas, así como enlaces al resto de ciudades.
 
 AXS suele emitir entradas digitales que se guardan en su aplicación, de modo que en el acceso basta con mostrar el teléfono. Los precios y los posibles paquetes VIP o con acceso a la prueba de sonido figuran en la página de AXS. Como cada recinto tiene su propia ficha de venta, quienes asisten a varias ciudades acostumbran a comprar cada fecha por separado.
 

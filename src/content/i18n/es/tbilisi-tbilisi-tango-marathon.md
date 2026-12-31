@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tbilisi-tbilisi-tango-marathon
-srcHash: '69cd9d23af99'
+srcHash: '4904529e18a8'
 title: 'Tbilisi Tango Marathon: fechas, entradas y sede (Tiflis)'
 description: Las fechas del Tbilisi Tango Marathon son del 22 al 24 de enero de 2027, en Tiflis (Georgia). De viernes a domingo, bailarines llegados de todo el mundo comparten tres jornadas de tango social.
-quickAnswer: Las fechas del Tbilisi Tango Marathon son del 22 al 24 de enero de 2027, en Tiflis (Tbilisi), Georgia. De viernes a domingo, bailarines llegados de todo el mundo comparten tres jornadas de tango social. La organización da a conocer la sede, la inscripción y la información sobre entradas en sus propios canales. Para que los trayectos nocturnos en taxi sean cortos, los bailarines que vienen de fuera suelen alojarse en barrios céntricos como Sololaki o Vera, o bien cerca de la avenida Rustaveli.
+quickAnswer: Las fechas del Tbilisi Tango Marathon son del 22 al 24 de enero de 2027, en Tiflis (Tbilisi), Georgia. De viernes a domingo, bailarines llegados de todo el mundo comparten tres jornadas de tango social. Las milongas son en el número 28 de la calle Lado Asatiani, a cinco minutos de la plaza de la Libertad, y los bailarines se inscriben a través de la escuela organizadora, Tbilisi Tango School. Para que los trayectos nocturnos en taxi sean cortos, los bailarines que vienen de fuera suelen alojarse en barrios céntricos como Sololaki o Vera, o bien cerca de la avenida Rustaveli.
 faq:
   - q: ¿Cuándo es el Tbilisi Tango Marathon en 2027?
     a: Las fechas son del 22 al 24 de enero de 2027, de viernes a domingo, en Tiflis (Georgia).
   - q: ¿Dónde está la sede y cómo se consiguen las entradas?
-    a: La organización da a conocer la sede y los enlaces de inscripción o de entradas en sus canales oficiales. Los maratones de tango suelen funcionar mediante inscripción, a veces con equilibrio entre quienes conducen y quienes siguen.
+    a: La sede está en el número 28 de la calle Lado Asatiani, a cinco minutos de la plaza de la Libertad. Los bailarines se inscriben a través de la escuela organizadora, Tbilisi Tango School, y el pase completo incluye todas las actividades de viernes a domingo.
   - q: ¿Hay clases o solo baile social?
-    a: El evento gira en torno al baile social. Lo habitual en los maratones es encadenar milongas en las que los musicalizadores pasan tango tradicional por tandas, en lugar de ofrecer un programa de talleres.
+    a: 'Predomina el baile social, con cinco milongas entre la noche del viernes y la del domingo. También hay dos clases de danza folclórica de una hora, ambas a las 13:00: folclore argentino el sábado y danza folclórica georgiana el domingo.'
   - q: ¿Qué tiempo hace en Tiflis a finales de enero?
     a: 'Es la época más fría del año: de día las temperaturas quedan algo por encima de cero, de noche bajan de cero y de vez en cuando nieva. Los bailarines suelen llevar un abrigo grueso y ropa ligera para la pista, que está caldeada.'
   - q: ¿Cómo se llega del aeropuerto al centro de Tiflis?
@@ -30,13 +30,15 @@ Un maratón consiste, sobre todo, en una milonga tras otra. Según el formato ha
 
 En los maratones casi nunca hay talleres ni exhibiciones. Lo que se busca son horas de baile con buenos bailarines de otros países. Muchos llegan con un único objetivo: bailar con el mayor número posible de parejas desconocidas antes de que acabe la noche del domingo.
 
-El programa concreto de sesiones, los musicalizadores y los horarios de esta edición los fija la organización. Esa información depende de ella y no de las agendas generales.
+El programa de 2027 incluye cinco milongas. La del viernes es de 21:00 a 3:00 de la madrugada. Tanto el sábado como el domingo hay una de 15:00 a 20:00 y otra de 22:00 a 4:00 de la madrugada. A las 13:00 hay una clase de danza folclórica de una hora: folclore argentino el sábado y danza folclórica georgiana el domingo.
 
 ## Entradas, inscripción y sede
 
-La organización da a conocer las fechas, la sede y los enlaces de inscripción en sus canales oficiales. En Europa y el Cáucaso, los maratones de tango suelen funcionar mediante inscripción y no con venta libre de entradas. Muchos procuran además un equilibrio aproximado entre quienes conducen y quienes siguen, de modo que quienes se apuntan sin pareja a veces pasan a una lista de espera.
+La sede es una sala con suelo de madera en el número 28 de la calle Lado Asatiani, a cinco minutos de la plaza de la Libertad. Los bailarines se inscriben a través de la escuela organizadora, Tbilisi Tango School, y la apertura de la mesa de acreditaciones es el viernes a las 20:00. El pase completo incluye todas las actividades de viernes a domingo. La fiesta previa del jueves y la fiesta posterior del lunes son eventos aparte, cada uno con su propia entrada de pago.
 
-En los eventos equilibrados, las parejas que se inscriben juntas suelen conseguir plaza con más facilidad. El precio y lo que incluye, ya sea el conjunto de las milongas o noches sueltas, figuran en la información de inscripción de la organización, que es la única fuente fiable al respecto.
+En Europa y el Cáucaso, los maratones de tango suelen funcionar mediante inscripción y no con venta libre de entradas. Muchos procuran además un equilibrio aproximado entre quienes conducen y quienes siguen, de modo que quienes se apuntan sin pareja a veces pasan a una lista de espera.
+
+En los eventos equilibrados, las parejas que se inscriben juntas suelen conseguir plaza con más facilidad. El precio figura en la información de inscripción de la organización.
 
 ## En la pista: cabeceo, ronda y tanda
 

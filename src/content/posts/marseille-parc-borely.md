@@ -72,7 +72,7 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekday mornings between 7am and 10am are calmest. On weekends the quiet window is shorter, roughly 7am to 9am, before crowds build from 10am onward.
   - q: How do I get to Parc Borély without a car?
-    a: Tram line 3 and several bus routes stop near the park, and the Rond-Point du Prado stop links to Marseille's metro if you're coming from the city center.
+    a: Take metro line 2 to Rond-Point du Prado, then bus 19 or 83 to the Parc Borély stop.
   - q: How long should I plan for a visit?
     a: A relaxed loop through the formal garden, the lake and the botanical garden takes about 90 minutes. Add more if you rent a boat or stop at the lakeside café. Book the botanical garden in advance and show the QR code from your confirmation email at the entrance.
   - q: What else is nearby?
@@ -84,7 +84,7 @@ updatedDate: '2026-12-31'
 
 ## What you're actually looking at
 
-Parc Borély is a former private estate built around a château, now handed over entirely to the public. The château itself dates to the 1760s, commissioned by a wealthy Marseille merchant family, the Borély, who made their money in trade with the West Indies.
+Parc Borély is a former private estate built around a château, now handed over entirely to the public. The château itself dates to the 1760s, commissioned by a wealthy Marseille merchant family, the Borély, who made their money in sea trade with Egypt and the East.
 
 The park expanded around it over the following century, eventually folding in an English-style landscape garden, a formal French garden, a botanical garden and a horse racetrack. That mix of styles is still the whole point of a visit: you walk from clipped symmetry into looser, wooded paths within a few hundred meters.
 
@@ -106,7 +106,7 @@ Outside those hours, especially on a sunny weekend afternoon, expect to share be
 
 ## Getting there and getting around
 
-The park sits at Av. du Parc Borély, 13008 Marseille, close to the Prado beaches on the city's southern coastline. Tram line 3 and several bus lines serve the area; the Rond-Point du Prado stop connects you to the metro system if you're coming from the center.
+The park sits at Av. du Parc Borély, 13008 Marseille, close to the Prado beaches on the city's southern coastline. From the center, take metro line 2 to Rond-Point du Prado, then bus 19 or 83 to the Parc Borély stop.
 
 Once inside, the park is flat and easy to walk, but it's large enough that a loop covering the château, formal garden, lake and botanical garden takes a good hour and a half at an unhurried pace. Renting bikes or bringing your own is common, since paved paths run the length of the grounds.
 

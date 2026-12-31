@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-fenerbahce-beko-vs-real-madrid-euroleague
-srcHash: '7498d1e018d3'
+srcHash: '72ee84f02669'
 title: 'Fenerbahçe Beko - Real Madrid (Euroliga): fechas, entradas y pabellón en Estambul'
 description: El Fenerbahçe Beko - Real Madrid de la Euroliga es un partido de fase regular con fecha del 29 de enero de 2027. Se disputa en el Ülker Sports and Event Hall, situado en Ataşehir, en la orilla asiática de Estambul.
 quickAnswer: El Fenerbahçe Beko - Real Madrid de la Euroliga es un partido de fase regular con fecha del 29 de enero de 2027. Se disputa en el Ülker Sports and Event Hall, situado en Ataşehir, en la orilla asiática de Estambul. Euroleague Basketball publica el calendario y los enlaces de venta de entradas en euroleaguebasketball.net.
@@ -20,7 +20,7 @@ faq:
 
 ## Amarillo y azul marino frente al blanco
 
-Pocas citas del calendario de la Euroliga tienen tanto peso como esta. El Fenerbahçe Beko es el equipo de baloncesto con más afición de Estambul y conquistó la Euroliga en 2017, en una Final Four disputada en su propia ciudad. Enfrente está el Real Madrid, el club más laureado de la historia de la competición: nadie ha ganado más títulos europeos que él.
+Pocas citas del calendario de la Euroliga tienen tanto peso como esta. El Fenerbahçe Beko, que en la temporada 2026–27 figura en la Euroliga como Fenerbahçe Tarfin, es el equipo de baloncesto con más afición de Estambul. Conquistó la Euroliga en 2017, en una Final Four disputada en su propia ciudad. Enfrente está el Real Madrid, el club más laureado de la historia de la competición: nadie ha ganado más títulos europeos que él.
 
 La fecha del partido, correspondiente a la fase regular, es el 29 de enero de 2027. La competición está organizada por Euroleague Basketball. Cada visita del Real Madrid a Estambul suele reunir una de las mayores entradas de la temporada, y el ruido de las gradas crece en la misma proporción.
 

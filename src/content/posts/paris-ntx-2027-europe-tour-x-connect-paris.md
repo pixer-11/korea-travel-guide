@@ -40,7 +40,7 @@ faq:
     a: The Canal Saint-Martin, with its footbridges and lock-side cafés, is a couple of minutes' walk away. Rue de Lancry and Place de la République have plenty of places to eat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## One night on rue Yves Toudic
@@ -64,7 +64,7 @@ Weeknight Métro service finishes at around 1am. After that, Noctilien night bus
 
 ## Queues, bags and the standing floor
 
-French venues run a Vigipirate bag search at the door, so the line moves through security before it reaches the hall. Fans at small K-pop shows in Paris often queue along the pavement for hours before doors. That's because on the standing floor, your place in the queue usually decides your place at the barrier.
+French venues run a Vigipirate bag search at the door, so the line moves through security before it reaches the hall. Fans at small K-pop shows in Paris often queue along the pavement for hours before doors. That's because on the standing floor, your place in the queue usually decides your place at the barrier. The Paris date also has an early-entry general admission ticket.
 
 What attendees usually bring:
 
@@ -72,7 +72,7 @@ What attendees usually bring:
 - A small bag, since big backpacks slow down the search and get in the way on a packed floor
 - A warm layer for the pavement queue, because late-January evenings in Paris are cold and it's dark by about 5:30pm
 
-A "bonjour" to the security staff is expected and goes a long way. Fan chants are usually shared on fan accounts before the tour, and the Paris crowd tends to know them. NTX's agency and the tour promoter are the sources for door times, entry rules and ticket links.
+A "bonjour" to the security staff is expected and goes a long way. Fan chants are usually shared on fan accounts before the tour, and the Paris crowd tends to know them. Tickets for the Paris date are on Shotgun, with both standard and early-entry general admission. The VIP add-ons there do not include the admission ticket.
 
 ## Before and after, by the canal
 

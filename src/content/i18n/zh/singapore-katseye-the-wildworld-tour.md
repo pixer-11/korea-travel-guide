@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-katseye-the-wildworld-tour
-srcHash: '822fb7c8f9a8'
+srcHash: 'f24c567552db'
 title: KATSEYE The Wildworld Tour新加坡站：日期、门票与场馆
 description: KATSEYE The Wildworld Tour新加坡站日期为2027年2月10日，场馆为位于加冷（Kallang）的新加坡室内体育馆。
 quickAnswer: KATSEYE The Wildworld Tour新加坡站日期为2027年2月10日，场馆为位于加冷（Kallang）的新加坡室内体育馆（Singapore Indoor Stadium）。门票与座位图在Ticketmaster新加坡官网（ticketmaster.sg）发布，距离最近的是环线上的体育场地铁站（Stadium MRT）。
@@ -15,7 +15,7 @@ faq:
   - q: 场馆附近有什么吃饭的地方？
     a: 加冷波浪购物中心（Kallang Wave Mall）位于The Kallang园区内，里面有连锁餐厅和休闲餐馆。想吃小贩美食，可以打车往东不远去旧机场路熟食中心（Old Airport Road Food Centre）。
   - q: 哪些物品可以带进场馆？
-    a: 场馆禁止携带尺寸超过35 × 20 × 30 cm的包袋入场，完整的违禁物品清单公布在The Kallang官网上。大多数粉丝使用Ticketmaster应用里的电子票入场。
+    a: 场馆禁止携带尺寸超过35 × 20 × 30 cm的包袋入场，完整的违禁物品清单公布在The Kallang官网上。门票仅提供手机版，须用手机浏览器访问ticketmaster.sg查看门票。不接受截图。
 ---
 
 ## 加冷的一夜
@@ -48,7 +48,7 @@ KATSEYE是一支全球化女子组合，出身于HYBE与格芬唱片（Geffen Re
 
 ## 粉丝们的演出夜
 
-新加坡的演唱会观众很守秩序，排队意识强，不用人招呼就会自觉排好队，也会沿着工作人员在入口处设置的围栏行进。大多数人用Ticketmaster应用里的电子票过安检，因此手机电量充足比打印确认单更要紧。
+新加坡的演唱会观众很守秩序，排队意识强，不用人招呼就会自觉排好队，也会沿着工作人员在入口处设置的围栏行进。门票仅提供手机版，须用手机浏览器访问ticketmaster.sg查看门票。由于不接受截图，手机电量充足比打印确认单更要紧。
 
 演出当晚的常见惯例：
 
@@ -57,7 +57,7 @@ KATSEYE是一支全球化女子组合，出身于HYBE与格芬唱片（Geffen Re
 - **支付**：加冷波浪购物中心及周边大部分餐饮店都能用非接触式银行卡和手机钱包付款。
 - **场馆规定**：禁止携带尺寸超过35 × 20 × 30 cm的包袋入场。完整的违禁物品清单公布在The Kallang官网上。
 
-把手机高高举起录完整首歌，会挡住后排观众的视线。在这里，只拍短片段是大家默认的礼貌。
+把手机高高举起录完整首歌，会挡住后排观众的视线。禁止专业摄影、录像和在社交媒体上直播。
 
 ## 开场前后去哪吃
 

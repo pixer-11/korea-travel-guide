@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-doh-kyung-soo-day-off-tour
-srcHash: '4e53be849994'
+srcHash: 'c6c5739c90a4'
 title: 'Gira [DAY OFF] de Doh Kyung Soo: fechas, entradas y recinto (Singapur)'
 description: La fecha en Singapur de la gira [DAY OFF] de Doh Kyung Soo es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, situado en Kallang junto al Estadio Nacional.
 quickAnswer: La fecha en Singapur de la gira [DAY OFF] de Doh Kyung Soo es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, situado en Kallang junto al Estadio Nacional (National Stadium). La estación más cercana es Stadium, de la línea Circle del MRT. Las entradas se venden únicamente a través del vendedor autorizado por el promotor y nunca mediante publicaciones de reventa entre fans.
@@ -60,7 +60,7 @@ El aire acondicionado del recinto está muy frío. Tras el calor del exterior, m
 
 **Colas de mercancía oficial.** Los puestos de mercancía oficial suelen abrir varias horas antes del concierto. Mucho antes de la apertura de puertas, la cola ya serpentea por la explanada, y las tallas y los artículos más populares suelen agotarse primero. En los puestos se acepta habitualmente el pago con tarjeta y sin contacto.
 
-**Móviles y cámaras.** Las normas de grabación las fija el promotor y figuran en las condiciones de la entrada. En los conciertos en pabellones de Singapur se suele denegar el acceso con cámaras de objetivo intercambiable, y los acomodadores sí recorren los pasillos.
+**Móviles y cámaras.** El recinto no permite entrar con cámaras, GoPro, iPads, tabletas ni palos para selfis. También están prohibidas la fotografía y la grabación de vídeo profesionales, así como las retransmisiones en directo. Los menores de cinco años no pueden entrar y, a partir de los cinco años, cada niño necesita su propia entrada.
 
 **Cánticos de fans.** Las EXO-L forman un fandom ruidoso, pero con las canciones más tranquilas de D.O. se hace el silencio. El público suele contenerse durante la balada y estallar con la última nota.
 

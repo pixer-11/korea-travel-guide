@@ -1,6 +1,6 @@
 ---
 title: "National Museum of Australia: Canberra Travel Guide (4.5★)"
-description: The National Museum of Australia sits on the Acton Peninsula in Canberra, on the shore of Lake Burley Griffin, and covers 50,000 years of Australian history in one riverside building. 4.5★ (8,760 reviews). What visitors say, hours, and tips.
+description: The National Museum of Australia sits on the Acton Peninsula in Canberra, on the shore of Lake Burley Griffin, and covers Australian history from the First Peoples to today in one riverside building. 4.5★ (8,760 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "attraction"
@@ -56,20 +56,21 @@ place:
 tags:
   - "canberra"
   - "museum"
-quickAnswer: "The National Museum of Australia sits on the Acton Peninsula in Canberra, on the shore of Lake Burley Griffin, and covers 50,000 years of Australian history in one riverside building. It's open 9am to 5pm every day. Weekdays are calm all day, while on weekends you should arrive between 9am and 10am, before the 11am–5pm crush."
+quickAnswer: The National Museum of Australia sits on the Acton Peninsula in Canberra, on the shore of Lake Burley Griffin, and covers Australian history from the First Peoples to today in one riverside building. It's open 9am to 5pm every day except Christmas Day. Weekdays are calm all day, while on weekends you should arrive between 9am and 10am, before the 11am–5pm crush.
 faq:
-  - q: "When is the quietest time to visit the National Museum of Australia?"
-    a: "Weekdays are quiet the whole time it's open, 9am–5pm. On weekends, only 9am–10am is calm. Avoid 11am–5pm on Saturdays and Sundays, when it's busiest."
-  - q: "What are the opening hours?"
-    a: "It's open every day from 9am to 5pm, weekends included."
-  - q: "How long should I spend there?"
-    a: "Allow two to three hours for the main permanent galleries and the Garden of Australian Dreams. Add more time if you're booking a special exhibition."
-  - q: "How do I get there from central Canberra?"
-    a: "The museum is on Lawson Crescent on the Acton Peninsula, about 2km west of Civic. It's roughly a half-hour walk through the ANU campus and along Lake Burley Griffin. There's also on-site parking, so check the official website for current details."
-  - q: "What else is nearby?"
-    a: "The National Film and Sound Archive is also in Acton, and the ANU campus is next door. Across Lake Burley Griffin you'll find the National Library and the Parliamentary Triangle."
+  - q: When is the quietest time to visit the National Museum of Australia?
+    a: Weekdays are quiet the whole time it's open, 9am–5pm. On weekends, only 9am–10am is calm. Avoid 11am–5pm on Saturdays and Sundays, when it's busiest.
+  - q: What are the opening hours?
+    a: It's open from 9am to 5pm every day except Christmas Day, weekends included.
+  - q: How long should I spend there?
+    a: Allow two to three hours for the main permanent galleries and the Garden of Australian Dreams. Add more time if you're booking a special exhibition.
+  - q: How do I get there from central Canberra?
+    a: The museum is on Lawson Crescent on the Acton Peninsula, about 2km west of Civic. It's roughly a half-hour walk through the ANU campus and along Lake Burley Griffin. There's also on-site parking, so check the official website for current details.
+  - q: What else is nearby?
+    a: The National Film and Sound Archive is also in Acton, and the ANU campus is next door. Across Lake Burley Griffin you'll find the National Library and the Parliamentary Triangle.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A building that argues with you
@@ -82,7 +83,7 @@ Inside, the galleries tell Australia's story from deep Indigenous time through c
 
 Give yourself two to three hours. The permanent galleries are large, so choose before you wander. Worth prioritising:
 
-- **First Australians gallery:** Aboriginal and Torres Strait Islander objects, art and stories, the core of the museum's 50,000-year span.
+- **First Australians gallery:** Aboriginal and Torres Strait Islander objects, art and stories, from the peoples who have lived on the continent for at least 65,000 years.
 - **Phar Lap's heart:** the enormous heart of the champion racehorse, kept here while his hide is in Melbourne.
 - **Holden Prototype No. 1:** the car behind Australia's home-built motoring story.
 - **Garden of Australian Dreams:** best seen from the upper walkways, where the map pattern reads clearly.

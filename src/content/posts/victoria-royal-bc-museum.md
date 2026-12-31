@@ -61,7 +61,7 @@ faq:
   - q: How do I get to the Royal BC Museum from the ferry?
     a: The Victoria Clipper and the Coho ferry both dock on Belleville Street, a short walk away. From BC Ferries' Swartz Bay terminal, take a BC Transit bus into downtown and then walk south past the Fairmont Empress.
   - q: What are the opening hours?
-    a: It is open 10am to 5pm every day of the week. Hours change through the year and on holidays, so check the official website before you go.
+    a: It is open 10am to 5pm every day except December 25 and January 1. Hours change through the year and on holidays, so check the official website before you go.
   - q: What is near the Royal BC Museum?
     a: Thunderbird Park's totem poles, Helmcken House and the Netherlands Centennial Carillon are on the museum grounds. The BC Parliament Buildings are next door, the Fairmont Empress is across the street and Beacon Hill Park is about ten minutes south.
 aiGenerated: true

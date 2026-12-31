@@ -93,7 +93,7 @@ For central Kyoto, take a bus from Kinkaku-ji to Kitaoji Station, then change to
 
 ## What to see
 
-The visit follows a single, one-way path through the garden. You can't backtrack, so pace yourself. The classic view comes almost immediately after entry: the pavilion across the pond, with Fujishima and other small islets in the water and pine trees framing the shot from the viewing area near the entrance. Keep going and the path climbs past Ryumon waterfall, the Anmintaku pond, and a small Fudo Myo-o hall, before reaching a tea house (Sekkatei) added in the Edo period.
+The visit follows a single, one-way path through the garden. You can't backtrack, so pace yourself. The classic view comes almost immediately after entry: the pavilion across the pond, with Fujishima and other small islets in the water and pine trees framing the shot from the viewing area near the entrance. Keep going and the path climbs past Ryumon waterfall and the Anmintaku pond to a tea house (Sekkatei) added in the Edo period, with a small Fudo Myo-o hall after it.
 
 The whole loop, including photo stops, takes 30–45 minutes for most visitors. You can only view the pavilion from the surrounding garden paths.
 

@@ -25,17 +25,18 @@ tags:
 quickAnswer: The Portofino Marathon is a coastal road race finishing in Santa Margherita Ligure, Italy, and the 2027 date is January 31. The course follows the Ligurian shore from Rapallo to Santa Margherita Ligure. Runners enter through the race organiser, and spectators watch from the public seafront roads without a ticket.
 faq:
   - q: When is the 2027 Portofino Marathon?
-    a: The date for the 2027 edition is January 31, 2027. The course runs along the Ligurian coast from Rapallo to Santa Margherita Ligure.
+    a: The date for the 2027 edition is January 31, 2027. The start is at 9:15am in Rapallo, and the course runs along the Ligurian coast to Santa Margherita Ligure.
   - q: Do spectators need tickets?
     a: No. The race uses public roads and seafront promenades, so anyone can watch from the roadside. Runners enter through the race organiser's official website, which carries entry categories and fees.
   - q: How do I get to Santa Margherita Ligure on race day?
     a: The train is the simplest option. Santa Margherita Ligure–Portofino and Rapallo stations are both on the Genoa–La Spezia coastal line, and regional trains from Genoa take well under an hour. Road closures make driving along the shore slow.
   - q: Where is a good spot to watch?
-    a: Rapallo's seafront near the small castle is good for the early kilometres. Santa Margherita's harbour front works well for the finish. The shore road between the two towns gives open sea views.
+    a: Rapallo's seafront near the small castle is good for the early kilometres. The finish is at Piazza Martiri della Libertà in Santa Margherita. The shore road between the two towns gives open sea views.
   - q: What is the weather like in late January?
     a: It is usually mild for winter, with cool and often bright days. Mornings by the water can feel chilly in the wind, so spectators usually wear layers.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A marathon along the Gulf of Tigullio
@@ -54,9 +55,9 @@ Late January on the Riviera di Levante is usually mild by European winter standa
 
 ## Entries, bibs and what "tickets" means here
 
-At a road race, the "ticket" is a runner's entry. Race numbers, entry categories and the course map come from the race organiser through its official race website. Entry fees vary by category and by when runners sign up.
+At a road race, the "ticket" is a runner's entry. Race numbers, entry categories and the course map come from the race organiser through its official race website. Entry fees vary by category and by when runners sign up. Marathon entrants must have been born in 2007 or earlier. Runners with a RUNCARD also need a medical certificate for competitive athletics, while foreign runners who live abroad and have no club can enter the non-competitive category by sending in the organiser's signed waiver.
 
-Spectators need no ticket at all. The course uses public roads and promenades, so anyone can stand along the barriers and cheer. Runners usually collect their bib and race pack in the days before the start, at a location the organiser sets out in its race information.
+Spectators need no ticket at all. The course uses public roads and promenades, so anyone can stand along the barriers and cheer. Bibs and race packs are given out in two places. On Saturday January 30 it is the middle school on Piazza Roccatagliata in Santa Margherita Ligure, from 10am to 8pm. On race day it is the Chiosco della Musica on the Rapallo seafront, from 7am to 8:45am.
 
 ## Getting to Santa Margherita Ligure
 
@@ -75,7 +76,7 @@ Locals treat race morning like a long seaside breakfast. They pick a spot near a
 Good viewing points include:
 
 - **Rapallo's seafront**, near the small seaside castle, for the early kilometres.
-- **Santa Margherita's harbour front**, where runners come in towards the finish.
+- **Santa Margherita's harbour front**, where runners come in towards the finish at Piazza Martiri della Libertà.
 - **The shore road between the towns**, for runners strung out against the water.
 
 Cheering is warm but simple: *"Forza!"* or *"Dai!"* works for anyone. Spectators usually wear layers and bring something warm to drink. The wind off the gulf feels colder than the temperature suggests.

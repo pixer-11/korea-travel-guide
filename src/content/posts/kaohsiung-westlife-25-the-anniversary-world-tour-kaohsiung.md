@@ -17,14 +17,14 @@ eventFactsAsked: true
 tags:
   - kaohsiung
   - event
-quickAnswer: 'Westlife 25: The Anniversary World Tour Kaohsiung is dated January 30, 2027, a Saturday, at Kaohsiung Arena in the city''s Zuoying District. The venue is a short walk from Exit 5 of Kaohsiung Arena Station (R14) on the MRT Red Line, which also serves the airport and the high-speed rail station. Tickets for Taiwanese arena shows usually go through the big local platforms.'
+quickAnswer: 'Westlife 25: The Anniversary World Tour Kaohsiung is dated January 30, 2027, a Saturday, at Kaohsiung Arena in the city''s Zuoying District. The venue is a short walk from Exit 5 of Kaohsiung Arena Station (R14) on the MRT Red Line, which also serves the airport and the high-speed rail station. Tickets are sold on tixCraft, the only official ticketing platform for this concert.'
 faq:
   - q: When and where is Westlife playing in Kaohsiung?
     a: The concert starts at 7:30pm on Saturday, January 30, 2027, at Kaohsiung Arena (高雄巨蛋) on Bo'ai Road in Zuoying District. It is part of Westlife's 25th Anniversary World Tour.
   - q: How do I get to Kaohsiung Arena by public transport?
     a: Take the MRT Red Line to Kaohsiung Arena Station (R14) and walk to the venue from Exit 5. The same line runs direct from Kaohsiung International Airport (R4) and from Zuoying (R16), where the high-speed rail from Taipei arrives.
-  - q: Where are tickets sold for concerts at Kaohsiung Arena?
-    a: Big concerts in Taiwan usually sell through local platforms such as tixCraft, KKTIX or ibon. The promoter picks the platform for each show, and that seller's page carries the seat map and prices. Fans generally avoid unofficial resale.
+  - q: Where are tickets for this concert sold?
+    a: The promoter, Live Nation Taiwan, names tixCraft as the only official ticketing platform. The promoter picks the platform for each show, and that seller's page carries the seat map and prices. Fans generally avoid unofficial resale.
   - q: Where can I eat near Kaohsiung Arena before the show?
     a: Ruifeng Night Market is a short walk away and is busy on Saturday evenings. Look for grilled squid, oyster omelettes and bubble tea. The adjoining Hanshin Arena shopping mall has an indoor food court.
   - q: What is the weather like in Kaohsiung in late January?
@@ -57,13 +57,7 @@ The 25th anniversary tour brings that catalogue to Kaohsiung Arena, the oval dom
 
 The facts are simple. The Kaohsiung concert starts at 7:30pm on Saturday, January 30, 2027, at Kaohsiung Arena. It is part of Westlife's 25th Anniversary World Tour.
 
-Big arena concerts in Taiwan are usually sold through a small group of local platforms:
-
-- **tixCraft** (拓元售票), a common choice for international pop tours
-- **KKTIX**, widely used for concerts and events
-- **ibon**, which also prints tickets at kiosks inside 7-Eleven stores
-
-The promoter decides which platform carries a given show, and that seller's page holds the seat map and pricing. Resale outside official channels is a known problem at popular Taiwanese concerts. Fans generally stick to the named seller.
+The promoter, Live Nation Taiwan, names **tixCraft** (拓元售票) as the only official ticketing platform for this concert. Its page holds the seat map and pricing. Resale outside official channels is a known problem at popular Taiwanese concerts. Fans generally stick to the named seller.
 
 ## Inside Kaohsiung Arena
 

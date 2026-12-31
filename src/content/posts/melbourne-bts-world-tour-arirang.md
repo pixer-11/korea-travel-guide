@@ -104,7 +104,7 @@ Fan chants are part of the show. Korean fans shout members' names in set orders 
 A few practical habits work here:
 
 - **Payment:** card and phone payments are the norm at Melbourne venues and on public transport top-ups
-- **Myki:** outside the Free Tram Zone, trains and trams need a myki card or mobile myki
+- **Fares:** outside the Free Tram Zone, trains and trams take a myki card, mobile myki or a contactless Visa or Mastercard
 - **Bags:** nothing larger than A3 is allowed in
 - **Re-entry:** tickets are scanned on the way out and again at the gate printed on them
 - **Merch:** official merchandise queues tend to be longest on show days, so many fans shop on a non-show day if a pre-sale booth runs

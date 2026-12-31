@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goa-naval-aviation-museum
-srcHash: '5d94966287f4'
+srcHash: '77dc05170f2a'
 title: 'Museo de Aviación Naval: Guía de viaje de Goa (4.6★)'
 description: 'El Museo de Aviación Naval se encuentra en Bogmalo Road, cerca de Dabolim, a un breve trayecto del aeropuerto de Goa, y es el único museo de su tipo en Asia. 4.6★ (7,705 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Aviación Naval se encuentra en Bogmalo Road, cerca de Dabolim, a un breve trayecto del aeropuerto de Goa, y es el único museo de su tipo en Asia. Reserva entre 90 minutos y dos horas para recorrer el parque de aviones al aire libre, con cazas y helicópteros retirados del servicio, y la galería interior que repasa la historia de la aviación naval india desde 1951. Cierra los lunes, y los fines de semana se llena entre las 11am y las 5pm, así que lo ideal es ir un día de semana por la mañana, justo después de la apertura a las 9:30am.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Aquí se viene por la escala, no por la sutileza. Un caza Sea Harrier retirado del servicio se alza con el morro hacia arriba sobre un pedestal junto a la entrada, y detrás de él hay un jardín repleto de helicópteros, misiles y unidades de radar dados de baja a los que puedes acercarte y tocar.
+Aquí se viene por la escala, no por la sutileza. Nada más cruzar la puerta principal, te recibe un enorme avión Super Constellation. Por el césped que lo rodea se reparten helicópteros, cazas, misiles y unidades de radar dados de baja a los que puedes acercarte hasta quedar justo al lado.
 
 Este es el único museo en Asia dedicado exclusivamente a la aviación naval, y el entorno hace la mitad del trabajo: palmeras, aire con olor a mar, y la pista del aeropuerto de Dabolim visible no muy lejos.
 

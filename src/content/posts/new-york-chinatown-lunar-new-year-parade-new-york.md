@@ -35,7 +35,7 @@ faq:
   - q: Do I need tickets to watch the parade?
     a: No. It's a public street parade, and spectators watch from the sidewalks along the route. The Better Chinatown Society, the long-time organiser, publishes route details on its site.
   - q: Which subway station is closest?
-    a: Canal Street station (J, Z, N, Q, R, W, 6) is the main stop for Chinatown. Grand Street (B, D) and East Broadway (F) serve the eastern side of the neighbourhood.
+    a: Canal Street station is the main stop for Chinatown, with the J, N, Q, R and 6 trains on a Sunday. Grand Street (D on Sundays) and East Broadway (F) serve the eastern side of the neighbourhood.
   - q: What will I see in the parade?
     a: Lion and dragon dancers, floats and marching bands. The lion dance troupes, with their drums, cymbals and gongs, are the highlight for most of the crowd.
   - q: What is there to do nearby after the parade?
@@ -43,6 +43,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 ## Drums on Mott Street
@@ -66,8 +67,8 @@ The lions are the crowd favourites. They tend to pause, shake their heads and pl
 
 The subway is the only sensible way in. Streets on and around the route close to traffic, and parking in lower Manhattan is scarce on an ordinary day.
 
-- **Canal Street station**: served by the J, Z, N, Q, R, W and 6 trains, it sits on the western edge of Chinatown.
-- **Grand Street station** (B, D): drops you near Sara D. Roosevelt Park on the eastern side.
+- **Canal Street station**: served on Sundays by the J, N, Q, R and 6 trains, it sits on the western edge of Chinatown. The W and Z run on weekdays only.
+- **Grand Street station** (D; the B runs on weekdays only): drops you near Sara D. Roosevelt Park on the eastern side.
 - **East Broadway station** (F): handy for the Manhattan Bridge end of the neighbourhood.
 
 Chinatown is compact. From Canal Street, Mott Street is a few minutes' walk east, and most of the neighbourhood's core lies between Canal Street, the Bowery and East Broadway.

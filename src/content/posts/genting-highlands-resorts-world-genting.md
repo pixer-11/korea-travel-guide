@@ -42,7 +42,7 @@ faq:
   - q: What's the best time to avoid crowds?
     a: Weekday mornings are calmest. Genting SkyWorlds normally opens from 10am to 6pm and closes on Tuesdays except during Malaysian public and school holidays. Weekends, Malaysian school holidays, and public holidays bring the heaviest lines for both the cable car and the theme parks.
   - q: Is there a dress code for the casino?
-    a: Yes, smart-casual is required and shorts, sandals, and sleeveless tops are typically not allowed; there's also a minimum age requirement, so bring ID.
+    a: Yes, smart-casual is required and shorts, sandals, and sleeveless tops are typically not allowed; guests also have to be at least 21, so bring ID. Muslim citizens of Malaysia are not admitted.
   - q: What should I pack given the mountain elevation?
     a: A light jacket or sweater — at roughly 1,800 meters, Genting Highlands is noticeably cooler and mistier than Kuala Lumpur, even in tropical Malaysia.
 aiGenerated: true
@@ -64,7 +64,7 @@ You can also drive straight up the mountain road if you'd rather skip the cable 
 
 ## What to see and do
 
-At the top, the resort splits roughly into a casino and hotel core, Skytropolis Indoor Theme Park and Genting SkyWorlds, the outdoor theme park with rides and viewpoints. Genting SkyWorlds normally opens from 10am to 6pm and closes on Tuesdays except during Malaysian public and school holidays. The casino operates 24 hours and enforces a smart-casual dress code and a minimum age requirement, so bring ID.
+At the top, the resort splits roughly into a casino and hotel core, Skytropolis Indoor Theme Park and Genting SkyWorlds, the outdoor theme park with rides and viewpoints. Genting SkyWorlds normally opens from 10am to 6pm and closes on Tuesdays except during Malaysian public and school holidays. The casino operates 24 hours and enforces a smart-casual dress code and a minimum age of 21, so bring ID.
 
 Beyond the gaming floor, families tend to gravitate toward the indoor rides on cooler or rainy days, since the mountaintop weather can turn misty or wet with little warning. Food courts and mall-style dining sprawl across several linked buildings, so budget time simply for walking between zones.
 

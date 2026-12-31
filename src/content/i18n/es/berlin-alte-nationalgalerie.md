@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-alte-nationalgalerie
-srcHash: 'd51600e28764'
+srcHash: '9c2b66516a6b'
 title: 'Alte Nationalgalerie: guía de viaje de Berlín (4.5★)'
 description: En la Isla de los Museos, en el distrito berlinés de Mitte, se alza la Alte Nationalgalerie, un museo de arte con forma de templo que alberga obras de Caspar David Friedrich, Adolph Menzel y una notable selección de impresionistas franceses. Con 4.5★ (10,303 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la Isla de los Museos, dentro del distrito berlinés de Mitte, se levanta la Alte Nationalgalerie, un museo de arte con forma de templo que custodia obras de Caspar David Friedrich, Adolph Menzel y una notable selección de impresionistas franceses. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Como los fines de semana entre las 11:00 y las 18:00 suelen ser las horas de mayor afluencia, conviene ir entre semana o presentarse en la puerta a las 10:00.
@@ -73,4 +73,4 @@ En los museos, los berlineses suelen guardar silencio y mantenerse a cierta dist
 
 Todo lo que rodea la galería queda a pocos minutos a pie. Justo al lado se encuentra el Neues Museum, que alberga el busto de Nefertiti. Frente al Lustgarten se halla el Altes Museum, con sus antigüedades clásicas, y en el extremo norte de la isla, allí donde el Spree se bifurca, se alza el Bode-Museum.
 
-La Catedral de Berlín (Berliner Dom), coronada por su cúpula, cierra el Lustgarten por el sur, y desde el paseo de su tejado se domina toda la isla. En la James-Simon-Galerie, el centro de visitantes flanqueado por columnatas, se venden las entradas y se ofrece información sobre toda la isla. Para tomar un café o comer, cruce el río hasta los cafés que rodean Hackescher Markt.
+La Catedral de Berlín (Berliner Dom), coronada por su cúpula, se alza en el lado este del Lustgarten, y desde el paseo de su tejado se domina toda la isla. En la James-Simon-Galerie, el centro de visitantes flanqueado por columnatas, se venden las entradas y se ofrece información sobre toda la isla. Para tomar un café o comer, cruce el río hasta los cafés que rodean Hackescher Markt.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: las-palmas-de-gran-canaria-canary-islands-music-festival-festival-de-musica-de-c
-srcHash: '0c855ccf3a7f'
+srcHash: 'b5b208fba52b'
 title: 'Festival de Música de Canarias: fechas, entradas y sede (Las Palmas de Gran Canaria)'
-description: Las fechas de la edición de 2027 del Festival de Música de Canarias en Las Palmas de Gran Canaria son del 9 de enero al 4 de febrero. Los conciertos tienen como sede el Auditorio Alfredo Kraus, en el extremo suroeste de la playa de Las Canteras.
-quickAnswer: Las fechas de la edición de 2027 del Festival de Música de Canarias en Las Palmas de Gran Canaria son del 9 de enero al 4 de febrero. Los conciertos tienen como sede el Auditorio Alfredo Kraus, en el extremo suroeste de la playa de Las Canteras. El organizador publica las entradas y el calendario de conciertos en auditorioalfredokraus.es.
+description: 'El programa del Festival de Música de Canarias en Las Palmas de Gran Canaria incluye 14 conciertos entre el 9 de enero y el 2 de febrero de 2027: ocho en el Auditorio Alfredo Kraus, en la playa de Las Canteras, cuatro en el Teatro Guiniguada y dos en el Teatro Pérez Galdós.'
+quickAnswer: 'El programa del Festival de Música de Canarias en Las Palmas de Gran Canaria incluye 14 conciertos entre el 9 de enero y el 2 de febrero de 2027: ocho en el Auditorio Alfredo Kraus, en la playa de Las Canteras, cuatro en el Teatro Guiniguada y dos en el Teatro Pérez Galdós. El programa y las entradas están en la página del festival, icdcultural.org/fimc-2027.'
 faq:
   - q: ¿Cuáles son las fechas del Festival de Música de Canarias de 2027?
-    a: Las fechas de la edición de 2027 son del 9 de enero al 4 de febrero. En Las Palmas de Gran Canaria, los conciertos tienen como sede el Auditorio Alfredo Kraus.
+    a: Las fechas del festival en el conjunto de las islas son del 9 de enero al 4 de febrero y las de los conciertos en Las Palmas de Gran Canaria, del 9 de enero al 2 de febrero. Los conciertos del Auditorio Alfredo Kraus son los días 9, 13, 23, 26, 29 y 31 de enero y 1 y 2 de febrero. Los del Teatro Guiniguada son los días 16, 20, 22 y 25 de enero y los del Teatro Pérez Galdós, el 12 y el 28 de enero.
   - q: ¿Dónde se publican las entradas y el calendario de conciertos?
-    a: La web del Auditorio Alfredo Kraus, auditorioalfredokraus.es, publica las entradas y el programa de cada concierto. Allí figuran también los precios, junto a cada concierto.
+    a: El festival publica el programa completo y vende las entradas en su página, icdcultural.org/fimc-2027. Las tres salas de Las Palmas también cuentan con taquilla propia.
   - q: ¿Cómo se llega al Auditorio Alfredo Kraus?
     a: El auditorio se encuentra en el extremo occidental de la playa de Las Canteras. Desde los hoteles de la playa o de los alrededores del Parque Santa Catalina se puede ir a pie por el Paseo de Las Canteras. Las guaguas amarillas de Guaguas Municipales dan servicio al barrio de Guanarteme, situado justo detrás, y en taxi el trayecto desde Santa Catalina es muy corto.
   - q: ¿Qué ropa conviene llevar a un concierto del festival?
@@ -22,7 +22,7 @@ faq:
 
 Del 9 de enero al 4 de febrero: esas son las fechas de la edición de 2027, que abarca casi cuatro semanas. El Festival de Música de Canarias es una cita invernal de carácter anual. Dedicado a la música clásica y orquestal, con proyección internacional, existe desde 1985, lo que lo sitúa entre los festivales de música de invierno más veteranos de Europa.
 
-Su gran atractivo es el calendario. En enero, la mayoría de las salas de conciertos europeas quedan sumidas en el frío y la oscuridad. Aquí, en cambio, basta una chaqueta ligera para ir a escuchar una sinfonía, paseando junto a los surfistas de la playa. En Las Palmas, los conciertos de 2027 tienen como sede el Auditorio Alfredo Kraus.
+Su gran atractivo es el calendario. En enero, la mayoría de las salas de conciertos europeas quedan sumidas en el frío y la oscuridad. Aquí, en cambio, basta una chaqueta ligera para ir a escuchar una sinfonía, paseando junto a los surfistas de la playa. En 2027, ocho de los 14 conciertos de Las Palmas tienen como sede el Auditorio Alfredo Kraus. Los otros seis se reparten entre dos teatros del casco antiguo: cuatro en el Teatro Guiniguada, en Vegueta, y dos en el Teatro Pérez Galdós, en la plaza Stagno.
 
 ## Una sala de conciertos asomada al mar
 
@@ -43,13 +43,13 @@ Los fines de semana por la noche, el aparcamiento cerca de la playa se llena. Qu
 
 ## Noches de concierto a la canaria
 
-En auditorioalfredokraus.es se publica el programa completo, con las fechas, los intérpretes y el enlace de venta de entradas de cada concierto. La web recoge también los precios y las distintas zonas de la sala. Como el festival se extiende durante casi un mes, muchos visitantes optan por dos o tres conciertos en lugar de un abono.
+En la página del festival, icdcultural.org/fimc-2027, se puede consultar el programa completo de las tres salas, con las fechas y los intérpretes, y comprar las entradas. El auditorio publica la lista de conciertos de su propia sala en auditorioalfredokraus.es. Como el festival se extiende durante casi un mes, muchos visitantes optan por dos o tres conciertos en lugar de un abono.
 
 El público local tiene algunas costumbres:
 
 - **Vestimenta:** lo habitual es un estilo elegante pero informal. Hay quien va de traje, aunque unos vaqueros con una buena chaqueta no desentonan.
 - **Aplausos:** el público espera a que termine la obra completa y no aplaude entre movimientos.
-- **Horarios:** en España, los conciertos nocturnos suelen empezar más tarde que en el norte de Europa. Lo normal es cenar después del concierto, no antes.
+- **Horarios:** los conciertos de Las Palmas son a las 19:30, salvo el del 31 de enero, que es a las 19:00. Lo normal es cenar después del concierto, no antes.
 - **Antes del concierto:** mucha gente pasea por la orilla al atardecer, cuando el sol se pone tras el auditorio y la península de La Isleta.
 
 Tras los últimos aplausos, el público regresa por Las Canteras. Tanto en el paseo como en las calles de detrás, los bares de tapas y las marisquerías cierran tarde.

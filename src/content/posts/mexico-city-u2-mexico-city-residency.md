@@ -44,7 +44,7 @@ faq:
     a: Many stay in Roma or Condesa for the cafés, parks and easy rides across the city. Others choose the Centro Histórico, close to the Zócalo and Templo Mayor.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Four nights, one stadium
@@ -75,7 +75,7 @@ On show nights the Metro near the complex fills with fans in band T-shirts, and 
 
 Concerts here have their own rhythm, and a few habits make the night easier:
 
-- **Carry little.** Security at Mexico City stadium gates is strict. Small bags move fastest, and many fans bring nothing but a phone, ID and a card.
+- **Carry little.** Security at Mexico City stadium gates is strict. The city police guide for the stadium limits bags to 10 × 15 × 30 cm, and many fans bring nothing but a phone, ID and a card.
 - **Pay mostly by card, keep small cash.** Food and drink stands inside take cards. Street vendors outside along the approach usually want pesos.
 - **Dress for the drop.** February and early March are the dry season. Days feel warm, but evenings in an open stadium often fall to around 10°C (50°F), so most people bring a light jacket.
 - **Mind the altitude.** The city sits at about 2,240m. Visitors who land the day before a show feel it most, especially after hours standing on the field. They tend to drink water and go easy on beer.

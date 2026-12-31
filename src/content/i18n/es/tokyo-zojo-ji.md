@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-zojo-ji
-srcHash: 'ec98cfb9c9eb'
+srcHash: 'f6d836f96a55'
 title: 'Zojo-ji: Guía de viaje de Tokio (4,5★)'
 description: 'Zojo-ji es el gran templo budista Jodo-shu de Shibakoen, en Minato, conocido por su puerta de madera Sanmon, en restauración hasta noviembre de 2032. 4,5★ (13.225 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Zojo-ji es el gran templo budista Jodo-shu de Shibakoen, en Minato, conocido por su puerta de madera Sanmon, en restauración hasta noviembre de 2032. El servicio religioso matutino comienza todos los días a las 6:00 y recorrer los terrenos es gratuito. Tanto entre semana como el fin de semana, el momento más tranquilo para la visita es de 9:00 a 10:00, antes de la mayor afluencia de 11:00 a 16:00. Calcule entre 45 minutos y una hora, más si se detiene junto a las hileras de estatuas de Kosodate Jizo.
@@ -40,7 +40,7 @@ Es una parada silenciosa y algo conmovedora, y los habitantes locales la tratan 
 
 ## Cómo interpretar el mausoleo Tokugawa
 
-El mausoleo de los shogunes, el Tokugawa Reidaien, se encuentra al este del salón principal y es mucho más pequeño de lo que era antes de 1945: la mayoría de las estructuras doradas originales se quemaron o fueron desmanteladas tras la guerra. Lo que queda es un conjunto de puertas de piedra e hileras de faroles, además de las propias tumbas, que puede visitar durante el horario de apertura del mausoleo.
+El mausoleo de los shogunes, el Tokugawa Reidaien, se encuentra detrás del salón principal y es mucho más pequeño de lo que era antes de 1945. La mayoría de las estructuras doradas originales se quemaron o fueron desmanteladas tras la guerra. Lo que queda es un conjunto de puertas de piedra e hileras de faroles, además de las propias tumbas, que puede visitar durante el horario de apertura del mausoleo.
 
 El mausoleo abre entre semana de 11:00 a 15:00, con última entrada a las 14:45, y los fines de semana y festivos nacionales de 10:00 a 16:00, con última entrada a las 15:45. Cierra los martes, salvo que coincidan con un festivo nacional.
 

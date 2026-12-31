@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: central-tai-kwun
-srcHash: '28cd0171275d'
+srcHash: '1be4cc6b11aa'
 title: 'Tai Kwun: guía de viaje de Central (4.4★)'
 description: 'Tai Kwun, el antiguo complejo de la Comisaría Central en Hollywood Road, abre todos los días de 8:00 a 23:00 y la entrada es gratuita. 4.4★ (14.045 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Tai Kwun, el antiguo complejo de la Comisaría Central en Hollywood Road, abre todos los días de 8:00 a 23:00 y la entrada es gratuita. Es un lugar muy popular, así que conviene llegar justo a las 8:00 o después de las 19:00 para recorrer los patios de granito y los antiguos calabozos sin aglomeraciones, ya que los fines de semana el aforo se llena rápido entre el mediodía y las 19:00. Calcule entre 2 y 3 horas para ver los edificios históricos, el espacio de arte JC Contemporary y los bares instalados en los antiguos cuarteles.
+quickAnswer: Tai Kwun, el antiguo complejo de la Comisaría Central en Hollywood Road, abre todos los días de 8:00 a 23:00 y la entrada es gratuita. Es un lugar muy popular, así que conviene llegar justo a las 8:00 o después de las 19:00 para recorrer los patios de granito sin aglomeraciones. Las exposiciones sobre el patrimonio histórico, incluido el bloque de celdas F Hall, abren de 11:00 a 19:00. Los fines de semana el aforo se llena rápido entre el mediodía y las 19:00. Calcule entre 2 y 3 horas para ver los edificios históricos, el espacio de arte JC Contemporary y los bares instalados en los antiguos cuarteles.
 faq:
   - q: ¿La entrada a Tai Kwun es gratuita?
     a: 'Sí, el acceso general a los edificios históricos, los patios y la mayoría de las exposiciones es gratuito. Solo algunas exposiciones especiales con boleto cobran entrada de forma ocasional: conviene revisar los carteles en la entrada el mismo día.'
   - q: ¿Cuál es la estación de MTR más cercana a Tai Kwun?
     a: La estación de Central (salida D1) o la estación de Sheung Wan, ambas a unos 10 minutos a pie cuesta arriba. Otra opción sencilla es tomar la Escalera Mecánica Central-Mid-Levels hasta Hollywood Road.
   - q: ¿Cuándo hay menos gente en Tai Kwun?
-    a: Justo a la apertura (8:00) o después de las 19:00, tanto entre semana como los fines de semana. Es mejor evitar la franja del mediodía a las 19:00 los fines de semana, cuando la afluencia alcanza su punto máximo.
+    a: Para recorrer los patios, justo a la apertura (8:00) o después de las 19:00, tanto entre semana como los fines de semana. Las exposiciones sobre el patrimonio histórico abren de 11:00 a 19:00. Es mejor evitar la franja del mediodía a las 19:00 los fines de semana, cuando la afluencia alcanza su punto máximo.
   - q: ¿Cuánto tiempo conviene dedicar a la visita de Tai Kwun?
     a: Calcule entre dos y tres horas para ver el Parade Ground, un par de exposiciones y los antiguos calabozos, además de tiempo para tomar un café o una bebida.
   - q: ¿Qué hay cerca para prolongar la visita?
@@ -30,7 +30,7 @@ El complejo se encuentra en el número 10 de Hollywood Road, a poca distancia cu
 
 Desde la estación de Central, tome la salida D1 y siga las indicaciones hacia Hollywood Road y la Escalera Mecánica Central-Mid-Levels: son unos 10 minutos a pie, en su mayoría cuesta arriba.
 
-También puede subir por la Escalera Mecánica de Mid-Levels hasta Hollywood Road y caminar unos minutos hacia el oeste. Los taxis pueden dejarlo justo en la entrada de Old Bailey Street, con lo que se evitan las escaleras más empinadas.
+También puede subir por la Escalera Mecánica de Mid-Levels hasta Hollywood Road, donde una pasarela peatonal en la esquina con Old Bailey Street conduce directamente al recinto. Los taxis pueden dejarlo justo en la entrada de Old Bailey Street, con lo que se evitan las escaleras más empinadas.
 
 ## Qué ver y hacer
 
@@ -38,14 +38,14 @@ Comience por el Parade Ground, el patio abierto donde antes formaban los agentes
 
 - **JC Contemporary**: exposiciones de arte contemporáneo que rotan periódicamente, por lo general gratuitas
 - **Prison Yard y los antiguos calabozos**: pasillos estrechos con las antiguas celdas de los reclusos, conservadas en gran parte intactas
-- **F Hall y D Hall**: espacios expositivos dedicados a la historia policial y penitenciaria del lugar
+- **F Hall y D Hall**: espacios expositivos dedicados a la historia policial y penitenciaria del lugar. F Hall abre de 11:00 a 19:00
 - **Entrada de Hollywood Road**: la puerta original de 1864, ideal para una foto antes de entrar
 
 Reserve entre dos y tres horas para recorrer los edificios históricos, ver al menos una exposición y hacer una pausa para tomar un café. El complejo también alberga tiendas de antigüedades y de diseño instaladas en antiguos almacenes, fáciles de pasar por alto si se recorre todo con prisa.
 
 ## Dónde comer y beber
 
-La oferta gastronómica de Tai Kwun se inclina más hacia bares y restaurantes de gama media que hacia bocados callejeros. Statement y Above Second ocupan el antiguo Barrack Block con mesas cerca de la zona de la azotea, mientras que junto al Parade Ground hay pequeños puestos que sirven café y repostería.
+La oferta gastronómica de Tai Kwun se inclina más hacia bares y restaurantes de gama media que hacia bocados callejeros. Varios de los antiguos edificios albergan restaurantes y bares, mientras que junto al Parade Ground hay pequeños puestos que sirven café y repostería.
 
 Los precios se sitúan en la franja alta para Hong Kong, lo que responde más al entorno que al tamaño de las raciones. Si solo busca un descanso tranquilo, los bancos a la sombra alrededor del Parade Ground sirven perfectamente sin necesidad de consumir nada.
 

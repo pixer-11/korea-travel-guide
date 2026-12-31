@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: santa-margherita-ligure-portofino-marathon
-srcHash: 'fade9750508e'
+srcHash: '96e8bca491ab'
 title: 'Maratón de Portofino: fechas, entradas y sede (Santa Margherita Ligure)'
 description: El Maratón de Portofino es una carrera en ruta junto al mar con meta en Santa Margherita Ligure (Italia); la fecha de la edición de 2027 es el 31 de enero.
 quickAnswer: El Maratón de Portofino es una carrera en ruta junto al mar con meta en Santa Margherita Ligure (Italia), y la fecha de la edición de 2027 es el 31 de enero. El recorrido sigue la costa de Liguria desde Rapallo hasta Santa Margherita Ligure. Los corredores se inscriben a través de la organización, mientras que el público sigue la prueba sin entrada desde las calles y paseos marítimos, que son de acceso libre.
 faq:
   - q: ¿Cuándo es el Maratón de Portofino de 2027?
-    a: La fecha de la edición de 2027 es el 31 de enero de 2027. El recorrido discurre por la costa de Liguria, de Rapallo a Santa Margherita Ligure.
+    a: La fecha de la edición de 2027 es el 31 de enero de 2027. La salida es a las 9:15 en Rapallo y el recorrido discurre por la costa de Liguria hasta Santa Margherita Ligure.
   - q: ¿Necesita entrada el público?
     a: No. Como la carrera transcurre por vías públicas y paseos marítimos, cualquiera puede verla desde la orilla de la calzada. Los corredores se inscriben en la web oficial de la organización, donde figuran las categorías y las cuotas de inscripción.
   - q: ¿Cómo se llega a Santa Margherita Ligure el día de la carrera?
     a: Lo más sencillo es el tren. Tanto la estación de Santa Margherita Ligure–Portofino como la de Rapallo pertenecen a la línea costera Génova–La Spezia, y los trenes regionales desde Génova tardan bastante menos de una hora. Con los cortes de tráfico, ir en coche por la costa resulta lento.
   - q: ¿Cuál es un buen sitio para ver la carrera?
-    a: Para los primeros kilómetros conviene el paseo marítimo de Rapallo, junto al pequeño castillo. Para la llegada, el frente del puerto de Santa Margherita es una buena opción. La carretera de la costa que une ambas localidades ofrece amplias vistas al mar.
+    a: Para los primeros kilómetros conviene el paseo marítimo de Rapallo, junto al pequeño castillo. La meta está en la Piazza Martiri della Libertà, en Santa Margherita. La carretera de la costa que une ambas localidades ofrece amplias vistas al mar.
   - q: ¿Qué tiempo hace a finales de enero?
     a: Para ser invierno, suele ser templado, con días frescos y a menudo soleados. Junto al agua, el viento hace que las mañanas resulten frías, por lo que el público suele abrigarse con varias capas.
 ---
@@ -34,9 +34,9 @@ Para lo que es el invierno europeo, finales de enero en la Riviera di Levante su
 
 ## Inscripciones, dorsales y qué significa aquí «entrada»
 
-En una carrera en ruta, la «entrada» es la inscripción del corredor. Los dorsales, las categorías de inscripción y el plano del recorrido los facilita la organización a través de la web oficial de la prueba. Las cuotas dependen de la categoría y del momento en que se formalice la inscripción.
+En una carrera en ruta, la «entrada» es la inscripción del corredor. Los dorsales, las categorías de inscripción y el plano del recorrido los facilita la organización a través de la web oficial de la prueba. Las cuotas dependen de la categoría y del momento en que se formalice la inscripción. Para participar en el maratón hay que haber nacido en 2007 o antes. Los corredores con RUNCARD necesitan además un certificado médico de aptitud para la práctica del atletismo de competición. Los corredores extranjeros que residan fuera del país y no pertenezcan a ningún club pueden inscribirse en la categoría no competitiva enviando firmado el documento de exención de responsabilidad de la organización.
 
-El público no necesita entrada de ningún tipo. Al tratarse de calles y paseos públicos, cualquiera puede situarse junto a las vallas para animar. Los corredores suelen recoger el dorsal y la bolsa del corredor en los días previos a la salida, en el lugar que la organización señala en la información de la carrera.
+El público no necesita entrada de ningún tipo. Al tratarse de calles y paseos públicos, cualquiera puede situarse junto a las vallas para animar. Hay dos puntos de recogida del dorsal y la bolsa del corredor. El sábado 30 de enero, la recogida es en la escuela de secundaria de la Piazza Roccatagliata, en Santa Margherita Ligure, de 10:00 a 20:00. El día de la carrera es en el Chiosco della Musica, en el paseo marítimo de Rapallo, de 7:00 a 8:45.
 
 ## Cómo llegar a Santa Margherita Ligure
 
@@ -55,7 +55,7 @@ Para los vecinos, la mañana de la carrera es como un largo desayuno junto al ma
 Entre los buenos puntos para ver la carrera destacan:
 
 - **El paseo marítimo de Rapallo**, junto al pequeño castillo a orillas del mar, para los primeros kilómetros.
-- **El frente del puerto de Santa Margherita**, por donde los corredores se acercan a la meta.
+- **El frente del puerto de Santa Margherita**, por donde los corredores se acercan a la meta de la Piazza Martiri della Libertà.
 - **La carretera de la costa entre ambas localidades**, donde el pelotón se estira con el mar de fondo.
 
 Los ánimos son cálidos pero sencillos: *«Forza!»* o *«Dai!»* sirven para cualquier corredor. El público suele abrigarse con varias capas y llevar alguna bebida caliente, porque el viento que sopla del golfo se nota más frío de lo que marca el termómetro.

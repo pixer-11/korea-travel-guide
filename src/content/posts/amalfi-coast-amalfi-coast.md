@@ -1,9 +1,6 @@
 ---
 title: 'Amalfi Coast: Travel Guide'
-description: >-
-  The Amalfi Coast is a 50-kilometre ribbon of cliffside road (the SS163)
-  linking towns like Positano, Amalfi, and Ravello along the Sorrentine
-  Peninsula south of Naples.
+description: The Amalfi Coast is a 50-kilometre ribbon of cliffside road (the SS163) linking towns like Positano, Praiano and Amalfi along the Sorrentine Peninsula south of Naples, with Ravello on the hillside above.
 country: Italy
 region: Amalfi Coast
 category: attraction
@@ -35,13 +32,7 @@ place:
 tags:
   - amalfi coast
   - top attraction
-quickAnswer: >-
-  The Amalfi Coast is a 50-kilometre ribbon of cliffside road (the SS163)
-  linking towns like Positano, Amalfi, and Ravello along the Sorrentine
-  Peninsula south of Naples. Base yourself in one town and use ferries and the
-  SITA bus for day trips rather than driving yourself — traffic on the coast
-  road seizes up completely by mid-morning in summer. Go in May, June, or late
-  September to get the scenery without the July-August gridlock.
+quickAnswer: The Amalfi Coast is a 50-kilometre ribbon of cliffside road (the SS163) linking towns like Positano, Praiano and Amalfi along the Sorrentine Peninsula south of Naples, with Ravello on the hillside above. Base yourself in one town and use ferries and the SITA bus for day trips rather than driving yourself — traffic on the coast road seizes up completely by mid-morning in summer. Go in May, June, or late September to get the scenery without the July-August gridlock.
 faq:
   - q: How do I get around the Amalfi Coast without a car?
     a: Use the seasonal ferries between Naples, Sorrento, Positano, and Amalfi (roughly April–October), and the SITA Sud bus for towns without ferry docks. Buy bus tickets in advance from a tabacchi or bar.

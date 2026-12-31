@@ -41,11 +41,12 @@ heroImage:
     'y': 41
     top: 36
     bottom: 45
+updatedDate: '2026-12-31'
 ---
 
 ## Two Istanbul clubs, one floor
 
-This is a city derby played for continental stakes. Anadolu Efes and Fenerbahçe Beko both sit in the EuroLeague, Europe's top club competition. Their meetings carry the weight of a local rivalry and a standings race at the same time.
+This is a city derby played for continental stakes. Anadolu Efes and Fenerbahçe Beko both sit in the EuroLeague, Europe's top club competition. In the 2026–27 season the EuroLeague lists the Fenerbahçe side as Fenerbahçe Tarfin. Their meetings carry the weight of a local rivalry and a standings race at the same time.
 
 Both clubs have won the whole thing. Fenerbahçe lifted the EuroLeague trophy in 2017, the first Turkish club to do it. Efes followed with back-to-back titles in 2021 and 2022. A regular-season derby between them is a measure of who runs basketball in Istanbul that winter.
 

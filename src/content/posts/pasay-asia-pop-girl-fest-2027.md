@@ -29,21 +29,23 @@ gallery: []
 tags:
   - pasay
   - event
-quickAnswer: Asia Pop Girl Fest 2027 in Pasay brings BINI, HANA and 4EVE to SM Mall of Asia Arena on February 19, 2027, the final stop of the cross-border girl-group series. ABS-CBN is the organiser and the official source for tickets. Most fans get there by Grab, taxi or EDSA Carousel bus and eat inside the Mall of Asia complex before doors.
+quickAnswer: Asia Pop Girl Fest 2027 in Pasay brings BINI, HANA and 4EVE to SM Mall of Asia Arena on February 19, 2027, the final stop of the cross-border girl-group series. ABS-CBN is the organiser, and tickets are sold on SM Ticketmaster at ticketmaster.ph. Most fans get there by Grab, taxi or EDSA Carousel bus and eat inside the Mall of Asia complex before doors.
 faq:
   - q: When and where is Asia Pop Girl Fest 2027 in Pasay?
     a: The date is February 19, 2027, and the venue is SM Mall of Asia Arena in the Mall of Asia complex, Pasay City. It is the final stop of the series.
   - q: Who is on the Asia Pop Girl Fest 2027 lineup?
     a: BINI from the Philippines, HANA from Japan and 4EVE from Thailand. The organiser, ABS-CBN, is the source for running order and set details.
   - q: Where are tickets sold?
-    a: ABS-CBN is the organiser and the official source for tickets and seat plans. Fans usually buy only through its official outlets rather than social-media resale.
+    a: On SM Ticketmaster at ticketmaster.ph. General sale buyers need to be signed in to an SM Ticketmaster account. Fans usually buy only through its official outlets rather than social-media resale.
   - q: How do people get to SM Mall of Asia Arena?
     a: Common options are the EDSA Carousel bus towards PITX, getting off at the Mall of Asia, LRT-1 to EDSA or MRT-3 to Taft Avenue and then a bus down EDSA, or Grab and taxis. The complex is also close to NAIA airport.
   - q: Where do out-of-town fans usually stay?
     a: Many stay in the Bay City hotels around the Mall of Asia complex. From there they can walk to the arena and skip the post-concert ride queues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
+eventOffers:
+  url: https://ticketmaster.ph/activity/detail/27ph_asiapop
 ---
 
 ## Three countries, one arena floor
@@ -82,6 +84,6 @@ Leaving is the slow part. Many attendees head west to the Seaside Boulevard bay 
 
 ## Tickets and where the details live
 
-ABS-CBN is the organiser and the official source for tickets, seat plans and entry rules for the Pasay show. Ticket prices are published through the official sales channels. Fans usually treat resale posts on social media with caution and buy only through the organiser's official outlets.
+ABS-CBN is the organiser, and tickets for the Pasay show are sold on SM Ticketmaster at ticketmaster.ph. Ticket prices are published through the official sales channels. Fans usually treat resale posts on social media with caution and buy only through the organiser's official outlets.
 
 Visitors from abroad often stay in the Bay City hotels around the complex. From there the arena is a walk, so no ride home is needed when the last encore ends.

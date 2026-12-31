@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: canberra-national-museum-of-australia
-srcHash: '21ebb614e32e'
+srcHash: 'dc95c83454a6'
 title: 'Museo Nacional de Australia: guía de viaje de Canberra (4.5★)'
-description: A orillas del lago Burley Griffin, en la península de Acton (Canberra), el Museo Nacional de Australia reúne en un solo edificio junto al agua 50,000 años de historia australiana. Con una valoración de 4.5★ (8,760 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: A orillas del lago Burley Griffin, en la península de Acton (Canberra), el Museo Nacional de Australia reúne en un solo edificio junto al agua 50,000 años de historia australiana. Abre todos los días de 9am a 5pm. Entre semana el ambiente es tranquilo durante toda la jornada. Los fines de semana conviene llegar entre las 9am y las 10am, antes de la gran afluencia de 11am–5pm.
+description: A orillas del lago Burley Griffin, en la península de Acton (Canberra), el Museo Nacional de Australia recorre en un solo edificio junto al río la historia de Australia desde sus primeros pueblos indígenas hasta la actualidad. Con una valoración de 4.5★ (8,760 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
+quickAnswer: A orillas del lago Burley Griffin, en la península de Acton (Canberra), el Museo Nacional de Australia recorre en un solo edificio junto al río la historia de Australia desde sus primeros pueblos indígenas hasta la actualidad. Abre todos los días de 9am a 5pm, excepto el día de Navidad. Entre semana el ambiente es tranquilo durante toda la jornada. Los fines de semana conviene llegar entre las 9am y las 10am, antes de la gran afluencia de 11am–5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Nacional de Australia?
     a: Entre semana hay tranquilidad durante todo el horario de apertura, de 9am–5pm. Los fines de semana, en cambio, solo la franja de 9am–10am resulta tranquila. Evite los sábados y domingos de 11am–5pm, cuando se registra la mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días, fines de semana incluidos, de 9am a 5pm.
+    a: Abre de 9am a 5pm todos los días, fines de semana incluidos, excepto el día de Navidad.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre dos y tres horas para recorrer las principales salas permanentes y el Jardín de los Sueños Australianos. Si reserva entrada para alguna exposición temporal, necesitará más tiempo.
   - q: ¿Cómo se llega desde el centro de Canberra?
@@ -28,7 +28,7 @@ En el interior, las salas recorren la historia de Australia desde el remoto pasa
 
 Reserve entre dos y tres horas para la visita. Como las salas permanentes son muy amplias, lo mejor es decidir qué ver antes de ponerse a deambular. Estas son las prioridades:
 
-- **Galería First Australians («Primeros Australianos»):** constituye el núcleo de los 50,000 años que abarca el museo, con objetos, obras de arte y relatos de los pueblos aborígenes y de los isleños del estrecho de Torres.
+- **Galería First Australians («Primeros Australianos»):** reúne objetos, obras de arte y relatos de los aborígenes y los isleños del estrecho de Torres, pueblos que habitan el continente desde hace al menos 65,000 años.
 - **El corazón de Phar Lap:** aquí se guarda el descomunal corazón de este legendario caballo de carreras, cuya piel se conserva en Melbourne.
 - **Prototipo n.º 1 de Holden (Holden Prototype No. 1):** el vehículo con el que arranca la historia del automóvil de fabricación nacional en Australia.
 - **Jardín de los Sueños Australianos:** para apreciar con nitidez el dibujo del mapa, lo ideal es contemplarlo desde las pasarelas superiores.

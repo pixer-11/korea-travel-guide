@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-swan-lake-on-ice
-srcHash: '8403f576163a'
+srcHash: '573524141b2b'
 title: 'El lago de los cisnes sobre hielo en Dubái: fechas, entradas y recinto'
 description: Las funciones de El lago de los cisnes sobre hielo en Dubái son en Dubai Opera, en Downtown Dubai, del jueves 14 al domingo 17 de enero de 2027.
 quickAnswer: Las funciones de El lago de los cisnes sobre hielo en Dubái son en Dubai Opera, en Downtown Dubai, del jueves 14 al domingo 17 de enero de 2027. Las entradas y el horario de las funciones se publican en dubaiopera.com. Para llegar en metro, la parada más cercana es Burj Khalifa/Dubai Mall, en la Línea Roja.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la estación de metro más cercana a Dubai Opera?
     a: Burj Khalifa/Dubai Mall, en la Línea Roja. Desde allí, una pasarela cubierta conduce hasta The Dubai Mall y después se llega a la Ópera caminando junto al lago Burj (Burj Lake). Desde el andén, la mayoría de la gente calcula entre 15 y 20 minutos.
   - q: ¿Hay alguna norma de vestimenta?
-    a: El público suele vestir de manera elegante informal o algo más arreglada. La etiqueta rigurosa es poco habitual y, por respeto a las costumbres locales, se acostumbra a llevar cubiertos los hombros y las rodillas.
+    a: Sí. Dubai Opera no permite prendas ni calzado demasiado informales, como pantalones cortos, chanclas, ropa de playa o ropa deportiva. El público suele vestir de manera elegante informal o algo más arreglada. La etiqueta rigurosa es poco habitual y, por respeto a las costumbres locales, se acostumbra a llevar cubiertos los hombros y las rodillas.
   - q: ¿Qué se puede hacer en los alrededores antes o después del espectáculo?
     a: La Fuente de Dubái (Dubai Fountain) ofrece sus espectáculos en el lago Burj, justo enfrente, y el Burj Khalifa se alza en la otra orilla. A pocos minutos a pie quedan Souk Al Bahar y los restaurantes de The Dubai Mall.
 ---
@@ -56,7 +56,7 @@ Para usar el metro se necesita la tarjeta Nol, que se vende en las máquinas y t
 
 ## Normas de cortesía en Dubai Opera
 
-Una noche en Dubai Opera tiene sus pequeños rituales. La mayor parte del público viste de manera elegante informal o un poco más arreglada: abundan las chaquetas, los vestidos y algunos trajes tradicionales, aunque la etiqueta rigurosa es rara. Al tratarse de una ciudad conservadora, en los espacios públicos se suelen llevar cubiertos los hombros y las rodillas.
+Una noche en Dubai Opera tiene sus pequeños rituales. Dubai Opera no permite pantalones cortos, chanclas, ropa de playa ni ropa deportiva, y la mayor parte del público viste de manera elegante informal o un poco más arreglada. Abundan las chaquetas, los vestidos y algunos trajes tradicionales, aunque la etiqueta rigurosa es rara. Al tratarse de una ciudad conservadora, en los espacios públicos se suelen llevar cubiertos los hombros y las rodillas.
 
 La apertura de puertas de la sala es 30 minutos antes de la función. Quienes lleguen tarde solo pueden entrar durante el entreacto, si lo hay. Por eso los asiduos suelen estar en el vestíbulo mucho antes de la obertura. Por lo general, no se permite hacer fotos ni grabar durante la representación, y los móviles se apagan en cuanto bajan las luces de la sala.
 

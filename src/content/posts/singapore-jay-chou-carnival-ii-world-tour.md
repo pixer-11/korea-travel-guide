@@ -79,4 +79,4 @@ Singapore's Jay Chou fans tend to know every lyric. Many sing the Mandarin phras
 
 Payment around The Kallang is almost entirely cashless. Cards, Apple Pay, Google Pay and Singapore's PayNow QR codes all work, although a few hawker stalls still prefer cash. Tipping is not customary in Singapore.
 
-Local stadium etiquette is strict on one point. Standing to film across a whole song tends to annoy the row behind, and ushers do step in. Many attendees film one chorus and then put the phone away. The exit after the encore is the slowest part of the night: lots of people stay in their seats for ten minutes or walk to Kallang station instead.
+Local stadium etiquette is strict on one point. Standing to film across a whole song tends to annoy the row behind, and ushers do step in. The venue does not allow professional cameras, GoPros, iPads, tablets or selfie sticks, and live streaming is prohibited. The exit after the encore is the slowest part of the night: lots of people stay in their seats for ten minutes or walk to Kallang station instead.

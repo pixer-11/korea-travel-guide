@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mexico-city-pitbull-i-m-back-tour
-srcHash: '5871382ce288'
+srcHash: '4f37b5d8f0a3'
 title: 'Pitbull: I''m Back Tour en Ciudad de México: fechas, entradas y recinto'
-description: Pitbull lleva su I'm Back Tour a Ciudad de México el miércoles 17 de febrero de 2027, en el Palacio de los Deportes. Las entradas oficiales se venden en livenation.lat, el sitio latinoamericano de Live Nation.
-quickAnswer: Pitbull lleva su I'm Back Tour a Ciudad de México el miércoles 17 de febrero de 2027, en el Palacio de los Deportes. Las entradas oficiales se venden en livenation.lat, el sitio latinoamericano de Live Nation. La capital abre la serie de tres fechas en México. Después vienen Guadalajara, el 19 de febrero, y Monterrey, el 21 de febrero.
+description: Pitbull lleva su I'm Back Tour a Ciudad de México el miércoles 17 de febrero de 2027, en el Palacio de los Deportes. Las entradas oficiales se venden en Ticketmaster México.
+quickAnswer: Pitbull lleva su I'm Back Tour a Ciudad de México el miércoles 17 de febrero de 2027, en el Palacio de los Deportes. Las entradas oficiales se venden en Ticketmaster México. La capital abre la serie de tres fechas en México. Después vienen Guadalajara, el 19 de febrero, y Monterrey, el 21 de febrero.
 faq:
   - q: ¿Cuándo es el concierto del I'm Back Tour de Pitbull en Ciudad de México?
     a: La fecha en Ciudad de México es el miércoles 17 de febrero de 2027, en el Palacio de los Deportes. De las tres fechas mexicanas, esta es la primera. Le siguen Guadalajara el 19 de febrero y Monterrey el 21 de febrero.
   - q: ¿Dónde se venden las entradas oficiales?
-    a: Live Nation vende las entradas en su sitio para América Latina, livenation.lat. En la página del concierto de Ciudad de México aparecen las secciones del recinto y sus precios.
+    a: Las vende Ticketmaster México. Tanto la página del evento de Live Nation en livenation.lat como la de OCESA enlazan con Ticketmaster México. En la página del concierto de Ciudad de México aparecen las secciones del recinto y sus precios.
   - q: ¿Cómo suele llegar el público al Palacio de los Deportes?
     a: La mayoría de los asistentes va en la Línea 9 del Metro y se baja casi siempre en la estación Velódromo. El recinto forma parte de la Ciudad Deportiva Magdalena Mixiuhca, en Iztacalco. También se puede llegar en taxi o con aplicaciones de transporte, aunque el tráfico se vuelve muy denso cuando el público sale del Palacio.
   - q: ¿Qué conviene llevar esa noche?
@@ -44,9 +44,9 @@ El Metro no funciona toda la noche. Si el concierto termina tarde, lo habitual e
 
 ## Entradas y página oficial
 
-Las entradas para el concierto de Ciudad de México se venden a través de Live Nation en livenation.lat. Allí está la página del evento, con las secciones del recinto, los precios y el mapa de asientos.
+Las entradas para el concierto de Ciudad de México se venden en Ticketmaster México, y la página del evento de Live Nation en livenation.lat enlaza con la de venta. Allí figuran también los precios y el mapa de asientos.
 
-En las redes sociales circulan ofertas de reventa para cualquier gran concierto que llega a la capital. Sin embargo, la fuente oficial es la página de Live Nation. Quien compra por otro canal se arriesga a tener problemas en el acceso.
+En las redes sociales circulan ofertas de reventa para cualquier gran concierto que llega a la capital. Quien compra por otro canal se arriesga a tener problemas en el acceso.
 
 El mismo promotor ofrece también las fechas de Guadalajara y Monterrey. Algunos seguidores que no pueden asistir un miércoles en la capital se fijan en los conciertos del fin de semana.
 

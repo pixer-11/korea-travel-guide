@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-blue-25th-anniversary-tour-bangkok
-srcHash: '0b3a82dd3964'
+srcHash: '707f0ec024ec'
 title: 'Gira del 25.º aniversario de Blue en Bangkok: fecha, entradas y recinto (Bangkok)'
 description: La fecha de Bangkok de la gira del 25.º aniversario de Blue es el martes 26 de enero de 2027. El recinto es UOB Live, la sala de conciertos del centro comercial Emsphere, en la avenida Sukhumvit y a pocos pasos de la estación Phrom Phong del BTS.
 quickAnswer: La fecha de Bangkok de la gira del 25.º aniversario de Blue es el martes 26 de enero de 2027. El recinto es UOB Live, la sala de conciertos del centro comercial Emsphere, en la avenida Sukhumvit y a pocos pasos de la estación Phrom Phong del BTS. Bangkok es la segunda parada en el Sudeste Asiático de la gira con la que el grupo pop británico celebra sus 25 años. Como ocurre con la mayoría de los conciertos en Tailandia, el promotor se encarga de vender las entradas, que son electrónicas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a UOB Live, en Emsphere?
     a: En la línea Sukhumvit del BTS hasta la estación Phrom Phong. Emsphere está en el Em District, junto a Emporium y EmQuartier. Desde la línea Azul del MRT, hay que hacer transbordo en Sukhumvit hacia la estación Asok del BTS y avanzar una parada hacia el este.
   - q: ¿Cómo funcionan las entradas para un concierto como este en Bangkok?
-    a: En Tailandia, el promotor se encarga de vender las entradas de los conciertos, normalmente a través de plataformas de entradas electrónicas, y con la compra se indican la hora de apertura de puertas y el plano de localidades. Las entradas electrónicas suelen ser códigos QR en el móvil, y es habitual que se pida un documento de identidad que coincida con el nombre de la reserva. Para los visitantes extranjeros, eso significa el pasaporte.
+    a: En Tailandia, el promotor se encarga de vender las entradas de los conciertos, normalmente a través de plataformas de entradas electrónicas, y con la compra se indican la hora de apertura de puertas y el plano de localidades. Las entradas son exclusivamente para móvil y en cada una deben figurar, en inglés, el nombre y el apellido de un asistente distinto. Es habitual que se pida un documento de identidad que coincida con ese nombre. Para los visitantes extranjeros, eso significa el pasaporte.
   - q: ¿Es mejor ir en taxi o en BTS la noche del concierto?
     a: Por lo general, el BTS es mejor opción. Es martes por la tarde, y a esa hora el tráfico de Sukhumvit es muy denso. La estación Phrom Phong queda a un corto paseo del recinto, tanto a la ida como a la vuelta.
   - q: ¿Dónde se puede comer cerca del recinto antes del concierto?
@@ -63,7 +63,7 @@ Tras el bis, el BTS sigue siendo la forma más cómoda de volver. La mayoría de
 Un recinto dentro de un centro comercial tiene su propio ritmo. Así suele desarrollarse una noche de concierto en Emsphere.
 
 - **Entradas:** los promotores tailandeses suelen vender a través de plataformas de entradas electrónicas. Para entrar hay que abrir la propia entrada electrónica en el móvil y mostrarla. No se admiten capturas de pantalla.
-- **Identificación:** en los espectáculos con entrada en Tailandia es frecuente que pidan un documento de identidad que coincida con el nombre de la reserva. Los visitantes extranjeros suelen llevar el pasaporte para ello.
+- **Nombres e identificación:** en cada entrada deben figurar, en inglés, el nombre y el apellido de un asistente distinto, y en los espectáculos de Tailandia es frecuente que pidan un documento de identidad que coincida con el nombre de la entrada. Los visitantes extranjeros suelen llevar el pasaporte para ello.
 - **Bolsos:** UOB Live no admite bolsos de más de 14 × 14 × 6 pulgadas (unos 35 × 35 × 15 cm).
 - **Pagos:** los restaurantes y quioscos del centro comercial aceptan tarjeta, aunque el público tailandés paga sobre todo escaneando códigos QR de PromptPay. Los puestos de productos oficiales de los conciertos de Bangkok suelen admitir tanto tarjeta como efectivo.
 - **Productos oficiales:** las colas para comprar el merchandising de la gira suelen formarse en el vestíbulo mucho antes del concierto. Quien busca una talla concreta suele ponerse primero en la cola y cenar después.

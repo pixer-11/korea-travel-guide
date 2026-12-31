@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: amalfi-coast-amalfi-coast
-srcHash: '6fb21ad63d0a'
+srcHash: '2eb98cfb179f'
 title: 'Costa Amalfitana: Guía de viaje'
-description: La Costa Amalfitana es una cinta de 50 kilómetros de carretera costera (la SS163) que conecta localidades como Positano, Amalfi y Ravello a lo largo de la península Sorrentina, al sur de Nápoles.
-quickAnswer: 'La Costa Amalfitana es una cinta de 50 kilómetros de carretera costera (la SS163) que conecta localidades como Positano, Amalfi y Ravello a lo largo de la península Sorrentina, al sur de Nápoles. Lo mejor es alojarse en una sola localidad y usar los ferris y el autobús SITA para las excursiones de un día en lugar de conducir tú mismo: el tráfico en la carretera costera se colapsa por completo a media mañana en verano. Ve en mayo, junio o a finales de septiembre para disfrutar del paisaje sin el atasco de julio y agosto.'
+description: La Costa Amalfitana es una cinta de 50 kilómetros de carretera costera (la SS163) que conecta localidades como Positano, Praiano y Amalfi a lo largo de la península Sorrentina, al sur de Nápoles. Ravello se encuentra más arriba, en la ladera.
+quickAnswer: 'La Costa Amalfitana es una cinta de 50 kilómetros de carretera costera (la SS163) que conecta localidades como Positano, Praiano y Amalfi a lo largo de la península Sorrentina, al sur de Nápoles. Ravello se encuentra más arriba, en la ladera. Lo mejor es alojarse en una sola localidad y usar los ferris y el autobús SITA para las excursiones de un día en lugar de conducir tú mismo: el tráfico en la carretera costera se colapsa por completo a media mañana en verano. Ve en mayo, junio o a finales de septiembre para disfrutar del paisaje sin el atasco de julio y agosto.'
 faq:
   - q: ¿Cómo puedo moverme por la Costa Amalfitana sin coche?
     a: Usa los ferris de temporada entre Nápoles, Sorrento, Positano y Amalfi (aproximadamente de abril a octubre), y el autobús SITA Sud para las localidades sin muelle de ferri. Compra los billetes de autobús con antelación en una tabacchi o un bar.

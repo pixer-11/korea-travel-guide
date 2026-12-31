@@ -25,7 +25,7 @@ gallery: []
 tags:
   - adelaide
   - event
-quickAnswer: Adelaide International runs from Monday 11 to Saturday 16 January 2027 at Memorial Drive Tennis Centre, known as The Drive, on the River Torrens in North Adelaide. It is a combined WTA 500 and ATP 250 tournament. Tickets are sold through tennis.com.au, and the ATP posts the draw and results on atptour.com.
+quickAnswer: Adelaide International runs from Monday 11 to Saturday 16 January 2027 at Memorial Drive Tennis Centre, known as The Drive, on the River Torrens in North Adelaide. It is a combined WTA 500 and ATP 250 tournament. Tickets are sold through Ticketmaster, and the ATP posts the draw and results on atptour.com.
 faq:
   - q: When is the Adelaide International 2027?
     a: It runs from Monday 11 to Saturday 16 January 2027, with the finals on the Saturday.
@@ -34,7 +34,7 @@ faq:
   - q: How do I get to Memorial Drive Tennis Centre?
     a: Most fans take the train to Adelaide Railway Station on North Terrace, then cross the Riverbank footbridge toward Adelaide Oval. The whole walk from the station takes about 15 minutes.
   - q: Where are tickets and the order of play published?
-    a: Tickets are sold through tennis.com.au. The ATP posts the men's draw, order of play and results on atptour.com.
+    a: Tickets are sold through Ticketmaster. The ATP posts the men's draw, order of play and results on atptour.com.
   - q: Is it men's or women's tennis?
     a: Both. It combines a WTA 500 women's event with an ATP 250 men's event, played at the same venue in the same week.
 aiGenerated: true
@@ -63,7 +63,7 @@ Elder Park, the Adelaide Festival Centre and the Torrens riverside paths sit bet
 
 ## Tickets and the draw
 
-Tickets are sold through Tennis Australia's site, tennis.com.au, which lists session options for each day. Children aged 11 or younger must be accompanied and supervised throughout the event by a parent or guardian aged 18 or over. The ATP Tour posts the men's draw, order of play and results on atptour.com, and the WTA does the same for the women's event.
+Tickets are sold through Ticketmaster, and Tennis Australia's site, tennis.com.au, carries the event page. Children aged 11 or younger must be accompanied and supervised throughout the event by a parent or guardian aged 18 or over. The ATP Tour posts the men's draw, order of play and results on atptour.com, and the WTA does the same for the women's event.
 
 The order of play is set the evening before each day's matches. Players are never guaranteed to show up, because withdrawals are common in the week before a Grand Slam.
 

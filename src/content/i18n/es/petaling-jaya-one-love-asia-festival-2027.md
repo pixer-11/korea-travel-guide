@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: petaling-jaya-one-love-asia-festival-2027
-srcHash: 'f09f4010dc63'
+srcHash: '9e177cdfd12f'
 title: 'One Love Asia Festival 2027: fechas, entradas y recinto (Petaling Jaya)'
 description: Las fechas del One Love Asia Festival 2027 son el 30 y el 31 de enero de 2027. El recinto es Surf Beach, en Sunway Lagoon (Petaling Jaya), y las entradas se venden en etix.my.
-quickAnswer: Las fechas del One Love Asia Festival 2027 son el 30 y el 31 de enero de 2027. El recinto es Surf Beach, en Sunway Lagoon (Petaling Jaya), y las entradas se venden en etix.my. Richie Jen encabeza la primera jornada y Angela Zhang la segunda; Keung To y Crowd Lu completan el cartel. Al recinto se llega en LRT, en Grab o en coche.
+quickAnswer: Las fechas del One Love Asia Festival 2027 son el 30 y el 31 de enero de 2027. El recinto es Surf Beach, en Sunway Lagoon (Petaling Jaya), y las entradas se venden en etix.my. Richie Jen encabeza la primera jornada y Angela Zhang la segunda; Keung To y Crowd Lu completan el cartel. Al recinto se llega en la línea Sunway del BRT, en Grab o en coche.
 faq:
   - q: ¿Cuándo y dónde es el One Love Asia Festival 2027?
     a: Las fechas son el 30 y el 31 de enero de 2027, y el recinto de ambas jornadas es Surf Beach, en Sunway Lagoon (Petaling Jaya, Selangor). Ambos días, la apertura de puertas es a las 15:00 y el inicio de las actuaciones, a las 17:00.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: Las entradas se venden en etix.my. La página del evento detalla las categorías de entrada y el día al que corresponde cada una. El organizador es IMC Live Global.
   - q: ¿Cómo se llega a Surf Beach, Sunway Lagoon?
-    a: A Surf Beach, Sunway Lagoon, en Petaling Jaya, se llega en LRT, en un vehículo con conductor de Grab o en coche.
+    a: A Surf Beach, Sunway Lagoon, en Petaling Jaya, se llega en la línea Sunway del BRT, en un vehículo con conductor de Grab o en coche. La parada del BRT es Sunway Lagoon y la línea enlaza con el LRT en USJ 7 y con el KTM Komuter en Setia Jaya.
   - q: ¿Dónde suelen alojarse y comer los asistentes?
     a: Muchos se alojan en los hoteles de Sunway City, a poca distancia a pie del parque. Después del concierto suelen comer en el centro comercial Sunway Pyramid, situado al lado, mientras bajan las tarifas de Grab tras la salida masiva.
 ---
@@ -52,7 +52,7 @@ Como cada cabeza de cartel actúa una sola noche, los seguidores de un artista c
 
 ## Cómo llegar a Sunway Lagoon
 
-Surf Beach, Sunway Lagoon, se encuentra en Petaling Jaya, en el estado de Selangor. Se puede llegar en LRT, en un vehículo con conductor de Grab o en coche.
+Surf Beach, Sunway Lagoon, se encuentra en Petaling Jaya, en el estado de Selangor. Se puede llegar en la línea Sunway del BRT, en un vehículo con conductor de Grab o en coche. La parada del BRT es Sunway Lagoon y la línea enlaza con el LRT en USJ 7 y con el KTM Komuter en Setia Jaya.
 
 Sunway Lagoon forma parte del gran complejo urbanístico de Sunway City, rodeado por el centro comercial Sunway Pyramid, varios hoteles y el complejo Sunway Resort. Por eso resulta fácil alojarse a poca distancia a pie. Muchos aficionados que vienen de fuera reservan habitación en el propio Bandar Sunway para no depender del transporte después del bis.
 

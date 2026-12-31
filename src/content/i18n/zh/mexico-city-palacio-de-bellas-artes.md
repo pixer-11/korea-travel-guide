@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-palacio-de-bellas-artes
-srcHash: '23cd8a5c1cc7'
+srcHash: 'da725b8ae73a'
 title: 墨西哥城美术宫旅行指南（4.8★）
 description: 墨西哥城美术宫（Palacio de Bellas Artes）坐落在历史中心区阿拉梅达中央公园的东端，评分4.8★（197,929条评价）。本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 墨西哥城美术宫（Palacio de Bellas Artes）位于历史中心区（Centro Histórico）阿拉梅达中央公园（Alameda Central）的东端，馆内藏有迭戈·里维拉、奥罗斯科和西凯罗斯的壁画。从地铁Bellas Artes站（2号线、8号线）出来，步行片刻即到。美术馆和壁画的开放时间为周二至周日上午10点至下午6点，周一闭馆。建议周二至周五上午11点至下午1点前往，或在周日上午10点至11点之间参观，最好避开周末下午1点至6点。
@@ -33,7 +33,7 @@ faq:
 - **大卫·阿尔法罗·西凯罗斯**：三联画《新民主》充满力量感，人物仿佛要从墙上冲出来。
 - **鲁菲诺·塔马约**：《Nacimiento de nuestra nacionalidad》和《México de hoy》是两幅风格相对平和的画作。
 
-主剧场里有一道蒂芙尼公司（Tiffany & Co.）打造的玻璃幕布，上面描绘着波波卡特佩特尔火山与伊斯塔西瓦特尔火山。只有参加特定导览或观看演出时才能看到。
+主剧场里有一道蒂芙尼工作室（Tiffany Studios）打造的玻璃马赛克幕布，上面描绘着波波卡特佩特尔火山与伊斯塔西瓦特尔火山。只有参加特定导览或观看演出时才能看到。
 
 ## 如何避开人潮
 

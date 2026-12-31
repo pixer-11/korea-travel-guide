@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tandil-cruce-tandilia
-srcHash: 'bb3f02ce5607'
+srcHash: '9956df3ae769'
 title: 'Cruce Tandilia: fechas, inscripción y sede (Tandil)'
 description: El Cruce Tandilia 2027 es la XVII edición de esta carrera de trail running en Tandil, provincia de Buenos Aires, y sus fechas son del 8 al 10 de enero de 2027.
 quickAnswer: El Cruce Tandilia 2027 es la XVII edición de esta carrera de trail running en Tandil, provincia de Buenos Aires, y sus fechas son del 8 al 10 de enero de 2027. El programa incluye el desafío Tandil Vertical el viernes, las carreras de 8km y 15km el sábado y las de 30km y 50km en dos etapas, el sábado y el domingo. La inscripción y el cronograma de la carrera se publican en crucetandilia.com.ar.
@@ -40,7 +40,7 @@ El cronograma día por día, los horarios de largada y la inscripción figuran e
 
 Las sierras rodean Tandil por el sur y el oeste. Como varios de sus cerros quedan a pocos minutos del centro, la ciudad resulta una base excepcionalmente cómoda para una carrera de montaña.
 
-En crucetandilia.com.ar se publican los puntos de largada y la información sobre la villa de la carrera. El terreno combina caminos de tierra, subidas rocosas y laderas abiertas. Enero es pleno verano en el hemisferio sur, por lo que hacia el mediodía el calor puede apretar en los largos tramos de granito descubierto. Por eso, quienes corren las distancias más largas suelen llevar más agua de la que cargarían en un recorrido a la sombra del bosque.
+En crucetandilia.com.ar se publican los puntos de largada y la información sobre la villa de la carrera. El terreno combina caminos de tierra, subidas rocosas y laderas abiertas. Enero es pleno verano en el hemisferio sur, por lo que hacia el mediodía el calor puede apretar en los largos tramos de granito descubierto. Los corredores deben llevar al menos 1 litro de líquido en una mochila o riñonera en el momento de la largada.
 
 ## Cómo llegar a Tandil
 

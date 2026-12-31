@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: krabi-wat-tham-suea
-srcHash: '6c9c1a6c129e'
+srcHash: '4879aa18fa6a'
 title: 'Wat Tham Suea: Guía de viaje de Krabi'
 description: Wat Tham Suea (el Templo de la Cueva del Tigre) se encuentra en la jungla, a unos 8 km al norte de la ciudad de Krabi, y es famoso por los cerca de 1.260 escalones que llevan hasta un Buda dorado en la cima de la colina, desde donde se disfruta de vistas panorámicas de las formaciones kársticas de piedra caliza.
 quickAnswer: Wat Tham Suea (el Templo de la Cueva del Tigre) se encuentra en la jungla, a unos 8 km al norte de la ciudad de Krabi, y es famoso por los cerca de 1.260 escalones que llevan hasta un Buda dorado en la cima de la colina, desde donde se disfruta de vistas panorámicas de las formaciones kársticas de piedra caliza. Ve a la hora de apertura, a las 6am, para evitar el calor y las multitudes, lleva ropa ligera que te cubra los hombros y las rodillas y reserva entre 2 y 3 horas para recorrer las cuevas y los terrenos boscosos del templo al pie de la colina y subir a la cima. Un tuk-tuk o una moto alquilada desde la ciudad de Krabi es la forma más sencilla de llegar, ya que no hay autobús público directo.
@@ -28,7 +28,7 @@ Ven preparado para una caminata de verdad, ya que la subida es bastante más exi
 
 El templo está ubicado en el subdistrito de Krabi Noi (Tambon Krabi Noi), a unos 8 km tierra adentro desde el centro de la ciudad de Krabi. No hay autobús público directo, así que la mayoría de los visitantes llega en moto alquilada, en taxi con taxímetro o en un tuk-tuk o songthaew reservado a través de una guesthouse. El trayecto desde la ciudad dura unos 15-20 minutos. Antes de salir, acuerda la tarifa de regreso y la hora de recogida al pie de la colina.
 
-Algunos operadores turísticos de Krabi también incluyen Wat Tham Suea como parada en tours de medio día por el campo, junto con la torre del reloj de la ciudad de Krabi y las piscinas Esmeralda/Azul (Emerald/Blue Pool) de Khao Nor Chuchi. Si conduces por tu cuenta, sigue las señales hacia "Tiger Cave Temple" desde la carretera Krabi–Ao Luek; el estacionamiento cerca de la base es informal pero abundante.
+Algunos operadores turísticos de Krabi también incluyen Wat Tham Suea como parada en tours de medio día por el campo, junto con la torre del reloj de la ciudad de Krabi y las piscinas Esmeralda/Azul (Emerald/Blue Pool) de Khao Nor Chuchi. Si conduces por tu cuenta, toma la carretera 4 desde la ciudad de Krabi en dirección a Nuea Khlong, gira a la izquierda para incorporarte a la carretera 4037 y sigue las señales hacia "Tiger Cave Temple". El estacionamiento cerca de la base es informal pero abundante.
 
 ## Qué ver
 

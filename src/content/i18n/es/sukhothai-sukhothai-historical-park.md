@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sukhothai-sukhothai-historical-park
-srcHash: 'c9951e1e0403'
+srcHash: 'bb63e5863d5b'
 title: 'Parque Histórico de Sukhothai: Guía de viaje (4.7★)'
 description: 'El Parque Histórico de Sukhothai, en la zona de la Ciudad Vieja (Mueang Kao) a las afueras de la actual Sukhothai, conserva la capital tailandesa del siglo XIII declarada Patrimonio de la Humanidad por la UNESCO. Los horarios varían según la zona. 4.7★ (18.745 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Histórico de Sukhothai, en la zona de la Ciudad Vieja (Mueang Kao) a las afueras de la actual Sukhothai, conserva la capital tailandesa del siglo XIII declarada Patrimonio de la Humanidad por la UNESCO. Los horarios varían según la zona. La Zona Central abre todos los días a las 6:30 y cierra a las 19:30, salvo los sábados, cuando cierra a las 21:00. Es un lugar muy concurrido, así que conviene ir a primera hora de la mañana o en la última hora antes del cierre para contemplar los chedis de ladrillo y las imágenes de Buda sin aglomeraciones. Reserve medio día para recorrer la Zona Central y alquile una bicicleta en la entrada.
@@ -30,7 +30,7 @@ Desde el punto de vista arquitectónico, se distingue claramente de Ayutthaya o 
 
 El parque se encuentra en el distrito de Mueang Kao, unos 12 km al oeste de la actual ciudad de Sukhothai, donde suelen alojarse la mayoría de los viajeros. Los songthaews (camionetas compartidas) circulan durante el día entre el puente sobre el río Yom, en la ciudad nueva, y la entrada del parque, por una tarifa reducida.
 
-La mayoría de los visitantes llega a través del pequeño aeropuerto de Sukhothai (con vuelos principalmente desde Bangkok y Chiang Mai) o en autobús desde Bangkok, Chiang Mai o Phitsanulok; esta última localidad cuenta con la estación de tren más cercana, a una hora de distancia.
+La mayoría de los visitantes llega a través del pequeño aeropuerto de Sukhothai (con vuelos directos únicamente desde Bangkok) o en autobús desde Bangkok, Chiang Mai o Phitsanulok. Esta última localidad cuenta con la estación de tren más cercana, a una hora de distancia.
 
 Es posible desplazarse a pie, pero el parque en su conjunto abarca unos 70 kilómetros cuadrados. Prevea un desplazamiento en bicicleta o en vehículo a cada una de las Zonas Norte, Oeste y Este. Alquilar una bicicleta en la entrada le permite detenerse a menudo y recorrer la Zona Central en unas horas. Reserve un día entero si también quiere explorar las demás zonas.
 

@@ -70,7 +70,7 @@ Cross the Shichijo-dori intersection in Higashiyama and the museum announces its
 
 You buy your ticket, cross the courtyard, and the two centuries of Japanese museum-building are laid out side by side before you've seen a single object.
 
-Inside the Heisei Chishinkan Wing, the collection runs across three floors: Buddhist sculpture on the ground level, then ceramics, metalwork, lacquerware, calligraphy and painting as you move up. The sculpture hall is the one people remember, wooden Buddhist statues from temples across the Kyoto region, some over a thousand years old, arranged with enough space around each piece that you can walk a full circle.
+Inside the Heisei Chishinkan Wing, the collection runs across three floors: sculpture, calligraphy, textiles, metalwork and lacquerware on the ground level, paintings on the floor above, and ceramics and archaeological finds at the top. The sculpture hall is the one people remember, wooden Buddhist statues from temples across the Kyoto region, some over a thousand years old, arranged with enough space around each piece that you can walk a full circle.
 
 ## The Sanjusangendo connection
 

@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: petaling-jaya-one-love-asia-festival-2027
-srcHash: 'f09f4010dc63'
+srcHash: '9e177cdfd12f'
 title: One Love Asia Festival 2027：日期、门票与场地（八打灵再也）
 description: One Love Asia Festival 2027的日程为2027年1月30日至31日，场地设在八打灵再也双威水上乐园的冲浪海滩（Surf Beach），门票通过etix.my发售。
-quickAnswer: One Love Asia Festival 2027的日程为2027年1月30日至31日，场地设在八打灵再也双威水上乐园（Sunway Lagoon）的冲浪海滩（Surf Beach），门票通过etix.my发售。首日由任贤齐压轴，次日由张韶涵压轴，姜涛和卢广仲也在演出阵容之中。前往场地可搭乘轻快铁（LRT）、使用Grab叫车或自驾。
+quickAnswer: One Love Asia Festival 2027的日程为2027年1月30日至31日，场地设在八打灵再也双威水上乐园（Sunway Lagoon）的冲浪海滩（Surf Beach），门票通过etix.my发售。首日由任贤齐压轴，次日由张韶涵压轴，姜涛和卢广仲也在演出阵容之中。前往场地可搭乘双威快速公交线（BRT Sunway Line）、使用Grab叫车或自驾。
 faq:
   - q: One Love Asia Festival 2027在什么时间、什么地点举行？
     a: 本届日程为2027年1月30日和31日，两天的场地都是雪兰莪州八打灵再也双威水上乐园的冲浪海滩。两天的入场时间均为下午3点，开演时间均为下午5点。
@@ -13,7 +13,7 @@ faq:
   - q: 门票在哪里发售？
     a: 门票在etix.my发售。活动页面列出了各类票种及其对应的日期，主办方为IMC Live Global。
   - q: 怎样前往双威水上乐园的冲浪海滩？
-    a: 八打灵再也双威水上乐园的冲浪海滩可搭乘轻快铁（LRT）、用Grab叫车或自驾前往。
+    a: 前往八打灵再也双威水上乐园的冲浪海滩，可搭乘双威快速公交线（BRT Sunway Line）、用Grab叫车或自驾。搭乘BRT在双威水上乐园站（Sunway Lagoon）下车，这条线路在USJ 7站与轻快铁（LRT）接驳，在Setia Jaya站与KTM通勤铁路（KTM Komuter）接驳。
   - q: 乐迷一般住在哪里、去哪里吃饭？
     a: 不少人住在双威城一带的酒店，步行就能到乐园。散场后，大家常去隔壁的双威金字塔购物中心吃饭，等演出结束后Grab的高峰加价慢慢回落。
 ---
@@ -52,7 +52,7 @@ One Love Asia Festival发源于新加坡，后来把华语流行乐与亚洲流�
 
 ## 前往双威水上乐园
 
-双威水上乐园的冲浪海滩位于雪兰莪州八打灵再也，可搭乘轻快铁（LRT）、用Grab叫车或自驾前往。
+双威水上乐园的冲浪海滩位于雪兰莪州八打灵再也，可搭乘双威快速公交线（BRT Sunway Line）、用Grab叫车或自驾前往。搭乘BRT在双威水上乐园站（Sunway Lagoon）下车，这条线路在USJ 7站与轻快铁（LRT）接驳，在Setia Jaya站与KTM通勤铁路（KTM Komuter）接驳。
 
 双威水上乐园隶属规模更大的双威城（Sunway City），周围环绕着双威金字塔购物中心、多家酒店和双威度假村综合区（Sunway Resort），住处与场地步行可达并不难找。不少外地乐迷干脆把房间订在双威镇，安可曲唱完就不必再找交通工具。
 

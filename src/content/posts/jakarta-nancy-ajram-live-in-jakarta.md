@@ -47,7 +47,7 @@ draft: false
 eventOrganizer:
   name: Rajawali Indonesia
   url: https://nancyajramjakarta.com/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## One Saturday in Senayan
@@ -101,7 +101,7 @@ Jakarta's concert crowds have settled habits. Most of them make the evening smoo
 
 **Paying.** Indonesia runs on QRIS, the national QR payment code, linked to apps such as GoPay, OVO and DANA and to local banking apps. Food stalls and kiosks around Senayan usually show a QRIS sticker. Visitors with foreign cards tend to carry some rupiah in small notes as backup.
 
-**Tickets.** Fans keep their Traveloka e-ticket ready on their phone, often with a screenshot saved in case the signal drops in a dense crowd. Large Jakarta shows commonly exchange e-tickets for wristbands at a counter near the venue. The concert's site carries the entrance rules for this one.
+**Tickets.** Fans keep their Traveloka e-ticket ready on their phone, often with a screenshot saved in case the signal drops in a dense crowd. The e-voucher is exchanged for a wristband at the Istora Senayan counter, against the booker's valid original ID. Large backpacks and long umbrellas can hold you up at the security check, and food and drink from outside are not allowed in. The concert's site carries the entrance rules for this one.
 
 **Getting home.** Gojek and Grab are the city's ride-hailing apps, and both offer cars and motorbike taxis. After big events, riders usually walk a few minutes away from the arena gates, where pick-ups are easier to find. Many skip the apps and take the MRT back along Sudirman.
 

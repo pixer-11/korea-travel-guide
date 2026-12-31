@@ -39,7 +39,7 @@ faq:
   - q: Who is supporting Bruno Mars in Perth?
     a: Tyla and Anderson .Paak, who appears as DJ Pee .Wee. Anderson .Paak and Bruno Mars also perform together as Silk Sonic.
   - q: What's the easiest way to get to Optus Stadium?
-    a: The train to Perth Stadium Station, which gets extra services on event nights. You can also walk over the Matagarup Bridge from East Perth. Parking near the stadium is very limited.
+    a: The train to Perth Stadium Station, which gets extra services on event nights. You can also walk over the Matagarup Bridge from East Perth. There is no parking at the stadium on major event days, apart from a few pre-registered ACROD bays.
   - q: What's the weather like for a February stadium show in Perth?
     a: It's summer, so afternoons are usually hot. The evening sea breeze, known as the Fremantle Doctor, often cools things down. Fans typically bring sun protection for the support sets and a light layer for later.
 aiGenerated: true
@@ -72,7 +72,7 @@ The stadium sits on its own peninsula, and everyone arrives the same few ways. P
 
 Walking is the other good option. From East Perth, the Matagarup Bridge crosses the Swan River to the stadium's doorstep. The bridge carries walkers and cyclists, and its white arches light up after dark.
 
-Buses use dedicated stands near the ground. Rideshare drivers drop at set zones away from the gates. Parking right by the stadium is very limited, so most concertgoers leave the car at home.
+Buses use dedicated stands near the ground. Rideshare drivers drop at set zones away from the gates. There is no parking at the stadium on major event days, apart from a few pre-registered ACROD bays. Public transport is included in the event ticket for three hours on either side of the show.
 
 ## A Perth summer evening outdoors
 

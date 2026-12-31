@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: macau-chinese-new-year-in-macau
-srcHash: '6b2b082888bd'
+srcHash: 'c1c3fc266030'
 title: 'Año Nuevo chino en Macao: fechas, entradas y lugares'
 description: Del 6 al 8 de febrero de 2027, con inicio el sábado 6, el Año Nuevo chino abre en Macao el año de la Cabra de Fuego. Hay desfiles, danzas del león y del dragón, fuegos artificiales y visitas a los templos por toda la ciudad.
-quickAnswer: Del 6 al 8 de febrero de 2027, con inicio el sábado 6, el Año Nuevo chino abre en Macao el año de la Cabra de Fuego. Hay desfiles, danzas del león y del dragón, fuegos artificiales y visitas a los templos por toda la ciudad. La mayoría de los actos callejeros no requieren entrada. En 2026, el desfile de carrozas y los primeros fuegos artificiales fueron el tercer día del año nuevo, que en 2027 es el 8 de febrero. El programa lo publica la Oficina de Turismo del Gobierno de Macao (Macao Government Tourism Office) en macaotourism.gov.mo.
+quickAnswer: Del 6 al 8 de febrero de 2027, con inicio el sábado 6, el Año Nuevo chino abre en Macao el año de la Cabra de Fuego. Hay desfiles, danzas del león y del dragón, fuegos artificiales y visitas a los templos por toda la ciudad. La mayoría de los actos callejeros no requieren entrada. Los desfiles de carrozas son el 8 y el 13 de febrero a las 20:00 y los espectáculos de drones y fuegos artificiales, el 8, el 12 y el 20 de febrero. El programa lo publica la Oficina de Turismo del Gobierno de Macao (Macao Government Tourism Office) en macaotourism.gov.mo.
 faq:
   - q: ¿Cuáles son las fechas del Año Nuevo chino de 2027 en Macao?
-    a: 'Las fechas son del 6 al 8 de febrero de 2027. El sábado 6 de febrero es el primer día del año de la Cabra de Fuego. Esos tres días son festivos, y el programa de la oficina de turismo dura más: en 2026 hubo un segundo desfile el duodécimo día y unos últimos fuegos artificiales a principios de marzo.'
+    a: 'Las fechas son del 6 al 8 de febrero de 2027. El sábado 6 de febrero es el primer día del año de la Cabra de Fuego. Esos tres días son festivos, y el programa de la oficina de turismo dura más: el segundo desfile de carrozas es el 13 de febrero, el último espectáculo de fuegos artificiales es el 20 de febrero y la exposición de carrozas dura hasta el 21 de febrero.'
   - q: ¿Hace falta entrada para los desfiles y las danzas del león?
     a: La mayoría de los actos callejeros, entre ellos los desfiles, las danzas del león y las visitas a los templos, se ven desde la calle sin entrada. El programa lo publica la Oficina de Turismo del Gobierno de Macao en macaotourism.gov.mo. En 2026, el desfile contó además con más de 4200 asientos en gradas a lo largo del recorrido, que se ocupaban por orden de llegada.
   - q: ¿Dónde están las principales celebraciones?
@@ -28,9 +28,9 @@ Sobre el empedrado ondulado en blanco y negro de la plaza del Senado (Largo do S
 
 El programa combina el espectáculo callejero con los ritos de los templos. Esto es lo que suele atraer a los visitantes:
 
-- **Desfiles**: el primer día de las fiestas de 2026, un enorme dragón dorado salió de las Ruinas de San Pablo y pasó por la plaza del Senado hasta el templo de A-Ma. El desfile de carrozas partió de la plaza del lago Sai Van a las 20:00 del tercer día y siguió la costa hasta Macau Fisherman's Wharf. El duodécimo día, las carrozas recorrieron la zona norte.
+- **Desfiles**: el primer día de las fiestas de 2026, un enorme dragón dorado salió de las Ruinas de San Pablo y pasó por la plaza del Senado hasta el templo de A-Ma. En 2027, los desfiles del dragón y del león son el 6 y el 7 de febrero en lugares de interés de la península, Taipa y Coloane. El primer desfile de carrozas es el 8 de febrero, de 20:00 a 21:45, con un recorrido desde la plaza del lago Sai Van por el frente marítimo hasta Macau Fisherman's Wharf. El segundo es el 13 de febrero, de 20:00 a 21:30, en la zona norte, con final en el parque del mercado de Iao Hon. La exposición de carrozas es del 9 al 12 de febrero en Fisherman's Wharf y del 14 al 21 de febrero en la plaza de Tap Siac.
 - **Danzas del león y del dragón**: el ritmo lo marcan tambores y címbalos. Las compañías actúan en plazas, ante los comercios y en las explanadas de los casinos. En el ritual de «arrancar el verde» (cai qing), los bailarines atrapan la lechuga y el sobre rojo que cuelgan sobre una puerta.
-- **Fuegos artificiales**: en 2026 los espectáculos combinaron drones y pirotecnia sobre el agua, frente a la Torre de Macao, el tercer y el séptimo día del año nuevo y una vez más a principios de marzo.
+- **Fuegos artificiales**: los espectáculos de 2027 combinan drones y pirotecnia sobre el agua, frente a la Torre de Macao. Los horarios son las 21:45 del 8 de febrero y las 21:00 del 12 y el 20 de febrero, con una duración de unos 15 minutos por espectáculo.
 - **Visitas a los templos**: el templo de A-Ma, al pie de la colina de la Barra, es el que reúne más gente. Los templos de Kun Iam y de Lin Fung se llenan de familias que queman espirales de incienso por el nuevo año.
 
 Los recorridos, los horarios de las actuaciones y los puntos de los fuegos artificiales varían de un año a otro. La Oficina de Turismo del Gobierno de Macao los publica en macaotourism.gov.mo.

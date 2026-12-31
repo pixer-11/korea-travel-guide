@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-york-chinatown-lunar-new-year-parade-new-york
-srcHash: '0f91917f7911'
+srcHash: '968478a79bc4'
 title: 纽约唐人街农历新年游行：日期、门票与场地（纽约）
 description: 纽约唐人街农历新年游行的日期为2027年2月21日。舞狮、舞龙队伍与花车、乐队一道，穿行于曼哈顿唐人街的大街小巷。
 quickAnswer: 纽约唐人街农历新年游行的日期为2027年2月21日。舞狮、舞龙队伍与花车、乐队一道，穿行于曼哈顿唐人街的大街小巷。观看游行无需门票，观众沿路边站立即可。前往这一街区，主要搭乘地铁至坚尼街站（Canal Street）。
@@ -11,7 +11,7 @@ faq:
   - q: 观看游行需要买票吗？
     a: 不需要。这是一场公开的街头游行，观众站在沿线人行道上观看即可。长期负责组织游行的Better Chinatown Society会在其网站上公布路线详情。
   - q: 离游行最近的地铁站是哪个？
-    a: 坚尼街站（Canal Street，J、Z、N、Q、R、W、6号线）是前往唐人街的主要车站。唐人街东侧则有格兰街站（Grand Street，B、D线）和东百老汇站（East Broadway，F线）。
+    a: 坚尼街站（Canal Street）是前往唐人街的主要车站，周日有J、N、Q、R和6号线经停。唐人街东侧则有格兰街站（Grand Street，周日为D线）和东百老汇站（East Broadway，F线）。
   - q: 游行中能看到什么？
     a: 有舞狮、舞龙、花车和乐队。对多数观众来说，伴着鼓、钹、锣登场的舞狮队才是重头戏。
   - q: 游行结束后附近有什么去处？
@@ -39,8 +39,8 @@ faq:
 
 地铁是唯一靠谱的选择。游行路线及周边街道都会封闭交通，而曼哈顿下城平日里就很难找到停车位。
 
-- **坚尼街站**（Canal Street）：J、Z、N、Q、R、W和6号线经停，位于唐人街西缘。
-- **格兰街站**（Grand Street，B、D线）：出站后靠近东侧的罗斯福公园（Sara D. Roosevelt Park）。
+- **坚尼街站**（Canal Street）：位于唐人街西缘，周日有J、N、Q、R和6号线经停。W线和Z线仅在工作日运行。
+- **格兰街站**（Grand Street，D线，B线仅在工作日运行）：出站后靠近东侧的罗斯福公园（Sara D. Roosevelt Park）。
 - **东百老汇站**（East Broadway，F线）：去街区靠曼哈顿大桥一端最方便。
 
 唐人街面积不大。从坚尼街往东走几分钟就是勿街（Mott Street），街区核心大多位于坚尼街、包厘街（Bowery）和东百老汇之间。

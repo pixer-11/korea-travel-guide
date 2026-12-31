@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: pasay-asia-pop-girl-fest-2027
-srcHash: 'b4b81f0b6d55'
+srcHash: 'aa48a57c3b49'
 title: 2027亚洲流行女团节（Asia Pop Girl Fest）帕赛站：日期、门票与场馆
 description: 2027亚洲流行女团节帕赛站日期为2027年2月19日，地点为SM亚洲商城体育馆（SM Mall of Asia Arena），BINI、HANA与4EVE同台演出。这是这一跨国女团系列演出的收官站。
-quickAnswer: 2027亚洲流行女团节帕赛站日期为2027年2月19日，地点为SM亚洲商城体育馆（SM Mall of Asia Arena），BINI、HANA与4EVE同台演出。这是这一跨国女团系列演出的收官站。主办方为ABS-CBN，门票信息以其官方发布为准。大多数歌迷搭Grab、出租车或EDSA环线快速公交前往，开场前在亚洲商城园区内吃饭。
+quickAnswer: 2027亚洲流行女团节帕赛站日期为2027年2月19日，地点为SM亚洲商城体育馆（SM Mall of Asia Arena），BINI、HANA与4EVE同台演出。这是这一跨国女团系列演出的收官站。主办方为ABS-CBN，门票通过SM Ticketmaster网站ticketmaster.ph发售。大多数歌迷搭Grab、出租车或EDSA环线快速公交前往，开场前在亚洲商城园区内吃饭。
 faq:
   - q: 2027亚洲流行女团节帕赛站的时间和地点？
     a: 日期为2027年2月19日，地点为帕赛市亚洲商城园区内的SM亚洲商城体育馆（SM Mall of Asia Arena）。这是该系列演出的收官站。
   - q: 2027亚洲流行女团节有哪些阵容？
     a: 阵容包括菲律宾的BINI、日本的HANA和泰国的4EVE。演出顺序及各组表演内容以主办方ABS-CBN的发布为准。
   - q: 门票在哪里销售？
-    a: 主办方ABS-CBN是门票和座位图的官方信息来源。歌迷一般只通过其官方渠道购票，不碰社交媒体上的转售票。
+    a: 门票在SM Ticketmaster网站ticketmaster.ph上发售。公开发售阶段购票须先登录SM Ticketmaster账户。歌迷一般只通过其官方渠道购票，不碰社交媒体上的转售票。
   - q: 怎么去SM亚洲商城体育馆？
     a: 可以搭开往PITX的EDSA环线快速公交，在亚洲商城站下车，也可以搭LRT-1到EDSA站或搭MRT-3到塔夫脱大道站，再换乘公交沿EDSA大道前往，或者叫Grab、打出租车。园区离尼诺伊·阿基诺国际机场（NAIA）也很近。
   - q: 外地歌迷一般住在哪里？
@@ -54,6 +54,6 @@ faq:
 
 ## 门票及信息发布渠道
 
-帕赛站的主办方是ABS-CBN，门票、座位图和入场规则均以其官方发布为准。票价以官方售票渠道公布的价格为准。对于社交媒体上的转售帖，歌迷通常比较谨慎，只通过主办方的官方渠道购票。
+主办方是ABS-CBN，帕赛站门票通过SM Ticketmaster网站ticketmaster.ph发售。票价以官方售票渠道公布的价格为准。对于社交媒体上的转售帖，歌迷通常比较谨慎，只通过主办方的官方渠道购票。
 
 外地和海外观众多住在园区周边的湾城酒店。从酒店步行就能到体育馆，最后一首安可曲唱完，也不用再挤车回去。

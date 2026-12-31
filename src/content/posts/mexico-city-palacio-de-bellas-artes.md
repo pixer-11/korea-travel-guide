@@ -94,7 +94,7 @@ The murals fill the upper floors, which open around the central atrium. Plan on 
 - **David Alfaro Siqueiros**: his *New Democracy* triptych is muscular and bursts out toward you.
 - **Rufino Tamayo**: two calmer panels, *Nacimiento de nuestra nacionalidad* and *México de hoy*.
 
-The main theatre has a glass curtain made by Tiffany & Co. It shows the volcanoes Popocatépetl and Iztaccíhuatl, and you only see it on certain tours or when you attend a performance.
+The main theatre has a glass mosaic curtain made by Tiffany Studios. It shows the volcanoes Popocatépetl and Iztaccíhuatl, and you only see it on certain tours or when you attend a performance.
 
 ## Beating the crowds at Bellas Artes
 

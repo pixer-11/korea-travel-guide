@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-kyoto-national-museum
-srcHash: 'dbcee04f9094'
+srcHash: '75d25120e65f'
 title: 'Museo Nacional de Kioto: guía de viaje (4.2★)'
 description: 'A pocos pasos de Sanjusangendo y del santuario Toyokuni, en el distrito de Higashiyama, el Museo Nacional de Kioto guarda una de las grandes colecciones japonesas de escultura budista, caligrafía y orfebrería. 4.2★ (8,526 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos pasos de Sanjusangendo y del santuario Toyokuni, en el distrito de Higashiyama, el Museo Nacional de Kioto guarda una de las grandes colecciones japonesas de escultura budista, caligrafía y orfebrería. Las exposiciones de la colección se pueden visitar de 9:30 a. m. a 5 p. m. y los viernes hasta las 8 p. m. La última entrada es media hora antes del cierre. El horario de las exposiciones temporales varía y los días en que solo se abren los jardines el horario es de 9:30 a. m. a 5 p. m. El museo suele cerrar los lunes y la mayor afluencia se registra los fines de semana entre las 10 a. m. y las 5 p. m., así que, cuando se exponga la colección, procure ir un viernes de 5 p. m. a 6 p. m. Reserve entre dos y tres horas para ver la colección o una exposición temporal.
@@ -22,7 +22,7 @@ Al cruzar la intersección de Shichijo-dori, en Higashiyama, lo primero que se v
 
 Basta con comprar la entrada y atravesar el patio para tener ante los ojos dos siglos de arquitectura museística japonesa, uno junto al otro, antes incluso de haber visto una sola pieza.
 
-Ya en el ala Heisei Chishinkan, la colección se reparte en tres plantas. La escultura budista ocupa la planta baja y, a medida que se sube, aparecen la cerámica, la orfebrería, las lacas, la caligrafía y la pintura. La sala de escultura es la que más se queda en la memoria: reúne estatuas budistas de madera procedentes de templos de toda la región de Kioto, algunas con más de mil años, dispuestas con tanto espacio alrededor que se puede dar la vuelta completa a cada una.
+Ya en el ala Heisei Chishinkan, la colección se reparte en tres plantas. La planta baja reúne escultura, caligrafía, textiles, orfebrería y lacas. En la planta siguiente se expone la pintura y en la última, la cerámica y los hallazgos arqueológicos. La sala de escultura es la que más se queda en la memoria: reúne estatuas budistas de madera procedentes de templos de toda la región de Kioto, algunas con más de mil años, dispuestas con tanto espacio alrededor que se puede dar la vuelta completa a cada una.
 
 ## El vínculo con Sanjusangendo
 

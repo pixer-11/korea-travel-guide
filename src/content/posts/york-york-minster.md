@@ -1,6 +1,6 @@
 ---
 title: "York Minster: Travel Guide (4.7★)"
-description: York Minster sits on Deangate in the centre of York's walled city, with sightseeing entry from 9:30am to 4pm Monday to Saturday and 12:45pm to 3:15pm on Sunday. 4.7★ (24,771 reviews). What visitors say, hours, and tips.
+description: York Minster sits on Deangate in the centre of York's walled city, with sightseeing entry from 9:30am to 4pm Monday to Saturday and 12:45pm to 2:30pm on Sunday. 4.7★ (24,771 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "hidden-gem"
@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:York_Minster_Nave_2,_Nth_Yorkshire,_UK_-_Diliff.jpg"
 place:
-  id: "ChIJsUGD1aUxeUgRNQ2A91LK2pc"
-  name: "York Minster"
-  address: "Deangate, York YO1 7HH, UK"
+  id: ChIJsUGD1aUxeUgRNQ2A91LK2pc
+  name: York Minster
+  address: Deangate, York YO1 7HH, UK
   rating: 4.7
   userRatingsTotal: 24771
-  googleMapsUrl: "https://maps.google.com/?cid=10942280702338534709&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10942280702338534709&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 53.9623292
   lng: -1.0819204999999998
-  phone: "+44 1904 557200"
-  openingHours:
-    - "Monday: 9:30 AM – 4:00 PM"
-    - "Tuesday: 9:30 AM – 4:00 PM"
-    - "Wednesday: 9:30 AM – 4:00 PM"
-    - "Thursday: 9:30 AM – 4:00 PM"
-    - "Friday: 9:30 AM – 4:00 PM"
-    - "Saturday: 9:30 AM – 4:00 PM"
-    - "Sunday: 12:45 – 3:15 PM"
+  phone: +44 1904 557200
   busyness:
-    updated: 2026-10-01
+    updated: 2026-10-01T00:00:00.000Z
     weekdayQuiet:
       - 10
     weekendBusy:
@@ -47,16 +39,25 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_6370324b4c31394132514e5267556578556131444755734a496843"
+    venueId: ven_6370324b4c31394132514e5267556578556131444755734a496843
+  openingHours:
+    - 'Monday: 9:30 AM – 4:00 PM'
+    - 'Tuesday: 9:30 AM – 4:00 PM'
+    - 'Wednesday: 9:30 AM – 4:00 PM'
+    - 'Thursday: 9:30 AM – 4:00 PM'
+    - 'Friday: 9:30 AM – 4:00 PM'
+    - 'Saturday: 9:30 AM – 4:00 PM'
+    - 'Sunday: 12:45 – 2:30 PM'
+  hoursSource: https://yorkminster.org/visit/plan-your-visit/
 tags:
   - "york"
   - "hidden gem"
-quickAnswer: York Minster sits on Deangate in the centre of York's walled city, with sightseeing entry from 9:30am to 4pm Monday to Saturday and 12:45pm to 3:15pm on Sunday. The quietest time to visit is 10am to 11am on a weekday. Avoid weekends between 11am and 4pm, which is when it is busiest.
+quickAnswer: York Minster sits on Deangate in the centre of York's walled city, with sightseeing entry from 9:30am to 4pm Monday to Saturday and 12:45pm to 2:30pm on Sunday. The quietest time to visit is 10am to 11am on a weekday. Avoid weekends between 11am and 4pm, which is when it is busiest.
 faq:
   - q: When is the quietest time to visit York Minster?
     a: Weekdays between 10am and 11am are the calmest. On weekends, avoid 11am to 4pm, when the cathedral is busiest.
   - q: What are York Minster's opening hours for visitors?
-    a: Monday to Saturday it opens at 9:30am, with last admission at 4pm and closing at 5pm. Sunday is much shorter, 12:45pm to 3:15pm, because of services. Check the official website before you go in case of special events.
+    a: Monday to Saturday it opens at 9:30am, with last admission at 4pm and closing at 5pm. Sunday is much shorter, with entry from 12:45pm to 2:30pm, because of services. Check the official website before you go in case of special events.
   - q: How long should I spend at York Minster?
     a: Allow about two hours for the main cathedral, the stained glass and the Undercroft. If you add the 275-step tower climb, allow closer to three.
   - q: How do I get to York Minster from York railway station?
@@ -101,7 +102,7 @@ Allow around two hours for the main floor and the Undercroft. Add the tower and 
 
 This is one of the most-visited buildings in the north of England, so timing matters. The calmest hour is 10am to 11am on weekdays. Arrive at the 9:30am opening and you will be inside before the quiet window starts. Monday to Saturday, last admission is at 4pm and the building closes at 5pm.
 
-On Saturdays, arrive before 11am if you can. On Sundays, the entire sightseeing window falls within the busiest stretch. That is the busiest stretch, and the Rose Window and Undercroft entrance get crowded. Sundays are short, from 12:45pm to 3:15pm only, because worship comes first. If Sunday is your only day, go straight to the glass.
+On Saturdays, arrive before 11am if you can. On Sundays, the entire sightseeing window falls within the busiest stretch. That is the busiest stretch, and the Rose Window and Undercroft entrance get crowded. Sundays are short, with entry from 12:45pm to 2:30pm only, because worship comes first. If Sunday is your only day, go straight to the glass.
 
 ## Visiting a working cathedral
 

@@ -48,7 +48,7 @@ heroImage:
 ---
 ## What Kuromon actually is
 
-Kuromon Market runs through Nipponbashi in Chuo Ward, a single covered arcade about 580 meters long. It's lined with fishmongers, produce stalls, knife shops and stand-up grills, not sit-down restaurants. The nickname is "Osaka's Kitchen," and vendors here have long supplied the city's restaurants as much as its shoppers.
+Kuromon Market runs through Nipponbashi in Chuo Ward, a single covered arcade about 580 meters long. It's lined with fishmongers, produce stalls, knife shops and stand-up grills, with a few places among them where you can sit down to eat. The nickname is "Osaka's Kitchen," and vendors here have long supplied the city's restaurants as much as its shoppers.
 
 The stalls specialize in raw and grilled seafood: skewered scallops, whole grilled king crab legs, uni served in the shell, tamagoyaki cut into single bites. Produce sellers stack Japanese melons and strawberries in gift boxes alongside the seafood. Most vendors sell single portions you can eat standing at the counter.
 

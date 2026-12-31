@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-28'
 eventRecurring: true
 eventVenue: Harbin Ice and Snow World
 eventOrganizer:
-  name: Harbin Municipal Government
+  name: Heilongjiang Provincial People's Government
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Ew08-01-01-020.jpg
@@ -46,7 +46,7 @@ draft: false
 updatedDate: '2026-12-31'
 ---
 
-Blocks of ice cut from the frozen Songhua River get stacked into castles, temples and towers several storeys high. Then they're lit from inside in red, blue and green. That's the Harbin International Ice and Snow Sculpture Festival. The 2027 programme is its 43rd edition, and the Harbin Municipal Government organises it.
+Blocks of ice cut from the frozen Songhua River get stacked into castles, temples and towers several storeys high. Then they're lit from inside in red, blue and green. That's the Harbin International Ice and Snow Sculpture Festival. The 2027 programme is its 43rd edition, and the Heilongjiang Provincial People's Government is the organiser.
 
 The cold is part of what you came for. January nights in Harbin regularly fall below minus 20°C, which is exactly why the sculptures last for weeks.
 

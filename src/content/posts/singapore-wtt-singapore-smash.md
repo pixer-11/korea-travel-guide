@@ -36,7 +36,7 @@ faq:
   - q: Where are the schedule and tickets?
     a: Tickets are sold on AXS, session by session, and general sale opened on 20 November 2026. One order can hold up to 6 tickets. Qualifying sessions start at 10am and 6pm on 18 and 19 February. The numbered sessions on AXS start on Saturday 20 February at noon and 6pm. World Table Tennis publishes the match schedule on its official site.
   - q: Is it better to go early in the event or on the final weekend?
-    a: Early days usually have several tables in play at once, so you see more matches in one session. The closing weekend of 27–28 February brings the field down to the title matches on a single table.
+    a: Early days usually have several tables in play at once, so you see more matches in one session. The closing weekend of 27–28 February brings the field down to the title matches on a single table. The mixed doubles final comes earlier, in the 6pm session on Friday 26 February.
   - q: Where can I eat near the venue?
     a: Kallang Wave Mall, in The Kallang, has a food court and restaurants. For hawker food, Old Airport Road Food Centre is two Circle Line stops away at Dakota (CC8).
 aiGenerated: true
@@ -81,7 +81,7 @@ Each day of the eleven feels different. In the opening days, several matches usu
 
 As the draw narrows, the tables go. By the end, one table sits under the lights and the whole arena watches the same rally.
 
-The closing weekend, Saturday 27 and Sunday 28 February, is where the event ends, and the title matches sit at the end of the draw. Fans who want medal matches usually go then. Fans who want the most table tennis per hour usually pick an early weekday.
+The closing weekend, Saturday 27 and Sunday 28 February, is where the event ends, and most title matches sit at the end of the draw. The mixed doubles final comes earlier, in the 6pm session on Friday 26 February. Fans who want medal matches usually go then. Fans who want the most table tennis per hour usually pick an early weekday.
 
 ## Courtside manners at a table tennis match
 

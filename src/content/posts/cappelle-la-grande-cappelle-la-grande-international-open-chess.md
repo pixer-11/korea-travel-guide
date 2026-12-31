@@ -24,11 +24,12 @@ faq:
   - q: How do I get to Cappelle-la-Grande?
     a: Most visitors take the train to Dunkerque station. There are direct high-speed trains from Paris Gare du Nord and regional trains from Lille. From Dunkirk it is a short drive or a DK'Bus ride south to Cappelle-la-Grande. Drivers use the A25 from Lille or the A16 along the coast.
   - q: Can non-players watch the games?
-    a: The open is a public tournament, and visitors usually watch from behind the playing area. Phones must be fully off, nobody talks near the boards, and the arbiters set the rules on photography. Registration and entry conditions come from L'Échiquier Cappellois.
+    a: The open is a public tournament, and visitors usually watch from behind the playing area. Phones must be fully off, nobody talks near the boards, and the arbiters set the rules on photography. Registration and entry conditions come from L'Échiquier Cappellois, and players need a validated registration by noon on Saturday 27 February to be paired in round one.
   - q: Where do people stay during the tournament?
     a: Most players and visitors stay in Dunkirk, which has far more hotels and restaurants than Cappelle-la-Grande and is a short trip from the venue.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 ## A town of eight thousand, a week of clocks
 

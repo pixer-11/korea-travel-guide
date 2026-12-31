@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: chicago-360-chicago
-srcHash: 'c7fb4cb29638'
+srcHash: '5db814944969'
 title: 360 CHICAGO 旅行指南
-description: 360 CHICAGO 位于约翰·汉考克大厦(John Hancock building)94层，地址875 N Michigan Ave,每天9:00–23:00开放。
-quickAnswer: 360 CHICAGO 位于约翰·汉考克大厦(John Hancock building)94层，地址875 N Michigan Ave,每天9:00–23:00开放。它人气很旺，并不是什么小众秘境，所以最好选在周末一开门就去(9:00–11:00是最清静的时段),平日则几乎任何时间都不错。建议预留大约一小时，如果要排队体验TILT——那个悬空探出密歇根大道(Michigan Avenue)上方的玻璃观景台——则需要更久。
+description: 360 CHICAGO 位于约翰·汉考克大厦(John Hancock building)94层，地址875 N Michigan Ave,每天9:00–23:00开放，最后入场时间为22:00。
+quickAnswer: 360 CHICAGO 位于约翰·汉考克大厦(John Hancock building)94层，地址875 N Michigan Ave,每天9:00–23:00开放，最后入场时间为22:00。它人气很旺，并不是什么小众秘境，所以最好选在周末一开门就去(9:00–11:00是最清静的时段),平日则几乎任何时间都不错。建议预留大约一小时，如果要排队体验TILT——那个悬空探出密歇根大道(Michigan Avenue)上方的玻璃观景台——则需要更久。
 faq:
   - q: 怎么去360 CHICAGO?
     a: 它位于约翰·汉考克中心(John Hancock Center)内，地址875 N Michigan Ave。最近的CTA站是红线(Red Line)的Chicago Avenue站，往东步行约10分钟;棕线/紫线(Brown/Purple Line)的Chicago Avenue站稍远一些，在西侧。从市中心沿密歇根大道走过来也很方便。

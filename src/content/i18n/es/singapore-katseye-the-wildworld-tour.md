@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-katseye-the-wildworld-tour
-srcHash: '822fb7c8f9a8'
+srcHash: 'f24c567552db'
 title: 'KATSEYE The Wildworld Tour: fechas, entradas y recinto (Singapur)'
 description: La fecha de KATSEYE The Wildworld Tour en Singapur es el 10 de febrero de 2027, y el recinto es el Singapore Indoor Stadium, en Kallang.
 quickAnswer: La fecha de KATSEYE The Wildworld Tour en Singapur es el 10 de febrero de 2027, y el recinto es el Singapore Indoor Stadium, en Kallang. Las entradas y los planos de asientos se publican en Ticketmaster Singapore (ticketmaster.sg). La estación más cercana es Stadium MRT, en la línea Circle (Circle Line).
@@ -15,7 +15,7 @@ faq:
   - q: ¿Dónde se puede comer cerca del recinto?
     a: El Kallang Wave Mall, en The Kallang, reúne cadenas y restaurantes informales. Para la comida de puestos callejeros, el Old Airport Road Food Centre está a un corto trayecto en taxi hacia el este.
   - q: ¿Qué se puede llevar al estadio?
-    a: El recinto prohíbe los bolsos de más de 35 × 20 × 30 cm y la lista completa de objetos prohibidos está publicada en el sitio web de The Kallang. La mayoría de los fans utiliza entradas electrónicas en la aplicación de Ticketmaster.
+    a: El recinto prohíbe los bolsos de más de 35 × 20 × 30 cm y la lista completa de objetos prohibidos está publicada en el sitio web de The Kallang. Las entradas son exclusivamente para móvil y se abren en ticketmaster.sg desde el navegador del teléfono. No se aceptan capturas de pantalla.
 ---
 
 ## Una noche en Kallang
@@ -48,7 +48,7 @@ Al terminar un concierto, la estación Stadium MRT se llena enseguida. Muchos as
 
 ## Cómo viven los fans una noche de concierto en el estadio
 
-El público de los conciertos en Singapur es ordenado y respetuoso con las colas. La gente se pone en fila sin que nadie se lo pida y no se sale de las vallas que el personal coloca en torno a los accesos. La mayoría pasa el control de seguridad con la entrada electrónica en la aplicación de Ticketmaster, así que importa más llevar el teléfono con batería que una confirmación impresa.
+El público de los conciertos en Singapur es ordenado y respetuoso con las colas. La gente se pone en fila sin que nadie se lo pida y no se sale de las vallas que el personal coloca en torno a los accesos. Las entradas son exclusivamente para móvil y se abren en ticketmaster.sg desde el navegador del teléfono. No se aceptan capturas de pantalla, así que importa más llevar el teléfono con batería que una confirmación impresa.
 
 Costumbres habituales en las noches de concierto:
 
@@ -57,7 +57,7 @@ Costumbres habituales en las noches de concierto:
 - **Pagos:** en el Kallang Wave Mall y en la mayoría de los locales de comida de la zona se aceptan tarjetas sin contacto y monederos móviles.
 - **Normas del recinto:** se prohíben los bolsos de más de 35 × 20 × 30 cm. La lista completa de objetos prohibidos está publicada en el sitio web de The Kallang.
 
-Grabar canciones enteras con el móvil en alto tapa la vista a quienes están detrás. Lo habitual por cortesía es limitarse a vídeos breves.
+Grabar canciones enteras con el móvil en alto tapa la vista a quienes están detrás. No se permiten la fotografía profesional, la grabación de vídeo ni las retransmisiones en directo por redes sociales.
 
 ## Dónde comer antes y después
 

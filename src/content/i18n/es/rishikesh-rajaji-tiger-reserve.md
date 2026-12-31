@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: rishikesh-rajaji-tiger-reserve
-srcHash: 'd17220e87e12'
+srcHash: 'b674a87b1185'
 title: 'Reserva de Tigres de Rajaji: guía de viaje desde Rishikesh (4,3★)'
-description: 'La Reserva de Tigres de Rajaji, cerca de Rishikesh, es un bosque de 820 kilómetros cuadrados que se extiende por las estribaciones de Shivalik, ideal para visitar en un safari en jeep a primera hora de la mañana o a última de la tarde, a través de las puertas de Chilla o Motichur. 4,3★ (23.879 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Reserva de Tigres de Rajaji, cerca de Rishikesh, es un bosque de 820 kilómetros cuadrados que se extiende por las estribaciones de Shivalik, ideal para visitar en un safari en jeep a primera hora de la mañana o a última de la tarde, a través de las puertas de Chilla o Motichur. Las puertas abren de 6:30 a 17:00 todos los días, y la mejor temporada va de mediados de noviembre a mediados de junio, antes del cierre por el monzón. Conviene reservar el safari con antelación, ya que se trata de una de las reservas más visitadas de Uttarakhand y los permisos están limitados por zona.
+description: 'La Reserva de Tigres de Rajaji, cerca de Rishikesh, es un bosque de unos 1.075 kilómetros cuadrados que se extiende por las estribaciones de Shivalik, ideal para visitar en un safari en jeep a primera hora de la mañana o a última de la tarde, a través de las puertas de Chilla o Motichur. 4,3★ (23.879 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Reserva de Tigres de Rajaji, cerca de Rishikesh, es un bosque de unos 1.075 kilómetros cuadrados que se extiende por las estribaciones de Shivalik, ideal para visitar en un safari en jeep a primera hora de la mañana o a última de la tarde, a través de las puertas de Chilla o Motichur. Las puertas abren de 6:30 a 17:00 todos los días, y la mejor temporada va de mediados de noviembre a mediados de junio, antes del cierre por el monzón. Conviene reservar el safari con antelación, ya que se trata de una de las reservas más visitadas de Uttarakhand y los permisos están limitados por zona.
 faq:
   - q: ¿Cómo reservo un safari en la Reserva de Tigres de Rajaji desde Rishikesh?
     a: A través de un operador turístico local, de su hotel o del sistema de reservas del departamento forestal, con uno o dos días de antelación. Existen asientos de última hora, pero no están garantizados, sobre todo en la popular puerta de Chilla los fines de semana.
@@ -18,7 +18,7 @@ faq:
     a: El parque permanece abierto de mediados de noviembre a mediados de junio. De abril a junio hace calor, pero esto empuja a los animales hacia las fuentes de agua, mientras que diciembre y enero son más frescos, aunque requieren ropa de abrigo para los primeros trayectos en jeep.
 ---
 
-Rajaji no se siente como un único parque, sino como tres bloques de bosque cosidos entre sí alrededor del Ganges a su paso desde el Himalaya hacia las llanuras. La reserva lleva el nombre de Chakravarti Rajagopalachari, el último Gobernador General de la India, y nació en 1983 de la fusión de tres santuarios más antiguos —Rajaji, Motichur y Chilla— en un único área protegida de 820 kilómetros cuadrados.
+Rajaji no se siente como un único parque, sino como tres bloques de bosque cosidos entre sí alrededor del Ganges a su paso desde el Himalaya hacia las llanuras. La reserva lleva el nombre de Chakravarti Rajagopalachari, el último Gobernador General de la India. En 1983, tres santuarios más antiguos —Rajaji, Motichur y Chilla— se fusionaron en un único parque nacional de 820 kilómetros cuadrados. Con su zona de amortiguación, la reserva de tigres abarca unos 1.075 kilómetros cuadrados.
 
 Dentro de sus límites conviven bosques de sal, pastizales ribereños y barrancos rocosos, y Rishikesh queda lo bastante cerca de algunas de las puertas de entrada como para hacer el safari en una excursión de medio día sin necesidad de cambiar de base.
 

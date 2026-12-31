@@ -1,12 +1,12 @@
 ---
 title: 'San Diego Open (ATP Challenger): Dates, Tickets & Venue (San Diego)'
-description: The San Diego Open (ATP Challenger) in San Diego is a hard-court Challenger 75 event, and its dates are January 18-24, 2027.
+description: The San Diego Open (ATP Challenger) in San Diego is two back-to-back hard-court Challenger 75 tournaments, with dates of January 18-24 and January 25-31, 2027.
 country: United States
 region: San Diego
 category: event
 pubDate: '2026-12-13'
 eventStartDate: '2027-01-18'
-eventEndDate: '2027-01-24'
+eventEndDate: '2027-01-31'
 eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: Barnes Tennis Center
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - san diego
   - event
-quickAnswer: The San Diego Open (ATP Challenger) in San Diego is a hard-court Challenger 75 event, and its dates are January 18-24, 2027. Past editions have been played at the Barnes Tennis Center on West Point Loma Boulevard, near Ocean Beach. The ATP Challenger Tour publishes the calendar, draws and results at atptour.com.
+quickAnswer: The San Diego Open (ATP Challenger) in San Diego is two back-to-back hard-court Challenger 75 tournaments, with dates of January 18-24 and January 25-31, 2027. The venue is the Barnes Tennis Center on West Point Loma Boulevard, near Ocean Beach. The ATP Challenger Tour publishes the calendar, draws and results at atptour.com.
 faq:
   - q: What are the dates of the 2027 San Diego Open (ATP Challenger)?
-    a: The dates are January 18-24, 2027. It is a hard-court Challenger 75 event on the ATP Challenger Tour, and Challenger weeks usually end with the singles final on the Sunday.
+    a: There are two tournaments, on January 18-24 and January 25-31, 2027. Both are hard-court Challenger 75 events on the ATP Challenger Tour, and Challenger weeks usually end with the singles final on the Sunday.
   - q: Where is the tournament played?
-    a: It has traditionally been played at the Barnes Tennis Center on West Point Loma Boulevard, between the Midway district and Ocean Beach in San Diego.
+    a: At the Barnes Tennis Center, 4490 West Point Loma Boulevard, between the Midway district and Ocean Beach in San Diego.
   - q: How do people get to Barnes Tennis Center?
     a: Most people drive. The western end of Interstate 8 leads to West Point Loma Boulevard, and there is parking at the center. MTS buses connect the Old Town Transit Center with Ocean Beach, and San Diego International Airport is a short drive away.
   - q: Where are the draws and order of play published?
@@ -45,13 +45,13 @@ updatedDate: '2026-12-31'
 
 ## The week on the calendar
 
-It's one week of tennis in mid-January. The 2027 San Diego Open's dates are January 18-24, the week of January 18 on the ATP Challenger Tour schedule. It is a Challenger 75, one tier above the tour's entry level. The draw has 32 players in singles, 24 in qualifying and 16 teams in doubles.
+It's two weeks of tennis in the second half of January. The 2027 San Diego Open's dates are January 18-24 and January 25-31, two Challenger 75 tournaments in a row. It is a Challenger 75, one tier above the tour's entry level. The draw has 32 players in singles, 24 in qualifying and 16 teams in doubles.
 
-That size shapes the week. Several matches go on at once across the outside courts. Challenger weeks usually finish with the singles final on the Sunday, which here is January 24. The ATP Challenger Tour publishes the calendar, the draws and live scores at atptour.com.
+That size shapes the week. Several matches go on at once across the outside courts. Challenger weeks usually finish with the singles final on the Sunday, which here means January 24 and January 31. The ATP Challenger Tour publishes the calendar, the draws and live scores at atptour.com.
 
 ## Barnes Tennis Center and the courts
 
-The tournament's usual home is the Barnes Tennis Center. This large public facility sits on West Point Loma Boulevard, between the Midway district and Ocean Beach. Rows of outdoor hard courts are laid out in a grid, so you can walk from one match to the next in under a minute. Low bleachers line the main courts.
+The venue for both weeks is the Barnes Tennis Center. This large public facility sits on West Point Loma Boulevard, between the Midway district and Ocean Beach. Rows of outdoor hard courts are laid out in a grid, so you can walk from one match to the next in under a minute. Low bleachers line the main courts.
 
 The San Diego River channel and Robb Field are next door. Dog Beach, at the north end of Ocean Beach, is a short walk west. January in San Diego usually means mild, dry days of around 18°C (mid-60s°F). Afternoons are often sunny, and the air off the water cools quickly once the sun drops.
 

@@ -70,14 +70,14 @@ faq:
       ruins of Santa Ana and Loreto.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-31'
 ---
 
 ## Red Stone on Red Earth
 
 San Ignacio Miní is built from the ground it stands on. The walls are blocks of red and ochre sandstone, the same rust colour as the Misiones soil that stains your shoes on the walk in. Grass covers the old central square, and the roofless church rises at the far end. Lichen and moss fill the cracks in the carving.
 
-This was a working town, not a monastery. In the 17th and 18th centuries, Jesuit priests and thousands of Guaraní people lived here. They farmed, carved, played music and printed books. What survives is the skeleton of that town, and it is one of the most visited historic sites in northeast Argentina. That is why it is listed by UNESCO with its sister missions.
+This was a working town, not a monastery. In the 17th and 18th centuries, Jesuit priests and thousands of Guaraní people lived here. They farmed, carved, played music and printed books. What survives is the skeleton of that town, and it is one of the most visited historic sites in northeast Argentina. UNESCO lists it with its sister missions as an outstanding example of this kind of settlement.
 
 ## How a Mission Town Was Laid Out
 

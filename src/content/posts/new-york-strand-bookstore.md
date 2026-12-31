@@ -59,7 +59,7 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekday hours and weekend mornings right at 10am opening are calmest. Weekends from 12pm to 7pm are the busiest stretch, so avoid that window if you want space to browse.
   - q: How do I get to Strand Bookstore by subway?
-    a: Take the 4, 5, 6, N, Q, R, W, or L to Union Square, then walk about three minutes east to 828 Broadway at East 12th Street.
+    a: Take the 4, 5, 6, N, Q, R, W, or L to Union Square, then walk two blocks south to 828 Broadway at East 12th Street.
   - q: How long should I plan to spend there?
     a: An hour is enough for a focused loop through new releases and the carts outside. Serious browsers often spend two to three hours across all floors, including the third-floor Rare Book Room.
   - q: Is Strand good for gifts and souvenirs?

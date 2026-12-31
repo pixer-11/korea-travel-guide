@@ -42,12 +42,12 @@ faq:
     a: No. Turkish sports venues do not sell alcohol, so fans usually eat and drink around Kadıköy or Ataşehir before the game.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Yellow and navy against white
 
-This is one of the heavyweight dates on the EuroLeague calendar. Fenerbahçe Beko are Istanbul's best-supported basketball side, and they won the EuroLeague in 2017 at a Final Four held in their own city. Real Madrid are the most decorated club in the competition's history, with more European titles than anyone else.
+This is one of the heavyweight dates on the EuroLeague calendar. Fenerbahçe Beko, which the EuroLeague lists as Fenerbahçe Tarfin in the 2026–27 season, are Istanbul's best-supported basketball side. They won the EuroLeague in 2017 at a Final Four held in their own city. Real Madrid are the most decorated club in the competition's history, with more European titles than anyone else.
 
 The date is January 29, 2027, and the game is part of the regular season. Euroleague Basketball runs the competition. Real Madrid's visits to Istanbul usually draw some of the biggest crowds of the season, and the noise rises to match.
 

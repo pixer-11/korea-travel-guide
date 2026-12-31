@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kaohsiung-westlife-25-the-anniversary-world-tour-kaohsiung
-srcHash: '128986c47783'
+srcHash: '58ca987cc6da'
 title: 'Westlife 25: The Anniversary World Tour en Kaohsiung: fecha, entradas y recinto'
 description: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, en el Kaohsiung Arena del distrito de Zuoying.'
-quickAnswer: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, y el escenario es el Kaohsiung Arena, en el distrito de Zuoying. El recinto está a un corto paseo de la salida 5 de la estación Kaohsiung Arena (R14), en la línea Roja del MRT, la misma que da servicio al aeropuerto y a la estación del tren de alta velocidad. En Taiwán, las entradas para los grandes conciertos en pabellones suelen venderse a través de las principales plataformas locales.'
+quickAnswer: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, y el escenario es el Kaohsiung Arena, en el distrito de Zuoying. El recinto está a un corto paseo de la salida 5 de la estación Kaohsiung Arena (R14), en la línea Roja del MRT, la misma que da servicio al aeropuerto y a la estación del tren de alta velocidad. Las entradas se venden en tixCraft, la única plataforma oficial de venta de entradas para este concierto.'
 faq:
   - q: ¿Cuándo y dónde actúa Westlife en Kaohsiung?
     a: El concierto es el sábado 30 de enero de 2027 a las 19:30 en el Kaohsiung Arena (高雄巨蛋), en la avenida Bo'ai del distrito de Zuoying. El concierto forma parte de la gira mundial del 25.º aniversario de Westlife.
   - q: ¿Cómo se llega al Kaohsiung Arena en transporte público?
     a: Tome la línea Roja del MRT hasta la estación Kaohsiung Arena (R14) y camine hasta el recinto desde la salida 5. La misma línea ofrece trayectos directos desde el Aeropuerto Internacional de Kaohsiung (R4) y desde Zuoying (R16), donde para el tren de alta velocidad procedente de Taipéi.
-  - q: ¿Dónde se venden las entradas para los conciertos del Kaohsiung Arena?
-    a: En Taiwán, los grandes conciertos suelen venderse a través de plataformas locales como tixCraft, KKTIX o ibon. El promotor elige la plataforma de cada espectáculo, y en la página de ese vendedor figuran el plano de asientos y los precios. Por lo general, el público evita la reventa no oficial.
+  - q: ¿Dónde se venden las entradas para este concierto?
+    a: El promotor, Live Nation Taiwan, señala a tixCraft como la única plataforma oficial de venta de entradas. El promotor elige la plataforma de cada espectáculo, y en la página de ese vendedor figuran el plano de asientos y los precios. Por lo general, el público evita la reventa no oficial.
   - q: ¿Dónde se puede comer cerca del Kaohsiung Arena antes del concierto?
     a: A un corto paseo está el mercado nocturno de Ruifeng, muy concurrido los sábados por la noche. Allí abundan el calamar a la brasa, la tortilla de ostras y el té de burbujas. El centro comercial Hanshin Arena, contiguo al pabellón, cuenta con una zona de restauración cubierta.
   - q: ¿Qué tiempo hace en Kaohsiung a finales de enero?
@@ -28,13 +28,7 @@ Con la gira del 25.º aniversario, ese repertorio llega al Kaohsiung Arena, la c
 
 Los datos son sencillos. El concierto de Kaohsiung es el sábado 30 de enero de 2027 a las 19:30 en el Kaohsiung Arena. Forma parte de la 25th Anniversary World Tour de Westlife.
 
-En Taiwán, los grandes conciertos en pabellones suelen venderse a través de unas pocas plataformas locales:
-
-- **tixCraft** (拓元售票), habitual en las giras internacionales de pop
-- **KKTIX**, muy utilizada para conciertos y eventos
-- **ibon**, cuyos quioscos, instalados en las tiendas 7-Eleven, también imprimen entradas
-
-Es el promotor quien elige la plataforma de cada espectáculo, y en la página de ese vendedor se publican el plano de asientos y los precios. La reventa fuera de los canales oficiales es un problema conocido en los conciertos más populares de Taiwán, por lo que el público suele limitarse al vendedor designado.
+El promotor, Live Nation Taiwan, señala a **tixCraft** (拓元售票) como la única plataforma oficial de venta de entradas para este concierto. En su página figuran el plano de asientos y los precios. La reventa fuera de los canales oficiales es un problema conocido en los conciertos más populares de Taiwán, por lo que el público suele limitarse al vendedor designado.
 
 ## El interior del Kaohsiung Arena
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: toulouse-basilique-saint-sernin-de-toulouse
-srcHash: '7601ad2fd1c5'
+srcHash: 'dc9490d66e15'
 title: 'Basílica de Saint-Sernin de Toulouse: guía de viaje (4.7★)'
 description: 'Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es la iglesia románica más grande de Europa que aún se conserva en pie y alberga reliquias de 128 santos. 4.7★ (16.023 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es la iglesia románica más grande de Europa que aún se conserva en pie y alberga reliquias de 128 santos. Abre de 8:30 a 18:00 de lunes a sábado, y de 10:00 a 17:30 los domingos. Conviene ir de lunes a sábado entre las 9:00 y las 10:00, la franja más tranquila, ya que la afluencia aumenta enseguida y los fines de semana sigue siendo muy alta desde las 11:00 hasta el cierre.
+quickAnswer: Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es la iglesia románica más grande de Europa que aún se conserva en pie y alberga reliquias de 128 santos. Abre todos los días a las 8:30 y cierra a las 18:00 de octubre a mayo y a las 19:00 de junio a septiembre. Conviene ir de lunes a sábado entre las 9:00 y las 10:00, la franja más tranquila, ya que la afluencia aumenta enseguida y los fines de semana sigue siendo muy alta desde las 11:00 hasta el cierre.
 faq:
   - q: ¿Cuál es el horario de la Basílica de Saint-Sernin?
-    a: Abre de 8:30 a 18:00 de lunes a sábado, y de 10:00 a 17:30 los domingos. Los domingos por la mañana el acceso puede estar restringido durante la misa.
+    a: La basílica abre todos los días a las 8:30 y cierra a las 18:00 de octubre a mayo y a las 19:00 de junio a septiembre. No se puede visitar durante los oficios religiosos. La cripta y el deambulatorio abren de 10:00 a 17:30, con horario ampliado hasta las 18:30 de junio a septiembre. Los domingos abren de 13:00 a 17:00.
   - q: ¿Cuál es el momento menos concurrido para visitarla?
     a: Entre las 9:00 y las 10:00, de lunes a sábado. Los fines de semana, la mayor afluencia se concentra entre las 11:00 y el cierre, así que conviene evitar ese horario si es posible.
   - q: ¿Cómo se llega a la basílica en metro?
@@ -42,7 +42,7 @@ Desde la estación de tren, Gare Matabiau, el trayecto es de unos 15 minutos a p
 
 Según la afluencia habitual, la franja más tranquila para la visita es de 9:00 a 10:00 entre semana, y los sábados también se disfruta de la misma calma a esas horas. Las tardes de fin de semana son harina de otro costal: desde las 11:00 hasta el cierre, los grupos turísticos y los excursionistas de un día llenan la nave, y el ruido de la multitud aumenta con ellos.
 
-Los domingos el horario es más corto, de 10:00 a 17:30, y las misas pueden restringir el acceso de los turistas a ciertas zonas de la iglesia. Conviene tenerlo en cuenta si la fotografía o un momento de tranquilidad en la cripta son importantes para el visitante.
+Los domingos la basílica mantiene el mismo horario, pero no se puede visitar durante los oficios religiosos y ese día la cripta y el deambulatorio solo abren de 13:00 a 17:00. Conviene tenerlo en cuenta al planificar la visita si se quiere hacer fotos o recorrer la cripta con tranquilidad.
 
 ## Cómo visitarla como un local
 
@@ -52,7 +52,7 @@ Saint-Sernin es uno de los sitios más visitados de Toulouse, así que conviene 
 - **Ruido**: conviene mantener la voz baja, pues durante todo el día se celebran oficios y hay fieles en oración.
 - **Pago**: la entrada a la cripta y las cajas de donativos suelen aceptar efectivo o tarjeta; conviene llevar algunas monedas de euro por si algún terminal falla.
 - **Fotografía**: por lo general está permitida en la nave sin flash, aunque conviene ser discreto durante cualquier oficio religioso.
-- **Consejo de horario**: conviene combinar la visita con un paseo temprano hasta el Capitolio antes de que se llene la plaza, y luego volver para aprovechar la hora tranquila en la cripta.
+- **Consejo de horario**: conviene combinar la visita con un paseo temprano hasta el Capitolio antes de que se llene la plaza y luego volver cuando abra la cripta, a las 10:00 o, si es domingo, a las 13:00.
 
 El error que cometen la mayoría de los visitantes primerizos es tratar este lugar como una parada fotográfica de cinco minutos. Conviene tomarse su tiempo: recorrer el deambulatorio, observar de cerca los capiteles tallados y sentarse unos minutos en un banco para sentir de verdad la magnitud del espacio. Ahí está la diferencia entre ver Saint-Sernin y realmente visitarla.
 

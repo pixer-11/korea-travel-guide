@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-boynextdoor-knock-on-vol-2-tour
-srcHash: 'f244e8d62c3f'
+srcHash: '36f946ca6929'
 title: 'Gira ''Knock On Vol.2'' de BoyNextDoor en Singapur: fecha, entradas y recinto'
 description: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang.
 quickAnswer: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang. El pabellón forma parte del complejo The Kallang, antes Singapore Sports Hub, y queda a un breve paseo cubierto de la estación Stadium, en la línea Circle del MRT, por lo que la mayoría del público llega y se marcha en tren.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
     a: La más próxima es Stadium (CC6), en la línea Circle, desde donde se llega con un paseo corto y casi todo a cubierto. Para llegar a Kallang (EW10), en la línea East-West, hay que caminar algo más y cruzar Nicoll Highway, pero la estación suele estar menos concurrida al terminar el concierto.
   - q: ¿Dónde se consiguen las entradas y los horarios?
-    a: De la venta de entradas, los planos de asientos, los horarios y las normas de acceso se encargan el promotor oficial de la gira y su plataforma de venta asociada. Los canales oficiales de BoyNextDoor remiten a ambos. Los menores de seis años no pueden entrar.
+    a: De la venta de entradas, los planos de asientos, los horarios y las normas de acceso se encargan el promotor oficial de la gira y su plataforma de venta asociada. Los canales oficiales de BoyNextDoor remiten a ambos. Los menores de seis años no pueden entrar y los menores de 12 deben ir acompañados de uno de sus padres o de un tutor con entrada. Los menores de 12 años y las personas que midan menos de 1,2 metros no pueden acceder a las zonas de pie.
   - q: ¿Qué tiempo hace en Singapur en enero?
     a: Es la temporada del monzón del noreste, con calor, mucha humedad y chaparrones intensos frecuentes. Para las colas de productos oficiales al aire libre, el público suele llevar un paraguas plegable. El pabellón, en cambio, cuenta con aire acondicionado.
   - q: ¿Dónde se puede comer cerca del recinto?
@@ -36,7 +36,7 @@ Como las gradas son muy empinadas, desde el anfiteatro superior la visión del e
 
 - **Grada inferior:** el mejor equilibrio entre visibilidad y comodidad
 - **Grada superior:** una vista más amplia del montaje de luces y del mar de barras luminosas
-- **Pista:** la zona más cercana y ruidosa, y aquella en la que más cuesta ver por encima de los demás
+- **Pista:** la zona más cercana y ruidosa, y aquella en la que más cuesta ver por encima de los demás. Los menores de 12 años y las personas que midan menos de 1,2 metros no pueden acceder a las zonas de pie
 
 ## El paseo desde la estación Stadium
 

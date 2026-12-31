@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-wayv-us-tour
-srcHash: 'fa2d1fac861f'
+srcHash: '1e165c606faa'
 title: 威神V美国巡演：洛杉矶站日期、门票与场馆
 description: 威神V美国巡演洛杉矶站的日期为2027年2月4日，场馆为神殿礼堂（Shrine Auditorium），门票通过AXS（axs.com）发售。
 quickAnswer: 威神V美国巡演洛杉矶站的日期为2027年2月4日，场馆为神殿礼堂（Shrine Auditorium），门票通过AXS（axs.com）发售。这是威神V首次北美巡演的开幕场，隶属于2026 WayV CONCERT TOUR [BORN THIS Way]。洛杉矶之后依次为圣何塞、格兰德普雷里和纽约三站。
@@ -33,7 +33,7 @@ faq:
 
 ## 在AXS购票
 
-全部门票均通过AXS发售。axs.com上的巡演艺人页面列出了美国各场日期、座位图和票价档位，并附有其他城市的链接。
+洛杉矶、圣何塞和大草原城三站的门票由AXS发售，纽约站的门票由Ticketmaster发售。axs.com上的巡演艺人页面列出了美国各场日期、座位图和票价档位，并附有其他城市的链接。
 
 AXS一般发放存放在其应用程序里的电子票，入场时手机就是门票。票价以及VIP或彩排观摩套餐等信息均在AXS页面公布。由于每个场馆都单独上架，打算追多城的粉丝往往逐场分别购票。
 

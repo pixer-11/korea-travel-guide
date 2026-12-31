@@ -52,7 +52,7 @@ faq:
   - q: How do I get to the Reggia di Monza from Milan?
     a: Take a train from Milano Centrale or Porta Garibaldi to Monza station (about 20–30 minutes), then walk roughly 15–20 minutes north to Viale Brianza, or take a short taxi ride.
   - q: Is the Reggia di Monza connected to the Grand Prix racetrack?
-    a: Yes, the palace's park, the Parco di Monza, adjoins the Autodromo Nazionale Monza, home of the Italian Grand Prix, making it an easy combined visit for motorsport fans.
+    a: Yes, the Autodromo Nazionale Monza, home of the Italian Grand Prix, lies inside the palace's park, the Parco di Monza, making it an easy combined visit for motorsport fans.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
@@ -65,7 +65,7 @@ Inside, the royal apartments still carry that layered history: gilt ballrooms, s
 
 ## Getting there
 
-Monza sits about 15km northeast of Milan, and the palace is a straightforward day trip. Trains from Milano Centrale or Milano Porta Garibaldi run frequently to Monza station, from which the Reggia is roughly a 15–20 minute walk north through the town centre, or a short taxi ride if you'd rather save your legs for the park. If you're driving, Viale Brianza has a large public park (the Parco di Monza) adjoining the palace grounds, with paid parking areas near the main entrances, useful since the palace and its park share the same green expanse that also borders the famous Monza racetrack.
+Monza sits about 15km northeast of Milan, and the palace is a straightforward day trip. Trains from Milano Centrale or Milano Porta Garibaldi run frequently to Monza station, from which the Reggia is roughly a 15–20 minute walk north through the town centre, or a short taxi ride if you'd rather save your legs for the park. If you're driving, Viale Brianza has a large public park (the Parco di Monza) adjoining the palace grounds, with paid parking areas near the main entrances, useful since the park that surrounds the palace also contains the famous Monza racetrack.
 
 ## What to see
 

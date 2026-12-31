@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-nancy-ajram-live-in-jakarta
-srcHash: '0bc5762350b4'
+srcHash: 'ed12661b266b'
 title: 'Nancy Ajram en Yakarta: fecha, entradas y recinto'
 description: El concierto de Nancy Ajram en Yakarta es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, en el barrio de Senayan.
 quickAnswer: El concierto de Nancy Ajram en Yakarta es el sábado 30 de enero de 2027 en el Istora Senayan, el pabellón cubierto del complejo deportivo Gelora Bung Karno, en Senayan. El pabellón abre a las 18:00 y está previsto que Nancy Ajram salga al escenario a las 20:00. Las entradas se venden en Traveloka (traveloka.com). La parada de metro más cercana es Istora Mandiri, a unos 400–500 metros del recinto.
@@ -69,7 +69,7 @@ El público de los conciertos de Yakarta tiene costumbres bien asentadas, y casi
 
 **Pagos.** En Indonesia casi todo se paga con QRIS, el código QR nacional de pago, vinculado a aplicaciones como GoPay, OVO y DANA y a las de la banca local. Los puestos de comida y quioscos de Senayan suelen exhibir el adhesivo de QRIS. Quienes llevan tarjetas extranjeras acostumbran a guardar algunas rupias en billetes pequeños por si acaso.
 
-**Entradas.** Los asistentes llevan la entrada electrónica de Traveloka a mano en el móvil y a menudo guardan una captura de pantalla por si la cobertura falla entre la multitud. En los grandes conciertos de Yakarta es habitual canjear la entrada electrónica por una pulsera en un mostrador cercano al recinto. Las normas de acceso de este espectáculo figuran en la web del concierto.
+**Entradas.** Los asistentes llevan la entrada electrónica de Traveloka a mano en el móvil y a menudo guardan una captura de pantalla por si la cobertura falla entre la multitud. El bono electrónico se canjea por una pulsera en el mostrador del Istora Senayan, previa presentación del documento de identidad original y en vigor de quien hizo la reserva. Las mochilas grandes y los paraguas largos pueden retrasar el paso por el control de seguridad, y no se permite entrar con comida ni bebida de fuera. Las normas de acceso de este espectáculo figuran en la web del concierto.
 
 **Regreso.** Gojek y Grab son las aplicaciones de transporte de la ciudad, y ambas ofrecen coches y mototaxis. Tras los grandes eventos, los usuarios suelen alejarse unos minutos a pie de las puertas del pabellón, donde resulta más fácil que los recojan. Muchos prescinden de las aplicaciones y vuelven en metro por Sudirman.
 

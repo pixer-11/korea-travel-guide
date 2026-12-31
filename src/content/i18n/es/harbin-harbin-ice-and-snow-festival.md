@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: harbin-harbin-ice-and-snow-festival
-srcHash: 'fc58a4a9ea1e'
+srcHash: '4d0c1e518a37'
 title: 'Festival de Hielo y Nieve de Harbin: fechas, entradas y recinto (Harbin)'
 description: Las fechas de la edición de 2027 del Festival de Hielo y Nieve de Harbin son del 5 de enero al 28 de febrero. La inauguración oficial corresponde al Mundo de Hielo y Nieve de Harbin, y la isla del Sol y el parque Zhaolin completan los recintos.
 quickAnswer: Las fechas de la edición de 2027 del Festival de Hielo y Nieve de Harbin son del 5 de enero al 28 de febrero. La inauguración oficial corresponde al Mundo de Hielo y Nieve de Harbin (Harbin Ice and Snow World), y la isla del Sol (Sun Island) y el parque Zhaolin (Zhaolin Park) completan los recintos. El Mundo de Hielo y Nieve y la isla del Sol venden entradas por separado, y el parque Zhaolin anunció acceso gratuito a sus faroles de hielo. Lo habitual es contemplar las esculturas de nieve con luz natural y reservar la noche para el Mundo de Hielo y Nieve, cuando el hielo se ilumina.
@@ -18,7 +18,7 @@ faq:
     a: En enero las temperaturas nocturnas bajan a menudo de los 20 °C bajo cero. Lo adecuado son capas térmicas, un plumífero, un gorro que tape las orejas y unas botas de nieve con buen agarre. En cualquier tienda de conveniencia se venden calentadores adhesivos para las manos.
 ---
 
-Con bloques de hielo extraídos del río Songhua congelado se levantan castillos, templos y torres de varios pisos de altura, que después se iluminan por dentro en rojo, azul y verde. Así es el Festival Internacional de Esculturas de Hielo y Nieve de Harbin. Lo organiza el Gobierno Municipal de Harbin, y el programa de 2027 corresponde a su 43.ª edición.
+Con bloques de hielo extraídos del río Songhua congelado se levantan castillos, templos y torres de varios pisos de altura, que después se iluminan por dentro en rojo, azul y verde. Así es el Festival Internacional de Esculturas de Hielo y Nieve de Harbin. El programa de 2027 corresponde a su 43.ª edición y la organización corre a cargo del Gobierno Popular de la Provincia de Heilongjiang.
 
 El frío forma parte de la experiencia. En Harbin, las noches de enero bajan con frecuencia de los 20 °C bajo cero, y precisamente por eso las esculturas aguantan semanas enteras.
 

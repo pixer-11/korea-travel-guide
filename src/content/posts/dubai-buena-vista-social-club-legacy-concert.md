@@ -95,7 +95,7 @@ The Dubai Fountain show on Burj Lake runs in the evenings. Its music carries acr
 
 ## How the Dubai Opera crowd does it
 
-Nobody enforces a dress code, but audiences here dress up. Expect collared shirts, dresses and the occasional linen suit that suits a Havana programme well. Shorts and beachwear look out of place in the stalls.
+Dubai Opera does not permit very casual clothing, including shorts, flip-flops, beachwear and sportswear, and audiences here dress up. Expect collared shirts, dresses and the occasional linen suit that suits a Havana programme well. Smart-casual is a safe choice.
 
 At a Cuban son show, the room usually loosens up. A seated crowd tends to stay seated through the ballads. By the up-tempo numbers near the end, people are clapping the clave rhythm and some dance in the aisles. Following the people around you is the right instinct.
 

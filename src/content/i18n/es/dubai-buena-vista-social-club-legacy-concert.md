@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-buena-vista-social-club-legacy-concert
-srcHash: '36092d359d84'
+srcHash: '0c6fdbd7d6dd'
 title: 'Concierto de Buena Vista Social Club Legacy en Dubái: fechas, entradas y recinto'
 description: El concierto de Buena Vista Social Club Legacy en Dubái tiene una única fecha, el 24 de enero de 2027, y su escenario es la Dubai Opera, en el centro de Dubái (Downtown Dubai).
 quickAnswer: El concierto de Buena Vista Social Club Legacy en Dubái tiene una única fecha, el 24 de enero de 2027, y su escenario es la Dubai Opera, en el centro de Dubái (Downtown Dubai). Las entradas y la ficha del evento de 2027 figuran en la web oficial del recinto, dubaiopera.com. La mayoría del público llega en taxi o en la Línea Roja (Red Line) del metro hasta la estación Burj Khalifa/Dubai Mall, desde donde continúa a pie por el bulevar.
@@ -68,7 +68,7 @@ Por las noches, el espectáculo de la Fuente de Dubái (Dubai Fountain) llena de
 
 ## Las costumbres del público de la Dubai Opera
 
-Nadie exige una etiqueta concreta, pero aquí el público se arregla. Abundan las camisas con cuello, los vestidos y algún que otro traje de lino, muy a tono con un programa habanero. En la platea, los pantalones cortos y la ropa de playa desentonan.
+La Dubai Opera no permite prendas ni calzado demasiado informales, como pantalones cortos, chanclas, ropa de playa o ropa deportiva, y aquí el público se arregla. Abundan las camisas con cuello, los vestidos y algún que otro traje de lino, muy a tono con un programa habanero. El estilo elegante informal es una apuesta segura.
 
 En un concierto de son cubano, el ambiente suele ir soltándose. Durante los boleros, el público sentado tiende a permanecer en su sitio. Con los temas más animados del final, en cambio, la gente acompaña con palmas el ritmo de la clave y algunos bailan en los pasillos. Lo más acertado es dejarse llevar por quienes le rodean.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-anadolu-efes-vs-fenerbahce-beko-euroleague-istanbul-derby
-srcHash: 'c70eadb28552'
+srcHash: 'dc1e9dabf311'
 title: 'Anadolu Efes contra Fenerbahçe Beko (derbi de Estambul de la EuroLiga): fechas, entradas y sede (Estambul)'
 description: El Anadolu Efes contra Fenerbahçe Beko, derbi de Estambul de la EuroLiga, es el partido de la jornada 21 de la fase regular fijado para el 7 de enero de 2027 en el Centro de Desarrollo del Baloncesto (Turkcell Basketbol Gelişim Merkezi) de Estambul.
 quickAnswer: El Anadolu Efes contra Fenerbahçe Beko, derbi de Estambul de la EuroLiga, es el partido de la jornada 21 de la fase regular fijado para el 7 de enero de 2027 en el Centro de Desarrollo del Baloncesto (Turkcell Basketbol Gelişim Merkezi) de Estambul. En euroleaguebasketball.net, Euroleague Basketball publica el calendario y los enlaces de venta de entradas. Pocas noches del baloncesto europeo se viven con tanta intensidad.
@@ -20,7 +20,7 @@ faq:
 
 ## Dos clubes de Estambul en una misma pista
 
-Se trata de un derbi ciudadano con mucho en juego a escala continental. Tanto el Anadolu Efes como el Fenerbahçe Beko compiten en la EuroLiga, la máxima competición europea de clubes. Por eso cada uno de sus enfrentamientos suma al peso de la rivalidad local la presión de la clasificación.
+Se trata de un derbi ciudadano con mucho en juego a escala continental. Tanto el Anadolu Efes como el Fenerbahçe Beko compiten en la EuroLiga, la máxima competición europea de clubes. En la temporada 2026–27, el Fenerbahçe figura en la EuroLiga con el nombre de Fenerbahçe Tarfin. Por eso cada uno de sus enfrentamientos suma al peso de la rivalidad local la presión de la clasificación.
 
 Los dos clubes saben lo que es ganar el título. En 2017, el Fenerbahçe se convirtió en el primer equipo turco en levantar el trofeo de la EuroLiga. El Efes siguió sus pasos con dos títulos consecutivos, en 2021 y 2022. Un derbi de fase regular entre ambos sirve para medir quién manda en el baloncesto de Estambul ese invierno.
 

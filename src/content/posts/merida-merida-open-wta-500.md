@@ -39,6 +39,7 @@ faq:
     a: In the city, walk Plaza Grande, the Cathedral of San Ildefonso and Paseo de Montejo, and try cochinita pibil and marquesitas. For day trips, Uxmal is about an hour away, Chichén Itzá about two, and Progreso's beach about 35 km north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Seven days of hard-court tennis in Yucatán
@@ -71,7 +72,7 @@ Coming from the centre, plan for roughly half an hour each way, and more at week
 
 ## Tickets, sessions and the order of play
 
-The WTA is the sanctioning body and lists the Mérida Open on its tournament calendar at wtatennis.com. Ticket links come through the tournament's own channels. The ticket platform shows current prices for each session and seating area.
+The WTA is the sanctioning body and lists the Mérida Open on its tournament calendar at wtatennis.com. Ticket links come through the tournament's own channels. The ticket platform shows current prices for each session and seating area. Every visitor needs a ticket, and children under three are not admitted. There is no re-entry, and selfie sticks, bulky backpacks, PET, metal and glass bottles and outside food and drink are not allowed in.
 
 The daily order of play follows standard WTA practice. It goes out the evening before, once the previous day's matches are finished. Only the first match on each court has a fixed start time. Later matches are listed as "followed by", so their start depends on how long the earlier ones last.
 
@@ -98,9 +99,9 @@ Regular spectators come prepared:
 - A brimmed hat and sunscreen for day sessions
 - Light, breathable clothing, since humidity rises toward the afternoon
 - Sunglasses, because hard courts reflect glare
-- A refillable water bottle, if the venue allows them
+- A way to pay for drinks inside, because bottles and outside drinks are not allowed in
 
-Late-afternoon matches are usually more comfortable than the midday block. When the schedule allows, many fans spend the hottest hours in the shade and come back for later matches.
+Late-afternoon matches are usually more comfortable than the midday block. There is no re-entry, so many fans spend the hottest hours in the shade inside the grounds and then return to their seats.
 
 ## Mérida between matches
 

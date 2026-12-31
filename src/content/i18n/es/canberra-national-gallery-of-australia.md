@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-national-gallery-of-australia
-srcHash: '5e3c339d2958'
+srcHash: 'df3cdd96dbcd'
 title: 'Galería Nacional de Australia: guía de viaje de Canberra (4.6★)'
 description: Junto al lago Burley Griffin, en Parkes Place East (Parkes), dentro del Triángulo Parlamentario de Canberra, se levanta la Galería Nacional de Australia. Con 4.6★ (7,349 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En Parkes Place East (Parkes), dentro del Triángulo Parlamentario de Canberra y a orillas del lago Burley Griffin, se encuentra la Galería Nacional de Australia (National Gallery of Australia). Reúne arte australiano e internacional, además de una de las mayores colecciones de arte de las Primeras Naciones del mundo. La colección permanente es de acceso gratuito. La franja de 4pm–5pm suele ser la más tranquila todos los días, mientras que los fines de semana entre las 12pm y las 4pm conviene evitarla, porque es cuando más gente hay.
@@ -49,7 +49,7 @@ La colección va rotando, así que si una obra concreta es el motivo de su visit
 
 ## En la parte trasera: niebla, cielo y escultura
 
-Desde el edificio, el Jardín de Esculturas desciende hacia el lago Burley Griffin. Sus senderos serpentean entre vegetación autóctona y pasan junto a grandes bronces y piezas de acero, aunque algunas zonas del jardín permanecen cerradas durante las obras del edificio. Puede recorrerlo antes o después de visitar la galería.
+Desde el edificio, el Jardín de Esculturas desciende hacia el lago Burley Griffin. A partir de enero de 2027, algunas zonas del jardín permanecen cerradas por obras en el edificio, aunque la galería sigue abierta. Sus senderos serpentean entre vegetación autóctona y pasan junto a grandes bronces y piezas de acero. Puede recorrerlo antes o después de visitar la galería.
 
 Aquí hay dos obras que solo pueden verse en este lugar:
 
@@ -78,7 +78,7 @@ Un plan práctico:
 - Pase las horas centrales del día en el Jardín de Esculturas o en la vecina Galería de Retratos.
 - Vuelva a las 4pm para ver *Blue Poles* o el Memorial con menos gente.
 
-Cualquier bolsa que supere el tamaño de una mochila pequeña suele tener que dejarse en el guardarropa. En la tienda y en la cafetería se acepta habitualmente el pago con tarjeta. Por lo general, en las salas de la colección se permite hacer fotografías sin flash, aunque en las exposiciones de obras prestadas los carteles suelen restringirlo. Desde el vestíbulo salen visitas guiadas gratuitas, cuyos horarios se publican en el mostrador de información.
+Las bolsas y demás objetos que superen el tamaño de un cubo de 30 cm de lado deben dejarse en el guardarropa. En la tienda y en la cafetería se acepta habitualmente el pago con tarjeta. Por lo general, en las salas de la colección se permite hacer fotografías sin flash, aunque en las exposiciones de obras prestadas los carteles suelen restringirlo. Desde el vestíbulo salen visitas guiadas gratuitas, cuyos horarios se publican en el mostrador de información.
 
 ## Por el Triángulo Parlamentario
 

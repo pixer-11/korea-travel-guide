@@ -101,7 +101,7 @@ The collection rotates, so check the website if one particular work is the reaso
 
 ## Out the back: fog, sky and sculpture
 
-The Sculpture Garden runs from the building down towards Lake Burley Griffin. Paths wind through native planting, past large bronzes and steel pieces, though parts of the garden are closed during the building works. You can walk it before or after your gallery visit.
+The Sculpture Garden runs from the building down towards Lake Burley Griffin. Parts of it are closed from January 2027 for building works, while the gallery stays open. Paths wind through native planting, past large bronzes and steel pieces, though parts of the garden are closed during the building works. You can walk it before or after your gallery visit.
 
 Two works here are unique to this site:
 
@@ -130,7 +130,7 @@ A practical plan:
 - Spend the middle of the day in the Sculpture Garden or across at the Portrait Gallery.
 - Come back at 4pm to see *Blue Poles* or the Memorial with fewer people around.
 
-Bags larger than a small backpack usually go to the cloakroom. Card payment is standard in the shop and café. Photography without flash is generally allowed in the collection galleries, but signs often restrict it in loan exhibitions. Free guided tours run from the foyer; times are posted at the information desk.
+Bags and other items larger than a 30cm cube have to be cloaked. Card payment is standard in the shop and café. Photography without flash is generally allowed in the collection galleries, but signs often restrict it in loan exhibitions. Free guided tours run from the foyer; times are posted at the information desk.
 
 ## Around the Parliamentary Triangle
 

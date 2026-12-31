@@ -32,7 +32,7 @@ faq:
   - q: How do I get to UOB Live at Emsphere?
     a: Take the BTS Sukhumvit Line to Phrom Phong station. Emsphere is in the Em District with Emporium and EmQuartier. From the MRT Blue Line, change at Sukhumvit to BTS Asok, then ride one stop east.
   - q: How do tickets work for a Bangkok concert like this?
-    a: Thai concerts are ticketed by the promoter, usually through e-ticket platforms, with door times and a seating plan attached to the sale. E-tickets are usually QR codes on a phone, and ID matching the booking name is commonly requested. For foreign visitors, that means a passport.
+    a: Thai concerts are ticketed by the promoter, usually through e-ticket platforms, with door times and a seating plan attached to the sale. Tickets are mobile only, and each one needs a different attendee's first and last name in English. ID matching that name is commonly requested. For foreign visitors, that means a passport.
   - q: Is it better to take a taxi or the BTS on show night?
     a: The BTS is usually better. It's a Tuesday evening, and Sukhumvit traffic is heavy at that time. Phrom Phong station is a short walk from the venue in both directions.
   - q: Where can I eat near the venue before the show?
@@ -89,7 +89,7 @@ After the encore, the BTS is still the easy way out. Most fans walk straight bac
 A mall venue has its own rhythm. Here is how a show night at Emsphere tends to unfold.
 
 - **Tickets:** Thai promoters typically sell through e-ticket platforms. Entry is by the mobile ticket itself, opened on the phone. Screenshots are not accepted.
-- **ID:** Ticketed shows in Thailand often ask for ID that matches the booking name. Foreign visitors normally carry a passport for this.
+- **Names and ID:** each ticket needs a different attendee's first and last name in English, and shows in Thailand often ask for matching ID. Foreign visitors normally carry a passport for this.
 - **Bags:** UOB Live does not allow bags larger than 14 × 14 × 6 inches (about 35 × 35 × 15 cm).
 - **Paying:** Mall restaurants and kiosks take cards, and Thai customers mostly scan PromptPay QR codes. Merchandise stands at Bangkok concerts generally accept cards as well as cash.
 - **Merchandise:** Tour merch queues tend to form in the foyer well before the show. Fans who want a particular size usually join them first and eat afterwards.

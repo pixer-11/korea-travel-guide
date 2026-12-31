@@ -62,7 +62,7 @@ WayV is SM Entertainment's Chinese-language unit within the NCT project and debu
 
 ## Tickets on AXS
 
-All ticket sales run through AXS. The tour's artist page at axs.com lists the US dates, seat maps and ticket tiers, and it also links the other cities.
+AXS sells the Los Angeles, San Jose and Grand Prairie shows, and Ticketmaster sells the New York one. The tour's artist page at axs.com lists the US dates, seat maps and ticket tiers, and it also links the other cities.
 
 AXS usually issues mobile tickets that are stored in its app, so the phone itself becomes the ticket at the door. Prices and any VIP or soundcheck packages appear on the AXS page. Fans going to several cities often buy each date separately, because every venue has its own listing.
 

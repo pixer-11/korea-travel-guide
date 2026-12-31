@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-al-fahidi-historical-neighbourhood
-srcHash: 'ed6e6735cede'
+srcHash: '5079c3e89736'
 title: 'Barrio Histórico de Al Fahidi: Guía de Viaje de Dubái'
 description: El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Sharaf DG (línea verde, antes Al Fahidi), es el casco antiguo mejor conservado de Dubái.
 quickAnswer: 'El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Sharaf DG (línea verde, antes Al Fahidi), es el casco antiguo mejor conservado de Dubái: un laberinto de casas de coral y yeso con torres de viento, hoy repleto de museos, galerías y cafés. Reserva entre 2 y 3 horas, ve en las horas más frescas de la mañana o después del atardecer, y combínalo con un paseo hasta el Zoco Textil y un paseo en abra cruzando el Creek.'
@@ -38,7 +38,7 @@ Reserva **2-3 horas** para recorrerlo con calma. Los puntos de referencia incluy
 - El **Museo del Café**, una parada pequeña y muy bien curada que recorre la cultura del café desde Etiopía hasta Arabia.
 - El **Museo de Monedas** y el **Centro Sheij Mohammed para el Entendimiento Cultural (SMCCU)**, que organiza desayunos culturales, tours de patrimonio y las sesiones "Open Doors, Open Minds", donde los visitantes pueden hacer preguntas directas a anfitriones emiratíes sobre la vida local y el Islam.
 - La **Galería XVA**, un espacio de arte contemporáneo y hotel boutique instalado en una casa-patio restaurada; vale la pena verla aunque no pienses comprar nada.
-- Callejuelas estrechas flanqueadas por techos con torres de viento, pequeñas tiendas de artesanos y exposiciones temporales durante la **Feria de Arte Sikka**, que suele celebrarse hacia marzo.
+- Callejuelas estrechas flanqueadas por techos con torres de viento, pequeñas tiendas de artesanos y exposiciones temporales durante el **Festival de Arte y Diseño Sikka**, cuyas fechas de 2027 son del 15 al 24 de enero.
 
 Justo a las afueras del barrio, el **Zoco Textil** y el cruce en abra hacia los zocos **del Oro** y de las **Especias** en Deira encajan de forma natural con la visita. Mucha gente combina los tres en un recorrido de medio día.
 

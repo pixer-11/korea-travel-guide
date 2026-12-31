@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: york-york-minster
-srcHash: 'c1a03d4a7b53'
+srcHash: '6aff302dd3fe'
 title: 'Catedral de York (York Minster): guía de viaje (4.7★)'
-description: En pleno centro de la ciudad amurallada de York, sobre la calle Deangate, la catedral permite la entrada para visitas turísticas de lunes a sábado de 9:30am a 4pm y los domingos de 12:45pm a 3:15pm. Con 4.7★ y 24,771 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: La catedral de York (York Minster) se alza sobre la calle Deangate, en el corazón de la ciudad amurallada. El horario de entrada para visitas turísticas es de lunes a sábado de 9:30am a 4pm y los domingos de 12:45pm a 3:15pm. Para encontrarla más tranquila, conviene ir entre semana de 10am a 11am. Los fines de semana, entre las 11am y las 4pm, se registra la mayor afluencia, así que es mejor evitarlos.
+description: En pleno centro de la ciudad amurallada de York, sobre la calle Deangate, la catedral permite la entrada para visitas turísticas de lunes a sábado de 9:30am a 4pm y los domingos de 12:45pm a 2:30pm. Con 4.7★ y 24,771 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: La catedral de York (York Minster) se alza sobre la calle Deangate, en el corazón de la ciudad amurallada. El horario de entrada para visitas turísticas es de lunes a sábado de 9:30am a 4pm y los domingos de 12:45pm a 2:30pm. Para encontrarla más tranquila, conviene ir entre semana de 10am a 11am. Los fines de semana, entre las 11am y las 4pm, se registra la mayor afluencia, así que es mejor evitarlos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la catedral de York?
     a: La franja de 10am a 11am entre semana es la más sosegada. Los fines de semana conviene evitar el horario de 11am a 4pm, cuando la catedral recibe más gente.
   - q: ¿Qué horario de visitas tiene la catedral de York?
-    a: De lunes a sábado abre a las 9:30am, la última entrada es a las 4pm y el cierre es a las 5pm. Los domingos el horario es mucho más corto, de 12:45pm a 3:15pm, porque se celebran oficios. Antes de ir, consulte la web oficial por si hubiera algún acto especial.
+    a: De lunes a sábado abre a las 9:30am, la última entrada es a las 4pm y el cierre es a las 5pm. Los domingos el horario de entrada es mucho más corto, de 12:45pm a 2:30pm, porque se celebran oficios. Antes de ir, consulte la web oficial por si hubiera algún acto especial.
   - q: ¿Cuánto tiempo hace falta para visitar la catedral de York?
     a: Para recorrer la catedral, contemplar las vidrieras y bajar al Undercroft, calcule unas dos horas. Si además sube los 275 escalones de la torre, cuente con cerca de tres.
   - q: ¿Cómo se llega a la catedral de York desde la estación de tren?
@@ -51,7 +51,7 @@ Para la planta principal y el Undercroft, calcule unas dos horas. Si suma la tor
 
 Se trata de uno de los edificios más visitados del norte de Inglaterra, de modo que elegir bien la hora es importante. Entre semana, la franja más tranquila va de 10am a 11am. Si llega a la apertura de las 9:30am, ya estará dentro cuando empiece ese rato de calma. De lunes a sábado, la última entrada es a las 4pm y el edificio cierra a las 5pm.
 
-Los sábados, procure llegar antes de las 11am si puede. Los domingos, todo el horario de visitas turísticas coincide con la franja de mayor afluencia. Es el tramo de mayor afluencia, y tanto el rosetón como la entrada al Undercroft se llenan de gente. Los domingos el horario es breve, de 12:45pm a 3:15pm, ya que el culto tiene prioridad. Si solo dispone del domingo, vaya directamente a ver las vidrieras.
+Los sábados, procure llegar antes de las 11am si puede. Los domingos, todo el horario de visitas turísticas coincide con la franja de mayor afluencia. Es el tramo de mayor afluencia, y tanto el rosetón como la entrada al Undercroft se llenan de gente. Los domingos el horario de entrada es breve, solo de 12:45pm a 2:30pm, ya que el culto tiene prioridad. Si solo dispone del domingo, vaya directamente a ver las vidrieras.
 
 ## Visitar una catedral en activo
 

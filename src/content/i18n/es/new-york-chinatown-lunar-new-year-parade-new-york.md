@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-chinatown-lunar-new-year-parade-new-york
-srcHash: '0f91917f7911'
+srcHash: '968478a79bc4'
 title: 'Desfile del Año Nuevo Lunar de Chinatown (Nueva York): fechas, entradas y lugar'
 description: El 21 de febrero de 2027 es la fecha del desfile del Año Nuevo Lunar de Chinatown, en Nueva York. Danzas del león y del dragón, carrozas y bandas de música recorren las calles del barrio chino de Manhattan.
 quickAnswer: El 21 de febrero de 2027 es la fecha del desfile del Año Nuevo Lunar de Chinatown, en Nueva York. Danzas del león y del dragón, carrozas y bandas de música recorren las calles del barrio chino de Manhattan. Para verlo no hace falta entrada, porque el público se coloca a pie de acera a lo largo del recorrido. La principal parada de metro del barrio es la estación de Canal Street.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hacen falta entradas para ver el desfile?
     a: No. Se trata de un desfile callejero y gratuito que el público contempla desde las aceras del recorrido. Su organizadora desde hace años, la Better Chinatown Society, publica en su web los detalles del itinerario.
   - q: ¿Cuál es la estación de metro más cercana?
-    a: La parada principal de Chinatown es la estación de Canal Street (J, Z, N, Q, R, W, 6). La zona este del barrio queda cubierta por Grand Street (B, D) y East Broadway (F).
+    a: La parada principal de Chinatown es la estación de Canal Street, por donde pasan los domingos las líneas J, N, Q, R y 6. La zona este del barrio queda cubierta por Grand Street (D los domingos) y East Broadway (F).
   - q: ¿Qué se puede ver en el desfile?
     a: Danzas del león y del dragón, carrozas y bandas de música. Para la mayoría del público, lo más esperado son las compañías de danza del león, acompañadas de tambores, platillos y gongs.
   - q: ¿Qué se puede hacer por la zona después del desfile?
@@ -39,8 +39,8 @@ Los leones son los favoritos del público. Suelen detenerse, sacudir la cabeza y
 
 El metro es la única opción razonable. Las calles del recorrido y sus alrededores se cierran al tráfico, y aparcar en el sur de Manhattan ya resulta difícil cualquier día normal.
 
-- **Estación de Canal Street**: situada en el extremo oeste de Chinatown, tiene servicio de las líneas J, Z, N, Q, R, W y 6.
-- **Estación de Grand Street** (B, D): deja cerca de Sara D. Roosevelt Park, en la zona este.
+- **Estación de Canal Street**: situada en el extremo oeste de Chinatown, los domingos tiene servicio de las líneas J, N, Q, R y 6. Las líneas W y Z solo circulan de lunes a viernes.
+- **Estación de Grand Street** (D, la B solo circula de lunes a viernes): deja cerca de Sara D. Roosevelt Park, en la zona este.
 - **Estación de East Broadway** (F): práctica para el sector del barrio próximo al puente de Manhattan.
 
 Chinatown es un barrio compacto. Desde Canal Street hasta Mott Street hay unos pocos minutos a pie en dirección este, y casi todo el núcleo del barrio se concentra entre Canal Street, el Bowery y East Broadway.

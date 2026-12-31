@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-la-art-show-2027
-srcHash: '7dcf44b9e253'
+srcHash: '67859f56e369'
 title: 'LA Art Show 2027: fechas, entradas y sede (Los Ángeles)'
 description: Las fechas del LA Art Show 2027 son del 6 al 10 de enero de 2027, y su sede es el Centro de Convenciones de Los Ángeles (Los Angeles Convention Center), situado en 1201 South Figueroa Street, en pleno centro de Los Ángeles.
 quickAnswer: Las fechas del LA Art Show 2027 son del 6 al 10 de enero de 2027, y su sede es el Centro de Convenciones de Los Ángeles (Los Angeles Convention Center), en 1201 South Figueroa Street, en pleno centro de la ciudad. El sitio web oficial del LA Art Show publica las entradas, el horario de cada jornada y el programa de charlas y exposiciones especiales. La parada de metro más cercana es Pico Station, de las líneas A y E, a poca distancia a pie de la entrada.
@@ -62,6 +62,6 @@ En Los Ángeles, enero suele traer días templados y noches frescas, con algún 
 
 El sitio web oficial del LA Art Show publica los enlaces de venta de entradas, el horario de apertura de cada jornada y el calendario de charlas y exposiciones especiales. Allí aparecen también las modalidades de entrada distintas de la general.
 
-En ediciones anteriores, la feria arrancó con una velada inaugural de pago previa a los días abiertos al público. Marchantes y coleccionistas consideran esa noche el verdadero comienzo social de la feria. El formato y los precios de esta edición figuran en el sitio oficial.
+La velada inaugural es el miércoles 6 de enero, de 18:00 a 22:00, y las jornadas abiertas al público son a partir del jueves 7 de enero. Marchantes y coleccionistas consideran esa noche el verdadero comienzo social de la feria. El formato y los precios de esta edición figuran en el sitio oficial.
 
 Muy cerca, el Museo de los Grammy (Grammy Museum), en L.A. Live, permite llenar una hora antes o después de la visita. Y si una sola feria sabe a poco, un breve trayecto en coche hacia el norte por Grand Avenue lleva hasta The Broad y el MOCA, el complemento perfecto para una jornada dedicada al arte.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: los-angeles-frieze-los-angeles-2027
-srcHash: 'e4b783171040'
+srcHash: '4db3799a2085'
 title: 'Frieze Los Angeles 2027: fechas, entradas y sede (Los Ángeles)'
 description: Frieze Los Angeles 2027 es la octava edición de esta feria de arte contemporáneo. Su sede es el Aeropuerto de Santa Mónica (Santa Monica Airport) y sus fechas van del jueves 25 al domingo 28 de febrero de 2027.
 quickAnswer: Frieze Los Angeles 2027 es la octava edición de esta feria de arte contemporáneo. Su sede es el Aeropuerto de Santa Mónica (Santa Monica Airport) y sus fechas van del jueves 25 al domingo 28 de febrero de 2027. Frieze, la empresa organizadora, publica en su web oficial las entradas, la lista de galerías y el programa de charlas.
 faq:
   - q: ¿Cuándo y dónde es Frieze Los Angeles 2027?
-    a: Las fechas de la edición de 2027 van del jueves 25 al domingo 28 de febrero de 2027, y la sede es el Aeropuerto de Santa Mónica (Santa Monica Airport). Se trata de la octava edición de la feria en Los Ángeles.
+    a: Las fechas de la edición de 2027 van del jueves 25 al domingo 28 de febrero de 2027, y la sede es el Aeropuerto de Santa Mónica (Santa Monica Airport), en Santa Mónica. El jueves es la preinauguración, solo con invitación, y las jornadas abiertas al público son de viernes a domingo. Se trata de la octava edición de la feria en Los Ángeles.
   - q: ¿Dónde se venden las entradas de Frieze Los Angeles?
     a: Frieze, la empresa organizadora, publica en su web oficial los tipos de entrada, la lista de galerías y el programa de charlas. Los precios figuran allí y no en esta guía.
   - q: ¿Cómo llega el público al Aeropuerto de Santa Mónica para la feria?
@@ -28,7 +28,7 @@ Para una feria de arte, el escenario resulta poco habitual. Se accede a un peque
 
 Frieze publica en su web oficial los tipos de entrada, las galerías participantes y el calendario de charlas. Esa página es la referencia para esta edición.
 
-Las ferias de Frieze suelen abrir con una preinauguración solo con invitación, reservada a coleccionistas e invitados VIP. Después llegan las jornadas abiertas al público. Quienes acuden sobre todo a mirar, más que a comprar, tienden a elegir el fin de semana. En cambio, quienes prefieren pasillos más tranquilos y más tiempo para conversar en los estands suelen decantarse por la primera jornada pública.
+El jueves 25 de febrero es la preinauguración, solo con invitación, y después vienen las jornadas abiertas al público. El horario para quienes tienen entrada es de 13:00 a 19:00 el viernes, de 11:00 a 19:00 el sábado y de 11:00 a 18:00 el domingo. El último acceso es 30 minutos antes del cierre. Quienes acuden sobre todo a mirar, más que a comprar, tienden a elegir el fin de semana. En cambio, quienes prefieren pasillos más tranquilos y más tiempo para conversar en los estands suelen decantarse por la primera jornada pública.
 
 La mayoría de la gente pasa dentro entre tres y cuatro horas. Los visitantes más serios reparten la feria en dos visitas: los estands se llenan enseguida y la capacidad de atención se agota mucho antes que la lista de galerías.
 

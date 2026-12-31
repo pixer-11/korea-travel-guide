@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puerto-iguazu-ruins-of-san-ignacio-mini
-srcHash: '3460042399ae'
+srcHash: 'c50d8fd2aa6e'
 title: 'Ruinas de San Ignacio Miní: guía de viaje desde Puerto Iguazú (4.6★)'
 description: En Argentina no hay ruinas jesuíticas mejor conservadas que las de San Ignacio Miní. Con 4.6★ y 36,390 reseñas, esta guía recoge las opiniones de los visitantes, los horarios y varios consejos útiles.
 quickAnswer: En Argentina no hay ruinas de una misión jesuítica mejor conservadas que las de San Ignacio Miní. Se encuentran en San Ignacio, un pequeño pueblo de Misiones situado a unos 250 km al suroeste de Puerto Iguazú por la Ruta Nacional 12. La visita requiere un día entero o, mejor aún, pasar allí la noche. Calcule entre 2 y 3 horas para recorrer el centro de visitantes y el conjunto. Conviene llegar temprano, antes de que apriete el calor y aparezcan los autobuses de excursiones. En la entrada de la calle Alberdi podrá consultar los horarios y precios vigentes.
@@ -22,7 +22,7 @@ faq:
 
 San Ignacio Miní se levantó con la misma tierra que lo sostiene. Sus muros son bloques de arenisca roja y ocre, del mismo tono herrumbroso que el suelo misionero, que ya en el camino de entrada le teñirá los zapatos. La antigua plaza central está cubierta de césped y en su extremo se alza la iglesia, hoy sin techo. Líquenes y musgos han invadido las grietas de las tallas.
 
-No se trataba de un monasterio, sino de un pueblo en plena actividad. Durante los siglos XVII y XVIII convivieron aquí sacerdotes jesuitas y miles de guaraníes, que cultivaban la tierra, tallaban la piedra, hacían música e imprimían libros. De aquel pueblo queda hoy el esqueleto, convertido en uno de los sitios históricos más visitados del noreste argentino. Por eso la UNESCO lo ha declarado Patrimonio de la Humanidad junto con las misiones hermanas.
+No se trataba de un monasterio, sino de un pueblo en plena actividad. Durante los siglos XVII y XVIII convivieron aquí sacerdotes jesuitas y miles de guaraníes, que cultivaban la tierra, tallaban la piedra, hacían música e imprimían libros. De aquel pueblo queda hoy el esqueleto, convertido en uno de los sitios históricos más visitados del noreste argentino. La UNESCO lo ha inscrito en la Lista del Patrimonio Mundial junto con las misiones hermanas como ejemplo sobresaliente de este tipo de asentamiento.
 
 ## El trazado de un pueblo misionero
 

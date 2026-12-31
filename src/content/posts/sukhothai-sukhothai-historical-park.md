@@ -73,7 +73,7 @@ Architecturally, it's distinct from Ayutthaya or Bangkok. The lotus-bud chedi, a
 
 The park sits in Tambon Mueang Kao, about 12km west of modern Sukhothai town, where most travelers base themselves. Songthaews (shared pickup trucks) run during the day between the Yom River bridge in the new town and the park entrance for a small fare.
 
-Most people arrive via Sukhothai's small airport (served mainly from Bangkok and Chiang Mai) or by bus from Bangkok, Chiang Mai, or Phitsanulok, the latter having the nearest train station about an hour away.
+Most people arrive via Sukhothai's small airport (with direct flights only from Bangkok) or by bus from Bangkok, Chiang Mai, or Phitsanulok, the latter having the nearest train station about an hour away.
 
 Walking is possible, but the whole park covers roughly 70 square kilometers. Allow for separate rides to the North, West and East Zones. Renting a bicycle at the entrance lets you stop often and cover the Central Zone in a few hours. Allow a full day if you want to explore the other zones too.
 

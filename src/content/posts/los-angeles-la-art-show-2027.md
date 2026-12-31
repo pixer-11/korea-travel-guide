@@ -37,7 +37,7 @@ faq:
     a: L.A. Live, with its restaurants and the Grammy Museum, is directly across the street. The Broad and MOCA on Grand Avenue are a short drive north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Five days on the convention floor
@@ -84,6 +84,6 @@ January in Los Angeles usually means mild days and cool evenings, with the occas
 
 The LA Art Show's official website is where ticket links, daily opening hours and the schedule of talks and special exhibitions are published. It's also where to find any ticket tiers beyond general admission.
 
-Past editions have opened with a ticketed opening-night event before the general public days. That's the evening dealers and collectors treat as the social start of the fair. This edition's format and ticket prices are on the official site.
+The opening night is Wednesday, January 6, from 6pm to 10pm, and general admission days follow from Thursday, January 7. That's the evening dealers and collectors treat as the social start of the fair. This edition's format and ticket prices are on the official site.
 
 Nearby, the Grammy Museum at L.A. Live fills an hour before or after the fair. A short drive north on Grand Avenue brings you to The Broad and MOCA, which makes for a good day of art if one fair isn't enough.

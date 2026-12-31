@@ -41,7 +41,7 @@ faq:
   - q: Where can I eat near the venue?
     a: Kallang Wave Mall is in The Kallang and has chains and casual restaurants. For hawker food, Old Airport Road Food Centre is a short taxi ride east.
   - q: What can I bring into the stadium?
-    a: The venue prohibits bags larger than 35 × 20 × 30 cm, and the full list of prohibited items is on The Kallang website. Most fans use e-tickets on the Ticketmaster app.
+    a: The venue prohibits bags larger than 35 × 20 × 30 cm, and the full list of prohibited items is on The Kallang website. Tickets are mobile only and open in a phone's web browser at ticketmaster.sg. Screenshots are not accepted.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
@@ -77,7 +77,7 @@ When a show ends, Stadium MRT fills up fast. Plenty of attendees walk to Kallang
 
 ## How fans handle a concert night at the stadium
 
-Singapore concert crowds are orderly and queue-minded. People form lines without being told and keep to the barriers that staff put up around the entrances. Most people move through security with e-tickets on the Ticketmaster app, so a charged phone matters more than a printed confirmation.
+Singapore concert crowds are orderly and queue-minded. People form lines without being told and keep to the barriers that staff put up around the entrances. Tickets are mobile only and open in the phone's web browser at ticketmaster.sg. Screenshots are not accepted, so a charged phone matters more than a printed confirmation.
 
 Common habits on show nights:
 
@@ -86,7 +86,7 @@ Common habits on show nights:
 - **Payment:** contactless cards and mobile wallets work across Kallang Wave Mall and most food outlets nearby.
 - **House rules:** bags larger than 35 × 20 × 30 cm are prohibited. The full list of prohibited items is on The Kallang site.
 
-Filming whole songs on a raised phone blocks the people behind you. Short clips are the usual courtesy here.
+Filming whole songs on a raised phone blocks the people behind you. Professional photography, videography and social media live streaming are not allowed.
 
 ## Eating before and after
 

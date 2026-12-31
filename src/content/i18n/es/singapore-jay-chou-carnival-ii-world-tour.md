@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-jay-chou-carnival-ii-world-tour
-srcHash: '480cf07a7198'
+srcHash: 'a54cce47595e'
 title: 'Jay Chou Carnival II World Tour en Singapur: fechas, entradas y recinto'
 description: La gira Carnival II World Tour de Jay Chou llega al Estadio Nacional de Singapur, en Kallang, durante tres noches, del 8 al 10 de enero de 2027. La etapa singapurense lleva por título «Sunny Day».
 quickAnswer: La gira Carnival II World Tour de Jay Chou llega al Estadio Nacional (National Stadium) de Singapur, en Kallang, durante tres noches, del 8 al 10 de enero de 2027. La etapa singapurense lleva por título «Sunny Day». Las entradas de las tres funciones se venden a través del organizador del concierto. La parada de tren más cercana es la estación Stadium del MRT, en la línea Circle.
@@ -52,4 +52,4 @@ Los seguidores singapurenses de Jay Chou suelen saberse todas las letras. Muchos
 
 En el entorno de The Kallang casi todo se paga sin efectivo. Se admiten tarjetas, Apple Pay, Google Pay y los códigos QR de PayNow, el sistema singapurense, si bien algunos puestos de comida todavía prefieren el dinero en metálico. En Singapur no se acostumbra a dejar propina.
 
-Hay un aspecto en el que la etiqueta local en los estadios es estricta. Ponerse de pie para grabar una canción entera suele molestar a la fila de atrás, y los acomodadores llegan a intervenir. Muchos asistentes graban un estribillo y luego guardan el móvil. La salida tras los bises es el momento más lento de la noche, por lo que mucha gente se queda en su asiento unos diez minutos o se dirige a pie a la estación de Kallang.
+Hay un aspecto en el que la etiqueta local en los estadios es estricta. Ponerse de pie para grabar una canción entera suele molestar a la fila de atrás, y los acomodadores llegan a intervenir. El recinto no permite entrar con cámaras profesionales, cámaras GoPro, iPads, tabletas ni palos para selfis, y están prohibidas las retransmisiones en directo. La salida tras los bises es el momento más lento de la noche, por lo que mucha gente se queda en su asiento unos diez minutos o se dirige a pie a la estación de Kallang.

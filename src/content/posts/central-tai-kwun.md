@@ -64,21 +64,21 @@ place:
 tags:
   - central
   - museum
-quickAnswer: Tai Kwun, the former Central Police Station compound on Hollywood Road, is open daily 8am–11pm and free to wander. It's very popular, so come right at 8am or after 7pm to see the granite courtyards and cellblocks without crowds. Weekends fill up fast between noon and 7pm. Budget 2–3 hours for the heritage buildings, JC Contemporary art space, and the bars tucked into the old barracks.
+quickAnswer: Tai Kwun, the former Central Police Station compound on Hollywood Road, is open daily 8am–11pm and free to wander. It's very popular, so come right at 8am or after 7pm to see the granite courtyards without crowds. The heritage exhibitions, including the F Hall cellblock, are open from 11am to 7pm. Weekends fill up fast between noon and 7pm. Budget 2–3 hours for the heritage buildings, JC Contemporary art space, and the bars tucked into the old barracks.
 faq:
   - q: Is entry to Tai Kwun free?
     a: Yes, general access to the heritage buildings, courtyards, and most exhibitions is free. Only occasional special ticketed exhibitions charge admission. Check signage at the entrance on the day.
   - q: What's the nearest MTR station to Tai Kwun?
     a: Central Station (Exit D1) or Sheung Wan Station, both roughly a 10-minute uphill walk. The Central–Mid-Levels Escalator to Hollywood Road is another easy route.
   - q: When is Tai Kwun least crowded?
-    a: Right at opening (8am) or after 7pm, on both weekdays and weekends. Avoid the noon–7pm window on weekends, when crowds peak.
+    a: For the courtyards, right at opening (8am) or after 7pm, on both weekdays and weekends. The heritage exhibitions are open from 11am to 7pm. Avoid the noon–7pm window on weekends, when crowds peak.
   - q: How long should I spend at Tai Kwun?
     a: Plan on two to three hours to see the Parade Ground, a couple of exhibitions, and the cellblocks, plus time for a coffee or drink.
   - q: What's nearby if I want to extend the visit?
     a: Upper Lascar Row (Cat Street) antique market and PMQ design center are both about a five-minute walk away, making an easy combined Central heritage route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -93,7 +93,7 @@ The compound sits at 10 Hollywood Road, a short uphill walk from the Central and
 
 From Central Station, take Exit D1 and follow signs toward Hollywood Road and the Central–Mid-Levels Escalator. It's about 10 minutes on foot, mostly uphill.
 
-Alternatively, ride the Mid-Levels Escalator to Hollywood Road and walk west a few minutes. Taxis can drop you right at the Old Bailey Street entrance, which avoids the steepest stairs.
+Alternatively, ride the Mid-Levels Escalator to Hollywood Road, where a footbridge at the corner of Old Bailey Street leads straight into the compound. Taxis can drop you right at the Old Bailey Street entrance, which avoids the steepest stairs.
 
 ## What to see and do
 
@@ -101,14 +101,14 @@ Start in the Parade Ground, the open courtyard where officers once drilled. It's
 
 - **JC Contemporary**: rotating contemporary art exhibitions, usually free
 - **Prison Yard and cellblocks**: narrow corridors of former inmate cells, left largely intact
-- **F Hall and D Hall**: exhibition spaces on the site's policing and prison history
+- **F Hall and D Hall**: exhibition spaces on the site's policing and prison history; F Hall is open from 11am to 7pm
 - **Hollywood Road entrance**: the original 1864 gate, worth a photo before you go in
 
 Give yourself two to three hours to cover the historic buildings, at least one exhibition, and a coffee break. The complex also holds antique shops and design stores tucked into former storerooms, easy to miss if you rush through.
 
 ## Where to eat and drink
 
-Tai Kwun's food scene leans toward bars and mid-range restaurants rather than street snacks. Statement and Above Second occupy the old Barrack Block with rooftop-adjacent seating, while smaller counters serve coffee and pastries near the Parade Ground.
+Tai Kwun's food scene leans toward bars and mid-range restaurants rather than street snacks. Restaurants and bars occupy several of the old blocks, while smaller counters serve coffee and pastries near the Parade Ground.
 
 Prices sit at the higher end for Hong Kong, reflecting the setting rather than portion size. If you just want a quiet break, the shaded benches around the Parade Ground work fine without ordering anything.
 

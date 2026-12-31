@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: san-diego-san-diego-open-atp-challenger
-srcHash: '203cc478ba23'
+srcHash: '9cc83a333796'
 title: 'San Diego Open (ATP Challenger): fechas, entradas y sede (San Diego)'
-description: El San Diego Open (ATP Challenger) es un torneo Challenger 75 de pista dura en San Diego. Las fechas de la edición de 2027 son del 18 al 24 de enero de 2027.
-quickAnswer: El San Diego Open (ATP Challenger) es un torneo Challenger 75 de pista dura en San Diego. Las fechas de la edición de 2027 son del 18 al 24 de enero de 2027. En ediciones anteriores, la sede ha sido el Barnes Tennis Center, en West Point Loma Boulevard y cerca de Ocean Beach. El calendario, los cuadros y los resultados los publica el ATP Challenger Tour en atptour.com.
+description: El San Diego Open (ATP Challenger) reúne dos torneos Challenger 75 consecutivos de pista dura en San Diego. Las fechas son del 18 al 24 y del 25 al 31 de enero de 2027.
+quickAnswer: El San Diego Open (ATP Challenger) reúne dos torneos Challenger 75 consecutivos de pista dura en San Diego. Las fechas son del 18 al 24 y del 25 al 31 de enero de 2027. La sede es el Barnes Tennis Center, en West Point Loma Boulevard, cerca de Ocean Beach. El calendario, los cuadros y los resultados los publica el ATP Challenger Tour en atptour.com.
 faq:
   - q: ¿Cuáles son las fechas del San Diego Open (ATP Challenger) de 2027?
-    a: Las fechas son del 18 al 24 de enero de 2027. Se trata de un torneo Challenger 75 de pista dura del ATP Challenger Tour. Las semanas Challenger suelen cerrarse el domingo con la final individual.
+    a: Son dos torneos, del 18 al 24 y del 25 al 31 de enero de 2027. Ambos son torneos Challenger 75 de pista dura del ATP Challenger Tour. Las semanas Challenger suelen cerrarse el domingo con la final individual.
   - q: ¿Dónde se juega el torneo?
-    a: Su sede tradicional es el Barnes Tennis Center, en West Point Loma Boulevard. El complejo se encuentra entre el distrito de Midway y Ocean Beach, en San Diego.
+    a: En el Barnes Tennis Center, en el 4490 de West Point Loma Boulevard, entre el distrito de Midway y Ocean Beach, en San Diego.
   - q: ¿Cómo se llega al Barnes Tennis Center?
     a: La mayoría del público va en coche. Por el extremo occidental de la Interestatal 8 se llega a West Point Loma Boulevard, y el complejo dispone de aparcamiento. Los autobuses de MTS unen el Old Town Transit Center con Ocean Beach, y el Aeropuerto Internacional de San Diego queda a pocos minutos en coche.
   - q: ¿Dónde se publican los cuadros y el orden de juego?
@@ -20,13 +20,13 @@ faq:
 
 ## La semana en el calendario
 
-Es una semana de tenis a mediados de enero. Las fechas del San Diego Open de 2027 son del 18 al 24 de enero, que en el calendario del ATP Challenger Tour corresponde a la semana del 18 de enero. Como Challenger 75, ocupa el escalón inmediatamente superior al nivel de entrada del circuito. En el cuadro individual hay 32 jugadores; en la fase previa, 24, y en dobles, 16 parejas.
+Son dos semanas de tenis en la segunda mitad de enero. Las fechas del San Diego Open de 2027 son del 18 al 24 y del 25 al 31 de enero, con dos torneos Challenger 75 consecutivos. Como Challenger 75, ocupa el escalón inmediatamente superior al nivel de entrada del circuito. En el cuadro individual hay 32 jugadores; en la fase previa, 24, y en dobles, 16 parejas.
 
-Ese tamaño marca el ritmo de la semana, con varios partidos simultáneos en las pistas exteriores. Las semanas Challenger suelen terminar el domingo con la final individual, que aquí cae el 24 de enero. El calendario, los cuadros y los resultados en directo los publica el ATP Challenger Tour en atptour.com.
+Ese tamaño marca el ritmo de la semana, con varios partidos simultáneos en las pistas exteriores. Las semanas Challenger suelen terminar el domingo con la final individual, lo que en este caso corresponde al 24 y al 31 de enero. El calendario, los cuadros y los resultados en directo los publica el ATP Challenger Tour en atptour.com.
 
 ## El Barnes Tennis Center y sus pistas
 
-La sede habitual del torneo es el Barnes Tennis Center, un gran complejo público situado en West Point Loma Boulevard, entre el distrito de Midway y Ocean Beach. Sus pistas duras al aire libre se distribuyen en hileras formando una cuadrícula, de modo que se pasa de un partido a otro en menos de un minuto. Las pistas principales cuentan con gradas bajas.
+La sede de ambas semanas es el Barnes Tennis Center, un gran complejo público situado en West Point Loma Boulevard, entre el distrito de Midway y Ocean Beach. Sus pistas duras al aire libre se distribuyen en hileras formando una cuadrícula, de modo que se pasa de un partido a otro en menos de un minuto. Las pistas principales cuentan con gradas bajas.
 
 Justo al lado discurren el cauce del río San Diego y se extiende Robb Field. Dog Beach, en el extremo norte de Ocean Beach, queda a un corto paseo hacia el oeste. En enero, San Diego suele ofrecer días templados y secos, con temperaturas en torno a los 18 °C (65 °F). Las tardes son a menudo soleadas, pero en cuanto se pone el sol, la brisa del mar refresca enseguida.
 

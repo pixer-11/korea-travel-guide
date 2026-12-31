@@ -87,7 +87,7 @@ Air-conditioning here runs cold. After the heat outside, plenty of fans bring a 
 
 **Merch lines.** Official merchandise booths usually open hours before showtime. The queue snakes along the concourse well before doors, and sizes and popular items tend to go first. Card and contactless payments are standard at the booths.
 
-**Phones and cameras.** Recording rules are set by the promoter and printed in the ticket terms. Detachable-lens cameras are routinely refused at Singapore arena shows, and ushers do patrol the aisles.
+**Phones and cameras.** The venue allows no cameras, GoPros, iPads or tablets, no selfie sticks and no professional photography or videography, and live streaming is prohibited. Children under five are not admitted, and those aged five and over need their own ticket.
 
 **Fan chants.** EXO-L are a vocal fandom, but D.O.'s quieter songs get a hush. The room tends to hold its noise through a ballad and erupt at the final note.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chicago-360-chicago
-srcHash: 'c7fb4cb29638'
+srcHash: '5db814944969'
 title: '360 CHICAGO: Guía de viaje'
-description: 360 CHICAGO se encuentra en el piso 94 del edificio John Hancock, en 875 N Michigan Ave, abierto todos los días de 9am a 11pm.
-quickAnswer: 360 CHICAGO se encuentra en el piso 94 del edificio John Hancock, en 875 N Michigan Ave, abierto todos los días de 9am a 11pm. Es realmente popular, no un secreto, así que ve justo a las 9am un fin de semana (la franja más tranquila es de 9 a 11am) o a cualquier hora entre semana, y calcula alrededor de una hora, más si haces fila para TILT, la plataforma de cristal que se inclina sobre Michigan Avenue.
+description: 360 CHICAGO se encuentra en el piso 94 del edificio John Hancock, en 875 N Michigan Ave, y abre todos los días de 9am a 11pm, con última entrada a las 10pm.
+quickAnswer: 360 CHICAGO se encuentra en el piso 94 del edificio John Hancock, en 875 N Michigan Ave, y abre todos los días de 9am a 11pm, con última entrada a las 10pm. Es realmente popular, no un secreto, así que ve justo a las 9am un fin de semana (la franja más tranquila es de 9 a 11am) o a cualquier hora entre semana, y calcula alrededor de una hora, más si haces fila para TILT, la plataforma de cristal que se inclina sobre Michigan Avenue.
 faq:
   - q: ¿Cómo llego a 360 CHICAGO?
     a: Está dentro del John Hancock Center, en 875 N Michigan Ave. La parada de CTA más cercana es Chicago Avenue en la Línea Roja (Red Line), a unos 10 minutos caminando hacia el este, o Chicago Avenue en la Línea Marrón/Púrpura (Brown/Purple Line), un poco más al oeste. También se puede llegar caminando fácilmente por Michigan Avenue desde el centro.

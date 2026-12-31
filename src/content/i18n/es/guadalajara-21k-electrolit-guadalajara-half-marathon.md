@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: guadalajara-21k-electrolit-guadalajara-half-marathon
-srcHash: 'f6387831fefe'
+srcHash: '0fd67ff9902d'
 title: 'Medio Maratón 21k Electrolit Guadalajara: fechas, inscripción y sede (Guadalajara)'
 description: El Medio Maratón 21k Electrolit Guadalajara 2027 es el domingo 21 de febrero de 2027. La salida y la meta están junto a la Glorieta Minerva y los Arcos de Guadalajara, en el poniente de la ciudad.
-quickAnswer: El Medio Maratón 21k Electrolit Guadalajara 2027 es el domingo 21 de febrero de 2027. Tanto la salida como la meta se ubican junto a la Glorieta Minerva y los Arcos de Guadalajara, en el poniente de la ciudad. El Consejo Municipal del Deporte de Guadalajara (COMUDE), organizador de la carrera, publica la inscripción y el programa en maratonguadalajara.org. Como las calles que rodean La Minerva se cierran la mañana de la prueba, la mayoría de los corredores que vienen de fuera se hospeda a poca distancia a pie.
+quickAnswer: El Medio Maratón 21k Electrolit Guadalajara 2027 es el domingo 21 de febrero de 2027. Tanto la salida como la meta se ubican junto a la Glorieta Minerva y los Arcos de Guadalajara, en el poniente de la ciudad. La inscripción (entrada) y el reglamento se encuentran en 21kgdl.com, el sitio de la carrera del Consejo Municipal del Deporte de Guadalajara (COMUDE). Como las calles que rodean La Minerva se cierran la mañana de la prueba, la mayoría de los corredores que vienen de fuera se hospeda a poca distancia a pie.
 faq:
   - q: ¿Cuándo es el Medio Maratón 21k Electrolit Guadalajara 2027?
-    a: La fecha es el domingo 21 de febrero de 2027 y corresponde a la 41.ª edición, cuyo nombre oficial es XLI Medio Maratón Internacional Guadalajara Electrolit. En maratonguadalajara.org, el COMUDE publica los horarios de salida y el programa completo.
+    a: La fecha es el domingo 21 de febrero de 2027 y corresponde a la 41.ª edición, cuyo nombre oficial es XLI Medio Maratón Internacional Guadalajara Electrolit. El COMUDE publica el reglamento y el programa de la carrera en 21kgdl.com.
   - q: ¿Dónde están la salida y la meta?
     a: Junto a la Glorieta Minerva y los Arcos de Guadalajara, en el cruce de la avenida Vallarta con la avenida López Mateos, al poniente de la ciudad. Dado que las calles de los alrededores se cierran al tráfico la mañana de la carrera, muchos corredores foráneos se alojan a poca distancia a pie.
   - q: ¿Cómo me inscribo o consigo mi lugar en la carrera?
-    a: La inscripción se hace en línea en el sitio oficial del organizador, maratonguadalajara.org, donde aparecen las categorías, los plazos y las cuotas vigentes. El número y el paquete del corredor se recogen en persona antes del día de la carrera.
+    a: La inscripción se hace en línea en 21kgdl.com, donde aparecen las categorías, los plazos y las cuotas vigentes. El número y el paquete del corredor se recogen en persona antes del día de la carrera.
   - q: ¿Qué condiciones encontrarán los corredores?
     a: 'Guadalajara está a unos 1,550 metros de altitud. Febrero pertenece a la temporada seca: las mañanas suelen ser frescas, aunque el sol pega con fuerza a medida que avanza el día. Quienes viven al nivel del mar acostumbran salir a un ritmo algo más pausado e hidratarse con regularidad desde el primer puesto de abastecimiento.'
   - q: ¿Qué se puede hacer cerca después de la carrera?
@@ -28,7 +28,7 @@ Desde lo alto de su pedestal, la diosa romana mira hacia la línea de salida. Un
 
 Con el nombre oficial de **XLI Medio Maratón Internacional Guadalajara Electrolit**, esta es la 41.ª edición de la prueba. La fecha es el **domingo 21 de febrero de 2027**. Como el patrocinador principal es Electrolit, la conocida marca mexicana de suero rehidratante, en los buscadores la carrera suele figurar como «21K Guadalajara Electrolit».
 
-La organiza el **Consejo Municipal del Deporte de Guadalajara (COMUDE)**, que publica en su sitio oficial, **maratonguadalajara.org**, la inscripción, el mapa del recorrido, los horarios de salida y la entrega de paquetes. Este mismo organismo se encarga del maratón completo de la ciudad, por lo que muchos corredores locales aprovechan el 21K como preparación para esa otra prueba.
+La organiza el **Consejo Municipal del Deporte de Guadalajara (COMUDE)**, que publica en el sitio oficial de la carrera, **21kgdl.com**, la inscripción, el mapa del recorrido, los horarios de salida y la información sobre la entrega de paquetes. Este mismo organismo se encarga del maratón completo de la ciudad, por lo que muchos corredores locales aprovechan el 21K como preparación para esa otra prueba.
 
 ## La Minerva y Los Arcos
 
@@ -42,7 +42,7 @@ Los Arcos, construidos en la década de 1940, forman una puerta neoclásica de d
 
 ## Inscripción y paquete del corredor
 
-La inscripción equivale a comprar una entrada. Se realiza en línea a través de maratonguadalajara.org, donde también se publican las categorías, los plazos y las cuotas. Por lo general, el paquete incluye el número con su chip de cronometraje. La entrega de paquetes es presencial, en los días previos a la carrera y en el lugar que indique el organizador.
+La inscripción equivale a comprar una entrada. Se realiza en línea a través de 21kgdl.com, donde también se publican las categorías, los plazos y las cuotas. Por lo general, el paquete incluye el número con su chip de cronometraje. La entrega de paquetes es presencial, en los días previos a la carrera y en el lugar que indique el organizador.
 
 Los participantes extranjeros suelen presentar una identificación con fotografía al recoger su paquete, y muchos llevan además la confirmación de inscripción impresa o en una captura de pantalla. Los resultados y la información para quienes terminan la carrera se publican en ese mismo sitio oficial.
 

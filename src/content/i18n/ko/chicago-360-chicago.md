@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: chicago-360-chicago
-srcHash: 'c7fb4cb29638'
+srcHash: '5db814944969'
 title: '360 CHICAGO: 여행 가이드'
-description: 360 CHICAGO는 875 N Michigan Ave에 위치한 존 핸콕 빌딩(John Hancock building) 94층에 자리하고 있으며, 매일 오전 9시부터 오후 11시까지 운영됩니다.
-quickAnswer: 360 CHICAGO는 875 N Michigan Ave에 위치한 존 핸콕 빌딩(John Hancock building) 94층에 자리하고 있으며, 매일 오전 9시부터 오후 11시까지 운영됩니다. 이곳은 그야말로 인기 명소이지 숨겨진 비밀 장소가 아니므로, 주말이라면 오전 9시 정각(가장 한산한 시간대는 9시~11시)에 방문하거나 평일 아무 때나 가는 것이 좋습니다. 관람 시간은 약 1시간 정도로 잡되, 미시간 애비뉴(Michigan Avenue) 위로 튀어나온 유리 전망대인 TILT를 위해 줄을 선다면 더 여유를 두세요.
+description: 360 CHICAGO는 875 N Michigan Ave에 위치한 존 핸콕 빌딩(John Hancock building) 94층에 자리하고 있으며, 매일 오전 9시부터 오후 11시까지 운영됩니다. 마지막 입장은 오후 10시입니다.
+quickAnswer: 360 CHICAGO는 875 N Michigan Ave에 위치한 존 핸콕 빌딩(John Hancock building) 94층에 자리하고 있으며, 매일 오전 9시부터 오후 11시까지 운영됩니다. 마지막 입장은 오후 10시입니다. 이곳은 그야말로 인기 명소이지 숨겨진 비밀 장소가 아니므로, 주말이라면 오전 9시 정각(가장 한산한 시간대는 9시~11시)에 방문하거나 평일 아무 때나 가는 것이 좋습니다. 관람 시간은 약 1시간 정도로 잡되, 미시간 애비뉴(Michigan Avenue) 위로 튀어나온 유리 전망대인 TILT를 위해 줄을 선다면 더 여유를 두세요.
 faq:
   - q: 360 CHICAGO에는 어떻게 가나요?
     a: 875 N Michigan Ave에 있는 존 핸콕 센터(John Hancock Center) 안에 있습니다. 가장 가까운 CTA 정류장은 레드 라인(Red Line)의 Chicago Avenue역으로, 동쪽으로 약 10분 거리입니다. 브라운/퍼플 라인(Brown/Purple Line)의 Chicago Avenue역은 조금 더 서쪽에 있습니다. 시내에서 미시간 애비뉴를 따라 걸어오기도 좋습니다.

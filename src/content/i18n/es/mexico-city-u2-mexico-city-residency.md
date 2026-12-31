@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-u2-mexico-city-residency
-srcHash: '833447fb38b4'
+srcHash: '866518567ab0'
 title: 'Residencia de U2 en Ciudad de México: fechas, entradas y recinto'
 description: U2 abre su gira mundial en el Estadio GNP Seguros de Ciudad de México los días 23, 26 y 28 de febrero y 2 de marzo de 2027, a las 21:00 y con Beck como telonero.
 quickAnswer: U2 actúa en el Estadio GNP Seguros de Ciudad de México los días 23, 26 y 28 de febrero y 2 de marzo de 2027, siempre a las 21:00 y con Beck como telonero. Estas cuatro noches abren The Greatest Show On Earth World Tour. El 28 de diciembre, la página de giras de u2.com marcaba las tres primeras como agotadas y solo quedaban entradas para el 2 de marzo. El estadio forma parte del complejo del Autódromo Hermanos Rodríguez, en la alcaldía Iztacalco, junto al Palacio de los Deportes, y la Línea 9 del metro pasa al lado.
@@ -46,7 +46,7 @@ Las noches de concierto, el metro de la zona se llena de seguidores con camiseta
 
 Los conciertos aquí tienen su propio ritmo, y algunas costumbres hacen la noche más llevadera:
 
-- **Llevar poco encima.** Los controles de seguridad en los accesos de los estadios capitalinos son estrictos. Con un bolso pequeño se pasa más rápido, y muchos asistentes no llevan más que el teléfono, una identificación y una tarjeta.
+- **Llevar poco encima.** Los controles de seguridad en los accesos de los estadios capitalinos son estrictos. La guía de la policía de la ciudad para el estadio limita el tamaño de los bolsos a 10 × 15 × 30 cm, y muchos asistentes no llevan más que el teléfono, una identificación y una tarjeta.
 - **Pagar casi todo con tarjeta y guardar algo de efectivo.** Los puestos de comida y bebida del interior aceptan tarjeta. En cambio, los vendedores ambulantes que se instalan fuera, a lo largo del camino de acceso, suelen cobrar en pesos.
 - **Abrigarse para cuando refresca.** Febrero y principios de marzo corresponden a la temporada seca. Durante el día hace calor, pero por la noche la temperatura en un estadio descubierto suele bajar a unos 10 °C, así que la mayoría lleva una chaqueta ligera.
 - **Tener en cuenta la altitud.** La ciudad está a unos 2240 m sobre el nivel del mar. Quienes aterrizan la víspera de un concierto son los que más lo notan, sobre todo tras pasar horas de pie en el campo. Lo habitual es beber agua y moderar la cerveza.

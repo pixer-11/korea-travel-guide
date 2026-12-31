@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-la-lonja-de-la-seda-de-valencia
-srcHash: '7b2b0ba975d9'
+srcHash: '4f2d6762b000'
 title: 'La Lonja de la Seda de Valencia: Guía de viaje'
 description: La Lonja de la Seda, la antigua lonja de comercio de seda de Valencia declarada Patrimonio de la Humanidad por la UNESCO, se encuentra en Ciutat Vella, en C/ de la Llotja, 2, justo enfrente del Mercado Central.
 quickAnswer: 'La Lonja de la Seda, la antigua lonja de comercio de seda de Valencia declarada Patrimonio de la Humanidad por la UNESCO, se encuentra en Ciutat Vella, en C/ de la Llotja, 2, justo enfrente del Mercado Central. Dedícale entre 45 y 60 minutos, céntrate en las columnas retorcidas de estilo corintio de la Sala de Contratación y en el artesonado del Consulado del Mar, y ve temprano un día laborable para evitar las aglomeraciones: es una parada muy popular y las colas se forman rápido en cuanto llegan los grupos turísticos.'
@@ -26,7 +26,7 @@ Entras y es el propio espacio el que habla: piedra que se eleva, sombras marcada
 
 ## Qué ver
 
-El edificio se divide en salas diferenciadas, cada una con su propio carácter. La Sala de Contratación es la gran protagonista: ocho columnas de fuste helicoidal se retuercen hacia arriba como cuerdas antes de abrirse en un techo de bóvedas estrelladas, pensado para evocar los mástiles y el aparejo de los barcos que traían la seda. Aquí los mercaderes sellaban antaño sus acuerdos con un simple apretón de manos y su palabra. Una inscripción que recorre la sala recuerda a los mercaderes su deber de comerciar con honradez.
+El edificio se divide en salas diferenciadas, cada una con su propio carácter. La Sala de Contratación es la gran protagonista. Ocho columnas de fuste helicoidal se retuercen hacia arriba como cuerdas antes de abrirse en abanico en un techo de bóvedas estrelladas. A menudo se interpretan como troncos de palmeras que se alzan hacia la bóveda celeste. Aquí los mercaderes sellaban antaño sus acuerdos con un simple apretón de manos y su palabra. Una inscripción que recorre la sala recuerda a los mercaderes su deber de comerciar con honradez.
 
 Si miras hacia abajo, verás estrellas de seis puntas rodeadas de cuadrados en el suelo de mármol negro, blanco y de color canela.
 

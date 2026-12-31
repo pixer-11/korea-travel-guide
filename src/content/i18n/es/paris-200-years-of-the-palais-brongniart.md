@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-200-years-of-the-palais-brongniart
-srcHash: '3813d0c918ef'
+srcHash: 'd92698fcbc46'
 title: 'Bicentenario del Palais Brongniart: fechas, entradas y lugar (París)'
 description: Para celebrar su bicentenario, el Palais Brongniart, situado en la Place de la Bourse del distrito 2 de París, acoge una instalación gratuita de arte urbano y espectáculos de luz.
 quickAnswer: Para celebrar su bicentenario, el Palais Brongniart, situado en la Place de la Bourse del distrito 2 de París, acoge una instalación gratuita de arte urbano y espectáculos de luz. Las fechas son del 17 de diciembre de 2026 al 10 de enero de 2027. Como la entrada es libre, no hace falta comprar ninguna entrada. La estación de metro Bourse (línea 3) se encuentra en la misma plaza, y las luces lucen más tras el temprano anochecer invernal.
@@ -22,7 +22,7 @@ faq:
 
 Nada más salir de la estación Bourse, el viajero se topa con un templo romano. De piedra clara y rodeado de columnas corintias, se alza en una plaza abierta, entre oficinas y cervecerías de la época de Haussmann. Es el Palais Brongniart, la antigua Bolsa de París, que en 2026 cumple doscientos años desde que se terminó de construir.
 
-Para celebrarlo, el edificio ha acogido algo para lo que nunca fue concebido: el arte urbano y la luz. Sus columnas se levantaron para un templo de las finanzas, y con motivo del bicentenario enmarcan también grafitis y proyecciones de color.
+Para celebrarlo, el edificio ha acogido algo para lo que nunca fue concebido: el arte urbano y la luz. Sus columnas se levantaron para un templo de las finanzas, y con motivo del bicentenario tanto las columnas como las arcadas lucen también motivos gráficos en azul, naranja, amarillo y verde.
 
 ## Fechas, entradas y contenido
 

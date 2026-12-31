@@ -50,12 +50,12 @@ faq:
   - q: What are the opening hours?
     a: The site opens daily from 8am to 4pm, Monday through Sunday.
   - q: Can you climb El Castillo?
-    a: No. Climbing has been banned since 2008, so you see the pyramid from the plaza. Clap in front of the north stairway to hear the echo that sounds like a bird's chirp.
+    a: No. Climbing has been banned since 2006, so you see the pyramid from the plaza. Clap in front of the north stairway to hear the echo that sounds like a bird's chirp.
   - q: What else is nearby?
     a: Inside the site are the Great Ball Court, the Temple of the Warriors and the Sacred Cenote. Outside it, Cenote Ik Kil is a few minutes away and Valladolid is about 45 minutes east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-31'
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/3840px-Chichen_Itza_3.jpg
   credit: 'Photo: Daniel Schwen / Wikimedia Commons (CC BY-SA 4.0)'
@@ -83,7 +83,7 @@ El Castillo stands at Chichén Itzá, next to the village of Pisté in the munic
 
 ## Walking the plaza
 
-You can't climb the pyramid. Climbing has been banned since 2008, so you look at it from the grass and the paths. Stand in front of the north stairway and clap once. The echo comes back as a sharp chirp that guides compare to the call of the quetzal bird.
+You can't climb the pyramid. Climbing has been banned since 2006, so you look at it from the grass and the paths. Stand in front of the north stairway and clap once. The echo comes back as a sharp chirp that guides compare to the call of the quetzal bird.
 
 The rest of the main plaza is a short walk from the pyramid:
 

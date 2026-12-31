@@ -50,7 +50,7 @@ updatedDate: '2026-12-31'
 
 Climb out of Bourse station and a Roman temple is standing in front of you. It is pale stone, ringed with Corinthian columns, and set in an open square ringed by Haussmann-era offices and brasseries. This is the Palais Brongniart, the old Paris stock exchange. In 2026 it marks two hundred years since its completion.
 
-To celebrate, the building has taken on something it was never designed for: street art and light. The columns were built for a temple of finance. For the bicentennial they also frame spray paint and projected colour.
+To celebrate, the building has taken on something it was never designed for: street art and light. The columns were built for a temple of finance. For the bicentennial the columns and arcades also carry graphic motifs in blue, orange, yellow and green.
 
 ## Dates, tickets and what's on show
 

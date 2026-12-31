@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: adelaide-adelaide-international
-srcHash: 'b3f32053de70'
+srcHash: '4779ab032dad'
 title: 阿德莱德国际赛：赛期、门票与场馆（阿德莱德）
 description: 2027年阿德莱德国际赛的赛期为1月11日（周一）至16日（周六），比赛场地是北阿德莱德托伦斯河畔的纪念大道网球中心，人称“The Drive”。
-quickAnswer: 2027年阿德莱德国际赛的赛期为1月11日（周一）至16日（周六），比赛场地是北阿德莱德托伦斯河畔的纪念大道网球中心（Memorial Drive Tennis Centre），人称“The Drive”。赛事由WTA 500与ATP 250两站合并举办。门票通过tennis.com.au发售，男子签表和赛果由ATP在atptour.com上公布。
+quickAnswer: 2027年阿德莱德国际赛的赛期为1月11日（周一）至16日（周六），比赛场地是北阿德莱德托伦斯河畔的纪念大道网球中心（Memorial Drive Tennis Centre），人称“The Drive”。赛事由WTA 500与ATP 250两站合并举办。门票通过Ticketmaster发售，男子签表和赛果由ATP在atptour.com上公布。
 faq:
   - q: 2027年阿德莱德国际赛在什么时候举行？
     a: 赛期为2027年1月11日（周一）至16日（周六），周六为决赛日。
@@ -13,7 +13,7 @@ faq:
   - q: 怎样前往纪念大道网球中心？
     a: 大多数球迷先乘火车到北台街（North Terrace）上的阿德莱德火车站，再走河岸人行桥（Riverbank Footbridge）往阿德莱德椭圆球场方向过河。从火车站到场馆全程步行约15分钟。
   - q: 门票和赛程在哪里公布？
-    a: 门票通过tennis.com.au发售。男子签表、每日赛程和赛果由ATP在atptour.com上公布。
+    a: 门票通过Ticketmaster发售。男子签表、每日赛程和赛果由ATP在atptour.com上公布。
   - q: 这是男子赛事还是女子赛事？
     a: 男女都有。赛事由WTA 500女子赛和ATP 250男子赛合并而成，同一周在同一场馆进行。
 ---
@@ -36,7 +36,7 @@ faq:
 
 ## 门票与签表
 
-门票通过澳大利亚网球协会官网tennis.com.au发售，网站上列有每天各个场次的选择。11岁及以下儿童须由年满18岁的家长或监护人全程陪同并照看。男子签表、每日赛程和赛果由ATP巡回赛在atptour.com上公布，女子赛事的相关信息则由WTA发布。
+门票通过Ticketmaster发售，澳大利亚网球协会官网tennis.com.au设有本届赛事的专页。11岁及以下儿童须由年满18岁的家长或监护人全程陪同并照看。男子签表、每日赛程和赛果由ATP巡回赛在atptour.com上公布，女子赛事的相关信息则由WTA发布。
 
 每天的赛程在前一晚排定。由于大满贯开赛前一周退赛情况十分常见，任何球员都无法保证一定出场。
 

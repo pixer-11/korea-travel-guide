@@ -43,7 +43,7 @@ faq:
   - q: What is the nearest MRT station to Capitol Theatre?
     a: City Hall MRT, on the North-South and East-West lines, is a few minutes' walk away. Esplanade and Bras Basah, both on the Circle Line, are also close.
   - q: Is Capitol Theatre seated or standing?
-    a: It's a tiered, seated heritage theatre with balconies and a painted zodiac ceiling. It's much smaller than Singapore's arenas, so the views tend to be close.
+    a: Capitol Theatre is a tiered heritage theatre with balconies and a painted zodiac ceiling. For this concert, Category 1 is a standing area. It's much smaller than Singapore's arenas, so the views tend to be close.
   - q: Where can I eat near the venue before the show?
     a: Chijmes has a courtyard of restaurants and bars a short walk away. Raffles City has a basement food hall, and Capitol Singapore itself has places to eat at street level and below.
 aiGenerated: true
@@ -51,7 +51,7 @@ draft: false
 eventOrganizer:
   name: Lushington Entertainments
   url: https://lushington.com
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One Monday night on Stamford Road
@@ -70,7 +70,7 @@ Capitol Theatre opened as a cinema around 1930. It is one of the oldest entertai
 
 The theatre sits inside Capitol Singapore. That's a cluster of restored heritage buildings that also includes the Capitol Building and Stamford House, with shops and restaurants at street level and below. You enter from the Stamford Road and North Bridge Road side. Even on show nights, the arcade outside works as a covered place to wait.
 
-Seating is tiered rather than a standing floor. That changes the night. People settle into their seats during the support set and the bar break, rather than packing toward a barrier for hours.
+For this concert, Category 1 is a standing area, while the rest of the hall is tiered seating.
 
 ## Tickets and what is published where
 
@@ -105,4 +105,4 @@ January falls in the northeast monsoon. Sudden, heavy evening showers are normal
 
 Inside, the air conditioning runs cold, as it does in most Singapore venues. A light layer is what regulars bring. Card and mobile payment work almost everywhere in Capitol Singapore and the surrounding malls. Tipping isn't expected at the bars or restaurants, because many bills already include a service charge.
 
-In a seated heritage theatre, the crowd tends to keep phones lower than at arena shows. People usually stand when the artist invites it rather than from the first note. Merchandise stands in theatres like this typically get busiest at the interval and straight after the encore. Fans who want a particular size usually go to the stand before the show.
+In a heritage theatre, the crowd tends to keep phones lower than at arena shows. People in the seats usually stand when the artist invites it rather than from the first note. Merchandise stands in theatres like this typically get busiest at the interval and straight after the encore. Fans who want a particular size usually go to the stand before the show.

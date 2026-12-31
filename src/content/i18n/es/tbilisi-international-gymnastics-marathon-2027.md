@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-international-gymnastics-marathon-2027
-srcHash: '6356ec5684d0'
+srcHash: '93341dd9e112'
 title: 'International Gymnastics Marathon 2027 en Tiflis: fechas, entradas y sede'
 description: Las fechas del International Gymnastics Marathon 2027 son el 20 y el 21 de febrero de 2027, con sede en el Gymnastics Venue Digomi, situado en el distrito de Digomi, en Tiflis.
 quickAnswer: Las fechas del International Gymnastics Marathon 2027 son el 20 y el 21 de febrero de 2027, con sede en el Gymnastics Venue Digomi, situado en el distrito tiflisense de Digomi. Se trata de una competición internacional de gimnasia rítmica en la modalidad de concurso general, tanto individual como por conjuntos. La información sobre entradas y sesiones corresponde al organizador del evento.
@@ -52,4 +52,4 @@ El público de la gimnasia rítmica es entendido y guarda silencio al comienzo d
 - **Pagos:** las tarjetas se aceptan en casi toda Tiflis, y para cualquier compra en efectivo se utiliza el lari georgiano.
 - **Idioma:** decir «gamarjoba» (hola) y «madloba» (gracias) al personal del recinto se agradece mucho.
 
-El organizador publica el orden de las sesiones, los horarios de inicio y la información sobre las entradas. En las competiciones de rítmica, las finales por conjuntos suelen atraer al mayor público y provocar las reacciones más ruidosas. Por eso, cuando solo se asiste a una sesión, la mayoría de los visitantes elige esa.
+El organizador publica el orden de las sesiones, los horarios de inicio y la información sobre las entradas. Los ejercicios de conjuntos figuran en el programa de ambos días, el 20 y el 21 de febrero, y no hay una final de conjuntos aparte. Los premios por aparatos se determinan a partir de los resultados del concurso completo.

@@ -99,7 +99,7 @@ updatedDate: '2026-12-31'
 ---
 ## What you're looking at
 
-Alderdi Eder is the green wedge between the Ayuntamiento building (San Sebastián's former casino, now city hall) and the curve of Playa de la Concha. Palms and tamarind trees line gravel paths, with flowerbeds cut into geometric patterns that change with the season. A small carousel runs near the seafront edge, a fixture here for generations. The whole park covers only a few thousand square metres, so it reads more as an elegant threshold than a destination park.
+Alderdi Eder is the green wedge between the Ayuntamiento building (San Sebastián's former casino, now city hall) and the curve of Playa de la Concha. Palms and tamarisk trees line gravel paths, with flowerbeds cut into geometric patterns that change with the season. A small carousel runs near the seafront edge, a fixture here for generations. The whole park covers only a few thousand square metres, so it reads more as an elegant threshold than a destination park.
 
 ## Getting there and getting around it
 
@@ -115,7 +115,7 @@ Because it's essentially a corridor between the old town, the Ayuntamiento, and 
 
 This is one of San Sebastián's most-visited green spaces, and weekends bring dense pedestrian traffic, especially with beach crowds spilling in. If you want the gardens and palms without the crush, arrive early in the morning, before the crowds build. Early light also suits photos of the Ayuntamiento's facade without people crossing the frame.
 
-Midday in high summer means shade is scarce; the tamarind trees give some cover, but the open lawns don't. Late afternoon into evening is when the carousel draws families, so expect more noise and slower walking pace near the seafront path.
+Midday in high summer means shade is scarce; the tamarisk trees give some cover, but the open lawns don't. Late afternoon into evening is when the carousel draws families, so expect more noise and slower walking pace near the seafront path.
 
 ## Making the most of a short stop
 

@@ -65,7 +65,7 @@ Come prepared for a genuine hike, as the climb is considerably more demanding th
 
 The temple is located in Tambon Krabi Noi, roughly 8km inland from central Krabi Town. There's no direct public bus route, so most visitors arrive by rented scooter, metered taxi or a tuk-tuk or songthaew arranged through a guesthouse. The ride from town takes about 15–20 minutes. Agree on a return fare and a pick-up time at the base before you set off.
 
-Some Krabi tour operators also include Wat Tham Suea as a stop on half-day countryside tours alongside the Krabi Town clock tower and Emerald/Blue Pool at Khao Nor Chuchi. If self-driving, follow signs for "Tiger Cave Temple" off the Krabi–Ao Luek road; parking near the base is informal but plentiful.
+Some Krabi tour operators also include Wat Tham Suea as a stop on half-day countryside tours alongside the Krabi Town clock tower and Emerald/Blue Pool at Khao Nor Chuchi. If self-driving, take Highway 4 from Krabi Town towards Nuea Khlong, then turn left onto Highway 4037 and follow the signs for "Tiger Cave Temple"; parking near the base is informal but plentiful.
 
 ## What to see
 

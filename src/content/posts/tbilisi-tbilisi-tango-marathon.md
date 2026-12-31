@@ -22,20 +22,24 @@ gallery: []
 tags:
   - tbilisi
   - event
-quickAnswer: 'The Tbilisi Tango Marathon dates are January 22-24, 2027, in Tbilisi, Georgia: a Friday-to-Sunday run of social tango for dancers who travel in from around the world. The organiser publishes the venue, registration and ticket details on its own channels. Visiting dancers usually stay in central districts such as Sololaki, Vera or near Rustaveli Avenue to keep night taxis short.'
+quickAnswer: 'The Tbilisi Tango Marathon dates are January 22-24, 2027, in Tbilisi, Georgia: a Friday-to-Sunday run of social tango for dancers who travel in from around the world. The milongas are at 28 Lado Asatiani Street, five minutes from Freedom Square, and dancers register with the organiser, Tbilisi Tango School. Visiting dancers usually stay in central districts such as Sololaki, Vera or near Rustaveli Avenue to keep night taxis short.'
 faq:
   - q: When is the Tbilisi Tango Marathon in 2027?
     a: The dates are January 22-24, 2027, a Friday to Sunday, in Tbilisi, Georgia.
   - q: Where is the venue and how do I get tickets?
-    a: The organiser publishes the venue and registration or ticket links on its official channels. Tango marathons commonly use registration, sometimes balanced between leaders and followers.
+    a: The venue is 28 Lado Asatiani Street, five minutes from Freedom Square. Dancers register with the organiser, Tbilisi Tango School, and the full pass covers everything from Friday to Sunday.
   - q: Are there classes or is it only social dancing?
-    a: The event is built around social dancing. Marathons typically run back-to-back milongas with DJs playing traditional tango in tandas, rather than a workshop programme.
+    a: It is mostly social dancing, with five milongas between Friday night and Sunday night. There are also two one-hour folk dance classes at 1pm, Argentine folklore on Saturday and Georgian folk dance on Sunday.
   - q: What is the weather like in Tbilisi in late January?
     a: It is the coldest time of year, with days a little above freezing and nights below it, and occasional snow. Dancers usually bring a warm coat plus light clothes for the heated dance floor.
   - q: How do I get from the airport to central Tbilisi?
     a: Tbilisi International Airport is about 17 km southeast of the centre. Most visitors take a Bolt or a metered taxi to districts such as Sololaki, Vera or the area around Rustaveli Avenue.
 aiGenerated: true
 draft: false
+eventVenue: Sechste Autorisierte Schule, 28 Lado Asatiani Street
+updatedDate: '2026-12-31'
+eventOrganizer:
+  name: Tbilisi Tango School
 ---
 
 ## Three nights, one long embrace
@@ -50,13 +54,15 @@ A marathon is mostly milongas, one after another. In the general format, DJs pla
 
 Workshops and performances are rare at marathons. The point is hours of dancing with strong dancers from other countries. Many people arrive with one goal: dance with as many unfamiliar partners as possible before Sunday night.
 
-The specific session schedule, DJs and timings for this edition are set by the organiser. That information sits with the organiser, not with general listings.
+The 2027 programme has five milongas. Friday's is from 9pm to 3am. Saturday and Sunday each have one from 3pm to 8pm and another from 10pm to 4am. At 1pm there is a one-hour folk dance class, Argentine folklore on Saturday and Georgian folk dance on Sunday.
 
 ## Tickets, registration and the venue
 
-The organiser publishes the dates, venue and registration links on its official channels. Tango marathons in Europe and the Caucasus commonly run on registration rather than open ticket sales. Many also aim for a rough balance between leaders and followers, so solo applicants sometimes join a waiting list.
+The venue is a hall with a wooden floor at 28 Lado Asatiani Street, five minutes from Freedom Square. Dancers register with the organiser, Tbilisi Tango School, and the registration desk opens at 8pm on Friday. The full pass covers everything from Friday to Sunday. The pre-party on Thursday and the after-party on Monday are separate and have their own entrance fee.
 
-Couples and pairs who register together often find it easier to get places at balanced events. The price and what it includes, such as all milongas or single nights, appear in the organiser's registration details. Those details are the only reliable source for them.
+Tango marathons in Europe and the Caucasus commonly run on registration rather than open ticket sales. Many also aim for a rough balance between leaders and followers, so solo applicants sometimes join a waiting list.
+
+Couples and pairs who register together often find it easier to get places at balanced events. The price is in the organiser's registration details.
 
 ## On the floor: cabeceo, the ronda and the tanda
 

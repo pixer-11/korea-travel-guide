@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: perth-bruno-mars-perth
-srcHash: '6d6914cea7ad'
+srcHash: '2c763f3a6a5e'
 title: 'Bruno Mars en Perth: fechas, entradas y recinto (Perth)'
 description: Bruno Mars actúa dos noches en el Optus Stadium de Perth, el sábado 13 y el domingo 14 de febrero de 2027, dentro de The Romantic Tour. Abren los conciertos Tyla y Anderson .Paak, este último bajo el nombre de DJ Pee .Wee.
 quickAnswer: Bruno Mars ofrece en Perth dos conciertos en el Optus Stadium, el sábado 13 y el domingo 14 de febrero de 2027, como parte de The Romantic Tour. Tyla y Anderson .Paak, que actúa como DJ Pee .Wee, son los teloneros. La venta de entradas y la ficha oficial del evento están en ticketmaster.com.au. La mayoría del público llega en tren hasta la estación Perth Stadium o cruza a pie el puente Matagarup (Matagarup Bridge) desde East Perth.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Quiénes son los teloneros de Bruno Mars en Perth?
     a: Tyla y Anderson .Paak, que actúa con el nombre de DJ Pee .Wee. Anderson .Paak y Bruno Mars forman además el dúo Silk Sonic.
   - q: ¿Cuál es la forma más sencilla de llegar al Optus Stadium?
-    a: El tren hasta la estación Perth Stadium, que refuerza su servicio las noches de evento. También se puede cruzar a pie el puente Matagarup desde East Perth. El aparcamiento en los alrededores del estadio es muy escaso.
+    a: El tren hasta la estación Perth Stadium, que refuerza su servicio las noches de evento. También se puede cruzar a pie el puente Matagarup desde East Perth. Los días de grandes eventos no se puede aparcar en el estadio, salvo en unas pocas plazas ACROD que requieren inscripción previa.
   - q: ¿Qué tiempo hace en Perth en febrero para un concierto en un estadio?
     a: Es pleno verano, así que por la tarde suele hacer calor. Al anochecer, la brisa marina conocida como Fremantle Doctor refresca a menudo el ambiente. Lo habitual entre el público es llevar protección solar para las actuaciones de los teloneros y alguna prenda ligera de abrigo para más tarde.
 ---
@@ -43,7 +43,7 @@ El estadio ocupa su propia península, y las vías de acceso son pocas y las mis
 
 La otra buena alternativa es ir andando. Desde East Perth, el puente Matagarup cruza el río Swan y deja al visitante a las puertas del estadio. Es un puente para peatones y ciclistas cuyos arcos blancos se iluminan al caer la noche.
 
-Los autobuses paran en dársenas reservadas cerca del recinto, mientras que los vehículos de transporte con conductor dejan a sus pasajeros en zonas fijas alejadas de los accesos. Como el aparcamiento junto al estadio es muy escaso, la mayoría de los asistentes prescinde del coche.
+Los autobuses paran en dársenas reservadas cerca del recinto, mientras que los vehículos de transporte con conductor dejan a sus pasajeros en zonas fijas alejadas de los accesos. Los días de grandes eventos no se puede aparcar en el estadio, salvo en unas pocas plazas ACROD que requieren inscripción previa. La entrada incluye el transporte público durante las tres horas anteriores al concierto y las tres posteriores.
 
 ## Una tarde de verano al aire libre en Perth
 

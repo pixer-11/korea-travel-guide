@@ -65,7 +65,7 @@ updatedDate: '2026-12-31'
 
 ## What's actually here
 
-Shitennō-ji claims the title of Japan's oldest state-built Buddhist temple, founded in 593 under Prince Shōtoku. Fire, war and lightning have destroyed the original buildings repeatedly; what stands now is concrete reconstruction from the 1960s, styled after the Asuka-period layout. The five-story pagoda, main hall (Kondō), and lecture hall sit in a straight north-south line inside a walled courtyard, a design called Shitennō-ji-style garan, one of the oldest temple blueprints in the country.
+Shitennō-ji claims the title of Japan's oldest state-built Buddhist temple, founded in 593 under Prince Shōtoku. Fire, war and lightning have destroyed the original buildings repeatedly; what stands now is a postwar reconstruction, with the pagoda and central buildings rebuilt in reinforced concrete in 1959 and the rest finished by about 1963, styled after the Asuka-period layout. The five-story pagoda, main hall (Kondō), and lecture hall sit in a straight north-south line inside a walled courtyard, a design called Shitennō-ji-style garan, one of the oldest temple blueprints in the country.
 
 You can go inside the pagoda and climb to the top floor for a view over the city. The Kondō houses a seated Kannon statue. Outside the main courtyard, Gokuraku-jōdo Garden is a smaller draw but genuinely restful after the compound's straight lines. The famous Turtle Pond is in front of Rokujido Hall, separate from the garden.
 

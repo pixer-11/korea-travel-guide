@@ -78,7 +78,7 @@ Budget **2-3 hours** to wander properly. Anchor points include:
 - **Coffee Museum**, a small, well-curated stop tracing coffee culture from Ethiopia to Arabia.
 - **Coin Museum** and **Sheikh Mohammed Centre for Cultural Understanding (SMCCU)**, which runs cultural breakfasts, heritage tours, and the "Open Doors, Open Minds" sessions where visitors can ask Emirati hosts direct questions about local life and Islam.
 - **XVA Gallery**, a contemporary art space and boutique hotel tucked into a restored courtyard house, worth a look even if you're not buying.
-- Narrow lanes lined with wind-tower rooftops, small artisan shops, and pop-up exhibitions during **Sikka Art Fair**, usually held around March.
+- Narrow lanes lined with wind-tower rooftops, small artisan shops, and pop-up exhibitions during the **Sikka Art and Design Festival**, whose 2027 dates are January 15–24.
 
 Just beyond the quarter, the **Textile Souk** and the abra crossing to the **Gold** and **Spice Souks** in Deira pair naturally with a visit. Many people combine all three into a half-day loop.
 

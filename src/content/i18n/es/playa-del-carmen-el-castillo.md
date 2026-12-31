@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: playa-del-carmen-el-castillo
-srcHash: '04b2f11088a8'
+srcHash: '42d2f9428306'
 title: 'El Castillo: guía de viaje de Mérida (4.9★)'
 description: En el centro de Chichén Itzá, en Tinum (Yucatán), se alza la pirámide escalonada de El Castillo, a unas dos horas y media o tres de carretera desde Playa del Carmen. Tiene una valoración de 4.9★ (25,245 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el centro de Chichén Itzá, en Tinum (Yucatán), se alza la pirámide escalonada de El Castillo. Queda a unas dos horas y media o tres de carretera desde Playa del Carmen, así que se visita bien en una excursión de un día. La zona arqueológica abre todos los días de 8am a 4pm. La franja más tranquila es la de 8am–9am, cualquier día de la semana. Los fines de semana hay mucha gente de 10am a 4pm.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el horario?
     a: La zona arqueológica abre todos los días, de lunes a domingo, de 8am a 4pm.
   - q: ¿Se puede subir a El Castillo?
-    a: No. Desde 2008 está prohibido subir, de modo que la pirámide se contempla desde la explanada. Si da una palmada frente a la escalinata norte, oirá un eco que suena como el canto de un pájaro.
+    a: No. Desde 2006 está prohibido subir, de modo que la pirámide se contempla desde la explanada. Si da una palmada frente a la escalinata norte, oirá un eco que suena como el canto de un pájaro.
   - q: ¿Qué más hay cerca?
     a: Dentro del recinto están el Gran Juego de Pelota, el Templo de los Guerreros y el Cenote Sagrado. Fuera, el cenote Ik Kil queda a pocos minutos y Valladolid está unos 45 minutos al este.
 ---
@@ -35,7 +35,7 @@ El Castillo se encuentra en Chichén Itzá, junto al pueblo de Pisté, en el mun
 
 ## Un paseo por la explanada
 
-A la pirámide no se puede subir. La prohibición está vigente desde 2008, así que hay que conformarse con admirarla desde el césped y los senderos. Colóquese frente a la escalinata norte y dé una sola palmada. El eco le devolverá un trino agudo que los guías comparan con el canto del quetzal.
+A la pirámide no se puede subir. La prohibición está vigente desde 2006, así que hay que conformarse con admirarla desde el césped y los senderos. Colóquese frente a la escalinata norte y dé una sola palmada. El eco le devolverá un trino agudo que los guías comparan con el canto del quetzal.
 
 El resto de la plaza principal queda a pocos pasos de la pirámide:
 

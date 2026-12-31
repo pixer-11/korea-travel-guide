@@ -1,6 +1,6 @@
 ---
 title: 'Pitbull: I''m Back Tour: Dates, Tickets & Venue (Mexico City)'
-description: 'The Pitbull: I''m Back Tour Mexico City date is Wednesday, February 17, 2027, at Palacio de los Deportes, and the official tickets are sold on Live Nation''s Latin American site, livenation.lat.'
+description: 'The Pitbull: I''m Back Tour Mexico City date is Wednesday, February 17, 2027, at Palacio de los Deportes, and the official tickets are sold on Ticketmaster Mexico.'
 country: Mexico
 region: Mexico City
 category: event
@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Palacio de los Deportes
 eventOffers:
-  url: https://www.livenation.lat/event/pitbull-i-m-back-mexico-city-tickets-edp1709100
+  url: https://www.ticketmaster.com.mx/event/14006556D99ACE53
 eventPerformer:
   name: Pitbull
   kind: person
@@ -19,12 +19,12 @@ eventFactsAsked: true
 tags:
   - mexico city
   - event
-quickAnswer: 'The Pitbull: I''m Back Tour Mexico City date is Wednesday, February 17, 2027, at Palacio de los Deportes, and the official tickets are sold on Live Nation''s Latin American site, livenation.lat. Mexico City is the first of three Mexican dates, followed by Guadalajara on February 19 and Monterrey on February 21.'
+quickAnswer: 'The Pitbull: I''m Back Tour Mexico City date is Wednesday, February 17, 2027, at Palacio de los Deportes, and the official tickets are sold on Ticketmaster Mexico. Mexico City is the first of three Mexican dates, followed by Guadalajara on February 19 and Monterrey on February 21.'
 faq:
   - q: When is Pitbull's I'm Back Tour concert in Mexico City?
     a: The Mexico City date is Wednesday, February 17, 2027, at Palacio de los Deportes. It is the first of three Mexican dates, followed by Guadalajara on February 19 and Monterrey on February 21.
   - q: Where are official tickets sold?
-    a: Live Nation sells tickets on its Latin American site, livenation.lat. The event page there lists the seating sections and prices for the Mexico City show.
+    a: Ticketmaster Mexico sells them. Live Nation's event page on livenation.lat and the OCESA page both link there. The event page there lists the seating sections and prices for the Mexico City show.
   - q: How do people usually get to Palacio de los Deportes?
     a: Most fans take Metro Line 9, and Velódromo is the stop most of them use. The arena is in the Ciudad Deportiva Magdalena Mixiuhca complex in Iztacalco. Taxis and rideshares also work, but traffic is heavy when the arena empties.
   - q: What should I bring for the night?
@@ -43,6 +43,7 @@ heroImage:
     'y': 10
     top: 2
     bottom: 17
+updatedDate: '2026-12-31'
 ---
 
 ## A Wednesday under the copper dome
@@ -71,9 +72,9 @@ The Metro does not run all night. Fans heading home after a late finish usually 
 
 ## Tickets and the official page
 
-Tickets for the Mexico City show are sold through Live Nation on livenation.lat, which carries the event page for this date and the seating sections. Prices and the seating map are on that event page.
+Tickets for the Mexico City show are sold on Ticketmaster Mexico, and Live Nation's event page on livenation.lat links there. Prices and the seating map are on that event page.
 
-Resale offers circulate on social media for every big arena show in the capital. Live Nation's page is the official source, and fans who buy elsewhere take their chances at the turnstile.
+Resale offers circulate on social media for every big arena show in the capital. Fans who buy elsewhere take their chances at the turnstile.
 
 The same organiser lists the Guadalajara and Monterrey dates. Fans who can't make a Wednesday in the capital sometimes look at the weekend shows instead.
 

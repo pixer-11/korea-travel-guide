@@ -32,7 +32,7 @@ faq:
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
     a: Stadium MRT (CC6) on the Circle Line is the closest, a short and mostly sheltered walk away. Kallang MRT (EW10) on the East-West Line is a longer walk across Nicoll Highway and often less crowded after the show.
   - q: Where do I find tickets and show times?
-    a: Ticketing, seat maps, show times and entry rules are handled by the tour's official promoter and ticketing partner. BoyNextDoor's official channels link to them. Children under six can't enter.
+    a: Ticketing, seat maps, show times and entry rules are handled by the tour's official promoter and ticketing partner. BoyNextDoor's official channels link to them. Children under six can't enter, and those under 12 need a ticket-holding parent or guardian with them. The standing pens are closed to children under 12 and to anyone under 1.2 metres tall.
   - q: What is the weather like in Singapore in January?
     a: 'It''s the northeast monsoon season: warm, humid, with frequent heavy showers. Fans usually carry a compact umbrella for outdoor merch queues. The arena itself is air-conditioned.'
   - q: Where can I eat near the venue?
@@ -66,7 +66,7 @@ The bowl is steep, so upper-tier sightlines run fairly direct to the stage. Floo
 
 - **Lower tier:** the best balance of view and comfort
 - **Upper tier:** wider view of the lighting rig and the lightstick ocean
-- **Floor:** closest, loudest, and the hardest to see over
+- **Floor:** closest, loudest, and the hardest to see over; the standing pens are closed to children under 12 and to anyone under 1.2 metres tall
 
 ## The Stadium MRT walk
 

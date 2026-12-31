@@ -95,7 +95,7 @@ It's a quiet, slightly sobering stop, and locals treat it with visible restraint
 
 ## Reading the Tokugawa mausoleum
 
-The shogun mausoleum, Tokugawa Reidaien, sits east of the main hall and is far smaller than it was before 1945; most of the original gilded structures burned or were dismantled after the war. What remains is a cluster of stone gates and lantern rows, plus the graves themselves, which you can visit during the mausoleum's opening hours.
+The shogun mausoleum, Tokugawa Reidaien, sits behind the main hall and is far smaller than it was before 1945; most of the original gilded structures burned or were dismantled after the war. What remains is a cluster of stone gates and lantern rows, plus the graves themselves, which you can visit during the mausoleum's opening hours.
 
 The mausoleum opens from 11am to 3pm on weekdays, with last admission at 2:45pm, and from 10am to 4pm on weekends and national holidays, with last admission at 3:45pm. It closes on Tuesdays unless they fall on a national holiday.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-wtt-singapore-smash
-srcHash: '653ed71a44b0'
+srcHash: '2e1c15dabe30'
 title: 'WTT Singapore Smash: fechas, entradas y sede (Singapur)'
 description: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio de Kallang (Singapur).
 quickAnswer: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio singapurense de Kallang. Pertenece a la categoría Grand Smash, la más alta del circuito World Table Tennis. La fase previa es el 18 y el 19 de febrero y el cuadro principal comienza el 20 de febrero. La parada más cercana es la estación Stadium, en la línea circular del MRT (Circle Line). La fecha de apertura de la venta general de entradas en AXS es el 20 de noviembre de 2026.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se consultan el calendario y las entradas?
     a: Las entradas se venden en AXS, sesión por sesión, y la venta general se abrió el 20 de noviembre de 2026. Cada pedido admite hasta 6. Las sesiones de la fase previa son el 18 y el 19 de febrero a las 10:00 y a las 18:00 ambos días. Las primeras sesiones numeradas de AXS son el sábado 20 de febrero a las 12:00 y a las 18:00. World Table Tennis publica el calendario de partidos en su web oficial.
   - q: ¿Conviene ir en los primeros días o en el último fin de semana?
-    a: En las primeras jornadas suele haber varias mesas en juego a la vez, de modo que en una sola sesión se ven más partidos. Durante el último fin de semana, el 27 y el 28 de febrero, el cuadro se reduce a los partidos por el título, que se disputan en una única mesa.
+    a: En las primeras jornadas suele haber varias mesas en juego a la vez, de modo que en una sola sesión se ven más partidos. Durante el último fin de semana, el 27 y el 28 de febrero, el cuadro se reduce a los partidos por el título en una única mesa. La final de dobles mixtos es antes, en la sesión de las 18:00 del viernes 26 de febrero.
   - q: ¿Dónde se puede comer cerca del recinto?
     a: El centro comercial Kallang Wave Mall, en The Kallang, cuenta con una zona de restauración y varios restaurantes. Para probar la comida de los puestos tradicionales, el Old Airport Road Food Centre queda a dos paradas por la línea circular, en la estación Dakota (CC8).
 ---
@@ -54,7 +54,7 @@ Cada una de las once jornadas tiene su propio ambiente. En los primeros días su
 
 A medida que el cuadro se reduce, van desapareciendo mesas. Al final queda una sola bajo los focos, y todo el pabellón sigue el mismo peloteo.
 
-El torneo concluye el último fin de semana, el sábado 27 y el domingo 28 de febrero, cuando se juegan los partidos por el título que cierran el cuadro. Los aficionados que buscan los partidos por las medallas suelen ir esos días. Quienes prefieren ver la mayor cantidad de tenis de mesa por hora suelen elegir un día laborable de las primeras rondas.
+El último fin de semana del torneo es el del sábado 27 y el domingo 28 de febrero, y la mayoría de los partidos por el título figuran al final del cuadro. La final de dobles mixtos es antes, en la sesión de las 18:00 del viernes 26 de febrero. Los aficionados que buscan los partidos por las medallas suelen ir esos días. Quienes prefieren ver la mayor cantidad de tenis de mesa por hora suelen elegir un día laborable de las primeras rondas.
 
 ## Normas de comportamiento en la grada
 

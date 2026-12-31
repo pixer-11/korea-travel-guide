@@ -46,7 +46,7 @@ This edition closes the book. The Abierto Mexicano de Tenis reaches its 34th and
 
 It is an ATP 500, the tier just below the Masters 1000s. That means real ranking points and a field strong enough to matter. Ben Shelton, a top-10 player, is in it, and so is defending champion Flavio Cobolli.
 
-The tournament's history runs deep. Rafael Nadal has lifted the trophy here more than once. Alexander Zverev took it in 2019 and 2021. The tournament has changed surfaces over its history, which suits the big servers who now headline it.
+The tournament's history runs deep. Rafael Nadal has lifted the trophy here more than once. Nick Kyrgios took it in 2019 and Alexander Zverev in 2021. The tournament has changed surfaces over its history, which suits the big servers who now headline it.
 
 ## Arena GNP Seguros and the Diamante side of town
 

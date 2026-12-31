@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hwacheon-hwacheon-sancheoneo-ice-festival
-srcHash: '631e0aa8004a'
+srcHash: '2996067e3c77'
 title: 'Festival del Hielo Sancheoneo de Hwacheon: fechas, entradas y recinto (Hwacheon)'
-description: Las fechas de la edición de 2027 del Festival del Hielo Sancheoneo de Hwacheon son del 9 al 31 de enero, sobre el río Hwacheon helado, en Hwacheon-eup (provincia de Gangwon). Las entradas para la pesca en hielo y la captura de truchas con las manos se venden en la web oficial del festival y en el propio recinto.
-quickAnswer: Las fechas de la edición de 2027 del Festival del Hielo Sancheoneo de Hwacheon son del 9 al 31 de enero, sobre el río Hwacheon helado, en Hwacheon-eup (provincia de Gangwon). Las entradas para la pesca en hielo y la captura de truchas con las manos se venden en la web oficial del festival y en el propio recinto. La mayoría de los visitantes llega en autobús desde la Terminal de Autobuses de Dong Seoul (Dong Seoul Bus Terminal) o pasando por Chuncheon, pasa el día sobre el hielo y asa a la brasa lo que haya pescado.
+description: Las fechas de la edición de 2027 del Festival del Hielo Sancheoneo de Hwacheon son del 9 al 31 de enero, sobre el río Hwacheon helado, en Hwacheon-eup (provincia de Gangwon). Para la pesca en hielo se puede reservar en la web oficial del festival o inscribirse en el propio recinto.
+quickAnswer: Las fechas de la edición de 2027 del Festival del Hielo Sancheoneo de Hwacheon son del 9 al 31 de enero, sobre el río Hwacheon helado, en Hwacheon-eup (provincia de Gangwon). Para la pesca en hielo se puede reservar en la web oficial del festival o inscribirse en el propio recinto. La mayoría de los visitantes llega en autobús desde la Terminal de Autobuses de Dong Seoul (Dong Seoul Bus Terminal) o pasando por Chuncheon, pasa el día sobre el hielo y asa a la brasa lo que haya pescado.
 faq:
   - q: ¿Cuáles son las fechas del Festival del Hielo Sancheoneo de Hwacheon en 2027?
     a: Las fechas de la edición de 2027 son del 9 al 31 de enero, sobre el río Hwacheon helado, en Hwacheon-eup (provincia de Gangwon). El festival necesita un hielo grueso, y en inviernos templados algunas ediciones anteriores abrieron más tarde de lo previsto.
   - q: ¿Cómo se llega a Hwacheon desde Seúl?
     a: Desde la Terminal de Autobuses de Dong Seoul (estación de Gangbyeon, línea 2) salen autobuses interurbanos directos a la Terminal de Autobuses Interurbanos de Hwacheon. El trayecto dura aproximadamente entre dos horas y media y tres horas, y desde allí se puede ir a pie hasta el recinto. Otra opción es tomar el tren ITX-Cheongchun hasta Chuncheon y continuar en autobús local o en taxi.
   - q: ¿Dónde se venden las entradas?
-    a: La web oficial del festival detalla las distintas modalidades de entrada, y en las taquillas del recinto también se venden allí mismo. Por lo general, una parte del precio de la entrada de pesca se devuelve en forma de vale de regalo local que puede gastarse en Hwacheon.
+    a: La web oficial del festival admite reservas anticipadas para la pesca en hielo, y las plazas sin reserva se asignan en el recinto por orden de llegada. Los fines de semana suelen agotarse por la mañana. Para la captura de truchas con las manos, la inscripción solo se admite en el recinto el mismo día, hasta 20 minutos antes de cada sesión. Por lo general, una parte del precio de la entrada de pesca se devuelve en forma de vale de regalo local que puede gastarse en Hwacheon.
   - q: ¿Se puede comer el pescado capturado?
     a: Sí. En las zonas de parrilla junto al río salan la trucha, la envuelven en papel de aluminio y la asan sobre carbón; en los puestos cercanos, además, la preparan como sashimi.
   - q: ¿Cuánto tiempo conviene dedicar al festival?
@@ -30,7 +30,7 @@ Aquí las temperaturas nocturnas bajan con frecuencia de los -10°C. En algunos 
 
 El gran protagonista es la zona de pesca en hielo. A su alrededor, el programa suele incluir:
 
-- **Captura de truchas con las manos:** vestidos con camiseta y pantalón corto del festival, los participantes se meten en una piscina de agua casi helada para atrapar truchas con las manos, y a menudo se las guardan dentro de la camiseta.
+- **Captura de truchas con las manos:** vestidos con camiseta y pantalón corto del festival, los participantes se meten en una piscina de agua casi helada para atrapar truchas con las manos, y a menudo se las guardan dentro de la camiseta. Hay sesiones a cada hora en punto de 10:00 a 16:00, con inscripción en el recinto el mismo día. No pueden participar las embarazadas, las personas de salud frágil o de edad avanzada ni quienes padezcan enfermedades preexistentes.
 - **Zonas de parrilla:** allí se limpia, se sala y se envuelve en papel de aluminio el pescado capturado para asarlo sobre carbón; en los puestos de sashimi, en cambio, se corta en crudo.
 - **Juegos en el hielo y la nieve:** largas pistas de trineo, bobsleigh sobre hielo y patinaje en tramos despejados del río.
 - **Calle de los Faroles Sancheoneo:** miles de faroles con forma de pez cuelgan sobre la calle principal del pueblo y se iluminan al caer la noche.
@@ -46,7 +46,7 @@ La otra ruta pasa por Chuncheon. Desde las estaciones de Yongsan y Cheongnyangni
 
 ## Señuelos, calentadores de manos y el truco del vale
 
-En la web oficial del festival figuran las modalidades de entrada y la información sobre las zonas de pesca. En las taquillas del recinto también se venden entradas. En el caso de las reservas anticipadas de pesca, quien haya hecho la reserva debe recoger la entrada en el mostrador de reservas el día reservado, previa comprobación de la reserva y de su identidad. Por lo general, una parte del precio de la entrada de pesca se devuelve en forma de vale de regalo local de Hwacheon. Los asiduos lo gastan en los puestos del mercado y en los restaurantes del pueblo en lugar de marcharse sin usarlo. Los precios vigentes se publican en la web oficial y en las taquillas.
+El horario de inscripción presencial sin reserva para la pesca en hielo es de 8:30 a 17:00 entre semana y de 7:00 a 17:00 los fines de semana, cuando las plazas suelen agotarse por la mañana. No se permite introducir comida en las zonas de pesca. En el caso de las reservas anticipadas de pesca, quien haya hecho la reserva debe recoger la entrada en el mostrador de reservas el día reservado, previa comprobación de la reserva y de su identidad. Por lo general, una parte del precio de la entrada de pesca se devuelve en forma de vale de regalo local de Hwacheon. Los asiduos lo gastan en los puestos del mercado y en los restaurantes del pueblo en lugar de marcharse sin usarlo. Los precios vigentes se publican en la web oficial y en las taquillas.
 
 Las familias coreanas acuden bien pertrechadas:
 

@@ -36,7 +36,7 @@ faq:
   - q: Where is the venue and how do I get there?
     a: All three shows are at Korea University Hwajeong Tiger Dome (Hwajeong Gymnasium), on the Anam campus in Seongbuk-gu. For the gym, take Seoul Metro Line 6 to Anam Station and walk about 12 minutes from Exit 1.
   - q: Who runs ticketing and entry rules?
-    a: SM Entertainment is the organiser, and Melon Ticket is the ticket seller. The shows are for ages 7 and over, meaning born in 2020 or earlier. SM's official fan notices carry the entry rules and filming policy.
+    a: SM Entertainment is the organiser, and Melon Ticket is the ticket seller. On Melon Ticket Global, only accounts with completed passport verification can buy tickets for these shows. The shows are for ages 7 and over, meaning born in 2020 or earlier. SM's official fan notices carry the entry rules and filming policy.
   - q: Do I need ID to get in?
     a: At SM fan events, staff usually check that the ticket holder's name matches their ID. International fans typically bring their passport.
   - q: Where can I eat near the venue?
@@ -69,7 +69,7 @@ The building is a mid-sized indoor arena, a regular stop for K-pop fan meetings 
 
 Entry at Korean fan events follows a set routine. Fans who know it move through faster.
 
-- **ID matching:** staff at SM fan events usually check that the ticket holder's name matches a passport or Korean ID. Most international fans carry their passport.
+- **ID matching:** staff at SM fan events usually check that the ticket holder's name matches a passport or Korean ID. Melon Ticket Global sells these shows only to accounts with completed passport verification, so most international fans carry their passport.
 - **Soundcheck access:** part of the VIP tickets. The hall is cleared afterwards, and ticket holders come back in for the concert.
 - **Lightstick:** EXO's official lightstick, nicknamed the Eribong, is the one fans hold up. The official lightsticks can pair with the show's control system for synced colours.
 - **Merch:** official merchandise booths usually open hours before doors. On Korean tour days, the merch line is often longer than the entry queue.

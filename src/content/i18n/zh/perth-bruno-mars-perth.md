@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: perth-bruno-mars-perth
-srcHash: '6d6914cea7ad'
+srcHash: '2c763f3a6a5e'
 title: 布鲁诺·马尔斯珀斯演唱会：日期、门票与场馆（珀斯）
 description: 布鲁诺·马尔斯（Bruno Mars）「浪漫巡演」（The Romantic Tour）珀斯站在Optus体育场（Optus Stadium）连演两晚，日程为2027年2月13日（周六）和14日（周日），嘉宾为Tyla和以DJ Pee .Wee身份登台的安德森·帕克（Anderson .Paak）。
 quickAnswer: 布鲁诺·马尔斯（Bruno Mars）「浪漫巡演」（The Romantic Tour）珀斯站在Optus体育场（Optus Stadium）连演两晚，日程为2027年2月13日（周六）和14日（周日），暖场嘉宾为Tyla和以DJ Pee .Wee身份登台的安德森·帕克（Anderson .Paak）。门票及官方活动信息均发布在ticketmaster.com.au。大多数歌迷乘火车到珀斯体育场站（Perth Stadium Station），或从东珀斯步行经马塔加鲁普桥（Matagarup Bridge）前往。
@@ -13,7 +13,7 @@ faq:
   - q: 珀斯站的暖场嘉宾是谁？
     a: Tyla和安德森·帕克（Anderson .Paak），后者以DJ Pee .Wee的身份登台。安德森·帕克和布鲁诺·马尔斯还以组合Silk Sonic的名义同台演出。
   - q: 去Optus体育场最方便的方式是什么？
-    a: 乘火车到珀斯体育场站（Perth Stadium Station），有活动的夜晚会加开班次。也可以从东珀斯步行经马塔加鲁普桥过去。体育场附近停车位非常有限。
+    a: 乘火车到珀斯体育场站（Perth Stadium Station），有活动的夜晚会加开班次。也可以从东珀斯步行经马塔加鲁普桥过去。大型活动当天，除少量需提前登记的ACROD专用车位外，体育场不提供停车位。
   - q: 2月在珀斯看体育场演出，天气如何？
     a: 正值夏季，午后通常很热。傍晚吹来的海风被称作「弗里曼特尔医生」，往往能让气温降下来。歌迷一般会带上防晒用品应付暖场时段，再备一件薄外套留着晚些时候穿。
 ---
@@ -43,7 +43,7 @@ faq:
 
 步行同样是不错的选择。从东珀斯出发，经马塔加鲁普桥（Matagarup Bridge）跨过天鹅河，就能直达体育场门口。这座桥可以步行或骑自行车通过，白色拱架入夜后会亮起灯光。
 
-公交车在球场附近设有专用站台，网约车则在离入口有一段距离的指定区域上下客。体育场周边停车位非常有限，所以大多数观众都不开车前往。
+公交车在球场附近设有专用站台，网约车则在离入口有一段距离的指定区域上下客。大型活动当天，除少量需提前登记的ACROD专用车位外，体育场不提供停车位。演出门票包含开演前3小时和散场后3小时的公共交通费用。
 
 ## 珀斯的夏夜露天演出
 

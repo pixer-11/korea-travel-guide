@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-kinkaku-ji
-srcHash: 'e88285bc95b9'
+srcHash: '12605f87edab'
 title: 'Kinkaku-ji: Guía de viaje de Kioto'
 description: Kinkaku-ji, el Pabellón Dorado, es un templo zen cubierto de pan de oro que se refleja en el estanque Kyōko-chi, en el barrio de Kita, al noroeste de Kioto.
 quickAnswer: Kinkaku-ji, el Pabellón Dorado, es un templo zen cubierto de pan de oro que se refleja en el estanque Kyōko-chi, en el barrio de Kita, al noroeste de Kioto. Calcula entre 30 y 45 minutos para recorrer el camino de sentido único por los jardines, idealmente justo a la apertura (9 h) o a última hora de la tarde para evitar las peores aglomeraciones. Se llega en autobús urbano desde la Estación de Kioto en unos 40 minutos, y combina bien con una visita a Ryoan-ji o Ninna-ji.
@@ -34,7 +34,7 @@ Para ir al centro de Kioto, toma un autobús desde Kinkaku-ji hasta la estación
 
 La visita sigue un único camino de sentido único por el jardín —no se puede retroceder, así que administra bien el ritmo—. La vista clásica aparece casi inmediatamente después de la entrada: el pabellón al otro lado del estanque, con el islote Fujishima y otros pequeños islotes en el agua, y pinos que enmarcan la toma desde el área de observación cercana a la entrada.
 
-Si sigues avanzando, el camino asciende pasando por la cascada Ryumon, el estanque Anmintaku y un pequeño santuario dedicado a Fudo Myo-o, antes de llegar a una casa de té (Sekkatei) añadida en el período Edo. La mayoría de los visitantes tarda entre 30 y 45 minutos en completar el recorrido, incluidas las paradas para tomar fotos. Solo puedes ver el pabellón desde los senderos del jardín que lo rodean.
+Si sigues avanzando, el camino asciende junto a la cascada Ryumon y el estanque Anmintaku hasta llegar a una casa de té (Sekkatei) añadida en el período Edo. Más adelante encontrarás un pequeño santuario dedicado a Fudo Myo-o. La mayoría de los visitantes tarda entre 30 y 45 minutos en completar el recorrido, incluidas las paradas para tomar fotos. Solo puedes ver el pabellón desde los senderos del jardín que lo rodean.
 
 ## Cuándo ir
 

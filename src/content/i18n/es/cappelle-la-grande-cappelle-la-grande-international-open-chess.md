@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cappelle-la-grande-cappelle-la-grande-international-open-chess
-srcHash: 'ef7bd280bbe2'
+srcHash: '574faab022c0'
 title: 'Open Internacional de Ajedrez de Cappelle-la-Grande: fechas, entradas y sede (Cappelle-la-Grande)'
 description: Las fechas del 43.º Open Internacional de Ajedrez de Cappelle-la-Grande son del sábado 27 de febrero al viernes 5 de marzo de 2027. La sede es el Palais des Arts de Cappelle-la-Grande, una pequeña localidad situada justo al sur de Dunkerque.
 quickAnswer: Las fechas del 43.º Open Internacional de Ajedrez de Cappelle-la-Grande son del sábado 27 de febrero al viernes 5 de marzo de 2027. La sede es el Palais des Arts de Cappelle-la-Grande, una pequeña localidad justo al sur de Dunkerque. De las inscripciones, el acceso y el calendario de rondas se encarga el club organizador, L'Échiquier Cappellois. La mayoría de los visitantes llega en tren a la estación de Dunkerque y se aloja en esta ciudad.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a Cappelle-la-Grande?
     a: La mayoría de los visitantes viaja en tren hasta la estación de Dunkerque, adonde llegan trenes directos de alta velocidad desde París Gare du Nord y trenes regionales desde Lille. Desde Dunkerque, Cappelle-la-Grande queda a un breve trayecto hacia el sur, ya sea en coche o en DK'Bus. Quienes van en coche toman la A25 desde Lille o la A16 por la costa.
   - q: ¿Pueden ver las partidas quienes no juegan?
-    a: El open es un torneo abierto al público y los visitantes suelen seguir las partidas desde detrás de la zona de juego. Los teléfonos deben estar completamente apagados, nadie habla cerca de los tableros y son los árbitros quienes fijan las normas sobre fotografías. Las condiciones de inscripción y de acceso las establece L'Échiquier Cappellois.
+    a: El open es un torneo abierto al público y los visitantes suelen seguir las partidas desde detrás de la zona de juego. Los teléfonos deben estar completamente apagados, nadie habla cerca de los tableros y son los árbitros quienes fijan las normas sobre fotografías. Las condiciones de inscripción y de acceso las establece L'Échiquier Cappellois, y para entrar en el emparejamiento de la primera ronda los jugadores deben tener la inscripción validada a más tardar al mediodía del sábado 27 de febrero.
   - q: ¿Dónde se aloja la gente durante el torneo?
     a: La mayoría de los jugadores y visitantes se aloja en Dunkerque, que cuenta con muchos más hoteles y restaurantes que Cappelle-la-Grande y está a poca distancia de la sede.
 ---
