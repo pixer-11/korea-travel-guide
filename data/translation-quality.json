@@ -59953,5 +59953,61 @@
   "registerBreak": false,
   "worst": "7月的中午，在这里的任何露天公园散步都是最受罪的。",
   "at": "2026-12-30T07:30:17.154Z"
+ },
+ "es/almaty-green-bazaar": {
+  "hash": "a4fc17f718d4",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-31T07:30:13.633Z"
+ },
+ "es/istanbul-pierre-loti": {
+  "hash": "5e3f02753624",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-31T07:28:35.523Z"
+ },
+ "ja/almaty-green-bazaar": {
+  "hash": "44a38e0f01fb",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-31T07:28:35.995Z"
+ },
+ "ja/istanbul-pierre-loti": {
+  "hash": "99f85f5356dc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "ここは市内でも特に口コミの多いスポットで、地元の人にとっても隠れ家というわけではありません。",
+  "at": "2026-12-31T07:28:36.886Z"
+ },
+ "ko/almaty-green-bazaar": {
+  "hash": "4fb46b964630",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-31T07:28:37.400Z"
+ },
+ "ko/istanbul-pierre-loti": {
+  "hash": "e00c01923496",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "어떤 자리에 앉을 수 있을지는 도착 시간에 달려 있습니다.",
+  "at": "2026-12-31T07:28:38.137Z"
+ },
+ "zh/almaty-green-bazaar": {
+  "hash": "15c354344848",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "整块整块的肉或挂或摊在敞开的案板上，屠户按顾客要求现场切割。",
+  "at": "2026-12-31T07:28:39.219Z"
+ },
+ "zh/istanbul-pierre-loti": {
+  "hash": "e5255310ff53",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "埃于普后山之所以人气旺盛，靠的正是这片景色，而大多数人都会在咖啡馆里找张桌子坐下，慢慢欣赏。",
+  "at": "2026-12-31T07:28:40.194Z"
  }
 }

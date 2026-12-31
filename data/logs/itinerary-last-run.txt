@@ -67,7 +67,7 @@ Hong Kong, Hong Kong — 107 qualifying post(s), variants: 3, 5
   = Hong Kong 3d — unchanged, skipping
   = Hong Kong 5d — unchanged, skipping
 
-Istanbul, Turkey — 19 qualifying post(s), variants: 3
+Istanbul, Turkey — 20 qualifying post(s), variants: 3
   = Istanbul 3d — unchanged, skipping
 
 Los Angeles, United States — 22 qualifying post(s), variants: 3

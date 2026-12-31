@@ -6,11 +6,11 @@
    "hits": 24
   },
   "historic site": {
-   "attempts": 141,
+   "attempts": 142,
    "hits": 72
   },
   "park": {
-   "attempts": 150,
+   "attempts": 155,
    "hits": 83
   },
   "viewpoint": {
@@ -22,8 +22,8 @@
    "hits": 41
   },
   "night view": {
-   "attempts": 132,
-   "hits": 62
+   "attempts": 138,
+   "hits": 63
   },
   "waterfront": {
    "attempts": 65,
@@ -38,19 +38,19 @@
    "hits": 3
   },
   "old quarter": {
-   "attempts": 160,
+   "attempts": 161,
    "hits": 62
   },
   "local market": {
-   "attempts": 145,
-   "hits": 45
+   "attempts": 149,
+   "hits": 46
   },
   "bookshop": {
    "attempts": 110,
    "hits": 18
   },
   "seafood": {
-   "attempts": 100,
+   "attempts": 102,
    "hits": 4
   },
   "hidden gem": {
@@ -1574,5 +1574,5 @@
    "hits": 1
   }
  },
- "updated": "2026-12-30T07:23:10.048Z"
+ "updated": "2026-12-31T07:25:50.625Z"
 }

@@ -1474,6 +1474,12 @@
   "reason": "publish gate: Exterior storefront with signage, terrace, representative hero shot",
   "at": "2026-12-24T08:21:42.922Z"
  },
+ "almaty-green-bazaar\u0001https://upload.wikimedia.org/wikipedia/commons/8/8d/2008_Green_bazaar_Almaty_nuts_2472773966.jpg": {
+  "slug": "almaty-green-bazaar",
+  "verdict": "MATCH",
+  "reason": "publish gate: Bazaar stall with dried fruits, nuts, vendor - representative view",
+  "at": "2026-12-31T07:25:50.528Z"
+ },
  "almaty-ile-alatau-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Big_Almaty_Lake_%28Bolshaya_Almatinka%29_in_June.jpg/1920px-Big_Almaty_Lake_%28Bolshaya_Almatinka%29_in_June.jpg": {
   "slug": "almaty-ile-alatau-national-park",
   "verdict": "MATCH",
@@ -19445,6 +19451,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Photo of performer Nancy Ajram, valid for concert article",
   "at": "2026-10-18T22:51:03.489Z"
+ },
+ "istanbul-pierre-loti\u0001https://fastly.4sqi.net/img/general/original/910440_OQCUtvtD34yQxewAqMpdr-Jq2PS_S0XvZsRkmoly3ig.jpg": {
+  "slug": "istanbul-pierre-loti",
+  "verdict": "MATCH",
+  "reason": "publish gate: View from Pierre Loti overlook of Golden Horn, Istanbul",
+  "at": "2026-12-31T07:25:50.595Z"
  },
  "istanbul-pubg-mobile-global-championship-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/PUBG_Mobile_Global_Championship_%C4%B0stanbul_2023_first_day.jpg/3840px-PUBG_Mobile_Global_Championship_%C4%B0stanbul_2023_first_day.jpg": {
   "slug": "istanbul-pubg-mobile-global-championship-2026",
