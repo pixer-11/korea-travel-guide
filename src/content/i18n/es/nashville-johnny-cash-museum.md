@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: nashville-johnny-cash-museum
-srcHash: 'dfa36a209451'
+srcHash: '228460477625'
 title: 'Museo de Johnny Cash: Guía de viaje de Nashville (4.6★)'
 description: 'El Museo de Johnny Cash se encuentra en la 3rd Avenue South, en el centro de Nashville, en el nivel inferior de un edificio de ladrillo rojo a pocos pasos de los honky-tonks de Broadway. 4.6★ (11,586 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Johnny Cash se encuentra en la 3rd Avenue South, en el centro de Nashville, en el nivel inferior de un edificio de ladrillo rojo a pocos pasos de los honky-tonks de Broadway. Abre todos los días de 9am a 7pm y es realmente popular, así que si visitas el fin de semana conviene apuntar a la franja de 9am a 10am para recorrer las salas sin hacer cola. Calcula entre 60 y 90 minutos, y confirma los precios de las entradas en línea antes de ir, ya que cambian con más frecuencia que las exhibiciones.
+quickAnswer: El Museo de Johnny Cash se encuentra en la 3rd Avenue South, en el centro de Nashville, en el nivel inferior de un edificio de ladrillo rojo a pocos pasos de los honky-tonks de Broadway. Abre de 9am a 7pm todos los días excepto Acción de Gracias y Navidad, y es realmente popular, así que si visitas el fin de semana conviene apuntar a la franja de 9am a 10am para recorrer las salas sin hacer cola. Calcula entre 60 y 90 minutos, y confirma los precios de las entradas en línea antes de ir, ya que cambian con más frecuencia que las exhibiciones.
 faq:
   - q: ¿Dónde está exactamente el Museo de Johnny Cash?
     a: Está en el nivel inferior de un edificio ubicado en 119 3rd Ave S, en el centro de Nashville, a una cuadra del extremo sur de la franja de honky-tonks de Broadway.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Conviene comprar las entradas con anticipación?
     a: Sí. Comprarlas en línea con antelación permite saltarse la fila de venta en taquilla, que puede alargarse bastante cuando llegan las multitudes del fin de semana y los grupos turísticos.
   - q: ¿Vale la pena combinarlo con otras atracciones cercanas?
-    a: Combina bien con el Museo de Patsy Cline (mismo operador, a menudo se vende como entrada combinada), y está a pocos pasos del Salón de la Fama de la Música Country y del Bridgestone Arena.
+    a: Está a pocos pasos del Salón de la Fama de la Música Country y del Bridgestone Arena. El vecino Museo de Patsy Cline cerró en mayo de 2025.
 ---
 
 Desde la acera de la 3rd Avenue South, tras pasar una hilera de tiendas turísticas y bares que derraman versiones de guitarra de acero hacia la calle, se baja una breve escalera hasta un nivel de sótano que resulta deliberadamente tenue después del sol de Nashville. Ese es todo el truco del lugar: el museo está por debajo del nivel de la calle, así que el ruido del centro desaparece rápido y las salas se abren una a una, como capítulos.
@@ -38,13 +38,13 @@ Una de las galerías está dedicada casi por completo a June Carter Cash, y vale
 
 ## Cómo organizar la visita para evitar el ajetreo del fin de semana
 
-El museo abre de 9am a 7pm todos los días de la semana, así que no hay una franja temprana o tardía que permita esquivar a la gente por horario del día. Entre semana, el flujo de visitantes se mantiene estable durante todo ese horario, sin ningún pico real que evitar. Los fines de semana son distintos: las multitudes aumentan rápido después de las 10am y se mantienen altas desde las 11am hasta el cierre, así que la primera hora tras la apertura, de 9am a 10am, es tu mejor oportunidad de moverte con espacio frente a las vitrinas. Si solo puedes ir un sábado o domingo, llega justo a las 9.
+El museo abre de 9am a 7pm todos los días excepto Acción de Gracias y Navidad, así que no hay una franja temprana o tardía que permita esquivar a la gente por horario del día. Entre semana, el flujo de visitantes se mantiene estable durante todo ese horario, sin ningún pico real que evitar. Los fines de semana son distintos: las multitudes aumentan rápido después de las 10am y se mantienen altas desde las 11am hasta el cierre, así que la primera hora tras la apertura, de 9am a 10am, es tu mejor oportunidad de moverte con espacio frente a las vitrinas. Si solo puedes ir un sábado o domingo, llega justo a las 9.
 
 ## Cómo evitar la fila en taquilla
 
 Al tratarse de uno de los museos más visitados del centro, las filas para comprar en taquilla pueden alargarse rápidamente en cuanto llegan los grupos turísticos y los autobuses a media mañana. Comprar las entradas en línea con antelación es la recomendación estándar que los locales dan a quienes visitan por primera vez, y permite pasar de largo junto a la fila de taquilla.
 
-Es común encontrar entradas combinadas que incluyen el acceso al vecino Museo de Patsy Cline (gestionado por el mismo operador), y conviene considerarlas si planeas visitar ambos.
+Puede que todavía leas sobre entradas combinadas con el vecino Museo de Patsy Cline, pero ese museo cerró en mayo de 2025.
 
 Hay audioguías disponibles y resultan realmente útiles aquí, ya que muchos objetos tienen historias específicas que los textos de pared no cubren por completo.
 

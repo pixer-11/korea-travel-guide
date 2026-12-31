@@ -59,27 +59,21 @@ place:
 tags:
   - philadelphia
   - historic site
-quickAnswer: >-
-  Independence Hall in Philadelphia's Old City sits at 520 Chestnut St, open
-  daily 9am to 5pm, and it's the single most-visited stop on the Independence
-  National Historical Park mall. Entry is free but requires a timed ticket, so
-  the quietest window is weekday mornings or weekend before 11am; avoid 11am to
-  4pm on weekends when the whole plaza clogs up. Budget 45 minutes to an hour
-  once you're inside for the ranger-led tour through the Assembly Room.
+quickAnswer: Independence Hall in Philadelphia's Old City sits at 520 Chestnut St, open daily 9am to 5pm, and it's the single most-visited stop on the Independence National Historical Park mall. Entry is free, but from March through December most tours need a timed ticket. The quietest window is weekday mornings or weekends before 11am; avoid 11am to 4pm on weekends when the whole plaza clogs up. The standard ranger-led tour through the Assembly Room takes about 20 minutes.
 faq:
   - q: Do I need a ticket to visit Independence Hall?
-    a: Yes, from March through December you need a free timed ticket, available same-day at the Independence Visitor Center or reserved in advance online for a small fee. January and February sometimes waive this; check current policy before your trip.
+    a: From March through December, yes, for tours from 10:40am to 4:20pm. Reserve on recreation.gov or by phone for a small fee. Tickets for the next day go online at 5pm. January and February sometimes waive this; check current policy before your trip.
   - q: What's the quietest time to visit?
     a: Weekday mornings stay calm all day. On weekends, go before 11am; from 11am to 4pm on Saturdays and Sundays the plaza and queues get crowded.
   - q: How long should I plan for the visit?
-    a: The ranger-led tour through the building itself takes about 45 minutes to an hour including security screening. Add another hour or two if you're also seeing the Liberty Bell and Congress Hall nearby.
+    a: The standard ranger-led tour takes about 20 minutes, plus the time for security screening. Add another hour or two if you're also seeing the Liberty Bell and Congress Hall nearby.
   - q: How do I get there by public transit?
     a: The 5th Street/Independence Hall station on SEPTA's Market-Frankford Line, signed as the L, is about a five-minute walk from the entrance at 520 Chestnut St.
   - q: What else is nearby worth combining with this visit?
     a: The Liberty Bell Center is directly across the plaza, and Congress Hall, Old City Hall, and the National Constitution Center are all within a ten-minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 You're standing in front of a red brick Georgian building with a white steeple, and it looks smaller than every photo of it ever made it seem. That's the first surprise of Independence Hall: it was built in the 1730s and 1740s as the Pennsylvania State House, a working colonial government building, not a monument designed to impress anyone.
 
@@ -91,11 +85,11 @@ Windows were kept shut that summer so no one outside could eavesdrop; you'll fee
 
 ## Getting a ticket before you get to the door
 
-Entry is free, but you cannot just walk in. From March through December, timed tickets are required and are issued same-day at the Independence Visitor Center across the street, or reserved in advance online for a small processing fee.
+Entry is free, but you cannot just walk in. From March through December, timed tickets are required for tours from 10:40am to 4:20pm. You reserve them on recreation.gov or by phone for a small fee.
 
-- Same-day tickets at the Visitor Center often run out by mid-morning in peak season
-- Advance reservations through Recreation.gov remove that risk for a small fee
-- January and February sometimes drop the ticket requirement entirely; confirm current policy before you go
+- Tickets can be reserved up to 30 days ahead
+- More tickets for the next day go online at 5pm, which helps if you didn't plan ahead
+- From December 26, 2026 through February 28, 2027 no ticket is needed: the hall is open from 9am to 5pm for self-guided visits, without ranger-led tours
 - Bring photo ID and expect an airport-style security screening at the entrance
 
 ## When the plaza actually empties out
@@ -104,13 +98,13 @@ This is one of the most visited landmarks in the city, so timing matters more th
 
 ## Finding it among the other buildings
 
-Independence Hall anchors the west end of Independence National Historical Park, and it's easy to conflate it with its neighbors. The Liberty Bell Center sits just across the plaza to the north, a separate free timed-entry line of its own. Congress Hall and Old City Hall flank Independence Hall on either side, both worth a five-minute look after your main tour. The whole cluster is walkable from the 5th Street/Independence Hall station on SEPTA's Market-Frankford Line (the L), about a five-minute walk south.
+Independence Hall anchors the west end of Independence National Historical Park, and it's easy to conflate it with its neighbors. The Liberty Bell Center sits just across the plaza to the north. It needs no ticket: entry is first come, first served, after security. Congress Hall and Old City Hall flank Independence Hall on either side, both worth a five-minute look after your main tour. The whole cluster is walkable from the 5th Street/Independence Hall station on SEPTA's Market-Frankford Line (the L), about a five-minute walk south.
 
 ## Standing where the debates actually happened
 
 Once you're through security, a National Park Service ranger leads a fixed-route tour through the first floor: the courtroom, then the Assembly Room, with a short talk in each. You don't wander freely; the building is a functioning historic interior and the pace is set by the group ahead of you. Groups run continuously through the day rather than on a strict published schedule, so a short wait between security and your actual tour slot is normal.
 
-Photography is allowed without flash, but there's no touching the furniture or railings, and rangers will ask you to keep voices down since sound carries badly in the plaster-walled rooms. If you want context before you're rushed through, spend fifteen minutes in the Independence Visitor Center exhibits first; they explain what you're about to see far better than the ranger has time to during the walkthrough itself.
+Photography is allowed, even with flash, but there's no touching the furniture or railings, and rangers will ask you to keep voices down since sound carries badly in the plaster-walled rooms. If you want context before you're rushed through, spend fifteen minutes in the Independence Visitor Center exhibits first; they explain what you're about to see far better than the ranger has time to during the walkthrough itself.
 
 ## Making the most of the rest of your visit
 

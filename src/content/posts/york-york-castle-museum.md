@@ -67,6 +67,7 @@ faq:
     a: "No. Clifford's Tower is run by English Heritage and needs a separate ticket, even though it stands right next to the museum."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two prisons on the Eye of York
@@ -102,5 +103,5 @@ The way through tends to lead you along a set route. Do Kirkgate early, while yo
 Afterwards, you're a short walk from:
 
 - Clifford's Tower
-- Fairfax House, a Georgian townhouse on Castlegate
+- Fairfax House, a Georgian townhouse on Castlegate (closed from 4 to 29 January 2027)
 - Jorvik Viking Centre on Coppergate

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: new-orleans-oak-alley-plantation
-srcHash: '2152ddb55b00'
+srcHash: '2f8b5ef0c6d4'
 title: 'Oak Alley Plantation: Guía de viaje de Nueva Orleans (4.6★)'
 description: Oak Alley Plantation está a una hora al oeste de Nueva Orleans, en la LA-18, en Vacherie, conocida por su túnel de 400 metros formado por robles centenarios de 300 años que conduce a una mansión de estilo Greek Revival. 4.6★ (10,960 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Oak Alley Plantation está a una hora al oeste de Nueva Orleans, en la LA-18, en Vacherie, conocida por su túnel de 400 metros formado por robles centenarios de 300 años que conduce a una mansión de estilo Greek Revival. Abre todos los días de 8:30am a 4:45pm; llega justo a la apertura (de 8:30am a 10am es cuando hay menos gente) para evitar los autobuses turísticos que llegan en masa antes del mediodía. Reserva medio día, incluyendo el trayecto en coche, y combínalo con Whitney Plantation, cerca de allí, para tener una visión más completa de la historia de la región.
+quickAnswer: Oak Alley Plantation está a una hora al oeste de Nueva Orleans, en la LA-18, en Vacherie, conocida por su túnel de 400 metros formado por robles centenarios de 300 años que conduce a una mansión de estilo Greek Revival. Abre de 8:30am a 4:45pm sin día de cierre semanal; llega justo a la apertura (de 8:30am a 10am es cuando hay menos gente) para evitar los autobuses turísticos que llegan en masa antes del mediodía. Reserva medio día, incluyendo el trayecto en coche, y combínalo con Whitney Plantation, cerca de allí, para tener una visión más completa de la historia de la región.
 faq:
   - q: ¿Cuánto tiempo dura la visita?
-    a: 'Calcula entre dos y tres horas: unos 45 minutos para el recorrido guiado por la mansión, más tiempo para caminar por la avenida de robles y ver las exhibiciones autoguiadas.'
+    a: 'Calcula entre dos y tres horas: 30 minutos para el recorrido guiado por la mansión, más tiempo para caminar por la avenida de robles y ver las exhibiciones autoguiadas.'
   - q: ¿Cuál es el momento con menos gente para visitarla?
     a: Los datos de tráfico peatonal muestran que de 8:30am a 10am es el horario más tranquilo, tanto en días de semana como en fines de semana. Evita el mediodía a 3pm los fines de semana, cuando los autobuses turísticos llegan en mayor número.
   - q: ¿Cómo llego desde Nueva Orleans?
     a: Es un trayecto de aproximadamente una hora hacia el oeste por River Road (LA-18); no hay transporte público directo, así que la mayoría de los visitantes alquila un coche o se une a un tour guiado en furgoneta.
   - q: ¿Oak Alley abre todos los días?
-    a: Sí, abre todos los días de 8:30am a 4:45pm sin día de cierre semanal, aunque conviene confirmar el horario antes de un viaje especial.
+    a: Casi. Abre de 8:30am a 4:45pm sin día de cierre semanal, pero cierra el día de Año Nuevo, en Mardi Gras, el día de Acción de Gracias y el día de Navidad.
   - q: ¿Hay algún lugar para comer en el sitio?
     a: Sí, hay un restaurante en la propiedad que sirve comida tradicional de Luisiana, útil si vas a pasar el día completo recorriendo River Road.
 ---
@@ -45,7 +45,7 @@ También hay un restaurante en el sitio que sirve comida tradicional de Luisiana
 
 ## Cuándo ir
 
-Oak Alley abre todos los días, sin día de cierre durante la semana. Los datos habituales de tráfico peatonal muestran que la franja más tranquila es de 8:30am a 10am, tanto en días de semana como en fines de semana.
+Oak Alley no tiene día de cierre durante la semana, pero cierra el día de Año Nuevo, en Mardi Gras, el día de Acción de Gracias y el día de Navidad. Los datos habituales de tráfico peatonal muestran que la franja más tranquila es de 8:30am a 10am, tanto en días de semana como en fines de semana.
 
 Evita llegar entre el mediodía y las 3pm los fines de semana. Es cuando los autobuses turísticos y las multitudes de excursionistas de un día alcanzan su punto máximo, y la fila para el recorrido de la mansión se hace más larga más rápido. La primavera y el otoño traen temperaturas más suaves que el calor intenso del verano en Luisiana, aunque los robles se ven imponentes en cualquier estación.
 

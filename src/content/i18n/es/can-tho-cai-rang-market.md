@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: can-tho-cai-rang-market
-srcHash: '3c6e9026d5fd'
+srcHash: 'd7a6f42241b4'
 title: 'Mercado de Cai Rang: guía de viaje de Can Tho (4,4★)'
 description: 'El mercado flotante de Cai Rang funciona todos los días entre las 5 y las 8 de la mañana aproximadamente, antes de que el sol del Mekong apriete y de que los barcos mayoristas se dispersen. 4,4★ (831 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El mercado flotante de Cai Rang funciona todos los días entre las 5 y las 8 de la mañana aproximadamente, antes de que el sol del Mekong apriete y de que los barcos mayoristas se dispersen. Conviene contratar un barco en el embarcadero de Ninh Kieu, en el centro de Can Tho (unos 30-45 minutos de trayecto), o reservar un tour con salida desde un homestay hacia las 5 de la mañana. Vale la pena ir por los barcos cargados de fruta, las varas "bẹo" que anuncian la mercancía y un tazón de fideos cocinados directamente sobre el agua.
 faq:
   - q: ¿A qué hora conviene llegar al mercado flotante de Cai Rang?
-    a: Lo ideal es estar navegando hacia las 6 de la mañana. En teoría, el mercado abre a las 2 de la madrugada para el comercio mayorista, pero el bullicioso intercambio entre barcos que buscan los visitantes se concentra entre las 5 y las 8 de la mañana aproximadamente, antes de que los vendedores empiecen a regresar a casa.
+    a: Lo ideal es estar navegando hacia las 6 de la mañana. El mercado funciona aproximadamente de 4 a 9 de la mañana, y el bullicioso intercambio entre barcos que buscan los visitantes se concentra entre las 5 y las 8 de la mañana aproximadamente, antes de que los vendedores empiecen a regresar a casa.
   - q: ¿Cómo se llega a Cai Rang desde el centro de Can Tho?
-    a: Hay que tomar un barco en el embarcadero de Ninh Kieu, a unos 30-45 minutos río abajo por el río Hau. Los hoteles y homestays suelen organizarlo la noche anterior; los viajeros independientes también pueden negociar directamente con los barqueros en el embarcadero.
+    a: Hay que tomar un barco en el embarcadero de Ninh Kieu, a unos 30-45 minutos remontando el río Can Tho. Los hoteles y homestays suelen organizarlo la noche anterior; los viajeros independientes también pueden negociar directamente con los barqueros en el embarcadero.
   - q: ¿Cuánto cuesta el viaje en barco?
     a: 'El precio varía según el tamaño del barco, el tamaño del grupo y la negociación, por lo que no existe una tarifa fija: conviene acordar el precio con el barquero o el operador turístico antes de zarpar, no después de subir a bordo.'
   - q: ¿Cuánto tiempo conviene pasar en el mercado?
@@ -22,11 +22,11 @@ faq:
 
 La alarma suena a una hora absurdamente temprana, y ese es precisamente el punto. Cai Rang es un mercado mayorista en funcionamiento, no un montaje para fotos, y hacia media mañana los barcos ya han vendido su mercancía y se han dispersado.
 
-Aquí se navega por el río Hau, un brazo del Mekong, a unos 6 km del centro de Can Tho. Barcos de madera cargados de piñas, sandías, pitahayas y yacas se disputan el espacio entre el traqueteo de los motores y el suave choque de los cascos.
+Aquí se navega por el río Can Tho, a unos 6 km del centro de la ciudad. Barcos de madera cargados de piñas, sandías, pitahayas y yacas se disputan el espacio entre el traqueteo de los motores y el suave choque de los cascos.
 
 ## Cómo llegar
 
-La mayoría de los visitantes parte del embarcadero de Ninh Kieu, el muelle principal junto al río en Can Tho. Desde allí, pequeños barcos con motor tardan entre 30 y 45 minutos en llegar al mercado río abajo.
+La mayoría de los visitantes parte del embarcadero de Ninh Kieu, el muelle principal junto al río en Can Tho. Desde allí, pequeños barcos con motor remontan el río Can Tho y tardan entre 30 y 45 minutos en llegar al mercado.
 
 - Es recomendable reservar a través del hotel o el homestay la noche anterior, ya que la mayoría organiza el barco y el conductor.
 - Los viajeros independientes pueden negociar directamente con los barqueros en Ninh Kieu, aunque el precio dependerá de la habilidad para regatear.
@@ -45,7 +45,7 @@ También merece la pena fijarse más allá de los barcos con productos frescos. 
 
 ## Cuándo ir
 
-Conviene llegar lo más temprano posible; lo ideal es estar ya navegando hacia las 6 de la mañana. En teoría, el mercado funciona desde las 2 de la madrugada hasta las 9 de la noche, ya que el comercio mayorista arranca en plena noche, pero el espectáculo visual de decenas de barcos comerciando se concentra en las primeras horas de la mañana.
+Conviene llegar lo más temprano posible; lo ideal es estar ya navegando hacia las 6 de la mañana. El mercado funciona aproximadamente de 4 a 9 de la mañana, y el espectáculo visual de decenas de barcos comerciando se concentra en las primeras horas de la mañana.
 
 Hacia las 8:30 o las 9 de la mañana, muchos vendedores ya han agotado su mercancía y han regresado a casa, por lo que el río queda notablemente más vacío. Los días laborables suelen ser más tranquilos que los fines de semana, cuando llegan más grupos de turismo nacional.
 

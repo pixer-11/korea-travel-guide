@@ -78,12 +78,12 @@ faq:
     a: It's steps from SoHo's cast-iron shopping district and Crosby Street, with the New Museum on the Bowery and Nolita's boutiques a short walk away, easy to pair with a few hours of browsing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Balthazar
 
-You smell it before you see the room: butter, roasted garlic, the faint yeasty warmth of the bakery ovens tucked behind the dining room. Push through the door on Spring Street and you're dropped into something that looks like it's been lifted whole from the Marais, mirrored walls gone slightly foxed with age, a pressed-tin ceiling, a long zinc-topped bar, and that wall of wine bottles stacked to the ceiling like a wine merchant's cellar.
+You smell it before you see the room: butter, roasted garlic, fresh bread. Push through the door on Spring Street and you're dropped into something that looks like it's been lifted whole from the Marais, mirrored walls gone slightly foxed with age, a pressed-tin ceiling, a long zinc-topped bar, and that wall of wine bottles stacked to the ceiling like a wine merchant's cellar.
 
 Since opening in 1997, Balthazar has been the reference point for "brasserie" in Manhattan, and the noise level alone tells you why: on a Saturday afternoon it's a wall of clinking glasses, scraping bentwood chairs, and the low roar of a room that's always full.
 

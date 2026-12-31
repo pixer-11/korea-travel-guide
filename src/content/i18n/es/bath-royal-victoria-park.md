@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bath-royal-victoria-park
-srcHash: 'f5d46e9f58d5'
+srcHash: '7a8bc12c7fb6'
 title: 'Royal Victoria Park: guía de viaje de Bath (4.6★)'
-description: 'En Marlborough Lane, justo debajo del Royal Crescent, se extiende el Royal Victoria Park, un gran parque victoriano de Bath con amplias praderas, jardín botánico, skate park, zonas infantiles, estanque de barcas y pistas de tenis. 4.6★ (8,534 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Justo debajo del Royal Crescent, en Marlborough Lane, se encuentra el Royal Victoria Park, un gran parque victoriano de Bath. Cuenta con amplias praderas, jardín botánico, skate park, zonas infantiles, estanque de barcas y pistas de tenis. El parque abre las 24 horas. Los fines de semana, la mayor afluencia se concentra entre las 10am y las 7pm. Si busca un paseo tranquilo, vaya un sábado o un domingo entre las 7am y las 8am.
+description: 'En Marlborough Lane, justo debajo del Royal Crescent, se extiende el Royal Victoria Park, un gran parque victoriano de Bath con amplias praderas, jardín botánico, skate park, zonas infantiles y pistas de tenis. 4.6★ (8,534 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Justo debajo del Royal Crescent, en Marlborough Lane, se encuentra el Royal Victoria Park, un gran parque victoriano de Bath. Cuenta con amplias praderas, jardín botánico, skate park, zonas infantiles y pistas de tenis. El parque abre las 24 horas. Los fines de semana, la mayor afluencia se concentra entre las 10am y las 7pm. Si busca un paseo tranquilo, vaya un sábado o un domingo entre las 7am y las 8am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Royal Victoria Park?
     a: Los fines de semana suele haber menos gente de 7am a 8am. Entre semana, vaya por la mañana para evitar la mayor afluencia, de 12pm a 5pm. Conviene evitar la franja de 10am a 7pm del fin de semana, que es la de más gente.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay aparcamiento en el Royal Victoria Park?
     a: Sí. En las calles interiores del parque hay plazas de pago con ticket, y las tarifas figuran en las máquinas. Como el centro de Bath suele estar congestionado, muchas veces resulta más cómodo recurrir al park-and-ride.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para pasear bajo el Royal Crescent y echar un vistazo al obelisco basta con una hora. Si además quiere visitar los Botanical Gardens, ir a la zona infantil o salir en barca por el estanque, calcule media jornada.
+    a: Para pasear bajo el Royal Crescent y echar un vistazo al obelisco basta con una hora. Si además quiere visitar los Botanical Gardens o ir a la zona infantil, calcule media jornada.
   - q: ¿Qué hay cerca?
     a: El Royal Crescent domina el parque desde lo alto, y a pocos minutos a pie queda el Circus. Los Botanical Gardens se encuentran dentro del propio parque, en su esquina noroeste.
 ---
@@ -29,7 +29,7 @@ El parque se inauguró en 1830 de manos de la propia princesa Victoria, que ento
 El parque es tan extenso que da para varias visitas distintas en un mismo día. Encontrará:
 
 - Los **Botanical Gardens**, en la esquina noroeste, con jardines de rocalla, un estanque y árboles singulares identificados con su nombre. Tienen entrada propia y su horario varía según la temporada.
-- Un **estanque de barcas** donde alquilar pequeñas embarcaciones en los meses de buen tiempo.
+- **Los estanques** están secos. El ayuntamiento ha retirado el revestimiento roto y no prevé que la reparación esté terminada hasta 2028 como muy pronto.
 - Un **skate park** y, a su lado, una gran **zona infantil de aventura**.
 - **Pistas de tenis** y campos de golf para jugar sin pretensiones.
 - El **Great Dell**, una hondonada boscosa de altas coníferas, más tranquila que las praderas abiertas.
@@ -44,7 +44,7 @@ Tanto el Circus como el Royal Crescent quedan a pocos minutos a pie, y muchos vi
 
 ## La pradera sin aglomeraciones
 
-El parque permanece abierto día y noche, todos los días de la semana. Las instalaciones interiores, como los Botanical Gardens, el estanque de barcas o las pistas, siguen sus propios horarios de temporada, así que consulte la web del ayuntamiento para conocer los de este mes.
+El parque permanece abierto día y noche, todos los días de la semana. Las instalaciones interiores, como los Botanical Gardens o las pistas, siguen sus propios horarios de temporada, así que consulte la web del ayuntamiento para conocer los de este mes.
 
 Los fines de semana hay mucha gente. Cuente con que las praderas estén en su momento de mayor afluencia durante las horas centrales del día los sábados y domingos, cuando las mantas de picnic cubren el césped bajo el Crescent y se forman colas en la zona infantil. El momento más tranquilo del fin de semana va de 7am a 8am, cuando los senderos son casi exclusivamente de quienes pasean al perro o salen a correr. Entre semana, las praderas suelen llenarse de 12pm a 5pm, así que conviene pasear antes del mediodía.
 

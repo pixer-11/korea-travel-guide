@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-hanoi-old-quarter
-srcHash: '0e67e4c9b72d'
+srcHash: '11cd303a0386'
 title: 'Casco Antiguo de Hanói: Guía de viaje'
 description: El Casco Antiguo de Hanói (Hanoi Old Quarter) es el entramado de 36 antiguas calles gremiales justo al norte del lago Hoan Kiem. Ven a recorrer las calles "Hang" (cada una llamada antes según el oficio que vendía), comer en los puestos callejeros y curiosear en el mercado nocturno de fin de semana.
 quickAnswer: El Casco Antiguo de Hanói (Hanoi Old Quarter) es el entramado de 36 antiguas calles gremiales justo al norte del lago Hoan Kiem. Ven a recorrer las calles "Hang" (cada una llamada antes según el oficio que vendía), comer en los puestos callejeros y curiosear en el mercado nocturno de fin de semana. Aloja tu base cerca de Hang Bac o Ma May, reserva desde medio día hasta una noche completa, y ve entre viernes y domingo por la noche para vivir el mercado peatonal en pleno apogeo.
@@ -26,7 +26,7 @@ Muchas de estas calles todavía venden aproximadamente lo mismo que hace siglos,
 
 ## Cómo llegar
 
-El Casco Antiguo se encuentra justo al norte del lago Hoan Kiem, delimitado aproximadamente por Tran Nhat Duat al norte y por el propio lago al sur, centrado en calles como Hang Dao, Hang Ngang y Ma May. Hanói todavía no cuenta con una línea de metro que dé servicio a esta zona (la línea Cat Linh–Ha Dong pasa bastante más al oeste), así que la mayoría de los visitantes llegan en taxi, Grab o a pie desde los hoteles cercanos al lago.
+El Casco Antiguo se encuentra justo al norte del lago Hoan Kiem, delimitado aproximadamente por la calle Hang Dau al norte, Tran Nhat Duat al este y el propio lago al sur, centrado en calles como Hang Dao, Hang Ngang y Ma May. Hanói todavía no cuenta con una línea de metro que dé servicio a esta zona (la línea Cat Linh–Ha Dong pasa bastante más al oeste), así que la mayoría de los visitantes llegan en taxi, Grab o a pie desde los hoteles cercanos al lago.
 
 Si te alojas en el Barrio Francés o cerca de la Ópera de Hanói (Hanoi Opera House), es una caminata de 15-20 minutos. También circulan ciclos y bicitaxis por la zona para un recorrido más lento y guiado — acuerda el precio antes de subir, ya que no usan taxímetro.
 

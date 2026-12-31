@@ -84,7 +84,7 @@ faq:
       like the Ancient House at 87 Ma May, charge a small admission fee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -95,7 +95,7 @@ With a 4.6 rating across nearly 10,000 reviews, it's consistently rated as Hanoi
 
 ## Getting there
 
-The Old Quarter sits immediately north of Hoan Kiem Lake, bordered roughly by Tran Nhat Duat to the north and the lake itself to the south, centered on streets like Hang Dao, Hang Ngang, and Ma May. Hanoi has no metro line serving this area yet (Cat Linh–Ha Dong line stops well to the west), so most visitors arrive by taxi, Grab, or on foot from hotels around the lake.
+The Old Quarter sits immediately north of Hoan Kiem Lake, bordered roughly by Hang Dau Street to the north, Tran Nhat Duat to the east and the lake itself to the south, centered on streets like Hang Dao, Hang Ngang, and Ma May. Hanoi has no metro line serving this area yet (Cat Linh–Ha Dong line stops well to the west), so most visitors arrive by taxi, Grab, or on foot from hotels around the lake.
 
 If you're staying in the French Quarter or near Hanoi Opera House, it's a 15-20 minute walk. Cyclos and pedicabs also loop through for a slower, guided pass, agree on a price before boarding since meters aren't used.
 

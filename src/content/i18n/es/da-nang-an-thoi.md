@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: da-nang-an-thoi
-srcHash: '857a13fbd0ba'
+srcHash: '96ed1ae48729'
 title: 'Ăn Thôi: Dónde comer en Da Nang'
-description: Ăn Thôi es un restaurante vietnamita grande y animado en Bạch Đằng, el paseo junto al río de Da Nang, conocido sobre todo por sus mariscos y especialidades del centro de Vietnam.
-quickAnswer: 'Ăn Thôi es un restaurante vietnamita grande y animado en Bạch Đằng, el paseo junto al río de Da Nang, conocido sobre todo por sus mariscos y especialidades del centro de Vietnam como el bánh xèo, el mì Quảng y platos a la parrilla a precios moderados. Es una gran opción para una primera comida en grupo en Da Nang: conviene ir a primera hora de la noche (17:30–19:00) para evitar el ajetreo de la cena y ver el río y el puente Dragón (Dragon Bridge) iluminados cerca de allí.'
+description: Ăn Thôi es un restaurante vietnamita grande y animado en Bạch Đằng, el paseo junto al río de Da Nang, conocido sobre todo por su bánh xèo (crepes crujientes) y otros platos del centro de Vietnam a precios moderados.
+quickAnswer: 'Ăn Thôi es un restaurante vietnamita grande y animado en Bạch Đằng, el paseo junto al río de Da Nang, conocido sobre todo por su bánh xèo (crepes crujientes) y otros platos del centro de Vietnam a precios moderados. Es una gran opción para una primera comida en grupo en Da Nang: conviene ir a primera hora de la noche (17:30–19:00) para evitar el ajetreo de la cena y ver el río y el puente Dragón (Dragon Bridge) iluminados cerca de allí.'
 faq:
   - q: ¿Cómo llego a Ăn Thôi sin coche?
     a: Camina por el paseo ribereño de Bạch Đằng, en el distrito de Hải Châu; son unos 10–15 minutos a pie desde el puente Dragón (Dragon Bridge) o desde el puente del río Han (Han River Bridge), o toma un Grab/taxi directo hasta 114 Bạch Đằng.
@@ -28,7 +28,7 @@ El restaurante está en 114 Bạch Đằng, en el distrito de Hải Châu, justo
 
 Bạch Đằng corre paralela al río Han por su orilla occidental, así que el restaurante es fácil de encontrar a pie desde cualquier punto del centro de Hải Châu. Desde el puente Dragón (Cầu Rồng) o el puente del río Han (Cầu Sông Hàn), son unos 10–15 minutos caminando hacia el norte o el sur a lo largo del río, según la calle transversal exacta.
 
-Los taxis y Grab (la app de transporte dominante en Vietnam) son baratos y la opción más sencilla si vienes desde los hoteles de playa en Võ Nguyên Giáp o desde el lado de la península de Son Trà. Como la dirección está en la vía principal junto al río, si el número exacto no le resulta familiar al conductor, pídele que te deje en "Bạch Đằng, gần cầu Rồng" (cerca del puente Dragón).
+Los taxis y Grab (la app de transporte dominante en Vietnam) son baratos y la opción más sencilla si vienes desde los hoteles de playa en Võ Nguyên Giáp o desde el lado de la península de Son Trà. Como la dirección está en la vía principal junto al río, si el número exacto no le resulta familiar al conductor, pídele que te deje en "Bạch Đằng, gần chợ Hàn" (cerca del mercado Han).
 
 ## Qué comer
 

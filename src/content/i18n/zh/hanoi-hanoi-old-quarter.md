@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hanoi-hanoi-old-quarter
-srcHash: '0e67e4c9b72d'
+srcHash: '11cd303a0386'
 title: 河内老城区（Hanoi Old Quarter）旅行指南
 description: 河内老城区（Hanoi Old Quarter）是还剑湖（Hoan Kiem Lake）以北由36条古老行会街道交织而成的街区——来这里漫步于以行业命名的"Hang"街，品尝街边小吃，逛周末夜市。
 quickAnswer: 河内老城区（Hanoi Old Quarter）是还剑湖（Hoan Kiem Lake）以北由36条古老行会街道交织而成的街区——来这里漫步于各条"Hang"街（每条街曾以其经营的行业命名），在街边小吃摊用餐，并逛一逛周末夜市。建议以杭铂街（Hang Bac）或马梅街（Ma May）附近为落脚点，安排半天到一整晚的时间，并选择周五至周日晚上前往，正好赶上步行街市集最热闹的时候。
@@ -26,7 +26,7 @@ faq:
 
 ## 如何抵达
 
-老城区紧邻还剑湖（Hoan Kiem Lake）北侧，大致以陈日燏街（Tran Nhat Duat）为北界，以湖泊本身为南界，核心街道包括杭道街（Hang Dao）、杭岸街（Hang Ngang）和马梅街（Ma May）。河内目前尚无地铁线路服务该区域（吉灵—河东线（Cat Linh–Ha Dong line）的站点位置偏西），因此大多数游客选择打车、叫Grab车，或从湖边酒店步行前往。如果你住在法国区（French Quarter）或河内歌剧院（Hanoi Opera House）附近，步行大约15-20分钟即可到达。三轮车和人力车也会穿梭其间，提供更悠闲的观光路线。但上车前务必先谈好价格，因为这些车不使用计价器。
+老城区紧邻还剑湖（Hoan Kiem Lake）北侧，大致以杭豆街（Hang Dau）为北界，以陈日燏街（Tran Nhat Duat）为东界，以湖泊本身为南界，核心街道包括杭道街（Hang Dao）、杭岸街（Hang Ngang）和马梅街（Ma May）。河内目前尚无地铁线路服务该区域（吉灵—河东线（Cat Linh–Ha Dong line）的站点位置偏西），因此大多数游客选择打车、叫Grab车，或从湖边酒店步行前往。如果你住在法国区（French Quarter）或河内歌剧院（Hanoi Opera House）附近，步行大约15-20分钟即可到达。三轮车和人力车也会穿梭其间，提供更悠闲的观光路线。但上车前务必先谈好价格，因为这些车不使用计价器。
 
 ## 看什么、吃什么
 

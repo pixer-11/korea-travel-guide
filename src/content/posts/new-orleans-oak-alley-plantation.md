@@ -62,37 +62,21 @@ place:
 tags:
   - new orleans
   - old quarter
-quickAnswer: >-
-  Oak Alley Plantation sits about an hour west of New Orleans on LA-18 in
-  Vacherie, best known for its quarter-mile tunnel of 300-year-old live oaks
-  leading to a Greek Revival mansion. It's open daily 8:30am–4:45pm; arrive
-  right at opening (8:30am–10am is quietest) to beat the tour buses that flood
-  in by noon. Budget half a day including the drive, and pair it with the
-  Whitney Plantation nearby for a fuller picture of the region's history.
+quickAnswer: Oak Alley Plantation sits about an hour west of New Orleans on LA-18 in Vacherie, best known for its quarter-mile tunnel of 300-year-old live oaks leading to a Greek Revival mansion. It's open 8:30am–4:45pm with no weekly closing day; arrive right at opening (8:30am–10am is quietest) to beat the tour buses that flood in by noon. Budget half a day including the drive, and pair it with the Whitney Plantation nearby for a fuller picture of the region's history.
 faq:
   - q: How long does a visit take?
-    a: >-
-      Plan on two to three hours: about 45 minutes for the guided mansion tour
-      plus time to walk the oak alley and self-guided exhibits.
+    a: 'Plan on two to three hours: 30 minutes for the guided mansion tour plus time to walk the oak alley and self-guided exhibits.'
   - q: When is the quietest time to visit?
-    a: >-
-      Foot-traffic data shows 8:30am–10am is calmest, both on weekdays and
-      weekends. Avoid noon–3pm on weekends, when tour buses peak.
+    a: Foot-traffic data shows 8:30am–10am is calmest, both on weekdays and weekends. Avoid noon–3pm on weekends, when tour buses peak.
   - q: How do I get there from New Orleans?
-    a: >-
-      It's about an hour's drive west via River Road (LA-18); there's no direct
-      public transit, so most visitors rent a car or join a guided van tour.
+    a: It's about an hour's drive west via River Road (LA-18); there's no direct public transit, so most visitors rent a car or join a guided van tour.
   - q: Is Oak Alley open every day?
-    a: >-
-      Yes, it's open daily from 8:30am to 4:45pm with no weekly closing day,
-      though it's worth confirming hours before a special trip.
+    a: Almost. It's open from 8:30am to 4:45pm with no weekly closing day, but it closes on New Year's Day, Mardi Gras, Thanksgiving Day and Christmas Day.
   - q: Is there anywhere to eat on site?
-    a: >-
-      Yes, there's a restaurant on the property serving Louisiana comfort food,
-      handy if you're spending a full day along River Road.
+    a: Yes, there's a restaurant on the property serving Louisiana comfort food, handy if you're spending a full day along River Road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -121,7 +105,7 @@ There's also a restaurant on site serving Louisiana comfort food, useful if you'
 
 ## When to go
 
-Oak Alley is open daily, with no day off during the week. Typical foot-traffic data shows the calmest window is 8:30am to 10am, both on weekdays and weekends.
+Oak Alley has no day off during the week, but it closes on New Year's Day, Mardi Gras, Thanksgiving Day and Christmas Day. Typical foot-traffic data shows the calmest window is 8:30am to 10am, both on weekdays and weekends.
 
 Avoid arriving between noon and 3pm on weekends. That's when tour buses and day-trip crowds peak, and the mansion tour queue backs up fastest. Spring and fall bring milder temperatures than the thick heat of a Louisiana summer, though the oaks look striking in any season.
 

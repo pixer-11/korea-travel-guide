@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-vietnam-latin-xperience-2026
-srcHash: 'bb3f0f12ec9d'
+srcHash: 'ed3bad7f86a1'
 title: 'Vietnam Latin Xperience 2026: fechas, entradas y sede (Da Nang)'
 description: El Vietnam Latin Xperience 2026, festival anual de salsa y bachata celebrado cada año en Da Nang (Vietnam), tenía como fechas anunciadas del 2 al 4 de octubre de 2026, de viernes a domingo.
 quickAnswer: 'El Vietnam Latin Xperience es un festival anual de salsa y bachata con sede en Da Nang, en Vietnam. Las fechas anunciadas para la edición de 2026 eran del 2 al 4 de octubre de 2026, de viernes a domingo. Desde el Aeropuerto Internacional de Da Nang hasta el centro, junto al río Han, se tarda unos 15 minutos. Hay hoteles en ambas orillas: en la de la playa y en la del centro de la ciudad.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Da Nang a principios de octubre?
     a: Hace calor y mucha humedad. A principios de octubre ya es temporada de lluvias en el centro de Vietnam, así que puede haber aguaceros fuertes y tifones.
   - q: ¿Qué se podía hacer cerca entre una sesión y otra?
-    a: Entre las opciones estaban la playa de My Khe, la península de Son Tra con la pagoda Linh Ung y las Montañas de Mármol (Marble Mountains). La ciudad antigua de Hoi An está a unos 45 minutos en coche hacia el sur, y el Puente del Dragón (Dragon Bridge) lanza fuego los sábados y domingos por la noche.
+    a: Entre las opciones estaban la playa de My Khe, la península de Son Tra con la pagoda Linh Ung y las Montañas de Mármol (Marble Mountains). La ciudad antigua de Hoi An está a unos 45 minutos en coche hacia el sur, y el Puente del Dragón (Dragon Bridge) lanza fuego los viernes, sábados y domingos por la noche.
 ---
 
 ## Tres días de salsa y bachata
@@ -57,6 +57,6 @@ Las mañanas libres daban margen para estas visitas:
 - **Península de Son Tra:** un cabo cubierto de bosque donde se encuentra la pagoda Linh Ung, con su enorme estatua blanca de la Dama Buda.
 - **Montañas de Mármol (Marble Mountains):** colinas de piedra caliza con cuevas y santuarios, situadas al sur de la ciudad.
 - **Ciudad antigua de Hoi An:** está a unos 30 km al sur, a unos 45 minutos en coche.
-- **Puente del Dragón (Dragon Bridge):** los sábados y domingos por la noche lanza fuego y agua, un espectáculo que encajaba bien antes de un social nocturno.
+- **Puente del Dragón (Dragon Bridge):** los viernes, sábados y domingos por la noche lanza fuego y agua, un espectáculo que encajaba bien antes de un social nocturno.
 
 En cuanto a la gastronomía, los platos típicos en los alrededores del mercado Han son el mì Quảng, unos fideos con cúrcuma, y el bánh xèo, unas crujientes tortitas de arroz.

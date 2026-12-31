@@ -1,9 +1,6 @@
 ---
 title: 'The Buena Vista: San Francisco Travel Guide'
-description: >-
-  The Buena Vista is the corner bar at Hyde and North Point in San Francisco's
-  Fisherman's Wharf area that claims to have introduced Irish coffee to America
-  in 1952.
+description: The Buena Vista is the corner bar at Hyde and Beach in San Francisco's Fisherman's Wharf area that claims to have introduced Irish coffee to America in 1952.
 country: United States
 region: San Francisco
 category: trendy
@@ -61,7 +58,7 @@ place:
 tags:
   - san francisco
   - trendy cafe
-quickAnswer: The Buena Vista is the corner bar at Hyde and North Point in San Francisco's Fisherman's Wharf area that claims to have introduced Irish coffee to America in 1952. Go right at opening (9am on weekdays, 8am on weekends) to get a seat before the cable car crowds descend; the busiest stretch on weekends runs 11am–8pm. Order the Irish coffee, take the Hyde Street cable car to the door, and expect a cash-and-card, no-reservations, first-come counter scene.
+quickAnswer: The Buena Vista is the corner bar at Hyde and Beach in San Francisco's Fisherman's Wharf area that claims to have introduced Irish coffee to America in 1952. Go right at opening (9am on weekdays, 8am on weekends) to get a seat before the cable car crowds descend; the busiest stretch on weekends runs 11am–8pm. Order the Irish coffee, take the Hyde Street cable car to the door, and expect a cash-and-card, no-reservations, first-come counter scene.
 faq:
   - q: How do I get to The Buena Vista?
     a: It's at 2765 Hyde St in San Francisco, right where the Powell-Hyde cable car line ends near Fisherman's Wharf — riding the cable car down from Union Square is the classic way to arrive. Street parking is limited, so plan for a paid lot if you're driving.
@@ -75,7 +72,7 @@ faq:
     a: Expect mid-range pricing for food and drink by San Francisco standards. It's a short walk from Ghirardelli Square, the Hyde Street Pier, and the rest of Fisherman's Wharf, so it pairs easily with a morning of sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-31'
 ---
 
 The first thing you notice at The Buena Vista is the sound: the clink of glassware, the low roar of conversation bouncing off dark wood paneling, and, if you're near the bar, the rhythmic clatter of a bartender lining up mugs three and four at a time. It's 9am on a Tuesday and the place is already half full, coffee steam curling up past the vintage mirrors while somebody's ordering a Bloody Mary.

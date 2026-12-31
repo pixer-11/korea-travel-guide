@@ -63,12 +63,12 @@ faq:
     a: The Boston Children's Museum is two minutes away on the same channel, and the Rose Kennedy Greenway, Faneuil Hall, and the New England Aquarium are all within a 15–20 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
 
-You smell the museum before you fully see it, salt air off the Fort Point Channel, a whiff of tea leaves, and the low creak of ship timbers straining against their moorings. The Boston Tea Party Ships & Museum isn't a static hall of glass cases; it's a floating reenactment built around two full-scale reproductions of 18th-century merchant brigs, the *Eleanor* and the *Beaver*, tied up exactly where their historical counterparts once sat loaded with British East India Company tea.
+You smell the museum before you fully see it, salt air off the Fort Point Channel, a whiff of tea leaves, and the low creak of ship timbers straining against their moorings. The Boston Tea Party Ships & Museum isn't a static hall of glass cases; it's a floating reenactment built around two full-scale reproductions of 18th-century merchant brigs, the *Eleanor* and the *Beaver*, tied up about 100 yards from the spot where their historical counterparts once sat loaded with British East India Company tea.
 
 Actors in tricorn hats and rough wool coats meet you at the gangplank in character, asking you to weigh in on the politics of 1773 before handing you a bundle of tea to heave into the harbor yourself. It's staged, but staged well, the kind of living history that works on kids and skeptical adults alike, which is part of why it pulls in thousands of reviews and a steady 4.6-star rating.
 
@@ -82,7 +82,7 @@ There's no dedicated parking lot; nearby garages around South Station and the Se
 
 Entry is timed and guided. You're grouped with other visitors and walked through in stages, so budget the full 60–90 minutes rather than dropping in for a quick look. The visit typically moves through a multimedia introduction on colonial tensions and taxation, then out onto the two ships' decks, where the reenactors lead the actual "tea dumping": barrels on ropes, tipped into the channel, hauled back up (the harbor's tea-dumping is symbolic and recycled, not literal disposal).
 
-Below deck and in the adjoining Robinson Tea Room, exhibits include one of the few surviving tea chests actually thrown overboard in 1773, along with ship models and interactive displays. The Abigail's Tea Room at the end serves complimentary tea samples and harbor views. A good place to sit for ten minutes before you head back out into the city.
+The exhibits include the Robinson Tea Chest, the only known surviving tea chest from the Boston Tea Party, along with ship models and interactive displays. The Abigail's Tea Room at the end serves complimentary tea samples and harbor views. A good place to sit for ten minutes before you head back out into the city.
 
 ## When to go
 
@@ -92,7 +92,7 @@ Because this is one of Boston's most-visited historic sites, treat it like a pop
 
 Book your timed ticket online before you arrive. Walk-up availability on busy days is unreliable, and staff will turn you toward the next open slot rather than let you queue indefinitely. Tickets and the small gift shop purchases are handled by card as much as cash these days, so don't worry about carrying bills. There's no tipping expectation for the reenactors, though a warm word to them on the way out is appreciated. Many are genuinely into the history.
 
-The single biggest mistake visitors make is treating this as a five-minute photo stop on the way to the Greenway or the Children's Museum next door; because it's a guided experience with a fixed narrative arc, showing up 20 minutes before closing means you'll be rushed through or turned away. Pair it instead with a slow morning: walk over from the Rose Kennedy Greenway, do the full ship tour, then grab lunch nearby in the Seaport before continuing on to the Freedom Trail sites downtown.
+The single biggest mistake visitors make is treating this as a five-minute photo stop on the way to the Greenway or the Children's Museum next door; because it's a guided experience with a fixed narrative arc, the last tour matters more than the closing time. From November through March the last tour starts at 4pm. Pair it instead with a slow morning: walk over from the Rose Kennedy Greenway, do the full ship tour, then grab lunch nearby in the Seaport before continuing on to the Freedom Trail sites downtown.
 
 ## Nearby and practical notes
 

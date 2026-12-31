@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: can-tho-can-tho-heritage-marathon
-srcHash: '7df305cbf81c'
+srcHash: '61a9f83c2ac3'
 title: 'Maratón del Patrimonio de Can Tho: fechas, inscripciones y sede (Can Tho)'
 description: El Maratón del Patrimonio de Can Tho es una carrera internacional en ruta que se celebra cada año en Can Tho, la mayor ciudad del delta del Mekong, en Vietnam. Para esta edición, la fecha anunciada era el 20 de diciembre de 2026.
 quickAnswer: El Maratón del Patrimonio de Can Tho (Can Tho Heritage Marathon) es una carrera internacional en ruta que se celebra cada año en Can Tho, la mayor ciudad del delta del Mekong, en Vietnam. Para esta edición, la fecha anunciada era el 20 de diciembre de 2026. En su página oficial, el organizador publicaba las distancias, la zona de salida y los enlaces de inscripción. Diciembre coincide con la estación seca del delta, de modo que el fin de semana de la carrera caía en la época más fresca y menos lluviosa del año.
@@ -50,6 +50,6 @@ La comida de después de la carrera era local y barata. Entre los platos más pe
 - **Bánh xèo**, crujientes crepes de cúrcuma que se envuelven en hierbas aromáticas
 - **Cá lóc nướng trui**, pez cabeza de serpiente asado sobre paja, una especialidad del delta
 
-Muchos corredores reservaban la mañana siguiente para el **mercado flotante de Cai Rang**. Se encuentra a un corto trayecto en barca río abajo desde el muelle de Ninh Kieu, de donde salían las embarcaciones. La actividad alcanzaba su punto álgido hacia el amanecer, y los mayoristas colgaban muestras de sus productos en altas pértigas para que los compradores las distinguieran desde el agua.
+Muchos corredores reservaban la mañana siguiente para el **mercado flotante de Cai Rang**. Se encuentra a un corto trayecto en barca, remontando el río Can Tho, desde el muelle de Ninh Kieu, de donde salían las embarcaciones. La actividad alcanzaba su punto álgido hacia el amanecer, y los mayoristas colgaban muestras de sus productos en altas pértigas para que los compradores las distinguieran desde el agua.
 
 Ya en tierra firme, frente al muelle, en la calle Hai Ba Trung, se alza **Chùa Ông**, un templo cantonés de la década de 1890 que servía de sala de reuniones. A un corto trayecto en dirección al aeropuerto está la **Casa Antigua de Binh Thuy** (Binh Thuy Ancient House), una residencia familiar de la época colonial francesa con suelos de baldosa e interiores de madera tallada.

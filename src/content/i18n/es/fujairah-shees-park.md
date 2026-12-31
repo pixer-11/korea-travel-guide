@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fujairah-shees-park
-srcHash: '5dac2a4749ee'
+srcHash: 'dc63ad070865'
 title: 'Parque Shees (Shees Park): guía de viaje de Sharjah (4.5★)'
-description: Junto a la carretera de montaña Al Dhaid–Masafi, en la frontera entre Sharjah y Fujairah, el Parque Shees abre todos los días de 8am a 10pm. Con una valoración de 4.5★ (6,790 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: A un paso de la carretera de montaña Al Dhaid–Masafi, en la frontera entre Sharjah y Fujairah, se encuentra el Parque Shees, que abre todos los días de 8am a 10pm. Es un lugar muy concurrido por las familias y los fines de semana se llena enseguida, así que conviene ir una mañana entre semana o, si la noche es fresca, después de la puesta de sol. No olvide llevar comida para un pícnic, un calzado adecuado para recorrer las colinas de los alrededores y algo de efectivo para el aparcamiento o para comprar algo de picar.
+description: El Parque Shees está en Wadi Shees, en las montañas camino de Khorfakkan, justo al lado de Khorfakkan Road (S142), y abre todos los días de 8am a 10pm. Con una valoración de 4.5★ (6,790 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
+quickAnswer: El Parque Shees se encuentra en Wadi Shees, en las montañas camino de Khorfakkan, justo al lado de Khorfakkan Road (S142), y abre todos los días de 8am a 10pm. Es un lugar muy concurrido por las familias y los fines de semana se llena enseguida, así que conviene ir una mañana entre semana o, si la noche es fresca, después de la puesta de sol. No olvide llevar comida para un pícnic, un calzado adecuado para recorrer las colinas de los alrededores y algo de efectivo para el aparcamiento o para comprar algo de picar.
 faq:
   - q: ¿Cómo se llega al Parque Shees sin coche?
     a: No hay transporte público directo, por lo que casi todos los visitantes llegan por la carretera de Al Dhaid en coche particular o en taxi. Desde la ciudad de Fujairah el trayecto dura unos 40-50 minutos.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-En plenos montes Hajar, el Parque Shees es una sorpresa verde. Tras kilómetros de roca color óxido y desierto salpicado de matorrales a lo largo de la carretera Al Dhaid–Masafi, una muralla de árboles plantados y céspedes bien cuidados surge casi de la nada en un valle donde las montañas se repliegan sobre sí mismas.
+En plenos montes Hajar, el Parque Shees es una sorpresa verde. Tras kilómetros de roca color óxido y desierto salpicado de matorrales a lo largo de Khorfakkan Road, una muralla de árboles plantados y céspedes bien cuidados surge casi de la nada en un valle donde las montañas se repliegan sobre sí mismas.
 
 Todo su encanto reside en ese contraste. Al bajar por las curvas cerradas, la temperatura desciende un poco y, de repente, el viento que azota la roca deja paso a la sombra, la hierba y el murmullo del agua.
 
@@ -36,7 +36,7 @@ El recinto tiene una distribución sencilla, pero eficaz:
 
 - Praderas sombreadas y árboles frondosos para hacer pícnic
 - Zonas de juegos infantiles repartidas por todo el parque
-- Senderos circulares que pasan junto a pequeñas fuentes y rocallas
+- Una cascada artificial de 25 metros que cae en un estanque, y senderos circulares que pasan junto a las rocallas
 - Barbacoas, muy solicitadas por las familias emiratíes en sus salidas de fin de semana
 - Montañas al fondo por casi todos los lados, ideales para las fotos
 
@@ -52,7 +52,7 @@ Al tratarse de una parada muy conocida en la ruta interior entre Sharjah y Fujai
 
 Las familias de la zona no se limitan a hacer unas fotos rápidas en el Parque Shees, sino que le dedican media jornada, así que organícese en consecuencia.
 
-- **Traiga su propio pícnic**: las neveras portátiles, las sillas plegables y las parrillas portátiles forman parte del equipo habitual. Apenas hay puestos de comida en el recinto con los que se pueda contar.
+- **Traiga su propio pícnic**: las neveras portátiles, las sillas plegables y las parrillas portátiles forman parte del equipo habitual. En el recinto hay una cafetería con bollería, pasteles y dulces locales.
 - **Llegue temprano o vaya tarde**: si llega hacia las 8am o después de las 6pm, evitará el calor del mediodía y las mayores aglomeraciones, sobre todo de jueves a sábado.
 - **Pague en efectivo**: lleve billetes pequeños de dírham por si hubiera que pagar la entrada o el aparcamiento.
 - **Pise con cuidado**: los senderos cercanos a las rocallas y a las fuentes pueden ser irregulares, por lo que un buen calzado es más importante de lo que parece.

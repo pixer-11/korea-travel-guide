@@ -59,39 +59,21 @@ place:
 tags:
   - birmingham
   - museum
-quickAnswer: >-
-  Birmingham Museum & Art Gallery sits on Chamberlain Square in Birmingham city
-  centre, about a 10-minute walk from Birmingham New Street station. It's known
-  for its Pre-Raphaelite paintings, the domed Round Room and the Anglo-Saxon
-  gold of the Staffordshire Hoard. It opens Tuesday to Sunday, 10am to 5pm, and
-  is closed Mondays; on weekends, come at 10am, because the galleries are at
-  their busiest from 11am to 5pm.
+quickAnswer: Birmingham Museum & Art Gallery sits on Chamberlain Square in Birmingham city centre, about a 10-minute walk from Birmingham New Street station. It's known for its Pre-Raphaelite paintings, the domed Round Room and the Anglo-Saxon gold of the Staffordshire Hoard. It opens from 10am to 5pm, Tuesday to Sunday in term time and every day in the school holidays; on weekends, come at 10am, because the galleries are at their busiest from 11am to 5pm.
 faq:
   - q: When is the quietest time to visit Birmingham Museum & Art Gallery?
-    a: >-
-      The forecast shows no quiet window, but weekends are busiest from 11am to
-      5pm. On a Saturday or Sunday, arrive when the doors open at 10am to see
-      the Staffordshire Hoard before the crowds build.
+    a: The forecast shows no quiet window, but weekends are busiest from 11am to 5pm. On a Saturday or Sunday, arrive when the doors open at 10am to see the Staffordshire Hoard before the crowds build.
   - q: Is Birmingham Museum & Art Gallery open on Mondays?
-    a: 'No. It''s closed on Mondays and open Tuesday to Sunday, 10am to 5pm.'
+    a: Only in the school holidays, when it opens every day, an arrangement that runs until March 2027. In term time it's closed on Mondays and open Tuesday to Sunday, 10am to 5pm.
   - q: How do I get there from Birmingham New Street?
-    a: >-
-      Walk about 10 minutes through the city centre to Chamberlain Square,
-      beside Victoria Square and the Town Hall. You can also take the West
-      Midlands Metro to the Town Hall stop.
+    a: Walk about 10 minutes through the city centre to Chamberlain Square, beside Victoria Square and the Town Hall. You can also take the West Midlands Metro to the Town Hall stop.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours for the Staffordshire Hoard, the Round Room and
-      the Pre-Raphaelite galleries. Start no later than 3pm, because it closes
-      at 5pm.
+    a: Allow two to three hours for the Staffordshire Hoard, the Round Room and the Pre-Raphaelite galleries. Start no later than 3pm, because it closes at 5pm.
   - q: Are all the galleries open?
-    a: >-
-      The museum reopened in stages after building repairs, so some rooms may
-      still be closed. Check the official website before you go for which
-      galleries are open and any ticketed exhibitions.
+    a: The museum reopened in stages after building repairs, so some rooms may still be closed. Check the official website before you go for which galleries are open and any ticketed exhibitions.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-31'
 ---
 
 ## Under the clock tower on Chamberlain Square
@@ -114,7 +96,7 @@ The museum reopened in stages after a long closure for building repairs, so some
 This is one of the city's most-visited attractions, and weekends fill up. Foot traffic peaks from 11am to 5pm on Saturdays and Sundays. In practice that's the whole afternoon, and the Hoard cases are where you'll queue the longest.
 
 - **Weekend visits:** arrive at 10am, go straight to the Hoard, then work outwards.
-- **Mondays:** the museum is closed, so plan around that.
+- **Mondays:** the museum is closed in term time and open in the school holidays.
 - **Time needed:** two to three hours covers the Hoard, the Round Room and the main painting galleries.
 - **Closing time:** the doors shut at 5pm every open day. Starting after 3pm makes for a rushed visit.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Sa Pa Stone Church: Sapa Travel Guide (4.4★)'
-description: Sa Pa Stone Church stands on the main square of Sa Pa town, a grey stone Roman Gothic church the French built in 1895, and it is free to see from the outside. 4.4★ (9,104 reviews). What visitors say, hours, and tips.
+description: Sa Pa Stone Church stands on the main square of Sa Pa town, a grey stone Roman Gothic church from the French colonial period, and it is free to see from the outside. 4.4★ (9,104 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Sapa
 category: attraction
@@ -58,7 +58,7 @@ place:
 tags:
   - sapa
   - Sapa Stone Church
-quickAnswer: Sa Pa Stone Church stands on the main square of Sa Pa town, a grey stone Roman Gothic church the French built in 1895, and it is free to see from the outside. The grounds are open 6am–9pm; go between 7am and 8am on a weekday for the quietest visit, and avoid weekends from 4pm to 9pm, when the square fills up.
+quickAnswer: Sa Pa Stone Church stands on the main square of Sa Pa town, a grey stone Roman Gothic church from the French colonial period, and it is free to see from the outside. The grounds are open 6am–9pm; go between 7am and 8am on a weekday for the quietest visit, and avoid weekends from 4pm to 9pm, when the square fills up.
 faq:
   - q: When is the quietest time to visit Sa Pa Stone Church?
     a: Weekdays between 7am and 8am are the quietest. Avoid weekends from 4pm to 9pm, which are the busiest hours on the square.
@@ -72,12 +72,12 @@ faq:
     a: Take a sleeper bus or limousine van to Sa Pa, roughly five to six hours, or the overnight train to Lào Cai and a shuttle up the mountain road. The church is on the central square, within walking distance of most hotels in town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2026-12-31'
 ---
 
 ## Grey stone at the top of town
 
-The church is the fixed point Sa Pa organises itself around. Its walls are rough-cut grey stone and its belltower rises above the lower roofs of the square. The pointed arches and narrow windows are the Roman Gothic style the French brought here in 1895.
+The church is the fixed point Sa Pa organises itself around. Its walls are rough-cut grey stone and its belltower rises above the lower roofs of the square. The pointed arches and narrow windows are the Roman Gothic style the French brought here. Many guides give 1895 as the year, but the provincial newspaper Bao Lao Cai dates the building work from 1925 to 1935.
 
 The building sits on P. Hàm Rồng, facing the open square at the centre of town. Sa Pa Lake is a short walk downhill. The entrance road to Hàm Rồng Mountain starts close by, so it is easy to fit the church into a morning on foot.
 

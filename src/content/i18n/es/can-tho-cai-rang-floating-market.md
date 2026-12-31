@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: can-tho-cai-rang-floating-market
-srcHash: 'b5b75e0d6b24'
+srcHash: '97599ed61e9e'
 title: 'Mercado flotante de Cai Rang: Guía de viaje de Can Tho (4.1★)'
-description: 'El mercado flotante de Cai Rang funciona las 24 horas en el río Can Tho, pero la actividad real —cientos de botes cargados de piñas, pitahayas y humeantes tazones de sopa de fideos— ocurre entre las 5 y las 8 de la mañana aproximadamente. 4.1★ (8,202 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El mercado flotante de Cai Rang funciona las 24 horas en el río Can Tho, pero la actividad real —cientos de botes cargados de piñas, pitahayas y humeantes tazones de sopa de fideos— ocurre entre las 5 y las 8 de la mañana aproximadamente. Contrata un bote desde el muelle Ninh Kieu (Ninh Kieu Wharf) la noche anterior o temprano esa misma mañana, calcula una o dos horas en el agua y ve en día de semana si puedes; los fines de semana el lugar está concurrido de 7am a 10pm, mientras que las tardes de días de semana (1pm–3pm) son las más tranquilas.
+description: 'El mercado flotante de Cai Rang opera en el río Can Tho todos los días desde cerca de las 4 hasta las 9 de la mañana, y la actividad real —cientos de botes cargados de piñas, pitahayas y humeantes tazones de sopa de fideos— ocurre entre las 5 y las 8 de la mañana aproximadamente. 4.1★ (8,202 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El mercado flotante de Cai Rang opera en el río Can Tho todos los días desde cerca de las 4 hasta las 9 de la mañana, y la actividad real —cientos de botes cargados de piñas, pitahayas y humeantes tazones de sopa de fideos— ocurre entre las 5 y las 8 de la mañana aproximadamente. Contrata un bote desde el muelle Ninh Kieu (Ninh Kieu Wharf) la noche anterior o temprano esa misma mañana, calcula una o dos horas en el agua y ve en día de semana si puedes.
 faq:
   - q: ¿A qué hora debería llegar al mercado flotante de Cai Rang?
     a: Procura estar en el agua entre las 5am y las 6am. El comercio mayorista y la concentración más densa de botes alcanzan su punto máximo entre aproximadamente las 5am y las 8am, después de lo cual muchos botes comerciantes se van a entregar mercancías.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: La mayoría de los recorridos en bote duran entre 1.5 y 3 horas de ida y vuelta, dependiendo de si vas directamente desde Ninh Kieu o comienzas más cerca, desde el muelle turístico de Cai Rang.
   - q: ¿Cuándo está el mercado más tranquilo?
-    a: Las tardes de días de semana entre la 1pm y las 3pm tienen la menor cantidad de botes. Los fines de semana el lugar sigue concurrido de 7am a 10pm, así que evita esas horas si quieres más espacio en el agua.
+    a: Las mañanas de días de semana son más tranquilas que las de los fines de semana. No lo dejes para más tarde, porque el mercado se va apagando hacia las 9am.
   - q: ¿Puedo pagar con tarjeta en los botes?
     a: 'No: lleva efectivo en billetes pequeños de đồng vietnamita. Los vendedores que ofrecen fruta, café y sopa de fideos desde sus botes solo aceptan efectivo y no pueden dar cambio de billetes grandes.'
 ---
@@ -43,9 +43,9 @@ Pequeñas canoas que venden café y bocadillos se abren paso entre los botes de 
 
 ## Cuándo ir
 
-El mercado funciona las 24 horas, pero el comercio mayorista —y el espectáculo visual de cientos de botes apiñados— alcanza su punto máximo entre aproximadamente las 5am y las 8am. Después de eso, muchos botes comerciantes se dispersan para entregar sus productos tierra adentro.
+El mercado funciona aproximadamente de 4am a 9am, y el comercio mayorista, con cientos de botes apiñados, alcanza su punto máximo entre aproximadamente las 5am y las 8am. Después de eso, muchos botes comerciantes se dispersan para entregar sus productos tierra adentro.
 
-Los fines de semana el lugar sigue concurrido de 7am a 10pm, así que los botes turísticos y los buscadores de fotos también llegan en masa más tarde en el día. Si quieres el agua más calmada y silenciosa, apunta a una tarde de día de semana entre la 1pm y las 3pm, aunque para entonces quedan muchos menos botes comerciantes, así que es un intercambio entre menos multitud y menos comercio.
+Los fines de semana son los que atraen más botes turísticos. Si quieres el agua más calmada, ven un día de semana y llega temprano, porque el comercio termina hacia las 9am.
 
 ## Cómo visitarlo como un local
 
@@ -57,6 +57,6 @@ Cai Rang está firmemente instalado en el circuito turístico ahora, no es un de
 - **Compra algo.** Una bolsa de fruta o un tazón de sopa de fideos desde los botes es lo que realmente sostiene al mercado, y es la forma más directa de interactuar con los vendedores.
 - **Evita los grupos con guías de megáfono si puedes.** Los botes independientes o en grupos pequeños te permiten ir más despacio, acercarte junto a un vendedor y realmente observar cómo ocurre una transacción, en lugar de pasar de largo con el motor.
 
-El error más común de los visitantes es llegar demasiado tarde: a las 9am o 10am, especialmente fuera de los fines de semana, gran parte de la actividad mayorista ya ha terminado, dejando un mercado más tranquilo y disperso que la versión de postal que todos esperan.
+El error más común de los visitantes es llegar demasiado tarde. A las 9am la actividad mayorista ya ha decaído y queda muy poco de la imagen de postal que todos esperan.
 
 Combina el viaje con una parada en un huerto de frutas cercano o en el más pequeño mercado flotante de Phong Dien, a menudo incluido en el mismo recorrido matutino en bote, para completar medio día en las vías fluviales del Mekong.

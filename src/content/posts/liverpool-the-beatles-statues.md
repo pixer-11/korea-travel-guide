@@ -1,6 +1,6 @@
 ---
 title: 'The Beatles Statues: Liverpool Travel Guide (4.7★)'
-description: 'The Beatles Statues stand at Pier Head on the Liverpool waterfront: four larger-than-life bronzes by Andy Edwards, unveiled in 2015, with the Royal Liver Building behind them. 4.7★ (8,052 reviews). What visitors say, hours, and tips.'
+description: 'The Beatles Statues stand at Pier Head on the Liverpool waterfront: four larger-than-life bronzes by Andy Edwards, unveiled in 2015, with the Cunard Building behind them. 4.7★ (8,052 reviews). What visitors say, hours, and tips.'
 country: United Kingdom
 region: Liverpool
 category: hidden-gem
@@ -73,41 +73,21 @@ place:
 tags:
   - liverpool
   - hidden gem
-quickAnswer: >-
-  The Beatles Statues stand at Pier Head on the Liverpool waterfront: four
-  larger-than-life bronzes by Andy Edwards, unveiled in 2015, with the Royal
-  Liver Building behind them. They're open-air and you can visit any time.
-  Weekdays are quietest from 7am to 8am and 9pm to 11pm; try to avoid weekends
-  from 10am to 7pm, when the photo queue is at its longest.
+quickAnswer: 'The Beatles Statues stand at Pier Head on the Liverpool waterfront: four larger-than-life bronzes by Andy Edwards, unveiled in 2015, with the Cunard Building behind them. They''re open-air and you can visit any time. Weekdays are quietest from 7am to 8am and 9pm to 11pm; try to avoid weekends from 10am to 7pm, when the photo queue is at its longest.'
 faq:
   - q: Where exactly are The Beatles Statues in Liverpool?
-    a: >-
-      They stand at Pier Head (Liverpool L3 1BY) on the waterfront promenade by
-      the River Mersey, in front of the Royal Liver Building and close to the
-      Mersey Ferries terminal and the Museum of Liverpool.
+    a: They stand at Pier Head (Liverpool L3 1BY) on the waterfront promenade by the River Mersey, in front of the Cunard Building and close to the Mersey Ferries terminal and the Museum of Liverpool.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays, the quiet windows are 7am to 8am and 9pm to 11pm. On weekends, avoid 10am to
-      7pm, the busiest stretch. Going before 10am or after 7pm usually gets you
-      a shorter photo queue.
+    a: On weekdays, the quiet windows are 7am to 8am and 9pm to 11pm. On weekends, avoid 10am to 7pm, the busiest stretch. Going before 10am or after 7pm usually gets you a shorter photo queue.
   - q: How do I get there by public transport?
-    a: >-
-      The nearest station is James Street on the Merseyrail network, a short
-      walk down to the river. From Liverpool Lime Street you can walk it in
-      roughly 20 to 25 minutes, or change onto Merseyrail to James Street.
+    a: The nearest station is James Street on the Merseyrail network, a short walk down to the river. From Liverpool Lime Street you can walk it in roughly 20 to 25 minutes, or change onto Merseyrail to James Street.
   - q: How long should I spend at the statues?
-    a: >-
-      Allow about 15 to 20 minutes to walk round the figures, find details like
-      the acorns in John's hand and take photos. Plan for longer on a weekend,
-      when you may have to wait your turn.
+    a: Allow about 15 to 20 minutes to walk round the figures, find details like the acorns in John's hand and take photos. Plan for longer on a weekend, when you may have to wait your turn.
   - q: What else is nearby for Beatles fans?
-    a: >-
-      The Beatles Story at Royal Albert Dock is a few minutes' walk south, the
-      Museum of Liverpool is next to Pier Head, and Mathew Street with the
-      Cavern Club is about 10 to 15 minutes inland on foot.
+    a: The Beatles Story at Royal Albert Dock is a few minutes' walk south, the Museum of Liverpool is next to Pier Head, and Mathew Street with the Cavern Club is about 10 to 15 minutes inland on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-31'
 ---
 
 ## Four men mid-stride on the waterfront

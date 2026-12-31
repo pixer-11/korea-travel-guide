@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: philadelphia-independence-hall
-srcHash: '503dbc5fd52e'
+srcHash: '456993ec1193'
 title: 'Independence Hall: Guía de viaje de Filadelfia (4,7★)'
 description: 'Independence Hall, en el casco antiguo de Filadelfia (Old City), se encuentra en 520 Chestnut St, abre todos los días de 9 a 17 h y es la parada más visitada del recorrido del Independence National Historical Park. 4,7★ (8.325 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Independence Hall, en el casco antiguo de Filadelfia (Old City), se encuentra en 520 Chestnut St, abre todos los días de 9 a 17 h y es la parada más visitada del recorrido del Independence National Historical Park. La entrada es gratuita, pero requiere una entrada con horario asignado, así que el momento más tranquilo para ir es entre semana por la mañana o los fines de semana antes de las 11 h; conviene evitar el tramo de 11 a 16 h los fines de semana, cuando toda la plaza se satura. Una vez dentro, calcule entre 45 minutos y una hora para la visita guiada por un guardaparque a través de la Sala de la Asamblea (Assembly Room).
+quickAnswer: Independence Hall, en el casco antiguo de Filadelfia (Old City), se encuentra en 520 Chestnut St, abre todos los días de 9 a 17 h y es la parada más visitada del recorrido del Independence National Historical Park. La entrada es gratuita, pero de marzo a diciembre la mayoría de las visitas requieren una entrada con horario asignado. El momento más tranquilo para ir es entre semana por la mañana o los fines de semana antes de las 11 h; conviene evitar el tramo de 11 a 16 h los fines de semana, cuando toda la plaza se satura. La visita estándar guiada por un guardaparque a través de la Sala de la Asamblea (Assembly Room) dura unos 20 minutos.
 faq:
   - q: ¿Hace falta entrada para visitar Independence Hall?
-    a: Sí, de marzo a diciembre se necesita una entrada gratuita con horario asignado, que puede conseguirse el mismo día en el Independence Visitor Center o reservarse con antelación por internet pagando una pequeña tarifa. En enero y febrero a veces se suprime este requisito, así que conviene comprobar la política vigente antes del viaje.
+    a: De marzo a diciembre, sí, para las visitas de 10:40 a 16:20 h. Reserve en recreation.gov o por teléfono pagando una pequeña tarifa. Las entradas para el día siguiente salen en internet a las 17 h. En enero y febrero a veces se suprime este requisito, así que conviene comprobar la política vigente antes del viaje.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana el ambiente se mantiene tranquilo durante todo el día. Los fines de semana, conviene llegar antes de las 11 h, ya que de 11 a 16 h los sábados y domingos la plaza y las colas se llenan de gente.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: La visita guiada por el interior del edificio, incluido el control de seguridad, dura entre 45 minutos y una hora aproximadamente. Si además se quiere ver la Liberty Bell y el Congress Hall, cercanos, conviene añadir una o dos horas más.
+    a: La visita estándar guiada por un guardaparque dura unos 20 minutos, más el tiempo del control de seguridad. Si además se quiere ver la Liberty Bell y el Congress Hall, cercanos, conviene añadir una o dos horas más.
   - q: ¿Cómo se llega en transporte público?
     a: La estación 5th Street/Independence Hall de la línea Market-Frankford de SEPTA, señalizada con la letra L, queda a unos cinco minutos a pie de la entrada en 520 Chestnut St.
   - q: ¿Qué más hay cerca para combinar con esta visita?
@@ -28,11 +28,11 @@ Aquel verano se mantenían las ventanas cerradas para que nadie desde fuera pudi
 
 ## Cómo conseguir la entrada antes de llegar a la puerta
 
-La entrada es gratuita, pero no se puede simplemente entrar sin más. De marzo a diciembre se exige una entrada con horario asignado, que se puede obtener el mismo día en el Independence Visitor Center, situado enfrente, o reservar con antelación por internet abonando una pequeña tarifa de gestión.
+La entrada es gratuita, pero no se puede simplemente entrar sin más. De marzo a diciembre se exige una entrada con horario asignado para las visitas de 10:40 a 16:20 h. Se reserva en recreation.gov o por teléfono abonando una pequeña tarifa.
 
-- Las entradas del mismo día en el Visitor Center suelen agotarse a media mañana en temporada alta.
-- Reservar con antelación a través de Recreation.gov elimina ese riesgo, a cambio de una pequeña tarifa.
-- En enero y febrero a veces se elimina por completo el requisito de entrada; conviene confirmar la política vigente antes de ir.
+- Las entradas se pueden reservar con hasta 30 días de antelación.
+- A las 17 h salen en internet más entradas para el día siguiente, algo útil si no lo ha planificado con antelación.
+- Del 26 de diciembre de 2026 al 28 de febrero de 2027 no se necesita entrada: el edificio abre de 9 a 17 h para visitas por cuenta propia, sin visitas guiadas por guardaparques.
 - Hay que llevar un documento de identidad con foto y prever un control de seguridad similar al de un aeropuerto en la entrada.
 
 ## Cuándo se vacía realmente la plaza
@@ -43,7 +43,7 @@ Si solo se dispone de una franja horaria un sábado, lo mejor es reservar el tur
 
 ## Cómo distinguirlo de los edificios vecinos
 
-Independence Hall marca el extremo oeste del Independence National Historical Park, y resulta fácil confundirlo con los edificios de alrededor. El Liberty Bell Center está justo al otro lado de la plaza, hacia el norte, con su propia fila independiente de entrada gratuita con horario asignado. El Congress Hall y el Old City Hall flanquean Independence Hall a ambos lados, y ambos merecen una parada de cinco minutos después de la visita principal.
+Independence Hall marca el extremo oeste del Independence National Historical Park, y resulta fácil confundirlo con los edificios de alrededor. El Liberty Bell Center está justo al otro lado de la plaza, hacia el norte. No requiere entrada: se accede por orden de llegada, después del control de seguridad. El Congress Hall y el Old City Hall flanquean Independence Hall a ambos lados, y ambos merecen una parada de cinco minutos después de la visita principal.
 
 Todo el conjunto se puede recorrer a pie desde la estación 5th Street/Independence Hall, en la línea Market-Frankford de SEPTA (la L), a unos cinco minutos caminando hacia el sur.
 
@@ -53,7 +53,7 @@ Una vez superado el control de seguridad, un guardaparque del National Park Serv
 
 Los grupos salen de forma continua a lo largo del día, sin un horario estricto publicado, así que es normal tener una pequeña espera entre el control de seguridad y el turno real de la visita.
 
-Se permite hacer fotografías sin flash, pero está prohibido tocar el mobiliario o las barandillas, y los guardaparques suelen pedir que se hable en voz baja, ya que el sonido se propaga mal en las salas de paredes enyesadas. Para quien quiera tener contexto antes de que la visita avance con rapidez, conviene dedicar quince minutos a las exposiciones del Independence Visitor Center: explican lo que se va a ver mucho mejor de lo que el guardaparque puede hacerlo durante el propio recorrido, dado el poco tiempo disponible.
+Se permite hacer fotografías, incluso con flash, pero está prohibido tocar el mobiliario o las barandillas, y los guardaparques suelen pedir que se hable en voz baja, ya que el sonido se propaga mal en las salas de paredes enyesadas. Para quien quiera tener contexto antes de que la visita avance con rapidez, conviene dedicar quince minutos a las exposiciones del Independence Visitor Center: explican lo que se va a ver mucho mejor de lo que el guardaparque puede hacerlo durante el propio recorrido, dado el poco tiempo disponible.
 
 ## Cómo aprovechar el resto de la visita
 

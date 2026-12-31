@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-balthazar
-srcHash: 'b78ce085195f'
+srcHash: '2443001d6908'
 title: 'Balthazar: dónde comer en Nueva York'
 description: 'En el 80 de Spring St, en SoHo, Balthazar es la brasserie neoyorquina de estilo parisino por excelencia: banquetas de cuero rojo, barandillas de latón, una barra de mariscos, steak frites y un mostrador de panadería abierto todo el día.'
 quickAnswer: 'En el 80 de Spring St, en SoHo, Balthazar es la brasserie neoyorquina de estilo parisino por excelencia: banquetas de cuero rojo, barandillas de latón, una barra de mariscos, steak frites y un mostrador de panadería abierto todo el día. Abre de 8 a. m. a medianoche entre semana (desde las 9 a. m. los fines de semana) y su hora más concurrida es de 2 a 6 p. m. los fines de semana, así que conviene ir una mañana de entre semana o reservar para última hora de la noche si se busca algo de tranquilidad.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué Balthazar
 
-El aroma llega antes que la vista de la sala: mantequilla, ajo asado, el cálido y ligero olor a levadura de los hornos de la panadería, escondidos detrás del comedor. Al cruzar la puerta en Spring Street, uno se encuentra transportado a algo que parece sacado entero del Marais: espejos en las paredes con la pátina algo desgastada del tiempo, un techo de estaño repujado, una larga barra rematada en zinc y esa pared cubierta de botellas de vino apiladas hasta el techo, como la bodega de un comerciante.
+El aroma llega antes que la vista de la sala: mantequilla, ajo asado, pan recién hecho. Al cruzar la puerta en Spring Street, uno se encuentra transportado a algo que parece sacado entero del Marais: espejos en las paredes con la pátina algo desgastada del tiempo, un techo de estaño repujado, una larga barra rematada en zinc y esa pared cubierta de botellas de vino apiladas hasta el techo, como la bodega de un comerciante.
 
 Desde su apertura en 1997, Balthazar se ha convertido en el punto de referencia de lo que significa "brasserie" en Manhattan, y basta con escuchar el nivel de ruido para entender por qué: un sábado por la tarde es un muro de copas que tintinean, sillas de madera curvada que rozan el suelo y el rumor constante de una sala que nunca deja de estar llena.
 

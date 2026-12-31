@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-unconventional-diner
-srcHash: 'efd736fb8aa4'
+srcHash: '3709e19d686a'
 title: 'Unconventional Diner: dónde comer en Washington DC (4.7★)'
 description: Unconventional Diner está en la calle 9th Street NW, en Shaw, y sirve comida reconfortante de estilo elevado de 7am a 10pm todos los días. 4.7★ (9,902 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: Unconventional Diner está en la calle 9th Street NW, en Shaw, y sirve comida reconfortante de estilo elevado de 7am a 10pm todos los días. Ve por los biscuits y las palomitas con grasa de tocino en el desayuno, o por el pollo frito y la hamburguesa más tarde. Las mañanas de días de semana antes de las 9am son tu mejor oportunidad de conseguir mesa sin esperar.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Necesito reservar en Unconventional Diner?
     a: No es obligatorio, pero se recomienda mucho para el brunch de fin de semana (11am–2pm), cuando las esperas sin reserva se alargan. Para el desayuno o la cena en días de semana es más fácil entrar sin reserva.
   - q: ¿Cuál es el mejor momento para ir y evitar aglomeraciones?
-    a: Las mañanas de días de semana antes de las 9am y las cenas entre semana alrededor de las 5:30pm, justo después de que abren por la noche, suelen ser más tranquilas que el horario de brunch de fin de semana.
+    a: Las mañanas de días de semana antes de las 9am y las cenas entre semana alrededor de las 5:30pm suelen ser más tranquilas que el horario de brunch de fin de semana.
   - q: ¿Cómo llego en Metro?
     a: Toma la línea Green o Yellow hasta Mt Vernon Sq/7th St–Convention Center, a unos 5 minutos caminando. Shaw–Howard University (línea Green) queda a unos 10 minutos a pie.
   - q: ¿Qué debería pedir?
@@ -53,7 +53,7 @@ La cocina funciona en un solo tramo continuo, de 7am a 10pm, todos los días de 
 
 Las mañanas de días de semana antes de las 9am suelen ser más tranquilas, antes de que lleguen los oficinistas y los habituales del brunch. El brunch de fin de semana, especialmente entre las 11am y las 2pm, atrae a las multitudes más grandes y las esperas más largas.
 
-Si quieres tener el lugar casi para ti, una cena entre semana alrededor de las 5:30pm (justo después de que abren para el turno de la noche) es un buen momento. La noche avanzada, después de las 8:30pm, también se despeja bastante.
+Si quieres tener el lugar casi para ti, una cena entre semana alrededor de las 5:30pm (antes del ajetreo de la noche) es un buen momento. La noche avanzada, después de las 8:30pm, también se despeja bastante.
 
 ## Cómo visitarlo como un local
 

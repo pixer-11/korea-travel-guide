@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: birmingham-birmingham-museum-art-gallery
-srcHash: '44fffafb50f8'
+srcHash: 'f9983d8a91af'
 title: 'Museo y Galería de Arte de Birmingham: guía de viaje (4.5★)'
 description: En Chamberlain Square, en pleno centro de Birmingham y a unos 10 minutos a pie de la estación de Birmingham New Street, se alza el Museo y Galería de Arte de Birmingham. Con una valoración de 4.5★ (10,841 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos útiles.
-quickAnswer: El Museo y Galería de Arte de Birmingham (Birmingham Museum & Art Gallery) se encuentra en Chamberlain Square, en el centro de la ciudad, a unos 10 minutos a pie de la estación de Birmingham New Street. Su fama se debe a la pintura prerrafaelita, a la Sala Redonda (Round Room), coronada por una cúpula, y al oro anglosajón del tesoro de Staffordshire (Staffordshire Hoard). Abre de martes a domingo, de 10 a. m. a 5 p. m., y cierra los lunes. Si va en fin de semana, conviene llegar a las 10 a. m., porque entre las 11 a. m. y las 5 p. m. las salas registran la mayor afluencia.
+quickAnswer: El Museo y Galería de Arte de Birmingham (Birmingham Museum & Art Gallery) se encuentra en Chamberlain Square, en el centro de la ciudad, a unos 10 minutos a pie de la estación de Birmingham New Street. Su fama se debe a la pintura prerrafaelita, a la Sala Redonda (Round Room), coronada por una cúpula, y al oro anglosajón del tesoro de Staffordshire (Staffordshire Hoard). Abre de 10 a. m. a 5 p. m., de martes a domingo en periodo lectivo y todos los días en las vacaciones escolares. Si va en fin de semana, conviene llegar a las 10 a. m., porque entre las 11 a. m. y las 5 p. m. las salas registran la mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo y Galería de Arte de Birmingham?
     a: La previsión no marca ninguna franja tranquila, pero los fines de semana el momento de más gente va de las 11 a. m. a las 5 p. m. Si va un sábado o un domingo, llegue a las 10 a. m., en cuanto abran las puertas, y podrá ver el tesoro de Staffordshire antes de que se formen aglomeraciones.
   - q: ¿Abre el Museo y Galería de Arte de Birmingham los lunes?
-    a: No. Los lunes permanece cerrado. Abre de martes a domingo, de 10 a. m. a 5 p. m.
+    a: 'Solo en las vacaciones escolares: entonces abre todos los días, un horario que se mantiene hasta marzo de 2027. En periodo lectivo los lunes permanece cerrado y abre de martes a domingo, de 10 a. m. a 5 p. m.'
   - q: ¿Cómo se llega desde Birmingham New Street?
     a: A pie se tarda unos 10 minutos. El camino atraviesa el centro hasta Chamberlain Square, que está junto a Victoria Square y el Town Hall. Otra opción es tomar el West Midlands Metro hasta la parada de Town Hall.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -38,7 +38,7 @@ Tras un largo cierre por obras en el edificio, el museo ha reabierto por fases, 
 Se trata de uno de los lugares más visitados de la ciudad y los fines de semana se llena. Los sábados y domingos, la mayor afluencia se concentra entre las 11 a. m. y las 5 p. m., lo que en la práctica abarca toda la tarde. Las colas más largas se forman ante las vitrinas del tesoro.
 
 - **En fin de semana:** llegue a las 10 a. m., diríjase directamente al tesoro y recorra después el resto del museo.
-- **Los lunes:** el museo cierra, así que téngalo en cuenta al organizarse.
+- **Los lunes:** el museo cierra en periodo lectivo y abre en las vacaciones escolares.
 - **Duración:** con dos o tres horas da tiempo a ver el tesoro, la Sala Redonda y las principales salas de pintura.
 - **Hora de cierre:** todos los días de apertura cierra a las 5 p. m. Si empieza la visita después de las 3 p. m., tendrá que hacerla con prisas.
 

@@ -39,6 +39,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: DHA Vietnam (Đức Hương Anh Co., Ltd.)
   url: https://canthomarathon.com
+updatedDate: '2026-12-31'
 ---
 ## A December race on the river
 
@@ -72,6 +73,6 @@ Post-race food is local and cheap. Typical orders include:
 - **Bánh xèo**, crisp turmeric pancakes wrapped in herbs
 - **Cá lóc nướng trui**, straw-grilled snakehead fish, a delta speciality
 
-Many runners keep the next morning free for **Cai Rang floating market**. It sits a short boat ride downstream from Ninh Kieu wharf, where boats leave for it. Trading peaks around dawn, and wholesalers hang samples of their produce from tall poles so buyers can spot them from the water.
+Many runners keep the next morning free for **Cai Rang floating market**. It sits a short boat ride up the Can Tho River from Ninh Kieu wharf, where boats leave for it. Trading peaks around dawn, and wholesalers hang samples of their produce from tall poles so buyers can spot them from the water.
 
 Back on land, **Chùa Ông**, a Cantonese assembly-hall temple from the 1890s, stands on Hai Ba Trung street facing the wharf. **Binh Thuy Ancient House**, a French-colonial-era family home with tiled floors and carved wood interiors, is a short ride out toward the airport.

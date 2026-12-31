@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sapa-sa-pa-stone-church
-srcHash: 'd760de18b0b4'
+srcHash: '269e59e07814'
 title: 'Iglesia de Piedra de Sa Pa: guía de viaje de Sapa (4.4★)'
-description: 'En la plaza principal de Sa Pa se alza la Iglesia de Piedra, un templo de estilo gótico romano levantado por los franceses en 1895 con piedra gris, que puede contemplarse por fuera de forma gratuita. Valoración de 4.4★ (9,104 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la plaza principal de Sa Pa se alza la Iglesia de Piedra, un templo de estilo gótico romano levantado por los franceses en 1895 con piedra gris, que puede contemplarse por fuera de forma gratuita. El recinto abre de 6am a 9pm. Para encontrarla con más calma, conviene ir un día laborable entre las 7am y las 8am. Es mejor evitar los fines de semana de 4pm a 9pm, cuando la plaza se llena de gente.
+description: 'En la plaza principal de Sa Pa se alza la Iglesia de Piedra, un templo de piedra gris y estilo gótico romano de la época colonial francesa, que puede contemplarse por fuera de forma gratuita. Valoración de 4.4★ (9,104 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En la plaza principal de Sa Pa se alza la Iglesia de Piedra, un templo de piedra gris y estilo gótico romano de la época colonial francesa, que puede contemplarse por fuera de forma gratuita. El recinto abre de 6am a 9pm. Para encontrarla con más calma, conviene ir un día laborable entre las 7am y las 8am. Es mejor evitar los fines de semana de 4pm a 9pm, cuando la plaza se llena de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Iglesia de Piedra de Sa Pa?
     a: La mayor tranquilidad se encuentra entre las 7am y las 8am de los días laborables. En cambio, los fines de semana de 4pm a 9pm son las horas de mayor afluencia en la plaza, así que es mejor evitarlas.
@@ -20,7 +20,7 @@ faq:
 
 ## Piedra gris en lo alto del pueblo
 
-Toda la vida de Sa Pa gira en torno a esta iglesia. Sus muros son de piedra gris toscamente labrada, y su campanario sobresale por encima de los tejados bajos que rodean la plaza. Los arcos apuntados y las ventanas estrechas pertenecen al estilo gótico romano que los franceses introdujeron aquí en 1895.
+Toda la vida de Sa Pa gira en torno a esta iglesia. Sus muros son de piedra gris toscamente labrada, y su campanario sobresale por encima de los tejados bajos que rodean la plaza. Los arcos apuntados y las ventanas estrechas pertenecen al estilo gótico romano que los franceses introdujeron aquí. Muchas guías indican 1895 como año de construcción, pero el periódico provincial Bao Lao Cai sitúa las obras de construcción entre 1925 y 1935.
 
 El edificio está en P. Hàm Rồng, de cara a la amplia plaza que ocupa el centro del pueblo. El lago de Sa Pa queda a un corto paseo cuesta abajo. Muy cerca nace también la carretera de acceso al monte Hàm Rồng, de modo que resulta fácil incluir la iglesia en una mañana de recorrido a pie.
 

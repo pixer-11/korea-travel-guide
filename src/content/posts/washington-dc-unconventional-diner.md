@@ -44,33 +44,18 @@ quickAnswer: >-
   9am are your best shot at a table without a wait.
 faq:
   - q: Do I need a reservation at Unconventional Diner?
-    a: >-
-      Not required, but strongly recommended for weekend brunch (11am–2pm), when
-      walk-in waits get long. Weekday mornings and dinners are easier to walk
-      into.
+    a: Not required, but strongly recommended for weekend brunch (11am–2pm), when walk-in waits get long. Weekday mornings and dinners are easier to walk into.
   - q: What's the best time to visit to avoid a crowd?
-    a: >-
-      Weekday mornings before 9am and weeknight dinners around 5:30pm, right
-      after the doors open for the evening, tend to be quieter than weekend
-      brunch hours.
+    a: Weekday mornings before 9am and weeknight dinners around 5:30pm tend to be quieter than weekend brunch hours.
   - q: How do I get there by Metro?
-    a: >-
-      Take the Green or Yellow line to Mt Vernon Sq/7th St–Convention Center,
-      about a 5-minute walk. Shaw–Howard University (Green line) is roughly 10
-      minutes on foot.
+    a: Take the Green or Yellow line to Mt Vernon Sq/7th St–Convention Center, about a 5-minute walk. Shaw–Howard University (Green line) is roughly 10 minutes on foot.
   - q: What should I order?
-    a: >-
-      Start with the bacon-fat popcorn, then go for the biscuits, the fried
-      chicken biscuit sandwich, or shrimp and grits. Weekend brunch cocktails,
-      including the bloody mary, are also popular.
+    a: Start with the bacon-fat popcorn, then go for the biscuits, the fried chicken biscuit sandwich, or shrimp and grits. Weekend brunch cocktails, including the bloody mary, are also popular.
   - q: What are the opening hours?
-    a: >-
-      It's open every day from 7am to 10pm, with no midday closure, so
-      breakfast, lunch, and dinner all run out of the same continuous service
-      window.
+    a: It's open every day from 7am to 10pm, with no midday closure, so breakfast, lunch, and dinner all run out of the same continuous service window.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-31'
 ---
 
 ## Why this place stands out
@@ -108,7 +93,7 @@ The kitchen runs one continuous stretch, 7am to 10pm, every day of the week, no 
 
 Weekday mornings before 9am tend to be calmer, before the office crowd and brunch regulars arrive. Weekend brunch, especially between 11am and 2pm, draws the thickest crowds and the longest waits.
 
-If you want the room to yourself, a weekday dinner around 5:30pm, right after opening for the evening rush, is a solid window. Late evening, after 8:30pm, also thins out considerably.
+If you want the room to yourself, a weekday dinner around 5:30pm, before the evening rush, is a solid window. Late evening, after 8:30pm, also thins out considerably.
 
 ## How to visit like a local
 

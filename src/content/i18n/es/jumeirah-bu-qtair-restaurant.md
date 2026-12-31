@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jumeirah-bu-qtair-restaurant
-srcHash: '50588b2d2c2f'
+srcHash: 'e2914e002f1d'
 title: 'Restaurante Bu Qtair: dónde comer en Jumeirah (4,2★)'
 description: 'Bu Qtair es un puesto sencillo junto al puerto pesquero de Umm Suqeim donde uno mismo elige el pescado; es famoso por sus mariscos fritos y al curry, servidos en mesas de plástico junto al agua. 4,2★ (11.602 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Bu Qtair es un puesto sencillo junto al puerto pesquero de Umm Suqeim donde uno mismo elige el pescado; es famoso por sus mariscos fritos y al curry, servidos en mesas de plástico junto al agua. Recibe muchas visitas, así que conviene ir en el tramo más tranquilo, entre las 22:00 y las 23:00 los días laborables, o entre las 12:00 y las 13:00 los fines de semana. Evite los sábados y domingos por la tarde, cuando hay más ajetreo a partir de la 13:00. La cuenta suele ser de gama media, se acepta tanto efectivo como tarjeta, y en horas punta la espera puede ser de 20 a 40 minutos.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Los viernes son diferentes al resto de la semana?
     a: 'Sí: los viernes Bu Qtair abre más tarde, a la 13:00 en lugar de las 11:30, y cierra a la hora habitual, las 23:30.'
   - q: ¿Qué se recomienda pedir?
-    a: Pruebe el pámpano o la caballa (kingfish) fritos, los langostinos jumbo al curry y el naan de ajo para mojar en la salsa de tamarindo y chile.
+    a: Pruebe el pámpano o la caballa (kingfish) fritos, los langostinos jumbo al curry y la paratha para mojar en la salsa de tamarindo y chile.
 ---
 
 ## Por qué Bu Qtair merece una visita
@@ -31,7 +31,7 @@ La cocina destaca en tres cosas: freír en abundante aceite, dorar a la plancha 
 - Caballa o pámpano, fritos enteros y con la piel crujiente
 - Langostinos jumbo, fritos o al curry
 - Calamares con un rebozado ligero
-- Naan de ajo o arroz blanco para acompañar el curry
+- Paratha o arroz blanco para acompañar el curry
 - Una guarnición de chutney de tamarindo, tan sabrosa que todos terminan pidiendo más
 
 Las porciones se venden por peso, de modo que la cuenta depende del apetito de cada uno: hay que contar con un gasto de gama media por persona, no precisamente económico.
@@ -44,9 +44,9 @@ Si se va en coche particular, el estacionamiento es informal: un terreno de grav
 
 ## El ambiente una vez sentado
 
-Las mesas de plástico se extienden por una terraza cubierta, algunas justo al borde, con vistas al puerto deportivo y al Golfo al fondo. Los barcos pesqueros se mecen a pocos metros, las gaviotas sobrevuelan en busca de sobras, y el ruido de bandejas y woks chisporroteando no cesa en ningún momento.
+Hay mesas en el interior y más en una terraza cubierta con sillas de plástico, algunas justo al borde, con vistas al puerto deportivo y al Golfo al fondo. Los barcos pesqueros se mecen a pocos metros, las gaviotas sobrevuelan en busca de sobras, y el ruido de bandejas y woks chisporroteando no cesa en ningún momento.
 
-Es un lugar ruidoso, algo caótico y sin ninguna pretensión: se come con las manos, sobre bandejas metálicas forradas con papel. No hay que esperar aire acondicionado ni un ambiente refinado; el atractivo está en la frescura del pescado y en las vistas, no en la decoración.
+Es un lugar ruidoso, algo caótico y sin ninguna pretensión: se come con las manos, sobre bandejas metálicas forradas con papel. No hay que esperar un ambiente refinado; el atractivo está en la frescura del pescado y en las vistas, no en la decoración.
 
 ## Cuándo ir
 
@@ -65,6 +65,6 @@ Este es un lugar genuinamente popular tanto entre turistas como entre residentes
 - Señalar uno mismo el pescado en el mostrador en lugar de esperar una carta; esto agiliza el proceso y permite comprobar la frescura
 - Pagar con tarjeta o efectivo, ya que se aceptan ambos, aunque conviene llevar algo de efectivo como respaldo
 - Vestir ropa que no importe que huela después a pescado frito, ya que la ventilación es mínima
-- Llevar unos dirhams adicionales para el naan y el chutney, que no siempre se incluyen en el precio inicial
+- Llevar unos dirhams adicionales para el pan y el chutney, que no siempre se incluyen en el precio inicial
 
 El error más común entre los turistas es llegar hambrientos un domingo a las 14:00 esperando comer algo rápido. Si se planifica la espera, o mejor aún, se elige uno de los horarios más tranquilos mencionados arriba, la comida se convierte en una experiencia mucho más relajada.

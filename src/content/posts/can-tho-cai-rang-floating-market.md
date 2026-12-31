@@ -1,6 +1,6 @@
 ---
 title: 'Cai Rang Floating Market: Can Tho Travel Guide (4.1★)'
-description: Cai Rang Floating Market runs 24/7 on the Can Tho River, but the real action (hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of noodle soup) happens between roughly 5am and 8am. 4.1★ (8,202 reviews). What visitors say, hours, and tips.
+description: Cai Rang Floating Market trades on the Can Tho River every day from about 4am to 9am, and the real action (hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of noodle soup) happens between roughly 5am and 8am. 4.1★ (8,202 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
 category: attraction
@@ -22,48 +22,32 @@ gallery:
 place:
   id: ChIJjS00tq-JoDERmDjx9Wm1ss0
   name: Cai Rang Floating Market
-  address: 'Cai Rang, Can Tho, Vietnam'
+  address: Cai Rang, Can Tho, Vietnam
   rating: 4.1
   userRatingsTotal: 8202
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14822108790332143768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14822108790332143768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 10.005080699999999
   lng: 105.746077
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
   busyness:
     updated: 2026-08-11T00:00:00.000Z
-    weekdayQuiet:
-      - 13
-      - 14
-    weekdayBusy:
-      - 7
-      - 8
-      - 18
-      - 19
-      - 20
-      - 21
-    weekendBusy:
-      - 7
-      - 8
-      - 9
-      - 18
-      - 19
-      - 20
-      - 21
+    weekdayBusy: [7, 8]
+    weekendBusy: [7, 8]
     venueId: ven_307373316d5739786a446d5245446f4a2d71743030536a4a496843
   phone: +84 774 839 165
+  openingHours:
+    - 'Monday: 4:00 – 9:00 AM'
+    - 'Tuesday: 4:00 – 9:00 AM'
+    - 'Wednesday: 4:00 – 9:00 AM'
+    - 'Thursday: 4:00 – 9:00 AM'
+    - 'Friday: 4:00 – 9:00 AM'
+    - 'Saturday: 4:00 – 9:00 AM'
+    - 'Sunday: 4:00 – 9:00 AM'
+  hoursSource: https://vietnamnews.vn/life-style/1550394/can-tho-to-host-cai-rang-floating-market-festival.html
 tags:
   - can tho
   - top attraction
-quickAnswer: Cai Rang Floating Market runs 24/7 on the Can Tho River, but the real action (hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of noodle soup) happens between roughly 5am and 8am. Hire a boat from Ninh Kieu Wharf the night before or early that morning, budget an hour or two on the water, and go on a weekday if you can; weekends stay busy from 7am to 10pm, while weekday afternoons (1pm–3pm) are the calmest.
+quickAnswer: Cai Rang Floating Market trades on the Can Tho River every day from about 4am to 9am, and the real action (hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of noodle soup) happens between roughly 5am and 8am. Hire a boat from Ninh Kieu Wharf the night before or early that morning, budget an hour or two on the water, and go on a weekday if you can.
 faq:
   - q: What time should I arrive at Cai Rang Floating Market?
     a: Aim to be on the water by 5am–6am. The wholesale trading and the densest cluster of boats peak between roughly 5am and 8am, after which many trading boats head off to deliver goods.
@@ -72,12 +56,12 @@ faq:
   - q: How much time should I budget for the visit?
     a: Most boat trips run 1.5 to 3 hours round-trip depending on whether you go straight from Ninh Kieu or start closer at Cai Rang Tourist Wharf.
   - q: When is the market quietest?
-    a: Weekday afternoons between 1pm and 3pm see the fewest boats. Weekends stay busy from 7am to 10pm, so avoid those hours if you want more space on the water.
+    a: Weekday mornings are calmer than weekends. Don't leave it for later in the day, because the market winds down by about 9am.
   - q: Can I pay by card on the boats?
     a: No, bring cash in small Vietnamese đồng notes. Vendors selling fruit, coffee, and noodle soup from their boats deal in cash only and can't break large bills.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Cai Rang exists
@@ -105,9 +89,9 @@ Little canoes selling coffee and snacks thread between the bigger cargo boats, a
 
 ## When to go
 
-The market runs 24 hours, but the wholesale trading, and the visual spectacle of hundreds of boats packed together, peaks between about 5am and 8am. After that, many trading boats disperse to deliver their goods inland.
+The market runs from about 4am to 9am, and the wholesale trading, with hundreds of boats packed together, peaks between about 5am and 8am. After that, many trading boats disperse to deliver their goods inland.
 
-Weekends stay crowded from 7am to 10pm, so tour boats and photo-seekers pile in later in the day too. If you want the water calmer and quieter, aim for a weekday afternoon between 1pm and 3pm, though by then, far fewer trading boats remain, so it's a trade-off between crowds and commerce.
+Weekends draw the most tour boats. If you want the water calmer, come on a weekday, and come early, because the trading is over by about 9am.
 
 ## How to visit like a local
 
@@ -119,7 +103,7 @@ Cai Rang is firmly on the tourist circuit now, not a hidden find, so the trick i
 - **Buy something.** A bag of fruit or a bowl of noodle soup off the boats is how the market actually sustains itself, and it's the most direct way to interact with vendors.
 - **Skip the megaphone tour groups if you can.** Independent or small-group boats let you slow down, drift alongside a vendor, and actually watch a transaction happen rather than motoring past it.
 
-The most common visitor mistake is arriving too late, by 9am or 10am, especially outside weekends, much of the wholesale action has already wound down, leaving a quieter, more scattered market than the postcard version everyone expects.
+The most common visitor mistake is arriving too late. By 9am the wholesale action has wound down, and little is left of the postcard version everyone expects.
 
 Pair the trip with a stop at a nearby fruit orchard or the smaller Phong Dien floating market, often combined into the same morning boat tour, to round out a half-day on the Mekong's waterways.
 

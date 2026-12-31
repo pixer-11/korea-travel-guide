@@ -73,16 +73,16 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 7am and 9am, or weekends between 7am and 8am. After that, especially on weekends, it stays busy right through to the 5pm closing.
   - q: How do I get there without a car?
-    a: There's no public bus or train on Phu Quoc, so most visitors arrive by taxi, Grab, or rented scooter from Duong Dong town, about 20-30 minutes away.
+    a: Phu Quoc has no train and only a few bus routes, so most visitors arrive by taxi, Grab, or rented scooter from Duong Dong town, about 20-30 minutes away.
   - q: Is it appropriate for kids?
     a: The mannequin displays depict graphic torture scenes, so it's worth considering your children's age and sensitivity before bringing them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-01'
+updatedDate: '2026-12-31'
 ---
 You smell the heat before you see anything, dust and hot tin roofing rising off a compound ringed with rusted barbed wire. This is Coco Prison, formally the Phu Quoc Prison History Museum, and it doesn't ease you in. Within the first few paces you're already looking at reconstructed cages.
 
-The site began under French colonial rule and later became the largest POW camp of the Vietnam War, holding tens of thousands of prisoners at its peak. Walking between the low concrete barracks, you pass life-sized mannequins recreating specific torture methods used here: tiger cages, barbed-wire confinement boxes, men strung up mid-punishment.
+The site began under French colonial rule and later became the largest POW camp of the Vietnam War, holding tens of thousands of prisoners at its peak. Walking between the low corrugated-iron barracks, you pass life-sized mannequins recreating specific torture methods used here: tiger cages, barbed-wire confinement boxes, men strung up mid-punishment.
 
 It's graphic by design. The museum doesn't soften the history, and that's the point. This is a memorial as much as an exhibit space, built to document suffering rather than sanitize it.
 
@@ -90,7 +90,7 @@ It's graphic by design. The museum doesn't soften the history, and that's the po
 
 The museum sits on Đ. Nguyễn Văn Cừ on Phu Quoc island, a straightforward taxi or Grab ride from Duong Dong town. Most visitors combine it with a loop down the island's southern coast, since it's roughly 20-30 minutes from the main tourist strips depending on where you're staying.
 
-There's no train or bus network to speak of on Phu Quoc, so a rented scooter, taxi, or hotel-arranged driver is the practical way in. Parking is available right at the site.
+Phu Quoc has no train and only a few bus routes, so a rented scooter, taxi, or hotel-arranged driver is the practical way in. Parking is available right at the site.
 
 ## What you'll see inside
 
@@ -101,7 +101,7 @@ Plan for about an hour, maybe more if you read every panel. Key things to look o
 - Reconstructed tiger cages and barbed-wire boxes used for solitary confinement
 - Mannequin displays showing specific interrogation and punishment methods
 - A memorial area honoring prisoners who died in custody
-- Original guard towers and perimeter fencing left largely intact
+- Rebuilt guard towers, barbed-wire fences and tiger cages
 
 There's minimal shade, so the tin-roofed sections offer welcome relief from the tropical sun.
 

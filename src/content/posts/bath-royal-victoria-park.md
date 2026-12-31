@@ -1,6 +1,6 @@
 ---
 title: 'Royal Victoria Park: Bath Travel Guide (4.6★)'
-description: Royal Victoria Park in Bath is a large Victorian park on Marlborough Lane, just below the Royal Crescent, with open lawns, a botanical garden, a skate park, playgrounds, a boating pond and tennis courts. 4.6★ (8,534 reviews). What visitors say, hours, and tips.
+description: Royal Victoria Park in Bath is a large Victorian park on Marlborough Lane, just below the Royal Crescent, with open lawns, a botanical garden, a skate park, playgrounds and tennis courts. 4.6★ (8,534 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Bath
 category: attraction
@@ -70,7 +70,7 @@ place:
 tags:
   - bath
   - park
-quickAnswer: Royal Victoria Park in Bath is a large Victorian park on Marlborough Lane, just below the Royal Crescent, with open lawns, a botanical garden, a skate park, playgrounds, a boating pond and tennis courts. The park is open day and night. Weekends are busiest from 10am to 7pm, so for a quiet walk go between 7am and 8am on a Saturday or Sunday.
+quickAnswer: Royal Victoria Park in Bath is a large Victorian park on Marlborough Lane, just below the Royal Crescent, with open lawns, a botanical garden, a skate park, playgrounds and tennis courts. The park is open day and night. Weekends are busiest from 10am to 7pm, so for a quiet walk go between 7am and 8am on a Saturday or Sunday.
 faq:
   - q: When is the quietest time to visit Royal Victoria Park?
     a: On weekends it's usually quietest from 7am to 8am. On weekdays, come before noon to avoid the 12pm to 5pm rush. Avoid 10am to 7pm on weekends, which is the busiest stretch.
@@ -79,12 +79,12 @@ faq:
   - q: Is there parking at Royal Victoria Park?
     a: Yes, there are pay-and-display bays on the park's internal roads, with tariffs on the machines. Central Bath is congested, so park-and-ride is often easier.
   - q: How long should I spend there?
-    a: About an hour for a walk below the Royal Crescent and a look at the obelisk. Half a day if you add the Botanical Gardens, the playground or a boat on the pond.
+    a: About an hour for a walk below the Royal Crescent and a look at the obelisk. Half a day if you add the Botanical Gardens or the playground.
   - q: What's nearby?
     a: The Royal Crescent overlooks the park, and the Circus is a few minutes' walk further on. The Botanical Gardens are inside the park, in its north-west corner.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 ## Below the Crescent's curve
 
@@ -97,7 +97,7 @@ The park opened in 1830. Princess Victoria, then 11, opened it herself, and it w
 The park covers enough ground for several separate visits in one day. You'll find:
 
 - **Botanical Gardens** in the north-west corner, with rock gardens, a pond and labelled specimen trees. It has its own gate and the hours change with the season.
-- **Boating pond** for small hired boats in the warmer months.
+- **The ponds** are dry. The council has taken out the broken liner and doesn't expect the repair to be finished until 2028 at the earliest.
 - **Skate park** and a big **adventure playground** next to it.
 - **Tennis courts** and golf courses for casual rounds.
 - **Great Dell**, a wooded hollow with tall conifers, quieter than the open lawns.
@@ -112,7 +112,7 @@ The Circus and the Royal Crescent are both a few minutes away on foot, and many 
 
 ## Getting the lawn without the crowd
 
-The park is open 24 hours a day, seven days a week. Facilities inside it, like the Botanical Gardens, the boating pond and the courts, keep their own seasonal hours, so check the council's site for this month's times.
+The park is open 24 hours a day, seven days a week. Facilities inside it, like the Botanical Gardens and the courts, keep their own seasonal hours, so check the council's site for this month's times.
 
 Weekends get busy. Expect the lawns to be at their fullest through the middle of the day on a Saturday or Sunday, when the lawns below the Crescent fill with picnic blankets and the playground queues build. The quietest weekend window is 7am–8am, when you'll mostly share the paths with dog walkers and runners. On weekdays the lawns are usually busiest from 12pm to 5pm, so plan your walk for the morning.
 

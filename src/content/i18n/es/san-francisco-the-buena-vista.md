@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: san-francisco-the-buena-vista
-srcHash: 'e9c358fba65b'
+srcHash: '3e2bc866ec5e'
 title: 'The Buena Vista: Guía de viaje de San Francisco'
-description: The Buena Vista es el bar de la esquina de Hyde y North Point, en la zona de Fisherman's Wharf de San Francisco, que afirma haber introducido el Irish coffee en Estados Unidos en 1952.
-quickAnswer: The Buena Vista es el bar de la esquina de Hyde y North Point, en la zona de Fisherman's Wharf de San Francisco, que afirma haber introducido el Irish coffee en Estados Unidos en 1952. Ve justo a la hora de apertura —9am entre semana, 8am los fines de semana— para conseguir sitio antes de que lleguen las multitudes del cable car; el tramo más concurrido los fines de semana es de 11am a 8pm. Pide el Irish coffee, toma el cable car de Hyde Street hasta la puerta, y ten en cuenta que se acepta efectivo y tarjeta, no hay reservas y el sistema es por orden de llegada en el mostrador.
+description: The Buena Vista es el bar de la esquina de Hyde y Beach, en la zona de Fisherman's Wharf de San Francisco, que afirma haber introducido el Irish coffee en Estados Unidos en 1952.
+quickAnswer: The Buena Vista es el bar de la esquina de Hyde y Beach, en la zona de Fisherman's Wharf de San Francisco, que afirma haber introducido el Irish coffee en Estados Unidos en 1952. Ve justo a la hora de apertura —9am entre semana, 8am los fines de semana— para conseguir sitio antes de que lleguen las multitudes del cable car; el tramo más concurrido los fines de semana es de 11am a 8pm. Pide el Irish coffee, toma el cable car de Hyde Street hasta la puerta, y ten en cuenta que se acepta efectivo y tarjeta, no hay reservas y el sistema es por orden de llegada en el mostrador.
 faq:
   - q: ¿Cómo llego a The Buena Vista?
     a: Está en 2765 Hyde St en San Francisco, justo donde termina la línea de cable car Powell-Hyde, cerca de Fisherman's Wharf; tomar el cable car desde Union Square es la forma clásica de llegar. El estacionamiento en la calle es limitado, así que conviene prever un estacionamiento de pago si vas en auto.

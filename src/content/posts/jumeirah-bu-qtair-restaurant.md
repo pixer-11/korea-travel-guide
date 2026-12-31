@@ -71,10 +71,10 @@ faq:
   - q: Is Friday different from other days?
     a: Yes, Bu Qtair opens later on Friday, at 1pm instead of 11:30am, and closes at the usual 11:30pm.
   - q: What should I order?
-    a: Try the fried pomfret or kingfish, jumbo shrimp done curry-style, and garlic naan to soak up the tamarind chili sauce.
+    a: Try the fried pomfret or kingfish, jumbo shrimp done curry-style, and paratha to soak up the tamarind chili sauce.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Bu Qtair matters
@@ -90,7 +90,7 @@ The kitchen does three things well: deep-frying, pan-frying, and dunking whateve
 - Kingfish or pomfret, fried whole and crisp-skinned
 - Jumbo shrimp, either fried or curried
 - Calamari, lightly battered
-- Garlic naan or plain rice to mop up the curry
+- Paratha or plain rice to mop up the curry
 - A side of the tangy tamarind chutney everyone ends up asking for extra of
 
 Portions are sold by weight, so the bill scales with your appetite. Expect a mid-range spend per person rather than a bargain-basement one.
@@ -103,9 +103,9 @@ If you're driving, parking is informal, a gravel lot near the harbour fills up f
 
 ## The scene once you're seated
 
-Seating spills across a covered terrace with plastic tables, some right at the edge overlooking the marina and the Gulf beyond. Fishing boats bob a few meters away, gulls circle for scraps, and the clatter of trays and sizzling woks never really stops.
+There are tables indoors, and more on a covered terrace with plastic chairs, some right at the edge overlooking the marina and the Gulf beyond. Fishing boats bob a few meters away, gulls circle for scraps, and the clatter of trays and sizzling woks never really stops.
 
-It's loud, a little chaotic, and entirely unpretentious, you eat with your hands off metal trays lined with paper. Don't expect air conditioning or polish; the appeal is the freshness of the fish and the view, not the decor.
+It's loud, a little chaotic, and entirely unpretentious, you eat with your hands off metal trays lined with paper. Don't expect polish; the appeal is the freshness of the fish and the view, not the decor.
 
 ## When to go
 
@@ -124,6 +124,6 @@ This is a genuinely popular spot with tourists and residents alike, not a hidden
 - Point at the fish yourself at the counter rather than waiting for a menu; it speeds things up and you get to check freshness
 - Pay by card or cash. Both are accepted, though it's worth carrying some cash as backup
 - Wear something you don't mind smelling like fried fish afterward, ventilation is minimal
-- Bring a few extra dirhams for the naan and chutney sides, which aren't always itemized upfront
+- Bring a few extra dirhams for the bread and chutney sides, which aren't always itemized upfront
 
 Tourists' most common mistake is showing up starving on a Sunday at 2pm expecting a quick bite. Plan for a wait, or shift your visit to the quieter windows above, and it becomes a much more relaxed meal.

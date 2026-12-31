@@ -1,6 +1,6 @@
 ---
 title: 'Shees Park: Sharjah Travel Guide (4.5★)'
-description: Shees Park sits just off the Al Dhaid–Masafi mountain road, on the Sharjah/Fujairah border, and it's open daily from 8am to 10pm. 4.5★ (6,790 reviews). What visitors say, hours, and tips.
+description: Shees Park is in Wadi Shees, in the mountains on the way to Khorfakkan, directly off Khorfakkan Road (S142), and it's open daily from 8am to 10pm. 4.5★ (6,790 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Sharjah
 category: attraction
@@ -44,7 +44,7 @@ place:
 tags:
   - sharjah
   - park
-quickAnswer: Shees Park sits just off the Al Dhaid–Masafi mountain road, on the Sharjah/Fujairah border, and it's open daily from 8am to 10pm. Go on a weekday morning or after sunset on a cooler evening. This is a very popular spot with families and weekend crowds build fast. Bring a picnic, good shoes for the surrounding hills, and cash for parking or snacks.
+quickAnswer: Shees Park is in Wadi Shees, in the mountains on the way to Khorfakkan, directly off Khorfakkan Road (S142), and it's open daily from 8am to 10pm. Go on a weekday morning or after sunset on a cooler evening. This is a very popular spot with families and weekend crowds build fast. Bring a picnic, good shoes for the surrounding hills, and cash for parking or snacks.
 faq:
   - q: How do I get to Shees Park without a car?
     a: There's no direct public transit; nearly everyone arrives by private car or taxi along Al Dhaid Road. It's about a 40-50 minute drive from Fujairah city.
@@ -58,11 +58,11 @@ faq:
     a: Given the drive out, most visitors spend at least 1-2 hours here to make use of the lawns, walking paths, and picnic or barbecue areas.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
-Shees Park is the green surprise of the Hajar Mountains. After miles of rust-colored rock and scrubby desert along the Al Dhaid–Masafi road, a wall of planted trees and manicured lawns appears almost out of nowhere, tucked into a valley where the mountains fold in on themselves.
+Shees Park is the green surprise of the Hajar Mountains. After miles of rust-colored rock and scrubby desert along Khorfakkan Road, a wall of planted trees and manicured lawns appears almost out of nowhere, tucked into a valley where the mountains fold in on themselves.
 
 That contrast is the whole appeal. You come down from the switchbacks, the temperature drops a notch, and suddenly there's shade, grass, and the sound of running water instead of wind over rock.
 
@@ -78,7 +78,7 @@ Inside, the layout is straightforward but effective:
 
 - Shaded lawns and mature trees for picnics
 - Children's play areas scattered through the grounds
-- Walking paths that loop past small water features and rockeries
+- A 25-meter artificial waterfall that drops into a pond, and walking paths that loop past the rockeries
 - Barbecue pits, popular with UAE families on weekend outings
 - Mountain backdrops on nearly every side, good for photos
 
@@ -94,7 +94,7 @@ Because this is a well-known stop on the inland Sharjah–Fujairah route, weeken
 
 Families here treat Shees Park as a half-day outing, not a quick photo stop, so plan accordingly.
 
-- **Pack your own picnic**: coolers, folding chairs, and a portable grill are standard gear. There's little in the way of on-site food vendors to rely on.
+- **Pack your own picnic**: coolers, folding chairs, and a portable grill are standard gear. On site there's a cafe with pastries, cakes and local sweets.
 - **Go early or go late**: arrive close to 8am or after 6pm to skip the midday heat and the thickest crowds, especially Thursday through Saturday.
 - **Pay in cash**: keep small dirham notes on hand in case of entry or parking fees.
 - **Watch your footing**: paths near the rockeries and water features can be uneven, so proper shoes matter more than they look like they would.

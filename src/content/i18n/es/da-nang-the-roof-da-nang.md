@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-the-roof-da-nang
-srcHash: 'd010ca770d4d'
+srcHash: '2ea7fa52d474'
 title: 'The Roof: guía de viaje de Da Nang (4.8★)'
 description: The Roof - Da Nang es un bar de cócteles de precio medio situado en 1a Võ Nguyên Giáp, en An Hải, sobre la avenida de playa que bordea el mar del Este. Con 4.8★ (2,091 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: The Roof - Da Nang es un bar de cócteles de precio medio situado en 1a Võ Nguyên Giáp, en An Hải, sobre la avenida de playa que bordea el mar del Este. Tanto entre semana como en fin de semana, la franja más tranquila va de 2pm a 5pm. Conviene evitar los fines de semana de 8pm a 11pm, que es cuando hay más afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Lo habitual es quedarse entre una y dos horas. Si llega un día laborable al final de la tarde, podrá contemplar la costa con luz natural y quedarse hasta el anochecer, antes de que aparezca el público de la noche.
   - q: ¿Qué hay cerca para combinar con la visita?
-    a: La playa de My Khe se encuentra en esta misma avenida. Al norte, en la península de Sơn Trà, se alzan la pagoda Linh Ứng y su estatua de la Dama Buda. Los sábados y domingos a las 9pm tiene lugar el espectáculo de fuego y agua del Puente del Dragón.
+    a: La playa de My Khe se encuentra en esta misma avenida. Al norte, en la península de Sơn Trà, se alzan la pagoda Linh Ứng y su estatua de la Dama Buda. Los viernes, sábados y domingos a las 9pm tiene lugar el espectáculo de fuego y agua del Puente del Dragón.
 ---
 
 ## Un bar en lo alto de la avenida de playa
@@ -59,7 +59,7 @@ Su ubicación se presta a un plan sencillo que va de la tarde a la noche. Como l
 
 Al norte del bar, la carretera asciende hacia la península de Sơn Trà. Allí arriba se encuentra la pagoda Linh Ứng, cuya alta estatua blanca de la Dama Buda contempla el mar. Reserve un par de horas para ir en Grab y hágalo antes de empezar a beber, no después.
 
-Los sábados y domingos a las 9pm, el Puente del Dragón, sobre el río Hàn, ofrece su espectáculo de fuego y agua desde la cabeza del dragón. Las orillas del río se llenan de público para verlo. Para combinarlo con The Roof hay que elegir entre el puente a las 9pm y las horas de más ajetreo del bar en fin de semana, por lo que mucha gente ve primero el espectáculo y llega aquí más tarde.
+Los viernes, sábados y domingos a las 9pm, el Puente del Dragón, sobre el río Hàn, ofrece su espectáculo de fuego y agua desde la cabeza del dragón. Las orillas del río se llenan de público para verlo. Para combinarlo con The Roof hay que elegir entre el puente a las 9pm y las horas de más ajetreo del bar en fin de semana, por lo que mucha gente ve primero el espectáculo y llega aquí más tarde.
 
 ## Cuánto tiempo quedarse
 

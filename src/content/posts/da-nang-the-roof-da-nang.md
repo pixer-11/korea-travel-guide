@@ -72,7 +72,7 @@ faq:
   - q: How long should I spend there?
     a: Most visits last one to two hours. Arrive late afternoon on a weekday to see the coast in daylight and stay into dusk before the evening crowd arrives.
   - q: What's nearby to combine with a visit?
-    a: My Khe Beach is along the same road. Linh Ứng Pagoda and its Lady Buddha statue are on the Sơn Trà Peninsula to the north. The Dragon Bridge fire and water show runs at 9pm on Saturday and Sunday nights.
+    a: My Khe Beach is along the same road. Linh Ứng Pagoda and its Lady Buddha statue are on the Sơn Trà Peninsula to the north. The Dragon Bridge fire and water show runs at 9pm on Friday, Saturday and Sunday nights.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
@@ -119,7 +119,7 @@ The location sets up an easy afternoon-to-night plan. My Khe Beach runs south al
 
 North of the bar, the road climbs onto the Sơn Trà Peninsula. Linh Ứng Pagoda is up there, with its tall white Lady Buddha statue looking out to sea. Give it a couple of hours by Grab and go before you start drinking, not after.
 
-On Saturday and Sunday nights at 9pm, the Dragon Bridge over the Hàn River puts on its fire and water show from the dragon's head. Crowds pack the riverbanks for it. Combining it with The Roof means choosing between the bridge at 9pm and the bar's busy weekend stretch, so many people watch the bridge first and arrive here late.
+On Friday, Saturday and Sunday nights at 9pm, the Dragon Bridge over the Hàn River puts on its fire and water show from the dragon's head. Crowds pack the riverbanks for it. Combining it with The Roof means choosing between the bridge at 9pm and the bar's busy weekend stretch, so many people watch the bridge first and arrive here late.
 
 ## How long to stay
 

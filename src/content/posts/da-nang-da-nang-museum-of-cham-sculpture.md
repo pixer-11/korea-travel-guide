@@ -58,29 +58,18 @@ tags:
 quickAnswer: The Da Nang Museum of Cham Sculpture sits at 02 Đ. 2 Tháng 9 in Hải Châu, right by the Han River, and is open daily 7am–5pm. It's compact. Plan on 45 minutes to an hour and a half. Arrive between 7am and 9am to see the sandstone galleries before the tour buses fill them up.
 faq:
   - q: What are the opening hours?
-    a: >-
-      The museum is open every day of the week, 7:00 AM to 5:00 PM, including
-      weekends.
+    a: The museum is open every day of the week, 7:00 AM to 5:00 PM, including weekends.
   - q: How long should I spend there?
-    a: >-
-      Most visitors need 45 minutes to an hour and a half, depending on how
-      closely you read the exhibit placards.
+    a: Most visitors need 45 minutes to an hour and a half, depending on how closely you read the exhibit placards.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 7am and 9am, on both weekdays and weekends — crowds build steadily
-      after that and stay heavy from 10am to closing on weekends.
+    a: Between 7am and 9am, on both weekdays and weekends — crowds build steadily after that and stay heavy from 10am to closing on weekends.
   - q: How do I get there from the beach or city center?
-    a: >-
-      It's on the south bank of the Han River near the Dragon Bridge. Expect a
-      short walk from Han Market or a 15–20 minute Grab/taxi ride from My Khe
-      Beach.
+    a: It's on the west bank of the Han River near the Dragon Bridge. Expect a short walk from Han Market or a 15–20 minute Grab/taxi ride from My Khe Beach.
   - q: What's the highlight of the collection?
-    a: >-
-      The Tra Kieu Altar and the Thap Mam guardian figures are the standout
-      pieces, alongside the Dong Duong bronze Buddha.
+    a: 'The Tra Kieu Altar and the Thap Mam guardian figures are the standout pieces. The famous Dong Duong bronze Buddha isn''t here: it''s in the Museum of History in Ho Chi Minh City.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -90,7 +79,7 @@ Walk in and the first thing you notice is the quiet. Warm terracotta-toned walls
 
 ## Getting there
 
-The museum sits on the south bank of the Han River, at the corner of 2 Thang 9 Street and Bach Dang, near the Dragon Bridge. Most visitors walk or grab a short taxi or Grab ride from the Han Market or riverside hotel strip, both five to ten minutes away.
+The museum sits on the west bank of the Han River, at the corner of 2 Thang 9 Street and Bach Dang, near the Dragon Bridge. Most visitors walk or grab a short taxi or Grab ride from the Han Market or riverside hotel strip, both five to ten minutes away.
 
 If you're coming from My Khe Beach, expect a 15–20 minute drive across one of the river bridges. There's no metro system in Da Nang, so taxis, Grab, or a rented scooter are the practical options.
 

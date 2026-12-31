@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: portland-pittock-mansion
-srcHash: 'f28bb824f91b'
+srcHash: '1f388cfaf9dd'
 title: 'Pittock Mansion: Guía de viaje de Portland (4.7★)'
-description: 'Pittock Mansion es una mansión de estilo renacentista francés construida en 1914, situada en las colinas del West Hills, abierta todos los días de 9:00 a 17:00 (los martes abre al mediodía). 4.7★ (8,521 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Pittock Mansion es una mansión de estilo renacentista francés construida en 1914, situada en las colinas del West Hills, abierta todos los días de 9:00 a 17:00 (los martes abre al mediodía). Conviene ir un fin de semana antes de las 10:00 para evitar las multitudes, ya que después de las 11:00 los sábados y domingos el estacionamiento y las salas se llenan rápido. Calcula entre 60 y 90 minutos para recorrer la casa y caminar por los jardines, desde donde se ven el perfil de la ciudad y el monte Hood.
+description: 'Pittock Mansion es una mansión de estilo renacentista francés construida en 1914, situada en las colinas del West Hills. En otoño e invierno abre de 9:00 a 16:00, y los martes desde el mediodía, con último acceso media hora antes del cierre. 4.7★ (8,521 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Pittock Mansion es una mansión de estilo renacentista francés construida en 1914, situada en las colinas del West Hills. En otoño e invierno abre de 9:00 a 16:00, y los martes desde el mediodía, con último acceso media hora antes del cierre. Conviene ir un fin de semana antes de las 10:00 para evitar las multitudes, ya que después de las 11:00 los sábados y domingos el estacionamiento y las salas se llenan rápido. Calcula entre 60 y 90 minutos para recorrer la casa y caminar por los jardines, desde donde se ven el perfil de la ciudad y el monte Hood.
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar Pittock Mansion?
     a: 'Calcula entre 60 y 90 minutos en total: unos 45-60 minutos para recorrer el interior de 23 habitaciones, más el tiempo para caminar por los jardines y la terraza y disfrutar de la vista del perfil urbano.'
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Entre semana la calma se mantiene durante toda la franja de 9:00 a 17:00. Los fines de semana, conviene ir entre las 9:00 y las 10:00, porque después de las 11:00 se llena y así se mantiene hasta el cierre.
+    a: Entre semana la calma se mantiene durante todo el día. Los fines de semana, conviene ir entre las 9:00 y las 10:00, porque después de las 11:00 se llena y así se mantiene hasta el cierre.
   - q: ¿Hay transporte público hasta Pittock Mansion?
     a: Ninguna línea de transporte llega directamente hasta la puerta. La mayoría de los visitantes va en auto, o bien estaciona cerca de Washington Park o Vista Bridge y sube caminando por el sendero Wildwood Trail, dentro de Forest Park.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 9:00 a 17:00 todos los días excepto los martes, cuando abre más tarde, al mediodía, y cierra a las 17:00. Conviene confirmar el horario vigente antes de ir, sobre todo cerca de días feriados.
+    a: En otoño e invierno abre de 9:00 a 16:00, y los martes desde el mediodía hasta las 16:00, con último acceso media hora antes del cierre. Cierra el Día de Acción de Gracias, Navidad, Año Nuevo, el Día de Martin Luther King Jr. y Juneteenth, y algunos días de enero por mantenimiento. El calendario del sitio web de la mansión muestra el horario del resto del año.
   - q: ¿Es buena opción Pittock Mansion para ir con niños o como parada rápida?
     a: Funciona bien para familias que tengan tiempo de recorrer tanto la casa como los jardines, pero no es ideal como parada exprés solo para fotos, dado lo que pueden demorar el estacionamiento y las filas de entrada en los días de más afluencia.
 ---
@@ -28,7 +28,7 @@ La mansión en sí se construyó en 1914 para Henry Pittock, magnate de la mader
 
 La mansión se encuentra en 3229 NW Pittock Dr, dentro de Forest Park, en las alturas de la ciudad. No hay ninguna línea de transporte que llegue directamente hasta la puerta: la mayoría de los visitantes va en auto, y el pequeño estacionamiento del lugar se llena rápido los fines de semana.
 
-Una alternativa muy usada es estacionar cerca de Vista Bridge o de Washington Park y subir caminando por el sendero Wildwood Trail, dentro de Forest Park, tal como suelen hacerlo los habitantes de la zona. Es una subida empinada pero manejable entre abetos de Douglas, de unos 20 a 30 minutos.
+Una alternativa muy usada es estacionar cerca de Vista Bridge o de Washington Park y subir caminando por el sendero Wildwood Trail, dentro de Forest Park, tal como suelen hacerlo los habitantes de la zona. Es una auténtica caminata entre abetos de Douglas: entre 3.5 y 4 millas por trayecto desde Hoyt Arboretum, en Washington Park.
 
 ## Dentro de la mansión
 
@@ -36,8 +36,7 @@ Se entra por un vestíbulo central de piso de mármol, con una escalera amplia q
 
 Vale la pena buscar:
 
-- El salón de fumar ovalado, revestido con madera importada
-- La sala de estar de inspiración turca, junto al vestíbulo de entrada
+- El salón de fumar turco, con su techo pintado
 - La cocina y las habitaciones del servicio en el piso inferior, que muestran el lado funcional de la propiedad
 - La biblioteca, hoy usada para exhibir fotografías y documentos de la familia Pittock
 
@@ -53,7 +52,7 @@ Si hay tiempo, desde aquí se puede tomar el sendero Wildwood Trail, que se exti
 
 Las mañanas son el momento más tranquilo. Los datos de afluencia muestran que entre semana la calma se mantiene todo el día, desde la apertura a las 9:00 hasta el cierre.
 
-Los fines de semana son otra historia: entre las 9:00 y las 10:00 hay calma, pero hacia las 11:00 el estacionamiento y las salas ya están llenos, y así siguen hasta el cierre, a las 17:00. Los martes la mansión abre más tarde, al mediodía, así que conviene tenerlo en cuenta si es el único día disponible para la visita.
+Los fines de semana son otra historia: entre las 9:00 y las 10:00 hay calma, pero hacia las 11:00 el estacionamiento y las salas ya están llenos, y así siguen hasta el cierre. Los martes la mansión abre más tarde, al mediodía, así que conviene tenerlo en cuenta si es el único día disponible para la visita.
 
 La primavera trae los jardines en flor; el otoño regala aire fresco y vistas más nítidas de las montañas. En invierno puede haber niebla que oculte por completo el perfil urbano, así que conviene revisar el pronóstico si la vista es el motivo principal del viaje.
 

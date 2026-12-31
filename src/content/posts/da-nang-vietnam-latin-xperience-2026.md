@@ -32,9 +32,10 @@ faq:
   - q: What is the weather like in Da Nang in early October?
     a: Warm and humid. Early October falls inside central Vietnam's rainy season, so heavy rain and typhoons are possible.
   - q: What is there to do nearby between sessions?
-    a: You can visit My Khe Beach, Son Tra Peninsula and Linh Ung Pagoda, or the Marble Mountains. Hoi An Ancient Town is about 45 minutes south by car, and the Dragon Bridge breathes fire on Saturday and Sunday evenings.
+    a: You can visit My Khe Beach, Son Tra Peninsula and Linh Ung Pagoda, or the Marble Mountains. Hoi An Ancient Town is about 45 minutes south by car, and the Dragon Bridge breathes fire on Friday, Saturday and Sunday evenings.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 ## Three days of salsa and bachata
 
@@ -75,6 +76,6 @@ Free mornings leave room for these:
 - **Son Tra Peninsula:** a forested headland and home to Linh Ung Pagoda with its giant white Lady Buddha statue.
 - **Marble Mountains:** limestone hills with caves and shrines, south of the city.
 - **Hoi An Ancient Town:** about 30 km south, roughly 45 minutes by car.
-- **Dragon Bridge:** it breathes fire and water on Saturday and Sunday evenings, which fits before a late social.
+- **Dragon Bridge:** it breathes fire and water on Friday, Saturday and Sunday evenings, which fits before a late social.
 
 For food, mì Quảng (turmeric noodles) and bánh xèo (crisp rice pancakes) are the local dishes around Han Market.

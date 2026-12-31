@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-da-nang-museum-of-cham-sculpture
-srcHash: 'faa3c9504c82'
+srcHash: '8c0ca0223d96'
 title: 'Museo de Esculturas Cham de Da Nang: Guía de viaje (4,2★)'
 description: 'El Museo de Esculturas Cham de Da Nang se encuentra en 02 Đ. 2 Tháng 9, en Hải Châu, junto al río Han, y abre todos los días de 7:00 a 17:00. 4,2★ (8.402 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Esculturas Cham de Da Nang se encuentra en 02 Đ. 2 Tháng 9, en Hải Châu, junto al río Han, y abre todos los días de 7:00 a 17:00. Es de tamaño reducido, así que basta con reservar entre 45 minutos y hora y media. Conviene llegar entre las 7:00 y las 9:00 para recorrer las galerías de piedra arenisca antes de que lleguen los autobuses turísticos.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre las 7:00 y las 9:00, tanto en días de semana como en fines de semana. A partir de esa franja la afluencia aumenta de forma constante y se mantiene alta desde las 10:00 hasta el cierre los fines de semana.
   - q: ¿Cómo se llega desde la playa o el centro de la ciudad?
-    a: El museo está en la orilla sur del río Han, cerca del puente Dragón (Dragon Bridge). Se llega caminando en poco tiempo desde el mercado Han, o en 15-20 minutos en Grab o taxi desde la playa My Khe.
+    a: El museo está en la orilla oeste del río Han, cerca del puente Dragón (Dragon Bridge). Se llega caminando en poco tiempo desde el mercado Han, o en 15-20 minutos en Grab o taxi desde la playa My Khe.
   - q: ¿Cuál es la pieza más destacada de la colección?
-    a: El Altar de Tra Kieu y las figuras guardianas de Thap Mam son las piezas más sobresalientes, junto con el Buda de bronce de Dong Duong.
+    a: 'El Altar de Tra Kieu y las figuras guardianas de Thap Mam son las piezas más sobresalientes. El famoso Buda de bronce de Dong Duong no está aquí: se encuentra en el Museo de Historia de Ciudad Ho Chi Minh.'
 ---
 
 ## Por qué vale la pena visitarlo
@@ -26,7 +26,7 @@ Al entrar, lo primero que se percibe es el silencio. Las paredes de tonos cálid
 
 ## Cómo llegar
 
-El museo se ubica en la orilla sur del río Han, en la esquina de la calle 2 Thang 9 con Bach Dang, cerca del puente Dragón. La mayoría de los visitantes llega caminando o en un breve trayecto de taxi o Grab desde el mercado Han o desde la zona de hoteles junto al río, ambos a cinco o diez minutos.
+El museo se ubica en la orilla oeste del río Han, en la esquina de la calle 2 Thang 9 con Bach Dang, cerca del puente Dragón. La mayoría de los visitantes llega caminando o en un breve trayecto de taxi o Grab desde el mercado Han o desde la zona de hoteles junto al río, ambos a cinco o diez minutos.
 
 Desde la playa My Khe, el trayecto en coche cruzando uno de los puentes sobre el río toma entre 15 y 20 minutos. Da Nang no cuenta con sistema de metro, así que las opciones prácticas son el taxi, Grab o alquilar una moto.
 

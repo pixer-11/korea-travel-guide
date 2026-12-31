@@ -23,22 +23,22 @@ gallery:
 place:
   id: ChIJjb2KSHSJoDERpEw6Y-sA8oA
   name: Cai Rang Market
-  address: '63/2 Trần Hưng Đạo, Cái Răng, Cần Thơ, Vietnam'
+  address: 63/2 Trần Hưng Đạo, Cái Răng, Cần Thơ, Vietnam
   rating: 4.4
   userRatingsTotal: 831
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9291489992200834212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9291489992200834212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 10.0061059
   lng: 105.7509338
   openingHours:
-    - 'Monday: 2:00 AM – 9:00 PM'
-    - 'Tuesday: 2:00 AM – 9:00 PM'
-    - 'Wednesday: 2:00 AM – 9:00 PM'
-    - 'Thursday: 2:00 AM – 9:00 PM'
-    - 'Friday: 2:00 AM – 9:00 PM'
-    - 'Saturday: 2:00 AM – 9:00 PM'
-    - 'Sunday: 2:00 AM – 9:00 PM'
+    - 'Monday: 4:00 – 9:00 AM'
+    - 'Tuesday: 4:00 – 9:00 AM'
+    - 'Wednesday: 4:00 – 9:00 AM'
+    - 'Thursday: 4:00 – 9:00 AM'
+    - 'Friday: 4:00 – 9:00 AM'
+    - 'Saturday: 4:00 – 9:00 AM'
+    - 'Sunday: 4:00 – 9:00 AM'
+  hoursSource: https://vietnamnews.vn/life-style/1550394/can-tho-to-host-cai-rang-floating-market-festival.html
 tags:
   - can tho
   - local market
@@ -50,9 +50,9 @@ quickAnswer: >-
   advertising cargo, and a bowl of noodles cooked right on the water.
 faq:
   - q: What time should I arrive at Cai Rang floating market?
-    a: Aim to be on the water by 6am. The market technically opens at 2am for wholesale trading, but the lively boat-to-boat commerce visitors come for is best between roughly 5am and 8am, before vendors start heading home.
+    a: Aim to be on the water by 6am. Trading runs from about 4am to 9am, and the lively boat-to-boat commerce visitors come for is best between roughly 5am and 8am, before vendors start heading home.
   - q: How do I get to Cai Rang from Can Tho city center?
-    a: Take a boat from Ninh Kieu wharf, about a 30-45 minute ride downstream on the Hau River. Hotels and homestays typically arrange this the night before; independent travelers can also negotiate directly with boatmen at the wharf.
+    a: Take a boat from Ninh Kieu wharf, about a 30-45 minute ride up the Can Tho River. Hotels and homestays typically arrange this the night before; independent travelers can also negotiate directly with boatmen at the wharf.
   - q: How much does a boat trip cost?
     a: Prices vary by boat size, group size, and negotiation, so there's no fixed rate. Agree on the price with your boatman or tour operator before setting off rather than after boarding.
   - q: How long should I spend at the market?
@@ -61,18 +61,18 @@ faq:
     a: It stays relatively under-the-radar compared to markets nearer Ho Chi Minh City, and is still primarily a working wholesale market. Weekdays are calmer than weekends, when more group tours arrive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Cai Rang is worth the early wake-up
 
 The alarm goes off absurdly early, and that's the point. Cai Rang is a working wholesale market, not a staged photo-op, and by mid-morning the boats have already sold off and scattered.
 
-You're floating on the Hau River, a branch of the Mekong, roughly 6km from central Can Tho. Wooden boats stacked with pineapples, watermelons, dragon fruit and jackfruit jostle for space, engines puttering, hulls knocking gently against each other.
+You're floating on the Can Tho River, roughly 6km from the city center. Wooden boats stacked with pineapples, watermelons, dragon fruit and jackfruit jostle for space, engines puttering, hulls knocking gently against each other.
 
 ## Getting there
 
-Most visitors start at Ninh Kieu wharf, Can Tho's main riverfront dock. From there, small motorized boats take about 30-45 minutes downstream to reach the market.
+Most visitors start at Ninh Kieu wharf, Can Tho's main riverfront dock. From there, small motorized boats take about 30-45 minutes up the Can Tho River to reach the market.
 
 - Book through your hotel or homestay the night before, most arrange a boat and driver
 - Independent travelers can negotiate directly with boatmen at Ninh Kieu, though prices vary with bargaining skill
@@ -91,7 +91,7 @@ Look past the produce boats too. Some vendors sell fuel, hardware, even karaoke 
 
 ## When to go
 
-Arrive as early as you can manage, ideally your boat should be on the water by 6am. The market technically runs from 2am to 9pm, since wholesale trading starts in the middle of the night, but the visual spectacle of dozens of boats trading is concentrated in the early morning hours.
+Arrive as early as you can manage, ideally your boat should be on the water by 6am. The market runs from about 4am to 9am, and the visual spectacle of dozens of boats trading is concentrated in the early morning hours.
 
 By 8:30 or 9am, many vendors have already sold their stock and headed home, leaving the river noticeably emptier. Weekdays tend to be calmer than weekends, when more domestic tour groups join the water.
 

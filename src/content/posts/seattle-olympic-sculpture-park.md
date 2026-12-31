@@ -57,20 +57,21 @@ place:
 tags:
   - "seattle"
   - "old quarter"
-quickAnswer: "Olympic Sculpture Park sits in Seattle's Belltown neighbourhood at 2901 Western Ave, a 9-acre outdoor branch of the Seattle Art Museum that zigzags down to the Elliott Bay shoreline. For the best time, go between 7am and 9am on any day, when it's quietest, and skip weekends from 11am to 10pm, which are the busiest hours. Allow about an hour, or longer if you plan to keep walking north along the water."
+quickAnswer: Olympic Sculpture Park sits in Seattle's Belltown neighbourhood at 2901 Western Ave, a 9-acre outdoor branch of the Seattle Art Museum that zigzags down to the Elliott Bay shoreline. For the best time, go between 7am and 9am on any day, when it's quietest, and skip weekends from 11am on, which are the busiest hours. Allow about an hour, or longer if you plan to keep walking north along the water.
 faq:
-  - q: "When is the quietest time to visit Olympic Sculpture Park?"
-    a: "From 7am to 9am, on weekdays and weekends. Weekends are busiest from 11am to 10pm. Check the Seattle Art Museum site for current hours before an early visit."
-  - q: "How do I get to Olympic Sculpture Park from Pike Place Market?"
-    a: "Walk north along Western Avenue for about 15 to 20 minutes. The park's upper entrance is at 2901 Western Ave in Belltown."
-  - q: "How long should I spend there?"
-    a: "About an hour covers the Z-shaped path and the main sculptures. Add another hour if you continue north along the shore through Myrtle Edwards Park."
-  - q: "Which sculptures shouldn't I miss?"
-    a: "Calder's red steel The Eagle, Jaume Plensa's tall white head Echo, and Oldenburg and van Bruggen's Typewriter Eraser, Scale X. Also look for Richard Serra's Wake, Louise Bourgeois's Father and Son fountain, and Mark Dion's Neukom Vivarium greenhouse."
-  - q: "What else is nearby?"
-    a: "Myrtle Edwards Park continues along the water to the north. The Space Needle and Seattle Center are about 15 minutes east on foot up Broad Street, and Pike Place Market is to the south."
+  - q: When is the quietest time to visit Olympic Sculpture Park?
+    a: From 7am to 9am, on weekdays and weekends. Weekends are busiest from 11am on. Check the Seattle Art Museum site for current hours before an early visit.
+  - q: How do I get to Olympic Sculpture Park from Pike Place Market?
+    a: Walk north along Western Avenue for about 15 to 20 minutes. The park's upper entrance is at 2901 Western Ave in Belltown.
+  - q: How long should I spend there?
+    a: About an hour covers the Z-shaped path and the main sculptures. Add another hour if you continue north along the shore through Myrtle Edwards Park.
+  - q: Which sculptures shouldn't I miss?
+    a: Calder's red steel The Eagle and Jaume Plensa's tall white head Echo. Also look for Richard Serra's Wake, Louise Bourgeois's Father and Son fountain, and Mark Dion's Neukom Vivarium greenhouse.
+  - q: What else is nearby?
+    a: Myrtle Edwards Park continues along the water to the north. The Space Needle and Seattle Center are about 15 minutes east on foot up Broad Street, and Pike Place Market is to the south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A hillside that folds down to the bay
@@ -85,7 +86,7 @@ The sculptures are spread out, and each one gets its own stretch of lawn or grav
 
 - **The Eagle**, Alexander Calder: bright red steel, framing the bay and the Space Needle from different angles.
 - **Echo**, Jaume Plensa: a tall, narrow white head of a girl facing the water.
-- **Typewriter Eraser, Scale X**, Claes Oldenburg and Coosje van Bruggen: a giant pop-art eraser with its brush fanned upward.
+- **Typewriter Eraser, Scale X**, Claes Oldenburg and Coosje van Bruggen: older guides still list this giant pop-art eraser here, but it moved to Seattle Center in 2016.
 - **Wake**, Richard Serra: curving walls of weathering steel you can walk between.
 - **Father and Son**, Louise Bourgeois: a fountain by the shore where water rises and falls over two figures.
 - **Neukom Vivarium**, Mark Dion: a glass greenhouse holding a decaying nurse log.
@@ -94,7 +95,7 @@ The PACCAR Pavilion at the top has restrooms and a place to get out of the rain.
 
 ## Timing the walk around the crowds
 
-This is one of Seattle's most visited free spaces, so plan your timing. From 7am to 9am it's quietest, on weekdays and weekends alike. Morning light also comes from behind you onto the Olympics. On weekends, don't count on having it to yourself any time from 11am to 10pm. That's the busiest window, and Echo and The Eagle draw clusters of people taking photos.
+This is one of Seattle's most visited free spaces, so plan your timing. From 7am to 9am it's quietest, on weekdays and weekends alike. Morning light also comes from behind you onto the Olympics. On weekends, don't count on having it to yourself any time after 11am. That's the busiest window, and Echo and The Eagle draw clusters of people taking photos.
 
 Opening hours can change, so check the Seattle Art Museum site before an early start. Sunset is the other big draw, and it's popular for the same reason. If you want empty paths, mornings are better.
 

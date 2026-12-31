@@ -1,9 +1,6 @@
 ---
 title: 'Ăn Thôi: Where to Eat in Da Nang'
-description: >-
-  Ăn Thôi is a large, buzzy Vietnamese restaurant on Bạch Đằng, Da Nang's
-  riverside promenade, best known for seafood and central Vietnamese specialties
-  like bánh xèo, mì Quảng, and grilled dishes at moderate prices.
+description: Ăn Thôi is a large, buzzy Vietnamese restaurant on Bạch Đằng, Da Nang's riverside promenade, best known for its bánh xèo (crispy pancakes) and other central Vietnamese dishes at moderate prices.
 country: Vietnam
 region: Da Nang
 category: restaurant
@@ -56,7 +53,7 @@ place:
 tags:
   - da nang
   - street food
-quickAnswer: Ăn Thôi is a large, buzzy Vietnamese restaurant on Bạch Đằng, Da Nang's riverside promenade, best known for seafood and central Vietnamese specialties like bánh xèo, mì Quảng, and grilled dishes at moderate prices. It's a strong pick for a first big group meal in Da Nang. Go early evening (5:30–7pm) to beat the dinner rush and to catch the river and Dragon Bridge lit up nearby.
+quickAnswer: Ăn Thôi is a large, buzzy Vietnamese restaurant on Bạch Đằng, Da Nang's riverside promenade, best known for its bánh xèo (crispy pancakes) and other central Vietnamese dishes at moderate prices. It's a strong pick for a first big group meal in Da Nang. Go early evening (5:30–7pm) to beat the dinner rush and to catch the river and Dragon Bridge lit up nearby.
 faq:
   - q: How do I get to Ăn Thôi without a car?
     a: Walk along the Bạch Đằng riverside promenade in Hải Châu district (it's about a 10–15 minute walk from either Dragon Bridge or Han River Bridge), or take a Grab/taxi directly to 114 Bạch Đằng.
@@ -69,7 +66,7 @@ faq:
   - q: What should I order?
     a: Try mì Quảng and bánh xèo for local specialties, plus whatever fresh seafood is available that day. Ask staff about the daily catch.
 aiGenerated: true
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-31'
 ---
 
 ## Why Ăn Thôi Stands Out
@@ -82,7 +79,7 @@ The restaurant sits at 114 Bạch Đằng in Hải Châu district, right along t
 
 Bạch Đằng runs parallel to the Han River on its western bank, so the restaurant is easy to find on foot if you're staying anywhere in central Hải Châu. From the Dragon Bridge (Cầu Rồng) or the Han River Bridge (Cầu Sông Hàn), it's roughly a 10–15 minute walk north or south along the river depending on the exact cross street.
 
-Taxis and Grab (the dominant ride-hailing app in Vietnam) are cheap and the simplest option if you're coming from the beach hotels along Võ Nguyên Giáp or from the Son Tra peninsula side. Given the address is on the main riverside road, ask your driver to drop you at "Bạch Đằng, gần cầu Rồng" (near Dragon Bridge) if the exact number doesn't register with them.
+Taxis and Grab (the dominant ride-hailing app in Vietnam) are cheap and the simplest option if you're coming from the beach hotels along Võ Nguyên Giáp or from the Son Tra peninsula side. Given the address is on the main riverside road, ask your driver to drop you at "Bạch Đằng, gần chợ Hàn" (near Han Market) if the exact number doesn't register with them.
 
 ## What to Eat
 
