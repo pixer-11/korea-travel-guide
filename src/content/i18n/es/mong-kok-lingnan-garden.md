@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mong-kok-lingnan-garden
-srcHash: 'ebb86f89607d'
+srcHash: 'd5b39439d398'
 title: 'Jardín de Lingnan: guía de viaje de Mong Kok (4.3★)'
 description: A poca distancia del centro de Mong Kok, en Lai Chi Kok, el Jardín de Lingnan no es un templo ni un mercado, sino un jardín público con un estanque de lotos, pabellones y una pequeña cascada. Con 4.3★ (2,347 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'A poca distancia del centro de Mong Kok, en Lai Chi Kok, se encuentra el Jardín de Lingnan (Lingnan Garden). No es un templo ni un mercado, sino un jardín público con un estanque de lotos, varios pabellones y una pequeña cascada. Abre todos los días de 7am a 11pm. La afluencia más intensa se concentra entre las 11am y las 7pm, de modo que los momentos más tranquilos llegan mucho después: de 8pm a 11pm entre semana y de 9pm a 11pm los fines de semana. La entrada es gratuita y bastan entre 30 y 45 minutos para recorrerlo.'
 faq:
   - q: ¿Dónde se encuentra exactamente el Jardín de Lingnan y cómo se llega desde el centro de Mong Kok?
-    a: Está en Lai Chi Kok, a pocas paradas de Mong Kok por la línea Tsuen Wan del metro. Bájese en la estación de Lai Chi Kok y camine un breve trecho hacia el parque de Lai Chi Kok, donde se ubica el jardín.
+    a: Está en el parque de Lai Chi Kok, que se encuentra junto a la estación de Mei Foo y no junto a la de Lai Chi Kok. Tome la línea Tsuen Wan del metro desde Mong Kok hasta Mei Foo, salga por la salida A o D y entre a pie en el parque.
   - q: ¿Hay que pagar entrada?
     a: No. Es un jardín público gratuito, sin taquilla ni tarifa de acceso, y abre todos los días de 7am a 11pm.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -24,7 +24,7 @@ Su trazado es compacto y está pensado al detalle. Una pasarela cubierta cruza e
 
 ## Cómo llegar desde Mong Kok
 
-Según su dirección, el jardín pertenece a Lai Chi Kok, un barrio propio situado a pocas paradas de metro de Mong Kok. Desde la estación de Mong Kok basta con recorrer unas cuantas paradas de la línea Tsuen Wan hasta la estación de Lai Chi Kok y caminar después un breve trecho.
+El jardín está en Lai Chi Kok, un barrio propio situado a pocas paradas de metro de Mong Kok. Desde la estación de Mong Kok basta con recorrer unas cuantas paradas de la línea Tsuen Wan hasta la estación de Mei Foo (no la de Lai Chi Kok) y caminar después un breve trecho desde la salida A o D.
 
 Muchos vecinos acceden también por el parque de Lai Chi Kok (Lai Chi Kok Park), ya que, según la entrada que se utilice, el jardín queda dentro de este recinto más amplio o junto a él. Si llega desde Mong Kok a pie o en autobús por Cheung Sha Wan Road, no busque una puerta aislada, sino la hilera de árboles del parque: el jardín se confunde con la zona verde que lo rodea hasta que uno se planta ante la entrada.
 

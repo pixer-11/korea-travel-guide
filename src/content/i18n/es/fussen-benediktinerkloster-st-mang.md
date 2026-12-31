@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: fussen-benediktinerkloster-st-mang
-srcHash: 'b04936a97594'
+srcHash: 'd4e8d5b5f660'
 title: 'Monasterio benedictino de St. Mang: guía de viaje de Füssen (4.6★)'
 description: 'En el casco antiguo de Füssen, a pocos pasos del río Lech, el antiguo monasterio benedictino de St. Mang (Benediktinerkloster St. Mang) alberga hoy el museo municipal y su célebre colección de laúdes y violines históricos. Valoración de 4.6★ (747 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el casco antiguo de Füssen, a pocos pasos del río Lech, se alza el antiguo monasterio benedictino de St. Mang (Benediktinerkloster St. Mang). Hoy acoge el museo municipal, famoso por su colección de laúdes y violines históricos. Abre de martes a domingo, de 10am a 5pm, y cierra los lunes. Conviene reservarle entre 1.5 y 2 horas y completar la visita con el Hohes Schloss, situado justo colina arriba.
+quickAnswer: En el casco antiguo de Füssen, a pocos pasos del río Lech, se alza el antiguo monasterio benedictino de St. Mang (Benediktinerkloster St. Mang). Hoy acoge el museo municipal, famoso por su colección de laúdes y violines históricos. Desde la primavera hasta finales de octubre abre de martes a domingo, de 10am a 5pm, y de noviembre a finales de marzo solo de viernes a domingo, de 1:30pm a 4pm. Conviene reservarle entre 1.5 y 2 horas y completar la visita con el Hohes Schloss, situado justo colina arriba.
 faq:
   - q: ¿Cuál es el horario del monasterio benedictino de St. Mang?
-    a: Abre de martes a domingo, de 10am a 5pm, y permanece cerrado los lunes. Para recorrer las salas del museo con calma, lo ideal es llegar hacia las 3pm como muy tarde.
+    a: Desde la primavera hasta finales de octubre abre de martes a domingo, de 10am a 5pm. De noviembre a finales de marzo abre solo de viernes a domingo, de 1:30pm a 4pm. En verano, para recorrer las salas del museo con calma, lo ideal es llegar hacia las 3pm como muy tarde.
   - q: ¿Cuánto tiempo hay que dedicar al monasterio de St. Mang?
     a: El museo requiere entre 1.5 y 2 horas, ya que incluye la colección de laúdes, el Fürstensaal, la biblioteca y la Danza de la Muerte de la capilla de Santa Ana. Si además quiere ver la basílica contigua, cuente con algo más de tiempo.
   - q: ¿Cómo se llega desde la estación de tren de Füssen?
     a: Hay que cruzar el casco antiguo por la Reichenstraße y después bajar en dirección a la basílica y a Lechhalde 3. A pie se tarda unos 10–15 minutos.
   - q: ¿Se puede combinar con Neuschwanstein en un mismo día?
-    a: Sí. Los castillos se encuentran en Schwangau, a unos cuatro kilómetros. Una buena opción es dedicar la mañana a los castillos y la tarde al monasterio, siempre que no sea lunes.
+    a: Sí. Los castillos se encuentran en Schwangau, a unos cuatro kilómetros. Una buena opción es dedicar la mañana a los castillos y la tarde al monasterio, siempre que no sea lunes. De noviembre a marzo solo es posible de viernes a domingo.
   - q: ¿Qué más hay cerca?
     a: El Hohes Schloss queda justo colina arriba. Desde el lado del monasterio que da al río, la orilla del Lech y la garganta del Lechfall están a un breve paseo.
 ---
@@ -47,9 +47,9 @@ Desde la estación, recorra la Reichenstraße, que es peatonal, en dirección al
 
 ## Cómo encajarlo con los castillos
 
-El horario es sencillo: de 10am a 5pm, de martes a domingo. **Los lunes está cerrado**, algo que sorprende a quienes reservan un «día de museos» para descansar después de los castillos. Si es necesario, intercambie los días.
+Desde la primavera hasta finales de octubre, el museo abre de 10am a 5pm, de martes a domingo. De noviembre a finales de marzo abre solo los viernes, sábados y domingos, de 1:30pm a 4pm, con días adicionales en torno a Año Nuevo. **Los lunes está cerrado**, algo que sorprende a quienes reservan un «día de museos» para descansar después de los castillos. Si es necesario, intercambie los días.
 
-El monasterio es el complemento ideal de una jornada en Neuschwanstein. Los castillos de Schwangau quedan unos cuatro kilómetros al este. Aunque visite los castillos a media mañana y vuelva en autobús a primera hora de la tarde, le quedará tiempo para esta visita antes de las 5pm. Llegar pasadas las 4pm, en cambio, deja muy poco margen, ya que las salas están repartidas por todo el edificio.
+El monasterio es el complemento ideal de una jornada en Neuschwanstein. Los castillos de Schwangau quedan unos cuatro kilómetros al este. En verano, aunque visite los castillos a media mañana y vuelva en autobús a primera hora de la tarde, le quedará tiempo para esta visita antes de las 5pm. Llegar pasadas las 4pm, en cambio, deja muy poco margen, ya que las salas están repartidas por todo el edificio.
 
 ## Respeto en un conjunto religioso en activo
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hamburg-speicherstadt
-srcHash: 'd8663c9ce5d7'
+srcHash: '17db4e500e7a'
 title: 'Speicherstadt: guía de viaje de Hamburgo (4.8★)'
 description: Entre el casco antiguo (Altstadt) y HafenCity se extiende la Speicherstadt, el barrio de almacenes de ladrillo rojo de Hamburgo. Con una valoración de 4.8★ (3,088 reseñas), aquí encontrará qué opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: Entre el casco antiguo (Altstadt) y HafenCity se encuentra la Speicherstadt, el barrio de almacenes de ladrillo rojo de Hamburgo. Este barrio público de puentes y canales puede recorrerse a pie las 24 horas del día, y las estaciones de metro (U-Bahn) más cercanas son Meßberg (U1) y Baumwall (U3). Conviene dedicarle un mínimo de dos horas. Si piensa dar un paseo en barco por el puerto, hágalo coincidir con la marea alta, y no deje de volver de noche, cuando las fachadas están iluminadas.
@@ -26,7 +26,7 @@ Esto es la Speicherstadt. Se extiende a lo largo de más de un kilómetro junto 
 
 ## Cómo leer los almacenes
 
-Empiece por mirar hacia abajo. Todo el barrio se asienta sobre pilotes de roble y otras maderas clavados en el lecho del río, de modo que estos pesados bloques de ladrillo descansan sobre madera hundida en lo más profundo del lodo del Elba. Las obras arrancaron en 1883, cuando Hamburgo se incorporó a la unión aduanera alemana y necesitó un puerto franco donde almacenar mercancías libres de aranceles. La construcción continuó por fases hasta bien entrado el siglo XX.
+Empiece por mirar hacia abajo. Todo el barrio se asienta sobre pilotes de roble y otras maderas clavados en el lecho del río, de modo que estos pesados bloques de ladrillo descansan sobre madera hundida en lo más profundo del lodo del Elba. Las obras arrancaron en 1883, antes de que Hamburgo se incorporara a la unión aduanera alemana en 1888, para dotar a la ciudad de un puerto franco donde almacenar mercancías libres de aranceles. La construcción continuó por fases hasta bien entrado el siglo XX.
 
 Semejante ambición la pagaron quienes vivían aquí. Su antiguo barrio residencial, situado en las islas de Kehrwieder y Wandrahm, fue arrasado, y muchos miles de vecinos tuvieron que marcharse. En su lugar se levantaron almacenes de estilo neogótico, con hastiales apuntados, franjas de ladrillo vidriado y pequeñas torres.
 

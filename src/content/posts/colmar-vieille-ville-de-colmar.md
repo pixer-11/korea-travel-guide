@@ -54,7 +54,7 @@ faq:
       cobblestone streets, so it's best explored entirely on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2027-01-01'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Little_Venice_in_Colmar_01.jpg/3840px-Little_Venice_in_Colmar_01.jpg
@@ -89,7 +89,7 @@ Coming right at opening, before the day-trip buses from Strasbourg and Basel arr
 
 ## The boat ride, and when to skip it
 
-Small flat-bottomed boats run short guided trips along the Lauch through Petite Venise, departing from a landing near Quai de la Poissonnerie. It's a pleasant way to see the canal-facing sides of houses you can't fully appreciate from the street, since many were built with the water, not the road, as their real front door.
+Small flat-bottomed boats run short guided trips along the Lauch through Petite Venise, departing from a landing at the bottom of the Pont Saint-Pierre. It's a pleasant way to see the canal-facing sides of houses you can't fully appreciate from the street, since many were built with the water, not the road, as their real front door.
 
 Lines for the boats build fast once tour groups are in town, and on a hot afternoon the wait can outlast the ride itself. If you'd rather walk, the towpaths along both banks let you see almost the same views for free, just from a slightly different angle.
 

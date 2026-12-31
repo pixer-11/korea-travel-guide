@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: colmar-vieille-ville-de-colmar
-srcHash: '8e8376420344'
+srcHash: 'c77ee9ffcdd6'
 title: 'Casco antiguo de Colmar: Guía de viaje (4,8★)'
 description: 'El casco antiguo de Colmar, centrado en la Rue des Tanneurs y los canales de la "Petite Venise", es el gran atractivo de la ciudad y merece fácilmente medio día o un día entero a pie. 4,8★ (2.819 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El casco antiguo de Colmar, centrado en la Rue des Tanneurs y los canales de la "Petite Venise", es el gran atractivo de la ciudad y merece fácilmente medio día o un día entero a pie. Es un lugar muy conocido y concurrido, especialmente en verano y durante los mercados navideños, así que conviene ir a primera hora de la mañana o a última hora de la tarde. Todo se concentra en un núcleo compacto y fácil de recorrer a pie, por lo que no hace falta coche una vez dentro.
@@ -41,7 +41,7 @@ Llegar justo a la apertura, antes de que aparezcan los autobuses de excursión d
 
 ## El paseo en barca, y cuándo conviene saltárselo
 
-Pequeñas barcas de fondo plano realizan breves recorridos guiados por el Lauch a través de la Petite Venise, con salida desde un embarcadero cerca del Quai de la Poissonnerie. Es una manera agradable de ver los lados de las casas que dan al canal, imposibles de apreciar del todo desde la calle, ya que muchas se construyeron con el agua, y no la calle, como su verdadera entrada principal.
+Pequeñas barcas de fondo plano realizan breves recorridos guiados por el Lauch a través de la Petite Venise, con salida desde un embarcadero al pie del Pont Saint-Pierre. Es una manera agradable de ver los lados de las casas que dan al canal, imposibles de apreciar del todo desde la calle, ya que muchas se construyeron con el agua, y no la calle, como su verdadera entrada principal.
 
 Las colas para las barcas crecen rápido en cuanto llegan los grupos turísticos, y en una tarde calurosa la espera puede durar más que el propio paseo. Para quien prefiera caminar, los senderos a lo largo de ambas orillas ofrecen vistas casi idénticas de forma gratuita, solo desde un ángulo algo distinto.
 

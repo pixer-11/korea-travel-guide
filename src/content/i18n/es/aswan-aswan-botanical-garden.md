@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-aswan-botanical-garden
-srcHash: '367d17df04c0'
+srcHash: '4aa810d68e38'
 title: 'Jardín Botánico de Asuán: guía de viaje (4.4★)'
 description: 'El Jardín Botánico de Asuán ocupa toda la isla Kitchener, en pleno Nilo y justo al oeste de la isla Elefantina. 4.4★ (2,436 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Jardín Botánico de Asuán ocupa toda la isla Kitchener, situada en el Nilo justo al oeste de la isla Elefantina. Solo se llega en barco: en faluca o en lancha desde la Corniche, o con un breve trayecto desde Elefantina. Abre de 8am a 5pm. Los momentos más tranquilos son de 8am a 11am entre semana y de 8am a 9am los fines de semana, así que conviene salir temprano.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre una y dos horas en la isla, más la travesía en barco de ida y vuelta. Si va en faluca y sopla poco viento, cuente con algo más de tiempo.
   - q: ¿Qué otros lugares cercanos se pueden combinar con la visita?
-    a: La isla Elefantina está justo al lado. En la orilla occidental se encuentran las Tumbas de los Nobles de Qubbet el-Hawa, el Mausoleo del Aga Khan y el Monasterio de San Simeón, que pueden enlazarse en una sola excursión en barco. El Museo Nubio queda de vuelta en la orilla oriental.
+    a: La isla Elefantina está justo al lado. En la orilla occidental se encuentran las Tumbas de los Nobles de Qubbet el-Hawa, el Mausoleo del Aga Khan y el Monasterio de San Simeón, que pueden enlazarse en una sola excursión en barco. El interior del mausoleo está cerrado al público, así que se ve desde fuera. El Museo Nubio queda de vuelta en la orilla oriental.
 ---
 
 ## Una isla a la que se llega a vela
@@ -83,7 +83,7 @@ El jardín se encuentra rodeado de algunos de los mejores puntos de interés flu
 
 - **Isla Elefantina**, justo al lado, con aldeas nubias y ruinas antiguas
 - **Tumbas de los Nobles (Qubbet el-Hawa)**, excavadas en el acantilado de la orilla occidental, con vistas sobre el jardín
-- **Mausoleo del Aga Khan**, en la ladera de la orilla occidental, hacia el sur
+- **Mausoleo del Aga Khan**, en la ladera de la orilla occidental, hacia el sur; solo se puede ver por fuera
 - **Monasterio de San Simeón**, al que se sube a pie o en camello desde la orilla occidental
 - **Museo Nubio**, de vuelta en la orilla oriental, dedicado a los pueblos de este tramo del Nilo
 

@@ -43,7 +43,7 @@ faq:
     a: Yes. Picnics on the lawns are common, and there are cafés inside the garden too. Leave alcohol, barbecues and balls at home, because the garden doesn't allow them. Take your rubbish with you when bins are full.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Glass, iron and a rainforest under a dome
@@ -66,7 +66,7 @@ Dotted between these are cafés. Most visitors loop the eastern half first and f
 
 ## Getting in off North Terrace
 
-Walk east along North Terrace past the Art Gallery and the University of Adelaide. The main gate is at the far end, near the corner of Botanic Road. The city tram now runs along North Terrace to a Botanic Garden stop, and the free City Connector bus loops nearby. From the Adelaide Railway Station, the walk takes about 20 minutes.
+Walk east along North Terrace past the Art Gallery and Adelaide University. The main gate is at the far end, near the corner of Botanic Road. The city tram now runs along North Terrace to a Botanic Garden stop, and the free City Connector bus loops nearby. From the Adelaide Railway Station, the walk takes about 20 minutes.
 
 Some tips for the visit itself:
 

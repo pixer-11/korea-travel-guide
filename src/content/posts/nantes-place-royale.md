@@ -74,48 +74,35 @@ quickAnswer: >-
   calmest stretch if you want the square to yourself.
 faq:
   - q: Where exactly is Place Royale in Nantes?
-    a: >-
-      It's at 5 Place Félix Fournier in central Nantes, one tram stop from
-      Commerce station on lines 1, 2 or 3, and a short walk from Rue Crébillon
-      and the Passage Pommeraye.
+    a: It's in central Nantes, a short walk from Commerce tram stop on lines 1, 2 and 3, at the start of Rue Crébillon and near the Passage Pommeraye.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's a public pedestrian square, open 24 hours every day with free
-      access at all times.
+    a: No, it's a public pedestrian square, open 24 hours every day with free access at all times.
   - q: When is Place Royale least crowded?
-    a: >-
-      Weekend mornings between 7am and 8am are the quietest window. Weekends
-      from around noon to 8pm are busiest, when the surrounding shopping streets
-      are at their peak.
+    a: Weekend mornings between 7am and 8am are the quietest window. Weekends from around noon to 8pm are busiest, when the surrounding shopping streets are at their peak.
   - q: How long should I spend there?
-    a: >-
-      Ten to fifteen minutes covers the square and fountain; allow half an hour
-      if you want to sit at a nearby café terrace as well.
+    a: Ten to fifteen minutes covers the square and fountain; allow half an hour if you want to sit at a nearby café terrace as well.
   - q: Is Place Royale worth visiting if I only have a day in Nantes?
-    a: >-
-      It's best treated as a stop on a walking route between the Château des
-      Ducs de Bretagne and Place Graslin rather than a standalone destination,
-      since it's a small square rather than a major sight in itself.
+    a: It's best treated as a stop on a walking route between the Château des Ducs de Bretagne and Place Graslin rather than a standalone destination, since it's a small square rather than a major sight in itself.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2027-01-01'
 ---
 
-Place Royale sits at the point where Nantes' medieval core meets its 18th-century rebuild, a flat expanse of pale stone framed by symmetrical facades with wrought-iron balconies. It was laid out under Louis XV and rebuilt after wartime bombing damaged it in 1943, so what you're looking at is a careful postwar restoration of an 18th-century design rather than an untouched original. That doesn't make it feel fake; the proportions and the mansard roofs still read as classic Nantes.
+Place Royale sits at the point where Nantes' medieval core meets its 18th-century rebuild, a flat expanse of pale stone framed by symmetrical facades with wrought-iron balconies. It was designed by Mathurin Crucy in 1786, laid out from 1790 and rebuilt after wartime bombing damaged it in 1943, so what you're looking at is a careful postwar restoration of an 18th-century design rather than an untouched original. That doesn't make it feel fake; the proportions and the mansard roofs still read as classic Nantes.
 
-The square's centerpiece is its fountain, carved from white stone and populated with reclining figures representing the Loire and the rivers that feed it, the Erdre, the Sèvre and the Cher among them. A statue of the city herself, crowned, sits above the group. It's a piece of civic mythology carved in stone rather than a plaque, and it rewards a slow circle on foot rather than a glance from the edge.
+The square's centerpiece is its fountain, with granite basins, a white marble figure of Nantes and bronze figures of the Loire and its tributaries, the Erdre, the Sèvre, the Cher and the Loiret. The marble figure, the city herself wearing a crown, stands above the group. It's a piece of civic mythology in marble and bronze rather than a plaque, and it rewards a slow circle on foot rather than a glance from the edge.
 
 ## Finding it on foot
 
-The square sits at 5 Place Félix Fournier, in the pedestrianized heart of central Nantes. It connects directly to Rue Crébillon, the city's main shopping street, and sits within a few minutes' walk of the covered Passage Pommeraye and the Bouffay quarter's tangle of half-timbered lanes.
+The square sits in the pedestrianized heart of central Nantes. It connects directly to Rue Crébillon, the city's main shopping street, and sits within a few minutes' walk of the covered Passage Pommeraye and the Bouffay quarter's tangle of half-timbered lanes.
 
-If you're coming by tram, Ligne 1, 2 or 3 all stop at Commerce, one stop from the square. From there it's a flat, five-minute walk up Rue Crébillon. There's no dedicated parking at the square itself since it's fully pedestrian; the nearest public garages are around Commerce and Graslin.
+If you're coming by tram, Ligne 1, 2 or 3 all stop at Commerce, a short walk from the square. From there it's a flat, five-minute walk. There's no dedicated parking at the square itself since it's fully pedestrian; the nearest public garages are around Commerce and Graslin.
 
 ## The fountain's mythology, decoded
 
-Each figure around the base corresponds to a real river in the Loire-Atlantique region, not an abstract allegory. Locals sometimes call it the "fountain of the rivers" rather than by its official name, because the personifications are so literal.
+Each of the large river figures stands for a real river, either the Loire or one of its tributaries. Locals sometimes call it the "fountain of the rivers" rather than by its official name, because the personifications are so literal.
 
-Take the full loop around the basin rather than viewing it from one bench. The carving changes character depending on which side you're on, from muscular river-gods on one face to a more restrained civic figure on another. Early morning light is the easiest time to actually see the detail, since the stone can look flat and washed out under a midday sun.
+Take the full loop around the basin rather than viewing it from one bench. The carving changes character depending on which side you're on, from muscular river-gods on one face to a more restrained civic figure on another. Early morning light is the easiest time to actually see the detail, since the figures can look flat and washed out under a midday sun.
 
 ## When the square empties out
 
@@ -140,6 +127,6 @@ A few practical notes for blending in rather than standing out:
 
 ## Nearby, worth combining
 
-Because Place Royale is a junction rather than an endpoint, it pairs naturally with a short walking loop. The Passage Pommeraye, a covered 19th-century shopping arcade with a sculpted double staircase, is a few minutes north. Place Graslin, home to the Nantes opera house and the art deco brasserie La Cigale, is a similar distance the other way.
+Because Place Royale is a junction rather than an endpoint, it pairs naturally with a short walking loop. The Passage Pommeraye, a covered 19th-century shopping arcade with a sculpted double staircase, is a few minutes south-west. Place Graslin, home to the Nantes opera house and the Art Nouveau brasserie La Cigale, is a little further west, at the top of Rue Crébillon.
 
 Give the square itself ten to fifteen minutes if you're just passing through, or build in half an hour if you want to sit at a terrace and watch the fountain change light as the afternoon wears on. It works well as the midpoint of a longer stroll between the château and the Loire riverside rather than a stop you plan a whole visit around.

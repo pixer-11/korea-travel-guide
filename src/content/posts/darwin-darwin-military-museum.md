@@ -59,36 +59,18 @@ quickAnswer: >-
   2pm on weekends, the museum's busiest window.
 faq:
   - q: When is the quietest time to visit Darwin Military Museum?
-    a: >-
-      Crowds are lightest from 3pm–4pm on weekdays and Saturdays, and on
-      Sundays the forecast flags no standout quiet hour. Avoid weekends from
-      11am to 2pm, the busiest window. Check the official website for current
-      opening hours before you go.
+    a: Crowds are lightest from 3pm–4pm on weekdays and Saturdays, and on Sundays no hour stands out as quiet. Avoid weekends from 11am to 2pm, the busiest window. Check the official website for current opening hours before you go.
   - q: How long should I spend at the museum?
-    a: >-
-      Plan on two to three hours. Give the Defence of Darwin Experience at least
-      an hour, then leave time for the outdoor displays and the wartime
-      structures on the grounds.
+    a: Plan on two to three hours. Give the Defence of Darwin Experience at least an hour, then leave time for the outdoor displays and the wartime structures on the grounds.
   - q: How do I get to Darwin Military Museum from the city?
-    a: >-
-      It's at 5434 Alec Fong Lim Dr in the East Point Reserve, a short drive
-      north of the CBD via Fannie Bay, with parking on site. You can also cycle
-      the coastal shared path or take a taxi or rideshare. Check current bus
-      routes before relying on public transport.
+    a: It's at 5434 Alec Fong Lim Dr in the East Point Reserve, a short drive north of the CBD via Fannie Bay, with parking on site. You can also cycle the coastal shared path or take a taxi or rideshare. Check current bus routes before relying on public transport.
   - q: Is the Defence of Darwin Experience suitable for children?
-    a: >-
-      School-age children usually get a lot from it, but the multimedia gallery
-      about the 1942 bombing raids includes loud, confronting audiovisual
-      material. Parents of young children may want to preview it first.
+    a: School-age children usually get a lot from it, but the multimedia gallery about the 1942 bombing raids includes loud, confronting audiovisual material. Parents of young children may want to preview it first.
   - q: What else is near the museum?
-    a: >-
-      The surrounding East Point Reserve has coastal paths, Lake Alexander for
-      swimming and wallabies grazing in the late afternoon. Fannie Bay Gaol, the
-      Museum and Art Gallery of the Northern Territory and Mindil Beach are all
-      a short drive back towards the city.
+    a: The surrounding East Point Reserve has coastal paths, Lake Alexander for swimming and wallabies grazing in the late afternoon. Fannie Bay Gaol, the Museum and Art Gallery of the Northern Territory and Mindil Beach are all a short drive back towards the city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-29'
+updatedDate: '2027-01-01'
 ---
 Out at East Point, the city drops away behind you and the road runs past grass, mangroves and the flat water of Fannie Bay. Then concrete appears among the trees: gun emplacements and bunkers built to face the Timor Sea. The Darwin Military Museum is built around them. You are standing on ground that was actually defended, and that shapes the whole visit.
 
@@ -118,7 +100,7 @@ If your trip falls in mid-February, check local event listings for commemorative
 
 ## Timing your visit around the crowds
 
-Typical foot traffic makes the choice simple. The museum opens from 9:30am to 4pm on weekdays and Saturdays, and 10am–3pm on Sundays. Even within those hours, the busiest stretch on weekends tends to be late morning into early afternoon, when you can end up queuing for screens in the multimedia gallery.
+Typical foot traffic makes the choice simple. The museum opens from 9:30am to 4pm on weekdays and Saturdays, and 10am–3pm on Sundays and public holidays. It closes on New Year's Day, Good Friday and over Christmas. Even within those hours, the busiest stretch on weekends tends to be late morning into early afternoon, when you can end up queuing for screens in the multimedia gallery.
 
 Check the museum's official website for the most current opening hours before you set out. Climate matters too. The dry season, roughly May to October, is the comfortable time to walk the outdoor displays. In the wet season, see the outdoor yard first thing, before the heat peaks.
 

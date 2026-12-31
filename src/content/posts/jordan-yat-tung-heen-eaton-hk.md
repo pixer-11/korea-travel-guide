@@ -63,14 +63,14 @@ faq:
   - q: When is the quietest time to visit?
     a: On weekends, 10am to 11am right after opening is the calmest window. Try to avoid noon to 10pm on Saturdays and Sundays, which is the busiest stretch.
   - q: How do I get there by MTR?
-    a: Take the Tsuen Wan Line to Jordan Station and leave via Exit C2, which puts you right by Eaton HK's entrance at 380 Nathan Road. The restaurant is on Level B2.
+    a: Take the Tsuen Wan Line to Jordan Station and leave via Exit B2. Eaton HK, at 380 Nathan Road, is about five minutes' walk away. The restaurant is on Level B2.
   - q: How long should I plan for a meal here?
     a: Budget around two hours for a proper dim sum lunch, and longer for a multi-course dinner, especially if you've ordered roast goose in advance.
   - q: Is it expensive?
     a: It sits in the mid-range to pricier bracket for Cantonese dining in Hong Kong, reflecting the quality of ingredients and the hotel setting, not a budget dim sum spot, but not the city's most extravagant either.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -92,7 +92,7 @@ Portions are generous by Hong Kong dim-sum standards, and the kitchen doesn't ru
 
 ## Getting there
 
-The restaurant sits inside Eaton HK at 380 Nathan Road, in Jordan. Take the MTR to Jordan Station (Tsuen Wan Line) and use Exit C2, which puts you almost directly outside the hotel entrance.
+The restaurant sits inside Eaton HK at 380 Nathan Road, in Jordan. Take the MTR to Jordan Station (Tsuen Wan Line) and use Exit B2; the hotel is about a five-minute walk away.
 
 Walk into the lobby and head down to Level B2. Staff at the door can point you to the lift if you miss the signage. From Tsim Sha Tsui, it's a fifteen-minute walk up Nathan Road past the neon-lit shopfronts if you'd rather stroll than ride.
 

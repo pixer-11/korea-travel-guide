@@ -71,9 +71,10 @@ faq:
   - q: How long should I spend there?
     a: Allow one to two hours on the island, plus the boat crossing each way. Give yourself more time if you're going by felucca and the wind is light.
   - q: What else can I combine it with nearby?
-    a: Elephantine Island is right next door. The Tombs of the Nobles at Qubbet el-Hawa, the Aga Khan Mausoleum and the Monastery of St Simeon are all on the west bank, and one boat trip can link them up. The Nubian Museum is back on the east bank.
+    a: Elephantine Island is right next door. The Tombs of the Nobles at Qubbet el-Hawa, the Aga Khan Mausoleum and the Monastery of St Simeon are all on the west bank, and one boat trip can link them up. The mausoleum's interior is closed to the public, so you see it from outside. The Nubian Museum is back on the east bank.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## An island you reach under sail
 
@@ -140,7 +141,7 @@ The garden sits among several of Aswan's best river sights, so one boat can link
 
 - **Elephantine Island**, right next door, has Nubian villages and ancient ruins
 - **Tombs of the Nobles (Qubbet el-Hawa)** are cut into the west-bank cliff, with views back over the garden
-- **Aga Khan Mausoleum** stands on the west-bank hillside to the south
+- **Aga Khan Mausoleum** stands on the west-bank hillside to the south, to be seen from outside only
 - **Monastery of St Simeon** is reached by a walk or a camel ride up from the west bank
 - **Nubian Museum**, back on the east bank, covers the people of this stretch of the Nile
 

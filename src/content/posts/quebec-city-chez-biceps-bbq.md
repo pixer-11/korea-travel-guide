@@ -55,9 +55,9 @@ tags:
 quickAnswer: Chez Biceps BBQ is a wood-panelled barbecue restaurant on Boulevard Henri-Bourassa in Quebec City's Charlesbourg area, serving down-home barbecue plates with microbrews and a long whisky list. It is open for dinner only, Wednesday to Saturday from 5pm to 10pm. Saturday is busy for the whole 5pm–10pm service, so go on a Wednesday or Thursday if you can.
 faq:
   - q: When is the quietest time to go to Chez Biceps BBQ?
-    a: The forecast shows the weekend busy for the whole 5pm–10pm service, and Saturday is the only weekend night it opens. Wednesday or Thursday is the better choice. If you're walking in, arrive right at 5pm.
+    a: The weekend is busy for the whole 5pm–10pm service, and Saturday is the only weekend night it opens. Wednesday or Thursday is the better choice. If you're walking in, arrive right at 5pm.
   - q: What days is Chez Biceps BBQ open?
-    a: It serves dinner from 5pm to 10pm, Wednesday to Saturday. It is closed Sunday, Monday and Tuesday. Check the current listing before you go, since hours can change.
+    a: It serves dinner from 5pm to 10pm, Wednesday to Saturday. It is closed Sunday, Monday and Tuesday. Hours can change, so check before you go.
   - q: How do I get there from Old Québec?
     a: It's at 5151 Boulevard Henri-Bourassa, north of the centre, roughly a 15–20 minute drive. A taxi, a ride-hailing app or your own car is easiest. RTC buses serve the area, but check the RTC trip planner for evening service.
   - q: Do I need a reservation?
@@ -66,6 +66,7 @@ faq:
     a: Plan on an unhurried dinner of an hour and a half or more, plus the trip each way. Allow longer if you want to try the microbrews or the whisky list.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A barbecue room north of the walls
@@ -76,7 +77,7 @@ What you get is a cosy dining room panelled in wood, plates of down-home barbecu
 
 ## What lands on the table
 
-You come here for barbecue plates. Smoked meat with sides is the format, and it is food meant for an evening, not a quick bite. The menu changes, so read what's offered when you sit down rather than arriving set on one cut.
+You come here for barbecue plates. Smoked meat with sides is the format, and it is food meant for an evening, not a quick bite. The chef likes to keep the menu steady, with Texas-style brisket, ribs, short ribs and fried chicken among the fixtures.
 
 Two things are worth planning around:
 
@@ -95,11 +96,11 @@ RTC city buses do run up into Charlesbourg. Routes and evening frequency change,
 
 The kitchen is open only four nights a week, so demand piles up. It serves Wednesday to Saturday, 5pm–10pm, and it is closed Sunday, Monday and Tuesday. Those hours can change, so check them before you set off, especially around holidays.
 
-The crowd forecast shows the weekend busy for the whole service, from 5pm to 10pm. Saturday is the only weekend night it opens, and that's when you're most likely to wait or be turned away. Wednesday and Thursday are the better bet.
+The weekend is busy for the whole service, from 5pm to 10pm. Saturday is the only weekend night it opens, and that's when you're most likely to wait or be turned away. Wednesday and Thursday are the better bet.
 
 A few habits help here:
 
-- **Book ahead** if the restaurant takes reservations. Call or check its online listing a few days out, especially for groups.
+- **Book ahead** if the restaurant takes reservations. Call a few days out, especially for groups.
 - **Arrive at 5pm** if you're walking in. Getting there at opening gives you the best chance before tables fill.
 - **Allow time.** Barbecue, beer and a whisky after don't fit in 45 minutes.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jordan-yat-tung-heen-eaton-hk
-srcHash: 'b8cb021f6620'
+srcHash: 'd5cbb5c2f530'
 title: 'Yat Tung Heen - Eaton HK: dónde comer en Jordan (4.2★)'
 description: En el sótano del hotel Eaton HK, sobre Nathan Road, se esconde Yat Tung Heen, un aclamado restaurante cantonés célebre por su refinado dim sum y por clásicos de cocción lenta como el ganso asado. Con 4.2★ (2,278 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el sótano del hotel Eaton HK, sobre Nathan Road, se esconde Yat Tung Heen, un aclamado restaurante cantonés célebre por su refinado dim sum y por clásicos de cocción lenta como el ganso asado. Es muy conocido y suele estar lleno, así que, si quiere conseguir mesa sin esperar, lo ideal es ir el fin de semana entre las 10am y las 11am. Los sábados y domingos conviene no presentarse entre el mediodía y las 10pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Los fines de semana, la franja más calmada va de las 10am a las 11am, justo después de la apertura. Los sábados y domingos es mejor evitar el periodo de mayor afluencia, que se extiende del mediodía a las 10pm.
   - q: ¿Cómo se llega en MTR?
-    a: Tome la línea Tsuen Wan hasta la estación de Jordan y salga por la salida C2, que desemboca junto a la entrada del Eaton HK, en el 380 de Nathan Road. El restaurante se encuentra en la planta B2.
+    a: Tome la línea Tsuen Wan hasta la estación de Jordan y salga por la salida B2. El Eaton HK, en el 380 de Nathan Road, está a unos cinco minutos a pie. El restaurante se encuentra en la planta B2.
   - q: ¿Cuánto tiempo conviene reservar para la comida?
     a: Para un buen almuerzo de dim sum, calcule unas dos horas. Una cena de varios platos lleva más tiempo, especialmente si ha encargado ganso asado con antelación.
   - q: ¿Es caro?
@@ -37,7 +37,7 @@ Para lo que es habitual en el dim sum de Hong Kong, las raciones son generosas, 
 
 ## Cómo llegar
 
-El restaurante se encuentra dentro del Eaton HK, en el 380 de Nathan Road, en el barrio de Jordan. En MTR, baje en la estación de Jordan (línea Tsuen Wan) y utilice la salida C2, que le deja prácticamente ante la entrada del hotel.
+El restaurante se encuentra dentro del Eaton HK, en el 380 de Nathan Road, en el barrio de Jordan. En MTR, baje en la estación de Jordan (línea Tsuen Wan) y utilice la salida B2; el hotel está a unos cinco minutos a pie.
 
 Una vez en el vestíbulo, baje hasta la planta B2. Si no ve la señalización, el personal de la puerta le indicará dónde está el ascensor. Quien prefiera pasear puede venir a pie desde Tsim Sha Tsui: son quince minutos subiendo por Nathan Road entre escaparates iluminados con neón.
 

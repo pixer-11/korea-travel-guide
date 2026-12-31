@@ -4158,7 +4158,7 @@
   "at": "2026-08-15T03:27:15.053Z"
  },
  "es/lyon-cafe-joyeux": {
-  "hash": "0386af66b2bc",
+  "hash": "679a14919fbf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11347,7 +11347,7 @@
   "at": "2026-08-15T02:58:58.908Z"
  },
  "ja/lyon-cafe-joyeux": {
-  "hash": "de930f01b362",
+  "hash": "2085d48569c5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18459,7 +18459,7 @@
   "at": "2026-08-15T02:25:04.371Z"
  },
  "ko/lyon-cafe-joyeux": {
-  "hash": "2c5c9e11ee44",
+  "hash": "0dfa6045a263",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25249,7 +25249,7 @@
   "at": "2026-08-16T11:21:11.090Z"
  },
  "zh/lyon-cafe-joyeux": {
-  "hash": "a5eedaa0d3af",
+  "hash": "23bad42b3609",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28448,21 +28448,21 @@
   "at": "2026-09-23T12:54:14.094Z"
  },
  "es/kep-popokvil-waterfall": {
-  "hash": "8f18baf1bf23",
+  "hash": "c7177d260f9e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "ja/kep-popokvil-waterfall": {
-  "hash": "19bb37539345",
+  "hash": "f8db1be55836",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "zh/kep-popokvil-waterfall": {
-  "hash": "9577eaee4c70",
+  "hash": "561e9084cefa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -29225,7 +29225,7 @@
   "at": "2026-09-28T17:13:43.198Z"
  },
  "ko/adelaide-adelaide-botanic-garden": {
-  "hash": "43f566cdb229",
+  "hash": "5522b9ff9b7c",
   "score": 0,
   "registerBreak": false,
   "worst": "",
@@ -29666,7 +29666,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/adelaide-south-australian-museum": {
-  "hash": "94be5dbe66fb",
+  "hash": "e0d7973ee064",
   "score": 0,
   "registerBreak": false,
   "worst": "",
@@ -34342,7 +34342,7 @@
   "at": "2026-10-12T16:52:18.528Z"
  },
  "ko/kep-popokvil-waterfall": {
-  "hash": "bd7d58afd52a",
+  "hash": "42aa6385b270",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -40509,7 +40509,7 @@
   "at": "2026-11-23T07:43:37.508Z"
  },
  "ko/adelaide-art-gallery-of-south-australia": {
-  "hash": "cfc4433405c0",
+  "hash": "4b17431b6f0a",
   "score": 1,
   "registerBreak": false,
   "worst": "이 건물은 미리 동선을 짜 두고 갈수록 얻는 것이 많습니다.",

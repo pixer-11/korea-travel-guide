@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-pre-rup-temple
-srcHash: '9bfb99fa0b50'
+srcHash: '6b21e405a319'
 title: 'Templo de Pre Rup: Guía de Viaje de Siem Reap (4.7★)'
 description: 'El templo de Pre Rup se encuentra en el Parque Arqueológico de Angkor, al este de Angkor Thom, abierto todos los días de 6:00 a 19:00, y es uno de los mejores miradores para ver el atardecer de todo el complejo. 4.7★ (3.151 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo de Pre Rup se encuentra en el Parque Arqueológico de Angkor, al este de Angkor Thom, abierto todos los días de 6:00 a 19:00, y es uno de los mejores miradores para ver el atardecer de todo el complejo. Calcule entre 45 y 60 minutos de visita, use calzado con el que pueda subir escalones empinados de laterita y llegue antes de las 4:30 p.m. si quiere un lugar en la terraza superior antes de que se llene de gente. Está incluido en el Angkor Pass estándar, sin necesidad de entrada aparte.
@@ -41,7 +41,7 @@ Antes de ir, tenga en cuenta lo siguiente:
 
 ## Lo que se puede ver
 
-Los dos niveles inferiores corresponden a muros de recinto y bibliotecas, construidos en ladrillo y suavizados por nueve siglos de monzones. A medida que se sube, las talladuras se vuelven más nítidas: los dinteles sobre las puertas todavía muestran huellas de deidades hindúes, figuras guardianas y motivos florales esculpidos en arenisca.
+Los niveles inferiores albergan muros de recinto y bibliotecas de laterita, suavizados por más de diez siglos de monzones. A medida que se sube, las talladuras se vuelven más nítidas: los dinteles sobre las puertas todavía muestran huellas de deidades hindúes, figuras guardianas y motivos florales esculpidos en arenisca.
 
 Las cinco torres centrales, dispuestas en forma de quincunce, son la gran recompensa de la subida. Desde la plataforma superior se despliega una vista amplia y despejada sobre el dosel del bosque circundante, verde y llano en todas direcciones.
 
@@ -49,7 +49,7 @@ Conviene fijarse en las falsas puertas talladas en tres de los cuatro lados de c
 
 ## Cuándo ir
 
-El atardecer es el gran atractivo, y con razón: el ladrillo orientado hacia el este capta la luz baja del sol de una manera que pocos templos de Angkor logran igualar. En un día normal, conviene llegar antes de las 4:30 p.m. para asegurarse un lugar en la plataforma superior antes de que los autobuses de turistas terminen de vaciarse.
+El atardecer es el gran atractivo, y con razón: el ladrillo rojizo y la laterita resplandecen con la luz baja del sol de una manera que pocos templos de Angkor logran igualar. En un día normal, conviene llegar antes de las 4:30 p.m. para asegurarse un lugar en la plataforma superior antes de que los autobuses de turistas terminen de vaciarse.
 
 Si las multitudes no son lo suyo, conviene invertir el plan y visitar el templo a primera hora de apertura. La luz de la mañana es más suave, la piedra se siente fresca bajo los pies y es probable que en la terraza superior solo se encuentre con un puñado de fotógrafos en lugar de cientos de personas.
 

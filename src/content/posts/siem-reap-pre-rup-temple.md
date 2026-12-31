@@ -64,7 +64,7 @@ faq:
     a: Yes, its brick-and-sandstone temple-mountain design and panoramic upper terrace feel distinct from Angkor Wat's moat-and-gallery layout, especially at sunset.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Pre Rup Earns Its Reputation
@@ -90,7 +90,7 @@ A few practical notes before you go:
 
 ## What You'll Actually See
 
-The bottom two tiers are enclosure walls and libraries, brick-built and softened by nine centuries of monsoons. Climb higher and the carving gets sharper, lintels over doorways still show traces of Hindu deities, guardian figures, and floral motifs cut into sandstone.
+The lower levels hold laterite enclosure walls and libraries, softened by more than ten centuries of monsoons. Climb higher and the carving gets sharper, lintels over doorways still show traces of Hindu deities, guardian figures, and floral motifs cut into sandstone.
 
 The five central towers, arranged in a quincunx pattern, are the payoff. From the top platform you get a wide, unobstructed view across the surrounding forest canopy, flat and green in every direction.
 
@@ -98,7 +98,7 @@ Look for the false doors carved into three sides of each tower, only the east-fa
 
 ## When to Go
 
-Sunset is the obvious draw, and for good reason, the eastward-facing brick catches low sun in a way few other Angkor temples manage. Arrive by 4:30pm on a normal day to claim a spot on the upper platform before the tour buses empty out.
+Sunset is the obvious draw, and for good reason, the reddish brick and laterite glow in the low sun in a way few other Angkor temples manage. Arrive by 4:30pm on a normal day to claim a spot on the upper platform before the tour buses empty out.
 
 If crowds aren't your thing, flip the script and go at opening. Early morning light is softer, the stone is cool underfoot, and you'll likely share the upper terrace with a handful of photographers instead of a few hundred people.
 

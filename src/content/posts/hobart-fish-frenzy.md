@@ -24,24 +24,15 @@ gallery:
 place:
   id: ChIJQYWSj4Z1bqoRpRynZXms_Yk
   name: Fish Frenzy
-  address: 'Elizabeth Street Pier, Hobart TAS 7000, Australia'
+  address: Elizabeth Street Pier, Hobart TAS 7000, Australia
   rating: 4.3
   userRatingsTotal: 2295
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9943293189700394149&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9943293189700394149&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -42.883831
   lng: 147.3333366
   phone: +61 3 6231 2134
-  openingHours:
-    - 'Monday: 11:30 AM – 7:45 PM'
-    - 'Tuesday: 11:30 AM – 7:45 PM'
-    - 'Wednesday: 11:30 AM – 7:45 PM'
-    - 'Thursday: 11:30 AM – 7:45 PM'
-    - 'Friday: 11:30 AM – 8:15 PM'
-    - 'Saturday: 11:30 AM – 8:15 PM'
-    - 'Sunday: 11:30 AM – 7:45 PM'
   busyness:
     updated: 2026-10-01T00:00:00.000Z
     weekdayQuiet:
@@ -55,6 +46,7 @@ place:
       - 18
       - 19
     venueId: ven_6b595f736d585a6e795270526f7162315a346a535759514a496843
+  hoursOmitted: Closing time differs between sources, see the guide
 tags:
   - hobart
   - street food
@@ -65,30 +57,18 @@ quickAnswer: >-
   and 5pm. Avoid weekends from 12pm to 8pm, which is the busy stretch.
 faq:
   - q: When is the quietest time to visit Fish Frenzy?
-    a: >-
-      Weekdays between 3pm and 5pm. On weekends it's busiest from 12pm to 8pm,
-      so if you're coming on a Saturday or Sunday, aim for opening at 11:30am.
+    a: Weekdays between 3pm and 5pm. On weekends it's busiest from 12pm to 8pm, so if you're coming on a Saturday or Sunday, aim for opening at 11:30am.
   - q: What are Fish Frenzy's opening hours?
-    a: >-
-      It opens at 11:30am every day. It closes at 7:45pm Sunday to Thursday and
-      at 8:15pm on Fridays and Saturdays.
+    a: It opens at 11:30am every day. The restaurant's website gives 9pm as the closing time, but other published hours end around 8pm, so arrive by 7:30pm to be safe.
   - q: Where exactly is Fish Frenzy?
-    a: >-
-      On Elizabeth Street Pier in Sullivans Cove, at the bottom of Elizabeth
-      Street. It's next to Constitution Dock and a short walk from Salamanca
-      Place and Brooke Street Pier.
+    a: On Elizabeth Street Pier in Sullivans Cove, at the bottom of Elizabeth Street. It's next to Constitution Dock and a short walk from Salamanca Place and Brooke Street Pier.
   - q: How long should I allow?
-    a: >-
-      About 45 minutes to an hour for the meal. Allow longer if you want to walk
-      the docks or carry on to Salamanca Place.
+    a: About 45 minutes to an hour for the meal. Allow longer if you want to walk the docks or carry on to Salamanca Place.
   - q: Can I combine it with Salamanca Market?
-    a: >-
-      Yes. The market runs on Saturdays at Salamanca Place, a few minutes' walk
-      away. Eat early, close to the 11:30am opening, before the weekend crowds
-      arrive at noon.
+    a: Yes. The market runs on Saturdays at Salamanca Place, a few minutes' walk away. Eat early, close to the 11:30am opening, before the weekend crowds arrive at noon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2027-01-01'
 ---
 
 ## On the pier, over the water
@@ -112,9 +92,9 @@ Parking around the waterfront is metered and fills up on weekends. Read the sign
 
 ## Timing your fish and chips
 
-The kitchen opens at 11:30am every day. Most days it closes at 7:45pm, and on Fridays and Saturdays it stays open until 8:15pm. There's no weekly closing day.
+It opens at 11:30am every day. The restaurant's website says it stays open until 9pm, while other published hours end around 8pm, so don't leave dinner until late. There's no weekly closing day.
 
-Weekdays between 3pm and 5pm are the quietest, which suits a late lunch or an early bite after the museums. Try to avoid weekends from 12pm to 8pm. That covers almost every hour the doors are open, and it's when tables are hardest to get. If you're coming on a Saturday with Salamanca Market in the plan, eat first: arriving close to 11:30am puts you ahead of the noon rush.
+Weekdays between 3pm and 5pm are the quietest, which suits a late lunch or an early bite after the museums. Try to avoid weekends from 12pm to 8pm. That covers most of the day, and it's when tables are hardest to get. If you're coming on a Saturday with Salamanca Market in the plan, eat first: arriving close to 11:30am puts you ahead of the noon rush.
 
 Allow 45 minutes to an hour to eat. Add time for a walk along the docks afterwards.
 

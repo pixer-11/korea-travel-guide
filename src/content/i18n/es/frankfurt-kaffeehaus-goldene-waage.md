@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-kaffeehaus-goldene-waage
-srcHash: '9ceb83ddfcc5'
+srcHash: 'bce761b00d2b'
 title: 'Kaffeehaus Goldene Waage: guía de viaje de Fráncfort (4.6★)'
 description: En Markt 5, dentro de una casa renacentista de entramado de madera frente a la catedral, se encuentra Kaffeehaus Goldene Waage, un café de precio medio en el reconstruido casco antiguo de Fráncfort (Neue Altstadt). Con una valoración de 4.6★ en 1,927 reseñas, le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En el reconstruido casco antiguo de Fráncfort (Neue Altstadt), en Markt 5, se halla Kaffeehaus Goldene Waage, un café de precio medio instalado en una casa renacentista de entramado de madera frente a la catedral. Abre todos los días a las 11am y cierra a las 7pm; los sábados, a las 7:30pm. Los fines de semana, la franja más tranquila va de 11am a 12pm, mientras que de 12pm a 7pm hay mucha afluencia. Si quiere conseguir mesa sin esperar, conviene llegar a la hora de apertura.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es un edificio histórico?
     a: Es una reconstrucción fiel. La casa original de entramado de madera se levantó en 1618–1619 para el comerciante neerlandés Abraham van Hamel y quedó destruida en 1944. Se reconstruyó dentro del proyecto DomRömer, con el que se completó la Neue Altstadt en 2018.
   - q: ¿Qué más hay cerca?
-    a: Al otro lado del callejón se alza la catedral imperial de San Bartolomé (Kaiserdom St. Bartholomäus). A pocos minutos a pie se encuentran el Römerberg, la plaza Hühnermarkt con su fuente de Stoltze y la Schirn Kunsthalle. La pasarela Eiserner Steg, que cruza el Meno, queda a unos cinco minutos hacia el sur.
+    a: Al otro lado del callejón se alza la catedral imperial de San Bartolomé (Kaiserdom St. Bartholomäus). A pocos minutos a pie se encuentran el Römerberg y la plaza Hühnermarkt con su fuente de Stoltze. La pasarela Eiserner Steg, que cruza el Meno, queda a unos cinco minutos hacia el sur.
 ---
 
 ## Una casa de comerciante reconstruida viga a viga
@@ -32,7 +32,7 @@ Markt 5 queda justo enfrente de la torre de la catedral imperial de San Bartolom
 - **A pie desde el Römerberg:** camine hacia el este por Markt, dejando atrás la plaza Hühnermarkt con su fuente de Stoltze.
 - **Desde el río:** la pasarela Eiserner Steg está a unos cinco minutos hacia el sur.
 
-Para tomar café y pastel, calcule entre 45 minutos y una hora. Si además quiere recorrer las callejuelas de la Neue Altstadt, el Römerberg y la vecina Schirn Kunsthalle, añada otra hora.
+Para tomar café y pastel, calcule entre 45 minutos y una hora. Si además quiere recorrer las callejuelas de la Neue Altstadt y el Römerberg, añada otra hora.
 
 ## Cuándo conseguir mesa
 

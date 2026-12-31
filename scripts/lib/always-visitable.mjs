@@ -18,6 +18,7 @@
 // each time (three days running in the cost ledger).
 export const ALWAYS_VISITABLE = new Map([
   ['ChIJX0z5sbgZ2jERbP7t9-0hs_E', '2026-09-16: Former House of Tan Teng Niah — exterior-only heritage facade on a public street; Google tracks the tenancy behind it'],
+  ['ChIJgXKl_FZNuRQRJEV_YFnjpvo', '2027-01-01: Temple of Artemis site, Selçuk — closed to visitors since 2026-12-09, but its one column is seen from the road and the guide says the site is shut; holding it would send readers to the fence without a word'],
 ]);
 
 /** True when this place may stay published whatever Google says about the business there. */

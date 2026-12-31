@@ -39,7 +39,7 @@ draft: false
 eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Hwacheon County Government
-  url: https://www.ihc.go.kr/www/selectBbsNttView.do?bbsNo=11&key=2338&nttNo=187602
+  url: https://www.ihc.go.kr/
 eventOffers:
   url: https://www.narafestival.com/01_icenara/?wr_id=15
 updatedDate: '2026-12-31'

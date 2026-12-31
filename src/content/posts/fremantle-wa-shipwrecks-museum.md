@@ -46,7 +46,7 @@ faq:
   - q: How long should I spend inside?
     a: Allow 1.5 to 2 hours to see all the galleries properly. If you only have time for the Batavia hull and stone portico, 45 minutes is enough.
   - q: Is it open every day?
-    a: Yes. It opens from 9:30am to 5pm, Monday to Sunday.
+    a: Almost. It opens from 9:30am to 5pm, Monday to Sunday, but closes on Good Friday, Christmas Day, Boxing Day and New Year's Day, and opens at 1pm on Anzac Day.
   - q: What else is nearby?
     a: The Round House and Bathers Beach are a few minutes' walk away. The WA Maritime Museum on Victoria Quay and Fremantle Prison are both easy to add in the same day.
 aiGenerated: true
@@ -59,6 +59,7 @@ heroImage:
   focus:
     x: 50
     'y': 35
+updatedDate: '2027-01-01'
 ---
 
 ## A convict-era store full of Dutch timber
@@ -80,7 +81,7 @@ The labels go deep, so reading everything takes longer than you'd expect. Budget
 
 ## Timing your visit around the crowds
 
-The museum opens every day from 9:30am to 5pm, with no closing day. On weekdays it's calmest between 4pm and 5pm. That still leaves a full hour for the Batavia hall before the doors shut.
+The museum opens daily from 9:30am to 5pm, but it is shut on Good Friday, Christmas Day, Boxing Day and New Year's Day. On weekdays it's calmest between 4pm and 5pm. That still leaves a full hour for the Batavia hall before the doors shut.
 
 Weekends are harder. Try not to arrive between 11am and 4pm on Saturday or Sunday, because that's when the galleries fill and the space around the hull gets crowded. If a weekend is your only option, come right at 9:30am.
 

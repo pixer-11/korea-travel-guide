@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-cerro-de-la-gloria
-srcHash: '60b3c635d702'
+srcHash: '53999c421444'
 title: 'Cerro de la Gloria: guía de viaje de Mendoza (4.7★)'
 description: En el límite oeste de la ciudad de Mendoza, dentro del Parque General San Martín, se alza el Cerro de la Gloria, coronado por el Monumento al Ejército de los Andes, de bronce. Con una valoración de 4.7★ (3,051 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el límite oeste de la ciudad de Mendoza, dentro del Parque General San Martín, se alza el Cerro de la Gloria, en cuya cima se levanta el Monumento al Ejército de los Andes, de bronce. Se puede subir en taxi, en bus turístico, en bicicleta o a pie, con una larga caminata cuesta arriba por el parque. Conviene ir una mañana despejada, ya que es entonces cuando hay más posibilidades de ver la cordillera detrás de las esculturas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: Las mañanas despejadas ofrecen la mejor oportunidad de ver los Andes. En verano, además, madrugar permite evitar el calor más intenso. En otoño, de marzo a mayo, los árboles del parque se llenan de color.
   - q: ¿Qué representa el monumento?
-    a: Se trata del Monumento al Ejército de los Andes, obra de Juan Manuel Ferrari inaugurada en 1914. En lo más alto se yergue la Libertad rompiendo sus cadenas y, debajo, aparece San Martín a caballo. Los relieves muestran a las mujeres de Mendoza cosiendo la bandera y a fray Luis Beltrán forjando las armas del ejército.
+    a: Se trata del Monumento al Ejército de los Andes, obra de Juan Manuel Ferrari inaugurada en 1914. En lo más alto se yergue la Libertad rompiendo sus cadenas y, debajo, aparece San Martín a caballo. Los relieves muestran a las mujeres de Mendoza entregando sus joyas a la causa y el taller de fray Luis Beltrán armando a las tropas.
   - q: ¿Qué más hay en los alrededores?
     a: El cerro está rodeado por el Parque General San Martín. En él se encuentran el lago de remo, el Teatro Griego Frank Romero Day, donde se celebra la Fiesta de la Vendimia, el Estadio Malvinas Argentinas y los Portones del Parque.
 ---
@@ -22,11 +22,11 @@ faq:
 
 Toda la cima es, en realidad, una gran escultura. El Monumento al Ejército de los Andes, diseñado por el artista uruguayo Juan Manuel Ferrari, se inauguró en 1914. Rinde homenaje al ejército con el que José de San Martín cruzó los Andes en 1817 para liberar Chile y Perú.
 
-Sobre lo alto del cerro se eleva un gran bloque de granito por el que trepan figuras de bronce. En la cúspide, la Libertad rompe sus cadenas. Más abajo cabalga San Martín al frente de sus tropas. Vale la pena dar la vuelta completa, porque los relieves laterales narran la campaña:
+Sobre lo alto del cerro se eleva un gran bloque de granito por el que trepan figuras de bronce. En la cúspide, la Libertad rompe sus cadenas. Más abajo cabalga San Martín al frente de sus tropas. Vale la pena dar la vuelta completa, porque los relieves laterales muestran cómo el ejército se preparó y partió:
 
-- Las Patricias Mendocinas, es decir, las mujeres de Mendoza, cosiendo la bandera del ejército
+- Las Patricias Mendocinas, es decir, las mujeres de Mendoza, donando sus joyas
 - El taller de fray Luis Beltrán, en el que se forjaron las armas de la expedición
-- Soldados y mulas arrastrando cañones por los pasos de montaña
+- El ejército poniéndose en marcha y despidiéndose de sus familias
 
 ## Vistas hacia el oeste y el este
 

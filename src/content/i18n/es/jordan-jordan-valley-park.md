@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jordan-jordan-valley-park
-srcHash: 'd3616aaba7eb'
+srcHash: '562a0867ec63'
 title: 'Jordan Valley Park: Guía de viaje de Hong Kong (4.3★)'
 description: 'Jordan Valley Park se encuentra junto a New Clear Water Bay Road, en Cha Liu Au: a pesar del nombre, no se llega a pie desde Jordan, sino en autobús o taxi. 4.3★ (3.455 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: 'Jordan Valley Park se encuentra junto a New Clear Water Bay Road, en Cha Liu Au: a pesar del nombre, no se llega caminando desde el barrio de Jordan, sino en autobús o taxi. Merece la pena venir por el jardín de buganvillas, el laberinto de setos y la pista de coches teledirigidos; calcule entre 1 y 2 horas de visita. Las mañanas entre semana son las más tranquilas, mientras que los fines de semana atraen a familias y a aficionados a los coches teledirigidos.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuándo hay menos gente?
     a: Las mañanas entre semana son las que registran menos visitantes. Las tardes de fin de semana atraen a familias y a aficionados a los coches teledirigidos, así que hay que esperar más actividad en esos momentos.
   - q: ¿Puedo llevar mi propio coche teledirigido a la pista?
-    a: 'Sí, la pista está abierta a los aficionados. El ambiente es informal: conviene observar unas cuantas vueltas antes de sumarse, para entender la etiqueta local.'
+    a: 'Sí, la pista está abierta a los aficionados, de 9:00 a 22:30. El ambiente es informal: conviene observar unas cuantas vueltas antes de sumarse, para entender la etiqueta local.'
 ---
 
 ## Por qué Jordan Valley Park sorprende a quienes lo visitan
@@ -26,7 +26,7 @@ Una vez hecho esto, la recompensa es un parque que no se parece a ningún otro r
 
 ## Cómo llegar
 
-No se fíe del nombre: esto no es un paseo desde la estación de Jordan. La dirección del parque es 71 New Clear Water Bay Road, y la ruta más práctica consiste en tomar un autobús o minibús en dirección a Ngau Chi Wan o Clear Water Bay Road y luego caminar un breve tramo cuesta arriba.
+No se fíe del nombre: esto no es un paseo desde la estación de Jordan. La dirección del parque es 71 New Clear Water Bay Road, y la ruta más práctica consiste en ir en metro hasta Choi Hung (salida B) y allí tomar el autobús 27 o 29M.
 
 Si anda escaso de tiempo, un taxi desde Diamond Hill o Kowloon Bay es la opción con menos complicaciones. En cualquier caso, conviene calcular tiempo de sobra, ya que la entrada queda retirada de la vía principal y la señalización es discreta.
 
@@ -50,7 +50,7 @@ Si el objetivo principal son las fotografías, conviene comprobar antes el estad
 
 ## Cómo visitarlo como un local
 
-Conviene plantearlo como una excursión de medio día y no como una parada rápida, teniendo en cuenta el tiempo de traslado desde el centro de Kowloon antes de decidirse. La mayoría de los visitantes llega en autobús o minibús en lugar de en metro, ya que ninguna estación queda a una distancia cómoda a pie.
+Conviene plantearlo como una excursión de medio día y no como una parada rápida, teniendo en cuenta el tiempo de traslado desde el centro de Kowloon antes de decidirse. La mayoría de los visitantes llega en autobús o minibús en lugar de en metro, ya que ninguna estación queda a una distancia cómoda a pie. La estación de metro que conviene usar es Choi Hung (salida B).
 
 No hay tarifa de entrada ni taquilla, así que no hace falta reservar nada ni hacer cola. Basta con entrar y buscar un buen sitio.
 

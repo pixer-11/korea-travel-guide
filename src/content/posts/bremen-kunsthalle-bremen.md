@@ -22,61 +22,33 @@ gallery:
 place:
   id: ChIJQT2rGQUosUcRsY6rZVVkj5k
   name: Kunsthalle Bremen
-  address: 'Am Wall 207, 28195 Bremen, Germany'
+  address: Am Wall 207, 28195 Bremen, Germany
   rating: 4.6
   userRatingsTotal: 3167
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11065173127413337777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11065173127413337777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 53.0729638
   lng: 8.8135821
   phone: +49 421 329080
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 10:00 AM – 9:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 10:00 AM – 5:00 PM'
-    - 'Sunday: 10:00 AM – 5:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - bremen
   - museum
-quickAnswer: >-
-  Kunsthalle Bremen is the city's main art museum, at Am Wall 207 on the old
-  rampart park between Bremen's Altstadt and the Ostertor quarter. It holds
-  works by Rubens, Rembrandt, Courbet and Picasso plus temporary exhibitions. It
-  is closed on Mondays, open 10am to 5pm Wednesday to Sunday, and stays open
-  until 9pm on Tuesdays. Plan on two to three hours.
+quickAnswer: Kunsthalle Bremen is the city's main art museum, at Am Wall 207 on the old rampart park between Bremen's Altstadt and the Ostertor quarter. It holds works by Rubens, Rembrandt, Courbet and Picasso plus temporary exhibitions. It is closed on Mondays, open 10am to 5pm Wednesday to Sunday (to 6pm in winter, until 28 March 2027), and stays open until 9pm on Tuesdays. Plan on two to three hours.
 faq:
   - q: Is Kunsthalle Bremen open on Mondays?
-    a: >-
-      No, it is closed every Monday. It opens 10am to 9pm on Tuesdays and 10am
-      to 5pm Wednesday to Sunday.
+    a: No, it is closed every Monday. It opens 10am to 9pm on Tuesdays and 10am to 5pm Wednesday to Sunday, or to 6pm in winter.
   - q: How long should I spend at Kunsthalle Bremen?
-    a: >-
-      Allow two to three hours for the permanent collection and a temporary
-      exhibition. A large special show alone can take an hour or more.
+    a: Allow two to three hours for the permanent collection and a temporary exhibition. A large special show alone can take an hour or more.
   - q: How do I get to Kunsthalle Bremen by public transport?
-    a: >-
-      Take tram line 2 or 3 to Theater am Goetheplatz and walk a few minutes to
-      Am Wall 207. From the Hauptbahnhof you can also walk through the
-      Wallanlagen park in about twenty minutes.
+    a: Take tram line 2 or 3 to Theater am Goetheplatz and walk a few minutes to Am Wall 207. From the Hauptbahnhof you can also walk through the Wallanlagen park in about twenty minutes.
   - q: What are the highlights of the collection?
-    a: >-
-      Look for works by Rubens, Rembrandt, Courbet and Picasso, Monet's portrait
-      Camille, the Worpswede painters including Paula Modersohn-Becker, and Van
-      Gogh's Field with Poppies, the painting at the centre of the 1911 Bremer
-      Künstlerstreit.
+    a: Look for works by Rubens, Rembrandt, Courbet and Picasso, Monet's portrait Camille, the Worpswede painters including Paula Modersohn-Becker, and Van Gogh's Field with Poppies, the painting at the centre of the 1911 Bremer Künstlerstreit.
   - q: What else is nearby?
-    a: >-
-      The Gerhard-Marcks-Haus sculpture museum is right next door. The
-      Marktplatz, Town Hall and Roland statue are about ten minutes' walk away,
-      and the cafés of the Ostertor quarter (das Viertel) start just to the
-      east.
+    a: The Gerhard-Marcks-Haus sculpture museum is right next door. The Marktplatz, Town Hall and Roland statue are about ten minutes' walk away, and the cafés of the Ostertor quarter (das Viertel) start just to the east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2027-01-01'
 ---
 
 ## A museum on the old city wall
@@ -107,11 +79,11 @@ Upstairs, the Kupferstichkabinett holds the print and drawing collection, one of
 
 ## Tuesday nights until nine
 
-The schedule has one quirk to plan around. Every other open day ends at 5pm, but on Tuesdays the doors stay open until 9pm. That makes Tuesday the day for a slower visit after work or after a day in the old town.
+The schedule has one quirk to plan around. Every other open day ends earlier, but on Tuesdays the doors stay open until 9pm. That makes Tuesday the day for a slower visit after work or after a day in the old town.
 
 Mondays are closed. Plenty of travellers arrive on a Monday expecting to get in and end up looking at the facade instead. If your Bremen stay runs from Sunday to Tuesday, use Tuesday evening and leave the daytime for the Marktplatz.
 
-Wednesday to Sunday the hours are 10am to 5pm. If you arrive mid-afternoon, give yourself less time with the permanent collection, because galleries begin clearing before closing.
+Wednesday to Sunday it opens at 10am and closes earlier than on Tuesdays. If you arrive mid-afternoon, give yourself less time with the permanent collection, because galleries begin clearing before closing.
 
 ## Getting in and moving through the building
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-les-ventres-jaunes
-srcHash: 'e6e95d49d5f8'
+srcHash: '47f94591327c'
 title: 'Les Ventres Jaunes: dónde comer en Lyon (4,6★)'
 description: 'Les Ventres Jaunes es un restaurante estilo "bouchon" en la Place Neuve Saint-Jean, en Vieux Lyon, que sirve generosa cocina casera francesa (quenelles, andouillette, gratinados) en un comedor rústico de tonos amarillos con vigas vistas. 4,6★ (4.151 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Les Ventres Jaunes es un restaurante estilo "bouchon" en la Place Neuve Saint-Jean, en Vieux Lyon, que sirve generosa cocina casera francesa (quenelles, andouillette, gratinados) en un comedor rústico de tonos amarillos con vigas vistas. Abre todos los días de 11:30 a 14:30 y de 18:30 a 22:00, es muy conocido y suele estar siempre lleno, así que conviene reservar con antelación o llegar justo a la apertura, tanto para el almuerzo como para la cena. Cuenta con precios de gama media y espera encontrarlo lleno todo el fin de semana, desde el mediodía hasta las 22:00 sin pausa.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Necesito reserva?
     a: 'No es estrictamente obligatoria, pero se recomienda encarecidamente, sobre todo para la cena y los fines de semana: es un local muy conocido de Vieux Lyon y las mesas se llenan rápido.'
   - q: ¿Cuál es el mejor momento para evitar la espera?
-    a: 'Llega justo a la apertura: 11:30 para el almuerzo o 18:30 para la cena. Los fines de semana el local se mantiene lleno de forma continua desde el mediodía hasta las 22:00, así que no hay ningún momento tranquilo al que apuntar.'
+    a: 'Llega justo a la apertura: 11:30 para el almuerzo o 18:30 para la cena. Los fines de semana el local se mantiene lleno durante todo el almuerzo y toda la cena, así que no hay ningún momento tranquilo al que apuntar.'
   - q: ¿Cuánto debería esperar pagar?
     a: 'Es de gama media para Lyon: no es un bouchon económico, pero el precio es razonable dadas las generosas porciones y la calidad de la cocina tradicional.'
   - q: ¿Cómo llego en transporte público?
@@ -38,7 +38,7 @@ Si vienes desde la Presqu'île, es un paseo sencillo cruzando el Saona por la pa
 
 ## Cuándo ir
 
-El restaurante mantiene el mismo horario todos los días de la semana: almuerzo de 11:30 a 14:30, cena de 18:30 a 22:00, sin día de cierre semanal, un dato útil en un barrio donde muchos locales cierran los lunes. Esa constancia es en parte la razón de que esté siempre lleno: los fines de semana reciben un flujo constante de clientes desde el mediodía hasta las 22:00, sin apenas pausa entre medias.
+El restaurante mantiene el mismo horario todos los días de la semana: almuerzo de 11:30 a 14:30, cena de 18:30 a 22:00, sin día de cierre semanal, un dato útil en un barrio donde muchos locales cierran los lunes. Esa constancia es en parte la razón de que esté siempre lleno: los fines de semana reciben un flujo constante de clientes durante todo el almuerzo y toda la cena, sin apenas pausa en ninguno de los dos.
 
 Si esperas conseguir mesa sin espera, apunta a un almuerzo entre semana justo a las 11:30, o a una cena entre semana que empiece a las 18:30, antes de que se llene la sala.
 

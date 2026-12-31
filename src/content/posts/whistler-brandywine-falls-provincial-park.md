@@ -70,12 +70,12 @@ faq:
   - q: How do I get there from Whistler?
     a: Drive south on Highway 99 (Sea-to-Sky Highway) for roughly 15 minutes and turn at the signed BC Parks entrance. Cyclists can also reach it on the Sea to Sky Trail.
   - q: What is the best season to see the falls?
-    a: Late spring and early summer bring the heaviest snowmelt flow. Winter can bring ice formations, but access varies, so check BC Parks notices first.
+    a: Late spring and early summer bring the heaviest snowmelt flow. Winter can bring ice formations, but the park gate is closed in the off-season and you can only get in on foot, so check BC Parks notices first.
   - q: Can I bring my dog?
     a: Yes, on a leash, as in all BC provincial parks. Keep your dog close at the rail crossing and the cliff-top viewpoints.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## A 70-metre drop into a basalt bowl
@@ -109,6 +109,6 @@ The quietest window is 7am to 8am, on weekdays and weekends alike. Early light a
 
 ## Seasons and what's nearby
 
-Snowmelt makes the falls loudest and fullest in late spring and early summer. By late summer the flow thins to a ribbon. In winter the spray can freeze into an ice cone at the base. Winter access and parking change with conditions, so check BC Parks' current notices before you drive out in snow.
+Snowmelt makes the falls loudest and fullest in late spring and early summer. By late summer the flow thins to a ribbon. In winter the spray can freeze into an ice cone at the base. In the off-season the park gate is closed and you can only get in on foot, and the trails aren't maintained in winter, so check BC Parks' notices before you drive out in snow.
 
 Brandywine pairs easily with other Highway 99 stops. Squamish's Sea to Sky Gondola and Shannon Falls lie south. Whistler Village and Function Junction are a short hop north, so you can fit the falls into a morning drive without giving up the whole day.

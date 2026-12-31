@@ -84,7 +84,7 @@ faq:
     a: It's mid-range for central Lyon, not the cheapest bakery, not a splurge. Card and cash are both accepted, as at most Lyon cafés.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 ## Why this café stands out
 
@@ -98,7 +98,7 @@ Inside, it's compact: a counter, a handful of tables, big windows that catch the
 
 The address is 13 Rue Ferrandière, right in the 2nd arrondissement, on the Presqu'île peninsula between the Rhône and Saône. The nearest metro stop is Cordeliers on Line A, about a two-minute walk, come up the exit toward Rue de la République and you're practically on top of it. It's also an easy 8-10 minute walk from Bellecour, so it slots naturally into a morning that starts at Place Bellecour and continues into the shopping streets around Rue de la République and Rue du Président Édouard Herriot.
 
-If you're staying in Vieux Lyon or on the Croix-Rousse hill, it's a flat, walkable 15-20 minutes, or a quick hop on the metro.
+If you're staying in Vieux Lyon, it's a flat, walkable 15-20 minutes. From the Croix-Rousse hill, it's a downhill walk or a quick hop on the metro.
 
 ## What to order
 

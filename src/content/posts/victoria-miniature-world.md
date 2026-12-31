@@ -50,10 +50,10 @@ place:
 tags:
   - "victoria"
   - "museum"
-quickAnswer: "Miniature World is a museum of hand-built dioramas and model railways at 649 Humboldt St, set in the Fairmont Empress building on Victoria's Inner Harbour in downtown Victoria. Plan on 1–1.5 hours. Weekends between 12pm and 5pm are the busiest stretch, so arrive closer to the current 10am opening."
+quickAnswer: Miniature World is a museum of hand-built dioramas and model railways at 649 Humboldt St, set in the Fairmont Empress building on Victoria's Inner Harbour in downtown Victoria. Plan on 1–1.5 hours. Weekends between 12pm and 5pm are the busiest stretch, so arrive closer to the 10am opening.
 faq:
   - q: When is the quietest time to visit Miniature World?
-    a: Weekends from 12pm to 5pm are the busiest period, so a weekend visit is calmest before noon, ideally right at the current 10am opening. No quiet-window data is available for weekdays.
+    a: Weekends from 12pm to 5pm are the busiest period, so a weekend visit is calmest before noon, ideally right at the 10am opening.
   - q: How long does Miniature World take?
     a: Most visitors spend 1–1.5 hours. Allow longer if you plan to press every animated display or study the battle dioramas closely.
   - q: Where is the entrance?
@@ -61,9 +61,10 @@ faq:
   - q: What is near Miniature World?
     a: The Royal BC Museum and BC Parliament Buildings are a short walk south, the Inner Harbour is around the corner, and Beacon Hill Park is about ten minutes away on foot.
   - q: What are the opening hours?
-    a: 10am–5:15pm daily. Hours can shift with the season and holidays, so confirm on the official site before you go.
+    a: '10am–5:15pm daily, and later in the busy months: the museum''s website lists 10am to 9pm, with last admission at 8:15pm. Hours also shift over holidays, so check there before you go.'
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Small rooms, deep scenes
@@ -93,9 +94,9 @@ Downtown parking is metered or in paid lots. Most visitors staying in the core s
 
 ## Timing the corridors
 
-The building is compact, so crowds are felt fast. Our foot-traffic data marks weekends from 12pm to 5pm as the busiest window. Avoid that slot if you can; the narrow aisles back up and the push-button cases draw queues of children.
+The building is compact, so crowds are felt fast. Weekends from 12pm to 5pm are the busiest window. Avoid that slot if you can; the narrow aisles back up and the push-button cases draw queues of children.
 
-It opens 10am–5:15pm every day of the week. Hours can change seasonally and over holidays, so check the official site for this month's schedule. Give yourself at least an hour before closing. Rushing defeats the point of a place built on small detail.
+It opens 10am–5:15pm every day of the week, and until 9pm in the busy months, with last admission at 8:15pm. Hours also change over holidays, so check the official site for this month's schedule. Give yourself at least an hour before closing. Rushing defeats the point of a place built on small detail.
 
 ## Moving through without the jam
 

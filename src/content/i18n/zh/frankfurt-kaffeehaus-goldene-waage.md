@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frankfurt-kaffeehaus-goldene-waage
-srcHash: '9ceb83ddfcc5'
+srcHash: 'bce761b00d2b'
 title: 金秤咖啡馆（Kaffeehaus Goldene Waage）：法兰克福旅行指南（4.6★）
 description: 金秤咖啡馆位于法兰克福重建后的新老城区（Neue Altstadt）Markt 5，藏身于一栋文艺复兴风格的木桁架老宅中，与大教堂隔街相望，消费属中等水平。评分4.6★（1,927条评价），本文汇总游客口碑、营业时间和实用贴士。
 quickAnswer: 金秤咖啡馆（Kaffeehaus Goldene Waage）位于法兰克福重建后的新老城区（Neue Altstadt）Markt 5，消费属中等水平。咖啡馆设在一栋文艺复兴风格的木桁架老宅里，正对大教堂。每天上午11点开门，晚上7点打烊，周六延长到晚上7:30。周末11点到12点客人最少，12点到晚上7点最为热闹。想不排队就有座位，最好开门时就到。
@@ -15,7 +15,7 @@ faq:
   - q: 这栋建筑是历史原物吗？
     a: 这是一栋严格按原貌复建的房子。原先的木桁架老宅建于1618–1619年，主人是荷兰商人亚伯拉罕·范·哈梅尔（Abraham van Hamel），1944年毁于战火。如今的建筑是大教堂—罗马广场（DomRömer）项目的一部分，该项目于2018年完成了新老城区的重建。
   - q: 附近还有什么可看？
-    a: 圣巴托洛缪皇帝大教堂（Kaiserdom St. Bartholomäus）就在小巷对面。罗马广场（Römerberg）、建有施托尔策喷泉的鸡市广场（Hühnermarkt）以及席恩美术馆（Schirn Kunsthalle）都在步行几分钟的范围内。往南走约五分钟，便是横跨美因河的铁桥（Eiserner Steg）人行桥。
+    a: 圣巴托洛缪皇帝大教堂（Kaiserdom St. Bartholomäus）就在小巷对面。罗马广场（Römerberg）和建有施托尔策喷泉的鸡市广场（Hühnermarkt）都在步行几分钟的范围内。往南走约五分钟，便是横跨美因河的铁桥（Eiserner Steg）人行桥。
 ---
 
 ## 一根梁一根梁复建起来的商人宅邸
@@ -32,7 +32,7 @@ Markt 5正对着圣巴托洛缪皇帝大教堂（Kaiserdom St. Bartholomäus）�
 - **从罗马广场（Römerberg）步行**：沿Markt街向东走，途经鸡市广场（Hühnermarkt）和广场上的施托尔策喷泉即可抵达。
 - **从河边过来**：铁桥（Eiserner Steg）人行桥在咖啡馆以南约五分钟路程处。
 
-喝杯咖啡、吃块蛋糕，留出45分钟到一个小时就够了。如果还想逛逛新老城区的小巷、罗马广场和隔壁的席恩美术馆（Schirn Kunsthalle），再多留一个小时。
+喝杯咖啡、吃块蛋糕，留出45分钟到一个小时就够了。如果还想逛逛新老城区的小巷和罗马广场，再多留一个小时。
 
 ## 挑个好时间入座
 

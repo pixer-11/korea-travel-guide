@@ -72,45 +72,30 @@ quickAnswer: >-
   minutes to two hours, more if you linger in the cloister garden.
 faq:
   - q: How do I get to the Musée des Augustins by metro?
-    a: >-
-      Take Line A to Esquirol station, then walk about 5 minutes to 21 Rue de
-      Metz. It's also a 3-4 minute walk from Place du Capitole.
+    a: Take Line A to Esquirol station, then walk about 5 minutes to 21 Rue de Metz. It's also a 3-4 minute walk from Place du Capitole.
   - q: What are the opening hours?
-    a: >-
-      Monday, Thursday and Friday it's open noon to 6pm; Saturday and Sunday
-      10am to 6pm. It's closed all day Tuesday and Wednesday, so plan around
-      that.
+    a: Monday, Thursday and Friday it's open noon to 6pm; Saturday and Sunday 10am to 6pm. It's closed all day Tuesday and Wednesday, and on 25 December, 1 January and 1 May, so plan around that.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekends stay busy from the 10am opening straight through to closing. A
-      weekday afternoon, arriving close to the noon opening on Monday, Thursday
-      or Friday, is a calmer option.
+    a: Weekends stay busy from the 10am opening straight through to closing. A weekday afternoon, arriving close to the noon opening on Monday, Thursday or Friday, is a calmer option.
   - q: How long should I plan for a visit?
-    a: >-
-      Around 90 minutes for a focused look at the cloister and refectory
-      sculpture, up to two hours if you also want to read the panels and see the
-      upstairs painting galleries.
+    a: Around 90 minutes for a focused look at the cloister and Romanesque sculpture, up to two hours if you also want to read the panels and see the upstairs painting galleries.
   - q: What's the museum actually known for?
-    a: >-
-      Its Romanesque and Gothic sculpture, especially capitals and carved
-      fragments salvaged from Toulouse churches and cloisters demolished after
-      the Revolution. The painting collection upstairs is secondary but
-      worthwhile.
+    a: Its Romanesque and Gothic sculpture, especially capitals and carved fragments salvaged from Toulouse churches and cloisters demolished after the Revolution. The painting collection upstairs is secondary but worthwhile.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2027-01-01'
 ---
 ## What you're actually walking into
 
-This is a monastery before it's a museum, and it shows. The Augustins order built the complex from the 14th century onward, and when the Revolution emptied it of monks, Toulouse turned the cloisters and refectory into a repository for art rescued from churches being torn down across the city.
+This is a monastery before it's a museum, and it shows. The Augustins order built the complex from the 14th century onward, and when the Revolution emptied it of monks, Toulouse turned the church and cloisters into a repository for art rescued from churches being torn down across the city.
 
 That origin story explains the collection's real strength: it isn't paintings, though there are good ones. It's stone. Capitals, gargoyles, tomb effigies and whole carved portals, salvaged rather than commissioned, fill room after room.
 
 ## The Romanesque sculpture, room by room
 
-Walk the ground floor cloister first. The arcades still hold their original 14th-century capitals, carved with foliage and biting animal heads, set around a garden with a fig tree and a pool that's original to the site.
+Walk the ground floor cloister first, though part of it is closed for restoration until spring 2027. The arcades still hold their original 14th-century capitals, carved with foliage and biting animal heads, set around a garden with a fig tree and a pool that's original to the site.
 
-From there, the refectory (the monks' old dining hall, a long vaulted space) holds the museum's signature pieces: capitals and column fragments from Romanesque churches and cloisters that were dismantled in the 19th century, including material from the old Saint-Étienne cathedral cloister and La Daurade. Nowhere else assembles this much Toulouse Romanesque stonework under one roof.
+From there, the Romanesque Sculpture Gallery holds the museum's signature pieces: capitals and column fragments from Romanesque churches and cloisters that were dismantled in the 19th century, including material from the old Saint-Étienne cathedral cloister and La Daurade. Nowhere else assembles this much Toulouse Romanesque stonework under one roof.
 
 Upstairs, the painting galleries move through French and European works from the 17th to the 19th century, with a strong regional section on Toulouse's own painters. It's solid but secondary; most visitors spend more time downstairs among the stone.
 
@@ -126,7 +111,7 @@ Opening hours are specific and worth checking before you go:
 
 - Monday, Thursday, Friday: noon to 6pm
 - Saturday and Sunday: 10am to 6pm
-- Closed Tuesday and Wednesday
+- Closed Tuesday, Wednesday, 25 December, 1 January and 1 May
 
 ## Timing your visit
 
@@ -138,7 +123,7 @@ The museum is well known in Toulouse and gets a steady stream of visitors year-r
 
 Buy your ticket at the entrance desk just inside from Rue de Metz; there's rarely a long line given the museum's size relative to its visitor numbers.
 
-- Start in the cloister garden, then the refectory, before heading upstairs to the paintings
+- Start in the cloister garden, then the Romanesque gallery, before heading upstairs to the paintings
 - Free audio guides or information panels (check current availability) help decode which church a given capital came from
 - The stone floors and uneven medieval steps mean flat shoes are genuinely the practical choice here, not just travel-guide advice
 - Photography is generally allowed without flash; a placard near the entrance will confirm current rules
@@ -149,4 +134,4 @@ Plan on 90 minutes for a focused visit, closer to two hours if you read the dida
 
 Because it sits so close to both the Capitole and the Jacobins convent, the Augustins works well as the quieter, indoor middle of a day that starts at one and ends at the other.
 
-Come here after the Capitole's morning light has faded and before you want to sit down for lunch nearby on Rue de Metz or around Place Esquirol. The pace inside, cloister first, refectory next, is naturally unhurried and gives your legs a break between two more walking-heavy stops.
+Come here after the Capitole's morning light has faded and before you want to sit down for lunch nearby on Rue de Metz or around Place Esquirol. The pace inside, cloister first, Romanesque gallery next, is naturally unhurried and gives your legs a break between two more walking-heavy stops.

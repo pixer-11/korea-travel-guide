@@ -56,10 +56,10 @@ faq:
   - q: How can I avoid the crowds?
     a: It sits on the busy Römerberg, so arriving at the 11am opening or visiting on a Thursday evening usually beats the tour-group spillover.
   - q: What is nearby?
-    a: The Römer, Frankfurt Cathedral, the rebuilt DomRömer old town, the Schirn Kunsthalle and the Eiserner Steg footbridge to the Museumsufer are all within a few minutes' walk.
+    a: The Römer, Frankfurt Cathedral, the rebuilt DomRömer old town and the Eiserner Steg footbridge to the Museumsufer are all within a few minutes' walk. The Schirn Kunsthalle is showing in Bockenheim until 2028 while its building here is renovated.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-17'
+updatedDate: '2027-01-01'
 ---
 
 ## Two buildings, eight centuries
@@ -88,7 +88,7 @@ On foot, the museum is the last block before the Main on the south side of the R
 
 ## Timing your visit around the Römer
 
-The museum opens at 11am Tuesday to Sunday. It closes at 6pm on most days and at 9pm on Thursdays. **It is closed on Mondays.** Museum hours change on public holidays and between seasons, so check the official site for this month's schedule before you go.
+The museum opens at 11am Tuesday to Sunday. It closes at 6pm on most days, and the new building stays open until 9pm on Thursdays. **It is closed on Mondays.** Museum hours change on public holidays and between seasons, so check the official site for this month's schedule before you go.
 
 This is a well-known museum on the city's busiest square. Tour groups come for the Römer, Frankfurt Cathedral and the rebuilt DomRömer quarter, and the museum gets their spillover. Arriving at 11am usually puts you ahead of them.
 
@@ -101,4 +101,4 @@ A few practical points:
 - **Language**: most labels are in German and English. You do not need to speak German.
 - **Order**: start upstairs with the models. Seeing the old town before 1945 makes the reconstructed half-timbered houses outside much easier to read.
 
-Combine it with the Kaiserdom, the Schirn Kunsthalle or a walk across the Eiserner Steg, and you have half a day without needing transport.
+Combine it with the Kaiserdom or a walk across the Eiserner Steg, and you have half a day without needing transport.

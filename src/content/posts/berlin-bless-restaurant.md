@@ -71,34 +71,18 @@ quickAnswer: >-
   evening table.
 faq:
   - q: When is the quietest time to visit BLESS Restaurant?
-    a: >-
-      On weekdays it's quietest between 3pm and 5pm. At weekends, 2pm to 5pm and 10pm to 11pm are
-      the calmest stretches, but avoid 7pm to 10pm, the busiest weekend
-      window.
+    a: On weekdays it's quietest between 3pm and 5pm. At weekends, 2pm to 5pm and 10pm to 11pm are the calmest stretches, but avoid 7pm to 10pm, the busiest weekend window.
   - q: How do I get to BLESS Restaurant by public transport?
-    a: >-
-      Take the U2 to Hausvogteiplatz, which comes up on the same square as the
-      restaurant at Hausvogteiplatz 10. Stadtmitte (U2/U6) and Spittelmarkt (U2)
-      are also within a few minutes' walk.
+    a: Take the U2 to Hausvogteiplatz, which comes up on the same square as the restaurant at Hausvogteiplatz 10. Stadtmitte (U2/U6) and Spittelmarkt (U2) are also within a few minutes' walk.
   - q: What are the opening hours?
-    a: >-
-      Monday to Friday it opens at 11:30am, and on Saturday and Sunday at 2pm.
-      Every day it closes at midnight, so weekend lunch isn't possible before
-      2pm.
+    a: Monday to Friday it opens at 11:30am, and on Saturday and Sunday at 2pm. Every day it closes at midnight, so weekend lunch isn't possible before 2pm.
   - q: Do I need a reservation?
-    a: >-
-      Book for weekend evenings, especially between 7pm and 10pm when it's
-      busiest. On weekday afternoons you can usually walk in.
+    a: Book for weekend evenings, especially between 7pm and 10pm when it's busiest. On weekday afternoons you can usually walk in.
   - q: What is there to see nearby?
-    a: >-
-      Gendarmenmarkt with the Konzerthaus is about five minutes away on foot.
-      Friedrichstraße, Checkpoint Charlie and the Spree near Museum Island are
-      all within roughly fifteen minutes' walk. The mirrored-steps memorial to
-      the square's former fashion houses stands at the Hausvogteiplatz U-Bahn
-      exit.
+    a: Gendarmenmarkt with the Konzerthaus is about five minutes away on foot. Friedrichstraße, Checkpoint Charlie and the Spree near Museum Island are all within roughly fifteen minutes' walk. The memorial to the square's former fashion houses has inscribed steps at the Hausvogteiplatz U-Bahn exit and mirrors on the square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-02'
+updatedDate: '2027-01-01'
 ---
 ## A late kitchen on an old square
 
@@ -110,9 +94,9 @@ That late close is the first practical thing to know. It makes BLESS a reliable 
 
 The U-Bahn drops you almost at the door. Take the **U2** to **Hausvogteiplatz** station, and you come up on the square itself. Other options within a short walk:
 
-- **Stadtmitte** (U2 and U6), a few minutes west along Mohrenstraße and Taubenstraße
+- **Stadtmitte** (U2 and U6), a few minutes west along Anton-Wilhelm-Amo-Straße and Taubenstraße
 - **Spittelmarkt** (U2), one stop east
-- **Französische Straße** and **Unter den Linden** on the U6, for coming down from the north side of Mitte
+- **Unter den Linden** on the U5 and U6, for coming down from the north side of Mitte
 
 On foot, Gendarmenmarkt is roughly five minutes away. The Auswärtiges Amt (Federal Foreign Office) building and Werderscher Markt are just to the north. If you're walking from Museum Island, allow about fifteen minutes heading south over the Spree.
 
@@ -120,11 +104,11 @@ On foot, Gendarmenmarkt is roughly five minutes away. The Auswärtiges Amt (Fede
 
 The square has a past worth knowing before you sit down. From the mid-1800s until the 1930s, Hausvogteiplatz was the centre of Berlin's garment trade, the *Konfektion*. Fashion houses and workshops filled the buildings around it, and many were Jewish-owned. Nazi persecution destroyed that industry.
 
-Look at the U-Bahn exit when you arrive. A memorial stands there: a set of mirrored steps engraved with the names of the fashion houses that once operated here. The steps are easy to miss in the dark, so take a moment to find them before you head in to eat. They take a minute to read, and they give the square a weight that most restaurant streets don't have.
+Look at the U-Bahn exit when you arrive. A memorial stands there: the exit steps carry the names of fashion firms that once operated here, and three mirrors face each other on the square. The steps are easy to miss in the dark, so take a moment to find them before you head in to eat. They take a minute to read, and they give the square a weight that most restaurant streets don't have.
 
 ## Late lunches and quieter tables
 
-The crowd data here is clear. On weekdays, BLESS is quietest between **3pm and 5pm**. The kitchen opens at 11:30am Monday to Friday, so a late lunch in that window is the easiest table you'll get all week.
+On weekdays, BLESS is quietest between **3pm and 5pm**. The kitchen opens at 11:30am Monday to Friday, so a late lunch in that window is the easiest table you'll get all week.
 
 Weekends run on a different clock. The doors don't open until **2pm on Saturday and Sunday**, so don't plan a weekend lunch any earlier. Across the weekend, the calmest stretches are 2pm to 5pm and 10pm to 11pm. In between, though, **7pm to 10pm** is the busiest it gets.
 
@@ -152,6 +136,6 @@ Tip at the moment you pay, not afterwards. Tell the server the total you want to
 
 BLESS fits neatly into an evening in this part of Mitte. Before dinner, walk to **Gendarmenmarkt** and look at the Konzerthaus framed by the French and German Cathedrals. It's one of the most handsome squares in the city. In December it also hosts one of Berlin's best-known Christmas markets.
 
-To the west, **Friedrichstraße** runs north toward Unter den Linden. You'll pass Galeries Lafayette and the Quartier 206 shopping arcade. **Checkpoint Charlie** is about fifteen minutes' walk south along the same street.
+To the west, **Friedrichstraße** runs north toward Unter den Linden. You'll pass the former Galeries Lafayette, closed since July 2024, and the largely empty Quartier 206. **Checkpoint Charlie** is about fifteen minutes' walk south along the same street.
 
 After a late dinner, the walk north to the **Spree** and the illuminated Berliner Dom takes around fifteen minutes. With a midnight close, you can eat late and still take that walk.

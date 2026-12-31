@@ -57,14 +57,14 @@ faq:
   - q: How long should I spend at the WA Maritime Museum?
     a: Allow 2–3 hours if you're doing the galleries and the HMAS Ovens submarine tour. With only the galleries and Australia II, about 90 minutes is enough.
   - q: Is the HMAS Ovens submarine tour suitable for everyone?
-    a: No. The guided tour goes through narrow compartments, round hatches and ladders. It isn't suitable for anyone with limited mobility or claustrophobia. Wear flat, closed shoes and bring as little as you can.
+    a: No. The guided tour goes through narrow compartments, round hatches and ladders. It isn't suitable for anyone with limited mobility or claustrophobia, and visitors must be at least 6 years old and over 100cm tall. Wear flat, closed shoes and bring as little as you can.
   - q: What are the opening hours?
-    a: It opens 9:30am–5pm every day. Hours can change on public holidays and through the year, so check the official site before you visit, along with the submarine tour times.
+    a: It opens 9:30am–5pm daily, but is closed on Good Friday, Christmas Day, Boxing Day and New Year's Day, and opens 1pm–5pm on Anzac Day. Hours can change on public holidays and through the year, so check the official site before you visit, along with the submarine tour times.
   - q: What is near the museum?
-    a: The Shipwreck Galleries, the Round House, Bathers Beach and the Fishing Boat Harbour are all a short walk away. Fremantle Prison is a bit further uphill. Rottnest Island ferries leave from Victoria Quay.
+    a: The WA Shipwrecks Museum, the Round House, Bathers Beach and the Fishing Boat Harbour are all a short walk away. Fremantle Prison is a bit further uphill. Rottnest Island ferries leave from Victoria Quay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-17'
+updatedDate: '2027-01-01'
 ---
 
 Out on the end of Victoria Quay, a long, angular building juts toward the harbour mouth. Its roofline is meant to suggest sails and upturned hulls. Container cranes work one side of the water and Rottnest ferries leave from the other. This is the WA Maritime Museum, and the setting tells you what it's about: Western Australia faces the Indian Ocean and has always looked outward from here.
@@ -93,7 +93,7 @@ Inside, it gets very narrow. You climb through round hatches between compartment
 Before you book, know this:
 
 - The tour involves ladders, low openings and tight spaces
-- It is not suitable for anyone with limited mobility or claustrophobia
+- It is not suitable for anyone with limited mobility or claustrophobia, and children must be 6 or older and over 100cm tall
 - Tours run at set times and are capped in size, so check the schedule on arrival
 - Tickets are separate from general museum entry; current prices are on the official site
 
@@ -109,13 +109,13 @@ Fremantle's weather follows a pattern. On summer afternoons a strong south-weste
 
 That makes the museum a good afternoon plan in hot months. Do your beach or outdoor walking in the still morning. Then go inside when the breeze arrives. On a clear day, the museum's big harbour-facing windows show the ships moving in and out of the port.
 
-The museum opens 9:30am–5pm every day of the week. Hours can change on public holidays and through the year, so check the official site before you go. The last submarine tour leaves well before closing, so don't turn up late in the afternoon if Ovens is the point of your trip.
+The museum opens 9:30am–5pm every day of the week except a few public holidays: it closes on Good Friday, Christmas Day, Boxing Day and New Year's Day, and opens at 1pm on Anzac Day. Hours can change on public holidays and through the year, so check the official site before you go. The last submarine tour leaves well before closing, so don't turn up late in the afternoon if Ovens is the point of your trip.
 
 ## Reading the Welcome Walls
 
-The Welcome Walls are outside the museum, facing the harbour. They are panels engraved with the names of migrants who came to Western Australia by sea, many of them through this port. Families add names, so the walls keep growing.
+The Welcome Walls are outside the museum, facing the harbour. They are panels engraved with the names of migrants who came to Western Australia by sea, many of them through this port. Families submitted the names between 2004 and 2010, and there are no plans to extend the walls.
 
-Locals often bring visiting relatives here to find a grandparent's name before they go in. You can do it in five minutes, and it explains the migration galleries better than any label. If your own family came to WA by ship, ask at the front desk how to search the records.
+Locals often bring visiting relatives here to find a grandparent's name before they go in. You can do it in five minutes, and it explains the migration galleries better than any label. If your own family came to WA by ship, search the online database for names on the walls.
 
 ## Doing the museum without the bottlenecks
 
@@ -132,7 +132,7 @@ Most of the planning is about the submarine tour. Here's how to make the day run
 
 The museum is the first stop on a good walk around Fremantle's West End. Within about 15 minutes on foot you'll reach:
 
-- **The Shipwreck Galleries** on Cliff Street, a separate WA Museum site with the timbers of the Dutch ship Batavia, wrecked in 1629
+- **The WA Shipwrecks Museum** on Cliff Street, a separate site with the timbers of the Dutch ship Batavia, wrecked in 1629
 - **The Round House**, the oldest surviving public building in WA, on the headland above Bathers Beach
 - **Bathers Beach** and the **Fishing Boat Harbour**, where locals go for fish and chips at sunset
 - **Fremantle Prison**, a UNESCO World Heritage site, a little uphill on the east side of town

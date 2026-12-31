@@ -97,7 +97,7 @@ faq:
       Opera, is a short walk west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2027-01-01'
 ---
 
 ## Three museums behind one façade
@@ -106,7 +106,7 @@ Johannisplatz has a long, flat-fronted building on it from the late 1920s. The G
 
 The building holds three separate museums. The Museum of Applied Arts is the one you've come for. It shares the address with the Museum of Ethnography and the Museum of Musical Instruments. Check which entrance and ticket you need before you queue, because the three run independently.
 
-The complex takes its name from Franz Dominic Grassi, a Leipzig merchant who left his fortune to the city in the 19th century. That bequest paid for the museum building. The name has stayed with the institution ever since.
+The complex takes its name from Franz Dominic Grassi, a Leipzig merchant who left his fortune to the city in the 19th century. That bequest paid for the first Grassi museum, the building that became the city library, and the name moved with the museums to Johannisplatz.
 
 ## Walking the centuries, room by room
 

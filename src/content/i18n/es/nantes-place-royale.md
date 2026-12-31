@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nantes-place-royale
-srcHash: 'ab860a39fb8c'
+srcHash: 'f5a23f2e1b86'
 title: 'Place Royale: Guía de viaje de Nantes (4,6★)'
 description: 'Place Royale es una plaza peatonal en el centro de Nantes, a poca distancia del barrio de Bouffay y del Passage Pommeraye, construida alrededor de una fuente de piedra que personifica el Loira y sus afluentes. 4,6★ (2.753 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Place Royale es una plaza peatonal en el centro de Nantes, a poca distancia del barrio de Bouffay y del Passage Pommeraye, construida alrededor de una fuente de piedra que personifica el Loira y sus afluentes. Se puede visitar a cualquier hora del día y de forma gratuita, así que lo mejor es acercarse temprano en lugar de enfrentarse a la aglomeración del fin de semana entre el mediodía y las 20:00. Las mañanas de fin de semana entre las 7:00 y las 8:00 son el momento más tranquilo si se quiere disfrutar de la plaza en soledad.
 faq:
   - q: ¿Dónde está exactamente Place Royale en Nantes?
-    a: Se encuentra en 5 Place Félix Fournier, en pleno centro de Nantes, a una parada de tranvía de la estación de Commerce (líneas 1, 2 o 3) y a poca distancia a pie de la Rue Crébillon y del Passage Pommeraye.
+    a: Se encuentra en el centro de Nantes, a poca distancia a pie de la parada de tranvía Commerce (líneas 1, 2 y 3), al comienzo de la Rue Crébillon y cerca del Passage Pommeraye.
   - q: ¿Hay que pagar entrada?
     a: No, es una plaza pública peatonal, abierta las 24 horas todos los días y de acceso gratuito en todo momento.
   - q: ¿Cuándo hay menos gente en Place Royale?
@@ -18,21 +18,21 @@ faq:
     a: Es preferible considerarla como una parada dentro de una ruta a pie entre el Château des Ducs de Bretagne y Place Graslin, más que como un destino en sí misma, ya que se trata de una plaza pequeña y no de un gran monumento por derecho propio.
 ---
 
-Place Royale se sitúa en el punto donde el casco medieval de Nantes se encuentra con la reconstrucción del siglo XVIII: una extensa superficie de piedra clara enmarcada por fachadas simétricas con balcones de hierro forjado. Fue trazada bajo el reinado de Luis XV y reconstruida tras los bombardeos que la dañaron en 1943, de modo que lo que se contempla hoy es una cuidadosa restauración de posguerra de un diseño dieciochesco, y no un original intacto. Eso no le resta autenticidad: las proporciones y los tejados de mansarda siguen teniendo el aire clásico de Nantes.
+Place Royale se sitúa en el punto donde el casco medieval de Nantes se encuentra con la reconstrucción del siglo XVIII: una extensa superficie de piedra clara enmarcada por fachadas simétricas con balcones de hierro forjado. Fue diseñada por Mathurin Crucy en 1786, trazada a partir de 1790 y reconstruida tras los bombardeos que la dañaron en 1943, de modo que lo que se contempla hoy es una cuidadosa restauración de posguerra de un diseño dieciochesco, y no un original intacto. Eso no le resta autenticidad: las proporciones y los tejados de mansarda siguen teniendo el aire clásico de Nantes.
 
-El elemento central de la plaza es su fuente, tallada en piedra blanca y poblada de figuras reclinadas que representan el Loira y los ríos que lo alimentan, entre ellos el Erdre, el Sèvre y el Cher. Sobre el conjunto se alza una estatua de la propia ciudad, coronada. Se trata de una pieza de mitología cívica esculpida en piedra, no de una simple placa conmemorativa, y merece recorrerse despacio a pie en lugar de contemplarse de un vistazo desde el borde.
+El elemento central de la plaza es su fuente, con pilones de granito, una figura de Nantes en mármol blanco y figuras de bronce del Loira y sus afluentes: el Erdre, el Sèvre, el Cher y el Loiret. La estatua de la ciudad, coronada, se alza sobre el conjunto. Se trata de una pieza de mitología cívica en mármol y bronce, no de una simple placa conmemorativa, y merece recorrerse despacio a pie en lugar de contemplarse de un vistazo desde el borde.
 
 ## Cómo llegar a pie
 
-La plaza se encuentra en el 5 de Place Félix Fournier, en pleno corazón peatonal del centro de Nantes. Conecta directamente con la Rue Crébillon, la principal calle comercial de la ciudad, y queda a pocos minutos a pie tanto del Passage Pommeraye cubierto como del entramado de callejuelas de casas de entramado de madera del barrio de Bouffay.
+La plaza se encuentra en pleno corazón peatonal del centro de Nantes. Conecta directamente con la Rue Crébillon, la principal calle comercial de la ciudad, y queda a pocos minutos a pie tanto del Passage Pommeraye cubierto como del entramado de callejuelas de casas de entramado de madera del barrio de Bouffay.
 
-Si se llega en tranvía, las líneas 1, 2 y 3 paran todas en Commerce, a una parada de la plaza. Desde allí son cinco minutos a pie, sin cuestas, subiendo por la Rue Crébillon. La plaza en sí no cuenta con aparcamiento propio, al ser totalmente peatonal; los aparcamientos públicos más cercanos se encuentran alrededor de Commerce y Graslin.
+Si se llega en tranvía, las líneas 1, 2 y 3 paran todas en Commerce, a poca distancia a pie de la plaza. Desde allí son cinco minutos a pie, sin cuestas. La plaza en sí no cuenta con aparcamiento propio, al ser totalmente peatonal; los aparcamientos públicos más cercanos se encuentran alrededor de Commerce y Graslin.
 
 ## La mitología de la fuente, explicada
 
-Cada figura de la base corresponde a un río real de la región del Loira Atlántico, no a una alegoría abstracta. Los habitantes de Nantes a veces la llaman "la fuente de los ríos" en lugar de su nombre oficial, dado lo literal de las personificaciones.
+Cada una de las grandes figuras fluviales representa un río real: el Loira o uno de sus afluentes. Los habitantes de Nantes a veces la llaman "la fuente de los ríos" en lugar de su nombre oficial, dado lo literal de las personificaciones.
 
-Conviene dar la vuelta completa a la fuente en lugar de observarla desde un solo banco. El carácter de la talla cambia según el lado desde el que se mire: en una cara aparecen dioses fluviales de aspecto vigoroso, mientras que en otra se muestra una figura cívica más contenida. La luz de primera hora de la mañana es el mejor momento para apreciar los detalles, ya que bajo el sol del mediodía la piedra puede verse plana y descolorida.
+Conviene dar la vuelta completa a la fuente en lugar de observarla desde un solo banco. El carácter de la talla cambia según el lado desde el que se mire: en una cara aparecen dioses fluviales de aspecto vigoroso, mientras que en otra se muestra una figura cívica más contenida. La luz de primera hora de la mañana es el mejor momento para apreciar los detalles, ya que bajo el sol del mediodía las figuras pueden verse planas y descoloridas.
 
 ## Cuándo se vacía la plaza
 
@@ -57,6 +57,6 @@ Algunos consejos prácticos para pasar desapercibido en lugar de llamar la atenc
 
 ## Alrededores que merece la pena combinar
 
-Como Place Royale es más un cruce de caminos que un punto final, se combina de forma natural con un breve recorrido a pie. El Passage Pommeraye, una galería comercial cubierta del siglo XIX con una escalera doble esculpida, queda a pocos minutos hacia el norte. Place Graslin, sede de la ópera de Nantes y de la brasserie art déco La Cigale, se encuentra a una distancia similar en la dirección contraria.
+Como Place Royale es más un cruce de caminos que un punto final, se combina de forma natural con un breve recorrido a pie. El Passage Pommeraye, una galería comercial cubierta del siglo XIX con una escalera doble esculpida, queda a pocos minutos hacia el suroeste. Place Graslin, sede de la ópera de Nantes y de la brasserie art nouveau La Cigale, se encuentra un poco más al oeste, en lo alto de la Rue Crébillon.
 
 Si solo se está de paso, basta con dedicar diez o quince minutos a la plaza; si se prefiere sentarse en una terraza y ver cómo cambia la luz sobre la fuente a medida que avanza la tarde, conviene reservar media hora. Funciona bien como punto intermedio de un paseo más largo entre el castillo y la orilla del Loira, más que como una parada en torno a la cual planear toda una visita.

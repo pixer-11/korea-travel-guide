@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leipzig-grassi-museum-of-applied-arts
-srcHash: '1ae4a9a6aa76'
+srcHash: '307820ef9db7'
 title: 'Museo Grassi de Artes Aplicadas: guía de viaje de Leipzig (4.6★)'
 description: 'A pocos pasos al este del casco antiguo de Leipzig, en la Johannisplatz, el Museo Grassi de Artes Aplicadas reúne cerámica, porcelana, mobiliario y platería desde la Antigüedad hasta el diseño contemporáneo. 4.6★ (2,309 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos pasos al este del casco antiguo de Leipzig, en la Johannisplatz, el Museo Grassi de Artes Aplicadas (Grassi Museum für Angewandte Kunst) reúne cerámica, porcelana, mobiliario y platería desde la Antigüedad hasta el diseño contemporáneo. Cierra los lunes y los miércoles abre hasta las 8pm. Entre semana, la franja más tranquila es de 6pm–7pm, lo que en la práctica significa el miércoles por la tarde. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 6pm.
@@ -24,7 +24,7 @@ En la Johannisplatz se levanta un edificio alargado de fachada lisa, construido 
 
 El edificio alberga tres museos distintos. El que interesa aquí es el Museo de Artes Aplicadas, que comparte dirección con el Museo de Etnología y el Museo de Instrumentos Musicales. Los tres funcionan de manera independiente, así que antes de hacer cola compruebe qué entrada y qué billete necesita.
 
-El conjunto debe su nombre a Franz Dominic Grassi, un comerciante de Leipzig que en el siglo XIX legó su fortuna a la ciudad. Con aquella herencia se costeó el edificio del museo, y la institución conserva desde entonces el apellido de su benefactor.
+El conjunto debe su nombre a Franz Dominic Grassi, un comerciante de Leipzig que en el siglo XIX legó su fortuna a la ciudad. Con aquella herencia se costeó el primer museo Grassi, el edificio que pasó a ser la biblioteca municipal, y el nombre se trasladó con los museos a la Johannisplatz.
 
 ## Un recorrido por los siglos, sala a sala
 

@@ -59,6 +59,7 @@ faq:
     a: "King George Square busway station is directly under the square in front of City Hall. Central Station is a short walk away, and Queen Street Mall is one block south."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Three floors above King George Square
 
@@ -66,7 +67,7 @@ You reach this museum through a sandstone civic building. Brisbane City Hall was
 
 That setting shapes the whole visit. You come for exhibitions about the city, and you leave having climbed inside one of its best-known landmarks. Allow about 90 minutes for the galleries and a tower tour. Add more time if you join a full City Hall tour.
 
-Hours are simple: 10am to 5pm, seven days a week, with no shorter day in the schedule.
+Hours are simple: 10am to 5pm, seven days a week. The exceptions are New Year's Day, Good Friday, Christmas Day and Boxing Day, when the museum is closed, and Anzac Day, when it opens at 1:30pm.
 
 ## What fills the galleries
 
@@ -112,7 +113,7 @@ On weekends, the calmest hour is **10am to 11am**, right after opening. Arriving
 
 As the day goes on, the square fills with people from the city centre, and the tower slots go. If you can only come on a Saturday or Sunday, aim for the 10am opening. Keep the afternoon for the shops and cafés nearby.
 
-Remember the last entry comes before the 5pm close. Arriving at 4:30pm leaves too little time for a tower tour.
+Remember the last tower tour is at 4:45pm, and you need to arrive 15 minutes before your slot.
 
 ## Around King George Square
 

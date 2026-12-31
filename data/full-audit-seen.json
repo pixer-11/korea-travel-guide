@@ -839,7 +839,7 @@
   "result": null
  },
  "siem-reap-banteay-srei-temple": {
-  "bodyHash": "8c1fe2121a11",
+  "bodyHash": "f5ad130ee4b2",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:40:34.519Z",
   "result": null
@@ -885,7 +885,7 @@
   "result": null
  },
  "siem-reap-pre-rup-temple": {
-  "bodyHash": "a8bfe39b3cb8",
+  "bodyHash": "444028563484",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:21.083Z",
   "result": null
@@ -909,7 +909,7 @@
   "result": null
  },
  "kampot-la-plantation": {
-  "bodyHash": "2d4c25d474cb",
+  "bodyHash": "ffcac5eb7d51",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:21.572Z",
   "result": null
@@ -1469,7 +1469,7 @@
   "result": null
  },
  "siem-reap-old-market": {
-  "bodyHash": "5c6515006fb2",
+  "bodyHash": "70bce5cc089f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:37.590Z",
   "result": null
@@ -1499,7 +1499,7 @@
   "result": null
  },
  "kampot-bokor-hill-station": {
-  "bodyHash": "05d4f38d77c1",
+  "bodyHash": "ea4a7c1f7f23",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:38.266Z",
   "result": null
@@ -2380,7 +2380,7 @@
   "result": null
  },
  "jordan-yat-tung-heen-eaton-hk": {
-  "bodyHash": "eabd2f000068",
+  "bodyHash": "584454111fe1",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-21T18:43:19.718Z",
   "result": {
@@ -2765,7 +2765,7 @@
   }
  },
  "mong-kok-dim-dim-sum-mong-kok": {
-  "bodyHash": "455e9a5cf3a7",
+  "bodyHash": "289ea6d5c647",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:19.754Z",
   "result": {
@@ -3174,7 +3174,7 @@
   "result": null
  },
  "toulouse-musee-des-augustins": {
-  "bodyHash": "20e91c5d6d4b",
+  "bodyHash": "969ebc08e92c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:58:43.239Z",
   "result": null
@@ -3336,7 +3336,7 @@
   "result": null
  },
  "colmar-vieille-ville-de-colmar": {
-  "bodyHash": "afcc79f78182",
+  "bodyHash": "f069766ed624",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:54:36.442Z",
   "result": null
@@ -3394,7 +3394,7 @@
   }
  },
  "mong-kok-lingnan-garden": {
-  "bodyHash": "ab1448b27fcb",
+  "bodyHash": "89d308e7a44b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T22:00:17.225Z",
   "result": null
@@ -3443,7 +3443,7 @@
   "result": null
  },
  "siem-reap-preah-khan-temple": {
-  "bodyHash": "a34261e56f42",
+  "bodyHash": "5637040b68aa",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:54:38.813Z",
   "result": {
@@ -5218,7 +5218,7 @@
   "result": null
  },
  "nantes-place-royale": {
-  "bodyHash": "3bcbdfca3c1f",
+  "bodyHash": "a5017391eb39",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:58:36.057Z",
   "result": null
@@ -6154,7 +6154,7 @@
   "result": null
  },
  "kep-popokvil-waterfall": {
-  "bodyHash": "f0d7e40cb72b",
+  "bodyHash": "da9866b79c6e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T15:14:24.926Z",
   "result": null
@@ -7476,7 +7476,7 @@
   "result": null
  },
  "jordan-jordan-valley-park": {
-  "bodyHash": "0b57f1613fe2",
+  "bodyHash": "e2a3776cb4db",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:54.866Z",
   "result": null
@@ -8450,7 +8450,7 @@
   }
  },
  "bremen-kunsthalle-bremen": {
-  "bodyHash": "3b224e4fd064",
+  "bodyHash": "bad2f0452a1a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:43:35.783Z",
   "result": null
@@ -8624,7 +8624,7 @@
   "result": null
  },
  "hamburg-speicherstadt": {
-  "bodyHash": "90197cf5bfa4",
+  "bodyHash": "47a87dba9b81",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:43:39.370Z",
   "result": null
@@ -8936,7 +8936,7 @@
   "result": null
  },
  "hobart-fish-frenzy": {
-  "bodyHash": "8887c197596c",
+  "bodyHash": "7528b41fd860",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:43:46.764Z",
   "result": null
@@ -9675,7 +9675,7 @@
   "result": null
  },
  "adelaide-south-australian-museum": {
-  "bodyHash": "7bd7f48b6e4b",
+  "bodyHash": "2156a8340538",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:44:44.342Z",
   "result": null
@@ -9699,7 +9699,7 @@
   "result": null
  },
  "perth-the-art-gallery-of-western-australia-agwa": {
-  "bodyHash": "fdcf85746b5f",
+  "bodyHash": "619fa1702e78",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:44:45.441Z",
   "result": {
@@ -10077,7 +10077,7 @@
   }
  },
  "fremantle-wa-shipwrecks-museum": {
-  "bodyHash": "959c6d92b326",
+  "bodyHash": "52c6d82ec455",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:44:58.767Z",
   "result": null
@@ -10251,7 +10251,7 @@
   "result": null
  },
  "adelaide-adelaide-botanic-garden": {
-  "bodyHash": "d62bd3e3ac27",
+  "bodyHash": "67e271f82de4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:07.928Z",
   "result": null
@@ -10339,7 +10339,7 @@
   "result": null
  },
  "darwin-darwin-military-museum": {
-  "bodyHash": "a1136b1d4a78",
+  "bodyHash": "b508c7f419a3",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:28.466Z",
   "result": null
@@ -10375,7 +10375,7 @@
   "result": null
  },
  "brisbane-museum-of-brisbane": {
-  "bodyHash": "015adf72b553",
+  "bodyHash": "75ae453e489e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:56.521Z",
   "result": null
@@ -11279,7 +11279,7 @@
   "result": null
  },
  "fussen-benediktinerkloster-st-mang": {
-  "bodyHash": "079d79ca7fab",
+  "bodyHash": "39a58029ab6c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:58:50.095Z",
   "result": null
@@ -13770,7 +13770,7 @@
   "result": null
  },
  "leipzig-grassi-museum-of-applied-arts": {
-  "bodyHash": "6c75a0a14331",
+  "bodyHash": "4e111a8544fd",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:41.402Z",
   "result": null
@@ -14212,7 +14212,7 @@
   "result": null
  },
  "fremantle-wa-maritime-museum": {
-  "bodyHash": "9ac01206baf0",
+  "bodyHash": "042d97c61645",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:54:49.686Z",
   "result": null
@@ -14258,7 +14258,7 @@
   "result": null
  },
  "frankfurt-historical-museum-frankfurt": {
-  "bodyHash": "6239f2a592a3",
+  "bodyHash": "c4a362e16090",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:54:50.361Z",
   "result": null
@@ -17591,7 +17591,7 @@
   "result": null
  },
  "victoria-miniature-world": {
-  "bodyHash": "6eea179c9ed1",
+  "bodyHash": "d153d1372175",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:10.407Z",
   "result": null
@@ -21270,7 +21270,7 @@
   }
  },
  "ushuaia-martial-glacier": {
-  "bodyHash": "2d6758cae9c6",
+  "bodyHash": "202e360a4b4c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:50:54.639Z",
   "result": null
@@ -21768,7 +21768,7 @@
   }
  },
  "el-chalten-el-chalten": {
-  "bodyHash": "cf426410724f",
+  "bodyHash": "fa9935b3b456",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:51:04.399Z",
   "result": null
@@ -25720,7 +25720,7 @@
   "result": null
  },
  "aswan-aswan-botanical-garden": {
-  "bodyHash": "801a5181b4d1",
+  "bodyHash": "f434b99fea76",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-28T18:40:05.616Z",
   "result": null
@@ -28889,7 +28889,7 @@
   "result": null
  },
  "adelaide-art-gallery-of-south-australia": {
-  "bodyHash": "6c678a0c576f",
+  "bodyHash": "605a25bbef55",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-12T18:39:30.063Z",
   "result": null
@@ -30207,7 +30207,7 @@
   "result": null
  },
  "quebec-city-chez-biceps-bbq": {
-  "bodyHash": "5c51b83e34ec",
+  "bodyHash": "d5e725ca0c62",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:37:29.415Z",
   "result": null
@@ -31645,7 +31645,7 @@
   "result": null
  },
  "lyon-cafe-joyeux": {
-  "bodyHash": "db18198d8cba",
+  "bodyHash": "9fd2ade09fa6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null

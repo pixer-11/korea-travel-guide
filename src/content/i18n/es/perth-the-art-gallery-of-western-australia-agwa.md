@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: perth-the-art-gallery-of-western-australia-agwa
-srcHash: '67ed4c998e93'
+srcHash: 'de0618f2c38f'
 title: 'Galería de Arte de Australia Occidental (AGWA): guía de viaje de Perth'
 description: La Galería de Arte de Australia Occidental (Art Gallery of Western Australia, AGWA) se encuentra en el Perth Cultural Centre, en el lado de Northbridge, a pocos minutos a pie de la estación de Perth, y abre todos los días de 10am a 5pm. Tiene una valoración de 4.4★ (3,012 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: La Galería de Arte de Australia Occidental (Art Gallery of Western Australia, AGWA) está en el Perth Cultural Centre, en el lado de Northbridge, a pocos minutos a pie de la estación de Perth (Perth Station). Abre todos los días de 10am a 5pm. Los fines de semana hay mucha gente durante todo el horario, de 10am a 5pm, así que las salas están más tranquilas si va entre semana. Reserve entre dos y tres horas para la visita y termínela en la azotea.
+quickAnswer: La Galería de Arte de Australia Occidental (Art Gallery of Western Australia, AGWA) está en el Perth Cultural Centre, en el lado de Northbridge, a pocos minutos a pie de la estación de Perth (Perth Station). Abre todos los días de 10am a 5pm. Los fines de semana hay mucha gente durante todo el horario, de 10am a 5pm, así que las salas están más tranquilas si va entre semana. Reserve entre dos y tres horas para la visita y termínela en la azotea (cerrada por obras del 7 de enero a finales de febrero de 2027).
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la AGWA?
     a: Los fines de semana hay mucha gente durante todo el horario, de 10am a 5pm, así que es preferible ir entre semana. La galería mantiene el mismo horario, de 10am a 5pm, los siete días de la semana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la AGWA?
     a: Calcule entre dos y tres horas para ver la colección permanente, una exposición y la azotea. Llegue antes de las 2pm, porque la galería cierra a las 5pm.
   - q: ¿Abre los lunes?
-    a: Sí. La AGWA abre todos los días de 10am a 5pm, incluido el lunes.
+    a: Sí. La AGWA abre todos los días de 10am a 5pm, incluido el lunes, y solo cierra el Viernes Santo y en Navidad.
   - q: ¿Qué más hay cerca?
     a: El WA Museum Boola Bardip y la Biblioteca Estatal de Australia Occidental comparten la plaza del Cultural Centre. Los restaurantes y bares de Northbridge quedan a pocos minutos a pie hacia el norte.
 ---
@@ -45,6 +45,6 @@ Información práctica para la entrada:
 
 ## En la azotea de la AGWA
 
-La mejor manera de rematar la visita es subir a la azotea. La AGWA Rooftop se inauguró en 2021 y dio nueva vida a la antigua cubierta de hormigón. Cuenta con un bar, obras encargadas a artistas aborígenes y vistas al perfil de los rascacielos del CBD. El horario del bar puede no coincidir con el de las salas, por lo que conviene consultarlo antes de planear una copa al atardecer.
+La mejor manera de rematar la visita es subir a la azotea, salvo del 7 de enero a finales de febrero de 2027, cuando está cerrada por obras. La AGWA Rooftop se inauguró en 2021 y dio nueva vida a la antigua cubierta de hormigón. Cuenta con un bar, obras encargadas a artistas aborígenes y vistas al perfil de los rascacielos del CBD. El horario del bar puede no coincidir con el de las salas, por lo que conviene consultarlo antes de planear una copa al atardecer.
 
 De vuelta a la planta baja, si aún le quedan fuerzas, el WA Museum Boola Bardip está al otro lado de la plaza. La Biblioteca Estatal, en la misma explanada, es un lugar tranquilo para sentarse un rato. Para comer, las calles William Street y James Street de Northbridge quedan a pocos minutos a pie hacia el norte. Con dos o tres horas tendrá suficiente para ver la colección y la azotea; si quiere combinar la visita con el museo, añada una mañana.

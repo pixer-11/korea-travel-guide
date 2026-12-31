@@ -58,10 +58,10 @@ faq:
   - q: When is it quietest?
     a: Weekday mornings see the fewest visitors. Weekend afternoons draw families and model-car hobbyists, so expect more activity then.
   - q: Can I bring my own remote-control car to the track?
-    a: Yes, the track is open to hobbyists. It's informal. Watch a few laps to get a feel for the local etiquette before joining in.
+    a: Yes, the track is open to hobbyists, from 9am to 10:30pm. It's informal. Watch a few laps to get a feel for the local etiquette before joining in.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Jordan Valley Park surprises people
@@ -72,7 +72,7 @@ Once you do, the payoff is a park that doesn't feel like anywhere else in Kowloo
 
 ## Getting there
 
-Don't trust the name. This isn't a stroll from Jordan station. The park address is 71 New Clear Water Bay Road, and the practical route is bus or minibus toward Ngau Chi Wan or Clear Water Bay Road, then a short walk uphill.
+Don't trust the name. This isn't a stroll from Jordan station. The park address is 71 New Clear Water Bay Road, and the practical route is the MTR to Choi Hung (Exit B), then bus 27 or 29M.
 
 A taxi from Diamond Hill or Kowloon Bay is the least fuss if you're short on time. Build in extra time either way. The entrance sits back from the main road and signage is modest.
 
@@ -96,7 +96,7 @@ Check the bougainvillea's bloom before a special trip if photos are your main go
 
 ## How to visit like a local
 
-Treat this as a half-day outing, not a quick stop, factor in the transit time from central Kowloon before you commit. Most visitors arrive by bus or minibus rather than MTR, since no station sits within easy walking distance.
+Treat this as a half-day outing, not a quick stop, factor in the transit time from central Kowloon before you commit. Most visitors arrive by bus or minibus rather than MTR, since no station sits within easy walking distance. The MTR station to use is Choi Hung (Exit B).
 
 There's no entry fee and no ticket booth, so there's nothing to book and no queue system to navigate. Just walk in and find a spot.
 

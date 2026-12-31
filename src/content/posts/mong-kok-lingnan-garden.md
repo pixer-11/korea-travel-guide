@@ -71,33 +71,19 @@ quickAnswer: >-
   and the calmest stretch is 8pm to 11pm on weekdays or 9pm to 11pm on weekends,
   well after the 11am–7pm crowd. Budget 30 to 45 minutes; it's free to enter.
 faq:
-  - q: >-
-      Where exactly is Lingnan Garden and how do I get there from central Mong
-      Kok?
-    a: >-
-      It's in Lai Chi Kok, a few MTR stops from Mong Kok on the Tsuen Wan line.
-      Get off at Lai Chi Kok station and walk a short distance toward Lai Chi
-      Kok Park, where the garden sits.
+  - q: Where exactly is Lingnan Garden and how do I get there from central Mong Kok?
+    a: It's in Lai Chi Kok Park, which is beside Mei Foo station rather than Lai Chi Kok station. Take the Tsuen Wan line from Mong Kok to Mei Foo, leave by Exit A or D and walk into the park.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's a free public garden with no ticket booth or gate fee, open daily
-      from 7am to 11pm.
+    a: No, it's a free public garden with no ticket booth or gate fee, open daily from 7am to 11pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays from 8pm to 11pm and weekends from 9pm to 11pm are the calmest
-      windows. Avoid weekends between 11am and 7pm, when it's busiest.
+    a: Weekdays from 8pm to 11pm and weekends from 9pm to 11pm are the calmest windows. Avoid weekends between 11am and 7pm, when it's busiest.
   - q: When do the lotus flowers bloom?
-    a: >-
-      Roughly June through September, with flowers open in the morning and
-      closed by early afternoon, so a morning visit in those months shows the
-      best bloom.
+    a: Roughly June through September, with flowers open in the morning and closed by early afternoon, so a morning visit in those months shows the best bloom.
   - q: How long should I plan for a visit?
-    a: >-
-      About 30 to 45 minutes covers the garden itself; add extra time if you
-      want to walk the connected Lai Chi Kok Park as well.
+    a: About 30 to 45 minutes covers the garden itself; add extra time if you want to walk the connected Lai Chi Kok Park as well.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2027-01-01'
 ---
 
 Lingnan Garden doesn't try to compete with the neon and noise a few MTR stops away in Mong Kok proper. It's a walled municipal garden in Lai Chi Kok, built in the southern Chinese "Lingnan" garden style, with whitewashed pavilions, moon gates and a pond thick with lotus leaves that pokes up out of the surrounding housing blocks like someone pressed pause on the district.
@@ -106,7 +92,7 @@ The layout is compact and deliberate. A covered walkway zigzags over the water, 
 
 ## Finding it from Mong Kok
 
-The garden's address puts it in Lai Chi Kok, its own neighbourhood a few MTR stops from Mong Kok. From Mong Kok MTR, it's a few stops on the Tsuen Wan line to Lai Chi Kok station, then a short walk.
+The garden is in Lai Chi Kok, its own neighbourhood a few MTR stops from Mong Kok. From Mong Kok MTR, it's a few stops on the Tsuen Wan line to Mei Foo station (not Lai Chi Kok station), then a short walk from Exit A or D.
 
 Locals also reach it via the Lai Chi Kok Park complex, since the garden sits inside or adjacent to that larger park depending on which entrance you use. If you're coming from Mong Kok on foot or by bus along Cheung Sha Wan Road, look for the park's tree line rather than a standalone gate; it blends into the surrounding green space until you're at the entrance.
 

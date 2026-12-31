@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Along_the_Seawall,_Vancouver_(8298200103).jpg"
 place:
-  id: "ChIJm9BY9o5xhlQRtZBMs5-fqrI"
-  name: "Vancouver Seawall"
-  address: "Vancouver, BC V6G 3E2, Canada"
+  id: ChIJm9BY9o5xhlQRtZBMs5-fqrI
+  name: Vancouver Seawall
+  address: Vancouver, BC V6G 3E2, Canada
   rating: 4.8
   userRatingsTotal: 3052
-  googleMapsUrl: "https://maps.google.com/?cid=12874277993048740021&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=12874277993048740021&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 49.2960965
   lng: -123.12797959999999
-  phone: "+1 604-682-2222"
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+  phone: +1 604-682-2222
   busyness:
-    updated: 2026-11-14
+    updated: 2026-11-14T00:00:00.000Z
     weekdayQuiet:
       - 7
     weekdayBusy:
@@ -63,7 +55,8 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_497271662d35734d425a7452516c6878356f395942396d4a496843"
+    venueId: ven_497271662d35734d425a7452516c6878356f395942396d4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "vancouver"
   - "viewpoint"
@@ -81,7 +74,7 @@ faq:
     a: Highlights include Deadman's Island, the Nine O'Clock Gun, the Brockton Point lighthouse and totem poles, and the Girl in a Wetsuit statue. Further on are Lumberman's Arch, the underside of Lions Gate Bridge, Siwash Rock, and Third and Second Beach, before the loop reaches English Bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Granite on one side, the Pacific on the other
@@ -135,7 +128,7 @@ On weekdays, the seawall tends to be at its quietest from 7am to 8am. At that ho
 
 Weekends are a different story. Try not to arrive between 9am and 7pm on a Saturday or Sunday. That's when rental bikes, strollers and tour groups fill both lanes, and the stretches near Second Beach and English Bay are slowest. For a weekend walk, get underway before 9am.
 
-The seawall is open day and night. Some forested sections of the Stanley Park loop are dimly lit after dark, though. For a weekend evening walk, stick to the lit English Bay and Coal Harbour stretches, or go out on summer evenings while it's still light. Winter storms sometimes damage sections and close them for repairs. The Vancouver Park Board site lists any current closures.
+Stanley Park is open from 6am to 10pm unless signs say otherwise, so plan the park loop inside those hours. Some forested sections of the Stanley Park loop are dimly lit after dark, though. For a weekend evening walk, stick to the lit English Bay and Coal Harbour stretches, or go out on summer evenings while it's still light. Winter storms sometimes damage sections and close them for repairs. The Vancouver Park Board site lists any current closures.
 
 ## Getting onto the wall
 
@@ -151,4 +144,4 @@ Parking in Stanley Park is pay parking at machines in the lots. Rates are posted
 
 If you ride or walk counter-clockwise, the Stanley Park loop ends at English Bay. It's a good place to finish. The beach faces west, and the driftwood logs along the sand turn into seats as the sun drops behind the freighters.
 
-From here you can carry on south along Sunset Beach, under Burrard Bridge, to the little ferries that cross False Creek to Granville Island. Or you can head up Davie or Denman Street for dinner. In late July, the Celebration of Light fireworks are launched over this bay. On those nights the seawall here is packed shoulder to shoulder, so plan your route home before you arrive.
+From here you can carry on south along Sunset Beach, under Burrard Bridge, to the little ferries that cross False Creek to Granville Island. Or you can head up Davie or Denman Street for dinner. This bay is where the city's big summer fireworks have been launched in late July, though the long-running Celebration of Light was cancelled for 2026, so check what is planned. On fireworks nights the seawall here is packed shoulder to shoulder, so plan your route home before you arrive.

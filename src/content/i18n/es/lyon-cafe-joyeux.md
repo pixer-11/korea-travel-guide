@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-cafe-joyeux
-srcHash: '80e20331fe9f'
+srcHash: 'b6b96df0e1d4'
 title: 'Café Joyeux: Guía de viaje de Lyon'
 description: Café Joyeux, en el 13 Rue Ferrandière, se encuentra en la zona comercial de la Rue de la République, en la Presqu'île, a dos minutos a pie del metro Cordeliers (Línea A).
 quickAnswer: Café Joyeux, en el 13 Rue Ferrandière, se encuentra en la zona comercial de la Rue de la République, en la Presqu'île, a dos minutos a pie del metro Cordeliers (Línea A). Es una parada de café y repostería atendida en su mayoría por personal con discapacidad intelectual y cognitiva, y goza de muy buena valoración, no es solo un gesto para sentirse bien. Ve un día de semana por la mañana, entre las 8:30 y las 10:00, si quieres conseguir mesa sin esperar; las tardes de fin de semana después de las 11:00 se llenan.
@@ -32,7 +32,7 @@ Es un ritmo pausado sin llegar a ser lento: el tipo de lugar donde la persona de
 
 La dirección es 13 Rue Ferrandière, justo en el 2.º distrito (arrondissement), en la península de la Presqu'île, entre el Ródano y el Saona. La parada de metro más cercana es Cordeliers, en la Línea A, a unos dos minutos a pie: sal por la salida hacia Rue de la République y prácticamente estarás encima. También está a un fácil paseo de 8-10 minutos desde Bellecour, así que encaja de forma natural en una mañana que empiece en Place Bellecour y continúe por las calles comerciales alrededor de Rue de la République y Rue du Président Édouard Herriot.
 
-Si te alojas en Vieux Lyon o en la colina de la Croix-Rousse, son 15-20 minutos a pie por terreno llano, o un breve trayecto en metro.
+Si te alojas en Vieux Lyon, son 15-20 minutos a pie por terreno llano. Desde la colina de la Croix-Rousse, puedes bajar caminando o hacer un breve trayecto en metro.
 
 ## Qué pedir
 

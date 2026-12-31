@@ -57,7 +57,7 @@ faq:
   - q: Do I need a reservation?
     a: It's not strictly required but strongly recommended, especially for dinner and weekends. This is a well-known spot in Vieux Lyon and tables fill fast.
   - q: What's the best time to avoid a wait?
-    a: Arrive right at opening — 11:30am for lunch or 6:30pm for dinner. Weekends stay busy continuously from noon to 10pm, so there's no quiet lull to aim for then.
+    a: Arrive right at opening — 11:30am for lunch or 6:30pm for dinner. Weekends stay busy through the whole of lunch and dinner, so there's no quiet lull to aim for then.
   - q: How much should I expect to pay?
     a: 'It''s mid-range for Lyon: not a budget bouchon, but reasonable given the generous portions and quality of traditional cooking.'
   - q: How do I get there by public transport?
@@ -87,7 +87,7 @@ Because the streets here are narrow and cobbled, don't count on driving. This is
 
 ## When to go
 
-The restaurant keeps the same rhythm every day of the week: lunch from 11:30am to 2:30pm, dinner from 6:30 to 10pm, with no weekly closing day, useful to know in a neighborhood where plenty of places shut on Mondays. That consistency is part of why it's busy: weekends see a steady crowd from noon straight through to 10pm, with no real lull in between.
+The restaurant keeps the same rhythm every day of the week: lunch from 11:30am to 2:30pm, dinner from 6:30 to 10pm, with no weekly closing day, useful to know in a neighborhood where plenty of places shut on Mondays. That consistency is part of why it's busy: weekends see a steady crowd through the whole of lunch and dinner, with no real lull in either.
 
 If you're hoping for a table without a wait, aim for a weekday lunch right at 11:30am, or a weeknight dinner service starting at 6:30, before the room fills.
 

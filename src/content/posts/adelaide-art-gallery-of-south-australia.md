@@ -71,7 +71,7 @@ updatedDate: '2027-01-01'
 ---
 ## A Colonnade on the Boulevard
 
-North Terrace is Adelaide's cultural spine. Along one stretch of plane trees you pass the State Library, the South Australian Museum and the sandstone of the University of Adelaide. The Art Gallery of South Australia is the classical façade with the columned portico at number 490. It's hard to miss: steps rise from the footpath, and banners for the current exhibition hang between the pillars.
+North Terrace is Adelaide's cultural spine. Along one stretch of plane trees you pass the State Library, the South Australian Museum and the sandstone of Adelaide University. The Art Gallery of South Australia is the classical façade with the columned portico at number 490. It's hard to miss: steps rise from the footpath, and banners for the current exhibition hang between the pillars.
 
 It's a 19th-century institution. Its collection is one of the oldest and deepest in the country, and it has particular strength in Australian art and important Indigenous works. Inside, high-ceilinged rooms open one into the next. Paintings hang close together, often in tiers, and on a quiet morning the rooms feel more like a grand house than a white-box museum.
 

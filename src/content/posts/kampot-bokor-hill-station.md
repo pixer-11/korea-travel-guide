@@ -34,7 +34,7 @@ place:
 tags:
   - kampot
   - Bokor Hill Station
-quickAnswer: Bokor Hill Station sits atop Bokor Mountain, about an hour's drive from Kampot town inside Preah Monivong (Bokor) National Park. Go for the fog-wrapped ruins of the old French colonial hill station, the abandoned Bokor Palace Hotel, and sweeping views over the Gulf of Thailand. Plan a half or full day, and go early before cloud rolls in and obscures the views.
+quickAnswer: Bokor Hill Station sits atop Bokor Mountain, about an hour's drive from Kampot town inside Preah Monivong (Bokor) National Park. Go for the fog-wrapped ruins of the old French colonial hill station, the restored Bokor Palace Hotel, and sweeping views over the Gulf of Thailand. Plan a half or full day, and go early before cloud rolls in and obscures the views.
 faq:
   - q: How do I get to Bokor Hill Station from Kampot?
     a: >-
@@ -60,7 +60,7 @@ faq:
       costs locally before you go rather than assuming it's free.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -75,9 +75,9 @@ The road climbs steadily through forest, switchbacking up to around 1,000 meters
 
 ## What to see
 
-The centerpiece is the old Bokor Palace Hotel, a grey stone shell with empty window frames and peeling colonial-era walls that visitors can walk through freely. Nearby stands the roofless Catholic church, its bare arches now a favorite photo spot when the fog rolls through.
+The centerpiece is the old Bokor Palace Hotel. It is no longer a ruin: it was restored and reopened in 2018 as a working hotel, Le Bokor Palace. Nearby stands the weathered Catholic church, its concrete roof still in place, a favorite photo spot when the fog rolls through.
 
-Walk a few minutes further and you'll reach Black Palace, the ruined former residence of King Sihanouk, perched with its own view over the forested slopes below.
+Black Palace, the ruined former residence of King Sihanouk, is about 10km before the hill station on the way up, with its own view over the forested slopes below.
 
 Other stops worth building into your visit:
 
@@ -101,8 +101,8 @@ A few practical notes:
 
 - There's no ticket booth fee to enter the ruins themselves, but confirm current park entrance rules before you go, as they've shifted over the years.
 - Bring cash for any food stalls or drink stands near the summit, card acceptance is unreliable up here.
-- Wear closed shoes; the old hotel floors are uneven stone and rubble, not paved walkways.
-- Don't just photograph the Palace Hotel from outside. Walk in. The interior stairwells and empty ballroom are where the atmosphere really lands.
+- Wear closed shoes; the ground around the ruins is uneven stone and rubble, not paved walkways.
+- The Palace Hotel has 36 rooms and suites and two restaurants, so don't expect empty halls inside.
 - Combine the trip with Kampot's pepper farms or a Kampong Bay River sunset cruise on the way back down, since you'll already have transport arranged for the day.
 
 The mistake most first-timers make is treating Bokor as a quick photo stop. The drive alone takes an hour each way, and the fog can shut down visibility with little warning, build in buffer time rather than racing the clock.

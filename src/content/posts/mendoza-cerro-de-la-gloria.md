@@ -42,46 +42,29 @@ quickAnswer: >-
   see the Andes behind the sculptures.
 faq:
   - q: How do I get to Cerro de la Gloria from downtown Mendoza?
-    a: >-
-      Head west to the Portones del Parque at the end of Avenida Emilio Civit,
-      then follow the road through Parque General San Martín up the hill.
-      Walking takes well over an hour. A taxi, ride-hail car, bike or the city
-      tourist bus is faster.
+    a: Head west to the Portones del Parque at the end of Avenida Emilio Civit, then follow the road through Parque General San Martín up the hill. Walking takes well over an hour. A taxi, ride-hail car, bike or the city tourist bus is faster.
   - q: How long should I spend at Cerro de la Gloria?
-    a: >-
-      Plan on 45 minutes to an hour at the summit to walk around the monument
-      and take in the views. Add one to two hours if you walk or cycle up
-      through the park.
+    a: Plan on 45 minutes to an hour at the summit to walk around the monument and take in the views. Add one to two hours if you walk or cycle up through the park.
   - q: What is the best time to visit?
-    a: >-
-      Clear mornings give the best chance of seeing the Andes. In summer, early
-      morning also avoids the strongest heat. Autumn, from March to May, brings
-      colour to the park's trees.
+    a: Clear mornings give the best chance of seeing the Andes. In summer, early morning also avoids the strongest heat. Autumn, from March to May, brings colour to the park's trees.
   - q: What does the monument depict?
-    a: >-
-      It is the Monument to the Army of the Andes by Juan Manuel Ferrari,
-      inaugurated in 1914. Liberty breaking her chains stands at the top, with
-      San Martín on horseback below. Reliefs show the women of Mendoza sewing
-      the flag and Fray Luis Beltrán forging the army's weapons.
+    a: It is the Monument to the Army of the Andes by Juan Manuel Ferrari, inaugurated in 1914. Liberty breaking her chains stands at the top, with San Martín on horseback below. Reliefs show the women of Mendoza giving their jewels to the cause and Fray Luis Beltrán's workshop arming the troops.
   - q: What else is nearby?
-    a: >-
-      Parque General San Martín surrounds the hill. It contains the rowing lake,
-      the Frank Romero Day Greek Theatre where the Vendimia festival is held,
-      the Estadio Malvinas Argentinas and the Portones del Parque gates.
+    a: Parque General San Martín surrounds the hill. It contains the rowing lake, the Frank Romero Day Greek Theatre where the Vendimia festival is held, the Estadio Malvinas Argentinas and the Portones del Parque gates.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Bronze, granite and a general on horseback
 
 The summit is one large sculpture. Uruguayan artist Juan Manuel Ferrari designed the Monumento al Ejército de los Andes, and it was inaugurated in 1914. It honours the army José de San Martín led across the Andes in 1817 to free Chile and Peru.
 
-A granite mass rises from the hilltop with bronze figures climbing over it. At the peak, Liberty breaks her chains. Below her, San Martín rides at the head of his troops. Walk all the way round, because the side reliefs tell the campaign:
+A granite mass rises from the hilltop with bronze figures climbing over it. At the peak, Liberty breaks her chains. Below her, San Martín rides at the head of his troops. Walk all the way round, because the side reliefs show how the army got ready and set out:
 
-- The women of Mendoza, the Patricias Mendocinas, sewing the army's flag
+- The women of Mendoza, the Patricias Mendocinas, donating their jewels
 - Fray Luis Beltrán's workshop, where the expedition's weapons were forged
-- Soldiers and mules hauling cannon over the mountain passes
+- The army setting out and saying goodbye to its families
 
 ## The view west and east
 

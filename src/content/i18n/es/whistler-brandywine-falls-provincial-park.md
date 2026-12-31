@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whistler-brandywine-falls-provincial-park
-srcHash: '2815ff44814a'
+srcHash: 'd1915f8c4e67'
 title: 'Parque Provincial Brandywine Falls: guía de viaje desde Whistler'
 description: A pocos minutos al sur de Whistler, junto a la Highway 99, se encuentra el Parque Provincial Brandywine Falls. Con 4.7★ (3,291 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
 quickAnswer: El Parque Provincial Brandywine Falls se encuentra junto a la Highway 99, a poca distancia en coche al sur de Whistler. Desde el aparcamiento, un paseo llano por el bosque conduce hasta una plataforma vallada que se asoma a una cascada de 70 metros, cuyas aguas se precipitan sobre roca volcánica. Si busca tranquilidad, llegue entre las 7am y las 8am. Los fines de semana, entre las 9am y las 6pm, el sendero y el aparcamiento registran la mayor afluencia, así que es mejor evitar esa franja.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega desde Whistler?
     a: Hay que conducir hacia el sur por la Highway 99 (Sea-to-Sky Highway) durante unos 15 minutos y tomar el desvío señalizado de BC Parks. Quienes vayan en bicicleta pueden llegar también por el Sea to Sky Trail.
   - q: ¿Cuál es la mejor época para ver la cascada?
-    a: El caudal alcanza su máximo a finales de primavera y principios de verano, con el deshielo. En invierno pueden formarse figuras de hielo, pero el acceso no siempre está garantizado, por lo que conviene revisar antes los avisos de BC Parks.
+    a: El caudal alcanza su máximo a finales de primavera y principios de verano, con el deshielo. En invierno pueden formarse figuras de hielo, pero en temporada baja la puerta del parque está cerrada y solo se puede entrar a pie, por lo que conviene revisar antes los avisos de BC Parks.
   - q: ¿Puedo llevar a mi perro?
     a: Sí, siempre con correa, como en todos los parques provinciales de la Columbia Británica. Al cruzar la vía del tren y en los miradores situados al borde del acantilado, manténgalo bien cerca.
 ---
@@ -49,6 +49,6 @@ Tanto entre semana como en fin de semana, la franja más tranquila es la de 7am 
 
 ## Estaciones y alrededores
 
-Con el deshielo de finales de primavera y principios de verano, la cascada alcanza su máximo caudal y su mayor estruendo. Al final del verano queda reducida a un hilo de agua. En invierno, el agua pulverizada puede congelarse y formar un cono de hielo al pie. El acceso y el aparcamiento invernales dependen de las condiciones, así que, si hay nieve, revise los avisos vigentes de BC Parks antes de ponerse en camino.
+Con el deshielo de finales de primavera y principios de verano, la cascada alcanza su máximo caudal y su mayor estruendo. Al final del verano queda reducida a un hilo de agua. En invierno, el agua pulverizada puede congelarse y formar un cono de hielo al pie. En temporada baja la puerta del parque está cerrada y solo se puede entrar a pie, y en invierno los senderos no reciben mantenimiento, así que, si hay nieve, revise los avisos de BC Parks antes de ponerse en camino.
 
 Brandywine se combina fácilmente con otras paradas de la Highway 99. Hacia el sur quedan la Sea to Sky Gondola de Squamish y Shannon Falls. Whistler Village y Function Junction están a un paso hacia el norte, por lo que la cascada cabe en un recorrido matinal en coche sin necesidad de dedicarle el día entero.

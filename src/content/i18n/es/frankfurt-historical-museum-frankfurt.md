@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-historical-museum-frankfurt
-srcHash: '0507165e17c2'
+srcHash: '6cc385bdab85'
 title: 'Museo Histórico: guía de viaje de Fráncfort (4.3★)'
 description: El Museo Histórico de Fráncfort (Historisches Museum) se encuentra en Saalhof 1, en pleno centro de la ciudad (Innenstadt), entre el Römerberg y la orilla del Meno, a pocos pasos de la estación de metro Dom/Römer (U4, U5). Con una valoración de 4.3★ (2,792 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Saalhof 1, entre el Römerberg y la orilla del Meno, se alza el Museo Histórico de Fráncfort (Historisches Museum). Está en pleno centro de la ciudad (Innenstadt), a pocos pasos de la estación de metro Dom/Römer (U4, U5). Su recorrido abarca la historia de Fráncfort desde la Edad Media hasta nuestros días, y la mayoría de los visitantes le dedican 2–3 horas. Abre de martes a domingo a partir de las 11am. Los jueves cierra a las 9pm y los lunes permanece cerrado.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se pueden evitar las aglomeraciones?
     a: El museo está en el concurrido Römerberg, de modo que suele recibir a parte de los grupos organizados que visitan la plaza. Para adelantarse a ellos, lo mejor es llegar a la apertura de las 11am o ir un jueves por la tarde.
   - q: ¿Qué hay cerca?
-    a: A pocos minutos a pie se encuentran el Römer, la catedral de Fráncfort, el casco antiguo reconstruido de DomRömer y la Schirn Kunsthalle. También está muy cerca la pasarela peatonal Eiserner Steg, que lleva al Museumsufer.
+    a: A pocos minutos a pie se encuentran el Römer, la catedral de Fráncfort y el casco antiguo reconstruido de DomRömer. También está muy cerca la pasarela peatonal Eiserner Steg, que lleva al Museumsufer. La Schirn Kunsthalle expone en Bockenheim hasta 2028, mientras se renueva su edificio de esta zona.
 ---
 
 ## Dos edificios, ocho siglos de historia
@@ -44,7 +44,7 @@ Si va a pie, el museo ocupa la última manzana del lado sur del Römerberg, just
 
 ## Cuándo visitarlo para esquivar el bullicio del Römer
 
-El museo abre de martes a domingo a las 11am. Casi todos los días cierra a las 6pm, salvo los jueves, que lo hace a las 9pm. **Los lunes permanece cerrado.** Como el horario cambia en días festivos y según la temporada, consulte en la web oficial el calendario del mes antes de ir.
+El museo abre de martes a domingo a las 11am. Casi todos los días cierra a las 6pm, y los jueves el edificio nuevo permanece abierto hasta las 9pm. **Los lunes permanece cerrado.** Como el horario cambia en días festivos y según la temporada, consulte en la web oficial el calendario del mes antes de ir.
 
 Se trata de un museo muy conocido, situado en la plaza más concurrida de la ciudad. Los grupos organizados acuden en masa al Römer, a la catedral de Fráncfort y al barrio reconstruido de DomRömer, y una parte acaba también en el museo. Llegar a las 11am suele bastar para adelantarse a ellos.
 
@@ -57,4 +57,4 @@ Algunos consejos prácticos:
 - **Idioma**: casi todas las cartelas están en alemán y en inglés, así que no hace falta hablar alemán.
 - **Orden de visita**: empiece por las maquetas de la planta superior. Después de ver cómo era el casco antiguo antes de 1945, resulta mucho más fácil interpretar las casas de entramado reconstruidas que hay fuera.
 
-Si completa la visita con el Kaiserdom, la Schirn Kunsthalle o un paseo por el Eiserner Steg, tendrá plan para media jornada sin necesidad de transporte.
+Si completa la visita con el Kaiserdom o un paseo por el Eiserner Steg, tendrá plan para media jornada sin necesidad de transporte.

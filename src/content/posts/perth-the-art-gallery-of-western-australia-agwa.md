@@ -60,36 +60,21 @@ place:
 tags:
   - perth
   - museum
-quickAnswer: >-
-  The Art Gallery of Western Australia | AGWA sits in the Perth Cultural Centre
-  in Perth, Northbridge side, a short walk from Perth Station, and opens daily
-  from 10am to 5pm. Weekends are busy for the whole 10am–5pm opening, so a
-  weekday visit gets you quieter rooms. Allow two to three hours, and finish on
-  the rooftop.
+quickAnswer: The Art Gallery of Western Australia | AGWA sits in the Perth Cultural Centre in Perth, Northbridge side, a short walk from Perth Station, and opens daily from 10am to 5pm. Weekends are busy for the whole 10am–5pm opening, so a weekday visit gets you quieter rooms. Allow two to three hours, and finish on the rooftop (closed for works from 7 January to late February 2027).
 faq:
   - q: When is the quietest time to visit AGWA?
-    a: >-
-      Weekends are busy for the full 10am–5pm opening, so aim for a weekday. The
-      gallery keeps the same 10am–5pm hours all seven days.
+    a: Weekends are busy for the full 10am–5pm opening, so aim for a weekday. The gallery keeps the same 10am–5pm hours all seven days.
   - q: How do I get to the Art Gallery of Western Australia?
-    a: >-
-      Take the train to Perth Station and walk north a few minutes into the
-      Perth Cultural Centre. Perth Underground and the Perth Busport are also
-      nearby.
+    a: Take the train to Perth Station and walk north a few minutes into the Perth Cultural Centre. Perth Underground and the Perth Busport are also nearby.
   - q: How long should I spend at AGWA?
-    a: >-
-      Plan on two to three hours for the permanent collection, one exhibition
-      and the rooftop. Arrive by 2pm, because doors close at 5pm.
+    a: Plan on two to three hours for the permanent collection, one exhibition and the rooftop. Arrive by 2pm, because doors close at 5pm.
   - q: Is it open on Mondays?
-    a: 'Yes. AGWA opens 10am–5pm every day, Monday included.'
+    a: Yes. AGWA opens 10am–5pm daily, Monday included, and closes only on Good Friday and Christmas Day.
   - q: What else is nearby?
-    a: >-
-      WA Museum Boola Bardip and the State Library of Western Australia share
-      the Cultural Centre plaza. Northbridge's restaurants and bars are a short
-      walk north.
+    a: WA Museum Boola Bardip and the State Library of Western Australia share the Cultural Centre plaza. Northbridge's restaurants and bars are a short walk north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2027-01-01'
 ---
 
 ## Concrete, glass and a plaza
@@ -119,6 +104,6 @@ How it works on the door:
 
 ## Up on the AGWA Rooftop
 
-End the visit on the roof. The AGWA Rooftop opened in 2021 and brought the old concrete top into use. It has a bar, commissioned works by Aboriginal artists and views across the CBD skyline. The bar's hours can differ from the galleries, so check them before planning sundown drinks.
+End the visit on the roof, except from 7 January to late February 2027, when it is closed for works. The AGWA Rooftop opened in 2021 and brought the old concrete top into use. It has a bar, commissioned works by Aboriginal artists and views across the CBD skyline. The bar's hours can differ from the galleries, so check them before planning sundown drinks.
 
 Back at ground level, WA Museum Boola Bardip is across the plaza if you have energy left. The State Library, on the same paving, is a quiet place to sit. For a meal, Northbridge's William Street and James Street are a few minutes north on foot. Two to three hours covers the collection and the roof. Add a morning if you're pairing it with the museum.

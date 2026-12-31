@@ -1,6 +1,6 @@
 ---
 title: 'Preah Khan Temple: Siem Reap Travel Guide (4.8★)'
-description: Preah Khan Temple sits about 3km north of Angkor Thom in the Siem Reap temple complex, open daily 7:30am–6:30pm. 4.8★ (3,749 reviews). What visitors say, hours, and tips.
+description: Preah Khan Temple sits about 3km north of Angkor Thom in the Siem Reap temple complex, open daily 7am–6:30pm. 4.8★ (3,749 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -24,22 +24,13 @@ gallery:
 place:
   id: ChIJEaZgi7MVEDERJ5kwNnXsKqw
   name: Preah Khan Temple
-  address: 'Krong Siem Reap, Cambodia'
+  address: Krong Siem Reap, Cambodia
   rating: 4.8
   userRatingsTotal: 3749
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12405988111709935911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12405988111709935911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.461887599999999
   lng: 103.8715817
-  openingHours:
-    - 'Monday: 7:30 AM – 6:30 PM'
-    - 'Tuesday: 7:30 AM – 6:30 PM'
-    - 'Wednesday: 7:30 AM – 6:30 PM'
-    - 'Thursday: 7:30 AM – 6:30 PM'
-    - 'Friday: 7:30 AM – 6:30 PM'
-    - 'Saturday: 7:30 AM – 6:30 PM'
-    - 'Sunday: 7:30 AM – 6:30 PM'
   busyness:
     updated: 2026-09-09T00:00:00.000Z
     weekdayQuiet:
@@ -55,42 +46,33 @@ place:
       - 15
       - 16
     venueId: ven_77714b73586e4e776b354a52454445564d3769675a61454a496843
+  openingHours:
+    - 'Monday: 7:00 AM – 6:30 PM'
+    - 'Tuesday: 7:00 AM – 6:30 PM'
+    - 'Wednesday: 7:00 AM – 6:30 PM'
+    - 'Thursday: 7:00 AM – 6:30 PM'
+    - 'Friday: 7:00 AM – 6:30 PM'
+    - 'Saturday: 7:00 AM – 6:30 PM'
+    - 'Sunday: 7:00 AM – 6:30 PM'
+  hoursSource: https://www.angkorenterprise.gov.kh/en/explore/685a0cec9b66c0d6db9be37a
 tags:
   - siem reap
   - Preah Khan
-quickAnswer: >-
-  Preah Khan Temple sits about 3km north of Angkor Thom in the Siem Reap temple
-  complex, open daily 7:30am–6:30pm. It's calmest on weekdays, any time from 8am
-  to 6pm, so skip the classic sunrise rush and go mid-morning instead. Budget
-  45–75 minutes to walk its long, jungle-choked corridors, and avoid weekend
-  hours between 9am and 5pm when tour groups peak.
+quickAnswer: Preah Khan Temple sits about 3km north of Angkor Thom in the Siem Reap temple complex, open daily 7am–6:30pm. It's calmest on weekdays, any time from 8am to 6pm, so skip the classic sunrise rush and go mid-morning instead. Budget 45–75 minutes to walk its long, jungle-choked corridors, and avoid weekend hours between 9am and 5pm when tour groups peak.
 faq:
   - q: How do I get to Preah Khan Temple from Siem Reap town?
-    a: >-
-      It's about a 20-25 minute tuk-tuk or car ride north through the Angkor
-      Archaeological Park, usually combined with Angkor Thom, Neak Pean, and Ta
-      Som on a small-circuit route.
+    a: It's about a 20-25 minute tuk-tuk or car ride north through the Angkor Archaeological Park, usually combined with Neak Pean and Ta Som on the Grand Circuit route.
   - q: What ticket do I need for Preah Khan?
-    a: >-
-      The standard multi-day Angkor Pass covers entry; there's no separate
-      ticket for this temple. Confirm current pricing before your trip since
-      it's periodically revised.
+    a: The standard multi-day Angkor Pass covers entry; there's no separate ticket for this temple. Confirm current pricing before your trip since it's periodically revised.
   - q: When is the quietest time to visit Preah Khan?
-    a: >-
-      Weekdays are calmest, with steady but manageable crowds any time between
-      8am and 6pm. On weekends, avoid 9am to 5pm when tour groups peak.
+    a: Weekdays are calmest, with steady but manageable crowds any time between 8am and 6pm. On weekends, avoid 9am to 5pm when tour groups peak.
   - q: How long should I spend at Preah Khan?
-    a: >-
-      Plan on 45 to 75 minutes to walk the full east-west axis and see the
-      granary structure and root-covered galleries without rushing.
+    a: Plan on 45 to 75 minutes to walk the full east-west axis and see the granary structure and root-covered galleries without rushing.
   - q: Is Preah Khan worth visiting if I've already seen Ta Prohm?
-    a: >-
-      Yes; where Ta Prohm centres on a few dramatic tree-root shots, Preah Khan
-      is a much longer complex with more carved galleries and fewer restored
-      sections, giving a different, quieter walking experience.
+    a: Yes; where Ta Prohm centres on a few dramatic tree-root shots, Preah Khan is a much longer complex with more carved galleries and fewer restored sections, giving a different, quieter walking experience.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2027-01-01'
 ---
 
 Most visitors burn their energy on Angkor Wat and Ta Prohm first, then arrive at Preah Khan already tired, which is a mistake. This is one of the largest ground-level ruins in the Angkor complex, laid out as a long east-west processional axis rather than a single central tower, and it rewards a slow, unhurried walk more than almost any other site here.
@@ -119,7 +101,7 @@ Because the site is open until 6:30pm daily, a late-afternoon visit also gives y
 
 ## Getting there and combining it with other temples
 
-Preah Khan sits north of Angkor Thom and the Northern Group of temples, making it a natural pairing with Neak Pean and Ta Som on a "small circuit" tuk-tuk route. Most drivers include it as a stop rather than a standalone trip.
+Preah Khan sits north of Angkor Thom and the Northern Group of temples, making it a natural pairing with Neak Pean and Ta Som on the "Grand Circuit" tuk-tuk route. Most drivers include it as a stop rather than a standalone trip.
 
 You'll need the multi-day Angkor Pass to enter, the same ticket that covers Angkor Wat, Bayon, and Ta Prohm; there's no separate admission for Preah Khan. Confirm current pass prices and entry rules before you go, since these are adjusted periodically.
 

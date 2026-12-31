@@ -88,7 +88,7 @@ faq:
       trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2027-01-01'
 ---
 ## Why Banteay Srei stands apart
 
@@ -111,7 +111,7 @@ You'll need a valid Angkor Archaeological Park pass to enter, the same one-day, 
 The temple itself is compact, so you're not walking far. The payoff is in the detail, not the distance.
 
 Look for:
-- The elaborate pediments over the central sanctuary doorways, showing scenes like Shiva on Mount Kailash
+- The elaborate pediments on the two libraries, showing scenes like Shiva on Mount Kailash
 - The reddish hue of the stone, especially rich in early morning or late afternoon light
 - The moat and enclosure walls, which give a sense of the temple's original scale
 - Replica lion and guardian statues (many originals are in Phnom Penh's National Museum)

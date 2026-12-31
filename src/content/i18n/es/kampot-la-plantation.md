@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kampot-la-plantation
-srcHash: 'c95f03496637'
+srcHash: 'f4abab5bd110'
 title: 'La Plantation: guía de viaje de Kampot (4,7★)'
-description: 'La Plantation es una finca de pimienta en funcionamiento a las afueras de Kampot, Camboya, en la aldea de Bosjheng, abierta todos los días de 9:00 a 17:00 (hasta las 19:00 los fines de semana). 4,7★ (2.450 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Plantation es una finca de pimienta en funcionamiento a las afueras de Kampot, Camboya, en la aldea de Bosjheng, abierta todos los días de 9:00 a 17:00 (hasta las 19:00 los fines de semana). Vale la pena venir para hacer un recorrido libre o una breve visita guiada por los viñedos de pimienta, probar las famosas pimientas roja, negra y blanca de Kampot, y disfrutar de un almuerzo de la granja a la mesa con vistas a los campos. Lo ideal es ir un día de semana a media mañana para evitar las multitudes del fin de semana y aprovechar la mejor luz para las fotos.
+description: 'La Plantation es una finca de pimienta en funcionamiento a las afueras de Kampot, Camboya, en la aldea de Bosjheng, abierta todos los días de 9:00 a 18:00. 4,7★ (2.450 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Plantation es una finca de pimienta en funcionamiento a las afueras de Kampot, Camboya, en la aldea de Bosjheng, abierta todos los días de 9:00 a 18:00. Vale la pena venir para hacer una visita guiada o un recorrido libre por los viñedos de pimienta, probar las famosas pimientas roja, negra y blanca de Kampot, y disfrutar de un almuerzo de la granja a la mesa con vistas a los campos. De noviembre a marzo conviene reservar la visita con antelación. Lo ideal es ir un día de semana a media mañana para evitar las multitudes del fin de semana y aprovechar la mejor luz para las fotos.
 faq:
   - q: ¿Cómo se llega a La Plantation desde el pueblo de Kampot?
     a: El trayecto en tuk-tuk o scooter desde el centro de Kampot hasta la aldea de Bosjheng dura entre 20 y 30 minutos. La mayoría de los alojamientos pueden organizar un conductor, a menudo como parte de un recorrido de medio día que incluye otros puntos de interés cercanos.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: 'Calcula entre 1,5 y 2 horas: unos 30–45 minutos para el recorrido por los campos y la degustación, más el tiempo del almuerzo en el restaurante del lugar si decides quedarte a comer.'
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9:00 a 17:00 de lunes a viernes, y de 9:00 a 19:00 los sábados y domingos.
+    a: Abre todos los días de 9:00 a 18:00, y la última visita es a las 16:00.
   - q: ¿Cuál es el momento más tranquilo para visitar?
     a: 'Las mañanas de los días de semana, ya avanzadas, alrededor de las 10:00 un martes o miércoles, suelen ser las más tranquilas: después de los primeros grupos turísticos y antes de las multitudes del almuerzo.'
   - q: ¿Hay algo más para ver cerca?
@@ -32,9 +32,9 @@ En La Plantation, uno puede acercarse directamente a las vides y comprobar la di
 
 Se entra por una puerta, se estaciona y se recoge un mapa sencillo, o bien se puede unir a un breve recorrido guiado por los campos. Los senderos son planos, con sombra parcial de bananeros, y todo el circuito toma entre 30 y 45 minutos caminando a ritmo tranquilo.
 
-En el camino hay paradas para frotar pimientas secas entre los dedos y notar el aroma que distingue a cada variedad. La mayoría de los visitantes se dirige después al restaurante del lugar, que sirve platos jemeres elaborados con la propia pimienta de la finca.
+En el camino hay paradas para frotar pimientas secas entre los dedos y notar el aroma que distingue a cada variedad. La mayoría de los visitantes se dirige después al restaurante del lugar, que sirve platos jemeres elaborados con la propia pimienta de la finca y cierra a las 15:00.
 
-- Recorrido autoguiado por los campos de pimienta (gratuito o de bajo costo)
+- Recorrido autoguiado por los campos de pimienta (con entrada, canjeable en la tienda, el Spice Bar o el restaurante)
 - Estaciones de degustación de pimienta roja, negra, blanca y verde
 - Tienda en el lugar que vende pimienta, miel y otros productos de la finca
 - Restaurante con vista sobre la plantación
@@ -48,9 +48,9 @@ Para quienes prefieran conducir por su cuenta, conviene saber que el tramo final
 
 ## Cuándo ir
 
-La finca abre todos los días de 9:00 a 17:00 entre semana, y amplía su horario hasta las 19:00 los sábados y domingos. Las mañanas de los días laborables, ya avanzadas, cuando se han retirado los primeros grupos turísticos pero aún no llegan las multitudes del almuerzo, suelen ser el momento más tranquilo.
+La finca abre todos los días de 9:00 a 18:00, y la última visita es a las 16:00. Las mañanas de los días laborables, ya avanzadas, cuando se han retirado los primeros grupos turísticos pero aún no llegan las multitudes del almuerzo, suelen ser el momento más tranquilo.
 
-Los fines de semana reciben notablemente más visitantes, en parte por el horario extendido. Si se busca tener los campos casi para uno mismo para tomar fotos, la mejor opción es un martes o miércoles alrededor de las 10:00.
+Los fines de semana reciben notablemente más visitantes. Si se busca tener los campos casi para uno mismo para tomar fotos, la mejor opción es un martes o miércoles alrededor de las 10:00.
 
 La temporada seca, entre noviembre y abril aproximadamente, ofrece cielos más despejados y senderos más firmes bajo los pies. Si se visita en los meses de lluvia, se verán las vides en su punto más verde, aunque los caminos de tierra roja pueden volverse resbaladizos.
 
@@ -62,4 +62,4 @@ Para la tienda y el restaurante, lo más seguro es llevar efectivo en riel cambo
 
 El error más común entre los visitantes es tratar este lugar como una parada rápida para fotos y saltarse el restaurante. La cocina utiliza pimienta cosechada esa misma semana, y los platos tienen un sabor notablemente distinto al de lo que se encuentra en el pueblo.
 
-Para quienes quieran una breve explicación sobre la cosecha y el proceso de secado, basta con preguntar en la entrada: suele haber recorridos guiados informales disponibles incluso sin reserva previa. Se recomienda usar calzado cerrado, ya que los senderos son irregulares en algunos tramos y el sol pega de forma directa, con poca sombra al mediodía.
+Para quienes quieran una explicación sobre la cosecha y el proceso de secado, lo indicado es sumarse a la visita guiada con degustación. De abril a octubre basta con presentarse; de noviembre a marzo, hay que reservar antes un horario. Se recomienda usar calzado cerrado, ya que los senderos son irregulares en algunos tramos y el sol pega de forma directa, con poca sombra al mediodía.

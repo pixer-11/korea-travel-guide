@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bremen-kunsthalle-bremen
-srcHash: '0c42faa26d89'
+srcHash: '60b2f1c663d4'
 title: 'Kunsthalle de Bremen: guía de viaje (4.6★)'
 description: Principal museo de arte de Bremen, la Kunsthalle se alza en Am Wall 207, en el parque de las antiguas murallas que separa el casco antiguo (Altstadt) del barrio de Ostertor. Con 4.6★ (3,167 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En Am Wall 207, dentro del parque de las antiguas murallas que separa el casco antiguo (Altstadt) del barrio de Ostertor, se encuentra la Kunsthalle de Bremen, el principal museo de arte de la ciudad. Además de exposiciones temporales, reúne obras de Rubens, Rembrandt, Courbet y Picasso. Cierra los lunes. De miércoles a domingo abre de 10am a 5pm, y los martes prolonga su horario hasta las 9pm. Conviene reservar para la visita entre dos y tres horas.
+quickAnswer: En Am Wall 207, dentro del parque de las antiguas murallas que separa el casco antiguo (Altstadt) del barrio de Ostertor, se encuentra la Kunsthalle de Bremen, el principal museo de arte de la ciudad. Además de exposiciones temporales, reúne obras de Rubens, Rembrandt, Courbet y Picasso. Cierra los lunes. De miércoles a domingo abre de 10am a 5pm (hasta las 6pm en invierno, hasta el 28 de marzo de 2027), y los martes prolonga su horario hasta las 9pm. Conviene reservar para la visita entre dos y tres horas.
 faq:
   - q: ¿Abre la Kunsthalle de Bremen los lunes?
-    a: No; permanece cerrada todos los lunes. Los martes abre de 10am a 9pm, y de miércoles a domingo, de 10am a 5pm.
+    a: No; permanece cerrada todos los lunes. Los martes abre de 10am a 9pm, y de miércoles a domingo, de 10am a 5pm, o hasta las 6pm en invierno.
   - q: ¿Cuánto tiempo hay que dedicar a la Kunsthalle de Bremen?
     a: Para recorrer la colección permanente y una exposición temporal hacen falta entre dos y tres horas. Solo una gran muestra especial puede ocupar una hora o más.
   - q: ¿Cómo se llega a la Kunsthalle de Bremen en transporte público?
@@ -46,11 +46,11 @@ En la planta superior, el gabinete de estampas (Kupferstichkabinett) custodia un
 
 ## Los martes, hasta las nueve
 
-El horario tiene una particularidad que conviene tener en cuenta. Mientras que el resto de los días de apertura el museo cierra a las 5pm, los martes mantiene sus puertas abiertas hasta las 9pm. Es, por tanto, el día ideal para una visita más pausada, ya sea al salir del trabajo o tras una jornada por el casco antiguo.
+El horario tiene una particularidad que conviene tener en cuenta. Mientras que el resto de los días de apertura el museo cierra antes, los martes mantiene sus puertas abiertas hasta las 9pm. Es, por tanto, el día ideal para una visita más pausada, ya sea al salir del trabajo o tras una jornada por el casco antiguo.
 
 Los lunes está cerrado, y son muchos los viajeros que llegan ese día con la intención de entrar y acaban contemplando solo la fachada. Si su estancia en Bremen va de domingo a martes, reserve la tarde del martes para el museo y dedique las horas de luz a la plaza del Mercado (Marktplatz).
 
-De miércoles a domingo, el horario es de 10am a 5pm. Si llega a media tarde, calcule menos tiempo para la colección permanente, ya que las salas empiezan a desalojarse antes del cierre.
+De miércoles a domingo abre a las 10am y cierra antes que los martes. Si llega a media tarde, calcule menos tiempo para la colección permanente, ya que las salas empiezan a desalojarse antes del cierre.
 
 ## Entrada y recorrido por el edificio
 

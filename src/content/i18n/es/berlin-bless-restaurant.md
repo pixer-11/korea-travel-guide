@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-bless-restaurant
-srcHash: 'ae02e0f254c9'
+srcHash: '908253a46b12'
 title: 'BLESS Restaurant: dónde comer en Berlín (4.8★)'
 description: Muy bien valorado, el restaurante asiático BLESS Restaurant se encuentra en la plaza Hausvogteiplatz, en Berlín-Mitte, a pocos pasos de la estación de Hausvogteiplatz (U2) y a un breve paseo del Gendarmenmarkt.
 quickAnswer: Muy bien valorado, el restaurante asiático BLESS Restaurant se encuentra en la plaza Hausvogteiplatz, en Berlín-Mitte, a pocos pasos de la estación de Hausvogteiplatz (U2) y a un breve paseo del Gendarmenmarkt. Entre semana, la franja más tranquila va de 3pm a 5pm. Los fines de semana conviene evitar el horario de 7pm a 10pm, que es el de mayor afluencia, y reservar con antelación si se desea cenar.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es necesario reservar?
     a: Para las noches del fin de semana sí conviene hacerlo, sobre todo entre las 7pm y las 10pm, cuando hay más gente. Las tardes de entre semana normalmente se puede llegar sin reserva.
   - q: ¿Qué se puede visitar en los alrededores?
-    a: A unos cinco minutos a pie se encuentra el Gendarmenmarkt, con el Konzerthaus. La Friedrichstraße, el Checkpoint Charlie y la orilla del Spree junto a la Isla de los Museos quedan a unos quince minutos caminando. Junto a la salida del metro de Hausvogteiplatz se alza el monumento de escalones de espejo dedicado a las antiguas casas de moda de la plaza.
+    a: A unos cinco minutos a pie se encuentra el Gendarmenmarkt, con el Konzerthaus. La Friedrichstraße, el Checkpoint Charlie y la orilla del Spree junto a la Isla de los Museos quedan a unos quince minutos caminando. El monumento a las antiguas casas de moda de la plaza se compone de unos escalones con inscripciones, en la salida del metro de Hausvogteiplatz, y de unos espejos en la plaza.
 ---
 
 ## Una cocina trasnochadora en una plaza histórica
@@ -28,9 +28,9 @@ Ese cierre tardío es el primer dato práctico que conviene tener en cuenta. Gra
 
 El metro (U-Bahn) le deja prácticamente en la puerta. Basta con tomar la línea **U2** hasta la estación de **Hausvogteiplatz**, cuya salida da directamente a la plaza. A poca distancia a pie hay otras alternativas:
 
-- **Stadtmitte** (U2 y U6), a pocos minutos hacia el oeste por la Mohrenstraße y la Taubenstraße
+- **Stadtmitte** (U2 y U6), a pocos minutos hacia el oeste por la Anton-Wilhelm-Amo-Straße y la Taubenstraße
 - **Spittelmarkt** (U2), una parada más al este
-- **Französische Straße** y **Unter den Linden**, en la U6, para quienes bajen desde la parte norte de Mitte
+- **Unter den Linden**, en la U5 y la U6, para quienes bajen desde la parte norte de Mitte
 
 Caminando, el Gendarmenmarkt queda a unos cinco minutos. Justo al norte están el edificio del Ministerio Federal de Asuntos Exteriores (Auswärtiges Amt) y el Werderscher Markt. Desde la Isla de los Museos hay que calcular unos quince minutos, cruzando el Spree en dirección sur.
 
@@ -38,11 +38,11 @@ Caminando, el Gendarmenmarkt queda a unos cinco minutos. Justo al norte están e
 
 Antes de sentarse a la mesa, merece la pena conocer la historia de la plaza. Desde mediados del siglo XIX hasta la década de 1930, la Hausvogteiplatz fue el corazón de la industria textil berlinesa, la llamada *Konfektion*. Los edificios que la rodean estaban ocupados por casas de moda y talleres, muchos de ellos en manos de propietarios judíos. La persecución nazi acabó con todo aquel sector.
 
-Al llegar, fíjese en la salida del metro. Allí se levanta un monumento conmemorativo: una escalinata de espejo en la que están grabados los nombres de las casas de moda que funcionaron en este lugar. Como de noche pasa fácilmente desapercibida, merece la pena dedicar un momento a buscarla antes de entrar a cenar. Leerla lleva apenas un minuto, y confiere a la plaza un peso que pocas calles de restaurantes tienen.
+Al llegar, fíjese en la salida del metro. Allí se levanta una obra conmemorativa: los escalones de la salida llevan los nombres de las firmas de moda que funcionaron en este lugar, y en la plaza hay tres espejos enfrentados. Como de noche pasa fácilmente desapercibida, merece la pena dedicar un momento a buscarla antes de entrar a cenar. Leerla lleva apenas un minuto, y confiere a la plaza un peso que pocas calles de restaurantes tienen.
 
 ## Más mesas libres para comer tarde
 
-Los datos de afluencia no dejan lugar a dudas. Entre semana, el momento más tranquilo en BLESS va de **3pm a 5pm**. Como de lunes a viernes la cocina abre a las 11:30am, un almuerzo tardío en esa franja es la forma más sencilla de conseguir mesa en toda la semana.
+Entre semana, el momento más tranquilo en BLESS va de **3pm a 5pm**. Como de lunes a viernes la cocina abre a las 11:30am, un almuerzo tardío en esa franja es la forma más sencilla de conseguir mesa en toda la semana.
 
 El fin de semana funciona con otro horario. Las puertas no se abren hasta las **2pm los sábados y domingos**, de modo que no conviene planear un almuerzo antes de esa hora. En conjunto, los tramos más tranquilos del fin de semana van de 2pm a 5pm y de 10pm a 11pm, mientras que entre ambos la franja de **7pm a 10pm** es la de mayor afluencia.
 
@@ -70,6 +70,6 @@ La propina se deja en el momento de pagar, no después. Indique al camarero el i
 
 BLESS encaja a la perfección en una velada por esta parte de Mitte. Antes de cenar, acérquese al **Gendarmenmarkt** para contemplar el Konzerthaus entre las catedrales Francesa y Alemana, en una de las plazas más bellas de la ciudad. En diciembre acoge además uno de los mercados navideños más conocidos de Berlín.
 
-Hacia el oeste, la **Friedrichstraße** sube en dirección norte hasta Unter den Linden, pasando por las Galeries Lafayette y la galería comercial Quartier 206. Siguiendo la misma calle hacia el sur, a unos quince minutos a pie, se llega al **Checkpoint Charlie**.
+Hacia el oeste, la **Friedrichstraße** sube en dirección norte hasta Unter den Linden, pasando por las antiguas Galeries Lafayette, cerradas desde julio de 2024, y por el Quartier 206, en gran parte vacío. Siguiendo la misma calle hacia el sur, a unos quince minutos a pie, se llega al **Checkpoint Charlie**.
 
 Tras una cena tardía, el paseo hacia el norte hasta el **Spree** y la Catedral de Berlín (Berliner Dom) iluminada lleva unos quince minutos. Con el cierre a medianoche, es posible cenar tarde y disfrutar igualmente de ese paseo.

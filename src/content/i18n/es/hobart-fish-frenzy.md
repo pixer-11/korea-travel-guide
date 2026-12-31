@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-fish-frenzy
-srcHash: '644b20fb7b94'
+srcHash: 'ea080cceeadf'
 title: 'Fish Frenzy: dónde comer en Hobart (4.3★)'
 description: 'En el muelle de Elizabeth Street (Elizabeth Street Pier), dentro de Sullivans Cove, el frente marítimo de Hobart, Fish Frenzy ocupa un antiguo almacén asomado al muelle y sirve patatas fritas en cucurucho y platos de marisco y pescado, rebozados o a la plancha. 4.3★ (2,295 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el muelle de Elizabeth Street (Elizabeth Street Pier), dentro de Sullivans Cove, el frente marítimo de Hobart, Fish Frenzy ocupa un antiguo almacén asomado al muelle y sirve patatas fritas en cucurucho y platos de marisco y pescado, rebozados o a la plancha. Entre semana, de 3pm a 5pm, es cuando hay menos gente. Los fines de semana conviene evitar la franja de 12pm a 8pm, que es la de mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir a Fish Frenzy?
     a: Entre semana, de 3pm a 5pm. Los fines de semana la mayor afluencia se concentra de 12pm a 8pm, así que, si va en sábado o domingo, intente llegar a la apertura, a las 11:30am.
   - q: ¿Qué horario tiene Fish Frenzy?
-    a: Abre todos los días a las 11:30am. De domingo a jueves cierra a las 7:45pm, y los viernes y sábados, a las 8:15pm.
+    a: Abre todos los días a las 11:30am. La web del restaurante indica las 9pm como hora de cierre, pero otros horarios publicados terminan hacia las 8pm, así que, para ir sobre seguro, conviene llegar como muy tarde a las 7:30pm.
   - q: ¿Dónde está exactamente Fish Frenzy?
     a: En el muelle de Elizabeth Street (Elizabeth Street Pier), en Sullivans Cove, al final de Elizabeth Street. Queda junto a Constitution Dock y a un corto paseo de Salamanca Place y de Brooke Street Pier.
   - q: ¿Cuánto tiempo debo reservar?
@@ -39,9 +39,9 @@ El aparcamiento en la zona portuaria es de pago con parquímetro y se llena los 
 
 ## Cuándo ir a por su pescado con patatas
 
-La cocina abre todos los días a las 11:30am. Casi todos los días cierra a las 7:45pm; los viernes y sábados, en cambio, alarga el horario hasta las 8:15pm. No cierra ningún día de la semana.
+Abre todos los días a las 11:30am. La web del restaurante dice que permanece abierto hasta las 9pm, mientras que otros horarios publicados terminan hacia las 8pm, así que no deje la cena para muy tarde. No cierra ningún día de la semana.
 
-Las horas más tranquilas son las de entre semana de 3pm a 5pm, ideales para un almuerzo tardío o para picar algo pronto después de visitar los museos. Procure evitar los fines de semana de 12pm a 8pm: esa franja abarca casi todo el horario de apertura y es cuando más cuesta conseguir mesa. Si viene un sábado con intención de recorrer el mercado de Salamanca, coma primero; llegando cerca de las 11:30am se adelantará a la avalancha del mediodía.
+Las horas más tranquilas son las de entre semana de 3pm a 5pm, ideales para un almuerzo tardío o para picar algo pronto después de visitar los museos. Procure evitar los fines de semana de 12pm a 8pm: esa franja abarca la mayor parte del día y es cuando más cuesta conseguir mesa. Si viene un sábado con intención de recorrer el mercado de Salamanca, coma primero; llegando cerca de las 11:30am se adelantará a la avalancha del mediodía.
 
 Calcule entre 45 minutos y una hora para comer, y reserve algo más de tiempo si quiere pasear después por los diques.
 

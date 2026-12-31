@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kampot-bokor-hill-station
-srcHash: '0e58150801ba'
+srcHash: '0c926a898155'
 title: 'Bokor Hill Station: guía de viaje de Kampot (4,3★)'
 description: 'Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). 4,3★ (3.004 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). Merece la pena ir por las ruinas envueltas en niebla de la antigua estación colonial francesa, por el abandonado Bokor Palace Hotel y por las amplias vistas sobre el golfo de Tailandia. Conviene reservar medio día o un día completo, y llegar temprano antes de que las nubes cubran el paisaje.
+quickAnswer: Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). Merece la pena ir por las ruinas envueltas en niebla de la antigua estación colonial francesa, por el restaurado Bokor Palace Hotel y por las amplias vistas sobre el golfo de Tailandia. Conviene reservar medio día o un día completo, y llegar temprano antes de que las nubes cubran el paisaje.
 faq:
   - q: ¿Cómo se llega a Bokor Hill Station desde Kampot?
     a: Son unos 40 km, aproximadamente una hora en coche subiendo la montaña Bokor. Se puede alquilar una moto, contratar un tuk-tuk por el día o reservar un tour guiado; todas las opciones salen desde la ciudad de Kampot.
@@ -30,9 +30,9 @@ La carretera asciende de forma constante a través del bosque, con curvas cerrad
 
 ## Qué ver
 
-El elemento central es el antiguo Bokor Palace Hotel, una estructura de piedra gris con marcos de ventana vacíos y paredes de la época colonial que se están desprendiendo, y por la que los visitantes pueden pasear libremente. Cerca se encuentra la iglesia católica sin techo, cuyos arcos desnudos se han convertido en uno de los rincones favoritos para fotografiar cuando la niebla se cuela entre ellos.
+El elemento central es el antiguo Bokor Palace Hotel. Ya no es una ruina: se restauró y reabrió en 2018 como hotel en funcionamiento, Le Bokor Palace. Cerca se encuentra la iglesia católica, curtida por la intemperie y con su techo de hormigón todavía en pie, uno de los rincones favoritos para fotografiar cuando llega la niebla.
 
-Caminando unos minutos más se llega al Palacio Negro, la residencia en ruinas que perteneció al rey Sihanouk, situada en un punto con vistas propias sobre las laderas boscosas de abajo.
+El Palacio Negro, la residencia en ruinas que perteneció al rey Sihanouk, está unos 10 km antes de la estación según se sube, con vistas propias sobre las laderas boscosas de abajo.
 
 Otras paradas que vale la pena incluir en la visita:
 
@@ -56,8 +56,8 @@ Algunas notas prácticas:
 
 - No hay que pagar entrada en taquilla para acceder a las ruinas en sí, pero conviene confirmar antes del viaje las normas vigentes de acceso al parque, ya que han cambiado con los años.
 - Conviene llevar efectivo para los puestos de comida o bebida cerca de la cima, ya que allí arriba no siempre se puede pagar con tarjeta.
-- Es recomendable calzar zapato cerrado, ya que los suelos del antiguo hotel son de piedra irregular y escombros, no pasarelas pavimentadas.
-- No basta con fotografiar el Palace Hotel desde fuera: hay que entrar. Las escaleras interiores y el salón de baile vacío son los que realmente transmiten la atmósfera del lugar.
+- Es recomendable calzar zapato cerrado, ya que el terreno alrededor de las ruinas es de piedra irregular y escombros, no de pasarelas pavimentadas.
+- El Palace Hotel tiene 36 habitaciones y suites y dos restaurantes, así que no hay que esperar salones vacíos en su interior.
 - Es buena idea combinar la excursión con las plantaciones de pimienta de Kampot o con un crucero al atardecer por el río Kampong Bay a la vuelta, ya que el transporte del día ya estará organizado.
 
 El error que cometen la mayoría de quienes visitan Bokor por primera vez es tratarlo como una parada rápida para hacer fotos. Solo el trayecto en coche dura una hora en cada sentido, y la niebla puede reducir la visibilidad casi sin previo aviso, así que conviene reservar tiempo de margen en lugar de ir contrarreloj.

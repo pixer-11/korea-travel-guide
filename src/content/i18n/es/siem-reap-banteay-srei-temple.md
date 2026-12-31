@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-banteay-srei-temple
-srcHash: '5dd5ee5b44f7'
+srcHash: '96c68d4b36a1'
 title: 'Templo de Banteay Srei: Guía de Viaje de Siem Reap (4.8★)'
 description: 'El templo de Banteay Srei se encuentra a unos 25–30 km al noreste del centro de Siem Reap, dentro del complejo más amplio del Parque Arqueológico de Angkor, y abre todos los días de 7:30 a 17:30. 4.8★ (2161 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El templo de Banteay Srei se encuentra a unos 25–30 km al noreste del centro de Siem Reap, dentro del complejo más amplio del Parque Arqueológico de Angkor, y abre todos los días de 7:30 a 17:30. Los fines de semana, entre las 9:00 y las 16:00, es cuando más gente hay, así que conviene visitarlo en día de semana: entonces el recinto está más tranquilo de 8:00 a 9:00 y de 16:00 a 17:00, y más concurrido de 10:00 a 12:00. Reserve entre 45 minutos y una hora solo para las tallas, y aproveche el mismo trayecto para parar en Banteay Samre o en el Museo de Minas Terrestres de Camboya.'
@@ -41,7 +41,7 @@ Para entrar se necesita un pase válido del Parque Arqueológico de Angkor: el m
 El templo en sí es compacto, por lo que no hay que caminar mucho; la recompensa está en el detalle, no en la distancia.
 
 Busque:
-- Los elaborados frontones sobre las puertas del santuario central, que muestran escenas como Shiva en el monte Kailasa
+- Los elaborados frontones de las dos bibliotecas, que muestran escenas como Shiva en el monte Kailasa
 - El tono rojizo de la piedra, especialmente intenso con la luz de primera hora de la mañana o del final de la tarde
 - El foso y los muros perimetrales, que dan una idea de la escala original del templo
 - Réplicas de estatuas de leones y guardianes (muchos originales se encuentran en el Museo Nacional de Phnom Penh)

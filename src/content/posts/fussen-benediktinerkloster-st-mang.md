@@ -20,41 +20,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Benediktinerkloster_St._Mang_F%C3%BCssen_2011.jpg"
 place:
-  id: "ChIJ2Rw1POL1nEcRzNaWpjCaY9A"
-  name: "Benediktinerkloster St. Mang"
-  address: "Lechhalde 3, 87629 Füssen, Germany"
+  id: ChIJ2Rw1POL1nEcRzNaWpjCaY9A
+  name: Benediktinerkloster St. Mang
+  address: Lechhalde 3, 87629 Füssen, Germany
   rating: 4.6
   userRatingsTotal: 747
-  googleMapsUrl: "https://maps.google.com/?cid=15016015116327376588&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15016015116327376588&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 47.5668326
   lng: 10.699871499999999
-  phone: "+49 8362 903143"
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +49 8362 903143
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "füssen"
   - "historic site"
-quickAnswer: "Benediktinerkloster St. Mang is a former Benedictine monastery in Füssen's old town, a short walk from the Lech River, and it now houses the town museum with a well-known collection of historic lutes and violins. It opens Tuesday to Sunday from 10am to 5pm and is closed on Mondays. Give it 1.5–2 hours, and pair it with the Hohes Schloss just up the hill."
+quickAnswer: Benediktinerkloster St. Mang is a former Benedictine monastery in Füssen's old town, a short walk from the Lech River, and it now houses the town museum with a well-known collection of historic lutes and violins. It opens Tuesday to Sunday from 10am to 5pm between spring and the end of October, and only Friday to Sunday from 1:30pm to 4pm from November to the end of March. Give it 1.5–2 hours, and pair it with the Hohes Schloss just up the hill.
 faq:
-  - q: "What are the opening hours of Benediktinerkloster St. Mang?"
-    a: "It opens Tuesday to Sunday, 10am to 5pm, and is closed on Mondays. Arrive by about 3pm to see the museum rooms without rushing."
-  - q: "How long should I spend at the St. Mang monastery?"
-    a: "Plan on 1.5–2 hours for the museum: the lute collection, the Fürstensaal, the library and the Dance of Death in St. Anne's Chapel. Allow extra time if you also want to look around the basilica next door."
-  - q: "How do I get there from Füssen train station?"
-    a: "Walk through the old town along Reichenstraße, then head downhill toward the basilica and Lechhalde 3. It takes about 10–15 minutes on foot."
-  - q: "Can I combine it with Neuschwanstein in one day?"
-    a: "Yes. The castles are about four kilometres away in Schwangau. A morning castle visit followed by an afternoon at the monastery works, as long as it isn't a Monday."
-  - q: "What else is nearby?"
-    a: "The Hohes Schloss is just uphill. The Lech riverbank and the Lechfall gorge are a short walk away from the monastery's river side."
+  - q: What are the opening hours of Benediktinerkloster St. Mang?
+    a: From spring to the end of October it opens Tuesday to Sunday, 10am to 5pm. From November to the end of March it opens only Friday to Sunday, 1:30pm to 4pm. In summer, arrive by about 3pm to see the museum rooms without rushing.
+  - q: How long should I spend at the St. Mang monastery?
+    a: 'Plan on 1.5–2 hours for the museum: the lute collection, the Fürstensaal, the library and the Dance of Death in St. Anne''s Chapel. Allow extra time if you also want to look around the basilica next door.'
+  - q: How do I get there from Füssen train station?
+    a: Walk through the old town along Reichenstraße, then head downhill toward the basilica and Lechhalde 3. It takes about 10–15 minutes on foot.
+  - q: Can I combine it with Neuschwanstein in one day?
+    a: Yes. The castles are about four kilometres away in Schwangau. A morning castle visit followed by an afternoon at the monastery works, as long as it isn't a Monday. From November to March it works only from Friday to Sunday.
+  - q: What else is nearby?
+    a: The Hohes Schloss is just uphill. The Lech riverbank and the Lechfall gorge are a short walk away from the monastery's river side.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 A pale baroque wing sits above the Lech, with the twin-domed bulk of the Basilica of St. Mang pressed up against it. Most visitors walk straight past on their way to the Neuschwanstein buses. That is good news for you. Inside the old monastery, Füssen keeps the museum that explains why this small Allgäu town once supplied lutes to half of Europe.
@@ -86,9 +80,9 @@ From the station, walk through the pedestrianised Reichenstraße toward the Hohe
 
 ## Fitting it around the castles
 
-The opening hours are simple: 10am to 5pm, Tuesday through Sunday. **Mondays it is closed**, which catches out people who plan a "museum day" to rest after the castles. Swap your days if you need to.
+From spring to the end of October the museum opens 10am to 5pm, Tuesday through Sunday. From November to the end of March it opens only on Friday, Saturday and Sunday, 1:30pm to 4pm, with extra days around New Year. **Mondays it is closed**, which catches out people who plan a "museum day" to rest after the castles. Swap your days if you need to.
 
-The monastery works well as the other half of a Neuschwanstein day. The castles of Schwangau sit about four kilometres east. A late-morning castle tour followed by an early-afternoon bus back still leaves you time here before 5pm. Arriving after about 4pm is a squeeze, because the rooms are spread out.
+The monastery works well as the other half of a Neuschwanstein day. The castles of Schwangau sit about four kilometres east. In summer, a late-morning castle tour followed by an early-afternoon bus back still leaves you time here before 5pm. Arriving after about 4pm is a squeeze, because the rooms are spread out.
 
 ## Moving through a working church complex
 

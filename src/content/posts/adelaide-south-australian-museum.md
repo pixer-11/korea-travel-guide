@@ -73,7 +73,7 @@ updatedDate: '2027-01-01'
 
 ## Five floors on Adelaide's cultural boulevard
 
-North Terrace is Adelaide's row of institutions. The South Australian Museum stands among them, between the State Library of South Australia and the Art Gallery of South Australia. The University of Adelaide campus starts just behind them.
+North Terrace is Adelaide's row of institutions. The South Australian Museum stands among them, between the State Library of South Australia and the Art Gallery of South Australia. The Adelaide University campus starts just behind them.
 
 Inside are five floors of natural history and one of the most important collections of Aboriginal cultural material in the world. It's one of the most-reviewed attractions in the city and consistently well rated. Expect company, especially families on weekends.
 

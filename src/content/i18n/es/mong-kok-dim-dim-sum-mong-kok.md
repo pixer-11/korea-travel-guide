@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mong-kok-dim-dim-sum-mong-kok
-srcHash: '84cee9345ada'
+srcHash: 'cf3d25e5f75d'
 title: 'Dim Dim Sum: dónde comer en Mong Kok (4,0★)'
 description: 'Dim Dim Sum, en Tung Choi Street, es un restaurante de precio medio abierto todo el día en pleno Mong Kok, con horario de 10:00 a 00:00 todos los días. 4,0★ (3.545 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dim Dim Sum, en Tung Choi Street, es un restaurante de precio medio abierto todo el día en pleno Mong Kok, con horario de 10:00 a 00:00 todos los días. Conviene ir entre semana de 10:00 a 13:00 (o antes del mediodía los fines de semana) para evitar las aglomeraciones, ya que de 15:00 a 22:00 los fines de semana el local se llena. Se pueden encontrar clásicos como har gow, char siu bao y sus característicos bollos de cerdo al horno, que se piden marcando una lista.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir y evitar las aglomeraciones?
     a: Entre semana, de 10:00 a 13:00 es cuando hay menos gente. Los fines de semana, conviene llegar antes del mediodía, ya que el restaurante se llena de 15:00 a 22:00 los sábados y domingos.
   - q: ¿Cómo se llega a Dim Dim Sum en Mong Kok?
-    a: Se encuentra en Tung Choi Street, a poca distancia a pie de la estación de metro de Mong Kok, por la que pasan las líneas Tsuen Wan, Kwun Tong y East Rail. En esa misma calle está también el Mercado de las Señoras (Ladies' Market).
+    a: Se encuentra en Tung Choi Street, a poca distancia a pie de la estación de metro de Mong Kok, por la que pasan las líneas Tsuen Wan y Kwun Tong. En esa misma calle está también el Mercado de las Señoras (Ladies' Market).
   - q: ¿Cuánto se puede esperar gastar?
     a: 'Es un precio medio para dim sum: no es la opción más económica tipo cha chaan teng, pero queda muy por debajo de los precios del dim sum de hotel. Para empezar, resulta razonable pedir entre 4 y 5 platos para compartir entre dos personas.'
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -67,4 +67,4 @@ Dim Dim Sum es lo bastante conocido como para que haya que organizarse en funci�
 - **No hay que pedir de más al principio.** Conviene empezar con cuatro o cinco platos para dos personas; las raciones son pequeñas, pero las vaporeras siguen llegando rápido y es fácil pasarse.
 - **El error habitual de los turistas:** presentarse justo en la hora punta del almuerzo del sábado esperando una comida pausada al estilo de los carritos. Aquí el dim sum es de rotación rápida: se come, se disfruta y se deja sitio a la siguiente mesa.
 
-Después, los puestos del Mercado de las Señoras siguen abiertos hasta bien entrada la noche, y la estación de metro de Mong Kok (líneas Tsuen Wan, Kwun Tong y East Rail) queda a poca distancia a pie, lo que convierte este restaurante en un buen punto de partida para prolongar la tarde o la noche en Mong Kok.
+Después, los puestos del Mercado de las Señoras siguen abiertos hasta bien entrada la noche, y la estación de metro de Mong Kok (líneas Tsuen Wan y Kwun Tong) queda a poca distancia a pie, lo que convierte este restaurante en un buen punto de partida para prolongar la tarde o la noche en Mong Kok.

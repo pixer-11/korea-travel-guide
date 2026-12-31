@@ -30,31 +30,32 @@ tags:
   - "hidden gem"
 quickAnswer: "Martial Glacier sits on the mountainside directly above Ushuaia, Argentina, a short taxi ride up from the town centre to a trailhead where the hike begins. Plan on a half day: the walk up the valley to the glacier viewpoint and back takes most visitors around 2–3 hours, with the Beagle Channel opening up behind you as you climb."
 faq:
-  - q: "How do I get to Martial Glacier from Ushuaia?"
-    a: "Most visitors take a taxi or remise from the town centre up the switchbacking glacier road to the base area, where the trail starts. You can also walk up the road, which adds roughly an hour each way."
-  - q: "How long does the Martial Glacier hike take?"
-    a: "Allow around 2–3 hours round trip from the base area to the viewpoint below the ice, plus time at the top. Leave a half day in total, including transport."
-  - q: "When is the best time to hike Martial Glacier?"
-    a: "December to March gives long daylight and a snow-free trail. From about June to September the lower slopes become a small ski area with a chairlift. Start in the morning to keep time in hand if cloud rolls in."
-  - q: "Can you walk on the glacier?"
-    a: "No. The trail ends at a rocky viewpoint below the ice, and walking onto the glacier risks hidden meltwater channels and snowbridges. The view down to Ushuaia and the Beagle Channel is the payoff."
-  - q: "What should I bring?"
-    a: "A windproof jacket and warm layer even in summer, boots with good grip for loose scree, water and snacks. Arrange your taxi pickup in advance, since phone signal on the upper trail is unreliable."
+  - q: How do I get to Martial Glacier from Ushuaia?
+    a: Most visitors take a taxi or remise from the town centre up the switchbacking glacier road to the base area, where the trail starts. You can also walk up the road, which is about 7 km each way from the centre.
+  - q: How long does the Martial Glacier hike take?
+    a: Allow around 2–3 hours round trip from the base area to the viewpoint below the ice, plus time at the top. Leave a half day in total, including transport.
+  - q: When is the best time to hike Martial Glacier?
+    a: December to March gives long daylight and a snow-free trail. From about June to September the lower slopes become a small ski area with a chairlift. Start in the morning to keep time in hand if cloud rolls in.
+  - q: Can you walk on the glacier?
+    a: No. The trail ends at a rocky viewpoint below the ice, and walking onto the glacier risks hidden meltwater channels and snowbridges. The view down to Ushuaia and the Beagle Channel is the payoff.
+  - q: What should I bring?
+    a: A windproof jacket and warm layer even in summer, boots with good grip for loose scree, water and snacks. Arrange your taxi pickup in advance, since phone signal on the upper trail is unreliable.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A glacier you can see from town
 
 From Ushuaia's waterfront, look uphill. The white tongue of ice in the cirque above the rooftops is Martial Glacier, and it is close enough to walk to before lunch.
 
-It belongs to the Martial range (Montes Martial), named after Louis-Ferdinand Martial, who commanded the French scientific expedition that wintered here in 1882–83. In summer the slopes are bare rock, scree and low southern beech scrub. In winter the lower slopes hold a small ski area with a chairlift. That makes it a smaller, closer alternative to Cerro Castor, the region's main resort, which lies further out along Route 3.
+It belongs to the Martial range (Montes Martial), named after Louis-Ferdinand Martial, who commanded the French scientific expedition that wintered near Cape Horn in 1882–83. In summer the slopes are bare rock, scree and low southern beech scrub. In winter the lower slopes hold a small ski area with a chairlift. That makes it a smaller, closer alternative to Cerro Castor, the region's main resort, which lies further out along Route 3.
 
 This is a well-known excursion, not a secret. Expect other hikers on the trail on any clear summer day.
 
 ## The climb, step by step
 
-The road climbs out of town in switchbacks to the base area at the end of the glacier road. Most visitors take a taxi or remise from the centre. Walking up adds roughly an hour each way on tarmac.
+The road climbs out of town in switchbacks to the base area at the end of the glacier road. Most visitors take a taxi or remise from the centre. Walking means about 7 km of tarmac each way, uphill on the way there.
 
 From the base, the trail follows the valley upward:
 
@@ -81,6 +82,6 @@ People here treat Martial as a casual afternoon hike, yet they respect the mount
 
 Do not walk out onto the ice itself. Snowbridges and meltwater channels are invisible from above, and rescue up here is slow. The viewpoint below the ice is where everyone turns around.
 
-For taxis, agree on a pickup time before the driver leaves the base, because phone signal on the upper trail is unreliable. Fares are posted or quoted by the driver; pay in Argentine pesos. If the chairlift or ski area matters to you, check its current status in town before going up, since operations change from season to season.
+For taxis, agree on a pickup time before the driver leaves the base, because phone signal on the upper trail is unreliable. Fares are posted or quoted by the driver; pay in Argentine pesos. The four-seat chairlift runs all year, for the views and trails in summer and for the snow in winter; ask in town whether it is running that day. Hikers have to pay for a visitor service pass (SAV), which covers first aid on the trails, a heated shelter and the toilets at the base.
 
 Pack out everything you carry in, including fruit peel. Nothing breaks down quickly at this altitude and latitude.

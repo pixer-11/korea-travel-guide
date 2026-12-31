@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: lyon-cafe-joyeux
-srcHash: '80e20331fe9f'
+srcHash: 'b6b96df0e1d4'
 title: カフェ・ジョワイユ:リヨン旅行ガイド
 description: カフェ・ジョワイユ(Café Joyeux)は13 Rue Ferrandièreに位置し、プレスキル(Presqu'île)地区のレピュブリック通り(Rue de la République)ショッピングエリア内、コルドリエ(Cordeliers)メトロ駅(A線)から徒歩2分の場所にあります。
 quickAnswer: カフェ・ジョワイユ(Café Joyeux)は13 Rue Ferrandièreに位置し、プレスキル(Presqu'île)地区のレピュブリック通り(Rue de la République)ショッピングエリア内、コルドリエ(Cordeliers)メトロ駅(A線)から徒歩2分の場所にあります。知的障害や認知障害のあるスタッフが中心となって運営するコーヒー&ペイストリーのお店で、単なる「いい気分になれる」だけの店ではなく、実際に評価も高いのが特徴です。待たずに席を確保したいなら平日午前8:30〜10時の時間帯がおすすめ。週末は11時以降、混み合います。
@@ -32,7 +32,7 @@ faq:
 
 住所は13 Rue Ferrandière、リヨン第2区(2nd arrondissement)、ローヌ川(Rhône)とソーヌ川(Saône)の間に広がるプレスキル(Presqu'île)半島に位置します。最寄りのメトロ駅はA線のコルドリエ(Cordeliers)駅で、徒歩約2分。レピュブリック通り(Rue de la République)方面の出口を上がれば、ほぼ目の前です。ベルクール(Bellecour)からも徒歩8〜10分ほどと近いので、ベルクール広場(Place Bellecour)からスタートしてレピュブリック通り(Rue de la République)やエドゥアール・エリオ大統領通り(Rue du Président Édouard Herriot)周辺のショッピングストリートへと続く朝の散策に自然に組み込めます。
 
-ヴュー・リヨン(Vieux Lyon)やクロワ・ルース(Croix-Rousse)の丘に滞在している場合も、平坦な道を歩いて15〜20分程度、あるいはメトロでひと駅の距離です。
+ヴュー・リヨン(Vieux Lyon)に滞在している場合は、平坦な道を歩いて15〜20分程度です。クロワ・ルース(Croix-Rousse)の丘からは、坂を下って歩くか、メトロですぐです。
 
 ## 何を注文すべきか
 

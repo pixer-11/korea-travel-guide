@@ -79,7 +79,7 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Weekdays between 10am and 1pm are quietest. On weekends, arrive before noon. The restaurant gets busy from 3pm to 10pm on Saturdays and Sundays.
   - q: How do I get to Dim Dim Sum in Mong Kok?
-    a: It's on Tung Choi Street, a short walk from Mong Kok MTR station, which serves the Tsuen Wan, Kwun Tong and East Rail lines. The street is also home to the Ladies' Market.
+    a: It's on Tung Choi Street, a short walk from Mong Kok MTR station, which serves the Tsuen Wan and Kwun Tong lines. The street is also home to the Ladies' Market.
   - q: How much should I expect to spend?
     a: It's mid-range for dim sum, not the cheapest cha chaan teng option, but well below hotel dim sum prices. A shared meal of 4-5 dishes for two people is a reasonable order to start.
   - q: How long should I plan to stay?
@@ -88,7 +88,7 @@ faq:
     a: It works well for solo diners too. Dishes come in small portions, so you can order two or three items without excess, though it's most efficient for sharing among 2-3 people.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Dim Dim Sum, and why here
@@ -140,5 +140,5 @@ Dim Dim Sum is well-known enough that you should plan around the crowds rather t
 - **Don't over-order at first.** Start with four or five dishes for two people; portions are small but steamers keep coming fast, and it's easy to overshoot.
 - **The mistake tourists make:** showing up right at the Saturday lunch peak and expecting trolley-style leisurely dining. This is quick-turnover dim sum, eat, enjoy, make room for the next table.
 
-Afterward, the Ladies' Market stalls outside are open into the evening, and the Mong Kok MTR station (Tsuen Wan, Kwun Tong and East Rail lines) is a short walk away, making this an easy anchor point for a longer Mong Kok afternoon or evening.
+Afterward, the Ladies' Market stalls outside are open into the evening, and the Mong Kok MTR station (Tsuen Wan and Kwun Tong lines) is a short walk away, making this an easy anchor point for a longer Mong Kok afternoon or evening.
 

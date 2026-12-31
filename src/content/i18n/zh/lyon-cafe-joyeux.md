@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lyon-cafe-joyeux
-srcHash: '80e20331fe9f'
+srcHash: 'b6b96df0e1d4'
 title: Café Joyeux：里昂旅行指南
 description: Café Joyeux位于费朗迪耶尔街13号（13 Rue Ferrandière），坐落在半岛区（Presqu'île）共和国街（Rue de la République）购物区内，距离科德利耶地铁站（Cordeliers，A线）步行仅需两分钟。
 quickAnswer: Café Joyeux位于费朗迪耶尔街13号（13 Rue Ferrandière），坐落在半岛区（Presqu'île）共和国街（Rue de la République）购物区内，距离科德利耶地铁站（Cordeliers，A线）步行仅需两分钟。这是一家咖啡甜点店，员工大多是有智力和认知障碍的人士，而且评价确实很高，并不只是靠"公益噱头"撑场面。想不排队就有位子坐，建议工作日上午8:30到10点之间前往；周末上午11点以后会变得热闹拥挤。
@@ -30,7 +30,7 @@ faq:
 
 地址是费朗迪耶尔街13号（13 Rue Ferrandière），就在第二区（2nd arrondissement），位于罗讷河（Rhône）与索恩河（Saône）之间的半岛区（Presqu'île）上。最近的地铁站是A线的科德利耶站（Cordeliers），步行大约两分钟——从朝共和国街（Rue de la République）方向的出口出来，几乎就到了店门口。从贝勒古（Bellecour）步行过来也很轻松，大概8到10分钟，很适合安排在一段从贝勒古广场（Place Bellecour）出发、沿共和国街（Rue de la République）和爱德华·赫里欧总统街（Rue du Président Édouard Herriot）一带购物的行程里。
 
-如果住在老里昂区（Vieux Lyon）或克鲁瓦鲁斯山丘（Croix-Rousse），步行过来大约15到20分钟，路平好走，坐地铁也很快。
+如果住在老里昂区（Vieux Lyon），步行过来大约15到20分钟，路平好走。从克鲁瓦鲁斯山丘（Croix-Rousse）过来，可以一路下坡步行，也可以坐地铁，很快就到。
 
 ## 点什么好
 

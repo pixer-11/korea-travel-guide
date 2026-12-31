@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-wa-shipwrecks-museum
-srcHash: 'b1697b2108a3'
+srcHash: '202da08dc287'
 title: 'Museo de los Naufragios de Australia Occidental (WA Shipwrecks Museum): guía de viaje de Fremantle (4.7★)'
 description: En el West End de Fremantle, en el 47 Cliff St y a pocos pasos de la estación de tren de Fremantle, se encuentra el Museo de los Naufragios de Australia Occidental, que abre todos los días de 9:30am a 5pm. Con una valoración de 4.7★ (2,679 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 47 Cliff St, dentro del West End de Fremantle y a poca distancia a pie de la estación de tren de Fremantle, se alza el Museo de los Naufragios de Australia Occidental (WA Shipwrecks Museum). Abre a diario de 9:30am a 5pm. Para recorrer con calma la galería del Batavia y los hallazgos de los pecios neerlandeses conviene reservar entre 1.5 y 2 horas. Entre semana, la franja más tranquila va de 4pm a 5pm; los fines de semana, en cambio, la mayor afluencia se concentra de 11am a 4pm.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Para ver bien todas las galerías, calcule entre 1.5 y 2 horas. Si solo dispone de tiempo para el casco del Batavia y el pórtico de piedra, bastan 45 minutos.
   - q: ¿Abre todos los días?
-    a: Sí. Abre de lunes a domingo, de 9:30am a 5pm.
+    a: Casi. Abre de lunes a domingo, de 9:30am a 5pm, pero cierra el Viernes Santo, en Navidad, en Boxing Day y en Año Nuevo, y el Día de Anzac abre a la 1pm.
   - q: ¿Qué más se puede ver en los alrededores?
     a: The Round House y Bathers Beach quedan a pocos minutos a pie. El WA Maritime Museum, en Victoria Quay, y Fremantle Prison también pueden incluirse fácilmente en la misma jornada.
 ---
@@ -39,7 +39,7 @@ Las cartelas son muy detalladas, así que leerlo todo lleva más tiempo del que 
 
 ## Cuándo ir para evitar las aglomeraciones
 
-El museo no cierra ningún día y abre de 9:30am a 5pm. Entre semana, el momento más sosegado es de 4pm a 5pm, lo que aún deja una hora completa para la sala del Batavia antes del cierre.
+El museo abre a diario de 9:30am a 5pm, pero cierra el Viernes Santo, en Navidad, en Boxing Day y en Año Nuevo. Entre semana, el momento más sosegado es de 4pm a 5pm, lo que aún deja una hora completa para la sala del Batavia antes del cierre.
 
 Los fines de semana resultan más complicados. Es preferible no llegar el sábado o el domingo entre las 11am y las 4pm, ya que es cuando se llenan las galerías y el espacio alrededor del casco se abarrota. Si solo puede ir en fin de semana, preséntese justo a las 9:30am.
 

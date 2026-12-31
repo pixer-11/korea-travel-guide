@@ -57,19 +57,19 @@ tags:
   - "trendy cafe"
 quickAnswer: "Kaffeehaus Goldene Waage is a mid-range coffee house at Markt 5 in Frankfurt's rebuilt Neue Altstadt (Old Town), inside a half-timbered Renaissance house facing the Cathedral. It opens at 11am every day and closes at 7pm, or 7:30pm on Saturdays. On weekends it is quietest between 11am and 12pm and busiest from 12pm to 7pm, so come at opening if you want a table without waiting."
 faq:
-  - q: "When is the quietest time to visit Kaffeehaus Goldene Waage?"
-    a: "On weekends, between 11am and 12pm, right after opening. From 12pm to 7pm it is consistently busy. No weekday data is available, but a weekday shortly after 11am is a sensible choice."
-  - q: "What are the opening hours?"
-    a: "It is open daily from 11am. It closes at 7pm Sunday to Friday and at 7:30pm on Saturday. It does not serve breakfast before 11am."
-  - q: "How do I get there by public transport?"
-    a: "Take the U4 or U5 to Dom/Römer station and leave by the exit toward the Cathedral and the Markt. The café is at Markt 5, opposite the Kaiserdom, a couple of minutes' walk away."
-  - q: "Is the building historic?"
-    a: "It is a faithful reconstruction. The original half-timbered house was built in 1618–1619 for Dutch merchant Abraham van Hamel and destroyed in 1944. It was rebuilt as part of the DomRömer project, which completed the Neue Altstadt in 2018."
-  - q: "What else is nearby?"
-    a: "The Kaiserdom St. Bartholomäus is across the lane. The Römerberg, the Hühnermarkt with its Stoltze fountain and the Schirn Kunsthalle are a few minutes' walk away. The Eiserner Steg footbridge over the Main is about five minutes south."
+  - q: When is the quietest time to visit Kaffeehaus Goldene Waage?
+    a: On weekends, between 11am and 12pm, right after opening. From 12pm to 7pm it is consistently busy. No weekday data is available, but a weekday shortly after 11am is a sensible choice.
+  - q: What are the opening hours?
+    a: It is open daily from 11am. It closes at 7pm Sunday to Friday and at 7:30pm on Saturday. It does not serve breakfast before 11am.
+  - q: How do I get there by public transport?
+    a: Take the U4 or U5 to Dom/Römer station and leave by the exit toward the Cathedral and the Markt. The café is at Markt 5, opposite the Kaiserdom, a couple of minutes' walk away.
+  - q: Is the building historic?
+    a: It is a faithful reconstruction. The original half-timbered house was built in 1618–1619 for Dutch merchant Abraham van Hamel and destroyed in 1944. It was rebuilt as part of the DomRömer project, which completed the Neue Altstadt in 2018.
+  - q: What else is nearby?
+    a: The Kaiserdom St. Bartholomäus is across the lane. The Römerberg and the Hühnermarkt with its Stoltze fountain are a few minutes' walk away. The Eiserner Steg footbridge over the Main is about five minutes south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A merchant's house, rebuilt beam by beam
@@ -86,7 +86,7 @@ Markt 5 sits right opposite the tower of the Kaiserdom St. Bartholomäus.
 - **On foot from the Römerberg:** walk east along Markt, past the Hühnermarkt square and its Stoltze fountain.
 - **From the river:** the Eiserner Steg footbridge is about five minutes south.
 
-Give it 45 minutes to an hour for coffee and cake. Add another hour if you also walk the Neue Altstadt lanes, the Römerberg and the Schirn Kunsthalle next door.
+Give it 45 minutes to an hour for coffee and cake. Add another hour if you also walk the Neue Altstadt lanes and the Römerberg.
 
 ## Timing your table
 

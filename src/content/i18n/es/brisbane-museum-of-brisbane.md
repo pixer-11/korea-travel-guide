@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brisbane-museum-of-brisbane
-srcHash: '8996f05c1407'
+srcHash: '7d752bd0b10f'
 title: 'Museo de Brisbane: guía de viaje (4.5★)'
 description: El Museo de Brisbane ocupa la planta 3 del Ayuntamiento de Brisbane, en 64 Adelaide St, frente a King George Square, en pleno centro de la ciudad, y abre todos los días de 10am a 5pm. Con una valoración de 4.5★ en 3,540 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Museo de Brisbane (Museum of Brisbane) se encuentra en la planta 3 del Ayuntamiento de Brisbane (Brisbane City Hall), en 64 Adelaide St, frente a King George Square y en el corazón del distrito central de negocios (CBD). Abre todos los días de 10am a 5pm. Los fines de semana, la franja más tranquila va de 10am a 11am, y es también el mejor momento para conseguir plaza en la visita a la torre del reloj.
@@ -24,7 +24,7 @@ Para llegar a este museo hay que entrar en un edificio institucional de piedra a
 
 El propio edificio marca toda la experiencia. Uno acude atraído por las exposiciones sobre la ciudad y acaba recorriendo por dentro uno de sus monumentos más emblemáticos. Reserve unos 90 minutos para las salas y la visita a la torre, y algo más si se suma a un recorrido completo por el ayuntamiento.
 
-El horario no tiene complicaciones: de 10am a 5pm, los siete días de la semana y sin ninguna jornada reducida.
+El horario no tiene complicaciones: de 10am a 5pm, los siete días de la semana. Las excepciones son Año Nuevo, Viernes Santo, Navidad y Boxing Day, cuando el museo cierra, y el Día de Anzac, cuando abre a la 1:30pm.
 
 ## Qué se expone en las salas
 
@@ -70,7 +70,7 @@ Los fines de semana, la hora más tranquila es la inmediatamente posterior a la 
 
 Con el paso de las horas, la plaza se llena de gente del centro y las plazas para la torre se agotan. Si solo puede ir en sábado o domingo, procure estar allí a las 10am, cuando abren, y deje la tarde para las tiendas y cafeterías de los alrededores.
 
-Tenga en cuenta que el último acceso es anterior al cierre de las 5pm. Llegando a las 4:30pm no le dará tiempo a hacer la visita a la torre.
+Tenga en cuenta que la última visita a la torre es a las 4:45pm y que debe llegar 15 minutos antes de su turno.
 
 ## Alrededor de King George Square
 

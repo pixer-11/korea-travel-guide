@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-vancouver-seawall
-srcHash: '9c136d1cd7ae'
+srcHash: '7435132524be'
 title: 'Seawall de Vancouver: guía de viaje (4.8★)'
 description: 'Con su borde de piedra, el Seawall de Vancouver recorre unos 28 km de costa desde Coal Harbour hasta False Creek y Kitsilano, pasando por Stanley Park y English Bay. Valoración de 4.8★ (3,052 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Con su borde de piedra, el Seawall de Vancouver recorre unos 28 km de costa desde Coal Harbour hasta False Creek y Kitsilano, pasando por Stanley Park y English Bay. Su tramo más conocido es la vuelta de aproximadamente 9 km a Stanley Park. El mejor momento para visitarlo es entre las 7am y las 8am de un día laborable. Los fines de semana conviene evitar la franja de 9am–7pm, cuando registra la mayor afluencia.
@@ -69,7 +69,7 @@ De lunes a viernes, el paseo suele estar más tranquilo entre las 7am y las 8am.
 
 Los fines de semana son otra historia. Procure no llegar entre las 9am y las 7pm de un sábado o un domingo: es cuando las bicicletas de alquiler, los cochecitos y los grupos organizados llenan ambos carriles, y los tramos cercanos a Second Beach y English Bay se vuelven los más lentos. Si va a pie el fin de semana, procure estar ya en el paseo antes de las 9am.
 
-El Seawall está abierto las 24 horas. Aun así, algunos tramos boscosos de la vuelta a Stanley Park quedan poco iluminados al caer la noche. Para un paseo nocturno de fin de semana, lo mejor es limitarse a los tramos iluminados de English Bay y Coal Harbour, o salir en las tardes de verano mientras aún hay luz. Los temporales de invierno dañan a veces algunos tramos, que se cierran entonces por reparaciones. La web del Vancouver Park Board informa de los cierres vigentes.
+Salvo que los carteles indiquen otra cosa, Stanley Park abre de 6am a 10pm, así que planifique la vuelta al parque dentro de ese horario. Aun así, algunos tramos boscosos de la vuelta a Stanley Park quedan poco iluminados al caer la noche. Para un paseo nocturno de fin de semana, lo mejor es limitarse a los tramos iluminados de English Bay y Coal Harbour, o salir en las tardes de verano mientras aún hay luz. Los temporales de invierno dañan a veces algunos tramos, que se cierran entonces por reparaciones. La web del Vancouver Park Board informa de los cierres vigentes.
 
 ## Cómo acceder al muro
 
@@ -85,4 +85,4 @@ El aparcamiento en Stanley Park es de pago, en máquinas situadas en los propios
 
 Si se recorre en sentido antihorario, la vuelta a Stanley Park termina en English Bay, un buen lugar para cerrar el paseo. La playa mira al oeste, y cuando el sol se esconde tras los cargueros, los troncos que el mar ha dejado sobre la arena hacen las veces de asientos.
 
-Desde aquí se puede seguir hacia el sur por Sunset Beach y pasar bajo el puente Burrard hasta los pequeños transbordadores que cruzan False Creek rumbo a Granville Island. También se puede subir por Davie Street o Denman Street para cenar. A finales de julio, sobre esta bahía se lanzan los fuegos artificiales del Celebration of Light. Esas noches, el Seawall de esta zona se llena hasta no caber un alfiler, así que conviene planificar la vuelta a casa antes de llegar.
+Desde aquí se puede seguir hacia el sur por Sunset Beach y pasar bajo el puente Burrard hasta los pequeños transbordadores que cruzan False Creek rumbo a Granville Island. También se puede subir por Davie Street o Denman Street para cenar. Desde esta bahía se han lanzado a finales de julio los grandes fuegos artificiales de verano de la ciudad, aunque la edición de 2026 del veterano Celebration of Light se canceló, así que consulte qué hay previsto. Las noches de fuegos artificiales, el Seawall de esta zona se llena hasta no caber un alfiler, así que conviene planificar la vuelta a casa antes de llegar.

@@ -78,7 +78,7 @@ faq:
       ride west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-02'
+updatedDate: '2027-01-01'
 ---
 
 Narrow canals called fleets cut between rows of warehouses seven or eight storeys tall. The red brick drops straight into the water, and green copper turrets stand along the roofline. Iron footbridges join one block to the next, and on the canal side the old loading doors are stacked one above the other up each facade. Under the gables you can still see the winch beams that hauled sacks of coffee up from the barges.
@@ -87,7 +87,7 @@ This is Speicherstadt. It runs for over a kilometre along the Elbe's edge, and i
 
 ## Reading the Warehouses
 
-Start by looking down. The whole district stands on oak and timber piles driven into the riverbed, so these heavy brick blocks rest on wood sunk deep in Elbe mud. Construction began in 1883, when Hamburg joined the German customs union and needed a free port where goods could be stored duty-free. Building carried on in phases into the twentieth century.
+Start by looking down. The whole district stands on oak and timber piles driven into the riverbed, so these heavy brick blocks rest on wood sunk deep in Elbe mud. Construction began in 1883, ahead of Hamburg joining the German customs union in 1888, to give the city a free port where goods could be stored duty-free. Building carried on in phases into the twentieth century.
 
 The price of that ambition was paid by the people who lived here. Their old residential quarter on the Kehrwieder and Wandrahm islands was cleared, and many thousands of residents were moved out. What replaced it was warehousing in the neo-Gothic style: pointed gables, glazed-brick bands and small towers.
 

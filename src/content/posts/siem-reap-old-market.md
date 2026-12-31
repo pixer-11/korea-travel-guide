@@ -86,7 +86,7 @@ faq:
       food sections without rushing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2027-01-01'
 ---
 
 The corrugated roof of Psar Chas has covered this stretch of Pokambor Avenue for over a century, and it still runs on the same rhythm it always has. Locals come at dawn for fish and vegetables. Tourists drift in later for silk scarves and pepper.
@@ -114,7 +114,7 @@ Bargaining is expected on souvenirs and textiles, less so on prepared food.
 
 ## When to go
 
-The market opens at 7am and stays open until 9pm every day, so you have a wide window to work with. Crowd data shows it's calmest between 7am and 9am on both weekdays and weekends. That's your best shot at photographing the produce stalls without a wall of shoulders in frame.
+The market opens at 7am and stays open until 9pm every day, so you have a wide window to work with. It's calmest between 7am and 9am on both weekdays and weekends. That's your best shot at photographing the produce stalls without a wall of shoulders in frame.
 
 Avoid arriving between 6pm and 9pm on weekends if you want to actually move through the aisles. That's when day-trippers and dinner crowds from nearby Pub Street pour in, and the narrow lanes bottleneck fast.
 
