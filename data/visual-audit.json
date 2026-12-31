@@ -4457,11 +4457,17 @@
   "reason": "patrol replace: Fried seafood, Spanish tapas style, casual dining setting",
   "at": "2026-09-17T22:21:21.163Z"
  },
- "barcelona-barcelona-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Deal_Half_Marathon_2018_FUNK4719_%2825357024847%29.jpg/1280px-Deal_Half_Marathon_2018_FUNK4719_%2825357024847%29.jpg": {
+ "barcelona-barcelona-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Arc_de_Triomf%2C_Barcelona_2716.jpg/3840px-Arc_de_Triomf%2C_Barcelona_2716.jpg": {
   "slug": "barcelona-barcelona-half-marathon",
   "verdict": "MATCH",
-  "reason": "event publish gate: Half marathon runners racing, representative of event type",
-  "at": "2026-11-05T01:13:31.648Z"
+  "reason": "hand-reviewed: the Arc de Triomf in Barcelona with people on the promenade",
+  "at": "2026-12-31T01:28:46.833Z"
+ },
+ "barcelona-barcelona-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Deal_Half_Marathon_2018_FUNK4719_%2825357024847%29.jpg/1280px-Deal_Half_Marathon_2018_FUNK4719_%2825357024847%29.jpg": {
+  "slug": "barcelona-barcelona-half-marathon",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the half marathon of Deal, England",
+  "at": "2026-12-31T01:28:46.723Z"
  },
  "barcelona-barra-oso\u0001https://fastly.4sqi.net/img/general/original/17825828_rFFeMfwLAeC4W_xtYmNUEoMjjV2NdfxEe51CGUHUtQs.jpg": {
   "slug": "barcelona-barra-oso",
@@ -5281,6 +5287,18 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Figure skating pair performing, valid event hero photo",
   "at": "2026-11-15T20:48:28.247Z"
+ },
+ "beijing-isu-speed-skating-world-championships\u0001https://upload.wikimedia.org/wikipedia/commons/1/1e/Beijing_national_stadium.jpg": {
+  "slug": "beijing-isu-speed-skating-world-championships",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the Bird's Nest",
+  "at": "2026-12-31T01:29:09.338Z"
+ },
+ "beijing-isu-speed-skating-world-championships\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/National_Speed_Skating_Oval_%28Beijing%2C_CHN%29.jpg/3840px-National_Speed_Skating_Oval_%28Beijing%2C_CHN%29.jpg": {
+  "slug": "beijing-isu-speed-skating-world-championships",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the Beijing National Speed Skating Oval from the air",
+  "at": "2026-12-31T01:29:09.453Z"
  },
  "beijing-jiang-dunhao-you-re-here-concert-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/e/e4/Jiang_in_2023.jpg": {
   "slug": "beijing-jiang-dunhao-you-re-here-concert-beijing",
@@ -9846,11 +9864,17 @@
   "reason": "hand-reviewed: different place: Commons file is another site of the same kind (place-kind-only name; checked by Commons category + distance 2026-10-12)",
   "at": "2026-10-12T14:52:29.301Z"
  },
- "chiba-countdown-japan-26-27\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg/3840px-20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg": {
+ "chiba-countdown-japan-26-27\u0001https://upload.wikimedia.org/wikipedia/commons/d/dc/Makuhari_Messe%2C_North_hall_2_%28cropped%29.jpg": {
   "slug": "chiba-countdown-japan-26-27",
   "verdict": "MATCH",
-  "reason": "event publish gate: Performer with M Countdown mic, event-related photo",
-  "at": "2026-11-15T20:46:10.969Z"
+  "reason": "hand-reviewed: the North Hall of Makuhari Messe seen from the walkway",
+  "at": "2026-12-31T01:29:03.800Z"
+ },
+ "chiba-countdown-japan-26-27\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg/3840px-20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg": {
+  "slug": "chiba-countdown-japan-26-27",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was KCON 2015 in Saitama",
+  "at": "2026-12-31T01:29:03.705Z"
  },
  "chiba-hiyodori-zaka\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_03.jpg/3840px-Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_03.jpg": {
   "slug": "chiba-hiyodori-zaka",
@@ -21430,9 +21454,15 @@
  },
  "kas-kas-ultra-marathon-kas-ultra-maratonu\u0001https://upload.wikimedia.org/wikipedia/commons/9/9a/Grand_2_Grand_Ultra_Marathon_2012_%2838052843696%29.jpg": {
   "slug": "kas-kas-ultra-marathon-kas-ultra-maratonu",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was a race in Utah",
+  "at": "2026-12-31T01:28:52.307Z"
+ },
+ "kas-kas-ultra-marathon-kas-ultra-maratonu\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ka%C5%9F_Republic_Square_-_2014.10_-_panoramio.jpg/3840px-Ka%C5%9F_Republic_Square_-_2014.10_-_panoramio.jpg": {
+  "slug": "kas-kas-ultra-marathon-kas-ultra-maratonu",
   "verdict": "MATCH",
-  "reason": "event publish gate: Trail runner athlete, matches ultra marathon event type",
-  "at": "2026-12-13T20:58:47.822Z"
+  "reason": "hand-reviewed: the harbour square (Cumhuriyet Meydanı) in Kaş",
+  "at": "2026-12-31T01:28:52.445Z"
  },
  "kas-lycian-civilization-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Museum_of_Lycian_Civilizations_29012022_006.jpg/3840px-Museum_of_Lycian_Civilizations_29012022_006.jpg": {
   "slug": "kas-lycian-civilization-museum",
@@ -23004,11 +23034,17 @@
   "reason": "patrol replace: NCT 127 performance on stage with concert lighting",
   "at": "2026-11-29T21:19:07.870Z"
  },
- "kuala-lumpur-new-year-festival-2027-semangat-malaysia\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chinese_New_Year_Festival%2C_Nakhon_Phanom_Province.jpg/3840px-Chinese_New_Year_Festival%2C_Nakhon_Phanom_Province.jpg": {
+ "kuala-lumpur-new-year-festival-2027-semangat-malaysia\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Kuala_Lumpur%2C_Malaysia%2C_Merdeka_Square_at_night.jpg/3840px-Kuala_Lumpur%2C_Malaysia%2C_Merdeka_Square_at_night.jpg": {
   "slug": "kuala-lumpur-new-year-festival-2027-semangat-malaysia",
   "verdict": "MATCH",
-  "reason": "event publish gate: Fireworks celebration event at night, matches festival theme",
-  "at": "2026-12-30T20:55:56.915Z"
+  "reason": "hand-reviewed: Merdeka Square at night with the lit Sultan Abdul Samad Building and KL Tower",
+  "at": "2026-12-31T01:28:35.255Z"
+ },
+ "kuala-lumpur-new-year-festival-2027-semangat-malaysia\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chinese_New_Year_Festival%2C_Nakhon_Phanom_Province.jpg/3840px-Chinese_New_Year_Festival%2C_Nakhon_Phanom_Province.jpg": {
+  "slug": "kuala-lumpur-new-year-festival-2027-semangat-malaysia",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was a Chinese New Year fair in Nakhon Phanom, Thailand",
+  "at": "2026-12-31T01:28:35.138Z"
  },
  "kuala-lumpur-niji-sushi-izakaya\u0001https://fastly.4sqi.net/img/general/original/2416267_LTEDUS1qtY_QRRb8GUKcOBbeeeew4h6LilLcNYMp4Os.jpg": {
   "slug": "kuala-lumpur-niji-sushi-izakaya",
@@ -29540,6 +29576,18 @@
   "reason": "publish gate: Aerial view of Tour Gabriel tower at Mont Saint-Michel",
   "at": "2026-09-12T07:51:00.951Z"
  },
+ "monterrey-carrera-fenix-monterrey-5k-10k\u0001https://upload.wikimedia.org/wikipedia/commons/4/46/CatedralMTY.JPG": {
+  "slug": "monterrey-carrera-fenix-monterrey-5k-10k",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the Metropolitan Cathedral on Plaza Zaragoza in Monterrey",
+  "at": "2026-12-31T01:31:25.684Z"
+ },
+ "monterrey-carrera-fenix-monterrey-5k-10k\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Zona_Universitaria%2C_Tec_de_Monterrey_Campus_Saltillo%2C_Desde_el_Mirador_del_Cristo_de_las_Galeras%2C_Saltillo_Coahuila_-_panoramio.jpg/3840px-Zona_Universitaria%2C_Tec_de_Monterrey_Campus_Saltillo%2C_Desde_el_Mirador_del_Cristo_de_las_Galeras%2C_Saltillo_Coahuila_-_panoramio.jpg": {
+  "slug": "monterrey-carrera-fenix-monterrey-5k-10k",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero showed Saltillo in Coahuila",
+  "at": "2026-12-31T01:31:25.597Z"
+ },
  "monterrey-faro-de-comercio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Cerro_de_La_Silla_y_Faro_del_Comercio_desde_el_aire.jpg/3840px-Cerro_de_La_Silla_y_Faro_del_Comercio_desde_el_aire.jpg": {
   "slug": "monterrey-faro-de-comercio",
   "verdict": "MATCH",
@@ -30325,6 +30373,18 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer singing on stage with microphone at event",
   "at": "2026-10-12T00:08:27.600Z"
+ },
+ "murcia-totalenergies-maraton-de-murcia-costa-calida\u0001https://upload.wikimedia.org/wikipedia/commons/0/0d/Murcia_Puente_de_los_Peligros_02.jpg": {
+  "slug": "murcia-totalenergies-maraton-de-murcia-costa-calida",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the Puente Viejo over the Segura in Murcia with the cathedral tower",
+  "at": "2026-12-31T01:28:58.148Z"
+ },
+ "murcia-totalenergies-maraton-de-murcia-costa-calida\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Cartagena_City_Hall%2C_Murcia_%28Spain%29.jpg/1280px-Cartagena_City_Hall%2C_Murcia_%28Spain%29.jpg": {
+  "slug": "murcia-totalenergies-maraton-de-murcia-costa-calida",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the city hall of Cartagena",
+  "at": "2026-12-31T01:28:58.021Z"
  },
  "nagasaki-nagasaki-lantern-festival\u0001https://upload.wikimedia.org/wikipedia/commons/a/a6/Lanterns_in_Nagasaki.jpg": {
   "slug": "nagasaki-nagasaki-lantern-festival",
@@ -35372,9 +35432,15 @@
  },
  "phnom-penh-lunar-new-year-chinese-new-year-phnom-penh\u0001https://upload.wikimedia.org/wikipedia/commons/8/8b/NYC_Lunar_New_Year_parade_%2852182%29.jpg": {
   "slug": "phnom-penh-lunar-new-year-chinese-new-year-phnom-penh",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the old hero was the parade in New York",
+  "at": "2026-12-31T01:28:41.065Z"
+ },
+ "phnom-penh-lunar-new-year-chinese-new-year-phnom-penh\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/20171125_Central_Market%2C_Phnom_Penh_4368_DxO.jpg/3840px-20171125_Central_Market%2C_Phnom_Penh_4368_DxO.jpg": {
+  "slug": "phnom-penh-lunar-new-year-chinese-new-year-phnom-penh",
   "verdict": "MATCH",
-  "reason": "event publish gate: Performer in festive attire represents Lunar New Year celebration event",
-  "at": "2026-12-16T21:00:36.319Z"
+  "reason": "hand-reviewed: Central Market in Phnom Penh with remorks and cyclos parked in front",
+  "at": "2026-12-31T01:28:41.170Z"
  },
  "phnom-penh-mara-steak-wok-wine\u0001https://fastly.4sqi.net/img/general/original/55184948_ltXeIfCYZNu-aw3A3H9hFORW9GVIUWZIAb27dBUpLJI.jpg": {
   "slug": "phnom-penh-mara-steak-wok-wine",

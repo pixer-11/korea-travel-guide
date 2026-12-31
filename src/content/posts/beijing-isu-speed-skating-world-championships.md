@@ -15,13 +15,13 @@ eventOrganizer:
   url: https://isu.org
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/1/1e/Beijing_national_stadium.jpg'
-  credit: 'Photo: Peter23 / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/National_Speed_Skating_Oval_%28Beijing%2C_CHN%29.jpg/3840px-National_Speed_Skating_Oval_%28Beijing%2C_CHN%29.jpg
+  credit: 'Photo: Arne Müseler / Wikimedia Commons (CC BY-SA 3.0 de)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Beijing_national_stadium.jpg'
+  source: https://commons.wikimedia.org/wiki/File:National_Speed_Skating_Oval_(Beijing,_CHN).jpg
   focus:
     x: 50
-    y: 45
+    'y': 50
 gallery: []
 tags:
   - beijing

@@ -18,13 +18,13 @@ eventOffers:
   currency: MYR
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Chinese_New_Year_Festival%2C_Nakhon_Phanom_Province.jpg/3840px-Chinese_New_Year_Festival%2C_Nakhon_Phanom_Province.jpg
-  credit: 'Photo: 643010120500Dh / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Kuala_Lumpur%2C_Malaysia%2C_Merdeka_Square_at_night.jpg/3840px-Kuala_Lumpur%2C_Malaysia%2C_Merdeka_Square_at_night.jpg
+  credit: 'Photo: Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Chinese_New_Year_Festival,_Nakhon_Phanom_Province.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kuala_Lumpur,_Malaysia,_Merdeka_Square_at_night.jpg
   focus:
-    x: 50
-    'y': 30
+    x: 60
+    'y': 58
 gallery: []
 tags:
   - kuala lumpur

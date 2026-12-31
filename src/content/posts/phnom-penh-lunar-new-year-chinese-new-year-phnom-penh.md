@@ -14,15 +14,13 @@ eventOffers:
   currency: KHR
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/8/8b/NYC_Lunar_New_Year_parade_%2852182%29.jpg
-  credit: 'Photo: Rhododendrites / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/20171125_Central_Market%2C_Phnom_Penh_4368_DxO.jpg/3840px-20171125_Central_Market%2C_Phnom_Penh_4368_DxO.jpg
+  credit: 'Photo: Jakub Hałun / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:NYC_Lunar_New_Year_parade_(52182).jpg
+  source: https://commons.wikimedia.org/wiki/File:20171125_Central_Market,_Phnom_Penh_4368_DxO.jpg
   focus:
-    x: 39
-    'y': 15
-    top: 10
-    bottom: 20
+    x: 58
+    'y': 48
 gallery: []
 tags:
   - phnom penh

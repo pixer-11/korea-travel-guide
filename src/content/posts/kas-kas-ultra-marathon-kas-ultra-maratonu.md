@@ -15,15 +15,13 @@ eventOrganizer:
   url: https://www.passtiming.org
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/9/9a/Grand_2_Grand_Ultra_Marathon_2012_%2838052843696%29.jpg
-  credit: 'Photo: Kaibab National Forest / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ka%C5%9F_Republic_Square_-_2014.10_-_panoramio.jpg/3840px-Ka%C5%9F_Republic_Square_-_2014.10_-_panoramio.jpg
+  credit: 'Photo: rheins / Wikimedia Commons (CC BY 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Grand_2_Grand_Ultra_Marathon_2012_(38052843696).jpg
+  source: https://commons.wikimedia.org/wiki/File:Ka%C5%9F_Republic_Square_-_2014.10_-_panoramio.jpg
   focus:
-    x: 60
-    'y': 15
-    top: 10
-    bottom: 20
+    x: 50
+    'y': 62
 gallery: []
 tags:
   - kaş

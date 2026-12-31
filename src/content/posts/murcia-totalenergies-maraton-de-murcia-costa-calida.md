@@ -12,13 +12,13 @@ eventRecurring: true
 eventVenue: Paseo del Teniente Flomesta / Avenida Teniente Flomesta, Murcia
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Cartagena_City_Hall%2C_Murcia_%28Spain%29.jpg/1280px-Cartagena_City_Hall%2C_Murcia_%28Spain%29.jpg'
-  credit: 'Photo: Enrique Freire (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Murcia_Puente_de_los_Peligros_02.jpg
+  credit: 'Photo: H.Helmlechner / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'File:Cartagena City Hall, Murcia (Spain).jpg'
+  source: https://commons.wikimedia.org/wiki/File:Murcia_Puente_de_los_Peligros_02.jpg
   focus:
-    x: 50
-    y: 45
+    x: 52
+    'y': 42
 gallery: []
 tags:
   - murcia

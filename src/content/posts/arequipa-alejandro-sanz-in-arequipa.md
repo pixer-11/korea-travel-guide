@@ -1,6 +1,6 @@
 ---
 title: 'Alejandro Sanz in Arequipa: Dates, Tickets & Venue (Arequipa)'
-description: Alejandro Sanz in Arequipa is an extra concert date on February 17, 2027, at Jardín de la Cerveza in Arequipa, Peru.
+description: Alejandro Sanz in Arequipa is a one-night concert dated February 17, 2027, at Jardín de la Cerveza in Arequipa, Peru.
 country: Peru
 region: Arequipa
 category: event
@@ -30,10 +30,10 @@ gallery: []
 tags:
   - arequipa
   - event
-quickAnswer: Alejandro Sanz in Arequipa is an extra concert date on February 17, 2027, at Jardín de la Cerveza in Arequipa, Peru. Tickets and seating sectors are sold on teleticket.com.pe. Children aged 5 and over can attend only with an adult who holds a ticket for the same sector.
+quickAnswer: Alejandro Sanz in Arequipa is a one-night concert dated February 17, 2027, at Jardín de la Cerveza in Arequipa, Peru. Tickets and seating sectors are sold on teleticket.com.pe. Children aged 5 and over can attend only with an adult who holds a ticket for the same sector.
 faq:
   - q: When and where is the Alejandro Sanz concert in Arequipa?
-    a: The date is February 17, 2027, and the venue is Jardín de la Cerveza in Arequipa. It is an additional concert date in the city.
+    a: The date is February 17, 2027, and the venue is Jardín de la Cerveza in Arequipa. The concert belongs to his ¿Y Ahora Qué +? world tour.
   - q: Where are tickets sold?
     a: Tickets are sold on teleticket.com.pe. The Alejandro Sanz event page there lists the sectors, the seating layout and the price for each zone.
   - q: Can children attend?
@@ -44,11 +44,12 @@ faq:
     a: Most visitors stay in the historic centre near the Plaza de Armas. For night journeys, people in Arequipa generally use app-based or radio taxis rather than cars flagged on the street.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Madrid voice in the White City
 
-Arequipa gets a second night of Alejandro Sanz. This is an additional concert date in the city, and the venue is Jardín de la Cerveza. Sanz is the Madrid-born singer-songwriter whose career began in the early 1990s. His songs have sat on Spanish-language radio across Latin America for three decades.
+Arequipa is a stop on Alejandro Sanz's world tour, ¿Y Ahora Qué +?, and the venue is Jardín de la Cerveza. Sanz is the Madrid-born singer-songwriter whose career began in the early 1990s. His songs have sat on Spanish-language radio across Latin America for three decades.
 
 Expect the hits to carry the night. A Peruvian crowd usually knows every word of "Corazón partío", "Amiga mía" and "Y si fuera ella", and sings louder than the PA. The setlist is the artist's own business, so nobody outside his team knows what he plays. Still, a Sanz show without that back catalogue would be a strange one.
 

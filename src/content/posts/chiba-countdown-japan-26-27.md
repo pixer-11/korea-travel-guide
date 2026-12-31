@@ -14,15 +14,13 @@ eventOrganizer:
   url: https://countdownjapan.jp/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg/3840px-20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg
-  credit: 'Photo: ☜LOVE PEACE☞ / Wikimedia Commons (CC BY 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Makuhari_Messe%2C_North_hall_2_%28cropped%29.jpg
+  credit: 'Photo: 掬茶 / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg
+  source: https://commons.wikimedia.org/wiki/File:Makuhari_Messe,_North_hall_2_(cropped).jpg
   focus:
-    x: 51
-    'y': 24
-    top: 7
-    bottom: 40
+    x: 50
+    'y': 48
 gallery: []
 tags:
   - chiba

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: arequipa-alejandro-sanz-in-arequipa
-srcHash: '9402c1573f09'
+srcHash: 'b4451361af92'
 title: 'Alejandro Sanz en Arequipa: fechas, entradas y recinto (Arequipa)'
-description: 'Alejandro Sanz suma una fecha adicional en Arequipa: el 17 de febrero de 2027, en el Jardín de la Cerveza de Arequipa, Perú.'
-quickAnswer: 'Alejandro Sanz suma una fecha adicional en Arequipa: el 17 de febrero de 2027, en el Jardín de la Cerveza de Arequipa, Perú. Las entradas y los sectores se venden en teleticket.com.pe. Los menores a partir de 5 años solo pueden asistir si van con un adulto que tenga entrada para el mismo sector.'
+description: El concierto de Alejandro Sanz en Arequipa, Perú, tiene fecha del 17 de febrero de 2027 en el Jardín de la Cerveza.
+quickAnswer: El concierto de Alejandro Sanz en Arequipa, Perú, tiene fecha del 17 de febrero de 2027 en el Jardín de la Cerveza. Las entradas y los sectores se venden en teleticket.com.pe. Los menores a partir de 5 años solo pueden asistir si van con un adulto que tenga entrada para el mismo sector.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Alejandro Sanz en Arequipa?
-    a: El concierto es el 17 de febrero de 2027 en el Jardín de la Cerveza de Arequipa. Se trata de una fecha adicional en la ciudad.
+    a: El concierto es el 17 de febrero de 2027 en el Jardín de la Cerveza de Arequipa. Forma parte de su gira mundial «¿Y Ahora Qué +?».
   - q: ¿Dónde se venden las entradas?
     a: Las entradas se venden en teleticket.com.pe. En esa web, la página del evento de Alejandro Sanz muestra los sectores, la distribución de los asientos y el precio de cada zona.
   - q: ¿Pueden asistir niños?
@@ -20,7 +20,7 @@ faq:
 
 ## Una voz madrileña en la Ciudad Blanca
 
-Alejandro Sanz suma una segunda noche en Arequipa. Esta fecha adicional tiene como escenario el Jardín de la Cerveza. El cantautor, nacido en Madrid, empezó su carrera a principios de los años noventa, y desde hace tres décadas sus canciones suenan en las radios de habla hispana de toda Latinoamérica.
+Arequipa es una de las paradas de la gira mundial «¿Y Ahora Qué +?» de Alejandro Sanz. El escenario es el Jardín de la Cerveza. El cantautor, nacido en Madrid, empezó su carrera a principios de los años noventa, y desde hace tres décadas sus canciones suenan en las radios de habla hispana de toda Latinoamérica.
 
 Lo previsible es que los éxitos marquen la noche. El público peruano suele saberse de memoria «Corazón partío», «Amiga mía» y «Y si fuera ella», y las corea con más fuerza que los altavoces. El repertorio solo lo decide el artista, de modo que nadie ajeno a su equipo sabe qué va a tocar. Aun así, costaría imaginar un concierto de Sanz sin esas canciones de siempre.
 

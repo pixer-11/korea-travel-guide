@@ -11,15 +11,13 @@ eventRecurring: true
 eventVenue: Barcelona city streets
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Deal_Half_Marathon_2018_FUNK4719_%2825357024847%29.jpg/1280px-Deal_Half_Marathon_2018_FUNK4719_%2825357024847%29.jpg
-  credit: 'Photo: Funk Dooby from Kent, UK / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Arc_de_Triomf%2C_Barcelona_2716.jpg/3840px-Arc_de_Triomf%2C_Barcelona_2716.jpg
+  credit: 'Photo: C messier / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Deal_Half_Marathon_2018_FUNK4719_(25357024847).jpg
+  source: https://commons.wikimedia.org/wiki/File:Arc_de_Triomf,_Barcelona_2716.jpg
   focus:
-    x: 31
-    'y': 16
-    top: 10
-    bottom: 22
+    x: 50
+    'y': 48
 gallery: []
 tags:
   - barcelona
