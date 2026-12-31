@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jakarta-gajah-mada-food-street
-srcHash: 'd96333c12f30'
+srcHash: 'f25f6727ce18'
 title: 'Gajah Mada Food Street: dónde comer en Yakarta'
 description: Gajah Mada Food Street es un food court al aire libre y de categoría alta, ubicado en Jl. Gajah Mada N.º 83, en el barrio de Krukut, junto al antiguo Chinatown de Yakarta (Yakarta Occidental), donde conviven puestos de comida indonesia, chino-indonesia y occidental, cerveza fría y un amplio techo de asientos comunales.
 quickAnswer: Gajah Mada Food Street es un food court al aire libre y de categoría alta, ubicado en Jl. Gajah Mada N.º 83, en el barrio de Krukut, junto al antiguo Chinatown de Yakarta (Yakarta Occidental), donde conviven puestos de comida indonesia, chino-indonesia y occidental, cerveza fría y un amplio techo de asientos comunales. Conviene ir entre semana (martes a jueves), alrededor de las 18:30 a 20:00, para disfrutar de buen ambiente sin largas esperas, y hay que contar con precios de rango medio (calificación de 4.5 sobre casi 2,900 reseñas). Hay que reservar entre 1 y 1.5 horas, y se puede combinar con un paseo por Glodok o Pancoran para el postre.
 faq:
   - q: ¿Cómo llego a Gajah Mada Food Street sin auto?
-    a: Se puede pedir un viaje de Gojek o Grab directo hasta Jl. Gajah Mada N.º 83, o tomar el tren KRL Commuterline hasta la Estación Jakarta Kota y continuar en taxi o aplicación de transporte (entre 10 y 15 minutos, según el tráfico).
+    a: Se puede pedir un viaje de Gojek o Grab directo hasta Jl. Gajah Mada N.º 83, o tomar el tren KRL Commuterline hasta la estación Sawah Besar o Mangga Besar, cada una a poco más de 1 km al este, y continuar en taxi o aplicación de transporte.
   - q: ¿Cuánto cuesta comer aquí?
     a: 'El lugar figura como de rango medio, por lo que hay que esperar precios moderados de food court: más que un warung callejero, pero menos que un restaurante con servicio completo. Conviene confirmar los precios en cada puesto, ya que cada vendedor fija su propio menú.'
   - q: ¿Cuál es el mejor momento para visitar?
@@ -28,7 +28,7 @@ Con una calificación de 4.5 sobre casi 2,900 reseñas, el lugar está firmement
 
 ## Cómo llegar
 
-El local está justo sobre Jl. Gajah Mada, una de las principales vías arteriales de Yakarta Occidental, por lo que resulta fácil llegar en auto, taxi o aplicación de transporte (Gojek/Grab), que es como llega la mayoría de los visitantes dados los patrones de tráfico de Yakarta y la falta de una parada de tren justo en la puerta. La opción de tren pesado más cercana es la Estación Jakarta Kota, un nodo tanto para los trenes KRL Commuterline como para la histórica zona del casco antiguo, a aproximadamente 10-15 minutos en auto según el tráfico.
+El local está justo sobre Jl. Gajah Mada, una de las principales vías arteriales de Yakarta Occidental, por lo que resulta fácil llegar en auto, taxi o aplicación de transporte (Gojek/Grab), que es como llega la mayoría de los visitantes dados los patrones de tráfico de Yakarta y la falta de una parada de tren justo en la puerta. Las estaciones de KRL Commuterline más cercanas son Sawah Besar y Mangga Besar, cada una a poco más de 1 km al este; la Estación Jakarta Kota, el nodo de la histórica zona del casco antiguo, está a unos 2 km al norte.
 
 Si se viene desde la red de autobuses TransJakarta, los corredores que circulan por Gajah Mada/Hayam Wuruk dejan a los pasajeros a poca distancia caminando. Dado el sentido único del tráfico en la vía y el estacionamiento limitado en la calle, lo menos estresante suele ser que la aplicación de transporte deje directamente en la entrada.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chinatown-chinatown-street-market
-srcHash: '0bae52f666f0'
+srcHash: 'df44c6737ec3'
 title: 'Mercado Callejero de Chinatown: Guía de Viaje (4,4★)'
 description: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:00 a 22:00. 4,4★ (2.697 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:00 a 22:00. Las mañanas de días laborables, entre las 9:00 y el mediodía, son el momento más tranquilo; los fines de semana se llena desde el mediodía hasta el cierre. Conviene llegar con hambre: este tramo es de puestos de comida callejera y souvenirs, no un centro comercial con mesas para sentarse.'
+quickAnswer: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:00 a 22:00. Las mañanas de días laborables, entre las 9:00 y el mediodía, son el momento más tranquilo; los fines de semana se llena desde el mediodía hasta el cierre. Conviene llegar con hambre: este tramo combina casas de comidas y restaurantes con tiendas de souvenirs.'
 faq:
   - q: ¿Dónde está exactamente el Mercado Callejero de Chinatown?
     a: Se ubica en Smith Street, en el número 29 Smith St, Singapur 058943, dentro del barrio chino de Singapur, a poca distancia a pie de la estación de metro Chinatown MRT (salida A, línea North East).
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuándo conviene evitar la visita?
     a: Si no te gustan las multitudes, evita las tardes y noches de fin de semana. Las horas de mayor afluencia van del mediodía al cierre (22:00) los sábados y domingos.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
-    a: Con una hora o dos basta para recorrer ambos lados de Smith Street, probar algunos puestos de comida y curiosear entre los souvenirs sin prisas.
+    a: Con una hora o dos basta para recorrer ambos lados de Smith Street, probar algunos platos locales y curiosear entre los souvenirs sin prisas.
   - q: ¿Qué otros lugares cercanos vale la pena combinar con la visita?
     a: El centro de comida Maxwell Food Centre está una cuadra al sur, ideal para más comida de puestos hawker, y tanto el Templo de la Reliquia del Diente de Buda como el Templo Sri Mariamman quedan a poca distancia a pie.
 ---
 
 ## Qué encontrarás al llegar
 
-Smith Street es la columna vertebral del mercado: dos hileras de casas-tienda pintadas de colores, con farolillos rojos colgados bajo toldos que protegen todo el callejón del sol y la lluvia. Los puestos se suceden unos junto a otros, vendiendo fideos fritos, popiah, sopa de bolitas de pescado, y mesas plegables llenas de imanes, abanicos y bolsitas de seda. Con 4,4 estrellas y más de 2.600 reseñas, es uno de los mercados mejor valorados del barrio, y su fama es tal que ya no puede considerarse un secreto.
+Smith Street es la columna vertebral del mercado: dos hileras de casas-tienda pintadas de colores, con farolillos rojos colgados bajo toldos que protegen todo el callejón del sol y la lluvia. Los puestos de souvenirs se suceden unos junto a otros, con mesas plegables llenas de imanes, abanicos y bolsitas de seda, mientras las casas de comidas y los restaurantes sirven arroz con pollo, popiah y chendol. Con 4,4 estrellas y más de 2.600 reseñas, es uno de los mercados mejor valorados del barrio, y su fama es tal que ya no puede considerarse un secreto.
 
 Se llega caminando poco desde la estación de metro Chinatown MRT (salida A, línea North East) o desde el centro de comida Maxwell Food Centre, una cuadra al sur.
 
@@ -34,16 +34,16 @@ Si buscas fotos de los farolillos y las fachadas vacías, ve antes de las 11:00.
 
 ## Comer sin desperdiciar la visita
 
-La comida callejera aquí se pide para llevar, no para sentarse a la mesa. Se pide en la ventanilla del puesto, se paga ahí mismo, y se come de pie o en los estrechos bancos de bordillo que algunos vendedores colocan.
+Los puestos de hawker al aire libre de la antigua Chinatown Food Street, en Smith Street, cerraron en 2021, así que conviene contar con pedir en una casa de comidas o un restaurante.
 
 Vale la pena buscar:
 
-- El pastel de rábano frito (chai tow kway) en los puestos más antiguos, cerca del extremo con Pagoda Street
-- El popiah, preparado al momento y no enrollado de antemano
-- Los puestos de sopa de bolitas de pescado o de bak kut teh, ideales para algo caliente en una tarde húmeda
+- El arroz con pollo, uno de los favoritos locales
+- El popiah, el rollito de primavera fresco local
+- El chendol, ideal para algo frío en una tarde húmeda
 - Los puestos de frutas secas y snacks conservados, perfectos como souvenirs que no ocupan espacio
 
-Las porciones son pequeñas a propósito, así que conviene planteárselo como un recorrido de picoteo por tres o cuatro puestos en lugar de una sola comida grande.
+Para más comida de hawker, basta con seguir a pie hasta Maxwell Food Centre.
 
 ## Comprar souvenirs sin perder el tiempo pagando de más
 

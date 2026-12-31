@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jordan-australia-dairy-company
-srcHash: 'e583474e8c2c'
+srcHash: '7be02823b3ab'
 title: 'Australia Dairy Company: dónde comer en Jordan (4,0★)'
 description: 'Australia Dairy Company, en Jordan, es un legendario cha chaan teng célebre por su tembloroso pudin de leche al vapor, sus sedosos huevos revueltos sobre tostada y un personal que se mueve rápido y espera lo mismo de ti. 4,0★ (6.673 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Australia Dairy Company, en Jordan, es un legendario cha chaan teng célebre por su tembloroso pudin de leche al vapor, sus sedosos huevos revueltos sobre tostada y un personal que se mueve rápido y espera lo mismo de ti. Abre de 7:30 a 22:00 todos los días excepto los jueves, y siempre está lleno, así que conviene ir justo a la apertura o a media tarde para esquivar lo peor de la cola. Hay mesas compartidas, se paga sobre todo en efectivo y la cuenta se mantiene claramente económica.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué todo el mundo hace cola aquí
 
-El olor del local llega antes que la carta. Mantequilla chisporroteando en la plancha, leche condensada removiéndose en el té, el traqueteo de los platos de acero inoxidable sobre las mesas de fórmica. Australia Dairy Company lleva así desde los años sesenta en Parkes Street, y la cola que serpentea por la acera casi todas las mañanas demuestra que el ritmo no ha bajado ni un poco.
+El olor del local llega antes que la carta. Mantequilla chisporroteando en la plancha, leche condensada removiéndose en el té, el traqueteo de los platos de acero inoxidable sobre las mesas de fórmica. Australia Dairy Company lleva así desde 1970 en Parkes Street, y la cola que serpentea por la acera casi todas las mañanas demuestra que el ritmo no ha bajado ni un poco.
 
 Este es un cha chaan teng en su forma más pura y despojada: luces fluorescentes, ninguna decoración digna de mención y una carta que no ha necesitado actualizarse en décadas. Lo que mantiene este ritmo es la constancia con la que preparan el mismo pudin de leche al vapor y los mismos huevos revueltos miles de veces al día.
 

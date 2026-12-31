@@ -1,6 +1,6 @@
 ---
 title: 'Jeju National Museum: Travel Guide (4.4★)'
-description: Jeju National Museum, near Jeju City's coastal Sammu-ro/Iljudong-ro area, is a well-organized stop for understanding the island's volcanic geology, shamanist Tamna-era culture, and Joseon-period exile history before you head out to the natural sights. 4.4★ (3,011 reviews). What visitors say, hours, and tips.
+description: Jeju National Museum, on Iljudong-ro, south of Sarabong Park in Jeju City, is a well-organized stop for understanding the island's volcanic geology, shamanist Tamna-era culture, and Joseon-period exile history before you head out to the natural sights. 4.4★ (3,011 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeju
 category: attraction
@@ -55,27 +55,21 @@ place:
 tags:
   - jeju
   - museum
-quickAnswer: >-
-  Jeju National Museum, near Jeju City's coastal Sammu-ro/Iljudong-ro area, is a
-  well-organized stop for understanding the island's volcanic geology, shamanist
-  Tamna-era culture, and Joseon-period exile history before you head out to the
-  natural sights. It's open 9am–6pm Tuesday through Sunday (closed Monday); plan
-  on 1–1.5 hours. Weekends get busiest between 11am and 5pm, so an early morning
-  or a weekday visit is the calmer choice.
+quickAnswer: Jeju National Museum, on Iljudong-ro, south of Sarabong Park in Jeju City, is a well-organized stop for understanding the island's volcanic geology, shamanist Tamna-era culture, and Joseon-period exile history before you head out to the natural sights. It's open 9am–6pm Tuesday through Sunday (closed Mondays, January 1, Lunar New Year and Chuseok); plan on 1–1.5 hours. Weekends get busiest between 11am and 5pm, so an early morning or a weekday visit is the calmer choice.
 faq:
   - q: How long should I spend at Jeju National Museum?
     a: Most visitors need about 1 to 1.5 hours for the permanent collection; add extra time if a special exhibition is running.
   - q: What are the opening hours?
-    a: Tuesday through Sunday, 9:00 AM to 6:00 PM. It's closed all day Monday.
+    a: Tuesday through Sunday, 9:00 AM to 6:00 PM. It's closed on Mondays (if a Monday is a public holiday, it closes the next day instead) and on January 1, Lunar New Year and Chuseok.
   - q: When is it quietest?
     a: Right at opening on weekdays is calmest. On weekends, avoid 11am–5pm, which is the busiest stretch.
   - q: How do I get there without a car?
-    a: Local buses along Jeju City's coastal road stop nearby, or take a short taxi ride from downtown Jeju City or the airport, both just minutes away.
+    a: Local buses along Jeju City's coastal road stop nearby, or take a taxi from downtown Jeju City or the airport, which is about 20 minutes away by car.
   - q: Is it worth visiting if I'm mainly here for nature?
     a: Yes, it gives context on Jeju's volcanic geology and the Tamna-era and haenyeo culture that shaped the island, useful background before hiking Hallasan or visiting lava tubes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -85,15 +79,15 @@ The building itself, a low, deliberately unshowy concrete structure set against 
 
 ## Getting there
 
-The museum sits in Jeju City proper, at 17 Iljudong-ro, a few minutes' drive from the airport and easy to combine with a morning arrival or a final afternoon before a flight out. Public buses running along the northern coastal road stop within walking distance, and taxis from downtown Jeju City or the airport are quick and inexpensive given the short distance.
+The museum sits in Jeju City proper, at 17 Iljudong-ro, about 20 minutes by car from the airport and easy to combine with a morning arrival or a final afternoon before a flight out. Public buses running along the northern coastal road stop within walking distance, and taxis from downtown Jeju City or the airport are quick and inexpensive given the short distance.
 
 There's no subway system on Jeju, so most visitors arrive by rental car, taxi, or local bus, if you're driving, there's on-site parking, which makes this an easy add-on to a loop around the island's north side.
 
 ## What to see
 
-Inside, the permanent exhibits move roughly chronologically: prehistoric and Tamna-kingdom artifacts first, then a section on Jeju's maritime and shamanist culture, and finally displays covering the Joseon dynasty's use of the island as an exile destination for out-of-favor aristocrats and scholars. Look for the volcanic-rock burial markers, the reconstructed traditional Jeju house layout, and the artifacts tied to the haenyeo diving tradition, a culture UNESCO recognized as Intangible Cultural Heritage.
+Inside, the permanent exhibits move roughly chronologically: prehistoric and Tamna-kingdom artifacts first, then Jeju in the Goryeo period, and finally displays covering the Joseon dynasty's use of the island as an exile destination for out-of-favor aristocrats and scholars. Look for the volcanic-rock burial markers, the reconstructed traditional Jeju house layout, and the artifacts tied to the haenyeo diving tradition, a culture UNESCO recognized as Intangible Cultural Heritage.
 
-Signage is bilingual in Korean and English throughout, which makes it genuinely navigable without a guide. The natural-history side of the collection also explains Jeju's volcanic formation in plain terms, useful context if you're about to go hike Hallasan or walk a lava tube afterward.
+Signage is bilingual in Korean and English throughout, which makes it genuinely navigable without a guide. The early displays also explain how the volcanic island formed, useful context if you're about to go hike Hallasan or walk a lava tube afterward.
 
 ## When to go
 

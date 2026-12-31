@@ -61,10 +61,10 @@ place:
 tags:
   - little india
   - local restaurant
-quickAnswer: Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386) is a well-reviewed Indian restaurant tucked in the backstreets of Little India, a short walk from Jalan Besar and Farrer Park MRT stations. Go for North and South Indian classics (think biryani, curries, and tandoor-fired breads) and expect a genuinely busy dining room, so arrive slightly off peak (early lunch or after 8:30pm) if you want a table without a wait.
+quickAnswer: Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386) is a well-reviewed Indian restaurant tucked in the backstreets of Little India, a short walk from Jalan Besar and Farrer Park MRT stations. Go for Andhra and other South Indian cooking (think biryani, curries, and tandoor-fired breads) and expect a genuinely busy dining room, so arrive slightly off peak (early lunch or after 8:30pm) if you want a table without a wait.
 faq:
   - q: How do I get to Super Deluxe Kitchen by MRT?
-    a: The nearest stations are Farrer Park (North East Line) and Jalan Besar (Downtown Line), both about a 5–8 minute walk. Little India MRT (North East Line/Downtown Line) is about 10 minutes on foot if you want to walk through the neighborhood first.
+    a: The nearest station is Jalan Besar (Downtown Line), only a couple of minutes away on foot, while Farrer Park (North East Line) is about 10 minutes. Little India MRT (North East Line/Downtown Line) is about 10 minutes on foot if you want to walk through the neighborhood first.
   - q: Is Super Deluxe Kitchen good for vegetarians?
     a: Yes, like most Indian restaurants in Little India, it typically offers a solid range of vegetarian curries and breads alongside its meat and tandoor dishes, making it workable for mixed groups.
   - q: What's the best time to visit to avoid crowds?
@@ -74,24 +74,24 @@ faq:
   - q: What else is worth seeing near the restaurant?
     a: Tekka Centre (wet market and hawker food) and Sri Veeramakaliamman Temple are both a short walk away, along with the shophouse-lined lanes of Dunlop Street and Campbell Lane.
 aiGenerated: true
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-With a 4.8 rating across more than 2,500 reviews, Super Deluxe Kitchen has built a loyal following for consistently good North and South Indian cooking in the heart of Little India. It's not a heritage institution with a decades-long backstory. It's a newer-generation Indian kitchen that's earned its popularity through the food itself: well-spiced curries, fresh tandoor breads, and biryani that draws repeat customers.
+With a 4.8 rating across more than 2,500 reviews, Super Deluxe Kitchen has built a loyal following for consistently good Andhra and South Indian cooking in the heart of Little India. It's not a heritage institution with a decades-long backstory. It's a newer-generation Indian kitchen that's earned its popularity through the food itself: well-spiced curries, fresh tandoor breads, and biryani that draws repeat customers.
 
 The Upper Weld Road address puts it just off the main tourist drag of Serangoon Road, so you get the neighborhood's authentic energy without fighting through the busiest stretch of Little India's shopfronts.
 
 ## Getting there
 
-The restaurant sits at 29 Upper Weld Rd, in the quieter lanes behind the main Little India commercial strip. The closest stations are Farrer Park MRT (North East Line) and Jalan Besar MRT (Downtown Line), both roughly a 5–8 minute walk away. If coming from Little India MRT (North East Line/Downtown Line interchange), it's a slightly longer 10-minute walk north through the neighborhood, a pleasant route past spice shops, garland stalls, and sari stores if you've got time to spare.
+The restaurant sits at 29 Upper Weld Rd, in the quieter lanes behind the main Little India commercial strip. The closest station is Jalan Besar MRT (Downtown Line), only a couple of minutes away on foot, while Farrer Park MRT (North East Line) is about a 10-minute walk. If coming from Little India MRT (North East Line/Downtown Line interchange), it's a slightly longer 10-minute walk east through the neighborhood, a pleasant route past spice shops, garland stalls, and sari stores if you've got time to spare.
 
 Taxis and ride-hail drop-offs are straightforward since Upper Weld Road is accessible by car, though parking is limited, so public transit is the more practical option.
 
 ## What to eat
 
-Expect a menu built around Indian comfort classics rather than an experimental spin. This is the kind of place where the biryani, butter chicken, and tandoori items are the anchors. Look for South Indian options like dosa and specialty curries alongside North Indian tandoor breads (naan, kulcha) and rich gravies. Vegetarian options are typically well represented on Indian menus in this neighborhood, and Super Deluxe Kitchen follows that pattern, making it workable for mixed groups of vegetarians and non-vegetarians.
+Expect a menu built around Indian comfort classics rather than an experimental spin. This is the kind of place where the biryani, butter chicken, and tandoori items are the anchors. Look for South Indian options like specialty curries, and dosas at dinner, alongside North Indian tandoor breads (naan, kulcha) and rich gravies. Vegetarian options are typically well represented on Indian menus in this neighborhood, and Super Deluxe Kitchen follows that pattern, making it workable for mixed groups of vegetarians and non-vegetarians.
 
 Portions here tend to be generous enough for sharing, so ordering a couple of curries plus bread and rice for two to three people is a reasonable approach rather than one dish per person.
 

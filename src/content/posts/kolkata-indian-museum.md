@@ -76,23 +76,15 @@ quickAnswer: >-
   6pm. The calmest window is 10am–11am.
 faq:
   - q: How much time should I set aside for the Indian Museum?
-    a: >-
-      Plan on two to three hours to see the main galleries properly, including
-      the mummy, whale skeleton and geology hall.
+    a: Plan on two to three hours to see the main galleries properly, including the mummy, whale skeleton and geology hall.
   - q: What are the opening hours?
-    a: 'It''s open 10am–6pm Tuesday through Sunday, and closed all day Monday.'
+    a: It's open 10am–6pm Tuesday through Sunday, and closed all day Monday.
   - q: When is it least crowded?
-    a: >-
-      On weekends, the quietest window is 10am–11am right after opening. Crowds
-      build steadily from noon and stay heavy until closing at 6pm.
+    a: On weekends, the quietest window is 10am–11am right after opening. Crowds build steadily from noon and stay heavy until closing at 6pm.
   - q: How do I get there by public transport?
-    a: >-
-      Take the Blue Line to Esplanade Metro Station, then walk about 10-15
-      minutes to Jawaharlal Nehru Road.
+    a: Take the Blue Line to Park Street Metro Station, then walk about 5 minutes north along Jawaharlal Nehru Road.
   - q: What's within walking distance afterward?
-    a: >-
-      New Market and Park Street are both a short walk away for food and
-      shopping, while the Victoria Memorial is a quick cab ride south.
+    a: New Market and Park Street are both a short walk away for food and shopping, while the Victoria Memorial is a quick cab ride south.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'
@@ -120,7 +112,7 @@ The Bharhut, Gandhara, Coin, Human Evolution & Culture, Siwalik and Long Archaeo
 
 ## Getting there
 
-The museum sits on Jawaharlal Nehru Road in the Dharmatala/New Market area, a short walk from Esplanade and Park Street. Esplanade Metro Station (Blue Line) is the nearest stop, about a 10-15 minute walk away. New Market and the shops around Chowringhee are close enough to combine into a single outing before or after your visit.
+The museum sits on Jawaharlal Nehru Road in the Dharmatala/New Market area, a short walk from Esplanade and Park Street. Park Street Metro Station (Blue Line) is the nearest stop, about a 5-minute walk away, and Esplanade is about 10-15 minutes to the north. New Market and the shops around Chowringhee are close enough to combine into a single outing before or after your visit.
 
 Yellow taxis and app-cabs (Ola, Uber) are plentiful in this part of central Kolkata, and drop-off is right at the gate on JN Road.
 

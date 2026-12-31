@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: malacca-baba-nyonya-heritage-museum
-srcHash: 'b5a33e69b204'
+srcHash: '3b36befd0e0e'
 title: 'Museo del Patrimonio Baba & Nyonya: guía de viaje de Malaca (4,4★)'
-description: 'El Museo del Patrimonio Baba & Nyonya se encuentra en Jalan Tun Tan Cheng Lock, en el barrio histórico de Malaca, y abre todos los días de 10:00 a 16:45 excepto los martes. 4,4★ (2.460 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo del Patrimonio Baba & Nyonya se encuentra en Jalan Tun Tan Cheng Lock, en el barrio histórico de Malaca, y abre todos los días de 10:00 a 16:45 excepto los martes. Conviene reservar entre 45 y 60 minutos para el recorrido guiado por esta casa peranakan restaurada del siglo XIX. Los fines de semana hay mucha afluencia de 10:00 a 16:00, así que lo mejor es llegar justo a la apertura o después de las 15:00 para evitar las aglomeraciones.
+description: 'El Museo del Patrimonio Baba & Nyonya se encuentra en Jalan Tun Tan Cheng Lock, en el barrio histórico de Malaca, y abre todos los días excepto los martes desde las 10:00, y cierra a las 16:15 entre semana y a las 16:45 los fines de semana. 4,4★ (2.460 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo del Patrimonio Baba & Nyonya se encuentra en Jalan Tun Tan Cheng Lock, en el barrio histórico de Malaca, y abre todos los días excepto los martes desde las 10:00, y cierra a las 16:15 entre semana y a las 16:45 los fines de semana. Conviene reservar entre 45 y 60 minutos para el recorrido guiado por esta casa peranakan restaurada del siglo XIX. Los fines de semana hay mucha afluencia de 10:00 a 16:00, así que lo mejor es llegar justo a la apertura o después de las 15:00 para evitar las aglomeraciones.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: De 10:00 a 16:45 todos los días excepto los martes, cuando el museo permanece cerrado. Conviene confirmar el horario antes de la visita, ya que puede variar en días festivos.
+    a: De 10:00 a 16:15 entre semana y de 10:00 a 16:45 los fines de semana. El museo permanece cerrado los martes. Conviene confirmar el horario antes de la visita, ya que puede variar en días festivos.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Hay que calcular entre 45 minutos y una hora. Las visitas suelen ir guiadas a un ritmo fijo a lo largo de la casa.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
@@ -48,7 +48,7 @@ Por lo general no se permite fotografiar en el interior, lo que mantiene el ritm
 
 ## Cuándo ir
 
-El museo abre de 10:00 a 16:45 todos los días excepto los martes, cuando permanece cerrado por completo. Conviene planear la excursión de un día a Malaca en torno a ese cierre si esta parada es importante.
+El museo abre a las 10:00 y cierra a las 16:15 entre semana y a las 16:45 los fines de semana. Los martes permanece cerrado por completo. Conviene planear la excursión de un día a Malaca en torno a ese cierre si esta parada es importante.
 
 Los fines de semana son el momento más concurrido: la afluencia se mantiene alta desde las 10:00 hasta las 16:00. Si es posible, conviene visitar entre semana a primera hora de la mañana, poco después de la apertura, o reservar la última hora antes del cierre para una visita en fin de semana.
 

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: monza-parco-di-monza
-srcHash: '87a5de8f3893'
+srcHash: 'f19906363660'
 title: 蒙扎公园（Parco di Monza）旅行指南
 description: 蒙扎公园（Parco di Monza）是欧洲现存最大的带围墙公园之一（占地约700公顷），将皇家别墅（Villa Reale）与蒙扎国家赛车场（Autodromo Nazionale Monza）环抱其中。
 quickAnswer: 蒙扎公园（Parco di Monza）是欧洲现存最大的带围墙公园之一（占地约700公顷），将皇家别墅（Villa Reale）与蒙扎国家赛车场（Autodromo Nazionale Monza）环抱其中。建议选择工作日清晨前往，可以避开人潮——骑行、野餐，加上F1赛道对外开放的公共道路，让这里轻松就能安排半天甚至一整天的行程。可从蒙扎门（Porta Monza）或维达诺门（Porta Vedano）入园，前往皇家别墅花园，或沿赛道外围公共道路走一圈。
 faq:
   - q: 从米兰怎么去蒙扎公园？
-    a: 从米兰中央车站（Milano Centrale）或加里波第门站（Porta Garibaldi）乘坐区域列车前往蒙扎站（Monza station，约15-20分钟），下车后步行约15-20分钟即可到达蒙扎门（Porta Monza）或维达诺门（Porta Vedano）入口。
+    a: 从米兰中央车站（Milano Centrale）或加里波第门站（Porta Garibaldi）乘坐区域列车前往蒙扎站（Monza station，约15-20分钟），下车后向北步行约30分钟即可到达蒙扎门（Porta Monza）入口，也可以从车站乘坐Z221路公交车。
   - q: 进入公园需要门票吗？
     a: 进入公园园区通常是免费的，但参观皇家别墅（Villa Reale）内部、使用高尔夫球场以及观看蒙扎赛车场（Autodromo）的赛道活动均需单独购票——出发前请确认最新票价和开放时间。
   - q: 什么时候去人最少？
@@ -26,7 +26,7 @@ faq:
 
 ## 如何抵达
 
-公园紧邻蒙扎历史中心边缘，从蒙扎火车站（Monza station，位于米兰-基亚索线上，距米兰中央车站或米兰加里波第门站约15-20分钟车程）步行约15-20分钟即可到达。蒙扎门（Porta Monza）和维达诺门（Porta Vedano）是大多数游客使用的两个主要入口；如果是自驾前来观看赛车场（Autodromo）的比赛或活动，布里安扎大道（Viale Brianza）附近设有专用停车场，但在赛事举办日车位会很快满员。骑自行车在这里其实是相当不错的选择——公园内平坦宽阔的林荫道正是为此而建，骑行能比步行覆盖更多区域。
+公园紧邻蒙扎历史中心边缘，从蒙扎火车站（Monza station，位于米兰-基亚索线上，距米兰中央车站或米兰加里波第门站约15-20分钟车程）步行约30分钟即可到达，也可乘坐Z221路公交车，很快就到。蒙扎门（Porta Monza）和维达诺门（Porta Vedano）是大多数游客使用的两个主要入口；如果是自驾前来观看赛车场（Autodromo）的比赛或活动，布里安扎大道（Viale Brianza）附近设有专用停车场，但在赛事举办日车位会很快满员。骑自行车在这里其实是相当不错的选择——公园内平坦宽阔的林荫道正是为此而建，骑行能比步行覆盖更多区域。
 
 ## 游览重点
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lantau-island-sheung-yiu-folk-museum
-srcHash: 'da7b7c5c5b26'
+srcHash: '0500513cd0d7'
 title: 'Museo Folclórico de Sheung Yiu: guía de viaje de Sai Kung (4.1★)'
 description: En pleno Parque Rural de Sai Kung, en los Nuevos Territorios y a poca distancia de Pak Tam Chung, se encuentra el Museo Folclórico de Sheung Yiu. Con una valoración de 4.1★ (659 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Museo Folclórico de Sheung Yiu (Sheung Yiu Folk Museum) se encuentra en el Parque Rural de Sai Kung (Sai Kung Country Park), en los Nuevos Territorios, a poca distancia de Pak Tam Chung. Este pequeño museo de entrada gratuita recrea una aldea amurallada hakka del siglo XIX y conserva aperos de labranza y enseres domésticos originales. Conviene visitarlo una mañana entre semana, cuando apenas hay nadie. Basta con reservar entre 30 y 45 minutos. Abre todos los días de 10:00 a 18:00, salvo los martes.
+quickAnswer: El Museo Folclórico de Sheung Yiu (Sheung Yiu Folk Museum) se encuentra en el Parque Rural de Sai Kung (Sai Kung Country Park), en los Nuevos Territorios, a poca distancia de Pak Tam Chung. Este pequeño museo de entrada gratuita recrea una aldea amurallada hakka del siglo XIX y conserva aperos de labranza y enseres domésticos originales. Conviene visitarlo una mañana entre semana, cuando apenas hay nadie. Basta con reservar entre 30 y 45 minutos. Cierra los martes y abre de 10:00 a 18:00 de marzo a septiembre y de 10:00 a 17:00 de octubre a febrero.
 faq:
   - q: ¿Está el Museo Folclórico de Sheung Yiu en la isla de Lantau?
     a: No. Se encuentra en el Parque Rural de Sai Kung, en los Nuevos Territorios. Si lo que busca es precisamente Lantau, le convienen más la aldea pesquera de Tai O o el Gran Buda.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto cuesta la entrada y cuánto tiempo conviene dedicarle?
     a: La entrada es gratuita. La mayoría de los visitantes tardan entre 30 y 45 minutos en recorrer los edificios restaurados de la aldea y leer la información de las exposiciones.
   - q: ¿Qué días abre?
-    a: Abre todos los días de 10:00 a 18:00, excepto los martes, cuando permanece cerrado. Antes de ir, conviene confirmar el horario, sobre todo en fechas próximas a días festivos.
+    a: Abre todos los días excepto los martes, de 10:00 a 18:00 entre marzo y septiembre y hasta las 17:00 entre octubre y febrero. Abre los martes que son festivos y cierra los dos primeros días del Año Nuevo chino.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Como no figura entre los grandes reclamos turísticos, suele haber poca gente. Aun así, el momento más tranquilo son las mañanas entre semana, justo después de la apertura a las 10:00. Los fines de semana hay más movimiento, porque los senderos cercanos atraen a numerosos excursionistas.
 ---
@@ -28,13 +28,13 @@ Los edificios son bajos y tienen tejados de teja. Sus estancias están dispuesta
 
 ## Cómo llegar
 
-El museo está dentro del Parque Rural de Sai Kung. Puede llegarse por la etapa 2 del sendero MacLehose (MacLehose Trail) o por carretera desde el pueblo de Sai Kung. La mayoría de los visitantes aprovechan para dar un paseo desde Pak Tam Chung. Los microbuses que salen de la terminal de autobuses de Sai Kung dejan a los pasajeros cerca de la entrada del parque.
+El museo está dentro del Parque Rural de Sai Kung, en el sendero de naturaleza de Pak Tam Chung (Pak Tam Chung Nature Trail), a un corto trayecto en autobús desde el pueblo de Sai Kung. La mayoría de los visitantes aprovechan para dar un paseo desde Pak Tam Chung. Los microbuses que salen de la terminal de autobuses de Sai Kung dejan a los pasajeros cerca de la entrada del parque.
 
 Desde Pak Tam Chung se llega al museo en unos 20 minutos por un camino pavimentado, llano y cómodo. No hay ninguna estación de MTR cerca. Desde la isla de Hong Kong o Kowloon, lo más práctico es ir en autobús o taxi hasta el pueblo de Sai Kung y tomar allí un microbús.
 
 ## Cuándo ir
 
-El museo abre todos los días de 10:00 a 18:00, salvo los martes, cuando cierra por completo. Es mucho menos conocido que los grandes museos de Hong Kong, de modo que difícilmente encontrará aglomeraciones a cualquier hora. Aun así, las mañanas entre semana, justo después de la apertura, son la opción más tranquila.
+El museo abre a las 10:00 y cierra a las 18:00 de marzo a septiembre y a las 17:00 de octubre a febrero. Cierra los martes, excepto si son festivos. Es mucho menos conocido que los grandes museos de Hong Kong, de modo que difícilmente encontrará aglomeraciones a cualquier hora. Aun así, las mañanas entre semana, justo después de la apertura, son la opción más tranquila.
 
 Los fines de semana hay más movimiento. El parque que lo rodea es un punto de partida muy popular entre los excursionistas, especialmente para quienes continúan hacia el embalse de High Island (High Island Reservoir) o la presa Este (East Dam). Si quiere disfrutar del museo en soledad, vaya un día laborable.
 

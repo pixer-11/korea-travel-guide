@@ -45,34 +45,21 @@ place:
 tags:
   - kenting
   - historic site
-quickAnswer: Hengchun South Gate (恆春南門) is one of four surviving Qing-dynasty city gates in Hengchun, sitting inside a busy traffic roundabout on the road into Kenting. It's free, open 24 hours, and worth a 15-20 minute stop, best at dusk when it's floodlit against the sky. Most visitors combine it with a walk through Hengchun's Old Town walls a short drive away.
+quickAnswer: Hengchun South Gate (恆春南門) is one of four surviving Qing-dynasty city gates in Hengchun, sitting inside a busy traffic roundabout on the road into Kenting. It's free, open 24 hours, and worth a 15-20 minute stop, best at dusk when it's floodlit against the sky. Most visitors combine it with a walk through Hengchun's Old Town walls a short walk away.
 faq:
   - q: Is there an entrance fee for Hengchun South Gate?
-    a: >-
-      No, it's a public monument in the middle of a traffic circle with free,
-      open access at all times.
+    a: No, it's a public monument in the middle of a traffic circle with free, open access at all times.
   - q: How long should I spend here?
-    a: >-
-      Most visitors spend 10-15 minutes at the gate itself, or 30-45 minutes if
-      combining it with a walk through Hengchun's nearby old town walls.
+    a: Most visitors spend 10-15 minutes at the gate itself, or 30-45 minutes if combining it with a walk through Hengchun's nearby old town walls.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon into early evening, when floodlights illuminate the
-      stonework against the darkening sky. Midday summer heat makes the
-      shadeless traffic circle uncomfortable.
+    a: Late afternoon into early evening, when floodlights illuminate the stonework against the darkening sky. Midday summer heat makes the shadeless traffic circle uncomfortable.
   - q: How do I get to Hengchun South Gate without a car?
-    a: >-
-      Kenting Express and Pingtung County buses stop in Hengchun town, a short
-      walk from the gate. Most independent travelers rent a scooter or car since
-      it sits on the main road into Kenting.
+    a: Kenting Express and Pingtung County buses stop in Hengchun town, a short walk from the gate. Most independent travelers rent a scooter or car since it sits on the main road into Kenting.
   - q: What else is nearby?
-    a: >-
-      Hengchun's Old Town walls and its other surviving gates (East and West)
-      are within walking or short driving distance, along with local eateries in
-      Hengchun town.
+    a: Hengchun's Old Town walls and its other surviving gates (East, West and North) are within walking or short driving distance, along with local eateries in Hengchun town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 ---
 
 ## Why it's worth the stop
@@ -103,7 +90,7 @@ Most people see it as a stop between the Kaohsiung High Speed Rail station and K
 
 ## Pairing it with Hengchun's Old Town
 
-The gate is one small piece of a bigger, underrated stop. Hengchun's old walls, sections of rampart, and two other surviving gates (East and West) are all within a short walk or drive.
+The gate is one small piece of a bigger, underrated stop. Hengchun's old walls, sections of rampart, and three other surviving gates (East, West and North) are all within a short walk or drive.
 
 Give yourself 30-45 minutes if you want to see more than just South Gate, enough time to walk a stretch of the old wall and grab a drink at one of the small shops near the old town center.
 

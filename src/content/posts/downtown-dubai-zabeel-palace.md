@@ -68,11 +68,11 @@ faq:
       short drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2027-01-01'
 ---
 ## What you're actually looking at
 
-Zabeel Palace is the official residence of Dubai's ruling Al Maktoum family, not a museum or a converted heritage site. The compound sits in Za'abeel Second, a district built around it, southwest of the Downtown Dubai skyline. Reviewers consistently rate it 4.6 stars, largely for the grounds you can see from outside: palm-fringed gardens, manicured lawns, and peacocks reported wandering near the fence line. There is no public interior access.
+Zabeel Palace is the official residence of Dubai's ruling Al Maktoum family, not a museum or a converted heritage site. The compound sits in Za'abeel Second, a district built around it, east of the Downtown Dubai skyline. Reviewers consistently rate it 4.6 stars, largely for the grounds you can see from outside: palm-fringed gardens, manicured lawns, and peacocks reported wandering near the fence line. There is no public interior access.
 
 ## Getting there and what you'll see
 

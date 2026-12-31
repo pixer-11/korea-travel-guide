@@ -55,7 +55,7 @@ tags:
 quickAnswer: Nikko Tamozawa Imperial Villa Memorial Park sits in the town of Nikko, a short walk from Tosho-gu shrine, and opens at 9am, usually closing on Tuesdays. It closes at 5pm from April to October and 4:30pm from November to March, with last admission at 4pm and 3:45pm respectively. It's best visited on a weekday morning when the park is open, since weekends between 10am and 4pm draw the heaviest crowds through its wooden corridors. Budget 60-90 minutes to walk the 106-room villa and its landscaped garden.
 faq:
   - q: How do I get to Tamozawa Imperial Villa from Nikko Station?
-    a: It's about a 15-20 minute walk from both Nikko and Tobu-Nikko stations, following the same road that leads up to Shinkyo Bridge and Tosho-gu, then continuing slightly further along Honcho.
+    a: Take a Tobu bus bound for Chuzenji Onsen, Yumoto Onsen or Kiyotaki from JR Nikko or Tobu-Nikko station and get off at the Nikko Tamozawa Imperial Villa Memorial Park stop, about 10 minutes away and a minute's walk from the gate. On foot it's about 3km, roughly 45 minutes, along the road that leads up to Shinkyo Bridge and Tosho-gu and then on through Honcho.
   - q: What day is it closed?
     a: Usually Tuesdays, or the following day if Tuesday is a public holiday. It's open every day from 2 to 5 January, 10 April to 9 May, 13 to 16 August and 15 October to 14 November. It closes from 29 December to 1 January inclusive. From April to October it's open from 9am to 5pm, with last admission at 4pm. From November to March it's open from 9am to 4:30pm, with last admission at 3:45pm.
   - q: How long should I spend there?
@@ -66,7 +66,7 @@ faq:
     a: Yes, they're close enough to combine in one outing. Tamozawa offers a very different pace, a quiet wooden palace and garden rather than the ornate, crowded shrine complex.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 Most visitors to Nikko funnel straight from the station to Tosho-gu and never notice the turnoff toward this old imperial retreat. That's a mistake, because Tamozawa is one of the largest wooden palace buildings left in Japan, and walking through it feels nothing like queuing at a shrine.
@@ -108,6 +108,6 @@ If you can, visit on a weekday, or arrive right when the doors open at 9am befor
 
 ## Getting there and what to bring
 
-The park sits at 8-27 Honcho, an easy walk from Tosho-gu and Shinkyo Bridge, roughly 15-20 minutes on foot from Nikko or Tobu-Nikko stations along the same route most people take to the shrines.
+The park sits at 8-27 Honcho, an easy walk from Tosho-gu and Shinkyo Bridge, about 10 minutes by Tobu bus from JR Nikko or Tobu-Nikko station, or roughly 45 minutes on foot along the same route most people take to the shrines.
 
 Wear socks without holes, since shoes come off at the entrance and you'll be padding through dozens of rooms in them. Bring small change for the entry fee; exact current pricing isn't posted everywhere, so check the official signage or Nikko tourism site before you go. A folding umbrella or light jacket is worth carrying in the garden regardless of season, since the wooded hillside behind the pond keeps the air a few degrees cooler than the open street outside.

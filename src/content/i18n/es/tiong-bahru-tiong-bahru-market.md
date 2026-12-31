@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tiong-bahru-tiong-bahru-market
-srcHash: '7c6dd3056e50'
+srcHash: '1aac8ffec607'
 title: 'Mercado de Tiong Bahru: dónde comer (4,3★)'
 description: 'El mercado de Tiong Bahru es un centro de puestos de comida (hawker centre) y mercado húmedo de dos plantas situado en 30 Seng Poh Rd, célebre por su chwee kueh, su lor mee y un legendario puesto de congee de pollo. 4,3★ (11.010 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado de Tiong Bahru es un centro de puestos de comida y mercado húmedo de dos plantas situado en 30 Seng Poh Rd, célebre por su chwee kueh, su lor mee y un legendario puesto de congee de pollo. Conviene ir temprano (antes de las 9:00) para encontrar la comida más fresca y conseguir asiento, ya que este lugar económico está siempre lleno y muy bien valorado. Hay que reservar entre 45 y 90 minutos, más un rato adicional para curiosear por el mercado húmedo de la planta baja si le interesan los productos locales.
 faq:
   - q: ¿Cómo se llega al mercado de Tiong Bahru?
-    a: Tome la línea East-West hasta la estación Tiong Bahru (Tiong Bahru Station), salida A, y camine unos 10 minutos a través del barrio. Los taxis y los servicios de transporte privado pueden dejarle justo enfrente, en Seng Poh Road.
+    a: La estación Havelock, de la línea Thomson–East Coast, queda a unos 5 minutos a pie. También puede tomar la línea East-West hasta la estación Tiong Bahru (Tiong Bahru Station), salida A, y caminar unos 10 minutos a través del barrio. Los taxis y los servicios de transporte privado pueden dejarle justo enfrente, en Seng Poh Road.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: Las mañanas de entre semana, entre las 7:30 y las 9:00, ofrecen la comida más fresca. Si no puede ir a desayunar, pruebe con la calma de primera hora de la tarde, entre las 14:00 y las 16:00 aproximadamente, y evite las horas punta del almuerzo en fin de semana.
   - q: ¿Cuánto dinero conviene llevar para comer?
@@ -28,7 +28,7 @@ Abajo, los vendedores trocean pescado, apilan mangostanes y venden pollo cortado
 
 El mercado está en el número 30 de Seng Poh Road, en pleno corazón del barrio de baja altura de Tiong Bahru.
 
-- **Estación de MRT más cercana**: estación Tiong Bahru (línea East-West), salida A, a unos 10 minutos a pie a través de los bloques de viviendas Art Déco del barrio.
+- **Estación de MRT más cercana**: estación Havelock (línea Thomson–East Coast), a unos 5 minutos a pie; la estación Tiong Bahru (línea East-West), salida A, queda a unos 10 minutos a través de los bloques de viviendas Art Déco del barrio.
 - **Alternativa**: los taxis y los servicios de transporte privado dejan directamente en Seng Poh Road, justo enfrente.
 - Aproveche la visita para pasear por los famosos bloques de pisos de Tiong Bahru y por las librerías independientes de los alrededores.
 

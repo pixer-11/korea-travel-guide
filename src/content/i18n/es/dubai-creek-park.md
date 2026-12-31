@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-creek-park
-srcHash: '40395c88b188'
+srcHash: '5d3910f248af'
 title: 'Creek Park: Guía de viaje de Dubái (4.5★)'
 description: 'Creek Park es una extensa zona verde a lo largo del Dubai Creek, en Umm Hurair, conocida sobre todo por su teleférico, sus zonas de juegos infantiles, sus senderos botánicos y su oferta gastronómica junto al agua. 4.5★ (16.035 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Creek Park es una extensa zona verde a lo largo del Dubai Creek, en Umm Hurair, conocida sobre todo por su teleférico, sus zonas de juegos infantiles, sus senderos botánicos y su oferta gastronómica junto al agua. Abre de 8:00 a 22:00 entre semana y hasta las 23:00 de viernes a domingo. Conviene ir temprano los fines de semana (de 8:00 a 11:00) para evitar la afluencia que se acumula a partir de las 15:00.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Entre semana, el tramo más tranquilo es de 22:00 a 23:00, pero solo se puede aprovechar los viernes, ya que de lunes a jueves el parque cierra a las 22:00. Los fines de semana, conviene llegar entre las 8:00 y las 11:00, ya que la afluencia aumenta de forma constante a partir de las 15:00 y se mantiene así hasta el cierre.
   - q: ¿Cómo se llega a Creek Park sin coche?
-    a: Se puede tomar la Línea Roja del metro hasta la estación de Emirates Towers o ADCB y continuar en un taxi corto, o bien llegar directamente por el creek en abra o autobús acuático, una opción mucho más pintoresca.
+    a: Se puede tomar la Línea Verde del metro hasta la estación Dubai Healthcare City, a unos 10-20 minutos a pie según la puerta, o bien llegar directamente por el creek en abra o autobús acuático, una opción mucho más pintoresca.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Se recomienda destinar al menos dos horas si se quiere subir al teleférico y dejar que los niños exploren Children's City sin prisas. Con medio día completo se puede añadir un picnic y recorrer los senderos botánicos.
   - q: ¿Hay que pagar entrada?
@@ -38,7 +38,7 @@ Quienes viajen con corredores o ciclistas en el grupo se alegrarán de saber que
 
 ## Cómo llegar
 
-El parque se encuentra en Umm Hurair, en el lado de Bur Dubai del creek, a un trayecto corto en taxi desde el centro (Downtown) o desde la zona de Dubai Mall. Las estaciones de metro más cercanas son Emirates Towers y ADCB, en la Línea Roja, aunque, sinceramente, un taxi o el autobús acuático/abra de Dubai desde el propio creek deja más cerca de las puertas de acceso.
+El parque se encuentra en Umm Hurair, en el lado de Bur Dubai del creek, a un trayecto corto en taxi desde el centro (Downtown) o desde la zona de Dubai Mall. La estación de metro más cercana es Dubai Healthcare City, en la Línea Verde, a unos 10-20 minutos a pie según la puerta; un taxi o el autobús acuático/abra de Dubai desde el propio creek deja más cerca.
 
 Hay varias entradas repartidas por el perímetro; la Puerta 1, cerca de Wonderland, es la que suelen usar por defecto la mayoría de los taxistas, así que conviene confirmar qué sección se quiere visitar antes de salir.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: incheon-forest-outings
-srcHash: '9101632e89a7'
+srcHash: 'ccc0942d8a48'
 title: 'Forest Outings: Guía de viaje de Incheon'
 description: Forest Outings es un gran complejo de café-restaurante repleto de plantas ubicado en 145 Cheongnyang-ro, en Yeonsu-gu, Incheon, conocido sobre todo por sus salones estilo invernadero y su fotogénico «bosque» interior.
 quickAnswer: Forest Outings es un gran complejo de café-restaurante repleto de plantas ubicado en 145 Cheongnyang-ro, en Yeonsu-gu, Incheon, conocido sobre todo por sus salones estilo invernadero y su fotogénico "bosque" interior. Ve entre semana por la mañana o a primera hora de la tarde (11am–1pm) para evitar las multitudes de fin de semana que atrae su reputación de 4.4 estrellas y más de 2,000 reseñas. Calcula un presupuesto medio-alto (₩₩₩) para una comida completa más postre, y reserva entre 1.5 y 2 horas para comer y explorar la vegetación.
 faq:
   - q: ¿Cómo llego a Forest Outings desde el centro de Incheon o desde el aeropuerto?
-    a: La dirección es 145 Cheongnyang-ro, Yeonsu-gu. Tomar un taxi o un servicio de transporte privado es la opción más sencilla (aproximadamente 30–40 minutos desde el Aeropuerto Internacional de Incheon, según el tráfico); revisa Naver Map o Kakao Map para ver la estación de metro más cercana en el corredor de la Línea 1 de Incheon antes de salir.
+    a: La dirección es 145 Cheongnyang-ro, Yeonsu-gu. Tomar un taxi o un servicio de transporte privado es la opción más sencilla (aproximadamente 30–40 minutos desde el Aeropuerto Internacional de Incheon, según el tráfico). En transporte público, toma el autobús 521 o 523 en la estación Songdo (línea Suin–Bundang) hasta la parada del Museo Municipal de Incheon, frente al café.
   - q: ¿Cuánto debería presupuestar?
     a: Tiene un nivel de precios medio-alto (₩₩₩), así que espera pagar más como en una comida de restaurante formal que en una parada casual por café; planea disfrutar de un brunch o almuerzo completo, más postre y bebidas.
   - q: ¿Cuánto tiempo debería planear quedarme?
@@ -26,7 +26,7 @@ Es en parte café, en parte restaurante y en parte una sala de exhibición botá
 
 ## Cómo llegar
 
-La dirección es 145 Cheongnyang-ro, Yeonsu-gu, Incheon. Yeonsu-gu se encuentra tierra adentro respecto a las nuevas zonas costeras de Incheon, más cerca de las partes antiguas de la ciudad que del Distrito Internacional de Negocios de Songdo. Si llegas en metro, el corredor de la Línea 1 del Metro de Incheon que atraviesa Yeonsu-gu es la línea más relevante a consultar según tu punto de partida; confirma cuál es la estación más cercana a Cheongnyang-ro antes de salir, ya que los nombres de las paradas en esta zona pueden confundirse fácilmente con calles cercanas de nombres similares.
+La dirección es 145 Cheongnyang-ro, Yeonsu-gu, Incheon. Yeonsu-gu se encuentra tierra adentro respecto a las nuevas zonas costeras de Incheon, más cerca de las partes antiguas de la ciudad que del Distrito Internacional de Negocios de Songdo. Si llegas en metro, ve a la estación Songdo de la línea Suin–Bundang y toma el autobús 521 o 523 hasta la parada de la Escuela Primaria Chukhyeon y el Museo Municipal de Incheon; el café está frente al museo.
 
 Los taxis desde el centro de Incheon o desde el Aeropuerto Internacional de Incheon son una opción confiable como alternativa; el aeropuerto en sí está a unos 30–40 minutos en auto, dependiendo del tráfico, lo que hace de este lugar una opción factible para una escapada de medio día si tienes una escala o una tarde libre antes de tu vuelo.
 

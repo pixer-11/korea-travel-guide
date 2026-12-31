@@ -66,11 +66,11 @@ faq:
     a: Yilan's covered old street markets and night market are an easy walk from the station, making it simple to combine with the park before or after a train.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-You step out of Yilan Train Station and the first thing that catches your eye is metal, not foliage. Dozens of steel trunks fan out overhead, branching into a canopy that throws slatted shadows across the pavement. It's not a park in the leafy sense. It's an industrial sculpture doing an impression of a forest, and it works.
+You step out of Yilan Train Station and the first thing that catches your eye is metal, not foliage. Nine steel trees fan out overhead, branching into a canopy that throws slatted shadows across the pavement. It's not a park in the leafy sense. It's an industrial sculpture doing an impression of a forest, and it works.
 
 Look up and you'll spot the star attraction: a small train, seemingly mid-flight, threaded through the branches on hidden rails. It's a nod to "Diu Diu Dang," a folk song about the old railway line, and to illustrator Jimmy Liao, whose whimsical picture books are a point of local pride in Yilan.
 
@@ -78,7 +78,7 @@ Look up and you'll spot the star attraction: a small train, seemingly mid-flight
 
 The park sits right outside Yilan Train Station's front plaza, on Yixing Road. If you arrive by train from Taipei, about 1.5 to 2 hours depending on the service, you'll walk into it within a minute of exiting the station.
 
-Driving in, look for parking near Section 1, Yixing Road, in Daxin Village. Buses from Taipei's Songshan or Zhongxiao bus stations also drop you within easy walking distance of the plaza.
+Driving in, look for parking near Section 1, Yixing Road, in Daxin Village. Buses from Taipei Bus Station and Taipei City Hall Bus Station also run to Yilan, within walking distance of the plaza.
 
 ## What to see and do
 

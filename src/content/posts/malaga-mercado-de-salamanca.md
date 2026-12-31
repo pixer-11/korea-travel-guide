@@ -89,7 +89,7 @@ faq:
       building is quite different from Atarazanas.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-26'
+updatedDate: '2027-01-01'
 ---
 
 ## A market hall dressed as a small palace
@@ -100,7 +100,7 @@ That neo-Arab look is why many people make the walk. The other reason is what's 
 
 ## Finding it in El Molinillo
 
-The market stands at Calle San Bartolomé 1, in El Molinillo. This is an old working-class barrio on the west side of the Guadalmedina riverbed, north of the historic centre. From Plaza de la Constitución it's roughly a 15-minute walk. Head north through the old town, then cross toward the river side of the Centro district.
+The market stands at Calle San Bartolomé 1, in El Molinillo. This is an old working-class barrio on the east side of the Guadalmedina riverbed, north of the historic centre. From Plaza de la Constitución it's roughly a 15-minute walk. Head north through the old town, then cross toward the river side of the Centro district.
 
 The streets up here are narrower and more residential than the cathedral quarter. Expect laundry on balconies, corner bars and small shops rather than souvenir stands. A few landmarks help if you're linking stops:
 

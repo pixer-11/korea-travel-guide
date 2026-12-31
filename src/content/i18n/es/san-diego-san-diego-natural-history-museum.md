@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: san-diego-san-diego-natural-history-museum
-srcHash: '23522ab68a54'
+srcHash: 'e7f2b4d052c6'
 title: 'Museo de Historia Natural de San Diego: guía de viaje (4,6★)'
 description: 'El Museo de Historia Natural de San Diego, conocido localmente como "the Nat", se encuentra en el 1788 de El Prado, en Balboa Park, rodeado de los demás museos y jardines del parque. 4,6★ (3.576 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Historia Natural de San Diego, conocido localmente como "the Nat", se encuentra en el 1788 de El Prado, en Balboa Park, rodeado de los demás museos y jardines del parque. Abre todos los días de 10:00 a 17:00, y si quiere disfrutar de las salas casi en solitario, conviene llegar justo a la apertura un fin de semana, cuando la afluencia es menor antes de las 11:00. Calcule entre dos y tres horas si piensa recorrer la sala de fósiles, las exhibiciones sobre terremotos y ver una película en el teatro.
+quickAnswer: El Museo de Historia Natural de San Diego, conocido localmente como "the Nat", se encuentra en el 1788 de El Prado, en Balboa Park, rodeado de los demás museos y jardines del parque. Abre todos los días de 10:00 a 17:00 (la mayoría de los viernes, hasta las 23:00), excepto Acción de Gracias y Navidad, y si quiere disfrutar de las salas casi en solitario, conviene llegar justo a la apertura un fin de semana, cuando la afluencia es menor antes de las 11:00. Calcule entre dos y tres horas si piensa recorrer la sala de fósiles, la exhibición sobre los hábitats del sur de California y ver una película en el teatro.
 faq:
   - q: ¿Cuál es el horario del Museo de Historia Natural de San Diego?
-    a: Abre todos los días, incluidos los fines de semana, de 10:00 a 17:00. El horario no varía según el día, pero conviene confirmarlo en el sitio web del museo antes de la visita, ya que las exhibiciones itinerantes a veces modifican los horarios.
+    a: Abre todos los días, incluidos los fines de semana, de 10:00 a 17:00, excepto Acción de Gracias y Navidad. La mayoría de los viernes permanece abierto hasta las 23:00 para Nat at Night, pero conviene confirmarlo en el sitio web del museo antes de la visita.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana, conviene llegar entre las 10:00 y las 11:00 para encontrar las salas más despejadas, ya que la afluencia aumenta de forma constante desde el mediodía hasta el cierre. Entre semana, el flujo de visitantes se mantiene manejable durante toda la franja de 10:00 a 17:00.
   - q: ¿Cuánto tiempo debería reservar para la visita?
@@ -22,7 +22,7 @@ Balboa Park reúne más de una decena de museos a lo largo de El Prado, y sería
 
 ## Cómo encontrarlo en El Prado
 
-El museo se ubica en el extremo este de El Prado, el principal paseo peatonal del parque, frente al Museo de Us (Museum of Us), al otro lado de la plaza. Desde el centro de visitantes de Balboa Park, cerca de la Torre California, el paseo hasta allí toma unos diez minutos, pasando por el Edificio Botánico y su estanque de nenúfares.
+El museo se ubica en el extremo este de El Prado, el principal paseo peatonal del parque, junto a la fuente Bea Evenson. Desde el centro de visitantes de Balboa Park, en la House of Hospitality, es un paseo corto hacia el este, pasando por el Edificio Botánico y su estanque de nenúfares.
 
 El estacionamiento en Balboa Park es gratuito, pero se llena rápido los fines de semana. Los estacionamientos grandes más cercanos están junto a Village Place y cerca del Spanish Village Art Center, ambos a poca distancia a pie de la entrada del museo.
 
@@ -31,27 +31,27 @@ El estacionamiento en Balboa Park es gratuito, pero se llena rápido los fines d
 La colección permanente se centra especialmente en la geología y la fauna del sur de California y Baja California, lo que la distingue de museos de historia natural más grandes en otros lugares. Entre lo que puede esperar:
 
 - Mamíferos fósiles y reptiles marinos recuperados de yacimientos locales
-- Una sala dedicada a los terremotos y las fallas geológicas de California, con sismógrafos interactivos
+- Coast to Cactus in Southern California, una exploración de los hábitats de la región
 - Exhibiciones sobre extinción centradas en la megafauna de la era del hielo
-- Un laboratorio en funcionamiento donde se puede observar a los especialistas limpiar y montar especímenes
+- Un Living Lab con más de 20 animales vivos de la zona, desde escorpiones hasta lagartijas nocturnas
 
 Las exhibiciones temporales cambian cada varios meses y suelen incluir muestras itinerantes sobre dinosaurios, el antiguo Egipto o la biodiversidad mundial, así que lo que esté en el segundo piso esta primavera no necesariamente seguirá allí el año próximo. Si el motivo de su visita es una exhibición temporal en particular, conviene revisar el sitio web del museo antes de ir.
 
-## El ritual de la terraza de El Prado
+## La terraza de la azotea
 
-Algo que los habituales conocen bien: la terraza del museo, orientada al norte y visible desde el lado del Puente Cabrillo (Cabrillo Bridge), ofrece una vista despejada del puente y del cañón que se extiende debajo, enmarcado por eucaliptos. Es un punto de descanso natural entre las salas de fósiles y el ala del teatro, ideal para que los niños se relajen antes de la siguiente sala.
+Algo que los habituales conocen bien: la terraza de la azotea del museo domina Balboa Park y el horizonte del centro, con vistas al este hasta las montañas y al sur hasta México y la bahía de San Diego. Los visitantes pueden subir durante Nat at Night, la mayoría de los viernes por la noche; el espacio es limitado y se accede por orden de llegada.
 
-El teatro Kaplan del museo proyecta durante todo el día, en rotación, una película de gran formato sobre naturaleza o el espacio, generalmente incluida en el boleto combinado. Vale la pena organizar la visita en torno a una función si viaja con niños pequeños que necesiten un descanso sentados a mitad del recorrido.
+El teatro Kaplan del museo, de pantalla gigante, proyecta durante todo el día películas sobre naturaleza en rotación, incluidas con la entrada de pago. Vale la pena organizar la visita en torno a una función si viaja con niños pequeños que necesiten un descanso sentados a mitad del recorrido.
 
 ## Cuándo ir para evitar las multitudes
 
 Los días de semana son, sin duda, la opción más tranquila, con una afluencia constante y manejable durante toda la franja de 10:00 a 17:00. Los fines de semana son otra historia: el museo permanece tranquilo desde la apertura hasta aproximadamente las 11:00, y luego se va llenando de forma constante desde el mediodía hasta el cierre, a medida que llegan familias y visitantes del parque.
 
-Si el fin de semana es su única opción, llegue justo a las 10:00. Tendrá una hora de salas relativamente despejadas antes de la avalancha del mediodía, sobre todo en la sala de fósiles de la planta baja, donde las multitudes se aglomeran alrededor de los grandes esqueletos montados.
+Si el fin de semana es su única opción, llegue justo a las 10:00. Tendrá una hora de salas relativamente despejadas antes de la avalancha del mediodía, sobre todo en la sala de fósiles del nivel 2, donde las multitudes se aglomeran alrededor de los grandes esqueletos montados.
 
 ## Cómo comprar entradas sin hacer fila
 
-Las entradas se pueden comprar en línea con anticipación o directamente en la puerta, y dada la sólida reputación del museo tanto entre locales como entre turistas, comprarlas con antelación es la opción más sencilla los fines de semana. Los boletos combinados que incluyen funciones de teatro o exhibiciones especiales junto con la entrada general suelen ofrecer mejor relación calidad-precio si planea aprovechar ambas cosas.
+Las entradas se pueden comprar en línea con anticipación o directamente en la puerta, y dada la sólida reputación del museo tanto entre locales como entre turistas, comprarlas con antelación es la opción más sencilla los fines de semana. La entrada general ya incluye las exhibiciones y las películas en pantalla gigante.
 
 No es necesario dejar propina dentro de un museo como este, pero la tienda de regalos y la cafetería cercanas a la entrada aceptan pago con tarjeta y efectivo, como en cualquier otro punto del parque. Si va a visitar varios museos de Balboa Park en el mismo viaje, pregunte en la taquilla por el pase de múltiples museos en lugar de pagar la entrada por separado en cada uno.
 

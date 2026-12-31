@@ -67,14 +67,14 @@ faq:
   - q: When is the quietest time to visit?
     a: On weekdays the calmest window is 10–11pm, which only works on a Friday, because the park closes at 10pm from Monday to Thursday. On weekends, arrive between 8am and 11am — crowds build steadily from 3pm right through closing.
   - q: How do I get to Creek Park without a car?
-    a: Take the Red Line metro to Emirates Towers or ADCB station and grab a short taxi, or arrive by abra/water bus directly along the creek for a more scenic approach.
+    a: Take the Green Line metro to Dubai Healthcare City station, about 10-20 minutes away on foot depending on the gate, or arrive by abra/water bus directly along the creek for a more scenic approach.
   - q: How much time should I plan for a visit?
     a: Budget at least two hours if you want to ride the cable car and let kids explore Children's City without rushing. A full half-day lets you add a picnic and the botanical trails.
   - q: Is there an entrance fee?
     a: The park itself has gated zones, each charging its own small entry fee — the cable car, Children's City, and certain gardens are separate tickets. Prices change occasionally, so confirm at the gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why Creek Park still matters
 
@@ -96,7 +96,7 @@ Bring joggers or cyclists in your group and they'll be glad to know there's a de
 
 ## Getting there
 
-The park sits in Umm Hurair, on the Bur Dubai side of the creek, an easy taxi ride from Downtown or the Dubai Mall area. The nearest metro stops are Emirates Towers or ADCB on the Red Line, but honestly a taxi or the Dubai Water Bus/Abra from the creek itself gets you closer to the gates.
+The park sits in Umm Hurair, on the Bur Dubai side of the creek, an easy taxi ride from Downtown or the Dubai Mall area. The nearest metro stop is Dubai Healthcare City on the Green Line, about 10-20 minutes away on foot depending on the gate; a taxi or the Dubai Water Bus/Abra from the creek itself gets you closer.
 
 Multiple entrances dot the perimeter, Gate 1 near Wonderland is the one most taxi drivers default to, so confirm which section you want before you set off.
 

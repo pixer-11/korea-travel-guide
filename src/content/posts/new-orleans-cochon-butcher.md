@@ -37,12 +37,7 @@ place:
 tags:
   - new orleans
   - grill
-quickAnswer: >-
-  Cochon Butcher is the casual, sandwich-and-charcuterie sibling of Cochon
-  restaurant, tucked in a warehouse-district alley off Tchoupitoulas Street. Go
-  for the muffuletta or the pork belly cubano, order at the counter, and expect
-  a wait at peak lunch hours. It's open daily 11am–10pm, so a late-afternoon
-  visit (2–4pm) is your best shot at a table without a line.
+quickAnswer: Cochon Butcher is the casual, sandwich-and-charcuterie sibling of Cochon restaurant, tucked in a warehouse-district alley off Tchoupitoulas Street. Go for the muffuletta or the Cubano, order at the counter, and expect a wait at peak lunch hours. It's open daily 11am–10pm, so a late-afternoon visit (2–4pm) is your best shot at a table without a line.
 faq:
   - q: How do I get to Cochon Butcher?
     a: It's at 930 Tchoupitoulas St, Ste B, in the Warehouse District — look for the alley entrance rather than a street-facing door. It's walkable from the Convention Center and about 20 minutes on foot from the French Quarter.
@@ -51,12 +46,12 @@ faq:
   - q: Do I need a reservation?
     a: No, it's counter service. Order at the register, take a number, and find a seat at the communal tables or bar.
   - q: What should I order?
-    a: The muffuletta and the pork belly cubano are the standouts, along with boudin balls and whatever wood-fired oyster po'boy is running that day.
+    a: The muffuletta and the Cubano are the standouts, along with boudin balls and whatever wood-fired oyster po'boy is running that day.
   - q: Is it good for a quick bite or a sit-down meal?
     a: Both work. Sandwiches travel well for a quick to-go lunch, but the communal tables and bar make it easy to linger over a plate and a beer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2027-01-01'
 ---
 ## Why Cochon Butcher
 
@@ -77,7 +72,7 @@ If you're coming from the French Quarter, it's roughly a 20-minute walk or a qui
 Everything on the menu leans toward pork, but not exclusively. The counter menu changes slightly over time, so treat these as reliable bets rather than gospel:
 
 - **Muffuletta**, the New Orleans classic, olive salad and cured meats on house bread
-- **Pork belly cubano**, pressed, salty, a little sweet from pickles
+- **Cubano**, smoky pork and ham with melted Swiss cheese
 - **Wood-fired oyster po'boy** (when available), smoky and briny in equal measure
 - **Boudin balls**, crisp outside, rice-and-pork soft inside
 - **Cochon Butcher plate**, a sampler of house charcuterie if you want to graze rather than commit to one sandwich

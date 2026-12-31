@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seoul-zest
-srcHash: 'e333cafeb432'
+srcHash: '7dc149bb4c14'
 title: 'Zest: guía de viaje para Seúl'
 description: 'Zest, en Seúl (Corea del Sur), es uno de los locales del momento: qué es, dónde está y cómo visitarlo.'
 quickAnswer: Zest es un bar de coctelería "zero waste" (cero residuos) situado en el distrito de Gangnam-gu, en Seúl, que actualmente ocupa el puesto n.º 2 en la lista Asia's 50 Best Bars 2026 y ha sido nombrado Mejor Bar de Corea por cuarto año consecutivo. Es conocido por sus destilados y refrescos de elaboración propia, en especial el Jeju Garibaldi a base de hallabong. Conviene reservar con antelación y acudir entre semana para disfrutar de una visita más tranquila y sin prisas. Antes de ir, confirma siempre directamente con el bar los horarios, la dirección y los detalles de la reserva.
 faq:
   - q: ¿Dónde está exactamente Zest?
-    a: Se encuentra en Gangnam-gu, Seúl, cerca de la zona de la estación de Gangnam (línea 2) y la estación de Sinnonhyeon (línea 9). Antes de ir, confirma la dirección precisa y la salida de metro más cercana en la página oficial del bar, ya que estos detalles pueden cambiar.
+    a: Está en 26 Dosan-daero 55-gil, en Gangnam-gu, Seúl. La parada de metro más cercana es la estación Apgujeong Rodeo, de la línea Suin–Bundang, a unos cinco minutos a pie.
   - q: ¿Es necesario reservar?
     a: 'Dado su puesto entre los mejores bares de Asia, sí: conviene considerar la reserva imprescindible, especialmente para las noches de fin de semana. Reserva a través del canal oficial del bar o de una plataforma de confianza.'
   - q: ¿Qué debería pedir?
@@ -28,7 +28,7 @@ Lo que lo distingue es su filosofía "zero waste" (cero residuos). En lugar de t
 
 Zest se encuentra en Gangnam-gu, el reluciente distrito de negocios y vida nocturna del sur de Seúl, conocido por sus torres de oficinas, sus tiendas de lujo y su densa concentración de algunos de los bares y restaurantes más ambiciosos de la ciudad. Gangnam premia a quien se anima a callejear después del anochecer: es un barrio donde, tras puertas sin cartel, se esconden coctelerías en sótanos.
 
-Como la dirección exacta y los detalles de acceso pueden cambiar, conviene confirmar la ubicación actual y la salida de metro más cercana en los canales oficiales de Zest o en una plataforma de reservas fiable antes de salir hacia allí. Las estaciones de Gangnam (línea 2) y Sinnonhyeon (línea 9) son las referencias generales para ubicarse en esta parte del distrito.
+El bar está en 26 Dosan-daero 55-gil. La parada de metro más cercana es la estación Apgujeong Rodeo, de la línea Suin–Bundang, a unos cinco minutos a pie. La estación de Gangnam (línea 2) queda unos 3 km al sur, así que conviene tomar un taxi o el metro si se sale desde allí.
 
 ## Qué esperar dentro
 

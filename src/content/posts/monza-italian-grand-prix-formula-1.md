@@ -10,12 +10,12 @@ pubDate: '2026-07-21'
 tags:
   - monza
   - event
-quickAnswer: The 2026 Italian Grand Prix was set for September 4-6 at the Autodromo Nazionale Monza, just north of Milan. Tickets were sold through Formula1.com and the circuit's official channel. The circuit is easiest to reach by train to Monza station, followed by a shuttle bus or a 20-minute walk through Parco di Monza. Monza is one of the best-attended rounds of the season, and each session day is typically a full day out once security queues are factored in.
+quickAnswer: 'The 2026 Italian Grand Prix was set for September 4-6 at the Autodromo Nazionale Monza, just north of Milan. Tickets were sold through Formula1.com and the circuit''s official channel. The circuit is easiest to reach by train: a race-weekend shuttle bus runs from Monza station, and Biassono–Lesmo Parco on line S7 is the station closest to the circuit. Monza is one of the best-attended rounds of the season, and each session day is typically a full day out once security queues are factored in.'
 faq:
   - q: What are the official dates for the 2026 Italian Grand Prix?
     a: The race weekend was set for September 4-6, 2026, at the Autodromo Nazionale Monza.
   - q: How do I get from Milan to the Monza circuit?
-    a: Take a Trenord regional train from Milano Centrale or Porta Garibaldi to Monza station (about 12-15 minutes), then use the race-weekend shuttle buses to the circuit, or walk about 25-30 minutes through Parco di Monza.
+    a: Take a Trenord regional train from Milano Centrale or Porta Garibaldi to Monza station (about 12-15 minutes), then use the race-weekend shuttle buses to the circuit, which is about 5km away. Line S7 from Milano Porta Garibaldi goes to Biassono–Lesmo Parco, the station closest to the circuit.
   - q: Where should I buy tickets?
     a: Tickets were sold through the official Formula1.com ticketing channel and the Monza circuit's own website. Grandstand seats, especially near the Rettifilo straight, tend to sell out early in the sales window.
   - q: How many days should I plan for the event?
@@ -39,6 +39,7 @@ heroImage:
 eventOffers:
   url: https://www.monzanet.it/en/tickets/
 eventFactsAsked: true
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -48,7 +49,7 @@ The Tifosi turn this into a de facto Ferrari home race, and when a red car wins,
 
 ## Getting there
 
-Monza sits about 15-20 km northeast of Milan, and most visitors base themselves in Milan and day-trip in. From Milano Centrale or Milano Porta Garibaldi, regional trains (Trenord) reach Monza station in roughly 12-15 minutes. From Monza station, dedicated race-weekend shuttle buses serve the circuit gates; alternatively it's a walkable 25-30 minute route through Parco di Monza for those who want to see the park itself.
+Monza sits about 15-20 km northeast of Milan, and most visitors base themselves in Milan and day-trip in. From Milano Centrale or Milano Porta Garibaldi, regional trains (Trenord) reach Monza station in roughly 12-15 minutes. From Monza station, dedicated race-weekend shuttle buses serve the circuit gates; on foot it's more than an hour through Parco di Monza. Line S7 from Milan also stops at Biassono–Lesmo Parco, the station closest to the circuit.
 
 Milan's two airports, Malpensa and Linate, connect to the city by train or bus, and Bergamo Orio al Serio is a viable low-cost alternative about an hour away. Roads around the circuit are gridlocked on race day; official park-and-ride lots are usually signposted well outside the immediate circuit zone, and they beat parking near the track itself.
 

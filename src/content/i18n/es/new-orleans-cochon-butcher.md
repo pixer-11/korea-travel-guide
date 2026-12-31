@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-orleans-cochon-butcher
-srcHash: '57268c532f72'
+srcHash: '1c20184a6fb9'
 title: 'Cochon Butcher: dónde comer en Nueva Orleans (4,8★)'
 description: 'Cochon Butcher es la versión informal, especializada en sándwiches y charcutería, del restaurante Cochon, escondida en un callejón del distrito de los almacenes (Warehouse District), cerca de Tchoupitoulas Street. 4,8★ (2.878 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Cochon Butcher es la versión informal, especializada en sándwiches y charcutería, del restaurante Cochon, escondida en un callejón del distrito de los almacenes (Warehouse District), cerca de Tchoupitoulas Street. Lo mejor es pedir la muffuletta o el cubano de panceta de cerdo en el mostrador, aunque hay que contar con esperar en las horas punta del almuerzo. Abre todos los días de 11:00 a 22:00, así que una visita a media tarde (14:00–16:00) es la mejor opción para conseguir mesa sin hacer cola.
+quickAnswer: Cochon Butcher es la versión informal, especializada en sándwiches y charcutería, del restaurante Cochon, escondida en un callejón del distrito de los almacenes (Warehouse District), cerca de Tchoupitoulas Street. Lo mejor es pedir la muffuletta o el cubano en el mostrador, aunque hay que contar con esperar en las horas punta del almuerzo. Abre todos los días de 11:00 a 22:00, así que una visita a media tarde (14:00–16:00) es la mejor opción para conseguir mesa sin hacer cola.
 faq:
   - q: ¿Cómo se llega a Cochon Butcher?
     a: Está en 930 Tchoupitoulas St, Ste B, en el Warehouse District; hay que buscar la entrada del callejón en lugar de una puerta sobre la calle. Se puede ir caminando desde el Convention Center, y desde el Barrio Francés (French Quarter) el trayecto a pie es de unos 20 minutos.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hace falta reserva?
     a: 'No: el servicio es en mostrador. Se pide en la caja, se toma un número y se busca sitio en las mesas comunales o en la barra.'
   - q: ¿Qué conviene pedir?
-    a: La muffuletta y el cubano de panceta de cerdo son los platos destacados, junto con las bolas de boudin y el po'boy de ostras a la parrilla de leña que toque ese día.
+    a: La muffuletta y el cubano son los platos destacados, junto con las bolas de boudin y el po'boy de ostras a la parrilla de leña que toque ese día.
   - q: ¿Es buena opción para comer algo rápido o para una comida más tranquila?
     a: Sirve para ambas cosas. Los sándwiches se transportan bien para un almuerzo rápido para llevar, pero las mesas comunales y la barra invitan a quedarse un rato con un plato y una cerveza.
 ---
@@ -37,7 +37,7 @@ Desde el Barrio Francés (French Quarter), el trayecto es de unos 20 minutos a p
 Casi todo en el menú gira en torno al cerdo, aunque no de forma exclusiva. La carta del mostrador cambia un poco con el tiempo, así que estas son apuestas seguras más que reglas fijas:
 
 - **Muffuletta**, el clásico de Nueva Orleans, con ensalada de aceitunas y embutidos curados sobre pan de la casa
-- **Cubano de panceta de cerdo**, prensado, salado y algo dulce por los encurtidos
+- **Cubano**, cerdo ahumado y jamón con queso suizo fundido
 - **Po'boy de ostras a la parrilla de leña** (cuando lo hay), ahumado y salado a partes iguales
 - **Bolas de boudin**, crujientes por fuera y tiernas por dentro, de arroz y cerdo
 - **Plato Cochon Butcher**, una selección de charcutería de la casa para quienes prefieren picar en vez de decidirse por un solo sándwich

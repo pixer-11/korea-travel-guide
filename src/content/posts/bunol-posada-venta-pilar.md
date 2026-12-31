@@ -48,16 +48,16 @@ faq:
   - q: Do I need a reservation at Posada Venta Pilar?
     a: It's not essential on quiet weekdays, but booking ahead is strongly recommended for weekend lunches and especially around late-August Tomatina dates, when the restaurant fills quickly.
   - q: How do I get to Buñol without a car?
-    a: Take the Cercanías C-3 train from Valencia Nord station; the journey takes under an hour and Buñol's station is a 10–15 minute walk from the restaurant.
+    a: Take the Cercanías C-3 train from València Font de Sant Lluís station, which a C-6 train links with València Nord; the journey takes under an hour and Buñol's station is about 5 minutes' walk from the restaurant.
   - q: What should I order?
     a: The arroz al horno (baked rice) is the signature dish, alongside local cured meats and cheeses as starters; ask if a menú del día (fixed lunch menu) is available for the best value.
   - q: Is this a touristy spot or a local favorite?
     a: It's a well-known, well-visited address rather than an off-the-radar find. Expect a mix of travelers and locals, especially busy around the Tomatina festival.
   - q: What else is nearby worth combining with a meal here?
-    a: Buñol Castle and the old town bridge are a short walk away, and the Museo del Tomate is worth a stop if you're visiting around festival season.
+    a: Buñol Castle and the old town bridge are a short walk away, and the Museo de la Tomatina is worth a stop if you're visiting around festival season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-01'
 ---
 You smell the place before you see the sign properly, woodsmoke, simmering sofrito, something with rabbit or duck braising slow. Posada Venta Pilar sits on Av. Pérez Galdós, one of the roads feeding into central Buñol from the direction of Valencia, and the building itself tells you what it is before anyone hands you a menu: thick stone walls, a beamed ceiling gone dark with age, an inner courtyard where the light falls in a single bright rectangle across worn paving.
 
@@ -75,7 +75,7 @@ If there's a fixed lunch menu (menú del día) running that day, it's usually th
 
 ## Getting there
 
-Buñol sits about 40km west of Valencia city, and the easiest approach without a car is the Cercanías C-3 train from Valencia Nord station, which drops you at Buñol's own station in under an hour. From the station it's a walk of roughly 10–15 minutes into town, following signs toward the historic center and Av. Pérez Galdós. If you're driving, there's usually street parking nearby, though it tightens considerably during festival weekends.
+Buñol sits about 40km west of Valencia city, and the easiest approach without a car is the Cercanías C-3 train from València Font de Sant Lluís station (reached from València Nord on a C-6 train), which drops you at Buñol's own station in under an hour. From the station it's a walk of about 5 minutes into town, following signs toward the historic center and Av. Pérez Galdós. If you're driving, there's usually street parking nearby, though it tightens considerably during festival weekends.
 
 ## When to go
 
@@ -91,4 +91,4 @@ Order in simple Spanish if you can, "la ración de jamón" or "el menú del día
 
 ## Nearby to pair with your meal
 
-Buñol Castle, the Moorish-Christian fortress overlooking the town, is close enough to fold into the same visit, as is the small but worthwhile Museo del Tomate if you're here around Tomatina season and want the festival's backstory before or after you eat.
+Buñol Castle, the Moorish-Christian fortress overlooking the town, is close enough to fold into the same visit, as is the small but worthwhile Museo de la Tomatina if you're here around Tomatina season and want the festival's backstory before or after you eat.

@@ -58,35 +58,21 @@ quickAnswer: >-
   especially on weekends.
 faq:
   - q: Where exactly is Little India Arcade and how do I get there?
-    a: >-
-      It's at 48 Serangoon Rd, #02-07, inside a row of 1920s shophouses. The
-      easiest route is on foot from Little India MRT station (Downtown and North
-      East Lines), a couple of minutes' walk along Serangoon Road.
+    a: 'It''s at 48 Serangoon Rd, #02-07, inside a row of shophouses built in 1913. The easiest route is on foot from Little India MRT station (Downtown and North East Lines), a couple of minutes'' walk along Serangoon Road.'
   - q: What are the opening hours?
-    a: >-
-      It's open every day from 9am to 10pm, with no variation by day of the
-      week, so you don't need to plan around an early closing.
+    a: It's open every day from 9am to 10pm, with no variation by day of the week, so you don't need to plan around an early closing.
   - q: How long should I spend there?
-    a: >-
-      Most visitors need 30 to 45 minutes to walk the stalls. It pairs well with
-      a longer loop that includes Sri Veeramakaliamman Temple and Campbell Lane
-      nearby.
+    a: Most visitors need 30 to 45 minutes to walk the stalls. It pairs well with a longer loop that includes Sri Veeramakaliamman Temple and Campbell Lane nearby.
   - q: Is it touristy or do locals actually shop there?
-    a: >-
-      It's a well-known stop for visitors, but the flower, spice and textile
-      stalls serve real daily needs for people in the neighbourhood too, so
-      you'll see both locals and tourists browsing side by side.
+    a: It's a well-known stop for visitors, but the flower, spice and textile stalls serve real daily needs for people in the neighbourhood too, so you'll see both locals and tourists browsing side by side.
   - q: What's nearby if I want to eat afterward?
-    a: >-
-      Tekka Centre hawker complex is at the other end of Serangoon Road, and
-      Race Course Road, a short walk away, has several well-established
-      banana-leaf restaurants.
+    a: Tekka Centre hawker complex is just across Serangoon Road, and Race Course Road, a short walk away, has several well-established banana-leaf restaurants.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-01'
 ---
 
-Walk in from Serangoon Road and the street noise drops almost immediately. The building dates to the 1920s, a row of shophouses joined under one roof, and the narrow aisles inside still feel like several separate shops pushed up against each other rather than one planned mall. That's more or less what it is: dozens of small, independently run stalls sharing corridors barely wide enough for two people to pass.
+Walk in from Serangoon Road and the street noise drops almost immediately. The building dates to 1913, a row of shophouses joined under one roof, and the narrow aisles inside still feel like several separate shops pushed up against each other rather than one planned mall. That's more or less what it is: dozens of small, independently run stalls sharing corridors barely wide enough for two people to pass.
 
 ## What's actually inside
 
@@ -102,7 +88,7 @@ Nothing here is curated for tourists first. You'll see aunties buying garlands f
 
 ## The building itself
 
-Little India Arcade occupies part of a conservation shophouse block, and it's worth slowing down to notice the architecture rather than only the goods. Five-foot ways, timber shutters and airwells between units are original to the period, even where the shopfronts have been modernised. It's a rare chance in this part of Singapore to walk through a functioning early-20th-century market building rather than a restored, roped-off version of one.
+Little India Arcade occupies part of a conservation shophouse block, and it's worth slowing down to notice the architecture rather than only the goods. Five-foot ways, timber shutters and airwells between units are original to the period, even where the shopfronts have been modernised. It's a chance to walk through early-20th-century shophouses that were restored in the mid-1990s and are still in everyday use.
 
 ## Garland-making at the flower stalls
 
@@ -110,7 +96,7 @@ The flower stalls are the arcade's clearest link to daily ritual rather than ret
 
 ## Getting there and getting your bearings
 
-The arcade sits at 48 Serangoon Rd, a short walk from Little India MRT station (Downtown and North East Lines); take an exit toward Serangoon Road and you'll see the shophouse row within a couple of minutes. Sri Veeramakaliamman Temple, one of the district's oldest Hindu temples, is close enough to combine with the arcade in a single loop. Tekka Centre, a wet market and hawker centre, sits at the other end of Serangoon Road if you want a food stop after browsing.
+The arcade sits at 48 Serangoon Rd, a short walk from Little India MRT station (Downtown and North East Lines); take an exit toward Serangoon Road and you'll see the shophouse row within a couple of minutes. Sri Veeramakaliamman Temple, one of the district's oldest Hindu temples, is close enough to combine with the arcade in a single loop. Tekka Centre, a wet market and hawker centre, sits just across Serangoon Road if you want a food stop after browsing.
 
 ## When to go
 

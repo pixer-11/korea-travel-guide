@@ -73,12 +73,12 @@ faq:
   - q: When is HortPark quietest?
     a: Between 7am and 8am or after 10pm, on any day of the week. The stretch to avoid is 10am–9pm on weekends, when it gets noticeably busier with families and Southern Ridges walkers.
   - q: How do I get to HortPark without a car?
-    a: The nearest MRT stations are Redhill (East-West Line) and Telok Blangah (Circle Line), each about a 15-20 minute walk away. A taxi or ride-hail drop-off at Hyderabad Road is faster.
+    a: The nearest MRT station is Labrador Park (Circle Line), about a 15-20 minute walk away. A taxi or ride-hail drop-off at Hyderabad Road is faster.
   - q: Can I combine HortPark with other attractions nearby?
     a: Yes, it sits at one end of the Southern Ridges trail, which connects to Mount Faber, Telok Blangah Hill Park, and Kent Ridge Park, making it a natural start or end point for a longer walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 HortPark sits on a sloped stretch of land off Hyderabad Road, wedged between the Alexandra Arch and the start of the Southern Ridges trail system. It doesn't look like a typical Singapore park from the entrance: no single sweeping lawn, but a series of themed garden "rooms" stepped down the hillside, each demonstrating a different landscaping style. That layout is deliberate. This is the National Parks Board's hub for home gardening ideas, and it's built to be walked slowly, plot by plot.
 
@@ -102,7 +102,7 @@ If you want the plots largely to yourself, both early weekday mornings and weeke
 
 ## Getting there and connecting onward
 
-HortPark sits right at the Alexandra Arch end of the Southern Ridges, the elevated walking trail that links Mount Faber, Telok Blangah Hill Park, and Kent Ridge Park. Many visitors treat it as a starting or finishing point for a longer Southern Ridges walk rather than a standalone stop. The nearest MRT options are Redhill and Telok Blangah stations on the East-West and Circle lines respectively, both a walk of around 15-20 minutes, so a taxi or ride-hail drop-off at Hyderabad Road is often more practical if you're short on time.
+HortPark sits right at the Alexandra Arch end of the Southern Ridges, the elevated walking trail that links Mount Faber, Telok Blangah Hill Park, and Kent Ridge Park. Many visitors treat it as a starting or finishing point for a longer Southern Ridges walk rather than a standalone stop. The nearest MRT station is Labrador Park on the Circle Line, a walk of around 15-20 minutes, so a taxi or ride-hail drop-off at Hyderabad Road is often more practical if you're short on time.
 
 ## Making the most of a short visit
 

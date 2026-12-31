@@ -23,59 +23,33 @@ gallery:
 place:
   id: ChIJWeBrw1kFBDQRbw_J94TuETE
   name: Sheung Yiu Folk Museum
-  address: 'Sai Kung, New Territories, Hong Kong'
+  address: Sai Kung, New Territories, Hong Kong
   rating: 4.1
   userRatingsTotal: 659
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3535869437322792815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3535869437322792815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.392597199999997
   lng: 114.321373
   phone: +852 2792 6365
-  openingHours:
-    - 'Monday: 10:00 AM – 6:00 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 10:00 AM – 6:00 PM'
-    - 'Thursday: 10:00 AM – 6:00 PM'
-    - 'Friday: 10:00 AM – 6:00 PM'
-    - 'Saturday: 10:00 AM – 6:00 PM'
-    - 'Sunday: 10:00 AM – 6:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - sai kung
   - museum
-quickAnswer: >-
-  Sheung Yiu Folk Museum sits in Sai Kung Country Park in the New Territories,
-  near Pak Tam Chung. It's a small, free-to-enter recreation of an 1800s Hakka
-  walled village with original farming tools and household objects, best visited
-  on a weekday morning when the site is nearly empty. Allow 30–45 minutes; it's
-  open daily except Tuesdays, 10am to 6pm.
+quickAnswer: Sheung Yiu Folk Museum sits in Sai Kung Country Park in the New Territories, near Pak Tam Chung. It's a small, free-to-enter recreation of an 1800s Hakka walled village with original farming tools and household objects, best visited on a weekday morning when the site is nearly empty. Allow 30–45 minutes; it's closed on Tuesdays and opens 10am to 6pm from March to September and 10am to 5pm from October to February.
 faq:
   - q: Is Sheung Yiu Folk Museum on Lantau Island?
-    a: >-
-      No. It's in Sai Kung Country Park in the New Territories. If you
-      specifically want Lantau, look at Tai O fishing village or the Big Buddha
-      instead.
+    a: No. It's in Sai Kung Country Park in the New Territories. If you specifically want Lantau, look at Tai O fishing village or the Big Buddha instead.
   - q: How do I get to Sheung Yiu Folk Museum?
-    a: >-
-      Take a bus or taxi to Sai Kung town, then a minibus to Pak Tam Chung. From
-      there it's a flat, roughly 20-minute walk along a paved path to the museum
-      entrance.
+    a: Take a bus or taxi to Sai Kung town, then a minibus to Pak Tam Chung. From there it's a flat, roughly 20-minute walk along a paved path to the museum entrance.
   - q: How much does it cost and how long should I spend there?
-    a: >-
-      Entry is free. Most visitors spend 30 to 45 minutes walking through the
-      restored village buildings and reading the exhibits.
+    a: Entry is free. Most visitors spend 30 to 45 minutes walking through the restored village buildings and reading the exhibits.
   - q: What days is it open?
-    a: >-
-      It's open 10am to 6pm every day except Tuesday, when it's closed. Confirm
-      hours before visiting, especially around public holidays.
+    a: It's open every day except Tuesday, from 10am to 6pm between March and September and to 5pm between October and February. It opens on Tuesdays that are public holidays and closes for the first two days of Chinese New Year.
   - q: When is the best time to avoid crowds?
-    a: >-
-      It's generally quiet since it's not a major tourist draw, but weekday
-      mornings right after the 10am opening are the calmest, especially compared
-      to weekends when nearby hiking trails bring more foot traffic.
+    a: It's generally quiet since it's not a major tourist draw, but weekday mornings right after the 10am opening are the calmest, especially compared to weekends when nearby hiking trails bring more foot traffic.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-01'
 ---
 
 Sheung Yiu Folk Museum is in Sai Kung Country Park, in the New Territories, near the Pak Tam Chung entrance to the park.
@@ -88,13 +62,13 @@ Inside the low, tile-roofed buildings you'll find the rooms laid out as a workin
 
 ## Getting there
 
-The museum sits inside Sai Kung Country Park, reached via the MacLehose Trail's Stage 2 or by road from Sai Kung town. Most visitors combine it with a walk from Pak Tam Chung, where minibuses from Sai Kung town (routes running from the Sai Kung bus terminus) drop off near the park entrance.
+The museum sits inside Sai Kung Country Park, on the Pak Tam Chung Nature Trail, a short bus ride from Sai Kung town. Most visitors combine it with a walk from Pak Tam Chung, where minibuses from Sai Kung town (routes running from the Sai Kung bus terminus) drop off near the park entrance.
 
 From Pak Tam Chung it's a flat, easy walk of about 20 minutes along a paved path to reach the museum. There's no MTR station nearby; the practical route from Hong Kong Island or Kowloon is bus or taxi to Sai Kung town, then minibus onward.
 
 ## When to go
 
-The museum runs 10am to 6pm every day except Tuesday, when it's closed entirely. Because it's under-the-radar compared with Hong Kong's bigger museums, you're unlikely to encounter real crowds at any hour, but weekday mornings right after opening are your quietest bet.
+The museum opens at 10am and closes at 6pm from March to September and 5pm from October to February. It is closed on Tuesdays, except public holidays. Because it's under-the-radar compared with Hong Kong's bigger museums, you're unlikely to encounter real crowds at any hour, but weekday mornings right after opening are your quietest bet.
 
 Weekends bring more foot traffic since the surrounding country park is a popular hiking start point, especially for people heading onward to High Island Reservoir or the East Dam. If you want the museum to yourself, arrive on a weekday.
 

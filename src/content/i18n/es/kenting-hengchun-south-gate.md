@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kenting-hengchun-south-gate
-srcHash: '000a536d1f65'
+srcHash: '7a2a3195e3ef'
 title: 'Puerta Sur de Hengchun: Guía de viaje a Kenting (4,3★)'
 description: 'La Puerta Sur de Hengchun (恆春南門) es una de las cuatro puertas de la dinastía Qing que aún se conservan en Hengchun, situada en medio de una concurrida rotonda en la carretera de acceso a Kenting. 4,3★ (2.590 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Puerta Sur de Hengchun (恆春南門) es una de las cuatro puertas de la dinastía Qing que aún se conservan en Hengchun, situada en medio de una concurrida rotonda en la carretera de acceso a Kenting. La entrada es gratuita, permanece abierta las 24 horas y merece una parada de 15 a 20 minutos; el mejor momento es al atardecer, cuando queda iluminada contra el cielo. La mayoría de los visitantes la combina con un paseo por las murallas del casco antiguo de Hengchun, a poca distancia en coche.
+quickAnswer: La Puerta Sur de Hengchun (恆春南門) es una de las cuatro puertas de la dinastía Qing que aún se conservan en Hengchun, situada en medio de una concurrida rotonda en la carretera de acceso a Kenting. La entrada es gratuita, permanece abierta las 24 horas y merece una parada de 15 a 20 minutos; el mejor momento es al atardecer, cuando queda iluminada contra el cielo. La mayoría de los visitantes la combina con un paseo por las murallas del casco antiguo de Hengchun, a poca distancia a pie.
 faq:
   - q: ¿Hay que pagar entrada para visitar la Puerta Sur de Hengchun?
     a: No; se trata de un monumento público situado en medio de una rotonda, de acceso libre y gratuito en todo momento.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega a la Puerta Sur de Hengchun sin coche?
     a: Los autobuses de Kenting Express y de la compañía del condado de Pingtung paran en el pueblo de Hengchun, a poca distancia a pie de la puerta. Aun así, la mayoría de los viajeros independientes alquila una moto o un coche, ya que el monumento se encuentra sobre la carretera principal de acceso a Kenting.
   - q: ¿Qué más hay cerca?
-    a: Las murallas del casco antiguo de Hengchun y sus otras puertas conservadas (Este y Oeste) están a poca distancia a pie o en coche, junto con varios restaurantes locales en el pueblo de Hengchun.
+    a: Las murallas del casco antiguo de Hengchun y sus otras tres puertas conservadas (Este, Oeste y Norte) están a poca distancia a pie o en coche, junto con varios restaurantes locales en el pueblo de Hengchun.
 ---
 
 ## Por qué merece la parada
@@ -46,7 +46,7 @@ Para la mayoría de los viajeros, esta parada se sitúa entre la estación de al
 
 ## Combinarla con el casco antiguo de Hengchun
 
-La puerta es solo una pequeña parte de una parada más completa y poco valorada de lo que merece. Las antiguas murallas de Hengchun, algunos tramos de baluarte y las otras dos puertas que aún se conservan (la Este y la Oeste) están todas a poca distancia, a pie o en coche.
+La puerta es solo una pequeña parte de una parada más completa y poco valorada de lo que merece. Las antiguas murallas de Hengchun, algunos tramos de baluarte y las otras tres puertas que aún se conservan (la Este, la Oeste y la Norte) están todas a poca distancia, a pie o en coche.
 
 Conviene reservar entre 30 y 45 minutos si se quiere ver algo más que la Puerta Sur: tiempo suficiente para caminar por un tramo de la muralla antigua y tomar algo en alguna de las pequeñas tiendas cerca del centro del casco histórico.
 

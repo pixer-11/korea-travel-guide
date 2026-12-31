@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: little-india-little-india-arcade
-srcHash: '8d748520febd'
+srcHash: '77243639e852'
 title: 'Little India Arcade: Guía de viaje (4.3★)'
 description: 'Little India Arcade es un mercado cubierto de pequeñas tiendas en Serangoon Road, en Little India, Singapur, abierto todos los días de 9:00 a 22:00. 4.3★ (2,334 reseñas): opiniones de visitantes, horarios y consejos.'
 quickAnswer: Little India Arcade es un mercado cubierto de pequeñas tiendas en Serangoon Road, en Little India, Singapur, abierto todos los días de 9:00 a 22:00. Conviene verlo como una parada de 30 a 45 minutos para curiosear entre guirnaldas, especias, saris e incienso, más que como una "atracción" en sí misma, y encaja bien dentro de un paseo por el barrio circundante. Es un lugar conocido, no un hallazgo secreto, así que hay que contar con la presencia de otros visitantes, sobre todo los fines de semana.
 faq:
   - q: ¿Dónde está exactamente Little India Arcade y cómo se llega?
-    a: 'Se encuentra en 48 Serangoon Rd, #02-07, dentro de una hilera de casas-tienda de la década de 1920. La forma más sencilla de llegar es a pie desde la estación de metro Little India MRT (líneas Downtown y North East), a un par de minutos caminando por Serangoon Road.'
+    a: 'Se encuentra en 48 Serangoon Rd, #02-07, dentro de una hilera de casas-tienda construidas en 1913. La forma más sencilla de llegar es a pie desde la estación de metro Little India MRT (líneas Downtown y North East), a un par de minutos caminando por Serangoon Road.'
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días de 9:00 a 22:00, sin variaciones según el día de la semana, así que no hace falta planificar la visita pensando en un cierre anticipado.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -15,10 +15,10 @@ faq:
   - q: ¿Es un lugar turístico o también compran allí los vecinos?
     a: Es una parada muy conocida entre los visitantes, pero los puestos de flores, especias y textiles también cubren necesidades cotidianas reales de la gente del barrio, así que se ven locales y turistas curioseando codo con codo.
   - q: ¿Qué hay cerca para comer después?
-    a: El complejo de puestos de comida Tekka Centre está en el otro extremo de Serangoon Road, y Race Course Road, a un corto paseo, cuenta con varios restaurantes de hoja de banana ya consolidados.
+    a: El complejo de puestos de comida Tekka Centre está justo al otro lado de Serangoon Road, y Race Course Road, a un corto paseo, cuenta con varios restaurantes de hoja de banana ya consolidados.
 ---
 
-Al entrar desde Serangoon Road, el ruido de la calle desaparece casi de inmediato. El edificio data de la década de 1920 —una hilera de casas-tienda (shophouses) unidas bajo un mismo techo— y sus pasillos estrechos todavía dan la sensación de ser varias tiendas independientes pegadas unas a otras, más que un centro comercial planificado. Y en esencia es justamente eso: decenas de puestos pequeños, gestionados de forma independiente, que comparten corredores apenas lo bastante anchos para que pasen dos personas.
+Al entrar desde Serangoon Road, el ruido de la calle desaparece casi de inmediato. El edificio data de 1913 —una hilera de casas-tienda (shophouses) unidas bajo un mismo techo— y sus pasillos estrechos todavía dan la sensación de ser varias tiendas independientes pegadas unas a otras, más que un centro comercial planificado. Y en esencia es justamente eso: decenas de puestos pequeños, gestionados de forma independiente, que comparten corredores apenas lo bastante anchos para que pasen dos personas.
 
 ## Qué hay realmente dentro
 
@@ -34,7 +34,7 @@ Aquí nada está pensado primero para el turista. Es habitual ver a una señora 
 
 ## El edificio en sí
 
-Little India Arcade ocupa parte de un bloque de casas-tienda protegido, y merece la pena aminorar el paso para fijarse en la arquitectura y no solo en la mercancía. Los soportales (five-foot ways), las contraventanas de madera y los patios de luz entre las unidades son originales de la época, incluso donde las fachadas se han modernizado. Es una oportunidad poco común en esta parte de Singapur para recorrer un mercado en funcionamiento de principios del siglo XX, en lugar de una versión restaurada y acordonada de uno.
+Little India Arcade ocupa parte de un bloque de casas-tienda protegido, y merece la pena aminorar el paso para fijarse en la arquitectura y no solo en la mercancía. Los soportales (five-foot ways), las contraventanas de madera y los patios de luz entre las unidades son originales de la época, incluso donde las fachadas se han modernizado. Es una oportunidad de recorrer unas casas-tienda de principios del siglo XX que se restauraron a mediados de la década de 1990 y que todavía se usan a diario.
 
 ## La elaboración de guirnaldas en los puestos de flores
 
@@ -46,7 +46,7 @@ Estas guirnaldas las compran tanto los vecinos del barrio, para visitas al templ
 
 El arcade se encuentra en el 48 de Serangoon Rd, a poca distancia a pie de la estación de metro Little India MRT (líneas Downtown y North East); basta con tomar la salida hacia Serangoon Road para ver la hilera de casas-tienda en apenas un par de minutos. El templo Sri Veeramakaliamman, uno de los templos hindúes más antiguos del barrio, está lo bastante cerca como para combinarlo con el arcade en un mismo recorrido.
 
-El Tekka Centre, un mercado húmedo y centro de puestos de comida (hawker centre), se encuentra en el otro extremo de Serangoon Road, ideal como parada para comer después de la visita.
+El Tekka Centre, un mercado húmedo y centro de puestos de comida (hawker centre), se encuentra justo al otro lado de Serangoon Road, ideal como parada para comer después de la visita.
 
 ## Cuándo ir
 

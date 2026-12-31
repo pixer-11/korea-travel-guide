@@ -1,6 +1,6 @@
 ---
 title: 'Kenting National Forest Recreation Area: Travel Guide (4.7★)'
-description: Kenting National Forest Recreation Area is a limestone-and-jungle park on the edge of Kenting Village, open daily 8am–5pm, best explored in 2-3 hours along its raised boardwalks through coral-rock caves and banyan-root tunnels. 4.7★ (2,249 reviews). What visitors say, hours, and tips.
+description: Kenting National Forest Recreation Area is a limestone-and-jungle park above Kenting Village, open 8am–5pm every day but Lunar New Year's Eve, best explored in 2-3 hours along its raised boardwalks through coral-rock caves and banyan-root tunnels. 4.7★ (2,249 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
 category: attraction
@@ -56,26 +56,26 @@ place:
 tags:
   - kenting
   - park
-quickAnswer: Kenting National Forest Recreation Area is a limestone-and-jungle park on the edge of Kenting Village, open daily 8am–5pm, best explored in 2-3 hours along its raised boardwalks through coral-rock caves and banyan-root tunnels. Go on a weekday, or before 9am on weekends, to beat the tour-bus crowds that build between 10am and 4pm. Wear grippy shoes. The karst terrain is slick and uneven even on the marked paths.
+quickAnswer: Kenting National Forest Recreation Area is a limestone-and-jungle park above Kenting Village, open 8am–5pm every day but Lunar New Year's Eve, best explored in 2-3 hours along its raised boardwalks through coral-rock caves and banyan-root tunnels. Go on a weekday, or before 9am on weekends, to beat the tour-bus crowds that build between 10am and 4pm. Wear grippy shoes. The karst terrain is slick and uneven even on the marked paths.
 faq:
   - q: How long does it take to visit Kenting National Forest Recreation Area?
     a: Plan for 2–3 hours to walk the main boardwalk loop, explore the caves, and reach the High Point Observation Deck without rushing.
   - q: When is the quietest time to visit?
     a: Weekdays are calm throughout the 8am–5pm opening hours. On weekends, arrive between 8am and 9am. After that, 10am to 4pm gets crowded with tour groups.
   - q: How do I get there without a car?
-    a: It's a 15–20 minute walk from most Kenting Village guesthouses, or take the Kenting Express or local Pingtung buses to Kenting Village and walk uphill to the entrance on Gongyuan Road.
+    a: Take local bus 8248 to the Kenting Park stop (墾丁公園). If you arrive on the Kenting Express, change to it at the Kenting archway. Walking means about 4km of hill road from the archway.
   - q: What should I wear or bring?
     a: Wear closed, grippy shoes. The limestone and coral rock sections can be slick, even where boardwalks are provided. Bring water, as shade thins out in open sections.
   - q: Is it suitable for young kids or strollers?
     a: Most of the loop is walkable for kids, but some cave passages and stone steps are low-clearance and uneven, making strollers impractical in places.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-This isn't a beach park. It's raised coral limestone draped in banyan roots and humid jungle. Millions of years ago this was reef; now it's a forest of fig trees clinging to karst outcrops, honeycombed with caves you walk straight through.
+This isn't a beach park. It's raised coral limestone draped in banyan roots and humid jungle. This was once reef; now it's a forest of fig trees clinging to karst outcrops, honeycombed with caves you walk straight through.
 
 The payoff is the contrast: ten minutes from Kenting's surf shops and night market, you're suddenly under a canopy so dense the light goes green, with cicadas loud enough to drown out conversation.
 
@@ -83,7 +83,7 @@ The payoff is the contrast: ten minutes from Kenting's surf shops and night mark
 
 The park is a loop of boardwalks and stone steps threading through several named features, not a single trail to one viewpoint.
 
-- **Yin-Yang Cave** and **Fairy Cave**. Walk-through limestone caverns, cool and dripping even at midday
+- **Silver Dragon Cave** and **Fairy Cave**. Walk-through limestone caverns, cool and dripping even at midday
 - **Giant banyan root systems** that have swallowed the rock, some old enough to form natural arches
 - A **High Point Observation Deck** with a rare vantage over the Bashi Channel and, on clear days, out toward the Pacific
 - Stretches of raw coral rock underfoot, pitted and sharp where the boardwalk gives way to natural surface
@@ -92,15 +92,15 @@ Budget two to three hours if you want to see the caves, climb to the lookout, an
 
 ## Getting there
 
-The park sits right at the southern edge of Kenting Village on Gongyuan Road, close enough to walk from most Kenting guesthouses in 15–20 minutes.
+The park sits on Gongyuan Road in the hills above Kenting Village, about 4km of uphill road from the Kenting archway.
 
-If you're coming from Hengchun or Kaohsiung, the Kenting Express bus and local Pingtung county buses both stop in Kenting Village; from the bus stop it's a short walk uphill to the entrance. Scooters are the most common way locals and visitors get around this stretch of the peninsula, and there's parking at the gate if you're driving.
+Local bus 8248 runs to the Kenting Park stop (墾丁公園) for the park. Catch it at Hengchun bus transfer station, or, coming from Kaohsiung, change to it at the Kenting archway. Scooters are the most common way locals and visitors get around this stretch of the peninsula, and there's parking at the gate if you're driving.
 
 There's no MRT or rail link this far south, Kaohsiung is the nearest major transit hub, roughly two hours away by road.
 
 ## When to go
 
-The park keeps steady hours daily, 8am to 5pm, with no weekly closure. Plan your visit around the crowd pattern instead of the calendar.
+The park keeps steady hours, 8am to 5pm, with no weekly closure. It does close on Lunar New Year's Eve (5 February in 2027). Plan your visit around the crowd pattern instead of the calendar.
 
 Weekdays stay calm across the entire day. Weekends are a different story: things fill up fast once tour buses arrive, and 10am to 4pm is when the boardwalks feel genuinely congested.
 
@@ -115,8 +115,8 @@ This is a well-known, well-visited stop on the Kenting circuit, not a hidden poc
 - **Go early or go midweek.** The quietest window is any weekday during full opening hours, or the 8–9am slot on weekends before tour groups arrive.
 - **Pay at the gate.** Entrance fees here are typically cash or card at a staffed booth. Bring small NT$ bills just in case card machines are down.
 - **Wear real shoes.** The coral rock sections get polished and slippery, especially after rain; flip-flops are a common regret here.
-- **Don't rush the caves.** Yin-Yang Cave and Fairy Cave are the parts people skip past, slow down, your eyes need a minute to adjust to the dark.
-- **Combine it with the village.** Most visitors pair this with a wander through Kenting's main strip afterward. It's close enough to do both in one afternoon without needing to move your scooter.
+- **Don't rush the caves.** Silver Dragon Cave and Fairy Cave are the parts people skip past, slow down, your eyes need a minute to adjust to the dark.
+- **Combine it with the village.** Most visitors pair this with a wander through Kenting's main strip afterward. The two are about 10 minutes apart, so both fit in one afternoon.
 
 The mistake most first-timers make is treating this as a quick photo stop on the way to the beach. Budget the full two hours, and you'll actually see why it's rated as highly as it is.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: paihia-paihia-wharf
-srcHash: '47b0f92a0150'
+srcHash: 'd77e88f6ad4e'
 title: 'Muelle de Paihia (Paihia Wharf): guía de viaje (4.6★)'
 description: 'El muelle de Paihia es el principal punto de salida de barcos en Paihia, en la Bahía de las Islas: de aquí zarpan los ferris de pasajeros a Russell y la mayoría de los cruceros a Hole in the Rock, para ver delfines o recorrer las islas. Con 4.6★ (2,611 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.'
-quickAnswer: El muelle de Paihia es el principal punto de salida de barcos en Paihia, en la Bahía de las Islas. De aquí zarpan los ferris de pasajeros a Russell y la mayoría de los cruceros a Hole in the Rock, para ver delfines o recorrer las islas. Figura como abierto las 24 horas, aunque cada salida se rige por el horario de su propio operador. En verano conviene reservar plaza con antelación y llegar al embarcadero antes de la hora de embarque.
+quickAnswer: El muelle de Paihia es el principal punto de salida de barcos en Paihia, en la Bahía de las Islas. De aquí zarpan los ferris de pasajeros a Russell y la mayoría de los cruceros a Hole in the Rock, para ver delfines o recorrer las islas. Cada salida se rige por el horario de su propio operador. En verano conviene reservar plaza con antelación y llegar al embarcadero antes de la hora de embarque.
 faq:
   - q: ¿Cómo se llega a Russell desde el muelle de Paihia?
-    a: En el ferri de pasajeros que sale del propio muelle. La travesía dura apenas unos minutos y termina en The Strand, en Russell. Si viaja con coche, deberá tomar en su lugar el ferri de vehículos que une Opua con Okiato.
+    a: En el ferri de pasajeros que sale del propio muelle. La travesía dura unos 15 minutos y termina en The Strand, en Russell. Si viaja con coche, deberá tomar en su lugar el ferri de vehículos que une Opua con Okiato.
   - q: ¿Qué excursiones salen del muelle de Paihia?
     a: 'La mayoría de las grandes excursiones de la Bahía de las Islas: los cruceros a Hole in the Rock, en el cabo Brett; las salidas para avistar delfines; los ferris y cruceros a la isla de Urupukapuka; los chárteres de vela y de pesca, y los taxis acuáticos. Puede reservar en las oficinas situadas en el extremo del muelle que da a tierra, en el i-SITE de Marsden Road o por internet.'
   - q: ¿Hay aparcamiento en el muelle de Paihia?
@@ -42,7 +42,7 @@ Para una primera visita, lo más adecuado suele ser un crucero de medio día. Si
 
 ## La travesía a Russell
 
-El trayecto más sencillo de todos es el breve cruce en ferri de pasajeros hasta Russell. En apenas unos minutos llegará a The Strand, el paseo marítimo de Russell, donde se encuentran Christ Church, la iglesia más antigua de Nueva Zelanda que se conserva, y la Misión Pompallier.
+El trayecto más sencillo de todos es el breve cruce en ferri de pasajeros hasta Russell. En unos 15 minutos llegará a The Strand, el paseo marítimo de Russell, donde se encuentran Christ Church, la iglesia más antigua de Nueva Zelanda que se conserva, y la Misión Pompallier.
 
 Tenga en cuenta que este barco solo admite pasajeros a pie. Quien quiera llevar el coche a Russell debe tomar el ferri de vehículos que va de Opua, al sur de Paihia, a Okiato. Las tarifas y los horarios están expuestos en el muelle y en las webs de los operadores.
 
@@ -67,4 +67,4 @@ Como se trata de un muelle en pleno funcionamiento, no se quede en los pasillos 
 
 Tanto si se aleja del embarcadero hacia un lado como hacia el otro, estará enseguida en la playa. Unos 2 km al norte se encuentran los Waitangi Treaty Grounds, a los que se llega con un agradable paseo por la orilla cruzando el puente de Waitangi. Allí se firmó en 1840 el Tratado de Waitangi, y en el recinto se conservan la casa de reuniones tallada y una gran waka. Dedíquele al menos medio día.
 
-Hacia el sur, el sendero costero continúa en dirección a Opua. De vuelta en Marsden Road, cafeterías, heladerías y locales de comida para llevar miran al mar. El embarcadero es el lugar clásico para el paseo vespertino: al figurar como abierto las 24 horas, nada le impide entrar cuando ya ha zarpado el último barco.
+Hacia el sur, el sendero costero continúa en dirección a Opua. De vuelta en Marsden Road, cafeterías, heladerías y locales de comida para llevar miran al mar. El embarcadero es el lugar clásico para el paseo vespertino, y nada le impide entrar cuando ya ha zarpado el último barco.

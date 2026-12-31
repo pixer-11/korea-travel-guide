@@ -1,9 +1,6 @@
 ---
 title: 'The Third Tunnel: Paju Travel Guide'
-description: >-
-  The Third Tunnel is a North Korean-dug infiltration tunnel inside the DMZ near
-  Paju, best visited as part of a guided half-day or full-day DMZ tour from
-  Seoul (individual entry is restricted).
+description: The Third Tunnel is a North Korean-dug infiltration tunnel inside the DMZ near Paju, best visited on a half-day or full-day DMZ tour from Seoul or on the official shuttle from Imjingak (you can't go in on your own).
 region: Paju
 category: attraction
 pubDate: 2026-07-21T00:00:00.000Z
@@ -49,27 +46,22 @@ place:
 tags:
   - paju
   - DMZ tour
-quickAnswer: >-
-  The Third Tunnel is a North Korean-dug infiltration tunnel inside the DMZ near
-  Paju, best visited as part of a guided half-day or full-day DMZ tour from
-  Seoul (individual entry is restricted). Plan for about 1.5–2 hours on site,
-  wear closed-toe shoes for the underground walk, and bring your passport, which
-  is required for entry to the DMZ zone.
+quickAnswer: The Third Tunnel is a North Korean-dug infiltration tunnel inside the DMZ near Paju, best visited on a half-day or full-day DMZ tour from Seoul or on the official shuttle from Imjingak (you can't go in on your own). Plan for about 1.5–2 hours on site, wear closed-toe shoes for the underground walk, and bring your passport or alien registration card, which is required for entry to the DMZ zone. It is closed on Mondays and weekday public holidays.
 faq:
   - q: Can I visit the Third Tunnel on my own without a tour?
-    a: No. It sits inside the Civilian Control Zone near the DMZ, so access is restricted to registered tour operators or official shuttle/train programs. Independent entry isn't permitted.
+    a: Yes, you can go without a tour operator, but not on your own. Buy a ticket with your ID at the DMZ ticket office at Imjingak and ride the official shuttle.
   - q: Do I need my passport?
-    a: Yes, a passport (not just a copy) is required at security checkpoints; entry is refused without it.
+    a: Yes. Foreign visitors need a passport or alien registration card, not a copy or photo; entry is refused without it.
   - q: How long should I budget for the visit?
     a: About 1.5–2 hours for the tunnel itself, but most people join a half- or full-day DMZ tour (6–8 hours) that also covers Dora Observatory and Dorasan Station.
   - q: Is the tunnel walk physically demanding?
     a: It involves a steep monorail or a long sloped walkway down and back up, plus a low-ceilinged underground walk. Hard hats are mandatory and helpful, as head bumps are common.
   - q: Can I take photos inside the tunnel?
-    a: No, photography underground is prohibited; cameras and phones can generally be used at the visitor center and outdoor viewpoints instead.
+    a: No. Photography underground is prohibited, and the official visitor notice bans photos and video along the whole DMZ tour course.
 aiGenerated: true
 draft: false
 country: South Korea
-updatedDate: '2026-10-17'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -80,13 +72,13 @@ It pairs history with a rare physical experience: walking into an actual invasio
 
 ## Getting there
 
-The Third Tunnel sits inside the Civilian Control Zone in Gunnae-myeon, Paju-si, Gyeonggi-do, and cannot be visited independently, access requires a registered tour operator or the DMZ Train/shuttle system coordinated with the Ministry of National Defense. Most visitors join a half-day or full-day tour departing from central Seoul (Hongik University, Itaewon, or Myeongdong pick-up points are common), which bundles the tunnel with Dora Observatory and Dorasan Station.
+The Third Tunnel sits inside the Civilian Control Zone in Gunnae-myeon, Paju-si, Gyeonggi-do, and you cannot go in on your own: join a tour operator or take the official shuttle from Imjingak, where tickets are sold until 2:30pm after an ID check. It is closed on Mondays and weekday public holidays. Most visitors join a half-day or full-day tour departing from central Seoul (Hongik University, Itaewon, or Myeongdong pick-up points are common), which bundles the tunnel with Dora Observatory and Dorasan Station.
 
-There is no direct subway line to the tunnel itself, so trying to arrive by public transport alone is not realistic, build the day around a booked tour rather than DIY transit. Bring your passport; security checkpoints along the way will ask for ID, and entry is denied without one.
+There is no direct subway line to the tunnel itself, so either book a tour or get yourself to Imjingak in Munsan and take the shuttle from there. Bring your passport or alien registration card; security checkpoints along the way will ask for ID, and entry is denied without one.
 
 ## What to see and do
 
-Tours typically begin at the Third Tunnel Visitor Center, where a short film outlines the tunnel's 1978 discovery and the broader history of DMZ infiltration attempts. From there, visitors descend via a steep monorail (included for most ticket packages) or a long sloped walkway down to the tunnel entrance. The walkway is a workout on the way back up, so pace yourself.
+Tours typically begin at the Third Tunnel Visitor Center, where a short film outlines the tunnel's 1978 discovery and the broader history of DMZ infiltration attempts. From there, visitors descend via a steep monorail (you choose when buying the ticket) or a long sloped walkway down to the tunnel entrance. The walkway is a workout on the way back up, so pace yourself.
 
 Inside, the tunnel is narrow and low-ceilinged in sections; hard hats are mandatory and genuinely useful, as taller visitors will hit their heads on the rock ceiling more than once. The walkable section extends to the third of three concrete blockades installed to prevent further southward movement, where a small viewing window lets you look toward the next barrier line.
 

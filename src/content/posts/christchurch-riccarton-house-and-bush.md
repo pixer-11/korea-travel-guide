@@ -53,18 +53,19 @@ tags:
   - "park"
 quickAnswer: Riccarton House and Bush is a heritage homestead and native forest remnant at 16 Kahu Road in Fendalton, about 3km west of Christchurch's city centre. The grounds open 6am–7pm, and the boardwalk loop through the kahikatea takes about half an hour. Avoid weekends between 8am and 2pm unless you've come for the Saturday farmers market, because that's when it's busiest.
 faq:
-  - q: "When is the quietest time to visit Riccarton House and Bush?"
-    a: "The busiest period is weekends from 8am to 2pm, when the Saturday farmers market fills the grounds. To avoid crowds, skip that window: weekend afternoons after 2pm or any weekday visit are a better bet for a quiet walk."
-  - q: "How do I get to Riccarton House and Bush from central Christchurch?"
-    a: "It's about 3km west of the city centre at 16 Kahu Road, Fendalton, roughly a 10-minute drive or an easy bike ride through Hagley Park. There's an on-site car park off Kahu Road, and buses run along nearby Riccarton Road; check the Metro journey planner for routes."
-  - q: "How long should I spend there?"
-    a: "The bush boardwalk loop takes about 20–30 minutes. Allow around an hour including Deans Cottage and the homestead grounds, and more if you join a guided house tour or visit the Saturday market."
-  - q: "Can I bring my dog?"
-    a: "Dogs are not allowed inside the predator-proof fence around the bush. Check the signage at the entrance for rules on the open lawns."
-  - q: "Can I go inside Riccarton House?"
-    a: "The interior is shown on guided tours and is also used for functions. Tour times vary, so check the Riccarton Bush Trust website before you go."
+  - q: When is the quietest time to visit Riccarton House and Bush?
+    a: 'The busiest period is weekends from 8am to 2pm, when the Saturday farmers market fills the grounds. To avoid crowds, skip that window: weekend afternoons after 2pm or any weekday visit are a better bet for a quiet walk.'
+  - q: How do I get to Riccarton House and Bush from central Christchurch?
+    a: It's about 3km west of the city centre at 16 Kahu Road, Fendalton, roughly a 10-minute drive or an easy bike ride through Hagley Park. There's an on-site car park off Kahu Road, and buses run along nearby Riccarton Road; check the Metro journey planner for routes.
+  - q: How long should I spend there?
+    a: The bush boardwalk loop takes about 20–30 minutes. Allow around an hour including Deans Cottage and the homestead grounds, and more if you join a guided house tour or visit the Saturday market.
+  - q: Can I bring my dog?
+    a: Dogs are not allowed inside the predator-proof fence around the bush. Check the signage at the entrance for rules on the open lawns.
+  - q: Can I go inside Riccarton House?
+    a: The interior is shown on guided tours, which must be booked, and is also used for functions. Tour times vary, so check the Riccarton Bush Trust website before you go.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A forest older than the city
@@ -91,11 +92,11 @@ Two buildings tell the settler story. Deans Cottage, built in 1843, is the oldes
 
 Riccarton House went up in stages between 1856 and 1900. It grew from a farmhouse into a grand two-storey homestead with verandas facing lawns that run down to the Avon River (Ōtākaro). The Deans family kept the bush from being cleared, which is why it survives at all.
 
-The house interior is shown on guided tours and is also used for weddings and functions. Check the Riccarton Bush Trust's website for current tour times before planning around it.
+The house interior is shown on guided tours, which must be booked, and is also used for weddings and functions. Check the Riccarton Bush Trust's website for current tour times before planning around it.
 
 ## The Saturday market crush
 
-On Saturday mornings the lawns fill with the Riccarton Farmers Market. Stalls sell local produce, coffee, baking and hot breakfasts, and Christchurch families make a weekly ritual of it. It's a different place from the quiet forest you'd find on a weekday.
+On Saturday mornings the lawns fill with the Christchurch Farmers Market. Stalls sell local produce, coffee, baking and hot breakfasts, and Christchurch families make a weekly ritual of it. It's a different place from the quiet forest you'd find on a weekday.
 
 That market drives the crowd pattern. Weekends between 8am and 2pm are the busiest stretch at Riccarton House and Bush, with parking at its tightest. Come in that window if the market is the point. If you want the birds and the boardwalk to yourself, avoid it.
 

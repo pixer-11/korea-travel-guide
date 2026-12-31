@@ -58,39 +58,21 @@ place:
 tags:
   - singapore
   - park
-quickAnswer: >-
-  Telok Blangah Hill Park sits on Singapore's southern ridge near Mount Faber
-  and HarbourFront, and it's a worthwhile detour if you want city and harbour
-  views without the crowds of Sentosa. It's open 24 hours, and on weekends the
-  calmest window is 7am to 9am before the walking groups and picnic crowds
-  arrive by mid-morning. Budget 1.5 to 2 hours to walk the ridge, cross into
-  Mount Faber Park via the canopy walk, and catch the skyline from Henderson
-  Waves.
+quickAnswer: Telok Blangah Hill Park sits on Singapore's southern ridge near Mount Faber and HarbourFront, and it's a worthwhile detour if you want city and harbour views without the crowds of Sentosa. It's open 24 hours, and on weekends the calmest window is 7am to 9am before the walking groups and picnic crowds arrive by mid-morning. Budget 1.5 to 2 hours to walk the ridge, cross Henderson Waves into Mount Faber Park, and catch the skyline on the way.
 faq:
   - q: Where is Telok Blangah Hill Park?
-    a: >-
-      On Singapore's southern ridge, near HarbourFront and Mount Faber. Expect a
-      25-30 minute MRT or taxi ride from the city centre.
+    a: On Singapore's southern ridge, near HarbourFront and Mount Faber. Expect a 25-30 minute MRT or taxi ride from the city centre.
   - q: How do I get there by public transport?
-    a: >-
-      Take the MRT to HarbourFront station (Circle or North East line) and walk
-      uphill into the park; there's no station directly inside it.
+    a: Take the Circle Line to Telok Blangah station, the closest to the park, and walk uphill. HarbourFront (Circle and North East lines) is farther but is a usual start for the Southern Ridges walk.
   - q: When is it quietest?
-    a: >-
-      On weekends, 7am to 9am is the calmest window before crowds build; things
-      stay busy from mid-morning right through to 11pm.
+    a: On weekends, 7am to 9am is the calmest window before crowds build; things stay busy from mid-morning right through to 11pm.
   - q: How long should I plan for a visit?
-    a: >-
-      Give it 1.5 to 2 hours if you're walking the connected route to Henderson
-      Waves and Mount Faber, which most visitors do rather than stopping at just
-      this one park.
+    a: Give it 1.5 to 2 hours if you're walking the connected route to Henderson Waves and Mount Faber, which most visitors do rather than stopping at just this one park.
   - q: Is there food nearby?
-    a: >-
-      There's a restaurant near the park's edge, but options are sparse
-      mid-trail, so carry water and snacks if you're doing the full ridge walk.
+    a: There's a restaurant near the park's edge, but options are sparse mid-trail, so carry water and snacks if you're doing the full ridge walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/85142592_RrpcGh3seqV9lMY3kV9qGvLAk8xCL-aJW8hj_y3C0Uc.jpg
@@ -105,13 +87,13 @@ heroImage:
 
 Telok Blangah Hill Park sits on Singapore's southern ridge, close to HarbourFront and Mount Faber, a good half-hour taxi or MRT-plus-walk from the city centre.
 
-Treat this as a half-day excursion rather than a stroll after lunch. The nearest MRT is HarbourFront (Circle and North East lines), from which the park is a short uphill walk.
+Treat this as a half-day excursion rather than a stroll after lunch. The nearest MRT is Telok Blangah (Circle Line), from which you walk uphill to the park.
 
 ## What the 34 hectares actually give you
 
 This is one of three linked parks forming the Southern Ridges, a green spine that runs from Mount Faber down to Telok Blangah and on to Kent Ridge. The terrain rolls rather than flattens, so expect gentle climbs through secondary rainforest.
 
-You'll pass patches of tall rain trees, the odd colonial-era relic, and clearings where the canopy opens onto the harbour. The signature structure here is the Sky Garden, a lookout tower that lifts you above the treeline for a clear sweep of the port and the sea beyond.
+You'll pass patches of tall rain trees, the odd colonial-era relic, and clearings where the canopy opens onto the harbour. The signature spot here is the Terrace Garden, a series of semi-circular terraces on top of the hill with a 360-degree view of Singapore.
 
 Come dusk, that same view fills with container ship lights and the glow of Sentosa in the distance. It's one of the few spots in the city where you get skyline and shipping lanes in the same frame.
 
@@ -127,7 +109,7 @@ Wear shoes you don't mind sweating in. Even shaded sections stay warm and humid 
 
 The park is open 24 hours, every day, so there's no gate to time your visit around. On weekends, mornings tend to be quieter, before the day's heat and the walking groups build up.
 
-Weekend crowds tend to build up later in the day, since the boardwalks and viewing decks are lit and popular with evening joggers and photographers. If you want the Sky Garden view without other tripods in your shot, early morning is your best bet.
+Weekend crowds tend to build up later in the day, since the boardwalks and viewing decks are lit and popular with evening joggers and photographers. If you want the Terrace Garden view without other tripods in your shot, early morning is your best bet.
 
 Midweek mornings tend to be calmer still, though exact quiet hours on weekdays aren't tracked as precisely as weekends.
 
@@ -144,6 +126,6 @@ The most common visitor mistake is treating this as a quick stop. Because it's w
 
 ## Getting back
 
-If you've walked the full ridge to Mount Faber, the cable car down to HarbourFront or Sentosa saves your knees. Otherwise, retrace your steps to Telok Blangah Hill Park and pick up a taxi or ride-share from the nearest road access point, since MRT stations sit at either end of the ridge rather than in the middle.
+If you've walked the full ridge to Mount Faber, the cable car down to HarbourFront or Sentosa saves your knees. Otherwise, retrace your steps to Telok Blangah Hill Park and walk down to Telok Blangah MRT station or pick up a taxi or ride-share from the nearest road access point.
 
 Factor the return trip into your day if you're heading back to the city centre for dinner; it's not a quick hop.

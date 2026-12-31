@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-york-ocean-prime
-srcHash: '1e259a81e8fd'
+srcHash: 'cd2ee6732901'
 title: Ocean Prime：纽约美食指南（4.6★）
 description: 位于西52街的Ocean Prime是一家风格精致的牛排海鲜餐厅，距第六大道仅几步之遥，最佳造访时间是工作日中午11:30到中午12点（此时餐厅几乎空无一人），或周末下午4点开门后、晚餐高峰5点到9点之前。4.6★（2,657条评价）。看看食客怎么说，以及营业时间和实用建议。
 quickAnswer: 位于西52街的Ocean Prime是一家风格精致的牛排海鲜餐厅，距第六大道仅几步之遥，最佳造访时间是工作日中午11:30到中午12点（此时餐厅几乎空无一人），或周末下午4点开门后、晚餐高峰5点到9点之前。这是一顿值得为特殊场合破费的大餐——顶级牛排、冰镇海鲜塔、丰富的酒单一应俱全——所以务必提前订位，尤其是周五、周六的晚餐时段。
@@ -11,7 +11,7 @@ faq:
   - q: 什么时候去人最少？
     a: 工作日中午11:30到12点，也就是11:30开门后不久，是最清静的时段。周末的话，下午4点一开门就去，能避开5点到9点的用餐高峰。
   - q: 怎么坐地铁过去？
-    a: 乘1号线到50街（50th Street）站，步行约两分钟即可到达。B/D/E线的第七大道-53街（7th Ave–53rd St）站和N/Q/R/W线的49街（49th Street）站也不远，步行大约五到六分钟。
+    a: 乘B、D或E线到第七大道-53街（7th Ave–53rd St）站下车。50街（50th Street）站的1号线和49街（49th Street）站的N/Q/R/W线也不远，步行大约五到六分钟。
   - q: 这里消费贵吗？
     a: 是的，这是一家高档牛排海鲜餐厅，价格也相应不菲（顶级肉排、生蚝海鲜塔、丰富的酒单等），预算上应按特殊场合的消费水平来准备，而非家常便饭的价位。
   - q: 营业时间是怎样的？
@@ -26,7 +26,7 @@ faq:
 
 ## 位置所在
 
-Ocean Prime坐落于西52街123号（123 W 52nd St），夹在第六大道（Sixth Avenue）与第七大道（Seventh Avenue）之间，正处曼哈顿中城（Midtown Manhattan）核心地带——步行即可到达无线电城音乐厅（Radio City Music Hall）、现代艺术博物馆（Museum of Modern Art），冬季还能走到洛克菲勒中心（Rockefeller Center）的溜冰场。最近的地铁站是1号线的50街（50th Street）站，步行约两分钟；B/D/E线的第七大道-53街（7th Ave–53rd St）站和N/Q/R/W线的49街（49th Street）站也都在五六分钟步程之内。
+Ocean Prime坐落于西52街123号（123 W 52nd St），夹在第六大道（Sixth Avenue）与第七大道（Seventh Avenue）之间，正处曼哈顿中城（Midtown Manhattan）核心地带——步行即可到达无线电城音乐厅（Radio City Music Hall）、现代艺术博物馆（Museum of Modern Art），冬季还能走到洛克菲勒中心（Rockefeller Center）的溜冰场。乘地铁可搭B、D或E线到第七大道-53街（7th Ave–53rd St）站；50街（50th Street）站的1号线和49街（49th Street）站的N/Q/R/W线也都在五六分钟步程之内。
 
 如果你是刚看完百老汇日场演出，或从附近的办公楼过来，这里步行即可抵达，无需专门打车。
 

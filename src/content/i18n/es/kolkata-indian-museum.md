@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-indian-museum
-srcHash: '338bab2bedc7'
+srcHash: 'e52aafb8416d'
 title: 'Museo Indio: Guía de viaje de Calcuta (4,5★)'
 description: 'El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. 4,5★ (58.904 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. Abre de 10:00 a 18:00 todos los días excepto los lunes. Conviene llegar justo a la apertura, sobre todo los fines de semana, ya que las aglomeraciones aumentan rápido entre las 12:00 y las 18:00; el momento más tranquilo es entre las 10:00 y las 11:00.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo hay menos aglomeración?
     a: Los fines de semana, el momento más tranquilo es entre las 10:00 y las 11:00, justo después de la apertura. A partir del mediodía las aglomeraciones aumentan de forma constante y se mantienen fuertes hasta el cierre, a las 18:00.
   - q: ¿Cómo se llega en transporte público?
-    a: Tome la Línea Azul hasta la estación de metro Esplanade y camine unos 10-15 minutos hasta Jawaharlal Nehru Road.
+    a: Tome la Línea Azul hasta la estación de metro Park Street y camine unos 5 minutos hacia el norte por Jawaharlal Nehru Road.
   - q: ¿Qué hay cerca para visitar después, a pie?
     a: New Market y Park Street quedan a poca distancia caminando, ideales para comer o ir de compras, mientras que el Victoria Memorial está a un corto trayecto en taxi hacia el sur.
 ---
@@ -40,7 +40,7 @@ Las galerías de Bharhut, Gandhara, Numismática, Evolución y Cultura Humanas, 
 
 ## Cómo llegar
 
-El museo se encuentra en Jawaharlal Nehru Road, en la zona de Dharmatala/New Market, a poca distancia a pie de Esplanade y Park Street. La estación de metro Esplanade (Línea Azul) es la parada más cercana, a unos 10-15 minutos caminando. New Market y las tiendas de los alrededores de Chowringhee están lo bastante cerca como para combinarlas en una misma salida, antes o después de la visita.
+El museo se encuentra en Jawaharlal Nehru Road, en la zona de Dharmatala/New Market, a poca distancia a pie de Esplanade y Park Street. La estación de metro Park Street (Línea Azul) es la parada más cercana, a unos 5 minutos caminando, y Esplanade queda a unos 10-15 minutos hacia el norte. New Market y las tiendas de los alrededores de Chowringhee están lo bastante cerca como para combinarlas en una misma salida, antes o después de la visita.
 
 Los taxis amarillos y las aplicaciones de transporte (Ola, Uber) abundan en esta zona del centro de Calcuta, y dejan a los pasajeros justo en la entrada, en JN Road.
 

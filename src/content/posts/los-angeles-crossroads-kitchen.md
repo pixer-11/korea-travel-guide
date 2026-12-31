@@ -1,6 +1,6 @@
 ---
 title: 'Crossroads Kitchen: Where to Eat in Los Angeles (4.6★)'
-description: Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in West Hollywood, known for Italian-leaning plant-based dishes, craft cocktails, and a dining room that feels more like an upscale Italian bistro than a health-food café. 4.6★ (2,344 reviews). What visitors say, hours, and tips.
+description: Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in Los Angeles, known for Italian-leaning plant-based dishes, craft cocktails, and a dining room that feels more like an upscale Italian bistro than a health-food café. 4.6★ (2,344 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: restaurant
@@ -37,7 +37,7 @@ place:
 tags:
   - los angeles
   - vegetarian
-quickAnswer: Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in West Hollywood, known for Italian-leaning plant-based dishes, craft cocktails, and a dining room that feels more like an upscale Italian bistro than a health-food café. Go for dinner on a weeknight to skip the weekend crush, and book ahead. This is a well-known name, not a hidden find. Lunch runs 11:30am–2:30pm (Saturday/Sunday from 10:30am) and dinner from 5:30pm most nights.
+quickAnswer: Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in Los Angeles, known for Italian-leaning plant-based dishes, craft cocktails, and a dining room that feels more like an upscale Italian bistro than a health-food café. Go for dinner on a weeknight to skip the weekend crush, and book ahead. This is a well-known name, not a hidden find. Lunch runs 11:30am–2:30pm (Saturday/Sunday from 10:30am) and dinner from 5:30pm most nights.
 faq:
   - q: Do I need a reservation at Crossroads Kitchen?
     a: It's strongly recommended, especially for weekend dinners. This is a well-known, busy restaurant, and walk-ins risk a long bar wait.
@@ -51,14 +51,14 @@ faq:
     a: It's priced as an upscale dinner spot. Expect mid-to-high range per person for shared starters, a pasta main, and a cocktail or glass of wine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Crossroads Kitchen stands out
 
 You don't expect a vegan restaurant to feel like this. Crossroads Kitchen, tucked into a low-slung building on Melrose Avenue, greets you with dim amber lighting, a marble bar, and the low hum of conversation over cocktails.
 
-Co-founded with backing from Chef Tal Ronnen, it's built its reputation on proving plant-based fine dining doesn't need to announce itself. The menu reads like an upscale Italian-American spot (house-made pastas, wood-fired flatbreads, a raw bar) until you notice everything on it is vegan.
+Founded in 2013 by chef and owner Tal Ronnen, it's built its reputation on proving plant-based fine dining doesn't need to announce itself. The menu reads like an upscale Italian-American spot (house-made pastas, wood-fired flatbreads, a raw bar) until you notice everything on it is vegan.
 
 That's the trick. You're not here for "vegan food." You're here for good food that happens to be vegan.
 

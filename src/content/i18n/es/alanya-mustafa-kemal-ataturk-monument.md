@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alanya-mustafa-kemal-ataturk-monument
-srcHash: 'c1b167e0518e'
+srcHash: 'c117acb8cb17'
 title: 'Monumento a Mustafa Kemal Atatürk: Guía de Viaje de Alanya (4,7★)'
 description: 'El Monumento a Atatürk se encuentra en el bulevar Ahmet Tokuş, en la zona de Güller Pınarı de Alanya, justo sobre el paseo marítimo, y permanece abierto las 24 horas con acceso gratuito. 4,7★ (2.735 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Monumento a Atatürk se encuentra en el bulevar Ahmet Tokuş, en la zona de Güller Pınarı de Alanya, justo sobre el paseo marítimo, y permanece abierto las 24 horas con acceso gratuito. Dedícale entre 10 y 15 minutos durante un paseo costero, idealmente al atardecer o ya de noche, cuando se ilumina y las luces del puerto brillan detrás.
@@ -28,9 +28,9 @@ Es una parada pequeña, pero muy bien valorada: tanto locales como visitantes la
 
 ## Cómo llegar
 
-El monumento está en el barrio de Güller Pınarı, justo en la vía costera que discurre a los pies del Castillo de Alanya.
+El monumento está en el barrio de Güller Pınarı, en el extremo oriental del centro de Alanya.
 
-Si te alojas en cualquier punto de la franja central de playa de Alanya o cerca del puerto, llegarás caminando en pocos minutos. El propio bulevar es llano, está pavimentado y ofrece sombra intermitente gracias a las palmeras, así que resulta fácil sumarlo a un paseo hacia el puerto deportivo o el casco antiguo.
+Si te alojas en cualquier punto de la franja central de playa de Alanya o cerca del puerto, llegarás caminando en pocos minutos. El bulevar del paseo marítimo es llano, está pavimentado y ofrece sombra intermitente gracias a las palmeras, así que resulta fácil sumarlo a un paseo hacia el puerto deportivo o el casco antiguo.
 
 Los taxis y los minibuses dolmuş que cubren la ruta costera pasan muy cerca. No hay entrada, ni verja, ni horario fijo: forma parte del espacio urbano abierto y se puede visitar a cualquier hora.
 

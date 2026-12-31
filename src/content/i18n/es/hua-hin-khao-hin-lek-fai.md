@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hua-hin-khao-hin-lek-fai
-srcHash: 'df9fec04b3bc'
+srcHash: '274d1ccc8e27'
 title: 'Khao Hin Lek Fai: Guía de viaje de Hua Hin (4.3★)'
 description: Khao Hin Lek Fai es el mirador en la colina de Hua Hin, a un breve pero empinado trayecto en coche o a pie sobre la ciudad, abierto todos los días de 6:00 a 20:00. 4.3★ (2,115 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Khao Hin Lek Fai es el mirador en la colina de Hua Hin, a un breve pero empinado trayecto en coche o a pie sobre la ciudad, abierto todos los días de 6:00 a 20:00. Ve cerca de la apertura para disfrutar del aire fresco y la luz suave, o llega a media tarde para ver la puesta de sol sobre el perfil del golfo de Tailandia.
+quickAnswer: Khao Hin Lek Fai es el mirador en la colina de Hua Hin, a un breve pero empinado trayecto en coche o a pie sobre la ciudad, abierto todos los días de 6:00 a 20:00. Ve cerca de la apertura para disfrutar del aire fresco y la luz suave, o llega a media tarde para ver la luz del atardecer sobre la ciudad y la costa.
 faq:
   - q: ¿Cómo llego a Khao Hin Lek Fai desde el centro de Hua Hin?
     a: Está a unos 10–15 minutos en songthaew, taxi o scooter alquilado desde el centro de Hua Hin. La carretera de subida está completamente pavimentada y es apta para conducir, o puedes caminar por un sendero señalizado desde un estacionamiento más abajo.
@@ -39,8 +39,8 @@ La cumbre no está arreglada ni edificada: es una simple plataforma de observaci
 El viento sopla constantemente, algo que los locales agradecen después de la subida. Presta atención a:
 
 - Vistas panorámicas sobre los tejados y la costa de Hua Hin
-- Una gran estatua de Buda en la cima cercana, visible desde varios ángulos
-- Senderos pavimentados que conectan un par de puntos de mirador a lo largo de la cresta
+- Una estatua del rey Rama VII en la cima, donde los visitantes presentan sus respetos
+- Senderos pavimentados que conectan seis puntos de mirador a lo largo de la cresta
 - Monos ocasionales cerca de la línea de árboles: mantén la comida fuera de la vista
 
 Los fotógrafos se quedan aquí tanto al amanecer como al atardecer, cuando el sol bajo baña la ciudad de abajo y la bruma se torna dorada.

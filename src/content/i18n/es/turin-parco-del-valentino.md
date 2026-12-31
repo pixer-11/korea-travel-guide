@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: turin-parco-del-valentino
-srcHash: 'efd727d379c6'
+srcHash: '0cb3313d7a38'
 title: 'Parco del Valentino: guía de viaje de Turín (4,6★)'
 description: 'El Parco del Valentino es el mayor parque ribereño de Turín, abierto las 24 horas junto al Po, y su momento más tranquilo es entre las 7 y las 9 de la mañana, tanto en días de semana como en fin de semana. 4,6★ (49.888 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parco del Valentino es el mayor parque ribereño de Turín, abierto las 24 horas junto al Po, y su momento más tranquilo es entre las 7 y las 9 de la mañana, tanto en días de semana como en fin de semana. Merece la pena acercarse al Castillo del Valentino de estilo neobarroco y al jardín botánico de rocas. Conviene evitar los fines de semana de mediodía a las 23:00, cuando el parque está abarrotado. El Borgo Medievale y su Rocca están cerrados por obras de remodelación.
 faq:
   - q: ¿Cómo se llega al Parco del Valentino desde el centro de Turín?
-    a: Se puede caminar unos 15-20 minutos desde la estación de trenes de Porta Nuova, o tomar un tranvía por Corso Vittorio Emanuele II hasta las paradas cercanas a Corso Massimo d'Azeglio.
+    a: Se puede caminar unos 15-20 minutos desde la estación de trenes de Porta Nuova, o tomar el tranvía 9 o el 16 hasta la parada Pellico o Valentino, junto al parque. La estación Marconi, de la línea 1 del metro, está a unos 10 minutos a pie.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Tanto en días de semana como en fin de semana, el momento más tranquilo es entre las 7 y las 9 de la mañana. Conviene evitar las tardes de fin de semana, de mediodía a las 23:00, cuando hay más afluencia.
   - q: ¿Hay que pagar entrada?
@@ -34,7 +34,7 @@ En varios tramos hay bancos frente al agua, y en los meses más cálidos se ven 
 
 - Entre por las inmediaciones de la Piazza Vittorio Veneto o por Corso Massimo d'Azeglio para llegar al castillo
 - Reserve entre 1,5 y 2 horas para recorrer con calma los terrenos del castillo, el jardín de rocas y el paseo fluvial
-- La estación más cercana es Porta Nuova, desde donde hay unos 15-20 minutos a pie, o puede tomar el tranvía por Corso Vittorio Emanuele II
+- Transporte más cercano: los tranvías 9 y 16 (paradas Pellico y Valentino), la estación de metro Marconi (línea 1, a unos 10 minutos a pie) o la estación de tren Porta Nuova, desde donde hay unos 15-20 minutos a pie
 - El parque está abierto las 24 horas, pero el Borgo Medievale y su Rocca están cerrados al público
 
 ## Cómo visitarlo como un turinés más

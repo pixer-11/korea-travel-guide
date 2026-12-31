@@ -78,12 +78,12 @@ faq:
     a: It's budget-friendly by Hong Kong standards — a full meal of eggs, toast, and tea costs relatively little, though cash is the safer payment method.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why everyone queues here
 
-You smell the place before you see the menu. Butter hitting a hot griddle, condensed milk swirled into tea, the clatter of stainless steel plates hitting Formica tables. Australia Dairy Company has been doing this on Parkes Street since the 1960s, and the queue snaking along the pavement most mornings tells you nothing has slowed down.
+You smell the place before you see the menu. Butter hitting a hot griddle, condensed milk swirled into tea, the clatter of stainless steel plates hitting Formica tables. Australia Dairy Company has been doing this on Parkes Street since 1970, and the queue snaking along the pavement most mornings tells you nothing has slowed down.
 
 This is a cha chaan teng in its purest, most stripped-back form. Fluorescent lights, no decor to speak of, a menu that hasn't needed updating in decades. What keeps it running at this pace is consistency, the same steamed milk custard, the same scrambled eggs, done thousands of times a day.
 

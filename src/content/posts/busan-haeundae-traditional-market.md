@@ -59,7 +59,7 @@ quickAnswer: >-
   hungry, and bring cash for the smaller stalls.
 faq:
   - q: How do I get to Haeundae Traditional Market?
-    a: Take Busan Metro Line 2 to Haeundae Station and leave via Exit 5. It's about a 10-minute walk northeast toward the beach; the market alley branches off Gunam-ro.
+    a: Take Busan Metro Line 2 to Haeundae Station and leave via Exit 3. It's about a 5-minute walk toward the beach; the market alley branches off Gunam-ro.
   - q: When is the quietest time to visit?
     a: Both weekdays and weekends are calmest from 9am to 11am, right after the market opens for the day.
   - q: What time should I avoid?
@@ -70,7 +70,7 @@ faq:
     a: Try ssiat hotteok (seed-stuffed sweet pancake), Chungmu-style gimbap, skewered eomuk fish cakes, and grilled or fresh seafood near the market's seaward end. Bring cash. Many stalls don't take cards.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -81,7 +81,7 @@ You come here for the gap between the beach and the backstreets. Haeundae Beach 
 
 The market sits at 22-1 Gunam-ro 41beon-gil, in Haeundae, a short walk from the beach's main strip.
 
-Take **Busan Metro Line 2 to Haeundae Station**, and leave via **Exit 5**. From there it's roughly a 10-minute walk northeast, following the signs toward the beach, the market alley branches off Gunam-ro before you reach the sand.
+Take **Busan Metro Line 2 to Haeundae Station**, and leave via **Exit 3**. From there it's roughly a 5-minute walk, following the signs toward the beach, and the market alley branches off Gunam-ro before you reach the sand.
 
 Taxis from anywhere in Haeundae are cheap and simple if you're carrying beach gear.
 

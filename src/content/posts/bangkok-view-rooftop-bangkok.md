@@ -8,52 +8,41 @@ pubDate: '2026-08-05T11:06:55.494Z'
 place:
   id: ChIJR4LgSl-f4jARSMzR8x4RA3E
   name: View Rooftop Bangkok
-  address: >-
-    9th Floor, Novotel Bangkok, Platinum Pratunam, 220 Thanon Phetchaburi,
-    Khwaeng Thanon Phetchaburi, Khet Ratchathewi, Krung Thep Maha Nakhon 10400,
-    Thailand
+  address: 9th Floor, Novotel Bangkok, Platinum Pratunam, 220 Thanon Phetchaburi, Khwaeng Thanon Phetchaburi, Khet Ratchathewi, Krung Thep Maha Nakhon 10400, Thailand
   rating: 4.8
   userRatingsTotal: 2421
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8143371375853292616&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8143371375853292616&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.749584400000002
   lng: 100.54066329999999
   phone: +66 2 209 1700
   openingHours:
-    - 'Monday: 10:00 AM – 12:00 AM'
-    - 'Tuesday: 10:00 AM – 12:00 AM'
-    - 'Wednesday: 10:00 AM – 12:00 AM'
-    - 'Thursday: 10:00 AM – 12:00 AM'
-    - 'Friday: 10:00 AM – 12:00 AM'
-    - 'Saturday: 10:00 AM – 12:00 AM'
-    - 'Sunday: 10:00 AM – 12:00 AM'
+    - 'Monday: 5:00 PM – 12:00 AM'
+    - 'Tuesday: 5:00 PM – 12:00 AM'
+    - 'Wednesday: 5:00 PM – 12:00 AM'
+    - 'Thursday: 5:00 PM – 12:00 AM'
+    - 'Friday: 5:00 PM – 12:00 AM'
+    - 'Saturday: 5:00 PM – 12:00 AM'
+    - 'Sunday: 5:00 PM – 12:00 AM'
+  hoursSource: https://novotelbangkokplatinum.com/bars-restaurants/view-rooftop-bangkok/
 tags:
   - bangkok
   - bar
-quickAnswer: >-
-  View Rooftop sits on the 9th floor of the Novotel Bangkok Platinum Pratunam, a
-  low-key perch (not one of the 60-plus-floor giants) that trades altitude for
-  value — cold drinks, a pool-bar setting, and a wraparound skyline view over
-  the Pratunam garment district. Go right around sunset (roughly 5:30–6:30pm
-  depending on season) to catch the light change over the city before the crowd
-  from the hotel and nearby Platinum Mall fills in. Budget for a mid-range drink
-  or two rather than a meal, and confirm current hours with the hotel before
-  heading up.
+quickAnswer: View Rooftop sits on the 9th floor of the Novotel Bangkok Platinum Pratunam, a low-key perch (not one of the 60-plus-floor giants) that trades altitude for value — cold drinks, a pool-bar setting, and a wraparound skyline view over the Pratunam garment district. Go right around sunset (roughly 5:30–6:30pm depending on season) to catch the light change over the city before the crowd from the hotel and the Platinum Fashion Mall below it fills in. Budget for a mid-range drink or two. The bar opens at 5pm daily.
 faq:
   - q: How do I get to View Rooftop?
-    a: It's on the 9th floor of the Novotel Bangkok Platinum Pratunam on Thanon Phetchaburi. The nearest BTS stations are Chit Lom and Phaya Thai, but a Grab or taxi directly to the hotel is usually the easiest route given Bangkok traffic.
+    a: It's on the 9th floor of the Novotel Bangkok Platinum Pratunam on Thanon Phetchaburi. The nearest BTS station is Ratchathewi, about an 8-minute walk, and you can also walk from Chit Lom along the R Walk skywalk. A Grab or taxi to the hotel is another easy option.
   - q: What's the best time to visit?
     a: Aim for the hour before sunset so you catch the light change over the skyline, then stay as it lights up in the evening. Weeknights are generally quieter than Friday and Saturday nights.
   - q: How much does it cost?
-    a: There's no cover charge to know of, but expect to pay mid-range hotel-bar prices for cocktails, wine, or beer. It's priced as a drinks-and-snacks spot rather than a full dinner venue.
+    a: There's no cover charge to know of, but expect to pay mid-range hotel-bar prices for cocktails, wine, or beer. It is a Mediterranean restaurant as well as a bar, so you can also eat dinner there.
   - q: How long should I plan to stay?
     a: Most visitors spend one to two hours here (enough time for a couple of drinks and the sunset transition) before heading elsewhere for dinner.
   - q: What's nearby?
-    a: Platinum Fashion Mall is right next door, making this a convenient rest stop during a shopping trip, and Pratunam Market and the Baiyoke Sky Tower area are both within easy reach.
+    a: The hotel sits directly above Platinum Fashion Mall, making this a convenient rest stop during a shopping trip, and Pratunam Market and the Baiyoke Sky Tower area are both within easy reach.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2027-01-01'
 photoless: true
 heroImage:
   url: 'https://live.staticflickr.com/2630/32818284245_5b7b848c21_b.jpg'
@@ -72,15 +61,15 @@ It's become one of the better-reviewed rooftops in the city, and it's easy to se
 
 ## Getting there
 
-The bar sits inside the Novotel Bangkok Platinum Pratunam at 220 Thanon Phetchaburi, in Ratchathewi district. The closest transit link is BTS Chit Lom or Phaya Thai, both a short taxi or tuk-tuk ride away, but honestly the easiest approach for most visitors is a Grab (Thailand's ride-hailing app) straight to the hotel lobby, traffic on Phetchaburi Road can be slow, so budget extra time in the late afternoon rush.
+The bar sits inside the Novotel Bangkok Platinum Pratunam at 220 Thanon Phetchaburi, in Ratchathewi district. The closest transit link is BTS Ratchathewi, about an 8-minute walk, and you can also walk from BTS Chit Lom along the R Walk skywalk, but honestly the easiest approach for most visitors is a Grab (Thailand's ride-hailing app) straight to the hotel lobby, traffic on Phetchaburi Road can be slow, so budget extra time in the late afternoon rush.
 
-From the lobby, it's a quick lift ride up to the 9th floor. If you're already shopping at Platinum Fashion Mall, the hotel is essentially next door, making this a natural stop to rest your feet mid-spree.
+From the lobby, it's a quick lift ride up to the 9th floor. If you're already shopping at Platinum Fashion Mall, the hotel is directly above it, making this a natural stop to rest your feet mid-spree.
 
 ## What to see and do
 
-The draw here isn't a single showpiece view. It's the wraparound feel of being just high enough to see the city stretch out in every direction without craning your neck upward at a taller building next door. By day the terrace doubles as a pool deck, with loungers around the hotel's outdoor pool; by evening the mood shifts, string lighting and low music take over, and the crowd skews toward hotel guests unwinding with a cocktail and visitors who've timed their arrival for the sunset.
+The draw here isn't a single showpiece view. It's the wraparound feel of being just high enough to see the city stretch out in every direction without craning your neck upward at a taller building next door. The bar shares the 9th floor with the hotel's outdoor pool; by evening the mood shifts, string lighting and low music take over, and the crowd skews toward hotel guests unwinding with a cocktail and visitors who've timed their arrival for the sunset.
 
-Order something cold (the cocktail list leans tropical, and there's usually a reasonable wine and beer selection too), and claim a spot at the railing before the tables fill. Food here is more snack-and-drink than destination dining, so if you're after a full dinner, treat this as a pre- or post-meal stop rather than the main event.
+Order something cold (the cocktail list leans tropical, and there's usually a reasonable wine and beer selection too), and claim a spot at the railing before the tables fill. It is also a restaurant with a Mediterranean menu, so you can make dinner of it if you like.
 
 ## When to go
 

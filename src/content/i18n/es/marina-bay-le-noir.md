@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: marina-bay-le-noir
-srcHash: '7b5ef7858823'
+srcHash: '95fd20fba210'
 title: 'Le Noir: dónde comer en Marina Bay'
-description: 'Le Noir es un bar-restaurante de ambiente sofisticado y decoración artística ubicado dentro de The Shoppes at Marina Bay Sands (local #01-84), ideal para reservar antes o después de la cena para tomar un cóctel y probar platos pequeños, más que para una comida sentada completa.'
-quickAnswer: 'Le Noir es un bar-restaurante de ambiente sofisticado y decoración artística ubicado dentro de The Shoppes at Marina Bay Sands (local #01-84), ideal para reservar antes o después de la cena para tomar un cóctel y probar platos pequeños, más que para una comida sentada completa. Con una calificación de 4.8 en más de 3,000 reseñas, se trata de un lugar muy conocido y no de un hallazgo secreto, así que conviene reservar con antelación y, si se busca una mesa más tranquila, apuntar a un horario temprano de la tarde-noche.'
+description: 'Le Noir es un bar-restaurante con música en vivo situado en el paseo marítimo de The Shoppes at Marina Bay Sands (local #01-84), bueno tanto para tomar cócteles y platos para compartir como para una comida completa.'
+quickAnswer: 'Le Noir es un bar-restaurante con música en vivo situado en el paseo marítimo de The Shoppes at Marina Bay Sands (local #01-84), bueno tanto para tomar cócteles y platos para compartir como para una comida completa. Con una calificación de 4.8 en más de 3,000 reseñas, se trata de un lugar muy conocido y no de un hallazgo secreto, así que conviene reservar con antelación y, si se busca una mesa más tranquila, apuntar a un horario temprano de la tarde-noche.'
 faq:
   - q: ¿Cómo llego a Le Noir en transporte público?
     a: 'Hay que tomar el MRT hasta la estación Bayfront Station (líneas Circle o Downtown) y seguir el pasaje subterráneo que conecta directamente con The Shoppes at Marina Bay Sands; desde allí, dirigirse al local #01-84, en la primera planta.'
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuál es el mejor momento para ir si se busca una experiencia más tranquila?
     a: El horario temprano de la tarde-noche entre semana, aproximadamente de 18:00 a 19:30, suele ser mucho más tranquilo que el ambiente más animado y tardío de los fines de semana.
   - q: ¿Le Noir es más bien un bar o un restaurante?
-    a: 'Funciona como ambas cosas: es un bar centrado en la coctelería con una puesta en escena muy elaborada, además de contar con una carta de platos pequeños y opciones de cena, por lo que sirve tanto para una copa rápida como para una velada más larga.'
+    a: 'Funciona como ambas cosas: es una coctelería con bandas en vivo todas las noches, además de contar con una carta completa de comida, por lo que sirve tanto para una copa rápida como para una comida más larga.'
   - q: ¿Qué más hay cerca para combinar con la visita?
     a: El ArtScience Museum, el Sands SkyPark y el espectáculo nocturno de luces Spectra en el paseo marítimo se encuentran todos a poca distancia a pie.
 ---
 
 ## Por qué ir
 
-Le Noir se encuentra dentro del extenso complejo comercial y gastronómico de Marina Bay Sands, aunque no transmite en absoluto la sensación de un restaurante de centro comercial. Su interior apuesta por una estética oscura y teatral —lacado negro, detalles dorados, instalaciones florales de gran tamaño e iluminación tenue— que lo ha convertido en un fondo muy popular para fotografías, tanto como por su comida y bebida.
+Le Noir se encuentra dentro del extenso complejo comercial y gastronómico de Marina Bay Sands, aunque no transmite en absoluto la sensación de un restaurante de centro comercial. La sala combina madera, mármol y toques dorados, un ambiente que atrae tanto como la propia comida y bebida.
 
 El local funciona principalmente como bar, aunque cuenta con una carta amplia de platos pequeños y opciones de cena, lo que lo hace muy versátil: se puede pasar solo por un cóctel o quedarse toda la noche compartiendo platos. Una calificación de 4.8 basada en más de 3,000 reseñas es una señal muy sólida para un local de este tamaño, y refleja constancia en el tiempo más que una moda pasajera.
 
@@ -32,7 +32,7 @@ Si se viene desde el distrito financiero de Marina Bay o desde Gardens by the Ba
 
 ## Qué ver y qué comer
 
-La carta combina platos pequeños de inspiración europea con una selección de cócteles pensada para la puesta en escena: el humo, el hielo seco y las guarniciones elaboradas forman parte del atractivo, no solo las bebidas en sí. Se puede esperar una variedad de bocados para compartir, ideales para pasar varias horas picando: tablas al estilo de embutidos, platos pequeños de mariscos y una selección de carnes y pastas para quienes buscan una comida más completa.
+La carta combina platos pequeños de inspiración europea con una selección de cócteles pensada para la puesta en escena: el humo, el hielo seco y las guarniciones elaboradas forman parte del atractivo, no solo las bebidas en sí. Se puede esperar una variedad de bocados para compartir, ideales para pasar varias horas picando: flatbreads (panes planos), platos pequeños de mariscos y una selección de carnes y pastas para quienes buscan una comida más completa.
 
 La verdadera protagonista es la carta de cócteles, con creaciones de autor pensadas tanto para sorprender visualmente como para estar bien equilibradas en sabor. Como Le Noir está dentro del complejo de Marina Bay Sands, combina de forma natural con una noche que incluya también el Sands SkyPark, el área de casino o un paseo por el paseo marítimo hacia el Merlion y el puente Helix (Helix Bridge).
 
@@ -46,10 +46,10 @@ Para quienes buscan una mesa donde se pueda conversar, reservar temprano es la o
 
 Le Noir es un lugar muy conocido dentro de la escena de bares de Singapur, no un secreto bien guardado, así que conviene tratarlo como tal: reservar mesa con antelación, especialmente para las noches de fin de semana, en lugar de confiar en conseguir sitio sin reserva. El pago casi siempre se realiza con tarjeta o billetera móvil —el efectivo apenas se usa en los bares de este complejo— y el cargo por servicio junto con el GST suelen venir ya incluidos en la cuenta, por lo que no se espera ni es costumbre dejar propina adicional en Singapur.
 
-El error más habitual entre los visitantes es presentarse sin reserva un viernes o sábado por la noche y encontrarse con que no hay mesa disponible o con una espera larga; llamar o reservar en línea con anticipación evita este problema por completo. El código de vestimenta tiende a lo informal-elegante o superior: no es un lugar para ropa de playa ni chanclas, dado que se encuentra dentro de un complejo comercial de lujo.
+El error más habitual entre los visitantes es presentarse sin reserva un viernes o sábado por la noche y encontrarse con que no hay mesa disponible o con una espera larga; llamar o reservar en línea con anticipación evita este problema por completo. Dentro el ambiente es informal-elegante, mientras que en las mesas al aire libre se admite la ropa informal.
 
 Si el objetivo principal es disfrutar del efecto visual del espacio, conviene considerar ir solo por un cóctel en un horario tranquilo entre semana, en lugar de comprometerse a una cena completa en horas de máxima afluencia; así se puede disfrutar del diseño y de la carta de cócteles sin tener que competir por una mesa.
 
 ## Qué combinar cerca de allí
 
-Después de Le Noir, tanto el ArtScience Museum como el mirador de la piscina infinita de Marina Bay Sands (accesible con entrada para quienes no se alojan en el hotel) quedan a poca distancia caminando, al igual que el espectáculo nocturno de luces y agua Spectra, que se presenta en el paseo marítimo en horarios programados por la noche y que vale la pena tener en cuenta al planificar la cena si se quiere disfrutar después.
+Después de Le Noir, tanto el ArtScience Museum como el Sands SkyPark Observation Deck (accesible con entrada) quedan a poca distancia caminando, al igual que el espectáculo nocturno de luces y agua Spectra, que se presenta en el paseo marítimo en horarios programados por la noche y que vale la pena tener en cuenta al planificar la cena si se quiere disfrutar después.

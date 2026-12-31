@@ -13,7 +13,7 @@ tags:
 quickAnswer: Zest is a zero-waste cocktail bar in Seoul's Gangnam-gu, currently ranked No. 2 on Asia's 50 Best Bars 2026 list and named Best Bar in Korea for a fourth consecutive year. It's known for house-made spirits and sodas, especially the hallabong-based Jeju Garibaldi. Book ahead, and go on a weeknight for a calmer, unhurried visit. Always confirm current hours, address, and reservation details directly with the bar before you go.
 faq:
   - q: Where exactly is Zest located?
-    a: It's in Gangnam-gu, Seoul, near the Gangnam Station (Line 2) / Sinnonhyeon Station (Line 9) area. Confirm the precise address and nearest exit on the bar's official page before heading over, as details can shift.
+    a: It's at 26 Dosan-daero 55-gil in Gangnam-gu, Seoul. The nearest subway stop is Apgujeong Rodeo Station on the Suin–Bundang Line, about a five-minute walk away.
   - q: Do I need a reservation?
     a: Given its ranking as one of Asia's top bars, yes. Treat a booking as essential, especially for weekend evenings. Reserve through the bar's official channel or a trusted platform.
   - q: What should I order?
@@ -52,7 +52,7 @@ place:
     - 'Friday: 6:30 PM – 2:00 AM'
     - 'Saturday: 3:00 PM – 2:00 AM'
     - 'Sunday: 3:00 PM – 2:00 AM'
-updatedDate: '2026-11-25'
+updatedDate: '2027-01-01'
 ---
 ## Why Zest matters right now
 
@@ -64,7 +64,7 @@ What sets it apart is its zero-waste ethos. Rather than treating sustainability 
 
 Zest sits in Gangnam-gu, Seoul's glossy southern business-and-nightlife district known for high-rise offices, luxury retail, and a dense cluster of the city's most ambitious bars and restaurants. Gangnam rewards a bit of wandering after dark. This is a neighborhood where basement-level cocktail dens sit below unmarked doors.
 
-Because exact address and access details can shift, confirm the current location and nearest subway exit on Zest's official channels or a reliable booking platform before you go. Gangnam Station (Line 2) and Sinnonhyeon Station (Line 9) are the general anchors for this part of the district.
+The bar is at 26 Dosan-daero 55-gil. The nearest subway stop is Apgujeong Rodeo Station on the Suin–Bundang Line, about a five-minute walk away. Gangnam Station (Line 2) is about 3km to the south, so take a taxi or the subway if you're starting from there.
 
 ## What to expect inside
 

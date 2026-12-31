@@ -1,6 +1,6 @@
 ---
 title: 'Thian Hock Keng Temple: Tiong Bahru Travel Guide (4.5★)'
-description: Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper despite the regional listing. 4.5★ (2,426 reviews). What visitors say, hours, and tips.
+description: Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper. 4.5★ (2,426 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Tiong Bahru
 category: attraction
@@ -61,41 +61,21 @@ place:
 tags:
   - tiong bahru
   - historic site
-quickAnswer: >-
-  Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong
-  Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper despite
-  the regional listing. It's open daily 7:30am–5pm and free to enter. Go on a
-  weekday, or before 9am on weekends, to see the carved beams and courtyard
-  shrines without the tour groups.
+quickAnswer: Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper. It's open daily 7:30am–5pm (last entry 4:45pm) and free to enter. Go on a weekday, or before 9am on weekends, to see the carved beams and courtyard shrines without the tour groups.
 faq:
   - q: Is Thian Hock Keng actually in Tiong Bahru?
-    a: >-
-      No. It's on Telok Ayer Street near the Chinatown/Tanjong Pagar CBD fringe,
-      roughly a 15–20 minute walk or one MRT stop from central Tiong Bahru. The
-      regional listing groups it broadly, but plan your route via Telok Ayer or
-      Tanjong Pagar MRT, not Tiong Bahru MRT.
+    a: No. It's on Telok Ayer Street near the Chinatown/Tanjong Pagar CBD fringe, more than 2 km from Tiong Bahru MRT, or two MRT stops from there to Tanjong Pagar. Plan your route via Telok Ayer or Tanjong Pagar MRT, not Tiong Bahru MRT.
   - q: What are the opening hours and is there an entry fee?
-    a: >-
-      The temple is open daily from 7:30am to 5:00pm, and entry is free. A
-      donation box near the entrance is optional.
+    a: The temple is open daily from 7:30am to 5:00pm, and entry is free. A donation box near the entrance is optional.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends before 9am are the calmest window. On weekdays it stays fairly
-      quiet throughout the day; the busiest stretch is weekends from 9am to 5pm,
-      when tour groups tend to arrive.
+    a: Weekends before 9am are the calmest window. On weekdays it stays fairly quiet throughout the day; the busiest stretch is weekends from 9am to 5pm, when tour groups tend to arrive.
   - q: How long should I plan for a visit?
-    a: >-
-      Most visitors spend 20–30 minutes seeing the main halls and courtyard. Add
-      another 10–15 minutes if you want to read the heritage inscriptions or
-      check the small exhibit inside the compound.
+    a: Most visitors spend 20–30 minutes seeing the main halls and courtyard. Add another 10–15 minutes if you want to read the heritage inscriptions or check the small exhibit inside the compound.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      Al-Abrar Mosque and Nagore Dargah are both a few minutes' walk along the
-      same street. Tanjong Pagar's food and drink strip is a short walk away for
-      a meal afterward.
+    a: Al-Abrar Mosque and Nagore Dargah are both a few minutes' walk along the same street. Tanjong Pagar's food and drink strip is a short walk away for a meal afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2027-01-01'
 ---
 
 Telok Ayer Street runs along what used to be Singapore's shoreline, back before land reclamation pushed the sea nearly a kilometre away. Thian Hock Keng stands exactly where Hokkien immigrants once stepped off their junks and walked straight to the Goddess of the Sea to give thanks for surviving the crossing. That's the whole reason it's here: this patch of ground was the first solid land many of them touched.
@@ -110,18 +90,18 @@ Look up at the roof ridges and you'll see pairs of dragons flanking a flaming pe
 
 Walk the entrance courtyard slowly and you're reading a piece of trading history. Stone tablets and inscribed plaques record donations from 19th-century Hokkien merchants who funded construction and later restorations.
 
-Tan Tock Seng, the philanthropist whose name now sits on one of Singapore's major hospitals, was among the early patrons. The temple was gazetted a National Monument in 1973 and underwent a major restoration in the 2000s that won a UNESCO Asia-Pacific heritage award for how faithfully it preserved original techniques.
+Tan Tock Seng, the philanthropist whose name now sits on one of Singapore's major hospitals, was among the early patrons. The temple was gazetted a National Monument in 1973 and underwent a major restoration from 1998 to 2000 that earned an honourable mention in the UNESCO Asia-Pacific Heritage Awards in 2001.
 
 ## Getting there and getting in
 
-The temple sits at 158 Telok Ayer Street, in the Chinatown/CBD fringe rather than Tiong Bahru itself, so don't let the regional tag mislead your route planning.
+The temple sits at 158 Telok Ayer Street, in the Chinatown/CBD fringe rather than Tiong Bahru itself.
 
 - **Nearest stations:** Telok Ayer MRT (Downtown Line) and Tanjong Pagar MRT (East-West Line), both roughly a 5–8 minute walk
 - **Hours:** daily, 7:30am–5:00pm
 - **Entry:** free, though a small donation box sits near the entrance
 - **Time needed:** 20–30 minutes for the main halls, longer if you linger over the inscriptions
 
-Because it closes at 5pm sharp, this isn't a place to slot in after a late dinner nearby; plan it as a daytime stop, ideally paired with a walk down the rest of Telok Ayer Street.
+Because it closes at 5pm, with last entry at 4:45pm, this isn't a place to slot in after a late dinner nearby; plan it as a daytime stop, ideally paired with a walk down the rest of Telok Ayer Street.
 
 ## Picking your window
 

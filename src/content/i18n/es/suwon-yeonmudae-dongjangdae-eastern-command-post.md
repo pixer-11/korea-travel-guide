@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: suwon-yeonmudae-dongjangdae-eastern-command-post
-srcHash: 'adface46074b'
+srcHash: 'f98d4bd322a6'
 title: 'Yeonmudae (Dongjangdae, el Puesto de Mando Oriental): Guía de viaje de Suwon'
 description: Yeonmudae (también llamado Dongjangdae, el Puesto de Mando Oriental) es un campo de entrenamiento militar y tiro con arco dentro de la Fortaleza de Hwaseong en Suwon, cuya visita es ideal combinar con un paseo por las murallas de la fortaleza desde la Puerta Janganmun.
-quickAnswer: Yeonmudae (también llamado Dongjangdae, el Puesto de Mando Oriental) es un campo de entrenamiento militar y tiro con arco dentro de la Fortaleza de Hwaseong en Suwon, cuya visita es ideal combinar con un paseo por las murallas de la fortaleza desde la Puerta Janganmun. Calcula entre 30 y 45 minutos aquí, más tiempo si pruebas el campo de tiro con arco, y combínalo con la cercana compuerta Hwahongmun y la Puerta Yeonpung para una excursión de medio día. La entrada a esta sección suele ser gratuita o estar incluida en la económica entrada general a la Fortaleza de Hwaseong, pero confirma los horarios actuales antes de ir.
+quickAnswer: 'Yeonmudae (también llamado Dongjangdae, el Puesto de Mando Oriental) es un campo de entrenamiento militar y tiro con arco dentro de la Fortaleza de Hwaseong en Suwon, cuya visita es ideal combinar con un paseo por las murallas de la fortaleza desde la Puerta Janganmun. Calcula entre 30 y 45 minutos aquí, más tiempo si pruebas el campo de tiro con arco, y combínalo con la cercana compuerta Hwahongmun y la Puerta Changnyongmun (la Puerta Este) para una excursión de medio día. Las murallas de la fortaleza son gratuitas y están abiertas todo el año, pero el campo de tiro con arco tiene su propio horario: de 09:30 a 17:30 de marzo a octubre y de 09:30 a 17:00 de noviembre a febrero, con una pausa para comer de 12:00 a 13:00 en invierno.'
 faq:
   - q: ¿Cómo llego a Yeonmudae sin coche?
     a: Toma un autobús local hacia la parada de Dongjangdae/Yeonmudae desde la Estación de Suwon (Suwon Station) o desde Hwaseong Haenggung, o camina por la ruta de la muralla de la fortaleza hacia el este desde la Puerta Janganmun (unos 20-25 minutos).
   - q: ¿Hay una tarifa de entrada solo para Yeonmudae?
-    a: Yeonmudae forma parte del circuito de la muralla de la Fortaleza de Hwaseong, generalmente cubierto por la económica entrada general de la fortaleza; algunas secciones son de acceso libre. Confirma las tarifas y horarios actuales antes de visitar, ya que pueden cambiar.
+    a: No. Yeonmudae forma parte del circuito de la muralla de la Fortaleza de Hwaseong, y recorrer las murallas es gratis todo el año. El tiro con arco se cobra aparte.
   - q: ¿Realmente puedo disparar con arco allí?
-    a: Sí, un campo de tiro con arco junto al puesto de mando permite a los visitantes alquilar un arco y flechas para disparar a un blanco tradicional por una pequeña tarifa, que normalmente se paga en el lugar.
+    a: Sí, un campo de tiro con arco junto al puesto de mando permite a los visitantes alquilar un arco y flechas para disparar a un blanco tradicional por una pequeña tarifa, que normalmente se paga en el lugar. El campo funciona de 09:30 a 17:30 de marzo a octubre y de 09:30 a 17:00 de noviembre a febrero, y en invierno cierra de 12:00 a 13:00.
   - q: ¿Cuánto tiempo debería reservar?
-    a: Planea entre 30 y 45 minutos para la plaza y el puesto de mando, además de tiempo extra si pruebas el tiro con arco o continúas caminando por la muralla hasta Hwahongmun o la Puerta Yeonpungmun.
+    a: Planea entre 30 y 45 minutos para la plaza y el puesto de mando, además de tiempo extra si pruebas el tiro con arco o continúas caminando por la muralla hasta Hwahongmun o la Puerta Changnyongmun.
   - q: ¿Cuál es la mejor época del año o del día para visitar?
     a: La primavera y el otoño ofrecen el clima más agradable; temprano por la mañana o al final de la tarde hay mejor luz y menos multitudes que al mediodía, especialmente los fines de semana.
 ---
@@ -36,7 +36,7 @@ Los taxis desde el centro de Suwon (cerca de la Estación de Suwon o Paldalmun) 
 
 La pieza central es la propia plataforma del puesto de mando, una estructura de piedra y madera elevada sobre el campo de desfiles, desde la cual los oficiales antaño supervisaban los ejercicios y revisaban las formaciones de tropas. El campo abierto frente a ella es lo bastante grande como para imaginar ejercicios de caballería e infantería teniendo lugar allí. Junto a la plaza hay un campo de tiro con arco en funcionamiento donde los visitantes pueden alquilar un arco y flechas por una tarifa módica e intentar acertar en un blanco tradicional, un guiño al propósito original del lugar y una de las experiencias más participativas disponibles en todo el recinto de la fortaleza.
 
-Vale la pena dedicar tiempo a examinar los tramos de muralla y las torres de vigilancia cercanas, incluidas las vistas hacia Hwahongmun, la ornamentada compuerta de siete arcos que cruza el arroyo Suwoncheon, a un corto paseo cuesta abajo. La Puerta Yeonpungmun también está a poca distancia para quienes continúen el recorrido de la muralla.
+Vale la pena dedicar tiempo a examinar los tramos de muralla y las torres de vigilancia cercanas, incluidas las vistas hacia Hwahongmun, la ornamentada compuerta de siete arcos que cruza el arroyo Suwoncheon, a un corto paseo cuesta abajo. Changnyongmun, la Puerta Este, también está a poca distancia para quienes continúen el recorrido de la muralla.
 
 ## Cuándo ir
 
@@ -46,6 +46,6 @@ Los días entre semana son notablemente más tranquilos que los fines de semana,
 
 ## Alrededores y consejos prácticos
 
-La entrada a la Fortaleza de Hwaseong es económica y normalmente cubre todo el circuito de la muralla, aunque conviene verificar localmente los precios y horarios actuales, ya que estos detalles cambian periódicamente. Usa calzado adecuado para caminar: los senderos de conexión de la muralla incluyen escalones de piedra irregulares y pendientes moderadas. Combina Yeonmudae con un paseo hasta Hwahongmun y, si el tiempo lo permite, con el Palacio Hwaseong Haenggung para completar el recorrido histórico completo, desde el puesto de mando militar hasta la residencia real.
+El Palacio Hwaseong Haenggung tiene su propia entrada, aparte del circuito de la muralla. Usa calzado adecuado para caminar: los senderos de conexión de la muralla incluyen escalones de piedra irregulares y pendientes moderadas. Combina Yeonmudae con un paseo hasta Hwahongmun y, si el tiempo lo permite, con el Palacio Hwaseong Haenggung para completar el recorrido histórico completo, desde el puesto de mando militar hasta la residencia real.
 
-Alquilar el pequeño tranvía de la fortaleza (Hwaseong-eolyeolcha) es un atajo cómodo para quienes quieran ver más de la muralla sin recorrerla toda a pie.
+Subir al pequeño tranvía de la fortaleza (Hwaseong Eocha), que no circula los lunes, es un atajo cómodo para quienes quieran ver más de la muralla sin recorrerla toda a pie.

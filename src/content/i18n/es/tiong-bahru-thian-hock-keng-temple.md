@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tiong-bahru-thian-hock-keng-temple
-srcHash: 'b93b36808acc'
+srcHash: '78b7bac4a011'
 title: 'Templo Thian Hock Keng: Guía de viaje de Tiong Bahru (4,5★)'
-description: 'El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho a pesar de aparecer bajo esa zona. 4,5★ (2.426 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho a pesar de aparecer bajo esa zona. Abre todos los días de 7:30 a 17:00 y la entrada es gratuita. Conviene ir un día de semana, o antes de las 9:00 los fines de semana, para ver las vigas talladas y los altares del patio sin grupos turísticos de por medio.
+description: 'El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho. 4,5★ (2.426 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho. Abre todos los días de 7:30 a 17:00 (última entrada a las 16:45) y la entrada es gratuita. Conviene ir un día de semana, o antes de las 9:00 los fines de semana, para ver las vigas talladas y los altares del patio sin grupos turísticos de por medio.
 faq:
   - q: ¿Está el templo Thian Hock Keng realmente en Tiong Bahru?
-    a: No. Se encuentra en Telok Ayer Street, cerca del límite entre Chinatown y el distrito financiero de Tanjong Pagar, a unos 15-20 minutos a pie o a una parada de MRT del centro de Tiong Bahru. La ficha regional lo agrupa de forma amplia, pero conviene planear la ruta a través del MRT Telok Ayer o Tanjong Pagar, no del MRT Tiong Bahru.
+    a: No. Se encuentra en Telok Ayer Street, cerca del límite entre Chinatown y el distrito financiero de Tanjong Pagar, a más de 2 km del MRT Tiong Bahru; desde allí hay dos paradas de MRT hasta Tanjong Pagar. Conviene planear la ruta a través del MRT Telok Ayer o Tanjong Pagar, no del MRT Tiong Bahru.
   - q: ¿Cuáles son los horarios de apertura y hay que pagar entrada?
     a: El templo abre todos los días de 7:30 a 17:00 y la entrada es gratuita. Hay una caja de donativos junto a la entrada, pero es opcional.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -32,18 +32,18 @@ Si se mira hacia las crestas del tejado, pueden verse parejas de dragones flanqu
 
 Recorrer despacio el patio de entrada equivale a leer un fragmento de la historia comercial de la ciudad. Tablillas de piedra y placas grabadas registran las donaciones de comerciantes hokkien del siglo XIX que financiaron la construcción y las restauraciones posteriores.
 
-Tan Tock Seng, el filántropo cuyo nombre lleva hoy uno de los principales hospitales de Singapur, figuró entre los primeros benefactores. El templo fue declarado Monumento Nacional en 1973 y en la década de 2000 pasó por una gran restauración que recibió un premio de patrimonio de la UNESCO para Asia-Pacífico por la fidelidad con la que se preservaron las técnicas originales.
+Tan Tock Seng, el filántropo cuyo nombre lleva hoy uno de los principales hospitales de Singapur, figuró entre los primeros benefactores. El templo fue declarado Monumento Nacional en 1973 y entre 1998 y 2000 pasó por una gran restauración que en 2001 obtuvo una mención honorífica en los premios de patrimonio de la UNESCO para Asia-Pacífico.
 
 ## Cómo llegar y qué encontrar al entrar
 
-El templo se encuentra en el número 158 de Telok Ayer Street, en el límite entre Chinatown y el distrito financiero, no en Tiong Bahru propiamente dicho, así que conviene no dejarse guiar por la etiqueta regional al planear la ruta.
+El templo se encuentra en el número 158 de Telok Ayer Street, en el límite entre Chinatown y el distrito financiero, no en Tiong Bahru propiamente dicho.
 
 - **Estaciones más cercanas:** MRT Telok Ayer (línea Downtown) y MRT Tanjong Pagar (línea East-West), ambas a unos 5-8 minutos a pie
 - **Horario:** todos los días, de 7:30 a 17:00
 - **Entrada:** gratuita, aunque hay una pequeña caja de donativos cerca de la entrada
 - **Tiempo necesario:** de 20 a 30 minutos para los salones principales, más si se se detiene uno a leer las inscripciones
 
-Como cierra puntualmente a las 17:00, no es un lugar para encajar después de una cena tardía por la zona; conviene planearlo como parada diurna, idealmente combinada con un paseo por el resto de Telok Ayer Street.
+Como cierra a las 17:00, con última entrada a las 16:45, no es un lugar para encajar después de una cena tardía por la zona; conviene planearlo como parada diurna, idealmente combinada con un paseo por el resto de Telok Ayer Street.
 
 ## Elegir el mejor momento
 

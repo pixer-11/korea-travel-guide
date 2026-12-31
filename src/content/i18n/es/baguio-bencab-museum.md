@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: baguio-bencab-museum
-srcHash: 'cdc37562c4a7'
+srcHash: 'f9dbf4039cf7'
 title: 'Museo BenCab: guía de viaje de Baguio (4.5★)'
-description: 'El Museo BenCab se encuentra en la carretera Asin, en Tuba, Benguet, a unos 15-20 minutos del centro de Baguio, y abre todos los días excepto los lunes, de 9:00 a 18:00. 4.5★ (3,645 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo BenCab se encuentra en la carretera Asin, en Tuba, Benguet, a unos 15-20 minutos del centro de Baguio, y abre todos los días excepto los lunes, de 9:00 a 18:00. Conviene reservar entre 1.5 y 2 horas para recorrer las galerías, el ala de artefactos cordilleranos y el sendero ecológico exterior con sus estanques de patos. Lo ideal es ir temprano un día entre semana si se quiere disfrutar de la terraza y los senderos en soledad.
+description: 'El Museo BenCab se encuentra en la carretera Asin, en Tuba, Benguet, a unos 15-20 minutos del centro de Baguio, y abre de 9:00 a 18:00; cierra los lunes y algunos festivos. 4.5★ (3,645 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo BenCab se encuentra en la carretera Asin, en Tuba, Benguet, a unos 15-20 minutos del centro de Baguio, y abre de 9:00 a 18:00; cierra los lunes y algunos festivos. Conviene reservar entre 1.5 y 2 horas para recorrer las galerías, el ala de artefactos cordilleranos y el sendero ecológico exterior con sus estanques de patos. Lo ideal es ir temprano un día entre semana si se quiere disfrutar de la terraza y los senderos en soledad.
 faq:
   - q: ¿Cuánto tiempo debería destinar al Museo BenCab?
     a: Conviene reservar entre 1.5 y 2 horas para ver las galerías interiores y el sendero ecológico exterior sin apuros. Si se quiere disfrutar de un café con calma en la cafetería, hay que sumar algo más de tiempo.
   - q: ¿El Museo BenCab abre todos los días?
-    a: 'No: permanece cerrado los lunes. Abre de martes a domingo, de 9:00 a 18:00.'
+    a: 'No: permanece cerrado los lunes, el día de Navidad y el día de Año Nuevo. El resto del tiempo abre de martes a domingo, de 9:00 a 18:00, con última entrada a las 17:30.'
   - q: ¿Cómo se llega al Museo BenCab desde el centro de Baguio?
     a: El trayecto en taxi o aplicación de transporte por la carretera Asin, en Tuba, Benguet, toma entre 15 y 20 minutos aproximadamente. También pasan cerca algunos jeepneys con destino a Asin, aunque conviene confirmar el punto de bajada con el conductor.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
@@ -35,7 +35,7 @@ Conviene repartir el tiempo entre cuatro zonas bien diferenciadas:
 - La Galería Cabrera, con pinturas y bocetos que abarcan toda su carrera
 - El ala de artefactos indígenas de la Cordillera, con tallas, textiles y herramientas tribales
 - La Galería Contemporánea, con obras de otros artistas filipinos de su colección privada
-- El Sendero Ecológico exterior y la Granja Tesima, con caminos descendentes, un pequeño estanque y vistas a la montaña
+- El Sendero Ecológico exterior y BenCab Farm & Garden, con caminos descendentes, un pequeño estanque y vistas a la montaña
 
 Es fácil saltarse la sección exterior si se anda con prisa, pero sería un error. El sendero ecológico desciende serpenteando entre plantas nativas mientras el valle se despliega abajo, y es justamente ahí donde el museo deja de sentirse como un espacio cerrado y empieza a fundirse con el paisaje en el que fue construido.
 
@@ -47,7 +47,7 @@ Muchos visitantes lo combinan con otras paradas de la carretera Asin, que contin
 
 ## Cuándo ir
 
-El museo permanece cerrado los lunes, así que conviene tenerlo en cuenta al planear un itinerario por Baguio. Los días en que abre —de martes a domingo— el horario va de 9:00 a 18:00, lo que deja una jornada completa por delante.
+El museo permanece cerrado los lunes, el día de Navidad y el día de Año Nuevo, así que conviene tenerlo en cuenta al planear un itinerario por Baguio. Los días en que abre, el horario va de 9:00 a 18:00, con última entrada a las 17:30.
 
 Las mañanas entre semana, poco después de la apertura, suelen ser las más tranquilas, antes de que lleguen los grupos escolares y los visitantes de fin de semana. Gracias al clima fresco de Baguio, el sendero exterior resulta agradable la mayor parte del año, aunque en la temporada de neblina (aproximadamente de junio a octubre) puede formarse niebla en el valle, algo que le da un aire evocador al lugar, aunque a veces limita la vista.
 
@@ -58,7 +58,7 @@ El Museo BenCab es muy conocido dentro del circuito turístico de Baguio, por lo
 - **Llegue temprano entre semana.** Las mañanas justo después de la apertura, a las 9:00, son las más tranquilas, sobre todo a mitad de semana.
 - **Pague en la taquilla de entrada.** Lo más seguro es llevar efectivo; la aceptación de tarjetas en atractivos rurales de Filipinas puede ser irregular, así que no conviene confiarse.
 - **No se apresure en el sendero ecológico exterior.** Muchos turistas se quedan solo con las galerías interiores y se pierden el estanque y los senderos con vista al valle, que representan la mitad de la experiencia.
-- **Etiqueta fotográfica:** en la mayoría de las galerías se permiten fotos personales sin flash, pero conviene revisar los carteles de cada sala, ya que las normas pueden variar según la exposición.
+- **Etiqueta fotográfica:** se permiten las fotos fijas de uso personal, pero no el flash, la grabación de vídeo, los drones, los trípodes ni los palos selfi (los palos selfi sí se pueden usar en la zona de Farm & Gardens).
 - **Lleve una chaqueta ligera.** Incluso al mediodía, la altitud de Tuba mantiene los espacios exteriores del museo con brisa y notablemente más frescos que en las zonas bajas de Filipinas.
 
 La cafetería del lugar sirve café con influencia cordillerana y algunos bocadillos con vista al valle, una buena excusa para quedarse un rato más en lugar de tratarlo como una parada rápida para fotos. Conviene reservar al menos medio día si se combina con otros atractivos cercanos de la carretera Asin.

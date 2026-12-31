@@ -76,7 +76,7 @@ faq:
     a: Yes, it's open 24 hours every day, though lighting is limited in parts after dark, so daytime visits are more comfortable for first-timers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 The first thing you notice past the entrance is the canopy. Rain trees and tropical hardwoods arch over the main road through the park, dropping the temperature a few degrees and scattering light across the tarmac in moving patches.
@@ -93,7 +93,7 @@ Long-tailed macaques are part of the deal here. They swing through the trees nea
 
 The garden sits on Jalan Tun Abdul Razak in Ayer Keroh, about 15–20 minutes by car or Grab from Malacca's historic center. There's no dedicated train line, so a taxi, ride-hail app, or rental car is the practical option.
 
-If you're combining sights, Ayer Keroh also hosts the Melaka Zoo and A Famosa-adjacent attractions, making it easy to build a half-day loop through the area. Parking is plentiful and free in most sections near the main entrances.
+If you're combining sights, Ayer Keroh also hosts the Melaka Zoo, making it easy to build a half-day loop through the area. Parking is plentiful and free in most sections near the main entrances.
 
 ## What to see and do
 

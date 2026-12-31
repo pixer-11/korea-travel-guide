@@ -59,44 +59,24 @@ place:
 tags:
   - seoul
   - art gallery
-quickAnswer: >-
-  Leeum Museum of Art sits on a quiet slope in Itaewon, Yongsan District, split
-  across three connected buildings designed by Mario Botta, Jean Nouvel and Rem
-  Koolhaas. It's closed Mondays and open 10am–6pm the rest of the week; weekends
-  get busy between 11am and 6pm, so an early weekday visit is the calmest
-  option. Budget two to three hours to cover the traditional art collection, the
-  contemporary galleries and the outdoor sculpture areas.
+quickAnswer: Leeum Museum of Art sits on a quiet slope in Itaewon, Yongsan District, split across three connected buildings designed by Mario Botta, Jean Nouvel and Rem Koolhaas. It's closed Mondays and open 10am–6pm the rest of the week; weekends get busy between 11am and 6pm, so an early weekday visit is the calmest option. Budget two to three hours to cover the traditional art collection, the contemporary galleries and the outdoor garden.
 faq:
   - q: What are the opening hours for Leeum Museum of Art?
-    a: >-
-      It's open Tuesday through Sunday from 10:00 AM to 6:00 PM and closed every
-      Monday. Last entry is typically before the closing hour, so arrive by
-      mid-afternoon to see everything unhurried.
+    a: It's open Tuesday through Sunday from 10:00 AM to 6:00 PM and closed Mondays, January 1, Lunar New Year's Day and Chuseok. Ticket sales end at 5:30 PM, so arrive by mid-afternoon to see everything unhurried.
   - q: When is the quietest time to visit Leeum?
-    a: >-
-      Weekends get busy from 11am to 6pm, so a weekday, especially soon after
-      the 10am opening, is your best chance at emptier galleries.
+    a: Weekends get busy from 11am to 6pm, so a weekday, especially soon after the 10am opening, is your best chance at emptier galleries.
   - q: How do I get to Leeum Museum of Art?
-    a: >-
-      The museum is in Yongsan District at 60-16 Itaewon-ro 55-gil, on a
-      hillside above Itaewon. It's about a ten-to-fifteen-minute uphill walk
-      from either Itaewon Station or Hangangjin Station, both on Line 6.
+    a: 'The museum is in Yongsan District at 60-16 Itaewon-ro 55-gil, on a hillside above Itaewon. The short way is from Hangangjin Station (Line 6): leave by Exit 1, head toward Itaewon and turn right up the first alley, about five minutes uphill. Itaewon Station, also on Line 6, is farther.'
   - q: How much time should I plan for a visit?
-    a: >-
-      Most visitors spend two to three hours covering both the M1 traditional
-      art building and the M2 contemporary building, plus the outdoor sculpture
-      areas.
+    a: Most visitors spend two to three hours covering both the M1 traditional art building and the M2 contemporary building, plus the outdoor garden.
   - q: What's nearby if I want to combine this with another stop?
-    a: >-
-      Leeum sits close to the Itaewon and Hannam-dong neighborhoods, both known
-      for cafes, galleries, and boutique shopping, making them an easy add-on
-      before or after the museum.
+    a: Leeum sits close to the Itaewon and Hannam-dong neighborhoods, both known for cafes, galleries, and boutique shopping, making them an easy add-on before or after the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
-Three distinct buildings sit on the hillside above Itaewon, each a different material and shape: Mario Botta's terracotta-brick M1 for traditional Korean art, Jean Nouvel's black metal M2 for contemporary and international work, and Rem Koolhaas's low glass-and-concrete structure that houses the Samsung Child Education & Culture Center and event spaces. You notice the contrast before you notice any single artwork, which is the point. Leeum was built by the Samsung family's Hoam Foundation and opened in 2004, and the architecture itself is treated as part of the collection.
+Three distinct buildings sit on the hillside above Itaewon, each a different material and shape: Mario Botta's terracotta-brick M1 for traditional Korean art, Jean Nouvel's black metal M2 for contemporary and international work, and Rem Koolhaas's low glass-and-concrete structure that houses the Samsung Child Education & Culture Center and event spaces. You notice the contrast before you notice any single artwork, which is the point. Leeum was built by the Samsung Foundation of Culture and opened in 2004, and the architecture itself is treated as part of the collection.
 
 ## Inside M1: celadon, ink, and Buddhist painting
 
@@ -108,20 +88,20 @@ Nouvel's building feels colder and more industrial, all dark steel and cantileve
 
 ## Reading the building as you walk it
 
-Give yourself time to look up and around, not just at the wall labels. The transition between M1's warm brick spiral and M2's cold black panels is deliberately jarring, and the outdoor sculpture garden between and around the buildings holds large-scale works by artists like Louise Bourgeois and Anish Kapoor. Botta, Nouvel and Koolhaas each built to a different logic, and Leeum's own layout is arguably its most ambitious exhibit.
+Give yourself time to look up and around, not just at the wall labels. The transition between M1's warm brick spiral and M2's cold black panels is deliberately jarring, and the outdoor deck, once a sculpture garden with works by Louise Bourgeois and Anish Kapoor, has since April 2026 been the Gabriel Orozco Garden, planted with pines, bamboo and plum trees. Botta, Nouvel and Koolhaas each built to a different logic, and Leeum's own layout is arguably its most ambitious exhibit.
 
 ## Planning your hours
 
-Leeum is closed on Mondays, which trips up a lot of first-time visitors mapping out a Seoul itinerary. The rest of the week it runs 10am to 6pm, with the last admission typically cut off before closing, so arriving by mid-afternoon at the latest gives you a full visit without rushing the final rooms. Weekends draw the heaviest crowds between 11am and 6pm; if you can go on a weekday morning, do it.
+Leeum is closed on Mondays, which trips up a lot of first-time visitors mapping out a Seoul itinerary. The rest of the week it runs 10am to 6pm, with ticket sales ending at 5:30pm, so arriving by mid-afternoon at the latest gives you a full visit without rushing the final rooms. Weekends draw the heaviest crowds between 11am and 6pm; if you can go on a weekday morning, do it.
 
-- Closed: Monday
+- Closed: Monday, January 1, Lunar New Year's Day, Chuseok
 - Open Tuesday–Sunday: 10:00 AM – 6:00 PM
 - Busiest window: 11am–6pm on weekends
 - Best bet for quiet galleries: a weekday, as early in the day as possible
 
 ## Getting there and moving through the site
 
-The museum sits at 60-16 Itaewon-ro 55-gil in Yongsan District, on a residential slope above the main Itaewon strip, so the last stretch on foot is uphill and involves stairs. It's a walkable distance from Itaewon Station on Line 6, and also reachable from Hangangjin Station, also on Line 6, depending on which side of the neighborhood you're coming from. There's no direct subway exit at the museum's door, so plan for a ten-to-fifteen-minute walk either way and wear shoes you don't mind climbing in.
+The museum sits at 60-16 Itaewon-ro 55-gil in Yongsan District, on a residential slope above the main Itaewon strip, so the last stretch on foot is uphill and involves stairs. The closest station is Hangangjin on Line 6; Itaewon Station, on the same line, is within walking distance too. There's no direct subway exit at the museum's door, so plan for about five minutes uphill from Hangangjin Station Exit 1, longer from Itaewon, and wear shoes you don't mind climbing in.
 
 ## Buying tickets and moving through the galleries
 

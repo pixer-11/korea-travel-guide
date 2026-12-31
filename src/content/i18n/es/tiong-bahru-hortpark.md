@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tiong-bahru-hortpark
-srcHash: 'b1060b6ca2ad'
+srcHash: '0c3d7f2d6a3b'
 title: 'HortPark: Guía de viaje de Tiong Bahru (4,5★)'
 description: 'HortPark, en Tiong Bahru, es un parque de jardinería de 23 hectáreas, gratuito, ubicado junto a Alexandra Road y abierto todos los días de 6:00 a 23:00. 4,5★ (3.296 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: HortPark, en Tiong Bahru, es un parque de jardinería de 23 hectáreas, gratuito, ubicado junto a Alexandra Road y abierto todos los días de 6:00 a 23:00. Es conocido sobre todo por sus jardines temáticos de demostración, una tienda de artículos de jardinería y un restaurante europeo escondido entre la vegetación. Entre semana hay poca gente. Los fines de semana la afluencia aumenta rápidamente entre las 10:00 y las 21:00, por lo que conviene visitarlo temprano por la mañana o al final del día.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo hay menos gente en HortPark?
     a: Entre las 7:00 y las 8:00 o después de las 22:00, cualquier día de la semana. El tramo que conviene evitar es el de 10:00 a 21:00 los fines de semana, cuando se nota notablemente más concurrido por familias y personas que recorren Southern Ridges.
   - q: ¿Cómo llego a HortPark sin coche?
-    a: Las estaciones de MRT más cercanas son Redhill (línea East-West) y Telok Blangah (línea Circle), cada una a unos 15-20 minutos caminando. Un taxi o un servicio de transporte con app hasta Hyderabad Road resulta más rápido.
+    a: La estación de MRT más cercana es Labrador Park (línea Circle), a unos 15-20 minutos caminando. Un taxi o un servicio de transporte con app hasta Hyderabad Road resulta más rápido.
   - q: ¿Puedo combinar HortPark con otras atracciones cercanas?
     a: Sí, se encuentra en un extremo del sendero de Southern Ridges, que conecta con Mount Faber, Telok Blangah Hill Park y Kent Ridge Park, por lo que resulta un punto natural de inicio o final para una caminata más larga.
 ---
@@ -42,7 +42,7 @@ Si quieres tener las parcelas casi para ti solo, tanto una mañana temprano entr
 
 ## Cómo llegar y continuar el recorrido
 
-HortPark se encuentra justo en el extremo de Alexandra Arch de Southern Ridges, el sendero elevado que conecta Mount Faber, Telok Blangah Hill Park y Kent Ridge Park. Muchos visitantes lo usan como punto de partida o de llegada para una caminata más larga por Southern Ridges, más que como una parada aislada. Las estaciones de MRT más cercanas son Redhill y Telok Blangah, en las líneas East-West y Circle respectivamente, ambas a una caminata de unos 15-20 minutos, por lo que un taxi o un servicio de transporte con app hasta Hyderabad Road suele ser más práctico si vas justo de tiempo.
+HortPark se encuentra justo en el extremo de Alexandra Arch de Southern Ridges, el sendero elevado que conecta Mount Faber, Telok Blangah Hill Park y Kent Ridge Park. Muchos visitantes lo usan como punto de partida o de llegada para una caminata más larga por Southern Ridges, más que como una parada aislada. La estación de MRT más cercana es Labrador Park, en la línea Circle, a una caminata de unos 15-20 minutos, por lo que un taxi o un servicio de transporte con app hasta Hyderabad Road suele ser más práctico si vas justo de tiempo.
 
 ## Cómo aprovechar al máximo una visita corta
 

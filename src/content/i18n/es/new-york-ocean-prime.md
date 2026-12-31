@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-ocean-prime
-srcHash: '1e259a81e8fd'
+srcHash: 'cd2ee6732901'
 title: 'Ocean Prime: dónde comer en Nueva York (4.6★)'
 description: 'A pocos pasos de la Sexta Avenida, en la calle 52 Oeste, Ocean Prime es un elegante restaurante de carnes y mariscos que conviene visitar en el almuerzo entre semana, entre las 11:30 y las 12:00, cuando el salón está casi vacío, o un fin de semana después de las 16:00, antes de que llegue el ajetreo de la cena de 17:00 a 21:00. 4.6★ (2,657 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: A pocos pasos de la Sexta Avenida, en la calle 52 Oeste, Ocean Prime es un elegante restaurante de carnes y mariscos que conviene visitar en el almuerzo entre semana, entre las 11:30 y las 12:00, cuando el salón está casi vacío, o un fin de semana después de las 16:00, antes de que llegue el ajetreo de la cena de 17:00 a 21:00. Es un lugar para darse un gusto —cortes premium, torres de mariscos fríos y una carta de vinos extensa— así que conviene reservar con antelación, sobre todo para la cena del viernes y el sábado.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, de 11:30 a 12:00, justo después de la apertura del almuerzo a las 11:30, es la franja más calmada. Los fines de semana, llegar justo a la apertura de las 16:00 es mejor que ir en el horario de mayor movimiento, de 17:00 a 21:00.
   - q: ¿Cómo se llega en metro?
-    a: Toma la línea 1 hasta 50th Street; son unos dos minutos caminando. Las líneas B/D/E en 7th Ave–53rd St y las N/Q/R/W en 49th Street también quedan cerca, a unos cinco o seis minutos a pie.
+    a: Toma las líneas B, D o E hasta 7th Ave–53rd St. La línea 1 en 50th Street y las N/Q/R/W en 49th Street también quedan cerca, a unos cinco o seis minutos a pie.
   - q: ¿Es caro?
     a: 'Sí: es un restaurante de carnes y mariscos de categoría alta, con precios acordes (cortes premium, torres de barra de mariscos crudos y una carta de vinos extensa), así que conviene presupuestarlo como una comida de ocasión especial más que como una comida informal.'
   - q: ¿Cuáles son los horarios?
@@ -28,7 +28,7 @@ El volumen sube rápido en cuanto se llenan las mesas —cubiteras que tintinean
 
 ## Dónde se encuentra
 
-Ocean Prime está en el 123 de la calle 52 Oeste (123 W 52nd St), entre la Sexta y la Séptima Avenida, en pleno corazón de Midtown Manhattan, a poca distancia a pie del Radio City Music Hall, el Museo de Arte Moderno (MoMA) y, en invierno, de la pista de patinaje del Rockefeller Center. La estación de metro más cercana es 50th Street, en la línea 1, a unos dos minutos caminando; las líneas B/D/E en 7th Ave–53rd St y las N/Q/R/W en 49th Street también quedan cerca, a cinco o seis minutos a pie.
+Ocean Prime está en el 123 de la calle 52 Oeste (123 W 52nd St), entre la Sexta y la Séptima Avenida, en pleno corazón de Midtown Manhattan, a poca distancia a pie del Radio City Music Hall, el Museo de Arte Moderno (MoMA) y, en invierno, de la pista de patinaje del Rockefeller Center. En metro, toma las líneas B, D o E hasta 7th Ave–53rd St; la línea 1 en 50th Street y las N/Q/R/W en 49th Street también quedan a cinco o seis minutos a pie.
 
 Si vienes de una función de tarde en Broadway o de alguna torre de oficinas cercana, este es un destino al que se llega caminando sin problema, sin necesidad de tomar un taxi.
 

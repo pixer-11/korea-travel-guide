@@ -1,6 +1,6 @@
 ---
 title: 'Baba & Nyonya Heritage Museum: Malacca Travel Guide (4.4★)'
-description: The Baba & Nyonya Heritage Museum sits on Jalan Tun Tan Cheng Lock in Malacca's heritage district, open daily 10am–4:45pm except Tuesdays. 4.4★ (2,460 reviews). What visitors say, hours, and tips.
+description: The Baba & Nyonya Heritage Museum sits on Jalan Tun Tan Cheng Lock in Malacca's heritage district, open daily except Tuesdays from 10am, closing at 4:15pm on weekdays and 4:45pm at weekends. 4.4★ (2,460 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Malacca
 category: attraction
@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJfdXRW9zx0TER8SK9p2bE-kg
   name: Baba & Nyonya Heritage Museum
-  address: '48-50, Jalan Tun Tan Cheng Lock, 75200 Melaka, Malaysia'
+  address: 48-50, Jalan Tun Tan Cheng Lock, 75200 Melaka, Malaysia
   rating: 4.4
   userRatingsTotal: 2460
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5258731460088374001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5258731460088374001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 2.1953381999999997
   lng: 102.2467179
   phone: +60 6-282 1273
-  openingHours:
-    - 'Monday: 10:00 AM – 4:45 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 10:00 AM – 4:45 PM'
-    - 'Thursday: 10:00 AM – 4:45 PM'
-    - 'Friday: 10:00 AM – 4:45 PM'
-    - 'Saturday: 10:00 AM – 4:45 PM'
-    - 'Sunday: 10:00 AM – 4:45 PM'
   busyness:
     updated: 2026-08-18T00:00:00.000Z
     weekdayBusy:
@@ -56,41 +47,33 @@ place:
       - 14
       - 15
     venueId: ven_676b2d45623270394b533852455430787a3957525864664a496843
+  openingHours:
+    - 'Monday: 10:00 AM – 4:15 PM'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 10:00 AM – 4:15 PM'
+    - 'Thursday: 10:00 AM – 4:15 PM'
+    - 'Friday: 10:00 AM – 4:15 PM'
+    - 'Saturday: 10:00 AM – 4:45 PM'
+    - 'Sunday: 10:00 AM – 4:45 PM'
+  hoursSource: https://www.babanyonyamuseum.com/ticket/
 tags:
   - malacca
   - museum
-quickAnswer: >-
-  The Baba & Nyonya Heritage Museum sits on Jalan Tun Tan Cheng Lock in
-  Malacca's heritage district, open daily 10am–4:45pm except Tuesdays. Budget
-  45–60 minutes for the guided walkthrough of this restored 19th-century
-  Peranakan townhouse. Weekends stay busy from 10am to 4pm, so arrive right at
-  opening or after 3pm to beat the crush.
+quickAnswer: The Baba & Nyonya Heritage Museum sits on Jalan Tun Tan Cheng Lock in Malacca's heritage district, open daily except Tuesdays from 10am, closing at 4:15pm on weekdays and 4:45pm at weekends. Budget 45–60 minutes for the guided walkthrough of this restored 19th-century Peranakan townhouse. Weekends stay busy from 10am to 4pm, so arrive right at opening or after 3pm to beat the crush.
 faq:
   - q: What are the opening hours?
-    a: >-
-      10:00 AM–4:45 PM every day except Tuesday, when the museum is closed.
-      Confirm before visiting since hours can shift around public holidays.
+    a: 10:00 AM–4:15 PM on weekdays and 10:00 AM–4:45 PM on weekends. The museum is closed on Tuesdays. Confirm before visiting since hours can shift around public holidays.
   - q: How long should I spend at the museum?
-    a: >-
-      Plan for 45 minutes to an hour. Visits are typically led by a guide at a
-      fixed pace through the house.
+    a: Plan for 45 minutes to an hour. Visits are typically led by a guide at a fixed pace through the house.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Weekends stay busy from 10am to 4pm. Go on a weekday right at 10am
-      opening, or after 3pm on weekends, for a calmer visit.
+    a: Weekends stay busy from 10am to 4pm. Go on a weekday right at 10am opening, or after 3pm on weekends, for a calmer visit.
   - q: Is photography allowed inside?
-    a: >-
-      Photography is generally restricted inside to protect the antique
-      furniture and artifacts, so plan to simply look and listen rather than
-      shoot photos.
+    a: Photography is generally restricted inside to protect the antique furniture and artifacts, so plan to simply look and listen rather than shoot photos.
   - q: What's nearby to combine with a visit?
-    a: >-
-      The museum is about a 10-minute walk from Dutch Square and sits close to
-      Jonker Street and Cheng Hoon Teng Temple, making it easy to fold into a
-      heritage-district walking route.
+    a: The museum is about a 10-minute walk from Dutch Square and sits close to Jonker Street and Cheng Hoon Teng Temple, making it easy to fold into a heritage-district walking route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -123,7 +106,7 @@ No photography is typically allowed inside, which keeps the tour moving and keep
 
 ## When to go
 
-The museum runs 10am to 4:45pm every day except Tuesday, when it's closed entirely. Plan your Malacca day trip around that closure if this stop matters to you.
+The museum opens at 10am and closes at 4:15pm on weekdays and 4:45pm on weekends. It's closed entirely on Tuesdays. Plan your Malacca day trip around that closure if this stop matters to you.
 
 Weekends are the crunch point: foot traffic stays heavy from 10am right through to 4pm. If you can, visit on a weekday morning shortly after opening, or squeeze in a weekend visit in the last hour before closing.
 

@@ -1,9 +1,6 @@
 ---
 title: 'Hidden Village: Chiang Mai Travel Guide'
-description: >-
-  Hidden Village Chiang Mai is a rustic, jungle-style café and photo-op garden
-  in San Phi Suea, on the northeastern edge of Chiang Mai city, best visited on
-  a weekday morning or late afternoon to avoid tour-bus crowds.
+description: Hidden Village Chiang Mai is a dinosaur theme park with a petting zoo and playground in San Phi Suea, on the northeastern edge of Chiang Mai city, best visited on a weekday morning or late afternoon to avoid tour-bus crowds.
 country: Thailand
 region: Chiang Mai
 category: hidden-gem
@@ -48,35 +45,27 @@ place:
 tags:
   - chiang mai
   - hidden gem
-quickAnswer: >-
-  Hidden Village Chiang Mai is a rustic, jungle-style café and photo-op garden
-  in San Phi Suea, on the northeastern edge of Chiang Mai city, best visited on
-  a weekday morning or late afternoon to avoid tour-bus crowds. Budget 1–1.5
-  hours, arrive by private car, taxi app (Grab) or rented scooter since it's not
-  on the songthaew grid, and expect to pay a small entry/consumption fee at the
-  door (confirm current amount on arrival). It suits travelers who want quirky
-  rustic-Thailand scenery and easy Instagram shots rather than a historical or
-  cultural landmark.
+quickAnswer: Hidden Village Chiang Mai is a dinosaur theme park with a petting zoo and playground in San Phi Suea, on the northeastern edge of Chiang Mai city, best visited on a weekday morning or late afternoon to avoid tour-bus crowds. Budget 1–1.5 hours, arrive by private car, taxi app (Grab) or rented scooter since it's not on the songthaew grid, and expect to pay admission at the gate (children under 100cm get in free). It suits families with children who want dinosaurs and animals rather than a historical or cultural landmark.
 faq:
   - q: How do I get to Hidden Village Chiang Mai without a car?
     a: Use a Grab ride-hailing app or a metered taxi from the old city. There's no direct songthaew or public bus route, and the soi network in San Phi Suea can be confusing to navigate on foot.
   - q: How much does it cost to enter?
-    a: There's typically a small entry fee or a minimum food/drink order at the attached café; exact amounts can change, so check the venue's current Google Maps listing or ask when booking your ride.
+    a: There's an admission fee at the gate, with free entry for children under 100cm. Amounts can change, so check before you go.
   - q: How long should I plan to stay?
-    a: Most visitors spend 60–90 minutes walking the wooden bridges and photo areas and having a drink or snack at the café.
+    a: Allow 60–90 minutes for the dinosaurs, the animals and the playground, plus a meal or drink if you like.
   - q: What's the best time of day and year to visit?
     a: Early morning or late afternoon for softer light and cooler temperatures; November to February is the most comfortable season overall, since the site is largely outdoors.
   - q: Is it worth visiting if I only have a couple of days in Chiang Mai?
-    a: It's a nice-to-have rather than essential — prioritize it if you enjoy rustic photo-op spots and have already covered temples like Wat Phra Singh or Doi Suthep.
+    a: It's a nice-to-have rather than essential — prioritize it if you're traveling with children who like dinosaurs and have already covered temples like Wat Phra Singh or Doi Suthep.
 aiGenerated: true
-updatedDate: '2026-11-30'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Chiang Mai's old city is stacked with temples and night markets, but Hidden Village Chiang Mai offers something different: a sprawling, jungle-themed compound of wooden walkways, thatched huts, hanging bridges, and staged photo corners built around a working café. It's the kind of place locals share on social media rather than something printed in old-school guidebooks, hence the "hidden" in the name, even though it now pulls a steady stream of visitors (over 2,400 reviews and a solid 4.2 rating attest to its popularity).
+Chiang Mai's old city is stacked with temples and night markets, but Hidden Village Chiang Mai offers something different: a theme park with life-size moving dinosaurs, giant model insects, farm animals and a children's playground. It's a popular family day out and not all that hidden despite the name, with large signs along the second ring road.
 
-Go for the atmosphere and the pictures, not for deep cultural insight; it's a relaxed half-day add-on rather than a must-see monument.
+Go for the dinosaurs and animals, not for deep cultural insight; it's a relaxed half-day add-on rather than a must-see monument.
 
 ## Getting there
 
@@ -86,16 +75,16 @@ From the old city center (near Tha Phae Gate), expect roughly a 20–30 minute d
 
 ## What to see and do
 
-The draw here is wandering: raised bamboo and wood walkways weave between ponds, small waterfalls, swings over water, tunnel-like tree cover, and rustic huts styled like a jungle village. Photo spots are scattered throughout, so plan to spend most of your visit strolling and shooting rather than sitting still. Attached to the walking trail is a café/restaurant area serving Thai dishes and drinks, many visitors treat the entry as tied to a minimum food or drink order, so budget for at least a coffee, smoothie, or light meal while you're there.
+The main draw is Dinosaur Village, where life-size animatronic dinosaurs move and roar. There are also giant model insects, an animal area with goats, sheep and rabbits, and a children's playground. A restaurant on site serves Western and Thai fusion food. Admission is charged at the gate.
 
-Because the layout is outdoors and partly shaded, comfortable footwear and sun protection help, especially at midday. Give yourself 60–90 minutes: enough to walk the full circuit, get photos at the main bridges and huts, and relax with a drink before heading back into the city.
+Because the layout is outdoors and partly shaded, comfortable footwear and sun protection help, especially at midday. Give yourself 60–90 minutes: enough to see the dinosaurs, meet the animals and let children play before heading back into the city.
 
 ## When to go
 
-Early morning (soon after opening) or late afternoon before sunset are the best windows. The light is softer for photos and the heat is more bearable, since much of the site is semi-outdoor with limited air conditioning. Weekdays are noticeably quieter than weekends, when domestic tourists and families flock in for photo sessions. Chiang Mai's cooler season, roughly November through February, is the most comfortable time to explore any outdoor attraction in the city, including this one; the hot season (March–May) can make midday visits uncomfortable, and the rainy season (June–October) brings sudden downpours that can affect the wooden walkways underfoot.
+Early morning (soon after opening) or late afternoon before sunset are the best windows. The light is softer for photos and the heat is more bearable, since much of the site is semi-outdoor with limited air conditioning. Weekdays are noticeably quieter than weekends, when domestic tourists and families flock in. Chiang Mai's cooler season, roughly November through February, is the most comfortable time to explore any outdoor attraction in the city, including this one; the hot season (March–May) can make midday visits uncomfortable, and the rainy season (June–October) brings sudden downpours that can cut outdoor visits short.
 
 ## Nearby & tips
 
-San Phi Suea and the surrounding Mae Rim/Sankampaeng direction area has other rustic and nature-themed cafés with a similar hidden-garden aesthetic, so it's worth checking what else is within a short drive if you're renting a scooter for the day. Because operating hours, entrance fees, and menu prices at small independent venues like this can change without much notice, confirm current details (opening times and any entry/consumption charge) through Google Maps listings or a quick call before setting out, particularly if visiting on a public holiday.
+San Phi Suea and the surrounding Mae Rim/Sankampaeng direction area also has rustic and nature-themed cafés, so it's worth checking what else is within a short drive if you're renting a scooter for the day. Because operating hours, entrance fees, and menu prices at small independent venues like this can change without much notice, confirm opening times and the admission fee with a quick call before setting out, particularly if visiting on a public holiday.
 
-Bring cash in small bills, as rural cafés outside the main tourist zones don't always have reliable card payment. Pair the visit with a stop at a nearby temple or the Chiang Mai night bazaar on the way back into town to make it a fuller half-day loop rather than a single stand-alone stop.
+Bring cash in small bills, as places outside the main tourist zones don't always have reliable card payment. Pair the visit with a stop at a nearby temple or the Chiang Mai night bazaar on the way back into town to make it a fuller half-day loop rather than a single stand-alone stop.

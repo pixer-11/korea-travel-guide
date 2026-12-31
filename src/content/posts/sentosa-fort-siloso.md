@@ -59,12 +59,7 @@ place:
 tags:
   - sentosa
   - museum
-quickAnswer: >-
-  Fort Siloso, Sentosa's restored World War II coastal fort, sits at the western
-  tip of Siloso Road and is open daily from 9am to 6pm. It's calmest on weekend
-  mornings between 9am and 11am, so aim for that window if you want the gun
-  batteries and tunnels to yourself. Budget at least two hours to cover the
-  whole site, longer if you're into military history.
+quickAnswer: Fort Siloso, Sentosa's restored World War II coastal fort, sits at the western tip of Siloso Road and is open daily from 9am to 6pm. It's calmest on weekend mornings between 9am and 11am, so aim for that window if you want the gun batteries and tunnels to yourself, though the indoor exhibits only open at 10am. Budget at least two hours to cover the whole site, longer if you're into military history.
 faq:
   - q: How do I get to Fort Siloso?
     a: Take the free Sentosa Bus A to its last stop on Siloso Road, or walk/cycle along the coastal path from Siloso Beach; it's about a 10-15 minute walk from the beach entrance.
@@ -75,18 +70,18 @@ faq:
   - q: Is Fort Siloso good for kids?
     a: Yes, the interactive touchscreens, real artillery you can approach, and the Skywalk boardwalk keep most kids engaged, though the Surrender Chambers' wartime themes suit older children better.
   - q: What else is near Fort Siloso?
-    a: Siloso Beach is a short walk away, and the cable car station is reachable on the same free shuttle bus route.
+    a: Siloso Beach is a short walk away, and the Sentosa Line cable car has a station at Siloso Point, where the free bus stops.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 You reach Fort Siloso by walking, cycling, or taking the free Sentosa Bus A to the very end of Siloso Road, where the jungle canopy thickens and the coastline juts out toward the Strait of Singapore. This is the only fully preserved coastal fort left in the country, built by the British in the 1880s and expanded through both World Wars to guard the harbour approach.
 
-What you're walking into isn't a single building but a hillside complex of gun emplacements, barracks, tunnels, and lookout points connected by covered walkways and a network of stairs. A free Segway-style "Skywalk" bridge and elevator system helps with the elevation change, which matters here since the fort is spread across a ridge rather than laid out flat.
+What you're walking into isn't a single building but a hillside complex of gun emplacements, barracks, tunnels, and lookout points connected by covered walkways and a network of stairs. The free Skywalk, an elevated treetop walkway with its own lift, helps with the elevation change, which matters here since the fort is spread across a ridge rather than laid out flat.
 
 ## Inside the Surrender Chambers
 
-The most talked-about exhibit is the Surrender Chambers, a pair of dioramas using wax figures and archival audio to recreate two pivotal moments: the British surrender to Japan in 1942 and the Japanese surrender back to the Allies in 1945. It's a small, dim room, but the detail on the uniforms and the recorded negotiations make it worth slowing down for.
+The most talked-about exhibit is the Surrender Chambers, a pair of dioramas using wax figures and archival audio to recreate two pivotal moments: the British surrender to Japan in 1942 and the Japanese surrender back to the Allies in 1945. The story runs through several interactive zones, and the detail on the uniforms makes it worth slowing down for.
 
 Nearby galleries hold original artillery pieces, including a 6-inch gun battery you can walk right up to, plus smaller exhibits on the soldiers who served here. Interactive touchscreens and short films fill in context without feeling like a dry lecture hall.
 
@@ -98,7 +93,7 @@ The Fort Siloso Skywalk, a free elevated boardwalk, connects several viewpoints 
 
 ## When to go to skip the crowds
 
-Weekday visits tend to stay quiet from 9am to 10am and from 5pm to 6pm, with 11am to noon the only busy hour, since Fort Siloso isn't the first stop most visitors make once they're inside Sentosa. On weekends, arrive right at opening: the 9am to 11am window is the calm stretch before things pick up.
+Weekday visits tend to stay quiet from 9am to 10am and from 5pm to 6pm, with 11am to noon the only busy hour, since Fort Siloso isn't the first stop most visitors make once they're inside Sentosa. On weekends, arrive right at opening: the 9am to 11am window is the calm stretch before things pick up. The exhibits open at 10am, and last admission to them and the Surrender Chambers is 5:30pm.
 
 - Avoid weekend afternoons, especially 2pm to 6pm, when tour groups and families cluster around the Surrender Chambers and gun decks.
 - Weekday mornings work well if you're combining this with Sentosa's beaches later in the day.
@@ -110,10 +105,10 @@ Most people underestimate how large the site is and try to rush it in under an h
 
 Wear closed shoes rather than sandals: the tunnel floors and gun platforms are uneven concrete, and some sections are outdoors with tree roots crossing the path. Water refill points are limited, so carry a bottle rather than relying on finding a kiosk mid-route.
 
-Entry is ticketed at the gate or in advance online; check current admission prices before you go since these are adjusted from time to time. Photography is allowed throughout, including inside the Surrender Chambers, though flash is discouraged near the wax figures and archival materials.
+Entry to the fort and the Surrender Chambers is free. Photography is allowed throughout, including inside the Surrender Chambers, though flash is discouraged near the wax figures and archival materials.
 
 ## Nearby stops worth combining
 
-Fort Siloso sits close enough to Siloso Beach that you can walk from the fort's entrance to the sand in a few minutes, making it an easy pairing for a half-day itinerary. The cable car station is a short ride away on the same free shuttle bus route.
+Fort Siloso sits close enough to Siloso Beach that you can walk from the fort's entrance to the sand in a few minutes, making it an easy pairing for a half-day itinerary. The Sentosa Line cable car also stops at Siloso Point, so you don't need a bus to reach it.
 
 If military history has hooked you, the nearby Images of Singapore exhibits and the Sentosa Nature Discovery trail add context to the island's wartime and ecological past without requiring a separate trip out.

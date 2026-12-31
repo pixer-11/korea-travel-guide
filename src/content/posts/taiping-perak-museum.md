@@ -1,6 +1,6 @@
 ---
 title: 'Perak Museum: Taiping Travel Guide (4.4★)'
-description: Perak Museum in Taiping is Malaysia's oldest museum, an 1833-style colonial building packed with natural history specimens, tribal artefacts and Perak's tin-mining history. 4.4★ (3,393 reviews). What visitors say, hours, and tips.
+description: Perak Museum in Taiping is Malaysia's oldest museum, an 1880s colonial building packed with natural history specimens, tribal artefacts and Perak's tin-mining history. 4.4★ (3,393 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Taiping
 category: attraction
@@ -49,26 +49,21 @@ place:
 tags:
   - taiping
   - museum
-quickAnswer: >-
-  Perak Museum in Taiping is Malaysia's oldest museum, an 1833-style colonial
-  building packed with natural history specimens, tribal artefacts and Perak's
-  tin-mining history. It's open daily 9am–5pm; go on a weekend early, since it's
-  quiet 9am–10am and crowds build only 12pm–2pm. Budget 45–60 minutes, more if
-  you linger over the taxidermy hall.
+quickAnswer: Perak Museum in Taiping is Malaysia's oldest museum, an 1880s colonial building packed with natural history specimens, tribal artefacts and Perak's tin-mining history. It's open daily 9am–5pm except for the first two days of Hari Raya Aidilfitri and Hari Raya Aidiladha; go on a weekend early, since it's quiet 9am–10am and crowds build only 12pm–2pm. Budget 45–60 minutes, more if you linger over the taxidermy hall.
 faq:
   - q: What are the opening hours for Perak Museum?
-    a: It's open every day of the week, including weekends, from 9:00 AM to 5:00 PM.
+    a: It's open every day of the week, including weekends, from 9:00 AM to 5:00 PM, but closes for the first two days of Hari Raya Aidilfitri and Hari Raya Aidiladha.
   - q: How long should I spend at the museum?
     a: Plan for 45 minutes to an hour, longer if you want to read through the natural history and tin-mining exhibits in detail.
   - q: When is the quietest time to visit?
     a: Weekdays between 4pm and 5pm sees the fewest visitors. On weekends, crowds stay light throughout the day, with only a small uptick between 12pm and 2pm.
   - q: How do I get to Perak Museum from central Taiping?
-    a: It's on Jalan Taming Sari, walkable from the town centre and Lake Gardens, or a short taxi/Grab ride if you're coming from further out. Taiping has no rail system, so car or taxi is the standard way to get around.
+    a: It's on Jalan Taming Sari, walkable from the town centre and Lake Gardens, or a short taxi/Grab ride if you're coming from further out. Taiping has a mainline railway station but no metro, so car or taxi is the standard way to get around town.
   - q: Is Perak Museum worth visiting?
     a: Yes, it's Malaysia's oldest museum, housed in a striking 1880s colonial building, and offers a genuinely deep look at Perak's natural history, tribal culture and tin-mining past.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2027-01-01'
 ---
 
 ## First impressions
@@ -90,11 +85,11 @@ The taxidermy room draws the longest stares, some specimens look decades old, wh
 
 ## Getting there
 
-The museum sits on Jalan Taming Sari, an easy walk from central Taiping if you're already exploring the Lake Gardens or the old shophouse streets nearby. Most visitors arrive on foot or by short taxi/Grab ride from a hotel in town, Taiping doesn't have a rail or metro system, so a car, taxi, or bicycle rental is the practical way to cover ground between sights. Parking is available right outside if you're self-driving from Ipoh or Kuala Lumpur.
+The museum sits on Jalan Taming Sari, an easy walk from central Taiping if you're already exploring the Lake Gardens or the old shophouse streets nearby. Most visitors arrive on foot or by short taxi/Grab ride from a hotel in town, Taiping has a mainline railway station but no metro system, so a car, taxi, or bicycle rental is the practical way to cover ground between sights. Parking is available right outside if you're self-driving from Ipoh or Kuala Lumpur.
 
 ## When to go
 
-The museum keeps consistent hours every day: 9am to 5pm, seven days a week. That regularity makes planning easy, no surprise Monday closures to work around.
+The museum keeps the same hours every day of the week, 9am to 5pm, but closes for the first two days of Hari Raya Aidilfitri and Hari Raya Aidiladha.
 
 Crowd patterns are unusually forgiving here. Weekdays, it's quietest from 4pm to 5pm, right before closing. Weekends are even easier: foot traffic stays light basically all day, with the only real bump between 12pm and 2pm.
 

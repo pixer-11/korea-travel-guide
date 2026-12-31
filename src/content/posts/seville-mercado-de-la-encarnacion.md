@@ -40,7 +40,7 @@ place:
 tags:
   - "seville"
   - "local market"
-quickAnswer: "Mercado de la Encarnación is the covered food market for produce, meat and seafood at street level beneath the Metropol Parasol (Las Setas) in Seville's Casco Antiguo. It opens Monday to Saturday from 8am to 3pm and is closed Sundays, so come in the morning while the fish counters are fully stocked. Afterwards, go down to the Roman ruins of the Antiquarium or up to the walkway on top of the Setas."
+quickAnswer: Mercado de la Encarnación is the covered food market for produce, meat and seafood at street level beneath the Metropol Parasol (Las Setas) in Seville's Casco Antiguo. It opens Monday to Saturday from 8am to 3pm and is closed Sundays, so come in the morning while the fish counters are fully stocked. Afterwards, go down to the Roman ruins of the Antiquarium (closed on Mondays) or up to the walkway on top of the Setas.
 faq:
   - q: "What are the opening hours of Mercado de la Encarnación?"
     a: "Monday to Saturday from 8am to 3pm. It is closed on Sundays. Come in the morning, because some stalls start packing up before the 3pm close."
@@ -54,6 +54,7 @@ faq:
     a: "The Antiquarium and the Setas rooftop are in the same complex. The Alameda de Hércules is about ten minutes' walk north, and Calle Sierpes leads south toward the Cathedral and the Real Alcázar."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Groceries Under a Timber Canopy
@@ -121,7 +122,7 @@ Driving into the Casco Antiguo is more trouble than it's worth. Access is restri
 
 ## After the Last Shutter Comes Down
 
-A market morning connects easily to the rest of the Setas complex. The Antiquarium's Roman floors are directly beneath your feet. The rooftop walkway is especially good late in the day, when the light hits the Giralda. Check current times and tickets on the official Setas de Sevilla site before you go.
+A market morning connects easily to the rest of the Setas complex. The Antiquarium's Roman floors are directly beneath your feet, open Tuesday to Sunday. The rooftop walkway is especially good late in the day, when the light hits the Giralda. Check current times and tickets on the official Setas de Sevilla site before you go.
 
 Walk ten minutes north along Calle Regina and Calle Feria and you reach the Alameda de Hércules. This long tree-lined boulevard is full of terrace bars, a good place to sit once the market has closed at 3pm.
 

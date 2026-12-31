@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: little-india-veera-flavours
-srcHash: 'cddc18a7243c'
+srcHash: '4d4960a9dbcb'
 title: 'Veera Flavours: dónde comer en Little India'
-description: Veera Flavours es un restaurante vegetariano del sur de la India muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India.
-quickAnswer: Veera Flavours es un restaurante vegetariano del sur de la India muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India, conocido sobre todo por sus banana-leaf meals (comidas servidas sobre hoja de plátano), dosas y thalis a precios medios. Ve un día de semana alrededor de las 11:30am o después de las 2:30pm para evitar el ajetreo del almuerzo, y combina la comida con un paseo por Kerbau Road y Campbell Lane. Está a solo 5 minutos a pie de la estación Little India MRT (salidas A o E).
+description: Veera Flavours es un restaurante del sur de la India de estilo Andhra muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India, que sirve platos vegetarianos y no vegetarianos, desde biryani hasta thalis, a precios medios.
+quickAnswer: Veera Flavours es un restaurante del sur de la India de estilo Andhra muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India, que sirve platos vegetarianos y no vegetarianos, desde biryani hasta thalis, a precios medios. Ve un día de semana alrededor de las 11:30am o después de las 2:30pm para evitar el ajetreo del almuerzo, y combina la comida con un paseo por Kerbau Road y Campbell Lane. Está a solo 5 minutos a pie de la estación Little India MRT (salidas A o E).
 faq:
   - q: ¿Cómo llego a Veera Flavours en transporte público?
     a: Toma el MRT hasta la estación Little India (North East Line o Downtown Line), sal por la Salida A o la Salida E, y camina unos 5 minutos hasta 41 Kerbau Road.
   - q: ¿Cuánto cuesta una comida?
-    a: Es de precio medio para Singapur, así que puedes esperar una comida asequible de banana-leaf o una dosa, mientras que los thalis cuestan un poco más según la variedad de platos.
+    a: Es de precio medio para Singapur. La página del menú del restaurante indica los precios de sus thalis y biryanis.
   - q: ¿Cuál es el mejor plato para pedir?
-    a: 'La banana-leaf meal es el plato estrella: arroz con una variedad de curries, sambar, rasam y encurtidos. Las dosas son una opción más rápida y también muy popular.'
+    a: Prueba el thali Andhra Bhojanam, el thali Andhra no vegetariano o alguno de los biryanis.
   - q: ¿Cuándo hay menos gente?
     a: El almuerzo temprano entre semana (justo después de la apertura) o después de las 2:30pm suele ser más tranquilo. Evita el horario de 12 a 1:30pm entre semana y los domingos por la tarde-noche, cuando Little India está más concurrido.
   - q: ¿Qué más hay cerca?
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué Veera Flavours
 
-Little India no escasea en restaurantes de banana-leaf, pero Veera Flavours se ha ganado una clientela fiel: una calificación de 4.7 estrellas en casi 1.940 reseñas es inusualmente alta para este tipo de restaurante. Se encuentra entre los lugares conocidos y muy visitados, más que ser un hallazgo poco frecuentado, así que espera un comedor concurrido, sobre todo en los horarios tradicionales de almuerzo y cena.
+Little India no escasea en restaurantes indios, pero Veera Flavours se ha ganado una clientela fiel: una calificación de 4.7 estrellas en casi 1.940 reseñas es inusualmente alta para este tipo de restaurante. Se encuentra entre los lugares conocidos y muy visitados, más que ser un hallazgo poco frecuentado, así que espera un comedor concurrido, sobre todo en los horarios tradicionales de almuerzo y cena.
 
-El atractivo es sencillo: cocina vegetariana auténtica del sur de la India, servida de manera tradicional sobre una hoja de plátano, con arroz y una selección rotativa de curries, sambar, rasam y papadums que se van reponiendo mientras comes.
+El atractivo es sencillo: cocina de Andhra, tanto para vegetarianos como para quienes comen carne.
 
 ## Cómo llegar
 
@@ -32,9 +32,9 @@ Si llegas en autobús, varias líneas paran cerca de Serangoon Road, la vía pri
 
 ## Qué comer
 
-El plato estrella aquí es la banana-leaf meal: arroz servido sobre una hoja de plátano fresca con una variedad de curries de verduras, sambar, rasam, curd (yogur) y encurtidos, que normalmente se reponen a pedido hasta que quedes satisfecho. Para quienes tienen poco tiempo, las dosas (esas crepes finísimas y crujientes de arroz y lentejas) y los thali sets son la alternativa más rápida, que ofrece una muestra compacta de curries en porciones individuales.
+Lo que hay que pedir aquí es comida de Andhra, como biryani o platos de pollo, cordero y marisco, o bien un thali. Si quieres probar un poco de la cocina de la casa en un solo pedido, elige un thali.
 
-El restaurante se ubica en el rango de precio medio, lo que lo hace accesible tanto para un almuerzo informal como para una cena algo más relajada. Los comensales vegetarianos y veganos están bien atendidos, ya que la cocina de estilo templo del sur de la India se basa en lentejas, verduras y lácteos en lugar de carne, algo a tener en cuenta si estás explorando la escena gastronómica de Singapur con restricciones alimentarias.
+El restaurante se ubica en el rango de precio medio, lo que lo hace accesible tanto para un almuerzo informal como para una cena algo más relajada. Los vegetarianos tienen sus propios platos, pero esta no es una cocina sin carne, algo a tener en cuenta si estás explorando la escena gastronómica de Singapur con restricciones alimentarias.
 
 ## Cuándo ir
 
@@ -48,8 +48,8 @@ Kerbau Road es un punto de partida natural para un breve recorrido a pie. Campbe
 
 ## Cómo visitarlo como un local
 
-Como este restaurante es genuinamente popular y no un secreto tranquilo, la estrategia más inteligente es manejar bien el horario, no buscar una experiencia de "puerta trasera". Evita la hora punta del almuerzo (aproximadamente de mediodía a 1:30pm) y el pico de la noche del domingo, cuando Little India se llena tanto de visitantes como de trabajadores. Si se ha formado una fila, normalmente avanza rápido, ya que el servicio de banana-leaf es eficiente una vez que te sientas.
+Como este restaurante es genuinamente popular y no un secreto tranquilo, la estrategia más inteligente es manejar bien el horario, no buscar una experiencia de "puerta trasera". Evita la hora punta del almuerzo (aproximadamente de mediodía a 1:30pm) y el pico de la noche del domingo, cuando Little India se llena tanto de visitantes como de trabajadores. Si se ha formado una fila, dale un poco de tiempo.
 
-Generalmente se acepta pago con tarjeta y en efectivo, aunque sigue siendo prudente llevar algo de efectivo en establecimientos más antiguos de Little India por si falla la máquina de tarjetas. Dar propina no es costumbre en Singapur y tampoco se espera aquí. Al pedir, basta con decir "banana leaf meal" o especificar "veg thali" para mostrar que conoces el formato, y es perfectamente normal pedir más arroz, sambar o rasam en lugar de ordenar un segundo plato: así es como está pensado disfrutar esta comida.
+Generalmente se acepta pago con tarjeta y en efectivo, aunque sigue siendo prudente llevar algo de efectivo en establecimientos más antiguos de Little India por si falla la máquina de tarjetas. Dar propina no es costumbre en Singapur y tampoco se espera aquí. Al pedir un thali, di qué tipo quieres.
 
-El error más común de los visitantes es tratarlo como una parada rápida de comida rápida; la banana-leaf meal se disfruta mejor a un ritmo pausado, así que reserva al menos entre 45 minutos y una hora.
+El error más común de los visitantes es tratarlo como una parada rápida de comida rápida; una comida sentada aquí se disfruta mejor a un ritmo pausado, así que reserva al menos entre 45 minutos y una hora.

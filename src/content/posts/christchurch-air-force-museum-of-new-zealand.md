@@ -40,26 +40,27 @@ place:
 tags:
   - "christchurch"
   - "museum"
-quickAnswer: The Air Force Museum of New Zealand sits at 45 Harvard Avenue in Wigram, Christchurch, on the old airfield where the country's military aviation began. Give it two to three hours to see the aircraft halls and try the flight simulator, and book a behind-the-scenes tour if you can. It opens 9:30am–4:30pm, and getting there right at opening usually puts you ahead of school groups and families.
+quickAnswer: The Air Force Museum of New Zealand sits at 45 Harvard Avenue in Wigram, Christchurch, on the old airfield where the country's military aviation began. Give it two to three hours to see the aircraft halls and try the flight simulator, and join a behind-the-scenes tour if you can. It opens 9:30am–4:30pm daily except Christmas Day, and getting there right at opening usually puts you ahead of school groups and families.
 faq:
   - q: Where is the Air Force Museum of New Zealand?
     a: It's at 45 Harvard Avenue, Wigram, in Christchurch's southwest suburbs. That's about a 15–20 minute drive from the city centre, on the old RNZAF Base Wigram airfield.
   - q: How long should I spend at the museum?
-    a: Plan on two to three hours. Allow more if you book a behind-the-scenes tour or want a go on the flight simulator.
+    a: Plan on two to three hours. Allow more if you join a behind-the-scenes tour or want a go on the flight simulator.
   - q: What are the opening hours?
-    a: It opens 9:30am–4:30pm every day. Hours can change around public holidays, so check the official website before you visit.
+    a: It opens 9:30am–4:30pm every day except Christmas Day. Check the official website before you visit.
   - q: Do I need to book the behind-the-scenes tour?
-    a: Spaces are limited, so booking ahead through the museum's official website is a good idea, especially in school holidays. Current tour times are listed there.
+    a: No, not for the daily guided tour; just ask at the Welcome Desk when you arrive. Tour times are listed on the museum's website.
   - q: Can I get there without a car?
     a: Yes. Christchurch Metro buses serve Wigram, and the Metroinfo journey planner shows the current route. A taxi or rideshare from the city centre is also quick.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## An airfield that became a suburb
 
 Wigram used to be an air base. The streets around the museum show it: Harvard Avenue is named after the trainer aircraft generations of pilots learned on. You drive in through new housing and arrive at large hangar-style halls on ground where New Zealand's military pilots trained for most of the twentieth century.
 
-The airfield dates back to the First World War. Sir Henry Wigram's Canterbury Aviation Company started flight training here in 1916, and the site later became RNZAF Base Wigram. The base closed in the 1990s. The museum stayed on as its living record, and that link is the reason to come out here rather than reading about it in the city.
+The airfield dates back to the First World War. Sir Henry Wigram's Canterbury Aviation Company started flight training here in 1917, and the site later became RNZAF Base Wigram. The base closed in the 1990s. The museum stayed on as its living record, and that link is the reason to come out here rather than reading about it in the city.
 
 ## Under the wings on the main floor
 
@@ -76,7 +77,7 @@ Around the aircraft, the exhibits cover New Zealanders in uniform: flying in bot
 
 The guided tour is what most people remember. Beyond the public halls, the museum runs behind-the-scenes tours into its working areas. Depending on the day, that can include restoration work in progress and aircraft or objects kept in storage that never reach the display floor.
 
-This is where you see what a museum like this really takes: stripped airframes, parts laid out for conservation, and a sense of the years one restoration can eat up. Tour times and spaces are limited. Check the museum's official website before you go and book ahead if you can, especially during school holidays.
+This is where you see what a museum like this really takes: stripped airframes, parts laid out for conservation, and a sense of the years one restoration can eat up. Tours run at set times, so check the museum's official website before you go. You don't need to book the daily tour; just ask at the Welcome Desk.
 
 ## Taking the controls
 
@@ -90,20 +91,20 @@ Wigram is in Christchurch's southwest suburbs, about a 15–20 minute drive from
 
 Without a car, Christchurch's Metro buses run through Wigram. Use the Metroinfo journey planner for the current route and stop nearest Harvard Avenue, since routes change. A taxi or rideshare from the city centre is quick and simple, and worth it if you're short on time.
 
-## Booking the tour and moving through the halls
+## Planning the tour and moving through the halls
 
 A little planning pays off here. These habits make the visit go more smoothly:
 
-- **Book the tour first, then plan around it.** Do the halls before or after your set tour time, not in a rush between.
-- **Arrive at 9:30am if you can.** It opens 9:30am–4:30pm daily. Turning up at opening usually beats the school groups and family crowds that build later.
+- **Pick a tour time first, then plan around it.** Do the halls before or after your tour, not in a rush between.
+- **Arrive at 9:30am if you can.** It opens 9:30am–4:30pm daily except Christmas Day. Turning up at opening usually beats the school groups and family crowds that build later.
 - **Allow at least two hours.** If you arrive after 2pm, you'll be hurrying past the archive and medal displays.
 - **Treat the memorial material with respect.** Parts of the collection honour aircrew who died. Visitors keep their voices down there, and so should you.
 - **Ask before touching.** Some exhibits invite it and most aircraft don't. The volunteers and staff on the floor, many with a real air force background, are happy to say which is which.
 
-Hours can change around public holidays such as Christmas and Anzac Day. Check the official website the week you plan to go. The site also shows current entry conditions and any charges for tours or the simulator.
+The museum is closed on Christmas Day. Check the official website the week you plan to go. The site also shows current entry conditions and any charges for tours or the simulator.
 
 ## Pairing it with the rest of Christchurch
 
 The museum fits neatly into a day in the southwest of the city. Riccarton, with Riccarton Bush and its old-growth kahikatea forest, is a short drive back toward town. Halswell Quarry Park, south of Wigram, adds walking trails if you want fresh air after a morning indoors.
 
-Heading back into the centre, Hagley Park and the Canterbury Museum area are on the way. Spend the morning with the aircraft and the afternoon in the Botanic Gardens. You'll have seen two very different sides of Canterbury in one day.
+Heading back into the centre, Hagley Park is on the way. Spend the morning with the aircraft and the afternoon in the Botanic Gardens. You'll have seen two very different sides of Canterbury in one day.

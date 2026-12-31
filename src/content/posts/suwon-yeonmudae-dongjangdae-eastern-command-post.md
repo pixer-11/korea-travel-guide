@@ -65,42 +65,20 @@ place:
 tags:
   - suwon
   - hidden gem
-quickAnswer: >-
-  Yeonmudae (also called Dongjangdae, the Eastern Command Post) is a military
-  training ground and archery field inside Hwaseong Fortress in Suwon, best
-  visited alongside a walk along the fortress walls from Janganmun Gate. Budget
-  30–45 minutes here, longer if you try the archery range, and pair it with the
-  nearby Hwahongmun floodgate and Yeonpung Gate for a half-day loop. Entry to
-  this section is generally free or included in the low-cost Hwaseong Fortress
-  admission, but confirm current hours before going.
+quickAnswer: 'Yeonmudae (also called Dongjangdae, the Eastern Command Post) is a military training ground and archery field inside Hwaseong Fortress in Suwon, best visited alongside a walk along the fortress walls from Janganmun Gate. Budget 30–45 minutes here, longer if you try the archery range, and pair it with the nearby Hwahongmun floodgate and Changnyongmun (the East Gate) for a half-day loop. The fortress walls are free and open all year, but the archery range keeps its own hours: 09:30–17:30 from March to October and 09:30–17:00 from November to February, with a 12:00–13:00 lunch break in winter.'
 faq:
   - q: How do I get to Yeonmudae without a car?
-    a: >-
-      Take a local bus toward the Dongjangdae/Yeonmudae stop from Suwon Station
-      or Hwaseong Haenggung, or walk the fortress wall trail east from Janganmun
-      Gate (about 20–25 minutes).
+    a: Take a local bus toward the Dongjangdae/Yeonmudae stop from Suwon Station or Hwaseong Haenggung, or walk the fortress wall trail east from Janganmun Gate (about 20–25 minutes).
   - q: Is there an entrance fee just for Yeonmudae?
-    a: >-
-      Yeonmudae is part of the Hwaseong Fortress wall circuit, generally covered
-      by the fortress's low general admission; some sections are freely
-      accessible. Confirm current fees and hours before visiting since they can
-      change.
+    a: No. Yeonmudae is part of the Hwaseong Fortress wall circuit, and walking the walls is free all year. Archery is charged separately.
   - q: Can I actually shoot a bow there?
-    a: >-
-      Yes, an archery range next to the command post lets visitors rent a bow
-      and arrows to shoot at a traditional target for a small fee, typically
-      paid on site.
+    a: Yes, an archery range next to the command post lets visitors rent a bow and arrows to shoot at a traditional target for a small fee, typically paid on site. The range runs 09:30–17:30 from March to October and 09:30–17:00 from November to February, closing 12:00–13:00 in winter.
   - q: How much time should I set aside?
-    a: >-
-      Plan 30–45 minutes for the plaza and command post, plus extra if you try
-      archery or continue walking the wall to Hwahongmun or Yeonpungmun Gate.
+    a: Plan 30–45 minutes for the plaza and command post, plus extra if you try archery or continue walking the wall to Hwahongmun or Changnyongmun Gate.
   - q: What's the best time of year or day to visit?
-    a: >-
-      Spring and autumn offer the most comfortable weather; early morning or
-      late afternoon give better light and smaller crowds than midday,
-      especially on weekends.
+    a: Spring and autumn offer the most comfortable weather; early morning or late afternoon give better light and smaller crowds than midday, especially on weekends.
 aiGenerated: true
-updatedDate: '2026-11-17'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -119,7 +97,7 @@ Taxis from central Suwon (near Suwon Station or Paldalmun) typically take about 
 
 The centerpiece is the command post platform itself, a stone-and-wood structure elevated above the parade ground, from which officers once oversaw drills and reviewed troop formations. The open field in front is large enough to picture cavalry and infantry exercises taking place. Adjacent to the plaza is a functioning archery range where visitors can rent a bow and arrows for a modest fee and try hitting a traditional target, a nod to the site's original purpose and one of the most hands-on experiences available anywhere on the fortress grounds.
 
-Spend time examining the surrounding wall sections and watchtowers nearby, including views toward Hwahongmun, the ornate seven-arched floodgate spanning Suwoncheon Stream, a short walk downhill. Yeonpungmun Gate is also within easy reach for those continuing the wall circuit.
+Spend time examining the surrounding wall sections and watchtowers nearby, including views toward Hwahongmun, the ornate seven-arched floodgate spanning Suwoncheon Stream, a short walk downhill. Changnyongmun, the East Gate, is also within easy reach for those continuing the wall circuit.
 
 ## When to go
 
@@ -129,6 +107,6 @@ If a fortress lighting or lantern event is running seasonally, an early evening 
 
 ## Nearby and practical tips
 
-Hwaseong Fortress admission is inexpensive and typically covers the full wall circuit, though it's worth double-checking current pricing and hours locally since these details shift periodically. Wear real walking shoes, the connecting wall paths involve uneven stone steps and moderate inclines. Combine Yeonmudae with a walk down to Hwahongmun and, if time allows, Hwaseong Haenggung Palace for the full historical arc from military command post to royal residence.
+Hwaseong Haenggung Palace has its own admission, separate from the wall circuit. Wear real walking shoes, the connecting wall paths involve uneven stone steps and moderate inclines. Combine Yeonmudae with a walk down to Hwahongmun and, if time allows, Hwaseong Haenggung Palace for the full historical arc from military command post to royal residence.
 
-A rental of the small fortress trolley (Hwaseong-eolyeolcha) is a convenient shortcut for anyone who wants to see more of the wall without the full walk.
+A ride on the small fortress trolley (Hwaseong Eocha), which doesn't run on Mondays, is a convenient shortcut for anyone who wants to see more of the wall without the full walk.

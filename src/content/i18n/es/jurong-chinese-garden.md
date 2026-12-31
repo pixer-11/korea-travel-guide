@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jurong-chinese-garden
-srcHash: 'f37555c3925f'
+srcHash: '99480fc4f667'
 title: 'Chinese Garden: guía de viaje por Jurong (4,4★)'
 description: 'Chinese Garden es un extenso parque ajardinado junto a Boon Lay Way, en el oeste de Singapur, construido alrededor del lago Jurong y con acceso directo desde la estación de MRT Chinese Garden (línea East-West). 4,4★ (3.630 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Chinese Garden es un extenso parque ajardinado junto a Boon Lay Way, en el oeste de Singapur, construido alrededor del lago Jurong y con acceso directo desde la estación de MRT Chinese Garden (línea East-West). Conviene ir temprano en un día entre semana, de 7:00 a 8:00, para recorrer los puentes y las pagodas sin aglomeraciones. Calcule entre 1,5 y 2 horas para completar el recorrido.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es realmente este lugar
 
-Chinese Garden se encuentra en Boon Lay Way, en Jurong, al oeste de Singapur. A pesar del nombre, no tiene nada que ver con el histórico barrio de Chinatown, en el centro de la ciudad: se trata de un parque de 13,5 hectáreas construido en 1975 alrededor del lago Jurong, diseñado al estilo de los jardines de la dinastía Song. Aquí encontrará pagodas, puentes de piedra en arco, patios y elementos de agua, no las shophouses ni las tiendas de incienso propias de Chinatown.
+Chinese Garden se encuentra en Boon Lay Way, en Jurong, al oeste de Singapur. A pesar del nombre, no tiene nada que ver con el histórico barrio de Chinatown, en el centro de la ciudad: se trata de un parque de 13,5 hectáreas construido en 1975 alrededor del lago Jurong, diseñado al estilo de los jardines de la dinastía Song. Aquí encontrará pagodas, puentes de piedra en arco y elementos de agua, no las shophouses ni las tiendas de incienso propias de Chinatown.
 
 ## Distribución y qué ver
 
@@ -28,7 +28,7 @@ El parque tiene como eje una pagoda de siete pisos, la estructura más alta del 
 
 - Pagoda de siete pisos: se puede subir; el mejor punto para fotografiar el lago
 - Pagodas gemelas y el Jardín de Bonsáis: un rincón más tranquilo, con vegetación más densa
-- Barco de piedra y patio: arquitectura de jardín clásica al estilo de Suzhou
+- Barco de piedra: un hito del jardín construido al estilo tradicional de Pekín
 - Puentes en arco que conectan las islas principales
 
 Los senderos son llanos y en algunos tramos están sombreados, aunque al mediodía hay zonas expuestas al sol; recorrer todo el circuito a pie, sin paradas, toma unos 90 minutos.
@@ -48,4 +48,4 @@ La estación de MRT Chinese Garden (línea East-West, la línea verde) está jus
 - Use calzado adecuado para los escalones de los puentes y las escaleras de las pagodas
 - Los baños y los pabellones de descanso están distribuidos a lo largo del camino principal, no concentrados cerca de la entrada
 
-Los habitantes de la zona suelen usar este parque más como lugar para correr o hacer fotografía que como destino turístico, así que no espere encontrar puestos de comida ni vendedores de recuerdos dentro; coma antes o después en las opciones de hawker cercanas a Jurong East. Si desea combinar visitas, Jurong Lake Gardens limita directamente con el parque, de modo que puede pasar de uno a otro caminando, sin necesidad de volver a la estación de MRT.
+Los habitantes de la zona suelen usar este parque más como lugar para correr o hacer fotografía que como destino turístico. Para comer dentro, pruebe Canopy en Grand Arch, Eden en Pagoda Plaza o BingXue en el Jardín de Bonsáis; también hay opciones de hawker cerca de Jurong East. Si desea combinar visitas, Chinese Garden es una parte de Jurong Lake Gardens, de modo que puede seguir a pie hacia el resto sin necesidad de volver a la estación de MRT.

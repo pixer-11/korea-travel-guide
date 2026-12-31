@@ -1,6 +1,6 @@
 ---
 title: 'Le Panier: Seattle Travel Guide (4.7★)'
-description: Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place Market, best known for its lavender shortbread and towers of macarons. 4.7★ (3,163 reviews). What visitors say, hours, and tips.
+description: Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place Market, best known for its French pastries, breads and macarons. 4.7★ (3,163 reviews). What visitors say, hours, and tips.
 country: United States
 region: Seattle
 category: trendy
@@ -18,33 +18,18 @@ gallery: []
 place:
   id: ChIJSZYmxLJqkFQRw_JlbdtkVBE
   name: Le Panier
-  address: '1902 Pike Pl, Seattle, WA 98101, USA'
+  address: 1902 Pike Pl, Seattle, WA 98101, USA
   rating: 4.7
   userRatingsTotal: 3163
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1248733890284483267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1248733890284483267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 47.609844599999995
   lng: -122.34219370000001
   phone: +1 206-441-3669
-  openingHours:
-    - 'Monday: 7:00 AM – 6:00 PM'
-    - 'Tuesday: 7:00 AM – 6:00 PM'
-    - 'Wednesday: 7:00 AM – 6:00 PM'
-    - 'Thursday: 7:00 AM – 6:00 PM'
-    - 'Friday: 7:00 AM – 6:00 PM'
-    - 'Saturday: 7:00 AM – 6:00 PM'
-    - 'Sunday: 7:00 AM – 6:00 PM'
   busyness:
     updated: 2026-09-06T00:00:00.000Z
-    weekdayQuiet:
-      - 7
-      - 8
-      - 16
-      - 17
-    weekendQuiet:
-      - 17
+    weekdayQuiet: [7, 8, 16]
     weekendBusy:
       - 9
       - 10
@@ -55,41 +40,33 @@ place:
       - 15
       - 16
     venueId: ven_4542566b7464626c4a5f775251466b714a4c786d595a534a496843
+  openingHours:
+    - 'Monday: 7:00 AM – 5:00 PM'
+    - 'Tuesday: 7:00 AM – 5:00 PM'
+    - 'Wednesday: 7:00 AM – 5:00 PM'
+    - 'Thursday: 7:00 AM – 5:00 PM'
+    - 'Friday: 7:00 AM – 5:00 PM'
+    - 'Saturday: 7:00 AM – 5:00 PM'
+    - 'Sunday: 7:00 AM – 5:00 PM'
+  hoursSource: https://lepanier.com/contact
 tags:
   - seattle
   - bakery
-quickAnswer: >-
-  Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place
-  Market, best known for its lavender shortbread and towers of macarons. It's
-  open daily 7am–6pm, and the calmest stretch to visit is right at opening on a
-  weekday; weekends stay busy from 9am until nearly closing, easing off only in
-  the last hour before 6pm. Expect a short outdoor queue most of the day, cash
-  and card both accepted, and a walk-up counter rather than table service.
+quickAnswer: Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place Market, best known for its French pastries, breads and macarons. It's open 7am–5pm, and the calmest stretch to visit is right at opening on a weekday; weekends stay busy from 9am until closing. Expect a short outdoor queue most of the day, cash and card both accepted, and a walk-up counter rather than table service.
 faq:
   - q: What is Le Panier best known for?
-    a: >-
-      Its lavender shortbread, a house specialty, along with French macarons,
-      canelés, and croissants baked fresh daily.
+    a: French macarons, canelés and croissants baked fresh daily, plus sablés, a buttery French shortbread.
   - q: What are Le Panier's hours?
-    a: >-
-      Open daily from 7am to 6pm, seven days a week, with no early or late
-      exceptions.
+    a: Open daily from 7am to 5pm, except Thanksgiving, Christmas Day and New Year's Day, when it is closed.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are steady all day, but the calmest single window is 5pm–6pm on
-      weekends, right before closing. Weekends stay busy from 9am to 5pm.
+    a: Weekdays are steady all day. Weekends stay busy from 9am until closing at 5pm.
   - q: How do I get to Le Panier without a car?
-    a: >-
-      It's about a 10-minute walk downhill from Westlake Station on the Link
-      light rail, or a short walk from the Seattle Streetcar's Westlake stops.
+    a: It's about a 10-minute walk downhill from Westlake Station on the Link light rail, or a short walk from the Seattle Streetcar's Westlake stops.
   - q: Is there seating at Le Panier?
-    a: >-
-      Seating is minimal and it's mainly a walk-up counter; most people eat
-      standing at the ledge or take pastries to benches overlooking Elliott Bay
-      nearby.
+    a: Seating is minimal and it's mainly a walk-up counter; most people eat standing at the ledge or take pastries to benches overlooking Elliott Bay nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2027-01-01'
 ---
 Pike Place Market has hundreds of stalls selling everything from fish to flowers, but the smell that stops foot traffic cold is butter and sugar drifting out of a narrow storefront near the market's north end. That's Le Panier, and the queue spilling onto the sidewalk is usually the first sign you've found it.
 
@@ -97,19 +74,19 @@ Pike Place Market has hundreds of stalls selling everything from fish to flowers
 
 The case runs long and it's worth scanning the whole thing before you order. Le Panier bakes in the French tradition, so alongside the espresso you'll find laminated pastry, canelés, and a rotating lineup of tarts.
 
-The macarons get the most Instagram attention, stacked in a rainbow tower near the register, but regulars often skip them for the lavender shortbread, the bakery's own specialty.
+The macarons get the most Instagram attention, stacked in a rainbow tower near the register, but the sablés, a buttery French shortbread, are worth a look too.
 
-- Lavender shortbread (the house specialty)
+- Sablés (hazelnut, chocolate, or orange and pistachio)
 - Macarons in rotating seasonal flavors
 - Canelés with a dark, caramelized shell
 - Croissants and pain au chocolat
 - Baguettes and country loaves for takeaway
 
-## The lavender shortbread ritual
+## The sablés
 
-Ask why people fly a cookie in checked luggage and the answer is usually this shortbread. It's cut thick, pressed with dried lavender buds, and sold in tins built for travel rather than same-day eating.
+Sablés are the French take on shortbread, and Le Panier makes several. They come with hazelnuts, with chocolate, or with almonds, candied orange and pistachios, and there is a decorative box of assorted ones.
 
-Locals and tourists alike tend to buy two: one to eat standing on Pike Place, one to give away later. If you only try one thing here, this is the one worth queuing for.
+A box of assorted sablés makes an easy present. Eat a few on Pike Place and save the rest for later.
 
 ## Getting there through the market crowds
 
@@ -119,11 +96,11 @@ Parking in the immediate area is scarce and metered; the Pike Place Market Garag
 
 ## Timing your visit around the crowds
 
-Le Panier is open seven days a week from 7am to 6pm, with no early or late exceptions. Weekdays are steady but manageable throughout the day, making most weekday hours a reasonably safe bet.
+Le Panier is open from 7am to 5pm every day except Thanksgiving, Christmas Day and New Year's Day. Weekdays are steady but manageable throughout the day, making most weekday hours a reasonably safe bet.
 
-Weekends are a different story: the counter stays busy from 9am straight through until about 5pm, which covers nearly the whole day. The one reliable lull on a Saturday or Sunday is that last hour before closing, from 5pm to 6pm, when the tourist wave has thinned and the case is often down to whatever's left.
+Weekends are a different story: the counter stays busy from 9am straight through until closing at 5pm, which covers nearly the whole day. On a Saturday or Sunday, don't count on a lull before closing.
 
-If you want the full pastry selection rather than the late-day leftovers, a weekday morning is the better trade-off than the quiet Sunday evening slot.
+If you want the full pastry selection rather than the late-day leftovers, a weekday morning is the best bet.
 
 ## Ordering at the counter
 

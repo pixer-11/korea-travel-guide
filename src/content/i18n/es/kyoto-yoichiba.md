@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kyoto-yoichiba
-srcHash: 'd05e34478420'
+srcHash: 'b47b44a5b29f'
 title: 'Yoichiba, Kioto (Nakagyo): menú, horarios y reservas — 4.8★'
 description: 'Yoichiba es un pequeño izakaya en Nakagyo, centro de Kioto, con 4.8★ en más de 400 reseñas: qué pedir, horarios, por qué reservar para la cena y cómo llegar.'
 quickAnswer: Yoichiba es un pequeño izakaya muy bien valorado en el barrio de Nakagyo, en el centro de Kioto. Con una nota de 4.8 sobre 421 reseñas, lo mejor es reservar con antelación para la cena. Conviene planear una comida tranquila de entre 1.5 y 2 horas, sin prisas, y combinarla con un paseo nocturno por las cercanas Kiyamachi o Pontocho. Reserva lo antes posible, ya que los locales pequeños de Kioto con este nivel de reseñas suelen llenarse rápido, sobre todo los fines de semana.
 faq:
   - q: ¿Cómo llego a Yoichiba desde la estación de Kioto?
-    a: Toma la línea Karasuma del metro hacia el norte hasta la estación Karasuma Oike (unos 5–6 minutos) y luego camina hacia el este por las calles centrales de Nakagyo en dirección a Uraderachō, un trayecto a pie de entre 5 y 10 minutos desde las salidas de la estación.
+    a: Toma la línea Karasuma del metro hacia el norte hasta la estación Karasuma Oike (unos 5–6 minutos) y luego camina hacia el este por las calles centrales de Nakagyo en dirección a Uraderachō, un trayecto a pie de unos 15 minutos. Si allí transbordas a la línea Tozai y avanzas una parada, hasta Kyoto Shiyakusho-mae, la caminata se reduce a unos 10 minutos.
   - q: ¿Necesito reservar?
     a: Sí. Con una nota de 4.8 sobre 421 reseñas, es probable que las mesas tengan mucha demanda, sobre todo los fines de semana y durante la temporada de cerezos en flor (finales de marzo a abril) o de follaje otoñal (noviembre). Reserva con antelación por internet o por teléfono siempre que puedas.
   - q: ¿Cuánto tiempo debo planear para la comida?
@@ -26,7 +26,7 @@ La dirección, 595-9 Uraderachō, lo ubica en el entramado de callejones estrech
 
 ## Cómo llegar
 
-Nakagyo es el distrito central más transitable a pie de Kioto, y se puede llegar a Yoichiba sin necesidad de coche. El acceso en metro más cercano es la estación Karasuma Oike (Karasuma Oike Station), en la línea Karasuma o la línea Tozai, desde donde hay una caminata razonable hacia el este, atravesando la cuadrícula de calles en dirección a Kiyamachi y Pontocho.
+Nakagyo es el distrito central más transitable a pie de Kioto, y se puede llegar a Yoichiba sin necesidad de coche. La estación más cercana es Kyoto-Kawaramachi, de la línea Hankyu, a unos cinco minutos a pie. En metro, Kyoto Shiyakusho-mae, en la línea Tozai, queda a unos 10 minutos, y Karasuma Oike, a unos 15 minutos atravesando la cuadrícula de calles.
 
 Si vienes desde la estación de Kioto (Kyoto Station), la línea Karasuma llega directo a Karasuma Oike en pocas paradas, por lo que tomar un taxi resulta innecesario salvo que llegues de noche con equipaje.
 

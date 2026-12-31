@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: christchurch-air-force-museum-of-new-zealand
-srcHash: '8aadbfb44d24'
+srcHash: 'c2ced4b01ae3'
 title: 'Museo de la Fuerza Aérea de Nueva Zelanda: guía de viaje de Christchurch'
 description: En el 45 de Harvard Avenue, en el barrio de Wigram (Christchurch), se alza el Museo de la Fuerza Aérea de Nueva Zelanda, sobre el antiguo aeródromo donde nació la aviación militar del país. Con una valoración de 4.7★ (2,418 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene tener en cuenta.
-quickAnswer: El Museo de la Fuerza Aérea de Nueva Zelanda (Air Force Museum of New Zealand) ocupa el antiguo aeródromo de Wigram, en el 45 de Harvard Avenue (Christchurch), donde comenzó la aviación militar del país. Para recorrer las salas de aviones y probar el simulador de vuelo hacen falta entre dos y tres horas. Si tiene ocasión, reserve también una visita guiada a las zonas internas. El horario es de 9:30am–4:30pm, y quien llega a la hora de apertura suele adelantarse a los grupos escolares y a las familias.
+quickAnswer: El Museo de la Fuerza Aérea de Nueva Zelanda (Air Force Museum of New Zealand) ocupa el antiguo aeródromo de Wigram, en el 45 de Harvard Avenue (Christchurch), donde comenzó la aviación militar del país. Para recorrer las salas de aviones y probar el simulador de vuelo hacen falta entre dos y tres horas. Si tiene ocasión, apúntese también a una visita guiada a las zonas internas. Abre de 9:30am–4:30pm todos los días excepto el día de Navidad, y quien llega a la hora de apertura suele adelantarse a los grupos escolares y a las familias.
 faq:
   - q: ¿Dónde se encuentra el Museo de la Fuerza Aérea de Nueva Zelanda?
     a: Está en el 45 de Harvard Avenue, en Wigram, un barrio periférico del suroeste de Christchurch. Ocupa el antiguo aeródromo de la Base Wigram de la RNZAF, a unos 15–20 minutos en coche del centro de la ciudad.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
-    a: Lo razonable es reservar entre dos y tres horas. Necesitará algo más si contrata la visita guiada a las zonas internas o quiere probar el simulador de vuelo.
+    a: Lo razonable es reservar entre dos y tres horas. Necesitará algo más si se apunta a la visita guiada a las zonas internas o quiere probar el simulador de vuelo.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días de 9:30am–4:30pm. Como el horario puede variar en torno a los días festivos, consulte la web oficial antes de ir.
+    a: Abre todos los días de 9:30am–4:30pm, excepto el día de Navidad. Consulte la web oficial antes de ir.
   - q: ¿Hay que reservar la visita guiada a las zonas internas?
-    a: Las plazas son limitadas, de modo que conviene reservar con antelación en la web oficial del museo, sobre todo durante las vacaciones escolares. Allí figuran también los horarios vigentes de las visitas.
+    a: No, para la visita guiada diaria no hace falta; basta con preguntar en el mostrador de bienvenida (Welcome Desk) al llegar. Los horarios de las visitas figuran en la web del museo.
   - q: ¿Se puede llegar sin coche?
     a: Sí. Los autobuses de Christchurch Metro dan servicio a Wigram, y el planificador de trayectos de Metroinfo indica la ruta vigente. Desde el centro, un taxi o un vehículo con conductor también le dejará allí en poco tiempo.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Antes de ser un barrio, Wigram fue una base aérea, y las calles que rodean el museo todavía lo recuerdan. Harvard Avenue, por ejemplo, debe su nombre al avión de entrenamiento con el que aprendieron a volar generaciones de pilotos. Tras atravesar urbanizaciones de construcción reciente, se llega a unas grandes naves con aspecto de hangar, levantadas en el mismo terreno donde se formaron los pilotos militares neozelandeses durante la mayor parte del siglo XX.
 
-El aeródromo se remonta a la Primera Guerra Mundial. En 1916, la Canterbury Aviation Company de Sir Henry Wigram empezó a impartir aquí cursos de vuelo, y con el tiempo el lugar se convirtió en la Base Wigram de la RNZAF (RNZAF Base Wigram). La base cerró en la década de 1990, pero el museo siguió en pie como testimonio vivo de su historia. Ese vínculo con el lugar es lo que justifica el desplazamiento, en vez de conformarse con leer sobre el tema en el centro.
+El aeródromo se remonta a la Primera Guerra Mundial. En 1917, la Canterbury Aviation Company de Sir Henry Wigram empezó a impartir aquí cursos de vuelo, y con el tiempo el lugar se convirtió en la Base Wigram de la RNZAF (RNZAF Base Wigram). La base cerró en la década de 1990, pero el museo siguió en pie como testimonio vivo de su historia. Ese vínculo con el lugar es lo que justifica el desplazamiento, en vez de conformarse con leer sobre el tema en el centro.
 
 ## Bajo las alas, en la planta principal
 
@@ -39,7 +39,7 @@ Alrededor de los aparatos, las exposiciones repasan la historia de los neozeland
 
 La visita guiada es lo que más se recuerda. Además de las salas abiertas al público, el museo organiza recorridos por sus zonas de trabajo. Según el día, pueden verse restauraciones en curso, así como aviones y objetos guardados en el almacén que nunca llegan a exponerse.
 
-Es ahí donde se comprende de verdad todo lo que exige un museo de este tipo. Hay fuselajes desnudos, piezas dispuestas para su conservación, y uno se hace una idea de los años que puede llevar una sola restauración. Tanto los horarios como las plazas son limitados, así que consulte la web oficial del museo antes de ir y, si puede, reserve con antelación, sobre todo en vacaciones escolares.
+Es ahí donde se comprende de verdad todo lo que exige un museo de este tipo. Hay fuselajes desnudos, piezas dispuestas para su conservación, y uno se hace una idea de los años que puede llevar una sola restauración. Las visitas salen a horas fijas, así que consulte la web oficial del museo antes de ir. No necesita reservar la visita diaria; basta con preguntar en el mostrador de bienvenida (Welcome Desk).
 
 ## A los mandos
 
@@ -53,20 +53,20 @@ Wigram se sitúa en la periferia suroeste de Christchurch, a unos 15–20 minuto
 
 Si no tiene coche, puede tomar alguno de los autobuses de Christchurch Metro que pasan por Wigram. Las rutas cambian, de modo que conviene consultar en el planificador de trayectos de Metroinfo el recorrido vigente y la parada más cercana a Harvard Avenue. Un taxi o un vehículo con conductor desde el centro es una opción rápida y cómoda, muy recomendable si va justo de tiempo.
 
-## Reservar la visita y recorrer las salas
+## Planificar la visita guiada y recorrer las salas
 
 Aquí, un poco de planificación marca la diferencia. Estos consejos le ayudarán a disfrutar más de la visita:
 
-- **Reserve primero la visita guiada y organice el resto en función de ella.** Recorra las salas antes o después de la hora fijada, no a toda prisa entre medias.
-- **Si puede, llegue a las 9:30am.** Abre todos los días de 9:30am–4:30pm. Presentarse a la hora de apertura suele librarle de los grupos escolares y de las familias, que se acumulan más tarde.
+- **Elija primero la hora de la visita guiada y organice el resto en función de ella.** Recorra las salas antes o después de la visita, no a toda prisa entre medias.
+- **Si puede, llegue a las 9:30am.** Abre todos los días de 9:30am–4:30pm, excepto el día de Navidad. Presentarse a la hora de apertura suele librarle de los grupos escolares y de las familias, que se acumulan más tarde.
 - **Calcule al menos dos horas.** Si llega después de las 2pm, tendrá que pasar con prisas por delante del archivo y de las vitrinas de medallas.
 - **Trate con respeto el material conmemorativo.** Una parte de la colección rinde homenaje a tripulantes fallecidos. En esa zona los visitantes hablan en voz baja, y usted debería hacer lo mismo.
 - **Pregunte antes de tocar.** Algunas piezas están pensadas para ello, pero la mayoría de los aviones no. Los voluntarios y el personal de sala, muchos de ellos con verdadera experiencia en la fuerza aérea, le indicarán con gusto qué se puede tocar y qué no.
 
-El horario puede variar en fechas festivas como Navidad o el Día de Anzac, así que consulte la web oficial la misma semana en que piense ir. Allí encontrará también las condiciones de entrada vigentes y el precio, si lo hubiera, de las visitas guiadas o del simulador.
+El museo cierra el día de Navidad. Consulte la web oficial la misma semana en que piense ir. Allí encontrará también las condiciones de entrada vigentes y el precio, si lo hubiera, de las visitas guiadas o del simulador.
 
 ## Cómo combinarlo con el resto de Christchurch
 
 El museo encaja a la perfección en una jornada por el suroeste de la ciudad. De regreso hacia el centro, a pocos minutos en coche, se encuentra Riccarton, con Riccarton Bush y su bosque primario de kahikatea. Al sur de Wigram, Halswell Quarry Park ofrece senderos para quien quiera respirar aire libre tras una mañana bajo techo.
 
-Hagley Park y la zona del Museo de Canterbury (Canterbury Museum) quedan de camino al centro. Dedique la mañana a los aviones y la tarde al Jardín Botánico: en un solo día habrá descubierto dos caras muy distintas de Canterbury.
+Hagley Park queda de camino al centro. Dedique la mañana a los aviones y la tarde al Jardín Botánico: en un solo día habrá descubierto dos caras muy distintas de Canterbury.

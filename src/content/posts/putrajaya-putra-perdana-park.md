@@ -1,6 +1,6 @@
 ---
 title: 'Putra Perdana Park: Putrajaya Travel Guide (4.5★)'
-description: Putra Perdana Park in Presint 1, Putrajaya, is a large hillside green space best known for its skywalk canopy bridge, botanical trails and views over the government precinct. 4.5★ (3,401 reviews). What visitors say, hours, and tips.
+description: Putra Perdana Park in Presint 1, Putrajaya, is a large hillside green space best known for the Putrajaya Landmark monument, its viewing platform and its flower-filled grounds. 4.5★ (3,401 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Putrajaya
 category: attraction
@@ -16,14 +16,6 @@ place:
   lat: 2.9410892
   lng: 101.69784639999999
   phone: +60 3-8000 8000
-  openingHours:
-    - 'Monday: 10:00 AM – 12:00 AM'
-    - 'Tuesday: 10:00 AM – 12:00 AM'
-    - 'Wednesday: 10:00 AM – 12:00 AM'
-    - 'Thursday: 10:00 AM – 12:00 AM'
-    - 'Friday: 10:00 AM – 12:00 AM'
-    - 'Saturday: 10:00 AM – 12:00 AM'
-    - 'Sunday: 10:00 AM – 12:00 AM'
   busyness:
     updated: 2026-09-16T00:00:00.000Z
     weekendQuiet:
@@ -38,24 +30,25 @@ place:
       - 21
       - 22
     venueId: ven_6b44765874465f52416a465245547a32756864307456414a496843
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - putrajaya
   - park
-quickAnswer: 'Putra Perdana Park in Presint 1, Putrajaya, is a large hillside green space best known for its skywalk canopy bridge, botanical trails and views over the government precinct. It opens daily from 10am to midnight, and weekends are quietest between 12pm and 4pm, busiest from 6pm to 11pm when families and joggers arrive. Bring water and good shoes: the paths are exposed and hillier than they look on a map.'
+quickAnswer: 'Putra Perdana Park in Presint 1, Putrajaya, is a large hillside green space best known for the Putrajaya Landmark monument, its viewing platform and its flower-filled grounds. Published hours differ (the city''s own park page gives 6:30am to 7pm, closed Mondays; others run 10am to midnight daily), and weekends are quietest between 12pm and 4pm, busiest from 6pm to 11pm when families and joggers arrive. Bring water and good shoes: the paths are exposed and hillier than they look on a map.'
 faq:
   - q: What are Putra Perdana Park's opening hours?
-    a: It's open daily from 10am to midnight, one of the longer daily windows among Putrajaya attractions, which makes it workable as an evening stop too.
+    a: Published hours differ. Putrajaya's own park page gives 6:30am to 7pm, closed on Mondays, while others run from 10am to midnight every day. Daytime from Tuesday to Sunday fits both.
   - q: When is the quietest time to visit?
     a: On weekends, the calmest window is 12pm to 4pm. Avoid arriving between 6pm and 11pm on weekends if you want to skip the busiest crowds.
   - q: How do I get to Putra Perdana Park?
     a: It's on Persiaran Sultan Salahuddin Abdul Aziz Shah in Presint 1, Putrajaya, best reached by car, taxi, or e-hailing since public transit coverage here is thinner than in central Putrajaya.
   - q: How long should I spend there?
-    a: Plan on 45 minutes for just the skywalk, or up to two hours if you also want to explore the botanical gardens and jogging trails.
+    a: Plan on 45 minutes for just the monument and viewing platform, or up to two hours if you also want to explore the gardens and walking paths.
   - q: Is there an entrance fee?
     a: The park functions as open public parkland with no ticket booth to plan around, though you should confirm current arrangements before visiting since this can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-01'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/2783455_3Ouu4Mncd1ZL5704QpoFBusdQpArUElAqJHKmB5PvQE.jpg
   credit: 'Photo: Foursquare user content (Taman Putra Perdana)'
@@ -66,32 +59,32 @@ heroImage:
     'y': 45
 ---
 
-Putra Perdana Park sits on a low ridge in Presint 1, a patch of forest and cleared parkland that Putrajaya's planners kept when they built the administrative city around it. It's less manicured than the lakeside gardens closer to the Prime Minister's office, and that's part of its appeal: wilder tree cover, uneven ground, a sense that you've stepped just outside the postcard version of Putrajaya.
+Putra Perdana Park sits on a low hill in Presint 1, on former oil palm land where the building of Putrajaya began. It's a landscaped park planted with many kinds of flowers, with walking paths made for a calm, quiet visit.
 
-The park's signature feature is its skywalk, a steel-and-timber canopy bridge strung between platforms at treetop height. Walking it puts you level with the forest canopy rather than under it, with gaps in the trees opening onto rooftops and domes of the government precinct below. It's a short, flat stretch, but the height and the swaying give it more of a jolt than the distance suggests.
+The park's signature feature is the Putrajaya Landmark (Mercu Tanda Putrajaya), a pyramid-shaped monument bearing a crescent and star. A time capsule holding documents about the building of Putrajaya is buried in the park. The park also has a viewing platform with lovely views.
 
-**Getting your bearings on the ground**
+**Getting your bearings**
 
-Below the skywalk, the park spreads into botanical zones, jogging trails and open lawns, loosely organized around plant themes.
+Around the monument, the park has landscaped gardens, walking paths and open lawns.
 
-- A fruit and spice garden with labeled specimens
-- A palm and cactus collection near the main paths
-- Wooden boardwalks through denser tree cover
+- Laman Megalith, a display of ancient stones found in Negeri Sembilan in 1989
+- Istana Melawati, a royal palace, within the park
+- A viewing platform
 - Open lawn areas suited to picnics or a rest stop
 
 None of it is heavily signposted in English throughout, so treat the park as somewhere to wander rather than follow a strict route.
 
 **When to go**
 
-The park runs 10am to midnight every day, which is longer than most Putrajaya attractions and worth building into an evening plan. Midday heat is real here, since much of the ground-level path is unshaded even where the canopy walk isn't.
+Published hours for the park differ: the city's own page says 6:30am to 7pm with Mondays off, others say 10am to midnight daily. Come in daylight from Tuesday to Sunday and either will do. Midday heat is real here, since much of the ground-level path is unshaded.
 
-On weekends, the calmest stretch is between 12pm and 4pm, when the day's heat keeps casual visitors away. Things fill up from 6pm onward, peaking between 6pm and 11pm as locals arrive for the cooler evening air, so if you want the skywalk without a line of people waiting to photograph it, aim for the afternoon lull instead.
+On weekends, the calmest stretch is between 12pm and 4pm, when the day's heat keeps casual visitors away. Things fill up from 6pm onward, peaking between 6pm and 11pm as locals arrive for the cooler evening air, so if you want the viewing platform without a line of people waiting to photograph it, aim for the afternoon lull instead.
 
-**Walking the skywalk without the crowd**
+**Enjoying the views without the crowd**
 
-Arrive in that early-to-mid afternoon window on a weekend, or really any weekday, and you'll likely have long stretches of the bridge to yourself. Evenings turn the park into a de facto neighbourhood gathering spot: joggers doing laps, families with kids on the lawns, groups meeting up as the heat breaks. That's a fine atmosphere too, just don't expect a quiet photo of the empty walkway after 6pm.
+Arrive in that early-to-mid afternoon window on a weekend, or really any weekday, and you'll likely have the viewing platform largely to yourself. Evenings turn the park into a de facto neighbourhood gathering spot: joggers doing laps, families with kids on the lawns, groups meeting up as the heat breaks. That's a fine atmosphere too, just don't expect a quiet photo of the empty platform after 6pm.
 
-There's no admission booth or ticketing system to navigate; this functions as a public park, so you simply walk in. Wear shoes that can handle uneven boardwalk timber and gravel paths, not sandals, and carry water since kiosks inside are limited or nonexistent depending on the day.
+There's no admission booth or ticketing system to navigate; this functions as a public park, so you simply walk in. Wear shoes that can handle sloping paths, not sandals, and carry water since kiosks inside are limited or nonexistent depending on the day.
 
 **Getting there and getting around**
 
@@ -101,6 +94,6 @@ If you're already sightseeing around Putrajaya, Presint 1 is a reasonable add-on
 
 **Making the most of a visit**
 
-Budget somewhere between 45 minutes and two hours, depending on whether you're here purely for the skywalk or want to wander the botanical sections too. There's no entrance fee structure to plan around, which makes it an easy stop to slot in without much logistics.
+Budget somewhere between 45 minutes and two hours, depending on whether you're here purely for the monument and viewing platform or want to wander the gardens too. There's no entrance fee structure to plan around, which makes it an easy stop to slot in without much logistics.
 
-Given how well-regarded this park already is among visitors to Putrajaya, it's not a secret find, more a well-used piece of city infrastructure that happens to include a genuinely good canopy walk. Go for the walkway and the elevated view, stay for the quiet of the botanical paths if the heat isn't too much.
+Given how well-regarded this park already is among visitors to Putrajaya, it's not a secret find, more a well-used piece of city infrastructure that happens to include a landmark monument and a viewing platform. Go for the monument and the elevated view, stay for the quiet of the garden paths if the heat isn't too much.

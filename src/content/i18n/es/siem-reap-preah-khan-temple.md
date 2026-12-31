@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: siem-reap-preah-khan-temple
-srcHash: '33a830559472'
+srcHash: 'f869e64b6f05'
 title: 'Templo de Preah Khan: Guía de viaje de Siem Reap (4,8★)'
-description: 'El templo de Preah Khan se encuentra unos 3 km al norte de Angkor Thom, dentro del complejo de templos de Siem Reap, y abre a diario de 7:00 a 18:30. 4,8★ (3.749 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El templo de Preah Khan se encuentra unos 3 km al norte de Angkor Thom, dentro del complejo de templos de Siem Reap, y abre a diario de 7:00 a 18:30. El ambiente es más tranquilo entre semana, en cualquier momento entre las 8:00 y las 18:00, así que conviene saltarse la clásica carrera del amanecer e ir a media mañana. Hay que reservar entre 45 y 75 minutos para recorrer sus largos corredores invadidos por la selva, y evitar el fin de semana entre las 9:00 y las 17:00, cuando los grupos turísticos alcanzan su punto máximo.
+description: 'El templo de Preah Khan se encuentra justo al noreste de Angkor Thom, dentro del complejo de templos de Siem Reap, y abre a diario de 7:00 a 18:30. 4,8★ (3.749 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El templo de Preah Khan se encuentra justo al noreste de Angkor Thom, dentro del complejo de templos de Siem Reap, y abre a diario de 7:00 a 18:30. El ambiente es más tranquilo entre semana, en cualquier momento entre las 8:00 y las 18:00, así que conviene saltarse la clásica carrera del amanecer e ir a media mañana. Hay que reservar entre 45 y 75 minutos para recorrer sus largos corredores invadidos por la selva, y evitar el fin de semana entre las 9:00 y las 17:00, cuando los grupos turísticos alcanzan su punto máximo.
 faq:
   - q: ¿Cómo se llega al templo de Preah Khan desde la ciudad de Siem Reap?
     a: El trayecto en tuk-tuk o coche hacia el norte, atravesando el Parque Arqueológico de Angkor, dura entre 20 y 25 minutos, y suele combinarse con Neak Pean y Ta Som en la ruta del Gran Circuito.
@@ -44,7 +44,7 @@ Como el recinto permanece abierto hasta las 18:30 todos los días, una visita a 
 
 ## Cómo llegar y combinarlo con otros templos
 
-Preah Khan se ubica al norte de Angkor Thom y del Grupo Norte de templos, lo que lo convierte en un complemento natural de Neak Pean y Ta Som dentro de la ruta en tuk-tuk conocida como "Gran Circuito". La mayoría de los conductores lo incluyen como una parada más, no como un trayecto independiente.
+Preah Khan se ubica al noreste de Angkor Thom, lo que lo convierte en un complemento natural de Neak Pean y Ta Som dentro de la ruta en tuk-tuk conocida como "Gran Circuito". La mayoría de los conductores lo incluyen como una parada más, no como un trayecto independiente.
 
 Para entrar se necesita el Angkor Pass de varios días, el mismo billete que cubre Angkor Wat, Bayon y Ta Prohm; no existe una entrada aparte para Preah Khan. Conviene confirmar antes del viaje los precios vigentes del pase y las normas de acceso, ya que se revisan periódicamente.
 

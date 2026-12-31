@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kampong-glam-kampong-glam-cafe
-srcHash: '794d3ad941a2'
+srcHash: '7852f876b971'
 title: 'Kampong Glam Cafe: Guía de viaje'
-description: Kampong Glam Cafe está en la peatonal Bussorah Street, a dos minutos a pie de la Mezquita Sultán (Sultan Mosque), y es ideal para disfrutar de un plato económico de pollo frito, fideos o arroz mientras se observa el ambiente en una de las calles patrimoniales más bonitas de Singapur.
-quickAnswer: 'Kampong Glam Cafe está en la peatonal Bussorah Street, a dos minutos a pie de la Mezquita Sultán (Sultan Mosque), y es ideal para disfrutar de un plato económico de pollo frito, fideos o arroz mientras se observa el ambiente en una de las calles patrimoniales más bonitas de Singapur. Ve un día entre semana, entre las 16:00 y las 18:00, para conseguir mesa en el exterior antes de la avalancha de la cena; se acepta efectivo y tarjeta, no hace falta reserva, y una comida aquí es rápida: entre 45 minutos y una hora es más que suficiente.'
+description: Kampong Glam Cafe está en la peatonal Bussorah Street, a dos minutos a pie de la Mezquita Sultán (Sultan Mosque), y es ideal para disfrutar de un plato económico de comida malaya casera mientras se observa el ambiente en una de las calles patrimoniales más bonitas de Singapur.
+quickAnswer: 'Kampong Glam Cafe está en la peatonal Bussorah Street, a dos minutos a pie de la Mezquita Sultán (Sultan Mosque), y es ideal para disfrutar de un plato económico de comida malaya casera mientras se observa el ambiente en una de las calles patrimoniales más bonitas de Singapur. Ve un día entre semana, entre las 16:00 y las 18:00, para conseguir mesa en el exterior antes de la avalancha de la cena; se acepta efectivo y tarjeta, no hace falta reserva, y una comida aquí es rápida: entre 45 minutos y una hora es más que suficiente.'
 faq:
   - q: ¿Cómo llego a Kampong Glam Cafe en transporte público?
     a: Toma el MRT hasta la estación Bugis (línea East-West o Downtown Line), sal por la salida C y camina unos 8-10 minutos hacia el norte hasta Bussorah Street. Nicoll Highway, en la Circle Line, queda a una distancia similar a pie desde el lado este.
   - q: ¿Cuánto cuesta una comida?
-    a: Es un café económico, de nivel de precio bajo, que sirve pollo frito, fideos y platos de arroz; espera precios propios de un hawker convertido en café más que de alta cocina, aunque conviene confirmar los precios exactos del menú in situ.
+    a: Es un café económico y familiar que sirve platos malayos como mee siam, mee rebus y nasi lemak; espera precios propios de un hawker convertido en café más que de alta cocina, aunque conviene confirmar los precios exactos del menú in situ.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Las tardes entre semana, aproximadamente de 16:00 a 18:00, son más tranquilas que las horas punta de almuerzo y cena de los fines de semana, y además la luz sobre las casas-tienda (shophouses) de Bussorah Street es mejor para fotos en ese horario.
   - q: ¿Cuánto tiempo debería planear pasar aquí?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Kampong Glam Cafe no busca fama culinaria: es un local animado y sin pretensiones que sirve clásicos regionales e internacionales como pollo frito, fideos y platos de arroz, y su verdadero atractivo es su ubicación. Se encuentra en 17 Bussorah Street, uno de los tramos más fotogénicos de Kampong Glam, con fachadas de casas-tienda pintadas en verdes, azules y amarillos pastel que conducen directamente hasta la cúpula dorada de la Mezquita Sultán (Sultan Mosque).
+Kampong Glam Cafe no busca fama culinaria: es un local familiar, animado y sin pretensiones que sirve comida malaya casera, y su verdadero atractivo es su ubicación. Se encuentra en 17 Bussorah Street, uno de los tramos más fotogénicos de Kampong Glam, con fachadas de casas-tienda pintadas en verdes, azules y amarillos pastel que conducen directamente hasta la cúpula dorada de la Mezquita Sultán (Sultan Mosque).
 
 Con una calificación de 4.2 en más de 3.100 reseñas y un nivel de precios accesible, funciona menos como restaurante de destino y más como una parada fiable y bien ubicada para quienes exploran el barrio a pie.
 
@@ -32,7 +32,7 @@ Si vienes desde Little India o la zona comercial de Arab Street, es una caminata
 
 ## Qué ver y comer
 
-En cuanto al menú, espera opciones sencillas y populares: pollo frito, fideos fritos y platos a base de arroz son los protagonistas, junto con otras opciones regionales e internacionales; piensa en comida reconfortante más que en alta cocina. Las porciones suelen estar pensadas para un almuerzo individual o una cena ligera, y el nivel de precios es bajo, por lo que funciona bien para recargar energías rápidamente entre paradas turísticas.
+A la hora de pedir, piensa en comida reconfortante más que en alta cocina: el mostrador de nasi padang tiene platos como sayur lodeh, rendang de ternera y soto ayam. Las porciones suelen estar pensadas para un almuerzo individual o una cena ligera, y el nivel de precios es bajo, por lo que funciona bien para recargar energías rápidamente entre paradas turísticas.
 
 El verdadero valor de la ubicación está en lo que la rodea. La Mezquita Sultán (Masjid Sultan), con su característica cúpula dorada, está a dos minutos a pie y se puede ver gratis desde el patio (se requiere vestimenta modesta para entrar). El Malay Heritage Centre, alojado en el antiguo Istana Kampong Glam, está justo detrás. La propia Bussorah Street merece diez minutos de paseo tranquilo por sus casas-tienda restauradas, y Haji Lane y Arab Street —conocidas por sus boutiques independientes, murales y tiendas de textiles— quedan ambas a un corto paseo.
 
@@ -50,6 +50,6 @@ Se trata de un lugar conocido y muy concurrido, no de un hallazgo secreto, así 
 
 El pago es sencillo: la mayoría de los locales de Kampong Glam en este rango de precios aceptan tanto efectivo como tarjeta, y dar propina no es costumbre en Singapur, así que no hace falta añadir nada más a la cuenta. Por lo general no hay sistema de reservas en cafés informales como este: se entra sin cita previa, y si no hay mesas libres, es normal esperar un poco afuera.
 
-El error de etiqueta más común entre los visitantes es tratar Bussorah Street solo como una calle de comida y pasar por ella con prisa: tómate tu tiempo para admirar los detalles de las casas-tienda, y recuerda que la Mezquita Sultán es un lugar de culto activo, así que baja la voz y viste de forma modesta si planeas entrar, especialmente fuera de los horarios de oración.
+El error de etiqueta más común entre los visitantes es tratar Bussorah Street solo como una calle de comida y pasar por ella con prisa: tómate tu tiempo para admirar los detalles de las casas-tienda, y recuerda que la Mezquita Sultán es un lugar de culto activo, así que baja la voz y viste de forma modesta si planeas entrar en el horario de visitas (de sábado a jueves, de 10:00 a 12:00 y de 14:00 a 16:00).
 
 Pedir la comida es sencillo y no hay barrera de idioma, ya que se atiende bien en inglés: basta con señalar el menú o la vitrina del mostrador, algo habitual en los locales informales de todo el barrio.

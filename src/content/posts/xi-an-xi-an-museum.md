@@ -50,12 +50,12 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings shortly after opening are the calmest, before tour groups typically arrive later in the day. Weekends and Chinese public holidays get noticeably busier in both the exhibition halls and the outdoor gardens.
   - q: How do I get there from the Bell Tower or Muslim Quarter?
-    a: It's about a 15-20 minute taxi or rideshare ride south to Youyi Xi Lu in Beilin District. By metro, take Line 2 or 3 to Xiaozhai station, then a short taxi ride or roughly 20-minute walk north.
+    a: It's about a 15-20 minute taxi or rideshare ride south to Youyi Xi Lu in Beilin District. By metro, take Line 2 or 5 to Nanshaomen station, then walk about 10 minutes.
   - q: Is the Little Wild Goose Pagoda included in the same visit?
     a: Yes, the pagoda and its garden grounds are part of the same complex as the museum, so you can see both in a single trip without planning separate visits.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -66,7 +66,7 @@ You walk in expecting one museum and leave having covered a full arc: prehistori
 
 ## Getting there
 
-The museum sits at 72 Youyi Xi Lu (友谊西路), in Beilin District, just south and slightly west of the old city wall, an easy taxi or rideshare from the Bell Tower or Muslim Quarter, roughly 15-20 minutes depending on traffic. If you're using the metro, Xiaozhai station (Lines 2 and 3) is the nearest useful stop, followed by a short taxi ride or a 20-minute walk north.
+The museum sits at 72 Youyi Xi Lu (友谊西路), in Beilin District, just south and slightly west of the old city wall, an easy taxi or rideshare from the Bell Tower or Muslim Quarter, roughly 15-20 minutes depending on traffic. If you're using the metro, Nanshaomen station (Lines 2 and 5) is the nearest stop, about a 10-minute walk away.
 
 Many visitors pair this trip with the Small Wild Goose Pagoda park itself, since the pagoda is inside the same grounds as the museum. You don't need to plan them as two separate outings.
 

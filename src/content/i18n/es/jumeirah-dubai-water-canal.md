@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jumeirah-dubai-water-canal
-srcHash: 'e6cb546f4f28'
+srcHash: 'b51c2c79e230'
 title: 'Canal de Agua de Dubái: guía de viaje de Jumeirah (4,6★)'
 description: 'El Canal de Agua de Dubái es una vía navegable artificial de 3,2 km que serpentea entre Al Safa y Jumeirah, flanqueada por paseos, puentes y el Dubai Water Canal Mall; se puede recorrer gratis a cualquier hora, ya que permanece abierto las 24 horas. 4,6★ (2.119 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Canal de Agua de Dubái es una vía navegable artificial de 3,2 km que serpentea entre Al Safa y Jumeirah, flanqueada por paseos, puentes y el Dubai Water Canal Mall; se puede recorrer gratis a cualquier hora, ya que permanece abierto las 24 horas. Conviene ir temprano por la mañana para disfrutar del aire más fresco y la luz más suave; los fines de semana, el tramo más tranquilo va de 7:00 a 9:00, mientras que el más concurrido es de 9:00 a 23:00. Para un paseo basta con reservar entre 1 y 2 horas, más si se recorre en bicicleta todo el circuito.
+quickAnswer: El Canal de Agua de Dubái es una vía navegable artificial de 3,2 km que serpentea entre Al Safa y Jumeirah, flanqueada por paseos, puentes y el Dubai Water Canal Mall; se puede recorrer gratis a cualquier hora, ya que permanece abierto las 24 horas. Conviene ir temprano por la mañana para disfrutar del aire más fresco y la luz más suave; los fines de semana, el tramo más tranquilo va de 7:00 a 9:00, mientras que el más concurrido es de 9:00 a 23:00. Para un paseo basta con reservar entre 1 y 2 horas, más si se recorre en bicicleta todo el trayecto.
 faq:
   - q: ¿Cómo se llega al Canal de Agua de Dubái?
     a: 'Lo más sencillo es tomar un taxi o una aplicación de transporte, sobre todo para llegar al tramo de Al Safa/Jumeira Second, cerca del centro comercial: en esta sección no hay ninguna estación de metro directa, y el trayecto desde Downtown Dubai dura entre 15 y 20 minutos aproximadamente.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana, el ambiente más tranquilo se da entre las 7:00 y las 9:00. Conviene evitar la franja de 9:00 a 23:00 los fines de semana, que es cuando hay más gente.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Lo recomendable es planear al menos una hora para recorrer un tramo con calma; si se alquila una bicicleta o un patinete eléctrico para cubrir más distancia del circuito de 3,2 km, conviene calcular cerca de dos horas.
+    a: Lo recomendable es planear al menos una hora para recorrer un tramo con calma; si se alquila una bicicleta o un patinete eléctrico para cubrir más distancia del canal de 3,2 km, conviene calcular cerca de dos horas.
   - q: ¿Qué hay cerca?
     a: El Safa Park se encuentra justo al lado del canal, y el Dubai Water Canal Mall ofrece cafeterías y tiendas a orillas del agua; ambos son un complemento fácil para un paseo por el canal.
 ---
@@ -32,7 +32,7 @@ Desde Downtown Dubai, un taxi tarda entre 15 y 20 minutos aproximadamente, segú
 
 ## Qué ver y hacer
 
-El paseo marítimo se puede recorrer a pie o en bicicleta: ambas orillas cuentan con senderos pavimentados y carriles diferenciados para peatones y ciclistas. El Tolerance Bridge y el Business Bay Bridge son los dos cruces más fotografiados, y ambos lucen especialmente espectaculares una vez iluminados al caer la noche.
+El paseo marítimo se puede recorrer a pie o en bicicleta: ambas orillas cuentan con senderos pavimentados y carriles diferenciados para peatones y ciclistas. El Tolerance Bridge es uno de los cruces más fotografiados y luce especialmente espectacular una vez iluminado al caer la noche.
 
 Puntos destacados del recorrido:
 

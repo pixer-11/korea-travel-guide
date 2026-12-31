@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: los-angeles-los-angeles-county-arboretum-botanic-garden
-srcHash: 'c1004bac9d31'
+srcHash: 'd5bd62443809'
 title: 'Arboreto y Jardín Botánico del Condado de Los Ángeles: Guía de viaje'
 description: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". 4.8★ (5,710 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". Abre todos los días de 9am a 5pm, excepto el día de Navidad, con último acceso a las 4:30pm. Los fines de semana se llena entre las 10am y las 5pm, así que, para una visita breve y más tranquila, llega a las 9am si vas en fin de semana o a las 4pm si vas entre semana. Reserva entre dos y tres horas para recorrer los terrenos con tranquilidad.
 faq:
   - q: ¿Cómo llego al Arboreto sin auto?
-    a: Toma la Línea L (Dorada) del Metro hasta la estación Arcadia (Arcadia Station); desde ahí es una caminata de unos 10 minutos hasta la entrada.
+    a: Toma la Línea A del Metro hasta la estación Arcadia (Arcadia Station) y luego el autobús Green Line de Arcadia Transit o el 187 de Foothill Transit. La estación está a unas 1,5 millas de la entrada.
   - q: ¿Cuánto tiempo debería planear pasar dentro?
     a: Dos a tres horas es realista si quieres ver la cabaña Reina Ana (Queen Anne Cottage), la laguna, el invernadero tropical y el santuario de aves sin apurarte.
   - q: ¿Cuándo hay menos gente?
@@ -26,7 +26,7 @@ Este es uno de los jardines más reseñados del sur de California, y la razón s
 
 ## Cómo llegar
 
-El Arboreto se encuentra en 301 N Baldwin Ave, en Arcadia, justo al pie de las Montañas San Gabriel (San Gabriel Mountains). La Línea L (Dorada) del Metro tiene parada en Arcadia Station, a unos 10 minutos a pie o un breve trayecto en rideshare desde la entrada.
+El Arboreto se encuentra en 301 N Baldwin Ave, en Arcadia, justo al pie de las Montañas San Gabriel (San Gabriel Mountains). La Línea A del Metro tiene parada en Arcadia Station, a unas 1,5 millas de la entrada; desde ahí toma el autobús Green Line de Arcadia Transit, el 187 de Foothill Transit o haz un breve trayecto en rideshare.
 
 Si viajas en auto desde el centro de Los Ángeles, el trayecto es de aproximadamente 25 minutos sin tráfico por la autopista 210. Hay un estacionamiento en el propio recinto, aunque se llena rápido las tardes de fin de semana.
 

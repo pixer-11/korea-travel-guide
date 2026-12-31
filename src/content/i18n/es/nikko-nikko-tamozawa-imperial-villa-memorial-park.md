@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nikko-nikko-tamozawa-imperial-villa-memorial-park
-srcHash: 'b1218cf9f128'
+srcHash: '8ac17a00fc46'
 title: 'Parque Conmemorativo de la Villa Imperial Tamozawa de Nikko: Guía de viaje'
 description: 'El Parque Conmemorativo de la Villa Imperial Tamozawa de Nikko se encuentra en la localidad de Nikko, a poca distancia a pie del santuario Tosho-gu, y abre a las 9:00. Normalmente cierra los martes. 4.4★ (2.460 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Conmemorativo de la Villa Imperial Tamozawa de Nikko se encuentra en la localidad de Nikko, a poca distancia a pie del santuario Tosho-gu, y abre a las 9:00. Normalmente cierra los martes. De abril a octubre cierra a las 17:00 y de noviembre a marzo a las 16:30, con última entrada a las 16:00 y a las 15:45, respectivamente. Lo mejor es visitarlo por la mañana en un día laborable en que esté abierto, ya que los fines de semana entre las 10:00 y las 16:00 sus corredores de madera reciben la mayor afluencia de visitantes. Conviene reservar entre 60 y 90 minutos para recorrer la villa de 106 habitaciones y su jardín paisajístico.
 faq:
   - q: ¿Cómo se llega a la Villa Imperial Tamozawa desde la estación de Nikko?
-    a: Se tarda unos 15-20 minutos a pie tanto desde la estación de Nikko como desde la de Tobu-Nikko, siguiendo la misma carretera que sube hacia el puente Shinkyo y el santuario Tosho-gu, y continuando un poco más por la calle Honcho.
+    a: Desde la estación JR de Nikko o la de Tobu-Nikko, se toma un autobús Tobu con destino a Chuzenji Onsen, Yumoto Onsen o Kiyotaki y se baja en la parada Nikko Tamozawa Imperial Villa Memorial Park, a unos 10 minutos de trayecto y a un minuto a pie de la entrada. Andando son unos 3 km, aproximadamente 45 minutos, por la carretera que sube hacia el puente Shinkyo y el santuario Tosho-gu y sigue después por Honcho.
   - q: ¿Qué día cierra?
     a: Normalmente los martes, o al día siguiente si el martes es festivo. Abre todos los días del 2 al 5 de enero, del 10 de abril al 9 de mayo, del 13 al 16 de agosto y del 15 de octubre al 14 de noviembre. Cierra del 29 de diciembre al 1 de enero, ambos inclusive. De abril a octubre abre de 9:00 a 17:00, con última entrada a las 16:00. De noviembre a marzo abre de 9:00 a 16:30, con última entrada a las 15:45.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -57,6 +57,6 @@ Si es posible, conviene visitarla entre semana, o bien llegar justo cuando abren
 
 ## Cómo llegar y qué llevar
 
-El parque se encuentra en 8-27 Honcho, a poca distancia a pie del Tosho-gu y del puente Shinkyo, aproximadamente entre 15 y 20 minutos caminando desde las estaciones de Nikko o Tobu-Nikko, siguiendo la misma ruta que toma la mayoría de la gente hacia los santuarios.
+El parque se encuentra en 8-27 Honcho, a poca distancia a pie del Tosho-gu y del puente Shinkyo, a unos 10 minutos en autobús Tobu desde la estación JR de Nikko o la de Tobu-Nikko, o aproximadamente 45 minutos caminando por la misma ruta que toma la mayoría de la gente hacia los santuarios.
 
 Conviene llevar calcetines sin agujeros, ya que el calzado se deja en la entrada y habrá que caminar en calcetines por decenas de habitaciones. Es recomendable llevar cambio pequeño para la entrada, ya que el precio exacto actual no aparece indicado en todas partes; conviene consultar la señalización oficial o el sitio de turismo de Nikko antes de ir. También vale la pena llevar un paraguas plegable o una chaqueta ligera para el jardín, sea cual sea la estación, ya que la ladera boscosa situada detrás del estanque mantiene el aire unos grados más fresco que en la calle abierta de fuera.

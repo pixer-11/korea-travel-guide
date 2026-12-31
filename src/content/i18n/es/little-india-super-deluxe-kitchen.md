@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: little-india-super-deluxe-kitchen
-srcHash: 'd0ffcbf37b7d'
+srcHash: '27908b89e2f1'
 title: 'Super Deluxe Kitchen: dónde comer en Little India'
 description: Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386) es un restaurante indio muy bien valorado, escondido en las callejuelas de Little India, a poca distancia a pie de las estaciones de MRT Jalan Besar y Farrer Park.
-quickAnswer: 'En las callejuelas de Little India, a poca distancia a pie de las estaciones de MRT Jalan Besar y Farrer Park, se encuentra Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386), un restaurante indio muy bien valorado. Aquí se viene por los clásicos del norte y del sur de la India —biryani, curries y panes recién hechos en el horno tandoor—, así que hay que contar con un comedor realmente concurrido: conviene llegar en horario un poco fuera de pico (almuerzo temprano o después de las 8:30 p.m.) si se quiere mesa sin espera.'
+quickAnswer: 'En las callejuelas de Little India, a poca distancia a pie de las estaciones de MRT Jalan Besar y Farrer Park, se encuentra Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386), un restaurante indio muy bien valorado. Aquí se viene por la cocina de Andhra y de otras partes del sur de la India —biryani, curries y panes recién hechos en el horno tandoor—, así que hay que contar con un comedor realmente concurrido: conviene llegar en horario un poco fuera de pico (almuerzo temprano o después de las 8:30 p.m.) si se quiere mesa sin espera.'
 faq:
   - q: ¿Cómo se llega a Super Deluxe Kitchen en MRT?
-    a: Las estaciones más cercanas son Farrer Park (línea North East) y Jalan Besar (línea Downtown), ambas a unos 5-8 minutos caminando. Si se prefiere primero recorrer el barrio, desde la estación de Little India (líneas North East/Downtown) hay unos 10 minutos a pie.
+    a: La estación más cercana es Jalan Besar (línea Downtown), a solo un par de minutos a pie, mientras que Farrer Park (línea North East) está a unos 10 minutos. Si se prefiere primero recorrer el barrio, desde la estación de Little India (líneas North East/Downtown) hay unos 10 minutos a pie.
   - q: ¿Es Super Deluxe Kitchen una buena opción para vegetarianos?
     a: 'Sí: como la mayoría de los restaurantes indios de Little India, suele ofrecer una amplia variedad de curries y panes vegetarianos junto a sus platos de carne y tandoor, por lo que funciona bien para grupos mixtos.'
   - q: ¿Cuál es el mejor horario para evitar las multitudes?
@@ -20,19 +20,19 @@ faq:
 
 ## Por qué ir
 
-Con una calificación de 4.8 sobre más de 2500 reseñas, Super Deluxe Kitchen se ha ganado una clientela fiel gracias a su cocina del norte y del sur de la India, siempre consistente, en pleno corazón de Little India. No se trata de una institución con décadas de historia detrás, sino de una cocina india de nueva generación que ha conquistado su popularidad a base de comida: curries bien especiados, panes tandoor recién hechos y un biryani que hace que los clientes vuelvan una y otra vez.
+Con una calificación de 4.8 sobre más de 2500 reseñas, Super Deluxe Kitchen se ha ganado una clientela fiel gracias a su cocina de Andhra y del sur de la India, siempre consistente, en pleno corazón de Little India. No se trata de una institución con décadas de historia detrás, sino de una cocina india de nueva generación que ha conquistado su popularidad a base de comida: curries bien especiados, panes tandoor recién hechos y un biryani que hace que los clientes vuelvan una y otra vez.
 
 Al estar en Upper Weld Road, justo al margen de la concurrida Serangoon Road, el restaurante ofrece la energía auténtica del barrio sin necesidad de abrirse paso entre la zona más transitada de las fachadas de Little India.
 
 ## Cómo llegar
 
-El restaurante está en 29 Upper Weld Rd, en las callejuelas más tranquilas detrás de la principal franja comercial de Little India. Las estaciones más cercanas son Farrer Park MRT (línea North East) y Jalan Besar MRT (línea Downtown), ambas a unos 5-8 minutos a pie. Desde la estación de Little India MRT (intercambiador de las líneas North East/Downtown) la caminata es un poco más larga, unos 10 minutos hacia el norte atravesando el barrio; si se dispone de tiempo, es un recorrido agradable que pasa por tiendas de especias, puestos de guirnaldas y comercios de sari.
+El restaurante está en 29 Upper Weld Rd, en las callejuelas más tranquilas detrás de la principal franja comercial de Little India. La estación más cercana es Jalan Besar MRT (línea Downtown), a solo un par de minutos a pie, mientras que Farrer Park MRT (línea North East) está a unos 10 minutos caminando. Desde la estación de Little India MRT (intercambiador de las líneas North East/Downtown) la caminata es un poco más larga, unos 10 minutos hacia el este atravesando el barrio; si se dispone de tiempo, es un recorrido agradable que pasa por tiendas de especias, puestos de guirnaldas y comercios de sari.
 
 Llegar en taxi o con servicios de transporte privado es sencillo, ya que se puede acceder en auto por Upper Weld Road, aunque el estacionamiento es limitado, por lo que el transporte público resulta la opción más práctica.
 
 ## Qué comer
 
-El menú se centra en los clásicos reconfortantes de la cocina india más que en propuestas experimentales: aquí el biryani, el butter chicken y los platos de tandoor son los pilares. También hay opciones del sur de la India, como el dosa y curries especiales, junto con panes tandoor del norte (naan, kulcha) y salsas untuosas. Al igual que ocurre en la mayoría de los menús indios del barrio, las opciones vegetarianas suelen estar bien representadas, y Super Deluxe Kitchen sigue ese mismo patrón, lo que lo hace apto para grupos mixtos de vegetarianos y no vegetarianos.
+El menú se centra en los clásicos reconfortantes de la cocina india más que en propuestas experimentales: aquí el biryani, el butter chicken y los platos de tandoor son los pilares. También hay opciones del sur de la India, como curries especiales y, en la cena, dosas, junto con panes tandoor del norte (naan, kulcha) y salsas untuosas. Al igual que ocurre en la mayoría de los menús indios del barrio, las opciones vegetarianas suelen estar bien representadas, y Super Deluxe Kitchen sigue ese mismo patrón, lo que lo hace apto para grupos mixtos de vegetarianos y no vegetarianos.
 
 Las porciones suelen ser generosas y aptas para compartir, así que para dos o tres personas resulta más razonable pedir un par de curries junto con pan y arroz que un plato por comensal.
 

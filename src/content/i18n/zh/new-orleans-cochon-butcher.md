@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: new-orleans-cochon-butcher
-srcHash: '57268c532f72'
+srcHash: '1c20184a6fb9'
 title: Cochon Butcher：新奥尔良美食指南（4.8星）
 description: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。4.8星（2,878条评价）。看看游客怎么说，以及营业时间和实用建议。
-quickAnswer: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。推荐点一份 muffuletta 或猪五花 cubano，在柜台点餐，午餐高峰期要有排队的心理准备。这里每天营业时间为上午11点到晚上10点，如果想避开排队、顺利拿到座位，最佳时段是下午2点到4点。
+quickAnswer: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。推荐点一份 muffuletta 或 cubano，在柜台点餐，午餐高峰期要有排队的心理准备。这里每天营业时间为上午11点到晚上10点，如果想避开排队、顺利拿到座位，最佳时段是下午2点到4点。
 faq:
   - q: 怎么去 Cochon Butcher？
     a: 地址是 930 Tchoupitoulas St, Ste B，位于仓库区（Warehouse District）——要找的是巷子里的入口，而不是临街的门面。从会议中心（Convention Center）步行即可到达，从法国区（French Quarter）过来大约需要步行20分钟。
@@ -13,7 +13,7 @@ faq:
   - q: 需要预订吗？
     a: 不需要，这里是柜台点餐制。在收银台点餐、领号，然后自己找共享长桌或吧台的座位坐下即可。
   - q: 应该点什么？
-    a: 最出彩的是 muffuletta 和猪五花 cubano，另外 boudin 炸肉丸，以及当天供应的柴火烤生蚝 po'boy 也都值得一试。
+    a: 最出彩的是 muffuletta 和 cubano，另外 boudin 炸肉丸，以及当天供应的柴火烤生蚝 po'boy 也都值得一试。
   - q: 适合快速解决一餐，还是适合坐下来慢慢吃？
     a: 两种方式都合适。三明治打包外带很方便，适合快速解决午餐；不过共享长桌和吧台的氛围也很适合坐下来，配一份餐点、一杯啤酒，慢慢享用。
 ---
@@ -37,7 +37,7 @@ faq:
 菜单上的选择大多以猪肉为主，但也不止于此。柜台菜单会随时间略有调整，以下这些可以放心作为稳妥之选，但不必视为一成不变的清单：
 
 - **Muffuletta**：新奥尔良经典款，橄榄沙拉配腌肉，夹在自制面包里
-- **猪五花 cubano**：经过压制，咸香中带点腌菜带来的微甜
+- **Cubano**：烟熏猪肉和火腿，配融化的瑞士奶酪
 - **柴火烤生蚝 po'boy**（供应时才有）：烟熏味与咸鲜海味恰好各占一半
 - **Boudin 炸肉丸**：外皮酥脆，内里是软糯的米饭与猪肉馅
 - **Cochon Butcher 拼盘**：如果不想只吃一款三明治，这份自制熟食拼盘可以让你多样尝鲜

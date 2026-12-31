@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: waitomo-otorohanga-kiwi-house
-srcHash: '5e423d19a11d'
+srcHash: 'ed17f52d4d31'
 title: 'Otorohanga Kiwi House: guía de viaje de Waitomo (4.3★)'
 description: El Otorohanga Kiwi House se encuentra en 20 Alex Telfer Drive, en Ōtorohanga, una localidad de la State Highway 3 situada a unos 15 minutos en coche al norte de las cuevas de Waitomo. Con 4.3★ (2,293 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Otorohanga Kiwi House se encuentra en 20 Alex Telfer Drive, en Ōtorohanga, una localidad de la State Highway 3 situada a unos 15 minutos en coche al norte de las cuevas de Waitomo. Cuenta con casas nocturnas de kiwis y un gran aviario que se recorre a pie entre senderos y estanques, y a lo largo del día se ofrecen charlas y sesiones de alimentación. Conviene reservar entre una y dos horas para la visita. El horario es de 9am–5pm, pero le recomendamos consultar la web oficial antes de ir.
+quickAnswer: El Otorohanga Kiwi House se encuentra en 20 Alex Telfer Drive, en Ōtorohanga, una localidad de la State Highway 3 situada a unos 15 minutos en coche al norte de las cuevas de Waitomo. Cuenta con casas nocturnas de kiwis y un gran aviario que se recorre a pie entre senderos y estanques, y a lo largo del día se ofrecen charlas y sesiones de alimentación. Conviene reservar entre una y dos horas para la visita. Abre de 9am–5pm todos los días excepto el 25 de diciembre, con última entrada a las 4:15pm.
 faq:
   - q: ¿A qué distancia está el Otorohanga Kiwi House de las cuevas de Waitomo?
     a: Se encuentra en Ōtorohanga, a unos 16km al norte del pueblo de Waitomo Caves. Son unos 15 minutos en coche por la State Highway 3, por lo que es fácil visitar ambos lugares el mismo día.
@@ -13,7 +13,7 @@ faq:
   - q: ¿De verdad podré ver un kiwi?
     a: Tiene bastantes posibilidades. Las casas nocturnas invierten el día y la noche, de modo que los kiwis están activos durante el horario de visita. Deje que sus ojos se acostumbren a la oscuridad y espere en silencio unos minutos frente a cada ventana.
   - q: ¿Cuál es el horario de apertura?
-    a: Figura de 9am–5pm. El horario puede variar según la temporada y en los días festivos, así que compruébelo en la web oficial antes de desplazarse.
+    a: Abre de 9am–5pm todos los días excepto el 25 de diciembre, y la última entrada es a las 4:15pm.
   - q: ¿Se pueden hacer fotos en la casa de kiwis?
     a: No se permiten el flash, las linternas ni las pantallas brillantes, ya que molestan a las aves. En los senderos exteriores y en el aviario puede hacer fotos con total libertad.
 ---
@@ -39,9 +39,9 @@ Entre una y dos horas bastan para verlo todo sin prisas. Si desea asistir a más
 
 El Kiwi House está en Alex Telfer Drive, en Ōtorohanga. La localidad se encuentra a unos 16km al norte del pueblo de Waitomo Caves, por lo que resulta natural combinar ambas visitas en un mismo día. La mayoría de los visitantes llega en coche por la State Highway 3, en un trayecto de unos 15 minutos desde las cuevas. Hamilton queda aproximadamente a una hora hacia el norte.
 
-Si no dispone de coche, el tren Northern Explorer, que une Auckland y Wellington, tiene parada en Ōtorohanga. El centro de la localidad es pequeño y el resto del camino se hace fácilmente a pie. Por el camino, fíjese en las muestras de Kiwiana que adornan la calle principal.
+Si no dispone de coche, el tren Northern Explorer, que une Auckland y Wellington, para en Ōtorohanga tres días por semana en cada sentido. Reserve con antelación para que se detenga allí y tenga en cuenta que hace un parón por las vacaciones de verano (del 25 de diciembre de 2026 al 11 de enero de 2027). El centro de la localidad es pequeño y el resto del camino se hace fácilmente a pie. Por el camino, fíjese en las muestras de Kiwiana que adornan la calle principal.
 
-Las puertas abren de 9am–5pm. No obstante, los parques de fauna modifican sus horarios según la temporada y en los días festivos, así que consulte en la web oficial los horarios del mes. Si llega poco después de la apertura, le quedará la tarde libre para las visitas a las cuevas.
+Las puertas abren todos los días, salvo el 25 de diciembre, de 9:00 a 17:00, con última entrada a las 16:15. Si llega poco después de la apertura, le quedará la tarde libre para las visitas a las cuevas.
 
 ## Silencio en las casas de kiwis
 

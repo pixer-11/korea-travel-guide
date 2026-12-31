@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sydney-yiu-ming-temple
-srcHash: 'e11b8e993962'
+srcHash: 'cf4ae8472ee9'
 title: 悉尼要明庙旅行指南
 description: 要明庙位于悉尼亚历山德里亚区（Alexandria）22 Retreat St，是一座建于20世纪初的小型华人庙宇，每天上午9:30至下午4:00开放。
 quickAnswer: 要明庙（Yiu Ming Temple）是一座建于20世纪初的小型华人庙宇，坐落在悉尼亚历山德里亚区的22 Retreat St，每天上午9:30至下午4:00开放。参观大约需要30到45分钟，可以从雷德芬（Redfern）一带步行或乘公交前往。这里至今仍是供人礼拜的场所，请不要把它当成博物馆。
@@ -9,7 +9,7 @@ faq:
   - q: 要明庙的开放时间是什么？
     a: 每天开放，周一至周日均为上午9:30至下午4:00。没有夜间开放，请安排白天前往，最好在下午3:30前到达，以免看得匆忙。
   - q: 乘公共交通怎么去要明庙？
-    a: 最近的大型火车枢纽是雷德芬站（Redfern Station），往南步行约15到20分钟即可到达亚历山德里亚的22 Retreat St。附近Botany Road上的公交可以缩短步行距离，当天具体在哪站下车，可用地图软件查询。
+    a: 最近的车站是T8机场及南线（T8 Airport & South Line）的格林广场站（Green Square Station），步行不到10分钟；从滑铁卢（Waterloo）地铁站步行约10分钟。从雷德芬站（Redfern Station）往南步行约15到20分钟，可到亚历山德里亚的22 Retreat St。附近的Botany Road上也有公交。
   - q: 参观要明庙需要多长时间？
     a: 多数游客停留30到45分钟。庙宇不大，时间主要花在细看神坛和各处细节上，而不是四处走动。
   - q: 庙内可以拍照吗？
@@ -42,7 +42,7 @@ faq:
 
 ## 怎样去Retreat Street
 
-庙门口没有火车站。最近的大型铁路枢纽是雷德芬站（Redfern Station），从那里往南穿过雷德芬和滑铁卢区（Waterloo），步行约15到20分钟就到亚历山德里亚。附近的Botany Road上有好几路公交，乘车能省掉不少脚程。
+庙门口没有火车站。最近的车站是T8机场及南线（T8 Airport & South Line）的格林广场站（Green Square Station），步行不到10分钟；从滑铁卢（Waterloo）地铁站步行约10分钟。从更大的雷德芬站（Redfern Station）往南穿过雷德芬和滑铁卢区，步行约15到20分钟就到亚历山德里亚。附近的Botany Road上有好几路公交。
 
 这一带的小街弯弯绕绕，Retreat Street又很短，出发前最好先用地图软件查好路线。亚历山德里亚的路边车位大多属于居民停车区，而且常有限时，停车前务必看清标牌。相比之下，乘公共交通更省心。
 

@@ -1,10 +1,6 @@
 ---
 title: 'Kampong Glam Cafe: Travel Guide'
-description: >-
-  Kampong Glam Cafe sits on pedestrianized Bussorah Street, a two-minute walk
-  from Sultan Mosque, and is best for a budget-friendly plate of fried chicken,
-  noodles, or rice while people-watching along one of Singapore's prettiest
-  heritage streets.
+description: Kampong Glam Cafe sits on pedestrianized Bussorah Street, a two-minute walk from Sultan Mosque, and is best for a budget-friendly plate of home-cooked Malay food while people-watching along one of Singapore's prettiest heritage streets.
 country: Singapore
 region: Kampong Glam
 category: trendy
@@ -57,12 +53,12 @@ place:
 tags:
   - kampong glam
   - trendy cafe
-quickAnswer: Kampong Glam Cafe sits on pedestrianized Bussorah Street, a two-minute walk from Sultan Mosque, and is best for a budget-friendly plate of fried chicken, noodles, or rice while people-watching along one of Singapore's prettiest heritage streets. Go on a weekday around 4-6pm to snag outdoor seating before the dinner rush; it's cash- and card-friendly, no reservations needed, and a meal here runs quick. 45 minutes to an hour is plenty.
+quickAnswer: Kampong Glam Cafe sits on pedestrianized Bussorah Street, a two-minute walk from Sultan Mosque, and is best for a budget-friendly plate of home-cooked Malay food while people-watching along one of Singapore's prettiest heritage streets. Go on a weekday around 4-6pm to snag outdoor seating before the dinner rush; it's cash- and card-friendly, no reservations needed, and a meal here runs quick. 45 minutes to an hour is plenty.
 faq:
   - q: How do I get to Kampong Glam Cafe by public transport?
     a: Take the MRT to Bugis Station (East-West or Downtown Line), exit C, and walk about 8-10 minutes north to Bussorah Street. Nicoll Highway on the Circle Line is a similar walking distance from the east side.
   - q: How much does a meal cost?
-    a: It's a budget-friendly, low price-level cafe serving fried chicken, noodles, and rice dishes. Expect casual hawker-to-cafe pricing rather than fine-dining rates, though exact menu prices should be confirmed on-site.
+    a: It's a budget-friendly, family-run cafe serving Malay dishes such as mee siam, mee rebus and nasi lemak. Expect casual hawker-to-cafe pricing rather than fine-dining rates, though exact menu prices should be confirmed on-site.
   - q: What's the best time to visit to avoid crowds?
     a: Weekday afternoons, roughly 4-6pm, are quieter than weekend lunch and dinner rushes, and the light on Bussorah Street's shophouses is best for photos then too.
   - q: How long should I plan to spend here?
@@ -70,12 +66,12 @@ faq:
   - q: What's nearby worth visiting?
     a: Sultan Mosque is a two-minute walk, the Malay Heritage Centre sits just behind it, and Haji Lane and Arab Street's boutiques and murals are a short stroll further.
 aiGenerated: true
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Kampong Glam Cafe isn't chasing culinary fame. It's a lively, no-frills spot serving regional and international staples like fried chicken, noodles, and rice dishes, and its real draw is the address. It sits at 17 Bussorah Street, one of the most photogenic stretches in Kampong Glam, with shophouse facades painted in pastel greens, blues, and yellows leading straight up to the golden dome of Sultan Mosque.
+Kampong Glam Cafe isn't chasing culinary fame. It's a lively, no-frills, family-run spot serving home-cooked Malay dishes, and its real draw is the address. It sits at 17 Bussorah Street, one of the most photogenic stretches in Kampong Glam, with shophouse facades painted in pastel greens, blues, and yellows leading straight up to the golden dome of Sultan Mosque.
 
 With a 4.2 rating across more than 3,100 reviews and a wallet-friendly price level, it functions less as a destination restaurant and more as a reliable, well-located pit stop for anyone exploring the district on foot.
 
@@ -87,7 +83,7 @@ If you're coming from Little India or the Arab Street shopping stretch, it's a f
 
 ## What to see and eat
 
-Order-wise, expect a casual, crowd-pleasing menu: fried chicken, fried noodles, and rice-based dishes are the mainstays, alongside other regional and international options, think comfort food rather than fine dining. Portions are generally sized for a solo lunch or a light dinner, and the price level is on the lower end, so it works well for a quick refuel between sightseeing stops.
+Order-wise, expect comfort food rather than fine dining: the nasi padang counter has dishes such as sayur lodeh, beef rendang and soto ayam. Portions are generally sized for a solo lunch or a light dinner, and the price level is on the lower end, so it works well for a quick refuel between sightseeing stops.
 
 The real value of the location is what's around it. Sultan Mosque (Masjid Sultan), with its distinctive golden dome, is a two-minute walk and free to view from the courtyard (modest dress required to enter). The Malay Heritage Centre, housed in the former Istana Kampong Glam, sits just behind it. Bussorah Street itself is worth ten minutes of unhurried wandering for its restored shophouses, and Haji Lane and Arab Street (known for indie boutiques, murals, and textile shops) are both a short stroll away.
 
@@ -103,5 +99,5 @@ This is a well-known, well-trafficked spot rather than an undiscovered find, so 
 
 There's typically no reservation system for casual cafes like this. It's walk-in, and if seating's full, a short wait outside is normal.
 
-The etiquette mistake visitors most often make is treating Bussorah Street purely as a food strip and rushing through. Slow down and look up at the shophouse detailing, and remember Sultan Mosque is an active place of worship, so keep voices down and dress modestly if you plan to step inside, especially outside of prayer times. Ordering is simple and English-friendly, so there's no language barrier to navigate. Just point at the menu board or counter display, which is standard practice at casual eateries throughout the district.
+The etiquette mistake visitors most often make is treating Bussorah Street purely as a food strip and rushing through. Slow down and look up at the shophouse detailing, and remember Sultan Mosque is an active place of worship, so keep voices down and dress modestly if you plan to step inside during visiting hours (Saturday to Thursday, 10am–12pm and 2pm–4pm). Ordering is simple and English-friendly, so there's no language barrier to navigate. Just point at the menu board or counter display, which is standard practice at casual eateries throughout the district.
 

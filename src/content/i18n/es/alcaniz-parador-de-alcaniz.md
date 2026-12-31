@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: alcaniz-parador-de-alcaniz
-srcHash: '5c3db63987c0'
+srcHash: '6e8d119422d2'
 title: 'Parador de Alcañiz: Guía de viaje'
-description: El Parador de Alcañiz es un castillo-monasterio calatravo del siglo XII convertido en hotel, encaramado en el cerro de La Almunia justo encima de la localidad de Alcañiz, en la provincia de Teruel, a unos 90 minutos en coche desde Zaragoza.
-quickAnswer: El Parador de Alcañiz es un castillo-monasterio calatravo del siglo XII convertido en hotel, encaramado en el cerro de La Almunia justo encima de la localidad de Alcañiz, en la provincia de Teruel, a unos 90 minutos en coche desde Zaragoza. Es un lugar bien conocido más que un hallazgo secreto, así que conviene reservar habitación y mesa para cenar con antelación, y procurar llegar a última hora de la tarde para ver la piedra dorarse antes de que se junte la gente al atardecer en la terraza mirador. Las habitaciones tienen precios medios o algo más elevados para lo que es la región, y la ubicación en lo alto de la colina hace conveniente contar con coche.
+description: El Parador de Alcañiz es un castillo-monasterio calatravo del siglo XII convertido en hotel, encaramado en el cerro de Pui Pinos justo encima de la localidad de Alcañiz, en la provincia de Teruel, a unos 90 minutos en coche desde Zaragoza.
+quickAnswer: El Parador de Alcañiz es un castillo-monasterio calatravo del siglo XII convertido en hotel, encaramado en el cerro de Pui Pinos justo encima de la localidad de Alcañiz, en la provincia de Teruel, a unos 90 minutos en coche desde Zaragoza. Es un lugar bien conocido más que un hallazgo secreto, así que conviene reservar habitación y mesa para cenar con antelación, y procurar llegar a última hora de la tarde para ver la piedra dorarse antes de que se junte la gente al atardecer en la terraza mirador. Las habitaciones tienen precios medios o algo más elevados para lo que es la región, y la ubicación en lo alto de la colina hace conveniente contar con coche.
 faq:
   - q: ¿Cómo se llega al Parador de Alcañiz sin coche?
     a: 'Es complicado: el hotel se encuentra en un cerro a las afueras del pueblo, así que si llegas en autobús al centro de Alcañiz, lo mejor es tomar un breve trayecto en taxi para subir en lugar de caminar con el equipaje.'
@@ -26,13 +26,13 @@ No hace falta alojarse para sentir el encanto del lugar: se puede simplemente pa
 
 ## Cómo llegar
 
-Alcañiz se encuentra en la provincia de Teruel, a unos 90 minutos en coche de Zaragoza y a una distancia similar de Tarragona, en la costa, a través de las carreteras A-222 y N-232. La localidad no cuenta con estación de tren con servicio de alta velocidad directo, así que casi todo el mundo llega en coche; alquilar uno es, de hecho, la opción más práctica, ya que el Parador se sitúa en el cerro de La Almunia, en las afueras del pueblo, tras una subida empinada y señalizada desde el casco antiguo que no resulta realista hacer a pie con equipaje.
+Alcañiz se encuentra en la provincia de Teruel, a unos 90 minutos en coche de Zaragoza y a una distancia similar de Tarragona, en la costa, a través de las carreteras A-222 y N-232. La localidad no cuenta con estación de tren con servicio de alta velocidad directo, así que casi todo el mundo llega en coche; alquilar uno es, de hecho, la opción más práctica, ya que el Parador se sitúa en el cerro de Pui Pinos, en las afueras del pueblo, tras una subida empinada y señalizada desde el casco antiguo que no resulta realista hacer a pie con equipaje.
 
 Si viajas en autobús interurbano desde Zaragoza o la ciudad de Teruel, llegarás al centro del pueblo y necesitarás un breve trayecto en taxi para subir hasta el castillo. Una vez arriba, el panorama lo justifica todo: tejados de teja roja, la iglesia colegiata barroca de Santa María la Mayor y las colinas secas y ocres del Bajo Aragón extendiéndose abajo.
 
 ## Qué ver y hacer
 
-El propio edificio es la gran atracción. Pasea por el patio donde todavía se conservan los arcos del antiguo claustro y levanta la vista hacia la Torre del Homenaje, de planta octogonal, que domina el horizonte a kilómetros de distancia. En el interior, el hotel ha conservado techos artesonados, gruesas vigas de madera y arcadas de piedra maciza en lugar de suavizarlas hasta convertirlas en un lujo anónimo: el vestíbulo y las salas comunes parecen más bien un pequeño museo en el que te dejan sentarte.
+El propio edificio es la gran atracción. Pasea por el patio donde todavía se conservan los arcos del antiguo claustro y levanta la vista hacia la Torre del Homenaje, de planta cuadrada, que domina el horizonte a kilómetros de distancia. En el interior, el hotel ha conservado techos artesonados, gruesas vigas de madera y arcadas de piedra maciza en lugar de suavizarlas hasta convertirlas en un lujo anónimo: el vestíbulo y las salas comunes parecen más bien un pequeño museo en el que te dejan sentarte.
 
 El restaurante sirve cocina regional aragonesa en un comedor con esos mismos techos abovedados. Hay una terraza-jardín para tomar con calma un café o una copa, con vistas al valle que merece la pena aprovechar en la última hora de luz del día. En el propio Alcañiz, a 15-20 minutos a pie o un corto trayecto en coche, la Plaza de España está presidida por la Lonja (antigua lonja de intercambio) y el Ayuntamiento, ambos merecedores de una hora de paseo antes o después de la estancia.
 

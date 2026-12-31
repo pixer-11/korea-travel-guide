@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: taiping-perak-museum
-srcHash: 'c068399aa7ad'
+srcHash: '78299a0dc92e'
 title: 'Museo de Perak: guía de viaje de Taiping (4.4★)'
-description: 'El Museo de Perak, en Taiping, es el más antiguo de Malasia: un edificio colonial de estilo 1833 repleto de especímenes de historia natural, objetos tribales y testimonios del pasado minero del estaño en Perak. 4.4★ (3,393 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Instalado en un edificio colonial de estilo 1833, el Museo de Perak de Taiping es el más antiguo de Malasia y reúne especímenes de historia natural, objetos tribales y la historia de la minería del estaño en Perak. Abre a diario de 9am–5pm. Lo ideal es acudir temprano un fin de semana: entre las 9am–10am reina la calma y la afluencia solo aumenta de 12pm–2pm. Calcule entre 45–60 minutos, o algo más si piensa detenerse en la sala de taxidermia.'
+description: 'El Museo de Perak, en Taiping, es el más antiguo de Malasia: un edificio colonial de la década de 1880 repleto de especímenes de historia natural, objetos tribales y testimonios del pasado minero del estaño en Perak. 4.4★ (3,393 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'Instalado en un edificio colonial de la década de 1880, el Museo de Perak de Taiping es el más antiguo de Malasia y reúne especímenes de historia natural, objetos tribales y la historia de la minería del estaño en Perak. Abre a diario de 9am–5pm, excepto los dos primeros días de Hari Raya Aidilfitri y Hari Raya Aidiladha. Lo ideal es acudir temprano un fin de semana: entre las 9am–10am reina la calma y la afluencia solo aumenta de 12pm–2pm. Calcule entre 45–60 minutos, o algo más si piensa detenerse en la sala de taxidermia.'
 faq:
   - q: ¿Cuál es el horario del Museo de Perak?
-    a: Abre todos los días de la semana, fines de semana incluidos, de 9:00 AM a 5:00 PM.
+    a: Abre todos los días de la semana, fines de semana incluidos, de 9:00 AM a 5:00 PM, pero cierra los dos primeros días de Hari Raya Aidilfitri y Hari Raya Aidiladha.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Cuente con entre 45 minutos y una hora, o con más tiempo si desea leer con detalle las exposiciones de historia natural y de minería del estaño.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, la franja de 4pm a 5pm es la que menos visitantes registra. Los fines de semana la afluencia se mantiene baja durante todo el día, con un ligero aumento entre las 12pm y las 2pm.
   - q: ¿Cómo se llega al Museo de Perak desde el centro de Taiping?
-    a: Se encuentra en Jalan Taming Sari y se puede ir a pie desde el centro y desde los Jardines del Lago (Lake Gardens). Si viene de más lejos, basta con un breve trayecto en taxi o Grab. Taiping no tiene red ferroviaria, por lo que lo habitual es moverse en coche o en taxi.
+    a: Se encuentra en Jalan Taming Sari y se puede ir a pie desde el centro y desde los Jardines del Lago (Lake Gardens). Si viene de más lejos, basta con un breve trayecto en taxi o Grab. Taiping tiene una estación de tren de línea principal, pero no metro, por lo que lo habitual es moverse por la ciudad en coche o en taxi.
   - q: ¿Merece la pena visitar el Museo de Perak?
     a: Sí. Es el museo más antiguo de Malasia, ocupa un llamativo edificio colonial de la década de 1880 y ofrece una visión realmente profunda de la historia natural, la cultura tribal y el pasado minero del estaño de Perak.
 ---
@@ -37,11 +37,11 @@ La sala de taxidermia es la que más miradas atrapa. Algunos ejemplares aparenta
 
 ## Cómo llegar
 
-El museo se encuentra en Jalan Taming Sari, a un agradable paseo del centro de Taiping, sobre todo si ya está recorriendo los Jardines del Lago (Lake Gardens) o las calles de antiguas casas-tienda de los alrededores. La mayoría de los visitantes llega a pie o en un breve trayecto en taxi o Grab desde su hotel. Como Taiping carece de tren y de metro, lo más práctico para desplazarse entre los distintos puntos de interés es el coche, el taxi o una bicicleta de alquiler. Quienes vengan en su propio vehículo desde Ipoh o Kuala Lumpur encontrarán aparcamiento justo enfrente.
+El museo se encuentra en Jalan Taming Sari, a un agradable paseo del centro de Taiping, sobre todo si ya está recorriendo los Jardines del Lago (Lake Gardens) o las calles de antiguas casas-tienda de los alrededores. La mayoría de los visitantes llega a pie o en un breve trayecto en taxi o Grab desde su hotel. Como Taiping tiene una estación de tren de línea principal pero no metro, lo más práctico para desplazarse entre los distintos puntos de interés es el coche, el taxi o una bicicleta de alquiler. Quienes vengan en su propio vehículo desde Ipoh o Kuala Lumpur encontrarán aparcamiento justo enfrente.
 
 ## Cuándo ir
 
-El horario es el mismo todos los días: de 9am a 5pm, los siete días de la semana. Gracias a esa regularidad, planificar la visita resulta sencillo, sin cierres inesperados los lunes que obliguen a reorganizar el itinerario.
+El horario es el mismo todos los días de la semana, de 9am a 5pm, pero el museo cierra los dos primeros días de Hari Raya Aidilfitri y Hari Raya Aidiladha.
 
 La afluencia de público es aquí especialmente benévola. Entre semana, la franja más tranquila va de las 4pm a las 5pm, justo antes del cierre. Los fines de semana resultan aún más cómodos, pues la afluencia se mantiene baja prácticamente toda la jornada y solo repunta de verdad entre las 12pm y las 2pm.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kuching-kuching-waterfront
-srcHash: '2e956453c6e1'
+srcHash: '305a6f01a52a'
 title: 'Kuching Waterfront: Guía de Viaje (4,7★)'
-description: 'El Kuching Waterfront es el paseo de casi dos kilómetros que bordea el río Sarawak en pleno centro de la ciudad; lo mejor es recorrerlo a última hora de la tarde, cuando la luz se vuelve dorada y el astana y el fuerte brillan al otro lado del agua. 4,7★ (2.784 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Kuching Waterfront es el paseo de casi dos kilómetros que bordea el río Sarawak en pleno centro de la ciudad; lo mejor es recorrerlo a última hora de la tarde, cuando la luz se vuelve dorada y el astana y el fuerte brillan al otro lado del agua. Está abierto las 24 horas y pasear por él es gratis; cuenta con puestos de comida, paseos en barca por el río y vistas del edificio de la asamblea legislativa estatal, que se ilumina al caer la noche. Como es un lugar muy conocido y concurrido, conviene ir a primera hora de la mañana o después de las 21:00 si se quiere tener el paseo para uno mismo.
+description: 'El Kuching Waterfront es el paseo de un kilómetro que bordea el río Sarawak en pleno centro de la ciudad; lo mejor es recorrerlo a última hora de la tarde, cuando la luz se vuelve dorada y el astana y el fuerte brillan al otro lado del agua. 4,7★ (2.784 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Kuching Waterfront es el paseo de un kilómetro que bordea el río Sarawak en pleno centro de la ciudad; lo mejor es recorrerlo a última hora de la tarde, cuando la luz se vuelve dorada y el astana y el fuerte brillan al otro lado del agua. Está abierto las 24 horas y pasear por él es gratis; cuenta con puestos de comida, paseos en barca por el río y vistas del edificio de la asamblea legislativa estatal, que se ilumina al caer la noche. Como es un lugar muy conocido y concurrido, conviene ir a primera hora de la mañana o después de las 21:00 si se quiere tener el paseo para uno mismo.
 faq:
   - q: ¿Cómo se llega al Kuching Waterfront?
     a: Se encuentra en el casco antiguo, en Jalan Tunku Abdul Rahman, a poca distancia a pie de la mayoría de los hoteles del centro. Desde el Aeropuerto Internacional de Kuching, el trayecto en taxi o en aplicaciones de transporte dura unos 20-25 minutos.
@@ -29,7 +29,7 @@ El paseo fluvial no es una sola atracción, sino una sucesión de pequeños hito
 Si se mira hacia la otra orilla, se distinguen:
 
 - **El Astana**: la residencia del gobernador de Sarawak, un edificio de la época colonial
-- **El Fuerte Margherita**: una antigua fortaleza colonial encalada, hoy convertida en museo, que en algunas temporadas permanece cerrado por obras de renovación, así que conviene comprobarlo antes de ir
+- **El Fuerte Margherita**: una fortaleza colonial encalada que alberga la Brooke Gallery, abierta todos los días de 9:00 a 16:45
 - **La Asamblea Legislativa del Estado de Sarawak**: el edificio dorado de tejado en forma de sombrilla que, tras la puesta de sol, se ilumina de forma espectacular
 
 Pequeñas barcas de madera llamadas *tambang* siguen cruzando pasajeros de una orilla a otra por una tarifa simbólica: una manera barata y sencilla de contemplar el perfil de la ciudad desde el agua.

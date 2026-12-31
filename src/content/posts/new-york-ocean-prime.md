@@ -50,14 +50,14 @@ faq:
   - q: What's the quietest time to visit?
     a: Weekdays between 11:30am and noon, right after the 11:30am opening, is the calmest window. On weekends, going right at the 4pm opening beats the 5–9pm rush.
   - q: How do I get there by subway?
-    a: Take the 1 train to 50th Street. It's about a two-minute walk. The B/D/E at 7th Ave–53rd St and N/Q/R/W at 49th Street are also close, roughly five to six minutes on foot.
+    a: Take the B, D or E train to Seventh Avenue at 53rd Street. The 1 train at 50th Street and the N/Q/R/W at 49th Street are also close, roughly five to six minutes on foot.
   - q: Is it expensive?
     a: Yes, it's an upscale steak-and-seafood restaurant with prices to match (think premium cuts, raw bar towers, and a deep wine list), so budget for a special-occasion price point rather than a casual meal.
   - q: What are the hours?
     a: Monday–Friday it's open 11:30am–10pm for lunch and dinner. Saturday it's dinner-only, 4pm–10pm, and Sunday 4pm–9pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-24'
+updatedDate: '2027-01-01'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/6107770_vRoi8vSKY3ltKTvoUmtbpm0dF-V5op9AyjtTwlOSp2o.jpg
   credit: 'Photo: Foursquare user content (Ocean Prime)'
@@ -75,7 +75,7 @@ The volume climbs fast once the tables fill (clinking ice buckets, a low hum of 
 
 ## Where it sits
 
-Ocean Prime is at 123 W 52nd St, tucked between Sixth and Seventh Avenues in the heart of Midtown Manhattan, walking distance from Radio City Music Hall, the Museum of Modern Art, and the Rockefeller Center skating rink in winter. The nearest subway is 50th Street on the 1 train, about a two-minute walk, with the B/D/E at 7th Ave–53rd St and the N/Q/R/W at 49th Street also within five or six minutes on foot.
+Ocean Prime is at 123 W 52nd St, tucked between Sixth and Seventh Avenues in the heart of Midtown Manhattan, walking distance from Radio City Music Hall, the Museum of Modern Art, and the Rockefeller Center skating rink in winter. By subway, take the B, D or E to Seventh Avenue at 53rd Street; the 1 train at 50th Street and the N/Q/R/W at 49th Street are also within five or six minutes on foot.
 
 If you're coming from a Broadway matinee or an office tower nearby, this is an easy walk-in destination rather than a cab ride.
 

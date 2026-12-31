@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bunol-posada-venta-pilar
-srcHash: '46a84790739d'
+srcHash: '0f9049cea14c'
 title: 'Posada Venta Pilar: dónde comer en Buñol'
 description: En la Av. Pérez Galdós, a poca distancia del casco antiguo de Buñol y de la ruta de la famosa Tomatina, la Posada Venta Pilar es una venta de carretera del siglo XVII donde se sirve una contundente cocina casera valenciana en torno a un patio de piedra.
 quickAnswer: En la Av. Pérez Galdós, a poca distancia del casco antiguo de Buñol y de la ruta de la famosa Tomatina, la Posada Venta Pilar es una venta de carretera del siglo XVII donde se sirve una contundente cocina casera valenciana en torno a un patio de piedra. No es ningún secreto, sino un lugar muy conocido, así que conviene reservar los fines de semana y en las fechas cercanas a finales de agosto, cuando la Tomatina llena el pueblo de visitantes. Lo mejor es pedir el arroz al horno o alargar la comida con el menú del día, y después acercarse al barrio del castillo de Buñol.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Hace falta reservar en la Posada Venta Pilar?
     a: Entre semana, cuando el ambiente es tranquilo, no es imprescindible, pero se recomienda encarecidamente reservar para las comidas de fin de semana y, sobre todo, en las fechas de la Tomatina a finales de agosto, cuando el restaurante se llena enseguida.
   - q: ¿Cómo se llega a Buñol sin coche?
-    a: 'Basta con tomar el tren de Cercanías C-3 desde la estación de Valencia Nord: el trayecto dura menos de una hora, y desde la estación de Buñol el restaurante queda a 10-15 minutos a pie.'
+    a: 'Basta con tomar el tren de Cercanías C-3 desde la estación de València Font de Sant Lluís, enlazada con València Nord por un tren C-6: el trayecto dura menos de una hora, y desde la estación de Buñol el restaurante queda a unos 5 minutos a pie.'
   - q: ¿Qué conviene pedir?
     a: El plato estrella es el arroz al horno, y como entrantes suelen pedirse embutidos y quesos de la zona; conviene preguntar si ese día hay menú del día, que suele ser la opción más económica.
   - q: ¿Es un sitio para turistas o un lugar frecuentado por los vecinos?
     a: 'Se trata de una dirección muy conocida y concurrida, no de un hallazgo escondido: es habitual encontrar tanto a viajeros como a vecinos del lugar, y el ajetreo se dispara especialmente durante la Tomatina.'
   - q: ¿Qué más hay cerca para combinar con la comida?
-    a: A poca distancia a pie quedan el castillo de Buñol y el puente del casco antiguo, y si se visita la zona en temporada de fiestas, merece la pena acercarse también al Museo del Tomate.
+    a: A poca distancia a pie quedan el castillo de Buñol y el puente del casco antiguo, y si se visita la zona en temporada de fiestas, merece la pena acercarse también al Museo de la Tomatina.
 ---
 
 Antes de distinguir bien el cartel, ya se percibe el olor: humo de leña, un sofrito a fuego lento, algo con conejo o pato que se cuece despacio. La Posada Venta Pilar está en la Av. Pérez Galdós, una de las vías que llevan al centro de Buñol desde la dirección de Valencia, y el propio edificio anuncia lo que es antes de que nadie te entregue una carta: gruesos muros de piedra, un techo de vigas oscurecido por los años y, en el interior, un patio donde la luz cae en un único rectángulo brillante sobre el pavimento desgastado.
@@ -36,7 +36,7 @@ Si ese día hay menú del día, suele ser la mejor opción para probar varios pl
 
 ## Cómo llegar
 
-Buñol se encuentra unos 40 km al oeste de la ciudad de Valencia, y la forma más sencilla de llegar sin coche es el tren de Cercanías C-3 desde la estación de Valencia Nord, que deja en la propia estación de Buñol en menos de una hora. Desde allí, siguiendo las indicaciones hacia el centro histórico y la Av. Pérez Galdós, se llega andando en unos 10-15 minutos.
+Buñol se encuentra unos 40 km al oeste de la ciudad de Valencia, y la forma más sencilla de llegar sin coche es el tren de Cercanías C-3 desde la estación de València Font de Sant Lluís (a la que se llega desde València Nord en un tren C-6), que deja en la propia estación de Buñol en menos de una hora. Desde allí, siguiendo las indicaciones hacia el centro histórico y la Av. Pérez Galdós, se llega andando en unos 5 minutos.
 
 Para quienes viajan en coche, suele haber aparcamiento en la calle cerca del restaurante, aunque escasea bastante los fines de semana de fiestas.
 
@@ -54,4 +54,4 @@ Si se puede, conviene pedir en español sencillo —"la ración de jamón" o "el
 
 ## Qué ver cerca para combinar con la comida
 
-El castillo de Buñol, la fortaleza de origen musulmán y cristiano que domina el pueblo, queda lo bastante cerca como para incluirlo en la misma visita, igual que el pequeño pero interesante Museo del Tomate, ideal para quienes están en la zona durante la temporada de la Tomatina y quieren conocer la historia de la fiesta antes o después de comer.
+El castillo de Buñol, la fortaleza de origen musulmán y cristiano que domina el pueblo, queda lo bastante cerca como para incluirlo en la misma visita, igual que el pequeño pero interesante Museo de la Tomatina, ideal para quienes están en la zona durante la temporada de la Tomatina y quieren conocer la historia de la fiesta antes o después de comer.

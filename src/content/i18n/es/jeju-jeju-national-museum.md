@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: jeju-jeju-national-museum
-srcHash: 'ee58b02fb77f'
+srcHash: 'b389094d8301'
 title: 'Museo Nacional de Jeju: Guía de Viaje (4,4★)'
-description: 'Situado cerca de la zona costera de Sammu-ro/Iljudong-ro, en la ciudad de Jeju, el Museo Nacional de Jeju es una parada bien organizada para entender la geología volcánica de la isla, la cultura chamánica de la era Tamna y la historia del destierro durante el período Joseon antes de salir a explorar los paisajes naturales. 4,4★ (3.011 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Situado cerca de la zona costera de Sammu-ro/Iljudong-ro, en la ciudad de Jeju, el Museo Nacional de Jeju es una parada bien organizada para entender la geología volcánica de la isla, la cultura chamánica de la era Tamna y la historia del destierro durante el período Joseon antes de salir a explorar los paisajes naturales. Abre de martes a domingo de 9:00 a 18:00 (cerrado los lunes); conviene reservar entre 1 y 1,5 horas para la visita. Los fines de semana, el momento de mayor afluencia es entre las 11:00 y las 17:00, así que lo más tranquilo es ir temprano por la mañana o entre semana.
+description: 'Situado en Iljudong-ro, al sur del parque Sarabong, en la ciudad de Jeju, el Museo Nacional de Jeju es una parada bien organizada para entender la geología volcánica de la isla, la cultura chamánica de la era Tamna y la historia del destierro durante el período Joseon antes de salir a explorar los paisajes naturales. 4,4★ (3.011 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Situado en Iljudong-ro, al sur del parque Sarabong, en la ciudad de Jeju, el Museo Nacional de Jeju es una parada bien organizada para entender la geología volcánica de la isla, la cultura chamánica de la era Tamna y la historia del destierro durante el período Joseon antes de salir a explorar los paisajes naturales. Abre de martes a domingo de 9:00 a 18:00 (cerrado los lunes, el 1 de enero, en Año Nuevo Lunar y en Chuseok); conviene reservar entre 1 y 1,5 horas para la visita. Los fines de semana, el momento de mayor afluencia es entre las 11:00 y las 17:00, así que lo más tranquilo es ir temprano por la mañana o entre semana.
 faq:
   - q: ¿Cuánto tiempo debería dedicar al Museo Nacional de Jeju?
     a: La mayoría de los visitantes necesita entre 1 y 1,5 horas para recorrer la colección permanente; conviene sumar tiempo extra si hay alguna exposición especial en curso.
   - q: ¿Cuál es el horario de apertura?
-    a: De martes a domingo, de 9:00 a 18:00. Permanece cerrado todo el día los lunes.
+    a: De martes a domingo, de 9:00 a 18:00. Cierra los lunes (si un lunes es festivo, cierra al día siguiente) y también el 1 de enero, en Año Nuevo Lunar y en Chuseok.
   - q: ¿Cuándo hay menos gente?
     a: El momento más tranquilo es justo a la apertura entre semana. Los fines de semana conviene evitar la franja de 11:00 a 17:00, que es la de mayor afluencia.
   - q: ¿Cómo llego sin auto?
-    a: Los autobuses locales que recorren la carretera costera de la ciudad de Jeju paran cerca del museo, o bien se puede tomar un taxi corto desde el centro de la ciudad o desde el aeropuerto, ambos a pocos minutos de distancia.
+    a: Los autobuses locales que recorren la carretera costera de la ciudad de Jeju paran cerca del museo, o bien se puede tomar un taxi desde el centro de la ciudad o desde el aeropuerto, que está a unos 20 minutos en auto.
   - q: ¿Vale la pena visitarlo si mi interés principal es la naturaleza?
     a: 'Sí: ofrece contexto sobre la geología volcánica de Jeju y sobre la cultura de la era Tamna y las haenyeo que dieron forma a la isla, información útil antes de subir al Hallasan o visitar los tubos de lava.'
 ---
@@ -26,17 +26,17 @@ El propio edificio, una construcción de hormigón baja y deliberadamente discre
 
 ## Cómo llegar
 
-El museo se encuentra en la propia ciudad de Jeju, en 17 Iljudong-ro, a pocos minutos en auto del aeropuerto, lo que facilita combinarlo con una llegada matutina o con una última tarde antes de tomar el vuelo de regreso. Los autobuses públicos que circulan por la carretera costera del norte paran a poca distancia a pie, y los taxis desde el centro de la ciudad de Jeju o desde el aeropuerto resultan rápidos y económicos dada la corta distancia.
+El museo se encuentra en la propia ciudad de Jeju, en 17 Iljudong-ro, a unos 20 minutos en auto del aeropuerto, lo que facilita combinarlo con una llegada matutina o con una última tarde antes de tomar el vuelo de regreso. Los autobuses públicos que circulan por la carretera costera del norte paran a poca distancia a pie, y los taxis desde el centro de la ciudad de Jeju o desde el aeropuerto resultan rápidos y económicos dada la corta distancia.
 
 Jeju no cuenta con metro, así que la mayoría de los visitantes llega en auto de alquiler, taxi o autobús local. Quienes conduzcan encontrarán estacionamiento en el propio recinto, lo que convierte esta parada en un complemento sencillo para un recorrido por el norte de la isla.
 
 ## Qué ver
 
-En el interior, las exhibiciones permanentes siguen un orden más o menos cronológico: primero los artefactos prehistóricos y del reino de Tamna, luego una sección dedicada a la cultura marítima y chamánica de Jeju y, por último, las salas que abordan el uso de la isla como destino de destierro para aristócratas y eruditos caídos en desgracia durante la dinastía Joseon.
+En el interior, las exhibiciones permanentes siguen un orden más o menos cronológico: primero los artefactos prehistóricos y del reino de Tamna, luego una sección sobre Jeju en el período Goryeo y, por último, las salas que abordan el uso de la isla como destino de destierro para aristócratas y eruditos caídos en desgracia durante la dinastía Joseon.
 
 No hay que perderse las lápidas funerarias de roca volcánica, la reconstrucción de una vivienda tradicional de Jeju y los objetos vinculados a la tradición de buceo de las haenyeo, una cultura reconocida por la UNESCO como Patrimonio Cultural Inmaterial.
 
-La señalización es bilingüe, en coreano e inglés, en todo el recorrido, lo que hace posible visitarlo sin guía sin mayor dificultad. La sección de historia natural de la colección también explica en términos sencillos la formación volcánica de Jeju, un contexto útil si se piensa subir después al Hallasan o recorrer un tubo de lava.
+La señalización es bilingüe, en coreano e inglés, en todo el recorrido, lo que hace posible visitarlo sin guía sin mayor dificultad. Las primeras salas también explican cómo se formó la isla volcánica, un contexto útil si se piensa subir después al Hallasan o recorrer un tubo de lava.
 
 ## Cuándo ir
 

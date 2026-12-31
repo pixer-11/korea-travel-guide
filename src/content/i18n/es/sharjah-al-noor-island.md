@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sharjah-al-noor-island
-srcHash: 'de997a2600cc'
+srcHash: '25cc5a905cf6'
 title: 'Isla Al Noor: Guía de viaje de Sharjah'
 description: La Isla Al Noor se encuentra en la laguna Khalid, sobre Buhairah Corniche, en el centro de Sharjah, a poca distancia a pie o en taxi de Al Majaz Waterfront.
-quickAnswer: La Isla Al Noor se encuentra en la laguna Khalid, sobre Buhairah Corniche, en el centro de Sharjah, a poca distancia a pie o en taxi de Al Majaz Waterfront. Calcula entre 1.5 y 2.5 horas para recorrer el paseo marítimo, curiosear en el pabellón de libros, pasear por la casa de mariposas y ver las instalaciones de arte moderno repartidas por la isla. Ve a última hora de la tarde o al anochecer, especialmente en los meses más frescos (octubre–abril), cuando tanto la luz como la temperatura juegan a tu favor.
+quickAnswer: La Isla Al Noor se encuentra en la laguna Khalid, sobre Buhairah Corniche, en el centro de Sharjah, a poca distancia a pie o en taxi de Al Majaz Waterfront. Calcula entre 1.5 y 2.5 horas para recorrer el paseo marítimo, curiosear en el pabellón de libros, pasear por la casa de mariposas y ver las instalaciones de arte moderno repartidas por la isla. Ve a última hora de la tarde o al anochecer, especialmente en los meses más frescos (octubre–abril), cuando tanto la luz como la temperatura juegan a tu favor, pero visita la casa de mariposas antes de que cierre a las 18:00.
 faq:
   - q: ¿Cómo llego a la Isla Al Noor?
     a: Se encuentra en la laguna Khalid, junto a Buhairah Corniche Road, en Al Majaz 1, en Sharjah. El taxi o las aplicaciones de transporte con conductor son las opciones más sencillas, ya que ninguna ruta de autobús llega directamente al puente de entrada; desde Dubái, calcula entre 30 y 45 minutos de trayecto.
@@ -32,8 +32,8 @@ Si vienes desde Dubái, el trayecto por Sheikh Mohammed Bin Zayed Road o Al Itti
 
 ## Qué ver y hacer
 
-- **Casa de las Mariposas (Butterfly House)**: Un invernadero climatizado lleno de mariposas tropicales que vuelan en libertad entre una vegetación densa; el atractivo principal para la mayoría de los visitantes, y que mejor se fotografía con la luz suave de la mañana o de última hora de la tarde.
-- **Pabellón de los Libros (I Wish House)**: Una estructura de estilo geodésico con estanterías escalonadas y rincones de lectura, popular tanto para tomar fotos como para leer.
+- **Casa de las Mariposas (Butterfly House)**: Un invernadero climatizado lleno de mariposas tropicales que vuelan en libertad entre una vegetación densa; abre de 9:00 a 18:00 y es el atractivo principal para la mayoría de los visitantes; se fotografía mejor con la luz suave de la mañana o de última hora de la tarde.
+- **Pabellón de Literatura (Literature Pavilion)**: Una zona de asientos abierta con forma de flor para escritores y amantes de los libros, popular tanto para tomar fotos como para leer.
 - **Instalaciones de arte moderno**: Esculturas y piezas de arte repartidas a lo largo de los senderos, varias diseñadas para interactuar con la luz o el agua.
 - **Cafetería y asientos con vistas a la laguna**: Un lugar para hacer una pausa con un café o un tentempié ligero mientras se contempla la laguna Khalid y el perfil de la ciudad al fondo.
 - **Zona de juegos infantiles**: Un área de juegos dedicada a los niños hace que este lugar funcione también como salida familiar, y no solo como plan para parejas o viajeros solos.

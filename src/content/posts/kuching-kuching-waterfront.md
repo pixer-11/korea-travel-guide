@@ -1,6 +1,6 @@
 ---
 title: 'Kuching Waterfront: Travel Guide (4.7★)'
-description: Kuching Waterfront is the mile-long promenade along the Sarawak River in the city centre, best walked in the late afternoon as the light turns gold and the astana and fort glow across the water. 4.7★ (2,784 reviews). What visitors say, hours, and tips.
+description: Kuching Waterfront is the kilometre-long promenade along the Sarawak River in the city centre, best walked in the late afternoon as the light turns gold and the astana and fort glow across the water. 4.7★ (2,784 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: hidden-gem
@@ -33,13 +33,7 @@ place:
 tags:
   - kuching
   - hidden gem
-quickAnswer: >-
-  Kuching Waterfront is the mile-long promenade along the Sarawak River in the
-  city centre, best walked in the late afternoon as the light turns gold and the
-  astana and fort glow across the water. It's open 24 hours and free to stroll,
-  with food stalls, riverboat rides and views of the state legislative building
-  lighting up after dark. Since it's well-known and busy with visitors, aim for
-  early morning or after 9pm if you want the boardwalk to yourself.
+quickAnswer: Kuching Waterfront is the kilometre-long promenade along the Sarawak River in the city centre, best walked in the late afternoon as the light turns gold and the astana and fort glow across the water. It's open 24 hours and free to stroll, with food stalls, riverboat rides and views of the state legislative building lighting up after dark. Since it's well-known and busy with visitors, aim for early morning or after 9pm if you want the boardwalk to yourself.
 faq:
   - q: How do I get to Kuching Waterfront?
     a: >-
@@ -65,7 +59,7 @@ faq:
       near the food court at the Hilton end of the promenade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2027-01-01'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/12075878_ftQHAwVazgrxDhwPRTIcG7b7Xu8YIncG9fPNQQ8yDik.jpg
@@ -87,7 +81,7 @@ The waterfront isn't one attraction but a string of small ones. You'll pass the 
 Look across the river and you'll spot:
 
 - **The Astana** – the Sarawak governor's residence, a colonial-era building
-- **Fort Margherita** – a whitewashed colonial fort turned museum, now closed some seasons for renovation, so check ahead
+- **Fort Margherita** – a whitewashed colonial fort that houses the Brooke Gallery, open daily from 9am to 4.45pm
 - **The Sarawak State Legislative Assembly** – the golden, umbrella-roofed building that lights up dramatically after sunset
 
 Small wooden *tambang* boats still ferry passengers across the river for a token fare, a cheap and easy way to see the skyline from the water.

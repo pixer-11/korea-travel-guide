@@ -1,6 +1,6 @@
 ---
 title: 'BenCab Museum: Baguio Travel Guide (4.5★)'
-description: BenCab Museum sits along Asin Road in Tuba, Benguet, about 15–20 minutes from central Baguio, and it's open daily except Monday, 9am–6pm. 4.5★ (3,645 reviews). What visitors say, hours, and tips.
+description: BenCab Museum sits along Asin Road in Tuba, Benguet, about 15–20 minutes from central Baguio, and it's open 9am–6pm, closed Mondays and some holidays. 4.5★ (3,645 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Baguio
 category: attraction
@@ -44,17 +44,12 @@ place:
 tags:
   - baguio
   - museum
-quickAnswer: >-
-  BenCab Museum sits along Asin Road in Tuba, Benguet, about 15–20 minutes from
-  central Baguio, and it's open daily except Monday, 9am–6pm. Give yourself
-  1.5–2 hours to cover the galleries, the Cordillera artifact wing, and the
-  outdoor eco-trail and duck ponds. Go early on a weekday morning if you want
-  the terrace and trails to yourself.
+quickAnswer: BenCab Museum sits along Asin Road in Tuba, Benguet, about 15–20 minutes from central Baguio, and it's open 9am–6pm, closed Mondays and some holidays. Give yourself 1.5–2 hours to cover the galleries, the Cordillera artifact wing, and the outdoor eco-trail and duck ponds. Go early on a weekday morning if you want the terrace and trails to yourself.
 faq:
   - q: How much time should I set aside for BenCab Museum?
     a: Plan for 1.5 to 2 hours to see the indoor galleries and the outdoor eco-trail without rushing. Add more if you want a leisurely coffee at the café.
   - q: Is BenCab Museum open every day?
-    a: No, it's closed on Mondays. It's open Tuesday through Sunday, 9am to 6pm.
+    a: No, it's closed on Mondays, Christmas Day and New Year's Day. Otherwise it's open Tuesday through Sunday, 9am to 6pm, with last entry at 5:30pm.
   - q: How do I get to BenCab Museum from central Baguio?
     a: It's about 15–20 minutes by taxi or ride-hailing app along Asin Road in Tuba, Benguet. Some Asin-bound jeepneys also pass nearby, but confirm the drop-off point with your driver.
   - q: What's the best time to visit to avoid crowds?
@@ -63,7 +58,7 @@ faq:
     a: Yes, Asin Road continues toward hot springs further down the valley, making it easy to pair with a half-day trip outside the city center.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2027-01-01'
 ---
 The museum announces itself before you even reach the entrance. Coming up Asin Road, the pine-covered hills fall away into a deep valley on your left, and the building itself (low, dark-timbered, half-buried into the slope) appears almost camouflaged against the ridge.
 
@@ -82,7 +77,7 @@ Budget your time across four distinct zones:
 - The Cabrera Gallery, his career-spanning paintings and sketches
 - The Cordillera indigenous artifacts wing, carvings, textiles, tribal tools
 - The Contemporary Gallery, works by other Filipino artists from his private collection
-- The outdoor Eco-Trail and Tesima Farm, descending paths, a small pond, and mountain views
+- The outdoor Eco-Trail and BenCab Farm & Garden, descending paths, a small pond, and mountain views
 
 The outdoor section is easy to skip if you're rushed, and that would be a mistake. The eco-trail loops down through native plants with the valley opening up below, and it's where the museum stops feeling like an interior and starts feeling like the landscape it was built into.
 
@@ -94,7 +89,7 @@ Many visitors combine it with other Asin Road stops, since the road continues on
 
 ## When to go
 
-The museum is closed Mondays, so plan around that if you're mapping out a Baguio itinerary. On the days it's open, Tuesday through Sunday, hours run 9am to 6pm, giving you a full day window.
+The museum is closed Mondays, Christmas Day and New Year's Day, so plan around that if you're mapping out a Baguio itinerary. On the days it's open, hours run 9am to 6pm, with last entry at 5:30pm.
 
 Weekday mornings, shortly after opening, tend to be calmest before school groups and weekend day-trippers arrive. Baguio's cool climate means the outdoor trail is comfortable most of the year, though the misty season (roughly June to October) can mean fog rolling through the valley, which is atmospheric but occasionally limits the view.
 
@@ -105,7 +100,7 @@ BenCab Museum is well-known on the Baguio circuit, so it draws steady crowds rat
 - **Arrive early on a weekday.** Mornings right after the 9am opening are quietest, especially midweek.
 - **Bring cash.** Card acceptance at rural Philippine attractions can be inconsistent, so don't rely on it.
 - **Don't rush the outdoor eco-trail.** Tourists often stick to the indoor galleries and miss the pond and valley-view paths. That's half the site.
-- **Photography etiquette:** most galleries allow personal photos without flash, but check posted signs in each room, as rules can vary by exhibit.
+- **Photography etiquette:** personal still photos are fine, but flash, video recording, drones, tripods and selfie sticks aren't allowed (selfie sticks are fine in the Farm & Gardens).
 - **Wear a light jacket.** Even midday, Tuba's elevation keeps the museum's outdoor spaces breezy and noticeably cooler than lowland Philippines.
 
 The onsite café serves Cordillera-influenced coffee and snacks with a valley view, a good reason to linger rather than treat this as a quick photo stop. Set aside at least half a day if you're combining it with nearby Asin Road attractions.

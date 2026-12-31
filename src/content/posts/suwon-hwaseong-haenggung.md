@@ -69,14 +69,14 @@ faq:
   - q: What is the quietest time to visit?
     a: Weekdays are calm throughout the opening hours from 9am to 6pm. Last admission is at 5pm. On weekends, arrive before 11am to beat the busiest stretch, which runs 11am to 6pm.
   - q: How do I get to Hwaseong Haenggung from Suwon Station?
-    a: It's about a 15-minute walk from Suwon Station, or a quick taxi ride. Local buses also stop near the Paldalmun gate, one stop from the entrance.
+    a: Take a city bus or a quick taxi ride. The city's own map lists buses 11, 13, 35, 39, 46, 60 and 66 among those running from Suwon Station to Hwaseong Haenggung. On foot it's about 2.7km, roughly 40 minutes.
   - q: Is Hwaseong Haenggung connected to Hwaseong Fortress?
     a: Yes, the palace sits inside the fortress walls, and you can walk the walls without a ticket. A combined ticket covers the palace, Suwon Hwaseong Museum and Suwon Museum.
   - q: Is there a guard ceremony or show to watch?
     a: Yes, the changing-of-the-guard ceremony at Sinpungnu Gate is seasonal. Traditional martial arts demonstrations usually run at 11am from Tuesday to Friday and at 11am and 2pm on weekends, subject to weather and seasonal breaks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 Hwaseong Haenggung sits at 825 Jeongjo-ro in Paldal-gu, the beating heart of old Suwon. This was King Jeongjo's temporary palace, built in 1789 so he could stay near his father's tomb and oversee the new fortress town. It's the largest haenggung ever built in Korea, and most of what you see today is a careful post-1996 reconstruction after Japanese colonial authorities demolished the original.
 
@@ -86,7 +86,7 @@ Boknaedang Hall at the rear held the palace's living quarters. Nearby exhibition
 
 ## Getting there and timing
 
-The palace sits a 15-minute walk from Suwon Station, or a short taxi ride if you're short on time. Local buses stop right outside the Paldalmun gate area, one stop from the palace entrance.
+The palace is about 2.7km from Suwon Station, roughly 40 minutes on foot, so most visitors take a short taxi ride or a city bus. Buses 11, 13, 35, 39, 46, 60 and 66 are among those running between the two.
 
 It's open every day from 9am to 6pm, with last admission at 5pm. Weekdays stay calm throughout the day, so a 9am arrival right at opening avoids both heat and crowds. Weekends get busy fast; try to beat the 11am rush if Saturday or Sunday is your only option.
 

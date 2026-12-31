@@ -84,12 +84,12 @@ faq:
   - q: Is there an entry fee?
     a: 'No, entry to Chinese Garden is free.'
 aiGenerated: true
-updatedDate: '2026-12-20'
+updatedDate: '2027-01-01'
 ---
 
 ## What you're actually visiting
 
-Chinese Garden sits on Boon Lay Way in Jurong, in the west of Singapore. Despite the name, it has nothing to do with the historic Chinatown district downtown: this is a 13.5-hectare park built in 1975 around Jurong Lake, designed in the style of Song dynasty gardens. Expect pagodas, arched stone bridges, courtyards and water features rather than shophouses and incense shops.
+Chinese Garden sits on Boon Lay Way in Jurong, in the west of Singapore. Despite the name, it has nothing to do with the historic Chinatown district downtown: this is a 13.5-hectare park built in 1975 around Jurong Lake, designed in the style of Song dynasty gardens. Expect pagodas, arched stone bridges and water features rather than shophouses and incense shops.
 
 ## Layout and what to see
 
@@ -97,7 +97,7 @@ The park is anchored by a seven-storey pagoda, the tallest structure in the gard
 
 - Seven-storey pagoda: climbable, best photo point over the lake
 - Twin pagodas and the Bonsai Garden: quieter corner, denser tree cover
-- Stone boat and courtyard: classic Suzhou-style garden architecture
+- Stone boat: a garden landmark built in the traditional Beijing style
 - Arched bridges connecting the main islands
 
 Paths are flat and shaded in parts, but expect open sun stretches at midday; a full walking loop takes about 90 minutes without stops.
@@ -115,4 +115,4 @@ Chinese Garden MRT station (East-West Line, green line) sits right at the park's
 - Wear real shoes for the bridge steps and pagoda stairs
 - Toilets and rest pavilions are spaced along the main path, not clustered near the entrance
 
-Locals mostly use this as a running and photography spot rather than a tourist stop, so don't expect food stalls or souvenir vendors inside; eat before or after at the hawker options near Jurong East. If you're combining sights, Jurong Lake Gardens borders the park directly, so you can walk from one into the other without backtracking to the MRT.
+Locals mostly use this as a running and photography spot rather than a tourist stop. To eat inside, try Canopy at the Grand Arch, Eden at Pagoda Plaza or BingXue in the Bonsai Garden; there are also hawker options near Jurong East. If you're combining sights, the Chinese Garden is one part of Jurong Lake Gardens, so you can walk on into the rest without backtracking to the MRT.

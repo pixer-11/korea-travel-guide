@@ -1,6 +1,6 @@
 ---
 title: 'Alcatraz Island: San Francisco Travel Guide'
-description: Book Alcatraz Cruises ferry tickets from Pier 33 at least 2-3 weeks ahead (further out in summer), and choose the first morning departure (around 8:45am or 9am) to see the cellhouse before tour groups thicken.
+description: Book Alcatraz City Cruises ferry tickets from Pier 33 at least 2-3 weeks ahead (further out in summer), and choose the first morning departure (around 8:45am or 9am) to see the cellhouse before tour groups thicken.
 country: United States
 region: San Francisco
 category: attraction
@@ -24,10 +24,10 @@ place:
 tags:
   - san francisco
   - Alcatraz Island
-quickAnswer: Book Alcatraz Cruises ferry tickets from Pier 33 at least 2-3 weeks ahead (further out in summer), and choose the first morning departure (around 8:45am or 9am) to see the cellhouse before tour groups thicken. Budget 2.5 to 3 hours total including the boat ride and the excellent audio tour narrated by former inmates and guards. Bring a jacket; the Bay wind on the crossing is colder than it looks from shore.
+quickAnswer: Book Alcatraz City Cruises ferry tickets from Pier 33 at least 2-3 weeks ahead (further out in summer), and choose the first morning departure (around 8:45am or 9am) to see the cellhouse before tour groups thicken. Budget 2.5 to 3 hours total including the boat ride and the excellent audio tour narrated by former inmates and guards. Bring a jacket; the Bay wind on the crossing is colder than it looks from shore.
 faq:
   - q: How do I get tickets to Alcatraz Island?
-    a: Tickets are sold only through Alcatraz Cruises, the official ferry operator, departing from Pier 33 on The Embarcadero. Book online in advance — 2-3 weeks ahead is safe, longer for summer weekends — since walk-up tickets are rarely available.
+    a: Tickets are sold only through Alcatraz City Cruises, the official ferry operator, departing from Pier 33 on The Embarcadero. Book online in advance — 2-3 weeks ahead is safe, longer for summer weekends — since walk-up tickets are rarely available.
   - q: How long should I plan for the visit?
     a: 'Budget 2.5 to 3 hours total: about 15 minutes each way on the ferry, and 2 or more hours on the island exploring the cellhouse audio tour and gardens.'
   - q: When is the least crowded time to go?
@@ -38,7 +38,7 @@ faq:
     a: A jacket for the windy, often foggy crossing, comfortable closed-toe shoes for the steep dock path and yard, and a card for payment since cash isn't the norm on the island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -47,7 +47,7 @@ The first thing you notice, as the ferry pulls away from Pier 33, is how quickly
 
 ## Getting there
 
-Alcatraz Cruises is the only ferry operator authorized to land on the island, departing from Pier 33 on The Embarcadero, a short walk from the Bay Area Rapid Transit (BART) Embarcadero station or reachable via Muni's F-line historic streetcar. There is no way to buy tickets on the island itself, and no other boat company is allowed to dock there, so everything routes through this one departure point. The crossing takes about 15 minutes, and rangers or crew give a short safety briefing before you board.
+Alcatraz City Cruises is the only ferry operator authorized to land on the island, departing from Pier 33 on The Embarcadero. Muni's F-line historic streetcar runs along Market Street, then up The Embarcadero right past the terminal. There is no way to buy tickets on the island itself, and no other boat company is allowed to dock there, so everything routes through this one departure point. The crossing takes about 15 minutes, and rangers or crew give a short safety briefing before you board.
 
 ## What to see and do
 
@@ -57,16 +57,16 @@ You'll stand in a cell just over 5 feet by 9 feet and hear the actual echo of cl
 
 ## When to go
 
-Morning departures are calmer and cooler, with fog often still clinging to the bridge towers. Afternoon boats bring bigger crowds funneling through the cellhouse doors at once, and by midday the dock area and gift shop can feel congested. Winter months (November through February) see thinner crowds overall and clearer views on rain-free days, while summer weekends sell out ferry slots fastest, sometimes weeks in advance.
+Morning departures are calmer and cooler, with fog often still clinging to the bridge towers. The island is closed on Thanksgiving, Christmas Day and New Year's Day. Afternoon boats bring bigger crowds funneling through the cellhouse doors at once, and by midday the dock area and gift shop can feel congested. Winter months (November through February) see thinner crowds overall and clearer views on rain-free days, while summer weekends sell out ferry slots fastest, sometimes weeks in advance.
 
 ## How to visit like a local
 
-Alcatraz is a famous, heavily-visited stop, not a discovery, so the real skill is managing the crowds rather than finding an empty corner. Book the earliest ferry you can, ideally the first departure of the day, since the cellhouse audio tour is far less congested before the tour-bus crowds arrive around mid-morning. Tickets are sold online through Alcatraz Cruises' official site and typically need to be booked days to weeks ahead, especially for summer and holiday weekends, walk-up availability is rare.
+Alcatraz is a famous, heavily-visited stop, not a discovery, so the real skill is managing the crowds rather than finding an empty corner. Book the earliest ferry you can, ideally the first departure of the day, since the cellhouse audio tour is far less congested before the tour-bus crowds arrive around mid-morning. Tickets are sold online through Alcatraz City Cruises' official site and typically need to be booked days to weeks ahead, especially for summer and holiday weekends, walk-up availability is rare.
 
-Everything on the island, from the ferry to the small café near the dock, runs on card payment; cash isn't the default here. Wear real shoes, not sandals, the dock-to-cellhouse climb and the uneven prison yard surfaces catch people off guard. The most common mistake first-time visitors make is treating Alcatraz as a quick photo stop: rushing the cellhouse in 45 minutes and missing the last ferry slot back, or skipping the gardens and the Agave Trail entirely.
+Everything on the island and the ferry runs on card payment; cash isn't the default here. There's no café on the island: food is sold on the ferry, and you may eat only on the dock. Wear real shoes, not sandals, the dock-to-cellhouse climb and the uneven prison yard surfaces catch people off guard. The most common mistake first-time visitors make is treating Alcatraz as a quick photo stop: rushing the cellhouse in 45 minutes and missing the last ferry slot back, or skipping the gardens and, in its season (typically autumn to mid-January), the Agave Trail.
 
 Slow down, follow the audio tour at its own pace, and check the return ferry schedule as soon as you land so you're not stuck watching your boat leave without you.
 
 ## Nearby to combine with your visit
 
-After the return ferry drops you back at Pier 33, Fisherman's Wharf and Pier 39 are a 10-15 minute walk along the Embarcadero, with sea lions, seafood stalls, and cable car turnarounds nearby. The Ferry Building, with its food hall and farmers market on select mornings, sits about 20 minutes further down the waterfront and makes a good bookend to an Alcatraz morning.
+After the return ferry drops you back at Pier 33, Fisherman's Wharf and Pier 39 are a 10-15 minute walk along the Embarcadero, with sea lions, seafood stalls, and cable car turnarounds nearby. The Ferry Building, with its food hall and farmers market on select mornings, sits about 20 minutes' walk from Pier 33, in the other direction along the waterfront, and makes a good bookend to an Alcatraz morning.

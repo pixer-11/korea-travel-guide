@@ -1,9 +1,6 @@
 ---
 title: 'Veera Flavours: Where to Eat in Little India'
-description: >-
-  Veera Flavours is a highly rated (4.7 stars, nearly 2,000 reviews) South
-  Indian vegetarian restaurant at 41 Kerbau Road in the heart of Little India,
-  best known for banana-leaf meals, dosas, and thali sets at mid-range prices.
+description: Veera Flavours is a highly rated (4.7 stars, nearly 2,000 reviews) Andhra-style South Indian restaurant at 41 Kerbau Road in the heart of Little India, serving vegetarian and non-vegetarian dishes, from biryani to thali sets, at mid-range prices.
 country: Singapore
 region: Little India
 category: restaurant
@@ -69,31 +66,25 @@ place:
 tags:
   - little india
   - street food
-quickAnswer: >-
-  Veera Flavours is a highly rated (4.7 stars, nearly 2,000 reviews) South
-  Indian vegetarian restaurant at 41 Kerbau Road in the heart of Little India,
-  best known for banana-leaf meals, dosas, and thali sets at mid-range prices.
-  Go on a weekday around 11:30am or after 2:30pm to skip the lunchtime crush,
-  and pair the meal with a walk down Kerbau Road and Campbell Lane. It's an easy
-  5-minute walk from Little India MRT (Exits A or E).
+quickAnswer: Veera Flavours is a highly rated (4.7 stars, nearly 2,000 reviews) Andhra-style South Indian restaurant at 41 Kerbau Road in the heart of Little India, serving vegetarian and non-vegetarian dishes, from biryani to thali sets, at mid-range prices. Go on a weekday around 11:30am or after 2:30pm to skip the lunchtime crush, and pair the meal with a walk down Kerbau Road and Campbell Lane. It's an easy 5-minute walk from Little India MRT (Exits A or E).
 faq:
   - q: How do I get to Veera Flavours by public transport?
     a: Take the MRT to Little India Station (North East Line or Downtown Line), leave via Exit A or Exit E, and walk about 5 minutes to 41 Kerbau Road.
   - q: How much does a meal cost?
-    a: It's mid-range for Singapore, so expect an affordable banana-leaf meal or dosa, with thali sets costing a bit more depending on the spread.
+    a: It's mid-range for Singapore. The restaurant's menu page lists the current prices of its thalis and biryanis.
   - q: What's the best dish to order?
-    a: The banana-leaf meal is the signature order — rice with a variety of curries, sambar, rasam, and pickle. Dosas are a quicker, equally popular option.
+    a: Try the Andhra Bhojanam thali, the Andhra non-veg thali, or one of the biryanis.
   - q: When is it least crowded?
     a: Weekday early lunch (just after opening) or after 2:30pm tends to be quieter. Avoid weekday noon-1:30pm and Sunday evenings, when Little India is busiest.
   - q: What else is nearby?
     a: Campbell Lane's flower stalls, the Sri Veeramakaliamman Temple, and Tekka Centre hawker market are all within a 5-10 minute walk.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Veera Flavours
 
-Little India has no shortage of banana-leaf restaurants, but Veera Flavours has built a loyal following, a 4.7-star rating across nearly 1,940 reviews is unusually strong for this category of restaurant. It sits in the well-known, well-visited category rather than being an under-the-radar find, so expect a busy dining room, especially around traditional lunch and dinner hours. The draw is straightforward: authentic South Indian vegetarian cooking served the traditional way, on a banana leaf, with rice and a rotating lineup of curries, sambar, rasam, and papadum refilled as you go.
+Little India has no shortage of Indian restaurants, but Veera Flavours has built a loyal following, a 4.7-star rating across nearly 1,940 reviews is unusually strong for this category of restaurant. It sits in the well-known, well-visited category rather than being an under-the-radar find, so expect a busy dining room, especially around traditional lunch and dinner hours. The draw is straightforward: Andhra cooking, for vegetarians and meat eaters alike.
 
 ## Getting there
 
@@ -103,9 +94,9 @@ If arriving by bus, several services stop along nearby Serangoon Road, Little In
 
 ## What to eat
 
-The signature order here is the banana-leaf meal: rice served on a fresh banana leaf with an assortment of vegetable curries, sambar, rasam, curd, and pickle, typically topped up on request until you're full. For those short on time, dosas (the paper-thin, crisp rice-and-lentil crepes) and thali sets are the faster alternative, giving you a compact sampling of curries in individual portions.
+The thing to order here is Andhra food, such as biryani, chicken, mutton and seafood dishes, or a thali. For one order that samples the kitchen, go for a thali.
 
-The restaurant falls in the mid-range price bracket, making it accessible for a casual lunch as well as a slightly more leisurely dinner. Vegetarian and vegan diners are well catered for, as South Indian temple-style cooking here relies on lentils, vegetables, and dairy rather than meat, worth noting if you're navigating Singapore's food scene with dietary restrictions.
+The restaurant falls in the mid-range price bracket, making it accessible for a casual lunch as well as a slightly more leisurely dinner. Vegetarians have their own dishes, but this is not a meat-free kitchen, worth noting if you're navigating Singapore's food scene with dietary restrictions.
 
 ## When to go
 
@@ -119,8 +110,8 @@ Kerbau Road is a natural anchor for a short walking loop. Campbell Lane, famous 
 
 ## How to visit like a local
 
-Because this restaurant is genuinely popular rather than a quiet secret, the smartest move is managing timing, not searching for a "back door" experience. Avoid the core lunch rush (roughly noon to 1:30pm) and the Sunday evening peak, when Little India swells with visitors and workers alike. If a queue has formed, it typically moves quickly since banana-leaf service is efficient once seated.
+Because this restaurant is genuinely popular rather than a quiet secret, the smartest move is managing timing, not searching for a "back door" experience. Avoid the core lunch rush (roughly noon to 1:30pm) and the Sunday evening peak, when Little India swells with visitors and workers alike. If a queue has formed, give it a little time.
 
-Payment is generally accepted by card and cash, though carrying some small cash is still sensible in older Little India establishments in case of card machine downtime. Tipping isn't customary in Singapore and isn't expected here. When ordering, simply asking for a "banana leaf meal" or specifying "veg thali" signals you know the format, and it's perfectly normal to request extra rice, sambar, or rasam rather than ordering a second dish. That's how the meal is meant to be eaten.
+Payment is generally accepted by card and cash, though carrying some small cash is still sensible in older Little India establishments in case of card machine downtime. Tipping isn't customary in Singapore and isn't expected here. When ordering a thali, say which kind you want.
 
-The most common visitor mistake is treating it like a quick fast-food stop; the banana-leaf meal rewards a slower, unhurried pace, so build in at least 45 minutes to an hour.
+The most common visitor mistake is treating it like a quick fast-food stop; a sit-down meal here rewards a slower, unhurried pace, so build in at least 45 minutes to an hour.

@@ -68,7 +68,7 @@ faq:
   - q: Is Kuantan 188 good for kids or families?
     a: Yes, the open plazas, riverside seating, and casual food stalls make it an easy, low-key stop for families, especially in the cooler evening hours.
 aiGenerated: true
-updatedDate: '2026-12-12'
+updatedDate: '2027-01-01'
 ---
 You spot the tower before you spot the town. Kuantan 188 rises above the low rooftops of Jalan Besar, its lattice frame catching the last orange light as the Kuantan River slides past below.
 
@@ -82,7 +82,7 @@ It's not a quiet, undiscovered corner of Kuantan. It's one of the city's known g
 
 ## Getting there
 
-Kuantan 188 sits on Jalan Besar in the city centre, an easy walk from Kuantan's main commercial strip and the Indera Mahkota area.
+Kuantan 188 sits on Jalan Besar in the city centre, an easy walk from the old shophouses along Jalan Besar and the Kuantan Waterfront.
 
 Most visitors arrive by:
 
@@ -90,11 +90,11 @@ Most visitors arrive by:
 - Taxi from Kuantan Sentral bus terminal, roughly 10–15 minutes
 - On foot, if you're already staying near the riverfront or Jalan Besar shops
 
-There's no rail line into Kuantan, so buses and Grab do the heavy lifting for getting around the city.
+The East Coast Rail Link has served Kuantan since 12 December 2026, at KotaSAS station outside the centre. Within the city, buses and Grab do the heavy lifting.
 
 ## What to see and do
 
-The observation tower is the headline: ride or climb up for a panorama over the Kuantan River mouth, the city rooftops, and on a clear evening, the sea beyond.
+The observation tower is the headline: take the glass lift up for a panorama over the Kuantan River mouth, the city rooftops, and on a clear evening, the sea beyond.
 
 Below the tower, the riverside area fills with:
 

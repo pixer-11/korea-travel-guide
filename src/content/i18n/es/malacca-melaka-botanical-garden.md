@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malacca-melaka-botanical-garden
-srcHash: 'e0276033968c'
+srcHash: '1c6d9d7dca4d'
 title: 'Jardín Botánico de Melaka: Guía de Viaje de Malaca (4.4★)'
 description: 'El Jardín Botánico de Melaka, en Ayer Keroh, es un extenso espacio verde para correr, andar en bicicleta, hacer picnic y observar macacos de cola larga, abierto las 24 horas. 4.4★ (2,575 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Botánico de Melaka, en Ayer Keroh, es un extenso espacio verde para correr, andar en bicicleta, hacer picnic y observar macacos de cola larga, abierto las 24 horas todos los días. Venga temprano entre semana para disfrutar del aire fresco y el canto de los pájaros, antes de que aumente la afluencia, como suele ocurrir de 9 a 10 de la mañana. Los fines de semana, entre las 7 a. m. y las 7 p. m., el parque recibe la mayor afluencia de visitantes, así que conviene planificar en torno a ese horario si se prefiere tranquilidad.
@@ -32,7 +32,7 @@ Los macacos de cola larga forman parte de la experiencia. Se mueven entre los á
 
 El jardín se ubica en Jalan Tun Abdul Razak, en Ayer Keroh, a unos 15-20 minutos en coche o en Grab desde el centro histórico de Malaca. Al no existir una línea de tren directa, lo más práctico es tomar un taxi, usar una aplicación de transporte privado o alquilar un coche.
 
-Para quienes deseen combinar varias visitas, Ayer Keroh también alberga el Zoológico de Malaca (Melaka Zoo) y atracciones cercanas a A Famosa, lo que facilita armar un recorrido de medio día por la zona. El estacionamiento es amplio y gratuito en la mayoría de los sectores cercanos a las entradas principales.
+Para quienes deseen combinar varias visitas, Ayer Keroh también alberga el Zoológico de Malaca (Melaka Zoo), lo que facilita armar un recorrido de medio día por la zona. El estacionamiento es amplio y gratuito en la mayoría de los sectores cercanos a las entradas principales.
 
 ## Qué ver y hacer
 

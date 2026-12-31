@@ -59,7 +59,7 @@ tags:
 quickAnswer: The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks roaming free, a historic Queen Anne cottage, and a lagoon that doubled as the "Fantasy Island" lagoon. It's open daily from 9am to 5pm except on Christmas Day, with last admission at 4:30pm. Weekends get packed from 10am to 5pm, so arrive at 9am on weekends or at 4pm on a weekday for a short, quieter visit. Budget two to three hours to walk the grounds properly.
 faq:
   - q: How do I get to the Arboretum without a car?
-    a: Take Metro's L Line (Gold) to Arcadia Station — it's about a 10-minute walk to the entrance from there.
+    a: Take Metro's A Line to Arcadia Station, then the Arcadia Transit Green Line bus or Foothill Transit 187. The station is about 1.5 miles from the entrance.
   - q: How long should I plan to spend inside?
     a: Two to three hours is realistic if you want to see the Queen Anne Cottage, the lagoon, the tropical greenhouse, and the bird sanctuary without rushing.
   - q: When is it least crowded?
@@ -70,7 +70,7 @@ faq:
     a: Santa Anita Park racetrack is right next door, and downtown Arcadia's restaurants are a short drive away for a meal after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -81,7 +81,7 @@ This is one of the most-reviewed gardens in Southern California, and the reason 
 
 ## Getting there
 
-The Arboretum sits at 301 N Baldwin Ave in Arcadia, right at the base of the San Gabriel Mountains. Metro's L Line (Gold) stops at Arcadia Station, about a 10-minute walk or short rideshare from the entrance.
+The Arboretum sits at 301 N Baldwin Ave in Arcadia, right at the base of the San Gabriel Mountains. Metro's A Line stops at Arcadia Station, about 1.5 miles away; from there take the Arcadia Transit Green Line bus, Foothill Transit 187 or a short rideshare.
 
 If you're driving from downtown LA, it's roughly 25 minutes without traffic via the 210 Freeway. There's an on-site parking lot, though it fills fast on weekend afternoons.
 

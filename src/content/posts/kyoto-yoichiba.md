@@ -79,7 +79,7 @@ quickAnswer: >-
   profile tend to fill up fast, especially on weekends.
 faq:
   - q: How do I get to Yoichiba from Kyoto Station?
-    a: Take the Karasuma Line subway north to Karasuma Oike Station (about 5–6 minutes), then walk east through Nakagyo Ward's central streets toward Uraderachō, roughly a 5–10 minute walk from the station exits.
+    a: Take the Karasuma Line subway north to Karasuma Oike Station (about 5–6 minutes), then walk east through Nakagyo Ward's central streets toward Uraderachō, roughly 15 minutes. Changing there to the Tozai Line for one stop, to Kyoto Shiyakusho-mae, shortens the walk to about 10 minutes.
   - q: Do I need a reservation?
     a: Yes, with a 4.8 rating over 421 reviews, tables are likely to be in demand, especially on weekends and during cherry blossom (late March–April) or autumn foliage (November) season. Book ahead online or by phone where possible.
   - q: How long should I plan for the meal?
@@ -89,7 +89,7 @@ faq:
   - q: Is it better to go for lunch or dinner?
     a: Dinner service tends to offer the fuller menu experience at this style of restaurant; lunch may have a shorter or set menu. Confirm current hours before visiting since small Kyoto restaurants often close between lunch and dinner service.
 aiGenerated: true
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-01'
 ---
 ## Why Yoichiba stands out
 
@@ -99,7 +99,7 @@ The address, 595-9 Uraderachō, places it in the tangle of narrow lanes just off
 
 ## Getting there
 
-Nakagyo Ward is Kyoto's most walkable central district, and Yoichiba is reachable without a car. The closest subway access is via the Karasuma Line or Tozai Line at Karasuma Oike Station, from which it's a manageable walk through the grid of streets east toward Kiyamachi and Pontocho. If you're coming from Kyoto Station, the Karasuma Line runs direct to Karasuma Oike in just a few stops, making a taxi largely unnecessary unless you're arriving late at night with luggage.
+Nakagyo Ward is Kyoto's most walkable central district, and Yoichiba is reachable without a car. The closest station is Kyoto-Kawaramachi on the Hankyu line, about five minutes away on foot. By subway, Kyoto Shiyakusho-mae on the Tozai Line is about 10 minutes away, and Karasuma Oike is about 15 minutes away through the grid of streets. If you're coming from Kyoto Station, the Karasuma Line runs direct to Karasuma Oike in just a few stops, making a taxi largely unnecessary unless you're arriving late at night with luggage.
 
 Visitors staying near Gion or the Kamogawa riverside can also walk over in 10–15 minutes, since the restaurant sits roughly between the river and the Nishiki Market corridor, one of the most pedestrian-friendly stretches in the city.
 

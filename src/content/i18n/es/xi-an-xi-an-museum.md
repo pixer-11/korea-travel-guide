@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-xi-an-museum
-srcHash: 'a9d78fe3e1f6'
+srcHash: '487393db4cf2'
 title: 'Museo de Xi''an: Guía de viaje (4.6★)'
 description: 'El Museo de Xi''an, en Youyi Xi Lu, en el distrito de Beilin, cerca de la Puerta Sur de la antigua muralla de la ciudad, es un museo gratuito y bien gestionado que abarca más de 3.000 años de historia de Xi''an, con el Templo Jianfu de la dinastía Tang y su Pequeña Pagoda del Ganso Salvaje como eje central, dentro del mismo parque. 4.6★ (210 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Museo de Xi''an, en Youyi Xi Lu, en el distrito de Beilin, cerca de la Puerta Sur de la antigua muralla de la ciudad, es un museo gratuito y bien gestionado que abarca más de 3.000 años de historia de Xi''an, con el Templo Jianfu de la dinastía Tang y su Pequeña Pagoda del Ganso Salvaje como eje central, dentro del mismo parque. Calcula entre 2 y 2,5 horas: alrededor de una hora en las salas y luego un paseo tranquilo por los jardines y los terrenos de la pagoda. Ve un día de semana por la mañana para tener los patios casi para ti antes de que lleguen los grupos turísticos.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Las mañanas de días de semana, poco después de la apertura, son las más tranquilas, antes de que suelan llegar los grupos turísticos más tarde en el día. Los fines de semana y los días festivos nacionales chinos hay notablemente más gente, tanto en las salas de exposición como en los jardines exteriores.
   - q: ¿Cómo llego desde la Torre de la Campana o el Barrio Musulmán?
-    a: Son unos 15-20 minutos en taxi o en coche compartido hacia el sur, hasta Youyi Xi Lu, en el distrito de Beilin. En metro, toma la Línea 2 o 3 hasta la estación de Xiaozhai, y luego un breve trayecto en taxi o una caminata de unos 20 minutos hacia el norte.
+    a: Son unos 15-20 minutos en taxi o en coche compartido hacia el sur, hasta Youyi Xi Lu, en el distrito de Beilin. En metro, toma la Línea 2 o 5 hasta la estación de Nanshaomen y camina unos 10 minutos.
   - q: ¿La Pequeña Pagoda del Ganso Salvaje está incluida en la misma visita?
     a: 'Sí: la pagoda y los terrenos de su jardín forman parte del mismo complejo que el museo, así que puedes ver ambos en una sola visita sin necesidad de planificar salidas separadas.'
 ---
@@ -28,7 +28,7 @@ Entras esperando un museo y sales habiendo recorrido un arco completo: cerámica
 
 El museo se encuentra en el número 72 de Youyi Xi Lu (友谊西路), en el distrito de Beilin, justo al sur y ligeramente al oeste de la antigua muralla de la ciudad; se llega fácilmente en taxi o en coche compartido desde la Torre de la Campana (Bell Tower) o el Barrio Musulmán (Muslim Quarter), en unos 15-20 minutos según el tráfico.
 
-Si usas el metro, la estación de Xiaozhai (Líneas 2 y 3) es la parada útil más cercana, seguida de un breve trayecto en taxi o una caminata de 20 minutos hacia el norte. Muchos visitantes combinan esta visita con el parque de la Pequeña Pagoda del Ganso Salvaje (Small Wild Goose Pagoda) propiamente dicho, ya que la pagoda está dentro de los mismos terrenos que el museo; no es necesario planearlos como dos salidas separadas.
+Si usas el metro, la estación de Nanshaomen (Líneas 2 y 5) es la parada más cercana, a unos 10 minutos a pie. Muchos visitantes combinan esta visita con el parque de la Pequeña Pagoda del Ganso Salvaje (Small Wild Goose Pagoda) propiamente dicho, ya que la pagoda está dentro de los mismos terrenos que el museo; no es necesario planearlos como dos salidas separadas.
 
 ## Qué ver dentro
 

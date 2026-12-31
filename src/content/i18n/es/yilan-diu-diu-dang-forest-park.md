@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yilan-diu-diu-dang-forest-park
-srcHash: 'a5bb6517b4cc'
+srcHash: '817fe5afed7a'
 title: 'Parque Forestal Diu Diu Dang: Guía de viaje de Yilan (4.2★)'
 description: 'El Parque Forestal Diu Diu Dang es una plaza gratuita, abierta las 24 horas, situada justo al lado de la estación de tren de Yilan, construida en torno a un dosel de "árboles" de acero y un tren de juguete suspendido que rinde homenaje al ilustrador de Yilan Jimmy Liao. 4.2★ (2,365 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Forestal Diu Diu Dang es una plaza gratuita, abierta las 24 horas, situada justo al lado de la estación de tren de Yilan, construida en torno a un dosel de "árboles" de acero y un tren de juguete suspendido que rinde homenaje al ilustrador de Yilan Jimmy Liao. Basta con dedicarle 20-30 minutos al llegar o salir de la estación. Los fines de semana entre las 7:00 y las 18:00 es cuando más gente hay, así que si pasas temprano por la mañana o por la noche tendrás el lugar casi para ti solo.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-Al salir de la estación de tren de Yilan, lo primero que llama la atención no es el follaje, sino el metal. Decenas de troncos de acero se despliegan en lo alto, ramificándose en un dosel que proyecta sombras a rayas sobre el pavimento. No es un parque en el sentido de zona verde, sino una escultura industrial que imita a un bosque, y el efecto funciona.
+Al salir de la estación de tren de Yilan, lo primero que llama la atención no es el follaje, sino el metal. Nueve árboles de acero se despliegan en lo alto, ramificándose en un dosel que proyecta sombras a rayas sobre el pavimento. No es un parque en el sentido de zona verde, sino una escultura industrial que imita a un bosque, y el efecto funciona.
 
 Si miras hacia arriba, encontrarás la gran atracción: un pequeño tren que parece volar entre las ramas, sostenido por raíles ocultos. Es un guiño a "Diu Diu Dang", una canción popular sobre la antigua línea ferroviaria, y también al ilustrador Jimmy Liao, cuyos libros ilustrados llenos de fantasía son motivo de orgullo local en Yilan.
 
@@ -28,7 +28,7 @@ Si miras hacia arriba, encontrarás la gran atracción: un pequeño tren que par
 
 El parque se encuentra justo en la plaza frontal de la estación de tren de Yilan, en la calle Yixing Road. Si llegas en tren desde Taipéi, con un trayecto de entre 1.5 y 2 horas según el servicio, lo tendrás delante al minuto de salir de la estación.
 
-Si vas en coche, busca aparcamiento cerca de la Sección 1 de Yixing Road, en la localidad de Daxin. Los autobuses procedentes de las estaciones de Songshan o Zhongxiao, en Taipéi, también te dejan a poca distancia a pie de la plaza.
+Si vas en coche, busca aparcamiento cerca de la Sección 1 de Yixing Road, en la localidad de Daxin. También hay autobuses a Yilan desde la Estación de Autobuses de Taipéi y la Estación de Autobuses del Ayuntamiento de Taipéi, y llegan a poca distancia a pie de la plaza.
 
 ## Qué ver y hacer
 

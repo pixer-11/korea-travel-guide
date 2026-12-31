@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: saadiyat-island-manarat-al-saadiyat
-srcHash: '6e52ba7df921'
+srcHash: '7afbd0d831dc'
 title: 'Manarat Al Saadiyat: guía de viaje de la isla de Saadiyat (4.6★)'
-description: 'Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla de Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un cine/teatro y muestras sobre los proyectos museísticos de Abu Dabi. 4.6★ (3,531 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla de Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un cine/teatro y muestras sobre los proyectos museísticos de Abu Dabi. Calcula entre 1 y 1.5 horas, más si hay alguna exposición importante en curso. Las mañanas de fin de semana entre las 10:00 y las 13:00 son las más tranquilas; evita la avalancha de las 16:00 a las 20:00, cuando llegan familias y aficionados a las galerías.
+description: 'Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla de Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un teatro y un auditorio, y estudios de arte y fotografía. 4.6★ (3,531 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla de Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un teatro y un auditorio, y estudios de arte y fotografía. Calcula entre 1 y 1.5 horas, más si hay alguna exposición importante en curso. Las mañanas de fin de semana entre las 10:00 y las 13:00 son las más tranquilas; evita la avalancha de las 16:00 a las 20:00, cuando llegan familias y aficionados a las galerías.
 faq:
   - q: ¿Cuánto tiempo debería pasar en Manarat Al Saadiyat?
-    a: Calcula entre 1 y 1.5 horas para las exhibiciones arquitectónicas permanentes más una muestra actual. Añade tiempo extra si hay una exposición itinerante importante o una proyección de cine.
+    a: Calcula entre 1 y 1.5 horas para una exposición en cartel. Añade tiempo extra si hay una exposición itinerante importante o una proyección de cine.
   - q: ¿Cuál es el horario de apertura?
     a: Manarat Al Saadiyat abre todos los días de la semana, incluidos los fines de semana, de 10:00 a 20:00, sin día de cierre semanal.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -20,15 +20,15 @@ faq:
 
 ## Por qué Manarat Al Saadiyat es importante
 
-Antes incluso de llegar al Louvre Abu Dabi (Louvre Abu Dhabi), este edificio bajo y blanco es donde se cuenta la historia cultural de la isla. "Manarat" significa "lugar de luz" en árabe, y el nombre le queda perfecto: las galerías están bañadas por ese tipo de luz diurna uniforme y difusa alrededor de la cual los arquitectos diseñan edificios enteros.
+Antes incluso de llegar al Louvre Abu Dabi (Louvre Abu Dhabi), este edificio bajo y blanco acoge buena parte de la cambiante programación artística de la isla. "Manarat" significa "lugar de luz" en árabe, y el nombre le queda perfecto: las galerías están bañadas por ese tipo de luz diurna uniforme y difusa alrededor de la cual los arquitectos diseñan edificios enteros.
 
-Es menos un museo en sí que una central desde donde se explica todo aquello en lo que Saadiyat se está convirtiendo. Al entrar encontrarás maquetas a escala de los museos emblemáticos del Distrito Cultural, junto con la exposición contemporánea que esté en cartel esa temporada.
+Es menos un museo en sí que un centro de exposiciones y de arte para la comunidad. Al entrar encontrarás la exposición que esté en cartel en sus galerías.
 
 ## Qué verás en realidad
 
-La pieza central permanente es la exposición sobre el plan maestro museístico de Saadiyat: maquetas arquitectónicas y renders del Louvre Abu Dabi, del futuro Museo Nacional Zayed (Zayed National Museum) y del Guggenheim Abu Dabi, todos exhibidos juntos bajo un mismo techo. Es el mejor lugar para entender de un solo vistazo cómo se conectan las ambiciones de la isla antes de visitar los edificios reales.
+No hay una pieza central permanente. Tres galerías albergan exposiciones temporales, y el edificio cuenta además con un estudio de fotografía, un estudio de arte, una cafetería, un auditorio de 250 butacas y un teatro de 100 butacas.
 
-Además, Manarat Al Saadiyat mantiene una rotación constante de:
+Manarat Al Saadiyat mantiene una rotación constante de:
 
 - Exposiciones itinerantes internacionales (fotografía, diseño, arte contemporáneo)
 - Muestras dedicadas a artistas emiratíes y de la región
@@ -47,7 +47,7 @@ Las puertas abren todos los días a las 10:00 y cierran a las 20:00, los siete d
 
 ## Cuánto tiempo dedicarle
 
-Entre una hora y noventa minutos alcanza para recorrer las exhibiciones arquitectónicas permanentes y una exposición actual a un ritmo cómodo. Suma tiempo si hay una gran muestra itinerante, una proyección de cine que te interese, o si visitas con niños a quienes atraigan los elementos interactivos.
+Entre una hora y noventa minutos alcanza para recorrer una exposición en cartel a un ritmo cómodo. Suma tiempo si hay una gran muestra itinerante, una proyección de cine que te interese, o si visitas con niños a quienes atraigan los elementos interactivos.
 
 La mayoría lo trata como un aperitivo o un complemento: una hora aquí antes o después de una visita más larga al Louvre Abu Dabi, que está justo al lado, en lugar de dedicarle una tarde entera por sí solo.
 
@@ -67,6 +67,6 @@ Algunos hábitos prácticos que vale la pena copiar:
 - Combina la visita con el Louvre Abu Dabi o con la playa, en lugar de tratarla como una salida aislada
 - Vístete pensando en el aire acondicionado fuerte del interior y el sol intenso en la zona de estacionamiento
 - El pago con tarjeta y móvil es lo habitual en los recintos de Abu Dabi; no es necesario llevar efectivo
-- No te apresures frente a las maquetas arquitectónicas cerca de la entrada: son la introducción más clara que encontrarás sobre el distrito museístico de la isla
+- Consulta qué hay en las galerías antes de ir, ya que las exposiciones son temporales
 
-El error más común de los visitantes es saltarse Manarat por completo para ir directo al Louvre Abu Dabi. Dado que es un lugar conocido y no un secreto, es normal encontrar a otros visitantes, pero el contexto que ofrece hace que el resto de los museos de Saadiyat cobren sentido, y merece la pena la breve parada de todos modos.
+El error más común de los visitantes es saltarse Manarat por completo para ir directo al Louvre Abu Dabi. Dado que es un lugar conocido y no un secreto, es normal encontrar a otros visitantes, pero sus exposiciones cambiantes pueden hacer que merezca la pena la breve parada.

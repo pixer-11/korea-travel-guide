@@ -37,7 +37,7 @@ place:
 tags:
   - "waitomo"
   - "park"
-quickAnswer: Otorohanga Kiwi House sits at 20 Alex Telfer Drive in Ōtorohanga, the town on State Highway 3 about 15 minutes' drive north of the Waitomo Caves. You get nocturnal kiwi houses, talks and feedings held through the day, and a large walk-through aviary set among paths and ponds. Allow one to two hours. It opens 9am–5pm, but check the official site before you go.
+quickAnswer: Otorohanga Kiwi House sits at 20 Alex Telfer Drive in Ōtorohanga, the town on State Highway 3 about 15 minutes' drive north of the Waitomo Caves. You get nocturnal kiwi houses, talks and feedings held through the day, and a large walk-through aviary set among paths and ponds. Allow one to two hours. It opens 9am–5pm daily except 25 December, with last admission at 4:15pm.
 faq:
   - q: How far is Otorohanga Kiwi House from the Waitomo Caves?
     a: It's in Ōtorohanga, roughly 16km north of Waitomo Caves village. That's about a 15-minute drive on State Highway 3, so it's easy to do both on the same day.
@@ -46,11 +46,12 @@ faq:
   - q: Will I actually see a kiwi?
     a: Your chances are good. The nocturnal houses reverse day and night, so the kiwi are active during visiting hours. Let your eyes adjust and wait quietly for a few minutes at each window.
   - q: What are the opening hours?
-    a: It's listed as 9am–5pm. Hours can change with the seasons and on holidays, so confirm on the official site before you travel.
+    a: It opens 9am–5pm every day except 25 December, and the last admission is at 4:15pm.
   - q: Can I take photos in the kiwi house?
     a: Flash, torches and bright screens aren't allowed because they disturb the birds. You can take photos freely on the outdoor paths and in the aviary.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Into the dark at midday
@@ -74,9 +75,9 @@ One to two hours covers it without rushing. Add time if you want to catch more t
 
 The Kiwi House is on Alex Telfer Drive in Ōtorohanga. The town is roughly 16km north of Waitomo Caves village, and the two pair naturally in a day. Most visitors drive State Highway 3, and the trip takes about 15 minutes from the caves. Hamilton is about an hour north.
 
-Without a car, the Northern Explorer train between Auckland and Wellington stops at Ōtorohanga. The town centre is compact, so you can easily walk the rest. Look out for the Kiwiana displays along the main street on the way.
+Without a car, the Northern Explorer train between Auckland and Wellington stops at Ōtorohanga on three days a week in each direction. Book ahead so that it stops, and note that it takes a summer holiday break (25 December 2026 to 11 January 2027). The town centre is compact, so you can easily walk the rest. Look out for the Kiwiana displays along the main street on the way.
 
-The gates open 9am–5pm. Wildlife parks change their hours with the seasons and on public holidays, though, so check the official site for this month's times. Arriving soon after opening leaves room to see the cave tours in the afternoon.
+The gates open 9am–5pm every day except 25 December, with last entry at 4:15pm. Arriving soon after opening leaves room to see the cave tours in the afternoon.
 
 ## Keeping quiet in the kiwi houses
 

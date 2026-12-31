@@ -64,40 +64,25 @@ place:
 tags:
   - chinatown
   - local market
-quickAnswer: >-
-  Chinatown Street Market runs along Smith Street and the surrounding shophouse
-  lanes in Singapore's Chinatown, open daily 9am–10pm. It's calmest on weekday
-  mornings between 9am and noon; weekends get packed from noon until close. Come
-  hungry: this stretch is street food and souvenir stalls, not a sit-down mall.
+quickAnswer: 'Chinatown Street Market runs along Smith Street and the surrounding shophouse lanes in Singapore''s Chinatown, open daily 9am–10pm. It''s calmest on weekday mornings between 9am and noon; weekends get packed from noon until close. Come hungry: this stretch mixes eateries and restaurants with souvenir shopping.'
 faq:
   - q: Where exactly is Chinatown Street Market?
-    a: >-
-      It's centered on Smith Street at 29 Smith St, Singapore 058943, inside
-      Singapore's Chinatown district, a short walk from Chinatown MRT station
-      (Exit A, North East Line).
+    a: It's centered on Smith Street at 29 Smith St, Singapore 058943, inside Singapore's Chinatown district, a short walk from Chinatown MRT station (Exit A, North East Line).
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 9am and noon are quietest. On weekends, the calm
-      window is shorter, roughly 9am to 11am, before crowds build.
+    a: Weekday mornings between 9am and noon are quietest. On weekends, the calm window is shorter, roughly 9am to 11am, before crowds build.
   - q: When should I avoid going?
-    a: >-
-      Skip weekend afternoons and evenings if you dislike crowds. Busiest hours
-      run from noon to closing (10pm) on Saturdays and Sundays.
+    a: Skip weekend afternoons and evenings if you dislike crowds. Busiest hours run from noon to closing (10pm) on Saturdays and Sundays.
   - q: How long should I spend here?
-    a: >-
-      An hour or two is enough to walk both sides of Smith Street, sample a few
-      food stalls, and browse souvenirs without rushing.
+    a: An hour or two is enough to walk both sides of Smith Street, try a few local dishes, and browse souvenirs without rushing.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Maxwell Food Centre is a block south for more hawker food, and the Buddha
-      Tooth Relic Temple and Sri Mariamman Temple are both within a short walk.
+    a: Maxwell Food Centre is a block south for more hawker food, and the Buddha Tooth Relic Temple and Sri Mariamman Temple are both within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 ## What you're walking into
 
-Smith Street is the spine of it: two rows of painted shophouses, red lanterns strung under canopies that shade the whole lane from sun and rain. Stalls sit shoulder to shoulder selling fried noodles, popiah, fish ball soup, and folding tables of magnets, fans, and silk pouches. At 4.4 stars across more than 2,600 reviews, it's one of the better-rated markets in the district, and it's well-known enough that "hidden" no longer applies here.
+Smith Street is the spine of it: two rows of painted shophouses, red lanterns strung under canopies that shade the whole lane from sun and rain. Souvenir stalls sit shoulder to shoulder with folding tables of magnets, fans, and silk pouches, while eateries and restaurants serve chicken rice, popiah and chendol. At 4.4 stars across more than 2,600 reviews, it's one of the better-rated markets in the district, and it's well-known enough that "hidden" no longer applies here.
 
 It's a short walk from Chinatown MRT (Exit A, North East Line) or Maxwell Food Centre a block south.
 
@@ -111,16 +96,16 @@ If you want photos of the empty lanterns and shopfronts, go before 11am. If you 
 
 ## Eating without wasting the trip
 
-Street food here is grab-and-go, not sit-down. Order at the stall window, pay there, and eat standing or perched on the narrow curb benches some vendors set out.
+The open-air hawker stalls of the old Chinatown Food Street on Smith Street closed in 2021, so plan on ordering at an eatery or restaurant.
 
 Worth hunting for:
 
-- Fried carrot cake (chai tow kway) from the older stalls near the Pagoda Street end
-- Popiah, made fresh to order rather than pre-rolled
-- Fish ball or bak kut teh soup stalls for something hot on a humid afternoon
+- Chicken rice, a local favourite
+- Popiah, the local fresh spring roll
+- Chendol for something cold on a humid afternoon
 - Dried fruit and preserved snack stalls for souvenirs that pack flat
 
-Portions are small by design, so treat it as a grazing crawl across three or four stalls rather than one big meal.
+For more hawker food, walk on to Maxwell Food Centre.
 
 ## Buying souvenirs without overpaying yourself in time
 

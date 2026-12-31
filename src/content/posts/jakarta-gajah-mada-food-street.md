@@ -64,7 +64,7 @@ quickAnswer: >-
   through nearby Glodok or Pancoran for dessert.
 faq:
   - q: How do I get to Gajah Mada Food Street without a car?
-    a: Take a Gojek or Grab ride-hail directly to Jl. Gajah Mada No. 83, or ride the KRL Commuterline to Jakarta Kota Station and continue by taxi or app-based ride (about 10–15 minutes depending on traffic).
+    a: Take a Gojek or Grab ride-hail directly to Jl. Gajah Mada No. 83, or ride the KRL Commuterline to Sawah Besar or Mangga Besar station, each a little over 1km to the east, and continue by taxi or app-based ride.
   - q: How much does a meal cost here?
     a: It's listed as mid-range, so expect moderate food-court pricing — more than a street warung but less than a full sit-down restaurant. Confirm current prices at each stall since vendors set their own menus.
   - q: What's the best time to visit?
@@ -74,7 +74,7 @@ faq:
   - q: What else is nearby?
     a: The food street sits at the edge of Jakarta's historic Glodok and Pancoran Chinatown district, walkable for temple visits, old shophouses, and additional street-food stops before or after your meal.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Gajah Mada Food Street Matters
@@ -85,7 +85,7 @@ With a 4.5 rating from close to 2,900 reviews, it's firmly established on Jakart
 
 ## Getting There
 
-The site sits directly on Jl. Gajah Mada, one of West Jakarta's major arterial roads, making it easy to reach by car, taxi, or ride-hailing app (Gojek/Grab), which is how most visitors arrive given Jakarta's traffic patterns and the lack of a direct rail stop at the door. The closest heavy-rail option is Jakarta Kota Station, a hub for both KRL Commuterline trains and the historic old-town area, roughly a 10–15 minute drive depending on traffic.
+The site sits directly on Jl. Gajah Mada, one of West Jakarta's major arterial roads, making it easy to reach by car, taxi, or ride-hailing app (Gojek/Grab), which is how most visitors arrive given Jakarta's traffic patterns and the lack of a direct rail stop at the door. The closest KRL Commuterline stations are Sawah Besar and Mangga Besar, each a little over 1km to the east; Jakarta Kota Station, the hub for the historic old-town area, is about 2km to the north.
 
 If you're coming from the TransJakarta busway network, corridors running along Gajah Mada/Hayam Wuruk drop passengers within walking distance. Given the road's one-way traffic flow and limited street parking, ride-hailing drop-off directly at the entrance is usually the least stressful option.
 

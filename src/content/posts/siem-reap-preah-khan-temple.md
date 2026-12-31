@@ -1,6 +1,6 @@
 ---
 title: 'Preah Khan Temple: Siem Reap Travel Guide (4.8★)'
-description: Preah Khan Temple sits about 3km north of Angkor Thom in the Siem Reap temple complex, open daily 7am–6:30pm. 4.8★ (3,749 reviews). What visitors say, hours, and tips.
+description: Preah Khan Temple sits just northeast of Angkor Thom in the Siem Reap temple complex, open daily 7am–6:30pm. 4.8★ (3,749 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -58,7 +58,7 @@ place:
 tags:
   - siem reap
   - Preah Khan
-quickAnswer: Preah Khan Temple sits about 3km north of Angkor Thom in the Siem Reap temple complex, open daily 7am–6:30pm. It's calmest on weekdays, any time from 8am to 6pm, so skip the classic sunrise rush and go mid-morning instead. Budget 45–75 minutes to walk its long, jungle-choked corridors, and avoid weekend hours between 9am and 5pm when tour groups peak.
+quickAnswer: Preah Khan Temple sits just northeast of Angkor Thom in the Siem Reap temple complex, open daily 7am–6:30pm. It's calmest on weekdays, any time from 8am to 6pm, so skip the classic sunrise rush and go mid-morning instead. Budget 45–75 minutes to walk its long, jungle-choked corridors, and avoid weekend hours between 9am and 5pm when tour groups peak.
 faq:
   - q: How do I get to Preah Khan Temple from Siem Reap town?
     a: It's about a 20-25 minute tuk-tuk or car ride north through the Angkor Archaeological Park, usually combined with Neak Pean and Ta Som on the Grand Circuit route.
@@ -101,7 +101,7 @@ Because the site is open until 6:30pm daily, a late-afternoon visit also gives y
 
 ## Getting there and combining it with other temples
 
-Preah Khan sits north of Angkor Thom and the Northern Group of temples, making it a natural pairing with Neak Pean and Ta Som on the "Grand Circuit" tuk-tuk route. Most drivers include it as a stop rather than a standalone trip.
+Preah Khan sits northeast of Angkor Thom, making it a natural pairing with Neak Pean and Ta Som on the "Grand Circuit" tuk-tuk route. Most drivers include it as a stop rather than a standalone trip.
 
 You'll need the multi-day Angkor Pass to enter, the same ticket that covers Angkor Wat, Bayon, and Ta Prohm; there's no separate admission for Preah Khan. Confirm current pass prices and entry rules before you go, since these are adjusted periodically.
 

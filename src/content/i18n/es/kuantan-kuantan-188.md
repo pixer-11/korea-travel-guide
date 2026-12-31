@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuantan-kuantan-188
-srcHash: '2e53a5f4f6d2'
+srcHash: 'b2950fe3d6cc'
 title: 'Kuantan 188: Guía de viaje (4,5★)'
 description: 'Kuantan 188 es la torre de observación y el centro de ocio junto al río, ubicado en Jalan Besar, a orillas del río Kuantan, en la capital del estado de Pahang. 4,5★ (3.563 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Kuantan 188 es la torre de observación y el centro de ocio junto al río, situado en Jalan Besar, a orillas del río Kuantan, en la capital del estado de Pahang. Para una visita más tranquila, conviene ir entre semana, cuando la afluencia de gente se mantiene baja desde la apertura, a las 10:00, hasta las 23:00; los fines de semana, en cambio, es mejor evitar el tramo de más ajetreo, entre las 18:00 y las 23:00. Calcule una hora o dos para la visita, más si se queda a cenar junto al agua.
@@ -30,7 +30,7 @@ No se trata de un rincón tranquilo y desconocido de Kuantan. Es, más bien, uno
 
 ## Cómo llegar
 
-Kuantan 188 está en Jalan Besar, en pleno centro de la ciudad, a poca distancia a pie de la principal zona comercial de Kuantan y del área de Indera Mahkota.
+Kuantan 188 está en Jalan Besar, en pleno centro de la ciudad, a poca distancia a pie de las antiguas casas-tienda de Jalan Besar y del paseo fluvial de Kuantan (Kuantan Waterfront).
 
 La mayoría de los visitantes llega de una de estas formas:
 
@@ -38,11 +38,11 @@ La mayoría de los visitantes llega de una de estas formas:
 - En taxi desde la terminal de autobuses de Kuantan Sentral, un trayecto de unos 10-15 minutos
 - A pie, si ya se aloja cerca del paseo fluvial o de las tiendas de Jalan Besar
 
-Kuantan no cuenta con línea de tren, así que los autobuses y Grab son los que resuelven prácticamente todos los desplazamientos por la ciudad.
+El East Coast Rail Link da servicio a Kuantan desde el 12 de diciembre de 2026, en la estación KotaSAS, fuera del centro. Dentro de la ciudad, los autobuses y Grab son los que resuelven prácticamente todos los desplazamientos.
 
 ## Qué ver y hacer
 
-La torre de observación es la gran atracción: se puede subir para disfrutar de una panorámica sobre la desembocadura del río Kuantan, los tejados de la ciudad y, en las tardes despejadas, el mar al fondo.
+La torre de observación es la gran atracción: se puede subir en el ascensor de cristal para disfrutar de una panorámica sobre la desembocadura del río Kuantan, los tejados de la ciudad y, en las tardes despejadas, el mar al fondo.
 
 A los pies de la torre, la zona ribereña se llena de:
 

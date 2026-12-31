@@ -45,7 +45,7 @@ quickAnswer: >-
   curious about local produce.
 faq:
   - q: How do I get to Tiong Bahru Market?
-    a: Take the East-West Line to Tiong Bahru Station, Exit A, then walk about 10 minutes through the estate. Taxis and ride-hailing can drop you directly outside on Seng Poh Road.
+    a: Take the Thomson–East Coast Line to Havelock Station, about 5 minutes away on foot, or the East-West Line to Tiong Bahru Station, Exit A, then walk about 10 minutes through the estate. Taxis and ride-hailing can drop you directly outside on Seng Poh Road.
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings around 7:30–9am have the freshest food. If you can't make breakfast, try the early-afternoon lull between roughly 2–4pm, and avoid weekend lunch peaks.
   - q: How much should I budget for a meal?
@@ -56,7 +56,7 @@ faq:
     a: Yes, even a quick walk-through is worthwhile to see butchers, fishmongers and produce vendors in action. Go before mid-morning while stalls are still fully stocked.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Tiong Bahru Market matters
@@ -69,7 +69,7 @@ Downstairs, vendors hack up fish, stack mangosteens and sell cut chicken to gran
 
 The market sits at 30 Seng Poh Road, in the heart of the low-rise Tiong Bahru estate.
 
-- **Nearest MRT**: Tiong Bahru Station (East-West Line), Exit A, about a 10-minute walk through the estate's Art Deco housing blocks.
+- **Nearest MRT**: Havelock Station (Thomson–East Coast Line), about a 5-minute walk; Tiong Bahru Station (East-West Line), Exit A, is about 10 minutes away through the estate's Art Deco housing blocks.
 - **Alternative**: taxis and ride-hailing drop directly on Seng Poh Road, right outside.
 - Pair the trip with a wander through Tiong Bahru's famous flat blocks and independent bookshops nearby.
 

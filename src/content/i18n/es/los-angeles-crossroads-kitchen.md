@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: los-angeles-crossroads-kitchen
-srcHash: 'f9b5656a6b76'
+srcHash: '211f020a97e2'
 title: 'Crossroads Kitchen: dónde comer en Los Ángeles (4.6★)'
-description: 'Crossroads Kitchen es un restaurante vegano de autor en Melrose Avenue, en West Hollywood, conocido por sus platos de inspiración italiana a base de plantas, sus cócteles de autor y un comedor que parece más un bistró italiano de categoría que un café health-food. 4.6★ (2,344 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: 'Crossroads Kitchen es un restaurante vegano de autor en Melrose Avenue, en West Hollywood, conocido por sus platos de inspiración italiana a base de plantas, sus cócteles de autor y un comedor que parece más un bistró italiano de categoría que un café health-food. Ve a cenar entre semana para evitar la avalancha del fin de semana, y reserva con antelación: es un lugar reconocido, no un secreto por descubrir. El almuerzo es de 11:30am a 2:30pm (sábado y domingo desde las 10:30am) y la cena desde las 5:30pm la mayoría de las noches.'
+description: 'Crossroads Kitchen es un restaurante vegano de autor en Melrose Avenue, en Los Ángeles, conocido por sus platos de inspiración italiana a base de plantas, sus cócteles de autor y un comedor que parece más un bistró italiano de categoría que un café health-food. 4.6★ (2,344 reseñas): qué opinan los visitantes, horarios y consejos.'
+quickAnswer: 'Crossroads Kitchen es un restaurante vegano de autor en Melrose Avenue, en Los Ángeles, conocido por sus platos de inspiración italiana a base de plantas, sus cócteles de autor y un comedor que parece más un bistró italiano de categoría que un café health-food. Ve a cenar entre semana para evitar la avalancha del fin de semana, y reserva con antelación: es un lugar reconocido, no un secreto por descubrir. El almuerzo es de 11:30am a 2:30pm (sábado y domingo desde las 10:30am) y la cena desde las 5:30pm la mayoría de las noches.'
 faq:
   - q: ¿Necesito reserva para ir a Crossroads Kitchen?
     a: Se recomienda encarecidamente, sobre todo para las cenas de fin de semana. Es un restaurante conocido y con mucha afluencia, y si llegas sin reserva te arriesgas a una larga espera en la barra.
@@ -22,7 +22,7 @@ faq:
 
 No esperas que un restaurante vegano se sienta así. Crossroads Kitchen, ubicado en un edificio bajo sobre Melrose Avenue, te recibe con una iluminación tenue en tonos ámbar, una barra de mármol y el murmullo suave de conversaciones entre cócteles.
 
-Cofundado con el respaldo del chef Tal Ronnen, ha construido su reputación demostrando que la alta cocina a base de plantas no necesita anunciarse a sí misma. El menú se lee como el de un local ítalo-americano de categoría —pastas caseras, panes planos cocinados a la leña, una barra de mariscos crudos— hasta que notas que todo en él es vegano.
+Fundado en 2013 por el chef y propietario Tal Ronnen, ha construido su reputación demostrando que la alta cocina a base de plantas no necesita anunciarse a sí misma. El menú se lee como el de un local ítalo-americano de categoría —pastas caseras, panes planos cocinados a la leña, una barra de mariscos crudos— hasta que notas que todo en él es vegano.
 
 Ese es el truco. No estás aquí por "comida vegana". Estás aquí por buena comida que, además, resulta ser vegana.
 

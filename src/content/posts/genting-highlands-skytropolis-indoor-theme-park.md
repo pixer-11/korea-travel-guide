@@ -55,7 +55,7 @@ quickAnswer: >-
   11am opening or after 7pm to dodge the school-holiday crush.
 faq:
   - q: What are the opening hours for Skytropolis?
-    a: It's open 11am–9pm Sunday through Friday, and 11am–10pm on Saturdays. Always double-check current hours before you go, since resort schedules can shift around holidays.
+    a: It's open 11am–9pm Sunday through Friday, and 11am–10pm on Saturdays, public holidays and school holidays. Always double-check current hours before you go, since resort schedules can shift around holidays.
   - q: When is the quietest time to visit?
     a: Weekday mornings right at the 11am opening are typically calmest. On Saturdays, the extra hour after 7pm before the 10pm close also sees shorter queues.
   - q: How do I get to Skytropolis?
@@ -66,7 +66,7 @@ faq:
     a: Yes, it's fully indoor and climate-controlled, making it one of the best options at Genting Highlands when the summit is fogged in or rainy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Skytropolis exists
@@ -96,7 +96,7 @@ The ceiling's projected sky and the surrounding faux-cityscape facades give the 
 
 ## When to go
 
-Skytropolis runs 11am to 9pm most days, staying open until 10pm on Saturdays. Weekday mornings right at opening tend to be calmest, before school groups and day-trippers from Kuala Lumpur arrive around midday.
+Skytropolis runs 11am to 9pm most days, staying open until 10pm on Saturdays, public holidays and school holidays. Weekday mornings right at opening tend to be calmest, before school groups and day-trippers from Kuala Lumpur arrive around midday.
 
 Weekends and Malaysian school holidays bring the heaviest crowds, especially from early afternoon onward. If you can only visit on a Saturday, use that extra evening hour, after 7pm the queues for the bigger rides noticeably thin out as families head to dinner.
 

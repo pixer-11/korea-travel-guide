@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kenting-kenting-national-forest-recreation-area
-srcHash: 'b8587dffd397'
+srcHash: 'e18bcb269c0b'
 title: 'Área Recreativa del Bosque Nacional de Kenting: Guía de Viaje (4,7★)'
-description: 'El Área Recreativa del Bosque Nacional de Kenting es un parque de piedra caliza y selva a las puertas de Kenting Village, abierto todos los días de 8:00 a 17:00, que se recorre mejor en 2-3 horas por sus pasarelas elevadas entre cuevas de roca coralina y túneles de raíces de baniano. 4,7★ (2.249 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Área Recreativa del Bosque Nacional de Kenting es un parque de piedra caliza y selva a las puertas de Kenting Village, abierto todos los días de 8:00 a 17:00, que se recorre mejor en 2-3 horas por sus pasarelas elevadas entre cuevas de roca coralina y túneles de raíces de baniano. Conviene ir un día entre semana, o antes de las 9:00 los fines de semana, para evitar la afluencia de autobuses turísticos que se concentra entre las 10:00 y las 16:00. Use calzado con buen agarre, ya que el terreno kárstico resulta resbaladizo e irregular incluso en los senderos señalizados.
+description: 'El Área Recreativa del Bosque Nacional de Kenting es un parque de piedra caliza y selva en lo alto, sobre Kenting Village, abierto de 8:00 a 17:00 todos los días salvo la víspera del Año Nuevo Lunar, que se recorre mejor en 2-3 horas por sus pasarelas elevadas entre cuevas de roca coralina y túneles de raíces de baniano. 4,7★ (2.249 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Área Recreativa del Bosque Nacional de Kenting es un parque de piedra caliza y selva en lo alto, sobre Kenting Village, abierto de 8:00 a 17:00 todos los días salvo la víspera del Año Nuevo Lunar, que se recorre mejor en 2-3 horas por sus pasarelas elevadas entre cuevas de roca coralina y túneles de raíces de baniano. Conviene ir un día entre semana, o antes de las 9:00 los fines de semana, para evitar la afluencia de autobuses turísticos que se concentra entre las 10:00 y las 16:00. Use calzado con buen agarre, ya que el terreno kárstico resulta resbaladizo e irregular incluso en los senderos señalizados.
 faq:
   - q: ¿Cuánto tiempo se necesita para visitar el Área Recreativa del Bosque Nacional de Kenting?
     a: Conviene reservar entre 2 y 3 horas para recorrer el circuito principal de pasarelas, explorar las cuevas y llegar hasta el Mirador de High Point sin prisas.
   - q: ¿Cuál es el momento más tranquilo para visitar el parque?
     a: Entre semana el ambiente es tranquilo durante todo el horario de apertura, de 8:00 a 17:00. Los fines de semana conviene llegar entre las 8:00 y las 9:00, porque después, entre las 10:00 y las 16:00, se llena de grupos turísticos.
   - q: ¿Cómo se llega sin coche?
-    a: Se puede caminar entre 15 y 20 minutos desde la mayoría de los alojamientos de Kenting Village, o tomar el autobús Kenting Express o los autobuses locales del condado de Pingtung hasta Kenting Village y subir a pie hasta la entrada, en Gongyuan Road.
+    a: Tome el autobús local 8248 hasta la parada Kenting Park (墾丁公園). Si llega en el Kenting Express, cambie a este autobús en el arco de entrada de Kenting. A pie son unos 4 km de carretera cuesta arriba desde el arco.
   - q: ¿Qué conviene llevar puesto o en la mochila?
     a: Es recomendable usar calzado cerrado y con buen agarre, ya que los tramos de piedra caliza y roca coralina pueden resultar resbaladizos incluso donde hay pasarelas. También conviene llevar agua, porque la sombra escasea en los tramos abiertos.
   - q: ¿Es apto para niños pequeños o cochecitos?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-Esto no es un parque de playa: es piedra caliza coralina elevada, cubierta de raíces de baniano y selva húmeda. Hace millones de años aquí había un arrecife; hoy es un bosque de higueras aferradas a afloramientos kársticos, horadado de cuevas que se atraviesan caminando.
+Esto no es un parque de playa: es piedra caliza coralina elevada, cubierta de raíces de baniano y selva húmeda. Esto fue en su día un arrecife; hoy es un bosque de higueras aferradas a afloramientos kársticos, horadado de cuevas que se atraviesan caminando.
 
 La recompensa está en el contraste: a diez minutos de las tiendas de surf y el mercado nocturno de Kenting, uno se encuentra de pronto bajo un dosel tan denso que la luz se vuelve verde, con cigarras tan ruidosas que ahogan cualquier conversación.
 
@@ -28,7 +28,7 @@ La recompensa está en el contraste: a diez minutos de las tiendas de surf y el 
 
 El parque es un circuito de pasarelas y escalones de piedra que serpentea entre varios puntos con nombre propio, no un simple sendero hacia un único mirador.
 
-- **La Cueva Yin-Yang** y la **Cueva de las Hadas**, cavernas de piedra caliza que se atraviesan a pie, frescas y con goteo incluso a mediodía
+- **La Cueva del Dragón Plateado** y la **Cueva de las Hadas**, cavernas de piedra caliza que se atraviesan a pie, frescas y con goteo incluso a mediodía
 - Enormes **sistemas de raíces de baniano** que han engullido la roca, algunos tan antiguos que forman arcos naturales
 - Un **mirador en High Point**, con una vista poco común sobre el Canal de Bashi y, en días despejados, hacia el Pacífico
 - Tramos de roca coralina en bruto bajo los pies, porosa y afilada allí donde la pasarela cede paso a la superficie natural
@@ -37,15 +37,15 @@ Conviene reservar entre dos y tres horas si se quiere ver las cuevas, subir hast
 
 ## Cómo llegar
 
-El parque se encuentra justo en el extremo sur de Kenting Village, en Gongyuan Road, lo bastante cerca como para llegar caminando desde la mayoría de los alojamientos de Kenting en 15–20 minutos.
+El parque se encuentra en Gongyuan Road, en las colinas sobre Kenting Village, a unos 4 km de carretera cuesta arriba desde el arco de entrada de Kenting.
 
-Quienes vengan desde Hengchun o Kaohsiung pueden tomar el autobús Kenting Express o los autobuses locales del condado de Pingtung, ambos con parada en Kenting Village; desde la parada de autobús solo hay que subir una breve cuesta hasta la entrada. Las motocicletas son el medio de transporte más habitual entre residentes y visitantes en este tramo de la península, y junto a la entrada hay aparcamiento para quienes viajen en coche.
+El autobús local 8248 llega hasta la parada Kenting Park (墾丁公園), la del parque. Se puede tomar en la estación de transbordo de autobuses de Hengchun o, si se viene desde Kaohsiung, cambiar a él en el arco de entrada de Kenting. Las motocicletas son el medio de transporte más habitual entre residentes y visitantes en este tramo de la península, y junto a la entrada hay aparcamiento para quienes viajen en coche.
 
 No existe conexión de metro ni de tren tan al sur: Kaohsiung es el principal nodo de transporte más cercano, a unas dos horas por carretera.
 
 ## Cuándo ir
 
-El parque mantiene un horario estable todos los días, de 8:00 a 17:00, sin día de cierre semanal, así que conviene planear la visita según la afluencia de público y no según el calendario.
+El parque mantiene un horario estable, de 8:00 a 17:00, sin día de cierre semanal. Sí cierra la víspera del Año Nuevo Lunar (el 5 de febrero en 2027). Así que conviene planear la visita según la afluencia de público y no según el calendario.
 
 Entre semana el ambiente se mantiene tranquilo durante toda la jornada. Los fines de semana la situación cambia: todo se llena rápido en cuanto llegan los autobuses turísticos, y entre las 10:00 y las 16:00 las pasarelas se sienten realmente congestionadas.
 
@@ -60,7 +60,7 @@ Se trata de una parada muy conocida y muy visitada dentro del circuito de Kentin
 - **Vaya temprano o entre semana.** El horario más tranquilo es cualquier día laborable durante todo el horario de apertura, o la franja de 8:00 a 9:00 los fines de semana, antes de que lleguen los grupos turísticos.
 - **Pague en la entrada.** La tarifa de acceso suele cobrarse en efectivo o con tarjeta en una taquilla atendida; conviene llevar billetes pequeños de dólares taiwaneses (NT$) por si fallan los datáfonos.
 - **Use calzado adecuado.** Los tramos de roca coralina se pulen y resbalan con facilidad, especialmente después de la lluvia; las chanclas suelen ser un error muy común aquí.
-- **No se apresure en las cuevas.** La Cueva Yin-Yang y la Cueva de las Hadas son los tramos que la gente suele pasar por alto: conviene ir despacio, ya que los ojos necesitan un momento para adaptarse a la oscuridad.
-- **Combínelo con el pueblo.** La mayoría de los visitantes complementa la visita con un paseo por la calle principal de Kenting después: está lo bastante cerca como para hacer ambas cosas en una sola tarde sin necesidad de mover la motocicleta.
+- **No se apresure en las cuevas.** La Cueva del Dragón Plateado y la Cueva de las Hadas son los tramos que la gente suele pasar por alto: conviene ir despacio, ya que los ojos necesitan un momento para adaptarse a la oscuridad.
+- **Combínelo con el pueblo.** La mayoría de los visitantes complementa la visita con un paseo por la calle principal de Kenting después: ambos lugares están a unos 10 minutos entre sí, así que caben en una sola tarde.
 
 El error más frecuente entre quienes visitan el lugar por primera vez es tratarlo como una simple parada fotográfica de camino a la playa. Si se dedican las dos horas completas, se entiende de verdad por qué tiene una valoración tan alta.

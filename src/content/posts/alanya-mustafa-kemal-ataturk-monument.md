@@ -72,7 +72,7 @@ faq:
       and the marina are all within easy walking or short-taxi distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -84,9 +84,9 @@ It's a small stop, but a genuinely well-regarded one, locals and visitors alike 
 
 ## Getting there
 
-The monument sits in the Güller Pınarı neighborhood, directly on the seafront road that runs beneath Alanya Castle.
+The monument sits in the Güller Pınarı neighborhood, on the eastern edge of central Alanya.
 
-If you're staying anywhere along Alanya's central beach strip or near the harbor, you can walk here in minutes. The boulevard itself is flat, paved, and shaded in patches by palms, so it's an easy add-on to a stroll toward the marina or the old town.
+If you're staying anywhere along Alanya's central beach strip or near the harbor, you can walk here in minutes. The seafront boulevard is flat, paved, and shaded in patches by palms, so it's an easy add-on to a stroll toward the marina or the old town.
 
 Taxis and dolmuş minibuses running the coastal route pass close by. There's no admission, no gate, and no set hours. It's part of the open streetscape, accessible around the clock.
 

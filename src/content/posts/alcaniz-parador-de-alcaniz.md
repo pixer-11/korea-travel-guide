@@ -1,9 +1,6 @@
 ---
 title: 'Parador de Alcañiz: Travel Guide'
-description: >-
-  Parador de Alcañiz is a 12th-century Calatravan castle-monastery turned hotel,
-  perched on La Almunia hill directly above the town of Alcañiz in Teruel
-  province, about a 90-minute drive from Zaragoza.
+description: Parador de Alcañiz is a 12th-century Calatravan castle-monastery turned hotel, perched on Pui Pinos hill directly above the town of Alcañiz in Teruel province, about a 90-minute drive from Zaragoza.
 country: Spain
 region: Alcañiz
 category: hidden-gem
@@ -44,14 +41,7 @@ place:
 tags:
   - alcañiz
   - hidden gem
-quickAnswer: >-
-  Parador de Alcañiz is a 12th-century Calatravan castle-monastery turned hotel,
-  perched on La Almunia hill directly above the town of Alcañiz in Teruel
-  province, about a 90-minute drive from Zaragoza. It's well-known rather than a
-  secret find, so book your room and dinner table ahead, and aim to arrive in
-  late afternoon to catch the stone turning gold before the sunset crowds gather
-  at the lookout terrace. Rooms run mid-range to on the pricier side for the
-  region, and the hilltop location means you'll want a car.
+quickAnswer: Parador de Alcañiz is a 12th-century Calatravan castle-monastery turned hotel, perched on Pui Pinos hill directly above the town of Alcañiz in Teruel province, about a 90-minute drive from Zaragoza. It's well-known rather than a secret find, so book your room and dinner table ahead, and aim to arrive in late afternoon to catch the stone turning gold before the sunset crowds gather at the lookout terrace. Rooms run mid-range to on the pricier side for the region, and the hilltop location means you'll want a car.
 faq:
   - q: How do I get to Parador de Alcañiz without a car?
     a: It's difficult. The hotel sits on a hill outside town, so if you arrive by bus in central Alcañiz, take a short taxi ride up rather than walking with luggage.
@@ -65,7 +55,7 @@ faq:
     a: The old town of Alcañiz, a 15–20 minute walk or short drive downhill, has the Plaza de España, the Lonja exchange building, and the Ayuntamiento worth an hour or two of exploring.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -75,13 +65,13 @@ You don't need to be a guest to feel the pull of the place; you can simply walk 
 
 ## Getting there
 
-Alcañiz sits in Teruel province, roughly 90 minutes by car from Zaragoza and about the same from Tarragona on the coast, via the A-222 and N-232 roads. There's no train station in town with direct high-speed service, so almost everyone arrives by car. A rented one is genuinely the practical choice here, since the Parador sits on La Almunia hill on the edge of town, a steep, signposted climb up from the old quarter that isn't realistic on foot with luggage.
+Alcañiz sits in Teruel province, roughly 90 minutes by car from Zaragoza and about the same from Tarragona on the coast, via the A-222 and N-232 roads. There's no train station in town with direct high-speed service, so almost everyone arrives by car. A rented one is genuinely the practical choice here, since the Parador sits on Pui Pinos hill on the edge of town, a steep, signposted climb up from the old quarter that isn't realistic on foot with luggage.
 
 If you're coming by intercity bus from Zaragoza or Teruel city, you'll land in the town center and need a short taxi ride up to the castle. Once you're up there, the panorama does the convincing: red-tiled rooftops, the Baroque collegiate church of Santa María la Mayor, and the dry, ochre hills of the Bajo Aragón stretching out below.
 
 ## What to see and do
 
-The building itself is the attraction. Wander the courtyard where the old cloister arches still stand, and look up at the octagonal Torre del Homenaje, the keep that dominates the skyline for miles. Inside, the hotel has kept coffered ceilings, heavy wooden beams, and thick stone archways rather than smoothing them into anonymous luxury, the lobby and social rooms read more like a small museum you're allowed to sit in.
+The building itself is the attraction. Wander the courtyard where the old cloister arches still stand, and look up at the square Torre del Homenaje, the keep that dominates the skyline for miles. Inside, the hotel has kept coffered ceilings, heavy wooden beams, and thick stone archways rather than smoothing them into anonymous luxury, the lobby and social rooms read more like a small museum you're allowed to sit in.
 
 The restaurant serves regional Aragonese cooking, served in a dining room with those same vaulted ceilings. There's a garden terrace for a slower coffee or drink, with views over the valley that are worth timing for the last hour of daylight. Down in Alcañiz proper, a 15–20 minute walk or short drive away, the Plaza de España is anchored by the Lonja (old exchange) and the Ayuntamiento, both worth an hour of wandering before or after your stay.
 

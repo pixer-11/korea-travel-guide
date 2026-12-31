@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-riccarton-house-and-bush
-srcHash: 'ae85d493b666'
+srcHash: 'b8ff8091592e'
 title: 'Riccarton House and Bush: guía de viaje de Christchurch (4.6★)'
 description: 'En el 16 Kahu Road de Fendalton, a unos 3km al oeste del centro de Christchurch, Riccarton House and Bush reúne una casa de colonos histórica y un reducto de bosque nativo. 4.6★ (2,319 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 16 Kahu Road de Fendalton, a unos 3km al oeste del centro de Christchurch, Riccarton House and Bush reúne una casa de colonos histórica y un reducto de bosque nativo. El recinto abre de 6am–7pm, y el circuito por la pasarela entre los kahikatea se completa en una media hora. Salvo que le interese el mercado de productores del sábado, conviene evitar los fines de semana de 8am a 2pm, que es cuando más gente acude.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Puedo ir con mi perro?
     a: No se admiten perros dentro del vallado antidepredadores que rodea el bosque. En cuanto a las praderas abiertas, consulte las normas en los carteles de la entrada.
   - q: ¿Se puede visitar el interior de Riccarton House?
-    a: Sí, mediante visitas guiadas, aunque la casa también se alquila para celebraciones. Como los horarios de las visitas cambian, consulte la web de Riccarton Bush Trust antes de ir.
+    a: Sí, mediante visitas guiadas, que hay que reservar, aunque la casa también se alquila para celebraciones. Como los horarios de las visitas cambian, consulte la web de Riccarton Bush Trust antes de ir.
 ---
 
 ## Un bosque más antiguo que la ciudad
@@ -42,11 +42,11 @@ La historia de los colonos se cuenta a través de dos edificios. El más antiguo
 
 Riccarton House, en cambio, se fue ampliando por etapas entre 1856 y 1900. Lo que empezó como granja acabó convertido en una imponente casa de dos plantas, cuyas galerías miran a unas praderas que descienden hasta el río Avon (Ōtākaro). Si el bosque ha llegado hasta hoy es porque la familia Deans impidió que se talara.
 
-El interior de la casa puede verse en visitas guiadas y también acoge bodas y otras celebraciones. Antes de organizar su visita en torno a ella, consulte en la web de Riccarton Bush Trust los horarios vigentes.
+El interior de la casa puede verse en visitas guiadas, que hay que reservar, y también acoge bodas y otras celebraciones. Antes de organizar su visita en torno a ella, consulte en la web de Riccarton Bush Trust los horarios vigentes.
 
 ## La aglomeración del mercado del sábado
 
-Los sábados por la mañana, las praderas se llenan con los puestos del mercado de productores de Riccarton (Riccarton Farmers Market). Se venden productos locales, café, bollería y desayunos calientes, y para muchas familias de Christchurch la visita es un ritual semanal. Nada que ver con el bosque silencioso que encontrará entre semana.
+Los sábados por la mañana, las praderas se llenan con los puestos del mercado de productores de Christchurch (Christchurch Farmers Market). Se venden productos locales, café, bollería y desayunos calientes, y para muchas familias de Christchurch la visita es un ritual semanal. Nada que ver con el bosque silencioso que encontrará entre semana.
 
 Es este mercado el que marca la afluencia de público. La franja de más gente en Riccarton House and Bush va de 8am a 2pm los fines de semana, y es también cuando más cuesta aparcar. Si lo que le atrae es el mercado, venga a esas horas; si prefiere disfrutar de las aves y la pasarela en soledad, evítelas.
 

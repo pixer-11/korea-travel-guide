@@ -68,31 +68,20 @@ quickAnswer: >-
   your best bet for breathing room.
 faq:
   - q: How do I get to Itsasmuseum Bilbao?
-    a: >-
-      It's on Ramón de la Sota Kaia in Abando, a 15–20 minute riverside walk
-      south from the Guggenheim, or reachable via the Euskotran tram stop near
-      Euskalduna Palace or San Mamés metro station (Lines 1 and 2).
+    a: It's on Ramón de la Sota Kaia in Abando, a 15–20 minute riverside walk west from the Guggenheim, or reachable via the Euskotran tram stop near Euskalduna Palace or San Mamés metro station (Lines 1 and 2).
   - q: What are the opening hours?
-    a: 'Tuesday to Sunday, 11am–7pm. It''s closed all day Monday.'
+    a: Tuesday to Sunday, 11am–7pm. It's closed all day Monday.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 60–90 minutes, longer if you want to fully explore the outdoor dry
-      dock and read the exhibits on the ría's industrial history.
+    a: Budget 60–90 minutes, longer if you want to fully explore the outdoor dry dock and read the exhibits on the ría's industrial history.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends stay busy throughout the full 11am–7pm window, so a weekday,
-      ideally not long after the 11am opening, is your best chance for a quieter
-      visit.
+    a: Weekends stay busy throughout the full 11am–7pm window, so a weekday, ideally not long after the 11am opening, is your best chance for a quieter visit.
   - q: What else is nearby?
-    a: >-
-      The Guggenheim Museum and the Euskalduna Congress Centre are both within a
-      short riverside walk, making it easy to combine Itsasmuseum with a broader
-      afternoon along the ría.
+    a: The Guggenheim Museum and the Euskalduna Congress Centre are both within a short riverside walk, making it easy to combine Itsasmuseum with a broader afternoon along the ría.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
-You reach it by following the river, not a street sign. Walk south along the Ría de Bilbao past the Guggenheim's titanium curves, past the Deusto footbridge, and the buildings start to change character, glass towers give way to cranes, dry docks, and rusted ironwork left exactly where the shipwrights left it. This is the old Euskalduna shipyard, once one of the busiest builders of steel-hulled ships on Spain's Atlantic coast, and it's where Itsasmuseum makes its home.
+You reach it by following the river, not a street sign. Walk west along the Ría de Bilbao past the Guggenheim's titanium curves, past the Deusto footbridge, and the buildings start to change character, glass towers give way to cranes, dry docks, and rusted ironwork left exactly where the shipwrights left it. This is the old Euskalduna shipyard, once one of the busiest builders of steel-hulled ships on Spain's Atlantic coast, and it's where Itsasmuseum makes its home.
 
 The setting does half the storytelling before you've bought a ticket. Outside, the museum spills into an open-air dry dock. A genuine graving dock you can walk down into, its concrete walls rising around you the way they once rose around hulls under construction. Tugboats and fishing vessels sit in dry berth at odd, dramatic angles, close enough to touch the rivets. It's a strange, quiet feeling to stand at the bottom of a dock built for ships and realize you're now standing where the waterline used to be.
 

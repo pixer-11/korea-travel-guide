@@ -19,35 +19,19 @@ heroImage:
 place:
   id: ChIJDxP0NcFbXz4ReEEm2egacAI
   name: Al Noor Island
-  address: >-
-    89MM+RRC Khalid Lagoon، Buhairah - Corniche Road - Al Majaz 1 - Al Majaz -
-    Sharjah - United Arab Emirates
+  address: 89MM+RRC Khalid Lagoon، Buhairah - Corniche Road - Al Majaz 1 - Al Majaz - Sharjah - United Arab Emirates
   rating: 4.4
   userRatingsTotal: 3664
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=175669972845347192&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=175669972845347192&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.3343834
   lng: 55.3848622
   phone: +971 6 506 7000
-  openingHours:
-    - 'Monday: 9:00 AM – 11:00 PM'
-    - 'Tuesday: 9:00 AM – 11:00 PM'
-    - 'Wednesday: 9:00 AM – 11:00 PM'
-    - 'Thursday: 9:00 AM – 11:00 PM'
-    - 'Friday: 9:00 AM – 11:00 PM'
-    - 'Saturday: 9:00 AM – 11:00 PM'
-    - 'Sunday: 9:00 AM – 11:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - sharjah
   - top attraction
-quickAnswer: >-
-  Al Noor Island sits in Khalid Lagoon on Buhairah Corniche in central Sharjah,
-  a short walk or taxi ride from Al Majaz Waterfront. Budget 1.5–2.5 hours to
-  walk the boardwalk, browse the book pavilion, wander the butterfly house, and
-  see the scattered modern art installations. Go in the late afternoon or early
-  evening, especially in cooler months (October–April), when the light and
-  temperature both work in your favor.
+quickAnswer: Al Noor Island sits in Khalid Lagoon on Buhairah Corniche in central Sharjah, a short walk or taxi ride from Al Majaz Waterfront. Budget 1.5–2.5 hours to walk the boardwalk, browse the book pavilion, wander the butterfly house, and see the scattered modern art installations. Go in the late afternoon or early evening, especially in cooler months (October–April), when the light and temperature both work in your favor, but see the butterfly house before it closes at 6pm.
 faq:
   - q: How do I get to Al Noor Island?
     a: It's located in Khalid Lagoon off Buhairah Corniche Road at Al Majaz 1 in Sharjah. Taxi or ride-hailing apps are the easiest options since no direct bus route serves the entrance bridge; from Dubai, expect a 30–45 minute drive.
@@ -61,7 +45,7 @@ faq:
     a: Al Majaz Waterfront sits directly across the lagoon, with its own fountain shows and casual restaurants, making it an easy pairing before or after visiting the island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-18'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -78,8 +62,8 @@ Once you're on Buhairah Corniche, the island's entrance bridge and ticket booth 
 
 ## What to see and do
 
-- **Butterfly House**: A climate-controlled glasshouse filled with free-flying tropical butterflies among dense planting. The centerpiece most visitors come for, and best photographed in the softer light of morning or late afternoon.
-- **Book Pavilion (I Wish House)**: A geodesic-style structure with tiered bookshelves and reading nooks, popular for photos as much as reading.
+- **Butterfly House**: A climate-controlled glasshouse filled with free-flying tropical butterflies among dense planting. Open 9am to 6pm, it's the centerpiece most visitors come for, best photographed in the softer light of morning or late afternoon.
+- **Literature Pavilion**: A blossom-shaped open seating area for writers and book lovers, popular for photos as much as reading.
 - **Modern art installations**: Scattered sculptures and art pieces line the walking paths, several designed to interact with light or water.
 - **Cafe and lagoon-view seating**: A spot to pause with a coffee or light snack while looking back across Khalid Lagoon toward the city skyline.
 - **Playground**: A dedicated children's play area makes this workable as a family stop, not just a couples' or solo outing.

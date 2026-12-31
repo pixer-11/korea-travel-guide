@@ -69,7 +69,7 @@ faq:
     a: Bayon sits inside Angkor Thom, within walking distance of the Terrace of the Elephants, the Terrace of the Leper King, and Baphuon temple, all sharing the same walled city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Bayon stops people mid-step
@@ -80,7 +80,7 @@ It sits dead center of the walled city of Angkor Thom, and nothing else at Angko
 
 ## Getting there
 
-Bayon is inside Angkor Thom, about 1.5km north of Angkor Wat itself. Most visitors arrive by tuk-tuk or private driver as part of a wider Angkor Archaeological Park loop. Bayon is usually your first stop after you enter through the South Gate, lined with giant stone figures pulling a naga serpent.
+Bayon is inside Angkor Thom, a little over 3km north of Angkor Wat itself. Most visitors arrive by tuk-tuk or private driver as part of a wider Angkor Archaeological Park loop. Bayon is usually your first stop after you enter through the South Gate, lined with giant stone figures pulling a naga serpent.
 
 You'll need the Angkor Pass, sold at the official ticket centre outside town, not at the temple gate. A photograph is compulsory for three-day and seven-day passes but not for a one-day pass. Bikes are common too; the road in from Siem Reap is flat and shaded in parts by the old forest canopy.
 

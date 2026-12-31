@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manchester-st-peter-s-square
-srcHash: '24bfbea464d9'
+srcHash: 'a85899db7086'
 title: 'St. Peter''s Square: guía de viaje de Mánchester (4.6★)'
 description: 'Rodeada por la cúpula de la Biblioteca Central, la Ampliación del Ayuntamiento y el Cenotafio, St. Peter''s Square es la gran plaza cívica del centro de Mánchester y la atraviesa la parada de Metrolink con más tráfico de la ciudad. Valoración de 4.6★ (2,858 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Rodeada por la cúpula de la Biblioteca Central, la Ampliación del Ayuntamiento y el Cenotafio, St. Peter's Square es la gran plaza cívica del centro de Mánchester. Por ella pasa la parada de Metrolink con más tráfico de la ciudad. Permanece abierta a todas horas y todos los días. Para recorrer la plaza y sus monumentos bastan 30 minutos, pero conviene reservar 90 si se quiere entrar en la biblioteca.
@@ -20,7 +20,7 @@ faq:
 
 ## Piedra, tranvías y una rotonda
 
-Esta plaza tiene vida propia a diario. Los tranvías se deslizan sobre el pavimento de granito claro, los oficinistas la cruzan camino de Oxford Street y el lado norte lo ocupa el tambor curvo de piedra de Portland de la Biblioteca Central (Central Library). Proyectada por E. Vincent Harris, la biblioteca se inauguró en 1934. No hay quien no fotografíe su rotonda con columnata.
+Esta plaza tiene vida propia a diario. Los tranvías se deslizan sobre el pavimento de granito claro, los oficinistas la cruzan camino de Oxford Street y el lado oeste lo ocupa el tambor curvo de piedra de Portland de la Biblioteca Central (Central Library). Proyectada por E. Vincent Harris, la biblioteca se inauguró en 1934. No hay quien no fotografíe su rotonda con columnata.
 
 Detrás se encuentra la Ampliación del Ayuntamiento (Town Hall Extension), también obra de Harris, que comunica con el edificio neogótico de Alfred Waterhouse, el Ayuntamiento de Mánchester (Manchester Town Hall), situado en Albert Square. Al sur cierran la plaza los modernos bloques acristalados de One St Peter's Square y Two St Peter's Square. Gracias a la remodelación de la década de 2010, el espacio se abrió y hoy se percibe como una amplia explanada, no como un cruce de calles.
 

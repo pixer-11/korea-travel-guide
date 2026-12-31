@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kampong-glam-telok-blangah-hill-park
-srcHash: 'fb7ff358277b'
+srcHash: '29a11b9b3c66'
 title: 'Telok Blangah Hill Park: Guía de viaje de Singapur (4,6★)'
 description: 'Telok Blangah Hill Park se ubica en la cresta sur de Singapur, cerca de Mount Faber y HarbourFront, y merece un desvío si buscas vistas de la ciudad y del puerto sin las multitudes de Sentosa. 4,6★ (2.590 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: Telok Blangah Hill Park se ubica en la cresta sur de Singapur, cerca de Mount Faber y HarbourFront, y merece un desvío si buscas vistas de la ciudad y del puerto sin las multitudes de Sentosa. Está abierto las 24 horas, y los fines de semana la franja más tranquila va de las 7 a las 9 de la mañana, antes de que lleguen los grupos de caminantes y los picnics a media mañana. Reserva entre 1,5 y 2 horas para recorrer la cresta, cruzar hacia Mount Faber Park por el paseo elevado entre copas de árboles y contemplar el perfil urbano desde Henderson Waves.
+quickAnswer: Telok Blangah Hill Park se ubica en la cresta sur de Singapur, cerca de Mount Faber y HarbourFront, y merece un desvío si buscas vistas de la ciudad y del puerto sin las multitudes de Sentosa. Está abierto las 24 horas, y los fines de semana la franja más tranquila va de las 7 a las 9 de la mañana, antes de que lleguen los grupos de caminantes y los picnics a media mañana. Reserva entre 1,5 y 2 horas para recorrer la cresta, cruzar Henderson Waves hasta Mount Faber Park y contemplar el perfil urbano por el camino.
 faq:
   - q: ¿Dónde está Telok Blangah Hill Park?
     a: En la cresta sur de Singapur, cerca de HarbourFront y Mount Faber. Desde el centro de la ciudad hay que contar entre 25 y 30 minutos en MRT o en taxi.
   - q: ¿Cómo se llega en transporte público?
-    a: Hay que tomar el MRT hasta la estación HarbourFront (línea Circle o North East) y caminar cuesta arriba hacia el parque, ya que no existe ninguna estación directamente dentro de él.
+    a: Hay que tomar la línea Circle hasta la estación Telok Blangah, la más cercana al parque, y caminar cuesta arriba. HarbourFront (líneas Circle y North East) queda más lejos, pero es un punto de partida habitual para la caminata por los Southern Ridges.
   - q: ¿Cuándo hay menos gente?
     a: Los fines de semana, la franja de 7 a 9 de la mañana es la más tranquila antes de que aumente la afluencia; después el parque se mantiene concurrido desde media mañana hasta las 11 de la noche.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -22,13 +22,13 @@ faq:
 
 Telok Blangah Hill Park se encuentra en la cresta sur de Singapur, cerca de HarbourFront y Mount Faber, a una media hora larga en taxi o en MRT más una caminata desde el centro de la ciudad.
 
-Conviene planteárselo como una excursión de medio día y no como un paseo después del almuerzo. La estación de MRT más cercana es HarbourFront (líneas Circle y North East), desde la cual el parque queda a una breve caminata cuesta arriba.
+Conviene planteárselo como una excursión de medio día y no como un paseo después del almuerzo. La estación de MRT más cercana es Telok Blangah (línea Circle), desde la cual se sube a pie hasta el parque.
 
 ## Lo que realmente ofrecen las 34 hectáreas
 
 Este es uno de los tres parques enlazados que forman los Southern Ridges, una columna verde que baja desde Mount Faber hasta Telok Blangah y continúa hacia Kent Ridge. El terreno ondula en lugar de ser plano, así que hay que esperar subidas suaves entre selva tropical secundaria.
 
-Por el camino se atraviesan tramos de árboles de lluvia altísimos, algún vestigio de la era colonial y claros donde el dosel se abre hacia el puerto. La estructura emblemática es el Sky Garden, una torre mirador que te eleva por encima de las copas de los árboles para ofrecer una vista despejada del puerto y del mar al fondo.
+Por el camino se atraviesan tramos de árboles de lluvia altísimos, algún vestigio de la era colonial y claros donde el dosel se abre hacia el puerto. El rincón emblemático es el Terrace Garden, una serie de terrazas semicirculares en lo alto de la colina con una vista de 360 grados de Singapur.
 
 Al caer la noche, esa misma vista se llena de las luces de los buques portacontenedores y el resplandor de Sentosa a lo lejos. Es uno de los pocos puntos de la ciudad donde se puede ver, en un mismo plano, el perfil urbano y las rutas de navegación.
 
@@ -44,7 +44,7 @@ Es recomendable calzar zapatos que no importe sudar, ya que incluso los tramos c
 
 El parque permanece abierto las 24 horas, todos los días, así que no hay horario de cierre que condicione la visita. Los fines de semana, las mañanas suelen ser más tranquilas, antes de que aumenten el calor del día y los grupos de caminantes.
 
-La afluencia crece de forma constante desde media mañana y hasta la noche los fines de semana, ya que los paseos entablados y las plataformas de observación están iluminados y son populares entre corredores nocturnos y fotógrafos. Si se quiere disfrutar de la vista del Sky Garden sin otros trípodes en el encuadre, la mejor opción es ir temprano por la mañana.
+La afluencia crece de forma constante desde media mañana y hasta la noche los fines de semana, ya que los paseos entablados y las plataformas de observación están iluminados y son populares entre corredores nocturnos y fotógrafos. Si se quiere disfrutar de la vista del Terrace Garden sin otros trípodes en el encuadre, la mejor opción es ir temprano por la mañana.
 
 Entre semana, las mañanas suelen ser aún más tranquilas, aunque no existen datos tan precisos sobre las horas de menor afluencia en días laborables como los hay para los fines de semana.
 
@@ -61,6 +61,6 @@ El error más común entre los visitantes es tratarlo como una parada rápida. C
 
 ## Cómo volver
 
-Si se ha recorrido toda la cresta hasta Mount Faber, el teleférico de bajada hacia HarbourFront o Sentosa ayuda a aliviar las rodillas. De lo contrario, hay que desandar el camino hasta Telok Blangah Hill Park y tomar un taxi o un servicio de transporte compartido desde el punto de acceso vial más cercano, ya que las estaciones de MRT se encuentran en los extremos de la cresta y no en su punto medio.
+Si se ha recorrido toda la cresta hasta Mount Faber, el teleférico de bajada hacia HarbourFront o Sentosa ayuda a aliviar las rodillas. De lo contrario, hay que desandar el camino hasta Telok Blangah Hill Park y bajar a pie hasta la estación de MRT Telok Blangah o tomar un taxi o un servicio de transporte compartido desde el punto de acceso vial más cercano.
 
 Conviene tener en cuenta el trayecto de regreso dentro de la planificación del día si se piensa volver al centro de la ciudad para cenar, porque no es un desplazamiento corto.

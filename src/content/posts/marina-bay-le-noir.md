@@ -1,9 +1,6 @@
 ---
 title: 'Le Noir: Where to Eat in Marina Bay'
-description: >-
-  Le Noir is a moody, art-filled bar-restaurant inside The Shoppes at Marina Bay
-  Sands (unit #01-84), best booked for a pre- or post-dinner cocktail and small
-  plates rather than a full sit-down meal.
+description: 'Le Noir is a live-music bar and restaurant on the waterfront promenade at The Shoppes at Marina Bay Sands (unit #01-84), good for cocktails and sharing plates or a full meal.'
 country: Singapore
 region: Marina Bay
 category: restaurant
@@ -40,43 +37,25 @@ place:
 tags:
   - marina bay
   - local restaurant
-quickAnswer: >-
-  Le Noir is a moody, art-filled bar-restaurant inside The Shoppes at Marina Bay
-  Sands (unit #01-84), best booked for a pre- or post-dinner cocktail and small
-  plates rather than a full sit-down meal. With a 4.8 rating across more than
-  3,000 reviews, it's well-known rather than a secret find, so reserve ahead and
-  aim for an early evening slot if you want a quieter table.
+quickAnswer: 'Le Noir is a live-music bar and restaurant on the waterfront promenade at The Shoppes at Marina Bay Sands (unit #01-84), good for cocktails and sharing plates or a full meal. With a 4.8 rating across more than 3,000 reviews, it''s well-known rather than a secret find, so reserve ahead and aim for an early evening slot if you want a quieter table.'
 faq:
   - q: How do I get to Le Noir by public transport?
-    a: >-
-      Take the MRT to Bayfront Station (Circle or Downtown line) and follow the
-      underground link directly into The Shoppes at Marina Bay Sands, then head
-      to unit #01-84 on the first floor.
+    a: 'Take the MRT to Bayfront Station (Circle or Downtown line) and follow the underground link directly into The Shoppes at Marina Bay Sands, then head to unit #01-84 on the first floor.'
   - q: Do I need a reservation?
-    a: >-
-      It's strongly recommended, especially Friday and Saturday evenings, since
-      Le Noir is a well-known bar within the Marina Bay Sands complex and tables
-      fill quickly during peak hours.
+    a: It's strongly recommended, especially Friday and Saturday evenings, since Le Noir is a well-known bar within the Marina Bay Sands complex and tables fill quickly during peak hours.
   - q: What's the best time to visit for a quieter experience?
-    a: >-
-      Early evening on a weeknight, roughly 6 to 7:30pm, tends to be calmer than
-      the later, livelier weekend bar crowd.
+    a: Early evening on a weeknight, roughly 6 to 7:30pm, tends to be calmer than the later, livelier weekend bar crowd.
   - q: Is Le Noir more of a bar or a restaurant?
-    a: >-
-      It functions as both — a cocktail-forward bar with an elaborate
-      presentation style, plus a small-plates and dinner menu, so it works for a
-      quick drink or a longer meal.
+    a: 'It functions as both: a cocktail bar with live bands every night, plus a full food menu, so it works for a quick drink or a longer meal.'
   - q: What else is nearby to combine with a visit?
-    a: >-
-      The ArtScience Museum, the Sands SkyPark, and the nightly Spectra light
-      show along the waterfront are all within walking distance.
+    a: The ArtScience Museum, the Sands SkyPark, and the nightly Spectra light show along the waterfront are all within walking distance.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Le Noir sits inside the sprawling retail and dining complex at Marina Bay Sands, but it doesn't feel like a mall restaurant. The interior leans into a dark, theatrical aesthetic (think black lacquer, gold accents, oversized floral installations, and moody lighting) that has made it a favorite backdrop for photos as much as for the food and drink itself.
+Le Noir sits inside the sprawling retail and dining complex at Marina Bay Sands, but it doesn't feel like a mall restaurant. The room mixes wood, marble and touches of gold, a setting that is as much a draw as the food and drink itself.
 
 The venue functions primarily as a bar with a substantial small-plates and dinner menu, which makes it flexible: drop in for a single cocktail, or settle in for a longer evening of shared dishes. A 4.8 rating from over 3,000 reviews is a strong signal for a venue this size, and it reflects consistency rather than a one-off trend.
 
@@ -88,7 +67,7 @@ If you're coming from the Marina Bay financial district or Gardens by the Bay, i
 
 ## What to see and eat
 
-The menu blends European small plates with a cocktail list built around theatrical presentation: smoke, dry ice and elaborate garnishes are part of the draw here, not just the drinks themselves. Expect a mix of shareable bites suited to grazing over a few hours: charcuterie-style boards, seafood small plates, and a selection of steaks and pastas for those wanting a fuller meal.
+The menu blends European small plates with a cocktail list built around theatrical presentation: smoke, dry ice and elaborate garnishes are part of the draw here, not just the drinks themselves. Expect a mix of shareable bites suited to grazing over a few hours: flatbreads, seafood small plates, and a selection of steaks and pastas for those wanting a fuller meal.
 
 The bar program is the headline act, with signature cocktails often built to be visually striking as well as well-balanced. Because Le Noir is inside the Marina Bay Sands complex, it pairs naturally with a night that also includes the Sands SkyPark, the casino floor, or a stroll along the waterfront promenade toward the Merlion and the Helix Bridge.
 
@@ -100,8 +79,8 @@ Early evening, roughly 6 to 7:30pm, comes before the after-dinner and late-night
 
 Le Noir is well-known within Singapore's bar scene, not an under-the-radar spot, so treat it accordingly: book a table in advance, especially for weekend evenings, rather than assuming walk-in seating will be available. Payment is almost always by card or mobile wallet, cash is rarely used at bars in this complex, and service charge plus GST is typically already added to the bill, so additional tipping isn't expected or customary in Singapore.
 
-The most common mistake visitors make is arriving without a reservation on a Friday or Saturday night and being turned away or facing a long wait; calling or booking online ahead of time avoids this entirely. Dress code leans smart-casual to elevated. This isn't a beachwear or flip-flops venue given its location inside a luxury retail complex. If you're mainly after the visual drama of the space, consider going for a single cocktail during a quieter weekday slot rather than committing to a full dinner during peak hours, which lets you experience the design and drinks program without competing for a table.
+The most common mistake visitors make is arriving without a reservation on a Friday or Saturday night and being turned away or facing a long wait; calling or booking online ahead of time avoids this entirely. Smart casual is the vibe indoors, while casual clothes are welcome at the outdoor tables. If you're mainly after the visual drama of the space, consider going for a single cocktail during a quieter weekday slot rather than committing to a full dinner during peak hours, which lets you experience the design and drinks program without competing for a table.
 
 ## Nearby to pair with your visit
 
-After Le Noir, the ArtScience Museum and the Marina Bay Sands infinity pool viewing deck (accessible with a ticket if you're not staying at the hotel) are both a short walk away, as is the nightly Spectra light-and-water show along the waterfront, which runs at scheduled evening times and is worth timing your dinner around if you want to catch it afterward.
+After Le Noir, the ArtScience Museum and the Sands SkyPark Observation Deck (accessible with a ticket) are both a short walk away, as is the nightly Spectra light-and-water show along the waterfront, which runs at scheduled evening times and is worth timing your dinner around if you want to catch it afterward.

@@ -1,9 +1,6 @@
 ---
 title: 'ION Sky: Orchard Road Travel Guide'
-description: >-
-  ION Sky is the free-to-access (with mall spend or registration) observation
-  deck on the 56th floor of ION Orchard mall, giving a 360-degree view over
-  Orchard Road, the Botanic Gardens, and the downtown skyline.
+description: ION Sky is the viewing level on floors 55 and 56 of ION Orchard mall, open from noon to 4pm, with panoramic views over Orchard Road, the Botanic Gardens, and the downtown skyline.
 country: Singapore
 region: Orchard Road
 category: attraction
@@ -20,11 +17,10 @@ heroImage:
 place:
   id: ChIJRW8Hwo0Z2jEREk5x5tk4JIg
   name: ION Sky
-  address: '2 Orchard Turn, Singapore 238801'
+  address: 2 Orchard Turn, Singapore 238801
   rating: 4.6
   userRatingsTotal: 3285
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9810028396845026834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9810028396845026834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.304052
   lng: 103.83176700000001
@@ -33,60 +29,35 @@ place:
     weekdayQuiet:
       - 12
       - 13
-    weekendBusy:
-      - 13
-      - 14
-      - 15
-      - 16
-      - 17
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
+    weekendBusy: [13, 14, 15]
     venueId: ven_67494a346b743578356b4552456a325a306f77483857524a496843
   phone: +65 6238 8228
   openingHours:
-    - 'Monday: 12:00 PM – 12:00 AM'
-    - 'Tuesday: 12:00 PM – 12:00 AM'
-    - 'Wednesday: 12:00 PM – 12:00 AM'
-    - 'Thursday: 12:00 PM – 12:00 AM'
-    - 'Friday: 12:00 PM – 12:00 AM'
-    - 'Saturday: 12:00 PM – 12:00 AM'
-    - 'Sunday: 12:00 PM – 12:00 AM'
+    - 'Monday: 12:00 PM – 4:00 PM'
+    - 'Tuesday: 12:00 PM – 4:00 PM'
+    - 'Wednesday: 12:00 PM – 4:00 PM'
+    - 'Thursday: 12:00 PM – 4:00 PM'
+    - 'Friday: 12:00 PM – 4:00 PM'
+    - 'Saturday: 12:00 PM – 4:00 PM'
+    - 'Sunday: 12:00 PM – 4:00 PM'
+  hoursSource: https://www.ionorchard.com/en/ion-sky.html
 tags:
   - orchard road
   - top attraction
-quickAnswer: ION Sky is the free-to-access (with mall spend or registration) observation deck on the 56th floor of ION Orchard mall, giving a 360-degree view over Orchard Road, the Botanic Gardens, and the downtown skyline. Go on a clear late afternoon to catch sunset sliding into the city lights, and budget 30–45 minutes since it's compact. Access is via a dedicated lift lobby inside the mall. Check current entry requirements before you go, as ION periodically changes the redemption process.
+quickAnswer: ION Sky is the viewing level on floors 55 and 56 of ION Orchard mall, open from noon to 4pm, with panoramic views over Orchard Road, the Botanic Gardens, and the downtown skyline. Go on a clear day, and budget 30–45 minutes since it's compact. Access is via a dedicated lift lobby inside the mall. A same-day ION Orchard receipt above a minimum spend gets you a welcome drink there.
 faq:
   - q: How do I get to ION Sky?
-    a: >-
-      Take the MRT to Orchard station (North-South or Thomson-East Coast Line),
-      which connects directly into ION Orchard's basement. From there, head to
-      the dedicated ION Sky lift lobby, separate from the mall's regular lifts.
-  - q: How much does it cost to visit ION Sky?
-    a: >-
-      Access has typically been linked to a minimum spend or redemption at ION
-      Orchard's customer service, rather than a simple ticket price, and the
-      process has changed over time. Check ION Orchard's official information
-      for the current admission method before visiting.
+    a: Take the MRT to Orchard station (North-South or Thomson-East Coast Line), which connects directly into ION Orchard's basement. From there, head to the dedicated ION Sky lift lobby, separate from the mall's regular lifts.
+  - q: What does a same-day ION Orchard receipt get you?
+    a: Show a same-day ION Orchard receipt above a minimum spend and you get a complimentary welcome drink at ION Sky from Atico Lounge, one per receipt and per shopper each day, subject to availability.
   - q: How long should I spend at ION Sky?
-    a: >-
-      Most visitors cover the full loop and exhibits in 30 to 45 minutes, since
-      it's one continuous observation deck rather than a large multi-floor
-      attraction.
+    a: Most visitors cover the full loop and exhibits in 30 to 45 minutes, since it's one continuous observation deck rather than a large multi-floor attraction.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon into early evening on a weekday, so you catch daylight
-      views transitioning into the city lights while avoiding the heavier
-      weekend foot traffic.
+    a: A clear weekday afternoon, before the 4pm close, so you avoid the heavier weekend foot traffic.
   - q: What else is nearby?
-    a: >-
-      ION Orchard itself for shopping and dining, Emerald Hill's conserved
-      shophouses a short walk away, and the Singapore Botanic Gardens further
-      along Orchard/Napier Road.
+    a: ION Orchard itself for shopping and dining, Emerald Hill's conserved shophouses a short walk away, and the Singapore Botanic Gardens further along Orchard/Napier Road.
 aiGenerated: true
-updatedDate: '2026-10-16'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -111,13 +82,13 @@ The exhibits woven into the walkway cover Singapore's evolution as a trading and
 
 ## When to go
 
-Late afternoon into early evening is the strongest window: you get daylight views of the greenery and street grid, then watch the transition into the city's evening lights without needing a second visit. Weekday afternoons tend to be calmer than weekend late-afternoons, when both shoppers and sunset-chasers converge. Midday visits under Singapore's strong equatorial sun can wash out photos through the glass, so early evening generally gives better contrast and cooler indoor temperatures too.
+Visits are in daylight, so pick a clear day for the best view of the greenery and street grid. Weekday afternoons tend to be calmer than weekend ones, when shoppers converge. Singapore's strong midday sun can wash out photos through the glass, so the later part of the opening hours may suit your camera better.
 
 ## How to visit like a local
 
-Since ION Sky is well-known rather than a niche find, the practical challenge is timing around crowds rather than discovering it. Weekday late afternoons (around 4–6pm) tend to be quieter than weekends, when visiting the deck is often bundled with a day of shopping along Orchard Road. Entry has historically been tied to a minimum spend or redemption at ION Orchard's customer service counter rather than a straightforward ticket booth, and the exact process has changed over the years, confirm the current admission or registration method on the mall's official channels before heading up, rather than assuming a walk-up ticket price.
+Since ION Sky is well-known rather than a niche find, the practical challenge is timing around crowds rather than discovering it. Weekdays tend to be quieter than weekends, when visiting the deck is often bundled with a day of shopping along Orchard Road. Read the mall's ION Sky page before heading up, rather than assuming a walk-up ticket price.
 
-Dress for air-conditioning. The deck and lift lobby are climate-controlled and can feel cold after Orchard Road's humidity. Photography is the main activity, so if you're visiting near sunset, expect a brief cluster of visitors near the west-facing windows and be ready to wait a minute for a clear shot rather than jostle for position. The most common visitor mistake is treating it as a long outing. Pair it with lunch or shopping in ION Orchard itself, since the deck alone doesn't need more than three-quarters of an hour.
+Dress for air-conditioning. The deck and lift lobby are climate-controlled and can feel cold after Orchard Road's humidity. Photography is the main activity, so be ready to wait a minute at a popular window for a clear shot rather than jostle for position. The most common visitor mistake is treating it as a long outing. Pair it with lunch or shopping in ION Orchard itself, since the deck alone doesn't need more than three-quarters of an hour.
 
 Payment throughout ION Orchard is standard Singapore retail practice: cards and mobile pay (PayNow, Apple/Google Pay) are widely accepted, with tipping not customary anywhere in the mall.
 

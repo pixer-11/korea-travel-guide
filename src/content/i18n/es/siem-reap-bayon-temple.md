@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-bayon-temple
-srcHash: 'b171b4ae452f'
+srcHash: 'c328a83e4254'
 title: 'Templo de Bayon: Guía de Viaje de Siem Reap (4,8★)'
 description: 'El templo de Bayon se encuentra en el centro exacto de Angkor Thom, en Siem Reap, y abre todos los días de 7:30 a 17:30; es uno de los monumentos más visitados del complejo de Angkor, así que conviene evitar la aglomeración de fin de semana entre las 9:00 y las 16:00. 4,8★ (15.110 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo de Bayon se encuentra en el centro exacto de Angkor Thom, en Siem Reap, y abre todos los días de 7:30 a 17:30; es uno de los monumentos más visitados del complejo de Angkor, así que conviene evitar la aglomeración de fin de semana entre las 9:00 y las 16:00. Reserve entre 60 y 90 minutos para recorrer las galerías decoradas con relieves y contemplar los 200 o más rostros de piedra. La terraza superior está cerrada por restauración desde 2020, así que, al llegar, pregunte al personal qué niveles están abiertos. Las primeras horas de la mañana o la hora previa al cierre son los mejores momentos para encontrar menos gente y una luz más suave.
@@ -26,7 +26,7 @@ Se alza justo en el centro de la ciudad amurallada de Angkor Thom, y no hay nada
 
 ## Cómo llegar
 
-Bayon está dentro de Angkor Thom, a unos 1,5 km al norte de Angkor Wat. La mayoría de los visitantes llega en tuk-tuk o con conductor privado, como parte de un recorrido más amplio por el Parque Arqueológico de Angkor: Bayon suele visitarse justo después de entrar por la Puerta Sur, flanqueada por enormes figuras de piedra que tiran de una serpiente naga.
+Bayon está dentro de Angkor Thom, a algo más de 3 km al norte de Angkor Wat. La mayoría de los visitantes llega en tuk-tuk o con conductor privado, como parte de un recorrido más amplio por el Parque Arqueológico de Angkor: Bayon suele visitarse justo después de entrar por la Puerta Sur, flanqueada por enormes figuras de piedra que tiran de una serpiente naga.
 
 Es necesario contar con el Angkor Pass, que se vende en el centro oficial de entradas a las afueras de la ciudad, no en la puerta del templo. La fotografía es obligatoria para los pases de tres y siete días, pero no para el de un día. También es habitual llegar en bicicleta: el camino desde Siem Reap es llano y, en algunos tramos, queda protegido por la sombra del antiguo dosel forestal.
 

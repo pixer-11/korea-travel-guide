@@ -49,9 +49,9 @@ tags:
 quickAnswer: Parque Nacional Cabo Pulmo is a marine national park on the East Cape of Los Cabos, roughly a two-hour drive north of San José del Cabo, built around one of the few hard coral reefs in the Sea of Cortez. Go with a licensed local dive or snorkel operator from the village. Plan your morning around the park's posted hours, 8am–5pm, though they shift through the year.
 faq:
   - q: How do I get to Cabo Pulmo from Los Cabos?
-    a: Drive north from San José del Cabo on Highway 1, turn east toward La Ribera, then follow the paved road south along the coast. Allow about two hours. The coastal road from San José is shorter on the map, but long sections are unpaved.
+    a: Drive north from San José del Cabo on Highway 1, turn east toward La Ribera, then follow the road south to the village; roughly the last 10 kilometres are dirt. Allow about two hours. The coastal road from San José is shorter on the map, but long sections are unpaved.
   - q: Can I snorkel at Cabo Pulmo without a tour?
-    a: Only in a few beach areas. Most of the reef can only be visited with a licensed local operator. Ask a dive shop in the village which beach zones are open to independent snorkelers.
+    a: 'The park''s visitor guide says no: snorkeling needs an accredited guide, so book with a licensed local operator. Without a guide you can still swim in sandy areas up to 20 metres from shore at Miramar Norte, Cabo Pulmo, El Arbolito and Los Frailes beaches.'
   - q: What is the best time of year to visit?
     a: Come December to March for passing humpback whales, spring for mobula rays, and summer to autumn for the warmest water. Late summer and autumn is hurricane season, so keep your dates flexible.
   - q: How long should I spend at Cabo Pulmo?
@@ -60,7 +60,7 @@ faq:
     a: 8am–5pm daily, but hours for protected areas can change through the year. Check CONANP's official channels or with your operator before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## A reef that came back
@@ -71,7 +71,7 @@ You see it in the water. Schools of jacks pack into slow, spinning columns. Grou
 
 ## The drive up the East Cape
 
-Getting here takes effort. From San José del Cabo, most visitors head north on Highway 1, then turn east toward La Ribera. From there a paved road runs south along the coast to the village. Allow around two hours each way.
+Getting here takes effort. From San José del Cabo, most visitors head north on Highway 1, then turn east toward La Ribera. From there a road runs south to the village, and roughly the last 10 kilometres are dirt. Allow around two hours each way.
 
 The other route is the coastal road from San José. It is scenic, but long stretches are unpaved washboard. A rental car with decent clearance handles it in dry weather. After rain, ask locally before you try.
 
@@ -97,7 +97,7 @@ There's a system here. Respect it. Most of the park's waters can only be visited
 - **Sunscreen:** use reef-safe lotion, or better, a long-sleeve rash guard.
 - **Hands off:** no touching coral, no standing on the reef, no collecting shells.
 - **No fishing:** the whole park is no-take, from shore and from boats.
-- **Beach snorkeling:** only certain beach areas are open without a guide. Ask your operator which ones before you wade in.
+- **Beach swimming:** snorkeling needs a guide. Without one, you can swim only in sandy areas close to shore at certain beaches.
 
 The park is well known, so don't expect solitude in peak months. Book the earliest boat, which usually gets you on the reef before the day-trippers driving up from Cabo arrive.
 

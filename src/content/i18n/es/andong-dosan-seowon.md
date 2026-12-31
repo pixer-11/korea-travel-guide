@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: andong-dosan-seowon
-srcHash: 'cf589deada6f'
+srcHash: '13e09f943f8f'
 title: 'Dosan Seowon: guía de viaje de Andong (4,5★)'
-description: 'Dosan Seowon se alza sobre el río Nakdong en Dosan-myeon, a unos 40 minutos en coche al norte del centro de Andong, y abre todos los días de 9:00 a 18:00. 4,5★ (3.756 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Dosan Seowon se alza sobre el río Nakdong en Dosan-myeon, a unos 40 minutos en coche al norte del centro de Andong, y abre todos los días de 9:00 a 18:00. Calcule entre 1,5 y 2 horas para recorrer todo el complejo y el camino junto al río que discurre a sus pies. No es un lugar secreto, sino bastante conocido, así que conviene ir un día de semana por la mañana si se busca disfrutar de los patios en silencio.
+description: 'Dosan Seowon se alza sobre el río Nakdong en Dosan-myeon, a unos 40 minutos en coche al norte del centro de Andong, y abre todos los días desde las 9:00; cierra a las 18:00 de febrero a octubre y a las 17:00 de noviembre a enero. 4,5★ (3.756 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Dosan Seowon se alza sobre el río Nakdong en Dosan-myeon, a unos 40 minutos en coche al norte del centro de Andong, y abre todos los días desde las 9:00; cierra a las 18:00 de febrero a octubre y a las 17:00 de noviembre a enero. Calcule entre 1,5 y 2 horas para recorrer todo el complejo y el camino junto al río que discurre a sus pies. No es un lugar secreto, sino bastante conocido, así que conviene ir un día de semana por la mañana si se busca disfrutar de los patios en silencio.
 faq:
   - q: ¿Cómo se llega a Dosan Seowon desde Andong sin coche?
     a: Desde la terminal de autobuses de Andong salen autobuses locales hacia Dosan-myeon varias veces al día, aunque los horarios son limitados. Un taxi (unos 35-45 minutos) resulta la opción más fiable, y muchos conductores ofrecen una tarifa de ida y vuelta si se combina la visita con la Aldea Folclórica de Hahoe.
@@ -15,10 +15,10 @@ faq:
   - q: ¿Es buena idea combinar Dosan Seowon con otros lugares de interés en Andong?
     a: Sí. Suele combinarse con la Aldea Folclórica de Hahoe en el mismo día, ya que ambos se encuentran fuera del centro de Andong y un solo taxi o conductor puede cubrir los dos trayectos.
   - q: ¿Hay algún evento especial que merezca la pena tener en cuenta al planificar la visita?
-    a: Cada mes de marzo, el recinto acoge una recreación del gwageo, el examen de la función pública de la era Joseon, con participantes vestidos de época que escriben en el patio. Es un contraste animado frente a la tranquilidad habitual del lugar.
+    a: Desde 1994, la academia acoge una recreación del Dosan Byeolgwa, un examen de la función pública de la era Joseon. La fecha cambia de un año a otro (el 14 de mayo en 2022 y el 5 de octubre en 2024), así que conviene consultarla antes. Es un contraste animado frente a la tranquilidad habitual del lugar.
 ---
 
-Dosan Seowon es una academia confuciana fundada en 1574, siete años después de la muerte del erudito Toegye Yi Hwang, en los terrenos donde este había construido una pequeña sala de estudio. Sus discípulos y seguidores la ampliaron hasta convertirla en un seowon completo, uno de los muchos centros privados que formaban a los funcionarios de la era Joseon y preservaban la enseñanza neoconfuciana. Se encuentra sobre una ladera boscosa, en un meandro del río Nakdong, a unos 40 minutos en coche del centro de Andong.
+Dosan Seowon es una academia confuciana fundada en 1574, cuatro años después de la muerte del erudito Toegye Yi Hwang, en los terrenos donde este había construido una pequeña sala de estudio. Sus discípulos y seguidores la ampliaron hasta convertirla en un seowon completo, uno de los muchos centros privados que formaban a los funcionarios de la era Joseon y preservaban la enseñanza neoconfuciana. Se encuentra sobre una ladera boscosa, en un meandro del río Nakdong, a unos 40 minutos en coche del centro de Andong.
 
 ## Qué se recorre realmente en el lugar
 
@@ -30,7 +30,7 @@ Camine en calcetines sobre los suelos elevados de madera donde así lo indiquen 
 
 ## La biblioteca que sobrevivió a los incendios
 
-Busque el Gwangmyeongsil, el depósito de libros elevado cerca de la entrada al patio superior. Allí se guardaban bloques de madera y textos, y se construyó separado del suelo precisamente para protegerlos de la humedad y las plagas.
+Busque el Gwangmyeongsil, el depósito de libros elevado cerca de la entrada al patio superior. Allí se guardaban libros, y se construyó separado del suelo precisamente para protegerlos de la humedad y las plagas.
 
 Buena parte de lo que hoy se conoce sobre las enseñanzas de Toegye ha sobrevivido porque estos almacenes cumplieron bien su función durante cuatro siglos. Es una estructura pequeña, fácil de pasar por alto si se va con prisa, pero merece la pena detenerse a contemplarla.
 
@@ -40,7 +40,7 @@ El transporte público hasta Dosan Seowon es escaso. Desde la terminal de autobu
 
 La mayoría de los visitantes llega en coche propio o en taxi desde la ciudad de Andong, un trayecto de unos 35-45 minutos según el punto de partida. Hay un aparcamiento cerca de la entrada, desde el cual se camina un breve trecho entre un grupo de pinos hasta la taquilla.
 
-Si no dispone de coche propio, pregunte en su alojamiento en Andong por la posibilidad de combinar este trayecto con un taxi hasta la cercana Aldea Folclórica de Hahoe, ya que ambos lugares se encuentran en el mismo lado de la ciudad y muchos conductores ofrecen un trayecto de ida y vuelta por una tarifa fija.
+Si no dispone de coche propio, pregunte en su alojamiento en Andong por la posibilidad de combinar este trayecto con un taxi hasta la cercana Aldea Folclórica de Hahoe, aunque se encuentran en direcciones distintas desde la ciudad, así que acuerde antes la ruta y la tarifa con el conductor.
 
 ## Cómo planificar la visita en torno al Nakdong
 
@@ -50,9 +50,9 @@ Debajo del complejo principal, un camino junto al río y un grupo de pinos cente
 
 En primavera florecen los cerezos a lo largo del camino de acceso, y a principios del verano la colina se mantiene verde; en otoño los arces del patio superior se tiñen de naranja, momento en el que el lugar recibe más grupos turísticos nacionales. El invierno es la temporada más tranquila y desnuda, con los pabellones de madera sin calefacción, así que conviene vestirse en consecuencia.
 
-## Sentarse al examen, cuatro siglos después
+## Volver a sentarse al examen
 
-Cada mes de marzo, Dosan Seowon acoge una recreación del gwageo, el examen de la función pública de la era Joseon, con participantes vestidos de época que redactan ensayos en el patio frente a un jurado. El evento atrae multitudes y a los medios locales, y merece la pena tenerlo en cuenta si se está en la región esa semana.
+Un día al año, en primavera u otoño, Dosan Seowon escenifica una recreación del Dosan Byeolgwa, un examen de la función pública de la era Joseon, en la que participantes vestidos de época componen poemas en chino clásico que luego se evalúan. El evento atrae multitudes y a los medios locales, y merece la pena tenerlo en cuenta si se está en la región esa semana.
 
 Fuera de ese evento, los patios se usan ocasionalmente para ritos conmemorativos confucianos, así que si se ven figuras vestidas de blanco y mesas rituales dispuestas, no se trata de una representación para turistas, sino de una ceremonia real. Lo mejor es quedarse atrás y observar en silencio, sin atravesar el espacio ritual.
 
@@ -68,7 +68,7 @@ Si lo que se busca es el detalle histórico y no solo lo visual, conviene leer s
 
 ## Notas prácticas antes de ir
 
-Dosan Seowon abre todos los días de 9:00 a 18:00, sin cierre semanal indicado, aunque los sitios históricos coreanos a veces reducen su horario en invierno, así que conviene confirmarlo antes de emprender el viaje si se visita entre diciembre y febrero. La entrada es económica según estándares internacionales; conviene llevar algo de efectivo por si la taquilla no acepta tarjeta.
+Dosan Seowon abre todos los días: de 9:00 a 18:00 de febrero a octubre (última entrada a las 17:30) y de 9:00 a 17:00 de noviembre a enero (última entrada a las 16:30). La entrada es económica según estándares internacionales; conviene llevar algo de efectivo por si la taquilla no acepta tarjeta.
 
 Use calzado fácil de quitar para entrar en los pabellones de madera, y evite las sandalias si visita el lugar tras la lluvia, ya que los caminos de piedra entre los edificios pueden resbalar bajo los pinos. En el patio principal apenas hay sombra al mediodía en verano, así que un sombrero es de gran ayuda.
 

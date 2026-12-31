@@ -47,13 +47,13 @@ faq:
   - q: How much does a meal cost?
     a: It's a budget-friendly place. Expect what a casual Thai restaurant charges, not fine dining.
   - q: What's the best time to visit?
-    a: Aim to arrive right at opening (2pm) or after the dinner rush (after 8:30pm) to avoid the wait that comes with its 4.9-star reputation. The restaurant opens daily at 2pm and is closed on Sundays. Cool season (Nov-Feb) is the most pleasant time to combine it with Old City sightseeing.
+    a: Aim to arrive right at opening (2pm) to avoid the wait that comes with its 4.9-star reputation. The restaurant opens daily at 2pm and is closed on Sundays. Cool season (Nov-Feb) is the most pleasant time to combine it with Old City sightseeing.
   - q: How long should I plan for a meal?
     a: A casual sit-down meal typically runs 45 minutes to an hour, but budget extra time for a possible wait given the restaurant's popularity and near-2,000 review count.
   - q: What's nearby to pair with a visit?
     a: Wat Phra Singh, Wat Chedi Luang, and Thapae Gate are all within walking distance, and the Sunday Walking Street market passes close by if your visit falls on a Sunday evening — though note Garden to Table itself is closed on Sundays, so plan your meal here on another day.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 photoless: true
 heroImage:
   url: >-
@@ -81,7 +81,7 @@ The restaurant sits at 136/4 Ratchapakhinai Road, in Tambon Si Phum, right insid
 - **Rental bicycle or scooter:** the Old City's grid layout makes self-navigation simple, and the restaurant is close enough to most Old City guesthouses to reach in under 10 minutes.
 - **On foot:** if staying inside the walls, most points are a 15-20 minute walk at most.
 
-Ratchapakhinai Road runs roughly north-south inside the western half of the Old City, parallel to Phra Pokklao and Samlan roads, so use Wat Phra Singh or the Three Kings Monument as a mental landmark when orienting yourself.
+Ratchapakhinai Road runs roughly north-south inside the eastern half of the Old City, parallel to Phra Pokklao and Samlan roads, so use the Three Kings Monument as a mental landmark when orienting yourself.
 
 ## What to eat
 
@@ -89,11 +89,11 @@ Expect a menu built around Thai home-style cooking with a Northern Thai (Lanna) 
 
 Portions and pricing sit firmly in the budget-to-moderate range, making it realistic to order two or three dishes to share.
 
-Given the volume of reviews, service can slow during peak dinner hours (7-8:30pm), arriving right at opening, 2pm, or later in the evening usually means a shorter wait.
+Given the volume of reviews, service can slow during peak dinner hours (7-8:30pm), arriving right at opening, 2pm, usually means a shorter wait.
 
 ## When to go
 
-Chiang Mai's cool season (November through February) is the most comfortable time to explore the Old City on foot before or after eating, with lower humidity and daytime temperatures often in the mid-20s Celsius. If visiting during the hot season (March-May) or rainy season (June-October), plan outdoor temple visits for early morning and treat a relaxed lunch at Garden to Table as a midday break from the heat.
+Chiang Mai's cool season (November through February) is the most comfortable time to explore the Old City on foot before or after eating, with lower humidity and daytime temperatures often in the mid-20s Celsius. If visiting during the hot season (March-May) or rainy season (June-October), plan outdoor temple visits for early morning and treat a late lunch at Garden to Table, from 2pm, as a break from the heat.
 
 Because exact hours can shift seasonally or around Thai public holidays, confirm the current opening times online or by phone before making a special trip.
 

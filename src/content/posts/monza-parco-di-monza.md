@@ -52,7 +52,7 @@ quickAnswer: >-
   public perimeter roads.
 faq:
   - q: How do I get to Parco di Monza from Milan?
-    a: Take a regional train from Milano Centrale or Porta Garibaldi to Monza station (about 15-20 minutes), then walk roughly 15-20 minutes to the Porta Monza or Porta Vedano entrances.
+    a: Take a regional train from Milano Centrale or Porta Garibaldi to Monza station (about 15-20 minutes), then walk about 30 minutes north to the Porta Monza entrance, or take bus Z221 from the station.
   - q: Is entry to the park free?
     a: General access to the park grounds is typically free, but the Villa Reale interior, the golf course and Autodromo track events each require separate tickets. Confirm current prices and hours before you go.
   - q: When is the best time to visit to avoid crowds?
@@ -63,7 +63,7 @@ faq:
     a: Monza's historic center, including the Duomo di Monza with its Iron Crown, is a short walk from the park's Porta Monza entrance, making it easy to pair both in one day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 You come through one of the old brick gates (Porta Monza is the most obvious, a short walk from the city center), and the traffic noise just falls away. Whatever you expected from a "city park," this isn't it. Parco di Monza spreads out over roughly 700 hectares, one of the largest walled parks in Europe, and the scale is the first thing that registers: gravel avenues disappearing into stands of oak and plane trees, open meadows where the light comes in flat and gold in late afternoon, and somewhere off in the distance, if you're there on a race weekend, the flat drone of engines from the Autodromo.
@@ -74,7 +74,7 @@ So you get horse trails, a golf course, tennis courts and grandstands for one of
 
 ## Getting there
 
-The park sits right at the edge of Monza's historic center, about a 15-20 minute walk from Monza train station (on the Milano-Chiasso line, roughly 15-20 minutes from Milano Centrale or Milano Porta Garibaldi). Porta Monza and Porta Vedano are the two main entrances most visitors use; if you're coming by car for a race or event at the Autodromo, there's dedicated parking off Viale Brianza, but expect it to fill fast on event days.
+The park sits right at the edge of Monza's historic center, about a 30-minute walk or a short ride on bus Z221 from Monza train station (on the Milano-Chiasso line, roughly 15-20 minutes from Milano Centrale or Milano Porta Garibaldi). Porta Monza and Porta Vedano are the two main entrances most visitors use; if you're coming by car for a race or event at the Autodromo, there's dedicated parking off Viale Brianza, but expect it to fill fast on event days.
 
 Bikes are a genuinely good option here. The park's flat, wide avenues were built for exactly this, and you can easily cover more ground than on foot.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-garden-to-table-chiangmai
-srcHash: '86dcef1be294'
+srcHash: 'c038bada8433'
 title: 'Garden to Table Chiang Mai: Reseñas, Menú y Horas Tranquilas (4.9★)'
 description: 'Cocina lanna llena de plantas dentro de las murallas del Casco Antiguo de Chiang Mai: qué dicen las reseñas 4.9★, qué pedir y cuándo el patio está tranquilo.'
 quickAnswer: Garden to Table Chiangmai es un restaurante informal y lleno de plantas dentro de las murallas de la Ciudad Vieja, en Ratchapakhinai Road, valorado por sus platos tailandeses y del norte (Lanna) frescos a precios de comida callejera. Está a poca distancia a pie de Wat Phra Singh y de Thapae Gate, así que puedes combinar una comida aquí con una ruta por los templos. Ve justo a la apertura (14:00) o para una cena temprana, y cuenta con esperar, ya que su calificación de 4.9 con casi 2,000 reseñas lo convierte en una de las mesas más solicitadas del barrio. Ten en cuenta que cierra los domingos.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto cuesta una comida?
     a: 'Es un sitio económico: espera precios de restaurante tailandés informal, no de alta cocina.'
   - q: ¿Cuál es el mejor momento para ir?
-    a: Intenta llegar justo a la apertura (14:00) o después del ajetreo de la cena (después de las 20:30) para evitar la espera propia de su reputación de 4.9 estrellas; el restaurante abre todos los días a las 14:00 y cierra los domingos. La temporada fresca (noviembre-febrero) es el momento más agradable para combinarlo con recorridos por la Ciudad Vieja.
+    a: Intenta llegar justo a la apertura (14:00) para evitar la espera propia de su reputación de 4.9 estrellas; el restaurante abre todos los días a las 14:00 y cierra los domingos. La temporada fresca (noviembre-febrero) es el momento más agradable para combinarlo con recorridos por la Ciudad Vieja.
   - q: ¿Cuánto tiempo debo planear para una comida?
     a: Una comida informal sentado suele durar entre 45 minutos y una hora, pero conviene reservar tiempo extra por una posible espera dada la popularidad del restaurante y sus casi 2,000 reseñas.
   - q: ¿Qué hay cerca para combinar con una visita?
@@ -33,7 +33,7 @@ El restaurante se encuentra en 136/4 Ratchapakhinai Road, en el Tambon Si Phum, 
 - **Bicicleta o scooter de alquiler:** el trazado en cuadrícula de la Ciudad Vieja facilita moverse por cuenta propia, y el restaurante queda lo bastante cerca de la mayoría de las guesthouses de la Ciudad Vieja como para llegar en menos de 10 minutos.
 - **A pie:** si te alojas dentro de las murallas, la mayoría de los puntos quedan a lo sumo a 15-20 minutos caminando.
 
-Ratchapakhinai Road corre aproximadamente de norte a sur en la mitad occidental de la Ciudad Vieja, paralela a las calles Phra Pokklao y Samlan, así que usa Wat Phra Singh o el Monumento de los Tres Reyes como referencia mental para orientarte.
+Ratchapakhinai Road corre aproximadamente de norte a sur en la mitad oriental de la Ciudad Vieja, paralela a las calles Phra Pokklao y Samlan, así que usa el Monumento de los Tres Reyes como referencia mental para orientarte.
 
 ## Qué comer
 
@@ -41,11 +41,11 @@ Espera un menú basado en la cocina casera tailandesa con un toque del norte de 
 
 Las porciones y los precios se mantienen firmemente en el rango económico a moderado, lo que hace realista pedir dos o tres platos para compartir.
 
-Dado el volumen de reseñas, el servicio puede ralentizarse en las horas pico de la cena (19:00-20:30); llegar justo a la apertura, a las 14:00, o más tarde por la noche suele significar una espera más corta.
+Dado el volumen de reseñas, el servicio puede ralentizarse en las horas pico de la cena (19:00-20:30); llegar justo a la apertura, a las 14:00, suele significar una espera más corta.
 
 ## Cuándo ir
 
-La temporada fresca de Chiang Mai (de noviembre a febrero) es el momento más agradable para explorar la Ciudad Vieja a pie antes o después de comer, con menor humedad y temperaturas diurnas que suelen rondar los mediados de los 20°C. Si visitas durante la temporada calurosa (marzo-mayo) o la temporada de lluvias (junio-octubre), planifica las visitas a templos al aire libre para primera hora de la mañana y aprovecha un almuerzo relajado en Garden to Table como un descanso del calor a mediodía.
+La temporada fresca de Chiang Mai (de noviembre a febrero) es el momento más agradable para explorar la Ciudad Vieja a pie antes o después de comer, con menor humedad y temperaturas diurnas que suelen rondar los mediados de los 20°C. Si visitas durante la temporada calurosa (marzo-mayo) o la temporada de lluvias (junio-octubre), planifica las visitas a templos al aire libre para primera hora de la mañana y aprovecha un almuerzo tardío en Garden to Table, a partir de las 14:00, como un descanso del calor.
 
 Como los horarios exactos pueden variar según la temporada o los días festivos tailandeses, confirma los horarios de apertura actuales en línea o por teléfono antes de hacer un viaje especial.
 

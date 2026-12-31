@@ -61,11 +61,12 @@ faq:
   - q: Where is Wellington Museum and how do I get there?
     a: It's at 3 Jervois Quay, Wellington Central, in the 1892 Bond Store at the entrance to Queens Wharf. It's an easy walk along the waterfront from Wellington Railway Station or Lambton Quay, and buses run along Jervois Quay.
   - q: What are the opening hours?
-    a: It opens 10am–5pm every day. Hours can change through the year and on holidays, so check the official Wellington Museum website before you go.
+    a: It opens 10am–5pm every day except 25 December.
   - q: What else is nearby?
     a: Te Papa Tongarewa is about 15 minutes' walk south along the waterfront, past Frank Kitts Park. Lambton Quay and the Wellington Cable Car to Kelburn and the Botanic Garden are a few minutes inland.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A warehouse that kept the city's goods
@@ -96,7 +97,7 @@ Give this room time and don't rush the screening. Visitors with children may wan
 
 ## Timing your visit around the crowds
 
-The timing here is fairly predictable. The museum opens 10am–5pm all week. Hours can change through the year and on public holidays, so check the official Wellington Museum site for this month's times before you set off.
+The timing here is fairly predictable. The museum opens 10am–5pm all week and is closed on Christmas Day.
 
 On weekdays, 4pm–5pm is the quietest hour. That's useful if you want the Wahine room to yourself, but it's only one hour before closing. Either arrive earlier and save the top floors for the final stretch, or come back on another day for that last hour.
 
@@ -118,7 +119,7 @@ If a gallery is packed, skip ahead and come back to it. Groups tend to move thro
 
 The museum is in the middle of Wellington's walkable waterfront, so you rarely need transport to reach it. From Wellington Railway Station it's an easy flat walk south along the harbour, roughly 10–15 minutes. Buses run along Jervois Quay and the nearby Customhouse Quay.
 
-From Lambton Quay, the main shopping street, cut down any side street towards the water and you'll reach Queens Wharf within minutes. The Wellington i-SITE visitor centre is close by if you need maps or bookings for the rest of your trip.
+From Lambton Quay, the main shopping street, cut down any side street towards the water and you'll reach Queens Wharf within minutes. If you need maps or bookings for the rest of your trip, the Wellington i-SITE visitor centre is in the Tākina centre on Cable Street, near Te Papa.
 
 City parking is limited and the wharf area is busy. Walking or the bus is almost always simpler.
 

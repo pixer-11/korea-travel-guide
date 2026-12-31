@@ -79,12 +79,12 @@ faq:
       a short walk west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2027-01-01'
 ---
 
 ## Stone, trams and a rotunda
 
-The square is a working space. Trams glide across pale granite paving, office workers cut through toward Oxford Street, and the curved Portland stone drum of Central Library takes up the north side. E. Vincent Harris designed the library, and it opened in 1934. Its colonnaded rotunda is the shape everyone photographs.
+The square is a working space. Trams glide across pale granite paving, office workers cut through toward Oxford Street, and the curved Portland stone drum of Central Library takes up the western side. E. Vincent Harris designed the library, and it opened in 1934. Its colonnaded rotunda is the shape everyone photographs.
 
 Behind it, Harris's Town Hall Extension links through to Alfred Waterhouse's Gothic Manchester Town Hall on Albert Square. The modern glass blocks of One and Two St Peter's Square close the southern edge. The 2010s redevelopment opened the square up, which is why it now reads as one wide plaza rather than a road junction.
 

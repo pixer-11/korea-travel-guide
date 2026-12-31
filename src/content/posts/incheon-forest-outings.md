@@ -69,7 +69,7 @@ quickAnswer: >-
   plus dessert, and set aside 1.5–2 hours to eat and explore the greenery.
 faq:
   - q: How do I get to Forest Outings from central Incheon or the airport?
-    a: The address is 145 Cheongnyang-ro, Yeonsu-gu. Taxi or rideshare is the simplest option (roughly 30–40 minutes from Incheon International Airport depending on traffic); check Naver Map or Kakao Map for the closest subway stop on the Incheon Line 1 corridor before you go.
+    a: The address is 145 Cheongnyang-ro, Yeonsu-gu. Taxi or rideshare is the simplest option (roughly 30–40 minutes from Incheon International Airport depending on traffic); by public transport, take bus 521 or 523 from Songdo Station (Suin–Bundang Line) to the Incheon Municipal Museum stop, across from the cafe.
   - q: How much should I budget?
     a: It's priced at a mid-to-upper level (₩₩₩), so expect to pay more like a sit-down restaurant meal than a casual coffee stop. Plan for a full brunch or lunch plus dessert and drinks.
   - q: How long should I plan to stay?
@@ -79,7 +79,7 @@ faq:
   - q: Is it good for photos?
     a: Yes, the greenhouse-style glass sections and dense indoor plantings are the main visual draw, and photograph best on bright, sunny days when natural light fills the space.
 aiGenerated: true
-updatedDate: '2026-12-07'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Forest Outings Is Worth the Trip
@@ -90,7 +90,7 @@ For visitors exploring Incheon beyond the airport and Songdo's skyline, this is 
 
 ## Getting There
 
-The address is 145 Cheongnyang-ro, Yeonsu-gu, Incheon. Yeonsu-gu sits inland from Incheon's coastal new towns, closer to the older parts of the city than to Songdo International Business District. If arriving by subway, the Incheon Subway Line 1 corridor through Yeonsu-gu is the most relevant line to check against your starting point, confirm the closest station to Cheongnyang-ro before you go, since stop names in this area can be easy to mix up with similarly named streets nearby.
+The address is 145 Cheongnyang-ro, Yeonsu-gu, Incheon. Yeonsu-gu sits inland from Incheon's coastal new towns, closer to the older parts of the city than to Songdo International Business District. If arriving by subway, go to Songdo Station on the Suin–Bundang Line and take bus 521 or 523 to the Chukhyeon Elementary School and Incheon Municipal Museum stop; the cafe is across from the museum.
 
 Taxis from central Incheon or from Incheon National Airport are a reliable backup; the airport itself is roughly 30–40 minutes away by car depending on traffic, making this a feasible half-day add-on for travelers with a layover or an extra afternoon before a flight. If you're driving, note that large botanical-café complexes like this typically have on-site or nearby paid parking, but spaces fill quickly on weekends.
 

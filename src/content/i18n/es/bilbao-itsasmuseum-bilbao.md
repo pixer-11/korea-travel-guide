@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bilbao-itsasmuseum-bilbao
-srcHash: '28d27e1b309b'
+srcHash: '8536bd31305b'
 title: 'Itsasmuseum: Guía de viaje de Bilbao'
 description: El Itsasmuseum de Bilbao se ubica junto a la Ría de Bilbao, en el antiguo astillero de Euskalduna, a poca distancia a pie del Guggenheim, y recorre la construcción naval y la transformación del puerto en la ciudad ribereña actual.
 quickAnswer: El Itsasmuseum de Bilbao se ubica junto a la Ría de Bilbao, en el antiguo astillero de Euskalduna, a poca distancia a pie del Guggenheim, y recorre la construcción naval y la transformación del puerto en la ciudad ribereña actual. Abre de martes a domingo, de 11:00 a 19:00 (cerrado los lunes), y conviene reservar entre 60 y 90 minutos para la visita. Los fines de semana el museo se mantiene concurrido durante todo el horario de 11:00 a 19:00, así que una visita entre semana, idealmente poco después de la apertura, es la mejor opción para disfrutarlo con más calma.
 faq:
   - q: ¿Cómo se llega al Itsasmuseum de Bilbao?
-    a: Se encuentra en Ramón de la Sota Kaia, en el distrito de Abando, a 15–20 minutos caminando junto a la ría desde el Guggenheim, o se puede llegar en la parada del Euskotran cercana al Palacio Euskalduna o en la estación de metro de San Mamés (Líneas 1 y 2).
+    a: Se encuentra en Ramón de la Sota Kaia, en el distrito de Abando, a 15–20 minutos caminando junto a la ría hacia el oeste desde el Guggenheim, o se puede llegar en la parada del Euskotran cercana al Palacio Euskalduna o en la estación de metro de San Mamés (Líneas 1 y 2).
   - q: ¿Cuál es el horario de apertura?
     a: De martes a domingo, de 11:00 a 19:00. Permanece cerrado todo el día los lunes.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -18,7 +18,7 @@ faq:
     a: El Museo Guggenheim y el Palacio Euskalduna de Congresos están a poca distancia caminando junto a la ría, lo que facilita combinar el Itsasmuseum con una tarde más amplia a lo largo del río.
 ---
 
-Se llega siguiendo el río, no un cartel de calle. Camina hacia el sur por la Ría de Bilbao, pasando las curvas de titanio del Guggenheim y la pasarela de Deusto, y los edificios empiezan a cambiar de carácter: las torres de cristal dan paso a grúas, diques secos y hierro oxidado dejado exactamente donde lo dejaron los constructores navales.
+Se llega siguiendo el río, no un cartel de calle. Camina hacia el oeste por la Ría de Bilbao, pasando las curvas de titanio del Guggenheim y la pasarela de Deusto, y los edificios empiezan a cambiar de carácter: las torres de cristal dan paso a grúas, diques secos y hierro oxidado dejado exactamente donde lo dejaron los constructores navales.
 
 Este es el antiguo astillero de Euskalduna, en su día uno de los constructores de barcos de casco de acero más activos de la costa atlántica española, y es donde tiene su sede el Itsasmuseum.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: downtown-dubai-zabeel-palace
-srcHash: '007fc06d06b9'
+srcHash: '6deea6698613'
 title: 'Palacio Zabeel: Guía de viaje del centro de Dubái (4,6★)'
 description: 'El Palacio Zabeel se encuentra en Za''abeel, al borde del centro de Dubái, y no es una atracción que se pueda visitar por dentro: se trata de la residencia de trabajo de la familia gobernante de Dubái. 4,6★ (2.708 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio Zabeel se encuentra en Za'abeel, al borde del centro de Dubái. No es una atracción que se pueda visitar por dentro, ya que se trata de la residencia de trabajo de la familia gobernante de Dubái, así que los visitantes solo pueden verlo desde fuera, principalmente a lo largo de la calle Zaa'beel Palace Street, donde los jardines perimetrales y las palmeras se ven a través de las verjas. Al no haber entrada ni boletos, la pregunta sobre el "mejor momento" para ir en realidad tiene que ver con el tráfico y la luz, no con horarios de apertura. Ir a primera hora de la mañana o justo antes del atardecer permite conseguir las fotos más nítidas de la garita y los terrenos, sin el resplandor del mediodía.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es realmente lo que se ve
 
-El Palacio Zabeel es la residencia oficial de la familia gobernante de Dubái, los Al Maktoum, y no un museo ni un antiguo edificio patrimonial reconvertido. El complejo se ubica en Za'abeel Second, un distrito construido alrededor de él, al suroeste del perfil urbano del centro de Dubái. Las reseñas le otorgan de forma constante 4,6 estrellas, en gran parte gracias a los terrenos que pueden verse desde el exterior: jardines bordeados de palmeras, céspedes bien cuidados y pavos reales que, según cuentan los visitantes, suelen pasearse cerca de la valla perimetral. No existe acceso público al interior.
+El Palacio Zabeel es la residencia oficial de la familia gobernante de Dubái, los Al Maktoum, y no un museo ni un antiguo edificio patrimonial reconvertido. El complejo se ubica en Za'abeel Second, un distrito construido alrededor de él, al este del perfil urbano del centro de Dubái. Las reseñas le otorgan de forma constante 4,6 estrellas, en gran parte gracias a los terrenos que pueden verse desde el exterior: jardines bordeados de palmeras, céspedes bien cuidados y pavos reales que, según cuentan los visitantes, suelen pasearse cerca de la valla perimetral. No existe acceso público al interior.
 
 ## Cómo llegar y qué se puede ver
 

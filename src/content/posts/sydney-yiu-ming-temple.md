@@ -42,18 +42,19 @@ tags:
   - "historic site"
 quickAnswer: "Yiu Ming Temple sits at 22 Retreat St in Alexandria, Sydney: a small Chinese temple from the early 1900s, open daily from 9:30am to 4pm. Plan on 30 to 45 minutes, come on foot or by bus from the Redfern side, and treat it as a working place of worship rather than a museum."
 faq:
-  - q: "What are the opening hours of Yiu Ming Temple?"
-    a: "It is open every day, Monday to Sunday, from 9:30am to 4pm. There are no evening hours, so plan a daytime visit and try to arrive before 3:30pm so you are not rushed."
-  - q: "How do I get to Yiu Ming Temple by public transport?"
-    a: "Redfern Station is the nearest major train hub, about a 15 to 20 minute walk south to 22 Retreat St, Alexandria. Buses along Botany Road nearby shorten the walk; check a map app for the best stop on the day."
-  - q: "How long should I spend at Yiu Ming Temple?"
-    a: "Most visitors spend 30 to 45 minutes. The temple is small, so the time goes on looking closely at the altars and details rather than covering ground."
-  - q: "Can I take photos inside the temple?"
-    a: "Ask first, especially before photographing the altars. Never photograph people who are praying. It is an active place of worship, not a museum."
-  - q: "What else can I visit nearby?"
-    a: "Combine it with the Sze Yup Temple in Glebe, Sydney's other old Chinese joss house, or walk back through Waterloo and Redfern for lunch. The Chinese Garden of Friendship in Darling Harbour is a more polished contrast."
+  - q: What are the opening hours of Yiu Ming Temple?
+    a: It is open every day, Monday to Sunday, from 9:30am to 4pm. There are no evening hours, so plan a daytime visit and try to arrive before 3:30pm so you are not rushed.
+  - q: How do I get to Yiu Ming Temple by public transport?
+    a: Green Square Station on the T8 Airport & South Line is the nearest, under 10 minutes away on foot, and Waterloo metro station is about 10 minutes away. From Redfern Station it is a 15 to 20 minute walk south to 22 Retreat St, Alexandria. Buses also run along Botany Road nearby.
+  - q: How long should I spend at Yiu Ming Temple?
+    a: Most visitors spend 30 to 45 minutes. The temple is small, so the time goes on looking closely at the altars and details rather than covering ground.
+  - q: Can I take photos inside the temple?
+    a: Ask first, especially before photographing the altars. Never photograph people who are praying. It is an active place of worship, not a museum.
+  - q: What else can I visit nearby?
+    a: Combine it with the Sze Yup Temple in Glebe, Sydney's other old Chinese joss house, or walk back through Waterloo and Redfern for lunch. The Chinese Garden of Friendship in Darling Harbour is a more polished contrast.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Retreat Street is a short, plain residential street in Alexandria, which makes the temple easy to miss. Most streets around here are brick terraces and converted warehouses. Then you reach a building with the curved roofline, red and gold, and characters over the door of a southern Chinese temple. It has stood in this part of inner Sydney for more than a century.
@@ -80,7 +81,7 @@ It is a small space. You can take it in within a few minutes. What makes it wort
 
 ## Getting to Retreat Street
 
-There is no train station at the door. Redfern Station is the nearest big rail hub, and from there the walk south into Alexandria takes roughly 15 to 20 minutes through Redfern and Waterloo. Several buses run along Botany Road nearby, and that cuts the walk a lot.
+There is no train station at the door. Green Square Station on the T8 Airport & South Line is the closest, under 10 minutes away on foot, and Waterloo metro station is about 10 minutes away. From the bigger hub at Redfern, the walk south into Alexandria takes roughly 15 to 20 minutes through Redfern and Waterloo. Several buses run along Botany Road nearby.
 
 Check your route on a map app before you set off, because the side streets here twist and Retreat Street is short. Street parking in Alexandria is mostly residential and often time-limited, so read the signs before you leave a car. Public transport is the easier choice.
 

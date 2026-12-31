@@ -1,6 +1,6 @@
 ---
 title: "Kunstvilla Nürnberg: Nuremberg Travel Guide (4.5★)"
-description: Kunstvilla Nürnberg is a small art museum at Blumenstraße 17 in Nuremberg, just south of the old town walls, showing regional art from 1900 to today plus events and workshops. 4.5★ (221 reviews). What visitors say, hours, and tips.
+description: Kunstvilla Nürnberg is a small art museum at Blumenstraße 17 in Nuremberg, just east of the old town walls, showing regional art from 1900 to today plus events and workshops. 4.5★ (221 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Nuremberg"
 category: "attraction"
@@ -58,20 +58,21 @@ place:
 tags:
   - "nuremberg"
   - "art gallery"
-quickAnswer: Kunstvilla Nürnberg is a small art museum at Blumenstraße 17 in Nuremberg, just south of the old town walls, showing regional art from 1900 to today plus events and workshops. Plan on 1–1.5 hours. It is closed Mondays and stays open until 8pm on Wednesdays, and weekdays from 6pm–7pm are usually the quietest, which only fits the Wednesday late opening.
+quickAnswer: Kunstvilla Nürnberg is a small art museum at Blumenstraße 17 in Nuremberg, just east of the old town walls, showing regional art from 1900 to today plus events and workshops. Plan on 1–1.5 hours. It is closed Mondays and stays open until 8pm on Wednesdays, and weekdays from 6pm–7pm are usually the quietest, which only fits the Wednesday late opening.
 faq:
   - q: When is the quietest time to visit Kunstvilla Nürnberg?
     a: Weekdays are usually quietest between 6pm and 7pm. Since the museum closes at 6pm on other days, that window only works on Wednesday, when it stays open until 8pm. Weekends tend to be busy for the whole 11am–6pm opening.
   - q: Is Kunstvilla Nürnberg open on Mondays?
     a: No. On the current schedule it is closed on Mondays. Tuesday to Sunday it opens at 11am and closes at 6pm, except Wednesday, when it closes at 8pm. Check the official site before you go, since hours can change on holidays.
   - q: How do I get to Kunstvilla by public transport?
-    a: Take the U2 or U3 to Opernhaus station, then walk a short distance to Blumenstraße 17. You can also walk from Nürnberg Hauptbahnhof or from the southern side of the old town.
+    a: Take the U2 or U3 to Wöhrder Wiese station, one stop from Nürnberg Hauptbahnhof, then walk about five minutes to Blumenstraße 17. You can also walk from the Hauptbahnhof in about 10 minutes, or from the eastern side of the old town.
   - q: How long should I spend at Kunstvilla?
     a: About 1–1.5 hours covers the collection and a temporary exhibition. Allow longer if you are attending one of the museum's workshops or events.
   - q: What else can I see nearby?
     a: The Germanisches Nationalmuseum, the Neues Museum Nürnberg and the Staatstheater opera house are all within easy walking distance, along with the southern stretch of the city walls.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A villa, not a white cube
@@ -109,11 +110,11 @@ Weekends are the opposite. Saturday and Sunday tend to be busy for the whole 11a
 
 ## Finding Blumenstraße 17
 
-The museum is easy to reach on foot from central Nuremberg. It is south of the city walls, in the streets around the Staatstheater's opera house.
+The museum is easy to reach on foot from central Nuremberg. It is just east of the city walls, in the Marienvorstadt district.
 
-- **By U-Bahn:** Opernhaus station (U2 and U3) is the nearest stop, a short walk away.
-- **From the main station:** Nürnberg Hauptbahnhof is close enough to walk. Head west along the outside of the walls towards the opera house.
-- **From the old town:** leave the walls through one of the southern gates and you're there in minutes.
+- **By U-Bahn:** Wöhrder Wiese station (U2 and U3) is the nearest stop, about five minutes away on foot.
+- **From the main station:** Nürnberg Hauptbahnhof is close enough to walk. Head north-east for about 10 minutes.
+- **From the old town:** leave the walls on the eastern side, by the Marientor tram stop, and you're there in minutes.
 
 Driving into this part of the city brings little benefit. The U-Bahn and your own feet will get you there faster than finding a parking space.
 
@@ -141,9 +142,9 @@ If one evening event coincides with a Wednesday late opening, you can combine th
 
 Kunstvilla sits within easy walking distance of several of Nuremberg's bigger cultural sites, which makes pairing simple.
 
-- **Germanisches Nationalmuseum:** Germany's largest museum of cultural history, a short walk away near the Kartäusertor. Do this first, while you're fresh; it can easily absorb half a day.
+- **Germanisches Nationalmuseum:** Germany's largest museum of cultural history, about 15 minutes away on foot near the Kartäusertor. Do this first, while you're fresh; it can easily absorb half a day.
 - **Neues Museum Nürnberg:** the city's museum of contemporary art and design, just inside the walls at Klarissenplatz. Seeing it the same day sets a regional collection against an international one.
-- **Staatstheater Nürnberg:** the opera house is right on your route. A Wednesday that starts at Kunstvilla at 6pm can end with a performance there.
+- **Staatstheater Nürnberg:** the opera house is about 15 minutes away on foot, on the other side of the main station. A Wednesday that starts at Kunstvilla at 6pm can end with a performance there.
 - **The city walls:** the stretch of moat and towers along the southern edge of the old town is worth walking between stops.
 
 For pacing, give Kunstvilla 1–1.5 hours, longer if a temporary show grabs you. It fits easily as the second stop of an afternoon, or as the quiet ending to a full Wednesday.

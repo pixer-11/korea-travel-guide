@@ -68,7 +68,7 @@ faq:
       walk; Badaguan is a short taxi ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Zhanqiao Pier matters
@@ -77,7 +77,7 @@ Long before Qingdao became a byword for German colonial villas and cold beer, Zh
 
 ## Getting there
 
-Zhanqiao sits at 14 Tai Ping Lu in Shinan District, right where Zhongshan Road meets the waterfront. The nearest metro stop is Qingdao Railway Station on Line 3, about a 10-minute walk south along Tai Ping Lu with the bay on your left. If you're coming from the Badaguan area or the German Concession, it's an easy 20-minute walk or a short taxi ride, most drivers know it simply as "Zhanqiao."
+Zhanqiao sits at 14 Tai Ping Lu in Shinan District, right where Zhongshan Road meets the waterfront. The nearest metro stop is Qingdao Railway Station on Line 3, about a 10-minute walk southeast, the last stretch along Tai Ping Lu with the bay on your right. If you're coming from the Badaguan area or the German Concession, it's an easy 20-minute walk or a short taxi ride, most drivers know it simply as "Zhanqiao."
 
 Qingdao Railway Station itself, a squat building with a German-built clock tower, is worth a glance on your way in.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nuremberg-kunstvilla-nurnberg
-srcHash: '86909feb84c9'
+srcHash: '3a094bb9e6c0'
 title: 'Kunstvilla Nürnberg: guía de viaje de Núremberg (4.5★)'
-description: Justo al sur de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, el pequeño museo Kunstvilla Nürnberg reúne arte regional desde 1900 hasta hoy y organiza actividades y talleres. Con una valoración de 4.5★ (221 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Justo al sur de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, se encuentra Kunstvilla Nürnberg, un pequeño museo dedicado al arte regional desde 1900 hasta nuestros días que también organiza actividades y talleres. Conviene reservar entre 1 y 1,5 horas para la visita. Cierra los lunes y los miércoles amplía su horario hasta las 8pm. Entre semana, la franja más tranquila suele ser de 6pm a 7pm, algo que solo puede aprovecharse el miércoles gracias a ese cierre más tardío.
+description: Justo al este de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, el pequeño museo Kunstvilla Nürnberg reúne arte regional desde 1900 hasta hoy y organiza actividades y talleres. Con una valoración de 4.5★ (221 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
+quickAnswer: Justo al este de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, se encuentra Kunstvilla Nürnberg, un pequeño museo dedicado al arte regional desde 1900 hasta nuestros días que también organiza actividades y talleres. Conviene reservar entre 1 y 1,5 horas para la visita. Cierra los lunes y los miércoles amplía su horario hasta las 8pm. Entre semana, la franja más tranquila suele ser de 6pm a 7pm, algo que solo puede aprovecharse el miércoles gracias a ese cierre más tardío.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Kunstvilla Nürnberg?
     a: Entre semana, la franja de menor afluencia suele ser de 6pm a 7pm. Como el resto de los días el museo cierra a las 6pm, solo puede aprovecharse el miércoles, cuando permanece abierto hasta las 8pm. Los fines de semana suele haber bastante público durante todo el horario de apertura, de 11am a 6pm.
   - q: ¿Abre Kunstvilla Nürnberg los lunes?
     a: No. Según el horario vigente, el museo cierra los lunes. De martes a domingo abre de 11am a 6pm, salvo los miércoles, en que cierra a las 8pm. Antes de ir, consulte la web oficial, ya que los horarios pueden variar en días festivos.
   - q: ¿Cómo se llega a Kunstvilla en transporte público?
-    a: La forma más sencilla es tomar la línea U2 o la U3 hasta la estación Opernhaus, desde donde Blumenstraße 17 queda a un breve paseo. También puede llegar a pie desde la estación central (Nürnberg Hauptbahnhof) o desde la zona sur del casco antiguo.
+    a: Tome la línea U2 o la U3 hasta la estación Wöhrder Wiese, a una parada de la Nürnberg Hauptbahnhof, y camine unos cinco minutos hasta Blumenstraße 17. También puede llegar a pie desde la estación central en unos 10 minutos, o desde la zona este del casco antiguo.
   - q: ¿Cuánto tiempo conviene dedicar a Kunstvilla?
     a: Con 1–1,5 horas aproximadamente hay tiempo de recorrer la colección y una exposición temporal. Si piensa asistir a alguno de los talleres o actividades del museo, reserve más tiempo.
   - q: ¿Qué más se puede visitar en los alrededores?
@@ -53,11 +53,11 @@ Los fines de semana ocurre justo lo contrario. Sábados y domingos suele haber b
 
 ## Cómo llegar a Blumenstraße 17
 
-Desde el centro de Núremberg se llega fácilmente a pie. El museo está al sur de las murallas, en las calles que rodean la ópera del Staatstheater.
+Desde el centro de Núremberg se llega fácilmente a pie. El museo está justo al este de las murallas, en el barrio de Marienvorstadt.
 
-- **En U-Bahn:** la parada más cercana es la estación Opernhaus (líneas U2 y U3), a un breve paseo.
-- **Desde la estación central:** la Nürnberg Hauptbahnhof está lo bastante cerca como para ir andando. Camine hacia el oeste bordeando las murallas por el exterior, en dirección a la ópera.
-- **Desde el casco antiguo:** salga por cualquiera de las puertas del sur de la muralla y en pocos minutos habrá llegado.
+- **En U-Bahn:** la parada más cercana es la estación Wöhrder Wiese (líneas U2 y U3), a unos cinco minutos a pie.
+- **Desde la estación central:** la Nürnberg Hauptbahnhof está lo bastante cerca como para ir andando. Camine unos 10 minutos en dirección noreste.
+- **Desde el casco antiguo:** salga de las murallas por el lado este, junto a la parada de tranvía Marientor, y en pocos minutos habrá llegado.
 
 Ir en coche a esta parte de la ciudad apenas compensa: en U-Bahn o a pie llegará antes que buscando aparcamiento.
 
@@ -85,9 +85,9 @@ Si alguna actividad vespertina coincide con la apertura prolongada de los miérc
 
 Varios de los grandes espacios culturales de Núremberg quedan a poca distancia a pie de Kunstvilla, lo que facilita combinar visitas.
 
-- **Germanisches Nationalmuseum:** el mayor museo de historia cultural de Alemania se encuentra a un corto paseo, junto a la Kartäusertor. Visítelo primero, cuando aún esté descansado, porque puede ocupar fácilmente media jornada.
+- **Germanisches Nationalmuseum:** el mayor museo de historia cultural de Alemania se encuentra a unos 15 minutos a pie, junto a la Kartäusertor. Visítelo primero, cuando aún esté descansado, porque puede ocupar fácilmente media jornada.
 - **Neues Museum Nürnberg:** el museo de arte y diseño contemporáneos de la ciudad está en Klarissenplatz, justo dentro de las murallas. Verlo el mismo día permite contrastar una colección regional con otra internacional.
-- **Staatstheater Nürnberg:** la ópera queda en pleno camino. Un miércoles que empiece en Kunstvilla a las 6pm puede terminar con una función allí.
+- **Staatstheater Nürnberg:** la ópera queda a unos 15 minutos a pie, al otro lado de la estación central. Un miércoles que empiece en Kunstvilla a las 6pm puede terminar con una función allí.
 - **Las murallas:** entre una parada y otra, merece la pena recorrer el tramo de foso y torres que bordea el sur del casco antiguo.
 
 En cuanto al ritmo, dedique a Kunstvilla 1–1,5 horas, o algo más si alguna exposición temporal le atrapa. Encaja sin problema como segunda parada de la tarde o como sereno broche final de un miércoles intenso.

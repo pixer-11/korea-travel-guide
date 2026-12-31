@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: turin-parco-del-valentino
-srcHash: 'efd727d379c6'
+srcHash: '0cb3313d7a38'
 title: 瓦伦蒂诺公园：都灵旅行指南（4.6★）
 description: 瓦伦蒂诺公园（Parco del Valentino）是都灵市内最大的滨河公园，沿波河（Po）而建，全天24小时开放，工作日和周末早上7点到9点是人最少的时段。评分4.6★（49,888条点评）。游客怎么说、开放时间及游览贴士，一次看懂。
 quickAnswer: 瓦伦蒂诺公园是都灵市内最大的滨河公园，沿波河而建，全天24小时开放，工作日和周末早上7点到9点是人最少的时段。新巴洛克风格的瓦伦蒂诺城堡（Valentino Castle）和植物岩石花园都值得一去，周末中午12点到晚上11点人流拥挤，建议避开。博尔戈中世纪村（Borgo Medievale）及其要塞（Rocca）因改造工程暂停开放。
 faq:
   - q: 从都灵市中心怎么去瓦伦蒂诺公园？
-    a: 从新门火车站（Porta Nuova train station）步行大约15到20分钟即可到达，也可以搭乘沿维托里奥·埃马努埃莱二世大道（Corso Vittorio Emanuele II）行驶的有轨电车，在靠近马西莫·达泽利奥大道（Corso Massimo d'Azeglio）的站点下车。
+    a: 从新门火车站（Porta Nuova train station）步行大约15到20分钟即可到达，也可以搭乘9路或16路有轨电车，在公园旁的 Pellico 站或瓦伦蒂诺（Valentino）站下车。地铁1号线的 Marconi 站步行约10分钟。
   - q: 什么时候去人最少？
     a: 无论工作日还是周末，早上7点到9点都是人最少的时段。建议避开周末中午12点到晚上11点这段最拥挤的时间。
   - q: 需要门票吗？
@@ -30,7 +30,7 @@ faq:
 
 - 想去城堡，可从维托里奥·维内托广场（Piazza Vittorio Veneto）附近或马西莫·达泽利奥大道方向进入
 - 若想悠闲逛完城堡外围、岩石花园与滨河小径，建议预留1.5到2小时
-- 最近的交通方式：从新门火车站（Porta Nuova train station）步行15到20分钟即可到达，也可搭乘沿维托里奥·埃马努埃莱二世大道（Corso Vittorio Emanuele II）行驶的有轨电车
+- 最近的交通方式：9路和16路有轨电车（Pellico 站和瓦伦蒂诺（Valentino）站）、地铁1号线 Marconi 站（步行约10分钟），或从新门火车站（Porta Nuova train station）步行15到20分钟
 - 公园全天24小时开放，但博尔戈中世纪村及其要塞（Rocca）暂不对游客开放
 
 ## 像本地人一样游览

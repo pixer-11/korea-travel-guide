@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: monza-italian-grand-prix-formula-1
-srcHash: 'd4a2a58ac001'
+srcHash: '15fb529e35d9'
 title: 'Gran Premio de Italia de Fórmula 1 2026: lo que había que saber (Monza)'
 description: El Gran Premio de Italia 2026 estaba previsto para el 4-6 de septiembre en el Autódromo Nacional de Monza, justo al norte de Milán.
-quickAnswer: El Gran Premio de Italia 2026 estaba previsto para el 4-6 de septiembre en el Autódromo Nacional de Monza, justo al norte de Milán. Las entradas se vendían a través de Formula1.com y del canal oficial del circuito. La forma más sencilla de llegar al circuito es en tren hasta la estación de Monza y, desde allí, en autobús lanzadera o caminando 20 minutos por el Parco di Monza. Monza es una de las citas con más público de toda la temporada, y cada jornada suele convertirse en un día completo una vez se cuentan las colas de seguridad.
+quickAnswer: 'El Gran Premio de Italia 2026 estaba previsto para el 4-6 de septiembre en el Autódromo Nacional de Monza, justo al norte de Milán. Las entradas se vendían a través de Formula1.com y del canal oficial del circuito. La forma más sencilla de llegar al circuito es en tren: el autobús lanzadera del fin de semana de carrera sale de la estación de Monza, y Biassono–Lesmo Parco, en la línea S7, es la estación más cercana al circuito. Monza es una de las citas con más público de toda la temporada, y cada jornada suele convertirse en un día completo una vez se cuentan las colas de seguridad.'
 faq:
   - q: ¿Cuáles son las fechas oficiales del Gran Premio de Italia 2026?
     a: El fin de semana de carrera estaba previsto para el 4-6 de septiembre de 2026 en el Autódromo Nacional de Monza.
   - q: ¿Cómo se llega desde Milán hasta el circuito de Monza?
-    a: Hay que tomar un tren regional de Trenord desde Milano Centrale o Porta Garibaldi hasta la estación de Monza (unos 12-15 minutos) y, desde allí, usar los autobuses lanzadera habilitados para el fin de semana de carrera hasta el circuito, o bien caminar unos 25-30 minutos por el Parco di Monza.
+    a: Hay que tomar un tren regional de Trenord desde Milano Centrale o Porta Garibaldi hasta la estación de Monza (unos 12-15 minutos) y, desde allí, usar los autobuses lanzadera habilitados para el fin de semana de carrera hasta el circuito, que está a unos 5 km. La línea S7 desde Milano Porta Garibaldi llega a Biassono–Lesmo Parco, la estación más cercana al circuito.
   - q: ¿Dónde convenía comprar las entradas?
     a: Las entradas se vendían a través del canal oficial de venta de Formula1.com y del propio sitio web del circuito de Monza. Las localidades de tribuna, especialmente las cercanas a la recta de Rettifilo, tendían a agotarse pronto dentro del periodo de venta.
   - q: ¿Cuántos días conviene reservar para el evento?
@@ -26,7 +26,7 @@ Los Tifosi convierten esta cita en una auténtica carrera en casa para Ferrari, 
 
 ## Cómo llegar
 
-Monza se encuentra a unos 15-20 km al noreste de Milán, y la mayoría de los visitantes se alojan en Milán y hacen la excursión en el día. Desde Milano Centrale o Milano Porta Garibaldi, los trenes regionales de Trenord llegan a la estación de Monza en aproximadamente 12-15 minutos. Desde allí, autobuses lanzadera habilitados especialmente para el fin de semana de carrera dan servicio a las puertas del circuito; como alternativa, quienes quieran conocer el parque pueden recorrer a pie los 25-30 minutos que separan la estación del circuito a través del Parco di Monza.
+Monza se encuentra a unos 15-20 km al noreste de Milán, y la mayoría de los visitantes se alojan en Milán y hacen la excursión en el día. Desde Milano Centrale o Milano Porta Garibaldi, los trenes regionales de Trenord llegan a la estación de Monza en aproximadamente 12-15 minutos. Desde allí, autobuses lanzadera habilitados especialmente para el fin de semana de carrera dan servicio a las puertas del circuito; a pie se tarda más de una hora a través del Parco di Monza. La línea S7 desde Milán también para en Biassono–Lesmo Parco, la estación más cercana al circuito.
 
 Los dos aeropuertos de Milán, Malpensa y Linate, están conectados con la ciudad por tren o autobús, y Bérgamo Orio al Serio es una alternativa viable de bajo coste a poco más de una hora. Las carreteras alrededor del circuito quedan colapsadas el día de la carrera; los aparcamientos disuasorios oficiales suelen estar señalizados bastante lejos de la zona inmediata del circuito, y son preferibles a intentar aparcar cerca de la pista.
 

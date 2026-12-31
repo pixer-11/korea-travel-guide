@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malaga-mercado-de-salamanca
-srcHash: '30e54bc35ac8'
+srcHash: '9eac3697ace6'
 title: 'Mercado de Salamanca: Guía de Viaje de Málaga (4,2★)'
 description: 'El Mercado de Salamanca es un mercado de barrio situado en la calle San Bartolomé 1, en el distrito malagueño de El Molinillo, a unos 15 minutos a pie al norte del casco antiguo. 4,2★ (2.407 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado de Salamanca es un mercado de barrio situado en la calle San Bartolomé 1, en el distrito malagueño de El Molinillo, a unos 15 minutos a pie al norte del casco antiguo. Sus puestos de fruta, verdura y carne se reparten dentro de una nave neoárabe construida en los años veinte. Abre de lunes a sábado de 8:00 a 15:00 y permanece cerrado los domingos. Los sábados es cuando más gente hay, de 10:00 a 15:00, así que conviene ir a las 8:00 o entre semana.
@@ -26,7 +26,7 @@ Ese aire neoárabe es lo que atrae a buena parte de los visitantes hasta aquí. 
 
 ## Cómo llegar, en El Molinillo
 
-El mercado se encuentra en la calle San Bartolomé 1, en El Molinillo, un antiguo barrio obrero al oeste del cauce del Guadalmedina, al norte del centro histórico. Desde la Plaza de la Constitución se tarda unos 15 minutos caminando: hay que dirigirse hacia el norte atravesando el casco antiguo y luego cruzar hacia el lado del río del distrito Centro.
+El mercado se encuentra en la calle San Bartolomé 1, en El Molinillo, un antiguo barrio obrero al este del cauce del Guadalmedina, al norte del centro histórico. Desde la Plaza de la Constitución se tarda unos 15 minutos caminando: hay que dirigirse hacia el norte atravesando el casco antiguo y luego cruzar hacia el lado del río del distrito Centro.
 
 Las calles de esta zona son más estrechas y residenciales que las del entorno de la catedral. Aquí encontrará ropa tendida en los balcones, bares de barrio y pequeños comercios, más que tiendas de recuerdos. Algunas referencias ayudan a situarse si va a enlazar varias paradas:
 

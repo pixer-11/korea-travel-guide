@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: seville-mercado-de-la-encarnacion
-srcHash: 'e54d66f3b21e'
+srcHash: 'e13d15055ddd'
 title: 'Mercado de la Encarnación: guía de viaje de Sevilla (4,3★)'
 description: 'El Mercado de la Encarnación es el mercado de abastos cubierto de frutas, verduras, carne y pescado que ocupa la planta baja bajo el Metropol Parasol (Las Setas), en el Casco Antiguo de Sevilla. 4,3★ (2.689 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Mercado de la Encarnación es el mercado de abastos cubierto de frutas, verduras, carne y pescado que ocupa la planta baja bajo el Metropol Parasol (Las Setas), en el Casco Antiguo de Sevilla. Abre de lunes a sábado de 8:00 a 15:00 y cierra los domingos, así que conviene ir por la mañana, cuando los puestos de pescado están mejor surtidos. Después, se puede bajar a las ruinas romanas del Antiquarium o subir al mirador sobre las Setas.
+quickAnswer: El Mercado de la Encarnación es el mercado de abastos cubierto de frutas, verduras, carne y pescado que ocupa la planta baja bajo el Metropol Parasol (Las Setas), en el Casco Antiguo de Sevilla. Abre de lunes a sábado de 8:00 a 15:00 y cierra los domingos, así que conviene ir por la mañana, cuando los puestos de pescado están mejor surtidos. Después, se puede bajar a las ruinas romanas del Antiquarium (cerrado los lunes) o subir al mirador sobre las Setas.
 faq:
   - q: ¿Cuál es el horario del Mercado de la Encarnación?
     a: De lunes a sábado, de 8:00 a 15:00. Cierra los domingos. Conviene ir por la mañana, ya que algunos puestos empiezan a recoger antes del cierre de las 15:00.
@@ -83,7 +83,7 @@ Ir en coche hasta el Casco Antiguo da más problemas de los que compensa: el acc
 
 ## Después de que bajen la última persiana
 
-Una mañana de mercado enlaza fácilmente con el resto del complejo de las Setas. Los suelos romanos del Antiquarium están justo debajo, bajo los pies del visitante. La pasarela de la azotea resulta especialmente atractiva al final del día, cuando la luz incide sobre la Giralda. Conviene consultar los horarios y las entradas actuales en la web oficial de Setas de Sevilla antes de ir.
+Una mañana de mercado enlaza fácilmente con el resto del complejo de las Setas. Los suelos romanos del Antiquarium están justo debajo, bajo los pies del visitante, y se pueden visitar de martes a domingo. La pasarela de la azotea resulta especialmente atractiva al final del día, cuando la luz incide sobre la Giralda. Conviene consultar los horarios y las entradas actuales en la web oficial de Setas de Sevilla antes de ir.
 
 Caminando diez minutos hacia el norte por las calles Regina y Feria se llega a la Alameda de Hércules. Este largo bulevar arbolado está lleno de terrazas y es un buen lugar para sentarse una vez que el mercado cierra, a las 15:00.
 

@@ -52,37 +52,21 @@ place:
 tags:
   - paihia
   - top attraction
-quickAnswer: 'Paihia Wharf is the main boat departure point in Paihia, Bay of Islands: passenger ferries to Russell and most Hole in the Rock, dolphin and island cruises leave from here. It shows as open 24 hours, but each sailing runs to its own operator''s timetable. Book a seat ahead in summer and be at the pier before boarding time.'
+quickAnswer: 'Paihia Wharf is the main boat departure point in Paihia, Bay of Islands: passenger ferries to Russell and most Hole in the Rock, dolphin and island cruises leave from here. Each sailing runs to its own operator''s timetable. Book a seat ahead in summer and be at the pier before boarding time.'
 faq:
   - q: How do I get from Paihia Wharf to Russell?
-    a: >-
-      Take the passenger ferry from the wharf. The crossing takes only a few
-      minutes and lands on The Strand in Russell. If you're bringing a car, use
-      the vehicle ferry from Opua to Okiato instead.
+    a: Take the passenger ferry from the wharf. The crossing takes about 15 minutes and lands on The Strand in Russell. If you're bringing a car, use the vehicle ferry from Opua to Okiato instead.
   - q: Which tours leave from Paihia Wharf?
-    a: >-
-      Most of the main Bay of Islands trips: Hole in the Rock cruises to Cape
-      Brett, dolphin-watching trips, ferries and cruises to Urupukapuka Island,
-      sailing and fishing charters, and water taxis. Book at the shore-end
-      offices, at the i-SITE on Marsden Road, or online.
+    a: 'Most of the main Bay of Islands trips: Hole in the Rock cruises to Cape Brett, dolphin-watching trips, ferries and cruises to Urupukapuka Island, sailing and fishing charters, and water taxis. Book at the shore-end offices, at the i-SITE on Marsden Road, or online.'
   - q: Is there parking at Paihia Wharf?
-    a: >-
-      There is street parking along Marsden Road and nearby, but it fills up in
-      peak summer. If you're staying in central Paihia, walking to the wharf is
-      easier.
+    a: There is street parking along Marsden Road and nearby, but it fills up in peak summer. If you're staying in central Paihia, walking to the wharf is easier.
   - q: How long should I allow?
-    a: >-
-      A walk out along the pier takes 15–20 minutes. Allow a half day for a Hole
-      in the Rock or dolphin cruise, or a full day if you add an island stop on
-      Urupukapuka.
+    a: A walk out along the pier takes 15–20 minutes. Allow a half day for a Hole in the Rock or dolphin cruise, or a full day if you add an island stop on Urupukapuka.
   - q: What is near Paihia Wharf?
-    a: >-
-      The Bay of Islands i-SITE is right by the wharf. The Waitangi Treaty
-      Grounds are about 2 km north along the waterfront, and Russell is a short
-      ferry ride across the bay.
+    a: The Bay of Islands i-SITE is right by the wharf. The Waitangi Treaty Grounds are about 2 km north along the waterfront, and Russell is a short ferry ride across the bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-25'
+updatedDate: '2027-01-01'
 ---
 
 Out on the planks, the boats line up along both sides. Catamarans with tour company names on their hulls, the smaller Russell passenger ferry, water taxis tied up between them. Paihia Wharf is less a sight than the Bay of Islands' front door. Nearly every trip onto the water starts with a walk down this pier.
@@ -109,7 +93,7 @@ Half-day cruises suit most first visits. Budget a full day if you plan to combin
 
 ## Crossing to Russell
 
-The short passenger ferry ride across to Russell is the simplest trip of all. It takes only a few minutes and lands you on The Strand. That is Russell's waterfront, home to Christ Church, the oldest surviving church in New Zealand, and Pompallier Mission.
+The short passenger ferry ride across to Russell is the simplest trip of all. It takes about 15 minutes and lands you on The Strand. That is Russell's waterfront, home to Christ Church, the oldest surviving church in New Zealand, and Pompallier Mission.
 
 Note that this boat carries foot passengers only. Drivers who want their car in Russell take the vehicle ferry from Opua, south of Paihia, to Okiato. Fares and sailing times are posted at the wharf and on the operators' sites.
 
@@ -134,4 +118,4 @@ Since this is a working pier, keep out of the boarding lanes when you're not boa
 
 Walk away from the pier in either direction and you're on the beach. The Waitangi Treaty Grounds sit about 2 km north and are an easy walk along the shore and over the Waitangi bridge. The Treaty of Waitangi was signed there in 1840, and the grounds hold the carved meeting house and a large waka. Allow at least half a day.
 
-Head south and the coastal track leads on toward Opua. Back on Marsden Road, cafés, ice-cream shops and takeaways face the water. The pier is the classic spot for an evening walk, since the 24-hour listing means nothing locks you out after the last boat has gone.
+Head south and the coastal track leads on toward Opua. Back on Marsden Road, cafés, ice-cream shops and takeaways face the water. The pier is the classic spot for an evening walk, and nothing locks you out after the last boat has gone.

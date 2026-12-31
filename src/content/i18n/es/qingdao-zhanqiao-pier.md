@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: qingdao-zhanqiao-pier
-srcHash: 'f0c261bd522e'
+srcHash: '7f40f36808a7'
 title: 'Muelle de Zhanqiao: Guía de viaje de Qingdao'
 description: 'El muelle de Zhanqiao (Zhanqiao Pier) es el hito costero más antiguo de Qingdao: un embarcadero de piedra y madera de 440 metros en el distrito de Shinan que termina en el pabellón de doble alero Huilan Ge, el mismo edificio octogonal que probablemente hayas visto en las etiquetas de la cerveza Tsingtao.'
 quickAnswer: 'El muelle de Zhanqiao (Zhanqiao Pier) es el hito costero más antiguo de Qingdao: un embarcadero de piedra y madera de 440 metros en el distrito de Shinan que termina en el pabellón de doble alero Huilan Ge, el mismo edificio octogonal que probablemente hayas visto en las etiquetas de la cerveza Tsingtao. Es gratuito, está abierto todo el día, y lo mejor es recorrerlo al amanecer o justo antes del atardecer, cuando la luz sobre la bahía de Qingdao (Qingdao Bay) tiñe el agua de color cobre. Reserva entre 30 y 45 minutos y luego continúa a pie hacia Badaguan o Zhongshan Road.'
@@ -26,7 +26,7 @@ Camina hasta el final y llegarás al Huilan Ge, un pabellón octogonal de dos pl
 
 ## Cómo llegar
 
-Zhanqiao se encuentra en el número 14 de Tai Ping Lu, en el distrito de Shinan, justo donde Zhongshan Road se encuentra con el paseo marítimo. La parada de metro más cercana es la estación de tren de Qingdao (Qingdao Railway Station), en la Línea 3, a unos 10 minutos caminando hacia el sur por Tai Ping Lu con la bahía a tu izquierda.
+Zhanqiao se encuentra en el número 14 de Tai Ping Lu, en el distrito de Shinan, justo donde Zhongshan Road se encuentra con el paseo marítimo. La parada de metro más cercana es la estación de tren de Qingdao (Qingdao Railway Station), en la Línea 3, a unos 10 minutos caminando hacia el sureste; el último tramo va por Tai Ping Lu con la bahía a tu derecha.
 
 Si vienes desde la zona de Badaguan o la Concesión Alemana, es un paseo fácil de 20 minutos o un corto trayecto en taxi; la mayoría de los conductores lo conocen simplemente como "Zhanqiao". La propia estación de tren de Qingdao, un edificio bajo con una torre del reloj de construcción alemana, merece un vistazo al pasar.
 

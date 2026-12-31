@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seattle-le-panier
-srcHash: '20c69758f151'
+srcHash: '4f02d1ccb342'
 title: 'Le Panier: guía de viaje de Seattle (4,7★)'
-description: 'Le Panier es una panadería de estilo francés ubicada en Pike Place, dentro del mercado Pike Place Market de Seattle, conocida sobre todo por sus shortbread de lavanda y sus torres de macarons. 4,7★ (3.163 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Le Panier es una panadería de estilo francés ubicada en Pike Place, dentro del mercado Pike Place Market de Seattle, conocida sobre todo por sus shortbread de lavanda y sus torres de macarons. Abre todos los días de 7am a 6pm, y el momento más tranquilo para visitarla es justo a la apertura entre semana; los fines de semana se mantiene concurrida desde las 9am hasta casi la hora de cierre, y solo baja el ritmo en la última hora antes de las 6pm. Durante casi todo el día hay que contar con una pequeña fila en la acera; se acepta tanto efectivo como tarjeta, y el servicio es en mostrador, sin mesas.
+description: 'Le Panier es una panadería de estilo francés ubicada en Pike Place, dentro del mercado Pike Place Market de Seattle, conocida sobre todo por su repostería francesa, sus panes y sus macarons. 4,7★ (3.163 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Le Panier es una panadería de estilo francés ubicada en Pike Place, dentro del mercado Pike Place Market de Seattle, conocida sobre todo por su repostería francesa, sus panes y sus macarons. Abre de 7am a 5pm, y el momento más tranquilo para visitarla es justo a la apertura entre semana; los fines de semana se mantiene concurrida desde las 9am hasta la hora de cierre. Durante casi todo el día hay que contar con una pequeña fila en la acera; se acepta tanto efectivo como tarjeta, y el servicio es en mostrador, sin mesas.
 faq:
   - q: ¿Por qué es conocida Le Panier?
-    a: Por su shortbread de lavanda, especialidad de la casa, además de macarons franceses, canelés y croissants horneados a diario.
+    a: Por sus macarons franceses, canelés y croissants horneados a diario, además de los sablés, un shortbread francés con mucha mantequilla.
   - q: ¿Cuál es el horario de Le Panier?
-    a: Abre todos los días de 7am a 6pm, los siete días de la semana, sin excepciones de apertura temprana ni cierre tardío.
+    a: Abre todos los días de 7am a 5pm, excepto Acción de Gracias, el día de Navidad y el día de Año Nuevo, cuando permanece cerrada.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana el ritmo es constante durante todo el día, pero la franja más tranquila de todas es de 5pm a 6pm los fines de semana, justo antes del cierre. Los fines de semana se mantiene concurrida de 9am a 5pm.
+    a: Entre semana el ritmo es constante durante todo el día. Los fines de semana se mantiene concurrida desde las 9am hasta el cierre, a las 5pm.
   - q: ¿Cómo llegar a Le Panier sin auto?
     a: Está a unos 10 minutos a pie, cuesta abajo, desde la estación Westlake Station del tren ligero Link, o a poca distancia de las paradas Westlake del tranvía Seattle Streetcar.
   - q: ¿Hay asientos en Le Panier?
@@ -24,19 +24,19 @@ Pike Place Market reúne cientos de puestos que venden de todo, desde pescado ha
 
 La vitrina es larga y vale la pena recorrerla entera antes de decidir. Le Panier hornea según la tradición francesa, así que junto al espresso encontrarás hojaldre laminado, canelés y una selección rotativa de tartas.
 
-Los macarons son los que más protagonismo se llevan en Instagram, apilados en una torre multicolor cerca de la caja, pero los clientes habituales suelen dejarlos de lado por el shortbread de lavanda, la especialidad propia de la panadería.
+Los macarons son los que más protagonismo se llevan en Instagram, apilados en una torre multicolor cerca de la caja, pero los sablés, un shortbread francés con mucha mantequilla, también merecen una mirada.
 
-- Shortbread de lavanda (la especialidad de la casa)
+- Sablés (de avellana, de chocolate o de naranja y pistacho)
 - Macarons en sabores de temporada rotativos
 - Canelés con una costra oscura y caramelizada
 - Croissants y pain au chocolat
 - Baguettes y panes de campo para llevar
 
-## El ritual del shortbread de lavanda
+## Los sablés
 
-Si preguntas por qué alguien lleva una galleta en el equipaje facturado, la respuesta suele ser este shortbread. Se corta grueso, se presiona con brotes de lavanda seca y se vende en latas pensadas para el viaje, no para comerse el mismo día.
+Los sablés son la versión francesa del shortbread, y Le Panier prepara varios. Los hay con avellanas, con chocolate o con almendras, naranja confitada y pistachos, y existe una caja decorativa surtida.
 
-Tanto los locales como los turistas suelen comprar dos: una para comer de pie en Pike Place y otra para regalar más adelante. Si solo vas a probar una cosa aquí, esta es la que merece la fila.
+Una caja surtida de sablés es un regalo fácil. Come unos cuantos en Pike Place y guarda el resto para después.
 
 ## Cómo llegar entre el gentío del mercado
 
@@ -46,11 +46,11 @@ El estacionamiento en la zona inmediata es escaso y de parquímetro; el Pike Pla
 
 ## Cómo elegir el momento para evitar el gentío
 
-Le Panier abre los siete días de la semana de 7am a 6pm, sin excepciones de apertura temprana ni cierre tardío. Entre semana el ritmo es constante pero manejable a lo largo del día, por lo que casi cualquier hora en día laborable es una apuesta razonablemente segura.
+Le Panier abre de 7am a 5pm todos los días excepto Acción de Gracias, el día de Navidad y el día de Año Nuevo. Entre semana el ritmo es constante pero manejable a lo largo del día, por lo que casi cualquier hora en día laborable es una apuesta razonablemente segura.
 
-Los fines de semana son otra historia: el mostrador se mantiene ocupado desde las 9am hasta cerca de las 5pm, lo que cubre casi todo el día. El único respiro confiable, ya sea sábado o domingo, llega en la última hora antes del cierre, de 5pm a 6pm, cuando la ola de turistas ha disminuido y la vitrina suele quedar reducida a lo que sobra.
+Los fines de semana son otra historia: el mostrador se mantiene ocupado desde las 9am sin parar hasta el cierre, a las 5pm, lo que cubre casi todo el día. Ya sea sábado o domingo, no cuentes con un respiro antes del cierre.
 
-Si prefieres encontrar toda la selección de repostería en lugar de los restos del final del día, una mañana entre semana es mejor opción que el tranquilo horario del domingo por la tarde.
+Si prefieres encontrar toda la selección de repostería en lugar de los restos del final del día, una mañana entre semana es la mejor apuesta.
 
 ## Cómo pedir en el mostrador
 

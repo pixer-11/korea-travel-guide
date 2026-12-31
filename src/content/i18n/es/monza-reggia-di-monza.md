@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monza-reggia-di-monza
-srcHash: '46ed9b80666a'
+srcHash: 'd031697226ab'
 title: 'la Reggia di Monza: guía de viaje de Monza'
 description: La Reggia di Monza es un vasto palacio real neoclásico ubicado justo al norte de Milán. Abre de miércoles a domingo, con horarios que varían según la temporada entre semana y de 10:30 a 18:30 h los fines de semana.
 quickAnswer: La Reggia di Monza es un vasto palacio real neoclásico ubicado justo al norte de Milán. Abre de miércoles a domingo, con horarios que varían según la temporada entre semana y de 10:30 a 18:30 h los fines de semana. De miércoles a viernes abre de 10:00 a 16:00 h de octubre a mayo y de 14:30 a 19:30 h de junio a septiembre. Los festivos se aplica el horario de fin de semana. Es un lugar muy visitado, así que, para adelantarte a las multitudes del fin de semana, llega justo a la apertura entre semana o a las 10:30 h el domingo. Reserva entre dos y tres horas para los apartamentos reales y al menos una hora más para recorrer el parque que lo rodea.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las tardes de miércoles a viernes suelen ser más tranquilas. Los fines de semana va llegando cada vez más gente, así que lo mejor es llegar justo a la apertura, a las 10:30 h tanto el sábado como el domingo.
   - q: ¿Cómo se llega a la Reggia di Monza desde Milán?
-    a: Toma un tren desde Milano Centrale o Porta Garibaldi hasta la estación de Monza (unos 20-30 minutos) y luego camina aproximadamente 15-20 minutos hacia el norte hasta Viale Brianza, o toma un breve trayecto en taxi.
+    a: Toma un tren desde Milano Centrale o Porta Garibaldi hasta la estación de Monza (unos 20-30 minutos) y luego camina aproximadamente 25-30 minutos hacia el norte hasta Viale Brianza, o toma el autobús Z221 o un breve trayecto en taxi.
   - q: ¿Está la Reggia di Monza conectada con el circuito del Gran Premio?
     a: Sí, el Autodromo Nazionale Monza, sede del Gran Premio de Italia, se encuentra dentro del parque del palacio, el Parco di Monza, lo que hace muy fácil combinar ambas visitas para los aficionados al motor.
 ---
@@ -26,7 +26,7 @@ En el interior, los apartamentos reales conservan esa historia superpuesta: salo
 
 ## Cómo llegar
 
-Monza se encuentra a unos 15 km al noreste de Milán, y el palacio es una excursión de un día sencilla. Los trenes desde Milano Centrale o Milano Porta Garibaldi circulan con frecuencia hacia la estación de Monza, desde donde la Reggia queda a unos 15-20 minutos a pie hacia el norte, atravesando el centro de la ciudad, o a un breve trayecto en taxi si prefieres guardar energías para el parque.
+Monza se encuentra a unos 15 km al noreste de Milán, y el palacio es una excursión de un día sencilla. Los trenes desde Milano Centrale o Milano Porta Garibaldi circulan con frecuencia hacia la estación de Monza, desde donde la Reggia queda a unos 25-30 minutos a pie hacia el norte, atravesando el centro de la ciudad, o a un breve trayecto en taxi o en el autobús Z221 si prefieres guardar energías para el parque.
 
 Si vas en coche, Viale Brianza cuenta con un gran parque público (el Parco di Monza) contiguo a los terrenos del palacio, con zonas de aparcamiento de pago cerca de las entradas principales, algo útil ya que el parque que rodea el palacio también alberga el famoso circuito de Monza.
 

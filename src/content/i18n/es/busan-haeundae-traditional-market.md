@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: busan-haeundae-traditional-market
-srcHash: '6e3027b2d285'
+srcHash: 'b830970eb5a0'
 title: 'Mercado Tradicional de Haeundae: Guía de Viaje de Busan (4.2★)'
 description: El Mercado Tradicional de Haeundae (Haeundae Traditional Market) es un callejón techado de puestos de comida callejera y productos frescos, justo detrás de la playa de Haeundae, abierto todos los días de 9:00 a 22:00. 4.2★ (3.580 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Mercado Tradicional de Haeundae es un callejón techado de puestos de comida callejera y productos frescos, justo detrás de la playa de Haeundae, abierto todos los días de 9:00 a 22:00. Ve entre las 9:00 y las 11:00 si quieres moverte con libertad y ver a los vendedores instalando sus puestos; evita el horario de 17:00 a 22:00 los fines de semana, cuando el callejón se llena de gente cenando. Reserva una hora, ve con hambre y lleva efectivo para los puestos más pequeños.
 faq:
   - q: ¿Cómo llego al Mercado Tradicional de Haeundae?
-    a: Toma la Línea 2 del Metro de Busan hasta la Estación de Haeundae (Haeundae Station) y sal por la Salida 5. Son unos 10 minutos caminando hacia el noreste en dirección a la playa; el callejón del mercado se ramifica desde Gunam-ro.
+    a: Toma la Línea 2 del Metro de Busan hasta la Estación de Haeundae (Haeundae Station) y sal por la Salida 3. Son unos 5 minutos caminando en dirección a la playa; el callejón del mercado se ramifica desde Gunam-ro.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Tanto entre semana como los fines de semana, el momento más tranquilo es de 9:00 a 11:00, justo después de que el mercado abre por el día.
   - q: ¿Qué horario debería evitar?
@@ -26,7 +26,7 @@ Aquí vienes por el contraste entre la playa y las callejuelas del barrio. La pl
 
 El mercado se encuentra en 22-1 Gunam-ro 41beon-gil, en Haeundae, a poca distancia a pie de la calle principal de la playa.
 
-Toma la **Línea 2 del Metro de Busan hasta la Estación de Haeundae (Haeundae Station)** y sal por la **Salida 5**. Desde ahí son unos 10 minutos caminando hacia el noreste, siguiendo las señales en dirección a la playa; el callejón del mercado se ramifica desde Gunam-ro antes de llegar a la arena.
+Toma la **Línea 2 del Metro de Busan hasta la Estación de Haeundae (Haeundae Station)** y sal por la **Salida 3**. Desde ahí son unos 5 minutos caminando, siguiendo las señales en dirección a la playa; el callejón del mercado se ramifica desde Gunam-ro antes de llegar a la arena.
 
 Los taxis desde cualquier punto de Haeundae son baratos y prácticos si llevas equipo de playa.
 

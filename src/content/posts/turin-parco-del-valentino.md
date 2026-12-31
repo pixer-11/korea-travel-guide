@@ -71,7 +71,7 @@ tags:
 quickAnswer: Parco del Valentino in Turin is the city's largest riverside park, open 24 hours daily along the Po, and it's calmest on weekday and weekend mornings between 7am and 9am. Come for the neo-baroque Valentino Castle and the botanical rock garden, and avoid weekend afternoons from noon to 11pm when it's packed. The Borgo Medievale and its Rocca are closed for redevelopment.
 faq:
   - q: How do I get to Parco del Valentino from central Turin?
-    a: Walk about 15-20 minutes from Porta Nuova train station, or take a tram along Corso Vittorio Emanuele II to stops near Corso Massimo d'Azeglio.
+    a: Walk about 15-20 minutes from Porta Nuova train station, or take tram 9 or 16 to the Pellico or Valentino stop beside the park. Marconi on metro Line 1 is about 10 minutes away on foot.
   - q: When is the quietest time to visit?
     a: Both weekdays and weekends are calmest between 7am and 9am. Try to avoid weekend afternoons from noon to 11pm, when it's busiest.
   - q: Is there an entrance fee?
@@ -82,7 +82,7 @@ faq:
     a: The Murazzi embankment lies just north along the river, a popular spot for evening walks, and Piazza Vittorio Veneto sits at the park's edge with cafes and river views.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 You enter from Corso Massimo d'Azeglio and the traffic noise drops away almost immediately. Plane trees and horse chestnuts, some over a century old, arch over gravel paths that trace the curve of the Po river. Rowing crews slice past below the embankment; joggers and cyclists share the same wide lanes without much friction.
 
@@ -96,7 +96,7 @@ Near the castle, a small rock garden (giardino roccioso) packs alpine plants and
 
 - Enter near Piazza Vittorio Veneto or from Corso Massimo d'Azeglio for the castle
 - Allow 1.5 to 2 hours to cover castle grounds, rock garden, and river path at an easy pace
-- Nearest transit: Porta Nuova train station, then a 15-20 minute walk, or tram lines running along Corso Vittorio Emanuele II
+- Nearest transit: trams 9 and 16 (Pellico and Valentino stops), Marconi metro station (Line 1, about 10 minutes on foot), or Porta Nuova train station, then a 15-20 minute walk
 - The park is open 24 hours, but the Borgo Medievale and its Rocca are closed to visitors
 
 ## How to visit like a local

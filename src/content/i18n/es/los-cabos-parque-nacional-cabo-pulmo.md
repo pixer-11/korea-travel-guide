@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: los-cabos-parque-nacional-cabo-pulmo
-srcHash: '8f534046c9b0'
+srcHash: '9199215aa772'
 title: 'Parque Nacional Cabo Pulmo: guía de viaje de Los Cabos (4.8★)'
 description: En el East Cape de Los Cabos, a unas dos horas en coche al norte de San José del Cabo, el Parque Nacional Cabo Pulmo protege uno de los pocos arrecifes de coral duro del mar de Cortés. Con 4.8★ (2,359 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
 quickAnswer: A unas dos horas en coche al norte de San José del Cabo, en el East Cape de Los Cabos, se encuentra el Parque Nacional Cabo Pulmo, un parque marino que gira en torno a uno de los pocos arrecifes de coral duro del mar de Cortés. Lo recomendable es contratar la salida con alguno de los operadores locales de buceo o esnórquel del pueblo que cuentan con licencia. Organice la mañana según el horario publicado por el parque, que hoy es de 8am–5pm, aunque varía a lo largo del año.
 faq:
   - q: ¿Cómo se llega a Cabo Pulmo desde Los Cabos?
-    a: Desde San José del Cabo, tome la Carretera 1 hacia el norte y desvíese al este en dirección a La Ribera. A partir de ahí, una carretera pavimentada baja hacia el sur bordeando la costa. Calcule unas dos horas de trayecto. En el mapa, el camino costero que sale de San José parece más corto, pero buena parte de su recorrido no está asfaltada.
+    a: Desde San José del Cabo, tome la Carretera 1 hacia el norte y desvíese al este en dirección a La Ribera. A partir de ahí, la carretera baja hacia el sur hasta el pueblo; aproximadamente los últimos 10 kilómetros son de terracería. Calcule unas dos horas de trayecto. En el mapa, el camino costero que sale de San José parece más corto, pero buena parte de su recorrido no está asfaltada.
   - q: ¿Se puede hacer esnórquel en Cabo Pulmo sin contratar un tour?
-    a: Solo en algunas zonas de playa, porque a la mayor parte del arrecife únicamente se accede con un operador local autorizado. Pregunte en cualquier centro de buceo del pueblo qué tramos de playa admiten a quienes van por su cuenta.
+    a: 'La guía del visitante del parque dice que no: para hacer esnórquel se necesita un guía acreditado, así que reserve con un operador local autorizado. Sin guía todavía puede nadar en zonas de arena, hasta 20 metros de la orilla, en las playas de Miramar Norte, Cabo Pulmo, El Arbolito y Los Frailes.'
   - q: ¿Cuál es la mejor época del año para visitarlo?
     a: Entre diciembre y marzo pasan las ballenas jorobadas. En primavera llegan las mantas mobula, y el agua alcanza su temperatura más alta entre el verano y el otoño. Como el final del verano y el otoño coinciden con la temporada de huracanes, conviene tener fechas flexibles.
   - q: ¿Cuánto tiempo hay que dedicarle a Cabo Pulmo?
@@ -26,7 +26,7 @@ Basta con meterse al agua para comprobarlo. Los cardúmenes de jureles se apiña
 
 ## Por carretera hacia el East Cape
 
-Llegar hasta aquí exige cierto esfuerzo. Casi todos los visitantes salen de San José del Cabo por la Carretera 1 hacia el norte y luego se desvían al este, rumbo a La Ribera. Desde ese punto, una carretera pavimentada desciende hacia el sur por la costa hasta el pueblo. Cuente con unas dos horas en cada sentido.
+Llegar hasta aquí exige cierto esfuerzo. Casi todos los visitantes salen de San José del Cabo por la Carretera 1 hacia el norte y luego se desvían al este, rumbo a La Ribera. Desde ese punto, una carretera desciende hacia el sur hasta el pueblo, y aproximadamente los últimos 10 kilómetros son de terracería. Cuente con unas dos horas en cada sentido.
 
 La alternativa es el camino costero que parte de San José. El paisaje es precioso, pero hay largos tramos de terracería con ondulaciones. Con tiempo seco, un coche de alquiler con buena altura al suelo lo recorre sin problema. Si ha llovido, infórmese en la zona antes de intentarlo.
 
@@ -52,7 +52,7 @@ Aquí las cosas funcionan con unas reglas que conviene respetar. A la mayor part
 - **Protector solar:** use uno que no dañe el arrecife o, mejor todavía, una camiseta de licra de manga larga.
 - **Sin tocar:** está prohibido tocar el coral, pisar el arrecife y recoger conchas.
 - **Prohibida la pesca:** en todo el parque no se permite ninguna extracción, ni desde la orilla ni desde las embarcaciones.
-- **Esnórquel desde la playa:** solo algunas zonas de playa admiten a quienes van sin guía. Antes de meterse al agua, pregunte a su operador cuáles son.
+- **Baño en la playa:** para hacer esnórquel se necesita guía. Sin guía, solo se puede nadar en zonas de arena cercanas a la orilla en determinadas playas.
 
 Como el parque es muy conocido, no espere estar solo en los meses de mayor afluencia. Lo mejor es reservar la primera salida, con la que normalmente llegará al arrecife antes que los excursionistas que suben en coche desde Cabo.
 

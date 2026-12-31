@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: genting-highlands-skytropolis-indoor-theme-park
-srcHash: '354c74f15d7e'
+srcHash: '9246934126ef'
 title: 'Skytropolis Indoor Theme Park: guía de viaje de Genting Highlands'
 description: 'Skytropolis Indoor Theme Park está en el Nivel 1 de First World Plaza, en Resorts World Genting, abierto todos los días de 11:00 a 21:00 (hasta las 22:00 los sábados). 4.0★ (3,109 reseñas): esto dicen los visitantes, horarios y consejos.'
 quickAnswer: Skytropolis Indoor Theme Park está en el Nivel 1 de First World Plaza, en Resorts World Genting, y abre todos los días de 11:00 a 21:00 (hasta las 22:00 los sábados). Es una alternativa climatizada al clima brumoso y a menudo lluvioso de las Highlands, con más de 20 atracciones —desde carruseles hasta montañas rusas— bajo un techo abovedado de cristal. Conviene ir justo a la apertura, a las 11:00, o después de las 19:00 para evitar la avalancha de las vacaciones escolares.
 faq:
   - q: ¿Cuál es el horario de Skytropolis?
-    a: Abre de 11:00 a 21:00 de domingo a viernes, y de 11:00 a 22:00 los sábados. Conviene siempre confirmar el horario vigente antes de ir, ya que los horarios del resort pueden cambiar en fechas de vacaciones.
+    a: Abre de 11:00 a 21:00 de domingo a viernes, y de 11:00 a 22:00 los sábados, los días festivos y durante las vacaciones escolares. Conviene siempre confirmar el horario vigente antes de ir, ya que los horarios del resort pueden cambiar en fechas de vacaciones.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas de entre semana, justo a la apertura de las 11:00, suelen ser las más tranquilas. Los sábados, la hora extra después de las 19:00, antes del cierre a las 22:00, también tiene filas más cortas.
   - q: ¿Cómo se llega a Skytropolis?
@@ -45,7 +45,7 @@ El cielo proyectado en el techo y las fachadas que simulan un paisaje urbano le 
 
 ## Cuándo ir
 
-Skytropolis funciona de 11:00 a 21:00 la mayoría de los días, y se mantiene abierto hasta las 22:00 los sábados. Las mañanas de entre semana, justo a la apertura, suelen ser las más tranquilas, antes de que lleguen los grupos escolares y los visitantes de un día procedentes de Kuala Lumpur alrededor del mediodía.
+Skytropolis funciona de 11:00 a 21:00 la mayoría de los días, y se mantiene abierto hasta las 22:00 los sábados, los días festivos y durante las vacaciones escolares. Las mañanas de entre semana, justo a la apertura, suelen ser las más tranquilas, antes de que lleguen los grupos escolares y los visitantes de un día procedentes de Kuala Lumpur alrededor del mediodía.
 
 Los fines de semana y las vacaciones escolares en Malasia traen las mayores multitudes, sobre todo desde el inicio de la tarde en adelante. Si solo puedes ir un sábado, aprovecha esa hora extra por la noche: después de las 19:00 las filas para las atracciones más grandes se reducen notablemente, ya que las familias se dirigen a cenar.
 

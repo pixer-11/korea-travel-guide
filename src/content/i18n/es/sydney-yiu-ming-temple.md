@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-yiu-ming-temple
-srcHash: 'e11b8e993962'
+srcHash: 'cf4ae8472ee9'
 title: 'Templo Yiu Ming: guía de viaje de Sídney'
 description: En el 22 Retreat St de Alexandria, en Sídney, se encuentra el templo Yiu Ming, un pequeño templo chino de principios del siglo XX. Abre todos los días de 9:30am a 4pm.
 quickAnswer: En el 22 Retreat St de Alexandria, en Sídney, se encuentra el templo Yiu Ming (Yiu Ming Temple), un pequeño templo chino de principios del siglo XX que abre todos los días de 9:30am a 4pm. Para la visita bastan entre 30 y 45 minutos. Lo más sencillo es llegar a pie o en autobús desde Redfern. Conviene recordar que no es un museo, sino un lugar de culto en pleno uso.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario del templo Yiu Ming?
     a: Abre todos los días, de lunes a domingo, de 9:30am a 4pm. Como no tiene horario de tarde-noche, la visita debe hacerse de día. Lo ideal es llegar antes de las 3:30pm para no ir con prisas.
   - q: ¿Cómo se llega al templo Yiu Ming en transporte público?
-    a: La gran estación de tren más cercana es la de Redfern (Redfern Station). Desde allí hay entre 15 y 20 minutos a pie en dirección sur hasta el 22 Retreat St de Alexandria. Los autobuses que circulan por la cercana Botany Road acortan el paseo. El mismo día de la visita, consulte en una aplicación de mapas cuál es la parada más conveniente.
+    a: La estación más cercana es Green Square (Green Square Station), en la línea T8 Airport & South, a menos de 10 minutos a pie; la de metro de Waterloo queda a unos 10 minutos. Desde la estación de Redfern hay entre 15 y 20 minutos a pie en dirección sur hasta el 22 Retreat St de Alexandria. Por la cercana Botany Road también pasan autobuses.
   - q: ¿Cuánto tiempo hay que dedicar al templo Yiu Ming?
     a: La mayoría de los visitantes pasan allí entre 30 y 45 minutos. El templo es pequeño, de modo que el tiempo se va en observar con calma los altares y los detalles, no en recorrer grandes espacios.
   - q: ¿Se pueden hacer fotos dentro del templo?
@@ -42,7 +42,7 @@ El espacio es reducido y se abarca en pocos minutos. Lo que justifica el desplaz
 
 ## Cómo llegar a Retreat Street
 
-Ninguna estación de tren queda a la puerta. La gran estación más cercana es la de Redfern (Redfern Station); desde allí, el paseo hacia el sur, hasta Alexandria, lleva unos 15 o 20 minutos atravesando Redfern y Waterloo. Por la cercana Botany Road pasan varias líneas de autobús que acortan bastante el trayecto a pie.
+Ninguna estación de tren queda a la puerta. La más cercana es Green Square (Green Square Station), en la línea T8 Airport & South, a menos de 10 minutos a pie; la de metro de Waterloo queda a unos 10 minutos. Desde la de Redfern (Redfern Station), más grande, el paseo hacia el sur, hasta Alexandria, lleva unos 15 o 20 minutos atravesando Redfern y Waterloo. Por la cercana Botany Road pasan varias líneas de autobús.
 
 Antes de salir, revise la ruta en una aplicación de mapas: las calles secundarias de la zona son sinuosas y Retreat Street es muy corta. En Alexandria, casi todo el aparcamiento en la calle está reservado a residentes y suele tener límite de tiempo, así que lea bien las señales antes de dejar el coche. El transporte público resulta más cómodo.
 
