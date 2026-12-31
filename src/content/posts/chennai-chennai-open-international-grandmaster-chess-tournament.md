@@ -21,14 +21,14 @@ gallery: []
 tags:
   - chennai
   - event
-quickAnswer: The 17th Chennai Open International Grandmaster Chess Tournament runs from January 2 to 9, 2027 in Chennai, Tamil Nadu, with the Sakthi Group Dr. N. Mahalingam Trophy at stake. It is a FIDE-rated open, so grandmasters and amateurs compete in the same hall. Spectators who come should expect silence and phones switched off.
+quickAnswer: The 17th Chennai Open International Grandmaster Chess Tournament runs from January 2 to 9, 2027 in Chennai, Tamil Nadu, with the Sakthi Group Dr. N. Mahalingam Trophy at stake. It is a FIDE-rated open, so grandmasters and amateurs compete in the same hall. Spectators should expect silence and leave all electronic items and wristwatches outside the playing hall.
 faq:
   - q: When is the 2027 Chennai Open Grandmaster tournament?
     a: The 17th edition runs from January 2 to 9, 2027 in Chennai, Tamil Nadu. The Sakthi Group Dr. N. Mahalingam Trophy is at stake.
   - q: Who can play in the Chennai Open?
-    a: It is an open, FIDE-rated tournament. Grandmasters, titled players and rated amateurs all compete in the same event. Entry runs through registration with the tournament organisers.
+    a: It is an open, FIDE-rated tournament. Grandmasters, titled players and rated amateurs all compete in the same event. The player entry deadline is December 27, 2026. Indian players need AICF registration for 2026–27, and Tamil Nadu players also need state association registration.
   - q: Can spectators watch the games?
-    a: The organisers set the spectator arrangements. At Indian rated opens, visitors usually watch from behind ropes, with phones switched off and no talking near the boards.
+    a: The organisers set the spectator arrangements. Visitors usually watch from behind ropes, with no talking near the boards. All electronic items and wristwatches must stay outside the playing hall.
   - q: What is the weather like in Chennai in early January?
     a: Early January falls in Chennai's dry, milder season after the monsoon. Days are warm and evenings are noticeably cooler, which makes it one of the more comfortable months to visit.
   - q: What else is there to do in Chennai during the tournament?
@@ -36,6 +36,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
+updatedDate: '2026-12-31'
 ---
 ## Eight days, one trophy
 
@@ -43,7 +44,7 @@ The only sound in the room is clocks being pressed. The 17th Chennai Open Intern
 
 The name tells you the format. "Open" means the entry list isn't limited to invited stars. Titled professionals play alongside rated club players and ambitious juniors. "International Grandmaster" means the tournament is built so players can earn title norms. That's why so many of the boards carry real weight, not only the top ones.
 
-Over eight days the field plays one round after another. Players who start well climb toward the top boards. Those who stumble drop into the long rows further back.
+Over eight days the field plays one round after another. Players who arrive at the board more than 15 minutes after a round starts lose the game. Players who start well climb toward the top boards. Those who stumble drop into the long rows further back.
 
 ## Why Chennai, of all cities
 
@@ -65,10 +66,10 @@ Between rounds the atmosphere flips. In the corridors outside, coaches go over g
 
 At a rated tournament, spectators follow the same quiet rules as the players. This is how visitors usually behave in the hall:
 
-- **Phones off, not just silent.** Under FIDE rules a player's ringing phone can lose the game, and arbiters at Indian events tend to be strict about devices near the boards.
+- **Leave electronics and watches outside.** All electronic items and every type of wristwatch are banned in the playing hall. Players caught carrying them lose the game, even if the device is switched off.
 - **No talking near the boards.** Visitors save discussion of a position for outside the hall.
 - **Keep your distance.** Spectators stand behind the ropes or a respectful step back, and never lean over a board.
-- **Photos at the start only.** Many events allow photos in the first minutes of a round, then ask cameras away.
+- **Leave cameras outside.** The ban on electronic items applies throughout the playing hall.
 - **Leave quietly.** People who step out usually wait until no nearby game is in a time scramble.
 
 Visitors are usually best off carrying some cash for the day, since acceptance of digital payments can vary from place to place in the city.
@@ -77,7 +78,7 @@ Visitors are usually best off carrying some cash for the day, since acceptance o
 
 Chennai International Airport is at Meenambakkam, south of the centre. Chennai Metro's Blue Line connects it with Guindy, Saidapet and the central stations, and Ola, Uber and Rapido operate across the city. Auto-rickshaws are everywhere, and riders generally settle the fare or use the meter before setting off.
 
-The organisers publish the venue alongside the dates in the official tournament information. Players and visiting families tend to stay near the venue. Nobody wants to cross the city before a round, because Chennai traffic is slow at peak hours.
+The playing hall is at Hotel Ramada Egmore on Gandhi Irwin Road, Ansari Estate. Players must register by December 27, 2026. Players and visiting families tend to stay near the venue. Nobody wants to cross the city before a round, because Chennai traffic is slow at peak hours.
 
 January is a good month for the city. The monsoon is over, the days are warm rather than punishing and the evenings cool off.
 

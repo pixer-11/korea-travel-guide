@@ -34,13 +34,13 @@ faq:
   - q: Is this the same venue as previous years?
     a: It's the same building, but a different room. Ally Pally has hosted the championship since the 2007/08 edition in its West Hall. The 2026/27 edition moves into the much larger Great Hall for the first time.
   - q: How long is a session and what is it like?
-    a: Tickets cover one session, and each session has several matches back to back. Most people treat it as a full afternoon or evening out. On the floor you sit at shared tables, and fancy dress, home-made signs and sing-alongs to "Chase the Sun" are all part of the experience.
+    a: Tickets cover one session, and most sessions have several matches back to back. The session at 8pm on Sunday 3 January 2027 is just the final. Most people treat it as a full afternoon or evening out. On the floor you sit at shared tables, and fancy dress, home-made signs and sing-alongs to "Chase the Sun" are all part of the experience.
   - q: What is there to do nearby?
     a: The south terrace of Alexandra Palace has a wide view over London. Alexandra Park surrounds the palace, with the boating lake to the northwest. Muswell Hill Broadway, a short walk or bus ride west, has pubs and restaurants where many fans eat before a session.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A bigger room on the same hill
@@ -55,9 +55,9 @@ The building itself carries real weight. Alexandra Palace opened in 1873, burned
 
 The Great Hall is a vast Victorian space under a high arched roof. At its far end stands the Willis organ, one of the largest pipe organs built in Victorian Britain. Setting a darts stage in that room changes the scale of the whole event.
 
-More seats means more people inside each session than the West Hall ever held. The format inside stays recognisable: a raised stage, two boards side by side, walk-ons through the crowd and the giant screens showing every dart. The noise has a lot more roof to bounce off.
+More seats mean more people inside each session than the West Hall ever held. The format inside stays recognisable: a raised stage, two boards side by side, walk-ons through the crowd and the giant screens showing every dart. The noise has a lot more roof to bounce off.
 
-For anyone who has been before, the familiar routes through the palace still apply. The building's east and west wings, the terraces and the park outside are all where they were.
+General admission ticket holders enter through Palm Court at the west end of the palace. Hospitality, guest and media ticket holders use the South Terrace entrance.
 
 ## Getting up Muswell Hill
 
@@ -74,7 +74,7 @@ The path from the station crosses open parkland with little shelter. In December
 
 ## The fancy dress and the singing
 
-Nowhere else in sport looks quite like a darts crowd. Large groups come in matching costumes: superheroes, Christmas elves, Santas, bananas, whole stag parties dressed as one cartoon. It is a long-running Ally Pally tradition, and the TV cameras seek it out.
+Nowhere else in sport looks quite like a darts crowd. Large groups come in matching costumes: superheroes, Christmas elves, Santas, bananas, whole stag parties dressed as one cartoon. It is a long-running Ally Pally tradition, and the TV cameras seek it out. Club football shirts and colours are banned, offensive costumes can mean refusal of entry and masks may only be worn once seated.
 
 Home-made signs are part of it too. Fans hold up cardboard messages aimed at the cameras, from player names to jokes and greetings home. A sign that gets on screen counts as a small win.
 
@@ -82,7 +82,7 @@ The music is the other ritual. Between legs and during breaks, the hall sings al
 
 ## How a session at Ally Pally works
 
-Tickets are sold per session rather than per day. A session usually covers several matches back to back, with afternoon and evening sessions on many days. Regulars treat each one as a full night out, not a quick visit.
+Tickets are sold per session rather than per day. Download your tickets in the PDC Tickets App before leaving and transfer each guest's ticket to their own phone. Under-18s must be accompanied by an appropriate adult throughout the event. A session usually covers several matches back to back, with afternoon and evening sessions on many days. Regulars treat each one as a full night out, not a quick visit.
 
 Floor seating is mostly at long shared tables. Drinks get carried back from the bars in stacked cups, and strangers end up singing next to each other. Tiered seating further back gives a cleaner view of the boards but less of the party.
 
@@ -93,7 +93,7 @@ A few habits that regulars follow:
 - **Pay by card.** The bars and food stalls inside the venue run largely on card and contactless.
 - **Give the big screens your attention.** From most seats the board is tiny, and the screens are how the crowd follows every treble.
 
-The PDC's site sets out the session list and the venue's entry and bag rules.
+The PDC's site sets out the session list and the venue's entry and bag rules. Bags must be no bigger than 30 × 20 × 10 cm, and larger bags must be left at the bag drop near East Court.
 
 ## Christmas at the darts
 

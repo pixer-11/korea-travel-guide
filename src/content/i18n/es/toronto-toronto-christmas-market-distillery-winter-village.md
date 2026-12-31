@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-toronto-christmas-market-distillery-winter-village
-srcHash: '44f55cecfee9'
+srcHash: 'a6df2080f93d'
 title: 'Mercado navideño de Toronto (Distillery Winter Village): fechas, entradas y recinto'
 description: Las fechas del Mercado navideño de Toronto (Distillery Winter Village) son del 12 de noviembre de 2026 al 3 de enero de 2027. El escenario es el Distillery District, un barrio victoriano de ladrillo y exclusivamente peatonal situado en 55 Mill Street.
 quickAnswer: Las fechas del Mercado navideño de Toronto (Distillery Winter Village) son del 12 de noviembre de 2026 al 3 de enero de 2027. Se instala en el Distillery District, el barrio victoriano de ladrillo de 55 Mill Street, cerrado al tráfico. Hay compras navideñas, puestos de comida y encendido del árbol. Para llegar en transporte público, lo más cómodo es el tranvía 504A King hasta Distillery Loop, que queda a pocos pasos de las calles del mercado.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el Mercado navideño de Toronto y cómo se llega?
     a: Se encuentra en el Distillery District, en 55 Mill Street, al este del centro. El tranvía 504A King tiene su última parada en Distillery Loop, en Cherry Street, a poca distancia a pie. Desde el St. Lawrence Market se llega caminando en unos 15 minutos.
   - q: ¿Hace falta entrada?
-    a: El Distillery District publica en su web oficial las condiciones de acceso de la temporada y, si las hay, los enlaces a las entradas con horario. En temporadas anteriores, las normas de acceso variaban entre los días laborables y el fin de semana.
+    a: Del 14 al 31 de diciembre de 2026 hace falta entrada todos los días a partir de las 4 de la tarde, salvo el día de Navidad, cuando el Village permanece cerrado. Compre las entradas por internet con antelación, ya que no hay taquilla en el acceso al recinto. Los niños de 9 años o menos no necesitan entrada.
   - q: ¿Cuánto tiempo conviene dedicar al mercado?
     a: La mayoría de los visitantes pasa entre hora y media y dos horas recorriendo las casetas, viendo el árbol y tomando algo caliente. Quien se detiene en cada puesto suele quedarse más tiempo.
   - q: ¿Qué más hay cerca?
@@ -29,7 +29,7 @@ Del 12 de noviembre de 2026 al 3 de enero de 2027, esas calles se transforman en
 El recinto está al este del centro, al sur de King Street y cerca del lago. Como no hay ninguna estación de metro a la puerta, la mayoría de los visitantes llega en tranvía o a pie.
 
 - **Tranvía:** la línea 504A King termina en Distillery Loop, en Cherry Street, a pocos minutos andando de las calles del mercado.
-- **Desde la estación King (línea 1):** puede tomar el 504 en dirección este o caminar unos 25 minutos hacia el sur y luego hacia el este.
+- **Desde la estación King (línea 1):** puede tomar el 504A en dirección este hasta Distillery Loop o caminar unos 25 minutos hacia el sur y luego hacia el este.
 - **A pie desde el St. Lawrence Market:** son unos 15 minutos hacia el este por Front Street o por The Esplanade.
 - **En coche:** el aparcamiento en los alrededores es escaso y en diciembre se llena enseguida, por lo que mucha gente prefiere el transporte público.
 
@@ -37,7 +37,7 @@ El recinto está al este del centro, al sur de King Street y cerca del lago. Com
 
 Quienes repiten cada temporada lo consideran un plan de tarde-noche. Cuando oscurece, las luces y el árbol hacen casi todo el trabajo y las calles lucen en su mejor momento para las fotos. Entre semana suele haber más calma que los viernes por la noche y los fines de semana, cuando media ciudad tiene la misma idea.
 
-- **Entradas y acceso:** el Distillery District publica en su web oficial las condiciones de acceso de esta edición y, si las hay, los enlaces a las entradas con horario. En temporadas anteriores, esas condiciones variaban entre los días laborables y el fin de semana.
+- **Entradas y acceso:** compre las entradas por internet con antelación, ya que no hay taquilla en el acceso al recinto. Del 14 al 31 de diciembre de 2026 hace falta entrada todos los días a partir de las 4 de la tarde, salvo el día de Navidad, cuando el Village permanece cerrado.
 - **Pagos:** la mayoría de los vendedores, al igual que las tiendas y los restaurantes permanentes, acepta tarjeta y pago sin contacto.
 - **Bebidas:** en temporadas anteriores, el alcohol solo se vendía y consumía dentro de zonas habilitadas con licencia; no estaba permitido pasearlo por las calles.
 - **Calzado:** con adoquines y nieve medio derretida, las suelas finas son un suplicio; por eso los vecinos llevan botas de invierno antideslizantes.

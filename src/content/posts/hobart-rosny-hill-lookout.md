@@ -88,7 +88,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## The city, seen from across the water
@@ -101,7 +101,7 @@ The hill is a bushland reserve on the edge of the suburbs, so this is not a buil
 
 ## Getting up Rosny Hill
 
-The lookout sits just over the Tasman Bridge from central Hobart. The address Google gives is 49 Leura St, Rosny TAS 7018. By car it's a short drive from the CBD: cross the bridge eastbound on the Tasman Highway and follow the signs up the hill.
+The lookout sits just over the Tasman Bridge from central Hobart. The address is 49 Leura St, Rosny TAS 7018. By car it's a short drive from the CBD: cross the bridge eastbound on the Tasman Highway and follow the signs up the hill.
 
 Without a car, take a Metro Tasmania bus to the Rosny Park interchange beside Eastlands shopping centre. From there it's an uphill walk to the top. The climb is steady rather than steep, but leave time for it and bring water.
 
@@ -121,7 +121,7 @@ It's an under-the-radar spot by Hobart standards, but it still has a rhythm. Bes
 
 Try not to arrive after 11am on a weekend. Weekends usually stay busy from then until 11pm, so the car park fills and the viewing area gets crowded. Weekend sunsets fall inside that stretch. If you want that light with fewer people, a weekday evening is the better bet.
 
-## Up the hill without the weekend crowd
+## Practical tips for the lookout
 
 A few habits make the visit smoother:
 

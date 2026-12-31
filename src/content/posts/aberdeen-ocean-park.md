@@ -61,7 +61,7 @@ faq:
     a: Do both. Take one up to the Summit and the other back down, so you get the harbor views from the cable car and the quicker funicular ride on the return.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -86,14 +86,15 @@ The park splits into two levels: the Waterfront (lowland, near the entrance) and
 On the Waterfront side:
 
 - **Aqua City**, the main aquarium, home to a vast Grand Aquarium tank
-- **Panda Village**, giant pandas and red pandas in shaded enclosures
+- **Giant Panda Adventure** and **Hong Kong Jockey Club Sichuan Treasures**, the two places to see giant pandas
 - **Amazing Asian Animals**, smaller mammals and birds from across the continent
 
 On the Summit side:
 
 - **Hair Raiser**, a steel coaster that launches over the cliff edge with a harbor backdrop
 - **Bumper Blaster and Whirly Bird**, gentler thrill rides for families
-- **Marine World**, home to dolphins and a walk-through polar exhibit with penguins and walruses
+- **Marine World**, home to dolphins
+- **Polar Adventure**, with penguins and walruses
 
 Budget a full day, six to eight hours, to cover both levels without rushing. Water rides operate seasonally, so if you're visiting in cooler months, check which splash attractions are running before you plan around them.
 
@@ -112,10 +113,10 @@ Aim for the shoulder seasons: spring (March–April) or autumn (October–Novemb
 
 Ocean Park is a major draw for both Hong Kong families and visitors, so beating the crowds is the real skill here.
 
-- **Arrive at opening.** The gates open at 10:00 AM sharp, being there five minutes early gets you onto the cable car before the first wave forms.
+- **Arrive at opening.** The gates open at 10:00 AM sharp. Being there five minutes early gets you onto the cable car before the first wave forms.
 - **Go up, then down.** Take the cable car to the Summit first thing, tackle Hair Raiser before the queue builds, then work your way back down via the Ocean Express in the afternoon.
-- **Pay by card or mobile.** Octopus card and major mobile wallets are widely accepted at food stalls and shops inside the park, so there's little need to carry much cash.
-- **Skip the all-day queue at Panda Village.** Pandas are calmest and least visited right after opening or in the last hour before close.
+- **Pay by card or mobile.** Octopus cards and major mobile wallets are widely accepted at food stalls and shops inside the park, so there's little need to carry much cash.
+- **Beat the queues at the giant panda exhibits.** Pandas are calmest and least visited right after opening or in the last hour before close.
 - **Eat outside peak lunch hours.** Aim for an earlier or later lunch to avoid the midday rush inside the park.
 - **The rookie mistake**: trying to do both levels via the same connector both ways. Locals loop it (cable car up, funicular down (or vice versa)), so you're not backtracking through the same queue twice.
 

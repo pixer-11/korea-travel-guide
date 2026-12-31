@@ -1,9 +1,6 @@
 ---
 title: 'Puerto de Frutos: Tigre Travel Guide (4.5★)'
-description: >-
-  Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on
-  the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the
-  Mitre train. 4.5★ (104,941 reviews). What visitors say, hours, and tips.
+description: Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on the Río Luján at Sarmiento 160, north of Buenos Aires. 4.5★ (104,941 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Tigre
 category: attraction
@@ -58,38 +55,21 @@ place:
 tags:
   - tigre
   - Puerto de Frutos
-quickAnswer: >-
-  Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on
-  the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the
-  Mitre train. It opens 10am–6pm on weekdays and 10am–8pm on weekends. Come
-  between 10am and 12pm on a weekday, because from 12pm to 8pm on weekends it
-  fills right up.
+quickAnswer: Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on the Río Luján at Sarmiento 160, north of Buenos Aires. It opens 10am–6pm on weekdays and 10am–8pm on weekends. Come between 10am and 12pm on a weekday, because from 12pm to 8pm on weekends it fills right up.
 faq:
   - q: When is the quietest time to visit Puerto de Frutos?
-    a: >-
-      Weekdays from 10am to 12pm are the quietest. The busiest time is 12pm–8pm
-      on weekends, so avoid that window if you can.
+    a: Weekdays from 10am to 12pm are the quietest. The busiest time is 12pm–8pm on weekends, so avoid that window if you can.
   - q: What are the opening hours?
-    a: >-
-      It opens 10am–6pm Monday to Friday and 10am–8pm on Saturday and Sunday.
-      Check before you go, as individual stalls keep their own hours.
+    a: It opens 10am–6pm Monday to Friday and 10am–8pm on Saturday and Sunday. Check before you go, as individual stalls keep their own hours.
   - q: How do I get to Puerto de Frutos from Buenos Aires?
-    a: >-
-      Take the Mitre line from Retiro to Tigre (about an hour), then walk around
-      15 minutes to Sarmiento 160. The Tren de la Costa to Delta station is a
-      slower, more scenic alternative.
+    a: The Mitre line normally takes about an hour from Retiro to Tigre, then it's around 15 minutes on foot to Sarmiento 160. The Tigre branch is closed for track work from 4 January to 9 February 2027 inclusive. The Tren de la Costa to Delta station is a slower, more scenic alternative.
   - q: How long should I spend there?
-    a: >-
-      Allow 1.5–3 hours for the market. Make it a full day by adding a delta
-      boat ride from the Estación Fluvial or a visit to Museo de Arte Tigre.
+    a: Allow 1.5–3 hours for the market. Make it a full day by adding a delta boat ride from the Estación Fluvial or a visit to Museo de Arte Tigre.
   - q: What is the market best known for?
-    a: >-
-      Wicker and cane furniture and baskets made in the delta, plus wooden
-      goods, mate gourds, leather, home décor and edible souvenirs such as jams
-      and alfajores.
+    a: Wicker and cane furniture and baskets made in the delta, plus wooden goods, mate gourds, leather, home décor and edible souvenirs such as jams and alfajores.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## A fruit dock turned furniture market
@@ -103,11 +83,11 @@ What you walk through now is a sprawl of covered pavilions and open lanes runnin
 - Leather goods, textiles and home décor
 - Dried fruit, jams, alfajores and other edible souvenirs
 
-It's one of the most-reviewed attractions in Buenos Aires Province, so don't expect it to yourself. Plan on 1.5–3 hours of browsing.
+It's a popular market, so don't expect it to yourself. Plan on 1.5–3 hours of browsing.
 
 ## Getting there from Buenos Aires
 
-Take the train. The Mitre line runs from Retiro to Tigre station in roughly an hour. From there it's around a 15-minute walk west through town, crossing the Río Tigre, to Sarmiento 160.
+The Mitre line normally runs from Retiro to Tigre station in roughly an hour. The Tigre branch is closed for track work from 4 January to 9 February 2027 inclusive. From there it's around a 15-minute walk west through town, crossing the Río Tigre, to Sarmiento 160.
 
 Another option is the Tren de la Costa. It follows the river through San Isidro and terminates at Delta station, next to Parque de la Costa. It's slower and more scenic, and it lands you in the same compact centre.
 
@@ -119,7 +99,7 @@ Most visitors combine the market with a ride on the delta. Lanchas colectivas (c
 
 ## Timing your visit around the crowds
 
-Crowd data gives a clear answer. It's quietest between 10am and 12pm on weekdays, when you can see the furniture properly and talk with stallholders.
+ It's quietest between 10am and 12pm on weekdays, when you can see the furniture properly and talk with stallholders.
 
 Don't come on a weekend afternoon if you can help it. From 12pm to 8pm on Saturdays and Sundays the lanes are at their busiest, and Porteño day-trippers arrive by the trainload. Opening hours stretch to 8pm at weekends, compared with 6pm on weekdays. If a weekend is your only option, arrive right at 10am.
 
@@ -131,6 +111,6 @@ Carry Argentine pesos in cash. Many stallholders give a better price for **efect
 
 Light bargaining is normal when you buy several pieces. Hard haggling over a single basket isn't. Ask "¿Me hacés un precio si llevo dos?" (Will you give me a price if I take two?)
 
-If you fall for a wicker armchair, ask whether the stall ships it or packs it flat before you pay. Carrying bulky furniture onto a crowded Sunday Mitre train is the costly mistake here.
+If you fall for a wicker armchair, ask whether the stall ships it or packs it flat before you pay. Carrying bulky furniture onto a crowded Sunday train is the costly mistake here.
 
 Food stalls and parrilla stands near the water sell choripán and similar quick lunches. Eat before noon at weekends and you'll beat the main rush.

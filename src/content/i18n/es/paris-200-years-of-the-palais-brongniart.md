@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: paris-200-years-of-the-palais-brongniart
-srcHash: '68fe95dca5bc'
+srcHash: '3813d0c918ef'
 title: 'Bicentenario del Palais Brongniart: fechas, entradas y lugar (París)'
 description: Para celebrar su bicentenario, el Palais Brongniart, situado en la Place de la Bourse del distrito 2 de París, acoge una instalación gratuita de arte urbano y espectáculos de luz.
-quickAnswer: Para celebrar su bicentenario, el Palais Brongniart, situado en la Place de la Bourse del distrito 2 de París, acoge una instalación gratuita de arte urbano y espectáculos de luz. Las fechas son del 22 de noviembre de 2026 al 4 de enero de 2027. Como la entrada es libre, no hace falta comprar ninguna entrada. La estación de metro Bourse (línea 3) se encuentra en la misma plaza, y las luces lucen más tras el temprano anochecer invernal.
+quickAnswer: Para celebrar su bicentenario, el Palais Brongniart, situado en la Place de la Bourse del distrito 2 de París, acoge una instalación gratuita de arte urbano y espectáculos de luz. Las fechas son del 17 de diciembre de 2026 al 10 de enero de 2027. Como la entrada es libre, no hace falta comprar ninguna entrada. La estación de metro Bourse (línea 3) se encuentra en la misma plaza, y las luces lucen más tras el temprano anochecer invernal.
 faq:
   - q: ¿Cuáles son las fechas del bicentenario del Palais Brongniart?
-    a: Las fechas son del 22 de noviembre de 2026 al 4 de enero de 2027, y la sede es el Palais Brongniart, en la Place de la Bourse del distrito 2 de París. La instalación es gratuita.
+    a: Las fechas son del 17 de diciembre de 2026 al 10 de enero de 2027, y la sede es el Palais Brongniart, en la Place de la Bourse del distrito 2 de París. La instalación es gratuita.
   - q: ¿Cómo se llega en metro al Palais Brongniart?
     a: La estación Bourse, de la línea 3, desemboca en la misma Place de la Bourse, frente al palacio. A pocos minutos a pie quedan Quatre-Septembre (línea 3), Grands Boulevards y Richelieu–Drouot (ambas de las líneas 8 y 9).
   - q: ¿Cuál es el mejor momento para ver los espectáculos de luz?
-    a: Después del anochecer. A finales de noviembre, en diciembre y a principios de enero, el sol se pone en París hacia las cinco de la tarde, y las luces destacan más sobre la piedra clara cuando el cielo ya está oscuro. El sitio web del recinto recoge las condiciones de visita de cada día.
+    a: Después del anochecer. En diciembre y a principios de enero, el sol se pone en París hacia las cinco de la tarde, y las luces destacan más sobre la piedra clara cuando el cielo ya está oscuro. El sitio web del recinto recoge las condiciones de visita de cada día.
   - q: ¿El Palais Brongniart y la Bourse de Commerce son el mismo edificio?
     a: No. El Palais Brongniart es la antigua Bolsa rodeada de columnas de la Place de la Bourse, en el distrito 2, mientras que la Bourse de Commerce es el museo de arte con cúpula situado junto a Les Halles, en el distrito 1. La instalación del bicentenario se encuentra en el Palais Brongniart.
   - q: ¿Cuánto tiempo conviene dedicarle y qué hay cerca?
@@ -26,13 +26,13 @@ Para celebrarlo, el edificio ha acogido algo para lo que nunca fue concebido: el
 
 ## Fechas, entradas y contenido
 
-Las fechas son del 22 de noviembre de 2026 al 4 de enero de 2027. Durante todo ese periodo, la sede es el propio Palais Brongniart, que es además el organizador.
+Las fechas son del 17 de diciembre de 2026 al 10 de enero de 2027. Durante todo ese periodo, la sede es el propio Palais Brongniart, que es además el organizador.
 
 - **Precio:** gratuito. La visita no requiere la compra de entradas.
 - **Formato:** una instalación que combina arte urbano y espectáculos de luz.
 - **Dónde encontrar la información:** el Palais Brongniart publica en su propio sitio web el programa y las condiciones de visita.
 
-Los artistas participantes y los horarios de cada día figuran en el sitio web del recinto. Al tratarse de una instalación y no de un espectáculo, el público suele entrar y salir a su ritmo, sin hora fija de comienzo.
+Khoa Vu creó la instalación *200 ans de devenir*. Consulte los horarios de apertura de cada día en el sitio web del recinto. Al tratarse de una instalación y no de un espectáculo, el público suele entrar y salir a su ritmo, sin hora fija de comienzo.
 
 ## El edificio detrás del aniversario
 
@@ -64,7 +64,7 @@ Desde el Louvre o el Palais-Royal se llega cómodamente a pie en unos quince min
 
 ## Las luces tras el anochecer invernal
 
-Entre finales de noviembre y principios de enero oscurece pronto en París, y precisamente de eso depende el efecto de esta instalación. El sol se pone hacia las cinco de la tarde, y la luz proyectada sobre la caliza clara gana intensidad cuando el cielo ya está oscuro tras las columnas.
+Entre mediados de diciembre y principios de enero oscurece pronto en París, y precisamente de eso depende el efecto de esta instalación. El sol se pone hacia las cinco de la tarde, y la luz proyectada sobre la caliza clara gana intensidad cuando el cielo ya está oscuro tras las columnas.
 
 Muchos visitantes la incluyen en un paseo al salir del trabajo: suben desde el Palais-Royal al caer la tarde, contemplan la fachada desde el otro extremo de la plaza y luego se acercan. La plaza es lo bastante amplia como para que toda la columnata quepa en la pantalla del móvil, de modo que la mayoría de las fotos panorámicas se toman desde su borde más alejado.
 

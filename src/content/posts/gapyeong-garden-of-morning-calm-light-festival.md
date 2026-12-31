@@ -29,11 +29,11 @@ tags:
 quickAnswer: The Garden of Morning Calm Light Festival runs from December 4, 2026 to March 14, 2027 at the Garden of Morning Calm (Achimgoyo Sumogwon), a private botanical garden in Gapyeong, Gyeonggi-do, northeast of Seoul. Ticket prices and nightly hours appear on the garden's official site and at the gate. Most visitors take the train to Cheongpyeong or Gapyeong Station, then a bus or taxi up the valley, and spend 1.5–2 hours on the lit paths.
 faq:
   - q: When does the Garden of Morning Calm Light Festival run?
-    a: This edition runs from December 4, 2026 to March 14, 2027. The garden's official site lists the nightly lighting hours, which can change across the season.
+    a: This edition runs from December 4, 2026 to March 14, 2027. The lights normally run from 5pm to 9pm Sunday to Friday and from 5pm to 11pm on Saturdays. Last admission is an hour before closing, normally 8pm Sunday to Friday and 10pm on Saturdays.
   - q: How do I get to the Garden of Morning Calm from Seoul?
     a: Take the Gyeongchun Line or the ITX-Cheongchun to Cheongpyeong Station or Gapyeong Station. From there, it's a local bus, the Gapyeong City Tour bus or a taxi. After dark, a taxi is the simplest way back.
   - q: How long should I spend at the light festival?
-    a: Plan on 1.5–2 hours to walk the lit paths. Many visitors arrive in late afternoon so they see the garden in daylight before the lights come on at dusk.
+    a: Plan on 1.5–2 hours to walk the lit paths. Many visitors arrive in late afternoon so they see the garden in daylight before the lights come on at 5pm.
   - q: What should I wear?
     a: 'Wear winter gear: a padded coat, gloves, a hat and shoes with grip. Evenings in Gapyeong often fall below freezing, and the hillside paths can be icy.'
   - q: What else is nearby?
@@ -44,6 +44,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: The Garden of Morning Calm (아침고요수목원)
   url: https://www.morningcalm.co.kr/
+updatedDate: '2026-12-31'
 ---
 
 ## A valley of trees wired with light
@@ -67,7 +68,7 @@ Lots of visitors combine it with Nami Island or Petite France, which are both a 
 
 ## Walking the lights after dark
 
-Most visitors time their arrival for late afternoon. That way they see the garden's layout in daylight, then stay as the lights come on at dusk. The full loop usually takes 1.5–2 hours at a strolling pace.
+Most visitors time their arrival for late afternoon. That way they see the garden's layout in daylight, then stay as the lights come on at 5pm. Last admission is normally at 8pm Sunday to Friday and 10pm on Saturdays, an hour before the lights go off. The full loop usually takes 1.5–2 hours at a strolling pace.
 
 - **Tickets:** the garden sells admission at its gate, and prices are posted there and on its official site. Korean card payments work almost everywhere, and a T-money card covers the local buses.
 - **Clothing:** winter nights in Gapyeong regularly drop below freezing, and the slopes catch the wind. Locals come in long padded coats, gloves and hats, and many carry hand warmers.
@@ -78,6 +79,6 @@ Weekend evenings and Korean holidays draw the biggest crowds from Seoul. Visitor
 
 ## Where the festival details live
 
-The Garden of Morning Calm runs the festival itself. Its official website publishes the dates, the nightly lighting hours and the admission information. Lighting schedules and closing times often shift across a festival season that runs this long, and the garden's site has each month's hours.
+The Garden of Morning Calm runs the festival itself. Its official website publishes the dates, the nightly lighting hours and the admission information. The garden normally opens at 10am and closes at 9pm Sunday to Friday and 11pm on Saturdays.
 
 Most visitors treat the festival as a day trip from Seoul and return on the last trains from Cheongpyeong or Gapyeong. Some stay overnight in Gapyeong instead, at the pensions and guesthouses along the Bukhan River and Cheongpyeong Lake. That makes it easy to stay until the lights go off.

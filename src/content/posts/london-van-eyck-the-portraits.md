@@ -32,17 +32,18 @@ faq:
   - q: What is in the exhibition?
     a: It brings together all nine known painted portraits by Jan van Eyck. These include the Man in a Red Turban and Léal Souvenir from the National Gallery's own collection, and his portrait of his wife Margaret.
   - q: Where are tickets and opening times published?
-    a: The National Gallery publishes the exhibition's dates, opening hours and ticket links on its official website. Prices are posted there. The Gallery's permanent collection, including the Arnolfini Portrait, is free to enter.
+    a: The National Gallery publishes the exhibition's dates, opening hours and ticket links on its official website. Prices are posted there. The Gallery's permanent collection is free to enter, but the Arnolfini Portrait is part of the ticketed exhibition until 11 April 2027.
   - q: Which Tube station is nearest?
     a: Charing Cross (Northern and Bakerloo lines) is the closest. Leicester Square (Northern and Piccadilly lines) and Embankment are both a short walk away.
   - q: How long do visitors usually spend?
-    a: The portraits are small and reward close looking, so visitors usually spend about an hour in the exhibition. Many add another hour in the free collection to see the Arnolfini Portrait and other early Netherlandish paintings.
+    a: The portraits are small and reward close looking, so visitors usually spend about an hour in the exhibition. Many add another hour in the free collection to see other early Netherlandish paintings.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
-Nine faces, each smaller than a sheet of office paper, look back at you from across six centuries. Every one of them is painted with such tight control that you lean in without meaning to.
+Faces from nine portraits look back at you from across six centuries. Every one of them is painted with such tight control that you lean in without meaning to.
 
 ## Nine portraits, together
 
@@ -87,7 +88,7 @@ Many central London buses stop around the square itself. From the steps of the p
 
 ## How a National Gallery exhibition day works
 
-Exhibitions here are ticketed, while the permanent collection is free. The National Gallery publishes the exhibition's dates, its opening hours and ticket links on its official website, along with any concession or member arrangements. Prices are posted there, not at a guess here.
+Exhibitions here are ticketed, while the permanent collection is free. The National Gallery publishes the exhibition's dates, its opening hours and ticket links on its official website, along with any concession or member arrangements. You can also check ticket prices there.
 
 Major shows at the Gallery usually run on timed entry slots. Visitors commonly pick a slot and then spend the rest of the day in the free rooms either side of it. Bags go through a security check at the entrances, and large luggage is not welcome.
 
@@ -97,9 +98,9 @@ Inside, the etiquette is straightforward. Photography rules for loaned works can
 
 ## The free rooms either side
 
-The Gallery's own collection is the obvious pairing, and it costs nothing to walk in. The *Arnolfini Portrait* of 1434, van Eyck's most famous painting, hangs in the permanent collection. It is a double portrait with a convex mirror at its centre. Look closely and the mirror reflects the whole room, including two figures standing in the doorway.
+The Gallery's own collection is the obvious pairing, and it costs nothing to walk in. The *Arnolfini Portrait* of 1434, van Eyck's most famous painting, hangs in the ticketed exhibition until 11 April 2027. It is a double portrait with a convex mirror at its centre. Look closely and the mirror reflects the whole room, including two figures standing in the doorway.
 
-Early Netherlandish painting sits alongside it, including work by Rogier van der Weyden and Hans Memling. After the exhibition, it is the clearest way to see how van Eyck's precision shaped the painters who came after him in Bruges and Brussels.
+The free rooms hold other early Netherlandish paintings, including work by Rogier van der Weyden and Hans Memling. After the exhibition, it is the clearest way to see how van Eyck's precision shaped the painters who came after him in Bruges and Brussels.
 
 ## Around the square afterwards
 

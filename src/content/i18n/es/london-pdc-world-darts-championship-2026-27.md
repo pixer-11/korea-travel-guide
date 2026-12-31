@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-pdc-world-darts-championship-2026-27
-srcHash: '2b5a5d8ffcbe'
+srcHash: '9c5f0f67312d'
 title: 'Campeonato Mundial de Dardos de la PDC 2026/27: fechas, entradas y sede (Londres)'
 description: Las fechas del Campeonato Mundial de Dardos de la PDC 2026/27 son del 11 de diciembre de 2026 al 3 de enero de 2027, día de la final, en el Alexandra Palace del norte de Londres. En esta edición, el torneo estrena como escenario el Gran Salón (Great Hall) del palacio.
 quickAnswer: Las fechas del Campeonato Mundial de Dardos de la PDC 2026/27 son del 11 de diciembre de 2026 al 3 de enero de 2027, día de la final, en el Alexandra Palace del norte de Londres. En esta edición, el torneo se traslada al Gran Salón (Great Hall) del palacio. La PDC, entidad organizadora, publica en su web oficial el calendario de sesiones y los enlaces para comprar entradas. La mayoría de los aficionados llega al «Ally Pally» en tren hasta la estación de Alexandra Palace, o bien en la línea Piccadilly hasta Wood Green, desde donde sube en autobús por la colina.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Es la misma sede de años anteriores?
     a: El edificio es el mismo, pero la sala cambia. El Ally Pally acoge el campeonato desde la edición 2007/08, siempre en su Salón Oeste (West Hall). En la edición 2026/27, el torneo pasa por primera vez al Gran Salón, mucho más amplio.
   - q: ¿Cuánto dura una sesión y cómo es el ambiente?
-    a: Cada entrada da acceso a una sesión, en la que se juegan varios partidos seguidos. Casi todo el mundo la vive como una tarde o una noche completa de ocio. En la pista se comparten mesas con otros aficionados, y los disfraces, los carteles caseros y los coros de «Chase the Sun» forman parte de la experiencia.
+    a: Cada entrada da acceso a una sesión y en la mayoría de las sesiones se juegan varios partidos seguidos. La sesión de las 20:00 del domingo 3 de enero de 2027 está dedicada exclusivamente a la final. Casi todo el mundo la vive como una tarde o una noche completa de ocio. En la pista se comparten mesas con otros aficionados, y los disfraces, los carteles caseros y los coros de «Chase the Sun» forman parte de la experiencia.
   - q: ¿Qué se puede hacer en los alrededores?
     a: Desde la terraza sur del Alexandra Palace se domina una amplia vista de Londres. Alexandra Park rodea el palacio y su lago de barcas queda al noroeste del edificio. Al oeste, a poca distancia a pie o en autobús, se encuentra Muswell Hill Broadway, con pubs y restaurantes donde muchos aficionados cenan o comen antes de cada sesión.
 ---
@@ -32,7 +32,7 @@ El Gran Salón es un inmenso espacio victoriano cubierto por una alta bóveda. E
 
 Con más butacas, cada sesión reúne a más público del que nunca cupo en el Salón Oeste. El formato, sin embargo, sigue siendo reconocible: un escenario elevado con dos dianas una junto a otra, jugadores que entran entre el público y pantallas gigantes que muestran cada dardo. Eso sí, el ruido dispone ahora de mucho más techo en el que rebotar.
 
-Quien ya haya estado antes encontrará los mismos recorridos por el palacio. Las alas este y oeste del edificio, las terrazas y el parque exterior siguen en su sitio.
+Quienes tienen una entrada general acceden por Palm Court, en el extremo oeste del palacio. Quienes tienen entradas de hospitalidad, de invitado o de prensa utilizan la entrada de South Terrace.
 
 ## Cómo subir a Muswell Hill
 
@@ -49,7 +49,7 @@ El camino desde la estación atraviesa un parque abierto con pocos lugares donde
 
 ## Disfraces y cánticos
 
-No hay otro público en el deporte que se parezca al de los dardos. Muchos grupos numerosos acuden con disfraces a juego: superhéroes, elfos navideños, Papás Noel, plátanos e incluso despedidas de soltero enteras vestidas como un mismo personaje de dibujos animados. Es una tradición arraigada en el Ally Pally, y las cámaras de televisión no dejan de buscarla.
+No hay otro público en el deporte que se parezca al de los dardos. Muchos grupos numerosos acuden con disfraces a juego: superhéroes, elfos navideños, Papás Noel, plátanos e incluso despedidas de soltero enteras vestidas como un mismo personaje de dibujos animados. Es una tradición arraigada en el Ally Pally, y las cámaras de televisión no dejan de buscarla. Está prohibido llevar camisetas de clubes de fútbol o lucir los colores de estos clubes. Los disfraces ofensivos pueden ser motivo de denegación de acceso y solo puedes ponerte una máscara una vez que estés sentado.
 
 Los carteles caseros también forman parte del ritual. Los aficionados levantan mensajes en cartón dirigidos a las cámaras, ya sean nombres de jugadores, bromas o saludos para los de casa. Conseguir que el cartel salga en pantalla se celebra como un pequeño triunfo.
 
@@ -57,7 +57,7 @@ La música completa el ritual. Entre *leg* y *leg* y durante las pausas, toda la
 
 ## Cómo funciona una sesión en el Ally Pally
 
-Las entradas se venden por sesión, no por día. Lo habitual es que cada sesión incluya varios partidos seguidos, y muchos días hay una sesión de tarde y otra de noche. Los habituales no la plantean como una visita rápida, sino como una noche completa de salida.
+Las entradas se venden por sesión, no por día. Antes de salir de casa, descarga las entradas en la aplicación PDC Tickets App y transfiere la de cada acompañante a su propio móvil. Los menores de 18 años deben estar acompañados en todo momento por un adulto que pueda hacerse cargo de ellos. Lo habitual es que cada sesión incluya varios partidos seguidos, y muchos días hay una sesión de tarde y otra de noche. Los habituales no la plantean como una visita rápida, sino como una noche completa de salida.
 
 En la pista, la mayoría de los asientos están en largas mesas compartidas. Las bebidas llegan desde las barras en vasos apilados, y es fácil acabar cantando codo con codo con desconocidos. Las gradas del fondo ofrecen una vista más despejada de las dianas, pero menos ambiente de fiesta.
 
@@ -68,7 +68,7 @@ Estas son algunas costumbres de los habituales:
 - **Pagar con tarjeta.** En las barras y los puestos de comida del recinto se paga sobre todo con tarjeta y sin contacto.
 - **Prestar atención a las pantallas gigantes.** Desde la mayoría de los asientos la diana se ve diminuta, y gracias a las pantallas el público sigue cada triple.
 
-En la web de la PDC figuran la lista de sesiones y las normas de acceso y de bolsos del recinto.
+En la web de la PDC figuran la lista de sesiones y las normas de acceso y de bolsos del recinto. Los bolsos no pueden superar los 30 × 20 × 10 cm. Los de mayor tamaño deben dejarse en la consigna situada cerca de East Court.
 
 ## Navidad entre dardos
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: toulouse-place-du-capitole
-srcHash: '8612b209c797'
+srcHash: 'b2baf7ba253c'
 title: 'Plaza del Capitolio (Place du Capitole): guía de viaje de Toulouse (4.6★)'
 description: En pleno centro de Toulouse, la plaza del Capitolio es una enorme explanada presidida por el Capitolio, un edificio de ladrillo rosado y piedra que alberga a la vez el ayuntamiento y la ópera. Con 4.6★ (32,995 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La plaza del Capitolio (Place du Capitole) es la plaza mayor del centro de Toulouse. Ante esta enorme explanada se alza el Capitolio, de ladrillo rosado y piedra, que acoge tanto el ayuntamiento como la ópera. La plaza está abierta a todas horas y los salones de gala del edificio, decorados con frescos, se visitan gratis. Como el palacio fija sus propios horarios de visita, conviene consultar la web oficial del ayuntamiento antes de ir.
 faq:
   - q: ¿Cómo se llega a la plaza del Capitolio en transporte público?
-    a: La línea A del metro le deja en la estación Capitole, cuya salida da directamente a la plaza. Si viene por la línea B, la estación Jean Jaurès (líneas A y B) queda a unos cinco minutos a pie hacia el este.
+    a: Tome la línea A del metro hasta la estación Capitole, detrás del edificio del Capitolio, y rodee el edificio para llegar a la plaza. Si viene por la línea B, la estación Jean Jaurès (líneas A y B) queda a unos cinco minutos a pie hacia el este.
   - q: ¿Se puede visitar el interior del Capitolio?
     a: Sí. Los salones de gala, como la Salle des Illustres y la Salle Henri-Martin, se visitan gratuitamente. El palacio tiene un horario de visita propio, distinto del de la plaza, y puede cerrar por bodas o por sesiones municipales, así que consulte antes la web oficial del ayuntamiento.
   - q: ¿Cuánto tiempo conviene dedicar a la plaza del Capitolio?
@@ -46,7 +46,7 @@ La mayoría de los visitantes no los ve, porque los cafés y los escaparates aca
 
 ## Cómo llegar y orientarse
 
-El metro resuelve casi todo. La **estación Capitole, en la línea A**, desemboca directamente en la plaza. A unos cinco minutos a pie hacia el este, por la Rue de Metz y los Allées Jean Jaurès, queda **Jean Jaurès**, donde confluyen las líneas A y B.
+El metro resuelve casi todo. Las salidas de la **estación Capitole, en la línea A**, dan a la Square Charles-de-Gaulle y a la Rue d'Alsace-Lorraine, detrás del Capitolio. Rodee el edificio para llegar a la plaza del Capitolio. A unos cinco minutos a pie hacia el este, por la Rue Lafayette en dirección a la Place Wilson y los Allées Jean Jaurès, queda **Jean Jaurès**, donde confluyen las líneas A y B.
 
 Detrás del Capitolio, en la Square Charles-de-Gaulle, se levanta el Donjon du Capitole. Este torreón del siglo XVI alberga hoy la oficina de turismo principal. Allí puede recoger un plano de la ciudad y, si piensa recorrer varios museos, preguntar por el Pass Tourisme.
 

@@ -43,7 +43,7 @@ faq:
     a: The bell at Bosingak is struck 33 times at midnight every New Year's Eve. It is the most crowded night of the season in central Seoul, and the streets around Jongno fill with people.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Six sites, one long winter
@@ -64,19 +64,19 @@ The full schedule, venue maps and any ticketing links are published on english.s
 
 Cheonggyecheon sits below street level. The restored stream runs east from Cheonggye Plaza, where Claes Oldenburg's tall spiral sculpture *Spring* marks the start. Stone walkways run along both banks, with stepping stones crossing the water at intervals.
 
-The lanterns are set along this channel, many of them standing in the water, so the light reflects off the stream. Down at water level the traffic noise of Jongno and Euljiro mostly drops away overhead. That quiet, and the walls of the channel, make the lantern walk feel separate from the city around it.
+The lanterns are set along this channel, many of them standing in the water, so the light reflects off the stream. They are lit daily from 6pm to 11pm from December 11, 2026 to January 31, 2027. Down at water level the traffic noise of Jongno and Euljiro mostly drops away overhead. That quiet, and the walls of the channel, make the lantern walk feel separate from the city around it.
 
 The path is narrow, so in practice the crowd moves as one slow stream heading east. Visitors usually walk a stretch of it and then climb one of the many stairways up to the bridges. Weekend evenings in December draw the biggest crowds, and couples and families mostly come after dark, once the lanterns are lit.
 
 ## Gwanghwamun to Seoul Plaza
 
-The two squares are an easy walk apart. Gwanghwamun Square stretches along the west side of Sejong-daero, with statues of King Sejong and Admiral Yi Sun-sin. Gwanghwamun Gate and Gyeongbokgung Palace close off the northern end, with Bugaksan Mountain rising behind them.
+The two squares are an easy walk apart. Gwanghwamun Square stretches along the west side of Sejong-daero, with statues of King Sejong and Admiral Yi Sun-sin. Gwanghwamun Gate and Gyeongbokgung Palace close off the northern end, with Bugaksan Mountain rising behind them. The gate projections finish on January 3, 2027 and the square's light exhibition and market on January 10, 2027.
 
-Head south past Cheonggye Plaza and in about ten minutes you reach Seoul Plaza. It is the oval lawn in front of City Hall, across the road from Deoksugung Palace's Daehanmun Gate. In past winters Seoul Plaza has been the home of the city's outdoor skating rink. The organiser's site lists where this edition's rink is set up and how sessions work.
+Head south past Cheonggye Plaza and in about ten minutes you reach Seoul Plaza. It is the oval lawn in front of City Hall, across the road from Deoksugung Palace's Daehanmun Gate. Seoul Plaza's outdoor skating rink runs from December 18, 2026 to February 9, 2027. Regular hours are 10am to 9:30pm Sunday to Thursday and 10am to 12:30am Friday and Saturday.
 
 ## DDP and Seoul Light
 
-Dongdaemun Design Plaza is the building most closely tied to Seoul Light. Zaha Hadid designed it with no straight walls, only a long curving skin of aluminium panels. That makes it an unusual screen for media art, because the projections wrap around the corners instead of stopping at them.
+Dongdaemun Design Plaza is the building most closely tied to Seoul Light. Zaha Hadid designed it with no straight walls, only a long curving skin of aluminium panels. That makes it an unusual screen for media art, because the projections wrap around the corners instead of stopping at them. The main projections run from December 17 to December 31, 2026, followed by the 365 Light Show from January 1 to January 31, 2027.
 
 DDP is also in Dongdaemun's fashion-market district, where many of the wholesale malls stay open late into the night. Visitors often pair the light show with a walk through the market streets or a meal in the alleys nearby.
 
@@ -88,17 +88,17 @@ This falls in the middle of the festival's dates, so New Year's Eve at Bosingak 
 
 ## By the river at Ttukseom
 
-Ttukseom Hangang Park is where the festival moves out to the Han River. The new Hangang winter programmes are held here, the night sauna among them. The park sits on the north bank in Gwangjin-gu, with open lawns, the river wide in front of you and the bridges lit after dark.
+Ttukseom Hangang Park is where the festival moves out to the Han River. The new Hangang winter programmes are held here, including the night sauna from 4pm to 10pm from December 24 to December 31, 2026. On-site bookings are only possible for sessions with space. The park sits on the north bank in Gwangjin-gu, with open lawns, the river wide in front of you and the bridges lit after dark.
 
 The setting is more open and exposed than the central sites. Wind off the Han in January cuts harder than it does in the sheltered Cheonggyecheon channel. Reservation details for the Hangang programmes appear alongside the rest of the schedule on english.seoul.go.kr.
 
 ## Getting between the sites
 
-The central sites are on foot from each other; Ttukseom needs the subway. These stations serve each one:
+The central sites are within walking distance of each other. Take the subway to Ttukseom. These stations serve each one:
 
 - **Gwanghwamun Square and the stream's west end:** Gwanghwamun Station, Line 5
 - **Seoul Plaza:** City Hall Station, Lines 1 and 2
-- **Bosingak:** Jonggak Station, Line 1
+- **Bosingak:** Jonggak Station, Line 1. From 11pm on December 31 until the ceremony ends, trains bypass Jonggak and access is restricted, subject to conditions on the night. Use Anguk, Jongno 3-ga, Euljiro 1-ga or Gwanghwamun instead.
 - **DDP:** Dongdaemun History & Culture Park Station, Lines 2, 4 and 5
 - **Ttukseom Hangang Park:** Jayang Station, Line 7, with Exits 2 and 3 leading straight into the park
 

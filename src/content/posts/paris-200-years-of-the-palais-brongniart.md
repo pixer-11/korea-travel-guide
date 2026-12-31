@@ -5,8 +5,8 @@ country: France
 region: Paris
 category: event
 pubDate: '2026-12-06'
-eventStartDate: '2026-11-22'
-eventEndDate: '2027-01-04'
+eventStartDate: '2026-12-17'
+eventEndDate: '2027-01-10'
 eventVerifiedOn: '2026-12-06'
 eventRecurring: false
 eventVenue: Palais Brongniart
@@ -29,20 +29,21 @@ gallery: []
 tags:
   - paris
   - event
-quickAnswer: 200 Years of the Palais Brongniart is a free bicentennial installation of street art and lighting displays at the Palais Brongniart on Place de la Bourse, in Paris's 2nd arrondissement. The dates are November 22, 2026 to January 4, 2027, and the installation is free, so no ticket purchase is involved. Bourse metro station (Line 3) sits right on the square, and the lighting has the most impact after the early winter dusk.
+quickAnswer: 200 Years of the Palais Brongniart is a free bicentennial installation of street art and lighting displays at the Palais Brongniart on Place de la Bourse, in Paris's 2nd arrondissement. The dates are December 17, 2026 to January 10, 2027, and the installation is free, so no ticket purchase is involved. Bourse metro station (Line 3) sits right on the square, and the lighting has the most impact after the early winter dusk.
 faq:
   - q: What are the dates of 200 Years of the Palais Brongniart?
-    a: The dates are November 22, 2026 to January 4, 2027, and the venue is the Palais Brongniart on Place de la Bourse in Paris's 2nd arrondissement. The installation is free.
+    a: The dates are December 17, 2026 to January 10, 2027, and the venue is the Palais Brongniart on Place de la Bourse in Paris's 2nd arrondissement. The installation is free.
   - q: How do I get to the Palais Brongniart by metro?
     a: Bourse station on Line 3 comes out right on Place de la Bourse, facing the palais. Quatre-Septembre (Line 3), Grands Boulevards and Richelieu–Drouot (both Lines 8 and 9) are a few minutes' walk away.
   - q: When is the best time to see the lighting displays?
-    a: After dark. In late November, December and early January the sun sets around 5pm in Paris, and the lighting shows up best against the pale stone once the sky is dark. The venue's website has the daily visiting arrangements.
+    a: After dark. In December and early January the sun sets around 5pm in Paris, and the lighting shows up best against the pale stone once the sky is dark. The venue's website has the daily visiting arrangements.
   - q: Is the Palais Brongniart the same as the Bourse de Commerce?
     a: No. The Palais Brongniart is the columned former stock exchange on Place de la Bourse in the 2nd arrondissement. The Bourse de Commerce is the domed art museum near Les Halles in the 1st. The bicentennial installation is at the Palais Brongniart.
   - q: How long should I allow, and what is nearby?
     a: Most visitors spend thirty minutes to an hour at the installation. Galerie Vivienne, Passage des Panoramas, the Bibliothèque nationale's Richelieu site and the Palais-Royal gardens are all a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Sixty-four columns and a birthday
@@ -53,13 +54,13 @@ To celebrate, the building has taken on something it was never designed for: str
 
 ## Dates, tickets and what's on show
 
-The dates are November 22, 2026 to January 4, 2027. The venue for the whole period is the Palais Brongniart itself, and the building is also the organiser.
+The dates are December 17, 2026 to January 10, 2027. The venue for the whole period is the Palais Brongniart itself, and the building is also the organiser.
 
 - **Price:** free. No ticket purchase is part of the visit.
 - **Format:** an installation that pairs street art with lighting displays.
 - **Where details live:** the Palais Brongniart's own website is where the venue posts its programme and visiting arrangements.
 
-The venue's website lists the participating artists and daily opening hours. Because it is an installation rather than a performance, visitors usually come and go at their own pace, with no fixed start.
+Khoa Vu created the installation, *200 ans de devenir*. Check the venue's website for daily opening hours. Because it is an installation rather than a performance, visitors usually come and go at their own pace, with no fixed start.
 
 ## The building behind the anniversary
 
@@ -91,7 +92,7 @@ From the Louvre or Palais-Royal it is an easy walk north through the 2nd arrondi
 
 ## Seeing the lights after a winter dusk
 
-Darkness falls early in Paris between late November and early January, and that is what makes this installation work. The sun goes down around five in the afternoon. Lighting displays on pale limestone look strongest once the sky behind the columns has gone dark.
+Darkness falls early in Paris between mid-December and early January, and that is what makes this installation work. The sun goes down around five in the afternoon. Lighting displays on pale limestone look strongest once the sky behind the columns has gone dark.
 
 Plenty of visitors pair it with an after-work stroll. They walk up from Palais-Royal at dusk, look at the façade from the far side of the square, then get closer. The square is wide enough to fit the whole colonnade into a phone frame, so most of the wide shots are taken from its far edge.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-edwards-gardens
-srcHash: '309da1d88178'
+srcHash: 'd95781352323'
 title: 'Edwards Gardens: guía de viaje de Toronto (4.7★)'
 description: 'En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), Edwards Gardens es el jardín de una antigua finca que se recorre gratis. Tiene parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y justo al lado está el Toronto Botanical Garden. 4.7★ (9,471 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), se encuentra Edwards Gardens, el jardín de una antigua finca que puede recorrerse gratis. Ofrece parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y linda con el Toronto Botanical Garden. Los jardines abren todos los días desde el amanecer hasta el anochecer. Los momentos más tranquilos son los días laborables de 10am a 12pm y los fines de semana antes de las 11am. Calcule entre 1.5 y 2 horas, o algo más si decide bajar por el sendero del arroyo hacia el sur.
@@ -28,7 +28,7 @@ Ese desnivel es la verdadera seña de identidad del lugar. Arriba todo es formal
 
 Estos terrenos fueron en su día la finca de campo de Rupert Edwards, un industrial de Toronto. En la década de 1950 los adquirió Metropolitan Toronto, que los abrió al público como parque. Aún se reconoce sin dificultad la estructura de un jardín privado: muros de piedra, parterres en terrazas y juegos de agua dispuestos en función de las vistas, no de campos deportivos.
 
-La breve descripción de Google lo resume bien: el jardín de una antigua finca, con flores silvestres, plantas perennes y fuentes. A su lado se encuentra el Toronto Botanical Garden, con jardines temáticos de exhibición y una tienda de regalos. Se pasa de uno a otro sin apenas notar dónde termina el primero.
+Es el jardín de una antigua finca, con flores silvestres, plantas perennes y fuentes. A su lado se encuentra el Toronto Botanical Garden, con jardines temáticos de exhibición y una tienda de regalos. Se pasa de uno a otro sin apenas notar dónde termina el primero.
 
 ## Qué encontrará en el recorrido
 

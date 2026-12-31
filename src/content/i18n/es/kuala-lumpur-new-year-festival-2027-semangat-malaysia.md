@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kuala-lumpur-new-year-festival-2027-semangat-malaysia
-srcHash: '9267e56442b9'
+srcHash: 'e893089fbda9'
 title: 'Festival de Año Nuevo 2027 (Semangat Malaysia): fechas, entradas y recinto (Kuala Lumpur)'
 description: El Festival de Año Nuevo 2027 (Semangat Malaysia) es un festival gratuito de cinco días organizado por Tourism Malaysia en la plaza Merdeka (Dataran Merdeka) de Kuala Lumpur. Sus fechas son del 30 de diciembre de 2026 al 3 de enero de 2027.
-quickAnswer: Tourism Malaysia organiza el Festival de Año Nuevo 2027 (Semangat Malaysia), una cita gratuita de cinco días en la plaza Merdeka (Dataran Merdeka) de Kuala Lumpur. Las fechas de esta edición son del 30 de diciembre de 2026 al 3 de enero de 2027, y no hace falta entrada. Las noches principales son la cuenta atrás de Nochevieja con fuegos artificiales, el 31 de diciembre; la carrera popular (Fun Run), el 1 de enero, y el desfile de motocicletas con exhibición acrobática, el 2 de enero.
+quickAnswer: Tourism Malaysia organiza el Festival de Año Nuevo 2027 (Semangat Malaysia), una cita gratuita de cinco días en la plaza Merdeka (Dataran Merdeka) de Kuala Lumpur. Las fechas de esta edición son del 30 de diciembre de 2026 al 3 de enero de 2027. Para acceder a la plaza no hace falta entrada, pero la carrera popular requiere inscripción aparte. Las citas más destacadas son la cuenta atrás de Nochevieja con fuegos artificiales el 31 de diciembre, la carrera popular (Fun Run) el 1 de enero de 6:00 a 9:30 y el desfile de motocicletas con exhibición acrobática el 2 de enero.
 faq:
   - q: ¿Cuáles son las fechas del Festival de Año Nuevo 2027 (Semangat Malaysia)?
     a: Las fechas son del 30 de diciembre de 2026 al 3 de enero de 2027, en la plaza Merdeka (Dataran Merdeka) de Kuala Lumpur. La cuenta atrás y los fuegos artificiales son el 31 de diciembre; la carrera popular (Fun Run), el 1 de enero, y el desfile de motocicletas con exhibición acrobática, el 2 de enero.
   - q: ¿Hace falta entrada?
-    a: No. El acceso al festival en la plaza Merdeka es gratuito. Tourism Malaysia publica el programa y la información sobre la carrera popular en malaysia.travel.
+    a: No hace falta entrada para el festival en la plaza Merdeka. Para participar en la KL New Year Run hay que inscribirse aparte a través de RaceXasia a más tardar el 13 de diciembre de 2026.
   - q: ¿Cómo se llega a la plaza Merdeka?
     a: La mayoría de los visitantes utiliza la estación de LRT Masjid Jamek, situada junto a la mezquita del mismo nombre, en un extremo de la plaza. En las noches de mayor afluencia, las calles cercanas suelen estar congestionadas o cortadas, por lo que lo habitual es ir en tren.
   - q: ¿Qué hay cerca para combinar con el festival?
@@ -31,11 +31,11 @@ Para esta edición, Tourism Malaysia ha elegido como lema «Espíritu de Malasia
 Estas son las citas fijas más destacadas del festival:
 
 - **31 de diciembre:** cuenta atrás de Nochevieja y fuegos artificiales sobre la plaza
-- **1 de enero:** carrera popular (Fun Run)
+- **1 de enero:** carrera popular (Fun Run) de 6:00 a 9:30
 - **2 de enero:** desfile de motocicletas y exhibición acrobática sobre dos ruedas
 - **30 de diciembre y 3 de enero:** jornadas de apertura y clausura del programa de cinco días
 
-En malaysia.travel, Tourism Malaysia publica el programa completo, los horarios de los escenarios y la información sobre la carrera popular. La inscripción en la carrera también se gestiona a través del organizador; para acceder a la plaza no existe ninguna entrada aparte.
+En malaysia.travel, Tourism Malaysia publica el programa completo, los horarios de los escenarios y la información sobre la carrera popular. Para participar en la KL New Year Run hay que inscribirse aparte a través de RaceXasia a más tardar el 13 de diciembre de 2026. Para acceder a la plaza no hace falta entrada.
 
 A finales de diciembre, Kuala Lumpur es calurosa y húmeda. Durante el día se superan a menudo los 30 °C, por la noche el termómetro ronda los 25 °C y los chaparrones intensos son habituales. Para un evento al aire libre como este, los vecinos de la ciudad suelen llevar un paraguas plegable.
 
@@ -51,7 +51,7 @@ La Nochevieja en Dataran Merdeka reúne a una gran multitud. Mucho antes de la m
 
 Así afrontan la noche quienes la conocen bien:
 
-- **Tarjetas de transporte:** en los trenes se aceptan las tarjetas Touch 'n Go y las tarjetas bancarias sin contacto, de modo que nadie tiene que hacer cola para comprar fichas a la vuelta.
+- **Tarjetas de transporte.** Usa una tarjeta Touch 'n Go o una ficha en los tornos del LRT. No cuentes con poder pasar directamente acercando una tarjeta bancaria sin contacto al lector.
 - **Vestimenta:** el público es una mezcla de malayos, chinos e indios, y la mezquita está justo al lado. Lo normal es llevar los hombros cubiertos y pantalones cortos o faldas hasta la rodilla.
 - **Comida:** para comer antes o después, los lugares habituales son el barrio chino y la zona de Masjid India, cuyos puestos mamak abren hasta tarde y sirven roti canai y teh tarik.
 - **Salida:** terminados los fuegos, la gente suele esperar entre 20 y 30 minutos a que se despejen las estaciones en lugar de sumarse a la primera avalancha.

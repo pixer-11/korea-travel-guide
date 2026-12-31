@@ -43,18 +43,19 @@ tags:
   - "historic site"
 quickAnswer: "Schlossplatz is the main square of central Stuttgart, at the meeting point of Königstraße, the Neues Schloss and the Kunstmuseum, and it is open around the clock with no entry needed. Give it 30 to 60 minutes on its own, or longer if a summer festival or concert is on. The Stadtbahn stop Schlossplatz is right underneath it, and Stuttgart Hauptbahnhof is about a 10-minute walk away along Königstraße."
 faq:
-  - q: "How do I get to Schlossplatz in Stuttgart?"
-    a: "Take the Stadtbahn to the Schlossplatz stop directly under the square. You can also walk about 10 minutes from Stuttgart Hauptbahnhof along the pedestrian Königstraße."
-  - q: "Is Schlossplatz open at night?"
-    a: "Yes. It is a public square, open 24 hours every day, with no entry needed."
-  - q: "How long should I spend at Schlossplatz?"
-    a: "Allow 30 to 60 minutes to walk the square and look at the Neues Schloss, the Jubilee Column and the Königsbau. Add more time for the Kunstmuseum, the Schlossgarten or a festival."
-  - q: "When is the best time to visit Schlossplatz?"
-    a: "Summer brings open-air concerts and the Stuttgart Sommerfest. Advent connects the square to the nearby Christmas market. For quieter photos, early morning beats Saturday shopping hours."
-  - q: "Can I go inside the Neues Schloss?"
-    a: "The New Palace houses state ministries, so most visitors see it from outside. For interiors and collections, visit the Landesmuseum Württemberg in the nearby Altes Schloss."
+  - q: How do I get to Schlossplatz in Stuttgart?
+    a: Take the Stadtbahn to the Schlossplatz stop directly under the square. You can also walk about 10 minutes from Stuttgart Hauptbahnhof along the pedestrian Königstraße.
+  - q: Is Schlossplatz open at night?
+    a: Yes. It is a public square, open 24 hours a day and free to visit.
+  - q: How long should I spend at Schlossplatz?
+    a: Allow 30 to 60 minutes to walk the square and look at the Neues Schloss, the Jubilee Column and the Königsbau. Add more time for the Schlossgarten or a festival. The Kunstmuseum is closed for building work, with its glass cube's exhibition floors due to reopen on 5 June 2027.
+  - q: When is the best time to visit Schlossplatz?
+    a: Summer brings open-air concerts. Advent connects the square to the nearby Christmas market. For quieter photos, early morning beats Saturday shopping hours.
+  - q: Can I go inside the Neues Schloss?
+    a: The New Palace houses state ministries, so most visitors see it from outside. For interiors and collections, visit the Landesmuseum Württemberg in the nearby Altes Schloss.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A palace forecourt turned city living room
@@ -63,16 +64,16 @@ Stuttgart's centre opens out here. On one side a long baroque palace frames the 
 
 Between them lies a wide, level space of lawns and gravel paths. Two fountains and a cast-iron music pavilion stand on it. Everything points toward the Jubilee Column in the middle.
 
-Schlossplatz is one of the most-reviewed places in the city, and it earns that by being the spot everyone passes through. Shoppers come off Königstraße, office workers cross at lunch and visitors arrive for the palaces. It is open 24 hours, every day, with nothing to pay and no gate to pass.
+Schlossplatz is a busy meeting point in the heart of the city. Shoppers come off Königstraße, office workers cross at lunch and visitors arrive for the palaces. It is open 24 hours, every day, with nothing to pay and no gate to pass.
 
 ## What you are looking at
 
 The buildings tell the story of the old kingdom of Württemberg. Here is how to read them:
 
 - **Neues Schloss (New Palace):** the three-winged baroque palace on the northeast side, built in the second half of the 18th century. It now houses state ministries, so you admire it from outside.
-- **Jubiläumssäule (Jubilee Column):** raised in 1841 to mark the 25th year of King Wilhelm I's reign. It is crowned by the goddess Concordia.
+- **Jubiläumssäule (Jubilee Column):** built between 1841 and 1846 to mark the 25th year of King Wilhelm I's reign. It is crowned by the goddess Concordia.
 - **Königsbau:** the long building with the classical columned front on the Königstraße side. Its arcade is lined with shops and cafés.
-- **Kunstmuseum Stuttgart:** the glass cube on Kleiner Schlossplatz. Its upper floor looks straight down onto the square.
+- **Kunstmuseum Stuttgart:** the glass cube on Kleiner Schlossplatz. Its upper floor looks straight down onto the square. The museum is closed for building work, with the glass cube's exhibition floors due to reopen on 5 June 2027 and the collection floors in December 2027.
 - **Altes Schloss:** the older, fortress-like castle just south, home to the Landesmuseum Württemberg.
 
 Walk the diagonal paths and the symmetry becomes obvious. The column, fountains and palace wings line up on a single axis.
@@ -87,7 +88,7 @@ From Stuttgart Hauptbahnhof, walk straight down Königstraße, the long pedestri
 
 The square changes with the seasons. In warm months the lawns fill with people sitting and reading, and the music pavilion comes into its own.
 
-Big summer events use the space too. The Stuttgart Sommerfest sets up stalls here, and Jazz Open Stuttgart has staged headline concerts on the square. When a ticketed event is on, parts of the lawn are fenced, so check the city's event calendar before planning a quiet picnic.
+Big summer events use the space too. The traditional Stuttgart Sommerfest last took place here in 2019, and Jazz Open Stuttgart has staged headline concerts on the square. When a ticketed event is on, parts of the lawn are fenced, so check the city's event calendar before planning a quiet picnic.
 
 In Advent, the Stuttgart Christmas market spreads through the old town nearby. Schlossplatz becomes the gateway to it from Königstraße.
 
@@ -96,7 +97,7 @@ In Advent, the Stuttgart Christmas market spreads through the old town nearby. S
 Sitting on the lawn is normal here, and so is bringing your own food. A few habits will make you blend in.
 
 - **Respect the fences.** Sections of grass are sometimes roped off to recover. Stay off them, even when the rest is crowded.
-- **Keep your bottles.** Many German drink bottles carry a deposit called *Pfand*. Return them at any supermarket, or stand empties neatly beside a bin, where collectors pick them up.
+- **Keep your bottles.** Many German drink bottles carry a deposit called *Pfand*. Return single-use deposit bottles to a supermarket that sells single-use containers of the same material, or stand empties neatly beside a bin, where collectors pick them up.
 - **Cross the cycle paths with care.** Bikes and e-scooters cut through the edges of the square, and they move faster than you expect.
 - **Carry a little cash.** Cards are widely taken in the Königsbau cafés, but small kiosks and festival stalls may prefer cash.
 
@@ -106,4 +107,4 @@ The square is at its busiest when shops are open on Saturdays and during festiva
 
 Schlossplatz makes a natural hub for a half-day walk. Behind the Neues Schloss, the Oberer Schlossgarten begins, leading toward the Staatstheater and the lake in front of the opera house.
 
-South of the square, Schillerplatz sits beside the Altes Schloss and the Stiftskirche, with Marktplatz just beyond. Go to the Kunstmuseum's top floor for the best view back over the column and palace. Then return along Königstraße for shops on the way to the station.
+South of the square, Schillerplatz sits beside the Altes Schloss and the Stiftskirche, with Marktplatz just beyond. Once the Kunstmuseum's exhibition floors reopen, head to the top floor for the best view back over the column and palace. Then return along Königstraße for shops on the way to the station.

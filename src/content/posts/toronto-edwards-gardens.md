@@ -56,7 +56,7 @@ faq:
     a: The upper level near Lawrence Avenue is the easiest part. The paths down to Wilket Creek are steep in places, so the ravine and its footbridges are harder going.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## A garden that drops into a ravine
@@ -69,7 +69,7 @@ That drop is what makes the place. The top is formal and open. The bottom is sha
 
 This was once the country estate of Rupert Edwards, a Toronto industrialist. Metropolitan Toronto bought it in the 1950s and opened it as a public park. The bones of a private garden are still easy to read: stone walls, terraced beds and water features laid out around views, not around sports fields.
 
-Google's short description sums it up well: a former estate garden with wildflowers, perennials and fountains. Beside it sits the Toronto Botanical Garden, which has themed demonstration gardens and a gift shop. You can walk from one to the other without noticing the join.
+This is a former estate garden with wildflowers, perennials and fountains. Beside it sits the Toronto Botanical Garden, which has themed demonstration gardens and a gift shop. You can walk from one to the other without noticing the join.
 
 ## What you'll actually walk through
 

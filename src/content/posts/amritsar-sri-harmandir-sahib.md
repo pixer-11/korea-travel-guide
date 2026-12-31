@@ -1,6 +1,6 @@
 ---
 title: 'Sri Harmandir Sahib: Amritsar Travel Guide (4.9★)'
-description: Sri Harmandir Sahib (the Golden Temple) never closes, so there's no wrong time to go, but the calmest window is 7am–8am on weekdays, before tour buses and weekend crowds arrive. 4.9★ (210,197 reviews). What visitors say, hours, and tips.
+description: The complex around Sri Harmandir Sahib (the Golden Temple) never closes, and the inner shrine opens from about 4am to 10pm. The calmest window is 7am–8am on weekdays, before tour buses and weekend crowds arrive. 4.9★ (210,197 reviews). What visitors say, hours, and tips.
 country: India
 region: Amritsar
 category: hidden-gem
@@ -57,10 +57,10 @@ place:
 tags:
   - amritsar
   - hidden gem
-quickAnswer: Sri Harmandir Sahib (the Golden Temple) never closes, so there's no wrong time to go, but the calmest window is 7am–8am on weekdays, before tour buses and weekend crowds arrive. Avoid 6pm–11pm on weekends, when the complex is at its busiest. Budget 2-3 hours, dress modestly, cover your head, and expect to walk barefoot through cool marble and warm langar halls.
+quickAnswer: The complex around Sri Harmandir Sahib (the Golden Temple) never closes, and the inner shrine opens from about 4am to 10pm. The calmest window is 7am–8am on weekdays, before tour buses and weekend crowds arrive. Avoid 6pm–11pm on weekends, when the complex is at its busiest. Budget 2-3 hours, dress modestly, cover your head, and expect to walk barefoot through cool marble and warm langar halls.
 faq:
   - q: What time is quietest to visit?
-    a: Weekdays between 7am and 8am see the fewest crowds. The complex is open 24 hours, so early morning gives you cooler marble and shorter queues before tour groups arrive.
+    a: Weekdays between 7am and 8am see the fewest crowds. The complex is open 24 hours, and the inner shrine from about 4am to 10pm. Early morning gives you cooler marble and shorter queues before tour groups arrive.
   - q: Is there an entry fee?
     a: No, entry is completely free, as is the langar (community meal) served continuously in the dining hall.
   - q: How long should I plan for a visit?
@@ -71,7 +71,7 @@ faq:
     a: Skip 6pm to 11pm on weekends, when domestic tourist numbers peak and the queue to enter the inner shrine grows considerably longer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-31'
 ---
 
 The dome comes into view before the gate does, a soft gold blur above the rooftops of Katra Ahluwalia, reflected upside-down in a rectangular pool so still it looks poured rather than filled. You leave your shoes at the counter, wade through an ankle-deep water trough at the entrance, and step onto marble that's already warm or cold depending on the hour. Nobody rushes you. That's the first thing you notice.
@@ -80,13 +80,13 @@ The dome comes into view before the gate does, a soft gold blur above the roofto
 
 This is the spiritual center for Sikhs worldwide, and the architecture explains why photographs never quite capture it. The shrine itself sits on a platform in the middle of the Amrit Sarovar, the sacred pool that gives Amritsar its name, connected to the walkway by a single causeway.
 
-Above the white marble base rises a dome sheathed in real gold leaf, catching light differently at sunrise, noon, and dusk. Inside, ragis sing hymns from the Guru Granth Sahib continuously, the sound carried out over loudspeakers across the whole complex.
+Above the white marble base rises a dome sheathed in real gold leaf, catching light differently at sunrise, noon, and dusk. Inside, ragis sing hymns from the Guru Granth Sahib from early dawn until the nightly Sukhasan ceremony, the sound carried out over loudspeakers across the whole complex.
 
 ## Getting there and getting in
 
 The complex sits in Amritsar's old city, walkable from most budget and mid-range hotels clustered nearby. Auto-rickshaws know it simply as "Golden Temple" or "Darbar Sahib", no address needed.
 
-It's open 24 hours, every day, with no entry fee. Security checks are routine: bags get scanned, and men and women pass through separate lines before the main gate.
+The complex is open 24 hours, every day, with no entry fee. The inner shrine closes overnight, from about 10pm to 4am. Security checks are routine: bags get scanned, and men and women pass through separate lines before the main gate.
 
 ## What to actually do once inside
 
@@ -103,7 +103,7 @@ The langar hall alone deserves an hour. You sit cross-legged on long mats, volun
 
 ## When to go
 
-Because it's open around the clock, timing is really about crowd avoidance, not access. The quietest window is 7am–8am on weekdays, when the marble is cool underfoot and the singing feels almost private.
+Because the complex is open around the clock, timing is mostly about avoiding crowds. To go inside the inner shrine, come between about 4am and 10pm. The quietest window is 7am–8am on weekdays, when the marble is cool underfoot and the singing feels almost private.
 
 Weekends shift entirely. Try not to arrive between 6pm and 11pm on a Saturday or Sunday, when the complex fills with domestic tourists and pilgrims and the queue for the inner sanctum stretches longest.
 
@@ -115,10 +115,10 @@ This is one of the most-visited religious sites in India, so treat crowd-avoidan
 
 A few things regulars always do:
 
-- Cover your head with a scarf or bandana, cloths are handed out free near the entrance if you forget one
+- Cover your head with a scarf or bandana. Free head coverings are available near the entrance if you forget yours.
 - Wear loose pants or a long skirt; shorts aren't allowed
 - Wash your feet in the water channel at the entrance without being told twice
-- Join the langar queue and actually eat, declining feels more awkward than accepting
-- Photograph the exterior and pool freely, but don't photograph inside the inner sanctum
+- Join the langar queue and stay for the meal. Declining feels more awkward than accepting.
+- Keep photos to a few discreet family pictures outside. Filming is banned throughout the complex, and photography is forbidden in the inner sanctum
 
 The single mistake first-timers make is treating it purely as a photo stop and rushing the causeway queue. Slow down, walk the full parikrama first, and let the hymns set the pace instead of your itinerary.

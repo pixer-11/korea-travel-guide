@@ -1,12 +1,12 @@
 ---
 title: 'Exhibition: Munch–Picasso: Dates, Tickets & Venue (Malaga)'
-description: 'The venue for Exhibition: Munch–Picasso is Museo Picasso Málaga (Palacio de Buenavista) in Malaga''s old town, and the dates are October 30, 2026 to February 28, 2027.'
+description: 'The venue for Exhibition: Munch–Picasso is Museo Picasso Málaga (Palacio de Buenavista) in Malaga''s old town, and the dates are October 30, 2026 to March 1, 2027.'
 country: Spain
 region: Malaga
 category: event
 pubDate: '2026-12-23'
 eventStartDate: '2026-10-30'
-eventEndDate: '2027-02-28'
+eventEndDate: '2027-03-01'
 eventVerifiedOn: '2026-12-23'
 eventRecurring: false
 eventVenue: Museo Picasso Málaga (Palacio de Buenavista)
@@ -16,12 +16,12 @@ eventFactsAsked: true
 tags:
   - malaga
   - event
-quickAnswer: 'The venue for Exhibition: Munch–Picasso is Museo Picasso Málaga (Palacio de Buenavista) in Malaga''s old town, and the dates are October 30, 2026 to February 28, 2027. The show brings together more than 100 paintings, drawings and prints by Edvard Munch and Pablo Picasso, and tickets and visiting details are published on museopicassomalaga.org.'
+quickAnswer: 'The venue for Exhibition: Munch–Picasso is Museo Picasso Málaga (Palacio de Buenavista) in Malaga''s old town, and the dates are October 30, 2026 to March 1, 2027. The show brings together more than 100 paintings, drawings and prints by Edvard Munch and Pablo Picasso, and tickets and visiting details are published on museopicassomalaga.org.'
 faq:
   - q: What are the dates of Munch–Picasso in Malaga?
-    a: The exhibition dates are October 30, 2026 to February 28, 2027, at Museo Picasso Málaga (Palacio de Buenavista).
+    a: The exhibition dates are October 30, 2026 to March 1, 2027, at Museo Picasso Málaga (Palacio de Buenavista).
   - q: Where are tickets and opening hours published?
-    a: On the museum's official site, museopicassomalaga.org, which has a dedicated Munch–Picasso exhibition page. Prices are posted there and at the museum desk.
+    a: On the museum's official site, museopicassomalaga.org, which has a dedicated Munch–Picasso exhibition page. The museum opens from 10am to 6pm from November to February and from 10am to 7pm in March, with last admission 30 minutes before closing. It closes on December 25, January 1 and January 6.
   - q: How long does the exhibition take?
     a: With more than 100 paintings, drawings and prints, visitors usually spend about 90 minutes. Add another hour for the permanent collection and the archaeological basement.
   - q: How do I get to Museo Picasso Málaga?
@@ -38,13 +38,14 @@ heroImage:
   focus:
     x: 60
     'y': 38
+updatedDate: '2026-12-31'
 ---
 
 ## Two painters, one Andalusian palace
 
 Edvard Munch was born in 1863, Pablo Picasso in 1881. Their working lives overlapped for decades, but they are rarely hung side by side. This exhibition pairs them across more than 100 works: paintings, drawings and prints.
 
-The dates are October 30, 2026 to February 28, 2027. The setting matters as much as the dates. Picasso was born a few streets away, on Plaza de la Merced, and the museum devoted to him sits in the city where his story began.
+The dates are October 30, 2026 to March 1, 2027. The setting matters as much as the dates. Picasso was born a few streets away, on Plaza de la Merced, and the museum devoted to him sits in the city where his story began.
 
 Expect to compare how each artist worked on paper as well as on canvas. Prints were central to Munch's practice, and Picasso made thousands of them. That makes the graphic rooms as rewarding as the paintings.
 
@@ -65,7 +66,7 @@ The museum stands in the pedestrian lanes of the Centro Histórico. Cars cannot 
 
 ## Visiting the way Malagueños do
 
-Locals call it simply "el Museo Picasso". Ticket sales, opening hours and exhibition details live on the museum's official site, museopicassomalaga.org, on the Munch–Picasso page. Most visitors buy there rather than at the desk, and that matters most during the Christmas holidays, when the old town fills with seasonal crowds.
+Locals call it simply "el Museo Picasso". Ticket sales, opening hours and exhibition details live on the museum's official site, museopicassomalaga.org, on the Munch–Picasso page. Most visitors buy there rather than at the desk, and that matters most during the Christmas holidays, when the old town fills with seasonal crowds. The museum closes on December 25, January 1 and January 6. Last admission is 30 minutes before closing.
 
 Spanish lunch runs roughly from 2pm to 4pm. Many tourists eat then too, so galleries often feel lighter at that hour. Weekday mornings tend to beat weekends for the same reason.
 

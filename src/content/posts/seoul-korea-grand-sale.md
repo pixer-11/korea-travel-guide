@@ -29,45 +29,45 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: The 2027 Korea Grand Sale dates are December 23, 2026 to February 13, 2027, and its central venue is Myeong-dong Noon Square in Seoul, with participating shops and online sellers across the country. It is a shopping and tourism promotion for foreign visitors run by the Korea Tourism Organization, so there is no ticket to buy. You take part by shopping, eating and booking with the businesses that join in.
+quickAnswer: The 2027 Korea Grand Sale dates are December 23, 2026 to February 13, 2027, and its central venue is Myeong-dong Noon Square in Seoul, with participating shops and online sellers across the country. It is a shopping and tourism promotion for foreign visitors hosted by the Ministry of Culture, Sports and Tourism and the Visit Korea Committee, so there is no ticket to buy. You take part by shopping, eating and booking with the businesses that join in.
 faq:
   - q: What are the dates of the 2027 Korea Grand Sale?
     a: The 2027 Korea Grand Sale dates are December 23, 2026 to February 13, 2027. The window takes in Christmas, New Year and the Seollal (Lunar New Year) holiday.
   - q: Do I need a ticket for the Korea Grand Sale?
-    a: No. It is a shopping and tourism promotion, not a ticketed event. You take part by using the offers at participating shops, restaurants, hotels, airlines and online sellers. The Korea Tourism Organization publishes these through its Visit Korea platform.
+    a: No. It is a shopping and tourism promotion, not a ticketed event. You take part by using the offers at participating shops, restaurants, hotels, airlines and online sellers. You'll find the offers on the Korea Grand Sale website.
   - q: Where is Myeong-dong Noon Square and how do I get there?
-    a: Noon Square is at 14 Myeongdong-gil, near the western entrance to Myeong-dong. It is a short walk from Euljiro 1-ga Station on Line 2. You can also take Myeong-dong Station on Line 4, use Exit 6 and walk north through the shopping lanes.
+    a: Noon Square is at 14 Myeongdong-gil, near the western entrance to Myeong-dong. The first-floor welcome centre opens daily from 11am to 8pm throughout the sale. It is a short walk from Euljiro 1-ga Station on Line 2. You can also take Line 4 to Myeong-dong Station, use Exit 6 and walk north through the shopping lanes.
   - q: What should I bring to use the Korea Grand Sale offers?
     a: Bring your passport. Many offers are for foreign visitors only, and you need it for tax-free shopping at stores with the Tax Free or Tax Refund sign. Cards are accepted almost everywhere in Myeong-dong.
   - q: What else is near the Noon Square hub?
     a: Within walking distance you'll find Myeongdong Cathedral, Lotte Department Store's main branch, Namdaemun Market, Cheonggyecheon Stream and the Namsan Cable Car, which goes up to N Seoul Tower. In the evening, street food carts line Myeong-dong's main lanes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A winter sale built for visitors
 
-Seoul's coldest weeks come with a discount habit. The Korea Grand Sale is a long-running promotion from the Korea Tourism Organization, aimed squarely at international travellers. Instead of one stage or one stadium, the "event" is a network of shops, restaurants, airlines, hotels and online sellers offering deals to foreign visitors.
+Seoul's coldest weeks come with a discount habit. The Korea Grand Sale is a long-running promotion aimed squarely at international travellers. The Ministry of Culture, Sports and Tourism and the Visit Korea Committee host the 2027 edition. Instead of one stage or one stadium, the "event" is a network of shops, restaurants, airlines, hotels and online sellers offering deals to foreign visitors.
 
 The 2027 edition's dates are December 23, 2026 to February 13, 2027. That window covers Christmas, New Year and Seollal, the Lunar New Year holiday. It is the low season for tourism in Korea, which is the whole point: the sale exists to give people a reason to come when the wind off the Han River bites.
 
 ## Myeong-dong Noon Square, the hub
 
-The central venue is Myeong-dong Noon Square. This multi-storey shopping building stands at 14 Myeongdong-gil, near the western entrance to Myeong-dong. Its location near Namdaemun-ro makes it an easy meeting point for the sale.
+The central venue is Myeong-dong Noon Square. The welcome centre on the first floor opens daily from 11am to 8pm throughout the sale. This multi-storey shopping building stands at 14 Myeongdong-gil, near the western entrance to Myeong-dong. Its location near Namdaemun-ro makes it an easy meeting point for the sale.
 
 Getting there is simple:
 - **Euljiro 1-ga Station (Line 2)** is a short walk from Noon Square.
 - **Myeong-dong Station (Line 4)**, Exit 6, brings you up at the southern end of the main shopping street. From there you walk north through the lanes.
 - **Lotte Department Store's main branch** is within walking distance of Noon Square, and many visitors stop at both.
 
-Beyond Noon Square, the sale spreads nationwide, with offline vendors in other cities and online participation. The Korea Tourism Organization publishes the list of participating businesses and current offers through its Visit Korea platform.
+Beyond Noon Square, the sale spreads nationwide, with offline vendors in other cities and online participation. The Korea Grand Sale website lists participating businesses and their offers.
 
 ## Tickets: there aren't any
 
 Despite the word "sale", nothing about entry costs money. No ticket, no wristband and no registration desk are needed to walk into Myeong-dong or Noon Square. The benefits come from the participating businesses themselves.
 
-Past editions have bundled discount coupons, airline and accommodation deals, and offers at cosmetics shops, department stores and attractions. Each business sets its own terms. The exact offers for this edition sit on the Visit Korea site and at the participating counters, not in a single price list.
+Past editions have bundled discount coupons, airline and accommodation deals, and offers at cosmetics shops, department stores and attractions. Each business sets its own terms. The exact offers for this edition sit on the Korea Grand Sale website and at the participating counters.
 
 ## Shopping the sale in Myeong-dong
 

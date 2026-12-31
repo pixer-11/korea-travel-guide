@@ -20,11 +20,11 @@ tags:
 quickAnswer: NCT 127 Taipei is a concert at Taipei Arena in Taipei's Songshan District, and the date is January 2, 2027, as part of the group's ongoing world tour. The arena sits beside Taipei Arena Station on the MRT Green Line, so most fans arrive and leave by metro. Ticket links and show-day rules come from the promoter's official channels.
 faq:
   - q: When and where is NCT 127 Taipei?
-    a: The date is January 2, 2027, and the venue is Taipei Arena, at Nanjing East Road Section 4 and Dunhua North Road in Songshan District. It's part of NCT 127's ongoing world tour.
+    a: The date is January 2, 2027, and the venue is Taipei Arena, at Nanjing East Road Section 4 and Dunhua North Road in Songshan District. Doors open at 5:30pm and the concert is scheduled to start at 6pm. It's part of NCT 127's ongoing world tour.
   - q: How do I get to Taipei Arena?
     a: Take the MRT Green Line (Songshan–Xindian) to Taipei Arena Station (G17), right beside the arena. Nanjing Fuxing (Green and Brown lines) is a short walk away and is quieter after the show.
   - q: Where are tickets and show-day details published?
-    a: The promoter's official channels publish ticket links, seating maps and entry rules, and SM Entertainment's tour announcements list the Taipei stop. In Taiwan, tickets are often collected at convenience-store kiosks such as 7-Eleven's ibon machines. The official ticket page shows current prices.
+    a: The promoter's official channels publish ticket links, seating maps and entry rules, and SM Entertainment's tour announcements list the Taipei stop. Ticket Plus handles ticketing. Klook package buyers must collect physical tickets before the concert on January 2 at the location in their email. The arena ticket desk cannot issue them.
   - q: Where do fans usually stay for a Taipei Arena concert?
     a: Most stay near Nanjing Fuxing or Zhongshan on the Green Line, or around Taipei Main Station for the Airport MRT to Taoyuan.
   - q: What is there to do near Taipei Arena after the show?
@@ -41,14 +41,14 @@ heroImage:
     'y': 20
     top: 10
     bottom: 30
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## January 2, at Taipei Arena
 
 It's one night on Nanjing East Road. The Taipei date for NCT 127 is January 2, 2027, and the venue is Taipei Arena. It is a stop on the group's ongoing world tour, so it falls in the middle of a run of cities and doesn't stand alone as a one-off.
 
-Since the date is the second day of the year, a lot of fans travelling in fold it into a New Year trip. That timing affects everything from hotel demand to how crowded the MRT is. The rest of this guide covers the venue, the transport and how a Taipei concert night usually goes.
+Since the date is the second day of the year, a lot of fans travelling in fold it into a New Year trip. That timing affects everything from hotel demand to how crowded the MRT is. 
 
 ## Taipei Arena: the big white box
 
@@ -72,9 +72,9 @@ Once a show ends, Taipei Arena Station fills up all at once and staff usually me
 
 ## Where tickets and show-day details live
 
-There's one source of truth. The promoter's official channels publish ticket links, seating maps, entry rules and any show-day timings for NCT 127 Taipei. SM Entertainment's tour announcements for NCT 127 also list the Taipei stop alongside the rest of the tour.
+ The promoter's official channels publish ticket links, seating maps, entry rules and any show-day timings for NCT 127 Taipei. SM Entertainment's tour announcements for NCT 127 also list the Taipei stop alongside the rest of the tour.
 
-In Taiwan, concert tickets are often collected as printed tickets from convenience-store kiosks such as 7-Eleven's ibon machines. Many ticketing systems also use real-name registration. Overseas fans usually sort out collection in Taiwan before show day, because a passport name that doesn't match the booking causes trouble at the gate.
+Ticket Plus handles ticketing for this concert. If you booked a Klook package, collect your physical ticket before the concert on January 2 at the location in your email. The arena ticket desk cannot issue it. Show your live order details in the Klook app or website, as printouts and screenshots are refused. Staff may also ask for valid ID matching the booking.
 
 Current prices appear only on the official ticket page.
 

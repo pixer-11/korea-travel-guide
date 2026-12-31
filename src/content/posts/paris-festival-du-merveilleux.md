@@ -26,20 +26,21 @@ gallery: []
 tags:
   - paris
   - event
-quickAnswer: The Festival du Merveilleux dates in Paris are December 26, 2026 to January 3, 2027, and the venue is the Musée des Arts Forains at the Pavillons de Bercy in the 12th arrondissement. This edition marks the venue's 30th anniversary, with fairground rides, street performances and magic shows. The museum publishes tickets and the daily schedule on its official website. The nearest metro is Cour Saint-Émilion on Line 14.
+quickAnswer: The Festival du Merveilleux dates in Paris are December 26, 2026 to January 3, 2027, and the venue is the Musée des Arts Forains at the Pavillons de Bercy in the 12th arrondissement. This edition marks the venue's 30th anniversary, with fairground rides, street performances and magic shows. The museum publishes ticket links and the daily schedule on its official website. The nearest metro is Cour Saint-Émilion on Line 14.
 faq:
   - q: When is the Festival du Merveilleux 2026–2027?
-    a: The dates are December 26, 2026 to January 3, 2027, at the Musée des Arts Forains in the Pavillons de Bercy, Paris.
+    a: The dates are December 26, 2026 to January 3, 2027, at the Musée des Arts Forains in the Pavillons de Bercy, Paris. The festival opens daily from 10am to 6pm, with last admission at 5:30pm.
   - q: Where is the venue and how do I get there?
     a: The Pavillons de Bercy are at 53 avenue des Terroirs de France in the 12th arrondissement. Take Metro Line 14 to Cour Saint-Émilion, two stops from Gare de Lyon. The entrance is a short walk from the station.
   - q: Where are tickets and the schedule published?
-    a: The organiser, the Musée des Arts Forains, publishes ticket links, prices and the daily programme on its official website.
+    a: The Musée des Arts Forains publishes ticket links and the daily programme on its website. Book a timed entry slot in advance, as tickets at the door depend on available space.
   - q: How long do people usually spend at the festival?
     a: Most visitors spend two to three hours. That covers the rides, at least one magic show and the street performers between the halls.
   - q: What is nearby for food?
     a: Bercy Village, the car-free row of converted wine warehouses beside Cour Saint-Émilion station, has restaurants and cafés. Parc de Bercy is next door.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A museum you can ride
@@ -72,13 +73,14 @@ Bercy Village sits right beside the station, in a car-free row of converted wine
 
 ## How the festival days usually work
 
-The Musée des Arts Forains publishes the dates, daily schedule, ticket links and prices on its official website. The festival falls during the French school holidays, so families with children make up much of the crowd on weekdays as well as weekends. Most visitors spend two to three hours inside. That leaves time for rides, a magic show and the performers in the walkways.
+The festival opens daily from 10am to 6pm, with last admission at 5:30pm. Advance booking is recommended for timed entry, as admission at the door depends on available space. For groups of more than 15, advance booking is required and entry is before noon. Organised children's groups need one adult per three children, and groups of children under six are not admitted. The festival falls during the French school holidays, so families with children make up much of the crowd on weekdays as well as weekends. Most visitors spend two to three hours inside. That leaves time for rides, a magic show and the performers in the walkways.
 
 A few habits help:
 
 - Card payment is standard in Paris. Contactless works at most counters, including Bercy Village cafés.
 - Popular rides form short queues, and these move quickly. Families often do a lap of every hall first and then go back to their favourites.
 - The halls are old warehouses. Many visitors keep a light layer on rather than a heavy winter coat they have to carry.
+- Leave large bags and luggage behind, as they aren't allowed inside.
 - A "Bonjour" to staff and performers is expected and noticed.
 
 The magic shows have set start times, and regulars plan their route through the halls around them.

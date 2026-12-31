@@ -29,12 +29,12 @@ gallery: []
 tags:
   - kuala lumpur
   - event
-quickAnswer: New Year Festival 2027 (Semangat Malaysia) is Tourism Malaysia's free five-day festival at Merdeka Square (Dataran Merdeka), Kuala Lumpur, and the dates are December 30, 2026 to January 3, 2027. No tickets are needed. The headline nights are the New Year's Eve countdown with fireworks on December 31, a Fun Run on January 1 and a motorcycle parade and stunt show on January 2.
+quickAnswer: New Year Festival 2027 (Semangat Malaysia) is Tourism Malaysia's free five-day festival at Merdeka Square (Dataran Merdeka), Kuala Lumpur, and the dates are December 30, 2026 to January 3, 2027. No tickets are needed for the square, but the Fun Run requires separate registration. The highlights are the New Year's Eve countdown with fireworks on December 31, a Fun Run from 6am to 9:30am on January 1 and a motorcycle parade and stunt show on January 2.
 faq:
   - q: What are the dates of New Year Festival 2027 (Semangat Malaysia)?
     a: The dates are December 30, 2026 to January 3, 2027, at Merdeka Square (Dataran Merdeka) in Kuala Lumpur. The countdown and fireworks are on December 31, the Fun Run on January 1 and the motorcycle parade and stunt show on January 2.
   - q: Do I need tickets?
-    a: No. Admission to the festival at Merdeka Square is free. Tourism Malaysia publishes the schedule and Fun Run details on malaysia.travel.
+    a: No ticket is needed for the festival at Merdeka Square. The KL New Year Run requires separate registration through RaceXasia by December 13, 2026.
   - q: How do I get to Merdeka Square?
     a: Most visitors use Masjid Jamek LRT station, beside the mosque of the same name at the edge of the square. Roads nearby are usually congested or closed on big nights, so trains are the usual choice.
   - q: What is nearby to combine with the festival?
@@ -43,6 +43,7 @@ faq:
     a: Hot and humid, with days often above 30°C (86°F), warm nights and frequent heavy showers. Locals usually carry a small umbrella.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Five days on the old padang
@@ -58,11 +59,11 @@ Tourism Malaysia's theme for this edition is "Spirit of Malaysia" (Semangat Mala
 The festival's main fixed points:
 
 - **December 31:** New Year's Eve countdown and fireworks over the square
-- **January 1:** Fun Run
+- **January 1:** Fun Run from 6am to 9:30am
 - **January 2:** motorcycle parade and bike stunt show
 - **December 30 and January 3:** the opening and closing days of the five-day programme
 
-Tourism Malaysia publishes the full schedule, stage times and Fun Run details on malaysia.travel. Fun Run entry runs through the organiser too: there is no separate ticket for the square itself.
+Tourism Malaysia publishes the full schedule, stage times and Fun Run details on malaysia.travel. The KL New Year Run requires separate registration through RaceXasia by December 13, 2026. No ticket is needed for the square itself.
 
 Late-December Kuala Lumpur is hot and humid. Days are often above 30°C (86°F) and nights stay in the mid-20s°C (mid-70s°F), and heavy showers are common. Locals tend to carry a compact umbrella to an outdoor event like this one.
 
@@ -78,7 +79,7 @@ New Year's Eve at Dataran Merdeka draws a large crowd. People usually spread out
 
 How the city's regulars handle the night:
 
-- **Transit cards:** the trains take Touch 'n Go cards and contactless bank cards, so nobody queues for tokens on the way home.
+- **Transit cards.** Use a Touch 'n Go card or a token at the LRT gates. Don't rely on tapping a contactless bank card directly.
 - **Dress:** the crowd is mixed Malay, Chinese and Indian, and the mosque is next door. Covered shoulders and knee-length shorts or skirts are normal.
 - **Food:** Chinatown and the Masjid India area are the usual places to eat before or after. Their late-night mamak stalls serve roti canai and teh tarik.
 - **Leaving:** after the fireworks, people tend to wait 20–30 minutes for the station crowds to thin rather than join the first rush.

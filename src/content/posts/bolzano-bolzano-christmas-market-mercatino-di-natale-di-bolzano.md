@@ -47,14 +47,14 @@ eventOrganizer:
   name: Azienda di Soggiorno e Turismo di Bolzano (Verkehrsamt der Stadt Bozen) / Tourist Board Bolzano-Bozen
   url: https://www.bolzano-bozen.it
 eventVerifiedOn: '2026-12-24'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Wooden huts under a Gothic spire
 
 Piazza Walther is a wide, paved rectangle. For six weeks every winter it fills with rows of wooden huts. On the square's southwest corner stands Bolzano Cathedral, its spire rising over a steep roof of green, yellow and black glazed tiles. In the middle, a white marble statue of the medieval poet Walther von der Vogelweide looks out over the crowd.
 
-The market has run every year since 1991, and it is billed as the largest and oldest Christmas market in Italy. The 2026 edition opens on November 27 and stays until Epiphany, January 6, 2027. That means it carries on well past Christmas Day. Many visitors come in those quieter days between New Year and Epiphany.
+The market began in 1991, and it is billed as the largest and oldest Christmas market in Italy. The 2026 edition opens on November 27 and stays until Epiphany, January 6, 2027. That means it carries on well past Christmas Day. Many visitors come in those quieter days between New Year and Epiphany.
 
 ## What fills the stalls
 
@@ -66,7 +66,7 @@ What visitors usually go home with:
 - **Zelten**, a dense South Tyrolean Christmas bread packed with dried figs, nuts and candied fruit
 - **Speck**, the region's smoked cured ham, sold by the piece or in a bread roll
 - **Schüttelbrot**, a crisp, flat rye bread flavoured with caraway
-- **Apple strudel and Krapfen**, fried pastries usually filled with jam
+- **Apple strudel** and **Krapfen**, the latter fried pastries usually filled with jam
 - **Wood carvings** in the Val Gardena tradition, glass baubles, candles and felt goods
 
 Live music on the square adds to the mood, and the lights are at their best once it gets dark. In late November and December that happens by late afternoon.

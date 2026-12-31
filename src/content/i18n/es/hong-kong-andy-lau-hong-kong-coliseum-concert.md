@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-andy-lau-hong-kong-coliseum-concert
-srcHash: 'b2ad52be96ba'
+srcHash: 'a4c64cfa609b'
 title: 'Concierto de Andy Lau en el Hong Kong Coliseum: fechas, entradas y recinto (Hong Kong)'
 description: 'El concierto de Andy Lau en el Hong Kong Coliseum es la etapa hongkonesa de su gira «About Life»: 20 funciones en el Hong Kong Coliseum de Hung Hom entre el 18 de diciembre de 2026 y el 10 de enero de 2027.'
 quickAnswer: El concierto de Andy Lau en el Hong Kong Coliseum es la etapa hongkonesa de su gira «About Life», con 20 funciones en el Hong Kong Coliseum de Hung Hom entre el 18 de diciembre de 2026 y el 10 de enero de 2027. Por lo general, las funciones empiezan a las 8:15 PM, salvo la de Nochevieja, el 31 de diciembre, que comienza a las 9:30 PM. El recinto está pegado a la estación de Hung Hom del MTR, por lo que la mayoría del público va y vuelve en tren.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al Hong Kong Coliseum?
     a: En el MTR, hasta la estación de Hung Hom, que da servicio a las líneas East Rail y Tuen Ma. Desde la estación, unas pasarelas cubiertas llevan directamente al recinto, y en el interior hay carteles que indican el camino.
   - q: ¿Hay asientos con mala visibilidad en el Coliseum?
-    a: Pocos. En los conciertos de pop cantonés suele montarse un escenario central rodeado por gradas de fuerte pendiente en sus cuatro lados. Gracias a ello, incluso las filas superiores quedan bastante cerca del escenario y gozan de una vista completa de la iluminación.
+    a: Pocos. En los conciertos de pop cantonés suele montarse un escenario central rodeado por gradas de fuerte pendiente en sus cuatro lados. Gracias a ello, incluso las filas superiores quedan bastante cerca del escenario, aunque algunos asientos tienen visibilidad reducida.
   - q: ¿Cómo vuelve la gente a casa después del concierto?
     a: El grueso del público se dirige directamente a la estación de Hung Hom, y durante los primeros 20 minutos, más o menos, se avanza despacio por las pasarelas. Muchos seguidores prefieren ir a pie hasta Tsim Sha Tsui East o Whampoa, o bien tomar un taxi en la parada de la estación de Hung Hom.
 ---
@@ -39,9 +39,9 @@ La excepción es el **31 de diciembre**, cuya función empieza a las **9:30 PM**
 
 Visto desde fuera, el Hong Kong Coliseum es una pirámide de hormigón que se sostiene sobre su vértice, como si alguien lo hubiera construido al revés. Se inauguró en 1983 y tiene capacidad para unas 12.500 personas. Para ser un pabellón, es pequeño, y precisamente por eso lo aprecian tanto los cantantes de Hong Kong.
 
-En la mayoría de los conciertos de pop cantonés se instala un escenario central, rodeado en sus cuatro lados por gradas muy empinadas. Al no haber pared de fondo, apenas existen localidades realmente malas. Desde las filas altas se abarcan el escenario entero y toda la estructura de luces. En la pista y en los sectores bajos, en cambio, el artista queda a pocas filas cuando el escenario gira o cuando él recorre sus bordes.
+En la mayoría de los conciertos de pop cantonés se instala un escenario central, rodeado en sus cuatro lados por gradas muy empinadas. Al no haber pared de fondo, apenas existen localidades realmente malas. Desde las filas altas se puede llegar a ver el escenario entero y toda la estructura de luces, aunque algunos asientos tienen visibilidad reducida. En la pista y en los sectores bajos, en cambio, el artista queda a pocas filas cuando el escenario gira o cuando él recorre sus bordes.
 
-El recinto lo gestiona el Departamento de Servicios Culturales y de Ocio de Hong Kong (Leisure and Cultural Services Department). Los precios, el plano de asientos y las normas de reventa figuran en la plataforma de venta de entradas que utiliza el promotor para esta gira.
+El recinto lo gestiona el Departamento de Servicios Culturales y de Ocio de Hong Kong (Leisure and Cultural Services Department). Las entradas adicionales con visibilidad reducida solo se pueden reservar a través de la web, la aplicación móvil o el servicio telefónico de URBTIX. Para recogerlas hay que llevar la tarjeta utilizada en la compra.
 
 ## Cómo llegar a Hung Hom
 

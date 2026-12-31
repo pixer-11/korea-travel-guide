@@ -1,6 +1,6 @@
 ---
 title: 'Planten un Blomen: Hamburg Travel Guide (4.8★)'
-description: Planten un Blomen is a free public park in central Hamburg, stretching from Dammtor station to the Messe exhibition halls, open daily from 7am to 11pm. 4.8★ (26,977 reviews). What visitors say, hours, and tips.
+description: Planten un Blomen is a free public park in central Hamburg, stretching from Dammtor station to the Messe exhibition halls, open daily from 7am. 4.8★ (26,977 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Hamburg
 category: attraction
@@ -29,35 +29,28 @@ place:
   lat: 53.5620171
   lng: 9.9820652
   phone: +49 40 428544723
-  openingHours:
-    - 'Monday: 7:00 AM – 11:00 PM'
-    - 'Tuesday: 7:00 AM – 11:00 PM'
-    - 'Wednesday: 7:00 AM – 11:00 PM'
-    - 'Thursday: 7:00 AM – 11:00 PM'
-    - 'Friday: 7:00 AM – 11:00 PM'
-    - 'Saturday: 7:00 AM – 11:00 PM'
-    - 'Sunday: 7:00 AM – 11:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - hamburg
   - park
-quickAnswer: Planten un Blomen is a free public park in central Hamburg, stretching from Dammtor station to the Messe exhibition halls, open daily from 7am to 11pm. Come for the Japanese Garden and tea house, the rose garden and the tropical greenhouses by day, then stay after dark in summer for the water-light concerts on the Parksee.
+quickAnswer: Planten un Blomen is a free public park in central Hamburg, stretching from Dammtor station to the Messe exhibition halls. It opens daily at 7am and closes at 8pm from October to March, 10pm in April and 11pm from May to September. Come for the Japanese Garden and tea house and the rose garden by day, then stay after dark in summer for the water-light concerts on the Parksee.
 faq:
   - q: What are the opening hours of Planten un Blomen?
-    a: The park is open every day from 7am to 11pm, with the same hours seven days a week. Individual attractions inside, such as the greenhouses and the tea house, keep their own schedules, so check those separately.
+    a: The park opens every day at 7am. It closes at 8pm from October to March, at 10pm in April and at 11pm from May to September. The Große Wallanlagen section closes at 10pm from October to April. The tea house keeps its own schedule. The Dammtor greenhouses are closed for extensive renovations, and no reopening date has been announced.
   - q: What is the nearest station to Planten un Blomen?
     a: Dammtor station (S-Bahn and regional trains) is closest to the eastern entrance and the greenhouses. Stephansplatz (U1) is nearby too. For the Japanese Garden and the Parksee, Messehallen (U2) on the western side is the most convenient.
   - q: When can I see the water-light concerts?
     a: They run nightly on the Parksee from late spring to early autumn and begin after dark, so the start time shifts across the season. The current schedule is on the park's official website. Arrive early to get a seat on the terraces.
   - q: How long should I spend at Planten un Blomen?
-    a: Give it about two hours for the greenhouses, the Japanese Garden and the lake. Allow a half day or a whole evening if you add a summer concert, a tea ceremony or the fountain show.
+    a: Give it about two hours for the rose garden, the Japanese Garden and the lake. Allow a half day or a whole evening if you add a summer concert, a tea ceremony or the fountain show.
   - q: What is near Planten un Blomen?
     a: The Heinrich-Hertz-Turm and the Messe halls border the western side. From the Dammtor end you can walk to the Alster lakes and Hamburg's Rathaus.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2026-12-31'
 ---
 
-Planten un Blomen is Low German for "plants and flowers". It's a fair description of a park that takes up a long strip of Hamburg's old city ramparts. Lawns run between flower beds, ponds and greenhouses, and the Heinrich-Hertz-Turm, the city's TV tower, rises above the western edge. It's one of the most-reviewed green spaces in Germany, and on a warm afternoon it shows.
+Planten un Blomen is Low German for "plants and flowers". It's a fair description of a park that takes up a long strip of Hamburg's old city ramparts. Lawns run between flower beds, ponds and greenhouses, and the Heinrich-Hertz-Turm, the city's TV tower, rises above the western edge. On a warm afternoon, the park fills with visitors.
 
 ## A park built on the old walls
 
@@ -70,7 +63,7 @@ From Dammtor in the east, the paths lead you past the glasshouses of the Old Bot
 Choose two or three areas instead of trying to tick off everything. These are the highlights:
 
 - **Japanese Garden:** stone lanterns, raked gravel, a stream and a wooden tea house. Tea ceremonies are held here in the warmer months, and the dates are posted on the park's official site.
-- **Tropical greenhouses:** near the Dammtor end, filled with palms, cacti and subtropical plants. Handy on a grey Hamburg day.
+- **Tropical greenhouses:** the glasshouses near Dammtor are closed for extensive renovations, and no reopening date has been announced.
 - **Rose garden:** formal beds of many varieties, at their best from late spring into summer.
 - **Parksee:** the central lake with stepped seating along its edge, where the evening fountain shows take place.
 - **Music pavilion:** free open-air concerts across the summer season.
@@ -80,9 +73,9 @@ Choose two or three areas instead of trying to tick off everything. These are th
 
 Summer evenings are the park's best-known draw. Between late spring and early autumn, the fountains in the Parksee rise and fall to recorded music while coloured lights play on the water. These water-light concerts start once it's dark, so the start time moves earlier as the season goes on. Check the current schedule before you plan your evening.
 
-The terraced seating around the lake fills well before the show begins. Bring a jacket, because Hamburg evenings turn cool even in July. The park stays open until 11pm every day, which leaves time to walk out slowly afterwards.
+The terraced seating around the lake fills well before the show begins. Bring a jacket, because Hamburg evenings turn cool even in July. From May to September the park stays open until 11pm, which leaves time to walk out slowly afterwards.
 
-In winter the mood changes. An outdoor ice rink usually runs on the Wallanlagen side, and the greenhouses become the warmest place in the park.
+In winter the mood changes. An outdoor ice rink usually runs on the Wallanlagen side.
 
 ## Getting in from three sides
 
@@ -109,4 +102,4 @@ A little German helps. "Wasserlichtkonzert" is the word to search for when you l
 
 ## How long to give it
 
-A loop of the greenhouses, the Japanese Garden and the Parksee takes about two hours at a relaxed pace. Add a concert, a tea ceremony or an evening fountain show and it becomes a half day or a full evening. May to September is when the beds are fullest and the events calendar is busiest. The greenhouses make an off-season visit worthwhile too.
+A loop of the rose garden, the Japanese Garden and the Parksee takes about two hours at a relaxed pace. Add a concert, a tea ceremony or an evening fountain show and it becomes a half day or a full evening. May to September is when the beds are fullest and the events calendar is busiest. In winter, look for the outdoor ice rink on the Wallanlagen side.

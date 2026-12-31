@@ -43,7 +43,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 Southport's waterfront is a long lawn beside a calm tidal lagoon. Ferries and jet skis cross the Broadwater, and the towers of Surfers Paradise stand a few kilometres to the south. For one weekend each July, that lawn becomes the start and finish of the ASICS Gold Coast Marathon. Getting a place starts with a free ballot months earlier.
@@ -81,7 +81,7 @@ July is winter in south-east Queensland. Mornings are cool and dry and days are 
 
 ## A whole weekend of distances
 
-The marathon is the headline race, but it is one event among several. The weekend usually includes a half marathon, a 10km, a short fun-run distance and junior dashes for children. The shorter races traditionally go on the Saturday and the half and full marathons on the Sunday.
+The marathon is the headline race, but it is one event among several. The weekend usually includes a half marathon, a 10km, a short fun-run distance and junior dashes for children. The half marathon is on Saturday, July 3, 2027 and the full marathon is on Sunday, July 4, 2027.
 
 The exact distances, start times and age rules for 2027 are on goldcoastmarathon.com.au. Families often split the weekend so that the children run on one day and a parent races on the other.
 
@@ -120,7 +120,7 @@ The marathon is a big draw, so beachfront accommodation along the course fills q
 
 The Broadwater is a good place to recover. The Spit is across the Broadwater from the venue, reached via Seaworld Drive from Main Beach. Tedder Avenue in Main Beach has cafés for a long brunch after the race.
 
-Further down the course you'll find other places to recover:
+Further down the coast you'll find other places to recover:
 
 - **Surfers Paradise beach and its foreshore** suit a slow walk to loosen tired legs.
 - **Burleigh Heads National Park** has a headland walking track, and the point break below is popular with surfers.

@@ -52,43 +52,21 @@ place:
 tags:
   - strasbourg
   - hidden gem
-quickAnswer: >-
-  Strasbourg's cathedral is a working parish church with a rose window, an
-  astronomical clock, and a 142-metre spire that dominated Europe's skylines for
-  centuries, and it's free to walk in. Visit right at the 8:30am opening on a
-  weekday for a nearly empty nave, since the square fills with tour groups from
-  noon to 5pm on weekends. Set aside 45 minutes to an hour for the interior,
-  more if you climb the platform or catch the clock's noon show.
+quickAnswer: Strasbourg's cathedral is a working parish church with a rose window, an astronomical clock, and a 142-metre spire that dominated Europe's skylines for centuries, and it's free to walk in. Visit right at the 8:30am opening on a weekday other than a feast day for a nearly empty nave, since the square fills with tour groups from noon to 5pm on weekends. Set aside 45 minutes to an hour for the interior, more if you climb the platform or catch the clock's 12:30pm animation.
 faq:
   - q: Is it free to visit Strasbourg Cathedral?
-    a: >-
-      Yes, entry to the main nave is free. Only the astronomical clock viewing
-      and the climb to the tower platform require separate paid tickets, bought
-      at the south portal counter.
+    a: Yes, entry to the main nave is free. Only the astronomical clock viewing and the climb to the tower platform require separate paid tickets, bought at the south portal counter.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 8:30am and 10am, on weekdays and Saturdays, according to typical
-      foot-traffic. Right after the doors open at 8:30am. Sundays open later, at
-      2pm, so the quiet window there starts right at 2 instead. Avoid weekend
-      afternoons, when it's busiest.
+    a: Between 8:30am and 10am on weekdays and Saturdays, except on feast days. Aim for the 8:30am opening. On Sundays and feast days, the quiet window starts when the doors open at 2pm. Avoid Saturday afternoons if you can. On Sundays, aim for the 2pm opening.
   - q: How do I get to the cathedral from the train station?
-    a: >-
-      It's about a 20-minute walk, or take the tram to Langstross Grand'Rue
-      (Lines A and D) or Broglie (Line C) and walk the remaining five minutes
-      through the pedestrian old town.
+    a: It's about a 20-minute walk, or take the tram to Langstross Grand'Rue (Lines A and D) or Broglie (Line C) and walk the remaining five minutes through the pedestrian old town.
   - q: How long should I spend there?
-    a: >-
-      Plan 45 minutes to an hour for the nave, stained glass, and clock area.
-      Add 30-45 minutes if you climb the tower platform or wait for the clock's
-      noon animation.
+    a: Plan 45 minutes to an hour for the nave, stained glass, and clock area. Add 30-45 minutes if you climb the tower platform or wait for the clock's 12:30pm animation. The introductory film starts at noon except on Sundays.
   - q: What are the opening hours?
-    a: >-
-      Monday to Saturday it's open 8:30–11:15am and 12:45–5:45pm; Sunday hours
-      are shorter, 2pm–5:15pm. Services can affect access, so plan around the
-      midday closure.
+    a: Monday to Saturday it's open from 8:30am to 11:15am and from 12:45pm to 5:45pm, with visits from 2pm to 5:15pm on Sundays and feast days. During the Christmas market, Monday to Saturday access is continuous from 8:30am to 5:45pm via Place du Château. Services can affect access.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -96,19 +74,19 @@ You see the spire before you see the city. From the train, from the Vosges footh
 
 ## Getting there
 
-The cathedral sits at Place de la Cathédrale in the historic Grande Île, Strasbourg's UNESCO-listed old town, a car-free tangle of lanes lined with wine bars and pretzel stands. From Strasbourg's main train station, it's a 20-minute walk or a short tram ride to Langstross Grand'Rue (Lines A and D) or Broglie (Line C), followed by a five-minute walk through the pedestrian streets. If you're coming from Kléber square, just follow the crowds and the spire, you genuinely cannot get lost here.
+The cathedral sits at Place de la Cathédrale in the historic Grande Île, Strasbourg's UNESCO-listed old town, a car-free tangle of lanes lined with wine bars and pretzel stands. From Strasbourg's main train station, it's a 20-minute walk or a short tram ride to Langstross Grand'Rue (Lines A and D) or Broglie (Line C), followed by a five-minute walk through the pedestrian streets. If you're coming from Kléber square, just follow the crowds and the spire. You genuinely cannot get lost here.
 
 ## What to see inside
 
-Push through the west portal and the light changes instantly, filtered blue and red through some of the oldest stained glass still in its original tracery in Europe, including the 12th-century windows in the south aisle. Walk toward the transept for the real draw: the 16th-century astronomical clock, a wood-and-brass contraption of automatons, zodiac dials, and a mechanical rooster that still crows and flaps at solar noon, drawing a small crowd who queue for the separate ticketed viewing (astronomy show tickets are sold at the south portal, and yes, you'll want to book that slot in advance in high season).
+Push through the west portal and the light changes instantly, filtered blue and red through some of the oldest stained glass still in its original tracery in Europe, including the Romanesque windows in the transepts and north aisle. Walk towards the transept for the astronomical clock, a wood-and-brass contraption of automata, zodiac dials and a mechanical rooster. Its 16th-century case houses a mechanism built by Jean-Baptiste Schwilgué between 1838 and 1842. The introductory film starts at noon except on Sundays, and the automata perform at 12:30pm. Tickets for the separate viewing are sold at the south portal, and you'll want to book in advance in high season.
 
-Nearby, the Angels' Pillar carved around 1230 shows the Last Judgment in tiers of trumpeting figures. If you're up for 332 spiral steps, the platform below the spire opens seasonally and gives you a rooftop-level view over the Petite France quarter and the Rhine plain toward the Black Forest. This is a separate paid climb, not part of the free nave visit.
+Nearby, the Angels' Pillar carved around 1230 shows the Last Judgment in tiers of trumpeting figures. If you're up for 330 spiral steps, the platform below the spire gives you a rooftop-level view over the Petite France quarter and the Rhine plain toward the Black Forest. It's open all year except 1 January, 1 May and 25 December: from 10am to 1pm and 1:30pm to 6pm between October and March, and from 9:30am to 1pm and 1:30pm to 8pm between April and September. The last climb is 45 minutes before the evening closing time. Anyone under 18 must be accompanied by a responsible adult on the climb. This is a separate paid climb, not part of the free nave visit.
 
 ## When to go
 
-The cathedral keeps a split schedule every day, closing over the middle of the day and opening later on Sundays, useful to know since Mass and services can restrict access at other times. Typical foot-traffic shows the calmest window is 8:30am to 10am on weekdays and Saturdays, right as the doors open, while Sunday's later 2pm start means the same quiet-window trick simply moves to arriving right at 2; crowds otherwise build steadily through the day and peak in the afternoon.
+The cathedral usually closes to visitors over midday from Monday to Saturday, with afternoon visits only on Sundays and feast days. During the Christmas market, it opens continuously from 8:30am to 5:45pm Monday to Saturday via Place du Château. Mass and services can restrict access at other times. The calmest window is 8:30am to 10am on weekdays and Saturdays, except on feast days. On Sundays and feast days, arrive right at the 2pm opening. Crowds otherwise build steadily through the day and peak in the afternoon.
 
-Given how well-visited this place is year-round, that early slot isn't a nice-to-have, it's the difference between having the nave largely to yourself and shuffling shoulder-to-shoulder with tour groups under the rose window.
+Given how busy the cathedral is year-round, arriving early can make the difference between having the nave largely to yourself and shuffling shoulder-to-shoulder with tour groups under the rose window.
 
 ## How to visit like a local
 
@@ -116,7 +94,7 @@ Come at opening, not at lunch. Strasbourgeois who pop in on their way to work or
 
 If you want the astronomical clock show or the tower climb, buy those tickets separately at the counter near the south portal rather than assuming your church visit covers them. The single biggest mistake visitors make is treating the square outside as the whole experience and never going in. The exterior carvings are spectacular, but the stained glass and the clock are worth the extra twenty minutes.
 
-During Strasbourg's Christmas market season (late November through December), the square and approach streets get dramatically busier, so the 8:30–10am window matters even more.
+During Strasbourg's Christmas market season, the square and approach streets get dramatically busier, so the 8:30am to 10am window matters even more on days with morning access.
 
 ## Nearby
 

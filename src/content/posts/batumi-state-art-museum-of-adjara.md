@@ -41,7 +41,7 @@ faq:
   - q: Where is the State Art Museum of Adjara?
     a: At 8 Zurab Gorgiladze Street in central Batumi. It is walkable from the Old Town around Europe Square and the Piazza, or a short Bolt or taxi ride from elsewhere in the city.
   - q: What are the opening hours?
-    a: 'It opens 10am–6pm. Sources disagree about Mondays: some say it opens every day, others that it''s closed that day. Go between Tuesday and Sunday, or call the museum first.'
+    a: It opens 10am–6pm. It may be closed on Mondays, so go between Tuesday and Sunday, or call the museum first.
   - q: How long should I spend there?
     a: About an hour for the permanent collection, up to 90 minutes if there is a temporary exhibition you want to see properly.
   - q: Is it a good rainy-day option in Batumi?
@@ -50,7 +50,7 @@ faq:
     a: Walk to Europe Square and the Piazza for coffee, then continue to Batumi Boulevard, the Alphabetic Tower and the Ali and Nino statue on the seafront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## A quieter room behind the seafront
@@ -67,7 +67,7 @@ The museum splits into two parts. The permanent collection covers art from diffe
 - **Rotating exhibitions:** the reason to come back, and worth checking before you go.
 - **Scale:** modest by design. Expect a manageable set of rooms you can see properly, not an endless wing-after-wing marathon.
 
-Don't expect a blockbuster. Reviewers consistently rate it well, and they tend to praise it as a focused, well-kept stop rather than a grand national gallery.
+Don't expect a blockbuster. It's a small, well-kept museum with a focused collection.
 
 ## Finding Gorgiladze Street
 
@@ -91,7 +91,7 @@ Gallery attendants in Georgian museums often sit in each room. Keep your voice d
 
 ## When to go and how long to stay
 
-The museum opens 10am–6pm. Don't rely on a Monday visit, because some sources give Monday as its closing day. Public holidays can change the hours too.
+The museum opens 10am–6pm. The museum may be closed on Mondays, so call ahead if that's the only day you can visit. Public holidays can change the hours too.
 
 An hour covers most visitors; allow up to 90 minutes if a temporary exhibition catches you. Arriving at least an hour before closing means you won't be hurried through the last rooms.
 

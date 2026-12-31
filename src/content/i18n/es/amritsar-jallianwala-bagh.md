@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: amritsar-jallianwala-bagh
-srcHash: '25e506169c25'
+srcHash: '004a7daa4755'
 title: 'Jallianwala Bagh: guía de viaje de Amritsar (4.6★)'
 description: A dos minutos a pie del Templo Dorado, en la ciudad vieja de Amritsar, el Jallianwala Bagh es un jardín conmemorativo amurallado que recuerda la masacre de 1919. 4.6★ (105,677 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En la ciudad vieja de Amritsar, a dos minutos a pie del Templo Dorado, se encuentra el Jallianwala Bagh, un jardín conmemorativo amurallado levantado en el lugar de la masacre de 1919. Abre todos los días de 7:00 a 18:00, la entrada es gratuita y la visita lleva entre 45 y 60 minutos. Desde media mañana y durante toda la tarde se llena de gente, así que conviene ir un día laborable entre las 9:00 y las 11:00.
+quickAnswer: En la ciudad vieja de Amritsar, a dos minutos a pie del Templo Dorado, se encuentra el Jallianwala Bagh, un jardín conmemorativo amurallado levantado en el lugar de la masacre de 1919. Abre todos los días de 6:30 a 19:30 y la visita lleva entre 45 y 60 minutos. Desde media mañana y durante toda la tarde se llena de gente, así que conviene ir un día laborable entre las 9:00 y las 11:00.
 faq:
   - q: ¿Hay que pagar entrada para visitar el Jallianwala Bagh?
     a: No. La entrada al jardín conmemorativo es gratuita para todos los visitantes.
   - q: ¿Cuánto tiempo debo dedicarle?
-    a: Calcule entre 45 minutos y una hora para ver sin prisas el pozo, el muro con los impactos de bala, la llama eterna y la galería del museo.
+    a: Calcule entre 45 minutos y una hora para ver sin prisas el pozo, el muro con los impactos de bala, la llama eterna y las galerías del museo.
   - q: ¿Cuándo hay menos gente?
     a: Los días laborables entre las 9:00 y las 11:00 son los más tranquilos. Los fines de semana son los de mayor afluencia, así que procure evitarlos.
   - q: ¿A qué distancia está del Templo Dorado?
     a: A unos 2 o 3 minutos a pie, junto a Golden Temple Road, en la ciudad vieja. La mayoría de los visitantes ve ambos lugares en la misma salida.
   - q: ¿Cuál es el horario de apertura?
-    a: El Jallianwala Bagh abre todos los días de 7:00 a 18:00 y no cierra ningún día de la semana.
+    a: El Jallianwala Bagh abre todos los días de 6:30 a 19:30 y no cierra ningún día de la semana. El museo abre de 10:00 a 17:00.
 ---
 
 Se accede por un estrecho pasaje de ladrillo, el mismo por el que pasaron miles de personas en 1919, y el bullicio del bazar se apaga casi de inmediato a sus espaldas. Ese corredor es justamente lo esencial: sigue siendo tan angosto que apenas caben unas pocas personas una al lado de otra, y basta con detenerse en él para comprender que este lugar no se parece en nada a un parque urbano corriente.
 
-Al otro lado se abre un jardín verde y silencioso, cercado por los muros de ladrillo originales de la ciudad vieja. En ellos todavía se distinguen los impactos de bala, protegidos por una valla y señalizados. En el recinto hay también un pozo donde muchos se arrojaron para huir de los disparos y murieron ahogados. Nada de esto se ha adornado ni dramatizado. Todo se conserva con sencillez y habla por sí mismo.
+Al otro lado se abre un jardín verde y silencioso, cercado por los muros de ladrillo originales de la ciudad vieja. En ellos todavía se distinguen los impactos de bala, protegidos por una valla y señalizados. En el recinto hay también un pozo donde muchos se arrojaron para huir de los disparos y murieron ahogados. Las cuatro galerías del museo del recinto conmemorativo cuentan lo sucedido mediante proyecciones de vídeo adaptadas a las superficies, escenas en 3D e instalaciones escultóricas.
 
 ## Por qué es importante
 
@@ -38,13 +38,13 @@ Reserve entre 45 minutos y una hora para recorrer todo el recinto con calma.
 - El muro con los impactos de bala, protegido por un cristal y señalizado
 - El Pozo de los Mártires
 - La llama eterna y el monumento central
-- Una galería o museo con fotografías y documentos sobre los hechos
+- Cuatro galerías del museo con fotografías, documentación y exposiciones multimedia
 
 La entrada al jardín es gratuita. Se trata de un monumento público bien cuidado y no de una atracción comercial, así que no encontrará taquillas ni tiendas de recuerdos que le metan prisa.
 
 ## Cuándo ir
 
-El jardín abre todos los días de 7:00 a 18:00. La mayor afluencia se concentra entre las 11:00 y las 17:00, sobre todo los fines de semana. Si quiere tener espacio para leer las placas con tranquilidad y quedarse un rato en silencio, vaya una mañana entre semana: de 9:00 a 11:00 es, sin excepción, la franja más tranquila. A última hora de la tarde la luz que se filtra entre los árboles también merece la pena, aunque la compartirá con mucha más gente.
+El jardín abre todos los días de 6:30 a 19:30. El museo abre de 10:00 a 17:00, así que, si quiere recorrer el jardín y las galerías en una hora, llegue a las 10:00. La mayor afluencia se concentra entre las 11:00 y las 17:00, sobre todo los fines de semana. Si quiere tener espacio para leer las placas con tranquilidad y quedarse un rato en silencio, vaya una mañana entre semana: de 9:00 a 11:00 es, sin excepción, la franja más tranquila. A última hora de la tarde la luz que se filtra entre los árboles también merece la pena, aunque la compartirá con mucha más gente.
 
 Combine la visita con la del Templo Dorado, justo antes o justo después. Muchos recorren ambos lugares en un mismo paseo por la ciudad vieja, y el contraste entre ellos es parte de lo que hace inolvidable la caminata.
 
@@ -54,9 +54,9 @@ Es uno de los lugares conmemorativos más visitados de la India, así que aquí 
 
 - Hable en voz baja: aunque se permite hacer fotos, esto es un monumento conmemorativo y no un decorado para fotografías
 - Los fines de semana hay más gente, así que evítelos si puede.
-- Lleve un calzado cómodo para caminar, porque en algunos tramos los senderos son de ladrillo irregular y grava
-- Como la entrada es gratuita, no necesita efectivo para el billete; aun así, lleve algunas rupias, porque los pequeños donativos o las compras en la tienda del museo a veces solo admiten tarjeta
-- No se limite al pozo y a la llama y lea los paneles informativos: la sección del museo aporta un contexto que la mayoría de los visitantes pasa por alto
+- Lleve calzado cómodo para caminar, ya que en algunos tramos los senderos de ladrillo y grava son irregulares.
+- La entrada es gratuita, pero lleve una tarjeta por si se la exigen para hacer un donativo o comprar algo en la tienda del museo.
+- Además de ver el pozo y la llama, dedique tiempo a leer los paneles informativos. El museo aporta un contexto que la mayoría de los visitantes pasa por alto.
 - El mayor error de los turistas es tomarlo como una parada de cinco minutos entre foto y foto del Templo Dorado. Vaya despacio: el lugar merece una hora completa, no un paso fugaz.
 
 Si quiere una visión histórica más completa del papel de Amritsar en la India del siglo XX, antes o después de ver el Templo Dorado, complemente la visita con el cercano Museo de la Partición (Partition Museum), situado en el Town Hall, a diez minutos a pie.

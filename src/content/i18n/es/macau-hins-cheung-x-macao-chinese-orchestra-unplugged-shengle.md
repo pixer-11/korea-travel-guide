@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: macau-hins-cheung-x-macao-chinese-orchestra-unplugged-shengle
-srcHash: 'edf6083fd858'
+srcHash: '4216521998b3'
 title: 'Hins Cheung x Macao Chinese Orchestra - Unplugged Shengle: fechas, entradas y recinto (Macao)'
 description: Del 24 de diciembre de 2026 al 10 de enero de 2027, Hins Cheung x Macao Chinese Orchestra - Unplugged Shengle ocupa The Londoner Arena, en The Londoner Macao, sobre el Cotai Strip de Macao. Las entradas se venden en cotaiticketing.com.
 quickAnswer: Las fechas de Hins Cheung x Macao Chinese Orchestra - Unplugged Shengle van del 24 de diciembre de 2026 al 10 de enero de 2027, en The Londoner Arena, dentro de The Londoner Macao, en el Cotai Strip de Macao. Las entradas se venden en cotaiticketing.com. Durante varias noches repartidas entre Navidad y Año Nuevo, el cantante de Cantopop actúa acompañado de una orquesta china al completo. The Londoner Macao publica el calendario en londonermacao.com.
 faq:
   - q: ¿Cuándo es Hins Cheung x Macao Chinese Orchestra - Unplugged Shengle?
-    a: Los conciertos abarcan del 24 de diciembre de 2026 al 10 de enero de 2027. En londonermacao.com, The Londoner Macao detalla cada una de las fechas.
+    a: Las fechas de los diez conciertos son del 24 al 27 y el 31 de diciembre de 2026, y del 1 al 3 y del 9 al 10 de enero de 2027. La hora de inicio es a las 21:30 en Nochebuena y Nochevieja y a las 20:00 los demás días.
   - q: ¿Dónde está el recinto?
     a: Los conciertos son en The Londoner Arena, dentro de The Londoner Macao, en el Cotai Strip. Unos pasillos cubiertos lo comunican con The Venetian Macao y The Parisian Macao.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas están a la venta en cotaiticketing.com y en las taquillas de Cotai Ticketing de los complejos Sands. En la web de venta figuran los precios de cada zona del aforo.
+    a: Las entradas se venden exclusivamente a través de Cotai Ticketing, por internet o por teléfono. Las taquillas de los complejos Sands se encargan de la entrega de las entradas.
   - q: ¿Cómo se llega desde Hong Kong?
     a: La mayoría del público viaja en los ferris de TurboJET o Cotai Water Jet, o bien en autocar por el puente Hong Kong-Zhuhai-Macao. Desde las terminales marítimas o desde el paso fronterizo, los autobuses gratuitos de Sands llevan a los complejos de Cotai.
   - q: ¿Es un concierto de pop convencional?
@@ -24,7 +24,7 @@ En esta serie de conciertos, Hins Cheung deja a un lado su banda habitual. Para 
 
 Cheung se dio a conocer con baladas como "櫻花樹下" y "斷點", y pocas voces se prestan tanto a los arreglos acústicos como la suya, educada y de amplio registro. La orquesta, fundada en 1987, es la formación tradicional que respalda el Gobierno de Macao y está acostumbrada a colaborar con artistas de pop, además de abordar el repertorio clásico.
 
-Las fechas de esta edición van del 24 de diciembre de 2026 al 10 de enero de 2027, de modo que abarcan Nochebuena, Nochevieja y los primeros días de enero. El organizador no da a conocer el repertorio, aunque cabe esperar canciones en cantonés.
+Las fechas de los diez conciertos son del 24 al 27 y el 31 de diciembre de 2026, y del 1 al 3 y del 9 al 10 de enero de 2027. La hora de inicio es a las 20:00, salvo en Nochebuena y Nochevieja, cuando es a las 21:30. El organizador no da a conocer el repertorio, aunque cabe esperar canciones en cantonés.
 
 ## The Londoner Arena, en Cotai
 
@@ -45,7 +45,7 @@ Estas fechas festivas coinciden con las semanas de mayor ocupación hotelera de 
 
 ## Entradas y costumbres en la noche del concierto
 
-Las entradas se venden en cotaiticketing.com, la plataforma que gestiona Sands para sus recintos de Cotai, y también en las taquillas de Cotai Ticketing situadas en los complejos de Sands. En londonermacao.com, The Londoner Macao recoge todas las fechas. Los precios por zona del aforo figuran en la página de venta y no en esta guía.
+Las entradas se venden exclusivamente en cotaiticketing.com o por teléfono a través de Cotai Ticketing. Las taquillas de Cotai Ticketing situadas en los complejos de Sands se encargan de la entrega de las entradas. Los menores de tres años solo pueden acceder sin entrada si están bajo la supervisión de un adulto en todo momento y no ocupan un asiento propio. En londonermacao.com, The Londoner Macao recoge todas las fechas. Consulte la página de venta para conocer las zonas del aforo y los detalles de las entradas.
 
 La noche del concierto, lo habitual entre el público es:
 

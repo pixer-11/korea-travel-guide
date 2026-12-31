@@ -83,7 +83,7 @@ faq:
     a: It opens at 7am every day and stays open into the evening. The temple, where you buy the ticket, closes at 9pm and lets its last visitors in at 8pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Sobek's Own Collection
@@ -101,7 +101,7 @@ It's a compact display, and that's the point. You walk out understanding why the
 
 ## Finding It at the Temple
 
-The museum is part of the Kom Ombo temple site, at the address listed as Nagoa Ash Shatb, Draw, Aswan Governorate. The building stands at the edge of the temple grounds, so most visitors walk straight over after the sanctuaries.
+The museum is part of the Kom Ombo temple site, at Nagoa Ash Shatb, Draw, Aswan Governorate. The building stands at the edge of the temple grounds, so most visitors walk straight over after the sanctuaries.
 
 Most people come one of three ways:
 

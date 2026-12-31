@@ -98,12 +98,12 @@ faq:
       sheds. The site was once part of the Old Melbourne Cemetery.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-29'
+updatedDate: '2026-12-31'
 ---
 
 Melbourne's first settlers are buried under the market. Part of the Old Melbourne Cemetery lies beneath the car park and sheds, and many graves were never moved. Above them, since 1878, the city has been buying its cabbages, lamb shoulders and cheap souvenirs.
 
-Queen Victoria Market covers two city blocks between Queen, Victoria, Elizabeth and Peel Streets. It is one of the most-reviewed sights in Australia, and it gets crowded. You'll enjoy it more if you plan around that.
+Queen Victoria Market covers two city blocks between Franklin, Victoria, Elizabeth and Peel Streets. The market gets crowded. You'll enjoy it more if you plan around that.
 
 ## Two blocks of sheds and halls
 
@@ -144,7 +144,7 @@ Tell the butchers and delis exactly how much you want, by weight or by piece. Th
 
 Check the day first: the market is shut on Monday and Wednesday. It opens 6am–3pm on Tuesday, Thursday and Friday, 6am–4pm on Saturday, and 9am–4pm on Sunday. Seasonal night markets and special events have their own schedules, so check the official website before you go.
 
-On weekends the crowds last from 9am to 4pm, the whole time the market is open. If Saturday is your only day, go early. The doors open at 6am, and before 9am you can walk the aisles without being carried along by the crowd.
+On weekends the crowds last from 9am to 4pm, the whole of Sunday's opening hours. If Saturday is your only day, go early. The doors open at 6am, and before 9am you can walk the aisles without being carried along by the crowd.
 
 The best choice is a weekday morning: Tuesday, Thursday or Friday. Allow 1.5–2 hours to see the main halls, and longer if you plan to eat your way through.
 

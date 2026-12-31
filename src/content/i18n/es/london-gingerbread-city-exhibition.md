@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: london-gingerbread-city-exhibition
-srcHash: 'b4e0c5a4a48d'
+srcHash: '69a43d357525'
 title: 'Exposición Gingerbread City en Londres: fechas, entradas y sede'
 description: Las fechas de la exposición Gingerbread City de Londres son del 28 de noviembre de 2026 al 3 de enero de 2027, en Space House (1 Kemble Street, WC2B 4AN), entre Holborn y Covent Garden.
 quickAnswer: Las fechas de la exposición Gingerbread City de Londres son del 28 de noviembre de 2026 al 3 de enero de 2027, y su sede es Space House (1 Kemble Street, WC2B 4AN), entre Holborn y Covent Garden. Con esta edición, el Museum of Architecture celebra el décimo aniversario de la muestra. Arquitectos y diseñadores levantan con pan de jengibre una ciudad en miniatura completa. Las entradas se venden a través del propio Museum of Architecture.
 faq:
   - q: ¿Cuáles son las fechas de Gingerbread City 2026?
-    a: La exposición abre sus puertas del 28 de noviembre de 2026 al 3 de enero de 2027, de modo que coincide con la temporada navideña y las vacaciones escolares.
+    a: Las fechas de la exposición son del 28 de noviembre de 2026 al 3 de enero de 2027, de modo que coincide con la temporada navideña y las vacaciones escolares. La primera entrada suele ser a las 10am y la última a las 5:30pm.
   - q: ¿Dónde se encuentra la exposición?
     a: Su sede es Space House, en 1 Kemble Street, London WC2B 4AN, una calle que sale de Kingsway muy cerca de Aldwych. La parada de metro más próxima es Holborn (líneas Central y Piccadilly), aunque también se puede llegar a pie desde Covent Garden y Temple.
   - q: ¿Cuánto tiempo lleva la visita?
     a: La mayoría de los visitantes dedica entre 45 minutos y una hora. Las familias que participan en un taller y quienes leen la cartela de cada maqueta se quedan más tiempo.
   - q: ¿Dónde se compran las entradas?
-    a: A través del Museum of Architecture, que organiza la exposición y publica sus fechas, las condiciones de acceso y los precios.
+    a: A través del Museum of Architecture, que organiza la exposición y publica sus fechas, las condiciones de acceso y los precios. Llegue puntualmente a la hora reservada con el código QR que recibió por correo electrónico. Los menores de 16 años deben ir acompañados de un adulto que también tenga entrada.
   - q: ¿Qué más hay por la zona?
     a: Un breve paseo hacia el sur por el Strand lleva a Somerset House, con su pista de hielo de temporada. También quedan cerca el Sir John Soane's Museum, en Lincoln's Inn Fields, y las tiendas y los mercados cubiertos de Covent Garden.
 ---
@@ -26,7 +26,7 @@ Para el Museum of Architecture, que la organiza, la muestra es una forma lúdica
 
 ## Fechas y el edificio de Kemble Street
 
-Las fechas de esta edición son **del 28 de noviembre de 2026 al 3 de enero de 2027**, es decir, toda la temporada navideña londinense y las vacaciones escolares.
+Las fechas de esta edición son **del 28 de noviembre de 2026 al 3 de enero de 2027**, es decir, toda la temporada navideña londinense y las vacaciones escolares. La primera entrada suele ser a las 10am y la última a las 5:30pm.
 
 La sede es **Space House, 1 Kemble Street, London WC2B 4AN**. Este bloque de oficinas de los años sesenta lleva la firma de George Marsh, del estudio Richard Seifert & Partners, autor también de Centre Point. Su torre circular de nervaduras de hormigón es uno de los edificios modernos más reconocibles de Holborn, lo que la convierte en un escenario muy apropiado para una exposición sobre cómo se construyen las ciudades.
 
@@ -51,4 +51,4 @@ Las maquetas son frágiles y comestibles, pero aquí solo cuenta lo primero. No 
 
 Hacer fotos forma parte de la diversión. Lo habitual es dar primero una vuelta completa y volver después a las parcelas favoritas para verlas de cerca. Cada maqueta suele llevar una cartela con el nombre del estudio que la construyó. Leerlas es la manera más sencilla de descubrir qué estudios se ciñeron al encargo al pie de la letra y cuáles dieron rienda suelta a la imaginación.
 
-Las entradas se venden a través del Museum of Architecture, que publica las fechas, las condiciones de acceso y los precios de cada edición. Muchos visitantes aprovechan para acercarse a pie a **Somerset House**, en el Strand, cuya pista de hielo suele funcionar durante esas mismas semanas. A unos 10 minutos andando, en Lincoln's Inn Fields, el **Sir John Soane's Museum** ofrece una segunda parada arquitectónica para completar la tarde.
+Las entradas se venden a través del Museum of Architecture, que publica las fechas, las condiciones de acceso y los precios de cada edición. Lleve el código QR que recibió por correo electrónico y llegue puntualmente a la hora reservada. Los menores de 16 años deben ir acompañados de un adulto con entrada. Muchos visitantes aprovechan para acercarse a pie a **Somerset House**, en el Strand, cuya pista de hielo suele funcionar durante esas mismas semanas. A unos 10 minutos andando, en Lincoln's Inn Fields, el **Sir John Soane's Museum** ofrece una segunda parada arquitectónica para completar la tarde.

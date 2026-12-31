@@ -50,6 +50,7 @@ faq:
     a: "The Cantalloc aqueducts, Chauchilla Cemetery, the Palpa lines and the María Reiche Museum are all within easy reach of Nazca town and fill out a one-day visit."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A creature drawn in subtracted stone
@@ -62,7 +63,7 @@ The figure isn't painted or carved. The Nazca people, who flourished here roughl
 
 The Spider lies off the PE-1S highway, in open desert with no gate. Walking on the geoglyphs is prohibited, and from the roadside the figure is invisible: the drawings only make sense from above.
 
-So the pin collects few reviews, even though the Spider sits on the standard flight circuit. Almost everyone who sees it is in a plane seat, not standing on this stretch of highway. For a figure this well known, it's a quiet entry in Nazca's listings.
+The Spider sits on the standard flight circuit, so almost everyone who sees it is in a plane seat, not standing on this stretch of highway.
 
 ## Getting to Nazca and into the air
 
@@ -89,7 +90,7 @@ Here's what makes the flight better:
 - **Know your figure.** The co-pilot calls out each geoglyph as you approach. Look for the Spider's long, extended leg to orient yourself.
 - **Shoot short bursts.** Keep the camera strap on and take a few frames, then lower the lens and just look.
 
-If you don't want to fly, the observation tower (mirador) beside the highway shows the Hands and the Tree from ground level. It doesn't show the Spider.
+If you don't want to fly, you can see the Hands and the Tree from the observation tower (mirador) beside the highway. It doesn't show the Spider.
 
 ## Reading the figure once you've seen it
 

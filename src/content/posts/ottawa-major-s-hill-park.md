@@ -57,7 +57,7 @@ place:
 tags:
   - "ottawa"
   - "park"
-quickAnswer: Major's Hill Park sits on a bluff in central Ottawa, between the ByWard Market, the Rideau Canal locks and the Fairmont Château Laurier, with some of the best open views of Parliament Hill and the Ottawa River. Google lists it as open 24 hours. It's quietest at 7am–8am on weekdays and weekends, and on weekends you'll want to avoid 12pm–9pm, when it's busiest.
+quickAnswer: Major's Hill Park sits on a bluff in central Ottawa, between the ByWard Market, the Rideau Canal locks and the Fairmont Château Laurier, with some of the best open views of Parliament Hill and the Ottawa River. The park has no closing time. It's quietest at 7am–8am on weekdays and weekends, and on weekends you'll want to avoid 12pm–9pm, when it's busiest.
 faq:
   - q: When is the quietest time to visit Major's Hill Park?
     a: BestTime's forecast puts the quietest window at 7am–8am on both weekdays and weekends. Weekends between 12pm and 9pm are usually busiest.
@@ -68,10 +68,10 @@ faq:
   - q: What is near Major's Hill Park?
     a: The National Gallery of Canada, Notre-Dame Cathedral Basilica, the ByWard Market, the Rideau Canal locks and Parliament Hill are all within about a ten-minute walk.
   - q: Is Major's Hill Park open at night?
-    a: The National Capital Commission (NCC), which runs the park, gives no closing time, and some of the paths are lit. Event days can close off sections, so check the NCC site if you're planning around a festival.
+    a: The park has no closing time, and some of the paths are lit. Event days can close off sections, so check the NCC site if you're planning around a festival.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## A lawn with Parliament in the frame

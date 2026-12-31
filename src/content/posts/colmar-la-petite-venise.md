@@ -53,10 +53,10 @@ faq:
   - q: Do I need to book the boat tours in advance?
     a: It's not always required but recommended in peak season (spring through summer weekends and December's Christmas markets), since queues form quickly at midday.
   - q: What's nearby worth combining with a visit?
-    a: Colmar's cathedral (Collégiale Saint-Martin), the Musée Unterlinden, and the covered market (Marché Couvert) are all within a 10-15 minute walk.
+    a: The collegiate church of Saint-Martin, the Musée Unterlinden, and the covered market (Marché Couvert) are all within a 10-15 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 ---
 
 ## Why go
@@ -69,7 +69,7 @@ Window shutters in faded blue, ochre and green lean over the water. Geraniums sp
 
 The quarter sits in central Colmar, a 15-20 minute walk from Colmar's SNCF train station.
 
-Head toward the cathedral and follow signs for "Petite Venise". You'll know you've arrived when the street opens onto Quai de la Poissonnerie, the old fishmongers' quay.
+Head towards the Collégiale Saint-Martin and follow signs for "Petite Venise". You'll know you've arrived when the street opens onto Quai de la Poissonnerie, the old fishmongers' quay.
 
 If you're driving, park in one of the paid lots near Place Rapp or Place de la Cathédrale and walk in; the lanes themselves are pedestrian-only.
 
@@ -88,11 +88,9 @@ Budget 45 minutes to an hour on foot, longer if you add a boat ride or a meal.
 
 ## Where to eat
 
-The district's namesake restaurant, La Petite Venise, sits right on the water with a courtyard and a menu of Italian-leaning, seasonal dishes alongside beer and wine.
+For a break along the water, linger at a canal-side café terrace over a coffee or a glass of Alsatian wine.
 
-It's a high-end option rather than a quick bite, but the setting (timber beams, canal views, candlelight once the sun drops) makes it worth the splurge for one meal in Colmar.
-
-Reservations are wise in the evening, since tables by the water fill fast with both visitors and locals marking an occasion.
+The covered market, Marché Couvert, is also within a 10-15 minute walk of the quay.
 
 ## When to go
 
@@ -109,7 +107,7 @@ Colmar's Petite Venise is one of the most visited corners of Alsace, so plan aro
 - Arrive before 9am or after 7pm for empty quaysides and better light
 - Skip the boat queue at midday. Book an earlier morning slot or walk the banks instead
 - Pay for boat tours and café tables by card; most vendors accept it, though small change helps for tips
-- Don't block the narrow footbridges for photos during peak hours, step aside so foot traffic keeps moving
+- Don't block the narrow footbridges for photos during peak hours. Step aside so foot traffic keeps moving
 - Wander one street back from the main quay, toward Rue des Tanneurs, for the same architecture without the crowds
 
 The biggest mistake visitors make is treating the quay as a five-minute photo stop. Slow down, cross to the far bank, and let the canal reveal itself from a second angle.

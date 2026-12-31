@@ -13,10 +13,10 @@ eventFactsAsked: true
 tags:
   - callao
   - event
-quickAnswer: Tour del Miedo Nocturno – Fortaleza Real Felipe is a seasonal night-time haunted tour inside the Real Felipe Fortress in Callao, running from December 7, 2026 to January 30, 2027. Tickets and nightly session details come from the event organiser. Most visitors from Miraflores or Barranco take an app taxi straight to the fortress gate on Plaza Independencia.
+quickAnswer: Tour del Miedo Nocturno – Fortaleza Real Felipe is a seasonal night-time haunted tour inside the Real Felipe Fortress in Callao, running from December 7, 2026 to January 30, 2027. Tickets are sold through Teleticket, and you then register with the organiser, Reservaciones Perú EIRL, by WhatsApp. Most visitors from Miraflores or Barranco take an app taxi straight to the fortress gate on Plaza Independencia.
 faq:
   - q: When does the Tour del Miedo Nocturno at Fortaleza Real Felipe run?
-    a: It runs from December 7, 2026 to January 30, 2027, as a night-time event at the Real Felipe Fortress in Callao. Session times are handled by the event organiser.
+    a: It runs from December 7, 2026 to January 30, 2027, as a night-time event at the Real Felipe Fortress in Callao. The group meets at the fortress gate in the early evening, between 5:30pm and 6pm depending on the ticket, and the tour ends at 8pm. The organiser confirms the meeting time for each booking, and registration is 20 minutes before it.
   - q: Where exactly is the Real Felipe Fortress?
     a: It's on Plaza Independencia in Callao, near the La Punta peninsula, about 30–45 minutes by car from Miraflores depending on traffic.
   - q: What's the safest way to get there at night?
@@ -36,6 +36,7 @@ heroImage:
     x: 50
     'y': 45
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2026-12-31'
 ---
 
 ## Ramparts after dark
@@ -46,7 +47,7 @@ Two round towers anchor the design: the Torreón del Rey and the Torreón de la 
 
 ## Dates and the setting
 
-The Tour del Miedo Nocturno runs from **December 7, 2026 to January 30, 2027**. That puts it in Lima's summer, when evenings are mild and the breeze comes in off the Pacific. Session times and ticket sales sit with the organiser, not with the fortress's daytime museum ticket desk.
+The Tour del Miedo Nocturno runs from **December 7, 2026 to January 30, 2027**. That puts it in Lima's summer, when evenings are mild and the breeze comes in off the Pacific. Tickets are sold through Teleticket, not at the fortress's daytime museum ticket desk. After buying, you register with the organiser, Reservaciones Perú EIRL, on WhatsApp at +51 983 025 268, giving your full name, tour date and contact number. Peruvian visitors are asked for their DNI, so ask what ID you need as a foreign visitor. A ticket is valid only for the date you choose, and there is no refund or change of date if you miss the tour.
 
 By day the fort holds the Museo del Ejército, which the Peruvian Army runs, so the tour uses real military ground and not a built set. What you walk through:
 
@@ -56,7 +57,7 @@ By day the fort holds the Museo del Ejército, which the Peruvian Army runs, so 
 
 ## Reaching Plaza Independencia at night
 
-The fortress stands on Plaza Independencia in Callao, close to the La Punta peninsula. From Miraflores the ride usually takes 30–45 minutes, depending on traffic on Avenida Costanera or Avenida La Marina. Jorge Chávez International Airport is also in Callao, so you could combine a late arrival or a last night in Lima with the tour.
+The fortress stands on Plaza Independencia in Callao, close to the La Punta peninsula. From Miraflores the ride usually takes 30–45 minutes, depending on traffic on Avenida Costanera or Avenida La Marina. Jorge Chávez International Airport is also in Callao, so the tour can fit into a last night in Lima.
 
 Most attendees use Uber, Cabify or InDrive and go door to door. Parts of central Callao are not places to wander on foot after dark, and visitors generally avoid walking between the fortress and other districts at night. Once the tour ends, people usually request the return ride from the plaza itself.
 

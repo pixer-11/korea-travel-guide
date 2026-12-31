@@ -25,12 +25,12 @@ gallery: []
 tags:
   - christchurch
   - event
-quickAnswer: Michelangelo – A Different View Exhibition's Christchurch dates are 18 December 2026 to 31 January 2027 at Te Pae Christchurch Convention Centre on Oxford Terrace. It is closed on 25 December. Tickets and session times are sold through the organiser's page at stetsongroup.flicket.co.nz.
+quickAnswer: Michelangelo – A Different View Exhibition's Christchurch dates are 18 December 2026 to 31 January 2027 at Te Pae Christchurch Convention Centre on Oxford Terrace. It is closed on 25 December. Tickets are sold through the organiser's page at stetsongroup.flicket.co.nz. Public hours are 10am to 5pm, with last entry at 4pm.
 faq:
   - q: What are the dates for Michelangelo – A Different View in Christchurch?
     a: The dates are 18 December 2026 to 31 January 2027 at Te Pae Christchurch Convention Centre. The exhibition is closed on 25 December.
   - q: Where are tickets sold?
-    a: Tickets are sold through the organiser Stetson Group's Flicket page at stetsongroup.flicket.co.nz. Prices, entry sessions and opening times are posted there.
+    a: Tickets are sold through the organiser Stetson Group's Flicket page at stetsongroup.flicket.co.nz. Public admission is from 10am to 5pm, with last entry at 4pm. Children aged 12 and under must be accompanied by an adult, and anyone using a student ticket must show student ID on entry.
   - q: Are these the real Michelangelo frescoes?
     a: No. It is a Vatican-licensed exhibition of more than 50 reproductions of Michelangelo's works, including the Sistine Chapel ceiling. They are shown at a height where you can study the detail up close.
   - q: How do I get to Te Pae?
@@ -39,6 +39,7 @@ faq:
     a: Riverside Market is around the corner for food. Victoria Square and the Town Hall are just across the river, and Christchurch Art Gallery Te Puna o Waiwhetū is a short walk west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## The ceiling, brought down to eye level
@@ -52,13 +53,13 @@ The show is Vatican-licensed and has more than 50 reproductions of Michelangelo'
 - **The Fall and Expulsion from the Garden of Eden**
 - **The Prophets and Sibyls** around the edges of the vault
 
-Everything on show is a reproduction, not an original. What you gain is distance: at eye level you can see brushwork and faces that are a blur from the chapel floor.
+Everything on show is a reproduction, not an original. What you gain is a closer look. At eye level you can see brushwork and faces that are a blur from the chapel floor.
 
 ## Dates and tickets
 
 The Christchurch dates are 18 December 2026 to 31 January 2027. The exhibition is closed on Christmas Day, 25 December. That leaves the whole Canterbury summer holiday period open, including New Year.
 
-The organiser is Stetson Group, and tickets go through Flicket at stetsongroup.flicket.co.nz. Prices, entry sessions and daily opening times are posted on that ticket page. In school-holiday shows like this one, weekend and holiday time slots are usually the first to fill.
+The organiser is Stetson Group, and tickets go through Flicket at stetsongroup.flicket.co.nz. Public admission is flexible from 10am to 5pm, with last entry at 4pm. The separate VIP experience runs from 4:30pm to 6:30pm. Children aged 12 and under must be accompanied by an adult. Bring student ID if you're using a student ticket. Te Pae is cashless.
 
 ## Te Pae, on the Ōtākaro Avon
 

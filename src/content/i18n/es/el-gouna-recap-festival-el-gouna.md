@@ -1,34 +1,34 @@
 ---
 lang: es
 slug: el-gouna-recap-festival-el-gouna
-srcHash: 'da6c4b63be93'
+srcHash: '99c024757388'
 title: 'Recap Festival El Gouna: fechas, entradas y recintos (El Gouna)'
 description: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027.
-quickAnswer: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027. Más de 30 artistas actúan entre el Gouna Concert Hall y los espacios de playa de la localidad. La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Hurghada, a una media hora en coche hacia el sur, y se queda las cinco noches para no perderse la Nochevieja.
+quickAnswer: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027. El programa reúne a más de 30 artistas entre la Festival Plaza, al aire libre en el Gouna Conference and Culture Centre, y los espacios de playa de la localidad. La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Hurghada, a una media hora en coche hacia el sur, y se queda las tres noches principales, del 30 de diciembre al 1 de enero.
 faq:
   - q: ¿Cuáles son las fechas de Recap Festival El Gouna?
-    a: 'Esta edición va del 29 de diciembre de 2026 al 2 de enero de 2027: cinco días con la Nochevieja incluida.'
+    a: Las fechas del festival principal son del 30 de diciembre de 2026 al 1 de enero de 2027. El acto inaugural del 29 de diciembre y el brunch de clausura del 2 de enero requieren reservas aparte.
   - q: ¿Dónde están los recintos del festival?
-    a: Las actuaciones se reparten entre el Gouna Concert Hall y varios espacios de playa de El Gouna, localidad turística de la costa egipcia del mar Rojo situada unos 25 km al norte de Hurghada.
+    a: Los escenarios de las actuaciones son la Festival Plaza, al aire libre en el Gouna Conference and Culture Centre, y varios espacios de playa de El Gouna, localidad turística de la costa egipcia del mar Rojo situada unos 25 km al norte de Hurghada.
   - q: ¿Cómo se llega a El Gouna?
     a: Casi todos los visitantes vuelan al Aeropuerto Internacional de Hurghada (HRG). Desde allí, el trayecto hacia el norte dura unos 30 minutos en taxi o en el traslado del hotel.
   - q: ¿Qué tiempo hace durante el festival?
     a: A finales de diciembre los días suelen ser templados y soleados, con temperaturas que rondan los 20-23 °C. Por la noche refresca bastante y sopla más viento, de modo que los asistentes llevan una chaqueta ligera para los escenarios de playa.
   - q: ¿Quién actúa y dónde se venden las entradas?
-    a: El programa reúne a más de 30 artistas. La organización publica el cartel y los enlaces de venta de entradas en los canales oficiales del festival.
+    a: El programa reúne a más de 30 artistas. Los visitantes internacionales reservan a través de Fever y los locales, a través de TicketEgypt. Para asistir hay que tener al menos 21 años.
 ---
 
-Cinco noches, un cambio de año y una localidad levantada en torno a lagunas de agua salada. Las fechas de Recap son del 29 de diciembre de 2026 al 2 de enero de 2027, de modo que la cuenta atrás hacia 2027 cae justo en mitad del programa. Es la primera edición del festival en El Gouna.
+Cinco días, un cambio de año y una localidad levantada en torno a lagunas de agua salada. Las fechas de Recap son del 29 de diciembre de 2026 al 2 de enero de 2027, de modo que la cuenta atrás hacia 2027 cae justo en mitad del programa. Es la primera edición del festival en El Gouna.
 
-El formato alterna la sala cubierta y la arena. Numerosos artistas actúan entre el Gouna Concert Hall y varios espacios de playa. La música electrónica es el eje, y a su alrededor se articula una propuesta cultural más amplia.
+El formato alterna la plaza y la arena. El programa reúne a varios artistas entre la Festival Plaza del Gouna Conference and Culture Centre y distintos espacios de playa. La música electrónica es el eje, y a su alrededor se articula una propuesta cultural más amplia.
 
-## Cinco noches a orillas del mar Rojo
+## Cinco días a orillas del mar Rojo
 
-El calendario no tiene misterio. El primer día es el 29 de diciembre y el último, el 2 de enero: dos noches de calentamiento antes de Nochevieja y otras dos después. Muchos asistentes lo viven como una semana entera de vacaciones más que como una sola fiesta.
+El calendario no tiene misterio. La entrada principal cubre tres noches, del 30 de diciembre al 1 de enero. El acto inaugural del 29 de diciembre y el brunch de clausura en Moods, el 2 de enero a las 15:00, requieren reservas aparte. Muchos asistentes lo viven como una semana entera de vacaciones más que como una sola fiesta.
 
 Los dos tipos de recinto ofrecen experiencias muy distintas:
 
-- **Gouna Concert Hall**: un espacio cubierto, con público sentado o de pie, reservado a las sesiones que piden un buen equipo de sonido y paredes alrededor.
+- **Festival Plaza**: el escenario al aire libre del Gouna Conference and Culture Centre, con apertura de puertas a las 20:00 para los espectáculos principales.
 - **Espacios de playa**: al aire libre, con arena bajo los pies y el agua a pocos pasos; aquí el viento que llega del mar al caer la tarde forma parte de la noche.
 
 La organización publica en los canales oficiales del festival el cartel completo, los horarios y el reparto por recintos.
@@ -45,7 +45,7 @@ Para un festival, esa disposición es una ventaja. Las distancias son cortas y l
 
 ## Cómo llegar a El Gouna para Recap
 
-La puerta de entrada es el Aeropuerto Internacional de Hurghada (HRG). Durante las vacaciones de invierno recibe vuelos directos desde buena parte de Europa, además de conexiones vía El Cairo. Por la carretera de la costa, el trayecto hacia el norte hasta El Gouna dura unos 30 minutos. Lo habitual es que los hoteles organicen los traslados, y a la salida de llegadas esperan taxis.
+La puerta de entrada es el Aeropuerto Internacional de Hurghada (HRG). Durante las vacaciones de invierno recibe vuelos directos desde buena parte de Europa, además de conexiones vía El Cairo. Por la carretera de la costa, el trayecto hacia el norte hasta El Gouna dura unos 30 minutos. Lo habitual es que los hoteles organicen los traslados, y a la salida de llegadas esperan taxis. Si te alojas fuera del complejo turístico, gestiona por separado el acceso a El Gouna, ya que las entradas del festival no incluyen el código QR para entrar en la localidad.
 
 Los ciudadanos de muchos países pueden obtener el visado egipcio a la llegada o tramitar antes un visado electrónico. Las condiciones dependen del pasaporte y figuran en el portal oficial de visados electrónicos de Egipto. Quienes vienen desde El Cairo a veces prefieren la carretera del desierto, un viaje que ocupa casi todo el día.
 
@@ -57,14 +57,14 @@ Para la mayoría, el mar sigue invitando al baño, aunque el agua está más fre
 
 ## Entre escenarios pasada la medianoche
 
-Desplazarse de madrugada exige conocer un par de claves. Dentro de la localidad, el medio de transporte por excelencia es el tuk-tuk. Circulan por las vías principales y se concentran cerca del centro y del puerto deportivo; lo normal es acordar la tarifa antes de subir. La localidad dispone también de una red de autobuses públicos que une los hoteles con los puntos principales.
+Desplazarse de madrugada exige conocer un par de claves. Una vez que sales del recinto del festival, no puedes volver a entrar. Dentro de la localidad, el medio de transporte por excelencia es el tuk-tuk. Circulan por las vías principales y se concentran cerca del centro y del puerto deportivo; lo normal es acordar la tarifa antes de subir. La localidad dispone también de una red de autobuses públicos que une los hoteles con los puntos principales.
 
 Algunas costumbres de los asistentes en El Gouna:
 
 - **Llevar libras egipcias en billetes pequeños** para tuk-tuks, propinas y quioscos. Los recintos grandes y los hoteles aceptan tarjeta, pero tener cambio evita discusiones por un billete grande.
 - **Dar propina por costumbre.** En todo Egipto es normal dejar pequeñas propinas (el *bajshish*) a mozos, camareros y conductores.
 - **Meter una prenda de abrigo en la mochila.** Para las sesiones en la playa, nada resulta tan útil como una chaqueta ligera o un jersey.
-- **Dosificar la semana.** Con cinco noches seguidas, los habituales suelen reservarse una tarde para dormir o darse un baño sin prisas en la laguna.
+- **Dosificar la semana.** Como las tres noches principales son consecutivas, los habituales suelen reservarse una tarde para dormir o darse un baño sin prisas en la laguna.
 
 Lejos de los escenarios, Egipto es un país conservador. El ambiente de El Gouna es distendido y en sus playas el bañador es lo normal. Quienes salen hacia Hurghada o más allá suelen vestir de forma más recatada.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kom-ombo-crocodile-museum
-srcHash: 'ce94537a2723'
+srcHash: 'd1bba1a531bc'
 title: 'Museo del Cocodrilo: guía de viaje de Kom Ombo (4.3★)'
 description: Junto al Templo de Kom Ombo, en la orilla oriental del Nilo y a unos 45 km al norte de Asuán, el Museo del Cocodrilo reúne cocodrilos momificados vinculados a Sobek, el dios del templo. Con 4.3★ (617 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Junto al Templo de Kom Ombo, en la orilla oriental del Nilo y a unos 45 km al norte de Asuán, se encuentra el Museo del Cocodrilo. En él se conservan cocodrilos momificados vinculados a Sobek, el dios al que estaba consagrado el templo. La visita lleva entre 20–40 minutos. Entre semana, las horas más tranquilas van de 9am a 11am y de 1pm a 2pm. En fin de semana conviene evitar la franja de 4pm–9pm, que es cuando llegan los pasajeros de los cruceros.
@@ -33,7 +33,7 @@ La exposición es breve, y precisamente ahí reside su gracia. Al salir se entie
 
 ## Cómo llegar dentro del templo
 
-El museo forma parte del conjunto del templo de Kom Ombo, cuya dirección figura como Nagoa Ash Shatb, Draw, Aswan Governorate. El edificio se alza en un extremo del recinto, de modo que la mayoría de los visitantes se dirige allí directamente tras recorrer los santuarios.
+El museo forma parte del conjunto del templo de Kom Ombo, en Nagoa Ash Shatb, Draw, Aswan Governorate. El edificio se alza en un extremo del recinto, de modo que la mayoría de los visitantes se dirige allí directamente tras recorrer los santuarios.
 
 Casi todo el mundo llega por una de estas tres vías:
 

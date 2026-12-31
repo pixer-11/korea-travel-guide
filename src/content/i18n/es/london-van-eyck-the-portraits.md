@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-van-eyck-the-portraits
-srcHash: 'ef8099d496f7'
+srcHash: 'ba68e96f6db2'
 title: 'Van Eyck: The Portraits: fechas, entradas y sede (Londres)'
 description: 'La exposición Van Eyck: The Portraits ocupa la National Gallery de Trafalgar Square, en Londres, del 21 de noviembre de 2026 al 11 de abril de 2027.'
 quickAnswer: 'La exposición Van Eyck: The Portraits ocupa la National Gallery de Trafalgar Square, en Londres, del 21 de noviembre de 2026 al 11 de abril de 2027. Reúne los nueve retratos pintados que se conocen de Jan van Eyck. La propia National Gallery actúa como sede y organizadora, y en su web oficial publica las fechas, el horario y los enlaces para adquirir entradas. Las estaciones de metro más próximas son Charing Cross y Leicester Square.'
@@ -11,14 +11,14 @@ faq:
   - q: ¿Qué incluye la exposición?
     a: Reúne los nueve retratos pintados que se conocen de Jan van Eyck. Entre ellos figuran el Hombre con turbante rojo y Léal Souvenir, ambos de la colección de la propia National Gallery, así como el retrato de su esposa, Margarita.
   - q: ¿Dónde se publican las entradas y el horario?
-    a: La National Gallery publica en su web oficial las fechas de la exposición, el horario de apertura y los enlaces para adquirir entradas. Allí figuran también los precios. La entrada a la colección permanente de la Gallery, donde se encuentra El matrimonio Arnolfini, es gratuita.
+    a: La National Gallery publica en su web oficial las fechas de la exposición, el horario de apertura y los enlaces para adquirir entradas. Allí figuran también los precios. La entrada a la colección permanente de la Gallery es gratuita, pero El matrimonio Arnolfini forma parte de la exposición de pago hasta el 11 de abril de 2027.
   - q: ¿Cuál es la estación de metro más cercana?
     a: La más próxima es Charing Cross (líneas Northern y Bakerloo). Leicester Square (líneas Northern y Piccadilly) y Embankment quedan también a un breve paseo.
   - q: ¿Cuánto tiempo suele durar la visita?
-    a: Como los retratos son pequeños y piden una observación atenta, los visitantes suelen pasar alrededor de una hora en la exposición. Muchos añaden otra hora en la colección gratuita para ver El matrimonio Arnolfini y otras obras de los primitivos flamencos.
+    a: Como los retratos son pequeños y piden una observación atenta, los visitantes suelen pasar alrededor de una hora en la exposición. Muchos añaden otra hora en la colección gratuita para ver otras obras de los primitivos flamencos.
 ---
 
-Desde seis siglos de distancia, nueve rostros le devuelven la mirada. Ninguno supera el tamaño de un folio, y todos están pintados con un control tan riguroso que uno acaba inclinándose hacia ellos casi sin darse cuenta.
+Desde seis siglos de distancia, los rostros de nueve retratos le devuelven la mirada. Están pintados con un control tan riguroso que uno acaba inclinándose hacia ellos casi sin darse cuenta.
 
 ## Nueve retratos reunidos
 
@@ -63,7 +63,7 @@ Muchos autobuses del centro de Londres paran en los alrededores de la plaza. Des
 
 ## Cómo funciona una jornada de exposición en la National Gallery
 
-Las exposiciones temporales requieren entrada, mientras que la colección permanente es gratuita. En su web oficial, la National Gallery publica las fechas de la muestra, su horario y los enlaces para adquirir entradas, junto con las condiciones para descuentos y socios. Allí figuran también los precios, que esta guía no se aventura a estimar.
+Las exposiciones temporales requieren entrada, mientras que la colección permanente es gratuita. En su web oficial, la National Gallery publica las fechas de la muestra, su horario y los enlaces para adquirir entradas, junto con las condiciones para descuentos y socios. Allí también puede consultar los precios de las entradas.
 
 Las grandes exposiciones de la Gallery suelen funcionar con franjas horarias de acceso. Es habitual que los visitantes elijan una y dediquen el resto del día a recorrer las salas gratuitas antes o después. En las entradas hay un control de seguridad para los bolsos, y no se admite equipaje voluminoso.
 
@@ -73,9 +73,9 @@ Dentro, las normas de cortesía son sencillas. Las reglas sobre fotografía de l
 
 ## Las salas gratuitas
 
-El complemento evidente es la colección de la propia Gallery, cuya entrada no cuesta nada. En ella cuelga *El matrimonio Arnolfini*, de 1434, la pintura más célebre de Van Eyck. Se trata de un retrato doble con un espejo convexo en el centro. Si se observa con atención, el espejo refleja la estancia entera, incluidas dos figuras de pie en el umbral.
+El complemento evidente es la colección de la propia Gallery, cuya entrada no cuesta nada. *El matrimonio Arnolfini*, de 1434, la pintura más célebre de Van Eyck, forma parte de la exposición de pago hasta el 11 de abril de 2027. Se trata de un retrato doble con un espejo convexo en el centro. Si se observa con atención, el espejo refleja la estancia entera, incluidas dos figuras de pie en el umbral.
 
-A su lado se expone pintura de los primitivos flamencos, con obras de Rogier van der Weyden y Hans Memling, entre otros. Después de la exposición, no hay manera más clara de comprobar cómo la precisión de Van Eyck marcó a los pintores que le sucedieron en Brujas y Bruselas.
+Las salas gratuitas albergan otras pinturas de los primitivos flamencos, entre ellas obras de Rogier van der Weyden y Hans Memling. Después de la exposición, no hay manera más clara de comprobar cómo la precisión de Van Eyck marcó a los pintores que le sucedieron en Brujas y Bruselas.
 
 ## Por los alrededores de la plaza
 

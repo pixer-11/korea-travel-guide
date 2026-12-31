@@ -32,9 +32,9 @@ tags:
 quickAnswer: 'The Niagara Falls Winter Festival of Lights runs in Niagara Falls, Ontario, from November 14, 2026 to January 10, 2027, along the Niagara Parkway beside the falls. Admission is free and no tickets are needed: you walk or drive past more than three million lights. A winter fireworks series runs during the festival.'
 faq:
   - q: When is the Niagara Falls Winter Festival of Lights 2026–2027?
-    a: It runs from November 14, 2026 to January 10, 2027 in Niagara Falls, Ontario.
+    a: It runs from November 14, 2026 to January 10, 2027 in Niagara Falls, Ontario. The lights are on nightly from 5pm to midnight, including holidays.
   - q: Do I need tickets?
-    a: No. It is a free light festival along the Niagara Parkway, so you can walk or drive the displays without a ticket. Parking near the falls is paid, and the rates are posted at each lot.
+    a: No. It is a free light festival along the Niagara Parkway. You can usually walk or drive past the displays without a ticket, but the Parkway between Clifton Hill and Fraser Hill closes to vehicles from 7am on December 31 until 2am on January 1. Parking near the falls is paid, and the rates are posted at each lot.
   - q: Where exactly are the lights?
     a: Along the Niagara Parkway on the Canadian side. The route takes in Queen Victoria Park, the area around Table Rock Centre at the Horseshoe Falls and, in past editions, Dufferin Islands south of the falls. Clifton Hill sits at the northern end.
   - q: How long does a visit take?
@@ -47,11 +47,12 @@ eventOrganizer:
   name: Niagara Falls Tourism
   url: https://www.niagarafallstourism.com
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Three million bulbs along the river
 
-The Parkway becomes a light route. The Niagara Falls Winter Festival of Lights is billed as Canada's largest free light festival. This edition runs from November 14, 2026 to January 10, 2027, with more than three million lights strung along the Niagara Parkway on the Canadian side of the gorge.
+The Parkway becomes a light route. The Niagara Falls Winter Festival of Lights is billed as Canada's largest free light festival. This edition runs from November 14, 2026 to January 10, 2027, with more than three million lights strung along the Niagara Parkway on the Canadian side of the gorge. The lights are on nightly from 5pm to midnight, including holidays.
 
 The setting is the main draw. Displays sit between the river and the hotel strip, so the coloured falls illumination, mist and lit trees all share one view. Most visitors work the light route and the falls viewing wall into the same evening.
 
@@ -68,7 +69,7 @@ Drivers from Toronto usually take the QEW, about 90 minutes in normal traffic. G
 
 ## Walking the lights after dark
 
-Most people walk. They go from Clifton Hill down to Queen Victoria Park, then follow the railing south towards Table Rock, which takes about an hour at an easy pace. Families with small children often drive the Dufferin Islands section slowly with the headlights dimmed. Others park once and do the whole route on foot.
+Most people walk. They go from Clifton Hill down to Queen Victoria Park, then follow the railing south towards Table Rock, which takes about an hour at an easy pace. In past editions, families with small children often drove the Dufferin Islands section slowly with the headlights dimmed. Others park once and do the whole route on foot.
 
 Dress for the gorge, not the town. The river throws spray, and in a cold snap that spray freezes onto railings, paths and trees near Table Rock. Regular visitors wear boots with grip and pack gloves that still work a phone screen.
 

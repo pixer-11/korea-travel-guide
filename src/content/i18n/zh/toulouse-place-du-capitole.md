@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: toulouse-place-du-capitole
-srcHash: '8612b209c797'
+srcHash: 'b2baf7ba253c'
 title: 图卢兹卡皮托勒广场旅行指南（4.6★）
 description: 卡皮托勒广场是图卢兹市中心的主广场，场地开阔，正对粉砖石砌的卡皮托勒宫，这里既是市政厅，也是歌剧院。评分4.6★（32,995条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 卡皮托勒广场（Place du Capitole）是图卢兹市中心的主广场，场地十分开阔。广场正对着粉砖与石材砌成的卡皮托勒宫，宫内既是市政厅，又是歌剧院。广场全天24小时开放。宫内绘有壁画的礼仪厅可以免费参观，不过参观时间由宫方另行规定，出发前最好先查一下市政府官网。
 faq:
   - q: 乘坐公共交通怎么去卡皮托勒广场？
-    a: 乘地铁A线到卡皮托勒站（Capitole），出站就是广场。如果坐的是B线，可以在A、B两线交汇的让·饶勒斯站（Jean Jaurès）下车，往东步行约五分钟即到。
+    a: 乘地铁A线到卡皮托勒宫后面的卡皮托勒站（Capitole），出站后绕过宫殿即可到达广场。如果坐的是B线，可以在A、B两线交汇的让·饶勒斯站（Jean Jaurès）下车，往东步行约五分钟即到。
   - q: 可以进卡皮托勒宫参观吗？
     a: 可以。名人厅（Salle des Illustres）、亨利·马丁厅（Salle Henri-Martin）等礼仪厅都免费向游客开放。宫殿的开放时间和广场不同，而且可能因婚礼或市议会事务临时关闭，建议先查看市政府官网。
   - q: 卡皮托勒广场需要逛多久？
@@ -46,7 +46,7 @@ faq:
 
 ## 交通与方位
 
-坐地铁最省事。**地铁A线卡皮托勒站**（Capitole）出站就是广场。A、B两线交汇的**让·饶勒斯站**（Jean Jaurès）在广场以东，沿梅斯街（Rue de Metz）和让·饶勒斯林荫道（Allées Jean Jaurès）步行约五分钟即到。
+坐地铁最省事。**地铁A线卡皮托勒站**（Capitole）的出口通往卡皮托勒宫后面的戴高乐广场花园（Square Charles-de-Gaulle）和阿尔萨斯-洛林街（Rue d'Alsace-Lorraine）。绕过宫殿即可到达卡皮托勒广场。A、B两线交汇的**让·饶勒斯站**（Jean Jaurès）在广场以东，沿拉法耶特街（Rue Lafayette）朝威尔逊广场（Place Wilson）和让·饶勒斯林荫道（Allées Jean Jaurès）方向步行约五分钟即到。
 
 卡皮托勒宫后面的戴高乐广场花园（Square Charles-de-Gaulle）里，矗立着建于16世纪的卡皮托勒塔楼（Donjon du Capitole），如今是城里的主要游客中心。可以去那里领一份城市地图。如果打算多逛几家博物馆，不妨顺便问问旅游通票（Pass Tourisme）的情况。
 

@@ -33,7 +33,7 @@ faq:
   - q: Where is the Toronto Christmas Market and how do I get there?
     a: It is held in the Distillery District at 55 Mill Street, east of downtown. The 504A King streetcar ends at Distillery Loop on Cherry Street, a short walk away. It is also about 15 minutes on foot from St. Lawrence Market.
   - q: Do I need a ticket?
-    a: The Distillery District publishes the season's admission arrangements and any timed-entry ticket links on its official website. In past seasons, entry rules have differed between weekdays and weekends.
+    a: Tickets are required from 4pm daily from December 14 to 31, 2026, except on Christmas Day, when the Village is closed. Buy tickets online in advance, as there is no ticket office at the gate. Children aged nine and under don't need a ticket.
   - q: How long should I spend at the market?
     a: Most visitors spend one and a half to two hours on the huts, the tree and a warm drink. Shoppers who browse every stall often stay longer.
   - q: What else is nearby?
@@ -44,6 +44,7 @@ eventOrganizer:
   name: The Distillery Restaurants Corp
   url: https://thedistillerywintervillage.com/
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Brick, Cobbles and a Very Tall Tree
@@ -57,7 +58,7 @@ From November 12, 2026 to January 3, 2027, those lanes become the Distillery Win
 The site sits east of downtown, south of King Street near the lake. There is no subway station on the doorstep, so most visitors take a streetcar or walk.
 
 - **Streetcar:** the 504A King route ends at Distillery Loop on Cherry Street, a few minutes' walk from the lanes.
-- **From King Station (Line 1):** ride the 504 eastbound, or walk south and east for about 25 minutes.
+- **From King Station (Line 1):** ride the 504A eastbound to Distillery Loop, or walk south and east for about 25 minutes.
 - **On foot from St. Lawrence Market:** roughly 15 minutes east along Front Street or The Esplanade.
 - **Driving:** parking nearby is limited and fills fast in December, so many people come by transit.
 
@@ -65,7 +66,7 @@ The site sits east of downtown, south of King Street near the lake. There is no 
 
 Season regulars treat the Village as an evening outing. After dark the lights and the tree do most of the work, and the lanes are at their most photogenic. Weekday visits are generally calmer than Friday nights and weekends, when much of the city has the same idea.
 
-- **Tickets and entry:** the Distillery District publishes this edition's admission arrangements and any timed-entry ticket links on its official website. They have differed between weekdays and weekends in past seasons.
+- **Tickets and entry:** buy tickets online in advance, as there is no ticket office at the gate. Tickets are required from 4pm daily from December 14 to 31, 2026, except on Christmas Day, when the Village is closed.
 - **Paying:** most vendors and the permanent shops and restaurants take cards and tap payments.
 - **Drinks:** in past seasons, alcohol has been sold and consumed only inside designated licensed areas rather than carried through the lanes.
 - **Footwear:** cobblestones plus slush make thin soles miserable, so locals wear winter boots with grip.

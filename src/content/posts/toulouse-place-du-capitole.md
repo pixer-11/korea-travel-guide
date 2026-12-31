@@ -42,18 +42,19 @@ tags:
   - "old quarter"
 quickAnswer: "Place du Capitole is the main square of central Toulouse, a huge open space faced by the pink-brick and stone Capitole, which serves as both city hall and opera house. The square is open around the clock, and the frescoed ceremonial rooms inside the building can be toured for free. The palace sets its own visiting hours, so check the city's official site before you go."
 faq:
-  - q: "How do I get to Place du Capitole by public transport?"
-    a: "Take metro Line A to Capitole station, which opens directly onto the square. Jean Jaurès station (Lines A and B) is about a five-minute walk east if you're coming from Line B."
-  - q: "Can I go inside the Capitole building?"
-    a: "Yes. Ceremonial rooms such as the Salle des Illustres and the Salle Henri-Martin are open to visitors for free. The palace has its own visiting hours, separate from the square, and can close for weddings or council business, so check the city's official site first."
-  - q: "How long should I spend at Place du Capitole?"
-    a: "About an hour covers the square, the painted arcade ceilings and the rooms inside the Capitole. Allow 20 minutes if you only want to see the facade and the Occitan cross in the paving."
-  - q: "Is the square worth seeing at night?"
-    a: "Yes. The square is open 24 hours and the Capitole facade is floodlit after dark. A walk across it after dinner in the old town is one of the easiest pleasures in Toulouse."
-  - q: "What is near Place du Capitole?"
-    a: "The Donjon du Capitole tourist office is right behind the building. Couvent des Jacobins is about five minutes away on foot, Basilique Saint-Sernin about ten minutes north up Rue du Taur, and the Garonne at Pont Neuf around 15 minutes."
+  - q: How do I get to Place du Capitole by public transport?
+    a: Take metro Line A to Capitole station behind the Capitole building, then walk around it to the square. Jean Jaurès station (Lines A and B) is about a five-minute walk east if you're coming from Line B.
+  - q: Can I go inside the Capitole building?
+    a: Yes. Ceremonial rooms such as the Salle des Illustres and the Salle Henri-Martin are open to visitors for free. The palace has its own visiting hours, separate from the square, and can close for weddings or council business, so check the city's official site first.
+  - q: How long should I spend at Place du Capitole?
+    a: About an hour covers the square, the painted arcade ceilings and the rooms inside the Capitole. Allow 20 minutes if you only want to see the facade and the Occitan cross in the paving.
+  - q: Is the square worth seeing at night?
+    a: Yes. The square is open 24 hours and the Capitole facade is floodlit after dark. A walk across it after dinner in the old town is one of the easiest pleasures in Toulouse.
+  - q: What is near Place du Capitole?
+    a: The Donjon du Capitole tourist office is right behind the building. Couvent des Jacobins is about five minutes away on foot, Basilique Saint-Sernin about ten minutes north up Rue du Taur, and the Garonne at Pont Neuf around 15 minutes.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 Eight columns of pink marble run across the front of the Capitole. Each one stands for one of the capitouls, the consuls who governed medieval Toulouse. Behind them is a facade of brick and pale stone, nearly 135 metres long, finished in the 1750s to designs by Guillaume Cammas. In front lies an open rectangle of paving with no fountain, no trees and nothing to get in the way.
@@ -84,7 +85,7 @@ Most people miss these, because the cafés and shopfronts at eye level hold thei
 
 ## Getting there and finding your bearings
 
-The metro does most of the work. **Capitole station on Line A** opens directly onto the square. **Jean Jaurès**, where Lines A and B meet, is about a five-minute walk east along Rue de Metz and the Allées Jean Jaurès.
+The metro does most of the work. **Capitole station on Line A** opens onto Square Charles-de-Gaulle and Rue d'Alsace-Lorraine, behind the Capitole. Walk around the building to reach Place du Capitole. **Jean Jaurès**, where Lines A and B meet, is about a five-minute walk east along Rue Lafayette towards Place Wilson and the Allées Jean Jaurès.
 
 Behind the Capitole, in Square Charles-de-Gaulle, stands the Donjon du Capitole. This 16th-century tower is now the main tourist office. Pick up a city map there and ask about the Pass Tourisme if you plan to cover several museums.
 

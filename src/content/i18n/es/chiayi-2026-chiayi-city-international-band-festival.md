@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-2026-chiayi-city-international-band-festival
-srcHash: '53f5fec67f5a'
+srcHash: '906488d7ffd3'
 title: 'Festival Internacional de Bandas de la Ciudad de Chiayi 2026: fechas, entradas y sede (Chiayi)'
 description: Del 18 de diciembre de 2026 al 1 de enero de 2027, las calles de Chiayi (Taiwán) acogen el Festival Internacional de Bandas de 2026, con bandas de música locales y llegadas de fuera que desfilan por toda la ciudad.
 quickAnswer: Las fechas de la edición de 2026 del Festival Internacional de Bandas de la Ciudad de Chiayi, en Taiwán, son del 18 de diciembre de 2026 al 1 de enero de 2027. Durante esos días, bandas de música locales y llegadas de fuera actúan por toda la ciudad. El festival lo organiza el Gobierno de la Ciudad de Chiayi, que publica el programa, las sedes y, en su caso, la información sobre entradas en sus canales oficiales del festival. Para hacer una excursión de un día desde Taipéi o Kaohsiung, puede llegar directamente al centro en tren de la TRA o tomar un autobús desde la estación de alta velocidad de Chiayi, en Taibao.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el Festival Internacional de Bandas de la Ciudad de Chiayi 2026?
     a: Sus fechas son del 18 de diciembre de 2026 al 1 de enero de 2027, de modo que los últimos días coinciden con las fiestas de Año Nuevo.
   - q: ¿Dónde se encuentran el programa y la información sobre entradas?
-    a: El festival lo organiza el Gobierno de la Ciudad de Chiayi. En sus canales oficiales del festival figuran el calendario de actuaciones, las sedes y, en su caso, la información sobre entradas de esta edición.
+    a: El festival lo organiza el Gobierno de la Ciudad de Chiayi. En los canales oficiales del festival figuran el calendario de actuaciones, las sedes y, en su caso, la información sobre entradas de esta edición. Para el concierto de clausura del 1 de enero hace falta una entrada que se recoge en la taquilla del Museo Municipal de Chiayi.
   - q: ¿Cómo se llega a Chiayi para el festival?
     a: La estación de Chiayi de la TRA, situada en la línea principal occidental, está en pleno centro. La estación de Chiayi del tren de alta velocidad (HSR) se encuentra en Taibao, fuera de la ciudad, y la comunican con el centro varios autobuses y el BRT.
   - q: ¿Qué conviene comer durante la visita?
@@ -34,7 +34,7 @@ Lo que se sabe con certeza:
 - **Formato:** actuaciones de bandas de música repartidas por toda la ciudad, sin un único recinto cerrado.
 - **Cartel y horarios:** figuran en el calendario que publica la organización.
 
-En ediciones anteriores, los desfiles al aire libre por las calles de la ciudad fueron los que más público atrajeron. Los conciertos en espacios cerrados se organizaron aparte del programa callejero.
+En ediciones anteriores, los desfiles al aire libre por las calles de la ciudad fueron los que más público atrajeron. Los conciertos en espacios cerrados se organizaron aparte del programa callejero. El concierto de clausura es el 1 de enero de 2027, de 14:30 a 16:00, en el Auditorio de Música. Para asistir, hace falta una entrada que se recoge en la taquilla del Museo Municipal de Chiayi.
 
 ## Cómo llegar a Chiayi en diciembre
 

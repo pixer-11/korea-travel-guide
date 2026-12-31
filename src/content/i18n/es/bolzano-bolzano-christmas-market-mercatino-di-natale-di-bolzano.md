@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bolzano-bolzano-christmas-market-mercatino-di-natale-di-bolzano
-srcHash: 'c53309f56ca4'
+srcHash: '44255f79dbe3'
 title: 'Mercado navideño de Bolzano (Mercatino di Natale di Bolzano): fechas, entradas y ubicación (Bolzano)'
 description: Las fechas del Mercado navideño de Bolzano (Mercatino di Natale di Bolzano) son del 27 de noviembre de 2026 al 6 de enero de 2027. Se instala en Piazza Walther, la plaza principal del casco antiguo de Bolzano, en el Tirol del Sur.
 quickAnswer: Las fechas del Mercado navideño de Bolzano (Mercatino di Natale di Bolzano) son del 27 de noviembre de 2026 al 6 de enero de 2027. Las casetas ocupan Piazza Walther, la plaza principal del casco antiguo de Bolzano, en el Tirol del Sur. Al tratarse de una plaza al aire libre, no hace falta entrada. La mayoría de los visitantes llega en tren, ya que la estación de Bolzano queda a pocos minutos a pie de los puestos.
@@ -22,7 +22,7 @@ faq:
 
 Piazza Walther es un amplio rectángulo empedrado que, durante seis semanas cada invierno, se llena de hileras de casetas de madera. En su esquina suroeste se alza la catedral de Bolzano, cuya aguja asoma sobre un empinado tejado de tejas vidriadas en verde, amarillo y negro. En el centro de la plaza, la estatua de mármol blanco del poeta medieval Walther von der Vogelweide contempla a la multitud.
 
-Desde 1991 el mercado se monta todos los años, y se presenta como el más grande y antiguo de Italia. La edición de 2026 abre el 27 de noviembre y dura hasta la Epifanía, el 6 de enero de 2027, de modo que sigue en marcha mucho después del día de Navidad. Son muchos los que aprovechan para visitarlo en las jornadas más tranquilas que median entre Año Nuevo y Reyes.
+El mercado nació en 1991 y se presenta como el mercado navideño más grande y antiguo de Italia. La edición de 2026 abre el 27 de noviembre y dura hasta la Epifanía, el 6 de enero de 2027, de modo que sigue en marcha mucho después del día de Navidad. Son muchos los que aprovechan para visitarlo en las jornadas más tranquilas que median entre Año Nuevo y Reyes.
 
 ## Qué ofrecen los puestos
 
@@ -34,7 +34,7 @@ Esto es lo que suelen llevarse los visitantes:
 - **Zelten**, un pan navideño típico del Tirol del Sur, denso y repleto de higos secos, frutos secos y fruta confitada
 - **Speck**, el jamón curado y ahumado de la región, que se vende por piezas o en bocadillo
 - **Schüttelbrot**, un pan de centeno plano y crujiente aromatizado con alcaravea
-- **Strudel de manzana y Krapfen**, unos buñuelos fritos que normalmente van rellenos de mermelada
+- **Strudel de manzana** y **Krapfen**, estos últimos unos buñuelos fritos que normalmente van rellenos de mermelada
 - **Tallas de madera** de tradición gardenesa (Val Gardena), bolas de vidrio, velas y artículos de fieltro
 
 La música en directo contribuye al ambiente de la plaza, y las luces lucen en todo su esplendor en cuanto oscurece, algo que a finales de noviembre y en diciembre ocurre ya a media tarde.

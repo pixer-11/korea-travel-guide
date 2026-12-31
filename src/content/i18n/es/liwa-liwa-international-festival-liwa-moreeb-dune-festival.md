@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: liwa-liwa-international-festival-liwa-moreeb-dune-festival
-srcHash: '7a23a4aac9fd'
+srcHash: 'b52d564547ba'
 title: 'Festival Internacional de Liwa (Liwa Moreeb Dune Festival): fechas, entradas y sede (Liwa)'
 description: Las fechas del Festival Internacional de Liwa (Liwa Moreeb Dune Festival) son del 11 de diciembre de 2026 al 2 de enero de 2027. La sede es el desierto que rodea Tal Moreeb, en Liwa, dentro de la región de Al Dhafra (Abu Dabi).
-quickAnswer: Las fechas del Festival Internacional de Liwa (Liwa Moreeb Dune Festival) son del 11 de diciembre de 2026 al 2 de enero de 2027. Su sede es el desierto que rodea Tal Moreeb, en Liwa, dentro de la región de Al Dhafra (Abu Dabi). El Liwa Sports Club organiza el evento y difunde el programa y la información sobre entradas a través de sus propios canales. La mayoría de los visitantes llega en coche desde la ciudad de Abu Dabi, a unas tres horas de trayecto, y se aloja en alguna de las localidades cercanas del oasis de Liwa.
+quickAnswer: Las fechas del Festival Internacional de Liwa (Liwa Moreeb Dune Festival) son del 11 de diciembre de 2026 al 2 de enero de 2027. Su sede es el desierto que rodea Tal Moreeb, en Liwa, dentro de la región de Al Dhafra (Abu Dabi). El Departamento de Cultura y Turismo de Abu Dabi organiza el festival en colaboración con el Liwa Sports Club, encargado del programa de deportes de motor, y otras entidades. La mayoría de los visitantes llega en coche desde la ciudad de Abu Dabi, a unas tres horas de trayecto, y se aloja en alguna de las localidades cercanas del oasis de Liwa.
 faq:
   - q: ¿Cuándo es el Festival Internacional de Liwa 2027?
     a: Las fechas son del 11 de diciembre de 2026 al 2 de enero de 2027. El festival ocupa algo más de tres semanas en el desierto de Liwa, Navidad y Año Nuevo incluidos.
   - q: ¿Dónde se encuentra exactamente la sede?
     a: La sede es el desierto de Liwa, en la región de Al Dhafra (Abu Dabi), con Tal Moreeb como centro. La duna queda a poca distancia en coche al sur de Mezaira'a, la principal localidad del oasis de Liwa.
   - q: ¿Cómo se llega a Tal Moreeb desde Abu Dabi?
-    a: Hay que ir en coche, ya que ningún transporte público llega hasta la duna. Desde la ciudad de Abu Dabi el trayecto dura unas tres horas, pasando por Madinat Zayed y Mezaira'a. La carretera asfaltada hasta la duna es apta para un coche normal.
+    a: Del 10 de diciembre de 2026 al 3 de enero de 2027 se puede viajar de Abu Dabi a Liwa con Etihad Rail y reservar por separado un taxi desde la estación hasta el recinto del festival. El trayecto en coche desde la ciudad de Abu Dabi dura unas tres horas, pasando por Madinat Zayed y Mezaira'a. La carretera asfaltada hasta la duna es apta para un coche normal.
   - q: ¿Quién organiza el festival y dónde se publican el programa y las entradas?
-    a: El organizador es el Liwa Sports Club, y el festival cuenta con el patrocinio del jeque Hamdan bin Zayed Al Nahyan. El club publica en sus propios canales el programa diario y cualquier información sobre acceso o entradas.
+    a: El Departamento de Cultura y Turismo de Abu Dabi organiza el festival en colaboración con el Liwa Sports Club y otras entidades, bajo el patrocinio del jeque Hamdan bin Zayed Al Nahyan. El club se encarga del programa de deportes de motor. En la web del festival figuran el programa y las condiciones de acceso.
   - q: ¿Cuánto tiempo conviene pasar allí?
-    a: La mayoría de quienes llegan desde Abu Dabi o Dubái pasa al menos una noche, ya sea en un hotel de Liwa o acampando cerca de la duna. Ir y volver en el día supone unas seis horas de conducción.
+    a: La mayoría de quienes llegan desde Abu Dabi o Dubái pasa al menos una noche, ya sea en un hotel de Liwa o acampando cerca de la duna. Ir y volver en coche en el día desde Abu Dabi supone unas seis horas de conducción.
 ---
 
 ## Una muralla de arena convertida en pista de carreras
@@ -28,7 +28,7 @@ En esa pendiente reside todo el sentido del festival. Los motores apuntan direct
 
 La edición de 2027, bajo la marca Liwa 2027, abarca un amplio periodo invernal. Sus fechas son del 11 de diciembre de 2026 al 2 de enero de 2027, de modo que incluye la semana de Navidad y el Año Nuevo.
 
-La sede es el desierto de Liwa, en la región de Al Dhafra, con Tal Moreeb como centro. El festival cuenta con el patrocinio del jeque Hamdan bin Zayed Al Nahyan. Su organizador, el Liwa Sports Club, publica en sus propios canales el programa diario y cualquier información sobre acceso o entradas. Allí figuran también los horarios concretos de cada prueba, que cambian de un día a otro a lo largo de las tres semanas.
+La sede es el desierto de Liwa, en la región de Al Dhafra, con Tal Moreeb como centro. El festival cuenta con el patrocinio del jeque Hamdan bin Zayed Al Nahyan. El Departamento de Cultura y Turismo de Abu Dabi organiza el festival en colaboración con el Liwa Sports Club y otras entidades. El club se encarga del programa de deportes de motor. En la web del festival figuran las condiciones de acceso y los horarios concretos de cada actividad, que cambian de un día a otro a lo largo de las tres semanas.
 
 ## Tres semanas de actividad sobre una duna
 
@@ -38,7 +38,7 @@ Quien acuda por primera vez no debería perderse la subida. Los motores rugen en
 
 ## Cómo llegar a Moreeb desde Abu Dabi y Dubái
 
-Al no haber transporte público hasta la duna, el coche resulta imprescindible. Desde la ciudad de Abu Dabi, el viaje hasta Liwa dura unas tres horas por una buena autopista que pasa por Madinat Zayed. Desde Dubái conviene calcular algo más. El último tramo parte de Mezaira'a, la principal localidad de Liwa, y avanza hacia el sur hasta Moreeb.
+Del 10 de diciembre de 2026 al 3 de enero de 2027, el servicio de Etihad Rail entre Abu Dabi y Liwa, con paso por Madinat Zayed, es de cuatro trenes diarios en cada sentido. Reserva por separado un taxi desde la estación de Liwa hasta el recinto del festival. Desde la ciudad de Abu Dabi, el viaje hasta Liwa dura unas tres horas por una buena autopista que pasa por Madinat Zayed. Desde Dubái conviene calcular algo más. El último tramo parte de Mezaira'a, la principal localidad de Liwa, y avanza hacia el sur hasta Moreeb.
 
 - **Vehículo:** la carretera asfaltada hasta la duna es apta para un coche normal. Solo hace falta un 4x4 si se piensa salir del asfalto.
 - **Combustible:** a partir de Madinat Zayed escasean las gasolineras, por lo que la mayoría de los conductores llena el depósito en Mezaira'a.
@@ -60,4 +60,4 @@ Liwa está formada por una cadena de aldeas de oasis, de modo que la oferta hote
 
 Muchos asistentes prescinden por completo del hotel y acampan. Acampar en el desierto junto a la duna es una parte esencial de la cultura del festival. Los fines de semana, la llanura que rodea Moreeb se convierte en un pueblo efímero de tiendas y todoterrenos.
 
-Lo recomendable es dedicar al viaje al menos una noche. Ir y volver en el día desde Abu Dabi supone seis horas al volante a cambio de unas pocas horas sobre la arena. Además, uno se perdería la duna al atardecer, cuando la ladera adquiere un naranja intenso y los motores se van apagando.
+Lo recomendable es dedicar al viaje al menos una noche. Ir y volver en coche en el día desde Abu Dabi supone seis horas al volante a cambio de unas pocas horas sobre la arena. Además, uno se perdería la duna al atardecer, cuando la ladera adquiere un naranja intenso y los motores se van apagando.

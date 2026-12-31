@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: heping-lishan-light-art-festival
-srcHash: 'f37ffcb62fd7'
+srcHash: '5e12fa14764a'
 title: 'Festival de Arte Lumínico de Lishan: fechas, entradas y ubicación (Heping)'
 description: Las fechas del Festival de Arte Lumínico de Lishan son del 5 de diciembre de 2026 al 3 de enero de 2027, en el Área Escénica de Lishan. Este pueblo de montaña del distrito de Heping, en Taichung, se asienta sobre la Carretera Central Transinsular, entre Taichung y Hualien.
-quickAnswer: Las fechas del Festival de Arte Lumínico de Lishan son del 5 de diciembre de 2026 al 3 de enero de 2027. El escenario es el Área Escénica de Lishan, en el distrito de Heping (Taichung), un pueblo de montaña situado sobre la Carretera Central Transinsular, entre Taichung y Hualien. Las condiciones de acceso las fija el organizador. Lishan se encuentra a casi 2.000 metros de altitud, por lo que la mayoría de los visitantes pasa allí la noche y recorre las instalaciones cuando cae la temprana oscuridad invernal.
+quickAnswer: Las fechas del Festival de Arte Lumínico de Lishan son del 5 de diciembre de 2026 al 3 de enero de 2027. El escenario es el Área Escénica de Lishan, en el distrito de Heping (Taichung), un pueblo de montaña situado sobre la Carretera Central Transinsular, entre Taichung y Hualien. Las instalaciones de la plaza de Lishan Guesthouse, el centro de visitantes y el mirador se pueden visitar gratis. Lishan se encuentra a casi 2.000 metros de altitud, por lo que la mayoría de los visitantes pasa allí la noche y recorre las instalaciones cuando cae la temprana oscuridad invernal.
 faq:
   - q: ¿Cuáles son las fechas del Festival de Arte Lumínico de Lishan 2026-27?
-    a: Las fechas son del 5 de diciembre de 2026 al 3 de enero de 2027, en el Área Escénica de Lishan, distrito de Heping (Taichung). El periodo incluye la Navidad y la Nochevieja.
+    a: Las fechas son del 5 de diciembre de 2026 al 3 de enero de 2027, en el Área Escénica de Lishan, distrito de Heping (Taichung). El horario de iluminación es todos los días de 5 de la tarde a 9 de la noche. El periodo incluye la Navidad y la Nochevieja.
   - q: ¿Cómo se llega a Lishan desde Taichung?
-    a: La mayoría de los conductores pasa por Puli y toma la carretera 14A hasta el paso de Wuling; luego desciende a Dayuling y sigue por la carretera 8 hasta Lishan. Desde el terremoto de 1999, el tramo occidental de la carretera 8 más allá de Guguan tiene la circulación restringida. También hay autobuses regionales que pasan por Puli, y desde Yilan se accede por la carretera 7A.
+    a: La mayoría de los conductores pasa por Puli y toma la carretera 14A hasta el paso de Wuling; luego desciende a Dayuling y sigue por la carretera 8 hasta Lishan. Desde el terremoto de 1999, el tramo occidental de la carretera 8 más allá de Guguan tiene la circulación restringida. Las líneas 865 y 865區 de Fengyuan Bus van de Fengyuan a Lishan pasando por Guguan, y desde Yilan se accede por la carretera 7A. En la línea 865 se puede reservar asiento.
   - q: ¿Se puede visitar en una excursión de un día?
     a: Resulta complicado. Las instalaciones se ven de noche, el trayecto por carretera dura varias horas y hay pocos autobuses. La mayoría de los visitantes se aloja en alguna casa de huéspedes de Lishan, en el Hotel Lishan (Lishan Guesthouse), en la Granja Fushoushan o en la Granja Wuling.
   - q: ¿Qué frío hace en diciembre?
@@ -26,28 +26,28 @@ Cada invierno, durante aproximadamente un mes, el Área Escénica de Lishan acog
 
 ## Fechas de la edición 2026-27
 
-El calendario de esta edición abarca del 5 de diciembre de 2026 al 3 de enero de 2027. Ese periodo incluye la Navidad y la Nochevieja, y termina el primer fin de semana de enero.
+Las fechas de esta edición son del 5 de diciembre de 2026 al 3 de enero de 2027. El horario de iluminación es todos los días de 5 de la tarde a 9 de la noche. Ese periodo incluye la Navidad y la Nochevieja, y termina el primer fin de semana de enero.
 
 Al tratarse de un mes completo, no hace falta concentrarlo todo en una sola noche. Los viajeros taiwaneses suelen subir a la montaña los fines de semana y durante las fiestas de Año Nuevo. Quienes prefieren tener el pueblo casi para sí mismos se inclinan por las noches entre semana de diciembre.
 
 ## Entradas y acceso
 
-Las condiciones de acceso las establece el organizador del festival, y es en sus propios anuncios donde se publican.
+Las instalaciones de la plaza de Lishan Guesthouse, el centro de visitantes y el mirador se pueden visitar gratis.
 
 Lishan forma parte del Área Escénica Nacional de las Tres Montañas (Tri-Mountain National Scenic Area), gestionada por la autoridad turística de Taiwán. Los centros de visitantes de la autoridad turística son el lugar habitual para obtener información práctica sobre la zona.
 
 ## Cómo subir a la montaña
 
-Existen tres vías de acceso y ninguna es rápida. Desde el terremoto de Jiji de 1999, el tramo occidental de la carretera 8 más allá de Guguan tiene la circulación restringida, y ese cierre condiciona todas las rutas:
+Existen varias vías de acceso y ninguna es rápida. Desde el terremoto de Jiji de 1999, el tramo occidental de la carretera 8 más allá de Guguan tiene la circulación restringida y está cerrado a los vehículos particulares de los visitantes, lo que condiciona todas las rutas:
 
 - **Desde Taichung en coche:** la mayoría de los conductores pasa por Puli y toma la carretera 14A hasta el paso de Wuling, junto al Hehuanshan. Desde allí se desciende hasta Dayuling y se continúa por la carretera 8 hasta Lishan.
 - **Desde Yilan:** la carretera 7A asciende dejando atrás la Granja Wuling y enlaza con la carretera 8 en Lishan.
 - **Desde Hualien:** el tramo oriental de la carretera 8 sube por la garganta de Taroko. Los desprendimientos y los daños causados por los terremotos la cortan con frecuencia, así que su estado pesa más que en las demás rutas.
-- **En autobús:** hay líneas regionales que llegan a Lishan desde Taichung, normalmente vía Puli, y desde Yilan. Las frecuencias son escasas, y en la mayoría de ellas se puede pagar con la tarjeta EasyCard.
+- **En autobús:** las líneas 865 y 865區 de Fengyuan Bus llegan a Lishan desde Fengyuan, en Taichung, pasando por Guguan. En la línea 865 se puede reservar asiento. También hay autobuses regionales desde Yilan. Las frecuencias son escasas, y en la mayoría de ellas se puede pagar con la tarjeta EasyCard.
 
 Cuente con una larga jornada por carreteras de montaña. Tanto desde Taichung como desde Yilan, lo normal es un ascenso sinuoso de varias horas.
 
-## La oscuridad de las 5 de la tarde
+## Las tardes en la montaña
 
 En diciembre el sol se pone hacia las 5 de la tarde, aunque desaparece tras las crestas antes de esa hora. Toda la temporada del festival coincide con las semanas más oscuras del año. El resultado son largas veladas entre instalaciones iluminadas y un pueblo que se queda en calma poco después de la cena.
 

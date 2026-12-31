@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: venice-venice-new-year-s-concert-teatro-la-fenice
-srcHash: '50b2f5824e71'
+srcHash: '08a2996eae6a'
 title: 'Concierto de Año Nuevo de Venecia (Teatro La Fenice): fechas, entradas y sede (Venecia)'
 description: Las fechas del Concierto de Año Nuevo de Venecia (Teatro La Fenice) son del 29 de diciembre de 2026 al 1 de enero de 2027, y todas las funciones son en el Teatro La Fenice, en el barrio veneciano de San Marco.
-quickAnswer: Las fechas del Concierto de Año Nuevo de Venecia (Teatro La Fenice) son del 29 de diciembre de 2026 al 1 de enero de 2027, y todas las funciones son en el Teatro La Fenice, en el barrio veneciano de San Marco. El propio teatro publica las entradas y el calendario de funciones en teatrolafenice.it. El concierto del día de Año Nuevo lo retransmite la RAI en directo a todo el mundo.
+quickAnswer: Las fechas del Concierto de Año Nuevo de Venecia (Teatro La Fenice) son del 29 de diciembre de 2026 al 1 de enero de 2027, y todas las funciones son en el Teatro La Fenice, en el barrio veneciano de San Marco. El propio teatro publica las entradas y el calendario de funciones en teatrolafenice.it. La retransmisión en directo del concierto del día de Año Nuevo en Rai 1 es a partir de las 12:20.
 faq:
   - q: ¿Cuáles son las fechas del Concierto de Año Nuevo de Venecia 2026-27?
-    a: Las fechas son del 29 de diciembre de 2026 al 1 de enero de 2027, repartidas en varias funciones, todas en el Teatro La Fenice. La función del 1 de enero la retransmite la RAI en directo a todo el mundo.
+    a: Las fechas son del 29 de diciembre de 2026 al 1 de enero de 2027, repartidas en varias funciones, todas en el Teatro La Fenice. La función del 1 de enero en el teatro es a las 11:15, bastante antes del comienzo de la retransmisión en directo de Rai 1, a las 12:20.
   - q: ¿Dónde se venden las entradas?
     a: Las vende directamente el Teatro La Fenice. La página oficial del evento en teatrolafenice.it recoge el calendario, las categorías de localidades y los enlaces de venta, y allí se publican los precios vigentes.
   - q: ¿Cómo se llega al Teatro La Fenice?
@@ -26,9 +26,9 @@ Por fuera tiene un aspecto discreto. Su pálida fachada neoclásica da a una peq
 
 ## La edición 2026-27: cuatro días y un mismo programa
 
-Las fechas de esta edición son del 29 de diciembre de 2026 al 1 de enero de 2027. A lo largo de esos cuatro días se suceden varias funciones, y en todas ellas el Teatro La Fenice ejerce a la vez de organizador y de sede.
+Las fechas de esta edición son del 29 de diciembre de 2026 al 1 de enero de 2027. Las funciones son el 29 de diciembre a las 20:00, el 30 de diciembre a las 17:00, el 31 de diciembre a las 16:00 y el 1 de enero a las 11:15. La apertura de puertas es 45 minutos antes de cada función y quienes lleguen tarde deben esperar en el vestíbulo hasta la primera pausa en la que se permita el acceso. En todas las funciones el Teatro La Fenice ejerce a la vez de organizador y de sede.
 
-La función del 1 de enero es la que la RAI retransmite en directo a todo el mundo. Para muchos italianos forma parte del día de Año Nuevo tanto como la comida que viene después. En las funciones de diciembre, el público de la sala escucha el mismo concierto sin cámaras de por medio; por eso suelen preferirlas quienes valoran más la música que la ocasión.
+El inicio de la retransmisión en directo de Rai 1 el 1 de enero es a las 12:20, más de una hora después del comienzo del concierto. Para muchos italianos forma parte del día de Año Nuevo tanto como la comida que viene después. Las funciones de diciembre permiten disfrutar del mismo programa antes del día de Año Nuevo. Suelen preferirlas quienes valoran más la música que la ocasión.
 
 ## Dónde se venden las entradas
 
@@ -74,7 +74,7 @@ Los venecianos viven este concierto como un acontecimiento. En la platea y los p
 
 Algunas costumbres contribuyen a que la velada transcurra sin contratiempos:
 
-- **Abrigos:** los abrigos gruesos de invierno se dejan en el guardarropa, porque en los palcos y las filas el espacio es reducido.
+- **Guardarropa.** Los abrigos gruesos de invierno se dejan en el guardarropa, porque en los palcos y las filas el espacio es reducido. También es obligatorio dejar allí los paraguas, las maletas, los bolsos y otros objetos voluminosos.
 - **Etiqueta en el palco:** quienes comparten palco se turnan con cortesía, y quien ocupa los asientos delanteros los cede durante una o dos piezas.
 - **Aplausos:** el público italiano aplaude después de las arias y entre pieza y pieza. Las palmas rítmicas se reservan para "Libiamo".
 - **Móviles:** es habitual fotografiar la sala antes del comienzo, pero grabar mientras suena la música no está bien visto.

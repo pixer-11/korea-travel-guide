@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-green-bazaar
-srcHash: '667b03b09e31'
+srcHash: 'c283b195c86f'
 title: 'Bazar Verde (Green Bazaar): guía de viaje de Almaty (4.3★)'
 description: El Bazar Verde, en Zhibek Zholy 53, es el gran mercado cubierto de productores de Almaty; abre de martes a domingo de 9:00 a 19:00 y cierra los lunes. 4.3★ (39,099 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En Zhibek Zholy 53 se encuentra el Bazar Verde (Green Bazaar), el gran mercado cubierto de productores de Almaty. Abre de martes a domingo de 9:00 a 19:00 y cierra los lunes. Merece la pena por los frutos secos, la fruta deshidratada, las especialidades de carne de caballo y las ensaladas al estilo coreano. Calcule una o dos horas para recorrerlo. Los fines de semana conviene evitar la franja de 11:00 a 18:00, que es cuando hay más gente.
@@ -20,13 +20,15 @@ faq:
 
 ## Bajo la alta cubierta
 
-Aquí los albaricoques lucen una docena de tonos de naranja distintos. Se apilan en pirámides junto a nueces, pasas y fruta confitada, y esa es la estampa de casi todos los mostradores del recorrido. El Bazar Verde (Green Bazaar) ocupa una única nave cubierta de techo alto, bajo el cual se extienden largas hileras de puestos y mesas donde se vende carne, verdura y fruta deshidratada.
+Aquí los albaricoques lucen una docena de tonos de naranja distintos. Se apilan en pirámides junto a nueces, pasas y fruta confitada, y esa es la estampa de casi todos los mostradores del recorrido. El Bazar Verde (Green Bazaar) cuenta con varios pabellones, entre ellos uno independiente para el invierno. Bajo la alta cubierta se extienden largas hileras de puestos y mesas donde se vende carne, verdura y fruta deshidratada.
 
-En ruso los vecinos lo llaman Zelyony Bazar, y en kazajo, Kok Bazar. Figura entre los lugares con más reseñas de la ciudad, y muchos habitantes de Almaty siguen haciendo aquí la compra semanal. No espere estar solo: se trata de un mercado en plena actividad que, además, aparece en la lista de casi todos los visitantes.
+En ruso los vecinos lo llaman Zelyony Bazar, y en kazajo, Kok Bazar. Figura entre los lugares más conocidos de la ciudad, y muchos habitantes de Almaty siguen haciendo aquí la compra semanal. No espere estar solo: se trata de un mercado en plena actividad que, además, aparece en la lista de casi todos los visitantes.
+
+El mercado se está reconstruyendo por fases y está previsto que las obras terminen en 2028. Mientras tanto, el mercado no cierra por completo. Encontrará andamios en algunas partes del exterior y algunos puestos en nuevos emplazamientos.
 
 ## Cómo orientarse entre los puestos
 
-La nave se divide en zonas, y moverse resulta más sencillo en cuanto se sabe qué ofrece cada una. Esto es lo que no debe perderse:
+El mercado se divide en zonas, y moverse resulta más sencillo en cuanto se sabe qué ofrece cada una. Esto es lo que no debe perderse:
 
 - **Fruta deshidratada y frutos secos:** albaricoques, higos, dátiles, pasas, almendras y pistachos, amontonados en grandes pilas y vendidos al peso.
 - **Kurt:** este tentempié kazajo consiste en unas bolitas pequeñas y duras de queso seco y salado que aguantan meses en la maleta.
@@ -35,7 +37,7 @@ La nave se divide en zonas, y moverse resulta más sencillo en cuanto se sabe qu
 - **Lácteos:** si le apetece probar algo nuevo, busque el kumys (leche de yegua fermentada) y el shubat (leche de camella fermentada).
 - **Miel y especias:** tarros de miel de montaña y mezclas de especias a granel para el plov y otros platos de arroz.
 
-Quien visita la nave por primera vez suele quedarse impresionado sobre todo con los mostradores de carne. Las piezas enteras cuelgan o reposan sobre tableros al aire libre, y los carniceros cortan a demanda. Si es usted aprensivo, empiece por los pasillos de frutas y verduras.
+Quien visita el mercado por primera vez suele quedarse impresionado sobre todo con los mostradores de carne. Las piezas enteras cuelgan o reposan sobre tableros al aire libre, y los carniceros cortan a demanda. Si es usted aprensivo, empiece por los pasillos de frutas y verduras.
 
 ## Probar antes de comprar
 

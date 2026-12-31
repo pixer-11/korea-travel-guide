@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: hamburg-planten-un-blomen
-srcHash: '0b340d454dcd'
+srcHash: '4fbd29b1daaf'
 title: 'Planten un Blomen: guía de viaje de Hamburgo (4.8★)'
-description: En pleno centro de Hamburgo, entre la estación de Dammtor y los pabellones feriales de la Messe, se extiende Planten un Blomen, un parque público de acceso gratuito que abre todos los días de 7 de la mañana a 11 de la noche. Con 4.8★ (26,977 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: En pleno centro de Hamburgo, entre la estación de Dammtor y los pabellones feriales de la Messe, se extiende Planten un Blomen, un parque público de acceso gratuito que abre todos los días de 7 de la mañana a 11 de la noche. De día merecen la visita el Jardín Japonés con su casa de té, la rosaleda y los invernaderos tropicales. En verano conviene quedarse hasta que anochece para ver los conciertos de agua y luz sobre el Parksee.
+description: En pleno centro de Hamburgo, entre la estación de Dammtor y los pabellones feriales de la Messe, se extiende Planten un Blomen, un parque público de acceso gratuito que abre todos los días a las 7 de la mañana. Con 4.8★ (26,977 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
+quickAnswer: En pleno centro de Hamburgo, entre la estación de Dammtor y los pabellones feriales de la Messe, se extiende Planten un Blomen, un parque público de acceso gratuito que abre todos los días a las 7 de la mañana. Cierra a las 8 de la tarde de octubre a marzo, a las 10 de la noche en abril y a las 11 de la noche de mayo a septiembre. De día merecen la visita el Jardín Japonés con su casa de té y la rosaleda. En verano conviene quedarse hasta que anochece para ver los conciertos de agua y luz sobre el Parksee.
 faq:
   - q: ¿Cuál es el horario de Planten un Blomen?
-    a: El parque abre a diario de 7 de la mañana a 11 de la noche, con el mismo horario los siete días de la semana. Algunos de sus atractivos, como los invernaderos o la casa de té, tienen horarios propios que conviene consultar aparte.
+    a: El parque abre a diario a las 7 de la mañana. Cierra a las 8 de la tarde de octubre a marzo, a las 10 de la noche en abril y a las 11 de la noche de mayo a septiembre. La zona de Große Wallanlagen cierra a las 10 de la noche de octubre a abril. La casa de té tiene su propio horario. Los invernaderos de Dammtor están cerrados por importantes obras de renovación y aún no se ha anunciado la fecha de reapertura.
   - q: ¿Cuál es la estación más cercana a Planten un Blomen?
     a: La más próxima a la entrada este y a los invernaderos es la estación de Dammtor, donde paran el S-Bahn y los trenes regionales. También queda cerca Stephansplatz (U1). Para ir al Jardín Japonés y al Parksee, lo más práctico es Messehallen (U2), en el lado oeste.
   - q: ¿Cuándo pueden verse los conciertos de agua y luz?
     a: Se celebran cada noche en el Parksee desde finales de primavera hasta principios de otoño. Como empiezan al caer la noche, la hora de inicio varía a lo largo de la temporada. El calendario actualizado figura en la web oficial del parque. Si quiere sentarse en las gradas, llegue con antelación.
   - q: ¿Cuánto tiempo hay que dedicar a Planten un Blomen?
-    a: Para recorrer los invernaderos, el Jardín Japonés y el lago bastan unas dos horas. Si a eso se suma un concierto de verano, una ceremonia del té o el espectáculo de fuentes, reserve media jornada o una tarde-noche completa.
+    a: Para recorrer la rosaleda, el Jardín Japonés y el lago bastan unas dos horas. Si a eso se suma un concierto de verano, una ceremonia del té o el espectáculo de fuentes, reserve media jornada o una tarde-noche completa.
   - q: ¿Qué hay cerca de Planten un Blomen?
     a: La Heinrich-Hertz-Turm y los pabellones de la Messe lindan con el lado oeste del parque. Desde el extremo de Dammtor se puede llegar a pie a los lagos del Alster y al Ayuntamiento de Hamburgo (Rathaus).
 ---
 
-En bajo alemán, Planten un Blomen significa «plantas y flores», un nombre bastante fiel para este parque que ocupa una larga franja de las antiguas murallas de Hamburgo. Entre parterres, estanques e invernaderos se suceden las praderas de césped, y en el extremo occidental se alza la Heinrich-Hertz-Turm, la torre de televisión de la ciudad. Pocos espacios verdes de Alemania acumulan tantas reseñas, algo que se nota cualquier tarde de buen tiempo.
+En bajo alemán, Planten un Blomen significa «plantas y flores», un nombre bastante fiel para este parque que ocupa una larga franja de las antiguas murallas de Hamburgo. Entre parterres, estanques e invernaderos se suceden las praderas de césped, y en el extremo occidental se alza la Heinrich-Hertz-Turm, la torre de televisión de la ciudad. En las tardes cálidas, el parque se llena de visitantes.
 
 ## Un parque sobre las antiguas murallas
 
@@ -31,7 +31,7 @@ Si se entra por Dammtor, al este, los caminos pasan junto a los invernaderos del
 Más que intentar verlo todo, es preferible elegir dos o tres zonas. Estas son las más destacadas:
 
 - **Jardín Japonés:** faroles de piedra, grava rastrillada, un arroyo y una casa de té de madera. En los meses cálidos se celebran ceremonias del té, cuyas fechas se anuncian en la web oficial del parque.
-- **Invernaderos tropicales:** junto al extremo de Dammtor, albergan palmeras, cactus y plantas subtropicales. Son un buen refugio cuando el cielo de Hamburgo amanece gris.
+- **Invernaderos tropicales:** los invernaderos de cristal cercanos a Dammtor están cerrados por importantes obras de renovación y aún no se ha anunciado la fecha de reapertura.
 - **Rosaleda:** parterres de trazado clásico con multitud de variedades, que lucen en todo su esplendor desde finales de primavera hasta entrado el verano.
 - **Parksee:** el lago central, rodeado de gradas escalonadas, donde tienen lugar los espectáculos nocturnos de fuentes.
 - **Pabellón de música:** acoge conciertos gratuitos al aire libre durante toda la temporada estival.
@@ -41,9 +41,9 @@ Más que intentar verlo todo, es preferible elegir dos o tres zonas. Estas son l
 
 Las noches de verano son el mayor reclamo del parque. Desde finales de primavera hasta principios de otoño, los surtidores del Parksee suben y bajan al compás de música grabada mientras luces de colores se reflejan en el agua. Estos conciertos de agua y luz comienzan cuando ya ha oscurecido, de modo que la hora de inicio se adelanta conforme avanza la temporada. Antes de organizar la velada, consulte el calendario vigente.
 
-Las gradas que rodean el lago se llenan mucho antes del comienzo. Lleve una chaqueta, porque en Hamburgo refresca por la noche incluso en julio. Como el parque cierra a diario a las 11 de la noche, después hay tiempo de sobra para salir sin prisas.
+Las gradas que rodean el lago se llenan mucho antes del comienzo. Lleve una chaqueta, porque en Hamburgo refresca por la noche incluso en julio. Como de mayo a septiembre el parque cierra a las 11 de la noche, después hay tiempo de sobra para salir sin prisas.
 
-En invierno el ambiente es otro. En la zona de Wallanlagen suele instalarse una pista de hielo al aire libre, y los invernaderos pasan a ser el rincón más cálido del parque.
+En invierno el ambiente es otro. En la zona de Wallanlagen suele instalarse una pista de hielo al aire libre.
 
 ## Tres accesos posibles
 
@@ -70,4 +70,4 @@ Conviene saber un poco de alemán: para consultar los horarios del espectáculo,
 
 ## Cuánto tiempo dedicarle
 
-Dar una vuelta tranquila por los invernaderos, el Jardín Japonés y el Parksee lleva unas dos horas. Si se añade un concierto, una ceremonia del té o el espectáculo nocturno de fuentes, la visita se convierte en media jornada o en una tarde-noche entera. De mayo a septiembre los parterres están en plena floración y el programa de actividades alcanza su punto álgido. Aun así, los invernaderos justifican también una visita fuera de temporada.
+Dar una vuelta tranquila por la rosaleda, el Jardín Japonés y el Parksee lleva unas dos horas. Si se añade un concierto, una ceremonia del té o el espectáculo nocturno de fuentes, la visita se convierte en media jornada o en una tarde-noche entera. De mayo a septiembre los parterres están en plena floración y el programa de actividades alcanza su punto álgido. En invierno, busque la pista de hielo al aire libre en la zona de Wallanlagen.

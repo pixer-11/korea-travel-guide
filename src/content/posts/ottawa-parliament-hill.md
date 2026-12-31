@@ -38,45 +38,21 @@ place:
 tags:
   - ottawa
   - top attraction
-quickAnswer: >-
-  Parliament Hill sits on Wellington Street in downtown Ottawa, on a limestone
-  bluff above the Ottawa River, a short walk from Parliament station on O-Train
-  Line 1. The grounds are open to walk, and guided tours of the working
-  Parliament buildings need a timed ticket, so book on the official Parliament
-  of Canada visitor site before you go. Give it 2–3 hours, and arrive early in
-  summer if you want a spot for the Changing of the Guard.
+quickAnswer: Parliament Hill sits on Wellington Street in downtown Ottawa, on a limestone bluff above the Ottawa River, a short walk from Parliament station on O-Train Line 1. The grounds are open to walk, and guided tours of the working Parliament buildings need a timed ticket, so book on the official Parliament of Canada visitor site before you go. Give it 2–3 hours, and arrive early on a summer morning between Thursday and Sunday if you want a spot for the full Changing of the Guard parade.
 faq:
   - q: How do I get to Parliament Hill by public transit?
-    a: >-
-      Take O-Train Line 1 to Parliament station, which is a short walk south of
-      the Hill on Wellington Street. Lyon station, one stop west, is also close.
-      From the ByWard Market it's about a ten-minute walk across the Rideau
-      Canal.
+    a: Take O-Train Line 1 to Parliament station, which is a short walk south of the Hill on Wellington Street. Lyon station, one stop west, is also close. From the ByWard Market it's about a ten-minute walk across the Rideau Canal.
   - q: Can I go inside Centre Block?
-    a: >-
-      Centre Block has been closed since 2019 for a long renovation expected to
-      run into the 2030s. For now, tours visit the House of Commons in West
-      Block and the Senate in the Senate of Canada Building. Book a timed ticket
-      on the official Parliament of Canada visitor site.
+    a: Centre Block has been closed since 2019 for a long renovation expected to run into the 2030s. For now, tours visit the House of Commons in West Block and the Senate in the Senate of Canada Building. Book a timed ticket on the official Parliament of Canada visitor site.
   - q: How long should I spend at Parliament Hill?
-    a: >-
-      Allow around 2–3 hours for a guided tour, a walk round the grounds and the
-      view over the Ottawa River from behind the Library of Parliament. Add an
-      hour if you also want to see the Rideau Canal locks and Major's Hill Park.
+    a: Allow around 2–3 hours for a guided tour and a walk round the grounds. The path and stairs behind Centre Block are closed until spring 2027. Add an hour if you also want to see the Rideau Canal locks and Major's Hill Park.
   - q: When is the Changing of the Guard?
-    a: >-
-      It takes place on the front lawn on summer mornings, roughly late June to
-      late August. Dates and start times can change each year, so check the
-      official ceremonial schedule and come early for a view from the rope.
+    a: On summer mornings, roughly late June to late August, the full parade takes place on the front lawn from Thursday to Sunday, with band performances from Monday to Wednesday. Dates and start times can change each year, so check the official ceremonial schedule and come early for a view from the rope.
   - q: What should I know about security?
-    a: >-
-      Everyone entering the buildings goes through airport-style screening at
-      the Visitor Welcome Centre in front of West Block. Leave large bags and
-      sharp items behind, and arrive before your tour time so the screening line
-      doesn't make you late.
+    a: For House of Commons tours, go through security at the Visitor Welcome Centre in front of West Block. For Senate tours, go through security at the Senate of Canada Building at 2 Rideau Street. Leave large bags and sharp items behind, and arrive before your tour time so the screening line doesn't make you late.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-21'
+updatedDate: '2026-12-31'
 ---
 
 Start on Wellington Street and look up the lawn. Three Gothic Revival blocks of rough sandstone face you, with green copper roofs and pointed windows. The Peace Tower rises from the middle of the central building. Behind them, out of sight, the ground drops away in a cliff to the Ottawa River, and Quebec sits on the far bank.
@@ -89,12 +65,12 @@ The layout is simple once you know it. Centre Block holds the Peace Tower. West 
 
 Most of what you see dates from after 1916, when fire destroyed the original Centre Block. The Library of Parliament survived it. That's the round, many-sided building at the back with the conical roof, and its iron doors were closed in time to save it. The Peace Tower went up as part of the rebuild and was finished in 1927.
 
-Things to find on the lawn and grounds:
+Things to find on the Hill and nearby:
 
 - **The Centennial Flame**, lit for Canada's 100th birthday in 1967, burning above a fountain ringed with provincial and territorial shields
-- **The Peace Tower clock and carillon**, a set of bells you can hear across downtown during recitals
-- **"Women Are Persons!"**, the Famous Five monument honouring the campaign that got women recognised as persons under Canadian law
-- **The statues of prime ministers and monarchs** set along the paths behind the buildings, looking out over the river
+- **The Peace Tower clock and carillon**, whose bells are under restoration as part of the Centre Block project
+- **"Women Are Persons!"**, the Famous Five monument honouring the campaign that got women recognised as persons under Canadian law, temporarily near the Senate of Canada Building
+- **The statues of prime ministers and monarchs** along the paths behind the buildings, bearing in mind that the path behind Centre Block is closed until spring 2027
 
 ## The scaffolding years
 
@@ -108,25 +84,25 @@ So a tour today shows you a working, temporary Parliament. Ask at the welcome ce
 
 Getting in takes a ticket and a security check. Tours are free, but they run on timed tickets, and summer slots fill up. Reserve on the official Parliament of Canada visitor site rather than turning up and hoping.
 
-The entrance is the Visitor Welcome Centre, built below ground in front of West Block. Screening works like an airport, so leave large bags and anything sharp at your hotel. Turn up before your tour time so the line at the scanners doesn't cut into it. Tours are offered in English and French; choose the language when you book.
+For House of Commons tours, enter through the Visitor Welcome Centre, built below ground in front of West Block. For Senate tours, go to the Senate of Canada Building at 2 Rideau Street. Screening works like an airport, so leave large bags and anything sharp at your hotel. Turn up before your tour time so the line at the scanners doesn't cut into it. Tours are offered in English and French; choose the language when you book.
 
-To watch MPs at work, the public galleries are open for Question Period on sitting days. The House calendar on the official site shows when Parliament is sitting, and it doesn't sit during summer recess.
+You can watch MPs at work from the public galleries during Question Period on sitting days. The House calendar on the official site shows when Parliament is sitting, and it doesn't sit during summer recess.
 
 Behaviour inside is formal. Photography rules change by room, so follow what the guide says. Staff and guards answer in English or French, and a "bonjour" at the start goes down well in this bilingual city.
 
 ## Mornings with the Ceremonial Guard
 
-The lawn has its own summer ritual. From late June to late August, the Changing of the Guard takes place on the front lawn on summer mornings. Soldiers in red tunics and bearskin hats march up Wellington Street with a band and do the ceremony on the grass.
+The lawn has its own summer ritual. From roughly late June to late August, the full Changing of the Guard parade takes place on the front lawn on Thursday to Sunday mornings, with band performances from Monday to Wednesday. Soldiers in red tunics and bearskin hats march up Wellington Street with a band and do the ceremony on the grass.
 
 It draws a crowd. People line the rope early and the front row goes first, so come well before the start if you want a clear view. Check the Canadian Armed Forces ceremonial schedule for this year's dates and start time, as both can shift.
 
-Canada Day, 1 July, is another story. The Hill becomes the centre of the national celebrations, with security perimeters and very large crowds. Come for the atmosphere, not for a quiet look at the architecture.
+Canada Day, 1 July, is another story. The main national celebrations can take place elsewhere in Ottawa, so check the Canada Day programme before heading to the Hill. Come for the atmosphere, not for a quiet look at the architecture.
 
 ## When to come and how long to stay
 
 Hours for the grounds and tours shift through the year and depend on the parliamentary calendar. The official visitor site has this month's schedule, so check it before you set off.
 
-Allow around 2–3 hours for a tour, a loop of the grounds and a stop at the back of the Library to look over the river. Late spring and early autumn are mild and easier than July. In winter the lawn is snowy and calm, and the buildings look sharp against the white.
+Allow around 2–3 hours for a tour and a walk round the grounds. The path and stairs behind Centre Block are closed until spring 2027, and the Summer Pavilion and surrounding area are closed until summer 2027. Late spring and early autumn are mild and easier than July. In winter the lawn is snowy and calm, and the buildings look sharp against the white.
 
 ## Getting there on foot and by train
 
@@ -143,6 +119,6 @@ From there:
 - **Major's Hill Park**, across the canal, has the classic view back at the Library and the Peace Tower
 - **The National Gallery of Canada**, with Maman, the giant spider sculpture, out front
 - **The ByWard Market**, for lunch after your tour
-- **The Terry Fox statue**, across Wellington Street, facing the Hill
+- **The Terry Fox statue**, on Sparks Street
 
 If you only have time for one extra stop, walk to Major's Hill Park. It gives you the clearest look at the back of the Hill, the side the front lawn doesn't show you.

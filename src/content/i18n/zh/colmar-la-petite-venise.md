@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: colmar-la-petite-venise
-srcHash: 'f6fba3c3a49c'
+srcHash: '7de3a1f4bd7d'
 title: 小威尼斯区(La Petite Venise):科尔马旅游指南(4.7★)
 description: 小威尼斯区是科尔马(Colmar)老城中运河纵横的街区，最适合沿着鱼市码头(Quai de la Poissonnerie)步行游览，或乘坐平底船游船观光。4.7★(58,465条评价)。游客怎么说、开放时间与实用贴士。
 quickAnswer: 小威尼斯区是科尔马老城中运河纵横的街区，最适合沿着鱼市码头(Quai de la Poissonnerie)步行游览，或乘坐平底船游船观光。这里全天全年开放，街区本身无需门票——只需选择清晨或晚饭后前往，以避开中午时段聚集的人潮。
@@ -15,7 +15,7 @@ faq:
   - q: 需要提前预订游船吗?
     a: 并非总是强制要求，但在旺季(春季至夏季周末，以及12月的圣诞市集期间)建议提前预订，因为中午时段很快就会排起长队。
   - q: 附近有哪些景点适合一起游览?
-    a: 科尔马大教堂(圣马丁教堂,Collégiale Saint-Martin)、恩特林登博物馆(Musée Unterlinden)以及室内市场(Marché Couvert),都在步行10-15分钟范围内。
+    a: 圣马丁教堂(Collégiale Saint-Martin)、恩特林登博物馆(Musée Unterlinden)以及室内市场(Marché Couvert),都在步行10-15分钟范围内。
 ---
 
 ## 为什么值得一去
@@ -28,7 +28,7 @@ faq:
 
 小威尼斯区位于科尔马市中心，从科尔马火车站(SNCF)步行前往约需15-20分钟。
 
-朝大教堂方向走，沿路留意"Petite Venise"的指示牌。当街道豁然开朗、进入昔日鱼市码头(Quai de la Poissonnerie)时，便是到了。
+朝圣马丁教堂(Collégiale Saint-Martin)方向走，沿路留意"Petite Venise"的指示牌。当街道豁然开朗、进入昔日鱼市码头(Quai de la Poissonnerie)时，便是到了。
 
 自驾前来的话，可将车停在拉普广场(Place Rapp)或大教堂广场(Place de la Cathédrale)附近的付费停车场，再步行进入，因为街区内部小巷仅供行人通行。
 
@@ -47,11 +47,9 @@ faq:
 
 ## 用餐推荐
 
-与街区同名的餐厅La Petite Venise就坐落在水边，设有庭院，供应偏意式风格的时令菜肴，并提供啤酒和葡萄酒。
+想在水边歇歇脚，不妨在运河边的咖啡馆露台坐坐，慢慢品一杯咖啡或阿尔萨斯葡萄酒。
 
-这里定位高端，并非快速用餐之处，但木梁装饰、运河景致，加上日落后烛光摇曳的氛围，值得在科尔马专程安排一顿正餐来体验。
-
-晚间用餐建议提前预订，临水的桌位很快就会被游客和前来庆祝纪念日的当地人订满。
+从码头步行到室内市场(Marché Couvert)也只需10-15分钟。
 
 ## 最佳游览时间
 

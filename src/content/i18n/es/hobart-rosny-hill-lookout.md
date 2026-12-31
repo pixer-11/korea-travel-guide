@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-rosny-hill-lookout
-srcHash: '28de97266bf2'
+srcHash: '91ab723ebf81'
 title: 'Mirador de Rosny Hill: guía de viaje de Hobart (4.5★)'
 description: 'En la orilla oriental de Hobart, en Rosny, se alza el mirador de Rosny Hill (Rosny Hill Lookout), una colina de acceso libre con vistas al oeste sobre el río Derwent, la ciudad, el puente Tasman y kunanyi/monte Wellington. 4.5★ (1,091 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la orilla oriental de Hobart, en el barrio de Rosny, se alza el mirador de Rosny Hill (Rosny Hill Lookout), una colina de acceso libre. Desde ella se contemplan hacia el oeste el río Derwent, la ciudad, el puente Tasman y kunanyi/monte Wellington. Los momentos más tranquilos suelen ser de 7am–8am entre semana y de 7am–11am los fines de semana, mientras que los sábados y domingos la afluencia sigue siendo alta desde las 11am hasta bien entrada la noche.
@@ -28,7 +28,7 @@ La colina es una reserva de monte nativo situada en el límite de los barrios re
 
 ## Cómo subir a Rosny Hill
 
-El mirador se encuentra justo al otro lado del puente Tasman respecto al centro de Hobart. Google indica la dirección 49 Leura St, Rosny TAS 7018. En coche, el trayecto desde el centro es breve: basta con cruzar el puente en dirección este por la autopista Tasman (Tasman Highway) y seguir las indicaciones colina arriba.
+El mirador se encuentra justo al otro lado del puente Tasman respecto al centro de Hobart. La dirección es 49 Leura St, Rosny TAS 7018. En coche, el trayecto desde el centro es breve: basta con cruzar el puente en dirección este por la autopista Tasman (Tasman Highway) y seguir las indicaciones colina arriba.
 
 Si no se dispone de coche, se puede tomar un autobús de Metro Tasmania hasta el intercambiador de Rosny Park, junto al centro comercial Eastlands. Desde allí se sube a pie hasta la cima. La pendiente es constante más que empinada, pero conviene reservar tiempo para la subida y llevar agua.
 
@@ -48,7 +48,7 @@ Para lo que es habitual en Hobart, se trata de un rincón poco conocido, pero au
 
 Es preferible no llegar después de las 11am un sábado o un domingo. A partir de esa hora, y hasta las 11pm, suele haber mucha gente: el aparcamiento se llena y la zona de observación se abarrota. Las puestas de sol del fin de semana caen dentro de ese intervalo, así que, para disfrutar de esa luz con menos público, lo más aconsejable es venir una tarde entre semana.
 
-## Subir a la colina sin las aglomeraciones del fin de semana
+## Consejos prácticos para visitar el mirador
 
 Algunas costumbres facilitan la visita:
 

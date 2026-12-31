@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: callao-tour-del-miedo-nocturno-fortaleza-real-felipe
-srcHash: '8f80c750e0f6'
+srcHash: '63f211c36003'
 title: 'Tour del Miedo Nocturno – Fortaleza Real Felipe: fechas, entradas y recinto (Callao)'
 description: El Tour del Miedo Nocturno – Fortaleza Real Felipe es un recorrido de terror nocturno y de temporada por el interior de la Fortaleza del Real Felipe, en el Callao. Las fechas de esta edición van del 7 de diciembre de 2026 al 30 de enero de 2027.
-quickAnswer: El Tour del Miedo Nocturno – Fortaleza Real Felipe es un recorrido de terror nocturno y de temporada por el interior de la Fortaleza del Real Felipe, en el Callao. Las fechas de esta edición van del 7 de diciembre de 2026 al 30 de enero de 2027. Tanto las entradas como los detalles de cada sesión nocturna corren a cargo del organizador del evento. Desde Miraflores o Barranco, la mayoría de los visitantes llega en un taxi por aplicación directamente hasta la puerta de la fortaleza, en la plaza Independencia.
+quickAnswer: El Tour del Miedo Nocturno – Fortaleza Real Felipe es un recorrido de terror nocturno y de temporada por el interior de la Fortaleza del Real Felipe, en el Callao. Las fechas de esta edición van del 7 de diciembre de 2026 al 30 de enero de 2027. Las entradas se compran a través de Teleticket y después hay que registrarse por WhatsApp con el organizador, Reservaciones Perú EIRL. Desde Miraflores o Barranco, la mayoría de los visitantes llega en un taxi por aplicación directamente hasta la puerta de la fortaleza, en la plaza Independencia.
 faq:
   - q: ¿Cuáles son las fechas del Tour del Miedo Nocturno en la Fortaleza Real Felipe?
-    a: Las fechas de esta edición van del 7 de diciembre de 2026 al 30 de enero de 2027. Se trata de un evento nocturno en la Fortaleza del Real Felipe, en el Callao, y los horarios de cada sesión dependen del organizador.
+    a: Las fechas de esta edición van del 7 de diciembre de 2026 al 30 de enero de 2027. Se trata de un evento nocturno en la Fortaleza del Real Felipe, en el Callao. El punto de encuentro del grupo es la puerta de la fortaleza, entre las 5:30pm y las 6pm según la entrada, y la hora de finalización del recorrido es a las 8pm. Confirme la hora de encuentro con el organizador y llegue 20 minutos antes para registrarse.
   - q: ¿Dónde se encuentra exactamente la Fortaleza del Real Felipe?
     a: En la plaza Independencia del Callao, cerca de la península de La Punta. Desde Miraflores hay entre 30 y 45 minutos en coche, según el tráfico.
   - q: ¿Cuál es la forma más segura de llegar de noche?
@@ -26,7 +26,7 @@ Dos torreones circulares, el Torreón del Rey y el Torreón de la Reina, articul
 
 ## Fechas y escenario
 
-Las fechas del Tour del Miedo Nocturno en esta edición van del **7 de diciembre de 2026 al 30 de enero de 2027**. Coinciden, por tanto, con el verano limeño, cuando las noches son templadas y sopla la brisa del Pacífico. Los horarios de las sesiones y la venta de entradas dependen del organizador, no de la taquilla diurna del museo de la fortaleza.
+Las fechas del Tour del Miedo Nocturno en esta edición van del **7 de diciembre de 2026 al 30 de enero de 2027**. Coinciden, por tanto, con el verano limeño, cuando las noches son templadas y sopla la brisa del Pacífico. Las entradas se venden a través de Teleticket y no en la taquilla diurna del museo de la fortaleza. Una vez hecha la compra, debe registrarse con el organizador, Reservaciones Perú EIRL, por WhatsApp en el +51 983 025 268, indicando su nombre completo, la fecha del recorrido y un teléfono de contacto. A los visitantes peruanos se les pide el DNI, así que, si es extranjero, pregunte qué documento de identidad necesita. La entrada solo es válida para la fecha elegida y, si pierde el recorrido, no se admiten devoluciones ni cambios de fecha.
 
 Durante el día, el fuerte alberga el Museo del Ejército, gestionado por el Ejército del Perú, de modo que el recorrido discurre por un auténtico recinto militar y no por un decorado. Estos son los espacios que se atraviesan:
 
@@ -36,7 +36,7 @@ Durante el día, el fuerte alberga el Museo del Ejército, gestionado por el Ej�
 
 ## Cómo llegar de noche a la plaza Independencia
 
-La fortaleza se alza en la plaza Independencia del Callao, muy cerca de la península de La Punta. Desde Miraflores, el trayecto suele durar entre 30 y 45 minutos, según cómo esté el tráfico en la avenida Costanera o en la avenida La Marina. Como el Aeropuerto Internacional Jorge Chávez también se encuentra en el Callao, es posible combinar el recorrido con una llegada tardía o con la última noche en Lima.
+La fortaleza se alza en la plaza Independencia del Callao, muy cerca de la península de La Punta. Desde Miraflores, el trayecto suele durar entre 30 y 45 minutos, según cómo esté el tráfico en la avenida Costanera o en la avenida La Marina. Como el Aeropuerto Internacional Jorge Chávez también se encuentra en el Callao, es posible incluir el recorrido en la última noche en Lima.
 
 La mayoría de los asistentes se desplaza de puerta a puerta con Uber, Cabify o InDrive. Algunas zonas del centro del Callao no son aptas para pasear a pie después del anochecer, y los visitantes suelen evitar ir caminando de noche entre la fortaleza y otros distritos. Al terminar el recorrido, lo habitual es pedir el viaje de vuelta desde la misma plaza.
 

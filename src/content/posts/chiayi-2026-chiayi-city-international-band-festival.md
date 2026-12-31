@@ -34,7 +34,7 @@ faq:
   - q: When is the 2026 Chiayi City International Band Festival?
     a: It runs from December 18, 2026 to January 1, 2027, so the last days fall over the New Year holiday.
   - q: Where are the festival schedule and ticket details?
-    a: Chiayi City Government runs the festival. Its official festival channels carry the performance schedule, venues and any ticketing for this edition.
+    a: Chiayi City Government runs the festival. Its official festival channels carry the performance schedule, venues and any ticketing for this edition. The January 1 closing concert requires a ticket collected from the Chiayi Municipal Museum ticket booth.
   - q: How do I get to Chiayi for the festival?
     a: TRA Chiayi Station is in the city centre on the western main line. HSR Chiayi Station is in Taibao, outside the city, and buses and the BRT connect it to downtown.
   - q: What should I eat while I'm there?
@@ -44,7 +44,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Two weeks of brass in Taiwan's band city
@@ -63,7 +63,7 @@ What you can rely on:
 - **Format:** marching band performances spread through the city, not one fenced site.
 - **Lineup and times:** these come from the organiser's own schedule.
 
-In past editions, outdoor marching performances on city streets drew the biggest crowds. Indoor concerts were run as separate events from the street programme.
+In past editions, outdoor marching performances on city streets drew the biggest crowds. Indoor concerts were run as separate events from the street programme. For the closing concert at the Music Hall from 2:30pm to 4pm on January 1, 2027, you need a ticket from the Chiayi Municipal Museum ticket booth.
 
 ## Getting to Chiayi in December
 

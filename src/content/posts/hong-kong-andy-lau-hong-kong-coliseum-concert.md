@@ -36,12 +36,12 @@ faq:
   - q: How do I get to the Hong Kong Coliseum?
     a: Take the MTR to Hung Hom Station on the East Rail or Tuen Ma line. Covered walkways run from the station directly to the arena, and signs inside the station point the way.
   - q: Are there bad seats at the Coliseum?
-    a: Not many. Cantonese pop shows there usually use a centre stage with steep seating on all four sides. That keeps even the upper rows fairly close to the stage, and they get a full view of the lighting.
+    a: Not many. Cantonese pop shows there usually use a centre stage with steep seating on all four sides. That keeps even the upper rows fairly close to the stage, though some seats have a restricted view.
   - q: How do people get home after the show?
     a: Most crowds head straight for Hung Hom Station, and the walkways move slowly for the first 20 minutes or so. Many fans walk to Tsim Sha Tsui East or Whampoa instead, or take a taxi from the Hung Hom Station rank.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Focus Entertainment Limited
@@ -69,9 +69,9 @@ The exception is **December 31**. That show starts at **9:30 PM**, so it runs on
 
 From the outside, the Hong Kong Coliseum is a concrete pyramid balanced on its point. It looks a little like it was built upside down. It opened in 1983 and holds around 12,500 people. That is small by arena standards, and it's the reason Hong Kong singers prize it.
 
-Most Cantonese pop concerts here use a centre stage, with seating rising steeply on all four sides. Because there's no back wall, there are few truly bad seats. Higher rows show you the whole stage and the lighting rig. The floor and lower blocks put you within a few rows of the performer as the stage turns or he walks its edges.
+Most Cantonese pop concerts here use a centre stage, with seating rising steeply on all four sides. Because there's no back wall, there are few truly bad seats. Higher rows can give you a view of the whole stage and the lighting rig, though some seats have a restricted view. The floor and lower blocks put you within a few rows of the performer as the stage turns or he walks its edges.
 
-The venue is run by Hong Kong's Leisure and Cultural Services Department. Prices, the seating plan and resale rules sit with the ticketing platform the promoter uses for this tour.
+The venue is run by Hong Kong's Leisure and Cultural Services Department. The additional restricted-view tickets can only be booked through URBTIX online, by mobile app or by phone. Bring the card used to buy them when collecting your tickets.
 
 ## Getting to Hung Hom
 

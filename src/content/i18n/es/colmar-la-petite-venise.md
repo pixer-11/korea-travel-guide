@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: colmar-la-petite-venise
-srcHash: 'f6fba3c3a49c'
+srcHash: '7de3a1f4bd7d'
 title: 'La Petite Venise: Guía de viaje de Colmar (4,7★)'
 description: 'La Petite Venise es el barrio surcado de canales del casco antiguo de Colmar, que se disfruta mejor a pie por el Quai de la Poissonnerie y en un paseo en barco de fondo plano. 4,7★ (58.465 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Petite Venise es el barrio surcado de canales del casco antiguo de Colmar, que se disfruta mejor a pie por el Quai de la Poissonnerie y en un paseo en barco de fondo plano. Está abierto todo el día, todos los días, y no se necesita entrada para visitar el barrio en sí; basta con llegar a primera hora de la mañana o después de cenar para evitar las multitudes que se forman al mediodía.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es necesario reservar con antelación los paseos en barco?
     a: No siempre es obligatorio, pero se recomienda en temporada alta (fines de semana de primavera a verano y los mercados navideños de diciembre), ya que al mediodía se forman colas rápidamente.
   - q: ¿Qué otros lugares cercanos merece la pena combinar con la visita?
-    a: La catedral de Colmar (Collégiale Saint-Martin), el Musée Unterlinden y el mercado cubierto (Marché Couvert) están todos a 10-15 minutos a pie.
+    a: La colegiata de Saint-Martin, el Musée Unterlinden y el mercado cubierto (Marché Couvert) están todos a 10-15 minutos a pie.
 ---
 
 ## Por qué ir
@@ -28,7 +28,7 @@ Contraventanas en tonos azul, ocre y verde desgastados se inclinan sobre el agua
 
 El barrio se encuentra en el centro de Colmar, a 15-20 minutos a pie de la estación de tren de Colmar (SNCF).
 
-Dirígete hacia la catedral y sigue las señales de "Petite Venise"; sabrás que has llegado cuando la calle se abra al Quai de la Poissonnerie, el antiguo muelle de los pescaderos.
+Dirígete hacia la Collégiale Saint-Martin y sigue las señales de "Petite Venise". Sabrás que has llegado cuando la calle se abra al Quai de la Poissonnerie, el antiguo muelle de los pescaderos.
 
 Si vas en coche, aparca en uno de los aparcamientos de pago cerca de Place Rapp o Place de la Cathédrale y continúa a pie; las calles del propio barrio son solo para peatones.
 
@@ -47,11 +47,9 @@ Calcula entre 45 minutos y una hora a pie, más si añades un paseo en barco o u
 
 ## Dónde comer
 
-El restaurante que da nombre al barrio, La Petite Venise, está justo a la orilla del agua, con un patio y un menú de platos de estilo italiano y de temporada, además de cerveza y vino.
+Para descansar junto al agua, tómate tu tiempo en la terraza de una cafetería a orillas del canal con un café o una copa de vino alsaciano.
 
-Es una opción de gama alta más que un bocado rápido, pero el entorno —vigas de madera, vistas al canal, luz de velas cuando cae el sol— hace que merezca la pena darse el gusto en una comida durante tu estancia en Colmar.
-
-Es recomendable reservar por la noche, ya que las mesas junto al agua se llenan rápido tanto de visitantes como de locales que celebran alguna ocasión especial.
+El mercado cubierto, Marché Couvert, también está a 10-15 minutos a pie del muelle.
 
 ## Cuándo ir
 
@@ -68,7 +66,7 @@ La Petite Venise de Colmar es uno de los rincones más visitados de Alsacia, as�
 - Llega antes de las 9:00 o después de las 19:00 para encontrar los muelles vacíos y mejor luz
 - Evita la cola del barco al mediodía: reserva un turno más temprano por la mañana o recorre las orillas a pie
 - Paga los paseos en barco y las mesas de café con tarjeta; la mayoría de los comercios la aceptan, aunque algo de cambio ayuda para las propinas
-- No bloquees los estrechos puentes peatonales para hacer fotos en horas de mayor afluencia: hazte a un lado para que el paso de la gente siga fluyendo
+- No bloquees los estrechos puentes peatonales para hacer fotos en horas de mayor afluencia. Hazte a un lado para que la gente pueda seguir pasando
 - Camina una calle detrás del muelle principal, hacia la Rue des Tanneurs, para ver la misma arquitectura sin las multitudes
 
 El mayor error que cometen los visitantes es tratar el muelle como una parada de cinco minutos para hacer una foto. Tómate tu tiempo, cruza a la otra orilla y deja que el canal se revele desde un segundo ángulo.

@@ -27,16 +27,16 @@ gallery: []
 tags:
   - milan
   - event
-quickAnswer: The Max Pezzali Concert in Milan is a run of eleven nights, from December 22, 2026 to January 9, 2027, at Unipol Dome in the Santa Giulia district on the city's south-eastern edge. The easiest way there is the M3 yellow metro line or a train to Rogoredo, then on foot into Santa Giulia. The organiser publishes door times and ticket links on its official site.
+quickAnswer: The Max Pezzali Concert in Milan is a run of eleven nights, from December 22, 2026 to January 9, 2027, at Unipol Dome in the Santa Giulia district on the city's south-eastern edge. The easiest way there is the M3 yellow metro line or a train to Rogoredo, then on foot into Santa Giulia. Doors open at 7pm and the concert starts at 9pm.
 faq:
   - q: When and where is the Max Pezzali concert in Milan?
     a: There are eleven nights, on December 22, 23, 26, 27, 29 and 30, 2026 and January 3, 4, 6, 8 and 9, 2027, at Unipol Dome, the indoor arena in the Santa Giulia district on Milan's south-eastern side, near Rogoredo.
   - q: How do I get to Unipol Dome by public transport?
     a: Take the M3 yellow metro line to Rogoredo. It runs direct from Milano Centrale and Duomo. Rogoredo is also a mainline and suburban rail station (S1, S2, S13 plus high-speed trains). From there, concertgoers walk on into Santa Giulia.
   - q: Where are tickets sold?
-    a: On TicketOne, the seller Unipol Dome links to. The promoter, Vivo Concerti, listed all eleven Milan nights as sold out on December 22, 2026. Large Italian concerts usually sell named tickets, so the buyer's name may be checked against photo ID at the gate.
+    a: On TicketOne, the seller Unipol Dome links to. Everyone must bring valid ID. Staff may check that the name on your ticket matches your ID.
   - q: What songs does the crowd expect?
-    a: 'There is no setlist here. The songs Italian audiences know by heart come from his 883 years and solo career: ''Hanno ucciso l''Uomo Ragno'', ''Come mai'', ''Gli anni'', ''Nord sud ovest est'', ''Sei un mito'' and ''La regola dell''amico''.'
+    a: 'The songs below are examples from his repertoire, not a confirmed setlist. The songs Italian audiences know by heart come from his 883 years and solo career: ''Hanno ucciso l''Uomo Ragno'', ''Come mai'', ''Gli anni'', ''Nord sud ovest est'', ''Sei un mito'' and ''La regola dell''amico''.'
   - q: Where do visitors usually stay for the show?
     a: Usually near Milano Centrale or around Porta Romana. Both are on the M3, which runs direct to Rogoredo with no change. With Christmas travel peaking on December 23–24, many out-of-town fans stay the night rather than catch a late train.
 aiGenerated: true
@@ -45,7 +45,7 @@ eventVerifiedOn: '2026-12-22'
 eventOrganizer:
   name: Vivo Concerti
   url: https://www.vivoconcerti.com
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.ticketone.it/en/artist/max-pezzali/
 ---
@@ -78,7 +78,7 @@ The M3 yellow line is the spine of the trip. It runs straight from Milano Centra
 
 Rogoredo is also a mainline railway station. High-speed Trenitalia and Italo trains stop there, as do the suburban S lines, including the S1, S2 and S13. Fans coming from Pavia, Lodi or further along the rail network often skip central Milan altogether and get off here.
 
-From Rogoredo, concertgoers continue on foot into the Santa Giulia development towards the arena. On a concert night the walk is easy to follow: thousands of people move the same way. Driving is possible, but the roads around Rogoredo and the eastern ring road get slow when an arena empties. Most people go by rail.
+From Rogoredo, concertgoers continue on foot into the Santa Giulia development towards the arena. On a concert night the walk is easy to follow: thousands of people move the same way. You need a parking pass to drive directly to Unipol Dome, and the roads around Rogoredo and the eastern ring road get slow when an arena empties. Most people go by rail.
 
 ## Milan in the holiday weeks
 
@@ -94,8 +94,8 @@ It is also peak travel week across Italy. Trains out of Milan on the 23rd and 24
 
 Italy has its own concert habits. A few of them save real trouble at the entrance.
 
-- **Named tickets.** Large Italian concerts usually sell nominative tickets carrying the buyer's name. Staff may check that name against photo ID, so fans carry a passport or ID card. Resale outside the official channels is risky for the same reason.
-- **Bags and coats.** Arenas generally limit bag size, and a winter coat takes up room in a seat. Travelling light makes security faster.
+- **Named tickets.** Named tickets carry the spectator's name, which may differ from the buyer's. Everyone must bring valid ID, as staff may check it against the ticket. Resale outside the official channels is risky for the same reason.
+- **Bags and coats.** Unipol Dome allows one small bag per person, no bigger than A4, and a winter coat takes up room in a seat. Travelling light makes security faster.
 - **Paying inside.** Contactless cards and phone payments are standard in Milan. Bars and food counters around Santa Giulia take them too. Tipping is not expected at a counter.
 - **Ordering a drink.** At the bar you say what you want and pay at the till. "Una birra" or "un'acqua naturale" covers most of what anyone orders.
 - **Singing along.** Nobody expects silence during a Pezzali song. The crowd sings full verses, not just choruses, and joining in is the point.
@@ -106,8 +106,8 @@ Santa Giulia is mostly residential and office space, so the evening tends to sta
 
 Porta Romana and Corvetto, both on the M3, have ordinary neighbourhood trattorias and bars where people eat before a show. For something calmer earlier in the day, Chiaravalle Abbey stands in farmland just south of the city. It is a twelfth-century Cistercian monastery with a brick bell tower that locals call the Ciribiciaccola.
 
-Out-of-town fans usually stay either near Centrale or around Porta Romana. Both are on the M3, so the ride back after the encore needs no change of line.
+Out-of-town fans usually stay either near Centrale or around Porta Romana. Both are on the M3, so you can get back without changing lines if you catch the last train from Rogoredo. For the January shows, the last Arena Shuttle leaves at 11:57pm and the last M3 towards central Milan leaves Rogoredo at 12:26am.
 
 ## Where the details live
 
-The organiser publishes the date, door times and ticket links on its official site. Max Pezzali's own channels carry his tour dates. Unipol Dome's site covers venue rules, accessibility and bag policy. The organiser and the arena are the sources for ticket prices and set times.
+Doors open at 7pm and the concert starts at 9pm. Max Pezzali's own channels carry his tour dates. Unipol Dome's site covers venue rules, accessibility and bag policy. The organiser and the arena are the sources for ticket prices and set times.

@@ -74,16 +74,16 @@ faq:
   - q: Is it worth combining with anything else nearby?
     a: Yes, Beipu Old Street, known for Hakka lei cha tea and persimmon cakes, is a short drive away and pairs naturally with a farm visit.
   - q: What are the opening hours?
-    a: The farm is open daily from 8:30am to 5:30pm year-round based on current listings, but confirm hours before you go since they can change seasonally.
+    a: The farm is open daily from 8:30am to 5:30pm all year. Confirm the hours before you go, since they can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
 You come here for the strange, layered mix of jungle boardwalk and farmyard theme park. Green World Ecological Farm spreads across the hills of Beipu Township, and the moment you pass the gate the traffic noise disappears, replaced by birdsong and the rustle of bamboo groves overhead.
 
-It's one of the most-reviewed attractions in the Hsinchu area, and the scale shows. Lakes, forest boardwalks, greenhouses and open paddocks are stitched together by shaded paths, so even on a hot afternoon you're rarely stuck in direct sun for long.
+The park covers a large stretch of hillside. Lakes, forest boardwalks, greenhouses and open paddocks are stitched together by shaded paths, so even on a hot afternoon you're rarely stuck in direct sun for long.
 
 ## Getting there
 
@@ -104,11 +104,11 @@ Wear real shoes. The paths are mostly paved but climb and dip through hillside t
 
 ## When to go
 
-The farm is open daily from 8:30am to 5:30pm, with no weekly closing day listed, still, confirm this before you drive out, since seasonal hours do shift.
+The farm is open daily from 8:30am to 5:30pm. Check before you drive out, as hours can change with the season.
 
 Weekdays are your best bet for breathing room, with calm lasting through the 9am–5pm window. Weekends are a different story: crowds build steadily from 10am and stay heavy through the afternoon, especially if it's a national holiday.
 
-If you can only come on a Saturday or Sunday, arrive right at 8:30am opening to get an hour or so ahead of the rush.
+If you can only come on a Saturday or Sunday, arrive right at the 8:30am opening to get an hour or so ahead of the rush.
 
 ## How to visit like a local
 
@@ -117,9 +117,9 @@ This is a genuinely popular destination, not a hidden find, so the smart move is
 - **Go early on a weekday** if your schedule allows. The 9am–5pm quiet window means you can walk the animal show circuit without queuing for a viewing spot.
 - **Book or check show times first.** Head straight to the information board at the entrance and build your loop around the animal show schedule rather than wandering and hoping to catch one.
 - **Bring cash and a card.** Ticket counters and most on-site food stalls accept both, but smaller snack vendors inside sometimes favor cash.
-- **Pace yourself.** The site is hillier and larger than photos suggest, treat it as a walking day, not a quick stop.
+- **Pace yourself.** The site is hillier and larger than photos suggest, so plan for a day of walking.
 - **The common mistake**: visitors who arrive after 10am on a weekend and try to see everything end up rushing the last hour before closing. Come earlier, or accept you'll skip a section.
-- Bring a hat and water refill bottle, shade is generous but the open paddock areas get warm by midday.
+- Bring a hat and a refillable water bottle. There's plenty of shade, but the open paddocks get warm by midday.
 
 ## Nearby
 

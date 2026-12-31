@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seoul-korea-grand-sale
-srcHash: '944a0dfefa53'
+srcHash: '0d6cf65c2c7a'
 title: 'Korea Grand Sale: fechas, entradas y sede (Seúl)'
 description: Las fechas de la Korea Grand Sale 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Su sede central es Myeong-dong Noon Square, en Seúl, y en todo el país participan tiendas y comercios en línea.
-quickAnswer: Las fechas de la Korea Grand Sale 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Su sede central es Myeong-dong Noon Square, en Seúl, y en todo el país participan tiendas y comercios en línea. No hay entradas que comprar, porque se trata de una promoción turística y comercial que la Organización de Turismo de Corea (Korea Tourism Organization) dirige a los visitantes extranjeros. Para participar basta con comprar, comer y hacer reservas en los negocios adheridos.
+quickAnswer: Las fechas de la Korea Grand Sale 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Su sede central es Myeong-dong Noon Square, en Seúl, y en todo el país participan tiendas y comercios en línea. No hay entradas que comprar, porque se trata de una promoción turística y comercial para visitantes extranjeros organizada por el Ministerio de Cultura, Deportes y Turismo y el Comité Visit Korea. Para participar basta con comprar, comer y hacer reservas en los negocios adheridos.
 faq:
   - q: ¿Cuáles son las fechas de la Korea Grand Sale 2027?
     a: Las fechas de la Korea Grand Sale 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Ese periodo abarca la Navidad, el Año Nuevo y las fiestas de Seollal (Año Nuevo Lunar).
   - q: ¿Hace falta entrada para la Korea Grand Sale?
-    a: No. No es un evento con entrada, sino una promoción turística y comercial. Se participa aprovechando las ofertas de las tiendas, restaurantes, hoteles, aerolíneas y comercios en línea adheridos, que la Organización de Turismo de Corea publica en su plataforma Visit Korea.
+    a: No. No es un evento con entrada, sino una promoción turística y comercial. Se participa aprovechando las ofertas de las tiendas, restaurantes, hoteles, aerolíneas y comercios en línea adheridos. Encontrará las ofertas en la web de la Korea Grand Sale.
   - q: ¿Dónde está Myeong-dong Noon Square y cómo se llega?
-    a: Noon Square se encuentra en el número 14 de Myeongdong-gil, cerca de la entrada oeste de Myeong-dong. La estación de Euljiro 1-ga, de la Línea 2, queda a pocos minutos a pie. También puede bajarse en la estación de Myeong-dong, de la Línea 4, salir por la salida 6 y caminar hacia el norte entre las callejuelas comerciales.
+    a: Noon Square se encuentra en el número 14 de Myeongdong-gil, cerca de la entrada oeste de Myeong-dong. El horario del centro de bienvenida de la planta baja es de 11:00 a 20:00 todos los días durante las rebajas. La estación de Euljiro 1-ga, de la Línea 2, queda a pocos minutos a pie. También puede bajarse en la estación de Myeong-dong, de la Línea 4, salir por la salida 6 y caminar hacia el norte entre las callejuelas comerciales.
   - q: ¿Qué conviene llevar para aprovechar las ofertas de la Korea Grand Sale?
     a: El pasaporte. Muchas ofertas están reservadas a los visitantes extranjeros, y además es imprescindible para comprar libre de impuestos en las tiendas con el cartel «Tax Free» o «Tax Refund». En Myeong-dong se acepta tarjeta prácticamente en todas partes.
   - q: ¿Qué más hay cerca de Noon Square?
@@ -20,26 +20,26 @@ faq:
 
 ## Unas rebajas de invierno pensadas para el visitante
 
-Las semanas más frías de Seúl traen consigo la costumbre de los descuentos. Desde hace años, la Organización de Turismo de Corea (Korea Tourism Organization) organiza la Korea Grand Sale, una promoción dirigida expresamente al viajero internacional. No hay un único escenario ni un estadio: el «evento» es una red de tiendas, restaurantes, aerolíneas, hoteles y comercios en línea que ofrecen ventajas a los visitantes extranjeros.
+Las semanas más frías de Seúl traen consigo la costumbre de los descuentos. La Korea Grand Sale es una promoción de larga trayectoria dirigida expresamente al viajero internacional. Los organizadores de la edición de 2027 son el Ministerio de Cultura, Deportes y Turismo y el Comité Visit Korea. No hay un único escenario ni un estadio: el «evento» es una red de tiendas, restaurantes, aerolíneas, hoteles y comercios en línea que ofrecen ventajas a los visitantes extranjeros.
 
 Las fechas de la edición de 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Ese periodo abarca la Navidad, el Año Nuevo y Seollal, la festividad del Año Nuevo Lunar. Coincide con la temporada baja del turismo en Corea, y precisamente de eso se trata: las rebajas existen para dar a la gente un motivo para viajar cuando el viento del río Han corta la cara.
 
 ## Myeong-dong Noon Square, el centro neurálgico
 
-La sede central es Myeong-dong Noon Square, un edificio comercial de varias plantas situado en el número 14 de Myeongdong-gil, cerca de la entrada oeste de Myeong-dong. Por su cercanía a Namdaemun-ro, resulta un punto de encuentro cómodo durante las rebajas.
+La sede central es Myeong-dong Noon Square, un edificio comercial de varias plantas situado en el número 14 de Myeongdong-gil, cerca de la entrada oeste de Myeong-dong. El horario del centro de bienvenida de la planta baja es de 11:00 a 20:00 todos los días durante las rebajas. Por su cercanía a Namdaemun-ro, resulta un punto de encuentro cómodo durante las rebajas.
 
 Llegar es sencillo:
 - Desde la **estación de Euljiro 1-ga (Línea 2)** se llega a pie en pocos minutos a Noon Square.
 - La salida 6 de la **estación de Myeong-dong (Línea 4)** desemboca en el extremo sur de la calle comercial principal. Desde allí se camina hacia el norte entre las callejuelas.
 - El **establecimiento principal de los grandes almacenes Lotte (Lotte Department Store)** queda a poca distancia a pie de Noon Square y muchos visitantes aprovechan para visitar ambos.
 
-Más allá de Noon Square, las rebajas se extienden por todo el país, con comercios físicos en otras ciudades y participación en línea. La Organización de Turismo de Corea publica en su plataforma Visit Korea la lista de negocios adheridos y las ofertas vigentes.
+Más allá de Noon Square, las rebajas se extienden por todo el país, con comercios físicos en otras ciudades y participación en línea. En la web de la Korea Grand Sale figuran los negocios adheridos y sus ofertas.
 
 ## Entradas: no existen
 
 Pese a la palabra «sale», entrar no cuesta nada. Para pasear por Myeong-dong o por Noon Square no se necesita entrada, pulsera ni inscripción alguna. Las ventajas las ofrecen directamente los negocios participantes.
 
-En ediciones anteriores se incluyeron cupones de descuento, promociones de aerolíneas y alojamientos, y ofertas en tiendas de cosmética, grandes almacenes y atracciones turísticas. Cada negocio fija sus propias condiciones. Las ofertas concretas de esta edición no figuran en una lista de precios única, sino en el sitio de Visit Korea y en los propios mostradores de los establecimientos adheridos.
+En ediciones anteriores se incluyeron cupones de descuento, promociones de aerolíneas y alojamientos, y ofertas en tiendas de cosmética, grandes almacenes y atracciones turísticas. Cada negocio fija sus propias condiciones. Las ofertas concretas de esta edición se pueden consultar en la web de la Korea Grand Sale y en los mostradores de los establecimientos adheridos.
 
 ## De rebajas por Myeong-dong
 

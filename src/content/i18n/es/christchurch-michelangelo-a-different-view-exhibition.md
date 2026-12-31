@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: christchurch-michelangelo-a-different-view-exhibition
-srcHash: 'c6bdb190dddd'
+srcHash: 'db0f1806118b'
 title: 'Exposición Michelangelo – A Different View en Christchurch: fechas, entradas y sede'
 description: La exposición Michelangelo – A Different View llega a Christchurch del 18 de diciembre de 2026 al 31 de enero de 2027, en el Te Pae Christchurch Convention Centre de Oxford Terrace.
-quickAnswer: La exposición Michelangelo – A Different View llega a Christchurch del 18 de diciembre de 2026 al 31 de enero de 2027, en el Te Pae Christchurch Convention Centre de Oxford Terrace. El 25 de diciembre permanece cerrada. Las entradas y los turnos de visita se venden en la página del organizador, stetsongroup.flicket.co.nz.
+quickAnswer: La exposición Michelangelo – A Different View llega a Christchurch del 18 de diciembre de 2026 al 31 de enero de 2027, en el Te Pae Christchurch Convention Centre de Oxford Terrace. El 25 de diciembre permanece cerrada. Las entradas se venden en la página del organizador, stetsongroup.flicket.co.nz. El horario de visita general es de 10:00 a 17:00, con último acceso a las 16:00.
 faq:
   - q: ¿Cuáles son las fechas de Michelangelo – A Different View en Christchurch?
     a: Las fechas de esta edición son del 18 de diciembre de 2026 al 31 de enero de 2027, en el Te Pae Christchurch Convention Centre. El 25 de diciembre la exposición permanece cerrada.
   - q: ¿Dónde se venden las entradas?
-    a: 'La venta corre a cargo del organizador, Stetson Group, a través de su página de Flicket: stetsongroup.flicket.co.nz. Allí figuran los precios, los turnos de entrada y el horario de apertura.'
+    a: 'La venta corre a cargo del organizador, Stetson Group, a través de su página de Flicket: stetsongroup.flicket.co.nz. El horario de visita general es de 10:00 a 17:00, con último acceso a las 16:00. Los niños de 12 años o menos deben ir acompañados de un adulto y quienes utilicen una entrada de estudiante deben mostrar el carné de estudiante al entrar.'
   - q: ¿Se exponen los frescos originales de Miguel Ángel?
     a: No. Se trata de una exposición con licencia del Vaticano que reúne más de 50 reproducciones de obras de Miguel Ángel, entre ellas la bóveda de la Capilla Sixtina. Las piezas se muestran a una altura que permite examinar de cerca cada detalle.
   - q: ¿Cómo se llega a Te Pae?
@@ -35,7 +35,7 @@ Todas las piezas son reproducciones y ninguna es original. Lo que se gana es cer
 
 En Christchurch, las fechas de esta edición son del 18 de diciembre de 2026 al 31 de enero de 2027. El día de Navidad, 25 de diciembre, la exposición permanece cerrada. Así, abarca todo el periodo de vacaciones de verano de Canterbury, Año Nuevo incluido.
 
-El organizador es Stetson Group, y las entradas se venden a través de Flicket, en stetsongroup.flicket.co.nz. En esa misma página figuran los precios, los turnos de entrada y el horario diario de apertura. En exposiciones que coinciden con las vacaciones escolares, como esta, los turnos de fin de semana y de días festivos suelen ser los primeros en agotarse.
+El organizador es Stetson Group, y las entradas se venden a través de Flicket, en stetsongroup.flicket.co.nz. El horario de visita general es de 10:00 a 17:00, con entrada flexible y último acceso a las 16:00. La experiencia VIP, que se ofrece por separado, es de 16:30 a 18:30. Los niños de 12 años o menos deben ir acompañados de un adulto. Si utilizas una entrada de estudiante, lleva el carné de estudiante. Te Pae no acepta efectivo.
 
 ## Te Pae, a orillas del Ōtākaro Avon
 

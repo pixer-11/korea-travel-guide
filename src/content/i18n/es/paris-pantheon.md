@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: paris-pantheon
-srcHash: 'b91ffd0e699b'
+srcHash: 'a57784410c77'
 title: 'Panteón de París: guía de viaje (4.6★)'
 description: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Con 4.6★ y 69,926 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Abre todos los días de 10:00 a 18:00. La hora más tranquila es de 10:00 a 11:00, tanto entre semana como en fin de semana. Conviene evitar los sábados y domingos de 13:00 a 18:00, cuando se concentra la mayor afluencia. Para recorrer la nave, ver el péndulo de Foucault y bajar a la cripta donde reposan Voltaire, Victor Hugo y Marie Curie, calcule unos 90 minutos.
+quickAnswer: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Abre de 10:00 a 18:30 de abril a septiembre y de 10:00 a 18:00 de octubre a marzo, salvo el primer lunes laborable de cada mes, cuando abre a mediodía. Los días en que abre a las 10:00, la hora más tranquila es de 10:00 a 11:00. Conviene evitar los sábados y domingos de 13:00 a 18:00, cuando se concentra la mayor afluencia. Para recorrer la nave, ver el péndulo de Foucault y bajar a la cripta donde reposan Voltaire, Victor Hugo y Marie Curie, calcule unos 90 minutos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Panteón?
-    a: La franja de 10:00 a 11:00 es la más tranquila, sea entre semana o en fin de semana. Los sábados y domingos es mejor no acudir de 13:00 a 18:00, que es cuando más gente hay.
+    a: La franja de 10:00 a 11:00 es la más tranquila tanto entre semana como en fin de semana, salvo el primer lunes laborable de cada mes, cuando abre a mediodía. Los sábados y domingos es mejor no acudir de 13:00 a 18:00, que es cuando más gente hay.
   - q: ¿Qué horario tiene el Panteón?
-    a: Abre todos los días de 10:00 a 18:00. El último acceso se permite un buen rato antes del cierre de las 18:00, así que conviene llegar con bastante antelación.
+    a: Abre de 10:00 a 18:30 de abril a septiembre y de 10:00 a 18:00 de octubre a marzo, con último acceso 45 minutos antes del cierre. El primer lunes laborable de cada mes abre a mediodía. Cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. El 24 y el 31 de diciembre cierra a las 17:00, con último acceso a las 16:15.
   - q: ¿Cómo se llega al Panteón?
     a: Tome el RER B hasta Luxembourg y suba a pie por la rue Soufflot durante unos cinco minutos. Si viaja en la línea 10 del metro, las paradas más cercanas son Cardinal Lemoine y Maubert–Mutualité.
   - q: ¿Quién está enterrado en el Panteón?
     a: En la cripta descansan Voltaire, Rousseau, Victor Hugo, Émile Zola, Alejandro Dumas, Marie y Pierre Curie y Jean Moulin. En 2021 se sumó el cenotafio de Josephine Baker.
   - q: ¿Se puede subir a la cúpula del Panteón?
-    a: De primavera a otoño se organiza una subida guiada hasta la columnata que rodea la cúpula. Las plazas son limitadas, por lo que es recomendable consultar las fechas y la reserva en la web del Centre des monuments nationaux.
+    a: El mirador panorámico que rodea la cúpula está cerrado y aún no se ha anunciado la fecha de reapertura.
 ---
 
 ## De iglesia a mausoleo
@@ -38,11 +38,11 @@ A la cripta se baja por unas escaleras situadas al fondo de la nave. Es un laber
 
 ## Cómo esquivar las aglomeraciones
 
-Las puertas abren a diario a las 10:00, y la primera hora, hasta las 11:00, es la más tranquila de toda la semana. A esas horas se recorren los pasillos de la cripta sin necesidad de detenerse. Los sábados y domingos, en cambio, conviene evitar la franja de 13:00 a 18:00: es la de mayor afluencia y se forman colas en el control de seguridad exterior.
+Las puertas suelen abrir a las 10:00 y la primera hora, hasta las 11:00, es la más tranquila. El primer lunes laborable de cada mes abren a mediodía. A esas horas se recorren los pasillos de la cripta sin necesidad de detenerse. Los sábados y domingos, en cambio, conviene evitar la franja de 13:00 a 18:00: es la de mayor afluencia y se forman colas en el control de seguridad exterior.
 
-Como el último acceso se permite antes del cierre, una visita a última hora de la tarde deja menos tiempo del que cabría esperar.
+El último acceso se permite 45 minutos antes del cierre, que es a las 18:30 de abril a septiembre y a las 18:00 de octubre a marzo. El 24 y el 31 de diciembre, el último acceso es a las 16:15 y las puertas cierran a las 17:00. El Panteón cierra el 1 de enero, el 1 de mayo y el 25 de diciembre.
 
-Calcule unos 90 minutos: media hora para la nave y el resto para la cripta. De primavera a otoño se ofrece además una subida guiada a la columnata que rodea la cúpula, desde donde se contemplan los tejados de París. Solo funciona en temporada y con plazas limitadas, así que antes de ir consulte fechas y precios en la web del Centre des monuments nationaux.
+Calcule unos 90 minutos: media hora para la nave y el resto para la cripta. El mirador panorámico de la columnata que rodea la cúpula está cerrado y aún no se ha anunciado la fecha de reapertura.
 
 ## La subida y los alrededores
 

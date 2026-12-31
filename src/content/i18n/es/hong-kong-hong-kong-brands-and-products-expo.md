@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-brands-and-products-expo
-srcHash: '3d463c1c0c17'
+srcHash: '1a71f57e69da'
 title: 'Feria de Marcas y Productos de Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: Las fechas de la Feria de Marcas y Productos de Hong Kong (Hong Kong Brands and Products Expo) son del 12 de diciembre de 2026 al 4 de enero de 2027, y su recinto es el parque Victoria (Victoria Park), en Causeway Bay.
 quickAnswer: 'Las fechas de la Feria de Marcas y Productos de Hong Kong (Hong Kong Brands and Products Expo) son del 12 de diciembre de 2026 al 4 de enero de 2027, y su recinto es el parque Victoria (Victoria Park), en Causeway Bay. Se trata de una de las mayores ferias comerciales al aire libre de la ciudad: el parque entero se llena de puestos de marcas locales, alimentos envasados y artículos para el hogar. Las estaciones de metro (MTR) más próximas son Tin Hau y Causeway Bay, ambas en la línea Island (Island Line).'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de MTR más cercana a la feria?
     a: La salida A2 de la estación de Tin Hau (línea Island) es la más próxima al lado este del parque. Desde la salida E de la estación de Causeway Bay, el parque queda a pocos minutos a pie por Great George Street.
   - q: ¿Dónde se publican los horarios y las condiciones de acceso?
-    a: La entidad organizadora, la Asociación China de Fabricantes de Hong Kong (Chinese Manufacturers' Association of Hong Kong), publica en su web oficial el horario diario y las condiciones de acceso. La admisión se gestiona en las entradas del parque.
+    a: La entidad organizadora, la Asociación China de Fabricantes de Hong Kong (Chinese Manufacturers' Association of Hong Kong), publica en su web oficial el horario diario y las condiciones de acceso. Hasta el 3 de enero, el horario de la feria es de 11:00 a 21:00, con último acceso a las 20:30. El 4 de enero, el horario es de 11:00 a 20:00, con último acceso a las 19:00. El acceso se gestiona por medios electrónicos en las entradas del parque.
   - q: ¿Cuánto tiempo suele dedicar la gente a la visita?
     a: La mayoría de los visitantes pasa entre dos y tres horas recorriendo los pasillos, probando y comprando. Quienes van a hacer acopio en serio suelen quedarse bastante más.
   - q: ¿Se puede pagar con tarjeta?
@@ -28,7 +28,7 @@ Es la Feria de Marcas y Productos de Hong Kong (Hong Kong Brands and Products Ex
 
 Las fechas son del 12 de diciembre de 2026 al 4 de enero de 2027. Durante todo ese periodo, el recinto es el parque Victoria (Victoria Park), en Causeway Bay, el más grande de la costa norte de la isla de Hong Kong.
 
-Esas semanas abarcan la Navidad, las fiestas de Año Nuevo y varios fines de semana. La organización publica en su web oficial el horario de cada día, las condiciones de acceso y la programación especial, si la hay. Como la feria es, en su mayor parte, un evento al aire libre de acceso libre, los accesos y las taquillas se encuentran en las entradas del parque.
+Esas semanas abarcan la Navidad, las fiestas de Año Nuevo y varios fines de semana. Hasta el 3 de enero, el horario de la feria es de 11:00 a 21:00, con último acceso a las 20:30. El 4 de enero, el horario es de 11:00 a 20:00, con último acceso a las 19:00. No hay taquillas físicas en las entradas del parque. Para pagar la entrada, utiliza Octopus, Alipay, BoC Pay+ o WeChat Pay.
 
 ## Qué se vende en los puestos
 

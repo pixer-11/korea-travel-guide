@@ -29,11 +29,11 @@ faq:
   - q: Where is Paragon Hall and how do I get there?
     a: Paragon Hall is inside the Siam Paragon mall on Rama I Road, in the Siam district. A skywalk connects the mall to BTS Siam Station, where the Sukhumvit and Silom lines meet.
   - q: Where are tickets sold?
-    a: The organiser lists ticket types, single nights and passes on White Party Bangkok's official channels. The venue details for the riverside opening and NEX Hall are listed there too.
+    a: Eventpop handles ticket sales and pre-registration. Pre-register before collecting your wristband and make sure the name on your QR code matches your ID.
   - q: What should I wear?
-    a: White is the festival's founding tradition, and most attendees wear it on the main nights. The Beef Ball closing party has its own theme.
+    a: Each night has its own theme. On January 2 your outfit must be at least 80% white, and if you take your shirt off you must wear white bottoms.
   - q: How do people get home after the parties?
-    a: The BTS stops running around midnight, so most attendees use Grab or Bolt after the parties end. Many also carry their physical passport, because Bangkok venues often ask for photo ID at the door.
+    a: The BTS stops running around midnight, so most attendees use Grab or Bolt after the parties end. You must be at least 20 and bring valid government-issued photo ID showing your date of birth. Photos of ID are not accepted.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
@@ -42,16 +42,17 @@ eventOrganizer:
   url: https://whitepartybangkok.com
 eventOffers:
   url: https://www.eventpop.me/e/159292/wpbkk2027amaxon
+updatedDate: '2026-12-31'
 ---
-## Six nights, one dress code
+## Six nights, six themes
 
 AmaXon is the name of this year's festival. It marks ten years of White Party Bangkok, a New Year circuit festival that brings an international crowd into the city over the last days of December.
 
 It runs from **December 29, 2026 to January 3, 2027**, and each night has its own job:
 
-- **Opening party:** on the riverside, along the Chao Phraya side of the city
-- **Four main nights:** at Paragon Hall, the convention hall inside Siam Paragon
-- **Closing party:** at NEX Hall
+- **Opening party:** Jock Ball at The River Club on December 29, from 3pm to midnight, with wristband collection closing at 9pm
+- **Four main nights:** at Paragon Hall, the convention hall inside Siam Paragon, with doors opening at 7:30pm from December 30 to January 2
+- **Closing party:** Beef Ball at NEX Hall on January 3 from 9pm
 
 The whole run straddles New Year's Eve. That puts one of the Paragon Hall nights against the countdown that Bangkok's malls and riverbanks mark with fireworks.
 
@@ -59,7 +60,7 @@ The whole run straddles New Year's Eve. That puts one of the Paragon Hall nights
 
 Paragon Hall sits on an upper floor of Siam Paragon on Rama I Road, in the Siam shopping district. A covered skywalk links the mall to **BTS Siam Station**. That is the interchange between the Sukhumvit and Silom lines, so most central hotels are only a few stops away.
 
-Siam Center and the MBK end of the skywalk network are next door. Pre-party dinners in the mall's food halls are an easy walk from the hall entrance.
+Siam Center and the MBK end of the skywalk network are next door. Pre-party dinners in the mall's food halls are an easy walk from the hall entrance. Evening wristband collection is in the Bright Space Zone on the fourth floor. With a single-night ticket for December 31 or January 2, you must collect your wristband and enter before 10pm or your ticket becomes void. For other Paragon Hall tickets, collect your wristband before midnight.
 
 The riverside opening and NEX Hall are separate venues. Their exact addresses appear on the organiser's ticket pages for those nights. Many visitors stay around Silom or Sukhumvit, where the BTS connects straight to Siam.
 
@@ -67,12 +68,12 @@ The riverside opening and NEX Hall are separate venues. Their exact addresses ap
 
 These are long nights, and the regulars pace themselves across six of them. A few habits repeat across the run:
 
-- **Wear white.** It is the festival's founding tradition. Most people stick to white or near-white for the main nights and save themed outfits for the Beef Ball.
-- **Carry a passport.** Thai venues routinely ask for photo ID at the door, and many festival-goers carry the physical passport rather than a photo of it.
+- **Wear white.** It is the festival's founding tradition. The themes are generally optional, but on January 2 you must wear at least 80% white, including white bottoms if you take your shirt off.
+- **Carry a passport.** You must be at least 20 and show valid government-issued photo ID with your date of birth. A photo of it won't get you in.
 - **Plan the ride home around the BTS.** The trains stop running well before these parties end. Most people leave by Grab or Bolt, and the Rama I Road kerb outside Siam Paragon gets crowded once the doors let out.
-- **Pick their nights.** Some buy a pass covering the whole run, others choose single nights. The festival's ticket options are listed on its official channels.
+- **Pick their nights.** Some buy the All Night Parties Pass covering the four Paragon Hall nights, others choose single nights. Jock Ball and Beef Ball require separate tickets.
 
-Thailand's laws on drugs are severe and enforced. Venue security at large Bangkok events is thorough, including bag checks at the door.
+Thailand's laws on drugs are severe and enforced. Venue security at large Bangkok events is thorough, including bag checks at the door. Bags and purses must be no larger than 10 × 10 inches (about 25 × 25 cm), and backpacks must have a single compartment. There is no re-entry at Paragon Hall. At Jock Ball and Beef Ball, have your wristband scanned on departure if you plan to return.
 
 ## Making a week of it
 

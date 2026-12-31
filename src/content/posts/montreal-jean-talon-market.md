@@ -66,32 +66,18 @@ tags:
 quickAnswer: Jean Talon Market is Montreal's big open-air farmers' market in Little Italy, a few minutes' walk from De Castelnau metro station (Blue Line). Go on a weekday between 8am and 11am, or 8am–9am at weekends, and stay away after 11am on Saturdays and Sundays, when the aisles stay packed until closing. It opens 8am–6pm Monday to Saturday and 8am–5pm on Sunday.
 faq:
   - q: When is the quietest time to visit Jean Talon Market?
-    a: >-
-      On weekdays it's calmest between 8am and 11am. At weekends the only quiet
-      window is 8am–9am. Stay away on Saturdays and Sundays from 11am to 6pm,
-      when it's busiest.
+    a: On weekdays it's calmest between 8am and 11am. At weekends the only quiet window is 8am–9am. Stay away from 11am to 6pm on Saturdays and from 11am to 5pm on Sundays, when it's busiest.
   - q: What's the nearest metro station?
-    a: >-
-      De Castelnau on the Blue Line is the closest, a short walk away.
-      Jean-Talon station, on both the Orange and Blue lines, is a little
-      farther.
+    a: De Castelnau on the Blue Line is the closest, a short walk away. Jean-Talon station, on both the Orange and Blue lines, is a little farther.
   - q: Is Jean Talon Market open in winter?
-    a: >-
-      Yes. Enclosures go up around the central stalls and trading carries on,
-      though there are fewer farm stands. Hours can change through the year, so
-      check the official site.
+    a: Yes. Enclosures go up around the central stalls and trading carries on, though there are fewer farm stands. Hours can change through the year, so check the official site.
   - q: How long should I spend there?
-    a: >-
-      Allow 1–2 hours to walk every aisle. Give yourself longer if you want to
-      taste and eat as you go.
+    a: Allow 1–2 hours to walk every aisle. Give yourself longer if you want to taste and eat as you go.
   - q: What's nearby?
-    a: >-
-      The market sits in Little Italy, so you're steps from the cafés on
-      Boulevard Saint-Laurent. The Church of Notre-Dame-de-la-Défense is a few
-      blocks away.
+    a: The market sits in Little Italy, so you're steps from the cafés on Boulevard Saint-Laurent. The Church of Notre-Dame-de-la-Défense is a few blocks away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-23'
+updatedDate: '2026-12-31'
 ---
 
 ## Aisles that change with the season
@@ -114,9 +100,9 @@ For a full look at the stalls, plan on 1–2 hours. Add another hour if you're e
 
 ## Beating the weekend crush
 
-The crowd figures are clear. Weekdays are calmest from 8am to 11am. At weekends the quiet window is just 8am–9am. From 11am to 6pm on Saturdays and Sundays the aisles are shoulder to shoulder and the strollers barely move, so a late-morning weekend visit is the one to avoid.
+ Weekdays are calmest from 8am to 11am. At weekends the quiet window is just 8am–9am. From 11am to 6pm on Saturdays and from 11am to 5pm on Sundays the aisles are shoulder to shoulder and the strollers barely move, so a late-morning weekend visit is the one to avoid.
 
-It opens at 8am every day. It closes at 6pm Monday to Saturday and an hour earlier on Sunday, at 5pm. Market hours can shift through the year, so check the official site before an evening visit. Turning up at opening also means you get the best of the berries and pastries before they sell out.
+It opens at 8am every day. It closes at 6pm Monday to Saturday and an hour earlier on Sunday, at 5pm. Market hours can shift through the year, so check the official site before a late-afternoon visit. Turning up at opening also means you get the best of the berries and pastries before they sell out.
 
 ## Shopping the stalls properly
 

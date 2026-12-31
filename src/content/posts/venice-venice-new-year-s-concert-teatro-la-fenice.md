@@ -28,10 +28,10 @@ gallery: []
 tags:
   - venice
   - event
-quickAnswer: The Venice New Year's Concert (Teatro La Fenice) dates are December 29, 2026 to January 1, 2027, and every performance is at Teatro La Fenice in Venice's San Marco district. Teatro La Fenice publishes tickets and the performance schedule at teatrolafenice.it. RAI broadcasts the New Year's Day concert live around the world.
+quickAnswer: The Venice New Year's Concert (Teatro La Fenice) dates are December 29, 2026 to January 1, 2027, and every performance is at Teatro La Fenice in Venice's San Marco district. Teatro La Fenice publishes tickets and the performance schedule at teatrolafenice.it. Rai 1 broadcasts the New Year's Day concert live from 12:20pm.
 faq:
   - q: What are the dates of the Venice New Year's Concert 2026–27?
-    a: The dates are December 29, 2026 to January 1, 2027, across several performances, all at Teatro La Fenice. The January 1 performance is broadcast live worldwide by RAI.
+    a: The dates are December 29, 2026 to January 1, 2027, across several performances, all at Teatro La Fenice. The January 1 performance starts at 11:15am in the theatre, well before the live Rai 1 broadcast begins at 12:20pm.
   - q: Where are tickets sold?
     a: Teatro La Fenice sells them directly. The official event page on teatrolafenice.it carries the schedule, seating categories and ticket links, and current prices are posted there.
   - q: How do I get to Teatro La Fenice?
@@ -42,6 +42,7 @@ faq:
     a: By tradition the concert closes with Verdi's "Va, pensiero" from Nabucco and "Libiamo ne' lieti calici" from La traviata, with the audience clapping in time. The rest of the programme, conductor and soloists change every year and are published on teatrolafenice.it.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A phoenix on Campo San Fantin
@@ -52,9 +53,9 @@ From the outside it looks modest. A pale neoclassical front faces a small square
 
 ## The 2026–27 run: four days, one programme
 
-The dates for this edition are December 29, 2026 to January 1, 2027. The run is made up of several performances across those four days. Teatro La Fenice is both the organiser and the venue for every one of them.
+The dates for this edition are December 29, 2026 to January 1, 2027. Performances start at 8pm on December 29, 5pm on December 30, 4pm on December 31 and 11:15am on January 1. Doors open 45 minutes before each performance, and latecomers must wait in the foyer until the first available interval. Teatro La Fenice is both the organiser and the venue for every one of them.
 
-The performance on January 1 is the one RAI broadcasts live worldwide. For many Italians it is as much a part of New Year's Day as the lunch that comes after it. The December performances give the same concert to an audience in the hall without cameras. People who care more about the music than the occasion often choose those dates.
+The live Rai 1 broadcast on January 1 begins at 12:20pm, over an hour after the concert starts. For many Italians it is as much a part of New Year's Day as the lunch that comes after it. The December performances give you the same programme before New Year's Day. People who care more about the music than the occasion often choose those dates.
 
 ## Where the tickets live
 
@@ -100,7 +101,7 @@ Venetians treat this concert as an occasion. Dark suits, long dresses and good c
 
 Some habits that make the evening go smoothly:
 
-- **Coats:** heavy winter coats go to the cloakroom, because boxes and rows are tight on space.
+- **Cloakroom.** Heavy winter coats go to the cloakroom because boxes and rows are tight on space. You must leave umbrellas, suitcases, bags and other bulky items there too.
 - **Box etiquette:** ticket holders in a shared box rotate politely. Whoever has the front seats offers them up for a piece or two.
 - **Applause:** Italian audiences clap after arias and between pieces. The rhythmic clapping is saved for "Libiamo".
 - **Phones:** photos of the auditorium before the start are common. Filming during the music is not welcome.

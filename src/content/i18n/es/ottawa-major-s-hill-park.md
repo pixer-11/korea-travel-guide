@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ottawa-major-s-hill-park
-srcHash: 'aef65dc6bfe3'
+srcHash: '930407c4d7cb'
 title: 'Parque Major''s Hill: guía de viaje de Ottawa (4.8★)'
 description: En pleno centro de Ottawa, sobre un promontorio rodeado por el ByWard Market, las esclusas del canal Rideau y el Fairmont Château Laurier, el parque Major's Hill ofrece algunas de las vistas más despejadas de la colina del Parlamento y del río Ottawa. Con una valoración de 4.8★ (3,017 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: En pleno centro de Ottawa, sobre un promontorio rodeado por el ByWard Market, las esclusas del canal Rideau y el Fairmont Château Laurier, el parque Major's Hill ofrece algunas de las vistas más despejadas de la colina del Parlamento y del río Ottawa. Según Google, abre las 24 horas. Tanto entre semana como en fin de semana, el momento más tranquilo es de 7am a 8am. Los fines de semana conviene evitar la franja de 12pm a 9pm, cuando hay más gente.
+quickAnswer: En pleno centro de Ottawa, sobre un promontorio rodeado por el ByWard Market, las esclusas del canal Rideau y el Fairmont Château Laurier, el parque Major's Hill ofrece algunas de las vistas más despejadas de la colina del Parlamento y del río Ottawa. El parque no tiene hora de cierre. Tanto entre semana como en fin de semana, el momento más tranquilo es de 7am a 8am. Los fines de semana conviene evitar la franja de 12pm a 9pm, cuando hay más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el parque Major's Hill?
     a: Según las previsiones de BestTime, la franja más tranquila es de 7am a 8am, tanto entre semana como en fin de semana. Los fines de semana, entre las 12pm y las 9pm, suele haber más afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué hay cerca del parque Major's Hill?
     a: A unos diez minutos a pie se encuentran la Galería Nacional de Canadá, la basílica catedral de Notre-Dame, el ByWard Market, las esclusas del canal Rideau y la colina del Parlamento.
   - q: ¿El parque Major's Hill abre de noche?
-    a: La Comisión de la Capital Nacional (NCC), que gestiona el parque, no indica una hora de cierre, y algunos caminos están iluminados. Durante los eventos pueden cerrarse algunas zonas, así que, si su visita coincide con un festival, consulte antes el sitio web de la NCC.
+    a: El parque no tiene hora de cierre y algunos caminos están iluminados. Durante los eventos pueden cerrarse algunas zonas, así que, si su visita coincide con un festival, consulte antes el sitio web de la NCC.
 ---
 
 ## Una pradera con el Parlamento de fondo

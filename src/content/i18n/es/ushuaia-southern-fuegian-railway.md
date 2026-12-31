@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ushuaia-southern-fuegian-railway
-srcHash: '924bfc5468ee'
+srcHash: '96ff25735ed2'
 title: 'Tren del Fin del Mundo (Ferrocarril Austral Fueguino): guía de viaje de Ushuaia (4.5★)'
-description: 'El Tren del Fin del Mundo (Ferrocarril Austral Fueguino) sale de su propia estación en la RN3, a unos 8 km al oeste del centro de Ushuaia. Su recorrido de 1.5 horas por una vía de trocha angosta se adentra en el Parque Nacional Tierra del Fuego. 4.5★ (29,378 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Tren del Fin del Mundo (Ferrocarril Austral Fueguino) tiene estación propia en la RN3, a unos 8 km al oeste del centro de Ushuaia. Desde allí, una vía de trocha angosta lo lleva en 1.5 horas hasta el interior del Parque Nacional Tierra del Fuego. Conviene reservar con antelación y llegar a la estación en taxi o con el traslado de una agencia. Entre semana, la franja más tranquila va de 4pm a 5pm. Los fines de semana, en cambio, la mayor afluencia se concentra entre las 11am y las 5pm, de modo que, si piensa ir un sábado o un domingo, lo mejor es reservar la primera salida.
+description: 'El Tren del Fin del Mundo (Ferrocarril Austral Fueguino) sale de su propia estación en la RN3, a unos 8 km al oeste del centro de Ushuaia. Su recorrido de dos horas por una vía de trocha angosta se adentra en el Parque Nacional Tierra del Fuego. 4.5★ (29,378 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Tren del Fin del Mundo (Ferrocarril Austral Fueguino) tiene estación propia en la RN3, a unos 8 km al oeste del centro de Ushuaia. Desde allí, el tren se adentra en el Parque Nacional Tierra del Fuego en un recorrido de dos horas por una vía de trocha angosta. Conviene reservar con antelación y llegar a la estación en taxi o con el traslado de una agencia. Si le es posible, vaya entre semana y llegue 40 minutos antes de la salida. El último tren sale a las 3pm. Los fines de semana, en cambio, la mayor afluencia se concentra entre las 11am y las 5pm, de modo que, si piensa ir un sábado o un domingo, lo mejor es reservar la primera salida.
 faq:
   - q: ¿Cómo se llega al Tren del Fin del Mundo desde el centro de Ushuaia?
     a: La estación está en la RN3 km 3065, a unos 8 km al oeste del centro. Puede ir en taxi o remís (unos 15 minutos), contratar el traslado de una agencia de turismo o ir en auto. La estación cuenta con estacionamiento.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana, la franja más tranquila va de 4pm a 5pm. Tenga en cuenta, sin embargo, que la estación cierra a las 5pm y el recorrido dura 1.5 horas, así que consulte el horario. Evite los fines de semana entre las 11am y las 5pm, que es cuando hay más gente.
+    a: Si le es posible, vaya entre semana. De octubre a abril, los trenes salen a las 9:30am, al mediodía y a las 3pm. De mayo a septiembre, salen a las 9:45am, a las 12:30pm y a las 3pm. Llegue 40 minutos antes de la salida para registrarse. Evite los fines de semana entre las 11am y las 5pm, que es cuando hay más gente.
   - q: ¿Cuánto dura el viaje en tren?
-    a: Alrededor de 1.5 horas, con una parada de unos quince minutos en la Estación Cascada de la Macarena. Si además piensa visitar el Parque Nacional Tierra del Fuego, reserve media jornada.
+    a: Alrededor de dos horas, con una parada de unos quince minutos en la Estación Cascada de la Macarena. Si además piensa visitar el Parque Nacional Tierra del Fuego, reserve media jornada.
   - q: ¿Hace falta una entrada aparte para el Parque Nacional Tierra del Fuego?
     a: Sí. El tren termina dentro del parque, que cobra su propia entrada. La tarifa vigente figura en el acceso al parque y en el sitio web de Parques Nacionales de Argentina.
   - q: ¿Qué hay cerca del final de la línea?
@@ -22,7 +22,7 @@ faq:
 
 La vía apenas mide medio metro de ancho. Es tan angosta que los vagones parecen sacados de una maqueta ferroviaria, y la pequeña locomotora de vapor que encabeza el convoy llega más o menos a la altura del hombro. Se trata del Ferrocarril Austral Fueguino, que se ofrece a los visitantes con el nombre de Tren del Fin del Mundo.
 
-En vagones de estilo antiguo, el trayecto dura alrededor de 1.5 horas. Remonta el valle del río Pipo, al oeste de Ushuaia, y termina dentro del Parque Nacional Tierra del Fuego. Pocas atracciones de la Patagonia argentina acumulan tantas reseñas, y las valoraciones son altas de forma constante. No espere, eso sí, un paseo apacible: los vagones van llenos, la narración no se detiene y abundan las cámaras asomadas a las ventanillas.
+En vagones de estilo antiguo, el trayecto dura alrededor de dos horas. Remonta el valle del río Pipo, al oeste de Ushuaia, y termina dentro del Parque Nacional Tierra del Fuego. No espere, eso sí, un paseo apacible: los vagones van llenos, la narración no se detiene y abundan las cámaras asomadas a las ventanillas.
 
 ## El tren de los presos
 
@@ -38,7 +38,7 @@ La estación de partida se encuentra en la RN3 km 3065, sobre la ruta que sale d
 - **Traslado con agencia**: muchas agencias de Ushuaia combinan el tren con un recorrido en minibús por el parque nacional. Para quien llega en crucero, es la alternativa más cómoda.
 - **Auto de alquiler**: la estación tiene estacionamiento propio y, al terminar, la RN3 continúa directamente hacia el parque.
 
-Se trata de una terminal en pleno funcionamiento, con boletería, cafetería y tienda de recuerdos. Llegue con tiempo suficiente para retirar los boletos antes de que anuncien su salida.
+Se trata de una terminal en pleno funcionamiento, con boletería, cafetería y tienda de recuerdos. Llegue 40 minutos antes de la salida para registrarse.
 
 ## Quince minutos en La Macarena
 
@@ -60,7 +60,7 @@ Esta atracción es muy concurrida, así que la planificación consiste sobre tod
 
 - **Reserve con antelación.** Durante la temporada de noviembre a marzo, las salidas se agotan, sobre todo los días en que hay cruceros en puerto y los grupos organizados ocupan bloques enteros de asientos. Puede reservar en el sitio web oficial del ferrocarril o en una agencia del centro.
 - **Cuidado con el fin de semana.** Los sábados y domingos, la estación registra su mayor afluencia de 11am a 5pm, es decir, durante casi toda la jornada de funcionamiento. Si solo puede ir el fin de semana, reserve la primera salida después de la apertura de las 8:30am. Si le es posible, vaya entre semana.
-- **Vaya tarde en un día laborable.** Entre semana la estación está más tranquila de 4pm a 5pm. Consulte antes el horario: la estación cierra a las 5pm y el recorrido dura 1.5 horas, por lo que una visita a última hora quizá solo le permita hacer un tramo o aprovechar las instalaciones de la estación.
+- **Tenga en cuenta la última salida.** Durante todo el año, el último tren sale a las 3pm y termina el recorrido alrededor de las 5pm. Llegue a más tardar a las 2:20pm para registrarse. A las 4pm ya es demasiado tarde para subir al tren, incluso si solo quiere hacer el viaje de ida.
 - **Elija la categoría.** Hay varias categorías de asiento; las superiores ofrecen más espacio y servicio a bordo. En el sitio oficial se detalla qué incluye cada una.
 - **Siéntese del lado de las vistas.** Pregunte en la boletería qué lado da al valle del río según su sentido de marcha.
 
@@ -70,7 +70,7 @@ La mayoría paga con tarjeta, tanto en la boletería como en el sitio web. En el
 
 El tren funciona todo el año, pero la experiencia cambia mucho según la estación. En el verano austral hay largas horas de luz, las turberas lucen verdes y las salidas van más llenas. En invierno, la nieve cubre el valle, los vagones tienen calefacción y el vapor resalta sobre las colinas blancas.
 
-Los horarios de salida varían a lo largo del año. La estación abre de 8:30am a 5pm todos los días de la semana. Tan al sur, el tiempo cambia con rapidez, así que lleve una prenda cortavientos incluso en enero, además de algo de abrigo para la parada al aire libre en La Macarena.
+De octubre a abril, los trenes salen a las 9:30am, al mediodía y a las 3pm. De mayo a septiembre, salen a las 9:45am, a las 12:30pm y a las 3pm. La estación abre de 8:30am a 5pm todos los días de la semana. Tan al sur, el tiempo cambia con rapidez, así que lleve una prenda cortavientos incluso en enero, además de algo de abrigo para la parada al aire libre en La Macarena.
 
 ## Después de la última estación: Lapataia y la costa
 
@@ -80,4 +80,4 @@ La mayoría de los pasajeros no regresa en tren, sino que sigue por carretera ha
 - **Laguna Verde**: una parada breve con vistas al río y a las montañas.
 - **Senda Costera**: un sendero que bordea el canal Beagle, ideal para caminantes que dispongan de unas horas.
 
-Si hace el tren en un solo sentido y recorre el parque en vehículo, calcule media jornada; si además sale de caminata, necesitará el día completo. Ya de vuelta en Ushuaia, el museo del presidio es el lugar indicado para cerrar la visita.
+Si hace el tren en un solo sentido y recorre el parque en vehículo, calcule media jornada; si además sale de caminata, necesitará el día completo. Si no visitó el museo del presidio antes de subir al tren, hágalo al volver a Ushuaia.

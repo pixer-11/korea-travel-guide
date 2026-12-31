@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: chennai-chennai-open-international-grandmaster-chess-tournament
-srcHash: '5136e2ff4262'
+srcHash: '2e6cc6fcc262'
 title: 'Torneo Internacional de Ajedrez Gran Maestro Chennai Open: fechas, entradas y sede (Chennai)'
 description: Las fechas de la 17.ª edición del Torneo Internacional de Ajedrez Gran Maestro Chennai Open son del 2 al 9 de enero de 2027, en Chennai (Tamil Nadu). El premio en juego es el Trofeo Sakthi Group Dr. N. Mahalingam.
-quickAnswer: Las fechas de la 17.ª edición del Torneo Internacional de Ajedrez Gran Maestro Chennai Open son del 2 al 9 de enero de 2027, en Chennai (Tamil Nadu). El premio en juego es el Trofeo Sakthi Group Dr. N. Mahalingam. Al tratarse de un abierto válido para el elo FIDE, grandes maestros y aficionados compiten en la misma sala. El público que acude a verlo se encuentra con un silencio absoluto y debe llevar el teléfono apagado.
+quickAnswer: Las fechas de la 17.ª edición del Torneo Internacional de Ajedrez Gran Maestro Chennai Open son del 2 al 9 de enero de 2027, en Chennai (Tamil Nadu). El premio en juego es el Trofeo Sakthi Group Dr. N. Mahalingam. Al tratarse de un abierto válido para el elo FIDE, grandes maestros y aficionados compiten en la misma sala. El público debe tener en cuenta que en la sala de juego reina el silencio y dejar fuera todos los dispositivos electrónicos y relojes de pulsera.
 faq:
   - q: ¿Cuándo es el torneo Gran Maestro Chennai Open de 2027?
     a: Las fechas de la 17.ª edición son del 2 al 9 de enero de 2027, en Chennai (Tamil Nadu). El premio en juego es el Trofeo Sakthi Group Dr. N. Mahalingam.
   - q: ¿Quién puede jugar en el Chennai Open?
-    a: Se trata de un torneo abierto y válido para el elo FIDE. Grandes maestros, jugadores titulados y aficionados con elo compiten en el mismo evento. La participación se gestiona mediante inscripción ante la organización del torneo.
+    a: Se trata de un torneo abierto y válido para el elo FIDE. Grandes maestros, jugadores titulados y aficionados con elo compiten en el mismo evento. La fecha límite de inscripción de los jugadores es el 27 de diciembre de 2026. Los jugadores indios deben estar inscritos en la Federación de Ajedrez de la India (AICF) para la temporada 2026–27 y los de Tamil Nadu también deben estar inscritos en la asociación estatal.
   - q: ¿Puede el público presenciar las partidas?
-    a: Las condiciones para el público las fija la organización. En los abiertos con elo de la India, lo habitual es que los visitantes sigan las partidas desde detrás de los cordones, con el teléfono apagado y sin hablar cerca de los tableros.
+    a: Las condiciones para el público las fija la organización. Lo habitual es que los visitantes sigan las partidas desde detrás de los cordones, sin hablar cerca de los tableros. Todos los dispositivos electrónicos y relojes de pulsera deben quedarse fuera de la sala de juego.
   - q: ¿Qué tiempo hace en Chennai a principios de enero?
     a: A principios de enero, Chennai está ya en su estación seca y más templada, una vez terminado el monzón. Los días son cálidos y las noches, bastante más frescas, lo que convierte este mes en uno de los más agradables para visitar la ciudad.
   - q: ¿Qué más se puede hacer en Chennai durante el torneo?
@@ -24,7 +24,7 @@ En la sala no se oye más que el golpe de los relojes. Las fechas de la 17.ª ed
 
 El propio nombre ya revela el formato. Que sea «abierto» significa que la lista de inscritos no se limita a estrellas invitadas: los profesionales titulados comparten sala con jugadores de club con elo y con juveniles ambiciosos. La etiqueta de «Gran Maestro Internacional» indica que el torneo está concebido para que los participantes puedan conseguir normas de título. Por eso en tantas mesas hay mucho en juego, y no solo en las primeras.
 
-Durante ocho días, las rondas se suceden una tras otra. Quien arranca bien va escalando hacia las mesas principales. Quien tropieza acaba relegado a las largas filas del fondo.
+Durante ocho días, las rondas se suceden una tras otra. Los jugadores que llegan a su tablero más de 15 minutos después del inicio de una ronda pierden la partida. Quien arranca bien va escalando hacia las mesas principales. Quien tropieza acaba relegado a las largas filas del fondo.
 
 ## ¿Por qué precisamente Chennai?
 
@@ -46,10 +46,10 @@ Entre ronda y ronda, el ambiente da un vuelco. En los pasillos, los entrenadores
 
 En un torneo válido para el elo, el público se rige por las mismas normas de silencio que los jugadores. Estas son las pautas que suelen seguir los visitantes en la sala:
 
-- **Teléfono apagado, no solo en silencio.** Según el reglamento de la FIDE, un jugador puede perder la partida si le suena el móvil, y los árbitros de los torneos indios suelen ser estrictos con los dispositivos cerca de los tableros.
+- **Dejar fuera los dispositivos electrónicos y los relojes.** Está prohibido introducir en la sala de juego cualquier dispositivo electrónico o reloj de pulsera, sea del tipo que sea. Si se descubre que un jugador lleva alguno de estos objetos, pierde la partida aunque el dispositivo esté apagado.
 - **Nada de hablar junto a los tableros.** Los visitantes dejan los comentarios sobre una posición para cuando salen de la sala.
 - **Mantener la distancia.** El público se queda detrás de los cordones o a una distancia prudente, y nunca se inclina sobre un tablero.
-- **Fotos, solo al principio.** Muchos torneos permiten hacer fotos durante los primeros minutos de cada ronda y después piden guardar las cámaras.
+- **Dejar las cámaras fuera.** La prohibición de introducir dispositivos electrónicos se aplica a toda la sala de juego.
 - **Salir sin hacer ruido.** Quien abandona la sala suele esperar a que ninguna partida cercana esté en apuros de tiempo.
 
 Por lo general, lo más recomendable es que los visitantes lleven algo de efectivo durante el día, ya que la aceptación de pagos digitales puede variar de un lugar a otro de la ciudad.
@@ -58,7 +58,7 @@ Por lo general, lo más recomendable es que los visitantes lleven algo de efecti
 
 El Aeropuerto Internacional de Chennai se encuentra en Meenambakkam, al sur del centro. La Línea Azul del metro de Chennai lo une con Guindy, Saidapet y las estaciones céntricas, y Ola, Uber y Rapido operan en toda la ciudad. Los mototaxis de tres ruedas están por todas partes; lo habitual es pactar la tarifa o recurrir al taxímetro antes de arrancar.
 
-La organización publica la sede junto con las fechas en la información oficial del torneo. Jugadores y familias visitantes suelen alojarse cerca de ella, porque nadie quiere atravesar la ciudad antes de una ronda: en horas punta, el tráfico de Chennai es muy lento.
+La sala de juego está en el Hotel Ramada Egmore, en Gandhi Irwin Road, Ansari Estate. Los jugadores deben inscribirse a más tardar el 27 de diciembre de 2026. Jugadores y familias visitantes suelen alojarse cerca de ella, porque nadie quiere atravesar la ciudad antes de una ronda: en horas punta, el tráfico de Chennai es muy lento.
 
 Enero es un buen mes para visitar la ciudad. El monzón ya ha pasado, los días son cálidos sin llegar a ser agobiantes y las noches refrescan.
 

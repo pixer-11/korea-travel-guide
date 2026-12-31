@@ -73,17 +73,20 @@ faq:
     a: "Carry cash in tenge. Many stalls also take Kaspi QR payments, but foreign cards don't always work. Ask the price per kilo before anything is weighed."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Under the high roof
 
-Apricots come in a dozen shades of orange here. They sit in pyramids next to walnuts, raisins and sugared fruit, and most of the counters you pass look like that. Green Bazaar is a single indoor hall with a high roof. Long rows of stalls and tables run under it, selling meat, vegetables and dried fruit.
+Apricots come in a dozen shades of orange here. They sit in pyramids next to walnuts, raisins and sugared fruit, and most of the counters you pass look like that. Green Bazaar has several pavilions, including a separate winter one. Long rows of stalls and tables run under the high roof, selling meat, vegetables and dried fruit.
 
-Locals call it Zelyony Bazar in Russian and Kok Bazar in Kazakh. It is one of the most-reviewed places in the city, and plenty of Almaty residents still do their weekly shopping here. Expect company. This is a working market that also happens to be on almost every visitor's list.
+Locals call it Zelyony Bazar in Russian and Kok Bazar in Kazakh. It is one of the best-known places in the city, and plenty of Almaty residents still do their weekly shopping here. Expect company. This is a working market that also happens to be on almost every visitor's list.
+
+The market is being rebuilt in stages, with the work due to finish in 2028, and it does not close completely while that goes on. Expect scaffolding on parts of the outside and some stalls in new places.
 
 ## Reading the stalls
 
-The hall is split into zones. Once you know what each one sells, it gets easier to move around. Things worth looking out for:
+The market is split into zones. Once you know what each one sells, it gets easier to move around. Things worth looking out for:
 
 - **Dried fruit and nuts:** apricots, figs, dates, raisins, almonds and pistachios, piled high and sold by weight.
 - **Kurt:** small, hard balls of dried salty cheese, a Kazakh snack that keeps for months in a suitcase.
@@ -92,7 +95,7 @@ The hall is split into zones. Once you know what each one sells, it gets easier 
 - **Dairy:** look for kumys (fermented mare's milk) and shubat (fermented camel's milk) if you want to try something new.
 - **Honey and spices:** jars of mountain honey and loose spice mixes for plov and other rice dishes.
 
-The meat counters are the most striking part of the hall for a first-timer. Whole cuts hang and lie on open slabs, and butchers cut to order. If you are squeamish, walk the produce rows first.
+The meat counters are the most striking part of the market for a first-timer. Whole cuts hang and lie on open slabs, and butchers cut to order. If you are squeamish, walk the produce rows first.
 
 ## Tasting before you buy
 

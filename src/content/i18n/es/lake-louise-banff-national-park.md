@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-banff-national-park
-srcHash: 'e434ba244469'
+srcHash: 'ad5863617eca'
 title: 'Parque Nacional Banff: guía de viaje del lago Louise (4.8★)'
 description: El lago Louise, en el Parque Nacional Banff (Alberta), se alimenta de un glaciar y está a 57 km al oeste del pueblo de Banff, con acceso desde la autopista Transcanadiense. En su extremo se alza el glaciar Victoria y en su orilla, el Fairmont Chateau Lake Louise. Tiene una valoración de 4.8★ (29,742 reseñas), y aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el Parque Nacional Banff (Alberta), a 57 km al oeste del pueblo de Banff y con acceso desde la autopista Transcanadiense, se encuentra el lago Louise, alimentado por las aguas de un glaciar. El glaciar Victoria cierra su extremo más lejano, mientras que en la orilla se levanta el Fairmont Chateau Lake Louise. En verano, el aparcamiento junto al lago suele llenarse temprano, así que reserve con antelación una plaza en el autobús lanzadera de Parks Canada.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al lago Louise?
     a: Con una hora basta para recorrer la orilla y dar el paseo junto al lago. Si quiere subir a pie hasta la casa de té del lago Agnes o hasta la llanura de los Seis Glaciares, reserve media jornada. Para añadir el lago Moraine o el telecabina, cuente con un día entero.
   - q: ¿Se necesita un pase para visitar el lago Louise?
-    a: Sí. El lago Louise forma parte del Parque Nacional Banff, por lo que todos los visitantes deben tener un pase de Parks Canada. Aparte se cobra el aparcamiento de la orilla. Las tarifas vigentes se publican en la web de Parks Canada y en las entradas del parque.
+    a: El lago Louise forma parte del Parque Nacional Banff, por lo que normalmente se necesita un pase de Parks Canada. Los ciudadanos canadienses y los residentes permanentes no necesitan el pase de entrada ordinario del 18 de junio al 6 de septiembre de 2027. En 2026, el aparcamiento de la orilla se cobraba aparte de 3am a 7pm durante la temporada del autobús lanzadera, del 15 de mayo al 12 de octubre.
 ---
 
 ## A la orilla del agua
@@ -30,8 +30,8 @@ El lago Louise está muy cerca de la autopista Transcanadiense (Highway 1). Lo s
 
 Antes de salir, deje resuelto lo siguiente:
 
-- **El pase del parque.** Para entrar en el Parque Nacional Banff, todo el mundo necesita un pase de Parks Canada. Las tarifas se publican en la web de Parks Canada y en las entradas del parque.
-- **El aparcamiento.** El de la orilla es de pago y en verano suele llenarse temprano. La tarifa vigente está expuesta en el propio aparcamiento y en internet.
+- **El pase del parque.** Normalmente se necesita un pase de Parks Canada. Los ciudadanos canadienses y los residentes permanentes están exentos del 18 de junio al 6 de septiembre de 2027.
+- **El aparcamiento.** El de la orilla suele llenarse temprano en verano. En 2026, se cobraba por aparcar de 3am a 7pm durante la temporada del autobús lanzadera, del 15 de mayo al 12 de octubre.
 - **El autobús lanzadera.** En verano, Parks Canada ofrece hasta el lago un servicio Park and Ride. Las plazas se reservan por internet y le ahorrarán dar vueltas buscando sitio.
 
 ## Té con vistas al lago: el lago Agnes y los Seis Glaciares
@@ -72,6 +72,6 @@ Los jardines y paseos que el Chateau tiene junto al lago están abiertos a todo 
 
 ## Más allá del lago Louise
 
-El lago no es más que una parada en un mapa mucho más amplio. Por carretera, a unos 14 km, se encuentra el **lago Moraine**, en el valle de los Diez Picos. En las últimas temporadas ha cambiado el régimen de acceso a la carretera del lago Moraine (Moraine Lake Road). Antes de planear ir en coche, consulte en Parks Canada las normas vigentes para vehículos y autobuses lanzadera.
+El lago no es más que una parada en un mapa mucho más amplio. Por carretera, a unos 14 km, se encuentra el **lago Moraine**, en el valle de los Diez Picos. La carretera del lago Moraine (Moraine Lake Road) está cerrada a los vehículos particulares todo el año, así que reserve con antelación el autobús lanzadera o un servicio de transporte comercial autorizado.
 
 En verano, el **telecabina de Lake Louise** (Lake Louise Gondola), situado en la estación de esquí, brinda una amplia panorámica del lago y del glaciar Victoria al otro lado del valle. Justo al norte del lago arranca la **Icefields Parkway** (Highway 93 North), que se dirige hacia Jasper. Durante la primera hora de trayecto pasa junto a los lagos Bow y Peyto.

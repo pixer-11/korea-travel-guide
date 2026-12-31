@@ -41,14 +41,14 @@ faq:
   - q: Where is the United Cup played in Sydney?
     a: The Sydney venue is Ken Rosewall Arena, the main court of the Sydney Olympic Park Tennis Centre in Homebush, about 15 km west of the city centre.
   - q: How do I get to Ken Rosewall Arena by public transport?
-    a: Most fans take the train to Olympic Park Station, a 10–15 minute walk from the tennis centre. Parramatta River ferries also stop at Sydney Olympic Park wharf, which is a bus ride from the courts. Opal cards and contactless bank cards or phones work for fares.
+    a: Most fans take the train to Olympic Park Station, a 10–15 minute walk from the tennis centre. On January 2, 3, 9 and 10, no trains run on the City Circle or between Central and Wynyard, so use light rail or metro to connect with trains. Parramatta River ferries also stop at Sydney Olympic Park wharf, which is a bus ride from the courts. Opal cards and contactless bank cards or phones work for fares.
   - q: Where are United Cup tickets sold?
     a: Ticketmaster sells them, and the official site, unitedcup.com, links to it. Each ticket is for one session of three matches. Event tickets generally include train travel to and from Olympic Park, apart from the airport station fee.
   - q: 'Day or night session: which is better?'
     a: Night sessions start at 5:30pm and usually have the bigger, louder crowds and cooler temperatures. Day sessions start at 10:30am, when Sydney is heating up, but a roof over the whole arena shades the seats.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## The season's first serve
@@ -87,7 +87,7 @@ Sydney Olympic Park itself is a big, planned district of stadiums, parkland and 
 
 The train is how most fans reach the tennis.
 
-- **Train:** Olympic Park Station sits inside the precinct, a walk of around 10–15 minutes from the tennis centre. Regular services run via Lidcombe, and on major event days extra trains often run more directly from Central. Event tickets generally include train travel to and from Olympic Park, apart from the airport station fee.
+- **Train:** Olympic Park Station sits inside the precinct, a walk of around 10–15 minutes from the tennis centre. Regular services run via Lidcombe, and on major event days extra trains often run more directly from Central. On January 2, 3, 9 and 10, there are no trains on the City Circle or between Central and Wynyard. Use light rail or metro to connect with trains. On January 9 and 10, trackwork also affects the T1 between Gordon and Milsons Point and the T4 and T8 between Sydenham and Central. Event tickets generally include train travel to and from Olympic Park, apart from the airport station fee.
 - **Ferry:** Parramatta River ferries stop at Sydney Olympic Park wharf, a scenic option from Circular Quay. The wharf sits a bus ride or long walk from the courts.
 - **Car:** The precinct has large multi-level car parks, and Olympic Park's event traffic management applies on busy days.
 

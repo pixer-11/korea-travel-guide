@@ -34,14 +34,14 @@ faq:
   - q: Which MTR station is closest to the expo?
     a: Tin Hau Station (Island Line), Exit A2, is closest to the park's eastern side. Causeway Bay Station, Exit E, is a few minutes' walk via Great George Street.
   - q: Where are opening hours and admission details published?
-    a: The organiser, the Chinese Manufacturers' Association of Hong Kong, publishes daily opening times and admission details on its official site, and admission is handled at the park entrances.
+    a: The organiser, the Chinese Manufacturers' Association of Hong Kong, publishes daily opening times and admission details on its official site. The expo opens from 11am to 9pm through January 3, with admission stopping at 8:30pm. On January 4 it opens from 11am to 8pm, with admission stopping at 7pm. Entry is electronic at the park entrances.
   - q: How long do people usually spend there?
     a: Most visitors spend two to three hours walking the aisles, sampling and shopping. Serious stock-up shoppers often stay longer.
   - q: Can I pay by card?
     a: Cash and Octopus are widely accepted, and many stalls take mobile wallets such as Alipay HK, WeChat Pay or PayMe. Card acceptance varies from stall to stall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A city park turned into a market grid
@@ -54,7 +54,7 @@ This is the Hong Kong Brands and Products Expo, a long-running fair of Hong Kong
 
 The dates are December 12, 2026 – January 4, 2027. The venue for the whole run is Victoria Park, Causeway Bay, the largest park on Hong Kong Island's north shore.
 
-That window covers Christmas, the New Year holiday and several weekends. The organiser publishes daily opening times, admission details and any special programme on its official site. The expo is mostly an outdoor, walk-in event, so the gates and ticket counters sit at the park entrances.
+That window covers Christmas, the New Year holiday and several weekends. The expo opens from 11am to 9pm through January 3, with admission stopping at 8:30pm. On January 4 it opens from 11am to 8pm, with admission stopping at 7pm. There are no physical ticket counters at the park entrances. Use Octopus, Alipay, BoC Pay+ or WeChat Pay for admission.
 
 ## What fills the stalls
 

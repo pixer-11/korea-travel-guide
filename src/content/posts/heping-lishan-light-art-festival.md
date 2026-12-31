@@ -25,12 +25,12 @@ gallery: []
 tags:
   - heping
   - event
-quickAnswer: The Lishan Light Art Festival runs from December 5, 2026 to January 3, 2027 in the Lishan Scenic Area of Heping District, Taichung, the mountain village on the Central Cross-Island Highway between Taichung and Hualien. Admission details come from the organiser. Lishan sits close to 2,000 metres up, so most visitors stay the night and see the installations after the early winter dark.
+quickAnswer: The Lishan Light Art Festival runs from December 5, 2026 to January 3, 2027 in the Lishan Scenic Area of Heping District, Taichung, the mountain village on the Central Cross-Island Highway between Taichung and Hualien. The displays at Lishan Guesthouse square, the visitor centre and the observation deck are free to visit. Lishan sits close to 2,000 metres up, so most visitors stay the night and see the installations after the early winter dark.
 faq:
   - q: When is the Lishan Light Art Festival 2026–27?
-    a: It runs from December 5, 2026 to January 3, 2027 in the Lishan Scenic Area, Heping District, Taichung. That covers Christmas and New Year's Eve.
+    a: It runs from December 5, 2026 to January 3, 2027 in the Lishan Scenic Area, Heping District, Taichung. The lights are on daily from 5pm to 9pm. That covers Christmas and New Year's Eve.
   - q: How do I get to Lishan from Taichung?
-    a: Most drivers go via Puli and Highway 14A over Wuling Pass, then down to Dayuling and along Highway 8 to Lishan. The western stretch of Highway 8 past Guguan has been restricted since the 1999 earthquake. Regional buses also run via Puli, and Yilan connects by Highway 7A.
+    a: Most drivers go via Puli and Highway 14A over Wuling Pass, then down to Dayuling and along Highway 8 to Lishan. The western stretch of Highway 8 past Guguan has been restricted since the 1999 earthquake. Fengyuan Bus routes 865 and 865區 run from Fengyuan via Guguan to Lishan, and Yilan connects by Highway 7A. You can reserve a seat on route 865.
   - q: Can I visit as a day trip?
     a: It's hard. The installations are seen after dark, the roads take several hours, and buses are few. Most visitors stay in a Lishan guesthouse, Lishan Guesthouse, Fushoushan Farm or Wuling Farm.
   - q: How cold is it in December?
@@ -43,6 +43,7 @@ eventVerifiedOn: '2026-12-02'
 eventOrganizer:
   name: Tri-Mountain National Scenic Area Headquarters (Tourism Administration, MOTC)
   url: https://www.trimt-nsa.gov.tw/en/
+updatedDate: '2026-12-31'
 ---
 
 ## A village on a ridge, lit for a month
@@ -53,28 +54,28 @@ For about a month each winter the Lishan Scenic Area hosts a light art festival.
 
 ## Dates for the 2026–27 edition
 
-The festival takes place from December 5, 2026 to January 3, 2027. That window covers Christmas and New Year's Eve, and it ends on the first weekend of January.
+The festival takes place from December 5, 2026 to January 3, 2027. The lights are on daily from 5pm to 9pm. That window covers Christmas and New Year's Eve, and it ends on the first weekend of January.
 
 Because it lasts a full month, nobody has to aim for one night. Weekends and the New Year holiday are when Taiwanese domestic travellers usually come up the mountain. Midweek nights in December tend to suit people who want the village to themselves.
 
 ## Tickets and admission
 
-Admission terms are set by the festival organiser, and the organiser's own announcements are where they are published.
+The displays at Lishan Guesthouse square, the visitor centre and the observation deck are free to visit.
 
 Lishan belongs to the Tri-Mountain National Scenic Area, which is run by Taiwan's tourism authority. The tourism authority's visitor centres are the usual place to find practical information about the area.
 
 ## Getting up the mountain
 
-There are three ways up, and none of them is quick. The western stretch of Highway 8 beyond Guguan has been restricted since the 1999 Jiji earthquake. That closure shapes every route in:
+There are several ways up, and none of them is quick. The western stretch of Highway 8 beyond Guguan has been restricted since the 1999 Jiji earthquake and is closed to ordinary visitor vehicles. That closure shapes every route in:
 
 - **From Taichung by car:** most drivers go via Puli and Highway 14A over Wuling Pass near Hehuanshan. They then drop to Dayuling and follow Highway 8 to Lishan.
 - **From Yilan:** Highway 7A climbs past Wuling Farm and joins Highway 8 at Lishan.
 - **From Hualien:** the eastern Highway 8 runs up through Taroko Gorge. Landslides and earthquake damage close it often, so its status matters more than on the other routes.
-- **By bus:** regional buses reach Lishan from Taichung, typically through Puli, and from Yilan. Services are few, and an EasyCard works on most of them.
+- **By bus:** Fengyuan Bus routes 865 and 865區 reach Lishan from Fengyuan in Taichung via Guguan. You can reserve a seat on route 865. Regional buses also run from Yilan. Services are few, and an EasyCard works on most of them.
 
 Plan for a long day on mountain roads. A winding climb of several hours is normal from either Taichung or Yilan.
 
-## The 5pm mountain dark
+## Mountain evenings
 
 In December the sun sets around 5pm, and it drops behind the ridges sooner than that. The festival's whole season falls in the darkest weeks of the year. You get long evenings of lit installations, and a village that goes still soon after dinner.
 

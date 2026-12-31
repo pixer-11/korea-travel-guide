@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-queen-victoria-market
-srcHash: '8d219304082c'
+srcHash: 'd7aa4d8f1841'
 title: 'Mercado de la Reina Victoria (Queen Victoria Market): guía de viaje de Melbourne (4.5★)'
 description: El Mercado de la Reina Victoria se encuentra en Queen St, en el extremo norte del centro de Melbourne y dentro de la Zona de Tranvía Gratuito. Con 4.5★ (62,003 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Mercado de la Reina Victoria (Queen Victoria Market) se encuentra en Queen St, en el extremo norte del centro de Melbourne y dentro de la Zona de Tranvía Gratuito (Free Tram Zone). Abre martes, jueves y viernes de 6am a 3pm, los sábados de 6am a 4pm y los domingos de 9am a 4pm; lunes y miércoles permanece cerrado. Como los fines de semana se llena de 9am a 4pm, conviene ir entre semana o llegar el sábado antes de las 9am.
@@ -20,7 +20,7 @@ faq:
 
 Bajo el mercado descansan los primeros colonos de Melbourne. Una parte del Antiguo Cementerio de Melbourne (Old Melbourne Cemetery) se extiende debajo del aparcamiento y de los pabellones, y muchas de sus tumbas nunca llegaron a trasladarse. Encima de ellas, la ciudad lleva comprando desde 1878 sus coles, sus paletillas de cordero y sus recuerdos baratos.
 
-El Mercado de la Reina Victoria ocupa dos manzanas delimitadas por las calles Queen, Victoria, Elizabeth y Peel. Figura entre los lugares con más reseñas de toda Australia y suele estar abarrotado, así que lo disfrutará más si organiza la visita teniéndolo en cuenta.
+El Mercado de la Reina Victoria ocupa dos manzanas delimitadas por las calles Franklin, Victoria, Elizabeth y Peel. El mercado suele estar abarrotado, así que lo disfrutará más si organiza la visita teniéndolo en cuenta.
 
 ## Dos manzanas de pabellones y naves
 
@@ -61,7 +61,7 @@ En las carnicerías y charcuterías, indique con exactitud cuánto quiere, ya se
 
 Lo primero es comprobar el día, porque el mercado cierra los lunes y los miércoles. Abre martes, jueves y viernes de 6am a 3pm, los sábados de 6am a 4pm y los domingos de 9am a 4pm. Los mercados nocturnos de temporada y los eventos especiales siguen su propio calendario, así que consulte la página web oficial antes de ir.
 
-Los fines de semana, la afluencia se mantiene de 9am a 4pm, es decir, durante todo el horario de apertura. Si el sábado es su único día disponible, madrugue: las puertas abren a las 6am y, antes de las 9am, podrá recorrer los pasillos sin que la multitud le arrastre.
+Los fines de semana, la afluencia se mantiene de 9am a 4pm, lo que abarca todo el horario de apertura del domingo. Si el sábado es su único día disponible, madrugue: las puertas abren a las 6am y, antes de las 9am, podrá recorrer los pasillos sin que la multitud le arrastre.
 
 Lo ideal es ir una mañana entre semana, ya sea martes, jueves o viernes. Calcule entre 1.5 y 2 horas para ver las naves principales, y algo más si piensa ir picoteando por el camino.
 

@@ -62,10 +62,10 @@ faq:
   - q: How long should I spend at Lake Louise?
     a: An hour covers the shoreline and the lakeshore walk. Allow a half-day to hike to the Lake Agnes Tea House or the Plain of Six Glaciers, and a full day if you add Moraine Lake or the gondola.
   - q: Do I need a pass to visit Lake Louise?
-    a: Yes. Lake Louise is inside Banff National Park, so every visitor needs a Parks Canada pass, and the lakeshore parking lot charges separately. Current prices are posted on the Parks Canada website and at the park gates.
+    a: Lake Louise is inside Banff National Park, so visitors normally need a Parks Canada pass. Canadian citizens and permanent residents don't need a regular admission pass from June 18 to September 6, 2027. In 2026, separate lakeshore parking charges applied from 3am to 7pm during the shuttle season, May 15 to October 12.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Standing at the water's edge
@@ -80,8 +80,8 @@ Lake Louise sits just off the Trans-Canada Highway (Highway 1), about 57 km west
 
 Before you go, sort out:
 
-- **A park pass.** Everyone entering Banff National Park needs a Parks Canada pass. Prices are posted on the Parks Canada site and at the park gates.
-- **Parking.** The lakeshore lot is paid and often full early in summer. The current rate is posted at the lot and online.
+- **A park pass.** Visitors normally need a Parks Canada pass. Canadian citizens and permanent residents are exempt from June 18 to September 6, 2027.
+- **Parking.** The lakeshore lot often fills early in summer. In 2026, parking charges applied from 3am to 7pm during the shuttle season, May 15 to October 12.
 - **The shuttle.** Parks Canada runs a Park and Ride service to the lake in summer. Seats are reserved online, and it saves you from circling the lot.
 
 ## Tea above the lake: Lake Agnes and the Six Glaciers
@@ -118,6 +118,6 @@ The Chateau's lakeside grounds and paths are open to everyone, not just hotel gu
 
 ## Beyond Lake Louise
 
-The lake is one stop on a much bigger map. **Moraine Lake**, in the Valley of the Ten Peaks, is about 14 km away by road. Access to Moraine Lake Road has changed in recent seasons, so check Parks Canada for current shuttle and vehicle rules before you plan to drive it.
+The lake is one stop on a much bigger map. **Moraine Lake**, in the Valley of the Ten Peaks, is about 14 km away by road. Moraine Lake Road is closed to private vehicles year-round, so arrange a shuttle or licensed commercial transport in advance.
 
 In summer, the **Lake Louise Gondola** on the ski hill gives you a wide view back across the valley to the lake and the Victoria Glacier. Just north of the lake, the **Icefields Parkway** (Highway 93 North) begins its run toward Jasper. It passes Bow Lake and Peyto Lake within the first hour.

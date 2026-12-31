@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: paris-festival-du-merveilleux
-srcHash: '288c6f0509fa'
+srcHash: 'cbd8f5228274'
 title: 'Festival du Merveilleux: fechas, entradas y sede (París)'
 description: Las fechas del Festival du Merveilleux en París son del 26 de diciembre de 2026 al 3 de enero de 2027. La sede es el Musée des Arts Forains, situado en los Pavillons de Bercy, en el distrito 12.
-quickAnswer: Las fechas del Festival du Merveilleux en París son del 26 de diciembre de 2026 al 3 de enero de 2027. La sede es el Musée des Arts Forains, situado en los Pavillons de Bercy, en el distrito 12. Con esta edición, el recinto conmemora su 30.º aniversario con atracciones de feria, espectáculos callejeros y números de magia. El museo publica en su web oficial las entradas y la programación de cada día. La estación de metro más cercana es Cour Saint-Émilion, en la línea 14.
+quickAnswer: Las fechas del Festival du Merveilleux en París son del 26 de diciembre de 2026 al 3 de enero de 2027. La sede es el Musée des Arts Forains, situado en los Pavillons de Bercy, en el distrito 12. Con esta edición, el recinto conmemora su 30.º aniversario con atracciones de feria, espectáculos callejeros y números de magia. El museo publica en su web oficial los enlaces de venta de entradas y la programación de cada día. La estación de metro más cercana es Cour Saint-Émilion, en la línea 14.
 faq:
   - q: ¿Cuándo es el Festival du Merveilleux 2026-2027?
-    a: Las fechas son del 26 de diciembre de 2026 al 3 de enero de 2027, en el Musée des Arts Forains de los Pavillons de Bercy, en París.
+    a: Las fechas son del 26 de diciembre de 2026 al 3 de enero de 2027, en el Musée des Arts Forains de los Pavillons de Bercy, en París. El horario del festival es de 10:00 a 18:00 todos los días, con último acceso a las 17:30.
   - q: ¿Dónde está el recinto y cómo se llega?
     a: Los Pavillons de Bercy se encuentran en el 53 avenue des Terroirs de France, en el distrito 12. Se llega con la línea 14 del metro hasta Cour Saint-Émilion, a dos paradas de la Gare de Lyon. Desde la estación hasta la entrada hay un paseo corto.
   - q: ¿Dónde se publican las entradas y la programación?
-    a: El organizador, el Musée des Arts Forains, publica en su web oficial los enlaces de venta, los precios y el programa de cada día.
+    a: El Musée des Arts Forains publica en su web los enlaces de venta de entradas y el programa de cada día. Reserve con antelación una franja horaria de entrada, ya que la venta en taquilla depende del aforo disponible.
   - q: ¿Cuánto tiempo suele pasarse en el festival?
     a: La mayoría de los visitantes dedica entre dos y tres horas. Da tiempo a subir a las atracciones, ver al menos un número de magia y disfrutar de los artistas callejeros que actúan entre las salas.
   - q: ¿Dónde se puede comer cerca?
@@ -48,13 +48,14 @@ Junto a la estación se encuentra Bercy Village. Ocupa Cour Saint-Émilion, una 
 
 ## Cómo suelen transcurrir los días del festival
 
-El Musée des Arts Forains publica en su web oficial las fechas, la programación diaria, los enlaces de venta y los precios de las entradas. Como el festival coincide con las vacaciones escolares francesas, las familias con niños son buena parte del público, tanto entre semana como en fin de semana. La mayoría de los visitantes pasa dentro entre dos y tres horas, tiempo suficiente para subir a las atracciones, ver un número de magia y disfrutar de los artistas de los pasillos.
+El horario del festival es de 10:00 a 18:00 todos los días, con último acceso a las 17:30. Se recomienda reservar con antelación una franja horaria de entrada, ya que el acceso sin reserva depende del aforo disponible. Los grupos de más de 15 personas deben reservar con antelación y entrar antes del mediodía. Los grupos organizados de niños deben hacer la reserva con un adulto por cada tres niños. No se admite a grupos de niños menores de seis años. Como el festival coincide con las vacaciones escolares francesas, las familias con niños son buena parte del público, tanto entre semana como en fin de semana. La mayoría de los visitantes pasa dentro entre dos y tres horas, tiempo suficiente para subir a las atracciones, ver un número de magia y disfrutar de los artistas de los pasillos.
 
 Algunas costumbres facilitan la visita:
 
 - En París se paga con tarjeta de forma habitual. El pago sin contacto se acepta en casi todos los mostradores, también en los cafés de Bercy Village.
 - En las atracciones más populares se forman colas cortas que avanzan con rapidez. Muchas familias recorren primero todas las salas y después vuelven a sus favoritas.
-- Las salas son antiguas bodegas. Muchos visitantes prefieren llevar una prenda ligera antes que un abrigo de invierno pesado que luego tengan que cargar.
+- Las salas son antiguos almacenes. Muchos visitantes prefieren llevar una prenda ligera antes que un abrigo de invierno pesado que luego tengan que cargar.
+- No lleve bolsos grandes ni equipaje, ya que no se permite entrar con ellos.
 - Saludar al personal y a los artistas con un «Bonjour» es lo esperado, y se agradece.
 
 Los números de magia empiezan a horas fijas, y los habituales organizan su recorrido por las salas en función de ellos.

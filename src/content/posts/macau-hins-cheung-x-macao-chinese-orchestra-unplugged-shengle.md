@@ -39,11 +39,11 @@ tags:
 quickAnswer: Hins Cheung x Macao Chinese Orchestra - Unplugged Shengle runs from December 24, 2026 to January 10, 2027 at The Londoner Arena, The Londoner Macao, on Macau's Cotai Strip, with tickets sold through cotaiticketing.com. The Cantopop singer performs with a full Chinese orchestra across a run of nights spanning Christmas and New Year. The Londoner Macao publishes the schedule on londonermacao.com.
 faq:
   - q: When is Hins Cheung x Macao Chinese Orchestra - Unplugged Shengle?
-    a: The concerts run from December 24, 2026 to January 10, 2027. The Londoner Macao lists each performance date on londonermacao.com.
+    a: The ten concerts are on December 24–27 and 31, 2026, then January 1–3 and 9–10, 2027. Christmas Eve and New Year's Eve shows start at 9:30pm, and all other shows start at 8pm.
   - q: Where is the venue?
     a: The concerts are at The Londoner Arena, inside The Londoner Macao on the Cotai Strip. Indoor walkways link it to The Venetian Macao and The Parisian Macao.
   - q: Where are tickets sold?
-    a: Tickets are sold on cotaiticketing.com and at the Cotai Ticketing box offices in the Sands resorts. Prices by seating zone appear on the ticketing site.
+    a: Tickets are sold exclusively through Cotai Ticketing, online or by phone. The box offices in the Sands resorts handle ticket collection.
   - q: How do people get there from Hong Kong?
     a: Most take a TurboJET or Cotai Water Jet ferry, or a coach over the Hong Kong–Zhuhai–Macao Bridge. From the ferry terminals or the border, the free Sands shuttle buses run to the Cotai resorts.
   - q: Is this a regular pop concert?
@@ -51,6 +51,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+updatedDate: '2026-12-31'
 ---
 
 ## Erhu, pipa and a Cantopop voice
@@ -59,7 +60,7 @@ This run takes Hins Cheung out of the band setup. For *Unplugged - Shengle*, the
 
 Cheung built his name on ballads such as "櫻花樹下" and "斷點". His trained, wide-ranging voice suits acoustic arrangements better than most. The orchestra is Macau's government-backed traditional ensemble, founded in 1987, and is used to working with pop artists as well as classical repertoire.
 
-The concerts run from December 24, 2026 to January 10, 2027, over Christmas Eve, New Year's Eve and the first stretch of January. The organiser does not publish a song list. Expect Cantonese repertoire.
+The ten concerts fall on December 24–27 and 31, 2026, then January 1–3 and 9–10, 2027. Shows start at 8pm, except on Christmas Eve and New Year's Eve, when they start at 9:30pm. The organiser does not publish a song list. Expect Cantonese repertoire.
 
 ## The Londoner Arena, Cotai
 
@@ -80,7 +81,7 @@ The holiday run overlaps with Macau's busiest hotel weeks. Fans from Hong Kong o
 
 ## Tickets and concert-night habits
 
-Tickets are sold on cotaiticketing.com, the Sands-run platform for its Cotai venues. The Cotai Ticketing box offices inside the Sands resorts also sell them. The Londoner Macao lists every show date on londonermacao.com. Pricing by seating zone appears on the ticketing page, not here.
+Tickets are sold exclusively on cotaiticketing.com or by phone through Cotai Ticketing. The Cotai Ticketing box offices inside the Sands resorts handle collection. Children under three can enter without a ticket only if an adult supervises them throughout and they take no separate seat. The Londoner Macao lists every show date on londonermacao.com. See the ticketing page for seating zones and ticket details.
 
 On the night, attendees usually:
 

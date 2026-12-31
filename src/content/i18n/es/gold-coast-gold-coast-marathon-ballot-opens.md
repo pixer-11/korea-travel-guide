@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-gold-coast-marathon-ballot-opens
-srcHash: '912719914db3'
+srcHash: '4b99218da732'
 title: 'Apertura del sorteo del Maratón de Gold Coast: fechas, inscripciones y sede (Gold Coast)'
 description: 'Apertura del sorteo del Maratón de Gold Coast: el sorteo gratuito de plazas para 2027, que en esta carrera hace las veces de venta de entradas, está abierto del 8 de diciembre de 2026 al 8 de enero de 2027. Las fechas del fin de semana de carreras son el 3 y el 4 de julio de 2027.'
 quickAnswer: 'Apertura del sorteo del Maratón de Gold Coast: el sorteo gratuito de plazas para 2027, que en esta carrera hace las veces de venta de entradas, está abierto del 8 de diciembre de 2026 al 8 de enero de 2027. Las fechas del fin de semana de carreras son el 3 y el 4 de julio de 2027. La salida y la meta están en Broadwater Parklands, en Southport (Gold Coast). Events Management Queensland publica toda la información del sorteo en goldcoastmarathon.com.au/enter/.'
@@ -53,7 +53,7 @@ En el sudeste de Queensland, julio es pleno invierno. Las mañanas son frescas y
 
 ## Un fin de semana entero de distancias
 
-El maratón es la prueba estrella, pero no la única. El programa del fin de semana suele incluir un medio maratón, un 10 km, una carrera popular corta y pruebas infantiles de velocidad. Por tradición, las distancias cortas se disputan el sábado y el medio maratón y el maratón, el domingo.
+El maratón es la prueba estrella, pero no la única. El programa del fin de semana suele incluir un medio maratón, un 10 km, una carrera popular corta y pruebas infantiles de velocidad. El medio maratón es el sábado 3 de julio de 2027 y el maratón, el domingo 4 de julio de 2027.
 
 Las distancias exactas, los horarios de salida y las normas de edad de 2027 figuran en goldcoastmarathon.com.au. Muchas familias se reparten el fin de semana: los niños corren un día y uno de los padres compite el otro.
 
@@ -92,7 +92,7 @@ El maratón tiene un gran tirón, de modo que el alojamiento en primera línea d
 
 El Broadwater es un buen sitio para recuperarse. The Spit está al otro lado del Broadwater y se llega por Seaworld Drive desde Main Beach. En Tedder Avenue, en Main Beach, hay cafeterías perfectas para un brunch largo después de la carrera.
 
-Más abajo, siguiendo el recorrido, hay otros lugares donde reponerse:
+Más abajo, siguiendo la costa, hay otros lugares donde reponerse:
 
 - **La playa de Surfers Paradise y su paseo marítimo** invitan a caminar despacio para soltar las piernas cansadas.
 - **El Parque Nacional de Burleigh Heads** tiene un sendero que rodea el promontorio, y la rompiente de punta que hay a sus pies es muy apreciada por los surfistas.

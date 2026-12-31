@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-green-world-ecological-farm
-srcHash: 'c161608f2595'
+srcHash: '90e2cb701518'
 title: 'Granja Ecológica Green World: guía de viaje de Hsinchu (4.5★)'
 description: En el municipio de Beipu, a unos 40–50 minutos en coche de la ciudad de Hsinchu, la Granja Ecológica Green World combina un amplio parque de fauna al aire libre con un jardín botánico. Con 4.5★ (31,145 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: A unos 40–50 minutos en coche de la ciudad de Hsinchu, en el municipio de Beipu, se extiende la Granja Ecológica Green World (Green World Ecological Farm), un amplio parque de fauna al aire libre que es también jardín botánico. Para ver los espectáculos con animales, recorrer los aviarios transitables y pasear por los senderos junto al lago conviene reservar entre 3 y 4 horas. Entre semana, de 9am a 5pm, el ambiente es bastante más tranquilo que los fines de semana, cuando la afluencia no deja de crecer a partir de las 10am.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Merece la pena combinar la visita con algún otro lugar cercano?
     a: Sí. A poca distancia en coche se encuentra la Calle Antigua de Beipu (Beipu Old Street), famosa por el té lei cha hakka y los pasteles de caqui, un complemento perfecto para la visita a la granja.
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información publicada, la granja abre todos los días del año de 8:30am a 5:30pm. Aun así, compruebe el horario antes de ir, ya que puede variar según la temporada.
+    a: La granja abre todos los días del año de 8:30am a 5:30pm. Compruebe el horario antes de ir, ya que puede cambiar.
 ---
 
 ## Por qué ir
 
 Lo que atrae aquí es esa curiosa superposición de pasarelas selváticas y parque temático de granja. La Granja Ecológica Green World (Green World Ecological Farm) ocupa las colinas del municipio de Beipu, y nada más cruzar la entrada el ruido del tráfico se desvanece: en su lugar se oyen el canto de los pájaros y el susurro de los bambús que se alzan sobre su cabeza.
 
-Pocas atracciones de la zona de Hsinchu acumulan tantas reseñas, y sus dimensiones lo explican. Lagos, pasarelas por el bosque, invernaderos y cercados abiertos se enlazan mediante caminos sombreados, de modo que ni siquiera en una tarde calurosa pasará mucho rato a pleno sol.
+El parque ocupa una amplia franja de la ladera. Lagos, pasarelas por el bosque, invernaderos y cercados abiertos se enlazan mediante caminos sombreados, de modo que ni siquiera en una tarde calurosa pasará mucho rato a pleno sol.
 
 ## Cómo llegar
 
@@ -43,7 +43,7 @@ Lleve calzado adecuado. Aunque los caminos están casi todos pavimentados, suben
 
 ## Cuándo ir
 
-La granja abre todos los días de 8:30am a 5:30pm y no figura ningún día de cierre semanal. Aun así, confírmelo antes de ponerse en camino, porque los horarios cambian según la temporada.
+La granja abre todos los días de 8:30am a 5:30pm. Compruebe el horario antes de salir en coche, ya que puede variar según la temporada.
 
 Si busca espacio para moverse con holgura, lo mejor es ir entre semana: la tranquilidad se mantiene durante toda la franja de 9am–5pm. Los fines de semana la situación cambia por completo, ya que la afluencia crece sin parar desde las 10am y sigue siendo intensa toda la tarde, sobre todo en los festivos nacionales.
 
@@ -56,9 +56,9 @@ No se trata de un rincón secreto, sino de un destino muy concurrido, así que l
 - **Vaya temprano y entre semana** si su agenda se lo permite. Gracias a la franja tranquila de 9am–5pm, podrá recorrer el circuito de espectáculos sin hacer cola para conseguir sitio.
 - **Consulte antes los horarios de los espectáculos.** Diríjase directamente al panel informativo de la entrada y planifique su recorrido según la programación, en lugar de deambular con la esperanza de dar con alguno.
 - **Lleve efectivo y tarjeta.** Las taquillas y la mayoría de los puestos de comida aceptan ambos, pero algunos pequeños vendedores de tentempiés del recinto prefieren a veces el efectivo.
-- **Dosifique sus fuerzas.** El recinto es más grande y empinado de lo que sugieren las fotos: plantéelo como una jornada a pie y no como una parada rápida.
+- **Dosifique sus fuerzas.** El recinto es más grande y tiene más cuestas de lo que sugieren las fotos, así que planifique una jornada a pie.
 - **El error habitual**: quienes llegan después de las 10am un fin de semana e intentan verlo todo acaban corriendo durante la última hora antes del cierre. Llegue antes o asuma que tendrá que saltarse alguna zona.
-- Lleve sombrero y una botella rellenable: hay sombra de sobra, pero hacia el mediodía los cercados abiertos se calientan.
+- Lleve un sombrero y una botella de agua rellenable. Hay sombra de sobra, pero hacia el mediodía ya hace calor en los cercados abiertos.
 
 ## Alrededores
 

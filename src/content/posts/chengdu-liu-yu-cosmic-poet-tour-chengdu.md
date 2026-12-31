@@ -29,7 +29,7 @@ tags:
 quickAnswer: The Liu Yu "Cosmic Poet" Tour – Chengdu dates are January 1 and 2, 2027, and the venue for both nights is the Chengdu Wuliangye Culture and Sports Center Comprehensive Gymnasium (成都五粮液文化体育中心综合体育馆). These are the tour's New Year's concerts. Tickets and show times come from the organiser's official channels.
 faq:
   - q: When are Liu Yu's Cosmic Poet concerts in Chengdu?
-    a: The Chengdu dates are January 1 and 2, 2027. They are billed as the tour's New Year's concerts.
+    a: The Chengdu dates are January 1 and 2, 2027, with both concerts starting at 7pm. They are billed as the tour's New Year's concerts.
   - q: Where is the venue?
     a: Both nights are at the Chengdu Wuliangye Culture and Sports Center Comprehensive Gymnasium (成都五粮液文化体育中心综合体育馆). It is an indoor multi-purpose arena. Showing the Chinese name to a taxi driver or typing it into Didi is the most reliable way to get there.
   - q: Do foreign visitors need a passport to get in?
@@ -40,6 +40,7 @@ faq:
     a: Concertgoers often fill the daytime with the Giant Panda Breeding Research Base (best in the morning), Wenshu Monastery and Kuanzhai Xiangzi. Hotpot after the show is a Chengdu tradition.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two Nights to Open 2027

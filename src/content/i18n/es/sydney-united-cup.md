@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-united-cup
-srcHash: '6b8775fadf33'
+srcHash: '0fdfbb93100c'
 title: 'United Cup: fechas, entradas y sede (Sídney)'
 description: La United Cup es un torneo de tenis por equipos mixtos. Las sesiones de Sídney son del 2 al 10 de enero de 2027 en el Ken Rosewall Arena, con la final el día 10.
 quickAnswer: La United Cup es un torneo de tenis por equipos mixtos que abre la temporada. En 2027, las sesiones de Sídney son del 2 al 10 de enero en el Ken Rosewall Arena del Sydney Olympic Park, donde también se juega la final, el 10 de enero. Perth, la otra sede, empieza el 1 de enero. Las sesiones diurnas comienzan a las 10:30 y las nocturnas a las 17:30, y a las entradas se llega desde unitedcup.com.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se juega la United Cup en Sídney?
     a: La sede de Sídney es el Ken Rosewall Arena, la pista principal del Sydney Olympic Park Tennis Centre. Se encuentra en Homebush, a unos 15 km al oeste del centro de la ciudad.
   - q: ¿Cómo se llega al Ken Rosewall Arena en transporte público?
-    a: La mayoría de los aficionados toma el tren hasta la estación Olympic Park (Olympic Park Station), a 10–15 minutos a pie del complejo de tenis. Los ferris del río Parramatta también paran en el muelle de Sydney Olympic Park, desde donde hay que tomar un autobús hasta las pistas. Para pagar el billete sirven la tarjeta Opal y las tarjetas bancarias o los móviles sin contacto.
+    a: La mayoría de los aficionados toma el tren hasta la estación Olympic Park (Olympic Park Station), a 10–15 minutos a pie del complejo de tenis. Los días 2, 3, 9 y 10 de enero no hay trenes en el City Circle ni entre Central y Wynyard, por lo que hay que tomar el tren ligero o el metro para enlazar con los trenes. Los ferris del río Parramatta también paran en el muelle de Sydney Olympic Park, desde donde hay que tomar un autobús hasta las pistas. Para pagar el billete sirven la tarjeta Opal y las tarjetas bancarias o los móviles sin contacto.
   - q: ¿Dónde se venden las entradas para la United Cup?
     a: Las vende Ticketmaster, y la web oficial, unitedcup.com, enlaza con la página de venta. Cada entrada vale para una sesión de tres partidos. Las entradas suelen incluir el viaje en tren de ida y vuelta a Olympic Park, salvo la tasa de las estaciones del aeropuerto.
   - q: '¿Sesión diurna o nocturna: cuál es mejor?'
@@ -54,7 +54,7 @@ El propio Sydney Olympic Park es un gran distrito planificado de estadios, zonas
 
 La mayoría de los aficionados va al tenis en tren.
 
-- **Tren:** la estación Olympic Park (Olympic Park Station) está dentro del recinto, a unos 10–15 minutos a pie del complejo de tenis. Los servicios regulares pasan por Lidcombe, y en las jornadas de grandes eventos suele haber trenes adicionales con un trayecto más directo desde Central. Las entradas suelen incluir el viaje de ida y vuelta en tren a Olympic Park, salvo la tasa de las estaciones del aeropuerto.
+- **Tren:** la estación Olympic Park (Olympic Park Station) está dentro del recinto, a unos 10–15 minutos a pie del complejo de tenis. Los servicios regulares pasan por Lidcombe, y en las jornadas de grandes eventos suele haber trenes adicionales con un trayecto más directo desde Central. Los días 2, 3, 9 y 10 de enero no hay trenes en el City Circle ni entre Central y Wynyard. Para enlazar con los trenes, hay que tomar el tren ligero o el metro. Los días 9 y 10 de enero, las obras en las vías afectan también a la línea T1 entre Gordon y Milsons Point y a las líneas T4 y T8 entre Sydenham y Central. Las entradas suelen incluir el viaje de ida y vuelta en tren a Olympic Park, salvo la tasa de las estaciones del aeropuerto.
 - **Ferri:** los ferris del río Parramatta paran en el muelle de Sydney Olympic Park, una opción pintoresca para quien sale de Circular Quay. Desde el muelle hasta las pistas hay que tomar un autobús o dar un largo paseo.
 - **Coche:** el recinto cuenta con grandes aparcamientos de varias plantas, y en los días de mayor afluencia se aplica el plan de gestión del tráfico de Olympic Park para eventos.
 
