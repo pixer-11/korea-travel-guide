@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: seoul-catyouve-katseye-solo-concert-korea-debut
-srcHash: '5edb49b371a9'
-title: 'CatYouVe (KATSEYE) Solo Concert Korea Debut: fechas, entradas y recinto (Seúl)'
-description: CatYouVe (KATSEYE) Solo Concert Korea Debut es el primer concierto propio del grupo en Corea.
-quickAnswer: CatYouVe (KATSEYE) Solo Concert Korea Debut es el primer concierto propio del grupo en Corea. La fecha es el 4 de febrero de 2027 y el recinto, el KSPO Dome del Parque Olímpico de Seúl, de modo que las entradas para el espectáculo de 2027 corresponden a esa única noche. El horario y los enlaces de venta proceden del anuncio del organizador. Los fans suelen organizarse pensando en una fría noche de febrero en el distrito de Songpa-gu.
+srcHash: '60775e157d08'
+title: 'KATSEYE: The Wildworld Tour in Korea: fechas, entradas y recinto (Seúl)'
+description: 'KATSEYE: The Wildworld Tour in Korea es el primer concierto propio del grupo en Corea. La fecha es el 4 de febrero de 2027 en el KSPO Dome de Seúl, y NOL es el punto de venta oficial de las entradas.'
+quickAnswer: 'KATSEYE: The Wildworld Tour in Korea es el primer concierto propio del grupo en Corea. La fecha es el 4 de febrero de 2027 y el recinto, el KSPO Dome del Parque Olímpico de Seúl, de modo que las entradas para el espectáculo de 2027 corresponden a esa única noche. NOL es el punto de venta oficial. Los fans suelen organizarse pensando en una fría noche de febrero en el distrito de Songpa-gu.'
 faq:
   - q: ¿Cuándo y dónde es el primer concierto en solitario de KATSEYE en Corea?
     a: La fecha es el 4 de febrero de 2027 y el recinto es el KSPO Dome, situado en el Parque Olímpico del distrito de Songpa-gu, en Seúl.
   - q: ¿Dónde se venden las entradas?
-    a: El anuncio del organizador indica la plataforma de venta. Los conciertos en grandes recintos coreanos suelen venderse a través de las principales plataformas nacionales, y algunos cuentan con una página internacional para compradores del extranjero.
+    a: NOL es el punto de venta oficial, según el aviso del grupo en Weverse. Primero hubo preventas para el club de fans y del artista, y la venta general se abrió el 12 de noviembre de 2026. La página del evento de Live Nation Korea, en livenation.kr, enlaza con la venta. Los paquetes VIP se venden aparte en la Weverse Shop de KATSEYE.
   - q: ¿Cómo se llega al KSPO Dome?
     a: Hay que tomar el metro de Seúl hasta el Parque Olímpico. En la web del recinto se explica el camino desde cada una de las estaciones cercanas, y el billete puede pagarse con la tarjeta T-money.
   - q: ¿Qué tiempo cabe esperar?
@@ -30,7 +30,7 @@ El KSPO Dome se construyó para las pruebas de gimnasia de los Juegos Olímpicos
 
 En las noches de concierto, la pista suele dividirse en zonas de pie o con asientos frente a un escenario situado en un extremo. Desde las gradas superiores se contempla por completo la estructura de iluminación y el mar de bastones luminosos. Las gradas inferiores, en cambio, quedan más cerca de las pasarelas laterales cuando el diseño del escenario las incluye.
 
-Los enlaces de venta y el horario del espectáculo llegan con el anuncio del organizador, donde figura la plataforma de venta. Los conciertos en grandes recintos coreanos suelen venderse a través de las principales plataformas nacionales, y algunos ofrecen una página internacional aparte para quienes compran desde fuera de Corea.
+NOL es el punto de venta oficial de las entradas. La página del evento de Live Nation Korea, en livenation.kr, enlaza con la venta, que se abrió al público el 12 de noviembre de 2026. Los paquetes VIP se venden aparte en la Weverse Shop de KATSEYE.
 
 ## Cómo llegar al Parque Olímpico
 

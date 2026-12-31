@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: dobbiaco-fis-cross-country-world-cup-tour-de-ski-dobbiaco-toblach
-srcHash: '904ebf0f7437'
-title: 'Copa del Mundo de Esquí de Fondo FIS, Tour de Ski – Dobbiaco/Toblach: fechas, entradas y sede (Dobbiaco)'
-description: Las fechas de la Copa del Mundo de Esquí de Fondo FIS, Tour de Ski – Dobbiaco/Toblach, son del 29 al 31 de enero de 2027. La sede es el Nordic Arena Toblach, en Dobbiaco (Tirol del Sur), y las entradas se venden en dolomitinordicski.com.
-quickAnswer: 'Las fechas de la Copa del Mundo de Esquí de Fondo FIS, Tour de Ski – Dobbiaco/Toblach, son del 29 al 31 de enero de 2027. La sede es el Nordic Arena Toblach, en Dobbiaco (Tirol del Sur), y las entradas se venden en dolomitinordicski.com. El programa consta de tres carreras: unos 10 km de estilo libre con salida por intervalos, un esprint de estilo libre y unos 20 km de estilo clásico con salida en masa. El calendario completo de las pruebas figura en fis-ski.com.'
+srcHash: '430005282df9'
+title: 'Copa del Mundo de Esquí de Fondo FIS – Dobbiaco/Toblach: fechas, entradas y sede (Dobbiaco)'
+description: Las fechas de la Copa del Mundo de Esquí de Fondo FIS en Dobbiaco/Toblach son del 29 al 31 de enero de 2027. La sede es el Nordic Arena Toblach, en Dobbiaco (Tirol del Sur). El aparcamiento, los actos paralelos y las entradas VIP figuran en worldcup-dobbiaco.it.
+quickAnswer: 'Las fechas de la Copa del Mundo de Esquí de Fondo FIS en Dobbiaco/Toblach son del 29 al 31 de enero de 2027. La sede es el Nordic Arena Toblach, en Dobbiaco (Tirol del Sur). El aparcamiento, los actos paralelos y las entradas VIP figuran en worldcup-dobbiaco.it, la web del organizador. El programa consta de tres carreras: unos 10 km de estilo libre con salida por intervalos, un esprint de estilo libre y unos 20 km de estilo clásico con salida en masa. El calendario completo de las pruebas figura en fis-ski.com.'
 faq:
   - q: ¿Cuándo y dónde es el fin de semana de la Copa del Mundo de Toblach en 2027?
     a: Las fechas son del 29 al 31 de enero de 2027. Durante los tres días, la sede es el Nordic Arena Toblach, en Dobbiaco/Toblach (Tirol del Sur, Italia).
   - q: ¿Qué carreras incluye el programa?
     a: 'Son tres: unos 10 km de estilo libre con salida por intervalos, un esprint de estilo libre y unos 20 km de técnica clásica con salida en masa. La FIS publica el orden de las pruebas y los horarios de salida en fis-ski.com.'
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas se venden a través de la página del Tour de Ski en dolomitinordicski.com, donde también se publican los precios vigentes.
+    a: Las entradas VIP son para uno, dos o tres días, con reserva anticipada o compra en el recinto. El organizador publica los precios y el formulario de pedido en worldcup-dobbiaco.it. La pulsera VIP se recoge en la oficina de acreditaciones del Nordic Arena. La misma web incluye el programa de carreras y el aparcamiento para visitantes.
   - q: ¿Cómo suele llegar el público a Dobbiaco para ver las carreras?
-    a: La mayoría llega en tren. La estación de Dobbiaco/Toblach pertenece al ferrocarril del Val Pusteria, la línea que une Fortezza/Franzensfeste con San Candido/Innichen. En la web del evento, dolomitinordicski.com, se indica cómo llegar al estadio los días de competición.
+    a: La mayoría llega en tren. La estación de Dobbiaco/Toblach pertenece al ferrocarril del Val Pusteria, la línea que une Fortezza/Franzensfeste con San Candido/Innichen. Para quienes van en coche, la web del organizador, worldcup-dobbiaco.it, señala en un mapa el aparcamiento para visitantes, a un corto paseo del estadio.
   - q: ¿Qué frío hace y cómo se viste el público?
     a: A finales de enero, a unos 1.200 m de altitud, la zona está en pleno invierno y son frecuentes las mañanas con temperaturas muy por debajo de los -10 °C. Los espectadores suelen llevar botas aislantes con buen agarre, varias capas de ropa y gafas de sol, además de calentadores de manos y alguna bebida caliente.
 ---
@@ -40,13 +40,13 @@ Si no conoce este deporte, el esprint es la prueba más fácil de seguir desde u
 
 Desde hace años, Toblach acoge pruebas de la Copa del Mundo y etapas del Tour de Ski, y el estadio se construyó precisamente con ese fin. Está a las afueras de la localidad, en pleno fondo del valle. Cuenta con una zona de salida y meta, pantallas de cronometraje y circuitos que se adentran en los prados y bosques de los alrededores.
 
-Lo habitual es llegar en tren. La estación de Dobbiaco/Toblach pertenece al ferrocarril del Val Pusteria, la línea que remonta el valle desde Fortezza/Franzensfeste hasta San Candido/Innichen. En la web del evento, dolomitinordicski.com, se indica cómo llegar al estadio los días de competición.
+Lo habitual es llegar en tren. La estación de Dobbiaco/Toblach pertenece al ferrocarril del Val Pusteria, la línea que remonta el valle desde Fortezza/Franzensfeste hasta San Candido/Innichen. Quienes llegan en coche siguen las señales hasta el aparcamiento para visitantes, a un corto paseo del estadio y marcado en el mapa de worldcup-dobbiaco.it.
 
 Muchos visitantes se alojan en el propio Dobbiaco. Otros prefieren los pueblos vecinos de la misma línea, como San Candido/Innichen y Villabassa/Niederdorf.
 
 ## Entradas y programa de carreras
 
-Para los aspectos prácticos hay dos páginas web. Las entradas para las carreras de Toblach se venden en dolomitinordicski.com, el sitio de la red de esquí de fondo Dolomiti Nordicski, cuya página del evento reúne los enlaces de venta. La FIS, por su parte, publica en fis-ski.com el programa oficial, las listas de salida y los resultados.
+Para los aspectos prácticos hay dos páginas web. En worldcup-dobbiaco.it, el sitio del organizador, Sport OK Toblach, están el programa de cada día, el aparcamiento para visitantes, los actos paralelos y las entradas VIP. La FIS, por su parte, publica en fis-ski.com el programa oficial, las listas de salida y los resultados.
 
 El orden de las pruebas y sus horarios de salida figuran en fis-ski.com. Los aficionados que organizan el viaje en torno a una sola disciplina suelen consultar allí qué día es su carrera.
 

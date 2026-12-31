@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: seoul-catyouve-katseye-solo-concert-korea-debut
-srcHash: '5edb49b371a9'
-title: CatYouVe（KATSEYE）韩国首场单独演唱会：日期、门票与场馆（首尔）
-description: CatYouVe（KATSEYE）韩国首场单独演唱会，是这支女团在韩国举办的第一场个人专场演出。
-quickAnswer: CatYouVe（KATSEYE）韩国首场单独演唱会是该团在韩国的第一场个人专场。演出日期为2027年2月4日，地点为首尔奥林匹克公园内的KSPO巨蛋（KSPO Dome）。2027年这场演出的门票，买的就是这唯一一晚。开演时间和购票链接以主办方公告为准。粉丝们安排行程时，通常会把松坡区二月夜晚的寒冷考虑进去。
+srcHash: '60775e157d08'
+title: KATSEYE「The Wildworld Tour」韩国首场单独演唱会：日期、门票与场馆（首尔）
+description: KATSEYE「The Wildworld Tour」韩国站是这支女团在韩国举办的第一场个人专场，日期为2027年2月4日，地点在首尔KSPO巨蛋，官方售票平台为NOL。
+quickAnswer: KATSEYE「The Wildworld Tour」韩国站是该团在韩国的第一场个人专场。演出日期为2027年2月4日，地点为首尔奥林匹克公园内的KSPO巨蛋（KSPO Dome）。2027年这场演出的门票，买的就是这唯一一晚。官方售票平台是NOL。粉丝们安排行程时，通常会把松坡区二月夜晚的寒冷考虑进去。
 faq:
   - q: KATSEYE韩国首场单独演唱会的时间和地点是？
     a: 日期为2027年2月4日，地点为首尔松坡区奥林匹克公园内的KSPO巨蛋。
   - q: 门票在哪里出售？
-    a: 主办方公告中会写明售票平台。韩国的体育馆级演出一般通过国内几大票务网站发售，部分演出还为海外观众开设了国际购票页面。
+    a: 官方售票平台是NOL，KATSEYE在Weverse上的公告里有说明。粉丝会和艺人预售之后，公开发售于2026年11月12日开始。Live Nation Korea的演出页面（livenation.kr）有购票链接。VIP套餐在KATSEYE的Weverse Shop单独发售。
   - q: 怎样前往KSPO巨蛋？
     a: 乘首尔地铁到奥林匹克公园即可。场馆官网列有从附近各地铁站出发的步行路线，车费用T-money卡支付。
   - q: 当天天气大概如何？
@@ -30,7 +30,7 @@ KSPO巨蛋原本是为1988年首尔奥运会的体操比赛而建，此后逐渐
 
 演唱会当晚，内场通常在尽头舞台前划分为站席区或坐席区。从高层看台能把灯光装置和满场应援棒的光海尽收眼底；若舞台设计用到两侧延伸台，低层看台离得最近。
 
-购票链接和开演时间随主办方公告一并发布，公告中会写明售票平台。韩国的体育馆级演出一般通过国内几大票务网站发售，部分演出还另设面向海外观众的国际购票页面。
+官方售票平台是NOL。Live Nation Korea的演出页面（livenation.kr）有购票链接，公开发售于2026年11月12日开始。VIP套餐在KATSEYE的Weverse Shop单独发售。
 
 ## 前往奥林匹克公园
 

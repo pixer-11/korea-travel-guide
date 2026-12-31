@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-17'
 eventEndDate: '2027-01-17'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-31'
 eventRecurring: true
 eventOrganizer:
   name: Asdeporte
@@ -38,8 +38,10 @@ faq:
   - q: Do I have to wear a costume?
     a: No. Many runners wear green, face paint or ogre ears, and plenty run in ordinary kit. On the 15K, most costumed runners choose light outfits so they don't overheat.
 aiGenerated: true
-draft: false
+draft: true
 eventCheckedOn: '2026-12-30'
+heldReason: cancelled
+updatedDate: '2026-12-31'
 ---
 
 ## A green race on a January Sunday

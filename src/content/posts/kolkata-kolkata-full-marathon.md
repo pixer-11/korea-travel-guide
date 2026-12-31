@@ -25,15 +25,16 @@ faq:
   - q: When and where is the Kolkata Full Marathon?
     a: The race date is February 7, 2027, and the venue is Salt Lake, Kolkata. NEB Sports organises it, and the details are on kolkatafullmarathon.com.
   - q: Where and when do I collect my BIB?
-    a: BIBs are handed out at the BIB Expo, one day before the race (February 6, 2027), at the venue the organiser designates. There is no BIB Expo on race day.
+    a: BIBs are handed out at the BIB Expo, one day before the race (February 6, 2027), at the venue the organiser designates. There is no BIB Expo on race day. Bring a government-issued photo ID, such as an Aadhaar card, driving licence or passport, and a copy of the registration email or text message.
   - q: Can someone else collect my race kit?
-    a: Yes. They need a consent letter from you, the registered participant.
+    a: Yes. They need a signed consent letter from you, the registered participant, and a copy of your photo ID.
   - q: Can I register on race day?
     a: No. The organiser does not offer on-spot registration. You can only register through kolkatafullmarathon.com.
   - q: What is the weather like for the race?
     a: February is in Kolkata's dry winter. Early mornings are usually around 15–20°C (59–68°F) and get warmer quickly after sunrise.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Salt Lake on race morning
@@ -48,7 +49,8 @@ NEB Sports organises the race. Registration, categories and the schedule are pub
 
 - **BIB Expo:** held one day before the race, so February 6, 2027, at the venue the organiser designates.
 - **No race-day pickup:** there is no BIB Expo on February 7.
-- **Collecting for someone else:** you need a consent letter from the registered participant.
+- **What to bring:** a government-issued photo ID (Aadhaar, driving licence or passport) and a copy of the registration email or text message.
+- **Collecting for someone else:** you need a signed consent letter from the registered participant and a copy of their photo ID.
 - **No on-spot registration:** you cannot enter at the start line.
 
 Runners coming from outside Kolkata usually fly or take the train in by February 5 or the morning of the 6th. That way the expo day isn't spent in transit.

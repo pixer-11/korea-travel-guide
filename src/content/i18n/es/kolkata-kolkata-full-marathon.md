@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-kolkata-full-marathon
-srcHash: '01af3bc1849d'
+srcHash: 'ddfa80353b0c'
 title: 'Kolkata Full Marathon: fechas, inscripciones y sede (Calcuta)'
 description: La fecha de carrera del Kolkata Full Marathon es el 7 de febrero de 2027, con sede en Salt Lake, en Calcuta.
 quickAnswer: La fecha de carrera del Kolkata Full Marathon es el 7 de febrero de 2027, con sede en Salt Lake, en Calcuta. La organización corre a cargo de NEB Sports, y tanto la inscripción como las entradas están disponibles en kolkatafullmarathon.com. No existe inscripción in situ, y los dorsales (BIB) se entregan únicamente en la BIB Expo, la víspera de la carrera.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cuándo y dónde es el Kolkata Full Marathon?
     a: La fecha de carrera es el 7 de febrero de 2027 y la sede es Salt Lake, en Calcuta. Lo organiza NEB Sports, que publica toda la información en kolkatafullmarathon.com.
   - q: ¿Dónde y cuándo se recoge el dorsal?
-    a: Los dorsales se entregan en la BIB Expo, la víspera de la carrera (6 de febrero de 2027), en el lugar que designe la organización. El día de la prueba no hay BIB Expo.
+    a: Los dorsales se entregan en la BIB Expo, la víspera de la carrera (6 de febrero de 2027), en el lugar que designe la organización. El día de la prueba no hay BIB Expo. Hay que llevar un documento oficial con foto (Aadhaar, permiso de conducir o pasaporte) y una copia del correo o SMS de confirmación de la inscripción.
   - q: ¿Puede otra persona recoger mi bolsa del corredor?
-    a: Sí, siempre que presente una carta de autorización firmada por usted como participante inscrito.
+    a: Sí, siempre que lleve una carta de autorización firmada por el participante inscrito y una copia del documento de identidad de este.
   - q: ¿Es posible inscribirse el mismo día de la carrera?
     a: No. La organización no ofrece inscripción in situ. La única vía para inscribirse es kolkatafullmarathon.com.
   - q: ¿Qué tiempo suele hacer durante la carrera?
@@ -30,7 +30,8 @@ La organización corre a cargo de NEB Sports. En kolkatafullmarathon.com se publ
 
 - **BIB Expo:** la víspera de la carrera, es decir, el 6 de febrero de 2027, en el lugar que designe la organización.
 - **Sin recogida el día de la prueba:** el 7 de febrero no hay BIB Expo.
-- **Recogida en nombre de otra persona:** hace falta una carta de autorización del participante inscrito.
+- **Qué llevar:** un documento oficial con foto (Aadhaar, permiso de conducir o pasaporte) y una copia del correo o SMS de confirmación de la inscripción.
+- **Recogida en nombre de otra persona:** hace falta una carta de autorización firmada por el participante inscrito y una copia de su documento de identidad.
 - **Sin inscripción in situ:** no es posible apuntarse en la línea de salida.
 
 Quienes llegan de fuera de Calcuta suelen viajar en avión o en tren como muy tarde el 5 de febrero o la mañana del 6. Así evitan pasar el día de la feria en tránsito.

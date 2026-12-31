@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ha-long-yen-tu-spring-festival
-srcHash: 'd8658179429d'
+srcHash: 'b34ad8012324'
 title: 'Festival de Primavera de Yen Tu: fechas, entradas y lugar (Ha Long)'
 description: En 2027, el Festival de Primavera de Yen Tu abre el 15 de febrero, décimo día del primer mes lunar. Su escenario es el monte Yen Tu, en la provincia de Quang Ninh, a una distancia accesible desde Ha Long.
-quickAnswer: En 2027, el Festival de Primavera de Yen Tu abre el 15 de febrero, décimo día del primer mes lunar. Su escenario es el monte Yen Tu, en la provincia de Quang Ninh, a una distancia accesible desde Ha Long. La temporada de 2027 abarca los meses de primavera posteriores a la apertura. Las entradas al recinto y los billetes del teleférico se venden al pie de la montaña, y la taquilla tiene los precios expuestos. La mayoría de los peregrinos dedica un día entero a la subida.
+quickAnswer: En 2027, el Festival de Primavera de Yen Tu abre el 15 de febrero, décimo día del primer mes lunar. Su escenario es el monte Yen Tu, en la provincia de Quang Ninh, a una distancia accesible desde Ha Long. La temporada de 2027 abarca los meses de primavera posteriores a la apertura. La entrada al recinto es gratuita hasta el 31 de diciembre de 2028. Los billetes del teleférico se venden al pie de la montaña. La mayoría de los peregrinos dedica un día entero a la subida.
 faq:
   - q: ¿Cuándo es el Festival de Primavera de Yen Tu en 2027?
     a: La fecha de apertura de 2027 es el 15 de febrero, décimo día del primer mes lunar. La temporada de 2027 abarca los meses de primavera posteriores.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto dura la subida?
     a: La mayoría de los peregrinos necesita casi todo el día para combinar los teleféricos con los tramos a pie entre la pagoda Giai Oan, la pagoda Hoa Yen y la pagoda de Bronce, próxima a la cumbre.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas al recinto y los billetes del teleférico se venden en la taquilla situada al pie de la montaña, donde también están expuestos los precios.
+    a: Los billetes del teleférico se venden en la taquilla situada al pie de la montaña, donde también están expuestos los precios. La entrada al recinto de Yen Tu es gratuita hasta el 31 de diciembre de 2028, por decisión de la provincia de Quang Ninh.
   - q: ¿Qué ropa conviene llevar?
     a: Para entrar en las pagodas, hombros y rodillas deben ir cubiertos. Conviene llevar calzado con buen agarre para los escalones de piedra mojados y una prenda de abrigo, ya que en primavera la cumbre es fresca y suele estar cubierta de niebla.
 ---
@@ -53,4 +53,4 @@ Se trata de una peregrinación religiosa viva. Muchos de quienes suben son vietn
 
 Durante los días de apertura y los primeros fines de semana de la temporada, los teleféricos y las escalinatas se llenan de peregrinos. Por eso, muchos visitantes extranjeros prefieren venir entre semana, ya avanzada la primavera. En la montaña es costumbre comer vegetariano, y en los puestos de la base se venden comidas vegetarianas, ofrendas y bastones para caminar.
 
-Tanto en la taquilla como en los puestos de la base se paga sobre todo en efectivo, en dongs vietnamitas. Todas las pagodas cuentan con cajas de donativos. Los precios de las entradas y del teleférico están expuestos en la taquilla, al pie de la montaña.
+Tanto en la taquilla como en los puestos de la base se paga sobre todo en efectivo, en dongs vietnamitas. Todas las pagodas cuentan con cajas de donativos. La entrada al recinto es gratuita hasta el 31 de diciembre de 2028, y los precios del teleférico están expuestos en la taquilla, al pie de la montaña.

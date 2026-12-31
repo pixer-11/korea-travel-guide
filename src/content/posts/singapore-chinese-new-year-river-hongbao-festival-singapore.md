@@ -1,56 +1,56 @@
 ---
 title: 'Chinese New Year / River Hongbao Festival Singapore: Dates, Tickets & Venue (Singapore)'
-description: Chinese New Year / River Hongbao Festival Singapore is a free outdoor festival at Gardens by the Bay, running for about ten days around the Lunar New Year on 6–7 February 2027.
+description: Chinese New Year / River Hongbao Festival Singapore is a free outdoor festival at Gardens by the Bay, running for ten days around the Lunar New Year, provisionally 4–13 February 2027.
 country: Singapore
 region: Singapore
 category: event
 pubDate: '2026-11-12'
-eventStartDate: '2027-01-29'
-eventEndDate: '2027-02-08'
+eventStartDate: '2027-02-04'
+eventEndDate: '2027-02-13'
 eventRecurring: true
 eventVenue: Gardens by the Bay
 eventOrganizer:
   name: People's Association
-  url: https://www.pa.gov.sg/
+  url: https://www.riverhongbao.sg/
 eventOffers:
   free: true
   currency: SGD
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Chinese_New_Year_2023_Philippines_02.jpg/3840px-Chinese_New_Year_2023_Philippines_02.jpg
-  credit: 'Photo: Zarate123 / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Dragon_lantern_and_God_of_Fortune_statue_at_River_Hongbao_2024.jpg/3840px-Dragon_lantern_and_God_of_Fortune_statue_at_River_Hongbao_2024.jpg
+  credit: 'Photo: Mikeormichaell / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Chinese_New_Year_2023_Philippines_02.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dragon_lantern_and_God_of_Fortune_statue_at_River_Hongbao_2024.jpg
   focus:
-    x: 45
+    x: 55
     'y': 45
 gallery: []
 tags:
   - singapore
   - event
-quickAnswer: Chinese New Year / River Hongbao Festival Singapore is a free outdoor festival at Gardens by the Bay, running for about ten days around the Lunar New Year on 6–7 February 2027. Entry needs no ticket. You pay for food and extras at each stall, and the big moment is the fireworks countdown on New Year's Eve.
+quickAnswer: Chinese New Year / River Hongbao Festival Singapore is a free outdoor festival at Gardens by the Bay, running for ten days around the Lunar New Year, provisionally 4–13 February 2027. Entry needs no ticket. You pay for food and extras at each stall. The busiest night is Chinese New Year's Eve, when the 2026 edition set off fireworks at midnight.
 faq:
   - q: When is River Hongbao 2027?
-    a: The festival runs for about ten days around the Lunar New Year, which falls around 6–7 February 2027 and begins the Year of the Goat. The fireworks countdown takes place on Chinese New Year's Eve.
+    a: The provisional dates are 4–13 February 2027. Chinese New Year's Day is 6 February, the start of the Year of the Goat. The 2026 edition also opened two days before New Year and ran for ten days. The organisers post the final programme on riverhongbao.sg.
   - q: Do I need tickets for River Hongbao?
     a: No. Entry to the festival grounds at Marina Bay is free. Food, drinks and other extras are paid for at each stall, and prices are displayed there.
   - q: Which MRT station is closest?
     a: For the festival grounds at Gardens by the Bay, take the MRT to Bayfront or Gardens by the Bay station. On countdown night, walking from either station is often quicker than taking a taxi.
   - q: How long do people usually spend there?
-    a: Most visitors spend one to two hours walking the lanterns and eating at the stalls. On countdown night, many stay from the evening until the fireworks at midnight.
+    a: Most visitors spend one to two hours walking the lanterns and eating at the stalls. On Chinese New Year's Eve, many stay from the evening until midnight.
   - q: What else is nearby during Chinese New Year?
     a: Chinatown's street light-up and festive market are a short MRT ride away. You can explore Gardens by the Bay before the lanterns come on or walk along the waterfront to the Merlion.
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-30'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Lanterns at Gardens by the Bay
 
 River Hongbao is Singapore's biggest Chinese New Year party. For roughly ten days around the Lunar New Year, Gardens by the Bay fills with giant illuminated lanterns, carnival rides and rows of food stalls. Behind it all are the bay's towers and the three hotel blocks of Marina Bay Sands.
 
-The 2027 edition runs around 6–7 February, which marks the start of the Year of the Goat. The zodiac animal of the year usually takes centre stage among the lantern sculptures. The God of Fortune figure is a long-running favourite for photos too. The festival dates back to 1987 and has kept the same formula: lights, food and family crowds after dark.
+The 2027 edition is provisionally set for 4–13 February. The Year of the Goat begins on 6 February. The zodiac animal of the year usually takes centre stage among the lantern sculptures. The God of Fortune figure is a long-running favourite for photos too. The festival dates back to 1987 and has kept the same formula: lights, food and family crowds after dark.
 
 ## Entry, tickets and what you pay for
 
@@ -60,9 +60,9 @@ What does cost money is everything you eat, drink or ride. Prices are displayed 
 
 ## The countdown and the best hours
 
-The fireworks countdown on Chinese New Year's Eve is the night most people come for. Families start finding spots in the gardens well before midnight. The crowds thin fast once the last burst fades over the bay.
+Chinese New Year's Eve is countdown night, and it draws the biggest crowd. In 2026 the festival stayed open until 12:15 am that night, with fireworks at midnight. There were fireworks on the opening night and the first two evenings of the New Year as well. Families start finding spots in the gardens well before midnight, and the crowds thin fast afterwards.
 
-The lanterns look their best after sunset, when the sculptures light up the gardens. Weeknights earlier in the festival are typically calmer than the weekend and the Eve itself. Many visitors who want photos without a wall of phones in front of them come on those quieter evenings.
+The lanterns look their best after sunset, when the sculptures light up the gardens. Weeknights are typically calmer than the weekend and the Eve itself. Many visitors who want photos without a wall of phones in front of them come on those quieter evenings. In 2026 the festival opened at 6:30 pm on the first two days and at 2:30 pm from New Year's Day on, and it usually closed at 10:30 pm.
 
 ## Getting to Gardens by the Bay
 

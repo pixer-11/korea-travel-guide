@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: yokohama-katseye-the-wildworld-tour-yokohama
-srcHash: '50d700db6fdb'
+srcHash: '0d9e1ca5978a'
 title: 'KATSEYE: The Wildworld Tour - Yokohama: fechas, entradas y recinto (Yokohama)'
-description: 'KATSEYE: The Wildworld Tour - Yokohama tiene fecha el 27 de enero de 2027 en el Yokohama Arena de Shin-Yokohama. Las entradas para esa fecha de 2027 están agotadas.'
-quickAnswer: 'KATSEYE: The Wildworld Tour - Yokohama tiene fecha el 27 de enero de 2027 en el Yokohama Arena de Shin-Yokohama, y las entradas para esa fecha de 2027 están agotadas. Live Nation incluye el concierto en livenation.com. Desde las salidas 7 u 8 de la estación de Shin-Yokohama se llega al recinto en 4 minutos a pie.'
+description: 'KATSEYE: The Wildworld Tour - Yokohama tiene fecha el 27 de enero de 2027 en el Yokohama Arena de Shin-Yokohama. La promotora publica las normas de las entradas para la fecha de 2027 en livenationhip.co.jp.'
+quickAnswer: 'KATSEYE: The Wildworld Tour - Yokohama tiene fecha el 27 de enero de 2027 en el Yokohama Arena de Shin-Yokohama. La promotora, Live Nation H.I.P., publica las novedades sobre entradas y las normas de acceso en livenationhip.co.jp. La entrada lleva impreso el nombre del asistente y, si hay control de identidad, solo vale un documento original con foto. Desde las salidas 7 u 8 de la estación de Shin-Yokohama se llega al recinto en 4 minutos a pie.'
 faq:
   - q: ¿Cuándo y dónde es el Wildworld Tour de KATSEYE en Yokohama?
     a: La fecha de Yokohama es el 27 de enero de 2027. El recinto es el Yokohama Arena, en el barrio de Shin-Yokohama.
-  - q: ¿Quedan entradas?
-    a: El concierto de Yokohama tiene las entradas agotadas. En la página del evento de Live Nation, en livenation.com, figuran la gira y sus enlaces de venta, junto con cualquier aviso oficial de reventa o del recinto. La ley japonesa prohíbe revender entradas de conciertos por encima de su precio nominal.
+  - q: ¿Qué normas tienen las entradas del concierto de Yokohama?
+    a: 'La promotora, Live Nation H.I.P., prohíbe estrictamente la reventa. Si una entrada aparece en una web de reventa o en redes sociales, se niega el acceso tanto a quien la vende como a quien la compra. El nombre del asistente va impreso en la entrada y el personal puede pedir un documento de identidad con foto. Solo sirve el original: no se aceptan copias, fotos ni imágenes digitales. No se admite a menores de 6 años, y a partir de los 6 hace falta entrada.'
   - q: ¿Cómo se llega al Yokohama Arena?
     a: Está a 4 minutos a pie de las salidas 7 u 8 de la estación de Shin-Yokohama, por la que pasan la Línea Azul del Metro Municipal de Yokohama, la línea Sōtetsu Shin-Yokohama y la línea Tōkyū Shin-Yokohama. Desde la salida norte de la línea JR Yokohama o la salida este del Tōkaidō Shinkansen, el trayecto a pie es de 5 minutos.
   - q: ¿Qué se puede hacer cerca del recinto antes del concierto?
@@ -20,15 +20,15 @@ faq:
 
 ## Una sola noche, un solo recinto
 
-La parada de Yokohama consta de una única fecha: el 27 de enero de 2027. El escenario es el Yokohama Arena, un gran pabellón cubierto del barrio de Shin-Yokohama por el que han pasado giras de pop desde su inauguración en 1989. Como las entradas están agotadas, quienes suban esa tarde las escaleras de la estación ya tendrán la suya en el bolsillo.
+La parada de Yokohama consta de una única fecha: el 27 de enero de 2027. El escenario es el Yokohama Arena, un gran pabellón cubierto del barrio de Shin-Yokohama por el que han pasado giras de pop desde su inauguración en 1989. Las puertas abren a las 17:30. La promotora retrasó el inicio de las 19:00 a las 19:30.
 
 KATSEYE nació de *The Debut: Dream Academy*, el programa internacional de audiciones de HYBE y Geffen Records. El grupo debutó en 2024 con integrantes procedentes de varios países. Gracias a sencillos como "Touch" y "Gnarly" se ganó un público capaz de llenar en Japón un recinto de estas dimensiones, aunque la elección de las canciones de la noche corresponde al propio grupo.
 
 ## Entradas y dónde encontrar la información
 
-El promotor es Live Nation. En su página del evento, en livenation.com, figuran las fechas del Wildworld Tour y los enlaces de venta de cada ciudad, y allí aparece también cualquier aviso oficial de reventa o del recinto relativo a la fecha de Yokohama. Desde 2019, la ley japonesa contra la reventa prohíbe vender entradas de conciertos por encima de su precio nominal, por lo que los fans suelen mantenerse al margen de la reventa no oficial.
+La promotora en Japón es Live Nation H.I.P. En su página del evento, en livenationhip.co.jp, figuran las normas de las entradas y los avisos sobre la fecha de Yokohama. La reventa está estrictamente prohibida: si una entrada aparece en una web de reventa o en redes sociales, se niega el acceso tanto a quien la vende como a quien la compra. Desde 2019, la ley japonesa contra la reventa prohíbe además vender entradas de conciertos por encima de su precio nominal, por lo que los fans suelen mantenerse al margen de la reventa no oficial.
 
-Las distintas categorías de entradas se vendieron a través de la página de Live Nation.
+El nombre del asistente va impreso en la entrada y el personal puede pedir en el recinto un documento de identidad con foto. Solo sirve el original: no se aceptan copias, fotos ni imágenes digitales. No se admite a menores de 6 años, y a partir de los 6 hace falta entrada. No se permite salir y volver a entrar.
 
 ## Cómo llegar al Yokohama Arena
 

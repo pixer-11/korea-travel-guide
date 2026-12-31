@@ -17,7 +17,7 @@ eventFactsAsked: true
 tags:
   - ha long
   - event
-quickAnswer: The Yen Tu Spring Festival dates for 2027 start with an opening day of February 15, the 10th day of the first lunar month, and the venue is Yen Tu Mountain in Quang Ninh province, within reach of Ha Long. The 2027 season covers the spring months that follow. Entry and cable-car tickets are sold at the foot of the mountain, with prices posted at the ticket office, and most pilgrims give the climb a full day.
+quickAnswer: The Yen Tu Spring Festival dates for 2027 start with an opening day of February 15, the 10th day of the first lunar month, and the venue is Yen Tu Mountain in Quang Ninh province, within reach of Ha Long. The 2027 season covers the spring months that follow. Entry to the site is free until December 31, 2028. Cable-car tickets are sold at the foot of the mountain, and most pilgrims give the climb a full day.
 faq:
   - q: When is the Yen Tu Spring Festival in 2027?
     a: The 2027 opening date is February 15, the 10th day of the first lunar month. The 2027 season covers the spring months that follow.
@@ -26,7 +26,7 @@ faq:
   - q: How long does the climb take?
     a: Most pilgrims need most of a day to combine the cable cars with walking between Giai Oan Pagoda, Hoa Yen Pagoda and the Bronze Pagoda near the summit.
   - q: Where are tickets sold?
-    a: Entry and cable-car tickets are sold at the ticket office at the foot of the mountain, and the prices are posted there.
+    a: Cable-car tickets are sold at the ticket office at the foot of the mountain, and the prices are posted there. Entry to the Yen Tu site itself is free until December 31, 2028, by decision of Quang Ninh province.
   - q: What should I wear?
     a: Wear covered shoulders and knees for the pagodas, shoes with grip for wet stone steps, and a warm layer. The summit is cool and often misty in spring.
 aiGenerated: true
@@ -39,6 +39,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-31'
 ---
 
 ## Bronze at the summit, stone steps below
@@ -76,4 +77,4 @@ This is a working religious pilgrimage. Many visitors are elderly Vietnamese mak
 
 The opening days and the early weekends of the season fill the cable cars and stairways with pilgrims. That is the reason many foreign visitors come midweek later in the spring. Vegetarian food is the custom on the mountain, and stalls at the base sell vegetarian meals, offerings and walking sticks.
 
-Payment at the ticket office and the base stalls is mostly in Vietnamese đồng cash. Donation boxes stand in every pagoda. Ticket and cable-car prices are posted at the ticket office at the foot of the mountain.
+Payment at the ticket office and the base stalls is mostly in Vietnamese đồng cash. Donation boxes stand in every pagoda. Entry to the site is free until December 31, 2028, and cable-car prices are posted at the ticket office at the foot of the mountain.

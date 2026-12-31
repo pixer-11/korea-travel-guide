@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-30'
 eventStartDate: '2027-02-02'
 eventEndDate: '2027-03-05'
-eventVerifiedOn: '2026-12-30'
+eventVerifiedOn: '2026-12-31'
 eventRecurring: false
 eventVenue: Palazzo dello Sport
 eventOffers:
@@ -28,10 +28,10 @@ gallery: []
 tags:
   - rome
   - event
-quickAnswer: Sfera Ebbasta Live Tour 2027 has three Rome dates, February 2, February 3 and March 5, 2027, all at the Palazzo dello Sport in the EUR district, with tickets on ticketone.it. The two February nights are sold out, so March 5 is the Rome date with seats. Metro line B to EUR Palasport or EUR Fermi leaves you a few minutes' walk from the arena.
+quickAnswer: Sfera Ebbasta Live Tour 2027 has three Rome dates, February 2, February 3 and March 5, 2027, all at the Palazzo dello Sport in the EUR district, with tickets on ticketone.it. The promoter, Vivo Concerti, lists all three nights as sold out. Metro line B to EUR Palasport or EUR Fermi leaves you a few minutes' walk from the arena.
 faq:
   - q: What are the Rome dates for the Sfera Ebbasta Live Tour 2027?
-    a: The Rome dates are February 2, February 3 and March 5, 2027, all at the Palazzo dello Sport. The February 2 and 3 shows are sold out.
+    a: The Rome dates are February 2, February 3 and March 5, 2027, all at the Palazzo dello Sport. The promoter, Vivo Concerti, lists all three as sold out.
   - q: Where are tickets sold?
     a: Tickets and the schedule are published on ticketone.it, the official ticketing platform for the Tour Palasport 2027. Prices by section are shown there.
   - q: How do I get to the Palazzo dello Sport?
@@ -42,6 +42,7 @@ faq:
     a: Most stay in central Rome near metro line B, especially around Termini, because the line runs straight to the arena. EUR also has larger business hotels within easy reach.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 A ribbed concrete dome sits on a rise above Rome's southern business district. On a Sfera Ebbasta night, the metro platforms below it fill with teenagers and twenty-somethings. Their phones are already playing the songs they are about to hear live.
@@ -50,7 +51,7 @@ This is the Rome leg of the Tour Palasport 2027. Italy's best-known trap artist 
 
 ## Three Rome nights at the Palasport
 
-The Rome dates are February 2, February 3 and March 5, 2027. All three are at the Palazzo dello Sport. The two February shows are sold out, and March 5 is the third Rome date on the tour.
+The Rome dates are February 2, February 3 and March 5, 2027. All three are at the Palazzo dello Sport. March 5 is the third Rome date on the tour. The promoter, Vivo Concerti, lists all three shows as sold out.
 
 Tickets and the schedule are published on ticketone.it, the official ticketing platform for the tour. The event page there carries the seating sections, ticket categories and any changes to the Rome dates. Prices appear there too, by section.
 
@@ -106,4 +107,4 @@ Most out-of-town fans stay in the centre and ride line B down. Areas around Term
 
 For the March 5 date, Rome in early spring usually sits around 10–15°C (50–59°F) by day and colder at night. Fans who queue outside wear layers they can carry inside, because the bowl warms up fast once it fills.
 
-If you're travelling for one of the February nights, those shows are sold out. Any resale runs through the channels on ticketone.it rather than through strangers at the metro exit.
+With all three nights listed as sold out, any resale runs through the channels on ticketone.it rather than through strangers at the metro exit.

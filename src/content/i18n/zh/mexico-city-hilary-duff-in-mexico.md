@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: mexico-city-hilary-duff-in-mexico
-srcHash: '401c78b31db2'
+srcHash: 'bafd555cfca8'
 title: 希拉里·达芙墨西哥演唱会：日期、门票与场馆（墨西哥城）
 description: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日，两场门票均已售罄。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。
-quickAnswer: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日，两场门票均已售罄。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。三场演出的门票、日期和场馆信息都发布在hilaryduffmexico.com上。
+quickAnswer: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日，两场门票均已售罄。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。三场演出的门票、日期和场馆都列在主办方OCESA的官网ocesa.com.mx上。
 faq:
   - q: 希拉里·达芙墨西哥演唱会是哪几天？
     a: 墨西哥城两场的日期为2027年2月12日和13日，地点在体育宫（Palacio de los Deportes），两晚门票均已售罄。瓜达拉哈拉加开的一场日期为2027年2月15日，地点在Auditorio Telmex。三场都属于“The Lucky Me Tour”巡演。
   - q: 门票在哪里卖？
-    a: 主办方在hilaryduffmexico.com上发布购票链接、演出日期和场馆信息，网站设有英文版。通过这些链接买票的歌迷，就不必跟墨西哥城大型演出场外的街头黄牛打交道。
+    a: 主办方OCESA在ocesa.com.mx上列出了三场演出和公开发售链接。墨西哥官方歌迷会的网站hilaryduffmexico.com也有演出日期，并设有英文版。通过官方链接买票的歌迷，就不必跟墨西哥城大型演出场外的街头黄牛打交道。
   - q: 怎么去体育宫？
     a: 体育宫位于历史中心区以东、伊斯塔卡尔科区（Iztacalco）的马格达莱纳·米斯瓦卡体育城（Ciudad Deportiva Magdalena Mixhuca）内。地铁9号线在体育城站（Ciudad Deportiva）设站。不少观众也会打优步（Uber）或滴滴（DiDi），但散场后体育城周边会严重堵车。
   - q: 墨西哥城2月天气怎么样？
@@ -32,9 +32,9 @@ faq:
 - **2027年2月13日**：墨西哥城体育宫（已售罄）
 - **2027年2月15日**：瓜达拉哈拉Auditorio Telmex
 
-主办方在hilaryduffmexico.com上发布演出日期、场馆信息和购票链接，网站设有英文版，每场演出旁也标有票价。入场和开演时间以及暖场嘉宾，都以该网站和门票上的信息为准。
+主办方OCESA在ocesa.com.mx上发布演出日期、场馆和购票链接。hilaryduffmexico.com是墨西哥官方歌迷会的网站，同样的日期也有英文版可看。票价、入场时间和暖场嘉宾，都以主办方和门票上的信息为准。
 
-首都两晚门票均已售罄，转售市场自然热闹。只走hilaryduffmexico.com链接购票的歌迷，就不必跟街头黄牛打交道。这些当地人称为*revendedores*的票贩子，常在墨西哥城大型演出场外的人行道上兜售门票。
+首都两晚门票均已售罄，转售市场自然热闹。只走官方链接购票的歌迷，就不必跟街头黄牛打交道。这些当地人称为*revendedores*的票贩子，常在墨西哥城大型演出场外的人行道上兜售门票。
 
 ## 铜穹顶
 
@@ -77,4 +77,4 @@ faq:
 
 2027年2月15日的演出在Auditorio Telmex举行。这座现代化室内礼堂位于瓜达拉哈拉都市区的萨波潘（Zapopan），靠近瓜达拉哈拉大学文化中心。瓜达拉哈拉在首都以西约460公里处。
 
-两城之间可以坐一趟短途国内航班，也可以乘长途头等大巴。没抢到首都两晚门票的歌迷，常会把目光投向西边。绕这一趟也值得：瓜达拉哈拉有酱汁浸泡的“淹没三明治”（*tortas ahogadas*），有大教堂周边的老城区，还有特拉克帕克（Tlaquepaque）的手工艺品店。这场演出的门票同样发布在hilaryduffmexico.com上。
+两城之间可以坐一趟短途国内航班，也可以乘长途头等大巴。没抢到首都两晚门票的歌迷，常会把目光投向西边。绕这一趟也值得：瓜达拉哈拉有酱汁浸泡的“淹没三明治”（*tortas ahogadas*），有大教堂周边的老城区，还有特拉克帕克（Tlaquepaque）的手工艺品店。这场演出的购票链接同样在ocesa.com.mx上。

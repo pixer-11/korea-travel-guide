@@ -1,17 +1,17 @@
 ---
 title: 'KATSEYE: The Wildworld Tour - Yokohama: Dates, Tickets & Venue (Yokohama)'
-description: 'KATSEYE: The Wildworld Tour - Yokohama is on January 27, 2027, at Yokohama Arena in Shin-Yokohama, and tickets for the 2027 date are sold out.'
+description: 'KATSEYE: The Wildworld Tour - Yokohama is on January 27, 2027, at Yokohama Arena in Shin-Yokohama. The promoter publishes the ticket rules for the 2027 date on livenationhip.co.jp.'
 country: Japan
 region: Yokohama
 category: event
 pubDate: '2026-12-30'
 eventStartDate: '2027-01-27'
 eventEndDate: '2027-01-27'
-eventVerifiedOn: '2026-12-30'
+eventVerifiedOn: '2026-12-31'
 eventRecurring: false
 eventVenue: Yokohama Arena
 eventOffers:
-  url: https://www.livenation.com/event/intl_1708750/katseye-the-wildworld-tour
+  url: https://www.livenationhip.co.jp/en/all-events/katseye-tickets-ae1609340
 eventPerformer:
   name: KATSEYE
   kind: group
@@ -28,12 +28,12 @@ gallery: []
 tags:
   - yokohama
   - event
-quickAnswer: 'KATSEYE: The Wildworld Tour - Yokohama is on January 27, 2027, at Yokohama Arena in Shin-Yokohama, and tickets for the 2027 date are sold out. Live Nation lists the show at livenation.com, and the arena is a 4-minute walk from Exit 7 or 8 of Shin-Yokohama Station.'
+quickAnswer: 'KATSEYE: The Wildworld Tour - Yokohama is on January 27, 2027, at Yokohama Arena in Shin-Yokohama. The promoter, Live Nation H.I.P., publishes ticket news and entry rules on livenationhip.co.jp. Each ticket carries the attendee''s name, and only an original photo ID counts at an identity check. The arena is a 4-minute walk from Exit 7 or 8 of Shin-Yokohama Station.'
 faq:
   - q: When and where is KATSEYE's Wildworld Tour in Yokohama?
     a: The Yokohama date is January 27, 2027, and the venue is Yokohama Arena in the Shin-Yokohama district.
-  - q: Are tickets still available?
-    a: The Yokohama show is sold out. Live Nation's event page at livenation.com lists the tour and its ticket links, along with any official resale or venue notices. Japanese law bars reselling concert tickets above face value.
+  - q: What are the ticket rules for the Yokohama show?
+    a: The promoter, Live Nation H.I.P., strictly prohibits resale. If a ticket turns up on a resale site or social media, both the seller and the buyer are refused entry. The attendee's name is printed on the ticket, and staff may ask for photo ID. Only the original counts; copies, photos and digital images aren't accepted. Children under 6 aren't admitted, and everyone aged 6 or over needs a ticket.
   - q: How do I get to Yokohama Arena?
     a: It is a 4-minute walk from Exit 7 or 8 of Shin-Yokohama Station on the Yokohama Municipal Subway Blue Line, the Sōtetsu Shin-Yokohama Line and the Tōkyū Shin-Yokohama Line. It is a 5-minute walk from the JR Yokohama Line's North Exit or the Tōkaidō Shinkansen's East Exit.
   - q: What is there to do near the arena before the show?
@@ -42,19 +42,20 @@ faq:
     a: Most stay in hotels around Shin-Yokohama Station so the walk back after the show takes minutes. Some stay near Yokohama Station or Minato Mirai, which are on the Blue Line.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## One night, one arena
 
-The Yokohama stop has one date: January 27, 2027. The venue is Yokohama Arena, a large indoor hall in the Shin-Yokohama district that has hosted pop tours since it opened in 1989. The show is sold out, so the people heading up the station stairs that evening already hold tickets.
+The Yokohama stop has one date: January 27, 2027. The venue is Yokohama Arena, a large indoor hall in the Shin-Yokohama district that has hosted pop tours since it opened in 1989. Doors open at 5:30 pm. The promoter moved the start from 7:00 pm to 7:30 pm.
 
 KATSEYE came out of *The Debut: Dream Academy*, the global audition series run by HYBE and Geffen Records. The group debuted in 2024 with a lineup drawn from several countries. Singles such as "Touch" and "Gnarly" built the following that fills a room this size in Japan, though which songs make the night is up to the group.
 
 ## Tickets and where the details live
 
-Live Nation is the promoter, and its event page at livenation.com carries the Wildworld Tour dates and the ticket links for each city. This is also where any official resale or venue notice for the Yokohama date appears. Japan's 2019 anti-scalping law bars reselling concert tickets above face value, so fans tend to stay away from unofficial resale.
+Live Nation H.I.P. is the promoter in Japan, and its event page on livenationhip.co.jp carries the ticket rules and any notice for the Yokohama date. Resale is strictly prohibited. If a ticket turns up on a resale site or social media, both the seller and the buyer are refused entry. Japan's 2019 anti-scalping law also bars reselling concert tickets above face value, so fans tend to stay away from unofficial resale.
 
-The Live Nation page is where ticket tiers were sold.
+The attendee's name is printed on the ticket, and staff may check photo ID at the venue. Only an original ID counts; copies, photos and digital images aren't accepted. Children under 6 aren't admitted, and everyone aged 6 or over needs a ticket. There is no re-entry.
 
 ## Getting to Yokohama Arena
 

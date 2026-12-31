@@ -1,20 +1,18 @@
 ---
-title: 'FIS Cross-Country World Cup Tour de Ski – Dobbiaco/Toblach: Dates, Tickets & Venue (Dobbiaco)'
-description: The FIS Cross-Country World Cup Tour de Ski – Dobbiaco/Toblach dates are January 29-31, 2027, at the Nordic Arena Toblach in Dobbiaco, South Tyrol, and tickets are on dolomitinordicski.com.
+title: 'FIS Cross-Country World Cup – Dobbiaco/Toblach: Dates, Tickets & Venue (Dobbiaco)'
+description: The FIS Cross-Country World Cup – Dobbiaco/Toblach dates are January 29-31, 2027, at the Nordic Arena Toblach in Dobbiaco, South Tyrol. Parking, side events and VIP tickets are on worldcup-dobbiaco.it.
 country: Italy
 region: Dobbiaco
 category: event
 pubDate: '2026-12-30'
 eventStartDate: '2027-01-29'
 eventEndDate: '2027-01-31'
-eventVerifiedOn: '2026-12-30'
+eventVerifiedOn: '2026-12-31'
 eventRecurring: true
 eventVenue: Nordic Arena Toblach
 eventOrganizer:
-  name: FIS (International Ski and Snowboard Federation)
-  url: https://www.fis-ski.com
-eventOffers:
-  url: https://www.dolomitinordicski.com/en/events/tour-de-ski
+  name: Sport OK Toblach
+  url: https://www.worldcup-dobbiaco.it/en/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/8/81/Martti_Jylh%C3%A4_FIS_Cross-Country_World_Cup_2012_Quebec.jpg
@@ -30,20 +28,21 @@ gallery: []
 tags:
   - dobbiaco
   - event
-quickAnswer: 'The FIS Cross-Country World Cup Tour de Ski – Dobbiaco/Toblach dates are January 29-31, 2027, at the Nordic Arena Toblach in Dobbiaco, South Tyrol, and tickets are on dolomitinordicski.com. The programme has three races: a 10km interval-start freestyle, a freestyle sprint and a 20km mass start classic. The full race schedule is on fis-ski.com.'
+quickAnswer: 'The FIS Cross-Country World Cup – Dobbiaco/Toblach dates are January 29-31, 2027, at the Nordic Arena Toblach in Dobbiaco, South Tyrol. Parking, side events and VIP tickets are on the organiser''s site, worldcup-dobbiaco.it. The programme has three races: a 10km interval-start freestyle, a freestyle sprint and a 20km mass start classic. The full race schedule is on fis-ski.com.'
 faq:
   - q: When and where is the Toblach World Cup weekend in 2027?
     a: The dates are January 29-31, 2027, and the venue for all three days is the Nordic Arena Toblach in Dobbiaco/Toblach, South Tyrol, Italy.
   - q: Which races are on the programme?
     a: 'There are three races: a 10km interval-start freestyle, a freestyle sprint, and a 20km mass start in the classic technique. FIS publishes the order and start times on fis-ski.com.'
   - q: Where are tickets sold?
-    a: Tickets are sold through the Tour de Ski event page on dolomitinordicski.com. The current prices are posted there.
+    a: VIP tickets cover one, two or three days, by advance booking or on site. The organiser posts the prices and the order form on worldcup-dobbiaco.it. The VIP wristband is collected from the Accreditation Office at the Nordic Arena. The same site has the race programme and the visitor parking.
   - q: How do people usually get to Dobbiaco for the races?
-    a: Most come by train. Dobbiaco/Toblach station is on the Val Pusteria railway, the line between Fortezza/Franzensfeste and San Candido/Innichen. The event site at dolomitinordicski.com shows the way to the arena on race days.
+    a: Most come by train. Dobbiaco/Toblach station is on the Val Pusteria railway, the line between Fortezza/Franzensfeste and San Candido/Innichen. For drivers, the organiser's site, worldcup-dobbiaco.it, maps the visitor car park, a short walk from the arena.
   - q: How cold is it, and what do spectators wear?
     a: Late January is deep winter here, at roughly 1,200m. Mornings well below -10°C (14°F) are common. Spectators usually wear insulated boots with good grip, several layers and sunglasses, and bring hand warmers and a hot drink.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Three races on the valley floor
@@ -68,13 +67,13 @@ If you're new to the sport, the sprint is the easiest race to follow from one sp
 
 Toblach has hosted World Cup races and Tour de Ski stages for years, and the arena was built for it. The stadium is on the edge of town, on the open valley floor. You get a start-and-finish area, timing screens and loops that run out into the surrounding fields and woods.
 
-The usual way in is by train. Dobbiaco/Toblach station is on the Val Pusteria railway, the line that runs up the valley from Fortezza/Franzensfeste to San Candido/Innichen. The event site at dolomitinordicski.com shows how to reach the arena on race days.
+The usual way in is by train. Dobbiaco/Toblach station is on the Val Pusteria railway, the line that runs up the valley from Fortezza/Franzensfeste to San Candido/Innichen. Drivers follow the signs to the visitor car park, a short walk from the arena and marked on the map at worldcup-dobbiaco.it.
 
 Many visitors stay in Dobbiaco itself. Others base themselves in the neighbouring villages along the same line, such as San Candido/Innichen and Villabassa/Niederdorf.
 
 ## Tickets and the race programme
 
-Two websites cover the practical side. Tickets for the Toblach races are sold through dolomitinordicski.com, the site of the Dolomiti Nordicski cross-country network. The event page there has the ticket links. FIS publishes the official race programme, start lists and results on fis-ski.com.
+Two websites cover the practical side. The organiser, Sport OK Toblach, runs worldcup-dobbiaco.it, which has the programme for each day, the visitor parking, the side events and the VIP tickets. FIS publishes the official race programme, start lists and results on fis-ski.com.
 
 The order and start times of the races are listed on fis-ski.com. Fans planning around one discipline usually take the day of their race from there.
 

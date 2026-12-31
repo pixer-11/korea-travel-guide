@@ -1,19 +1,19 @@
 ---
 lang: zh
 slug: dobbiaco-fis-cross-country-world-cup-tour-de-ski-dobbiaco-toblach
-srcHash: '904ebf0f7437'
-title: 国际雪联越野滑雪世界杯环滑雪巡回赛多比亚科站：日期、门票与场馆（多比亚科）
-description: 国际雪联越野滑雪世界杯环滑雪巡回赛（Tour de Ski）多比亚科站日程为2027年1月29日至31日，比赛场地是南蒂罗尔多比亚科的Nordic Arena Toblach，门票在dolomitinordicski.com发售。
-quickAnswer: 国际雪联越野滑雪世界杯环滑雪巡回赛（Tour de Ski）多比亚科站日程为2027年1月29日至31日，比赛场地是南蒂罗尔多比亚科的Nordic Arena Toblach，门票在dolomitinordicski.com发售。赛事共设三个项目：10公里自由技术间隔出发、自由技术短距离赛和20公里传统技术集体出发。完整赛程见fis-ski.com。
+srcHash: '430005282df9'
+title: 国际雪联越野滑雪世界杯多比亚科站：日期、门票与场馆（多比亚科）
+description: 国际雪联越野滑雪世界杯多比亚科站日程为2027年1月29日至31日，比赛场地是南蒂罗尔多比亚科的Nordic Arena Toblach。停车、周边活动和VIP门票信息见worldcup-dobbiaco.it。
+quickAnswer: 国际雪联越野滑雪世界杯多比亚科站日程为2027年1月29日至31日，比赛场地是南蒂罗尔多比亚科的Nordic Arena Toblach。停车、周边活动和VIP门票信息见主办方网站worldcup-dobbiaco.it。赛事共设三个项目：10公里自由技术间隔出发、自由技术短距离赛和20公里传统技术集体出发。完整赛程见fis-ski.com。
 faq:
   - q: 2027年多比亚科世界杯比赛周末的时间和地点是什么？
     a: 日程为2027年1月29日至31日，三天比赛均在意大利南蒂罗尔多比亚科（Dobbiaco/Toblach）的Nordic Arena Toblach举行。
   - q: 赛程包括哪些项目？
     a: 共三个项目：10公里自由技术间隔出发、自由技术短距离赛，以及20公里传统技术集体出发。比赛顺序和发枪时间由国际雪联公布在fis-ski.com上。
   - q: 门票在哪里购买？
-    a: 门票通过dolomitinordicski.com上的环滑雪巡回赛活动页面发售，现行票价也公布在该页面。
+    a: VIP门票分为一日、两日和三日票，可以提前预订，也可以现场购买。票价和预订表格都在主办方网站worldcup-dobbiaco.it上。VIP手环在Nordic Arena的证件办理处（Accreditation Office）领取。赛程和观众停车场的位置也可以在这个网站上查到。
   - q: 观众一般怎样前往多比亚科观赛？
-    a: 大多数人乘火车前往。Dobbiaco/Toblach站位于普斯特谷铁路上，这条线路连接福尔泰扎（Fortezza/Franzensfeste）与圣坎迪多（San Candido/Innichen）。比赛日从车站前往赛场的路线，可在赛事网站dolomitinordicski.com上查到。
+    a: 大多数人乘火车前往。Dobbiaco/Toblach站位于普斯特谷铁路上，这条线路连接福尔泰扎（Fortezza/Franzensfeste）与圣坎迪多（San Candido/Innichen）。自驾的话，主办方网站worldcup-dobbiaco.it的地图上标有观众停车场，从那里步行一小段路就到赛场。
   - q: 当地有多冷？观众一般怎么穿？
     a: 1月下旬正值这里的隆冬，当地海拔约1,200米，清晨气温远低于-10°C是常事。观众通常穿防滑性好的保暖靴，层层叠穿，戴上墨镜，还会带暖手宝和一壶热饮。
 ---
@@ -40,13 +40,13 @@ faq:
 
 多比亚科举办世界杯赛事和环滑雪巡回赛分站赛已有多年，这座赛场正是为此而建。体育场位于小镇边缘开阔的谷底，设有起终点区和计时大屏，赛道环线一直延伸到周边的田野和林间。
 
-前往赛场通常乘火车。Dobbiaco/Toblach站位于普斯特谷铁路上，这条线路沿山谷上行，从福尔泰扎（Fortezza/Franzensfeste）通往圣坎迪多（San Candido/Innichen）。比赛日从车站前往赛场的路线，赛事网站dolomitinordicski.com上有说明。
+前往赛场通常乘火车。Dobbiaco/Toblach站位于普斯特谷铁路上，这条线路沿山谷上行，从福尔泰扎（Fortezza/Franzensfeste）通往圣坎迪多（San Candido/Innichen）。自驾的观众按路牌开到观众停车场，再步行一小段路就到赛场，停车场的位置标在worldcup-dobbiaco.it的地图上。
 
 不少观众就住在多比亚科镇上，也有人选择同一条铁路沿线的邻近村镇落脚，比如圣坎迪多（San Candido/Innichen）和维拉巴萨（Villabassa/Niederdorf）。
 
 ## 门票与赛程
 
-实用信息集中在两个网站上。多比亚科站门票通过越野滑雪网络Dolomiti Nordicski的官网dolomitinordicski.com发售，购票链接就在该网站的活动页面上。官方赛程、出发名单和比赛成绩则由国际雪联发布在fis-ski.com上。
+实用信息集中在两个网站上。主办方Sport OK Toblach的网站worldcup-dobbiaco.it上有每日安排、观众停车场、周边活动和VIP门票信息。官方赛程、出发名单和比赛成绩则由国际雪联发布在fis-ski.com上。
 
 各场比赛的顺序和发枪时间都列在fis-ski.com上。只想看某一个项目的观众，通常就从那里确定自己要去的是哪一天。
 

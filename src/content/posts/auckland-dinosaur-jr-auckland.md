@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-30'
 eventRecurring: false
 eventVenue: Powerstation
 eventOffers:
-  url: https://www.ticketmaster.co.nz
+  url: https://www.frontiertouring.com/dinosaurjr
 eventPerformer:
   name: Dinosaur Jr.
   kind: group
@@ -34,12 +34,12 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: The Dinosaur Jr. Auckland date is Thursday 16 September 2027, and the venue is Powerstation on Mount Eden Road, in the inner-city suburb of Mount Eden. The show was moved from Saturday 16 January 2027 at Auckland Town Hall. What happens to tickets bought for the Town Hall date depends on the ticket seller that sold them.
+quickAnswer: The Dinosaur Jr. Auckland date is Thursday 16 September 2027, and the venue is Powerstation on Mount Eden Road, in the inner-city suburb of Mount Eden. The show was moved from Saturday 16 January 2027 at Auckland Town Hall. The Powerstation show is standing room for ages 18 and over, and Town Hall tickets are exchanged for standing ones.
 faq:
   - q: When and where is Dinosaur Jr.'s Auckland show?
     a: The date is Thursday 16 September 2027, and the venue is Powerstation on Mount Eden Road, Mount Eden. It was rescheduled from Saturday 16 January 2027 at Auckland Town Hall.
   - q: Are tickets for the Town Hall date valid at Powerstation?
-    a: That depends on the ticket seller that sold the original ticket. Its terms for the rescheduled show decide whether tickets carry over or can be refunded.
+    a: Yes, for anyone aged 18 or over on the day. The promoter, Frontier Touring, exchanges the allocated-seating tickets for general admission standing tickets and refunds the price difference. Under-18s can't attend the new date, so their tickets need a refund request.
   - q: How do I get to Powerstation?
     a: It is on Mount Eden Road, a short trip from Auckland's city centre. Buses run along the road, and Auckland Transport's journey planner shows the current routes. Many gig-goers take a taxi or rideshare because nearby parking is limited.
   - q: What is the weather like in Auckland in September?
@@ -51,7 +51,7 @@ draft: false
 eventOrganizer:
   name: Frontier Touring
   url: https://www.frontiertouring.com
-updatedDate: '2026-12-30'
+updatedDate: '2026-12-31'
 ---
 ## A school night on Mount Eden Road
 
@@ -95,9 +95,9 @@ September is early spring in Auckland. Daytime highs are usually in the mid-teen
 
 ## Tickets for the moved date
 
-The rescheduling decides what happens to existing tickets. Anyone holding a ticket for the 16 January Town Hall show has the terms set by the ticket seller that sold it. Rescheduled shows often carry tickets over or offer refunds, but the seller's terms are the ones that count.
+The rules changed along with the room. The Powerstation show is general admission standing, and everyone has to be 18 or over. The promoter, Frontier Touring, exchanges allocated-seating tickets from the Town Hall for standing ones and refunds the price difference. If someone in a booking is under 18, the affected ticket needs a refund request.
 
-New tickets for the Powerstation date come through the show's promoter and the venue's own channels. Treat resale offers on social media with care. They are where counterfeit tickets usually turn up for a well-known act in a small room.
+Ticketmaster is the authorised ticket agency for the Powerstation date. Treat resale offers on social media with care. They are where counterfeit tickets usually turn up for a well-known act in a small room.
 
 ## Earplugs, EFTPOS and the bar queue
 

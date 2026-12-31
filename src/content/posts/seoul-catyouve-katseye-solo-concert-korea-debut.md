@@ -1,13 +1,13 @@
 ---
-title: 'CatYouVe (KATSEYE) Solo Concert Korea Debut: Dates, Tickets & Venue (Seoul)'
-description: CatYouVe (KATSEYE) Solo Concert Korea Debut is the group's first standalone concert in Korea.
+title: 'KATSEYE: The Wildworld Tour in Korea: Dates, Tickets & Venue (Seoul)'
+description: 'KATSEYE: The Wildworld Tour in Korea is the group''s first standalone concert in Korea. The date is February 4, 2027, at KSPO Dome in Seoul, and NOL is the official ticket seller.'
 country: South Korea
 region: Seoul
 category: event
 pubDate: '2026-12-30'
 eventStartDate: '2027-02-04'
 eventEndDate: '2027-02-04'
-eventVerifiedOn: '2026-12-30'
+eventVerifiedOn: '2026-12-31'
 eventRecurring: false
 eventVenue: KSPO Dome
 eventPerformer:
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: CatYouVe (KATSEYE) Solo Concert Korea Debut is the group's first standalone concert in Korea. The date is February 4, 2027, and the venue is KSPO Dome in Olympic Park, Seoul, so tickets for the 2027 show are tickets for this one night. The show time and ticket links come from the organiser's announcement, and fans usually plan around a cold February evening in Songpa-gu.
+quickAnswer: 'KATSEYE: The Wildworld Tour in Korea is the group''s first standalone concert in Korea. The date is February 4, 2027, and the venue is KSPO Dome in Olympic Park, Seoul, so tickets for the 2027 show are tickets for this one night. NOL is the official ticket seller, and fans usually plan around a cold February evening in Songpa-gu.'
 faq:
   - q: When and where is KATSEYE's first Korean solo concert?
     a: The date is February 4, 2027, and the venue is KSPO Dome in Olympic Park, Songpa-gu, Seoul.
   - q: Where are tickets sold?
-    a: The organiser's announcement names the ticketing platform. Korean arena shows usually sell through the major domestic ticketing sites, and some have a global page for overseas buyers.
+    a: NOL is the official ticket seller, named in the group's notice on Weverse. Fan club and artist presales came first, and the general sale opened on November 12, 2026. Live Nation Korea's event page on livenation.kr links to the sale. VIP packages are a separate product in the KATSEYE Weverse Shop.
   - q: How do I get to KSPO Dome?
     a: Take the Seoul subway to Olympic Park. The venue's site shows the way from each nearby station, and a T-money card covers the fare.
   - q: What should I expect weather-wise?
@@ -40,6 +40,9 @@ faq:
     a: Olympic Park itself has the Peace Gate and the Mongchontoseong fortress walls. Lotte World Tower and Jamsil's restaurants and malls are a short ride away.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.livenation.kr/en/event/katseye-the-wildworld-tour-seoul-tickets-edp1708663
+updatedDate: '2026-12-31'
 ---
 
 ## One night at KSPO Dome
@@ -54,7 +57,7 @@ KSPO Dome was built for gymnastics at the 1988 Seoul Olympics. Since then it has
 
 On concert nights the floor is usually standing or seated sections in front of an end stage. The upper tiers give a full view of the lighting rig and the light-stick sea. Lower tiers sit closest to the side runways when a stage design uses them.
 
-Ticket links and the show time come with the organiser's announcement, which names the ticketing platform. Korean arena shows usually sell through the major domestic sites, and some offer a separate global page for buyers outside Korea.
+NOL is the official ticket seller. Live Nation Korea's event page on livenation.kr links to the sale, which opened to the public on November 12, 2026. VIP packages are a separate product in the KATSEYE Weverse Shop.
 
 ## Getting to Olympic Park
 

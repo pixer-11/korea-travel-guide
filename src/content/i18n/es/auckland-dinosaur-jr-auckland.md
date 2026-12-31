@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: auckland-dinosaur-jr-auckland
-srcHash: '6d27b72521d1'
+srcHash: 'bc9688a7e23f'
 title: 'Dinosaur Jr. en Auckland: fechas, entradas y recinto (Auckland)'
 description: El concierto de Dinosaur Jr. en Auckland es el jueves 16 de septiembre de 2027 en Powerstation, sala situada en Mount Eden Road, dentro del barrio céntrico de Mount Eden.
-quickAnswer: El concierto de Dinosaur Jr. en Auckland es el jueves 16 de septiembre de 2027 en Powerstation, sala situada en Mount Eden Road, dentro del barrio céntrico de Mount Eden. Inicialmente estaba previsto para el sábado 16 de enero de 2027 en el Auckland Town Hall, pero se trasladó. Lo que ocurre con las entradas compradas para aquella fecha depende de la ticketera que las vendió.
+quickAnswer: El concierto de Dinosaur Jr. en Auckland es el jueves 16 de septiembre de 2027 en Powerstation, sala situada en Mount Eden Road, dentro del barrio céntrico de Mount Eden. Inicialmente estaba previsto para el sábado 16 de enero de 2027 en el Auckland Town Hall, pero se trasladó. El concierto en Powerstation es de pie y para mayores de 18 años, y las entradas del Town Hall se canjean por entradas de pie.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Dinosaur Jr. en Auckland?
     a: La fecha es el jueves 16 de septiembre de 2027, y el recinto es Powerstation, en Mount Eden Road (Mount Eden). Antes estaba programado para el sábado 16 de enero de 2027 en el Auckland Town Hall.
   - q: ¿Sirven en Powerstation las entradas compradas para el Town Hall?
-    a: Depende de la ticketera que vendió la entrada original. Son sus condiciones para el concierto reprogramado las que determinan si la entrada se mantiene válida o si procede un reembolso.
+    a: Sí, para quien tenga 18 años o más el día del concierto. La promotora, Frontier Touring, canjea las entradas numeradas por entradas de pie y devuelve la diferencia de precio. Los menores de 18 no pueden asistir a la nueva fecha, así que hay que solicitar el reembolso de sus entradas.
   - q: ¿Cómo se llega a Powerstation?
     a: La sala está en Mount Eden Road, a poca distancia del centro de Auckland. Por esa calle circulan autobuses, y el planificador de viajes de Auckland Transport muestra las rutas vigentes. Como apenas hay aparcamiento en los alrededores, muchos asistentes optan por un taxi o un VTC.
   - q: ¿Qué tiempo hace en Auckland en septiembre?
@@ -60,9 +60,9 @@ En Auckland, septiembre marca el inicio de la primavera. Las máximas diurnas su
 
 ## Entradas para la nueva fecha
 
-El destino de las entradas ya vendidas depende de la reprogramación. Para quien tenga entrada para el concierto del 16 de enero en el Town Hall, las condiciones las fija la ticketera que la vendió. Es habitual que, cuando un concierto cambia de fecha, las entradas se mantengan válidas o se ofrezca su reembolso, pero lo que cuenta son las condiciones del vendedor.
+Con la sala cambiaron también las normas. El concierto en Powerstation es de pie, sin asientos asignados, y todo el público debe tener 18 años o más. La promotora, Frontier Touring, canjea las entradas numeradas del Town Hall por entradas de pie y devuelve la diferencia de precio. Si alguien de la reserva es menor de 18, hay que solicitar el reembolso de esa entrada.
 
-Las nuevas entradas para Powerstation se venden a través del promotor del concierto y de los canales propios de la sala. Conviene desconfiar de las ofertas de reventa en redes sociales: cuando un grupo conocido toca en una sala pequeña, es ahí donde suelen aparecer las entradas falsas.
+Ticketmaster es la ticketera autorizada para la fecha de Powerstation. Conviene desconfiar de las ofertas de reventa en redes sociales: cuando un grupo conocido toca en una sala pequeña, es ahí donde suelen aparecer las entradas falsas.
 
 ## Tapones, EFTPOS y la cola de la barra
 

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: rome-sfera-ebbasta-live-tour-2027
-srcHash: 'f9fb1b325c1f'
+srcHash: 'a9d6c03d58ad'
 title: Sfera Ebbasta 2027巡演罗马站：日期、门票与场馆
 description: Sfera Ebbasta 2027年巡演罗马站共有三场，日期为2027年2月2日、2月3日和3月5日，地点均为EUR区的罗马体育宫（Palazzo dello Sport），门票在ticketone.it发售。
-quickAnswer: Sfera Ebbasta 2027年巡演罗马站共有三场，日期为2027年2月2日、2月3日和3月5日，三场都在EUR区的罗马体育宫（Palazzo dello Sport）举行，门票在ticketone.it发售。2月的两场已经售罄，罗马站还有余票的是3月5日那一场。乘地铁B线到EUR Palasport站或EUR Fermi站，出站步行几分钟就到场馆。
+quickAnswer: Sfera Ebbasta 2027年巡演罗马站共有三场，日期为2027年2月2日、2月3日和3月5日，三场都在EUR区的罗马体育宫（Palazzo dello Sport）举行，门票在ticketone.it发售。主办方Vivo Concerti标明三场均已售罄。乘地铁B线到EUR Palasport站或EUR Fermi站，出站步行几分钟就到场馆。
 faq:
   - q: Sfera Ebbasta 2027年巡演罗马站是哪几天？
-    a: 罗马站日期为2027年2月2日、2月3日和3月5日，三场都在罗马体育宫举行。其中2月2日和3日两场已经售罄。
+    a: 罗马站日期为2027年2月2日、2月3日和3月5日，三场都在罗马体育宫举行。主办方Vivo Concerti标明三场均已售罄。
   - q: 门票在哪里发售？
     a: 门票和演出日程都公布在ticketone.it上，这是2027年体育馆巡演（Tour Palasport 2027）的官方票务平台。各区域的票价也在该网站上列出。
   - q: 怎样前往罗马体育宫？
@@ -24,7 +24,7 @@ faq:
 
 ## 体育宫里的三个罗马之夜
 
-罗马站的日期为2027年2月2日、2月3日和3月5日，三场都在罗马体育宫（Palazzo dello Sport）举行。2月的两场已经售罄，3月5日是这次巡演在罗马的第三场。
+罗马站的日期为2027年2月2日、2月3日和3月5日，三场都在罗马体育宫（Palazzo dello Sport）举行。3月5日是这次巡演在罗马的第三场。主办方Vivo Concerti标明三场均已售罄。
 
 本次巡演的官方票务平台是ticketone.it，门票和日程都在这里公布。网站的活动页面列有座位分区、票档以及罗马站日期的任何变动，各区票价也一并标明。
 
@@ -80,4 +80,4 @@ B线途经罗马的主要火车站特米尼车站，无论从市中心大多数�
 
 3月5日那场正值罗马早春，白天气温通常在10–15°C，夜里更冷。在场外排队的歌迷会穿多层衣服，方便进场后脱下拎着，因为满场观众一入座，馆内很快就会热起来。
 
-如果是冲着2月的两场而来，这两场已经售罄。转售票都通过ticketone.it上的渠道进行，而不是在地铁出口找陌生人买。
+三场都已标明售罄。转售票都通过ticketone.it上的渠道进行，而不是在地铁出口找陌生人买。
