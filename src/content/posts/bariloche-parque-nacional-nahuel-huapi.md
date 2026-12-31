@@ -30,18 +30,19 @@ tags:
   - "park"
 quickAnswer: "Parque Nacional Nahuel Huapi surrounds Bariloche on every side, and the park's administration sits at Av. San Martín 24, a short walk from the Centro Cívico. Give it at least three days: one for the Circuito Chico lakeshore loop, one for a hike out of Villa Catedral, and one for the long drive to Cerro Tronador. Come December to March for hiking, or June to September for skiing."
 faq:
-  - q: "How do I get into Parque Nacional Nahuel Huapi from Bariloche without a car?"
-    a: "You are already in it. City buses paid with a SUBE card reach the main areas: Line 20 runs along Avenida Bustillo toward Llao Llao and Puerto Pañuelo, and Line 55 goes to Villa Catedral. For Tronador and Pampa Linda, people usually take a tour or hire a car."
-  - q: "What is the best time of year to visit?"
-    a: "December to March is best for hiking and for staffed refugios. April and May bring autumn colour in the lenga forests. June to September is ski season on Cerro Catedral."
-  - q: "How many days do I need?"
-    a: "Three to five days covers the highlights: one for the Circuito Chico, one for a mountain hike such as Refugio Frey, and one for the full-day trip to Cerro Tronador."
-  - q: "Is there anything I need to know before driving to Cerro Tronador?"
-    a: "Yes. The upper road to Pampa Linda runs one way at a time on a fixed schedule, uphill earlier in the day and downhill later. Check the current timetable at the park office on Av. San Martín before you leave town."
-  - q: "Do I need to book the mountain huts?"
-    a: "In peak summer, especially January and February, it is wise to reserve. Contact the refugio or Club Andino Bariloche ahead of time. Also register multi-day treks with the park before you set out."
+  - q: How do I get into Parque Nacional Nahuel Huapi from Bariloche without a car?
+    a: 'You are already in it. City buses paid with a SUBE card reach the main areas: Line 20 runs along Avenida Bustillo toward Llao Llao and Puerto Pañuelo, and Line 55 goes to Villa Catedral. For Tronador and Pampa Linda, people usually take a tour or hire a car.'
+  - q: What is the best time of year to visit?
+    a: December to March is best for hiking and for staffed refugios. April and May bring autumn colour in the lenga forests. June to September is ski season on Cerro Catedral.
+  - q: How many days do I need?
+    a: 'Three to five days covers the highlights: one for the Circuito Chico, one for a mountain hike such as Refugio Frey, and one for the full-day trip to Cerro Tronador.'
+  - q: Is there anything I need to know before driving to Cerro Tronador?
+    a: Yes. The upper road to Pampa Linda runs uphill from 10:30am to 2pm, downhill from 4pm to 6pm and both ways from 7:30pm to 9am. Check the current timetable at the park office on Av. San Martín before you leave town.
+  - q: Do I need to book the mountain huts?
+    a: At Refugio Frey, you need a confirmed advance reservation to sleep in the hut or camp beside it. For other huts, it is wise to reserve in peak summer, especially January and February. Contact the refugio or Club Andino Bariloche ahead of time. You must also register mountain hikes, including the Frey day hike, with the park within 48 hours before you set out.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## A Park With a Town Inside It
@@ -61,7 +62,7 @@ Stops worth pulling over for:
 - **Cerro Campanario**: a chairlift to a summit platform over Lago Nahuel Huapi and Lago Perito Moreno.
 - **Puerto Pañuelo**: the dock for boats to Isla Victoria.
 - **Llao Llao Hotel**: the wood-and-stone hotel on its hill, best seen from the road.
-- **Punto Panorámico**: a roadside lookout over Bahía López.
+- **Punto Panorámico**: a roadside lookout over Lago Moreno and the Llao Llao peninsula.
 - **Colonia Suiza**: a small settlement just off the loop, known for its curanto.
 
 Cycling the loop means rolling hills and narrow shoulders. Start early and allow most of a day.
@@ -74,11 +75,11 @@ The classic is the walk to Refugio Frey. It climbs through coihue and then lenga
 
 Refugios are mountain huts run in partnership with Club Andino Bariloche. They offer bunks, simple hot meals and a stove to sit beside. Club Andino's office in town has the current state of each hut and route.
 
-## The Tronador Road and Its One-Way Clock
+## The Tronador Road and Its Timetable
 
 Cerro Tronador is the "thunderer", a glaciated volcano on the Chilean border that stands well above 3,400 metres. It is the reason many people drive the long gravel road past Lago Mascardi to Pampa Linda. The name comes from the boom of ice breaking off its glaciers, and on a warm afternoon you can hear it.
 
-There is one quirk here that catches visitors out. The upper section of the road is too narrow for two-way traffic. It runs one direction at a time on a fixed schedule: uphill in the morning, downhill later in the day. Miss your window and you wait. Check the current timetable at the park office before setting off, and treat it as the backbone of your day.
+There is one quirk here that catches visitors out. The upper section from Los Rápidos to Pampa Linda runs uphill from 10:30am to 2pm and downhill from 4pm to 6pm. Traffic runs both ways from 7:30pm to 9am. Miss your window and you wait. Check the current timetable at the park office before setting off, and treat it as the backbone of your day.
 
 At the end of the road, Ventisquero Negro is a glacier blackened by rock debris. It calves into a grey meltwater lagoon. From Pampa Linda, trails climb toward Refugio Otto Meiling on the mountain's flank.
 
@@ -86,7 +87,7 @@ At the end of the road, Ventisquero Negro is a glacier blackened by rock debris.
 
 This is the southern hemisphere, so the calendar flips.
 
-- **December to March**: summer. The high trails are clear of snow, the refugios are staffed, and the lake is swimmable for the brave. This is the busiest hiking season.
+- **December to March**: summer. Some high trails can retain snow, the refugios are staffed, and the lake is swimmable for the brave. This is the busiest hiking season.
 - **April and May**: autumn. Lenga and ñire forests turn red and gold, and the days get short and sharp.
 - **June to September**: winter. Catedral's ski season runs, and high trails are snowbound.
 - **October and November**: spring. Wildflowers come out, but snow often lingers on the passes.
@@ -98,10 +99,10 @@ The weather swings fast at any time of year. A calm lake morning can turn into w
 The park is heavily visited, and it works because people follow a few shared habits.
 
 - **Ride the bus with a SUBE card.** Bariloche's city buses take the rechargeable SUBE card, not cash. Line 20 runs along Bustillo toward Llao Llao and Puerto Pañuelo. Line 55 runs to Villa Catedral.
-- **Register long hikes.** For treks beyond the main day routes, the park asks you to register your itinerary before you go. Ask at the office on Av. San Martín how it currently works.
+- **Register mountain hikes.** You must register your itinerary within 48 hours before departure, even for a day hike to Frey. Ask at the office on Av. San Martín how it currently works.
 - **Respect the fire rules.** Patagonian forest burns fast in dry summers. Open fires are restricted to designated sites, and sometimes banned outright. Smokers should carry their butts out.
 - **Carry everything out.** Most huts expect you to take your own rubbish back down.
-- **Reserve hut beds in summer.** In January and February, contact the refugio or Club Andino ahead of time rather than turning up hoping.
+- **Reserve hut beds ahead.** At Frey, you need a confirmed advance reservation to sleep in the hut or camp beside it. For other huts in January and February, contact the refugio or Club Andino ahead of time rather than turning up hoping.
 - **Accept the mate if offered.** Groups at huts and viewpoints pass around a gourd of yerba mate. Drink it and hand it back to the person who serves. Saying "gracias" means you are done.
 
 On popular routes like Frey, your best tactic in peak season is simply starting early. Getting onto the trail before the main wave of walkers from town usually means quieter switchbacks and a free spot at the lake.

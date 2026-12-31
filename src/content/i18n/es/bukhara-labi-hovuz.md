@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bukhara-labi-hovuz
-srcHash: '90777cb716ac'
+srcHash: 'c22e427faec8'
 title: 'Labi Hovuz: guía de viaje de Bujará (4.6★)'
 description: 'Labi Hovuz es la antigua plaza del estanque de piedra de Bujará, rodeada de moreras, una madrasa del siglo XVI y la khanaka de Nadir Divan-Beghi. 4.6★ (1,170 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Labi Hovuz es la antigua plaza del estanque de piedra de Bujará, rodeada de moreras, una madrasa del siglo XVI y la khanaka de Nadir Divan-Beghi. Abre todos los días de 8:00 a 24:00, y la media mañana es el momento más tranquilo para sentarse junto al agua, antes de que lleguen los grupos turísticos. Calcule entre 45 minutos y una hora, más si se queda a tomar té.
+quickAnswer: Labi Hovuz es la antigua plaza del estanque de piedra de Bujará, rodeada de moreras, una madrasa del siglo XVI y la khanaka de Nadir Divan-Beghi. La plaza pública permanece abierta las 24 horas, y la media mañana es el momento más tranquilo para sentarse junto al agua, antes de que lleguen los grupos turísticos. Los museos de los edificios que la rodean tienen horario diurno. Calcule entre 45 minutos y una hora, más si se queda a tomar té.
 faq:
   - q: ¿Cuánto tiempo debería dedicar a Labi Hovuz?
     a: Calcule entre 45 minutos y una hora para ver los tres monumentos que rodean el estanque y el estanque mismo, aunque los lugareños suelen quedarse una o dos horas tomando té en alguna de las terrazas.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: La media mañana, cualquier día, antes de que lleguen los grupos turísticos desde los sitios principales cercanos. Las noches son animadas pero mucho más concurridas, sobre todo alrededor de las fachadas iluminadas.
   - q: ¿Es gratis visitar Labi Hovuz?
-    a: La plaza y el estanque son un espacio público abierto sin costo de entrada. Los edificios circundantes, la madrasa y la khanaka, hoy convertidos en tiendas de artesanía y cafés, también suelen visitarse gratis por dentro; solo algunas exposiciones interiores pueden tener un pequeño costo.
+    a: La plaza y el estanque son un espacio público abierto sin costo de entrada. La khanaka alberga una exposición sobre la antigua Varakhsha y la historia de la cerámica, y la madrasa Kukeldash alberga el Museo de Historia de la Literatura de Bujará.
   - q: ¿Cómo llego a Labi Hovuz desde el centro de Bujará?
     a: 'Se puede llegar caminando desde casi cualquier punto del casco antiguo: unos 10 minutos desde la fortaleza del Ark y 5 minutos desde Poi Kalyan. En taxi desde la estación de tren, el trayecto dura entre 15 y 20 minutos.'
   - q: ¿Qué se puede comer allí?
@@ -29,7 +29,7 @@ Este no es un monumento que se observa detrás de una cuerda. Lugareños y viaje
 Tres edificios enmarcan el estanque, y cada uno merece un recorrido detenido.
 
 - **Madrasa Nadir Divan-Beghi** (1622): en su fachada hay un mosaico de dos aves parecidas a fénix que llevan ciervos, una imagen figurativa poco habitual en la arquitectura islámica.
-- **Khanaka Nadir Divan-Beghi** (1620): en origen fue un albergue sufí; hoy es un espacio de artesanía con un portal imponente.
+- **Khanaka Nadir Divan-Beghi** (1620): antiguo albergue sufí con un portal imponente y una exposición museística sobre la antigua Varakhsha y la historia de la cerámica.
 - **Madrasa Kukeldash** (1568-69): una de las madrasas más grandes de Asia Central, cuyo volumen sencillo de ladrillo ancla el lado norte de la plaza.
 
 Entre los tres edificios se alza una estatua de bronce de Joha Nasruddin, el pícaro héroe popular, sentado sobre su burro en pleno remate de un chiste. Los niños se suben al burro para tomarse fotos, y a nadie le molesta.
@@ -40,9 +40,9 @@ Al atardecer, las fachadas de las madrasas se tiñen con una iluminación ámbar
 
 Labi Hovuz se encuentra en el barrio de Divan-Beghi, justo en el centro del casco antiguo de Bujará, por lo que caminar hasta allí resulta viable desde casi cualquier hotel del centro histórico. Está a unos 10 minutos a pie de la fortaleza del Ark y a unos 5 minutos del complejo de Poi Kalyan, con su imponente alminar.
 
-Bujará no tiene metro: los taxis y los desplazamientos a pie son la forma habitual de moverse por el casco antiguo. Si se llega desde la estación de tren de Bujará, un taxi hasta el centro histórico tarda entre 15 y 20 minutos, según el tráfico.
+Bujará no tiene metro, así que todo el mundo se mueve por el casco antiguo a pie o en taxi. Si se llega desde la estación de tren de Bujará, un taxi hasta el centro histórico tarda entre 15 y 20 minutos, según el tráfico.
 
-La plaza, al ser un espacio público, permanece abierta las 24 horas, pero los edificios circundantes y sus patios funcionan de 8:00 a 24:00 todos los días, según el horario indicado. Conviene confirmar el horario vigente in situ, ya que pueden producirse pequeños cambios estacionales.
+La plaza, al ser un espacio público, permanece abierta las 24 horas. Los museos de los edificios que la rodean pertenecen a la reserva museística de la ciudad, que normalmente abre de 9:00 a 18:00 y amplía su horario en temporada alta. Antes de la visita, confirme el horario del día con fuentes locales.
 
 ## Cuándo ir
 
@@ -62,10 +62,10 @@ Los precios aquí son de rango medio para los estándares uzbekos, un peldaño p
 
 Si busca una comida más barata y tranquila, evite las terrazas de restaurantes justo al borde del estanque: camine una calle hacia las callejuelas de alrededor y los precios bajan mientras la comida sigue siendo la misma.
 
-- Siéntese en los bancos públicos de piedra, no solo en las mesas de los restaurantes: los lugareños lo hacen y es gratis.
-- Pague en efectivo los tentempiés callejeros y a los pequeños vendedores; las tarjetas funcionan en los restaurantes con servicio de mesa.
+- Siéntese en los bancos públicos de piedra, como hacen los lugareños. Es gratis.
+- Pague en efectivo los tentempiés callejeros y las demás compras que haga a pequeños vendedores. En los restaurantes con servicio de mesa se puede pagar con tarjeta.
 - Visite la estatua de Nasruddin por la mañana, con buena luz, antes de que se llene de grupos turísticos.
-- No pase deprisa por las fachadas de las madrasas: el mosaico del fénix y el ciervo en Nadir Divan-Beghi recompensa una mirada pausada, no un vistazo al pasar.
+- No pase deprisa por las fachadas de las madrasas. El mosaico del fénix y el ciervo en Nadir Divan-Beghi merece una mirada pausada.
 - Por las noches hay actuaciones informales de música folclórica cerca de las casas de té; lo mejor es quedarse cerca del borde en lugar de abrirse paso hasta el frente, que es también como observan los lugareños.
 
 El error más común entre los turistas es tratar Labi Hovuz como una parada fotográfica de cinco minutos entre monumentos más grandes. Los lugareños lo consideran un destino en sí mismo: conviene reservar tiempo real solo para sentarse.

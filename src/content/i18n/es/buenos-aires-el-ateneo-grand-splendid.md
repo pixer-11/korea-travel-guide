@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-el-ateneo-grand-splendid
-srcHash: '26bd94fee0f8'
+srcHash: '2a113a5e8cc1'
 title: 'El Ateneo Grand Splendid: guía de viaje de Buenos Aires (4.8★)'
 description: El Ateneo Grand Splendid es un teatro de 1919 reconvertido en librería, con una valoración de 4.8★ (105,317 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la Av. Santa Fe 1860, donde Barrio Norte se encuentra con Recoleta, un antiguo teatro de 1919 alberga hoy El Ateneo Grand Splendid. Es una librería en la que se curiosea entre la antigua platea y los palcos, bajo una cúpula pintada. Le conviene ir un día laborable entre las 9am y las 10am, o bien un sábado por la mañana antes del mediodía. Evite las tardes de fin de semana, de 12pm a 8pm, y tenga en cuenta que los domingos abre a mediodía.
@@ -31,7 +31,7 @@ La reforma respetó los elementos esenciales:
 - **En los balcones**, a los que se puede subir, hay estanterías para curiosear
 - **El arco del proscenio** conserva sus yeserías talladas
 
-Casi todo el fondo está en español. En la planta superior hay una sección más reducida de libros en inglés, además de una amplia oferta de música, libros de arte y literatura infantil.
+Casi todo el fondo está en español. En la planta superior hay una sección más reducida de libros en inglés, además de una amplia oferta de libros de arte. La música y la literatura infantil se encuentran en el sótano.
 
 ## Cómo llegar por la avenida Santa Fe
 

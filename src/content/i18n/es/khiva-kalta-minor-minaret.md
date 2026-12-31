@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khiva-kalta-minor-minaret
-srcHash: 'e40508880390'
+srcHash: '9e171297b0b0'
 title: 'Minarete Kalta Minor: Guía de viaje de Jiva (4,8★)'
 description: 'Kalta Minor es el minarete rechoncho de azulejos turquesa que se alza en el casco antiguo de Ichan-Qala, en Jiva; se puede ver desde la calle a cualquier hora y de forma gratuita (la pequeña plaza interior que lo rodea tiene una entrada modesta incluida en el ticket del complejo de Ichan-Qala). 4,8★ (1.678 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Kalta Minor es el minarete rechoncho de azulejos turquesa que se alza en el casco antiguo de Ichan-Qala, en Jiva; se puede ver desde la calle a cualquier hora y de forma gratuita (la pequeña plaza interior que lo rodea tiene una entrada modesta incluida en el ticket del complejo de Ichan-Qala). Conviene ir entre las 7:00 y las 9:00, cuando el patio está casi vacío y el sol bajo resalta los azulejos, y basta con dedicarle entre 20 y 30 minutos antes de seguir explorando el resto del casco antiguo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Es gratis visitar Kalta Minor?
     a: Ver el minarete desde fuera no cuesta nada. Existe un ticket combinado de Ichan-Qala, que se compra en las casetas cercanas a las puertas del casco antiguo y da acceso a los sitios y patios de pago de la zona; conviene comprarlo al llegar, ya que no se vende por internet.
   - q: ¿Se puede subir a Kalta Minor?
-    a: No. La construcción se detuvo en 1855 antes de que se levantara una escalera o una plataforma de observación, así que es un monumento que se mira pero no se sube. Cerca se encuentra el minarete de Islam Khodja, que sí puede subirse.
+    a: No. La construcción se detuvo en 1855 y, aunque en el interior hay una escalera de madera, los visitantes no pueden subir por ella. Cerca se encuentra el minarete de Islam Khodja, que sí puede subirse.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre las 7:00 y las 9:00, tanto en días de semana como en fin de semana, antes de que lleguen los grupos turísticos. Los fines de semana el lugar permanece concurrido desde las 10:00 hasta las 23:00.
   - q: ¿Cómo llego a Kalta Minor desde fuera de Jiva?
@@ -38,7 +38,7 @@ Kalta Minor se encuentra dentro de Ichan-Qala, la ciudad amurallada interior de 
 
 ## Lo que verás realmente de cerca
 
-No se puede subir, ya que la construcción se detuvo antes de que se levantara una escalera o una galería de observación, así que la experiencia consiste enteramente en contemplarlo, no en ascender.
+En el interior hay una escalera de madera, pero los visitantes no pueden subir por ella, así que solo se puede contemplar el minarete desde el suelo, mirando hacia arriba.
 
 Al pararte junto a su base, los azulejos se distinguen en franjas individuales: zigzags, estrellas de ocho puntas y nudos geométricos de inspiración árabe. El sol del mediodía aplana los colores, mientras que la luz de primera hora o del atardecer hace que el turquesa brille de verdad.
 
@@ -58,7 +58,7 @@ La primavera (abril-mayo) y el otoño (septiembre-octubre) traen un calor desér
 
 Ve a las 7:00. La zona de la puerta está tranquila, la luz es baja y cálida, y tendrás el patio prácticamente para ti antes de que lleguen los autobuses turísticos del día.
 
-- Ver el minarete desde fuera es gratis; un ticket combinado de Ichan-Qala da acceso a los sitios de pago y a los pequeños patios de la ciudad amurallada, y se vende en las casetas cercanas a las puertas principales. Conviene comprarlo al llegar, ya que no debe esperarse que esté disponible en línea.
+- Ver el minarete desde fuera es gratis. El ticket combinado de Ichan-Qala da acceso a los sitios de pago y a los pequeños patios de la ciudad amurallada. Conviene comprarlo al llegar en una de las casetas cercanas a las puertas principales.
 - Viste de manera modesta, pues se trata de un sitio histórico y en parte religioso en funcionamiento, no solo un telón de fondo para fotos.
 - Los locales y los guías se refieren a él simplemente como Kalta Minor o "el minarete corto", una expresión útil si preguntas por direcciones dentro del casco antiguo.
 - El error habitual de los turistas es tratarlo como una parada fotográfica de cinco minutos y seguir de largo. Siéntate diez minutos en el muro bajo de enfrente y observa cómo cambia el color de los azulejos a medida que sube el sol: esa es la experiencia real, no la simple instantánea.

@@ -39,7 +39,7 @@ heroImage:
 eventVenue: Osaka Castle Park
 eventOrganizer:
   name: Osaka Marathon Foundation
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-31'
 ---
 ## A city race at the end of February
 
@@ -59,7 +59,7 @@ Around the start, runners spread out in the cold early light, and long lines for
 
 ## Getting a bib: how entry works
 
-There are no tickets for spectators. Watching from the roadside is open to anyone. Runners, on the other hand, need a place in the field, and most general places go through a lottery. For 2027 that lottery was open from July 28 to August 28, 2026.
+There are no tickets for spectators. Watching from the roadside is open to anyone. Runners, on the other hand, need a place in the field, and most general places go through a lottery. Marathon entrants must have been born on or before April 1, 2008. For 2027 that lottery was open from July 28 to August 28, 2026.
 
 The main entry routes are:
 
@@ -67,7 +67,7 @@ The main entry routes are:
 - **Charity entry**, where runners commit to fundraising in exchange for a place; for 2027 it closed on October 19, 2026
 - **Specialist and elite categories**, which come with qualifying requirements
 
-Runners in Japan entered through RUNNET, and overseas applicants through JTB Sports Station. Entry fees, deadlines and the rules for overseas applicants change from edition to edition. Runners check in at INTEX Osaka, Hall 6, on Friday, February 26 (11 am to 7 pm) or Saturday, February 27 (10 am to 6 pm). There is no check-in on race day.
+Runners in Japan entered through RUNNET, and overseas applicants through JTB Sports Station. Entry fees, deadlines and the rules for overseas applicants change from edition to edition. Runners must check in personally with photo ID at INTEX Osaka, Hall 6, on Friday, February 26 from 11am to 7pm or Saturday, February 27 from 10am to 6pm. There is no check-in on race day.
 
 ## Race-morning trains to the park
 

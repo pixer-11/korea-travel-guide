@@ -1,11 +1,11 @@
 ---
 title: 'BIGBANG 20th Anniversary World Tour: Dates, Tickets & Venue (Kaohsiung)'
-description: 'The BIGBANG 20th Anniversary World Tour (<XX : COSMOS>) plays Kaohsiung National Stadium in Zuoying District, Kaohsiung, on 27 and 28 February 2027.'
+description: 'The BIGBANG 20th Anniversary World Tour (<XX : COSMOS>) plays Kaohsiung National Stadium in Zuoying District, Kaohsiung, on 26–28 February 2027.'
 country: Taiwan
 region: Kaohsiung
 category: event
 pubDate: '2026-10-12'
-eventStartDate: '2027-02-27'
+eventStartDate: '2027-02-26'
 eventEndDate: '2027-02-28'
 eventRecurring: false
 eventVenue: Kaohsiung National Stadium
@@ -16,18 +16,18 @@ eventFactsAsked: true
 tags:
   - kaohsiung
   - event
-quickAnswer: 'The BIGBANG 20th Anniversary World Tour (<XX : COSMOS>) plays Kaohsiung National Stadium in Zuoying District, Kaohsiung, on 27 and 28 February 2027. These are the last two shows of the tour. YG Entertainment carries the 2027 ticket details for both nights on its BIGBANG world-tour page at ygfamily.com, and the stadium is a short walk from World Games MRT Station on the Red Line.'
+quickAnswer: 'The BIGBANG 20th Anniversary World Tour (<XX : COSMOS>) plays Kaohsiung National Stadium in Zuoying District, Kaohsiung, on 26–28 February 2027. The tour then moves on to Los Angeles, where it plays SoFi Stadium on 13 March 2027. YG Entertainment carries the 2027 ticket details for all three nights on its BIGBANG world-tour page at ygfamily.com, and the stadium is a short walk from World Games MRT Station on the Red Line.'
 faq:
   - q: When does BIGBANG play Kaohsiung on the 20th anniversary tour?
-    a: 'BIGBANG play Kaohsiung National Stadium on 27 and 28 February 2027. These two nights are the final shows of the BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>.'
+    a: 'BIGBANG play Kaohsiung National Stadium at 6:30pm each night from Friday 26 to Sunday 28 February 2027, on the BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>.'
   - q: Where are tickets for the Kaohsiung shows sold?
-    a: YG Entertainment lists the tour's ticketing details on its BIGBANG world-tour page at ygfamily.com. The ticket links for each city, Kaohsiung included, come from that page.
+    a: YG Entertainment lists the tour's ticketing details on its BIGBANG world-tour page at ygfamily.com. The ticket links for each city, Kaohsiung included, come from that page. Everyone, including children, needs a separate ticket and original ID matching the ticket. Foreign nationals must bring their original passport.
   - q: How do I get to Kaohsiung National Stadium?
     a: Take the Kaohsiung MRT Red Line to World Games Station (R17), a short walk from the stadium. From Taipei, ride the High Speed Rail to Zuoying and change to the Red Line northbound.
   - q: Is the stadium covered?
     a: No. Kaohsiung National Stadium is an open-air horseshoe with a roof over much of the seating but not the field. Late February is the dry season in Kaohsiung, but evenings are cooler, so fans usually carry a light layer.
   - q: Did BIGBANG also play elsewhere in Taiwan on this tour?
-    a: Yes. The tour played the Taipei Dome on 10 and 11 October 2026. Those dates were announced in June 2026, at the same time as the Kaohsiung finale.
+    a: Yes. The tour played three nights at the Taipei Dome, on 9, 10 and 11 October 2026.
 aiGenerated: true
 draft: false
 heroImage:
@@ -40,15 +40,15 @@ heroImage:
     'y': 21
     top: 17
     bottom: 25
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
-## Two nights that close the tour
+## Three nights in the south
 
-The tour ends here, in the south. BIGBANG play Kaohsiung National Stadium on 27 and 28 February 2027, and those are the final dates of the BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>.
+The tour comes to the south of Taiwan for a long weekend. BIGBANG play Kaohsiung National Stadium on 26, 27 and 28 February 2027, and every show starts at 6:30pm. Two weeks later the BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS> goes on to SoFi Stadium in Los Angeles.
 
-The run began in August 2026 and marks two decades since the group debuted under YG Entertainment in 2006. The Kaohsiung nights were added in June 2026, announced together with the Taipei Dome shows of 10 and 11 October 2026. Taiwan therefore gets the tour twice: once in the capital and again as its finale.
+The run began in August 2026 and marks two decades since the group debuted under YG Entertainment in 2006. The original Kaohsiung dates were announced in June 2026 together with the Taipei Dome shows of 10 and 11 October 2026. The tour added a third show in each city, on 9 October in Taipei and 26 February in Kaohsiung. Taiwan therefore gets the tour twice, once in the capital and again in the south.
 
-That finale status changes how the weekend feels. Fans who have followed the tour across several cities often save the last night for themselves, so expect travellers from Korea, Japan and Southeast Asia in the stands alongside local VIPs.
+Fans often follow a tour like this across several cities, so expect travellers from Korea, Japan and Southeast Asia in the stands alongside local VIPs.
 
 ## Tickets and the official schedule
 
@@ -56,13 +56,15 @@ There is one source of truth for this tour. YG Entertainment lists the tour's ti
 
 Seat categories, sale dates and any per-person limits sit on the YG page and the ticketing platform it links to. Anything sold through other channels sits outside that official chain.
 
+Each person, including each child, needs a separate ticket and must show original ID matching the details on it. Foreign nationals must bring their original passport, as copies and photos are not accepted. Overseas buyers using the special collection procedure need their order number and original passport at the venue ticket desk.
+
 ## Kaohsiung National Stadium, the dragon in Zuoying
 
 The venue looks like an animal curled around a field. Toyo Ito designed the stadium for the 2009 World Games, and its spiralling roof of steel and solar panels coils around the seating in a long, open-ended horseshoe. Locally it is still called the World Games Main Stadium (世運主場館).
 
 The solar roof was a headline feature when the stadium opened. Its panels were built to power the venue on event days and feed the city grid on the rest. The open end of the horseshoe faces a broad plaza and the surrounding park, so you walk in under the sky rather than through a sealed concourse.
 
-This is an open-air stadium, not a dome. The stage, the sound and the crowd all sit under the evening sky, which matters for the next section.
+This is an open-air stadium, not a dome. The field and the front of the lower tiers are open to the evening sky.
 
 ## A February night under an open roof
 
@@ -104,4 +106,4 @@ The stadium sits in Zuoying District, the old military and temple quarter in the
 
 Many travelling fans stay near Zuoying HSR or around Sanduo and Central Park on the Red Line. All three have direct trains to World Games and easy access to night markets. Ruifeng Night Market, near Kaohsiung Arena Station, is the usual stop for a late meal after a show.
 
-With two nights back to back, plenty of fans spend the day between them at Pier-2 Art Center or on the ferry to Cijin Island. Both are on the city's western waterfront, well away from the stadium crowds.
+With three nights back to back, plenty of fans spend the days between shows at Pier-2 Art Center or on the ferry to Cijin Island. Both are on the city's western waterfront, well away from the stadium crowds.

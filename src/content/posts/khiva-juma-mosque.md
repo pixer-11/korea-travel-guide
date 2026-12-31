@@ -60,30 +60,18 @@ tags:
 quickAnswer: The Juma Mosque sits in the heart of Itchan Kala, Khiva's walled inner city, open daily 9am–6pm. Go right at opening on a weekday (9am–11am is calmest, 9am–10am on weekends) to have its forest of 213 carved wooden pillars almost to yourself. Budget 20–30 minutes. This is a small, quiet detour, not a long stop.
 faq:
   - q: What are the Juma Mosque's opening hours?
-    a: >-
-      It's open daily from 9:00 AM to 6:00 PM, with no variation across the
-      week.
+    a: It's open daily from 9:00 AM to 6:00 PM, with no variation across the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 9am and 11am are calmest; on weekends, arrive right at
-      9am–10am before tour groups build up.
+    a: Weekdays between 9am and 11am are calmest. On weekends, arrive between 9am and 10am before tour groups build up.
   - q: How do I get in — is there a separate ticket?
-    a: >-
-      There's no standalone ticket booth; entry is generally included with the
-      Itchan Kala combined admission ticket sold at the city gates. Confirm
-      current arrangements on arrival.
+    a: There's no standalone ticket booth; entry is generally included with the Itchan Kala combined admission ticket sold at the city gates. Confirm current arrangements on arrival.
   - q: How long should I spend there?
-    a: >-
-      20 to 30 minutes is enough to walk the pillared hall and take in the
-      details, since it's a compact single-room mosque rather than a sprawling
-      complex.
+    a: 20 to 30 minutes is enough to walk the pillared hall and take in the details, since it's a compact single-room mosque rather than a sprawling complex.
   - q: What's nearby to combine with a visit?
-    a: >-
-      The Kalta Minor Minaret and Kunya-Ark fortress are both a short walk away
-      inside Itchan Kala, making an easy half-day loop.
+    a: The Kalta Minor Minaret and Kunya-Ark fortress are both a short walk away inside Itchan Kala, making an easy half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-31'
 ---
 You step through a low wooden doorway off a sun-bleached lane in Itchan Kala, and the noise of the old city just stops. No dome overhead, no soaring iwan, just a flat mud roof held up by a dark, silent forest of wood.
 
@@ -93,21 +81,21 @@ That's the trick of the Juma Mosque. From outside it barely registers as a mosqu
 
 Most of Khiva's monuments compete for your eye with turquoise mosaic and towering minarets. Juma does the opposite.
 
-Two skylight wells punch through the roof, dropping shafts of light onto the pillars below and leaving the rest of the hall in soft shadow. It's a study in restraint after the Kalta Minor's blue tilework a few minutes' walk away.
+Three openings in the roof drop shafts of light onto the pillars below, with more light coming in from the gardens. It's a study in restraint after the Kalta Minor's blue tilework a few minutes' walk away.
 
 ## Getting there
 
 Juma Mosque sits roughly in the middle of Itchan Kala, an easy walk from any of the gates. Most visitors reach it on foot from Ichan Qala Darvoza (the west gate) or from Pahlavon Mahmud Mausoleum nearby.
 
-There's no separate ticket booth, access is generally covered by the Itchan Kala combined entry ticket sold at the gates, which also covers most other monuments inside the walls. Confirm current ticket arrangements when you arrive, since these things shift.
+There's no separate ticket booth. The Itchan Kala combined entry ticket sold at the gates generally covers the mosque and most other monuments inside the walls. Confirm current ticket arrangements when you arrive, since these things shift.
 
 ## What to notice inside
 
 Walk the pillars slowly rather than cutting straight through.
 
-- Look for carving styles that shift from column to column (geometric knotwork, floral scrolls, honeycomb muqarnas) a rough timeline of Khorezm woodcarving spanning centuries.
+- Look for carving styles that shift from column to column (geometric knotwork, floral scrolls, honeycomb muqarnas). Together they form a rough timeline of Khorezm woodcarving spanning centuries.
 - Find the mihrab wall, where the oldest reused pillars cluster.
-- Look up at the two roof openings (the mosque's only real light source) and watch how the beams move across the floor as clouds pass.
+- Look up at the three roof openings and watch how the beams move across the floor as clouds pass.
 - Note the minaret attached to the mosque's exterior, climbable separately in some seasons for a rooftop view over Itchan Kala's skyline.
 
 ## When to go

@@ -45,33 +45,18 @@ quickAnswer: >-
   is very popular, so reserve tour slots and good seats ahead.
 faq:
   - q: How do I get to Teatro Colón by Subte?
-    a: >-
-      Tribunales station on Line D is closest, on the Plaza Lavalle side of the
-      theatre. Carlos Pellegrini (Line B) and Diagonal Norte (Line C), both
-      under the Obelisco, are a few blocks' walk north along Avenida 9 de Julio.
+    a: Tribunales station on Line D is closest, on the Plaza Lavalle side of the theatre. From Carlos Pellegrini (Line B) or Diagonal Norte (Line C), both under the Obelisco, walk a few blocks north along Avenida 9 de Julio to the theatre.
   - q: How long does the Teatro Colón tour take?
-    a: >-
-      About 50 minutes. Tours run in Spanish and English and cover the main
-      foyer, the Salón Dorado and a view of the auditorium. Book a slot ahead on
-      teatrocolon.org.ar because they fill up.
+    a: About 50 minutes. Tours run in Spanish and English and cover the main foyer, the Salón Dorado and a view of the auditorium. Book a slot ahead on teatrocolon.org.ar because they fill up. Guided tours do not run on 1 January, 1 May, 24, 25 or 31 December.
   - q: Is it better to take the tour or see a performance?
-    a: >-
-      If you have time, see a performance. The building is famous for its
-      acoustics, and you only hear them during a show. The tour suits daytime
-      visitors or anyone who can't make the dates in the programme.
+    a: If you have time, see a performance. The building is famous for its acoustics, and you only hear them during a show. The tour suits daytime visitors or anyone who can't make the dates in the programme.
   - q: When is the performance season?
-    a: >-
-      The main season for opera, ballet and concerts runs roughly from March to
-      December. The official site lists exact dates, times and seat prices for
-      each production.
+    a: The main season for opera, ballet and concerts runs roughly from March to December. The official site lists exact dates, times and seat prices for each production.
   - q: Is there a dress code?
-    a: >-
-      There's no strict dress code. Smart-casual is fine, and many local
-      audience members dress up a little for evening opera and ballet. Arrive on
-      time, because latecomers wait outside until a break.
+    a: There's no strict dress code. Smart-casual is fine, and many local audience members dress up a little for evening opera and ballet. Arrive on time, because latecomers wait outside until a break.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-26'
+updatedDate: '2026-12-31'
 ---
 
 ## A horseshoe of red velvet and gold
@@ -82,7 +67,7 @@ The theatre opened in 1908, and musicians have praised its acoustics ever since.
 
 ## Getting to Cerrito 628
 
-The front faces Avenida 9 de Julio, and the address is Cerrito 628. Cerrito is the side road running alongside the wide avenue. Plaza Lavalle sits behind the building, and the Obelisco is a few blocks south.
+The theatre's address is Cerrito 628, but the main performance entrance is at Libertad 621, facing Plaza Lavalle. Use the entrance for your seating section. Cerrito is the side road running alongside Avenida 9 de Julio, and the Obelisco is a few blocks south.
 
 - **Subte Line D:** Tribunales station is the closest, on the Plaza Lavalle side.
 - **Subte Line B:** Carlos Pellegrini, then walk north along 9 de Julio.
@@ -92,7 +77,7 @@ Crossing 9 de Julio on foot takes more than one light cycle. Use the marked cros
 
 ## The tour: foyer, Golden Hall, auditorium
 
-The guided tour lasts about 50 minutes and runs in Spanish and English. It is the easiest way in if you can't make an evening show. Groups go through the main foyer, with its marble staircase and stained-glass ceiling, and then into the Salón Dorado, the gilded hall used for chamber concerts.
+The guided tour lasts about 50 minutes and runs in Spanish and English. Children under 14 must be accompanied by a responsible adult. It is the easiest way in if you can't make an evening show. Groups go through the main foyer, with its marble staircase and stained-glass ceiling, and then into the Salón Dorado, the gilded hall used for chamber concerts.
 
 Most tours finish in a box or on a balcony overlooking the auditorium. If no rehearsal is on, you get the full view of the stage and the dome. The dome was repainted by Argentine artist Raúl Soldi in the 1960s.
 
@@ -130,10 +115,10 @@ A few habits will help you fit in with the audience.
 - **Use the interval.** Walk the foyer and the Salón Dorado if they're open. Some parts of the building are easier to see with a ticket than on a tour.
 - **Say it right.** In Spanish it's "el Colón." Locals rarely bother with "Teatro."
 
-Opening times for tours and the box office change with the season and with the performance schedule, so check the official site the week you visit.
+Opening times for tours and the box office change with the season and with the performance schedule, so check the official site the week you visit. Guided tours do not run on 1 January, 1 May, 24, 25 or 31 December.
 
 ## Around Plaza Lavalle
 
-The streets behind the theatre are worth a walk before or after. Plaza Lavalle stretches toward the Palacio de Justicia, the Supreme Court building, whose bulk faces the Colón across the square. On the plaza's edge stands the Templo Libertad, the city's best-known historic synagogue. The Teatro Nacional Cervantes, with its ornate Spanish-style front, is a few blocks away on Avenida Córdoba.
+The streets around Plaza Lavalle are worth a walk before or after. Plaza Lavalle stretches toward the Palacio de Justicia, the Supreme Court building, whose bulk faces the Colón across the square. On the plaza's edge stands the Templo Libertad, the city's best-known historic synagogue. The Teatro Nacional Cervantes, with its ornate Spanish-style front, is a few blocks away on Avenida Córdoba.
 
 Head south down 9 de Julio and you reach the Obelisco and the theatre stretch of Avenida Corrientes. That street is lined with pizzerias and bookshops that stay busy late, so it's an easy place to eat after a show.

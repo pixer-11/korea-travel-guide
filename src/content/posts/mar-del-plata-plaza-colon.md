@@ -89,7 +89,7 @@ faq:
       city centre, keep your phone and wallet close.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-01'
+updatedDate: '2026-12-31'
 ---
 
 ## A square built for the evening walk
@@ -100,7 +100,7 @@ It is among the most-reviewed public spaces in the city, and it's crowded for go
 
 ## Getting your bearings
 
-The plaza takes its name from Avenida Colón, one of the main streets in central Mar del Plata, and it sits close to the shoreline. From its edge you're a short walk from:
+The plaza takes its name from its monument to Christopher Columbus and sits close to the shoreline. From its edge you're a short walk from:
 
 - **The Rambla**, the seafront promenade
 - **Playa Bristol**, the city's best-known central beach

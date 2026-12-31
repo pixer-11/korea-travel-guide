@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: acapulco-abierto-mexicano-de-tenis-mexican-open
-srcHash: 'ed9cfc76816a'
+srcHash: 'cd6aa769a087'
 title: 'Abierto Mexicano de Tenis: fechas, entradas y sede (Acapulco)'
 description: Las fechas de la edición de 2027 del Abierto Mexicano de Tenis son del 20 al 27 de febrero, en el Arena GNP Seguros de Acapulco.
 quickAnswer: Las fechas de la edición de 2027 del Abierto Mexicano de Tenis son del 20 al 27 de febrero, en el Arena GNP Seguros de Acapulco. Se trata de la 34.ª y última edición de este torneo ATP 500. En el cuadro figuran el vigente campeón, Flavio Cobolli, y Ben Shelton, que forma parte del top 10. Mextenis, la empresa organizadora, publica en los canales oficiales del torneo las fechas, el orden de juego y los enlaces para comprar entradas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué jugadores figuran en el cuadro de 2027?
     a: Entre los participantes están Ben Shelton, integrante del top 10, y el vigente campeón, Flavio Cobolli. Mextenis, la empresa organizadora, da a conocer el cuadro completo y el orden de juego diario en los canales oficiales del torneo.
   - q: ¿Qué conviene más, la sesión diurna o la nocturna?
-    a: 'En las primeras rondas, las sesiones de día ofrecen más donde elegir, porque hay partidos en varias pistas. Las sesiones nocturnas en la pista central son el sello del torneo: hace más fresco, el ambiente es más ruidoso y a menudo se alargan hasta muy tarde.'
+    a: 'La entrada incluye tanto la sesión diurna como la nocturna del mismo día. En las primeras rondas, las sesiones de día ofrecen más donde elegir, porque hay partidos en varias pistas. Las sesiones nocturnas en la pista central son el sello del torneo: hace más fresco, el ambiente es más ruidoso y a menudo se alargan hasta muy tarde.'
   - q: ¿Dónde suelen alojarse los visitantes?
     a: Muchos eligen Acapulco Diamante para tener el estadio cerca. Otros prefieren la Costera Miguel Alemán, junto a la bahía principal, y van a los partidos en taxi.
 ---
@@ -47,18 +47,18 @@ Las sesiones de día atraen a otro tipo de visitante. En las primeras rondas los
 A medida que avanzan los días, el cuadro se va estrechando. La semana suele desarrollarse así:
 
 - **Fin de semana inicial:** fase previa, con acceso libre a las pistas exteriores y jugadores menos conocidos.
-- **Primeros días laborables:** partidos de primera ronda en todas las pistas; es la jornada con más oferta.
+- **Primeros días laborables:** partidos de primera ronda en todas las pistas, con la mayor variedad de encuentros para elegir.
 - **Mitad de semana:** segunda ronda y cuartos de final; los cabezas de serie empiezan a enfrentarse entre sí.
 - **Viernes:** semifinales, habitualmente repartidas entre la sesión de día y la de noche.
 - **Sábado 27 de febrero:** la final, que pone punto final a la trayectoria del torneo en Acapulco.
 
-La organización publica el orden de juego de cada día, que establece en qué pista y en qué sesión juega cada tenista. Salvo el primer partido de cada pista, la hora de inicio depende de lo que duren los encuentros anteriores.
+La organización publica el orden de juego de cada día, donde puede consultar quién juega en cada pista y en cada sesión. Salvo el primer partido de cada pista, la hora de inicio depende de lo que duren los encuentros anteriores.
 
 ## Entradas y abonos
 
-Mextenis, la empresa organizadora, publica en los canales oficiales del torneo los enlaces de venta y la información de cada sesión. Las entradas se venden por sesión, de modo que las de día y las de noche suelen comprarse por separado. Los asientos del estadio corresponden a la pista central; en las pistas exteriores no hay localidades numeradas.
+Mextenis, la empresa organizadora, publica en los canales oficiales del torneo los enlaces de venta y la información de cada sesión. Las entradas se venden por día e incluyen todos los partidos que se disputen ese día. Para entrar, debe mostrar la entrada digital en el móvil. Una vez que salga del recinto, no podrá volver a entrar. Los asientos del estadio corresponden a la pista central y en las pistas exteriores no hay localidades numeradas. Los menores de 12 años necesitan una entrada gratuita para la fase previa del 20 y el 21 de febrero.
 
-Por tradición, las entradas más difíciles de conseguir son las del último fin de semana y las de las sesiones nocturnas con grandes figuras. Las sesiones diurnas de las primeras rondas son las que más tenis ofrecen por entrada, ya que normalmente también dan acceso a las pistas exteriores. Los precios figuran en la página oficial de venta, la única fuente fiable al respecto.
+Por tradición, las entradas más difíciles de conseguir son las del último fin de semana y las de los días en que las grandes figuras juegan por la noche. Los días de las primeras rondas son los que más tenis ofrecen por entrada, ya que esta normalmente también da acceso a las pistas exteriores. Solo se permiten bolsos de mano, así que deje la mochila en casa. No se puede entrar con comida ni bebida del exterior.
 
 ## Cómo lo viven los habituales
 

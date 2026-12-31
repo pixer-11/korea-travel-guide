@@ -23,63 +23,32 @@ gallery:
 place:
   id: ChIJyVwPtQQGUD8RIFqfWlcZNnE
   name: Labi Hovuz
-  address: >-
-    Divan-Beghi, Bukhara, Uzbekistan, QCFC+686, Buxoro, Buxoro Viloyati,
-    Uzbekistan
+  address: Divan-Beghi, Bukhara, Uzbekistan, QCFC+686, Buxoro, Buxoro Viloyati, Uzbekistan
   rating: 4.6
   userRatingsTotal: 1170
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8157735638001474080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8157735638001474080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.773049199999996
   lng: 64.42076469999999
-  openingHours:
-    - 'Monday: 8:00 AM – 12:00 AM'
-    - 'Tuesday: 8:00 AM – 12:00 AM'
-    - 'Wednesday: 8:00 AM – 12:00 AM'
-    - 'Thursday: 8:00 AM – 12:00 AM'
-    - 'Friday: 8:00 AM – 12:00 AM'
-    - 'Saturday: 8:00 AM – 12:00 AM'
-    - 'Sunday: 8:00 AM – 12:00 AM'
+  hoursOmitted: Museum hours change with the season and differ from access to the public square.
 tags:
   - bukhara
   - Lyab-i Hauz
-quickAnswer: >-
-  Labi Hovuz is Bukhara's old stone pool plaza, ringed by mulberry trees, a
-  16th-century madrasah, and the Nadir Divan-Beghi khanaka. It's open daily from
-  8am to midnight, and the calmest time to sit by the water is mid-morning
-  before tour groups arrive. Give it 45 minutes to an hour, longer if you stay
-  for tea.
+quickAnswer: Labi Hovuz is Bukhara's old stone pool plaza, ringed by mulberry trees, a 16th-century madrasah, and the Nadir Divan-Beghi khanaka. The public square is open around the clock, and the calmest time to sit by the water is mid-morning before tour groups arrive. The museums in the buildings around it keep daytime hours. Give it 45 minutes to an hour, longer if you stay for tea.
 faq:
   - q: How long should I spend at Labi Hovuz?
-    a: >-
-      Plan on 45 minutes to an hour to see the three surrounding monuments and
-      the pool itself, but locals often linger an hour or two over tea at one of
-      the terrace restaurants.
+    a: Plan on 45 minutes to an hour to see the three surrounding monuments and the pool itself, but locals often linger an hour or two over tea at one of the terrace restaurants.
   - q: What is the quietest time to visit?
-    a: >-
-      Mid-morning on any day, before tour groups arrive from the main sights
-      nearby. Evenings are lively but far more crowded, especially around the
-      floodlit facades.
+    a: Mid-morning on any day, before tour groups arrive from the main sights nearby. Evenings are lively but far more crowded, especially around the floodlit facades.
   - q: Is Labi Hovuz free to visit?
-    a: >-
-      The square and pool are open public space with no entry fee. The
-      surrounding madrasah and khanaka buildings, now used as handicraft shops
-      and cafés, are also generally free to walk into; only some interior
-      exhibits may charge a small fee.
+    a: The square and pool are open public space with no entry fee. The khanaka houses an exhibition on ancient Varakhsha and the history of ceramics, and Kukeldash Madrasah houses the Museum of the History of Bukhara Literature.
   - q: How do I get to Labi Hovuz from central Bukhara?
-    a: >-
-      It's walkable from almost anywhere in the old city — about 10 minutes from
-      the Ark fortress and 5 minutes from Poi Kalyan. Taxis from the train
-      station take roughly 15-20 minutes.
+    a: It's walkable from almost anywhere in the old city — about 10 minutes from the Ark fortress and 5 minutes from Poi Kalyan. Taxis from the train station take roughly 15-20 minutes.
   - q: What should I eat there?
-    a: >-
-      Try shashlik (grilled skewers) or plov (rice pilaf) at one of the
-      tapchan-style platform restaurants ringing the pool, paired with a pot of
-      green tea.
+    a: Try shashlik (grilled skewers) or plov (rice pilaf) at one of the tapchan-style platform restaurants ringing the pool, paired with a pot of green tea.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-31'
 ---
 ## Why go
 
@@ -91,8 +60,8 @@ This isn't a monument you view from behind a rope. Locals and travelers share th
 
 Three buildings frame the pool, each worth circling slowly.
 
-- **Nadir Divan-Beghi Madrasah** (1622), its facade has a mosaic of two phoenix-like birds carrying deer, an unusual figurative image for Islamic architecture
-- **Nadir Divan-Beghi Khanaka** (1620), originally a Sufi lodge, now a handicraft space with a soaring portal
+- **Nadir Divan-Beghi Madrasah** (1622), with a mosaic on its facade showing two phoenix-like birds carrying deer, an unusual figurative image for Islamic architecture
+- **Nadir Divan-Beghi Khanaka** (1620), originally a Sufi lodge, with a soaring portal and a museum exhibition on ancient Varakhsha and the history of ceramics
 - **Kukeldash Madrasah** (1568-69), one of Central Asia's largest madrasahs, its plain brick bulk anchoring the square's north side
 
 Between them stands a bronze statue of Khoja Nasruddin, the trickster folk hero, perched on his donkey mid-punchline. Children climb onto the donkey for photos; nobody minds.
@@ -103,9 +72,9 @@ By evening, the madrasah facades pick up amber floodlighting and the pool turns 
 
 Labi Hovuz sits in the Divan-Beghi quarter, dead-center in Bukhara's old city, so walking is realistic from almost any hotel in the historic core. It's roughly a 10-minute walk from the Ark fortress and about 5 minutes from the Poi Kalyan complex with its towering minaret.
 
-There's no metro in Bukhara, taxis and foot traffic are how everyone gets around the old town. If you're arriving from Bukhara train station, a taxi into the old city takes about 15-20 minutes depending on traffic.
+There's no metro in Bukhara, so everyone gets around the old town on foot or by taxi. If you're arriving from Bukhara train station, a taxi into the old city takes about 15-20 minutes depending on traffic.
 
-The square is open 24/7 as public space, but the surrounding buildings and their courtyards run 8am to midnight daily, per posted hours. Confirm current hours locally since small seasonal shifts do happen.
+The square is open around the clock as public space. The museums in the buildings around it belong to the city's museum reserve, which normally opens from 9am to 6pm and stays open longer in season, so confirm the day's timetable locally before you go.
 
 ## When to go
 
@@ -125,10 +94,10 @@ Prices reflect the location rather than anything fancy on the plate. Nobody rush
 
 Skip the restaurant terraces immediately at the pool's edge if you want a cheaper, quieter meal. Walk one block into the surrounding lanes and prices drop while the food stays the same.
 
-- Sit on the public stone benches, not just restaurant seating, locals do this and it's free
-- Pay cash for street snacks and small vendors; cards work at the sit-down restaurants
+- Sit on the public stone benches as the locals do. It's free.
+- Pay cash for street snacks and other purchases from small vendors. Cards work at the sit-down restaurants.
 - Visit the Nasruddin statue for photos in the morning light before it gets crowded with tour groups
-- Don't rush through the madrasah facades, the phoenix-and-deer mosaic on Nadir Divan-Beghi rewards a slow look, not a walk-by glance
+- Don't rush past the madrasah facades. The phoenix-and-deer mosaic on Nadir Divan-Beghi rewards a slow look.
 - Evenings bring informal folk-music performances near the teahouses; hover at the edge rather than pushing to the front, which is how locals watch too
 
 The most common tourist mistake is treating Labi Hovuz as a five-minute photo stop between bigger monuments. Locals treat it as a destination in itself. Budget real time to just sit.

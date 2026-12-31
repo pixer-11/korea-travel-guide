@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-osaka-marathon
-srcHash: 'd89bb546be78'
+srcHash: 'b0e4e695fb0b'
 title: 'Maratón de Osaka: fechas, entradas y sede (Osaka)'
 description: El Maratón de Osaka 2027 es el domingo 28 de febrero de 2027. La salida es a las 9:15 frente a la sede del Gobierno de la Prefectura de Osaka y la meta está en el Parque del Castillo de Osaka.
 quickAnswer: El Maratón de Osaka 2027 es el domingo 28 de febrero de 2027, con la primera salida a las 9:15. Se sale frente a la sede del Gobierno de la Prefectura de Osaka y la meta está en el Parque del Castillo de Osaka. La inscripción general, por sorteo, se cerró el 28 de agosto de 2026. Ver la carrera es gratis, y las estaciones que rodean el parque son Tanimachi 4-chome, Morinomiya y Osakajokoen.
@@ -36,7 +36,7 @@ En la zona de salida, los corredores se dispersan bajo la fría luz del amanecer
 
 ## Cómo conseguir dorsal: así funciona la inscripción
 
-Los espectadores no necesitan entrada: cualquiera puede ver la carrera desde la acera. Los corredores, en cambio, necesitan una plaza, y la mayoría de las plazas generales se adjudican por sorteo. Para 2027, el sorteo estuvo abierto del 28 de julio al 28 de agosto de 2026.
+Los espectadores no necesitan entrada: cualquiera puede ver la carrera desde la acera. Los corredores, en cambio, necesitan una plaza, y la mayoría de las plazas generales se adjudican por sorteo. Para participar en el maratón es necesario haber nacido el 1 de abril de 2008 o antes. Para 2027, el sorteo estuvo abierto del 28 de julio al 28 de agosto de 2026.
 
 Las principales vías de inscripción son estas:
 
@@ -44,7 +44,7 @@ Las principales vías de inscripción son estas:
 - **Inscripción solidaria**: el corredor obtiene su plaza a cambio de comprometerse a recaudar fondos; para 2027 se cerró el 19 de octubre de 2026
 - **Categorías especiales y de élite**: para acceder a ellas hay que cumplir requisitos de clasificación
 
-En Japón la inscripción se hizo a través de RUNNET, y desde el extranjero, a través de JTB Sports Station. Las cuotas de inscripción, los plazos y las condiciones para los solicitantes extranjeros cambian en cada edición. Los corredores deben acreditarse en el pabellón 6 de INTEX Osaka el viernes 26 de febrero de 11:00 a 19:00 o el sábado 27 de febrero de 10:00 a 18:00. No es posible acreditarse el día de la carrera.
+En Japón la inscripción se hizo a través de RUNNET, y desde el extranjero, a través de JTB Sports Station. Las cuotas de inscripción, los plazos y las condiciones para los solicitantes extranjeros cambian en cada edición. Los corredores deben acreditarse en persona con un documento de identidad con fotografía en el pabellón 6 de INTEX Osaka el viernes 26 de febrero de 11:00 a 19:00 o el sábado 27 de febrero de 10:00 a 18:00. No es posible acreditarse el día de la carrera.
 
 ## En tren hasta el parque la mañana de la carrera
 

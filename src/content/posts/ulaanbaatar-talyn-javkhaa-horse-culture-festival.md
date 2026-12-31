@@ -35,8 +35,11 @@ faq:
   - q: What else is there to see nearby in late January?
     a: Gandan Monastery and the National Museum of Mongolia are in the city. The Chinggis Khaan equestrian statue at Tsonjin Boldog is about an hour's drive east. Tsagaan Sar, the Lunar New Year, often falls soon after the festival.
 aiGenerated: true
-draft: false
+draft: true
 eventCheckedOn: '2026-12-23'
+heldReason: unconfirmed-date
+heldFinal: no date or venue for a 2027 edition was found anywhere; the last edition was a one-day event on 24 January 2026 (isee.mn), and the city's winter plan for 2027 names only a Winter Naadam in January. Release only when the city's tourism department announces it. Decided 2026-12-31.
+updatedDate: '2026-12-31'
 ---
 
 ## Horses in the deep of winter

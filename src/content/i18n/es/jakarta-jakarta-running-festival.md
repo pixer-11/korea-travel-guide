@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-jakarta-running-festival
-srcHash: '5fd015354032'
+srcHash: 'ae54fc089fcd'
 title: 'Jakarta Running Festival: fechas, entradas y sede (Yakarta)'
 description: Las fechas del Jakarta Running Festival 2027 (myBCA JRF) son del 21 al 24 de octubre de 2027. Su sede es el Complejo Deportivo Gelora Bung Karno, en Senayan (Yakarta Central).
 quickAnswer: Las fechas del Jakarta Running Festival 2027 (myBCA JRF) son del 21 al 24 de octubre de 2027. La sede es el Complejo Deportivo Gelora Bung Karno, situado en Senayan, en Yakarta Central. Los 5K y la media maratón corresponden al sábado 23 de octubre, y los 10K y la maratón, al domingo 24 de octubre. Todas las carreras salen del GBK y terminan allí. El organizador publica las entradas y los detalles de cada prueba en la web oficial del Jakarta Running Festival.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde están la salida y la meta?
     a: Todas las categorías salen del Complejo Deportivo Gelora Bung Karno (GBK) y terminan en él. El complejo está en Senayan, en Yakarta Central.
   - q: ¿Dónde se publican las inscripciones y las entradas?
-    a: El organizador publica en la web oficial del Jakarta Running Festival (myBCA JRF) las inscripciones, los enlaces para comprar entradas y el horario de los días de carrera.
+    a: El organizador publica en la web oficial del Jakarta Running Festival (myBCA JRF) las inscripciones y los enlaces para comprar entradas. En su guía de la carrera figuran los horarios de salida y las opciones de transporte previstas.
   - q: ¿Cómo suelen llegar los corredores al GBK la mañana de la carrera?
     a: La mayoría utiliza la línea Norte-Sur del MRT, que pasa bajo la avenida Jalan Sudirman, o el Corredor 1 de TransJakarta. Otros van a pie desde sus hoteles de Senayan y Sudirman. Con las calles cortadas, desplazarse en coche resulta poco práctico.
   - q: ¿Dónde suelen alojarse los corredores que vienen de fuera?
@@ -22,10 +22,12 @@ faq:
 
 Las fechas son del 21 al 24 de octubre de 2027. El programa abarca cuatro días, y las carreras ocupan los dos últimos.
 
-- **Sábado 23 de octubre:** 5K y media maratón
-- **Domingo 24 de octubre:** 10K y maratón
+- **Sábado 23 de octubre:** 5K para participantes de 12 a 90 años y media maratón para participantes de 17 a 90 años
+- **Domingo 24 de octubre:** 10K para participantes de 15 a 90 años y maratón para participantes de 17 a 90 años
 
-El festival también se conoce como myBCA JRF por su patrocinador principal, el Bank Central Asia. En la web oficial del Jakarta Running Festival, el organizador publica las inscripciones, los enlaces para comprar entradas y el horario de los días de carrera. Allí figuran también los horarios de salida y los cupos de cada categoría, que esta guía no recoge.
+Los límites de edad se aplican según la edad que se tenga el día de la carrera.
+
+El festival también se conoce como myBCA JRF por su patrocinador principal, el Bank Central Asia. En la web oficial del Jakarta Running Festival, el organizador publica las inscripciones, los enlaces para comprar entradas y los cupos de cada categoría. Consulte la guía de la carrera para conocer los horarios de salida, los recorridos y las opciones de transporte confirmados.
 
 ## Gelora Bung Karno, salida y meta
 

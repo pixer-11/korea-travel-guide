@@ -1,11 +1,11 @@
 ---
 title: 'Ati-Atihan Festival: Dates, Tickets & Venue (Kalibo)'
-description: The main day of the Ati-Atihan Festival in Kalibo, Aklan is Sunday, January 17, 2027, the third Sunday of January, at the end of about a week of events.
+description: The main day of the Ati-Atihan Festival in Kalibo, Aklan is Sunday, January 17, 2027, the third Sunday of January, at the end of 11 days of events.
 country: Philippines
 region: Kalibo
 category: event
 pubDate: '2026-11-09'
-eventStartDate: '2027-01-11'
+eventStartDate: '2027-01-07'
 eventEndDate: '2027-01-17'
 eventRecurring: true
 eventOffers:
@@ -26,10 +26,10 @@ gallery: []
 tags:
   - kalibo
   - event
-quickAnswer: The main day of the Ati-Atihan Festival in Kalibo, Aklan is Sunday, January 17, 2027, the third Sunday of January, at the end of about a week of events. Its street parades and sadsad dancing fill the town centre around Pastrana Park and Kalibo Cathedral, and they are open to anyone standing on the street. Visitors usually fly into Kalibo International Airport and sort out rooms months in advance, because the town fills up for the week.
+quickAnswer: The main day of the Ati-Atihan Festival in Kalibo, Aklan is Sunday, January 17, 2027, the third Sunday of January, at the end of 11 days of events. Its street parades and sadsad dancing fill the town centre around Pastrana Park and Kalibo Cathedral, and they are open to anyone standing on the street. Visitors usually fly into Kalibo International Airport and sort out rooms months in advance, because the town fills up for the festival.
 faq:
   - q: When is the Ati-Atihan Festival in 2027?
-    a: 'The main day is Sunday, January 17, 2027, the third Sunday of January, which has the biggest street dancing and the evening candlelit procession. The programme builds up over the days before it: in both 2025 and 2026 it opened on January 10. Kalibo''s municipal government publishes the full schedule, usually shortly before the festival.'
+    a: The main day is Sunday, January 17, 2027, the third Sunday of January, which has the biggest street dancing and the evening candlelit procession. The festival runs from Thursday, January 7 to Sunday, January 17, 2027, with the main weekend from Friday, January 15 to Sunday, January 17. Kalibo's municipal government publishes the full schedule, usually shortly before the festival.
   - q: Do you need tickets for Ati-Atihan?
     a: No ticket is needed to watch or join the street parades. They take place on Kalibo's public streets around Pastrana Park and Kalibo Cathedral. Any separate arrangements for organised competition viewing are set by Kalibo's municipal organisers.
   - q: How do I get to Kalibo for the festival?
@@ -41,20 +41,20 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-27'
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 ## Drums, soot and the Santo Niño
 
-Kalibo turns into one long parade for a week. Drum groups set the beat with snares, bass drums and anything else that can be struck. Dancers come behind them with faces and arms blackened with soot, wearing costumes of feathers, shells, raffia and woven fibre.
+Kalibo turns into one long parade in January. Drum groups set the beat with snares, bass drums and anything else that can be struck. Dancers come behind them with faces and arms blackened with soot, wearing costumes of feathers, shells, raffia and woven fibre.
 
 People call it the "Mother of All Philippine Festivals," and many of the country's other street festivals borrowed its format. At its centre is devotion to the Santo Niño, the image of the Child Jesus. You see small Santo Niño statues everywhere: held above the crowd, tied to floats, carried by grandmothers in the middle of the dancing.
 
 The blackened faces come from the festival's origin story. In the legend, Bornean datus arrive on Panay and trade with Marikudo, chief of the Ati people, the island's earlier inhabitants. Painting yourself dark honours the Ati. Spanish-era Catholicism later laid the Santo Niño devotion over that older celebration, and the two have stayed together ever since.
 
-## January 17, 2027: how the week builds
+## How the festival builds towards January 17, 2027
 
-The festival peaks and ends on the third Sunday of January, which falls on January 17, 2027. The days before Sunday build up slowly, with group dancing, school and barangay contingents, and more drumming in the streets every evening.
+The festival starts on Thursday, January 7, 2027 and peaks and ends on the third Sunday of January, which falls on January 17, 2027. The days before Sunday build up slowly, with group dancing, school and barangay contingents, and more drumming in the streets every evening.
 
 Sunday is the big day. Most visitors arrange their trip around it and are in town from Friday or Saturday. Sunday's programme usually combines Mass for the Santo Niño, a long day of street dancing, and a candlelit religious procession through the town centre after dark.
 
@@ -64,7 +64,7 @@ Typically the competing tribal groups perform in full costume over the final wee
 
 There is no gated venue. The festival happens on Kalibo's streets, and most of it circles the town centre. Pastrana Park is the main plaza and the natural centre point. Across from it stands the Cathedral of St. John the Baptist, known simply as Kalibo Cathedral, where the Masses and blessings take place.
 
-The roads around the plaza fill with dancers, vendors and spectators. Traffic stops for long stretches. Kalibo is a small, flat town, so walking is the fastest way to get anywhere during festival week. Tricycles are the usual local transport, but they make slow progress near the parade route.
+The roads around the plaza fill with dancers, vendors and spectators. Traffic stops for long stretches. Kalibo is a small, flat town, so walking is the fastest way to get anywhere during the festival. Tricycles are the usual local transport, but they make slow progress near the parade route.
 
 ## Hala bira! Joining the sadsad
 
@@ -90,7 +90,7 @@ From the airport, a short tricycle or van ride gets you into the town centre. So
 
 Watching the street parades costs nothing: you stand on the pavement and they pass you. Some organised events, such as competition viewing areas, may have their own arrangements set by the local organisers. Kalibo's municipal government and the festival organisers are the source for those details.
 
-Accommodation is the real constraint. Kalibo has a limited number of hotels and inns. Regular attendees usually reserve rooms months ahead and expect festival-week rates. Anyone who leaves it late often ends up in surrounding Aklan towns or homestays, or travels in from Boracay.
+Accommodation is the real constraint. Kalibo has a limited number of hotels and inns. Regular attendees usually reserve rooms months ahead and expect festival rates. Anyone who leaves it late often ends up in surrounding Aklan towns or homestays, or travels in from Boracay.
 
 ## When the drums go quiet
 

@@ -28,7 +28,7 @@ faq:
   - q: Where do the races start and finish?
     a: Every category starts and finishes at Gelora Bung Karno Sports Complex (GBK) in Senayan, Central Jakarta.
   - q: Where are registration and tickets published?
-    a: The organiser publishes registration, ticket links and the race-day schedule on the official Jakarta Running Festival (myBCA JRF) site.
+    a: The organiser publishes registration and ticket links on the official Jakarta Running Festival (myBCA JRF) site, and its race guide carries the start times and transport arrangements.
   - q: How do runners usually get to GBK on race morning?
     a: Most take the MRT North–South line under Jalan Sudirman or TransJakarta Corridor 1, or they walk from hotels in Senayan and Sudirman. Road closures make driving impractical.
   - q: Where do visiting runners typically stay?
@@ -36,17 +36,19 @@ faq:
 aiGenerated: true
 draft: false
 eventVenue: Gelora Bung Karno Sports Complex
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-31'
 ---
 
 ## Four days, two race mornings
 
 The dates are October 21–24, 2027. The programme covers four days, and the racing falls on the final two.
 
-- **Saturday, October 23:** 5K and Half Marathon
-- **Sunday, October 24:** 10K and Marathon
+- **Saturday, October 23:** 5K for ages 12 to 90 and Half Marathon for ages 17 to 90
+- **Sunday, October 24:** 10K for ages 15 to 90 and Marathon for ages 17 to 90
 
-The festival goes by myBCA JRF, after its title sponsor, Bank Central Asia. The organiser publishes registration, ticket links and the race-day schedule on the official Jakarta Running Festival site. Start times and category caps are listed there, not here.
+Age limits apply on race day.
+
+The festival goes by myBCA JRF, after its title sponsor, Bank Central Asia. The organiser publishes registration, ticket links and category caps on the official Jakarta Running Festival site. Check the race guide for confirmed start times, routes and transport arrangements.
 
 ## Gelora Bung Karno, start and finish
 

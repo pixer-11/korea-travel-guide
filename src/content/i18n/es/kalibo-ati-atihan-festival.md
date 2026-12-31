@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kalibo-ati-atihan-festival
-srcHash: '58ca4779d1ed'
+srcHash: 'a183a4a5f190'
 title: 'Festival Ati-Atihan: fechas, entradas y lugar (Kalibo)'
-description: La jornada principal del Festival Ati-Atihan, en Kalibo (Aklan), es el domingo 17 de enero de 2027, tercer domingo del mes, y cierra cerca de una semana de actos.
-quickAnswer: La jornada principal del Festival Ati-Atihan, en Kalibo (Aklan), es el domingo 17 de enero de 2027, tercer domingo del mes, y cierra cerca de una semana de actos. Los desfiles y el baile callejero del sadsad llenan el centro de la ciudad en torno al parque Pastrana y la catedral de Kalibo, y cualquiera que esté en la calle puede presenciarlos. Lo habitual es llegar en avión al aeropuerto internacional de Kalibo y resolver el alojamiento con meses de antelación, porque durante esa semana la ciudad se llena por completo.
+description: La jornada principal del Festival Ati-Atihan, en Kalibo (Aklan), es el domingo 17 de enero de 2027, tercer domingo del mes, y cierra 11 días de actos.
+quickAnswer: La jornada principal del Festival Ati-Atihan, en Kalibo (Aklan), es el domingo 17 de enero de 2027, tercer domingo del mes, y cierra 11 días de actos. Los desfiles y el baile callejero del sadsad llenan el centro de la ciudad en torno al parque Pastrana y la catedral de Kalibo, y cualquiera que esté en la calle puede presenciarlos. Lo habitual es llegar en avión al aeropuerto internacional de Kalibo y resolver el alojamiento con meses de antelación, porque durante el festival la ciudad se llena por completo.
 faq:
   - q: ¿Cuáles son las fechas del Festival Ati-Atihan en 2027?
-    a: 'La jornada principal es el domingo 17 de enero de 2027, tercer domingo del mes, que concentra el mayor baile callejero y la procesión nocturna a la luz de las velas. El programa va creciendo en los días previos: tanto en 2025 como en 2026 empezó el 10 de enero. El calendario completo lo publica el ayuntamiento de Kalibo, por lo general poco antes del festival.'
+    a: La jornada principal es el domingo 17 de enero de 2027, tercer domingo del mes, que concentra el mayor baile callejero y la procesión nocturna a la luz de las velas. El festival va del jueves 7 al domingo 17 de enero de 2027, con el fin de semana principal del viernes 15 al domingo 17 de enero. El calendario completo lo publica el ayuntamiento de Kalibo, por lo general poco antes del festival.
   - q: ¿Hacen falta entradas para el Ati-Atihan?
     a: No se necesita entrada para ver los desfiles callejeros ni para sumarse a ellos, ya que recorren las calles públicas de Kalibo en torno al parque Pastrana y la catedral de Kalibo. Las condiciones particulares para presenciar la competición organizada las fijan los organizadores municipales de Kalibo.
   - q: ¿Cómo se llega a Kalibo para el festival?
@@ -20,15 +20,15 @@ faq:
 
 ## Tambores, hollín y el Santo Niño
 
-Durante una semana, Kalibo se convierte en un único y largo desfile. Marcan el ritmo grupos de percusión armados con cajas, bombos y cualquier objeto que suene al golpearlo. Tras ellos avanzan los bailarines, con la cara y los brazos ennegrecidos de hollín y vestidos con trajes de plumas, conchas, rafia y fibras trenzadas.
+En enero, Kalibo se convierte en un único y largo desfile. Marcan el ritmo grupos de percusión armados con cajas, bombos y cualquier objeto que suene al golpearlo. Tras ellos avanzan los bailarines, con la cara y los brazos ennegrecidos de hollín y vestidos con trajes de plumas, conchas, rafia y fibras trenzadas.
 
 Se le conoce como la «madre de todos los festivales filipinos», y buena parte de los demás festivales callejeros del país tomaron de él su formato. Su eje es la devoción al Santo Niño, la imagen del Niño Jesús. Las pequeñas estatuas del Santo Niño aparecen por todas partes: alzadas sobre la multitud, atadas a las carrozas o en brazos de abuelas que bailan en medio del gentío.
 
 Las caras tiznadas remiten al relato sobre el origen de la fiesta. Según la leyenda, unos datus llegados de Borneo desembarcaron en Panay y comerciaron con Marikudo, jefe de los ati, el pueblo que habitaba la isla desde antes. Pintarse de oscuro es una forma de rendirles homenaje. Más tarde, el catolicismo de la época española superpuso la devoción al Santo Niño a aquella celebración más antigua, y desde entonces ambas han permanecido unidas.
 
-## 17 de enero de 2027: cómo crece la semana
+## Cómo cobra impulso el festival hasta el 17 de enero de 2027
 
-El festival culmina y termina el tercer domingo de enero, que en 2027 cae el día 17. En los días previos el ambiente va creciendo poco a poco: bailan los grupos, salen las delegaciones de colegios y de barrios (barangays), y cada tarde hay más tambores por las calles.
+El festival comienza el jueves 7 de enero de 2027 y alcanza su apogeo y llega a su fin el tercer domingo de enero, que en 2027 cae el día 17. En los días previos el ambiente va creciendo poco a poco: bailan los grupos, salen las delegaciones de colegios y de barrios (barangays), y cada tarde hay más tambores por las calles.
 
 El domingo es el gran día. La mayoría de los visitantes organiza su viaje en torno a él y llega a la ciudad el viernes o el sábado. El programa dominical suele reunir la misa en honor del Santo Niño, una larga jornada de baile en la calle y, ya de noche, una procesión religiosa a la luz de las velas por el centro.
 
@@ -38,7 +38,7 @@ Por lo general, las tribus que compiten actúan con el traje completo durante el
 
 No hay ningún recinto cerrado. La fiesta ocupa las calles de Kalibo y gira sobre todo alrededor del centro. La plaza principal, el parque Pastrana (Pastrana Park), es su punto de referencia natural. Enfrente se alza la catedral de San Juan Bautista, conocida sencillamente como catedral de Kalibo, donde se ofician las misas y las bendiciones.
 
-Las calles que rodean la plaza se llenan de bailarines, vendedores y espectadores, y el tráfico queda detenido durante largos ratos. Kalibo es una ciudad pequeña y llana, de modo que durante la semana del festival lo más rápido es moverse a pie. El transporte local habitual son los triciclos, aunque avanzan muy despacio cerca del recorrido del desfile.
+Las calles que rodean la plaza se llenan de bailarines, vendedores y espectadores, y el tráfico queda detenido durante largos ratos. Kalibo es una ciudad pequeña y llana, de modo que durante el festival lo más rápido es moverse a pie. El transporte local habitual son los triciclos, aunque avanzan muy despacio cerca del recorrido del desfile.
 
 ## ¡Hala bira! A bailar el sadsad
 
@@ -64,7 +64,7 @@ Desde el aeropuerto, un breve trayecto en triciclo o en furgoneta lleva hasta el
 
 Ver los desfiles callejeros no cuesta nada: basta con quedarse en la acera y verlos pasar. Algunos actos organizados, como las zonas para presenciar la competición, pueden contar con condiciones propias fijadas por los organizadores locales. Esos detalles corresponden al gobierno municipal de Kalibo y a la organización del festival.
 
-La verdadera limitación es el alojamiento. Kalibo dispone de pocos hoteles y posadas. Los asistentes habituales suelen reservar habitación con meses de antelación y cuentan con pagar tarifas de semana festiva. Quienes lo dejan para el final acaban a menudo en otras localidades de Aklan o en casas particulares, o bien se desplazan desde Boracay.
+La verdadera limitación es el alojamiento. Kalibo dispone de pocos hoteles y posadas. Los asistentes habituales suelen reservar habitación con meses de antelación y cuentan con pagar las tarifas del festival. Quienes lo dejan para el final acaban a menudo en otras localidades de Aklan o en casas particulares, o bien se desplazan desde Boracay.
 
 ## Cuando callan los tambores
 

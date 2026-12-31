@@ -100,7 +100,7 @@ faq:
       is lined with shops in both directions.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 ## A theatre that kept its bones
 
@@ -115,7 +115,7 @@ The conversion kept the important parts:
 - **The balconies**, lined with shelves you can climb to and browse
 - **The proscenium arch** and its carved plasterwork
 
-Most of the stock is in Spanish. Upstairs there is a smaller English section, plus a big run of music, art books and children's titles.
+Most of the stock is in Spanish. Upstairs there is a smaller English section, plus a big run of art books. You'll find music and children's titles in the basement.
 
 ## Finding it on Avenida Santa Fe
 

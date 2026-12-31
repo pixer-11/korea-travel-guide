@@ -86,7 +86,7 @@ faq:
   - q: Is Kalta Minor free to visit?
     a: Viewing the minaret from outside is free. A combined Ichan-Qala ticket, bought at booths near the old town's gates, covers entry to paid sites and courtyards nearby. Buy it on arrival, not online.
   - q: Can you climb Kalta Minor?
-    a: No. Construction stopped in 1855 before a staircase or viewing platform was built, so it's a look-but-don't-climb landmark. Islam Khodja Minaret nearby can be climbed instead.
+    a: No. Construction stopped in 1855, and although there's a wooden staircase inside, visitors can't climb it. Islam Khodja Minaret nearby can be climbed instead.
   - q: When is the quietest time to visit?
     a: Between 7am and 9am on both weekdays and weekends, before tour groups arrive. Weekends stay busy from 10am until 11pm.
   - q: How do I get to Kalta Minor from outside Khiva?
@@ -95,7 +95,7 @@ faq:
     a: 20-30 minutes at the minaret itself is enough, but pair it with the adjacent Kunya-Ark citadel and Muhammad Amin Khan Madrasa for a fuller hour, or half a day for the whole old town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-31'
 ---
 
 You see it before you reach it, a fat turquoise barrel rising over the mud-brick skyline of Ichan-Qala, looking less like a minaret and more like the base of something that was supposed to keep going.
@@ -118,7 +118,7 @@ Kalta Minor sits inside Ichan-Qala, Khiva's walled inner city, right by the Kuny
 
 ## What you'll actually see up close
 
-You can't climb it, construction stopped before a staircase or viewing gallery was ever built, so the experience is entirely about looking, not ascending.
+There's a wooden staircase inside, but visitors can't climb it, so the experience is entirely about looking up from the ground.
 
 Stand at its base and the tilework resolves into individual bands: chevrons, eight-pointed stars, Arabic-adjacent geometric knots. Midday sun flattens the colors; early or late light makes the turquoise genuinely glow.
 
@@ -138,7 +138,7 @@ Spring (April-May) and autumn (September-October) bring milder desert heat than 
 
 Come at 7am. The gate area is quiet, the light is low and warm, and you'll have the courtyard largely to yourself before the day's tour buses unload.
 
-- Entry to view the minaret from outside is free; a combined Ichan-Qala ticket covers entry to the walled city's paid sites and small courtyards, sold at ticket booths near the main gates, buy it on arrival rather than expecting online sales.
+- Viewing the minaret from outside is free. A combined Ichan-Qala ticket covers the walled city's paid sites and small courtyards. Buy it on arrival at a ticket booth near the main gates.
 - Dress modestly; this is a working historic and semi-religious site, not just a photo backdrop.
 - Locals and guides refer to it simply as Kalta Minor or "the short minaret", useful phrasing if you're asking directions inside the old town.
 - The tourist mistake is treating it as a five-minute photo stop and rushing on. Sit on the low wall opposite for ten minutes and watch the tile color shift as the sun climbs. That's the actual experience, not the snapshot.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-new-year-s-eve-at-sukhbaatar-square
-srcHash: 'd2d921aa593f'
+srcHash: '0847124a552c'
 title: 'Nochevieja en la plaza Sükhbaatar: fechas, entradas y lugar (Ulán Bator)'
 description: La Nochevieja de la plaza Sükhbaatar se celebra en el centro de Ulán Bator durante la noche del 31 de diciembre de 2026 al 1 de enero de 2027.
 quickAnswer: La Nochevieja de la plaza Sükhbaatar se celebra en el centro de Ulán Bator durante la noche del 31 de diciembre de 2026 al 1 de enero de 2027. La entrada es gratuita y no hace falta ningún billete. Primero hay un concierto en un escenario con pop y rock mongol en directo, y a medianoche estallan los fuegos artificiales sobre el monumento a Gengis Kan. Ulán Bator es la capital más fría del mundo, de modo que la ropa que lleve determinará cuánto tiempo aguanta en la plaza.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Hace falta entrada para la Nochevieja en la plaza Sükhbaatar?
     a: No. La celebración es gratuita y no se venden entradas. Se puede acceder a la plaza a pie desde la avenida de la Paz o desde las calles que la rodean por cualquiera de sus lados.
   - q: ¿Cuándo se celebra?
-    a: Tiene lugar durante la noche del 31 de diciembre de 2026 al 1 de enero de 2027. Primero es el concierto y, a medianoche, se lanzan los fuegos artificiales sobre el monumento a Gengis Kan.
+    a: Comienza a las 20:00 del jueves 31 de diciembre de 2026 y se prolonga hasta el 1 de enero de 2027. Primero es el concierto y, a medianoche, se lanzan los fuegos artificiales sobre el monumento a Gengis Kan.
   - q: ¿Cuál es el mejor sitio para ver los fuegos artificiales?
     a: Conviene mirar hacia el norte, en dirección al Palacio de Gobierno y a la estatua sedente de Gengis Kan, porque los fuegos se lanzan desde allí. Si el grupo se dispersa, la estatua de Sükhbaatar, en el centro de la plaza, es un punto de encuentro fácil.
   - q: ¿Cuánto frío hace y qué ropa conviene llevar?
     a: A finales de diciembre, las noches de Ulán Bator suelen bajar de −20 °C. Quienes se quedan hasta medianoche acostumbran a llevar varias capas térmicas, un plumífero largo, botas aislantes, un gorro que tape las orejas, manoplas sobre unos guantes finos y algo que cubra la cara.
   - q: ¿Cómo vuelve la gente a casa después de medianoche?
-    a: Durante la primera hora tras los fuegos apenas hay taxis ni vehículos de aplicaciones de transporte, así que la mayoría de quienes se alojan en el centro regresa a pie. Los hoteles de la avenida de la Paz quedan a poca distancia de la plaza.
+    a: Durante la primera hora tras los fuegos apenas hay taxis ni vehículos de aplicaciones de transporte, así que la mayoría de quienes se alojan en el centro regresa a pie. Los hoteles de la avenida de la Paz quedan a poca distancia a pie de la plaza. Tras la celebración, a partir de las 00:30, salen de la parada situada al sur de la plaza autobuses especiales gratuitos que cubren 18 líneas.
 ---
 
 ## Un escenario, una estatua y un cielo de medianoche
@@ -26,7 +26,7 @@ Se trata de una enorme figura de bronce de Gengis Kan sentado, integrada en la c
 
 ## Fechas, entradas y lugar
 
-La celebración comienza la tarde del 31 de diciembre de 2026 y se prolonga hasta el 1 de enero de 2027. La entrada es libre y no se venden billetes: basta con llegar a pie desde las calles de alrededor.
+La celebración comienza a las 20:00 del 31 de diciembre de 2026 y se prolonga hasta el 1 de enero de 2027. La entrada es libre y no se venden billetes: basta con llegar a pie desde las calles de alrededor.
 
 La plaza Sükhbaatar ocupa el centro de la ciudad, justo al norte de la avenida de la Paz (Enkh Taivan). Los edificios que la rodean sirven también para orientarse:
 

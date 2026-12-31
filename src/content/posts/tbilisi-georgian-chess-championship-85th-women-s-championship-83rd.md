@@ -38,8 +38,11 @@ faq:
   - q: What else is near the venue between rounds?
     a: The Georgian National Museum, Tbilisi Opera and Ballet Theatre, Kashveti Church and Freedom Square are all within walking distance along Rustaveli Avenue. The old town and the Abanotubani sulphur baths are just beyond Freedom Square.
 aiGenerated: true
-draft: false
+draft: true
 eventCheckedOn: '2026-12-30'
+heldReason: unconfirmed-date
+heldFinal: the 85th and 83rd editions were already played from 27 January to 5 February 2026 (FIDE report); this guide carried those dates over to 2027, and the Georgian Chess Federation has announced no 2027 dates. Release only when the federation announces the next edition. Decided 2026-12-31.
+updatedDate: '2026-12-31'
 ---
 
 ## Ten days of silence on Rustaveli Avenue

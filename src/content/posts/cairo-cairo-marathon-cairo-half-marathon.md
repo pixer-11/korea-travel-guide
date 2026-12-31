@@ -27,29 +27,31 @@ gallery: []
 tags:
   - cairo
   - event
-quickAnswer: The Cairo Marathon (Cairo Half Marathon) 2027 takes place on Friday, April 2, 2027, at Merryland Park in Heliopolis, Cairo. This 14th edition offers half marathon, 10km and 5km distances and draws over 8,000 runners. Registration and race-day details are published on the organiser's official site.
+quickAnswer: The Cairo Marathon (Cairo Half Marathon) 2027 takes place on Friday, April 2, 2027, at Merryland Park in Heliopolis, Cairo. This 14th edition offers a half marathon, a 10km, a 5km fun run and a separate Family Run and draws over 8,000 runners. Registration and race-day details are published on the organiser's official site.
 faq:
   - q: When is the Cairo Marathon 2027?
-    a: The 14th edition takes place on Friday, April 2, 2027. Friday is the start of the Egyptian weekend, so roads are lighter on race morning.
+    a: The 14th edition starts at 6am on Friday, April 2, 2027. Friday is the start of the Egyptian weekend, so roads are lighter on race morning.
   - q: Where does the Cairo Half Marathon start?
     a: The event is based at Merryland Park in Heliopolis, in northeast Cairo. Al Ahram station on Metro Line 3 serves this part of Heliopolis, and Uber and Careem are widely used.
   - q: What distances can I run?
-    a: This edition offers a half marathon, a 10km and a 5km. Over 8,000 runners take part across the three races.
+    a: This edition offers a half marathon, a 10km, a 5km fun run and a separate Family Run. A Family Run ticket covers one adult and one child aged eight or under. Over 8,000 runners take part across the races.
   - q: Where is registration information published?
-    a: The organiser publishes registration, bib collection and race-day timings on its official site. Fees are listed there too.
+    a: The organiser publishes registration, bib collection and race-day timings on its official site. Registration closes on March 26, 2027. You must collect your race ticket during the expo, as there is no collection on race day.
   - q: What is the weather like in early April?
     a: Mornings are usually cool and middays hot. Spring khamaseen winds can bring dust, so runners often carry water and protect their eyes.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Race day in Heliopolis
 
-The 14th Cairo Marathon is held on Friday, April 2, 2027. Friday is the start of Egypt's weekend, so on race morning the boulevards of northeast Cairo carry less traffic than on any weekday. Over 8,000 runners gather at Merryland Park, the old green space in Heliopolis, and race over one of three distances:
+The 14th Cairo Marathon starts at 6am on Friday, April 2, 2027. Friday is the start of Egypt's weekend, so on race morning the boulevards of northeast Cairo carry less traffic than on any weekday. Over 8,000 runners gather at Merryland Park, the old green space in Heliopolis, for four races.
 
 - **Half marathon (21.1km)**: the headline race and the reason for the event's English name
 - **10km**: popular with club runners and first-timers moving up
-- **5km**: the family and casual-runner option
+- **5km**: the fun run for casual runners
+- **Family Run**: one ticket covers one adult and one child aged eight or under
 
 Despite the "marathon" in the title, the half marathon is the longest race at this edition.
 
@@ -61,7 +63,7 @@ Merryland Park is a natural staging area: open lawns, trees and space for bag dr
 
 ## Getting to Merryland and race-morning habits
 
-The organiser publishes registration, bib collection and start-time details on its official site. Runners usually treat bib pickup as a separate errand in the days before the race, so race morning is just the run.
+The organiser publishes registration, bib collection and start-time details on its official site. Registration closes on March 26, 2027. You must be at least 16 to sign the participant waiver. Choose your distance before buying your ticket, as you cannot change it afterwards. You must collect your race ticket during the expo, as there is no collection on race day.
 
 - **Metro**: Line 3 of the Cairo Metro runs under Heliopolis, and Al Ahram station is the usual stop for this part of the district.
 - **Ride-hailing**: Uber and Careem are how most visiting runners cross the city, especially from downtown or Zamalek before the metro gets busy.

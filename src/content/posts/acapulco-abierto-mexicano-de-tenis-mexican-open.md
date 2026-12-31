@@ -25,7 +25,7 @@ faq:
   - q: Which players are in the 2027 field?
     a: The field includes top-10 player Ben Shelton and defending champion Flavio Cobolli. The full draw and the daily order of play come from the organiser, Mextenis, on the tournament's official channels.
   - q: Are day or night sessions better?
-    a: Day sessions in the early rounds give you the most choice, with matches on several courts. Night sessions on the main court are the tournament's signature, cooler and louder, and they often run late.
+    a: Tickets cover both day and night sessions on the same day. Day sessions in the early rounds give you the most choice, with matches on several courts. Night sessions on the main court are the tournament's signature, cooler and louder, and they often run late.
   - q: Where do visitors usually stay?
     a: Many stay in Acapulco Diamante to keep the trip to the arena short. Others choose the Costera Miguel Alemán on the main bay and take a taxi out to the matches.
 aiGenerated: true
@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 40
+updatedDate: '2026-12-31'
 ---
 ## A last week of tennis by the Pacific
 
@@ -68,18 +69,18 @@ Day sessions suit a different visitor. Early rounds spread across several courts
 The draw tightens as the days pass. The week typically unfolds like this:
 
 - **Opening weekend:** qualifying, with free-flowing access to outer courts and lesser-known names.
-- **Early weekdays:** first-round matches across every court; the busiest day for choice.
+- **Early weekdays:** first-round matches across every court, with the widest choice of matches.
 - **Midweek:** second round and quarterfinals; the seeds start meeting each other.
 - **Friday:** semifinals, usually split between day and night.
 - **Saturday 27 February:** the final, and with it the last match of the tournament's Acapulco run.
 
-The organiser publishes the daily order of play, which sets which players appear on which court and session. Match start times beyond the opener on each court depend on how long earlier matches last.
+The organiser publishes the daily order of play, which tells you who plays on each court and in each session. Match start times beyond the opener on each court depend on how long earlier matches last.
 
 ## Tickets and passes
 
-Mextenis, the tournament organiser, publishes ticket links and session details on the event's official channels. Tickets are sold by session, so day and night sessions are typically separate purchases. Stadium seats cover the main court, while outer courts are general seating.
+Mextenis, the tournament organiser, publishes ticket links and session details on the event's official channels. Tickets are sold by day and cover all matches played that day. You must show your digital ticket on your mobile phone to enter. Once you leave the grounds, you cannot re-enter. Stadium seats cover the main court, while outer courts are general seating. Children under 12 need a complimentary ticket for qualifying on February 20 and 21.
 
-The final weekend and the night sessions with headline names are traditionally the hardest seats to get. Early-round day sessions give the most tennis per ticket, since your pass usually covers the outer courts too. Prices are posted on the official ticketing page, which is the only place to rely on them.
+The final weekend and days with headline names playing at night are traditionally the hardest to get tickets for. Early-round days give the most tennis per ticket, since your pass usually covers the outer courts too. Only handbags are allowed, so leave backpacks at home. You cannot bring in food or drinks from outside.
 
 ## Watching it the way regulars do
 

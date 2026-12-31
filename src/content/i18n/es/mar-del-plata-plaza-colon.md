@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mar-del-plata-plaza-colon
-srcHash: 'fb03857b07c3'
+srcHash: '37ad1a6c014d'
 title: 'Plaza Colón en Mar del Plata: guía de viaje (4.4★)'
 description: Abierta y rodeada de palmeras, la Plaza Colón se encuentra junto al mar en pleno centro de Mar del Plata, a pocos pasos de la Rambla y de Playa Bristol. Con 4.4★ (42,569 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: Abierta y rodeada de palmeras, la Plaza Colón se encuentra junto al mar en pleno centro de Mar del Plata, a pocos pasos de la Rambla y de Playa Bristol. Tanto entre semana como los fines de semana, la franja más tranquila va de 7am–10am. Conviene evitar los fines de semana de 3pm–11pm, cuando la plaza se llena de paseantes y de reuniones.
@@ -26,7 +26,7 @@ Figura entre los espacios públicos con más reseñas de la ciudad, y si suele e
 
 ## Cómo orientarse
 
-La plaza debe su nombre a la Avenida Colón, una de las arterias principales del centro marplatense, y está muy cerca de la orilla. Desde sus bordes se llega en un breve paseo a:
+La plaza debe su nombre al monumento a Cristóbal Colón que se alza en ella y está muy cerca de la orilla. Desde sus bordes se llega en un breve paseo a:
 
 - **La Rambla**, el paseo marítimo
 - **Playa Bristol**, la playa céntrica más conocida de la ciudad

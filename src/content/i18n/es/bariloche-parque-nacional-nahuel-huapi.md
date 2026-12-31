@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bariloche-parque-nacional-nahuel-huapi
-srcHash: '472adec9a7f1'
+srcHash: '9bf24a5916e6'
 title: 'Parque Nacional Nahuel Huapi: guía de viaje de Bariloche (4.8★)'
 description: Bariloche está rodeada por completo por el Parque Nacional Nahuel Huapi, cuya intendencia se encuentra en Av. San Martín 24, a pocos pasos del Centro Cívico. Con 4.8★ (39,652 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Bariloche está rodeada por completo por el Parque Nacional Nahuel Huapi, cuya intendencia se encuentra en Av. San Martín 24, a pocos pasos del Centro Cívico. Conviene dedicarle al menos tres días. El primero puede reservarse para recorrer la orilla del lago por el Circuito Chico, el segundo para una caminata desde Villa Catedral y el tercero para el largo viaje en coche hasta el cerro Tronador. Para hacer senderismo, la mejor época va de diciembre a marzo; para esquiar, de junio a septiembre.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuántos días hacen falta?
     a: Con tres a cinco días se pueden ver los lugares imprescindibles. Basta con dedicar uno al Circuito Chico, otro a una caminata de montaña, como la del refugio Frey, y un tercero a la excursión de jornada completa al cerro Tronador.
   - q: ¿Hay algo que deba saber antes de conducir hasta el cerro Tronador?
-    a: 'Sí. En el tramo superior del camino a Pampa Linda solo se circula en un sentido a la vez y con horarios fijos: se sube más temprano y se baja más tarde. Antes de salir de la ciudad, consulte el horario vigente en la oficina del parque de la Av. San Martín.'
+    a: Sí. En el tramo superior del camino a Pampa Linda se circula solo en sentido ascendente de 10:30 a 14:00, solo en sentido descendente de 16:00 a 18:00 y en ambos sentidos de 19:30 a 9:00. Antes de salir de la ciudad, consulte el horario vigente en la oficina del parque de la Av. San Martín.
   - q: ¿Es necesario reservar en los refugios de montaña?
-    a: En plena temporada estival, sobre todo en enero y febrero, es prudente hacer una reserva poniéndose en contacto con antelación con el refugio o con el Club Andino Bariloche. Si planea una travesía de varios días, regístrela también ante el parque antes de partir.
+    a: Para dormir en el refugio Frey o acampar junto a él, necesita una reserva previa confirmada. En los demás refugios es prudente reservar en plena temporada estival, sobre todo en enero y febrero. Póngase en contacto con antelación con el refugio o con el Club Andino Bariloche. También debe registrar ante el parque las caminatas de montaña, incluida la excursión de un día al Frey, dentro de las 48 horas previas a la salida.
 ---
 
 ## Un parque con una ciudad dentro
@@ -35,7 +35,7 @@ Estas son las paradas que merecen la pena:
 - **Cerro Campanario**: una aerosilla sube hasta un mirador en la cumbre, con vistas a los lagos Nahuel Huapi y Perito Moreno.
 - **Puerto Pañuelo**: de este muelle zarpan las embarcaciones hacia la isla Victoria.
 - **Hotel Llao Llao**: este hotel de madera y piedra se alza sobre una colina, y la mejor vista se tiene desde la carretera.
-- **Punto Panorámico**: es un mirador al borde del camino que se asoma a la bahía López.
+- **Punto Panorámico**: es un mirador al borde del camino con vistas al lago Moreno y a la península de Llao Llao.
 - **Colonia Suiza**: este pequeño asentamiento, situado muy cerca del circuito, es famoso por su curanto.
 
 Hacer el circuito en bicicleta implica subidas y bajadas constantes por arcenes estrechos. Conviene salir temprano y reservar para ello casi toda la jornada.
@@ -48,11 +48,11 @@ La ruta clásica es la del refugio Frey. El sendero asciende primero entre coihu
 
 Los refugios son albergues de montaña gestionados en colaboración con el Club Andino Bariloche. Ofrecen literas, comidas calientes sencillas y una estufa junto a la que sentarse. En la oficina que el Club Andino tiene en la ciudad informan sobre el estado actual de cada refugio y de cada ruta.
 
-## El camino al Tronador y su reloj de sentido único
+## El camino al Tronador y sus horarios de circulación
 
 El cerro Tronador es un volcán cubierto de glaciares que supera holgadamente los 3,400 metros y se alza en la frontera con Chile. Por él, muchos viajeros recorren el largo camino de ripio que pasa por el lago Mascardi y llega hasta Pampa Linda. Su nombre alude al estruendo del hielo cuando se desprende de los glaciares, un sonido que se oye en las tardes templadas.
 
-Hay aquí una particularidad que suele sorprender a los visitantes. Como el tramo superior del camino es demasiado estrecho para el tráfico en ambos sentidos, la circulación va en una sola dirección cada vez y según un horario fijo: por la mañana se sube y, más tarde, se baja. Quien pierde su franja horaria tiene que esperar. Antes de salir, consulte el horario vigente en la oficina del parque y organice todo el día en torno a él.
+Hay aquí una particularidad que suele sorprender a los visitantes. En el tramo superior del camino, de Los Rápidos a Pampa Linda, de 10:30 a 14:00 solo se permite subir y de 16:00 a 18:00 solo se permite bajar. De 19:30 a 9:00 se circula en ambos sentidos. Quien pierde su franja horaria tiene que esperar. Antes de salir, consulte el horario vigente en la oficina del parque y organice todo el día en torno a él.
 
 Al final del camino aparece el Ventisquero Negro, un glaciar ennegrecido por los restos de roca que arrastra. Sus bloques de hielo caen a una laguna gris de agua de deshielo. Desde Pampa Linda, varios senderos suben por la ladera de la montaña hacia el refugio Otto Meiling.
 
@@ -60,7 +60,7 @@ Al final del camino aparece el Ventisquero Negro, un glaciar ennegrecido por los
 
 Al encontrarse en el hemisferio sur, el calendario se invierte.
 
-- **De diciembre a marzo**: es verano. Los senderos altos están libres de nieve, los refugios tienen personal y los más valientes se bañan en el lago. Es la temporada de senderismo con más afluencia.
+- **De diciembre a marzo**: es verano. En algunos senderos altos puede quedar nieve, los refugios tienen personal y los más valientes pueden bañarse en el lago. Es la temporada de senderismo con más afluencia.
 - **Abril y mayo**: es otoño. Los bosques de lenga y ñire se tiñen de rojo y dorado, y los días se vuelven cortos y frescos.
 - **De junio a septiembre**: es invierno. El Catedral está en plena temporada de esquí y la nieve cubre los senderos altos.
 - **Octubre y noviembre**: es primavera. Florecen las flores silvestres, aunque en los pasos de montaña suele quedar nieve.
@@ -72,10 +72,10 @@ En cualquier época del año, el tiempo cambia con rapidez. Una mañana serena j
 El parque recibe muchísimas visitas, y funciona bien porque la gente respeta unas cuantas costumbres compartidas.
 
 - **Viaje en autobús con la tarjeta SUBE.** Los autobuses urbanos de Bariloche no aceptan efectivo, sino la tarjeta recargable SUBE. La línea 20 recorre Bustillo en dirección a Llao Llao y Puerto Pañuelo. La línea 55 llega hasta Villa Catedral.
-- **Registre las caminatas largas.** Si va a hacer una travesía que se aparte de las rutas de un día más habituales, el parque le pide que registre su itinerario antes de salir. Pregunte en la oficina de la Av. San Martín cómo funciona actualmente el trámite.
+- **Registre las caminatas de montaña.** Debe registrar su itinerario dentro de las 48 horas previas a la salida, incluso para una excursión de un día al Frey. Pregunte en la oficina de la Av. San Martín cómo funciona actualmente el trámite.
 - **Respete las normas sobre el fuego.** En los veranos secos, el bosque patagónico arde con rapidez. Solo se permite hacer fuego en los lugares habilitados, y a veces está prohibido por completo. Los fumadores deben llevarse las colillas.
 - **Llévese todo lo que traiga.** En la mayoría de los refugios se espera que cada uno baje su propia basura.
-- **Reserve cama en los refugios en verano.** En enero y febrero, en lugar de presentarse confiando en la suerte, póngase en contacto con antelación con el refugio o con el Club Andino.
+- **Reserve cama en los refugios con antelación.** Para dormir en el Frey o acampar junto a él, necesita una reserva previa confirmada. Si va a alojarse en otro refugio en enero o febrero, en lugar de presentarse confiando en la suerte, póngase en contacto con antelación con el refugio o con el Club Andino.
 - **Acepte el mate si se lo ofrecen.** En los refugios y miradores, los grupos comparten una calabaza de yerba mate. Bébalo y devuélvaselo a quien lo sirve. Decir «gracias» significa que ya no quiere más.
 
 En rutas concurridas como la del Frey, la mejor estrategia en temporada alta es sencillamente madrugar. Si se adelanta a la oleada principal de caminantes que llega desde la ciudad, lo normal es que encuentre zigzags más tranquilos y un sitio libre junto a la laguna.
