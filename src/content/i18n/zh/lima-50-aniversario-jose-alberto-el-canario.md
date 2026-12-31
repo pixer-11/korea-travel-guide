@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: lima-50-aniversario-jose-alberto-el-canario
-srcHash: '0c027862adae'
+srcHash: 'bf39cc90c73d'
 title: 何塞·阿尔贝托“金丝雀”从艺50周年演唱会：日期、门票与场地（利马）
 description: 何塞·阿尔贝托“金丝雀”从艺50周年萨尔萨演唱会在利马只演一晚，演出时间为2027年1月16日（星期六），地点为利马老城区（Cercado de Lima）的博览会公园广场（Explanada del Parque de la Exposición）。
 quickAnswer: 何塞·阿尔贝托“金丝雀”从艺50周年萨尔萨演唱会在利马只演一晚，演出时间为2027年1月16日（星期六），地点为利马老城区（Cercado de Lima）的博览会公园广场（Explanada del Parque de la Exposición）。门票和演出日程均在Teleticket（compra.teleticket.com.pe）上公布。大多数观众会用打车软件叫车前往，也有不少人乘坐利马快速公交（Metropolitano），在紧邻公园的国家体育场站（Estadio Nacional）下车。
 faq:
   - q: 何塞·阿尔贝托“金丝雀”从艺50周年演唱会在什么时间、什么地点举行？
-    a: 演出日期为2027年1月16日（星期六），场地为秘鲁利马老城区（Cercado de Lima）的博览会公园广场（Explanada del Parque de la Exposición），与利马艺术博物馆（MALI）相邻。
+    a: 开演时间为2027年1月16日（星期六）晚上7点，场地为秘鲁利马老城区（Cercado de Lima）的博览会公园广场（Explanada del Parque de la Exposición），与利马艺术博物馆（MALI）相邻。
   - q: 门票在哪里出售？
-    a: 门票通过Teleticket发售，网址为compra.teleticket.com.pe，票价、区域划分和演出日程也都公布在该网站上。在利马，场馆门外的黄牛票和社交媒体上转卖的门票向来是假票的重灾区。
+    a: 门票通过Teleticket发售，网址为compra.teleticket.com.pe。本场演唱会仅限成年人入场，未成年人即使有成年人陪同也不得入场。在利马，场馆门外的黄牛票和社交媒体上转卖的门票向来是假票的重灾区。
   - q: 怎样前往博览会公园？
     a: 利马快速公交（Metropolitano）在快速路（Vía Expresa）上设有国家体育场站（Estadio Nacional），紧挨着公园。从米拉弗洛雷斯（Miraflores）、圣伊西德罗（San Isidro）或巴兰科（Barranco）出发的游客，多数会用Uber、Cabify或InDrive等打车软件叫车。演出当晚，公园附近的停车位十分有限。
   - q: 1月中旬的利马天气怎么样？
@@ -29,7 +29,7 @@ faq:
 - **场地**：利马博览会公园广场
 - **门票与日程**：Teleticket，网址compra.teleticket.com.pe
 
-票档、票价、入场时间以及是否有嘉宾助演，均以Teleticket页面公布的信息为准。
+公布的开演时间为晚上7点，演出预计持续约5小时。
 
 ## “金丝雀”的口哨
 
@@ -67,7 +67,7 @@ faq:
 
 利马的演唱会观众有一些约定俗成的习惯，值得提前了解。
 
-- **入场**：利马的大型户外演出通常会在入口处检查包袋，并列出违禁物品清单。本场演出的具体规定可在Teleticket的演出页面查看。
+- **入场**：利马的大型户外演出通常会在入口处检查包袋，并列出违禁物品清单。本场演唱会仅限成年人入场，离场后不得再次入场。
 - **门票**：Teleticket是本场演出的官方售票方。在利马，门外有人兜售或在社交媒体上转卖的门票，向来是假票的常见来源。
 - **付款**：官方摊位可以刷卡。公园周边的街头小贩一般收现金，或者使用大多数秘鲁人常用的手机钱包Yape和Plin。
 - **跳舞**：舞伴们会在过道和人群边缘起舞。给他们让出空间是一种礼仪，加入其中也很受欢迎。

@@ -22,14 +22,14 @@ gallery: []
 tags:
   - ho chi minh city
   - event
-quickAnswer: The Ho Chi Minh City Marathon takes place on Sunday, 17 January 2027, starting and finishing at 30 April Park on Lê Duẩn, in front of Independence Palace in District 1. The 42 km starts at 2:30am, the 21 km at 3:30am and the 10 km at 4:15am. Registration for the 42 km has closed, with a waiting list. Bibs are handed out on 15 and 16 January only, at Hoa Lư Sports Centre.
+quickAnswer: The Ho Chi Minh City Marathon takes place on Sunday, 17 January 2027, starting and finishing at 30 April Park on Lê Duẩn, in front of Independence Palace in District 1. The 42 km starts at 2:30am, the 21 km at 3:30am and the 10 km at 4:15am.  Bibs are handed out on 15 and 16 January only, at Hoa Lư Sports Centre.
 faq:
   - q: When is the Ho Chi Minh City Marathon 2027?
     a: It takes place on Sunday, 17 January 2027. The 42 km starts at 2:30am, the 21 km at 3:30am and the 10 km at 4:15am, all from 30 April Park, in front of Independence Palace in District 1.
-  - q: Where do the race start and finish?
+  - q: Where does the race start and finish?
     a: Both are at 30 April Park on Lê Duẩn Boulevard in District 1, in front of Independence Palace (also called Reunification Palace). Notre-Dame Cathedral, the Central Post Office and Tao Đàn Park are all a short walk away.
   - q: How do registration and bib collection work?
-    a: The 42 km has closed, and the organiser keeps a waiting list. The 21 km and 10 km have limited places as well, because the start area in the city centre is small. Bibs are handed out at Hoa Lư Sports Centre, 2 Đinh Tiên Hoàng, on Friday 15 January (9am to 7pm) and Saturday 16 January (9am to 6pm). The desk asks for the runner's original passport or ID card and the email with the bib number. There is no collection on race morning.
+    a: The 21 km and 10 km have limited places because the start area in the city centre is small. A parent or legal guardian must complete or authorise registration for runners under 18. Bibs are handed out at Hoa Lư Sports Centre, 2 Đinh Tiên Hoàng, on Friday 15 January (9am to 7pm) and Saturday 16 January (9am to 6pm). The desk asks for the runner's original passport or ID card and the email with the bib number. There is no collection on race morning.
   - q: How do runners get to the start before dawn?
     a: Roads on the course close for the morning. Runners staying in District 1 usually walk. Those further out generally use Grab or Be, and drivers drop them a block or two from the closed streets.
   - q: What is the weather like in mid-January?
@@ -42,7 +42,7 @@ eventOrganizer:
   url: https://pulse.vn
 eventOffers:
   url: https://hcmcmarathon.com/register/
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 ---
 
 Lê Duẩn Boulevard is wide, straight and lined with tamarind and oil trees. At its southwestern end stand the cream gates of Independence Palace. On a normal day this stretch carries a river of motorbikes. On Sunday, 17 January 2027, the motorbikes give way to runners: the Ho Chi Minh City Marathon, first run in 1992, starts and finishes here.
@@ -86,7 +86,7 @@ Race morning has its own logistics. Supporters usually agree a meeting point bef
 
 ## Entries and bibs
 
-Registration for the 42 km has closed, and the organiser keeps a waiting list for it. The 21 km and the 10 km have limited places as well, because there is little room at the start and finish in the city centre. Entry fees are not refunded.
+The 21 km and the 10 km have limited places because there is little room at the start and finish in the city centre. A parent or legal guardian must complete or authorise registration for runners under 18. Entry fees are not refunded.
 
 The marathon is open to international runners, and they come: in 2026 about a quarter of the nearly 11,000 participants were from abroad. Three distances are run through the city, 42 km, 21 km and 10 km. There is also a 5 km, but only as a virtual run.
 

@@ -1,6 +1,6 @@
 ---
-title: 'Erzurum Winter Run (RuntoStar Winter by PassTiming): Dates, Tickets & Venue (Erzurum)'
-description: The Erzurum Winter Run (RuntoStar Winter by PassTiming) is a winter road race in Erzurum, eastern Turkey, and its date is January 16, 2027.
+title: 'Erzurum Winter Run (RunToStars Winter): Dates, Tickets & Venue (Erzurum)'
+description: The Erzurum Winter Run (RunToStars Winter) is a mountain race at Palandöken in Erzurum, eastern Turkey, on January 16, 2027.
 country: Turkey
 region: Erzurum
 category: event
@@ -25,50 +25,51 @@ gallery: []
 tags:
   - erzurum
   - event
-quickAnswer: The Erzurum Winter Run (RuntoStar Winter by PassTiming) is a winter road race in Erzurum, eastern Turkey, and its date is January 16, 2027. Registration, tickets, the course and the race schedule are published by the organiser, PassTiming, on passtiming.org. Erzurum sits close to 1,900 metres above sea level, so the main thing to plan around is mid-January cold at altitude.
+quickAnswer: The Erzurum Winter Run (RunToStars Winter) is a mountain race at Palandöken in Erzurum, eastern Turkey, on January 16, 2027. RunToStars organises the races, with registration and the race schedule on HermesEntry. Erzurum sits close to 1,900 metres above sea level, so the main thing to plan around is mid-January cold at altitude.
 faq:
-  - q: When is the Erzurum Winter Run (RuntoStar Winter by PassTiming)?
-    a: The date of this edition is January 16, 2027, in Erzurum, Turkey. The organiser, PassTiming, lists start times and the full schedule on passtiming.org.
+  - q: When is the Erzurum Winter Run (RunToStars Winter)?
+    a: The date of this edition is January 16, 2027, in Erzurum, Turkey. The 9K starts at noon, the 3K at 2:30pm and the NIGHT 7K at 6:30pm.
   - q: Where do I register, and where is the start line?
-    a: Registration, tickets, distances, the course map and the start area are all published by PassTiming on its official site, passtiming.org.
+    a: Registration is through HermesEntry. The 9K starts at Ejder 3200 and the 3K and NIGHT 7K at Ejder 3200 Sıfır Noktası in Palandöken.
   - q: How cold is Erzurum in mid-January?
-    a: It is one of Turkey's coldest cities, at about 1,900 metres, and midwinter mornings are usually well below freezing. Runners typically race in thermal layers, gloves, a hat and a neck gaiter. Many also wear shoes with good grip for icy road edges.
+    a: It is one of Turkey's coldest cities, at about 1,900 metres, and midwinter mornings are usually well below freezing. Runners typically race in thermal layers, gloves, a hat and a neck gaiter. Many also wear shoes with good grip for snow and ice.
   - q: How do I get to Erzurum?
     a: Most visitors fly into Erzurum Airport (ERZ), usually on domestic flights from Istanbul or Ankara, then take a short taxi or shuttle ride into the city. The Doğu Ekspresi train between Ankara and Kars also stops in Erzurum, and long-distance buses arrive at the city otogar.
   - q: What else is there to do in Erzurum around race day?
     a: You can walk between the Çifte Minareli Medrese, the Üç Kümbetler tombs, Erzurum Castle and the Yakutiye Madrasa. Taşhan bazaar sells Oltu stone jewellery. Afterwards, eat cağ kebabı and drink kıtlama tea. Palandöken ski resort is just south of the city.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
-Erzurum in January is a city of packed snow, low sun and breath you can see. Rooftops along Cumhuriyet Caddesi carry snow for weeks. The Palandöken ridge stands white above the southern suburbs. This edition of the race is a winter road run through that setting, and its date is **January 16, 2027**.
+Erzurum in January is a city of packed snow, low sun and breath you can see. Rooftops along Cumhuriyet Caddesi carry snow for weeks. The Palandöken ridge stands white above the southern suburbs. This edition of the race is a winter mountain run at Palandöken, and its date is **January 16, 2027**.
 
-The organiser is **PassTiming**, a race-timing company. It publishes the race details on its official site, **passtiming.org**: the distances, the start area, the course map, registration and the schedule.
+The organiser is **RunToStars**. Registration and the race schedule are on **HermesEntry**, and PassTiming handles timing.
 
 ## The race at a glance
 
 These are the core facts in one place.
 
-- **Event:** Erzurum Winter Run, branded RuntoStar Winter by PassTiming
+- **Event:** Erzurum Winter Run, branded RunToStars Winter
 - **Date:** January 16, 2027
 - **City:** Erzurum, eastern Anatolia, Turkey
-- **Organiser:** PassTiming
-- **Registration, tickets, course and timings:** passtiming.org
+- **Organiser:** RunToStars
+- **Registration and race schedule:** HermesEntry
 
-The event is billed as a road run, so the course is on the city's streets rather than on trails or ski slopes. Distance options, start times and entry fees all live on the organiser's page.
+The 9K and 3K are sky running races and the NIGHT 7K is a trail run. The 9K covers 9.7 km and starts at noon, followed by the 3K at 2:30pm and the NIGHT 7K at 6:30pm.
 
-## Running at 1,900 metres in January
+## Running at altitude in January
 
 The altitude affects you before the cold does. Erzurum is one of the highest provincial capitals in Turkey, at roughly 1,900 metres. At that height the air is thin enough that an easy pace feels harder than it does at sea level. Runners from the coast usually find their heart rate climbs sooner than they expect.
 
-The city is also known as one of the coldest in the country. Midwinter mornings regularly sit well below freezing, and the dry, high-plateau air makes the cold bite at exposed skin. Clear days are common, and snow cover is reflected sunlight. That glare is why many runners here race in sunglasses.
+The city is also known as one of the coldest in the country. Midwinter mornings regularly sit well below freezing, and the dry, high-plateau air makes the cold bite at exposed skin. Clear days are common, and the snow reflects the sunlight. That glare is why many runners here race in sunglasses.
 
 Some things winter runners in Erzurum usually bring:
 
 - Thin thermal base layers rather than one heavy jacket
 - A buff or neck gaiter to warm the air before it reaches the lungs
-- Gloves and a hat that cover the ears
-- Shoes with good grip for compacted snow and ice at the road edges
+- Gloves and a hat that covers the ears
+- Shoes with good grip for compacted snow and ice on the mountain
 - A warm, dry layer for after the finish, when body heat drops fast
 
 Visitors from lowland cities often come a day or two before race day. That gives the body some time at altitude and lets them see the city in daylight.
@@ -81,9 +82,9 @@ The slow option is the train. The **Doğu Ekspresi** (Eastern Express) runs betw
 
 ## Finding the start line
 
-PassTiming lists the race-day venue and start area on passtiming.org, together with the course map. In a compact city like Erzurum, central streets are within a short taxi ride of most hotels. Runners usually stay near the centre so they can get to the start without a long cold wait.
+The 9K starts at Ejder 3200 in Palandöken. The 3K and NIGHT 7K start at Ejder 3200 Sıfır Noktası. Race kits are handed out at Winter House, until 11:30am for the daytime races and from 5pm to 6pm for the night race.
 
-Hotels cluster around the old core near Cumhuriyet Caddesi and the Yakutiye area. The other base is **Palandöken**, the ski resort on the mountain south of the city. It's a good choice if you're combining the run with a few days on the slopes, but it adds a drive down on race morning.
+Hotels cluster around the old core near Cumhuriyet Caddesi and the Yakutiye area. The other base is **Palandöken**, the ski resort on the mountain south of the city. It's a good choice if you're combining the run with a few days on the slopes, as the races start on the mountain itself.
 
 ## Cağ kebabı after the finish
 
@@ -91,7 +92,7 @@ Erzurum's signature dish is the reward most runners have in mind. **Cağ kebabı
 
 It arrives skewer by skewer. You pull the meat off with thin lavash bread, adding onion, herbs and chilli if you like. Cağ kebabı salons are spread through the centre, and many specialise in nothing else.
 
-Erzurum's other winter staple is tea. Locals drink it **kıtlama** style: you hold a sugar cube between your teeth and sip the strong, dark tea through it. After a race on a freezing morning, a few small glasses of it is a local habit that makes sense.
+Erzurum's other winter staple is tea. Locals drink it **kıtlama** style: you hold a sugar cube between your teeth and sip the strong, dark tea through it. After a race in the freezing cold, drinking a few small glasses of it is a local habit that makes sense.
 
 ## Eating, paying and warming up the Erzurum way
 
@@ -113,6 +114,6 @@ Erzurum's Seljuk-era landmarks are close together. You can walk them on the day 
 - **Yakutiye Medresesi**: a 14th-century madrasa with a tiled minaret, now home to a museum of Turkish-Islamic arts and ethnography.
 - **Taşhan (Rüstem Paşa Çarşısı)**: an Ottoman caravanserai full of workshops selling jewellery made from **Oltu stone**, a black jet mined in the province.
 
-The heritage sites change their opening hours through the year, and museums keep their own schedules. Each one posts its current times at the entrance or on its official listing.
+The heritage sites change their opening hours through the year, and museums keep their own schedules. Each one posts its opening times at the entrance.
 
 For a longer winter trip, **Palandöken** has some of Turkey's best skiing. Erzurum hosted the 2011 Winter Universiade, and the city's ski jumps and ice rinks were built for it.

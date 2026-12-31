@@ -29,7 +29,7 @@ tags:
 quickAnswer: K-Play! Fest K-pop Convention Los Angeles 2027 dates are January 16-17, 2027, and the venue is Fairplex in Pomona, CA, about 30 miles east of downtown LA. It's a fan-hosted convention built around Random Play Dance, photocard trading and meet & greets. The organiser publishes tickets and the schedule at kplayfest.com.
 faq:
   - q: When and where is K-Play! Fest Los Angeles 2027?
-    a: The dates are January 16-17, 2027, and the venue is Fairplex in Pomona, CA, east of downtown Los Angeles.
+    a: The dates are January 16-17, 2027, and the venue is Fairplex in Pomona, CA, east of downtown Los Angeles. The convention runs from 10am to 7pm Pacific time both days.
   - q: Where are tickets and the schedule published?
     a: Organiser K-Play! Fest publishes ticket links, prices and the programme on kplayfest.com.
   - q: How do people get to Fairplex without a car?
@@ -40,19 +40,20 @@ faq:
     a: Hotels in Pomona, Claremont and Ontario are closest. Ontario International Airport is a short drive away and is usually a closer arrival point than LAX.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two days of fan-run K-pop in Pomona
 
-This is a convention made by fans, for fans. The dates are January 16-17, 2027, and the venue for both days is Fairplex in Pomona. The 2027 edition is again at the fairground, which is best known as the home of the LA County Fair.
+This is a convention made by fans, for fans. The dates are January 16-17, 2027, and the venue for both days is Fairplex in Pomona. The convention runs from 10am to 7pm both days. The 2027 edition is again at the fairground, which is best known as the home of the LA County Fair.
 
 The programme lists three main draws:
 
 - **Random Play Dance:** song snippets play in shuffled order, and anyone who knows the choreography steps into the circle
-- **Photocard trading:** collectors swap and sell cards from binders and sleeves
-- **Meet & greets:** the guests are named in the organiser's listings
+- **Photocard trading:** collectors swap cards from binders and sleeves. Selling cards requires the organiser's prior written approval
+- **Meet & greets:** the guests are named on kplayfest.com
 
-Organiser K-Play! Fest publishes the schedule, guest details and ticket links on kplayfest.com. Prices appear there and nowhere else.
+Organiser K-Play! Fest publishes the schedule, guest details and ticket links on kplayfest.com. 
 
 ## Reaching Fairplex from Los Angeles
 
@@ -70,7 +71,7 @@ What regular traders tend to bring:
 
 - Toploaders and penny sleeves for anything new
 - A printed or phone list of wanted cards, sorted by group and member
-- Small bills, though many fan sellers also take payment apps
+- Small bills for purchases from approved sellers, though many also take payment apps
 
 Random Play Dance has its own unwritten rules. Dancers join for songs they know and step out for songs they don't. Nobody minds a half-remembered chorus, but crowding the centre during someone else's song draws looks. Many attendees dress in group-themed outfits or carry lightsticks, and photos of other fans usually happen after a quick ask.
 

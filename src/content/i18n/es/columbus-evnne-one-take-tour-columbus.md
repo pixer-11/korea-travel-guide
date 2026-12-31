@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: columbus-evnne-one-take-tour-columbus
-srcHash: '74b3f76ca320'
+srcHash: '64432d3aaa1b'
 title: 'Gira ''ONE TAKE'' de EVNNE en Columbus: fechas, entradas y recinto (Columbus)'
 description: 'Gira ''ONE TAKE'' de EVNNE en Columbus: el grupo de K-pop actúa en Columbus (Ohio) el 17 de enero de 2027, en The KING of CLUBS. Es una de las paradas de su gira por Norteamérica.'
 quickAnswer: 'Gira ''ONE TAKE'' de EVNNE en Columbus: el grupo de K-pop actúa en Columbus (Ohio) el 17 de enero de 2027, en The KING of CLUBS. Es una de las paradas de su gira por Norteamérica. Las entradas se venden a través del promotor de la gira y de la página de eventos del propio local. Al tratarse de un concierto en un club, no hay la distribución con asientos propia de un estadio.'
@@ -22,7 +22,7 @@ faq:
 
 La fecha de Columbus es el domingo 17 de enero de 2027. El escenario es The KING of CLUBS, en Columbus (Ohio), y este concierto forma parte de la gira 'ONE TAKE' que EVNNE realiza por Norteamérica.
 
-EVNNE es un grupo masculino de la agencia Jellyfish Entertainment. Muchos fans conocieron a sus integrantes en *Boys Planet*, el programa de supervivencia de Mnet. En un club, el público queda mucho más cerca del escenario que en una gira por estadios. Todos los asistentes comparten la misma pista y, con ella, el mismo problema de visibilidad.
+EVNNE es un grupo masculino de la agencia Jellyfish Entertainment. Muchos fans conocieron a sus integrantes en *Boys Planet*, el programa de supervivencia de Mnet. En un club, el público queda mucho más cerca del escenario que en una gira por estadios. La sala tiene varios niveles.
 
 ## Entradas y ambiente en The KING of CLUBS
 

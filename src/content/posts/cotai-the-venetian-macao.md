@@ -1,6 +1,6 @@
 ---
 title: 'The Venetian Macao: Cotai Travel Guide (4.5★)'
-description: The Venetian Macao is a huge all-suite casino resort on the Cotai Strip in Cotai, Macau. 4.5★ (28,997 reviews). What visitors say, hours, and tips.
+description: The Venetian Macao is a huge all-suite casino resort on the Cotai Strip in Cotai, Macau.
 country: Macau
 region: Cotai
 category: trendy
@@ -37,43 +37,21 @@ place:
 tags:
   - cotai
   - The Venetian Macao
-quickAnswer: >-
-  The Venetian Macao is a huge all-suite casino resort on the Cotai Strip in
-  Cotai, Macau. It's known for the Grand Canal Shoppes, where gondolas run along
-  indoor canals under a painted sky. It is one of Macau's most-visited resorts,
-  so give the canals at least two hours, travel in on the free hotel shuttles,
-  and go early in the day if you want photos without crowds.
+quickAnswer: The Venetian Macao is a huge all-suite casino resort on the Cotai Strip in Cotai, Macau. It's known for Shoppes at Venetian, where gondolas run along Marco Polo Canal under a painted sky. It is one of Macau's most-visited resorts, so give the canals at least two hours, travel in on the free hotel shuttles, and go early in the day if you want photos without crowds.
 faq:
   - q: How do I get to The Venetian Macao from Hong Kong?
-    a: >-
-      Take a ferry to the Macau Outer Harbour or Taipa ferry terminal, or a bus
-      across the Hong Kong–Zhuhai–Macao Bridge. From there, catch a free Sands
-      hotel shuttle or a taxi to Cotai. Shuttle routes have changed in recent
-      years, so check the Sands website for the current ones before you go.
+    a: Take a ferry to the Macau Outer Harbour or Taipa ferry terminal, or a bus across the Hong Kong–Zhuhai–Macao Bridge. From there, catch a free Sands hotel shuttle or a taxi to Cotai. Shuttle routes have changed in recent years, so check the Sands website for the current ones before you go.
   - q: How long should I spend at The Venetian Macao?
-    a: >-
-      Allow at least two to three hours for the Grand Canal Shoppes, a gondola
-      ride and a look at the façade. Add more time if you plan to walk through
-      the linked resorts such as The Parisian Macao and The Londoner.
+    a: Allow at least two to three hours for Shoppes at Venetian, a gondola ride and a look at the façade. Add more time if you plan to walk through the linked resorts such as The Parisian Macao and The Londoner.
   - q: When is the best time to visit The Venetian Macao?
-    a: >-
-      Weekdays are much easier than weekends and public holidays, when
-      day-trippers arrive in large numbers. Going soon after the shops open
-      usually gets you ahead of the tour groups. Hotel guests can also walk the
-      canals in the evening, once the shops have closed and it's quieter.
+    a: Weekdays are much easier than weekends and public holidays, when day-trippers arrive in large numbers. Going soon after the shops open usually gets you ahead of the tour groups. Hotel guests can also walk the canals in the evening, once the shops have closed and it's quieter.
   - q: Do I need to be a hotel guest to see the canals?
-    a: >-
-      No. The Grand Canal Shoppes, the canals and the gondola booths are open to
-      anyone. You only need to be 21 or over to enter the casino floor, where
-      photography is not allowed.
+    a: No. Anyone can visit Shoppes at Venetian and walk beside the canals. Gondola rides run only on Marco Polo Canal, from 11:30am to 7:30pm. You only need to be 21 or over to enter the casino floor, where photography is not allowed.
   - q: What is near The Venetian Macao?
-    a: >-
-      Covered walkways link it to The Parisian Macao, the Four Seasons and The
-      Londoner, and City of Dreams is across the road. Taipa Village, with Rua
-      do Cunha and the Taipa Houses-Museum, is a short taxi ride north.
+    a: Covered walkways link it to The Parisian Macao, the Four Seasons and The Londoner, and City of Dreams is across the road. Taipa Village, with Rua do Cunha and the Taipa Houses-Museum, is a short taxi ride north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2026-12-31'
 ---
 ## A Venice built on reclaimed land
 
@@ -81,13 +59,13 @@ The campanile is the giveaway. From the road, a copy of St Mark's bell tower ris
 
 The resort is run by Sands China and ranks among the largest buildings in the world by floor area. That size shapes the whole visit. You don't drop in and look around in ten minutes. You walk for a long time, mostly on marble, and the signposts become your friends.
 
-## Under the painted sky of the Grand Canal
+## Under the painted sky of Shoppes at Venetian
 
-This is the part people come for. The Grand Canal Shoppes sit upstairs above the casino. Three indoor canals run between shopfronts dressed as Venetian palazzi, with balconies, shutters and little stone bridges.
+This is the part people come for. Shoppes at Venetian is upstairs above the casino. Three indoor canals run between shopfronts dressed as Venetian palazzi, with balconies, shutters and little stone bridges.
 
 The ceiling above is painted as a blue sky with soft clouds and lit to look like daylight. Because of that, the canals feel like late afternoon whatever the clock says. It's disorienting in a way you'll either enjoy or find faintly unsettling.
 
-Gondoliers in striped shirts and straw boater hats steer boats along the water and sing to their passengers as they go. Tickets for rides are sold at booths beside the canal, and the current price is posted there. The bridges make the best viewpoints, since you can watch the boats pass underneath. That's also why they get crowded.
+Gondoliers in striped shirts and straw boater hats steer boats along the water and sing to their passengers as they go. Gondola rides run on Marco Polo Canal from 11:30am to 7:30pm. Rides on Grand Canal, San Luca Canal and the outdoor lagoon are suspended, with no reopening date announced. The bridges make the best viewpoints, since you can watch the boats pass underneath. That's also why they get crowded.
 
 - **For photos:** the bridges where the canals meet, looking down the water
 - **For a break:** the food court and cafés along the canal walkways
@@ -95,11 +73,11 @@ Gondoliers in striped shirts and straw boater hats steer boats along the water a
 
 ## Staying in the suites
 
-Every room here is a suite. The hotel describes itself as all-suite. The resort's own summary sums it up as "elegant suites in a posh resort with plush restaurants, outdoor pools & indoor canals". That matches what guests consistently rate highly.
+Every room here is a suite.  The resort's own summary sums it up as "elegant suites in a posh resort with plush restaurants, outdoor pools & indoor canals". 
 
 The pools are outdoors on the pool deck, which is a welcome change after hours of air-conditioned corridors. Staying in means you can reach the canals before the day-trippers arrive. You can also come back down after the shops close and walk the waterways when they're nearly empty.
 
-Expect resort pricing on everything from room service to the restaurants. Check rates on the official site rather than relying on old figures. The Cotai Arena, a large indoor venue used for concerts and sporting events, is part of the complex. Check its calendar before you book, because event nights fill the hotel.
+Expect resort pricing on everything from room service to the restaurants. Check rates on the official site rather than relying on old figures. The Venetian Arena, a large indoor venue used for concerts and sporting events, is part of the complex. Check its calendar before you book, because event nights fill the hotel.
 
 ## Getting to Cotai
 
@@ -122,7 +100,7 @@ You can spend a whole humid afternoon moving between them without stepping into 
 
 The layout catches first-timers out more than the crowds do. Here's how to handle it.
 
-- **Find the canals first.** Escalators near the main entrance take you up to the Grand Canal Shoppes. Wandering the casino floor looking for them wastes time.
+- **Find the canals first.** Escalators near the main entrance take you up to Shoppes at Venetian. Wandering the casino floor looking for them wastes time.
 - **Mind the casino rules.** The minimum age for Macau's gaming floors is 21, and photography is not allowed on them. Security will stop you if you raise a phone.
 - **Pay how you like.** Hong Kong dollars are accepted alongside Macau patacas throughout the resort, and cards work almost everywhere. Change is often given in patacas, which are hard to use once you leave Macau.
 - **Don't add a tip on top.** Hotel restaurants usually add a 10% service charge to the bill.

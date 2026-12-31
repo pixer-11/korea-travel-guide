@@ -31,12 +31,12 @@ gallery: []
 tags:
   - macau
   - event
-quickAnswer: 'The 82Major Macau Concert, ''82CLUB: out of control in MACAU'', is dated January 16, 2027, at the Studio City Event Center in Cotai, Macau. The organiser, Great M Entertainment, publishes ticket links and show details on its official channels. Most fans reach Studio City by the free resort shuttles from Macau''s ferry terminals and border crossings.'
+quickAnswer: 'The 82Major Macau Concert, ''82CLUB: out of control in MACAU'', is dated January 16, 2027, at the Studio City Event Center in Cotai, Macau. The organiser, WanXing Entertainment, publishes ticket links and show details on its official channels. Most fans reach Studio City by the free resort shuttles from Macau''s ferry terminals and border crossings.'
 faq:
   - q: When and where is the 82Major Macau Concert?
-    a: 'The concert date is January 16, 2027. The venue is the Studio City Event Center in Cotai, Macau, and the show title is ''82CLUB: out of control in MACAU''.'
+    a: 'The concert date is January 16, 2027, with a 5pm start. The venue is the Studio City Event Center in Cotai, Macau, and the show title is ''82CLUB: out of control in MACAU''.'
   - q: Who organises the concert and where are ticket details published?
-    a: Great M Entertainment, 82Major's agency, is the organiser. It publishes ticket links and show information on its official channels.
+    a: WanXing Entertainment is the organiser. Tickets are sold through Damai, Studio City Macau, Trip and Ctrip.
   - q: How do I get to Studio City from Hong Kong?
     a: Most fans take a fast ferry to Taipa or the Outer Harbour Ferry Terminal, or a bus over the Hong Kong–Zhuhai–Macao Bridge. From there, Studio City's free shuttle buses go straight to the resort.
   - q: Where do fans usually stay?
@@ -45,12 +45,12 @@ faq:
     a: Taipa Village, a short taxi ride away, has Macanese bakeries and egg tart shops. Studio City's Golden Reel Ferris wheel is inside the resort, and the Ruins of St. Paul's are on the Macau peninsula.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One night of 82CLUB in Cotai
 
-The concert date is January 16, 2027. The show is 82Major's solo concert, '82CLUB: out of control in MACAU', and the venue is the Studio City Event Center on the Cotai Strip. Great M Entertainment is the organiser, and it is also the group's own Korean agency.
+The concert date is January 16, 2027, with a 5pm start. The show is 82Major's solo concert, '82CLUB: out of control in MACAU', and the venue is the Studio City Event Center on the Cotai Strip. WanXing Entertainment is the organiser, and Great M Entertainment is the group's Korean agency.
 
 The group's name comes from +82, South Korea's international dialling code. That fits a show built for fans who travel in from Hong Kong, mainland China and further away for one night in Macau.
 
@@ -62,7 +62,7 @@ You can't miss the resort from the road. Its two towers are joined by the Golden
 
 - **Venue:** Studio City Event Center, Cotai, Macau
 - **Date:** January 16, 2027
-- **Organiser:** Great M Entertainment
+- **Organiser:** WanXing Entertainment
 - **Show title:** 82CLUB: out of control in MACAU
 
 ## Reaching Cotai from Hong Kong and the border

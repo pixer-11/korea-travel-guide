@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: singapore-evo-singapore-2027-with-tekken-world-tour-global-finals
-srcHash: '38180aa0bb8c'
+srcHash: 'f4abcf8e2398'
 title: エボ・シンガポール2027（鉄拳ワールドツアー・グローバルファイナル併催）の日程・チケット・会場ガイド（シンガポール）
 description: エボ・シンガポール2027の会期は1月15日〜17日です。会場はシンガポールのマリーナベイ地区にあるマリーナベイ・サンズ エキスポ&コンベンションセンターです。鉄拳ワールドツアー・グローバルファイナルの初日は1月14日です。
 quickAnswer: エボ・シンガポール2027の会期は1月15日〜17日です。会場はシンガポールのマリーナベイ地区にあるマリーナベイ・サンズ エキスポ&コンベンションセンター（Marina Bay Sands Expo and Convention Centre）です。鉄拳ワールドツアー・グローバルファイナルの初日は1月14日です。チケットとタイムテーブルは主催者のRTSがevosingapore.gg/ticketsで公開しています。最寄りのMRT駅は、サークル線とダウンタウン線が通るベイフロント駅です。

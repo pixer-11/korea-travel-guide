@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau
-srcHash: '6681fba8dcd3'
+srcHash: 'd03df14ae64d'
 title: '2026-2027 FLARE U FANCON TOUR: Where U''RE in Macau：日期、门票与场馆（澳门）'
 description: '2026-2027 FLARE U FANCON TOUR: Where U''RE澳门站的日期为2027年1月16日（星期六），场地是路氹金光大道上澳门伦敦人度假村内的伦敦人剧院（The Londoner Theatre）。'
-quickAnswer: '2026-2027 FLARE U FANCON TOUR: Where U''RE澳门站的日期为2027年1月16日（星期六），场地是路氹金光大道上澳门伦敦人（The Londoner Macao）度假村内的伦敦人剧院（The Londoner Theatre）。本场U''RE粉丝见面会由澳门伦敦人主办，门票与演出详情发布在其官网londonermacao.com的活动页面上。'
+quickAnswer: '2026-2027 FLARE U FANCON TOUR: Where U''RE澳门站的日期为2027年1月16日（星期六），场地是路氹金光大道上澳门伦敦人（The Londoner Macao）度假村内的伦敦人剧院（The Londoner Theatre）。本场FLARE U粉丝见面会由WanXing Entertainment主办，门票通过Cotai Ticketing出售。'
 faq:
   - q: 'FLARE U FANCON: Where U''RE in Macau在什么时间、什么地点举行？'
-    a: 澳门站的日期为2027年1月16日（星期六），场地是路氹金光大道上澳门伦敦人度假村内的伦敦人剧院。
-  - q: U'RE澳门粉丝见面会的门票在哪里出售？
-    a: 主办方澳门伦敦人在其官网londonermacao.com的活动页面上发布购票链接和活动详情，各档票价及粉丝福利也都列在该页面上。
+    a: 开演时间为2027年1月16日（星期六）下午6点，场地是路氹金光大道上澳门伦敦人度假村内的伦敦人剧院。
+  - q: FLARE U澳门粉丝见面会的门票在哪里出售？
+    a: 门票通过Cotai Ticketing出售。主办方WanXing Entertainment在Facebook和微博上公布粉丝福利详情。
   - q: 从香港怎么去伦敦人剧院？
     a: 大多数粉丝会搭乘渡轮到氹仔客运码头或外港客运码头，或者乘巴士经港珠澳大桥入境。之后可换乘金沙度假村的免费穿梭巴士前往澳门伦敦人，剧院就在度假村内。
   - q: 在场馆需要用什么货币？
@@ -20,9 +20,9 @@ faq:
 
 ## 路氹金光大道上的一夜
 
-澳门站排在周六晚上。2026-2027 FLARE U FANCON TOUR: Where U'RE把U'RE带到了伦敦人剧院，澳门站的日期为2027年1月16日。
+澳门站排在周六晚上。2026-2027 FLARE U FANCON TOUR: Where U'RE澳门站由FLARE U演出，场地为伦敦人剧院，开演时间为2027年1月16日下午6点。
 
-粉丝见面会和演唱会不太一样。见面会通常在表演之外穿插访谈、游戏以及与粉丝互动的环节，整晚的氛围更像一场对话，而不是按曲目单唱完了事。本站的具体流程由主办方决定，本文不作任何揣测。
+粉丝见面会和演唱会不太一样。见面会通常在表演之外穿插访谈、游戏以及与粉丝互动的环节，整晚的氛围更像一场对话，而不是按曲目单唱完了事。
 
 ## 伦敦人剧院及其所在建筑
 
@@ -30,15 +30,15 @@ faq:
 
 剧院位于度假村综合体内部，要经由室内走廊前往，而不是从街边直接进入。这一点在1月格外实用。路氹各度假村之间通常靠相连的商场和连廊步行往来，一路都有遮蔽，粉丝愿意的话，整晚都可以待在室内。
 
-## 门票、日期与发布渠道
+## 门票与粉丝福利
 
-本站的主办方是澳门伦敦人，活动信息、购票链接和演出资讯都发布在其官网londonermacao.com的活动页面上。
+本站的主办方是WanXing Entertainment。门票通过Cotai Ticketing出售。
 
 粉丝们通常会留意以下几点：
 
 - **实名与证件**：在本地区举办的K-pop粉丝见面会，门票往往与购票人姓名绑定，所以观众一般会随身携带购票时所用的证件。
-- **粉丝福利**：合影、送别会之类的额外福利由主办方设定，并与门票信息一同列出。
-- **票价**：各档票价以官方售票页面为准，本文不列出。
+- **粉丝福利**：如有合影、送别会之类的额外福利，WanXing Entertainment会在其Facebook和微博账号上公布。
+- **购票上限**：每人每笔交易限购4张门票，Cotai Ticketing有权取消超出限额的订单，包括使用相同姓名、地址或信用卡重复预订的订单。
 
 ## 从香港、珠海和澳门半岛前往路氹
 

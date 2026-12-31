@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kota-kinabalu-kota-kinabalu-marathon
-srcHash: 'dcf65ee40eb7'
+srcHash: '9e539dbe3106'
 title: 'Maratón de Kota Kinabalu: fechas, inscripciones y sede (Kota Kinabalu)'
 description: El Kota Kinabalu Marathon 2027 Powered By JomRun corresponde al domingo 17 de enero de 2027. Su sede es Tapak Dataran Kompleks Sukan Likas, la explanada abierta del Complejo Deportivo de Likas, en Kota Kinabalu.
 quickAnswer: 'La fecha de la edición de 2027 del Kota Kinabalu Marathon 2027 Powered By JomRun es el domingo 17 de enero de 2027. Su sede es Tapak Dataran Kompleks Sukan Likas, la explanada abierta del Complejo Deportivo de Likas (Likas Sports Complex), en Kota Kinabalu. Hay cuatro categorías: 5KM, 10KM, 21.1KM y 42.2KM. Las inscripciones y los dorsales se gestionan a través de la página del evento que el organizador tiene en jomrun.com.'
 faq:
   - q: ¿Cuándo es el Maratón de Kota Kinabalu 2027?
-    a: La fecha de esta edición es el domingo 17 de enero de 2027, en Kota Kinabalu (Sabah).
+    a: La salida es el domingo 17 de enero de 2027 a las 0:15 en Kota Kinabalu (Sabah).
   - q: ¿Dónde está la salida?
     a: El centro de operaciones de la jornada es Tapak Dataran Kompleks Sukan Likas, la explanada abierta del Complejo Deportivo de Likas. El complejo queda al norte del centro de Kota Kinabalu, junto a la bahía de Likas.
   - q: ¿Qué distancias hay?
@@ -20,7 +20,7 @@ faq:
 
 ## Cuatro distancias en un domingo junto a la bahía de Likas
 
-La carrera es el domingo 17 de enero de 2027. Su nombre oficial es Kota Kinabalu Marathon 2027 Powered By JomRun, y la organiza la propia JomRun. Con cuatro categorías, en la zona de salida coinciden desde quienes debutan hasta los corredores de fondo que afrontan la distancia completa:
+La salida es el domingo 17 de enero de 2027 a las 0:15, por lo que los corredores se reúnen en Likas el sábado por la noche. Su nombre oficial es Kota Kinabalu Marathon 2027 Powered By JomRun, y la organiza la propia JomRun. Con cuatro categorías, en la zona de salida coinciden desde quienes debutan hasta los corredores de fondo que afrontan la distancia completa:
 
 - **5KM**: la carrera popular de iniciación
 - **10KM**: una distancia intermedia muy solicitada entre los corredores habituales
@@ -48,7 +48,7 @@ Para quienes vienen de países más frescos, la verdadera prueba suele ser la hu
 
 ## Costumbres del fin de semana de carrera en Kota Kinabalu
 
-Toda la logística depende de una única fuente. En su página del evento en jomrun.com, el organizador publica las inscripciones, los detalles de cada categoría, la información sobre el material y el horario de la carrera. La inscripción se realiza y se paga en línea a través de esa plataforma; no hay mostrador el mismo día.
+ En su página del evento en jomrun.com, el organizador publica las inscripciones, los detalles de cada categoría, la información sobre el material y el horario de la carrera. La inscripción se realiza y se paga en línea a través de esa plataforma; no hay mostrador el mismo día.
 
 Lo que suelen hacer los corredores:
 

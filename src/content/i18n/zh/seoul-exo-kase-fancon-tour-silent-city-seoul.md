@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seoul-exo-kase-fancon-tour-silent-city-seoul
-srcHash: 'd14554eb8da5'
+srcHash: 'e12e42a0b170'
 title: EXO-KaSe粉丝演唱会巡演《SILENT CITY》首尔站：日期、门票与场馆
 description: EXO-KaSe粉丝演唱会巡演《SILENT CITY》首尔站日程为2027年1月8日、9日、10日，场馆为首尔安岩洞的高丽大学Hwajeong Tiger Dome。
 quickAnswer: EXO-KaSe粉丝演唱会巡演《SILENT CITY》首尔站日程为2027年1月8日、9日、10日，场馆为首尔安岩洞的高丽大学Hwajeong Tiger Dome。这三晚是整轮巡演的开场。主办方为SM娱乐，购票信息以其官方公告为准。

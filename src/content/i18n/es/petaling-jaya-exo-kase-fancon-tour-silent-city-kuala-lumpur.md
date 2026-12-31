@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: petaling-jaya-exo-kase-fancon-tour-silent-city-kuala-lumpur
-srcHash: '04213c329e41'
+srcHash: '45ee042c87ed'
 title: 'EXO-KASE Fancon Tour ''SILENT CITY'' en Kuala Lumpur: fecha, entradas y recinto (Petaling Jaya)'
 description: La parada de Kuala Lumpur del EXO-KASE Fancon Tour 'SILENT CITY' tiene fecha del 16 de enero de 2027. El recinto es el Idea Live Arena de Petaling Jaya, ciudad situada justo al oeste del centro de Kuala Lumpur.
 quickAnswer: La parada de Kuala Lumpur del EXO-KASE Fancon Tour 'SILENT CITY' tiene fecha del 16 de enero de 2027. El recinto es el Idea Live Arena de Petaling Jaya, ciudad situada justo al oeste del centro de Kuala Lumpur. Se trata de una velada de concierto para fans con Kai y Sehun, de EXO. Los planos de asientos, los precios de las entradas y las normas de acceso corresponden al organizador de la gira y a su socio de venta de entradas. La mayoría de los seguidores que viajan hasta allí se desplazan en Grab o en la red ferroviaria del valle del Klang y se alojan en Petaling Jaya.
@@ -40,7 +40,7 @@ Eso transforma el ambiente de la sala. Entre canción y canción hay largos rato
 
 Dos elementos distinguen una noche de EXO en Malasia: la barra luminosa y los regalos entre fans.
 
-La barra luminosa oficial de EXO, que el fandom EXO-L apoda Eribong, es el accesorio por excelencia. Se trata de una luz blanca y redondeada con el logotipo del grupo, y dentro del recinto todas juntas forman un único mar blanco. Muchos fans traen la suya de casa; otros la compran en el puesto de productos oficiales.
+La barra luminosa oficial de EXO, que el fandom EXO-L apoda Eribong, es el accesorio por excelencia. Cada barra luminosa tiene una luz blanca y redondeada con el logotipo del grupo. Todas juntas convierten el recinto en un único mar blanco. Muchos fans traen la suya de casa; otros la compran en el puesto de productos oficiales.
 
 La cultura fan del K-pop en Malasia tiene, además, una arraigada costumbre de intercambiar obsequios. Antes de que se abran las puertas, los seguidores se reparten en la cola pequeños artículos hechos por ellos mismos:
 
@@ -64,7 +64,7 @@ Los planos de asientos, las categorías de entradas y los precios corresponden a
 
 Hay varias cuestiones que los fans suelen dejar resueltas antes del día del espectáculo:
 
-- que el nombre de la entrada coincida con el de su documento de identidad, algo que los eventos de K-pop en Malasia exigen con frecuencia
+- que el nombre de la entrada coincida con el de su documento de identidad, ya que las entradas no se pueden modificar ni transferir una vez compradas
 - las normas del recinto sobre cámaras, pancartas y tamaño de las barras luminosas
 - las formas de pago que admite el puesto de productos oficiales
 

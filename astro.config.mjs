@@ -631,6 +631,12 @@ export function regionRedirects() {
     ['tashkent-caravan', 'tashkent-restaurant-caravan'],
     ['dubai-nobu-the-link-one-za-abeel', 'dubai-nobu-one-za-abeel'],
     ['istanbul-kinu-cafe', 'istanbul-kinu'],
+    // One event told twice under two names, each time with two different dates or
+    // acts (31 Dec, found by comparing every pair of upcoming events in one city).
+    // No Google record for either half: the guide with the confirmed facts stays.
+    ['hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts', 'hong-kong-gareth-t-coliseum-live-2027'],
+    ['new-taipei-city-taiwan-lantern-festival-new-taipei-pingxi-sky-lantern-festival', 'new-taipei-pingxi-sky-lantern-festival'],
+    ['hong-kong-boynextdoor-knock-on-vol-2-tour', 'hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule

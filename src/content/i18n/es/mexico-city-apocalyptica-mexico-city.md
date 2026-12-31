@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mexico-city-apocalyptica-mexico-city
-srcHash: '439e32636f6e'
+srcHash: 'cea8db66f582'
 title: 'Apocalyptica en Ciudad de México: fechas, boletos y recinto (Ciudad de México)'
 description: Apocalyptica ofrece en Ciudad de México un concierto el sábado 16 de enero de 2027 por la noche, en el Auditorio Nacional, sobre Paseo de la Reforma y junto al Bosque de Chapultepec.
 quickAnswer: Apocalyptica ofrece en Ciudad de México un concierto el sábado 16 de enero de 2027 por la noche, en el Auditorio Nacional, sobre Paseo de la Reforma y junto al Bosque de Chapultepec. La estación de Metro más cercana es Auditorio, de la Línea 7, a pocos pasos de la sala. El calendario de eventos aparece en el sitio oficial del recinto, auditorio.com.mx.
 faq:
   - q: ¿Cuándo y dónde toca Apocalyptica en Ciudad de México?
-    a: La fecha es el sábado 16 de enero de 2027. El recinto es el Auditorio Nacional, en Paseo de la Reforma 50, junto al Bosque de Chapultepec, en la alcaldía Miguel Hidalgo.
+    a: La cita es el sábado 16 de enero de 2027 a las 20:00. El recinto es el Auditorio Nacional, en Paseo de la Reforma 50, junto al Bosque de Chapultepec, en la alcaldía Miguel Hidalgo.
   - q: ¿Dónde se publican los boletos y los horarios?
-    a: El Auditorio Nacional publica su calendario de eventos y los enlaces para comprar boletos en su sitio, auditorio.com.mx. Los horarios de apertura de puertas y de inicio del concierto figuran en la página de venta del evento.
+    a: 'El Auditorio Nacional publica su calendario de eventos y los enlaces para comprar boletos en su sitio, auditorio.com.mx. Hora de inicio del concierto: 20:00.'
   - q: ¿Cuál es la estación de Metro más cercana al Auditorio Nacional?
     a: La estación Auditorio, de la Línea 7 (la línea naranja), queda a unos minutos a pie de la entrada. La estación Chapultepec, de la Línea 1, obliga a caminar más, bordeando el parque.
   - q: ¿Qué clima hace en Ciudad de México en enero?
@@ -26,7 +26,7 @@ Tres décadas después, el grupo es una banda de metal en toda regla, con bater�
 
 ## La fecha y la sala
 
-En Ciudad de México, la fecha es el sábado 16 de enero de 2027 y el recinto es el Auditorio Nacional. El edificio se encuentra en Paseo de la Reforma 50, en la alcaldía Miguel Hidalgo. Está junto al Campo Marte, en el límite del Bosque de Chapultepec.
+El concierto de Ciudad de México es el sábado 16 de enero de 2027 a las 20:00 en el Auditorio Nacional. El edificio se encuentra en Paseo de la Reforma 50, en la alcaldía Miguel Hidalgo. Está junto al Campo Marte, en el límite del Bosque de Chapultepec.
 
 El Auditorio Nacional es la principal sala techada de la ciudad para los grandes conciertos. Caben en él unas 10,000 personas, repartidas entre una platea muy inclinada y varios niveles superiores escalonados. Esa inclinación es precisamente su virtud: incluso desde los asientos más altos se ve el escenario desde arriba, sin un mar de cabezas por delante. Le sienta bien a una banda cuyo dramatismo consiste en ver cuatro brazos moviendo el arco al unísono.
 
@@ -52,7 +52,7 @@ A quienes llegaron en avión esa misma semana, la altitud los toma por sorpresa:
 
 ## Dentro del Auditorio, como un local
 
-Quienes conocen bien esta sala llegan con el boleto en el celular y casi nada más. En las puertas se revisan las bolsas de forma rutinaria, y cualquier bulto grande retrasa la fila.
+Quienes conocen bien esta sala llegan con el boleto en el celular y casi nada más. En las puertas se revisan las bolsas de forma rutinaria. Antes de entrar a la sala, hay que dejar las mochilas, las maletas y las carriolas en el guardarropa gratuito del recinto.
 
 Algunas costumbres que vale la pena imitar:
 
@@ -63,7 +63,7 @@ Algunas costumbres que vale la pena imitar:
 
 Hablar español ayuda, aunque no es imprescindible. Con un «¿Dónde está la sección…?» le indicarán la escalera correcta.
 
-## Antes del bis: Chapultepec y Polanco
+## Antes del concierto: Chapultepec y Polanco
 
 Como la sala se encuentra a la entrada del parque más grande de la ciudad, es fácil convertir el concierto en un día completo. Los sábados el parque se llena de familias, de modo que los senderos conservan su animación hasta el anochecer.
 

@@ -41,7 +41,7 @@ heroImage:
     'y': 43
     top: 40
     bottom: 46
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.ticketmaster.sg
 ---
@@ -54,7 +54,7 @@ This stop belongs to the Westlife 25 tour, which marks a quarter century since t
 
 ## Twenty-five years of key changes
 
-Westlife formed in Sligo and broke through in 1999 with "Swear It Again". A run of UK number ones followed. Shane Filan, Mark Feehily, Kian Egan and Nicky Byrne make up the current line-up. Brian McFadden left in 2004, and the four reunited in 2018 after a long break.
+Westlife formed in Sligo and broke through in 1999 with "Swear It Again". A run of UK number ones followed. Brian McFadden left in 2004, and Shane Filan, Mark Feehily, Kian Egan and Nicky Byrne reunited in 2018 after a long break. Filan, Egan and Byrne perform on this tour, which Feehily misses for health reasons.
 
 An anniversary tour invites a catalogue that runs deep. These are the songs people mean when they say Westlife:
 
@@ -69,7 +69,7 @@ The running order is the band's business, so nobody can promise any one song. A 
 
 ## Seats, tickets and the seat map
 
-Tickets come through the organiser's official ticketing partner. The seat map for each night and the category names sit on that ticketing page. Singapore Indoor Stadium wraps its tiered seating around a flat arena floor, so the stage normally fills one end of the hall. Seats in the side blocks of the lower tier give a sharper angle but stay close.
+Tickets come through the organiser's official ticketing partner. Children under five cannot enter. The seat map for each night and the category names sit on that ticketing page. Singapore Indoor Stadium wraps its tiered seating around a flat arena floor, so the stage normally fills one end of the hall. Seats in the side blocks of the lower tier give a sharper angle but stay close.
 
 The upper tier is steep. That steepness is good news for sightlines, since the heads in front of you sit well below your eye line. Fans who buy across more than one night usually pick a different side each time.
 
@@ -89,7 +89,7 @@ The hardest part of the night is the exit. Thousands of people leave at once, an
 - Wait out the rush over a drink or a late supper.
 - Walk a few streets away before calling a car, rather than queuing at the main pick-up point.
 
-Singapore is close to cashless. Contactless bank cards and phone wallets work at the MRT gates, so nobody needs a fare card. Food stalls and bars around the Sports Hub generally take cards too. Tipping is not expected anywhere here. The venue's site lists the bag rules and banned items, and professional cameras are usually on that list.
+Singapore is close to cashless. Contactless bank cards and phone wallets work at the MRT gates, so nobody needs a fare card. Food stalls and bars around the Sports Hub generally take cards too. Tipping is not expected anywhere here. Bags larger than 35 × 20 × 30 cm are banned, and professional cameras are usually on the list of banned items too.
 
 ## Before and after, around the Sports Hub
 

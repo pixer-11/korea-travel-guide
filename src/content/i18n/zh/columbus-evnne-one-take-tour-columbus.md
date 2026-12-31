@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: columbus-evnne-one-take-tour-columbus
-srcHash: '74b3f76ca320'
+srcHash: '64432d3aaa1b'
 title: EVNNE “ONE TAKE”巡演哥伦布站：日期、门票与场馆（哥伦布）
 description: EVNNE “ONE TAKE”巡演哥伦布站：这支K-pop男团在俄亥俄州哥伦布的演出日期为2027年1月17日，场馆为The KING of CLUBS。本场是其北美巡演中的一站。
 quickAnswer: EVNNE “ONE TAKE”巡演哥伦布站：这支K-pop男团在俄亥俄州哥伦布的演出日期为2027年1月17日，场馆为The KING of CLUBS。本场是其北美巡演中的一站。门票通过巡演主办方和场馆官方页面发售。这是一场俱乐部演出，不设体育馆式的座位。
@@ -22,7 +22,7 @@ faq:
 
 哥伦布站的演出日期为2027年1月17日（星期日），场馆为俄亥俄州哥伦布的The KING of CLUBS。本场是EVNNE北美“ONE TAKE”巡演中的一站。
 
-EVNNE是Jellyfish娱乐（Jellyfish Entertainment）旗下的男团，不少粉丝最早是在Mnet选秀节目《Boys Planet》中认识这几位成员的。与体育馆巡演相比，俱乐部演出能让你离舞台近得多。全场观众同在一片站区，也都面临同样的视线遮挡问题。
+EVNNE是Jellyfish娱乐（Jellyfish Entertainment）旗下的男团，不少粉丝最早是在Mnet选秀节目《Boys Planet》中认识这几位成员的。与体育馆巡演相比，俱乐部演出能让你离舞台近得多。场内分为几个高低不同的台阶式区域。
 
 ## 门票与The KING of CLUBS的场地
 

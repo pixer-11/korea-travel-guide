@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tokyo-tokyo-skytree
-srcHash: 'a091bca00f65'
+srcHash: '90b34bb99d32'
 title: 'Tokyo Skytree: Guía de viaje (4,4★)'
-description: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m. 4,4★ (123.667 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m. Los fines de semana se llena entre las 12:00 y las 20:00, así que conviene ir a primera hora entre semana o por la noche, después de las 20:00, para ver la ciudad iluminada sin aglomeraciones. Reserva las entradas con horario fijado online con antelación, ya que se trata de una de las atracciones más visitadas de Tokio.'
+description: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m.'
+quickAnswer: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m. Los fines de semana se llena entre las 12:00 y las 20:00, así que conviene ir justo a la apertura entre semana o llegar después de las 20:00 y antes de la última entrada, a las 21:00, para ver la ciudad iluminada sin aglomeraciones. Reserva las entradas con horario fijado online con antelación, ya que se trata de una de las atracciones más visitadas de Tokio.'
 faq:
   - q: ¿Cuál es el mejor momento para visitar el Tokyo Skytree y evitar las aglomeraciones?
-    a: Las mañanas entre semana, justo a la apertura a las 10:00, son el momento más tranquilo. Los fines de semana, conviene llegar antes de las 9:00 o después de las 20:00, evitando la franja de las 12:00 a las 20:00, cuando la afluencia alcanza su punto máximo.
+    a: El momento más tranquilo es justo a la apertura entre semana, que suele ser a las 10:00. Los fines de semana, conviene llegar a la apertura, a las 9:00, o después de las 20:00 y antes de la última entrada, a las 21:00. Evita la franja de las 12:00 a las 20:00, cuando la afluencia alcanza su punto máximo.
   - q: ¿Cómo se llega al Tokyo Skytree?
     a: Se puede tomar la línea Tobu Skytree hasta la estación de Tokyo Skytree, situada justo debajo de la torre, o bien la línea Hanzomon, la línea Toei Asakusa o la línea Keisei Oshiage hasta la estación de Oshiage, conectada con la torre por un pasaje subterráneo.
   - q: ¿Conviene reservar las entradas con antelación?
@@ -28,9 +28,9 @@ En un día despejado se distingue el monte Fuji hacia el oeste y se puede seguir
 
 ## Horarios y el mejor momento para ir
 
-La torre abre a las 10:00 de lunes a viernes y a las 9:00 los fines de semana, y cierra todos los días a las 22:00. Esa hora extra de apertura en fin de semana importa menos que el patrón de afluencia: el tramo de mayor afluencia los sábados y domingos va de las 12:00 a las 20:00.
+La torre suele abrir a las 10:00 de lunes a viernes y a las 9:00 los fines de semana, y cierra a las 22:00, con última entrada a las 21:00. Los días festivos puede aplicarse el horario de fin de semana. Esa hora extra de apertura en fin de semana importa menos que el patrón de afluencia: el tramo de mayor afluencia los sábados y domingos va de las 12:00 a las 20:00.
 
-Si es posible, conviene ir justo a la apertura entre semana, cuando la calma se mantiene durante todo el día, o los fines de semana por la mañana antes de las 9:00, antes de que se formen las aglomeraciones. Por las tardes, después de las 20:00, también baja la afluencia, y es entonces cuando el mirador pasa de la neblina diurna a un horizonte iluminado, un momento que merece la pena planificar en lugar de dejarlo al azar.
+Si es posible, conviene ir justo a la apertura entre semana, el momento más tranquilo del día, o a la apertura de las 9:00 los fines de semana, antes de que se formen las aglomeraciones. Después de las 20:00 también baja la afluencia y, desde el mirador, la neblina del día da paso al perfil iluminado de la ciudad. La última entrada es a las 21:00.
 
 ## Cómo llegar
 

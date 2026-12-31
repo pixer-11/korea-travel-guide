@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mexico-city-bosque-de-chapultepec
-srcHash: 'af37d97aca12'
+srcHash: '99a3c4242db2'
 title: 'Bosque de Chapultepec: guía de viaje de Ciudad de México (4.7★)'
-description: En la alcaldía Miguel Hidalgo de Ciudad de México se extiende el Bosque de Chapultepec, un parque boscoso de 686 hectáreas que abre de martes a domingo de 5am a 6pm y cierra los lunes. Con 4.7★ (269,411 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
-quickAnswer: En la alcaldía Miguel Hidalgo de Ciudad de México se extiende el Bosque de Chapultepec, un parque boscoso de 686 hectáreas. Abre de martes a domingo de 5am a 6pm y cierra los lunes. Todos los días, la hora más tranquila es entre las 7am y las 8am. Los fines de semana la afluencia es intensa de 10am a 6pm, así que conviene llegar temprano y visitar primero el castillo o el Museo Nacional de Antropología.
+description: En las alcaldías Miguel Hidalgo y Álvaro Obregón de Ciudad de México se extiende el Bosque de Chapultepec, un parque boscoso de 866.37 hectáreas. Los lunes solo cierra la Primera Sección. Con 4.7★ (269,411 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
+quickAnswer: En las alcaldías Miguel Hidalgo y Álvaro Obregón de Ciudad de México se extiende el Bosque de Chapultepec, un parque boscoso de 866.37 hectáreas. Los lunes solo cierra la Primera Sección. La hora más tranquila es entre las 7am y las 8am. Según el horario del fideicomiso del parque, la Primera Sección abre de martes a domingo de 6am a 5pm y las otras tres secciones están abiertas las 24 horas del día. Los fines de semana la afluencia es intensa desde las 10am y durante toda la tarde, así que conviene llegar temprano y visitar primero el castillo o el Museo Nacional de Antropología.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Bosque de Chapultepec?
-    a: Entre las 7am y las 8am, tanto entre semana como en fin de semana. Los sábados y domingos hay mucha gente de 10am a 6pm, por lo que llegar temprano marca una gran diferencia.
+    a: Entre las 7am y las 8am, de martes a domingo en la Primera Sección y todos los días en las demás. Los sábados y domingos hay mucha gente desde las 10am y durante toda la tarde, por lo que llegar temprano marca una gran diferencia.
   - q: ¿El Bosque de Chapultepec abre los lunes?
-    a: 'No: los lunes el parque permanece cerrado. Abre de martes a domingo de 5am a 6pm. El castillo y la mayoría de los museos del interior también cierran los lunes.'
+    a: Sí, la Segunda, la Tercera y la Cuarta Sección están abiertas las 24 horas del día, incluidos los lunes. La Primera Sección, el castillo y la mayoría de los museos cierran los lunes. Los horarios oficiales de la Primera Sección difieren, pues uno indica de 6am a 5pm y otro de 5am a 6pm, así que lo más seguro es emprender el camino hacia la salida antes de las 5pm.
   - q: ¿Cuál es la estación de Metro más cercana?
     a: La estación Chapultepec, de la Línea 1, lo deja al pie del cerro del castillo. Si va al Museo Nacional de Antropología, tome la Línea 7 hasta Auditorio.
   - q: ¿Cuánto tiempo necesito?
@@ -20,7 +20,7 @@ faq:
 
 ## Un bosque coronado por un castillo
 
-Chapultepec es enorme. En sus 686 hectáreas caben un zoológico, un lago, un castillo en lo alto de un cerro y algunos de los museos más importantes de México. Su nombre, de origen náhuatl, significa «cerro del chapulín», en alusión al promontorio rocoso de la Primera Sección.
+Chapultepec es enorme. En sus 866.37 hectáreas caben un zoológico, un lago, un castillo en lo alto de un cerro y algunos de los museos más importantes de México. Su nombre, de origen náhuatl, significa «cerro del chapulín», en alusión al promontorio rocoso de la Primera Sección.
 
 Los senderos pavimentados avanzan bajo viejos ahuehuetes, el árbol nacional de México. A lo largo de los andadores principales se instalan vendedores de botanas, globos y juguetes. Por el límite norte pasa el Paseo de la Reforma, cuyo tráfico se oye entre los árboles incluso desde dentro del parque.
 
@@ -45,7 +45,7 @@ Muy cerca hay dos museos más pequeños:
 - **Museo de Arte Moderno**: pintura mexicana del siglo XX, con obras de Frida Kahlo y Remedios Varo, entre otros
 - **Museo Tamayo**: un edificio de concreto dedicado al arte contemporáneo internacional
 
-Como cada museo tiene su propio horario, consúltelos por separado antes de ir. La mayoría cierra los lunes, igual que el parque.
+Como cada museo tiene su propio horario, consúltelos por separado antes de ir. La mayoría cierra los lunes, igual que la Primera Sección.
 
 ## El lago, el zoológico y las secciones más alejadas
 
@@ -55,14 +55,14 @@ Casi todos los visitantes se quedan en la Primera Sección, pero hacia el oeste 
 
 ## Cómo esquivar las multitudes del fin de semana en Chapultepec
 
-Aquí lo decisivo es el horario. El parque está más tranquilo entre las 7am y las 8am, sea día laborable o fin de semana. A esa hora los senderos son de los corredores y los andadores principales están casi vacíos. Los sábados y domingos, procure no llegar después de las 10am: desde entonces y hasta el cierre a las 6pm hay mucha gente en los senderos, en el embarcadero y en la rampa del castillo.
+Aquí lo decisivo es el horario. El parque está más tranquilo entre las 7am y las 8am, de martes a domingo en la Primera Sección y todos los días en las demás. A esa hora los senderos son de los corredores y los andadores principales están casi vacíos. Los sábados y domingos, procure no llegar después de las 10am: desde entonces y durante toda la tarde hay mucha gente en los senderos, en el embarcadero y en la rampa del castillo.
 
 Algunas costumbres prácticas le serán de ayuda:
 
-- **Evite los lunes.** Cierran el parque, el castillo y la mayoría de los museos.
+- **Tenga en cuenta los cierres de los lunes.** La Primera Sección, el castillo y la mayoría de los museos cierran los lunes. La Segunda, la Tercera y la Cuarta Sección están abiertas las 24 horas del día, todos los días.
 - **Empiece por lo más concurrido.** Llegue al castillo o al Museo de Antropología a la hora de apertura y, cuando aumente la afluencia, diríjase al lago o a las secciones más alejadas.
 - **Lleve efectivo en pesos y en billetes pequeños** para los vendedores y los puestos de lanchas. Los grandes museos suelen aceptar tarjeta.
-- **Esté pendiente de la hora.** El parque cierra a las 6pm y el personal empieza a encaminar a la gente hacia las salidas antes de esa hora.
+- **Esté pendiente de la hora.** Según el horario del fideicomiso del parque, la Primera Sección cierra a las 5pm, así que empiece a caminar hacia la salida antes de esa hora.
 - **Pregunte el camino en español.** Con un «¿Dónde está el castillo?» le indicarán la subida al cerro.
 
 ## Cómo llegar a Chapultepec

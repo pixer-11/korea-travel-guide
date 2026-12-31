@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: macau-82major-macau-concert
-srcHash: 'f48c1183b72e'
+srcHash: '68bce99f7305'
 title: 82Major澳门演唱会：日期、门票与场馆（澳门）
 description: '82Major澳门演唱会“82CLUB: out of control in MACAU”的演出日期为2027年1月16日，场馆为澳门路氹的新濠影汇综艺馆。'
-quickAnswer: '82Major澳门演唱会“82CLUB: out of control in MACAU”的演出日期为2027年1月16日，场馆为澳门路氹的新濠影汇综艺馆。主办方Great M Entertainment通过官方渠道发布购票链接和演出详情。从澳门各客运码头和口岸出发，大多数歌迷都搭乘度假村的免费穿梭巴士前往新濠影汇。'
+quickAnswer: '82Major澳门演唱会“82CLUB: out of control in MACAU”的演出日期为2027年1月16日，场馆为澳门路氹的新濠影汇综艺馆。主办方WanXing Entertainment通过官方渠道发布购票链接和演出详情。从澳门各客运码头和口岸出发，大多数歌迷都搭乘度假村的免费穿梭巴士前往新濠影汇。'
 faq:
   - q: 82Major澳门演唱会的时间和地点是？
-    a: '演出日期为2027年1月16日，场馆为澳门路氹的新濠影汇综艺馆，演出名称为“82CLUB: out of control in MACAU”。'
+    a: '开演时间为2027年1月16日下午5点，场馆为澳门路氹的新濠影汇综艺馆，演出名称为“82CLUB: out of control in MACAU”。'
   - q: 演唱会由谁主办？门票信息在哪里发布？
-    a: 主办方是82Major所属的经纪公司Great M Entertainment，购票链接和演出信息均通过其官方渠道发布。
+    a: 主办方是WanXing Entertainment。门票通过大麦、澳门新濠影汇、Trip和携程出售。
   - q: 从香港怎么去新濠影汇？
     a: 大多数歌迷会搭快船到氹仔客运码头或外港客运码头，或乘巴士经港珠澳大桥入境，再换乘新濠影汇的免费穿梭巴士直达度假村。
   - q: 歌迷一般住在哪里？
@@ -20,7 +20,7 @@ faq:
 
 ## 路氹的一夜82CLUB
 
-本场演出是82Major的个人演唱会“82CLUB: out of control in MACAU”，演出日期为2027年1月16日，场馆为路氹金光大道上的新濠影汇综艺馆（Studio City Event Center）。主办方Great M Entertainment正是这支组合所属的韩国经纪公司。
+本场演出是82Major的个人演唱会“82CLUB: out of control in MACAU”，开演时间为2027年1月16日下午5点，场馆为路氹金光大道上的新濠影汇综艺馆（Studio City Event Center）。主办方是WanXing Entertainment，Great M Entertainment是这支组合所属的韩国经纪公司。
 
 组合名取自韩国的国际电话区号+82。从香港、中国内地乃至更远地方专程赶来的歌迷，只为在澳门共度一晚，这个名字与这样一场演出可谓十分契合。
 
@@ -32,7 +32,7 @@ faq:
 
 - **场馆**：新濠影汇综艺馆，澳门路氹
 - **日期**：2027年1月16日
-- **主办方**：Great M Entertainment
+- **主办方**：WanXing Entertainment
 - **演出名称**：82CLUB: out of control in MACAU
 
 ## 从香港及口岸前往路氹

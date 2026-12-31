@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-westlife-25-the-anniversary-world-tour
-srcHash: '2cfb58341232'
+srcHash: 'b882e4abd86c'
 title: 'Westlife 25: The Anniversary World Tour en Singapur: fechas, entradas y recinto'
 description: 'Westlife 25: The Anniversary World Tour tiene en Singapur las fechas del 16, 17 y 18 de enero de 2027. Las entradas corresponden a las tres noches en el Singapore Indoor Stadium, situado en Kallang.'
 quickAnswer: 'Las fechas de Westlife 25: The Anniversary World Tour en Singapur son el 16, el 17 y el 18 de enero de 2027. Las entradas corresponden a las tres noches en el Singapore Indoor Stadium, en Kallang. La tercera noche se sumó después de las dos primeras. La estación Stadium de la línea Circle (Circle Line) del MRT da servicio al recinto. En su web oficial, el organizador publica los enlaces de venta y los horarios de los conciertos.'
@@ -26,7 +26,7 @@ Esta parada forma parte de la gira Westlife 25, con la que el grupo irlandés co
 
 ## Veinticinco años de cambios de tonalidad
 
-Westlife se formó en Sligo y saltó a la fama en 1999 con «Swear It Again», al que siguió una serie de números uno en el Reino Unido. La formación actual la integran Shane Filan, Mark Feehily, Kian Egan y Nicky Byrne. Brian McFadden abandonó el grupo en 2004, y los cuatro restantes volvieron a reunirse en 2018 tras un largo paréntesis.
+Westlife se formó en Sligo y saltó a la fama en 1999 con «Swear It Again», al que siguió una serie de números uno en el Reino Unido. Brian McFadden abandonó el grupo en 2004, y Shane Filan, Mark Feehily, Kian Egan y Nicky Byrne volvieron a reunirse en 2018 tras un largo paréntesis. La formación de esta gira la integran Filan, Egan y Byrne, ya que Feehily no participa por motivos de salud.
 
 Una gira de aniversario se presta a recorrer a fondo un repertorio extenso. Cuando alguien piensa en Westlife, piensa en estas canciones:
 
@@ -41,7 +41,7 @@ El orden del repertorio lo decide el grupo, así que nadie puede garantizar que 
 
 ## Asientos, entradas y plano de la sala
 
-Las entradas se venden a través de la plataforma oficial con la que trabaja el organizador. En esa misma página figuran el plano de asientos de cada noche y los nombres de las categorías. En el Singapore Indoor Stadium, las gradas escalonadas rodean una pista plana, de modo que el escenario suele ocupar uno de los extremos de la sala. Desde los sectores laterales de la grada inferior el ángulo de visión es más oblicuo, pero se está cerca.
+Las entradas se venden a través de la plataforma oficial con la que trabaja el organizador. Los menores de cinco años no pueden entrar. En esa misma página figuran el plano de asientos de cada noche y los nombres de las categorías. En el Singapore Indoor Stadium, las gradas escalonadas rodean una pista plana, de modo que el escenario suele ocupar uno de los extremos de la sala. Desde los sectores laterales de la grada inferior el ángulo de visión es más oblicuo, pero se está cerca.
 
 La grada superior tiene mucha pendiente, algo que favorece la visibilidad, ya que las cabezas de delante quedan muy por debajo de la línea de los ojos. Quienes compran entradas para más de una noche suelen elegir un lado distinto cada vez.
 
@@ -61,7 +61,7 @@ Lo más complicado de la noche es salir. Miles de personas se marchan a la vez y
 - Dejar pasar la avalancha tomando algo o cenando tarde.
 - Alejarse unas cuantas calles antes de pedir un coche, en lugar de hacer cola en el punto de recogida principal.
 
-En Singapur apenas se usa el efectivo. En los tornos del MRT se puede pagar con tarjeta bancaria sin contacto o con el monedero del móvil, así que no hace falta ninguna tarjeta de transporte. Los puestos de comida y los bares de los alrededores del Sports Hub también suelen aceptar tarjeta. Aquí no se espera propina en ningún sitio. La web del recinto detalla las normas sobre bolsos y los objetos prohibidos, entre los que suelen figurar las cámaras profesionales.
+En Singapur apenas se usa el efectivo. En los tornos del MRT se puede pagar con tarjeta bancaria sin contacto o con el monedero del móvil, así que no hace falta ninguna tarjeta de transporte. Los puestos de comida y los bares de los alrededores del Sports Hub también suelen aceptar tarjeta. Aquí no se espera propina en ningún sitio. Está prohibido entrar con bolsos de más de 35 × 20 × 30 cm, y las cámaras profesionales también suelen figurar en la lista de objetos prohibidos.
 
 ## Antes y después, en torno al Sports Hub
 

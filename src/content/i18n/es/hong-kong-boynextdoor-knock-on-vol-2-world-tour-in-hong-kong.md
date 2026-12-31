@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong
-srcHash: '5d338c36cf2d'
+srcHash: 'e29410e67807'
 title: 'BOYNEXTDOOR - KNOCK ON Vol.2 World Tour en Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: La gira BOYNEXTDOOR - KNOCK ON Vol.2 World Tour llega a Hong Kong los días 16 y 17 de enero de 2027, con dos conciertos en el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong.
-quickAnswer: Las fechas de BOYNEXTDOOR - KNOCK ON Vol.2 World Tour en Hong Kong son el 16 y el 17 de enero de 2027, en el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, recinto situado junto al Aeropuerto Internacional de Hong Kong. Las entradas y el programa del evento figuran en asiaworld-expo.com. Para llegar, lo más cómodo es el Airport Express del MTR, cuya última parada es la estación AsiaWorld-Expo, a un paso de los pabellones.
+quickAnswer: Las fechas de BOYNEXTDOOR - KNOCK ON Vol.2 World Tour en Hong Kong son el 16 y el 17 de enero de 2027, en el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, recinto situado junto al Aeropuerto Internacional de Hong Kong. Cityline gestiona la venta de entradas y el programa del evento figura en asiaworld-expo.com. Para llegar, lo más cómodo es el Airport Express del MTR, cuya última parada es la estación AsiaWorld-Expo, a un paso de los pabellones.
 faq:
   - q: ¿Cuándo y dónde es el concierto KNOCK ON Vol.2 de BOYNEXTDOOR en Hong Kong?
-    a: Hay dos funciones, el 16 y el 17 de enero de 2027. El escenario es el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, en la isla de Chek Lap Kok, junto al Aeropuerto Internacional de Hong Kong.
+    a: Las dos funciones son el sábado 16 de enero de 2027 a las 18:00 y el domingo 17 de enero a las 17:00. El escenario es el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, en la isla de Chek Lap Kok, junto al Aeropuerto Internacional de Hong Kong.
   - q: ¿Dónde se publican las entradas y los horarios?
-    a: En la página del evento que el AsiaWorld-Expo tiene en asiaworld-expo.com, donde aparecen los enlaces de venta, el programa y las normas de acceso del recinto.
+    a: En la página del evento que el AsiaWorld-Expo tiene en asiaworld-expo.com figuran los enlaces de venta de Cityline, el programa y las normas de acceso del recinto. Para entrar hace falta la entrada física del concierto. La confirmación de la reserva por sí sola no basta.
   - q: ¿Cómo se llega al AsiaWorld-Expo en transporte público?
     a: Desde las estaciones de Hong Kong, Kowloon o Tsing Yi, el Airport Express del MTR lleva hasta su última parada, la estación AsiaWorld-Expo, contigua a los pabellones. Otra opción es tomar la línea Tung Chung del MTR hasta Tung Chung y continuar en autobús o taxi.
   - q: ¿Dónde suelen alojarse los fans?
@@ -26,9 +26,9 @@ Este recinto es el Hall 1 del AsiaWorld-Expo, un enorme complejo de exposiciones
 
 ## Dónde consultar entradas y horarios
 
-La página oficial del evento la gestiona el propio AsiaWorld-Expo en asiaworld-expo.com. Allí se publican los enlaces de venta, el programa y las normas de acceso del recinto. Los horarios y los planos de asientos proceden de esa página, no de las cuentas de fans.
+La página oficial del evento la gestiona el propio AsiaWorld-Expo en asiaworld-expo.com. Allí se publican los enlaces de venta, el programa y las normas de acceso del recinto. La hora de inicio del concierto del sábado es a las 18:00 y la del domingo a las 17:00.
 
-Con dos fechas en el calendario, cada noche es un concierto independiente con su propia entrada. En las giras por grandes recintos es habitual ver a fans con entradas para ambas noches, mientras el resto de la fila suele dedicarse a intercambiar fotocartas.
+Con dos fechas en el calendario, cada noche es un concierto independiente con su propia entrada. La edad mínima para acceder a la zona de asientos es de tres años. Para volver a entrar después de salir hacen falta una ficha de reingreso y la entrada original. En las giras por grandes recintos es habitual ver a fans con entradas para ambas noches, mientras el resto de la fila suele dedicarse a intercambiar fotocartas.
 
 ## Cómo salir de Chek Lap Kok después del bis
 
@@ -39,7 +39,7 @@ La verdadera logística empieza al terminar el concierto: el AsiaWorld-Expo qued
 - **Alojarse cerca:** el Hong Kong SkyCity Marriott está justo al lado del AsiaWorld-Expo, el Regal Airport Hotel comunica con la terminal y en Tung Chung hay más opciones en torno a Citygate.
 - **Taxis:** los de Lantau son de color azul. Los taxis rojos urbanos también aceptan servicios en esta zona, y en las paradas se forman largas colas.
 
-Dentro del recinto, las filas para comprar productos oficiales se forman mucho antes de la apertura de puertas, y muchos fans pasan allí toda la tarde. Lo habitual es llevar la barra luminosa oficial. Las normas sobre bolsos y cámaras las fija el recinto, y el personal las aplica en los controles de entrada.
+Dentro del recinto, las filas para comprar productos oficiales se forman mucho antes de la apertura de puertas, y muchos fans pasan allí toda la tarde. Lo habitual es llevar la barra luminosa oficial. No se permite entrar en el pabellón con objetos de más de 38 × 30 × 20 cm, paraguas largos ni cámaras digitales o instantáneas.
 
 ## Un día en Lantau para completar el viaje
 

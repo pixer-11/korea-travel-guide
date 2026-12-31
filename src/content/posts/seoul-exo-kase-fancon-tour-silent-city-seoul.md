@@ -70,7 +70,7 @@ The building is a mid-sized indoor arena, a regular stop for K-pop fan meetings 
 Entry at Korean fan events follows a set routine. Fans who know it move through faster.
 
 - **ID matching:** staff at SM fan events usually check that the ticket holder's name matches a passport or Korean ID. Most international fans carry their passport.
-- **Sound check:** VIP tickets include a sound check before the show. Everyone then leaves the hall and comes back in for the concert.
+- **Soundcheck access:** part of the VIP tickets. The hall is cleared afterwards, and ticket holders come back in for the concert.
 - **Lightstick:** EXO's official lightstick, nicknamed the Eribong, is the one fans hold up. The official lightsticks can pair with the show's control system for synced colours.
 - **Merch:** official merchandise booths usually open hours before doors. On Korean tour days, the merch line is often longer than the entry queue.
 - **Fan chants:** Korean fans shout the members' names and chant over set parts of the songs. Many international fans learn the chants from fan-made guides beforehand.

@@ -35,9 +35,9 @@ tags:
 quickAnswer: 'Apocalyptica Mexico City is a Saturday night show: January 16, 2027, at Auditorio Nacional on Paseo de la Reforma, on the edge of Bosque de Chapultepec. The closest Metro station is Auditorio on Line 7, a short walk from the hall. The venue''s own site, auditorio.com.mx, carries its event calendar.'
 faq:
   - q: When and where is Apocalyptica in Mexico City?
-    a: The date is Saturday, January 16, 2027, and the venue is Auditorio Nacional, Paseo de la Reforma 50, beside Bosque de Chapultepec in the Miguel Hidalgo borough.
+    a: The date is Saturday, January 16, 2027 at 8pm, and the venue is Auditorio Nacional, Paseo de la Reforma 50, beside Bosque de Chapultepec in the Miguel Hidalgo borough.
   - q: Where are tickets and show times listed?
-    a: Auditorio Nacional lists its event calendar and ticket links on its site, auditorio.com.mx. Door and show times appear on the event's ticket listing.
+    a: Auditorio Nacional lists its event calendar and ticket links on its site, auditorio.com.mx. The show starts at 8pm.
   - q: What is the nearest Metro station to Auditorio Nacional?
     a: Auditorio station on Metro Line 7 (orange line), a few minutes' walk from the entrance. Chapultepec station on Line 1 is a longer walk along the park.
   - q: What is the weather like for a January concert in Mexico City?
@@ -49,7 +49,7 @@ draft: false
 eventOrganizer:
   name: OCESA
   url: https://www.ocesa.com.mx/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Four cellos at 2,240 metres
@@ -60,7 +60,7 @@ Three decades on, the band is a full metal act with drums, original songs and gu
 
 ## The date and the hall
 
-The Mexico City date is Saturday, January 16, 2027, and the venue is Auditorio Nacional. The building stands at Paseo de la Reforma 50, in the Miguel Hidalgo borough. It stands beside Campo Marte, on the edge of Bosque de Chapultepec.
+The Mexico City show starts at 8pm on Saturday, January 16, 2027, at Auditorio Nacional. The building stands at Paseo de la Reforma 50, in the Miguel Hidalgo borough. It stands beside Campo Marte, on the edge of Bosque de Chapultepec.
 
 Auditorio Nacional is the city's main indoor hall for big concerts. It holds roughly 10,000 people over a steep floor and tiered upper levels. The rake is the point: even the high seats look down onto the stage rather than across a sea of heads. That suits a band whose drama is in watching four bowing arms move together.
 
@@ -86,7 +86,7 @@ The altitude catches out visitors who flew in that week. A beer hits harder and 
 
 ## Inside the Auditorio, the local way
 
-Fans who know this hall arrive with their ticket on their phone and very little else. Bag searches at the doors are routine, and anything large slows the line.
+Fans who know this hall arrive with their ticket on their phone and very little else. Bag searches at the doors are routine. Backpacks, suitcases and pushchairs go to the venue's free storage counter before you enter the auditorium.
 
 A few habits worth copying:
 
@@ -97,7 +97,7 @@ A few habits worth copying:
 
 Spanish helps but is not essential. "¿Dónde está la sección…?" gets you pointed to the right staircase.
 
-## Before the encore: Chapultepec and Polanco
+## Before the show: Chapultepec and Polanco
 
 The hall sits at the start of Mexico City's biggest park, which makes it easy to turn the date into a full day. On a Saturday the park fills with families, so the paths are lively until dusk.
 

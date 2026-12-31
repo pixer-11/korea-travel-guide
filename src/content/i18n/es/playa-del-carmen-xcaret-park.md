@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: playa-del-carmen-xcaret-park
-srcHash: '79fc99550650'
+srcHash: 'e0dce9b843e1'
 title: 'Parque Xcaret: guía de viaje de Playa del Carmen (4.8★)'
 description: Junto a la costa, poco al sur de Playa del Carmen, se encuentra el Parque Xcaret, a cerca de una hora en coche desde Cancún por la carretera 307. Con 4.8★ (119,553 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: 'Poco al sur de Playa del Carmen, en plena costa, está el Parque Xcaret, a cerca de una hora en coche desde Cancún por la carretera 307. Abre todos los días de 8:30 AM a 10:00 PM y merece la jornada completa: llegue a la hora de apertura, recorra a nado los ríos subterráneos por la mañana y quédese al espectáculo de la noche. Compre la entrada por internet antes de ir y lleve únicamente protector solar biodegradable.'
+quickAnswer: 'Poco al sur de Playa del Carmen, en plena costa, está el Parque Xcaret, a cerca de una hora en coche desde Cancún por la carretera 307. Abre todos los días de 8:30 AM a 10:00 PM y merece la jornada completa: llegue a la hora de apertura, recorra a nado los ríos subterráneos por la mañana y quédese al espectáculo de la noche. Compre la entrada por internet antes de ir y lleve únicamente protector solar que contenga óxido de titanio y óxido de zinc.'
 faq:
   - q: ¿A qué distancia de Cancún está el Parque Xcaret?
     a: Se ubica cerca de Playa del Carmen, a unos 75 km al sur de la zona hotelera de Cancún por la carretera 307. Sin tráfico, el trayecto en coche o en traslado dura alrededor de una hora. Otra opción es tomar un autobús ADO hasta Playa del Carmen y, desde allí, un taxi por un tramo corto.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle a Xcaret?
     a: Lo ideal es reservarle el día entero. La mayoría de los visitantes llega a la hora de apertura y se queda hasta el espectáculo nocturno, Xcaret México Espectacular, que es el último gran evento de la jornada en el parque.
   - q: ¿Puedo llevar mi propio protector solar?
-    a: Sí, siempre que sea biodegradable. El protector convencional está prohibido en los ríos y en la caleta de esnórquel porque daña el arrecife y los ecosistemas de agua dulce.
+    a: En todo el parque solo se permite el protector solar que contenga óxido de titanio y óxido de zinc. Revise los ingredientes aunque la etiqueta indique que es biodegradable.
   - q: ¿Cómo evitar las aglomeraciones en Xcaret?
     a: Al tratarse de un parque muy concurrido, cuente con compartirlo. La mejor manera de adelantarse a los autobuses de excursiones, que llegan más avanzada la mañana, es presentarse a la apertura de las 8:30 AM y empezar por los ríos subterráneos.
 ---
@@ -50,11 +50,12 @@ Si piensa quedarse al espectáculo nocturno, prevea tiempo de sobra para el regr
 
 ## Cómo aprovechar Xcaret sin perder el día
 
-Además de contar con excelentes reseñas, es una de las atracciones más visitadas del Caribe mexicano. No espere encontrar rincones tranquilos: habrá mucha gente, así que planifique en consecuencia.
+Es una de las atracciones más visitadas del Caribe mexicano. No espere encontrar rincones tranquilos: habrá mucha gente, así que planifique en consecuencia.
 
-- **Reserve con antelación por internet.** Comprar por adelantado reduce la espera en la entrada, y en el sitio oficial de Xcaret figuran los paquetes y precios vigentes.
+- **Reserve con antelación por internet.** Comprar por adelantado reduce la espera en la entrada.
+- **Lleve su pasaporte vigente.** Debe presentar el original en la taquilla o antes de abordar el transporte del parque. No se aceptan copias digitales.
 - **Llegue a la apertura de las 8:30 AM.** Los ríos suelen llenarse a medida que, a lo largo de la mañana, van llegando los autobuses de excursiones procedentes de Cancún y Playa del Carmen.
-- **Use solo protector solar biodegradable.** Para proteger el arrecife y los sistemas de agua dulce, el protector convencional está prohibido en los ríos y en la caleta.
+- **Revise su protector solar.** Para proteger el arrecife y los sistemas de agua dulce, use en todo el parque únicamente protector solar que contenga óxido de titanio y óxido de zinc.
 - **Lleve lo mínimo a los ríos.** Se entra por un extremo y se sale por otro, de modo que es mejor dejar los objetos de valor en un casillero y llevar únicamente lo permitido.
 - **Pague en pesos o con tarjeta.** La moneda local es el peso mexicano, y dentro del parque las tarjetas se aceptan casi en todas partes. Los billetes pequeños resultan útiles para las propinas en los restaurantes.
 

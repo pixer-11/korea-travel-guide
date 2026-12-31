@@ -55,7 +55,7 @@ EXO fans know the voice before the face. Doh Kyung Soo, D.O. to most of the fand
 
 The Singapore date is January 9, 2027. The venue is the Singapore Indoor Stadium, the domed arena at The Kallang, the precinct known until 2025 as the Singapore Sports Hub.
 
-Check the promoter's announcement for the seating plan and authorised ticket seller. The official announcement names the platform, and that is the only safe place to buy. Fake tickets for K-pop shows usually circulate through Telegram groups, X replies and Carousell listings. Buyers who pay strangers by bank transfer have little comeback when the QR code fails at the gate.
+The promoter's announcement carries the seating plan and names the authorised ticket seller, which is the only safe place to buy. Fake tickets for K-pop shows usually circulate through Telegram groups, X replies and Carousell listings. Buyers who pay strangers by bank transfer have little comeback when the QR code fails at the gate.
 
 General doors open at 5:30pm and the concert starts at 7pm. The VIP soundcheck starts at 4:45pm and entry closes at 5pm. There is no re-entry, so VIP soundcheck guests must stay inside until the concert.
 

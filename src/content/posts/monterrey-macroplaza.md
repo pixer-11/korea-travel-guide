@@ -78,14 +78,14 @@ faq:
       just south-east of the cathedral.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-11'
+updatedDate: '2026-12-31'
 ---
 
 ## A Square Measured in Blocks
 
 Macroplaza is too big to take in from one spot. It is a chain of plazas, gardens and fountains running north to south through Monterrey's Centro. Each section has a different job: a government palace at one end, a contemporary art museum at the other, and a cathedral in between.
 
-It was built in the early 1980s by clearing several city blocks. The result is often listed among the largest city squares in the world. Your feet will notice that before your eyes do. Above every rooftop to the east sits the saddle-shaped ridge of Cerro de la Silla, which keeps you oriented the whole way.
+It was built in the early 1980s by clearing several city blocks. The result is one of the world's largest city squares. Your feet will notice that before your eyes do. Above every rooftop to the east sits the saddle-shaped ridge of Cerro de la Silla, which keeps you oriented the whole way.
 
 ## Walking It North to South
 
@@ -100,7 +100,7 @@ At a steady pace with photo stops, the full length takes about an hour. Add time
 
 ## The Faro del Comercio After Dark
 
-The plaza's signature landmark is easy to misread by day. Luis Barragán designed the Faro del Comercio (Beacon of Commerce) in 1984 to mark a century of commerce in the city. It is a flat, slotted tower of orange-red concrete, about 70 metres tall.
+The plaza's signature landmark is easy to misread by day. Luis Barragán's design for the Faro del Comercio dates back to at least December 1981. The monument was built to mark the centenary of Monterrey's Chamber of Commerce and inaugurated on 7 December 1984. It is a flat, slotted tower of orange-red concrete, about 70 metres tall.
 
 At night it becomes a lighthouse. A green laser on top sweeps across the sky over Centro, and you can see it from blocks away. That's the best argument for coming back after sunset.
 

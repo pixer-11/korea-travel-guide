@@ -1,15 +1,15 @@
 ---
 lang: ja
 slug: macau-82major-macau-concert
-srcHash: 'f48c1183b72e'
+srcHash: '68bce99f7305'
 title: 82Majorマカオ公演の日程・チケット・会場ガイド（マカオ）
 description: '82Majorのマカオ公演「82CLUB: out of control in MACAU」の公演日は2027年1月16日、会場はマカオ・コタイのスタジオ・シティ・イベントセンターです。'
-quickAnswer: '82Majorのマカオ公演「82CLUB: out of control in MACAU」の公演日は2027年1月16日、会場はマカオ・コタイのスタジオ・シティ・イベントセンター（Studio City Event Center）です。チケットのリンクや公演の詳細は、主催するGreat M Entertainmentが公式チャンネルで公開しています。スタジオ・シティへは、マカオ各地のフェリーターミナルや出入境ゲートから出ているリゾートの無料シャトルバスで向かうファンがほとんどです。'
+quickAnswer: '82Majorのマカオ公演「82CLUB: out of control in MACAU」の公演日は2027年1月16日、会場はマカオ・コタイのスタジオ・シティ・イベントセンター（Studio City Event Center）です。チケットのリンクや公演の詳細は、主催するWanXing Entertainmentが公式チャンネルで公開しています。スタジオ・シティへは、マカオ各地のフェリーターミナルや出入境ゲートから出ているリゾートの無料シャトルバスで向かうファンがほとんどです。'
 faq:
   - q: 82Majorのマカオ公演はいつ、どこでありますか？
-    a: '公演日は2027年1月16日です。会場はマカオ・コタイのスタジオ・シティ・イベントセンターで、公演タイトルは「82CLUB: out of control in MACAU」です。'
+    a: '公演日は2027年1月16日で、開演は午後5時です。会場はマカオ・コタイのスタジオ・シティ・イベントセンターで、公演タイトルは「82CLUB: out of control in MACAU」です。'
   - q: 主催者はどこですか？チケット情報はどこで公開されていますか？
-    a: 主催は82Majorの所属事務所であるGreat M Entertainmentです。チケットのリンクや公演情報は同社の公式チャンネルで公開されています。
+    a: 主催はWanXing Entertainmentです。チケットはDamai、Studio City Macau、Trip、Ctripで販売されています。
   - q: 香港からスタジオ・シティへはどう行けばよいですか？
     a: 高速フェリーでタイパまたは外港フェリーターミナルへ渡るか、港珠澳大橋を通るバスを利用するファンが大半です。到着後はスタジオ・シティの無料シャトルバスでリゾートまで直行できます。
   - q: ファンはどこに泊まることが多いですか？
@@ -20,7 +20,7 @@ faq:
 
 ## コタイで過ごす82CLUBの一夜
 
-公演日は2027年1月16日です。82Majorの単独コンサート「82CLUB: out of control in MACAU」の会場は、コタイ・ストリップにあるスタジオ・シティ・イベントセンターです。主催は、グループが所属する韓国の事務所でもあるGreat M Entertainmentです。
+公演日は2027年1月16日で、開演は午後5時です。82Majorの単独コンサート「82CLUB: out of control in MACAU」の会場は、コタイ・ストリップにあるスタジオ・シティ・イベントセンターです。主催はWanXing Entertainmentで、Great M Entertainmentはグループが所属する韓国の事務所です。
 
 グループ名の由来は、韓国の国際電話番号である「+82」です。香港や中国本土、さらに遠方からマカオでの一夜のために駆けつけるファンに向けた公演には、まさにふさわしい名前といえます。
 
@@ -32,7 +32,7 @@ faq:
 
 - **会場：** スタジオ・シティ・イベントセンター（マカオ・コタイ）
 - **公演日：** 2027年1月16日
-- **主催：** Great M Entertainment
+- **主催：** WanXing Entertainment
 - **公演タイトル：** 82CLUB: out of control in MACAU
 
 ## 香港や出入境ゲートからコタイへ

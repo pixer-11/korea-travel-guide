@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tokyo-teamlab-planets-tokyo-dmm
-srcHash: '08965c32424b'
+srcHash: '6b876e3cfb97'
 title: 'teamLab Planets TOKYO DMM: Guía de viaje'
 description: teamLab Planets es un museo de arte digital descalzo, con agua y luz, en Toyosu, Koto City. Reserva una entrada con horario en línea con antelación, usa pantalones cortos o ropa que puedas arremangar (vadearás agua), y calcula entre 90 minutos y 2 horas.
-quickAnswer: teamLab Planets es un museo de arte digital descalzo, con agua y luz, en Toyosu, Koto City. Reserva una entrada con horario en línea con antelación, usa pantalones cortos o ropa que puedas arremangar (vadearás agua), y calcula entre 90 minutos y 2 horas. Está a poca distancia a pie de la estación de Toyosu (Toyosu Station) en la línea Yurikamome o la línea Yurakucho del Metro de Tokio, y suele atraer multitudes enormes, así que las mañanas entre semana son las más tranquilas.
+quickAnswer: teamLab Planets es un museo de arte digital descalzo, con agua y luz, en Toyosu, Koto City. Reserva una entrada con horario en línea con antelación, usa pantalones cortos o ropa que puedas arremangar (vadearás agua), y calcula entre 90 minutos y 2 horas. Está a tres minutos a pie de la estación de Shin-Toyosu (Shin-Toyosu Station) de la línea Yurikamome o a unos diez minutos a pie de la estación de Toyosu (Toyosu Station) de la línea Yurakucho del Metro de Tokio. Siempre atrae a grandes multitudes, así que las mañanas entre semana son las más tranquilas.
 faq:
   - q: ¿Cómo llego a teamLab Planets TOKYO DMM?
-    a: Toma la línea Yurikamome o la línea Yurakucho del Metro de Tokio hasta la estación de Toyosu (Toyosu Station) y luego camina entre 5 y 10 minutos hasta la zona costera de Toyosu, en 6-chōme-1-16 Toyosu, Koto City.
+    a: Toma la línea Yurikamome hasta la estación de Shin-Toyosu (Shin-Toyosu Station) y camina unos tres minutos desde la salida 1A hasta 6-chōme-1-16 Toyosu, Koto City. Desde la estación de Toyosu (Toyosu Station) de la línea Yurakucho del Metro de Tokio, son unos diez minutos a pie.
   - q: ¿Necesito reservar entradas con antelación?
-    a: 'Sí: las entradas se venden para franjas horarias específicas y con frecuencia se agotan con días de antelación, sobre todo los fines de semana y días festivos. Reserva a través del sitio web oficial de teamLab Planets en lugar de confiar en comprarla al llegar.'
+    a: 'Sí: las entradas se venden para franjas horarias específicas y con frecuencia se agotan con días de antelación, sobre todo los fines de semana y días festivos. Reserva en línea antes de llegar, ya que no se venden entradas en el recinto. Los menores de 13 años deben ir acompañados de uno de sus padres o de un tutor, quien en ambos casos debe ser mayor de 18 años. Debe haber al menos un adulto por cada tres menores.'
   - q: ¿Qué debo ponerme, ya que hay agua de por medio?
     a: Usa pantalones cortos o pantalones que puedas arremangar por encima de la rodilla; se desaconsejan las faldas y los vestidos. Caminarás descalzo por varias salas, y hay casilleros disponibles para zapatos, calcetines y bolsos.
   - q: ¿Cuánto tiempo debo planear pasar allí?
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-teamLab Planets TOKYO DMM no es un museo que se observa a distancia: se camina a través de él, a menudo con el agua hasta los tobillos, rodeado de luz proyectada, espejos y niebla. Con una calificación de 4.5 estrellas en más de 54,000 reseñas, se ha convertido en una de las atracciones "de moda" más emblemáticas de Tokio, menos una galería de obras estáticas que una experiencia sensorial inmersiva y ligeramente desorientadora, construida en torno a temas como la naturaleza, lo efímero y la frontera difusa entre el cuerpo y la obra de arte.
+En teamLab Planets TOKYO DMM recorres las instalaciones a pie, a menudo con el agua hasta los tobillos, entre proyecciones de luz, espejos y niebla. Es una experiencia inmersiva y ligeramente desorientadora que gira en torno a la naturaleza, lo efímero y la frontera difusa entre el cuerpo y la obra de arte.
 
-Es el tipo de lugar que luce espectacular en fotos, pero que resulta genuinamente más impactante en persona: la sala de proyección de koi y flores y los espacios de infinito con espejos tienen una escala y una suavidad que no se transmiten del todo en la pantalla de un teléfono.
+Luce espectacular en fotos, pero en persona impresiona aún más. La sala de proyección de koi y flores y los espacios infinitos creados con espejos tienen una escala y una suavidad que la pantalla de un teléfono no logra transmitir del todo.
 
 ## Cómo llegar
 
-El museo se encuentra en 6-chōme-1-16 Toyosu, Koto City, en el distrito costero de Toyosu, en la bahía de Tokio, una zona también conocida por el Mercado de Toyosu (Toyosu Market) y sus locales de desayuno de sushi. El punto de acceso más sencillo es la estación de Toyosu (Toyosu Station), servida tanto por la línea Yurikamome (línea costera automatizada) como por la línea Yurakucho del Metro de Tokio; desde la estación hay una caminata de aproximadamente 5 a 10 minutos, y la señalización de la zona por lo general guía a los visitantes hacia la entrada.
+El museo se encuentra en 6-chōme-1-16 Toyosu, Koto City, en el distrito costero de Toyosu, en la bahía de Tokio, una zona también conocida por el Mercado de Toyosu (Toyosu Market) y sus locales de desayuno de sushi. La estación más cercana es Shin-Toyosu (Shin-Toyosu Station), de la línea Yurikamome, a unos tres minutos a pie desde la salida 1A. La estación de Toyosu (Toyosu Station), por la que pasan tanto la línea Yurikamome como la línea Yurakucho del Metro de Tokio, está a unos diez minutos a pie y los carteles suelen indicar el camino hacia la entrada.
 
 Toyosu es un barrio construido sobre tierra ganada al mar, así que hay que esperar calles amplias, torres de oficinas modernas y un ambiente notablemente distinto al de los distritos más antiguos del centro de Tokio. Los taxis desde Ginza o Tsukiji tardan entre 15 y 20 minutos, según el tráfico.
 
@@ -34,15 +34,15 @@ Toyosu es un barrio construido sobre tierra ganada al mar, así que hay que espe
 
 teamLab Planets se divide en un puñado de instalaciones a gran escala, entre las que destacan las zonas de agua: los visitantes caminan descalzos por agua poco profunda y tibia mientras proyecciones de luz con forma de koi nadan alrededor de sus piernas, y también recorren una sección de Jardín Botánico llena de orquídeas colgantes mezcladas con esferas de luz.
 
-También hay una sala con un laberinto de espejos y esferas suspendidas que flotan y cambian de color, y un "jardín de flores flotante" de orquídeas reales suspendidas en el aire que parece descender cuando te mueves más despacio y elevarse cuando te mueves más rápido, diseñado deliberadamente para premiar a quienes se toman su tiempo. Debido a las zonas de agua, el museo exige ir descalzo en parte del recorrido; se proporcionan casilleros para zapatos y bolsos, y conviene llevar ropa que se pueda arremangar por encima de la rodilla.
+También hay una sala con un laberinto de espejos y esferas suspendidas que flotan y cambian de color, y un "jardín de flores flotante" de orquídeas reales que se elevan por encima de los visitantes para dejarles espacio. Debido a las zonas de agua, el museo exige ir descalzo en parte del recorrido; se proporcionan casilleros para zapatos y bolsos, y conviene llevar ropa que se pueda arremangar por encima de la rodilla.
 
-Se desaconsejan las faldas y los vestidos por razones prácticas. Calcula entre 90 minutos y dos horas para recorrerlo con calma; ir con prisa le quita sentido a la experiencia.
+Se desaconsejan las faldas y los vestidos por razones prácticas. Calcula entre 90 minutos y dos horas para recorrerlo con calma. Ir con prisa le quita sentido a la experiencia.
 
 ## Cuándo ir y cómo reservar
 
-Las entradas tienen fecha y franja horaria específicas, y suelen agotarse con días o incluso semanas de antelación, especialmente los fines de semana, los días festivos japoneses y en temporada de cerezos en flor o de viajes de verano; reserva en línea con antelación a través del sitio oficial de teamLab Planets en lugar de confiar en poder entrar sin reserva.
+Las entradas tienen fecha y franja horaria específicas, y suelen agotarse con días o incluso semanas de antelación, especialmente los fines de semana, los días festivos japoneses y en temporada de cerezos en flor o de viajes de verano. Reserva en línea con antelación a través del sitio oficial de teamLab Planets, ya que no se venden entradas en el recinto.
 
-Las mañanas entre semana, en particular el primer horario de entrada, suelen tener menos multitud y permiten que las salas de espejos se sientan realmente tranquilas en lugar de abarrotadas. Los precios exactos de las entradas y los horarios de apertura cambian periódicamente (el museo también ha anunciado en el pasado una posible reubicación o renovación), así que conviene confirmar el sitio web y los horarios vigentes antes de cerrar los planes; trata cualquier precio que veas en otro lugar como aproximado hasta comprobarlo en la página oficial.
+Las mañanas entre semana, en particular el primer horario de entrada, suelen tener menos multitud y permiten que las salas de espejos se sientan realmente tranquilas en lugar de abarrotadas. El horario habitual es de 8:00 a 22:00, con última entrada a las 21:00. Está previsto que la exposición continúe hasta finales de 2027.
 
 ## Cerca de aquí y consejos
 

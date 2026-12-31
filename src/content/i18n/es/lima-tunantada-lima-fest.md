@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lima-tunantada-lima-fest
-srcHash: 'f0107345a667'
+srcHash: '57b728be8f41'
 title: 'Tunantada Lima Fest: fechas, entradas y recinto (Lima)'
 description: Tunantada Lima Fest es una jornada dedicada a la tunantada del valle del Mantaro, con fecha del 16 de enero de 2027, en el Anfiteatro del Parque de la Exposición, en pleno centro de Lima.
-quickAnswer: Tunantada Lima Fest es una jornada dedicada a la música de tunantada del valle del Mantaro, con fecha del 16 de enero de 2027, en el Anfiteatro del Parque de la Exposición, en el centro de Lima. Amanda Portales y Max Castro encabezan el cartel junto a otros artistas del folclore andino. Las entradas y la información del evento se publican en Teleticket, en compra.teleticket.com.pe.
+quickAnswer: Tunantada Lima Fest es una jornada dedicada a la música de tunantada del valle del Mantaro, con fecha del 16 de enero de 2027, en el Anfiteatro del Parque de la Exposición, en el centro de Lima. Amanda Portales y Max Castro figuran como invitados especiales junto a otros artistas del folclore andino. Las entradas y la información del evento se publican en Teleticket, en compra.teleticket.com.pe.
 faq:
   - q: ¿Cuándo y dónde es Tunantada Lima Fest 2027?
-    a: La fecha es el 16 de enero de 2027. El recinto es el Anfiteatro del Parque de la Exposición, un anfiteatro al aire libre situado dentro del propio parque, junto al Estadio Nacional de Lima.
+    a: El inicio del festival es el 16 de enero de 2027 a las 13:00 en el Anfiteatro del Parque de la Exposición, un anfiteatro al aire libre situado dentro del propio parque, junto al Estadio Nacional de Lima.
   - q: ¿Dónde se venden las entradas?
-    a: La venta de entradas corre a cargo de Teleticket. En la página del evento, en compra.teleticket.com.pe, figuran las categorías, los precios y las condiciones de acceso.
+    a: La venta de entradas corre a cargo de Teleticket. Los menores de cinco años no pueden entrar. Tanto los menores de edad como los adultos que los acompañan necesitan una entrada por persona para el mismo sector. En la página del evento, en compra.teleticket.com.pe, figuran las categorías, los precios y las condiciones de acceso.
   - q: ¿Quiénes actúan en Tunantada Lima Fest?
-    a: Encabezan el cartel Amanda Portales, conocida como «La Novia del Perú», y Max Castro, acompañados por otros artistas del folclore andino de la tradición del valle del Mantaro. Los horarios de cada actuación aparecen en la página del evento en Teleticket.
+    a: Amanda Portales, conocida como «La Novia del Perú», y Max Castro figuran como invitados especiales junto a otros artistas del folclore andino de la tradición del valle del Mantaro. Los horarios de cada actuación aparecen en la página del evento en Teleticket.
   - q: ¿Cómo se llega al Parque de la Exposición en transporte público?
     a: El Metropolitano recorre el Paseo de la República, y tanto la Estación Central como la parada Estadio Nacional quedan a pocos minutos a pie del parque. Los taxis y los servicios de transporte por aplicación pueden dejarle en la avenida 28 de Julio o en Garcilaso de la Vega.
   - q: ¿Qué es la tunantada?
@@ -29,7 +29,7 @@ La tunantada es patrimonio de Jauja y de los pueblos del valle del Mantaro. Se t
 - **El Huatrila:** el serrano orgulloso y bien vestido
 - **El Tucumano:** el arriero y comerciante venido del norte argentino
 - **El Chuto:** el campesino tosco y cómico
-- **La Jaujina:** la mujer elegante, con polleras superpuestas y finos mantones
+- **La Jaujina:** la mujer elegante, con polleras superpuestas y un fino mantón
 
 Cada personaje tiene su propia máscara, su vestuario y su manera de moverse. La música marca un ritmo solemne y pausado, que los danzantes compensan con su porte y su actitud. Por eso, en la tunantada se camina con garbo más que se salta.
 
@@ -37,7 +37,7 @@ En Lima vive una enorme comunidad de raíces junineses, formada a lo largo de d�
 
 ## Fecha, recinto y entradas de la primera edición
 
-La fecha es el 16 de enero de 2027 y el recinto, el Anfiteatro del Parque de la Exposición. Este anfiteatro al aire libre se encuentra dentro del Parque de la Exposición, el gran parque que ocupa el extremo sur del Cercado de Lima.
+El inicio del festival es el 16 de enero de 2027 a las 13:00 en el Anfiteatro del Parque de la Exposición y la duración prevista es de unas diez horas. Este anfiteatro al aire libre se encuentra dentro del Parque de la Exposición, el gran parque que ocupa el extremo sur del Cercado de Lima.
 
 Las entradas se venden a través de Teleticket, la principal plataforma de venta de entradas del Perú. En la página del evento, en compra.teleticket.com.pe, figuran las categorías, los precios y los detalles de acceso. El anfiteatro es una gradería escalonada y descubierta frente a un escenario, de modo que la experiencia se parece más a un concierto de verano que a una butaca de teatro.
 
@@ -51,9 +51,9 @@ A mediados de enero, además, en la costa es pleno verano. En esta época del a�
 
 ## Quiénes forman el cartel
 
-Las cabezas de cartel son dos de las voces más conocidas de la música folclórica de Junín. **Amanda Portales**, llamada desde hace décadas «La Novia del Perú», es una de las cantantes de huaino más emblemáticas de los Andes centrales. Su presencia anuncia una noche para varias generaciones, pues los abuelos se saben sus canciones de memoria.
+Entre los invitados especiales figuran dos de las voces más conocidas de la música folclórica de Junín. **Amanda Portales**, llamada desde hace décadas «La Novia del Perú», es una de las cantantes de huaino más emblemáticas de los Andes centrales. Su presencia anuncia una noche para varias generaciones, pues los abuelos se saben sus canciones de memoria.
 
-**Max Castro** comparte con ella la cabecera del cartel, y otros artistas folclóricos de la región completan el programa. El orden completo de las actuaciones y sus horarios no se recogen aquí, sino en la página del evento en Teleticket. Cabe esperar largos pasajes instrumentales, porque en la tunantada la orquesta no se limita a acompañar: es protagonista por derecho propio.
+**Max Castro** también figura como invitado especial, y otros artistas folclóricos de la región completan el programa. El orden completo de las actuaciones y sus horarios no se recogen aquí, sino en la página del evento en Teleticket. Cabe esperar largos pasajes instrumentales, porque en la tunantada la orquesta no se limita a acompañar: es protagonista por derecho propio.
 
 ## Cómo llegar al Parque de la Exposición
 

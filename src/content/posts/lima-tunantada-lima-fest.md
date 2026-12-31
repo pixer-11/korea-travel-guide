@@ -25,20 +25,21 @@ gallery: []
 tags:
   - lima
   - event
-quickAnswer: Tunantada Lima Fest is a one-day celebration of Mantaro Valley tunantada music at the Anfiteatro del Parque de la Exposición in central Lima, dated January 16, 2027. Amanda Portales and Max Castro head the bill alongside other Andean folk artists. Tickets and event details are published on Teleticket at compra.teleticket.com.pe.
+quickAnswer: Tunantada Lima Fest is a one-day celebration of Mantaro Valley tunantada music at the Anfiteatro del Parque de la Exposición in central Lima, dated January 16, 2027. Amanda Portales and Max Castro appear as special guests alongside other Andean folk artists. Tickets and event details are published on Teleticket at compra.teleticket.com.pe.
 faq:
   - q: When and where is Tunantada Lima Fest 2027?
-    a: The date is January 16, 2027, and the venue is the Anfiteatro del Parque de la Exposición, the open-air amphitheatre inside the Parque de la Exposición beside Lima's Estadio Nacional.
+    a: The festival starts at 1pm on January 16, 2027, at the Anfiteatro del Parque de la Exposición, the open-air amphitheatre inside the Parque de la Exposición beside Lima's Estadio Nacional.
   - q: Where are tickets sold?
-    a: Tickets are sold through Teleticket. The event page at compra.teleticket.com.pe lists the ticket categories, prices and entry details.
+    a: Tickets are sold through Teleticket. Children under five cannot enter, and minors and accompanying adults each need a ticket for the same section. The event page at compra.teleticket.com.pe lists the ticket categories, prices and entry details.
   - q: Who performs at Tunantada Lima Fest?
-    a: Amanda Portales, known as "La Novia del Perú", and Max Castro head the bill, with other Andean folk artists from the Mantaro Valley tradition. Set times appear on the Teleticket event page.
+    a: Amanda Portales, known as "La Novia del Perú", and Max Castro appear as special guests alongside other Andean folk artists from the Mantaro Valley tradition. Set times appear on the Teleticket event page.
   - q: How do I get to Parque de la Exposición by public transport?
     a: The Metropolitano bus runs along Paseo de la República. Estación Central and the Estadio Nacional stop are both a short walk from the park. Taxis and ride-hailing apps can drop off on Avenida 28 de Julio or Garcilaso de la Vega.
   - q: What is tunantada?
     a: It is a traditional dance and music from Jauja in Peru's Mantaro Valley, played by orchestras of saxophones, clarinets, violins and harp. Masked characters such as the Huatrila, Tucumano and Chuto satirise colonial and republican society. Its main season in Jauja is January, around the feast of San Sebastián.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 Saxophones carry the tune here. In most of the world, "Andean music" means panpipes. A tunantada orchestra from Peru's Mantaro Valley is led by a row of saxophones and clarinets over violins and a harp, playing a slow, swaying melody. Dancers move to it in elaborate masks and embroidered costumes.
@@ -52,7 +53,7 @@ The tunantada belongs to Jauja and the towns of the Mantaro Valley. The dance is
 - **El Huatrila:** the proud, well-dressed highland man
 - **El Tucumano:** the muleteer and trader from the Argentine north
 - **El Chuto:** the rough, comic villager
-- **La Jaujina:** the elegant women, in layered skirts and fine shawls
+- **La Jaujina:** the elegant woman, in layered skirts and a fine shawl
 
 Each character has its own mask, costume and way of moving. The music sets a stately, unhurried pace. Dancers make up for it with posture and attitude, so the tunantada is more strut than leap.
 
@@ -60,7 +61,7 @@ Lima has a huge community with roots in Junín, built up over decades of migrati
 
 ## Date, venue and tickets for the first edition
 
-The date is January 16, 2027, and the venue is the Anfiteatro del Parque de la Exposición. It is the open-air amphitheatre inside the Parque de la Exposición, the large park on the southern edge of the Cercado de Lima.
+The festival starts at 1pm on January 16, 2027, at the Anfiteatro del Parque de la Exposición and lasts about ten hours. It is the open-air amphitheatre inside the Parque de la Exposición, the large park on the southern edge of the Cercado de Lima.
 
 Tickets are sold through Teleticket, Peru's main ticketing platform. The event page at compra.teleticket.com.pe carries the ticket categories, prices and door details. The amphitheatre is a stepped, open-air bowl facing a stage, so the experience is closer to a summer concert than to a theatre seat.
 
@@ -74,9 +75,9 @@ Mid-January is also high summer on the coast. Lima's famous grey sky usually lif
 
 ## Who is on the bill
 
-The headliners are two of the best-known voices of Junín's folk music. **Amanda Portales**, known for decades as "La Novia del Perú", is one of the defining huayno singers of the central Andes. Her presence tells you this is a cross-generational night: grandparents know her songs by heart.
+The special guests include two of the best-known voices of Junín's folk music. **Amanda Portales**, known for decades as "La Novia del Perú", is one of the defining huayno singers of the central Andes. Her presence tells you this is a cross-generational night: grandparents know her songs by heart.
 
-**Max Castro** shares top billing, and other folk artists from the region round out the programme. The full running order and set times appear on the Teleticket event page rather than here. Expect long instrumental passages: in tunantada, the orchestra is a star in its own right, not just backing.
+**Max Castro** is also a special guest, and other folk artists from the region round out the programme. The full running order and set times appear on the Teleticket event page rather than here. Expect long instrumental passages: in tunantada, the orchestra is a star in its own right, not just backing.
 
 ## Getting to Parque de la Exposición
 

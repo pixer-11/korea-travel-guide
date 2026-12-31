@@ -30,7 +30,7 @@ faq:
   - q: What is near the track?
     a: Coloane Village is close by, with the Chapel of St Francis Xavier and Lord Stow's Bakery, known for its egg tarts. Hac Sa Beach and its dark sand are a few minutes along the coast.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Coloane_Karting_Track_03-11-2024%282%29.jpg/3840px-Coloane_Karting_Track_03-11-2024%282%29.jpg
   credit: 'Photo: LN9267 / Wikimedia Commons (CC BY-SA 4.0)'
@@ -39,6 +39,9 @@ heroImage:
   focus:
     x: 50
     'y': 45
+heldReason: unconfirmed-date
+heldFinal: the 2026 edition was held on 3 to 6 and 8 to 13 December 2026 (gov.mo news 414908, 415248 and 1289184) and no January 2027 edition has been announced. The January 2027 kart meeting in Coloane is the Rotax MAX Challenge Asia, which has its own guide. Release only when the organiser announces the next Macau International Kart Grand Prix. Decided 2026-12-31.
+updatedDate: '2026-12-31'
 ---
 
 ## Four days of karts in Coloane

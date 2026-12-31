@@ -30,7 +30,7 @@ tags:
 quickAnswer: The Kota Kinabalu Marathon 2027 Powered By JomRun takes place on Sunday, 17 January 2027 at Tapak Dataran Kompleks Sukan Likas, the open square at the Likas Sports Complex in Kota Kinabalu. It offers 5KM, 10KM, 21.1KM and 42.2KM categories. Registration and tickets are handled through the organiser's event page on jomrun.com.
 faq:
   - q: When is the Kota Kinabalu Marathon 2027?
-    a: It takes place on Sunday, 17 January 2027 in Kota Kinabalu, Sabah.
+    a: It starts at 12:15am on Sunday, 17 January 2027 in Kota Kinabalu, Sabah.
   - q: Where does the race start?
     a: Race day is centred on Tapak Dataran Kompleks Sukan Likas, the open square at the Likas Sports Complex. The complex is north of downtown Kota Kinabalu, near Likas Bay.
   - q: What distances can I enter?
@@ -42,11 +42,12 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
+updatedDate: '2026-12-31'
 ---
 
 ## Four distances, one Sunday by Likas Bay
 
-The race takes place on Sunday, 17 January 2027. Its full title is the Kota Kinabalu Marathon 2027 Powered By JomRun, and JomRun is the organiser. It offers four categories, so the start area holds everyone from first-timers to full-distance runners:
+The race starts at 12:15am on Sunday, 17 January 2027, so runners gather at Likas on Saturday night. Its full title is the Kota Kinabalu Marathon 2027 Powered By JomRun, and JomRun is the organiser. It offers four categories, so the start area holds everyone from first-timers to full-distance runners:
 
 - **5KM**: the entry-level fun run
 - **10KM**: a popular middle distance for regular runners
@@ -74,7 +75,7 @@ Runners from cooler countries usually find the humidity is the real test, not th
 
 ## Race-weekend habits in Kota Kinabalu
 
-Every logistical detail runs through one source. The organiser publishes registration, category details, kit information and the race schedule on its event page at jomrun.com. Registration is online and paid through that platform, not at a counter on the day.
+ The organiser publishes registration, category details, kit information and the race schedule on its event page at jomrun.com. Registration is online and paid through that platform, not at a counter on the day.
 
 What runners usually do:
 

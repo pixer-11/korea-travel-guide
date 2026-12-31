@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: columbus-evnne-one-take-tour-columbus
-srcHash: '74b3f76ca320'
+srcHash: '64432d3aaa1b'
 title: EVNNE「ONE TAKE」ツアー コロンバス公演：日程・チケット・会場（コロンバス）
 description: EVNNE「ONE TAKE」ツアーのオハイオ州コロンバス公演は2027年1月17日、会場はThe KING of CLUBSです。北米各地を回るツアーの公演地のひとつです。
 quickAnswer: EVNNE「ONE TAKE」ツアーのオハイオ州コロンバス公演は2027年1月17日、会場はThe KING of CLUBSです。北米各地を回るツアーの公演地のひとつにあたります。チケットはツアーのプロモーターと会場の公式ページで販売されています。アリーナのような座席指定はなく、クラブならではのライブです。
@@ -22,7 +22,7 @@ faq:
 
 コロンバス公演の日程は2027年1月17日（日）、会場はオハイオ州コロンバスのThe KING of CLUBSです。EVNNEが北米各地を回る「ONE TAKE」ツアーの公演地のひとつにあたります。
 
-EVNNEはジェリーフィッシュエンターテインメント（Jellyfish Entertainment）所属のボーイズグループです。Mnetのサバイバル番組『BOYS PLANET』でメンバーを知ったというファンも少なくありません。クラブ公演なので、アリーナツアーに比べてステージとの距離はぐっと近くなります。会場にいる全員が同じフロアに立ち、見え方の悩みも同じです。
+EVNNEはジェリーフィッシュエンターテインメント（Jellyfish Entertainment）所属のボーイズグループです。Mnetのサバイバル番組『BOYS PLANET』でメンバーを知ったというファンも少なくありません。クラブ公演なので、アリーナツアーに比べてステージとの距離はぐっと近くなります。会場内のフロアは何段かに分かれています。
 
 ## チケットとThe KING of CLUBSの会場について
 

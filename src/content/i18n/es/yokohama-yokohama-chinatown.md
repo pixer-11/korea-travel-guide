@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: yokohama-yokohama-chinatown
-srcHash: '1f9766a9187f'
+srcHash: 'e9b625104571'
 title: 'Barrio Chino de Yokohama: Guía de viaje'
-description: 'El Barrio Chino de Yokohama (Yamashitacho, distrito de Naka) es el más grande de Japón: unos 250 restaurantes y tiendas de propietarios chinos concentrados en una cuadrícula compacta a poca distancia a pie de Minato Mirai y el parque Yamashita.'
-quickAnswer: 'El Barrio Chino de Yokohama (Yamashitacho, distrito de Naka) es el más grande de Japón: unos 250 restaurantes y tiendas de propietarios chinos concentrados en una cuadrícula compacta a poca distancia a pie de Minato Mirai y el parque Yamashita. Realmente está muy concurrido, así que conviene ir un día de semana antes de las 11 h y reservar entre dos y tres horas para recorrerlo probando comida. No es un lugar poco conocido: es una de las principales atracciones de Yokohama, con una calificación de 4.1 sobre casi 49,000 reseñas, así que hay que planificar en torno a la hora punta del almuerzo y el ajetreo del fin de semana en lugar de esperar tranquilidad.'
+description: El Barrio Chino de Yokohama (Yamashitacho, distrito de Naka) es el más grande de Japón, con más de 600 restaurantes y tiendas concentrados en una pequeña cuadrícula de calles a poca distancia a pie de Minato Mirai y el parque Yamashita.
+quickAnswer: El Barrio Chino de Yokohama (Yamashitacho, distrito de Naka) es el más grande de Japón, con más de 600 restaurantes y tiendas concentrados en una pequeña cuadrícula de calles a poca distancia a pie de Minato Mirai y el parque Yamashita. Realmente está muy concurrido, así que conviene ir un día de semana antes de las 11 h y reservar entre dos y tres horas para recorrerlo probando comida. Es una de las principales atracciones de Yokohama, así que planifica la visita teniendo en cuenta la hora punta del almuerzo y las aglomeraciones del fin de semana.
 faq:
   - q: ¿Cuál es la mejor manera de llegar al Barrio Chino de Yokohama?
-    a: Toma la línea Minatomirai hasta la estación Motomachi-Chukagai, que tiene una salida casi directa a la puerta Zenrinmon, o la estación Ishikawacho de JR en la línea Negishi, a unos 5 minutos a pie.
+    a: Toma la línea Minatomirai hasta la estación Motomachi-Chukagai para llegar a la puerta Choyomon, o la línea Negishi hasta la estación Ishikawacho de JR, a unos 5 minutos a pie del Barrio Chino.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Entre dos y tres horas son suficientes para recorrer las calles principales, picar algo en varios puestos y asomarte al templo Kanteibyo; si planeas una comida completa sentado, añade más tiempo.
   - q: ¿Cuándo hay menos gente?
@@ -26,13 +26,13 @@ Es una atracción turística muy transitada, no un rincón tranquilo de la ciuda
 
 ## Cómo llegar
 
-El Barrio Chino se encuentra en el distrito de Naka, encajado entre el parque Yamashita y Kannai, y se puede llegar a pie desde tres estaciones distintas. La estación Motomachi-Chukagai de la línea Minatomirai te deja casi directamente frente a la puerta Zenrinmon; esta es la opción más rápida si vienes desde Shibuya o el centro de Tokio mediante los trenes de servicio directo.
+El Barrio Chino se encuentra en el distrito de Naka, entre el parque Yamashita y Kannai, a poca distancia a pie de la estación Motomachi-Chukagai y de la estación Ishikawacho de JR. La estación Motomachi-Chukagai de la línea Minatomirai te lleva a la puerta Choyomon, del lado del parque Yamashita. Esta es la opción más rápida si vienes desde Shibuya o el centro de Tokio mediante los trenes de servicio directo.
 
-Como alternativa, la estación Ishikawacho de JR en la línea Negishi está a unos 5 minutos a pie de las puertas Zenrinmon o Gakushamon, y resulta conveniente si ya te mueves con un pase JR desde la estación de Yokohama (unos 8 minutos en tren). En cualquiera de los dos casos, pasarás bajo una de las puertas decorativas del distrito antes de llegar propiamente al centro: un pequeño pero satisfactorio momento de transición.
+Como alternativa, la estación Ishikawacho de JR, en la línea Negishi, está a unos 5 minutos a pie del Barrio Chino y resulta conveniente si ya viajas con un pase JR desde la estación de Yokohama, a unos 8 minutos en tren. Primero pasarás por la puerta Seiyomon y luego por la puerta Enpeimon. En cualquiera de los dos casos, pasarás bajo una de las puertas decorativas del distrito antes de llegar propiamente al centro: un pequeño pero satisfactorio momento de transición.
 
 ## Qué ver y comer
 
-Todo el distrito es, en realidad, una larga ruta para ir probando comida. Busca la imponente puerta Zenrinmon, roja y dorada, en el extremo occidental, y el templo Chosoyo (Kanteibyo), dedicado a Guan Yu, escondido en medio del distrito con humo de incienso ascendiendo por encima de sus aleros tallados; vale la pena dedicarle diez minutos tranquilos incluso en medio del bullicio exterior.
+Todo el distrito es, en realidad, una larga ruta para ir probando comida. Busca la imponente puerta Zenrinmon, roja y dorada, en el extremo occidental, y el templo Yokohama Kanteibyo, dedicado a Guan Yu y escondido en el corazón del distrito, donde el humo del incienso asciende en espirales por encima de los aleros tallados. Vale la pena dedicarle diez minutos tranquilos incluso en medio del bullicio exterior.
 
 La comida callejera es el gran protagonista: buta-man y otros bollos al vapor que se venden directamente desde cestas de bambú apiladas hasta la altura del hombro, xiaolongbao del tamaño de un puño, bolas de sésamo, y puestos que hacen un negocio animado con bocadillos fritos al estilo takoyaki junto a platos claramente cantoneses y shanghaineses. Los restaurantes con mesa varían desde sencillos mostradores de fideos hasta salones de banquetes de varios pisos con mesas giratorias pensadas para grupos; las raciones y el nivel de formalidad varían enormemente de una calle a otra, así que conviene echar un vistazo a algunos menús expuestos en la entrada antes de decidirse.
 
@@ -42,7 +42,7 @@ Muchas cocinas se especializan por región —sichuanesa, cantonesa, shanghaines
 
 Dada la popularidad de este lugar, elegir bien el momento de la visita importa casi más que cualquier otra cosa. Las mañanas de los días de semana, antes de que se instale del todo la hora punta del almuerzo, son notablemente más tranquilas que las tardes de fin de semana, cuando las calles peatonales principales pueden convertirse en un lento avance entre puestos de comida.
 
-Las noches tienen su propio ritmo: se encienden los farolillos, las fachadas de los restaurantes brillan en rojo y dorado, y la multitud pasa de excursionistas de un día a personas que se instalan para una cena formal. Si combinas el Barrio Chino con el parque Yamashita o el paseo marítimo de Minato Mirai, hacer primero el Barrio Chino y después el parque evita lo peor de la aglomeración del mediodía.
+Las noches tienen su propio ritmo. Se encienden los farolillos, las fachadas de los restaurantes brillan en rojo y dorado y los excursionistas de un día dejan paso a quienes se sientan a disfrutar de una buena cena. Si combinas el Barrio Chino con el parque Yamashita o el paseo marítimo de Minato Mirai, hacer primero el Barrio Chino y después el parque evita lo peor de la aglomeración del mediodía.
 
 ## Cómo visitarlo como un local
 
@@ -50,7 +50,7 @@ Resiste el impulso de comerte el primer bollo que veas junto a la puerta: los pr
 
 La mayoría de los puestos de comida y mostradores informales esperan pago en efectivo, aunque los restaurantes más grandes cada vez aceptan más tarjetas y tarjetas de transporte IC (Suica/Pasmo) como forma de pago; no asumas que todos los puestos lo hacen. No se espera propina en ningún lugar de Japón, y el Barrio Chino no es la excepción. Si quieres comer sentado sin esperar, llega justo a la hora de apertura en lugar de en las horas de mayor afluencia del almuerzo.
 
-El error más grande que cometen los visitantes es intentar verlo todo en una sola pasada apresurada; es mejor elegir dos o tres platos concretos que realmente te apetezcan, y dejar que los callejones fuera de la calle principal te sorprendan en lugar de limitarte solo a la calle más ancha y concurrida.
+El mayor error que cometen los visitantes es intentar verlo todo de una sola vez y con prisas. Es mejor elegir dos o tres platos que realmente te apetezcan y dejar que te sorprendan los callejones que se apartan de la calle principal.
 
 ## Cerca de allí
 

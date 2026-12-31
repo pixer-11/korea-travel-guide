@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: london-aespa-world-tour
-srcHash: '0dfc2e952f9f'
+srcHash: '66c37f21e138'
 title: 'Gira mundial de aespa: fechas, entradas y recinto (Londres)'
 description: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto.
 quickAnswer: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto. Para llegar al recinto, cruce la plaza desde la estación de North Greenwich, de la línea Jubilee, que utiliza la mayoría del público.
 faq:
   - q: ¿Cuándo y dónde actúa aespa en Londres dentro de su gira mundial?
-    a: aespa actúa el sábado 16 January 2027 en el pabellón The O2, situado en la península de Greenwich, al sureste de Londres.
+    a: El concierto de aespa es el sábado 16 de enero de 2027 en el pabellón The O2, situado en la península de Greenwich, al sureste de Londres. La apertura de puertas es a las 18:30.
   - q: ¿Cuál es la mejor forma de llegar a The O2?
     a: Lo más práctico es tomar la línea Jubilee hasta North Greenwich. La estación desemboca en la explanada que hay delante de la cúpula, a pocos minutos a pie del pabellón. Uber Boat by Thames Clippers tiene parada en el embarcadero de North Greenwich (North Greenwich Pier), y el teleférico IFS Cloud Cable Car lo conecta con Royal Victoria, en la red DLR.
   - q: ¿Dónde conviene comprar las entradas?
-    a: Las entradas se venden a través de los socios de venta autorizados de The O2 y de los vendedores oficiales de la gira, y cualquier reventa oficial se gestiona en esas mismas plataformas. Las entradas de revendedores no oficiales en redes sociales son una fuente habitual de códigos de barras falsos o duplicados.
+    a: Las entradas se venden a través de los socios de venta autorizados de The O2 y de los vendedores oficiales de la gira, y cualquier reventa oficial se gestiona en esas mismas plataformas. Los menores de 16 años deben tener entradas con asiento y no pueden acceder a las zonas de pie. Las entradas de revendedores no oficiales en redes sociales son una fuente habitual de códigos de barras falsos o duplicados.
   - q: ¿Qué suelen llevar los fans a un concierto de aespa?
-    a: La mayoría lleva el bastón luminoso oficial de aespa, el móvil con la entrada en la aplicación oficial y un bolso pequeño para pasar rápido el control de seguridad. Muchos llevan también pancartas, toallas con lemas y pequeños regalos gratuitos para intercambiar en la cola.
+    a: La mayoría lleva el bastón luminoso oficial de aespa, el móvil y un bolso pequeño para pasar rápido el control de seguridad. Las entradas compradas a través de The O2 o AXS se muestran en el móvil desde la aplicación de The O2. Muchos llevan también pancartas, toallas con lemas y pequeños regalos gratuitos para intercambiar en la cola.
   - q: ¿Cómo se evita la aglomeración a la salida del pabellón?
     a: Después de los grandes conciertos, la estación de North Greenwich suele organizar el acceso por colas. Muchos fans esperan a que pase lo peor comiendo o tomando algo dentro de la cúpula; otros prefieren coger un barco en el embarcadero de North Greenwich o un autobús hacia Greenwich o Stratford.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Vista desde fuera, The O2 no parece un pabellón. Más bien recuerda a una enorme carpa blanca sujeta a orillas del Támesis por doce mástiles amarillos, en un meandro del río frente a Canary Wharf. Bajo esa carpa se esconden la sala de conciertos y toda una calle interior de restaurantes y bares.
 
-El sábado 16 January 2027, aespa trae a esa sala su gira mundial. Karina, Giselle, Winter y Ningning forman este grupo de SM Entertainment, que debutó en November 2020 con «Black Mamba» y fue definiendo su sonido con temas como «Next Level», «Savage», «Supernova» y «Whiplash». Sus seguidores se hacen llamar MY, y en noche de concierto invaden la península.
+La cita de la gira mundial de aespa en esa sala es el sábado 16 de enero de 2027. La apertura de puertas es a las 18:30. Karina, Giselle, Winter y Ningning forman este grupo de SM Entertainment, que debutó en November 2020 con «Black Mamba» y fue definiendo su sonido con temas como «Next Level», «Savage», «Supernova» y «Whiplash». Sus seguidores se hacen llamar MY, y en noche de concierto invaden la península.
 
 ## Cómo llegar a la península de Greenwich
 
@@ -42,7 +42,7 @@ Entre la carpa exterior y el pabellón queda un paseo cubierto, flanqueado por r
 
 Muchos seguidores dedican toda la tarde al plan. Comen en la calle interior, quedan con amigos que conocen de los chats de fans y hacen cola en los puestos de productos oficiales. En los conciertos de K-pop en grandes pabellones, esas colas suelen durar más que el paseo desde la estación. Además, los sábados los restaurantes de la cúpula se llenan también de visitantes que no van al concierto.
 
-Para acceder al pabellón hay que pasar un control de seguridad con registro de bolsos. Los bolsos pequeños son los que pasan más rápido, mientras que quienes llevan mochilas grandes o maletas suelen perder tiempo en la entrada.
+Para acceder al pabellón hay que pasar un control de seguridad con registro de bolsos. Los bolsos pequeños son los que pasan más rápido. Está prohibido entrar al pabellón con mochilas, maletas, bolsas para portátiles, bolsas para cámaras o bolsos grandes de tipo tote. Cada persona puede llevar un solo bolso de tamaño máximo A4. Una vez fuera del pabellón, no se permite volver a entrar.
 
 ## Un mar de luces y los cánticos de los fans
 
@@ -66,7 +66,7 @@ En estos conciertos rige un código compartido, y respetarlo hace la noche más 
 
 Las entradas para los conciertos de The O2 se venden a través de los socios de venta autorizados del recinto y de los vendedores oficiales de la gira. Cuando existe reventa a precio original, se gestiona en esas mismas plataformas.
 
-Las grandes citas de K-pop atraen a numerosos revendedores no oficiales en las redes sociales, y las entradas móviles falsas o duplicadas son uno de los motivos más habituales por los que los fans se quedan atascados en el torniquete. Por eso, lo normal es recurrir solo a plataformas oficiales y guardar la entrada en la aplicación oficial, nunca como captura de pantalla, ya que muchas entradas para pabellones usan hoy códigos de barras rotativos.
+Las grandes citas de K-pop atraen a numerosos revendedores no oficiales en las redes sociales, y las entradas móviles falsas o duplicadas son uno de los motivos más habituales por los que los fans se quedan atascados en el torniquete. Las entradas compradas a través de The O2 o AXS se muestran en el móvil desde la aplicación de The O2.
 
 The O2 dispone además de localidades accesibles y de un sistema de reserva específico para fans con discapacidad, gestionado por su propio equipo de accesibilidad.
 

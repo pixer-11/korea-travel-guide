@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: seoul-exo-kase-fancon-tour-silent-city-seoul
-srcHash: 'd14554eb8da5'
+srcHash: 'e12e42a0b170'
 title: EXO-KaSe ファンコンツアー「SILENT CITY」ソウル公演：日程・チケット・会場ガイド（ソウル）
 description: EXO-KaSe ファンコンツアー「SILENT CITY」ソウル公演の日程は2027年1月8日・9日・10日です。会場はソウル・安岩洞（アナムドン）にある高麗大学校ファジョン・タイガードームです。
 quickAnswer: EXO-KaSe ファンコンツアー「SILENT CITY」ソウル公演の日程は2027年1月8日・9日・10日です。会場はソウル・安岩洞（Anam-dong）の高麗大学校ファジョン・タイガードーム（Korea University Hwajeong Tiger Dome）です。この3夜でツアーが幕を開けます。主催はSMエンタテインメントで、チケット情報は同社の公式告知に掲載されています。

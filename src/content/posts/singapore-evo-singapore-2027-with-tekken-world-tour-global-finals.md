@@ -68,7 +68,7 @@ The essentials are short enough to list:
 - **Tickets:** published at evosingapore.gg/tickets
 - **Schedule and game list:** evosingapore.gg
 
-Evo has always had two ways in. Spectator passes let you watch. Competing takes a three-day Evo pass and separate registration for each tournament at start.gg/evosingapore. The registration deadline for the January 16 TEKKEN Last Chance Qualifier is January 2, 2027. Check-in is with the bracket referee ahead of each pool, and players who miss it risk disqualification.
+Evo has always had two ways in. Spectator passes let you watch. Competing takes a three-day Evo pass and separate registration for each tournament at start.gg/evosingapore. The registration deadline for the January 16 TEKKEN Last Chance Qualifier is January 2, 2027. The bracket referee takes a roll call ahead of each pool, and players who miss it risk disqualification.
 
 Anyone under 18 needs verifiable written consent from a parent or legal guardian.
 

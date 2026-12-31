@@ -1,15 +1,15 @@
 ---
 lang: ko
 slug: lima-50-aniversario-jose-alberto-el-canario
-srcHash: '0c027862adae'
+srcHash: 'bf39cc90c73d'
 title: '호세 알베르토 ''엘 카나리오'' 50주년 공연: 일정, 티켓, 장소 (리마)'
 description: 호세 알베르토 '엘 카나리오' 50주년 공연(50 Aniversario José Alberto 'El Canario')은 리마에서 하룻밤 펼치는 살사 콘서트입니다. 일정은 2027년 1월 16일 토요일이며, 장소는 세르카도 데 리마(Cercado de Lima)의 박람회 공원 광장(Explanada del Parque de la Exposición)입니다.
 quickAnswer: 호세 알베르토 '엘 카나리오' 50주년 공연(50 Aniversario José Alberto 'El Canario')은 리마에서 하룻밤 펼치는 살사 콘서트입니다. 일정은 2027년 1월 16일 토요일이며, 장소는 세르카도 데 리마(Cercado de Lima)의 박람회 공원 광장(Explanada del Parque de la Exposición)입니다. 티켓과 공연 일정은 텔레티켓(Teleticket, compra.teleticket.com.pe)에 게시되어 있습니다. 관객 대부분은 앱 택시를 타거나 메트로폴리타노(Metropolitano) 버스를 이용해 공원까지 갑니다. 버스를 타면 공원 바로 옆의 에스타디오 나시오날(Estadio Nacional) 역에서 내리면 됩니다.
 faq:
   - q: 호세 알베르토 '엘 카나리오' 50주년 공연의 일정과 장소는 어떻게 되나요?
-    a: 일정은 2027년 1월 16일 토요일입니다. 장소는 페루 세르카도 데 리마(Cercado de Lima)의 박람회 공원 광장(Explanada del Parque de la Exposición)이며, 리마 미술관 말리(MALI) 바로 옆에 있습니다.
+    a: 일정은 2027년 1월 16일 토요일 오후 7시입니다. 장소는 페루 세르카도 데 리마(Cercado de Lima)의 박람회 공원 광장(Explanada del Parque de la Exposición)이며, 리마 미술관 말리(MALI) 바로 옆에 있습니다.
   - q: 티켓은 어디에서 판매하나요?
-    a: 티켓 판매처는 텔레티켓(Teleticket, compra.teleticket.com.pe)입니다. 가격과 구역, 공연 일정도 같은 곳에 게시되어 있습니다. 리마에서는 출입구 밖의 되팔이나 소셜 미디어에서 산 티켓이 위조표로 판명되는 일이 잦은 것으로 알려져 있습니다.
+    a: 티켓 판매처는 텔레티켓(Teleticket, compra.teleticket.com.pe)입니다. 성인만 관람할 수 있는 공연으로, 미성년자는 성인과 동행해도 입장할 수 없습니다. 리마에서는 출입구 밖의 되팔이나 소셜 미디어에서 산 티켓이 위조표로 판명되는 일이 잦은 것으로 알려져 있습니다.
   - q: 박람회 공원(Parque de la Exposición)까지는 어떻게 가나요?
     a: 메트로폴리타노(Metropolitano) 버스가 비아 엑스프레사(Vía Expresa)에 있는 에스타디오 나시오날(Estadio Nacional) 역에 정차하며, 이 역은 공원 바로 옆입니다. 미라플로레스(Miraflores), 산이시드로(San Isidro), 바랑코(Barranco)에서 오는 방문객은 대부분 우버(Uber), 카비파이(Cabify), 인드라이브(InDrive) 같은 앱 택시를 이용합니다. 콘서트가 있는 밤에는 공원 근처 주차 공간이 부족합니다.
   - q: 1월 중순 리마의 날씨는 어떤가요?
@@ -29,7 +29,7 @@ faq:
 - **장소:** 리마 박람회 공원 광장(Explanada del Parque de la Exposición)
 - **티켓 및 일정:** 텔레티켓(Teleticket), compra.teleticket.com.pe
 
-티켓 등급과 가격, 입장 시간, 게스트 출연진 여부는 해당 텔레티켓 페이지에 게시되어 있습니다.
+공지된 공연 시작 시각은 오후 7시이며, 예정된 공연 시간은 약 5시간입니다.
 
 ## '엘 카나리오'라는 별명을 낳은 휘파람
 
@@ -67,7 +67,7 @@ faq:
 
 리마의 콘서트 관객들 사이에는 알아 두면 좋은 몇 가지 관례가 있습니다.
 
-- **입장:** 리마의 대형 야외 공연에서는 보통 입구에서 가방 검사를 하며, 반입 금지 물품 목록도 따로 있습니다. 이번 공연의 규정은 텔레티켓 이벤트 페이지에 정리되어 있습니다.
+- **입장:** 리마의 대형 야외 공연에서는 보통 입구에서 가방 검사를 하며, 반입 금지 물품 목록도 따로 있습니다. 이번 공연은 성인만 입장할 수 있으며, 퇴장 후에는 재입장이 불가능합니다.
 - **티켓:** 이번 공연의 공식 판매처는 텔레티켓입니다. 리마에서는 출입구 밖이나 소셜 미디어에서 개인이 파는 티켓 가운데 위조표가 흔합니다.
 - **결제:** 공식 매대에서는 카드를 쓸 수 있습니다. 공원 주변 노점상은 대개 현금을 받거나, 페루 사람 대부분이 쓰는 모바일 지갑인 야페(Yape)와 플린(Plin)으로 결제를 받습니다.
 - **춤:** 커플들은 통로나 관객 무리의 가장자리에서 춤을 춥니다. 이들에게 자리를 내어 주는 것도 예절의 하나이며, 함께 어울려 춤추면 반갑게 맞아 줍니다.

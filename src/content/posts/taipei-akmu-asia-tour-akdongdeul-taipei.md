@@ -29,7 +29,7 @@ tags:
 quickAnswer: AKMU Asia Tour (Akdongdeul) Taipei dates are January 16 and 17, 2027, and the venue for both tickets is Taipei Music Center Performance Hall in Taipei's Nangang district. January 16 is the opening show of AKMU ASIA TOUR 2027 [AKDONGDEUL], and January 17 was added later as a second night. The hall is a short walk from Kunyang or Nangang stations on the MRT Bannan (Blue) Line.
 faq:
   - q: What are the AKMU Akdongdeul Taipei dates and venue?
-    a: The Taipei dates are January 16 and 17, 2027, and both shows are at Taipei Music Center Performance Hall in Nangang. January 16 is the opening stop of AKMU ASIA TOUR 2027 [AKDONGDEUL]; January 17 was added later as a second show.
+    a: The Taipei dates are January 16 and 17, 2027, and both shows are at Taipei Music Center Performance Hall in Nangang. Saturday's show starts at 6pm and Sunday's at 5pm. January 16 is the opening stop of AKMU ASIA TOUR 2027 [AKDONGDEUL]; January 17 was added later as a second show.
   - q: How do I get to Taipei Music Center by MRT?
     a: Take the Bannan (Blue) Line to Kunyang Station for an eight-minute walk to the hall or Nangang Station for an eleven-minute walk. The Blue Line runs directly from Taipei Main Station in roughly 20 minutes with no transfer.
   - q: How long does the concert night take?
@@ -40,7 +40,7 @@ faq:
     a: Cool and damp, usually in the low-to-mid teens Celsius with frequent drizzle. The queue on the plaza is outdoors, so a light waterproof layer and a small umbrella are the practical choice.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://ticket.ibon.com.tw/ActivityInfo/Details/40093
 ---
@@ -51,7 +51,7 @@ Taipei hears it first. The Akdongdeul tour opens in Nangang, so the crowd at Tai
 
 The Taipei dates are January 16 and 17, 2027, and the venue for both is Taipei Music Center Performance Hall. January 16 is the first stop of AKMU ASIA TOUR 2027 [AKDONGDEUL]. The January 17 show was added afterwards, at the same hall.
 
-That makes this a two-night stand rather than a single date. Fans who hold tickets for both often treat the first night as the reveal and the second as the night they actually relax and sing along. Start times, seat maps and ticket links sit with the Taiwanese promoter's ticketing page, not with this guide.
+That makes this a two-night stand rather than a single date. Fans who hold tickets for both often treat the first night as the reveal and the second as the night they actually relax and sing along. The January 16 show starts at 6pm and the January 17 show at 5pm. The Taiwanese promoter's ticketing page carries the seat maps and ticket links.
 
 ## The siblings on stage
 
@@ -63,7 +63,7 @@ Their sound sits closer to acoustic pop and folk than to the choreography-heavy 
 
 The hall is purpose-built for pop. It anchors a three-part complex on Civic Boulevard in Nangang, alongside a cultural centre and an industry centre devoted to Taiwan's music business. The Performance Hall itself holds several thousand people: big enough for a full production, small enough that the back rows still read faces.
 
-The building's angular, pale exterior stands out on the wide boulevard, and the open plaza around it is where crowds collect before doors. Inside, the room is a single large auditorium with floor and tiered seating. Sightlines from the upper tiers are generally steep and direct, which suits a duo whose show depends on seeing who is singing.
+The building's angular, pale exterior stands out on the wide boulevard, and the open plaza around it is where crowds collect before doors. Inside, the first-floor special section is standing only, and the second and third floors are entirely seated. Sightlines from the upper tiers are generally steep and direct, which suits a duo whose show depends on seeing who is singing.
 
 ## The Blue Line out to Nangang
 
@@ -83,7 +83,7 @@ A few local habits make the night smoother:
 
 - **EasyCard (悠遊卡)**: tap in and out of the MRT with it. It also pays at 7-Eleven and FamilyMart, which saves fumbling for coins.
 - **No eating or drinking past the fare gates**: Taipei Metro enforces this with fines, so finish your bubble tea before you tap in.
-- **Convenience-store kiosks**: Taiwanese ticket platforms often use ibon (7-Eleven) or FamiPort (FamilyMart) machines to print tickets. Fans usually collect theirs in town rather than near the venue.
+- **Convenience-store kiosks**: tickets for both shows are sold through ibon online and at 7-Eleven kiosks across Taiwan. Fans usually collect theirs in town rather than near the venue.
 - **Singing along is normal**: local fans often know the Korean lyrics, and fan-made slogans or banners are common in the stands.
 - **A little Mandarin goes far**: "xièxie" (謝謝) for thank you, and staff at the venue generally manage basic English.
 

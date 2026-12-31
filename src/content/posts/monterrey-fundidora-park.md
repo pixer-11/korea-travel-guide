@@ -51,43 +51,25 @@ quickAnswer: >-
   Fundidora station.
 faq:
   - q: What are Fundidora Park's opening hours?
-    a: >-
-      The park is open every day of the week from 6:00 AM to 10:00 PM.
-      Attractions inside, such as Horno3 and Parque Plaza Sésamo, set their own
-      hours, so check their official websites separately.
+    a: The park is open every day of the week from 6:00 AM to 10:00 PM. Attractions inside, such as Horno3 and Centro de las Artes, set their own hours, so check their official websites separately.
   - q: How do I get to Fundidora Park by Metro?
-    a: >-
-      Take Metro Line 1 to Parque Fundidora station, which lets you out at the
-      park's northern side. Y Griega station, one stop on, is also within
-      walking distance. You can also walk about 2.5 km from the Macroplaza along
-      the Paseo Santa Lucía riverwalk.
+    a: Take Metro Line 1 to Parque Fundidora station, which lets you out at the park's northern side. Y Griega station, one stop on, is also within walking distance. You can also walk about 2.5 km from the Macroplaza along the Paseo Santa Lucía riverwalk.
   - q: How long should I spend at Fundidora Park?
-    a: >-
-      Allow two to three hours for the main paths, the lake and the furnaces.
-      Make it half a day if you add Horno3 and its summit ride, and a full day
-      if you're also walking Paseo Santa Lucía or taking children to Plaza
-      Sésamo.
+    a: Allow two to three hours for the main paths, the lake and the furnaces. Make it half a day if you add Horno3 and its summit ride, and a full day if you're also walking Paseo Santa Lucía.
   - q: When is the best time to visit Fundidora Park?
-    a: >-
-      The cooler months from November to March are the most comfortable.
-      Year-round, early mornings after the 6:00 AM opening and evenings before
-      the 10:00 PM close avoid the strongest midday heat. Weekdays are calmer
-      than weekends, when families fill the park.
+    a: The cooler months from November to March are the most comfortable. Year-round, early mornings after the 6:00 AM opening and evenings before the 10:00 PM close avoid the strongest midday heat. Weekdays are calmer than weekends, when families fill the park.
   - q: What is there to see besides the park itself?
-    a: >-
-      Inside or beside the grounds are Horno3 (the steel museum in a former
-      blast furnace), Parque Plaza Sésamo, Centro de las Artes with the Cineteca
-      and Fototeca, Cintermex, Auditorio Citibanamex and Arena Monterrey.
+    a: Inside or beside the grounds are Horno3, the steel museum in a former blast furnace, Centro de las Artes with the Cineteca and Fototeca, Cintermex, Auditorio Citibanamex and Arena Monterrey.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 ## A steelworks that turned into a park
 
 The smokestacks are still standing. Fundidora Park sits on the site of the Fundidora de Fierro y Acero de Monterrey, founded in 1900. It was the first integrated steel mill in Latin America, and it shut down in 1986.
 
-The city did not tear it down. It kept the blast furnaces, the rusted gantries, the rail lines and the brick industrial halls. Then it planted lawns, trees and jogging paths between them.
+The city did not tear it down. It kept the blast furnaces, the rusted gantries, the rail lines and the brick industrial halls. Then it planted lawns and trees and laid out jogging paths between them.
 
 That is the experience here. You walk under a canopy of trees and then come out in front of a riveted steel tower several storeys high. Behind it, the saddle-shaped peak of Cerro de la Silla fills the eastern skyline.
 
@@ -117,7 +99,6 @@ Walking it one way and taking the Metro back works well. You see the old centre,
 
 The park covers roughly 140 hectares, so it helps to know what is where. Inside or along the edges you will find:
 
-- **Parque Plaza Sésamo**, the Sesame Street amusement park, with rides and water attractions for younger children
 - **Cintermex**, the convention and exhibition centre
 - **Auditorio Citibanamex** and the open-air grounds used for big concerts and the Pa'l Norte music festival
 - **Centro de las Artes**, set in former industrial halls, with the Cineteca and Fototeca de Nuevo León
@@ -142,7 +123,7 @@ People in Monterrey call it simply "Fundidora," and the park is part of everyday
 
 **Respect the heat.** Monterrey summers are fierce, and shade between the furnaces is patchy. Carry water, a hat and sunscreen, and save the indoor spaces like Horno3 and Centro de las Artes for the middle of the day.
 
-**Expect families at weekends.** Saturdays and Sundays bring picnics, birthday groups and children heading to Plaza Sésamo. If you want quiet paths, visit on a weekday.
+**Expect families at weekends.** Saturdays and Sundays bring picnics, birthday groups and children heading to the play areas. If you want quiet paths, visit on a weekday.
 
 **Bring both card and cash.** Museums and larger venues take cards. Snack vendors and small stands along the paths are often easier to pay in pesos.
 
@@ -152,6 +133,6 @@ People in Monterrey call it simply "Fundidora," and the park is part of everyday
 
 Two to three hours is enough for a loop of the main paths, the lake and a look up at the furnaces. Add a couple of hours if you're doing Horno3 properly and riding to the top.
 
-A full day works if you combine the Paseo Santa Lucía walk, the museum and a film or exhibition at Centro de las Artes. Families heading to Plaza Sésamo should plan for a full day too.
+A full day works if you combine the Paseo Santa Lucía walk, the museum and a film or exhibition at Centro de las Artes. 
 
 November to March brings the most comfortable temperatures. The park stays open until 10:00 PM every night. In the evening, the lit-up steel structures look completely different from how they do by day, and the air has cooled enough for a long walk.

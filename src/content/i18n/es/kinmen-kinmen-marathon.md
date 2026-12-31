@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kinmen-kinmen-marathon
-srcHash: 'b881f5915d1e'
+srcHash: '5a18ae316cdd'
 title: 'Maratón de Kinmen: fechas, entradas y sede (Kinmen)'
 description: Las fechas de la 20.ª edición del Maratón de Kinmen (Taiwán) son el 16 y el 17 de enero de 2027. La carrera recreativa es el 16 de enero y sale del estadio Kincheng (Kincheng Stadium). El maratón, el medio maratón y los 10K son el 17 de enero y salen de la explanada del Centro de Servicios Conjuntos de Kinmen-Matsu (Kinmen-Matsu Joint Services Center).
 quickAnswer: Las fechas de la 20.ª edición del Maratón de Kinmen (Taiwán) son el 16 y el 17 de enero de 2027. El 16 de enero es la carrera recreativa, con salida en el estadio Kincheng (Kincheng Stadium). El 17 de enero son el maratón, el medio maratón y los 10K, que parten de la explanada del Centro de Servicios Conjuntos de Kinmen-Matsu (Kinmen-Matsu Joint Services Center). En la web oficial de la prueba figuran tanto las inscripciones, que aquí hacen las veces de entradas, como el programa completo. La mayoría de los corredores llega en avión desde la isla principal de Taiwán y se aloja en Jincheng.
 faq:
   - q: ¿Cuáles son las fechas del Maratón de Kinmen 2027?
-    a: Las fechas de la 20.ª edición son el 16 y el 17 de enero de 2027. La carrera recreativa es el 16 de enero; el maratón, el medio maratón y los 10K, el 17 de enero.
+    a: Las fechas de la 20.ª edición son el 16 y el 17 de enero de 2027. El 16 de enero, la salida de la carrera de 4 km es a las 7:30 y la de la caminata de 4 km a las 7:35. El 17 de enero, la salida del maratón es a las 6:50, la del medio maratón a las 7:00 y la de los 10K a las 7:10.
   - q: ¿Dónde está la salida de cada carrera?
-    a: La carrera recreativa sale del estadio Kincheng (Kincheng Stadium). El maratón, el medio maratón y los 10K parten de la explanada del Centro de Servicios Conjuntos de Kinmen-Matsu (Kinmen-Matsu Joint Services Center).
+    a: La salida de la carrera y la caminata de 4 km está en el estadio Kincheng (Kincheng Stadium). El maratón, el medio maratón y los 10K parten de la explanada del Centro de Servicios Conjuntos de Kinmen-Matsu (Kinmen-Matsu Joint Services Center).
   - q: ¿Cómo se llega a Kinmen?
     a: Casi todos los corredores vuelan al aeropuerto de Shangyi (Kinmen Shangyi Airport) desde Songshan (Taipéi), Taichung, Chiayi, Tainan o Kaohsiung. También hay un ferri que une el muelle de Shuitou (Shuitou Pier) con Xiamen.
   - q: ¿Dónde suelen alojarse los corredores?
@@ -22,8 +22,8 @@ faq:
 
 La de este año es la 20.ª edición, y la prueba se reparte a lo largo de un fin de semana. Las fechas son el 16 y el 17 de enero de 2027.
 
-- **16 de enero:** carrera recreativa, con salida en el estadio Kincheng (Kincheng Stadium).
-- **17 de enero:** maratón, medio maratón y 10K, con salida común en la explanada del Centro de Servicios Conjuntos de Kinmen-Matsu (Kinmen-Matsu Joint Services Center).
+- **16 de enero:** carrera de 4 km a las 7:30 y caminata de 4 km a las 7:35, ambas con salida en el estadio Kincheng (Kincheng Stadium).
+- **17 de enero:** maratón a las 6:50, medio maratón a las 7:00 y 10K a las 7:10, con salida común en la explanada del Centro de Servicios Conjuntos de Kinmen-Matsu (Kinmen-Matsu Joint Services Center).
 
 Este reparto marca el ritmo del fin de semana. El sábado es el día de las familias y de los corredores aficionados. Quienes compiten de verdad lo aprovechan para recoger la bolsa del corredor y pasear por las calles antiguas de Jincheng.
 
@@ -41,7 +41,7 @@ También hay un ferri entre el muelle de Shuitou (Shuitou Pier) y Xiamen, que ut
 
 ## Cómo se vive el fin de semana de la carrera en la isla
 
-Aquí no hay entradas, sino inscripciones. En la web oficial de la prueba se publican las categorías de inscripción, el programa y los mapas del recorrido de cada distancia. Lo habitual es recoger la bolsa del corredor en Jincheng la víspera de la carrera correspondiente.
+Aquí no hay entradas, sino inscripciones. En la web oficial de la prueba se publican las categorías de inscripción, el programa y los mapas del recorrido de cada distancia. La bolsa del corredor se recoge en persona en el Centro de Desarrollo Deportivo del Condado de Kinmen (Kinmen County Sports Development Center), en el número 261 de Minzu Road, en Jincheng. El horario de recogida es de 13:00 a 20:00 los días 14 y 15 de enero. Quienes corren el domingo también pueden recogerla el 16 de enero de 13:00 a 18:00.
 
 - **Dónde alojarse:** Jincheng, la localidad principal, reúne el mayor número de casas de huéspedes y queda cerca del estadio Kincheng.
 - **Desayuno antes de correr:** los vecinos toman gachas de arroz al estilo cantonés y fideos finos con ostras en pequeños locales de desayunos, muchos de los cuales solo aceptan efectivo.

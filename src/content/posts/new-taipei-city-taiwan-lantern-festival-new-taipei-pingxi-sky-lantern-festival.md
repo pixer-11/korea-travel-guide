@@ -32,7 +32,7 @@ faq:
   - q: What else is nearby?
     a: Shifen Waterfall, Jingtong's old station and coal-mining heritage, and Pingxi Old Street are all on the same rail line. Jiufen and Houtong Cat Village are close to Ruifang.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg/3840px-Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg
   credit: 'Photo: Jirka Matousek / Wikimedia Commons (CC BY 2.0)'
@@ -42,6 +42,9 @@ heroImage:
     x: 50
     'y': 40
 eventVerifiedOn: '2026-12-01'
+heldReason: duplicate
+heldFinal: the same festival as new-taipei-pingxi-sky-lantern-festival, which carries the confirmed 2027 nights (20 February in Shifen, 27 February at Pingxi Junior High School, per taiwan.net.tw); this one said 19 to 21 February. That guide stays and receives this address. Decided 2026-12-31.
+updatedDate: '2026-12-31'
 ---
 
 ## A valley full of rising paper

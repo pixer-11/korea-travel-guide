@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monterrey-macroplaza
-srcHash: 'f0b6c8586fdc'
+srcHash: 'f3bb281578d9'
 title: 'Macroplaza: guía de viaje de Monterrey (4.7★)'
 description: En el Centro de Monterrey, la Macroplaza es una enorme plaza pública que se extiende desde el Palacio de Gobierno hasta el MARCO. Con 4.7★ (91,260 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el Centro de Monterrey, la Macroplaza es una enorme plaza pública que se extiende desde el Palacio de Gobierno hasta el MARCO. Permanece abierta las 24 horas y las estaciones más cercanas son Zaragoza y Padre Mier, de la Línea 2 del Metro. Para librarse del calor más intenso, conviene recorrerla temprano por la mañana o ya de noche. Después vale la pena quedarse a contemplar el láser del Faro del Comercio sobre la ciudad.
@@ -22,7 +22,7 @@ faq:
 
 Desde un solo punto es imposible abarcar la Macroplaza con la mirada. Se trata de una sucesión de plazas, jardines y fuentes que atraviesa de norte a sur el Centro de Monterrey, y cada tramo cumple su propia función. En un extremo se alza un palacio de gobierno; en el otro, un museo de arte contemporáneo; entre ambos, una catedral.
 
-Para construirla, a principios de los años ochenta se demolieron varias manzanas de la ciudad. Con frecuencia figura entre las plazas urbanas más grandes del mundo, algo que los pies perciben antes que los ojos. Hacia el oriente, por encima de todas las azoteas, asoma la silueta en forma de montura del Cerro de la Silla, que sirve de referencia durante todo el trayecto.
+Para construirla, a principios de los años ochenta se demolieron varias manzanas de la ciudad. El resultado es una de las plazas urbanas más grandes del mundo, algo que los pies perciben antes que los ojos. Hacia el oriente, por encima de todas las azoteas, asoma la silueta en forma de montura del Cerro de la Silla, que sirve de referencia durante todo el trayecto.
 
 ## Recorrido de norte a sur
 
@@ -37,7 +37,7 @@ A paso constante y con paradas para fotografiar, el recorrido completo lleva apr
 
 ## El Faro del Comercio de noche
 
-De día es fácil malinterpretar el emblema de la plaza. Luis Barragán diseñó el Faro del Comercio en 1984 para conmemorar el centenario de la actividad comercial de la ciudad. Es una torre plana y ranurada de concreto rojo anaranjado que mide unos 70 metros de altura.
+De día es fácil malinterpretar el emblema de la plaza. El diseño del Faro del Comercio, obra de Luis Barragán, se remonta al menos a diciembre de 1981. El monumento se construyó para conmemorar el centenario de la Cámara de Comercio de Monterrey y se inauguró el 7 de diciembre de 1984. Es una torre plana y ranurada de concreto rojo anaranjado que mide unos 70 metros de altura.
 
 Al caer la noche se convierte en un auténtico faro: desde lo alto, un láser verde recorre el cielo del Centro y se distingue a varias cuadras de distancia. Ese es el mejor motivo para volver después del atardecer.
 

@@ -32,7 +32,7 @@ faq:
   - q: When are the Stray Kids Bangkok concerts?
     a: They take place on two nights, January 16 and 17, 2027, at IMPACT Arena in Muang Thong Thani, Pak Kret.
   - q: How do I get to IMPACT Arena from central Bangkok?
-    a: Take the MRT Pink Line to Muang Thong Thani. It connects with the BTS at Wat Phra Sri Mahathat and with the Purple Line at Nonthaburi Civic Center. A taxi or Grab is the other option, but traffic on concert nights often stretches the trip past an hour.
+    a: Take the MRT Pink Line to Muang Thong Thani station PK10 and change there for the Muang Thong Thani extension. It connects with the BTS at Wat Phra Sri Mahathat and with the Purple Line at Nonthaburi Civic Center. A taxi or Grab is the other option, but traffic on concert nights often stretches the trip past an hour.
   - q: Where do fans usually stay?
     a: Many stay at Novotel Bangkok IMPACT or in condo rentals inside Muang Thong Thani so they can walk to the arena. Others stay in central Bangkok and travel out for the show.
   - q: Do I need ID to get in?
@@ -47,19 +47,20 @@ eventOrganizer:
   url: https://www.livenationtero.co.th/
 eventOffers:
   url: https://ticketmaster.co.th/activity/detail/27th_straykidsbkk?lang=en-TH
+updatedDate: '2026-12-31'
 ---
 
 ## Two nights in Muang Thong Thani
 
 Stray Kids play IMPACT Arena on January 16 and 17, 2027. The Bangkok shows are two stops on the JYP group's world tour, and the eight members fill an indoor bowl that holds roughly 12,000 people. That makes it one of the larger rooms Thailand gives K-pop acts.
 
-The arena isn't in central Bangkok. It's in Muang Thong Thani, a planned district in Pak Kret, Nonthaburi province, just over the city line. Around it sit IMPACT Challenger's exhibition halls, a lakeside promenade and rows of condo towers. Thai concerts tend to run on Bangkok's January dry season, so the evenings are mild.
+The arena isn't in central Bangkok. It's in Muang Thong Thani, a planned district in Pak Kret, Nonthaburi province, just over the city line. Around it sit IMPACT Challenger's exhibition halls, a lakeside promenade and rows of condo towers. January falls in Bangkok's dry season, so the evenings are mild.
 
 ## Reaching IMPACT Arena
 
 Getting there takes longer than the map suggests. Coming from Sukhumvit or Siam, the drive often runs past an hour once traffic on the expressway and Chaeng Watthana Road backs up. Concert nights add to it.
 
-- **MRT Pink Line:** the monorail runs along Chaeng Watthana Road and serves Muang Thong Thani. It connects with the BTS at Wat Phra Sri Mahathat and the MRT Purple Line at Nonthaburi Civic Center.
+- **MRT Pink Line:** the monorail runs along Chaeng Watthana Road. Change at Muang Thong Thani station PK10 for the Muang Thong Thani extension. It connects with the BTS at Wat Phra Sri Mahathat and the MRT Purple Line at Nonthaburi Civic Center.
 - **Taxi or Grab:** this is easy on the way in. After the show, pickups around the arena jam up, so many fans walk out toward Chaeng Watthana Road first.
 - **From Don Mueang Airport:** the airport is a short drive east, which helps fans flying in on regional carriers.
 

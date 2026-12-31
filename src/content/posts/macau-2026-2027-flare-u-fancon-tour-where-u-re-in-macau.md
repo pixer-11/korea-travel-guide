@@ -22,12 +22,12 @@ eventFactsAsked: true
 tags:
   - macau
   - event
-quickAnswer: 'The 2026-2027 FLARE U FANCON TOUR: Where U''RE in Macau date is Saturday, January 16, 2027, and the venue is The Londoner Theatre inside The Londoner Macao on the Cotai Strip. Tickets and show details for the U''RE fancon are published by the organiser, The Londoner Macao, on its events page at londonermacao.com.'
+quickAnswer: 'The 2026-2027 FLARE U FANCON TOUR: Where U''RE in Macau date is Saturday, January 16, 2027, and the venue is The Londoner Theatre inside The Londoner Macao on the Cotai Strip. WanXing Entertainment organises the FLARE U fancon, and tickets are sold through Cotai Ticketing.'
 faq:
   - q: 'When and where is the FLARE U FANCON: Where U''RE in Macau?'
-    a: The Macau date is Saturday, January 16, 2027, and the venue is The Londoner Theatre inside The Londoner Macao on the Cotai Strip.
-  - q: Where are tickets for the U'RE fancon in Macau sold?
-    a: The organiser, The Londoner Macao, publishes ticket links and event details on its events page at londonermacao.com. Price tiers and any fan benefits appear on that listing.
+    a: The date is Saturday, January 16, 2027 at 6pm, and the venue is The Londoner Theatre inside The Londoner Macao on the Cotai Strip.
+  - q: Where are tickets for the FLARE U fancon in Macau sold?
+    a: Tickets are sold through Cotai Ticketing. The organiser, WanXing Entertainment, publishes details of fan benefits on Facebook and Weibo.
   - q: How do I get to The Londoner Theatre from Hong Kong?
     a: Most fans take a ferry to the Taipa or Outer Harbour Ferry Terminal, or a bus across the Hong Kong-Zhuhai-Macao Bridge. From there, free Sands resort shuttles run to The Londoner Macao, and the theatre is inside the resort.
   - q: What currency do I need at the venue?
@@ -44,13 +44,14 @@ heroImage:
   focus:
     x: 37
     'y': 25
+updatedDate: '2026-12-31'
 ---
 
 ## One night on the Cotai Strip
 
-The Macau stop sits on a Saturday night. The 2026-2027 FLARE U FANCON TOUR: Where U'RE brings U'RE to The Londoner Theatre, and the Macau date is January 16, 2027.
+The Macau stop sits on a Saturday night. The 2026-2027 FLARE U FANCON TOUR: Where U'RE brings FLARE U to The Londoner Theatre at 6pm on January 16, 2027.
 
-A fancon has a different shape from a concert. The format usually mixes performances with talk segments, games and fan-facing moments, so the evening feels closer to a conversation than a setlist. The specific programme for this stop belongs to the organiser, and nothing here guesses at it.
+A fancon has a different shape from a concert. The format usually mixes performances with talk segments, games and fan-facing moments, so the evening feels closer to a conversation than a setlist. 
 
 ## The Londoner Theatre and its building
 
@@ -58,15 +59,15 @@ The venue is The Londoner Theatre, inside The Londoner Macao resort. The buildin
 
 The theatre sits within the resort complex, so you reach it through indoor corridors rather than from the street. That matters in January. Walking between the Cotai resorts usually happens under cover, through linked malls and walkways, which keeps a fan's whole evening indoors if they want it that way.
 
-## Tickets, dates and where they live
+## Tickets and fan benefits
 
-The organiser for this stop is The Londoner Macao. It publishes the event listing, ticket links and show information on its events page at londonermacao.com.
+The organiser for this stop is WanXing Entertainment. Tickets are sold through Cotai Ticketing.
 
 A few points fans tend to keep in mind:
 
 - **Ticket names and ID:** K-pop fancons in the region often tie tickets to the buyer's name, so attendees usually carry the ID used at purchase.
-- **Fan benefits:** any extras such as photo sessions or send-offs are set by the organiser and listed with the tickets.
-- **Pricing:** price tiers appear on the official ticket listing, not here.
+- **Fan benefits:** WanXing Entertainment publishes any extras, such as photo sessions or send-offs, on its Facebook and Weibo accounts.
+- **Ticket limit:** Cotai Ticketing can cancel purchases above four tickets per person per transaction, including repeat bookings using the same name, address or credit card.
 
 ## Reaching Cotai from Hong Kong, Zhuhai and the peninsula
 

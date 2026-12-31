@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: los-angeles-k-play-fest-k-pop-convention
-srcHash: '206c758dd893'
+srcHash: '6accc434aca0'
 title: 'K-Play! Fest K-pop Convention en Los Ángeles: fechas, entradas y sede'
 description: Las fechas de la K-Play! Fest K-pop Convention Los Ángeles 2027 son el 16 y 17 de enero de 2027, y su sede es Fairplex, en Pomona (CA), a unos 48 km al este del centro de Los Ángeles.
 quickAnswer: Las fechas de la K-Play! Fest K-pop Convention Los Ángeles 2027 son el 16 y 17 de enero de 2027, y su sede es Fairplex, en Pomona (CA), a unos 48 km al este del centro de Los Ángeles. Organizada por los propios fans, esta convención gira en torno al Random Play Dance, al intercambio de photocards y a los encuentros con invitados. Las entradas y el programa están publicados por el organizador en kplayfest.com.
 faq:
   - q: ¿Cuándo y dónde es la K-Play! Fest Los Ángeles 2027?
-    a: Sus fechas son el 16 y 17 de enero de 2027, y la sede es Fairplex, en Pomona (CA), al este del centro de Los Ángeles.
+    a: Sus fechas son el 16 y 17 de enero de 2027, y la sede es Fairplex, en Pomona (CA), al este del centro de Los Ángeles. El horario de la convención es de 10:00 a 19:00, hora del Pacífico, ambos días.
   - q: ¿Dónde se publican las entradas y el programa?
     a: El organizador, K-Play! Fest, publica en kplayfest.com los enlaces de venta, los precios y el programa.
   - q: ¿Cómo se llega a Fairplex sin coche?
@@ -20,15 +20,15 @@ faq:
 
 ## Dos días de K-pop organizado por fans en Pomona
 
-Esta convención la hacen fans y está pensada para fans. Sus fechas son el 16 y 17 de enero de 2027, y ambas jornadas tienen como sede Fairplex, en Pomona. La edición de 2027 vuelve a este recinto ferial, conocido sobre todo por acoger la Feria del Condado de Los Ángeles (LA County Fair).
+Esta convención la hacen fans y está pensada para fans. Sus fechas son el 16 y 17 de enero de 2027, y ambas jornadas tienen como sede Fairplex, en Pomona. El horario de la convención es de 10:00 a 19:00 ambos días. La edición de 2027 vuelve a este recinto ferial, conocido sobre todo por acoger la Feria del Condado de Los Ángeles (LA County Fair).
 
 El programa destaca tres grandes atractivos:
 
 - **Random Play Dance:** suenan fragmentos de canciones en orden aleatorio y quien se sabe la coreografía entra en el círculo
-- **Intercambio de photocards:** los coleccionistas cambian y venden tarjetas que guardan en carpetas y fundas
-- **Encuentros con invitados:** los nombres de los invitados figuran en la información del organizador
+- **Intercambio de photocards:** los coleccionistas intercambian las tarjetas que guardan en carpetas y fundas. Para vender tarjetas se necesita la autorización previa y por escrito del organizador
+- **Encuentros con invitados:** los nombres de los invitados figuran en kplayfest.com
 
-El organizador, K-Play! Fest, publica en kplayfest.com el programa, los datos de los invitados y los enlaces de venta de entradas. Los precios aparecen únicamente en esa web.
+El organizador, K-Play! Fest, publica en kplayfest.com el programa, los datos de los invitados y los enlaces de venta de entradas.
 
 ## Cómo llegar a Fairplex desde Los Ángeles
 
@@ -46,7 +46,7 @@ Esto es lo que suelen llevar los habituales del intercambio:
 
 - Fundas rígidas y fundas finas para cualquier tarjeta nueva
 - Una lista impresa o en el móvil con las tarjetas que buscan, ordenada por grupo y miembro
-- Billetes pequeños, aunque muchos vendedores aficionados aceptan también aplicaciones de pago
+- Billetes pequeños para comprar a los vendedores autorizados, aunque muchos también aceptan aplicaciones de pago
 
 El Random Play Dance tiene sus propias reglas no escritas. Cada bailarín entra con las canciones que conoce y se retira con las que no. A nadie le importa un estribillo a medio recordar, pero ocupar el centro durante la canción de otro provoca miradas de reproche. Muchos asistentes visten conjuntos inspirados en su grupo favorito o llevan lightsticks, y antes de fotografiar a otros fans lo normal es pedirles permiso.
 

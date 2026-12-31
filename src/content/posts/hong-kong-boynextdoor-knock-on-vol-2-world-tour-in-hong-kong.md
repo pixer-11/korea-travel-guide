@@ -15,12 +15,12 @@ eventFactsAsked: true
 tags:
   - hong kong
   - event
-quickAnswer: BOYNEXTDOOR - KNOCK ON Vol.2 World Tour in Hong Kong plays AsiaWorld-Arena (Hall 1) at AsiaWorld-Expo, beside Hong Kong International Airport, on January 16-17, 2027. Tickets and the event schedule are on asiaworld-expo.com. The easiest way there is the MTR Airport Express, which ends at AsiaWorld-Expo Station next to the halls.
+quickAnswer: BOYNEXTDOOR - KNOCK ON Vol.2 World Tour in Hong Kong plays AsiaWorld-Arena (Hall 1) at AsiaWorld-Expo, beside Hong Kong International Airport, on January 16-17, 2027. Cityline handles tickets, and the event schedule is on asiaworld-expo.com. The easiest way there is the MTR Airport Express, which ends at AsiaWorld-Expo Station next to the halls.
 faq:
   - q: When and where is BOYNEXTDOOR's KNOCK ON Vol.2 concert in Hong Kong?
-    a: There are two shows, on January 16 and 17, 2027, at AsiaWorld-Arena (Hall 1), AsiaWorld-Expo, on Chek Lap Kok next to Hong Kong International Airport.
+    a: There are two shows, at 6pm on Saturday, January 16, and 5pm on Sunday, January 17, 2027, at AsiaWorld-Arena (Hall 1), AsiaWorld-Expo, on Chek Lap Kok next to Hong Kong International Airport.
   - q: Where are tickets and show times published?
-    a: On the AsiaWorld-Expo event page at asiaworld-expo.com, which carries ticket links, the schedule and the venue's entry rules.
+    a: The AsiaWorld-Expo event page at asiaworld-expo.com carries Cityline ticket links, the schedule and the venue's entry rules. Entry takes the physical concert ticket, and a booking confirmation alone is not enough.
   - q: How do I get to AsiaWorld-Expo by public transport?
     a: Take the MTR Airport Express from Hong Kong, Kowloon or Tsing Yi station to its last stop, AsiaWorld-Expo Station, which is beside the halls. Another route is the MTR Tung Chung Line to Tung Chung, then a bus or taxi.
   - q: Where do fans usually stay?
@@ -39,7 +39,7 @@ heroImage:
     'y': 23
     top: 10
     bottom: 35
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventVenue: AsiaWorld-Arena (Hall 1), AsiaWorld-Expo
 eventVerifiedOn: '2026-12-27'
 eventOffers:
@@ -54,9 +54,9 @@ The arena is Hall 1 of AsiaWorld-Expo, a huge exhibition complex on Chek Lap Kok
 
 ## Where tickets and timings live
 
-AsiaWorld-Expo runs the official event page at asiaworld-expo.com. Ticket links, the schedule and the venue's entry rules are posted there. Show times and seating plans come from that page, not from fan accounts.
+AsiaWorld-Expo runs the official event page at asiaworld-expo.com. Ticket links, the schedule and the venue's entry rules are posted there. The Saturday show starts at 6pm and the Sunday show at 5pm.
 
-The two-date schedule means each night is a separate ticketed show. Fans who hold tickets for both nights are a familiar sight at arena tours, and the rest of the queue is usually trading photocards.
+The two-date schedule means each night is a separate ticketed show. Children must be at least three for the seated area. Coming back in after leaving takes a re-entry token and the original ticket. Fans who hold tickets for both nights are a familiar sight at arena tours, and the rest of the queue is usually trading photocards.
 
 ## Getting out of Chek Lap Kok after the encore
 
@@ -67,7 +67,7 @@ The real logistics start at the end of the show. AsiaWorld-Expo is a long way fr
 - **Staying nearby:** Hong Kong SkyCity Marriott sits right beside AsiaWorld-Expo, Regal Airport Hotel is connected to the terminal, and Tung Chung has more options around Citygate.
 - **Taxis:** Lantau taxis are blue. Urban red taxis also take fares out here, and the ranks get long queues.
 
-Inside, merch lines form well before doors open, and many fans spend the afternoon there. The official lightstick is the standard thing to carry. Bag rules and camera policy are set by the venue, and staff enforce them at the entry checks.
+Inside, merch lines form well before doors open, and many fans spend the afternoon there. The official lightstick is the standard thing to carry. Items larger than 38 × 30 × 20 cm, long umbrellas and digital or instant cameras are not allowed in the hall.
 
 ## Turning a concert trip into a Lantau day
 

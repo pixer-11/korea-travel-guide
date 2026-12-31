@@ -1,15 +1,15 @@
 ---
 lang: ko
 slug: macau-82major-macau-concert
-srcHash: 'f48c1183b72e'
+srcHash: '68bce99f7305'
 title: '82메이저 마카오 콘서트: 일정, 티켓, 공연장 안내 (마카오)'
 description: '82메이저 마카오 콘서트 ''82CLUB: out of control in MACAU''의 일정은 2027년 1월 16일이며, 장소는 마카오 코타이의 스튜디오 시티 이벤트 센터(Studio City Event Center)입니다.'
-quickAnswer: '82메이저 마카오 콘서트 ''82CLUB: out of control in MACAU''의 일정은 2027년 1월 16일이며, 장소는 마카오 코타이의 스튜디오 시티 이벤트 센터(Studio City Event Center)입니다. 주최사인 그레이트엠 엔터테인먼트(Great M Entertainment)가 공식 채널에 티켓 링크와 공연 정보를 올립니다. 팬들은 대부분 마카오의 페리 터미널이나 국경 검문소에서 리조트 무료 셔틀버스를 타고 스튜디오 시티로 이동합니다.'
+quickAnswer: '82메이저 마카오 콘서트 ''82CLUB: out of control in MACAU''의 일정은 2027년 1월 16일이며, 장소는 마카오 코타이의 스튜디오 시티 이벤트 센터(Studio City Event Center)입니다. 주최사인 WanXing Entertainment가 공식 채널에 티켓 링크와 공연 정보를 올립니다. 팬들은 대부분 마카오의 페리 터미널이나 국경 검문소에서 리조트 무료 셔틀버스를 타고 스튜디오 시티로 이동합니다.'
 faq:
   - q: 82메이저 마카오 콘서트의 일정과 장소는 어떻게 되나요?
-    a: '공연 일정은 2027년 1월 16일입니다. 장소는 마카오 코타이의 스튜디오 시티 이벤트 센터이고, 공연 타이틀은 ''82CLUB: out of control in MACAU''입니다.'
+    a: '공연 시작 시각은 2027년 1월 16일 오후 5시입니다. 장소는 마카오 코타이의 스튜디오 시티 이벤트 센터이고, 공연 타이틀은 ''82CLUB: out of control in MACAU''입니다.'
   - q: 주최사는 어디이며 티켓 정보는 어디에 공개되나요?
-    a: 82메이저의 소속사인 그레이트엠 엔터테인먼트가 주최합니다. 티켓 링크와 공연 정보는 이 회사의 공식 채널에 올라옵니다.
+    a: 주최사는 WanXing Entertainment입니다. 티켓은 Damai, Studio City Macau, Trip, Ctrip에서 판매합니다.
   - q: 홍콩에서 스튜디오 시티까지는 어떻게 가나요?
     a: 팬들은 대개 고속 페리로 타이파 또는 외항 페리 터미널까지 가거나, 버스로 강주아오 대교를 건넙니다. 도착한 곳에서 스튜디오 시티 무료 셔틀버스를 타면 리조트까지 바로 갈 수 있습니다.
   - q: 팬들은 주로 어디에 묵나요?
@@ -20,7 +20,7 @@ faq:
 
 ## 코타이에서 보내는 82CLUB의 하룻밤
 
-공연 일정은 2027년 1월 16일입니다. 82메이저(82Major)의 단독 콘서트 '82CLUB: out of control in MACAU'이며, 장소는 코타이 스트립의 스튜디오 시티 이벤트 센터(Studio City Event Center)입니다. 주최를 맡은 그레이트엠 엔터테인먼트(Great M Entertainment)는 그룹이 소속된 한국 기획사이기도 합니다.
+공연 시작 시각은 2027년 1월 16일 오후 5시입니다. 82메이저(82Major)의 단독 콘서트 '82CLUB: out of control in MACAU'이며, 장소는 코타이 스트립의 스튜디오 시티 이벤트 센터(Studio City Event Center)입니다. 주최사는 WanXing Entertainment이며, 그레이트엠 엔터테인먼트(Great M Entertainment)는 그룹의 한국 소속사입니다.
 
 그룹 이름은 한국의 국제전화 국가번호인 +82에서 따왔습니다. 홍콩과 중국 본토는 물론 더 먼 곳에서도 마카오의 하룻밤을 위해 찾아오는 팬들에게 꼭 어울리는 공연입니다.
 
@@ -32,7 +32,7 @@ faq:
 
 - **장소:** 스튜디오 시티 이벤트 센터, 마카오 코타이
 - **일정:** 2027년 1월 16일
-- **주최:** 그레이트엠 엔터테인먼트
+- **주최:** WanXing Entertainment
 - **공연 타이틀:** 82CLUB: out of control in MACAU
 
 ## 홍콩과 국경에서 코타이로 가는 길

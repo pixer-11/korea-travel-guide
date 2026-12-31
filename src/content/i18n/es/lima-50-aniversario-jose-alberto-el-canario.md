@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: lima-50-aniversario-jose-alberto-el-canario
-srcHash: '0c027862adae'
+srcHash: 'bf39cc90c73d'
 title: '50 Aniversario José Alberto ''El Canario'': fechas, entradas y recinto (Lima)'
 description: El 50 Aniversario de José Alberto 'El Canario' es un concierto de salsa de una sola noche en Lima. Su fecha es el sábado 16 de enero de 2027, en la Explanada del Parque de la Exposición, en el Cercado de Lima.
 quickAnswer: El 50 Aniversario de José Alberto 'El Canario' es un concierto de salsa de una sola noche en Lima. Su fecha es el sábado 16 de enero de 2027, en la Explanada del Parque de la Exposición, en el Cercado de Lima. Las entradas y el horario del evento están publicados en Teleticket (compra.teleticket.com.pe). La mayoría del público llega al parque en taxi por aplicación o en el Metropolitano, que tiene la estación Estadio Nacional justo al lado.
 faq:
   - q: ¿Cuándo y dónde es el concierto del 50 Aniversario de José Alberto 'El Canario'?
-    a: La fecha es el sábado 16 de enero de 2027. El recinto es la Explanada del Parque de la Exposición, en el Cercado de Lima (Perú), junto al museo de arte MALI.
+    a: La fecha es el sábado 16 de enero de 2027, con inicio a las 7 p. m. El recinto es la Explanada del Parque de la Exposición, en el Cercado de Lima (Perú), junto al museo de arte MALI.
   - q: ¿Dónde se venden las entradas?
-    a: La venta de entradas corre a cargo de Teleticket, en compra.teleticket.com.pe, donde también figuran los precios, las zonas y el horario del evento. En Lima, las entradas que ofrecen los revendedores a las puertas o en redes sociales son una fuente conocida de falsificaciones.
+    a: La venta de entradas corre a cargo de Teleticket, en compra.teleticket.com.pe. El concierto es solo para mayores de edad y no se admite a menores, ni siquiera acompañados de un adulto. En Lima, las entradas que ofrecen los revendedores a las puertas o en redes sociales son una fuente conocida de falsificaciones.
   - q: ¿Cómo se llega al Parque de la Exposición?
     a: El Metropolitano para en la estación Estadio Nacional, sobre la Vía Expresa, justo al lado del parque. Desde Miraflores, San Isidro o Barranco, la mayoría de los visitantes recurre a un taxi por aplicación, como Uber, Cabify o InDrive. En noches de concierto, el estacionamiento en los alrededores del parque es escaso.
   - q: ¿Qué tiempo hace en Lima a mediados de enero?
@@ -29,7 +29,7 @@ La fecha es el sábado 16 de enero de 2027. El recinto es la Explanada del Parqu
 - **Recinto:** Explanada del Parque de la Exposición, Lima
 - **Entradas y horario:** Teleticket, en compra.teleticket.com.pe
 
-Las categorías de entradas, los precios, la hora de apertura de puertas y los posibles teloneros figuran en esa página de Teleticket.
+La hora de inicio anunciada es a las 7 p. m. y la duración prevista del espectáculo es de unas cinco horas.
 
 ## El silbido detrás de "El Canario"
 
@@ -67,7 +67,7 @@ Lo que más hay que pensar es la vuelta. Al terminar un concierto, miles de pers
 
 El público de los conciertos limeños tiene algunas rutinas que vale la pena conocer.
 
-- **Acceso:** en los grandes espectáculos al aire libre de Lima suele haber revisión de bolsos y una lista de objetos prohibidos en la entrada. Las normas de este evento figuran en su página de Teleticket.
+- **Acceso:** en los grandes espectáculos al aire libre de Lima suele haber revisión de bolsos y una lista de objetos prohibidos en la entrada. El concierto es solo para mayores de edad y no se permite volver a entrar una vez que se ha salido.
 - **Entradas:** Teleticket es el vendedor oficial. En Lima, las entradas que ofrecen particulares a las puertas o en redes sociales son una fuente habitual de falsificaciones.
 - **Pagos:** en los puestos oficiales se aceptan tarjetas. Los vendedores ambulantes de los alrededores del parque suelen cobrar en efectivo o mediante Yape y Plin, las billeteras móviles que utiliza la mayoría de los peruanos.
 - **Baile:** las parejas bailan en los pasillos y en los márgenes del público. Dejarles espacio forma parte de la etiqueta, y sumarse al baile es bienvenido.

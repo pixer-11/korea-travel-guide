@@ -41,7 +41,10 @@ faq:
   - q: What is there to do near the venue before the show?
     a: Near AsiaWorld-Expo, fans often ride Ngong Ping 360 up to the Tian Tan Buddha, visit Tai O fishing village, or eat at Citygate Outlets in Tung Chung.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
+heldFinal: the same tour stop as hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong, which carries the confirmed dates (16 and 17 January 2027, AsiaWorld-Expo); this one said late 2026. That guide stays and receives this address. Decided 2026-12-31.
+updatedDate: '2026-12-31'
 ---
 
 ## Late 2026, on the tour map

@@ -43,6 +43,7 @@ draft: false
 eventOrganizer:
   name: iMe Malaysia
   url: https://ime.co
+updatedDate: '2026-12-31'
 ---
 
 ## One night, two members, one arena
@@ -67,7 +68,7 @@ That changes the room. Expect long stretches of chatter between songs, often in 
 
 Two things mark an EXO night in Malaysia: the lightstick and the freebies.
 
-EXO's official lightstick, nicknamed the Eribong by EXO-L, is the standard accessory. It is a white, rounded light with the group's logo, and inside the arena they turn into a single field of white. Many fans bring theirs from home; others buy one at the merch booth.
+EXO's official lightstick, nicknamed the Eribong by EXO-L, is the standard accessory. Each lightstick is a white, rounded light with the group's logo. Together they turn the arena into a single field of white. Many fans bring theirs from home; others buy one at the merch booth.
 
 Malaysian K-pop fan culture also has a strong freebie habit. Before doors, fans hand out small, self-made items to each other in the queue:
 
@@ -91,7 +92,7 @@ Seat maps, ticket tiers and prices sit with the tour's organiser and its ticketi
 
 A few things fans usually sort out in advance of the show itself:
 
-- the name on the ticket matching their ID, since K-pop events in Malaysia commonly enforce this
+- the name on the ticket matching their ID, since tickets cannot be changed or transferred after purchase
 - the venue's rules on cameras, banners and lightstick sizes
 - the merch booth's payment methods
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: taipei-akmu-asia-tour-akdongdeul-taipei
-srcHash: 'fe0cf1fa2fdd'
+srcHash: 'df5c0b8425d3'
 title: 'AKMU Asia Tour (Akdongdeul) en Taipéi: fechas, entradas y recinto'
 description: Las fechas de AKMU Asia Tour (Akdongdeul) en Taipéi son el 16 y el 17 de enero de 2027, y ambas funciones corresponden a la Taipei Music Center Performance Hall, en el distrito de Nangang.
 quickAnswer: Las fechas de AKMU Asia Tour (Akdongdeul) en Taipéi son el 16 y el 17 de enero de 2027, y el recinto de las dos funciones es la Taipei Music Center Performance Hall, en el distrito de Nangang. El 16 de enero corresponde al concierto inaugural de AKMU ASIA TOUR 2027 [AKDONGDEUL]; la noche del 17 se añadió más tarde como segunda función. A la sala se llega a pie desde las estaciones de Kunyang o Nangang, ambas en la línea Bannan (azul) del metro.
 faq:
   - q: ¿Cuáles son las fechas y el recinto de AKMU Akdongdeul en Taipéi?
-    a: En Taipéi, las fechas son el 16 y el 17 de enero de 2027, y las dos funciones corresponden a la Taipei Music Center Performance Hall, en Nangang. Con el concierto del 16 de enero arranca AKMU ASIA TOUR 2027 [AKDONGDEUL]; el del 17 se añadió después como segunda función.
+    a: En Taipéi, las fechas son el 16 y el 17 de enero de 2027, y el recinto de ambas funciones es la Taipei Music Center Performance Hall, en Nangang. La función del sábado es a las 18:00 y la del domingo, a las 17:00. Con el concierto del 16 de enero arranca AKMU ASIA TOUR 2027 [AKDONGDEUL]; el del 17 se añadió después como segunda función.
   - q: ¿Cómo se llega en metro al Taipei Music Center?
     a: Tome la línea Bannan (azul) hasta Kunyang, a unos 8 minutos a pie de la sala, o hasta Nangang, a unos 11 minutos. Esta línea sale directamente de la estación principal de Taipéi (Taipei Main Station) y el trayecto dura unos 20 minutos, sin transbordos.
   - q: ¿Cuánto tiempo ocupa la noche del concierto?
@@ -24,7 +24,7 @@ Taipéi es la primera en escucharlo. La gira Akdongdeul arranca en Nangang, de m
 
 En Taipéi, las fechas son el 16 y el 17 de enero de 2027, y el recinto de ambas funciones es la Taipei Music Center Performance Hall. Con el concierto del 16 de enero comienza AKMU ASIA TOUR 2027 [AKDONGDEUL]. La función del 17 de enero, en la misma sala, se añadió posteriormente.
 
-Se trata, por tanto, de dos noches seguidas y no de una fecha única. Muchos fans con entradas para ambas viven la primera como la gran revelación y la segunda como la noche para relajarse de verdad y cantar con el grupo. Los horarios de inicio, los planos de asientos y los enlaces de venta figuran en la página de entradas del promotor taiwanés, no en esta guía.
+Se trata, por tanto, de dos noches seguidas y no de una fecha única. Muchos fans con entradas para ambas viven la primera como la gran revelación y la segunda como la noche para relajarse de verdad y cantar con el grupo. La función del 16 de enero es a las 18:00 y la del 17 de enero, a las 17:00. Los planos de asientos y los enlaces de venta figuran en la página de entradas del promotor taiwanés.
 
 ## Los hermanos sobre el escenario
 
@@ -36,7 +36,7 @@ Su música se acerca más al pop acústico y al folk que a la corriente dominant
 
 La sala se construyó expresamente para el pop. Es la pieza central de un complejo de tres partes situado en el bulevar Cívico (Civic Boulevard) de Nangang, que completan un centro cultural y un centro dedicado a la industria musical de Taiwán. La Performance Hall tiene capacidad para varios miles de personas: suficiente para una producción completa y, a la vez, lo bastante reducida para que desde las últimas filas todavía se distingan las caras.
 
-Su fachada clara y angulosa destaca en el amplio bulevar, y la explanada abierta que la rodea es el punto donde se concentra el público antes de la apertura de puertas. En el interior hay un único gran auditorio con pista y gradas escalonadas. Desde los niveles superiores, la visibilidad suele ser directa gracias a la fuerte inclinación, algo muy adecuado para un dúo cuyo espectáculo exige ver quién está cantando en cada momento.
+Su fachada clara y angulosa destaca en el amplio bulevar, y la explanada abierta que la rodea es el punto donde se concentra el público antes de la apertura de puertas. En el interior, la zona especial de la primera planta es exclusivamente de pie, y todas las localidades de la segunda y la tercera planta son de asiento. Desde los niveles superiores, la visibilidad suele ser directa gracias a la fuerte inclinación, algo muy adecuado para un dúo cuyo espectáculo exige ver quién está cantando en cada momento.
 
 ## Hacia Nangang en la línea azul
 
@@ -56,7 +56,7 @@ Algunas costumbres locales facilitan la noche:
 
 - **EasyCard (悠遊卡)**: sirve para validar la entrada y la salida del metro. También se acepta en 7-Eleven y FamilyMart, lo que evita andar buscando monedas.
 - **Prohibido comer o beber una vez pasados los torniquetes**: el metro de Taipéi multa a quien incumple esta norma, así que conviene terminarse el té de burbujas antes de validar.
-- **Terminales de las tiendas de conveniencia**: las plataformas de venta taiwanesas suelen recurrir a las máquinas ibon (7-Eleven) o FamiPort (FamilyMart) para imprimir las entradas. Los fans normalmente las recogen en el centro de la ciudad y no cerca del recinto.
+- **Terminales de las tiendas de conveniencia**: las entradas para ambas funciones se venden a través de la web de ibon y en los terminales de los 7-Eleven de todo Taiwán. Los fans normalmente las recogen en el centro de la ciudad y no cerca del recinto.
 - **Cantar con el grupo es lo habitual**: muchos fans locales se saben las letras en coreano, y en las gradas abundan las pancartas y los lemas hechos por ellos mismos.
 - **Un poco de mandarín ayuda mucho**: "gracias" se dice "xièxie" (謝謝), y el personal del recinto suele defenderse en inglés básico.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-evo-singapore-2027-with-tekken-world-tour-global-finals
-srcHash: '38180aa0bb8c'
+srcHash: 'f4abcf8e2398'
 title: 2027新加坡Evo格斗大赛（同期举办铁拳世界巡回赛全球总决赛）：日期、门票与场馆（新加坡）
 description: 2027新加坡Evo格斗大赛日程为1月15日至17日，场馆是位于新加坡滨海湾区的滨海湾金沙会展中心。铁拳世界巡回赛全球总决赛的首个比赛日为1月14日。
 quickAnswer: 2027新加坡Evo格斗大赛日程为1月15日至17日，场馆是位于新加坡滨海湾区的滨海湾金沙会展中心（Marina Bay Sands Expo and Convention Centre）。铁拳世界巡回赛全球总决赛的首个比赛日为1月14日。门票与赛程由主办方RTS在evosingapore.gg/tickets公布。离场馆最近的地铁站是海湾舫站（Bayfront），环线和滨海市区线均在此停靠。

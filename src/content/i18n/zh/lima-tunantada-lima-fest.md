@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: lima-tunantada-lima-fest
-srcHash: 'f0107345a667'
+srcHash: '57b728be8f41'
 title: 图南塔达利马音乐节（Tunantada Lima Fest）：日期、门票与场地（利马）
 description: 图南塔达利马音乐节为期一天，以曼塔罗河谷的图南塔达音乐为主题，地点在利马市中心的博览会公园露天剧场（Anfiteatro del Parque de la Exposición），日期为2027年1月16日。
-quickAnswer: 图南塔达利马音乐节（Tunantada Lima Fest）为期一天，主题是曼塔罗河谷的图南塔达（tunantada）音乐，地点在利马市中心的博览会公园露天剧场（Anfiteatro del Parque de la Exposición），日期为2027年1月16日。领衔演出的是阿曼达·波塔莱斯（Amanda Portales）和马克斯·卡斯特罗（Max Castro），同台的还有其他安第斯民间艺人。门票和活动详情由Teleticket发布，网址为compra.teleticket.com.pe。
+quickAnswer: 图南塔达利马音乐节（Tunantada Lima Fest）为期一天，主题是曼塔罗河谷的图南塔达（tunantada）音乐，地点在利马市中心的博览会公园露天剧场（Anfiteatro del Parque de la Exposición），日期为2027年1月16日。阿曼达·波塔莱斯（Amanda Portales）和马克斯·卡斯特罗（Max Castro）是特邀嘉宾，同台的还有其他安第斯民间艺人。门票和活动详情由Teleticket发布，网址为compra.teleticket.com.pe。
 faq:
   - q: 2027年图南塔达利马音乐节的日期和地点是什么？
-    a: 日期为2027年1月16日，地点是博览会公园露天剧场（Anfiteatro del Parque de la Exposición）。这座露天剧场位于博览会公园内，紧邻利马国家体育场（Estadio Nacional）。
+    a: 音乐节的开演时间为2027年1月16日下午1点，地点是博览会公园露天剧场（Anfiteatro del Parque de la Exposición）。这座露天剧场位于博览会公园内，紧邻利马国家体育场（Estadio Nacional）。
   - q: 门票在哪里出售？
-    a: 门票通过Teleticket出售。compra.teleticket.com.pe上的活动页面列有票档、票价和入场信息。
+    a: 门票通过Teleticket出售。未满5岁的儿童不得入场，未成年人和陪同的成年人须各自持有同一区域的门票。compra.teleticket.com.pe上的活动页面列有票档、票价和入场信息。
   - q: 图南塔达利马音乐节有哪些艺人演出？
-    a: 领衔演出的是有“秘鲁新娘”（La Novia del Perú）之称的阿曼达·波塔莱斯和马克斯·卡斯特罗，同台的还有其他承袭曼塔罗河谷传统的安第斯民间艺人。各场演出时间公布在Teleticket的活动页面上。
+    a: 有“秘鲁新娘”（La Novia del Perú）之称的阿曼达·波塔莱斯和马克斯·卡斯特罗是特邀嘉宾，同台的还有其他承袭曼塔罗河谷传统的安第斯民间艺人。各场演出时间公布在Teleticket的活动页面上。
   - q: 乘公共交通怎么去博览会公园？
     a: 利马快速公交（Metropolitano）沿共和国大道（Paseo de la República）行驶，从中央站（Estación Central）和国家体育场站步行到公园都只需几分钟。乘出租车或用网约车，可以在7月28日大道（Avenida 28 de Julio）或加西拉索·德拉维加大道（Garcilaso de la Vega）下车。
   - q: 什么是图南塔达？
@@ -37,7 +37,7 @@ faq:
 
 ## 首届音乐节的日期、场地与门票
 
-日期为2027年1月16日，地点是博览会公园露天剧场（Anfiteatro del Parque de la Exposición）。博览会公园是利马老城区（Cercado de Lima）南缘的一座大公园，这座露天剧场就在公园里面。
+音乐节的开演时间为2027年1月16日下午1点，地点是博览会公园露天剧场（Anfiteatro del Parque de la Exposición），全程约10小时。博览会公园是利马老城区（Cercado de Lima）南缘的一座大公园，这座露天剧场就在公园里面。
 
 门票通过秘鲁最主要的票务平台Teleticket出售。compra.teleticket.com.pe上的活动页面列有票档、票价和入场信息。剧场是一座面朝舞台的阶梯式露天看台，现场感受与其说像在剧院里坐着看戏，不如说更像一场夏日演唱会。
 
@@ -51,9 +51,9 @@ faq:
 
 ## 演出阵容
 
-领衔的两位都是胡宁民间音乐中最知名的歌手。几十年来一直被称为“秘鲁新娘”（La Novia del Perú）的**阿曼达·波塔莱斯（Amanda Portales）**，是中部安第斯地区最具代表性的瓦伊诺（huayno）歌手之一。有她坐镇，就知道这是一个老少同乐的夜晚：爷爷奶奶辈的人对她的歌都能倒背如流。
+特邀嘉宾中有两位是胡宁民间音乐界最知名的歌手。几十年来一直被称为“秘鲁新娘”（La Novia del Perú）的**阿曼达·波塔莱斯（Amanda Portales）**，是中部安第斯地区最具代表性的瓦伊诺（huayno）歌手之一。有她坐镇，就知道这是一个老少同乐的夜晚：爷爷奶奶辈的人对她的歌都能倒背如流。
 
-与她并列领衔的是**马克斯·卡斯特罗（Max Castro）**，当地其他民间艺人也加入了演出阵容。完整的出场顺序和各场时间公布在Teleticket的活动页面上，本文不作罗列。演出中常有大段的器乐演奏：在图南塔达里，乐队不只是伴奏，本身就是主角。
+**马克斯·卡斯特罗**（Max Castro）也是特邀嘉宾，演出阵容中还有当地其他民间艺人。完整的出场顺序和各场时间公布在Teleticket的活动页面上，本文不作罗列。演出中常有大段的器乐演奏：在图南塔达里，乐队不只是伴奏，本身就是主角。
 
 ## 前往博览会公园
 

@@ -1,9 +1,6 @@
 ---
 title: 'Central Market: Kuala Lumpur Travel Guide (4.4★)'
-description: >-
-  Central Market sits at the edge of Kuala Lumpur City Centre, a two-storey art
-  deco building painted pale blue that's been selling crafts and souvenirs since
-  the 1980s. 4.4★ (63,651 reviews). What visitors say, hours, and tips.
+description: Central Market sits at the edge of Kuala Lumpur City Centre, a two-storey art deco building painted pale blue that's been selling crafts and souvenirs since the 1980s.
 country: Malaysia
 region: Kuala Lumpur
 category: hidden-gem
@@ -74,38 +71,23 @@ quickAnswer: >-
   stalls, more if you're eating or catching a show on the outdoor stage.
 faq:
   - q: How do I get to Central Market in Kuala Lumpur?
-    a: >-
-      Take the LRT to Pasar Seni station, which is named after the market and
-      sits right outside it. It's also walkable from Chinatown's Petaling
-      Street, about five minutes north.
+    a: Take the LRT to Pasar Seni station, which is named after the market and sits right outside it. It's also about a five-minute walk northwest from Chinatown's Petaling Street.
   - q: What's the best time to visit Central Market to avoid crowds?
-    a: >-
-      Weekdays are calmer across the full 10am–10pm opening hours. Weekends
-      between 12pm and 8pm are the busiest stretch, so aim for right at opening
-      or after 8pm if you can only go then.
+    a: Weekdays are calmer across the full 10am–10pm opening hours. Weekends between 12pm and 8pm are the busiest stretch, so aim for right at opening or after 8pm if you can only go then.
   - q: How long should I spend at Central Market?
-    a: >-
-      An hour covers a solid browse of the ground floor stalls. Add more time if
-      you want to explore the quieter upper floors, eat at one of the food
-      stalls, or catch a performance on the outdoor stage.
+    a: An hour covers a solid browse of the ground floor stalls. Add more time if you want to explore the quieter upper floor, eat at one of the food stalls or catch a performance on the outdoor stage.
   - q: Is Central Market a food market or a shopping market?
-    a: >-
-      It's primarily a crafts and souvenir mall, not a wet market, despite
-      occupying a former wet market building. Food stalls and cafes are
-      scattered throughout rather than being the main draw.
+    a: It's primarily a crafts and souvenir mall, not a wet market, despite occupying a former wet market building. Alongside the food stalls and cafés, there's a dedicated food hall called Makan Hall in the Pasar Besar section.
   - q: What's nearby Central Market worth combining into the same trip?
-    a: >-
-      Petaling Street (Chinatown) is a five-minute walk north, the Klang River
-      walkway is just south, and Sri Mahamariamman Temple and Masjid Jamek are
-      both within easy walking distance.
+    a: Petaling Street in Chinatown is a five-minute walk southeast, the Klang River walkway is just south, and Sri Mahamariamman Temple and Masjid Jamek are both within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 ## What you're actually walking into
 
-Central Market is not a food market or a wet market, despite the name. It's a covered arts-and-crafts mall in a restored art deco building, painted the pale blue and salmon that's become its signature look across KL postcards.
+Central Market is primarily a crafts and souvenir market, with a dedicated food hall. It's a covered arts-and-crafts mall in a restored art deco building, painted the pale blue and salmon that's become its signature look across KL postcards.
 
 The building dates back to the 1930s as a wet market before being converted into a cultural and retail space. Inside, the layout runs like a grid of narrow lanes lined with stalls selling batik, songket fabric, wood carvings, pewter, and printed t-shirts. An outdoor stage sits at one end, used for occasional cultural performances and busking.
 
@@ -113,16 +95,16 @@ The building dates back to the 1930s as a wet market before being converted into
 
 The market is in Kuala Lumpur City Centre, an easy walk from Pasar Seni LRT station, which sits almost directly outside. The station name itself is the Malay word for Central Market, so you can't really miss the connection.
 
-From there, Chinatown's Petaling Street is a five-minute walk north, and the Klang River walkway (River of Life) runs close by to the south. Many visitors fold Central Market into a longer loop that includes the Sri Mahamariamman Temple and Masjid Jamek.
+From Central Market, Chinatown's Petaling Street is a five-minute walk southeast, and the Klang River walkway runs close by to the south. Many visitors fold Central Market into a longer loop that includes the Sri Mahamariamman Temple and Masjid Jamek.
 
 ## What to expect on the ground floor versus upstairs
 
-The ground floor is the busiest, packed with souvenir stalls: keychains, magnets, sarongs, and shops selling Malaysian snacks like pineapple tarts and dodol. Upper floors thin out into more specialised craft vendors, tailors doing batik work, and a few art galleries.
+The ground floor is the busiest, packed with souvenir stalls: keychains, magnets, sarongs, and shops selling Malaysian snacks like pineapple tarts and dodol. Upstairs you'll find more specialised craft vendors, tailors doing batik work and a few art galleries.
 
-Food is scattered throughout rather than concentrated in one hall. Expect stalls selling laksa, satay, and Malay kuih alongside a handful of Western-style cafes squeezed between the souvenir shops.
+The Pasar Besar section has a dedicated food hall called Makan Hall, alongside Market Hall and Makers Hall. Expect stalls selling laksa, satay, and Malay kuih alongside a handful of Western-style cafes squeezed between the souvenir shops.
 
 - Ground floor: souvenirs, snacks, quick bites
-- Upper floors: batik tailors, craft galleries, quieter browsing
+- Upper floor: batik tailors, craft galleries, quieter browsing
 - Outdoor stage: cultural performances, occasional live music
 
 ## Timing your visit around the crowds

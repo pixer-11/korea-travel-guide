@@ -19,13 +19,13 @@ tags:
 quickAnswer: The aespa World Tour plays London at The O2 arena on the Greenwich Peninsula on Saturday 16 January 2027, with tickets sold through the arena's authorised ticketing channels. The venue is a short walk across the plaza from North Greenwich station on the Jubilee line, which is how most fans arrive and leave.
 faq:
   - q: When and where does the aespa World Tour play in London?
-    a: aespa performs at The O2 arena on the Greenwich Peninsula, south-east London, on Saturday 16 January 2027.
+    a: aespa performs at The O2 arena on the Greenwich Peninsula, south-east London, on Saturday 16 January 2027. Doors open at 6:30pm.
   - q: What is the best way to get to The O2?
     a: Take the Jubilee line to North Greenwich. The station opens onto the plaza in front of the dome, a few minutes' walk from the arena. Uber Boat by Thames Clippers stops at North Greenwich Pier, and the IFS Cloud Cable Car links to Royal Victoria on the DLR.
   - q: Where should I buy tickets?
-    a: Arena tickets are sold through The O2's authorised ticketing partners and the tour's official sellers, and any official resale goes through the same platforms. Tickets from unofficial social media resellers are a common source of fake or duplicate barcodes.
+    a: Arena tickets are sold through The O2's authorised ticketing partners and the tour's official sellers, and any official resale goes through the same platforms. Under-16s must have seated tickets and cannot enter standing areas. Tickets from unofficial social media resellers are a common source of fake or duplicate barcodes.
   - q: What do fans usually bring to an aespa concert?
-    a: Most fans bring aespa's official lightstick, a phone with the ticket in the official app, and a small bag so they get through security quickly. Plenty also bring banners, slogan towels and small free gifts to swap in the queue.
+    a: Most fans bring aespa's official lightstick, a phone and a small bag so they get through security quickly. Tickets bought through The O2 or AXS are shown on the phone in The O2 app. Plenty also bring banners, slogan towels and small free gifts to swap in the queue.
   - q: How do I avoid the crowd leaving the arena?
     a: North Greenwich station often runs queue control after big shows. Many fans wait it out with food or a drink inside the dome, take a boat from North Greenwich Pier, or catch a bus towards Greenwich or Stratford instead.
 aiGenerated: true
@@ -44,7 +44,7 @@ eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.co.uk
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.axs.com/uk/events/1425626/aespa-tickets?skin=theo2
 ---
@@ -53,7 +53,7 @@ eventOffers:
 
 The O2 doesn't look like an arena from outside. It looks like a huge white tent pinned to the Thames by twelve yellow masts, on a bend of the river opposite Canary Wharf. The concert hall sits inside that tent, along with a whole indoor street of restaurants and bars.
 
-On Saturday 16 January 2027, aespa brings its world tour into that hall. The SM Entertainment group is Karina, Giselle, Winter and Ningning. They debuted in November 2020 with "Black Mamba" and built their sound on tracks like "Next Level", "Savage", "Supernova" and "Whiplash". Their fanbase calls itself MY, and on a show night the peninsula fills up with them.
+On Saturday 16 January 2027, aespa brings its world tour into that hall. Doors open at 6:30pm. The SM Entertainment group is Karina, Giselle, Winter and Ningning. They debuted in November 2020 with "Black Mamba" and built their sound on tracks like "Next Level", "Savage", "Supernova" and "Whiplash". Their fanbase calls itself MY, and on a show night the peninsula fills up with them.
 
 ## Getting to the Greenwich Peninsula
 
@@ -73,7 +73,7 @@ Under the canopy, the space between the outer tent and the arena is a covered wa
 
 Many fans make an afternoon of it. They eat on the indoor street, meet up with friends they know from fan chats, and queue at the merchandise stands. Merch lines at K-pop arena shows often outlast the walk from the station, and on a Saturday the dome's restaurants also fill with non-concert visitors.
 
-Entry into the arena itself goes through security with bag searches. Small bags clear the checks fastest. People with large backpacks or suitcases tend to lose time at the door.
+Entry into the arena itself goes through security with bag searches. Small bags clear the checks fastest. Backpacks, travel cases, laptop bags, camera bags and large tote bags are banned from the arena, and each person may bring one bag no larger than A4. Nobody is let back in after leaving the arena.
 
 ## The lightstick sea and the fanchant
 
@@ -97,7 +97,7 @@ There's a shared code at these shows, and following it makes the night easier fo
 
 Tickets for arena shows at The O2 are sold through the venue's authorised ticketing partners and the tour's official sellers. Face-value resale, where it exists, goes through those same platforms.
 
-Big K-pop dates draw a lot of unofficial resellers on social media. Fake or duplicated mobile tickets are a common way fans end up stuck at the turnstile. Fans usually stick to official platforms and keep their tickets in the official app, not as screenshots, because many arena tickets now use rotating barcodes.
+Big K-pop dates draw a lot of unofficial resellers on social media. Fake or duplicated mobile tickets are a common way fans end up stuck at the turnstile. Tickets bought through The O2 or AXS are shown on the phone in The O2 app.
 
 The O2 also has accessible seating and an access booking route for disabled fans, run through its own access team.
 

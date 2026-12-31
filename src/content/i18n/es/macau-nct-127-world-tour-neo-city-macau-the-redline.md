@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: macau-nct-127-world-tour-neo-city-macau-the-redline
-srcHash: '912869843943'
+srcHash: '4ab28b28f326'
 title: 'NCT 127 World Tour ''NEO CITY: MACAU - THE REDLINE'': fechas, entradas y recinto (Macao)'
 description: 'La quinta gira mundial del grupo de K-pop NCT 127, ''NEO CITY: MACAU - THE REDLINE'', tiene parada en Macao el 16 de enero de 2027, y la venta de entradas empieza el 4 de diciembre.'
 quickAnswer: 'La quinta gira mundial del grupo de K-pop NCT 127, ''NEO CITY: MACAU - THE REDLINE'', tiene parada en Macao el 16 de enero de 2027, y la venta de entradas empieza el 4 de diciembre. La mayoría de los fans que viajan hasta allí llegan desde Hong Kong en el autobús del puente o en ferri, o bien por tierra desde Zhuhai. Lo habitual es alojarse en Cotai o en Taipa, las zonas que concentran los grandes conciertos en pabellón de la ciudad.'
 faq:
   - q: '¿Cuándo es el concierto NEO CITY: THE REDLINE de NCT 127 en Macao?'
-    a: La fecha de Macao dentro de la quinta gira mundial de NCT 127 es el sábado 16 de enero de 2027. La venta de entradas empieza el 4 de diciembre.
+    a: El concierto de Macao de la quinta gira mundial de NCT 127 es el sábado 16 de enero de 2027 a las 19:00. La venta de entradas empieza el 4 de diciembre.
   - q: ¿Dónde suelen hacerse los grandes conciertos de K-pop en Macao?
     a: Casi todos los conciertos multitudinarios de K-pop en Macao se hacen en los pabellones cubiertos de los complejos turísticos de Cotai, como el Galaxy Arena de Galaxy Macau o The Venetian Arena de The Venetian Macao, donde actuará NCT 127.
   - q: ¿Cómo llegan los fans a Macao desde Hong Kong?
@@ -20,15 +20,15 @@ faq:
 
 ## Una noche de enero
 
-El sábado 16 de enero de 2027 es la fecha de NCT 127 en Macao, una de las paradas de 'NEO CITY: THE REDLINE', la quinta gira mundial del grupo. Todas las giras de NCT 127 han llevado el nombre NEO CITY, así que los NCTzens veteranos ya conocen la fórmula: un concierto de larga duración que repasa el repertorio del grupo, con el rap, las coreografías y los cánticos del público a pleno volumen.
+El concierto de NCT 127 en The Venetian Arena, dentro de The Venetian Macao, es el sábado 16 de enero de 2027 a las 19:00. Es una de las paradas de 'NEO CITY: THE REDLINE', la quinta gira mundial del grupo. Todas las giras de NCT 127 han llevado el nombre NEO CITY, así que los NCTzens veteranos ya conocen la fórmula: un concierto de larga duración que repasa el repertorio del grupo, con el rap, las coreografías y los cánticos del público a pleno volumen.
 
 Al tratarse de una única fecha, el viaje resulta muy compacto. Quienes llegan en avión desde Hong Kong, la China continental, Taiwán o el Sudeste Asiático suelen plantearlo como un fin de semana de dos noches: llegan el viernes o el sábado por la mañana y se marchan el domingo. Macao es tan pequeña que toda la estancia cabe en un solo rincón de la ciudad.
 
 ## La venta de entradas del 4 de diciembre
 
-La venta de entradas empieza el 4 de diciembre. Los planos de localidades, las categorías de precio y los límites de compra los fija la entidad vendedora. Todas las cifras proceden únicamente de la ficha oficial de la gira.
+La venta de entradas empieza el 4 de diciembre. Las entradas se reservan por internet o por teléfono a través de Cotai Ticketing, con un límite de cuatro por persona y por transacción. Cotai Ticketing puede cancelar las entradas que superen ese límite.
 
-En Macao, las ventas de K-pop suelen funcionar igual que en el resto de Asia. Estos son los puntos principales:
+Para entrar hay que tener al menos tres años y disponer de una entrada. El acceso a las zonas de pie está reservado a personas de 12 años o más que midan al menos 140 cm. Estos son los puntos principales:
 
 - **Las colas virtuales** se abren a la hora de inicio de la venta, y las mejores zonas de pista suelen agotarse en cuestión de minutos.
 - **Las cuentas vinculadas a un documento de identidad** son frecuentes, de modo que en la entrada a menudo se exige que el nombre de la entrada coincida con el del pasaporte.
@@ -36,7 +36,7 @@ En Macao, las ventas de K-pop suelen funcionar igual que en el resto de Asia. Es
 
 ## Dónde se celebran los conciertos en pabellón en Macao
 
-El nombre del recinto figura en la ficha de venta de entradas. En la práctica, sin embargo, los grandes conciertos de K-pop en Macao se hacen casi siempre en alguno de los pabellones de Cotai, la franja de terreno ganado al mar entre Taipa y Coloane, flanqueada por complejos turísticos integrados.
+El concierto de NCT 127 es en The Venetian Arena, dentro de The Venetian Macao. En la práctica, sin embargo, los grandes conciertos de K-pop en Macao se hacen casi siempre en alguno de los pabellones de Cotai, la franja de terreno ganado al mar entre Taipa y Coloane, flanqueada por complejos turísticos integrados.
 
 El Galaxy Arena se encuentra dentro de Galaxy Macau, y The Venetian Arena, dentro de The Venetian Macao. Ambos son pabellones cubiertos integrados en complejos con casino. Para llegar a las puertas, los fans no recorren ninguna calle, sino vestíbulos de hotel, galerías comerciales y zonas de restauración. El veterano Macao Forum, situado en la península junto al Puerto Exterior, acoge eventos de menor escala.
 
@@ -44,7 +44,7 @@ Una noche de concierto en Cotai, al público habitual de fin de semana de los co
 
 ## Cómo entrar en Macao
 
-Macao tiene una frontera propia, distinta tanto de la de Hong Kong como de la de la China continental, por lo que cualquier ruta implica pasar un control de inmigración. Estas son las vías más habituales:
+Macao tiene fronteras separadas con Hong Kong y con la China continental, por lo que cualquier ruta implica pasar un control de inmigración. Estas son las vías más habituales:
 
 - **Puente Hong Kong-Zhuhai-Macao**: los autobuses lanzadera salen del puesto fronterizo de Hong Kong, junto a Tung Chung y el aeropuerto, y terminan en el puesto fronterizo de Macao, desde donde autobuses y taxis continúan hasta Cotai.
 - **Ferris**: TurboJet zarpa de la Terminal de Ferris Hong Kong-Macao, en Sheung Wan, y Cotai Water Jet cubre el trayecto hasta la Terminal de Ferris de Taipa, muy próxima a Cotai.

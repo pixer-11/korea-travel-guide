@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: singapore-evo-singapore-2027-with-tekken-world-tour-global-finals
-srcHash: '38180aa0bb8c'
+srcHash: 'f4abcf8e2398'
 title: '에보 싱가포르 2027(철권 월드 투어 글로벌 파이널 겸): 일정, 티켓, 장소 안내(싱가포르)'
 description: 에보 싱가포르 2027의 일정은 1월 15~17일이며, 장소는 싱가포르 마리나 베이 지구의 마리나 베이 샌즈 엑스포 & 컨벤션 센터입니다. 철권 월드 투어 글로벌 파이널의 개막일은 1월 14일입니다.
 quickAnswer: 에보 싱가포르 2027의 일정은 1월 15~17일이며, 장소는 싱가포르 마리나 베이 지구의 마리나 베이 샌즈 엑스포 & 컨벤션 센터입니다. 철권 월드 투어 글로벌 파이널의 개막일은 1월 14일입니다. 티켓과 세부 일정은 주최사 RTS가 evosingapore.gg/tickets에 공개합니다. 가장 가까운 MRT역은 서클선과 다운타운선이 지나는 베이프런트역입니다.

@@ -26,9 +26,9 @@ tags:
 quickAnswer: The Kinmen Marathon dates for its 20th edition are January 16-17, 2027, in Kinmen, Taiwan, with the leisure run on January 16 from Kincheng Stadium and the marathon, half-marathon and 10K on January 17 from the Kinmen-Matsu Joint Services Center plaza. Registration (the race's equivalent of tickets) and the full schedule are on the race's official site, and most runners fly in from Taiwan's main island and stay in Jincheng.
 faq:
   - q: What are the Kinmen Marathon 2027 dates?
-    a: The 20th edition's dates are January 16-17, 2027. The leisure run is on January 16, and the marathon, half-marathon and 10K are on January 17.
+    a: The 20th edition's dates are January 16-17, 2027. The 4 km run starts at 7:30am and the 4 km walk at 7:35am on January 16. On January 17, the marathon starts at 6:50am, the half-marathon at 7am and the 10K at 7:10am.
   - q: Where do the races start?
-    a: The leisure run starts at Kincheng Stadium. The marathon, half-marathon and 10K start at the Kinmen-Matsu Joint Services Center plaza.
+    a: The 4 km run and walk start at Kincheng Stadium. The marathon, half-marathon and 10K start at the Kinmen-Matsu Joint Services Center plaza.
   - q: How do I get to Kinmen?
     a: Most runners fly into Kinmen Shangyi Airport from Taipei Songshan, Taichung, Chiayi, Tainan or Kaohsiung. A ferry also connects Shuitou Pier with Xiamen.
   - q: Where do runners usually stay?
@@ -37,14 +37,15 @@ faq:
     a: Cool and often windy, because the northeast monsoon blows across the strait. Runners commonly start in an extra layer.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Two starts, two days
 
 This edition is the 20th, and the race is split across a weekend. The dates are January 16-17, 2027.
 
-- **January 16:** the leisure run, starting at Kincheng Stadium.
-- **January 17:** the full marathon, half-marathon and 10K, all starting at the Kinmen-Matsu Joint Services Center plaza.
+- **January 16:** the 4 km run at 7:30am and the 4 km walk at 7:35am, both starting at Kincheng Stadium.
+- **January 17:** the full marathon at 6:50am, the half-marathon at 7am and the 10K at 7:10am, all starting at the Kinmen-Matsu Joint Services Center plaza.
 
 That split shapes the weekend. Families and casual runners take the Saturday event. Racers keep Saturday for collecting race packs and walking the old streets of Jincheng.
 
@@ -62,7 +63,7 @@ A ferry also links Shuitou Pier with Xiamen, which some runners from the mainlan
 
 ## How race weekend works on the island
 
-Registration replaces tickets here. The race's official site publishes the entry categories, the schedule and course maps for each distance. Runners usually pick up race packs in Jincheng the day before their event.
+Registration replaces tickets here. The race's official site publishes the entry categories, the schedule and course maps for each distance. Race packs are collected in person at the Kinmen County Sports Development Center, 261 Minzu Road, Jincheng. Collection is from 1pm to 8pm on January 14 and 15. Sunday's runners can also collect from 1pm to 6pm on January 16.
 
 - **Where to stay:** Jincheng, the main town, has the most guesthouses and is close to Kincheng Stadium.
 - **Pre-race breakfast:** locals eat Guangdong-style congee and oyster vermicelli at small morning shops, many of which take cash only.

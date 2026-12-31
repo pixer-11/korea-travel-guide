@@ -27,7 +27,7 @@ faq:
   - q: What is the seating like at the Hong Kong Coliseum?
     a: The stage sits in the centre with seats on all four sides, rising in steep tiers. Distance from the stage matters more than which side you are on.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/5/54/Hong_Kong_Coliseum_2022_05_part1.jpg
   credit: 'Photo: Qwer132477 / Wikimedia Commons (CC BY-SA 4.0)'
@@ -39,9 +39,11 @@ heroImage:
 eventOrganizer:
   name: Warner Music Hong Kong Limited
   url: https://www.warnermusichk.com
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventOffers:
   url: https://www.urbtix.hk
+heldReason: duplicate
+heldFinal: the same four nights (20 to 23 January 2027, Hong Kong Coliseum) as hong-kong-gareth-t-coliseum-live-2027. "T-Coliseum" is Gareth.T's own show, not an Aaron Kwok or mixed-bill concert, so that guide stays and receives this address. Decided 2026-12-31.
 ---
 
 ## Not Aaron Kwok: this is Gareth.T's run

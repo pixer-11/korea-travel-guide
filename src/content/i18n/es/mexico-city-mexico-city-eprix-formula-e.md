@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mexico-city-mexico-city-eprix-formula-e
-srcHash: 'a400e54b0600'
+srcHash: '9ac8f2d51e56'
 title: 'ePrix de la Ciudad de México (Fórmula E): fechas, entradas y sede'
-description: El Autódromo Hermanos Rodríguez de la Ciudad de México acoge el 16 de enero de 2027 el ePrix de la Fórmula E, tercera fecha de la temporada 2026-27.
-quickAnswer: El ePrix de la Ciudad de México de Fórmula E corresponde al 16 de enero de 2027. La sede es el Autódromo Hermanos Rodríguez y la carrera es la tercera fecha de la temporada 2026-27. El calendario de la temporada y los enlaces para comprar entradas figuran en fiaformulae.com, el sitio oficial de la Fórmula E. La mayoría de los aficionados llega al circuito en la Línea 9 del Metro, bajándose en la estación Ciudad Deportiva o en la estación Velódromo.
+description: El ePrix de la Ciudad de México, primera fecha de la temporada 2026-27 de la Fórmula E, es el 16 de enero de 2027 en el Autódromo Hermanos Rodríguez de la Ciudad de México.
+quickAnswer: El ePrix de la Ciudad de México de Fórmula E corresponde al 16 de enero de 2027. La sede es el Autódromo Hermanos Rodríguez y la carrera es la primera fecha de la temporada 2026-27. El calendario de la temporada y los enlaces para comprar entradas figuran en fiaformulae.com, el sitio oficial de la Fórmula E. La mayoría de los aficionados llega al circuito en la Línea 9 del Metro, bajándose en la estación Ciudad Deportiva o en la estación Velódromo.
 faq:
   - q: ¿Cuándo es el ePrix de la Ciudad de México de 2027?
-    a: Corresponde al sábado 16 de enero de 2027 y es la tercera fecha de la temporada 2026-27 de la Fórmula E, la primera con los monoplazas Gen4.
+    a: Es el sábado 16 de enero de 2027, con inicio de la carrera a las 3:05 p. m., hora local, y es la fecha inaugural de la temporada 2026-27 de la Fórmula E, la primera con los monoplazas Gen4.
   - q: ¿Dónde se disputa el ePrix de la Ciudad de México?
     a: En el Autódromo Hermanos Rodríguez, situado dentro de la Ciudad Deportiva Magdalena Mixhuca, en la alcaldía Iztacalco, al oriente de la Ciudad de México. El trazado de la Fórmula E atraviesa la sección del estadio conocida como Foro Sol.
   - q: ¿Cómo se llega al circuito en transporte público?
@@ -26,9 +26,9 @@ Ese recinto concentra el bullicio del fin de semana. El resto de la pista aprove
 
 ## Fecha, ronda y lo que está en juego
 
-La carrera de 2027 corresponde al sábado 16 de enero de 2027. Es la tercera de las 21 carreras de la temporada 2026-27, la primera con los monoplazas Gen4 de la Fórmula E.
+La carrera de 2027 corresponde al sábado 16 de enero de 2027. Es la primera de las 21 carreras de la temporada 2026-27, la primera con los monoplazas Gen4 de la Fórmula E. Las dos carreras de Yeda que debían abrir la temporada se trasladaron a abril.
 
-Así, la Ciudad de México llega muy al principio de una nueva era técnica. Los equipos solo cuentan con los datos de dos carreras con los nuevos coches, de modo que la jerarquía todavía puede cambiar de una prueba a otra. En fiaformulae.com, el sitio de la Fórmula E, se encuentran el calendario completo y los enlaces de venta de entradas.
+Así, la prueba de la Ciudad de México es la primera carrera de una nueva era técnica. Los equipos llegan sin datos de competición de los nuevos coches, de modo que es difícil predecir el orden de llegada. En fiaformulae.com, el sitio de la Fórmula E, se encuentran el calendario completo y los enlaces de venta de entradas.
 
 La Fórmula E organiza sus fines de semana de forma muy concentrada. Los entrenamientos, la clasificación y la carrera caben en un programa breve, así que una sola jornada en el circuito permite ver casi toda la acción. El horario oficial de las sesiones aparece en el sitio del organizador.
 

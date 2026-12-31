@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: genting-highlands-genting-highlands-premium-outlets
-srcHash: '903fe5aaf7d1'
+srcHash: '48142c8fa118'
 title: 'Genting Highlands Premium Outlets: Guía de viaje (4,4★)'
-description: 'Genting Highlands Premium Outlets es un centro de tiendas outlet al aire libre situado a media montaña, en el KM13 de Genting Highlands, junto a la estación del teleférico Awana SkyWay. 4,4★ (29.425 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Genting Highlands Premium Outlets es un centro de tiendas outlet al aire libre situado a media montaña, en el KM13 de Genting Highlands, junto a la estación del teleférico Awana SkyWay. Abre todos los días de 10:00 a 22:00. Entre semana la afluencia es baja durante todo el día, pero los fines de semana el momento de mayor actividad va de 12:00 a 20:00, así que conviene venir un día laborable o después de las 21:00 en sábado o domingo.
+description: Genting Highlands Premium Outlets es un centro de tiendas outlet al aire libre situado a media montaña, en el KM13 de Genting Highlands, junto a la estación Sky Sentral del teleférico Awana SkyWay.
+quickAnswer: Genting Highlands Premium Outlets es un centro de tiendas outlet al aire libre situado a media montaña, en el KM13 de Genting Highlands, junto a la estación Sky Sentral del teleférico Awana SkyWay. Abre todos los días de 10:00 a 22:00. Entre semana la afluencia es baja durante todo el día, pero los fines de semana el momento de mayor actividad va de 12:00 a 20:00, así que conviene venir un día laborable o después de las 21:00 en sábado o domingo.
 faq:
   - q: ¿Cuál es el momento menos concurrido para visitar Genting Highlands Premium Outlets?
     a: Entre semana hay poca afluencia durante todo el horario de apertura, de 10:00 a 22:00. Los fines de semana, el momento más tranquilo es entre las 21:00 y las 22:00. Conviene evitar los fines de semana entre las 12:00 y las 20:00, que es cuando hay más gente.
   - q: ¿Cómo se llega desde Kuala Lumpur sin coche?
-    a: Se puede tomar un autobús exprés desde KL Sentral u otra terminal de Kuala Lumpur hasta la terminal de autobuses de la estación Awana SkyWay, a poca distancia a pie de los outlets. Grab también cubre esta ruta. Conviene reservar el trayecto de vuelta con antelación, ya que por la noche puede costar más encontrar coche en la montaña.
+    a: Se puede tomar un autobús exprés desde KL Sentral u otra terminal de Kuala Lumpur hasta Genting Highlands Premium Outlets Terminal, a poca distancia a pie de los outlets. Grab también cubre esta ruta. Conviene reservar el trayecto de vuelta con antelación, ya que por la noche puede costar más encontrar coche en la montaña.
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días de la semana de 10:00 a 22:00.
   - q: ¿Qué ropa conviene llevar?
-    a: Es recomendable llevar una chaqueta ligera y un paraguas. Los outlets están al aire libre, la temperatura es más fresca que en Kuala Lumpur, y la niebla o la lluvia por la tarde son habituales en las tierras altas.
+    a: Es recomendable llevar una chaqueta ligera y un paraguas. Los outlets están al aire libre. Aquí hace más fresco que en Kuala Lumpur y en las tierras altas son habituales la niebla y las lluvias por la tarde.
   - q: ¿Qué hay cerca?
-    a: La estación de Awana SkyWay está justo al lado de los outlets. El teleférico para en el templo de las Cuevas Chin Swee (Chin Swee Caves Temple) y luego continúa hacia arriba hasta SkyAvenue, en Resorts World Genting.
+    a: Sky Sentral, la estación donde se toma el teleférico Awana SkyWay, está justo al lado de los outlets. El teleférico para en el templo de las Cuevas Chin Swee (Chin Swee Caves Temple) y luego continúa hacia arriba hasta SkyAvenue, en Resorts World Genting.
 ---
 
 ## Un centro comercial outlet en la ladera de una montaña
@@ -24,21 +24,21 @@ La mayoría de los centros outlet se encuentran junto a una autopista. Este, en 
 
 La dirección es el KM13 de la carretera de Genting, en la zona de Awana, a media ladera. Más arriba se encuentran el casino y los hoteles de Resorts World Genting. Aquí abajo hay una larga hilera de tiendas outlet de marcas conocidas y un patio de comidas con una amplia variedad de cocinas.
 
-No es ningún secreto: es una de las paradas de compras más reseñadas de Malasia y mantiene una valoración constantemente alta. La clave está en elegir bien el momento de la visita.
+No es ningún secreto: es un lugar popular para ir de compras. La clave está en elegir bien el momento de la visita.
 
 ## Cómo subir la montaña
 
 La mayoría llega por carretera. El trayecto desde el centro de Kuala Lumpur dura aproximadamente una hora por la autopista Karak (E8) y luego por la sinuosa carretera de Genting. Los fines de semana esa subida puede convertirse en un atasco lento, una razón más para venir entre semana.
 
-Sin coche propio, hay varias opciones:
+Hay varias formas de llegar:
 
-- **Autobús exprés:** los servicios desde KL Sentral y otras terminales de Kuala Lumpur llegan hasta la terminal de autobuses de la estación Awana SkyWay, a poca distancia a pie de los outlets.
+- **Autobús exprés:** los servicios desde KL Sentral y otras terminales de Kuala Lumpur llegan hasta Genting Highlands Premium Outlets Terminal, a poca distancia a pie de los outlets.
 - **Aplicaciones de transporte:** Grab cubre la ruta desde Kuala Lumpur. Conviene organizar el trayecto de regreso antes del anochecer, porque la demanda en la montaña es irregular.
 - **En coche propio:** hay aparcamiento en el mismo lugar. Con niebla conviene tomar la carretera de montaña despacio, y al bajar usar marchas cortas.
 
 ## Entre semana, vacío; los fines de semana por la tarde, lleno
 
-Los datos de afluencia son inusualmente claros. Entre semana, todo el tramo de 10:00 a 22:00 se considera de baja afluencia. Un martes por la mañana y un jueves por la tarde resultan igual de tranquilos, así que conviene planificar según la propia agenda y no según la hora del día.
+ Entre semana, todo el tramo de 10:00 a 22:00 se considera de baja afluencia. Un martes por la mañana y un jueves por la tarde resultan igual de tranquilos, así que conviene planificar según la propia agenda y no según la hora del día.
 
 Los fines de semana son otra historia. **Conviene evitar estar aquí entre las 12:00 y las 20:00 los sábados y domingos.** Es cuando se notan las colas en los probadores, la falta de mesas en el patio de comidas y la presión en los aparcamientos.
 
@@ -75,14 +75,14 @@ Entre semana se puede comer a cualquier hora. El fin de semana, conviene comer a
 
 ## En el teleférico Awana SkyWay, del aparcamiento a las nubes
 
-Los outlets están justo al lado de la estación de Awana SkyWay, lo que convierte al centro comercial en un buen punto de partida. Desde aquí, el teleférico asciende sobre el dosel de la selva tropical hasta SkyAvenue, el centro comercial de la cima, en Resorts World Genting.
+Los outlets están justo al lado de la estación Sky Sentral del Awana SkyWay, lo que convierte al centro comercial en un buen punto de partida. Desde aquí, el teleférico asciende sobre el dosel de la selva tropical hasta SkyAvenue, el centro comercial de la cima, en Resorts World Genting. Los pasajeros de 16 años o menos deben viajar con un acompañante que se haga cargo de ellos y disponga de un billete, pase o pulsera válidos.
 
 A mitad de camino, la línea se detiene en el templo de las Cuevas Chin Swee (Chin Swee Caves Temple). Este complejo taoísta se aferra a la ladera, y su pagoda ofrece vistas sobre el valle cuando se despeja la niebla. Muchos visitantes interrumpen aquí el trayecto para pasear por las terrazas antes de continuar.
 
 Una ruta que funciona bien:
 
 1. Recorrer los outlets por la mañana, con energías frescas.
-2. Subir en el SkyWay, haciendo parada en Chin Swee por el camino.
+2. Subir en el Awana SkyWay, haciendo parada en Chin Swee por el camino. Del 18 al 22 de enero de 2027, el Awana SkyWay cierra por mantenimiento y en su lugar funciona el Genting SkyWay.
 3. Explorar SkyAvenue y el complejo turístico en la cima.
 4. Bajar de nuevo, recoger cualquier bolsa que se haya dejado en el coche, y volver a casa.
 
@@ -92,4 +92,4 @@ Antes de salir, conviene comprobar el estado operativo del SkyWay, ya que el tel
 
 Un comprador centrado puede recorrer los outlets en dos o tres horas. Si se pasea con calma y se añade una comida, se ocupa media jornada. Si además se suman el SkyWay, Chin Swee y la cima, la excursión desde Kuala Lumpur ocupa el día completo.
 
-Sea cual sea el plan, la regla se mantiene: venir entre semana, o un fin de semana después de las 21:00. Conviene llevar una capa de abrigo y tener en cuenta el tiempo de la carretera de montaña.
+Para una visita más larga, conviene venir entre semana. Los fines de semana, la última hora de apertura, de 21:00 a 22:00, es ideal para hacer unas compras rápidas. Conviene llevar una capa de abrigo y tener en cuenta el tiempo de la carretera de montaña.

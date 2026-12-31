@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: seoul-exo-kase-fancon-tour-silent-city-seoul
-srcHash: 'd14554eb8da5'
+srcHash: 'e12e42a0b170'
 title: '엑소 카세 팬콘 투어: 사일런트 시티(EXO-KaSe Fancon Tour: SILENT CITY) 서울 공연 일정·티켓·공연장 안내'
 description: '엑소 카세 팬콘 투어: 사일런트 시티 서울 공연의 일정은 2027년 1월 8일, 9일, 10일이며, 공연장은 서울 안암동의 고려대학교 화정 타이거돔입니다.'
 quickAnswer: '엑소 카세 팬콘 투어: 사일런트 시티 서울 공연의 일정은 2027년 1월 8일, 9일, 10일이며, 공연장은 서울 안암동의 고려대학교 화정 타이거돔입니다. 이 사흘이 투어의 첫 무대입니다. 주최사는 SM엔터테인먼트이며, 예매 관련 내용은 SM의 공식 공지에 나와 있습니다.'

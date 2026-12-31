@@ -9,7 +9,7 @@ eventStartDate: '2027-01-17'
 eventEndDate: '2027-01-17'
 eventVerifiedOn: '2026-12-23'
 eventRecurring: true
-eventVenue: Start at Congress & Fannin, Downtown Houston (finish at George R. Brown Convention Center)
+eventVenue: Start at Congress & Fannin, Downtown Houston (finish in front of The Grove at Discovery Green)
 eventOrganizer:
   name: Houston Marathon Committee
   url: https://www.chevronhoustonmarathon.com/
@@ -30,12 +30,12 @@ gallery: []
 tags:
   - houston
   - event
-quickAnswer: The Chevron Houston Marathon and the Aramco Houston Half Marathon share one date, Sunday, January 17, 2027, in downtown Houston. Both races start at Congress & Fannin and finish at the George R. Brown Convention Center. The Houston Marathon Committee publishes race entry, the course map and race-day schedule on chevronhoustonmarathon.com. Watching from the course needs no ticket.
+quickAnswer: The Chevron Houston Marathon and the Aramco Houston Half Marathon share one date, Sunday, January 17, 2027, in downtown Houston. Both races start at Congress & Fannin and finish in front of The Grove at Discovery Green. The Houston Marathon Committee publishes race entry, the course map and race-day schedule on chevronhoustonmarathon.com. Watching from the course needs no ticket.
 faq:
   - q: When is the 2027 Chevron Houston Marathon?
     a: The date is Sunday, January 17, 2027. The Aramco Houston Half Marathon is on the same morning.
   - q: Where do the races start and finish?
-    a: Both races start at Congress & Fannin in downtown Houston. Both finish at the George R. Brown Convention Center, which is across from Discovery Green.
+    a: Both races start at Congress & Fannin in downtown Houston. Both finish in front of The Grove at Discovery Green, across from the George R. Brown Convention Center.
   - q: Do spectators need tickets?
     a: No. Watching along the course is free. Race entry, registration and the course map are published by the Houston Marathon Committee on chevronhoustonmarathon.com.
   - q: How do spectators get downtown on race day?
@@ -44,19 +44,20 @@ faq:
     a: Mid-January mornings in Houston are usually cool. That is a big part of why the flat course is popular with runners chasing fast times.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## Sunday, January 17, 2027, downtown
 
-The date is Sunday, January 17, 2027. Two races share the same morning: the Chevron Houston Marathon and the Aramco Houston Half Marathon. Both start together at the corner of Congress Avenue and Fannin Street, at the northern edge of downtown. Both finish at the George R. Brown Convention Center on the east side of downtown.
+The date is Sunday, January 17, 2027. Two races share the same morning: the Chevron Houston Marathon and the Aramco Houston Half Marathon. Both races start at the corner of Congress Avenue and Fannin Street, at the northern edge of downtown. The wheelchair and handcycle divisions start at 6:35am, the elite half marathon at 6:45am and the elite marathon and both open fields at 6:55am. Both races finish in front of The Grove at Discovery Green on the east side of downtown.
 
 Houston holds the marathon every January. The timing suits runners because mid-winter mornings on the Gulf Coast are usually cool, while the city's humid heat is months away. The course is famously flat, so plenty of runners enter it to chase a personal best or a qualifying time.
 
 ## Entries, bibs and the convention center
 
-The race organiser is the Houston Marathon Committee. Race entry, registration rules and the course map are published on chevronhoustonmarathon.com. That site is also where the entry fee appears, so treat it as the place for prices. Entry has historically been decided by a lottery because demand is higher than the field size.
+The race organiser is the Houston Marathon Committee. Race entry, registration rules and the course map are published on chevronhoustonmarathon.com. Marathon runners must be at least 12 on race day. That site is also where the entry fee appears, so treat it as the place for prices. Entry has historically been decided by a lottery because demand is higher than the field size.
 
-The George R. Brown is more than the finish line. In the days before the race it usually hosts the race expo, where runners collect their bibs. The building fills a long block of Avenida de las Americas, directly across from Discovery Green, the downtown park. Runners' families usually spend their waiting time there.
+The George R. Brown Convention Center hosts the race expo. Marathon and half-marathon runners collect their race packets there on January 15 from 10am to 6pm or January 16 from 8:30am to 5pm, and there is no collection on race morning. Collection takes the confirmation email, printed or on a phone, and government-issued photo ID. Runners under 17 need only the email. The building fills a long block of Avenida de las Americas, directly across from Discovery Green, the downtown park. Runners' families usually spend their waiting time there.
 
 ## Where spectators stand
 
@@ -78,4 +79,4 @@ On race morning, downtown Houston is mostly closed to cars. The road closures sp
 - **Convention District station** on the Green and Purple lines is the closest stop to the George R. Brown and the finish.
 - **Family reunion areas** near the finish are where runners and supporters usually meet. Agreeing on a spot beforehand saves a lot of phone calls in the crowd.
 
-Runners from out of town often book downtown hotels close to the convention center, because they can walk to the start in the dark. Bring a layer for standing around before sunrise, even if the afternoon turns warm. Coffee shops and restaurants around Discovery Green and Main Street fill up with runners' families once the first finishers come in.
+Runners from out of town often book downtown hotels close to the convention center, because they can walk to the start in the dark. Bring a layer for standing around before sunrise, even if the afternoon turns warm. Apart from hydration packs, bags are not allowed in the start corrals or on the course. Coffee shops and restaurants around Discovery Green and Main Street fill up with runners' families once the first finishers come in.

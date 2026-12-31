@@ -31,7 +31,7 @@ tags:
 quickAnswer: Grasshopper Three in Love Concert 2027 (Taipei) consists of two shows at Taipei Arena on January 16–17, 2027, and tickets are sold through KKTIX. The organiser publishes tickets and the schedule on its KKTIX event page (kwan.kktix.cc), and the arena sits beside Exit 2 of Taipei Arena Station on the MRT's green Songshan–Xindian Line.
 faq:
   - q: When and where is the Grasshopper Three in Love concert in Taipei?
-    a: The dates are January 16 and 17, 2027, and the venue for both nights is Taipei Arena (台北小巨蛋) on Nanjing East Road Section 4, Songshan District.
+    a: The dates are January 16 and 17, 2027, and the venue for both nights is Taipei Arena (台北小巨蛋) on Nanjing East Road Section 4, Songshan District. On Saturday doors open at 6pm and the show starts at 7pm. On Sunday doors open at 5pm and the show starts at 6pm.
   - q: Where are tickets sold?
     a: Tickets are sold on KKTIX. The organiser publishes tickets and the schedule on its event page at kwan.kktix.cc, and that page is where prices are posted.
   - q: How do I get to Taipei Arena by MRT?
@@ -42,7 +42,7 @@ faq:
     a: Liaoning Street Night Market is a short walk from Nanjing Fuxing Station and stays open late. Raohe Street Night Market is a few stops east near Songshan Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## Three voices, four decades
@@ -51,7 +51,7 @@ Grasshopper (草蜢) formed in Hong Kong in the mid-1980s. Brothers 蔡一智 an
 
 Taiwanese audiences know them best for 《失戀陣線聯盟》, the Mandarin break-up anthem from the early 1990s. Its chorus still gets shouted back at karaoke rooms across the island. Hong Kong fans tend to connect more with the Cantonese catalogue, such as 《寶貝對不起》. A Taipei crowd usually brings both camps into one room.
 
-The "Three in Love" series is the trio's current concert run. The Taipei leg is two nights, January 16 and 17, 2027.
+The "Three in Love" series is the trio's current concert run. The Taipei leg is two nights, January 16 and 17, 2027. Saturday's show starts at 7pm and Sunday's at 6pm, with doors opening an hour before each show.
 
 ## The room at Nanjing East Road
 
@@ -63,7 +63,7 @@ Inside, seating rises in tiers on all sides of a flat arena floor. In-the-round 
 
 Ticketing runs through KKTIX, Taiwan's main event-ticketing platform. The organiser publishes tickets and the schedule at kwan.kktix.cc. KKTIX event pages typically also cover seating zones, door times and entry rules.
 
-KKTIX sales for arena acts usually need a member account, and buyers queue online in a virtual waiting room. Seat categories are usually split by section on a venue plan, and buyers typically match a price tier to a block when they choose seats.
+Buying online takes a KKTIX account with a verified phone number and email address. Seat categories are usually split by section on a venue plan. Every child needs a ticket, and children 110 cm tall or shorter cannot enter any third-floor section.
 
 ## Getting to the Little Dome
 
@@ -82,7 +82,7 @@ Taiwanese concert crowds are loud but orderly, and certain routines repeat at al
 - **Merch first:** fans usually head for the merchandise booths in the plaza well before doors, because popular items sell out.
 - **Light sticks and phones:** the crowd lights up the ballads. Fans usually save their full voices for the big Mandarin choruses.
 - **Encore calls:** when the main set ends, the arena keeps chanting until the band returns. Leaving at the first "goodbye" is a classic newcomer mistake.
-- **Bags and cameras:** KKTIX event terms usually cover professional cameras and recording. Staff at the arena enforce them.
+- **Bags and cameras:** cameras, video cameras and recording devices are banned from the arena, and taking photos or recording needs the organiser's permission.
 - **Leaving:** Taipei Arena Station gets packed at the end of the night. Many people walk east to Nanjing Sanmin Station or west towards Nanjing Fuxing to skip the crush.
 
 Most locals pay at nearby shops and convenience stores with an EasyCard or a credit card. Tipping is not part of Taiwanese restaurant or taxi culture.

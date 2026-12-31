@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ho-chi-minh-city-ho-chi-minh-city-marathon
-srcHash: 'e56a5824ca4d'
+srcHash: 'e9d844fa453c'
 title: 'Maratón de Ciudad Ho Chi Minh: fechas, inscripciones y sede (Ciudad Ho Chi Minh)'
 description: 'Maratón de Ciudad Ho Chi Minh: domingo 17 de enero de 2027, ante el Palacio de la Independencia. Los 42 km salen a las 2:30; dorsales, solo el 15 y el 16 de enero.'
-quickAnswer: La fecha del Maratón de Ciudad Ho Chi Minh es el domingo 17 de enero de 2027, con salida y meta en el parque 30 de Abril, en el bulevar Lê Duẩn, delante del Palacio de la Independencia (Distrito 1). Los 42 km salen a las 2:30, los 21 km a las 3:30 y los 10 km a las 4:15. La inscripción de los 42 km está cerrada, con lista de espera. Los dorsales se entregan solo el 15 y el 16 de enero, en el centro deportivo Hoa Lư.
+quickAnswer: La fecha del Maratón de Ciudad Ho Chi Minh es el domingo 17 de enero de 2027, con salida y meta en el parque 30 de Abril, en el bulevar Lê Duẩn, delante del Palacio de la Independencia (Distrito 1). Los 42 km salen a las 2:30, los 21 km a las 3:30 y los 10 km a las 4:15. Los dorsales se entregan solo el 15 y el 16 de enero, en el centro deportivo Hoa Lư.
 faq:
   - q: ¿Cuándo es el Maratón de Ciudad Ho Chi Minh 2027?
     a: La fecha es el domingo 17 de enero de 2027. Los 42 km salen a las 2:30, los 21 km a las 3:30 y los 10 km a las 4:15, todos desde el parque 30 de Abril, delante del Palacio de la Independencia, en el Distrito 1 de Ciudad Ho Chi Minh.
   - q: ¿Dónde están la salida y la meta?
     a: Ambas están en el parque 30 de Abril, en el bulevar Lê Duẩn del Distrito 1, delante del Palacio de la Independencia (también llamado Palacio de la Reunificación). A pocos minutos a pie quedan la catedral de Notre-Dame, la Oficina Central de Correos y el parque Tao Đàn.
   - q: ¿Cómo funcionan la inscripción y la entrega de dorsales?
-    a: La inscripción de los 42 km está cerrada y la organización mantiene una lista de espera. Los 21 km y los 10 km también tienen plazas limitadas, porque la zona de salida, en pleno centro, es pequeña. Los dorsales se entregan en el centro deportivo Hoa Lư (2 Đinh Tiên Hoàng) el viernes 15 de enero, de 9:00 a 19:00, y el sábado 16, de 9:00 a 18:00, con el pasaporte o documento de identidad original del corredor y el correo con el número de dorsal. La mañana de la carrera no se entregan.
+    a: Los 21 km y los 10 km tienen plazas limitadas porque la zona de salida, en pleno centro, es pequeña. En el caso de los menores de 18 años, uno de los padres o el tutor legal debe formalizar o autorizar la inscripción. Los dorsales se entregan en el centro deportivo Hoa Lư (2 Đinh Tiên Hoàng) el viernes 15 de enero, de 9:00 a 19:00, y el sábado 16, de 9:00 a 18:00, con el pasaporte o documento de identidad original del corredor y el correo con el número de dorsal. La mañana de la carrera no se entregan.
   - q: ¿Cómo llegan los corredores a la salida antes del amanecer?
     a: Las calles del recorrido permanecen cortadas durante la mañana. Quienes se alojan en el Distrito 1 suelen ir andando. Los que están más lejos recurren por lo general a Grab o Be, cuyos conductores los dejan a una o dos manzanas de los cortes.
   - q: ¿Qué tiempo hace a mediados de enero?
@@ -59,7 +59,7 @@ La mañana de la carrera exige además cierta organización. Los acompañantes a
 
 ## Inscripciones y dorsales
 
-La inscripción de los 42 km está cerrada, aunque la organización mantiene una lista de espera. Los 21 km y los 10 km también tienen plazas limitadas, porque en la zona de salida y meta, en pleno centro, hay poco espacio. El importe de la inscripción no se devuelve.
+Los 21 km y los 10 km tienen plazas limitadas porque en la zona de salida y meta, en pleno centro, hay poco espacio. En el caso de los menores de 18 años, uno de los padres o el tutor legal debe formalizar o autorizar la inscripción. El importe de la inscripción no se devuelve.
 
 El maratón admite corredores internacionales, y acuden muchos: en 2026, alrededor de una cuarta parte de los casi 11.000 participantes venía del extranjero. Por la ciudad se corren tres distancias: 42 km, 21 km y 10 km. Hay además una de 5 km, pero solo en formato virtual.
 

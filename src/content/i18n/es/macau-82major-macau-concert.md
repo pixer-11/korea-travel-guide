@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: macau-82major-macau-concert
-srcHash: 'f48c1183b72e'
+srcHash: '68bce99f7305'
 title: 'Concierto de 82Major en Macao: fechas, entradas y recinto'
 description: 'El concierto de 82Major en Macao, «82CLUB: out of control in MACAU», tiene fecha el 16 de enero de 2027 en el Studio City Event Center de Cotai.'
-quickAnswer: 'El concierto de 82Major en Macao, «82CLUB: out of control in MACAU», tiene fecha el 16 de enero de 2027 en el Studio City Event Center de Cotai. Great M Entertainment, la organizadora, publica en sus canales oficiales los enlaces de venta de entradas y los detalles del espectáculo. Para llegar a Studio City, la mayoría de los seguidores utiliza los autobuses lanzadera gratuitos que los complejos turísticos ponen a disposición en las terminales marítimas y los pasos fronterizos de Macao.'
+quickAnswer: 'El concierto de 82Major en Macao, «82CLUB: out of control in MACAU», tiene fecha el 16 de enero de 2027 en el Studio City Event Center de Cotai. WanXing Entertainment, la organizadora, publica en sus canales oficiales los enlaces de venta de entradas y los detalles del espectáculo. Para llegar a Studio City, la mayoría de los seguidores utiliza los autobuses lanzadera gratuitos que los complejos turísticos ponen a disposición en las terminales marítimas y los pasos fronterizos de Macao.'
 faq:
   - q: ¿Cuándo y dónde es el concierto de 82Major en Macao?
-    a: 'La fecha del concierto es el 16 de enero de 2027. El recinto es el Studio City Event Center de Cotai, en Macao, y el espectáculo lleva por título «82CLUB: out of control in MACAU».'
+    a: 'El concierto es el 16 de enero de 2027 a las 17:00. El recinto es el Studio City Event Center de Cotai, en Macao, y el espectáculo lleva por título «82CLUB: out of control in MACAU».'
   - q: ¿Quién organiza el concierto y dónde se publica la información sobre las entradas?
-    a: La organizadora es Great M Entertainment, la agencia de 82Major. En sus canales oficiales publica los enlaces de venta de entradas y la información del espectáculo.
+    a: La organizadora es WanXing Entertainment. Las entradas se venden a través de Damai, Studio City Macau, Trip y Ctrip.
   - q: ¿Cómo se llega a Studio City desde Hong Kong?
     a: Lo habitual es tomar un ferry rápido hasta Taipa o hasta la Terminal Marítima del Puerto Exterior (Outer Harbour Ferry Terminal), o bien un autobús que cruza el puente Hong Kong-Zhuhai-Macao. Desde allí, los autobuses lanzadera gratuitos de Studio City llevan directamente al complejo.
   - q: ¿Dónde suelen alojarse los seguidores?
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche de 82CLUB en Cotai
 
-La fecha del concierto es el 16 de enero de 2027. Se trata del concierto en solitario de 82Major, titulado «82CLUB: out of control in MACAU», y el recinto elegido es el Studio City Event Center, en el Cotai Strip. Lo organiza Great M Entertainment, que es además la agencia coreana del grupo.
+El concierto es el 16 de enero de 2027 a las 17:00. Se trata del concierto en solitario de 82Major, titulado «82CLUB: out of control in MACAU», y el recinto elegido es el Studio City Event Center, en el Cotai Strip. Lo organiza WanXing Entertainment y Great M Entertainment es la agencia coreana del grupo.
 
 El nombre del grupo procede de +82, el prefijo telefónico internacional de Corea del Sur. Encaja bien con un espectáculo pensado para seguidores que viajan desde Hong Kong, la China continental y lugares aún más lejanos para pasar una sola noche en Macao.
 
@@ -32,7 +32,7 @@ Desde la carretera, el complejo es inconfundible. Sus dos torres están unidas p
 
 - **Recinto:** Studio City Event Center, Cotai, Macao
 - **Fecha:** 16 de enero de 2027
-- **Organizadora:** Great M Entertainment
+- **Organizadora:** WanXing Entertainment
 - **Título del espectáculo:** 82CLUB: out of control in MACAU
 
 ## Cómo llegar a Cotai desde Hong Kong y la frontera

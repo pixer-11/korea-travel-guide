@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: mexico-city-palacio-de-bellas-artes
-srcHash: '36730c3616d4'
+srcHash: '23cd8a5c1cc7'
 title: 'Palacio de Bellas Artes: guía de viaje de Ciudad de México (4.8★)'
 description: En el extremo oriente de la Alameda Central, en pleno Centro Histórico de Ciudad de México, se alza el Palacio de Bellas Artes. Con 4.8★ (197,929 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
-quickAnswer: En el extremo oriente de la Alameda Central, en pleno Centro Histórico de Ciudad de México, se alza el Palacio de Bellas Artes. Sus muros guardan murales de Diego Rivera, Orozco y Siqueiros, y la estación Bellas Artes del Metro (Líneas 2 y 8) queda a pocos pasos. Abre todos los días de 11:00 a 18:00, aunque los domingos lo hace desde las 8:00. Conviene ir entre semana de 11:00 a 13:00 o el domingo de 8:00 a 11:00. Es mejor evitar las tardes del fin de semana, de 13:00 a 18:00.
+quickAnswer: En el extremo oriente de la Alameda Central, en pleno Centro Histórico de Ciudad de México, se alza el Palacio de Bellas Artes. Sus muros guardan murales de Diego Rivera, Orozco y Siqueiros, y la estación Bellas Artes del Metro (Líneas 2 y 8) queda a pocos pasos. El museo y los murales se pueden visitar de martes a domingo de 10:00 a 18:00. El museo cierra los lunes. Conviene ir de martes a viernes de 11:00 a 13:00 o el domingo de 10:00 a 11:00. Es mejor evitar las tardes del fin de semana, de 13:00 a 18:00.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Palacio de Bellas Artes?
-    a: Entre semana, la franja con menos gente va de 11:00 a 13:00. En fin de semana, la más tranquila es de 8:00 a 11:00, algo que solo es posible el domingo, el único día en que abre a las 8:00. Las horas de mayor afluencia son de 13:00 a 18:00 los fines de semana, así que conviene evitarlas.
+    a: De martes a viernes, la franja con menos gente va de 11:00 a 13:00. En fin de semana, la más tranquila es de 10:00 a 11:00. El museo abre de martes a domingo de 10:00 a 18:00 y cierra los lunes. Las horas de mayor afluencia son de 13:00 a 18:00 los fines de semana, así que conviene evitarlas.
   - q: ¿Cómo se llega al Palacio de Bellas Artes en Metro?
     a: Las Líneas 2 y 8 llevan hasta la estación Bellas Artes, cuya salida está justo al lado del edificio, en el extremo oriente de la Alameda Central.
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
     a: Para recorrer los murales de los pisos superiores y el interior art déco, calcule entre 90 minutos y dos horas. Si quiere conocer el teatro y su telón de cristal de Tiffany, tendrá que sumar una función.
   - q: ¿Qué murales son imprescindibles?
-    a: El hombre controlador del universo, de Diego Rivera; Katharsis, de Orozco; Nueva democracia, de Siqueiros, y los dos paneles de Rufino Tamayo dedicados a la nacionalidad mexicana.
+    a: El hombre controlador del universo, de Diego Rivera; Katharsis, de Orozco; Nueva democracia, de Siqueiros, y Nacimiento de nuestra nacionalidad y México de hoy, de Rufino Tamayo.
   - q: ¿Qué hay en los alrededores?
     a: Muy cerca están la Alameda Central, el Palacio Postal, la Torre Latinoamericana y, sobre la Avenida Madero, la Casa de los Azulejos. La mejor vista de la cúpula se obtiene desde la terraza de la cafetería del edificio Sears, al otro lado de la Avenida Juárez.
 ---
@@ -31,7 +31,7 @@ Los murales ocupan los pisos superiores, abiertos en torno al atrio central. Res
 - **Diego Rivera, *El hombre controlador del universo***: tras la destrucción en 1934 de su mural del Rockefeller Center de Nueva York, Rivera lo volvió a pintar aquí. El rostro de Lenin sigue apareciendo en él.
 - **José Clemente Orozco, *Katharsis***: un panel violento y abigarrado sobre la guerra y la decadencia.
 - **David Alfaro Siqueiros**: las figuras musculosas de su tríptico *Nueva democracia* parecen salirse del muro hacia el espectador.
-- **Rufino Tamayo**: dos paneles más serenos sobre el nacimiento de la nacionalidad mexicana.
+- **Rufino Tamayo**: dos paneles más serenos, *Nacimiento de nuestra nacionalidad* y *México de hoy*.
 
 En la sala principal cuelga un telón de cristal fabricado por Tiffany & Co. con los volcanes Popocatépetl e Iztaccíhuatl, que solo puede verse en determinadas visitas guiadas o asistiendo a una función.
 
@@ -39,8 +39,8 @@ En la sala principal cuelga un telón de cristal fabricado por Tiffany & Co. con
 
 Pocos edificios de la ciudad reciben tantas visitas. Es tan famoso que elegir bien la hora sirve más que cualquier atajo.
 
-- **Entre semana:** la franja más tranquila va de 11:00 a 13:00, recién abiertas las puertas.
-- **Domingos:** se abre a las 8:00, y de 8:00 a 11:00 es el mejor momento de todo el fin de semana. El sábado no abre hasta las 11:00.
+- **De martes a viernes:** la franja más tranquila va de 11:00 a 13:00. El museo cierra los lunes.
+- **Fines de semana:** el museo abre a las 10:00 tanto el sábado como el domingo, y de 10:00 a 11:00 es la franja más tranquila del fin de semana.
 - **Evite:** los fines de semana de 13:00 a 18:00, cuando el atrio y la fila de la taquilla alcanzan su peor momento.
 
 Las entradas se compran en la taquilla, dentro del edificio. Allí y en la página web del INBAL se publican los precios y la tarifa por tomar fotografías, si la hay. Como los residentes en México suelen entrar gratis los domingos, ese día el lugar se llena rápidamente en cuanto termina la mañana. En el interior se habla en voz baja y se guarda distancia con los murales. Usar el flash es la manera más segura de atraer la atención de un vigilante.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-doh-kyung-soo-day-off-tour
-srcHash: 'ae51a62b776e'
+srcHash: '4e53be849994'
 title: 'Gira [DAY OFF] de Doh Kyung Soo: fechas, entradas y recinto (Singapur)'
 description: La fecha en Singapur de la gira [DAY OFF] de Doh Kyung Soo es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, situado en Kallang junto al Estadio Nacional.
 quickAnswer: La fecha en Singapur de la gira [DAY OFF] de Doh Kyung Soo es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, situado en Kallang junto al Estadio Nacional (National Stadium). La estación más cercana es Stadium, de la línea Circle del MRT. Las entradas se venden únicamente a través del vendedor autorizado por el promotor y nunca mediante publicaciones de reventa entre fans.
@@ -28,7 +28,7 @@ Los fans de EXO reconocen su voz antes que su cara. Doh Kyung Soo, a quien la ma
 
 La fecha en Singapur es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, el pabellón abovedado de The Kallang, el complejo que hasta 2025 se llamaba Singapore Sports Hub.
 
-Consulte el anuncio del promotor para conocer el plano de asientos y el vendedor autorizado. La plataforma figura en el anuncio oficial y es el único sitio seguro para comprar. En los conciertos de K-pop, las entradas falsas suelen circular por grupos de Telegram, respuestas en X y anuncios de Carousell. Quien paga a un desconocido por transferencia bancaria tiene muy poco que reclamar cuando el código QR no funciona en el acceso.
+El anuncio del promotor incluye el plano de asientos y el vendedor autorizado, que es el único sitio seguro para comprar. En los conciertos de K-pop, las entradas falsas suelen circular por grupos de Telegram, respuestas en X y anuncios de Carousell. Quien paga a un desconocido por transferencia bancaria tiene muy poco que reclamar cuando el código QR no funciona en el acceso.
 
 La apertura de puertas para el público general es a las 17:30 y el inicio del concierto, a las 19:00. La prueba de sonido VIP es a las 16:45 y el cierre del acceso, a las 17:00. No se permite volver a entrar, por lo que los asistentes a la prueba de sonido VIP deben permanecer en el recinto hasta el inicio del concierto.
 

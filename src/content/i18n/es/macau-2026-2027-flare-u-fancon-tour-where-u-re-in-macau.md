@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau
-srcHash: '6681fba8dcd3'
+srcHash: 'd03df14ae64d'
 title: '2026-2027 FLARE U FANCON TOUR: Where U''RE en Macao: fecha, entradas y recinto'
 description: 'La parada en Macao del 2026-2027 FLARE U FANCON TOUR: Where U''RE es el sábado 16 de enero de 2027, en The Londoner Theatre, dentro del complejo The Londoner Macao, en el Cotai Strip.'
-quickAnswer: 'La fecha en Macao del 2026-2027 FLARE U FANCON TOUR: Where U''RE es el sábado 16 de enero de 2027, y el recinto es The Londoner Theatre, situado dentro de The Londoner Macao, en el Cotai Strip. Las entradas y los detalles del encuentro de U''RE con sus fans los publica el organizador, The Londoner Macao, en su página de eventos de londonermacao.com.'
+quickAnswer: 'La fecha en Macao del 2026-2027 FLARE U FANCON TOUR: Where U''RE es el sábado 16 de enero de 2027, y el recinto es The Londoner Theatre, situado dentro de The Londoner Macao, en el Cotai Strip. WanXing Entertainment organiza el encuentro de FLARE U con sus fans y las entradas se venden a través de Cotai Ticketing.'
 faq:
   - q: '¿Cuándo y dónde es el FLARE U FANCON: Where U''RE en Macao?'
-    a: La fecha en Macao es el sábado 16 de enero de 2027. El recinto es The Londoner Theatre, dentro de The Londoner Macao, en el Cotai Strip.
-  - q: ¿Dónde se venden las entradas para el encuentro de U'RE con sus fans en Macao?
-    a: El organizador, The Londoner Macao, publica los enlaces de venta y la información del evento en su página de eventos de londonermacao.com. En ese mismo anuncio figuran las categorías de precio y las posibles ventajas para los fans.
+    a: La cita es el sábado 16 de enero de 2027 a las 18:00. El recinto es The Londoner Theatre, dentro de The Londoner Macao, en el Cotai Strip.
+  - q: ¿Dónde se venden las entradas para el encuentro de FLARE U con sus fans en Macao?
+    a: Las entradas se venden a través de Cotai Ticketing. El organizador, WanXing Entertainment, publica los detalles de las ventajas para los fans en Facebook y Weibo.
   - q: ¿Cómo se llega a The Londoner Theatre desde Hong Kong?
     a: La mayoría de los fans viaja en ferri hasta la terminal de Taipa o la del Puerto Exterior (Outer Harbour Ferry Terminal), o bien en autobús por el puente Hong Kong-Zhuhai-Macao. Desde allí, los autobuses lanzadera gratuitos de los complejos Sands llevan hasta The Londoner Macao, y el teatro está dentro del propio complejo.
   - q: ¿Qué moneda se necesita en el recinto?
@@ -20,9 +20,9 @@ faq:
 
 ## Una noche en el Cotai Strip
 
-La parada de Macao cae en sábado por la noche. Con el 2026-2027 FLARE U FANCON TOUR: Where U'RE, U'RE llega a The Londoner Theatre, y la fecha en Macao es el 16 de enero de 2027.
+La parada de Macao cae en sábado por la noche. La cita con FLARE U en The Londoner Theatre, dentro del 2026-2027 FLARE U FANCON TOUR: Where U'RE, es el 16 de enero de 2027 a las 18:00.
 
-Un encuentro con fans no se parece a un concierto. Lo habitual es que combine actuaciones con ratos de charla, juegos y momentos de cercanía con el público, de modo que la velada resulta más una conversación que un repertorio de canciones. El programa concreto de esta parada depende del organizador, y aquí no se hacen conjeturas sobre él.
+Un encuentro con fans no se parece a un concierto. Lo habitual es que combine actuaciones con ratos de charla, juegos y momentos de cercanía con el público, de modo que la velada resulta más una conversación que un repertorio de canciones.
 
 ## The Londoner Theatre y el edificio que lo alberga
 
@@ -30,15 +30,15 @@ El recinto es The Londoner Theatre, dentro del complejo turístico The Londoner 
 
 Como el teatro forma parte del complejo, se accede a él por pasillos interiores y no desde la calle, algo que en enero se agradece. Los desplazamientos entre los complejos de Cotai suelen hacerse a cubierto, a través de centros comerciales y pasarelas comunicados entre sí, de manera que quien lo prefiera puede pasar toda la velada sin salir al exterior.
 
-## Entradas, fechas y dónde encontrarlas
+## Entradas y ventajas para los fans
 
-El organizador de esta parada es The Londoner Macao, que publica el anuncio del evento, los enlaces de venta y la información del espectáculo en su página de eventos de londonermacao.com.
+El organizador de esta parada es WanXing Entertainment. Las entradas se venden a través de Cotai Ticketing.
 
 Los fans suelen tener presentes algunas cuestiones:
 
 - **Entradas nominativas y documentación:** en los encuentros de K-pop de la región es frecuente que la entrada vaya a nombre del comprador, por lo que los asistentes suelen llevar el mismo documento de identidad que usaron en la compra.
-- **Ventajas para los fans:** los extras, como sesiones de fotos o despedidas, los fija el organizador y aparecen junto a las entradas.
-- **Precios:** las categorías de precio figuran en el anuncio oficial de venta, no en esta guía.
+- **Ventajas para los fans:** WanXing Entertainment publica en sus cuentas de Facebook y Weibo los posibles extras, como sesiones de fotos o despedidas.
+- **Límite de entradas:** Cotai Ticketing puede cancelar las compras que superen el límite de cuatro entradas por persona y por transacción, incluidas las reservas repetidas con el mismo nombre, dirección o tarjeta de crédito.
 
 ## Cómo llegar a Cotai desde Hong Kong, Zhuhai y la península
 

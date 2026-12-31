@@ -1,9 +1,6 @@
 ---
 title: 'Merdeka Square: Kuala Lumpur Travel Guide'
-description: >-
-  Merdeka Square is the wide, cricket-pitch-green plaza in the heart of
-  colonial-era Kuala Lumpur, dominated by a 95-metre flagpole marking where the
-  Union Jack came down and Malaya's flag went up in 1957.
+description: Merdeka Square is the wide, cricket-pitch-green plaza in the heart of colonial-era Kuala Lumpur, where the Union Jack came down and Malaya's flag went up in 1957, dominated by a 95-metre flagpole.
 country: Malaysia
 region: Kuala Lumpur
 category: attraction
@@ -56,14 +53,7 @@ place:
 tags:
   - kuala lumpur
   - top attraction
-quickAnswer: >-
-  Merdeka Square is the wide, cricket-pitch-green plaza in the heart of
-  colonial-era Kuala Lumpur, dominated by a 95-metre flagpole marking where the
-  Union Jack came down and Malaya's flag went up in 1957. It's open 24 hours and
-  free to walk through; go between 7am and 9am to have the lawn and mock-Tudor
-  Royal Selangor Club backdrop almost to yourself, since afternoons and evenings
-  (especially 4pm–11pm on weekends) draw heavy crowds. Pair it with the Sultan
-  Abdul Samad Building and Masjid Jamek, both a short walk away.
+quickAnswer: Merdeka Square is the wide, cricket-pitch-green plaza in the heart of colonial-era Kuala Lumpur, where the Union Jack came down and Malaya's flag went up in 1957, dominated by a 95-metre flagpole. It's open 24 hours and free to walk through; go between 7am and 9am to have the lawn and mock-Tudor Royal Selangor Club backdrop almost to yourself, since afternoons and evenings (especially 4pm–11pm on weekends) draw heavy crowds. Pair it with the Sultan Abdul Samad Building and Masjid Jamek, both a short walk away.
 faq:
   - q: How do I get to Merdeka Square by public transport?
     a: Take the LRT to Masjid Jamek station (Kelana Jaya or Ampang/Sri Petaling lines) and follow signs to Dataran Merdeka. It's a 2-minute walk from the exit. Pasar Seni LRT station also works and is about 10 minutes on foot.
@@ -77,7 +67,7 @@ faq:
     a: The Sultan Abdul Samad Building and Royal Selangor Club border the square directly, Masjid Jamek and the Klang-Gombak river confluence are a few minutes north, and central shophouse streets with food stalls lie just to the east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-31'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/4670882_3a9xJbDDfBEOp44v_ek6hvZOgneeE5BvTGXSNSOwn4U.jpg
@@ -91,15 +81,15 @@ heroImage:
 
 ## Why go
 
-You come out of the LRT stairwell, cross the road, and suddenly the city opens up. After the shopfronts and scaffolding of central KL, Merdeka Square is startling for its sheer emptiness, a rectangle of clipped grass roughly the size of a football pitch, ringed by colonnades, copper domes, and clock towers instead of glass skyscrapers. At the northern end, a flagpole rises 95 metres, one of the tallest in the world, standing on the exact spot where the Union Jack was lowered and the flag of independent Malaya raised for the first time just after midnight on 31 August 1957.
+You come out of the LRT stairwell, cross the road, and suddenly the city opens up. After the shopfronts and scaffolding of central KL, Merdeka Square is startling for its sheer emptiness, a rectangle of clipped grass roughly the size of a football pitch, ringed by colonnades, copper domes, and clock towers instead of glass skyscrapers. At the southern end, a flagpole rises 95 metres, one of the tallest in the world. A round black marble plaque marks where the flag of independent Malaya was first raised just after midnight on 31 August 1957, following the lowering of the Union Jack.
 
-Stand underneath it and look up; on a breezy afternoon you can hear the fabric snapping overhead long before you see it.
+Stand underneath the flagpole and look up. On a breezy afternoon you can hear the fabric snapping overhead long before you see it.
 
 ## What you'll see
 
-The square is really an open-air stage for the buildings around it. On the east side, the Sultan Abdul Samad Building runs almost the full length of the field, a red-brick, Moorish-influenced confection of onion domes, horseshoe arches, and a clock tower that used to be the tallest structure in the city. It once housed British colonial administrative offices; today parts of it are used by the Ministry of Communications and for cultural events.
+The square is really an open-air stage for the buildings around it. On the east side, the Sultan Abdul Samad Building runs almost the full length of the field, a red-brick, Moorish-influenced confection of onion domes, horseshoe arches, and a clock tower that used to be the tallest structure in the city. It once housed British colonial administrative offices. The restored building houses Kuala Lumpur City Gallery and the Royal Selangor Gallery.
 
-Across the grass, the mock-Tudor Royal Selangor Club, with its black timber beams and wraparound veranda, has been a cricket and social club since 1884. The pitch it faces is the same lawn now known as Merdeka Square. Walk a few minutes south along the Klang and Gombak rivers to the point where they meet, the Sungai Gabungan confluence and the site of KL's original settlement, now lit up at night as the River of Life installation.
+Across the grass, the mock-Tudor Royal Selangor Club, with its black timber beams and wraparound veranda, has been a cricket and social club since 1884. The pitch it faces is the same lawn now known as Merdeka Square. Walk a few minutes north to the meeting point of the Klang and Gombak rivers, the site of KL's original settlement, now lit up at night as the River of Life installation.
 
 Just north of the square, Masjid Jamek, the city's oldest mosque, sits right at that river junction with its own striped domes and palm-lined courtyard.
 
@@ -115,7 +105,7 @@ Avoid arriving on a weekend afternoon or evening: crowds build steadily from 4pm
 
 ## How to visit like a local
 
-Merdeka Square is one of KL's most-visited landmarks, not a quiet corner, so plan around the numbers rather than expecting solitude. Go early, the 7–9am window is your best shot at an unobstructed view of the flagpole and empty lawn, or accept the buzz and lean into it in the evening, when the buildings are floodlit and street vendors set up nearby.
+Merdeka Square is one of KL's most-visited landmarks, not a quiet corner, so plan around the numbers rather than expecting solitude. Go between 7am and 9am for your best chance of an unobstructed view of the flagpole and empty lawn, or come in the evening when the buildings are floodlit and street vendors set up nearby.
 
 There's no entry fee and no gate, so there's nothing to queue for; you simply walk onto the grass from any side. Locals treat it as a thoroughfare and photo backdrop rather than a destination to linger for hours, so most visits are 20–40 minutes unless you're combining it with the nearby Masjid Jamek, the City Gallery (which has a good scale model of old KL), or a riverside stroll to the confluence.
 

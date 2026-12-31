@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: monterrey-fundidora-park
-srcHash: '45562fc67169'
+srcHash: '581ee75bcd54'
 title: 'Parque Fundidora: guía de viaje por Monterrey (4.8★)'
 description: En los terrenos de la antigua fundidora de acero de Monterrey, en la colonia Obrera, se extiende el Parque Fundidora, un gran parque público que abre todos los días de 6:00 AM a 10:00 PM. Con 4.8★ (147,222 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En los terrenos de la antigua fundidora de acero de Monterrey, en la colonia Obrera, se extiende el Parque Fundidora, un gran parque público que abre todos los días de 6:00 AM a 10:00 PM. Conviene reservarle al menos media jornada para recorrer los senderos entre los hornos conservados y subir a Horno3, desde donde se contempla el Cerro de la Silla. Puede llegar a pie por el Paseo Santa Lucía o en la Línea 1 del Metro, hasta la estación Parque Fundidora.
 faq:
   - q: ¿Cuál es el horario del Parque Fundidora?
-    a: El parque abre todos los días de la semana de 6:00 AM a 10:00 PM. Las atracciones del interior, como Horno3 y el Parque Plaza Sésamo, tienen horarios propios, así que conviene consultar sus sitios web oficiales por separado.
+    a: El parque abre todos los días de la semana de 6:00 AM a 10:00 PM. Las atracciones del interior, como Horno3 y el Centro de las Artes, tienen horarios propios, así que conviene consultar sus sitios web oficiales por separado.
   - q: ¿Cómo se llega al Parque Fundidora en Metro?
     a: Tome la Línea 1 del Metro hasta la estación Parque Fundidora, que deja en el lado norte del parque. Desde la estación siguiente, Y Griega, también se puede llegar caminando. Otra opción es recorrer a pie los aproximadamente 2.5 km que separan la Macroplaza del parque por el Paseo Santa Lucía.
   - q: ¿Cuánto tiempo hay que dedicar al Parque Fundidora?
-    a: Para los senderos principales, el lago y los hornos, calcule entre dos y tres horas. Si añade Horno3 y la subida a la cima, necesitará media jornada; y si además recorre el Paseo Santa Lucía o lleva a los niños a Plaza Sésamo, el día completo.
+    a: Para los senderos principales, el lago y los hornos, calcule entre dos y tres horas. Si añade Horno3 y la subida a la cima, necesitará media jornada, y si además recorre a pie el Paseo Santa Lucía, el día completo.
   - q: ¿Cuál es la mejor época para visitar el Parque Fundidora?
     a: Los meses más frescos, de noviembre a marzo, son los más agradables. En cualquier época del año, las primeras horas tras la apertura a las 6:00 AM y las últimas antes del cierre a las 10:00 PM permiten evitar el calor más intenso del mediodía. Entre semana hay más tranquilidad que los fines de semana, cuando las familias llenan el parque.
   - q: ¿Qué más se puede ver, aparte del propio parque?
-    a: Dentro del recinto o junto a él se encuentran Horno3 (el museo del acero, instalado en un antiguo alto horno), el Parque Plaza Sésamo, el Centro de las Artes con la Cineteca y la Fototeca, Cintermex, el Auditorio Citibanamex y la Arena Monterrey.
+    a: Dentro del recinto o junto a él se encuentran Horno3, el museo del acero instalado en un antiguo alto horno, el Centro de las Artes con la Cineteca y la Fototeca, Cintermex, el Auditorio Citibanamex y la Arena Monterrey.
 ---
 
 ## De acería a parque
@@ -52,7 +52,6 @@ Una buena opción es hacer el trayecto de ida caminando y volver en Metro. Así 
 
 Con cerca de 140 hectáreas, el parque es extenso, así que conviene saber dónde está cada cosa. Dentro del recinto o en sus márgenes se encuentran:
 
-- **Parque Plaza Sésamo**, el parque de atracciones de Plaza Sésamo, con juegos mecánicos y atracciones acuáticas pensadas para los más pequeños
 - **Cintermex**, el centro de convenciones y exposiciones
 - **Auditorio Citibanamex** y la explanada al aire libre donde se celebran los grandes conciertos y el festival de música Pa'l Norte
 - **Centro de las Artes**, instalado en antiguas naves industriales, que alberga la Cineteca y la Fototeca de Nuevo León
@@ -77,7 +76,7 @@ En Monterrey lo llaman simplemente «Fundidora», y forma parte de la vida cotid
 
 **No subestime el calor.** Los veranos de Monterrey son implacables y entre los hornos escasea la sombra. Lleve agua, sombrero y protector solar, y reserve para el mediodía los espacios cubiertos como Horno3 y el Centro de las Artes.
 
-**Cuente con familias los fines de semana.** Los sábados y domingos abundan los pícnics, las fiestas de cumpleaños y los niños que van a Plaza Sésamo. Si busca senderos tranquilos, vaya entre semana.
+**Cuente con familias los fines de semana.** Los sábados y domingos abundan los pícnics, las fiestas de cumpleaños y los niños que van a las zonas de juegos infantiles. Si busca senderos tranquilos, vaya entre semana.
 
 **Lleve tarjeta y efectivo.** Los museos y los recintos grandes aceptan tarjeta, pero en los puestos de comida y los pequeños comercios de los senderos suele ser más fácil pagar en pesos.
 
@@ -87,6 +86,6 @@ En Monterrey lo llaman simplemente «Fundidora», y forma parte de la vida cotid
 
 Para dar una vuelta por los senderos principales, rodear el lago y contemplar los hornos bastan dos o tres horas. Si quiere visitar Horno3 con calma y subir a la cima, añada un par de horas más.
 
-Para combinar el paseo por Santa Lucía, el museo y una película o exposición en el Centro de las Artes, conviene dedicar el día completo. Lo mismo vale para las familias que vayan a Plaza Sésamo.
+Para combinar el paseo por Santa Lucía, el museo y una película o exposición en el Centro de las Artes, conviene dedicar el día completo.
 
 Las temperaturas más agradables se dan de noviembre a marzo. El parque permanece abierto hasta las 10:00 PM todas las noches. Al caer la tarde, las estructuras de acero iluminadas ofrecen un aspecto muy distinto al diurno, y el aire ya se ha refrescado lo suficiente para un largo paseo.

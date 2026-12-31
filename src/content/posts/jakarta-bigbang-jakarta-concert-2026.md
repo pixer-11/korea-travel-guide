@@ -19,9 +19,9 @@ tags:
 quickAnswer: BIGBANG Jakarta Concert 2027 takes place on January 16–17, 2027, at Jakarta International Stadium in Tanjung Priok, North Jakarta, and tickets, seat plans and entry rules come from the local promoter and its ticketing partner. Most fans reach the stadium by ride-hailing car or motorbike. Because January falls in Jakarta's wet season, they usually carry a poncho.
 faq:
   - q: When and where is the BIGBANG Jakarta concert?
-    a: It takes place on January 16 and 17, 2027, at Jakarta International Stadium in Papanggo, Tanjung Priok, North Jakarta.
+    a: Both shows start at 7pm local time on January 16 and 17, 2027, at Jakarta International Stadium in Papanggo, Tanjung Priok, North Jakarta.
   - q: Who sells the tickets?
-    a: The local promoter and its ticketing partner handle tickets, seat plans and entry rules, and they publish the current prices and categories.
+    a: PK Entertainment and its ticketing partner LOKÉT handle tickets, seat plans and entry rules. Entry is by wristband, which ticket holders collect in exchange for the LOKÉT e-voucher.
   - q: How do I get to Jakarta International Stadium?
     a: Most fans use Gojek or Grab, by car or motorbike. From central Jakarta the trip takes 30 minutes to over an hour, depending on traffic and rain.
   - q: Where should I stay for the concert?
@@ -38,7 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 45
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: PK Entertainment
@@ -47,11 +47,11 @@ eventOrganizer:
 
 ## Two nights of BIGBANG in North Jakarta
 
-The concert runs over two nights: January 16 and 17, 2027. BIGBANG debuted under YG Entertainment in 2006. Songs like "Lies", "Haru Haru", "Fantastic Baby" and "Bang Bang Bang" made them one of the acts that carried K-pop across Southeast Asia.
+The concert runs over two nights, January 16 and 17, 2027, with both shows starting at 7pm local time. BIGBANG debuted under YG Entertainment in 2006. Songs like "Lies", "Haru Haru", "Fantastic Baby" and "Bang Bang Bang" made them one of the acts that carried K-pop across Southeast Asia.
 
 Indonesian fans have followed the group for nearly two decades. For many people in the stands, this is a reunion show as much as a concert. Expect whole sections to sing the Korean lyrics back, phonetically or word-perfect.
 
-The local promoter and its ticketing partner publish the tickets, seat plans and entry rules. The setlist and show times appear there too.
+The local promoter and its ticketing partner publish the tickets, seat plans and entry rules. Both shows start at 7pm local time.
 
 ## Inside Jakarta International Stadium
 
@@ -76,7 +76,7 @@ Here is what attendees usually do:
 
 Indonesia runs on e-wallets. GoPay, OVO, DANA and QRIS codes cover most merch and food stalls, and cards work at larger vendors. Foreign visitors without a local wallet usually carry rupiah in small notes as a backup.
 
-Fans typically arrive hours before doors so they can queue for official merch. Gate lines form by ticket category, and you will see staff scanning e-tickets and checking ID against the ticket name. Indonesian promoters commonly enforce this at K-pop shows.
+Fans typically arrive hours before doors so they can queue for official merch. Gate lines form by ticket category, and entry is by wristband. On the day of each show, the LOKÉT e-voucher is exchanged for the wristband at Lapangan ITF, on the stadium grounds, against ID that matches the booking. Someone collecting for another person needs a printed e-voucher, their own original ID, a copy of the buyer's ID and a signed, duty-stamped letter of authorisation on the promoter's template.
 
 BIGBANG's official lightstick is the yellow crown. Fans call themselves VIPs, and a stadium full of glowing crowns is the image people come home with. Fan groups usually organise banner or slogan events, and they share the instructions on social media before the show. Joining in is part of the etiquette, and so is standing only when the people behind you stand.
 

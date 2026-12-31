@@ -1,9 +1,6 @@
 ---
 title: 'Bosque de Chapultepec: Mexico City Travel Guide (4.7★)'
-description: >-
-  Bosque de Chapultepec is a 686-hectare forest park in Mexico City's Miguel
-  Hidalgo borough, open Tuesday to Sunday from 5am to 6pm and closed on Mondays.
-  4.7★ (269,411 reviews). What visitors say, hours, and tips.
+description: Bosque de Chapultepec is an 866.37-hectare forest park in Mexico City's Miguel Hidalgo and Álvaro Obregón boroughs. Only the First Section closes on Mondays. 4.7★ (269,411 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: attraction
@@ -22,23 +19,14 @@ gallery: []
 place:
   id: ChIJP1dJRVf_0YURr8MZosHl4kI
   name: Bosque de Chapultepec
-  address: 'Miguel Hidalgo, Mexico City, CDMX, Mexico'
+  address: Miguel Hidalgo, Mexico City, CDMX, Mexico
   rating: 4.7
   userRatingsTotal: 269411
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4819667171050898351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4819667171050898351&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 19.4194815
   lng: -99.18945579999999
   phone: +52 55 5212 2171
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 5:00 AM – 6:00 PM'
-    - 'Wednesday: 5:00 AM – 6:00 PM'
-    - 'Thursday: 5:00 AM – 6:00 PM'
-    - 'Friday: 5:00 AM – 6:00 PM'
-    - 'Saturday: 5:00 AM – 6:00 PM'
-    - 'Sunday: 5:00 AM – 6:00 PM'
   busyness:
     updated: 2026-10-06T00:00:00.000Z
     weekdayQuiet:
@@ -55,46 +43,30 @@ place:
       - 16
       - 17
     venueId: ven_496b346c48736f5a4d3872525559305f6656524a6431504a496843
+  hoursOmitted: Hours vary by section, and the First Section has conflicting schedules. See the guide.
 tags:
   - mexico city
   - park
-quickAnswer: >-
-  Bosque de Chapultepec is a 686-hectare forest park in Mexico City's Miguel
-  Hidalgo borough, open Tuesday to Sunday from 5am to 6pm and closed on Mondays.
-  It's quietest between 7am and 8am every day. On weekends, crowds stay heavy
-  from 10am to 6pm, so get there early and do the castle or the Museo Nacional
-  de Antropología first.
+quickAnswer: Bosque de Chapultepec is an 866.37-hectare forest park in Mexico City's Miguel Hidalgo and Álvaro Obregón boroughs. Only the First Section closes on Mondays. It's quietest between 7am and 8am. The First Section opens Tuesday to Sunday, from 6am to 5pm by the park trust's timetable, and the other three sections are open 24 hours a day. On weekends, crowds stay heavy from 10am through the afternoon, so get there early and do the castle or the Museo Nacional de Antropología first.
 faq:
   - q: When is the quietest time to visit Bosque de Chapultepec?
-    a: >-
-      Between 7am and 8am, on weekdays and weekends. On weekends it stays busy
-      from 10am to 6pm, so arriving early makes a big difference.
+    a: Between 7am and 8am, Tuesday to Sunday in the First Section and every day in the other sections. On weekends it stays busy from 10am through the afternoon, so arriving early makes a big difference.
   - q: Is Bosque de Chapultepec open on Mondays?
-    a: >-
-      No. The park is closed on Mondays. It opens Tuesday to Sunday from 5am to
-      6pm, and the castle and most museums inside are also closed on Mondays.
+    a: Yes, the Second, Third and Fourth Sections are open 24 hours a day, including Mondays. The First Section, the castle and most museums are closed on Mondays. Official timetables for the First Section differ, 6am to 5pm on one and 5am to 6pm on another, so it's safest to be on your way out before 5pm.
   - q: Which Metro station is closest?
-    a: >-
-      Chapultepec station on Line 1 lets you out at the foot of the castle hill.
-      For the Museo Nacional de Antropología, take Line 7 to Auditorio.
+    a: Chapultepec station on Line 1 lets you out at the foot of the castle hill. For the Museo Nacional de Antropología, take Line 7 to Auditorio.
   - q: How much time do I need?
-    a: >-
-      Plan a full day if you want to see Castillo de Chapultepec and the
-      Anthropology museum. A morning is enough for a walk, the lake and the
-      Niños Héroes monument.
+    a: Plan a full day if you want to see Castillo de Chapultepec and the Anthropology museum. A morning is enough for a walk, the lake and the Niños Héroes monument.
   - q: What's near the park?
-    a: >-
-      Polanco is just to the north, and Roma and Condesa are a short walk
-      southeast. Paseo de la Reforma runs along the northern edge toward the
-      city centre.
+    a: Polanco is just to the north, and Roma and Condesa are a short walk southeast. Paseo de la Reforma runs along the northern edge toward the city centre.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## A forest with a castle on top
 
-Chapultepec is big. Its 686 hectares hold a zoo, a lake, a hilltop castle and some of Mexico's most important museums. The name comes from Nahuatl and means "grasshopper hill". The rocky hill in the First Section is the one it refers to.
+Chapultepec is big. Its 866.37 hectares hold a zoo, a lake, a hilltop castle and some of Mexico's most important museums. The name comes from Nahuatl and means "grasshopper hill". The rocky hill in the First Section is the one it refers to.
 
 Paved paths run under old ahuehuetes, the Montezuma cypresses that are Mexico's national tree. Vendors set up along the main walkways selling snacks, balloons and toys. Paseo de la Reforma runs along the northern edge, and from inside the park you can hear its traffic through the trees.
 
@@ -119,7 +91,7 @@ Close by are two smaller museums:
 - **Museo de Arte Moderno**, with 20th-century Mexican painting including Frida Kahlo and Remedios Varo
 - **Museo Tamayo**, a concrete building showing contemporary international art
 
-Each museum keeps its own schedule, so check them separately before you go. Like the park, most are closed on Mondays.
+Each museum keeps its own schedule, so check them separately before you go. Like the First Section, most are closed on Mondays.
 
 ## The lake, the zoo and the further sections
 
@@ -129,14 +101,14 @@ Most visitors stay in the First Section, but the Second and Third Sections run f
 
 ## Beating the weekend crowds at Chapultepec
 
-Timing matters most here. The park is quietest between 7am and 8am, on weekdays and weekends alike. Runners use the paths at that hour, and the main walkways are close to empty. On weekends, try not to arrive after 10am. From then until the 6pm close, the paths, the boat dock and the castle ramp stay crowded.
+Timing matters most here. The park is quietest between 7am and 8am, Tuesday to Sunday in the First Section and every day in the other sections. Runners use the paths at that hour, and the main walkways are close to empty. On weekends, try not to arrive after 10am. From then through the afternoon, the paths, the boat dock and the castle ramp stay crowded.
 
 Some practical habits help:
 
-- **Avoid Mondays.** The park is closed, and so are the castle and most museums.
+- **Plan around Monday closures.** The First Section, the castle and most museums are closed on Mondays. The Second, Third and Fourth Sections are open 24 hours a day, every day.
 - **Do the busiest sight first.** Be at the castle or the Anthropology museum when they open, then head out to the lake or the further sections once crowds build.
 - **Carry small cash in pesos** for the vendors and the boat stands. The large museums usually take cards.
-- **Watch the clock.** The park shuts at 6pm, and staff start moving people toward the exits before then.
+- **Watch the clock.** The park trust's timetable for the First Section ends at 5pm, so start walking towards the exit before then.
 - **Ask for directions in Spanish.** "¿Dónde está el castillo?" gets you pointed up the hill.
 
 ## Getting to Chapultepec

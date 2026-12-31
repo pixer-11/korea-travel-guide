@@ -1,6 +1,6 @@
 ---
 title: 'Mexico City ePrix (Formula E): Dates, Tickets & Venue (Mexico City)'
-description: The Mexico City ePrix (Formula E) takes place on 16 January 2027 at the Autódromo Hermanos Rodríguez in Mexico City, as round 3 of the 2026-27 Formula E season.
+description: The Mexico City ePrix (Formula E) takes place on 16 January 2027 at the Autódromo Hermanos Rodríguez in Mexico City, as the opening round of the 2026-27 Formula E season.
 country: Mexico
 region: Mexico City
 category: event
@@ -29,10 +29,10 @@ gallery:
 tags:
   - mexico city
   - event
-quickAnswer: The Mexico City ePrix (Formula E) takes place on 16 January 2027 at the Autódromo Hermanos Rodríguez in Mexico City, as round 3 of the 2026-27 Formula E season. Formula E's official site, fiaformulae.com, carries the season calendar and the ticket links. Most fans reach the circuit by Metro Line 9 to Ciudad Deportiva or Velódromo station.
+quickAnswer: The Mexico City ePrix (Formula E) takes place on 16 January 2027 at the Autódromo Hermanos Rodríguez in Mexico City, as the opening round of the 2026-27 Formula E season. Formula E's official site, fiaformulae.com, carries the season calendar and the ticket links. Most fans reach the circuit by Metro Line 9 to Ciudad Deportiva or Velódromo station.
 faq:
   - q: When is the 2027 Mexico City ePrix?
-    a: It takes place on Saturday 16 January 2027, as round 3 of the 2026-27 Formula E season, the first season of the Gen4 cars.
+    a: It takes place on Saturday 16 January 2027, as the opening round of the 2026-27 Formula E season, the first season of the Gen4 cars. The race starts at 3:05pm local time.
   - q: Where is the Mexico City ePrix held?
     a: At the Autódromo Hermanos Rodríguez, inside the Magdalena Mixhuca sports complex in Iztacalco, eastern Mexico City. The Formula E layout runs through the stadium section known as the Foro Sol.
   - q: How do I get to the circuit by public transport?
@@ -43,7 +43,7 @@ faq:
     a: 'January is dry season in Mexico City: cool mornings and bright, strong sun in the afternoon at around 2,240 metres altitude. Racegoers usually bring a hat, sunscreen and a light layer.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 eventVerifiedOn: '2026-12-27'
 eventOffers:
   url: https://www.fiaformulae.com/en/mexicocity
@@ -57,9 +57,9 @@ That bowl is the heart of the weekend's noise. The rest of the track uses parts 
 
 ## Date, round and what is on the line
 
-The 2027 race takes place on Saturday 16 January 2027. It is round 3 of a 21-race 2026-27 season, the first season of Formula E's Gen4 cars.
+The 2027 race takes place on Saturday 16 January 2027. It is the opening round of a 21-race 2026-27 season, the first season of Formula E's Gen4 cars. The two Jeddah races that were due to start the season have moved to April.
 
-That puts Mexico City early in a new technical era. Teams arrive with only two races of data on the new machinery, so the order can still shift race to race. Formula E's site, fiaformulae.com, is where the full calendar and ticket links live.
+That makes Mexico City the first race of a new technical era. Teams arrive with no race data on the new machinery, so the order is hard to predict. Formula E's site, fiaformulae.com, is where the full calendar and ticket links live.
 
 Formula E runs its weekends compactly. Practice, qualifying and the race are packed into a short programme, so a single day at the track covers most of the action. The official session timetable sits on the organiser's site.
 

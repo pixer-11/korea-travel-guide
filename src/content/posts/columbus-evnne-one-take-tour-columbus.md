@@ -40,13 +40,14 @@ faq:
     a: Neither is required, but most of the crowd uses both. Fan accounts usually share chant guides for the group's singles before a tour leg, and many people learn them on the way to the show.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## One night, one club, one take
 
 The Columbus date is Sunday, January 17, 2027. The venue is The KING of CLUBS in Columbus, Ohio, and the show is one stop on EVNNE's wider North American 'ONE TAKE' tour.
 
-EVNNE is a boy group under Jellyfish Entertainment. Many fans first met its members on Mnet's survival show *Boys Planet*. A club booking puts you far closer to the stage than an arena tour would. Everyone in the room shares one floor and one sightline problem.
+EVNNE is a boy group under Jellyfish Entertainment. Many fans first met its members on Mnet's survival show *Boys Planet*. A club booking puts you far closer to the stage than an arena tour would. The room has several tiers.
 
 ## Tickets and the room at The KING of CLUBS
 

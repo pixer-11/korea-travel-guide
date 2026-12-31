@@ -8,7 +8,7 @@ pubDate: '2026-11-25'
 eventStartDate: '2027-01-16'
 eventEndDate: '2027-01-16'
 eventRecurring: false
-eventVenue: The Venetian Macao
+eventVenue: The Venetian Arena, The Venetian Macao
 eventOffers:
   url: https://www.cotaiticketing.com/
 eventPerformer:
@@ -32,7 +32,7 @@ tags:
 quickAnswer: 'NCT 127 World Tour ''NEO CITY: MACAU - THE REDLINE'' plays Macau on January 16, 2027, as a stop on the K-pop group''s 5th world tour, with ticket sales opening on December 4. Most visiting fans reach Macau by bridge bus or ferry from Hong Kong, or overland from Zhuhai. They usually base themselves in Cotai or Taipa, where Macau''s big arena shows are concentrated.'
 faq:
   - q: 'When is NCT 127''s NEO CITY: THE REDLINE concert in Macau?'
-    a: The Macau stop of NCT 127's 5th world tour takes place on Saturday, January 16, 2027. Ticket sales open on December 4.
+    a: The Macau stop of NCT 127's 5th world tour starts at 7pm on Saturday, January 16, 2027. Ticket sales open on December 4.
   - q: Where do big K-pop concerts in Macau usually take place?
     a: Most large K-pop shows in Macau play indoor arenas at Cotai resorts, such as Galaxy Arena at Galaxy Macau and The Venetian Arena at The Venetian Macao, where NCT 127 will perform.
   - q: How do fans get to Macau from Hong Kong?
@@ -44,20 +44,20 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 ## One night in January
 
-NCT 127 come to Macau on Saturday, January 16, 2027. The show is part of 'NEO CITY: THE REDLINE', the group's 5th world tour. The NEO CITY name has carried every NCT 127 tour, so long-time NCTzens will know the format: a full-length concert built around the group's catalogue, with the rapping, the choreography and the fanchants all at full volume.
+NCT 127 play The Venetian Arena at The Venetian Macao at 7pm on Saturday, January 16, 2027. The show is part of 'NEO CITY: THE REDLINE', the group's 5th world tour. The NEO CITY name has carried every NCT 127 tour, so long-time NCTzens will know the format: a full-length concert built around the group's catalogue, with the rapping, the choreography and the fanchants all at full volume.
 
 A single date makes this a compact trip. Fans flying in from Hong Kong, mainland China, Taiwan or Southeast Asia typically treat it as a two-night weekend. They come in on Friday or Saturday morning and leave on Sunday. Macau is small enough that the whole stay fits inside one corner of the city.
 
 ## The December 4 ticket sale
 
-Ticket sales open on December 4. Seating plans, price tiers and purchase limits come from the ticket seller. The official tour listing is the one source for every figure.
+Ticket sales open on December 4. Tickets are booked online or by phone through Cotai Ticketing, with a limit of four per person per transaction. Cotai Ticketing can cancel tickets above that limit.
 
-K-pop sales in Macau tend to work the way they do elsewhere in Asia. The main points:
+Everyone entering must be at least three years old and have a ticket. Standing areas are restricted to people aged 12 or over who are at least 140 cm tall. The main points:
 
 - **Online queues** open at the sale time, and the best floor sections usually go within minutes.
 - **ID-linked accounts** are common, so the name on the ticket often has to match a passport at the door.
@@ -65,7 +65,7 @@ K-pop sales in Macau tend to work the way they do elsewhere in Asia. The main po
 
 ## Where Macau puts its arena shows
 
-The ticket listing names the venue. In practice, though, large K-pop concerts in Macau almost always play one of the Cotai arenas. That is the reclaimed strip between Taipa and Coloane, lined with integrated resorts.
+NCT 127 play The Venetian Arena at The Venetian Macao. In practice, though, large K-pop concerts in Macau almost always play one of the Cotai arenas. That is the reclaimed strip between Taipa and Coloane, lined with integrated resorts.
 
 Galaxy Arena sits inside Galaxy Macau, and The Venetian Arena is inside The Venetian Macao. Both are indoor halls built into casino resorts. Fans walk to the doors past hotel lobbies, shopping arcades and food courts rather than along a street. The older Macao Forum, on the peninsula near the Outer Harbour, hosts smaller-scale events.
 
@@ -73,7 +73,7 @@ On a Cotai show night, a concert crowd lands on top of the normal weekend crowd 
 
 ## Crossing into Macau
 
-Macau is a separate border from both Hong Kong and mainland China, so every route involves immigration. These are the usual routes:
+Macau has separate borders with Hong Kong and mainland China, so every route involves immigration. These are the usual routes:
 
 - **Hong Kong–Zhuhai–Macao Bridge**: shuttle buses run from the Hong Kong port near Tung Chung and the airport. They end at the Macau port, where buses and taxis go on to Cotai.
 - **Ferries**: TurboJet sails from the Hong Kong–Macau Ferry Terminal in Sheung Wan, and Cotai Water Jet runs to Taipa Ferry Terminal, which is close to Cotai.

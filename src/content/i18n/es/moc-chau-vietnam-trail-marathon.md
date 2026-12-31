@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: moc-chau-vietnam-trail-marathon
-srcHash: '26c883ebd019'
+srcHash: 'e06b26683a30'
 title: 'Vietnam Trail Marathon: fechas, inscripciones y sede (Moc Chau)'
 description: La novena edición del Vietnam Trail Marathon es el 16 de enero de 2027 en Moc Chau, distrito de montaña de la provincia de Son La, con distancias de entre 5K y 70K.
 quickAnswer: La novena edición del Vietnam Trail Marathon es el 16 de enero de 2027 en Moc Chau, distrito de montaña de la provincia de Son La, con distancias de entre 5K y 70K. En su web oficial de la carrera, la organizadora, Topas, publica las inscripciones, las categorías y los detalles del recorrido. La mayoría de los corredores llega desde Hanói, a unos 200 km, y se aloja en la localidad de Moc Chau.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el Vietnam Trail Marathon 2027?
     a: La novena edición es el sábado 16 de enero de 2027 en Moc Chau, en la provincia de Son La. La organiza Topas.
   - q: ¿Qué distancias puedo correr?
-    a: Las distancias van de los 5K a los 70K, de modo que pueden inscribirse tanto quienes se estrenan en la montaña como los ultrafondistas con experiencia. En su web de la carrera, Topas detalla el reglamento y los tiempos de corte de cada categoría.
+    a: Las distancias van de los 5K a los 70K, de modo que pueden inscribirse tanto quienes se estrenan en la montaña como los ultrafondistas con experiencia. Los menores de 16 años deben correr acompañados de un tutor inscrito por separado. La edad mínima el día de la carrera es de 16 años para los 10K y de 18 para los 21K. En su web de la carrera, Topas detalla el reglamento y los tiempos de corte de cada categoría.
   - q: ¿Cómo se llega a Moc Chau desde Hanói?
     a: Moc Chau está a unos 200 km al oeste de Hanói por la Carretera Nacional 6; en coche, el trayecto suele durar entre 4 y 5 horas. La mayoría de los corredores viaja en autobús cama o en minibús tipo limusina desde la estación de autobuses de My Dinh, contrata un coche privado o recurre a los traslados que se organizan para el fin de semana de la carrera.
   - q: ¿Qué tiempo hace en Moc Chau en enero?
@@ -26,7 +26,9 @@ Los recorridos atraviesan colinas de té y huertos frutales, las dos grandes se�
 
 ## Cómo elegir distancia, de 5K a 70K
 
-El programa abarca desde los 5K hasta los 70K. Esa amplitud marca el carácter de todo el fin de semana, pues ultrafondistas de élite y familias que se estrenan en la montaña comparten zona de salida y colinas.
+El programa abarca desde los 5K hasta los 70K. Las cinco distancias se reparten entre tres puntos de salida. En el Muong Thanh Moc Chau Hotel, la salida de los 70K es a las 4:30, las de los 50K son a las 6:00 y a las 6:30 y las de los 21K, a las 8:00, las 8:15 y las 8:30.
+
+La salida de los 5K es a las 8:30 en Na Ka Plum Valley y la de los 10K, a las 9:00 en el campo de deportes de la aldea de Phieng Canh. Desde la carretera situada detrás del Muong Thanh Moc Chau Hotel, el último autobús de enlace para los 5K sale a las 7:00 y el de los 10K, a las 7:30.
 
 Las pruebas cortas son adecuadas para cualquiera que salga a correr con regularidad y quiera ver de cerca las hileras de té sin pasarse el día entero en pie. Las categorías largas, en cambio, exigen un auténtico esfuerzo de montaña: en la meseta no hay una gran cumbre, sino subidas y bajadas que se repiten una y otra vez. En su web de la carrera, Topas recoge todas las categorías, los tiempos de corte y el reglamento sobre el material.
 
@@ -53,7 +55,7 @@ La mayoría de los corredores extranjeros opta por alguna de estas alternativas:
 - un coche privado con conductor, cuyo coste muchos grupos comparten
 - paquetes de traslado que la organización o las agencias de Hanói preparan para el fin de semana de la carrera
 
-Como Moc Chau no tiene aeropuerto ni ferrocarril, solo se puede llegar por carretera. Lo habitual es llegar el jueves o el viernes, lo que da tiempo a recoger el dorsal y a descansar bien antes de una salida fría y a oscuras.
+Como Moc Chau no tiene aeropuerto ni ferrocarril, solo se puede llegar por carretera. Lo habitual es llegar el jueves o el viernes, lo que da tiempo a recoger el dorsal y a descansar bien antes de una salida fría y a oscuras. Cada participante debe recoger en persona su bolsa del corredor.
 
 ## El fin de semana de carrera entre aldeas y colinas de té
 
@@ -70,6 +72,6 @@ El alojamiento va desde pequeños hoteles en la localidad de Moc Chau hasta casa
 
 ## Inscripciones e información de la carrera
 
-En la web oficial del Vietnam Trail Marathon, Topas publica las inscripciones, las categorías por distancia, el material obligatorio y los mapas de los recorridos; en esas mismas páginas figuran las cuotas de inscripción. Cada categoría tiene su propia lista de inscritos. Las distancias ultra suelen exigir requisitos de clasificación o de experiencia, que la organización detalla en el reglamento.
+En la web oficial del Vietnam Trail Marathon, Topas publica las inscripciones, las categorías por distancia, el material obligatorio y los mapas de los recorridos. El plazo de inscripción termina un mes antes de la carrera o antes si se agotan las plazas. Cada categoría tiene su propia lista de inscritos. Las distancias ultra tienen requisitos de participación. Para los 50K hay que haber terminado una carrera de montaña de al menos 20 km con un desnivel positivo considerable y cronometraje con chip. Para los 70K se exige haber terminado una de al menos 40 km con esas mismas características.
 
 Quienes vienen del extranjero suelen organizar el viaje en torno a la carrera, con uno o dos días en Hanói antes y después y el trayecto por carretera hacia el oeste. Para sacar más partido a un viaje tan largo, algunos añaden una noche en las plantaciones de té de Moc Chau o una excursión a la cascada de Dai Yem, al sur del pueblo.

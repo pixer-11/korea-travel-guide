@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-exo-kase-fancon-tour-silent-city-seoul
-srcHash: 'd14554eb8da5'
+srcHash: 'e12e42a0b170'
 title: 'EXO-KaSe Fancon Tour: SILENT CITY (Seúl): fechas, entradas y recinto (Seúl)'
 description: 'Las fechas del EXO-KaSe Fancon Tour: SILENT CITY en Seúl son el 8, el 9 y el 10 de enero de 2027. El recinto es el Korea University Hwajeong Tiger Dome, en el barrio seulense de Anam-dong.'
 quickAnswer: 'Las fechas del EXO-KaSe Fancon Tour: SILENT CITY en Seúl son el 8, el 9 y el 10 de enero de 2027, y el recinto es el Korea University Hwajeong Tiger Dome, en el barrio de Anam-dong. Con estas tres noches arranca la gira. La organización corre a cargo de SM Entertainment, cuyos avisos oficiales recogen toda la información sobre la venta de entradas.'

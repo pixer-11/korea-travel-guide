@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jakarta-bigbang-jakarta-concert-2026
-srcHash: '1123531dc935'
+srcHash: '0ee36116f124'
 title: 'Concierto de BIGBANG en Yakarta 2027: fechas, entradas y recinto (Yakarta)'
 description: Las fechas del concierto de BIGBANG en Yakarta 2027 son el 16 y el 17 de enero de 2027, en el Jakarta International Stadium de Tanjung Priok, en Yakarta Norte. El promotor local y su plataforma de venta asociada gestionan las entradas, los planos de asientos y las normas de acceso.
 quickAnswer: Las fechas del concierto de BIGBANG en Yakarta 2027 son el 16 y el 17 de enero de 2027, en el Jakarta International Stadium de Tanjung Priok, en Yakarta Norte. De las entradas, los planos de asientos y las normas de acceso se ocupan el promotor local y su plataforma de venta asociada. La mayoría de los fans llega al estadio en coche o en moto mediante aplicaciones de transporte. Como enero cae en plena temporada de lluvias de Yakarta, lo habitual es llevar un chubasquero.
 faq:
   - q: ¿Cuándo y dónde es el concierto de BIGBANG en Yakarta?
-    a: Las fechas son el 16 y el 17 de enero de 2027, y el recinto es el Jakarta International Stadium, en Papanggo, Tanjung Priok, Yakarta Norte.
+    a: Las fechas son el 16 y el 17 de enero de 2027, en ambos casos a las 19:00, hora local. El recinto es el Jakarta International Stadium, en Papanggo, Tanjung Priok, Yakarta Norte.
   - q: ¿Quién vende las entradas?
-    a: El promotor local y su plataforma de venta asociada gestionan las entradas, los planos de asientos y las normas de acceso. Son ellos quienes publican los precios y las categorías vigentes.
+    a: PK Entertainment y su plataforma de venta asociada, LOKÉT, gestionan las entradas, los planos de asientos y las normas de acceso. Para entrar hace falta una pulsera, que los titulares de las entradas recogen a cambio del vale electrónico de LOKÉT.
   - q: ¿Cómo se llega al Jakarta International Stadium?
     a: La mayoría de los fans recurre a Gojek o Grab, ya sea en coche o en moto. Desde el centro de Yakarta, el trayecto dura entre 30 minutos y más de una hora, según el tráfico y la lluvia.
   - q: ¿Dónde alojarse para el concierto?
@@ -20,11 +20,11 @@ faq:
 
 ## Dos noches de BIGBANG en Yakarta Norte
 
-El concierto ocupa dos noches, las del 16 y el 17 de enero de 2027. BIGBANG debutó en 2006 de la mano de YG Entertainment, y gracias a temas como «Lies», «Haru Haru», «Fantastic Baby» y «Bang Bang Bang» se convirtió en uno de los grupos que llevaron el K-pop a todo el Sudeste Asiático.
+Las dos noches de concierto son las del 16 y el 17 de enero de 2027, en ambos casos a las 19:00, hora local. BIGBANG debutó en 2006 de la mano de YG Entertainment, y gracias a temas como «Lies», «Haru Haru», «Fantastic Baby» y «Bang Bang Bang» se convirtió en uno de los grupos que llevaron el K-pop a todo el Sudeste Asiático.
 
 Los fans indonesios siguen al grupo desde hace casi dos décadas. Para buena parte del público, más que un concierto, esto es un reencuentro. Es habitual que gradas enteras coreen las letras en coreano, unos de oído y otros palabra por palabra.
 
-El promotor local y su plataforma de venta asociada publican la información sobre entradas, planos de asientos y normas de acceso. Allí aparecen también el repertorio y los horarios.
+El promotor local y su plataforma de venta asociada publican la información sobre entradas, planos de asientos y normas de acceso. La hora de inicio de ambos conciertos es a las 19:00, hora local.
 
 ## El Jakarta International Stadium por dentro
 
@@ -49,7 +49,7 @@ Esto es lo que suele hacer el público:
 
 En Indonesia todo funciona con monederos electrónicos. Con GoPay, OVO, DANA y los códigos QRIS se paga en la mayoría de los puestos de merchandising y de comida, y los comercios más grandes aceptan tarjeta. Los visitantes extranjeros que no tienen monedero local suelen llevar rupias en billetes pequeños como alternativa.
 
-Lo normal es que los fans lleguen varias horas antes de la apertura de puertas para hacer cola en el puesto de merchandising oficial. Las filas de acceso se organizan por categoría de entrada, y el personal escanea las entradas electrónicas y coteja el documento de identidad con el nombre que figura en ellas, una práctica que los promotores indonesios suelen aplicar en los conciertos de K-pop.
+Lo normal es que los fans lleguen varias horas antes de la apertura de puertas para hacer cola en el puesto de merchandising oficial. Las filas de acceso se organizan por categoría de entrada y para entrar hace falta una pulsera. El día de cada concierto, el vale electrónico de LOKÉT se canjea por la pulsera en Lapangan ITF, dentro del recinto del estadio, previa presentación de un documento de identidad que coincida con los datos de la reserva. Para recogerla en nombre de otra persona hacen falta el vale electrónico impreso, el documento de identidad original de quien la recoge, una copia del documento de identidad del comprador y una carta de autorización firmada y con el timbre fiscal correspondiente, según el modelo del promotor.
 
 El lightstick oficial de BIGBANG es la corona amarilla. Los fans se hacen llamar VIP, y la imagen que todos se llevan a casa es la de un estadio lleno de coronas encendidas. Los clubes de fans suelen organizar acciones con pancartas o lemas y difunden las instrucciones en redes sociales antes del concierto. Sumarse forma parte del protocolo, igual que ponerse de pie solo cuando lo hacen quienes están detrás.
 

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: kota-kinabalu-kota-kinabalu-marathon
-srcHash: 'dcf65ee40eb7'
+srcHash: '9e539dbe3106'
 title: 亚庇马拉松：比赛日期、报名购票与场地指南（亚庇）
 description: Kota Kinabalu Marathon 2027 Powered By JomRun的比赛日期为2027年1月17日（星期日），地点为亚庇Likas体育中心内的露天广场Tapak Dataran Kompleks Sukan Likas。
 quickAnswer: Kota Kinabalu Marathon 2027 Powered By JomRun的比赛日期为2027年1月17日（星期日），地点为亚庇（Kota Kinabalu）Likas体育中心内的露天广场Tapak Dataran Kompleks Sukan Likas。赛事共设5KM、10KM、21.1KM和42.2KM四个组别，报名和购票均通过主办方在jomrun.com上的赛事页面办理。
 faq:
   - q: 2027年亚庇马拉松是哪天？
-    a: 比赛日期为2027年1月17日（星期日），地点在沙巴州亚庇。
+    a: 起跑时间为2027年1月17日（星期日）凌晨0点15分，地点在沙巴州亚庇。
   - q: 比赛从哪里起跑？
     a: 比赛当天的活动集中在Likas体育中心（Likas Sports Complex）内的露天广场Tapak Dataran Kompleks Sukan Likas。体育中心位于亚庇市中心以北，靠近Likas湾（Likas Bay）。
   - q: 可以报名哪些距离？
@@ -20,7 +20,7 @@ faq:
 
 ## 一个星期日，四种距离，相聚Likas湾畔
 
-比赛日期为2027年1月17日（星期日）。赛事全称Kota Kinabalu Marathon 2027 Powered By JomRun，由JomRun主办。赛事共设四个组别，起跑区里既有初次参赛的新手，也有挑战全程的老将：
+起跑时间为2027年1月17日（星期日）凌晨0点15分，因此跑者在周六晚上就到Likas集合。赛事全称Kota Kinabalu Marathon 2027 Powered By JomRun，由JomRun主办。赛事共设四个组别，起跑区里既有初次参赛的新手，也有挑战全程的老将：
 
 - **5KM**：入门级的欢乐跑
 - **10KM**：经常跑步的人偏爱的中等距离
@@ -48,7 +48,7 @@ faq:
 
 ## 亚庇比赛周末的惯常安排
 
-所有后勤信息都只有一个来源：主办方在jomrun.com的赛事页面上公布报名、组别详情、参赛包信息和赛程。报名和缴费都在该平台上完成，比赛当天不设现场报名柜台。
+主办方在jomrun.com的赛事页面上公布报名、组别详情、参赛包信息和赛程。报名和缴费都在该平台上完成，比赛当天不设现场报名柜台。
 
 跑者通常会这样安排：
 

@@ -31,9 +31,9 @@ tags:
 quickAnswer: 50 Aniversario José Alberto 'El Canario' is a one-night salsa concert in Lima on Saturday, January 16, 2027, at the Explanada del Parque de la Exposición in the Cercado de Lima. Tickets and the event schedule are published on Teleticket (compra.teleticket.com.pe). Most attendees reach the park by app taxi or on the Metropolitano bus, which stops at Estadio Nacional station right beside it.
 faq:
   - q: When and where is the 50 Aniversario José Alberto 'El Canario' concert?
-    a: The date is Saturday, January 16, 2027, and the venue is the Explanada del Parque de la Exposición in the Cercado de Lima, Peru, beside the MALI art museum.
+    a: The date is Saturday, January 16, 2027, with a 7pm start, and the venue is the Explanada del Parque de la Exposición in the Cercado de Lima, Peru, beside the MALI art museum.
   - q: Where are tickets sold?
-    a: Tickets are sold on Teleticket at compra.teleticket.com.pe. The prices, zones and event schedule are published there too. Tickets bought from resellers outside the gates or on social media are a known source of fakes in Lima.
+    a: Tickets are sold on Teleticket at compra.teleticket.com.pe. The concert is for adults only, and minors are not admitted even with an adult. Tickets bought from resellers outside the gates or on social media are a known source of fakes in Lima.
   - q: How do I get to the Parque de la Exposición?
     a: The Metropolitano bus stops at Estadio Nacional station on the Vía Expresa, right next to the park. From Miraflores, San Isidro or Barranco, most visitors take an app taxi such as Uber, Cabify or InDrive. Parking near the park is limited on concert nights.
   - q: What is the weather like in Lima in mid-January?
@@ -42,7 +42,7 @@ faq:
     a: He whistles like a canary, trading whistled phrases with the band in the middle of songs. He started out with the New York band Típica 73 and became one of the main voices of salsa romántica.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-31'
 ---
 
 A Dominican sonero who learned his trade in New York is celebrating fifty years on stage. He has chosen an open-air esplanade in central Lima, in midsummer, to do it. For a salsa city like Lima, few birthday parties carry more meaning.
@@ -56,7 +56,7 @@ The date is Saturday, January 16, 2027. The venue is the Explanada del Parque de
 - **Venue:** Explanada del Parque de la Exposición, Lima
 - **Tickets and schedule:** Teleticket, at compra.teleticket.com.pe
 
-Ticket tiers, prices, door times and any supporting acts are posted on that Teleticket page.
+The advertised start is 7pm, and the show is scheduled to last about five hours.
 
 ## The whistle behind "El Canario"
 
@@ -94,7 +94,7 @@ Getting home is the part that needs thought. When a concert ends, thousands of p
 
 Lima concert crowds have a few routines worth knowing.
 
-- **Getting in:** Large outdoor shows in Lima usually have bag checks and a list of banned items at the entrance. Teleticket's event page sets out the rules for this event.
+- **Getting in:** Large outdoor shows in Lima usually have bag checks and a list of banned items at the entrance. This concert is for adults only, and nobody is let back in after leaving.
 - **Tickets:** Teleticket is the official seller here. Tickets offered by people outside the gates or on social media are a common source of fakes in Lima.
 - **Paying:** Cards work at official stands. Street vendors around the park usually take cash or the mobile wallets Yape and Plin, which most Peruvians use.
 - **Dancing:** Couples dance in the aisles and at the edges of the crowd. Making room for them is part of the etiquette, and joining in is welcome.

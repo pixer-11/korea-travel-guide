@@ -30,7 +30,7 @@ faq:
   - q: When is the Vietnam Trail Marathon 2027?
     a: The ninth edition is on Saturday, January 16, 2027, in Moc Chau, Son La province. Topas, the organiser, runs it.
   - q: What distances can I run?
-    a: The race offers distances from 5K up to 70K, so first-time trail runners and experienced ultra runners can both enter. Topas lists each category's rules and cut-offs on its race site.
+    a: The race offers distances from 5K up to 70K, so first-time trail runners and experienced ultra runners can both enter. Runners under 16 must run with a separately registered guardian. The minimum age on race day is 16 for the 10K and 18 for the 21K. Topas lists each category's rules and cut-offs on its race site.
   - q: How do I get to Moc Chau from Hanoi?
     a: Moc Chau is about 200 km west of Hanoi on National Highway 6, usually a 4–5 hour drive. Most runners take a sleeper or limousine bus from My Dinh bus station, hire a private car, or use a race-weekend transfer.
   - q: What is the weather like in Moc Chau in January?
@@ -39,6 +39,7 @@ faq:
     a: Possibly, but it is not guaranteed. Moc Chau's plum and peach blossom season usually builds from late January into February, so mid-January can show anything from bare orchards to early flowers.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-31'
 ---
 
 ## The ninth edition, on the Moc Chau plateau
@@ -49,7 +50,9 @@ The courses go through tea hills and fruit orchards. Moc Chau is famous for both
 
 ## Choosing a distance from 5K to 70K
 
-The programme covers distances from 5K up to 70K. That range shapes the whole weekend: elite ultra runners and families on their first trail outing share the same start area and the same hills.
+The programme covers distances from 5K up to 70K. The five distances have three start lines. At Muong Thanh Moc Chau Hotel, the 70K starts at 4:30am, the 50K at 6am and 6:30am and the 21K at 8am, 8:15am and 8:30am.
+
+The 5K starts at 8:30am at Na Ka Plum Valley, and the 10K starts at 9am at the sports ground in Phieng Canh village. The last shuttle for the 5K leaves at 7am, and the last one for the 10K leaves at 7:30am from the road behind Muong Thanh Moc Chau Hotel.
 
 The short races suit anyone who jogs regularly and wants a look at the tea rows without a long day on their feet. The longer categories are proper mountain efforts. On the plateau that means repeated climbs and descents, not one big summit. Topas lists the full set of categories, cut-offs and kit rules on its race site.
 
@@ -76,7 +79,7 @@ Most international runners take one of these options:
 - a private car with driver, which many groups split
 - transfer packages that the organiser or Hanoi tour operators arrange for race weekends
 
-Moc Chau has no airport or railway, so the road is the only way in. Runners typically arrive on the Thursday or Friday. That leaves time to collect race bibs and sleep properly before a dark, cold start.
+Moc Chau has no airport or railway, so the road is the only way in. Runners typically arrive on the Thursday or Friday. That leaves time to collect race bibs and sleep properly before a dark, cold start. Each runner collects their own race pack.
 
 ## Race weekend in the villages and tea hills
 
@@ -93,6 +96,6 @@ Accommodation ranges from small hotels in Moc Chau town to homestays and farm re
 
 ## Registration and race information
 
-Topas publishes registration, distance categories, mandatory kit and course maps on its official Vietnam Trail Marathon site, and entry fees appear on the same pages. Each category has its own entry list. The ultra distances usually come with qualification or experience requirements, which the organiser sets out in the race rules.
+Topas publishes registration, distance categories, mandatory kit and course maps on its official Vietnam Trail Marathon site. Registration closes a month before the race, or earlier if it fills up. Each category has its own entry list. The ultra distances have entry requirements. The 50K takes a completed chip-timed mountain race of at least 20 km with significant elevation gain. The 70K takes one of at least 40 km.
 
 Runners who travel from abroad usually bundle their trip around the race: a day or two in Hanoi on either side, then the road west. Some add a night at Moc Chau's tea farms or a visit to the Dai Yem waterfall, south of town, to make the long journey worthwhile.

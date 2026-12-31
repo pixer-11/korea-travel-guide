@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: taipei-grasshopper-three-in-love-concert-2027-taipei
-srcHash: 'dd547b7ba985'
+srcHash: 'dcd85798b2a7'
 title: 'Grasshopper Three in Love Concert 2027 (Taipéi): fechas, entradas y recinto'
 description: El Grasshopper Three in Love Concert 2027 de Taipéi consta de dos conciertos en el Taipei Arena, el 16 y el 17 de enero de 2027, con entradas a la venta en KKTIX.
 quickAnswer: El Grasshopper Three in Love Concert 2027 de Taipéi consta de dos conciertos en el Taipei Arena, el 16 y el 17 de enero de 2027, con entradas a la venta en KKTIX. La organización publica las entradas y el programa en su página del evento en KKTIX (kwan.kktix.cc). El pabellón está junto a la salida 2 de la estación Taipei Arena, en la línea verde Songshan–Xindian del metro.
 faq:
   - q: ¿Cuándo y dónde es el concierto Grasshopper Three in Love en Taipéi?
-    a: Las fechas son el 16 y el 17 de enero de 2027. Ambas noches tienen como escenario el Taipei Arena (台北小巨蛋), en Nanjing East Road Section 4, distrito de Songshan.
+    a: Las fechas son el 16 y el 17 de enero de 2027. Ambas noches tienen como escenario el Taipei Arena (台北小巨蛋), en Nanjing East Road Section 4, distrito de Songshan. El sábado, la apertura de puertas es a las 18:00 y el inicio del concierto, a las 19:00. El domingo, la apertura de puertas es a las 17:00 y el inicio del concierto, a las 18:00.
   - q: ¿Dónde se venden las entradas?
     a: Las entradas se venden en KKTIX. La organización publica las entradas y el programa en su página del evento, kwan.kktix.cc, que es también donde se anuncian los precios.
   - q: ¿Cómo se llega al Taipei Arena en metro?
@@ -24,7 +24,7 @@ Grasshopper (草蜢) nació en Hong Kong a mediados de los años ochenta. Al fre
 
 En Taiwán, el público los asocia sobre todo con 《失戀陣線聯盟》, el gran himno al desamor en mandarín de principios de los noventa. En los karaokes de toda la isla todavía se corea su estribillo a pleno pulmón. Los seguidores de Hong Kong, en cambio, suelen sentirse más cerca del repertorio en cantonés, con temas como 《寶貝對不起》. En Taipéi es habitual que ambos públicos compartan la misma sala.
 
-«Three in Love» es la gira de conciertos que el trío tiene actualmente en marcha. Su etapa en Taipéi consta de dos noches: el 16 y el 17 de enero de 2027.
+«Three in Love» es la gira de conciertos que el trío tiene actualmente en marcha. Su etapa en Taipéi consta de dos noches: el 16 y el 17 de enero de 2027. El concierto del sábado es a las 19:00 y el del domingo, a las 18:00, con apertura de puertas una hora antes de cada función.
 
 ## El recinto de Nanjing East Road
 
@@ -36,7 +36,7 @@ En el interior, las gradas se elevan en varios niveles alrededor de una pista ce
 
 La venta de entradas corre a cargo de KKTIX, la principal plataforma de venta de entradas para espectáculos de Taiwán. La organización publica las entradas y el programa en kwan.kktix.cc. Por lo general, las páginas de eventos de KKTIX recogen también las zonas de asientos, la hora de apertura de puertas y las normas de acceso.
 
-Para los conciertos en grandes recintos, KKTIX suele exigir una cuenta de usuario, y los compradores esperan su turno en una sala de espera virtual. Las categorías de asiento suelen dividirse por sectores sobre el plano del recinto, y al elegir localidad cada comprador asocia normalmente una franja de precio a un bloque concreto.
+Para comprar por internet hace falta una cuenta de KKTIX con el número de teléfono y la dirección de correo electrónico verificados. Las categorías de asiento suelen dividirse por sectores sobre el plano del recinto. Cada niño necesita una entrada y los niños que midan 110 cm o menos no pueden acceder a ningún sector de la tercera planta.
 
 ## Cómo llegar a la Pequeña Cúpula
 
@@ -55,7 +55,7 @@ El público taiwanés es ruidoso pero disciplinado, y en casi todos los conciert
 - **Primero, el merchandising:** los seguidores suelen acudir a los puestos de productos oficiales de la explanada mucho antes de que abran las puertas, porque los artículos más populares se agotan.
 - **Barras luminosas y móviles:** las baladas se viven con la sala iluminada por el público. Los fans suelen reservar la voz para los grandes estribillos en mandarín.
 - **Petición de bises:** cuando termina el repertorio principal, el pabellón sigue coreando hasta que el grupo vuelve al escenario. Marcharse con el primer «adiós» es el error típico del novato.
-- **Bolsos y cámaras:** las condiciones de los eventos de KKTIX suelen regular el uso de cámaras profesionales y las grabaciones, y el personal del recinto se encarga de hacerlas cumplir.
+- **Bolsos y cámaras:** está prohibido entrar en el pabellón con cámaras de fotos, videocámaras y dispositivos de grabación. Para hacer fotos o grabar se necesita permiso de la organización.
 - **La salida:** al final de la noche, la estación Taipei Arena se abarrota. Para esquivar las aglomeraciones, mucha gente camina hacia el este hasta la estación Nanjing Sanmin o hacia el oeste hasta Nanjing Fuxing.
 
 En las tiendas y los supermercados de conveniencia de la zona, la mayoría de los vecinos paga con la EasyCard o con tarjeta de crédito. Dejar propina no forma parte de la cultura taiwanesa, ni en los restaurantes ni en los taxis.

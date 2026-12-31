@@ -29,34 +29,20 @@ gallery:
 place:
   id: ChIJTQGqdSv50YURz-imDdIQ2Bc
   name: Palacio de Bellas Artes
-  address: >-
-    Av. Juárez S/N, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc,
-    06050 Ciudad de México, CDMX, Mexico
+  address: Av. Juárez S/N, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06050 Ciudad de México, CDMX, Mexico
   rating: 4.8
   userRatingsTotal: 197929
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1718141752200063183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1718141752200063183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 19.4352
   lng: -99.1412
   phone: +52 528 647 6500
-  openingHours:
-    - 'Monday: 11:00 AM – 6:00 PM'
-    - 'Tuesday: 11:00 AM – 6:00 PM'
-    - 'Wednesday: 11:00 AM – 6:00 PM'
-    - 'Thursday: 11:00 AM – 6:00 PM'
-    - 'Friday: 11:00 AM – 6:00 PM'
-    - 'Saturday: 11:00 AM – 6:00 PM'
-    - 'Sunday: 8:00 AM – 6:00 PM'
   busyness:
     updated: 2026-10-05T00:00:00.000Z
     weekdayQuiet:
       - 11
       - 12
-    weekendQuiet:
-      - 8
-      - 9
-      - 10
+    weekendQuiet: [10]
     weekendBusy:
       - 13
       - 14
@@ -64,44 +50,33 @@ place:
       - 16
       - 17
     venueId: ven_634232514964446d692d7a5255593035765364714751544a496843
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 10:00 AM – 6:00 PM'
+  hoursSource: https://sic.cultura.gob.mx/ficha.php?disciplina=&table=museo&table_id=1080
 tags:
   - mexico city
   - old quarter
-quickAnswer: >-
-  Palacio de Bellas Artes sits at the east end of the Alameda Central in Mexico
-  City's Centro Histórico. Inside are murals by Diego Rivera, Orozco and
-  Siqueiros, and it's a short walk from Bellas Artes Metro (Lines 2 and 8). It
-  opens daily from 11am to 6pm and from 8am on Sundays. Go on a weekday between
-  11am and 1pm, or on Sunday between 8am and 11am, and avoid weekend afternoons
-  from 1pm to 6pm.
+quickAnswer: Palacio de Bellas Artes sits at the east end of the Alameda Central in Mexico City's Centro Histórico. Inside are murals by Diego Rivera, Orozco and Siqueiros, and it's a short walk from Bellas Artes Metro (Lines 2 and 8). The museum and murals are open Tuesday to Sunday from 10am to 6pm and closed on Mondays. Go Tuesday to Friday between 11am and 1pm, or on Sunday between 10am and 11am, and avoid weekend afternoons from 1pm to 6pm.
 faq:
   - q: When is the quietest time to visit Palacio de Bellas Artes?
-    a: >-
-      On weekdays it's quietest from 11am to 1pm. At weekends the calm window is
-      8am to 11am, which only works on Sunday because it opens at 8am that day.
-      Avoid weekends from 1pm to 6pm, when it's busiest.
+    a: Tuesday to Friday it's quietest from 11am to 1pm. At weekends the calm window is 10am to 11am. The museum opens Tuesday to Sunday from 10am to 6pm and closes on Mondays. Avoid weekends from 1pm to 6pm, when it's busiest.
   - q: How do I get to Palacio de Bellas Artes by Metro?
-    a: >-
-      Take Line 2 or Line 8 to Bellas Artes station. It comes up right beside
-      the building at the east end of the Alameda Central.
+    a: Take Line 2 or Line 8 to Bellas Artes station. It comes up right beside the building at the east end of the Alameda Central.
   - q: How long should I spend inside?
-    a: >-
-      Allow 90 minutes to two hours for the murals on the upper floors and the
-      Art Deco interior. Add a performance if you want to see the theatre and
-      its Tiffany glass curtain.
+    a: Allow 90 minutes to two hours for the murals on the upper floors and the Art Deco interior. Add a performance if you want to see the theatre and its Tiffany glass curtain.
   - q: Which murals should I not miss?
-    a: >-
-      Diego Rivera's Man, Controller of the Universe, Orozco's Catharsis,
-      Siqueiros's New Democracy and Rufino Tamayo's two panels on Mexican
-      nationality.
+    a: Diego Rivera's Man, Controller of the Universe, Orozco's Catharsis, Siqueiros's New Democracy and Rufino Tamayo's Nacimiento de nuestra nacionalidad and México de hoy.
   - q: What's nearby?
-    a: >-
-      The Alameda Central, the Palacio Postal, the Torre Latinoamericana and the
-      Casa de los Azulejos on Avenida Madero are all nearby. The Sears building
-      café terrace across Avenida Juárez gives the best view of the dome.
+    a: The Alameda Central, the Palacio Postal, the Torre Latinoamericana and the Casa de los Azulejos on Avenida Madero are all nearby. The Sears building café terrace across Avenida Juárez gives the best view of the dome.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-31'
 ---
 
 ## Marble outside, Art Deco inside
@@ -117,7 +92,7 @@ The murals fill the upper floors, which open around the central atrium. Plan on 
 - **Diego Rivera, *Man, Controller of the Universe***: Rivera repainted this here after his Rockefeller Center mural in New York was destroyed in 1934. Lenin's face is still in it.
 - **José Clemente Orozco, *Catharsis***: a violent, crowded panel about war and decadence.
 - **David Alfaro Siqueiros**: his *New Democracy* triptych is muscular and bursts out toward you.
-- **Rufino Tamayo**: two calmer panels on the birth of Mexican nationality.
+- **Rufino Tamayo**: two calmer panels, *Nacimiento de nuestra nacionalidad* and *México de hoy*.
 
 The main theatre has a glass curtain made by Tiffany & Co. It shows the volcanoes Popocatépetl and Iztaccíhuatl, and you only see it on certain tours or when you attend a performance.
 
@@ -125,8 +100,8 @@ The main theatre has a glass curtain made by Tiffany & Co. It shows the volcanoe
 
 This is one of the most-visited buildings in the city. It's very well known, so timing does more for you than any shortcut.
 
-- **Weekdays:** it's calmest from 11am to 1pm, right after opening.
-- **Sundays:** doors open at 8am, and 8am to 11am is the quietest weekend window. Saturday doesn't open until 11am.
+- **Tuesday to Friday:** it's calmest from 11am to 1pm. The museum is closed on Mondays.
+- **Weekends:** the museum opens at 10am on both days, and 10am to 11am is the quietest weekend window.
 - **Avoid:** weekends from 1pm to 6pm, when the atrium and the ticket line are at their worst.
 
 Buy tickets at the taquilla (ticket office) inside. Prices and any charge for photography are posted there and on the INBAL website. Mexican residents often get in free on Sundays, so expect that day to fill up fast once the morning is over. Inside, people speak quietly and stand back from the murals. Flash is a reliable way to get a guard's attention.

@@ -43,40 +43,21 @@ place:
 tags:
   - playa del carmen
   - park
-quickAnswer: >-
-  Xcaret Park is on the coast just south of Playa del Carmen, about an hour's
-  drive down Highway 307 from Cancun. It's open daily from 8:30 AM to 10:00 PM,
-  and you'll want the whole day: arrive at opening, swim the underground rivers
-  in the morning, and stay for the evening show. Book online before you go, and
-  bring only biodegradable sunscreen.
+quickAnswer: 'Xcaret Park is on the coast just south of Playa del Carmen, about an hour''s drive down Highway 307 from Cancun. It''s open daily from 8:30 AM to 10:00 PM, and you''ll want the whole day: arrive at opening, swim the underground rivers in the morning, and stay for the evening show. Book online before you go, and bring only sunscreen containing titanium oxide and zinc oxide.'
 faq:
   - q: How far is Xcaret Park from Cancun?
-    a: >-
-      It's near Playa del Carmen, roughly 75 km south of Cancun's hotel zone on
-      Highway 307. By car or shuttle it's about an hour without traffic. You can
-      also take an ADO bus to Playa del Carmen and a short taxi from there.
+    a: It's near Playa del Carmen, roughly 75 km south of Cancun's hotel zone on Highway 307. By car or shuttle it's about an hour without traffic. You can also take an ADO bus to Playa del Carmen and a short taxi from there.
   - q: What are Xcaret's opening hours?
-    a: >-
-      Xcaret Park is open every day from 8:30 AM to 10:00 PM. There's no weekly
-      closing day.
+    a: Xcaret Park is open every day from 8:30 AM to 10:00 PM. There's no weekly closing day.
   - q: How long should I spend at Xcaret?
-    a: >-
-      Give it the whole day. Most visitors arrive at opening and stay through
-      the evening show, Xcaret México Espectacular, which is the park's last big
-      event of the day.
+    a: Give it the whole day. Most visitors arrive at opening and stay through the evening show, Xcaret México Espectacular, which is the park's last big event of the day.
   - q: Can I bring my own sunscreen?
-    a: >-
-      Only biodegradable sunscreen. Regular sunscreen isn't allowed in the
-      rivers or the snorkelling inlet, because it harms the reef and freshwater
-      ecosystems.
+    a: Only sunscreen containing titanium oxide and zinc oxide is allowed throughout the park. Check the ingredients even if the label says it's biodegradable.
   - q: How do I avoid the crowds at Xcaret?
-    a: >-
-      It's a very popular park, so plan to share it. Getting there at the 8:30
-      AM opening and doing the underground rivers first is the best way to stay
-      ahead of the tour coaches that arrive later in the morning.
+    a: It's a very popular park, so plan to share it. Getting there at the 8:30 AM opening and doing the underground rivers first is the best way to stay ahead of the tour coaches that arrive later in the morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-31'
 ---
 
 ## Water That Runs Through Rock
@@ -111,11 +92,12 @@ Leave room in your schedule for the trip home if you stay for the night show. Yo
 
 ## Working Xcaret Without Losing the Day
 
-This is one of the most visited attractions in the Mexican Caribbean, and it's very well reviewed. Don't expect a quiet corner. Expect a lot of company, and plan for it.
+This is one of the most visited attractions in the Mexican Caribbean. Don't expect a quiet corner. Expect a lot of company, and plan for it.
 
-- **Book ahead online.** Buying in advance means less time at the gate, and the official Xcaret site lists current packages and prices.
+- **Book ahead online.** Buying in advance means less time at the gate.
+- **Bring your valid passport.** You must show the original at the ticket booth or before boarding park transport, and digital copies aren't accepted.
 - **Get there for the 8:30 AM opening.** The rivers usually fill up as tour coaches from Cancun and Playa del Carmen arrive through the morning.
-- **Use only biodegradable sunscreen.** Ordinary sunscreen is banned in the rivers and inlet to protect the reef and freshwater systems.
+- **Check your sunscreen.** Use only sunscreen containing titanium oxide and zinc oxide throughout the park to protect the reef and freshwater systems.
 - **Pack light for the rivers.** You go in at one end and come out at another, so leave valuables in a locker and carry only what's allowed.
 - **Pay in pesos or by card.** Mexican pesos are the local currency and cards are widely accepted inside. Small notes help with tips at restaurants.
 

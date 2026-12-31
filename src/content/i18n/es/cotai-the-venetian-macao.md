@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: cotai-the-venetian-macao
-srcHash: '1b61a9ea3f18'
+srcHash: 'ec1bebecd503'
 title: 'The Venetian Macao: guía de viaje de Cotai (4.5★)'
-description: 'En plena Cotai Strip de Macao se alza The Venetian Macao, un enorme complejo con casino cuyas habitaciones son todas suites. Valoración de 4.5★ (28,997 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En plena Cotai Strip, en Cotai (Macao), se alza The Venetian Macao, un enorme complejo con casino cuyas habitaciones son todas suites. Su gran reclamo son las Grand Canal Shoppes, donde las góndolas surcan canales interiores bajo un cielo pintado. Figura entre los complejos más visitados de Macao. Conviene reservar al menos dos horas para recorrer los canales y llegar en los autobuses lanzadera gratuitos de los hoteles. Si quiere hacer fotos sin multitudes, vaya a primera hora.
+description: En plena Cotai Strip de Macao se alza The Venetian Macao, un enorme complejo con casino cuyas habitaciones son todas suites.
+quickAnswer: En plena Cotai Strip, en Cotai (Macao), se alza The Venetian Macao, un enorme complejo con casino cuyas habitaciones son todas suites. Su gran reclamo es Shoppes at Venetian, donde las góndolas surcan el canal Marco Polo bajo un cielo pintado. Figura entre los complejos más visitados de Macao. Conviene reservar al menos dos horas para recorrer los canales y llegar en los autobuses lanzadera gratuitos de los hoteles. Si quiere hacer fotos sin multitudes, vaya a primera hora.
 faq:
   - q: ¿Cómo se llega a The Venetian Macao desde Hong Kong?
     a: Puede tomar un ferri hasta la terminal del Puerto Exterior de Macao o la de Taipa, o bien un autobús que cruce el puente Hong Kong-Zhuhai-Macao. Una vez allí, un autobús lanzadera gratuito de los hoteles Sands o un taxi le llevarán hasta Cotai. Como las rutas de las lanzaderas han cambiado en los últimos años, consulte las vigentes en la web de Sands antes de salir.
   - q: ¿Cuánto tiempo hay que dedicar a The Venetian Macao?
-    a: Calcule como mínimo entre dos y tres horas para recorrer las Grand Canal Shoppes, dar un paseo en góndola y contemplar la fachada. Si además piensa visitar a pie los complejos conectados, como The Parisian Macao y The Londoner, necesitará más tiempo.
+    a: Calcule como mínimo entre dos y tres horas para recorrer Shoppes at Venetian, dar un paseo en góndola y contemplar la fachada. Si además piensa visitar a pie los complejos conectados, como The Parisian Macao y The Londoner, necesitará más tiempo.
   - q: ¿Cuál es el mejor momento para visitar The Venetian Macao?
     a: Entre semana la visita resulta mucho más cómoda que en fines de semana y festivos, cuando llegan excursionistas en gran número. Si va poco después de la apertura de las tiendas, normalmente se adelantará a los grupos organizados. Los huéspedes del hotel también pueden pasear por los canales por la noche, cuando las tiendas ya han cerrado y reina más tranquilidad.
   - q: ¿Hay que alojarse en el hotel para ver los canales?
-    a: No. Cualquier persona puede acceder a las Grand Canal Shoppes, a los canales y a las taquillas de las góndolas. Solo para entrar en la sala del casino se exige tener 21 años o más, y allí está prohibido hacer fotografías.
+    a: No. Cualquier persona puede visitar Shoppes at Venetian y pasear junto a los canales. Los paseos en góndola solo se ofrecen en el canal Marco Polo, de 11:30 a 19:30. Solo para entrar en la sala del casino se exige tener 21 años o más, y allí está prohibido hacer fotografías.
   - q: ¿Qué hay cerca de The Venetian Macao?
     a: Unas pasarelas cubiertas lo conectan con The Parisian Macao, el Four Seasons y The Londoner, y al otro lado de la calle se encuentra City of Dreams. A poca distancia en taxi hacia el norte queda el pueblo de Taipa (Taipa Village), con la Rua do Cunha y las Casas-Museo de Taipa (Taipa Houses-Museum).
 ---
@@ -24,13 +24,13 @@ El campanario lo delata enseguida. Desde la carretera se ve una réplica del cam
 
 Lo gestiona Sands China y, por superficie construida, se cuenta entre los edificios más grandes del mundo. Semejantes dimensiones condicionan toda la visita. Aquí no basta con asomarse diez minutos: se camina muchísimo, casi siempre sobre mármol, y los carteles indicadores acaban convirtiéndose en sus mejores aliados.
 
-## Bajo el cielo pintado del Gran Canal
+## Bajo el cielo pintado de Shoppes at Venetian
 
-Esto es lo que la gente viene a ver. Las Grand Canal Shoppes ocupan la planta superior, encima del casino. Tres canales interiores discurren entre escaparates disfrazados de palacios venecianos, con sus balcones, sus contraventanas y pequeños puentes de piedra.
+Esto es lo que la gente viene a ver. Shoppes at Venetian ocupa la planta superior, encima del casino. Tres canales interiores discurren entre escaparates disfrazados de palacios venecianos, con sus balcones, sus contraventanas y pequeños puentes de piedra.
 
 El techo está pintado como un cielo azul de nubes suaves e iluminado para imitar la luz del día. Por eso, marque lo que marque el reloj, en los canales siempre parece media tarde. La sensación desorienta, y a unos les encanta mientras que a otros les resulta vagamente inquietante.
 
-Los gondoleros, con camisa de rayas y canotier de paja, conducen las barcas por el agua y cantan a sus pasajeros durante el trayecto. Los billetes se venden en unas taquillas junto al canal, donde también figura el precio vigente. Los puentes ofrecen las mejores vistas, porque desde ellos se ven pasar las góndolas por debajo; precisamente por eso suelen estar abarrotados.
+Los gondoleros, con camisa de rayas y canotier de paja, conducen las barcas por el agua y cantan a sus pasajeros durante el trayecto. Los paseos en góndola por el canal Marco Polo se ofrecen de 11:30 a 19:30. Los paseos por el Gran Canal, el canal San Luca y la laguna exterior están suspendidos y no se ha anunciado una fecha de reanudación. Los puentes ofrecen las mejores vistas, porque desde ellos se ven pasar las góndolas por debajo; precisamente por eso suelen estar abarrotados.
 
 - **Para hacer fotos:** los puentes donde confluyen los canales, con la vista a lo largo del agua
 - **Para descansar:** la zona de restauración y las cafeterías de los paseos que bordean el canal
@@ -38,11 +38,11 @@ Los gondoleros, con camisa de rayas y canotier de paja, conducen las barcas por 
 
 ## Alojarse en las suites
 
-Aquí todas las habitaciones son suites. El hotel se presenta como un establecimiento exclusivamente de suites. La descripción oficial del complejo lo resume como «elegantes suites en un complejo de lujo con restaurantes refinados, piscinas al aire libre y canales interiores», algo que coincide con lo que los huéspedes valoran sistemáticamente.
+Aquí todas las habitaciones son suites. La descripción oficial del complejo lo resume como «elegantes suites en un complejo de lujo con restaurantes refinados, piscinas al aire libre y canales interiores».
 
 Las piscinas están al aire libre, en la terraza, y se agradecen después de horas recorriendo pasillos climatizados. Quien se aloja en el hotel puede llegar a los canales antes que los excursionistas. También puede volver a bajar cuando cierran las tiendas y pasear junto al agua, casi vacía a esas horas.
 
-Cuente con precios de complejo turístico en todo, desde el servicio de habitaciones hasta los restaurantes. Consulte las tarifas en la web oficial en lugar de fiarse de cifras antiguas. El complejo incluye también la Cotai Arena, un gran recinto cubierto donde se celebran conciertos y acontecimientos deportivos. Revise su calendario antes de reservar, ya que las noches de evento el hotel se llena.
+Cuente con precios de complejo turístico en todo, desde el servicio de habitaciones hasta los restaurantes. Consulte las tarifas en la web oficial en lugar de fiarse de cifras antiguas. El complejo incluye también The Venetian Arena, un gran recinto cubierto donde se celebran conciertos y acontecimientos deportivos. Revise su calendario antes de reservar, ya que las noches de evento el hotel se llena.
 
 ## Cómo llegar a Cotai
 
@@ -65,7 +65,7 @@ Se puede pasar una tarde entera de bochorno yendo de uno a otro sin exponerse al
 
 Más que las multitudes, lo que desconcierta a quien viene por primera vez es la distribución del edificio. Estas son algunas claves para orientarse.
 
-- **Localice primero los canales.** Cerca de la entrada principal, unas escaleras mecánicas suben hasta las Grand Canal Shoppes. Buscarlas deambulando por la sala del casino es perder el tiempo.
+- **Localice primero los canales.** Cerca de la entrada principal, unas escaleras mecánicas suben hasta las tiendas de Shoppes at Venetian. Buscarlas deambulando por la sala del casino es perder el tiempo.
 - **Respete las normas del casino.** La edad mínima para acceder a las salas de juego de Macao es de 21 años, y en ellas no se permite hacer fotografías. Si saca el móvil, el personal de seguridad le llamará la atención.
 - **Pague como prefiera.** En todo el complejo se aceptan dólares de Hong Kong además de patacas de Macao, y las tarjetas funcionan casi en todas partes. El cambio suele devolverse en patacas, difíciles de gastar una vez fuera de Macao.
 - **No añada propina.** Los restaurantes del hotel suelen incluir en la cuenta un recargo del 10% por servicio.

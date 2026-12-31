@@ -30,14 +30,14 @@ faq:
   - q: Where is it held, and where are tickets sold?
     a: The tournament is at the EPG Arena in Koblenz. The event page with ticket links is on epg-arena.com, and ticket prices are listed there too.
   - q: What level of tennis is it?
-    a: It's an ATP Challenger Tour event, upgraded to Challenger 75 for 2027, so the singles champion earns 75 ranking points. That's the tier just below the main ATP Tour.
+    a: It's an ATP Challenger 75 event in 2027, so the singles champion earns 75 ranking points. That's the tier just below the main ATP Tour.
   - q: How do I get to Koblenz?
     a: Koblenz Hauptbahnhof is on the Rhine line between Cologne and Mainz, with direct trains from the Frankfurt and Cologne/Bonn areas. Most visitors stay in the Altstadt or near the station.
   - q: What else is there to see nearby?
-    a: You can visit the Deutsches Eck where the Moselle meets the Rhine, or take the Seilbahn cable car across the river to Festung Ehrenbreitstein. The Altstadt has the Basilica of St. Castor and wine bars serving local Riesling.
+    a: You can visit the Deutsches Eck where the Moselle meets the Rhine, or Festung Ehrenbreitstein across the river. The Altstadt has the Basilica of St. Castor and wine bars serving local Riesling.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-31'
 eventVenue: EPG Arena
 eventVerifiedOn: '2026-12-27'
 eventOffers:
@@ -48,7 +48,7 @@ eventOffers:
 
 In mid-January, the tennis in Koblenz moves indoors. The Koblenz Open runs from **Sunday, January 17 to Sunday, January 24, 2027** at the **EPG Arena**. Outside, the Rhine and the Moselle are grey with winter. Inside, it's lit hard court and the squeak of shoes.
 
-The 2027 edition carries **Challenger 75** status, which is an upgrade. The number is the ranking points the singles champion takes home. That puts the event on the second tier of the men's professional tour, below ATP Tour level and above the ITF circuit.
+The 2027 edition carries **Challenger 75** status. The number is the ranking points the singles champion takes home. That puts the event on the second tier of the men's professional tour, below ATP Tour level and above the ITF circuit.
 
 ## How the week unfolds
 
@@ -62,7 +62,7 @@ You'll usually see three kinds of player. Some are young players climbing the ra
 
 ## Watching from the stands
 
-Tennis crowds follow quieter rules than football crowds, and Koblenz is no different.
+Tennis crowds follow quieter rules than football crowds, and Koblenz is no different. You can't bring food or drinks into the arena.
 
 - **Moving seats:** people enter and leave only at changeovers, at the odd games, when the players sit down. Ushers hold the door while a point is on.
 - **Noise:** the crowd goes silent from the serve until the point ends. Applause comes after the point, and nobody claps a double fault.
@@ -79,7 +79,7 @@ Koblenz Hauptbahnhof is on the left-bank Rhine line between Cologne and Mainz. T
 There is plenty to do between sessions or on a rest morning:
 
 - **Deutsches Eck:** the point where the Moselle meets the Rhine, with its huge equestrian statue of Kaiser Wilhelm I.
-- **Seilbahn Koblenz:** the cable car crossing the Rhine to the plateau above. Winter timetables are shorter, and the operator lists its current hours.
+- **Seilbahn Koblenz:** the cable car across the Rhine to the fortress plateau does not run during the tournament, from January 17 to 24.
 - **Festung Ehrenbreitstein:** one of Europe's largest fortresses, high on the right bank, with wide views over both rivers.
 - **Altstadt:** the old town's squares around the Liebfrauenkirche and the Basilica of St. Castor. Wine bars here pour Moselle and Middle Rhine Rieslings.
 
