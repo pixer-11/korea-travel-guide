@@ -162,30 +162,30 @@
     "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
     "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",
     "taipei-ive-world-tour-2026-show-what-i-am-taipei",
-    "dubai-dubai-duty-free-tennis-championships"
+    "dubai-dubai-duty-free-tennis-championships",
+    "cologne-ihf-men-s-handball-world-championship-2027-final"
   ],
-  "lastSentDay": "2026-12-31",
+  "lastSentDay": "2027-01-01",
   "material": {
-    "day": "2026-12-31",
-    "slug": "dubai-dubai-duty-free-tennis-championships",
-    "title": "Dubai Duty Free Tennis Championships: Dates, Tickets & Venue (Dubai)",
+    "day": "2027-01-01",
+    "slug": "cologne-ihf-men-s-handball-world-championship-2027-final",
+    "title": "IHF Men's Handball World Championship 2027 (Final): Dates, Tickets & Venue (Cologne)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-31-dubai-dubai-duty-free-tennis-championships-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-31-dubai-dubai-duty-free-tennis-championships-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-31-dubai-dubai-duty-free-tennis-championships-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-31-dubai-dubai-duty-free-tennis-championships-4.jpg"
+      "https://wanderatlasguides.com/og/social/2027-01-01-cologne-ihf-men-s-handball-world-championship-2027-final-1.jpg",
+      "https://wanderatlasguides.com/og/social/2027-01-01-cologne-ihf-men-s-handball-world-championship-2027-final-2.jpg",
+      "https://wanderatlasguides.com/og/social/2027-01-01-cologne-ihf-men-s-handball-world-championship-2027-final-3.jpg"
     ],
-    "igCaption": "Centre court beside the runways — the Dubai Duty Free Tennis Championships bring WTA and ATP stars to a stadium so compact you can watch footwork from the back row. Pair it with a Creek morning and an Irish Village evening for the full Garhoud experience.\n\n#Dubai #UnitedArabEmirates #events #DubaiTennisChampionships #AlGarhoud\n📷 Photo: Royalty-Free Photos / Wikimedia Commons (CC BY 2.0) (edited)\n📷 Photo: Foursquare user content (Dubai Tennis Stadium) (edited)",
-    "thOption": "Day session for the relaxed practice-court vibe, or night session for the big-name finals under the lights — which would you pick at the Dubai Tennis Stadium?",
-    "link": "https://wanderatlasguides.com/posts/dubai-dubai-duty-free-tennis-championships/"
+    "igCaption": "The 2027 Handball World Championship final lands at Cologne's Lanxess Arena on January 31 — the same arena that hosted the 2007 final when Germany beat Poland. Walk the Hohenzollern Bridge from the cathedral, grab a Kölsch in a Stange, and settle in for four matches in one day.\n\n#Cologne #Germany #events #IHF2027 #LanxessArena\n📷 Photo: dronepicr / Wikimedia Commons (CC BY 2.0) (edited)\n📷 Photo: Foursquare user content (LANXESS arena) (edited)",
+    "thOption": "The final kicks off on a Sunday when many Cologne shops are closed — so fans fit in cathedral visits and brewhouse lunches around the match. What would your gameday itinerary look like?",
+    "link": "https://wanderatlasguides.com/posts/cologne-ihf-men-s-handball-world-championship-2027-final/"
   },
   "social": {
-    "thDay": "2026-12-31",
-    "thId": "18087013910557750",
-    "igDay": "2026-12-30",
-    "igId": "17964454935015259",
-    "thSlug": "dubai-dubai-duty-free-tennis-championships",
-    "igSlug": "taipei-ive-world-tour-2026-show-what-i-am-taipei",
+    "thDay": "2027-01-01",
+    "thId": "18174954865480320",
+    "igDay": "2027-01-01",
+    "igId": "17961968559295618",
+    "thSlug": "cologne-ihf-men-s-handball-world-championship-2027-final",
+    "igSlug": "cologne-ihf-men-s-handball-world-championship-2027-final",
     "history": [
       {
         "day": "2026-10-10",
@@ -1619,7 +1619,25 @@
         "day": "2026-12-25",
         "slug": "cardiff-the-cardiff-market",
         "thId": "18124475677788169",
-        "igId": "17915978154310124"
+        "igId": "17915978154310124",
+        "insights": {
+          "at": "2027-01-01",
+          "th": {
+            "views": 15,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-26",
@@ -1652,6 +1670,12 @@
         "day": "2026-12-31",
         "slug": "dubai-dubai-duty-free-tennis-championships",
         "thId": "18087013910557750"
+      },
+      {
+        "day": "2027-01-01",
+        "slug": "cologne-ihf-men-s-handball-world-championship-2027-final",
+        "thId": "18174954865480320",
+        "igId": "17961968559295618"
       }
     ]
   }
