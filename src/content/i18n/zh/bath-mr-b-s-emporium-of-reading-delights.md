@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bath-mr-b-s-emporium-of-reading-delights
-srcHash: '2f81e782c914'
+srcHash: '7117e1800f5d'
 title: B先生阅读乐园书店（Mr B's Emporium of Reading Delights）：巴斯旅行指南
 description: B先生阅读乐园书店（Mr B's Emporium of Reading Delights）是巴斯市中心的一家独立书店，地址为14-15 John St，步行不远即可到达米尔森街（Milsom Street）和女王广场（Queen Square）。评分4.9★（1,298条评价），本文汇总游客评价、营业时间与实用贴士。
 quickAnswer: B先生阅读乐园书店（Mr B's Emporium of Reading Delights）是一家独立书店，位于巴斯市中心14-15 John St，离米尔森街（Milsom Street）和女王广场（Queen Square）都只有几步路。来这里，一定要和店员聊聊：告诉他们你最近爱上了哪本书，他们就会递给你一本你闻所未闻的好书。营业时间为周一至周六上午9:30–下午5:30，周日上午11点–下午5点。
@@ -15,7 +15,7 @@ faq:
   - q: 阅读小间和“阅读水疗”（Reading Spa）是什么？
     a: 书店出租一间私人阅读小间，并提供需预约的阅读咨询服务，常被买来当作礼物。预约方式及最新价格请查阅书店官网。
   - q: 附近还有什么可逛？
-    a: 女王广场、米尔森街、盖伊街上的简·奥斯汀中心、巴斯集会厅，以及圆形广场和皇家新月楼，步行都在十分钟左右。
+    a: 女王广场、米尔森街、盖伊街上的简·奥斯汀中心、巴斯集会厅（装修闭馆，预计2027年重新开放），以及圆形广场和皇家新月楼，步行都在十分钟左右。
 ---
 
 ## 两间门面，一场漫长的书海漫游
@@ -51,6 +51,6 @@ faq:
 - **女王广场（Queen Square）**：往西走一两分钟，广场上有方尖碑和成排的悬铃木。
 - **简·奥斯汀中心（Jane Austen Centre）**：位于从女王广场向上延伸的盖伊街（Gay Street）上，和书店搭配游览正合适。
 - **圆形广场（The Circus）与皇家新月楼（Royal Crescent）**：沿盖伊街继续往上走，就能看到这两处巴斯最著名的乔治亚式建筑群。
-- **巴斯集会厅（Assembly Rooms）**：位于北边的贝内特街（Bennett Street），步行片刻即到。
+- **巴斯集会厅（Assembly Rooms）**：位于北边的贝内特街（Bennett Street），步行片刻即到。因装修闭馆，预计2027年重新开放。
 
 从巴斯温泉火车站（Bath Spa）出发，向北穿过市中心、途经巴斯修道院，步行约15分钟可达。书店没有停车位，建议把车停在市区的停车换乘点或市中心停车场，再步行前往。

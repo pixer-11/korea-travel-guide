@@ -44,6 +44,7 @@ faq:
     a: "Parliament Hill, Major's Hill Park, the Château Laurier and the Bytown Museum are all at the locks. Further south you'll find the Glebe, Lansdowne Park, and Dows Lake with Commissioners Park, a main venue of the Canadian Tulip Festival in May."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Stand on the bridge beside the Château Laurier and look down. Eight stone lock chambers drop in a staircase to the Ottawa River, each sealed by heavy timber gates. Behind you, the canal runs south through the city as a long, straight channel lined with grass banks and paths.
@@ -97,7 +98,7 @@ For a quieter visit, avoid the downtown Skateway on February weekends. Instead, 
 
 Ottawa's light rail, the O-Train Line 1 (Confederation Line), stops close to the northern end. **Rideau station** comes up near the Château Laurier and Rideau Centre, a few minutes on foot from the top of the locks. **Parliament station** is just as close from the west side.
 
-To start at the southern end instead, Dows Lake is easiest by bus, bike or taxi. Many people walk or cycle one way along the canal and take transit back. In summer, Ottawa's bike-share system makes the one-way trip simple.
+To start at the southern end instead, take O-Train Line 2 to Dow's Lake station (change at Bayview from Line 1), or come by bus, bike or taxi. Many people walk or cycle one way along the canal and take transit back.
 
 ## When to go, and how long to stay
 

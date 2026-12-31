@@ -53,7 +53,7 @@ faq:
     a: The Merchant Adventurers' Hall is on Fossgate itself. The Shambles, Shambles Market and Clifford's Tower are all within about ten minutes' walk, and Walmgate Bar is at the end of Walmgate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Fossgate, not the Shambles
@@ -80,7 +80,7 @@ York railway station is roughly a 15 to 20 minute walk. Cross Lendal Bridge or O
 
 The city centre is compact and largely pedestrianised, so drivers do better at one of the edge-of-centre car parks or the Park & Ride. Pair the meal with places on your way:
 
-- **Merchant Adventurers' Hall:** the medieval guildhall, entered from Fossgate itself
+- **Merchant Adventurers' Hall:** the medieval guildhall, entered from Fossgate itself; it reopens on 18 January 2027 after its winter closure
 - **The Shambles and Shambles Market:** a five-minute walk uphill
 - **Clifford's Tower:** about ten minutes south-west
 - **Walmgate Bar:** the walled gate at the far end of Walmgate

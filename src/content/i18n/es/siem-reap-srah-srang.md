@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: siem-reap-srah-srang
-srcHash: '2ed325e5e4e4'
+srcHash: 'c8921397ab54'
 title: 'Srah Srang: Guía de viaje de Siem Reap (4,4★)'
 description: 'Srah Srang es un embalse real del siglo X situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. 4,4★ (878 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Srah Srang es un embalse real del siglo X situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. Abre todos los días a las 5:00 de la mañana, que es justo la hora a la que conviene llegar, mucho antes de que los autobuses turísticos alcancen Angkor Wat. Lleve su pase de Angkor y una linterna para el camino de entrada, y prepárese para tener casi toda la terraza flanqueada por nagas solo para usted.
 faq:
   - q: ¿Cómo llego a Srah Srang desde la ciudad de Siem Reap?
-    a: Se encuentra dentro del Parque Arqueológico de Angkor, a unos 20-25 minutos en coche desde el centro de Siem Reap. La mayoría de los visitantes llega en tuk-tuk o coche contratado como parte de la ruta del gran circuito, a menudo combinándolo con Banteay Kdei, justo al otro lado de la carretera.
+    a: Se encuentra dentro del Parque Arqueológico de Angkor, a unos 20-25 minutos en coche desde el centro de Siem Reap. La mayoría de los visitantes llega en tuk-tuk o coche contratado como parte de la ruta del pequeño circuito, a menudo combinándolo con Banteay Kdei, justo al otro lado de la carretera.
   - q: ¿Necesito una entrada aparte para Srah Srang?
     a: No, está incluido en el pase estándar de Angkor, que se revisa en las entradas principales del parque. No hay taquilla propia en el sitio.
   - q: ¿A qué hora debo ir para ver el amanecer?
@@ -30,7 +30,7 @@ Aquí el sol sale sobre el propio embalse en lugar de asomar detrás de la silue
 
 ## Cómo llegar y qué encontrará en el lugar
 
-Srah Srang se encuentra dentro del Parque Arqueológico de Angkor, en la pequeña carretera que conecta Banteay Kdei con Pre Rup, al este del circuito principal de Angkor Wat-Angkor Thom. La mayoría de los visitantes llega en tuk-tuk o coche contratado como parte del "gran circuito", a menudo combinándolo con Banteay Kdei, justo enfrente, al otro lado de la carretera.
+Srah Srang se encuentra dentro del Parque Arqueológico de Angkor, en la pequeña carretera que conecta Banteay Kdei con Pre Rup, al este del circuito principal de Angkor Wat-Angkor Thom. La mayoría de los visitantes llega en tuk-tuk o coche contratado como parte del "pequeño circuito", a menudo combinándolo con Banteay Kdei, justo enfrente, al otro lado de la carretera.
 
 Aquí no hay taquilla propia; el pase estándar de Angkor, revisado en las entradas principales del parque, ya lo cubre. Una visita toma entre 20 y 30 minutos si solo se viene por la terraza y la vista, o más tiempo si se espera a ver el amanecer.
 
@@ -50,7 +50,7 @@ El sol del mediodía aplana el reflejo y trae calor con poca sombra alrededor de
 
 La estrategia práctica que usan los lugareños y los conductores es combinar ambos sitios en una sola parada. Banteay Kdei, el templo-monasterio budista situado justo al otro lado de la carretera, se explora en 30 a 45 minutos y se combina de forma natural con una visita al amanecer o al final de la tarde a Srah Srang.
 
-- Pida a su conductor de tuk-tuk "Srah Srang y Banteay Kdei juntos"; es una combinación habitual dentro del gran circuito.
+- Pida a su conductor de tuk-tuk "Srah Srang y Banteay Kdei juntos"; es una combinación habitual dentro del pequeño circuito.
 - Use sandalias o calzado que no le importe ensuciar, ya que los escalones de la terraza y la orilla son de arenisca irregular.
 - No cuente con vendedores de bebidas embotelladas esperando a las multitudes, pues rara vez hay alguno instalado aquí, así que lleve su propia agua.
 - Respete la terraza: la balaustrada de nagas es piedra original, no una réplica moderna para subirse encima.

@@ -59,15 +59,16 @@ faq:
   - q: Where exactly is Elizabeth's Bookshop in Newtown?
     a: It's at 257 King St, Newtown NSW 2042, on the main King Street strip. Newtown station on the T2 Inner West line opens onto King Street, and the shop is a short walk away.
   - q: When is the quietest time to visit?
-    a: BestTime's forecast says weekends are usually quietest between 3pm and 6pm. Avoid 10am–12pm and 2pm–3pm on Saturdays and Sundays, which are the usual busy periods. There's no weekday forecast.
+    a: On weekends it's usually quietest between 3pm and 6pm. Avoid 10am–12pm and 2pm–3pm on Saturdays and Sundays, which are the usual busy periods.
   - q: What are the opening hours?
-    a: It opens at 10am Monday to Friday and 9:30am on Saturday and Sunday. It closes at 10:30pm every night. Hours can change, so check the current listing before you go.
+    a: It opens at 10am Monday to Friday and 9:30am on Saturday and Sunday. It closes at 10:30pm every night. Hours can change, so check with the shop before you go.
   - q: How long should I spend there?
     a: Allow 20 minutes for a quick look, or up to an hour if you want to search properly. The late closing time means you can easily split it into two visits on the same day.
   - q: What else is nearby?
     a: Camperdown Memorial Rest Park and Camperdown Cemetery at St Stephen's Church are both just off King Street. Enmore Road and the Enmore Theatre are close to Newtown station, and King Street itself is lined with restaurants.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 King Street never really slows down. It has op shops, Thai restaurants, tattoo studios and pubs, with buses grinding past all of them. Elizabeth's Bookshop is the shopfront at number 257 where you can stop and read spines for a while. It's consistently well rated by the people who find it, and it still doesn't draw the queues some of the street's cafés do.
@@ -76,7 +77,7 @@ King Street never really slows down. It has op shops, Thai restaurants, tattoo s
 
 The late close is what sets this shop apart. It opens at 10am Monday to Friday and at 9:30am on Saturday and Sunday. Every night it stays open until 10:30pm.
 
-That changes how you use it. Most bookshops shut before your evening starts, but this one is still lit when you leave a King Street dinner. You can browse a shelf on your way to a gig or a drink, which suits Newtown's late-running main street. Hours can change, so check the current listing before making a special trip.
+That changes how you use it. Most bookshops shut before your evening starts, but this one is still lit when you leave a King Street dinner. You can browse a shelf on your way to a gig or a drink, which suits Newtown's late-running main street. Hours can change, so check with the shop before making a special trip.
 
 ## Getting to 257 King Street
 
@@ -89,9 +90,9 @@ The train is the easiest way in. Newtown station, on the T2 Inner West line, ope
 
 ## Browsing without the Saturday crush
 
-You get the best visit by picking your hour on purpose. On weekends, BestTime's forecast says the shop is usually quietest from 3pm to 6pm. That's when you get space to crouch at the bottom shelves and pull books out without bumping anyone.
+You get the best visit by picking your hour on purpose. On weekends, the shop is usually quietest from 3pm to 6pm. That's when you get space to crouch at the bottom shelves and pull books out without bumping anyone.
 
-Try not to arrive between 10am and 12pm or between 2pm and 3pm on a weekend. Those are the forecast peaks, when the narrow aisles of a King Street shopfront fill up quickly. The 10:30pm close gives you a long weekday evening that most visitors never think to use.
+Try not to arrive between 10am and 12pm or between 2pm and 3pm on a weekend. Those are the usual peaks, when the narrow aisles of a King Street shopfront fill up quickly. The 10:30pm close gives you a long weekday evening that most visitors never think to use.
 
 A few habits help in any bookshop of this kind:
 

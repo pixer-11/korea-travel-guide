@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-ismail-samani-mausoleum
-srcHash: 'fca9f81667f5'
+srcHash: '70c75cf6d0f6'
 title: 'Mausoleo de Ismail Samani: Guía de Viaje de Bujará (4.7★)'
 description: 'El Mausoleo de Ismail Samani se encuentra en el Parque Samánida de Bujará, abierto todos los días de 8:00 a 18:00, y basta con 20-30 minutos para visitarlo bien. 4.7★ (1.737 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mausoleo de Ismail Samani se encuentra en el Parque Samánida de Bujará, abierto todos los días de 8:00 a 18:00, y basta con 20-30 minutos para visitarlo bien. Conviene ir justo a la apertura —los momentos de menor afluencia son de 8:00 a 9:00 entre semana y de 8:00 a 10:00 los fines de semana— antes de que lleguen los autobuses turísticos y el ladrillo de terracota se llene de cámaras. Recorrer los jardines que lo rodean es gratuito, lo que convierte a este lugar en uno de los grandes atractivos de Bujará más fáciles de encajar en una mañana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo hay menos gente?
     a: Los momentos con menos afluencia son de 8:00 a 9:00 entre semana y de 8:00 a 10:00 los fines de semana. Las tardes de fin de semana, de 11:00 a 18:00, registran el mayor tránsito de grupos turísticos.
   - q: ¿Cómo se llega desde el centro de Bujará?
-    a: Se puede llegar caminando desde Lyab-i Hauz en 15-20 minutos, o en taxi en unos cinco, ya que el mausoleo se encuentra dentro del Parque Samánida, al noroeste del casco antiguo. Bujará no cuenta con red de metro.
+    a: Se puede llegar caminando desde Lyab-i Hauz en unos 25 minutos, o en taxi en unos cinco, ya que el mausoleo se encuentra dentro del Parque Samánida, al noroeste del casco antiguo. Bujará no cuenta con red de metro.
   - q: ¿Hay que pagar entrada?
     a: El mausoleo se halla dentro de un parque público y no tiene taquilla propia en la propia estructura. El coste de entrada, si lo hubiera para el parque o el sitio, puede variar, así que conviene revisar la señalización vigente o preguntar localmente al llegar.
 ---
@@ -32,9 +32,9 @@ Conviene dar toda la vuelta al exterior: cada fachada se ve distinta según el �
 
 ## Cómo llegar
 
-El mausoleo se encuentra dentro del Parque Samánida (a veces llamado Parque Kírov), a poca distancia a pie o en un breve trayecto en taxi al noroeste del centro histórico de Bujará. La mayoría de los visitantes lo combina con el Mausoleo de Chashma-Ayub, situado justo al otro lado del camino del parque.
+El mausoleo se encuentra dentro del Parque Samánida (a veces llamado Parque Kírov), a pie o en un breve trayecto en taxi al noroeste del centro histórico de Bujará. La mayoría de los visitantes lo combina con el Mausoleo de Chashma-Ayub, situado justo al otro lado del camino del parque.
 
-Quienes se alojen cerca de Lyab-i Hauz o del complejo Poi Kalián pueden llegar caminando en unos cómodos 15-20 minutos, o en taxi en apenas cinco minutos usando las aplicaciones locales. Bujará no tiene metro, así que las opciones principales son caminar, tomar un taxi o alquilar una bicicleta.
+Quienes se alojen cerca de Lyab-i Hauz o del complejo Poi Kalián pueden llegar con un paseo cómodo (unos 25 minutos desde Lyab-i Hauz, menos desde Poi Kalián), o en taxi en apenas cinco minutos usando las aplicaciones locales. Bujará no tiene metro, así que las opciones principales son caminar, tomar un taxi o alquilar una bicicleta.
 
 ## Cuándo ir
 

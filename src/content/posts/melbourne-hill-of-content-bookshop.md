@@ -46,7 +46,7 @@ faq:
   - q: How do I get to Hill of Content Bookshop?
     a: Take the train to Parliament Station on the City Loop, use the Spring Street exit and walk a couple of minutes down Bourke Street to number 32. Trams 86 and 96 also run along Bourke Street, and it's inside the CBD's Free Tram Zone.
   - q: What are the opening hours?
-    a: It opens 10am–7pm Monday to Wednesday, 10am–8pm Thursday to Saturday and 11am–6pm on Sunday. Check before you go, as hours can change.
+    a: It opens 10am–7pm Monday to Wednesday, 10am–8pm Thursday to Saturday and 11am–6pm on Sunday. The shop is closed on public holidays, and hours can change, so check before you go.
   - q: How long should I spend there?
     a: Plan on 30–60 minutes. Allow more if you want the booksellers to give you recommendations.
   - q: What's nearby?
@@ -55,6 +55,7 @@ faq:
     a: Ask at the counter. If they can order it in, check how long it will take to arrive before you plan your pick-up around your travel dates.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Bourke Street's quiet end

@@ -20,27 +20,19 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4b50d353f964a520df3327e3"
 place:
-  id: "ChIJL7SsWIFHiEgRfmd0OQLIpgU"
-  name: "Cafe Gandolfi"
-  address: "64 Albion St, Glasgow G1 1NY, UK"
+  id: ChIJL7SsWIFHiEgRfmd0OQLIpgU
+  name: Cafe Gandolfi
+  address: 64 Albion St, Glasgow G1 1NY, UK
   rating: 4.6
   userRatingsTotal: 1785
   priceLevel: 2
-  googleMapsUrl: "https://maps.google.com/?cid=407232728203028350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=407232728203028350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 55.8582049
   lng: -4.2441075999999995
-  phone: "+44 141 552 6813"
-  openingHours:
-    - "Monday: 8:00 AM – 4:00 PM"
-    - "Tuesday: 8:00 AM – 11:00 PM"
-    - "Wednesday: 8:00 AM – 11:00 PM"
-    - "Thursday: 8:00 AM – 11:00 PM"
-    - "Friday: 8:00 AM – 11:00 PM"
-    - "Saturday: 8:00 AM – 11:00 PM"
-    - "Sunday: 9:00 AM – 4:00 PM"
+  phone: +44 141 552 6813
   busyness:
-    updated: 2026-10-01
+    updated: 2026-10-01T00:00:00.000Z
     weekendQuiet:
       - 16
     weekendBusy:
@@ -52,24 +44,34 @@ place:
       - 19
       - 20
       - 21
-    venueId: "ven_556770494c514f30646d6652674569484649577353374c4a496843"
+    venueId: ven_556770494c514f30646d6652674569484649577353374c4a496843
+  openingHours:
+    - 'Monday: 8:00 AM – 3:00 PM'
+    - 'Tuesday: 8:00 AM – 10:00 PM'
+    - 'Wednesday: 8:00 AM – 10:00 PM'
+    - 'Thursday: 8:00 AM – 10:00 PM'
+    - 'Friday: 8:00 AM – 11:00 PM'
+    - 'Saturday: 8:00 AM – 11:00 PM'
+    - 'Sunday: 9:00 AM – 3:00 PM'
+  hoursSource: https://cafegandolfi.com/reservations/
 tags:
   - "glasgow"
   - "trendy cafe"
-quickAnswer: "Cafe Gandolfi is a well-known bistro at 64 Albion Street in Glasgow's Merchant City. It serves breakfast through to late dinner Tuesday to Saturday and closes at 4pm on Mondays and Sundays. On weekends, the forecast flags no standout quiet hour, and it pays to avoid 2pm–10pm."
+quickAnswer: Cafe Gandolfi is a well-known bistro at 64 Albion Street in Glasgow's Merchant City. It serves breakfast through to dinner Tuesday to Saturday and closes at 3pm on Mondays and Sundays. On weekends there is no standout quiet hour, and it pays to avoid Saturday from 2pm to 10pm.
 faq:
-  - q: "When is the quietest time to visit Cafe Gandolfi?"
-    a: "On weekends the forecast flags no standout quiet hour, and it closes at 4pm on Sundays. Avoid weekends from 2pm to 10pm, when it's busiest. Weekday breakfasts from 8am tend to be calm."
-  - q: "Is Cafe Gandolfi open for dinner every night?"
-    a: "No. It's open until 11pm Tuesday to Saturday. On Mondays it closes at 4pm (opening at 8am), and on Sundays it opens 9am–4pm, so there's no dinner on those two days."
-  - q: "How do I get to Cafe Gandolfi?"
-    a: "It's at 64 Albion Street in the Merchant City. Argyle Street station is a few minutes' walk away, and Glasgow Queen Street is about 10 minutes away via George Square."
-  - q: "Do I need to book?"
-    a: "For Friday or Saturday dinner and weekend lunch, yes. Breakfast is your best chance as a walk-in."
-  - q: "What's nearby?"
-    a: "The Tron Theatre, the Gallery of Modern Art and George Square with the City Chambers are all a short walk across the Merchant City."
+  - q: When is the quietest time to visit Cafe Gandolfi?
+    a: On weekends there is no standout quiet hour, and it closes at 3pm on Sundays. Avoid Saturday from 2pm to 10pm, when it's busiest. Weekday breakfasts from 8am tend to be calm.
+  - q: Is Cafe Gandolfi open for dinner every night?
+    a: No. It's open until 10pm Tuesday to Thursday and 11pm on Friday and Saturday. On Mondays it closes at 3pm (opening at 8am), and on Sundays it opens 9am–3pm, so there's no dinner on those two days.
+  - q: How do I get to Cafe Gandolfi?
+    a: It's at 64 Albion Street in the Merchant City. Argyle Street station is a few minutes' walk away, and Glasgow Queen Street is about 10 minutes away via George Square.
+  - q: Do I need to book?
+    a: For Friday or Saturday dinner and weekend lunch, yes. Breakfast is your best chance as a walk-in.
+  - q: What's nearby?
+    a: The Tron Theatre, the Gallery of Modern Art and George Square with the City Chambers are all a short walk across the Merchant City.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Wood, glass and a tall old room
 
@@ -91,13 +93,13 @@ Nearby you have the Tron Theatre on Trongate, the Gallery of Modern Art on Royal
 
 The hours shape the visit more than anything else does:
 
-- **Tuesday–Saturday**: 8am–11pm, so breakfast, lunch and dinner all work
-- **Monday**: 8am–4pm, so daytime only
-- **Sunday**: 9am–4pm, which suits brunch but not dinner
+- **Tuesday–Saturday**: from 8am, closing at 10pm Tuesday to Thursday and 11pm on Friday and Saturday, so breakfast, lunch and dinner all work
+- **Monday**: 8am–3pm, so daytime only
+- **Sunday**: 9am–3pm, which suits brunch but not dinner
 
 That means no evening meal on Sundays or Mondays. Weekend crowds are the other thing to plan around. Try not to turn up during the early-afternoon peak on a weekend.
 
-On a Saturday the forecast flags no standout quiet hour, so arriving in the morning, well before the 2pm busy stretch, is the easiest way to get a table without planning ahead. Sunday is busiest from 2pm until the 4pm close, so go earlier on Sundays too.
+On a Saturday the forecast flags no standout quiet hour, so arriving in the morning, well before the 2pm busy stretch, is the easiest way to get a table without planning ahead. Sunday is busiest from 2pm until the 3pm close, so go earlier on Sundays too.
 
 A weekday breakfast from 8am is the calmest way to see the Stead furniture properly, before the lunch trade from nearby offices arrives. For lunch or a coffee, plan on an hour. For dinner with drinks, allow closer to two.
 

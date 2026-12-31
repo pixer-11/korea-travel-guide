@@ -56,6 +56,7 @@ faq:
     a: The British Library, St Pancras International, Coal Drops Yard, Granary Square on the Regent's Canal, the Foundling Museum and Lamb's Conduit Street are all a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A French counter on Gray's Inn Road
@@ -95,7 +96,7 @@ Since you probably won't eat inside, plan a spot nearby. Several are within a sh
 - **Granary Square and the Regent's Canal**, north of King's Cross station, have wide canal-side steps for sitting outside.
 - **Coal Drops Yard**, next to Granary Square, works for browsing after you eat.
 - **The British Library** on Euston Road has a forecourt and free exhibition galleries.
-- **St George's Gardens and Coram's Fields area**, south-west towards Bloomsbury, are quieter green spaces near the Foundling Museum.
+- **St George's Gardens**, south-west towards Bloomsbury, is a quieter green space near the Foundling Museum. Coram's Fields, close by, only admits adults who come with a child.
 - **Lamb's Conduit Street** suits a slow walk among independent shops.
 
 A visit is 10–15 minutes at the counter, or about half an hour if you get a seat. Pair it with the canal or the British Library for a cheap, easy half-day around King's Cross.

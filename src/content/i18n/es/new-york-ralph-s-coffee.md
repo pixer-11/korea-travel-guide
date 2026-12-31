@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-ralph-s-coffee
-srcHash: 'e91af03a0ac1'
+srcHash: 'd94bb1a03b86'
 title: 'Ralph''s Coffee: Guía de viaje de Nueva York (4.2★)'
 description: 'Ralph''s Coffee es la cafetería de la marca Ralph Lauren instalada dentro de la tienda insignia de estilo mansión en el 888 Madison Ave (con 72nd St), en el Upper East Side: aquí se pide un capuchino o el Ralph''s Coffee Ice Cream para disfrutarlo bajo el toldo de rayas verdes y blancas, ya sea dentro o en el pequeño patio. 4.2★ (1,675 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Ralph''s Coffee es la cafetería de la marca Ralph Lauren instalada dentro de la tienda insignia de estilo mansión en el 888 Madison Ave (con 72nd St), en el Upper East Side: aquí se pide un capuchino o el Ralph''s Coffee Ice Cream para disfrutarlo bajo el toldo de rayas verdes y blancas, ya sea dentro o en el pequeño patio. Abre todos los días de 8am a 6pm (hasta las 7pm los viernes y sábados); conviene ir justo a la apertura o cualquier mañana entre semana para evitar la afluencia de la tarde, ya que los fines de semana el mayor ajetreo se da entre la 1pm y las 6pm.'
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cuáles son las mejores horas para evitar las aglomeraciones en Ralph's Coffee?
     a: El nivel de afluencia se mantiene bastante estable desde la apertura hasta el cierre, tanto entre semana como los fines de semana, salvo por las tardes de fin de semana entre la 1pm y las 6pm, que son el momento de mayor ajetreo. Para una visita más tranquila, conviene ir una mañana entre semana o, en fin de semana, antes de la 1pm.
   - q: ¿Cómo se llega a Ralph's Coffee en metro?
-    a: Hay que tomar la línea 6 hasta la estación 68th Street–Hunter College y luego caminar unos 10 minutos hacia el noreste hasta el 888 Madison Ave, en la calle 72.
+    a: Hay que tomar la línea 6 hasta la estación 68th Street–Hunter College y luego caminar unos 10 minutos hacia el noroeste hasta el 888 Madison Ave, en la calle 72.
   - q: ¿Qué conviene pedir en Ralph's Coffee?
     a: El capuchino y el cold brew son buenas opciones, pero lo más destacado es el Ralph's Coffee Ice Cream, un soft serve de café que se ha convertido en el producto emblemático de la cafetería, especialmente popular en los meses más cálidos.
   - q: ¿Es caro Ralph's Coffee?
     a: 'Los precios están en el rango alto para una cafetería, acorde con su ubicación dentro de la tienda insignia de Madison Avenue, aunque no hay cargo de entrada ni consumo mínimo: se pagan precios de café de boutique, no de restaurante.'
   - q: ¿Qué otros lugares cercanos vale la pena combinar con la visita?
-    a: La Frick Collection, el Met y la entrada Engineers' Gate de Central Park están todos a unos 15 minutos a pie, lo que hace de Ralph's una parada natural para tomar un café antes o después de visitar un museo o el parque.
+    a: La Frick Collection, el Met y la entrada Inventors' Gate de Central Park están todos a unos 15 minutos a pie, lo que hace de Ralph's una parada natural para tomar un café antes o después de visitar un museo o el parque.
 ---
 
 ## Por qué ir
@@ -26,11 +26,11 @@ Paredes en verde bosque, herrajes de latón, cuadros al óleo y, en los meses m�
 
 ## Cómo llegar
 
-La dirección es 888 Madison Avenue, en la esquina con la calle 72, en el Upper East Side, justo enfrente de la tienda insignia de Ralph Lauren Women's y a poca distancia a pie de la entrada Engineers' Gate de Central Park. La estación de metro más cercana es 68th Street–Hunter College, en la línea 6, a unos 10 minutos caminando hacia el norte y el este.
+La dirección es 888 Madison Avenue, en la esquina con la calle 72, en el Upper East Side, dentro de la tienda insignia de Ralph Lauren Women's and Home, al otro lado de la calle de la tienda de hombre y a poca distancia a pie de la entrada Inventors' Gate de Central Park. La estación de metro más cercana es 68th Street–Hunter College, en la línea 6, a unos 10 minutos caminando hacia el norte y el oeste.
 
 Muchos visitantes aprovechan la parada para combinarla con un paseo por el parque o una visita a la Frick Collection y al Met, ambos a unos 15 minutos a pie.
 
-Si se viene desde el lado oeste, los autobuses M1, M2, M3 o M4 bajan por Madison y por la Quinta Avenida y dejan a menos de una manzana del lugar. No hay estacionamiento propio: es una parada a la que se llega caminando y de la que se sale en taxi.
+Si se viene desde el lado oeste, los autobuses M1, M2, M3 o M4 suben por Madison y bajan por la Quinta Avenida y dejan a menos de una manzana del lugar. No hay estacionamiento propio: es una parada a la que se llega caminando y de la que se sale en taxi.
 
 ## Qué ver (y qué tomar)
 

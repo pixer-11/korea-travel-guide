@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: melbourne-hill-of-content-bookshop
-srcHash: '27fae6602617'
+srcHash: '76cd3fc6eae1'
 title: Hill of Content书店：墨尔本旅行指南（4.8★）
 description: Hill of Content书店位于墨尔本中央商务区东端一处清静的街角，地址为Shop 1/32 Bourke St，是一家老派综合书店，从议会站（Parliament Station）和公主剧院（Princess Theatre）步行过去都很近。评分4.8★（415条评价），本文汇总了游客评价、营业时间和实用贴士。
 quickAnswer: Hill of Content书店位于墨尔本中央商务区东端一处清静的街角，地址为Shop 1/32 Bourke St，是一家老派综合书店，从议会站（Parliament Station）和公主剧院（Princess Theatre）步行过去都很近。各类图书一应俱全，店员对书如数家珍，这正是值得专程一去的理由。周四至周六营业到晚上8点，看演出或吃晚饭之前不妨先来逛逛。
@@ -9,7 +9,7 @@ faq:
   - q: 怎么去Hill of Content书店？
     a: 乘坐城市环线（City Loop）火车到议会站（Parliament Station），从春街（Spring Street）出口出站，沿伯克街（Bourke Street）往下走几分钟就到32号。86路和96路电车也途经伯克街，而且书店就在中央商务区的免费电车区（Free Tram Zone）内。
   - q: 营业时间是怎样的？
-    a: 营业时间为：周一至周三上午10点–晚上7点，周四至周六上午10点–晚上8点，周日上午11点–下午6点。营业时间可能调整，出发前最好先确认。
+    a: 营业时间为：周一至周三上午10点–晚上7点，周四至周六上午10点–晚上8点，周日上午11点–下午6点。公众假期不营业，营业时间也可能调整，出发前最好先确认。
   - q: 在店里待多久比较合适？
     a: 一般留出30–60分钟即可。如果想请店员帮忙推荐书，时间就要再宽裕些。
   - q: 附近有什么可逛的？

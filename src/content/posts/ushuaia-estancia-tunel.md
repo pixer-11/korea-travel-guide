@@ -1,6 +1,6 @@
 ---
 title: "Estancia Túnel: Ushuaia Travel Guide (4.8★)"
-description: Estancia Túnel is a historic ranch on the Beagle Channel shore just east of Ushuaia, best reached on foot along the coastal path from Playa Larga. 4.8★ (410 reviews). What visitors say, hours, and tips.
+description: Estancia Túnel is what is left of a historic ranch on the Beagle Channel shore just east of Ushuaia, best reached on foot along the coastal path from Playa Larga. 4.8★ (410 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Ushuaia"
 category: "attraction"
@@ -29,7 +29,7 @@ place:
 tags:
   - "ushuaia"
   - "historic site"
-quickAnswer: "Estancia Túnel is a historic ranch on the Beagle Channel shore just east of Ushuaia, best reached on foot along the coastal path from Playa Larga. Plan half a day, wear waterproof boots, and confirm access locally before you set out, because the land around it is private."
+quickAnswer: Estancia Túnel is what is left of a historic ranch on the Beagle Channel shore just east of Ushuaia, best reached on foot along the coastal path from Playa Larga. Plan half a day, wear waterproof boots, and confirm access locally before you set out, because the land around it is private.
 faq:
   - q: "How do I get to Estancia Túnel from Ushuaia?"
     a: "Take a taxi or drive east to Playa Larga, then follow the marked coastal footpath along the Beagle Channel to the estancia."
@@ -43,11 +43,12 @@ faq:
     a: "Bring waterproof boots, windproof layers, food and water. There are no facilities along the trail."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A ranch at the end of the coast path
 
-Estancia Túnel sits where Ushuaia's eastern edge gives way to open shoreline. It is a historic sheep-farming estancia from Tierra del Fuego's settler era, and it now gets listed as a historical landmark. It does not work like a ticketed museum. What you come for is the walk out to it, along the north shore of the Beagle Channel.
+Estancia Túnel sits where Ushuaia's eastern edge gives way to open shoreline. It is a historic estancia from Tierra del Fuego's settler era that raised cattle and also worked as a sawmill from 1917. Today you see what is left of it. It does not work like a ticketed museum. What you come for is the walk out to it, along the north shore of the Beagle Channel.
 
 It gets far fewer visitors than the Ushuaia waterfront or Tierra del Fuego National Park. On the trail you mostly meet other hikers, not tour groups.
 
@@ -74,10 +75,10 @@ No opening hours are published for the estancia itself. Ask at Ushuaia's tourist
 
 ## Walking private land the Fuegian way
 
-People here treat estancias as working properties first. You are crossing land someone owns, so the norms are simple and they matter:
+Treat the old estancia and the land around it with care. You are crossing land someone owns, so the norms are simple and they matter:
 
 - **Stay on the marked path.** Gates and fences are there for livestock. Close any gate you open.
-- **Don't go into the buildings or yards** unless someone invites you in. A historic estancia is still somebody's home and workplace.
+- **Don't go into the buildings or yards** unless someone invites you in. The old site is a piece of local history.
 - **Carry everything out.** There are no bins along the coast, and the wind scatters litter into the water.
 - **Bring your own food and water.** You won't find a café on the trail, so stock up in Ushuaia.
 - **Greet anyone you meet** with a plain "buen día". It goes a long way in rural Tierra del Fuego.

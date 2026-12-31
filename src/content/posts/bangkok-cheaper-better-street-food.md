@@ -69,10 +69,10 @@ place:
 tags:
   - bangkok
   - street food
-quickAnswer: Head to Soi Silom 20 (Silom Soi 20), a narrow lunchtime alley off Silom Road in Bang Rak, for a cluster of stalls including the highly rated "Cheaper & Better Street Food" spot. Expect plastic stools, budget-friendly one-plate meals, and a mostly local office-worker crowd. Go between 12pm and 1:30pm on a weekday, when the soi is at its busiest and freshest, and bring small bills. Nearest access is Sala Daeng BTS or Silom MRT, about a 5-8 minute walk.
+quickAnswer: Head to Soi Silom 20 (Silom Soi 20), a narrow lunchtime alley off Silom Road in Bang Rak, for a cluster of stalls including the highly rated "Cheaper & Better Street Food" spot. Expect plastic stools, budget-friendly one-plate meals, and a mostly local office-worker crowd. Go between 12pm and 1:30pm on a weekday, when the soi is at its busiest and freshest, and bring small bills. Chong Nonsi or Surasak BTS station is a better choice than Sala Daeng.
 faq:
   - q: How do I get to Soi Silom 20?
-    a: Take the BTS to Sala Daeng station or the MRT to Silom station (they connect via a walkway), then walk south on Silom Road about 5-8 minutes to the soi entrance.
+    a: Take the BTS to Chong Nonsi or Surasak station and walk along Silom Road to Soi 20. Both are better choices than Sala Daeng BTS or Silom MRT, which are farther away.
   - q: How much does a meal cost?
     a: Expect budget-friendly, no-frills street food pricing at most stalls. Confirm current prices on-site since they shift with ingredient costs.
   - q: What's the best time to visit?
@@ -80,21 +80,21 @@ faq:
   - q: How long should I plan to spend there?
     a: 30-45 minutes is enough for a meal; it's a fast, functional lunch stop rather than a leisurely sit-down experience.
   - q: What else is nearby?
-    a: Patpong night market is a short walk north, and Lumphini Park is about 10-15 minutes on foot to the east, making this an easy add-on to a Silom-area itinerary.
+    a: Patpong night market and Lumphini Park are toward the other end of Silom, so take the BTS or allow for a long walk.
 aiGenerated: true
-updatedDate: '2026-11-26'
+updatedDate: '2027-01-01'
 ---
 ## Why Soi Silom 20 Matters
 
-Bangkok's best street food isn't always on the postcard strip near Chinatown. Some of it is tucked into narrow office-district sois that only fill up for a couple of hours a day. Soi Silom 20, a short alley connecting Silom Road to Soi Convent in the Bang Rak district, is one of these. It's home to a stall cluster that includes the well-reviewed "Cheaper & Better Street Food" (4.7 stars from over 1,600 reviews), a telling sign for a genre where reputations are built almost entirely by repeat local customers rather than tourist marketing.
+Bangkok's best street food isn't always on the postcard strip near Chinatown. Some of it is tucked into narrow office-district sois that only fill up for a couple of hours a day. Soi Silom 20, a short side street off Silom Road in the Bang Rak district, is one of these. It's home to a stall cluster that includes the well-reviewed "Cheaper & Better Street Food" (4.7 stars from over 1,600 reviews), a telling sign for a genre where reputations are built almost entirely by repeat local customers rather than tourist marketing.
 
 The name is basically the pitch: portions and prices aimed at office workers on a lunch break, not padded for foot traffic from a nearby hotel.
 
 ## Getting There
 
-The soi sits in Khwaeng Suriya Wong, Khet Bang Rak, the same neighborhood as Patpong and the Silom financial corridor. The easiest approach is the BTS Skytrain to **Sala Daeng station**, then walk south on Silom Road for about 5-8 minutes until you reach Soi 20 on your right. Alternatively, take the MRT to **Silom station**, which sits right beside Sala Daeng via a connecting walkway, and follow the same route.
+The soi sits in Khwaeng Suriya Wong, Khet Bang Rak, the same neighborhood as Patpong and the Silom financial corridor. The easiest approach is the BTS Skytrain to **Surasak** or **Chong Nonsi station**, then a walk along Silom Road to Soi 20. The MRT's **Silom station**, next to Sala Daeng BTS, is farther from the soi.
 
-Taxis can drop you at the mouth of the soi, but Silom Road traffic is often slow at lunch, so the walk from either station is usually faster.
+Taxis can drop you at the mouth of the soi, but Silom Road traffic is often slow at lunch, so taking the BTS and walking is usually faster.
 
 ## What to Eat
 
@@ -102,7 +102,7 @@ This is lunch territory as much as it is an all-day stop, though the office lunc
 
 Given the name and price level, this is budget-friendly street food, though prices shift with ingredient costs, so check what's posted at the stall rather than assuming.
 
-If you have room after, Silom and the parallel Convent Road area have more stalls and small cafés, so this soi works well as one stop in a short crawl rather than a single destination.
+If you have room after, Convent Road, toward the Sala Daeng end of Silom, has more restaurants and cafés, so this soi works well as one stop in a longer crawl rather than a single destination.
 
 ## When to Go
 
@@ -114,6 +114,6 @@ Weekends are noticeably quieter since the office crowd that sustains this soi is
 
 - Carry small-denomination baht notes and coins; stalls rarely take cards and don't always have change for large bills.
 - Point-and-order is completely normal if there's a language gap. Most stalls have food visibly cooking or displayed.
-- Patpong's night market is a short walk north on Silom Road, useful context if you want to pair a lunch stop here with an evening visit to the same general area.
-- Lumphini Park, one of Bangkok's largest green spaces, is a 10-15 minute walk east and a good spot to eat takeaway food or walk off lunch.
+- Patpong's night market is toward the Sala Daeng end of Silom, some way from Soi 20, if you want to pair a lunch stop here with an evening visit.
+- Lumphini Park, one of Bangkok's largest green spaces, is at the far end of Silom by Silom MRT, so treat it as a separate outing.
 - As with any informal food stall, use normal travel judgment: pick stalls with a steady stream of local customers and a hot, active wok, that turnover is the real quality signal, more reliable than any single online rating.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-fullers-bookshop
-srcHash: '864e1100f194'
+srcHash: '4c4efac07b5c'
 title: 'Fullers Bookshop: guía de viaje de Hobart (4.7★)'
 description: En el 131 de Collins St, en pleno centro de Hobart, se encuentra Fullers Bookshop, a pocos pasos de Franklin Square y del Elizabeth Street Mall. Con 4.7★ (843 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el 131 de Collins St, en pleno centro de Hobart, se encuentra Fullers Bookshop, a pocos pasos de Franklin Square y del Elizabeth Street Mall. Entre semana, los momentos más tranquilos van de 9am a 10am y de 4pm a 5pm. Los fines de semana conviene ir de 9am a 11am o de 3pm a 5pm, así que es mejor evitar la franja de 12pm a 3pm del sábado y el domingo. Calcule entre 30 y 60 minutos, o algo más si le gusta curiosear sin prisa.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Fullers Bookshop?
     a: Entre semana, las horas más tranquilas son de 9am a 10am y de 4pm a 5pm. Los fines de semana, las franjas con menos gente van de 9am a 11am y de 3pm a 5pm. Evite el intervalo de 12pm a 3pm de sábados y domingos, que suele ser el de mayor afluencia. El domingo la librería abre a las 10am, por lo que la franja de la mañana es más corta.
   - q: ¿Cuál es el horario de Fullers Bookshop?
-    a: Abre de 8:30am a 5:30pm de lunes a viernes, de 9am a 5pm el sábado y de 10am a 4pm el domingo. El horario puede variar, sobre todo en torno a los días festivos, así que conviene comprobarlo antes de ir.
+    a: Abre de 8:30am a 5:30pm de lunes a viernes, de 9am a 5pm el sábado y de 10am a 4pm el domingo. En los días festivos abre de 10am a 4pm, pero cierra el Viernes Santo, el Día de Anzac, el día de Navidad y el día de Año Nuevo. El horario puede variar, así que conviene comprobarlo antes de ir.
   - q: ¿Cómo se llega a Fullers Bookshop?
     a: Se encuentra en el 131 de Collins St, en el centro de Hobart, una manzana al norte de Franklin Square y a pocos minutos del Elizabeth Street Mall. Los autobuses de Metro Tasmania paran a lo largo de Elizabeth Street, y Salamanca Place queda a unos 10–15 minutos a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?

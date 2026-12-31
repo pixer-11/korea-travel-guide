@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-starfish-coffee
-srcHash: '9a9da2075b00'
+srcHash: 'cb41dac83268'
 title: 'Starfish & Coffee: dónde comer en Brighton (4.8★)'
 description: Starfish & Coffee es un local de brunch de precio medio y muy bien valorado. Se encuentra en el 32 de Egremont Place, en el barrio de Kemptown (Brighton), a pocos minutos a pie de Queen's Park y del Pabellón Real (Royal Pavilion).
 quickAnswer: Starfish & Coffee es un local de brunch de precio medio y muy bien valorado. Se encuentra en el 32 de Egremont Place, en el barrio de Kemptown (Brighton), a pocos minutos a pie de Queen's Park y del Pabellón Real (Royal Pavilion). Abre de lunes a viernes de 8:30am–3pm y los fines de semana de 9am–3pm, así que conviene reservarlo para el desayuno o para un almuerzo temprano. Si quiere sentarse sin esperar, lo más fácil es ir entre semana a primera hora, nada más abrir.
@@ -47,7 +47,7 @@ Por Edward Street y Eastern Road circulan varias líneas de autobús en direcci�
 
 ## Conseguir mesa y pagar la cuenta
 
-En Brighton, el brunch del fin de semana es casi una competición, y los locales con buenas reseñas acaban con cola en la puerta. Starfish & Coffee no publica su política de reservas, así que antes de dar por hecho que se puede reservar, consulte sus propios canales. En locales de brunch como este lo habitual es no reservar, y eso obliga a madrugar.
+En Brighton, el brunch del fin de semana es casi una competición, y los locales con buenas reseñas acaban con cola en la puerta. La web de Starfish & Coffee tiene un botón de reserva, así que consulte allí si hay mesa antes de ir. Si se presenta sin reserva, llegue temprano.
 
 Algunas pautas para elegir el momento:
 
@@ -80,4 +80,4 @@ Encaja peor si solo dispone de una tarde en Brighton: con la cocina cerrada a la
 
 ## Antes de salir
 
-Haga tres comprobaciones rápidas. Confirme el horario del día, porque los fines de semana se abre a las 9am y no a las 8:30am. Averigüe si se puede reservar o si solo se atiende por orden de llegada. Y eche un vistazo a la carta actual si alguien del grupo sigue una dieta especial. Después, solo queda llegar con hambre y reservar un rato para el parque.
+Haga tres comprobaciones rápidas. Confirme el horario del día, porque los fines de semana se abre a las 9am y no a las 8:30am. Si quiere reservar, pruebe el botón de reserva de la web. Y eche un vistazo a la carta actual si alguien del grupo sigue una dieta especial. Después, solo queda llegar con hambre y reservar un rato para el parque.

@@ -61,32 +61,18 @@ tags:
 quickAnswer: The Ismail Samani Mausoleum sits in Bukhara's Samanid Park, open daily 8am–6pm, and takes only 20–30 minutes to see properly. Go right at opening (quietest on weekdays 8–9am and weekends 8–10am) before tour buses arrive and the terracotta brickwork gets crowded with cameras. It's free to wander the park grounds around it, making this one of Bukhara's easiest world-class sights to fit into a morning.
 faq:
   - q: How much time do I need at the Ismail Samani Mausoleum?
-    a: >-
-      Most visitors spend 20–30 minutes, enough to circle the exterior and step
-      inside the small chamber. Add another 15–20 minutes if you continue to
-      Chashma-Ayub Mausoleum nearby.
+    a: Most visitors spend 20–30 minutes, enough to circle the exterior and step inside the small chamber. Add another 15–20 minutes if you continue to Chashma-Ayub Mausoleum nearby.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 8:00 AM to 6:00 PM, with no listed midday closure.
-      Confirm hours locally before visiting, especially around public holidays.
+    a: It's open daily from 8:00 AM to 6:00 PM, with no listed midday closure. Confirm hours locally before visiting, especially around public holidays.
   - q: When is it least crowded?
-    a: >-
-      Weekdays between 8am and 9am, and weekends between 8am and 10am, are the
-      quietest windows. Weekend afternoons from 11am to 6pm see the heaviest
-      tour-group traffic.
+    a: Weekdays between 8am and 9am, and weekends between 8am and 10am, are the quietest windows. Weekend afternoons from 11am to 6pm see the heaviest tour-group traffic.
   - q: How do I get there from central Bukhara?
-    a: >-
-      It's a 15–20 minute walk from Lyab-i Hauz or a five-minute taxi ride,
-      located inside Samanid Park northwest of the old town. There's no metro
-      system in Bukhara.
+    a: It's about a 25-minute walk from Lyab-i Hauz or a five-minute taxi ride, located inside Samanid Park northwest of the old town. There's no metro system in Bukhara.
   - q: Is there an entrance fee?
-    a: >-
-      The mausoleum sits within a public park with no separate ticket booth at
-      the structure itself. Entry costs, if any apply to the park or site, can
-      change, so check current signage or ask locally on arrival.
+    a: The mausoleum sits within a public park with no separate ticket booth at the structure itself. Entry costs, if any apply to the park or site, can change, so check current signage or ask locally on arrival.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -103,9 +89,9 @@ Walk a full circle around the exterior. Each face reads differently depending on
 
 ## Getting there
 
-The mausoleum sits inside Samanid Park (sometimes called Kirov Park), a short walk or quick taxi ride northwest of Bukhara's old town core. Most visitors combine it with Chashma-Ayub Mausoleum, which sits just across the park path.
+The mausoleum sits inside Samanid Park (sometimes called Kirov Park), a walk or quick taxi ride northwest of Bukhara's old town core. Most visitors combine it with Chashma-Ayub Mausoleum, which sits just across the park path.
 
-If you're staying near Lyab-i Hauz or the Poi Kalyan complex, it's a comfortable 15–20 minute walk, or a five-minute taxi through the local ride apps. There's no metro in Bukhara, so walking, taxis, or a bicycle rental are your main options.
+If you're staying near Lyab-i Hauz or the Poi Kalyan complex, it's a comfortable walk (about 25 minutes from Lyab-i Hauz, less from Poi Kalyan), or a five-minute taxi through the local ride apps. There's no metro in Bukhara, so walking, taxis, or a bicycle rental are your main options.
 
 ## When to go
 

@@ -61,7 +61,7 @@ faq:
   - q: When is the quietest time to visit Fullers Bookshop?
     a: Weekdays are calmest from 9am to 10am and 4pm to 5pm. On weekends the quiet windows are 9am–11am and 3pm–5pm. Avoid 12pm–3pm on Saturdays and Sundays, when it is usually busiest. On Sunday the shop opens at 10am, so the morning window is shorter.
   - q: What are Fullers Bookshop's opening hours?
-    a: It opens 8:30am–5:30pm Monday to Friday, 9am–5pm Saturday and 10am–4pm Sunday. Hours can change, especially around public holidays, so check before you go.
+    a: It opens 8:30am–5:30pm Monday to Friday, 9am–5pm Saturday and 10am–4pm Sunday. It opens 10am–4pm on public holidays but closes on Good Friday, Anzac Day, Christmas Day and New Year's Day. Hours can change, so check before you go.
   - q: How do I get to Fullers Bookshop?
     a: It's at 131 Collins St in Hobart's CBD, one block north of Franklin Square and a few minutes from the Elizabeth Street Mall. Metro Tasmania buses stop along Elizabeth Street, and Salamanca Place is about a 10–15 minute walk away.
   - q: How long should I spend there?
@@ -70,6 +70,7 @@ faq:
     a: Franklin Square, the Tasmanian Museum and Art Gallery, Salamanca Place and Constitution Dock are all within walking distance, so it's easy to fit into a day in central Hobart.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A bookshop on a working street

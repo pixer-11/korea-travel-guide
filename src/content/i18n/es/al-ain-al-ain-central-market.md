@@ -1,45 +1,45 @@
 ---
 lang: es
 slug: al-ain-al-ain-central-market
-srcHash: 'fb1d0f6d41ae'
+srcHash: '8aa92eb2351b'
 title: 'Mercado Central de Al Ain: Guía de viaje (4,4★)'
-description: El Mercado Central de Al Ain está en la calle Zayed Bin Sultan, en la zona de Al Noud/Wadi Al Ain 1, y es un zoco de productos frescos y artículos varios que abre todos los días de 8:00 a 22:30. Con 4,4★ (1.218 reseñas), te contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: El Mercado Central de Al Ain está en la calle Zayed Bin Sultan, en la zona de Al Noud/Wadi Al Ain 1, y es un zoco de productos frescos y artículos varios que abre todos los días de 8:00 a 22:30. Sigue siendo una parada discreta si se compara con los grandes mercados de Abu Dabi, así que las mañanas entre semana te permiten recorrer los puestos casi en soledad. Calcula entre 45 minutos y una hora si quieres curiosear entre productos frescos y alimentos secos.
+description: El Mercado Central de Al Ain, en la calle Zayed Bin Sultan, en la zona de Al Noud/Wadi Al Ain 1, es un mercado de ganado y artículos tradicionales que incluye el Mercado de Camellos de Al Ain y abre todos los días de 8:00 a 22:30. Con 4,4★ (1.218 reseñas), te contamos qué opinan los visitantes, los horarios y algunos consejos.
+quickAnswer: El Mercado Central de Al Ain, en la calle Zayed Bin Sultan, en la zona de Al Noud/Wadi Al Ain 1, es un mercado de ganado y artículos tradicionales que incluye el Mercado de Camellos de Al Ain y abre todos los días de 8:00 a 22:30. Las visitas al Mercado de Camellos hay que concertarlas con antelación, y la compraventa de animales está en su momento más animado por la mañana. Calcula entre 45 minutos y una hora.
 faq:
   - q: ¿Dónde está exactamente el Mercado Central de Al Ain?
-    a: Se encuentra en la calle Zayed Bin Sultan, en la zona de Al Noud, dentro de Wadi Al Ain 1, en Al Ain, a poca distancia en taxi del centro de la ciudad.
+    a: Se encuentra en la calle Zayed Bin Sultan, en la zona de Al Noud, dentro de Wadi Al Ain 1, en Al Ain, justo a las afueras del centro.
   - q: ¿Cuál es el horario de apertura?
-    a: El mercado abre de 8:00 a 22:30 todos los días de la semana, incluidos los viernes, sin cierre a mediodía.
+    a: El mercado abre de 8:00 a 22:30 todos los días de la semana, incluidos los viernes, sin cierre a mediodía. El Mercado de Camellos, dentro del recinto, abre todos los días de 6:00 a 19:00.
   - q: ¿Es el Mercado Central de Al Ain un lugar turístico?
-    a: No. Es un zoco de productos frescos poco conocido que utilizan los habitantes de la zona para su compra diaria, no un mercado pensado para turistas.
+    a: Es un mercado de ganado en pleno funcionamiento, y el Mercado de Camellos que alberga se ha convertido en una atracción popular entre los visitantes.
   - q: ¿Cuánto tiempo debería reservar para la visita?
-    a: Con entre 45 minutos y una hora basta para recorrer los puestos y comprar productos frescos, dátiles o especias.
+    a: Con entre 45 minutos y una hora basta para ver los animales y curiosear por las tiendas.
   - q: ¿Qué debería llevar?
-    a: Lleva efectivo para compras rápidas en los puestos más pequeños, y tu propia bolsa si prefieres evitar las de plástico que ofrecen los vendedores.
+    a: Lleva algo de efectivo para compras pequeñas, viste con recato y no toques los camellos sin permiso.
 ---
 
 ## Qué te vas a encontrar
 
-El Mercado Central de Al Ain es un zoco de productos frescos en pleno funcionamiento, no un bazar turístico preparado para las fotos. Los puestos se alinean en largas filas cubiertas, con cajas apiladas de dátiles, limas, mangos y verduras de hoja que llegan a diario desde las granjas del cinturón del oasis de Al Ain. Además de los puestos de frutas y verduras, encontrarás pescaderías, vendedores de especias y una zona de artículos para el hogar.
+El Mercado Central de Al Ain es un mercado de ganado en pleno funcionamiento, no un bazar turístico preparado para las fotos. Su zona de ganado incluye el Mercado de Camellos, donde los comerciantes compran y venden camellos, cabras y ovejas. Encontrarás además clínicas veterinarias, tiendas de suministros para animales y comercios que venden artículos tradicionales y recuerdos.
 
-El edificio se ubica en la calle Zayed Bin Sultan, en Al Noud, dentro del distrito de Wadi Al Ain 1, a poca distancia en taxi del centro de Al Ain.
+El mercado se ubica en la calle Zayed Bin Sultan, en Al Noud, dentro del distrito de Wadi Al Ain 1, justo a las afueras del centro de Al Ain.
 
-## Por qué tiene tan buena valoración
+## Por qué merece la visita
 
-Una puntuación de 4,4 con casi 1.200 reseñas es alta para un mercado de uso cotidiano, y se sostiene porque los productos rotan rápido y los precios se mantienen locales, sin inflarse para turistas. Se trata de un mercado valorado por gente que de verdad hace aquí la compra semanal, no por visitantes de paso ocasional. Al Ain en sí recibe muchos menos turistas que Dubái o la ciudad de Abu Dabi, y este mercado pasa aún más desapercibido dentro de la propia Al Ain, así que no tendrás que pelear por espacio entre los puestos.
+Su atractivo es que se trata de un auténtico mercado de compraventa, no de un espectáculo montado para los visitantes. Comerciantes de toda la región se reúnen aquí para comprar y vender. El Mercado de Camellos, en particular, se ha convertido en una atracción popular entre los visitantes.
 
 ## Cuándo ir y cuánto tiempo quedarse
 
-El mercado abre todos los días de la semana, de 8:00 a 22:30, sin cierre a mediodía, algo útil en una ciudad donde muchos comercios cierran unas horas por la oración o el almuerzo. Las mañanas son más frescas y tranquilas para recorrer los pasillos; hacia última hora de la tarde el calor se acumula bajo las filas cubiertas, incluso con la sombra del techo. Una hora alcanza para un recorrido completo, y menos si solo buscas dátiles o fruta.
+El mercado abre todos los días de la semana, de 8:00 a 22:30, sin cierre a mediodía, algo útil en una ciudad donde muchos comercios cierran unas horas por la oración o el almuerzo. El Mercado de Camellos, dentro del recinto, tiene un horario más corto, de 6:00 a 19:00. Las mañanas son más frescas, y es cuando la compraventa de animales está más animada. Una hora alcanza para un recorrido completo, y menos si solo quieres ver los camellos.
 
-- Ve antes de las 10:00 para aprovechar las horas más frescas y las entregas más recientes de la mañana
-- Después de las 19:00 llega una segunda oleada, cuando las familias salen de compras tras bajar el calor del día
+- Ve antes de las 10:00 para aprovechar las horas más frescas y la compraventa de la mañana
+- Deja las visitas a última hora de la tarde para las tiendas más que para los camellos
 - Los viernes mantienen el mismo horario de 8:00 a 22:30, así que no hace falta organizarse en torno a un cierre de mediodía
 
-## Cómo comprar en los puestos sin perder el viaje
+## Cómo visitarlo sin perder el viaje
 
-Lleva efectivo en billetes pequeños. Aquí los vendedores trabajan sobre todo con dinero en efectivo para las compras rápidas de productos frescos, y los datáfonos no siempre funcionan bien en los puestos más pequeños. Los precios no suelen estar indicados por artículo, así que pregunta antes de llenar la bolsa; regatear con educación por fruta o verdura al por mayor es habitual y se espera, aunque productos fijos como el pan o los artículos envasados no se negocian.
+Lleva efectivo en billetes pequeños. Los datáfonos pueden fallar en las tiendas más pequeñas. Pregunta el precio antes de comprar.
 
-Si quieres evitar las bolsas de plástico finas que ofrecen los vendedores, lleva la tuya propia. Los números arábigos en las pantallas de las básculas pueden resultar confusos si no estás familiarizado con ellos, así que fíjate en la lectura digital en lugar de calcular el peso a ojo. Si necesitas el precio concreto de algo en un puesto determinado, la única fuente fiable es el propio cartel del mercado o preguntar directamente al vendedor, ya que los precios cambian según la temporada y la oferta.
+Viste con recato y trata con respeto a los comerciantes. No toques los camellos sin permiso. Las visitas al Mercado de Camellos hay que planificarlas con antelación y las supervisa su personal, así que concierta una visita guiada antes de ir.
 
-Recorre todo el mercado cubierto antes de comprar: el mismo producto suele variar en madurez y precio de un puesto a otro, así que una primera vuelta pausada compensa. Los habitantes de la zona vienen aquí a hacer la compra semanal, no a buscar recuerdos, así que no esperes puestos de artesanía ni souvenirs turísticos; es, ante todo, un mercado de alimentos, y tratarlo como tal es la mejor manera de sacarle partido.
+Recorre todo el mercado antes de comprar nada, ya que una primera vuelta pausada compensa. Es, ante todo, un mercado de ganado, y tratarlo como tal es la mejor manera de sacarle partido.

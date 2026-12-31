@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-samson-mall
-srcHash: '456da0dce317'
+srcHash: '8f52c0074957'
 title: 'Samson Mall: guía de viaje de Lake Louise (4.4★)'
 description: 'En el pequeño centro comercial de la aldea de Lake Louise, situado en 101 Lake Louise Dr, se compran los víveres, el café, la bollería, los libros y el equipo de montaña antes de subir al lago o de tomar hacia el norte la Icefields Parkway. 4.4★ (369 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Samson Mall, en 101 Lake Louise Dr, es el pequeño centro comercial de la aldea de Lake Louise. Allí se abastece casi todo el mundo de comida, café, bollería, libros y equipo de montaña antes de subir al lago o de seguir hacia el norte por la Icefields Parkway. Bastan entre 30 y 60 minutos. Se aparca una sola vez y se aprovecha la visita para pasar por el centro de visitantes de Parks Canada, que está al lado. Cada tienda tiene su propio horario, que además cambia según la temporada, así que conviene consultarlo antes de contar con una parada a última hora.
@@ -31,7 +31,7 @@ Sus comercios cubren lo básico que necesita una pequeña aldea de montaña:
 - **Laggan's Mountain Bakery**, la panadería y cafetería de toda la vida, que es lo que atrae a la mayoría
 - **Un supermercado** con provisiones para el pícnic, tentempiés y artículos básicos de acampada
 - **Wilson Mountain Sports**, con equipo, alquiler de material y ropa de montaña
-- **Woodruff & Blum**, una librería con mapas, guías y títulos de historia natural
+- **The Viewpoint**, una librería con mapas de senderos, guías y títulos de historia local
 - **Una tienda de licores y una oficina de correos**, dos servicios poco habituales tan adentro del parque
 
 Como los comercios pueden cambiar, esta lista solo pretende dar una idea general y no debe tomarse como un directorio.

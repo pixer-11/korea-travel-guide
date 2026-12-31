@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-biang-biang-noodles
-srcHash: 'f9cdf60cc7f1'
+srcHash: '4405559725c5'
 title: 'Biang Biang Noodles: dónde comer en Seattle (4,5★)'
 description: 'En Biang Biang Noodles, en E Pike St, en Capitol Hill, sirven fideos biangbiang anchos y estirados a mano, bañados en aceite de chile, además de dumplings y baos, en un comedor industrial y ruidoso. 4,5★ (1.638 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Biang Biang Noodles, en E Pike St, en Capitol Hill, sirven fideos biangbiang anchos y estirados a mano, bañados en aceite de chile, además de dumplings y baos, en un comedor industrial y ruidoso. El local está más tranquilo entre semana de 11:30 a 15:00 h o los fines de semana justo a la apertura, a las 11:30 h. Conviene evitar el viernes y el sábado de 16:00 a 21:00 h, cuando la espera se alarga bastante.
@@ -28,10 +28,10 @@ El gran atractivo es el propio fideo: se estira a mano y luego se golpea contra 
 
 La carta va mucho más allá de los fideos, y conviene pedir varios platos en lugar de uno solo.
 
-- Fideos biangbiang, picantes o no, con cerdo, ternera o champiñón
-- Dumplings de cerdo o cordero, a la plancha o en sopa
-- Baos al vapor, blandos y esponjosos, rellenos de panceta de cerdo estofada
-- Alitas de pollo con comino, fritas al momento y con la piel crujiente
+- Fideos biangbiang, picantes o no, con ternera, costillas de cerdo, pollo, tofu o verduras
+- Dumplings al vapor de cebollino y cerdo o de verduras, además de dumplings a la plancha con la base crujiente
+- Baos crujientes rellenos de pollo frito o tofu frito
+- Alitas de pollo crujientes, a la miel de Sichuan o con sal y pimienta
 
 Las raciones son generosas para un restaurante de gama media, así que para dos comensales funciona bien compartir dos o tres platos.
 

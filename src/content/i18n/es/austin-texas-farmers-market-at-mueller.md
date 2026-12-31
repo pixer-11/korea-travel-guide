@@ -1,30 +1,30 @@
 ---
 lang: es
 slug: austin-texas-farmers-market-at-mueller
-srcHash: '6c3e875ea96a'
+srcHash: '6865e0f7093c'
 title: 'Texas Farmers'' Market en Mueller: guía de viaje de Austin (4,7★)'
 description: 'El Texas Farmers'' Market en Mueller solo abre los domingos, de 10:00 a 14:00, en el 2006 Philomena St, en el barrio de Mueller, sobre el terreno del antiguo aeropuerto de Austin. 4,7★ (1.418 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Texas Farmers' Market en Mueller solo abre los domingos, de 10:00 a 14:00, en el 2006 Philomena St, en el barrio de Mueller, sobre el terreno del antiguo aeropuerto de la ciudad. Conviene llegar temprano para encontrar la mejor selección de productos y aparcar sin problemas. Después, vale la pena reservar tiempo para pasear por Lake Park, que está justo al lado.
+quickAnswer: El Texas Farmers' Market en Mueller solo abre los domingos, de 10:00 a 14:00, en el 2006 Philomena St, en el barrio de Mueller, sobre el terreno del antiguo aeropuerto de la ciudad. Conviene llegar temprano para encontrar la mejor selección de productos y aparcar sin problemas. Después, vale la pena reservar tiempo para pasear por Girard Kinney Park, antes Lake Park, también en Mueller.
 faq:
   - q: ¿Cuándo abre el Texas Farmers' Market en Mueller?
     a: Abre solo los domingos, de 10:00 a 14:00, y permanece cerrado de lunes a sábado.
   - q: ¿Dónde queda exactamente el mercado y cómo se llega?
-    a: Está en el 2006 Philomena St, Austin, TX 78723, en el Browning Hangar, junto a Lake Park, en el barrio de Mueller. Queda a unos cinco kilómetros al noreste del centro, al este de la I-35, cerca de Airport Boulevard. Hay estacionamiento gratuito en la calle cerca del lugar, o se puede consultar el planificador de viajes de CapMetro para los autobuses.
+    a: Está en el 2006 Philomena St, Austin, TX 78723, en el Branch Park Pavilion, en el barrio de Mueller. Queda a unos cinco kilómetros al noreste del centro, al este de la I-35, cerca de Airport Boulevard. Hay estacionamiento gratuito en la calle cerca del lugar, o se puede consultar el planificador de viajes de CapMetro para los autobuses.
   - q: ¿Cuál es el mejor momento para llegar?
     a: Conviene llegar cerca de la apertura, a las 10:00, para tener la mayor variedad de productos, panadería y huevos, ya que los artículos más populares pueden agotarse. En verano, además, la última hora de la mañana es más fresca que el comienzo de la tarde.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Se puede calcular una hora para recorrer los puestos. Si se quiere comer junto al estanque en Lake Park o caminar hasta la antigua torre de control cercana, conviene sumar otra hora más.
+    a: Se puede calcular una hora para recorrer los puestos. Si se quiere comer junto al lago en Girard Kinney Park o caminar hasta la antigua torre de control cercana, conviene sumar otra hora más.
   - q: ¿Qué más hay cerca?
-    a: Lake Park está justo al lado del hangar. La histórica torre de control, el museo infantil Thinkery y los restaurantes de Aldrich Street quedan todos a poca distancia caminando, dentro de Mueller.
+    a: Girard Kinney Park, antes Lake Park, también está en Mueller. La histórica torre de control, el museo infantil Thinkery y los restaurantes de Aldrich Street quedan todos a poca distancia caminando, dentro de Mueller.
 ---
 
-Mueller fue antes un aeropuerto. El Robert Mueller Municipal Airport cerró en 1999, y ese terreno en el noreste de Austin es hoy un barrio planificado de casas adosadas, parques y aceras amplias. La antigua torre de control todavía se mantiene en pie. Cada domingo, uno de los vestigios de ese pasado aeronáutico se llena de puestos agrícolas: el Texas Farmers' Market se instala en el Browning Hangar, un hangar restaurado de estructura metálica y armazón abierto.
+Mueller fue antes un aeropuerto. El Robert Mueller Municipal Airport cerró en 1999, y ese terreno en el noreste de Austin es hoy un barrio planificado de casas adosadas, parques y aceras amplias. La antigua torre de control todavía se mantiene en pie. Cada domingo, el Texas Farmers' Market se instala en el Branch Park Pavilion, un recinto cubierto en Mary Elizabeth Branch Park.
 
 Es uno de los mercados mejor valorados de Austin, y sigue siendo una opción más tranquila que las del centro, que suelen ser las primeras que escuchan los visitantes. Aquí se siente más como un mandado de barrio que como una parada turística.
 
-## Bajo el techo del hangar
+## Dentro y alrededor del pabellón
 
-El hangar le da forma al mercado. Los puestos se alinean bajo las vigas altas, y los lados abiertos permiten que corra el aire, algo que se aprecia mucho en el verano tejano. Donde los vendedores se extienden más allá de la línea del techo, trabajan bajo carpas plegables.
+El pabellón le da forma al mercado. Los puestos se instalan dentro y fuera, grandes puertas tipo garaje abren las paredes de vidrio y los ventiladores de techo ayudan en el verano tejano. Donde los vendedores se extienden más allá de la línea del techo, trabajan bajo carpas plegables.
 
 Lo que hay sobre las mesas depende de la temporada y de quién se presente esa semana. Se puede esperar la mezcla habitual de un mercado de productores del centro de Texas:
 
@@ -34,7 +34,7 @@ Lo que hay sobre las mesas depende de la temporada y de quién se presente esa s
 - Comida preparada y café para tomar mientras se recorre el mercado
 - Plantas, jabones y pequeñas artesanías
 
-El mercado lo organiza Texas Farmers' Market, que también gestiona uno los sábados en Lakeline, en Cedar Park. Su enfoque está en los productores y artesanos locales, así que conviene conversar con ellos. Si se pregunta qué acaba de entrar en temporada, suele obtenerse una respuesta genuina.
+El mercado lo organiza Texas Farmers' Market, que también gestiona uno los sábados en The Bell District, en Cedar Park. Su enfoque está en los productores y artesanos locales, así que conviene conversar con ellos. Si se pregunta qué acaba de entrar en temporada, suele obtenerse una respuesta genuina.
 
 ## Cuatro horas, una vez por semana
 
@@ -48,9 +48,9 @@ El clima también influye en la jornada. De junio a septiembre, la última hora 
 
 ## Cómo llegar a Mueller
 
-Mueller se encuentra a unos cinco kilómetros al noreste del centro de Austin, al este de la I-35 y cerca de Airport Boulevard y la calle 51. La dirección del mercado es 2006 Philomena St, al borde de Lake Park.
+Mueller se encuentra a unos cinco kilómetros al noreste del centro de Austin, al este de la I-35 y cerca de Airport Boulevard y la calle 51. La dirección del mercado es 2006 Philomena St, en el Branch Park Pavilion.
 
-La mayoría de la gente llega en auto o en bicicleta. El barrio ofrece estacionamiento gratuito en la calle, y los lugares más cercanos al hangar se ocupan primero a medida que avanza la mañana. Las calles son amplias y de tráfico bajo, por lo que andar en bicicleta resulta fácil, y los senderos de Mueller conectan con los barrios vecinos.
+La mayoría de la gente llega en auto o en bicicleta. El barrio ofrece estacionamiento gratuito en la calle, y los lugares más cercanos al pabellón se ocupan primero a medida que avanza la mañana. Las calles son amplias y de tráfico bajo, por lo que andar en bicicleta resulta fácil, y los senderos de Mueller conectan con los barrios vecinos.
 
 Para quienes usan transporte público, conviene revisar el planificador de viajes de CapMetro para conocer las rutas de autobús vigentes por Airport Boulevard y Aldrich Street.
 
@@ -66,11 +66,11 @@ Algunos hábitos hacen que la visita sea más llevadera:
 
 Las familias forman una gran parte del público dominical, así que los pasillos pueden llenarse de cochecitos. Conviene apartarse a un lado del puesto para conversar y dejar el paso libre.
 
-## Después del mercado: Lake Park y alrededores
+## Después del mercado: el lago y alrededores
 
-El entorno del mercado es la mitad del atractivo de venir. Lake Park rodea un pequeño estanque justo al lado del hangar. Cuenta con un circuito para caminar, pendientes con césped y árboles que dan sombra, así que es un buen lugar para comer lo que se acaba de comprar.
+El barrio es la mitad del atractivo de venir. Girard Kinney Park, antes Lake Park, tiene un lago de 6,5 acres. Cuenta con un circuito para caminar, pendientes con césped y árboles que dan sombra, así que es un buen lugar para comer lo que se acaba de comprar.
 
-Hacia el norte se encuentra la antigua torre de control, un recordatorio claro de lo que fue este terreno. Las familias pueden caminar hasta el Thinkery, el museo infantil de Austin, que también está en Mueller. Conviene revisar su horario por separado antes de planear la visita.
+La antigua torre de control, también en Mueller, es un recordatorio claro de lo que fue este terreno. Las familias pueden caminar hasta el Thinkery, el museo infantil de Austin, que también está en Mueller. Conviene revisar su horario por separado antes de planear la visita.
 
 Aldrich Street tiene restaurantes y cafés para quienes prefieran una comida sentada. Los senderos Mueller Hike and Bike recorren el barrio en bucle para quienes quieran seguir en movimiento.
 

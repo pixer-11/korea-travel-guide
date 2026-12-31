@@ -80,7 +80,7 @@ faq:
       are 10–20 minutes' walk west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2027-01-01'
 ---
 
 ## A brunch address on a Kemptown side street
@@ -112,7 +112,7 @@ Several bus routes run along Edward Street and Eastern Road toward the Royal Sus
 
 ## Getting a table and settling the bill
 
-Weekend brunch in Brighton is a sport, and well-reviewed places draw queues. No booking policy is published for Starfish & Coffee, so check its own channels before assuming you can reserve. Brunch rooms like this are often walk-in, and that means getting there early.
+Weekend brunch in Brighton is a sport, and well-reviewed places draw queues. Starfish & Coffee's website has a booking button, so check there for a table before you go. If you turn up without a booking, get there early.
 
 Some reasoning on timing:
 
@@ -145,4 +145,4 @@ It's less suited if you only have one afternoon in Brighton. With the kitchen cl
 
 ## Before you set off
 
-Run through three quick checks. Confirm the day's hours, since weekends open at 9am rather than 8:30am. See whether there's a booking option or whether it's walk-in only. Look at the current menu if anyone in your group has dietary needs. Then bring an appetite and leave time for the park.
+Run through three quick checks. Confirm the day's hours, since weekends open at 9am rather than 8:30am. Try the booking button on the website if you want to reserve. Look at the current menu if anyone in your group has dietary needs. Then bring an appetite and leave time for the park.

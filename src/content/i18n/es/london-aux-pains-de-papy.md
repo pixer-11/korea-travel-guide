@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-aux-pains-de-papy
-srcHash: '0f90bb8844e8'
+srcHash: 'c6ff741c0fad'
 title: 'Aux pains de papy: guía de viaje de Londres (4.7★)'
 description: 'En el 279 de Gray''s Inn Road, en King''s Cross (Londres), a un paseo al sur de la estación de King''s Cross St Pancras, se encuentra Aux pains de papy, una pequeña panadería francesa de precios económicos. 4.7★ (1,292 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 279 de Gray's Inn Road, en King's Cross (Londres), se encuentra Aux pains de papy, una pequeña panadería francesa de precios económicos a la que se llega fácilmente a pie desde la estación de King's Cross St Pancras, situada al norte. En su reducido local se venden bollería, dulces y bocadillos, pero apenas hay asientos, así que lo más sensato es pedir para llevar. Conviene consultar el horario antes de ir.
@@ -55,7 +55,7 @@ Lo más probable es que no coma dentro, de modo que conviene pensar en algún si
 - **Granary Square y el Regent's Canal**, al norte de la estación de King's Cross, cuentan con amplias escalinatas junto al canal donde sentarse al aire libre.
 - **Coal Drops Yard**, contiguo a Granary Square, es ideal para curiosear por sus tiendas después de comer.
 - **La British Library**, en Euston Road, tiene una explanada delante y salas de exposiciones gratuitas.
-- **St George's Gardens y los alrededores de Coram's Fields**, al suroeste, hacia Bloomsbury, son zonas verdes más tranquilas cerca del Foundling Museum.
+- **St George's Gardens**, al suroeste, hacia Bloomsbury, es una zona verde más tranquila cerca del Foundling Museum. Coram's Fields, a poca distancia, solo admite a adultos que vayan acompañados de un niño.
 - **Lamb's Conduit Street** invita a pasear sin prisa entre tiendas independientes.
 
 La visita dura 10–15 minutos si solo pasa por el mostrador, o una media hora si consigue sitio. Si la combina con el canal o con la British Library, tendrá una media jornada sencilla y económica por King's Cross.

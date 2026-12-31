@@ -41,20 +41,21 @@ place:
 tags:
   - "london"
   - "bookshop"
-quickAnswer: Word On The Water - The London Bookbarge is a bookshop on a canal barge moored on the Regent's Canal towpath at King's Cross (London N1C), a short walk from King's Cross St Pancras station by Granary Square. It opens 12pm–7pm every day of the week, so plan an afternoon visit. Allow 30–45 minutes to browse, then walk on along the canal.
+quickAnswer: Word On The Water - The London Bookbarge is a bookshop on a canal barge moored on the Regent's Canal towpath at King's Cross (London N1C), a short walk from King's Cross St Pancras station by Granary Square. It is open from 12pm to 7pm, so plan an afternoon visit. Allow 30–45 minutes to browse, then walk on along the canal.
 faq:
-  - q: "How do I get to Word On The Water from King's Cross station?"
-    a: "Leave King's Cross St Pancras station and walk north up King's Boulevard to Granary Square, about 10 minutes. Take the wide steps down to the Regent's Canal towpath; the barge is moored along the bank there (London N1C 4LW)."
-  - q: "What are the opening hours?"
-    a: "The current listing shows 12pm–7pm every day, Monday to Sunday. It doesn't open in the morning, so plan for the afternoon, and check the latest listing before you go because hours can change."
-  - q: "How long should I spend there?"
-    a: "Around 30–45 minutes is enough to browse the indoor and outdoor shelves. Combine it with Granary Square, Coal Drops Yard and Gasholder Park for a relaxed half day."
-  - q: "Is it suitable for children or people with limited mobility?"
-    a: "You browse the outdoor shelves on the flat towpath, but getting on board means stepping onto a floating boat with tight aisles. There are no railings at the water's edge, so keep small children close."
-  - q: "Can I walk there along the canal from Camden?"
-    a: "Yes. Follow the Regent's Canal towpath east from Camden Lock for roughly half an hour, passing houseboats and the King's Cross gasholders before you reach Granary Square."
+  - q: How do I get to Word On The Water from King's Cross station?
+    a: Leave King's Cross St Pancras station and walk north up King's Boulevard to Granary Square, about 10 minutes. Take the wide steps down to the Regent's Canal towpath; the barge is moored along the bank there (London N1C 4LW).
+  - q: What are the opening hours?
+    a: It is open 12pm–7pm every day except Christmas Day. It doesn't open in the morning, so plan for the afternoon, and check before you go because hours can change.
+  - q: How long should I spend there?
+    a: Around 30–45 minutes is enough to browse the indoor and outdoor shelves. Combine it with Granary Square, Coal Drops Yard and Gasholder Park for a relaxed half day.
+  - q: Is it suitable for children or people with limited mobility?
+    a: You browse the outdoor shelves on the flat towpath, but getting on board means stepping onto a floating boat with tight aisles. There are no railings at the water's edge, so keep small children close.
+  - q: Can I walk there along the canal from Camden?
+    a: Yes. Follow the Regent's Canal towpath east from Camden Lock for roughly half an hour, passing houseboats and the King's Cross gasholders before you reach Granary Square.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 The shelves start before you reach the boat. Books are set out on the towpath beside the hull, and joggers, cyclists and dog walkers pass between them and the water. Then you step aboard and the shop carries on inside.
@@ -105,7 +106,7 @@ Sitting on the Granary Square steps with a new paperback is a very King's Cross 
 
 ## When to go
 
-The shop opens at 12pm and closes at 7pm, every day of the week. Mornings are therefore out: arriving at 10am finds the boat shut, however nice the towpath looks. Hours on a boat business can change, so check the latest listing before a special trip.
+The shop opens at 12pm and closes at 7pm, every day except Christmas Day. Mornings are therefore out: arriving at 10am finds the boat shut, however nice the towpath looks. Hours on a boat business can change, so check before a special trip.
 
 Weekday afternoons tend to be easier than weekends. King's Cross fills with weekend visitors to Coal Drops Yard, and the towpath gets busier with them. If you can't avoid a Saturday, come soon after noon.
 

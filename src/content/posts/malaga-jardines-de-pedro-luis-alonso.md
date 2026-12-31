@@ -79,7 +79,7 @@ faq:
     a: Yes, the paths are flat gravel and paved, with no steps between the main garden levels.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## What you're looking at
@@ -92,7 +92,7 @@ Behind the garden, the Alcazaba's fortress walls rise up the slope, giving you a
 
 ## Getting there and timing it
 
-The address is C. Guillén Sotelo, 31, in Distrito Centro, directly in front of Málaga's city hall. It's a flat, five-to-ten-minute walk from Plaza de la Marina or the cathedral.
+The address is C. Guillén Sotelo, 31, in Distrito Centro, on the east side of Málaga's city hall. It's a flat, five-to-ten-minute walk from Plaza de la Marina or the cathedral.
 
 The garden never closes; it's open 24 hours every day of the week, though there's no lighting drama at night, just streetlamps and the building floodlights next door.
 
@@ -112,7 +112,7 @@ Because it's unenclosed and free, there's no queue, no ticket booth and no print
 
 ## Making the most of a short visit
 
-Fifteen to twenty minutes covers it properly, longer if you sit by the pond. Bring nothing more than water and sun protection: shade is limited at midday since most trees are young palms rather than broad canopy trees.
+Fifteen to twenty minutes covers it properly, longer if you sit by the pond. Bring nothing more than water and sun protection: shade is limited at midday.
 
 Photographers do best in the first two hours after sunrise, when the rose colors read clearly and the path gravel isn't yet scuffed by foot traffic. Pair the visit with the adjacent Paseo del Parque, a much longer botanical promenade running parallel to the port, so you're not backtracking.
 

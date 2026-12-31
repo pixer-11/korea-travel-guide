@@ -55,20 +55,21 @@ place:
 tags:
   - "york"
   - "trendy cafe"
-quickAnswer: "Rise. is a brunch restaurant at 44 Fossgate in York city centre, a short walk from the Shambles and the Merchant Adventurers' Hall. It opens at 8am on weekdays and 9am at weekends, and closes at 5pm every day. Visit between 4pm and 5pm for the quietest tables, and avoid weekend mornings from 9am to 3pm, when it is at its busiest."
+quickAnswer: Rise. is a brunch restaurant at 44 Fossgate in York city centre, a short walk from the Shambles and the Merchant Adventurers' Hall. It opens at 8am on weekdays and 9am at weekends, and closes at 5pm every day. It is quietest between 4pm and 5pm, but food is only served until 4pm. Weekends from 9am to 3pm are the busiest.
 faq:
-  - q: "When is the quietest time to visit Rise. in York?"
-    a: "Between 4pm and 5pm, on both weekdays and weekends. It closes at 5pm, so arrive soon after 4pm to have time to eat."
-  - q: "When is Rise. busiest?"
-    a: "Weekends between 9am and 3pm. If you can only go on a Saturday or Sunday, aim for the late afternoon instead."
-  - q: "What are Rise.'s opening hours?"
-    a: "8am to 5pm Monday to Friday, and 9am to 5pm on Saturday and Sunday. It is open seven days a week, but check before visiting on bank holidays."
-  - q: "How do I get to Rise. from York station?"
-    a: "It is at 44 Fossgate, roughly a 15 to 20 minute walk. Cross the River Ouse into the centre, head for Pavement near the Shambles, and turn onto Fossgate."
-  - q: "What is near Rise. on Fossgate?"
-    a: "The Merchant Adventurers' Hall is on the same street. The Shambles, Jorvik Viking Centre and Clifford's Tower are all a short walk away, and Foss Bridge leads on into Walmgate."
+  - q: When is the quietest time to visit Rise. in York?
+    a: Between 4pm and 5pm, on both weekdays and weekends. It closes at 5pm and food is served until 4pm, so come before 4pm if you want to eat.
+  - q: When is Rise. busiest?
+    a: Weekends between 9am and 3pm. If you can only go on a Saturday or Sunday, aim for soon after 3pm instead.
+  - q: What are Rise.'s opening hours?
+    a: 8am to 5pm Monday to Friday, and 9am to 5pm on Saturday and Sunday. It is open seven days a week, but check before visiting on bank holidays.
+  - q: How do I get to Rise. from York station?
+    a: It is at 44 Fossgate, roughly a 15 to 20 minute walk. Cross the River Ouse into the centre, head for Pavement near the Shambles, and turn onto Fossgate.
+  - q: What is near Rise. on Fossgate?
+    a: The Merchant Adventurers' Hall is on the same street. The Shambles, Jorvik Viking Centre and Clifford's Tower are all a short walk away, and Foss Bridge leads on into Walmgate.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Fossgate at the start of the day
@@ -94,11 +95,11 @@ York's compact centre makes this easy. Most of the walk is through pedestrian-fr
 
 Fossgate is one-way and narrow. Keep an eye out for delivery vans in the morning.
 
-## A quiet late lunch or coffee
+## A quiet coffee late in the day
 
 Here is the most useful thing to know about Rise. Its quietest hour is the last one. Between 4pm and 5pm, on weekdays and at weekends alike, it is at its calmest. Most brunch places quieten down in mid-morning; this one quietens before closing.
 
-Use that hour on purpose. It makes a late lunch after a day at the Minster or the city walls, or a slow coffee before you head for the train. Just remember the doors close at 5pm every day, so arriving at 4:50pm leaves you no time at all. Aim for just after 4pm.
+Use that hour on purpose. It suits a slow coffee after a day at the Minster or the city walls, though food stops at 4pm. Just remember the doors close at 5pm every day, so arriving at 4:50pm leaves you no time at all. Aim for just after 4pm.
 
 The opposite end matters too. On weekends, avoid 9am to 3pm, because that is when Rise. is at its busiest. A Saturday or Sunday at 11am is exactly when everyone else in York wants brunch.
 
@@ -118,13 +119,13 @@ If you arrive at a full weekend room, don't hover in the doorway of a narrow sho
 
 Fossgate puts you close to several of York's best sights. A brunch here can anchor a whole morning or afternoon on foot.
 
-- **Merchant Adventurers' Hall:** a medieval guildhall with its own entrance off Fossgate, and one of the finest timber-framed buildings in the country. It is the obvious next stop.
+- **Merchant Adventurers' Hall:** a medieval guildhall with its own entrance off Fossgate, and one of the finest timber-framed buildings in the country. It is the obvious next stop, though it is closed for the winter and reopens on 18 January 2027.
 - **Foss Bridge and Walmgate:** cross the River Foss at the bottom of the street and carry on into Walmgate, a quieter, less-visited stretch of the old city.
 - **The Shambles:** York's overhanging medieval shopping street is minutes away. It is at its most crowded around the middle of the day.
 - **Jorvik Viking Centre:** in Coppergate, a short walk south-west, on the site where York's Viking-age remains were excavated.
 - **Clifford's Tower:** the stone keep on its mound beyond Coppergate, with views back over the rooftops.
 
-If you are saving Rise. for the quiet 4pm hour, do it the other way round. Spend the day at these sights and finish on Fossgate.
+If you only want a coffee in the quiet 4pm hour, do it the other way round. Spend the day at these sights and finish on Fossgate.
 
 ## Planning around the hours
 
@@ -133,4 +134,4 @@ The timetable is simple, but it catches people out.
 - **Monday to Friday:** 8am to 5pm.
 - **Saturday and Sunday:** 9am to 5pm.
 
-There is no closed day in the weekly schedule, which is handy for short weekend trips to York. Bank holidays can change things, so check before you go. In practice: come early on a weekday, or late on any day. Avoid the weekend middle stretch unless you don't mind waiting.
+There is no closed day in the weekly schedule, which is handy for short weekend trips to York. Bank holidays can change things, so check before you go. In practice: come early on a weekday for a meal, or late on any day for a quiet coffee. Avoid the weekend middle stretch unless you don't mind waiting.

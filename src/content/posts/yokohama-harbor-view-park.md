@@ -72,7 +72,7 @@ place:
 tags:
   - yokohama
   - park
-quickAnswer: Harbor View Park (Minato no Mieru Oka Koen) sits on the Yamate bluff in Naka Ward, Yokohama, above the Motomachi district. It's open 24 hours and free, with the best light for the bay view and rose garden in early morning or after 8pm on weekdays, when it's quietest. Weekends from 9am to 6pm draw the heaviest crowds, especially when the roses are at their best, from mid-May to mid-June and mid-October to mid-November.
+quickAnswer: Harbor View Park (Minato no Mieru Oka Koen) sits on the Yamate bluff in Naka Ward, Yokohama, above the Motomachi district. It's open 24 hours and free. It's quietest after 8pm on weekdays, but come in daylight for the rose garden. Weekends from 9am to 6pm draw the heaviest crowds, especially when the roses are at their best, from mid-May to mid-June and mid-October to mid-November.
 faq:
   - q: How do I get to Harbor View Park?
     a: Walk about 5 minutes from Motomachi-Chukagai Station (exit 6) on the Minatomirai Line, or about 20 minutes from Ishikawachō Station on the JR Negishi Line.

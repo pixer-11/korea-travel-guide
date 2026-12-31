@@ -46,7 +46,7 @@ tags:
 quickAnswer: Somsak is a high-concept Isaan (northeastern Thai) restaurant in Ekkamai, Bangkok, from the team behind Fatboy Izakaya, built around a kitschy backstory of a fictional Bangkok taxi driver who made a fortune in Scotland. Go for the theatrical decor and loud, celebratory take on regional Thai dishes rather than quiet dining. Expect a bar-club energy, especially after 9pm. Book ahead if possible and confirm current hours, as details for newly opened trending spots shift fast.
 faq:
   - q: How do I get to Somsak in Bangkok?
-    a: Take the BTS Sukhumvit Line to Ekkamai Station, then a short taxi, motorbike taxi, or ride-share into the sois off Ekkamai Road (Sukhumvit Soi 63), since the restaurant sits within the neighborhood's soi network rather than on the main road itself.
+    a: Take the BTS Sukhumvit Line to Ekkamai Station. The restaurant is on the ground floor of Ekkamai Corner at 1319 Sukhumvit Road, on the main road itself rather than down a side soi.
   - q: Do I need a reservation?
     a: As a trending, buzzy restaurant in a popular nightlife district, booking ahead is recommended, especially Thursday to Saturday nights. Confirm reservation options and current availability directly before your visit.
   - q: What kind of food does Somsak serve?
@@ -57,7 +57,7 @@ faq:
     a: Not really. It's designed as a high-energy, celebratory experience best suited to groups. Confirm hours and menu details ahead of time since specifics can change for a newly opened venue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Somsak stands out
@@ -68,9 +68,9 @@ The result is a restaurant that leans into kitsch (think eclectic, story-driven 
 
 ## Where it is and getting there
 
-Somsak is located in Ekkamai, one of Bangkok's trendiest districts for nightlife and dining, sitting alongside Thonglor as the epicenter of the city's after-dark scene. Ekkamai is best reached via the BTS Sukhumvit Line, getting off at Ekkamai Station and taking a short taxi, motorbike taxi, or ride-share from there, since much of the neighborhood's best dining is tucked along Sukhumvit Soi 63 (Ekkamai Road) and its side sois rather than directly on the main strip.
+Somsak is located in Ekkamai, one of Bangkok's trendiest districts for nightlife and dining, sitting alongside Thonglor as the epicenter of the city's after-dark scene. Take the BTS Sukhumvit Line to Ekkamai Station. Somsak itself is on the ground floor of Ekkamai Corner on Sukhumvit Road, not down one of the side sois.
 
-Given the area's soi (side-street) layout, it's worth using a map pin or ride-hailing app rather than trying to walk from the BTS in Bangkok's heat.
+Set your map pin to the Ekkamai Corner building before you head out.
 
 ## What to expect on the plate
 

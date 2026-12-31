@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yeosu-ungcheon-beach-park
-srcHash: '83d7ff02e97b'
+srcHash: '3917570b6ff8'
 title: 'Parque de la Playa de Ungcheon: guía de viaje de Yeosu (4.4★)'
 description: 'En el barrio de Sijeon-dong, en Yeosu, el Parque de la Playa de Ungcheon ofrece una franja costera larga y despejada que conviene recorrer a primera hora: entre las 7 y las 8 de la mañana reina la calma, tanto entre semana como en fin de semana. 4.4★ (2,094 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En el barrio de Sijeon-dong, en Yeosu, el Parque de la Playa de Ungcheon (Ungcheon Beach Park) ofrece una franja costera larga y despejada que conviene recorrer a primera hora: entre las 7 y las 8 de la mañana reina la calma, tanto entre semana como en fin de semana. Abre las 24 horas todos los días. Los fines de semana, sin embargo, hay mucha gente de 11 de la mañana a 10 de la noche, así que para estar a sus anchas lo mejor es madrugar o ir ya de noche. Merece la pena por su paseo llano junto al agua, por las vistas al mar y por lo fácil que resulta llegar desde el centro de Yeosu.'
@@ -20,15 +20,15 @@ faq:
 
 Al doblar una curva cerca de Yeulmaru-ro, la carretera se abre de pronto ante un amplio frente marítimo. Un paseo pavimentado discurre paralelo a la orilla y ofrece una amplitud horizontal poco habitual en una ciudad tan encajada entre colinas como Yeosu. El Parque de la Playa de Ungcheon (Ungcheon Beach Park) no es una playa espectacular de postal, sino un tramo de costa al servicio de los vecinos. Precisamente por eso merece un paseo sin prisas por la mañana.
 
-En la franja que deja la marea abundan más el fango y las rocas que la arena fina. Pero los vecinos tampoco vienen a bañarse: vienen a pasear al perro, a correr antes de ir a trabajar o a sentarse en un banco con un café mientras ven pasar los barcos frente a la costa. Con 4.4 estrellas en más de 2,000 reseñas, está claro que es un rincón muy querido de la vida cotidiana de la ciudad y no un decorado para turistas.
+La orilla es aquí una playa artificial de arena fina con una tarima de madera, y los vecinos también usan el parque para pasear al perro, a correr antes de ir a trabajar o a sentarse en un banco con un café mientras ven pasar los barcos frente a la costa. Con 4.4 estrellas en más de 2,000 reseñas, está claro que es un rincón muy querido de la vida cotidiana de la ciudad y no un decorado para turistas.
 
 ## Qué encontrará realmente
 
 El parque es, en esencia, una larga franja verde entre la carretera y el mar, recorrida por un camino pavimentado apto para caminar, correr o pedalear tranquilamente. Cada cierto trecho hay bancos y zonas de descanso a la sombra, de modo que cada cual camina lo que le apetece.
 
-- Un paseo llano y casi todo a la sombra junto al agua
+- Un paseo llano junto al agua, con pinos cerca
 - Explanadas de césped donde las familias extienden sus esterillas los fines de semana
-- Vistas al mar, con el puerto al fondo y barcos pesqueros que pasan
+- Vistas al mar sobre la bahía de Gamak, con barcos pesqueros que pasan
 - Aseos públicos y servicios básicos a lo largo del camino
 
 No hay control de acceso ni horario fijo. Como abre las 24 horas todos los días, puede incluirlo en su carrera matinal o en su paseo vespertino sin preocuparse por la hora de cierre.
@@ -43,7 +43,7 @@ Si busca espacio para respirar a gusto y hacer fotos sin gente en cada encuadre,
 
 ## Cómo llegar y orientarse
 
-El Parque de la Playa de Ungcheon se encuentra en Sijeon-dong, en la parte oriental de Yeosu, a lo largo de Yeulmaru-ro. Desde el centro de Yeosu y desde la estación Yeosu Expo (Yeosu Expo Station) se llega fácilmente en taxi o en autobús urbano. Tampoco hay que buscar ninguna entrada, porque el parque se extiende a cielo abierto junto a la propia carretera.
+El Parque de la Playa de Ungcheon se encuentra en la zona de Ungcheon, en Sijeon-dong, frente a la bahía de Gamak, a lo largo de Yeulmaru-ro. Desde el centro de Yeosu y desde la estación Yeosu Expo (Yeosu Expo Station) se llega fácilmente en taxi o en autobús urbano. Tampoco hay que buscar ninguna entrada, porque el parque se extiende a cielo abierto junto a la propia carretera.
 
 Para recorrerlo de punta a punta con calma, calcule de 30 a 60 minutos, y algo más si piensa sentarse, hacer un pícnic o contemplar la puesta de sol. Si quiere dedicar media jornada a las vistas del puerto, encaja de forma natural con otras paradas de la costa de Yeosu.
 
@@ -54,7 +54,7 @@ Los vecinos no lo consideran un lugar turístico, sino una parte más de su día
 - Si busca la versión tranquila y sin aglomeraciones que disfrutan los vecinos entre semana, llegue temprano
 - Lleve calzado cómodo para caminar: el paseo es largo y casi todo llano, pero a mediodía el sol aprieta
 - Traiga agua y algo de comer, porque dentro del parque las opciones son escasas
-- No lo tome por una playa de baño; se presta más a caminar, sentarse y contemplar el mar
+- En pleno verano, traiga bañador: la playa de arena abre al baño aproximadamente desde mediados de julio hasta finales de agosto, de 10:00 a 19:00
 - Los fines de semana, cuente con auténticas multitudes desde media mañana hasta la noche, sobre todo de familias y grupos
 
 El error más habitual entre los visitantes es presentarse a mediodía esperando un rincón costero tranquilo. Los fines de semana es un punto de encuentro muy popular entre los vecinos, y le tocará compartir el camino con muchísima gente. Organícese en función de ello en lugar de resistirse, y el parque le dará justo lo que promete: brisa marina, paseos cómodos y una auténtica muestra de la vida cotidiana de Yeosu.

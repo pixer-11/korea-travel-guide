@@ -71,7 +71,7 @@ faq:
       plaza with its mulberry trees and teahouses is roughly 15 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2027-01-01'
 ---
 ## What you're looking at
 
@@ -83,7 +83,7 @@ The courtyard is ringed by a colonnade carrying many small domes, each one light
 
 The mosque is one piece of the Po-i-Kalyan ensemble, on Khodja Nurobobod Street in central Bukhara. The 47-metre Kalyan Minaret stands right next to it, the structure Genghis Khan reportedly spared for its beauty. Directly opposite is the Mir-i-Arab Madrasa, still a working Islamic school.
 
-- Kalyan Minaret: climb-adjacent landmark, same courtyard
+- Kalyan Minaret: stands at the southeastern corner of the mosque, joined to its roof by an arched footbridge
 - Mir-i-Arab Madrasa: facing entrance, active seminary, exterior viewing only
 - Ark of Bukhara fortress: roughly 10-minute walk northwest
 - Lyab-i Hauz plaza: about 15 minutes on foot, good spot to end the walk

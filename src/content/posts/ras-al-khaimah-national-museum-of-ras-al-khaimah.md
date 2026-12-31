@@ -47,7 +47,7 @@ quickAnswer: >-
   yet turned the stone walls into an oven.
 faq:
   - q: What are the opening hours?
-    a: Tuesday to Sunday, 8:00 AM to 6:00 PM. It's closed all day Monday.
+    a: Tuesday to Sunday, 8:00 AM to 6:00 PM, with last entry at 5:30 PM. It's closed all day Monday and on the first day of Eid.
   - q: How long should I plan to spend there?
     a: Most visitors need 45–60 minutes to walk the courtyard and galleries at a comfortable pace.
   - q: How do I get to the museum?
@@ -58,7 +58,7 @@ faq:
     a: Yes, it's compact enough for a focused 45-minute visit and pairs well with a walk through the nearby Old Town souq or creek area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-07'
+updatedDate: '2027-01-01'
 ---
 
 You spot the fort before you spot the sign. A squat, sand-coloured tower with crenellated edges rises over Old Town's low rooftops, looking less like a museum and more like what it actually is, a fortified palace that housed the ruling Al Qawasim family until the 1960s.

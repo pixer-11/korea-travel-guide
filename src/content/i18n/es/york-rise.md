@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: york-rise
-srcHash: 'fd58d3d1040a'
+srcHash: '0107f1d6f054'
 title: 'Rise.: guía de viaje de York (4.7★)'
 description: En el 44 de Fossgate, en pleno centro de York, se encuentra Rise., un restaurante de brunch a pocos pasos de los Shambles y del Merchant Adventurers' Hall. Con 4.7★ y 1,044 reseñas, aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: En el 44 de Fossgate, en pleno centro de York, se encuentra Rise., un restaurante de brunch a pocos pasos de los Shambles y del Merchant Adventurers' Hall. Abre a las 8am entre semana y a las 9am los fines de semana, y cierra todos los días a las 5pm. Las mesas más tranquilas se consiguen entre las 4pm y las 5pm. Conviene evitar las mañanas de fin de semana, de 9am a 3pm, que es cuando más gente hay.
+quickAnswer: En el 44 de Fossgate, en pleno centro de York, se encuentra Rise., un restaurante de brunch a pocos pasos de los Shambles y del Merchant Adventurers' Hall. Abre a las 8am entre semana y a las 9am los fines de semana, y cierra todos los días a las 5pm. La hora más tranquila es de 4pm a 5pm, pero la comida solo se sirve hasta las 4pm. Los fines de semana, de 9am a 3pm, es cuando más gente hay.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir a Rise. en York?
-    a: La franja de 4pm a 5pm, tanto entre semana como los fines de semana. Como cierra a las 5pm, le conviene llegar poco después de las 4pm para comer sin prisas.
+    a: La franja de 4pm a 5pm, tanto entre semana como los fines de semana. Como cierra a las 5pm y la comida se sirve hasta las 4pm, vaya antes de las 4pm si quiere comer.
   - q: ¿Cuándo hay más gente en Rise.?
-    a: Los fines de semana, entre las 9am y las 3pm. Si solo puede ir un sábado o un domingo, mejor resérvelo para última hora de la tarde.
+    a: Los fines de semana, entre las 9am y las 3pm. Si solo puede ir un sábado o un domingo, mejor vaya poco después de las 3pm.
   - q: ¿Qué horario tiene Rise.?
     a: De lunes a viernes abre de 8am a 5pm, y los sábados y domingos, de 9am a 5pm. Aunque abre los siete días de la semana, compruebe el horario antes de ir si es festivo.
   - q: ¿Cómo se llega a Rise. desde la estación de York?
@@ -41,11 +41,11 @@ Al ser tan compacto el centro de York, llegar resulta sencillo. Casi todo el rec
 
 Fossgate es una calle estrecha de sentido único. Por la mañana, tenga cuidado con las furgonetas de reparto.
 
-## Un almuerzo tardío o un café sin prisas
+## Un café tranquilo a última hora
 
 Esto es lo más útil que debe saber sobre Rise.: su hora más tranquila es la última. De 4pm a 5pm, tanto entre semana como en fin de semana, el local está en su momento de mayor calma. En la mayoría de los locales de brunch la afluencia baja a media mañana, pero en este ocurre justo antes del cierre.
 
-Aproveche esa hora a propósito. Le servirá para una comida tardía después de visitar la catedral o recorrer las murallas, o para tomarse un café con calma antes de ir a coger el tren. Eso sí, tenga presente que cierra todos los días a las 5pm: si llega a las 4:50pm, no le dará tiempo a nada. Lo ideal es llegar poco después de las 4pm.
+Aproveche esa hora a propósito. Viene bien para tomarse un café con calma después de un día visitando la catedral o las murallas, aunque la comida termina a las 4pm. Eso sí, tenga presente que cierra todos los días a las 5pm: si llega a las 4:50pm, no le dará tiempo a nada. Lo ideal es llegar poco después de las 4pm.
 
 El otro extremo de la jornada también cuenta. Los fines de semana, evite la franja de 9am a 3pm, que es cuando Rise. registra más afluencia. Un sábado o un domingo a las 11am, medio York quiere salir a tomar el brunch.
 
@@ -65,13 +65,13 @@ Si llega un fin de semana y el local está lleno, no se quede esperando en la pu
 
 Desde Fossgate tiene a mano varios de los mejores monumentos de York. Un brunch aquí puede servir de punto de partida para toda una mañana o una tarde a pie.
 
-- **Merchant Adventurers' Hall:** esta casa gremial medieval, con entrada propia desde Fossgate, es uno de los edificios de entramado de madera más bellos del país. Es la siguiente parada evidente.
+- **Merchant Adventurers' Hall:** esta casa gremial medieval, con entrada propia desde Fossgate, es uno de los edificios de entramado de madera más bellos del país. Es la siguiente parada evidente, aunque está cerrada por el invierno y reabre el 18 de enero de 2027.
 - **Foss Bridge y Walmgate:** al final de la calle, cruce el río Foss y continúe hasta Walmgate, un tramo del casco antiguo más tranquilo y menos visitado.
 - **Los Shambles:** a pocos minutos se encuentra esta calle comercial medieval de York, con sus fachadas voladizas. Hacia el mediodía es cuando más gente la recorre.
 - **Jorvik Viking Centre:** se encuentra en Coppergate, a un breve paseo hacia el suroeste, en el mismo lugar donde se excavaron los restos de la York vikinga.
 - **Clifford's Tower:** pasado Coppergate, esta torre de piedra se alza sobre su montículo y ofrece vistas de los tejados de la ciudad.
 
-Si prefiere reservar Rise. para la tranquila franja de las 4pm, invierta el orden: dedique el día a estos lugares y termine en Fossgate.
+Si solo quiere un café en la tranquila franja de las 4pm, invierta el orden: dedique el día a estos lugares y termine en Fossgate.
 
 ## Organícese según el horario
 
@@ -80,4 +80,4 @@ El horario es sencillo, pero pilla desprevenido a más de uno.
 - **De lunes a viernes:** de 8am a 5pm.
 - **Sábados y domingos:** de 9am a 5pm.
 
-No cierra ningún día de la semana, algo muy práctico para quien visita York en una escapada corta de fin de semana. Los festivos pueden alterar el horario, así que compruébelo antes de ir. En resumen: vaya temprano un día laborable o a última hora cualquier día. Evite la franja central del fin de semana, salvo que no le importe esperar.
+No cierra ningún día de la semana, algo muy práctico para quien visita York en una escapada corta de fin de semana. Los festivos pueden alterar el horario, así que compruébelo antes de ir. En resumen: vaya temprano un día laborable para comer, o a última hora cualquier día para un café tranquilo. Evite la franja central del fin de semana, salvo que no le importe esperar.

@@ -1,6 +1,6 @@
 ---
 title: "Lost in the Lanes: Where to Eat in Brighton (4.6★)"
-description: Lost in the Lanes is a minimalist, mid-range café on Nile Street in Brighton's Lanes, serving wholesome breakfasts, lunches and take-outs from 9am every day. 4.6★ (1,342 reviews). What visitors say, hours, and tips.
+description: Lost in the Lanes is a minimalist, mid-range café on Nile Street in Brighton's Lanes, serving wholesome breakfasts, lunches and take-outs from 9am. 4.6★ (1,342 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Brighton"
 category: "restaurant"
@@ -62,20 +62,21 @@ place:
 tags:
   - "brighton"
   - "local restaurant"
-quickAnswer: "Lost in the Lanes is a minimalist, mid-range café on Nile Street in Brighton's Lanes, serving wholesome breakfasts, lunches and take-outs from 9am every day. It stays open until 11pm Thursday to Saturday, and the calmest weekday slot is 5pm–6pm on those late Thursday and Friday evenings. On weekends, avoid 11am–9pm and come for breakfast at 9am."
+quickAnswer: Lost in the Lanes is a minimalist, mid-range café on Nile Street in Brighton's Lanes, serving wholesome breakfasts, lunches and take-outs from 9am. It closes for about a week in early January (4 to 10 January in 2027). It stays open until 11pm Thursday to Saturday, and the calmest weekday slot is 5pm–6pm on those late Thursday and Friday evenings. On weekends, avoid 11am–9pm and come for breakfast at 9am.
 faq:
-  - q: "When is the quietest time to visit Lost in the Lanes?"
-    a: "On weekdays it's quietest 5pm–6pm, which only applies on Thursday and Friday because it closes at 5pm on other weekdays. On weekends, avoid 11am–4pm and 5pm–9pm, the busiest periods, and arrive at 9am opening instead."
-  - q: "Is Lost in the Lanes open for dinner?"
-    a: "Yes, but only Thursday, Friday and Saturday, when it stays open until 11pm. Monday to Wednesday and Sunday it closes at 5pm."
-  - q: "How do I get to Lost in the Lanes from Brighton station?"
-    a: "It's about a 15-minute downhill walk. Head south via Queen's Road and West Street into The Lanes, then find Nile Street. The address is 10 Nile St, BN1 1HW."
-  - q: "Can I get food to take away?"
-    a: "Yes. The café serves take-outs alongside breakfast and lunch, and the Pavilion Gardens are a short walk away if you want somewhere to eat outside."
-  - q: "What else is nearby?"
-    a: "The Royal Pavilion, Brighton Square, the North Laine shops and Brighton Palace Pier are all within easy walking distance."
+  - q: When is the quietest time to visit Lost in the Lanes?
+    a: On weekdays it's quietest 5pm–6pm, which only applies on Thursday and Friday because it closes at 5pm on other weekdays. On weekends, avoid 11am–4pm and 5pm–9pm, the busiest periods, and arrive at 9am opening instead.
+  - q: Is Lost in the Lanes open for dinner?
+    a: Yes, but only Thursday, Friday and Saturday, when it stays open until 11pm and the kitchen serves until 9.30pm. Monday to Wednesday and Sunday it closes at 5pm.
+  - q: How do I get to Lost in the Lanes from Brighton station?
+    a: It's about a 15-minute downhill walk. Head south via Queen's Road and West Street into The Lanes, then find Nile Street. The address is 10 Nile St, BN1 1HW.
+  - q: Can I get food to take away?
+    a: Yes. The café serves take-outs alongside breakfast and lunch, and the Pavilion Gardens are a short walk away if you want somewhere to eat outside (restoration works are planned there from January to December 2027).
+  - q: What else is nearby?
+    a: The Royal Pavilion, Brighton Square, the North Laine shops and Brighton Palace Pier are all within easy walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A side street off the Lanes
 
@@ -85,12 +86,12 @@ Because it's tucked off the main shopping streets, it can feel like a quieter fi
 
 ## What the day looks like here
 
-It opens at 9am every day, but closing times change through the week:
+It opens at 9am, apart from a break of about a week in early January (4 to 10 January in 2027), but closing times change through the week:
 
 - **Monday to Wednesday and Sunday:** 9am to 5pm
 - **Thursday to Saturday:** 9am to 11pm
 
-On early-close days, plan for breakfast or lunch. A late-afternoon drop-in after 5pm on a Monday will find the door locked. Thursday, Friday and Saturday are the evenings to come. Those late hours make it a dinner option in a part of town where many daytime cafés shut early.
+On early-close days, plan for breakfast or lunch, since the daytime kitchen stops at 3pm. A late-afternoon drop-in after 5pm on a Monday will find the door locked. Thursday, Friday and Saturday are the evenings to come. On those nights the kitchen serves until 9.30pm, which makes it a dinner option in a part of town where many daytime cafés shut early.
 
 Prices are mid-range. Current prices are on the menu at the counter and table, so check them there rather than trusting third-party listings.
 
@@ -106,8 +107,8 @@ A few habits make the visit smoother:
 
 - **Pay by card.** Contactless card and phone payments are standard in Brighton cafés, so you rarely need cash.
 - **Tipping is optional.** Check the bill first. Some UK restaurants add a discretionary service charge, and if there isn't one, leaving about 10% for table service is normal.
-- **Take-out is an option.** If every table is full, order to go and walk five minutes to the Pavilion Gardens to eat.
-- **Booking:** if you're coming for a Friday or Saturday evening, check the café's own channels to see whether it takes reservations.
+- **Take-out is an option.** If every table is full, order to go and walk five minutes to the Pavilion Gardens to eat, bearing in mind the restoration works planned there during 2027.
+- **Booking:** the café takes reservations and recommends booking ahead, so do that for a Friday or Saturday evening. It also keeps a few tables for walk-ins.
 
 **Getting there:** from Brighton station, walk south down Queen's Road and West Street, then turn into The Lanes. It takes about 15 minutes, all downhill. Parking in the centre is limited and expensive. The Churchill Square car parks are the nearest large ones, but arriving by train or on the city's buses is easier.
 

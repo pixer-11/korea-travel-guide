@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: yokohama-harbor-view-park
-srcHash: '2447175b6365'
+srcHash: 'c175510338ca'
 title: 'Harbor View Park: guía de viaje de Yokohama (4,4★)'
 description: 'Harbor View Park (Minato no Mieru Oka Koen) se alza sobre el acantilado de Yamate, en el distrito de Naka, Yokohama, con vistas al barrio de Motomachi. 4,4★ (1.939 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Harbor View Park (Minato no Mieru Oka Koen) se alza sobre el acantilado de Yamate, en el distrito de Naka, Yokohama, con vistas al barrio de Motomachi. Está abierto las 24 horas y la entrada es gratuita. La mejor luz para contemplar la bahía y el jardín de rosas se da a primera hora de la mañana o después de las 20:00 los días de semana, cuando hay menos gente. Los fines de semana, de 9:00 a 18:00, se concentra la mayor afluencia, sobre todo cuando las rosas están en su mejor momento, de mediados de mayo a mediados de junio y de mediados de octubre a mediados de noviembre.
+quickAnswer: Harbor View Park (Minato no Mieru Oka Koen) se alza sobre el acantilado de Yamate, en el distrito de Naka, Yokohama, con vistas al barrio de Motomachi. Está abierto las 24 horas y la entrada es gratuita. Cuando menos gente hay es después de las 20:00 los días de semana, aunque para ver el jardín de rosas conviene ir de día. Los fines de semana, de 9:00 a 18:00, se concentra la mayor afluencia, sobre todo cuando las rosas están en su mejor momento, de mediados de mayo a mediados de junio y de mediados de octubre a mediados de noviembre.
 faq:
   - q: ¿Cómo se llega a Harbor View Park?
     a: Caminando unos 5 minutos desde la salida 6 de la estación Motomachi-Chukagai, en la línea Minatomirai, o unos 20 minutos desde la estación de Ishikawachō, en la línea JR Negishi.

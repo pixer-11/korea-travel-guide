@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-hill-of-content-bookshop
-srcHash: '27fae6602617'
+srcHash: '76cd3fc6eae1'
 title: 'Hill of Content Bookshop: guía de viaje de Melbourne (4.8★)'
 description: 'En el tranquilo extremo oriental del distrito central de Melbourne, en Shop 1/32 Bourke St, se encuentra Hill of Content Bookshop, una librería generalista de corte tradicional a pocos pasos de la estación Parliament y del Princess Theatre. Valoración de 4.8★ (415 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Hill of Content Bookshop es una librería generalista de corte tradicional situada en Shop 1/32 Bourke St, en el tranquilo extremo oriental del distrito central de Melbourne y a pocos pasos de la estación Parliament y del Princess Theatre. Merece la visita por sus libreros, que conocen muy bien el oficio, y por unas estanterías donde caben todos los géneros. De jueves a sábado cierra a las 8pm, de modo que puede curiosear antes de ir al teatro o de salir a cenar.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a Hill of Content Bookshop?
     a: En tren, hasta la estación Parliament del City Loop. Desde la salida de Spring Street, baje un par de minutos por Bourke Street hasta el número 32. Por Bourke Street circulan también los tranvías 86 y 96, y la librería se encuentra dentro de la zona de tranvía gratuito (Free Tram Zone) del distrito central.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de lunes a miércoles de 10am a 7pm, de jueves a sábado de 10am a 8pm y los domingos de 11am a 6pm. Como los horarios pueden variar, conviene comprobarlos antes de ir.
+    a: Abre de lunes a miércoles de 10am a 7pm, de jueves a sábado de 10am a 8pm y los domingos de 11am a 6pm. La librería cierra los días festivos y los horarios pueden variar, así que conviene comprobarlos antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 30 y 60 minutos, o algo más si quiere que los libreros le hagan recomendaciones.
   - q: ¿Qué hay cerca?

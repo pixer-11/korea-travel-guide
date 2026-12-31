@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hobart-mawson-s-huts-replica-museum
-srcHash: '99a6c6bde733'
+srcHash: 'd1d23cb1c278'
 title: 'Museo Réplica de las Cabañas de Mawson: guía de viaje de Hobart (4.7★)'
 description: En pleno puerto de Hobart, en la esquina de Morrison Street y Argyle Street, se encuentra el Museo Réplica de las Cabañas de Mawson. Con 4.7★ (670 reseñas), le contamos qué opinan los visitantes, cuál es el horario y le damos algunos consejos.
-quickAnswer: En pleno puerto de Hobart, en la esquina de Morrison Street y Argyle Street, se encuentra el Museo Réplica de las Cabañas de Mawson (Mawson's Huts Replica Museum). Reproduce a escala real la cabaña donde vivieron los miembros de la expedición antártica de Douglas Mawson entre 1911 y 1914, y abre todos los días de 10am a 5pm. Basta con dedicarle entre 45 minutos y una hora. Después puede seguir a pie hasta Constitution Dock o Salamanca Place.
+quickAnswer: En pleno puerto de Hobart, en la esquina de Morrison Street y Argyle Street, se encuentra el Museo Réplica de las Cabañas de Mawson (Mawson's Huts Replica Museum). Reproduce a escala real la cabaña donde vivieron los miembros de la expedición antártica de Douglas Mawson entre 1911 y 1914, y abre todos los días excepto el Viernes Santo, el Día de Anzac y Navidad, con un horario más corto de mayo a agosto. Basta con dedicarle entre 45 minutos y una hora. Después puede seguir a pie hasta Constitution Dock o Salamanca Place.
 faq:
   - q: ¿Dónde se encuentra exactamente el Museo Réplica de las Cabañas de Mawson?
     a: Está en el puerto de Hobart, en la esquina de Morrison Street y Argyle Street. Queda junto a Constitution Dock, y Salamanca Place y el TMAG están a pocos minutos a pie.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días, fines de semana incluidos, de 10am a 5pm. Conviene llegar hacia las 4pm para disponer de tiempo suficiente en el interior.
+    a: 'De septiembre a abril abre todos los días de 10am a 5pm. De mayo a agosto cierra antes: a las 3pm entre semana y a las 4pm los fines de semana. Cierra el Viernes Santo, el Día de Anzac y el día de Navidad. Conviene llegar al menos una hora antes del cierre para disponer de tiempo suficiente en el interior.'
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 45 minutos y una hora. Como la réplica de la cabaña es pequeña, resulta fácil combinar la visita con un paseo por el puerto o con el Museo y Galería de Arte de Tasmania.
   - q: ¿Por qué está la réplica en Hobart?
@@ -47,7 +47,7 @@ Hobart sigue siendo una puerta de entrada activa a la Antártida, y en este mism
 
 ## Cuándo visitarlo durante un paseo por el puerto
 
-Abre de 10am a 5pm todos los días de la semana, con el mismo horario los fines de semana. Dado que la cabaña es pequeña, procure llegar antes de las 4pm: así tendrá tiempo de ver la exposición sin prisas a la hora del cierre.
+De septiembre a abril abre todos los días de 10am a 5pm. De mayo a agosto cierra antes: a las 3pm entre semana y a las 4pm los fines de semana. Dado que la cabaña es pequeña, procure llegar al menos una hora antes del cierre: así tendrá tiempo de ver la exposición sin sentir que lo apuran para salir.
 
 Es una de las paradas más tranquilas del puerto y resulta fácil intercalarla entre planes de mayor envergadura. Los sábados por la mañana, el mercado de Salamanca atrae a mucha gente a la zona. Para encontrar la cabaña más tranquila, venga temprano, cerca de la apertura de las 10am, o bien por la tarde, una vez terminado el mercado.
 

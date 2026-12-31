@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: bangkok-somsak
-srcHash: '873e2baac479'
+srcHash: '19f2d948873b'
 title: 曼谷 Somsak 餐厅探店指南
 description: 泰国曼谷的 Somsak——一家新晋热门餐厅：它是什么、位于何处，以及如何前往游览。
 quickAnswer: Somsak 是位于曼谷 Ekkamai（艾卡迈）的一家概念感十足的伊善（泰国东北部）餐厅，出自 Fatboy Izakaya 团队之手，围绕一个杜撰的曼谷出租车司机在苏格兰发迹致富的猎奇故事而打造。来这里是为了体验其戏剧化的装潢和热闹张扬的泰国地方菜演绎，而非安静用餐。这里更像酒吧俱乐部的氛围，尤其晚上9点后。建议尽量提前订位，并确认最新营业时间，因为新晋热门餐厅的相关信息变化较快。
 faq:
   - q: 如何前往曼谷的 Somsak？
-    a: 乘坐 BTS 素坤逸线（Sukhumvit Line）到 Ekkamai（艾卡迈）站，然后转乘出租车、摩的或叫车软件，进入 Ekkamai Road（苏坤逸63巷）周边的小巷，因为餐厅位于该区域的巷弄网络之中，而非主路上。
+    a: 乘坐 BTS 素坤逸线（Sukhumvit Line）到 Ekkamai（艾卡迈）站。餐厅位于素坤逸路1319号 Ekkamai Corner 一楼，就在主路上，而不在支巷里。
   - q: 需要提前订位吗？
     a: 作为这一热门夜生活街区里当红的网红餐厅，建议提前订位，尤其是周四至周六晚上。请在到访前直接确认订位方式和当前空位情况。
   - q: Somsak 供应什么样的菜肴？
@@ -26,7 +26,7 @@ faq:
 
 ## 位置与交通方式
 
-Somsak 位于 Ekkamai（艾卡迈），这是曼谷最时髦的夜生活与餐饮街区之一，与 Thonglor（通罗）并列为这座城市夜间生活的核心地带。前往 Ekkamai 最方便的方式是乘坐 BTS 素坤逸线（Sukhumvit Line），在 Ekkamai 站下车后转乘出租车、摩的或叫车软件，因为这一带最好的餐饮场所大多藏身于 Sukhumvit Soi 63（Ekkamai Road）及其支路的小巷之中，而非主干道沿线。考虑到该区域巷弄纵横的布局，建议使用地图定位或叫车软件，而不要在曼谷的酷热天气中尝试从 BTS 站步行前往。
+Somsak 位于 Ekkamai（艾卡迈），这是曼谷最时髦的夜生活与餐饮街区之一，与 Thonglor（通罗）并列为这座城市夜间生活的核心地带。请乘坐 BTS 素坤逸线（Sukhumvit Line）到 Ekkamai 站。Somsak 本身位于素坤逸路上的 Ekkamai Corner 一楼，并不在某条支巷里。出发前，请把地图定位设在 Ekkamai Corner 大楼。
 
 ## 餐桌上可以期待什么
 

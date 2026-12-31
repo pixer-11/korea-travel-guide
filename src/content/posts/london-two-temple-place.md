@@ -37,43 +37,21 @@ place:
 tags:
   - london
   - historic site
-quickAnswer: >-
-  Two Temple Place is a neo-Gothic Victorian mansion on the Victoria Embankment
-  in Temple, London, a short walk from Temple Underground station. It opens to
-  the public mainly for its annual winter exhibition of publicly owned British
-  art, so check the official site for season dates before you go. Allow about an
-  hour for the art, the oak-panelled Great Hall and the carved staircase.
+quickAnswer: Two Temple Place is a neo-Gothic Victorian mansion on the Victoria Embankment in Temple, London, a short walk from Temple Underground station. It opens to the public mainly for its annual winter exhibition of publicly owned British art, so check the official site for season dates before you go. Allow about an hour for the art, the panelled Great Hall and the carved staircase.
 faq:
   - q: How do I get to Two Temple Place?
-    a: >-
-      Take the District or Circle line to Temple station. It comes out onto
-      Temple Place, and the house is a few steps east along the same street, by
-      the Victoria Embankment.
+    a: Take the District or Circle line to Temple station. It comes out onto Temple Place, and the house is a few steps east along the same street, by the Victoria Embankment.
   - q: Is Two Temple Place open all year?
-    a: >-
-      No. It opens to the public mainly for its annual exhibition season,
-      traditionally early in the year, and is used for events and private hire
-      the rest of the time. Check the official website for this year's dates and
-      opening days before you go.
+    a: No. It opens to the public mainly for its annual exhibition season, traditionally early in the year, and is used for events and private hire the rest of the time. Check the official website for this year's dates and opening days before you go.
   - q: How long should I spend there?
-    a: >-
-      About an hour covers the exhibition plus the carved staircase and the
-      Great Hall. Allow longer if you're going to a talk or want to study the
-      woodwork closely.
+    a: About an hour covers the exhibition plus the carved staircase and the Great Hall. Allow longer if you're going to a talk or want to study the woodwork closely.
   - q: What is there to see besides the art?
-    a: >-
-      The building itself: a neo-Gothic mansion built in the 1890s for William
-      Waldorf Astor. Look for the oak panelling, the staircase carved with Three
-      Musketeers figures, the hammerbeam roof in the Great Hall and the gilded
-      Santa Maria weathervane on the roof.
+    a: 'The building itself: a neo-Gothic mansion built in the 1890s for William Waldorf Astor. Look for the panelling, the staircase carved with Three Musketeers figures, the hammerbeam roof in the Great Hall and the gilded Santa Maria weathervane on the roof.'
   - q: What else is nearby?
-    a: >-
-      Victoria Embankment Gardens, Somerset House and the Courtauld Gallery are
-      a few minutes west. Temple Church and the Inns of Court are just east, and
-      the Royal Courts of Justice face the Strand.
+    a: Victoria Embankment Gardens, Somerset House and the Courtauld Gallery are a few minutes west. Temple Church and the Inns of Court are just east, and the Royal Courts of Justice face the Strand.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2027-01-01'
 ---
 
 ## A stone house built for one very rich man
@@ -88,12 +66,12 @@ Today the building belongs to a charity, which opens it for free-to-browse exhib
 
 Through the front door, almost everything is carved wood. The main staircase is the showpiece. Its newel posts carry figures from Alexandre Dumas's *The Three Musketeers*, a favourite book of Astor's.
 
-Upstairs, the Great Hall runs the length of the building under a hammerbeam roof. A gallery runs along the walls, lined with carved figures from history and literature. Coloured light comes in through the stained glass.
+Upstairs, the Great Hall runs the length of the building under a hammerbeam roof. A carved frieze of figures from history and fiction runs along its walls. Coloured light comes in through the stained glass.
 
 The house is rich enough to pull your eyes away from the paintings. Plan to look at both:
 
 - **The staircase** newels and the small carved figures on the balustrade
-- **The Great Hall** ceiling and the gallery carvings
+- **The Great Hall** ceiling and the carved frieze
 - **The library** and smaller panelled rooms, where much of the art usually hangs
 - **The exterior** carving and the weathervane, best seen from across the street
 

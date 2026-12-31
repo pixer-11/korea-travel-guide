@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ras-al-khaimah-dhayah-fort
-srcHash: 'fb16e424fae7'
+srcHash: 'aa9b9a512910'
 title: 'Fuerte de Dhayah: Guía de viaje de Ras Al Khaimah'
-description: El fuerte de Dhayah se alza sobre una colina rocosa cerca de Ar Rams, a unos 30 minutos al norte de la ciudad de Ras Al Khaimah, y es el único fuerte de montaña que sobrevive en los EAU.
-quickAnswer: El fuerte de Dhayah se alza sobre una colina rocosa cerca de Ar Rams, a unos 30 minutos al norte de la ciudad de Ras Al Khaimah, y es el único fuerte de montaña que sobrevive en los EAU. Ve a última hora de la tarde, usa calzado adecuado para la empinada escalera de piedra y reserva entre 30 y 45 minutos para la subida, además de las vistas sobre las lagunas de Ras Al Khaimah y las montañas Hajar.
+description: El fuerte de Dhayah se alza sobre una colina rocosa cerca de Ar Rams, a unos 25 minutos al norte de la ciudad de Ras Al Khaimah, y es el único fuerte de montaña que sobrevive en los EAU.
+quickAnswer: El fuerte de Dhayah se alza sobre una colina rocosa cerca de Ar Rams, a unos 25 minutos al norte de la ciudad de Ras Al Khaimah, y es el único fuerte de montaña que sobrevive en los EAU. Ve a última hora de la tarde, usa calzado adecuado para la empinada escalera de piedra y reserva entre 30 y 45 minutos para la subida, además de las vistas sobre las lagunas de Ras Al Khaimah y las montañas Hajar.
 faq:
   - q: ¿Cómo llego al fuerte de Dhayah sin coche?
-    a: 'No hay transporte público directo al fuerte, así que la manera práctica de llegar es con un coche de alquiler, un taxi o un tour organizado por RAK: está a unos 30-40 km al norte de la ciudad de Ras Al Khaimah, cerca de Ar Rams.'
+    a: 'No hay transporte público directo al fuerte, así que la manera práctica de llegar es con un coche de alquiler, un taxi o un tour organizado por RAK: está a unos 25 minutos en coche al norte de la ciudad de Ras Al Khaimah, cerca de Ar Rams.'
   - q: ¿Hay tarifa de entrada al fuerte de Dhayah?
     a: El sitio suele tener acceso libre, sin taquilla formal, aunque conviene confirmar las condiciones actuales sobre el terreno, ya que la gestión del sitio cambia de vez en cuando.
   - q: ¿Cuánto dura la visita?
@@ -22,19 +22,19 @@ faq:
 
 El fuerte de Dhayah es el último fuerte de montaña que queda en pie en los EAU: la mayoría de los fuertes históricos del país están a nivel del suelo, pero este corona un afloramiento rocoso natural sobre los palmerales de Ar Rams. Sus torres de adobe y piedra datan del siglo XIX, y el fuerte ocupa un lugar realmente dramático en la historia emiratí: aquí es donde la familia gobernante Qawasim hizo su última resistencia frente a un ataque de la Compañía Británica de las Indias Orientales en 1819, un episodio que llevó directamente a los tratados que dieron forma a los actuales "Estados de la Tregua" (Trucial States).
 
-A diferencia de otros fuertes restaurados y vistosos en otras partes del Golfo, Dhayah todavía se siente crudo y expuesto en su colina, que es precisamente lo que hace que la vista desde arriba merezca la subida.
+Aunque se restauró a finales de la década de 1990, Dhayah todavía se siente crudo y expuesto en su colina, que es precisamente lo que hace que la vista desde arriba merezca la subida.
 
 ## Cómo llegar
 
-El fuerte de Dhayah está aproximadamente a 30-40 km al norte de la ciudad de Ras Al Khaimah, cerca de la localidad de Ar Rams, en la carretera hacia la frontera de Musandam. En RAK no hay metro ni tren de pasajeros, así que las opciones prácticas son un coche de alquiler, un taxi o un tour organizado; el coche es la opción más sencilla, ya que el sitio está justo al lado de la autopista costera principal, con un pequeño área de aparcamiento al pie de la colina.
+El fuerte de Dhayah está a unos 25 minutos en coche al norte de la ciudad de Ras Al Khaimah, cerca de la localidad de Ar Rams, en la carretera hacia la frontera de Musandam. En RAK no hay metro ni tren de pasajeros, así que las opciones prácticas son un coche de alquiler, un taxi o un tour organizado; el coche es la opción más sencilla, ya que el sitio está justo al lado de la autopista costera principal, con un pequeño área de aparcamiento al pie de la colina.
 
 La mayoría de los visitantes lo combinan con un recorrido por la costa norte de RAK, sumándolo al puerto pesquero de Al Rams o a la ruta hacia Musandam y Jebel Jais. Al pie de la colina hay señalización que marca el inicio del camino de subida.
 
 ## Qué ver
 
-El acceso es una escalera de piedra excavada en la ladera —unos cientos de escalones, empinados en algunos tramos— que lleva hasta la torre restante y los fragmentos de muralla del fuerte en la cima. No hay un gran interior de palacio que visitar; el atractivo es arquitectónico y geográfico, no de museo. Arriba, la recompensa es una vista de 360 grados: las lagunas turquesas y los manglares de la costa de RAK por un lado, y las plantaciones de palmeras datileras y las montañas Hajar por el otro.
+El acceso es una escalera en zigzag de 239 escalones, empinada en algunos tramos, que lleva hasta las torres gemelas y las murallas del fuerte en la cima. No hay un gran interior de palacio que visitar; el atractivo es arquitectónico y geográfico, no de museo. Arriba, la recompensa es una vista de 360 grados: las lagunas turquesas y los manglares de la costa de RAK por un lado, y las plantaciones de palmeras datileras y las montañas Hajar por el otro.
 
-La construcción de barro y piedra del fuerte, erosionada por el clima y el paso del tiempo, transmite claramente lo defendible que era esta posición: se entiende bien por qué resistió durante el asedio de 1819 antes de que los Qawasim finalmente se rindieran. Lleva agua; hay poca sombra una vez que empiezas a subir.
+La construcción de barro y piedra del fuerte transmite claramente lo defendible que era esta posición: se entiende bien por qué resistió durante el asedio de 1819 antes de que los Qawasim finalmente se rindieran. Lleva agua; hay poca sombra una vez que empiezas a subir.
 
 ## Cuándo ir
 
@@ -48,7 +48,7 @@ El fuerte de Dhayah es lo bastante conocido como para atraer un flujo constante 
 
 Usa calzado cerrado y con buen agarre: las sandalias son un error habitual en los escalones de piedra irregulares, y la subida es más exigente físicamente de lo que parece en las fotos. Casi nunca hay sombra ni un lugar para sentarse en la cima, así que la mayoría de la gente pasa entre 15 y 20 minutos arriba disfrutando de la vista antes de volver a bajar.
 
-Como se trata de un sitio histórico abierto y no de una atracción comercial, no se espera propina ni hay vendedores en la cima; lleva tu propia agua en lugar de esperar poder comprarla allí. Trata el fuerte con cuidado: es una estructura sin restaurar y desgastada por el tiempo, así que evita subirte a secciones de muro en ruinas para hacerte fotos.
+Como se trata de un sitio histórico abierto y no de una atracción comercial, no se espera propina ni hay vendedores en la cima; lleva tu propia agua en lugar de esperar poder comprarla allí. Trata el fuerte con cuidado: es una construcción histórica, así que evita subirte a los muros para hacerte fotos.
 
 ## Paradas cercanas
 

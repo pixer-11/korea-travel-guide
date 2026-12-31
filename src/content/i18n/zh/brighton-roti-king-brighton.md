@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-roti-king-brighton
-srcHash: '502f6d96e9c7'
+srcHash: 'c1e65385551c'
 title: 布莱顿美食推荐：Roti King（4.8★）
 description: Roti King布莱顿店是一家马来西亚餐厅，地址为57 Ship St，紧邻巷弄区（The Lanes），从海滨往上走几步就到。评分4.8★（1,524条评价），本文汇总食客口碑、营业时间和实用贴士。
 quickAnswer: Roti King布莱顿店是一家马来西亚餐厅，坐落在57 Ship St，紧挨巷弄区（The Lanes），从海滨往上步行片刻即到。这家店的招牌就是罗地（roti）：一种在铁板上煎得层层酥脆的薄饼，撕下来蘸咖喱吃。餐厅每天上午11:30开门，午餐、晚餐都很方便。
@@ -50,7 +50,7 @@ faq:
 
 ## 怎么找到船街57号
 
-船街南北走向，从巷弄区靠公爵街（Duke Street）的一端一路延伸到国王路（King's Road）和海滨。餐厅位于57号，邮编BN1 1AF。
+船街南北走向，从北街（North Street）沿着巷弄区边缘一路延伸到国王路（King's Road）和海滨。餐厅位于57号，邮编BN1 1AF。
 
 从布莱顿火车站出发，沿女王路（Queen's Road）和西街（West Street）一直往下坡朝海边走，再向左拐进小巷即可。步行约15分钟，去程全是下坡；回程则要爬坡，饱餐一顿之后这一点值得提前知道。
 

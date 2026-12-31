@@ -60,15 +60,15 @@ faq:
   - q: What are the best hours to avoid crowds at Ralph's Coffee?
     a: Crowd levels stay fairly steady from open to close on both weekdays and weekends, but weekend afternoons from 1pm to 6pm are the busiest stretch. Go on a weekday morning or before 1pm on weekends for the calmest visit.
   - q: How do I get to Ralph's Coffee by subway?
-    a: Take the 6 train to 68th Street–Hunter College, then walk about 10 minutes northeast to 888 Madison Ave at 72nd Street.
+    a: Take the 6 train to 68th Street–Hunter College, then walk about 10 minutes northwest to 888 Madison Ave at 72nd Street.
   - q: What should I order at Ralph's Coffee?
     a: The cappuccino and cold brew are solid, but the standout is the Ralph's Coffee Ice Cream, a coffee soft serve that's become the café's signature item, especially popular in warmer months.
   - q: Is Ralph's Coffee expensive?
     a: It's on the pricier side for a coffee shop, in line with its Madison Avenue flagship-store setting, but there's no cover or minimum. You're paying boutique-café prices, not restaurant prices.
   - q: What else is nearby worth combining with a visit?
-    a: The Frick Collection, the Met, and Central Park's Engineers' Gate are all within about a 15-minute walk, making Ralph's a natural coffee break before or after a museum or park visit.
+    a: The Frick Collection, the Met, and Central Park's Inventors' Gate are all within about a 15-minute walk, making Ralph's a natural coffee break before or after a museum or park visit.
 aiGenerated: true
-updatedDate: '2026-09-24'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -78,9 +78,9 @@ Forest-green walls, brass fixtures, oil paintings, a fireplace in cooler months.
 
 ## Getting there
 
-The address is 888 Madison Avenue at 72nd Street, on the Upper East Side, directly across from the Ralph Lauren Women's flagship and a short walk from Central Park's Engineers' Gate. The nearest subway is the 6 train at 68th Street–Hunter College, about a 10-minute walk north and east, though many visitors combine a stop here with a walk through the park or a visit to the Frick Collection and the Met, both within about 15 minutes on foot.
+The address is 888 Madison Avenue at 72nd Street, on the Upper East Side, inside the Ralph Lauren Women's and Home flagship, across the street from the men's store and a short walk from Central Park's Inventors' Gate. The nearest subway is the 6 train at 68th Street–Hunter College, about a 10-minute walk north and west, though many visitors combine a stop here with a walk through the park or a visit to the Frick Collection and the Met, both within about 15 minutes on foot.
 
-If you're coming from the west side, the M1, M2, M3, or M4 buses run down Madison and Fifth and drop you within a block. There's no dedicated parking. This is a walk-in, cab-out kind of stop.
+If you're coming from the west side, the M1, M2, M3, or M4 buses run up Madison and down Fifth and drop you within a block. There's no dedicated parking. This is a walk-in, cab-out kind of stop.
 
 ## What to see (and drink)
 

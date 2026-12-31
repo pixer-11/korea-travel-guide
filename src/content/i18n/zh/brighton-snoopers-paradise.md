@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-snoopers-paradise
-srcHash: '90db36f18afe'
+srcHash: '9023a557475d'
 title: 布莱顿 Snoopers Paradise 旅行指南（4.5★）
 description: Snoopers Paradise 是布莱顿北巷区（North Laine）一座大型室内古着与跳蚤市场，地址为 7/8 Kensington Gardens，从布莱顿火车站一路下坡步行约 10 分钟即到。评分 4.5★（1,092 条评价）。本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: Snoopers Paradise 是一座大型室内古着与跳蚤市场，位于布莱顿北巷区（North Laine）的 7/8 Kensington Gardens，从布莱顿火车站一路下坡走过去约 10 分钟。周一至周六营业时间为上午10:15至下午5:45，周日为上午11:15至下午4:45。周末中午12点到下午5点人最多，建议上午11点到中午12点之间前往。
@@ -9,13 +9,13 @@ faq:
   - q: 什么时候去 Snoopers Paradise 人最少？
     a: 周末上午11点到中午12点之间最清静。周六、周日中午12点到下午5点是最拥挤的时段，尽量避开。周日上午11:15才开门。
   - q: 从布莱顿火车站怎么去 Snoopers Paradise？
-    a: 从车站女王路（Queens Road）一侧的出口出来，沿下坡走进北巷区，步行约 10 分钟即可到达 7/8 Kensington Gardens。这是一条步行巷，与悉尼街和加德纳街平行。
+    a: 从车站女王路（Queens Road）一侧的出口出来，沿下坡走进北巷区，步行约 10 分钟即可到达 7/8 Kensington Gardens。这是北路（North Road）和格洛斯特路（Gloucester Road）之间的一条短短的步行巷。
   - q: 营业时间是几点？
     a: 周一至周六上午10:15至下午5:45。周日开门晚、关门早，营业时间为上午11:15至下午4:45。
   - q: 在里面要逛多久？
     a: 想把各个摊位好好看一遍，至少要留出一个小时。资深藏家待上两个小时也很平常。
   - q: 附近还有什么可逛的？
-    a: 隔一个街区就是悉尼街和加德纳街，独立小店和咖啡馆更多。布莱顿穹顶剧院和英皇阁步行约五分钟，往下坡走大约 15 分钟就到海滨。
+    a: 悉尼街和加德纳街就在附近，独立小店和咖啡馆更多。布莱顿穹顶剧院和英皇阁步行约五分钟，往下坡走大约 15 分钟就到海滨。
 ---
 
 ## 得靠“翻”的市场
@@ -26,7 +26,7 @@ faq:
 
 ## 在肯辛顿花园街找到它
 
-地址是 7/8 Kensington Gardens, BN1 4AL，位于北巷区。北巷区是布莱顿火车站和海滨之间一片纵横交错的窄街。肯辛顿花园街（Kensington Gardens）是北路（North Road）和格洛斯特路（Gloucester Road）之间的一条短短的步行巷，与悉尼街（Sydney Street）、加德纳街（Gardner Street）平行。
+地址是 7/8 Kensington Gardens, BN1 4AL，位于北巷区。北巷区是布莱顿火车站和海滨之间一片纵横交错的窄街。肯辛顿花园街（Kensington Gardens）是北路（North Road）和格洛斯特路（Gloucester Road）之间的一条短短的步行巷。
 
 从布莱顿火车站步行前往：
 
@@ -74,7 +74,7 @@ faq:
 Snoopers Paradise 周边都是布莱顿最适合散步的街道。逛完之后，下面这些地方都近在咫尺：
 
 - **肯辛顿花园街本身**：同一条巷子里开着一连串小型独立店铺
-- **悉尼街和加德纳街**：隔一个街区，独立小店和咖啡馆更多
+- **悉尼街和加德纳街**：就在附近，独立小店和咖啡馆更多
 - **布莱顿穹顶剧院（Brighton Dome）和英皇阁（Royal Pavilion）**：往东南穿过教堂街（Church Street），步行约五分钟
 - **海滨和布莱顿皇宫码头（Brighton Palace Pier）**：穿过巷弄区（The Lanes）一路下坡，大约 15 分钟
 

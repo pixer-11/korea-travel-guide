@@ -87,19 +87,19 @@ faq:
       to sit, picnic, or watch the sunset over the water.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2027-01-01'
 ---
 You come around a bend near Yeulmaru-ro and the road just opens up: a wide stretch of waterfront, a paved promenade running parallel to the shore, and the kind of horizontal space that's rare in a city as packed into its hills as Yeosu is. Ungcheon Beach Park isn't a dramatic postcard beach. It's a working stretch of civic waterfront, and that's exactly what makes it worth a slow morning walk.
 
-The tide line here is more mudflat and rock than powder sand, but that's part of what locals actually use it for: walking dogs, jogging before work, sitting on a bench with coffee and watching boats move along the coast. At 4.4 stars across more than 2,000 reviews, it's clearly a well-liked fixture of daily life here, not a tourist set piece.
+The shore here is a man-made beach of fine sand with a wooden deck, and locals also use the park for walking dogs, jogging before work, sitting on a bench with coffee and watching boats move along the coast. At 4.4 stars across more than 2,000 reviews, it's clearly a well-liked fixture of daily life here, not a tourist set piece.
 
 ## What you'll actually find here
 
 The park is essentially a long green buffer between the road and the sea, threaded with a paved path good for walking, jogging, or slow cycling. Benches and shaded rest areas appear at intervals, so you can walk as much or as little as you like.
 
-- A flat, mostly shaded promenade running along the water
+- A flat promenade running along the water, with pine trees nearby
 - Open lawn areas where families spread mats on weekends
-- Sea views toward the harbor and passing fishing boats
+- Sea views over Gamak Bay and passing fishing boats
 - Public restrooms and basic facilities along the path
 
 There's no admission gate and no set hours: it's open 24 hours every day, so you can fold it into a morning run or an evening stroll without worrying about a closing time.
@@ -114,7 +114,7 @@ If you want space to actually breathe and take photos without people in every fr
 
 ## Getting there and getting oriented
 
-Ungcheon Beach Park sits in Sijeon-dong, on the eastern side of Yeosu, along Yeulmaru-ro. It's a straightforward taxi or local bus ride from central Yeosu and from Yeosu Expo Station, and there's no complicated entrance to find since the park runs open along the road itself.
+Ungcheon Beach Park sits in the Ungcheon district of Sijeon-dong, facing Gamak Bay, along Yeulmaru-ro. It's a straightforward taxi or local bus ride from central Yeosu and from Yeosu Expo Station, and there's no complicated entrance to find since the park runs open along the road itself.
 
 Give yourself 30 to 60 minutes for a proper walk end to end, longer if you plan to sit, picnic, or watch the sunset. It pairs naturally with other waterfront stops along Yeosu's coast if you're stringing together a half-day of harbor views.
 
@@ -125,7 +125,7 @@ Locals here treat the park as a functional part of the day, not a sightseeing st
 - Come early if you want the quiet, uncrowded version locals get on weekday mornings
 - Wear proper walking shoes; the path is long and mostly flat but exposed to sun midday
 - Bring your own water and snacks, since options directly in the park are limited
-- Avoid treating it like a swimming beach; it's better suited to walking, sitting, and watching the water
+- Bring swimwear in high summer: the sandy beach opens for swimming from about mid-July to late August, 10am to 7pm
 - On weekends, expect real crowds from late morning into the evening, especially with families and groups
 
 The most common mistake visitors make is arriving at midday expecting a quiet coastal escape. On weekends, this is a genuinely popular local hangout, and you'll be sharing the path with a lot of other people. Plan around that rather than fighting it, and the park delivers exactly what it promises: open sea air, easy walking, and a real slice of everyday Yeosu life.

@@ -40,7 +40,7 @@ place:
 tags:
   - "canberra"
   - "old quarter"
-quickAnswer: Lanyon Homestead sits on Tharwa Drive near the village of Tharwa, about half an hour's drive south of central Canberra, beside the Murrumbidgee River. It is a 19th-century homestead with lawns, gardens, a café and guided tours of the house. It opens Wednesday to Sunday, 10am–3pm, and is closed Monday and Tuesday, so arrive by late morning to fit in a tour and lunch.
+quickAnswer: Lanyon Homestead sits on Tharwa Drive near the village of Tharwa, about half an hour's drive south of central Canberra, beside the Murrumbidgee River. It is a 19th-century homestead with lawns, gardens, a café and a house you see by guided tour only, booked ahead. It opens Wednesday to Sunday, 10am–3pm, and is closed Monday and Tuesday, so arrive by late morning to fit in a tour and lunch.
 faq:
   - q: How do I get to Lanyon Homestead from central Canberra?
     a: Drive south through Tuggeranong on Tharwa Drive. The homestead is signposted just before Tharwa village and the trip takes about 30 minutes. Public transport out this far is limited, so a car is the practical choice.
@@ -49,11 +49,12 @@ faq:
   - q: How long should I spend at Lanyon Homestead?
     a: Allow about two hours for a guided tour of the house, a walk through the gardens and outbuildings, and lunch at the café. Arrive by mid-morning because it closes at 3pm.
   - q: Can I see inside the house without a tour?
-    a: The interiors are mainly shown on guided tours. Ask about the next tour time when you arrive, or check the official site for the current schedule.
+    a: No. The house is open by guided tour only, and you need to book ahead. The official site links to the tour bookings.
   - q: What else is near Lanyon Homestead?
     a: Tharwa village and its bridge over the Murrumbidgee River are a few minutes away. Namadgi National Park's visitor centre on the Naas Road, south of Tharwa, is the base for walks into the Brindabella Ranges.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Where the suburbs run out
@@ -70,7 +71,7 @@ The ACT Government now looks after Lanyon as a heritage site. The interiors are 
 
 ## Inside, outside, and the café
 
-The house interior is mainly seen on a guided tour. That is the best reason to come, so plan your day around it. Tour times can change, so check the ACT Historic Places website before you set off.
+The house interior is open by guided tour only, and it is the best reason to come. All visitors must book a ticket, so plan your day around your tour. Tour times can change, so check the ACT Historic Places website before you set off.
 
 What you can do on your own:
 
@@ -85,7 +86,7 @@ Plan on about two hours. Allow longer if you take a tour and eat at the café.
 
 Lanyon keeps short hours. It opens Wednesday to Sunday from 10am to 3pm and is closed Monday and Tuesday. Like most heritage properties, its hours can change through the year and over public holidays, so check the official site for the current month.
 
-The 3pm close catches people out. If you arrive at 2pm, you get a rushed lap and probably no tour. Get there by about 10:30am, take a tour, then eat lunch at the café. That covers everything without watching the clock.
+The 3pm close catches people out. The last house tour starts at 2pm, so arriving then leaves a rushed lap and, without a booking, probably no tour. Book a late-morning tour, get there by about 10:30am, then eat lunch at the café. That covers everything without watching the clock.
 
 Canberra's seasons change the place a lot. In autumn the exotic trees colour up. Winter mornings in the valley can be frosty, while summer afternoons on open lawns get hot. Bring a hat from November to March.
 
@@ -95,7 +96,7 @@ Driving is the realistic option. Follow Tharwa Drive south through Tuggeranong, 
 
 On site, a few habits make the visit easier:
 
-- **Ask about tours as soon as you arrive.** Then you can plan the garden and café around the tour time.
+- **Book your tour before you come.** Then you can plan the garden and café around the tour time.
 - **Card is normal** in Canberra, including for café orders. Tipping is optional in Australia and nobody expects it.
 - **Treat the interiors like a museum.** Keep your hands off the furniture and follow the guide's lead on photos inside.
 - **Stay on paths near the outbuildings.** Some of them are old and fragile.

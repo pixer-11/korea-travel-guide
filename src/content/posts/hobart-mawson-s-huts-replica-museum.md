@@ -20,41 +20,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Mawson%27s_Huts_Replica_Museum,_Hobart,_Tasmania.jpg"
 place:
-  id: "ChIJEe1PJoR1bqoRALvcsOfTXsA"
-  name: "Mawson's Huts Replica Museum"
-  address: "Morrison St &, Argyle St, Hobart TAS 7000, Australia"
+  id: ChIJEe1PJoR1bqoRALvcsOfTXsA
+  name: Mawson's Huts Replica Museum
+  address: Morrison St &, Argyle St, Hobart TAS 7000, Australia
   rating: 4.7
   userRatingsTotal: 670
-  googleMapsUrl: "https://maps.google.com/?cid=13861749695151127296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=13861749695151127296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -42.8831513
   lng: 147.3323301
-  phone: "+61 422 042 549"
-  openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +61 422 042 549
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "hobart"
   - "museum"
-quickAnswer: "Mawson's Huts Replica Museum sits on the Hobart waterfront at the corner of Morrison and Argyle Streets. It's a full-scale copy of the hut Douglas Mawson's 1911–14 Antarctic expedition lived in, and it opens daily 10am–5pm. Give it 45 minutes to an hour, then walk on to Constitution Dock or Salamanca Place."
+quickAnswer: Mawson's Huts Replica Museum sits on the Hobart waterfront at the corner of Morrison and Argyle Streets. It's a full-scale copy of the hut Douglas Mawson's 1911–14 Antarctic expedition lived in, and it is open daily except Good Friday, Anzac Day and Christmas Day, with shorter hours from May to August. Give it 45 minutes to an hour, then walk on to Constitution Dock or Salamanca Place.
 faq:
-  - q: "Where exactly is Mawson's Huts Replica Museum?"
-    a: "It's on the corner of Morrison Street and Argyle Street on the Hobart waterfront, next to Constitution Dock and a short walk from Salamanca Place and TMAG."
-  - q: "What are the opening hours?"
-    a: "It's open daily from 10am to 5pm, weekends included. Arrive by about 4pm so you have enough time inside."
-  - q: "How long should I spend there?"
-    a: "Allow 45 minutes to an hour. The replica hut is compact, so it's easy to combine with a waterfront walk or a visit to the Tasmanian Museum and Art Gallery."
-  - q: "Why is the replica in Hobart?"
-    a: "Douglas Mawson's Australasian Antarctic Expedition sailed from Hobart on the Aurora in December 1911. The city is still a gateway for Antarctic voyages, and the museum supports conservation of the original huts at Cape Denison."
-  - q: "What else is nearby?"
-    a: "Constitution Dock and Mawson Place are next door. The Tasmanian Museum and Art Gallery is up Argyle Street, Salamanca Place is about ten minutes south, and the MONA ferry leaves from Brooke Street Pier."
+  - q: Where exactly is Mawson's Huts Replica Museum?
+    a: It's on the corner of Morrison Street and Argyle Street on the Hobart waterfront, next to Constitution Dock and a short walk from Salamanca Place and TMAG.
+  - q: What are the opening hours?
+    a: 'From September to April it''s open daily from 10am to 5pm. From May to August it closes earlier: 3pm on weekdays and 4pm on weekends. It''s closed on Good Friday, Anzac Day and Christmas Day. Arrive at least an hour before closing so you have enough time inside.'
+  - q: How long should I spend there?
+    a: Allow 45 minutes to an hour. The replica hut is compact, so it's easy to combine with a waterfront walk or a visit to the Tasmanian Museum and Art Gallery.
+  - q: Why is the replica in Hobart?
+    a: Douglas Mawson's Australasian Antarctic Expedition sailed from Hobart on the Aurora in December 1911. The city is still a gateway for Antarctic voyages, and the museum supports conservation of the original huts at Cape Denison.
+  - q: What else is nearby?
+    a: Constitution Dock and Mawson Place are next door. The Tasmanian Museum and Art Gallery is up Argyle Street, Salamanca Place is about ten minutes south, and the MONA ferry leaves from Brooke Street Pier.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A hut built for the windiest place on earth
@@ -86,7 +80,7 @@ Hobart is still a working gateway to Antarctica. Research and supply ships often
 
 ## Timing a visit around the harbour
 
-It's open 10am to 5pm every day of the week, with the same hours on weekends. The hut is compact. Get there by 4pm so you have time for the displays and don't feel rushed out at closing.
+From September to April it's open 10am to 5pm daily. From May to August it closes earlier: 3pm on weekdays and 4pm on weekends. The hut is compact. Get there at least an hour before closing so you have time for the displays and don't feel rushed out.
 
 This is one of the quieter stops on the waterfront and is easy to slot in between bigger plans. On Saturdays, Salamanca Market draws crowds to the area through the morning. Coming early, close to the 10am opening, or in the afternoon after the market keeps the hut calmer.
 

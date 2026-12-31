@@ -66,7 +66,7 @@ heroImage:
   focus:
     x: 50
     'y': 25
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 You smell the chili oil before you see the door. On E Pike St in Capitol Hill, Biang Biang Noodles sits behind a wide storefront window, steam fogging the glass even in summer.
@@ -79,10 +79,10 @@ The draw is the noodle itself: hand-pulled, then slapped against the counter unt
 
 The menu goes beyond noodles, and it rewards ordering a spread rather than one dish alone.
 
-- Biangbiang noodles, order them spicy or non-spicy, with pork, beef, or mushroom
-- Pork or lamb dumplings, pan-fried or in soup
-- Steamed baos, soft and pillowy, filled with braised pork belly
-- Cumin-dusted chicken wings, crackling-skinned and fried to order
+- Biangbiang noodles, order them spicy or non-spicy, with beef, pork ribs, chicken, tofu or vegetables
+- Steamed chive-and-pork or vegetable dumplings, plus crispy-bottomed pot stickers
+- Crispy bao buns filled with fried chicken or fried tofu
+- Crispy chicken wings, either Sichuan honey or salt and pepper
 
 Portions are generous for a mid-range restaurant, and sharing two or three plates across a table of two works well.
 

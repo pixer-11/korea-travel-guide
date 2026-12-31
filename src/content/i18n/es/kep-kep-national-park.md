@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kep-kep-national-park
-srcHash: "9483eb45b7be"
+srcHash: '9a6641b67dd2'
 title: 'Parque Nacional de Kep: Guía de viaje (4,2★)'
 description: 'El Parque Nacional de Kep es un pequeño parque costero de colina en el sur de Camboya, fácil de recorrer a pie y conocido por su sendero circular de cresta, sus miradores al mar y una pagoda en lo alto. 4,2★ (439 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional de Kep es un pequeño parque costero de colina en el sur de Camboya, fácil de recorrer a pie y conocido por su sendero circular de cresta, sus miradores al mar y una pagoda en lo alto. Calcule entre dos y tres horas para completar el circuito, use calzado adecuado y lleve su propia agua. Entre semana suele haber poca gente. Empiece a caminar a primera hora de la mañana, antes de que apriete el calor.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Para caminar con tranquilidad, vaya entre semana, cuando el sendero rara vez se llena. A primera hora de la mañana se camina mejor porque todavía no hace tanto calor.
   - q: ¿Es necesario reservar o pagar entrada?
-    a: No existe un sistema formal de reservas. Lleve efectivo pequeño para cualquier donación de entrada y para el café cerca del inicio del sendero, ya que en la colina no se puede pagar con tarjeta.
+    a: No existe un sistema formal de reservas. Lleve efectivo pequeño para la entrada, que un guardaparques puede cobrar en la puerta o más adelante en el sendero, y para el café cerca del inicio del sendero, ya que en la colina no se puede pagar con tarjeta.
   - q: ¿Cómo se llega al Parque Nacional de Kep sin coche?
     a: La mayoría de los visitantes llega en tuk-tuk o en moto alquilada desde la ciudad de Kep, un trayecto corto desde el mercado de cangrejos y las pensiones frente al mar. No hay servicio público de traslado ni de tren hasta el inicio del sendero.
   - q: ¿Qué debo llevar para la caminata?
@@ -24,7 +24,7 @@ El Parque Nacional de Kep no es una gran epopeya de selva, sino una compacta cre
 
 ## Cómo llegar
 
-La propia ciudad de Kep se encuentra en la costa sur de Camboya, a pocas horas de Phnom Penh o Sihanoukville en autobús o taxi privado. La entrada al parque queda a un corto trayecto en tuk-tuk desde el mercado de cangrejos o desde las pensiones frente al mar; la mayoría de los conductores lo conocen como "Kep National Park" o por el inicio del sendero cerca de la carretera de Veal Renh.
+La propia ciudad de Kep se encuentra en la costa sur de Camboya, a pocas horas de Phnom Penh o Sihanoukville en autobús o taxi privado. La entrada al parque queda a un corto trayecto en tuk-tuk desde el mercado de cangrejos o desde las pensiones frente al mar; la mayoría de los conductores lo conocen como "Kep National Park", y la entrada principal está cerca de Veranda Natural Resort.
 
 Aquí no hay tren ni servicio de traslado organizado. Alquilar una moto en Kep por el día es la forma más sencilla de llegar al inicio del sendero y combinar la visita con la playa o el mercado después.
 
@@ -54,7 +54,7 @@ Aquí no hay taquilla ni horario fijo que planificar: es una colina abierta al p
 
 - Use calzado cerrado y con buen agarre; las sandalias no funcionan bien en los tramos con raíces.
 - Lleve su propia agua: el café cerca de la entrada es la única parada fiable, y no hay nada a mitad de camino.
-- Pague en efectivo en el café y para cualquier pequeña donación de entrada, ya que en esta colina no hay datáfonos.
+- Pague en efectivo el café y la pequeña tarifa de entrada, ya que en esta colina no hay datáfonos.
 - Empiece el circuito en sentido antihorario desde el inicio principal del sendero si prefiere que las vistas al mar se vayan revelando poco a poco en lugar de aparecer todas de golpe cerca del final.
 - Combine la caminata con el mercado de cangrejos o la playa de Kep para el resto del día: el parque en sí es una parada de medio día, no un destino para la jornada completa.
 

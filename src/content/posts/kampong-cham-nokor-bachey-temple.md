@@ -1,6 +1,6 @@
 ---
 title: 'Nokor BaChey temple: Kampong Cham Travel Guide (4.4★)'
-description: Nokor BaChey (Wat Nokor) is a 11th-century sandstone temple on the edge of Kampong Cham town, with a working Buddhist monastery built right inside its ancient walls. 4.4★ (608 reviews). What visitors say, hours, and tips.
+description: Nokor BaChey (Wat Nokor) is a 12th-century sandstone temple on the edge of Kampong Cham town, with a working Buddhist monastery built right inside its ancient walls. 4.4★ (608 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Kampong Cham
 category: attraction
@@ -58,44 +58,27 @@ place:
 tags:
   - kampong cham
   - top attraction
-quickAnswer: >-
-  Nokor BaChey (Wat Nokor) is a 11th-century sandstone temple on the edge of
-  Kampong Cham town, with a working Buddhist monastery built right inside its
-  ancient walls. It's open daily 6:30am–8:30pm, quietest around 12pm–1pm on
-  weekdays, and needs about 45–60 minutes to explore. Under-the-radar even by
-  Cambodia standards, it's an easy tuk-tuk ride from the town center.
+quickAnswer: Nokor BaChey (Wat Nokor) is a 12th-century sandstone temple on the edge of Kampong Cham town, with a working Buddhist monastery built right inside its ancient walls. It's open daily 6:30am–8:30pm, quietest around 12pm–1pm on weekdays, and needs about 45–60 minutes to explore. Under-the-radar even by Cambodia standards, it's an easy tuk-tuk ride from the town center.
 faq:
   - q: How do I get to Nokor BaChey from Kampong Cham town?
-    a: >-
-      It's about 2-3km away in Bachey, Kampong Siem District. A tuk-tuk or
-      moto-taxi from town takes roughly 10-15 minutes; cycling is also feasible
-      if it's not too hot.
+    a: It's about 2-3km away in Bachey, Kampong Siem District. A tuk-tuk or moto-taxi from town takes roughly 10-15 minutes; cycling is also feasible if it's not too hot.
   - q: What are the opening hours?
-    a: >-
-      The temple is open daily from 6:30am to 8:30pm, with no weekly closing
-      day.
+    a: The temple is open daily from 6:30am to 8:30pm, with no weekly closing day.
   - q: When is it quietest?
-    a: >-
-      Weekdays between 12pm and 1pm are the calmest window. Weekends stay busy
-      pretty much all day, from around 8am to 8pm, so arrive early or late if
-      visiting then.
+    a: Weekdays between 12pm and 1pm are the calmest window. Weekends stay busy pretty much all day, from around 8am to 8pm, so arrive early or late if visiting then.
   - q: How much time should I plan for a visit?
-    a: >-
-      Most people spend 45 minutes to an hour exploring the galleries and the
-      modern pagoda inside.
+    a: Most people spend 45 minutes to an hour exploring the galleries and the modern pagoda inside.
   - q: Is there an entrance fee?
-    a: >-
-      There's no fixed admission fee, but a small donation toward temple upkeep
-      is customary and appreciated.
+    a: Expect to pay an entrance fee, which also covers Phnom Pros and Phnom Srei just outside town. A small donation toward temple upkeep is also appreciated.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-01'
 ---
 ## Why Nokor BaChey is worth the detour
 
-You come around a bend past rice paddies and suddenly there's laterite and grey sandstone rising out of the dust. Nokor BaChey, better known locally as Wat Nokor, is one of Cambodia's odder architectural survivors: an 11th-century Angkorian temple with a fully functioning modern pagoda built inside its old walls.
+You come around a bend past rice paddies and suddenly there's laterite and grey sandstone rising out of the dust. Nokor BaChey, better known locally as Wat Nokor, is one of Cambodia's odder architectural survivors: a 12th-century Angkorian temple with a fully functioning modern pagoda built inside its old walls.
 
-Monks in saffron robes walk past carved lintels depicting Hindu and Buddhist deities. Incense smoke drifts through doorways framed by sandstone reliefs nearly a thousand years old. It's a working temple layered onto a ruin, not a roped-off museum piece.
+Monks in saffron robes walk past carved lintels depicting Hindu and Buddhist deities. Incense smoke drifts through doorways framed by sandstone reliefs more than 800 years old. It's a working temple layered onto a ruin, not a roped-off museum piece.
 
 ## Getting there
 
@@ -127,7 +110,7 @@ This is still an under-the-radar stop even by Kampong Cham standards, so you won
 
 - **Dress modestly.** It's an active place of worship: cover shoulders and knees, and be ready to remove your shoes before entering the vihara.
 - **Go at midday on a weekday** if you want near-empty galleries, since visitor numbers tend to thin out during the hottest part of the day.
-- **Bring small riel notes.** Small donations toward temple upkeep are customary and appreciated, though there's no fixed admission fee.
+- **Bring small riel notes.** There's an entrance fee, which also covers Phnom Pros and Phnom Srei, and small donations toward temple upkeep are appreciated.
 - **Greet monks respectfully**, a slight bow (sampeah) with palms together is the standard local gesture, especially if you end up chatting with one, which happens often here.
 - **Combine it with Kampong Cham town**, the riverside promenade, Wat Nokor's own quiet grounds, and the nearby bamboo bridge to Koh Paen island (seasonal, rebuilt each dry season) make for an easy half-day loop.
 

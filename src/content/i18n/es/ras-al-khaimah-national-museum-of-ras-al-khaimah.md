@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ras-al-khaimah-national-museum-of-ras-al-khaimah
-srcHash: '2e1da26bfba8'
+srcHash: '17eb326fb16f'
 title: 'Museo Nacional de Ras Al Khaimah: Guía de viaje (4,3★)'
 description: 'El Museo Nacional de Ras Al Khaimah ocupa el antiguo fuerte de los Qawasim en el casco antiguo de RAK (Old Town), abierto de martes a domingo de 8:00 a 18:00 (cerrado los lunes). 4,3★ (1.636 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Ras Al Khaimah ocupa el antiguo fuerte de los Qawasim en el casco antiguo de RAK (Old Town), abierto de martes a domingo de 8:00 a 18:00 (cerrado los lunes). Conviene reservar entre 45 y 60 minutos para recorrer sus salas de bloques de coral, dedicadas a las herramientas de perlería, las armas y la arqueología. Lo mejor es ir temprano en una mañana de entre semana, cuando el patio todavía está tranquilo y la luz aún no ha convertido los muros de piedra en un horno.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: De martes a domingo, de 8:00 a 18:00. Permanece cerrado todo el día los lunes.
+    a: De martes a domingo, de 8:00 a 18:00, con último acceso a las 17:30. Permanece cerrado todo el día los lunes y el primer día del Eid.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de los visitantes necesita entre 45 y 60 minutos para recorrer con calma el patio y las galerías.
   - q: ¿Cómo se llega al museo?

@@ -56,7 +56,7 @@ faq:
     a: The Jebel Hafeet Desert Park and Green Mubazzarah gardens sit at the mountain's base with warm springs and picnic areas, both easy to combine with the drive up.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Jebel Hafeet is worth the drive
@@ -80,7 +80,7 @@ As you climb, the temperature noticeably drops and the view opens up behind you,
 
 Near the summit there's a large parking area and a viewing platform where most people stop. On a clear day you can see for tens of kilometres across the border region into Oman, with the jagged, sun-bleached ridgeline of the Hajar foothills stretching out below.
 
-The mountain is also known for the Mercure Grand Jebel Hafeet Hotel, perched dramatically on the upper slopes. A good marker for how far up you've come. Near the base, the Jebel Hafeet Desert Park and the Green Mubazzarah gardens make an easy add-on, with natural warm springs and picnic lawns at the foot of the rock face.
+The mountain is also known for the Oryx Grand Jebel Hafeet hotel (formerly the Mercure Grand), perched dramatically on the upper slopes. A good marker for how far up you've come. Near the base, the Jebel Hafeet Desert Park and the Green Mubazzarah gardens make an easy add-on, with natural warm springs and picnic lawns at the foot of the rock face.
 
 Archaeology buffs should know Jebel Hafeet gave its name to the "Hafit period," after Bronze Age beehive tombs discovered scattered across its lower slopes, some of the oldest structural remains in the UAE.
 

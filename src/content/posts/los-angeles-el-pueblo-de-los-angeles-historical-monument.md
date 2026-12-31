@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJgQpEAUXGwoARoG9LzK0GhV0
   name: El Pueblo de Los Ángeles Historical Monument
-  address: '125 Paseo de la Plz, Los Angeles, CA 90012, USA'
+  address: 125 Paseo de la Plz, Los Angeles, CA 90012, USA
   rating: 4.5
   userRatingsTotal: 1536
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6738799760956420000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6738799760956420000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.0565245
   lng: -118.2387684
   phone: +1 213-485-6855
-  openingHours:
-    - 'Monday: 8:00 AM – 10:00 PM'
-    - 'Tuesday: 8:00 AM – 10:00 PM'
-    - 'Wednesday: 8:00 AM – 10:00 PM'
-    - 'Thursday: 8:00 AM – 10:00 PM'
-    - 'Friday: 8:00 AM – 10:00 PM'
-    - 'Saturday: 8:00 AM – 10:00 PM'
-    - 'Sunday: 8:00 AM – 10:00 PM'
   busyness:
     updated: 2026-08-09T00:00:00.000Z
     weekdayQuiet:
@@ -55,29 +46,25 @@ place:
       - 17
       - 18
     venueId: ven_30566847304b7a4c39476f52416f7747585541457051674a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - los angeles
   - old quarter
-quickAnswer: >-
-  El Pueblo de Los Ángeles Historical Monument is the 44-acre birthplace of the
-  city, anchored by Olvera Street's market stalls, just steps from Union Station
-  in downtown LA. It's open daily 8am–10pm and free to wander. Go on a weekday
-  between 8am and 9am for near-empty brick paths, and avoid weekend
-  midday-to-evening crowds.
+quickAnswer: El Pueblo de Los Ángeles Historical Monument is the 44-acre birthplace of the city, anchored by Olvera Street's market stalls, just steps from Union Station in downtown LA. Olvera Street opens daily, usually from 9am, and is free to wander; the museums generally keep shorter hours, Tuesday to Sunday. Go on a weekday between 8am and 9am, before most shops open, for near-empty brick paths, and avoid weekend midday-to-evening crowds.
 faq:
   - q: What are the opening hours?
-    a: El Pueblo de Los Ángeles is open daily from 8:00 AM to 10:00 PM, with no day-of-week variation.
+    a: Olvera Street is open every day of the year. The city gives its hours as 9am to 8pm in one place and usually 9am to 6pm in another, with shops and restaurants generally open later on weekends, during major events and in summer. The museums generally open 10am to 3pm, Tuesday to Sunday, though one city page shows 9am to 4pm for Avila Adobe.
   - q: How do I get there without a car?
     a: Take the Metro A, B or D Line to Union Station, then walk about five minutes west across Alameda Street to the plaza entrance.
   - q: When is it quietest?
-    a: Weekdays between 8am and 9am see the fewest visitors. On weekends, the calmest window is 9pm to 10pm; avoid noon to 7pm on weekends, when crowds peak.
+    a: Weekdays between 8am and 9am see the fewest visitors, before most shops open. On weekends, crowds are thinnest from 9pm to 10pm, after the marketplace's listed 8pm closing; avoid noon to 7pm, when they peak.
   - q: Is there an admission fee?
     a: The monument, plaza, and Olvera Street are free to walk around. Small museums like Avila Adobe are free or donation-based, though this can change, so confirm current policy before visiting.
   - q: How long should I plan to spend here?
     a: Most visitors spend 90 minutes to two hours covering the plaza, Olvera Street, and a couple of the small museums.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -97,8 +84,8 @@ Driving in, expect to hunt for downtown parking; several paid lots ring the plaz
 Start at the Old Plaza itself, a circular brick clearing shaded by a huge Moreton Bay fig tree planted in the 1870s. From there, everything else radiates outward.
 
 - **Olvera Street**, a narrow, colorful marketplace lined with vendor stalls selling leather goods, hand-painted pottery, and churros
-- **Avila Adobe**, LA's oldest surviving house, built in 1818, now a small free museum you can walk through in ten minutes
-- **Plaza Firehouse No. 1**, an 1884 firehouse with vintage equipment on display
+- **Avila Adobe**, LA's oldest surviving house, built in 1818, now a small free museum you can walk through in ten minutes (shut from 12:30pm to 1pm from December 2026 to July 2027)
+- **Plaza Firehouse No. 1**, an 1884 firehouse with vintage equipment on display (with the same midday break)
 - **Chinese American Museum**, housed in the last remaining building of LA's original Chinatown
 - **Plaza Church (La Placita)**, an active Catholic parish dating to 1861, still holding daily Mass
 
@@ -106,9 +93,9 @@ Budget 90 minutes to two hours to see the plaza, walk Olvera Street, and pop int
 
 ## When to go
 
-The monument is open every day from 8am to 10pm, so there's no risk of arriving to locked gates. But timing still matters if you want breathing room.
+Olvera Street opens every day. Timing still matters if you want breathing room.
 
-Weekday mornings between 8am and 9am are the quietest stretch by far, vendors are still setting up, and you'll have the brick plaza mostly to yourself. Weekend evenings, from 9pm to 10pm, are the calmest window on Saturday or Sunday.
+Weekday mornings between 8am and 9am are the quietest stretch by far, vendors are still setting up, and you'll have the brick plaza mostly to yourself. Weekend evenings, from 9pm to 10pm, are the calmest window on Saturday or Sunday, though that is after the marketplace's listed 8pm closing.
 
 Avoid weekends between noon and 7pm if you dislike crowds. That's when tour groups, families, and street performers fill Olvera Street shoulder to shoulder.
 

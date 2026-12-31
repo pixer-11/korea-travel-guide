@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bath-bath-guildhall-market
-srcHash: '003e38de500a'
+srcHash: '7cd7c18bc56a'
 title: 'Bath Guildhall Market: guía de viaje (4.4★)'
 description: 'En pleno centro de Bath, sobre High Street y a unos pasos de la abadía y del puente Pulteney, el Bath Guildhall Market es un mercado cubierto de piedra de Bath con puestos de charcutería, dulces, libros y artículos para mascotas, además de un café. Valoración de 4.4★ (1,317 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Bath, sobre High Street y a unos pasos de la abadía y del puente Pulteney, se encuentra el Bath Guildhall Market. Este mercado cubierto de piedra de Bath reúne puestos de charcutería, dulces, libros y artículos para mascotas, además de un café. Abre de lunes a sábado, de 9am–5pm, y cierra los domingos. La visita lleva entre 30–45 minutos, o algo más si decide sentarse en el café.
+quickAnswer: En pleno centro de Bath, sobre High Street y a unos pasos de la abadía y del puente Pulteney, se encuentra el Bath Guildhall Market. Este mercado cubierto de piedra de Bath reúne puestos de charcutería, dulces, libros y artículos para mascotas, además de un café. Abre de lunes a sábado, de 8am–5pm, y cierra los domingos. La visita lleva entre 30–45 minutos, o algo más si decide sentarse en el café.
 faq:
   - q: ¿Dónde se encuentra exactamente el Bath Guildhall Market?
     a: Está en High Street, en el centro de Bath (BA2 4AW), junto al Guildhall, y cuenta con una segunda entrada por Grand Parade, al lado del río. La abadía de Bath queda a pocos minutos a pie hacia el sur y el puente Pulteney, justo al norte.
   - q: ¿Abre el Bath Guildhall Market los domingos?
-    a: No. Cierra los domingos y abre de lunes a sábado, de 9am–5pm. Consulte la información oficial antes de ir, ya que el horario puede variar en torno a los días festivos.
+    a: No. Cierra los domingos y abre de lunes a sábado, de 8am–5pm. Consulte la información oficial antes de ir, ya que el horario puede variar en torno a los días festivos.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 30–45 minutos para recorrer los puestos y contemplar el edificio. Si se detiene en el café, necesitará algo más.
   - q: ¿Qué se puede comprar en el mercado?
@@ -58,13 +58,13 @@ Aquí se viene a disfrutar con calma, no a tachar visitas de una lista. Algunas 
 - **No deje propina en los mostradores.** Lo habitual es simplemente comprar. En el café, dejar unas monedas es un detalle amable, pero nadie lo espera.
 - **Deje libres los pasillos.** Son estrechos, de modo que para mirar con calma es mejor entrar en el espacio del puesto que detenerse en mitad del paso con la bolsa.
 
-A partir de media mañana Bath se llena de excursionistas, por lo que llegar poco después de la apertura de las 9am suele garantizar pasillos más tranquilos. Los sábados el centro atrae a numerosos compradores, así que los días laborables resultan más cómodos.
+A partir de media mañana Bath se llena de excursionistas, por lo que llegar por la mañana, poco después de que abran los puestos, suele garantizar pasillos más tranquilos. Los sábados el centro atrae a numerosos compradores, así que los días laborables resultan más cómodos.
 
 ## Organizar la visita según el horario
 
-El mercado abre de lunes a sábado de 9am a 5pm. Permanece cerrado los domingos, una sorpresa desagradable si ha planeado una escapada de fin de semana en torno a él. En ese caso, acuda el sábado o dedique el domingo a la abadía y a la ribera del río.
+El mercado abre de lunes a sábado de 8am a 5pm. Permanece cerrado los domingos, una sorpresa desagradable si ha planeado una escapada de fin de semana en torno a él. En ese caso, acuda el sábado o dedique el domingo a la abadía y a la ribera del río.
 
-Es posible que algunos puestos cierren antes que el edificio, sobre todo a última hora de la tarde. Si le interesa un comerciante en concreto, vaya temprano. Antes de hacer el viaje expresamente, consulte la información oficial del mercado, ya que el horario puede variar en torno a los días festivos.
+Cada puesto tiene su propio horario, y muchos empiezan a las 9am o a las 9:30am. Si le interesa un comerciante en concreto, vaya a media mañana o más tarde. Antes de hacer el viaje expresamente, consulte la información oficial del mercado, ya que el horario puede variar en torno a los días festivos.
 
 ## Cómo encajarlo en una jornada
 

@@ -53,31 +53,18 @@ quickAnswer: >-
   plan to walk the full loop toward the adjacent Chiayi Park.
 faq:
   - q: Is there an entrance fee for Chiayi Botanical Garden?
-    a: >-
-      No, there's no admission charge and no staffed gate. It's open 24 hours
-      daily, free to walk through anytime.
+    a: No, there's no admission charge and no staffed gate. It's open 24 hours daily, free to walk through anytime.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning or a couple of hours before sunset, when low light angles
-      through the mahogany trees. Midday is shaded and cool but visually
-      flatter.
+    a: Early morning or a couple of hours before sunset, when low light angles through the mahogany trees. Midday is shaded and cool but visually flatter.
   - q: How do I get to the garden without a car?
-    a: >-
-      There's no direct public transit line, so most visitors use a taxi,
-      scooter, or bike from central Chiayi or the train station, a short ride
-      away.
+    a: Buses stop close by, at the Minquan and Wufu junction and at the Chiayi Vocational High School (Chiayi Park) stop. A taxi, scooter or bike from central Chiayi or the train station is also a short ride.
   - q: How long should I plan to spend here?
-    a: >-
-      About 45 minutes to an hour for the garden alone. Add another hour or two
-      if you continue into adjacent Chiayi Park, which most visitors do.
+    a: About 45 minutes to an hour for the garden alone. Add another hour or two if you continue into adjacent Chiayi Park, which most visitors do.
   - q: Is there a best season to visit?
-    a: >-
-      Late spring into early summer, when fallen mahogany seed pods and spinning
-      winged samaras cover the ground beneath the canopy, a natural cycle rather
-      than a scheduled event.
+    a: Spring, roughly February to April, when fallen mahogany seed pods and spinning winged samaras cover the ground beneath the canopy, a natural cycle rather than a scheduled event.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2027-01-01'
 ---
 
 Most visitors expect a manicured municipal garden with labeled flowerbeds. What they find instead is a dense stand of towering mahogany trees, planted during the Japanese colonial era as an experimental forestry plot, now grown into a tunnel of trunks so straight and closely spaced that the whole place reads more like a cathedral nave than a park.
@@ -106,13 +93,13 @@ Midday sun barely penetrates the canopy, so the interior stays shaded and cool e
 
 ## The mahogany-seed season
 
-Late spring into early summer, the ground under the canopy fills with fallen seed pods and the winged samaras that spin down from the branches. This is the closest thing the garden has to a signature seasonal event, and it's worth timing a visit around if you're already in Chiayi during those months.
+In spring, roughly February to April, the ground under the canopy fills with fallen seed pods and the winged samaras that spin down from the branches. This is the closest thing the garden has to a signature seasonal event, and it's worth timing a visit around if you're already in Chiayi during those months.
 
 Outside that window, the trees are still the main event, just without the ground-litter photo opportunities that show up so often in visitor pictures. There's no scheduled festival or ticketed anything tied to this; it's simply a natural cycle that locals and repeat visitors know to watch for.
 
 ## Getting there and moving around
 
-The garden sits in Chiayi City's East District, near Dongchuan Village, close enough to central Chiayi that a taxi or scooter ride from the train station is short and inexpensive. There's no public transit line running directly to the gate, so most visitors arrive by scooter, bike, taxi, or on foot if they're already exploring Chiayi Park next door.
+The garden sits in Chiayi City's East District, near Dongchuan Village, close enough to central Chiayi that a taxi or scooter ride from the train station is short and inexpensive. Buses stop close by, and you can also arrive by scooter, bike, taxi, or on foot if you're already exploring Chiayi Park next door.
 
 Parking near the entrance is informal roadside space rather than a dedicated lot, so arriving by scooter or bike gives you more flexibility than a car. Because the garden connects directly to Chiayi Park, a common route is to park once near the park and walk between the two.
 
@@ -126,6 +113,6 @@ Bring water and bug spray if you're visiting in warmer months. The canopy cover 
 
 ## Nearby to combine with your visit
 
-Chiayi Park borders the garden directly, and it holds its own attractions worth folding into the same outing, including a historic Shinto shrine structure and a small zoo. Combining both in one visit is the standard move for anyone making the trip out from central Chiayi.
+Chiayi Park borders the garden directly, and it holds its own attractions worth folding into the same outing, including a historic Shinto shrine structure. Combining both in one visit is the standard move for anyone making the trip out from central Chiayi.
 
 Given the short distance and shared boundary, treat the botanical garden as the calmer, shadier bookend to a longer walk rather than an isolated stop. An hour here plus another hour or two in Chiayi Park makes for a full, unhurried half-day without needing to backtrack into the city center in between.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malaga-jardines-de-pedro-luis-alonso
-srcHash: 'ce662bb02149'
+srcHash: '4c7a65a9f4ec'
 title: 'Jardines de Pedro Luis Alonso: Guía de viaje de Málaga (4,5★)'
 description: 'Los Jardines de Pedro Luis Alonso se encuentran junto al Ayuntamiento de Málaga, en el Distrito Centro: un jardín pequeño y formal de setos recortados, rosaledas y un estanque de nenúfares, abierto las 24 horas y de entrada gratuita. 4,5★ (1.471 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Los Jardines de Pedro Luis Alonso se encuentran junto al Ayuntamiento de Málaga, en el Distrito Centro: un jardín pequeño y formal de setos recortados, rosaledas y un estanque de nenúfares, abierto las 24 horas y de entrada gratuita. Los fines de semana, el jardín suele estar más tranquilo de 7:00 a 8:00 y de 13:00 a 16:00. Entre semana, evite las horas de mayor afluencia, de 7:00 a 9:00. Basta con dedicarle entre 15 y 20 minutos de camino hacia la Alcazaba o el puerto.'
@@ -28,7 +28,7 @@ Detrás del jardín, las murallas de la Alcazaba trepan por la ladera y crean un
 
 ## Cómo llegar y cuándo ir
 
-La dirección es C. Guillén Sotelo, 31, en el Distrito Centro, justo enfrente del Ayuntamiento de Málaga. Se llega caminando en cinco o diez minutos, por un trayecto llano, desde la Plaza de la Marina o la catedral.
+La dirección es C. Guillén Sotelo, 31, en el Distrito Centro, en el lado este del Ayuntamiento de Málaga. Se llega caminando en cinco o diez minutos, por un trayecto llano, desde la Plaza de la Marina o la catedral.
 
 El jardín nunca cierra: permanece abierto las 24 horas todos los días de la semana, aunque de noche no hay ninguna iluminación espectacular, solo las farolas de la calle y los focos del edificio contiguo.
 
@@ -48,7 +48,7 @@ Al no estar vallado y ser gratuito, no hay colas, ni taquilla, ni plano impreso:
 
 ## Cómo aprovechar una visita corta
 
-Con quince o veinte minutos se recorre bien, más si te sientas junto al estanque. No hace falta llevar más que agua y protección solar: la sombra escasea al mediodía, ya que la mayoría de los árboles son palmeras jóvenes y no grandes copas frondosas.
+Con quince o veinte minutos se recorre bien, más si te sientas junto al estanque. No hace falta llevar más que agua y protección solar: la sombra escasea al mediodía.
 
 Los fotógrafos obtienen mejores resultados en las dos primeras horas tras el amanecer, cuando los colores de las rosas se aprecian con nitidez y la grava del camino aún no está removida por el paso de la gente. Conviene combinar la visita con el Paseo del Parque contiguo, un paseo botánico mucho más largo que discurre paralelo al puerto, para no tener que desandar el camino.
 

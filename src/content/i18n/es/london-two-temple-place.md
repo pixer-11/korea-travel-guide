@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: london-two-temple-place
-srcHash: 'e642c74e5013'
+srcHash: '64864767edc0'
 title: 'Two Temple Place: guía de viaje de Londres (4.6★)'
 description: A pocos pasos de la estación de metro de Temple, en pleno Victoria Embankment londinense, se alza Two Temple Place, una mansión victoriana de estilo neogótico. Con una valoración de 4.6★ (1,216 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: A pocos pasos de la estación de metro de Temple, en el Victoria Embankment de Londres, se encuentra Two Temple Place, una mansión victoriana de estilo neogótico. Sus puertas se abren al público sobre todo durante la exposición anual de invierno, dedicada a arte británico de titularidad pública, por lo que conviene consultar las fechas de la temporada en la web oficial antes de ir. Calcule aproximadamente una hora para recorrer las obras, el Gran Salón (Great Hall) revestido de roble y la escalera tallada.
+quickAnswer: A pocos pasos de la estación de metro de Temple, en el Victoria Embankment de Londres, se encuentra Two Temple Place, una mansión victoriana de estilo neogótico. Sus puertas se abren al público sobre todo durante la exposición anual de invierno, dedicada a arte británico de titularidad pública, por lo que conviene consultar las fechas de la temporada en la web oficial antes de ir. Calcule aproximadamente una hora para recorrer las obras, el Gran Salón (Great Hall) revestido de paneles y la escalera tallada.
 faq:
   - q: ¿Cómo se llega a Two Temple Place?
     a: Tome la línea District o Circle hasta la estación de Temple. La salida da a Temple Place, y la casa está a unos pasos hacia el este por esa misma calle, junto al Victoria Embankment.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: En torno a una hora basta para ver la exposición, la escalera tallada y el Gran Salón. Si asiste a una charla o quiere examinar con detalle la carpintería, reserve más tiempo.
   - q: ¿Qué se puede ver además del arte?
-    a: El propio edificio, una mansión neogótica construida en la década de 1890 para William Waldorf Astor. Fíjese en los revestimientos de roble, en la escalera decorada con tallas de Los tres mosqueteros, en la cubierta de vigas de martillo del Gran Salón y en la veleta dorada de la Santa María que corona el tejado.
+    a: El propio edificio, una mansión neogótica construida en la década de 1890 para William Waldorf Astor. Fíjese en los revestimientos de paneles, en la escalera decorada con tallas de Los tres mosqueteros, en la cubierta de vigas de martillo del Gran Salón y en la veleta dorada de la Santa María que corona el tejado.
   - q: ¿Qué más hay en los alrededores?
     a: A pocos minutos hacia el oeste se encuentran Victoria Embankment Gardens, Somerset House y la Courtauld Gallery. Justo al este quedan Temple Church y los Inns of Court, y los Royal Courts of Justice dan al Strand.
 ---
@@ -30,12 +30,12 @@ Hoy el edificio pertenece a una fundación benéfica, que lo abre para exposicio
 
 Nada más cruzar la puerta principal, casi todo lo que le rodea es madera tallada. La gran joya es la escalera principal, cuyos pilares de arranque lucen personajes de *Los tres mosqueteros*, de Alejandro Dumas, uno de los libros preferidos de Astor.
 
-En la planta superior, el Gran Salón ocupa todo el largo del edificio bajo una cubierta de vigas de martillo. A lo largo de sus muros discurre una galería decorada con figuras talladas de personajes históricos y literarios, mientras las vidrieras tiñen la luz de colores.
+En la planta superior, el Gran Salón ocupa todo el largo del edificio bajo una cubierta de vigas de martillo. A lo largo de sus muros corre un friso tallado con personajes de la historia y la ficción, mientras las vidrieras tiñen la luz de colores.
 
 La casa es tan suntuosa que puede llegar a distraerle de los cuadros. Reserve tiempo para disfrutar de ambos:
 
 - **La escalera**, con sus pilares y las pequeñas figuras talladas de la balaustrada
-- **El Gran Salón**, con su techo y las tallas de la galería
+- **El Gran Salón**, con su techo y el friso tallado
 - **La biblioteca** y las salas revestidas de madera más pequeñas, donde suele colgarse buena parte de las obras
 - **El exterior**, con sus tallas y la veleta, que se aprecian mejor desde la acera de enfrente
 

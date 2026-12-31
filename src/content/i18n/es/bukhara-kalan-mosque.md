@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-kalan-mosque
-srcHash: '9cd1782eb678'
+srcHash: '0bca4b39dcba'
 title: 'Mezquita Kalan: Guía de viaje de Bujará (4,8★)'
 description: 'La Mezquita Kalan ocupa el corazón del complejo Po-i-Kalyan, en el centro de Bujará, justo al lado del Minarete Kalyan y frente a la Madraza Mir-i-Arab. 4,8★ (1.657 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Mezquita Kalan se encuentra en el corazón del complejo Po-i-Kalyan, en pleno centro de Bujará, justo al lado del Minarete Kalyan y frente a la Madraza Mir-i-Arab. Abre todos los días de 9:00 a 18:00, y solo el patio ya merece entre 30 y 45 minutos de visita. Conviene ir justo a la apertura o en la última hora antes del cierre para encontrar el enorme patio casi vacío.
@@ -28,7 +28,7 @@ Un patio central está rodeado por una columnata que sostiene numerosas cúpulas
 
 La mezquita es una pieza del conjunto Po-i-Kalyan, situado en la calle Khodja Nurobobod, en el centro de Bujará. Justo al lado se alza el Minarete Kalyan, de 47 metros de altura, la estructura que Gengis Kan habría perdonado por su belleza, según cuenta la tradición. Justo enfrente se encuentra la Madraza Mir-i-Arab, que sigue funcionando como escuela islámica activa.
 
-- Minarete Kalyan: hito contiguo, comparte el mismo patio
+- Minarete Kalyan: se alza en la esquina sureste de la mezquita, unido a su tejado por una pasarela en arco
 - Madraza Mir-i-Arab: frente a la entrada, seminario en funcionamiento, solo se puede ver el exterior
 - Fortaleza del Ark de Bujará: unos 10 minutos a pie hacia el noroeste
 - Plaza Lyab-i Hauz: unos 15 minutos a pie, buen lugar para terminar el paseo

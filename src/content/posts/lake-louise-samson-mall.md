@@ -47,6 +47,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'
+updatedDate: '2027-01-01'
 ---
 
 Lake Louise village is barely a village. A gas station, a few lodges, a campground across the Bow River, and one low cluster of shops off Lake Louise Drive. That cluster is Samson Mall. Nearly everything you forgot to pack in Calgary or Banff can be found inside it.
@@ -62,7 +63,7 @@ The shops cover the basics a mountain hamlet needs:
 - **Laggan's Mountain Bakery**, the long-running bakery and coffee counter most people come for
 - **A grocery market** for picnic supplies, snacks and camping staples
 - **Wilson Mountain Sports**, for gear, rentals and outdoor clothing
-- **Woodruff & Blum**, a bookshop with maps, guidebooks and natural history titles
+- **The Viewpoint**, a bookshop with trail maps, guidebooks and local history titles
 - **A liquor store and a post office**, both rare finds this far into the park
 
 Tenants can change, so treat this as a sketch rather than a directory.

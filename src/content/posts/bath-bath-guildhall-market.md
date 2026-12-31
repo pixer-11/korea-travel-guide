@@ -20,32 +20,33 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Guildhall_Market,_Bath_03.jpg"
 place:
-  id: "ChIJ4TlBShKBcUgRPLbIB4SuyJ4"
-  name: "Bath Guildhall Market"
-  address: "Guildhall Market, Bath BA2 4AW, UK"
+  id: ChIJ4TlBShKBcUgRPLbIB4SuyJ4
+  name: Bath Guildhall Market
+  address: Guildhall Market, Bath BA2 4AW, UK
   rating: 4.4
   userRatingsTotal: 1317
-  googleMapsUrl: "https://maps.google.com/?cid=11441586735424255548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=11441586735424255548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.382404699999995
   lng: -2.3586755
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: Closed"
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: Closed'
+  hoursSource: https://www.bathguildhallmarket.co.uk/
 tags:
   - "bath"
   - "local market"
-quickAnswer: Bath Guildhall Market is a covered Bath stone market on High Street in central Bath, a few steps from Bath Abbey and Pulteney Bridge, with deli, sweet, book and pet supply stalls plus a café. It opens Monday to Saturday, 9am–5pm, and is closed on Sundays. Allow 30–45 minutes, or longer if you sit down at the café.
+quickAnswer: Bath Guildhall Market is a covered Bath stone market on High Street in central Bath, a few steps from Bath Abbey and Pulteney Bridge, with deli, sweet, book and pet supply stalls plus a café. It opens Monday to Saturday, 8am–5pm, and is closed on Sundays. Allow 30–45 minutes, or longer if you sit down at the café.
 faq:
   - q: Where exactly is Bath Guildhall Market?
     a: It's on High Street in central Bath (BA2 4AW), next to the Guildhall, with a second entrance from Grand Parade by the river. Bath Abbey is a few minutes' walk south and Pulteney Bridge is just to the north.
   - q: Is Bath Guildhall Market open on Sundays?
-    a: No. It is closed on Sundays and open Monday to Saturday, 9am–5pm. Check the official listings before going, as hours can change around holidays.
+    a: No. It is closed on Sundays and open Monday to Saturday, 8am–5pm. Check the official listings before going, as hours can change around holidays.
   - q: How long should I spend there?
     a: Allow 30–45 minutes to walk the stalls and look at the building. Stay longer if you stop at the café.
   - q: What can I buy at the market?
@@ -55,6 +56,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## A market hiding behind a doorway
@@ -97,13 +99,13 @@ This is a place for lingering, not ticking off. A few habits make it easier.
 - **Don't tip at the counters.** Buying is the norm. At the café, leaving small change is a kindness, not an expectation.
 - **Keep the aisles clear.** They are narrow, so step into a stall's space to look rather than stopping mid-walkway with a bag.
 
-Bath fills with day-trippers from late morning, so arriving soon after the 9am opening usually means calmer aisles. Saturdays tend to draw shoppers into the centre, which makes weekdays the easier choice.
+Bath fills with day-trippers from late morning, so arriving in the morning, soon after the stalls open, usually means calmer aisles. Saturdays tend to draw shoppers into the centre, which makes weekdays the easier choice.
 
 ## Planning around the hours
 
-The market opens Monday to Saturday from 9am to 5pm. It is closed on Sundays, a costly surprise if you have built a weekend trip around it. Visit on Saturday instead, or plan a Sunday around the Abbey and the riverside.
+The market opens Monday to Saturday from 8am to 5pm. It is closed on Sundays, a costly surprise if you have built a weekend trip around it. Visit on Saturday instead, or plan a Sunday around the Abbey and the riverside.
 
-Some individual stalls may keep shorter hours than the building, especially late in the afternoon. If there is one trader you want, go earlier in the day. Check the market's official listings before a special trip, as hours can change around public holidays.
+Individual stalls keep their own hours, and many start at 9am or 9.30am. If there is one trader you want, aim for mid-morning or later. Check the market's official listings before a special trip, as hours can change around public holidays.
 
 ## Putting it into a day
 

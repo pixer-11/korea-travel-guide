@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bath-mr-b-s-emporium-of-reading-delights
-srcHash: '2f81e782c914'
+srcHash: '7117e1800f5d'
 title: 'Mr B''s Emporium of Reading Delights: guía de viaje de Bath'
 description: En el número 14-15 de John St, en pleno centro de Bath y a pocos pasos de Milsom Street y Queen Square, se encuentra Mr B's Emporium of Reading Delights, una librería independiente con 4.9★ (1,298 reseñas). Descubra qué opinan los visitantes, los horarios y algunos consejos para su visita.
 quickAnswer: 'Mr B''s Emporium of Reading Delights es una librería independiente del centro de Bath, situada en el 14-15 de John St, a pocos pasos de Milsom Street y Queen Square. Lo que de verdad merece la pena es conversar con los libreros: cuénteles cuál fue el último libro que le encantó y le pondrán en las manos alguno del que nunca había oído hablar. Abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 5pm.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué son la cabina de lectura y el «Reading Spa»?
     a: La librería alquila una cabina de lectura privada y ofrece consultas de lectura con reserva previa, que a menudo se compran como regalo. Los detalles para reservar y los precios vigentes figuran en la web oficial de la librería.
   - q: ¿Qué más hay cerca?
-    a: Queen Square, Milsom Street, el Jane Austen Centre en Gay Street, las Assembly Rooms, The Circus y el Royal Crescent quedan a unos diez minutos a pie.
+    a: Queen Square, Milsom Street, el Jane Austen Centre en Gay Street, las Assembly Rooms (cerradas por reformas, con reapertura prevista en 2027), The Circus y el Royal Crescent quedan a unos diez minutos a pie.
 ---
 
 ## Dos escaparates para una larga visita
@@ -51,6 +51,6 @@ La librería se encuentra en la cuadrícula de la parte alta de la ciudad, con s
 - **Queen Square**: a uno o dos minutos hacia el oeste, con su obelisco y sus plátanos.
 - **Jane Austen Centre**: en Gay Street, la calle que sube desde Queen Square. Combina muy bien con la visita a la librería.
 - **The Circus y Royal Crescent**: siguiendo Gay Street hacia arriba se llega a los dos célebres conjuntos georgianos de la ciudad.
-- **Assembly Rooms**: a un corto paseo hacia el norte, en Bennett Street.
+- **Assembly Rooms**: a un corto paseo hacia el norte, en Bennett Street; cerradas por reformas, con reapertura prevista en 2027.
 
 Desde la estación de tren de Bath Spa hay unos 15 minutos a pie en dirección norte, atravesando el centro y pasando junto a la abadía. La librería no dispone de aparcamiento: lo mejor es dejar el coche en uno de los aparcamientos disuasorios de la ciudad o en un aparcamiento céntrico y continuar a pie.

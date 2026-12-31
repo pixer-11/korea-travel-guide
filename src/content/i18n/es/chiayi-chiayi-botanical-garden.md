@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-chiayi-botanical-garden
-srcHash: 'a93aea5bcea5'
+srcHash: '11b3797f2e52'
 title: 'Jardín Botánico de Chiayi: Guía de viaje (4.6★)'
 description: 'El Jardín Botánico de Chiayi se encuentra en el extremo este de la ciudad de Chiayi, en el distrito Este, cerca de Dongchuan Village, y permanece abierto las 24 horas todos los días, sin puerta de acceso ni control de entrada. 4.6★ (1.343 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Botánico de Chiayi se encuentra en el extremo este de la ciudad de Chiayi, en el distrito Este, cerca de Dongchuan Village, y permanece abierto las 24 horas todos los días, sin puerta de acceso ni control de entrada. La mejor hora para visitarlo es temprano por la mañana o al final de la tarde, cuando la copa de las caobas filtra la luz y la humedad aún no ha alcanzado su punto máximo. Si vas de paso, basta con dedicarle entre 45 minutos y una hora; si piensas recorrer todo el circuito hasta el vecino Parque de Chiayi, necesitarás más tiempo.
@@ -11,11 +11,11 @@ faq:
   - q: ¿Cuál es el mejor momento del día para la visita?
     a: Temprano por la mañana o un par de horas antes del atardecer, cuando la luz entra en ángulo bajo entre las caobas. Al mediodía el ambiente es sombreado y fresco, pero visualmente más plano.
   - q: ¿Cómo se llega al jardín sin coche?
-    a: No existe una línea de transporte público directa, así que la mayoría de los visitantes llega en taxi, escúter o bicicleta desde el centro de Chiayi o desde la estación de tren, a poca distancia.
+    a: Hay autobuses que paran cerca, en el cruce de Minquan y Wufu y en la parada Chiayi Vocational High School (Chiayi Park). En taxi, escúter o bicicleta, el trayecto desde el centro de Chiayi o desde la estación de tren también es corto.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Entre 45 minutos y una hora si solo se visita el jardín. Si después se continúa hacia el vecino Parque de Chiayi, como hace la mayoría de los visitantes, conviene sumar una o dos horas más.
   - q: ¿Existe una temporada ideal para ir?
-    a: Finales de primavera y principios de verano, cuando las vainas caídas de las caobas y las sámaras aladas giratorias cubren el suelo bajo la copa de los árboles. No se trata de un evento programado, sino de un ciclo natural.
+    a: La primavera, aproximadamente de febrero a abril, cuando las vainas caídas de las caobas y las sámaras aladas giratorias cubren el suelo bajo la copa de los árboles. No se trata de un evento programado, sino de un ciclo natural.
 ---
 
 La mayoría de los visitantes espera encontrar un jardín municipal cuidado, con parterres etiquetados. Sin embargo, lo que se encuentran es una densa arboleda de caobas imponentes, plantada durante la era colonial japonesa como parcela experimental de silvicultura, que hoy se ha convertido en un túnel de troncos tan rectos y próximos entre sí que el lugar recuerda más a la nave de una catedral que a un parque.
@@ -46,13 +46,13 @@ Como el jardín nunca cierra, hay quien lo visita de noche, pero los senderos no
 
 ## La temporada de las semillas de caoba
 
-Entre finales de primavera y principios de verano, el suelo bajo la copa de los árboles se llena de vainas caídas y de las sámaras aladas que giran al desprenderse de las ramas. Es lo más parecido a un evento estacional distintivo que tiene el jardín, y merece la pena organizar la visita en torno a esas fechas si ya se está en Chiayi por esa época.
+En primavera, aproximadamente de febrero a abril, el suelo bajo la copa de los árboles se llena de vainas caídas y de las sámaras aladas que giran al desprenderse de las ramas. Es lo más parecido a un evento estacional distintivo que tiene el jardín, y merece la pena organizar la visita en torno a esas fechas si ya se está en Chiayi por esa época.
 
 Fuera de esa ventana temporal, los árboles siguen siendo el gran atractivo, solo que sin las oportunidades fotográficas del suelo cubierto de semillas que tanto aparecen en las imágenes de los visitantes. No hay ningún festival programado ni nada relacionado con entradas: se trata simplemente de un ciclo natural que locales y visitantes habituales saben esperar.
 
 ## Cómo llegar y moverse por la zona
 
-El jardín se encuentra en el distrito Este de la ciudad de Chiayi, cerca de Dongchuan Village, lo bastante próximo al centro como para que un trayecto en taxi o escúter desde la estación de tren resulte corto y económico. No existe ninguna línea de transporte público que llegue directamente a la entrada, así que la mayoría de los visitantes llega en escúter, bicicleta, taxi o a pie, si ya están explorando el vecino Parque de Chiayi.
+El jardín se encuentra en el distrito Este de la ciudad de Chiayi, cerca de Dongchuan Village, lo bastante próximo al centro como para que un trayecto en taxi o escúter desde la estación de tren resulte corto y económico. Hay autobuses que paran cerca, y también se puede llegar en escúter, bicicleta, taxi o a pie, si ya se está explorando el vecino Parque de Chiayi.
 
 El aparcamiento cerca de la entrada consiste en espacio informal junto a la carretera, no en un estacionamiento habilitado, así que llegar en escúter o bicicleta ofrece más flexibilidad que hacerlo en coche. Como el jardín conecta directamente con el Parque de Chiayi, una opción habitual es aparcar una sola vez cerca del parque y caminar entre ambos espacios.
 
@@ -66,6 +66,6 @@ Lleva agua y repelente de insectos si visitas el jardín en los meses más cáli
 
 ## Qué combinar con la visita
 
-El Parque de Chiayi linda directamente con el jardín y cuenta con sus propios atractivos, entre ellos una antigua estructura de un santuario sintoísta y un pequeño zoológico, que bien merece la pena incluir en la misma salida. Combinar ambos lugares en una sola visita es lo habitual para quien se desplaza desde el centro de Chiayi.
+El Parque de Chiayi linda directamente con el jardín y cuenta con sus propios atractivos, entre ellos una antigua estructura de un santuario sintoísta, que bien merece la pena incluir en la misma salida. Combinar ambos lugares en una sola visita es lo habitual para quien se desplaza desde el centro de Chiayi.
 
 Dada la corta distancia y el límite compartido entre ambos, conviene ver el jardín botánico como el extremo más tranquilo y sombreado de un paseo más largo, en lugar de como una parada aislada. Una hora aquí, más otra hora o dos en el Parque de Chiayi, da para una media jornada completa y sin prisas, sin necesidad de volver al centro de la ciudad entre medias.

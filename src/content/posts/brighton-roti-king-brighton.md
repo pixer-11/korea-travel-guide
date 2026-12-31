@@ -83,7 +83,7 @@ faq:
       minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2027-01-01'
 ---
 
 ## Flatbread, curry and a Ship Street address
@@ -118,7 +118,7 @@ Treat that list as a guide to the cuisine rather than a promise of the menu. Ask
 
 ## Finding 57 Ship Street
 
-Ship Street runs north to south from the Duke Street end of The Lanes down to King's Road and the seafront. The restaurant is at number 57, postcode BN1 1AF.
+Ship Street runs north to south from North Street, along the edge of The Lanes, down to King's Road and the seafront. The restaurant is at number 57, postcode BN1 1AF.
 
 From Brighton railway station, walk straight downhill along Queen's Road and West Street toward the sea. Then cut left into the lanes. It takes roughly 15 minutes on foot and it's all downhill on the way there. The return trip is the uphill one, which is worth knowing after a big lunch.
 

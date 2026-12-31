@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-jebel-hafeet-mountain
-srcHash: '0b6b0c30204f'
+srcHash: '1f04b59f18c5'
 title: 'Monte Jebel Hafeet: guía de viaje de Al Ain (4,7★)'
 description: 'El monte Jebel Hafeet, en Al Ain, es el segundo pico más alto de los Emiratos Árabes Unidos y se llega a él por una carretera de montaña asfaltada de 12 km que serpentea en curvas hasta un mirador cercano a la cima. 4,7★ (1.215 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El monte Jebel Hafeet, en Al Ain, es el segundo pico más alto de los Emiratos Árabes Unidos y se llega a él por una carretera de montaña asfaltada de 12 km que serpentea en curvas hasta un mirador cercano a la cima. El mejor momento para visitarlo es a última hora de la tarde, hacia el atardecer, cuando la calima del desierto se suaviza y las temperaturas bajan lo suficiente como para disfrutar de los miradores. Sigue siendo un lugar relativamente poco conocido en comparación con los grandes atractivos de Abu Dabi y Dubái, así que no tendrás que lidiar con multitudes ni siquiera los fines de semana.
@@ -39,7 +39,7 @@ A medida que se asciende, la temperatura baja de forma notable y la vista se abr
 
 Cerca de la cumbre hay una amplia zona de aparcamiento y una plataforma mirador donde se detiene la mayoría de los visitantes. En un día despejado se puede ver a decenas de kilómetros de distancia, más allá de la frontera, hacia Omán, con la línea irregular y blanqueada por el sol de las estribaciones de las montañas Hajar extendiéndose abajo.
 
-La montaña también es conocida por el hotel Mercure Grand Jebel Hafeet, encaramado de forma espectacular en las laderas superiores, una buena referencia para calcular cuánto se ha subido. Cerca de la base, el Parque Desértico de Jebel Hafeet y los jardines de Green Mubazzarah son un complemento fácil de añadir a la visita, con aguas termales naturales y céspedes para picnic al pie de la roca.
+La montaña también es conocida por el hotel Oryx Grand Jebel Hafeet (antes Mercure Grand), encaramado de forma espectacular en las laderas superiores, una buena referencia para calcular cuánto se ha subido. Cerca de la base, el Parque Desértico de Jebel Hafeet y los jardines de Green Mubazzarah son un complemento fácil de añadir a la visita, con aguas termales naturales y céspedes para picnic al pie de la roca.
 
 Los aficionados a la arqueología deben saber que Jebel Hafeet dio nombre al llamado "período Hafit", en referencia a las tumbas de la Edad del Bronce con forma de colmena descubiertas dispersas por sus laderas bajas, algunas de las estructuras más antiguas conservadas en los Emiratos Árabes Unidos.
 

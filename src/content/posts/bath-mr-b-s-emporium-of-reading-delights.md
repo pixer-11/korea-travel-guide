@@ -51,10 +51,11 @@ faq:
   - q: What is the reading booth or Reading Spa?
     a: The shop rents a private reading booth and offers booked reading consultations, often bought as gifts. Booking details and current prices are on the shop's official website.
   - q: What else is nearby?
-    a: Queen Square, Milsom Street, the Jane Austen Centre on Gay Street, the Assembly Rooms, and the Circus and Royal Crescent are all within about ten minutes on foot.
+    a: Queen Square, Milsom Street, the Jane Austen Centre on Gay Street, the Assembly Rooms (closed for renovation, due to reopen in 2027), and the Circus and Royal Crescent are all within about ten minutes on foot.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
+updatedDate: '2027-01-01'
 ---
 
 ## Two shopfronts, one long browse
@@ -90,6 +91,6 @@ The shop is in the upper town's grid of honey-coloured Bath stone. Most of Bath'
 - **Queen Square**: a minute or two west, with its obelisk and plane trees.
 - **Jane Austen Centre**: on Gay Street, running up from Queen Square. It pairs well with a bookshop visit.
 - **The Circus and Royal Crescent**: continue up Gay Street for the city's two famous Georgian set pieces.
-- **Assembly Rooms**: a short walk north on Bennett Street.
+- **Assembly Rooms**: a short walk north on Bennett Street, closed for renovation and due to reopen in 2027.
 
 From Bath Spa railway station it is about a 15-minute walk north through the centre, past the Abbey. There's no parking at the shop. Use one of the city's park-and-ride sites or a central car park, then walk.

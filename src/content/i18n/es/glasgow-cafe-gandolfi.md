@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: glasgow-cafe-gandolfi
-srcHash: '7c12c7cd64c9'
+srcHash: 'a1abd764c995'
 title: 'Cafe Gandolfi: guía de viaje de Glasgow (4.6★)'
 description: En el 64 de Albion Street, en la Merchant City de Glasgow, se encuentra Cafe Gandolfi, un bistró de larga fama. Con 4.6★ (1,785 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: En el 64 de Albion Street, en plena Merchant City de Glasgow, se encuentra Cafe Gandolfi, un bistró de larga fama. De martes a sábado sirve desde el desayuno hasta la cena tardía. Los lunes y los domingos cierra a las 4pm. Si va en fin de semana, tenga en cuenta que la previsión no marca ninguna franja tranquila y que conviene evitar el tramo de 2pm a 10pm.
+quickAnswer: En el 64 de Albion Street, en plena Merchant City de Glasgow, se encuentra Cafe Gandolfi, un bistró de larga fama. De martes a sábado sirve desde el desayuno hasta la cena. Los lunes y los domingos cierra a las 3pm. Si va en fin de semana, tenga en cuenta que no hay ninguna franja especialmente tranquila y que conviene evitar el sábado de 2pm a 10pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cafe Gandolfi?
-    a: En fin de semana, la previsión no marca ninguna franja tranquila, y el domingo el local cierra a las 4pm. Los fines de semana, entre las 2pm y las 10pm, hay mucha más gente, así que es mejor evitar esas horas. Los desayunos entre semana, a partir de las 8am, suelen ser tranquilos.
+    a: En fin de semana no hay ninguna franja especialmente tranquila, y el domingo el local cierra a las 3pm. Los sábados, entre las 2pm y las 10pm, es cuando más gente hay, así que es mejor evitar esas horas. Los desayunos entre semana, a partir de las 8am, suelen ser tranquilos.
   - q: ¿Cafe Gandolfi abre para cenar todas las noches?
-    a: No. De martes a sábado abre hasta las 11pm. El lunes abre a las 8am y cierra a las 4pm, y el domingo abre de 9am a 4pm, de modo que esos dos días no se sirven cenas.
+    a: No. De martes a jueves abre hasta las 10pm, y los viernes y sábados, hasta las 11pm. El lunes abre a las 8am y cierra a las 3pm, y el domingo abre de 9am a 3pm, de modo que esos dos días no se sirven cenas.
   - q: ¿Cómo se llega a Cafe Gandolfi?
     a: El local está en el 64 de Albion Street, en la Merchant City. La estación de Argyle Street queda a pocos minutos a pie. La de Glasgow Queen Street está a unos 10 minutos, pasando por George Square.
   - q: ¿Hace falta reservar?
@@ -38,13 +38,13 @@ En los alrededores se encuentran el Tron Theatre, en Trongate; la Galería de Ar
 
 Nada condiciona tanto la visita como el horario:
 
-- **De martes a sábado**: de 8am a 11pm, así que puede ir a desayunar, a almorzar o a cenar
-- **Lunes**: de 8am a 4pm, solo durante el día
-- **Domingo**: de 9am a 4pm, ideal para un brunch pero no para cenar
+- **De martes a sábado**: desde las 8am, con cierre a las 10pm de martes a jueves y a las 11pm los viernes y sábados, así que puede ir a desayunar, a almorzar o a cenar
+- **Lunes**: de 8am a 3pm, solo durante el día
+- **Domingo**: de 9am a 3pm, ideal para un brunch pero no para cenar
 
 Es decir, los domingos y los lunes no se sirven cenas. La afluencia del fin de semana es el otro factor que hay que tener en cuenta. Procure no presentarse en el momento de más afluencia, a primera hora de la tarde, un sábado o un domingo.
 
-El sábado, la previsión no marca ninguna franja tranquila, así que llegar por la mañana, mucho antes del tramo de más afluencia que empieza a las 2pm, es la forma más fácil de conseguir mesa sin haberla planeado. El domingo la mayor afluencia va de las 2pm hasta el cierre de las 4pm, así que ese día vaya también más temprano.
+El sábado, la previsión no marca ninguna franja tranquila, así que llegar por la mañana, mucho antes del tramo de más afluencia que empieza a las 2pm, es la forma más fácil de conseguir mesa sin haberla planeado. El domingo la mayor afluencia va de las 2pm hasta el cierre de las 3pm, así que ese día vaya también más temprano.
 
 Un desayuno entre semana, a partir de las 8am, es la manera más tranquila de admirar con calma los muebles de Stead antes de que lleguen a almorzar los empleados de las oficinas cercanas. Para un almuerzo o un café, calcule una hora. Para una cena con bebidas, cuente con casi dos.
 

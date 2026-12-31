@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-snoopers-paradise
-srcHash: '90db36f18afe'
+srcHash: '9023a557475d'
 title: 'Snoopers Paradise: guía de viaje de Brighton (4.5★)'
 description: 'En el North Laine de Brighton, en el 7/8 de Kensington Gardens, se encuentra Snoopers Paradise, un gran mercadillo cubierto de antigüedades y objetos vintage al que se llega en unos 10 minutos bajando a pie desde la estación de Brighton. 4.5★ (1,092 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 7/8 de Kensington Gardens, dentro del North Laine de Brighton, se encuentra Snoopers Paradise, un amplio mercadillo cubierto de antigüedades y artículos vintage. Desde la estación de Brighton se llega en unos 10 minutos de paseo cuesta abajo. Abre de lunes a sábado de 10:15am a 5:45pm y los domingos de 11:15am a 4:45pm. Si va en fin de semana, procure llegar entre las 11am y las 12pm, ya que de 12pm a 5pm se llena de gente.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Snoopers Paradise?
     a: Los fines de semana, la franja más tranquila es la de 11am a 12pm. Conviene evitar el horario de 12pm a 5pm del sábado y el domingo, que es cuando más gente hay. Tenga en cuenta que el domingo no abre hasta las 11:15am.
   - q: ¿Cómo se llega a Snoopers Paradise desde la estación de Brighton?
-    a: Salga por el acceso de Queens Road y baje la cuesta hasta el North Laine. Hasta el 7/8 de Kensington Gardens hay unos 10 minutos a pie. Se trata de un callejón peatonal paralelo a Sydney Street y Gardner Street.
+    a: Salga por el acceso de Queens Road y baje la cuesta hasta el North Laine. Hasta el 7/8 de Kensington Gardens hay unos 10 minutos a pie. Se trata de un breve callejón peatonal entre North Road y Gloucester Road.
   - q: ¿Cuál es el horario de apertura?
     a: 'De lunes a sábado abre de 10:15am a 5:45pm. Los domingos el horario es más corto, ya que abre más tarde y cierra antes: de 11:15am a 4:45pm.'
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer con calma los puestos de los distintos comerciantes, cuente al menos con una hora. A un coleccionista empedernido se le pueden ir fácilmente dos.
   - q: ¿Qué más hay por la zona?
-    a: A una manzana quedan Sydney Street y Gardner Street, donde encontrará más tiendas independientes y cafeterías. Brighton Dome y el Royal Pavilion están a unos cinco minutos a pie, y el paseo marítimo, a unos 15 minutos cuesta abajo.
+    a: Muy cerca quedan Sydney Street y Gardner Street, donde encontrará más tiendas independientes y cafeterías. Brighton Dome y el Royal Pavilion están a unos cinco minutos a pie, y el paseo marítimo, a unos 15 minutos cuesta abajo.
 ---
 
 ## Un mercadillo para rebuscar a fondo
@@ -26,7 +26,7 @@ Aquí el encanto está en rebuscar, no en echar un vistazo. Como en la sala nada
 
 ## Cómo encontrarlo en Kensington Gardens
 
-Su dirección es 7/8 Kensington Gardens, BN1 4AL, en pleno North Laine, la cuadrícula de calles estrechas que se extiende entre la estación de Brighton y el mar. Kensington Gardens es un breve callejón peatonal que une North Road con Gloucester Road y discurre en paralelo a Sydney Street y Gardner Street.
+Su dirección es 7/8 Kensington Gardens, BN1 4AL, en pleno North Laine, la cuadrícula de calles estrechas que se extiende entre la estación de Brighton y el mar. Kensington Gardens es un breve callejón peatonal que une North Road con Gloucester Road.
 
 Para ir andando desde la estación de Brighton:
 
@@ -74,7 +74,7 @@ Es un hallazgo más discreto que las atracciones del paseo marítimo. Trátelo c
 Snoopers Paradise está rodeado de algunas de las calles más agradables de Brighton para pasear. Al terminar, tendrá muy cerca todo lo siguiente:
 
 - **El propio Kensington Gardens**, con una hilera de pequeñas tiendas independientes en el mismo callejón
-- **Sydney Street y Gardner Street**, a una manzana, con más tiendas independientes y cafeterías
+- **Sydney Street y Gardner Street**, muy cerca, con más tiendas independientes y cafeterías
 - **Brighton Dome y el Royal Pavilion**, a unos cinco minutos a pie en dirección sureste, cruzando Church Street
 - **El paseo marítimo y el Brighton Palace Pier**, a unos 15 minutos cuesta abajo atravesando The Lanes
 

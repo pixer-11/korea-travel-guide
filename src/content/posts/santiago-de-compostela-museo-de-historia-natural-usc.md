@@ -1,6 +1,6 @@
 ---
 title: 'Museo de Historia Natural-USC: Santiago de Compostela Travel Guide'
-description: Museo de Historia Natural-USC sits inside Parque Vista Alegre in Santiago de Compostela, a short walk south of the old town, and it's easy to visit in under an hour. 4.6★ (1,149 reviews). What visitors say, hours, and tips.
+description: Museo de Historia Natural-USC sits inside Parque Vista Alegre in Santiago de Compostela, a short walk north of the old town, and it's easy to visit in under an hour. 4.6★ (1,149 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Santiago de Compostela
 category: attraction
@@ -25,60 +25,33 @@ gallery:
 place:
   id: ChIJBfQC82r-Lg0RSTrENUbNBpY
   name: Museo de Historia Natural-USC
-  address: 'Parque Vista Alegre, s/n, 15705 Santiago de Compostela, A Coruña, Spain'
+  address: Parque Vista Alegre, s/n, 15705 Santiago de Compostela, A Coruña, Spain
   rating: 4.6
   userRatingsTotal: 1149
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10810553656982911561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10810553656982911561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 42.8867672
   lng: -8.545711899999999
   phone: +34 881 81 63 50
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 10:30 AM – 2:00 PM, 4:30 – 8:00 PM'
-    - 'Wednesday: 10:30 AM – 2:00 PM, 4:30 – 8:00 PM'
-    - 'Thursday: 10:30 AM – 2:00 PM, 4:30 – 8:00 PM'
-    - 'Friday: 10:30 AM – 2:00 PM, 4:30 – 8:00 PM'
-    - 'Saturday: 10:30 AM – 2:00 PM, 4:30 – 8:00 PM'
-    - 'Sunday: 11:00 AM – 2:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - santiago de compostela
   - museum
-quickAnswer: >-
-  Museo de Historia Natural-USC sits inside Parque Vista Alegre in Santiago de
-  Compostela, a short walk south of the old town, and it's easy to visit in
-  under an hour. It's closed Mondays, open split morning/afternoon hours Tuesday
-  to Saturday (10:30am-2pm and 4:30-8pm) and mornings only on Sunday (11am-2pm).
-  Go on a weekday afternoon if you want the galleries close to empty; this
-  university museum still flies under most tourists' radar.
+quickAnswer: Museo de Historia Natural-USC sits inside Parque Vista Alegre in Santiago de Compostela, a short walk north of the old town, and it's easy to visit in under an hour. It's closed Mondays, open split morning and afternoon hours Tuesday to Saturday and mornings only on Sunday (11am-2pm). Go on a weekday afternoon if you want the galleries close to empty; this university museum still flies under most tourists' radar.
 faq:
   - q: How do I get to Museo de Historia Natural-USC from the old town?
-    a: >-
-      It's about a 15-20 minute walk south from Praza do Obradoiro into Parque
-      Vista Alegre; there's no metro in Santiago, so walking or a short taxi are
-      the main options.
+    a: It's about a 15-20 minute walk north from Praza do Obradoiro into Parque Vista Alegre; there's no metro in Santiago, so walking or a short taxi are the main options.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Saturday it's open 10:30am-2pm and again 4:30-8pm; Sunday it's
-      11am-2pm only; it's closed all day Monday.
+    a: to Saturday it's open 10am-2pm (from 10:30am in summer, 23 June to 13 September) and again 4:30-8pm; Sunday it's 11am-2pm only; it's closed all day Monday. It also shuts on some holidays (in 2027 these include 1 and 6 January and 24 to 26 December), and on other public holidays it opens only from 11am to 2pm.
   - q: How much time should I plan for the visit?
-    a: >-
-      Most visitors get through the collection comfortably in 45 minutes to an
-      hour, making it easy to pair with a park walk or another nearby stop.
+    a: Most visitors get through the collection comfortably in 45 minutes to an hour, making it easy to pair with a park walk or another nearby stop.
   - q: Is it good for kids?
-    a: >-
-      Yes, the mounted animal specimens, from foxes to birds of prey, tend to
-      engage children well, and families often use it as a break from
-      church-heavy Camino itineraries.
+    a: Yes, the mounted animal specimens, from foxes to birds of prey, tend to engage children well, and families often use it as a break from church-heavy Camino itineraries.
   - q: Is this a well-known tourist attraction?
-    a: >-
-      Not really; it's a university museum that stays under most tourists'
-      radar, so it's usually far quieter than the cathedral sights, especially
-      on weekday afternoons after the 4:30pm reopening.
+    a: Not really; it's a university museum that stays under most tourists' radar, so it's usually far quieter than the cathedral sights, especially on weekday afternoons after the 4:30pm reopening.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2027-01-01'
 ---
 ## What this place actually is
 
@@ -88,17 +61,17 @@ That academic feel is part of the appeal. Labels lean informative rather than fl
 
 ## Finding it in Parque Vista Alegre
 
-The museum sits inside Parque Vista Alegre, a green pocket south of the historic center, rather than on any of the pilgrim-trodden streets around the cathedral. From Praza do Obradoiro it's roughly a 15 to 20 minute walk, mostly downhill on the way there. There's no metro system in Santiago, so most visitors either walk or take a short taxi ride.
+The museum sits inside Parque Vista Alegre, a green pocket north of the historic center, rather than on any of the pilgrim-trodden streets around the cathedral. From Praza do Obradoiro it's roughly a 15 to 20 minute walk. There's no metro system in Santiago, so most visitors either walk or take a short taxi ride.
 
 Once inside the park, look for the museum building set among the trees; it reads more like a park pavilion than a grand museum facade, which catches first-time visitors off guard.
 
 ## Working around the split hours
 
-The opening hours here are unusual and worth planning around. Tuesday through Saturday it runs 10:30am to 2pm, closes for the afternoon break, then reopens 4:30 to 8pm. Sunday it's mornings only, 11am to 2pm, and Monday it's shut entirely.
+The opening hours here are unusual and worth planning around. Tuesday through Saturday it closes for an afternoon break from 2pm, then reopens 4:30 to 8pm. Last entry is 20 minutes before each closing. Sunday it's mornings only, 11am to 2pm, and Monday it's shut entirely.
 
-- Tuesday-Saturday: 10:30am-2pm and 4:30-8pm
+- Tuesday-Saturday: 10am-2pm (summer 10:30am-2pm) and 4:30-8pm
 - Sunday: 11am-2pm
-- Monday: closed
+- Monday and some holidays: closed
 
 If you're building a Santiago itinerary around cathedral visits and pilgrim routes, slot this in either as a late-morning stop before lunch or an early-evening one after the afternoon reopening. Confirm hours on the university's site before you go, since academic museums sometimes shift schedules around exam periods or holidays.
 
@@ -112,7 +85,7 @@ Part of it is the kid factor. Mounted animals at eye level, from foxes to birds 
 
 This museum still counts as under-the-radar in a city dominated by cathedral tourism, and that's a real advantage if you use it right. Weekday afternoons after the 4:30pm reopening tend to be the calmest window, since day-trippers and tour groups are usually still clustered around the old town at that hour.
 
-Check current admission terms locally, since university-run sites sometimes adjust access for students versus the public. There's no formal booking system to navigate: you simply walk in during opening hours, which is part of what makes it such an easy add-on to a Vista Alegre park stroll.
+Check current admission terms locally, since university-run sites sometimes adjust access for students versus the public. Only groups need to book ahead: on your own you simply walk in during opening hours, which is part of what makes it such an easy add-on to a Vista Alegre park stroll.
 
 Bring a bit of curiosity about Galician wildlife specifically. The regional specimens, foxes, wolves, seabirds, and freshwater fish from Galicia's rivers, are the sections local naturalists tend to linger over longest, even if the exotic mounts get more photos.
 
@@ -120,4 +93,4 @@ Bring a bit of curiosity about Galician wildlife specifically. The regional spec
 
 Because the museum sits inside Parque Vista Alegre, it's worth treating the visit as one stop on a longer walk rather than a standalone errand. The park itself has shaded paths and benches, a pleasant contrast to the stone plazas of the old town.
 
-Combine a morning session (10:30am-2pm) with a picnic lunch in the park, or save it for the evening slot and let the museum bookend a day that started at the cathedral. Either way, budget the walk to and from the old town as part of your time, not just the hour inside.
+Combine a morning session with a picnic lunch in the park, or save it for the evening slot and let the museum bookend a day that started at the cathedral. Either way, budget the walk to and from the old town as part of your time, not just the hour inside.

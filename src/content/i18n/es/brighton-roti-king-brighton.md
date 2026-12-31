@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-roti-king-brighton
-srcHash: '502f6d96e9c7'
+srcHash: 'c1e65385551c'
 title: 'Roti King: dónde comer en Brighton (4.8★)'
 description: En el 57 de Ship St, al borde de The Lanes y a pocos pasos del paseo marítimo, se encuentra Roti King Brighton, un restaurante malasio con 4.8★ (1,524 reseñas). Horarios, consejos y opiniones de quienes lo han visitado.
 quickAnswer: Roti King Brighton es un restaurante malasio situado en el 57 de Ship St, al borde de The Lanes y a un corto paseo cuesta arriba desde el mar. Todo gira en torno al roti, un pan plano y hojaldrado que se hace a la plancha y se come a trozos, mojándolo en curry. Abre todos los días desde las 11:30am, así que sirve tanto para un almuerzo sin complicaciones como para cenar.
@@ -50,7 +50,7 @@ Tome esta lista como una orientación sobre la cocina, no como una garantía de 
 
 ## Cómo llegar al 57 de Ship Street
 
-Ship Street recorre la ciudad de norte a sur, desde el extremo de The Lanes que da a Duke Street hasta King's Road y el paseo marítimo. El restaurante está en el número 57, con código postal BN1 1AF.
+Ship Street recorre la ciudad de norte a sur, desde North Street, bordeando The Lanes, hasta King's Road y el paseo marítimo. El restaurante está en el número 57, con código postal BN1 1AF.
 
 Desde la estación de tren de Brighton, baje en línea recta hacia el mar por Queen's Road y West Street y luego gire a la izquierda para adentrarse en las callejuelas. Son unos 15 minutos a pie, todo cuesta abajo a la ida. La vuelta, en cambio, es cuesta arriba, algo que conviene tener presente después de un almuerzo copioso.
 

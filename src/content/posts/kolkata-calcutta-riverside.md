@@ -49,7 +49,10 @@ faq:
   - q: Is there somewhere to stay nearby?
     a: Yes, the complex includes a boutique heritage hotel, so you can extend your visit into an overnight stay rather than a single-day trip.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: content
+heldFinal: Calcutta Riverside is a residential satellite township (homes, golf course, offices) that Riverbank Developers and Bata India are building in Batanagar (en.wikipedia.org/wiki/Calcutta_Riverside, hiland.in), and its developer is in insolvency proceedings (hiland.in). The guide describes a heritage-and-leisure complex with restored factory buildings, galleries, a boutique heritage hotel and daily visiting hours that no source shows. Do not release. Decided 2027-01-01.
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

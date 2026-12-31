@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: antalya-antalya-toy-museum
-srcHash: '42b70a4cff45'
+srcHash: 'e2070d4e6b7c'
 title: 'Museo del Juguete de Antalya: Guía de viaje (4,6★)'
-description: 'El Museo del Juguete de Antalya ocupa una casa de piedra otomana restaurada en el casco antiguo de Kaleiçi, justo encima del puerto deportivo, y reúne varios miles de juguetes fabricados entre 1860 y 1990. 4,6★ (1.623 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el casco antiguo de Kaleiçi, justo encima del puerto deportivo, una casa de piedra otomana restaurada alberga el Museo del Juguete de Antalya, con varios miles de juguetes fabricados entre 1860 y 1990. Abre de martes a domingo, de 9:00 a 18:00, cierra los lunes, y basta con 30-45 minutos para recorrerlo con calma. Conviene ir temprano un día laborable para tener casi para uno solo las crujientes salas de madera.
+description: 'El Museo del Juguete de Antalya ocupa un edificio histórico restaurado en el puerto deportivo, en el casco antiguo de Kaleiçi, y reúne varios miles de juguetes fabricados entre 1860 y 1990. 4,6★ (1.623 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el puerto deportivo del casco antiguo de Kaleiçi, un edificio histórico restaurado alberga el Museo del Juguete de Antalya, con varios miles de juguetes fabricados entre 1860 y 1990. Abre de martes a domingo, de 9:00 a 18:00, cierra los lunes, y basta con 30-45 minutos para recorrerlo con calma. Conviene ir temprano un día laborable para tener las salas casi para uno solo.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: De martes a domingo, de 9:00 a 18:00. Permanece cerrado todo el día los lunes.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Con 30-45 minutos la mayoría de los visitantes tiene suficiente, incluso leyendo con detenimiento los carteles.
   - q: ¿Cómo se llega al Museo del Juguete de Antalya?
-    a: Se encuentra dentro de Kaleiçi (el casco antiguo de Antalya), en Yat Limanı Sokak, justo encima del puerto deportivo. Se puede llegar a pie desde cualquier punto del casco antiguo, o en taxi hasta el borde de la zona peatonal.
+    a: Se encuentra dentro de Kaleiçi (el casco antiguo de Antalya), en Yat Limanı Sokak, en el puerto deportivo. Se puede llegar a pie desde cualquier punto del casco antiguo, o en taxi hasta el borde de la zona peatonal.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
     a: Las mañanas de días laborables, poco después de la apertura a las 9:00, suelen ser las más tranquilas, antes de que lleguen los grupos turísticos y los visitantes de los cruceros.
   - q: ¿Merece la pena ir con niños?
@@ -22,11 +22,11 @@ faq:
 
 No se visita el Museo del Juguete de Antalya por sus dimensiones: es diminuto. Se va porque, sala tras sala, está repleto de robots de hojalata, muñecas de porcelana, trenes de cuerda y juguetes soviéticos de la era espacial que convierten un desvío de quince minutos en una hora sorprendentemente absorbente.
 
-El propio edificio ya hace la mitad del trabajo. Se trata de una casa de piedra restaurada del Kaleiçi del siglo XIX, con gruesos muros encalados, puertas bajas y postigos de madera: una construcción que ya parece una cápsula del tiempo antes incluso de ver la primera pieza expuesta.
+El entorno ya hace la mitad del trabajo. Se trata de un edificio antiguo en el puerto deportivo de Kaleiçi, restaurado y convertido en museo, que gestiona el Ayuntamiento Metropolitano de Antalya.
 
 ## Cómo llegar
 
-El museo se encuentra en una calle estrecha dentro de Kaleiçi (el casco antiguo de Antalya), justo encima del antiguo puerto deportivo y dentro de las murallas históricas. Si se pasea por los callejones empedrados del puerto —junto a la Torre de Hıdırlık, de época romana, y el Minarete Acanalado (Yivli Minare)—, es fácil dar con él casi sin buscarlo.
+El museo se encuentra en el antiguo puerto deportivo de Kaleiçi (el casco antiguo de Antalya). Si se pasea por los callejones empedrados del puerto —junto a la Torre de Hıdırlık, de época romana, y el Minarete Acanalado (Yivli Minare)—, es fácil dar con él casi sin buscarlo.
 
 La mayoría de los visitantes llega a Kaleiçi caminando desde el centro de la ciudad, ya que las calles estrechas del casco antiguo no están pensadas para coches. Los taxis y las aplicaciones de transporte dejan a los pasajeros en el límite de la zona peatonal, desde donde queda un breve paseo cuesta abajo hacia el puerto.
 
@@ -49,10 +49,9 @@ El museo es conocido y recibe un flujo constante de visitantes, sobre todo famil
 
 ## Cómo visitarlo como un local
 
-Como las salas son pequeñas y de techos bajos, aquí la afluencia de gente cambia la experiencia más que en la mayoría de los museos: basta con unas pocas personas de más en una sala para que parezca llena. Llegar cerca de la hora de apertura, sobre todo de martes a jueves, permite recorrer las salas con mucha más tranquilidad.
+Como las salas son pequeñas, aquí la afluencia de gente cambia la experiencia más que en la mayoría de los museos: basta con unas pocas personas de más en una sala para que parezca llena. Llegar cerca de la hora de apertura, sobre todo de martes a jueves, permite recorrer las salas con mucha más tranquilidad.
 
-- Use calzado cómodo y plano: los suelos de piedra y los marcos de puertas bajos de la vieja casa no perdonan las prisas
-- Lleve algo de dinero en efectivo para la entrada, ya que un museo familiar como este no siempre tiene el datáfono operativo
+- Use calzado cómodo y plano para los callejones empedrados que rodean el puerto
 - Evite la fotografía con flash sobre los juguetes de hojalata y los mecánicos más antiguos, ya que muchos son frágiles y sensibles a la luz
 - Combine la visita con un paseo pausado por las callejuelas de Kaleiçi en lugar de tratarla como una parada aislada: las calles del entorno son la mitad del atractivo de venir hasta aquí
 - Tenga presente que cierra los lunes, así que no conviene planear un itinerario de lunes en torno a él

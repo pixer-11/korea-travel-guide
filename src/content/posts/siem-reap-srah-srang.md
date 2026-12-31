@@ -46,33 +46,18 @@ tags:
 quickAnswer: Srah Srang is a 10th-century royal reservoir in the Angkor Archaeological Park, just east of Banteay Kdei, best known for sunrise views over its still water and stone landing platform. It opens daily at 5:00 AM, which is exactly when you want to arrive, well before the tour buses reach Angkor Wat. Bring your Angkor Pass, a flashlight for the walk in, and expect to have most of the naga-flanked terrace to yourself.
 faq:
   - q: How do I get to Srah Srang from Siem Reap town?
-    a: >-
-      It's inside the Angkor Archaeological Park, about a 20-25 minute drive
-      from central Siem Reap. Most visitors go by tuk-tuk or hired car as part
-      of the grand circuit route, often combined with Banteay Kdei just across
-      the road.
+    a: It's inside the Angkor Archaeological Park, about a 20-25 minute drive from central Siem Reap. Most visitors go by tuk-tuk or hired car as part of the small circuit route, often combined with Banteay Kdei just across the road.
   - q: Do I need a separate ticket for Srah Srang?
-    a: >-
-      No, it's covered by the standard Angkor Pass checked at the park's main
-      entrances. There's no dedicated ticket booth at the site itself.
+    a: No, it's covered by the standard Angkor Pass checked at the park's main entrances. There's no dedicated ticket booth at the site itself.
   - q: What time should I go for sunrise?
-    a: >-
-      The site opens at 5:00 AM daily, so arrive right at opening to catch the
-      sunrise over the water with the fewest other visitors, well ahead of the
-      crowds that head to Angkor Wat instead.
+    a: The site opens at 5:00 AM daily, so arrive right at opening to catch the sunrise over the water with the fewest other visitors, well ahead of the crowds that head to Angkor Wat instead.
   - q: How long should I spend at Srah Srang?
-    a: >-
-      Plan on 20 to 30 minutes for the terrace and reservoir view, or longer if
-      you want to sit through sunrise. Pair it with Banteay Kdei across the road
-      for a fuller stop of an hour or more.
+    a: Plan on 20 to 30 minutes for the terrace and reservoir view, or longer if you want to sit through sunrise. Pair it with Banteay Kdei across the road for a fuller stop of an hour or more.
   - q: Is Srah Srang worth visiting if I've already seen Angkor Wat's sunrise?
-    a: >-
-      Yes, it offers a quieter, less crowded alternative sunrise spot with open
-      water views rather than temple silhouettes, and it's still under-the-radar
-      compared to the park's headline sites.
+    a: Yes, it offers a quieter, less crowded alternative sunrise spot with open water views rather than temple silhouettes, and it's still under-the-radar compared to the park's headline sites.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 Most people rushing between Angkor Wat and Ta Prohm never turn off for Srah Srang, and that's exactly why it's worth the detour. This is a man-made reservoir, about 700 metres long, dug to supply water and mark royal ceremony.
 
@@ -86,7 +71,7 @@ The sun comes up over the reservoir itself rather than behind a temple silhouett
 
 ## Getting there and reading the site
 
-Srah Srang sits inside the Angkor Archaeological Park, on the small road connecting Banteay Kdei and Pre Rup, east of the main Angkor Wat-Angkor Thom loop. Most visitors reach it by tuk-tuk or hired car as part of the "grand circuit," often paired with Banteay Kdei directly across the road.
+Srah Srang sits inside the Angkor Archaeological Park, on the small road connecting Banteay Kdei and Pre Rup, east of the main Angkor Wat-Angkor Thom loop. Most visitors reach it by tuk-tuk or hired car as part of the "small circuit," often paired with Banteay Kdei directly across the road.
 
 There's no ticket booth here specifically; your standard Angkor Pass, checked at the park's main entrances, covers it. A visit takes 20 to 30 minutes if you're just here for the terrace and the view, longer if you sit and wait out a sunrise.
 
@@ -106,7 +91,7 @@ Midday sun flattens the reflection and brings heat with little shade around the 
 
 The practical move locals and drivers use is to combine the two sites in one stop. Banteay Kdei, the Buddhist monastery temple directly across the road, takes 30 to 45 minutes to explore and pairs naturally with a sunrise or late-afternoon look at Srah Srang.
 
-- Ask your tuk-tuk driver for "Srah Srang and Banteay Kdei together": it's a standard combination on the grand circuit
+- Ask your tuk-tuk driver for "Srah Srang and Banteay Kdei together": it's a standard combination on the small circuit
 - Wear sandals or shoes you don't mind getting dusty; the terrace steps and shoreline are uneven sandstone
 - Don't count on a drinks vendor; there's rarely one set up here, so carry your own water
 - Respect the terrace itself; the naga balustrade is original stonework, not a modern replica for climbing on

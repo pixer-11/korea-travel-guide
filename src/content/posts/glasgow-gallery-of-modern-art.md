@@ -63,14 +63,15 @@ faq:
   - q: What are the opening hours?
     a: It opens at 10am Monday to Thursday and on Saturday, and at 11am on Friday and Sunday. It closes at 5pm every day. Check the Glasgow Museums site around holidays.
   - q: What's nearby?
-    a: The Wellington statue with its traffic cone stands outside the gallery. George Square is a short walk away. The Lighthouse, the Mackintosh-designed building, is across Buchanan Street on Mitchell Lane.
+    a: The Wellington statue with its traffic cone stands outside the gallery. George Square is a short walk away. The Lighthouse, the Mackintosh-designed building across Buchanan Street on Mitchell Lane, closed as a design centre in 2020.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A tobacco lord's house turned into an art gallery
 
-Start outside, because the building comes first. A row of Corinthian columns fronts Royal Exchange Square. Behind them, the Duke of Wellington sits on horseback, and his head usually wears a traffic cone. That cone has become an unofficial city emblem. The council has stopped trying to keep it off.
+Start outside, because the building comes first. A row of Corinthian columns faces Queen Street. In front of them, the Duke of Wellington sits on horseback, and his head usually wears a traffic cone. That cone has become an unofficial city emblem. The council has stopped trying to keep it off.
 
 The core of the building is a 1778 mansion built for William Cunninghame, one of the tobacco lords. In the 1820s David Hamilton remodelled it as the Royal Exchange, where merchants traded. It has been the city's contemporary art gallery since 1996. Many visitors find that history as interesting as the art.
 
@@ -100,4 +101,4 @@ Getting here takes no planning. You walk in from the street.
 - **Bags:** large bags may be checked on entry. Bring the minimum.
 - **Photos:** many works can be photographed, but follow any signs in a room. Lenders sometimes restrict photography for loaned pieces.
 
-Do the Wellington photo before you go in, then leave the cone where it is. Climbing the statue is illegal and the plinth is high. Royal Exchange Square has restaurants under its arcades if you want lunch nearby. For a longer art day, the Merchant City galleries are a short walk east. The Lighthouse, the Mackintosh-designed building on Mitchell Lane, is just across Buchanan Street.
+Do the Wellington photo before you go in, then leave the cone where it is. Climbing the statue is illegal and the plinth is high. Royal Exchange Square has restaurants under its arcades if you want lunch nearby. For a longer art day, the Merchant City galleries are a short walk east. The Lighthouse, the Mackintosh-designed building just across Buchanan Street, closed as a design centre in 2020, so leave it off your route.

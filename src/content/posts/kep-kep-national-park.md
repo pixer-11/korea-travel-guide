@@ -54,14 +54,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Choose a weekday if you want a quiet walk. The trail rarely feels crowded then, and early mornings are usually the most comfortable time to walk.
   - q: Do I need to book or pay an entrance fee?
-    a: There's no formal booking system. Bring small cash for any entrance donation and for the cafe near the trailhead, since there's no card payment on the hill.
+    a: There's no formal booking system. Bring small cash for the entrance fee, which a ranger may collect at the gate or later on the trail, and for the cafe near the trailhead, since there's no card payment on the hill.
   - q: How do I get to Kep National Park without a car?
     a: Most visitors reach it by tuk-tuk or rented scooter from Kep town, a short ride from the crab market and seafront guesthouses. There's no public shuttle or train service to the trailhead.
   - q: What should I bring for the walk?
     a: Closed, grippy shoes, your own water, and sun protection for the exposed viewpoints. The trail is shaded in parts but the lookout clearings get full sun.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -69,7 +69,7 @@ Kep National Park is not a jungle epic. It's a compact ridge of forest rising st
 
 ## Getting there
 
-Kep town itself sits on Cambodia's south coast, a few hours from Phnom Penh or Sihanoukville by bus or private taxi. The park entrance is a short tuk-tuk ride from the town's crab market or seafront guesthouses, most drivers know it as "Kep National Park" or by the trailhead near Veal Renh road.
+Kep town itself sits on Cambodia's south coast, a few hours from Phnom Penh or Sihanoukville by bus or private taxi. The park entrance is a short tuk-tuk ride from the town's crab market or seafront guesthouses, most drivers know it as "Kep National Park", and the main entrance is near Veranda Natural Resort.
 
 There's no train or organized shuttle system here. Renting a scooter in Kep for the day is the simplest way to reach the trailhead and combine it with the beach or the market afterward.
 
@@ -99,7 +99,7 @@ There's no ticket booth drama and no fixed schedule to plan around here. It's an
 
 - Wear closed shoes with grip; sandals struggle on the root-covered sections.
 - Carry your own water. The cafe near the entrance is the only reliable stop, and there's nothing partway up.
-- Pay cash for the cafe and any small entrance donation; card machines don't reach this hillside.
+- Pay cash for the cafe and the small entrance fee; card machines don't reach this hillside.
 - Start the loop counter-clockwise from the main trailhead if you want the sea views to open up gradually rather than all at once near the end.
 - Combine the walk with Kep's crab market or beach for the rest of the day. The park itself is a half-day stop, not a full-day destination.
 

@@ -26,12 +26,11 @@ gallery:
 place:
   id: ChIJa0VtDbWjfDURqx-5tftT9es
   name: EID Halal Korean Food
-  address: '15 Usadan-ro 10-gil, Yongsan District, Seoul, South Korea'
+  address: 15 Usadan-ro 10-gil, Yongsan District, Seoul, South Korea
   rating: 4.4
   userRatingsTotal: 1220
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17002588308757880747&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17002588308757880747&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.533220400000005
   lng: 126.99638899999998
@@ -50,13 +49,14 @@ place:
     venueId: ven_73653954746674352d7871525544666a576244745630614a496843
   phone: +82 70-8899-8210
   openingHours:
-    - 'Monday: 11:30 AM – 9:00 PM'
-    - 'Tuesday: 11:30 AM – 9:00 PM'
-    - 'Wednesday: 11:30 AM – 9:00 PM'
-    - 'Thursday: 11:30 AM – 9:00 PM'
-    - 'Friday: 11:30 AM – 9:00 PM'
-    - 'Saturday: 11:30 AM – 9:00 PM'
-    - 'Sunday: 11:30 AM – 9:00 PM'
+    - 'Monday: 12:00 PM – 9:00 PM'
+    - 'Tuesday: 12:00 PM – 9:00 PM'
+    - 'Wednesday: 12:00 PM – 9:00 PM'
+    - 'Thursday: 12:00 PM – 9:00 PM'
+    - 'Friday: 12:00 PM – 9:00 PM'
+    - 'Saturday: 12:00 PM – 9:00 PM'
+    - 'Sunday: 12:00 PM – 9:00 PM'
+  hoursSource: https://english.visitseoul.net/restaurants/Eid-en/ENP018263
 tags:
   - seoul
   - halal food Itaewon
@@ -73,7 +73,7 @@ faq:
   - q: What else is nearby worth seeing?
     a: The Seoul Central Mosque is a two-minute walk uphill and open to visitors outside prayer times; the broader Itaewon district with its bars, boutiques, and the Leeum Museum of Art is a short walk or taxi ride away.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 

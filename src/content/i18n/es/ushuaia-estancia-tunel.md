@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ushuaia-estancia-tunel
-srcHash: '06135fc7507b'
+srcHash: '69d6bfabf097'
 title: 'Estancia Túnel: guía de viaje de Ushuaia (4.8★)'
-description: 'A orillas del canal Beagle, muy cerca del extremo oriental de Ushuaia, se levanta la Estancia Túnel, un establecimiento rural histórico al que conviene llegar a pie por el sendero costero que parte de Playa Larga. Valoración de 4.8★ (410 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A orillas del canal Beagle, muy cerca del extremo oriental de Ushuaia, se levanta la Estancia Túnel, un establecimiento rural histórico al que conviene llegar a pie por el sendero costero que parte de Playa Larga. Reserve media jornada para la excursión y calce botas impermeables. Como los terrenos que la rodean son privados, consulte en la ciudad si el acceso está permitido antes de ponerse en marcha.
+description: 'A orillas del canal Beagle, muy cerca del extremo oriental de Ushuaia, se encuentra la Estancia Túnel, lo que queda de un establecimiento rural histórico, adonde conviene llegar a pie por el sendero costero que parte de Playa Larga. Valoración de 4.8★ (410 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: A orillas del canal Beagle, muy cerca del extremo oriental de Ushuaia, se encuentra la Estancia Túnel, lo que queda de un establecimiento rural histórico, adonde conviene llegar a pie por el sendero costero que parte de Playa Larga. Reserve media jornada para la excursión y calce botas impermeables. Como los terrenos que la rodean son privados, consulte en la ciudad si el acceso está permitido antes de ponerse en marcha.
 faq:
   - q: ¿Cómo se llega a la Estancia Túnel desde Ushuaia?
     a: Diríjase hacia el este hasta Playa Larga en taxi o en coche y, una vez allí, siga el sendero costero señalizado que bordea el canal Beagle hasta la estancia.
@@ -20,7 +20,7 @@ faq:
 
 ## Una estancia al final del sendero costero
 
-Allí donde terminan las últimas casas de Ushuaia por el este y empieza la costa abierta se encuentra la Estancia Túnel. Esta antigua estancia ovejera data de la época de los colonos de Tierra del Fuego y hoy figura como sitio histórico. No funciona como un museo con entrada: lo que de verdad merece la pena es la caminata hasta ella por la orilla norte del canal Beagle.
+Allí donde terminan las últimas casas de Ushuaia por el este y empieza la costa abierta se encuentra la Estancia Túnel. Esta estancia histórica data de la época de los colonos de Tierra del Fuego; en ella se criaba ganado vacuno y, desde 1917, funcionó también como aserradero. Hoy se ve lo que queda de ella. No funciona como un museo con entrada: lo que de verdad merece la pena es la caminata hasta ella por la orilla norte del canal Beagle.
 
 Recibe muchos menos visitantes que la costanera de Ushuaia o el Parque Nacional Tierra del Fuego. Por el sendero se cruzará sobre todo con otros excursionistas, rara vez con grupos organizados.
 
@@ -47,10 +47,10 @@ La estancia no tiene un horario de apertura publicado. Antes de salir, pregunte 
 
 ## Recorrer tierras privadas al estilo fueguino
 
-En la zona, las estancias se consideran ante todo explotaciones en activo. Usted atraviesa terrenos que tienen dueño, de modo que las normas son sencillas, pero importan:
+Trate con cuidado la antigua estancia y los terrenos que la rodean. Usted atraviesa terrenos que tienen dueño, de modo que las normas son sencillas, pero importan:
 
 - **No se salga del sendero señalizado.** Las tranqueras y los alambrados están para el ganado. Cierre cualquier tranquera que abra.
-- **No entre en los edificios ni en los patios** salvo que alguien lo invite a pasar. Por muy histórica que sea, una estancia sigue siendo la casa y el lugar de trabajo de alguien.
+- **No entre en los edificios ni en los patios** salvo que alguien lo invite a pasar. El antiguo lugar es parte de la historia local.
 - **Llévese todos sus residuos.** A lo largo de la costa no hay papeleras, y el viento arrastra la basura hasta el agua.
 - **Lleve su propia comida y agua.** En el sendero no hay ningún café, así que abastézcase en Ushuaia.
 - **Salude a quien encuentre** con un sencillo «buen día». En el campo fueguino, ese gesto se agradece mucho.

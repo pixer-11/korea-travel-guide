@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: los-angeles-el-pueblo-de-los-angeles-historical-monument
-srcHash: '621d27268740'
+srcHash: '6d4cb292ae24'
 title: 'Monumento Histórico El Pueblo de Los Ángeles: Guía de viaje de Los Ángeles'
 description: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 18 hectáreas ancladas por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. 4.5★ (1,536 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 18 hectáreas ancladas por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. Está abierto todos los días de 8am a 10pm y es gratuito recorrerlo. Ve un día de semana entre las 8am y las 9am para disfrutar de los caminos de ladrillo casi vacíos, y evita las multitudes de mediodía a noche los fines de semana.
+quickAnswer: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 18 hectáreas ancladas por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. La calle Olvera abre todos los días, normalmente a partir de las 9am, y es gratuito recorrerla; los museos suelen tener horarios más cortos, de martes a domingo. Ve un día de semana entre las 8am y las 9am, antes de que abran la mayoría de las tiendas, para disfrutar de los caminos de ladrillo casi vacíos, y evita las multitudes de mediodía a noche los fines de semana.
 faq:
   - q: ¿Cuáles son los horarios de apertura?
-    a: El Pueblo de Los Ángeles está abierto todos los días de 8:00 AM a 10:00 PM, sin variación según el día de la semana.
+    a: La calle Olvera abre todos los días del año. La ciudad indica un horario de 9:00 AM a 8:00 PM en un sitio y normalmente de 9:00 AM a 6:00 PM en otro, y las tiendas y los restaurantes suelen cerrar más tarde los fines de semana, durante los grandes eventos y en verano. Los museos suelen abrir de 10:00 AM a 3:00 PM, de martes a domingo, aunque una página de la ciudad muestra de 9:00 AM a 4:00 PM para Avila Adobe.
   - q: ¿Cómo llego sin auto?
     a: Toma la línea A, B o D del Metro hasta Union Station y luego camina unos cinco minutos hacia el oeste, cruzando Alameda Street, hasta la entrada de la plaza.
   - q: ¿Cuándo hay menos gente?
-    a: Los días de semana entre las 8am y las 9am reciben la menor cantidad de visitantes. Los fines de semana, la ventana más tranquila es de 9pm a 10pm; evita el mediodía a las 7pm los fines de semana, cuando las multitudes alcanzan su punto máximo.
+    a: Los días de semana entre las 8am y las 9am reciben la menor cantidad de visitantes, aunque la mayoría de las tiendas aún no han abierto. Los fines de semana, cuando hay menos gente es de 9pm a 10pm, después de la hora de cierre anunciada del mercado, las 8pm; evita la franja del mediodía a las 7pm, cuando las multitudes alcanzan su punto máximo.
   - q: ¿Hay tarifa de entrada?
     a: El monumento, la plaza y la calle Olvera (Olvera Street) son gratuitos para recorrer. Museos pequeños como Avila Adobe son gratuitos o funcionan con donación, aunque esto puede cambiar, así que confirma la política vigente antes de visitar.
   - q: ¿Cuánto tiempo debería planear pasar aquí?
@@ -35,8 +35,8 @@ Si vas en auto, prepárate para buscar estacionamiento en el centro; hay varios 
 Empieza en la Old Plaza misma, un claro circular de ladrillo con sombra gracias a un enorme árbol Moreton Bay fig plantado en la década de 1870. Desde ahí, todo lo demás se despliega alrededor.
 
 - **Calle Olvera (Olvera Street)**: un mercado angosto y colorido lleno de puestos que venden artículos de cuero, cerámica pintada a mano y churros
-- **Avila Adobe**: la casa más antigua que sobrevive en Los Ángeles, construida en 1818, hoy un pequeño museo gratuito que se recorre en diez minutos
-- **Plaza Firehouse No. 1**: un cuartel de bomberos de 1884 con equipo de época en exhibición
+- **Avila Adobe**: la casa más antigua que sobrevive en Los Ángeles, construida en 1818, hoy un pequeño museo gratuito que se recorre en diez minutos (cerrado de 12:30pm a 1pm desde diciembre de 2026 hasta julio de 2027)
+- **Plaza Firehouse No. 1**: un cuartel de bomberos de 1884 con equipo de época en exhibición (con la misma pausa de mediodía)
 - **Museo Chino-Americano (Chinese American Museum)**: ubicado en el último edificio que queda del Chinatown original de Los Ángeles
 - **Iglesia de la Plaza (La Placita)**: una parroquia católica activa que data de 1861 y todavía celebra misa diaria
 
@@ -44,9 +44,9 @@ Reserva entre 90 minutos y dos horas para ver la plaza, recorrer la calle Olvera
 
 ## Cuándo ir
 
-El monumento abre todos los días de 8am a 10pm, así que no hay riesgo de llegar y encontrarlo cerrado. Aun así, el horario importa si quieres espacio para respirar.
+La calle Olvera abre todos los días. Aun así, el horario importa si quieres espacio para respirar.
 
-Las mañanas de días de semana entre las 8am y las 9am son, por lejos, el momento más tranquilo: los vendedores todavía están instalando sus puestos y tendrás la plaza de ladrillo casi para ti solo. Las noches de fin de semana, de 9pm a 10pm, son la ventana más calma tanto el sábado como el domingo.
+Las mañanas de días de semana entre las 8am y las 9am son, por lejos, el momento más tranquilo: los vendedores todavía están instalando sus puestos y tendrás la plaza de ladrillo casi para ti solo. Las noches de fin de semana, de 9pm a 10pm, son la ventana más calma tanto el sábado como el domingo, aunque es después de la hora de cierre anunciada del mercado, las 8pm.
 
 Evita los fines de semana entre el mediodía y las 7pm si no te gustan las multitudes. Es cuando los grupos turísticos, las familias y los artistas callejeros llenan la calle Olvera de hombro a hombro.
 

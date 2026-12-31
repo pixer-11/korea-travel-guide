@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ottawa-rideau-canal
-srcHash: '8c9c4c8c1f22'
+srcHash: '8fc3d7bdd57c'
 title: 'Canal Rideau: guía de viaje de Ottawa (4.7★)'
 description: 'El Canal Rideau atraviesa el centro de Ottawa desde las esclusas situadas al pie de la Colina del Parlamento hasta Dows Lake, y la mejor época para visitarlo depende de lo que se busque. 4.7★ (778 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Canal Rideau cruza el centro de Ottawa de norte a sur, desde las esclusas de Ottawa, al pie de la Colina del Parlamento, hasta Dows Lake. La mejor época para visitarlo depende de lo que se busque. Entre la primavera y el otoño pueden verse las embarcaciones pasar por las esclusas, accionadas a mano, y recorrerse los senderos de ambas orillas. En pleno invierno, en cambio, el tramo urbano se congela y se convierte en la pista de patinaje del Canal Rideau (Rideau Canal Skateway). Lo ideal es empezar por la escalera de ocho esclusas, próxima a las estaciones Rideau y Parliament del O-Train, y reservar entre dos y tres horas para el tramo céntrico.
@@ -69,7 +69,7 @@ Si prefiere una visita más tranquila, evite la pista del centro los fines de se
 
 El tren ligero de Ottawa, la Línea 1 del O-Train (Confederation Line), para cerca del extremo norte. La **estación Rideau** sale a la superficie junto al Château Laurier y el centro comercial Rideau Centre, a pocos minutos a pie de la parte alta de las esclusas. La **estación Parliament** queda igual de cerca, por el lado oeste.
 
-Para empezar por el extremo sur, lo más práctico es llegar a Dows Lake en autobús, en bicicleta o en taxi. Mucha gente recorre el canal en un solo sentido, a pie o en bicicleta, y regresa en transporte público. En verano, el servicio de bicicletas compartidas de Ottawa facilita mucho el trayecto de ida.
+Para empezar por el extremo sur, se puede tomar la Línea 2 del O-Train hasta la estación Dow's Lake (con transbordo en Bayview desde la Línea 1), o llegar en autobús, en bicicleta o en taxi. Mucha gente recorre el canal en un solo sentido, a pie o en bicicleta, y regresa en transporte público.
 
 ## Cuándo ir y cuánto tiempo quedarse
 

@@ -63,31 +63,18 @@ quickAnswer: >-
   it fills up.
 faq:
   - q: When is the quietest time to visit Snoopers Paradise?
-    a: >-
-      At weekends it is calmest between 11am and 12pm. Avoid 12pm to 5pm on
-      Saturday and Sunday, because that's the busiest period. On Sundays the
-      doors open at 11:15am.
+    a: At weekends it is calmest between 11am and 12pm. Avoid 12pm to 5pm on Saturday and Sunday, because that's the busiest period. On Sundays the doors open at 11:15am.
   - q: How do I get to Snoopers Paradise from Brighton station?
-    a: >-
-      Walk downhill from the station's Queens Road entrance into the North
-      Laine. It's about 10 minutes on foot to 7/8 Kensington Gardens, a
-      pedestrian lane parallel to Sydney Street and Gardner Street.
+    a: Walk downhill from the station's Queens Road entrance into the North Laine. It's about 10 minutes on foot to 7/8 Kensington Gardens, a short pedestrian lane between North Road and Gloucester Road.
   - q: What are the opening hours?
-    a: >-
-      Monday to Saturday it opens 10:15am to 5:45pm. On Sunday it opens later
-      and closes earlier, from 11:15am to 4:45pm.
+    a: Monday to Saturday it opens 10:15am to 5:45pm. On Sunday it opens later and closes earlier, from 11:15am to 4:45pm.
   - q: How long should I spend there?
-    a: >-
-      Allow at least an hour to look properly at the dealer pitches. Serious
-      collectors can easily spend two.
+    a: Allow at least an hour to look properly at the dealer pitches. Serious collectors can easily spend two.
   - q: What else is nearby?
-    a: >-
-      Sydney Street and Gardner Street are a block away for more independent
-      shops and cafés. Brighton Dome and the Royal Pavilion are about five
-      minutes' walk, and the seafront is roughly 15 minutes downhill.
+    a: Sydney Street and Gardner Street are close by for more independent shops and cafés. Brighton Dome and the Royal Pavilion are about five minutes' walk, and the seafront is roughly 15 minutes downhill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-01'
+updatedDate: '2027-01-01'
 ---
 
 ## A market you have to dig through
@@ -98,7 +85,7 @@ The pleasure here is rummaging, not browsing. Nothing is grouped by theme across
 
 ## Finding it on Kensington Gardens
 
-The address is 7/8 Kensington Gardens, BN1 4AL. That puts it in the North Laine, the grid of narrow streets between Brighton station and the seafront. Kensington Gardens is a short pedestrian lane between North Road and Gloucester Road, and it runs parallel to Sydney Street and Gardner Street.
+The address is 7/8 Kensington Gardens, BN1 4AL. That puts it in the North Laine, the grid of narrow streets between Brighton station and the seafront. Kensington Gardens is a short pedestrian lane between North Road and Gloucester Road.
 
 On foot from Brighton station:
 
@@ -146,7 +133,7 @@ It's a quieter find than the seafront attractions. Treat it as a shop, not a the
 Snoopers Paradise sits among some of Brighton's best walking streets. Once you've finished, these are all close by:
 
 - **Kensington Gardens itself**, a run of small independent shops on the same lane
-- **Sydney Street and Gardner Street**, one block away, with more independent shops and cafés
+- **Sydney Street and Gardner Street**, close by, with more independent shops and cafés
 - **Brighton Dome and the Royal Pavilion**, about five minutes' walk southeast across Church Street
 - **The seafront and Brighton Palace Pier**, roughly 15 minutes downhill through The Lanes
 

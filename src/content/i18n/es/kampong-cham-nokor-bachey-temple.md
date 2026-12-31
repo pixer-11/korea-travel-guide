@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kampong-cham-nokor-bachey-temple
-srcHash: '4628cb22c1a2'
+srcHash: '73e13e332629'
 title: 'Templo de Nokor BaChey: Guía de viaje de Kampong Cham (4,4★)'
-description: 'Nokor BaChey (Wat Nokor) es un templo de arenisca del siglo XI en las afueras de la ciudad de Kampong Cham, con un monasterio budista en funcionamiento construido dentro de sus antiguos muros. 4,4★ (608 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Nokor BaChey (Wat Nokor) es un templo de arenisca del siglo XI en las afueras de la ciudad de Kampong Cham, con un monasterio budista en funcionamiento construido dentro de sus antiguos muros. Abre todos los días de 6:30 a 20:30, con el momento de menor afluencia entre semana hacia el mediodía (12:00-13:00), y basta con unos 45-60 minutos para recorrerlo. Es un lugar poco conocido incluso para los estándares de Camboya, y se llega fácilmente en tuk-tuk desde el centro de la ciudad.
+description: 'Nokor BaChey (Wat Nokor) es un templo de arenisca del siglo XII en las afueras de la ciudad de Kampong Cham, con un monasterio budista en funcionamiento construido dentro de sus antiguos muros. 4,4★ (608 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Nokor BaChey (Wat Nokor) es un templo de arenisca del siglo XII en las afueras de la ciudad de Kampong Cham, con un monasterio budista en funcionamiento construido dentro de sus antiguos muros. Abre todos los días de 6:30 a 20:30, con el momento de menor afluencia entre semana hacia el mediodía (12:00-13:00), y basta con unos 45-60 minutos para recorrerlo. Es un lugar poco conocido incluso para los estándares de Camboya, y se llega fácilmente en tuk-tuk desde el centro de la ciudad.
 faq:
   - q: ¿Cómo se llega a Nokor BaChey desde la ciudad de Kampong Cham?
     a: Se encuentra a unos 2-3 km, en Bachey, distrito de Kampong Siem. Un tuk-tuk o moto-taxi desde el centro tarda aproximadamente 10-15 minutos; también se puede ir en bicicleta si el calor no es excesivo.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuánto tiempo se necesita para la visita?
     a: La mayoría de los visitantes dedica entre 45 minutos y una hora a recorrer las galerías y la pagoda moderna del interior.
   - q: ¿Hay que pagar entrada?
-    a: No existe una tarifa fija de admisión, pero es habitual y se agradece dejar una pequeña donación para el mantenimiento del templo.
+    a: Hay que contar con pagar una entrada, que también incluye Phnom Pros y Phnom Srei, a las afueras de la ciudad. También se agradece una pequeña donación para el mantenimiento del templo.
 ---
 
 ## Por qué Nokor BaChey merece el desvío
 
-Tras dejar atrás los arrozales, en una curva del camino aparecen de pronto la laterita y la arenisca gris levantándose entre el polvo. Nokor BaChey, más conocido en la zona como Wat Nokor, es uno de los vestigios arquitectónicos más singulares de Camboya: un templo angkoriano del siglo XI que alberga en su interior una pagoda moderna plenamente activa.
+Tras dejar atrás los arrozales, en una curva del camino aparecen de pronto la laterita y la arenisca gris levantándose entre el polvo. Nokor BaChey, más conocido en la zona como Wat Nokor, es uno de los vestigios arquitectónicos más singulares de Camboya: un templo angkoriano del siglo XII que alberga en su interior una pagoda moderna plenamente activa.
 
-Monjes con túnicas azafranadas caminan junto a dinteles tallados con deidades hindúes y budistas. El humo del incienso se cuela por vanos enmarcados en relieves de arenisca de casi mil años de antigüedad. No se trata de una pieza de museo acordonada, sino de un templo en funcionamiento superpuesto a una ruina.
+Monjes con túnicas azafranadas caminan junto a dinteles tallados con deidades hindúes y budistas. El humo del incienso se cuela por vanos enmarcados en relieves de arenisca de más de 800 años de antigüedad. No se trata de una pieza de museo acordonada, sino de un templo en funcionamiento superpuesto a una ruina.
 
 ## Cómo llegar
 
@@ -54,7 +54,7 @@ Se trata de un lugar todavía poco frecuentado incluso para los estándares de K
 
 - **Vestir con recato.** Es un lugar de culto activo: hay que cubrir hombros y rodillas, y estar preparado para descalzarse antes de entrar en el vihara.
 - **Ir al mediodía entre semana** si se buscan galerías casi vacías, ya que el número de visitantes tiende a reducirse durante las horas de más calor.
-- **Llevar billetes pequeños de riel.** Es habitual, y se agradece, dejar una pequeña donación para el mantenimiento del templo, aunque no exista una tarifa fija de entrada.
+- **Llevar billetes pequeños de riel.** Se cobra una entrada, que también incluye Phnom Pros y Phnom Srei, y se agradecen las pequeñas donaciones para el mantenimiento del templo.
 - **Saludar a los monjes con respeto**: una ligera reverencia (sampeah), con las palmas juntas, es el gesto local habitual, sobre todo si surge una conversación con alguno de ellos, algo que ocurre con frecuencia en este lugar.
 - **Combinar la visita con la ciudad de Kampong Cham**: el paseo junto al río, los tranquilos terrenos del propio Wat Nokor y el cercano puente de bambú hacia la isla de Koh Paen (de carácter estacional, se reconstruye cada temporada seca) permiten completar un sencillo recorrido de medio día.
 
