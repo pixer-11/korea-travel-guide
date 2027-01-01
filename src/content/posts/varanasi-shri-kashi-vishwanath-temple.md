@@ -50,10 +50,10 @@ faq:
   - q: How long should I plan to spend there?
     a: Budget at least an hour once past security for darshan; add more time if you want to explore the wider Dham corridor, its galleries and subsidiary shrines, or sit by the Ganga-facing viewpoint.
   - q: Is there a way to skip the queue?
-    a: Yes, a paid Sugam Darshan ticket lets you bypass the general line during busy periods. Slots can sell out days ahead around big holidays, so don't count on buying one on arrival.
+    a: Yes, a paid Sugam Darshan ticket lets you bypass the general line during busy periods. The temple may suspend it on very crowded days such as New Year's Day, so check its website before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why this temple matters
 
@@ -85,6 +85,6 @@ Weekdays are calmer than weekends and far calmer than Shivratri or Kartik Purnim
 
 Regular worshippers arrive at dawn specifically to avoid both the heat and the queues that build by mid-morning, and they dress simply, men often bare-chested or in a plain kurta near the sanctum, women in modest saris or salwar suits, since strict traditional dress is expected close to the lingam. Offerings (flowers, bilva leaves, small sweets) are bought from stalls right outside, so it's worth carrying cash in small denominations.
 
-There's no single "VIP" shortcut open to everyone, but a paid Sugam Darshan ticket lets you skip the general queue during busy periods if slots are left. Around New Year and the big festivals they sell out days ahead. The mistake most first-timers make is arriving mid-morning with a bag containing a phone, a camera and a wallet, only to backtrack to a cloakroom and lose an hour. Sort your belongings before you even enter Vishwanath Gali.
+There's no single "VIP" shortcut open to everyone, but a paid Sugam Darshan ticket lets you skip the general queue during busy periods if slots are left. On very crowded days such as New Year's Day the temple may suspend ticketed services altogether, so check its website first. The mistake most first-timers make is arriving mid-morning with a bag containing a phone, a camera and a wallet, only to backtrack to a cloakroom and lose an hour. Sort your belongings before you even enter Vishwanath Gali.
 
 Budget at least an hour inside once you've cleared security, more if you want to sit by the Ganga-facing gallery afterward and watch the river.

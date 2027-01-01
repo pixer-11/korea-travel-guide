@@ -25,9 +25,10 @@ faq:
 In Japan, South Korea and Taiwan, coin lockers are part of the furniture of a
 main station: banks of them in several sizes, near the ticket gates or on the
 concourse. Payment has largely moved from coins to transit IC cards, which also
-means the locker prints or displays a code rather than handing you a key. They
-are charged by calendar day rather than by hour, so an overnight stay costs two
-days, and most have a maximum stay of a few days before staff clear them.
+means the locker prints or displays a code rather than handing you a key. In Japan
+most are charged by calendar day, so an overnight stay costs two days; at Taipei
+Main Station they are charged in blocks of three hours. Most have a maximum stay
+of a few days before staff clear them.
 
 ## Bag drops in shops and hotels
 

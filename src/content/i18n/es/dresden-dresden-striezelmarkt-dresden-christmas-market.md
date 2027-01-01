@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-dresden-striezelmarkt-dresden-christmas-market
-srcHash: '8ab197eb177a'
+srcHash: 'ab9548345990'
 title: 'Striezelmarkt de Dresde (mercado navideño de Dresde): fechas, entradas y ubicación (Dresde)'
 description: Del 25 de noviembre al 24 de diciembre de 2026, la plaza del Altmarkt, en el casco antiguo de Dresde, acoge la 592.ª edición del Striezelmarkt, el mercado navideño de la ciudad.
 quickAnswer: 'Del 25 de noviembre al 24 de diciembre de 2026, la plaza del Altmarkt, en el casco antiguo de Dresde, acoge la 592.ª edición del Striezelmarkt, el mercado navideño de la ciudad. Sus orígenes se remontan a 1434, lo que lo convierte en el mercado navideño más antiguo de Alemania. No hace falta entrada: se accede libremente a la plaza y solo se paga lo que se compra en los puestos.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al Striezelmarkt desde la estación central de Dresde (Dresden Hauptbahnhof)?
     a: Basta con caminar unos 15 minutos hacia el norte por la calle peatonal Prager Straße hasta llegar al lado sur del Altmarkt. También hay paradas de tranvía en Altmarkt y, muy cerca, en Pirnaischer Platz y Postplatz.
   - q: ¿Qué es la Stollenfest?
-    a: Es la fiesta del Stollen del mercado, cuya fecha tradicional es el sábado anterior al segundo domingo de Adviento. Un Stollen gigante de varias toneladas desfila por el casco antiguo hasta el Altmarkt, donde se corta en una ceremonia y se vende en porciones.
+    a: Es la fiesta del Stollen del mercado, cuya fecha tradicional es el sábado anterior al segundo domingo de Adviento. Un Stollen gigante de varias toneladas desfila por el casco antiguo hasta un escenario situado delante del Kulturpalast, junto al mercado, donde se corta en una ceremonia y se vende en porciones.
   - q: ¿Cuánto tiempo conviene dedicar al Striezelmarkt?
     a: La mayoría de los visitantes pasa entre hora y media y dos horas en el Altmarkt. Después, muchos caminan de 5 a 15 minutos hasta el mercado del Neumarkt, junto a la Frauenkirche, el mercado medieval del Stallhof o el Augustusmarkt de la Neustadt.
 ---
@@ -40,7 +40,7 @@ El nombre del mercado procede de un dulce. En el habla tradicional de la zona, *
 
 Lo habitual es comprarlo entero o en rebanadas gruesas envueltas en papel. Una hogaza completa es muy compacta y se conserva durante semanas; de ahí que tantos visitantes se lleven una a casa en la maleta.
 
-El gran acontecimiento del mercado es la **Dresdner Stollenfest**, la fiesta del Stollen, que por tradición se celebra el sábado anterior al segundo domingo de Adviento. Un Stollen gigante de varias toneladas recorre en desfile el casco antiguo hasta llegar al Altmarkt. Allí se corta con un enorme cuchillo ceremonial y se vende en porciones. Cada año, los organizadores anuncian la fecha del desfile en el programa oficial.
+El gran acontecimiento del mercado es la **Dresdner Stollenfest**, la fiesta del Stollen, que por tradición se celebra el sábado anterior al segundo domingo de Adviento. Un Stollen gigante de varias toneladas recorre en desfile el casco antiguo hasta llegar a un escenario situado delante del Kulturpalast, junto al mercado. Allí se corta con un enorme cuchillo ceremonial y se vende en porciones. Cada año, los organizadores anuncian la fecha del desfile en el programa oficial.
 
 ## Hombrecillos de ciruela, pirámides y artesanía de los Montes Metálicos
 

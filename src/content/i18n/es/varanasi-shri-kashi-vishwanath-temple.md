@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-shri-kashi-vishwanath-temple
-srcHash: 'e917083713b1'
+srcHash: '4f407a9dfaf4'
 title: 'Templo Shri Kashi Vishwanath: Guía de viaje de Varanasi'
 description: Ve temprano. El templo abre a las 3am para el Mangala Aarti y recibe más visitantes desde media mañana hasta el anochecer, así que los momentos más tranquilos para el darshan son justo después de que termine ese ritual a las 4am o a primera hora de la tarde, antes de que se reúna la multitud para el aarti nocturno.
 quickAnswer: Ve temprano. El templo abre a las 3am para el Mangala Aarti y recibe más visitantes desde media mañana hasta el anochecer, así que los momentos más tranquilos para el darshan son justo después de que termine ese ritual a las 4am o a primera hora de la tarde, antes de que se reúna la multitud para el aarti nocturno. Espera un control de seguridad tipo aeropuerto, no se permiten teléfonos ni bolsos dentro, y un sistema de colas que puede tomar entre 30 minutos y un par de horas según el día. Este es el santuario más venerado de Shiva en la India, ubicado a pocos pasos del Ganges en Lalita Ghat, así que combina tu visita con un paseo por el río.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula al menos una hora una vez pasado el control de seguridad para el darshan; agrega más tiempo si quieres explorar el corredor Dham en su totalidad, sus galerías y santuarios secundarios, o sentarte en el mirador frente al Ganges.
   - q: ¿Hay alguna forma de saltarse la fila?
-    a: Sí, un boleto de pago de Sugam Darshan te permite evitar la fila general durante los períodos de mayor afluencia. En torno a las grandes festividades, los cupos pueden agotarse con días de anticipación, así que no cuentes con poder comprar un boleto al llegar.
+    a: Sí, un boleto de pago de Sugam Darshan te permite evitar la fila general durante los períodos de mayor afluencia. El templo puede suspenderlo en días de muchísima afluencia, como el día de Año Nuevo, así que consulta su sitio web antes de ir.
 ---
 
 ## Por qué importa este templo
@@ -48,6 +48,6 @@ Los días de semana son más tranquilos que los fines de semana, y mucho más qu
 
 Los devotos habituales llegan al amanecer específicamente para evitar tanto el calor como las filas que se forman a media mañana, y visten de forma sencilla: los hombres a menudo sin camisa o con un kurta simple cerca del santuario, las mujeres con saris o salwar kameez modestos, ya que se espera un código de vestimenta tradicional estricto cerca del lingam.
 
-Las ofrendas (flores, hojas de bilva, pequeños dulces) se compran en los puestos justo afuera, así que conviene llevar efectivo en billetes pequeños. No existe un único atajo "VIP" abierto a todos, pero, si quedan cupos, un boleto de pago de Sugam Darshan te permite saltarte la fila general durante los períodos de mayor afluencia. En torno al Año Nuevo y los grandes festivales, los cupos se agotan con días de anticipación.
+Las ofrendas (flores, hojas de bilva, pequeños dulces) se compran en los puestos justo afuera, así que conviene llevar efectivo en billetes pequeños. No existe un único atajo "VIP" abierto a todos, pero, si quedan cupos, un boleto de pago de Sugam Darshan te permite saltarte la fila general durante los períodos de mayor afluencia. En días de muchísima afluencia, como el día de Año Nuevo, el templo puede suspender por completo los servicios con boleto, así que consulta antes su sitio web.
 
 El error que cometen la mayoría de los que visitan por primera vez es llegar a media mañana con una bolsa llena de teléfono, cámara y billetera, para luego tener que regresar a un guardarropa y perder una hora — organiza tus pertenencias antes incluso de entrar a Vishwanath Gali. Calcula al menos una hora dentro una vez que hayas pasado el control de seguridad, más si quieres sentarte después en la galería frente al Ganges y contemplar el río.

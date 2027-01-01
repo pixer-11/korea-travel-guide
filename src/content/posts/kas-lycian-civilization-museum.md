@@ -45,7 +45,7 @@ faq:
     a: Yes, Myra's rock tombs are about 5 minutes away and St. Nicholas Church is in central Demre, making a natural half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 You come to Demre for St. Nicholas Church or the rock-cut tombs of Myra, and the Lycian Civilization Museum almost gets treated as an afterthought. That's a mistake. It's a small, purpose-built space, but it does something the open-air sites can't: it explains what you're looking at.
@@ -75,7 +75,7 @@ The museum is compact, so you won't need more than an hour. Focus on:
 - Sarcophagus reliefs showing Lycian burial iconography, including lion and sphinx motifs
 - Coins bearing early Lycian inscriptions, some of the earliest evidence of the local alphabet
 - Finds from Myra and other regional necropolises, displayed with maps showing where each piece was excavated
-- An explanation of the Lycian League's federal structure, useful context before or after visiting Myra's amphitheater
+- An explanation of the Lycian League's federal structure, useful context before or after visiting Myra's Roman theater
 
 Rooms are air-conditioned, which is worth knowing given how hot Demre gets from June through August.
 

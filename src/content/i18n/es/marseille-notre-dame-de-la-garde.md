@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: marseille-notre-dame-de-la-garde
-srcHash: '0a9efb3ec5d5'
+srcHash: '263379d2782d'
 title: 'Notre-Dame de la Garde: Guía de viaje de Marsella'
-description: Notre-Dame de la Garde es la basílica neobizantina situada en la colina más alta de Marsella (154 m), coronada por una estatua dorada de la Virgen María de 9,5 m.
-quickAnswer: Notre-Dame de la Garde es la basílica neobizantina situada en la colina más alta de Marsella (154 m), coronada por una estatua dorada de la Virgen María de 9,5 m. La entrada es gratuita y abre todos los días de 7:00h a 18:00h. Lo mejor es visitarla a primera hora de la mañana para disfrutar de vistas panorámicas sobre el Vieux-Port y el Mediterráneo. Calcula entre 45 y 90 minutos, y sube caminando o en el autobús 60. La subida es empinada.
+description: Notre-Dame de la Garde es la basílica neobizantina situada en la colina más alta de Marsella (154 m), coronada por una estatua dorada de la Virgen María de 11,2 m.
+quickAnswer: Notre-Dame de la Garde es la basílica neobizantina situada en la colina más alta de Marsella (154 m), coronada por una estatua dorada de la Virgen María de 11,2 m. La entrada es gratuita y abre todos los días de 7:00h a 18:00h. Lo mejor es visitarla a primera hora de la mañana para disfrutar de vistas panorámicas sobre el Vieux-Port y el Mediterráneo. Calcula entre 45 y 90 minutos, y sube caminando o en el autobús 60. La subida es empinada.
 faq:
   - q: ¿Es gratuita la visita a Notre-Dame de la Garde?
     a: Sí, la entrada tanto a la basílica como a la terraza es gratuita, aunque hay cajas de donativos disponibles para el mantenimiento del lugar.
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-Encaramada en un afloramiento calizo a 154 metros sobre la ciudad, Notre-Dame de la Garde es el monumento más reconocible de Marsella y su ancla espiritual: los lugareños la llaman "la Bonne Mère" (la Buena Madre). La basílica neobizantina, terminada en 1864 bajo la dirección del arquitecto Henri-Jacques Espérandieu, está coronada por una estatua dorada de cobre de 9,5 metros de la Virgen con el Niño, esculpida por Charles-Auguste Lequesne, visible desde los barcos que entran al puerto y desde la mayoría de los puntos elevados de la ciudad.
+Encaramada en un afloramiento calizo a 154 metros sobre la ciudad, Notre-Dame de la Garde es el monumento más reconocible de Marsella y su ancla espiritual: los lugareños la llaman "la Bonne Mère" (la Buena Madre). La basílica neobizantina, consagrada en 1864 y diseñada por el arquitecto Henri-Jacques Espérandieu, está coronada por una estatua dorada de cobre de 11,2 metros de la Virgen con el Niño, esculpida por Charles-Auguste Lequesne, visible desde los barcos que entran al puerto y desde la mayoría de los puntos elevados de la ciudad.
 
 Con una valoración de 4,8 sobre más de 50.000 reseñas, es uno de los lugares más consistentemente elogiados de Marsella, y el motivo no es solo el interior de la iglesia, sino las vistas de 360 grados desde la terraza, que se extienden desde el Vieux-Port hasta las Islas de Frioul y, en días despejados, hacia las Calanques.
 
 ## Cómo llegar
 
-La basílica se encuentra en Rue Fort du Sanctuaire, 13006 Marsella, en una colina separada de la red principal de metro, por lo que no hay una estación de tren directa en la cima. La forma más habitual de llegar es el autobús 60, que sale desde el Vieux-Port (cerca de la zona de Cours Jean Ballard/Rond-Point du Prado) directamente hasta la entrada de la iglesia—útil si prefieres evitar la subida.
+La basílica se encuentra en Rue Fort du Sanctuaire, 13006 Marsella, en una colina separada de la red principal de metro, por lo que no hay una estación de tren directa en la cima. La forma más habitual de llegar es el autobús 60, que sale desde el Vieux-Port (en Cours Jean Ballard) directamente hasta la entrada de la iglesia—útil si prefieres evitar la subida.
 
 Otra opción es el pequeño tren turístico (Le Petit Train de la Bonne Mère), que parte cerca del Vieux-Port y sube serpenteando por la colina, muy popular entre las familias. Muchos visitantes optan por subir a pie desde el Vieux-Port atravesando los barrios de Saint-Victor y Bompard, siguiendo el Boulevard André Aune y luego la Rue Cherchell/Rue Fort du Sanctuaire: unos 25–35 minutos de subida con una pendiente notablemente pronunciada, así que lleva calzado adecuado y no sandalias. El estacionamiento cerca de la cima es limitado y se llena rápido, especialmente los fines de semana.
 

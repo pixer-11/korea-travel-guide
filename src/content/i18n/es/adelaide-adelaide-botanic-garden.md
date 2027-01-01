@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-botanic-garden
-srcHash: '432b2359f1fd'
+srcHash: 'a64e985cfa2f'
 title: 'Jardín Botánico de Adelaida: guía de viaje (4.7★)'
 description: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico, a pocos minutos a pie o en tranvía de Rundle Mall. Con 4.7★ (10,832 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico (Adelaide Botanic Garden), al que se llega desde Rundle Mall con un breve trayecto en tranvía o dando un paseo. Conviene reservarle entre dos y tres horas para conocer la Casa de las Palmeras, el Conservatorio del Bicentenario, el pino de Wollemi y el Museo de Botánica Económica. Abre todos los días del año, a las 7:15 entre semana y a las 9:00 los fines de semana. Cierra a las 18:30 de octubre a marzo y a las 17:30 de abril a septiembre.
@@ -22,7 +22,7 @@ faq:
 
 La historia del jardín puede leerse en sus tres invernaderos. El más antiguo es la Casa de las Palmeras (Palm House), de 1877. Se fabricó por piezas en Alemania y llegó por barco para montarse aquí. Hoy, bajo su estructura de hierro pintado de blanco y sus viejos cristales, alberga plantas de clima seco procedentes de Madagascar.
 
-Algo más adelante se encuentra el Conservatorio del Bicentenario (Bicentennial Conservatory), inaugurado en 1989. Bajo su cubierta de vidrio, baja y curvada, crece una selva tropical que se recorre por pasarelas elevadas, y un sistema de nebulización mantiene la humedad del aire en el interior. El más pequeño de los tres es el Pabellón del Nenúfar Amazónico (Amazon Waterlily Pavilion). En su estanque flotan nenúfares del género *Victoria*, cuyas hojas pueden superar en diámetro a una mesa de cafetería.
+Algo más adelante se encuentra el Conservatorio del Bicentenario (Bicentennial Conservatory), inaugurado en 1989. Bajo su cubierta de vidrio, alta y curvada, crecen plantas de bosque lluvioso templado que se recorren por pasarelas elevadas, y un sistema de nebulización mantiene la humedad del aire en el interior. El más pequeño de los tres es el Pabellón del Nenúfar Amazónico (Amazon Waterlily Pavilion). En su estanque flotan nenúfares del género *Victoria*, cuyas hojas pueden superar en diámetro a una mesa de cafetería.
 
 ## Parterres, praderas y un pino muy antiguo
 

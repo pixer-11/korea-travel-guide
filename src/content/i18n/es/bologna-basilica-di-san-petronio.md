@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bologna-basilica-di-san-petronio
-srcHash: '6c39ec15e32e'
+srcHash: 'e3360a8d8f46'
 title: 'Basílica de San Petronio: guía de viaje de Bolonia (4,5★)'
 description: 'La Basílica de San Petronio se encuentra en la Piazza Maggiore, en pleno centro de Bolonia, y abre todos los días de 10:00 a 18:00. 4,5★ (6.509 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
 quickAnswer: La Basílica de San Petronio se encuentra en la Piazza Maggiore, en pleno centro de Bolonia, y abre todos los días de 10:00 a 18:00. Es el templo más visitado de Bolonia, así que conviene planificar la visita para evitar las aglomeraciones. La hora más tranquila es de 14:00 a 15:00 todos los días, y los fines de semana hay mucha gente el resto del día. La entrada a la nave principal es gratuita. Calcule entre 30 y 45 minutos, algo más si visita las tres capillas que requieren una entrada aparte.
@@ -22,13 +22,13 @@ faq:
 
 La fachada cuenta su propia historia incluso antes de cruzar la puerta. El tercio inferior luce paneles de mármol rosa y blanco alrededor del portal central; por encima, en cambio, queda el ladrillo desnudo, sin revestir, porque el dinero y la voluntad política se agotaron en el siglo XVI. La idea original era superar en tamaño a San Pedro del Vaticano, y se dice que Roma se encargó de que eso nunca ocurriera.
 
-Al entrar, la magnitud del espacio sigue impresionando. Se trata de una de las iglesias de ladrillo más grandes del mundo: una sola nave gótica de más de 130 metros de largo, bordeada por 22 capillas laterales en lugar del transepto convencional con sus naves secundarias.
+Al entrar, la magnitud del espacio sigue impresionando. Se trata de una de las iglesias de ladrillo más grandes del mundo: un interior gótico de más de 130 metros de largo, con una nave central, naves laterales y 22 capillas laterales.
 
 ## Las capillas y el reloj de sol
 
 Cada una de las 22 capillas fue financiada por un gremio o una familia noble distinta de Bolonia, de modo que el estilo artístico cambia de una a otra. Merece especial atención el ciclo de frescos sobre el cielo y el infierno de la Capilla Bolognini, una de las primeras obras italianas en representar al profeta del islam en el infierno; esta imagen motivó un intento frustrado de atentado en 2002, lo que explica los detectores de metales instalados en la entrada.
 
-Por el centro del suelo se extiende la Línea Meridiana, un largo reloj de sol. En su día sirvió para calibrar los relojes de toda la ciudad y, los días soleados, todavía funciona.
+A través del suelo de la nave lateral izquierda se extiende la Línea Meridiana, un largo reloj de sol. En su día sirvió para calibrar los relojes de toda la ciudad y, los días soleados, todavía funciona.
 
 - La entrada a la nave principal es gratuita
 - Las capillas Bolognini, San Sebastiano y San Vincenzo Ferrer requieren una entrada aparte

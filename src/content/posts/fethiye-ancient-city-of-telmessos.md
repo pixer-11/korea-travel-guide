@@ -59,10 +59,10 @@ faq:
   - q: How do I get there from Fethiye harbor?
     a: It's a 5–10 minute walk uphill from the harbor and old bazaar, through the Kesikkapı neighborhood on 123. Sokak — no taxi needed.
   - q: What else is nearby?
-    a: The Fethiye Amphitheatre and the old town bazaar are both a short walk downhill, making it easy to combine into one outing.
+    a: The ancient theater of Telmessos and the old town bazaar are both a short walk downhill, making it easy to combine into one outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -74,7 +74,7 @@ There's no ticket booth crowd, no long queue, and the setting alone (cliff, town
 
 ## Getting there
 
-Telmessos sits in the Kesikkapı neighborhood, a five-to-ten-minute uphill walk from Fethiye's harbor and old town bazaar. Head inland past the amphitheater and follow the signed path up 123. Sokak; the tombs are unmissable once you're on the right street.
+Telmessos sits in the Kesikkapı neighborhood, a five-to-ten-minute uphill walk from Fethiye's harbor and old town bazaar. Head inland past the ancient theater and follow the signed path up 123. Sokak; the tombs are unmissable once you're on the right street.
 
 There's no need for a taxi or dolmuş unless you're staying outside the center. Most hotels in Fethiye proper are within a 15-minute walk. Wear shoes with grip: the final stretch is a rock-cut staircase, occasionally slick after rain.
 
@@ -101,7 +101,7 @@ Late afternoon works too if you don't mind sharing the staircase, and the softer
 Telmessos isn't a fenced-off, ticketed ruin with a formal entrance process. It's woven into the hillside above the town, and locals treat it as a quiet backdrop rather than a checklist stop. That's part of what makes an early visit feel unhurried rather than staged.
 
 - **Timing**: go right at opening on a weekday if you can. You'll likely have the Amyntas Tomb to yourself for photos
-- **Combine it**: pair the visit with the Fethiye Amphitheatre and the harbor bazaar, both a short walk away, so the climb feels like part of a longer stroll rather than a single stop
+- **Combine it**: pair the visit with the ancient theater and the harbor bazaar, both a short walk away, so the climb feels like part of a longer stroll rather than a single stop
 - **Etiquette**: these are ancient burial sites cut into a residential hillside. Keep voices down near the tombs closest to houses, and don't climb onto the carved facades themselves
 - **Payment**: small entrance fees at Lycian sites in Turkey are typically payable in cash, though card readers are increasingly common. Carry some Turkish lira as backup
 - **Mistake to avoid**: don't treat it as a five-minute photo stop and rush back down. The real reward is wandering the side paths between tombs, where you'll find smaller, unlabeled rock-cuts that most visitors walk straight past

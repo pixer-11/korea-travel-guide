@@ -1,6 +1,6 @@
 ---
 title: 'Trevi Fountain: Rome Travel Guide (4.7★)'
-description: Trevi Fountain is free to view from the piazza in central Rome at any time, but come between 9am and 11am to actually see the rococo stonework instead of the backs of a thousand phones. 4.7★ (536,334 reviews). What visitors say, hours, and tips.
+description: Trevi Fountain is free to view from the piazza in central Rome at any time, but come between 9am and 11am to actually see the Baroque stonework instead of the backs of a thousand phones. 4.7★ (536,334 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: attraction
@@ -52,18 +52,18 @@ place:
 tags:
   - rome
   - Trevi Fountain
-quickAnswer: Trevi Fountain is free to view from the piazza in central Rome at any time, but come between 9am and 11am to actually see the rococo stonework instead of the backs of a thousand phones. It's a 15-minute stop for the classic coin-toss photo, or an hour if you linger over gelato and the surrounding lanes. The coin toss at the basin needs a ticket unless you live in Rome. Note that on Mondays and Fridays the basin area usually opens at 11:30am, so an early visit those two days means arriving right at that later start.
+quickAnswer: Trevi Fountain is free to view from the piazza in central Rome at any time, but come between 9am and 11am to actually see the Baroque stonework instead of the backs of a thousand phones. It's a 15-minute stop for the classic coin-toss photo, or an hour if you linger over gelato and the surrounding lanes. The coin toss at the basin needs a ticket unless you live in Rome. Note that on Mondays and Fridays the basin area usually opens at 11:30am, so an early visit those two days means arriving right at that later start.
 faq:
   - q: Is there an entrance fee for Trevi Fountain?
     a: You can view the fountain from the piazza for free, but most non-residents need a ticket to reach the basin. Buy one online or by card at the entrance. If you're claiming an exemption, bring proof of eligibility, including ID if you live in Rome or its metropolitan area.
   - q: What's the quietest time to visit?
-    a: Between 9am and 11am, on both weekdays and weekends. You'll get real space at the railing rather than a wall of phones.
+    a: Between 9am and 11am, on both weekdays and weekends, except on Mondays and Fridays, when the basin usually opens at 11:30am. You'll get real space at the railing rather than a wall of phones.
   - q: How do I get there by metro?
-    a: Take Line A to Barberini station, then walk about 10 minutes downhill, or use Spagna station (also Line A) and walk through the shopping streets.
+    a: Take Line A to Barberini station, then walk about 5 minutes, or use Spagna station (also Line A) and walk through the shopping streets.
   - q: How long should I spend at the fountain?
     a: 15 minutes covers the classic photo and coin toss; budget closer to an hour if you want to study the sculptures, grab gelato nearby, or wait out a crowd.
   - q: What time does Trevi Fountain open?
-    a: Most days the basin area is open from 9am to 10pm, but on Mondays and Fridays it usually opens at 11:30am. Last admission is at 9pm every day. Check the official website for changes to opening times on your date.
+    a: Most days the basin area is open from 9am to 10pm, but on Mondays and Fridays it usually opens at 11:30am. Last admission is at 9pm every day. Maintenance sometimes delays the opening to 2pm, usually on a Monday, so check the official website for your date.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'
@@ -77,7 +77,7 @@ It's fed by the Acqua Vergine, an aqueduct route that's been delivering water in
 
 ## Getting there
 
-The fountain is tucked in the Quirinale/Trevi district, walkable from most of central Rome. The nearest metro stop is Barberini on Line A, about a 10-minute walk downhill. Spagna station, by the Spanish Steps and also on Line A, works almost as well and lets you thread through the shopping streets on the way. If you're coming by bus, several lines stop along Via del Tritone, one street over. From there, just follow the crowd noise and the signs pointing down the side alley into the piazza.
+The fountain is tucked in the Quirinale/Trevi district, walkable from most of central Rome. The nearest metro stop is Barberini on Line A, about 5 minutes on foot. Spagna station, by the Spanish Steps and also on Line A, works almost as well and lets you thread through the shopping streets on the way. If you're coming by bus, several lines stop along Via del Tritone, one street over. From there, just follow the crowd noise and the signs pointing down the side alley into the piazza.
 
 There's no vehicle access into the square itself; the surrounding streets are pedestrian lanes barely wide enough for two people to pass.
 
@@ -103,4 +103,4 @@ Skip the overpriced cafés with tables directly on the piazza; walk two minutes 
 
 ## Nearby to pair it with
 
-The Pantheon is an easy 8-minute walk northwest, and the Spanish Steps are about the same distance north. Both fit naturally into the same loop, letting you turn a single Trevi stop into a half-day wander through the historic center.
+The Pantheon is an easy 8-minute walk west, and the Spanish Steps are about the same distance north. Both fit naturally into the same loop, letting you turn a single Trevi stop into a half-day wander through the historic center.

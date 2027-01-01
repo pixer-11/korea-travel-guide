@@ -1155,7 +1155,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/bologna-basilica-di-san-petronio": {
-  "hash": "678da5de410d",
+  "hash": "389e3a00a827",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3045,7 +3045,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/incheon-incheon-grand-park": {
-  "hash": "85182d896cd5",
+  "hash": "69c808e3839b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4144,7 +4144,7 @@
   "at": "2026-08-15T03:27:12.146Z"
  },
  "es/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "94cdc8d90c84",
+  "hash": "28a5464803ff",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4424,7 +4424,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/marseille-notre-dame-de-la-garde": {
-  "hash": "531b1bb9d6b4",
+  "hash": "56fc82b1d208",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4781,7 +4781,7 @@
   "at": "2026-08-15T03:29:41.019Z"
  },
  "es/new-delhi-humayun-s-tomb": {
-  "hash": "60f35cc2ed96",
+  "hash": "0eccce2cd38c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5768,7 +5768,7 @@
   "at": "2026-12-28T07:29:14.683Z"
  },
  "es/rome-trevi-fountain": {
-  "hash": "8a98acc30e00",
+  "hash": "d87d0b41c655",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7126,7 +7126,7 @@
   "at": "2026-08-15T03:39:36.817Z"
  },
  "es/varanasi-shri-kashi-vishwanath-temple": {
-  "hash": "72a80d9adfc0",
+  "hash": "4014cca51de7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8435,7 +8435,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/bologna-basilica-di-san-petronio": {
-  "hash": "298831f20ca4",
+  "hash": "17f372fb083f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10276,7 +10276,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/incheon-incheon-grand-park": {
-  "hash": "24814ae34008",
+  "hash": "3e2a700e791e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11333,7 +11333,7 @@
   "at": "2026-08-15T02:58:44.012Z"
  },
  "ja/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "6c8616403bcf",
+  "hash": "5da5b910e41c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11599,7 +11599,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/marseille-notre-dame-de-la-garde": {
-  "hash": "87399afcb48a",
+  "hash": "91588ff77e7f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11935,7 +11935,7 @@
   "at": "2026-08-15T03:02:03.299Z"
  },
  "ja/new-delhi-humayun-s-tomb": {
-  "hash": "7faeb7bb872f",
+  "hash": "c47f9052fb9e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12880,7 +12880,7 @@
   "at": "2026-12-28T07:29:14.683Z"
  },
  "ja/rome-trevi-fountain": {
-  "hash": "642212672d70",
+  "hash": "447212284d0d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14161,7 +14161,7 @@
   "at": "2026-08-15T03:12:07.949Z"
  },
  "ja/varanasi-shri-kashi-vishwanath-temple": {
-  "hash": "7b918e4cf3f4",
+  "hash": "b0ee86d4924f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15582,7 +15582,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/bologna-basilica-di-san-petronio": {
-  "hash": "e66c7ee4d2f3",
+  "hash": "12ba46bfbd24",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17458,7 +17458,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/incheon-incheon-grand-park": {
-  "hash": "a38b73d8d292",
+  "hash": "bf4a254b0e28",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18445,7 +18445,7 @@
   "at": "2026-08-15T02:24:57.277Z"
  },
  "ko/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "a158b0466e78",
+  "hash": "0b55f5acad07",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18711,7 +18711,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/marseille-notre-dame-de-la-garde": {
-  "hash": "33083242964a",
+  "hash": "2d1995f739e9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20020,7 +20020,7 @@
   "at": "2026-12-28T07:29:14.683Z"
  },
  "ko/rome-trevi-fountain": {
-  "hash": "1949370bf154",
+  "hash": "d885b097c39a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21287,7 +21287,7 @@
   "at": "2026-08-15T08:38:55.715Z"
  },
  "ko/varanasi-shri-kashi-vishwanath-temple": {
-  "hash": "ab5103a61762",
+  "hash": "25ff1941d8e0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24234,7 +24234,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/incheon-incheon-grand-park": {
-  "hash": "6ddf21cafd1a",
+  "hash": "ed3fd0223b22",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25235,7 +25235,7 @@
   "at": "2026-08-15T04:02:07.754Z"
  },
  "zh/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "c5777bf74a68",
+  "hash": "93a277bb9380",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25501,7 +25501,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/marseille-notre-dame-de-la-garde": {
-  "hash": "8614f2249343",
+  "hash": "c96b0c74cdaa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25858,7 +25858,7 @@
   "at": "2026-08-15T12:07:35.358Z"
  },
  "zh/new-delhi-humayun-s-tomb": {
-  "hash": "f083e171c32f",
+  "hash": "78ce6cd1d776",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26768,7 +26768,7 @@
   "at": "2026-12-28T07:29:14.683Z"
  },
  "zh/rome-trevi-fountain": {
-  "hash": "8ef59d83237f",
+  "hash": "524706593869",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28007,7 +28007,7 @@
   "at": "2026-08-15T04:18:44.299Z"
  },
  "zh/varanasi-shri-kashi-vishwanath-temple": {
-  "hash": "e496d7aa36b4",
+  "hash": "756a032a0fe9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -29225,7 +29225,7 @@
   "at": "2026-09-28T17:13:43.198Z"
  },
  "ko/adelaide-adelaide-botanic-garden": {
-  "hash": "5522b9ff9b7c",
+  "hash": "7adef0aeca2c",
   "score": 0,
   "registerBreak": false,
   "worst": "",
@@ -30051,7 +30051,7 @@
   "at": "2026-10-03T13:00:46.212Z"
  },
  "es/leipzig-leipzig-panometer": {
-  "hash": "7e59468df534",
+  "hash": "662c3a44cb83",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -30065,7 +30065,7 @@
   "at": "2026-10-03T13:02:33.583Z"
  },
  "ja/leipzig-leipzig-panometer": {
-  "hash": "2188b79365ac",
+  "hash": "5178d2c96732",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -30079,14 +30079,14 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/leipzig-leipzig-panometer": {
-  "hash": "94f4fcff2613",
+  "hash": "6d2971504ffa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/leipzig-leipzig-panometer": {
-  "hash": "a8aa97caa0f9",
+  "hash": "a712ea5670fb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32354,7 +32354,7 @@
   "at": "2026-12-28T07:33:25.526Z"
  },
  "ko/genoa-porta-soprana": {
-  "hash": "80cda41ae05d",
+  "hash": "a19928f021c9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -35308,7 +35308,7 @@
   "at": "2026-11-23T19:43:26.497Z"
  },
  "ko/dresden-dresdner-striezelmarkt": {
-  "hash": "81285b8a0199",
+  "hash": "c7f51d836e3d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47544,7 +47544,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/bologna-basilica-di-san-petronio": {
-  "hash": "9f1bf19e5d07",
+  "hash": "6a39c8f19e87",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48307,21 +48307,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/kolkata-dakshineswar-kali-temple": {
-  "hash": "f44f9f093ba4",
+  "hash": "0b2a00f4454b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/kolkata-dakshineswar-kali-temple": {
-  "hash": "3ef9c29f9a9f",
+  "hash": "26b07dd10276",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/kolkata-dakshineswar-kali-temple": {
-  "hash": "45a9cdd586f6",
+  "hash": "72aac7115f3e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48685,28 +48685,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/miami-fairchild-tropical-botanic-garden": {
-  "hash": "8e0cd10ffd00",
+  "hash": "25aad091ef8f",
   "score": 1,
   "registerBreak": false,
   "worst": "옅은 물안개가 피어오르고 습도가 높아 마이애미의 여름 더위를 식힐 수 있는 곳으로 기대하기는 어렵습니다.",
   "at": "2026-12-28T07:33:26.736Z"
  },
  "ja/miami-fairchild-tropical-botanic-garden": {
-  "hash": "f4ce91aed339",
+  "hash": "4b2a6cd8b65a",
   "score": 1,
   "registerBreak": false,
   "worst": "週末は午前11時を境に一気に混み始め、そのまま閉園まで一週間でいちばん混雑する時間帯が続きます。",
   "at": "2026-12-28T07:39:31.946Z"
  },
  "es/miami-fairchild-tropical-botanic-garden": {
-  "hash": "c737306ac2c9",
+  "hash": "52c4c959e53a",
   "score": 1,
   "registerBreak": false,
   "worst": "no existe ninguna entrada secreta ni puerta trasera que buscar",
   "at": "2026-12-28T07:39:30.948Z"
  },
  "zh/miami-fairchild-tropical-botanic-garden": {
-  "hash": "6243f1b82e1e",
+  "hash": "ddb38a620ebc",
   "score": 1,
   "registerBreak": false,
   "worst": "别指望靠发现什么\"隐藏角落\"来避开人群",
@@ -49917,28 +49917,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/yokohama-yokohama-red-brick-warehouse": {
-  "hash": "1c507f5180dd",
+  "hash": "da9db39015b0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/yokohama-yokohama-red-brick-warehouse": {
-  "hash": "2076fdb9d732",
+  "hash": "891e9aff771d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/yokohama-yokohama-red-brick-warehouse": {
-  "hash": "6c13bdedc308",
+  "hash": "1de2ec7d6be0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/yokohama-yokohama-red-brick-warehouse": {
-  "hash": "43fc48040e25",
+  "hash": "5181125d77f0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54936,21 +54936,21 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/dresden-dresdner-striezelmarkt": {
-  "hash": "59996076787b",
+  "hash": "b58b20de759e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/dresden-dresdner-striezelmarkt": {
-  "hash": "82d3fd3ef89e",
+  "hash": "bb05be6d012d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/dresden-dresdner-striezelmarkt": {
-  "hash": "438ae5127c73",
+  "hash": "92d0f94004fa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55034,21 +55034,21 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/genoa-porta-soprana": {
-  "hash": "5cc1d0460423",
+  "hash": "740791b8cd19",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/genoa-porta-soprana": {
-  "hash": "e9414e4589f8",
+  "hash": "67db4a89e491",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/genoa-porta-soprana": {
-  "hash": "778553343afc",
+  "hash": "110e6188d426",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55636,28 +55636,28 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/san-diego-gaslamp-quarter": {
-  "hash": "99db795b2bde",
+  "hash": "62c346664387",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/san-diego-gaslamp-quarter": {
-  "hash": "fa379860f54b",
+  "hash": "7642e191cadc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/san-diego-gaslamp-quarter": {
-  "hash": "8cbfea720e0d",
+  "hash": "a5bf24b7c6b1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/san-diego-gaslamp-quarter": {
-  "hash": "ea309b5a62c8",
+  "hash": "2333fb3d57f4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55804,28 +55804,28 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/sydney-darling-harbour": {
-  "hash": "bee5aeb4e4d7",
+  "hash": "d00256b6b260",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/sydney-darling-harbour": {
-  "hash": "bc3f4ca7d3c0",
+  "hash": "8ab9dced16bf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/sydney-darling-harbour": {
-  "hash": "630c30d4203d",
+  "hash": "e15220f26697",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/sydney-darling-harbour": {
-  "hash": "e29a83e2fc3c",
+  "hash": "9365913fde63",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55895,28 +55895,28 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/turin-parco-del-valentino": {
-  "hash": "02d5a2155243",
+  "hash": "90b5e0a74aa6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/turin-parco-del-valentino": {
-  "hash": "41edb9f13927",
+  "hash": "8406fc087ba4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/turin-parco-del-valentino": {
-  "hash": "e0b5f12c30b6",
+  "hash": "281f19396edd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/turin-parco-del-valentino": {
-  "hash": "f81d6631b006",
+  "hash": "24f0980dc230",
   "score": 1,
   "registerBreak": false,
   "worst": "",

@@ -474,7 +474,7 @@
   },
   "indonesia": {
     "ko": {
-      "intro": "인도네시아의 3대 통신사는 텔콤셀(Telkomsel), XL 악시아타(XL Axiata), 인도샛(Indosat)입니다. eSIM이 어떤 통신사망을 쓰는지가 다른 어느 곳보다 이곳에서 중요한데, 자바와 발리에서 멀어질수록 텔콤셀의 커버리지 우위가 더욱 두드러지기 때문입니다.",
+      "intro": "인도네시아의 3대 통신사는 텔콤셀(Telkomsel), 인도샛(Indosat), 그리고 XL·Axis·Smartfren 브랜드를 운영하는 XL스마트(XLSmart)입니다. eSIM이 어떤 통신사망을 쓰는지가 다른 어느 곳보다 이곳에서 중요한데, 자바와 발리에서 멀어질수록 텔콤셀의 커버리지 우위가 더욱 두드러지기 때문입니다.",
       "coverage": "자카르타, 발리 남부, 그리고 자바의 주요 도시들은 커버리지가 좋은 편입니다. 하지만 그 외 지역으로 가면 군도 전역의 통신망이 급격히 얇아집니다. 누사페니다의 절벽 지대, 코모도행 보트 항로, 롬복의 농촌 지역, 그리고 인도네시아 동부 어디든 신호가 완전히 끊길 수 있습니다. 텔콤셀이 가장 오래 신호를 유지하기 때문에 오지에 사는 현지인들도 텔콤셀을 사용합니다.",
       "tips": [
         "발리와 자바를 벗어날 계획이라면 텔콤셀 네트워크를 사용하는 요금제를 선택하세요. 외곽 섬에서는 속도 차이가 아니라 신호가 있느냐 없느냐의 문제입니다.",
@@ -484,7 +484,7 @@
       ]
     },
     "ja": {
-      "intro": "インドネシアの三大キャリアはTelkomsel、XL Axiata、Indosatですが、eSIMがどのキャリアを使うかは、ここでは他のどの国よりも重要な意味を持ちます。というのも、ジャワ島やバリ島から離れるほど、Telkomselのカバレッジの優位性が際立ってくるからです。",
+      "intro": "インドネシアの三大キャリアはTelkomsel、Indosatと、XL・Axis・Smartfrenの各ブランドを持つXLSmartですが、eSIMがどのキャリアを使うかは、ここでは他のどの国よりも重要な意味を持ちます。というのも、ジャワ島やバリ島から離れるほど、Telkomselのカバレッジの優位性が際立ってくるからです。",
       "coverage": "ジャカルタ、バリ島南部、そしてジャワ島の主要都市は電波状況が良好です。しかしそこから外れると、島々の間で通信環境は一気に心もとなくなります。ヌサペニダの断崖沿い、コモド諸島へのボートルート、ロンボク島の地方部、そしてインドネシア東部一帯では電波が全く入らなくなることも珍しくありません。そうした中でも最後まで電波を保つのがTelkomselで、だからこそ地方の住民はこのキャリアを使っているのです。",
       "tips": [
         "バリ島やジャワ島を離れて旅する予定なら、Telkomselの回線を利用するプランを選びましょう。離島では速度の違いというより、電波が入るか入らないかという根本的な差になります。",
@@ -494,7 +494,7 @@
       ]
     },
     "es": {
-      "intro": "Los tres grandes operadores de Indonesia son Telkomsel, XL Axiata e Indosat, y cuál de ellos utilice tu eSIM importa aquí más que en casi cualquier otro lugar, porque la ventaja de cobertura de Telkomsel crece cuanto más te alejas de Java y Bali.",
+      "intro": "Los tres grandes operadores de Indonesia son Telkomsel, Indosat y XLSmart (marcas XL, Axis y Smartfren), y cuál de ellos utilice tu eSIM importa aquí más que en casi cualquier otro lugar, porque la ventaja de cobertura de Telkomsel crece cuanto más te alejas de Java y Bali.",
       "coverage": "Yakarta, el sur de Bali y las principales ciudades de Java están bien cubiertas. Más allá de ellas, el archipiélago se vuelve escaso: los acantilados de Nusa Penida, las rutas en barco hacia Komodo, las zonas rurales de Lombok y prácticamente cualquier punto del este de Indonesia pueden quedarse sin señal alguna. Telkomsel es el que conserva señal durante más tiempo, por eso los habitantes de las zonas remotas lo llevan como opción segura.",
       "tips": [
         "¿Vas a ir más allá de Bali y Java? Elige un plan que funcione sobre la red de Telkomsel: en las islas exteriores la diferencia no es de velocidad, es tener señal o no tener nada.",
@@ -504,7 +504,7 @@
       ]
     },
     "zh": {
-      "intro": "印度尼西亚的三大运营商是 Telkomsel、XL Axiata 和 Indosat。在这里，eSIM 接入哪家网络比在几乎任何其他地方都更重要。离爪哇岛和巴厘岛越远，Telkomsel 的覆盖优势就越明显。",
+      "intro": "印度尼西亚的三大运营商是 Telkomsel、Indosat 和 XLSmart（旗下有 XL、Axis 和 Smartfren 品牌）。在这里，eSIM 接入哪家网络比在几乎任何其他地方都更重要。离爪哇岛和巴厘岛越远，Telkomsel 的覆盖优势就越明显。",
       "coverage": "雅加达、巴厘岛南部和爪哇岛的主要城市信号覆盖良好。离开这些地方，群岛各地的网络覆盖就稀疏了。努沙贝妮达的悬崖边、前往科莫多的航线、龙目岛的乡村以及印尼东部各地都可能完全没有信号。Telkomsel 能保持信号的时间最长，所以偏远地区的居民常用它。",
       "tips": [
         "还打算去巴厘岛和爪哇岛以外的地方？优先选用 Telkomsel 网络的套餐。在外岛，网速快慢是次要的，选哪家网络可能直接决定你有没有信号。",
@@ -513,7 +513,7 @@
         "无论是跳岛游、去科莫多还是出海冲浪，乘船那天都要做好断网的准备。前一晚就把地图、船票和娱乐内容下载好。"
       ]
     },
-    "_srcHash": "09a284dddf6345d7"
+    "_srcHash": "b92c9f7e510e4220"
   },
   "malaysia": {
     "ko": {
@@ -560,7 +560,7 @@
   },
   "india": {
     "ko": {
-      "intro": "인도는 Reliance Jio, Airtel, Vi 세 개 통신사로 돌아가는데, 커버리지와 속도 면에서는 Jio와 Airtel이 압도적으로 앞서 있습니다. 외국인이 현지 유심을 구매하려면 여권 서류 작업과 개통 대기 시간이 필요한데, 여행 전 미리 구매하는 여행용 eSIM이 바로 이런 번거로움을 없애줍니다.",
+      "intro": "인도의 이동통신은 민간 통신사인 Reliance Jio, Airtel, Vi와 국영 통신사 BSNL이 맡고 있습니다. 커버리지와 속도 면에서는 Jio와 Airtel이 Vi를 크게 앞섭니다. 외국인이 현지 유심을 구매하려면 여권 서류 작업과 개통 대기 시간이 필요한데, 여행 전 미리 구매하는 여행용 eSIM이 바로 이런 번거로움을 없애줍니다.",
       "coverage": "도시와 소도시는 Jio와 Airtel의 커버리지가 강력하며, 이들 사이를 잇는 철도 노선도 대체로 신호가 유지됩니다. 라다크, 스피티 같은 히말라야 오지 계곡, 라자스탄의 사막 지대, 부족 벨트 내륙 지역은 어느 통신사든 신호가 약해지며, 몇몇 민감한 국경 지역에서는 모든 사람에게 통신이 제한됩니다.",
       "tips": [
         "Jio나 Airtel 망을 사용하는 요금제를 우선 고려하세요. 대도시를 벗어나면 Vi는 신호가 잡히지 않는 곳이 적지 않습니다.",
@@ -570,7 +570,7 @@
       ]
     },
     "ja": {
-      "intro": "インドの主な通信キャリアはReliance Jio、Airtel、Viの3社です。サービスエリアの広さと通信速度では、JioとAirtelが大きくリードしています。外国人が現地でSIMを購入する場合は、パスポートを使った手続きが必要で、開通まで待つ時間もかかります。旅行前に旅行用eSIMを購入しておけば、こうした手間と待ち時間を省けます。",
+      "intro": "インドの主な通信キャリアは、民間のReliance Jio、Airtel、Viの3社と国営のBSNLです。サービスエリアの広さと通信速度では、JioとAirtelがViを大きくリードしています。外国人が現地でSIMを購入する場合は、パスポートを使った手続きが必要で、開通まで待つ時間もかかります。旅行前に旅行用eSIMを購入しておけば、こうした手間と待ち時間を省けます。",
       "coverage": "都市部ではJioとAirtelがしっかりとカバーしており、都市間を結ぶ鉄道沿線でも概ね電波が入ります。一方、ラダックやスピティといったヒマラヤの奥地、ラジャスタンの砂漠地帯、そして部族地域の内陸部では、どのキャリアも電波が弱くなりがちです。さらに、一部の国境付近のセンシティブな地域では、誰であっても通信そのものが制限されています。",
       "tips": [
         "プランを選ぶ際はJioまたはAirtelの回線を使うものを優先しましょう。Viは大都市を出るとカバレッジが弱まるのが実情です。",
@@ -580,7 +580,7 @@
       ]
     },
     "es": {
-      "intro": "India cuenta con tres redes móviles. De las tres, Reliance Jio y Airtel superan a Vi por mucho en cobertura y velocidad. Si es extranjero y compra una SIM local, tendrá que hacer trámites con el pasaporte y esperar a que la activen. Puede ahorrarse ambos pasos si compra una eSIM de viaje antes de salir.",
+      "intro": "India cuenta con tres grandes redes móviles privadas, Reliance Jio, Airtel y Vi, además de la estatal BSNL. Jio y Airtel superan a Vi por mucho en cobertura y velocidad. Si es extranjero y compra una SIM local, tendrá que hacer trámites con el pasaporte y esperar a que la activen. Puede ahorrarse ambos pasos si compra una eSIM de viaje antes de salir.",
       "coverage": "Las ciudades y pueblos cuentan con una fuerte cobertura de Jio y Airtel, y los corredores ferroviarios entre ellos mantienen señal en su mayor parte. Los valles remotos del Himalaya (Ladakh, Spiti), los tramos desérticos de Rajastán y los interiores de las zonas tribales pierden calidad en todas las redes, y en algunas regiones fronterizas sensibles la conectividad está restringida para todos.",
       "tips": [
         "Prioriza planes que funcionen sobre Jio o Airtel: la brecha de cobertura de Vi es real en cuanto sales de las grandes ciudades.",
@@ -590,7 +590,7 @@
       ]
     },
     "zh": {
-      "intro": "印度有三家移动网络运营商，分别是 Reliance Jio、Airtel 和 Vi。其中，Jio 和 Airtel 在覆盖范围和网速上都遥遥领先。外国游客购买当地 SIM 卡时，需要凭护照办理手续，还得等待激活。出发前买好旅行 eSIM，就能省去这些麻烦。",
+      "intro": "印度有三家大型民营移动网络运营商，分别是 Reliance Jio、Airtel 和 Vi，另有国有的 BSNL。Jio 和 Airtel 在覆盖范围和网速上都遥遥领先于 Vi。外国游客购买当地 SIM 卡时，需要凭护照办理手续，还得等待激活。出发前买好旅行 eSIM，就能省去这些麻烦。",
       "coverage": "Jio 和 Airtel 在城市和城镇里的信号都很强，连接这些地方的铁路沿线大多也有信号。在喜马拉雅山区的偏远山谷（拉达克、斯皮提）、拉贾斯坦邦的沙漠地带和部落聚居区的内陆地带，各家网络的信号都会减弱。少数敏感边境地区则对所有人的网络连接都有限制。",
       "tips": [
         "优先选择使用 Jio 或 Airtel 网络的套餐。离开大城市后，Vi 在网络覆盖上的差距就很明显了。",
@@ -599,11 +599,11 @@
         "纯流量 eSIM 无法接收印度的短信验证码。如果某项服务必须使用印度本地号码，就得带上护照去柜台办理。一般游客用自己的原有号码登录 WhatsApp，就能满足旅途中的所有通信需求。"
       ]
     },
-    "_srcHash": "ed519f8fdd112dc5"
+    "_srcHash": "bfa8837171a7750d"
   },
   "philippines": {
     "ko": {
-      "intro": "필리핀은 7,000개의 섬에 걸쳐 글로브(Globe)와 스마트(Smart), 두 개 통신사가 경쟁하는 나라입니다. 마닐라, 세부를 비롯한 주요 관광 거점에서는 두 통신사 모두 안정적으로 터지지만, 군도 전역으로 가면 지역별로 강세 지역이 엇갈려서 어느 한쪽이 전 지역을 압도하지는 않습니다.",
+      "intro": "필리핀의 7,000개 섬에서는 글로브(Globe)와 스마트(Smart), 그리고 2021년에 서비스를 시작한 디토(DITO)까지 세 통신사가 이동통신망을 운영합니다. 글로브와 스마트는 마닐라, 세부를 비롯한 주요 관광 거점에서 모두 안정적으로 터집니다. 다만 섬마다 더 잘 터지는 통신사가 달라서 어느 한쪽이 모든 곳에서 앞서지는 않습니다.",
       "coverage": "메트로 마닐라, 세부 시티, 보라카이, 엘니도 타운, 시아르가오 중심가는 모두 무난하게 사용할 수 있습니다. 하지만 섬과 섬 사이나 시내에서 벗어나면 신호가 급격히 약해집니다. 페리로 이동하는 구간, 외딴 해변, 내륙의 바랑가이(barangay)에서는 아예 통신이 끊기기도 하고, 태풍이 오면 실제로 며칠씩 기지국이 마비되기도 합니다.",
       "tips": [
         "섬 투어를 하는 날은 곧 오프라인인 날입니다. 배, 모래톱, 라군에서는 신호가 잡히지 않으니 전날 밤 예약 내역을 스크린샷으로 저장하고 지도를 미리 다운로드해두세요.",
@@ -613,7 +613,7 @@
       ]
     },
     "ja": {
-      "intro": "フィリピンは、7,000の島々に「グローブ(Globe)」と「スマート(Smart)」の2大キャリアが展開する国です。マニラ、セブ、主要な観光地ではどちらも安定していますが、群島全体で見ると強みが地域ごとに入れ替わるため、どちらか一方が常に優勢というわけではありません。",
+      "intro": "フィリピンでは、7,000の島々で「グローブ(Globe)」と「スマート(Smart)」、2021年にサービスを始めた「ディト(DITO)」の3社が携帯電話網を運営しています。グローブとスマートは、マニラ、セブ、主要な観光地ではどちらも安定していますが、群島全体で見ると強みが地域ごとに入れ替わるため、どちらか一方が常に優勢というわけではありません。",
       "coverage": "メトロマニラ、セブ市、ボラカイ、エルニド町、シャルガオのメインエリアであれば問題なく使えます。ただし島から島へ移動する際や町の中心部を離れると、電波状況は一気に悪化します。フェリー移動中や人里離れたビーチ、内陸のバランガイでは圏外になることも珍しくなく、台風の際には実際に基地局が数日間ダウンしてしまうこともあります。",
       "tips": [
         "アイランドホッピングの日はオフラインになると考えましょう。ボートの上や砂州、ラグーンでは電波が届かないため、予約情報は前日の夜にスクリーンショットを撮り、地図もダウンロードしておきましょう。",
@@ -623,7 +623,7 @@
       ]
     },
     "es": {
-      "intro": "Globe y Smart son las dos redes móviles que dan servicio a las 7000 islas de Filipinas. Ambas funcionan bien en Manila, Cebú y los principales centros turísticos. En el resto del archipiélago, la red con mejor señal varía de una isla a otra, así que ninguna es la mejor en todas partes.",
+      "intro": "Tres redes móviles dan servicio a las 7000 islas de Filipinas: Globe, Smart y DITO, que empezó a operar en 2021. Globe y Smart funcionan bien en Manila, Cebú y los principales centros turísticos. En el resto del archipiélago, la red con mejor señal varía de una isla a otra, así que ninguna es la mejor en todas partes.",
       "coverage": "Metro Manila, la ciudad de Cebú, Boracay, el pueblo de El Nido y la franja principal de Siargao funcionan sin problemas. Entre islas y lejos de los centros urbanos, la cobertura cae rápidamente: los cruces en ferry, las playas remotas y los barangays del interior pueden quedarse sin señal, y las tormentas realmente pueden tumbar las torres durante días.",
       "tips": [
         "Los días de recorrido por las islas son días sin conexión: los barcos, los bancos de arena y las lagunas no tienen señal; haz capturas de pantalla de tus reservas y descarga los mapas la noche anterior.",
@@ -633,7 +633,7 @@
       ]
     },
     "zh": {
-      "intro": "菲律宾的 7000 个岛屿由 Globe 和 Smart 两家运营商提供移动网络服务。两家在马尼拉、宿务和主要旅游区的信号都很稳定。群岛各地的情况不同，有些地方 Globe 信号更好，有些地方 Smart 更强，哪家都无法在所有地方占优。",
+      "intro": "菲律宾的 7000 个岛屿由三家运营商提供移动网络服务：Globe、Smart，以及 2021 年开始运营的 DITO。Globe 和 Smart 在马尼拉、宿务和主要旅游区的信号都很稳定。群岛各地的情况不同，有些地方 Globe 信号更好，有些地方 Smart 更强，哪家都无法在所有地方占优。",
       "coverage": "大马尼拉地区、宿务市、长滩岛、爱妮岛镇以及锡亚高主要街区的网络都可以正常使用。但一旦离开岛屿之间或走出市中心，信号就会迅速减弱：轮渡途中、偏远海滩和内陆的barangay（村镇）常常完全没有信号，而台风来袭时，基站甚至会真的瘫痪好几天。",
       "tips": [
         "跳岛游当天要做好断网的准备。船上、沙洲和潟湖都没有信号，前一晚就把预订信息截图保存，再下载好地图。",
@@ -642,7 +642,7 @@
         "台风季节要靠手机网络接收风暴预警。记得预留一些流量，天气转坏时给充电宝充好电。"
       ]
     },
-    "_srcHash": "b323f5937c2b4fff"
+    "_srcHash": "31dd59f9faba2728"
   },
   "turkey": {
     "ko": {
@@ -689,7 +689,7 @@
   },
   "singapore": {
     "ko": {
-      "intro": "싱가포르는 세계에서도 손꼽힐 만큼 통신 환경이 좋은 도시로, 싱텔(Singtel), 스타허브(StarHub), M1 세 통신사의 망이 도시 전역에 촘촘히 깔려 있습니다. 어떤 여행용 eSIM을 쓰든 잘 연결되므로 지역별 수신 상태를 따로 고민할 필요 없이 데이터 사용량만 정하면 됩니다.",
+      "intro": "싱가포르는 세계에서도 손꼽힐 만큼 통신 환경이 좋은 도시로, 싱텔(Singtel), 스타허브(StarHub), M1의 망이 도시 전역에 촘촘히 깔려 있습니다. 규모가 더 작은 네 번째 통신사 심바(Simba)도 있습니다. 어떤 여행용 eSIM을 쓰든 잘 연결되므로 지역별 수신 상태를 따로 고민할 필요 없이 데이터 사용량만 정하면 됩니다.",
       "coverage": "싱가포르에서는 섬 전역에서 속도 저하 없이 데이터를 이용할 수 있습니다. MRT 터널 안과 쇼핑몰 지하, 센토사(Sentosa) 해변에서도 마찬가지입니다. 신호가 약한 곳을 따로 알아 둘 필요가 없습니다.",
       "tips": [
         "소용량 플랜으로도 충분합니다: 도시가 밀집해 있고 이동 거리도 짧은 데다, 쇼핑몰과 호텔, 공항 어디서나 무료 WiFi가 넘쳐나기 때문에 데이터는 주로 이동 중에만 쓰면 됩니다.",
@@ -699,7 +699,7 @@
       ]
     },
     "ja": {
-      "intro": "シンガポールでは、シングテル(Singtel)、スターハブ(StarHub)、M1という3つの通信キャリアが、世界屈指の接続環境を誇るこの都市国家をくまなくカバーしています。旅行用eSIMならどれを選んでも問題なく使えるので、電波の心配は不要です。あとはどれだけのデータ容量が必要かを考えるだけです。",
+      "intro": "シンガポールでは、シングテル(Singtel)、スターハブ(StarHub)、M1の3社が、世界屈指の接続環境を誇るこの都市国家をくまなくカバーしています。規模は小さいものの、4社目のシンバ(Simba)もあります。旅行用eSIMならどれを選んでも問題なく使えるので、電波の心配は不要です。あとはどれだけのデータ容量が必要かを考えるだけです。",
       "coverage": "シンガポールでは、MRT（地下鉄）のトンネル内やショッピングモールの地下、セントーサ島のビーチを含め、島内のどこでも速度が落ちずに通信できます。電波の弱い場所を気にする必要はありません。",
       "tips": [
         "都市はコンパクトで移動距離も短く、ショッピングモールやホテル、空港には無料WiFiが行き渡っているため、少ないデータ容量でも十分間に合います。データを使うのは主に移動中です。",
@@ -709,7 +709,7 @@
       ]
     },
     "es": {
-      "intro": "Singapur es una de las ciudades más conectadas del mundo y sus tres redes, Singtel, StarHub y M1, la cubren por completo. Cualquier eSIM de viaje funciona bien aquí, así que solo tiene que decidir cuántos datos quiere contratar sin preocuparse por la cobertura.",
+      "intro": "Singapur es una de las ciudades más conectadas del mundo: Singtel, StarHub y M1 la cubren por completo, y hay una cuarta red más pequeña, Simba. Cualquier eSIM de viaje funciona bien aquí, así que solo tiene que decidir cuántos datos quiere contratar sin preocuparse por la cobertura.",
       "coverage": "La cobertura es total: tendrá señal a máxima velocidad en los túneles del MRT, en los sótanos de los centros comerciales, en las playas de Sentosa y en el resto de la isla. No hay zonas débiles que tener en cuenta.",
       "tips": [
         "Los planes pequeños rinden mucho: la ciudad es compacta, las distancias son cortas y el WiFi gratuito satura los centros comerciales, los hoteles y el aeropuerto, así que los datos los necesitas sobre todo mientras te desplazas.",
@@ -719,7 +719,7 @@
       ]
     },
     "zh": {
-      "intro": "新加坡是全球联网程度最高的城市之一，Singtel、StarHub 和 M1 三家网络都覆盖全城。这里用哪款旅行 eSIM 都很顺畅，无需为覆盖范围费心，只要考虑自己需要多少流量。",
+      "intro": "新加坡是全球联网程度最高的城市之一，Singtel、StarHub 和 M1 都覆盖全城，此外还有规模较小的第四家网络 Simba。这里用哪款旅行 eSIM 都很顺畅，无需为覆盖范围费心，只要考虑自己需要多少流量。",
       "coverage": "新加坡的信号覆盖非常完整，地铁（MRT）隧道、商场地下层、圣淘沙的海滩，以及岛上其他地方都能全速上网，不用担心哪里信号弱。",
       "tips": [
         "在新加坡，小流量套餐也能用很久。城市布局紧凑，出行距离短，商场、酒店和机场里又到处都有免费 WiFi，主要是路上才需要用移动数据。",
@@ -728,7 +728,7 @@
         "把新加坡当作中转枢纽？如果你的行程涉及多个国家，可以考虑选择一份覆盖新加坡+马来西亚+印度尼西亚的东南亚区域 eSIM 套餐，一份套餐搞定多站行程。"
       ]
     },
-    "_srcHash": "fa58047c42acd4db"
+    "_srcHash": "723c9941539efd18"
   },
   "hong-kong": {
     "ko": {
@@ -1045,7 +1045,7 @@
   },
   "macau": {
     "ko": {
-      "intro": "마카오에는 CTM, 3 마카오(Hutchison), China Telecom (Macau)까지 세 개의 이동통신사가 있습니다. 마카오는 홍콩, 중국 본토와는 완전히 분리된 독자적인 통신 시장이기 때문에, eSIM을 구매하기 전에 해당 지역 플랜에 마카오가 포함되어 있는지부터 반드시 확인해야 합니다. 홍콩이나 중국 본토용 플랜 중 상당수는 국경에서 적용이 끊기는 경우가 많습니다.",
+      "intro": "마카오의 이동통신사는 CTM과 China Telecom (Macau) 두 곳입니다. 3 마카오(3 Macau)는 2026년 12월에 서비스를 종료했습니다. 마카오는 홍콩, 중국 본토와는 완전히 분리된 독자적인 통신 시장이기 때문에, eSIM을 구매하기 전에 해당 지역 플랜에 마카오가 포함되어 있는지부터 반드시 확인해야 합니다. 홍콩이나 중국 본토용 플랜 중 상당수는 국경에서 적용이 끊기는 경우가 많습니다.",
       "coverage": "마카오는 영토 전체가 작아서, 반도 지역, 타이파(Taipa), 코타이(Cotai), 콜로안(Coloane)을 다 합쳐도 버스나 택시로 끝에서 끝까지 금방 이동할 수 있을 정도이며, 통신사들은 이 전 지역을 빠짐없이 커버합니다. 무료 공공 WiFi는 FreeWiFi.MO라는 이름으로 제공되므로, 적당한 수준의 데이터 플랜만으로도 일반적인 여행 기간 동안 충분합니다.",
       "tips": [
         "홍콩에서 페리나 대교 버스를 타고 입국한다면, eSIM이 마카오를 별도로 커버하는지 꼭 확인하세요. 홍콩 전용 플랜이라면 마카오에 도착하는 순간 데이터가 끊길 수 있습니다.",
@@ -1054,7 +1054,7 @@
       ]
     },
     "ja": {
-      "intro": "マカオには、CTM、3マカオ(ハチソン)、中国電信(マカオ)という3つのモバイルネットワークがあります。マカオは香港や中国本土とは別個の独立した通信市場なので、購入前に確認すべきなのは、そのリージョナルプランがそもそもマカオを対象に含んでいるかどうかという点です。香港や中国本土向けのプランの多くは、国境を越えると使えなくなります。",
+      "intro": "マカオのモバイルネットワークは、CTMと中国電信(マカオ)の2つです。3マカオは2026年12月にサービスを終了しました。マカオは香港や中国本土とは別個の独立した通信市場なので、購入前に確認すべきなのは、そのリージョナルプランがそもそもマカオを対象に含んでいるかどうかという点です。香港や中国本土向けのプランの多くは、国境を越えると使えなくなります。",
       "coverage": "マカオの国土はとても小さく、マカオ半島、タイパ、コタイ、コロアンを合わせても、端から端までバスやタクシーですぐに移動できる広さです。各ネットワークはこのエリア全体をカバーしています。また、「FreeWiFi.MO」という名称で無料の公衆WiFiも利用できるため、控えめなデータプランでも通常の滞在には十分です。",
       "tips": [
         "香港からフェリーや橋を渡るバスで到着する場合は、eSIMがマカオを別途カバーしているか確認しておきましょう。香港専用のプランでは、到着した瞬間にオフラインになってしまいます。",
@@ -1063,7 +1063,7 @@
       ]
     },
     "es": {
-      "intro": "Macao cuenta con tres redes móviles: CTM, 3 Macau (Hutchison) y China Telecom (Macau). Es un mercado de telecomunicaciones propio, independiente tanto de Hong Kong como de China continental, así que lo que hay que verificar antes de comprar es si un plan regional menciona Macao explícitamente: muchos planes de Hong Kong y de China se detienen en la frontera.",
+      "intro": "Macao cuenta con dos redes móviles, CTM y China Telecom (Macau); la tercera, 3 Macau, cerró en diciembre de 2026. Es un mercado de telecomunicaciones propio, independiente tanto de Hong Kong como de China continental, así que lo que hay que verificar antes de comprar es si un plan regional menciona Macao explícitamente: muchos planes de Hong Kong y de China se detienen en la frontera.",
       "coverage": "Todo el territorio es pequeño: la península, Taipa, Cotai y Coloane juntas se recorren de punta a punta en un corto trayecto en autobús o taxi, y las redes dan cobertura a todo. El WiFi público gratuito funciona bajo el nombre FreeWiFi.MO, así que un plan de datos modesto alcanza para una estadía típica.",
       "tips": [
         "Si llegas en el ferry o en el autobús del puente desde Hong Kong, confirma que tu eSIM cubra Macao por separado: un plan exclusivo de Hong Kong te deja sin conexión apenas desembarcas.",
@@ -1072,7 +1072,7 @@
       ]
     },
     "zh": {
-      "intro": "澳门拥有三家移动网络运营商：澳门电讯（CTM）、澳门三（和记）以及中国电信（澳门）。澳门是一个独立的电信市场，与香港和中国内地均不相同，因此在购买之前要确认区域套餐是否明确包含澳门：许多香港和内地的套餐一过边境就失效了。",
+      "intro": "澳门有两家移动网络运营商：澳门电讯（CTM）和中国电信（澳门）；原有的3澳门（和记）已于2026年12月停止服务。澳门是一个独立的电信市场，与香港和中国内地均不相同，因此在购买之前要确认区域套餐是否明确包含澳门：许多香港和内地的套餐一过边境就失效了。",
       "coverage": "澳门整体面积不大：澳门半岛、氹仔、路氹和路环之间搭巴士或打车很快就能往返，三家网络都覆盖这些区域。政府提供的免费公共WiFi以“FreeWiFi.MO”为名运营，因此一般的流量套餐就足以应付典型的旅程。",
       "tips": [
         "如果你是搭渡轮或跨海大桥巴士从香港抵达，请务必确认你的eSIM单独覆盖澳门：仅限香港的套餐会让你一落地就断网。",
@@ -1080,11 +1080,11 @@
         "在景点和公共建筑内寻找“FreeWiFi.MO”网络连接，可以节省流量。"
       ]
     },
-    "_srcHash": "ca300c8cc221e24c"
+    "_srcHash": "2d8508d71b4ba588"
   },
   "mongolia": {
     "ko": {
-      "intro": "몽골에는 모비콤(Mobicom), 유니텔(Unitel), 스카이텔(Skytel), 지모바일(G-Mobile) 이렇게 네 개의 이동통신사가 있습니다. 모비콤과 유니텔은 모두 자사 웹사이트에서 eSIM 형태로 여행자용 데이터 패키지를 판매하고 있어서(모비콤은 'Tourist', 유니텔은 'Tour SIM'이라는 이름으로 운영), 몽골에 도착하기 전에 미리 연결을 준비할 수 있습니다. 해외 판매처에서 구매하는 여행용 eSIM도 결국 이 통신사들의 망을 이용하는 것이니, 구매 전에 어느 통신사를 사용하는지 꼭 확인하세요.",
+      "intro": "몽골에는 모비콤(Mobicom), 유니텔(Unitel), 스카이텔(Skytel), 지모바일(G-Mobile), 그리고 2021년에 생긴 온도(Ondo)까지 다섯 개의 이동통신사가 있습니다. 모비콤과 유니텔은 모두 자사 웹사이트에서 eSIM 형태로 여행자용 데이터 패키지를 판매하고 있어서(모비콤은 'Tourist', 유니텔은 'Tour SIM'이라는 이름으로 운영), 몽골에 도착하기 전에 미리 연결을 준비할 수 있습니다. 해외 판매처에서 구매하는 여행용 eSIM도 결국 이 통신사들의 망을 이용하는 것이니, 구매 전에 어느 통신사를 사용하는지 꼭 확인하세요.",
       "coverage": "신호는 울란바토르와 주요 도시에서 가장 강합니다. 모비콤에 따르면 자사의 4G는 21개 전 아이막(도)과 330개 솜(군) 중심지 전역에 닿는다고 하지만, 이런 거주지에서 벗어나면 커버리지가 약해지고 통신사에 따라 차이가 있으므로, 초원이나 고비 사막을 장거리로 이동할 때는 신호가 끊기는 구간이 있을 것을 대비해야 합니다.",
       "tips": [
         "모비콤의 Tourist 번호는 데이터 전용으로, 모비콤 자체 고객센터 번호인 2222(영어 상담 가능)를 제외하고는 전화를 걸거나 받을 수 없습니다. 운전기사나 게스트하우스와 연락할 전화번호가 필요하다면 통화가 포함된 요금제를 선택하세요.",
@@ -1093,7 +1093,7 @@
       ]
     },
     "ja": {
-      "intro": "モンゴルには4つの携帯通信会社があります。Mobicom、Unitel、Skytel、G-Mobileです。MobicomとUnitelはどちらも、観光客向けのデータパッケージを自社サイトからeSIMとして直接販売しており(Mobicomは「Tourist」、Unitelは「Tour SIM」という名称です)、現地到着前にあらかじめ通信環境を整えておくことができます。海外の販売元から購入する旅行者向けeSIMも、結局はこれらと同じ通信網を利用する形になるので、購入前にどのネットワークを使用しているか確認しておきましょう。",
+      "intro": "モンゴルには5つの携帯通信会社があります。Mobicom、Unitel、Skytel、G-Mobileと、2021年に設立されたOndoです。MobicomとUnitelはどちらも、観光客向けのデータパッケージを自社サイトからeSIMとして直接販売しており(Mobicomは「Tourist」、Unitelは「Tour SIM」という名称です)、現地到着前にあらかじめ通信環境を整えておくことができます。海外の販売元から購入する旅行者向けeSIMも、結局はこれらと同じ通信網を利用する形になるので、購入前にどのネットワークを使用しているか確認しておきましょう。",
       "coverage": "電波が最も強いのはウランバートルと各地方の町です。Mobicomによれば、同社の4Gは21のすべての県と330のすべてのソム(郡)の中心部をカバーしているとのことですが、こうした集落を離れると電波状況は弱くなり、どの通信会社を使っているかによっても差が出ます。ステップ地帯やゴビ砂漠を長距離移動する際には、電波が届かない区間があることを想定しておきましょう。",
       "tips": [
         "MobicomのTouristはデータ通信専用です。Mobicomのサポート窓口である2222番(英語対応あり)以外、電話の発着信はできません。ドライバーや宿泊先と電話番号でやり取りする必要がある場合は、通話機能付きのプランを選びましょう。",
@@ -1102,7 +1102,7 @@
       ]
     },
     "es": {
-      "intro": "Mongolia cuenta con cuatro redes móviles: Mobicom, Unitel, Skytel y G-Mobile. Tanto Mobicom como Unitel venden paquetes de datos para turistas en formato eSIM directamente desde sus propios sitios web (Mobicom lo llama Tourist y Unitel lo llama Tour SIM), por lo que puedes estar conectado antes incluso de aterrizar. Una eSIM de viaje de un proveedor internacional funciona sobre estas mismas redes, así que conviene comprobar cuál de ellas utiliza antes de comprarla.",
+      "intro": "Mongolia cuenta con cinco redes móviles: Mobicom, Unitel, Skytel, G-Mobile y Ondo, la más nueva, creada en 2021. Tanto Mobicom como Unitel venden paquetes de datos para turistas en formato eSIM directamente desde sus propios sitios web (Mobicom lo llama Tourist y Unitel lo llama Tour SIM), por lo que puedes estar conectado antes incluso de aterrizar. Una eSIM de viaje de un proveedor internacional funciona sobre estas mismas redes, así que conviene comprobar cuál de ellas utiliza antes de comprarla.",
       "coverage": "La señal es más fuerte en Ulán Bator y en las ciudades. Mobicom asegura que su cobertura 4G llega a las 21 provincias y a los 330 centros de soum (distrito); fuera de estos núcleos de población, la cobertura es más limitada y depende de la red, por lo que conviene prever tramos sin señal en los trayectos largos por la estepa o el Gobi.",
       "tips": [
         "El plan Tourist de Mobicom es solo de datos: no permite hacer ni recibir llamadas, salvo a la línea de ayuda propia de Mobicom, el 2222, que ofrece atención en inglés. Si necesitas un número de teléfono para contactar con conductores o casas de huéspedes, elige un plan que incluya llamadas.",
@@ -1111,7 +1111,7 @@
       ]
     },
     "zh": {
-      "intro": "蒙古共有四家移动网络运营商：Mobicom、Unitel、Skytel 和 G-Mobile。Mobicom 和 Unitel 都直接在各自官网上出售旅游数据套餐的eSIM（Mobicom称其为“Tourist”，Unitel则称为“Tour SIM”），因此你可以在落地前就提前开通网络。国际卖家提供的旅行eSIM也是接入这几家本地网络，购买前请确认它具体使用的是哪一家。",
+      "intro": "蒙古共有五家移动网络运营商：Mobicom、Unitel、Skytel、G-Mobile，以及2021年成立的 Ondo。Mobicom 和 Unitel 都直接在各自官网上出售旅游数据套餐的eSIM（Mobicom称其为“Tourist”，Unitel则称为“Tour SIM”），因此你可以在落地前就提前开通网络。国际卖家提供的旅行eSIM也是接入这几家本地网络，购买前请确认它具体使用的是哪一家。",
       "coverage": "信号在乌兰巴托及各城镇最强。Mobicom表示其4G网络已覆盖全部21个省及全部330个苏木（区）中心；而在这些聚居点之外，信号会变弱，具体情况因网络而异，因此在横穿草原或戈壁的长途自驾中，要做好一段路程没有信号的准备。",
       "tips": [
         "Mobicom的Tourist套餐仅支持数据流量：除了Mobicom自家提供英语服务的客服热线2222外，无法拨打或接听电话。如果你需要一个号码联系司机或客栈，请选择包含通话功能的套餐。",
@@ -1119,7 +1119,7 @@
         "位于最西端的乌列盖（Olgii）和科布多（Khovd）比乌兰巴托晚一小时，因此在两地之间往返乘坐航班或安排接送时，请注意核对当地时间。"
       ]
     },
-    "_srcHash": "42de8ffca89a71c5"
+    "_srcHash": "409c291f1f5d7149"
   },
   "georgia": {
     "ko": {

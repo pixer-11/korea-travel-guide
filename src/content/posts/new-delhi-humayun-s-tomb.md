@@ -52,18 +52,18 @@ faq:
     a: It's not essential, but booking online ahead saves time queuing at the counter, especially given how busy the site gets. From December 4, 2026 through March 21, 2027 ordinary tickets are suspended and you need an India Biennale Pass, sold online and at venue counters.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
 You come around the sandstone gatehouse and the tomb just sits there, framed by a long reflecting pool, symmetrical and enormous, its white marble dome catching the light differently depending on the hour. Built in 1572 for the Mughal emperor Humayun, this is the structure that architectural historians point to as the direct template for the Taj Mahal, the double dome, the charbagh garden split into quadrants by water channels, the raised platform you climb before the building reveals its full scale.
 
-It doesn't have the marble inlay or the crowds-within-crowds of Agra, but it has the same bones, and you can walk right up and put your hand on the red sandstone, still warm from the sun.
+It has the same bones as the Taj, with marble and stone inlay of its own in geometric and arabesque patterns and none of the crowds-within-crowds of Agra, and you can walk right up and put your hand on the red sandstone, still warm from the sun.
 
 ## Getting there
 
-The tomb sits on Mathura Road in the Nizamuddin East area, opposite the medieval shrine complex of Hazrat Nizamuddin Dargah. The nearest metro is Jawaharlal Nehru Stadium on the Violet Line, about a 15–20 minute walk, or JLN Stadium/Nizamuddin auto-rickshaws will get you there in a few minutes for a small fare. Nizamuddin Railway Station, on the suburban rail line, is closer still if you're coming by train. Most visitors arrive by app-based cab or auto, approaching from the Mathura Road side opposite Nizamuddin Dargah.
+The tomb sits on Mathura Road in the Nizamuddin East area, opposite the medieval shrine complex of Hazrat Nizamuddin Dargah. By metro, one option is Jawaharlal Nehru Stadium on the Violet Line, about a 15 to 20 minute walk, or JLN Stadium/Nizamuddin auto-rickshaws will get you there in a few minutes for a small fare. The Pink Line's Sarai Kale Khan-Nizamuddin station is closer in a straight line. Nizamuddin Railway Station, on the suburban rail line, is closer still if you're coming by train. Most visitors arrive by app-based cab or auto, approaching from the Mathura Road side opposite Nizamuddin Dargah.
 
 ## What you'll see inside
 

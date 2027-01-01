@@ -76,19 +76,19 @@ faq:
     a: The basilica faces Piazza Maggiore. Palazzo d'Accursio and the Fountain of Neptune are both within a two-minute walk, easy to see in the same stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## What you're looking at
 
 The facade tells its own story before you're even through the door. The lower third is dressed in pink-and-white marble panels around the central portal; above that, raw brick, unplastered, because the money and the political will ran out in the 1500s. It was meant to outsize St Peter's in Rome, and Rome allegedly made sure it never would.
 
-Step inside and the scale still lands. This is one of the largest brick-built churches in the world, a single Gothic hall over 130 metres long, with 22 side chapels lining the nave rather than a conventional transept full of side aisles.
+Step inside and the scale still lands. This is one of the largest brick-built churches in the world, a Gothic interior over 130 metres long, with a nave, side aisles and 22 side chapels.
 
 ## The chapels and the sundial
 
 Each of the 22 chapels was funded by a different Bologna guild or noble family, so the art shifts style chapel to chapel: look for the Bolognini Chapel's fresco cycle on heaven and hell, one of the first Italian works to show Islam's prophet in hell, which drew a foiled terror plot in 2002 and explains the metal detectors at the door.
 
-Down the centre of the floor runs the Meridian Line, a long sundial once used to calibrate clocks across the city and still functional on sunny days.
+Across the floor of the left aisle runs the Meridian Line, a long sundial once used to calibrate clocks across the city and still functional on sunny days.
 
 - Entry to the main nave is free
 - The Bolognini, San Sebastiano and San Vincenzo Ferrer chapels require a separate ticket

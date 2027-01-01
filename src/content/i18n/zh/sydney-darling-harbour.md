@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sydney-darling-harbour
-srcHash: '739c526827e1'
+srcHash: '89db1694aca3'
 title: 悉尼达令港旅行指南（4.7★）
 description: 达令港是悉尼中央商务区西缘的滨水街区，评分4.7★（65,380条评价）。本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 达令港（Darling Harbour）位于悉尼中央商务区西缘，是一片滨水街区。从市政厅站（Town Hall Station）步行过来约10分钟，L1线轻轨在街区西侧就有站点。沿海滨步道走一走，过一趟派蒙桥，再挑一个主要景点，比如悉尼海洋生物水族馆或澳大利亚国家海事博物馆，安排半天正合适。最好傍晚来，一直待到黄昏。那时科克尔湾对岸的写字楼渐次亮灯，景色最美。
@@ -33,7 +33,7 @@ faq:
 - **派蒙桥（Pyrmont Bridge）**：1902年通车的平转桥，如今只供行人和自行车通行。遇到桅杆高的船经过，桥的中段至今仍会转开放行。
 - **悉尼海洋生物水族馆（SEA LIFE Sydney Aquarium）**与**悉尼野生动物园（WILD LIFE Sydney Zoo）**：两家并排坐落在东岸，也就是靠市区的一侧。动物园设在室内，面积不大，不出中央商务区就能看到考拉和袋鼠。
 - **澳大利亚国家海事博物馆（Australian National Maritime Museum）**：位于派蒙一侧的岸边。户外展出的舰船有“吸血鬼号”驱逐舰（HMAS *Vampire*）和“昂斯洛号”潜艇（HMAS *Onslow*）。
-- **谊园（Chinese Garden of Friendship）**：位于南端，是1988年悉尼的友好省份广东省赠送的礼物。高墙之内有亭台、假山，还有一池锦鲤。
+- **谊园（Chinese Garden of Friendship）**：位于南端，1988年开园，是新南威尔士州与中国广东省的合作项目。高墙之内有亭台、假山，还有一池锦鲤。
 - **达令区（Darling Quarter）与通巴隆公园（Tumbalong Park）**：这里有草坪、戏水区，还有悉尼数一数二的免费儿童游乐场。不少家庭一来就是一整个下午。
 
 ## 不开车也能轻松到达

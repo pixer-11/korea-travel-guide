@@ -48,7 +48,7 @@ faq:
     a: A deposit (Pfand) is added to your first drink. Return the mug to a participating stall to get it back, or keep it as a souvenir. Prices are posted on each stall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 A wooden pyramid taller than the houses around it turns slowly over the Altmarkt. Carved figures ride each tier, and the whole thing is driven by the rising warmth of candles, in the old Erzgebirge style. Below it, rows of timber huts with pitched roofs fill the square. This is the Dresdner Striezelmarkt, and it has been held here since 1434.
@@ -69,7 +69,7 @@ Walk the lanes slowly. The things worth stopping for:
 - **Herrnhuter Sterne**: the many-pointed paper and plastic stars from Herrnhut in Upper Lusatia.
 - **Pflaumentoffel**: a tiny chimney sweep built from dried prunes. It is Dresden's own good-luck figure.
 
-To eat, try Stollen first. Then look for roasted almonds, potato pancakes with apple sauce, and Glühwein. If the timing works, go for the Stollenfest. It is usually on the Saturday before the second Sunday of Advent, when a Stollen weighing several tonnes is paraded through the old town and cut up on the square.
+To eat, try Stollen first. Then look for roasted almonds, potato pancakes with apple sauce, and Glühwein. If the timing works, go for the Stollenfest. It is usually on the Saturday before the second Sunday of Advent, when a Stollen weighing several tonnes is paraded through the old town and cut up on a stage in front of the Kulturpalast.
 
 ## Getting to the Altmarkt
 

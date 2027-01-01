@@ -59,7 +59,7 @@ faq:
   - q: How long should I plan to spend there?
     a: Budget 45–60 minutes for the basilica and terrace view alone. Add another 1–2 hours if you want to include the art museum and the nearby Roman theatres.
   - q: What else is nearby worth seeing?
-    a: The Théâtres Romains de Fourvière (Roman amphitheater ruins) are a short walk downhill, and Vieux Lyon's Renaissance streets are easily reached back down via the funicular or the stairways.
+    a: The Théâtres Romains de Fourvière (Roman theatre ruins) are a short walk downhill, and Vieux Lyon's Renaissance streets are easily reached back down via the funicular or the stairways.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'
@@ -73,7 +73,7 @@ It was built between 1872 and 1884, largely funded by the city as a votive offer
 
 ## Getting there
 
-The easiest route is the funicular from Vieux Lyon métro station (Line D), locally called "la Ficelle", which climbs directly to the Fourvière stop in about two minutes and lets you off just steps from the basilica's front esplanade. If you'd rather walk, footpaths and stairways wind up through the Old Town (Vieux Lyon), taking 15–20 sweaty minutes but rewarding you with views back over the Saône river as you climb. Driving up is possible but parking near Place de Fourvière is limited and best avoided on weekends.
+The easiest route is the funicular from Vieux Lyon métro station (Line D), locally called "la Ficelle", which climbs directly to the Fourvière stop in about two minutes and lets you off just steps from the basilica's front esplanade. If you'd rather walk, the route through the Rosaire gardens climbs from Vieux Lyon in about 25 sweaty minutes and rewards you with views back over the Saône river. Driving up is possible but parking near Place de Fourvière is limited and best avoided on weekends.
 
 ## What to see
 
@@ -81,7 +81,7 @@ Look for the six narrative mosaics on the side walls of the upper church. The th
 
 Step outside onto the esplanade for the real payoff: an unobstructed panorama over Lyon's rooftops, the confluence of the Rhône and Saône rivers, and on clear days, the outline of the Alps and Mont Blanc on the horizon. The small Musée d'Art Sacré, attached to the basilica, holds vestments, reliquaries and artwork tied to the site's history, and is worth 20 minutes if you want context beyond the architecture.
 
-Just downhill are the Roman theatres (Théâtres Romains de Fourvière), Lyon's ancient amphitheater ruins, an easy add-on if you're already up the hill.
+Just downhill are the Roman theatres (Théâtres Romains de Fourvière), an easy add-on if you're already up the hill.
 
 ## When to go
 

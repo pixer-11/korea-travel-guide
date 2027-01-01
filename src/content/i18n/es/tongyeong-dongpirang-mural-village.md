@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tongyeong-dongpirang-mural-village
-srcHash: '68274b09c58a'
+srcHash: '484ba1e1348c'
 title: Aldea de murales de Dongpirang en Tongyeong
 description: Dongpirang es una pequeña aldea de murales en la ladera del lado este del casco antiguo del puerto de Tongyeong, justo al lado del mercado Jungang y bajo el parque Nammangsan.
 quickAnswer: Dongpirang es una pequeña aldea de murales en la ladera del lado este del casco antiguo del puerto de Tongyeong, justo al lado del mercado Jungang y bajo el parque Nammangsan. Calcula entre 1 y 1,5 horas para recorrer los callejones y los murales, más otros 20–30 minutos para subir hasta el pabellón de la cima y disfrutar de una vista panorámica del puerto de Tongyeong y las islas cercanas. La entrada es gratuita, y lo mejor es visitarla temprano por la mañana o a última hora de la tarde en un día laborable para evitar los grupos turísticos. Combina muy bien con una parada en el mercado Jungang y un paseo en el teleférico de Tongyeong.
@@ -26,9 +26,9 @@ Funcionó: los murales convirtieron una tranquila ladera de un pueblo pesquero e
 
 ## Cómo llegar
 
-Tongyeong no tiene servicio de tren ni de metro: se llega a la ciudad en autobús interurbano, generalmente desde Busan (unas 1,5–2 horas desde las terminales de autobuses de Seobu o Sasang en Busan) o desde Seúl mediante una combinación más larga de autobús, o de KTX más autobús. Desde la terminal de autobuses interurbanos de Tongyeong, un taxi hasta el mercado Jungang (Chungmu)/Dongpirang tarda aproximadamente entre 10 y 15 minutos; también circulan autobuses urbanos locales hacia el casco antiguo/zona del puerto, aunque para quienes visitan la ciudad por primera vez y llevan equipaje, el taxi resulta más sencillo.
+Tongyeong no tiene servicio de tren ni de metro: se llega a la ciudad en autobús interurbano, generalmente desde Busan (unas 1,5–2 horas desde la terminal de autobuses de Seobu (Sasang) en Busan) o desde Seúl mediante una combinación más larga de autobús, o de KTX más autobús. Desde la terminal de autobuses interurbanos de Tongyeong, un taxi hasta el mercado Jungang (Chungmu)/Dongpirang tarda aproximadamente entre 10 y 15 minutos; también circulan autobuses urbanos locales hacia el casco antiguo/zona del puerto, aunque para quienes visitan la ciudad por primera vez y llevan equipaje, el taxi resulta más sencillo.
 
-Una vez en el casco antiguo, Dongpirang se encuentra justo detrás del mercado Jungang, en la colina que mira hacia Ganglipdo y el puerto interior. Busca los callejones traseros del mercado: las callejuelas escalonadas con murales empiezan a subir casi de inmediato en cuanto se dejan atrás los puestos de pescado. No hay una única "entrada"; varios senderos escalonados suben desde distintos puntos alrededor del mercado y del paseo frente al mar del Mercado Central de Tongyeong.
+Una vez en el casco antiguo, Dongpirang se encuentra justo detrás del mercado Jungang, en la colina que mira hacia Gangguan, el puerto interior. Busca los callejones traseros del mercado: las callejuelas escalonadas con murales empiezan a subir casi de inmediato en cuanto se dejan atrás los puestos de pescado. No hay una única "entrada"; varios senderos escalonados suben desde distintos puntos alrededor del mercado y del paseo frente al mar del Mercado Central de Tongyeong.
 
 ## Qué ver y hacer
 
@@ -46,6 +46,6 @@ Los murales se aprecian mejor, y la vista desde la cima está en su mejor moment
 
 ## Cerca de allí y consejos
 
-Dongpirang combina muy bien con el **mercado Jungang (Chungmu)**, situado a sus pies: ve a probar marisco fresco, hotteok y el plato distintivo de Tongyeong, el *chungmu gimbap* (pequeños rollitos de arroz servidos con calamar picante y kimchi de rábano, sin relleno dentro del arroz). A poca distancia a pie o en un corto trayecto en taxi está el **teleférico de Tongyeong**, que sube al monte Mireuksan para ofrecer una vista aún más alta salpicada de islas, y la **terminal de ferris de Tongyeong**, desde donde zarpan barcos hacia islas cercanas como Sado y Yokjido.
+Dongpirang combina muy bien con el **mercado Jungang (Chungmu)**, situado a sus pies: ve a probar marisco fresco, hotteok y el plato distintivo de Tongyeong, el *chungmu gimbap* (pequeños rollitos de arroz servidos con calamar picante y kimchi de rábano, sin relleno dentro del arroz). A poca distancia a pie o en un corto trayecto en taxi está el **teleférico de Tongyeong**, que sube al monte Mireuksan para ofrecer una vista aún más alta salpicada de islas, y la **terminal de ferris de Tongyeong**, desde donde zarpan barcos hacia islas cercanas como Yokjido.
 
-Seomindang, la calle porticada del mercado del casco antiguo, y el histórico pabellón naval de Sebyeonggwan también están a poca distancia a pie o en un breve trayecto en taxi, lo que convierte la colina de Dongpirang en un buen punto de partida para un recorrido de medio día por el Tongyeong antiguo.
+El histórico pabellón naval de Sebyeonggwan también está a poca distancia a pie o en un breve trayecto en taxi, lo que convierte la colina de Dongpirang en un buen punto de partida para un recorrido de medio día por el Tongyeong antiguo.

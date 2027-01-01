@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: rome-trevi-fountain
-srcHash: '3862b7ca7247'
+srcHash: 'f2fcd41a2877'
 title: 'Fontana de Trevi: Guía de viaje de Roma (4.7★)'
-description: 'Puedes ver la Fontana de Trevi gratis a cualquier hora desde la plaza, en el centro de Roma, pero conviene ir entre las 9:00 y las 11:00 para apreciar de verdad el trabajo en piedra de estilo rococó en lugar de la parte de atrás de mil teléfonos. 4.7★ (536,334 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Puedes ver la Fontana de Trevi gratis a cualquier hora desde la plaza, en el centro de Roma, pero conviene ir entre las 9:00 y las 11:00 para apreciar de verdad el trabajo en piedra de estilo rococó en lugar de la parte de atrás de mil teléfonos. Es una parada de 15 minutos para la clásica foto con la moneda, o de una hora si te entretienes con un helado y las calles de alrededor. Para lanzar la moneda desde el borde de la piscina necesitas una entrada, salvo que vivas en Roma. Ten en cuenta que los lunes y viernes la zona de la piscina suele abrir a las 11:30, así que, si quieres ir temprano esos dos días, tendrás que llegar justo a esa hora de apertura más tardía.
+description: 'Puedes ver la Fontana de Trevi gratis a cualquier hora desde la plaza, en el centro de Roma, pero conviene ir entre las 9:00 y las 11:00 para apreciar de verdad el trabajo en piedra de estilo barroco en lugar de la parte de atrás de mil teléfonos. 4.7★ (536,334 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Puedes ver la Fontana de Trevi gratis a cualquier hora desde la plaza, en el centro de Roma, pero conviene ir entre las 9:00 y las 11:00 para apreciar de verdad el trabajo en piedra de estilo barroco en lugar de la parte de atrás de mil teléfonos. Es una parada de 15 minutos para la clásica foto con la moneda, o de una hora si te entretienes con un helado y las calles de alrededor. Para lanzar la moneda desde el borde de la piscina necesitas una entrada, salvo que vivas en Roma. Ten en cuenta que los lunes y viernes la zona de la piscina suele abrir a las 11:30, así que, si quieres ir temprano esos dos días, tendrás que llegar justo a esa hora de apertura más tardía.
 faq:
   - q: ¿Hay que pagar entrada para la Fontana de Trevi?
     a: Puedes ver la fontana gratis desde la plaza, pero la mayoría de los no residentes necesitan una entrada para llegar al borde de la piscina. Cómprala en línea o paga con tarjeta en el acceso. Si solicitas una exención, lleva la documentación que acredite que tienes derecho a ella, incluido un documento de identidad si vives en Roma o en su área metropolitana.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: 'Entre las 9:00 y las 11:00, tanto en días de semana como en fin de semana: tendrás espacio real junto a la baranda en lugar de una pared de teléfonos.'
+    a: 'Entre las 9:00 y las 11:00, tanto en días de semana como en fin de semana: tendrás espacio real junto a la baranda en lugar de una pared de teléfonos. La excepción son los lunes y viernes, cuando la zona de la piscina suele abrir a las 11:30.'
   - q: ¿Cómo llego en metro?
-    a: Toma la Línea A hasta la estación Barberini y camina unos 10 minutos cuesta abajo, o usa la estación Spagna (también Línea A) y camina por las calles comerciales.
+    a: Toma la Línea A hasta la estación Barberini y camina unos 5 minutos, o usa la estación Spagna (también Línea A) y camina por las calles comerciales.
   - q: ¿Cuánto tiempo debería dedicarle a la fontana?
     a: 15 minutos son suficientes para la foto clásica y el lanzamiento de la moneda; calcula cerca de una hora si quieres observar las esculturas, tomar un helado cerca o esperar a que se disperse la multitud.
   - q: ¿A qué hora abre la Fontana de Trevi?
-    a: La zona de la piscina está abierta de 9:00 a 22:00 la mayoría de los días, pero los lunes y viernes suele abrir a las 11:30. El último acceso es a las 21:00 todos los días. Consulta la web oficial por si hay cambios de horario en la fecha de tu visita.
+    a: La zona de la piscina está abierta de 9:00 a 22:00 la mayoría de los días, pero los lunes y viernes suele abrir a las 11:30. El último acceso es a las 21:00 todos los días. Las tareas de mantenimiento a veces retrasan la apertura hasta las 14:00, normalmente en lunes, así que consulta la web oficial para la fecha de tu visita.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ Se alimenta del Acqua Vergine, un acueducto que ha traído agua a Roma desde la 
 
 ## Cómo llegar
 
-La fontana se encuentra en el distrito de Quirinale/Trevi, a poca distancia a pie desde la mayor parte del centro de Roma. La estación de metro más cercana es Barberini, en la Línea A, a unos 10 minutos caminando cuesta abajo. La estación Spagna, junto a la Plaza de España y también en la Línea A, funciona casi igual de bien y permite atravesar las calles comerciales en el camino.
+La fontana se encuentra en el distrito de Quirinale/Trevi, a poca distancia a pie desde la mayor parte del centro de Roma. La estación de metro más cercana es Barberini, en la Línea A, a unos 5 minutos a pie. La estación Spagna, junto a la Plaza de España y también en la Línea A, funciona casi igual de bien y permite atravesar las calles comerciales en el camino.
 
 Si vas en autobús, varias líneas paran en Via del Tritone, una calle más allá; desde ahí solo tienes que seguir el ruido de la multitud y los carteles que indican el callejón lateral que lleva a la plaza. No hay acceso para vehículos hasta la plaza misma; las calles circundantes son callejones peatonales apenas lo bastante anchos para que pasen dos personas.
 
@@ -54,4 +54,4 @@ Evita los cafés con precios excesivos que tienen mesas justo en la plaza; camin
 
 ## Qué visitar cerca
 
-El Panteón está a solo 8 minutos caminando hacia el noroeste, y la Escalinata de la Plaza de España (Spanish Steps) a una distancia similar hacia el norte; ambos se integran naturalmente en el mismo recorrido, permitiéndote convertir una simple parada en Trevi en un paseo de medio día por el centro histórico.
+El Panteón está a solo 8 minutos caminando hacia el oeste, y la Escalinata de la Plaza de España (Spanish Steps) a una distancia similar hacia el norte; ambos se integran naturalmente en el mismo recorrido, permitiéndote convertir una simple parada en Trevi en un paseo de medio día por el centro histórico.

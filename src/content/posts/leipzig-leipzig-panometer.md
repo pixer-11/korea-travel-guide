@@ -57,7 +57,7 @@ place:
 tags:
   - leipzig
   - hidden gem
-quickAnswer: Leipzig Panometer sits in a former brick gasometer at Richard-Lehmann-Straße 114 in Leipzig-Süd. Inside, a 360-degree panorama by artist Yadegar Asisi wraps the round inner wall, and you look at it from a central viewing tower. Weekdays are calm from 10am until last admission at 4pm. On weekends, skip 11am–4pm and come right at opening, 10am, instead.
+quickAnswer: Leipzig Panometer sits in a former brick gasometer at Richard-Lehmann-Straße 114 in Leipzig-Süd. Inside, a 360-degree panorama by artist Yadegar Asisi forms a full circle, and you look at it from a central viewing tower. Weekdays are calm from 10am until last admission at 4pm. On weekends, skip 11am–4pm and come right at opening, 10am, instead.
 faq:
   - q: When is the quietest time to visit the Leipzig Panometer?
     a: Weekdays are quiet from 10am until last admission at 4pm. The Panometer normally opens daily from 10am to 5pm, closes on Christmas Eve and opens from 10am to 3pm on New Year's Eve. On weekends, the calmest window is right at opening, 10am–11am, and 11am–4pm is the busiest stretch to avoid.
@@ -66,19 +66,19 @@ faq:
   - q: How do I get there from Leipzig Hauptbahnhof?
     a: It is roughly 3 km south of the station, at Richard-Lehmann-Straße 114 in Leipzig-Süd. Trams and buses run there; check the LVB journey planner for the closest stop. Cycling is also easy.
   - q: Which panorama is showing right now?
-    a: Yadegar Asisi's panoramas change every few years. Past subjects include Everest, ancient Rome, the Amazon and the Great Barrier Reef. The official Panometer website lists the current one, along with opening hours and ticket prices.
+    a: Yadegar Asisi's panoramas change every few years. Past subjects include Everest, ancient Rome, the Amazon and the Great Barrier Reef. Antarctica opened in January 2026 and is due to stay until at least early autumn 2028. The official Panometer website has opening hours and ticket prices.
   - q: What else is nearby?
-    a: The Völkerschlachtdenkmal (Monument to the Battle of the Nations) is a short way southeast. The Alte Messe grounds and the cafés of Connewitz and Südvorstadt are also close.
+    a: The Völkerschlachtdenkmal (Monument to the Battle of the Nations) is a short way east. The Alte Messe grounds and the cafés of Connewitz and Südvorstadt are also close.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A gas tank turned into a painting
 
-The building gives away its past. Leipzig's municipal gasworks built this round brick gasometer in the early 20th century, and it once held the city's gas supply. Today the steel tank inside is gone. In its place hangs a single enormous print that covers the full inner circle of the drum.
+The building gives away its past. Leipzig's municipal gasworks built this round brick gasometer in the early 20th century, and it once held the city's gas supply. Today the steel tank inside is gone. In its place hangs a single enormous print that runs in a full circle inside the drum.
 
-The artist is Yadegar Asisi, who has been showing his panoramas here since 2003. The first was Mount Everest. Later subjects have included ancient Rome, the Amazon rainforest and the Great Barrier Reef. Each one runs for years, so check the official Panometer website to see which panorama is on before you go.
+The artist is Yadegar Asisi, who has been showing his panoramas here since 2003. The first was Mount Everest. Later subjects have included ancient Rome, the Amazon rainforest and the Great Barrier Reef. Each one runs for a long stretch. The panorama on show is Antarctica, due to stay until at least early autumn 2028.
 
 ## Inside the drum
 
@@ -93,7 +93,7 @@ You come in through an exhibition ring on the ground floor. Panels, objects and 
 
 On weekdays it stays quiet from 10am until last admission at 4pm, so a Tuesday or Wednesday morning is the easy choice. On weekends the drum fills between 11am and 4pm, and the tower stairs get crowded. If Saturday or Sunday is your only option, come right at opening, 10am, and get an early stretch to yourself.
 
-The Panometer normally opens daily from 10am to 5pm, with last admission at 4pm. It closes on Christmas Eve and opens from 10am to 3pm on New Year's Eve. Most visitors book online and show the ticket on their phone at the door. Germany still runs on cash more than many countries do, so carry some euros as a fallback.
+The Panometer normally opens daily from 10am to 5pm, with last admission at 4pm. It closes on Christmas Eve and opens from 10am to 3pm on New Year's Eve. Buy your ticket at the box office on site, as no online ticket is needed, and allow for a wait at the door at weekends and in school holidays. Germany still runs on cash more than many countries do, so carry some euros as a fallback.
 
 A few house habits help. Let people finish their photo before you take the railing spot, and keep your voice down when the lights dim. Families with children come here a lot, so the lower platforms stay busy. If you want stillness, go to the top.
 
@@ -101,4 +101,4 @@ A few house habits help. Let people finish their photo before you take the raili
 
 The Panometer is in the south of the city, roughly 3 km from Leipzig Hauptbahnhof. Trams and buses run from the centre. The LVB journey planner gives the closest stop to Richard-Lehmann-Straße for your route. Cycling also works well, since Leipzig is flat and the city has plenty of bike lanes.
 
-The Völkerschlachtdenkmal, the huge stone Monument to the Battle of the Nations finished in 1913, stands a short way southeast. Seeing both makes a full half-day. The Alte Messe, Leipzig's old trade-fair grounds, sits between them. To the west, the bars and cafés of Connewitz and the Südvorstadt along Karl-Liebknecht-Straße are good places for dinner afterwards.
+The Völkerschlachtdenkmal, the huge stone Monument to the Battle of the Nations finished in 1913, stands a short way to the east. Seeing both makes a full half-day. The Alte Messe, Leipzig's old trade-fair grounds, sits between them. To the west, the bars and cafés of Connewitz and the Südvorstadt along Karl-Liebknecht-Straße are good places for dinner afterwards.

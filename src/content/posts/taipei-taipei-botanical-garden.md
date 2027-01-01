@@ -70,30 +70,18 @@ quickAnswer: >-
   Museum of History next door.
 faq:
   - q: How do I get to Taipei Botanical Garden?
-    a: >-
-      Take the MRT to Xiaonanmen Station (Songshan–Xindian Line) and walk about
-      5 minutes; it's right next to the National Museum of History in Zhongzheng
-      District.
+    a: Take the MRT to Xiaonanmen Station (Songshan–Xindian Line) and walk about 5 minutes; it's right next to the National Museum of History in Zhongzheng District.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry is free and there's no ticket booth — you walk straight in
-      during opening hours.
+    a: No, entry is free and there's no ticket booth — you walk straight in during opening hours.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 6pm and 9pm are calmest. On weekends the whole day stays
-      busy from 9am to 6pm, so arrive right at 7am if you want space to
-      yourself.
+    a: Weekdays between 6pm and 9pm are calmest. On weekends the whole day stays busy from 9am to 6pm, so arrive right at 7am if you want space to yourself.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour and a half, enough time to loop
-      the lotus pond, Fern Garden, and Herb Garden.
+    a: Most visitors spend 45 minutes to an hour and a half, enough time to loop the lotus pond, Fern Garden, and Herb Garden.
   - q: What's nearby?
-    a: >-
-      The National Museum of History and Nanmen Park sit right next to the
-      garden, making it easy to combine with a museum visit.
+    a: The National Museum of History sits right next to the garden, so the two are easy to combine, and Nanmen Park is a short walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -101,7 +89,7 @@ You come here for the quiet the moment you step off Nanhai Road. Traffic noise f
 
 ## Getting there
 
-The garden sits in Zhongzheng District at No. 53, Nanhai Road, wedged between the National Museum of History and the Taipei Botanical Garden's own herbarium buildings. The closest MRT stop is Xiaonanmen Station on the Songshan–Xindian Line, a five-minute walk away.
+The garden sits in Zhongzheng District at No. 53, Nanhai Road, beside the National Museum of History; a historic herbarium stands inside the garden. The closest MRT stop is Xiaonanmen Station on the Songshan–Xindian Line, a five-minute walk away.
 
 If you're coming from Ximending or the main station area, it's an easy add-on to a morning of museum-hopping, the National Taiwan Museum's Nanmen Park branch and the Presidential Office Building are both within walking distance.
 

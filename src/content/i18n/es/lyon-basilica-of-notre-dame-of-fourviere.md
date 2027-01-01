@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-basilica-of-notre-dame-of-fourviere
-srcHash: '65f9f33101de'
+srcHash: '6a6504441e40'
 title: 'Basílica de Notre-Dame de Fourvière: Guía de viaje de Lyon'
 description: Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h), o al atardecer entre semana, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes.
 quickAnswer: 'Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h), o al atardecer entre semana, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes. Toma el funicular ("la Ficelle") desde la estación de metro Vieux Lyon hasta la parada Fourvière: el trayecto dura dos minutos y te ahorra una subida empinada. Calcula entre 45 y 60 minutos para el interior y la terraza, más si añades el pequeño museo de arte sacro o los teatros romanos de al lado.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula entre 45 y 60 minutos solo para la basílica y las vistas desde la terraza. Suma 1-2 horas más si quieres incluir el museo de arte y los teatros romanos cercanos.
   - q: ¿Qué más merece la pena ver cerca?
-    a: Los Théâtres Romains de Fourvière (ruinas del anfiteatro romano) están a un corto paseo cuesta abajo, y las calles renacentistas de Vieux Lyon se alcanzan fácilmente bajando de nuevo por el funicular o por las escalinatas.
+    a: Los Théâtres Romains de Fourvière (ruinas del teatro romano) están a un corto paseo cuesta abajo, y las calles renacentistas de Vieux Lyon se alcanzan fácilmente bajando de nuevo por el funicular o por las escalinatas.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ Se construyó entre 1872 y 1884, financiada en gran parte por la ciudad como ofr
 
 ## Cómo llegar
 
-La ruta más sencilla es el funicular desde la estación de metro Vieux Lyon (Línea D), conocido localmente como "la Ficelle", que sube directamente hasta la parada Fourvière en unos dos minutos y te deja a pasos de la explanada frontal de la basílica. Si prefieres caminar, senderos y escalinatas serpentean a través del casco antiguo (Vieux Lyon), con una subida de 15 a 20 minutos que te dejará sudando, pero que recompensa con vistas hacia el río Saône a medida que asciendes.
+La ruta más sencilla es el funicular desde la estación de metro Vieux Lyon (Línea D), conocido localmente como "la Ficelle", que sube directamente hasta la parada Fourvière en unos dos minutos y te deja a pasos de la explanada frontal de la basílica. Si prefieres caminar, la ruta por los jardines del Rosaire (Jardins du Rosaire) sube desde Vieux Lyon en unos 25 minutos que te dejarán sudando, pero te recompensa con vistas hacia el río Saône.
 
 Se puede subir en coche, pero el aparcamiento cerca de Place de Fourvière es limitado y mejor evitarlo los fines de semana.
 
@@ -36,7 +36,7 @@ Busca los seis mosaicos narrativos de las paredes laterales de la iglesia superi
 
 Sal a la explanada para la verdadera recompensa: un panorama sin obstáculos sobre los tejados de Lyon, la confluencia de los ríos Ródano y Saône y, en días despejados, la silueta de los Alpes y el Mont Blanc en el horizonte. El pequeño Musée d'Art Sacré, anexo a la basílica, alberga vestimentas, relicarios y obras de arte vinculadas a la historia del lugar, y merece 20 minutos si buscas contexto más allá de la arquitectura.
 
-Cuesta abajo se encuentran los teatros romanos (Théâtres Romains de Fourvière), las ruinas del antiguo anfiteatro de Lyon, un complemento fácil si ya has subido la colina.
+Cuesta abajo se encuentran los teatros romanos (Théâtres Romains de Fourvière), un complemento fácil si ya has subido la colina.
 
 ## Cuándo ir
 

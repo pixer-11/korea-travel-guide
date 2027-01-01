@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: transport
-srcHash: '45a6d4bdfb11'
+srcHash: '81676223b546'
 metaTitle: 'Cómo moverte: guía de transporte por país'
 metaDescription: 'Tarjetas de transporte, metros, trenes interurbanos, taxis, apps de transporte privado y traslados desde el aeropuerto: lo esencial en la práctica, más una guía para cada destino.'
 h1: Cómo moverte
@@ -25,7 +25,7 @@ Casi todos los destinos importantes tienen una tarjeta recargable sin contacto q
 
 ## Metros y autobuses urbanos
 
-Las grandes ciudades suelen tener sistemas de metro limpios, frecuentes y con señalización en inglés, además de amplias redes de autobuses. Las tarifas se calculan por distancia y son bajas. El principal inconveniente es la navegación: el transporte público en Google Maps es excelente en la mayoría de los países, pero flojo en algunos (usa Naver Map o Kakao Map en Corea), así que revisa la guía de tu destino.
+Las grandes ciudades suelen tener sistemas de metro limpios, frecuentes y con señalización en inglés, además de amplias redes de autobuses. Las tarifas suelen ser bajas: en muchas ciudades dependen de la distancia y en otras, como Nueva York, hay una tarifa única. El principal inconveniente es la navegación: el transporte público en Google Maps es excelente en la mayoría de los países, pero flojo en algunos (usa Naver Map o Kakao Map en Corea), así que revisa la guía de tu destino.
 
 ## Entre ciudades
 

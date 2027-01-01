@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fethiye-ancient-city-of-telmessos
-srcHash: 'bd988180ffc0'
+srcHash: '6bfec4883ea6'
 title: 'Ciudad antigua de Telmessos: guía de viaje de Fethiye (4,5★)'
 description: 'Justo encima de la Fethiye actual, talladas en el acantilado sobre Kesikkapı, se encuentran las tumbas rupestres de Telmessos. Abren todos los días y se recorren fácilmente en 30-45 minutos. 4,5★ (1,006 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Justo encima de la Fethiye actual, talladas en el acantilado sobre Kesikkapı, están las tumbas rupestres de Telmessos. Abren todos los días y se recorren fácilmente en 30-45 minutos. El sitio abre a las 8:30 y cierra a las 19:30 de abril a octubre y a las 17:30 de noviembre a marzo. Conviene ir entre semana antes de las 14:00 (o antes de las 13:00 los fines de semana) para tener las escalinatas de piedra casi para uno solo antes de que lleguen los grupos turísticos y el calor de la tarde.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega desde el puerto de Fethiye?
     a: Se llega caminando cuesta arriba en 5-10 minutos desde el puerto y el bazar del casco antiguo, atravesando el barrio de Kesikkapı por la calle 123. Sokak. No hace falta taxi.
   - q: ¿Qué más hay cerca?
-    a: El Anfiteatro de Fethiye y el bazar del casco antiguo están a poca distancia cuesta abajo, así que es fácil combinarlos en una misma salida.
+    a: El teatro antiguo de Telmessos y el bazar del casco antiguo están a poca distancia cuesta abajo, así que es fácil combinarlos en una misma salida.
 ---
 
 ## Por qué ir
@@ -28,7 +28,7 @@ Aquí no hay taquilla abarrotada ni colas interminables, y solo el entorno —el
 
 ## Cómo llegar
 
-Telmessos se encuentra en el barrio de Kesikkapı, a cinco o diez minutos caminando cuesta arriba desde el puerto y el bazar del casco antiguo de Fethiye. Hay que dirigirse tierra adentro, pasar el anfiteatro y seguir el sendero señalizado que sube por la calle 123. Sokak; una vez en la calle correcta, las tumbas son imposibles de pasar por alto.
+Telmessos se encuentra en el barrio de Kesikkapı, a cinco o diez minutos caminando cuesta arriba desde el puerto y el bazar del casco antiguo de Fethiye. Hay que dirigirse tierra adentro, pasar el teatro antiguo y seguir el sendero señalizado que sube por la calle 123. Sokak; una vez en la calle correcta, las tumbas son imposibles de pasar por alto.
 
 No hace falta taxi ni dolmuş salvo que te alojes fuera del centro, ya que la mayoría de los hoteles del centro de Fethiye quedan a 15 minutos a pie. Conviene llevar calzado con buen agarre, porque el último tramo es una escalinata tallada en la roca que a veces queda resbaladiza tras la lluvia.
 
@@ -55,7 +55,7 @@ La media tarde también funciona, si no importa compartir la escalinata, y adem�
 Telmessos no es una ruina vallada con entrada formal ni taquilla: está entretejida en la ladera sobre el pueblo, y los propios habitantes lo tratan como un telón de fondo tranquilo más que como una parada obligada de la lista turística. Precisamente por eso, una visita temprana se siente relajada y no impostada.
 
 - **El momento**: si es posible, conviene llegar justo a la hora de apertura un día entre semana, porque lo más probable es tener la Tumba de Amintas para uno solo a la hora de las fotos
-- **Combínalo**: el Anfiteatro de Fethiye y el bazar del puerto están a un corto paseo, así que conviene combinarlos con la visita para que la subida se sienta parte de un paseo más largo y no una parada aislada
+- **Combínalo**: el teatro antiguo y el bazar del puerto están a un corto paseo, así que conviene combinarlos con la visita para que la subida se sienta parte de un paseo más largo y no una parada aislada
 - **Etiqueta**: se trata de antiguos lugares de enterramiento tallados en una ladera residencial, así que conviene bajar la voz cerca de las tumbas más próximas a las casas y evitar subirse a las fachadas talladas
 - **Pago**: las entradas modestas de los yacimientos licios en Turquía suelen aceptarse en efectivo, aunque cada vez es más común encontrar lectores de tarjeta; de todos modos conviene llevar algo de liras turcas como respaldo
 - **Error que conviene evitar**: no tratarlo como una parada de fotos de cinco minutos para bajar corriendo después. La verdadera recompensa está en pasear por los senderos laterales entre las tumbas, donde se encuentran tallas rupestres más pequeñas y sin cartel que la mayoría de los visitantes pasa de largo

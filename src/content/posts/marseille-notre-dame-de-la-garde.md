@@ -1,8 +1,6 @@
 ---
 title: 'Notre-Dame de la Garde: Marseille Travel Guide'
-description: >-
-  Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest
-  hill (154m), topped by a 9.5m gilded statue of the Virgin Mary.
+description: Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest hill (154m), topped by an 11.2m gilded statue of the Virgin Mary.
 country: France
 region: Marseille
 category: attraction
@@ -67,12 +65,7 @@ place:
 tags:
   - marseille
   - Notre-Dame de la Garde
-quickAnswer: >-
-  Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest
-  hill (154m), topped by a 9.5m gilded statue of the Virgin Mary. It's free to
-  enter, open daily from 7am to 6pm, and best visited in the early morning for
-  panoramic views over the Vieux-Port and Mediterranean. Plan on 45–90 minutes,
-  and walk or take bus 60 up. The climb is steep.
+quickAnswer: Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest hill (154m), topped by an 11.2m gilded statue of the Virgin Mary. It's free to enter, open daily from 7am to 6pm, and best visited in the early morning for panoramic views over the Vieux-Port and Mediterranean. Plan on 45–90 minutes, and walk or take bus 60 up. The climb is steep.
 faq:
   - q: Is Notre-Dame de la Garde free to visit?
     a: >-
@@ -97,18 +90,18 @@ faq:
       Yes, the basilica is an active place of worship, so visitors are expected
       to cover their shoulders and knees when entering.
 aiGenerated: true
-updatedDate: '2026-12-30'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Perched on a limestone outcrop 154 meters above the city, Notre-Dame de la Garde is Marseille's most recognisable landmark and its spiritual anchor. Locals call it "la Bonne Mère" (the Good Mother). The neo-Byzantine basilica, completed in 1864 under architect Henri-Jacques Espérandieu, is crowned by a 9.5-meter gilded copper statue of the Virgin and Child sculpted by Charles-Auguste Lequesne, visible from ships entering the harbor and from most high points across the city.
+Perched on a limestone outcrop 154 meters above the city, Notre-Dame de la Garde is Marseille's most recognisable landmark and its spiritual anchor. Locals call it "la Bonne Mère" (the Good Mother). The neo-Byzantine basilica, consecrated in 1864 and designed by architect Henri-Jacques Espérandieu, is crowned by an 11.2-meter gilded copper statue of the Virgin and Child sculpted by Charles-Auguste Lequesne, visible from ships entering the harbor and from most high points across the city.
 
 With a 4.8 rating across more than 50,000 reviews, it's one of the most consistently praised sights in Marseille, and the reason isn't just the church interior. It's the 360-degree terrace views stretching from the Vieux-Port to the Frioul Islands and, on clear days, toward the Calanques.
 
 ## Getting there
 
-The basilica sits at Rue Fort du Sanctuaire, 13006 Marseille, on a hill separate from the main metro network, so there's no direct train station at the top. The most common approach is bus 60, which runs from the Vieux-Port (near the Cours Jean Ballard/Rond-Point du Prado area) directly to the church entrance, useful if you'd rather not tackle the climb.
+The basilica sits at Rue Fort du Sanctuaire, 13006 Marseille, on a hill separate from the main metro network, so there's no direct train station at the top. The most common approach is bus 60, which runs from the Vieux-Port (on Cours Jean Ballard) directly to the church entrance, useful if you'd rather not tackle the climb.
 
 Alternatively, the little tourist train (Le Petit Train de la Bonne Mère) departs from near the Vieux-Port and winds up the hill, popular with families. Many visitors choose to walk from the Vieux-Port through the Saint-Victor and Bompard districts, following Boulevard André Aune and then Rue Cherchell/Rue Fort du Sanctuaire, about 25–35 minutes uphill on a noticeably steep grade, so wear real shoes rather than sandals. There's limited parking near the summit, but spaces fill quickly, especially on weekends.
 

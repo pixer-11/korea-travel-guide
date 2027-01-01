@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-dresdner-striezelmarkt
-srcHash: 'c2dcb92f9a2f'
+srcHash: '5d5a8fc9fa06'
 title: 'Dresdner Striezelmarkt: guía de viaje de Dresde (4.7★)'
 description: Cada Adviento, el Dresdner Striezelmarkt llena la plaza del Altmarkt, en el casco antiguo de Dresde. Con 4.7★ (4,701 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: Todos los años, durante el Adviento, el Dresdner Striezelmarkt ocupa la plaza del Altmarkt, en pleno casco antiguo de Dresde. Documentado por primera vez en 1434, figura entre los mercados navideños más antiguos de Alemania. Es el sitio ideal para comprar el Dresdner Stollen y la artesanía en madera de los Montes Metálicos (Erzgebirge), y también para tomar vino caliente. A la plaza se puede entrar a cualquier hora, pero los puestos solo funcionan durante el Adviento. Está previsto que la próxima edición se celebre del 24 de noviembre al 24 de diciembre de 2027, y en la web oficial de la ciudad figuran los horarios de apertura de cada día.
@@ -36,7 +36,7 @@ Merece la pena recorrer los pasillos sin prisa. Estas son las cosas por las que 
 - **Herrnhuter Sterne**: las estrellas de muchas puntas, de papel o de plástico, originarias de Herrnhut, en la Alta Lusacia.
 - **Pflaumentoffel**: un diminuto deshollinador hecho con ciruelas pasas, la figura de la buena suerte propia de Dresde.
 
-Para comer, lo primero es probar el Stollen. Después vienen las almendras tostadas, las tortitas de patata con compota de manzana y el Glühwein. Si las fechas lo permiten, no se pierda el Stollenfest. Suele celebrarse el sábado anterior al segundo domingo de Adviento: ese día se pasea por el casco antiguo un Stollen de varias toneladas, que luego se corta en la plaza.
+Para comer, lo primero es probar el Stollen. Después vienen las almendras tostadas, las tortitas de patata con compota de manzana y el Glühwein. Si las fechas lo permiten, no se pierda el Stollenfest. Suele celebrarse el sábado anterior al segundo domingo de Adviento: ese día se pasea por el casco antiguo un Stollen de varias toneladas, que luego se corta en un escenario delante del Kulturpalast.
 
 ## Cómo llegar al Altmarkt
 

@@ -58,7 +58,7 @@ place:
 tags:
   - kolkata
   - historic site
-quickAnswer: Dakshineswar Kali Temple is on the Hooghly's east bank in north Kolkata, daily 6:30am–12:30pm and 3:30–7:30pm. Go right at opening or during the 7–8am lull on weekdays to avoid the crush. Weekends stay busy from 8am to 12:30pm and from 3:30pm to 7pm. Budget 1–1.5 hours, dress modestly, and expect to leave shoes at a counter before entering.
+quickAnswer: Dakshineswar Kali Temple is on the Hooghly's east bank in north Kolkata, daily 6:30am–12:30pm and 3:30–7:30pm. Go right at opening or during the 7–8am lull on weekdays to avoid the crush. Weekends stay busy from 8am to 12:30pm and from 3:30pm to 7pm. Budget 1–1.5 hours, dress modestly, and expect to leave shoes and bags at a counter before entering.
 faq:
   - q: What are the opening hours?
     a: Daily from 6:30am to 12:30pm and from 3:30pm to 7:30pm, with a closure in between. This schedule is the same every day of the week. Always check for festival-day changes before you go.
@@ -69,26 +69,26 @@ faq:
   - q: How long should I spend at the temple?
     a: Plan for 1 to 1.5 hours to see the main shrine, the twelve Shiva temples, Ramakrishna's preserved room, and the riverside ghat.
   - q: Is there anything nearby worth combining with this visit?
-    a: Belur Math, the Ramakrishna Mission's headquarters, sits directly across the Hooghly River and is reachable by a short ferry ride, making it a natural pairing for a half-day trip.
+    a: Belur Math, the Ramakrishna Mission's headquarters, sits across the Hooghly River, a little downstream, and is reachable by a short ferry ride, making it a natural pairing for a half-day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-Nine ornate spires rise over the river the moment you round the approach road. The red-and-cream temple, built in the 1800s, is the spiritual home of Ramakrishna Paramahamsa, the 19th-century mystic who lived and taught here. It's dedicated to the goddess Kali, with a courtyard of twelve smaller Shiva shrines and separate temples to Radha-Krishna and Vishnu ringing the main sanctum.
+Nine ornate spires rise over the river the moment you round the approach road. The red-and-cream temple, built in the 1800s, is the spiritual home of Ramakrishna Paramahamsa, the 19th-century mystic who lived and taught here. It's dedicated to the goddess Kali, with a courtyard of twelve smaller Shiva shrines and a separate Vishnu (Radha-Krishna) temple ringing the main sanctum.
 
 ## Getting there
 
 The temple sits in Dakshineswar, at Kolkata's northern edge, right on the Hooghly River. The easiest route is the Kolkata Metro's Dakshineswar station on the Blue Line. It's the northern terminus, and the temple is a short walk from the exit.
 
-If you're coming from central Kolkata by road, expect 45 minutes to an hour depending on traffic. A pleasant alternative: cross the river by the small ferry from Belur Math, the Ramakrishna Mission headquarters directly opposite, which pairs naturally with a Dakshineswar visit.
+If you're coming from central Kolkata by road, expect 45 minutes to an hour depending on traffic. A pleasant alternative: cross the river by the small ferry from Belur Math, the Ramakrishna Mission headquarters on the other bank a little downstream, which pairs naturally with a Dakshineswar visit.
 
 ## What to see
 
 Start at the main nine-spired temple, home to the black stone image of Kali standing on Shiva. The idol is dressed in silk and ornamented daily by priests, and the inner sanctum gets crowded fast once the morning rush builds.
 
-Walk the long colonnaded veranda facing the river. This is where Ramakrishna spent much of his life, and a room preserved as his living quarters is open for viewing nearby. Don't skip the row of twelve Shiva temples along the riverbank; they're quieter, photogenic in the early light, and easy to miss if you beeline for the main shrine.
+Head to the northwest corner of the courtyard, to the room with a semicircular veranda facing the river. Ramakrishna spent much of his life here, and it is preserved as his living quarters and open for viewing. Don't skip the row of twelve Shiva temples along the riverbank; they're quieter, photogenic in the early light, and easy to miss if you beeline for the main shrine.
 
 The riverside ghat itself is worth a few minutes. Boats drift past, locals bathe on the steps, and the view across to Belur Math gives you a sense of the site's scale.
 
@@ -106,7 +106,7 @@ This is one of Kolkata's most-visited religious sites, not a quiet corner, so pl
 
 - **Arrive early.** The 6:30am opening or the 7–8am weekday lull are your best shots at a shorter line for the inner sanctum.
 - **Dress modestly.** Cover shoulders and knees; there's no strict dress code enforcement but it's respectful practice at any Kali temple.
-- **Shoes off before entering.** Free shoe-counters sit near the main gate. A small tip for the attendant is customary, not compulsory.
+- **Leave shoes and bags at the counters.** Visitors pass a security check at the main entrance first. Leather items and large luggage aren't allowed near the sanctum, and photography is banned inside it. Free shoe-counters sit near the main gate. A small tip for the attendant is customary, not compulsory.
 - **Skip the touts.** Priests or guides may offer "special" quick-entry puja packages near the entrance; the temple itself doesn't require a paid guide, and offerings can be bought at the counters inside.
 - **Carry small cash** for donation boxes and prasad counters, cards aren't the norm here.
 - **The biggest mistake tourists make** is showing up mid-afternoon assuming it's open all day. Check the 12:30–3:30 closure before you plan your route.

@@ -63,7 +63,7 @@ faq:
     a: Petco Park, the San Diego Convention Center, Horton Plaza Park and East Village are right next to it. The USS Midway Museum and Seaport Village are a short walk away on the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Fifth Avenue, brick by brick
@@ -80,7 +80,7 @@ Most visitors only see restaurant patios. Look up at the second storeys instead.
 
 - **Gaslamp Museum at the Davis-Horton House** at 410 Island Avenue occupies downtown's oldest surviving structure, a prefabricated house shipped around Cape Horn in 1850. It's now a museum and the base for walking tours of the district.
 - **Horton Plaza Park** (Broadway and Fourth): the plaza with the restored Broadway Fountain, at the northern edge of the district.
-- **Petco Park**: the Padres' ballpark, a block east of Fifth Avenue's southern end.
+- **Petco Park**: the Padres' ballpark, two blocks east of Fifth Avenue's southern end.
 - **Convention Center and waterfront**: south across Harbor Drive. The USS Midway Museum and Seaport Village are a short walk west along the bay.
 
 Give the architecture an hour on foot. If you're staying for dinner and drinks, plan on most of an evening.

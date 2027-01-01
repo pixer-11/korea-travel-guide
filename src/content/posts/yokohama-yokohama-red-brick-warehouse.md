@@ -50,7 +50,7 @@ tags:
 quickAnswer: Yokohama Red Brick Warehouse (Yokohama Akarenga Soko) sits in the Shinko waterfront district of Naka Ward, a short walk from Minato Mirai and Bashamichi Station. Building 1 is open daily from 10am to 7pm and Building 2 from 11am to 8pm, and it's genuinely crowded, so aim for a weekday late morning if you want to browse the shops without shuffling through a queue. Budget about 90 minutes for the two warehouses, more if there's a seasonal market running on the plaza outside.
 faq:
   - q: What's the nearest station to the Red Brick Warehouse?
-    a: Bashamichi Station on the Minatomirai Line is closest, about a 10-minute walk toward the harbor. Nihon-odori Station on the same line is a similar distance.
+    a: Bashamichi and Nihon-odori stations on the Minatomirai Line are each about a 6-minute walk.
   - q: What are the opening hours?
     a: Building 1 is open daily from 10am to 7pm and Building 2 from 11am to 8pm, with no variation by day of the week. Both buildings close now and then for a day of maintenance (13 January in 2027).
   - q: How long should I plan to spend there?
@@ -64,16 +64,16 @@ draft: false
 updatedDate: '2027-01-01'
 ---
 
-Two long brick buildings sit end to end on a pier in Yokohama's Shinko district, facing the harbor where cargo ships once tied up. That's the whole premise: this was a customs warehouse for the Port of Yokohama, built in the early twentieth century, and it's now a shopping and event space without having lost the shape of what it was.
+Two long brick buildings stand either side of an event plaza on a pier in Yokohama's Shinko district, facing the harbor where cargo ships once tied up. That's the whole premise: this was a customs warehouse for the Port of Yokohama, built in the early twentieth century, and it's now a shopping and event space without having lost the shape of what it was.
 
 You can still see the bones of the original structure inside. Exposed brick walls, iron support beams, and the narrow window bays of a working warehouse frame the shops and cafes that now occupy the space. Building 1 is smaller, leaning toward galleries and event space; Building 2 is the larger retail block, with two floors of shops selling housewares, Japanese crafts, and snacks, plus a food hall on the ground floor.
 
 ## Getting there and getting oriented
 
-The warehouse sits on the waterfront in Naka Ward, walkable from Minato Mirai. The closest stations are Bashamichi (Minatomirai Line) and Nihon-odori (also Minatomirai Line), each roughly a 10-minute walk along the harborside promenade.
+The warehouse sits on the waterfront in Naka Ward, walkable from Minato Mirai. The closest stations are Bashamichi (Minatomirai Line) and Nihon-odori (also Minatomirai Line), each about a 6-minute walk.
 
 - From Bashamichi Station: exit and head toward the water, following signs for Akarenga Soko.
-- From Minato Mirai Station: it's a longer walk, about 15-20 minutes, but it takes you past the Cosmo World ferris wheel and Yokohama's grain elevator silos.
+- From Minato Mirai Station: it's a longer walk, about 12 minutes, but it takes you past the Cosmo World ferris wheel and Yokohama's grain elevator silos.
 - Landmark Tower and Cup Noodles Museum are both within a 15-minute walk, so this fits naturally into a half-day loop of the waterfront.
 
 ## What's actually inside
@@ -84,7 +84,7 @@ The ground-floor food area has a handful of counters and small restaurants rathe
 
 ## The plaza and the harbor view
 
-Outside, the open plaza between the warehouses and the water is arguably the best reason to come, even more than the shops. It's used for seasonal markets and festivals: a Christmas market with mulled wine stalls in winter, beer gardens in summer, and craft fairs scattered through the year.
+Outside, the open plaza between the two warehouses is arguably the best reason to come, even more than the shops. It's used for seasonal markets and festivals: a Christmas market with mulled wine stalls in winter, beer gardens in summer, and craft fairs scattered through the year.
 
 Even with nothing scheduled, the plaza gives you a clean, unobstructed view across the harbor toward the Yokohama Bay Bridge and the ships anchored offshore. It's a good spot to sit on the steps facing the water for a few minutes before or after the shops.
 

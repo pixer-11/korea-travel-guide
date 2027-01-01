@@ -24,7 +24,7 @@ Almost every major destination has one rechargeable tap card that covers the sub
 
 ## City subways & buses
 
-Big cities usually have clean, frequent, English-signed metro systems and extensive bus networks. Fares are distance-based and low. The main gotcha is navigation: Google Maps transit is excellent in most countries but weak in a few (use Naver Map or Kakao Map in Korea), so check your destination's guide.
+Big cities usually have clean, frequent, English-signed metro systems and extensive bus networks. Fares are usually low: many cities charge by distance, while others, such as New York, have one flat fare. The main gotcha is navigation: Google Maps transit is excellent in most countries but weak in a few (use Naver Map or Kakao Map in Korea), so check your destination's guide.
 
 ## Between cities
 

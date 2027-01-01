@@ -79,7 +79,7 @@ faq:
   - q: How much time should I set aside?
     a: Plan for 1.5 to 2 hours to see the castle exterior, rock garden, and a stretch of the riverside path.
   - q: What's nearby if I want to extend the visit?
-    a: The Murazzi embankment lies just north along the river, a popular spot for evening walks, and Piazza Vittorio Veneto sits at the park's edge with cafes and river views.
+    a: The Murazzi embankment lies just north along the river, a popular spot for evening walks, and Piazza Vittorio Veneto, with cafes and river views, is farther north still.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'
@@ -88,13 +88,13 @@ You enter from Corso Massimo d'Azeglio and the traffic noise drops away almost i
 
 ## Castello del Valentino and the Borgo Medievale
 
-The castle anchors the park's northern end, a French-inspired brick and stone residence built for Turin's royal family in the 1600s. It now houses the university's architecture faculty, so the interior is off-limits to casual visitors, but the riverfront facade and formal gardens are worth the walk. Further south sits the Borgo Medievale, a full reconstruction of a 15th-century village built for the 1884 General Italian Exhibition. Its fortified walls, courtyard, and small church make it feel older than it is, though it's barely 140 years old. The village and its Rocca are closed for redevelopment, with no confirmed date for full reopening.
+The castle anchors the park's northern end, a French-inspired brick and stone residence built for Turin's royal family in the 1600s. It now houses the university's architecture faculty, so you can't just wander in (the historic rooms open to booked guided visits), but the riverfront facade and formal gardens are worth the walk. Further south sits the Borgo Medievale, a full reconstruction of a 15th-century village built for the 1884 General Italian Exhibition. Its fortified walls, courtyard, and small church make it feel older than it is, though it's barely 140 years old. The village and its Rocca are closed for redevelopment, with no confirmed date for full reopening.
 
 ## The rock garden and river paths
 
 Near the castle, a small rock garden (giardino roccioso) packs alpine plants and a pond into a tight, shaded pocket, a good five-minute detour off the main paths. The riverside promenade runs the length of the park and connects to the Murazzi embankment further north, popular at dusk. Benches face the water in stretches, and in warmer months you'll see paddle-boarders and rowing club members using the same stretch of river.
 
-- Enter near Piazza Vittorio Veneto or from Corso Massimo d'Azeglio for the castle
+- Enter from Corso Massimo d'Azeglio or Corso Vittorio Emanuele II for the castle
 - Allow 1.5 to 2 hours to cover castle grounds, rock garden, and river path at an easy pace
 - Nearest transit: trams 9 and 16 (Pellico and Valentino stops), Marconi metro station (Line 1, about 10 minutes on foot), or Porta Nuova train station, then a 15-20 minute walk
 - The park is open 24 hours, but the Borgo Medievale and its Rocca are closed to visitors

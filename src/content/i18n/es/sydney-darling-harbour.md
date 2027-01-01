@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-darling-harbour
-srcHash: '739c526827e1'
+srcHash: '89db1694aca3'
 title: 'Darling Harbour: guía de viaje de Sídney (4.7★)'
 description: Darling Harbour es el recinto portuario situado en el borde occidental del centro financiero de Sídney. Con una valoración de 4.7★ (65,380 reseñas), aquí encontrará qué opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: Darling Harbour es el recinto portuario que se extiende por el borde occidental del centro financiero (CBD) de Sídney. Desde la estación de Town Hall se llega en unos 10 minutos a pie, y el tren ligero L1 para justo en su lado oeste. Conviene reservar media jornada para recorrer el paseo marítimo y el puente de Pyrmont y visitar alguna de sus grandes atracciones, como el acuario SEA LIFE Sydney o el Museo Marítimo Nacional de Australia. El mejor momento es a última hora de la tarde, cuando anochece y se iluminan las torres de oficinas al otro lado de Cockle Bay.
@@ -33,7 +33,7 @@ Los principales atractivos están tan próximos entre sí que pueden enlazarse a
 - **Puente de Pyrmont (Pyrmont Bridge)**: este puente giratorio se inauguró en 1902 y hoy solo pueden cruzarlo peatones y ciclistas. Su tramo central todavía gira para abrir paso a los mástiles altos.
 - **SEA LIFE Sydney Aquarium** y **WILD LIFE Sydney Zoo**: se encuentran uno junto al otro en la orilla este, la de la ciudad. El zoo, cubierto y de dimensiones reducidas, permite ver koalas y canguros sin salir del CBD.
 - **Museo Marítimo Nacional de Australia (Australian National Maritime Museum)**: está en la orilla de Pyrmont. Entre los barcos que expone al aire libre figuran el destructor HMAS *Vampire* y el submarino HMAS *Onslow*.
-- **Jardín Chino de la Amistad (Chinese Garden of Friendship)**: se halla en el extremo sur. Fue un regalo de 1988 de Cantón (Guangdong), provincia hermanada con Sídney, y tras sus altos muros esconde pabellones, rocallas y un lago lleno de carpas.
+- **Jardín Chino de la Amistad (Chinese Garden of Friendship)**: se halla en el extremo sur. Se inauguró en 1988 como proyecto conjunto entre Nueva Gales del Sur y la provincia china de Cantón (Guangdong), y tras sus altos muros esconde pabellones, rocallas y un lago lleno de carpas.
 - **Darling Quarter y Tumbalong Park**: ofrecen césped, juegos de agua y uno de los mayores parques infantiles gratuitos de la ciudad. Hay familias que pasan aquí tardes enteras.
 
 ## Cómo llegar sin pagar aparcamiento

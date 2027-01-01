@@ -67,7 +67,7 @@ faq:
 aiGenerated: true
 draft: false
 country: South Korea
-updatedDate: '2026-11-17'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -78,9 +78,9 @@ It worked: the murals turned a quiet fishing-town hillside into one of Tongyeong
 
 ## Getting there
 
-Tongyeong has no train or subway service. The town is reached by intercity bus, most commonly from Busan (around 1.5–2 hours from Busan's Seobu or Sasang bus terminals) or from Seoul via a longer bus/KTX-plus-bus combination. From Tongyeong's intercity bus terminal, a taxi to Jungang (Chungmu) Market/Dongpirang takes roughly 10–15 minutes; local city buses also run toward the old downtown/port area, though a taxi is simpler for first-time visitors juggling luggage.
+Tongyeong has no train or subway service. The town is reached by intercity bus, most commonly from Busan (around 1.5–2 hours from Busan's Seobu (Sasang) bus terminal) or from Seoul via a longer bus/KTX-plus-bus combination. From Tongyeong's intercity bus terminal, a taxi to Jungang (Chungmu) Market/Dongpirang takes roughly 10–15 minutes; local city buses also run toward the old downtown/port area, though a taxi is simpler for first-time visitors juggling luggage.
 
-Once in the old town, Dongpirang sits directly behind Jungang Market, on the hill facing Ganglipdo and the inner harbor. Look for the market's rear alleys, mural-painted stair-streets begin climbing almost immediately once you're past the fish stalls. There's no single "entrance"; several stepped lanes lead up from different points around the market and the Tongyeong Central Market waterfront road.
+Once in the old town, Dongpirang sits directly behind Jungang Market, on the hill facing Gangguan, the inner harbor. Look for the market's rear alleys, mural-painted stair-streets begin climbing almost immediately once you're past the fish stalls. There's no single "entrance"; several stepped lanes lead up from different points around the market and the Tongyeong Central Market waterfront road.
 
 ## What to see and do
 
@@ -96,6 +96,6 @@ Weekday mornings (before 10 a.m.) or late afternoons after 4 p.m. are quietest. 
 
 ## Nearby & tips
 
-Dongpirang pairs naturally with **Jungang (Chungmu) Market** at its base. Go for fresh seafood, hotteok, and Tongyeong's signature *chungmu gimbap* (small rice rolls served with spicy squid and radish kimchi, no filling inside the rice). A short walk or taxi ride away is the **Tongyeong Cable Car**, which climbs Mireuksan for an even higher island-studded view, and the **Tongyeong Ferry Terminal**, from which boats depart to nearby islands like Sado and Yokjido.
+Dongpirang pairs naturally with **Jungang (Chungmu) Market** at its base. Go for fresh seafood, hotteok, and Tongyeong's signature *chungmu gimbap* (small rice rolls served with spicy squid and radish kimchi, no filling inside the rice). A short walk or taxi ride away is the **Tongyeong Cable Car**, which climbs Mireuksan for an even higher island-studded view, and the **Tongyeong Ferry Terminal**, from which boats depart to nearby islands such as Yokjido.
 
-Seomindang, the old downtown's colonnaded market street, and the historic Sebyeonggwan naval pavilion are also within easy walking or short-taxi distance, making the Dongpirang hill a good anchor for a half-day loop through old Tongyeong.
+The historic Sebyeonggwan naval pavilion is also within easy walking or short-taxi distance, making the Dongpirang hill a good anchor for a half-day loop through old Tongyeong.

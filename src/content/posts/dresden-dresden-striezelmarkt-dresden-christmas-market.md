@@ -38,7 +38,7 @@ faq:
   - q: How do I get to the Striezelmarkt from Dresden Hauptbahnhof?
     a: Walk north along the pedestrianised Prager Straße for about 15 minutes, and you'll reach the south side of the Altmarkt. Trams also stop at Altmarkt and at nearby Pirnaischer Platz and Postplatz.
   - q: What is the Stollenfest?
-    a: It is the market's Stollen festival, traditionally held on the Saturday before the second Sunday of Advent. A giant Stollen weighing several tonnes is paraded through the old town to the Altmarkt, then cut ceremonially and sold in pieces.
+    a: It is the market's Stollen festival, traditionally held on the Saturday before the second Sunday of Advent. A giant Stollen weighing several tonnes is paraded through the old town to a stage in front of the Kulturpalast, next to the market, then cut ceremonially and sold in pieces.
   - q: How long should I spend at the Striezelmarkt?
     a: Most visitors spend one and a half to two hours on the Altmarkt. Many then walk 5 to 15 minutes to the Neumarkt market by the Frauenkirche, the medieval market in the Stallhof or the Augustusmarkt in the Neustadt.
 aiGenerated: true
@@ -47,6 +47,7 @@ eventOrganizer:
   name: Landeshauptstadt Dresden
   url: https://striezelmarkt.dresden.de/de/
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 ## Six centuries on one square
 
@@ -70,7 +71,7 @@ The market is named after its pastry. *Striezel* is the old local word for Stoll
 
 Stollen is usually sold whole or in thick slices, wrapped in paper. A whole loaf is dense and keeps for weeks, which is why so many visitors carry one home in their luggage.
 
-The **Dresdner Stollenfest** is the market's big set piece. It is traditionally held on the Saturday before the second Sunday of Advent. A giant Stollen weighing several tonnes is paraded through the old town to the Altmarkt, where it is cut with an oversized ceremonial knife and sold off in pieces. The organisers publish the date of each year's parade on the official programme.
+The **Dresdner Stollenfest** is the market's big set piece. It is traditionally held on the Saturday before the second Sunday of Advent. A giant Stollen weighing several tonnes is paraded through the old town to a stage in front of the Kulturpalast, next to the market, where it is cut with an oversized ceremonial knife and sold off in pieces. The organisers publish the date of each year's parade on the official programme.
 
 ## Plum men, pyramids and Erzgebirge craft
 

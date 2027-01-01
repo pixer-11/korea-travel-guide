@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kas-lycian-civilization-museum
-srcHash: '533f804740c4'
+srcHash: '1f8e16808afa'
 title: 'Museo de la Civilización Licia: guía de viaje desde Kaş (4,7★)'
 description: 'El Museo de la Civilización Licia se encuentra en Büyükkum, a las afueras de Demre (a una hora aproximadamente de Kaş), y abre todos los días a las 8:30. 4,7★ (1.985 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de la Civilización Licia se encuentra en Büyükkum, a las afueras de Demre (a una hora aproximadamente de Kaş), y abre todos los días a las 8:30. Cierra a las 19:00 de abril a octubre y a las 17:30 de noviembre a marzo. Reserve entre 45 y 60 minutos para recorrer esta colección compacta pero muy bien curada de sarcófagos, monedas e inscripciones licias. Conviene ir por la mañana, antes de que lleguen los autobuses turísticos que se dirigen a Myra y a la Iglesia de San Nicolás, ambas cercanas.
@@ -45,7 +45,7 @@ El museo es compacto, así que no se necesita más de una hora. Vale la pena cen
 - Los relieves de los sarcófagos, con la iconografía funeraria licia, incluidos motivos de leones y esfinges
 - Las monedas con inscripciones licias tempranas, entre las primeras evidencias del alfabeto local
 - Los hallazgos procedentes de Myra y de otras necrópolis de la región, expuestos junto a mapas que indican dónde se excavó cada pieza
-- Una explicación a escala de la estructura federal de la Liga Licia, un contexto útil antes o después de visitar el anfiteatro de Myra
+- Una explicación a escala de la estructura federal de la Liga Licia, un contexto útil antes o después de visitar el teatro romano de Myra
 
 Las salas tienen aire acondicionado, algo que conviene saber dado el calor que hace en Demre entre junio y agosto.
 

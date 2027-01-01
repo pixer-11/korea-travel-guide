@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-diego-gaslamp-quarter
-srcHash: 'ef5b51651f47'
+srcHash: 'bada468609dd'
 title: 'Gaslamp Quarter: guía de viaje de San Diego (4.5★)'
 description: 'El Gaslamp Quarter es el barrio histórico del centro de San Diego, con unas 16 manzanas de edificios comerciales de época victoriana que bordean la Fifth Avenue entre Broadway y el Convention Center. Valoración de 4.5★ (2,377 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Gaslamp Quarter es el barrio histórico del centro de San Diego. Sus unas 16 manzanas de edificios comerciales victorianos bordean la Fifth Avenue, entre Broadway y el Convention Center. Conviene recorrerlo de día para apreciar la arquitectura y volver por la noche para cenar y tomar algo. Se llega en el Trolley hasta la estación Gaslamp Quarter. Antes de ir, consulte el calendario de los Padres, ya que las calles se llenan de gente cuando hay partido en el Petco Park.
@@ -32,7 +32,7 @@ Casi todos los visitantes se quedan en las terrazas de los restaurantes. Le reco
 
 - **Gaslamp Museum at the Davis-Horton House** (410 Island Avenue): ocupa la construcción más antigua que se conserva en el centro, una casa prefabricada que en 1850 llegó por barco tras doblar el cabo de Hornos. Hoy alberga un museo y es el punto de partida de las visitas guiadas a pie por el barrio.
 - **Horton Plaza Park** (Broadway con Fourth): esta plaza, situada en el límite norte del barrio, acoge la restaurada Broadway Fountain.
-- **Petco Park**: el estadio de béisbol de los Padres se encuentra a una manzana al este del extremo sur de la Fifth Avenue.
+- **Petco Park**: el estadio de béisbol de los Padres se encuentra a dos manzanas al este del extremo sur de la Fifth Avenue.
 - **Convention Center y paseo marítimo**: quedan al sur, al otro lado de Harbor Drive. Caminando un poco hacia el oeste junto a la bahía se llega al USS Midway Museum y a Seaport Village.
 
 Para recorrer la arquitectura a pie basta con una hora. Si piensa quedarse a cenar y tomar algo, cuente con dedicarle buena parte de la noche.

@@ -50,7 +50,7 @@ updatedDate: '2027-01-01'
 
 Three glasshouses mark out the garden's history. The Palm House dates from 1877. It was prefabricated in Germany and shipped out in pieces, and today it holds dry-climate plants from Madagascar under white-painted iron and old glass.
 
-A short walk further on, the Bicentennial Conservatory opened in 1989. Its low, curved glass shell covers a tropical rainforest with raised walkways, and misting systems keep the air humid inside. The Amazon Waterlily Pavilion is the smallest of the three. Its pond holds *Victoria* waterlilies, whose leaves can grow wider than a café table.
+A short walk further on, the Bicentennial Conservatory opened in 1989. Its tall, curved glass shell covers temperate rainforest plants, with raised walkways, and misting systems keep the air humid inside. The Amazon Waterlily Pavilion is the smallest of the three. Its pond holds *Victoria* waterlilies, whose leaves can grow wider than a café table.
 
 ## Beds, lawns and one very old pine
 

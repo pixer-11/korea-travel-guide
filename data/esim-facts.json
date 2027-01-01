@@ -182,10 +182,10 @@
     "name": "Indonesia",
     "carriers": [
       "Telkomsel",
-      "XL Axiata",
-      "Indosat Ooredoo Hutchison"
+      "Indosat Ooredoo Hutchison",
+      "XLSmart (XL, Axis, Smartfren)"
     ],
-    "intro": "Indonesia's three main networks are Telkomsel, XL Axiata and Indosat. Which one your eSIM uses matters more here than almost anywhere else. The further you travel from Java and Bali, the greater Telkomsel's lead in coverage.",
+    "intro": "Indonesia's three main operators are Telkomsel, Indosat and XLSmart, which runs the XL, Axis and Smartfren brands. Which one your eSIM uses matters more here than almost anywhere else. The further you travel from Java and Bali, the greater Telkomsel's lead in coverage.",
     "coverage": "Jakarta, southern Bali and the main cities of Java are well covered. Elsewhere in the archipelago, coverage is sparse. Signal can disappear entirely along Nusa Penida's cliffs, on Komodo boat routes, in rural Lombok and anywhere in eastern Indonesia. Telkomsel holds a signal the longest, which is why locals in remote areas use it.",
     "tips": [
       "Going beyond Bali and Java? Look for a plan that uses Telkomsel's network. On the outer islands, your choice of network can determine whether you get any signal at all, regardless of speed.",
@@ -215,9 +215,10 @@
     "carriers": [
       "Reliance Jio",
       "Airtel",
-      "Vi (Vodafone Idea)"
+      "Vi (Vodafone Idea)",
+      "BSNL"
     ],
-    "intro": "India has three mobile networks. Of the three, Reliance Jio and Airtel are well ahead of Vi on coverage and speed. Foreign visitors buying a local SIM have to fill out passport paperwork and wait for activation. Buying a travel eSIM before the trip saves you both steps.",
+    "intro": "India has three big private mobile networks, Reliance Jio, Airtel and Vi, alongside the state-owned BSNL. Jio and Airtel are well ahead of Vi on coverage and speed. Foreign visitors buying a local SIM have to fill out passport paperwork and wait for activation. Buying a travel eSIM before the trip saves you both steps.",
     "coverage": "Jio and Airtel have strong coverage in cities and towns, and signal holds along most of the rail corridors between them. Coverage thins out on every network in remote Himalayan valleys (Ladakh, Spiti), on desert stretches of Rajasthan and in the interior of the tribal belt. In a few sensitive border regions, connectivity is restricted for everyone.",
     "tips": [
       "Choose a plan that uses Jio or Airtel if you can. Once you leave the major cities, the gap in Vi's coverage becomes clear.",
@@ -230,9 +231,10 @@
     "name": "Philippines",
     "carriers": [
       "Globe",
-      "Smart"
+      "Smart",
+      "DITO"
     ],
-    "intro": "Globe and Smart are the two mobile networks serving the Philippines' 7,000 islands. Both work well in Manila, Cebu and the major tourist hubs. Elsewhere in the archipelago, the stronger network varies from island to island, so neither is best everywhere.",
+    "intro": "Three mobile networks serve the Philippines' 7,000 islands: Globe, Smart and DITO, which started up in 2021. Globe and Smart both work well in Manila, Cebu and the major tourist hubs. Elsewhere in the archipelago, the stronger network varies from island to island, so neither is best everywhere.",
     "coverage": "Metro Manila, Cebu City, Boracay, El Nido town and Siargao's main strip are all workable. Between islands and away from town centers, coverage drops quickly: ferry crossings, remote beaches and inland barangays can be dead air, and storms genuinely take towers down for days.",
     "tips": [
       "Expect to be offline when island hopping. There's no signal on boats, sandbars or lagoons, so take screenshots of your bookings and download maps the night before.",
@@ -262,9 +264,10 @@
     "carriers": [
       "Singtel",
       "StarHub",
-      "M1"
+      "M1",
+      "Simba"
     ],
-    "intro": "Singapore is one of the world's most connected cities, with full coverage from all three networks, Singtel, StarHub and M1. Every travel eSIM works well here, so you can choose based on how much data you want without worrying about coverage.",
+    "intro": "Singapore is one of the world's most connected cities, with full coverage from Singtel, StarHub and M1, plus a smaller fourth network, Simba. Every travel eSIM works well here, so you can choose based on how much data you want without worrying about coverage.",
     "coverage": "Coverage is total: you get a full-speed signal in the MRT tunnels, in mall basements, on Sentosa's beaches and everywhere else on the island. There are no weak spots to plan around.",
     "tips": [
       "A small data plan goes a long way in Singapore. The city is dense, distances are short and free WiFi is everywhere in malls, hotels and the airport. You'll mostly need mobile data in transit.",
@@ -395,10 +398,9 @@
     "name": "Macau",
     "carriers": [
       "CTM",
-      "3 Macau",
       "China Telecom (Macau)"
     ],
-    "intro": "Macau has three mobile networks: CTM, 3 Macau (Hutchison) and China Telecom (Macau). It is its own telecom market, separate from both Hong Kong and mainland China, so the thing to check before you buy is whether a regional plan names Macau at all: many Hong Kong and China plans stop at the border.",
+    "intro": "Macau has two mobile networks, CTM and China Telecom (Macau); a third, 3 Macau, closed in December 2026. It is its own telecom market, separate from both Hong Kong and mainland China, so the thing to check before you buy is whether a regional plan names Macau at all: many Hong Kong and China plans stop at the border.",
     "coverage": "The whole territory is small: the peninsula, Taipa, Cotai and Coloane together are a short bus or taxi ride end to end, and the networks serve all of it. Free public WiFi runs under the FreeWiFi.MO name, so a modest data plan covers a typical stay.",
     "tips": [
       "If you arrive on the ferry or bridge bus from Hong Kong, confirm your eSIM covers Macau separately: a Hong Kong-only plan leaves you offline the moment you land.",
@@ -412,9 +414,10 @@
       "Mobicom",
       "Unitel",
       "Skytel",
-      "G-Mobile"
+      "G-Mobile",
+      "Ondo"
     ],
-    "intro": "Mongolia has four mobile networks: Mobicom, Unitel, Skytel and G-Mobile. Mobicom and Unitel both sell tourist data packages as an eSIM straight from their own websites (Mobicom calls it Tourist, Unitel calls it Tour SIM), so you can be connected before you land. A travel eSIM from an international seller rides on these same networks; check which one it names before you buy.",
+    "intro": "Mongolia has five mobile networks: Mobicom, Unitel, Skytel, G-Mobile and Ondo, the newest, set up in 2021. Mobicom and Unitel both sell tourist data packages as an eSIM straight from their own websites (Mobicom calls it Tourist, Unitel calls it Tour SIM), so you can be connected before you land. A travel eSIM from an international seller rides on these same networks; check which one it names before you buy.",
     "coverage": "Signal is strongest in Ulaanbaatar and the towns. Mobicom states that its 4G reaches all 21 provinces and all 330 soum (district) centres; away from those settlements coverage is thinner and depends on the network, so plan for stretches without signal on long drives across the steppe or the Gobi.",
     "tips": [
       "Mobicom's Tourist number is data only: it cannot make or receive calls apart from Mobicom's own help line, 2222, which has English support. If you need a phone number for drivers or guesthouses, choose a plan that includes calls.",

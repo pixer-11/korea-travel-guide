@@ -58,13 +58,13 @@ faq:
   - q: What's the best time of day to avoid crowds?
     a: Weekdays from 7am onward are consistently quiet. On weekends, the calmest window is after 9pm; busiest is 9am–7pm on Saturdays and Sundays.
   - q: How do I get to Incheon Grand Park without a car?
-    a: Take Incheon Subway Line 2 to Incheon Grand Park Station, which exits close to the main entrance. Taxis are also affordable from nearby Incheon neighborhoods.
+    a: Take Incheon Subway Line 2 to Incheon Grand Park Station, which exits close to the south gate. Taxis are also affordable from nearby Incheon neighborhoods.
   - q: How long should I plan to spend there?
     a: Two hours covers a solid loop of the zoo and botanical garden. The zoo, botanical garden and Future Environment Hall close on Mondays. Half a day lets you add the hillside hiking trails and a full walk around the lake.
   - q: Is it worth visiting outside spring and autumn?
     a: Yes, though spring blossoms and autumn foliage are the visual highlights. Summer is hot with limited shade, so mornings are best in July and August.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ It's not one attraction but several stitched together: a zoo, a botanical garden
 
 ## Getting there
 
-The park sits at 236 Munemi-ro in Namdong-gu, on the southeastern edge of Incheon. It's most easily reached via Incheon Grand Park Station on Incheon Subway Line 2, which lets you out close to the main entrance.
+The park sits at 236 Munemi-ro in Namdong-gu, on the southeastern edge of Incheon. It's most easily reached via Incheon Grand Park Station on Incheon Subway Line 2, which lets you out close to the south gate.
 
 From central Incheon or Seoul, factor in a transfer if you're coming from further out on Line 1 or connecting from AREX. Taxis from nearby neighborhoods are cheap and simple if you're carrying kids or gear.
 

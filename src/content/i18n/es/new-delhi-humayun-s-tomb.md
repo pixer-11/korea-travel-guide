@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-humayun-s-tomb
-srcHash: 'c0bd4f14e0f5'
+srcHash: '9d0fa417ee77'
 title: 'Tumba de Humayun: Guía de viaje de Nueva Delhi'
 description: 'La Tumba de Humayun es uno de los grandes monumentos mogoles de Delhi: la precursora en arenisca roja del Taj Mahal, situada en un jardín amurallado de estilo persa junto a Mathura Road, en Nizamuddin.'
 quickAnswer: 'La Tumba de Humayun es uno de los grandes monumentos mogoles de Delhi: la precursora en arenisca roja del Taj Mahal, situada en un jardín amurallado de estilo persa junto a Mathura Road, en Nizamuddin. Es muy popular, así que procura llegar a la hora de apertura en un día de semana para evitar los autobuses turísticos y el calor del mediodía. Reserva entre 1,5 y 2 horas y combina la visita con la cercana Nizamuddin Dargah o con Sunder Nursery para aprovechar mejor la media jornada. Del 4 de diciembre de 2026 al 21 de marzo de 2027 necesitas un pase de la Bienal de la India para entrar.'
@@ -22,11 +22,11 @@ faq:
 
 Rodeas la casa de guardia de arenisca y la tumba simplemente aparece ante ti, enmarcada por un largo estanque reflectante, simétrica y enorme, con su cúpula de mármol blanco que capta la luz de forma distinta según la hora. Construida en 1572 para el emperador mogol Humayun, es la estructura que los historiadores de la arquitectura señalan como el modelo directo del Taj Mahal: la doble cúpula, el jardín *charbagh* dividido en cuadrantes por canales de agua, la plataforma elevada que subes antes de que el edificio revele toda su escala.
 
-No tiene los incrustados de mármol ni las multitudes dentro de multitudes de Agra, pero comparte la misma esencia, y puedes acercarte y tocar con la mano la arenisca roja, todavía cálida por el sol.
+Comparte la misma esencia que el Taj Mahal, con sus propias incrustaciones de mármol y piedra en motivos geométricos y arabescos y sin las multitudes dentro de multitudes de Agra, y puedes acercarte y tocar con la mano la arenisca roja, todavía cálida por el sol.
 
 ## Cómo llegar
 
-La tumba se encuentra en Mathura Road, en la zona de Nizamuddin East, frente al complejo de santuarios medievales de Hazrat Nizamuddin Dargah. La estación de metro más cercana es Jawaharlal Nehru Stadium, en la Línea Violeta, a unos 15–20 minutos caminando; también puedes tomar un auto-rickshaw desde JLN Stadium o Nizamuddin, que te llevará en pocos minutos por una tarifa pequeña.
+La tumba se encuentra en Mathura Road, en la zona de Nizamuddin East, frente al complejo de santuarios medievales de Hazrat Nizamuddin Dargah. En metro, una opción es Jawaharlal Nehru Stadium, en la Línea Violeta, a unos 15–20 minutos caminando; también puedes tomar un auto-rickshaw desde JLN Stadium o Nizamuddin, que te llevará en pocos minutos por una tarifa pequeña. La estación Sarai Kale Khan-Nizamuddin, de la Línea Rosa, está más cerca en línea recta.
 
 La estación de tren Nizamuddin Railway Station, en la línea de trenes suburbanos, está aún más cerca si viajas en tren. La mayoría de los visitantes llega en taxi solicitado por aplicación o en auto-rickshaw por el lado de Mathura Road, frente a la Nizamuddin Dargah.
 

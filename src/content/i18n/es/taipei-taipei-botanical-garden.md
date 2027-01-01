@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-taipei-botanical-garden
-srcHash: 'babfeaa3c977'
+srcHash: '0066b4443ffa'
 title: 'Jardín Botánico de Taipéi: Guía de viaje (4,6★)'
 description: 'El Jardín Botánico de Taipéi es un refugio al aire libre y gratuito en el distrito de Zhongzheng, cuyo acceso principal está cerca de la estación de Xiaonanmen (línea Songshan-Xindian del metro) y que abre todos los días de 5:30 a 21:00. 4,6★ (12.224 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Botánico de Taipéi es un refugio al aire libre y gratuito en el distrito de Zhongzheng. Conviene entrar por la zona cercana a la estación de Xiaonanmen (línea Songshan-Xindian del metro) y abre todos los días de 5:30 a 21:00. Entre semana, después de las 18:00, es el momento más tranquilo; los fines de semana el ajetreo se mantiene de 9:00 a 18:00, así que conviene ir a primera hora. Basta con 45 a 90 minutos para recorrer los estanques de lotos y el Jardín de Hierbas, ya sea antes o después de visitar el Museo Nacional de Historia, que está justo al lado.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 45 minutos y una hora y media, tiempo suficiente para recorrer el estanque de lotos, el Jardín de Helechos y el Jardín de Hierbas.
   - q: ¿Qué hay cerca?
-    a: El Museo Nacional de Historia y el parque Nanmen están justo al lado del jardín, lo que facilita combinarlo con una visita al museo.
+    a: El Museo Nacional de Historia está justo al lado del jardín, así que es fácil combinar ambos, y el parque Nanmen queda a un corto paseo hacia el este.
 ---
 
 ## Por qué ir
@@ -24,7 +24,7 @@ La tranquilidad se percibe apenas se sale de la carretera Nanhai (Nanhai Road). 
 
 ## Cómo llegar
 
-El jardín se encuentra en el distrito de Zhongzheng, en el número 53 de la carretera Nanhai (Nanhai Road), encajado entre el Museo Nacional de Historia y los propios edificios del herbario del Jardín Botánico de Taipéi. La estación de metro más cercana es Xiaonanmen, en la línea Songshan-Xindian, a cinco minutos a pie.
+El jardín se encuentra en el distrito de Zhongzheng, en el número 53 de la carretera Nanhai (Nanhai Road), al lado del Museo Nacional de Historia; dentro del jardín hay un herbario histórico. La estación de metro más cercana es Xiaonanmen, en la línea Songshan-Xindian, a cinco minutos a pie.
 
 Si se viene desde Ximending o desde la zona de la estación principal, resulta fácil sumarlo a una mañana de museos: tanto la sede de Nanmen Park del Museo Nacional de Taiwán como el Edificio de la Oficina Presidencial están a poca distancia caminando.
 

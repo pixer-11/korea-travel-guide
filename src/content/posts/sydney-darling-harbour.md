@@ -45,7 +45,7 @@ faq:
     a: "Chinatown and Haymarket are just south. Barangaroo and The Rocks are to the north. The Sydney Fish Market is a walk across Pyrmont Bridge and up through Pyrmont."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 Cockle Bay is a narrow finger of water, and Darling Harbour wraps around it in a horseshoe of promenades. At the northern end, Pyrmont Bridge, built largely of timber, crosses it. On one side stand the glass towers of the CBD. On the other is Pyrmont, where the Australian National Maritime Museum's sweeping white roof sits over a line of moored warships. You can walk the whole loop in under an hour, but most visitors stay much longer.
@@ -63,7 +63,7 @@ The main sights cluster so closely that you can link them on foot:
 - **Pyrmont Bridge**: a swing bridge opened in 1902, now for pedestrians and cyclists only. Its central span still swings open to let tall masts through.
 - **SEA LIFE Sydney Aquarium** and **WILD LIFE Sydney Zoo**: side by side on the eastern (city) shore. The zoo is a compact indoor way to see koalas and kangaroos without leaving the CBD.
 - **Australian National Maritime Museum**: on the Pyrmont shore. Its outdoor fleet includes the destroyer HMAS *Vampire* and the submarine HMAS *Onslow*.
-- **Chinese Garden of Friendship**: at the southern end. It was a 1988 gift from Sydney's sister province of Guangdong, with pavilions, rockeries and a carp-filled lake behind high walls.
+- **Chinese Garden of Friendship**: at the southern end. It opened in 1988 as a joint project between New South Wales and China's Guangdong province, with pavilions, rockeries and a carp-filled lake behind high walls.
 - **Darling Quarter and Tumbalong Park**: lawns, water play and one of the city's biggest free playgrounds. Families spend whole afternoons here.
 
 ## Getting there without the car park fees
