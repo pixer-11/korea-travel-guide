@@ -27,7 +27,7 @@ place:
   rating: 4.6
   userRatingsTotal: 4608
   googleMapsUrl: https://maps.google.com/?cid=3050184607538753174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-  businessStatus: OPERATIONAL
+  businessStatus: CLOSED_TEMPORARILY
   lat: 39.952717799999995
   lng: -75.14243909999999
   hoursOmitted: Hours change with the season, see the guide
@@ -47,8 +47,9 @@ faq:
   - q: Where can I find admission and tour prices?
     a: Current admission and guided tour details are posted on the Elfreth's Alley Museum official website and at the museum house itself.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2027-01-01'
+heldReason: closed
 ---
 
 ## A street people still live on
