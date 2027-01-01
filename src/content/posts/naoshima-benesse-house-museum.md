@@ -84,7 +84,7 @@ Kusama's *Pumpkin* sits at the end of a narrow pier jutting into the bay. It is 
 
 The pier is open to the elements, so the view behind it changes with the tide and light. Groups tend to bunch here, and people queue loosely for a clear photo. Wait your turn at the base of the pier, then step out.
 
-Waves can wash the pier in rough weather, and the pumpkin has been removed for repairs before. If it matters to you, check the official news page before you travel.
+Waves can wash the pier in rough weather, so the pumpkin is taken off display when a storm is forecast, and it has been removed for repairs before. If it matters to you, check the official news page before you travel.
 
 ## Late hours, quieter galleries
 

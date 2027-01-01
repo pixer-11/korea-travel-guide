@@ -75,7 +75,7 @@ faq:
     a: "Yes. Pedestrian tunnels lead under the Großer Stern roundabout to the base. From there, more than 280 steps climb to a viewing platform below the golden Victoria statue. There's no lift, and the entry price is posted at the entrance."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 ## A forest with a traffic circle in the middle
 
@@ -90,7 +90,7 @@ The name means "animal garden". For centuries this was a royal hunting ground fo
 The park covers more than 200 hectares, so where you enter shapes the whole visit. Choose by what you want to see first:
 
 - **East side:** U5 or S-Bahn to Brandenburger Tor. You come out by the Brandenburg Gate, with the Reichstag just to the north.
-- **Centre:** S-Bahn to Tiergarten or Bellevue (lines S3, S5, S7 and S9). Both drop you close to the Victory Column.
+- **Centre:** S-Bahn to Tiergarten or Bellevue (lines S3, S5, S7 and S9). Both drop you close to the Victory Column. From 11 June to 2 September 2027 no S-Bahn trains are due to run between Friedrichstraße and Tiergarten because of track work.
 - **Southwest:** Zoologischer Garten station, which serves U-Bahn, S-Bahn and regional trains. It puts you beside the Berlin Zoo and near the Neuer See.
 - **Bus 100:** this sightseeing-friendly line runs between Zoo and Alexanderplatz and stops at the Großer Stern.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kumamoto-kumamoto-castle
-srcHash: '05094032982c'
+srcHash: '45cda06d4e17'
 title: 'Castillo de Kumamoto: Guía de viaje (4,5★)'
 description: 'El Castillo de Kumamoto, en el distrito de Chuo, en la ciudad de Kumamoto, es una fortaleza reconstruida de 1607 situada en lo alto de una colina, con un museo de historia dentro de su torre principal, y es uno de los tres grandes castillos de Japón. 4,5★ (26.107 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Castillo de Kumamoto, en el distrito de Chuo, en la ciudad de Kumamoto, es una fortaleza reconstruida de 1607 situada en lo alto de una colina, con un museo de historia dentro de su torre principal, y es uno de los tres grandes castillos de Japón. Abre de 9:00 a 17:00, con último acceso a las 16:00. Los días entre semana son los más tranquilos. Los fines de semana hay mucha gente entre las 10:00 y las 16:00. Conviene reservar unas dos horas, o más si se dedica tiempo a recorrer Sakuranobaba Josaien, la calle comercial situada a sus pies.
@@ -56,6 +56,6 @@ El Castillo de Kumamoto es uno de los lugares más visitados de la región, así
 - Es recomendable comprar las entradas en las máquinas de la puerta o por internet con antelación para evitar la fila de la taquilla
 - Tanto el efectivo como las tarjetas IC de transporte (Suica, ICOCA) funcionan en las taquillas y en la mayoría de las tiendas de Josaien
 - Es aconsejable llevar calzado adecuado, ya que el camino de acceso tiene piedras irregulares y la torre cuenta con varias escaleras
-- Entre semana solo se puede entrar por la Puerta Sur, del lado de Sakuranobaba Josaien. La Puerta Norte abre los fines de semana y los días festivos
+- Entre semana solo se puede entrar por la Puerta Sur, del lado de Sakuranobaba Josaien. La Puerta Norte abre los fines de semana y los días festivos, pero está cerrada del 12 de enero al 19 de marzo de 2027 por obras en las murallas
 
 El error más común entre los turistas es tratar esta visita como una simple parada rápida para fotos. Vale la pena dedicar tiempo a las plantas del museo, en particular a las exhibiciones sobre la recuperación tras el terremoto, que son precisamente lo que distingue a este castillo de una simple postal.

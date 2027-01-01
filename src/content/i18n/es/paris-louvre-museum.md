@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-louvre-museum
-srcHash: 'b4da9d85cf5a'
+srcHash: 'ee55e315782d'
 title: 'Museo del Louvre: guía de viaje de París'
 description: Ve justo a la apertura (9am) un miércoles o viernes, cuando el museo permanece abierto hasta las 9pm y las multitudes se reducen notablemente tras el ajetreo de 12pm a 5pm.
 quickAnswer: Ve justo a la apertura (9am) un miércoles o viernes, cuando el museo permanece abierto hasta las 9pm y las multitudes se reducen notablemente tras el ajetreo de 12pm a 5pm. Entra por la Pirámide o, mejor aún, por la entrada subterránea del Carrousel du Louvre (Metro Palais-Royal–Musée du Louvre, Línea 1) para evitar la cola en superficie. Reserva medio día si quieres ver bien lo más destacado, o un día completo si prefieres pasear con calma.
@@ -36,7 +36,7 @@ Si prefieres llegar caminando a la luz del día, los jardines de Palais-Royal, j
 
 Nadie ve el Louvre en una sola visita: acepta eso desde el principio. Elige dos o tres puntos clave y deja que el resto sea un extra. La Mona Lisa y la Victoria Alada de Samotracia, iluminada dramáticamente en lo alto de la escalera Daru, son las dos piezas que atraen a las multitudes, así que consíguelas temprano. A partir de ahí, las pinturas francesas del ala Denon (*La balsa de la Medusa* de Géricault, *La consagración de Napoleón* de David) están cerca entre sí y son fáciles de enlazar en una sola ruta.
 
-Si buscas salas más tranquilas, las de antigüedades de Oriente Próximo de las alas Richelieu y Sully reciben muchos menos visitantes y merecen igualmente la pena. Las galerías de arte islámico están cerradas por reformas y aún no se ha anunciado la fecha de reapertura.
+Si buscas salas más tranquilas, las de antigüedades de Oriente Próximo de las alas Richelieu y Sully reciben muchos menos visitantes y merecen igualmente la pena. Las galerías de arte islámico y de antigüedades romanas están cerradas por reformas y aún no se ha anunciado la fecha de reapertura; la Galería Campana y la Galería Médicis también están cerradas. La web del museo indica qué salas abren cada día, así que conviene consultarla si hay alguna imprescindible.
 
 ## Cuándo ir
 

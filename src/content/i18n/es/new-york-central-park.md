@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-central-park
-srcHash: '48e515576321'
+srcHash: '0c6551ffc6a4'
 title: 'Central Park: Guía de viaje de Nueva York (4.8★)'
 description: Central Park está abierto todos los días de 6am a 1am, y el tramo más tranquilo para recorrerlo es temprano —entre las 7am y las 11am, aproximadamente, en días de semana— antes de que la vía circular se llene de corredores, grupos turísticos y mantas de picnic. 4.8★ (304,647 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Central Park está abierto todos los días de 6am a 1am, y el tramo más tranquilo para recorrerlo es temprano —entre las 7am y las 11am, aproximadamente, en días de semana— antes de que la vía circular se llene de corredores, grupos turísticos y mantas de picnic. Entra cerca de la calle 72 (72nd Street) por el West Side o el East Side para llegar a Bethesda Terrace, el Mall y el Lake en una caminata de 20 minutos. Evita las tardes de fin de semana entre las 12pm y las 7pm, cuando el parque está en su momento más concurrido.
@@ -42,7 +42,7 @@ Los niños se sienten atraídos por el carrusel de 1908 y el Central Park Zoo, c
 
 ## Cuándo ir
 
-Dado el horario del parque, de 6am a 1am, una visita temprano por la mañana —digamos, de 7 a 9am— te permite disfrutar del Ramble y del Mall en compañía de corredores y personas paseando a sus perros en lugar de multitudes, y la luz entre los árboles está en su mejor momento. Los fines de semana, el tramo más concurrido va de mediodía a las 7pm, cuando el Sheep Meadow se llena de mantas de picnic y los senderos cerca de Bethesda Terrace se congestionan con grupos turísticos; si puedes, ajusta tu visita de fin de semana para antes de las 11am o después de la cena.
+Dado el horario del parque, de 6am a 1am, una visita temprano por la mañana —digamos, de 7 a 9am— te permite disfrutar del Ramble y del Mall en compañía de corredores y personas paseando a sus perros en lugar de multitudes, y la luz entre los árboles está en su mejor momento. Los fines de semana, el tramo más concurrido va de mediodía a las 7pm, cuando el Sheep Meadow se llena de mantas de picnic y los senderos cerca de Bethesda Terrace se congestionan con grupos turísticos; si puedes, ajusta tu visita de fin de semana para antes de las 11am o después de la cena. El Sheep Meadow cierra en invierno y vuelve a abrir en primavera.
 
 La primavera (con los cerezos en flor cerca del Reservoir) y el otoño (con el follaje a lo largo del Mall) son las temporadas más fotografiadas, pero las noches de verano traen las funciones gratuitas de Shakespeare in the Park, y Central Park está en su momento más vivo —aunque también más concurrido— durante las horas de luz.
 

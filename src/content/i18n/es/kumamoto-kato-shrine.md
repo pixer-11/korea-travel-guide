@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kumamoto-kato-shrine
-srcHash: '8997b9f16bea'
+srcHash: '5ace1a2cbb24'
 title: 'Santuario Katō: Guía de viaje de Kumamoto (4.3★)'
 description: 'Dentro de los antiguos terrenos del castillo, en pleno centro de Kumamoto, el Santuario Katō está dedicado al daimyō Katō Kiyomasa y ofrece una de las mejores vistas frontales de la torre reconstruida del Castillo de Kumamoto. 4.3★ (3.377 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dentro de los antiguos terrenos del castillo, en pleno centro de Kumamoto, el Santuario Katō está dedicado al daimyō Katō Kiyomasa y ofrece una de las mejores vistas frontales de la torre reconstruida del Castillo de Kumamoto. El recinto nunca cierra y la oficina y el puesto de amuletos suelen abrir de 8:00 a 17:00. Conviene ir a las 8:00 o entre semana para evitar las aglomeraciones del fin de semana, que empiezan a las 10:00.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo sin aglomeraciones?
     a: Entre semana, el ambiente se mantiene tranquilo de 8:00 a 17:00. Los fines de semana, la hora más tranquila es de 8:00 a 9:00, antes de que empiece a llegar más gente a partir de las 10:00.
   - q: ¿Cómo se llega al Santuario Katō?
-    a: Se puede tomar el tranvía municipal de Kumamoto (Kumamoto City Tram) hasta la parada Kumamotojōmae/Shiyakusho-mae y caminar unos 10 minutos cuesta arriba hasta los terrenos del castillo, o bien tomar un taxi desde la estación JR Kumamoto, con un trayecto de unos 15 minutos.
+    a: Se puede tomar el tranvía municipal de Kumamoto (Kumamoto City Tram) hasta la parada Kumamotojōmae/Shiyakusho-mae y caminar unos 10 minutos cuesta arriba hasta los terrenos del castillo, o bien tomar un taxi desde la estación JR Kumamoto, con un trayecto de unos 15 minutos. El camino que va del aparcamiento Ninomaru del castillo al santuario está cerrado del 12 de enero al 19 de marzo de 2027 por obras en las murallas.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 20 y 30 minutos en el santuario propiamente dicho, aunque muchos aprovechan para combinarlo con un paseo más largo por los terrenos que rodean el Castillo de Kumamoto.
   - q: ¿Tiene costo la entrada?

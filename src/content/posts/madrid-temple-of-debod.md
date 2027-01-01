@@ -68,32 +68,18 @@ quickAnswer: >-
   but try to arrive before the 3pm–8pm weekend crush sets in.
 faq:
   - q: Is the Temple of Debod free to visit?
-    a: >-
-      Yes, both inside and out. The gardens, pools and terrace are open at any
-      time. The interior opens Tuesday to Sunday and on public holidays from
-      10am to 8pm, or until 7pm from 15 June to 15 September. It takes 30 people
-      at a time for up to 30 minutes, and the city recommends booking ahead. It
-      is closed on Mondays, 1 and 6 January, 1 May and 24, 25 and 31 December.
+    a: Yes, both inside and out. The gardens, pools and terrace are open at any time. The interior opens Tuesday to Sunday and on public holidays from 10am to 8pm, or until 7pm from 15 June to 15 September. It takes 30 people at a time for up to 30 minutes, and the city recommends booking ahead. It is closed on Mondays, 1 and 6 January, 1 May and 24, 25 and 31 December. The rooms on the upper floor are closed from 25 January to 22 February 2027 for roof repairs.
   - q: What's the best time of day to see it?
-    a: >-
-      Sunset is the classic time, when the sandstone glows and you get panoramic
-      views over the Manzanares valley. For fewer crowds, go right at opening,
-      10am, especially on a weekday.
+    a: Sunset is the classic time, when the sandstone glows and you get panoramic views over the Manzanares valley. For fewer crowds, go right at opening, 10am, especially on a weekday.
   - q: When should I avoid visiting?
-    a: >-
-      Weekend afternoons from 3pm to 8pm are the busiest stretch, so if you want
-      a calmer visit, come earlier in the day or on a weekday.
+    a: Weekend afternoons from 3pm to 8pm are the busiest stretch, so if you want a calmer visit, come earlier in the day or on a weekday.
   - q: How do I get there by metro?
-    a: >-
-      Take Line 3 or 10 to Plaza de España, or Line 6, 10, or R to Príncipe Pío,
-      then walk 10 minutes through Parque del Oeste.
+    a: Take Line 3 or 10 to Plaza de España, or Line 6, 10, or R to Príncipe Pío, then walk 10 minutes through Parque del Oeste.
   - q: How long should I plan for the visit?
-    a: >-
-      About 20–30 minutes to see the temple and terrace, plus another 20 minutes
-      if you go into the small on-site museum.
+    a: About 20–30 minutes to see the temple and terrace, plus another 20 minutes if you go into the small on-site museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 

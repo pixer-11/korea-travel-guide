@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naoshima-benesse-house-museum
-srcHash: '228ab6a74c60'
+srcHash: '46dc10e57f18'
 title: 'Benesse House Museum: guía de viaje de Naoshima (4.3★)'
 description: 'En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando, a un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so y a unos veinte minutos en autobús o bicicleta del puerto de Miyanoura. 4.3★ (2,684 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando. Se llega con un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so, y desde el puerto de Miyanoura se tarda unos veinte minutos en autobús o en bicicleta. Normalmente abre todos los días de 8am–9pm, lo que lo convierte en el gran museo de Naoshima más fácil de encajar entre los horarios del ferri. Conviene reservar entre una y dos horas para el interior, además del tiempo necesario para recorrer las obras al aire libre junto a la costa. Cierra por mantenimiento del 12 al 18 de enero de 2027.
@@ -43,7 +43,7 @@ La *Pumpkin* de Kusama ocupa el extremo de un estrecho muelle que se adentra en 
 
 Al estar el muelle a la intemperie, el paisaje que sirve de fondo varía según la marea y la luz. Los grupos suelen aglomerarse aquí, y la gente forma una cola más o menos ordenada para conseguir una foto despejada. Lo correcto es esperar el turno al pie del muelle y avanzar después.
 
-Con mal tiempo, las olas pueden barrer el muelle, y en alguna ocasión la calabaza se ha retirado para repararla. Si verla es importante para usted, consulte la página oficial de noticias antes del viaje.
+Con mal tiempo, las olas pueden barrer el muelle, así que la calabaza se retira cuando se anuncian temporales, y en alguna ocasión también se ha retirado para repararla. Si verla es importante para usted, consulte la página oficial de noticias antes del viaje.
 
 ## Horario amplio y salas más tranquilas
 

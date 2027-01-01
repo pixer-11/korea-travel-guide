@@ -73,7 +73,7 @@ It's a hidden gem less for being unknown, plenty of tour groups pass through, an
 
 ## Getting there
 
-The quarter has its own metro stop, Vieux Lyon (Line D), which drops you right at the edge of Place Saint-Jean. Alternatively, cross the Saône on foot from Presqu'île via the Pont Bonaparte or Passerelle du Palais de Justice, a five-minute walk from Bellecour. If you're coming down from Fourvière hill, take the funicular to the Vieux Lyon metro station. The walk up takes about 20–25 minutes via the Montée du Gourguillon or the Jardin du Rosaire path.
+The quarter has its own metro stop, Vieux Lyon (Line D), which drops you right at the edge of Place Saint-Jean. Alternatively, cross the Saône on foot from Presqu'île via the Pont Bonaparte or Passerelle du Palais de Justice, a five-minute walk from Bellecour. If you're coming down from Fourvière hill, take the funicular to the Vieux Lyon metro station. The walk up takes about 20–25 minutes via the Montée du Gourguillon or the Jardin du Rosaire path. The northern part of that garden is closed for restoration until July 2027, and signs on site show what is closed.
 
 ## What to see and do
 

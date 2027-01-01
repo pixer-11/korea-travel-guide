@@ -78,7 +78,7 @@ faq:
     a: Yes. In the busiest weeks, such as the Christmas holidays, nobody gets in without a reservation. At other times you can try without one, but the museum admits at most 30,000 people a day and the walk-up line can be long.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 You feel the scale of the place before you see a single painting. The glass Pyramid sits in the middle of the Cour Napoléon like a diamond dropped into a stone courtyard, and once you're through security and down the escalator into the Carrousel du Louvre, the sheer size of the building starts to sink in, three wings, Sully, Denon and Richelieu, wrapping around a courtyard so large you could lose an afternoon just walking its perimeter.
 
@@ -96,7 +96,7 @@ The closest stop is Palais-Royal–Musée du Louvre on Métro Line 1 (also serve
 
 Nobody sees the Louvre in one visit, accept that going in. Pick two or three anchors and let the rest be a bonus. The Mona Lisa and the Winged Victory of Samothrace, dramatically lit at the top of the Daru staircase, are the two pieces that pull the crowds, so see them early. From there, the Denon wing's French paintings (Géricault's *The Raft of the Medusa*, David's *The Coronation of Napoleon*) are close together and easy to string into one route.
 
-If you want quieter rooms, the Near Eastern antiquities in the Richelieu and Sully wings see a fraction of the foot traffic and are just as rewarding. The Islamic art galleries are closed for renovation, with no reopening date announced.
+If you want quieter rooms, the Near Eastern antiquities in the Richelieu and Sully wings see a fraction of the foot traffic and are just as rewarding. The Islamic art and Roman antiquities galleries are closed for renovation, with no reopening date announced, and the Galerie Campana and the Galerie Médicis are closed too. The museum's website lists which galleries are open each day, so check it if there's a room you don't want to miss.
 
 ## When to go
 

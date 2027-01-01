@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-tiergarten
-srcHash: '65d54adfcf39'
+srcHash: '4cc224804586'
 title: 'Tiergarten: guía de viaje de Berlín (4.6★)'
 description: 'El Tiergarten, el parque más antiguo de Berlín, es un bosque de lagos y praderas que se extiende desde la Puerta de Brandeburgo hacia el oeste, hasta Zoologischer Garten, entre los distritos de Mitte y Tiergarten, con la Columna de la Victoria en su centro. 4.6★ (24,891 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Tiergarten es el parque más antiguo de Berlín. Entre los distritos de Mitte y Tiergarten, este bosque de lagos y praderas se extiende desde la Puerta de Brandeburgo hacia el oeste hasta Zoologischer Garten, con la Columna de la Victoria en su centro. Abre las 24 horas. Los fines de semana conviene ir de 7am–9am, ya que de 10am–8pm los caminos y el césped se llenan de gente.
@@ -31,7 +31,7 @@ Su nombre significa «jardín de los animales». Durante siglos fue coto de caza
 Con más de 200 hectáreas de superficie, el punto de entrada condiciona toda la visita. Lo mejor es elegirlo en función de lo que se quiera ver primero:
 
 - **Lado este:** la U5 o el S-Bahn hasta Brandenburger Tor. Se sale junto a la Puerta de Brandeburgo, con el Reichstag justo al norte.
-- **Centro:** el S-Bahn hasta Tiergarten o Bellevue (líneas S3, S5, S7 y S9). Ambas estaciones quedan cerca de la Columna de la Victoria.
+- **Centro:** el S-Bahn hasta Tiergarten o Bellevue (líneas S3, S5, S7 y S9). Ambas estaciones quedan cerca de la Columna de la Victoria. Del 11 de junio al 2 de septiembre de 2027 está previsto que no circule el S-Bahn entre Friedrichstraße y Tiergarten por obras en las vías.
 - **Suroeste:** la estación de Zoologischer Garten, con servicio de U-Bahn, S-Bahn y trenes regionales. Está al lado del Zoológico de Berlín y cerca del Neuer See.
 - **Autobús 100:** esta línea, muy práctica para hacer turismo, circula entre Zoo y Alexanderplatz y para en el Großer Stern.
 

@@ -52,14 +52,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays stay calm from 8am to 5pm, and on weekends the hour from 8am to 9am is the quietest window before crowds build from 10am onward.
   - q: How do I get to Katō Shrine?
-    a: Take the Kumamoto City Tram to Kumamotojōmae/Shiyakusho-mae and walk about 10 minutes uphill into the castle grounds, or take a roughly 15-minute taxi from JR Kumamoto Station.
+    a: Take the Kumamoto City Tram to Kumamotojōmae/Shiyakusho-mae and walk about 10 minutes uphill into the castle grounds, or take a roughly 15-minute taxi from JR Kumamoto Station. The path from the castle's Ninomaru car park to the shrine is closed from 12 January to 19 March 2027 for stone-wall repairs.
   - q: How long should I spend there?
     a: Most visitors spend 20–30 minutes at the shrine itself, though many combine it with a longer walk through the surrounding Kumamoto Castle grounds.
   - q: Is there an admission fee?
     a: The shrine visit itself is generally free, but reaching it may involve routes connected to paid castle areas. Check current pricing at the entrance gate before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

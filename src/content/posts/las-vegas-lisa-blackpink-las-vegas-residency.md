@@ -36,9 +36,10 @@ faq:
   - q: How big is the venue?
     a: The Colosseum holds roughly 4,000 people in a fan-shaped auditorium with a very wide stage, so even the back tiers are fairly close compared with a stadium.
   - q: Where do fans usually stay?
-    a: Most stay at Caesars Palace or next door at The Cromwell, The LINQ, Paris, Horseshoe or the Bellagio, all within walking distance of the theatre.
+    a: Most stay at Caesars Palace or next door at The Vanderpump (formerly The Cromwell), The LINQ, Paris, Horseshoe or the Bellagio, all within walking distance of the theatre.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 Two nights, one room, and a few thousand seats. Lisa's Las Vegas residency was set to put the BLACKPINK rapper and dancer on the stage of The Colosseum at Caesars Palace on November 13 and 14, 2026. For fans who had only seen her in a stadium with BLACKPINK, it offered something different: a solo show in a theatre built for long-running headliners.
 
@@ -60,7 +61,7 @@ Lisa made her name as BLACKPINK's main dancer and rapper. Her solo singles "Lali
 
 Caesars Palace sits at the corner of Las Vegas Boulevard and Flamingo Road, in the middle of the Strip. The ways in:
 
-- **On foot:** the Bellagio, The LINQ, Paris and The Cromwell are all a short walk away along the Strip.
+- **On foot:** the Bellagio, The LINQ, Paris and The Vanderpump are all a short walk away along the Strip.
 - **Las Vegas Monorail:** Flamingo/Caesars Palace station is across the boulevard. It connects to the convention-centre end of the Strip and to MGM Grand at the south end.
 - **Rideshare and taxi:** Caesars has signposted pickup and drop-off areas. On show nights, demand there peaks the moment the theatre empties.
 - **Driving:** the resort has a self-parking garage and valet. Rates are posted at the garage entrances.
@@ -81,7 +82,7 @@ Payment around the resort is almost all by card or phone. Tipping is customary i
 
 Mid-November is a mild month in Las Vegas. Days are pleasantly warm and nights in the desert get cool, so a light layer is useful for the walk back. Visitors coming for a run of shows usually stay at Caesars Palace itself or at one of its neighbours, so the trip home is on foot:
 
-- The Cromwell, The LINQ and Harrah's to the north along the Strip
+- The Vanderpump, The LINQ and Harrah's to the north along the Strip
 - Paris and Horseshoe across Flamingo Road
 - The Bellagio to the south, with its fountain shows over the lake out front
 

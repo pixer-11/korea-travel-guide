@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-alexanderplatz
-srcHash: 'eaeac9c9f601'
+srcHash: 'ef8e83a6050e'
 title: 'Alexanderplatz: guía de viaje de Berlín (4.3★)'
 description: Junto a la estación de S-Bahn y U-Bahn del mismo nombre (U2, U5, U8 y varias líneas de S-Bahn), Alexanderplatz es la gran plaza abierta del distrito berlinés de Mitte. Con 4.3★ (246,456 reseñas), aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno distrito de Mitte, junto a la estación de S-Bahn y U-Bahn que lleva su nombre (U2, U5, U8 y varias líneas de S-Bahn), se extiende Alexanderplatz, la gran plaza abierta de Berlín. Bastan entre 30 y 60 minutos para ver el Reloj Mundial, la Fuente de la Amistad entre los Pueblos y las fachadas de la época de la RDA. Si reserva una franja horaria para subir a la torre de televisión, necesitará más tiempo. Desde allí, un corto paseo hacia el oeste le lleva a la iglesia de Santa María, al Ayuntamiento Rojo y a la Isla de los Museos.
@@ -57,7 +57,7 @@ A pocos pasos se encuentra la Fuente de la Amistad entre los Pueblos (Brunnen de
 La estación de Alexanderplatz es uno de los mayores nudos de transporte de la ciudad, de modo que la plaza queda bien comunicada con cualquier punto de Berlín.
 
 - **U-Bahn**: aquí paran las líneas U2, U5 y U8. La U5 discurre en línea recta hacia el oeste, bajo Unter den Linden, en dirección a la Puerta de Brandeburgo.
-- **S-Bahn**: las líneas este-oeste del viaducto elevado (S3, S5, S7, S9) enlazan con Hackescher Markt, Friedrichstraße y la Estación Central (Hauptbahnhof).
+- **S-Bahn**: las líneas este-oeste del viaducto elevado (S3, S5, S7, S9) enlazan con Hackescher Markt, Friedrichstraße y la Estación Central (Hauptbahnhof). Del 11 de junio al 2 de septiembre de 2027 está previsto que no circulen entre Friedrichstraße y Tiergarten por obras en las vías.
 - **Trenes regionales**: también paran en el viaducto. Además, varias líneas de tranvía cruzan la plaza.
 
 A pie, la Isla de los Museos queda a unos 10–15 minutos hacia el oeste por Karl-Liebknecht-Straße. Hasta Hackescher Markt, en dirección noroeste, se tarda más o menos lo mismo caminando bajo los arcos del S-Bahn o junto a ellos.

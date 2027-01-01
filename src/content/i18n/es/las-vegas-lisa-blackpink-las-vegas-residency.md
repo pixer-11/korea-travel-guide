@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-lisa-blackpink-las-vegas-residency
-srcHash: '081010f5b3b1'
+srcHash: 'd82e3d317489'
 title: 'Residencia de Lisa (BLACKPINK) en Las Vegas: fechas, entradas y recinto (Las Vegas)'
 description: La residencia de Lisa (BLACKPINK) en Las Vegas estaba programada para el 13 y el 14 de noviembre de 2026 en The Colosseum del Caesars Palace, un teatro del Strip con 4000 localidades.
 quickAnswer: Las fechas anunciadas para la residencia de Lisa (BLACKPINK) en Las Vegas eran el 13 y el 14 de noviembre de 2026. Los conciertos tendrían lugar en The Colosseum del Caesars Palace, en pleno Strip de Las Vegas. El anuncio contemplaba dos noches de conciertos en solitario en una sala de tamaño medio, no en un estadio. Los fans suelen alojarse en la zona central del Strip para llegar al casino a pie o en el monorraíl.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué capacidad tiene el recinto?
     a: En el auditorio de The Colosseum caben unas 4000 personas. Como la sala tiene forma de abanico y un escenario muy ancho, incluso las gradas del fondo quedan bastante cerca en comparación con un estadio.
   - q: ¿Dónde suelen alojarse los fans?
-    a: 'La mayoría se aloja en el propio Caesars Palace o en alguno de los hoteles vecinos: The Cromwell, The LINQ, Paris, Horseshoe o el Bellagio. Desde todos ellos se llega al teatro a pie.'
+    a: 'La mayoría se aloja en el propio Caesars Palace o en alguno de los hoteles vecinos: The Vanderpump (antes The Cromwell), The LINQ, Paris, Horseshoe o el Bellagio. Desde todos ellos se llega al teatro a pie.'
 ---
 
 Dos noches, una sola sala y apenas unos miles de butacas. Las fechas anunciadas para la residencia de Lisa en Las Vegas eran el 13 y el 14 de noviembre de 2026, con la rapera y bailarina de BLACKPINK sobre el escenario de The Colosseum del Caesars Palace. Muchos fans solo la habían visto en estadios junto a BLACKPINK, así que la propuesta era distinta: un espectáculo en solitario en un teatro concebido para las largas temporadas de los grandes cabezas de cartel.
@@ -38,7 +38,7 @@ Lisa se dio a conocer como bailarina principal y rapera de BLACKPINK. En 2021 pu
 
 El Caesars Palace ocupa la esquina de Las Vegas Boulevard con Flamingo Road, en pleno centro del Strip. Para llegar hay varias opciones:
 
-- **A pie:** el Bellagio, The LINQ, Paris y The Cromwell quedan a un corto paseo por el Strip.
+- **A pie:** el Bellagio, The LINQ, Paris y The Vanderpump quedan a un corto paseo por el Strip.
 - **Monorraíl de Las Vegas (Las Vegas Monorail):** la estación Flamingo/Caesars Palace está al otro lado del bulevar. La línea comunica con el extremo del Strip donde se encuentra el centro de convenciones y, en el extremo sur, con el MGM Grand.
 - **Vehículos con conductor y taxi:** el Caesars cuenta con zonas señalizadas para subir y bajar del vehículo. Las noches de espectáculo, la demanda se dispara en cuanto se vacía el teatro.
 - **En coche:** el complejo dispone de un aparcamiento donde uno mismo estaciona el coche y de servicio de aparcacoches. Las tarifas figuran en las entradas del aparcamiento.
@@ -59,7 +59,7 @@ En todo el complejo se paga casi siempre con tarjeta o con el móvil. En Estados
 
 A mediados de noviembre, el clima de Las Vegas es suave. Los días son agradablemente templados, pero las noches del desierto refrescan, por lo que conviene llevar una prenda ligera para el regreso. Quienes vienen a ver varios espectáculos suelen alojarse en el propio Caesars Palace o en algún hotel vecino para poder volver a pie:
 
-- The Cromwell, The LINQ y Harrah's, hacia el norte por el Strip
+- The Vanderpump, The LINQ y Harrah's, hacia el norte por el Strip
 - Paris y Horseshoe, al otro lado de Flamingo Road
 - El Bellagio, hacia el sur, con sus espectáculos de fuentes sobre el lago que se extiende ante su fachada
 

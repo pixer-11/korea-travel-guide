@@ -118,7 +118,7 @@ A few steps away is the Brunnen der Völkerfreundschaft (Fountain of Friendship 
 Alexanderplatz station is one of the city's biggest interchanges, which makes the square easy to reach from anywhere in Berlin.
 
 - **U-Bahn**: U2, U5 and U8 all stop here. The U5 runs straight west under Unter den Linden towards the Brandenburg Gate.
-- **S-Bahn**: the east–west lines on the elevated viaduct (S3, S5, S7, S9) connect you with Hackescher Markt, Friedrichstraße and Hauptbahnhof.
+- **S-Bahn**: the east–west lines on the elevated viaduct (S3, S5, S7, S9) connect you with Hackescher Markt, Friedrichstraße and Hauptbahnhof. From 11 June to 2 September 2027 they are not due to run between Friedrichstraße and Tiergarten because of track work.
 - **Regional trains** also stop on the viaduct, and several tram lines cross the square.
 
 On foot, Museum Island is about 10–15 minutes west along Karl-Liebknecht-Straße. Hackescher Markt is a similar walk northwest, under or beside the S-Bahn arches.

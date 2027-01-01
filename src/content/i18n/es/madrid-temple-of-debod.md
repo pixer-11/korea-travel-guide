@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: madrid-temple-of-debod
-srcHash: 'bb955b6a99f5'
+srcHash: '87eb2ddf72ef'
 title: 'Templo de Debod: Guía de viaje de Madrid (4,4★)'
 description: 'El Templo de Debod es un auténtico templo egipcio de 2.200 años de antigüedad, regalado a España en 1968 y reconstruido en una colina del Parque del Oeste, cerca de Príncipe Pío y Plaza de España. 4,4★ (71.849 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Templo de Debod es un auténtico templo egipcio de 2.200 años de antigüedad, regalado a España en 1968 y reconstruido en una colina del Parque del Oeste, cerca de Príncipe Pío y Plaza de España. El interior es gratuito y abre de martes a domingo, de 10:00 a 20:00, o hasta las 19:00 del 15 de junio al 15 de septiembre (cerrado los lunes). El exterior se puede recorrer gratis a cualquier hora. Lo mejor es visitarlo una hora antes de la puesta de sol, procurando llegar antes de que empiece la avalancha de gente de los fines de semana, entre las 15:00 y las 20:00.
 faq:
   - q: ¿Es gratis visitar el Templo de Debod?
-    a: Sí, tanto por dentro como por fuera. Los jardines, los estanques y la terraza están abiertos a cualquier hora. El interior abre de martes a domingo y los festivos de 10:00 a 20:00, o hasta las 19:00 del 15 de junio al 15 de septiembre. Entran 30 personas a la vez durante un máximo de 30 minutos, y el Ayuntamiento recomienda reservar. Cierra los lunes, el 1 y 6 de enero, el 1 de mayo y el 24, 25 y 31 de diciembre.
+    a: Sí, tanto por dentro como por fuera. Los jardines, los estanques y la terraza están abiertos a cualquier hora. El interior abre de martes a domingo y los festivos de 10:00 a 20:00, o hasta las 19:00 del 15 de junio al 15 de septiembre. Entran 30 personas a la vez durante un máximo de 30 minutos, y el Ayuntamiento recomienda reservar. Cierra los lunes, el 1 y 6 de enero, el 1 de mayo y el 24, 25 y 31 de diciembre. Del 25 de enero al 22 de febrero de 2027 están cerradas las salas del piso superior por obras en la cubierta.
   - q: ¿Cuál es el mejor momento del día para verlo?
     a: La puesta de sol es el momento clásico, cuando la piedra arenisca brilla y se obtienen vistas panorámicas sobre el valle del Manzanares. Para evitar aglomeraciones, conviene ir justo a la apertura, a las 10:00, sobre todo entre semana.
   - q: ¿Cuándo conviene evitar la visita?

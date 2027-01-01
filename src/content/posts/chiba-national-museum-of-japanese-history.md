@@ -84,6 +84,8 @@ Most galleries are built around a period, with one on folk culture, which makes 
 - Gallery 5: the Meiji Restoration and the shift into the modern state
 - Gallery 6: contemporary Japan from the 1930s to the 1970s, war and postwar life
 
+One section each of Galleries 3 and 4 was also closed in November 2026, with no reopening date given.
+
 Labels are in Japanese with English support in most rooms, though the depth of English translation varies by section. If you read exhibit text closely, this is not a 90-minute museum; plan for a much longer visit if you want to see all six galleries.
 
 ## The Edo district model, and why it's worth slowing down for

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-vieux-lyon
-srcHash: '4bc6df1c23ab'
+srcHash: 'a66400ede55d'
 title: 'Vieux Lyon: Guía de viaje'
 description: 'Vieux Lyon es el barrio renacentista en la orilla oeste del Saona, ideal para recorrer a pie en medio día: pasea por las traboules (pasajes ocultos), sube a la basílica de Fourvière en funicular y termina con una cena en un bouchon.'
 quickAnswer: 'Vieux Lyon es el barrio renacentista en la orilla oeste del Saona, ideal para recorrer a pie en medio día: pasea por las traboules (pasajes ocultos), sube a la basílica de Fourvière en funicular y termina con una cena en un bouchon. Ve un día laborable por la mañana para evitar las multitudes, y usa calzado plano: los adoquines y las escaleras son implacables.'
@@ -26,7 +26,7 @@ Es una joya escondida no tanto por ser desconocida —por aquí pasan bastantes 
 
 ## Cómo llegar
 
-El barrio tiene su propia parada de metro, Vieux Lyon (línea D), que te deja justo en el borde de la Place Saint-Jean. También puedes cruzar el Saona a pie desde Presqu'île por el Pont Bonaparte o la Passerelle du Palais de Justice, un paseo de cinco minutos desde Bellecour. Si bajas de la colina de Fourvière, toma el funicular hasta la estación de metro Vieux Lyon. Subir a pie lleva unos 20-25 minutos por la Montée du Gourguillon o por el camino del Jardin du Rosaire.
+El barrio tiene su propia parada de metro, Vieux Lyon (línea D), que te deja justo en el borde de la Place Saint-Jean. También puedes cruzar el Saona a pie desde Presqu'île por el Pont Bonaparte o la Passerelle du Palais de Justice, un paseo de cinco minutos desde Bellecour. Si bajas de la colina de Fourvière, toma el funicular hasta la estación de metro Vieux Lyon. Subir a pie lleva unos 20-25 minutos por la Montée du Gourguillon o por el camino del Jardin du Rosaire. La parte norte de ese jardín está cerrada por restauración hasta julio de 2027, y los carteles del lugar indican qué zonas están cerradas.
 
 ## Qué ver y hacer
 

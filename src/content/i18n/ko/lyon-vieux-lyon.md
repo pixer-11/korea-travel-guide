@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: lyon-vieux-lyon
-srcHash: '4bc6df1c23ab'
+srcHash: 'a66400ede55d'
 title: 비외 리옹(Vieux Lyon) 여행 가이드
 description: '비외 리옹은 손강(Saône) 서안에 자리한 르네상스 지구로, 반나절이면 도보로 둘러보기 좋다: 트라불(traboules, 숨겨진 통로)을 거닐고, 푸니쿨라(등산 열차)를 타고 푸르비에르(Fourvière) 대성당까지 올라간 뒤, 부숑(bouchon)에서 저녁 식사로 마무리하자.'
 quickAnswer: '비외 리옹은 손강(Saône) 서안에 자리한 르네상스 지구로, 반나절이면 도보로 둘러보기 좋다: 트라불(traboules, 숨겨진 통로)을 거닐고, 푸니쿨라(등산 열차)를 타고 푸르비에르(Fourvière) 대성당까지 올라간 뒤, 부숑(bouchon)에서 저녁 식사로 마무리하자. 인파를 피하려면 평일 오전에 방문하고, 자갈길과 계단이 끝없이 이어지므로 굽 없는 편한 신발을 착용하자.'
@@ -26,7 +26,7 @@ faq:
 
 ## 가는 방법
 
-이 지구에는 전용 지하철역인 비외 리옹(Vieux Lyon) 역(D선)이 있으며, 내리면 바로 생장 광장(Place Saint-Jean) 초입에 도착합니다. 또는 프레스킬(Presqu'île)에서 퐁 보나파르트(Pont Bonaparte)나 파스렐 뒤 팔레 드 쥐스티스(Passerelle du Palais de Justice)를 건너 도보로 이동할 수도 있는데, 벨쿠르(Bellecour)에서 5분 거리입니다. 푸르비에르(Fourvière) 언덕에서 내려올 때는 푸니쿨라를 타고 비외 리옹 지하철역까지 가세요. 반대로 올라갈 때는 몽테 뒤 구르귀용(Montée du Gourguillon)이나 자르댕 뒤 로제르(Jardin du Rosaire) 길을 따라 도보로 약 20\~25분이 걸립니다.
+이 지구에는 전용 지하철역인 비외 리옹(Vieux Lyon) 역(D선)이 있으며, 내리면 바로 생장 광장(Place Saint-Jean) 초입에 도착합니다. 또는 프레스킬(Presqu'île)에서 퐁 보나파르트(Pont Bonaparte)나 파스렐 뒤 팔레 드 쥐스티스(Passerelle du Palais de Justice)를 건너 도보로 이동할 수도 있는데, 벨쿠르(Bellecour)에서 5분 거리입니다. 푸르비에르(Fourvière) 언덕에서 내려올 때는 푸니쿨라를 타고 비외 리옹 지하철역까지 가세요. 반대로 올라갈 때는 몽테 뒤 구르귀용(Montée du Gourguillon)이나 자르댕 뒤 로제르(Jardin du Rosaire) 길을 따라 도보로 약 20\~25분이 걸립니다. 이 정원의 북쪽 구역은 2027년 7월까지 복원 공사로 닫혀 있으며, 닫힌 곳은 현장 안내판에서 확인할 수 있습니다.
 
 ## 무엇을 보고 할까
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lyon-vieux-lyon
-srcHash: '4bc6df1c23ab'
+srcHash: 'a66400ede55d'
 title: 里昂旧城(Vieux Lyon)旅行指南
 description: 里昂旧城(Vieux Lyon)是索恩河(Saône)西岸的文艺复兴街区，最适合花半天时间步行游览:穿梭于特拉布传道(traboules,隐秘通道)之间，乘缆车登上富维耶山(Fourvière),最后以一顿布雄(bouchon)晚餐收尾。
 quickAnswer: 里昂旧城(Vieux Lyon)是索恩河(Saône)西岸的文艺复兴街区，最适合花半天时间步行游览:穿梭于特拉布传道(traboules,隐秘通道)之间，乘缆车登上富维耶大教堂(Fourvière basilica),最后以一顿布雄(bouchon)晚餐收尾。建议工作日上午前往以避开人潮，并穿平底鞋。这里的鹅卵石路和台阶会让人吃不消。
@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往
 
-这片街区有自己的地铁站——Vieux Lyon站(D线),出站即可抵达圣让广场(Place Saint-Jean)边缘。你也可以从半岛区(Presqu'île)步行穿过索恩河，经由邦拿巴桥(Pont Bonaparte)或法院人行桥(Passerelle du Palais de Justice)——从贝勒库尔广场(Bellecour)出发只需五分钟。如果你从富维耶山(Fourvière hill)下来，请乘缆车到Vieux Lyon地铁站。若步行上山，经由古吉永坡道(Montée du Gourguillon)或玫瑰园小径(Jardin du Rosaire)大约需要20-25分钟。
+这片街区有自己的地铁站——Vieux Lyon站(D线),出站即可抵达圣让广场(Place Saint-Jean)边缘。你也可以从半岛区(Presqu'île)步行穿过索恩河，经由邦拿巴桥(Pont Bonaparte)或法院人行桥(Passerelle du Palais de Justice)——从贝勒库尔广场(Bellecour)出发只需五分钟。如果你从富维耶山(Fourvière hill)下来，请乘缆车到Vieux Lyon地铁站。若步行上山，经由古吉永坡道(Montée du Gourguillon)或玫瑰园小径(Jardin du Rosaire)大约需要20-25分钟。这座花园的北侧因修复工程关闭至2027年7月，关闭范围可看现场指示牌。
 
 ## 看什么、玩什么
 

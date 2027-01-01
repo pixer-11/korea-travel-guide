@@ -1253,7 +1253,7 @@
   "at": "2026-08-15T06:34:33.038Z"
  },
  "es/boryeong-national-museum-of-korea": {
-  "hash": "ac196be2c132",
+  "hash": "422bb7196cef",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3801,7 +3801,7 @@
   "at": "2026-08-15T03:25:54.504Z"
  },
  "es/kumamoto-kato-shrine": {
-  "hash": "f00eb4dae9cb",
+  "hash": "9abed7fa9e4b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4144,7 +4144,7 @@
   "at": "2026-08-15T03:27:12.146Z"
  },
  "es/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "28a5464803ff",
+  "hash": "8e3be92c8f12",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4242,7 +4242,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/lyon-vieux-lyon": {
-  "hash": "877f8a792699",
+  "hash": "4f449e9f39e6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5362,7 +5362,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/paris-louvre-museum": {
-  "hash": "3a29a923dd63",
+  "hash": "fae311060ea9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8526,7 +8526,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ja/boryeong-national-museum-of-korea": {
-  "hash": "716256402054",
+  "hash": "8eaab38435ff",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11018,14 +11018,14 @@
   "at": "2026-08-15T02:57:15.659Z"
  },
  "ja/kumamoto-kato-shrine": {
-  "hash": "f234ea160d74",
+  "hash": "4a1a95806d26",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/kumamoto-kumamoto-castle": {
-  "hash": "ef5671ed5106",
+  "hash": "dd5d358d0152",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11333,7 +11333,7 @@
   "at": "2026-08-15T02:58:44.012Z"
  },
  "ja/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "5da5b910e41c",
+  "hash": "6af9325f051d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11431,7 +11431,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/lyon-vieux-lyon": {
-  "hash": "6406a6c456f6",
+  "hash": "72fd934ee705",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12488,7 +12488,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/paris-louvre-museum": {
-  "hash": "630d0e1a4dbf",
+  "hash": "588e18c88be7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15687,7 +15687,7 @@
   "at": "2026-09-21T03:37:24.624Z"
  },
  "ko/boryeong-national-museum-of-korea": {
-  "hash": "ebe4434cb123",
+  "hash": "1e2b1ec6c962",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16401,7 +16401,7 @@
   "at": "2026-09-21T14:26:39.345Z"
  },
  "ko/chiba-national-museum-of-japanese-history": {
-  "hash": "45acf9277939",
+  "hash": "ce4ea9c34e63",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18123,7 +18123,7 @@
   "at": "2026-08-15T06:13:12.591Z"
  },
  "ko/kumamoto-kato-shrine": {
-  "hash": "a10ca0f065d3",
+  "hash": "26fa003bb7c6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18445,7 +18445,7 @@
   "at": "2026-08-15T02:24:57.277Z"
  },
  "ko/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "0b55f5acad07",
+  "hash": "e6b823616b34",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18543,7 +18543,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/lyon-vieux-lyon": {
-  "hash": "b411096c8f40",
+  "hash": "39194a4b377b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19642,7 +19642,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/paris-louvre-museum": {
-  "hash": "17905962740f",
+  "hash": "ef58cbcc8535",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22617,7 +22617,7 @@
   "at": "2026-08-15T03:45:36.382Z"
  },
  "zh/boryeong-national-museum-of-korea": {
-  "hash": "46ce87c7e83d",
+  "hash": "11f994a69753",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24927,7 +24927,7 @@
   "at": "2026-08-15T04:00:34.172Z"
  },
  "zh/kumamoto-kato-shrine": {
-  "hash": "55f811f64e97",
+  "hash": "90c588b04c65",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25235,7 +25235,7 @@
   "at": "2026-08-15T04:02:07.754Z"
  },
  "zh/lyon-basilica-of-notre-dame-of-fourviere": {
-  "hash": "93a277bb9380",
+  "hash": "650ecc6441ac",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26397,7 +26397,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/paris-louvre-museum": {
-  "hash": "099e26faee83",
+  "hash": "bfd03fc0081b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31045,7 +31045,7 @@
   "at": "2026-10-10T07:46:50.835Z"
  },
  "es/berlin-alexanderplatz": {
-  "hash": "9242837622cc",
+  "hash": "abb8c2cd7590",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31066,7 +31066,7 @@
   "at": "2026-10-10T07:47:08.913Z"
  },
  "ja/berlin-alexanderplatz": {
-  "hash": "74adc93a58d7",
+  "hash": "e64efdf9d629",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31087,7 +31087,7 @@
   "at": "2026-11-30T20:39:20.361Z"
  },
  "ko/berlin-alexanderplatz": {
-  "hash": "e0824dce4c46",
+  "hash": "947e3179bab2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31108,7 +31108,7 @@
   "at": "2026-10-10T07:47:41.899Z"
  },
  "zh/berlin-alexanderplatz": {
-  "hash": "dac3b1d3ae8d",
+  "hash": "e73b893084e0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32823,7 +32823,7 @@
   "at": "2026-12-27T15:14:24.926Z"
  },
  "ko/hamburg-hamburger-kunsthalle": {
-  "hash": "7a05faeb5047",
+  "hash": "9cb2dbc79ea5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -33096,7 +33096,7 @@
   "at": "2026-10-12T08:07:20.249Z"
  },
  "ko/heidelberg-kurpfalzisches-museum": {
-  "hash": "f851d77e2327",
+  "hash": "665f374baf68",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47124,21 +47124,21 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ko/kumamoto-kumamoto-castle": {
-  "hash": "10bcbe64275d",
+  "hash": "f00ef0dfa469",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/kumamoto-kumamoto-castle": {
-  "hash": "586383c6dc15",
+  "hash": "63bc70f90b3c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/kumamoto-kumamoto-castle": {
-  "hash": "b2f7390ceb6d",
+  "hash": "5fec4714755a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47957,21 +47957,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/hamburg-hamburger-kunsthalle": {
-  "hash": "e3b60a504635",
+  "hash": "b3920343dfb3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/hamburg-hamburger-kunsthalle": {
-  "hash": "806d3dc59c88",
+  "hash": "799220462b73",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/hamburg-hamburger-kunsthalle": {
-  "hash": "eaca1ca65283",
+  "hash": "315388c65817",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -50001,21 +50001,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/chiba-national-museum-of-japanese-history": {
-  "hash": "052c6bb68476",
+  "hash": "4d867638ddbc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/chiba-national-museum-of-japanese-history": {
-  "hash": "430960909d81",
+  "hash": "8750562c63d2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/chiba-national-museum-of-japanese-history": {
-  "hash": "c1c54b5f1861",
+  "hash": "6980f2900fd7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56119,21 +56119,21 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/heidelberg-kurpfalzisches-museum": {
-  "hash": "d857ad1d53d4",
+  "hash": "6eeb6e734193",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/heidelberg-kurpfalzisches-museum": {
-  "hash": "a2c682e76166",
+  "hash": "b1440d53bc29",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/heidelberg-kurpfalzisches-museum": {
-  "hash": "6fbac6fd8866",
+  "hash": "4add445b1558",
   "score": 1,
   "registerBreak": false,
   "worst": "",

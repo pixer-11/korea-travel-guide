@@ -77,7 +77,7 @@ The museum holds three permanent bodies of work:
 
 Entry is timed, and online sales were suspended in late December 2026, so check the official site for their return. The museum is closed for maintenance from 12 January to 19 March 2027. Staff keep the rooms quiet, and photos are not allowed inside the galleries.
 
-The Lee Ufan Museum is a short walk down the hill and also designed by Ando. Benesse House Museum is further along the coast road and works as a hotel and gallery in one. The yellow pumpkin's pier is near Benesse House, on the beach below. The pumpkin and the museum's other outdoor works cannot be viewed from 12 to 18 January 2027.
+The Lee Ufan Museum is a short walk down the hill and also designed by Ando. Benesse House Museum is further along the coast road and works as a hotel and gallery in one. The yellow pumpkin's pier is near Benesse House, on the beach below. The pumpkin and the museum's other outdoor works cannot be viewed from 12 to 18 January 2027. The pumpkin is also taken off display for a while whenever bad weather is forecast.
 
 ## Honmura's House Projects
 

@@ -110,7 +110,7 @@ faq:
       charge their own separate fees.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -132,7 +132,7 @@ Kids gravitate to the 1908 carousel and the Central Park Zoo near the 64th Stree
 
 ## When to go
 
-Given the park's 6am–1am hours, an early-morning visit, say 7 to 9am, gets you the Ramble and the Mall with joggers and dog-walkers for company rather than crowds, and the light through the trees is at its best. On weekends, the busiest window runs from around noon to 7pm, when the Sheep Meadow fills with picnic blankets and the paths near Bethesda Terrace bottleneck with tour groups; if you can, shift a weekend visit to before 11am or after dinner.
+Given the park's 6am–1am hours, an early-morning visit, say 7 to 9am, gets you the Ramble and the Mall with joggers and dog-walkers for company rather than crowds, and the light through the trees is at its best. On weekends, the busiest window runs from around noon to 7pm, when the Sheep Meadow fills with picnic blankets and the paths near Bethesda Terrace bottleneck with tour groups; if you can, shift a weekend visit to before 11am or after dinner. The Sheep Meadow itself closes for the winter and reopens in spring.
 
 Spring (cherry blossoms near the Reservoir) and autumn (foliage along the Mall) are the most photographed seasons, but summer evenings bring free Shakespeare in the Park performances and Central Park is at its most alive, if also its most crowded, in daylight hours.
 

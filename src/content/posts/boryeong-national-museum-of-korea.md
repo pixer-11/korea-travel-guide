@@ -49,20 +49,20 @@ place:
 tags:
   - seoul
   - museum
-quickAnswer: The National Museum of Korea is in Yongsan District, Seoul. Its address is 137 Seobinggo-ro, right by Ichon Station. It's open 9:30am–5:30pm most days, with late nights until 9pm on Wednesdays and Saturdays. Aim for a weekday between 10am and 5pm to dodge the weekend crush, which peaks from noon to 6pm on Saturday and from noon to closing time on Sunday.
+quickAnswer: The National Museum of Korea is in Yongsan District, Seoul. Its address is 137 Seobinggo-ro, right by Ichon Station. It's open 9:30am–5:30pm most days, with late nights until 9pm on Wednesdays and Saturdays. Its Buddhist art, metalwork and lacquer galleries are closed for renovation and reopen on 19 March 2027. Aim for a weekday between 10am and 5pm to dodge the weekend crush, which peaks from noon to 6pm on Saturday and from noon to closing time on Sunday.
 faq:
   - q: Is the National Museum of Korea actually in Boryeong?
     a: No, it's in Yongsan District, Seoul, near Ichon Station. Boryeong is a separate coastal city over two hours away.
   - q: How do I get to the National Museum of Korea?
     a: Take Seoul Subway Line 4 or the Gyeongui-Jungang Line to Ichon Station, Exit 2, then walk 150 metres towards Yongsan Family Park.
   - q: What are the opening hours?
-    a: The museum opens from 9:30am to 5:30pm on Monday, Tuesday, Thursday, Friday and Sunday, and from 9:30am to 9pm on Wednesday and Saturday. Last admission is at 5pm, or 8:30pm on Wednesday and Saturday. It closes on 1 January, Lunar New Year's Day and Chuseok, and the permanent galleries normally close on the first Monday of March, June, September and December.
+    a: The museum opens from 9:30am to 5:30pm on Monday, Tuesday, Thursday, Friday and Sunday, and from 9:30am to 9pm on Wednesday and Saturday. Last admission is at 5pm, or 8:30pm on Wednesday and Saturday. It closes on 1 January, Lunar New Year's Day and Chuseok, and the permanent galleries normally close on the first Monday of March, June, September and December. Four of them, for Buddhist sculpture, Buddhist painting, metal crafts, and wood and lacquer crafts, are closed for renovation and reopen on 19 March 2027.
   - q: When is the quietest time to visit?
     a: Weekdays between 10am and 5pm are calmest. On weekends, Saturday evening around 8pm is the quiet exception; avoid noon–6pm on Saturday and noon to closing on Sunday, the busiest stretch.
   - q: How long should I plan to spend there?
     a: Budget two to three hours for the permanent collection alone; add more time if a special exhibition interests you, since some need a separate ticket.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## A Seoul landmark
 
@@ -82,7 +82,9 @@ Take Seoul Subway Line 4 or the Gyeongui-Jungang Line to Ichon Station, Exit 2. 
 
 The permanent galleries span prehistoric pottery through Joseon-dynasty court life, military history, and Buddhist art. The ten-story stone pagoda from Gyeongcheonsa Temple dominates the atrium. You can see it through the glass before you enter, and you don't need a ticket for the permanent collection.
 
-Give yourself at least two to three hours. The Gilt-bronze Pensive Bodhisattva, displayed in its own darkened room, draws quiet crowds who linger longer than anywhere else in the building. Special exhibitions, some of which need a separate ticket, rotate through a separate wing and often feature loans from other national collections.
+Give yourself at least two to three hours. Two Gilt-bronze Pensive Bodhisattvas, displayed together in their own darkened room, draw quiet crowds who linger longer than anywhere else in the building. Special exhibitions, some of which need a separate ticket, rotate through a separate wing and often feature loans from other national collections.
+
+Some rooms are closed for renovation. Buddhist Sculpture (301) and Metal Crafts (302) on the third floor and Buddhist Painting (203) and Wood and Lacquer Crafts (204) on the second floor reopen on 19 March 2027. Calligraphy and Painting rooms 202-3 and 202-4 reopen on 22 February 2027. The celadon, buncheong and white porcelain rooms stay open.
 
 ## When to go
 

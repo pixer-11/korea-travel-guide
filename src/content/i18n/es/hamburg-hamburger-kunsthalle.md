@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hamburg-hamburger-kunsthalle
-srcHash: '5349d14444f1'
+srcHash: '16589d891ff3'
 title: 'Hamburger Kunsthalle: guía de viaje de Hamburgo (4.6★)'
 description: En el Glockengießerwall, en pleno casco antiguo (Altstadt) de Hamburgo y a pocos pasos de la estación central (Hauptbahnhof), se alza la Hamburger Kunsthalle. Con 4.6★ (12,531 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
 quickAnswer: En el Glockengießerwall, en pleno casco antiguo (Altstadt) de Hamburgo y a pocos pasos de la estación central (Hauptbahnhof), se encuentra la Hamburger Kunsthalle. Sus tres edificios están comunicados entre sí y reúnen arte de todas las épocas, desde retablos medievales hasta fotografía contemporánea. Entre sus obras figura «El caminante sobre el mar de nubes», de Caspar David Friedrich. Lo ideal es ir un jueves, porque ese día cierra a las 9pm y la franja de 6pm–7pm es la más tranquila. Conviene evitar los fines de semana entre las 11am y las 6pm.
@@ -22,7 +22,7 @@ faq:
 
 La Kunsthalle se compone de tres piezas arquitectónicas. La más antigua es el edificio de ladrillo rojo de 1869, orientado hacia el Alster, con remates de arenisca y una silueta de inspiración italiana. Detrás se levanta la ampliación de 1919, de piedra clara, con la que se duplicó el espacio. Al otro lado de la plaza destaca la Galerie der Gegenwart, el cubo blanco que Oswald Mathias Ungers proyectó en 1997 sobre un zócalo elevado de granito.
 
-Los edificios antiguos y el cubo están comunicados por un pasaje subterráneo, de modo que es posible pasar de un altar del siglo XIV a una sala de vídeo del siglo XXI sin salir a la calle. Precisamente esa amplitud es la razón de ser del museo. Para verlo todo con calma hay que contar con unas tres horas. En dos horas se pueden abarcar las obras principales, siempre que se elija un ala y uno se centre en ella.
+Los edificios antiguos y el cubo están comunicados por un pasaje subterráneo, de modo que es posible pasar de un altar del siglo XIV a una sala de vídeo del siglo XXI sin salir a la calle. Precisamente esa amplitud es la razón de ser del museo. Para verlo todo con calma hay que contar con unas tres horas. En dos horas se pueden abarcar las obras principales, siempre que se elija un ala y uno se centre en ella. Las claraboyas están en obras hasta 2027, así que parte de las salas del siglo XIX puede estar cerrada.
 
 ## La niebla, el hielo y Friedrich
 

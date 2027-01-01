@@ -75,7 +75,7 @@ faq:
     a: Universitätsplatz and the Peterskirche are a few minutes east. Beyond them are the Heiliggeistkirche, the Marktplatz, the Old Bridge and the castle funicular at Kornmarkt.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2027-01-01'
 ---
 
 ## A palace on the shopping street
@@ -89,7 +89,7 @@ Inside, the collection runs in rough chronological order, from prehistory to the
 You'll find three highlights here and nowhere else in the city:
 
 - **The Mauer jaw**: a cast of the 600,000-year-old lower jaw of *Homo heidelbergensis*, found in a sandpit at Mauer, southeast of the city. The original belongs to the university, so this is the version on public display.
-- **Tilman Riemenschneider's Windsheim Apostles' Altar** (the *Zwölfbotenaltar*, 1509): carved limewood figures by the leading German sculptor of his day, displayed at close range.
+- **Tilman Riemenschneider's Windsheim Apostles' Altar** (the *Zwölfbotenaltar*, 1509): carved limewood figures by the leading German sculptor of his day, displayed at close range. At the end of 2026 the altar could not be seen in full, because parts of it were being examined ahead of a restoration.
 - **Roman Heidelberg**: finds from the fort and settlement on the Neuenheim bank of the Neckar, across the river from the Altstadt.
 
 Upstairs, the paintings and prints show the Romantic image of Heidelberg: the ruined castle, the bridge and the river valley, as 19th-century artists sold them to the rest of Europe. It's worth seeing before you climb to the castle yourself.

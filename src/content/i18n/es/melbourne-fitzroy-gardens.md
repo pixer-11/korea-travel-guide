@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-fitzroy-gardens
-srcHash: '5a17f7f5dc2d'
+srcHash: '507165bd7ebc'
 title: 'Fitzroy Gardens: guía de viaje de Melbourne (4.7★)'
 description: 'En Wellington Parade, en East Melbourne, se extiende Fitzroy Gardens, un parque histórico de 26 hectáreas abierto las 24 horas y a pocos minutos a pie de la estación Parliament. Tiene una valoración de 4.7★ (7,135 reseñas): aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.'
 quickAnswer: En Wellington Parade, en East Melbourne, se extiende Fitzroy Gardens, un parque histórico de 26 hectáreas abierto las 24 horas y a pocos minutos a pie de la estación Parliament. Conviene reservar una o dos horas para recorrer sus avenidas de olmos y visitar Cooks' Cottage, el Conservatorio y la aldea Tudor en miniatura. Los fines de semana, quien llegue entre las 7am y las 8am lo tendrá casi para sí solo; en cambio, es mejor evitar la franja de 10am a 7pm, la de mayor afluencia.
@@ -29,7 +29,7 @@ Pocos espacios verdes de Melbourne reciben tantas visitas. Como se encuentra en 
 Los jardines son lo bastante pequeños para verlos en un único circuito. Estos son los puntos de referencia que no conviene perderse:
 
 - **Cooks' Cottage**: la casa familiar de Yorkshire donde vivieron los padres del capitán James Cook. Se trasladó por barco desde Great Ayton, en Inglaterra, y se reconstruyó aquí en 1934. Cuenta con un jardín de estilo rústico, y para visitar el interior hay que pagar entrada.
-- **El Conservatorio**: un invernadero de 1930 de estilo misión española, cuyas exposiciones florales se renuevan con cada estación a lo largo del año.
+- **El Conservatorio**: un invernadero de 1930 de estilo misión española, cuyas exposiciones florales se renuevan con cada estación a lo largo del año. Cierra cinco días en cada cambio (en 2027, del 1 al 5 de febrero, del 5 al 9 de abril, del 26 al 30 de julio, del 13 al 17 de septiembre y del 8 al 12 de noviembre).
 - **Aldea Tudor**: una aldea inglesa en miniatura que regalaron los vecinos de Lambeth, en Londres, en agradecimiento por los paquetes de alimentos que Melbourne les envió tras la Segunda Guerra Mundial.
 - **El Árbol de las Hadas**: un viejo tocón de eucalipto rojo en el que la escultora Ola Cohn talló hadas, gnomos y animales australianos en la década de 1930.
 - **La fuente del Dios del Río y el barranco de helechos**: un rincón más fresco y húmedo del parque, ideal para una vuelta sin prisas.

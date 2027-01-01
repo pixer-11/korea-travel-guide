@@ -71,7 +71,7 @@ faq:
     a: Sakuranobaba Josaien, a shopping and dining street right at the castle's base, has local Kumamoto specialties and craft shops.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why Kumamoto Castle still stops people in their tracks
 
@@ -111,6 +111,6 @@ Kumamoto Castle is one of the most-visited landmarks in the region, so don't exp
 - Buy tickets at the gate machines or online in advance to skip the counter line
 - Cash and IC transit cards (Suica, ICOCA) both work at ticket counters and most Josaien shops
 - Wear real shoes. The approach path is uneven stone, and the keep has several staircases
-- On weekdays the only way in is the South Gate, on the Sakuranobaba Josaien side. The North Gate opens on weekends and public holidays
+- On weekdays the only way in is the South Gate, on the Sakuranobaba Josaien side. The North Gate opens on weekends and public holidays, but it is closed from 12 January to 19 March 2027 for stone-wall repairs
 
 The most common tourist mistake is treating this as a quick photo stop. Give the museum floors time, the earthquake recovery exhibits, in particular, are what separate this castle from a simple postcard shot.

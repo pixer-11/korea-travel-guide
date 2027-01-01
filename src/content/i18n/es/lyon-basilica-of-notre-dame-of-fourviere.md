@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-basilica-of-notre-dame-of-fourviere
-srcHash: '6a6504441e40'
+srcHash: 'c17c3608ed6d'
 title: 'Basílica de Notre-Dame de Fourvière: Guía de viaje de Lyon'
 description: Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h), o al atardecer entre semana, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes.
 quickAnswer: 'Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h), o al atardecer entre semana, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes. Toma el funicular ("la Ficelle") desde la estación de metro Vieux Lyon hasta la parada Fourvière: el trayecto dura dos minutos y te ahorra una subida empinada. Calcula entre 45 y 60 minutos para el interior y la terraza, más si añades el pequeño museo de arte sacro o los teatros romanos de al lado.'
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-La ves antes de acercarte a cualquier parte de la ciudad: cuatro torres de piedra y una estatua dorada de la Virgen María que capta la luz desde casi cualquier punto de Lyon, asentada sobre la colina de Fourvière como una corona sobre la ciudad. De cerca, la basílica resulta más extraña y teatral de lo que sugiere la vista desde abajo: un interior repleto de mosaicos en oro, azul y rojo intenso, arcos de influencia bizantina y una cripta inferior que se siente casi subterránea comparada con la nave superior, inundada de luz.
+La ves antes de acercarte a cualquier parte de la ciudad: cuatro torres de piedra y una estatua dorada de la Virgen María que capta la luz desde casi cualquier punto de Lyon, asentada sobre la colina de Fourvière como una corona sobre la ciudad. Las torres están en restauración, las dos del oeste desde marzo de 2026 y las dos del este a partir de abril de 2027, así que verás andamios hasta diciembre de 2027, más o menos. De cerca, la basílica resulta más extraña y teatral de lo que sugiere la vista desde abajo: un interior repleto de mosaicos en oro, azul y rojo intenso, arcos de influencia bizantina y una cripta inferior que se siente casi subterránea comparada con la nave superior, inundada de luz.
 
 Se construyó entre 1872 y 1884, financiada en gran parte por la ciudad como ofrenda votiva tras librarse Lyon de la guerra franco-prusiana, y ese origen sigue marcando el ambiente interior: a partes iguales orgullo cívico y devoción.
 
 ## Cómo llegar
 
-La ruta más sencilla es el funicular desde la estación de metro Vieux Lyon (Línea D), conocido localmente como "la Ficelle", que sube directamente hasta la parada Fourvière en unos dos minutos y te deja a pasos de la explanada frontal de la basílica. Si prefieres caminar, la ruta por los jardines del Rosaire (Jardins du Rosaire) sube desde Vieux Lyon en unos 25 minutos que te dejarán sudando, pero te recompensa con vistas hacia el río Saône.
+La ruta más sencilla es el funicular desde la estación de metro Vieux Lyon (Línea D), conocido localmente como "la Ficelle", que sube directamente hasta la parada Fourvière en unos dos minutos y te deja a pasos de la explanada frontal de la basílica. Si prefieres caminar, la ruta por los jardines del Rosaire (Jardins du Rosaire) sube desde Vieux Lyon en unos 25 minutos que te dejarán sudando, pero te recompensa con vistas hacia el río Saône. La parte norte de los jardines está cerrada por restauración hasta julio de 2027, y los carteles del lugar indican qué zonas están cerradas.
 
 Se puede subir en coche, pero el aparcamiento cerca de Place de Fourvière es limitado y mejor evitarlo los fines de semana.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naoshima-naoshima-island
-srcHash: '595fe6a7c9d5'
+srcHash: '6eff0d4ee0d9'
 title: 'Isla de Naoshima: guía de viaje (4.4★)'
 description: 'Naoshima es una pequeña isla de Kagawa situada en el mar interior de Seto. 4.4★ (380 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: Naoshima es una pequeña isla de Kagawa situada en el mar interior de Seto. Quienes la visitan acuden atraídos por sus museos de arte, sus edificios de Tadao Ando y las esculturas que salpican la costa. Se llega en ferri desde el puerto de Uno, en Okayama, o desde el puerto de Takamatsu, en Kagawa. Conviene comprobar antes de viajar cómo se venden las entradas con hora asignada del Museo de Arte Chichu y pasar al menos una noche en la isla para recorrer con calma tanto Honmura como la zona de los museos Benesse.
@@ -43,7 +43,7 @@ El museo alberga tres conjuntos de obras permanentes:
 
 El acceso es con hora asignada y la venta por internet se suspendió a finales de diciembre de 2026, así que consulte en la web oficial cuándo vuelve. El museo cierra por mantenimiento del 12 de enero al 19 de marzo de 2027. El personal vela por el silencio en las salas y no se permite hacer fotografías dentro de las galerías.
 
-A poca distancia cuesta abajo se encuentra el Museo Lee Ufan, también diseñado por Ando. Algo más adelante, siguiendo la carretera de la costa, está el Benesse House Museum, que es a la vez hotel y galería. El muelle de la calabaza amarilla queda cerca de Benesse House, en la playa que se extiende a sus pies. La calabaza y las demás obras al aire libre del museo no se pueden ver del 12 al 18 de enero de 2027.
+A poca distancia cuesta abajo se encuentra el Museo Lee Ufan, también diseñado por Ando. Algo más adelante, siguiendo la carretera de la costa, está el Benesse House Museum, que es a la vez hotel y galería. El muelle de la calabaza amarilla queda cerca de Benesse House, en la playa que se extiende a sus pies. La calabaza y las demás obras al aire libre del museo no se pueden ver del 12 al 18 de enero de 2027. La calabaza también se retira por un tiempo cuando se prevé mal tiempo.
 
 ## Los proyectos de casas de Honmura
 

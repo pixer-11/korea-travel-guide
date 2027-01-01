@@ -87,7 +87,7 @@ faq:
     a: Treasury Gardens is directly west, St Patrick's Cathedral is a short walk north, and the Melbourne Cricket Ground is about 15 minutes south through Yarra Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Elm avenues on a flag-shaped plan
@@ -101,7 +101,7 @@ This is one of Melbourne's most visited green spaces. It sits on the eastern edg
 The gardens are compact enough to cover in a single loop. These are the fixed points to aim for:
 
 - **Cooks' Cottage**: the Yorkshire family home of Captain James Cook's parents. It was shipped from Great Ayton, England, and rebuilt here in 1934. It has a cottage garden and an interior you pay to enter.
-- **The Conservatory**: a Spanish Mission-style glasshouse from 1930 with seasonal floral displays that are changed through the year.
+- **The Conservatory**: a Spanish Mission-style glasshouse from 1930 with seasonal floral displays that are changed through the year. It closes for five days at each change (in 2027 on 1–5 February, 5–9 April, 26–30 July, 13–17 September and 8–12 November).
 - **Tudor Village**: a miniature English village given by the people of Lambeth, London, as thanks for food parcels Melbourne sent after the Second World War.
 - **The Fairies' Tree**: an old red gum stump carved with fairies, gnomes and Australian animals by sculptor Ola Cohn in the 1930s.
 - **River God fountain and the fern gully**: a cooler, damper corner of the park, good for a slower lap.

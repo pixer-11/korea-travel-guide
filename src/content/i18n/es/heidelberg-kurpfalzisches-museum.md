@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: heidelberg-kurpfalzisches-museum
-srcHash: '5f84daf71912'
+srcHash: '15495898a66b'
 title: 'Kurpfälzisches Museum: guía de viaje de Heidelberg (4.5★)'
 description: El Kurpfälzisches Museum, museo municipal de Heidelberg, ocupa el barroco Palais Morass, en la Hauptstraße 97, dentro de la zona peatonal del casco antiguo y a unos 10 minutos a pie al este de Bismarckplatz. Con una valoración de 4.5★ (992 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El museo municipal de Heidelberg, el Kurpfälzisches Museum, se aloja en el barroco Palais Morass, en la Hauptstraße 97. Está en plena zona peatonal del casco antiguo (Altstadt), a unos 10 minutos a pie al este de Bismarckplatz. Como los fines de semana hay mucha afluencia entre las 11:00 y las 18:00, conviene llegar a la apertura, a las 10:00, o elegir un día laborable. Abre de martes a domingo y cierra los lunes.
@@ -29,7 +29,7 @@ En el interior, la colección sigue un orden más o menos cronológico que va de
 Hay tres piezas destacadas que no podrá ver en ningún otro lugar de la ciudad:
 
 - **La mandíbula de Mauer**: es una réplica de la mandíbula inferior del *Homo heidelbergensis*, de 600.000 años de antigüedad, hallada en un arenal de Mauer, al sureste de la ciudad. El original pertenece a la universidad, de modo que esta es la versión que puede contemplar el público.
-- **El Altar de los Apóstoles de Windsheim, de Tilman Riemenschneider** (el *Zwölfbotenaltar*, 1509): sus figuras de madera de tilo son obra del escultor alemán más destacado de su época y se exponen a muy poca distancia del visitante.
+- **El Altar de los Apóstoles de Windsheim, de Tilman Riemenschneider** (el *Zwölfbotenaltar*, 1509): sus figuras de madera de tilo son obra del escultor alemán más destacado de su época y se exponen a muy poca distancia del visitante. A finales de 2026 el altar no podía verse completo, porque se estaban examinando algunas partes antes de restaurarlo.
 - **La Heidelberg romana**: se muestran hallazgos del campamento militar y del asentamiento de la orilla de Neuenheim, al otro lado del Neckar respecto al casco antiguo.
 
 En la planta superior, pinturas y grabados recogen la imagen romántica de Heidelberg que los artistas del siglo XIX difundieron por toda Europa: el castillo en ruinas, el puente y el valle del río. Merece la pena verlos antes de subir usted mismo al castillo.

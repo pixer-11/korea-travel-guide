@@ -96,14 +96,14 @@ faq:
       Deichtorhallen contemporary art halls are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Three buildings, one ticket
 
 The Kunsthalle comes in three architectural pieces. The oldest is the 1869 red-brick building facing the Alster side, with sandstone trim and an Italianate profile. Behind it, the pale stone extension of 1919 doubled the space. Across the plaza stands the Galerie der Gegenwart, Oswald Mathias Ungers' 1997 white cube on a raised granite base.
 
-An underground passage links the old buildings to the cube. You can move from a fourteenth-century altar to a twenty-first-century video room without stepping outside. That range is the point of the place. Plan on three hours if you want to see all of it properly. Two hours covers the highlights if you choose a wing and commit.
+An underground passage links the old buildings to the cube. You can move from a fourteenth-century altar to a twenty-first-century video room without stepping outside. That range is the point of the place. Plan on three hours if you want to see all of it properly. Two hours covers the highlights if you choose a wing and commit. The skylights are being renovated through 2027, and part of the 19th-century rooms can be closed while that goes on.
 
 ## The fog, the ice and Friedrich
 
