@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-indonesia-masters-badminton
-srcHash: '49959b02d814'
+srcHash: '50643758a0c8'
 title: 'Indonesia Masters de bádminton en Yakarta: fechas, entradas y sede'
 description: Las fechas del Indonesia Masters de bádminton 2027 son del 9 al 14 de febrero de 2027, en el Istora Senayan de Yakarta, dentro del complejo deportivo Gelora Bung Karno. La venta de entradas corre a cargo de la organizadora, la PBSI (Asociación de Bádminton de Indonesia).
 quickAnswer: Las fechas del Indonesia Masters de bádminton 2027 son del 9 al 14 de febrero de 2027. La sede es el Istora Senayan de Yakarta, situado dentro del complejo deportivo Gelora Bung Karno, y la venta de entradas corre a cargo de la organizadora, la PBSI (Asociación de Bádminton de Indonesia). Este torneo de categoría Super 500 del BWF World Tour ha pasado este año de finales de enero a mediados de febrero. La final es el domingo 14 de febrero, y lo habitual es llegar en el MRT que recorre Jalan Sudirman.
@@ -22,7 +22,7 @@ faq:
 
 Cada volante que golpea una pareja indonesia desata un rugido que casi nunca baja de su máxima intensidad. Así es el Indonesia Masters en el Istora Senayan, un pabellón cubierto cuyas gradas se elevan con fuerte pendiente por los cuatro lados de las pistas. Sin otra salida posible, el sonido vuelve a caer sobre los jugadores.
 
-Las fechas de la edición de 2027 son del martes 9 al domingo 14 de febrero. El torneo pertenece a la categoría Super 500 del BWF World Tour, un peldaño por debajo de las grandes citas del circuito. Aun así, los cuadros reúnen a jugadores de primer nivel en las cinco modalidades: individual masculino y femenino, dobles masculino y femenino y dobles mixto.
+Las fechas de la edición de 2027 son del martes 9 al domingo 14 de febrero. El torneo pertenece a la categoría Super 500 del BWF World Tour, dos peldaños por debajo de los torneos Super 1000, los más importantes del circuito. Aun así, los cuadros reúnen a jugadores de primer nivel en las cinco modalidades: individual masculino y femenino, dobles masculino y femenino y dobles mixto.
 
 ## Por qué en febrero esta vez
 

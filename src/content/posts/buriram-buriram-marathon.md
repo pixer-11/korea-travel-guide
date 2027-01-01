@@ -1,6 +1,6 @@
 ---
 title: 'Buriram Marathon: Dates, Tickets & Venue (Buriram)'
-description: The Buriram Marathon is a Silver Label road race in Buriram, Thailand, starting at Chang International Circuit on January 23, 2027.
+description: The Buriram Marathon is a World Athletics Label road race in Buriram, Thailand, starting at Chang International Circuit on January 23, 2027.
 country: Thailand
 region: Buriram
 category: event
@@ -26,7 +26,7 @@ gallery: []
 tags:
   - buriram
   - event
-quickAnswer: The Buriram Marathon is a Silver Label road race in Buriram, Thailand, starting at Chang International Circuit on January 23, 2027. It offers a marathon, a half marathon, a 10K and a 4.554km fun run, with registration and race details on burirammarathon.com. Most runners fly into Buriram Airport from Bangkok or come up on the northeastern railway, then stay in Buriram town near the circuit.
+quickAnswer: The Buriram Marathon is a World Athletics Label road race in Buriram, Thailand, starting at Chang International Circuit on January 23, 2027. It offers a marathon, a half marathon, a 10K and a 4.554km fun run, with registration and race details on burirammarathon.com. Most runners fly into Buriram Airport from Bangkok or come up on the northeastern railway, then stay in Buriram town near the circuit.
 faq:
   - q: When is the 2027 Buriram Marathon?
     a: The 2027 race is on the night of Saturday, January 23. The marathon starts at Chang International Circuit in Buriram and finishes at Chang Arena.
@@ -40,13 +40,13 @@ faq:
     a: Phanom Rung Historical Park, a Khmer temple on an extinct volcano about an hour and a half south, and nearby Prasat Muang Tam are the classic side trips. Chang Arena, Buriram United's stadium, stands beside the circuit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 ## A marathon that starts where MotoGP bikes race
 
 Picture the start on a Grade 1 racetrack. Chang International Circuit is the home of the Thai MotoGP round, and its wide asphalt, painted kerbs and towering grandstands are not what most road runners expect at the start of 42 kilometres. The Buriram Marathon uses the circuit as its hub. That gives the race a scale and polish that few provincial events in Thailand can match.
 
-The 2027 edition is a night race on January 23. The event is presented by Chang Mineral and carries a Silver Label, a grading that places it among the better-organised road races in Asia. The four races are the full marathon, the half marathon, a 10K and a 4.554km fun run.
+The 2027 edition is a night race on January 23. The event is presented by Chang Mineral and carries a World Athletics label, a grading that places it among the better-organised road races in Asia. The four races are the full marathon, the half marathon, a 10K and a 4.554km fun run.
 
 ## Dates, distances and where entries live
 

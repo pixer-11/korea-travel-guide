@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fukuoka-fukuoka-international-marathon
-srcHash: 'd010e7be30bf'
+srcHash: '6cc017258ac5'
 title: 'Maratón Internacional de Fukuoka: fechas, entradas y sede (Fukuoka)'
 description: El Maratón Internacional de Fukuoka tenía como fecha anunciada el 6 de diciembre de 2026, en la ciudad de Fukuoka.
-quickAnswer: La fecha anunciada para el Maratón Internacional de Fukuoka era el 6 de diciembre de 2026, en Fukuoka. Al tratarse de una carrera masculina de élite con la Etiqueta de Oro de la IAAF, el público no necesitaba entrada para seguirla desde la calle. Su sede tradicional es el estadio de atletismo Heiwadai (Heiwadai Athletic Stadium), situado junto al parque Ohori, y el recorrido bordea la bahía de Hakata.
+quickAnswer: La fecha anunciada para el Maratón Internacional de Fukuoka era el 6 de diciembre de 2026, en Fukuoka. Es una carrera masculina de élite con etiqueta de World Athletics, y el público no necesitaba entrada para seguirla desde la calle. Su sede tradicional es el estadio de atletismo Heiwadai (Heiwadai Athletic Stadium), situado junto al parque Ohori, y el recorrido bordea la bahía de Hakata.
 faq:
   - q: ¿Cuándo era el Maratón Internacional de Fukuoka en 2026?
     a: La edición de 2026 tenía fecha el 6 de diciembre de 2026. Cada año, la prueba se celebra a principios de diciembre.
@@ -20,7 +20,7 @@ faq:
 
 ## Una carrera de élite con una larga historia
 
-Pocas ciudades tienen tanta tradición como Fukuoka en las carreras en ruta. La prueba nació en 1947 y, gracias a su Etiqueta de Oro de la IAAF, figura entre los maratones mejor clasificados del mundo. Solo pueden correrla hombres de élite que hayan logrado la marca mínima, y la exigencia de esas marcas da lugar a un pelotón reducido y muy rápido.
+Pocas ciudades tienen tanta tradición como Fukuoka en las carreras en ruta. La prueba nació en 1947 y cuenta con una etiqueta de World Athletics, que exige una participación internacional de élite. Solo pueden correrla hombres de élite que hayan logrado la marca mínima, y la exigencia de esas marcas da lugar a un pelotón reducido y muy rápido.
 
 Basta con repasar su palmarés para entender la veneración que le profesan los aficionados japoneses:
 

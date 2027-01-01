@@ -53,7 +53,7 @@ eventVerifiedOn: '2026-12-01'
 
 A shuttle hit by an Indonesian pair gets a roar that hardly ever drops below full volume. That's the Indonesia Masters at Istora Senayan, an indoor arena with tiers of seating rising steeply on every side of the courts. The sound has nowhere to go but back down onto the players.
 
-The 2027 edition runs from Tuesday 9 February to Sunday 14 February. It is a BWF World Tour Super 500, one rung below the sport's biggest tour stops. You still get top-tier fields in all five disciplines: men's and women's singles, men's and women's doubles, and mixed doubles.
+The 2027 edition runs from Tuesday 9 February to Sunday 14 February. It is a BWF World Tour Super 500, two rungs below the Super 1000 events at the top of the tour. You still get top-tier fields in all five disciplines: men's and women's singles, men's and women's doubles, and mixed doubles.
 
 ## Why February this time
 

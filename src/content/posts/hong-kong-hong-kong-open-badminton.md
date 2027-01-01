@@ -16,7 +16,7 @@ eventFactsAsked: true
 tags:
   - hong kong
   - event
-quickAnswer: The Hong Kong Open (Badminton) 2026, officially the LI-NING Hong Kong Open, was set for Tuesday 17 to Sunday 22 November 2026 at Kai Tak Arena in Kowloon, Hong Kong. It is a BWF World Tour Super 500 tournament that draws top players from China, Japan, Korea and Taiwan. Tickets were sold through the organiser and its ticketing partner.
+quickAnswer: The Hong Kong Open (Badminton) 2026, officially the LI-NING Hong Kong Open, was set for Tuesday 17 to Sunday 22 November 2026 at Kai Tak Arena in Kowloon, Hong Kong. In 2026 it was a BWF World Tour Super 500 tournament, and it draws top players from China, Japan, Korea and Taiwan. Tickets were sold through the organiser and its ticketing partner.
 faq:
   - q: When is the Hong Kong Open badminton 2026?
     a: The LI-NING Hong Kong Open 2026 was set for Tuesday 17 November to Sunday 22 November 2026. The finals were scheduled for the last day.
@@ -25,7 +25,7 @@ faq:
   - q: How do I get to Kai Tak Arena by MTR?
     a: Take the Tuen Ma Line to Kai Tak Station, which is the closest stop. Sung Wong Toi on the same line is an alternative. From Hong Kong Island, change to the Tuen Ma Line at Admiralty or Hung Hom.
   - q: What level of tournament is the Hong Kong Open?
-    a: It is a BWF World Tour Super 500 event, with men's and women's singles, men's and women's doubles, and mixed doubles. The field draws heavily from China, Japan, Korea and Taiwan.
+    a: The 2026 edition was a BWF World Tour Super 500 event, with men's and women's singles, men's and women's doubles, and mixed doubles. The field draws heavily from China, Japan, Korea and Taiwan.
   - q: How long does a badminton match last?
     a: Matches are best of three games to 21 points. Singles typically last from about 40 minutes to over an hour, and doubles are often shorter.
 aiGenerated: true
@@ -38,10 +38,11 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2027-01-01'
 ---
 ## Six days, five draws, one arena
 
-The Hong Kong Open spans six days and builds to the finals. The 2026 edition, branded the LI-NING Hong Kong Open, was set for Tuesday 17 November to Sunday 22 November. The tournament sits at Super 500 level on the BWF World Tour, the middle rung of the circuit, which means meaningful ranking points and fields that usually include players from the world's top 20.
+The Hong Kong Open spans six days and builds to the finals. The 2026 edition, branded the LI-NING Hong Kong Open, was set for Tuesday 17 November to Sunday 22 November. In 2026 the tournament sat at Super 500 level on the BWF World Tour, the middle rung of the circuit. That level means meaningful ranking points and fields that usually include players from the world's top 20.
 
 Five disciplines share the courts:
 

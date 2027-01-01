@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tokyo-marathon-2027
-srcHash: '3a88f94aead4'
+srcHash: 'f7e0665d246c'
 title: 'Maratón de Tokio 2027: fechas, inscripciones y recorrido (Tokio)'
 description: La vigésima edición del Maratón de Tokio es el domingo 7 de marzo de 2027. La salida está en el Edificio del Gobierno Metropolitano de Tokio, en Shinjuku, y la meta, junto a la estación de Tokio.
 quickAnswer: La vigésima edición del Maratón de Tokio es el domingo 7 de marzo de 2027. La salida está en el Edificio del Gobierno Metropolitano de Tokio, en Shinjuku, y la meta, junto a la estación de Tokio. Para ver la carrera desde la calle no hace falta entrada y es gratis. Las inscripciones de corredores, el programa y la información para participantes se publican en marathon.tokyo.
@@ -26,7 +26,7 @@ La fecha de la carrera de 2027 es el **domingo 7 de marzo de 2027**, y se trata 
 
 La prueba ha crecido a gran velocidad. Su primera edición data de 2007, y en 2013 entró a formar parte de los Abbott World Marathon Majors junto a Boston, Londres, Berlín, Chicago y Nueva York.
 
-Esa categoría atrae a corredores de élite en busca de buenas marcas sobre un trazado casi llano. También reúne a decenas de miles de aficionados llegados de todo el mundo, muchos de los cuales aspiran a la medalla de seis estrellas que se obtiene al completar todos los Majors.
+Esa categoría atrae a corredores de élite en busca de buenas marcas sobre un trazado casi llano. También reúne a decenas de miles de aficionados llegados de todo el mundo, muchos de los cuales aspiran a la medalla de seis estrellas que se obtiene al completar los seis primeros Majors, entre ellos el de Tokio.
 
 A comienzos de marzo, en Tokio suele hacer un tiempo fresco y seco. Para entonces la floración del ciruelo casi ha terminado y los cerezos aún no se han abierto. Es un clima ideal para correr, aunque quienes pasan horas de pie junto al recorrido suelen notar el frío.
 

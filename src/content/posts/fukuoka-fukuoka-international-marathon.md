@@ -23,7 +23,7 @@ gallery: []
 tags:
   - fukuoka
   - event
-quickAnswer: The Fukuoka International Marathon takes place in Fukuoka on December 6, 2026. It is an elite IAAF Gold Label men's race, so spectators need no tickets to watch from the roadside. The traditional venue is Heiwadai Athletic Stadium beside Ohori Park, and the course runs along Hakata Bay.
+quickAnswer: The Fukuoka International Marathon takes place in Fukuoka on December 6, 2026. It is an elite men's race with a World Athletics label, and spectators need no tickets to watch from the roadside. The traditional venue is Heiwadai Athletic Stadium beside Ohori Park, and the course runs along Hakata Bay.
 faq:
   - q: When is the Fukuoka International Marathon in 2026?
     a: The 2026 edition is held on December 6, 2026. The race takes place every year in early December.
@@ -38,10 +38,11 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-01'
 ---
 ## An elite race with a long record
 
-Fukuoka is one of road running's oldest proving grounds. The race began in 1947, and its IAAF Gold Label status puts it among the top-ranked marathons in the world. It is a men's race for qualified elite runners. Strict qualifying times keep the field small and fast.
+Fukuoka is one of road running's oldest proving grounds. The race began in 1947, and it holds a World Athletics label, which requires an international elite field. It is a men's race for qualified elite runners. Strict qualifying times keep the field small and fast.
 
 The record books explain why Japanese running fans treat it with near-reverence:
 

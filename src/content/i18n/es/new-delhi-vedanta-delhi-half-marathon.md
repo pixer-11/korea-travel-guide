@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-delhi-vedanta-delhi-half-marathon
-srcHash: '8cc5e883e401'
+srcHash: '0ca14b4cb217'
 title: 'Medio Maratón Vedanta de Delhi: fechas, inscripciones y sede (Nueva Delhi)'
-description: El Medio Maratón Vedanta de Delhi 2026 tenía su fecha anunciada para finales de octubre en Nueva Delhi. Es una carrera en ruta con certificación AIMS y Etiqueta de Oro de la IAAF.
-quickAnswer: Las fechas anunciadas situaban el Medio Maratón Vedanta de Delhi (Vedanta Delhi Half Marathon) 2026 a finales de octubre de 2026, en Nueva Delhi. Esta carrera cuenta con la certificación AIMS y la Etiqueta de Oro de la IAAF, y en un mismo recorrido reúne a corredores internacionales de élite con miles de participantes populares. En ediciones anteriores, el estadio Jawaharlal Nehru ha sido su centro neurálgico y el trazado ha discurrido por las amplias avenidas que rodean la Puerta de la India (India Gate) y Kartavya Path.
+description: El Medio Maratón Vedanta de Delhi 2026 tenía su fecha anunciada para finales de octubre en Nueva Delhi. Es una carrera en ruta con certificación AIMS y Etiqueta de Oro de World Athletics.
+quickAnswer: Las fechas anunciadas situaban el Medio Maratón Vedanta de Delhi (Vedanta Delhi Half Marathon) 2026 a finales de octubre de 2026, en Nueva Delhi. Esta carrera cuenta con la certificación AIMS y la Etiqueta de Oro de World Athletics, y en un mismo recorrido reúne a corredores internacionales de élite con miles de participantes populares. En ediciones anteriores, el estadio Jawaharlal Nehru ha sido su centro neurálgico y el trazado ha discurrido por las amplias avenidas que rodean la Puerta de la India (India Gate) y Kartavya Path.
 faq:
   - q: ¿Cuándo era el Medio Maratón Vedanta de Delhi 2026?
-    a: Las fechas anunciadas para la edición de 2026 eran a finales de octubre de 2026, en Nueva Delhi. Se había concebido como una carrera con certificación AIMS y Etiqueta de Oro de la IAAF, abierta tanto a la élite como a corredores populares.
+    a: Las fechas anunciadas para la edición de 2026 eran a finales de octubre de 2026, en Nueva Delhi. Se había concebido como una carrera con certificación AIMS y Etiqueta de Oro de World Athletics, abierta tanto a la élite como a corredores populares.
   - q: ¿Dónde estaban la salida y la meta?
     a: En ediciones anteriores, tanto la salida como la meta se han situado en el estadio Jawaharlal Nehru, cerca de Lodhi Road. El recorrido atravesaba el centro de Nueva Delhi y pasaba por la Puerta de la India y Kartavya Path.
   - q: ¿Cómo se llegaba a la salida en transporte público?
@@ -20,7 +20,7 @@ faq:
 
 ## La gran carrera en ruta de Delhi, con participación de primer nivel mundial
 
-Pocas carreras urbanas de Asia reúnen a participantes tan variados como esta. El Medio Maratón Vedanta de Delhi se celebra cada año en Nueva Delhi y cuenta con la certificación AIMS y con la Etiqueta de Oro de la IAAF, la máxima categoría que otorga la federación de atletismo a las pruebas en ruta. En la práctica, los profesionales de África oriental que persiguen el récord del circuito toman la salida la misma mañana que los equipos de empresa y los debutantes.
+Pocas carreras urbanas de Asia reúnen a participantes tan variados como esta. El Medio Maratón Vedanta de Delhi se celebra cada año en Nueva Delhi y cuenta con la certificación AIMS y con la Etiqueta de Oro de World Athletics, la segunda más alta de las cuatro categorías que otorga la federación de atletismo a las pruebas en ruta. En la práctica, los profesionales de África oriental que persiguen el récord del circuito toman la salida la misma mañana que los equipos de empresa y los debutantes.
 
 Las fechas anunciadas para la edición de 2026 eran a finales de octubre. Procam International organiza la prueba desde su primera edición, en 2005, que tuvo a Airtel como patrocinador. En los últimos años la carrera ha llevado el nombre de Vedanta.
 

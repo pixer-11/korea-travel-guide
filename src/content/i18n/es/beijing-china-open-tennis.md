@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-china-open-tennis
-srcHash: '2ae4f171f93b'
+srcHash: 'a11627d014e0'
 title: 'Abierto de China (tenis): fechas, entradas y sede (Pekín)'
 description: 'Abierto de China (tenis) en Pekín, China: del 30 de septiembre al 6 de octubre de 2026. El torneo combinado de la ATP y la WTA tenía como sede prevista el Centro Nacional de Tenis.'
 quickAnswer: Las fechas anunciadas para el Abierto de China 2026 eran del 30 de septiembre al 6 de octubre. La sede era el Centro Nacional de Tenis de Pekín, y el torneo masculino de la ATP y el femenino de la WTA coincidían en una misma semana. Las entradas se vendían por sesiones, y las diurnas y las nocturnas correspondían a pistas distintas. El recinto se encuentra dentro del Parque Olímpico y tiene buen acceso en metro.
@@ -22,7 +22,7 @@ El Abierto de China (China Open) es una de las grandes paradas de la gira asiát
 
 ## La sede: el Centro Nacional de Tenis
 
-El torneo se disputa en el Centro Nacional de Tenis (National Tennis Center), dentro del complejo del Parque Olímpico (Olympic Green) que se construyó para los Juegos Olímpicos de Pekín 2008. Su pieza central es la Diamond Court, un estadio con forma de pétalos de loto y capacidad para unas 10.000 personas. A su alrededor se agrupan las pistas exteriores, donde se juegan las primeras rondas.
+El torneo se disputa en el Centro Nacional de Tenis (National Tennis Center), dentro del complejo del Parque Olímpico (Olympic Green) que se construyó para los Juegos Olímpicos de Pekín 2008. Su pieza central es la Diamond Court, un estadio con capacidad para unas 15.000 personas. A su alrededor se agrupan las pistas exteriores, donde se juegan las primeras rondas.
 
 Llegar en el metro de Pekín es sencillo:
 

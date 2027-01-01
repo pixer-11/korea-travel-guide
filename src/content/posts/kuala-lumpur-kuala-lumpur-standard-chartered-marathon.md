@@ -18,7 +18,7 @@ eventFactsAsked: true
 tags:
   - kuala lumpur
   - event
-quickAnswer: 'The Kuala Lumpur Standard Chartered Marathon 2026 was set for October 3-4, 2026: the 10km and 5km races on October 3, and the marathon and half marathon starting and finishing at Dataran Merdeka on October 4. It is Malaysia''s World Athletics Elite Label road race and draws tens of thousands of runners from over 70 countries.'
+quickAnswer: 'The Kuala Lumpur Standard Chartered Marathon 2026 was set for October 3-4, 2026: the 10km and 5km races on October 3, and the marathon and half marathon starting and finishing at Dataran Merdeka on October 4. It is a World Athletics Label road race and draws tens of thousands of runners from over 70 countries.'
 faq:
   - q: When is the Kuala Lumpur Standard Chartered Marathon 2026?
     a: The announced dates were October 3-4, 2026. The 10km and 5km races were on Saturday, October 3, and the marathon and half marathon on Sunday, October 4, both starting and finishing at Dataran Merdeka.
@@ -40,6 +40,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2027-01-01'
 ---
 ## A start line on Independence Square
 
@@ -56,7 +57,7 @@ The Kuala Lumpur Standard Chartered Marathon, KLSCM to most runners, splits acro
 
 The split suits groups. A family could run the 5km on Saturday and still be at the finish line to cheer the marathoners on Sunday. Faster runners sometimes treat the shorter Saturday races as a shakeout before heading home.
 
-The event holds a World Athletics Elite Label, which places it among the internationally recognised road races. That means an elite field up front. Behind them come tens of thousands of everyday runners, thousands of them from over 70 countries.
+The event holds a World Athletics label, which places it among the internationally recognised road races. That means an elite field up front. Behind them come tens of thousands of everyday runners, thousands of them from over 70 countries.
 
 ## Racing Kuala Lumpur's wet heat
 

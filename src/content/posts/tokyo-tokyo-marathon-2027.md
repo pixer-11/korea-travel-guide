@@ -40,7 +40,7 @@ heroImage:
     'y': 20
     top: 15
     bottom: 25
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 Two grey granite towers rise over Shinjuku's west side, and on race morning the avenue beneath them fills with runners. The Tokyo Metropolitan Government Building, known locally as Tochō, is where the Tokyo Marathon starts. Kenzo Tange designed it, and its twin-spired silhouette is the backdrop to every start-line photo.
@@ -51,7 +51,7 @@ The 2027 race date is **Sunday, March 7, 2027**, and this is the race's **20th e
 
 The race has grown fast. It first ran in 2007 and became one of the Abbott World Marathon Majors in 2013, alongside Boston, London, Berlin, Chicago and New York.
 
-That status brings in elite fields chasing fast times on a mostly flat course. It also brings tens of thousands of amateurs from around the world. Many of them are working toward the six-star medal for completing all the Majors.
+That status brings in elite fields chasing fast times on a mostly flat course. It also brings tens of thousands of amateurs from around the world. Many of them are working toward the six-star medal for completing the first six Majors, Tokyo among them.
 
 Early March in Tokyo is usually cool and dry. The plum blossom is mostly over and the cherry trees haven't opened yet. That suits runners, though spectators standing still for hours tend to feel the chill.
 

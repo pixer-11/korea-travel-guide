@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-byd-singapore-international-marathon-standard-chartered-singapore-mara
-srcHash: 'b954023baea5'
+srcHash: 'd36eba83e5bc'
 title: 'Maratón Internacional BYD de Singapur (Standard Chartered Singapore Marathon): fechas, inscripciones y recorrido (Singapur)'
 description: Las fechas anunciadas del Maratón Internacional BYD de Singapur (Standard Chartered Singapore Marathon) eran del 4 al 6 de diciembre de 2026. Esa edición estrenaba un formato de dos jornadas, con el medio maratón y el maratón en días distintos.
 quickAnswer: Las fechas anunciadas del Maratón Internacional BYD de Singapur (BYD Singapore International Marathon), también llamado Standard Chartered Singapore Marathon, eran del 4 al 6 de diciembre de 2026. La gran novedad era un formato de dos jornadas, con el medio maratón y el maratón completo en días distintos. La prueba reunía a más de 55,000 corredores. En la web oficial de la carrera se encontraban las inscripciones, que hacían las veces de entradas, y toda la información sobre el recorrido.
@@ -20,7 +20,7 @@ faq:
 
 ## Una carrera con Etiqueta de Oro en pleno trópico
 
-Era la única carrera en ruta del sudeste asiático con la Etiqueta de Oro de World Athletics, un distintivo que situaba el maratón de Singapur entre las grandes pruebas de la región. Atraía a más de 55,000 corredores, miles de ellos llegados en avión desde el extranjero.
+Era una carrera en ruta con la Etiqueta de Oro de World Athletics, un distintivo que situaba el maratón de Singapur entre las grandes pruebas de la región. Atraía a más de 55,000 corredores, miles de ellos llegados en avión desde el extranjero.
 
 Para la edición de 2026, las fechas anunciadas eran del 4 al 6 de diciembre. El cambio más importante afectaba a la propia estructura de la prueba: el medio maratón y el maratón pasaban a disputarse en días distintos. Así, los dos grupos más numerosos ya no tenían que compartir una única mañana de cortes de tráfico.
 

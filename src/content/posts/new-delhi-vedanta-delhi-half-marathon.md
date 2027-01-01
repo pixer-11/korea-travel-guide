@@ -1,6 +1,6 @@
 ---
 title: 'Vedanta Delhi Half Marathon: Dates, Tickets & Venue (New Delhi)'
-description: The Vedanta Delhi Half Marathon 2026 was set for late October in New Delhi. It is an AIMS-certified, IAAF Gold Label road race.
+description: The Vedanta Delhi Half Marathon 2026 was set for late October in New Delhi. It is an AIMS-certified, World Athletics Gold Label road race.
 country: India
 region: New Delhi
 category: event
@@ -16,10 +16,10 @@ eventFactsAsked: true
 tags:
   - new delhi
   - event
-quickAnswer: The Vedanta Delhi Half Marathon 2026 was set for late October 2026 in New Delhi. It is an AIMS-certified, IAAF Gold Label race that puts elite international runners and thousands of mass participants on the same course. Past editions have centred on Jawaharlal Nehru Stadium and passed the wide avenues around India Gate and Kartavya Path.
+quickAnswer: The Vedanta Delhi Half Marathon 2026 was set for late October 2026 in New Delhi. It is an AIMS-certified, World Athletics Gold Label race that puts elite international runners and thousands of mass participants on the same course. Past editions have centred on Jawaharlal Nehru Stadium and passed the wide avenues around India Gate and Kartavya Path.
 faq:
   - q: When is the Vedanta Delhi Half Marathon 2026?
-    a: The 2026 edition was set for late October 2026 in New Delhi. It was planned as an AIMS-certified, IAAF Gold Label race with elite and mass fields.
+    a: The 2026 edition was set for late October 2026 in New Delhi. It was planned as an AIMS-certified, World Athletics Gold Label race with elite and mass fields.
   - q: Where does the race start and finish?
     a: Past editions have started and finished at Jawaharlal Nehru Stadium near Lodhi Road. The course went through central New Delhi and passed India Gate and Kartavya Path.
   - q: How do I get to the start by public transport?
@@ -38,10 +38,11 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2027-01-01'
 ---
 ## Delhi's road race with a world-class field
 
-Few city races in Asia mix fields like this one. The Vedanta Delhi Half Marathon is an annual race in New Delhi. It carries AIMS certification and the IAAF Gold Label, the athletics federation's top road-race grade. In practice, East African professionals chasing course records set off on the same morning as office teams and first-timers.
+Few city races in Asia mix fields like this one. The Vedanta Delhi Half Marathon is an annual race in New Delhi. It carries AIMS certification and the World Athletics Gold Label, the second-highest of the federation's four road-race grades. In practice, East African professionals chasing course records set off on the same morning as office teams and first-timers.
 
 The 2026 edition was set for late October. Procam International has organised the event since its first edition in 2005, when it was sponsored by Airtel, and it has carried the Vedanta name in recent years.
 

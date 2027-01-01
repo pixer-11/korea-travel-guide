@@ -39,11 +39,12 @@ heroImage:
     x: 50
     'y': 50
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2027-01-01'
 ---
 
 ## A Gold Label race in the tropics
 
-It is Southeast Asia's only World Athletics Gold Label road race. That label puts Singapore's marathon in the top tier of road races in the region. It draws over 55,000 runners, and thousands of them fly in from abroad.
+It is a World Athletics Gold Label road race. That label puts Singapore's marathon in the top tier of road races in the region. It draws over 55,000 runners, and thousands of them fly in from abroad.
 
 The 2026 edition runs from December 4 to 6. Its biggest change is structural. The half marathon and the marathon now have separate days, so the two biggest fields are no longer crammed onto one morning of road closures.
 

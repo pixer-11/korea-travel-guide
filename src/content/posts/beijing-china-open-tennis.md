@@ -41,13 +41,13 @@ faq:
     a: A single day is enough to see several matches, but the grounds are large with overlapping courts, so many attendees spread visits across two or more days when catching both tours matters to them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 The China Open is one of the biggest stops on the Asian hard-court swing, and it's the rare combined event where the top men's and women's tours share the same grounds in the same week. For 2026, that week was set for September 30 through October 6, with ATP and WTA matches overlapping across the National Tennis Center's courts rather than split into separate tournaments back to back.
 
 ## The venue: National Tennis Center
 
-The tournament is based inside the National Tennis Center, part of the Olympic Green complex built for the 2008 Beijing Olympics. The centerpiece is the "Diamond Court," a lotus-petal-shaped stadium that seats roughly 10,000 and anchors a cluster of outer courts where early rounds play out.
+The tournament is based inside the National Tennis Center, part of the Olympic Green complex built for the 2008 Beijing Olympics. The centerpiece is the "Diamond Court," a stadium that seats roughly 15,000 and anchors a cluster of outer courts where early rounds play out.
 
 Getting there is straightforward on Beijing's subway system:
 

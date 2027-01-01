@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kuala-lumpur-kuala-lumpur-standard-chartered-marathon
-srcHash: '11ca5fd5e03e'
+srcHash: '79dc3505d420'
 title: 'Maratón Standard Chartered de Kuala Lumpur: fechas, inscripciones y sede (Kuala Lumpur)'
 description: El Maratón Standard Chartered de Kuala Lumpur 2026 estaba previsto para el 3 y el 4 de octubre de 2026. El maratón y el medio maratón tenían la salida y la meta en Dataran Merdeka.
-quickAnswer: El Maratón Standard Chartered de Kuala Lumpur 2026 estaba previsto para el 3 y el 4 de octubre de 2026. Las carreras de 10 km y 5 km eran el 3 de octubre. El maratón y el medio maratón, con salida y meta en Dataran Merdeka, eran el 4 de octubre. Es la carrera en ruta de Malasia que ostenta la Etiqueta Élite de World Athletics, y a ella acuden decenas de miles de corredores de más de 70 países.
+quickAnswer: El Maratón Standard Chartered de Kuala Lumpur 2026 estaba previsto para el 3 y el 4 de octubre de 2026. Las carreras de 10 km y 5 km eran el 3 de octubre. El maratón y el medio maratón, con salida y meta en Dataran Merdeka, eran el 4 de octubre. Es una carrera en ruta con etiqueta de World Athletics, y a ella acuden decenas de miles de corredores de más de 70 países.
 faq:
   - q: ¿Qué fechas tenía el Maratón Standard Chartered de Kuala Lumpur 2026?
     a: Las fechas anunciadas eran el 3 y el 4 de octubre de 2026. Las carreras de 10 km y 5 km eran el sábado 3 de octubre. El maratón y el medio maratón eran el domingo 4 de octubre, ambos con salida y meta en Dataran Merdeka.
@@ -33,7 +33,7 @@ El Maratón Standard Chartered de Kuala Lumpur, al que la mayoría de los corred
 
 Este reparto resulta cómodo para los grupos. Una familia podía correr los 5 km el sábado y acudir el domingo a la meta para animar a los maratonianos. Algunos corredores más rápidos aprovechan las pruebas cortas del sábado como rodaje suave antes de volver a casa.
 
-La prueba posee la Etiqueta Élite de World Athletics, lo que la sitúa entre las carreras en ruta con reconocimiento internacional. Por eso, en cabeza corre un pelotón de élite. Tras él avanzan decenas de miles de corredores populares, y miles de ellos proceden de más de 70 países.
+La prueba posee una etiqueta de World Athletics, lo que la sitúa entre las carreras en ruta con reconocimiento internacional. Por eso, en cabeza corre un pelotón de élite. Tras él avanzan decenas de miles de corredores populares, y miles de ellos proceden de más de 70 países.
 
 ## Correr en el calor húmedo de Kuala Lumpur
 

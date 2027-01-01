@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-open-badminton
-srcHash: '5fc6833c6028'
+srcHash: '08b463159e09'
 title: 'Abierto de Hong Kong de bádminton: fechas, entradas y sede (Hong Kong)'
 description: El LI-NING Hong Kong Open 2026, torneo de bádminton de categoría BWF Super 500, tenía como fechas anunciadas del 17 al 22 de noviembre de 2026 en el Kai Tak Arena, en Kowloon (Hong Kong).
-quickAnswer: Las fechas anunciadas para el Abierto de Hong Kong de bádminton 2026, cuyo nombre oficial era LI-NING Hong Kong Open, eran del martes 17 al domingo 22 de noviembre de 2026. La sede era el Kai Tak Arena, en Kowloon (Hong Kong). Se trata de un torneo Super 500 del BWF World Tour que reúne a los mejores jugadores de China, Japón, Corea y Taiwán. Las entradas se vendieron a través del organizador y de su socio de venta de entradas.
+quickAnswer: Las fechas anunciadas para el Abierto de Hong Kong de bádminton 2026, cuyo nombre oficial era LI-NING Hong Kong Open, eran del martes 17 al domingo 22 de noviembre de 2026. La sede era el Kai Tak Arena, en Kowloon (Hong Kong). En 2026 fue un torneo Super 500 del BWF World Tour, y reúne a los mejores jugadores de China, Japón, Corea y Taiwán. Las entradas se vendieron a través del organizador y de su socio de venta de entradas.
 faq:
   - q: ¿Qué fechas tenía el Abierto de Hong Kong de bádminton 2026?
     a: Las fechas anunciadas para el LI-NING Hong Kong Open 2026 eran del martes 17 al domingo 22 de noviembre de 2026. Las finales estaban programadas para el último día.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cómo se llegaba en MTR al Kai Tak Arena?
     a: La parada más cercana es la estación de Kai Tak, en la línea Tuen Ma. La de Sung Wong Toi, en esa misma línea, es una alternativa. Desde la isla de Hong Kong, el transbordo a la línea Tuen Ma se hace en Admiralty o en Hung Hom.
   - q: ¿De qué categoría es el Abierto de Hong Kong?
-    a: Es un torneo Super 500 del BWF World Tour, con individual masculino y femenino, dobles masculino y femenino, y dobles mixto. La mayor parte de los participantes procede de China, Japón, Corea y Taiwán.
+    a: La edición de 2026 fue un torneo Super 500 del BWF World Tour, con individual masculino y femenino, dobles masculino y femenino, y dobles mixto. La mayor parte de los participantes procede de China, Japón, Corea y Taiwán.
   - q: ¿Cuánto dura un partido de bádminton?
     a: Los partidos se juegan al mejor de tres juegos de 21 puntos. Un partido individual suele durar desde unos 40 minutos hasta más de una hora, y los de dobles acostumbran a ser más cortos.
 ---
 
 ## Seis días, cinco cuadros y un único pabellón
 
-El Abierto de Hong Kong se extiende a lo largo de seis días que culminan en las finales. Para la edición de 2026, bajo el nombre comercial LI-NING Hong Kong Open, las fechas anunciadas eran del martes 17 al domingo 22 de noviembre. El torneo pertenece a la categoría Super 500 del BWF World Tour, el escalón intermedio del circuito. Eso supone una cantidad considerable de puntos para la clasificación y, por lo general, cuadros con jugadores del top 20 mundial.
+El Abierto de Hong Kong se extiende a lo largo de seis días que culminan en las finales. Para la edición de 2026, bajo el nombre comercial LI-NING Hong Kong Open, las fechas anunciadas eran del martes 17 al domingo 22 de noviembre. En 2026 el torneo pertenecía a la categoría Super 500 del BWF World Tour, el escalón intermedio del circuito. Eso supone una cantidad considerable de puntos para la clasificación y, por lo general, cuadros con jugadores del top 20 mundial.
 
 Cinco modalidades comparten las pistas:
 

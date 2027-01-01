@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: buriram-buriram-marathon
-srcHash: 'fabfc45eebcf'
+srcHash: 'cbbd49ff748b'
 title: 'Maratón de Buriram: fechas, inscripciones y sede (Buriram)'
-description: El Maratón de Buriram es una carrera en ruta con etiqueta Plata (Silver Label) en Buriram (Tailandia). La fecha de la edición de 2027 es el 23 de enero y el punto de salida es el Chang International Circuit.
-quickAnswer: 'El Maratón de Buriram es una carrera en ruta con etiqueta Plata (Silver Label) en Buriram (Tailandia). La fecha de la edición de 2027 es el 23 de enero, con salida en el Chang International Circuit. Hay cuatro distancias: maratón, media maratón, 10 km y una carrera recreativa de 4,554 km. Toda la información sobre inscripciones y la prueba figura en burirammarathon.com. La mayoría de los corredores llega desde Bangkok en avión hasta el aeropuerto de Buriram o en tren por la línea del noreste, y se aloja después en la ciudad de Buriram, cerca del circuito.'
+description: El Maratón de Buriram es una carrera en ruta con etiqueta de World Athletics en Buriram (Tailandia). La fecha de la edición de 2027 es el 23 de enero y el punto de salida es el Chang International Circuit.
+quickAnswer: 'El Maratón de Buriram es una carrera en ruta con etiqueta de World Athletics en Buriram (Tailandia). La fecha de la edición de 2027 es el 23 de enero, con salida en el Chang International Circuit. Hay cuatro distancias: maratón, media maratón, 10 km y una carrera recreativa de 4,554 km. Toda la información sobre inscripciones y la prueba figura en burirammarathon.com. La mayoría de los corredores llega desde Bangkok en avión hasta el aeropuerto de Buriram o en tren por la línea del noreste, y se aloja después en la ciudad de Buriram, cerca del circuito.'
 faq:
   - q: ¿Cuándo es el Maratón de Buriram 2027?
     a: La edición de 2027 es la noche del sábado 23 de enero. La salida del maratón es en el Chang International Circuit de Buriram y la meta está en el Chang Arena.
@@ -22,7 +22,7 @@ faq:
 
 Imagine la salida en un circuito de grado 1. El Chang International Circuit acoge el Gran Premio de Tailandia de MotoGP, y pocos corredores de ruta esperan encontrarse, al inicio de 42 kilómetros, con su amplia pista de asfalto, sus pianos pintados y sus enormes tribunas. El Maratón de Buriram gira en torno a este circuito, lo que le aporta una envergadura y un acabado que muy pocas pruebas de provincias en Tailandia pueden igualar.
 
-La edición de 2027 es una carrera nocturna el 23 de enero. Patrocinada por Chang Mineral, la carrera ostenta la etiqueta Plata (Silver Label), una calificación que la sitúa entre las pruebas en ruta mejor organizadas de Asia. Las cuatro pruebas son el maratón completo, la media maratón, los 10 km y una carrera recreativa de 4,554 km.
+La edición de 2027 es una carrera nocturna el 23 de enero. Patrocinada por Chang Mineral, la carrera ostenta una etiqueta de World Athletics, una calificación que la sitúa entre las pruebas en ruta mejor organizadas de Asia. Las cuatro pruebas son el maratón completo, la media maratón, los 10 km y una carrera recreativa de 4,554 km.
 
 ## Fechas, distancias e inscripciones
 

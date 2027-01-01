@@ -25,7 +25,7 @@ gallery: []
 tags:
   - dubai
   - event
-quickAnswer: The Dubai Marathon 2027 takes place on Sunday, January 17, 2027, with the start on Umm Suqeim Road in Dubai. It is the race's 26th edition and carries World Athletics Gold Label status. The marathon sets off at 6:30am, before the Metro opens at 8am on Sundays, so come by taxi or car. Run numbers have to be collected between January 13 and 16.
+quickAnswer: The Dubai Marathon 2027 takes place on Sunday, January 17, 2027, with the start on Umm Suqeim Road in Dubai. It is the race's 26th edition and carries a World Athletics label. The marathon sets off at 6:30am, before the Metro opens at 8am on Sundays, so come by taxi or car. Run numbers have to be collected between January 13 and 16.
 faq:
   - q: When is the Dubai Marathon 2027?
     a: Sunday, January 17, 2027. It is the 26th edition of the race. The elite marathon starts at 5:45am, the mass marathon at 6:30am, the 10km at 8am and the 4km fun run at 10am.
@@ -34,19 +34,19 @@ faq:
   - q: What is the best way to reach the start?
     a: By taxi, Careem or car. The Metro opens at 8am on Sundays, which is too late for the marathon and the 10km. The taxi drop-off point is on Al Wasl Road, and the organiser asks runners to arrive at least 90 minutes before their start.
   - q: Is the course fast?
-    a: Yes. It is a World Athletics Gold Label race on flat city roads near sea level. Haile Gebrselassie won here three years in a row, from 2008 to 2010.
+    a: Yes. It is a World Athletics Label race on flat city roads near sea level. Haile Gebrselassie won here three years in a row, from 2008 to 2010.
   - q: Can spectators watch for free?
     a: Yes. Watching from the roadside needs no ticket. The wide pavements of the Umm Suqeim residential streets are the usual places to stand.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-27'
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 eventOffers:
   url: https://dubaimarathon.org
 ---
-## A Gold Label race on a winter Sunday
+## A flat city race on a winter Sunday
 
-The 26th Dubai Marathon takes place on Sunday, January 17, 2027. World Athletics gives it Gold Label status, one of the top tiers of its road race labels. That means an elite field is on the same tarmac as the mass race.
+The 26th Dubai Marathon takes place on Sunday, January 17, 2027. It holds a World Athletics label, and those labels require an international elite field. That puts top runners on the same tarmac as the mass race.
 
 The marathon starts on Umm Suqeim Road, and the 10km on Al Sufouh Road, just past Madinat Jumeirah. Umm Suqeim Road runs inland from the Jumeirah coast toward Sheikh Zayed Road and Mall of the Emirates. Expect flat, wide asphalt with almost no gradient. That flatness is why Dubai has a reputation for fast times, and Ethiopian runners have dominated the podium for years.
 
