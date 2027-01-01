@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-kanye-west-jakarta
-srcHash: '6e2699674a9f'
+srcHash: 'ea94d9498cb9'
 title: 'Kanye West en Yakarta: fechas, entradas y recinto (Yakarta)'
 description: El concierto de Kanye West en Yakarta estaba programado para el 24 de octubre de 2026 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Las entradas se vendían en los canales oficiales del promotor.
 quickAnswer: El concierto de Kanye West en Yakarta estaba programado para el 24 de octubre de 2026 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Las entradas se vendían en los canales oficiales del promotor. Para llegar, lo más sencillo era tomar el MRT Jakarta hasta la estación Istora Mandiri y recorrer después un breve tramo a pie por el complejo GBK.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde era el concierto de Kanye West en Yakarta?
     a: En el estadio principal Gelora Bung Karno, dentro del complejo deportivo GBK de Senayan, en Yakarta Central. La fecha anunciada era el 24 de octubre de 2026.
   - q: ¿Cuál era la mejor forma de llegar a Gelora Bung Karno?
-    a: La línea Norte-Sur del MRT Jakarta llega a las estaciones Istora Mandiri y Senayan. El corredor 1 de TransJakarta tiene parada en Gelora Bung Karno, y los trenes KRL paran en Palmerah, en el lado oeste.
+    a: La línea Norte-Sur del MRT Jakarta llega a las estaciones Istora Mandiri y Senayan. El corredor 1 de TransJakarta tiene parada en Senayan Bank Jakarta (antes Gelora Bung Karno), y los trenes KRL paran en Palmerah, en el lado oeste.
   - q: ¿Hacía falta un documento de identidad para entrar?
     a: En los conciertos en estadios de Indonesia, las entradas suelen ir vinculadas al nombre del comprador, por lo que los asistentes acostumbran a llevar el pasaporte o el KTP con el que hicieron la compra. Además, muchos promotores canjean la entrada electrónica por una pulsera antes del acceso.
   - q: ¿Estaba cubierto el estadio en caso de lluvia?
@@ -29,7 +29,7 @@ El recinto se inauguró con motivo de los Juegos Asiáticos de 1962 y se reconst
 La avenida Jalan Sudirman se colapsa cualquier tarde, y la afluencia de público a un estadio empeora aún más la situación. El tren era la opción fiable.
 
 - **MRT Jakarta (línea Norte-Sur):** la estación Istora Mandiri da al extremo oriental del complejo. La de Senayan está una parada más al norte.
-- **Corredor 1 de TransJakarta:** la parada Gelora Bung Karno se encuentra en el carril bus de Sudirman.
+- **Corredor 1 de TransJakarta:** la parada Senayan Bank Jakarta (antes Gelora Bung Karno) se encuentra en el carril bus de Sudirman.
 - **KRL Commuter Line:** la estación de Palmerah, en la línea de Rangkasbitung, está en el lado oeste del complejo, a poca distancia a pie.
 - **Gojek y Grab:** tras los grandes conciertos, las recogidas de vehículos con conductor se saturan. La mayoría de la gente caminaba hasta Senayan City o Plaza Senayan antes de pedir un coche.
 

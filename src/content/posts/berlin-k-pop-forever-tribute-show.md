@@ -30,7 +30,7 @@ tags:
 quickAnswer: K-Pop Forever! (Tribute Show) plays Uber Arena in Berlin's Friedrichshain district on October 18, 2026. Tribute performers cover hits by BLACKPINK, BTS and TWICE, in a show inspired by the K-Pop Demon Hunters craze. The arena is a short walk from Warschauer Straße station (S-Bahn and U1).
 faq:
   - q: When and where is K-Pop Forever! in Berlin?
-    a: Sunday, October 18, 2026, at Uber Arena on Mercedes-Platz in Friedrichshain, across the road from the East Side Gallery.
+    a: Sunday, October 18, 2026, at Uber Arena on Uber Platz in Friedrichshain, across the road from the East Side Gallery.
   - q: Will BLACKPINK, BTS or TWICE perform?
     a: 'No. It is a tribute show: a cast of performers covers those groups'' hits. The show takes its inspiration from the K-Pop Demon Hunters film.'
   - q: What is the nearest station to Uber Arena?
@@ -38,9 +38,10 @@ faq:
   - q: Can I bring a lightstick and a bag?
     a: Fans routinely bring official lightsticks. Uber Arena applies a small-bag policy at entry, so attendees usually carry only a compact bag.
   - q: What is near the venue?
-    a: The East Side Gallery stretch of the Berlin Wall, the Oberbaum Bridge into Kreuzberg, and the restaurants and cinema on Mercedes-Platz.
+    a: The East Side Gallery stretch of the Berlin Wall, the Oberbaum Bridge into Kreuzberg, and the restaurants and cinema on Uber Platz.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A tribute night, not a reunion
@@ -51,11 +52,11 @@ The timing comes from *K-Pop Demon Hunters*, the 2025 animated Netflix film. It 
 
 ## Uber Arena on the Spree
 
-Uber Arena is Berlin's largest indoor venue, called Mercedes-Benz Arena until 2024. It sits on Mercedes-Platz in Friedrichshain, an open square of restaurants, a cinema and the Uber Eats Music Hall. The bowl is steeply raked and wraps around the floor. That means upper-tier seats still face the stage directly rather than looking across it.
+Uber Arena is Berlin's largest indoor venue, called Mercedes-Benz Arena until 2024. It sits on Uber Platz (formerly Mercedes-Platz) in Friedrichshain, an open square of restaurants, a cinema and the Uber Eats Music Hall. The bowl is steeply raked and wraps around the floor. That means upper-tier seats still face the stage directly rather than looking across it.
 
 Directly across the road runs the East Side Gallery, the longest surviving stretch of the Berlin Wall, painted with murals. The Oberbaum Bridge, red brick with twin towers, crosses the Spree to Kreuzberg a few minutes' walk east.
 
-## Reaching Mercedes-Platz
+## Reaching Uber Platz
 
 Public transport is the normal way in. Parking around the square is limited and expensive on event nights.
 
@@ -76,4 +77,4 @@ K-pop crowds follow their own rituals, even at a tribute night. This is how they
 - **Payment**: food and drink stands inside the arena are cashless, so cards and phone payment are what people use.
 - **Dressing up**: outfits copying the film's characters or group concert looks are common. Nobody bats an eye on the S-Bahn.
 
-Many fans eat before doors on Mercedes-Platz, where chain restaurants line the square. Others head across the bridge to the cheaper kebab and noodle shops of Kreuzberg. The organiser publishes the show times and ticket links on its own channels, and the arena lists the event on its calendar.
+Many fans eat before doors on Uber Platz, where chain restaurants line the square. Others head across the bridge to the cheaper kebab and noodle shops of Kreuzberg. The organiser publishes the show times and ticket links on its own channels, and the arena lists the event on its calendar.

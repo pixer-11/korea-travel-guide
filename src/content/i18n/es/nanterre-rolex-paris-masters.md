@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nanterre-rolex-paris-masters
-srcHash: '373f88fff5e5'
+srcHash: '5498ec2f1d0d'
 title: 'Rolex Paris Masters: fechas, entradas y sede (Nanterre)'
 description: Las fechas anunciadas para el Rolex Paris Masters 2026 eran del 31 de octubre al 8 de noviembre de 2026, en el Plenitude Arena de Nanterre, en el extremo occidental de La Défense.
 quickAnswer: Las fechas anunciadas para el Rolex Paris Masters 2026 eran del 31 de octubre al 8 de noviembre de 2026. La sede era el Plenitude Arena de Nanterre, situado en el extremo occidental del distrito de negocios de La Défense, a las puertas de París. Es el último ATP Masters 1000 de la temporada antes de las ATP Finals. La mayoría de los aficionados llega a La Défense en el RER A o en la línea 1 del metro y desde allí camina unos diez minutos hasta el estadio, dejando atrás el Grande Arche.
@@ -28,7 +28,7 @@ Su lugar a finales de otoño en el calendario condiciona toda la semana. En novi
 
 ## El interior del Plenitude Arena
 
-En esencia, el edificio es un estadio de rugby con techo. El Plenitude Arena, conocido durante años como Paris La Défense Arena, es la casa del club de rugby Racing 92. Figura entre los mayores recintos cubiertos de Europa, así que la instalación de tenis se monta dentro de un espacio mucho más amplio.
+En esencia, el edificio es un estadio de rugby con techo. El Plenitude Arena, conocido durante años como Paris La Défense Arena, fue construido por el club de rugby Racing 92. Figura entre los mayores recintos cubiertos de Europa, así que la instalación de tenis se monta dentro de un espacio mucho más amplio.
 
 La pista es de superficie dura y queda bajo una cubierta fija: ni viento, ni sol, ni interrupciones por lluvia. Los jugadores encuentran así unas condiciones previsibles, y quien tiene entrada disfruta de una jornada completa de tenis, haga el tiempo que haga bajo el cielo de noviembre.
 

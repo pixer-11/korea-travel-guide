@@ -37,7 +37,7 @@ faq:
     a: The Cerro de los Ángeles is a hill east of central Getafe with the Monument to the Sacred Heart and views towards Madrid. In the town centre you'll find the Catedral de Santa María Magdalena.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A winter half on Madrid's southern edge
@@ -61,7 +61,7 @@ Runners must be at least 18 on race day. Registration closes at midnight as Janu
 
 ## Estadio Juan de la Cierva and the Avenida Juan de Borbón start
 
-The race hub is an athletics stadium. Don't confuse it with the Coliseum Alfonso Pérez, where Getafe CF plays football. Estadio Juan de la Cierva is the town's track venue, with a running track and terraced seating.
+The race hub is an athletics stadium. Don't confuse it with the Coliseum, where Getafe CF plays football. Estadio Juan de la Cierva is the town's track venue, with a running track and terraced seating.
 
 On race morning the start line goes up outside on Avenida Juan de Borbón. Runners usually warm up on the streets around the stadium and drift towards their pens in the final minutes. Families and friends spread out along the avenue to watch the field leave.
 

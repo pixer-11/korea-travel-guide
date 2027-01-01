@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tainan-tainan-art-museum
-srcHash: '47ef74d36727'
+srcHash: 'f3ca40668bb4'
 title: 'Museo Nacional de Arte Moderno de Tainan: Guía de viaje (4,7★)'
 description: El Museo Nacional de Arte Moderno de Tainan, antiguo Edificio 2 del Museo de Arte de Tainan, abre de martes a domingo de 10:00 a 18:00 y los sábados hasta las 21:00. 4,7★ (962 reseñas).
 quickAnswer: El Museo Nacional de Arte Moderno de Tainan ocupa el edificio blanco cercano al Templo de Confucio que hasta finales de 2025 fue el Edificio 2 del Museo de Arte de Tainan. Abre de martes a domingo de 10:00 a 18:00 y los sábados hasta las 21:00. Los lunes suele cerrar. Conviene reservar entre 90 minutos y dos horas para la visita y llegar justo a las 10:00 entre semana para evitar las aglomeraciones. Hay que conservar la entrada, ya que ese mismo día también permite visitar el Museo de Arte de Tainan, a pocos minutos a pie.
@@ -30,7 +30,7 @@ El Museo de Arte de Tainan sigue funcionando en el antiguo Edificio 1, una comis
 
 El museo se encuentra en el número 1 de la sección 2 de Zhongyi Road, en pleno corazón administrativo histórico de Tainan. El Templo de Confucio está a unos cinco minutos a pie y la Torre Chihkan, a unos 15.
 
-Desde la Estación de Ferrocarril de Tainan, el trayecto en taxi o en YouBike es corto. Los autobuses urbanos de las líneas 1, 2, 6, 7, 10, 11 y 98 tienen paradas a unos cinco minutos a pie del museo, en el Templo de Confucio, el distrito de Minsheng o la escuela secundaria Jiansing. Desde la estación de tren de alta velocidad, hay que tomar el autobús lanzadera H31 hasta la escuela secundaria Jiansing.
+Desde la Estación de Ferrocarril de Tainan, el trayecto en taxi o en YouBike es corto. Los autobuses urbanos de las líneas 6, 7, 10, 11, 98, 101 y 102 tienen paradas a unos cinco minutos a pie del museo, en el Templo de Confucio, el distrito de Minsheng o la escuela secundaria Jiansing. Desde la estación de tren de alta velocidad, hay que tomar el autobús lanzadera H31 hasta la escuela secundaria Jiansing.
 
 ## Qué ver en el interior
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-hatsune-miku-concert
-srcHash: 'ffaabe0d7e2b'
+srcHash: '6813823a362b'
 title: 初音未来伦敦演唱会：日期、门票与场馆
 description: 初音未来伦敦演唱会的日程为2026年11月12日，地点是格林尼治半岛上的O2体育馆（The O2）。
 quickAnswer: 初音未来伦敦演唱会的日程为2026年11月12日，地点是格林尼治半岛上的O2体育馆（The O2）。O2体育馆的演出门票通过场馆官网及其授权票务合作方发售。离场馆最近的地铁站是朱比利线（Jubilee line）的北格林尼治站（North Greenwich），出站步行不远即到。
@@ -9,7 +9,7 @@ faq:
   - q: 初音未来伦敦演唱会的时间和地点是什么？
     a: 演唱会日期为2026年11月12日，地点是伦敦东南部格林尼治半岛上的O2体育馆。
   - q: 怎样前往O2体育馆？
-    a: 最快的方式是乘坐朱比利线到北格林尼治站，车站就在体育馆旁边。此外还可以搭乘泰晤士河上的Uber Boat by Thames Clippers水上巴士，从皇家码头区（Royal Docks）乘坐IFS Cloud缆车（IFS Cloud Cable Car），或乘坐以北格林尼治公交总站为终点的公交车。
+    a: 最快的方式是乘坐朱比利线到北格林尼治站，车站就在体育馆旁边。此外还可以搭乘泰晤士河上的Uber Boat by Thames Clippers水上巴士，从皇家码头区（Royal Docks）乘坐伦敦缆车（London Cable Car），或乘坐以北格林尼治公交总站为终点的公交车。
   - q: 初音未来是真人歌手吗？
     a: 不是。她是一款VOCALOID歌声合成软件，由克理普敦未来媒体（Crypton Future Media）开发，声音取材自藤田咲的录音。演唱会上，她的动画形象投影在透明屏幕上，乐队则在现场伴奏。
   - q: 门票在哪里出售？
@@ -32,7 +32,7 @@ faq:
 
 - **朱比利线（Jubilee line）**：在北格林尼治站（North Greenwich）下车，出站几乎就是场馆的前广场。
 - **Uber Boat by Thames Clippers**：这条线路的水上巴士停靠O2旁边的码头。
-- **IFS Cloud缆车（IFS Cloud Cable Car）**：从皇家码头区（Royal Docks）出发，横跨泰晤士河直达半岛。
+- **伦敦缆车（London Cable Car）**：从皇家码头区（Royal Docks）出发，横跨泰晤士河直达半岛。
 - **公交车**：以地铁站旁的北格林尼治公交总站为终点。
 
 体育馆的演出一结束，全场观众会同时涌向朱比利线，工作人员常常在车站入口处拦住人流、分批放行。因此，许多观众会选择乘船离开，或者在穹顶内的餐厅里坐等高峰过去。坐船往上游走一站就是格林尼治，卡蒂萨克号（Cutty Sark）和皇家天文台都在那里。

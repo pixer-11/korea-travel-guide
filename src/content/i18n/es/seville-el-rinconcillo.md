@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-el-rinconcillo
-srcHash: 'b8c7c69ac57c'
+srcHash: '73da2d01624c'
 title: 'El Rinconcillo: dónde comer en Sevilla (4,3★)'
 description: El Rinconcillo, en Santa Catalina, en el Casco Antiguo, es el bar de tapas más antiguo de Sevilla y data de 1670. Prueba las espinacas con garbanzos, el salmorejo y los embutidos cortados en la barra de caoba, todo regado con una copa de su extensa carta de vinos de Jerez y Rioja. 4,3★ (15.169 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Rinconcillo, en Santa Catalina, en el Casco Antiguo, es el bar de tapas más antiguo de Sevilla y data de 1670. Prueba las espinacas con garbanzos, el salmorejo y los embutidos cortados en la barra de caoba, todo regado con una copa de su extensa carta de vinos de Jerez y Rioja. Es un lugar muy popular, así que cuenta con tener que esperar y disfruta del ritual de ver cómo anotan tu cuenta con tiza en la barra como parte del espectáculo.
@@ -28,7 +28,7 @@ Aquí no se viene buscando novedad, sino porque este es el modelo que todos los 
 
 El Rinconcillo se encuentra en Calle Gerona, 40, en el barrio de Santa Catalina, en el Casco Antiguo. Está a un cómodo paseo de 10-12 minutos de la Catedral y del Metropol Parasol (Las Setas), y a una distancia similar de la plaza llena de bares de la Alameda si vienes de pasear por esa zona.
 
-No hay una parada de metro justo a la puerta. El centro histórico de Sevilla es lo bastante compacto como para que lo habitual sea llegar a pie o en un breve trayecto en taxi. Si vienes de más lejos, las líneas de autobús urbano C1/C2 bordean las rondas del casco antiguo, pero, sinceramente, la mayoría de los visitantes llega caminando como parte de un recorrido más amplio por el barrio antiguo.
+No hay una parada de metro justo a la puerta. El centro histórico de Sevilla es lo bastante compacto como para que lo habitual sea llegar a pie o en un breve trayecto en taxi. Si vienes de más lejos, las líneas de autobús urbano C3/C4 bordean las rondas del casco antiguo, pero, sinceramente, la mayoría de los visitantes llega caminando como parte de un recorrido más amplio por el barrio antiguo.
 
 ## Qué comer
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-old-los-angeles-zoo
-srcHash: '7b3c685e8c49'
+srcHash: 'a9ef3512bd5a'
 title: 'Antiguo Zoológico de Los Ángeles: Guía de viaje (4.6★)'
 description: 'El Antiguo Zoológico de Los Ángeles es un sitio en ruinas, gratuito y al aire libre, dentro de Griffith Park, donde se puede caminar entre grutas de concreto agrietadas y cubiertas de grafiti que albergaron animales desde 1912 hasta el cierre del zoológico en 1966. 4.6★ (1,524 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Antiguo Zoológico de Los Ángeles es un sitio en ruinas, gratuito y al aire libre, dentro de Griffith Park, donde se puede caminar entre grutas de concreto agrietadas y cubiertas de grafiti que albergaron animales desde 1912 hasta el cierre del zoológico en 1966. Abre todos los días de 5:30 a. m. a 10:30 p. m., y el momento más tranquilo es los fines de semana por la mañana, entre las 7 y las 9, antes de que los grupos con picnics y los niños que trepan por las jaulas tomen el lugar a media mañana. Calcula entre 45 y 90 minutos para la visita, usa calzado que no te importe ensuciar y lleva una linterna frontal si quieres asomarte a las jaulas más oscuras.
@@ -28,7 +28,7 @@ En lugar de demoler las viejas grutas, la ciudad las dejó en pie, y Griffith Pa
 
 El sitio se encuentra dentro de Griffith Park, en 4801 Griffith Park Dr, muy cerca de Crystal Springs Drive, junto al carrusel del parque y al Autry Museum of the American West. Si vas en auto, hay estacionamiento gratuito a lo largo de Crystal Springs Drive y en los lotes cercanos a las zonas de picnic; conviene llegar temprano los fines de semana, ya que los lugares cerca del antiguo zoológico se llenan rápido en cuanto empiezan a llegar las familias.
 
-En transporte público, el autobús 96 de LA Metro llega hasta Griffith Park con paradas a poca distancia caminando; si vienes desde Hollywood o Los Feliz —ambos a unos diez minutos en auto—, lo más sencillo es tomar un taxi o un servicio de transporte privado y pedir que te dejen en el "Old Zoo Picnic Area".
+En transporte público, el autobús 296 de LA Metro llega hasta Griffith Park con paradas a poca distancia caminando; si vienes desde Hollywood o Los Feliz —ambos a unos diez minutos en auto—, lo más sencillo es tomar un taxi o un servicio de transporte privado y pedir que te dejen en el "Old Zoo Picnic Area".
 
 ## Qué ver
 

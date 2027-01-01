@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-predator-league-korea-2027
-srcHash: '1721b0a8a7a2'
+srcHash: '9bfa8fc2be34'
 title: 'Predator League Korea 2027: fechas, entradas y sede (Seúl)'
 description: Predator League Korea 2027 fue un torneo de esports organizado por Acer en Seúl y programado para el 21 y 22 de noviembre de 2026. El 2027 de su nombre correspondía a la temporada.
 quickAnswer: Predator League Korea 2027 fue un torneo de esports en Seúl cuyas fechas anunciadas eran el 21 y el 22 de noviembre de 2026. Lo organizaba Acer bajo su marca de gaming Predator, y el 2027 del nombre aludía a la temporada, no al año natural. En Seúl, un fin de semana de competición como este convivía con los espacios de esports que abren todo el año, como LoL Park, en el barrio de Jongno.
@@ -92,7 +92,7 @@ Para entonces, la mayoría de los ginkgos de las calles ya han perdido la hoja, 
 
 Ninguna otra ciudad cuenta con tantos recintos permanentes de esports como Seúl, y un viaje a Predator League encaja de maravilla con ellos.
 
-- **LoL Park**: el estadio que Riot dedica a League of Legends, dentro del edificio Gran Seoul de Jongno y junto a la estación de Jonggak (línea 1). Allí se disputan partidos de la LCK y es el recinto de esports más conocido de la ciudad.
+- **LoL Park** (oficialmente CHZZK LoL Park desde diciembre de 2025): el estadio que Riot dedica a League of Legends, dentro del edificio Gran Seoul de Jongno y junto a la estación de Jonggak (línea 1). Allí se disputan partidos de la LCK y es el recinto de esports más conocido de la ciudad.
 - **Mercado de electrónica de Yongsan (Yongsan Electronics Market)**: un laberinto de tiendas de componentes, periféricos y portátiles junto a la estación de Yongsan (línea 1). Desde hace décadas, es donde los aficionados de Seúl compran las piezas para montar sus PC.
 - **PC bang de Hongdae**: las calles estudiantiles que rodean la estación de la Universidad Hongik (Hongik University Station, línea 2) están repletas de PC bang. Muchos disponen de monitores de alta frecuencia de refresco y equipos gaming completos, y se paga por horas.
 - **Gangnam y COEX**: en el centro comercial COEX Mall de Samseong (línea 2) se encuentran la Biblioteca Starfield, numerosos patios de comidas y una larga sucesión de tiendas de tecnología y videojuegos.

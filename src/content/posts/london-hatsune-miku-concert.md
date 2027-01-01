@@ -32,7 +32,7 @@ faq:
   - q: When and where is the Hatsune Miku concert in London?
     a: It was set for November 12, 2026, at The O2 arena on Greenwich Peninsula in south-east London.
   - q: How do I get to The O2?
-    a: The quickest way is the Jubilee line to North Greenwich, which is right next to the arena. Other options are the Uber Boat by Thames Clippers river bus, the IFS Cloud Cable Car from Royal Docks, and the buses that end at North Greenwich bus station.
+    a: The quickest way is the Jubilee line to North Greenwich, which is right next to the arena. Other options are the Uber Boat by Thames Clippers river bus, the London Cable Car from Royal Docks, and the buses that end at North Greenwich bus station.
   - q: Is Hatsune Miku a real singer?
     a: No. She is a Vocaloid, voice-synthesiser software made by Crypton Future Media and based on recordings of Saki Fujita. At concerts her animated figure is projected onto a transparent screen while a live band plays.
   - q: Where are tickets sold?
@@ -41,6 +41,7 @@ faq:
     a: Most fans at Miku concerts carry a penlight that switches colour (teal is Miku's), plus spare batteries. Many also wear cosplay. Penlights are held at chest height so the people behind can still see.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A pop star made of light
 
@@ -56,7 +57,7 @@ Four routes serve the arena:
 
 - **Jubilee line** to North Greenwich station, which opens almost onto the venue's front plaza.
 - **Uber Boat by Thames Clippers** river buses, which stop at the pier beside The O2.
-- **IFS Cloud Cable Car**, which crosses the Thames from Royal Docks to the peninsula.
+- **London Cable Car**, which crosses the Thames from Royal Docks to the peninsula.
 - **Buses**, which terminate at North Greenwich bus station beside the tube.
 
 When an arena show ends, the whole crowd heads for the Jubilee line at the same moment. Staff often hold people back at the station entrance to control numbers. Many concertgoers take the boat or wait out the rush in the restaurants inside the dome. Greenwich, with the Cutty Sark and the Royal Observatory, is one stop upriver by boat.

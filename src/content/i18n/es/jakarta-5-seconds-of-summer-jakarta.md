@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-5-seconds-of-summer-jakarta
-srcHash: '9fdb852f1e39'
+srcHash: 'c10ce2f2afac'
 title: '5 Seconds of Summer en Yakarta: fechas, entradas y recinto'
 description: Dentro de la gira asiática de la banda australiana, 5 Seconds of Summer tenía programado su concierto en Yakarta el 14 de noviembre de 2026, en el Indonesia Arena.
 quickAnswer: El concierto de 5 Seconds of Summer en Yakarta estaba programado para el 14 de noviembre de 2026 en el Indonesia Arena y formaba parte de la gira asiática de la banda australiana. El recinto se encuentra dentro del complejo deportivo Gelora Bung Karno (GBK), en Senayan, en Yakarta Central. La forma más fiable de llegar era el MRT hasta la estación Istora Mandiri, porque las noches de concierto las calles que rodean el GBK se colapsan por completo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde fue el concierto de 5 Seconds of Summer en Yakarta?
     a: Dentro de su gira asiática, la banda tenía programada su actuación en el Indonesia Arena el 14 de noviembre de 2026. El recinto se encuentra dentro del complejo deportivo Gelora Bung Karno (GBK), en Senayan, en Yakarta Central.
   - q: ¿Cuál es la estación de MRT más próxima al Indonesia Arena?
-    a: La más cercana es Istora Mandiri, en la línea Norte–Sur del MRT Jakarta. Una parada más al norte, la estación Senayan también queda a una distancia razonable a pie. Además, los autobuses del Corredor 1 de TransJakarta tienen parada en Gelora Bung Karno.
+    a: La más cercana es Istora Mandiri, en la línea Norte–Sur del MRT Jakarta. Una parada más al norte, la estación Senayan también queda a una distancia razonable a pie. Además, los autobuses del Corredor 1 de TransJakarta tienen parada en Senayan Bank Jakarta (antes Gelora Bung Karno).
   - q: ¿Qué capacidad tiene el Indonesia Arena?
     a: Tiene un aforo aproximado de 16.000 personas. Es un pabellón cubierto y climatizado que se inauguró en 2023 con motivo de la Copa Mundial de Baloncesto FIBA. Sus gradas suben en niveles muy empinados en torno a una pista central.
   - q: ¿Dónde comía y se alojaba el público cerca del GBK?
@@ -37,7 +37,7 @@ El GBK es un complejo amplio que se recorre bien a pie, con paseos arbolados, pi
 Lo único que aquí arruina una noche de concierto es el tráfico de Yakarta. Cuando termina un gran evento, el tráfico avanza a paso de tortuga en las calles que rodean el GBK, entre ellas Jalan Sudirman y Jalan Asia Afrika. Por eso la mayoría del público prefiere el metro.
 
 - **MRT Jakarta (línea Norte–Sur):** la estación Istora Mandiri es la más próxima al complejo GBK. La estación Senayan, una parada más al norte, también queda a una distancia razonable a pie.
-- **TransJakarta:** los autobuses del Corredor 1 recorren Sudirman y tienen parada en Gelora Bung Karno.
+- **TransJakarta:** los autobuses del Corredor 1 recorren Sudirman y tienen parada en Senayan Bank Jakarta (antes Gelora Bung Karno).
 - **Gojek y Grab:** los dos servicios funcionan, aunque al terminar un concierto se forman colas de coches y motos en los puntos de recogida habilitados del GBK. Muchos asistentes caminan unas manzanas antes de pedir el vehículo.
 
 En el MRT se puede pagar con tarjetas sin contacto, como la Kartu Multi Trip o las de dinero electrónico de los bancos, y también con código QR desde la aplicación del metro. Al acabar un gran concierto, los andenes siguen abarrotados durante un buen rato. Mucha gente deja pasar unos veinte minutos en Senayan antes de dirigirse a los tornos.

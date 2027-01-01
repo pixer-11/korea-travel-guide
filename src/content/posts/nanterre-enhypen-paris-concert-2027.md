@@ -45,14 +45,14 @@ draft: false
 eventOrganizer:
   name: AEG Presents France
   url: https://www.aegpresents.fr/event/enhypen/
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## One night in Nanterre
 
 The Paris date is February 27, 2027. The venue is Plenitude Arena in Nanterre, the large covered stadium just past the Grande Arche at the western edge of La Défense. It is a one-night stop for Enhypen, the K-pop group formed through the 2020 survival show *I-LAND* and managed by Belift Lab.
 
-The arena is no ordinary concert hall. It is a full rugby stadium under a roof, home ground of Racing 92. For concerts, one end becomes the stage, and seating curves around the remaining three sides in steep, high tiers. A floor standing or seated section fills the pitch.
+The arena is no ordinary concert hall. It is a full rugby stadium under a roof, built by the club Racing 92. For concerts, one end becomes the stage, and seating curves around the remaining three sides in steep, high tiers. A floor standing or seated section fills the pitch.
 
 ## Tickets and seating
 

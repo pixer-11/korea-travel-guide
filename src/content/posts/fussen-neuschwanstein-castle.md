@@ -77,7 +77,7 @@ faq:
   - q: When is the quietest time to visit Neuschwanstein Castle?
     a: Weekday mornings before 11am. On weekends it's busiest between 11am and 4pm, so book one of the first tours of the day if you can.
   - q: How do I get to Neuschwanstein from Füssen?
-    a: Take bus 73 or 78 from Füssen station to Hohenschwangau and allow about 15 minutes for the ride. From there, walk uphill for 30 to 40 minutes, take a horse carriage, or ride the shuttle bus to near Marienbrücke.
+    a: Take bus 1178 from Füssen station to Hohenschwangau and allow about 15 minutes for the ride. From there, walk uphill for 30 to 40 minutes, take a horse carriage, or ride the shuttle bus to near Marienbrücke.
   - q: Do I need to book tickets in advance?
     a: 'You don''t have to, but do it in summer and on weekends, when tours sell out. Every ticket is for a set tour time, and the ticket centre in the village sells a limited number for the same day from 8am. Book in the official online shop of the Ticket Center Hohenschwangau, which also shows current prices. There is nothing to print or collect: the QR code on your phone is scanned at the entrance.'
   - q: How long should I plan for a visit?
@@ -86,7 +86,7 @@ faq:
     a: No, photography isn't allowed inside the castle. You can take photos freely outside, and the best-known view is from Marienbrücke above the Pöllat Gorge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## A castle built for one man
@@ -97,7 +97,7 @@ That outline went on to inspire Disney's Sleeping Beauty Castle, which helps exp
 
 ## Getting from Füssen to the gate
 
-Most people arrive by regional train from Munich, which takes about two hours, ending at Füssen station. From the bus stop outside, allow about 15 minutes to reach Hohenschwangau on bus 73 or 78. The address is Neuschwansteinstraße 20, Schwangau, but the village below is where everything starts.
+Most people arrive by regional train from Munich, which takes about two hours, ending at Füssen station. From the bus stop outside, allow about 15 minutes to reach Hohenschwangau on bus 1178. The address is Neuschwansteinstraße 20, Schwangau, but the village below is where everything starts.
 
 From Hohenschwangau you have three ways up:
 

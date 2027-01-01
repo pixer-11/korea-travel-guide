@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: istanbul-tiesto-live-istanbul-festival
-srcHash: '3fc4c90fa901'
+srcHash: '16c94a89eac4'
 title: 'Tiësto en directo en el festival de Estambul: lo que conviene saber (Estambul)'
 description: Con Tiësto como cabeza de cartel, el festival tenía como fecha el 8 de agosto de 2026 en el parque de festivales de Yenikapı (Festival Alanı Yenikapı), situado a orillas del Mármara, en la Península Histórica.
-quickAnswer: El festival, con Tiësto como cabeza de cartel, estaba previsto para el 8 de agosto de 2026 en el parque de festivales de Yenikapı (Festival Alanı Yenikapı), situado a orillas del Mármara, en la Península Histórica. Yenikapı se asienta sobre uno de los mayores nudos de transporte de Estambul. El tranvía T1, las líneas de metro M1A/M1B y el ferrocarril Marmaray dejan al viajero a pocos minutos a pie del recinto. Nunca llegaron a hacerse públicos los tipos de entrada, el horario de apertura de puertas ni los detalles del escenario.
+quickAnswer: El festival, con Tiësto como cabeza de cartel, estaba previsto para el 8 de agosto de 2026 en el parque de festivales de Yenikapı (Festival Alanı Yenikapı), situado a orillas del Mármara, en la Península Histórica. Yenikapı se asienta sobre uno de los mayores nudos de transporte de Estambul. Las líneas de metro M1A/M1B y M2 y el ferrocarril Marmaray dejan al viajero a pocos minutos a pie del recinto, y la parada Aksaray del tranvía T1 está a unos 750 metros de la estación. Nunca llegaron a hacerse públicos los tipos de entrada, el horario de apertura de puertas ni los detalles del escenario.
 faq:
   - q: ¿Estaba confirmada la fecha del 8 de agosto de 2026?
     a: El 8 de agosto de 2026 fue la fecha anunciada para la actuación de Tiësto en el festival de Estambul. Las fechas, los carteles y los teloneros de un festival pueden cambiar, y ni los horarios de las actuaciones ni los tipos de entrada llegaron a hacerse públicos.
   - q: ¿Cómo se llegaba al parque de festivales de Yenikapı?
-    a: Se llegaba en el tranvía T1 hasta la parada de Yenikapı, o bien en las líneas de metro M1A/M1B o en el Marmaray hasta la estación de Yenikapı. Desde cualquiera de ellas, el recinto quedaba a un corto paseo a pie.
+    a: Se llegaba en las líneas de metro M1A/M1B o M2 o en el Marmaray hasta la estación de Yenikapı, y desde allí el recinto quedaba a un corto paseo a pie. El tranvía T1 no para en Yenikapı; su parada Aksaray está a unos 750 metros de la estación.
   - q: ¿Dónde se podían comprar las entradas?
     a: Los tipos de entrada y sus precios no llegaron a hacerse públicos.
   - q: ¿Cuál era la mejor manera de evitar las aglomeraciones?
@@ -26,7 +26,7 @@ Tiene cabida para decenas de miles de personas sin que parezca un aparcamiento. 
 
 ## Cómo llegar a Yenikapı
 
-Yenikapı es uno de los grandes nudos de transporte de Estambul, y precisamente por eso los organizadores eligen el parque contiguo. En el complejo de la estación de Yenikapı confluyen las líneas de metro M1A/M1B, el tranvía T1 (con parada en Yenikapı) y el Marmaray, el ferrocarril que cruza bajo el Bósforo; además, hay transbordadores desde Kadıköy y Bakırköy. Desde Sultanahmet o Beyoğlu, fuera de las horas punta, el trayecto en tranvía o en un taxi breve dura entre quince y veinte minutos.
+Yenikapı es uno de los grandes nudos de transporte de Estambul, y precisamente por eso los organizadores eligen el parque contiguo. En el complejo de la estación de Yenikapı confluyen las líneas de metro M1A/M1B y M2 y el Marmaray, el ferrocarril que cruza bajo el Bósforo; además, hay transbordadores desde Kadıköy y Bakırköy. Desde Sultanahmet o Beyoğlu, fuera de las horas punta, el trayecto en tranvía o en un taxi breve dura entre quince y veinte minutos.
 
 Desde la orilla asiática, la opción más rápida es el Marmaray, que pasa bajo el Bósforo y esquiva los atascos que se forman en los puentes durante los grandes eventos. Con el público que arrastra un cabeza de cartel de este calibre, la vuelta pesa más que la ida: vaciar Yenikapı tras la última actuación lleva bastante más tiempo que llegar.
 

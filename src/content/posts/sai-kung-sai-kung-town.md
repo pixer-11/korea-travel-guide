@@ -84,7 +84,7 @@ faq:
     a: Cash is still preferred at market stalls and smaller sampan sellers, though most sit-down restaurants now accept cards or mobile payment.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Sai Kung Town is worth the trip
@@ -108,7 +108,7 @@ There's no MTR station directly in Sai Kung, which is part of why it still feels
 - From Diamond Hill or Choi Hung MTR stations, take minibus 1A or 1
 - Green minibuses run frequently from Choi Hung, roughly 20–25 minutes
 - By taxi from Kowloon, expect around 20–30 minutes depending on traffic
-- Buses 299 and 92 also connect from Sha Tin and Diamond Hill
+- Buses 299X and 92 also connect from Sha Tin and Diamond Hill
 
 Once you're in town, everything (the pier, the market, the restaurants) is walkable within about ten minutes.
 

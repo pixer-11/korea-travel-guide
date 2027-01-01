@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: coloane-village-hac-sa-reservoir-barbecue-park
-srcHash: 'd97b8c774dbc'
+srcHash: 'f15451173a1d'
 title: 'Parque de Barbacoas del Embalse de Hác Sá: guía de viaje de Hac Sa (4.3★)'
 description: 'En la Estrada de Hac Sa, en Coloane (Macao), a pocos pasos tierra adentro de la playa de Hac Sa, se encuentra el Parque de Barbacoas del Embalse de Hác Sá. Valoración de 4.3★ (165 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque de Barbacoas del Embalse de Hác Sá (Hác Sá Reservoir Barbecue Park) se encuentra en la Estrada de Hac Sa, en Coloane (Macao), a un corto paseo tierra adentro de la playa de Hac Sa. Ofrece barbacoas públicas, un sendero que rodea el embalse y un tobogán de cristal para niños. La mejor forma de disfrutarlo es visitarlo de día y con tiempo seco, entre octubre y diciembre.
 faq:
   - q: ¿Cómo se llega al Parque de Barbacoas del Embalse de Hác Sá?
-    a: Puede tomar un autobús en dirección a la playa de Hac Sa (líneas como la 21A, la 25 y la 26A) y continuar a pie desde allí, o bien ir en taxi desde Cotai, un trayecto de unos 15 a 20 minutos. Consulte las líneas vigentes en la aplicación de la DSAT y organice la vuelta con antelación, porque en Coloane escasean los taxis.
+    a: Puede tomar un autobús en dirección a la playa de Hac Sa (líneas como la 21A y la 26A) y continuar a pie desde allí, o bien ir en taxi desde Cotai, un trayecto de unos 15 a 20 minutos. Consulte las líneas vigentes en la aplicación de la DSAT y organice la vuelta con antelación, porque en Coloane escasean los taxis.
   - q: ¿Hay que llevar la comida y el carbón para la barbacoa?
     a: 'Sí, conviene llevarlo todo: comida, carbón, pastillas de encendido y tenedores largos. En los supermercados de Macao venden lotes de barbacoa ya preparados. Consulte con el Instituto para los Asuntos Municipales (IAM) cómo se asignan actualmente las barbacoas.'
   - q: ¿Cuál es la mejor época del año para visitarlo?
@@ -48,7 +48,7 @@ Deje la barbacoa más limpia de lo que la encontró y, antes de marcharse, moje 
 
 ## Cómo llegar a Hac Sa
 
-El parque se sitúa en el sureste de Coloane, cerca de la playa de Hac Sa. Los autobuses públicos que van hacia la playa, como las líneas 21A, 25 y 26A, le dejarán a poca distancia a pie. Antes de salir, compruebe la línea y la parada vigentes en la aplicación de autobuses de la DSAT.
+El parque se sitúa en el sureste de Coloane, cerca de la playa de Hac Sa. Los autobuses públicos que van hacia la playa, como las líneas 21A y 26A, le dejarán a poca distancia a pie. Antes de salir, compruebe la línea y la parada vigentes en la aplicación de autobuses de la DSAT.
 
 Desde los hoteles de Cotai, el trayecto en taxi dura entre 15 y 20 minutos aproximadamente. Salir de Coloane en taxi cuesta más que llegar, sobre todo por la noche. Antes de encender el carbón, localice su parada de autobús o deje organizado el regreso.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-babymonster-jakarta-concert
-srcHash: 'dd4dec38874d'
+srcHash: 'c4d86a62a75f'
 title: BABYMONSTER雅加达演唱会：日期、门票与场馆（雅加达）
 description: BABYMONSTER雅加达演唱会的日程为2026年10月17日，地点在中雅加达塞纳扬（Senayan）格罗拉·蓬·卡诺（Gelora Bung Karno）体育中心内的Indonesia Arena。
 quickAnswer: BABYMONSTER雅加达演唱会的日程为2026年10月17日，地点在中雅加达塞纳扬（Senayan）格罗拉·蓬·卡诺（Gelora Bung Karno）体育中心内的Indonesia Arena。门票、开场时间和入场规定均由主办方负责。前往场馆最省事的方式是乘地铁到Istora Mandiri站，塞纳扬一带的拥堵大多可以避开。
@@ -9,7 +9,7 @@ faq:
   - q: BABYMONSTER雅加达演唱会在什么时间、什么地点举行？
     a: 演唱会的日程为2026年10月17日，场地是中雅加达塞纳扬格罗拉·蓬·卡诺（GBK）体育中心内的Indonesia Arena。开场时间和入场细则由主办方负责。
   - q: 去Indonesia Arena怎么走最方便？
-    a: 最省事的路线是乘雅加达地铁南北线到Istora Mandiri站，出站后步行穿过GBK园区即可。Senayan地铁站、雅加达快速公交（TransJakarta）1号走廊的Gelora Bung Karno站，以及通勤铁路Palmerah站也都能到达。演出当晚开车走苏迪曼大道（Jalan Sudirman）非常慢，而且特定时段还要执行单双号限行。
+    a: 最省事的路线是乘雅加达地铁南北线到Istora Mandiri站，出站后步行穿过GBK园区即可。Senayan地铁站、雅加达快速公交（TransJakarta）1号走廊的Senayan Bank Jakarta站（原Gelora Bung Karno站），以及通勤铁路Palmerah站也都能到达。演出当晚开车走苏迪曼大道（Jalan Sudirman）非常慢，而且特定时段还要执行单双号限行。
   - q: 入场或兑换门票需要带证件吗？
     a: 雅加达的大型演唱会通常会核对票面姓名与证件是否一致，有时还要先把电子票换成手环。境外观众办理时一般须出示护照原件。
   - q: 散场后怎么离开？
@@ -39,7 +39,7 @@ faq:
 轨道交通和公交的选择如下：
 
 - **雅加达地铁（MRT Jakarta）南北线：**在**Istora Mandiri**站下车。这是距离GBK园区最近的一站，出站后步行穿过园区即可。往南一站的**Senayan**站同样可以到达。
-- **雅加达快速公交（TransJakarta）1号走廊**：沿苏迪曼大道行驶，在Gelora Bung Karno站停靠。
+- **雅加达快速公交（TransJakarta）1号走廊**：沿苏迪曼大道行驶，在Senayan Bank Jakarta站（原Gelora Bung Karno站）停靠。
 - **通勤铁路（KRL Commuter Line）**：**Palmerah**站位于GBK西侧边缘，从丹格朗（Tangerang）或西南郊区过来的观众乘坐很方便。
 
 网约车也能用，Gojek和Grab尤其普及。遇上车流停滞，摩托车服务（*GoRide*或*GrabBike*）穿行最快。由于司机容易被人群和封路困住，上车点选在场馆周边以外会更顺利。

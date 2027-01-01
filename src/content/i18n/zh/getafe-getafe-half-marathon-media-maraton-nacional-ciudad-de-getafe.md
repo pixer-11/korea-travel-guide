@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: 'd3958f638502'
+srcHash: '1e019bf069dd'
 title: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）：比赛日期、报名与场地（赫塔费）
 description: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）是一场21.097公里的公路赛，举办地赫塔费紧邻马德里南侧。
 quickAnswer: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）是一场21.097公里的公路赛，举办地赫塔费紧邻马德里南侧。第27届的比赛日期为2027年1月31日（星期日），上午10:30在胡安·德波旁大道（Avenida Juan de Borbón）鸣枪，起点紧挨胡安·德拉谢尔瓦体育场（Estadio Juan de la Cierva）。从马德里出发的跑者大多搭乘近郊铁路C-4线或地铁12号线前往。
@@ -39,7 +39,7 @@ faq:
 
 ## 胡安·德拉谢尔瓦体育场与胡安·德波旁大道起点
 
-赛事大本营是一座田径体育场，别把它和阿方索·佩雷斯竞技场（Coliseum Alfonso Pérez）搞混，后者是赫塔费足球俱乐部的足球主场。胡安·德拉谢尔瓦体育场则是当地的田径场馆，设有跑道和阶梯看台。
+赛事大本营是一座田径体育场，别把它和Coliseum球场搞混，后者是赫塔费足球俱乐部的足球主场。胡安·德拉谢尔瓦体育场则是当地的田径场馆，设有跑道和阶梯看台。
 
 比赛当天早上，起跑线搭在场外的胡安·德波旁大道上。跑者通常在体育场周边的街道上热身，临近起跑的最后几分钟才陆续走进各自的出发区。亲友们则沿着大道散开，目送大部队出发。
 

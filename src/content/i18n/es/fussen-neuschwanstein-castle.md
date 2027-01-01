@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fussen-neuschwanstein-castle
-srcHash: 'c8ba28bf99d1'
+srcHash: 'dfc14b6e193a'
 title: 'Castillo de Neuschwanstein: guía de viaje desde Füssen (4.6★)'
 description: El castillo de Neuschwanstein se alza sobre un risco que domina la aldea de Hohenschwangau, en Schwangau. Desde Füssen, el autobús tarda unos 15 minutos en llegar a la aldea, donde empieza la subida. Con una valoración de 4.6★ (119,271 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El castillo de Neuschwanstein se alza sobre un risco que domina la aldea de Hohenschwangau, en Schwangau. Desde Füssen, el autobús tarda unos 15 minutos en llegar a la aldea, donde empieza la subida. Reserve con antelación una visita guiada por internet y calcule medio día para recorrer el castillo, subir a pie y acercarse al Marienbrücke. Abre de 9am a 6pm del 20 de marzo al 15 de octubre y de 10am a 4pm del 16 de octubre al 19 de marzo. Cierra el 24, el 25 y el 31 de diciembre y el 1 de enero. Lo más tranquilo son las mañanas entre semana antes de las 11am; los fines de semana, la mayor afluencia va de 11am a 4pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el castillo de Neuschwanstein?
     a: Las mañanas entre semana, antes de las 11am. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 4pm, así que, si puede, reserve una de las primeras visitas del día.
   - q: ¿Cómo se llega a Neuschwanstein desde Füssen?
-    a: Desde la estación de Füssen, los autobuses 73 y 78 tardan unos 15 minutos en llegar a Hohenschwangau. Una vez allí, puede subir a pie durante 30 a 40 minutos, tomar un coche de caballos o utilizar el autobús lanzadera que deja cerca del Marienbrücke.
+    a: Desde la estación de Füssen, el autobús 1178 tarda unos 15 minutos en llegar a Hohenschwangau. Una vez allí, puede subir a pie durante 30 a 40 minutos, tomar un coche de caballos o utilizar el autobús lanzadera que deja cerca del Marienbrücke.
   - q: ¿Hay que comprar las entradas con antelación?
     a: 'No es obligatorio, pero sí muy recomendable en verano y los fines de semana, cuando las visitas se agotan. Cada entrada es para una hora concreta, y en la taquilla del pueblo se vende desde las 8am un número limitado para el mismo día. La reserva se hace en la tienda oficial en línea del centro de venta de Hohenschwangau (Ticket Center Hohenschwangau), donde también figuran los precios vigentes. No hay que imprimir ni recoger nada: en la entrada se escanea el código QR del móvil.'
   - q: ¿Cuánto tiempo hay que dedicar a la visita?
@@ -26,7 +26,7 @@ Esa silueta sirvió de inspiración para el castillo de la Bella Durmiente de Di
 
 ## De Füssen a la entrada del castillo
 
-La mayoría de los visitantes llega en tren regional desde Múnich, en un trayecto de unas dos horas que termina en la estación de Füssen. Frente a la estación está la parada de los autobuses 73 y 78, que tardan unos 15 minutos en llegar a Hohenschwangau. Aunque la dirección oficial es Neuschwansteinstraße 20, Schwangau, todo empieza en la aldea situada al pie del castillo.
+La mayoría de los visitantes llega en tren regional desde Múnich, en un trayecto de unas dos horas que termina en la estación de Füssen. Frente a la estación está la parada del autobús 1178, que tarda unos 15 minutos en llegar a Hohenschwangau. Aunque la dirección oficial es Neuschwansteinstraße 20, Schwangau, todo empieza en la aldea situada al pie del castillo.
 
 Desde Hohenschwangau hay tres maneras de subir:
 

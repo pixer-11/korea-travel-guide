@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-golden-rider
-srcHash: '9d79975fb9bc'
+srcHash: 'bd7e3348a5e9'
 title: 'Jinete Dorado: guía de viaje de Dresde (4.6★)'
 description: En plena Neustadt de Dresde, sobre la Neustädter Markt y en el extremo norte del puente de Augusto (Augustusbrücke), se alza el Jinete Dorado (Goldener Reiter). Con una valoración de 4.6★ (13,589 reseñas), repasamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: El Jinete Dorado (Goldener Reiter) se encuentra en la Neustädter Markt, en la Neustadt de Dresde, justo donde termina por el norte el puente de Augusto (Augustusbrücke). Esta estatua ecuestre dorada de Augusto el Fuerte ocupa una plaza abierta a la que se puede acudir a cualquier hora. Los momentos más tranquilos son de 7am–8am entre semana y de 7am–9am los fines de semana. Conviene evitar en cambio los fines de semana de 12pm–9pm, cuando la plaza alcanza su máxima afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jinete Dorado?
     a: A primera hora de la mañana. La plaza está más tranquila de 7am–8am entre semana y de 7am–9am los fines de semana. Conviene evitar los fines de semana de 12pm–9pm, cuando registra la mayor afluencia.
   - q: ¿Cómo se llega al Jinete Dorado en tranvía?
-    a: Bájese en la parada Neustädter Markt, por la que pasan las líneas 4, 8 y 9. También puede llegar a pie desde la Altstadt cruzando el puente de Augusto (Augustusbrücke), a unos diez minutos de la Schlossplatz.
+    a: Bájese en la parada Neustädter Markt, por la que pasan las líneas 3, 4, 7 y 9. También puede llegar a pie desde la Altstadt cruzando el puente de Augusto (Augustusbrücke), a unos diez minutos de la Schlossplatz.
   - q: ¿Cuánto tiempo conviene dedicar a la estatua?
     a: La mayoría de los visitantes se queda entre 15–30 minutos, suficiente para rodear el pedestal, hacer fotos y leer sobre su historia. Si continúa por la Hauptstraße o baja hasta las praderas del Elba, añada una o dos horas.
   - q: ¿Se puede visitar el Jinete Dorado de noche?
@@ -69,7 +69,7 @@ Hoy en día, casi todos los cafés de la Hauptstraße aceptan tarjeta. Aun así,
 
 Lo más sencillo es ir andando. Desde la Frauenkirche o la Hofkirche (la iglesia católica de la corte), baje hasta el puente de Augusto y cruce el Elba en dirección norte. Al terminar el puente encontrará la estatua justo enfrente, a unos diez minutos a pie de la Schlossplatz.
 
-En tranvía, bájese en **Neustädter Markt**, parada de las líneas 4, 8 y 9 situada junto a la misma plaza. Desde la estación de Dresden-Neustadt, la Hauptstraße y el extremo de la avenida que da a la Albertplatz quedan a un corto trayecto. También puede bajar a pie por la avenida desde allí y llegar a la estatua por detrás.
+En tranvía, bájese en **Neustädter Markt**, parada de las líneas 3, 4, 7 y 9 situada junto a la misma plaza. Desde la estación de Dresden-Neustadt, la Hauptstraße y el extremo de la avenida que da a la Albertplatz quedan a un corto trayecto. También puede bajar a pie por la avenida desde allí y llegar a la estatua por detrás.
 
 ## La Hauptstraße, el Elba y lo que viene después
 

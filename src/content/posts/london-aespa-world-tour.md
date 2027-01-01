@@ -21,7 +21,7 @@ faq:
   - q: When and where does the aespa World Tour play in London?
     a: aespa performs at The O2 arena on the Greenwich Peninsula, south-east London, on Saturday 16 January 2027. Doors open at 6:30pm.
   - q: What is the best way to get to The O2?
-    a: Take the Jubilee line to North Greenwich. The station opens onto the plaza in front of the dome, a few minutes' walk from the arena. Uber Boat by Thames Clippers stops at North Greenwich Pier, and the IFS Cloud Cable Car links to Royal Victoria on the DLR.
+    a: Take the Jubilee line to North Greenwich. The station opens onto the plaza in front of the dome, a few minutes' walk from the arena. Uber Boat by Thames Clippers stops at North Greenwich Pier, and the London Cable Car links to Royal Victoria on the DLR.
   - q: Where should I buy tickets?
     a: Arena tickets are sold through The O2's authorised ticketing partners and the tour's official sellers, and any official resale goes through the same platforms. Under-16s must have seated tickets and cannot enter standing areas. Tickets from unofficial social media resellers are a common source of fake or duplicate barcodes.
   - q: What do fans usually bring to an aespa concert?
@@ -44,7 +44,7 @@ eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.co.uk
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 eventOffers:
   url: https://www.axs.com/uk/events/1425626/aespa-tickets?skin=theo2
 ---
@@ -62,7 +62,7 @@ The Jubilee line does almost all the work here. North Greenwich station opens st
 Other routes in:
 
 - **Uber Boat by Thames Clippers** stops at North Greenwich Pier, beside the dome. Boats run along the river from central piers such as Westminster, Embankment and London Bridge City.
-- **The IFS Cloud Cable Car** crosses the Thames from Royal Victoria on the DLR. Its operating hours change through the year, so it suits the journey in better than the late journey home.
+- **The London Cable Car** crosses the Thames from Royal Victoria on the DLR. Its operating hours change through the year, so it suits the journey in better than the late journey home.
 - **Buses** use the bus station built into North Greenwich station, with routes to Greenwich, Woolwich and through the Blackwall Tunnel to Stratford.
 
 The O2 has very little parking that makes sense on a sold-out night. The roads off the peninsula jam after big shows, and fans who drive usually regret it.

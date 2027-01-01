@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-le-sserafim-pureflow-world-tour
-srcHash: 'fbacfbe88c86'
+srcHash: 'c479f0bbc2cd'
 title: LE SSERAFIM PUREFLOW世界巡演伦敦站：日期、门票与场馆
 description: LE SSERAFIM PUREFLOW世界巡演伦敦站的日程为2026年10月16日，场馆是格林尼治半岛上的O2体育馆（The O2）。这是该团首次在英国首都举办个人演唱会。
 quickAnswer: LE SSERAFIM PUREFLOW世界巡演伦敦站的日程为2026年10月16日，场馆是格林尼治半岛上的O2体育馆（The O2）。这也是该团首次在英国首都开个人演唱会。主办方在官网上公布了门票信息和巡演日期。朱比利线（Jubilee line）的北格林尼治站（North Greenwich）就在体育馆旁边。
@@ -9,7 +9,7 @@ faq:
   - q: LE SSERAFIM PUREFLOW世界巡演伦敦站的时间和地点是哪里？
     a: 日程为2026年10月16日（星期五），地点是伦敦东南部格林尼治半岛上的O2体育馆。这是该团首次在伦敦举办个人演唱会。
   - q: 离O2体育馆最近的车站是哪一站？
-    a: 朱比利线的北格林尼治站。车站出口通往广场，步行几分钟即可到达体育馆。Uber Boat by Thames Clippers在北格林尼治码头停靠，IFS Cloud缆车则从皇家维多利亚站跨河而来。
+    a: 朱比利线的北格林尼治站。车站出口通往广场，步行几分钟即可到达体育馆。Uber Boat by Thames Clippers在北格林尼治码头停靠，伦敦缆车则从皇家维多利亚站跨河而来。
   - q: 门票在哪里出售？
     a: 主办方在官网上公布了巡演日期、场馆和购票链接。
   - q: 粉丝通常会带些什么？
@@ -31,7 +31,7 @@ O2体育馆坐落在格林尼治半岛上，白色的织物穹顶由十二根黄
 前往半岛还有以下几种方式：
 
 - **Uber Boat by Thames Clippers**：可从威斯敏斯特（Westminster）、堤岸（Embankment）或伦敦桥乘船到北格林尼治码头（North Greenwich Pier），沿途风景很美
-- **IFS Cloud缆车**：从道克兰轻轨（DLR）的皇家维多利亚站（Royal Victoria）出发，跨河而来
+- **伦敦缆车**：从道克兰轻轨（DLR）的皇家维多利亚站（Royal Victoria）出发，跨河而来
 - **公交**：188路和108路，车站就在穹顶前庭的下方
 - **自驾**：现场有收费停车场，但散场后驶离半岛的车流十分缓慢
 

@@ -43,7 +43,7 @@ tags:
 quickAnswer: "The Hac Sá Long Chao Kok Coastal Trail is a short shoreline hike that starts at the eastern end of Hac Sa beach on Coloane, Macau, and follows the granite coast out to the Long Chao Kok headland. The path never closes, but the best time is a dry, cool morning between October and December. Go in daylight, bring water, and plan on an easy hour or two with stops."
 faq:
   - q: How do I get to the Hac Sá Long Chao Kok Coastal Trail?
-    a: Take bus 21A, 25 or 26A to the Hac Sa Beach stop on Coloane, then walk to the eastern end of the beach, where the trail leaves the sand. Check current routes on the DSAT site before you travel. Taxis can be hard to find for the return trip.
+    a: Take bus 21A or 26A to the Hac Sa Beach stop on Coloane, then walk to the eastern end of the beach, where the trail leaves the sand. Check current routes on the DSAT site before you travel. Taxis can be hard to find for the return trip.
   - q: When is the best time to hike it?
     a: October to December brings the driest air, the clearest views and the most comfortable temperatures. Summer is hot and humid, and it's also typhoon season, so start early if you go then. The trail has no closing time, but it is unlit, so walk it in daylight.
   - q: How long does the walk take?
@@ -54,7 +54,7 @@ faq:
     a: Hac Sa beach and the Hac Sa Sports and Recreation Park are right at the trailhead, and Fernando's Portuguese restaurant is on the beach. Coloane Village, with the Chapel of St. Francis Xavier and the original Lord Stow's Bakery, is a short ride west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Where the Black Sand Gives Out
@@ -69,7 +69,7 @@ It is still one of the quieter corners of Macau. Most visitors to Coloane come f
 
 The trailhead sits at the far southeastern edge of Coloane. That makes it one of the furthest points in Macau from the Peninsula casinos, though the trip itself is simple.
 
-- **By bus:** routes 21A, 25 and 26A run to the Hac Sa Beach stop. Check the DSAT route maps first, because services do change.
+- **By bus:** routes 21A and 26A run to the Hac Sa Beach stop. Check the DSAT route maps first, because services do change.
 - **By taxi:** ask for Hac Sa beach (黑沙海灘). Taxis are thin on the ground out here, so think about how you'll get back before you set off.
 - **On foot from the stop:** walk down to the sand, turn left with the sea on your right, and keep going to the end of the beach.
 

@@ -61,33 +61,18 @@ tags:
 quickAnswer: Parque de María Luisa is Seville's grand 19th-century park just south of the city centre, best explored on foot or by rented bike in the early morning. With over 42,000 reviews and a 4.8 rating, it's firmly on the tourist trail (not a hidden secret), so aim for opening time. 8am on weekdays is calmest, and on weekends the window before 10am beats the 11am–6pm crush. Budget two to three hours to cover Plaza de España, Plaza de América, and the shaded avenues in between.
 faq:
   - q: How do I get to Parque de María Luisa from central Seville?
-    a: >-
-      It's a 15–20 minute walk south from the Cathedral and Real Alcázar via
-      Avenida de Roma or Paseo de las Delicias. Buses C5 and C6 also circle the
-      park, and Sevici bike docks sit at several entrances.
+    a: It's a 15–20 minute walk south from the Cathedral and Real Alcázar via Avenida de Roma or Paseo de las Delicias. Buses C1, C2 and 34 stop beside the park on Avenida de María Luisa, and Sevici bike docks sit at several entrances.
   - q: What is the quietest time to visit?
-    a: >-
-      On weekdays the park stays calm from opening at 8am right through to 11pm.
-      On weekends, go between 8am and 10am — traffic builds fast after that,
-      peaking from 11am to 6pm.
+    a: On weekdays the park stays calm from opening at 8am right through to 11pm. On weekends, go between 8am and 10am — traffic builds fast after that, peaking from 11am to 6pm.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park is free to enter and open daily from 8am to midnight. You
-      only pay if you rent a bike, a rowboat on the Plaza de España moat, or
-      take a horse-drawn carriage ride.
+    a: No, the park is free to enter and open daily from 8am to midnight. You only pay if you rent a bike, a rowboat on the Plaza de España moat, or take a horse-drawn carriage ride.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours covers the main highlights — Plaza de España, Plaza de
-      América, and the shaded central paths — though it's easy to linger longer
-      given the park's size.
+    a: Two to three hours covers the main highlights — Plaza de España, Plaza de América, and the shaded central paths — though it's easy to linger longer given the park's size.
   - q: What's nearby if I want to combine it with other sights?
-    a: >-
-      The park borders Plaza de España to the north and connects easily to the
-      Cathedral, Real Alcázar, and Barrio de Santa Cruz, all within a 15–20
-      minute walk.
+    a: The park borders Plaza de España to the north and connects easily to the Cathedral, Real Alcázar, and Barrio de Santa Cruz, all within a 15–20 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 You feel the temperature drop before you even reach the gates. Seville's streets radiate heat off pale stone, but step under the plane trees and palms of Parque de María Luisa and the air thickens with the smell of damp earth, orange blossom, and the mineral tang of fountain spray. Cicadas buzz in the branches. Somewhere a horse-drawn carriage clops past on gravel.
 
@@ -103,7 +88,7 @@ At the opposite end, Plaza de América has three exposition-era buildings, frame
 
 ## Getting there
 
-The park sits about a 15–20 minute walk from the Cathedral and Real Alcázar, through the Barrio de Santa Cruz and along the Paseo de las Delicias or Avenida de Roma. If you'd rather not walk in the heat, city buses C5 and C6 loop around the park's perimeter, and there are Sevici and private bike-rental docks right at several entrances, cycling is a genuinely practical way to cover the park's scale, which is far larger than it looks on a map. Taxis and ride-hailing apps can drop you at Puerta de Jerez or directly outside Plaza de España.
+The park sits about a 15–20 minute walk from the Cathedral and Real Alcázar, through the Barrio de Santa Cruz and along the Paseo de las Delicias or Avenida de Roma. If you'd rather not walk in the heat, city buses C1, C2 and 34 stop at its northern edge on Avenida de María Luisa, and there are Sevici and private bike-rental docks right at several entrances, cycling is a genuinely practical way to cover the park's scale, which is far larger than it looks on a map. Taxis and ride-hailing apps can drop you at Puerta de Jerez or directly outside Plaza de España.
 
 ## What to see and do
 

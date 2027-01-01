@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-babymonster-jakarta-concert
-srcHash: 'dd4dec38874d'
+srcHash: 'c4d86a62a75f'
 title: 'Concierto de BABYMONSTER en Yakarta: fechas, entradas y recinto (Yakarta)'
 description: El concierto de BABYMONSTER en Yakarta se anunció para el 17 de octubre de 2026 en Indonesia Arena, dentro del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central).
 quickAnswer: El concierto de BABYMONSTER en Yakarta se anunció para el 17 de octubre de 2026 en Indonesia Arena, dentro del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central). Las entradas, la hora de inicio y las normas de acceso corrían a cargo del promotor. Para llegar al recinto, lo más sencillo era tomar el MRT hasta la estación Istora Mandiri, porque así se evitaba casi todo el tráfico de Senayan.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde era el concierto de BABYMONSTER en Yakarta?
     a: La fecha anunciada era el 17 de octubre de 2026, en Indonesia Arena, dentro del complejo deportivo Gelora Bung Karno (GBK), en Senayan (Yakarta Central). La hora de inicio y los detalles de acceso corrían a cargo del promotor.
   - q: ¿Cuál era la mejor forma de llegar a Indonesia Arena?
-    a: Lo más sencillo era tomar la línea Norte–Sur del MRT hasta la estación Istora Mandiri y cruzar después a pie el recinto de GBK. También servían la estación Senayan del MRT, el Corredor 1 de TransJakarta (parada Gelora Bung Karno) y la estación Palmerah del KRL. Circular en coche por Jalan Sudirman una noche de concierto es lento, y a determinadas horas se aplica la restricción por matrícula par e impar.
+    a: Lo más sencillo era tomar la línea Norte–Sur del MRT hasta la estación Istora Mandiri y cruzar después a pie el recinto de GBK. También servían la estación Senayan del MRT, el Corredor 1 de TransJakarta (parada Senayan Bank Jakarta, antes Gelora Bung Karno) y la estación Palmerah del KRL. Circular en coche por Jalan Sudirman una noche de concierto es lento, y a determinadas horas se aplica la restricción por matrícula par e impar.
   - q: ¿Hacía falta documentación para entrar o para canjear la entrada?
     a: En los grandes conciertos de Yakarta es frecuente que se compruebe que el nombre de la entrada coincide con el del documento de identidad, y a veces hay que cambiar primero la entrada electrónica por una pulsera. Los visitantes extranjeros suelen necesitar para ello el pasaporte original.
   - q: ¿Cómo se volvía después del concierto?
@@ -39,7 +39,7 @@ Lo práctico era el tren. Jalan Sudirman, la avenida principal que pasa junto a 
 Opciones en tren y autobús:
 
 - **MRT Jakarta, línea Norte–Sur:** la parada es la estación **Istora Mandiri**, la más próxima al complejo GBK; desde allí se cruza el recinto a pie. También sirve la estación **Senayan**, una parada más al sur.
-- **TransJakarta, Corredor 1:** el autobús circula por Sudirman y para en Gelora Bung Karno.
+- **TransJakarta, Corredor 1:** el autobús circula por Sudirman y para en Senayan Bank Jakarta (antes Gelora Bung Karno).
 - **KRL Commuter Line:** la estación **Palmerah** queda en el extremo oeste de GBK y resulta cómoda para quien llega desde Tangerang o los barrios del suroeste.
 
 Las aplicaciones de transporte, sobre todo Gojek y Grab, funcionan bien. La modalidad en moto (*GoRide* o *GrabBike*) es la forma más rápida de sortear los atascos. Conviene más fijar la recogida lejos de los alrededores inmediatos del pabellón, ya que la multitud y los cortes de calle pueden dejar atrapados a los conductores.

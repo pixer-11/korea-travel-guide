@@ -52,7 +52,7 @@ faq:
   - q: How long should I spend at Anping Old Street?
     a: Plan on 1.5–2 hours for the street and its alleys alone; budget a half-day if you're combining it with Fort Zeelandia (Anping Old Fort), the Anping Tree House, and Anping Matsu Temple, all within walking distance.
   - q: How do I get to Anping Old Street from Tainan Railway Station?
-    a: There's no direct rail link. Take city bus route 2 or the daily route 98 Fucheng Taijiang Line, or grab a taxi, which takes about 15–20 minutes depending on traffic.
+    a: There's no direct rail link. Take city bus route 102 or the daily route 98 Fucheng Taijiang Line, or grab a taxi, which takes about 15–20 minutes depending on traffic.
   - q: When is Anping Old Street least crowded?
     a: Arrive before 10am on a weekday, or return in the evening after dinner once day-trip tour groups have cleared out. Weekend afternoons are the busiest and most cramped time to visit.
   - q: Do I need cash?
@@ -80,7 +80,7 @@ Food is the main event for most visitors. Look for fresh oyster omelettes, shrim
 
 ## Getting there
 
-Anping District sits west of central Tainan, near the harbor, and isn't served by Tainan's rail lines directly. You'll need a taxi, scooter, or city bus. From Tainan Railway Station, take bus route 2 to the Anping area or the daily route 98 Fucheng Taijiang Line to Yanping Street or Anping Old Fort, a short walk from the Old Street. A taxi from the station takes roughly 15–20 minutes depending on traffic.
+Anping District sits west of central Tainan, near the harbor, and isn't served by Tainan's rail lines directly. You'll need a taxi, scooter, or city bus. From Tainan Railway Station, take bus route 102 to the Anping area or the daily route 98 Fucheng Taijiang Line to Yanping Street or Anping Old Fort, a short walk from the Old Street. A taxi from the station takes roughly 15–20 minutes depending on traffic.
 
 Many visitors combine a Tainan day with renting a scooter, which makes the whole Anping waterfront easy to cover in one loop.
 

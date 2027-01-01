@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: los-angeles-old-los-angeles-zoo
-srcHash: '7b3c685e8c49'
+srcHash: 'a9ef3512bd5a'
 title: 'Old Los Angeles Zoo(옛 로스앤젤레스 동물원): 여행 가이드 (4.6★)'
 description: Old Los Angeles Zoo(옛 로스앤젤레스 동물원)는 그리피스 파크(Griffith Park) 안에 있는 무료 야외 유적지로, 1912년부터 동물원이 문을 닫은 1966년까지 동물들을 수용했던 금이 가고 그래피티로 뒤덮인 콘크리트 동굴 우리 안까지 직접 걸어 들어갈 수 있는 곳입니다. 4.6★ (리뷰 1,524건). 방문객들의 평가, 운영 시간, 여행 팁을 소개합니다.
 quickAnswer: Old Los Angeles Zoo(옛 로스앤젤레스 동물원)는 그리피스 파크(Griffith Park) 안에 있는 무료 야외 유적지로, 1912년부터 동물원이 문을 닫은 1966년까지 동물들을 수용했던 금이 가고 그래피티로 뒤덮인 콘크리트 동굴 우리 안까지 직접 걸어 들어갈 수 있는 곳입니다. 매일 오전 5시 30분부터 오후 10시 30분까지 개방되며, 오전 중반부터 피크닉 무리와 암벽 타기를 즐기는 아이들이 우리를 점령하기 전인 주말 오전 7시~9시 사이가 가장 한적합니다. 45~90분 정도 시간을 잡고, 긁혀도 괜찮은 신발을 신고, 더 어두운 굴 안을 들여다보고 싶다면 헤드램프를 챙기세요.
@@ -28,7 +28,7 @@ faq:
 
 이 유적지는 그리피스 파크(Griffith Park) 안, 4801 Griffith Park Dr에 위치해 있으며, 공원의 회전목마(merry-go-round)와 오트리 서부 박물관(Autry Museum of the American West) 근처 Crystal Springs Drive에서 바로 이어집니다. 차로 갈 경우 Crystal Springs Drive를 따라, 그리고 피크닉 구역 근처 주차장에 무료 주차가 가능합니다. 주말에는 가족 단위 방문객들이 몰리기 시작하면 옛 동물원 근처 자리가 빠르게 차기 때문에 일찍 도착하는 것이 좋습니다.
 
-대중교통을 이용한다면 LA 메트로(LA Metro) 96번 버스가 그리피스 파크(Griffith Park)까지 운행하며, 걸어서 갈 수 있는 거리에 정류장이 있습니다. 할리우드(Hollywood)나 로스 펠리즈(Los Feliz)에서 온다면(둘 다 차로 약 10분 거리) 택시나 차량 공유 서비스로 "Old Zoo Picnic Area"에 내리는 것이 가장 간단한 방법입니다.
+대중교통을 이용한다면 LA 메트로(LA Metro) 296번 버스가 그리피스 파크(Griffith Park)까지 운행하며, 걸어서 갈 수 있는 거리에 정류장이 있습니다. 할리우드(Hollywood)나 로스 펠리즈(Los Feliz)에서 온다면(둘 다 차로 약 10분 거리) 택시나 차량 공유 서비스로 "Old Zoo Picnic Area"에 내리는 것이 가장 간단한 방법입니다.
 
 ## 무엇을 볼까
 

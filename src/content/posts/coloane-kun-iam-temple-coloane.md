@@ -37,7 +37,7 @@ faq:
   - q: Is Kun Iam Temple, Coloane the same as the famous Kun Iam Temple in Macau?
     a: No. The famous complex is Kun Iam Tong in Mong Ha on the Macau peninsula, where the 1844 treaty between China and the US was signed. This is a small village shrine in Coloane at the southern tip of Macau. Use the plus code 4H82+FF9 to navigate.
   - q: How do I get to Coloane Village by public transport?
-    a: Buses 15, 21A, 25 and 26A serve the Coloane Village stop from the Macau peninsula and Taipa. Check current routes on the Macau transport information site. A taxi from Cotai is quick and direct.
+    a: Buses 21A, 25 and 26A serve the Coloane Village stop from the Macau peninsula and Taipa. Check current routes on the Macau transport information site. A taxi from Cotai is quick and direct.
   - q: How long should I spend at the temple?
     a: About 15 to 20 minutes. Combine it with the Chapel of St Francis Xavier, Tam Kung Temple, Tin Hau Temple and Lord Stow's Bakery to make a half-day in Coloane.
   - q: When is the best time to visit?
@@ -80,7 +80,7 @@ When you ask for directions, say "Coloane" clearly, or show the plus code 4H82+F
 
 ## Getting to Coloane Village
 
-Public buses run from the peninsula and Taipa to the Coloane Village stop. Routes 15, 21A, 25 and 26A all serve the village. Check the current timetable on the Macau transport information site before you set off, because routes do get revised.
+Public buses run from the peninsula and Taipa to the Coloane Village stop. Routes 21A, 25 and 26A all serve the village. Check the current timetable on the Macau transport information site before you set off, because routes do get revised.
 
 A taxi from Cotai is short and direct. Once you're in the village, walk. The lanes are narrow and the whole historic core is small enough to cover on foot in under an hour, temple stops included.
 

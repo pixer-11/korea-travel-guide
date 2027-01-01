@@ -35,6 +35,7 @@ faq:
     a: LoL Park in Jongno (Jonggak Station, Line 1) hosts LCK matches. Yongsan Electronics Market is the place for hardware. The PC bangs around Hongik University Station (Line 2) are a popular way to spend an evening gaming.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 Seoul is a city where a gaming chair counts as furniture and a PC bang sits above half the convenience stores. Predator League Korea 2027 was set for **November 21–22, 2026**, a Saturday and Sunday at the cold end of autumn. Seoul's permanent esports venues, its transit and its late-November weather all shape a tournament weekend here.
 
@@ -110,7 +111,7 @@ Most of the street ginkgo leaves have dropped by then, but palace grounds such a
 
 Seoul has more permanent esports venues than any other city, and a Predator League trip slots neatly beside them.
 
-- **LoL Park**: Riot's dedicated League of Legends arena inside the Gran Seoul building in Jongno, by Jonggak Station (Line 1). It hosts LCK matches and is the best-known esports venue in the city.
+- **LoL Park** (officially CHZZK LoL Park since December 2025): Riot's dedicated League of Legends arena inside the Gran Seoul building in Jongno, by Jonggak Station (Line 1). It hosts LCK matches and is the best-known esports venue in the city.
 - **Yongsan Electronics Market**: a sprawl of shops selling components, peripherals and laptops beside Yongsan Station (Line 1). It is where Seoul's PC builders have shopped for decades.
 - **Hongdae PC bangs**: the student streets around Hongik University Station (Line 2) are packed with PC bangs. Many have high-refresh monitors and full gaming setups, and you pay by the hour.
 - **Gangnam and COEX**: the COEX Mall in Samseong (Line 2) has the Starfield Library, plenty of food courts, and a long run of tech and gaming retail.

@@ -85,7 +85,7 @@ faq:
     a: The Autry Museum of the American West, the Griffith Park merry-go-round, and trailheads toward Griffith Observatory and Mount Hollywood are all within a short walk or drive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -97,7 +97,7 @@ Instead of bulldozing the old grottoes, the city left them standing, and Griffit
 
 The site sits inside Griffith Park at 4801 Griffith Park Dr, just off Crystal Springs Drive near the park's merry-go-round and the Autry Museum of the American West. If you're driving, there's free parking along Crystal Springs Drive and in the nearby lots by the picnic areas. Arrive early on weekends, since spots near the old zoo fill fast once families show up.
 
-By public transit, LA Metro bus 96 runs into Griffith Park with stops within walking distance; a taxi or rideshare drop-off at the "Old Zoo Picnic Area" is the simplest option if you're coming from Hollywood or Los Feliz, both about ten minutes away by car.
+By public transit, LA Metro bus 296 runs into Griffith Park with stops within walking distance; a taxi or rideshare drop-off at the "Old Zoo Picnic Area" is the simplest option if you're coming from Hollywood or Los Feliz, both about ten minutes away by car.
 
 ## What to see
 

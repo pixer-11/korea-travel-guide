@@ -44,7 +44,7 @@ place:
 tags:
   - nuremberg
   - historic site
-quickAnswer: The Kongresshalle in Nuremberg's southeastern Rally Grounds, on Bayernstraße beside Dutzendteich lake, is Germany's second-largest surviving Nazi-era monumental building, a roofless, unfinished granite horseshoe where the Documentation Center explains how the regime staged its power. Take the U1 to Maffeiplatz or Frankenstraße and change to replacement bus E8 for Doku-Zentrum. Give it 2–3 hours if you also walk out to the Zeppelin Tribune, and check the official site for current exhibition hours before you go.
+quickAnswer: The Kongresshalle in Nuremberg's southeastern Rally Grounds, on Bayernstraße beside Dutzendteich lake, is Germany's second-largest surviving Nazi-era monumental building, a roofless, unfinished granite horseshoe where the Documentation Center explains how the regime staged its power. Until about early summer 2027, take the U1 to Maffeiplatz or Frankenstraße and change to replacement bus E8 for Doku-Zentrum. Give it 2–3 hours if you also walk out to the Zeppelin Tribune, and check the official site for current exhibition hours before you go.
 faq:
   - q: How do I get to the Kongresshalle from Nuremberg Hauptbahnhof?
     a: Take the U1 to Maffeiplatz or Frankenstraße and change to replacement bus E8 for Doku-Zentrum, right by the entrance. Tram 8 runs only as far as Schweiggerstraße in this direction until around early summer 2027. You can also take the S-Bahn S2 to Nürnberg-Dutzendteich and walk about 10 minutes past the lake.
@@ -58,7 +58,7 @@ faq:
     a: The partly accessible Zeppelin Tribune, the Große Straße and the Dutzendteich lake are all walkable from the Kongresshalle. Across town, the Memorium Nuremberg Trials (U1 to Bärenschanze) completes the story.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A coliseum that never got its roof

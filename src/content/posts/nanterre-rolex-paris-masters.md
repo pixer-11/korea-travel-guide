@@ -41,6 +41,7 @@ faq:
     a: Yes. It is played on a hard court under the arena's fixed roof, so weather never stops play. Fans usually bring a coat for the open-air walk from the station.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Forty years of indoor tennis
 
@@ -52,7 +53,7 @@ That late-autumn slot shapes everything about the week. Ranking points are scarc
 
 ## Inside the Plenitude Arena
 
-The building is a rugby stadium with a roof. The Plenitude Arena, long known as Paris La Défense Arena, is home to the Racing 92 rugby club. It is one of the largest indoor arenas in Europe, so the tennis setup is laid out inside a much bigger room.
+The building is a rugby stadium with a roof. The Plenitude Arena, long known as Paris La Défense Arena, was built by the Racing 92 rugby club. It is one of the largest indoor arenas in Europe, so the tennis setup is laid out inside a much bigger room.
 
 The court is a hard surface under a fixed roof. There is no wind, no sun and no rain delay. That makes the conditions predictable for players, and it means a ticket holder sees a full day of tennis whatever the November sky is doing outside.
 

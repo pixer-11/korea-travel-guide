@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: 'd3958f638502'
+srcHash: '1e019bf069dd'
 title: '헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe): 일정, 참가 신청, 장소 (헤타페)'
 description: 헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe)은 마드리드 바로 남쪽에 있는 도시 헤타페의 도로를 달리는 21.097km 레이스입니다.
 quickAnswer: 헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe)은 마드리드 바로 남쪽에 있는 도시 헤타페의 도로를 달리는 21.097km 레이스입니다. 제27회 대회 일정은 2027년 1월 31일 일요일입니다. 출발 시각은 오전 10시 30분이고, 출발 지점은 후안 데 라 시에르바 경기장(Estadio Juan de la Cierva) 옆 후안 데 보르본 대로(Avenida Juan de Borbón)입니다. 마드리드에서 오는 주자 대부분은 세르카니아스 C-4호선이나 메트로 12호선을 이용합니다.
@@ -39,7 +39,7 @@ faq:
 
 ## 후안 데 라 시에르바 경기장과 후안 데 보르본 대로 출발선
 
-대회 본부는 육상 경기장입니다. 헤타페 CF가 축구 경기를 하는 콜리세움 알폰소 페레스(Coliseum Alfonso Pérez)와 헷갈리지 마세요. 후안 데 라 시에르바 경기장은 트랙과 계단식 관람석을 갖춘 헤타페의 육상 경기장입니다.
+대회 본부는 육상 경기장입니다. 헤타페 CF가 축구 경기를 하는 콜리세움(Coliseum)과 헷갈리지 마세요. 후안 데 라 시에르바 경기장은 트랙과 계단식 관람석을 갖춘 헤타페의 육상 경기장입니다.
 
 대회 당일 아침에는 경기장 바깥의 후안 데 보르본 대로에 출발선이 설치됩니다. 주자들은 보통 경기장 주변 거리에서 몸을 풀다가 출발 몇 분 전에야 각자의 출발 구역으로 모여듭니다. 가족과 친구들은 대로를 따라 곳곳에 자리를 잡고 주자들이 출발하는 모습을 지켜봅니다.
 

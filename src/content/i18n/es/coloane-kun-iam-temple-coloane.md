@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: coloane-kun-iam-temple-coloane
-srcHash: 'a60619b72f2d'
+srcHash: '501674b9f140'
 title: 'Templo de Kun Iam de Coloane: guía de viaje'
 description: En el antiguo pueblo de Coloane, al sur de Macao, se encuentra el Templo de Kun Iam, un pequeño santuario budista consagrado a la diosa de la Misericordia.
 quickAnswer: En el pueblo de Coloane, en el sur de Macao, se alza el Templo de Kun Iam, un pequeño santuario budista dedicado a la diosa de la Misericordia. Encaja sin esfuerzo en un paseo que pase por la capilla del pueblo, sus otros templos y las pastelerías de tartaletas de huevo. Bastan entre 15 y 20 minutos. Conviene ir con luz de día y no confundirlo con Kun Iam Tong, un templo mucho mayor situado en la península de Macao.
@@ -9,7 +9,7 @@ faq:
   - q: ¿El Templo de Kun Iam de Coloane es el mismo que el famoso Templo de Kun Iam de Macao?
     a: No. El conjunto famoso es Kun Iam Tong, situado en Mong Ha, en la península de Macao, donde se firmó en 1844 el tratado entre China y Estados Unidos. El de Coloane es un pequeño santuario de pueblo en el extremo sur de Macao. Para llegar, utilice el código plus 4H82+FF9.
   - q: ¿Cómo se llega al pueblo de Coloane en transporte público?
-    a: Las líneas de autobús 15, 21A, 25 y 26A llegan a la parada del pueblo de Coloane desde la península de Macao y desde Taipa. Consulte los recorridos vigentes en el sitio de información sobre transporte de Macao. En taxi desde Cotai, el trayecto es rápido y directo.
+    a: Las líneas de autobús 21A, 25 y 26A llegan a la parada del pueblo de Coloane desde la península de Macao y desde Taipa. Consulte los recorridos vigentes en el sitio de información sobre transporte de Macao. En taxi desde Cotai, el trayecto es rápido y directo.
   - q: ¿Cuánto tiempo conviene dedicar al templo?
     a: Unos 15 a 20 minutos. Si lo combina con la Capilla de San Francisco Javier, el Templo de Tam Kung, el Templo de Tin Hau y Lord Stow's Bakery, tendrá media jornada completa en Coloane.
   - q: ¿Cuál es el mejor momento para visitarlo?
@@ -50,7 +50,7 @@ Cuando pida indicaciones, pronuncie con claridad «Coloane» o muestre el códig
 
 ## Cómo llegar al pueblo de Coloane
 
-Desde la península y desde Taipa salen autobuses públicos hasta la parada del pueblo de Coloane, que cubren las líneas 15, 21A, 25 y 26A. Como los recorridos se modifican de vez en cuando, consulte el horario vigente en el sitio de información sobre transporte de Macao antes de salir.
+Desde la península y desde Taipa salen autobuses públicos hasta la parada del pueblo de Coloane, que cubren las líneas 21A, 25 y 26A. Como los recorridos se modifican de vez en cuando, consulte el horario vigente en el sitio de información sobre transporte de Macao antes de salir.
 
 Desde Cotai, el trayecto en taxi es corto y directo. Una vez en el pueblo, lo mejor es caminar: las callejuelas son estrechas y el casco histórico es tan reducido que se recorre entero en menos de una hora, con las paradas en los templos incluidas.
 

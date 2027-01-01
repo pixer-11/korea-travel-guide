@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: berlin-taemin-berlin-2026
-srcHash: 'a3884ecb7b8a'
+srcHash: '11e497d93edf'
 title: 'TAEMIN en Berlín 2026: fecha, entradas y recinto'
 description: El 18 de noviembre de 2026, el integrante de SHINee TAEMIN ofrecerá un concierto en solitario en el Uber Eats Music Hall, situado en el barrio berlinés de Friedrichshain.
-quickAnswer: El 18 de noviembre de 2026, el integrante de SHINee TAEMIN ofrecerá un concierto en solitario en el Uber Eats Music Hall, situado en el barrio berlinés de Friedrichshain. La sala se encuentra en la Mercedes-Platz, a poca distancia a pie de la estación de Warschauer Straße, con servicio de S-Bahn y de la línea U1. La información sobre entradas y localidades corre a cargo del promotor y de la web oficial del recinto.
+quickAnswer: El 18 de noviembre de 2026, el integrante de SHINee TAEMIN ofrecerá un concierto en solitario en el Uber Eats Music Hall, situado en el barrio berlinés de Friedrichshain. La sala se encuentra en la Uber Platz, a poca distancia a pie de la estación de Warschauer Straße, con servicio de S-Bahn y de la línea U1. La información sobre entradas y localidades corre a cargo del promotor y de la web oficial del recinto.
 faq:
   - q: ¿Cuándo y dónde se celebra el concierto de TAEMIN en Berlín en 2026?
-    a: El 18 de noviembre de 2026 en el Uber Eats Music Hall, situado en la Mercedes-Platz, en el barrio berlinés de Friedrichshain. La sala se llamaba antes Verti Music Hall.
+    a: El 18 de noviembre de 2026 en el Uber Eats Music Hall, situado en la Uber Platz, en el barrio berlinés de Friedrichshain. La sala se llamaba antes Verti Music Hall.
   - q: ¿Cuál es la estación más cercana al Uber Eats Music Hall?
     a: Warschauer Straße, con servicio de las líneas S3, S5, S7 y S75 del S-Bahn y de la U1. El recinto está a menos de diez minutos a pie en dirección sur. Desde Ostbahnhof el paseo es algo más largo.
   - q: ¿Es un concierto de SHINee?
@@ -15,10 +15,10 @@ faq:
   - q: ¿El recinto tiene localidades de pie o sentadas?
     a: Ambas. Frente al escenario hay una pista plana para el público de pie, y detrás de ella se elevan gradas escalonadas. La sala tiene capacidad para unos pocos miles de personas, por lo que la mayoría de las ubicaciones quedan bastante cerca del escenario.
   - q: ¿Qué se puede hacer por la zona antes del concierto?
-    a: Junto al recinto, la Mercedes-Platz ofrece restaurantes, bares y un cine. A pocos minutos a pie se encuentran la East Side Gallery, el tramo del Muro de Berlín, y el puente de Oberbaum.
+    a: Junto al recinto, la Uber Platz ofrece restaurantes, bares y un cine. A pocos minutos a pie se encuentran la East Side Gallery, el tramo del Muro de Berlín, y el puente de Oberbaum.
 ---
 
-## Un espectáculo en solitario centrado en el baile, en la Mercedes-Platz
+## Un espectáculo en solitario centrado en el baile, en la Uber Platz
 
 El 18 de noviembre de 2026, TAEMIN actúa en Berlín. Debutó con SHINee en 2008 y en 2014 inició su carrera en solitario con «Danger». Desde entonces, su nombre va unido a una puesta en escena en la que manda la coreografía, como demuestran temas como «Move», «Criminal» o «Guilty».
 
@@ -26,7 +26,7 @@ No se trata de un concierto de SHINee, sino de una actuación en solitario.
 
 ## El interior del Uber Eats Music Hall
 
-La sala se inauguró en 2018 con el nombre de Verti Music Hall. Está en la Mercedes-Platz, junto al Uber Arena, un recinto mucho más grande. Dentro hay una pista plana de público de pie frente al escenario, y detrás de ella se elevan gradas escalonadas.
+La sala se inauguró en 2018 con el nombre de Verti Music Hall. Está en la Uber Platz (antes Mercedes-Platz), junto al Uber Arena, un recinto mucho más grande. Dentro hay una pista plana de público de pie frente al escenario, y detrás de ella se elevan gradas escalonadas.
 
 Su aforo es de unos pocos miles de personas, algo reducido para un solista de K-pop de su categoría. Incluso desde el fondo de la pista se distinguen bien los pasos de baile, un detalle que en un concierto de TAEMIN pesa mucho.
 
@@ -34,7 +34,7 @@ La plaza que rodea la sala es un moderno complejo de ocio. A pocos pasos de las 
 
 ## Cómo llegar a Friedrichshain
 
-La opción más sencilla es la estación de **Warschauer Straße**, donde paran tanto las líneas de S-Bahn (S3, S5, S7, S75) como la U1. Desde allí se llega a la Mercedes-Platz caminando hacia el sur en menos de diez minutos.
+La opción más sencilla es la estación de **Warschauer Straße**, donde paran tanto las líneas de S-Bahn (S3, S5, S7, S75) como la U1. Desde allí se llega a la Uber Platz caminando hacia el sur en menos de diez minutos.
 
 - **Ostbahnhof** (S-Bahn y trenes regionales) queda algo más lejos: hay que caminar hacia el oeste siguiendo el río.
 - La **East Side Gallery**, el tramo más largo que se conserva del Muro de Berlín, se extiende por la Mühlenstraße entre el recinto y el Spree.
@@ -52,4 +52,4 @@ En los conciertos de K-pop en Berlín, quienes tienen entrada de pista suelen ha
 - **Bolsos y acceso:** la sala publica en su web las normas de acceso y el tamaño máximo de los bolsos. Los recintos berlineses suelen ser estrictos con las mochilas grandes.
 - **Cánticos:** durante las canciones más conocidas, el público suele cantar y corear en coreano. En las cuentas de fans circulan guías de fanchants romanizadas.
 
-Los recintos alemanes cuentan con guardarropa (*Garderobe*). En noviembre, la mayoría de los asistentes lo utiliza para no cargar con el abrigo en una pista abarrotada. Al terminar, casi todo el público se dirige directamente a Warschauer Straße, de modo que algunos fans prefieren tomar algo en la Mercedes-Platz mientras pasa la primera avalancha.
+Los recintos alemanes cuentan con guardarropa (*Garderobe*). En noviembre, la mayoría de los asistentes lo utiliza para no cargar con el abrigo en una pista abarrotada. Al terminar, casi todo el público se dirige directamente a Warschauer Straße, de modo que algunos fans prefieren tomar algo en la Uber Platz mientras pasa la primera avalancha.

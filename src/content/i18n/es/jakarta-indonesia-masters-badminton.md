@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-indonesia-masters-badminton
-srcHash: '357bc76af184'
+srcHash: '49959b02d814'
 title: 'Indonesia Masters de bádminton en Yakarta: fechas, entradas y sede'
 description: Las fechas del Indonesia Masters de bádminton 2027 son del 9 al 14 de febrero de 2027, en el Istora Senayan de Yakarta, dentro del complejo deportivo Gelora Bung Karno. La venta de entradas corre a cargo de la organizadora, la PBSI (Asociación de Bádminton de Indonesia).
 quickAnswer: Las fechas del Indonesia Masters de bádminton 2027 son del 9 al 14 de febrero de 2027. La sede es el Istora Senayan de Yakarta, situado dentro del complejo deportivo Gelora Bung Karno, y la venta de entradas corre a cargo de la organizadora, la PBSI (Asociación de Bádminton de Indonesia). Este torneo de categoría Super 500 del BWF World Tour ha pasado este año de finales de enero a mediados de febrero. La final es el domingo 14 de febrero, y lo habitual es llegar en el MRT que recorre Jalan Sudirman.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se juega el Indonesia Masters?
     a: En el Istora Senayan (Istora Gelora Bung Karno), el pabellón cubierto del complejo deportivo Gelora Bung Karno, en el centro de Yakarta. Es la casa del bádminton indonesio.
   - q: ¿Cómo se llega al Istora Senayan en transporte público?
-    a: Con la línea Norte-Sur del MRT de Yakarta hasta la estación Istora, a pocos minutos a pie del complejo, o hasta la estación Senayan, una parada más al sur. Los autobuses del Corredor 1 de TransJakarta circulan por Jalan Sudirman y paran en la parada Gelora Bung Karno.
+    a: Con la línea Norte-Sur del MRT de Yakarta hasta la estación Istora, a pocos minutos a pie del complejo, o hasta la estación Senayan, una parada más al sur. Los autobuses del Corredor 1 de TransJakarta circulan por Jalan Sudirman y paran en la parada Senayan Bank Jakarta (antes Gelora Bung Karno).
   - q: ¿Quién vende las entradas del Indonesia Masters?
     a: La venta de entradas la gestiona la organizadora, la PBSI (Asociación de Bádminton de Indonesia), a través de sus canales oficiales. Es también la organizadora quien fija las categorías de asiento y los precios.
   - q: ¿Qué día conviene más ir?
@@ -37,7 +37,7 @@ El Istora se construyó para los Juegos Asiáticos de 1962. Forma parte de Gelor
 Cómo llegar:
 
 - **MRT de Yakarta:** la línea Norte-Sur discurre bajo Jalan Jenderal Sudirman, y desde la estación Istora se llega en pocos minutos a pie a los accesos orientales del complejo. La siguiente parada en dirección sur es la estación Senayan.
-- **TransJakarta:** los autobuses del Corredor 1 recorren Sudirman y paran en la parada Gelora Bung Karno.
+- **TransJakarta:** los autobuses del Corredor 1 recorren Sudirman y paran en la parada Senayan Bank Jakarta (antes Gelora Bung Karno).
 - **Vehículos con conductor por aplicación:** los coches y mototaxis de Gojek y Grab dejan a los pasajeros en distintos puntos del complejo. Cuando termina una sesión, los puntos de recogida se saturan por completo.
 
 La mayoría de los visitantes se aloja en Senayan o a lo largo del eje de Sudirman, desde donde el hotel queda a un breve trayecto en MRT o a un paseo de los accesos.

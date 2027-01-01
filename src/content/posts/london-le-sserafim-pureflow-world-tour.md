@@ -32,7 +32,7 @@ faq:
   - q: When and where is the LE SSERAFIM PUREFLOW World Tour in London?
     a: Friday 16 October 2026 at The O2 on the Greenwich Peninsula in southeast London. It is the group's first-ever headline concert in the city.
   - q: What is the nearest station to The O2?
-    a: North Greenwich on the Jubilee line, which opens onto the plaza a couple of minutes' walk from the arena. Uber Boat by Thames Clippers stops at North Greenwich Pier, and the IFS Cloud Cable Car crosses from Royal Victoria.
+    a: North Greenwich on the Jubilee line, which opens onto the plaza a couple of minutes' walk from the arena. Uber Boat by Thames Clippers stops at North Greenwich Pier, and the London Cable Car crosses from Royal Victoria.
   - q: Where are tickets sold?
     a: The organiser publishes the tour dates, the venue and ticket links on its official site.
   - q: What do fans usually bring?
@@ -41,6 +41,7 @@ faq:
     a: Inside the dome are restaurants, bars and the Icon Outlet shopping centre, and Up at The O2 runs climbs over the roof. Greenwich, with the Cutty Sark and Greenwich Park, is a short bus or boat ride west.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## One night under the tent
@@ -56,7 +57,7 @@ The Jubilee line is how most of the crowd arrives. North Greenwich station opens
 Other routes onto the peninsula:
 
 - **Uber Boat by Thames Clippers** to North Greenwich Pier, a scenic run from Westminster, Embankment or London Bridge
-- **IFS Cloud Cable Car** across the river from Royal Victoria on the DLR
+- **London Cable Car** across the river from Royal Victoria on the DLR
 - **Buses** 188 and 108 from the bus station under the dome's forecourt
 - **Driving** to the paid on-site car parks, though post-show traffic out of the peninsula moves slowly
 

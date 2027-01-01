@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-kanye-west-jakarta
-srcHash: '6e2699674a9f'
+srcHash: 'ea94d9498cb9'
 title: 坎耶·维斯特雅加达演唱会：日期、门票与场馆（雅加达）
 description: 坎耶·维斯特雅加达演唱会的日程为2026年10月24日，地点在雅加达中区塞纳扬（Senayan）的格罗拉·邦·卡诺主体育场。门票通过主办方官方渠道发售。
 quickAnswer: 坎耶·维斯特雅加达演唱会的日程为2026年10月24日，地点在雅加达中区塞纳扬（Senayan）的格罗拉·邦·卡诺主体育场（Gelora Bung Karno Main Stadium）。门票通过主办方官方渠道发售。前往场馆最省事的办法是乘雅加达地铁（MRT Jakarta）到Istora Mandiri站，再穿过GBK体育园区步行一小段即可。
@@ -9,7 +9,7 @@ faq:
   - q: 坎耶·维斯特雅加达演唱会在哪里举办？
     a: 演出场地是格罗拉·邦·卡诺主体育场，位于雅加达中区塞纳扬的GBK体育园区内，日期为2026年10月24日。
   - q: 去格罗拉·邦·卡诺体育场怎么走最方便？
-    a: 可乘雅加达地铁南北线到Istora Mandiri站或Senayan站。雅加达快速公交（TransJakarta）1号走廊在Gelora Bung Karno站设有站点，KRL通勤列车则停靠园区西侧的Palmerah站。
+    a: 可乘雅加达地铁南北线到Istora Mandiri站或Senayan站。雅加达快速公交（TransJakarta）1号走廊在Senayan Bank Jakarta站（原Gelora Bung Karno站）设有站点，KRL通勤列车则停靠园区西侧的Palmerah站。
   - q: 入场需要带证件吗？
     a: 印尼的体育场演唱会门票往往与购票人实名绑定，所以观众一般会带上购票时使用的护照或KTP（印尼身份证）。不少主办方还会在入场前把电子票换成腕带。
   - q: 下雨的话体育场有遮挡吗？

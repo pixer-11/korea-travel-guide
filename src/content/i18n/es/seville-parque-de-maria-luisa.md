@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seville-parque-de-maria-luisa
-srcHash: 'd4ca733e3894'
+srcHash: 'edbb2c49a705'
 title: 'Parque de María Luisa: Guía de viaje de Sevilla (4,8★)'
 description: 'El Parque de María Luisa es el gran parque sevillano del siglo XIX situado justo al sur del centro de la ciudad, ideal para recorrer a pie o en bicicleta alquilada a primera hora de la mañana. 4,8★ (42.947 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque de María Luisa es el gran parque sevillano del siglo XIX situado justo al sur del centro de la ciudad, ideal para recorrer a pie o en bicicleta alquilada a primera hora de la mañana. Con más de 42.000 reseñas y una valoración de 4,8, no es ningún secreto: está firmemente en la ruta turística, así que conviene llegar a la hora de apertura. Entre semana, las 8 de la mañana es el momento más tranquilo; los fines de semana, la franja antes de las 10am es mejor que el tramo de 11am a 6pm, cuando se llena de gente. Calcula entre dos y tres horas para recorrer la Plaza de España, la Plaza de América y las avenidas sombreadas que las conectan.'
 faq:
   - q: ¿Cómo llego al Parque de María Luisa desde el centro de Sevilla?
-    a: Caminando desde la Catedral y el Real Alcázar hacia el sur por la Avenida de Roma o el Paseo de las Delicias se tardan entre 15 y 20 minutos. Los autobuses C5 y C6 también rodean el parque, y hay estaciones de bicicletas Sevici en varias de sus entradas.
+    a: Caminando desde la Catedral y el Real Alcázar hacia el sur por la Avenida de Roma o el Paseo de las Delicias se tardan entre 15 y 20 minutos. Los autobuses C1, C2 y 34 paran junto al parque, en la avenida de María Luisa, y hay estaciones de bicicletas Sevici en varias de sus entradas.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, el parque se mantiene tranquilo desde que abre a las 8am hasta las 11pm. Los fines de semana conviene ir entre las 8am y las 10am, ya que después la afluencia aumenta rápidamente y alcanza su punto máximo entre las 11am y las 6pm.
   - q: ¿Hay que pagar entrada?
@@ -32,7 +32,7 @@ En el extremo opuesto, la Plaza de América reúne tres edificios de la época d
 
 ## Cómo llegar
 
-El parque se encuentra a unos 15-20 minutos a pie de la Catedral y el Real Alcázar, atravesando el Barrio de Santa Cruz y siguiendo el Paseo de las Delicias o la Avenida de Roma. Si prefieres no caminar con el calor, los autobuses urbanos C5 y C6 recorren el perímetro del parque, y en varias entradas hay estaciones de alquiler de bicicletas, tanto de Sevici como privadas: moverse en bici es realmente práctico dado que el parque es mucho más grande de lo que parece en un mapa.
+El parque se encuentra a unos 15-20 minutos a pie de la Catedral y el Real Alcázar, atravesando el Barrio de Santa Cruz y siguiendo el Paseo de las Delicias o la Avenida de Roma. Si prefieres no caminar con el calor, los autobuses urbanos C1, C2 y 34 paran en el extremo norte del parque, en la avenida de María Luisa, y en varias entradas hay estaciones de alquiler de bicicletas, tanto de Sevici como privadas: moverse en bici es realmente práctico dado que el parque es mucho más grande de lo que parece en un mapa.
 
 Los taxis y las aplicaciones de transporte también pueden dejarte en la Puerta de Jerez o justo delante de la Plaza de España.
 

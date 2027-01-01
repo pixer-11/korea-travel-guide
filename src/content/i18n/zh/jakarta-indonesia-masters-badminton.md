@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-indonesia-masters-badminton
-srcHash: '357bc76af184'
+srcHash: '49959b02d814'
 title: 印度尼西亚羽毛球大师赛（雅加达）：赛期、门票与场馆
 description: 2027年印度尼西亚羽毛球大师赛日程为2027年2月9日至14日，比赛场馆是雅加达格罗拉·邦·卡诺体育中心（Gelora Bung Karno）内的Istora Senayan体育馆，门票由主办方印度尼西亚羽毛球协会（PBSI）负责。
 quickAnswer: 2027年印度尼西亚羽毛球大师赛日程为2027年2月9日至14日，比赛场馆是雅加达格罗拉·邦·卡诺体育中心（Gelora Bung Karno）内的Istora Senayan体育馆，门票由主办方印度尼西亚羽毛球协会（PBSI）负责。这项赛事属于世界羽联世界巡回赛超级500级别，今年从往常的1月下旬挪到了2月中旬。决赛日为2月14日（星期日），观众一般乘坐沿苏迪曼大道（Jalan Sudirman）运行的地铁前往。
@@ -11,7 +11,7 @@ faq:
   - q: 印度尼西亚羽毛球大师赛在哪里举行？
     a: 比赛场馆是Istora Senayan（又称Istora Gelora Bung Karno），这座室内体育馆位于雅加达市中心的格罗拉·邦·卡诺体育中心内，是印尼羽毛球的主场。
   - q: 乘坐公共交通怎么去Istora Senayan？
-    a: 可乘雅加达地铁（MRT Jakarta）南北线到Istora站，出站步行不远就是体育中心；也可坐到再往南一站的Senayan站。沿苏迪曼大道行驶的雅加达快速公交（TransJakarta）1号走廊线路，在Gelora Bung Karno站停靠。
+    a: 可乘雅加达地铁（MRT Jakarta）南北线到Istora站，出站步行不远就是体育中心；也可坐到再往南一站的Senayan站。沿苏迪曼大道行驶的雅加达快速公交（TransJakarta）1号走廊线路，在Senayan Bank Jakarta站（原Gelora Bung Karno站）停靠。
   - q: 印度尼西亚羽毛球大师赛的门票由谁出售？
     a: 门票由主办方印度尼西亚羽毛球协会（PBSI）通过官方渠道发售，座位分区和票价均由主办方公布。
   - q: 哪一天去看比赛最合适？
@@ -37,7 +37,7 @@ Istora为1962年亚运会而建，坐落在雅加达市中心规模宏大的格�
 前往方式：
 
 - **雅加达地铁（MRT Jakarta）**：南北线在苏迪曼将军大道（Jalan Jenderal Sudirman）地下运行，从Istora站步行不远即可到达体育中心东侧入口，往南再坐一站就是Senayan站。
-- **雅加达快速公交（TransJakarta）**：1号走廊线路沿苏迪曼大道行驶，在Gelora Bung Karno站停靠。
+- **雅加达快速公交（TransJakarta）**：1号走廊线路沿苏迪曼大道行驶，在Senayan Bank Jakarta站（原Gelora Bung Karno站）停靠。
 - **网约车**：Gojek和Grab的汽车及摩托车出租都能把乘客送到体育中心周边。不过每个场次散场时，上车点会严重拥堵。
 
 大多数观众住在Senayan一带或苏迪曼大道沿线，从酒店坐一两站地铁或步行就能到场馆入口。

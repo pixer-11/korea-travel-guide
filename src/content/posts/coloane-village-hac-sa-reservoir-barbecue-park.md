@@ -39,19 +39,19 @@ tags:
   - top attraction
 quickAnswer: Hác Sá Reservoir Barbecue Park sits on Estrada de Hac Sa in Coloane, Macau, a short walk inland from Hac Sa Beach. It pairs public barbecue pits with a walking path around the reservoir and a children's glass slide. You'll get the most out of it on a dry daytime visit between October and December.
 faq:
-  - q: "How do I get to Hác Sá Reservoir Barbecue Park?"
-    a: "Take a bus towards Hac Sa Beach (routes such as 21A, 25 and 26A) and walk from there, or take a taxi from Cotai, which takes roughly 15 to 20 minutes. Check current routes on the DSAT app and plan your return trip, because taxis are scarce in Coloane."
-  - q: "Do I need to bring my own barbecue food and charcoal?"
-    a: "Yes, plan to bring everything with you: food, charcoal, firelighters and long forks. Macau supermarkets sell ready-packed barbecue sets. Check with the Municipal Affairs Bureau (IAM) on how pit allocation currently works."
-  - q: "What is the best time of year to visit?"
-    a: "October to December, when the air is drier and cooler. Summer is hot and humid, and typhoon signals between roughly June and October can shut outdoor areas."
-  - q: "How long should I spend there?"
-    a: "One to two hours covers the reservoir walk and the children's glass slide. Set aside half a day if you are having a barbecue, and add Hac Sa Beach or Coloane Village to make a full day."
-  - q: "Is it suitable for children?"
-    a: "Yes. The reservoir path is gentle and the park has a children's glass slide. Bring insect repellent and sun protection, because shade is patchy."
+  - q: How do I get to Hác Sá Reservoir Barbecue Park?
+    a: Take a bus towards Hac Sa Beach (routes 21A and 26A) and walk from there, or take a taxi from Cotai, which takes roughly 15 to 20 minutes. Check current routes on the DSAT app and plan your return trip, because taxis are scarce in Coloane.
+  - q: Do I need to bring my own barbecue food and charcoal?
+    a: 'Yes, plan to bring everything with you: food, charcoal, firelighters and long forks. Macau supermarkets sell ready-packed barbecue sets. Check with the Municipal Affairs Bureau (IAM) on how pit allocation currently works.'
+  - q: What is the best time of year to visit?
+    a: October to December, when the air is drier and cooler. Summer is hot and humid, and typhoon signals between roughly June and October can shut outdoor areas.
+  - q: How long should I spend there?
+    a: One to two hours covers the reservoir walk and the children's glass slide. Set aside half a day if you are having a barbecue, and add Hac Sa Beach or Coloane Village to make a full day.
+  - q: Is it suitable for children?
+    a: Yes. The reservoir path is gentle and the park has a children's glass slide. Bring insect repellent and sun protection, because shade is patchy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Smoke, water and a hillside behind it
@@ -84,7 +84,7 @@ Leave your pit cleaner than you found it. Damp your coals properly before you wa
 
 ## Getting out to Hac Sa
 
-The park is on the southeastern side of Coloane, close to Hac Sa Beach. Public buses heading for Hac Sa Beach, including routes such as 21A, 25 and 26A, will get you within walking distance. Confirm the current route and stop on the DSAT bus app before you set off.
+The park is on the southeastern side of Coloane, close to Hac Sa Beach. Public buses heading for Hac Sa Beach, such as routes 21A and 26A, will get you within walking distance. Confirm the current route and stop on the DSAT bus app before you set off.
 
 A taxi from the Cotai hotels takes roughly 15 to 20 minutes. Getting a cab back out of Coloane is harder than getting one in, especially in the evening. Note your bus stop before you light the coals, or arrange a ride home in advance.
 

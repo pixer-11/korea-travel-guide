@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-aespa-world-tour
-srcHash: '66c37f21e138'
+srcHash: '114b040c21f3'
 title: 'Gira mundial de aespa: fechas, entradas y recinto (Londres)'
 description: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto.
 quickAnswer: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto. Para llegar al recinto, cruce la plaza desde la estación de North Greenwich, de la línea Jubilee, que utiliza la mayoría del público.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde actúa aespa en Londres dentro de su gira mundial?
     a: El concierto de aespa es el sábado 16 de enero de 2027 en el pabellón The O2, situado en la península de Greenwich, al sureste de Londres. La apertura de puertas es a las 18:30.
   - q: ¿Cuál es la mejor forma de llegar a The O2?
-    a: Lo más práctico es tomar la línea Jubilee hasta North Greenwich. La estación desemboca en la explanada que hay delante de la cúpula, a pocos minutos a pie del pabellón. Uber Boat by Thames Clippers tiene parada en el embarcadero de North Greenwich (North Greenwich Pier), y el teleférico IFS Cloud Cable Car lo conecta con Royal Victoria, en la red DLR.
+    a: Lo más práctico es tomar la línea Jubilee hasta North Greenwich. La estación desemboca en la explanada que hay delante de la cúpula, a pocos minutos a pie del pabellón. Uber Boat by Thames Clippers tiene parada en el embarcadero de North Greenwich (North Greenwich Pier), y el teleférico London Cable Car lo conecta con Royal Victoria, en la red DLR.
   - q: ¿Dónde conviene comprar las entradas?
     a: Las entradas se venden a través de los socios de venta autorizados de The O2 y de los vendedores oficiales de la gira, y cualquier reventa oficial se gestiona en esas mismas plataformas. Los menores de 16 años deben tener entradas con asiento y no pueden acceder a las zonas de pie. Las entradas de revendedores no oficiales en redes sociales son una fuente habitual de códigos de barras falsos o duplicados.
   - q: ¿Qué suelen llevar los fans a un concierto de aespa?
@@ -31,7 +31,7 @@ Casi todo el trabajo lo hace la línea Jubilee. La estación de North Greenwich 
 Hay otras formas de llegar:
 
 - **Uber Boat by Thames Clippers** tiene parada en el embarcadero de North Greenwich (North Greenwich Pier), junto a la cúpula. Sus barcos recorren el río desde embarcaderos céntricos como Westminster, Embankment y London Bridge City.
-- **El teleférico IFS Cloud Cable Car** cruza el Támesis desde Royal Victoria, en la red DLR. Su horario cambia a lo largo del año, de modo que resulta más práctico para la ida que para la vuelta a última hora.
+- **El teleférico London Cable Car** cruza el Támesis desde Royal Victoria, en la red DLR. Su horario cambia a lo largo del año, de modo que resulta más práctico para la ida que para la vuelta a última hora.
 - **Los autobuses** salen de la estación de autobuses integrada en la de North Greenwich. Hay líneas hacia Greenwich y Woolwich, y otras que llegan a Stratford por el túnel de Blackwall.
 
 En una noche con todo vendido, el aparcamiento de The O2 apenas sirve de nada. Tras los grandes conciertos, las carreteras que salen de la península se colapsan, y quienes van en coche suelen arrepentirse.

@@ -28,7 +28,7 @@ faq:
   - q: When is Grüne Woche 2027 and where is it held?
     a: The dates are January 15–24, 2027, and the venue is Messe Berlin, the exhibition grounds beneath the Funkturm in Berlin's Westend (Charlottenburg-Wilmersdorf).
   - q: Which station is closest to Grüne Woche?
-    a: S-Bahn Messe Süd (S3, S9) is closest to the south entrance at Jafféstraße. Messe Nord/ICC on the Ringbahn (S41/S42, S46) and the U2 stations Kaiserdamm and Theodor-Heuss-Platz serve the north side.
+    a: S-Bahn Messe Süd (S3, S9) is closest to the south entrance at Jafféstraße. Messe Nord/ZOB on the Ringbahn (S41/S42, S46) and the U2 stations Kaiserdamm and Theodor-Heuss-Platz serve the north side.
   - q: Where can I find tickets and opening hours?
     a: The organiser, Messe Berlin, sells tickets on its Grüne Woche site. The box offices at the entrances also sell tickets but do not accept cash. The fair opens daily from 10am to 6pm, except on Friday, January 22, when it closes at 8pm.
   - q: How long should I spend at Grüne Woche?
@@ -39,7 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.gruenewoche.de/en/visit/tickets
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Ten Days of Eating Indoors
@@ -61,7 +61,7 @@ Messe Berlin organises the fair and publishes the dates, opening times, hall pla
 Public transport is how most visitors get there, because parking around the grounds fills up quickly during big fairs. You have three main rail options:
 
 - **S-Bahn Messe Süd** (S3, S9): the stop closest to the south entrance at Jafféstraße.
-- **S-Bahn Messe Nord/ICC** (Ringbahn S41/S42, plus S46): handy if you're coming round the Ring from Prenzlauer Berg, Neukölln or Schöneberg.
+- **S-Bahn Messe Nord/ZOB** (Ringbahn S41/S42, plus S46): handy if you're coming round the Ring from Prenzlauer Berg, Neukölln or Schöneberg.
 - **U-Bahn Kaiserdamm or Theodor-Heuss-Platz** (U2): a short walk to the north side, and a direct line from Zoologischer Garten, Potsdamer Platz and Alexanderplatz.
 
 From Berlin Hauptbahnhof, the quickest route is usually the S-Bahn west via Westkreuz. In January it is often dark by mid-afternoon, so leaving after a long day means walking back to the trains under streetlights.

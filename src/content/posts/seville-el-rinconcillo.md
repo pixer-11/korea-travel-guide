@@ -61,7 +61,7 @@ faq:
     a: Yes, it's about a 10–12 minute walk from Seville Cathedral and the Metropol Parasol, and close to the Alameda de Hércules nightlife area, making it easy to combine with old-town sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -74,7 +74,7 @@ You're not visiting for novelty here. You're visiting because this is the templa
 
 El Rinconcillo sits at Calle Gerona, 40, in the Santa Catalina neighborhood of the Casco Antiguo. It's an easy 10–12 minute walk from the Cathedral and the Metropol Parasol (Las Setas), and about the same distance from the Alameda's bar-lined square if you're coming from a stroll through that part of town.
 
-There's no metro stop directly outside. Seville's old center is compact enough that walking or taking a short taxi ride is the normal way in. If you're arriving from further out, the C1/C2 city bus routes skirt the old town's ring roads, but honestly, most visitors just walk it as part of a wider loop through the old quarter.
+There's no metro stop directly outside. Seville's old center is compact enough that walking or taking a short taxi ride is the normal way in. If you're arriving from further out, the C3/C4 city bus routes skirt the old town's ring roads, but honestly, most visitors just walk it as part of a wider loop through the old quarter.
 
 ## What to eat
 

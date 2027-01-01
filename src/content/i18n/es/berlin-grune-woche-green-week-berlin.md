@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-grune-woche-green-week-berlin
-srcHash: 'b5c3446a5bd7'
+srcHash: '1da47c84ce1f'
 title: 'Grüne Woche (Semana Verde) de Berlín: fechas, entradas y recinto (Berlín)'
 description: Las fechas de la Grüne Woche (Semana Verde) de Berlín en 2027 son del 15 al 24 de enero, y el recinto es Messe Berlin, el gran complejo ferial situado a los pies de la torre de radio Funkturm, en el barrio berlinés de Westend.
 quickAnswer: Las fechas de la Grüne Woche (Semana Verde) de Berlín en 2027 son del 15 al 24 de enero, y el recinto es Messe Berlin, el gran complejo ferial situado a los pies de la torre de radio Funkturm, en el barrio berlinés de Westend. Messe Berlin, que organiza la feria, publica en su web oficial las entradas y el plano de los pabellones. La mayoría de los visitantes le dedica un día entero, y entre semana suele haber bastante menos gente que el fin de semana.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es la Grüne Woche 2027 y en qué recinto?
     a: Las fechas son del 15 al 24 de enero de 2027, y el recinto es Messe Berlin, el complejo ferial situado a los pies de la Funkturm, en el barrio de Westend (distrito de Charlottenburg-Wilmersdorf).
   - q: ¿Cuál es la estación más cercana a la Grüne Woche?
-    a: La más próxima a la entrada sur, en Jafféstraße, es la estación de S-Bahn Messe Süd (S3, S9). Al lado norte se llega desde Messe Nord/ICC, en la línea circular Ringbahn (S41/S42, S46), y desde Kaiserdamm y Theodor-Heuss-Platz, ambas de la U2.
+    a: La más próxima a la entrada sur, en Jafféstraße, es la estación de S-Bahn Messe Süd (S3, S9). Al lado norte se llega desde Messe Nord/ZOB, en la línea circular Ringbahn (S41/S42, S46), y desde Kaiserdamm y Theodor-Heuss-Platz, ambas de la U2.
   - q: ¿Dónde se consultan las entradas y el horario?
     a: Messe Berlin, entidad organizadora, vende entradas en la web de la Grüne Woche. También pueden comprarse entradas en las taquillas de los accesos, pero no se admite efectivo. El horario de la feria es de 10:00 a 18:00 todos los días, salvo el viernes 22 de enero, cuando el cierre es a las 20:00.
   - q: ¿Cuánto tiempo conviene dedicar a la Grüne Woche?
@@ -37,7 +37,7 @@ Messe Berlin organiza la feria y publica en su web oficial las fechas, el horari
 La mayoría de los visitantes llega en transporte público, porque durante las grandes ferias el aparcamiento de la zona se llena enseguida. Hay tres opciones principales en tren:
 
 - **S-Bahn Messe Süd** (S3, S9): es la parada más próxima a la entrada sur, en Jafféstraße.
-- **S-Bahn Messe Nord/ICC** (Ringbahn S41/S42 y también S46): resulta práctica para quien llega por la línea circular desde Prenzlauer Berg, Neukölln o Schöneberg.
+- **S-Bahn Messe Nord/ZOB** (Ringbahn S41/S42 y también S46): resulta práctica para quien llega por la línea circular desde Prenzlauer Berg, Neukölln o Schöneberg.
 - **U-Bahn Kaiserdamm o Theodor-Heuss-Platz** (U2): a pocos minutos a pie del lado norte, con conexión directa desde Zoologischer Garten, Potsdamer Platz y Alexanderplatz.
 
 Desde la estación central, Berlin Hauptbahnhof, lo más rápido suele ser tomar el S-Bahn en dirección oeste pasando por Westkreuz. En enero suele anochecer a media tarde, así que, tras una larga jornada, el regreso a los trenes se hace a la luz de las farolas.

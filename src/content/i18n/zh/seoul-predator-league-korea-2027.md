@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seoul-predator-league-korea-2027
-srcHash: '1721b0a8a7a2'
+srcHash: '9bfa8fc2be34'
 title: Predator League Korea 2027：首尔赛事日期、门票与场馆
 description: Predator League Korea 2027是宏碁（Acer）在首尔推出的一项电竞赛事，日程为2026年11月21日至22日。赛事名称里的“2027”指赛季，并非举办年份。
 quickAnswer: Predator League Korea 2027是首尔的一项电竞赛事，日程为2026年11月21日至22日。主办方宏碁（Acer）以旗下Predator游戏品牌的名义组织了这项比赛。名称中的“2027”是赛季编号，与日历年份无关。除了这样的赛事周末，首尔还有钟路的LoL Park等常年开放的电竞去处。
@@ -92,7 +92,7 @@ Predator League是宏碁（Acer）以旗下Predator游戏品牌名义主办的�
 
 首尔的常设电竞场馆数量居全球城市之首，参加Predator League之余，正好可以顺道打卡。
 
-- **LoL Park**：拳头游戏（Riot）专为《英雄联盟》打造的比赛场馆，位于钟路的Gran Seoul大楼内，紧邻钟阁站（1号线）。这里承办LCK比赛，是首尔最知名的电竞场馆。
+- **LoL Park**（2025年12月起正式名称为CHZZK LoL Park）：拳头游戏（Riot）专为《英雄联盟》打造的比赛场馆，位于钟路的Gran Seoul大楼内，紧邻钟阁站（1号线）。这里承办LCK比赛，是首尔最知名的电竞场馆。
 - **龙山电子商城**：紧挨龙山站（1号线），大片店铺出售电脑配件、外设和笔记本电脑，几十年来一直是首尔装机玩家的采购地。
 - **弘大网吧**：弘益大学站（2号线）周边的学生街区网吧林立，很多配备高刷新率显示器和全套电竞设备，按小时计费。
 - **江南与COEX**：位于三成（2号线）的COEX购物中心里有星空图书馆、众多美食广场，还有一长排数码和游戏商店。

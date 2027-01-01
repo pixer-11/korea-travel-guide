@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jiufen-jiufen-old-street
-srcHash: 'e3eca6b824cf'
+srcHash: '8e17bcd04df4'
 title: 'la calle vieja de Jiufen: guía de viaje de Jiufen'
 description: La calle vieja de Jiufen es un laberinto empinado de casas de té, puestos de comida y miradores entre montaña y mar, engalanado con farolillos, en el distrito de Ruifang, a unos 45-60 minutos de Taipéi.
 quickAnswer: 'La calle vieja de Jiufen es un laberinto empinado de casas de té, puestos de comida y miradores entre montaña y mar, engalanado con farolillos, en el distrito de Ruifang, a unos 45-60 minutos de Taipéi. Es extremadamente popular, así que conviene ir un día entre semana por la mañana o aprovechar el resplandor de los farolillos al atardecer después de las 5 de la tarde en día laborable: las tardes de fin de semana se llenan hasta los topes. Calcule entre 2 y 3 horas, principalmente a pie, y lleve efectivo para los puestos.'
 faq:
   - q: ¿Cómo se llega a Jiufen desde Taipéi?
-    a: Se puede tomar el autobús directo 1062 desde la estación de autobuses de Taipei City Hall (alrededor de una hora), o bien el tren hasta la estación de Ruifang y desde allí un autobús local o un taxi para los últimos 15-20 minutos de subida.
+    a: Se puede tomar el autobús directo 1062 desde la estación de metro Zhongxiao Fuxing (entre una hora y una hora y media), o bien el tren hasta la estación de Ruifang y desde allí un autobús local o un taxi para los últimos 15-20 minutos de subida.
   - q: ¿Cuánto tiempo hay que reservar para visitar la calle vieja de Jiufen?
     a: 'Conviene calcular al menos 2-3 horas, dadas las escaleras empinadas, los callejones estrechos y las multitudes: se tarda más de lo que sugiere el pequeño tamaño de la calle.'
   - q: ¿Cuándo hay menos gente en Jiufen?
@@ -32,7 +32,7 @@ Hoy recibe bastante más de cien mil visitantes al año, y se nota: no es un rin
 
 ## Cómo llegar
 
-La ruta más habitual desde Taipéi es el autobús directo hasta Jiufen: el 1062, que sale de la estación de autobuses de Taipei City Hall, tarda aproximadamente una hora según el tráfico. También se puede tomar el tren desde la estación principal de Taipéi hasta la estación de Ruifang (los trenes expresos tardan unos 40 minutos) y desde allí hacer transbordo a un autobús local o un taxi para subir la cuesta, un trayecto de 15-20 minutos.
+La ruta más habitual desde Taipéi es el autobús directo hasta Jiufen: el 1062, que sale de la estación de metro Zhongxiao Fuxing, tarda entre una hora y una hora y media según el tráfico. También se puede tomar el tren desde la estación principal de Taipéi hasta la estación de Ruifang (los trenes expresos tardan unos 40 minutos) y desde allí hacer transbordo a un autobús local o un taxi para subir la cuesta, un trayecto de 15-20 minutos.
 
 Muchas furgonetas de excursión de un día combinan además Jiufen con la cercana Shifen (para los farolillos voladores) y Houtong (el pueblo de los gatos), una forma razonable de ver los tres lugares sin tener que gestionar uno mismo los enlaces de transporte.
 

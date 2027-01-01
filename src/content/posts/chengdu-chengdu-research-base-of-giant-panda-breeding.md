@@ -50,7 +50,7 @@ faq:
     a: The base is in Chenghua District on Chengdu's north side; many visitors pair it with a return trip into central Chengdu to visit Wenshu Monastery or Jinli Ancient Street later the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -63,7 +63,7 @@ With a 4.6 rating across thousands of reviews, it's consistently cited as one of
 
 The base is located at 1375 Xiong Mao Da Dao in Chenghua District, on the northern outskirts of Chengdu, roughly 40–60 minutes from the city center depending on traffic. The most straightforward option is a taxi or Didi (China's ride-hailing app), which costs a fraction of what an equivalent ride would cost in Europe or North America. For public transport, take Chengdu Metro Line 3 to Panda Avenue Station (熊猫大道站), then transfer to a short shuttle bus or taxi for the final stretch, since the station doesn't sit directly at the gate.
 
-Public bus routes 87, 198, and the dedicated panda-base tourist bus lines also run from various points in the city. Ask your hotel to confirm the current best route, as bus numbers occasionally shift. Many hotels and hostels in Chengdu also sell round-trip shuttle tickets that bundle transport with admission, which is worth it if you'd rather not navigate transfers.
+City buses and dedicated panda-base tourist bus lines also run from various points in the city. Ask your hotel to confirm the current best route, as bus numbers occasionally shift. Many hotels and hostels in Chengdu also sell round-trip shuttle tickets that bundle transport with admission, which is worth it if you'd rather not navigate transfers.
 
 ## What to see
 

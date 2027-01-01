@@ -10,12 +10,12 @@ eventEndDate: '2026-08-08'
 tags:
   - istanbul
   - event
-quickAnswer: 'The festival was set for August 8, 2026 at Yenikapı Festival Park (Festival Alanı Yenikapı), on the Historic Peninsula''s Marmara shoreline, with Tiësto as the headline name. Yenikapı sits on top of one of Istanbul''s biggest transit hubs: the T1 tram, the M1A/M1B metro lines and the Marmaray rail line all reach the grounds within a short walk. Ticket tiers, gate times and stage details never entered the public record here.'
+quickAnswer: 'The festival was set for August 8, 2026 at Yenikapı Festival Park (Festival Alanı Yenikapı), on the Historic Peninsula''s Marmara shoreline, with Tiësto as the headline name. Yenikapı sits on top of one of Istanbul''s biggest transit hubs: the M1A/M1B and M2 metro lines and the Marmaray rail line all stop a short walk from the grounds, and the T1 tram''s Aksaray stop is about 750 metres from the station. Ticket tiers, gate times and stage details never entered the public record here.'
 faq:
   - q: Is the August 8, 2026 date confirmed?
     a: August 8, 2026 was the announced date for Tiësto's Istanbul Festival appearance. Festival dates, lineups and support acts can move, and no set times or ticket tiers made it into the public record here.
   - q: How do I get to Festival Park Yenikapı?
-    a: Take the T1 tram to the Yenikapı stop, or use the M1A/M1B metro or Marmaray rail line into Yenikapı station — all connect directly to the festival grounds within a short walk.
+    a: Take the M1A/M1B or M2 metro or the Marmaray rail line to Yenikapı station, a short walk from the festival grounds. The T1 tram doesn't stop at Yenikapı; its Aksaray stop is about 750 metres from the station.
   - q: Where can I buy tickets?
     a: Ticket tiers and prices were not locked into public record here.
   - q: What's the best way to avoid crowds?
@@ -35,6 +35,7 @@ heroImage:
 eventOrganizer:
   name: Focus İstanbul Etkinlik Yönetimi
   url: https://istanbulfestivali.com/
+updatedDate: '2027-01-01'
 ---
 ## Why this show matters
 
@@ -42,7 +43,7 @@ Tiësto doesn't play Istanbul often, and when a name of that scale headlines an 
 
 ## Getting to Yenikapı
 
-Yenikapı is one of Istanbul's great transit hubs, which is exactly why organizers use the park next to it. The Yenikapı station complex connects the M1A/M1B metro lines, the T1 tram (get off at the Yenikapı stop), and the Marmaray cross-Bosphorus rail line, plus ferries from the Kadıköy and Bakırköy sides. From Sultanahmet or Beyoğlu, the tram or a short taxi ride covers the distance in fifteen to twenty minutes outside rush hour.
+Yenikapı is one of Istanbul's great transit hubs, which is exactly why organizers use the park next to it. The Yenikapı station complex connects the M1A/M1B and M2 metro lines and the Marmaray cross-Bosphorus rail line, plus ferries from the Kadıköy and Bakırköy sides. From Sultanahmet or Beyoğlu, the tram or a short taxi ride covers the distance in fifteen to twenty minutes outside rush hour.
 
 From the Asian side, Marmaray under the Bosphorus is the fastest option and avoids the traffic that builds up on the bridges during big events. With a crowd on the scale a headliner like this draws, the journey out matters more than the journey in, clearing Yenikapı after the last set takes considerably longer than arriving.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chengdu-chengdu-research-base-of-giant-panda-breeding
-srcHash: '6c51b3f5abe3'
+srcHash: '9c8ce3e8c2da'
 title: 'Base de Investigación de Cría del Panda Gigante de Chengdu: Guía de viaje'
 description: Llega justo a la apertura para ver a los pandas en su momento más activo, antes de que se refugien del calor y de las multitudes.
 quickAnswer: Llega justo a la apertura para ver a los pandas en su momento más activo, antes de que se refugien del calor y de las multitudes. El horario de entrada es de 7:30am a 5pm de marzo a octubre y de 8am a 4:30pm de noviembre a febrero. Reserva entre 2.5 y 4 horas para recorrer los recintos principales de pandas, la Casa de Cría Sun Shine Nursery House (crías de panda) y los senderos de los pandas rojos. La base se encuentra en 1375 Xiong Mao Da Dao, en el distrito de Chenghua, a unos 40–60 minutos en taxi o combinando metro y autobús desde el centro de Chengdu.
@@ -28,7 +28,7 @@ Con una calificación de 4.6 en miles de reseñas, se cita constantemente como u
 
 La base está ubicada en 1375 Xiong Mao Da Dao, en el distrito de Chenghua, en las afueras al norte de Chengdu, a aproximadamente 40–60 minutos del centro de la ciudad según el tráfico. La opción más sencilla es un taxi o un Didi (la aplicación china de transporte tipo Uber), que cuesta una fracción de lo que costaría un viaje equivalente en Europa o Norteamérica.
 
-Para el transporte público, toma la Línea 3 del metro de Chengdu hasta la estación Panda Avenue Station (熊猫大道站), y luego transborda a un shuttle corto o a un taxi para el último tramo, ya que la estación no está justo en la entrada. Las rutas de autobús público 87, 198, y las líneas de autobús turístico dedicadas a la base de pandas también circulan desde varios puntos de la ciudad; pide a tu hotel que confirme la mejor ruta actual, ya que los números de los autobuses cambian de vez en cuando.
+Para el transporte público, toma la Línea 3 del metro de Chengdu hasta la estación Panda Avenue Station (熊猫大道站), y luego transborda a un shuttle corto o a un taxi para el último tramo, ya que la estación no está justo en la entrada. Los autobuses urbanos y las líneas de autobús turístico dedicadas a la base de pandas también circulan desde varios puntos de la ciudad; pide a tu hotel que confirme la mejor ruta actual, ya que los números de los autobuses cambian de vez en cuando.
 
 Muchos hoteles y hostales en Chengdu también venden boletos de shuttle de ida y vuelta que incluyen el transporte junto con la entrada, lo cual vale la pena si prefieres no lidiar con los transbordos.
 

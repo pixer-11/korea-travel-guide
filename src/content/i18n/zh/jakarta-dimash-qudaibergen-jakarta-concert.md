@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-dimash-qudaibergen-jakarta-concert
-srcHash: '7ea27f899746'
+srcHash: 'cdd6ea30dabe'
 title: 迪玛希雅加达演唱会：日期、门票与场馆（雅加达）
 description: 迪玛希（Dimash Qudaibergen）雅加达演唱会的日程为2026年12月12日（星期六），场馆是中雅加达塞纳扬（Senayan）格罗拉·本卡诺体育中心（Gelora Bung Karno）内的GBK篮球馆（GBK Basket Hall）。
 quickAnswer: 迪玛希（Dimash Qudaibergen）雅加达演唱会的日程为2026年12月12日（星期六），场馆是中雅加达塞纳扬（Senayan）格罗拉·本卡诺体育中心（Gelora Bung Karno）内的GBK篮球馆（GBK Basket Hall）。前往场馆最方便的方式是乘坐MRT南北线，在Istora站或Senayan站下车，步行不远即可进入体育中心。门票由主办方官方渠道发售，社交媒体上的转卖者并非正规渠道。
@@ -9,7 +9,7 @@ faq:
   - q: 迪玛希雅加达演唱会的时间和地点是什么？
     a: 演唱会的日程为2026年12月12日（星期六），地点为GBK篮球馆。该馆隶属中雅加达塞纳扬的格罗拉·本卡诺体育中心。
   - q: 乘坐公共交通如何前往GBK篮球馆？
-    a: 可乘MRT南北线至Istora站或Senayan站，下车后步行进入GBK体育中心。此外，TransJakarta 1号走廊在苏迪曼大道（Jalan Sudirman）上设有Gelora Bung Karno站。
+    a: 可乘MRT南北线至Istora站或Senayan站，下车后步行进入GBK体育中心。此外，TransJakarta 1号走廊在苏迪曼大道（Jalan Sudirman）上设有Senayan Bank Jakarta站（原Gelora Bung Karno站）。
   - q: 12月的天气会有影响吗？
     a: 场馆为室内空调场馆。不过12月正值雅加达雨季，傍晚常有大雨，歌迷从车站步行到场馆时一般会带上雨伞或雨披。
   - q: 迪玛希可能演唱哪些歌曲？
@@ -52,7 +52,7 @@ GBK篮球馆是一座室内空调场馆，当初为2018年亚运会篮球赛事�
 - **Istora站**：距园区东侧大部分入口最近
 - **Senayan站**：紧邻FX Sudirman商场，靠近园区南缘
 
-TransJakarta 1号走廊也在苏迪曼大道上设有Gelora Bung Karno站。大型活动前后，塞纳扬周边道路往往严重拥堵，这两种方式都能避开堵车。
+TransJakarta 1号走廊也在苏迪曼大道上设有Senayan Bank Jakarta站（原Gelora Bung Karno站）。大型活动前后，塞纳扬周边道路往往严重拥堵，这两种方式都能避开堵车。
 
 12月12日是星期六，雅加达工作日实行的单双号限行并不适用。但演出散场时，入口附近的网约车依然寸步难行。
 

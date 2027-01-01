@@ -38,14 +38,14 @@ faq:
   - q: Where is the Indonesia Masters held?
     a: At Istora Senayan (Istora Gelora Bung Karno), the indoor arena inside the Gelora Bung Karno sports complex in central Jakarta. It's the home venue of Indonesian badminton.
   - q: How do I get to Istora Senayan by public transport?
-    a: Take the MRT Jakarta North–South line to Istora station, a short walk from the complex, or to Senayan station one stop south. TransJakarta Corridor 1 buses along Jalan Sudirman stop at the Gelora Bung Karno shelter.
+    a: Take the MRT Jakarta North–South line to Istora station, a short walk from the complex, or to Senayan station one stop south. TransJakarta Corridor 1 buses along Jalan Sudirman stop at Senayan Bank Jakarta, formerly called Gelora Bung Karno.
   - q: Who sells tickets for the Indonesia Masters?
     a: The organiser, PBSI (the Badminton Association of Indonesia), handles ticketing through its official channels. Seating categories and prices come from the organiser.
   - q: Which day is best to attend?
     a: Early rounds have the most matches, on several courts at once, so they are good value for watching lots of play. The weekend semi-finals and the Sunday 14 February finals have the fullest crowds and the loudest atmosphere.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2027-01-01'
 eventVerifiedOn: '2026-12-01'
 ---
 
@@ -68,7 +68,7 @@ Istora was built for the 1962 Asian Games. It sits within Gelora Bung Karno, the
 Getting there:
 
 - **MRT Jakarta:** the North–South line runs beneath Jalan Jenderal Sudirman, and Istora station is a short walk from the complex's eastern gates. Senayan station is the next stop south.
-- **TransJakarta:** Corridor 1 buses run along Sudirman and stop at the Gelora Bung Karno shelter.
+- **TransJakarta:** Corridor 1 buses run along Sudirman and stop at Senayan Bank Jakarta, formerly called Gelora Bung Karno.
 - **Ride-hailing:** Gojek and Grab cars and motorbike taxis drop off around the complex. Pick-up points get badly congested as a session empties.
 
 Most visitors stay around Senayan or along the Sudirman corridor, where a hotel is a short MRT hop or a walk from the gates.

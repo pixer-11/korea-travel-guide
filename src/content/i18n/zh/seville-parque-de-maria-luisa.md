@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: seville-parque-de-maria-luisa
-srcHash: 'd4ca733e3894'
+srcHash: 'edbb2c49a705'
 title: 玛利亚·路易莎公园:塞维利亚旅行指南(4.8★)
 description: 玛利亚·路易莎公园(Parque de María Luisa)是塞维利亚市中心以南的宏伟19世纪公园，最适合在清晨步行或租自行车游览。4.8★(42,947条评价)。游客怎么说、开放时间与实用建议。
 quickAnswer: 玛利亚·路易莎公园(Parque de María Luisa)是塞维利亚市中心以南的宏伟19世纪公园，最适合在清晨步行或租自行车游览。凭借超过42,000条评价和4.8的评分，它显然已是热门旅游线路上的常客(并非隐秘小众之地),因此建议赶在开门时间前往——工作日早上8点最为清静，周末则要抓住10点前的这段时间，以避开上午11点到下午6点的人潮高峰。建议预留两到三个小时，游览西班牙广场(Plaza de España)、美洲广场(Plaza de América)以及两者之间绿荫如盖的林荫道。
 faq:
   - q: 从塞维利亚市中心怎么去玛利亚·路易莎公园?
-    a: 从主教座堂(Cathedral)和王宫(Real Alcázar)出发，沿罗马大道(Avenida de Roma)或德利西亚斯大道(Paseo de las Delicias)向南步行15到20分钟即可到达。C5和C6路公交车也绕公园环行，好几个入口处还设有Sevici自行车租赁点。
+    a: 从主教座堂(Cathedral)和王宫(Real Alcázar)出发，沿罗马大道(Avenida de Roma)或德利西亚斯大道(Paseo de las Delicias)向南步行15到20分钟即可到达。C1、C2和34路公交车在公园旁的玛丽亚·路易莎大道（Avenida de María Luisa）设站，好几个入口处还设有Sevici自行车租赁点。
   - q: 什么时候去人最少?
     a: 工作日里，公园从早上8点开门起一直到晚上11点都相对清静。周末的话，建议在上午8点到10点之间前往——过了这个时间段人流会迅速增多，并在上午11点到下午6点达到高峰。
   - q: 需要门票吗?
@@ -32,7 +32,7 @@ faq:
 
 ## 如何前往
 
-公园距离主教座堂(Cathedral)和王宫(Real Alcázar)步行约15到20分钟，途经圣克鲁斯区(Barrio de Santa Cruz),沿德利西亚斯大道(Paseo de las Delicias)或罗马大道(Avenida de Roma)即可到达。如果不想顶着酷热步行，城市公交C5和C6线绕公园外围环行，而且好几个入口处都设有Sevici公共自行车桩和私营租车点——骑行其实是穿行整座公园的实用方式，毕竟它的实际面积远比地图上看起来要大得多。出租车和网约车可以直接把你送到赫雷斯门(Puerta de Jerez)或西班牙广场门口。
+公园距离主教座堂(Cathedral)和王宫(Real Alcázar)步行约15到20分钟，途经圣克鲁斯区(Barrio de Santa Cruz),沿德利西亚斯大道(Paseo de las Delicias)或罗马大道(Avenida de Roma)即可到达。如果不想顶着酷热步行，城市公交C1、C2和34路在公园北端的玛丽亚·路易莎大道（Avenida de María Luisa）设站，而且好几个入口处都设有Sevici公共自行车桩和私营租车点——骑行其实是穿行整座公园的实用方式，毕竟它的实际面积远比地图上看起来要大得多。出租车和网约车可以直接把你送到赫雷斯门(Puerta de Jerez)或西班牙广场门口。
 
 ## 游览看点
 

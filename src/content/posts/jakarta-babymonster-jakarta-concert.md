@@ -21,7 +21,7 @@ faq:
   - q: When and where is the BABYMONSTER Jakarta concert?
     a: The concert was set for October 17, 2026, at Indonesia Arena in the Gelora Bung Karno (GBK) sports complex in Senayan, Central Jakarta. The promoter handled the start time and entry details.
   - q: What is the best way to get to Indonesia Arena?
-    a: The MRT North–South line to Istora Mandiri station is the easiest route, followed by a walk across the GBK grounds. Senayan MRT station, TransJakarta Corridor 1 (Gelora Bung Karno stop) and Palmerah KRL station also work. Driving on Jalan Sudirman on a concert night is slow, and odd-even plate rules apply at set hours.
+    a: The MRT North–South line to Istora Mandiri station is the easiest route, followed by a walk across the GBK grounds. Senayan MRT station, TransJakarta Corridor 1 (Senayan Bank Jakarta stop, formerly Gelora Bung Karno) and Palmerah KRL station also work. Driving on Jalan Sudirman on a concert night is slow, and odd-even plate rules apply at set hours.
   - q: Do I need ID to get in or to redeem my ticket?
     a: Large Jakarta concerts often match ticket names to ID and may require swapping an e-ticket for a wristband first. International visitors usually need their original passport for this.
   - q: How do I get home after the show?
@@ -40,6 +40,7 @@ heroImage:
     'y': 23
     top: 14
     bottom: 32
+updatedDate: '2027-01-01'
 ---
 ## October 17, Senayan
 
@@ -62,7 +63,7 @@ The train is the practical choice. Jalan Sudirman, the main road past Senayan, i
 The rail and bus options:
 
 - **MRT Jakarta, North–South line:** the stop is **Istora Mandiri** station. It's the closest stop to the GBK complex, and from there it's a walk across the grounds. **Senayan** station, one stop south, also works.
-- **TransJakarta Corridor 1:** the bus runs along Sudirman and stops at Gelora Bung Karno.
+- **TransJakarta Corridor 1:** the bus runs along Sudirman and stops at Senayan Bank Jakarta, formerly Gelora Bung Karno.
 - **KRL Commuter Line:** **Palmerah** station is on the western edge of GBK. It's handy for anyone coming from Tangerang or the south-west suburbs.
 
 Ride-hailing apps work, especially Gojek and Grab. The motorbike option (*GoRide* or *GrabBike*) is the quickest way through stopped traffic. Pickup points outside the immediate arena area work better, because drivers can get boxed in by the crowd and road closures.

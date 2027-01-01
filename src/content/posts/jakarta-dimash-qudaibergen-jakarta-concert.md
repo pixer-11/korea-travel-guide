@@ -36,7 +36,7 @@ faq:
   - q: When and where is the Dimash Qudaibergen Jakarta Concert?
     a: It takes place on Saturday, December 12, 2026, at GBK Basket Hall, part of the Gelora Bung Karno sports complex in Senayan, Central Jakarta.
   - q: How do I get to GBK Basket Hall by public transport?
-    a: Take the MRT North–South Line to Istora or Senayan station, then walk into the GBK complex. TransJakarta Corridor 1 also stops at Gelora Bung Karno on Jalan Sudirman.
+    a: Take the MRT North–South Line to Istora or Senayan station, then walk into the GBK complex. TransJakarta Corridor 1 also stops at Senayan Bank Jakarta (formerly Gelora Bung Karno) on Jalan Sudirman.
   - q: Will the weather be a problem in December?
     a: The hall is indoors and air-conditioned. December is rainy season in Jakarta, though, and evening downpours are common, so fans usually carry an umbrella or poncho for the walk from the station.
   - q: What songs might Dimash perform?
@@ -46,6 +46,7 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-01'
+updatedDate: '2027-01-01'
 ---
 
 ## A six-octave voice in Senayan
@@ -82,7 +83,7 @@ The MRT is the least stressful way to reach GBK. The North–South Line runs alo
 - **Istora station**, the closest for most gates on the eastern side
 - **Senayan station**, next to the FX Sudirman mall and the southern edge of the complex
 
-TransJakarta Corridor 1 also stops at Gelora Bung Karno on Jalan Sudirman. Both options avoid the traffic that builds up on the roads around Senayan before and after big events.
+TransJakarta Corridor 1 also stops at Senayan Bank Jakarta (formerly Gelora Bung Karno) on Jalan Sudirman. Both options avoid the traffic that builds up on the roads around Senayan before and after big events.
 
 Because December 12 is a Saturday, Jakarta's weekday odd-even plate rule does not apply. Ride-hailing still slows to a crawl near the gates when the show lets out, though.
 

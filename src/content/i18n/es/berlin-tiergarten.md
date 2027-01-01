@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-tiergarten
-srcHash: '4cc224804586'
+srcHash: '0d3f39e63251'
 title: 'Tiergarten: guía de viaje de Berlín (4.6★)'
 description: 'El Tiergarten, el parque más antiguo de Berlín, es un bosque de lagos y praderas que se extiende desde la Puerta de Brandeburgo hacia el oeste, hasta Zoologischer Garten, entre los distritos de Mitte y Tiergarten, con la Columna de la Victoria en su centro. 4.6★ (24,891 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Tiergarten es el parque más antiguo de Berlín. Entre los distritos de Mitte y Tiergarten, este bosque de lagos y praderas se extiende desde la Puerta de Brandeburgo hacia el oeste hasta Zoologischer Garten, con la Columna de la Victoria en su centro. Abre las 24 horas. Los fines de semana conviene ir de 7am–9am, ya que de 10am–8pm los caminos y el césped se llenan de gente.
@@ -54,7 +54,7 @@ Gran parte del encanto del parque se concentra junto al agua. Estos son los rinc
 - **Englischer Garten:** una zona ajardinada en el noroeste, cerca de Bellevue, con un salón de té de tejado de paja.
 - **Museo de las farolas de gas:** una colección al aire libre de antiguas farolas de gas procedentes de Berlín y de otras ciudades europeas. Flanquea los senderos próximos a la estación de S-Bahn de Tiergarten y se ilumina al anochecer.
 
-En el límite norte se encuentra el Schloss Bellevue, residencia oficial del presidente federal de Alemania, que puede verse desde el camino aunque no visitarse por dentro. Muy cerca, junto al Spree, se eleva la cubierta curva de la Haus der Kulturen der Welt, y a su lado, el campanario del Carillon.
+En el límite norte se encuentra el Schloss Bellevue, palacio del presidente federal de Alemania. En verano de 2026 empezó una gran reforma y, hasta que termine, la sede de la presidencia está en el Spreebogen. El palacio puede verse desde el camino, aunque no visitarse por dentro. Muy cerca, junto al Spree, se eleva la cubierta curva de la Haus der Kulturen der Welt, y a su lado, el campanario del Carillon.
 
 ## Lo que recuerdan los árboles
 

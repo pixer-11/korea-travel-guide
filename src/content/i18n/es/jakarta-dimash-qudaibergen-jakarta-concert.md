@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-dimash-qudaibergen-jakarta-concert
-srcHash: '7ea27f899746'
+srcHash: 'cdd6ea30dabe'
 title: 'Concierto de Dimash Qudaibergen en Yakarta: fecha, entradas y recinto (Yakarta)'
 description: El concierto de Dimash Qudaibergen en Yakarta estaba programado para el sábado 12 de diciembre de 2026 en el GBK Basket Hall, dentro del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central).
 quickAnswer: El concierto de Dimash Qudaibergen en Yakarta estaba programado para el sábado 12 de diciembre de 2026 en el GBK Basket Hall, dentro del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central). La forma más sencilla de llegar era la línea Norte–Sur del MRT. Desde las estaciones Istora o Senayan se entraba al complejo tras un breve paseo. Las entradas se vendían a través de los canales oficiales del promotor y no mediante revendedores en redes sociales.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde era el concierto de Dimash Qudaibergen en Yakarta?
     a: La fecha anunciada era el sábado 12 de diciembre de 2026. El escenario era el GBK Basket Hall, que forma parte del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central).
   - q: ¿Cómo se llegaba al GBK Basket Hall en transporte público?
-    a: Se llegaba en la línea Norte–Sur del MRT hasta las estaciones Istora o Senayan, y desde allí se entraba a pie en el complejo GBK. El corredor 1 de TransJakarta también tiene parada en Gelora Bung Karno, sobre Jalan Sudirman.
+    a: Se llegaba en la línea Norte–Sur del MRT hasta las estaciones Istora o Senayan, y desde allí se entraba a pie en el complejo GBK. El corredor 1 de TransJakarta también tiene parada en Senayan Bank Jakarta (antes Gelora Bung Karno), sobre Jalan Sudirman.
   - q: ¿Podía el tiempo ser un problema en diciembre?
     a: El recinto es cubierto y cuenta con aire acondicionado. Aun así, diciembre es temporada de lluvias en Yakarta y los chaparrones al caer la tarde son frecuentes. Por eso los aficionados suelen llevar paraguas o chubasquero para el trayecto a pie desde la estación.
   - q: ¿Qué canciones podía interpretar Dimash?
@@ -52,7 +52,7 @@ El MRT es la opción más tranquila para llegar al GBK. La línea Norte–Sur re
 - **Estación Istora**, la más cercana a la mayoría de las puertas del lado este
 - **Estación Senayan**, junto al centro comercial FX Sudirman y el extremo sur del complejo
 
-El corredor 1 de TransJakarta también para en Gelora Bung Karno, sobre Jalan Sudirman. Con cualquiera de las dos opciones se evitan los atascos que se forman en las calles de Senayan antes y después de los grandes eventos.
+El corredor 1 de TransJakarta también para en Senayan Bank Jakarta (antes Gelora Bung Karno), sobre Jalan Sudirman. Con cualquiera de las dos opciones se evitan los atascos que se forman en las calles de Senayan antes y después de los grandes eventos.
 
 Al caer el 12 de diciembre en sábado, no regía la restricción de matrículas pares e impares que Yakarta aplica entre semana. Aun así, los vehículos de plataformas de transporte avanzan muy despacio cerca de las puertas cuando termina un espectáculo.
 

@@ -30,7 +30,7 @@ faq:
   - q: Where is the Kanye West Jakarta concert held?
     a: At Gelora Bung Karno Main Stadium inside the GBK sports complex in Senayan, Central Jakarta, on October 24, 2026.
   - q: What is the best way to get to Gelora Bung Karno?
-    a: Take MRT Jakarta's North–South Line to Istora Mandiri or Senayan station. TransJakarta Corridor 1 stops at Gelora Bung Karno, and KRL trains stop at Palmerah on the western side.
+    a: Take MRT Jakarta's North–South Line to Istora Mandiri or Senayan station. TransJakarta Corridor 1 stops at Senayan Bank Jakarta (formerly Gelora Bung Karno), and KRL trains stop at Palmerah on the western side.
   - q: Do I need ID to get in?
     a: Indonesian stadium concerts often link tickets to the buyer's name, so attendees usually carry the passport or KTP they bought with. Many promoters also swap e-tickets for wristbands before entry.
   - q: Is the stadium covered if it rains?
@@ -39,6 +39,7 @@ faq:
     a: Plaza Senayan, Senayan City and FX Sudirman are walkable for food. Hotel Mulia Senayan, Fairmont Jakarta and The Sultan are right beside the complex, and Blok M is two MRT stops south.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## One night in Senayan
@@ -52,7 +53,7 @@ The bowl opened for the 1962 Asian Games and was rebuilt for the 2018 edition. I
 Jalan Sudirman jams on any evening, and a stadium crowd makes it worse. Rail is the reliable option.
 
 - **MRT Jakarta (North–South Line):** Istora Mandiri station puts you on the eastern edge of the complex. Senayan station is one stop north.
-- **TransJakarta Corridor 1:** the Gelora Bung Karno stop is on the Sudirman busway.
+- **TransJakarta Corridor 1:** the Senayan Bank Jakarta stop, formerly Gelora Bung Karno, is on the Sudirman busway.
 - **KRL Commuter Line:** Palmerah station, on the Rangkasbitung line, sits on the complex's western side and is walkable.
 - **Gojek and Grab:** ride-hail pickups jam after big shows. Most people walk out to Senayan City or Plaza Senayan before ordering.
 

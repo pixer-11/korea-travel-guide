@@ -75,7 +75,7 @@ faq:
   - q: When is the quietest time to visit the Golden Rider?
     a: Early morning. It's calmest from 7am–8am on weekdays and 7am–9am on weekends. Avoid weekends from 12pm–9pm, when the square is at its busiest.
   - q: How do I get to the Golden Rider by tram?
-    a: Get off at Neustädter Markt, served by tram lines 4, 8 and 9. Or walk across the Augustusbrücke from the Altstadt, about ten minutes from Schlossplatz.
+    a: Get off at Neustädter Markt, served by tram lines 3, 4, 7 and 9. Or walk across the Augustusbrücke from the Altstadt, about ten minutes from Schlossplatz.
   - q: How long should I spend at the statue?
     a: Most people stay 15–30 minutes. That's enough to walk round the plinth, take photos and read up on the history. Add an hour or two if you carry on along Hauptstraße or down to the Elbe meadows.
   - q: Can I visit the Golden Rider at night?
@@ -84,7 +84,7 @@ faq:
     a: Augustus the Strong, Elector of Saxony and King August II of Poland. He's shown as a Roman Caesar on horseback. The gilded copper statue dates from 1736 and was regilded in a restoration finished in 2003.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## A king in gold, mid-stride
 
@@ -137,7 +137,7 @@ Most cafés on Hauptstraße take cards these days. Some smaller kiosks and baker
 
 The simplest way is to walk. From the Frauenkirche or the Hofkirche (the Catholic court church), head down to the Augustusbrücke and cross the Elbe northward. The statue is straight ahead as you step off the bridge, about a ten-minute walk from Schlossplatz.
 
-By tram, get off at **Neustädter Markt**, which is served by lines 4, 8 and 9 and puts you right beside the square. If you're coming from Dresden-Neustadt station, Hauptstraße and the Albertplatz end of the avenue are a short ride away. You can also walk down the avenue from there and reach the statue from behind.
+By tram, get off at **Neustädter Markt**, which is served by lines 3, 4, 7 and 9 and puts you right beside the square. If you're coming from Dresden-Neustadt station, Hauptstraße and the Albertplatz end of the avenue are a short ride away. You can also walk down the avenue from there and reach the statue from behind.
 
 ## Hauptstraße, the Elbe and what comes next
 

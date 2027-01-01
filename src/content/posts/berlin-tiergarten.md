@@ -113,7 +113,7 @@ Most of the park's character sits along its waterways. These are the spots to lo
 - **Englischer Garten:** a landscaped section in the northwest, near Bellevue, with a thatched teahouse.
 - **Gas lantern museum:** an open-air collection of historic gas street lamps from Berlin and other European cities. It lines the paths near Tiergarten S-Bahn station and glows after dark.
 
-Schloss Bellevue sits on the northern edge. It is the official residence of the German Federal President, and you can see it from the path but not go in. Nearby, the curved roof of the Haus der Kulturen der Welt rises beside the Spree. The Carillon bell tower stands next to it.
+Schloss Bellevue sits on the northern edge. It is the German Federal President's palace, but a major renovation began in summer 2026 and the president's office has moved to the Spreebogen until the work is done. You can see the palace from the path but not go in. Nearby, the curved roof of the Haus der Kulturen der Welt rises beside the Spree. The Carillon bell tower stands next to it.
 
 ## What the trees remember
 

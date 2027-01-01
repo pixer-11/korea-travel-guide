@@ -52,7 +52,7 @@ faq:
     a: Yes. The POOL, on the 5th floor, serves coffee and desserts beside a glass studio, and umber is the place for a full meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -65,7 +65,7 @@ This is the National Museum of Modern Art Tainan. It opened in 2019 as Building 
 
 The museum sits at No. 1, Section 2, Zhongyi Road, right in Tainan's old administrative heart. Confucius Temple is about five minutes away on foot, and Chihkan Tower about 15.
 
-From Tainan Railway Station it's a short taxi or YouBike ride. City buses 1, 2, 6, 7, 10, 11 and 98 stop about five minutes' walk away, at Confucius Temple, Minsheng District or Jiansing Junior High School. From the high-speed rail station, take shuttle bus H31 to Jiansing Junior High School.
+From Tainan Railway Station it's a short taxi or YouBike ride. City buses 6, 7, 10, 11, 98, 101 and 102 stop about five minutes' walk away, at Confucius Temple, Minsheng District or Jiansing Junior High School. From the high-speed rail station, take shuttle bus H31 to Jiansing Junior High School.
 
 ## What to see inside
 

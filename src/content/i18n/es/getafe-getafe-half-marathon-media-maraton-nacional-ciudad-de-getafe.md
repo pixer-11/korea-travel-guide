@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: 'd3958f638502'
+srcHash: '1e019bf069dd'
 title: 'Media Maratón Nacional Ciudad de Getafe: fechas, inscripción y sede (Getafe)'
 description: La Media Maratón Nacional Ciudad de Getafe es una carrera en ruta de 21.097 km que recorre Getafe, la ciudad situada justo al sur de Madrid.
 quickAnswer: La Media Maratón Nacional Ciudad de Getafe es una carrera en ruta de 21.097 km por las calles de Getafe, la ciudad situada justo al sur de Madrid. La fecha de la 27.ª edición es el domingo 31 de enero de 2027, con salida a las 10:30 en la avenida Juan de Borbón, junto al Estadio Juan de la Cierva. Desde Madrid, la mayoría de los corredores llega en la línea C-4 de Cercanías o en la Línea 12 de Metro.
@@ -39,7 +39,7 @@ Los corredores deben tener al menos 18 años el día de la carrera. El plazo de 
 
 ## El Estadio Juan de la Cierva y la salida en la avenida Juan de Borbón
 
-El centro de la prueba es un estadio de atletismo, que no debe confundirse con el Coliseum Alfonso Pérez, donde juega al fútbol el Getafe CF. El Estadio Juan de la Cierva es la instalación atlética de la ciudad, con pista de atletismo y gradas.
+El centro de la prueba es un estadio de atletismo, que no debe confundirse con el Coliseum, donde juega al fútbol el Getafe CF. El Estadio Juan de la Cierva es la instalación atlética de la ciudad, con pista de atletismo y gradas.
 
 La mañana de la carrera, la línea de salida se monta en el exterior, sobre la avenida Juan de Borbón. Los corredores suelen calentar por las calles que rodean el estadio y, en los últimos minutos, se van acercando a sus cajones. Familiares y amigos se reparten a lo largo de la avenida para ver partir al pelotón.
 

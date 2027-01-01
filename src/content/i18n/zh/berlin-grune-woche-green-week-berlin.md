@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-grune-woche-green-week-berlin
-srcHash: 'b5c3446a5bd7'
+srcHash: '1da47c84ce1f'
 title: 柏林国际绿色周（Grüne Woche）：日期、门票与场馆（柏林）
 description: 2027年柏林国际绿色周的日程为1月15日至24日，举办地是柏林展览中心（Messe Berlin）。展馆位于柏林西区（Westend），就在无线电塔（Funkturm）脚下。
 quickAnswer: 2027年柏林国际绿色周的日程为1月15日至24日，举办地是柏林展览中心（Messe Berlin）。展馆位于柏林西区（Westend），就在无线电塔（Funkturm）脚下。门票和展馆平面图由主办方柏林展览中心在官网发布。大多数观众会在这里逛上一整天。相比周末，工作日通常没那么拥挤。
@@ -9,7 +9,7 @@ faq:
   - q: 2027年柏林国际绿色周在什么时间、什么地点举办？
     a: 日程为2027年1月15日至24日，地点是柏林展览中心（Messe Berlin）。展馆位于柏林西区（Westend）的夏洛滕堡-威尔默斯多夫区（Charlottenburg-Wilmersdorf），就在无线电塔（Funkturm）脚下。
   - q: 离绿色周最近的车站是哪一个？
-    a: 离南门（Jafféstraße）最近的是S-Bahn城铁Messe Süd站（S3、S9）。展区北侧则可以搭乘环线城铁（S41/S42、S46）到Messe Nord/ICC站，或乘U2地铁到Kaiserdamm站或Theodor-Heuss-Platz站。
+    a: 离南门（Jafféstraße）最近的是S-Bahn城铁Messe Süd站（S3、S9）。展区北侧则可以搭乘环线城铁（S41/S42、S46）到Messe Nord/ZOB站，或乘U2地铁到Kaiserdamm站或Theodor-Heuss-Platz站。
   - q: 门票和开放时间在哪里查到？
     a: 主办方柏林展览中心通过绿色周官网出售门票。各入口的售票处也出售门票，但不收现金。展会每日开放时间为上午10点至下午6点，只有1月22日（星期五）的闭馆时间为晚上8点。
   - q: 逛绿色周需要多长时间？
@@ -37,7 +37,7 @@ faq:
 大型展会期间，展区周边的停车位很快就会被占满，所以大多数观众选择公共交通。轨道交通主要有三种选择：
 
 - **S-Bahn城铁Messe Süd站**（S3、S9）：离南门（Jafféstraße）最近。
-- **S-Bahn城铁Messe Nord/ICC站**（环线S41/S42，以及S46）：从普伦茨劳尔贝格（Prenzlauer Berg）、新克尔恩（Neukölln）或舍内贝格（Schöneberg）沿环线过来很方便。
+- **S-Bahn城铁Messe Nord/ZOB站**（环线S41/S42，以及S46）：从普伦茨劳尔贝格（Prenzlauer Berg）、新克尔恩（Neukölln）或舍内贝格（Schöneberg）沿环线过来很方便。
 - **U-Bahn地铁Kaiserdamm站或Theodor-Heuss-Platz站**（U2）：步行不远即可到达展区北侧；从动物园站（Zoologischer Garten）、波茨坦广场（Potsdamer Platz）和亚历山大广场（Alexanderplatz）都可一线直达。
 
 从柏林中央火车站（Berlin Hauptbahnhof）出发，最快的路线通常是乘S-Bahn城铁向西经Westkreuz站前往。一月的柏林往往下午三四点天就黑了，逛完漫长的一天出来，多半要在路灯下走回车站。

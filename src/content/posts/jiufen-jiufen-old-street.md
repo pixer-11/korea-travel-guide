@@ -62,32 +62,18 @@ quickAnswer: >-
   the stalls.
 faq:
   - q: How do I get to Jiufen from Taipei?
-    a: >-
-      Take the direct 1062 bus from Taipei City Hall Bus Station (about an
-      hour), or ride the train to Ruifang Station and transfer to a local bus or
-      taxi for the final 15-20 minutes uphill.
+    a: Take the direct 1062 bus from MRT Zhongxiao Fuxing Station (an hour to an hour and a half), or ride the train to Ruifang Station and transfer to a local bus or taxi for the final 15-20 minutes uphill.
   - q: How much time should I budget for Jiufen Old Street?
-    a: >-
-      Plan for at least 2-3 hours given the steep stairs, narrow lanes, and
-      crowds. It takes longer than the small size of the street suggests.
+    a: Plan for at least 2-3 hours given the steep stairs, narrow lanes, and crowds. It takes longer than the small size of the street suggests.
   - q: When is Jiufen least crowded?
-    a: >-
-      Weekday mornings right at opening are quietest. Avoid Saturday and Sunday
-      afternoons, when tour buses arrive in waves and the main street slows to a
-      shuffle.
+    a: Weekday mornings right at opening are quietest. Avoid Saturday and Sunday afternoons, when tour buses arrive in waves and the main street slows to a shuffle.
   - q: Is Jiufen actually the inspiration for Spirited Away?
-    a: >-
-      This is a popular but unverified claim; Studio Ghibli never confirmed it.
-      The town's fame really took off after the 1989 film 'A City of Sadness'
-      was set there.
+    a: This is a popular but unverified claim; Studio Ghibli never confirmed it. The town's fame really took off after the 1989 film 'A City of Sadness' was set there.
   - q: Can I combine Jiufen with other sights nearby?
-    a: >-
-      Yes, many visitors pair it in one day with Shifen (sky lanterns) and
-      Houtong (cat village), both reachable via the same rail line or by joining
-      a day-tour minivan from Taipei.
+    a: Yes, many visitors pair it in one day with Shifen (sky lanterns) and Houtong (cat village), both reachable via the same rail line or by joining a day-tour minivan from Taipei.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 The alley announces itself before you see it: a funnel of red lanterns strung so tightly overhead that daylight comes through in patches, and underneath, a slow-moving river of people shuffling past stalls selling taro balls, fish ball soup, and grilled squid on sticks. This is Jishan Street, the spine of Jiufen Old Street, and it's steep, stone steps worn smooth by decades of feet, narrow enough that two people with umbrellas have to turn sideways to pass.
@@ -102,7 +88,7 @@ Today it draws well over a hundred thousand visitors a year, and it shows: this 
 
 ## Getting there
 
-The most common route from Taipei is a bus directly to Jiufen. The 1062 from Taipei City Hall Bus Station takes roughly an hour depending on traffic. Alternatively, take the train from Taipei Main Station to Ruifang Station (express trains take about 40 minutes), then transfer to a short local bus or taxi up the hill, about 15-20 minutes. Many day-tour minivans also bundle Jiufen with nearby Shifen (for sky lanterns) and Houtong (the cat village), which is a reasonable way to see all three without juggling transfers yourself.
+The most common route from Taipei is a bus directly to Jiufen. The 1062 from MRT Zhongxiao Fuxing Station takes an hour to an hour and a half, depending on traffic. Alternatively, take the train from Taipei Main Station to Ruifang Station (express trains take about 40 minutes), then transfer to a short local bus or taxi up the hill, about 15-20 minutes. Many day-tour minivans also bundle Jiufen with nearby Shifen (for sky lanterns) and Houtong (the cat village), which is a reasonable way to see all three without juggling transfers yourself.
 
 ## What to see and eat
 
