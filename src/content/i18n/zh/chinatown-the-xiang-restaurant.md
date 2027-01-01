@@ -44,4 +44,4 @@ faq:
 
 ## 周边推荐
 
-用餐后，步行不远即可到达佛牙寺龙华院（Buddha Tooth Relic Temple and Museum）、南桥路（South Bridge Road）上的马里安曼兴都庙（Sri Mariamman Temple），或是牛车水大厦市场（Chinatown Complex Market）的摊位，享用甜品或来一轮小吃——楼上美食中心里常见豆花摊位。
+用餐后，步行不远即可到达佛牙寺龙华院（Buddha Tooth Relic Temple and Museum）、桥南路（South Bridge Road）上的马里安曼兴都庙（Sri Mariamman Temple），或是牛车水大厦市场（Chinatown Complex Market）的摊位，享用甜品或来一轮小吃——楼上美食中心里常见豆花摊位。

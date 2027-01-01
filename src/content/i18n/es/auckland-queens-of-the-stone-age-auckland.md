@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-queens-of-the-stone-age-auckland
-srcHash: 'f6a30d44b63e'
+srcHash: '86c413f1bb2e'
 title: 'Queens of the Stone Age en Auckland: fechas, entradas y recinto'
 description: Queens of the Stone Age actúan en Auckland el domingo 20 de diciembre de 2026 por la noche, en el Spark Arena.
 quickAnswer: Queens of the Stone Age actúan en Auckland el domingo 20 de diciembre de 2026 por la noche, en el Spark Arena. El recinto se encuentra en Mahuhu Crescent, en el barrio de Parnell, en el extremo oriental del distrito central de negocios (CBD) de Auckland. Desde Britomart, el principal nudo de trenes y autobuses, se llega a pie en unos 10 minutos. En la web del Spark Arena figuran sus eventos y la empresa encargada de la venta de entradas de cada uno.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde tocan Queens of the Stone Age en Auckland?
     a: El concierto es el domingo 20 de diciembre de 2026, en el Spark Arena, situado en Mahuhu Crescent, en el barrio de Parnell, en el extremo oriental del centro.
   - q: ¿Cómo se llega al Spark Arena en transporte público?
-    a: Cualquier tren o autobús urbano lleva hasta el intercambiador de Britomart. Desde allí hay unos 10 minutos a pie hacia el este por Quay Street o por Beach Road. La estación de The Strand, en el lado de Parnell, queda todavía más cerca. Los domingos hay menos frecuencia de servicios que entre semana.
+    a: Hay trenes y autobuses urbanos hasta el intercambiador de Britomart. Desde allí hay unos 10 minutos a pie hacia el este por Quay Street o por Beach Road. La estación de The Strand, en el lado de Parnell, queda todavía más cerca. Los domingos hay menos frecuencia de servicios que entre semana.
   - q: ¿Cuál es la mejor zona para alojarse si se va al concierto?
     a: El centro, Britomart y Parnell están a poca distancia a pie del recinto, de modo que se puede volver caminando después del bis.
   - q: ¿Cómo es la distribución de asientos del Spark Arena?
@@ -39,7 +39,7 @@ Detrás de los asientos, unos pasillos circulares recorren todo el cuenco, flanq
 
 La mayoría del público llega andando desde el centro. Desde el intercambiador de Britomart, al final de Queen Street, el paseo hacia el este por Quay Street o por Beach Road dura unos 10 minutos y es completamente llano. La estación de The Strand, en el lado de Parnell, queda todavía más cerca.
 
-- **Tren:** todas las líneas de cercanías de Auckland terminan en Britomart. Un domingo por la noche, la frecuencia es menor que entre semana.
+- **Tren:** los trenes de las líneas East West y South City paran en la estación de Waitematā (Britomart). Un domingo por la noche, la frecuencia es menor que entre semana.
 - **Autobús:** muchas líneas urbanas tienen su final en Britomart o en sus inmediaciones.
 - **Ferri:** a poca distancia a pie al oeste de Britomart se encuentra la terminal de ferris del centro (Downtown Ferry Terminal), con conexiones a Devonport y Waiheke. Los domingos por la noche hay pocas salidas.
 - **Coche:** las plazas de aparcamiento de pago en los alrededores del recinto son escasas, y al terminar el bis se forman atascos en Quay Street.

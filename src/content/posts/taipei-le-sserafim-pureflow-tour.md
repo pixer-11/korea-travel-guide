@@ -35,7 +35,7 @@ faq:
   - q: When and where is the LE SSERAFIM Pureflow Tour in Taipei?
     a: Two shows at Taipei Arena on November 14 and 15, 2026, a Saturday and a Sunday. The arena is at the corner of Nanjing East Road and Dunhua North Road in Songshan District.
   - q: How do I get to Taipei Arena by MRT?
-    a: Take the green Songshan–Xindian Line to Taipei Arena Station (G16), which opens onto Nanjing East Road beside the arena forecourt. Nanjing Fuxing, one stop west, connects to the brown Wenhu Line.
+    a: Take the green Songshan–Xindian Line to Taipei Arena Station (G17), which opens onto Nanjing East Road beside the arena forecourt. Nanjing Fuxing, one stop west, connects to the brown Wenhu Line.
   - q: Where are ticket and entry details listed?
     a: Ticketing runs through the concert promoter and its ticketing partner, not the arena box office. The ticket listing holds the seat map, price tiers, ID requirements and bag rules for each night.
   - q: How do fans avoid the crowd at the station after the show?
@@ -44,6 +44,7 @@ faq:
     a: Raohe Street Night Market is two MRT stops east at Songshan Station (Exit 5), next to Ciyou Temple, and is known for its clay-oven black-pepper buns. The Minsheng Community's café streets, including Fujin Street, are a short taxi ride north.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Two nights, one weekend
@@ -72,7 +73,7 @@ Some practical points that hold for shows here:
 
 ## Riding the green line to Taipei Arena Station
 
-The MRT stops right at the door. Taipei Arena Station (G16) is on the green Songshan–Xindian Line, and its exits come up on Nanjing East Road beside the forecourt. From Taipei Main Station, the usual route is the blue Bannan Line to Ximen, then the green line east. Other people take the brown Wenhu Line to Nanjing Fuxing and change there. It's one stop to the arena.
+The MRT stops right at the door. Taipei Arena Station (G17) is on the green Songshan–Xindian Line, and its exits come up on Nanjing East Road beside the forecourt. From Taipei Main Station, the usual route is the blue Bannan Line to Ximen, then the green line east. Other people take the brown Wenhu Line to Nanjing Fuxing and change there. It's one stop to the arena.
 
 Most visitors pay with an EasyCard, the stored-value card sold at station machines and convenience stores. It works for the MRT and buses, and at 7-Eleven and FamilyMart counters too. Eating and drinking are banned inside the MRT paid area, and the fines are real. Finish that bubble tea before the gates.
 

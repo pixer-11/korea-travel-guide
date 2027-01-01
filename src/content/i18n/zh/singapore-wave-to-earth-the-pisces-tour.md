@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-wave-to-earth-the-pisces-tour
-srcHash: 'd8a792d77050'
+srcHash: '1646471dc515'
 title: wave to earth「the pisces tour」新加坡站：日期、门票与场馆
 description: wave to earth「the pisces tour」新加坡站的日程为2026年11月20日，地点在加冷的新加坡室内体育馆（Singapore Indoor Stadium），门票当时由巡演主办方发售。
 quickAnswer: wave to earth「the pisces tour」新加坡站的日程为2026年11月20日，地点在加冷的新加坡室内体育馆（Singapore Indoor Stadium），门票当时由巡演主办方发售。离场馆最近的地铁站是环线的体育场站（Stadium，CC6），出站后沿有顶棚的通道步行不远即可到达场馆入口。
 faq:
   - q: wave to earth「the pisces tour」新加坡站的时间和地点是？
-    a: 演出日期为2026年11月20日，地点是加冷的新加坡室内体育馆。场馆位于新加坡体育城（Singapore Sports Hub）内，紧邻国家体育场。
+    a: 演出日期为2026年11月20日，地点是加冷的新加坡室内体育馆。场馆位于The Kallang园区（原新加坡体育城）内，紧邻国家体育场。
   - q: 离新加坡室内体育馆最近的地铁站是哪个？
     a: 最近的是环线体育场站（Stadium，CC6），有顶棚的人行通道直通体育城。蒙巴登站（Mountbatten，CC7）和东西线的加冷站（Kallang，EW10）也都在步行范围内，大型演出散场后，这两站的队伍往往走得更快。
   - q: 新加坡站的门票在哪里发售？
@@ -38,7 +38,7 @@ faq:
 
 ## 前往体育城
 
-场馆位于新加坡体育城（Singapore Sports Hub）内，紧邻国家体育场。乘坐公共交通最为方便。
+场馆位于The Kallang园区（原新加坡体育城）内，紧邻国家体育场。乘坐公共交通最为方便。
 
 - **体育场地铁站（Stadium，CC6，环线）**：离场馆最近。出站后有顶棚的通道一路通到体育城，在11月尤其管用。
 - **蒙巴登地铁站（Mountbatten，CC7）**：往东一站，步行距离稍长。

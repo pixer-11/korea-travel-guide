@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-guns-n-roses-world-tour-2026
-srcHash: '3e21a486bbfe'
+srcHash: '93f3fbb85ff1'
 title: 'Guns N'' Roses, World Tour 2026 en Auckland: fecha, entradas y recinto'
 description: La fecha de Auckland de la gira World Tour 2026 de Guns N' Roses es el jueves 17 de diciembre de 2026, en Eden Park. Es el segundo concierto de la banda en el estadio nacional de Nueva Zelanda.
 quickAnswer: La fecha de Auckland de la gira World Tour 2026 de Guns N' Roses es el jueves 17 de diciembre de 2026, en Eden Park. Es el segundo concierto de la banda en el estadio nacional de Nueva Zelanda. Eden Park se encuentra en los barrios próximos al centro, entre Kingsland y Mt Eden. Como en las noches de evento apenas hay aparcamiento, la mayoría del público llega en tren hasta las estaciones de Kingsland o Morningside, o bien a pie desde Dominion Road.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde tocan Guns N' Roses en Auckland?
     a: Dentro de su gira World Tour 2026, Guns N' Roses tienen fecha el jueves 17 de diciembre de 2026 en Eden Park, el estadio nacional de Nueva Zelanda. Es su segundo concierto en este estadio.
   - q: ¿Cómo se llega a Eden Park para el concierto?
-    a: La mayoría del público toma el tren de la línea Western (Western Line) hasta la estación de Kingsland, que es la más cercana, o hasta la de Morningside. Por Dominion Road y Sandringham Road circulan autobuses. En las noches de evento suele limitarse el acceso a las calles de los alrededores, de modo que el coche es la opción más lenta. Desde el centro (CBD) hay unos 4km a pie.
+    a: La mayoría del público toma el tren de la línea East West hasta la estación de Kingsland, que es la más cercana, o hasta la de Morningside. Por Dominion Road y Sandringham Road circulan autobuses. En las noches de evento suele limitarse el acceso a las calles de los alrededores, de modo que el coche es la opción más lenta. Desde el centro (CBD) hay unos 4km a pie.
   - q: ¿Dónde se venden las entradas para el concierto de Auckland?
     a: Las entradas se venden a través de la empresa de venta autorizada de la gira, a la que remiten los canales oficiales. Quienes compran en ese vendedor oficial y utilizan su propio sistema de reventa evitan las entradas falsas que circulan por redes sociales y webs de reventa no oficiales.
   - q: ¿Dónde se puede comer cerca de Eden Park antes del concierto?
@@ -38,8 +38,8 @@ Eden Park está enclavado en una zona residencial, y en las noches de grandes ev
 
 Las principales formas de llegar son estas:
 
-- **Estación de Kingsland** (línea Western): es la más cercana, y desde ella se baja a pie por Sandringham Road hasta el estadio en pocos minutos.
-- **Estación de Morningside** (línea Western): está una parada más allá, y el paseo hasta el estadio, por el lado noroeste, es más tranquilo.
+- **Estación de Kingsland** (línea East West): es la más cercana, y desde ella se baja a pie por Sandringham Road hasta el estadio en pocos minutos.
+- **Estación de Morningside** (línea East West): está una parada más allá, y el paseo hasta el estadio, por el lado noroeste, es más tranquilo.
 - **Autobuses de Dominion Road y Sandringham Road**: salen del centro y paran a una distancia de las puertas que se recorre a pie.
 - **A pie desde el centro**: hay unos 4km desde el CBD. En una cálida tarde de diciembre son muchos los que hacen el camino andando, en su mayor parte a través de Newton y Kingsland.
 

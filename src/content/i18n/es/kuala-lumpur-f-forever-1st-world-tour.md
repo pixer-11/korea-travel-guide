@@ -1,14 +1,14 @@
 ---
 lang: es
 slug: kuala-lumpur-f-forever-1st-world-tour
-srcHash: '5923199f8c6a'
+srcHash: '66559e0bab82'
 title: 'F✦FOREVER en Kuala Lumpur: lo esencial de su primera gira mundial'
-description: El supergrupo F✦FOREVER, que reunió a Jerry Yan, Van Ness Wu y Vic Chou (célebres por F4) con Ashin, de Mayday, tenía previsto llevar su primera gira mundial al Axiata Arena de Bukit Jalil, en Kuala Lumpur, el 7 de agosto de 2026.
-quickAnswer: El supergrupo F✦FOREVER, que reunió a Jerry Yan, Van Ness Wu y Vic Chou (célebres por F4) con Ashin, de Mayday, tenía previsto llevar su primera gira mundial al Axiata Arena de Bukit Jalil, en Kuala Lumpur, el 7 de agosto de 2026. Las entradas se vendieron a través del promotor oficial y de sus distribuidores autorizados.
+description: El supergrupo F✦FOREVER, que reunió a Jerry Yan, Van Ness Wu y Vic Chou (célebres por F4) con Ashin, de Mayday, tenía previsto llevar su primera gira mundial al Unifi Arena (antes Axiata Arena) de Bukit Jalil, en Kuala Lumpur, el 7 de agosto de 2026.
+quickAnswer: El supergrupo F✦FOREVER, que reunió a Jerry Yan, Van Ness Wu y Vic Chou (célebres por F4) con Ashin, de Mayday, tenía previsto llevar su primera gira mundial al Unifi Arena (antes Axiata Arena) de Bukit Jalil, en Kuala Lumpur, el 7 de agosto de 2026. Las entradas se vendieron a través del promotor oficial y de sus distribuidores autorizados.
 faq:
   - q: ¿En qué fecha exacta era el concierto de F✦FOREVER en Kuala Lumpur?
-    a: La fecha era el 7 de agosto de 2026, en el Axiata Arena de Bukit Jalil, en Kuala Lumpur.
-  - q: ¿Cómo se llega al Axiata Arena sin coche?
+    a: La fecha era el 7 de agosto de 2026, en el Unifi Arena (antes Axiata Arena) de Bukit Jalil, en Kuala Lumpur.
+  - q: ¿Cómo se llega al Unifi Arena sin coche?
     a: La línea Kelana Jaya del LRT llega hasta la estación de Bukit Jalil. Desde allí, el recinto queda a unos 10–15 minutos a pie por la pasarela cubierta.
   - q: ¿Dónde se podían comprar entradas con seguridad?
     a: Las entradas se vendieron a través del promotor oficial y de su plataforma de venta autorizada. En las giras de reencuentro, los precios de reventa suelen superar con creces el precio oficial.
@@ -24,9 +24,9 @@ Para los seguidores del mandopop y de los dramas juveniles taiwaneses, F✦FOREV
 
 Por eso la cita de Kuala Lumpur dentro de su primera gira mundial despertó una expectación enorme entre las comunidades de fans del Sudeste Asiático y de la Gran China.
 
-## Cómo llegar al Axiata Arena
+## Cómo llegar al Unifi Arena
 
-El Axiata Arena se encuentra en el Complejo Deportivo Nacional de Bukit Jalil, al sur de Kuala Lumpur, junto al Estadio Nacional de Bukit Jalil y el Estadio Putra. En noches de concierto, por tanto, la afluencia no se limita a los accesos del recinto, sino que se extiende a toda la zona.
+El Unifi Arena (antes Axiata Arena) se encuentra en el Complejo Deportivo Nacional de Bukit Jalil, al sur de Kuala Lumpur, junto al Estadio Nacional de Bukit Jalil y el Estadio Putra. En noches de concierto, por tanto, la afluencia no se limita a los accesos del recinto, sino que se extiende a toda la zona.
 
 - **En tren:** la opción más directa es la estación de Bukit Jalil, en la línea Kelana Jaya del LRT, desde donde se llega al recinto a pie en unos 10–15 minutos por la pasarela cubierta.
 - **En coche o con vehículo de alquiler con conductor:** hay aparcamiento en el propio complejo, aunque suele llenarse enseguida en los grandes conciertos. Alrededor del recinto se habilitan normalmente zonas de recogida de Grab.
@@ -34,13 +34,13 @@ El Axiata Arena se encuentra en el Complejo Deportivo Nacional de Bukit Jalil, a
 
 ## Qué esperar en el interior
 
-El Axiata Arena es el principal pabellón cubierto de Kuala Lumpur. Se construyó expresamente para conciertos y grandes competiciones deportivas, y su aforo alcanza varias decenas de miles de personas según la disposición del escenario. Las giras de esta envergadura llegan con una escenografía completa, pantallas y gradas escalonadas, y suelen alternar las baladas, que ocupan buena parte del repertorio, con himnos de rock.
+El Unifi Arena es el principal pabellón cubierto de Kuala Lumpur. Se construyó expresamente para conciertos y grandes competiciones deportivas, y su aforo alcanza varias decenas de miles de personas según la disposición del escenario. Las giras de esta envergadura llegan con una escenografía completa, pantallas y gradas escalonadas, y suelen alternar las baladas, que ocupan buena parte del repertorio, con himnos de rock.
 
 En las giras de reencuentro de supergrupos como este, el repertorio acostumbra a combinar éxitos en solitario, temas nostálgicos de la época de F4 y clásicos de Mayday reinterpretados para la ocasión.
 
 ## Entradas y fechas
 
-La fecha era el 7 de agosto de 2026, en el Axiata Arena.
+La fecha era el 7 de agosto de 2026, en el Unifi Arena.
 
 - Las entradas se vendieron a través de distribuidores autorizados. Las giras de reencuentro como esta atraen muy pronto a revendedores y a anuncios fraudulentos.
 

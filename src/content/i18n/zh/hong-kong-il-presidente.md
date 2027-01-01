@@ -4,10 +4,10 @@ slug: hong-kong-il-presidente
 srcHash: 'e29af4e5dc2b'
 title: Il Presidente 香港旅行指南
 description: 香港中环都爹利街的Il Presidente是一家意大利餐厅兼鸡尾酒吧，平日供应午餐，招牌菜用蛋壳盛装土豆松露泡沫。
-quickAnswer: Il Presidente是香港中环都爹利街（Duddell Street）13号巴斯克维尔大厦（Baskerville House）夹层M2铺的意大利餐厅兼鸡尾酒吧。从中环站（Central）D1出口出来，沿花岗岩石阶往上走，就能看到橙色入口。2026年8月的菜单上有盛在蛋壳里的土豆松露泡沫，还有在桌边现切的意式烤乳猪。餐厅周一至周五供应午餐，另设可坐10至14人的L形鸡尾酒吧台。
+quickAnswer: Il Presidente是香港中环都爹利街（Duddell Street）13号乐成行（Baskerville House）夹层M2铺的意大利餐厅兼鸡尾酒吧。从中环站（Central）D1出口出来，沿花岗岩石阶往上走，就能看到橙色入口。2026年8月的菜单上有盛在蛋壳里的土豆松露泡沫，还有在桌边现切的意式烤乳猪。餐厅周一至周五供应午餐，另设可坐10至14人的L形鸡尾酒吧台。
 faq:
   - q: 怎么去Il Presidente？
-    a: 从中环站D1出口出来，往都爹利街的花岗岩石阶走。餐厅在13号巴斯克维尔大厦夹层M2铺，认准橙色入口。
+    a: 从中环站D1出口出来，往都爹利街的花岗岩石阶走。餐厅在13号乐成行夹层M2铺，认准橙色入口。
   - q: 中午可以去吃饭吗？
     a: 可以，周一至周五供应午餐，也有晚餐。
   - q: Egg Tartufato是什么菜？
@@ -40,4 +40,4 @@ Il Presidente周一至周五供应午餐，周一至周六供应晚餐，周日�
 
 ## 沿都爹利街石阶上楼
 
-从中环站（Central）D1出口出来，前往都爹利街13号。沿着历史悠久的花岗岩石阶往上走，留意橙色外墙。餐厅位于巴斯克维尔大厦（Baskerville House）夹层M2铺。地址中的M/F指夹层。
+从中环站（Central）D1出口出来，前往都爹利街13号。沿着历史悠久的花岗岩石阶往上走，留意橙色外墙。餐厅位于乐成行（Baskerville House）夹层M2铺。地址中的M/F指夹层。

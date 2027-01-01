@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-wave-to-earth-the-pisces-tour
-srcHash: 'd8a792d77050'
+srcHash: '1646471dc515'
 title: 'wave to earth - the pisces tour: fechas, entradas y recinto (Singapur)'
 description: La gira the pisces tour de wave to earth tenía fecha anunciada en Singapur el 20 de noviembre de 2026, en el Singapore Indoor Stadium de Kallang. Las entradas se vendieron a través del promotor de la gira.
 quickAnswer: La gira the pisces tour de wave to earth tenía fecha anunciada en Singapur el 20 de noviembre de 2026, en el Singapore Indoor Stadium de Kallang. Las entradas se vendieron a través del promotor de la gira. La parada de tren más cercana es Stadium, de la línea Circle (CC6) del MRT; desde allí, un breve paseo a cubierto lleva hasta las puertas del pabellón.
 faq:
   - q: ¿Cuándo y dónde era el concierto de la pisces tour de wave to earth en Singapur?
-    a: La fecha anunciada era el 20 de noviembre de 2026, en el Singapore Indoor Stadium de Kallang. El pabellón forma parte del Singapore Sports Hub y se encuentra junto al Estadio Nacional (National Stadium).
+    a: La fecha anunciada era el 20 de noviembre de 2026, en el Singapore Indoor Stadium de Kallang. El pabellón forma parte de The Kallang (antes Singapore Sports Hub) y se encuentra junto al Estadio Nacional (National Stadium).
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
     a: La más cercana es Stadium (CC6), en la línea Circle, comunicada con el Sports Hub mediante pasarelas cubiertas. También quedan a poca distancia a pie Mountbatten (CC7) y Kallang (EW10, línea Este-Oeste), donde las colas suelen avanzar más deprisa tras los grandes conciertos.
   - q: ¿Dónde se vendían las entradas para la fecha de Singapur?
@@ -38,7 +38,7 @@ Las categorías de entradas y el plano de la pista para esta fecha procedían de
 
 ## Cómo llegar al Sports Hub
 
-El pabellón forma parte del Singapore Sports Hub y está junto al Estadio Nacional (National Stadium). Lo más sencillo es llegar en transporte público.
+El pabellón forma parte de The Kallang (antes Singapore Sports Hub) y está junto al Estadio Nacional (National Stadium). Lo más sencillo es llegar en transporte público.
 
 - **Estación Stadium del MRT (CC6, línea Circle):** es la más cercana. Desde la salida, unas pasarelas cubiertas conducen hasta el Sports Hub, algo que en noviembre se agradece.
 - **Estación Mountbatten del MRT (CC7):** una parada más al este, con un paseo algo más largo.

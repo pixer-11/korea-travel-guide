@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-izna-who-dat-girl-tour
-srcHash: '9e0adcf21ef3'
+srcHash: '859d943d3c76'
 title: 'Gira WHO DAT GIRL? de izna en Kuala Lumpur: fecha, entradas y recinto'
 description: La gira WHO DAT GIRL? de izna llega a Zepp Kuala Lumpur el 5 de diciembre de 2026. Es el debut en Malasia del grupo femenino de K-pop y la parada de Kuala Lumpur en su primera gira de conciertos.
 quickAnswer: La gira WHO DAT GIRL? de izna llega a Zepp Kuala Lumpur el 5 de diciembre de 2026. Con este concierto, el grupo femenino de K-pop debuta en Malasia, y es la fecha de Kuala Lumpur dentro de su primera gira. Las entradas y las zonas del recinto figuran en la página del concierto, dentro del calendario de eventos de Zepp Kuala Lumpur.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas para ver a izna en Zepp Kuala Lumpur?
     a: 'El concierto tiene su propia página en el calendario de eventos de Zepp Kuala Lumpur, donde se indican la empresa de venta de entradas asociada y las zonas con asiento o de pie. La reventa no oficial entraña riesgos: en torno a las fechas de K-pop más solicitadas circulan entradas falsas.'
   - q: ¿Qué tipo de recinto es Zepp Kuala Lumpur?
-    a: Es una sala de conciertos de tamaño medio perteneciente a la cadena japonesa Zepp. Delante de un escenario elevado se extiende una pista plana, y al fondo hay una zona en alto. Resulta, por tanto, mucho más pequeña y cercana que un pabellón como el Axiata Arena de Bukit Jalil.
+    a: Es una sala de conciertos de tamaño medio perteneciente a la cadena japonesa Zepp. Delante de un escenario elevado se extiende una pista plana, y al fondo hay una zona en alto. Resulta, por tanto, mucho más pequeña y cercana que un pabellón como el Unifi Arena (antes Axiata Arena) de Bukit Jalil.
   - q: ¿Cómo funciona el acceso con entrada de pie?
     a: En conciertos de K-pop como este, las entradas de pie suelen llevar un número de cola, y el personal deja pasar al público por bloques de números. Los fans hacen fila en el exterior según su tramo y esperan a que lo llamen.
   - q: ¿Qué tiempo hace en Kuala Lumpur a principios de diciembre?
@@ -34,7 +34,7 @@ Desde hace años, el público del sudeste asiático sigue muy de cerca a los gru
 
 Zepp es una cadena japonesa de salas de conciertos de tamaño medio. Todas responden al mismo propósito: una pista plana ante un escenario alto, una zona elevada al fondo y un equipo de sonido pensado para conciertos amplificados a gran volumen. La sala de Kuala Lumpur sigue ese mismo diseño.
 
-Lo esencial es la escala. Las grandes giras de K-pop suelen recalar en el Axiata Arena de Bukit Jalil, mientras que en una noche en Zepp se está lo bastante cerca como para ver las caras sin depender de las pantallas. Con entrada de pie en la pista, ni siquiera el fondo de la sala queda lejos de la valla.
+Lo esencial es la escala. Las grandes giras de K-pop suelen recalar en el Unifi Arena (antes Axiata Arena) de Bukit Jalil, mientras que en una noche en Zepp se está lo bastante cerca como para ver las caras sin depender de las pantallas. Con entrada de pie en la pista, ni siquiera el fondo de la sala queda lejos de la valla.
 
 ## Dónde están las entradas
 

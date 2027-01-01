@@ -36,6 +36,7 @@ faq:
     a: Auckland Art Gallery Toi o Tāmaki is right on the park's corner. For food and bars, people head down to High Street and Fort Street or along to Karangahape Road.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A festival under the fig trees
 
@@ -53,7 +54,7 @@ Albert Park is in the CBD, bounded by Princes Street, Wellesley Street East, Kit
 
 The usual routes in:
 
-- **Train:** the downtown rail terminus at the foot of Queen Street is a 10–15 minute walk, mostly uphill via Shortland Street or Victoria Street East.
+- **Train:** Te Waihorotiu is the closest station, less than 10 minutes away on foot. From Waitematā (Britomart) station at the foot of Queen Street it is a 10–15 minute walk, mostly uphill via Shortland Street or Victoria Street East.
 - **Ferry:** boats from Devonport, Waiheke and the North Shore land at the Downtown Ferry Terminal, just below that station.
 - **Bus:** dozens of routes stop along Queen Street, Symonds Street and Wellesley Street, all within a few minutes' walk.
 - **Rideshare:** drivers usually drop off on Princes Street or Wellesley Street rather than at the gates.

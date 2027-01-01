@@ -1,13 +1,13 @@
 ---
 lang: ja
 slug: singapore-babymonster-world-tour-choom
-srcHash: 'd5b64d2a3958'
+srcHash: '9ebec7b4f2d2'
 title: BABYMONSTER World Tour [CHOOM] シンガポール公演：日程・チケット・会場
 description: BABYMONSTER World Tour [CHOOM]のシンガポール公演は2026年11月28日・29日の2夜で、会場はカラン（Kallang）のシンガポール・インドア・スタジアムでした。
-quickAnswer: BABYMONSTER World Tour [CHOOM]のシンガポール公演は2026年11月28日・29日の2夜にわたる予定で、会場はカラン（Kallang）のシンガポール・インドア・スタジアム（Singapore Indoor Stadium）でした。アリーナはシンガポール・スポーツハブの敷地内にあり、サークル線のスタジアム駅から歩いてすぐです。公演日の来場者は、ほとんどが電車で移動します。
+quickAnswer: BABYMONSTER World Tour [CHOOM]のシンガポール公演は2026年11月28日・29日の2夜にわたる予定で、会場はカラン（Kallang）のシンガポール・インドア・スタジアム（Singapore Indoor Stadium）でした。アリーナはザ・カラン（The Kallang、旧シンガポール・スポーツハブ）の敷地内にあり、サークル線のスタジアム駅から歩いてすぐです。公演日の来場者は、ほとんどが電車で移動します。
 faq:
   - q: BABYMONSTER World Tour [CHOOM]のシンガポール公演の日程と会場は？
-    a: 会期は2026年11月28日・29日の2夜で、会場はカランのシンガポール・スポーツハブ内にあるシンガポール・インドア・スタジアムでした。
+    a: 会期は2026年11月28日・29日の2夜で、会場はザ・カラン（The Kallang、旧シンガポール・スポーツハブ）内にあるシンガポール・インドア・スタジアムでした。
   - q: シンガポール・インドア・スタジアムの最寄りMRT駅は？
     a: 最寄りはサークル線のスタジアム駅（CC6）で、徒歩数分の距離です。東西線のカラン駅（EW10）やマウントバッテン駅（CC7）も歩いて行ける範囲にあり、終演後はスタジアム駅の混雑を避けるためにこれらの駅を使うファンが多くいます。
   - q: チケット情報や座席表はどこで公開されていましたか？

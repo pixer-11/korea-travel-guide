@@ -28,7 +28,7 @@ faq:
 
 ## アクセス
 
-午前10時20分からの上りに乗る場合は、セントラル側のジュビリー・ストリート(Jubilee Street)とセントラル・マーケット(Central Market)の建物付近が出発点です。午前10時前の下りに乗る場合は、ミッドレベルズのコンジット・ロード(Conduit Road)から出発します。最寄りのMTR駅はセントラル駅(Central Station)で、クイーンズ・ロード・セントラル(Queen's Road Central)とデヴォン・ロード(Des Voeux Road)方面へ向かう出口を利用します。
+午前10時20分からの上りに乗る場合は、セントラル側のジュビリー・ストリート(Jubilee Street)とセントラル・マーケット(Central Market)の建物付近が出発点です。午前10時前の下りに乗る場合は、ミッドレベルズのコンジット・ロード(Conduit Road)から出発します。最寄りのMTR駅はセントラル駅(Central Station)で、クイーンズ・ロード・セントラル(Queen's Road Central)とデ・ヴー・ロード(Des Voeux Road)方面へ向かう出口を利用します。
 
 そこから少し坂を上った先に最初のエスカレーター乗り口があります。エスカレーターはコクラン・ストリート(Cochrane Street)とハリウッド・ロード(Hollywood Road)を経てソーホー(Soho)を通り抜け、ロビンソン・ロード(Robinson Road)を過ぎて、ミッドレベルズのコンジット・ロード(Conduit Road)で終わります。
 

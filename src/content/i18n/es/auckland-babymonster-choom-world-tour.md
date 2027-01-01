@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: auckland-babymonster-choom-world-tour
-srcHash: '58608d8d51e7'
+srcHash: '6ff66c10f734'
 title: 'BABYMONSTER CHOOM World Tour en Auckland: fechas, entradas y recinto'
 description: El martes 8 de diciembre de 2026 era la fecha anunciada para la BABYMONSTER CHOOM World Tour en el Spark Arena de Auckland, la parada neozelandesa de la gira mundial del grupo de K-pop.
-quickAnswer: El martes 8 de diciembre de 2026 era la fecha anunciada para que la BABYMONSTER CHOOM World Tour llegara al Spark Arena de Auckland, única parada en Nueva Zelanda de la gira mundial del grupo de K-pop. El recinto se encuentra en Mahuhu Crescent, en el extremo oriental del centro de la ciudad, a unos diez minutos a pie de la estación de Britomart. Por eso, la mayoría de los fans llegaba en tren, autobús o ferri en lugar de hacerlo en coche.
+quickAnswer: El martes 8 de diciembre de 2026 era la fecha anunciada para que la BABYMONSTER CHOOM World Tour llegara al Spark Arena de Auckland, única parada en Nueva Zelanda de la gira mundial del grupo de K-pop. El recinto se encuentra en Mahuhu Crescent, en el extremo oriental del centro de la ciudad, a unos diez minutos a pie de la estación de Waitematā (Britomart). Por eso, la mayoría de los fans llegaba en tren, autobús o ferri en lugar de hacerlo en coche.
 faq:
   - q: ¿Cuándo y dónde era el concierto de la BABYMONSTER CHOOM World Tour en Auckland?
     a: La fecha anunciada era el martes 8 de diciembre de 2026, en el Spark Arena, situado en Mahuhu Crescent, en el extremo oriental del centro de Auckland.
   - q: ¿Dónde se publicaban las entradas y el horario de apertura de puertas?
     a: En las páginas de eventos del Spark Arena, que recogían el enlace de venta de entradas, el horario de apertura de puertas, las normas sobre bolsos y la información de accesibilidad de cada espectáculo. Allí figuraban también los precios y las opciones de localidades.
   - q: ¿Cuál era la forma más sencilla de llegar al Spark Arena?
-    a: Lo más cómodo era ir en tren hasta la estación de Britomart y caminar unos diez minutos hacia el este por Quay Street. Los autobuses paran en los alrededores de Britomart y de Customs Street, y los ferris atracan en la Downtown Ferry Terminal, a unos quince minutos a pie. Cerca del recinto hay pocas plazas de aparcamiento.
+    a: Lo más cómodo era ir en tren hasta la estación de Waitematā (Britomart) y caminar unos diez minutos hacia el este por Quay Street. Los autobuses paran en los alrededores de Britomart y de Customs Street, y los ferris atracan en la Downtown Ferry Terminal, a unos quince minutos a pie. Cerca del recinto hay pocas plazas de aparcamiento.
   - q: ¿Quiénes forman BABYMONSTER?
     a: 'BABYMONSTER es un grupo femenino de siete integrantes de YG Entertainment: Ruka, Pharita, Asa, Ahyeon, Rami, Rora y Chiquita. Se las conoce por canciones como «Sheesh» y por su álbum Drip, de 2024.'
   - q: ¿Dónde suelen alojarse los fans que vienen de fuera?
@@ -40,7 +40,7 @@ El vestíbulo rodea el cuenco por el exterior y en él se suceden los puestos de
 
 El recinto se encuentra entre el frente marítimo del centro y el barrio de Parnell. La mayoría del público no va en coche. Estas eran las principales opciones:
 
-- **Tren:** Todas las líneas de tren de Auckland confluyen en la estación de Britomart. Desde allí se tarda unos diez minutos a pie, caminando hacia el este por Quay Street.
+- **Tren:** Los trenes de las líneas East West y South City paran en la estación de Waitematā (Britomart). Desde allí se tarda unos diez minutos a pie, caminando hacia el este por Quay Street.
 - **Autobús:** Numerosas líneas urbanas paran en los alrededores de Britomart y de Customs Street, a esa misma corta distancia.
 - **Ferri:** Quienes llegan desde Devonport, Waiheke o la North Shore desembarcan en la Downtown Ferry Terminal, a unos quince minutos a pie al oeste del recinto.
 - **Coche:** Cerca del recinto hay pocas plazas de aparcamiento, y las calles de alrededor se colapsan tras los grandes conciertos. Los conductores suelen dejar el coche en algún aparcamiento del centro y hacer el resto del trayecto a pie.

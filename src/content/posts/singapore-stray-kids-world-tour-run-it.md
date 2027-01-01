@@ -1,6 +1,6 @@
 ---
 title: 'Stray Kids World Tour <Run It>: Dates, Tickets & Venue (Singapore)'
-description: Stray Kids World Tour <Run It> in Singapore is two nights, March 6-7, 2027, at the Singapore Indoor Stadium in Kallang, part of the Singapore Sports Hub.
+description: Stray Kids World Tour <Run It> in Singapore is two nights, March 6-7, 2027, at the Singapore Indoor Stadium in Kallang, part of The Kallang (formerly the Singapore Sports Hub).
 country: Singapore
 region: Singapore
 category: event
@@ -19,10 +19,10 @@ eventFactsAsked: true
 tags:
   - singapore
   - event
-quickAnswer: Stray Kids World Tour <Run It> in Singapore is two nights, March 6-7, 2027, at the Singapore Indoor Stadium in Kallang, part of the Singapore Sports Hub. Tickets and seating plans are sold on ticketmaster.sg, and Stadium MRT station on the Circle Line is the usual way in for fans.
+quickAnswer: Stray Kids World Tour <Run It> in Singapore is two nights, March 6-7, 2027, at the Singapore Indoor Stadium in Kallang, part of The Kallang (formerly the Singapore Sports Hub). Tickets and seating plans are sold on ticketmaster.sg, and Stadium MRT station on the Circle Line is the usual way in for fans.
 faq:
   - q: When and where is Stray Kids World Tour <Run It> in Singapore?
-    a: The Singapore dates are March 6 and 7, 2027, with doors at 4pm and a 6pm start on both days, and the venue for both nights is the Singapore Indoor Stadium in the Singapore Sports Hub, Kallang.
+    a: The Singapore dates are March 6 and 7, 2027, with doors at 4pm and a 6pm start on both days, and the venue for both nights is the Singapore Indoor Stadium at The Kallang (formerly the Singapore Sports Hub).
   - q: Where are tickets sold?
     a: Tickets and seating maps are on Ticketmaster Singapore at ticketmaster.sg. Infants in arms and children under three are not admitted. Buying anywhere else, especially through social-media resellers, risks fake or duplicated tickets.
   - q: How do fans get to the Singapore Indoor Stadium?
@@ -43,7 +43,7 @@ heroImage:
     'y': 27
     top: 15
     bottom: 38
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Two nights in Kallang
@@ -56,7 +56,7 @@ Stray Kids are the JYP Entertainment group that debuted in 2018. They write and 
 
 The Singapore Indoor Stadium was designed by the Japanese architect Kenzo Tange and opened in 1989. From the waterfront you pick it out by its broad, sloping roof. Inside it is a single bowl of tiered seating that wraps around the floor, a layout that suits concerts where the stage pushes out into the crowd.
 
-It sits inside the Singapore Sports Hub, beside the much larger National Stadium and its dome. Between the two runs a wide concourse. On concert nights it fills with fans in member-themed outfits, holding lightsticks and handmade banners.
+It sits inside The Kallang (formerly the Singapore Sports Hub), beside the much larger National Stadium and its dome. Between the two runs a wide concourse. On concert nights it fills with fans in member-themed outfits, holding lightsticks and handmade banners.
 
 - **Standing pens** are closest to the stage, with sightlines that depend on height. Under-12s and anyone under 1.2 metres tall cannot enter the pens.
 - **Lower tiers:** the best balance of view and distance for most people

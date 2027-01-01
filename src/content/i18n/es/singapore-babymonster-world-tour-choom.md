@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-babymonster-world-tour-choom
-srcHash: 'd5b64d2a3958'
+srcHash: '9ebec7b4f2d2'
 title: 'BABYMONSTER World Tour [CHOOM] en Singapur: fechas, entradas y recinto'
 description: La gira BABYMONSTER World Tour [CHOOM] ofrece dos conciertos en Singapur, en el Singapore Indoor Stadium de Kallang, los días 28-29 de noviembre de 2026.
-quickAnswer: La gira BABYMONSTER World Tour [CHOOM] ofrece dos conciertos en Singapur, en el Singapore Indoor Stadium de Kallang, los días 28-29 de noviembre de 2026. El pabellón forma parte del complejo deportivo Singapore Sports Hub y se llega a pie en pocos minutos desde la estación Stadium del metro (MRT), en la línea Circle. Las noches de concierto, la mayor parte del público acude en tren.
+quickAnswer: La gira BABYMONSTER World Tour [CHOOM] ofrece dos conciertos en Singapur, en el Singapore Indoor Stadium de Kallang, los días 28-29 de noviembre de 2026. El pabellón forma parte del complejo The Kallang (antes Singapore Sports Hub) y se llega a pie en pocos minutos desde la estación Stadium del metro (MRT), en la línea Circle. Las noches de concierto, la mayor parte del público acude en tren.
 faq:
   - q: ¿Cuándo y dónde actuó BABYMONSTER World Tour [CHOOM] en Singapur?
-    a: La gira ofrece dos conciertos, los días 28 y 29 de noviembre de 2026, en el Singapore Indoor Stadium de Kallang, dentro del complejo Singapore Sports Hub.
+    a: La gira ofrece dos conciertos, los días 28 y 29 de noviembre de 2026, en el Singapore Indoor Stadium de Kallang, dentro del complejo The Kallang (antes Singapore Sports Hub).
   - q: ¿Cuál es la estación de metro más cercana al Singapore Indoor Stadium?
     a: La más cercana es Stadium MRT, en la línea Circle (CC6), a pocos minutos a pie. Kallang MRT, en la línea East-West (EW10), y Mountbatten MRT (CC7) son alternativas a las que también se puede llegar caminando. Muchos seguidores las utilizan al terminar el concierto para evitar las aglomeraciones de la estación Stadium.
   - q: ¿Dónde se publicaron las entradas y los planos de asientos?

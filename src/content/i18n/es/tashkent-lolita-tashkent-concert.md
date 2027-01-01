@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-lolita-tashkent-concert
-srcHash: '03a157cf9387'
+srcHash: 'a60c6bfd0a6e'
 title: 'Concierto de Lolita en Taskent: fechas, entradas y recinto (Taskent)'
 description: La cantante rusa de pop Lolita actúa en directo en Taskent, la capital de Uzbekistán, el lunes 7 de diciembre de 2026.
 quickAnswer: La cantante rusa de pop Lolita actúa en directo en Taskent, la capital de Uzbekistán, el lunes 7 de diciembre de 2026. El organizador y sus puntos de venta publican el recinto y los enlaces para comprar entradas. Los conciertos de este tipo suelen ser por la noche. En Taskent, el público acostumbra a pagar las entradas con tarjetas locales o con aplicaciones como Click y Payme.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el concierto de Lolita en Taskent?
     a: Lolita actúa en Taskent el lunes 7 de diciembre de 2026. El organizador publica la hora de inicio junto con los enlaces de venta de entradas.
   - q: ¿Dónde es el concierto?
-    a: La sala la publican el organizador y sus puntos de venta. En Taskent, los grandes conciertos de pop en ruso suelen programarse en las principales salas cubiertas de la ciudad, como el Palacio de la Amistad de los Pueblos, junto a la estación de metro Bunyodkor.
+    a: La sala la publican el organizador y sus puntos de venta. En Taskent, los grandes conciertos de pop en ruso suelen programarse en las principales salas cubiertas de la ciudad, como el Palacio de la Amistad de los Pueblos, junto a la estación de metro Xalqlar Do'stligi.
   - q: ¿Hace falta hablar ruso para disfrutar del espectáculo?
     a: No, aunque ayuda. Lolita canta en ruso y en ruso se dirige al público, y buena parte del humor que hay entre canción y canción es hablado. Si conoce usted sus éxitos, la música basta para sostener la velada.
   - q: ¿Cómo se suelen pagar las entradas en Taskent?
@@ -38,7 +38,7 @@ Entre sus éxitos en solitario figura «Na Titanike» («En el Titanic»), un se
 
 La sala y los enlaces de venta de este concierto los publica el organizador, y el evento aparece en las webs locales de venta de entradas. Esta página indica la ciudad y la fecha. No menciona la sala.
 
-A modo de referencia, las giras rusas que pasan por Taskent suelen recalar en las grandes salas de conciertos de la época soviética y no en espacios al aire libre, algo muy conveniente en diciembre. Desde hace años, el Palacio de la Amistad de los Pueblos (Xalqlar Do'stligi Saroyi), junto a la estación de metro Bunyodkor de la línea Chilonzor, es el escenario habitual de las grandes estrellas del pop. Los teatros más pequeños del centro acogen los espectáculos de formato más íntimo.
+A modo de referencia, las giras rusas que pasan por Taskent suelen recalar en las grandes salas de conciertos de la época soviética y no en espacios al aire libre, algo muy conveniente en diciembre. Desde hace años, el Palacio de la Amistad de los Pueblos (Xalqlar Do'stligi Saroyi), junto a la estación de metro Xalqlar Do'stligi de la línea Chilonzor, es el escenario habitual de las grandes estrellas del pop. Los teatros más pequeños del centro acogen los espectáculos de formato más íntimo.
 
 Sea cual sea la sala, en estos recintos las localidades suelen estar numeradas y repartidas entre patio de butacas y distintos niveles de anfiteatro. En la entrada figuran la fila y el asiento, y en cada puerta hay acomodadores que le indican su sector.
 

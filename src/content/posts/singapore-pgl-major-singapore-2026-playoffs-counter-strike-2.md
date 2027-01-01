@@ -25,10 +25,10 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: The PGL Major Singapore 2026 Playoffs (Counter-Strike 2) were set for 10 to 13 December 2026 at the Singapore Indoor Stadium in Kallang. The arena sits inside the Singapore Sports Hub, and Stadium MRT on the Circle Line is the closest station. Tickets were sold through PGL's official ticketing partner.
+quickAnswer: The PGL Major Singapore 2026 Playoffs (Counter-Strike 2) were set for 10 to 13 December 2026 at the Singapore Indoor Stadium in Kallang. The arena sits inside The Kallang (formerly the Singapore Sports Hub), and Stadium MRT on the Circle Line is the closest station. Tickets were sold through PGL's official ticketing partner.
 faq:
   - q: When and where are the PGL Major Singapore 2026 Playoffs?
-    a: They were scheduled for 10 to 13 December 2026 at the Singapore Indoor Stadium, inside the Singapore Sports Hub in Kallang.
+    a: They were scheduled for 10 to 13 December 2026 at the Singapore Indoor Stadium, inside The Kallang (formerly the Singapore Sports Hub).
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
     a: Stadium MRT (CC6) on the Circle Line is closest, a short covered walk away. Kallang MRT (EW10) on the East-West Line is a longer walk but useful from the city centre or the airport.
   - q: How do I buy tickets?
@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2027-01-01'
 ---
 ## A pagoda roof over a Counter-Strike stage
 

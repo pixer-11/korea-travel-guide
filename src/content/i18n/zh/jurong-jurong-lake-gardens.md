@@ -28,7 +28,7 @@ faq:
 
 公园位于新加坡西部裕廊地区的源静路（Yuan Ching Road）附近。
 
-最近的地铁站是湖畔站（Lakeside）和裕华园站（Chinese Garden），两站都在东西线上，步行到入口，从湖畔站到Lakeside Plaza约需3分钟，从裕华园站到Chinese Garden Bridge约需5分钟。如果不想走路，沿源静路、文礼路（Boon Lay Way）和裕廊市镇厅路（Jurong Town Hall Road）也有巴士可搭。
+最近的地铁站是湖畔站（Lakeside）和裕华园站（Chinese Garden），两站都在东西线上，步行到入口，从湖畔站到Lakeside Plaza约需3分钟，从裕华园站到Chinese Garden Bridge约需5分钟。如果不想走路，沿源静路、文礼路（Boon Lay Way）和裕廊镇大会堂路（Jurong Town Hall Road）也有巴士可搭。
 
 开车前往也很方便，裕华园路（Chinese Garden Road）和星和园路（Japanese Garden Road）上设有停车场，不过周末下午车位可能比较紧张，得多绕几圈才能找到。
 

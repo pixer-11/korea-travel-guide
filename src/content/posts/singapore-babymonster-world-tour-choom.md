@@ -16,10 +16,10 @@ eventFactsAsked: true
 tags:
   - singapore
   - event
-quickAnswer: BABYMONSTER World Tour [CHOOM] plays two nights in Singapore at the Singapore Indoor Stadium in Kallang on November 28-29, 2026. The arena sits inside the Singapore Sports Hub, a short walk from Stadium MRT on the Circle Line. Show-night crowds mostly travel by train.
+quickAnswer: BABYMONSTER World Tour [CHOOM] plays two nights in Singapore at the Singapore Indoor Stadium in Kallang on November 28-29, 2026. The arena sits inside The Kallang (formerly the Singapore Sports Hub), a short walk from Stadium MRT on the Circle Line. Show-night crowds mostly travel by train.
 faq:
   - q: When and where did BABYMONSTER World Tour [CHOOM] play Singapore?
-    a: The tour plays two nights, November 28 and 29, 2026, at Singapore Indoor Stadium in Kallang, inside the Singapore Sports Hub.
+    a: The tour plays two nights, November 28 and 29, 2026, at Singapore Indoor Stadium in Kallang, inside The Kallang (formerly the Singapore Sports Hub).
   - q: Which MRT station is closest to Singapore Indoor Stadium?
     a: Stadium MRT on the Circle Line (CC6) is the closest, a few minutes' walk away. Kallang MRT on the East-West Line (EW10) and Mountbatten MRT (CC7) are walkable alternatives, and many fans use them after the show to avoid the crowd at Stadium station.
   - q: Where were tickets and seat maps published?
@@ -40,6 +40,7 @@ heroImage:
     'y': 37
     top: 16
     bottom: 58
+updatedDate: '2027-01-01'
 ---
 
 ## Two nights under the Kallang roof

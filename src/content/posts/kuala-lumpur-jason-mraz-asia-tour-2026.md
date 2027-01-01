@@ -41,6 +41,7 @@ faq:
     a: After big shows here, most of the crowd heads straight for Bukit Jalil LRT station, so waiting 15 to 20 minutes after the encore usually means a less crowded platform. Rapid KL publishes last train times on its site. Grab pickups tend to be quicker a few minutes' walk from the main exits.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Saturday night in Bukit Jalil
 
@@ -54,7 +55,7 @@ The announcement named the date and the venue. It did not name support acts, set
 
 The National Hockey Stadium is a field-hockey venue. It is not a purpose-built concert hall, and that shapes how a concert works there.
 
-It sits inside the National Sports Complex, the same Bukit Jalil sports precinct as Bukit Jalil National Stadium and Axiata Arena. The stadium was built for the hockey events of the 1998 Commonwealth Games in Kuala Lumpur. For a concert, the stage goes at one end of the pitch, with stands rising along the sides.
+It sits inside the National Sports Complex, the same Bukit Jalil sports precinct as Bukit Jalil National Stadium and Unifi Arena (formerly Axiata Arena). The stadium was built for the hockey events of the 1998 Commonwealth Games in Kuala Lumpur. For a concert, the stage goes at one end of the pitch, with stands rising along the sides.
 
 Because it is an open-air ground, the sound carries differently from an enclosed arena. Seats in the stands give height and a clear view of the stage. Standing on the pitch puts fans closer, but on their feet for the whole show. Ticket categories set which area each ticket covers.
 

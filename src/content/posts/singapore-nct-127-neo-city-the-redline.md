@@ -34,7 +34,7 @@ tags:
 quickAnswer: 'NCT 127 Neo City: The Redline plays Singapore on 18 October 2026 at the Singapore Indoor Stadium in Kallang, the stop on the group''s world tour. The arena sits a short covered walk from Stadium MRT on the Circle Line. Fans usually leave from Stadium or walk to Kallang station to skip the post-show crush.'
 faq:
   - q: 'When and where was NCT 127 Neo City: The Redline in Singapore?'
-    a: It is on 18 October 2026 at the Singapore Indoor Stadium in Kallang, part of the Singapore Sports Hub area.
+    a: The date was 18 October 2026, and the venue was the Singapore Indoor Stadium in Kallang, part of The Kallang (formerly the Singapore Sports Hub).
   - q: Which MRT station is nearest the Singapore Indoor Stadium?
     a: Stadium MRT (CC6) on the Circle Line, connected to the arena by covered walkways past Kallang Wave Mall. Kallang (EW10) and Mountbatten (CC7) are walkable alternatives after the show.
   - q: Where are the tour dates and ticket links listed?
@@ -45,6 +45,7 @@ faq:
     a: Kallang Wave Mall, next to the arena, has a food court and air-conditioning. Old Airport Road Food Centre, near Dakota MRT one stop away, is a popular hawker option.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## The Redline lands in Kallang
@@ -64,7 +65,7 @@ What to expect on the night:
 
 ## Getting there and getting out
 
-Stadium MRT (CC6, Circle Line) is the closest station. Covered walkways lead from it past Kallang Wave Mall to the arena, which shares the Singapore Sports Hub site with the National Stadium. MRT gantries accept contactless bank cards and phones, so nobody needs to queue at a ticket machine.
+Stadium MRT (CC6, Circle Line) is the closest station. Covered walkways lead from it past Kallang Wave Mall to the arena, which shares The Kallang (formerly the Singapore Sports Hub) with the National Stadium. MRT gantries accept contactless bank cards and phones, so nobody needs to queue at a ticket machine.
 
 Getting out is the bottleneck. When a full arena empties into Stadium station, the platform queues move slowly. Many attendees walk about 15 minutes west to Kallang MRT (EW10, East-West Line) or north-east to Mountbatten (CC7) and board there.
 

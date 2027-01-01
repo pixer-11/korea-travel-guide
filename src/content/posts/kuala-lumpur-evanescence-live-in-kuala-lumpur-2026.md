@@ -30,7 +30,7 @@ tags:
 quickAnswer: Evanescence Live in Kuala Lumpur 2026 was set for November 28, 2026 at the National Hockey Stadium in Bukit Jalil, Kuala Lumpur. It was billed as the band's only Southeast Asia show. The LRT Sri Petaling Line stops at Bukit Jalil station beside the sports complex. The stadium is an outdoor venue, and November falls in Kuala Lumpur's monsoon season.
 faq:
   - q: Where is the Evanescence Kuala Lumpur 2026 concert held?
-    a: The concert was set for the National Hockey Stadium (Stadium Hoki Nasional), part of the National Sports Complex in Bukit Jalil, Kuala Lumpur. The National Stadium and Axiata Arena are in the same complex.
+    a: The concert was set for the National Hockey Stadium (Stadium Hoki Nasional), part of the National Sports Complex in Bukit Jalil, Kuala Lumpur. The National Stadium and Unifi Arena (formerly Axiata Arena) are in the same complex.
   - q: What is the easiest way to get to the National Hockey Stadium?
     a: The LRT Sri Petaling Line stops at Bukit Jalil station, which sits beside the sports complex. From there it is a walk across the grounds. Riders change at Masjid Jamek from the Kelana Jaya or Ampang lines, or at Hang Tuah from the KL Monorail.
   - q: Is the venue indoors or outdoors?
@@ -41,6 +41,7 @@ faq:
     a: The announcement covered the band, the date, the city and the venue. Door times and support acts were not part of it. The promoter's authorised ticketing partner was the official sales channel, and resale tickets carried the usual risk of fakes.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## One night, one country, one region
 
@@ -54,7 +55,7 @@ The draw needs little explanation. *Fallen* came out in 2003 and turned "Bring M
 
 The venue sits inside the National Sports Complex in Bukit Jalil, in the southern part of Kuala Lumpur. Locals know it as Stadium Hoki Nasional. It was built for field hockey, and its artificial turf is open to the sky.
 
-Its neighbours are much larger. The National Stadium, Bukit Jalil, the country's biggest football ground, rises next door. Axiata Arena, the indoor venue that hosts many touring acts, is part of the same complex. On big concert nights, signage and stewards usually steer crowds between the buildings.
+Its neighbours are much larger. The National Stadium, Bukit Jalil, the country's biggest football ground, rises next door. Unifi Arena (formerly Axiata Arena), the indoor venue that hosts many touring acts, is part of the same complex. On big concert nights, signage and stewards usually steer crowds between the buildings.
 
 The complex is spread out. Walking to the wrong side of the main stadium can take a long time, so gate numbers matter.
 

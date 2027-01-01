@@ -40,13 +40,14 @@ faq:
   - q: Are tickets still available?
     a: Tickets were sold for two Taipei nights, the closing dates of the tour. Taiwan treats ticket scalping as an offence, and unofficial resale posts carry a real risk of fake tickets.
   - q: What is the nearest MRT station to Taipei Arena?
-    a: Taipei Arena Station (G16) on the green Songshan–Xindian Line, with Exit 2 the usual exit for the arena. Nanjing Fuxing (G15) and Nanjing Sanmin (G17) are each one stop away and easy to walk from.
+    a: Taipei Arena Station (G17) on the green Songshan–Xindian Line, with Exit 2 the usual exit for the arena. Nanjing Fuxing (G16) and Nanjing Sanmin (G18) are each one stop away and easy to walk from.
   - q: What is the weather like in Taipei in late November?
     a: It is usually cool and often drizzly because of the northeast monsoon. Fans queuing outside typically bring a light jacket and a small umbrella.
   - q: Where can I eat near Taipei Arena?
     a: Nanjing East Road has plenty of cafés, noodle shops and convenience stores. Liaoning Street Night Market is a short walk from Nanjing Fuxing Station, and Raohe Street Night Market is a few stops east on the green line.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Two nights, one finale
 
@@ -56,12 +57,12 @@ MAMAMOO formed in 2014 under RBW, and Solar, Moonbyul, Wheein and Hwasa built a 
 
 ## Getting to Taipei Arena
 
-Getting there is easy. Taipei Arena, known locally as 臺北小巨蛋 (Taipei Xiaojudan, "the Little Dome"), stands on Nanjing East Road Section 4. **Taipei Arena Station (G16)** on the green Songshan–Xindian Line brings you up beside the building, and Exit 2 is the usual way out for the arena.
+Getting there is easy. Taipei Arena, known locally as 臺北小巨蛋 (Taipei Xiaojudan, "the Little Dome"), stands on Nanjing East Road Section 4. **Taipei Arena Station (G17)** on the green Songshan–Xindian Line brings you up beside the building, and Exit 2 is the usual way out for the arena.
 
 Other routes in:
 
-- **Nanjing Fuxing (G15/BR11):** one stop west, where the green line meets the brown Wenhu Line.
-- **Nanjing Sanmin (G17):** one stop east, an easy walk along Nanjing East Road.
+- **Nanjing Fuxing (G16/BR11):** one stop west, where the green line meets the brown Wenhu Line.
+- **Nanjing Sanmin (G18):** one stop east, an easy walk along Nanjing East Road.
 - **Taipei Songshan Airport:** a few stops north on the Wenhu Line. Fans flying in from Seoul Gimpo or Tokyo Haneda often land here, close to the arena.
 
 An EasyCard handles every MRT ride, and most convenience stores in the city sell and top them up.

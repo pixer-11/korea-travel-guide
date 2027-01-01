@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-maroon-5-asia-tour-2027
-srcHash: 'af2c38a8a2df'
+srcHash: '6c879b9326de'
 title: 'Gira asiática de Maroon 5 en 2027: fecha, entradas y recinto en Singapur'
 description: La fecha de Maroon 5 en Singapur dentro de su gira asiática de 2027 es el 12 de febrero de 2027, en el National Stadium de Kallang. Las entradas se venden en Ticketmaster.sg y solo en formato móvil.
-quickAnswer: La fecha de Maroon 5 en Singapur dentro de su gira asiática de 2027 es el 12 de febrero de 2027, en el National Stadium de Kallang. Las entradas se venden en Ticketmaster.sg y solo en formato móvil. Tanto en las preventas como en la venta general, cada transacción admite un máximo de 6 entradas, que se abren en el navegador web del teléfono. El estadio pertenece al Singapore Sports Hub y tiene acceso por la estación de MRT Stadium, en la línea Circle (Circle Line).
+quickAnswer: La fecha de Maroon 5 en Singapur dentro de su gira asiática de 2027 es el 12 de febrero de 2027, en el National Stadium de Kallang. Las entradas se venden en Ticketmaster.sg y solo en formato móvil. Tanto en las preventas como en la venta general, cada transacción admite un máximo de 6 entradas, que se abren en el navegador web del teléfono. El estadio pertenece a The Kallang (antes Singapore Sports Hub) y tiene acceso por la estación de MRT Stadium, en la línea Circle (Circle Line).
 faq:
   - q: ¿Cuándo y dónde toca Maroon 5 en Singapur en 2027?
-    a: La fecha de Singapur es el 12 de febrero de 2027 y el recinto es el National Stadium, situado en el Singapore Sports Hub de Kallang.
+    a: La fecha de Singapur es el 12 de febrero de 2027 y el recinto es el National Stadium, situado en The Kallang (antes Singapore Sports Hub).
   - q: ¿Cómo funcionan las entradas para Maroon 5 en Singapur?
     a: Las entradas son exclusivamente móviles y se abren en el navegador web del teléfono a través de Ticketmaster.sg. Cada transacción tiene un límite de 6 entradas, tanto en las preventas como en la venta general. Los menores de 6 años no pueden entrar. En la página oficial de venta de ticketmaster.sg figuran el plano de asientos, las categorías y los precios.
   - q: ¿Cuál es la mejor forma de llegar al National Stadium?
@@ -20,7 +20,7 @@ faq:
 
 ## Una sola noche bajo la cúpula de Kallang
 
-A Singapur le corresponde una única noche. La fecha es el 12 de febrero de 2027 y el escenario, el National Stadium, la gran pieza abovedada del Singapore Sports Hub, en Kallang. Se trata de una de las paradas de la gira asiática de Maroon 5 en 2027.
+A Singapur le corresponde una única noche. La fecha es el 12 de febrero de 2027 y el escenario, el National Stadium, la gran pieza abovedada de The Kallang (antes Singapore Sports Hub). Se trata de una de las paradas de la gira asiática de Maroon 5 en 2027.
 
 Vista desde la orilla, la construcción parece un enorme caparazón plateado. Su cubierta retráctil se arquea sobre un graderío de fuerte pendiente, y el edificio se alza al borde de la cuenca de Kallang (Kallang Basin). En el mismo recinto se encuentran el Singapore Indoor Stadium y el Kallang Wave Mall, de modo que en noche de concierto toda la zona se llena de gente.
 

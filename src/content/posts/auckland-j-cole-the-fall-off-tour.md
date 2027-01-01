@@ -27,7 +27,7 @@ gallery: []
 tags:
   - auckland
   - event
-quickAnswer: 'J. Cole: The Fall-Off Tour plays Auckland''s Spark Arena on Saturday, December 5, 2026. The arena sits at Quay Park on the eastern edge of the city centre, a short walk from Britomart train station. Most fans come by train, bus or ferry rather than driving.'
+quickAnswer: 'J. Cole: The Fall-Off Tour plays Auckland''s Spark Arena on Saturday, December 5, 2026. The arena sits at Quay Park on the eastern edge of the city centre, a short walk from Waitematā (Britomart) train station. Most fans come by train, bus or ferry rather than driving.'
 faq:
   - q: When and where does J. Cole play in Auckland?
     a: 'J. Cole: The Fall-Off Tour plays Spark Arena on Mahuhu Crescent, Quay Park, on Saturday, December 5, 2026.'
@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-01'
 ---
 
 ## One Saturday night at Quay Park
@@ -62,7 +63,7 @@ This guide covers the headliner, the venue and the date. It does not name suppor
 
 The arena's street address is Mahuhu Crescent, and the easiest way in is on foot from downtown.
 
-- **Train:** Britomart (Waitematā) is the terminus for Auckland's rail lines. From there it is roughly a 10-minute walk east along Beach Road or through the Quay Park side streets.
+- **Train:** East West and South City line trains stop at Waitematā (Britomart) station. From there it is roughly a 10-minute walk east along Beach Road or through the Quay Park side streets.
 - **Ferry:** Boats from Devonport, Waiheke and the other harbour routes dock at the Downtown Ferry Terminal on Quay Street. From there it is a slightly longer walk along the waterfront.
 - **Bus:** Many routes end at or pass through Britomart and the lower Queen Street area.
 - **Car:** There are parking buildings around the CBD and Parnell. Arena-night traffic on Beach Road and the motorway ramps makes driving the slowest option, so most concertgoers leave the car at home.

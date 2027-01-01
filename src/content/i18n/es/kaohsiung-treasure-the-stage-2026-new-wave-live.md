@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaohsiung-treasure-the-stage-2026-new-wave-live
-srcHash: '07307c62cfdf'
+srcHash: 'fe2300c6722b'
 title: 'TREASURE The Stage 2026 New Wave: Live en Kaohsiung: fechas, entradas y recinto'
 description: 'TREASURE The Stage 2026 New Wave: Live estaba previsto para el 26 de septiembre de 2026 en el Kaohsiung Arena, en el distrito de Zuoying. Era una única noche dentro de la gira del grupo de K-pop.'
 quickAnswer: 'La fecha anunciada para TREASURE The Stage 2026 New Wave: Live era el 26 de septiembre de 2026, en el Kaohsiung Arena del distrito de Zuoying (Kaohsiung). Se trataba de una sola noche dentro de la gira New Wave: Live del grupo de K-pop. El recinto se encuentra al otro lado de la calle de la estación Kaohsiung Arena, en la línea Roja del metro, y queda a dos paradas de Zuoying, la terminal del tren de alta velocidad. Por eso el tren era la forma más cómoda de llegar.'
@@ -51,4 +51,4 @@ Al pabellón no le faltan sitios para comer. Justo a su lado está **Hanshin Are
 
 A poca distancia a pie, el **mercado nocturno de Ruifeng** (瑞豐夜市) abre varias noches por semana. En sus estrechos pasillos se apiñan puestos de calamar a la parrilla, tofu apestoso y té de burbujas. No abre todos los días de la semana.
 
-Para una escapada diurna, el **estanque del Loto** (Lotus Pond) de Zuoying, sobre cuyas aguas se alzan las pagodas del Dragón y el Tigre, queda a un breve trayecto en taxi hacia el norte. Quienes se quedan más de una noche suelen completar el concierto con una visita al **Pier-2 Art Center** y al puerto de **Sizihwan** (R1 o tranvía). Ambos se encuentran a unos 20 minutos en metro hacia el sur.
+Para una escapada diurna, el **estanque del Loto** (Lotus Pond) de Zuoying, sobre cuyas aguas se alzan las pagodas del Dragón y el Tigre, queda a un breve trayecto en taxi hacia el norte. Quienes se quedan más de una noche suelen completar el concierto con una visita al **Pier-2 Art Center** y al puerto de **Sizihwan** (O1 o tranvía). Ambos se encuentran a unos 20 minutos en metro hacia el sur.

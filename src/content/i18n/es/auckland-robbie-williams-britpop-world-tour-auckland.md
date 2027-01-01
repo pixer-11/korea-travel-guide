@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: auckland-robbie-williams-britpop-world-tour-auckland
-srcHash: 'b0adc6f53593'
+srcHash: '7740c09227cb'
 title: 'Robbie Williams BRITPOP World Tour en Auckland: fechas, entradas y recinto (Auckland)'
 description: La gira BRITPOP World Tour de Robbie Williams tenía una fecha programada el martes 24 de noviembre de 2026 en Eden Park, el estadio situado en el límite entre Kingsland y Mount Eden.
-quickAnswer: La gira BRITPOP World Tour de Robbie Williams tenía una fecha programada el martes 24 de noviembre de 2026 en Eden Park, el estadio situado en el límite entre Kingsland y Mount Eden. La organización anunció la fecha, el recinto y los enlaces de venta de entradas para el concierto de Auckland. Como apenas hay aparcamiento junto al estadio los días de evento, la mayor parte del público suele llegar en tren hasta las estaciones de Kingsland o Morningside, en la Western Line.
+quickAnswer: La gira BRITPOP World Tour de Robbie Williams tenía una fecha programada el martes 24 de noviembre de 2026 en Eden Park, el estadio situado en el límite entre Kingsland y Mount Eden. La organización anunció la fecha, el recinto y los enlaces de venta de entradas para el concierto de Auckland. Como apenas hay aparcamiento junto al estadio los días de evento, la mayor parte del público suele llegar en tren hasta las estaciones de Kingsland o Morningside, en la East West Line.
 faq:
   - q: ¿Cuándo y dónde era el concierto de la BRITPOP World Tour de Robbie Williams en Auckland?
     a: La fecha anunciada era el martes 24 de noviembre de 2026, en Eden Park. Este estadio se encuentra entre Kingsland y Mount Eden, a pocos kilómetros al suroeste del centro de Auckland.
   - q: ¿Qué estación de tren queda más cerca de Eden Park?
-    a: La principal estación para los eventos es Kingsland, en la Western Line, a pocos minutos a pie del estadio. La otra opción es Morningside, una parada más al oeste, que suele estar algo menos concurrida.
+    a: La principal estación para los eventos es Kingsland, en la East West Line, a pocos minutos a pie del estadio. La otra opción es Morningside, una parada más al oeste, que suele estar algo menos concurrida.
   - q: ¿Se podía ir en coche y aparcar en Eden Park?
     a: Las plazas de aparcamiento son muy escasas. El estadio está rodeado de calles residenciales con restricciones los días de evento, de modo que la mayoría de los aficionados va en tren o en autobús, o bien deja el coche bastante lejos y recorre a pie el último tramo.
   - q: ¿Dónde estaba la información oficial sobre entradas y recinto?
@@ -34,7 +34,7 @@ Las gradas se alzan directamente entre esas calles, hasta el punto de que basta 
 
 ## Cómo llegar a Eden Park
 
-Las noches de evento, el tren se encarga de la mayor parte de los desplazamientos. Dos estaciones de la Western Line de Auckland dan servicio al estadio:
+Las noches de evento, el tren se encarga de la mayor parte de los desplazamientos. Dos estaciones de la East West Line de Auckland dan servicio al estadio:
 
 - **La estación de Kingsland** es la principal en los días de evento. Está a pocos minutos a pie de las puertas norte, y por ella entra y sale la mayor parte del público.
 - **La estación de Morningside** queda una parada más al oeste. Resulta práctica para quienes tienen su asiento en ese extremo del estadio, y su andén suele estar algo menos concurrido.

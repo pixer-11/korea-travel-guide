@@ -32,7 +32,7 @@ faq:
   - q: When and where do Guns N' Roses play in Auckland?
     a: Guns N' Roses play Eden Park, New Zealand's national stadium, on Thursday, December 17, 2026, as part of their World Tour 2026. It is their second show at the stadium.
   - q: How do I get to Eden Park for the concert?
-    a: Most fans take the Western Line train to Kingsland station, which is the closest, or Morningside station. Buses run along Dominion Road and Sandringham Road. Nearby streets are typically restricted on event nights, so driving is the slowest option. It's about a 4km walk from the CBD.
+    a: Most fans take an East West Line train to Kingsland station, which is the closest, or Morningside station. Buses run along Dominion Road and Sandringham Road. Nearby streets are typically restricted on event nights, so driving is the slowest option. It's about a 4km walk from the CBD.
   - q: Where are tickets for the Auckland show sold?
     a: Tickets come through the tour's authorised ticketing partner, and the tour's official channels link to it. Fans who use the official seller and its own resale system avoid fake tickets from social media and unofficial resale sites.
   - q: Where can I eat near Eden Park before the show?
@@ -45,6 +45,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.co.nz
+updatedDate: '2027-01-01'
 ---
 
 ## A Thursday night at the national stadium
@@ -67,8 +68,8 @@ Eden Park is in a residential pocket, and the surrounding streets are typically 
 
 The main routes in:
 
-- **Kingsland station** (Western Line): the closest station, a short walk down Sandringham Road to the stadium.
-- **Morningside station** (Western Line): one stop further out, a quieter walk in from the north-west side.
+- **Kingsland station** (East West Line): the closest station, a short walk down Sandringham Road to the stadium.
+- **Morningside station** (East West Line): one stop further out, a quieter walk in from the north-west side.
 - **Dominion Road and Sandringham Road buses**: they run in from the city and stop within walking distance of the gates.
 - **On foot from the city**: around 4km from the CBD. Plenty of fans walk it on a warm December evening, mostly through Newton and Kingsland.
 

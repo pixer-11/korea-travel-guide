@@ -1,6 +1,6 @@
 ---
 title: 'F✦FOREVER 1st World Tour: What to Know (Kuala Lumpur)'
-description: F✦FOREVER — the supergroup pairing Jerry Yan, Van Ness Wu and Vic Chou (of F4 fame) with Mayday's Ashin — was set to bring its 1st World Tour to Axiata Arena, Bukit Jalil, Kuala Lumpur on August 7, 2026.
+description: F✦FOREVER — the supergroup pairing Jerry Yan, Van Ness Wu and Vic Chou (of F4 fame) with Mayday's Ashin — was set to bring its 1st World Tour to Unifi Arena (formerly Axiata Arena), Bukit Jalil, Kuala Lumpur on August 7, 2026.
 country: Malaysia
 region: Kuala Lumpur
 category: event
@@ -18,11 +18,11 @@ heroImage:
 tags:
   - kuala lumpur
   - event
-quickAnswer: F✦FOREVER — the supergroup pairing Jerry Yan, Van Ness Wu and Vic Chou (of F4 fame) with Mayday's Ashin — was set to bring its 1st World Tour to Axiata Arena, Bukit Jalil, Kuala Lumpur on August 7, 2026. Tickets were sold through the official promoter and its authorised ticketing partners.
+quickAnswer: F✦FOREVER — the supergroup pairing Jerry Yan, Van Ness Wu and Vic Chou (of F4 fame) with Mayday's Ashin — was set to bring its 1st World Tour to Unifi Arena (formerly Axiata Arena), Bukit Jalil, Kuala Lumpur on August 7, 2026. Tickets were sold through the official promoter and its authorised ticketing partners.
 faq:
   - q: When exactly is the F✦FOREVER concert in Kuala Lumpur?
-    a: The date was August 7, 2026, at Axiata Arena, Bukit Jalil, Kuala Lumpur.
-  - q: How do I get to Axiata Arena without a car?
+    a: The date was August 7, 2026, at Unifi Arena (formerly Axiata Arena), Bukit Jalil, Kuala Lumpur.
+  - q: How do I get to Unifi Arena without a car?
     a: The Kelana Jaya LRT Line runs to Bukit Jalil station, from which it is about a 10–15 minute walk to the arena via the covered bridge.
   - q: Where can I buy tickets safely?
     a: Tickets were sold through the official promoter and its authorised ticketing platform. Resale listings for reunion-style tours tend to run well above face value.
@@ -36,14 +36,15 @@ eventRecurring: false
 eventOrganizer:
   name: Live Nation and Star Planet
   url: https://starplanet.com.my/
+updatedDate: '2027-01-01'
 ---
 ## Why this show matters
 
 F✦FOREVER is a genuine "supergroup" event for Mandopop and Taiwanese idol-drama fans: Jerry Yan, Van Ness Wu and Vic Chou, three-quarters of the legendary F4, teamed up with Ashin, frontman of Mayday, one of the biggest Mandarin rock bands of the last two decades. A lineup like this, spanning acting royalty and arena-rock songwriting, is the kind of one-off collaboration that doesn't tour often, which is why the Kuala Lumpur date on the group's 1st World Tour generated outsized buzz across Southeast Asia and Greater China fan communities.
 
-## Getting to Axiata Arena
+## Getting to Unifi Arena
 
-Axiata Arena sits inside the Bukit Jalil National Sports Complex in southern Kuala Lumpur, alongside Bukit Jalil National Stadium and Stadium Putra, so on concert nights the whole precinct gets busy, not just the arena gates.
+Unifi Arena (formerly Axiata Arena) sits inside the Bukit Jalil National Sports Complex in southern Kuala Lumpur, alongside Bukit Jalil National Stadium and Stadium Putra, so on concert nights the whole precinct gets busy, not just the arena gates.
 
 - **By train:** Bukit Jalil LRT station (Kelana Jaya Line) is the most direct option, roughly a 10–15 minute walk to the arena via the covered link bridge.
 - **By car/ride-hailing:** There is on-site parking, though it tends to fill quickly for major concerts; Grab pickup zones are usually set up around the complex.
@@ -51,11 +52,11 @@ Axiata Arena sits inside the Bukit Jalil National Sports Complex in southern Kua
 
 ## What to expect inside
 
-Axiata Arena is KL's premier indoor arena, purpose-built for concerts and major sporting events, with a capacity in the tens of thousands depending on stage configuration. Tours of this scale bring a full staging setup, screens, tiered seating, and typically a mix of ballad-heavy sets alongside rock anthems. Setlists for reunion-style supergroup tours often blend solo hits, F4-era nostalgia tracks, and Mayday classics reworked for the occasion.
+Unifi Arena is KL's premier indoor arena, purpose-built for concerts and major sporting events, with a capacity in the tens of thousands depending on stage configuration. Tours of this scale bring a full staging setup, screens, tiered seating, and typically a mix of ballad-heavy sets alongside rock anthems. Setlists for reunion-style supergroup tours often blend solo hits, F4-era nostalgia tracks, and Mayday classics reworked for the occasion.
 
 ## Tickets and timing
 
-The date was August 7, 2026, at Axiata Arena.
+The date was August 7, 2026, at Unifi Arena.
 
 - Tickets were sold through authorised ticketing partners, reunion tours like this attract scalpers and scam listings fast.
 

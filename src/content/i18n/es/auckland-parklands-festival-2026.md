@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-parklands-festival-2026
-srcHash: '325b7f7df3e9'
+srcHash: 'c87c0dcaab4c'
 title: 'Parklands Festival 2026: fechas, entradas y recinto (Auckland)'
 description: El Parklands Festival 2026 tenía como fecha el 14 de noviembre de 2026 y como escenario Albert Park, en pleno centro de Auckland. Entre los artistas del cartel figuraba el productor australiano de house Wax Motif.
 quickAnswer: La fecha anunciada del Parklands Festival 2026 era el 14 de noviembre de 2026, y el recinto, Albert Park, en el centro de Auckland. El productor australiano de house Wax Motif formaba parte del cartel. Las entradas se vendían en la web oficial del festival. Como el parque ocupa la colina que domina Queen Street, la mayoría del público llegaba a pie desde el centro.
@@ -34,7 +34,7 @@ Albert Park está en pleno distrito financiero del centro, entre Princes Street,
 
 Estas son las vías de acceso habituales:
 
-- **Tren:** desde la estación terminal del centro, situada al pie de Queen Street, se tarda entre 10 y 15 minutos a pie, casi siempre cuesta arriba, por Shortland Street o Victoria Street East.
+- **Tren:** la estación más cercana es Te Waihorotiu, a menos de 10 minutos a pie. Desde la de Waitematā (Britomart), situada al pie de Queen Street, se tarda entre 10 y 15 minutos a pie, casi siempre cuesta arriba, por Shortland Street o Victoria Street East.
 - **Ferri:** los barcos procedentes de Devonport, Waiheke y la costa norte (North Shore) atracan en la terminal de ferris del centro (Downtown Ferry Terminal), justo debajo de esa estación.
 - **Autobús:** decenas de líneas paran a lo largo de Queen Street, Symonds Street y Wellesley Street, todas a pocos minutos a pie.
 - **Vehículo con conductor:** los conductores suelen dejar a los pasajeros en Princes Street o en Wellesley Street, no en las mismas puertas.

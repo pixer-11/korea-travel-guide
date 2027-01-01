@@ -44,6 +44,7 @@ faq:
     a: Pavilion Bukit Jalil, the large mall across the road from the sports city, has a food court and many restaurants. It's the usual place to eat and meet up before stadium gates open.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Two nights, eighteen years on
 
@@ -53,7 +54,7 @@ The shows were first planned for April and then moved to November. Tickets bough
 
 ## Getting there: TM National Stadium, Bukit Jalil
 
-The venue is Malaysia's national stadium. It sits in the Bukit Jalil sports complex, about 20 minutes south of central Kuala Lumpur by train. It is the biggest stadium in Southeast Asia, a bowl of steel and concrete with a canopy roof running over the stands. Axiata Arena, the indoor hall, stands right beside it.
+The venue is Malaysia's national stadium. It sits in the Bukit Jalil sports complex, about 20 minutes south of central Kuala Lumpur by train. It is the biggest stadium in Southeast Asia, a bowl of steel and concrete with a canopy roof running over the stands. Unifi Arena (formerly Axiata Arena), the indoor hall, stands right beside it.
 
 The train is the easiest way in. Here's the route:
 

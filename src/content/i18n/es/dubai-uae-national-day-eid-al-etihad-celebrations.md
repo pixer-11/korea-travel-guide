@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-uae-national-day-eid-al-etihad-celebrations
-srcHash: 'fd63cd0c0d90'
+srcHash: '40733bd56c7a'
 title: 'Día Nacional de los Emiratos Árabes Unidos (Eid Al Etihad) en Dubái: fechas, entradas y lugares'
 description: Del 26 de noviembre al 6 de diciembre de 2026, Dubái conmemora el 55.º Día Nacional de los Emiratos Árabes Unidos (Eid Al Etihad) con conciertos gratuitos, espectáculos de tradición local y espectáculos de luz.
 quickAnswer: Las fechas de la edición de 2026 del Día Nacional de los Emiratos Árabes Unidos (Eid Al Etihad) en Dubái son del 26 de noviembre al 6 de diciembre. Con ellas, el país conmemora su 55.º Día Nacional mediante conciertos gratuitos, espectáculos de tradición local y espectáculos de luz. El momento de mayor emoción llega el propio 2 de diciembre, aniversario de la federación de 1971. Para la mayoría de los actos públicos de Dubái, Sharjah, Abu Dabi (Abu Dhabi) y Ras al Jaima (Ras Al Khaimah) no hace falta entrada.
@@ -77,7 +77,7 @@ Conviene tener en cuenta algunos detalles:
 
 En los escenarios de tradición local suele representarse **Al Ayyala**, una danza inscrita por la UNESCO en la que dos filas de hombres se balancean con finas varas de bambú al ritmo de los tambores y de la poesía cantada. También es frecuente ver **Al Razfa**, su variante más animada. Cuando las filas se desplazan, el público suele quedarse detrás del espacio reservado a los bailarines.
 
-En las noches de mayor afluencia, muchas familias prefieren el metro al coche para acudir a los actos junto al agua, porque el tráfico se colapsa alrededor de los puntos donde hay fuegos artificiales. La línea roja tiene parada en Jumeirah Lakes Towers y Dubai Marina, para ir a JBR, y en Burj Khalifa/Dubai Mall, para el centro.
+En las noches de mayor afluencia, muchas familias prefieren el metro al coche para acudir a los actos junto al agua, porque el tráfico se colapsa alrededor de los puntos donde hay fuegos artificiales. La línea roja tiene parada en DMCC y Sobha Realty, para ir a JBR, y en Burj Khalifa/Dubai Mall, para el centro.
 
 ## Más allá de Dubái: cuatro emiratos y una larga semana
 

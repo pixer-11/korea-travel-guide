@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-post-malone-big-ass-world-tour
-srcHash: '6cefa6e529ae'
+srcHash: '9755d68477c8'
 title: Post Malone“BIG ASS”世界巡演须知（新加坡站）
 description: Post Malone的“BIG ASS”世界巡演新加坡站原定于2026年9月25日在新加坡国家体育场举行，Don Toliver担任暖场嘉宾。
 quickAnswer: Post Malone的“BIG ASS”世界巡演新加坡站原定于2026年9月25日在新加坡国家体育场举行，由Don Toliver担任暖场嘉宾。继2023年新加坡一级方程式大奖赛（F1 Singapore Grand Prix）演唱会周末的嘉宾表演之后，这场演出被宣传为他在新加坡首次真正意义上的个人专场演出。加冷（Kallang）／体育场一带可通过环线（Circle Line）体育场站（Stadium MRT）抵达，门票当时通过新加坡Ticketmaster和新加坡体育城（Singapore Sports Hub）官网发售。
 faq:
   - q: 演唱会具体在哪里举行？
-    a: 演出地点是位于加冷新加坡体育城内的新加坡国家体育场，可从环线体育场站（Stadium MRT）直接步行抵达。
+    a: 演出地点是位于The Kallang园区（原新加坡体育城）内的新加坡国家体育场，可从环线体育场站（Stadium MRT）直接步行抵达。
   - q: 如何购票？票价大概多少？
     a: 门票当时通过新加坡Ticketmaster、新加坡体育城官网等官方渠道发售，具体票价因座位区域不同而有所差异。
   - q: 由谁担任暖场嘉宾？
@@ -24,7 +24,7 @@ Post Malone此前曾到访新加坡，但那次只是2023年新加坡一级方�
 
 ## 前往国家体育场的交通方式
 
-国家体育场坐落于加冷的新加坡体育城内，位于市中心东侧。最直接的路线是搭乘环线地铁，在体育场站（Stadium MRT）下车。该站就建在体育城建筑群内部，从站台出来便可直接步行至体育场入口广场，无需穿越主要道路。若从环线的另一端出发，或搭乘东西线／南北线前往，则需视出发地点在巴耶利峇（Paya Lebar）、碧山（Bishan）或宝门廊（Promenade）站换乘。
+国家体育场坐落于The Kallang园区（原新加坡体育城）内，位于市中心东侧。最直接的路线是搭乘环线地铁，在体育场站（Stadium MRT）下车。该站就建在体育城建筑群内部，从站台出来便可直接步行至体育场入口广场，无需穿越主要道路。若从环线的另一端出发，或搭乘东西线／南北线前往，则需视出发地点在巴耶利峇（Paya Lebar）、碧山（Bishan）或宝门廊（Promenade）站换乘。
 
 出租车与网约车可在体育城下客，不过大型演出结束后常出现交通拥堵和长时间排队候车的情况，蒙巴登站（Mountbatten）或尼诰大道站（Nicoll Highway）可作为步行前往的替代选择，能避开人潮拥挤。稍远一些的加冷站（Kallang，环线／东西线换乘站）也是不错的分流选择。
 

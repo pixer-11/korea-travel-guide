@@ -27,14 +27,14 @@ gallery: []
 tags:
   - dubai
   - event
-quickAnswer: The Dubai Duty Free Tennis Championships run from February 14 to 27, 2027 at the Dubai Tennis Stadium in Al Garhoud, Dubai, with a WTA 1000 women's event and an ATP 500 men's event across the two weeks. The organiser publishes the dates, order of play and ticket links on the tournament's official site. The stadium sits inside the Aviation Club, beside Dubai International Airport, and the closest Metro stop is GGICO on the Red Line.
+quickAnswer: The Dubai Duty Free Tennis Championships run from February 14 to 27, 2027 at the Dubai Tennis Stadium in Al Garhoud, Dubai, with a WTA 1000 women's event and an ATP 500 men's event across the two weeks. The organiser publishes the dates, order of play and ticket links on the tournament's official site. The stadium sits inside the Aviation Club, beside Dubai International Airport, and the closest Metro stop is Al Garhoud on the Red Line.
 faq:
   - q: When are the 2027 Dubai Duty Free Tennis Championships?
     a: The main draws run from February 14 to 27, 2027. Women's qualifying is on February 12 and 13 and men's qualifying is on February 20 and 21, with a registration day pass required for qualifying. Traditionally the WTA 1000 women's event fills the first week and the ATP 500 men's event the second.
   - q: Where is the tournament held?
     a: At the Dubai Tennis Stadium, inside the Aviation Club in Al Garhoud, right next to Dubai International Airport.
   - q: How do I get to the Dubai Tennis Stadium by public transport?
-    a: The closest Dubai Metro station is GGICO on the Red Line, and the club is a short taxi ride from there. Many visitors take a taxi or ride-hailing car straight to the Aviation Club gate.
+    a: The closest Dubai Metro station is Al Garhoud (formerly GGICO) on the Red Line, and the club is a short taxi ride from there. Many visitors take a taxi or ride-hailing car straight to the Aviation Club gate.
   - q: Where are tickets and the order of play published?
     a: Dubai Duty Free, the organiser, publishes ticket links, session details and the daily order of play on the tournament's official site.
   - q: What is the weather like and what should I wear?
@@ -42,7 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A centre court beside the runways
@@ -64,7 +64,7 @@ The tournament has a long history. The men's event began in 1993 and the women's
 
 ## Reaching Garhoud
 
-Getting there is simple because the venue is so central. The closest Dubai Metro station is **GGICO** on the Red Line, and the club is a short taxi ride from there. Many fans skip the Metro and take a taxi or ride-hailing car straight to the Aviation Club gate. Downtown and Deira are both a short drive away.
+Getting there is simple because the venue is so central. The closest Dubai Metro station is **Al Garhoud** (formerly GGICO) on the Red Line, and the club is a short taxi ride from there. Many fans skip the Metro and take a taxi or ride-hailing car straight to the Aviation Club gate. Downtown and Deira are both a short drive away.
 
 Visitors often stay close to the venue:
 

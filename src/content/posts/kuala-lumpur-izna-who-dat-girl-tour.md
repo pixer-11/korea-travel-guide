@@ -34,7 +34,7 @@ faq:
   - q: Where are tickets for izna at Zepp Kuala Lumpur sold?
     a: Zepp Kuala Lumpur's events calendar has a page for the show that names its ticketing partner and the seating or standing zones. Unofficial resale is risky, and fake tickets do circulate around popular K-pop dates.
   - q: What kind of venue is Zepp Kuala Lumpur?
-    a: It is a mid-sized live house in Japan's Zepp chain. It has a flat main floor in front of a high stage and a raised area at the back, so it is much closer and smaller than an arena like Axiata Arena in Bukit Jalil.
+    a: It is a mid-sized live house in Japan's Zepp chain. It has a flat main floor in front of a high stage and a raised area at the back, so it is much closer and smaller than an arena like Unifi Arena (formerly Axiata Arena) in Bukit Jalil.
   - q: How does entry work for standing tickets?
     a: At K-pop shows like this, standing tickets usually carry a queue number, and staff let fans in by number block. Fans line up outside by their range and wait for it to be called.
   - q: What is the weather like in Kuala Lumpur in early December?
@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-01'
 ---
 
 ## A question mark on the poster
@@ -60,7 +61,7 @@ Southeast Asian fans have followed survival-show groups like this closely for ye
 
 Zepp is a Japanese chain of mid-sized concert halls. Every one is built for the same job: a flat main floor in front of a high stage, a raised area at the back, and sound rigged for loud amplified shows. Kuala Lumpur's hall follows the same plan.
 
-The scale is the point. Big K-pop tours usually play Axiata Arena in Bukit Jalil. A Zepp night puts you close enough to see faces without the screens. If your ticket is for the standing floor, the back of the hall is never far from the barrier.
+The scale is the point. Big K-pop tours usually play Unifi Arena (formerly Axiata Arena) in Bukit Jalil. A Zepp night puts you close enough to see faces without the screens. If your ticket is for the standing floor, the back of the hall is never far from the barrier.
 
 ## Where the tickets live
 

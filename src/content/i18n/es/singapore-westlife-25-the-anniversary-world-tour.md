@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-westlife-25-the-anniversary-world-tour
-srcHash: 'b882e4abd86c'
+srcHash: '4151f6d9675d'
 title: 'Westlife 25: The Anniversary World Tour en Singapur: fechas, entradas y recinto'
 description: 'Westlife 25: The Anniversary World Tour tiene en Singapur las fechas del 16, 17 y 18 de enero de 2027. Las entradas corresponden a las tres noches en el Singapore Indoor Stadium, situado en Kallang.'
 quickAnswer: 'Las fechas de Westlife 25: The Anniversary World Tour en Singapur son el 16, el 17 y el 18 de enero de 2027. Las entradas corresponden a las tres noches en el Singapore Indoor Stadium, en Kallang. La tercera noche se sumó después de las dos primeras. La estación Stadium de la línea Circle (Circle Line) del MRT da servicio al recinto. En su web oficial, el organizador publica los enlaces de venta y los horarios de los conciertos.'
 faq:
   - q: '¿Cuándo y dónde actúa Westlife en Singapur con Westlife 25: The Anniversary World Tour?'
-    a: En Singapur, las fechas son el 16, el 17 y el 18 de enero de 2027. Las tres noches tienen como escenario el Singapore Indoor Stadium, en Kallang, que forma parte del complejo Singapore Sports Hub.
+    a: En Singapur, las fechas son el 16, el 17 y el 18 de enero de 2027. Las tres noches tienen como escenario el Singapore Indoor Stadium, en Kallang, que forma parte del complejo The Kallang (antes Singapore Sports Hub).
   - q: ¿Cómo se llega en MRT al Singapore Indoor Stadium?
     a: La parada habitual es la estación Stadium de la línea Circle (Circle Line), desde la que un recorrido señalizado atraviesa el Sports Hub. La otra opción frecuente es la estación Kallang, en la línea Este-Oeste (East-West Line). Desde allí hay que caminar más junto al río, pero después del concierto sus andenes están más tranquilos.
   - q: ¿Dónde se publican las entradas y los horarios?
@@ -47,7 +47,7 @@ La grada superior tiene mucha pendiente, algo que favorece la visibilidad, ya qu
 
 ## Cómo llegar al Singapore Indoor Stadium
 
-Obra del arquitecto japonés Kenzo Tange, el estadio es un edificio bajo con una cubierta inclinada que recuerda a una pagoda, y se inauguró en 1989. Se alza a orillas de la bahía de Kallang, dentro del Singapore Sports Hub, junto al Estadio Nacional (National Stadium), mucho más grande.
+Obra del arquitecto japonés Kenzo Tange, el estadio es un edificio bajo con una cubierta inclinada que recuerda a una pagoda, y se inauguró en 1989. Se alza a orillas de la bahía de Kallang, dentro de The Kallang (antes Singapore Sports Hub), junto al Estadio Nacional (National Stadium), mucho más grande.
 
 Lo habitual es llegar por la estación Stadium de la línea Circle (Circle Line) del MRT, desde la que un recorrido señalizado atraviesa el Sports Hub. La otra opción frecuente es la estación Kallang, en la línea Este-Oeste (East-West Line), aunque desde allí el paseo junto al río es más largo. Los taxis y los coches de VTC utilizan los puntos de recogida repartidos por el Sports Hub, y la web del recinto indica dónde dejan a los pasajeros.
 

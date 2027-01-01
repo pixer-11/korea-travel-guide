@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-my-chemical-romance-south-east-asia-tour
-srcHash: 'fc30c58ee1f9'
+srcHash: '70e83e6e6713'
 title: 'My Chemical Romance en Kuala Lumpur (South East Asia Tour): fechas, entradas y recinto'
 description: La gira South East Asia Tour de My Chemical Romance tenía dos fechas en Kuala Lumpur, el 19 y el 20 de noviembre de 2026, en el Estadio Nacional TM de Bukit Jalil.
 quickAnswer: 'La gira South East Asia Tour de My Chemical Romance contaba con dos fechas en Kuala Lumpur: el 19 y el 20 de noviembre de 2026, en el Estadio Nacional TM (TM National Stadium) de Bukit Jalil. Se anunciaron como los primeros conciertos de la banda en Malasia desde 2007, y las entradas compradas para las fechas originales de abril seguían siendo válidas en noviembre. Al estadio se llegaba en LRT hasta la estación de Bukit Jalil.'
@@ -26,7 +26,7 @@ En un principio los conciertos iban a celebrarse en abril, pero se trasladaron a
 
 ## Cómo llegar: Estadio Nacional TM, Bukit Jalil
 
-El recinto es el estadio nacional de Malasia (TM National Stadium). Se encuentra en el complejo deportivo de Bukit Jalil, a unos 20 minutos en tren al sur del centro de Kuala Lumpur. Es el mayor estadio del Sudeste Asiático: un gran cuenco de acero y hormigón con una cubierta que se extiende sobre las gradas. Justo al lado se alza el Axiata Arena, el pabellón cubierto.
+El recinto es el estadio nacional de Malasia (TM National Stadium). Se encuentra en el complejo deportivo de Bukit Jalil, a unos 20 minutos en tren al sur del centro de Kuala Lumpur. Es el mayor estadio del Sudeste Asiático: un gran cuenco de acero y hormigón con una cubierta que se extiende sobre las gradas. Justo al lado se alza el Unifi Arena (antes Axiata Arena), el pabellón cubierto.
 
 El tren es la opción más cómoda. Este es el trayecto:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-the-weeknd-after-hours-til-dawn-hurry-up-tomorrow-tour
-srcHash: 'afc5a1be72ed'
+srcHash: 'c3cffb8e1b53'
 title: 'The Weeknd en Singapur - Gira After Hours Til Dawn/Hurry Up Tomorrow: lo que había que saber'
 description: La gira After Hours Til Dawn/Hurry Up Tomorrow de The Weeknd estaba prevista para el National Stadium de Singapur el 25 de septiembre de 2026, con Creepy Nuts como telonero.
 quickAnswer: La gira After Hours Til Dawn/Hurry Up Tomorrow de The Weeknd tenía previsto pasar por el National Stadium de Singapur el 25 de septiembre de 2026, con el dúo japonés de hip-hop Creepy Nuts como telonero. El show se anunciaba como un repaso a toda su carrera, con temas de Starboy, After Hours, Dawn FM y Hurry Up Tomorrow, montado en uno de los recintos más grandes de la región. Las entradas se vendían a través de Ticketmaster Singapore y de la página del promotor, y el National Stadium se encuentra justo encima de la estación Stadium del MRT, en la Circle Line.
@@ -26,7 +26,7 @@ La producción estaba pensada para reforzar esa atmósfera: iluminación intensa
 
 ## Cómo llegar
 
-El National Stadium se encuentra dentro del Singapore Sports Hub, en Kallang, a poca distancia a pie de la estación Stadium del MRT, en la Circle Line. Esta estación conecta prácticamente de forma directa con la explanada del Sports Hub, lo que la convertía en la forma más sencilla de entrar y salir en una noche en la que decenas de miles de personas se marchaban al mismo tiempo.
+El National Stadium se encuentra dentro de The Kallang (antes Singapore Sports Hub), a poca distancia a pie de la estación Stadium del MRT, en la Circle Line. Esta estación conecta prácticamente de forma directa con la explanada del Sports Hub, lo que la convertía en la forma más sencilla de entrar y salir en una noche en la que decenas de miles de personas se marchaban al mismo tiempo.
 
 Desde el centro de la ciudad o desde Marina Bay, el trayecto por la Circle Line es directo y evita la congestión vial que suele formarse alrededor de Nicoll Highway y Stadium Boulevard antes de la apertura de puertas.
 

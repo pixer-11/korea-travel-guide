@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-pgl-major-singapore-2026-playoffs-counter-strike-2
-srcHash: 'b3935472ea2c'
+srcHash: '6e439ba7ce4d'
 title: 'Fase final del PGL Major Singapore 2026 (Counter-Strike 2): fechas, entradas y sede (Singapur)'
 description: La fase final del PGL Major Singapore 2026 de Counter-Strike 2 estaba programada del 10 al 13 de diciembre de 2026 en el Singapore Indoor Stadium, en el barrio de Kallang.
-quickAnswer: La fase final del PGL Major Singapore 2026 de Counter-Strike 2 estaba programada del 10 al 13 de diciembre de 2026 en el Singapore Indoor Stadium, en Kallang. El pabellón forma parte del complejo Singapore Sports Hub, y la estación más cercana es Stadium, en la línea Circle del MRT. Las entradas se vendían a través de la plataforma oficial con la que trabaja PGL.
+quickAnswer: La fase final del PGL Major Singapore 2026 de Counter-Strike 2 estaba programada del 10 al 13 de diciembre de 2026 en el Singapore Indoor Stadium, en Kallang. El pabellón forma parte del complejo The Kallang (antes Singapore Sports Hub), y la estación más cercana es Stadium, en la línea Circle del MRT. Las entradas se vendían a través de la plataforma oficial con la que trabaja PGL.
 faq:
   - q: ¿Qué fechas y qué sede se anunciaron para la fase final del PGL Major Singapore 2026?
-    a: Estaba programada del 10 al 13 de diciembre de 2026 en el Singapore Indoor Stadium, dentro del complejo Singapore Sports Hub, en Kallang.
+    a: Estaba programada del 10 al 13 de diciembre de 2026 en el Singapore Indoor Stadium, dentro del complejo The Kallang (antes Singapore Sports Hub).
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
     a: La más cercana es Stadium (CC6), en la línea Circle, a un breve paseo a cubierto. La estación Kallang (EW10), en la línea East-West, queda más lejos a pie, pero resulta práctica desde el centro de la ciudad o desde el aeropuerto.
   - q: ¿Cómo se compraban las entradas?

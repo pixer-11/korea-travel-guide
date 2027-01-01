@@ -38,12 +38,13 @@ faq:
   - q: When is Westlife playing Auckland?
     a: The Auckland show is in November 2026. The tour's official site and Spark Arena's events page list the exact date alongside the official ticket links.
   - q: How do I get to Spark Arena by public transport?
-    a: Take any train to the Britomart hub downtown, or a ferry to the Downtown Ferry Terminal beside it, then walk east along Quay Street to Quay Park. The walk takes about ten minutes. AT HOP cards and contactless bank cards work on buses, trains and ferries.
+    a: Take a train to the Britomart hub downtown, or a ferry to the Downtown Ferry Terminal beside it, then walk east along Quay Street to Quay Park. The walk takes about ten minutes. AT HOP cards and contactless bank cards work on buses, trains and ferries.
   - q: Is parking easy at Spark Arena?
     a: Parking in central Auckland is limited, and traffic around Quay Park gets heavy on big concert nights. Many fans park further out or take the train, which is quicker to get away from at the end of the night.
   - q: Where can I eat before the show?
     a: The Britomart precinct and the Commercial Bay food hall are right on the walk from the train to the arena. Viaduct Harbour and Wynyard Quarter, about twenty minutes' walk west, have waterfront bars and seafood restaurants for afterwards.
 aiGenerated: true
+updatedDate: '2027-01-01'
 ---
 
 ## Twenty-five years of standing up on cue
@@ -64,7 +65,7 @@ The floor is the place for people who want to be close. The raised tiers give yo
 
 Train is the easy answer. The arena is roughly a ten-minute walk from the city's central rail and ferry hub at Britomart. Follow the waterfront east along Quay Street and turn up toward Quay Park.
 
-- **Train:** every suburban line ends at the Britomart hub downtown. Walk east from there.
+- **Train:** East West and South City line trains stop at Waitematā (Britomart) station downtown. Walk east from there.
 - **Ferry:** services from Devonport, Waiheke and the North Shore come into the Downtown Ferry Terminal, next to Britomart.
 - **Bus:** many city routes stop along Customs Street and Quay Street, within walking distance.
 - **Car:** central parking is limited and traffic thickens before big arena shows. Many fans park further out and ride the train in.

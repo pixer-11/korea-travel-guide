@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: dubai-dubai-duty-free-tennis-championships
-srcHash: 'da961dda3a9e'
+srcHash: 'ff54867be46e'
 title: 'Dubai Duty Free Tennis Championships: fechas, entradas y sede (Dubái)'
 description: Las fechas de los Dubai Duty Free Tennis Championships son del 14 al 27 de febrero de 2027, en el Dubai Tennis Stadium de Al Garhoud (Dubái). En esas dos semanas se disputan un torneo femenino WTA 1000 y otro masculino ATP 500.
-quickAnswer: Las fechas de los Dubai Duty Free Tennis Championships son del 14 al 27 de febrero de 2027, en el Dubai Tennis Stadium de Al Garhoud (Dubái). A lo largo de esas dos semanas se disputan un torneo femenino WTA 1000 y otro masculino ATP 500. En la web oficial del torneo, el organizador publica las fechas, el orden de juego y los enlaces para la compra de entradas. El estadio se encuentra dentro del Aviation Club, junto al Aeropuerto Internacional de Dubái, y la parada de metro más próxima es GGICO, en la Línea Roja.
+quickAnswer: Las fechas de los Dubai Duty Free Tennis Championships son del 14 al 27 de febrero de 2027, en el Dubai Tennis Stadium de Al Garhoud (Dubái). A lo largo de esas dos semanas se disputan un torneo femenino WTA 1000 y otro masculino ATP 500. En la web oficial del torneo, el organizador publica las fechas, el orden de juego y los enlaces para la compra de entradas. El estadio se encuentra dentro del Aviation Club, junto al Aeropuerto Internacional de Dubái, y la parada de metro más próxima es Al Garhoud, en la Línea Roja.
 faq:
   - q: ¿Cuáles son las fechas de los Dubai Duty Free Tennis Championships de 2027?
     a: Las fechas de los cuadros principales son del 14 al 27 de febrero de 2027. La fase previa femenina es el 12 y el 13 de febrero y la masculina, el 20 y el 21 de febrero. Para asistir a la fase previa se necesita un pase de día que se obtiene mediante registro. Por tradición, la primera semana corresponde al torneo femenino WTA 1000 y la segunda, al masculino ATP 500.
   - q: ¿Dónde se juega el torneo?
     a: En el Dubai Tennis Stadium, situado dentro del Aviation Club de Al Garhoud, justo al lado del Aeropuerto Internacional de Dubái.
   - q: ¿Cómo se llega al Dubai Tennis Stadium en transporte público?
-    a: La estación del Metro de Dubái más cercana es GGICO, en la Línea Roja; desde allí, el club queda a un breve trayecto en taxi. Muchos visitantes prefieren ir en taxi o en un coche de aplicación de transporte directamente hasta la puerta del Aviation Club.
+    a: La estación del Metro de Dubái más cercana es Al Garhoud (antes GGICO), en la Línea Roja; desde allí, el club queda a un breve trayecto en taxi. Muchos visitantes prefieren ir en taxi o en un coche de aplicación de transporte directamente hasta la puerta del Aviation Club.
   - q: ¿Dónde se publican las entradas y el orden de juego?
     a: Dubai Duty Free, la entidad organizadora, publica en la web oficial del torneo los enlaces de venta de entradas, la información de cada sesión y el orden de juego diario.
   - q: ¿Qué tiempo hace y qué ropa conviene llevar?
@@ -37,7 +37,7 @@ El torneo cuenta con una larga trayectoria. La prueba masculina nació en 1993 y
 
 ## Cómo llegar a Garhoud
 
-Al tratarse de un recinto tan céntrico, el acceso resulta sencillo. La estación del Metro de Dubái más cercana es **GGICO**, en la Línea Roja, y desde allí basta un breve trayecto en taxi para llegar al club. Muchos aficionados prescinden del metro y van en taxi o en un coche de aplicación de transporte directamente hasta la puerta del Aviation Club. Tanto el centro (Downtown) como Deira quedan a pocos minutos en coche.
+Al tratarse de un recinto tan céntrico, el acceso resulta sencillo. La estación del Metro de Dubái más cercana es **Al Garhoud** (antes GGICO), en la Línea Roja, y desde allí basta un breve trayecto en taxi para llegar al club. Muchos aficionados prescinden del metro y van en taxi o en un coche de aplicación de transporte directamente hasta la puerta del Aviation Club. Tanto el centro (Downtown) como Deira quedan a pocos minutos en coche.
 
 Los visitantes suelen alojarse cerca del estadio:
 

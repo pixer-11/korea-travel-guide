@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-jason-mraz-bangkok-2026
-srcHash: 'e478207ef493'
+srcHash: 'ef7d70ca3554'
 title: 'Jason Mraz en Bangkok 2026: fecha, entradas y recinto'
 description: El concierto de Jason Mraz en Bangkok, con banda completa, tenía fecha anunciada el 29 de octubre de 2026 en el BITEC Live de Bang Na.
 quickAnswer: La fecha anunciada para el concierto de Jason Mraz en Bangkok era el jueves 29 de octubre de 2026, en el BITEC Live del barrio de Bang Na, y el músico iba a actuar con banda completa. Según el anuncio, se trataba de su quinta visita a la ciudad y formaba parte de su regreso a Asia. Al BITEC se llega por la línea Sukhumvit del BTS, en la estación de Bang Na, una opción más rápida que el taxi.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde tocaba Jason Mraz en Bangkok en 2026?
     a: La fecha anunciada era el jueves 29 de octubre de 2026, en el BITEC Live de Bang Na, en Bangkok.
   - q: ¿Cómo se llega al BITEC Live?
-    a: Al BITEC Live da servicio la estación de Bang Na (E14), en la línea Sukhumvit del BTS. Una pasarela cubierta une la estación con el complejo BITEC. Los jueves por la tarde el taxi resulta lento, porque el tráfico en Sukhumvit y en la avenida Bang Na-Trat es muy denso.
+    a: Al BITEC Live da servicio la estación de Bang Na (E13), en la línea Sukhumvit del BTS. Una pasarela cubierta une la estación con el complejo BITEC. Los jueves por la tarde el taxi resulta lento, porque el tráfico en Sukhumvit y en la avenida Bang Na-Trat es muy denso.
   - q: ¿Era un concierto acústico en solitario?
     a: No. Se anunció con banda completa, dentro de su regreso a Asia y como su quinta visita a Bangkok.
   - q: ¿Dónde se compraban las entradas?
@@ -26,7 +26,7 @@ El cantante tiene en Tailandia un público muy fiel. Desde hace años, «I'm You
 
 ## Cómo llegar al BITEC, en Bang Na
 
-El recinto forma parte del complejo de exposiciones BITEC, situado en la avenida Bang Na-Trat, al sureste del centro de Sukhumvit. La forma más sencilla de llegar es tomar la línea Sukhumvit del BTS hasta la **estación de Bang Na (E14)**. Desde allí, una pasarela elevada y cubierta desemboca directamente en el complejo, sin necesidad de pisar la calle.
+El recinto forma parte del complejo de exposiciones BITEC, situado en la avenida Bang Na-Trat, al sureste del centro de Sukhumvit. La forma más sencilla de llegar es tomar la línea Sukhumvit del BTS hasta la **estación de Bang Na (E13)**. Desde allí, una pasarela elevada y cubierta desemboca directamente en el complejo, sin necesidad de pisar la calle.
 
 Los jueves por la tarde, Sukhumvit vive su hora punta. Las calles de los alrededores de Bang Na se colapsan, y un trayecto que el tren cubre en pocos minutos puede llevar una hora en coche. Además, a finales de octubre aún coletea la temporada de lluvias: la pasarela cubierta protege del agua, cosa que no ocurre en las colas de taxis y vehículos con conductor.
 

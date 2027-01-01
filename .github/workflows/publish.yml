@@ -601,6 +601,13 @@ jobs:
             # the page shows its prose — so it must not fail the publish.
             node scripts/build-essentials-facts.mjs || echo "필수정보 카드 추출 실패 — 해당 나라는 본문으로 표시됩니다."
           fi
+          # A country translation that failed (a refused or cut-off reply) was asked
+          # for again only by the next MONTHLY refresh, because the call above runs
+          # only on the day a country is missing altogether: until then the page
+          # showed English to /ko /ja /es /zh readers (found 2027-01-01). Asking
+          # here every day costs nothing while all the files are up to date, and a
+          # few cents for one that keeps failing.
+          node scripts/translate-essentials.mjs || echo "::warning::나라 글 번역 재시도 실패 — 내일 다시 시도합니다."
           # A language whose cards failed is stored as null and, until now, was
           # retried only by the monthly refresh: Macau's ko/ja/es/zh cards failed
           # on its first day (2026-10-06, a model hiccup — the rerun was clean)

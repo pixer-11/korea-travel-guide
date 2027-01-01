@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2027-01-01'
 ---
 
 ## One night on Mahuhu Crescent
@@ -66,7 +67,7 @@ Ticket links sit with the tour promoter and on Spark Arena's own events listing.
 
 The arena is in Quay Park, between the Britomart precinct and Parnell. From Waitematā station, also called Britomart, the walk east along Quay Street and up Mahuhu Crescent takes about 10–15 minutes.
 
-- **Train:** Waitematā (Britomart) is the hub for every Auckland rail line
+- **Train:** East West and South City line trains stop at Waitematā (Britomart)
 - **Bus and ferry:** both terminate a short walk away on Quay Street and at the Downtown Ferry Terminal
 - **Car:** parking around Quay Park is limited, so most concertgoers come by public transport
 - **Ride-share:** pick-up points clog after the encore, and many people walk toward Britomart and order a car from there

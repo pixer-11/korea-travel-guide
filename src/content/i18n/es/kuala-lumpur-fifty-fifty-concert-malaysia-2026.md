@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-fifty-fifty-concert-malaysia-2026
-srcHash: '777a152a1ecd'
+srcHash: 'f0578383d23f'
 title: 'Concierto de FIFTY FIFTY en Malasia 2026: fecha, entradas y recinto (Kuala Lumpur)'
 description: El concierto de FIFTY FIFTY en Malasia de 2026 tiene fecha el 9 de diciembre de 2026 en Zepp Kuala Lumpur, la sala de música en directo de Bukit Bintang City Centre (BBCC), en pleno centro de Kuala Lumpur.
 quickAnswer: El concierto de FIFTY FIFTY en Malasia de 2026 tiene fecha el 9 de diciembre de 2026 en Zepp Kuala Lumpur, la sala de música en directo de Bukit Bintang City Centre (BBCC), en pleno centro de Kuala Lumpur. La parada ferroviaria más cercana es la estación de Hang Tuah, con servicio de LRT y del KL Monorail. Las categorías de entradas y la distribución de las localidades corren a cargo del organizador del concierto.
@@ -32,7 +32,7 @@ Zepp es una cadena japonesa de salas de música en directo. Su sede de Kuala Lum
 
 Esta distribución tiene su importancia. En la pista, el público está de pie y hombro con hombro, lo bastante cerca como para seguir las coreografías sin depender de las pantallas. Desde el nivel superior, en cambio, se disfruta de una vista limpia y completa de las formaciones, ideal para quien prefiere grabar los pasajes de baile como recuerdo antes que pelear por un hueco.
 
-En comparación con el Axiata Arena o el Stadium Merdeka, se trata de un espacio reducido. Incluso desde las últimas filas el escenario se percibe cercano.
+En comparación con el Unifi Arena (antes Axiata Arena) o el Stadium Merdeka, se trata de un espacio reducido. Incluso desde las últimas filas el escenario se percibe cercano.
 
 ## Cómo llegar a BBCC en tren
 

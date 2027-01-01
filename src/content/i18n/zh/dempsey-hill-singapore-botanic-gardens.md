@@ -11,7 +11,7 @@ faq:
   - q: 什么时候游客最少？
     a: 工作日和周末在早上7点到8点和晚上9点到11点之间都最为平静；周末上午9点到晚上8点是人流高峰期，建议尽量避开。
   - q: 如何乘坐公共交通前往？
-    a: 去东陵门（Tanglin Gate），乘坐地铁汤申–东海岸线（Thomson–East Coast Line）到纳皮尔站（Napier station）；去武吉知马（Bukit Timah）一端，则乘坐地铁环线（Circle Line）到植物园站（Botanic Gardens station）。
+    a: 去东陵门（Tanglin Gate），乘坐地铁汤申–东海岸线（Thomson–East Coast Line）到纳比雅站（Napier station）；去武吉知马（Bukit Timah）一端，则乘坐地铁环线（Circle Line）到植物园站（Botanic Gardens station）。
   - q: 入场是免费的吗？
     a: 是的，主园区每日凌晨5点至午夜均可免费入场。只有园内的国家胡姬花园（National Orchid Garden）需要收取门票费用——出发前请查询最新票价。
   - q: 游玩之后附近有哪里可以吃饭？
@@ -36,9 +36,9 @@ faq:
 
 ## 交通方式
 
-植物园紧邻登布西山（Dempsey Hill），因此很适合把两处安排在同一次出行中。去东陵门（Tanglin Gate），乘坐地铁汤申–东海岸线（Thomson–East Coast Line）到纳皮尔站（Napier MRT station）。地铁环线（Circle Line）的植物园站（Botanic Gardens MRT station）位于植物园靠近武吉知马（Bukit Timah）的一端。
+植物园紧邻登布西山（Dempsey Hill），因此很适合把两处安排在同一次出行中。去东陵门（Tanglin Gate），乘坐地铁汤申–东海岸线（Thomson–East Coast Line）到纳比雅站（Napier MRT station）。地铁环线（Circle Line）的植物园站（Botanic Gardens MRT station）位于植物园靠近武吉知马（Bukit Timah）的一端。
 
-如果你是从登布西山（Dempsey Hill）出发，沿纳皮尔路（Napier Road）步行约10分钟即可到达纳森门（Nassim Gate）或东陵门（Tanglin Gate），路程平坦好走。植物园设有多个入口——东陵门（Tanglin）、纳森门（Nassim）、武吉知马门（Bukit Timah）、克鲁尼门（Cluny）——建议提前确认哪个入口离你的目的地最近。
+如果你是从登布西山（Dempsey Hill）出发，沿纳比雅路（Napier Road）步行约10分钟即可到达纳森门（Nassim Gate）或东陵门（Tanglin Gate），路程平坦好走。植物园设有多个入口——东陵门（Tanglin）、纳森门（Nassim）、武吉知马门（Bukit Timah）、克鲁尼门（Cluny）——建议提前确认哪个入口离你的目的地最近。
 
 ## 最佳游览时间
 

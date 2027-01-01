@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-westlife-25-the-anniversary-world-tour
-srcHash: '7bfd1f216800'
+srcHash: '83e42041f861'
 title: 西城男孩25周年纪念世界巡演奥克兰站：日期、门票与场馆
 description: '西城男孩“Westlife 25: The Anniversary World Tour”周年纪念世界巡演奥克兰站在2026年11月登陆Spark Arena，门票通过巡演官方及场馆官方渠道发售。'
 quickAnswer: '西城男孩“Westlife 25: The Anniversary World Tour”周年纪念世界巡演奥克兰站在2026年11月举行，场地为Spark Arena，门票通过巡演官方及场馆官方渠道发售。场馆位于市中心东缘的Quay Park片区，从布里托马特（Britomart）火车站兼渡轮枢纽步行过去不远，所以大多数歌迷干脆不开车。'
@@ -11,7 +11,7 @@ faq:
   - q: 西城男孩奥克兰站是什么时候？
     a: 奥克兰场的日期在2026年11月。具体日期和官方购票链接都列在巡演官网及Spark Arena的活动页面上。
   - q: 乘公共交通怎么去Spark Arena？
-    a: 可以乘任意一趟火车到市中心的布里托马特枢纽，或者坐渡轮到旁边的市中心渡轮码头（Downtown Ferry Terminal），然后沿码头街（Quay Street）向东步行至Quay Park，全程约十分钟。公交、火车和渡轮都能使用AT HOP卡或非接触式银行卡付费。
+    a: 可以乘火车到市中心的布里托马特枢纽，或者坐渡轮到旁边的市中心渡轮码头（Downtown Ferry Terminal），然后沿码头街（Quay Street）向东步行至Quay Park，全程约十分钟。公交、火车和渡轮都能使用AT HOP卡或非接触式银行卡付费。
   - q: Spark Arena附近停车方便吗？
     a: 奥克兰市中心车位有限。遇上大型演唱会，Quay Park一带的交通十分拥堵。不少歌迷会把车停在离市中心较远的地方，或者直接坐火车，散场后离开也更快。
   - q: 演出前可以去哪里吃饭？
@@ -36,7 +36,7 @@ faq:
 
 坐火车最省心。布里托马特是全市铁路和渡轮的中心枢纽，从那里步行到场馆约十分钟：沿码头街顺着海滨往东走，再拐向Quay Park即可。
 
-- **火车**：所有市郊线路的终点都是市中心的布里托马特枢纽，出站后向东步行即可。
+- **火车**：东西线和南城线列车停靠市中心的怀特马塔站（原布里托马特站），出站后向东步行即可。
 - **渡轮**：从德文港（Devonport）、激流岛（Waiheke）和北岸（North Shore）出发的渡轮都停靠布里托马特旁边的市中心渡轮码头。
 - **公交**：许多市区线路在海关街（Customs Street）和码头街沿线设站，步行即可抵达场馆。
 - **自驾**：市中心车位有限，大型演出开场前路上会越来越堵。不少歌迷把车停在外围，再换乘火车进城。

@@ -21,7 +21,7 @@ tags:
 quickAnswer: wave to earth - the pisces tour was set for November 20, 2026, at the Singapore Indoor Stadium in Kallang, with tickets sold through the tour's promoter. The closest train stop is Stadium MRT on the Circle Line (CC6), a short covered walk from the arena doors.
 faq:
   - q: When and where is wave to earth's pisces tour in Singapore?
-    a: The show was set for November 20, 2026, at the Singapore Indoor Stadium in Kallang. The arena sits inside the Singapore Sports Hub, next to the National Stadium.
+    a: The show was set for November 20, 2026, at the Singapore Indoor Stadium in Kallang. The arena sits inside The Kallang (formerly the Singapore Sports Hub), next to the National Stadium.
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
     a: Stadium MRT (CC6) on the Circle Line is the nearest, linked to the Sports Hub by covered walkways. Mountbatten (CC7) and Kallang (EW10, East-West Line) are both within walking distance, and their queues often move faster after big shows.
   - q: Where are tickets sold for the Singapore date?
@@ -40,6 +40,7 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2027-01-01'
 ---
 ## One night in Kallang
 
@@ -61,7 +62,7 @@ The ticket categories and floor plan for this date came from the tour promoter, 
 
 ## Getting to the Sports Hub
 
-The arena sits inside the Singapore Sports Hub, next to the National Stadium. Public transport is the easy way in.
+The arena sits inside The Kallang (formerly the Singapore Sports Hub), next to the National Stadium. Public transport is the easy way in.
 
 - **Stadium MRT (CC6, Circle Line):** the nearest station. Covered walkways lead from the exit to the Sports Hub, which matters in November.
 - **Mountbatten MRT (CC7):** one stop east, a slightly longer walk.

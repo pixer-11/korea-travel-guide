@@ -22,7 +22,7 @@ tags:
 quickAnswer: MAMAMOO's Singapore show was set for the Singapore Indoor Stadium on 31 July 2026. The arena sits in Kallang, reachable by MRT at Stadium or Kallang station, and it is the venue that regularly draws K-pop audiences from across Southeast Asia.
 faq:
   - q: Where exactly is the concert held?
-    a: The Singapore Indoor Stadium at 2 Stadium Walk, part of the Singapore Sports Hub in Kallang. Nearest MRT stations are Stadium (Circle Line) and Kallang (East-West Line).
+    a: The Singapore Indoor Stadium at 2 Stadium Walk, part of The Kallang (formerly the Singapore Sports Hub). Nearest MRT stations are Stadium (Circle Line) and Kallang (East-West Line).
   - q: Is 31 July 2026 confirmed?
     a: That was the date announced for this show at the Singapore Indoor Stadium, and it was the date carried in the tour listings.
   - q: How do I buy tickets?
@@ -37,6 +37,7 @@ eventRecurring: false
 eventOrganizer:
   name: CK Star Entertainment
   url: https://ckstarentertainment.com/
+updatedDate: '2027-01-01'
 ---
 ## Why this show mattered
 
@@ -46,7 +47,7 @@ Fans travel in from Malaysia, Indonesia, Thailand, and beyond for shows at this 
 
 ## Getting there
 
-The Singapore Indoor Stadium sits in the Kallang area at 2 Stadium Walk, part of the Singapore Sports Hub. The most straightforward public transport option is the MRT: Stadium station on the Circle Line puts you within a short, well-signed walk of the arena, and Kallang station on the East-West Line is a slightly longer but still walkable alternative when Stadium is congested post-show.
+The Singapore Indoor Stadium sits in the Kallang area at 2 Stadium Walk, part of The Kallang (formerly the Singapore Sports Hub). The most straightforward public transport option is the MRT: Stadium station on the Circle Line puts you within a short, well-signed walk of the arena, and Kallang station on the East-West Line is a slightly longer but still walkable alternative when Stadium is congested post-show.
 
 On concert nights, the Sports Hub precinct is busy with crowd-control barriers and staggered exits, and the walk from the station takes longer than usual. For taxis and ride-hail apps, the Sports Hub has designated pickup and drop-off zones, since roads closest to the stadium are often restricted for arena events. Driving is possible via the on-site OCBC Square multi-storey car park, though it tends to fill up fast on show nights.
 

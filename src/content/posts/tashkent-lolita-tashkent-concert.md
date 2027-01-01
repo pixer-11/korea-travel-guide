@@ -29,7 +29,7 @@ faq:
   - q: When is the Lolita concert in Tashkent?
     a: Lolita performs in Tashkent on Monday, December 7, 2026. The organiser publishes the start time alongside the ticket links.
   - q: Where is the concert held?
-    a: The organiser and its ticket sellers publish the hall. Large Russian-language pop concerts in Tashkent usually play the city's big indoor concert halls, such as the Palace of Friendship of Peoples near Bunyodkor metro station.
+    a: The organiser and its ticket sellers publish the hall. Large Russian-language pop concerts in Tashkent usually play the city's big indoor concert halls, such as the Palace of Friendship of Peoples near Xalqlar Do'stligi metro station.
   - q: Do I need to speak Russian to enjoy the show?
     a: No, but it helps. Lolita sings and talks to the audience in Russian, and much of the humour between songs is spoken. If you know her hits, the music carries the evening.
   - q: How do people usually pay for tickets in Tashkent?
@@ -39,6 +39,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-01'
 ---
 
 ## A Monday night with Lolita
@@ -61,7 +62,7 @@ Her solo hits include "Na Titanike" ("On the Titanic"), the dance-pop single tha
 
 The organiser publishes the hall and the ticket links for this concert, and local ticket sites carry the listing. This page gives the city and the date. It does not name the hall.
 
-For context, Russian touring acts in Tashkent most often play the city's large Soviet-era concert halls rather than open-air sites, which suits a December date. The Palace of Friendship of Peoples (Xalqlar Do'stligi Saroyi) near Bunyodkor metro station on the Chilonzor line has long been the default for big-name pop. Smaller theatres in the centre take more intimate shows.
+For context, Russian touring acts in Tashkent most often play the city's large Soviet-era concert halls rather than open-air sites, which suits a December date. The Palace of Friendship of Peoples (Xalqlar Do'stligi Saroyi) near Xalqlar Do'stligi metro station on the Chilonzor line has long been the default for big-name pop. Smaller theatres in the centre take more intimate shows.
 
 Whichever hall it is, seating in these venues is usually numbered and split into stalls and balcony tiers. The ticket shows the row and seat, and ushers at each door point you to your section.
 

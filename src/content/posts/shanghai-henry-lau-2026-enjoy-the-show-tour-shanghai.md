@@ -31,12 +31,12 @@ gallery:
 tags:
   - shanghai
   - event
-quickAnswer: Henry Lau 2026 Enjoy The Show Tour - Shanghai plays two nights, December 18 and 19, 2026, at Mercedes-Benz Arena (梅赛德斯-奔驰文化中心) in Pudong's Expo Park. Fans usually take Metro Line 13 to Mercedes-Benz Arena station or Line 8 to China Art Museum. Tickets for mainland concerts of this size are normally real-name, so the passport used at purchase is the one checked at the door.
+quickAnswer: Henry Lau 2026 Enjoy The Show Tour - Shanghai plays two nights, December 18 and 19, 2026, at Mercedes-Benz Arena (梅赛德斯-奔驰文化中心) in Pudong's Expo Park. The closest metro station is China Art Museum on Line 8. Tickets for mainland concerts of this size are normally real-name, so the passport used at purchase is the one checked at the door.
 faq:
   - q: When and where is Henry Lau's Shanghai concert in 2026?
     a: The ENJOY THE SHOW World Tour plays two nights, December 18 and 19, 2026, at Mercedes-Benz Arena (梅赛德斯-奔驰文化中心) in Expo Park, Pudong, Shanghai.
   - q: What is the nearest metro station to Mercedes-Benz Arena?
-    a: Line 13's Mercedes-Benz Arena station is the closest. Line 8's China Art Museum station is a slightly longer walk past the red former China Pavilion.
+    a: China Art Museum station on Line 8 is the closest. Expo Avenue station on Line 13 is a longer walk.
   - q: Do foreign fans need a passport for tickets?
     a: Arena concerts in mainland China usually use real-name ticketing, sold through platforms such as Damai and Maoyan. International visitors register with their passport and show the same passport at entry.
   - q: What is there to do near the arena before the show?
@@ -46,6 +46,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+updatedDate: '2027-01-01'
 ---
 
 ## Two December nights in a flying saucer
@@ -66,8 +67,8 @@ From the riverside promenade, the arena faces Puxi across the water. Next door, 
 
 Most concertgoers come by metro. Expo Park is in Pudong but well connected, and two lines get you close:
 
-- **Line 13, Mercedes-Benz Arena station** (梅赛德斯-奔驰文化中心站): the nearest stop, a short walk from the arena's main approach.
-- **Line 8, China Art Museum station** (中华艺术宫站): a slightly longer walk past the old China Pavilion, and handy for anyone coming from People's Square.
+- **Line 8, China Art Museum station** (中华艺术宫站): the nearest stop, and handy for anyone coming from People's Square.
+- **Line 13, Expo Avenue station** (世博大道站): a longer walk through the old Expo grounds.
 - **Taxi or DiDi**: the ride-hailing app many visitors use, with pick-up points around the Expo grounds.
 
 On a show night, the stations near the arena fill with fans heading in one direction. After the encore, thousands of people leave at once. Some walk a stop or two along the Expo boulevards before getting on a train or calling a car, which usually means a shorter wait.

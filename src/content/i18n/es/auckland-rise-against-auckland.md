@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: auckland-rise-against-auckland
-srcHash: '137278389ca0'
+srcHash: 'eb6e93ad727f'
 title: 'Rise Against en Auckland: fechas, entradas y recinto (Auckland)'
-description: Rise Against tenía previsto tocar en el Spark Arena, en Quay Park (Auckland), el martes 24 de noviembre de 2026. El recinto se encuentra a pocos minutos a pie al este de la estación de Britomart.
-quickAnswer: Rise Against tenía previsto tocar en el Spark Arena, en Quay Park (Auckland), el martes 24 de noviembre de 2026. El recinto se encuentra a pocos minutos a pie al este de la estación de Britomart. Las entradas para 2026 se vendían a través de los enlaces de venta del propio recinto, y era el Spark Arena quien fijaba los precios y las normas de acceso al concierto.
+description: Rise Against tenía previsto tocar en el Spark Arena, en Quay Park (Auckland), el martes 24 de noviembre de 2026. El recinto se encuentra a pocos minutos a pie al este de la estación de Waitematā (Britomart).
+quickAnswer: Rise Against tenía previsto tocar en el Spark Arena, en Quay Park (Auckland), el martes 24 de noviembre de 2026. El recinto se encuentra a pocos minutos a pie al este de la estación de Waitematā (Britomart). Las entradas para 2026 se vendían a través de los enlaces de venta del propio recinto, y era el Spark Arena quien fijaba los precios y las normas de acceso al concierto.
 faq:
   - q: ¿Cuándo y dónde tocaba Rise Against en Auckland?
     a: Rise Against tenía previsto tocar el martes 24 de noviembre de 2026 en el Spark Arena, situado en Mahuhu Crescent, dentro de Quay Park (Auckland).
   - q: ¿Cuál es la forma más sencilla de llegar al Spark Arena?
-    a: Lo más cómodo es ir en tren hasta el Britomart Transport Centre. Desde allí se llega al recinto caminando hacia el este por Quay Street, en unos diez o quince minutos. Los ferris del centro y muchas líneas de autobús urbano también paran a poca distancia a pie de Britomart.
+    a: Lo más cómodo es ir en tren hasta la estación de Waitematā (Britomart). Desde allí se llega al recinto caminando hacia el este por Quay Street, en unos diez o quince minutos. Los ferris del centro y muchas líneas de autobús urbano también paran a poca distancia a pie de Britomart.
   - q: ¿Dónde se encontraba la información sobre entradas y acceso al concierto?
     a: Las entradas se vendían a través de los enlaces de venta del Spark Arena. Era el propio recinto quien fijaba los precios, las normas sobre bolsos y las condiciones de accesibilidad del concierto.
   - q: ¿Qué canciones suele tocar Rise Against?
@@ -40,9 +40,9 @@ En la web del Spark Arena figuran el calendario de eventos del recinto, los enla
 
 ## Cómo llegar a Mahuhu Crescent
 
-La mayoría del público llega andando desde el centro de la ciudad. El principal nudo ferroviario de Auckland es el Britomart Transport Centre, y desde allí hay entre diez y quince minutos a pie hasta el recinto, en dirección este por Quay Street y luego cuesta arriba.
+La mayoría del público llega andando desde el centro de la ciudad. El principal nudo ferroviario de Auckland es la estación de Waitematā, el antiguo Britomart Transport Centre, y desde allí hay entre diez y quince minutos a pie hasta el recinto, en dirección este por Quay Street y luego cuesta arriba.
 
-- **En tren:** todas las líneas de cercanías terminan en Britomart, así que el tren es la opción más sencilla desde el oeste, el sur y el este.
+- **En tren:** los trenes de las líneas East West y South City paran en Waitematā, así que el tren es la opción más sencilla desde el oeste, el sur y el este.
 - **En ferri:** desde la Downtown Ferry Terminal, en Quay Street, salen barcos hacia Devonport, Waiheke y otros destinos de la bahía. La terminal está a pocos pasos de Britomart.
 - **En autobús:** muchas líneas urbanas paran en los alrededores de Britomart y en la parte baja de Queen Street.
 - **En coche:** las noches de concierto, los aparcamientos cercanos a Quay Park se llenan, y el tráfico de Quay Street se ralentiza en cuanto termina el espectáculo.

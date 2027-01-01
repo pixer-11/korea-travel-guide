@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-bigbang-japan-dome-tour
-srcHash: 'd0e02fc9cb00'
+srcHash: '7ce61075002a'
 title: 'BIGBANG Japan Dome Tour en Osaka: fechas, entradas y recinto'
 description: Dentro de su gira mundial, BIGBANG ofrece tres conciertos del BIGBANG Japan Dome Tour en Osaka, del 27 al 29 de noviembre de 2026.
 quickAnswer: Dentro de su gira mundial, BIGBANG ofrece tres conciertos del BIGBANG Japan Dome Tour en Osaka, del 27 al 29 de noviembre de 2026. El Kyocera Dome Osaka es el único estadio cubierto de la ciudad y ya acogió la escala de Osaka en anteriores giras de BIGBANG por los domos japoneses. En Japón, las entradas suelen adjudicarse por sorteo y se entregan en formato digital a través de una aplicación, y en el acceso se pide un documento de identidad. Al público acuden seguidores de todo Japón, de Corea y del resto de la región.
@@ -11,7 +11,7 @@ faq:
   - q: ¿En qué recinto es el concierto en el domo de Osaka?
     a: El único domo de Osaka es el Kyocera Dome Osaka, situado en Nishi-ku, que ya fue la parada de BIGBANG en la ciudad durante sus anteriores giras por los domos japoneses. En la web oficial del organizador figura el recinto de cada fecha.
   - q: ¿Cuál es la estación más cómoda para ir al Kyocera Dome Osaka?
-    a: La más cercana es Dome-mae Chiyozaki, en la línea Nagahori Tsurumi-ryokuchi del metro de Osaka. Osaka Dome-mae, en la línea Hanshin Namba, tiene trayecto directo hasta Namba. La estación JR Taisho, en la línea circular, queda unos minutos más lejos a pie, y Kujo, en la línea Chuo, es una opción más tranquila para volver.
+    a: La más cercana es Dome-mae Chiyozaki, en la línea Nagahori Tsurumi-ryokuchi del metro de Osaka. Dome-mae, en la línea Hanshin Namba, tiene trayecto directo hasta Namba. La estación JR Taisho, en la línea circular, queda unos minutos más lejos a pie, y Kujo, en la línea Chuo, es una opción más tranquila para volver.
   - q: ¿Hace falta documento de identidad para entrar a un concierto en un domo japonés?
     a: A menudo, sí. Los recintos japoneses cotejan con frecuencia un documento de identidad con fotografía con el nombre que figura en la entrada digital, de modo que pueden rechazarse las entradas compradas a nombre de otra persona. Los seguidores extranjeros suelen llevar el pasaporte.
   - q: ¿Dónde suelen alojarse los seguidores para los conciertos de Osaka?
@@ -33,7 +33,7 @@ En Osaka solo hay un domo: el Kyocera Dome Osaka. Es la cubierta plateada con fo
 Al estadio llegan varias líneas ferroviarias, algo muy útil cuando decenas de miles de personas salen a la vez:
 
 - **Estación Dome-mae Chiyozaki** (línea Nagahori Tsurumi-ryokuchi del metro de Osaka): es la más próxima y las puertas quedan a un breve paseo.
-- **Estación Osaka Dome-mae** (línea Hanshin Namba): ofrece trayecto directo hasta Namba y Kobe-Sannomiya.
+- **Estación Dome-mae** (línea Hanshin Namba): ofrece trayecto directo hasta Namba y Kobe-Sannomiya.
 - **Estación Taisho** (línea circular JR Osaka Loop Line): exige caminar algo más, pero muchos seguidores la eligen porque la línea circular reparte a la multitud por toda la ciudad.
 - **Estación Kujo** (línea Chuo del metro de Osaka): está al otro lado del río y resulta más tranquila a la vuelta.
 
@@ -61,7 +61,7 @@ Los abanicos de papel y los carteles hechos a mano son bienvenidos siempre que n
 
 ## Dónde se alojan y comen los seguidores
 
-Muchos visitantes se hospedan en **Namba** o **Shinsaibashi**. Desde allí, la línea Hanshin Namba llega en pocos minutos a Osaka Dome-mae, y al terminar el concierto quedan muy cerca las barras nocturnas de Dotonbori. Cuando se vacía el domo, todavía siguen sirviendo los puestos de takoyaki y los bares de kushikatsu.
+Muchos visitantes se hospedan en **Namba** o **Shinsaibashi**. Desde allí, la línea Hanshin Namba llega en pocos minutos a Dome-mae, y al terminar el concierto quedan muy cerca las barras nocturnas de Dotonbori. Cuando se vacía el domo, todavía siguen sirviendo los puestos de takoyaki y los bares de kushikatsu.
 
 La otra base habitual es **Umeda**. La estación JR Osaka está en la línea circular que lleva a Taisho, y desde ella es fácil llegar al Shinkansen en Shin-Osaka. Quienes vienen de Corea suelen aterrizar en el Aeropuerto Internacional de Kansai, desde donde la línea Nankai va directa a Namba.
 

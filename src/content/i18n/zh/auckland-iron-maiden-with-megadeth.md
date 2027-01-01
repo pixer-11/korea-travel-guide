@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: auckland-iron-maiden-with-megadeth
-srcHash: 'ef65a10ad65c'
+srcHash: '3db21b3db97a'
 title: 铁娘子携手麦加帝斯奥克兰站：演出日期、购票与场馆指南
 description: 2026年11月7日和8日，铁娘子乐队（Iron Maiden）将与麦加帝斯（Megadeth）连演两晚。演出场馆是奥克兰Quay Park的Spark Arena，位于市中心边缘，离Britomart很近。
-quickAnswer: 2026年11月7日和8日，铁娘子乐队（Iron Maiden）将与麦加帝斯（Megadeth）在奥克兰Spark Arena连演两晚。场馆位于Quay Park，地处市中心边缘，离Britomart很近。2026年两场演出的门票可通过主办方购买，也可以在Spark Arena官方的演出页面购买。从Britomart站步行到场馆约需10–15分钟，大多数乐迷都是坐火车或走路过去。
+quickAnswer: 2026年11月7日和8日，铁娘子乐队（Iron Maiden）将与麦加帝斯（Megadeth）在奥克兰Spark Arena连演两晚。场馆位于Quay Park，地处市中心边缘，离Britomart很近。2026年两场演出的门票可通过主办方购买，也可以在Spark Arena官方的演出页面购买。从Waitematā（Britomart）站步行到场馆约需10–15分钟，大多数乐迷都是坐火车或走路过去。
 faq:
   - q: 铁娘子和麦加帝斯奥克兰站的演出时间和地点是什么？
     a: 演出共两晚，时间为2026年11月7日和8日，地点是Spark Arena。场馆位于奥克兰市中心东缘的Quay Park，地址在Mahuhu Crescent。

@@ -29,7 +29,7 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: 'Iron Maiden with Megadeth plays Spark Arena in Auckland''s Quay Park, on the edge of the city centre near Britomart, over two nights: November 7 and 8, 2026. Tickets for the 2026 shows are sold through the event''s promoter and Spark Arena''s own event listings. The arena is roughly a 10–15 minute walk from Britomart station, and most fans get there by train or on foot.'
+quickAnswer: 'Iron Maiden with Megadeth plays Spark Arena in Auckland''s Quay Park, on the edge of the city centre near Britomart, over two nights: November 7 and 8, 2026. Tickets for the 2026 shows are sold through the event''s promoter and Spark Arena''s own event listings. The arena is roughly a 10–15 minute walk from Waitematā (Britomart) station, and most fans get there by train or on foot.'
 faq:
   - q: When and where do Iron Maiden and Megadeth play in Auckland?
     a: They play two nights, November 7 and 8, 2026, at Spark Arena on Mahuhu Crescent in Quay Park, on the eastern edge of Auckland's city centre.
@@ -43,6 +43,7 @@ faq:
     a: Britomart's bars and restaurants sit a short walk west of the arena, Parnell Road's cafés are up the hill, and Viaduct Harbour stays busy late. Between the two nights, visitors often go to the Auckland War Memorial Museum in the Auckland Domain or take a ferry to Devonport or Waiheke Island.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Two nights on Mahuhu Crescent
 

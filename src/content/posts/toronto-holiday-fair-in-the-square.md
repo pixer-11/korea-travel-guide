@@ -25,14 +25,14 @@ gallery: []
 tags:
   - toronto
   - event
-quickAnswer: Holiday Fair in the Square runs from December 10 to 20, 2026 at Sankofa Square, the open plaza at Yonge and Dundas in downtown Toronto. It's a free holiday market with a nostalgic, festive feel, so you don't need a ticket to walk in. Dundas station on TTC Line 1 lets you out right at the square.
+quickAnswer: Holiday Fair in the Square runs from December 10 to 20, 2026 at Sankofa Square, the open plaza at Yonge and Dundas in downtown Toronto. It's a free holiday market with a nostalgic, festive feel, so you don't need a ticket to walk in. TMU station (formerly Dundas) on TTC Line 1 lets you out right at the square.
 faq:
   - q: When and where is Holiday Fair in the Square 2026?
     a: It runs from December 10 to 20, 2026 at Sankofa Square, the public plaza at Yonge Street and Dundas Street in downtown Toronto. The dates include two weekends, December 12–13 and December 19–20.
   - q: Do I need tickets for Holiday Fair in the Square?
     a: No. It's a free holiday market, so you can walk in without a ticket. Food and goods are priced at each vendor's stall.
   - q: What's the easiest way to get there?
-    a: Take TTC Line 1 (Yonge–University) to Dundas station, which opens directly onto the square. Queen station is one stop south, and the 505 Dundas streetcar stops at Yonge Street. You can pay your fare with a PRESTO card or by tapping a contactless card or phone.
+    a: Take TTC Line 1 (Yonge–University) to TMU station, formerly Dundas, which opens directly onto the square. Queen station is one stop south, and the 505 Dundas streetcar stops at Yonge Street. You can pay your fare with a PRESTO card or by tapping a contactless card or phone.
   - q: How long should I plan to spend at the fair?
     a: Most people need about an hour to walk the stalls in the square. Many visitors make an evening of it by adding the Eaton Centre across Yonge Street or the skating rink at Nathan Phillips Square, about ten minutes away on foot.
   - q: What should I wear?
@@ -43,6 +43,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Epilepsy Toronto
   url: https://epilepsytoronto.org/
+updatedDate: '2027-01-01'
 ---
 
 ## Eleven days at Yonge and Dundas
@@ -65,10 +66,10 @@ The square has no roof. On a December evening, wind runs straight down Yonge Str
 
 Transit beats driving here. The TTC makes it simple:
 
-- **Subway:** Dundas station on Line 1 (Yonge–University) opens directly onto the square. Queen station, one stop south, is a short walk away.
+- **Subway:** TMU station (formerly Dundas) on Line 1 (Yonge–University) opens directly onto the square. Queen station, one stop south, is a short walk away.
 - **Streetcar:** the 505 Dundas streetcar stops at Yonge Street, beside the square.
 - **Payment:** TTC fare readers take PRESTO cards, as well as tap with a contactless credit or debit card or a phone. You don't need to buy a separate ticket.
-- **Union Station:** visitors coming in on GO Transit or VIA Rail ride Line 1 north to Dundas, a few minutes away.
+- **Union Station:** visitors coming in on GO Transit or VIA Rail ride Line 1 north to TMU, a few minutes away.
 
 Driving downtown in December means slow traffic and costly garage parking around the Eaton Centre. Most people treat the fair as a transit trip and walk the last few metres from the station exit.
 
@@ -89,7 +90,7 @@ Paying is easy in Toronto. Tap-to-pay with a card or phone is the norm at most c
 
 Tipping works the usual Canadian way. Card terminals at food and drink counters often show tip prompts. Choosing a tip at a self-serve market stall is up to you, but people often add one where someone makes a drink or cooks to order.
 
-On foot, Torontonians keep right on crowded sidewalks and stand right on escalators so others can pass on the left. Dundas station's exits fill up at rush hour. Weekday evening visitors usually let the commuter wave clear before stopping to look around the square's edge.
+On foot, Torontonians keep right on crowded sidewalks and stand right on escalators so others can pass on the left. TMU station's exits fill up at rush hour. Weekday evening visitors usually let the commuter wave clear before stopping to look around the square's edge.
 
 Timing follows the city's rhythm, not hard data. Weekday afternoons fall between the lunch crowd and the after-work rush, so they're usually the easiest time to browse. Saturday afternoons combine fair visitors with Yonge Street shoppers, and the square fills accordingly.
 
@@ -103,10 +104,10 @@ The best plan is to pair the fair with other things nearby. One visit after dark
 
 Several December fixtures sit within a short walk of the square:
 
-- **Toronto Eaton Centre:** the long glass-roofed mall across Yonge Street, with holiday decorations and a direct indoor link to both Dundas and Queen stations.
+- **Toronto Eaton Centre:** the long glass-roofed mall across Yonge Street, with holiday decorations and a direct indoor link to both TMU and Queen stations.
 - **Nathan Phillips Square:** in front of City Hall, a few blocks southwest along Queen Street West. It has the outdoor skating rink and the large TORONTO sign.
 - **Elgin and Winter Garden Theatre:** the stacked pair of historic theatres on Yonge Street near Queen, both dating from 1913.
 - **Massey Hall:** the concert hall on Shuter Street, a couple of blocks southeast, known for December concerts.
 - **Ed Mirvish Theatre:** on Yonge Street just south of the square, home to touring musicals.
 
-A common evening has three stops. People browse the fair first, walk down to Nathan Phillips Square for skating or photos, and finish with dinner or a show along Yonge Street. Everything stays within a short walk, and Line 1 gets you home from Dundas, Queen or Osgoode stations.
+A common evening has three stops. People browse the fair first, walk down to Nathan Phillips Square for skating or photos, and finish with dinner or a show along Yonge Street. Everything stays within a short walk, and Line 1 gets you home from TMU, Queen or Osgoode stations.

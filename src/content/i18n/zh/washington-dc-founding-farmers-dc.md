@@ -3,13 +3,13 @@ lang: zh
 slug: washington-dc-founding-farmers-dc
 srcHash: 'cc0f8ebaa79d'
 title: 'Founding Farmers DC：华盛顿特区美食推荐'
-description: 'Founding Farmers DC 位于1924 Pennsylvania Ave NW，靠近福吉谷（Foggy Bottom）/乔治·华盛顿大学，是一家主打农场到餐桌理念的美式餐厅，以白脱牛奶饼干闻名。'
-quickAnswer: Founding Farmers DC 位于1924 Pennsylvania Ave NW，靠近福吉谷（Foggy Bottom）/乔治·华盛顿大学，是一家主打农场到餐桌理念的美式餐厅，以白脱牛奶饼干（buttermilk biscuits）、炸鸡华夫饼和全天供应的brunch闻名。由于这是全城点评数最多的餐厅之一（超过23,000条点评，4.5星评分），前往时要做好排队的心理准备。建议工作日中午12点前或下午2点后前往，以避开人流高峰；周末brunch则务必提前预订。
+description: Founding Farmers DC 位于1924 Pennsylvania Ave NW，靠近雾谷（Foggy Bottom）/乔治·华盛顿大学，是一家主打农场到餐桌理念的美式餐厅，以白脱牛奶饼干闻名。
+quickAnswer: Founding Farmers DC 位于1924 Pennsylvania Ave NW，靠近雾谷（Foggy Bottom）/乔治·华盛顿大学，是一家主打农场到餐桌理念的美式餐厅，以白脱牛奶饼干（buttermilk biscuits）、炸鸡华夫饼和全天供应的brunch闻名。由于这是全城点评数最多的餐厅之一（超过23,000条点评，4.5星评分），前往时要做好排队的心理准备。建议工作日中午12点前或下午2点后前往，以避开人流高峰；周末brunch则务必提前预订。
 faq:
   - q: 在 Founding Farmers DC 用餐需要预订吗？
     a: 严格来说不是必须的，但周末brunch（周五至周日）强烈建议预订，因为这时候无预约排队等位通常要30-45分钟。工作日的早上和午后时段则相对容易直接进店。
   - q: 最近的地铁站是哪一站？
-    a: 福吉谷-乔治华盛顿大学站（Foggy Bottom-GWU），有蓝线、橙线和银线经停，距离位于1924 Pennsylvania Ave NW的餐厅约5-10分钟步行路程。
+    a: 雾谷-乔治华盛顿大学站（Foggy Bottom-GWU），有蓝线、橙线和银线经停，距离位于1924 Pennsylvania Ave NW的餐厅约5-10分钟步行路程。
   - q: 应该点些什么？
     a: 面包篮和炸鸡华夫饼是招牌必点菜，午餐或晚餐时段还可以试试炖牛肉和芝士通心粉。brunch菜品全天供应，并不只限于早上时段。
   - q: 消费大概多少？
@@ -30,7 +30,7 @@ faq:
 
 ## 交通方式
 
-餐厅位于福吉谷（Foggy Bottom）街区，地址为1924 Pennsylvania Ave NW，坐落在毗邻水门大厦（Watergate）的办公楼群"2000 Pennsylvania"内。最近的地铁站是福吉谷-乔治华盛顿大学站（Foggy Bottom-GWU），可搭乘蓝线、橙线和银线到达，从车站步行约5-10分钟即可到达。如果你是从国家广场（National Mall）或市中心过来，沿着宾夕法尼亚大道步行，或穿过乔治·华盛顿大学校园，路途也相当平坦惬意。街边停车位稀少且需要投币计费；大楼内设有停车库，如果自驾前往，这是最省心的选择。
+餐厅位于雾谷（Foggy Bottom）街区，地址为1924 Pennsylvania Ave NW，坐落在毗邻水门大厦（Watergate）的办公楼群"2000 Pennsylvania"内。最近的地铁站是雾谷-乔治华盛顿大学站（Foggy Bottom-GWU），可搭乘蓝线、橙线和银线到达，从车站步行约5-10分钟即可到达。如果你是从国家广场（National Mall）或市中心过来，沿着宾夕法尼亚大道步行，或穿过乔治·华盛顿大学校园，路途也相当平坦惬意。街边停车位稀少且需要投币计费；大楼内设有停车库，如果自驾前往，这是最省心的选择。
 
 ## 该吃什么
 

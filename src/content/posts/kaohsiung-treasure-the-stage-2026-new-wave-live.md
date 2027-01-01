@@ -42,6 +42,7 @@ faq:
     a: At K-pop concerts here, most attendees carry the official lightstick, an EasyCard or iPASS for the MRT, and fan-made freebies to trade outside the arena.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## One night in Zuoying
 
@@ -76,4 +77,4 @@ The arena sits among places to eat. **Hanshin Arena** (漢神巨蛋), the depart
 
 A short walk away, **Ruifeng Night Market** (瑞豐夜市) runs on several evenings a week. Its stalls sell grilled squid, stinky tofu and bubble tea packed tightly between narrow aisles. It doesn't open every night of the week.
 
-For a daytime detour, **Lotus Pond** in Zuoying, with the Dragon and Tiger Pagodas standing over the water, is a short taxi ride north. Visitors staying more than one night often pair a concert with **Pier-2 Art Center** and the harbour around **Sizihwan** (R1 or the Light Rail). Both are about 20 minutes south by MRT.
+For a daytime detour, **Lotus Pond** in Zuoying, with the Dragon and Tiger Pagodas standing over the water, is a short taxi ride north. Visitors staying more than one night often pair a concert with **Pier-2 Art Center** and the harbour around **Sizihwan** (O1 or the Light Rail). Both are about 20 minutes south by MRT.

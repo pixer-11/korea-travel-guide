@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-the-weeknd-after-hours-til-dawn-hurry-up-tomorrow-tour
-srcHash: 'afc5a1be72ed'
+srcHash: 'c3cffb8e1b53'
 title: The Weeknd「After Hours Til Dawn/Hurry Up Tomorrow」巡演：新加坡站看点全解析
 description: The Weeknd的「After Hours Til Dawn/Hurry Up Tomorrow」巡演新加坡站原定于2026年9月25日在国家体育场举行，由Creepy Nuts担任开场嘉宾。
 quickAnswer: The Weeknd「After Hours Til Dawn/Hurry Up Tomorrow」巡演新加坡站原定于2026年9月25日在国家体育场（National Stadium）举行，日本嘻哈组合Creepy Nuts担任开场表演。这场演出被打造成一次纵览其整个音乐生涯的演出，曲目涵盖《Starboy》《After Hours》《Dawn FM》和《Hurry Up Tomorrow》四张专辑，舞台设在东南亚地区规模数一数二的体育场馆内。门票通过Ticketmaster新加坡及主办方页面发售，国家体育场恰好位于地铁环线（Circle Line）体育场站（Stadium MRT station）正上方。
@@ -26,7 +26,7 @@ The Weeknd很少在东南亚巡演，因此国家体育场的这一场，对整�
 
 ## 如何前往
 
-国家体育场坐落在加冷（Kallang）的新加坡体育城（Singapore Sports Hub）内，距离地铁环线体育场站步行不远，该站几乎直通体育城的中庭广场，这在数万人同时散场的夜晚，是进出场馆最便捷的方式。从市中心或滨海湾出发，乘坐环线地铁可直达，还能避开开场前尼科尔高速公路（Nicoll Highway）和体育场大道（Stadium Boulevard）一带常见的交通拥堵。
+国家体育场坐落在The Kallang园区（原新加坡体育城）内，距离地铁环线体育场站步行不远，该站几乎直通体育城的中庭广场，这在数万人同时散场的夜晚，是进出场馆最便捷的方式。从市中心或滨海湾出发，乘坐环线地铁可直达，还能避开开场前尼诰大道（Nicoll Highway）和体育场大道（Stadium Boulevard）一带常见的交通拥堵。
 
 出租车与网约车可在场馆附近落客，不过演唱会期间体育城设有专门的上下车点，而非紧贴场馆大门的路边停靠区。体育城的停车位有限，通常很快就会停满，因此对于这种体育场级别的演唱会来说，开车前往很少是首选方案。
 

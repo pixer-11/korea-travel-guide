@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-stray-kids-world-tour-run-it
-srcHash: '54d427b1b983'
+srcHash: '1b881070b311'
 title: Stray Kids World Tour <Run It>新加坡站：日期、门票与场馆
-description: Stray Kids World Tour <Run It>新加坡站共两场，日程为2027年3月6日至7日，场地是位于加冷（Kallang）新加坡体育城内的新加坡室内体育馆。
-quickAnswer: Stray Kids World Tour <Run It>新加坡站共两场，日程为2027年3月6日至7日，场地是位于加冷（Kallang）新加坡体育城内的新加坡室内体育馆。门票和座位图在ticketmaster.sg发售。歌迷一般搭乘地铁环线（Circle Line），在体育场站（Stadium）下车前往。
+description: Stray Kids World Tour <Run It>新加坡站共两场，日程为2027年3月6日至7日，场地是位于The Kallang园区（原新加坡体育城）内的新加坡室内体育馆。
+quickAnswer: Stray Kids World Tour <Run It>新加坡站共两场，日程为2027年3月6日至7日，场地是位于The Kallang园区（原新加坡体育城）内的新加坡室内体育馆。门票和座位图在ticketmaster.sg发售。歌迷一般搭乘地铁环线（Circle Line），在体育场站（Stadium）下车前往。
 faq:
   - q: Stray Kids World Tour <Run It>新加坡站在什么时间、什么地点举行？
-    a: 新加坡站日程为2027年3月6日和7日，两天的入场时间均为下午4点，开演时间均为傍晚6点，两晚的场地都是加冷新加坡体育城内的新加坡室内体育馆。
+    a: 新加坡站日程为2027年3月6日和7日，两天的入场时间均为下午4点，开演时间均为傍晚6点，两晚的场地都是The Kallang园区（原新加坡体育城）内的新加坡室内体育馆。
   - q: 门票在哪里发售？
     a: 门票和座位图都在新加坡Ticketmaster官网ticketmaster.sg上。怀抱中的婴儿和未满3岁的儿童不得入场。在其他渠道购票，尤其是通过社交媒体上的转卖者，很可能买到假票或重复票。
   - q: 歌迷怎样前往新加坡室内体育馆？
@@ -28,7 +28,7 @@ Stray Kids是JYP Entertainment旗下的男团，2018年出道。团内的创作�
 
 新加坡室内体育馆由日本建筑师丹下健三设计，1989年启用。从水岸边望去，那片宽大倾斜的屋顶一眼就能认出来。馆内是一整圈阶梯式看台，环抱着内场，舞台向观众席延伸的演唱会格外适合这种布局。
 
-场馆位于新加坡体育城（Singapore Sports Hub）内，旁边就是规模大得多、带穹顶的国家体育场。两座场馆之间是一片宽阔的广场。每逢演唱会之夜，这里便挤满身着成员主题装扮的歌迷，人人手持应援棒和自制横幅。
+场馆位于The Kallang园区（原新加坡体育城）内，旁边就是规模大得多、带穹顶的国家体育场。两座场馆之间是一片宽阔的广场。每逢演唱会之夜，这里便挤满身着成员主题装扮的歌迷，人人手持应援棒和自制横幅。
 
 - **内场站席区**：离舞台最近，视野好坏取决于身高。未满12岁或身高不足1.2米的观众不得进入站席区。
 - **下层看台**：对多数人来说，视野与距离兼顾得最好

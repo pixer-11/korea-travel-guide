@@ -1,6 +1,6 @@
 ---
 title: 'Rise Against Auckland: Dates, Tickets & Venue (Auckland)'
-description: Rise Against was set to play Spark Arena in Quay Park, Auckland, on Tuesday 24 November 2026. The arena is a short walk east of Britomart station.
+description: Rise Against was set to play Spark Arena in Quay Park, Auckland, on Tuesday 24 November 2026. The arena is a short walk east of Waitematā (Britomart) station.
 country: New Zealand
 region: Auckland
 category: event
@@ -16,12 +16,12 @@ eventFactsAsked: true
 tags:
   - auckland
   - event
-quickAnswer: Rise Against was set to play Spark Arena in Quay Park, Auckland, on Tuesday 24 November 2026. The arena is a short walk east of Britomart station. Tickets for 2026 were sold through the venue's ticketing links, and Spark Arena set the entry rules and prices for the show.
+quickAnswer: Rise Against was set to play Spark Arena in Quay Park, Auckland, on Tuesday 24 November 2026. The arena is a short walk east of Waitematā (Britomart) station. Tickets for 2026 were sold through the venue's ticketing links, and Spark Arena set the entry rules and prices for the show.
 faq:
   - q: When and where is Rise Against playing in Auckland?
     a: Rise Against was scheduled to play Spark Arena on Mahuhu Crescent in Quay Park, Auckland, on Tuesday 24 November 2026.
   - q: What is the easiest way to get to Spark Arena?
-    a: The train to Britomart Transport Centre is the simplest route. From there it is a walk east along Quay Street to the arena, which takes roughly ten to fifteen minutes. Downtown ferries and many city buses also stop within a short walk of Britomart.
+    a: The train to Waitematā (Britomart) station is the simplest route. From there it is a walk east along Quay Street to the arena, which takes roughly ten to fifteen minutes. Downtown ferries and many city buses also stop within a short walk of Britomart.
   - q: Where are ticket and entry details for the show?
     a: Tickets were sold through Spark Arena's ticketing links. The venue set the prices, bag rules and accessibility arrangements for the show.
   - q: What songs do Rise Against usually play?
@@ -40,6 +40,7 @@ heroImage:
     'y': 17
     top: 7
     bottom: 26
+updatedDate: '2027-01-01'
 ---
 ## A Chicago punk band on Quay Park
 
@@ -63,9 +64,9 @@ Spark Arena's website carries the venue's event calendar, ticket links, bag rule
 
 ## Getting to Mahuhu Crescent
 
-Most concertgoers come on foot from the city centre. Britomart Transport Centre is Auckland's main rail hub, and the walk east along Quay Street and up to the arena takes roughly ten to fifteen minutes.
+Most concertgoers come on foot from the city centre. Waitematā station, the former Britomart Transport Centre, is Auckland's main rail hub, and the walk east along Quay Street and up to the arena takes roughly ten to fifteen minutes.
 
-- **By train:** every line on the suburban network runs into Britomart. That makes rail the simplest option from the west, south and east.
+- **By train:** East West and South City line trains stop at Waitematā. That makes rail the simplest option from the west, south and east.
 - **By ferry:** the Downtown Ferry Terminal on Quay Street serves Devonport, Waiheke and other harbour routes. It is a short walk from Britomart.
 - **By bus:** many city routes stop around Britomart and lower Queen Street.
 - **By car:** parking near Quay Park fills on show nights, and traffic on Quay Street slows once a show lets out.

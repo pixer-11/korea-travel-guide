@@ -14,7 +14,7 @@ tags:
 quickAnswer: Post Malone's BIG ASS World Tour was set for Singapore's National Stadium on September 25, 2026, with Don Toliver as support. It was billed as his first full solo headline show in the city, after his guest appearance at the 2023 F1 Singapore Grand Prix concert weekend. The Kallang / Stadium precinct is served by Stadium MRT on the Circle Line, and tickets were sold through Ticketmaster Singapore and the Singapore Sports Hub.
 faq:
   - q: Where exactly is the concert held?
-    a: Singapore National Stadium in the Singapore Sports Hub, Kallang — accessible directly from Stadium MRT station on the Circle Line.
+    a: Singapore National Stadium at The Kallang (formerly the Singapore Sports Hub) — accessible directly from Stadium MRT station on the Circle Line.
   - q: How do I get tickets and how much do they cost?
     a: Tickets were sold through official channels such as Ticketmaster Singapore and the Singapore Sports Hub site, with prices varying by seating tier.
   - q: Who is opening the show?
@@ -44,6 +44,7 @@ eventPerformer:
   name: Post Malone
   kind: person
 eventFactsAsked: true
+updatedDate: '2027-01-01'
 ---
 ## Why this show matters
 
@@ -51,7 +52,7 @@ Post Malone had played Singapore before, but only as a surprise guest during the
 
 ## Getting to National Stadium
 
-National Stadium sits inside the Singapore Sports Hub in Kallang, on the eastern edge of the city centre. The most direct route is Stadium MRT station on the Circle Line. It's built into the Sports Hub complex, so it's a straight walk from the platform to the stadium concourse without crossing major roads. Coming from the Circle Line's other end or from the East-West/North-South lines means transferring at Paya Lebar, Bishan, or Promenade depending on the starting point.
+National Stadium sits inside The Kallang (formerly the Singapore Sports Hub), on the eastern edge of the city centre. The most direct route is Stadium MRT station on the Circle Line. It's built into the Sports Hub complex, so it's a straight walk from the platform to the stadium concourse without crossing major roads. Coming from the Circle Line's other end or from the East-West/North-South lines means transferring at Paya Lebar, Bishan, or Promenade depending on the starting point.
 
 Taxis and ride-hail cars drop off at the Sports Hub, though congestion and long pickup queues after a big show are common, and Mountbatten or Nicoll Highway MRT work as walking alternatives away from the crush. Kallang MRT (Circle Line/East-West interchange) is another decent overflow option a bit further out.
 

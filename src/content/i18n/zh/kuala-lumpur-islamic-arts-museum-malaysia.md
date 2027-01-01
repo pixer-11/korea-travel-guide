@@ -11,7 +11,7 @@ faq:
   - q: 什么时候人最少？
     a: 工作日的话，闭馆前的17:00到18:00最清静。周末则几乎全天都比较空闲，从10:00到18:00都是如此。
   - q: 没有车怎么去博物馆？
-    a: 乘坐轻轨（LRT）或电动火车（KTM）到巴刹艺术站（Pasar Seni）或吉隆坡中央车站（KL Sentral），再打车或叫Grab，坐一小段路就能到达位于Jalan Lembah Perdana的博物馆正门。
+    a: 乘坐轻轨（LRT）或电动火车（KTM）到中央艺术坊站（Pasar Seni）或吉隆坡中央车站（KL Sentral），再打车或叫Grab，坐一小段路就能到达位于Jalan Lembah Perdana的博物馆正门。
   - q: 博物馆是每天都开放吗？
     a: 博物馆的开放时间为9:30至18:00，斋月期间提前至17:00闭馆。开斋节（Hari Raya Aidilfitri）和哈芝节（Hari Raya Aidiladha）闭馆。
   - q: 附近还有哪些值得一起游览的地方？
@@ -32,7 +32,7 @@ faq:
 
 博物馆坐落在柏达纳植物园（Perdana Botanical Gardens）内，靠近柏达纳湖（Tasik Perdana），正门位于Jalan Lembah Perdana。
 
-- 最近的车站：巴刹艺术站（Pasar Seni）或吉隆坡中央车站（KL Sentral），下车后再打车或叫Grab进入园区即可
+- 最近的车站：中央艺术坊站（Pasar Seni）或吉隆坡中央车站（KL Sentral），下车后再打车或叫Grab进入园区即可
 - 自驾：现场设有停车场，很实用，因为整个园区面积很大，从路边走进去要花不少时间
 - 步行：园内步道连接国家清真寺（Masjid Negara）和吉隆坡飞禽公园（KL Bird Park），很多游客会把三处一并游览
 

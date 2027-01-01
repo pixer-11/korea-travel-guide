@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: auckland-rise-against-auckland
-srcHash: '137278389ca0'
+srcHash: 'eb6e93ad727f'
 title: Rise Against奥克兰演唱会：日期、门票与场馆（奥克兰）
-description: Rise Against奥克兰站的演出日程为2026年11月24日（星期二），地点是奥克兰码头公园（Quay Park）的Spark Arena。从布里托马特（Britomart）车站往东步行不远即可到达场馆。
-quickAnswer: Rise Against奥克兰站的演出日程为2026年11月24日（星期二），地点是奥克兰码头公园（Quay Park）的Spark Arena。从布里托马特（Britomart）车站往东步行不远即可到达场馆。2026年这场演出的门票通过场馆的售票链接发售，入场规定和票价均由Spark Arena制定。
+description: Rise Against奥克兰站的演出日程为2026年11月24日（星期二），地点是奥克兰码头公园（Quay Park）的Spark Arena。从怀特马塔站（Waitematā，原布里托马特站）往东步行不远即可到达场馆。
+quickAnswer: Rise Against奥克兰站的演出日程为2026年11月24日（星期二），地点是奥克兰码头公园（Quay Park）的Spark Arena。从怀特马塔站（Waitematā，原布里托马特站）往东步行不远即可到达场馆。2026年这场演出的门票通过场馆的售票链接发售，入场规定和票价均由Spark Arena制定。
 faq:
   - q: Rise Against奥克兰演出的时间和地点是什么？
     a: Rise Against奥克兰站的演出日程为2026年11月24日（星期二），地点是奥克兰码头公园Mahuhu Crescent的Spark Arena。
   - q: 去Spark Arena最方便的方式是什么？
-    a: 最简单的路线是坐火车到布里托马特交通中心（Britomart Transport Centre），再沿码头街（Quay Street）往东步行到场馆，大约需要十到十五分钟。市中心的渡轮和很多市区公交也都在离布里托马特不远处停靠。
+    a: 最简单的路线是坐火车到怀特马塔站（原布里托马特站），再沿码头街（Quay Street）往东步行到场馆，大约需要十到十五分钟。市中心的渡轮和很多市区公交也都在离布里托马特不远处停靠。
   - q: 这场演出的门票和入场信息在哪里？
     a: 门票通过Spark Arena的售票链接发售。演出的票价、行李规定和无障碍安排均由场馆制定。
   - q: Rise Against现场通常唱哪些歌？
@@ -40,9 +40,9 @@ Spark Arena位于码头公园的Mahuhu Crescent，夹在市中心滨水区和帕
 
 ## 前往Mahuhu Crescent
 
-大多数观众从市中心步行过来。布里托马特交通中心（Britomart Transport Centre）是奥克兰的铁路枢纽，从这里沿码头街（Quay Street）往东走，再上坡到场馆，大约需要十到十五分钟。
+大多数观众从市中心步行过来。怀特马塔站（Waitematā，原布里托马特交通中心）是奥克兰的铁路枢纽，从这里沿码头街（Quay Street）往东走，再上坡到场馆，大约需要十到十五分钟。
 
-- **火车**：市郊铁路的所有线路都通往布里托马特，从西区、南区和东区过来，坐火车最省事。
+- **火车**：东西线和南城线列车停靠怀特马塔站，从西区、南区和东区过来，坐火车最省事。
 - **渡轮**：码头街上的市中心渡轮码头（Downtown Ferry Terminal）有开往德文波特（Devonport）、怀赫科岛（Waiheke）等地的港内航线，离布里托马特只有几步路。
 - **公交**：不少市区线路在布里托马特和皇后街（Queen Street）南段一带设站。
 - **自驾**：演出当晚码头公园附近的停车位很快就会停满，散场后码头街上的车流也会变得缓慢。

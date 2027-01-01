@@ -1,6 +1,6 @@
 ---
 title: 'Hans Zimmer Live: Dates, Tickets & Venue (Sydney)'
-description: Hans Zimmer Live was set for Sydney on 28 October 2026 at Qudos Bank Arena in Sydney Olympic Park, the closing night of a five-city Australian tour.
+description: Hans Zimmer Live was set for Sydney on 28 October 2026 at Afterpay Arena (formerly Qudos Bank Arena) in Sydney Olympic Park, the closing night of a five-city Australian tour.
 country: Australia
 region: Sydney
 category: event
@@ -8,7 +8,7 @@ pubDate: '2026-10-05'
 eventStartDate: '2026-10-28'
 eventEndDate: '2026-10-28'
 eventRecurring: false
-eventVenue: Qudos Bank Arena
+eventVenue: Afterpay Arena
 eventPerformer:
   name: Hans Zimmer
   kind: person
@@ -16,16 +16,16 @@ eventFactsAsked: true
 tags:
   - sydney
   - event
-quickAnswer: Hans Zimmer Live was set for 28 October 2026 at Qudos Bank Arena in Sydney Olympic Park, the closing night of a five-city Australian tour. Tickets were sold through the official tour site and the ticketing partner linked from the arena's event page. Olympic Park station is a short walk from the arena, and the train is usually quicker than driving. The queued exits on the platform are easier to manage than the car parks.
+quickAnswer: Hans Zimmer Live was set for 28 October 2026 at Afterpay Arena (formerly Qudos Bank Arena) in Sydney Olympic Park, the closing night of a five-city Australian tour. Tickets were sold through the official tour site and the ticketing partner linked from the arena's event page. Olympic Park station is a short walk from the arena, and the train is usually quicker than driving. The queued exits on the platform are easier to manage than the car parks.
 faq:
   - q: When and where is Hans Zimmer Live in Sydney?
-    a: The show was set for 28 October 2026 at Qudos Bank Arena, Sydney Olympic Park. It was the final date of a five-city Australian tour that also included Perth, Adelaide, Brisbane and Melbourne.
-  - q: How do I get to Qudos Bank Arena by public transport?
+    a: The show was set for 28 October 2026 at Afterpay Arena, Sydney Olympic Park. It was the final date of a five-city Australian tour that also included Perth, Adelaide, Brisbane and Melbourne.
+  - q: How do I get to Afterpay Arena by public transport?
     a: Trains stop at Olympic Park station, a short signposted walk from the arena. The T7 line runs a shuttle from Lidcombe, and on major event nights extra direct services often run.
   - q: Should I drive to the concert?
     a: Sydney Olympic Park has multi-storey car parks, but leaving after an arena show is slow. The train is usually faster.
   - q: Where can I buy tickets safely?
-    a: Tickets were sold through the official tour site and the ticketing partner linked from Qudos Bank Arena's event page. Resale sites can mark up seats or sell invalid tickets, and the venue cannot help with those.
+    a: Tickets were sold through the official tour site and the ticketing partner linked from the arena's event page. Resale sites can mark up seats or sell invalid tickets, and the venue cannot help with those.
   - q: Which music will Hans Zimmer play?
     a: The show was built around his film scores. His catalogue includes The Lion King, Gladiator, Inception, Interstellar and Dune. The announced details did not include a setlist or performer lineup.
 aiGenerated: true
@@ -40,10 +40,11 @@ heroImage:
     'y': 13
     top: 9
     bottom: 17
+updatedDate: '2027-01-01'
 ---
 ## Sydney gets the final night
 
-Sydney was the last stop. Hans Zimmer's orchestral live show was set for five Australian cities in October 2026, with Perth, Adelaide, Brisbane and Melbourne first and the finale at Qudos Bank Arena on 28 October.
+Sydney was the last stop. Hans Zimmer's orchestral live show was set for five Australian cities in October 2026, with Perth, Adelaide, Brisbane and Melbourne first and the finale at Afterpay Arena on 28 October.
 
 That made Sydney the last date on the Australian run. For visitors from cities the tour did not include, it was the final chance to see the show in the country.
 
@@ -55,9 +56,9 @@ His shows pair orchestral players with amplified instruments, with lighting rigg
 
 The announced details did not include the setlist or the performer lineup.
 
-## Inside Qudos Bank Arena
+## Inside Afterpay Arena
 
-The arena is at Sydney Olympic Park in Homebush, about 15 kilometres west of the CBD. It opened in 1999 as the Sydney SuperDome, built for the 2000 Olympic Games, and later traded as Allphones Arena. It is now Sydney's biggest indoor arena for touring concerts.
+The arena is at Sydney Olympic Park in Homebush, about 15 kilometres west of the CBD. It opened in 1999 as the Sydney SuperDome, built for the 2000 Olympic Games, and later traded as Allphones Arena and, until June 2026, as Qudos Bank Arena. It is now Sydney's biggest indoor arena for touring concerts.
 
 The floor sits in a wide bowl, with tiered seating climbing on three sides toward the roof. For a show this cinematic, end-on seats in the lower tier usually give the best view of the whole stage and its lighting. Floor seats are closer, but the screens and rig read better from a little height.
 
@@ -88,6 +89,6 @@ When the train queue is long, twenty minutes at a seat or in the plaza makes a d
 
 ## Booking your seat
 
-Tickets were sold through the tour's official site and the ticketing partner linked from Qudos Bank Arena's event page. Resale listings for big orchestral tours often mark up seats or sell duplicates, and the arena cannot help with tickets bought elsewhere.
+Tickets were sold through the tour's official site and the ticketing partner linked from the arena's event page. Resale listings for big orchestral tours often mark up seats or sell duplicates, and the arena cannot help with tickets bought elsewhere.
 
 An arena show has sightline trade-offs that a theatre doesn't, especially at the far sides of the bowl. The seat map matters as much as the price category.

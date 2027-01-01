@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: sydney-hans-zimmer-live
-srcHash: '8727a1bf1615'
+srcHash: 'ae738e911561'
 title: 'Hans Zimmer Live en Sídney: fechas, entradas y recinto'
-description: Hans Zimmer Live tenía fecha en Sídney el 28 de octubre de 2026, en el Qudos Bank Arena de Sydney Olympic Park. Era la noche de clausura de una gira australiana por cinco ciudades.
-quickAnswer: La actuación de Hans Zimmer Live en Sídney estaba prevista para el 28 de octubre de 2026 en el Qudos Bank Arena de Sydney Olympic Park. Con ella se cerraba una gira australiana por cinco ciudades. Las entradas se vendían en la web oficial de la gira y en la plataforma de venta asociada, enlazada desde la página del evento en el sitio del pabellón. La estación de Olympic Park queda a pocos pasos del recinto, y el tren suele ser más rápido que el coche. Además, las colas organizadas del andén resultan más llevaderas que la salida de los aparcamientos.
+description: Hans Zimmer Live tenía fecha en Sídney el 28 de octubre de 2026, en el Afterpay Arena (antes Qudos Bank Arena) de Sydney Olympic Park. Era la noche de clausura de una gira australiana por cinco ciudades.
+quickAnswer: La actuación de Hans Zimmer Live en Sídney estaba prevista para el 28 de octubre de 2026 en el Afterpay Arena (antes Qudos Bank Arena) de Sydney Olympic Park. Con ella se cerraba una gira australiana por cinco ciudades. Las entradas se vendían en la web oficial de la gira y en la plataforma de venta asociada, enlazada desde la página del evento en el sitio del pabellón. La estación de Olympic Park queda a pocos pasos del recinto, y el tren suele ser más rápido que el coche. Además, las colas organizadas del andén resultan más llevaderas que la salida de los aparcamientos.
 faq:
   - q: ¿Cuándo y dónde era Hans Zimmer Live en Sídney?
-    a: El espectáculo tenía fecha el 28 de octubre de 2026 en el Qudos Bank Arena de Sydney Olympic Park. Era la última cita de una gira australiana por cinco ciudades, que también pasaba por Perth, Adelaida, Brisbane y Melbourne.
-  - q: ¿Cómo se llega al Qudos Bank Arena en transporte público?
+    a: El espectáculo tenía fecha el 28 de octubre de 2026 en el Afterpay Arena de Sydney Olympic Park. Era la última cita de una gira australiana por cinco ciudades, que también pasaba por Perth, Adelaida, Brisbane y Melbourne.
+  - q: ¿Cómo se llega al Afterpay Arena en transporte público?
     a: Los trenes paran en la estación de Olympic Park, a un corto paseo señalizado del pabellón. La línea T7 funciona como lanzadera desde Lidcombe, y en las noches de grandes eventos es habitual que circulen servicios directos adicionales.
   - q: ¿Conviene ir al concierto en coche?
     a: Sydney Olympic Park dispone de aparcamientos de varias plantas, pero salir de ellos después de un espectáculo en el pabellón lleva mucho tiempo. Por lo general, el tren es más rápido.
   - q: ¿Dónde se podían comprar entradas con seguridad?
-    a: Las entradas se vendían en la web oficial de la gira y en la plataforma de venta asociada, enlazada desde la página del evento del Qudos Bank Arena. En las webs de reventa, las localidades pueden salir más caras o resultar entradas no válidas, y el recinto no puede ayudar en esos casos.
+    a: Las entradas se vendían en la web oficial de la gira y en la plataforma de venta asociada, enlazada desde la página del evento del recinto. En las webs de reventa, las localidades pueden salir más caras o resultar entradas no válidas, y el recinto no puede ayudar en esos casos.
   - q: ¿Qué música iba a interpretar Hans Zimmer?
     a: El espectáculo giraba en torno a sus bandas sonoras para el cine. Entre sus obras figuran las de El rey león, Gladiator, Origen (Inception), Interstellar y Dune. Los detalles anunciados no incluían ni el repertorio ni la formación de intérpretes.
 ---
 
 ## Sídney, la última noche
 
-Sídney cerraba la gira. En octubre de 2026, el espectáculo orquestal en directo de Hans Zimmer se anunció en cinco ciudades australianas. Primero pasaba por Perth, Adelaida, Brisbane y Melbourne, y el broche final llegaba el 28 de octubre en el Qudos Bank Arena.
+Sídney cerraba la gira. En octubre de 2026, el espectáculo orquestal en directo de Hans Zimmer se anunció en cinco ciudades australianas. Primero pasaba por Perth, Adelaida, Brisbane y Melbourne, y el broche final llegaba el 28 de octubre en el Afterpay Arena.
 
 Así, Sídney era la última fecha del recorrido por Australia. Algunas ciudades se quedaban fuera de la gira, y para el público que venía de ellas era la última oportunidad de ver el espectáculo en el país.
 
@@ -32,9 +32,9 @@ En sus conciertos, los músicos de orquesta comparten escenario con instrumentos
 
 Los detalles anunciados no incluían ni el repertorio ni la formación de intérpretes.
 
-## El Qudos Bank Arena por dentro
+## El Afterpay Arena por dentro
 
-El pabellón se encuentra en Sydney Olympic Park, en el barrio de Homebush, unos 15 kilómetros al oeste del centro de Sídney (CBD). Se construyó para los Juegos Olímpicos de 2000 y se inauguró en 1999 con el nombre de Sydney SuperDome. Más tarde pasó a llamarse Allphones Arena. Hoy es el mayor recinto cubierto de Sídney para conciertos de gira.
+El pabellón se encuentra en Sydney Olympic Park, en el barrio de Homebush, unos 15 kilómetros al oeste del centro de Sídney (CBD). Se construyó para los Juegos Olímpicos de 2000 y se inauguró en 1999 con el nombre de Sydney SuperDome. Más tarde pasó a llamarse Allphones Arena y, hasta junio de 2026, Qudos Bank Arena. Hoy es el mayor recinto cubierto de Sídney para conciertos de gira.
 
 La pista ocupa el fondo de un amplio cuenco, rodeada por tres lados de gradas escalonadas que suben hacia el techo. En un espectáculo tan cinematográfico, las localidades de la grada inferior situadas frente al escenario suelen ofrecer la mejor vista del conjunto y de su iluminación. Desde la pista se está más cerca, pero las pantallas y la estructura de luces se aprecian mejor con algo de altura.
 
@@ -65,6 +65,6 @@ Cuando la cola del tren es larga, quedarse veinte minutos en el asiento o en la 
 
 ## Entradas y localidades
 
-Las entradas se vendían en la web oficial de la gira y en la plataforma de venta asociada, enlazada desde la página del evento del Qudos Bank Arena. En las grandes giras orquestales, las ofertas de reventa suelen encarecer las localidades o vender entradas duplicadas, y el pabellón no puede ayudar con las que se compran por otros canales.
+Las entradas se vendían en la web oficial de la gira y en la plataforma de venta asociada, enlazada desde la página del evento del recinto. En las grandes giras orquestales, las ofertas de reventa suelen encarecer las localidades o vender entradas duplicadas, y el pabellón no puede ayudar con las que se compran por otros canales.
 
 A diferencia de un teatro, en un pabellón la visibilidad no es igual en todas las localidades, sobre todo en los extremos laterales del cuenco. Por eso, la ubicación en el plano de asientos importa tanto como la categoría de precio.

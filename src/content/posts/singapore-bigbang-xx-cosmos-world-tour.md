@@ -33,7 +33,7 @@ tags:
 quickAnswer: 'BigBang XX: Cosmos World Tour was set to bring the K-pop trio G-Dragon, Taeyang and Daesung to Singapore''s National Stadium on October 17, 2026. The show was part of a tour marking the group''s 20th anniversary and their first tour in nine years. It was a single Singapore date at the country''s biggest stadium venue, in the Kallang sports precinct.'
 faq:
   - q: Where exactly is the BigBang concert in Singapore held?
-    a: The concert was set for National Stadium, part of the Singapore Sports Hub in Kallang, on October 17, 2026.
+    a: The concert was set for National Stadium, part of The Kallang (formerly the Singapore Sports Hub), on October 17, 2026.
   - q: How do I get to National Stadium for the show?
     a: The Circle Line MRT stops at Stadium station, right at the Sports Hub entrance. Mountbatten station on the same line is a useful backup, especially when crowds leave after a show.
   - q: Where do I buy tickets?
@@ -44,6 +44,7 @@ faq:
     a: The Cosmos tour was billed as the group's first full world tour in nine years. It marked their 20th anniversary, with G-Dragon, Taeyang and Daesung on the bill.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## What's actually happening on October 17
 
@@ -51,7 +52,7 @@ BigBang, the group that shaped a generation of K-pop with G-Dragon, Taeyang and 
 
 ## The venue: Singapore's National Stadium
 
-National Stadium sits inside the Singapore Sports Hub in Kallang, a short ride east of the city centre. It's the country's largest arena, a retractable-roof bowl that regularly hosts the biggest touring acts to pass through Southeast Asia. K-pop stadium shows here typically use a full stadium-scale production, with tiered seating and a large centre or B-stage setup. Crowds tend to arrive in waves from early evening.
+National Stadium sits inside The Kallang (formerly the Singapore Sports Hub), a short ride east of the city centre. It's the country's largest arena, a retractable-roof bowl that regularly hosts the biggest touring acts to pass through Southeast Asia. K-pop stadium shows here typically use a full stadium-scale production, with tiered seating and a large centre or B-stage setup. Crowds tend to arrive in waves from early evening.
 
 Getting there is straightforward. The Stadium MRT station on the Circle Line sits right at the doorstep of the Sports Hub, and Mountbatten station on the same line is a short walk away as a backup exit route. Driving in is possible, but parking at the Sports Hub fills fast on event nights, so public transport both ways is usually the easier option.
 

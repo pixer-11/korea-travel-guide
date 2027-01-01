@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-mamamoo-concert
-srcHash: 'efe21d6dde53'
+srcHash: 'cb19151ded43'
 title: 'Concierto de MAMAMOO: lo que hay que saber (Singapur)'
 description: MAMAMOO tenía previsto actuar en el Singapore Indoor Stadium el 31 de julio de 2026, dentro del recinto de Kallang Sports Hub.
 quickAnswer: El concierto de MAMAMOO en Singapur estaba previsto para el 31 de julio de 2026 en el Singapore Indoor Stadium. El recinto se encuentra en Kallang, al que se llega en MRT por las estaciones Stadium o Kallang, y es el escenario que habitualmente reúne a público de K-pop de todo el sudeste asiático.
 faq:
   - q: ¿Dónde se celebra exactamente el concierto?
-    a: En el Singapore Indoor Stadium, ubicado en 2 Stadium Walk, dentro del Singapore Sports Hub, en Kallang. Las estaciones de MRT más cercanas son Stadium (Circle Line) y Kallang (East-West Line).
+    a: En el Singapore Indoor Stadium, ubicado en 2 Stadium Walk, dentro de The Kallang (antes Singapore Sports Hub). Las estaciones de MRT más cercanas son Stadium (Circle Line) y Kallang (East-West Line).
   - q: ¿Está confirmada la fecha del 31 de julio de 2026?
     a: Esa fue la fecha anunciada para este concierto en el Singapore Indoor Stadium, y también la que figuraba en los listados de la gira.
   - q: ¿Cómo puedo comprar las entradas?
@@ -26,7 +26,7 @@ A los conciertos en este recinto llegan fans desde Malasia, Indonesia, Tailandia
 
 ## Cómo llegar
 
-El Singapore Indoor Stadium está en la zona de Kallang, en 2 Stadium Walk, dentro del Singapore Sports Hub. La opción de transporte público más directa es el MRT: la estación Stadium, en la Circle Line, deja al recinto a poca distancia y bien señalizada, mientras que la estación Kallang, en la East-West Line, es una alternativa algo más alejada pero igualmente caminable cuando Stadium se congestiona tras el show.
+El Singapore Indoor Stadium está en la zona de Kallang, en 2 Stadium Walk, dentro de The Kallang (antes Singapore Sports Hub). La opción de transporte público más directa es el MRT: la estación Stadium, en la Circle Line, deja al recinto a poca distancia y bien señalizada, mientras que la estación Kallang, en la East-West Line, es una alternativa algo más alejada pero igualmente caminable cuando Stadium se congestiona tras el show.
 
 Las noches de concierto, el recinto del Sports Hub se llena de vallas de control de multitudes y salidas escalonadas, por lo que el trayecto desde la estación toma más tiempo del habitual. Para taxis y aplicaciones de transporte privado, el Sports Hub cuenta con zonas designadas de recogida y bajada, ya que las calles más cercanas al estadio suelen restringirse durante los eventos en el recinto.
 

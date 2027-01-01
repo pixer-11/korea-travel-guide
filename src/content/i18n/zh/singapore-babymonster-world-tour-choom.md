@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-babymonster-world-tour-choom
-srcHash: 'd5b64d2a3958'
+srcHash: '9ebec7b4f2d2'
 title: BABYMONSTER世界巡演[CHOOM]新加坡站：日期、门票与场馆
 description: BABYMONSTER世界巡演[CHOOM]新加坡站共两晚，日程为2026年11月28日至29日，场馆是加冷（Kallang）的新加坡室内体育馆。
-quickAnswer: BABYMONSTER世界巡演[CHOOM]新加坡站共两晚，日程为2026年11月28日至29日，场馆是加冷（Kallang）的新加坡室内体育馆（Singapore Indoor Stadium）。场馆位于新加坡体育城（Singapore Sports Hub）内，从环线体育场地铁站（Stadium MRT）步行过去很近。演出当晚，大多数观众都是乘地铁往返的。
+quickAnswer: BABYMONSTER世界巡演[CHOOM]新加坡站共两晚，日程为2026年11月28日至29日，场馆是加冷（Kallang）的新加坡室内体育馆（Singapore Indoor Stadium）。场馆位于The Kallang园区（原新加坡体育城）内，从环线体育场地铁站（Stadium MRT）步行过去很近。演出当晚，大多数观众都是乘地铁往返的。
 faq:
   - q: BABYMONSTER世界巡演[CHOOM]新加坡站的时间和地点是？
-    a: 新加坡站共两晚，日期为2026年11月28日和29日，地点是新加坡体育城内的新加坡室内体育馆，位于加冷。
+    a: 新加坡站共两晚，日期为2026年11月28日和29日，地点是The Kallang园区（原新加坡体育城）内的新加坡室内体育馆，位于加冷。
   - q: 离新加坡室内体育馆最近的地铁站是哪一站？
     a: 最近的是环线体育场地铁站（CC6），步行几分钟即到。东西线加冷地铁站（EW10）和蒙巴登地铁站（CC7）也都能走过去。散场后，不少粉丝会改去这两站搭车，避开体育场站的人潮。
   - q: 门票信息和座位图在哪里发布？

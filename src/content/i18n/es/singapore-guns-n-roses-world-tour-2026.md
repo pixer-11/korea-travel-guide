@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-guns-n-roses-world-tour-2026
-srcHash: '4a96016f8a28'
+srcHash: 'a23d667c4845'
 title: 'Guns N'' Roses World Tour 2026: fechas, entradas y recinto (Singapur)'
 description: 'El World Tour 2026 de Guns N'' Roses tenía prevista una única noche en Singapur: el 25 de noviembre de 2026, en el Estadio Nacional (National Stadium) de Kallang.'
 quickAnswer: 'El World Tour 2026 de Guns N'' Roses tenía prevista una única noche en Singapur: el 25 de noviembre de 2026, en el Estadio Nacional (National Stadium) de Kallang. La estación de MRT Stadium, de la Circle Line, desemboca directamente en el Sports Hub. Las entradas se vendieron a través del vendedor autorizado al que remitía la página oficial de la gira del grupo.'
 faq:
   - q: ¿Cuándo y dónde era el concierto en Singapur del World Tour 2026 de Guns N' Roses?
-    a: Se anunció como una única noche en el Estadio Nacional, dentro del Singapore Sports Hub de Kallang, el 25 de noviembre de 2026.
+    a: Se anunció como una única noche en el Estadio Nacional, dentro de The Kallang (antes Singapore Sports Hub), el 25 de noviembre de 2026.
   - q: ¿Cuál es la estación de MRT más cercana al Estadio Nacional?
     a: La estación Stadium (CC6), de la Circle Line, conecta directamente con el Sports Hub. La de Kallang (EW10), en la East-West Line, queda a unos 10 a 15 minutos a pie y, al terminar un concierto, suele ser la opción más rápida.
   - q: ¿Dónde se vendían las entradas?
@@ -22,7 +22,7 @@ faq:
 
 Singapur contaba con una sola fecha. Guns N' Roses tenía previsto traer su World Tour 2026 al Estadio Nacional (National Stadium) el 25 de noviembre de 2026, en el que sería su único concierto en la ciudad.
 
-El escenario encaja con un grupo hecho para los grandes recintos. A orillas de la bahía de Kallang (Kallang Basin), el Estadio Nacional es la pieza central del Singapore Sports Hub. Su cubierta abovedada tiene una sección retráctil, y su graderío figura entre los más grandes del Sudeste Asiático. Además, la fecha caía en el mes que da título a una de las baladas más conocidas del grupo.
+El escenario encaja con un grupo hecho para los grandes recintos. A orillas de la bahía de Kallang (Kallang Basin), el Estadio Nacional es la pieza central de The Kallang (antes Singapore Sports Hub). Su cubierta abovedada tiene una sección retráctil, y su graderío figura entre los más grandes del Sudeste Asiático. Además, la fecha caía en el mes que da título a una de las baladas más conocidas del grupo.
 
 ## Entradas y fuentes oficiales
 

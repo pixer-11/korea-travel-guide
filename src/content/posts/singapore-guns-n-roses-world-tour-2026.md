@@ -28,7 +28,7 @@ tags:
 quickAnswer: Guns N' Roses World Tour 2026 was set to play one night in Singapore at the National Stadium, Kallang, on 25 November 2026. Stadium MRT station on the Circle Line opens straight onto the Sports Hub. Tickets were sold through the authorised seller linked from the band's official tour page.
 faq:
   - q: When and where is the Guns N' Roses World Tour 2026 show in Singapore?
-    a: It was planned as a one-night show at the National Stadium, Singapore Sports Hub, in Kallang, on 25 November 2026.
+    a: It was planned as a one-night show at the National Stadium in The Kallang (formerly the Singapore Sports Hub) on 25 November 2026.
   - q: What is the nearest MRT station to the National Stadium?
     a: Stadium MRT station (CC6) on the Circle Line connects directly to the Sports Hub. Kallang MRT (EW10) on the East-West Line is about a 10 to 15 minute walk away and is often quicker after a show.
   - q: Where should I buy tickets?
@@ -39,12 +39,13 @@ faq:
     a: Kallang Wave Mall, attached to the Sports Hub, has food courts and restaurants. For hawker food, Old Airport Road Food Centre is one Circle Line stop away at Dakota station.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## One November night in Kallang
 
 There was only one Singapore date. Guns N' Roses were set to bring their World Tour 2026 to the National Stadium on 25 November 2026, a single show for the city.
 
-The setting suits a band built for big rooms. The National Stadium sits on the Kallang Basin as the centrepiece of the Singapore Sports Hub. Its domed roof has a retractable section, and its seating bowl is one of the largest in Southeast Asia. The date also fell in the month the band named one of its best-known ballads after.
+The setting suits a band built for big rooms. The National Stadium sits on the Kallang Basin as the centrepiece of The Kallang (formerly the Singapore Sports Hub). Its domed roof has a retractable section, and its seating bowl is one of the largest in Southeast Asia. The date also fell in the month the band named one of its best-known ballads after.
 
 ## Tickets and official sources
 

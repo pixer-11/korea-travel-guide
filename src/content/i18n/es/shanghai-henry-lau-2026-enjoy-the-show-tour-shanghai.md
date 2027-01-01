@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: shanghai-henry-lau-2026-enjoy-the-show-tour-shanghai
-srcHash: 'b54a55aac958'
+srcHash: '568e8bd50369'
 title: 'Henry Lau 2026 Enjoy The Show Tour - Shanghái: fechas, entradas y recinto (Shanghái)'
 description: La gira Henry Lau 2026 Enjoy The Show Tour ofrece en Shanghái dos noches, el 18 y el 19 de diciembre de 2026, en el Mercedes-Benz Arena (梅赛德斯-奔驰文化中心), dentro del parque de la Expo de Pudong.
-quickAnswer: La gira Henry Lau 2026 Enjoy The Show Tour ofrece en Shanghái dos noches, el 18 y el 19 de diciembre de 2026, en el Mercedes-Benz Arena (梅赛德斯-奔驰文化中心), dentro del parque de la Expo de Pudong. Para llegar, los fans suelen tomar la línea 13 del metro hasta la estación Mercedes-Benz Arena o la línea 8 hasta China Art Museum. En la China continental, las entradas para conciertos de esta envergadura suelen ser nominativas, de modo que en el acceso se comprueba el mismo pasaporte con el que se hizo la compra.
+quickAnswer: La gira Henry Lau 2026 Enjoy The Show Tour ofrece en Shanghái dos noches, el 18 y el 19 de diciembre de 2026, en el Mercedes-Benz Arena (梅赛德斯-奔驰文化中心), dentro del parque de la Expo de Pudong. La estación de metro más cercana es China Art Museum, en la línea 8. En la China continental, las entradas para conciertos de esta envergadura suelen ser nominativas, de modo que en el acceso se comprueba el mismo pasaporte con el que se hizo la compra.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Henry Lau en Shanghái en 2026?
     a: La gira mundial ENJOY THE SHOW ofrece dos noches, el 18 y el 19 de diciembre de 2026, en el Mercedes-Benz Arena (梅赛德斯-奔驰文化中心), situado en el parque de la Expo, en el distrito shanghainés de Pudong.
   - q: ¿Cuál es la estación de metro más cercana al Mercedes-Benz Arena?
-    a: La más próxima es la estación Mercedes-Benz Arena, de la línea 13. Desde la estación China Art Museum, de la línea 8, el paseo es algo más largo y pasa junto al antiguo Pabellón de China, de color rojo.
+    a: La más próxima es la estación China Art Museum, de la línea 8. Desde la estación Expo Avenue, de la línea 13, el paseo es más largo.
   - q: ¿Necesitan pasaporte los fans extranjeros para las entradas?
     a: En la China continental, los conciertos en grandes recintos suelen funcionar con entradas nominativas, que se venden en plataformas como Damai y Maoyan. Los visitantes internacionales se registran con su pasaporte y presentan ese mismo documento en el acceso.
   - q: ¿Qué se puede hacer cerca del recinto antes del espectáculo?
@@ -36,8 +36,8 @@ Desde el paseo fluvial, el recinto mira a Puxi, en la otra orilla. Al lado se le
 
 La mayoría del público llega en metro. Aunque el parque de la Expo (Expo Park) está en Pudong, tiene buenas conexiones, y dos líneas dejan muy cerca:
 
-- **Línea 13, estación Mercedes-Benz Arena** (梅赛德斯-奔驰文化中心站): es la parada más próxima, a un breve paseo del acceso principal al recinto.
-- **Línea 8, estación China Art Museum** (中华艺术宫站): exige caminar algo más, junto al antiguo Pabellón de China, y resulta práctica para quienes vienen desde la plaza del Pueblo (People's Square).
+- **Línea 8, estación China Art Museum** (中华艺术宫站): es la parada más próxima y resulta práctica para quienes llegan desde la plaza del Pueblo (People's Square).
+- **Línea 13, estación Expo Avenue** (世博大道站): el paseo es más largo y atraviesa el antiguo recinto de la Expo.
 - **Taxi o DiDi**: muchos visitantes utilizan esta aplicación de vehículos con conductor, que cuenta con puntos de recogida en torno al recinto de la Expo.
 
 Las noches de concierto, las estaciones cercanas se llenan de fans que avanzan en la misma dirección. Tras el bis, miles de personas salen a la vez. Algunos recorren a pie una o dos paradas por los bulevares de la Expo antes de subir al tren o pedir un coche, y así la espera suele ser más corta.

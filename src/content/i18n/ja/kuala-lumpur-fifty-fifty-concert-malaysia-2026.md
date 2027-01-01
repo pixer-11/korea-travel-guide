@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kuala-lumpur-fifty-fifty-concert-malaysia-2026
-srcHash: '777a152a1ecd'
+srcHash: 'f0578383d23f'
 title: FIFTY FIFTY マレーシア公演2026：日程・チケット・会場（クアラルンプール）
 description: FIFTY FIFTYのマレーシア公演2026は、2026年12月9日にZepp Kuala Lumpurで行われる公演です。会場はクアラルンプール中心部のブキッ・ビンタン・シティ・センター（Bukit Bintang City Centre、BBCC）内にあるライブホールです。
 quickAnswer: FIFTY FIFTYのマレーシア公演2026は、公演日が2026年12月9日、会場がZepp Kuala Lumpurです。Zepp Kuala Lumpurは、クアラルンプール中心部のブキッ・ビンタン・シティ・センター（Bukit Bintang City Centre、BBCC）にあるライブホールです。最寄りの鉄道駅は、LRTとKLモノレールが乗り入れるハントゥア駅（Hang Tuah）です。チケットの種類と座席配置は、公演の主催者が決めています。
@@ -32,7 +32,7 @@ Zeppは日本発のライブハウスチェーンです。クアラルンプー�
 
 この構造が観覧体験を大きく左右します。フロアでは周りの人と肩を寄せ合って立つことになりますが、スクリーンに頼らなくてもダンスの振り付けがはっきり見える距離です。上段からはフォーメーション全体をすっきり見渡せます。場所取りで押し合うより、ダンスブレイクを思い出として撮りたい人に向いています。
 
-アシアタ・アリーナ（Axiata Arena）やムルデカ・スタジアム（Stadium Merdeka）と比べるとこぢんまりとしたホールで、後方の列でもステージを近くに感じられます。
+ユニファイ・アリーナ（Unifi Arena、旧アシアタ・アリーナ）やムルデカ・スタジアム（Stadium Merdeka）と比べるとこぢんまりとしたホールで、後方の列でもステージを近くに感じられます。
 
 ## BBCCへの鉄道アクセス
 

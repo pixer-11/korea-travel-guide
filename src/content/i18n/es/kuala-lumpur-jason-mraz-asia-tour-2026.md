@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-jason-mraz-asia-tour-2026
-srcHash: '62c95881cb46'
+srcHash: '7a6d40b66350'
 title: 'Jason Mraz Asia Tour 2026: fechas, entradas y recinto (Kuala Lumpur)'
 description: La gira Jason Mraz Asia Tour 2026 tenía previsto pasar por Kuala Lumpur el sábado 31 de octubre de 2026, con concierto en el Estadio Nacional de Hockey de Bukit Jalil.
 quickAnswer: La gira Jason Mraz Asia Tour 2026 tenía prevista su parada en Kuala Lumpur el sábado 31 de octubre de 2026. El concierto era en el Estadio Nacional de Hockey (National Hockey Stadium) de Bukit Jalil, dentro del Complejo Deportivo Nacional. Lo más sencillo para llegar era tomar la línea LRT Sri Petaling hasta la estación de Bukit Jalil, que tiene acceso directo al complejo.
@@ -30,7 +30,7 @@ El anuncio daba la fecha y el recinto. No mencionaba teloneros, horarios ni repe
 
 El Estadio Nacional de Hockey se construyó para el hockey sobre hierba y no como sala de conciertos, algo que condiciona cómo se desarrolla allí un concierto.
 
-Forma parte del Complejo Deportivo Nacional (National Sports Complex), el mismo recinto deportivo de Bukit Jalil que alberga el Estadio Nacional de Bukit Jalil y el Axiata Arena. Se levantó para las pruebas de hockey de los Juegos de la Mancomunidad de Kuala Lumpur 1998. Cuando hay concierto, el escenario se monta en un extremo del campo y las gradas se elevan a ambos lados.
+Forma parte del Complejo Deportivo Nacional (National Sports Complex), el mismo recinto deportivo de Bukit Jalil que alberga el Estadio Nacional de Bukit Jalil y el Unifi Arena (antes Axiata Arena). Se levantó para las pruebas de hockey de los Juegos de la Mancomunidad de Kuala Lumpur 1998. Cuando hay concierto, el escenario se monta en un extremo del campo y las gradas se elevan a ambos lados.
 
 Como el campo está al aire libre, el sonido no se propaga igual que en un pabellón cerrado. Desde las gradas se ve el escenario desde arriba y sin obstáculos. En la pista se está más cerca, pero de pie durante todo el concierto. La categoría de la entrada determina a qué zona da acceso.
 

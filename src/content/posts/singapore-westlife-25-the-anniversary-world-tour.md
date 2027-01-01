@@ -20,7 +20,7 @@ tags:
 quickAnswer: 'The Singapore dates for Westlife 25: The Anniversary World Tour are January 16, 17 and 18, 2027, and the venue for tickets and all three nights is Singapore Indoor Stadium in Kallang. The third night was added after the first two. Stadium MRT station on the Circle Line serves the arena, and the organiser publishes ticket links and show times on its official site.'
 faq:
   - q: 'When and where is Westlife 25: The Anniversary World Tour in Singapore?'
-    a: The Singapore dates are January 16, 17 and 18, 2027, and the venue for all three nights is Singapore Indoor Stadium in Kallang, part of the Singapore Sports Hub.
+    a: The Singapore dates are January 16, 17 and 18, 2027, and the venue for all three nights is Singapore Indoor Stadium in Kallang, part of The Kallang (formerly the Singapore Sports Hub).
   - q: How do I get to Singapore Indoor Stadium by MRT?
     a: Stadium MRT station on the Circle Line is the usual stop, with a signposted walk through the Sports Hub. Kallang station on the East-West Line is the other common option, with a longer walk along the river and quieter platforms after the show.
   - q: Where are tickets and show times published?
@@ -41,7 +41,7 @@ heroImage:
     'y': 43
     top: 40
     bottom: 46
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 eventOffers:
   url: https://www.ticketmaster.sg
 ---
@@ -75,7 +75,7 @@ The upper tier is steep. That steepness is good news for sightlines, since the h
 
 ## Getting to Singapore Indoor Stadium
 
-The stadium is a low building with a sloping, pagoda-style roof, designed by the Japanese architect Kenzo Tange and opened in 1989. It stands on the Kallang Basin waterfront inside the Singapore Sports Hub, beside the much larger National Stadium.
+The stadium is a low building with a sloping, pagoda-style roof, designed by the Japanese architect Kenzo Tange and opened in 1989. It stands on the Kallang Basin waterfront inside The Kallang (formerly the Singapore Sports Hub), beside the much larger National Stadium.
 
 Stadium MRT station on the Circle Line is the usual way in, and the walk is signposted through the Sports Hub. Kallang station on the East-West Line is the other common choice, with a longer walk along the river. Taxis and ride-hail cars use pick-up points around the Sports Hub, and the venue's website shows the drop-off spots.
 

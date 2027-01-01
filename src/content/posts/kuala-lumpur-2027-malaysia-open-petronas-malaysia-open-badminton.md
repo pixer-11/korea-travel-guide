@@ -8,7 +8,7 @@ pubDate: '2026-11-18'
 eventStartDate: '2027-01-21'
 eventEndDate: '2027-01-31'
 eventRecurring: true
-eventVenue: Axiata Arena, Bukit Jalil
+eventVenue: Unifi Arena, Bukit Jalil
 eventOrganizer:
   name: Badminton Association of Malaysia
   url: https://bam.org.my/
@@ -38,7 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 55
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 eventVerifiedOn: '2026-12-27'
 eventOffers:
   url: https://www.ticket2u.com.my/event/53151/petronas-malaysia-open-2027

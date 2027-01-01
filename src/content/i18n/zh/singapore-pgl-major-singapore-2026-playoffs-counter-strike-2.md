@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-pgl-major-singapore-2026-playoffs-counter-strike-2
-srcHash: 'b3935472ea2c'
+srcHash: '6e439ba7ce4d'
 title: PGL Major新加坡2026季后赛（《反恐精英2》）：日期、门票与场馆（新加坡）
 description: PGL Major新加坡2026季后赛（《反恐精英2》）的日程为2026年12月10日至13日，地点为加冷的新加坡室内体育馆。
-quickAnswer: PGL Major新加坡2026季后赛（《反恐精英2》）的日程为2026年12月10日至13日，地点为加冷的新加坡室内体育馆（Singapore Indoor Stadium）。场馆位于新加坡体育城（Singapore Sports Hub）内，离得最近的是地铁环线的体育场站（Stadium）。门票由PGL官方票务合作方发售。
+quickAnswer: PGL Major新加坡2026季后赛（《反恐精英2》）的日程为2026年12月10日至13日，地点为加冷的新加坡室内体育馆（Singapore Indoor Stadium）。场馆位于The Kallang园区（原新加坡体育城）内，离得最近的是地铁环线的体育场站（Stadium）。门票由PGL官方票务合作方发售。
 faq:
   - q: PGL Major新加坡2026季后赛在什么时间、什么地点举办？
-    a: 日程为2026年12月10日至13日，地点为加冷新加坡体育城内的新加坡室内体育馆。
+    a: 日程为2026年12月10日至13日，地点为The Kallang园区（原新加坡体育城）内的新加坡室内体育馆。
   - q: 离新加坡室内体育馆最近的地铁站是哪一站？
     a: 最近的是环线体育场站（CC6），出站后沿有顶棚的通道步行一小段即到。东西线加冷站（EW10）步行距离稍长，但从市中心或机场过来比较方便。
   - q: 门票怎么买？

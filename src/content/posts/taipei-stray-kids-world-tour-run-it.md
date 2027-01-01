@@ -42,7 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## One night under the Taipei Dome roof
@@ -63,7 +63,7 @@ For big K-pop dates in Taiwan, sales usually go through one authorised online ti
 
 The MRT is how nearly everyone gets there. The nearest station is **Sun Yat-sen Memorial Hall (BL17)** on the Bannan (Blue) Line. Exit 5 leads almost straight to the dome along Zhongxiao East Road.
 
-- **Zhongxiao Dunhua (BL15):** one stop west, a 10–15 minute walk, and a useful escape after the show
+- **Zhongxiao Dunhua (BL16):** one stop west, a 10–15 minute walk, and a useful escape after the show
 - **Taipei City Hall (BL18):** two stops east, near Taipei 101 and the Xinyi hotels
 - **YouBike:** docks are spread through the surrounding blocks
 

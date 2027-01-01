@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-stray-kids-world-tour-run-it
-srcHash: '54d427b1b983'
+srcHash: '1b881070b311'
 title: 'Stray Kids World Tour <Run It> en Singapur: fechas, entradas y recinto'
-description: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro del Singapore Sports Hub.
-quickAnswer: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro del Singapore Sports Hub. Las entradas y los planos de asientos están a la venta en ticketmaster.sg. Para llegar, el público suele tomar la estación de MRT Stadium, en la Circle Line.
+description: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro de The Kallang (antes Singapore Sports Hub).
+quickAnswer: La gira Stray Kids World Tour <Run It> ofrece dos noches en Singapur, el 6 y el 7 de marzo de 2027, en el Singapore Indoor Stadium de Kallang, dentro de The Kallang (antes Singapore Sports Hub). Las entradas y los planos de asientos están a la venta en ticketmaster.sg. Para llegar, el público suele tomar la estación de MRT Stadium, en la Circle Line.
 faq:
   - q: ¿Cuándo y dónde actúa Stray Kids World Tour <Run It> en Singapur?
-    a: Las fechas en Singapur son el 6 y el 7 de marzo de 2027, con apertura de puertas a las 16:00 e inicio del concierto a las 18:00 ambos días. El recinto de ambas noches es el Singapore Indoor Stadium, situado en el Singapore Sports Hub de Kallang.
+    a: Las fechas en Singapur son el 6 y el 7 de marzo de 2027, con apertura de puertas a las 16:00 e inicio del concierto a las 18:00 ambos días. El recinto de ambas noches es el Singapore Indoor Stadium, situado en The Kallang (antes Singapore Sports Hub).
   - q: ¿Dónde se venden las entradas?
     a: En Ticketmaster Singapore (ticketmaster.sg) figuran las entradas y los planos de asientos. No se admite a bebés en brazos ni a niños menores de tres años. Comprar en cualquier otro sitio, y sobre todo a revendedores de las redes sociales, supone arriesgarse a recibir entradas falsas o duplicadas.
   - q: ¿Cómo llega el público al Singapore Indoor Stadium?
@@ -28,7 +28,7 @@ Stray Kids es el grupo de JYP Entertainment que debutó en 2018. Buena parte de 
 
 Obra del arquitecto japonés Kenzo Tange, el Singapore Indoor Stadium abrió sus puertas en 1989. Desde la orilla se reconoce enseguida por su amplia cubierta en pendiente. En el interior, un único graderío escalonado rodea la pista, una disposición muy adecuada para los conciertos con escenarios que se adentran entre el público.
 
-El pabellón forma parte del Singapore Sports Hub y se levanta junto al National Stadium, mucho mayor y coronado por su cúpula. Entre ambos se extiende una amplia explanada que, las noches de concierto, se llena de seguidores vestidos con atuendos inspirados en los miembros, con lightsticks y pancartas hechas a mano.
+El pabellón forma parte de The Kallang (antes Singapore Sports Hub) y se levanta junto al National Stadium, mucho mayor y coronado por su cúpula. Entre ambos se extiende una amplia explanada que, las noches de concierto, se llena de seguidores vestidos con atuendos inspirados en los miembros, con lightsticks y pancartas hechas a mano.
 
 - **Zonas de pie:** son las más próximas al escenario, aunque la visibilidad depende de la estatura. No pueden acceder a ellas los menores de 12 años ni quienes midan menos de 1,2 metros.
 - **Gradas inferiores:** el mejor equilibrio entre visibilidad y distancia para la mayoría

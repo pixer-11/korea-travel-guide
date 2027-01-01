@@ -27,12 +27,12 @@ gallery: []
 tags:
   - auckland
   - event
-quickAnswer: Robbie Williams' BRITPOP World Tour was set to play Eden Park, the stadium on the Kingsland and Mount Eden border, on Tuesday, November 24, 2026. The tour announced the date, the venue and the ticket links for the Auckland show. Most Eden Park crowds travel by train to Kingsland or Morningside station on the Western Line, because there is almost no event-day parking near the ground.
+quickAnswer: Robbie Williams' BRITPOP World Tour was set to play Eden Park, the stadium on the Kingsland and Mount Eden border, on Tuesday, November 24, 2026. The tour announced the date, the venue and the ticket links for the Auckland show. Most Eden Park crowds travel by train to Kingsland or Morningside station on the East West Line, because there is almost no event-day parking near the ground.
 faq:
   - q: When and where is the Robbie Williams BRITPOP World Tour show in Auckland?
     a: The show was set for Tuesday, November 24, 2026, at Eden Park, the stadium between Kingsland and Mount Eden, a few kilometres south-west of Auckland's city centre.
   - q: Which train station is closest to Eden Park?
-    a: Kingsland station on the Western Line is the main event station, a few minutes' walk from the ground. Morningside, one stop further west, is the other option and is usually a little less crowded.
+    a: Kingsland station on the East West Line is the main event station, a few minutes' walk from the ground. Morningside, one stop further west, is the other option and is usually a little less crowded.
   - q: Can I drive and park at Eden Park?
     a: Parking is very limited. The streets around the stadium are residential and have event-day restrictions, so most fans take the train or bus, or park well away and walk the rest.
   - q: Where is the official ticket and venue information?
@@ -41,6 +41,7 @@ faq:
     a: New North Road in Kingsland, beside the station, has bars, cafés and takeaways, though it gets crowded on event nights. Dominion Road, a short walk east, is known for budget-friendly Asian restaurants.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A stadium show on a school night
 
@@ -58,7 +59,7 @@ The stadium's stands rise straight out of those streets. You can be on a footpat
 
 ## Getting to Eden Park
 
-Rail does most of the work on event nights. Two stations on Auckland's Western Line serve the ground:
+Rail does most of the work on event nights. Two stations on Auckland's East West Line serve the ground:
 
 - **Kingsland station** is the main event station. It is a few minutes' walk from the northern gates, and it is where most of the crowd gets on and off.
 - **Morningside station** is one stop further west. It suits anyone sitting toward that end of the ground, and the platform is usually a little less crowded.

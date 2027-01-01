@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: auckland-babymonster-choom-world-tour
-srcHash: '58608d8d51e7'
+srcHash: '6ff66c10f734'
 title: BABYMONSTER CHOOM世界巡演奥克兰站：日期、门票与场馆
 description: 2026年12月8日（周二），K-pop女团BABYMONSTER将把CHOOM世界巡演带到奥克兰Spark Arena，这是本轮全球巡演的新西兰站。
-quickAnswer: 2026年12月8日（周二），K-pop女团BABYMONSTER的CHOOM世界巡演将登陆奥克兰Spark Arena，这是本轮全球巡演的新西兰站。场馆位于市中心东缘的Mahuhu Crescent，从布里托马特站（Britomart）步行约十分钟即到，因此大多数歌迷都会选择乘火车、公交或渡轮前往，而不是自驾。
+quickAnswer: 2026年12月8日（周二），K-pop女团BABYMONSTER的CHOOM世界巡演将登陆奥克兰Spark Arena，这是本轮全球巡演的新西兰站。场馆位于市中心东缘的Mahuhu Crescent，从怀特马塔站（Waitematā，原布里托马特站）步行约十分钟即到，因此大多数歌迷都会选择乘火车、公交或渡轮前往，而不是自驾。
 faq:
   - q: BABYMONSTER CHOOM世界巡演奥克兰站在何时何地举行？
     a: 演出于2026年12月8日（周二）在Spark Arena举行，场馆位于奥克兰市中心东缘的Mahuhu Crescent。
   - q: 门票和入场时间在哪里公布？
     a: Spark Arena官网的活动页面会发布各场演出的购票链接、入场时间、包袋规定和无障碍信息，票价和座位选项也一并列在那里。
   - q: 前往Spark Arena最方便的方式是什么？
-    a: 乘火车到布里托马特站，再沿码头街向东步行约十分钟即到。公交在布里托马特和海关街一带设站；渡轮停靠市中心渡轮码头，从那里步行约十五分钟。场馆附近车位有限。
+    a: 乘火车到怀特马塔站（原布里托马特站），再沿码头街向东步行约十分钟即到。公交在布里托马特和海关街一带设站；渡轮停靠市中心渡轮码头，从那里步行约十五分钟。场馆附近车位有限。
   - q: BABYMONSTER有哪些成员？
     a: BABYMONSTER是YG娱乐旗下的七人女团，成员为Ruka、Pharita、Asa、Ahyeon、Rami、Rora和Chiquita。代表作有“Sheesh”以及2024年发行的专辑Drip。
   - q: 外地歌迷一般住在哪里？
@@ -40,7 +40,7 @@ Spark Arena于2007年落成，最初名为Vector Arena。场馆为现代碗形�
 
 场馆夹在市中心海滨与帕内尔（Parnell）郊区之间，大多数人不会开车前往。主要交通方式如下：
 
-- **火车**：布里托马特站是奥克兰所有火车线路的枢纽，出站后沿码头街向东步行约十分钟即到。
+- **火车**：东西线和南城线列车停靠怀特马塔站（原布里托马特站），出站后沿码头街向东步行约十分钟即到。
 - **公交**：不少市区线路在布里托马特和海关街（Customs Street）一带设站，步行距离同样不远。
 - **渡轮**：从德文港（Devonport）、怀希基岛（Waiheke）或北岸（North Shore）过来的歌迷，会在市中心渡轮码头（Downtown Ferry Terminal）上岸，从那里向东步行约十五分钟可达场馆。
 - **自驾**：场馆附近车位有限，大型演出散场后周边街道容易堵得水泄不通。开车的人通常把车停在市中心的停车楼里，再步行过去。

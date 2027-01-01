@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-fifty-fifty-concert-malaysia-2026
-srcHash: '777a152a1ecd'
+srcHash: 'f0578383d23f'
 title: FIFTY FIFTY 2026马来西亚演唱会：日期、门票与场馆（吉隆坡）
 description: FIFTY FIFTY 2026马来西亚演唱会的演出日期为2026年12月9日，地点是Zepp吉隆坡（Zepp Kuala Lumpur）。这座现场音乐厅位于吉隆坡市中心的武吉免登城中城（Bukit Bintang City Centre，BBCC）。
 quickAnswer: FIFTY FIFTY 2026马来西亚演唱会的演出日期为2026年12月9日，场地是吉隆坡市中心武吉免登城中城（Bukit Bintang City Centre，BBCC）内的现场音乐厅Zepp吉隆坡（Zepp Kuala Lumpur）。离场馆最近的轨道交通站是汉都亚站（Hang Tuah），轻快铁（LRT）和吉隆坡单轨列车都在此停靠。门票分档和座位布局均由演唱会主办方制定。
@@ -32,7 +32,7 @@ Zepp是日本的连锁Live House品牌。吉隆坡店沿用了东京、大阪姊
 
 这样的布局很有讲究。在主场地，观众肩并肩站着，离舞台近到不用看大屏幕也能看清编舞。上层视野开阔，队形变化一览无余，如果不想挤位置，只想录下舞蹈段落留作纪念，这里就很合适。
 
-和Axiata体育馆或独立体育场相比，这里的空间算得上小巧，就连后排也会觉得离舞台很近。
+和Unifi体育馆（Unifi Arena，原亚通体育馆）或独立体育场相比，这里的空间算得上小巧，就连后排也会觉得离舞台很近。
 
 ## 乘轨道交通前往BBCC
 

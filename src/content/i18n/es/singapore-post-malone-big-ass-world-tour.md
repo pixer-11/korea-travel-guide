@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-post-malone-big-ass-world-tour
-srcHash: '6cefa6e529ae'
+srcHash: '9755d68477c8'
 title: 'Post Malone – BIG ASS World Tour: lo que había que saber (Singapur)'
 description: La gira BIG ASS World Tour de Post Malone tenía fecha prevista en el Estadio Nacional de Singapur para el 25 de septiembre de 2026, con Don Toliver como telonero.
 quickAnswer: La gira BIG ASS World Tour de Post Malone tenía fecha prevista en el Estadio Nacional de Singapur para el 25 de septiembre de 2026, con Don Toliver como telonero. Se anunciaba como su primer concierto en solitario y como cabeza de cartel en la ciudad, tras su aparición como invitado durante el fin de semana del Gran Premio de Singapur de F1 de 2023. El recinto de Kallang / Stadium cuenta con la estación Stadium de la línea Circle del MRT, y las entradas se vendían a través de Ticketmaster Singapur y del Singapore Sports Hub.
 faq:
   - q: ¿Dónde se celebra exactamente el concierto?
-    a: En el Estadio Nacional de Singapur, dentro del Singapore Sports Hub, en Kallang, con acceso directo desde la estación Stadium del MRT, en la línea Circle.
+    a: En el Estadio Nacional de Singapur, dentro de The Kallang (antes Singapore Sports Hub), con acceso directo desde la estación Stadium del MRT, en la línea Circle.
   - q: ¿Cómo se consiguen las entradas y cuánto cuestan?
     a: Las entradas se vendían a través de canales oficiales como Ticketmaster Singapur y el sitio del Singapore Sports Hub, con precios que variaban según la categoría de asiento.
   - q: ¿Quién telonea el espectáculo?
@@ -26,7 +26,7 @@ Don Toliver, colaborador habitual y compañero de sello discográfico dentro de 
 
 ## Cómo llegar al Estadio Nacional
 
-El Estadio Nacional se encuentra dentro del Singapore Sports Hub, en Kallang, en el extremo oriental del centro de la ciudad. La ruta más directa es la estación Stadium del MRT, en la línea Circle. Esta estación está integrada en el propio complejo del Sports Hub, de modo que se puede caminar directamente desde el andén hasta la explanada del estadio sin cruzar vías principales.
+El Estadio Nacional se encuentra dentro de The Kallang (antes Singapore Sports Hub), en el extremo oriental del centro de la ciudad. La ruta más directa es la estación Stadium del MRT, en la línea Circle. Esta estación está integrada en el propio complejo del Sports Hub, de modo que se puede caminar directamente desde el andén hasta la explanada del estadio sin cruzar vías principales.
 
 Quienes llegan desde el otro extremo de la línea Circle o desde las líneas East-West/North-South deben hacer transbordo en Paya Lebar, Bishan o Promenade, según el punto de partida.
 

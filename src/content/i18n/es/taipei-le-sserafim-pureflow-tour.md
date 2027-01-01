@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-le-sserafim-pureflow-tour
-srcHash: '65b6d0f00000'
+srcHash: 'c4c82f39c7c3'
 title: 'Gira Pureflow de LE SSERAFIM en Taipéi: fechas, entradas y recinto'
 description: 'La gira Pureflow de LE SSERAFIM llega al Taipei Arena, en el distrito de Songshan de Taipéi, el 14 y el 15 de noviembre de 2026, con dos conciertos en noches consecutivas: un sábado y un domingo.'
 quickAnswer: 'La gira Pureflow de LE SSERAFIM llega al Taipei Arena, en el distrito de Songshan de Taipéi, el 14 y el 15 de noviembre de 2026, con dos conciertos en noches consecutivas: un sábado y un domingo. Las entradas y los planos de asientos no dependen de la taquilla del recinto, sino de la página de venta del promotor. Lo más cómodo para llegar es el metro (MRT): basta con bajarse en la estación Taipei Arena, en la línea verde Songshan–Xindian.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde actúa LE SSERAFIM en Taipéi con la gira Pureflow?
     a: El grupo ofrece dos conciertos en el Taipei Arena, el sábado 14 y el domingo 15 de noviembre de 2026. El recinto se encuentra en la esquina de la avenida Nanjing Este con la avenida Dunhua Norte, en el distrito de Songshan.
   - q: ¿Cómo se llega al Taipei Arena en metro?
-    a: Hay que tomar la línea verde Songshan–Xindian hasta la estación Taipei Arena (G16), cuyas salidas dan a la avenida Nanjing Este, junto a la explanada del recinto. Una parada más al oeste, en Nanjing Fuxing, se puede enlazar con la línea marrón Wenhu.
+    a: Hay que tomar la línea verde Songshan–Xindian hasta la estación Taipei Arena (G17), cuyas salidas dan a la avenida Nanjing Este, junto a la explanada del recinto. Una parada más al oeste, en Nanjing Fuxing, se puede enlazar con la línea marrón Wenhu.
   - q: ¿Dónde se consulta la información sobre entradas y acceso?
     a: Las entradas no se venden en la taquilla del recinto, sino a través del promotor del concierto y de su plataforma de venta asociada. En la página de venta figuran, para cada noche, el plano de asientos, las categorías de precio, los requisitos de identificación y las normas sobre bolsos.
   - q: ¿Cómo evitan los fans las aglomeraciones en la estación al terminar el concierto?
@@ -44,7 +44,7 @@ Algunas indicaciones prácticas válidas para los conciertos de este recinto:
 
 ## En la línea verde hasta la estación Taipei Arena
 
-El metro le deja en la misma puerta. La estación Taipei Arena (G16) pertenece a la línea verde Songshan–Xindian, y sus salidas desembocan en la avenida Nanjing Este, junto a la explanada. Desde la estación central de Taipéi (Taipei Main Station), lo habitual es tomar la línea azul Bannan hasta Ximen y allí enlazar con la línea verde en dirección este. También hay quien va en la línea marrón Wenhu hasta Nanjing Fuxing y cambia de línea allí; desde esa estación, el recinto queda a una sola parada.
+El metro le deja en la misma puerta. La estación Taipei Arena (G17) pertenece a la línea verde Songshan–Xindian, y sus salidas desembocan en la avenida Nanjing Este, junto a la explanada. Desde la estación central de Taipéi (Taipei Main Station), lo habitual es tomar la línea azul Bannan hasta Ximen y allí enlazar con la línea verde en dirección este. También hay quien va en la línea marrón Wenhu hasta Nanjing Fuxing y cambia de línea allí; desde esa estación, el recinto queda a una sola parada.
 
 La mayoría de los visitantes pagan con la EasyCard, una tarjeta recargable que se vende en las máquinas de las estaciones y en las tiendas de conveniencia. Sirve para el metro y los autobuses, y también para pagar en los mostradores de 7-Eleven y FamilyMart. Está prohibido comer y beber dentro de la zona de pago del metro, y las multas se aplican de verdad, así que termine su té de burbujas antes de cruzar los tornos.
 

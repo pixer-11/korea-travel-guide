@@ -1,13 +1,13 @@
 ---
 lang: ja
 slug: singapore-pgl-major-singapore-2026-playoffs-counter-strike-2
-srcHash: 'b3935472ea2c'
+srcHash: '6e439ba7ce4d'
 title: PGL Major Singapore 2026 プレーオフ（Counter-Strike 2）：日程・チケット・会場（シンガポール）
 description: PGL Major Singapore 2026 プレーオフ（Counter-Strike 2）の会期は2026年12月10日〜13日で、会場はカラン（Kallang）のシンガポール・インドア・スタジアムでした。
-quickAnswer: PGL Major Singapore 2026 プレーオフ（Counter-Strike 2）の会期は2026年12月10日〜13日で、会場はカラン（Kallang）のシンガポール・インドア・スタジアム（Singapore Indoor Stadium）でした。アリーナはシンガポール・スポーツハブ（Singapore Sports Hub）の敷地内にあり、最寄り駅はサークル線のスタジアム駅（Stadium MRT）です。チケットはPGLの公式チケット販売パートナーを通じて販売されていました。
+quickAnswer: PGL Major Singapore 2026 プレーオフ（Counter-Strike 2）の会期は2026年12月10日〜13日で、会場はカラン（Kallang）のシンガポール・インドア・スタジアム（Singapore Indoor Stadium）でした。アリーナはザ・カラン（The Kallang、旧シンガポール・スポーツハブ）の敷地内にあり、最寄り駅はサークル線のスタジアム駅（Stadium MRT）です。チケットはPGLの公式チケット販売パートナーを通じて販売されていました。
 faq:
   - q: PGL Major Singapore 2026 プレーオフの日程と会場は？
-    a: 2026年12月10日〜13日に、カランのシンガポール・スポーツハブ内にあるシンガポール・インドア・スタジアムで行われる予定でした。
+    a: 2026年12月10日〜13日に、ザ・カラン（The Kallang、旧シンガポール・スポーツハブ）内にあるシンガポール・インドア・スタジアムで行われる予定でした。
   - q: シンガポール・インドア・スタジアムの最寄りのMRT駅は？
     a: 最寄りはサークル線のスタジアム駅（CC6）で、屋根付きの通路を少し歩けば到着します。東西線のカラン駅（EW10）は歩く距離が長くなりますが、市中心部や空港から向かう場合に便利です。
   - q: チケットの購入方法は？

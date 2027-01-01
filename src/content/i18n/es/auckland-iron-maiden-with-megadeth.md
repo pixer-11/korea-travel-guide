@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: auckland-iron-maiden-with-megadeth
-srcHash: 'ef65a10ad65c'
+srcHash: '3db21b3db97a'
 title: 'Iron Maiden y Megadeth en Auckland: fechas, entradas y recinto'
 description: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart.
-quickAnswer: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart. Las entradas para ambos conciertos de 2026 se venden a través del promotor del evento y de la cartelera oficial del propio Spark Arena. Desde la estación de Britomart se llega al recinto en unos 10–15 minutos a pie, y la mayoría del público acude en tren o caminando.
+quickAnswer: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart. Las entradas para ambos conciertos de 2026 se venden a través del promotor del evento y de la cartelera oficial del propio Spark Arena. Desde la estación de Waitematā (Britomart) se llega al recinto en unos 10–15 minutos a pie, y la mayoría del público acude en tren o caminando.
 faq:
   - q: ¿Cuándo y dónde actúan Iron Maiden y Megadeth en Auckland?
     a: Actúan dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Mahuhu Crescent, en Quay Park, en el extremo oriental del centro de Auckland.

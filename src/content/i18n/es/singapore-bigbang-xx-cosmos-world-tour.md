@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-bigbang-xx-cosmos-world-tour
-srcHash: '27dbc949ad8e'
+srcHash: 'd3dd6dcbad88'
 title: 'BigBang XX: Cosmos World Tour en Singapur: fechas, entradas y recinto'
 description: 'El 17 de octubre de 2026 era la fecha de la gira BigBang XX: Cosmos World Tour en Singapur. G-Dragon, Taeyang y Daesung tenían cita en el Estadio Nacional (National Stadium) de Kallang.'
 quickAnswer: 'Con la gira BigBang XX: Cosmos World Tour, el trío de K-pop formado por G-Dragon, Taeyang y Daesung tenía previsto actuar en el Estadio Nacional (National Stadium) de Singapur el 17 de octubre de 2026. La gira celebraba el 20.º aniversario del grupo y era la primera en nueve años. En Singapur se anunció una única fecha, en el mayor estadio del país, dentro del complejo deportivo de Kallang.'
 faq:
   - q: ¿Dónde era exactamente el concierto de BigBang en Singapur?
-    a: El concierto estaba fijado para el 17 de octubre de 2026 en el Estadio Nacional (National Stadium), que forma parte del Singapore Sports Hub, en Kallang.
+    a: El concierto estaba fijado para el 17 de octubre de 2026 en el Estadio Nacional (National Stadium), que forma parte de The Kallang (antes Singapore Sports Hub).
   - q: ¿Cómo se llegaba al Estadio Nacional para el concierto?
     a: La línea Circle del MRT para en la estación Stadium, justo a la entrada del Sports Hub. La estación de Mountbatten, en la misma línea, es una buena alternativa, sobre todo cuando el público sale en masa al final del concierto.
   - q: ¿Dónde se compraban las entradas?
@@ -26,7 +26,7 @@ Para los seguidores más veteranos, esos nueve años de espera pesaban mucho. La
 
 ## El recinto: el Estadio Nacional de Singapur
 
-El Estadio Nacional forma parte del Singapore Sports Hub, en Kallang, a poca distancia al este del centro de la ciudad. Es el mayor recinto del país. Su graderío en forma de cuenco cuenta con techo retráctil, y por él pasan con frecuencia las grandes giras que recorren el Sudeste Asiático. Los conciertos de K-pop que se celebran aquí suelen tener una producción a escala de estadio, con gradas escalonadas y un gran escenario central o secundario. El público acostumbra a llegar en oleadas desde primera hora de la tarde.
+El Estadio Nacional forma parte de The Kallang (antes Singapore Sports Hub), a poca distancia al este del centro de la ciudad. Es el mayor recinto del país. Su graderío en forma de cuenco cuenta con techo retráctil, y por él pasan con frecuencia las grandes giras que recorren el Sudeste Asiático. Los conciertos de K-pop que se celebran aquí suelen tener una producción a escala de estadio, con gradas escalonadas y un gran escenario central o secundario. El público acostumbra a llegar en oleadas desde primera hora de la tarde.
 
 Llegar no tiene complicación. La estación de MRT Stadium, en la línea Circle (Circle Line), está justo a las puertas del Sports Hub. A pocos minutos a pie, la estación de Mountbatten, en la misma línea, sirve como vía de salida alternativa. También se puede ir en coche, pero en las noches de evento el aparcamiento del Sports Hub se llena enseguida, de modo que el transporte público suele ser la opción más cómoda tanto a la ida como a la vuelta.
 

@@ -19,24 +19,25 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Macau_Taipa-Village.jpg"
 place:
-  id: "ChIJO0_8kghwATQRkbCoelrnhSQ"
-  name: "Taipa Houses"
-  address: "Estrada de Cacilhas, Carmo, Macao"
+  id: ChIJO0_8kghwATQRkbCoelrnhSQ
+  name: Taipa Houses
+  address: Avenida da Praia, Carmo Zone, Taipa, Macao
   rating: 4.2
   userRatingsTotal: 2072
-  googleMapsUrl: "https://maps.google.com/?cid=2631763933058871441&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2631763933058871441&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.1537522
   lng: 113.55943269999999
-  phone: "+853 8988 4000"
+  phone: +853 8988 4000
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 7:00 PM"
-    - "Wednesday: 10:00 AM – 7:00 PM"
-    - "Thursday: 10:00 AM – 7:00 PM"
-    - "Friday: 10:00 AM – 7:00 PM"
-    - "Saturday: 10:00 AM – 7:00 PM"
-    - "Sunday: 10:00 AM – 7:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 7:00 PM'
+    - 'Wednesday: 10:00 AM – 7:00 PM'
+    - 'Thursday: 10:00 AM – 7:00 PM'
+    - 'Friday: 10:00 AM – 7:00 PM'
+    - 'Saturday: 10:00 AM – 7:00 PM'
+    - 'Sunday: 10:00 AM – 7:00 PM'
+  addressSource: https://www.icm.gov.mo/en/housesmuseum
 tags:
   - "taipa village"
   - "Taipa Houses Museum"
@@ -61,7 +62,7 @@ updatedDate: '2027-01-01'
 
 The houses face water that has mostly disappeared. They were built in 1921 for Macanese civil servants and their families, along what was then Taipa's waterfront promenade. Land reclamation pushed the sea back. Today the verandas look across a strip of protected wetland and mangrove to the casino towers of the Cotai Strip.
 
-The houses stand shoulder to shoulder in mint green with white trim. Each has steps up to a raised veranda, and the row is shaded by banyan trees. The address on maps is Estrada de Cacilhas, but you'll find the frontage on the promenade below the church hill.
+The houses stand shoulder to shoulder in mint green with white trim. Each has steps up to a raised veranda, and the row is shaded by banyan trees. They face Avenida da Praia, the promenade below the church hill.
 
 ## What's inside each door
 

@@ -3,11 +3,11 @@ lang: zh
 slug: little-india-super-deluxe-kitchen
 srcHash: '27908b89e2f1'
 title: Super Deluxe Kitchen：小印度美食指南
-description: Super Deluxe Kitchen（29 Upper Weld Rd, Singapore 207386）是一家口碑颇佳的印度餐厅，藏身于小印度的僻静小巷中，从加冷峇鲁（Jalan Besar）和花拉公园（Farrer Park）地铁站步行即可抵达。
-quickAnswer: Super Deluxe Kitchen（29 Upper Weld Rd, Singapore 207386）是一家口碑颇佳的印度餐厅，藏身于小印度的僻静小巷中，从加冷峇鲁（Jalan Besar）和花拉公园（Farrer Park）地铁站步行不远即可抵达。这里主打安得拉菜及其他南印度菜式——比亚尼饭（biryani）、各式咖喱，还有炭炉现烤的印度面饼，用餐时段常常座无虚席。想不排队就有位子，建议避开高峰时段前往（可选午市刚开、或晚上8:30以后）。
+description: Super Deluxe Kitchen（29 Upper Weld Rd, Singapore 207386）是一家口碑颇佳的印度餐厅，藏身于小印度的僻静小巷中，从惹兰勿刹（Jalan Besar）和花拉公园（Farrer Park）地铁站步行即可抵达。
+quickAnswer: Super Deluxe Kitchen（29 Upper Weld Rd, Singapore 207386）是一家口碑颇佳的印度餐厅，藏身于小印度的僻静小巷中，从惹兰勿刹（Jalan Besar）和花拉公园（Farrer Park）地铁站步行不远即可抵达。这里主打安得拉菜及其他南印度菜式——比亚尼饭（biryani）、各式咖喱，还有炭炉现烤的印度面饼，用餐时段常常座无虚席。想不排队就有位子，建议避开高峰时段前往（可选午市刚开、或晚上8:30以后）。
 faq:
   - q: 去Super Deluxe Kitchen该怎么坐地铁？
-    a: 最近的地铁站是加冷峇鲁站（Jalan Besar，滨海市区线），步行只要两分钟左右；花拉公园站（Farrer Park，东北线）则约需10分钟。如果想先在街区里逛一逛，也可以从小印度站（Little India，东北线／滨海市区线换乘站）步行过去，大约需要10分钟。
+    a: 最近的地铁站是惹兰勿刹站（Jalan Besar，滨海市区线），步行只要两分钟左右；花拉公园站（Farrer Park，东北线）则约需10分钟。如果想先在街区里逛一逛，也可以从小印度站（Little India，东北线／滨海市区线换乘站）步行过去，大约需要10分钟。
   - q: Super Deluxe Kitchen适合素食者吗？
     a: 适合。和小印度大多数印度餐厅一样，这里除了肉类和炭炉烤制菜品外，通常也备有相当丰富的素食咖喱和面饼选择，素食者和非素食者同桌用餐完全没问题。
   - q: 什么时间去可以避开人流高峰？
@@ -26,7 +26,7 @@ Super Deluxe Kitchen在超过2,500条评价中拿下4.8分的高分，凭借稳�
 
 ## 交通方式
 
-餐厅坐落在29 Upper Weld Rd，位于小印度主要商业街区背后较为安静的巷弄中。最近的地铁站是加冷峇鲁站（Jalan Besar，滨海市区线），步行只要两分钟左右；花拉公园站（Farrer Park，东北线）步行则约10分钟。如果从小印度站（Little India，东北线／滨海市区线换乘站）出发，向东步行约10分钟稍远一些，不过一路会经过香料店、花环摊和纱丽店，如果时间充裕，这条路线走起来相当有意思。
+餐厅坐落在29 Upper Weld Rd，位于小印度主要商业街区背后较为安静的巷弄中。最近的地铁站是惹兰勿刹站（Jalan Besar，滨海市区线），步行只要两分钟左右；花拉公园站（Farrer Park，东北线）步行则约10分钟。如果从小印度站（Little India，东北线／滨海市区线换乘站）出发，向东步行约10分钟稍远一些，不过一路会经过香料店、花环摊和纱丽店，如果时间充裕，这条路线走起来相当有意思。
 
 Upper Weld Road可以行车，打车或叫车前往都很方便，不过停车位有限，所以搭乘公共交通会更实际。
 

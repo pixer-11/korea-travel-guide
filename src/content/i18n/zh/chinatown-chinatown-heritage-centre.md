@@ -40,7 +40,7 @@ faq:
 
 ## 周边景点
 
-宝塔街(Pagoda Street)本身就值得在参观前后慢慢走一走，街道两旁摆满出售扇子、印章以及各类游客纪念品的摊位。新加坡最古老的兴都庙——马里安曼兴都庙(Sri Mariamman Temple)距此步行五分钟，位于桑德桥路(South Bridge Road)上，建筑风格和氛围与原貌馆形成鲜明对比。佛牙寺龙华院及博物馆(Buddha Tooth Relic Temple and Museum)也在桑德桥路上，相隔几条街，是不错的第二处历史文化景点。至于用餐，史密斯街(Smith Street)上的牛车水大厦小贩中心(Chinatown Complex Food Centre)是该区最大的小贩中心，参观完原貌馆后来这里吃午餐十分方便。
+宝塔街(Pagoda Street)本身就值得在参观前后慢慢走一走，街道两旁摆满出售扇子、印章以及各类游客纪念品的摊位。新加坡最古老的兴都庙——马里安曼兴都庙(Sri Mariamman Temple)距此步行五分钟，位于桥南路(South Bridge Road)上，建筑风格和氛围与原貌馆形成鲜明对比。佛牙寺龙华院及博物馆(Buddha Tooth Relic Temple and Museum)也在桥南路上，相隔几条街，是不错的第二处历史文化景点。至于用餐，史密斯街(Smith Street)上的牛车水大厦小贩中心(Chinatown Complex Food Centre)是该区最大的小贩中心，参观完原貌馆后来这里吃午餐十分方便。
 
 ## 像本地人一样游览的小贴士
 

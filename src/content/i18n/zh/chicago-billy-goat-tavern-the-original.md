@@ -9,7 +9,7 @@ faq:
   - q: 什么时候去人最少？
     a: 根据通常的客流情况，工作日早上7点到10点是人最少的时段。周末几乎全天都很热闹，中午12点到晚上10点是人最多的高峰期。
   - q: 怎么去比利山羊酒馆原始店？
-    a: 它位于北密歇根大道（North Michigan Avenue）下层，靠近瑞格利大厦（Wrigley Building）和密歇根大道桥（Michigan Avenue Bridge）——留意标有“Lower Michigan Avenue”字样的楼梯口。从CTA的Grand红线站步行过来很近。
+    a: 它位于北密歇根大道（North Michigan Avenue）下层，靠近箭牌大厦（Wrigley Building）和密歇根大道桥（Michigan Avenue Bridge）——留意标有“Lower Michigan Avenue”字样的楼梯口。从CTA的Grand红线站步行过来很近。
   - q: 应该点什么？
     a: 经典点法是双层芝士堡（“cheezborger”），配一份薯片和一杯汽水。菜单上没有薯条，只有薯片。
   - q: 消费多少？怎么付款？
@@ -28,7 +28,7 @@ faq:
 
 ## 交通指南
 
-地下层入口位于北密歇根大道下方，靠近瑞格利大厦（Wrigley Building）和论坛报大楼（Tribune Tower），距密歇根大道桥（Michigan Avenue Bridge）不远。如果搭乘芝加哥公交系统（CTA），从Grand红线站步行过来很近；不过有几条密歇根大道的公交线路停靠得更近。留意标着“Lower Michigan Avenue”的楼梯口——入口不止一处，第一次来的人常常要绕楼一圈，才能找到正确的那道楼梯下去。
+地下层入口位于北密歇根大道下方，靠近箭牌大厦（Wrigley Building）和论坛报大楼（Tribune Tower），距密歇根大道桥（Michigan Avenue Bridge）不远。如果搭乘芝加哥公交系统（CTA），从Grand红线站步行过来很近；不过有几条密歇根大道的公交线路停靠得更近。留意标着“Lower Michigan Avenue”的楼梯口——入口不止一处，第一次来的人常常要绕楼一圈，才能找到正确的那道楼梯下去。
 
 ## 吃什么
 

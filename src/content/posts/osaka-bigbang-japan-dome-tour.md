@@ -38,12 +38,13 @@ faq:
   - q: Which venue is the Osaka dome show?
     a: Osaka's only dome is Kyocera Dome Osaka in Nishi-ku, and it was BIGBANG's Osaka stop on earlier Japan dome tours. The organiser's official site lists the venue for each date.
   - q: What is the easiest station for Kyocera Dome Osaka?
-    a: Dome-mae Chiyozaki Station on the Osaka Metro Nagahori Tsurumi-ryokuchi Line is the closest. Osaka Dome-mae on the Hanshin Namba Line runs direct to Namba. JR Taisho on the Loop Line is a few minutes' walk further, and Kujo on the Chuo Line is a quieter way home.
+    a: Dome-mae Chiyozaki Station on the Osaka Metro Nagahori Tsurumi-ryokuchi Line is the closest. Dome-mae on the Hanshin Namba Line runs direct to Namba. JR Taisho on the Loop Line is a few minutes' walk further, and Kujo on the Chuo Line is a quieter way home.
   - q: Do I need ID to enter a Japanese dome concert?
     a: Often, yes. Japanese venues regularly check photo ID against the name on a digital ticket, so tickets bought in someone else's name can be refused. Overseas fans usually bring their passport.
   - q: Where do fans usually stay for the Osaka shows?
     a: Most stay in Namba or Shinsaibashi, a few minutes from the dome on the Hanshin Namba Line, or in Umeda near JR Osaka Station. When those areas fill up, fans look further along the Hanshin line toward Amagasaki and Kobe.
 aiGenerated: true
+updatedDate: '2027-01-01'
 ---
 
 ## Three nights in Osaka
@@ -61,7 +62,7 @@ Osaka has one dome: Kyocera Dome Osaka. It's the silver, flying-saucer-shaped ro
 Several rail lines meet at the dome, which helps when tens of thousands of people leave together:
 
 - **Dome-mae Chiyozaki Station** (Osaka Metro Nagahori Tsurumi-ryokuchi Line) is the closest, a short walk to the gates.
-- **Osaka Dome-mae Station** (Hanshin Namba Line) runs straight through to Namba and Kobe-Sannomiya.
+- **Dome-mae Station** (Hanshin Namba Line) runs straight through to Namba and Kobe-Sannomiya.
 - **Taisho Station** (JR Osaka Loop Line) is a slightly longer walk. Many fans pick it because the Loop Line spreads the crowd across the city.
 - **Kujo Station** (Osaka Metro Chuo Line) sits across the river and is quieter on the way home.
 
@@ -89,7 +90,7 @@ Paper fans and handmade boards are welcome if they stay below head height so the
 
 ## Where fans stay and eat
 
-Many visitors stay in **Namba** or **Shinsaibashi**. The Hanshin Namba Line takes you from there to Osaka Dome-mae in a few minutes, and after the show Dotonbori's late-night counters are close by. You'll find takoyaki stands and kushikatsu bars still serving after a dome show lets out.
+Many visitors stay in **Namba** or **Shinsaibashi**. The Hanshin Namba Line takes you from there to Dome-mae in a few minutes, and after the show Dotonbori's late-night counters are close by. You'll find takoyaki stands and kushikatsu bars still serving after a dome show lets out.
 
 **Umeda** is the other common base. JR Osaka Station is on the Loop Line to Taisho, and from there the Shinkansen at Shin-Osaka is easy to reach. Fans coming from Korea usually fly into Kansai International Airport. The Nankai line runs straight to Namba.
 

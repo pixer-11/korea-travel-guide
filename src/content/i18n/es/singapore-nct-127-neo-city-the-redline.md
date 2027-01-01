@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-nct-127-neo-city-the-redline
-srcHash: '3373cae02a23'
+srcHash: 'ad1f3b849d59'
 title: 'NCT 127 Neo City: The Redline en Singapur: fechas, entradas y recinto'
 description: 'La gira mundial NCT 127 Neo City: The Redline tenía anunciada su parada en Singapur para el 18 de octubre de 2026, en el Singapore Indoor Stadium de Kallang.'
 quickAnswer: 'La parada singapurense de la gira mundial NCT 127 Neo City: The Redline estaba programada para el 18 de octubre de 2026 en el Singapore Indoor Stadium, en el barrio de Kallang. Desde la estación de MRT Stadium, en la Circle Line, se llegaba al recinto en pocos minutos por un paseo cubierto. Para esquivar las aglomeraciones del final, los fans solían salir por Stadium o caminar hasta la estación de Kallang.'
 faq:
   - q: '¿Cuándo y dónde fue el concierto de NCT 127 Neo City: The Redline en Singapur?'
-    a: La fecha anunciada era el 18 de octubre de 2026, en el Singapore Indoor Stadium de Kallang, dentro del complejo Singapore Sports Hub.
+    a: La fecha anunciada era el 18 de octubre de 2026, en el Singapore Indoor Stadium de Kallang, dentro del complejo The Kallang (antes Singapore Sports Hub).
   - q: ¿Qué estación de MRT queda más cerca del Singapore Indoor Stadium?
     a: La de Stadium (CC6), en la Circle Line, comunicada con el recinto por pasillos cubiertos que pasan junto al Kallang Wave Mall. Al terminar el concierto, Kallang (EW10) y Mountbatten (CC7) eran alternativas a las que se podía llegar a pie.
   - q: ¿Dónde se publicaban las fechas de la gira y los enlaces de venta de entradas?
@@ -35,7 +35,7 @@ Lo que deparaba la noche:
 
 ## Cómo llegar y cómo salir
 
-La estación más cercana es la de MRT Stadium (CC6, Circle Line). De ella parten unos pasillos cubiertos que, tras dejar atrás el centro comercial Kallang Wave Mall, desembocan en el recinto, situado en el complejo Singapore Sports Hub junto al Estadio Nacional. Los tornos del MRT admiten tarjetas bancarias sin contacto y pagos con el móvil, por lo que nadie tenía que hacer cola ante las máquinas expendedoras.
+La estación más cercana es la de MRT Stadium (CC6, Circle Line). De ella parten unos pasillos cubiertos que, tras dejar atrás el centro comercial Kallang Wave Mall, desembocan en el recinto, situado en el complejo The Kallang (antes Singapore Sports Hub) junto al Estadio Nacional. Los tornos del MRT admiten tarjetas bancarias sin contacto y pagos con el móvil, por lo que nadie tenía que hacer cola ante las máquinas expendedoras.
 
 El verdadero cuello de botella era la salida. Cuando un recinto lleno se vacía hacia la estación de Stadium, las colas en el andén avanzan con lentitud. Muchos asistentes caminaban unos 15 minutos hacia el oeste, hasta la estación de Kallang (EW10, East-West Line), o hacia el noreste, hasta la de Mountbatten (CC7), y subían al tren allí.
 

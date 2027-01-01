@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-a-ap-rocky-don-t-be-dumb-world-tour
-srcHash: 'b0818e314db9'
+srcHash: '5bfc2074c060'
 title: A$AP Rocky“Don't Be Dumb”世界巡演奥克兰站：日期、门票与场馆
 description: A$AP Rocky“Don't Be Dumb”世界巡演奥克兰站的日程为2026年12月12日，场馆为Spark Arena。这是他八年来的首场新西兰演出。
 quickAnswer: A$AP Rocky“Don't Be Dumb”世界巡演奥克兰站的日程为2026年12月12日，场馆为Spark Arena。这是他八年来的首场新西兰演出。场馆位于市中心东缘的Mahuhu Crescent，从Waitematā（Britomart）站步行过去很方便。
@@ -40,7 +40,7 @@ Spark Arena于2007年开业，当时名为Vector Arena。场馆呈马蹄形，�
 
 场馆位于Quay Park，夹在Britomart街区与帕奈尔（Parnell）之间。从Waitematā站（又称Britomart站）出发，沿Quay Street向东走，再拐上Mahuhu Crescent，全程约10–15分钟。
 
-- **火车：** 奥克兰所有铁路线都在Waitematā（Britomart）站交汇
+- **火车：** 东西线和南城线列车停靠Waitematā（Britomart）站
 - **公交与渡轮：** 公交总站位于Quay Street，渡轮则停靠市中心渡轮码头（Downtown Ferry Terminal），两处离场馆都只有几步路
 - **自驾：** Quay Park一带车位有限，因此大多数观众选择公共交通
 - **网约车：** 返场曲结束后上车点会非常拥堵，不少人先步行到Britomart一带再叫车

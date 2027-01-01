@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-westlife-25-the-anniversary-world-tour
-srcHash: '7bfd1f216800'
+srcHash: '83e42041f861'
 title: 'Westlife 25: The Anniversary World Tour en Auckland: fechas, entradas y recinto'
 description: 'En noviembre de 2026, Westlife 25: The Anniversary World Tour llega al Spark Arena de Auckland. Las entradas se venden por los canales oficiales de la gira y del recinto.'
 quickAnswer: 'En noviembre de 2026, Westlife 25: The Anniversary World Tour llega al Spark Arena de Auckland. Las entradas se venden por los canales oficiales de la gira y del recinto. El pabellón está en Quay Park, en el extremo oriental del centro, a pocos minutos a pie de Britomart, el gran nudo de trenes y transbordadores. Por eso la mayoría de los seguidores prescinde del coche.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuándo actúa Westlife en Auckland?
     a: El concierto de Auckland es en noviembre de 2026. La fecha exacta y los enlaces oficiales de venta figuran en la web oficial de la gira y en la página de eventos del Spark Arena.
   - q: ¿Cómo se llega al Spark Arena en transporte público?
-    a: Cualquier tren lleva hasta el nudo de Britomart, en el centro, y los transbordadores atracan justo al lado, en la Downtown Ferry Terminal. Desde allí basta con caminar hacia el este por Quay Street hasta Quay Park, un trayecto de unos diez minutos. En autobuses, trenes y transbordadores se puede pagar con la tarjeta AT HOP o con tarjeta bancaria sin contacto.
+    a: El tren lleva hasta el nudo de Britomart, en el centro, y los transbordadores atracan justo al lado, en la Downtown Ferry Terminal. Desde allí basta con caminar hacia el este por Quay Street hasta Quay Park, un trayecto de unos diez minutos. En autobuses, trenes y transbordadores se puede pagar con la tarjeta AT HOP o con tarjeta bancaria sin contacto.
   - q: ¿Es fácil aparcar en el Spark Arena?
     a: En el centro de Auckland hay poco aparcamiento, y en las noches de grandes conciertos el tráfico alrededor de Quay Park se vuelve denso. Muchos seguidores dejan el coche más lejos o van en tren, que permite marcharse antes al terminar la noche.
   - q: ¿Dónde se puede comer antes del concierto?
@@ -36,7 +36,7 @@ Quien quiera estar cerca debe ir a pista. Desde las gradas elevadas, en cambio, 
 
 Lo más sencillo es el tren. El pabellón queda a unos diez minutos a pie de Britomart, el nudo central de trenes y transbordadores de la ciudad. Basta con seguir el paseo marítimo hacia el este por Quay Street y girar después en dirección a Quay Park.
 
-- **Tren:** todas las líneas de cercanías terminan en el nudo de Britomart, en el centro. Desde allí se camina hacia el este.
+- **Tren:** los trenes de las líneas East West y South City paran en la estación de Waitematā (Britomart), en el centro. Desde allí se camina hacia el este.
 - **Transbordador:** los barcos procedentes de Devonport, Waiheke y la North Shore llegan a la Downtown Ferry Terminal, junto a Britomart.
 - **Autobús:** muchas líneas urbanas paran en Customs Street y Quay Street, a poca distancia a pie.
 - **Coche:** en el centro hay poco aparcamiento, y el tráfico se intensifica antes de los grandes conciertos. Muchos seguidores aparcan más lejos y terminan el trayecto en tren.

@@ -30,10 +30,10 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: The Maroon 5 Asia Tour 2027 Singapore date is February 12, 2027, at National Stadium in Kallang, and tickets are mobile-only on Ticketmaster.sg. Each transaction allows up to 6 tickets during presales and general sale, and the tickets open in a phone's web browser. The stadium is part of the Singapore Sports Hub, served by Stadium MRT station on the Circle Line.
+quickAnswer: The Maroon 5 Asia Tour 2027 Singapore date is February 12, 2027, at National Stadium in Kallang, and tickets are mobile-only on Ticketmaster.sg. Each transaction allows up to 6 tickets during presales and general sale, and the tickets open in a phone's web browser. The stadium is part of The Kallang (formerly the Singapore Sports Hub), served by Stadium MRT station on the Circle Line.
 faq:
   - q: When and where is Maroon 5 playing in Singapore in 2027?
-    a: The Singapore date is February 12, 2027, and the venue is National Stadium at the Singapore Sports Hub in Kallang.
+    a: The Singapore date is February 12, 2027, and the venue is National Stadium at The Kallang (formerly the Singapore Sports Hub).
   - q: How do Maroon 5 Singapore tickets work?
     a: Tickets are mobile-only and open in a mobile web browser through Ticketmaster.sg. Each transaction is limited to 6 tickets, during both the presales and the general sale. Children under six cannot enter. The official ticket page on ticketmaster.sg lists the seating plan, the categories and the prices.
   - q: What is the best way to get to National Stadium?
@@ -44,12 +44,12 @@ faq:
     a: Kallang Wave Mall, on the Sports Hub grounds, has casual restaurants and a supermarket. Old Airport Road Food Centre, near Dakota station, is one of Singapore's best-known hawker centres and the closest one to the stadium.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## One night under the dome in Kallang
 
-Singapore gets a single night. The date is February 12, 2027, and the venue is National Stadium, the domed centrepiece of the Singapore Sports Hub in Kallang. It is one stop on Maroon 5's Asia 2027 tour.
+Singapore gets a single night. The date is February 12, 2027, and the venue is National Stadium, the domed centrepiece of The Kallang (formerly the Singapore Sports Hub). It is one stop on Maroon 5's Asia 2027 tour.
 
 The stadium reads as a huge silver shell from the waterfront. Its retractable roof curves over a steep seating bowl, and the building sits on the edge of the Kallang Basin. Singapore Indoor Stadium and the Kallang Wave Mall share the same grounds, so the whole precinct fills up on a concert night.
 

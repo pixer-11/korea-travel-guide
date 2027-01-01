@@ -21,7 +21,7 @@ faq:
   - q: When and where is Jason Mraz playing in Bangkok in 2026?
     a: The show was set for Thursday, October 29, 2026 at BITEC Live in Bang Na, Bangkok.
   - q: How do I get to BITEC Live?
-    a: BITEC Live is served by the BTS Sukhumvit Line at Bang Na station (E14). A covered skywalk connects the station to the BITEC complex. Taxis are slow on a Thursday evening, when traffic on Sukhumvit and Bang Na-Trat Road is heavy.
+    a: BITEC Live is served by the BTS Sukhumvit Line at Bang Na station (E13). A covered skywalk connects the station to the BITEC complex. Taxis are slow on a Thursday evening, when traffic on Sukhumvit and Bang Na-Trat Road is heavy.
   - q: Is this a solo acoustic show?
     a: No. It was announced as a full-band show, part of his first Asian tour in seven years and his fifth Bangkok visit.
   - q: Where should I buy tickets?
@@ -40,6 +40,7 @@ heroImage:
     'y': 24
     top: 9
     bottom: 38
+updatedDate: '2027-01-01'
 ---
 ## A fifth Bangkok night, with the band
 
@@ -49,7 +50,7 @@ His songs have a devoted audience here. "I'm Yours", "Lucky" and "I Won't Give U
 
 ## Getting to BITEC in Bang Na
 
-The venue sits in the BITEC exhibition complex on Bang Na-Trat Road, southeast of central Sukhumvit. The simplest route is the BTS Sukhumvit Line to **Bang Na station (E14)**. From there, a covered elevated walkway leads straight into the BITEC complex, so you never touch the road.
+The venue sits in the BITEC exhibition complex on Bang Na-Trat Road, southeast of central Sukhumvit. The simplest route is the BTS Sukhumvit Line to **Bang Na station (E13)**. From there, a covered elevated walkway leads straight into the BITEC complex, so you never touch the road.
 
 A Thursday evening in Bangkok means rush hour on Sukhumvit. Roads near Bang Na clog badly, and a car can stall for an hour on a trip the train covers in minutes. Late October also sits at the tail of the rainy season, and the covered skywalk keeps people dry while ride queues outside do not.
 

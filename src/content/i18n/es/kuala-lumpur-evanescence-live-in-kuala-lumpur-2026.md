@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kuala-lumpur-evanescence-live-in-kuala-lumpur-2026
-srcHash: 'abe7bd687ff5'
+srcHash: '4744dbf705be'
 title: 'Evanescence en directo en Kuala Lumpur 2026: fechas, entradas y recinto (Kuala Lumpur)'
 description: Evanescence anunció un concierto en Kuala Lumpur el 28 de noviembre de 2026 en el Estadio Nacional de Hockey de Bukit Jalil, presentado como su única actuación en el Sudeste Asiático.
 quickAnswer: El concierto de Evanescence en Kuala Lumpur estaba previsto para el 28 de noviembre de 2026 en el Estadio Nacional de Hockey (National Hockey Stadium), en Bukit Jalil. Se anunció como la única actuación del grupo en el Sudeste Asiático. Junto al complejo deportivo se encuentra la estación Bukit Jalil, en la línea Sri Petaling del LRT. El recinto es al aire libre y noviembre cae en plena temporada de monzones en Kuala Lumpur.
 faq:
   - q: ¿Dónde era el concierto de Evanescence en Kuala Lumpur en 2026?
-    a: El escenario elegido fue el Estadio Nacional de Hockey (Stadium Hoki Nasional), que forma parte del Complejo Deportivo Nacional de Bukit Jalil, en Kuala Lumpur. En ese mismo complejo se encuentran el Estadio Nacional y el Axiata Arena.
+    a: El escenario elegido fue el Estadio Nacional de Hockey (Stadium Hoki Nasional), que forma parte del Complejo Deportivo Nacional de Bukit Jalil, en Kuala Lumpur. En ese mismo complejo se encuentran el Estadio Nacional y el Unifi Arena (antes Axiata Arena).
   - q: ¿Cuál era la forma más sencilla de llegar al Estadio Nacional de Hockey?
     a: En tren, con la línea Sri Petaling del LRT, que para en la estación Bukit Jalil, situada junto al complejo deportivo. Desde allí se llega a pie atravesando el recinto. Quienes venían de las líneas Kelana Jaya o Ampang hacían transbordo en Masjid Jamek; desde el KL Monorail, en Hang Tuah.
   - q: ¿El recinto era cubierto o al aire libre?
@@ -30,7 +30,7 @@ El atractivo apenas necesita explicación. Con *Fallen*, publicado en 2003, "Bri
 
 El recinto se encuentra dentro del Complejo Deportivo Nacional de Bukit Jalil, en el sur de Kuala Lumpur. En la ciudad se le conoce como Stadium Hoki Nasional (National Hockey Stadium). Se construyó para el hockey sobre hierba y su césped artificial está a cielo abierto.
 
-Sus vecinos son mucho más grandes. Justo al lado se alza el Estadio Nacional de Bukit Jalil, el mayor campo de fútbol del país. Al mismo complejo pertenece el Axiata Arena, el pabellón cubierto que acoge a muchos artistas en gira. En las noches de grandes conciertos, la señalización y el personal de organización suelen encauzar al público entre los distintos edificios.
+Sus vecinos son mucho más grandes. Justo al lado se alza el Estadio Nacional de Bukit Jalil, el mayor campo de fútbol del país. Al mismo complejo pertenece el Unifi Arena (antes Axiata Arena), el pabellón cubierto que acoge a muchos artistas en gira. En las noches de grandes conciertos, la señalización y el personal de organización suelen encauzar al público entre los distintos edificios.
 
 El complejo es muy extenso. Equivocarse de lado del estadio principal puede costar una larga caminata, así que el número de puerta tiene su importancia.
 

@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: true
 heldReason: past-event
+updatedDate: '2027-01-01'
 ---
 
 ## "Cupid" plays Hang Tuah
@@ -58,7 +59,7 @@ Zepp is a Japanese chain of live houses. The Kuala Lumpur branch follows the sam
 
 That layout matters. On the floor you're standing shoulder to shoulder, close enough to see choreography without leaning on the screens. From the upper level you get a clean, full view of formations, which suits anyone who wants to film the dance breaks for memory rather than fight for space.
 
-The room is compact compared with Axiata Arena or Stadium Merdeka. Even the back rows feel near the stage.
+The room is compact compared with Unifi Arena (formerly Axiata Arena) or Stadium Merdeka. Even the back rows feel near the stage.
 
 ## Reaching BBCC by rail
 

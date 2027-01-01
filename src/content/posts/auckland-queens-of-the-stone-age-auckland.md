@@ -32,7 +32,7 @@ faq:
   - q: When and where do Queens of the Stone Age play in Auckland?
     a: The show is on Sunday, December 20, 2026, at Spark Arena on Mahuhu Crescent in Parnell, on the eastern edge of the CBD.
   - q: How do I get to Spark Arena by public transport?
-    a: Take any train or a city bus to the Britomart hub, then walk about 10 minutes east along Quay Street or Beach Road. The Strand station is closer, on the Parnell side. Sunday services run less often than on weekdays.
+    a: Take a train or a city bus to the Britomart hub, then walk about 10 minutes east along Quay Street or Beach Road. The Strand station is closer, on the Parnell side. Sunday services run less often than on weekdays.
   - q: Where is the best area to stay for the concert?
     a: The CBD, Britomart and Parnell are all within walking distance of the arena, so you can walk back after the encore.
   - q: What is the seating like at Spark Arena?
@@ -45,6 +45,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.co.nz
+updatedDate: '2027-01-01'
 ---
 
 ## Desert rock on the waterfront
@@ -68,7 +69,7 @@ Concourses ring the bowl behind the seating, with bars and food counters along t
 
 Most people come on foot from downtown. From the Britomart transport hub at the bottom of Queen Street, the walk east along Quay Street or Beach Road takes about 10 minutes and is flat the whole way. The Strand station is closer still, on the Parnell side.
 
-- **Train:** Britomart is the end of the line for every Auckland suburban route. On a Sunday night, services run less often than on weekdays.
+- **Train:** East West and South City line trains stop at Waitematā (Britomart) station. On a Sunday night, services run less often than on weekdays.
 - **Bus:** many city routes finish at or near Britomart.
 - **Ferry:** the Downtown Ferry Terminal is a short walk west of Britomart, so Devonport and Waiheke are reachable. Late Sunday sailings are limited.
 - **Car:** paid parking is limited around the arena, and traffic on Quay Street backs up after the encore.

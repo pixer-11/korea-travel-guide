@@ -47,7 +47,7 @@ faq:
   - q: Where exactly is YANG Gallery on Orchard Road?
     a: 'It''s at 581 Orchard Rd, unit #01-11, on the ground floor of Voco Orchard, opposite Forum The Shopping Mall and Far East Shopping Centre, at the western end of Orchard Road.'
   - q: What is the nearest MRT station?
-    a: Orchard MRT (North-South and Thomson-East Coast lines) is roughly an 8–10 minute walk west past Wheelock Place. Orchard Boulevard MRT on the Thomson-East Coast Line is also close.
+    a: Orchard MRT (North-South and Thomson-East Coast lines) is roughly an 8–10 minute walk west past Landmark Orchard, the former Wheelock Place. Orchard Boulevard MRT on the Thomson-East Coast Line is also close.
   - q: What are the opening hours?
     a: 10am–7pm, Monday through Sunday. Hours can change, so check before a special trip.
   - q: How long should I spend there?
@@ -56,7 +56,7 @@ faq:
     a: Ask the staff first. Photo rules can vary by artist and exhibition.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## A gallery between the boutiques
@@ -69,7 +69,7 @@ That's part of the draw. This end of Orchard sees less foot traffic than the ION
 
 The address is 581 Orchard Rd, #01-11 Voco Orchard, Singapore 238883. Voco Orchard is on the north side of the road, across from Forum The Shopping Mall and Far East Shopping Centre.
 
-- **Orchard MRT** (North-South Line and Thomson-East Coast Line): leave through the ION Orchard side and walk west past Wheelock Place, roughly 8–10 minutes on covered pavement.
+- **Orchard MRT** (North-South Line and Thomson-East Coast Line): leave through the ION Orchard side and walk west past Landmark Orchard (formerly Wheelock Place), roughly 8–10 minutes on covered pavement.
 - **Orchard Boulevard MRT** (Thomson-East Coast Line): a shorter walk if you come from the Thomson-East Coast side.
 - **By bus**: many routes stop along Orchard Road outside Forum and Far East.
 
@@ -91,7 +91,7 @@ The gallery is open 10am–7pm on all seven days. Opening at 10am suits a mornin
 The gallery fits easily into a slower loop of the road's quieter western end:
 
 - **Forum The Shopping Mall and Far East Shopping Centre**, directly across Orchard Road.
-- **Wheelock Place and ION Orchard**, east toward the MRT, if you want the full mall experience afterward.
+- **Landmark Orchard and ION Orchard**, east toward the MRT, if you want the full mall experience afterward.
 - **Tanglin Mall and the Tanglin Road area**, a short walk further west, with more independent shops.
 - **Singapore Botanic Gardens**, one stop from Orchard Boulevard on the Thomson-East Coast Line (Napier station), for a green finish.
 

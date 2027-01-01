@@ -30,14 +30,14 @@ gallery: []
 tags:
   - auckland
   - event
-quickAnswer: The BABYMONSTER CHOOM World Tour plays Auckland's Spark Arena on Tuesday 8 December 2026, the New Zealand stop on the K-pop group's global run. The arena sits on Mahuhu Crescent on the eastern edge of the city centre, roughly a ten-minute walk from Britomart station, so most fans come by train, bus or ferry instead of driving.
+quickAnswer: The BABYMONSTER CHOOM World Tour plays Auckland's Spark Arena on Tuesday 8 December 2026, the New Zealand stop on the K-pop group's global run. The arena sits on Mahuhu Crescent on the eastern edge of the city centre, roughly a ten-minute walk from Waitematā (Britomart) station, so most fans come by train, bus or ferry instead of driving.
 faq:
   - q: When and where is the BABYMONSTER CHOOM World Tour in Auckland?
     a: It takes place on Tuesday 8 December 2026 at Spark Arena, on Mahuhu Crescent at the eastern edge of Auckland's city centre.
   - q: Where are tickets and door times published?
     a: Spark Arena's event pages carry the ticket link, door times, bag rules and accessibility information for its shows. Ticket prices and seating options are listed there too.
   - q: What is the easiest way to get to Spark Arena?
-    a: Take a train to Britomart station and walk about ten minutes east along Quay Street. Buses stop around Britomart and Customs Street, and ferries land at the Downtown Ferry Terminal, about fifteen minutes' walk away. Parking near the arena is limited.
+    a: Take a train to Waitematā (Britomart) station and walk about ten minutes east along Quay Street. Buses stop around Britomart and Customs Street, and ferries land at the Downtown Ferry Terminal, about fifteen minutes' walk away. Parking near the arena is limited.
   - q: Who is in BABYMONSTER?
     a: 'BABYMONSTER is a seven-member girl group from YG Entertainment: Ruka, Pharita, Asa, Ahyeon, Rami, Rora and Chiquita. They are known for songs like "Sheesh" and their 2024 album Drip.'
   - q: Where do out-of-town fans usually stay?
@@ -45,6 +45,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-01'
 ---
 ## A Tuesday night on the waterfront
 
@@ -68,7 +69,7 @@ The concourse runs around the outside of the bowl, with food and bar counters al
 
 The arena sits between the downtown waterfront and the suburb of Parnell. Most people don't drive. Your main options:
 
-- **Train:** Britomart station is the hub for every Auckland train line. From there it's about ten minutes on foot east along Quay Street.
+- **Train:** East West and South City line trains stop at Waitematā (Britomart) station. From there it's about ten minutes on foot east along Quay Street.
 - **Bus:** Plenty of city routes stop around Britomart and Customs Street, within the same short walk.
 - **Ferry:** Fans from Devonport, Waiheke or the North Shore land at the Downtown Ferry Terminal, about fifteen minutes' walk west of the arena.
 - **Car:** Parking near the arena is limited and the surrounding streets clog after big shows. Drivers usually park in central city buildings and walk the rest of the way.

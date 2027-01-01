@@ -32,7 +32,7 @@ faq:
   - q: When and where does Dermot Kennedy play in Auckland?
     a: He plays Spark Arena, 42 Mahuhu Crescent in Auckland's Quay Park, on Saturday, November 28, 2026.
   - q: What is the easiest way to get to Spark Arena?
-    a: By train. Every suburban line runs to Waitematā station (Britomart), about a 10-minute walk from the arena, and The Strand station is also close. Parking around Quay Park is limited.
+    a: By train. East West and South City line trains stop at Waitematā station (Britomart), about a 10-minute walk from the arena, and The Strand station is also close. Parking around Quay Park is limited.
   - q: Where are tickets sold?
     a: The ticket links and entry conditions for this show are on Spark Arena's event page for the concert.
   - q: Is the floor standing or seated?
@@ -41,6 +41,7 @@ faq:
     a: Britomart's lanes and the Viaduct Harbour waterfront are both a short walk away and have plenty of restaurants and bars. Parnell is uphill to the south-east.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## One night at Quay Park
@@ -65,7 +66,7 @@ Late November is early summer in Auckland. Evenings are mild and usually light u
 
 Public transport is the easiest way in. Waitematā station (Britomart), at the bottom of Queen Street, is the hub for Auckland's rail network. From there, the walk east along Beach Road or Quay Street to the arena takes about 10 minutes.
 
-- **Train:** every suburban line ends at Waitematā; The Strand station is also within walking distance
+- **Train:** East West and South City line trains stop at Waitematā; The Strand station is also within walking distance
 - **Ferry:** the downtown ferry terminal sits opposite Britomart, handy for anyone coming from Devonport or Waiheke
 - **Bus:** many routes stop along Customs Street and Quay Street
 - **Car:** parking around Quay Park is limited and gets snarled after shows

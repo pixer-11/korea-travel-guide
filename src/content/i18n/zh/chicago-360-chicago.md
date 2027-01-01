@@ -15,7 +15,7 @@ faq:
   - q: TILT值得体验吗?需要额外付费吗?
     a: TILT是一个会向外倾斜、探出建筑边缘的玻璃平台，是单独计时体验，需要另外排队。这是此行最刺激的招牌项目——最好趁排队人少时尽早体验。具体价格请在预订时确认，通常是在普通门票基础上另外加购的项目。
   - q: 如果想安排一整天行程，附近有什么好去处?
-    a: 从这里步行几步就能到达著名的“华丽一英里”(Magnificent Mile)购物街、瑞格利大厦(Wrigley Building)、论坛报大厦(Tribune Tower),以及密歇根湖(Lake Michigan)畔的橡树街海滩(Oak Street Beach),很适合和登楼观景安排在同一天前后进行。
+    a: 从这里步行几步就能到达著名的“华丽一英里”(Magnificent Mile)购物街、箭牌大厦(Wrigley Building)、论坛报大厦(Tribune Tower),以及密歇根湖(Lake Michigan)畔的橡树街海滩(Oak Street Beach),很适合和登楼观景安排在同一天前后进行。
 ---
 
 ## 为什么值得一去
@@ -26,7 +26,7 @@ faq:
 
 ## 如何抵达
 
-大厦坐落在北密歇根大道(North Michigan Avenue),位于“华丽一英里”(Magnificent Mile)/斯特里特维尔(Streeterville)一带，黑色渐窄、带X形斜撑的独特轮廓让人很难错过。最近的交通站点是CTA红线(Red Line)的Chicago Avenue站，往东步行约10分钟；棕线/紫线(Brown/Purple Line)的Chicago Avenue站则稍远一些，位于西侧。多条公交线路也沿密歇根大道行驶。如果从市中心或卢普区(the Loop)出发，沿着“华丽一英里”一路步行过来也很轻松，还能顺路经过瑞格利大厦(Wrigley Building)和论坛报大厦(Tribune Tower),把登楼观景融入一次更长的漫步，而不只是孤立的一站。
+大厦坐落在北密歇根大道(North Michigan Avenue),位于“华丽一英里”(Magnificent Mile)/斯特里特维尔(Streeterville)一带，黑色渐窄、带X形斜撑的独特轮廓让人很难错过。最近的交通站点是CTA红线(Red Line)的Chicago Avenue站，往东步行约10分钟；棕线/紫线(Brown/Purple Line)的Chicago Avenue站则稍远一些，位于西侧。多条公交线路也沿密歇根大道行驶。如果从市中心或卢普区(the Loop)出发，沿着“华丽一英里”一路步行过来也很轻松，还能顺路经过箭牌大厦(Wrigley Building)和论坛报大厦(Tribune Tower),把登楼观景融入一次更长的漫步，而不只是孤立的一站。
 
 ## 在观景台可以看什么、做什么
 

@@ -220,6 +220,7 @@ RULES
 - Keep the same number of FAQ items, in the same order.
 - "Open daily", "every day" and "seven days a week" speak of the week, not of the year. Never turn them into 연중무휴, 年中無休, 全年无休 or "todos los días del año": many of these places close at Christmas, New Year or Lunar New Year. Those words need an English that says year-round, 365 days or 24/7.
 ${/Chinese/.test(langName) ? `- An auto-rickshaw ("auto", "tuk-tuk") has a motor: write 机动三轮车 or 嘟嘟车. 人力三轮车 and 人力车 are only for the pedalled or pulled kind (cycle-rickshaw, cyclo, trishaw, becak).
+` : ''}${/Chinese|Japanese/.test(langName) ? `- A street, square, pier, station or district in Hong Kong, Macau, Taiwan, Singapore, Malaysia, Vietnam or Japan has one official name in Chinese characters. Write it only when you are certain it belongs to this very place; when unsure, keep the original name. Never give it the name of another street nearby, and never build characters from the sound.
 ` : ''}- Do not add, remove, or embellish facts. Do not add a translator's note.
 ${cityName ? `- This site calls ${data.region} "${cityName}" in ${langName}: use exactly that name for the place, in the title too. A station, company or festival that has the name in it keeps its own official form.
 ` : ''}${data.oddLetters?.length ? `- A previous attempt wrote ${data.oddLetters.map((o) => `"${o.letter}" (in "${o.around}")`).join(', ')}, which ${langName} does not normally use. Where it is a slip for another letter, or a letter of the other script, write the right one; keep it only where it really is part of a name.

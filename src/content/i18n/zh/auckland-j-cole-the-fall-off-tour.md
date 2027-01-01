@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: auckland-j-cole-the-fall-off-tour
-srcHash: 'f16d86ec30d3'
+srcHash: 'a029f5253201'
 title: J. Cole「The Fall-Off」巡演奥克兰站：日期、门票与场馆
 description: J. Cole「The Fall-Off」巡演奥克兰站的日程为2026年12月5日（星期六），地点为Spark体育馆。
-quickAnswer: J. Cole「The Fall-Off」巡演奥克兰站的日程为2026年12月5日（星期六），地点为Spark体育馆（Spark Arena）。场馆位于市中心东缘的Quay Park，从Britomart火车站步行过去用不了多久。大多数歌迷会选择乘火车、公交或渡轮前往，很少有人自驾。
+quickAnswer: J. Cole「The Fall-Off」巡演奥克兰站的日程为2026年12月5日（星期六），地点为Spark体育馆（Spark Arena）。场馆位于市中心东缘的Quay Park，从Waitematā（Britomart）火车站步行过去用不了多久。大多数歌迷会选择乘火车、公交或渡轮前往，很少有人自驾。
 faq:
   - q: J. Cole奥克兰站的演出时间和地点是什么？
     a: J. Cole「The Fall-Off」巡演奥克兰站的日程为2026年12月5日（星期六），地点为Quay Park Mahuhu Crescent的Spark体育馆。
@@ -36,7 +36,7 @@ Cole是一位与众不同的头牌艺人。他出生于德国，在北卡罗来�
 
 场馆的街道地址为Mahuhu Crescent，从市中心步行过去最为便捷。
 
-- **火车**：Britomart站（Waitematā）是奥克兰各条铁路线的终点站。出站后沿Beach Road或穿过Quay Park一带的小街往东走，约10分钟即可到达。
+- **火车**：东西线和南城线列车停靠Waitematā（Britomart）站。出站后沿Beach Road或穿过Quay Park一带的小街往东走，约10分钟即可到达。
 - **渡轮**：来自德文港（Devonport）、怀希基岛（Waiheke）及其他港内航线的渡轮，都停靠在码头街（Quay Street）的市中心渡轮码头。下船后沿海滨步行，路程稍远一些。
 - **公交**：许多线路以Britomart和皇后街（Queen Street）下段一带为终点或途经此处。
 - **自驾**：中央商务区和帕内尔周边都有停车楼。但演出当晚Beach Road和高速匝道车流拥堵，开车反而最慢，所以大多数观众都不开车。

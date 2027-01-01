@@ -41,7 +41,7 @@ faq:
     a: Abu Dhabi, about 90 minutes away, usually hosts the largest official gatherings and Corniche fireworks. Sharjah, next door, focuses on heritage events, and Ras Al Khaimah, around an hour north, celebrates against a mountain-and-coast backdrop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Eleven days, four colours
@@ -103,7 +103,7 @@ A few things matter:
 
 Heritage stages usually feature **Al Ayyala**, a dance listed by UNESCO in which two rows of men sway with thin bamboo canes to drums and chanted poetry. You'll often see **Al Razfa** too, its livelier relative. When the lines move, the audience generally stays behind the performers' space.
 
-On the busiest nights, families often take the Metro to waterfront events rather than drive, because traffic around the fireworks sites jams up. The Red Line serves Jumeirah Lakes Towers and Dubai Marina for JBR, and Burj Khalifa/Dubai Mall for downtown.
+On the busiest nights, families often take the Metro to waterfront events rather than drive, because traffic around the fireworks sites jams up. The Red Line serves DMCC and Sobha Realty stations for JBR, and Burj Khalifa/Dubai Mall for downtown.
 
 ## Beyond Dubai: four emirates, one long week
 

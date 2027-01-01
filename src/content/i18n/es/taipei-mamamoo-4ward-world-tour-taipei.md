@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-mamamoo-4ward-world-tour-taipei
-srcHash: '313bb4d0fb13'
+srcHash: '5b8d109c0c19'
 title: 'MAMAMOO 4WARD World Tour en Taipéi: fechas, entradas y recinto (Taipéi)'
 description: Las dos últimas citas de la gira 4WARD World Tour de MAMAMOO se anunciaron para el 28 y el 29 de noviembre de 2026 en el Taipei Arena, en el distrito de Songshan (Taipéi).
 quickAnswer: Las fechas anunciadas para el 4WARD World Tour de MAMAMOO en Taipéi eran el 28 y el 29 de noviembre de 2026, en el Taipei Arena del distrito de Songshan. Ambos conciertos se presentaron como el gran cierre de toda la gira. El pabellón se alza justo encima de la estación Taipei Arena, en la línea verde Songshan–Xindian del metro, y la mayoría del público llega a él en este medio de transporte.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Quedaban entradas disponibles?
     a: Se pusieron a la venta entradas para las dos noches de Taipéi, que cerraban la gira. En Taiwán la reventa especulativa de entradas constituye un delito, y en los anuncios de reventa no oficiales el riesgo de encontrar entradas falsas era real.
   - q: ¿Cuál es la estación de metro más cercana al Taipei Arena?
-    a: La estación Taipei Arena (G16), en la línea verde Songshan–Xindian; la salida habitual hacia el pabellón es la 2. Tanto Nanjing Fuxing (G15) como Nanjing Sanmin (G17) quedan a una sola parada y desde ellas se llega fácilmente a pie.
+    a: La estación Taipei Arena (G17), en la línea verde Songshan–Xindian; la salida habitual hacia el pabellón es la 2. Tanto Nanjing Fuxing (G16) como Nanjing Sanmin (G18) quedan a una sola parada y desde ellas se llega fácilmente a pie.
   - q: ¿Qué tiempo hace en Taipéi a finales de noviembre?
     a: Suele hacer fresco y, por efecto del monzón del noreste, es frecuente la llovizna. Los fans que esperan en la cola exterior acostumbran llevar una chaqueta ligera y un paraguas pequeño.
   - q: ¿Dónde se podía comer cerca del Taipei Arena?
@@ -26,12 +26,12 @@ MAMAMOO nació en 2014 bajo el sello RBW. Solar, Moonbyul, Wheein y Hwasa se for
 
 ## Cómo llegar al Taipei Arena
 
-Llegar no tiene ninguna complicación. El Taipei Arena, al que en la ciudad llaman 臺北小巨蛋 (Taipei Xiaojudan, «la Pequeña Cúpula»), se levanta en la sección 4 de la avenida Nanjing Este (Nanjing East Road). Quien baja en la **estación Taipei Arena (G16)**, en la línea verde Songshan–Xindian, sale a la superficie junto al edificio; para el pabellón se utiliza normalmente la salida 2.
+Llegar no tiene ninguna complicación. El Taipei Arena, al que en la ciudad llaman 臺北小巨蛋 (Taipei Xiaojudan, «la Pequeña Cúpula»), se levanta en la sección 4 de la avenida Nanjing Este (Nanjing East Road). Quien baja en la **estación Taipei Arena (G17)**, en la línea verde Songshan–Xindian, sale a la superficie junto al edificio; para el pabellón se utiliza normalmente la salida 2.
 
 Otras formas de llegar:
 
-- **Nanjing Fuxing (G15/BR11):** una parada al oeste, donde la línea verde se cruza con la línea marrón Wenhu.
-- **Nanjing Sanmin (G17):** una parada al este, con un paseo cómodo por la avenida Nanjing Este.
+- **Nanjing Fuxing (G16/BR11):** una parada al oeste, donde la línea verde se cruza con la línea marrón Wenhu.
+- **Nanjing Sanmin (G18):** una parada al este, con un paseo cómodo por la avenida Nanjing Este.
 - **Aeropuerto de Taipéi-Songshan:** unas pocas paradas al norte por la línea Wenhu. Es habitual que los fans procedentes de Gimpo (Seúl) o de Haneda (Tokio) aterricen aquí, muy cerca del pabellón.
 
 Con la tarjeta EasyCard se puede pagar cualquier trayecto en metro, y la mayoría de las tiendas de conveniencia de la ciudad la venden y la recargan.

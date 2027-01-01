@@ -44,6 +44,7 @@ eventPerformer:
   name: The Weeknd
   kind: person
 eventFactsAsked: true
+updatedDate: '2027-01-01'
 ---
 ## Why this show matters
 
@@ -53,7 +54,7 @@ The production was planned to lean into that mood: heavy red and amber lighting,
 
 ## Getting there
 
-The National Stadium sits inside the Singapore Sports Hub in Kallang, a short walk from Stadium MRT station on the Circle Line, and the station effectively feeds straight into the Sports Hub concourse, which makes it the easiest way in and out on a night when tens of thousands of people are leaving at once. From the city centre or Marina Bay, the Circle Line ride is direct and avoids the road congestion that builds up around Nicoll Highway and Stadium Boulevard before doors open.
+The National Stadium sits inside The Kallang (formerly the Singapore Sports Hub), a short walk from Stadium MRT station on the Circle Line, and the station effectively feeds straight into the Sports Hub concourse, which makes it the easiest way in and out on a night when tens of thousands of people are leaving at once. From the city centre or Marina Bay, the Circle Line ride is direct and avoids the road congestion that builds up around Nicoll Highway and Stadium Boulevard before doors open.
 
 Taxis and ride-hail cars drop off nearby, and for concerts the Sports Hub uses designated pickup and drop-off points rather than curbside stops right at the gates. Parking at the Sports Hub is limited and fills early, so it is rarely the default choice for a stadium-scale concert.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-dermot-kennedy-auckland
-srcHash: '26cb797bf669'
+srcHash: '6e5ddd258477'
 title: 'Dermot Kennedy en Auckland: fechas, entradas y recinto (Auckland)'
 description: El concierto de Dermot Kennedy en Auckland tiene como escenario el Spark Arena, en Quay Park, junto al centro de la ciudad. La fecha es el sábado 28 de noviembre de 2026.
 quickAnswer: El concierto de Dermot Kennedy en Auckland tiene como escenario el Spark Arena, situado en Quay Park, junto al centro de la ciudad. La fecha es el sábado 28 de noviembre de 2026. Desde la estación Waitematā (Britomart) hasta el pabellón hay unos 10 minutos a pie, de modo que la mayoría del público llega en tren o caminando en lugar de en coche.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde actúa Dermot Kennedy en Auckland?
     a: Su concierto tiene como escenario el Spark Arena, en 42 Mahuhu Crescent, en el barrio de Quay Park de Auckland. La fecha es el sábado 28 de noviembre de 2026.
   - q: ¿Cuál es la forma más sencilla de llegar al Spark Arena?
-    a: En tren. Todas las líneas de cercanías llegan a la estación Waitematā (Britomart), a unos 10 minutos a pie del pabellón, y la estación The Strand también queda cerca. En los alrededores de Quay Park hay pocas plazas de aparcamiento.
+    a: En tren. Los trenes de las líneas East West y South City paran en la estación Waitematā (Britomart), a unos 10 minutos a pie del pabellón, y la estación The Strand también queda cerca. En los alrededores de Quay Park hay pocas plazas de aparcamiento.
   - q: ¿Dónde se venden las entradas?
     a: Los enlaces de venta de entradas y las condiciones de acceso a este concierto figuran en la página que el Spark Arena dedica al evento.
   - q: ¿La pista es de pie o con asientos?
@@ -40,7 +40,7 @@ A finales de noviembre, Auckland estrena el verano. Las tardes son templadas y s
 
 La forma más sencilla de llegar es en transporte público. La estación Waitematā (Britomart), al final de Queen Street, es el centro neurálgico de la red ferroviaria de Auckland. Desde allí hasta el pabellón hay unos 10 minutos a pie en dirección este, por Beach Road o por Quay Street.
 
-- **Tren:** todas las líneas de cercanías terminan en Waitematā; la estación The Strand también queda a poca distancia andando
+- **Tren:** los trenes de las líneas East West y South City paran en Waitematā; la estación The Strand también queda a poca distancia andando
 - **Ferri:** la terminal de ferris del centro está justo enfrente de Britomart, algo muy práctico para quien viene de Devonport o de Waiheke
 - **Autobús:** numerosas líneas paran a lo largo de Customs Street y Quay Street
 - **Coche:** en los alrededores de Quay Park hay pocas plazas de aparcamiento y, al terminar los conciertos, el tráfico se colapsa

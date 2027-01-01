@@ -4,10 +4,10 @@ slug: singapore-mozmoji
 srcHash: '1484f10bd72a'
 title: Mozmoji：新加坡旅行指南
 description: 在新加坡的Mozmoji咖啡馆，你可以自己挑选盛咖啡的陶瓷杯和放蛋糕的陶瓷盘。入口在登婆街。
-quickAnswer: Mozmoji（陌迹）是新加坡南桥路（South Bridge Road）252号二楼#02-01的一家精品咖啡馆兼陶瓷店。入口在登婆街（Temple Street）。你可以自己挑选盛饮品和甜点的器皿，店里另有一批陶瓷出售。连吧台在内共有22个座位，2026年5月《MiddleClass》的作者提醒，等候时间可能较长。
+quickAnswer: Mozmoji（陌迹）是新加坡桥南路（South Bridge Road）252号二楼#02-01的一家精品咖啡馆兼陶瓷店。入口在登婆街（Temple Street）。你可以自己挑选盛饮品和甜点的器皿，店里另有一批陶瓷出售。连吧台在内共有22个座位，2026年5月《MiddleClass》的作者提醒，等候时间可能较长。
 faq:
   - q: Mozmoji的入口在哪里？
-    a: 地址是南桥路252号#02-01，入口却在登婆街。咖啡馆在二楼。
+    a: 地址是桥南路252号#02-01，入口却在登婆街。咖啡馆在二楼。
   - q: 喝咖啡用的杯子可以买回家吗？
     a: 不可以。店主奥利维娅·张不出售店内招待客人用的器皿。店里另有中国陶艺家手工制作的陶瓷可供选购。
   - q: 棉花芝士蛋糕是什么味道？
@@ -42,4 +42,4 @@ faq:
 
 ## 登婆街的入口
 
-咖啡馆位于南桥路（South Bridge Road）252号二楼#02-01。请从登婆街（Temple Street）的入口进去。
+咖啡馆位于桥南路（South Bridge Road）252号二楼#02-01。请从登婆街（Temple Street）的入口进去。

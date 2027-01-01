@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-parklands-festival-2026
-srcHash: '325b7f7df3e9'
+srcHash: 'c87c0dcaab4c'
 title: 2026年Parklands音乐节：日期、门票与场地（奥克兰）
 description: 2026年Parklands音乐节的日程为2026年11月14日，地点在奥克兰市中心的阿尔伯特公园（Albert Park），澳大利亚浩室音乐制作人Wax Motif在演出阵容之列。
 quickAnswer: 2026年Parklands音乐节的日程为2026年11月14日，地点在奥克兰市中心的阿尔伯特公园（Albert Park），澳大利亚浩室音乐制作人Wax Motif在演出阵容之列。门票通过音乐节官网发售。公园坐落在皇后街（Queen Street）上方的山坡上，大多数人从市中心步行就能到。
@@ -34,7 +34,7 @@ Parklands音乐节把这座规整的花园变成为期一天的活动现场。�
 
 常见的几种走法如下：
 
-- **火车**：市中心铁路总站位于皇后街街尾，步行10–15分钟可到，经肖特兰街（Shortland Street）或维多利亚东街（Victoria Street East）上行，大半是上坡路。
+- **火车**：最近的是Te Waihorotiu站，步行不到10分钟。从皇后街街尾的怀特马塔站（原布里托马特站）步行约10–15分钟，经肖特兰街（Shortland Street）或维多利亚东街（Victoria Street East）上行，大半是上坡路。
 - **渡轮**：从德文港（Devonport）、怀赫基岛（Waiheke）和北岸（North Shore）开来的船停靠市中心渡轮码头（Downtown Ferry Terminal），码头就在火车站下方。
 - **公交**：皇后街、西蒙兹街和威尔斯利街沿线有几十条线路停靠，下车后走几分钟就到。
 - **网约车**：司机一般在王子街或威尔斯利街放客，不会开到入口跟前。

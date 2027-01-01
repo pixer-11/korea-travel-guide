@@ -3,8 +3,8 @@ lang: zh
 slug: bali-livingstone
 srcHash: '0bc0269d96a0'
 title: Livingstone：巴厘岛旅行指南
-description: Livingstone是位于库塔乌塔（Kerobokan）Jl. Petitenget路上的一家绿植环绕的大型咖啡馆兼烘焙店，是水明漾（Seminyak）到芝安路（Canggu）沿线全天候人气最旺的去处之一（评分4.8分，评价超过14,000条）。
-quickAnswer: Livingstone是位于库塔乌塔（Kerobokan）Jl. Petitenget路上的一家绿植环绕的大型咖啡馆兼烘焙店，是水明漾（Seminyak）到芝安路（Canggu）沿线全天候人气最旺的去处之一（评分4.8分，评价超过14,000条）。想不排队就有位子，最好选平日上午前往；价格属于中等水平；晚餐或周末则建议提前订位。
+description: Livingstone是位于库塔乌塔（Kerobokan）Jl. Petitenget路上的一家绿植环绕的大型咖啡馆兼烘焙店，是水明漾（Seminyak）到长谷（Canggu）沿线全天候人气最旺的去处之一（评分4.8分，评价超过14,000条）。
+quickAnswer: Livingstone是位于库塔乌塔（Kerobokan）Jl. Petitenget路上的一家绿植环绕的大型咖啡馆兼烘焙店，是水明漾（Seminyak）到长谷（Canggu）沿线全天候人气最旺的去处之一（评分4.8分，评价超过14,000条）。想不排队就有位子，最好选平日上午前往；价格属于中等水平；晚餐或周末则建议提前订位。
 faq:
   - q: 去Livingstone需要预约吗？
     a: 同行人数不多的话，在较清静的时段通常不用预约就能入座。不过，如果是来吃晚餐、周末到访或同行人数较多，强烈建议提前订位。
@@ -20,11 +20,11 @@ faq:
 
 ## 为什么Livingstone是Petitenget行程里绕不开的一站
 
-Livingstone坐落在Jalan Petitenget路上，这条街正好连接着水明漾（Seminyak）的精致气质和芝安路（Canggu）稻田间的悠闲氛围。咖啡馆分为好几层，处处绿意盎然，摆着宽大的藤编座椅，还能看到从上方垂下的绿植。咖啡馆从早到晚都吸引着不少客人，尤其受欢迎的是店内的设计、全天供应的餐点，以及坐下来观赏人来人往的乐趣。
+Livingstone坐落在Jalan Petitenget路上，这条街正好连接着水明漾（Seminyak）的精致气质和长谷（Canggu）稻田间的悠闲氛围。咖啡馆分为好几层，处处绿意盎然，摆着宽大的藤编座椅，还能看到从上方垂下的绿植。咖啡馆从早到晚都吸引着不少客人，尤其受欢迎的是店内的设计、全天供应的餐点，以及坐下来观赏人来人往的乐趣。
 
 ## 交通方式
 
-Livingstone地址在Jl. Petitenget No.88X，位于库塔乌塔县（Kuta Utara）巴东县（Badung Regency）的Kerobokan Kelod。从水明漾（Seminyak）市中心开车或骑摩托车过去大约10到15分钟，从芝安路（Canggu）的巴土宝隆（Batu Bolong）一带过去大约15到20分钟，具体视路况而定。这一带巴厘岛没有轨道交通，现实的选择是包车、租摩托车，或者叫车软件（Gojek和Grab在这里都能用，不过由于当地对网约车接客区域有限制，Petitenget咖啡馆聚集路段附近的接客点可能需要步行一小段才能到）。店内设有停车场，但高峰时段很快就会停满，相比之下骑摩托车会比开车方便找车位。
+Livingstone地址在Jl. Petitenget No.88X，位于库塔乌塔县（Kuta Utara）巴东县（Badung Regency）的Kerobokan Kelod。从水明漾（Seminyak）市中心开车或骑摩托车过去大约10到15分钟，从长谷（Canggu）的巴土宝隆（Batu Bolong）一带过去大约15到20分钟，具体视路况而定。这一带巴厘岛没有轨道交通，现实的选择是包车、租摩托车，或者叫车软件（Gojek和Grab在这里都能用，不过由于当地对网约车接客区域有限制，Petitenget咖啡馆聚集路段附近的接客点可能需要步行一小段才能到）。店内设有停车场，但高峰时段很快就会停满，相比之下骑摩托车会比开车方便找车位。
 
 ## 吃什么、看什么
 

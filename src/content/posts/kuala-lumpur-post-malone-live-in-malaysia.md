@@ -45,6 +45,7 @@ eventPerformer:
   name: Post Malone
   kind: person
 eventFactsAsked: true
+updatedDate: '2027-01-01'
 ---
 ## Why this show mattered
 
@@ -52,7 +53,7 @@ Post Malone's catalog ("Circles," "Sunflower," "Congratulations," "White Iverson
 
 ## The venue: TM National Stadium, Bukit Jalil
 
-The show was set for TM National Stadium (also known as Stadium Nasional Bukit Jalil), Malaysia's largest stadium and the country's default venue for mega-scale concerts and national sporting events. It sits inside the Bukit Jalil National Sports Complex in southern Kuala Lumpur, alongside Axiata Arena and the Aquatic Centre. Outdoor stadium shows here mean an open-air experience, and late September falls within KL's wetter shoulder season.
+The show was set for TM National Stadium (also known as Stadium Nasional Bukit Jalil), Malaysia's largest stadium and the country's default venue for mega-scale concerts and national sporting events. It sits inside the Bukit Jalil National Sports Complex in southern Kuala Lumpur, alongside Unifi Arena (formerly Axiata Arena) and the Aquatic Centre. Outdoor stadium shows here mean an open-air experience, and late September falls within KL's wetter shoulder season.
 
 ## Getting there
 

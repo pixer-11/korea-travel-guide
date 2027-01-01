@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: auckland-j-cole-the-fall-off-tour
-srcHash: 'f16d86ec30d3'
+srcHash: 'a029f5253201'
 title: 'J. Cole: The Fall-Off Tour en Auckland: fechas, entradas y recinto'
 description: 'El sábado 5 de diciembre de 2026, J. Cole: The Fall-Off Tour llega al Spark Arena de Auckland.'
-quickAnswer: 'El sábado 5 de diciembre de 2026, J. Cole: The Fall-Off Tour llega al Spark Arena de Auckland. El pabellón se encuentra en Quay Park, en el extremo oriental del centro, a poca distancia a pie de la estación de tren de Britomart. En lugar de ir en coche, la mayoría del público llega en tren, autobús o ferri.'
+quickAnswer: 'El sábado 5 de diciembre de 2026, J. Cole: The Fall-Off Tour llega al Spark Arena de Auckland. El pabellón se encuentra en Quay Park, en el extremo oriental del centro, a poca distancia a pie de la estación de tren de Waitematā (Britomart). En lugar de ir en coche, la mayoría del público llega en tren, autobús o ferri.'
 faq:
   - q: ¿Cuándo y dónde actúa J. Cole en Auckland?
     a: 'J. Cole: The Fall-Off Tour pasa por el Spark Arena, situado en Mahuhu Crescent (Quay Park), el sábado 5 de diciembre de 2026.'
@@ -36,7 +36,7 @@ Esta guía se centra en el artista principal, el recinto y la fecha. No menciona
 
 La dirección del pabellón es Mahuhu Crescent, y lo más sencillo es llegar a pie desde el centro.
 
-- **Tren:** Britomart (Waitematā) es la estación terminal de las líneas ferroviarias de Auckland. Desde allí hay unos 10 minutos a pie hacia el este, ya sea por Beach Road o por las calles secundarias de Quay Park.
+- **Tren:** Los trenes de las líneas East West y South City paran en la estación de Waitematā (Britomart). Desde allí hay unos 10 minutos a pie hacia el este, ya sea por Beach Road o por las calles secundarias de Quay Park.
 - **Ferri:** Los barcos de Devonport, Waiheke y las demás rutas de la bahía atracan en la terminal del centro (Downtown Ferry Terminal), en Quay Street. Desde allí, el paseo junto al puerto es algo más largo.
 - **Autobús:** Muchas líneas tienen su final en Britomart o pasan por allí y por la parte baja de Queen Street.
 - **Coche:** Hay aparcamientos de varias plantas en el centro (CBD) y en Parnell. Sin embargo, las noches de concierto el tráfico de Beach Road y de los accesos a la autopista convierte el coche en la opción más lenta, de modo que la mayoría del público prescinde de él.

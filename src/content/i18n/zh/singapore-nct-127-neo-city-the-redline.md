@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-nct-127-neo-city-the-redline
-srcHash: '3373cae02a23'
+srcHash: 'ad1f3b849d59'
 title: 'NCT 127 Neo City: The Redline新加坡站：日期、门票与场馆'
 description: 'NCT 127世界巡演Neo City: The Redline新加坡站的日程为2026年10月18日，场馆是加冷的新加坡室内体育馆（Singapore Indoor Stadium）。'
 quickAnswer: 'NCT 127世界巡演Neo City: The Redline新加坡站的日程为2026年10月18日，场馆是加冷的新加坡室内体育馆（Singapore Indoor Stadium）。从环线体育场地铁站（Stadium）沿有顶棚的步道走过去，路程不远。散场人潮拥挤，歌迷通常从体育场站离开，也有不少人步行到加冷站（Kallang）乘车。'
 faq:
   - q: 'NCT 127 Neo City: The Redline新加坡站的时间和地点是什么？'
-    a: 演出日期为2026年10月18日，地点是加冷的新加坡室内体育馆，属于新加坡体育城（Singapore Sports Hub）片区。
+    a: 演出日期为2026年10月18日，地点是加冷的新加坡室内体育馆，属于The Kallang园区（原新加坡体育城）。
   - q: 离新加坡室内体育馆最近的地铁站是哪一站？
     a: 最近的是环线体育场站（CC6）。出站后经过加冷波浪购物中心（Kallang Wave Mall），沿有顶棚的步道即可到达场馆。散场后也可以步行前往加冷站（EW10）或蒙巴登站（Mountbatten，CC7）。
   - q: 巡演日程和购票链接在哪里公布？
@@ -35,7 +35,7 @@ faq:
 
 ## 交通：怎么去，怎么走
 
-离场馆最近的是环线体育场站（Stadium，CC6）。出站后，有顶棚的步道经过加冷波浪购物中心（Kallang Wave Mall）直通场馆。场馆与国家体育场同在新加坡体育城（Singapore Sports Hub）园区内。地铁闸机支持非接触式银行卡和手机支付，不必在售票机前排队。
+离场馆最近的是环线体育场站（Stadium，CC6）。出站后，有顶棚的步道经过加冷波浪购物中心（Kallang Wave Mall）直通场馆。场馆与国家体育场同在The Kallang园区（原新加坡体育城）内。地铁闸机支持非接触式银行卡和手机支付，不必在售票机前排队。
 
 真正的难点在散场。整座场馆的观众同时涌入体育场站，站台上的队伍挪得很慢。不少观众会向西步行约15分钟到东西线加冷站（Kallang，EW10），或者向东北走到蒙巴登站（Mountbatten，CC7）再上车。
 

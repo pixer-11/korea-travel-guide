@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-post-malone-live-in-malaysia
-srcHash: '4f7910ca2db0'
+srcHash: 'fb1d0a215667'
 title: 'Post Malone en Malasia: todo sobre su concierto en Kuala Lumpur'
 description: El primer concierto de Post Malone en Malasia, dentro de su gira mundial, estaba previsto para el 27 de septiembre de 2026 en el TM National Stadium de Bukit Jalil, en Kuala Lumpur.
 quickAnswer: Dentro de su gira mundial, Post Malone tenía previsto debutar en Malasia el 27 de septiembre de 2026 en el TM National Stadium (Stadium Nasional Bukit Jalil) de Kuala Lumpur. El anuncio no detallaba los precios de las entradas ni la hora de apertura de puertas, y tampoco mencionaba a los teloneros. El estadio se encuentra en el sur de Kuala Lumpur. La línea Kelana Jaya del LRT llega hasta la estación de Bukit Jalil, desde la cual se tarda entre 10 y 15 minutos a pie. La oferta hotelera se concentra tanto en los alrededores del complejo como a lo largo de esa misma línea, en el centro de la ciudad.
@@ -26,7 +26,7 @@ Hasta entonces, sus seguidores de la región tenían que volar a Singapur, Yakar
 
 ## El recinto: TM National Stadium, Bukit Jalil
 
-El concierto iba a celebrarse en el TM National Stadium, también llamado Stadium Nasional Bukit Jalil. Es el estadio más grande de Malasia y el escenario habitual del país tanto para los grandes conciertos multitudinarios como para los acontecimientos deportivos nacionales. Forma parte del Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex), en el sur de Kuala Lumpur, junto al Axiata Arena y al Centro Acuático (Aquatic Centre).
+El concierto iba a celebrarse en el TM National Stadium, también llamado Stadium Nasional Bukit Jalil. Es el estadio más grande de Malasia y el escenario habitual del país tanto para los grandes conciertos multitudinarios como para los acontecimientos deportivos nacionales. Forma parte del Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex), en el sur de Kuala Lumpur, junto al Unifi Arena (antes Axiata Arena) y al Centro Acuático (Aquatic Centre).
 
 Aquí los conciertos se celebran al aire libre, y a finales de septiembre Kuala Lumpur se encuentra en una temporada de transición con más lluvias.
 

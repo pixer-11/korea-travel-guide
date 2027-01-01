@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-a-ap-rocky-don-t-be-dumb-world-tour
-srcHash: 'b0818e314db9'
+srcHash: '5bfc2074c060'
 title: 'A$AP Rocky en Auckland con el Don''t Be Dumb World Tour: fecha, entradas y recinto'
 description: El 12 de diciembre de 2026, A$AP Rocky llevará el Don't Be Dumb World Tour al Spark Arena de Auckland. Será su primer concierto en Nueva Zelanda en ocho años.
 quickAnswer: El 12 de diciembre de 2026, A$AP Rocky llevará el Don't Be Dumb World Tour al Spark Arena de Auckland. Será su primer concierto en Nueva Zelanda en ocho años. El recinto se encuentra en Mahuhu Crescent, en el extremo oriental del centro, y se llega cómodamente a pie desde la estación de Waitematā (Britomart).
@@ -40,7 +40,7 @@ Los enlaces para comprar entradas se encuentran en la web del promotor de la gir
 
 El recinto está en Quay Park, entre la zona de Britomart y Parnell. Desde la estación de Waitematā, también conocida como Britomart, se tarda unos 10–15 minutos a pie: hay que caminar hacia el este por Quay Street y subir por Mahuhu Crescent.
 
-- **Tren:** todas las líneas ferroviarias de Auckland confluyen en Waitematā (Britomart)
+- **Tren:** los trenes de las líneas East West y South City paran en Waitematā (Britomart)
 - **Autobús y ferri:** sus terminales quedan a pocos pasos, en Quay Street y en la Downtown Ferry Terminal
 - **Coche:** como el aparcamiento en los alrededores de Quay Park es escaso, la mayoría del público llega en transporte público
 - **VTC:** los puntos de recogida se colapsan después del bis, así que mucha gente camina hasta Britomart y pide el coche desde allí
