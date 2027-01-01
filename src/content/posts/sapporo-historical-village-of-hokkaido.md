@@ -47,7 +47,7 @@ tags:
 quickAnswer: The Historical Village of Hokkaido is an open-air museum in Atsubetsu Ward, Sapporo, with 52 restored and replica buildings from the late 1860s to the 1920s on a forested site. It opens at 9am. From May to September it closes at 5pm; from October to April it closes at 4:30pm and is usually shut on Mondays. Allow about three hours. Weekends are busy from 10am to 4pm, so get there at 9am opening or come on a weekday.
 faq:
   - q: How do I get to the Historical Village of Hokkaido from central Sapporo?
-    a: Take the Tozai Line subway or a JR train to Shin-Sapporo Station, then the JR Hokkaido Bus for Kaitaku-no-Mura (開拓の村) from stop 10 in the north lane of the bus terminal. It takes about 20 minutes to the last stop. Check the timetable before you go.
+    a: Take the Tozai Line subway or a JR train to Shin-Sapporo Station, then the JR Hokkaido Bus for Kaitaku-no-Mura (開拓の村) from stop 10 in the north lane of the bus terminal. It takes about 20 minutes to the last stop. Check that the bus is running before you go.
   - q: When is the quietest time to visit?
     a: Weekends are busy from 10am to 4pm. If you visit on a Saturday or Sunday, arrive right at the 9:00am opening to get ahead of the crowds, or choose a weekday.
   - q: How long should I spend there?
@@ -58,7 +58,7 @@ faq:
     a: The Hokkaido Museum is in the same Nopporo Forest Park, within walking distance. It covers the island's natural history and Ainu culture, so it pairs well with the village for a full day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A frontier town at the edge of Nopporo Forest
@@ -86,7 +86,7 @@ Winter changes the village completely. Snow piles against the eaves, the paths a
 
 ## Getting there from central Sapporo
 
-Take the Tozai Line subway, or a JR train, to Shin-Sapporo Station. From stop 10 in the north lane of the Shin-Sapporo bus terminal, the JR Hokkaido Bus for Kaitaku-no-Mura (開拓の村) takes about 20 minutes to the last stop, at the village. Check the timetable before you set off.
+Take the Tozai Line subway, or a JR train, to Shin-Sapporo Station. From stop 10 in the north lane of the Shin-Sapporo bus terminal, the JR Hokkaido Bus for Kaitaku-no-Mura (開拓の村) takes about 20 minutes to the last stop, at the village. Check that the bus is running before you set off.
 
 By car, the address is Konopporo-50-1, Atsubetsu-cho, and there's a free car park. The Hokkaido Museum is in the same forest park, a short walk away. Pairing the two makes a full day: the museum covers the island's natural history and Ainu culture, while the village shows the settler era up close.
 

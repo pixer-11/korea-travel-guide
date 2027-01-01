@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aberdeen-aberdeen-promenade
-srcHash: 'ae35369df765'
+srcHash: '4631964fe8c5'
 title: 'Aberdeen Promenade: Guía de viaje (4.0★)'
 description: 'Aberdeen Promenade es un paseo marítimo arbolado a lo largo de Aberdeen Praya Road, en el lado sur de la isla de Hong Kong, ideal para pasar una hora tranquila observando el pueblo pesquero flotante y el tráfico del puerto. 4.0★ (2,770 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Aberdeen Promenade es un paseo marítimo arbolado a lo largo de Aberdeen Praya Road, en el lado sur de la isla de Hong Kong, ideal para pasar una hora tranquila observando el pueblo pesquero flotante y el tráfico del puerto. Es más tranquilo a primera hora de la mañana, antes de que apriete el calor, o justo al atardecer, cuando los sampanes regresan a puerto. No hay entrada ni horario fijo: es un parque abierto frente al mar, así que basta con acercarse y ver qué ocurre en el agua.'
@@ -28,7 +28,7 @@ Aquí se viene por el agua, no por el parque en sí. Las garcetas buscan comida 
 
 El paseo está salpicado de esculturas públicas curiosas y bancos de formas peculiares: algunos curvados como olas, otros revestidos con mosaicos de colores vivos. Los niños se suben a ellos; a nadie le importa.
 
-Al otro lado del puerto se distingue Ap Lei Chau (Ap Lei Chau) y la enorme silueta de un restaurante flotante que desde hace tiempo es un emblema de Aberdeen. Los sampanes siguen cruzando pasajeros de un lado a otro por una tarifa modesta, una forma de cruzar realmente útil y llena de ambiente, no un simple reclamo turístico.
+Al otro lado del puerto se distingue Ap Lei Chau. El restaurante flotante Jumbo, durante mucho tiempo un emblema de Aberdeen, fue remolcado fuera de allí en junio de 2022. Los sampanes siguen cruzando pasajeros de un lado a otro por una tarifa modesta, una forma de cruzar realmente útil y llena de ambiente, no un simple reclamo turístico.
 
 No te pierdas:
 

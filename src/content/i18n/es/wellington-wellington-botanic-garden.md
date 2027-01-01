@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-wellington-botanic-garden
-srcHash: 'ad77bccd569c'
+srcHash: '27a4977288e5'
 title: 'Jardín Botánico de Wellington: guía de viaje (4.6★)'
 description: En la ladera de Kelburn, entre la estación superior del funicular de Wellington y Thorndon, se extienden las 25 hectáreas del Jardín Botánico de Wellington. Con 4.6★ (10,400 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En la ladera de Kelburn, en Wellington, se extienden las 25 hectáreas del Jardín Botánico, entre la estación superior del funicular (Wellington Cable Car) y el barrio de Thorndon. El jardín abre del amanecer al anochecer y la franja más tranquila es de 7am a 8am, tanto entre semana como en fin de semana. Los fines de semana empieza a llenarse a partir de las 10am. Lo ideal es subir en funicular y recorrer el jardín cuesta abajo.
@@ -29,18 +29,18 @@ El recinto ocupa una ladera empinada de 25 hectáreas. Sus senderos descienden h
 El jardín se plantó en 1868, y así lo delatan sus árboles más antiguos. Las hondonadas están cubiertas de bosque autóctono y altas coníferas, mientras que los parterres formales ocupan el terreno más llano de la parte baja. Estos son los puntos que atraen a la mayoría de los visitantes:
 
 - **Lady Norwood Rose Garden**: cerca del extremo inferior, esta rosaleda dispone sus parterres geométricos en forma de rueda y alcanza su mayor esplendor entre finales de primavera y el verano.
-- **Begonia House**: junto a la rosaleda se alza este invernadero tropical. A principios de 2027 las salas de flores y el vestíbulo estaban cerrados por reformas, aunque el Picnic Café seguía abierto.
+- **Begonia House**: junto a la rosaleda se alza este invernadero tropical. Las salas de flores y el vestíbulo están cerrados por reformas y está previsto que reabran en mayo de 2027; el Picnic Café sigue abierto.
 - **Senderos de bosque autóctono**: caminos a la sombra del dosel arbóreo donde es más fácil oír a los tūī que llegar a verlos.
 - **Parterres de temporada**: en septiembre y octubre florecen los tulipanes y los bulbos primaverales, y después llegan las plantas de temporada estival.
 - **Estanque de los patos y arroyo**: una zona llana y despejada hacia la que los niños corren nada más llegar.
 
-Bajar a pie desde el funicular hasta la rosaleda lleva aproximadamente una hora. Si desea entrar en el invernadero y desviarse por los senderos del bosque, reserve dos horas o más.
+Bajar a pie desde el funicular hasta la rosaleda lleva aproximadamente una hora. Si desea desviarse por los senderos del bosque, reserve dos horas o más.
 
 ## Cómo evitar las aglomeraciones en la ladera
 
 El jardín recibe muchísimos visitantes, de modo que el momento elegido importa más que el itinerario. La franja más tranquila es de 7am a 8am, todos los días. A esa hora casi solo se cruzará con corredores y personas paseando al perro, y la rosaleda estará vacía. Los fines de semana suele haber mucha gente a partir de las 10am, así que, si el sábado es su único día disponible, madrugue.
 
-El recinto abre del amanecer al anochecer durante todo el año. El Picnic Café abre de 8:30am a 4pm todos los días salvo Navidad. Consulte en la web de Wellington Gardens si la Begonia House ha vuelto a abrir.
+El recinto abre del amanecer al anochecer durante todo el año. El Picnic Café abre de 8:30am a 4pm todos los días salvo Navidad. Consulte en la web de Wellington Gardens las novedades sobre la reapertura de la Begonia House.
 
 Algunos consejos prácticos:
 

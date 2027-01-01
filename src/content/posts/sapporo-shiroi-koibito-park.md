@@ -48,38 +48,32 @@ place:
 tags:
   - sapporo
   - hidden gem
-quickAnswer: >-
-  Shiroi Koibito Park is a whimsical chocolate-themed museum and factory run by
-  confectioner Ishiya, located in Nishi Ward on Sapporo's western edge. Take the
-  subway Tozai Line to Miyanosawa Station, then a short bus or 15-minute walk,
-  and budget 1.5–2 hours to tour the exhibits, watch cookies being made, and
-  shop the on-site bakery. It's best paired with a half-day western Sapporo
-  itinerary rather than as a standalone trip.
+quickAnswer: Shiroi Koibito Park is a whimsical chocolate-themed museum and factory run by confectioner Ishiya, located in Nishi Ward on Sapporo's western edge. Take the subway Tozai Line to Miyanosawa Station, then walk about 7 minutes west, and budget 1.5–2 hours to tour the exhibits, watch cookies being made, and shop the on-site bakery. It's best paired with a half-day western Sapporo itinerary rather than as a standalone trip.
 faq:
   - q: How do I get to Shiroi Koibito Park without a car?
-    a: Ride the Tozai subway line to Miyanosawa Station (its western terminus), then walk about 15–20 minutes or take a short local bus to the park entrance.
+    a: Ride the Tozai subway line to Miyanosawa Station (its western terminus), then walk west for about 7 minutes to the park entrance.
   - q: How much time should I budget for a visit?
     a: Plan on 1.5 to 2 hours for the museum, factory-viewing corridor, and gift shop; families doing the cookie workshop and garden train often spend closer to 3 hours.
   - q: Is there an admission fee?
     a: Yes, the museum and factory tour require paid admission (the garden and shop areas are generally free to enter), but check Ishiya's official website for current prices before you go, as they change periodically.
   - q: What's the best time of year to visit?
     a: Winter gives the mock-Tudor buildings a snowy, festive look that suits Sapporo's character, while June–July is best for the rose garden in full bloom. While the winter illuminations are on, until the end of March, the park stays open until 7pm.
-  - q: Can I buy Shiroi Koibito cookies cheaper here than at the airport?
-    a: Often yes. The on-site shop sells factory-fresh tins and park-exclusive flavors, sometimes at a modest discount versus airport or department store pricing.
+  - q: Can I buy Shiroi Koibito cookies at the park?
+    a: Yes. The on-site shop sells factory-fresh tins and park-exclusive flavors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Shiroi Koibito ("White Lover") is the name of Hokkaido's most famous souvenir cookie, a thin white-chocolate sandwich biscuit made by the Sapporo confectioner Ishiya since 1976. The company built this theme park around its factory so visitors can watch the actual production line, learn the history of chocolate in Europe and Japan through a quirky collection of antique tins, tools, and packaging, and then buy the cookies fresh at a lower price than the airport gift shops.
+Shiroi Koibito ("White Lover") is the name of Hokkaido's most famous souvenir cookie, a thin white-chocolate sandwich biscuit made by the Sapporo confectioner Ishiya since 1976. The company built this theme park around its factory so visitors can watch the actual production line, learn the history of chocolate in Europe and Japan through a quirky collection of antique tins, tools, and packaging, and then buy the cookies fresh at the park's own shop.
 
 It's a hidden gem precisely because most travelers only encounter the cookie in its blue tin at Narita or New Chitose Airport, never realizing there's a whole mock-Tudor complex behind it with a clock tower, rose garden, and toy museum tucked into a quiet residential corner of Nishi Ward.
 
 ## Getting there
 
-The park sits at 2-chōme-11-36 Miyanosawa 2 Jō, Nishi Ward, about 20–25 minutes by subway from central Sapporo. Take the Tozai Line westbound to Miyanosawa Station (the line's western terminus), then either walk roughly 15–20 minutes north or catch a local bus toward Shiroi Koibito Park. Signs in English make the route easy to follow once you exit the station.
+The park sits at 2-chōme-11-36 Miyanosawa 2 Jō, Nishi Ward, about 20–25 minutes by subway from central Sapporo. Take the Tozai Line westbound to Miyanosawa Station (the line's western terminus), then walk west for about 7 minutes to Shiroi Koibito Park. Signs in English make the route easy to follow once you exit the station.
 
 Drivers can use the on-site parking lot, though spaces fill up on weekends and during summer school holidays. There is no direct JR rail access, so the subway-plus-walk combination is the most reliable route for first-timers.
 
@@ -89,7 +83,7 @@ The self-guided tour winds through several themed rooms: a factory-viewing corri
 
 Photographers should budget time outside for the mock-Tudor clock tower and the surrounding rose garden, which is especially photogenic in June and July. Plan on 90 minutes to two hours to cover the museum, workshop and gift shop without rushing. Families with young children often stretch this to three hours given the train ride and outdoor grounds.
 
-The attached café serves baked cheesecake and soft-serve made with the same white chocolate as the signature cookie, and it's worth eating there rather than saving your appetite, since the treats are made fresh on-site rather than shipped in. The gift shop sells factory-fresh Shiroi Koibito tins, often at a modest discount versus airport or department-store pricing, along with park-exclusive flavors and seasonal packaging not sold elsewhere.
+The attached café serves baked cheesecake and soft-serve made with the same white chocolate as the signature cookie, and it's worth eating there rather than saving your appetite, since the treats are made fresh on-site rather than shipped in. The gift shop sells factory-fresh Shiroi Koibito tins, along with park-exclusive flavors and seasonal packaging not sold elsewhere.
 
 ## When to go and how long to stay
 
@@ -97,4 +91,4 @@ Weekday mornings shortly after opening are the quietest time, avoiding the tour-
 
 ## Nearby & tips
 
-Miyanosawa is the Tozai Line's terminus, so every train from there takes you back toward the city centre. Bring an appetite for the café before you shop, since post-tour lines at the register can get long when a bus tour is unloading. Photography is generally allowed in the exhibit halls but restricted on the working factory floor itself, so check posted signs as you move through. The park opens at 10am. The paid area closes at 5:30pm, with last admission at 4:30pm, while the grounds stay open until 7pm during the winter illuminations, which run until the end of March. Check Ishiya's official site for holiday hours and admission fees.
+Miyanosawa is the Tozai Line's terminus, so every train from there takes you back toward the city centre. Bring an appetite for the café before you shop, since post-tour lines at the register can get long when a bus tour is unloading. Personal souvenir photos are allowed in all areas, though you are asked not to photograph strangers. The park opens at 10am. The paid area closes at 5pm, with last admission at 3:30pm, while the grounds stay open until 7pm during the winter illuminations, which run until the end of March. Check Ishiya's official site for holiday hours and admission fees.

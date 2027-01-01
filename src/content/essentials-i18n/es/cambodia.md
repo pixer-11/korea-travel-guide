@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambodia
-srcHash: 97b02ca98e81
+srcHash: e5c30bfd91ef
 title: 'Información esencial para viajar a Camboya: visado, transporte y más'
 description: 'Lo que debe saber antes de viajar a Camboya: visado y requisitos de entrada vigentes, cómo moverse por el país, dinero, la mejor época para visitar y números de emergencia, con fuentes oficiales.'
 ---
@@ -12,11 +12,11 @@ description: 'Lo que debe saber antes de viajar a Camboya: visado y requisitos d
 
 La mayoría de los visitantes a Camboya deben obtener un visado, ya sea un visado a la llegada o un e-Visa, a menos que posean un pasaporte de uno de los países exentos de visado, principalmente los otros nueve países de la ASEAN, con duraciones que varían según el pasaporte, por lo que conviene comprobar la situación de su propio país antes de volar.
 
-El panorama oficial de tarifas ahora es claro. El e-Visa turístico (Visa T) cuesta USD 30, entrada única, válido durante tres meses, para una estancia de un mes, con un trámite de tres días hábiles. El e-Visa de negocios (Visa E) cuesta USD 35 en las mismas condiciones. Esos USD 30 son el total del e-Visa turístico, pagados con tarjeta en evisa.gov.kh, sin ninguna tarifa de tramitación adicional. No haga caso de sitios de terceros que cobren 36 dólares o más: los sitios imitadores compran anuncios que aparecen por encima del resultado oficial y cobran de dos a tres veces la tarifa real; la dirección oficial termina en .gov.kh. El visado a la llegada sigue disponible en los aeropuertos y en algunos pasos fronterizos terrestres, pagadero en efectivo en dólares estadounidenses en el mostrador; confirme la tarifa vigente en el sitio oficial antes de viajar.
+El e-Visa turístico (Visa T) cuesta USD 30, entrada única, válido durante tres meses, para una estancia de un mes, con un trámite de tres días hábiles. El e-Visa de negocios (Visa E) cuesta USD 35 en las mismas condiciones. Esos USD 30 son el total del e-Visa turístico, pagados con tarjeta en evisa.gov.kh, sin ninguna tarifa de tramitación adicional. No haga caso de sitios de terceros que cobren 36 dólares o más: los sitios imitadores compran anuncios que aparecen por encima del resultado oficial y cobran de dos a tres veces la tarifa real; la dirección oficial termina en .gov.kh. El visado a la llegada sigue disponible en los aeropuertos y en algunos pasos fronterizos terrestres, pagadero en efectivo en dólares estadounidenses en el mostrador; confirme la tarifa vigente en el sitio oficial antes de viajar.
 
-Existe un requisito adicional, separado y gratuito, que se suma al visado: a partir de enero de 2025, todos los visitantes que lleguen a Camboya por avión deben presentar la Cambodia e-Arrival Card dentro de los siete días previos a su llegada, y esto se aplica incluso a los titulares de e-Visa y de visado a la llegada. Tramítela únicamente en arrival.gov.kh o en la aplicación oficial; es gratuita.
+Existe un requisito adicional, separado y gratuito, que se suma al visado: todos los visitantes que lleguen a Camboya por avión deben presentar la Cambodia e-Arrival Card dentro de los siete días previos a su llegada, y esto se aplica incluso a los titulares de e-Visa y de visado a la llegada. Tramítela únicamente en arrival.gov.kh o en la aplicación oficial; es gratuita.
 
-**Frontera terrestre con Tailandia:** actualmente está cerrada a los viajeros. Desde octubre de 2026, todos los pasos terrestres entre Tailandia y Camboya están cerrados, y lo han estado desde el 23 de junio de 2025, sin fecha prevista de reapertura. El cierre se mantiene desde el verano de 2025, y el 26 de diciembre de 2026 el primer ministro de Tailandia declaró que no reabriría en los próximos dos o tres meses. En su lugar, vuele entre ambos países, por ejemplo de Bangkok a Siem Reap o de Bangkok a Phnom Penh. La entrada terrestre desde otros países vecinos sigue funcionando: los pasos de Bavet, desde Vietnam, y de Trapeang Kreal, desde Laos, permanecen abiertos.
+**Frontera terrestre con Tailandia:** todos los pasos terrestres entre Tailandia y Camboya están cerrados a los viajeros desde el 23 de junio de 2025, sin fecha prevista de reapertura, y el 26 de diciembre de 2026 el primer ministro de Tailandia declaró que no reabriría en los próximos dos o tres meses. En su lugar, vuele entre ambos países, por ejemplo de Bangkok a Siem Reap o de Bangkok a Phnom Penh. La entrada terrestre desde otros países vecinos sigue funcionando: los pasos de Bavet, desde Vietnam, y de Trapeang Kreal, desde Laos, permanecen abiertos.
 
 Se siguen aplicando las condiciones básicas de entrada: pasaporte con una validez mínima de seis meses a partir de la llegada, en buen estado, con una página en blanco, además de prueba de viaje de continuación o de regreso. **Confirme antes de volar:** vuelva a comprobar evisa.gov.kh, arrival.gov.kh y el Departamento General de Inmigración (General Department of Immigration), y verifique el estado de exención de su nacionalidad con la embajada camboyana más cercana, ya que las normas han cambiado más de una vez recientemente.
 
@@ -57,6 +57,8 @@ Si necesita denunciar un delito como turista, acuda a la policía turística en 
 El idioma puede ser una barrera fuera de la capital y de Siem Reap, así que contar con un traductor, un amigo o un miembro del personal del hotel ayuda a la hora de tratar con la policía provincial. Si ha sido víctima de un delito, informe a su embajada cuanto antes, ya que pueden ayudarle a reemplazar un pasaporte, ponerle en contacto con abogados o traductores locales, y asistirle con derivaciones médicas.
 
 Guarde los números de hospitales y clínicas locales a medida que viaje más allá de Phnom Penh, ya que existen líneas de ayuda específicas de cada provincia, y llamar desde el extranjero requiere el código de país +855; estos números de emergencia generalmente solo funcionan dentro del país.
+
+Una zona tiene una advertencia oficial. En enero de 2027, el Gobierno británico desaconseja los viajes no esenciales a menos de 20 km de la frontera terrestre con Tailandia: en 2025 hubo intensos combates, los pasos entre ambos países siguen suspendidos, los templos fronterizos como Preah Vihear están cerrados y quedan minas en la zona.
 
 ## Fuentes oficiales
 

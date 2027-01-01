@@ -62,21 +62,21 @@ place:
 tags:
   - palermo
   - top attraction
-quickAnswer: Palermo Cathedral, on Via Vittorio Emanuele in the heart of the old city, opens at 7am, or 8am on Sundays, and closes at 7pm. Go right at opening, since crowds build fast between 11am and 5pm, especially on weekends. The calmest times are 7am to 9am on weekdays and before 10am on weekends. The nave is free to enter. The royal tombs, treasury, crypt and rooftop terraces need tickets, and a combined ticket covers the roof, treasury and crypt.
+quickAnswer: Palermo Cathedral, on Via Vittorio Emanuele in the heart of the old city, opens at 7am, or 8am on Sundays, and closes at 7pm. Go right at opening, since crowds build fast between 11am and 5pm, especially on weekends. The calmest times are 7am to 9am on weekdays and before 10am on weekends. The nave is free to enter. The treasury, crypt and rooftop terraces need tickets, and a combined ticket covers all three.
 faq:
   - q: What are the opening hours?
     a: The cathedral opens at 7am from Monday to Saturday and at 8am on Sunday, and closes at 7pm. The roof, treasury and crypt open later, at 9:30am, or 10am on Sunday. Check the official website before a Sunday visit, as the church sometimes closes in the early afternoon.
   - q: When is the quietest time to visit?
     a: The calmest times are 7am to 9am on weekdays, 7am to 10am on Saturday and 8am to 10am on Sunday. Try to avoid 11am–5pm on weekends, when it's busiest.
   - q: Is entry free?
-    a: Walking into the main nave is free. The royal tombs, treasury, crypt, and rooftop terraces need tickets. A combined ticket covers the roof, crypt, apses and treasury.
+    a: Walking into the main nave is free. The treasury, crypt, and rooftop terraces need tickets. A combined ticket covers the roof, crypt and treasury.
   - q: How long should I spend here?
     a: Plan for 45 minutes to an hour if you visit the nave plus one or two paid sections; add extra time if you climb to the rooftop terraces.
   - q: How do I get there?
     a: It's on Via Vittorio Emanuele in Palermo's historic center, about a 10-15 minute walk from Palermo Centrale station or the Quattro Canti, with several city bus lines stopping nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -93,14 +93,14 @@ If you're coming by bus, several city AMAT lines stop within a couple of blocks 
 
 ## What to see inside
 
-The nave itself is free and open to all visitors during opening hours. Once inside, budget a little extra time for the ticketed parts that make this cathedral distinctive.
+The nave itself is free and open to all visitors during opening hours. Once inside, budget a little extra time for the parts that make this cathedral distinctive. The treasury, crypt and rooftop are ticketed.
 
 - **Royal tombs**, sarcophagi of Roger II, Frederick II, and other Norman and Hohenstaufen rulers
 - **Treasury**, Constance of Aragon's jewel-encrusted 13th-century crown and other regalia
 - **Crypt**, older stonework beneath the main church, including archbishop tombs
 - **Rooftop terraces**. A climb up narrow stairs for a close-up of the domes and a wide view over Palermo's rooftops to the sea
 
-A combined ticket covers the rooftop terraces, crypt, apses and treasury. Visitors aged 11 to 17 need an adult with them on the roof. At the start of 2027 online tickets for the terraces were on hold because of repair work on part of the roof, so ask at the ticket office whether they're open.
+A combined ticket covers the rooftop terraces, crypt and treasury. Visitors aged 11 to 17 need an adult with them on the roof. At the start of 2027 online tickets for the terraces were on hold because of repair work on part of the roof, so ask at the ticket office whether they're open.
 
 ## When to go
 

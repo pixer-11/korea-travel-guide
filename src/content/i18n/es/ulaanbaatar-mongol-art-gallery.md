@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-mongol-art-gallery
-srcHash: '6f932df1b1a0'
+srcHash: '6a171e6177a6'
 title: 'Mongol Art Gallery: guía de viaje de Ulán Bator'
 description: En el distrito de Bayanzürkh, en Ulán Bator, la Mongol Art Gallery es una galería de arte pequeña que recibe valoraciones buenas de forma constante. Su dirección es BZD - 26 khoroo.
 quickAnswer: En el distrito de Bayanzürkh, en Ulán Bator, la Mongol Art Gallery es una galería de arte pequeña que recibe valoraciones buenas de forma constante. Se encuentra en BZD - 26 khoroo. Abre de lunes a viernes de 10am–6pm y los fines de semana de 10am–5pm. La visita lleva entre 30–60 minutos. Lo más práctico es llegar en taxi o con una aplicación de transporte, indicando la dirección.
@@ -28,7 +28,7 @@ Aunque no acumula muchas reseñas, casi todas son favorables. Se trata, por tant
 
 Ulán Bator no tiene metro, y en hora punta el tráfico de la avenida de la Paz (Enkh Taivny Örgön Chölöö) es denso. Desde el centro, estas son las opciones realistas:
 
-- **Taxi o aplicación de transporte.** La mayoría de los visitantes utiliza UBCab. Enseñe al conductor la dirección escrita en mongol, «БЗД 26-р хороо», junto con la ubicación marcada en el mapa.
+- **Taxi o aplicación de transporte.** La mayoría de los visitantes utiliza UBCab. Enseñe al conductor la dirección escrita en mongol con la referencia que da la galería, «БЗД 26-р хороо, Дүнжингарав худалдааны төвийн урд» (delante del centro comercial Dunjingarav), y añada la ubicación marcada en el mapa.
 - **Autobús.** Los autobuses urbanos recorren la avenida de la Paz en dirección este. Necesitará la tarjeta de transporte U Money. Para el último tramo, resulta más sencillo guiarse con una aplicación de mapas que preguntar.
 - **Horario.** Evite los desplazamientos de primera hora de la mañana y del final de la tarde, cuando atravesar la ciudad de este a oeste puede llevar el doble de tiempo.
 

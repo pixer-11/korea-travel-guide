@@ -39,7 +39,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-16'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Four distances, one overnight race
 
@@ -81,4 +81,4 @@ Once the race is over, eat what the city is known for. GenSan calls itself the T
 - **Kinilaw:** raw tuna cured in vinegar with onion, ginger and chilli
 - **Sinuglaw:** kinilaw mixed with grilled pork belly
 
-Runners who stay an extra day often head north toward Mount Matutum Protected Landscape, which you reach through Tupi in South Cotabato. The other option is the beaches around Sarangani Bay, in the next province.
+Runners who stay an extra day often head north toward Mount Matutum Protected Landscape, which you reach through Tupi in South Cotabato. The other option is the beaches around Sarangani Bay, in the next province. As of January 2027 the UK government's travel advice counselled against all but essential travel to most of Mindanao, General Santos included.

@@ -1,9 +1,6 @@
 ---
 title: 'Keunkkeut Lighthouse: Yeosu Travel Guide'
-description: >-
-  큰끝등대 (Keunkkeut Lighthouse) is a small white lighthouse on the southeastern
-  tip of Dolsan Island in Yeosu, best visited around sunset or sunrise for open
-  sea views toward the Namhae Strait.
+description: 큰끝등대 (Keunkkeut Lighthouse) is a small white lighthouse at the eastern end of Dolsan Island in Yeosu, best visited around sunrise for open sea views toward the Namhae Strait.
 region: Yeosu
 country: South Korea
 category: hidden-gem
@@ -37,40 +34,33 @@ place:
 tags:
   - yeosu
   - hidden gem
-quickAnswer: >-
-  큰끝등대 (Keunkkeut Lighthouse) is a small white lighthouse on the southeastern
-  tip of Dolsan Island in Yeosu, best visited around sunset or sunrise for open
-  sea views toward the Namhae Strait. It's a quiet, uncrowded coastal spot best
-  reached by car or taxi from central Yeosu, with a short walk from the nearest
-  parking area; plan on 30–60 minutes there, longer if paired with a coastal
-  walk. Rated 4.3 from 124 reviews, it's a genuine hidden-gem detour for
-  travelers who've already covered Odongdo and Hyangiram.
+quickAnswer: 큰끝등대 (Keunkkeut Lighthouse) is a small white lighthouse at the eastern end of Dolsan Island in Yeosu, best visited around sunrise for open sea views toward the Namhae Strait. It's a quiet, uncrowded coastal spot best reached by car or taxi from central Yeosu, with a short forest path from the roadside where you leave the car; plan on 30–60 minutes there, longer if paired with a coastal walk. It's a genuine hidden-gem detour for travelers who've already covered Odongdo and Hyangiram.
 faq:
   - q: How do I get to 큰끝등대 without a car?
     a: Take a taxi from downtown Yeosu or Yeosu Expo Station across the Dolsan Bridge to Pyeongsa-ri, Dolsan-eup — about 30–40 minutes. Local buses serve Dolsan-eup but connections into Pyeongsa-ri are limited, so a taxi or rental car is the more reliable option.
   - q: Is there an entrance fee?
     a: No, it's an open coastal site with no ticket booth or admission fee. You can walk to the viewpoint and lighthouse area freely at any time.
   - q: How long should I spend there?
-    a: Most visitors spend 30–60 minutes taking in the coastline and photographing the lighthouse; add extra time if you plan to walk further along the headland or wait for sunset.
+    a: Most visitors spend 30–60 minutes taking in the coastline and photographing the lighthouse; add extra time if you plan to walk further along the headland.
   - q: What's the best time of day to visit?
-    a: Sunset is the most popular time given the lighthouse's open sea-facing position; sunrise is also rewarding, especially if paired with a visit to nearby Hyangiram Hermitage the same morning.
+    a: Sunrise is a good choice, since the point is at the eastern end of the island; it pairs well with a visit to nearby Hyangiram Hermitage the same morning.
   - q: What else is nearby on Dolsan Island?
     a: Hyangiram Hermitage, Dolsan Park (with its bridge and night-view overlook), and several small seafood villages along the coast make for an easy half-day combined itinerary.
 aiGenerated: true
-updatedDate: '2026-11-17'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-큰끝등대, or Keunkkeut Lighthouse, sits at the edge of Pyeongsa-ri on Dolsan Island, one of the peninsulas that make Yeosu's coastline so jagged and photogenic. Unlike the city's headline attractions (Odongdo Island, the Yi Sun-sin Bridge, or Hyangiram Hermitage) this lighthouse rarely appears on standard itineraries, which is exactly its appeal. It's a small, functional navigation light rather than a monument, but its position at the "big end" (큰끝, the literal meaning) of the headland gives it an unobstructed sweep of open water toward the Namhae Strait.
+큰끝등대, or Keunkkeut Lighthouse, sits at the edge of Pyeongsa-ri on Dolsan Island, part of Yeosu's jagged and photogenic coastline. Unlike the city's headline attractions (Odongdo Island, the Yi Sun-sin Bridge, or Hyangiram Hermitage) this lighthouse rarely appears on standard itineraries, which is exactly its appeal. It's a small, functional navigation light rather than a monument, but its position at the "big end" (큰끝, the literal meaning) of the headland gives it an unobstructed sweep of open water toward the Namhae Strait.
 
-With a 4.4 rating across 124 reviews, it's clearly known to a loyal circle of local and domestic travelers, even if it stays off most English-language maps.
+A loyal circle of local and domestic travelers clearly knows it, even if it stays off most English-language maps.
 
 ## Getting there
 
-The address places it at San 1-1, Pyeongsa-ri, Dolsan-eup, on the rural southeastern coast of Dolsan Island, which connects to downtown Yeosu via the Dolsan Bridge. There's no direct subway or train access (Yeosu itself is reached by KTX to Yeosu Expo Station or by intercity bus), so from central Yeosu the most practical option is a taxi or a rental car, roughly a 30–40 minute drive depending on traffic across the bridge and down the island's coastal roads.
+The address places it at San 1-1, Pyeongsa-ri, Dolsan-eup, on the rural eastern coast of Dolsan Island, which connects to downtown Yeosu via the Dolsan Bridge. There's no direct subway or train access (Yeosu itself is reached by KTX to Yeosu Expo Station or by intercity bus), so from central Yeosu the most practical option is a taxi or a rental car, roughly a 30–40 minute drive depending on traffic across the bridge and down the island's coastal roads.
 
-Public buses do run through Dolsan-eup, but connections to Pyeongsa-ri are infrequent, so check current schedules before relying on one. Drivers should expect the final stretch to be a narrower rural road; park near the village and walk the remaining path down to the point, since the lighthouse itself sits past the main road on the headland's edge.
+Public buses do run through Dolsan-eup, but connections to Pyeongsa-ri are infrequent, so check current schedules before relying on one. Drivers should expect the final stretch to be a narrower rural road; there is no car park, so leave the car on the road shoulder and take the small forest path to the point, since the lighthouse itself sits past the main road on the headland's edge.
 
 ## What to see and do
 
@@ -80,9 +70,9 @@ There are no ticket booths or facilities at the site itself, so this is a bring-
 
 ## When to go
 
-Sunset is the most rewarding time, since the lighthouse faces open water and the coastline picks up warm light in the evening; sunrise works too if you're staying overnight on Dolsan Island and want to beat the crowds elsewhere in Yeosu. Spring (April–May) and autumn (September–October) bring the mildest coastal weather for lingering at the point; summer is workable but expect humidity and stronger sun with little shade nearby.
+Sunrise is the time to aim for, since the point is at the eastern end of the island; staying overnight on Dolsan Island makes the early start easier. Spring (April–May) and autumn (September–October) bring the mildest coastal weather for lingering at the point; summer is workable but expect humidity and stronger sun with little shade nearby.
 
-Winter visits are quieter still, though wind off the strait can be sharp, so dress for it. Whatever the season, checking a local sunset/sunrise time before heading out will help you time the walk down to the point.
+Winter visits are quieter still, though wind off the strait can be sharp, so dress for it. Whatever the season, checking the local sunrise time before heading out will help you time the walk down to the point.
 
 ## Nearby & tips
 

@@ -53,7 +53,7 @@ faq:
   - q: When is the best time to visit for photos without heavy crowds?
     a: Arrive around 4:30–5pm as the billboards light up but before the peak dinner crowd, or visit on a weekday for a comparatively calmer walk.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why Dotonbori is Osaka's food capital
 
@@ -83,4 +83,4 @@ Dotonbori is busy in all seasons, but summer evenings add humidity to the crowds
 
 Budget 2–3 hours for grazing rather than committing to one sit-down restaurant. The point of Dotonbori is trying several small things. Many stalls and smaller counters are cash-preferred, though larger restaurants increasingly take cards and IC transit cards (Suica/ICOCA) for payment. The canal itself has a walkable promenade one level below street level, worth descending to for a different photo angle of the billboards reflected in the water.
 
-For dessert, look for fruit sando (fruit sandwich) shops and giant crepe stands tucked into the side streets running perpendicular to the canal. If the main strip feels overwhelming, Shinsaibashi-suji, the covered shopping arcade just to the west, has quieter cafés to regroup before heading back in.
+For dessert, look for fruit sando (fruit sandwich) shops and giant crepe stands tucked into the side streets running perpendicular to the canal. If the main strip feels overwhelming, Shinsaibashi-suji, the covered shopping arcade just north across Ebisubashi bridge, has quieter cafés to regroup before heading back in.

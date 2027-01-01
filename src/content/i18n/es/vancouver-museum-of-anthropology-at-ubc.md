@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-museum-of-anthropology-at-ubc
-srcHash: 'f67833466fdb'
+srcHash: 'f039901f23a6'
 title: 'Museo de Antropología de la UBC: guía de viaje de Vancouver (4.7★)'
 description: 'En el campus de la Universidad de la Columbia Británica, en Point Grey, al extremo oeste de Vancouver, se encuentra el Museo de Antropología de la UBC. Valoración de 4.7★ (6,125 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el campus de la Universidad de la Columbia Británica, en Point Grey, al extremo oeste de Vancouver, se encuentra el Museo de Antropología de la UBC. Su mayor reclamo es el Gran Salón de hormigón y vidrio que Arthur Erickson diseñó para albergar los postes de la costa noroeste. La franja más tranquila de cualquier día de apertura va de 10am a 11am, así que conviene llegar a esa hora y evitar los fines de semana entre la 1pm y las 4pm. Calcule entre 2 y 3 horas de visita y tenga en cuenta que el museo cierra los lunes desde mediados de octubre hasta mediados de mayo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Antropología?
     a: Tanto entre semana como en fin de semana, la hora de menor afluencia es de 10am a 11am. Los jueves, día en que cierra a las 9pm, también hay calma de 5pm a 6pm. Los fines de semana, en cambio, es mejor evitar el tramo de 1pm a 4pm, que es el de mayor afluencia.
   - q: ¿Cómo se llega al Museo de Antropología en transporte público?
-    a: Los autobuses 99 B-Line, R4, 4, 14 y 44 llegan hasta el UBC Exchange. Desde allí hay unos 15 minutos a pie en dirección norte, atravesando el campus, hasta el 6393 NW Marine Drive.
+    a: Los autobuses 99 B-Line, R4 y 44 llegan hasta el UBC Exchange. Desde allí hay unos 15 minutos a pie en dirección noroeste, atravesando el campus, hasta el 6393 NW Marine Drive. El 4 y el 14 paran en cambio en University Boulevard, a unos 20 minutos a pie.
   - q: ¿Abre el museo los lunes?
     a: Solo de mediados de mayo a mediados de octubre. Del 15 de octubre al 15 de mayo, el museo permanece cerrado los lunes. El resto de la semana abre de 10am a 5pm, salvo los jueves, cuando cierra a las 9pm.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -41,9 +41,9 @@ El museo está en el 6393 NW Marine Drive, en el extremo noroeste del campus. En
 
 - el 99 B-Line, por Broadway
 - el R4, por la 41st Avenue
-- el 4, el 14 o el 44, desde el centro
+- el 44, desde el centro
 
-Desde el Exchange quedan unos 15 minutos a pie hacia el norte, cruzando el campus. Quien vaya en coche puede dejarlo en el aparcamiento Rose Garden Parkade, muy próximo.
+Desde el Exchange quedan unos 15 minutos a pie hacia el noroeste, cruzando el campus. Los autobuses 4 y 14 desde el centro paran en cambio en University Boulevard, a unos 20 minutos a pie. Quien vaya en coche puede dejarlo en el aparcamiento Rose Garden Parkade, muy próximo.
 
 Siguiendo NW Marine Drive, el Jardín Conmemorativo Nitobe queda a un breve paseo. También están cerca el Jardín Botánico de la UBC, el Museo de Biodiversidad Beaty y los senderos del Parque Regional Pacific Spirit. Además, las empinadas escaleras que bajan a Wreck Beach arrancan a poca distancia del museo, de modo que la visita puede completarse con una puesta de sol en la playa.
 

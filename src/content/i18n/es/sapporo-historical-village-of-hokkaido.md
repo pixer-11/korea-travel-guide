@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sapporo-historical-village-of-hokkaido
-srcHash: '8f34c4d5fcac'
+srcHash: '3a622ef08a35'
 title: 'Aldea Histórica de Hokkaido: guía de viaje de Sapporo (4.4★)'
 description: En pleno bosque del distrito de Atsubetsu, en Sapporo, este museo al aire libre reúne 52 edificios, entre originales restaurados y réplicas, de finales de la década de 1860 a la de 1920. Con 4.4★ (3,838 reseñas), repasamos las opiniones de los visitantes, el horario y varios consejos prácticos.
 quickAnswer: La Aldea Histórica de Hokkaido (Historical Village of Hokkaido) es un museo al aire libre situado en el distrito de Atsubetsu, en Sapporo. Su recinto boscoso alberga 52 edificios, entre originales restaurados y réplicas, de finales de la década de 1860 a la de 1920. Abre a las 9am. De mayo a septiembre cierra a las 5pm y de octubre a abril, a las 4:30pm. De octubre a abril suele cerrar los lunes. Reserve unas tres horas para la visita. Los fines de semana hay mucha gente de 10am a 4pm, así que conviene llegar a las 9am, a la hora de apertura, o ir entre semana.
 faq:
   - q: ¿Cómo se llega a la Aldea Histórica de Hokkaido desde el centro de Sapporo?
-    a: Hay que ir primero a la estación de Shin-Sapporo, en el metro de la línea Tozai o en tren de JR. Luego tome el autobús de JR Hokkaido Bus con destino a Kaitaku-no-Mura (開拓の村) en la parada 10 del carril norte de la terminal de autobuses. El trayecto hasta la última parada dura unos 20 minutos. Antes de salir, consulte el horario.
+    a: Hay que ir primero a la estación de Shin-Sapporo, en el metro de la línea Tozai o en tren de JR. Luego tome el autobús de JR Hokkaido Bus con destino a Kaitaku-no-Mura (開拓の村) en la parada 10 del carril norte de la terminal de autobuses. El trayecto hasta la última parada dura unos 20 minutos. Antes de salir, compruebe que el autobús esté en servicio.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Los fines de semana hay mucha gente de 10am a 4pm. Si va en sábado o domingo, procure llegar justo a la apertura, a las 9:00am, para adelantarse a las multitudes. La otra opción es ir un día laborable.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -43,7 +43,7 @@ El invierno transforma la aldea por completo. La nieve se acumula bajo los alero
 
 ## Cómo llegar desde el centro de Sapporo
 
-Primero hay que llegar a la estación de Shin-Sapporo, en el metro de la línea Tozai o en tren de JR. Desde la parada 10 del carril norte de la terminal de autobuses de Shin-Sapporo, el autobús de JR Hokkaido Bus con destino a Kaitaku-no-Mura (開拓の村) tarda unos 20 minutos en llegar a la última parada, en la aldea. Antes de ponerse en camino, consulte el horario.
+Primero hay que llegar a la estación de Shin-Sapporo, en el metro de la línea Tozai o en tren de JR. Desde la parada 10 del carril norte de la terminal de autobuses de Shin-Sapporo, el autobús de JR Hokkaido Bus con destino a Kaitaku-no-Mura (開拓の村) tarda unos 20 minutos en llegar a la última parada, en la aldea. Antes de ponerse en camino, compruebe que el autobús esté en servicio.
 
 Quien vaya en coche debe dirigirse a Konopporo-50-1, Atsubetsu-cho, donde hay aparcamiento gratuito. En el mismo parque forestal, a un corto paseo, está el Museo de Hokkaido. Juntos llenan una jornada completa: el museo repasa la historia natural de la isla y la cultura ainu, mientras que la aldea muestra de cerca la época de los colonos.
 

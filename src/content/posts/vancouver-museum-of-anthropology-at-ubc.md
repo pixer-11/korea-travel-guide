@@ -52,7 +52,7 @@ faq:
   - q: When is the quietest time to visit the Museum of Anthropology?
     a: 10am–11am is the quietest hour on both weekdays and weekends. On Thursdays, when it stays open until 9pm, 5pm–6pm is also calm. Avoid weekends from 1pm–4pm, the busiest stretch.
   - q: How do I get to the Museum of Anthropology by transit?
-    a: Take the 99 B-Line, R4, 4, 14 or 44 to the UBC Exchange. From there it is about a 15-minute walk north across campus to 6393 NW Marine Drive.
+    a: Take the 99 B-Line, R4 or 44 to the UBC Exchange, then walk about 15 minutes northwest across campus to 6393 NW Marine Drive. The 4 and 14 stop on University Boulevard instead, about a 20-minute walk away.
   - q: Is the museum open on Mondays?
     a: Only from mid-May to mid-October. From 15 October to 15 May the museum is closed on Mondays. It opens 10am–5pm on other days and until 9pm on Thursdays.
   - q: How long should I spend there?
@@ -61,7 +61,7 @@ faq:
     a: Nitobe Memorial Garden, the UBC Botanical Garden, the Beaty Biodiversity Museum, the Pacific Spirit Regional Park trails and the stairs down to Wreck Beach are all within easy reach.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Concrete, Cedar and Sea Light
@@ -87,9 +87,9 @@ The museum is at 6393 NW Marine Drive, at the northwest edge of campus. To get t
 
 - the 99 B-Line along Broadway
 - the R4 along 41st Avenue
-- the 4, 14 or 44 from downtown
+- the 44 from downtown
 
-From the Exchange it is about a 15-minute walk north across campus. Drivers can use the Rose Garden Parkade close by.
+From the Exchange it is about a 15-minute walk northwest across campus. The 4 and 14 from downtown stop on University Boulevard instead, about a 20-minute walk away. Drivers can use the Rose Garden Parkade close by.
 
 Nitobe Memorial Garden is a short walk along NW Marine Drive. The UBC Botanical Garden, the Beaty Biodiversity Museum and the Pacific Spirit Regional Park trails are all nearby. The steep stairs down to Wreck Beach start close to the museum too, so you can pair the visit with sunset on the shore.
 

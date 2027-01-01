@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-chihuly-garden-and-glass
-srcHash: '2cac61c2dd9e'
+srcHash: '016b0e7efdcc'
 title: 'Chihuly Garden and Glass: Guía de viaje de Seattle'
 description: Chihuly Garden and Glass se encuentra a los pies del Space Needle, en el Seattle Center, y merece dos horas de tu día, hagas o no la visita al Needle en sí.
 quickAnswer: Chihuly Garden and Glass se encuentra a los pies del Space Needle, en el Seattle Center, y merece dos horas de tu día, hagas o no la visita al Needle en sí. Ve justo cuando abran entre semana o antes de las 11:00 los fines de semana para admirar el cristal sin tener que mirar por encima de los hombros de los demás. Cuenta con pagar una entrada de precio medio (consulta las tarifas actuales en línea, y ten en cuenta que las entradas combinadas con el Space Needle suelen salir más económicas).
@@ -18,11 +18,11 @@ faq:
     a: Sí, están a dos minutos a pie el uno del otro, y las entradas combinadas son muy utilizadas por quienes visitan ambos en un mismo día, lo que evita hacer una segunda cola.
 ---
 
-La primera sala ya se encarga de convencerte. Entras por un pasillo en penumbra y el techo sobre tu cabeza se convierte en un río de cristal: cientos de formas de vidrio soplado en ámbar, azul cobalto y naranja sangre, iluminadas desde atrás para que todo el conjunto brille como algo submarino. Es desorientador, pero de la buena manera. Estiras el cuello, aminoras el paso, y te das cuenta de que el resto del museo te va a pedir lo mismo durante todo el recorrido.
+El Persian Ceiling (techo persa) ya se encarga de convencerte. Entras en la cuarta galería y el techo sobre tu cabeza se convierte en un río de cristal: cientos de formas de vidrio soplado en ámbar, azul cobalto y naranja sangre, iluminadas desde atrás para que todo el conjunto brille como algo submarino. Es desorientador, pero de la buena manera. Estiras el cuello, aminoras el paso, y te das cuenta de que el resto del museo te va a pedir lo mismo durante todo el recorrido.
 
 ## Por qué ir
 
-Dale Chihuly es posiblemente el artista del vidrio más famoso con vida, y esto es lo más cercano a una colección definitiva de su obra, construida específicamente para este emplazamiento en el Seattle Center en 2012. Recorres una secuencia de galerías —cada una con una paleta de colores distinta, una familia de formas diferente, desde instalaciones de techo de "persas" retorcidos hasta una sala de "flores" de cristal que se abren de noche, iluminadas como un jardín después del atardecer— antes de salir al Jardín exterior propiamente dicho, donde esculturas de cristal están "plantadas" entre helechos reales, arces japoneses y hierbas.
+Dale Chihuly es posiblemente el artista del vidrio más famoso con vida, y esto es lo más cercano a una colección definitiva de su obra, construida específicamente para este emplazamiento en el Seattle Center en 2012. Recorres una secuencia de galerías —cada una con una paleta de colores distinta, una familia de formas diferente, como instalaciones de techo de "persas" retorcidos o una sala de "flores" de cristal que se abren de noche, iluminadas como un jardín después del atardecer— antes de salir al Jardín exterior propiamente dicho, donde esculturas de cristal están "plantadas" entre helechos reales, arces japoneses y hierbas.
 
 La pieza central del interior del Glasshouse es una escultura de cristal de 30 metros (100 pies) suspendida del techo. Sus piezas curvas se entrelazan en una maraña de colores vivos, con el Space Needle enmarcado justo detrás. Esa vista, por sí sola, es la foto por la que la gente viaja hasta aquí.
 
@@ -34,7 +34,7 @@ Si vas en coche, hay estacionamiento de pago en los garajes del Seattle Center c
 
 ## Qué ver
 
-Tómate tu tiempo para recorrer el interior del Glasshouse, una estructura de cristal y acero de 12 metros (40 pies) de altura donde aquella larga escultura en tonos rojos y amarillos cuelga sobre tu cabeza. Puede cerrar por eventos privados aunque el resto del museo siga abierto, así que compruébalo antes de ir. Es la pieza arquitectónica central del edificio, y la luz natural que la atraviesa cambia el color del cristal según la hora del día. En el interior, no te pierdas la Sala Sealife y la instalación Mille Fiori ("mil flores"), un extenso jardín interior hecho enteramente de cristal.
+Tómate tu tiempo para recorrer el interior del Glasshouse, una estructura de cristal y acero de 12 metros (40 pies) de altura donde aquella larga escultura en tonos rojos y amarillos cuelga sobre tu cabeza. Puede cerrar por eventos privados aunque el resto del museo siga abierto, así que compruébalo antes de ir. Es la pieza arquitectónica central del edificio, y la luz natural que la atraviesa cambia el color del cristal según la hora del día. En las galerías anteriores al Glasshouse, no te pierdas la Sala Sealife y la instalación Mille Fiori ("mil flores"), un extenso jardín interior hecho enteramente de cristal.
 
 Reserva al menos 60–90 minutos solo para las galerías interiores, y otros 20–30 minutos para recorrer con calma el Jardín exterior: merece una segunda y hasta una tercera vuelta a medida que cambia la luz.
 

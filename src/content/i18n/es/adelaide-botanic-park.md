@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-botanic-park
-srcHash: 'af6fb7adc1f1'
+srcHash: '206d55489c24'
 title: 'Botanic Park: guía de viaje de Adelaida (4.7★)'
 description: En el East End de Adelaida, sobre Plane Tree Drive, se extiende Botanic Park, una gran pradera abierta junto al Jardín Botánico y al zoológico de la ciudad. Con una valoración de 4.7★ (2,153 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el East End de Adelaida, sobre Plane Tree Drive, se extiende Botanic Park, una gran pradera abierta junto al Jardín Botánico de Adelaida (Adelaide Botanic Garden) y al zoológico de Adelaida (Adelaide Zoo). Su fama se debe a unas higueras de Moreton Bay centenarias y a los eventos que acoge, como el festival WOMADelaide y el cine al aire libre de verano. Entre semana reina la calma durante toda la jornada (8am–5pm). Los fines de semana conviene llegar entre las 9am y las 10am, ya que de 11am a 5pm el césped se llena.
@@ -45,7 +45,7 @@ Las higueras son el gran motivo de la visita. Se plantaron hace bastante más de
 
 Conviene elegir bien el sitio. Las higueras de Moreton Bay dejan caer unos frutos pequeños que manchan las mantas de pícnic y atraen a los pájaros. Si se instala justo donde termina la copa, disfrutará de una luz tamizada sin ensuciarse. Trepar por las raíces es tentador, pero se trata de árboles vivos, y el parque pide a los visitantes que los traten con cuidado.
 
-El resto del parque es una pradera abierta salpicada de otros árboles maduros. Hay espacio de sobra para lanzar un frisbi, jugar al críquet o echarse una larga siesta. Varios senderos lo comunican con el Jardín Botánico, así que un simple paseo puede acabar en una hora entre los invernaderos y los parterres temáticos del recinto vecino.
+El resto del parque es una pradera abierta salpicada de otros árboles maduros. Es un buen lugar para echarse una larga siesta, pero no se permiten los juegos de pelota ni los de lanzamiento. Varios senderos lo comunican con el Jardín Botánico, así que un simple paseo puede acabar en una hora entre los invernaderos y los parterres temáticos del recinto vecino.
 
 ## Cuando el parque se transforma en recinto de festivales
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: seattle-washington-park-arboretum
-srcHash: 'c0c783bf55ec'
+srcHash: '08738277f5be'
 title: 'Washington Park Arboretum: Guía de viaje de Seattle (4.8★)'
 description: 'El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días al amanecer y se puede recorrer a pie gratis durante el horario de apertura. 4.8★ (8,374 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días al amanecer y se puede recorrer a pie gratis durante el horario de apertura. Los fines de semana se llena entre las 11:00 y las 18:00, así que si prefiere senderos más tranquilos, llegue justo a las 8:00. El Jardín Japonés, dentro del arboreto, cobra entrada aparte y tiene su propio horario, así que conviene confirmarlo antes de ir.
+quickAnswer: El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días al amanecer y se puede recorrer a pie gratis durante el horario de apertura. Los fines de semana se llena entre las 11:00 y las 18:00, así que si prefiere senderos más tranquilos, llegue a primera hora de la mañana. El Jardín Japonés, dentro del arboreto, cobra entrada aparte, tiene su propio horario y cierra los lunes y de diciembre a febrero.
 faq:
   - q: ¿Cuál es el horario del Washington Park Arboretum?
     a: El recinto abre todos los días al amanecer. Por precaución, termine el paseo al anochecer o a las 20:00, lo que ocurra primero. El Jardín Japonés que hay dentro tiene su propio horario y su propia entrada, así que conviene consultarlos por separado.
   - q: ¿Cuándo es el mejor momento para evitar las multitudes?
-    a: Las mañanas de entre semana son siempre tranquilas. Los fines de semana, conviene llegar justo a las 8:00, ya que la afluencia aumenta de forma constante entre las 11:00 y las 18:00.
+    a: Las mañanas de entre semana son siempre tranquilas. Los fines de semana, conviene llegar a primera hora de la mañana, ya que la afluencia aumenta de forma constante entre las 11:00 y las 18:00.
   - q: ¿Hay que pagar entrada?
     a: El recinto principal del arboreto es gratuito y de acceso público. Solo el Jardín Japonés de Seattle, que funciona por separado, cobra entrada, normalmente una tarifa modesta; conviene confirmar el precio actual antes de ir.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -22,7 +22,7 @@ faq:
 
 El Washington Park Arboretum ocupa 93 hectáreas entre el lago Washington y el barrio de Montlake, y lo gestionan conjuntamente la Universidad de Washington y el departamento de parques de Seattle (Seattle Parks). No se trata de un jardín único, sino de una colección viva de plantas: arces poco comunes, una colección de camelias, magnolias que florecen extrañamente pronto y grupos de coníferas nativas del noroeste del Pacífico, todo entremezclado a lo largo de senderos sinuosos.
 
-A diferencia de un jardín botánico formal con torniquetes y taquillas, la mayor parte del arboreto es un parque abierto, sin vallas. Se puede entrar por varios puntos a lo largo de Arboretum Drive East o desde el lado de Washington Park, cerca del Museo de Historia e Industria (Museum of History and Industry).
+A diferencia de un jardín botánico formal con torniquetes y taquillas, la mayor parte del arboreto es un parque abierto, sin vallas. Se puede entrar por varios puntos a lo largo de Arboretum Drive East.
 
 ## Cómo orientarse en 93 hectáreas
 
@@ -32,7 +32,7 @@ Elija una estación del año y deje que ella marque su recorrido:
 
 - **Marzo-abril**: cerezos en flor y magnolias cerca del Centro de Visitantes
 - **Mayo**: azaleas y rododendros a lo largo de Azalea Way
-- **Octubre-noviembre**: arces japoneses que cambian de color cerca de Foster Island
+- **Octubre-noviembre**: arces japoneses que cambian de color en el Woodland Garden
 - **Invierno**: hamamelis y camelias, cuando las multitudes disminuyen notablemente
 
 Foster Island, en el extremo norte del arboreto, se conecta mediante un sendero elevado de madera que se adentra en Union Bay, con vistas hacia el Husky Stadium. La isla se inunda en ciertas temporadas, así que conviene llevar calzado que no importe mojar un poco en invierno y primavera.
@@ -41,7 +41,7 @@ Foster Island, en el extremo norte del arboreto, se conecta mediante un sendero 
 
 En la parte sur del arboreto se encuentra el Jardín Japonés de Seattle (Seattle Japanese Garden), un paisaje autónomo de 1,4 hectáreas con una casa de té, un estanque de kois y zonas de grava rastrillada. Es la única parte del recinto que no es de acceso libre y gratuito.
 
-Tiene su propia entrada, su propio horario independiente y normalmente cobra una tarifa de admisión modesta. Consulte el horario del Jardín Japonés antes de la visita, ya que tiene su propio horario y en ocasiones cierra por eventos privados o por labores de mantenimiento en invierno.
+Tiene su propia entrada, su propio horario independiente y normalmente cobra una tarifa de admisión modesta. El Jardín Japonés cierra de diciembre a febrero por labores de mantenimiento invernal y los lunes el resto del año, así que consulte su horario antes de la visita.
 
 ## Cómo evitar la afluencia del fin de semana
 
@@ -61,6 +61,6 @@ Si va en coche, el aparcamiento del Graham Visitor Center, junto a Arboretum Dri
 
 Los vecinos del lugar usan el arboreto tanto como atajo como destino en sí mismo, así que no sorprende ver a ciclistas y corredores compartiendo Azalea Way con visitantes que caminan despacio. Si se detiene a hacer fotos, procure quedarse a los lados de los caminos anchos.
 
-No hay taquilla que sortear ni entrada formal donde hacer cola, ya que el recinto funciona como un parque público. Los baños y los mapas de senderos están disponibles en el Graham Visitor Center, cerca de la entrada principal de Arboretum Drive; es una buena primera parada si prefiere un mapa en papel en lugar de depender de la señal del teléfono, que se vuelve irregular cerca de Foster Island.
+No hay taquilla que sortear ni entrada formal donde hacer cola, ya que el recinto funciona como un parque público. Los mapas de senderos están disponibles en el Graham Visitor Center, cerca de la entrada principal de Arboretum Drive (abre de martes a domingo, de 10:00 a 16:00; sus baños, con acceso desde el exterior, abren todos los días de 9:00 a 17:00); es una buena primera parada si prefiere un mapa en papel en lugar de depender de la señal del teléfono, que se vuelve irregular cerca de Foster Island.
 
 Calcule al menos 90 minutos para un recorrido decente, más tiempo si añade la visita al Jardín Japonés o una caminata de ida y vuelta a Foster Island.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turkey
-srcHash: 3ecea367e4e0
+srcHash: dce416073dd5
 title: 'Turquía: información esencial para viajar (visado, transporte y más)'
 description: 'Lo que debe saber antes de viajar a Turquía: visado y entrada al país, cómo moverse, dinero, mejor época para visitar y números de emergencia, con fuentes oficiales.'
 ---
@@ -10,15 +10,15 @@ description: 'Lo que debe saber antes de viajar a Turquía: visado y entrada al 
 
 ## Visado y entrada
 
-Los titulares de pasaportes ordinarios de Estados Unidos, Reino Unido, los estados miembros de la UE, Canadá, Australia y Nueva Zelanda pueden seguir entrando en Türkiye sin visado, permaneciendo hasta 90 días dentro de cualquier período de 180 días, sin necesidad de visado alguno. La lista de exenciones no deja de crecer: desde el 2 de enero de 2026 se incluyó a los titulares de pasaportes ordinarios chinos, que pasaron a formar parte de la lista de exención de visado en 2026, también por un máximo de 90 días dentro de cualquier período de 180. Japón, Corea del Sur, Brasil y estados del Golfo como Arabia Saudí también figuran en la lista de exención de 90 días.
+Los titulares de pasaportes ordinarios de Estados Unidos, Reino Unido, los estados miembros de la UE, Canadá, Australia y Nueva Zelanda pueden seguir entrando en Türkiye sin visado, permaneciendo hasta 90 días dentro de cualquier período de 180 días, sin necesidad de visado alguno. La lista de exenciones no deja de crecer: desde el 2 de enero de 2026 se incluyó a los titulares de pasaportes ordinarios chinos, también por un máximo de 90 días dentro de cualquier período de 180. Japón, Corea del Sur, Brasil y estados del Golfo como Arabia Saudí también figuran en la lista de exención de 90 días.
 
 Los viajeros de nacionalidades que no están en esa lista, como India, Sudáfrica, Pakistán, Egipto y varias otras, generalmente deben solicitarlo con antelación a través de un e-Visa condicional, que en muchos casos requiere un visado o permiso de residencia válido de Schengen, EE. UU., Reino Unido o Irlanda, o bien un e-Visa ordinario para turismo y negocios. La duración exacta de estancia permitida (normalmente 30 o 90 días) varía según la nacionalidad, así que compruebe la información correspondiente a su propio país en el portal en lugar de fiarse de una cifra recordada de memoria.
 
-El límite de 90 días funciona como la norma de Schengen: se calcula sobre un período móvil de 180 días, y cada día pasado en Turquía durante los 180 días anteriores cuenta para ese límite, incluso si salió y volvió a entrar en medio. Un único tope rige para todos los extranjeros, independientemente de la vía de entrada: una sola regla lo gobierna todo, 90 días de estancia dentro de cualquier período de 180 días, vinculante para cualquier extranjero, ya sea que haya entrado con visado, con e-Visa o sin visado. La validez del pasaporte también importa: la norma general es que el pasaporte debe seguir siendo válido 60 días más allá de la estancia, lo que significa que una estancia de 90 días requiere 150 días de validez en el momento de la entrada.
+El límite de 90 días funciona como la norma de Schengen: se calcula sobre un período móvil de 180 días, y cada día pasado en Turquía durante los 180 días anteriores cuenta para ese límite, incluso si salió y volvió a entrar en medio. El mismo tope de 90 días dentro de cualquier período de 180 días rige para todos los extranjeros, ya sea que haya entrado con visado, con e-Visa o sin visado. La validez del pasaporte también importa: la norma general es que el pasaporte debe seguir siendo válido 60 días más allá de la estancia, lo que significa que una estancia de 90 días requiere 150 días de validez en el momento de la entrada. El pasaporte también necesita al menos 1 página en blanco.
 
 Exceder la estancia permitida tiene consecuencias reales, y los umbrales publicados para multas y prohibiciones de entrada difieren entre fuentes, así que considere cualquier cifra concreta como meramente orientativa y confirme su situación exacta con un consulado turco o un abogado de inmigración si ha sobrepasado su estancia.
 
-**Importante:** las normas cambian según la nacionalidad y el año, así que confirme siempre su requisito específico antes de reservar. evisa.gov.tr es el único sitio oficial de e-Visa; el portal oficial de e-Visa de Türkiye es el único sitio que debe utilizarse para solicitar el e-Visa turco en línea. Contraste la información con el aviso de viaje de su propio gobierno y con la página del Ministerio de Asuntos Exteriores de Turquía antes de volar.
+**Importante:** las normas cambian según la nacionalidad y el año, así que confirme siempre su requisito específico antes de reservar. evisa.gov.tr es el único sitio oficial para solicitar el e-Visa turco en línea. Contraste la información con el aviso de viaje de su propio gobierno y con la página del Ministerio de Asuntos Exteriores de Turquía antes de volar.
 
 ## Cómo moverse
 
@@ -51,7 +51,7 @@ La geografía de Turquía hace que la "mejor" época dependa del itinerario, per
 
 Turquía utiliza un único número de emergencias unificado, el 112, que conecta a quien llama con todos los servicios, incluidos policía, bomberos, ambulancia, guardacostas y gendarmería. Turquía ha completado el proceso de fusionar todos los servicios de emergencia en un único centro de despacho; al llamar al 112 se puede solicitar ambulancia, policía dentro de los límites de la ciudad, cuerpo de bomberos, gendarmería fuera de las zonas urbanas, servicio forestal para incendios forestales, y guardacostas y rescate acuático. Las líneas directas más antiguas, como el 155 (policía), el 110 (bomberos), el 156 (gendarmería) y el 158 (guardacostas), siguen existiendo, pero el 112 es el número que hay que recordar en todo el país. Otras líneas directas útiles incluyen la policía municipal (153), emergencias de gas (187), electricidad (186) y agua (185), además de la Policía Turística en el 176. Las llamadas a los números cortos de emergencia son gratuitas desde cualquier operador móvil o de telefonía fija, y normalmente hay disponibilidad de inglés en el 112, aunque no de forma instantánea en todas las centrales de llamadas.
 
-Consejos generales de seguridad: conserve copias digitales y en papel de su pasaporte y de su visado/e-Visa, use las cajas fuertes del hotel en lugar de llevar grandes cantidades de efectivo, y consulte el aviso de viaje vigente de su propio gobierno para advertencias específicas de cada región, incluidas las zonas cercanas a la frontera con Siria, antes de finalizar su itinerario.
+Consejos generales de seguridad: conserve copias digitales y en papel de su pasaporte y de su visado/e-Visa, use las cajas fuertes del hotel en lugar de llevar grandes cantidades de efectivo, y consulte el aviso de viaje vigente de su propio gobierno para advertencias específicas de cada región, incluidas las zonas cercanas a la frontera con Siria, antes de finalizar su itinerario. En enero de 2027, el Gobierno británico desaconseja cualquier viaje a menos de 10 km de la frontera con Siria y advierte de que el conflicto en Oriente Medio puede provocar cancelaciones de vuelos y cierres del espacio aéreo con poca antelación.
 
 ## Fuentes oficiales
 

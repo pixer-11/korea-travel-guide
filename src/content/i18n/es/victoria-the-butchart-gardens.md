@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-the-butchart-gardens
-srcHash: '171f43980496'
+srcHash: '796b9d02b8a7'
 title: 'The Butchart Gardens: guía de viaje de Victoria (4.8★)'
 description: The Butchart Gardens se encuentra en 800 Benvenuto Ave, en Brentwood Bay, en la península de Saanich, a unos 20 km al norte del centro de Victoria. Con una valoración de 4.8★ (29,782 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: The Butchart Gardens se encuentra en 800 Benvenuto Ave, en Brentwood Bay, en la península de Saanich, a unos 20 km al norte del centro de Victoria. Sus 22 hectáreas de jardines temáticos rodean una antigua cantera de piedra caliza. Fuera de la temporada navideña, si quiere recorrer los senderos cuando están más tranquilos, venga un día laborable entre las 10am y las 11am. Los fines de semana, en cambio, conviene evitar la franja de 11am a 4pm, que suele ser la de mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar The Butchart Gardens?
     a: Fuera de la temporada navideña, el momento más tranquilo suele ser entre las 10am y las 11am de los días laborables. Los fines de semana, la mayor afluencia se concentra normalmente de 11am a 4pm. Le conviene, por tanto, llegar a la hora de apertura o elegir un día entre semana.
   - q: ¿Cómo se llega a The Butchart Gardens desde el centro de Victoria?
-    a: Los jardines están en 800 Benvenuto Ave, Brentwood Bay, a unos 20 km al norte del centro. En coche se tarda aproximadamente 30 minutos y el recinto cuenta con aparcamiento propio. Desde el centro también sale la línea 75 de BC Transit, y desde el Inner Harbour parten excursiones en autocar.
+    a: Los jardines están en 800 Benvenuto Ave, Brentwood Bay, a unos 20 km al norte del centro. En coche se tarda de 35 a 45 minutos según el tráfico y el recinto cuenta con aparcamiento propio. Desde el centro también sale la línea 75 de BC Transit, y desde el Inner Harbour parten excursiones en autocar.
   - q: ¿Cuánto tiempo hay que dedicar a The Butchart Gardens?
     a: Para recorrer el circuito completo sin prisas, calcule entre dos y tres horas. En ese tiempo podrá ver el Jardín Hundido y los jardines de rosas, japonés, italiano y mediterráneo. Si ha reservado el té de la tarde en el Dining Room, añada algo más de tiempo.
   - q: ¿Cuál es el horario actual?
@@ -60,9 +60,9 @@ Durante el resto de 2027, las puertas abren de 10am a 4:30pm del 7 al 17 de ener
 
 ## Cómo llegar a Brentwood Bay
 
-Los jardines están en la península de Saanich, a unos 20 km al norte del centro de Victoria. En coche se tarda aproximadamente media hora por la autopista Pat Bay (Pat Bay Highway) y Keating Cross Road, y en el recinto hay un amplio aparcamiento.
+Los jardines están en la península de Saanich, a unos 20 km al norte del centro de Victoria. En coche se tarda de 35 a 45 minutos por la autopista Pat Bay (Pat Bay Highway) y Keating Cross Road, y en el recinto hay un amplio aparcamiento.
 
-Si no dispone de coche, la línea 75 de BC Transit une el centro de Victoria con los jardines. El trayecto es lento pero muy pintoresco, así que conviene consultar el horario vigente antes de salir. Quienes llegan en ferri a Swartz Bay o en avión al Aeropuerto Internacional de Victoria tienen los jardines mucho más cerca que el centro de la ciudad, y muchos visitantes aprovechan para detenerse aquí de camino a Victoria.
+Si no dispone de coche, la línea 75 de BC Transit une el centro de Victoria con los jardines. El trayecto es lento pero muy pintoresco, así que conviene consultar el horario vigente antes de salir. No todos los viajes en las horas punta de la tarde entran en los jardines, así que fíjese en el letrero de destino o pregunte al conductor. Quienes llegan en ferri a Swartz Bay o en avión al Aeropuerto Internacional de Victoria tienen los jardines mucho más cerca que el centro de la ciudad, y muchos visitantes aprovechan para detenerse aquí de camino a Victoria.
 
 Desde el Inner Harbour salen además varias excursiones en autocar. Son cómodas, pero le dejarán en los jardines justo en las horas de mayor afluencia.
 

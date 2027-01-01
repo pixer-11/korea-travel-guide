@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-georgian-national-museum
-srcHash: 'a129802f472b'
+srcHash: 'ad22ac234b5d'
 title: 'Museo Nacional de Georgia: guía de viaje de Tiflis (4.4★)'
 description: En pleno centro de Tiflis, a pocos pasos de la estación de metro Plaza de la Libertad (Línea 1), se encuentra el Museo Nacional de Georgia, en 3 Shota Rustaveli Ave. Con una valoración de 4.4★ (6,338 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: 'El Museo Nacional de Georgia está en 3 Shota Rustaveli Ave, en el centro de Tiflis y a poca distancia a pie de la estación de metro Plaza de la Libertad (Línea 1). Conviene reservar entre dos y tres horas para recorrer sus tres grandes atractivos: el oro antiguo del Tesoro Arqueológico, los fósiles de homínidos de Dmanisi y la Sala de la Ocupación Soviética. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes.'
@@ -22,7 +22,7 @@ faq:
 
 La avenida Rustaveli nace en la Plaza de la Libertad. Tras dejar atrás el tráfico y la columna coronada por la estatua dorada de San Jorge, basta con recorrer unos metros para encontrar una fachada de piedra: es el edificio principal del Museo Nacional de Georgia. Se trata del Museo de Georgia Simon Janashia, buque insignia de una red que comprende también la Galería Nacional y varias casas museo.
 
-Los orígenes de la colección se remontan a la década de 1860, y en ella se custodian muchos de los hallazgos arqueológicos más importantes del país. La mayoría de los visitantes acude por tres motivos: la orfebrería de la antigua Cólquida, los cráneos fósiles de Dmanisi y la sala dedicada a la ocupación soviética. En una sola tarde se abarcan así casi dos millones de años de historia del Cáucaso.
+Los orígenes de la colección se remontan a un museo fundado en 1852, y en ella se custodian muchos de los hallazgos arqueológicos más importantes del país. La mayoría de los visitantes acude por tres motivos: la orfebrería de la antigua Cólquida, los cráneos fósiles de Dmanisi y la sala dedicada a la ocupación soviética. En una sola tarde se abarcan así casi dos millones de años de historia del Cáucaso.
 
 ## Qué encontrará en su interior
 
@@ -69,7 +69,7 @@ El museo abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Como los h
 Al salir del museo se encuentra directamente en la avenida principal de Tiflis, con muchos lugares de interés a poca distancia.
 
 - **Iglesia de Kashveti:** a un corto paseo avenida Rustaveli arriba se alza este templo de piedra a franjas, en activo y abierto a los visitantes.
-- **Parlamento de Georgia:** algo más allá aparece este gran edificio porticado, escenario de las principales protestas del país.
+- **Parlamento de Georgia:** al otro lado de la avenida, frente a la iglesia, se alza este gran edificio porticado, escenario de las principales protestas del país.
 - **Galería Nacional:** más adelante en la misma avenida, forma parte de la misma red de museos y alberga las pinturas de Niko Pirosmani.
 - **Plaza de la Libertad y casco antiguo:** cuesta abajo se llega a Sololaki, al teleférico de la fortaleza de Narikala y a los baños de azufre de Abanotubani.
 

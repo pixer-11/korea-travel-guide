@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alexandria-catacombs-of-kom-el-shoqafa
-srcHash: 'd6069101c71a'
+srcHash: '1f53b5d98eca'
 title: 'Catacumbas de Kom el Shoqafa: guía de viaje de Alejandría (4.5★)'
 description: En el barrio alejandrino de Karmouz, a pocos minutos a pie de la Columna de Pompeyo, se encuentran las Catacumbas de Kom el Shoqafa. Con una valoración de 4.5★ (6,648 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: A pocos minutos a pie de la Columna de Pompeyo, en el barrio alejandrino de Karmouz, se encuentran las Catacumbas de Kom el Shoqafa. Este conjunto funerario romano del siglo II, excavado en la roca, muestra a dioses egipcios vestidos con armadura romana. Abre a las 9am y la última entrada es a las 4pm. Basta con dedicarle una hora aproximadamente, y conviene llegar a la hora de apertura, antes de que aparezcan los grupos que vienen de excursión desde El Cairo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué es lo más destacado del interior?
     a: 'La cámara funeraria principal. En ella aparece Anubis con indumentaria militar romana, y bajo unas cabezas de Medusa hay serpientes talladas que lucen coronas egipcias: una clara fusión del arte egipcio y el grecorromano.'
   - q: ¿Es una visita complicada?
-    a: Para acceder hay que bajar por una escalera de caracol hasta unas cámaras húmedas cuyo suelo a veces resbala, así que conviene llevar calzado con buen agarre. El nivel más profundo, inundado, permanece cerrado.
+    a: Para acceder hay que bajar por una escalera de caracol hasta unas cámaras húmedas cuyo suelo a veces resbala, así que conviene llevar calzado con buen agarre. El nivel más profundo puede estar cerrado.
 ---
 
 ## El descenso por el pozo de caracol
@@ -33,7 +33,7 @@ Bajo tierra, las estancias se distribuyen en torno a una rotonda central. No se 
 - **Los nichos de los sarcófagos:** los relieves representan escenas funerarias egipcias, aunque la talla es de estilo grecorromano.
 - **La Sala de Caracalla:** en este grupo independiente de tumbas se hallaron huesos tanto de caballos como de personas, y suele relacionarse con la matanza que Caracalla perpetró en Alejandría en el año 215 d. C.
 
-El nivel inferior está anegado por las aguas subterráneas y no se puede visitar. Allí abajo el ambiente es húmedo durante todo el año y los escalones pueden estar resbaladizos.
+Las aguas subterráneas amenazaron el yacimiento durante más de un siglo, hasta que en 2019 se completaron unas obras de drenaje. Conviene preguntar en la entrada si el nivel inferior está abierto. Allí abajo el ambiente es húmedo durante todo el año y los escalones pueden estar resbaladizos.
 
 ## Cómo llegar a Karmouz
 

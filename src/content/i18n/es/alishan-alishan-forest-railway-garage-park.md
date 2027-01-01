@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: alishan-alishan-forest-railway-garage-park
-srcHash: 'a2914c103fe1'
+srcHash: 'f5b5d4aca2bb'
 title: 'Parque del Garaje del Ferrocarril Forestal de Alishan: Guía de viaje de Chiayi (4.3★)'
-description: 'Este es el histórico patio ferroviario junto a la Estación de Chiayi (distrito Este), no el complejo de montaña de Alishan: un parque verde y transitable a pie con locomotoras de vapor y diésel retiradas, vagones de carga y antiguos talleres de reparación. 4.3★ (8.707 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Este es el histórico patio ferroviario junto a la Estación de Chiayi (distrito Este), no el complejo de montaña de Alishan propiamente dicho: un parque verde y transitable a pie donde descansan locomotoras de vapor y diésel retiradas, vagones de carga y antiguos talleres de reparación. Abre todos los días de 8:00 a 18:00 y la entrada es gratuita. Conviene llegar justo a las 8:00, antes de la avalancha del fin de semana entre las 11:00 y las 18:00, para tener las vías casi para uno solo.'
+description: 'Este es el histórico patio ferroviario junto a la Estación de Beimen, en el distrito Este de la ciudad de Chiayi, no el complejo de montaña de Alishan: un parque verde y transitable a pie con locomotoras de vapor y diésel retiradas, vagones de carga y antiguos talleres de reparación. 4.3★ (8.707 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'Este es el histórico patio ferroviario junto a la Estación de Beimen, en el distrito Este de la ciudad de Chiayi, no el complejo de montaña de Alishan propiamente dicho: un parque verde y transitable a pie donde descansan locomotoras de vapor y diésel retiradas, vagones de carga y antiguos talleres de reparación. Abre todos los días de 8:00 a 18:00 y la entrada es gratuita. Conviene llegar justo a las 8:00, antes de la avalancha del fin de semana entre las 11:00 y las 18:00, para tener las vías casi para uno solo.'
 faq:
   - q: ¿Es lo mismo que visitar la montaña de Alishan?
-    a: No. El Parque del Garaje está en la ciudad de Chiayi, junto a la Estación de Chiayi, que fue la base histórica del Ferrocarril Forestal de Alishan. El paisaje de montaña y la zona recreativa forestal son un viaje aparte, más adelante en la línea.
+    a: No. El Parque del Garaje está en la ciudad de Chiayi, junto a la Estación de Beimen, que fue la base histórica del Ferrocarril Forestal de Alishan. El paisaje de montaña y la zona recreativa forestal son un viaje aparte, más adelante en la línea.
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días de 8:00 a 18:00, sin día de cierre indicado.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-Aquí se viene por el hierro oxidado y el espacio verde tranquilo, no por el paisaje de montaña. El Parque del Garaje se encuentra justo al lado de la Estación de Chiayi, el punto de partida histórico de la línea del Ferrocarril Forestal de Alishan, que en su día transportaba troncos de ciprés desde las montañas.
+Aquí se viene por el hierro oxidado y el espacio verde tranquilo, no por el paisaje de montaña. El Parque del Garaje se encuentra junto a la Estación de Beimen, en el Ferrocarril Forestal de Alishan, la línea que en su día transportaba troncos de ciprés desde las montañas. La línea comienza en la Estación de Chiayi, a 1,6 km.
 
 Bajo los árboles y en los antiguos talleres de reparación descansan locomotoras de vapor Shay retiradas, máquinas diésel, vagones de carga y viejos coches de pasajeros. Algunas piezas están acordonadas para su sola contemplación, mientras que otras se pueden recorrer y fotografiar de cerca.
 
 ## Cómo llegar
 
-El parque queda a poca distancia a pie de la salida trasera de la Estación de Chiayi, en el número 2 de Linsen W. Road, en la aldea de Beimen, distrito Este. Quienes lleguen en tren deben tomar un servicio en dirección oeste hacia Chiayi por la línea principal de Ferrocarriles de Taiwán y luego seguir las señales hacia Beimen.
+El parque queda a más de un kilómetro al noreste de la Estación de Chiayi, en el número 2 de Linsen W. Road, en la aldea de Beimen, distrito Este. Quienes lleguen en tren deben tomar un tren de Ferrocarriles de Taiwán hasta Chiayi y luego seguir las señales hacia Beimen.
 
 Muchos visitantes lo combinan con un paseo en el propio ferrocarril forestal de vía estrecha, ya que la antigua Estación de Beimen y los edificios del taller se encuentran justo al lado del patio. El terreno es llano, con zonas sombreadas, y se puede recorrer a pie en menos de una hora.
 

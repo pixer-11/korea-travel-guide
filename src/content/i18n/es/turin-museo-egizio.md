@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-museo-egizio
-srcHash: '4b23d1dc0f9d'
+srcHash: '890dc5021c6c'
 title: 'Museo Egizio: guía de viaje de Turín'
 description: El Museo Egizio, en Via Accademia delle Scienze, en pleno centro de Turín, es el museo de egiptología más antiguo del mundo y alberga la mayor colección de antigüedades egipcias fuera de El Cairo.
 quickAnswer: El Museo Egizio, en Via Accademia delle Scienze, en pleno centro de Turín, es el museo de egiptología más antiguo del mundo y alberga la mayor colección de antigüedades egipcias fuera de El Cairo. Reserva una entrada con horario asignado online, llega justo a la apertura (9:00) para evitar la avalancha de grupos turísticos, y calcula entre dos y tres horas para visitarlo como se merece.
@@ -20,19 +20,19 @@ faq:
 
 ## Por qué ir
 
-Al entrar desde Via Accademia delle Scienze, lo primero que impacta es la escala: hileras de esfinges de granito y estatuas colosales de Ramsés II alineadas bajo una luz suave, propia de galería, con sus superficies de basalto pulidas por tres mil años y varios siglos de manipulación museística. Esto no es una sala secundaria adosada a una institución mayor: es un museo de egiptología dedicado, fundado en 1824, y tras la propia colección de El Cairo, se le considera el conjunto de material egipcio más importante del mundo.
+Lo primero que impacta es la escala: esfinges de granito y estatuas colosales de Ramsés II, con sus superficies de piedra pulidas por tres mil años y varios siglos de manipulación museística. Esto no es una sala secundaria adosada a una institución mayor: es un museo de egiptología dedicado, fundado en 1824, y tras la propia colección de El Cairo, se le considera el conjunto de material egipcio más importante del mundo.
 
 Esa seriedad se percibe en el silencio de las salas y en cómo los visitantes bajan la voz instintivamente cerca de los sarcófagos.
 
 ## Cómo llegar
 
-El museo se encuentra en pleno centro histórico de Turín, a pocos minutos a pie de la Piazza Castello y el Palazzo Reale, en un solemne palacio del siglo XVII que en su día albergó la Academia de Ciencias de Turín. Si llegas en transporte público, la red de autobuses GTT cubre bien la zona, y se puede ir andando fácilmente desde las estaciones de tren de Porta Nuova o Porta Susa, unos 15-20 minutos a pie desde cualquiera de las dos, por calles bordeadas de los soportales porticados por los que Turín es conocida.
+El museo se encuentra en pleno centro histórico de Turín, a pocos minutos a pie de la Piazza Castello y el Palazzo Reale, en un solemne palacio del siglo XVII que en su día albergó la Academia de Ciencias de Turín. Los visitantes entran por el acceso de Via Eleonora Duse. Si llegas en transporte público, la red de autobuses GTT cubre bien la zona, y se puede ir andando fácilmente desde las estaciones de tren de Porta Nuova o Porta Susa, unos 15-20 minutos a pie desde cualquiera de las dos, por calles bordeadas de los soportales porticados por los que Turín es conocida.
 
 Ir en coche no vale la pena aquí; el centro histórico está en gran parte peatonalizado o con acceso muy restringido, así que aparca en las afueras y entra caminando.
 
 ## Qué ver
 
-Reserva un mínimo de dos a tres horas: esta colección recompensa una visita pausada, no una carrera rápida. La Galería de la Estatuaria, en la planta baja, es el gran atractivo: una sala en penumbra, casi teatral, con estatuas de granito negro y diorita de faraones y deidades, iluminadas de tal forma que cada rostro tallado parece emerger de las sombras.
+Reserva un mínimo de dos a tres horas: esta colección recompensa una visita pausada, no una carrera rápida. La Galería de los Reyes (Gallery of the Kings), en la planta baja, es el gran atractivo: una sala con estatuas de granito y diorita de faraones y deidades, con un nuevo montaje realizado para el bicentenario del museo en 2024.
 
 En la planta superior, no te pierdas la Tumba de Kha y Merit, un conjunto funerario prácticamente intacto procedente de Deir el-Medina, completo con mobiliario, ropa, ofrendas de alimentos y tarros de cosméticos; es uno de los pocos lugares del mundo donde se percibe la vida doméstica cotidiana y no solo la grandeza real. La colección de papiros incluye fragmentos de la famosa "Lista Real de Turín" y papiros satíricos eróticos de época temprana, y las salas de momias y sarcófagos están genuinamente bien comisariadas, sin recurrir al morbo por efectismo, con paneles explicativos sobre las técnicas de momificación y las creencias funerarias.
 
@@ -46,9 +46,9 @@ Reserva tu entrada online con antelación con una franja horaria asignada; es la
 
 Ten en cuenta que el museo abre todos los días de la semana, incluidos los lunes, aunque el horario del lunes difiere del resto de la semana, así que si quieres la experiencia completa, planifica tu visita de martes a domingo, y comprueba siempre los días y horarios de apertura vigentes en la web oficial antes de ir, ya que varían según la temporada.
 
-El error que cometen la mayoría de los visitantes primerizos es tratarlo como una simple parada fotográfica entre el obelisco egipcio de fuera y la cercana Piazza Castello; la colección es lo bastante densa como para que ir con prisas suponga perderse la Tumba de Kha, fácil de pasar por alto si vas rápido. Ponte una capa que puedas quitarte: las salas tienen climatización y pueden estar frescas.
+El error que cometen la mayoría de los visitantes primerizos es tratarlo como una simple parada para hacer fotos de camino a la Piazza Castello; la colección es lo bastante densa como para que ir con prisas suponga perderse la Tumba de Kha, fácil de pasar por alto si vas rápido. Ponte una capa que puedas quitarte: las salas tienen climatización y pueden estar frescas.
 
-Si quieres tener contexto antes de la visita, merece la pena el pequeño coste adicional de la audioguía propia del museo (disponible en varios idiomas) en lugar de depender solo de los textos en pared, ya que las cartelas de los objetos son necesariamente breves dado todo lo que hay expuesto.
+Si quieres tener contexto, descarga la audioguía gratuita del museo y lleva tus propios auriculares en lugar de depender solo de los textos en pared, ya que las cartelas de los objetos son necesariamente breves dado todo lo que hay expuesto.
 
 ## Qué combinar cerca
 

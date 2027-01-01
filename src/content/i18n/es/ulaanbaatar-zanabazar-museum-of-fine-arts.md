@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: ulaanbaatar-zanabazar-museum-of-fine-arts
-srcHash: '87b5c3897a54'
+srcHash: 'ba6af264db12'
 title: 'Museo de Bellas Artes Zanabazar: guía de viaje de Ulán Bator'
 description: A pocos minutos a pie al oeste de la plaza Sükhbaatar, en pleno centro de Ulán Bator, se encuentra el Museo de Bellas Artes Zanabazar. Con una valoración de 4.4★ (480 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: A pocos minutos a pie al oeste de la plaza Sükhbaatar, en el centro de Ulán Bator, el Museo de Bellas Artes Zanabazar custodia los budas y las taras de bronce dorado de Zanabazar, el monje escultor mongol del siglo XVII, además de un amplio recorrido por la pintura mongola y los thangkas. Lo ideal es acudir poco después de que abra el museo, a las 9am en verano y a las 10am en invierno. Conviene evitar las tardes del sábado y el domingo, de 1pm a 3pm, cuando registra la mayor afluencia.
+quickAnswer: A pocos minutos a pie al oeste de la plaza Sükhbaatar, en el centro de Ulán Bator, el Museo de Bellas Artes Zanabazar custodia los budas y las taras de bronce dorado de Zanabazar, el monje escultor mongol del siglo XVII, además de un amplio recorrido por la pintura mongola y los thangkas. Lo ideal es acudir poco después de que abra el museo, a las 9am, salvo los fines de semana de invierno, cuando abre a las 10am. Conviene evitar las tardes del sábado y el domingo, de 1pm a 3pm, cuando registra la mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Bellas Artes Zanabazar?
     a: La franja más tranquila va desde la apertura hasta las 11am entre semana y hasta las 12pm los fines de semana. Es mejor evitar el sábado y el domingo entre 1pm y 3pm, que es cuando más gente hay.
   - q: ¿Qué horario tiene?
-    a: De mayo a septiembre abre de 9am a 6pm. En invierno abre de 10am a 5pm. Los fines de semana el horario puede ser más corto y los días festivos el museo puede cerrar, así que conviene confirmarlo antes de ir.
+    a: De mayo a septiembre abre de 9am a 6pm. En invierno abre de 9am a 5pm entre semana y de 10am a 5pm los fines de semana, y la taquilla cierra a las 4pm. Los días festivos el museo puede cerrar, así que conviene confirmarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para ver toda la colección, calcule entre 60 y 90 minutos. Si se centra en los bronces de Zanabazar y en el cuadro Un día en Mongolia de B. Sharav, bastan unos 45 minutos.
   - q: ¿Cómo se llega desde la plaza Sükhbaatar?
-    a: El museo está en la calle Sambuu, en el distrito de Chingeltei, a unos diez minutos andando al oeste de la plaza. Ulán Bator no tiene metro, y con el tráfico del centro suele ser más rápido ir a pie que en taxi.
+    a: El museo está en la plaza de los Constructores (Builders' Square), en la calle Tourist (Tourist Street), distrito de Chingeltei, a unos diez minutos andando al oeste de la plaza Sükhbaatar. Ulán Bator no tiene metro, y con el tráfico del centro suele ser más rápido ir a pie que en taxi.
   - q: ¿Qué más hay cerca?
     a: La plaza Sükhbaatar, el Museo Nacional de Mongolia, el Museo del Templo Choijin Lama y los Grandes Almacenes Estatales quedan todos a poca distancia a pie. Juntos forman un cómodo recorrido de media jornada.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Quien llega a Ulán Bator suele dirigirse directamente a los grandes museos de la plaza. Este, en cambio, queda a unas pocas calles y recibe muchos menos visitantes. Su colección, recogida y repartida en dos plantas, gira en torno a un conjunto de figuras de bronce dorado que Öndör Gegeen Zanabazar fundió hace más de tres siglos.
 
-Zanabazar (1635–1723) fue el primer Jebtsundamba Khutuktu, máxima autoridad del budismo en Mongolia. Fue además escultor y pintor, e inventó la escritura soyombo, cuyo símbolo figura hoy en la bandera nacional. El museo, inaugurado en 1966, lleva su nombre. Su obra justifica por sí sola la visita, y el resto de la colección ayuda a situarla.
+Zanabazar (1635–1723) fue el primer Jebtsundamba Khutuktu, máxima autoridad del budismo en Mongolia. Fue además escultor y pintor, e inventó la escritura soyombo, cuyo símbolo figura hoy en la bandera nacional. El museo se inauguró en 1966 y en 1995 recibió su nombre. Su obra justifica por sí sola la visita, y el resto de la colección ayuda a situarla.
 
 ## Las taras de Zanabazar y la sala de bronces
 
@@ -64,13 +64,13 @@ Algunos consejos para que la visita resulte más fluida:
 
 Elegir el momento es sencillo. Las horas más tranquilas van desde la apertura hasta las 11am entre semana y hasta las 12pm los fines de semana. En esas franjas se puede contemplar las taras sin tener a nadie pegado al hombro.
 
-Procure no llegar entre 1pm y 3pm un sábado o un domingo. Es el momento de mayor afluencia, y en salas de este tamaño bastan unos pocos grupos para llenarlas. Además, los fines de semana el museo puede cerrar antes, hacia las 4:30pm, así que si empieza la visita a media tarde tendrá que ir con prisas.
+Procure no llegar entre 1pm y 3pm un sábado o un domingo. Es el momento de mayor afluencia, y en salas de este tamaño bastan unos pocos grupos para llenarlas. La taquilla cierra una hora antes que el museo, así que no deje la visita para última hora de la tarde.
 
-En invierno el museo abre una hora más tarde, a las 10am, y cierra una hora antes, a las 5pm. El horario también cambia los días festivos, sobre todo en torno al Tsagaan Sar y al Naadam, así que consúltelo antes de ir.
+En invierno el museo cierra una hora antes que en verano, a las 5pm, y los fines de semana además abre una hora más tarde, a las 10am. El horario también cambia los días festivos, sobre todo en torno al Tsagaan Sar y al Naadam, así que consúltelo antes de ir.
 
 ## Cómo llegar y adónde ir después
 
-El museo se encuentra en la calle Sambuu (Sambuu Street), en el distrito de Chingeltei, al oeste de la plaza Sükhbaatar, también llamada plaza Gengis Kan. Como Ulán Bator no tiene metro, puede llegar andando desde la plaza en unos diez minutos o tomar un taxi. El tráfico de la ciudad suele ser tan lento que, para trayectos cortos, ir a pie resulta más rápido.
+El museo se encuentra en la plaza de los Constructores (Builders' Square), en la calle Tourist (Tourist Street), distrito de Chingeltei, al oeste de la plaza Sükhbaatar, también llamada plaza Gengis Kan. Como Ulán Bator no tiene metro, puede llegar andando desde la plaza en unos diez minutos o tomar un taxi. El tráfico de la ciudad suele ser tan lento que, para trayectos cortos, ir a pie resulta más rápido.
 
 El museo encaja perfectamente en un paseo de media jornada:
 

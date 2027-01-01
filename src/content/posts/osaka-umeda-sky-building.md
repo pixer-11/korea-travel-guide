@@ -67,16 +67,16 @@ faq:
   - q: When is the quietest time to visit Umeda Sky Building?
     a: It is usually quietest from 9pm to 10pm on weekdays. At weekends, the calm windows are 10am–11am and 8pm–10pm. Avoid weekends between 1pm and 4pm, when it's busiest.
   - q: How do I get there from JR Osaka Station?
-    a: Leave from the north side of JR Osaka Station and follow the Sky Building signs. It's about 10 minutes on foot, partly through an underground passage beneath the tracks to Ōyodonaka.
+    a: Leave from the north side of JR Osaka Station and follow the Sky Building signs. It's about 10 minutes on foot, partly through an underground walkway to Ōyodonaka.
   - q: How long should I spend there?
     a: Allow 60–90 minutes. That covers the lift and glass escalator, the enclosed observatory and a full loop of the open-air rooftop. Add time if you plan to eat at Takimi Koji in the basement.
   - q: Is it open in the evening?
-    a: The observatory opens 9:30am–10:30pm every day, with last admission at 10pm. Hours change on a few event days, so check the official site before a late visit.
+    a: The observatory opens 9:30am–10:30pm every day, with last admission at 10pm. Hours change on a few event and maintenance days, so check the official site before a late visit.
   - q: What is nearby?
     a: Takimi Koji's restaurant lane is in the building's basement. Grand Front Osaka, the Umeda station complex and the HEP Five Ferris wheel are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Two towers and a ring at the top
@@ -89,8 +89,8 @@ The approach is part of the visit. A lift carries you partway up. Then a glass-t
 
 The building sits at 1-chōme-1-88 Ōyodonaka, northwest of the Umeda rail hub. Your options:
 
-- **JR Osaka Station:** leave from the north side and follow the signs for the Sky Building. It's about 10 minutes on foot, partly through an underground passage that runs beneath the tracks.
-- **Umeda Station (Midosuji Line) or Hankyu Umeda:** expect a slightly longer walk west through the station complex.
+- **JR Osaka Station:** leave from the north side and follow the signs for the Sky Building. It's about 10 minutes on foot, partly through an underground walkway.
+- **Umeda Station (Midosuji Line) or Hankyu Osaka Umeda:** expect a slightly longer walk west through the station complex.
 - **Signage:** look for "Umeda Sky Building" or "Floating Garden" (空中庭園) on the overhead maps.
 
 The ticket price is posted at the counter upstairs and on the official site. Allow 60–90 minutes for the ascent, both decks and a slow loop of the rooftop.
@@ -99,7 +99,7 @@ The ticket price is posted at the counter upstairs and on the official site. All
 
 The building is very popular, and the escalator tube becomes a queue when crowds peak. At weekends, try not to arrive between 1pm and 4pm, when lines are longest. At weekends it's calmest from 10am to 11am, and again from 8pm to 10pm.
 
-On weekdays the quietest stretch is 9pm–10pm. That's also when the city below is fully lit and the rooftop's circular walkway gives an unbroken night panorama. The observatory opens 9:30am–10:30pm every day, with last admission at 10pm. Hours change on a few event days, so check the official site before planning a late visit.
+On weekdays the quietest stretch is 9pm–10pm. That's also when the city below is fully lit and the rooftop's circular walkway gives an unbroken night panorama. The observatory opens 9:30am–10:30pm every day, with last admission at 10pm. Hours change on a few event and maintenance days, so check the official site before planning a late visit.
 
 ## Riding up without the scrum
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: aguas-calientes-the-temple-of-the-sun
-srcHash: 'c41eed4a9fbc'
+srcHash: '329a0c80b197'
 title: 'El Templo del Sol: guía de viaje desde Aguas Calientes'
 description: También conocido como el Torreón, el Templo del Sol se encuentra dentro de la ciudadela de Machu Picchu, por encima de Aguas Calientes.
 quickAnswer: También conocido como el Torreón, el Templo del Sol se encuentra dentro de la ciudadela de Machu Picchu, por encima de Aguas Calientes. Es la única construcción curva de toda la ciudad, y su ventana oriental se asocia con la salida del sol en el solsticio de junio. Para llegar hasta él necesita una entrada a Machu Picchu con horario asignado; desde Aguas Calientes puede subir en autobús o a pie. La hora de entrada y el circuito determinan cuándo verá el templo, así que, antes de reservar, compruebe que el circuito que le corresponde pasa por él.
 faq:
   - q: ¿Dónde se encuentra exactamente el Templo del Sol?
-    a: Está dentro de la ciudadela de Machu Picchu, cuesta arriba desde Aguas Calientes. Se ubica en el sector urbano bajo, junto a la Residencia Real, y también recibe el nombre de Torreón.
+    a: Está dentro de la ciudadela de Machu Picchu, cuesta arriba desde Aguas Calientes. Se ubica en la parte alta del sector urbano, junto a la Residencia Real, y también recibe el nombre de Torreón.
   - q: ¿Se puede entrar en el Templo del Sol?
     a: No, porque la cámara interior permanece cerrada. Desde el sendero superior se aprecian el muro curvo, las ventanas y la roca tallada. Asegúrese de que el circuito de su entrada pase cerca del templo.
   - q: ¿Cómo se llega desde Aguas Calientes?
@@ -20,7 +20,7 @@ faq:
 
 ## Una curva en una ciudad de esquinas
 
-En Machu Picchu todo sigue líneas rectas, salvo este edificio. Las terrazas descienden por la ladera en franjas horizontales y los muros de las casas se encuentran en ángulos marcados. Sin embargo, en el sector urbano bajo hay un único muro de granito claro que se curva en un suave semicírculo y envuelve un afloramiento de roca madre.
+En Machu Picchu todo sigue líneas rectas, salvo este edificio. Las terrazas descienden por la ladera en franjas horizontales y los muros de las casas se encuentran en ángulos marcados. Sin embargo, en la parte alta del sector urbano hay un único muro de granito claro que se curva en un suave semicírculo y envuelve un afloramiento de roca madre.
 
 Es el Templo del Sol, al que también se conoce como **Torreón**. Su mampostería es la más refinada de toda la ciudad. Los bloques encajan con tal precisión que no hizo falta argamasa, y están labrados para inclinarse ligeramente hacia dentro a medida que el muro gana altura. Pocos de los visitantes que pasan por delante saben cómo se llama, lo cual es una ventaja para quien disfruta deteniéndose a contemplar.
 
@@ -33,7 +33,7 @@ Fíjese en estos detalles:
 - **Las ventanas trapezoidales.** Son más anchas en la base que en la parte superior. Es la forma habitual en la arquitectura inca, pensada para resistir los terremotos.
 - **La roca tallada del interior.** La parte superior de la roca madre se cortó en plano, y uno de sus bordes presenta una ranura muy nítida.
 - **Clavijas de piedra y hornacinas.** En los muros hay pequeñas protuberancias y huecos que probablemente servían para colgar o exhibir objetos.
-- **La cueva inferior.** Bajo la torre se abre una cueva natural revestida de piedra tallada en forma escalonada. Hiram Bingham la bautizó como la «Tumba Real», aunque nunca se ha confirmado que allí se enterrara a ningún miembro de la realeza.
+- **La cueva inferior.** Bajo la torre se abre una cueva natural revestida de piedra tallada en forma escalonada. Hiram Bingham la bautizó como el «Mausoleo Real», aunque nunca se ha confirmado que allí se enterrara a ningún miembro de la realeza.
 
 Lo esencial es el contraste entre lo de arriba y lo de abajo. En lo alto, la piedra dura y pulida recibe la luz. Debajo se abre una cueva de tierra y sombra. Aunque no llegue a entrar, basta con asomarse a la barandilla para entender la disposición del conjunto.
 

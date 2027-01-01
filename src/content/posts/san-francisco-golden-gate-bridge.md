@@ -55,10 +55,10 @@ faq:
   - q: Where's the best photo spot?
     a: Battery Spencer in the Marin Headlands, just north of the bridge, is the classic wide shot with the towers and city skyline; Fort Point below the south end gives a dramatic close-up angle.
   - q: How do I get there without a car?
-    a: Muni bus 28 stops near the toll plaza and Welcome Center on the San Francisco side, and Golden Gate Transit buses cross the bridge from downtown to Marin viewpoints.
+    a: Muni bus 28 stops near the toll plaza and Welcome Center on the San Francisco side, and Golden Gate Transit route 130 crosses the bridge from downtown to the stop for Vista Point on the Marin side.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -69,7 +69,7 @@ The Golden Gate Bridge is the reason San Francisco's skyline is instantly recogn
 
 The main visitor access point is on the San Francisco side, at the Golden Gate Bridge Welcome Center near the toll plaza, in the Presidio at the bridge's southeast end. If you're driving, note that tolls are charged only for vehicles heading southbound into San Francisco (northbound into Marin is free), and tolling is all-electronic. There are no cash booths, so rental car drivers should check the toll agency's site to settle up afterward.
 
-By public transit, take Muni bus 28, which stops near the toll plaza and Welcome Center. From downtown, Golden Gate Transit buses (lines 101, 130, and others) run from the Salesforce Transit Center directly across the bridge and can drop you at the Marin side viewpoints too. The car parks at the Welcome Center, Merchant Road and Vista Point close to vehicles from 11am to 5pm on weekends and holidays. Arriving before 9am improves your odds of finding a space.
+By public transit, take Muni bus 28, which stops near the toll plaza and Welcome Center. From downtown, Golden Gate Transit buses (routes 101, 130, and 150) run from the Salesforce Transit Center to the toll plaza; for Vista Point on the Marin side, take route 130 to the first stop after the bridge. The car parks at the Welcome Center, Merchant Road and Vista Point close to vehicles from 11am to 5pm on weekends and holidays. Arriving before 9am improves your odds of finding a space.
 
 ## What to see and do
 

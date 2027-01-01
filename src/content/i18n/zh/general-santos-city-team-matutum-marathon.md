@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: general-santos-city-team-matutum-marathon
-srcHash: 'df539a13a359'
+srcHash: 'ec5dde259272'
 title: 马图图姆团队马拉松：日期、报名与比赛地点（桑托斯将军市）
 description: 马图图姆团队马拉松的比赛日期为2027年1月30日至31日，地点在南哥打巴托省桑托斯将军市，设5K、10K、21K和42K四个比赛项目。
 quickAnswer: 马图图姆团队马拉松（Team Matutum Marathon）的比赛日期为2027年1月30日至31日，地点在南哥打巴托省（South Cotabato）桑托斯将军市（General Santos City），设5K、10K、21K和42K四个比赛项目。报名、参赛包发放以及起终点区域均由主办方马图图姆团队（Team Matutum）负责。外地跑者一般搭乘航班抵达桑托斯将军市国际机场，在比赛前后住上一两晚。
@@ -58,4 +58,4 @@ faq:
 - **醋腌生金枪鱼（kinilaw）**：生金枪鱼用醋腌制，配洋葱、姜和辣椒
 - **烤五花肉拌生鱼（sinuglaw）**：醋腌生金枪鱼拌上烤五花肉
 
-多留一天的跑者，常常北上前往马图图姆山保护景观区（Mount Matutum Protected Landscape），途经南哥打巴托省的图皮。另一个选择是去邻省萨兰加尼湾一带的海滩。
+多留一天的跑者，常常北上前往马图图姆山保护景观区（Mount Matutum Protected Landscape），途经南哥打巴托省的图皮。另一个选择是去邻省萨兰加尼湾一带的海滩。截至2027年1月，英国政府的旅行建议为非必要不前往棉兰老岛大部分地区，桑托斯将军市也包括在内。

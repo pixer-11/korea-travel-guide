@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alexandria-serapeum-of-alexandria
-srcHash: '92c8cb99dd40'
+srcHash: 'cd4894ba9b67'
 title: 'Serapeo de Alejandría: guía de viaje (4.3★)'
 description: En lo alto de una colina baja del barrio de Karmouz se alza el Serapeo de Alejandría, coronado por la Columna de Pompeyo, un monolito romano de granito rojo rodeado de esfinges y de galerías subterráneas del antiguo templo. Con 4.3★ (8,775 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En lo alto de una colina baja del barrio de Karmouz se alza el Serapeo de Alejandría, coronado por la Columna de Pompeyo, un monolito romano de granito rojo rodeado de esfinges y de galerías subterráneas del antiguo templo. Reserve entre 45 minutos y una hora para la visita. Si llega hacia las 9am, cuando abren, encontrará una luz más suave y la piedra todavía fresca. Las Catacumbas de Kom el Shoqafa quedan a pocos pasos, así que conviene combinar ambas visitas. Abre todos los días de 9am a 5pm, con última entrada a las 4pm.
@@ -49,7 +49,7 @@ Junto a la entrada suelen esperar guías no oficiales que se ponen a caminar a s
 
 Algunas costumbres que facilitan la visita:
 
-- **Lleve libras egipcias en billetes pequeños.** No dé por hecho que podrá pagar con tarjeta en la entrada.
+- **Lleve libras egipcias en billetes pequeños.** Lleve también una tarjeta bancaria, ya que las máquinas de autoservicio que venden entradas en Alejandría solo admiten tarjeta.
 - **La propina (bakshish) es habitual** cuando un vigilante le abre una galería o le ayuda a posar para una foto. Basta con unas monedas, y nunca es obligatoria.
 - **Compruebe qué incluye la entrada.** Las normas sobre fotografía están expuestas en la taquilla y, por lo general, el uso del móvil está permitido.
 - **Vístase con discreción.** En Karmouz pasará desapercibido con hombros y rodillas cubiertos.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tsim-sha-tsui-hong-kong-palace-museum
-srcHash: '674584feca2f'
+srcHash: '3b333d8c58a9'
 title: 'Museo del Palacio de Hong Kong: guía de viaje de Tsim Sha Tsui (4,4★)'
-description: 'El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. 4,4★ (5.356 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. Abre todos los días salvo los martes, con horario extendido hasta las 20:00 los viernes y sábados, así que para una visita más tranquila conviene ir el viernes de 18:00 a 19:00. Conviene reservar entre dos y tres horas, más si se quieren ver las nueve salas de exposición.
+description: 'El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon. 4,4★ (5.356 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon. Abre todos los días salvo los martes, con horario extendido hasta las 20:00 los viernes y sábados, así que para una visita más tranquila conviene ir el viernes de 18:00 a 19:00. Conviene reservar entre dos y tres horas, más si se quieren ver las nueve salas de exposición.
 faq:
   - q: ¿Dónde está exactamente el Museo del Palacio de Hong Kong?
-    a: Se encuentra en Museum Drive, dentro del West Kowloon Cultural District, junto al M+, a unos 10 o 15 minutos a pie de las estaciones de MTR de Kowloon o Austin.
+    a: Se encuentra en Museum Drive, dentro del West Kowloon Cultural District, junto al M+, a unos 10 o 15 minutos a pie de la estación de MTR de Kowloon, o a 15 o 20 desde Austin.
   - q: ¿Cuál es el horario de apertura?
     a: De 10:00 a 18:00 los miércoles, jueves y domingos; de 10:00 a 20:00 los viernes y sábados; de 10:00 a 18:00 los lunes; cerrado todo el día los martes. Los festivos abre hasta las 20:00, aunque caigan en martes, y cierra los dos primeros días del Año Nuevo lunar.
   - q: ¿Cuándo hay menos gente?
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Conviene reservar entre dos y tres horas para recorrer las salas permanentes a un ritmo normal y sumar una hora más si también se visita una exposición especial.
   - q: ¿Cómo se llega sin coche?
-    a: Caminando de 10 a 15 minutos desde las estaciones de MTR de Kowloon o Austin, o tomando el Star Ferry desde Central o Wan Chai y completando el trayecto a pie o en taxi.
+    a: Caminando de 10 a 15 minutos desde la estación de MTR de Kowloon o de 15 a 20 desde Austin, o tomando el WestK Ferry desde el muelle n.º 9 de Central (Central Pier No.9) hasta West Kowloon.
 ---
 
 ## Ubicarse
 
-El Museo del Palacio de Hong Kong se levanta en Museum Drive, dentro del West Kowloon Cultural District, un tramo de terreno ganado al mar en el lado de Tsim Sha Tsui de Kowloon. Desde la isla de Hong Kong, se llega en una sola parada de MTR o cruzando el puerto en el Star Ferry.
+El Museo del Palacio de Hong Kong se levanta en Museum Drive, dentro del West Kowloon Cultural District, un tramo de terreno ganado al mar en el lado de Tsim Sha Tsui de Kowloon. Desde la isla de Hong Kong, se llega en una sola parada de MTR hasta la estación de Kowloon o con el WestK Ferry desde Central.
 
-El propio edificio ya anticipa lo que contiene: una torre de líneas cuadradas revestida de paneles dorado pálido, inspirada en las proporciones verticales de las puertas de la Ciudad Prohibida de Pekín, situada justo sobre el agua y con el perfil de la isla de Hong Kong como telón de fondo.
+El propio edificio ya anticipa lo que contiene: su diseño se inspira en el arte y la arquitectura de China y en el entorno urbano de Hong Kong, y se asoma al puerto Victoria, con el perfil de la isla de Hong Kong como telón de fondo.
 
 ## Por qué existe este museo
 
@@ -48,7 +48,7 @@ Este museo está siempre muy concurrido. Los sábados suele haber aglomeraciones
 
 Si solo se puede ir un sábado o un domingo, conviene llegar a las 10:00, justo cuando abre el museo.
 
-Los martes el museo permanece cerrado todo el día, así que no conviene planear la visita en torno a esa jornada.
+Salvo los festivos, los martes el museo permanece cerrado todo el día, así que no conviene planear la visita en torno a un martes corriente.
 
 Al recibir un gran número de visitantes, no debe esperarse un recorrido tranquilo al mediodía; las salas de exposiciones especiales, en particular, pueden generar colas en las horas de más afluencia incluso con entrada de horario asignado.
 
@@ -64,8 +64,8 @@ Hay visitas guiadas y audioguías disponibles, y merecen la pena especialmente e
 
 ## Cómo aprovechar media jornada
 
-El museo forma parte del conjunto más amplio del West Kowloon Cultural District, así que conviene combinarlo con un paseo por el paseo marítimo hasta el M+, justo al lado, o hasta el Xiqu Centre, dedicado a la ópera cantonesa, unos minutos más adelante.
+El museo forma parte del conjunto más amplio del West Kowloon Cultural District, así que conviene combinarlo con una caminata por el paseo marítimo hasta el M+, justo al lado. El Xiqu Centre, dedicado a la ópera cantonesa, está en el otro extremo del distrito, junto a Canton Road y Austin Road.
 
-Tanto la estación de Kowloon como la de Austin quedan a 10 o 15 minutos a pie; el Star Ferry desde Central o Wan Chai deja más cerca de una parada de taxi o de un paseo más largo por el malecón.
+A la salida, la estación de Kowloon es la más cercana de las dos estaciones de MTR.
 
 Conviene reservar como mínimo entre dos y tres horas para el museo, y sumar una hora más si hay alguna exposición especial en curso, ya que estas suelen ser densas y con mucho texto en comparación con la colección permanente.

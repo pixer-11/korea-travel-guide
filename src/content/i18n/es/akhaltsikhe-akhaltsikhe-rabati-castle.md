@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: akhaltsikhe-akhaltsikhe-rabati-castle
-srcHash: 'e3400e93a7d8'
+srcHash: 'ea3620b038f4'
 title: 'Castillo de Ajaltsije (Rabati): guía de viaje (4.7★)'
 description: 'En lo alto de una colina sobre el río Potskhovi, en Ajaltsije (sur de Georgia), el castillo de Rabati merece entre 2 y 3 horas para recorrer sus murallas, la mezquita de cúpula dorada y el museo de historia. Valoración de 4.7★ (8,232 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de una colina sobre el río Potskhovi, en Ajaltsije (sur de Georgia), se alza el castillo de Rabati. Para recorrer con calma las murallas, la mezquita de cúpula dorada y el museo de historia que alberga, conviene reservar entre 2 y 3 horas. Abre a las 9am y, a partir de octubre, cierra a las 6pm. En verano cierra más tarde, así que consulte la web oficial antes de ir. Si llega poco después de la apertura, normalmente se adelantará a los grupos de excursionistas que continúan luego hacia Vardzia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al castillo de Rabati?
     a: Si quiere ver las murallas, la mezquita, los patios del palacio y el museo de historia, calcule entre 2 y 3 horas. Un paseo rápido por la parte baja del recinto lleva menos de una hora.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días a las 9am. A partir de octubre cierra a las 6pm y en verano permanece abierto hasta más tarde. Como el horario cambia a lo largo del año, es recomendable consultar la web oficial antes de ir.
+    a: Abre todos los días a las 9am, salvo en las fiestas de Año Nuevo y Navidad (en 2027 cierra el 1, 2 y 7 de enero). A partir de octubre cierra a las 6pm y en verano permanece abierto hasta más tarde. Como el horario cambia a lo largo del año, es recomendable consultar la web oficial antes de ir.
   - q: ¿Cómo se llega a Ajaltsije desde Tiflis?
     a: En marshrutka desde la estación de autobuses de Didube; el trayecto dura unas tres horas. Desde la estación de autobuses de Ajaltsije, el castillo queda a un breve trayecto en taxi o a una subida a pie.
   - q: ¿El castillo es original o está reconstruido?

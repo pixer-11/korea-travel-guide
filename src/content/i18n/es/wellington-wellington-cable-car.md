@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-wellington-cable-car
-srcHash: '518580dcf0ee'
+srcHash: '0d3fbbe892cd'
 title: 'Funicular de Wellington (Wellington Cable Car): guía de viaje (4.6★)'
 description: El funicular de Wellington sale de Cable Car Lane, junto al 280 de Lambton Quay, en el centro de la ciudad, y sube hasta Kelburn en unos cinco minutos. Con 4.6★ (7,586 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El funicular de Wellington (Wellington Cable Car) parte de Cable Car Lane, un callejón junto al 280 de Lambton Quay, en el centro de Wellington, y en unos cinco minutos llega a Kelburn. Arriba le esperan el mirador sobre el puerto, el Museo del Funicular (Cable Car Museum) y la entrada del Jardín Botánico de Wellington. Entre semana, salvo los festivos, las horas más tranquilas van de 8am a 9am y desde las 7pm hasta el cierre. El fin de semana conviene subir antes de las 11am o después de las 5pm para evitar la hora punta de 11am–5pm.
@@ -22,7 +22,7 @@ faq:
 
 Es fácil pasar de largo ante la estación inferior. Se esconde al fondo de un callejón estrecho que arranca de Lambton Quay, la principal arteria de oficinas y tiendas de Wellington, entre escaparates y un ir y venir de gente trajeada. De pronto, el callejón desemboca en un andén donde aguardan un vagón de un rojo intenso y una vía que trepa colina arriba con fuerte pendiente.
 
-El funicular funciona desde 1902. Es el único de su clase que sigue en servicio en Nueva Zelanda y nunca ha sido una simple atracción turística. Estudiantes, trabajadores y vecinos de Kelburn lo utilizan para volver a casa, y por eso empieza a circular a primera hora de la mañana.
+El funicular funciona desde 1902. Es el último funicular histórico de Nueva Zelanda y nunca ha sido una simple atracción turística. Estudiantes, trabajadores y vecinos de Kelburn lo utilizan para volver a casa, y por eso empieza a circular a primera hora de la mañana.
 
 ## Cinco minutos y cuatro paradas
 
@@ -70,7 +70,7 @@ El funicular tiene muchísimo éxito entre los visitantes y, los fines de semana
 - **Entre semana:** salvo los festivos, las franjas más tranquilas son de 8am a 9am y, por la tarde, de 7pm a 8pm de lunes a jueves o de 7pm a 9pm los viernes.
 - **Fines de semana:** hay menos gente de 9am a 11am y desde las 5pm hasta el cierre, normalmente a las 9pm los sábados y a las 7pm los domingos. Conviene evitar la franja de 11am a 5pm, cuando se forman las colas.
 
-Compre el billete en la estación de Lambton Quay antes de ponerse en la fila de embarque. Las tarifas vigentes y las formas de pago figuran en la web oficial del funicular de Wellington; los usuarios habituales validan con una tarjeta de transporte. Si piensa bajar a pie, pida un billete sencillo.
+Compre el billete en la estación de Lambton Quay antes de ponerse en la fila de embarque. Las tarifas y las formas de pago figuran en la web oficial del funicular de Wellington; los usuarios habituales pueden usar las tarjetas multiviaje o de socio propias del funicular, pero no la tarjeta de transporte Snapper. Si piensa bajar a pie, pida un billete sencillo.
 
 Una vez a bordo, siéntese o agárrese a la barra, ya que el vagón arranca y frena en plena pendiente. En las horas de entrada y salida del trabajo, por la mañana y a última hora de la tarde de los días laborables, deje paso a los estudiantes que se dirigen a la parada de Salamanca en lugar de bloquear las puertas con la cámara.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-dotonbori
-srcHash: 'c8ea6c70e5e9'
+srcHash: 'c4f688b3198e'
 title: 'Dotonbori: dónde comer en Osaka'
 description: Dotonbori, a orillas del canal en el barrio de Chuo, es la mejor zona de Osaka para probar de una sola vez la comida callejera emblemática de la ciudad —takoyaki, okonomiyaki, kushikatsu y ramen—, comida de pie bajo carteles de neón como el del Hombre Corredor de Glico.
 quickAnswer: Dotonbori, a orillas del canal en el barrio de Chuo, es la mejor zona de Osaka para probar de una sola vez la comida callejera emblemática de la ciudad —takoyaki, okonomiyaki, kushikatsu y ramen—, comida de pie bajo carteles de neón como el del Hombre Corredor de Glico. Ve con hambre entre las 5 y las 8 de la tarde para vivir el ambiente al máximo, dedica entre 2 y 3 horas a ir probando bocados en lugar de sentarte a una sola comida, y espera encontrar mucha gente durante todo el año.
@@ -52,4 +52,4 @@ Reserva entre 2 y 3 horas para ir picando en varios lugares en lugar de comprome
 
 El propio canal tiene un paseo peatonal un nivel por debajo de la calle, al que vale la pena bajar para conseguir un ángulo distinto de fotos, con los carteles reflejados en el agua.
 
-Para el postre, busca las tiendas de fruit sando (sándwich de fruta) y los puestos de crepas gigantes escondidos en las calles laterales que salen perpendiculares al canal. Si la calle principal se siente abrumadora, Shinsaibashi-suji, la galería comercial techada justo al oeste, tiene cafés más tranquilos donde recuperar el aliento antes de volver al bullicio.
+Para el postre, busca las tiendas de fruit sando (sándwich de fruta) y los puestos de crepas gigantes escondidos en las calles laterales que salen perpendiculares al canal. Si la calle principal se siente abrumadora, Shinsaibashi-suji, la galería comercial techada justo al norte cruzando el puente Ebisubashi, tiene cafés más tranquilos donde recuperar el aliento antes de volver al bullicio.

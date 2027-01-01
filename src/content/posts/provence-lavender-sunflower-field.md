@@ -1,10 +1,6 @@
 ---
 title: Lavender & Sunflower Field
-description: >-
-  The lavender and sunflower fields around Valensole, on the Plateau de
-  Valensole in Provence, are at their best from roughly the last week of June
-  through late July, when purple lavender rows and golden sunflowers bloom side
-  by side.
+description: The lavender and sunflower fields around Valensole, on the Plateau de Valensole in Provence, are at their best from roughly the last week of June to mid-July, when purple lavender rows and golden sunflowers bloom side by side.
 country: France
 region: Provence
 category: attraction
@@ -35,14 +31,7 @@ place:
 tags:
   - provence
   - lavender bloom
-quickAnswer: >-
-  The lavender and sunflower fields around Valensole, on the Plateau de
-  Valensole in Provence, are at their best from roughly the last week of June
-  through late July, when purple lavender rows and golden sunflowers bloom side
-  by side. Base yourself in Valensole village or nearby Riez, drive out at
-  sunrise or two hours before sunset for the best light and fewest crowds, and
-  plan a half-day loop by car since there's no public transit to the fields
-  themselves.
+quickAnswer: The lavender and sunflower fields around Valensole, on the Plateau de Valensole in Provence, are at their best from roughly the last week of June to mid-July, when purple lavender rows and golden sunflowers bloom side by side. Base yourself in Valensole village or nearby Riez, drive out at sunrise or two hours before sunset for the best light and fewest crowds, and plan a half-day loop by car since there's no public transit to the fields themselves.
 faq:
   - q: How do I get to the Valensole lavender and sunflower fields without a car?
     a: It's difficult. There's no train or direct bus service to the outlying fields. Most visitors rent a car from Aix-en-Provence or Marseille Provence Airport, or book a small-group lavender tour that departs from Aix or Marseille in July.
@@ -55,7 +44,7 @@ faq:
   - q: What's the best time of day to visit for photos?
     a: Sunrise or the two hours before sunset give the softest light and smallest crowds; midday sun is harsh and the heat among the rows can be intense in July.
 aiGenerated: true
-updatedDate: '2026-11-05'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -66,13 +55,13 @@ Unlike the fenced, ticketed lavender museums near Sault or Gordes, this is open 
 
 ## Getting there
 
-Valensole sits roughly 45 minutes north of Aix-en-Provence and about an hour from Manosque, connected by the D6 and D8 departmental roads. There is no train station in Valensole and no direct bus service to the outlying fields, so a rental car is effectively mandatory; Aix-en-Provence TGV station or Marseille Provence Airport are the most practical starting points, both roughly 1 to 1.5 hours away by car.
+Valensole sits roughly 45 minutes northeast of Aix-en-Provence and a short drive from neighboring Manosque, connected by the D6 and D8 departmental roads. There is no train station in Valensole and no direct bus service to the outlying fields, so a rental car is effectively mandatory; Aix-en-Provence TGV station or Marseille Provence Airport are the most practical starting points, both roughly 1 to 1.5 hours away by car.
 
 GPS navigation will get you to the general area, but the exact field is unmarked. Plan to drive the minor roads radiating from Valensole village (particularly toward Puimoisson and Riez) and look for pull-offs where other cars are already parked, a reliable sign of an accessible, photogenic row.
 
 ## What to see and do
 
-Lavender typically flowers from mid-June, peaks through July, and is usually harvested by late July or early August, after which the rows are cut low and the color disappears until the next year. Sunflowers bloom slightly later, often peaking in July as well, which creates the short overlap window locals and repeat visitors chase. Arrive at golden hour, early morning around sunrise or the last two hours before sunset, for softer light and to avoid the midday heat that makes long rows genuinely uncomfortable to walk.
+Lavender typically flowers from mid-June to mid-July and is usually harvested by late July or early August, after which the rows are cut low and the color disappears until the next year. Sunflowers bloom slightly later, often peaking in July as well, which creates the short overlap window locals and repeat visitors chase. Arrive at golden hour, early morning around sunrise or the last two hours before sunset, for softer light and to avoid the midday heat that makes long rows genuinely uncomfortable to walk.
 
 Bring a wide-angle lens for the classic diminishing-row shot and a longer lens for compressed shots of bees working the lavender, which is intensely fragrant and audibly buzzing with pollinators in season. Valensole village itself, an easy 5-minute drive away, has a handful of lavender-product shops, bakeries, and cafés worth a stop before or after the fields.
 

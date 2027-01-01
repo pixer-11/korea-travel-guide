@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong
-srcHash: eaac55f33a1b
+srcHash: 10ab0ba14fc0
 title: 'Lo esencial para viajar a Hong Kong: visado, transporte y más'
 description: 'Lo que debe saber antes de viajar a Hong Kong: visado y requisitos de entrada actuales, cómo moverse por la ciudad, dinero, la mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -10,15 +10,15 @@ description: 'Lo que debe saber antes de viajar a Hong Kong: visado y requisitos
 
 ## Visado y entrada
 
-Hong Kong es una jurisdicción migratoria independiente de la China continental, y los visitantes de la mayoría de las nacionalidades pueden entrar sin visado en la Región Administrativa Especial de Hong Kong por periodos de entre 7 y 180 días, para turismo o determinadas actividades relacionadas con negocios. Los titulares de pasaporte británico disfrutan del plazo estándar más largo, 180 días, mientras que los ciudadanos de Estados Unidos, Canadá, Australia, Nueva Zelanda, Japón, Corea del Sur, Singapur, Malasia y la mayoría de los países de la Unión Europea obtienen 90 días. Las nacionalidades que no figuran en absoluto en la lista de exención suelen recibir solo 7 días a la llegada. Tenga en cuenta que los titulares de pasaporte British National (Overseas) (BN(O)) reciben un plazo más corto, de 90 días, distinto de los 180 días que se conceden a los ciudadanos británicos estándar.
+Hong Kong es una jurisdicción migratoria independiente de la China continental, y los visitantes de la mayoría de las nacionalidades pueden entrar sin visado en la Región Administrativa Especial de Hong Kong por periodos de entre 7 y 180 días, para turismo o determinadas actividades relacionadas con negocios. Los titulares de pasaporte británico disfrutan del plazo estándar más largo, 180 días, mientras que los ciudadanos de Estados Unidos, Canadá, Australia, Nueva Zelanda, Japón, Corea del Sur, Singapur, Malasia y la mayoría de los países de la Unión Europea obtienen 90 días. Las nacionalidades que no figuran en absoluto en la lista de exención suelen recibir solo 7 días a la llegada. Tenga en cuenta que las autoridades de Hong Kong ya no aceptan el pasaporte British National (Overseas) (BN(O)) para el control migratorio ni como documento de identidad.
 
-Hay unas pocas normas que se aplican a todos: debe tener un pasaporte válido durante al menos un mes más allá de la duración de su estancia, llevar pruebas de fondos suficientes y de viaje de continuación, y saber que los visitantes sin visado no pueden trabajar, montar un negocio, estudiar ni cambiar de estatus migratorio una vez en el país.
+Hay unas pocas normas que se aplican a todos: debe tener un pasaporte válido durante al menos un mes más allá de la duración de su estancia, llevar pruebas de fondos suficientes y de viaje de continuación, y saber que los visitantes sin visado no pueden trabajar, montar un negocio, estudiar ni cambiar de estatus migratorio una vez en el país. No se pueden introducir en Hong Kong cigarrillos electrónicos ni productos de tabaco calentado, ni siquiera en el equipaje personal (quedan exentos los pasajeros en tránsito que no pasan el control migratorio), y desde el 30 de abril de 2026 es ilegal tenerlos en lugares públicos.
 
 Los ciudadanos indios siguen siendo un caso especial: deben realizar un Registro Previo a la Llegada (Pre-Arrival Registration, conocido como PAR), que permite la entrada sin visado para estancias de hasta 14 días; el trámite tarda minutos, no tiene coste y se procesa de inmediato. El registro es válido durante seis meses y permite múltiples visitas, de hasta 14 días cada una. Unos pocos grupos están totalmente exentos del PAR: los ciudadanos indios en tránsito directo por zona de embarque no necesitan registro previo a la llegada, y también quedan exentos los titulares de pasaportes diplomáticos u oficiales indios válidos, quienes tengan visados de entrada a Hong Kong o Travel Passes válidos, y quienes estén inscritos con éxito en el e-Channel para viajeros frecuentes. Los titulares de pasaporte de Singapur, Estados Unidos, Reino Unido y Australia no necesitan el PAR y conservan su plazo estándar de entrada sin visado.
 
 Si necesita un visado completo, el Departamento de Inmigración de Hong Kong gestiona el trámite de forma digital a través de GovHK, el sitio web del ImmD o la aplicación móvil del ImmD. Hong Kong eliminó el antiguo sistema de tarjetas de entrada/salida en papel y no sella los pasaportes de los visitantes desde 2013: un resguardo de desembarco impreso, que se entrega (o se genera) en inmigración, constituye su registro de entrada, así que consérvelo junto con el pasaporte hasta su salida.
 
-**Confirme antes de viajar:** la cifra oficial facilitada por el Departamento de Inmigración de Hong Kong sobre países y territorios a los que se concede acceso sin visado era de 178 a fecha de 26 de agosto de 2026, aunque otros recuentos sitúan la cifra más cerca de 175 a 177, según la fuente y la fecha de consulta. Las listas de países exentos y la duración de las estancias cambian periódicamente, así que consulte su nacionalidad concreta en el sitio web oficial del Departamento de Inmigración poco antes de reservar y de nuevo antes de viajar.
+**Confirme antes de viajar:** las listas de nacionalidades exentas y la duración de las estancias cambian periódicamente, así que consulte su nacionalidad concreta en el sitio web oficial del Departamento de Inmigración poco antes de reservar y de nuevo antes de viajar.
 
 ## Cómo moverse por la ciudad
 

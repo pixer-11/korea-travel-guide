@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: segovia-alcazar-de-segovia
-srcHash: '2a0749c2a454'
+srcHash: '3916be8eec9c'
 title: 'Alcázar de Segovia: Guía de viaje (4.7★)'
-description: 'El Alcázar de Segovia abre todos los días a las 10:00 y merece la pena visitar temprano este castillo con forma de proa. Conviene presentarse justo a la apertura para adelantarse a los autocares turísticos que llegan hacia el mediodía. 4.7★ (66.758 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Alcázar de Segovia abre todos los días a las 10:00 y cierra a las 19:30 de finales de marzo al 31 de octubre y a las 18:00 el resto del año. Merece la pena visitar temprano este castillo con forma de proa, así que llegue justo a la apertura para adelantarse a los autocares turísticos que llegan hacia el mediodía. Conviene reservar entre 90 minutos y dos horas para recorrer las salas, la armería y subir a la torre. Es uno de los castillos más visitados de España, así que no se trata de un secreto tranquilo: hay que organizar la visita en torno a las multitudes en lugar de esperar evitarlas.'
+description: 'El Alcázar de Segovia abre a las 10:00 los siete días de la semana, salvo unos pocos días de cierre, y merece la pena visitar temprano este castillo con forma de proa. Conviene presentarse justo a la apertura para adelantarse a los autocares turísticos que llegan hacia el mediodía. 4.7★ (66.758 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'El Alcázar de Segovia abre a las 10:00 y cierra a las 19:30 del 1 de abril al 31 de octubre y a las 18:00 del 1 de noviembre al 31 de marzo. En 2027 permanece cerrado todo el día el 1, el 6 y el 21 de enero y el 18 de junio. Merece la pena visitar temprano este castillo con forma de proa, así que llegue justo a la apertura para adelantarse a los autocares turísticos que llegan hacia el mediodía. Conviene reservar entre 90 minutos y dos horas para recorrer las salas, la armería y subir a la torre. Es uno de los castillos más visitados de España, así que no se trata de un secreto tranquilo: hay que organizar la visita en torno a las multitudes en lugar de esperar evitarlas.'
 faq:
   - q: ¿Cuál es el horario del Alcázar de Segovia?
-    a: Abre todos los días a las 10:00, sin cierre al mediodía. De finales de marzo al 31 de octubre cierra a las 19:30 y del 1 de noviembre a finales de marzo, a las 18:00. El último acceso es 30 minutos antes del cierre.
+    a: Abre a las 10:00, sin cierre al mediodía. Del 1 de abril al 31 de octubre cierra a las 19:30 y del 1 de noviembre al 31 de marzo, a las 18:00. En 2027 permanece cerrado todo el día el 1, el 6 y el 21 de enero y el 18 de junio, y el 5 de enero cierra a las 14:30. El último acceso es 30 minutos antes del cierre.
   - q: ¿Cuánto tiempo conviene dedicarle al Alcázar?
     a: Hay que calcular entre 90 minutos y dos horas, más si se sube a la Torre de Juan II y se dedica tiempo a la armería.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
@@ -43,7 +43,7 @@ Aquí no hay metro; Segovia es una ciudad compacta y pensada para caminar, así 
 
 ## Cuándo ir
 
-El castillo abre todos los días a las 10:00, sin cierre al mediodía, y cierra a las 19:30 en verano y a las 18:00 en invierno.
+El castillo abre a las 10:00, sin cierre al mediodía, y cierra a las 19:30 de abril a octubre y a las 18:00 de noviembre a marzo.
 
 Dicho esto, se trata de uno de los monumentos más visitados de España, y los grupos turísticos se concentran especialmente entre la última hora de la mañana y media tarde. Llegar a la apertura, o muy cerca de ella, ofrece la mejor oportunidad de fotografiar la Sala del Trono sin gente detrás.
 

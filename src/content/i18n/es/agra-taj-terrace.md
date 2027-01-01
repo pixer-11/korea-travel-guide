@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: agra-taj-terrace
-srcHash: 'b8516b83d8ea'
+srcHash: '0a1785b590d9'
 title: 'Taj Terrace: dónde comer en Agra'
 description: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche.
-quickAnswer: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche. Es un local de alta cocina (valorado con 4.8 sobre más de 1,150 reseñas) que se mantiene relativamente tranquilo pese a estar a pocos pasos del monumento más grande de Agra, así que conviene reservar una mesa para la noche y llegar antes de que la oleada de visitantes del Taj, tras la puesta de sol, invada los restaurantes de Tajganj.
+quickAnswer: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche. Es un local de alta cocina (valorado con 4.8 sobre más de 1,150 reseñas) que se mantiene relativamente tranquilo pese a estar a pocos pasos del monumento más grande de Agra, así que conviene reservar una mesa para la noche y llegar hacia la puesta de sol para disfrutar de la vista.
 faq:
   - q: ¿Cómo llego a Taj Terrace desde el Taj Mahal?
     a: 'Está a un corto paseo desde la Puerta Este del Taj Mahal, cerca de la aldea de artesanos de Shilpgram, en Tajganj: la mayoría de los visitantes camina hasta allí después de visitar el monumento, o toma un auto-rickshaw rápido si viene desde una zona más alejada de la ciudad.'
@@ -42,7 +42,7 @@ Sin embargo, el verdadero atractivo es tanto el entorno como cualquier plato en 
 
 ## Cuándo ir
 
-El atardecer es la respuesta obvia. Llega mientras la luz se vuelve dorada sobre los muros de arenisca del complejo de la Puerta Este, y quédate mientras el cielo se oscurece y la silueta del monumento toma protagonismo. Tajganj se vacía rápidamente en cuanto el propio Taj Mahal cierra al público a última hora de la tarde (suele cerrar alrededor de la puesta de sol, aunque el horario exacto varía según la temporada; conviene confirmarlo antes de ir). El restaurante se llena más tarde, hacia las 21:00, así que cenar temprano es la opción más tranquila.
+El atardecer es la respuesta obvia. Llega mientras la luz se vuelve dorada sobre los muros de arenisca del complejo de la Puerta Este, y quédate mientras el cielo se oscurece y la silueta del monumento toma protagonismo. Tajganj se vacía rápidamente en cuanto el propio Taj Mahal cierra al público a última hora de la tarde (cierra antes de la puesta de sol y los viernes no admite visitas turísticas; conviene confirmar los horarios antes de ir). El restaurante se llena más tarde, hacia las 21:00, así que cenar temprano es la opción más tranquila.
 
 ## Cómo visitarlo como un local
 

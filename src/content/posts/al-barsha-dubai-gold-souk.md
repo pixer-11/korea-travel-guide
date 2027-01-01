@@ -58,7 +58,7 @@ faq:
     a: Budget 45 minutes to an hour for a general wander; allow longer if you intend to compare shops and negotiate on a purchase.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why the Gold Souk still matters
@@ -83,7 +83,7 @@ Pair the trip with the nearby Spice Souk and Perfume Souk, both a short walk alo
 
 Every alley is lined with glass storefronts holding necklaces, bangles, and coin jewellery, much of it hung in dense curtains that catch the light.
 
-Look up in the central covered section for the famous giant gold ring suspended overhead, a popular photo spot, though hardly a secret one. Shops sell by weight plus a "making charge," so prices track the daily gold rate, not a fixed tag.
+The jeweller Kanz has displayed Najmat Taiba, a giant gold ring, in the souk. It is a popular photo spot, though hardly a secret one, so ask whether it is on show. Shops sell by weight plus a "making charge," so prices track the daily gold rate, not a fixed tag.
 
 Beyond gold, you'll find:
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: al-ain-ethr-al-ain-oasis
-srcHash: '36f30e332799'
+srcHash: '7d6bc16b2368'
 title: 'Ethr en el Oasis de Al Ain: Guía de Viaje'
 description: Ethr es una cafetería moderna ubicada dentro del Oasis de Al Ain (Al Ain Oasis), declarado Patrimonio de la Humanidad por la UNESCO, en el Distrito Central, cerca de los senderos peatonales sombreados por palmeras del oasis.
 quickAnswer: Ethr es una cafetería moderna ubicada dentro del Oasis de Al Ain (Al Ain Oasis), declarado Patrimonio de la Humanidad por la UNESCO, en el Distrito Central, cerca de los senderos peatonales sombreados por palmeras del oasis. Ve en las horas más frescas de la mañana (antes de las 10am) para combinar un café de especialidad con un paseo tranquilo por los palmerales irrigados por el sistema falaj, y calcula entre 45 y 90 minutos para el café más una caminata corta. Con una calificación de 4.6 sobre más de 1,200 reseñas, se ha ganado su reputación como una parada genuina y no como un hallazgo oculto, pero aun así se siente tranquilo si eliges bien el horario.
 faq:
   - q: ¿Cómo llego a Ethr — Al Ain Oasis sin auto?
-    a: El transporte público es limitado en esta zona de Al Ain, así que un taxi o una app de transporte privado es la opción más práctica si no tienes auto. Pide que te dejen cerca de la entrada del Distrito Central del oasis más próxima al Fuerte Al Jahili (Al Jahili Fort) o al Museo Nacional (National Museum), y entra caminando desde ahí.
+    a: El transporte público es limitado en esta zona de Al Ain, así que un taxi o una app de transporte privado es la opción más práctica si no tienes auto. Pide que te dejen en Al Ain Oasis Hub, cerca del Museo de Al Ain (Al Ain Museum), y entra caminando desde ahí.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: 'Planea entre 45 y 90 minutos: unos 15-20 minutos para el café y de 30 a 60 minutos para recorrer parte de los senderos sombreados por palmeras y los canales falaj del oasis.'
   - q: ¿Cuál es la mejor época del día y del año para visitar?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Necesito reservar con anticipación?
     a: Normalmente no se necesita reserva para visitar la cafetería; el servicio es en mostrador, aunque los fines de semana suelen tener más afluencia que los días laborables.
   - q: ¿Qué más hay cerca que valga la pena combinar con esta parada?
-    a: El Fuerte Al Jahili (Al Jahili Fort) y el Museo Nacional de Al Ain (Al Ain National Museum) están a poca distancia en auto del oasis y combinan de forma natural con un paseo por el oasis y una parada para el café en una sola excursión de medio día.
+    a: El Museo de Al Ain (Al Ain Museum) está en el borde oriental del oasis y el Fuerte Al Jahili (Al Jahili Fort) queda a poca distancia en auto, así que ambos combinan de forma natural con un paseo por el oasis y una parada para el café en una sola excursión de medio día.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ Ethr — Al Ain Oasis llena ese vacío. Es una cafetería pensada para quienes q
 
 ## Cómo llegar
 
-Ethr se encuentra en el Distrito Central del Oasis de Al Ain, accesible dentro de la red de senderos del oasis: la dirección (6Q88+JPQ) lo ubica cerca de los caminos interiores más que de las puertas perimetrales, así que cuenta con una caminata corta desde cualquier entrada del oasis que uses. Al Ain no cuenta con sistema de metro, por lo que la mayoría de los visitantes llega en auto o taxi; hay estacionamiento cerca de las puertas principales del oasis, comúnmente la entrada próxima al Museo Nacional de Al Ain (Al Ain National Museum) y al Fuerte Al Jahili (Al Jahili Fort), ambos a poca distancia en auto.
+Ethr es uno de los establecimientos de Al Ain Oasis Hub, una zona gastronómica situada dentro del oasis, cerca del Museo de Al Ain (Al Ain Museum). Su Plus Code es 6Q88+JPQ. Cuenta con una caminata corta desde cualquier entrada del oasis que uses. Al Ain no cuenta con sistema de metro, por lo que la mayoría de los visitantes llega en auto o taxi; hay estacionamiento cerca de las puertas principales del oasis, incluida la entrada próxima al Museo de Al Ain (Al Ain Museum).
 
 Si vienes desde la ciudad de Abu Dabi o Dubái, Al Ain está aproximadamente entre 90 minutos y dos horas en auto por las autopistas E22 o E66, y un vehículo propio o taxi es la forma práctica de llegar, ya que la cobertura de transporte público en esta zona de Al Ain es limitada.
 
@@ -50,4 +50,4 @@ Llega temprano: los locales y visitantes habituales tratan el oasis como un luga
 
 Por lo general no hace falta reservar mesa para tomar un café —si hay fila, avanza rápido en el mostrador—, pero si visitas en grupo grande, ir a media mañana entre semana evita la afluencia más alta del fin de semana. El error más común de los visitantes es tratar a Ethr como una parada rápida y saltarse por completo el paseo por el oasis, o al contrario: recorrer los palmerales durante una hora primero y llegar acalorado e impaciente.
 
-Haz primero un recorrido corto y usa el café como recompensa, y viste ropa transpirable, ya que incluso los senderos sombreados del oasis retienen el calor durante buena parte del año. Al estar dentro de un paisaje activo y transitable, y no en una hilera de cafeterías independientes, sigue sintiéndose tranquilo aunque su calificación y número de reseñas muestren que es bien conocido: ve temprano y probablemente tendrás tanto el mostrador de café como los senderos cercanos casi para ti solo.
+Haz primero un recorrido corto y usa el café como recompensa, y viste ropa transpirable, ya que incluso los senderos sombreados del oasis retienen el calor durante buena parte del año. Comparte el Hub con otras cafeterías y restaurantes, pero los senderos del oasis que hay cerca aún pueden sentirse tranquilos: ve temprano y probablemente tendrás tanto el mostrador de café como los senderos cercanos casi para ti solo.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: al-ain-al-fanar-restaurant-cafe
-srcHash: 'd32452528e00'
+srcHash: '70f8d77362e8'
 title: Al Fanar Restaurant & Cafe：艾因(Al Ain)美食推荐
 description: Al Fanar Restaurant & Cafe 位于艾因(Al Ain)吉米(Al Jimi)地区的宰法拉纳市场(Souq Al Zafarana)，是一家历史悠久的阿联酋/海湾风味餐厅，以马克布斯(machboos)、哈里斯(harees)和慢炖肉类闻名。
 quickAnswer: Al Fanar Restaurant & Cafe 位于艾因(Al Ain)吉米(Al Jimi)地区的宰法拉纳市场(Souq Al Zafarana)，是一家历史悠久的阿联酋/海湾风味餐厅，以马克布斯(machboos)、哈里斯(harees)和慢炖肉类闻名，凭借超过8000条评价获得了难得的4.8星高分。这里价格中等、气氛随性，在当地极受欢迎，因此建议选择非高峰时段用餐，例如午餐时间约1点到1点半，或晚上8点前用晚餐，以避免排队。完整的坐下用餐建议预留45到75分钟。
@@ -26,7 +26,7 @@ Al Fanar Restaurant & Cafe 在艾因(Al Ain)所有餐厅中树立了最强的口
 
 ## 如何前往
 
-Al Fanar 位于艾因(Al Ain)吉米(Al Jimi)地区的宰法拉纳市场(Souq Al Zafarana)内，紧邻Al Khabisi Wedding Hall。如果你使用GPS导航或向出租车司机问路，这是个很有用的地标，因为市场类地址往往范围较大、不易定位。吉米(Al Jimi)位于艾因市区北侧，离Al Jimi Mall不远，驾车前往艾因绿洲(Al Ain Oasis)和艾因国家博物馆(Al Ain National Museum)也很方便，非常适合纳入半日游览行程。艾因没有地铁系统，因此实际可行的方式是搭乘出租车/网约车(最方便，且以国际标准来看车费也算实惠)或自驾——由于道路宽敞、市场附近停车方便，这里自驾出行很常见。
+Al Fanar 位于艾因(Al Ain)吉米(Al Jimi)地区的宰法拉纳市场(Souq Al Zafarana)内，紧邻Al Khabisi Wedding Hall。如果你使用GPS导航或向出租车司机问路，这是个很有用的地标，因为市场类地址往往范围较大、不易定位。吉米(Al Jimi)位于艾因市区北侧，离Al Jimi Mall不远，驾车前往艾因绿洲(Al Ain Oasis)和艾因博物馆(Al Ain Museum)也很方便，非常适合纳入半日游览行程。艾因没有地铁系统，因此实际可行的方式是搭乘出租车/网约车(最方便，且以国际标准来看车费也算实惠)或自驾——由于道路宽敞、市场附近停车方便，这里自驾出行很常见。
 
 如果你从阿布扎比(Abu Dhabi)或迪拜(Dubai)出发，沿标识清晰的高速公路驾车前往艾因大约需要90分钟到两小时。
 

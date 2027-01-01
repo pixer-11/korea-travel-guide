@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: portland-crystal-springs-rhododendron-garden
-srcHash: '0f3f75a8b2f5'
+srcHash: '9c942d2d999b'
 title: 'Jardín de Rododendros Crystal Springs: Guía de Viaje de Portland'
 description: 'El Jardín de Rododendros Crystal Springs se encuentra en el barrio Eastmoreland de Portland, en 5801 SE 28th Ave, y su época de mayor floración va de mediados de abril a mayo. 4.8★ (2,625 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín de Rododendros Crystal Springs se encuentra en el barrio Eastmoreland de Portland, en 5801 SE 28th Ave, y su época de mayor floración va de mediados de abril a mayo. El momento más tranquilo es de 10am a 11am los lunes, martes, jueves y viernes, mientras que la mayor afluencia se registra los fines de semana de 11am a 4pm. En otoño e invierno, el jardín cierra a las 4pm y permanece cerrado los miércoles. Conviene reservar entre 45 minutos y una hora para completar el recorrido alrededor de los estanques.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la mejor época para ver los rododendros en flor?
     a: De mediados de abril a mayo, con el color máximo generalmente en la primera quincena de mayo, aunque el momento exacto varía según el clima de la primavera.
   - q: ¿Hay que pagar entrada?
-    a: Suele aplicarse una pequeña tarifa de jueves a lunes durante la temporada alta, mientras que los martes y miércoles suele ser gratis. Conviene verificar los precios vigentes antes de la visita, ya que pueden cambiar.
+    a: Sí, se cobra entrada. Los niños de 5 años o menos entran gratis, al igual que quienes tienen el Garden Pass.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: La primera hora tras la apertura a las 10am los lunes, martes, jueves y viernes es la más tranquila. En otoño e invierno, el jardín cierra los miércoles. Los fines de semana, de 11am a 4pm, son los más concurridos, especialmente durante el pico de floración.
   - q: ¿Cuánto tiempo debería planear quedarme?
@@ -34,16 +34,16 @@ Los días de entre semana en que abre el jardín, la afluencia de público baja 
 
 La dirección es 5801 SE 28th Ave, Portland, OR 97202, junto al campo de golf, en la zona de Eastmoreland/Sellwood-Moreland. Hay estacionamiento en la calle a lo largo de SE 28th Avenue, cerca de la entrada, pero se llena rápido los fines de semana de mayo, así que llegar temprano resuelve a la vez el problema del estacionamiento y el de las multitudes.
 
-La línea de autobús 19 de TriMet (Woodstock/Glenwood) tiene una parada a pocas cuadras. No hay un estacionamiento exclusivo para el jardín, así que conviene contar con un lugar en la calle y una breve caminata.
+La línea de autobús 19 de TriMet (Woodstock) tiene una parada a pocas cuadras. El jardín tiene un estacionamiento, pero los lugares son muy limitados, así que conviene pensar en el transporte público, la bicicleta o un viaje compartido.
 
-- Puede aplicarse una tarifa de entrada según el día y la temporada
+- Se cobra entrada; los niños de 5 años o menos entran gratis
 - Conviene confirmar las tarifas vigentes y los posibles cambios estacionales antes de ir, ya que varían de un año a otro
-- La entrada está sobre SE 28th Ave, señalizada con un portón modesto y una pequeña caseta durante el horario de pago
+- La entrada está sobre SE 28th Ave, señalizada con un portón modesto y una pequeña caseta
 
 ## Cómo recorrer el circuito sin perderse nada
 
 El sendero rodea los estanques dibujando algo así como un ocho, así que es difícil perderse, aunque los desvíos hacia la cerca del campo de golf son fáciles de saltar si el tiempo apremia. Conviene hacer el recorrido completo: toma entre 45 minutos y una hora a un ritmo relajado.
 
-Conviene llevar efectivo o tarjeta para la caseta de entrada en los días de pago, ya que el personal es mínimo y las filas avanzan lento si todos buscan el cambio exacto. Durante el pico de floración, los fotógrafos se concentran en los puentes sobre los estanques, especialmente entre semana por la mañana, cuando la luz es más suave y los senderos están más vacíos.
+Conviene llevar efectivo o tarjeta para la caseta de entrada, ya que el personal es mínimo y las filas avanzan lento si todos buscan el cambio exacto. Durante el pico de floración, los fotógrafos se concentran en los puentes sobre los estanques, especialmente entre semana por la mañana, cuando la luz es más suave y los senderos están más vacíos.
 
 Este es un punto conocido dentro del circuito de jardines primaverales de Portland, no un secreto, así que los fines de semana de mayo se sentirán concurridos de cualquier manera. Para quien busque la versión tranquila del lugar, lo mejor es una visita entre semana justo a las 10am, o bien una salida en junio o septiembre, cuando ya no hay multitudes pero los estanques y la estructura del jardín siguen intactos.

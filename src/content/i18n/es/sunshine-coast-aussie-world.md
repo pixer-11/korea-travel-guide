@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: sunshine-coast-aussie-world
-srcHash: '27a48eec1358'
+srcHash: 'bda7cc2cb51f'
 title: 'Aussie World: guía de viaje por la Sunshine Coast (4.3★)'
 description: En 1 Downunder Dr, Palmview, a un paso de la Bruce Highway, se encuentra Aussie World, un veterano parque temático familiar de la Sunshine Coast. Con 4.3★ (3,938 reseñas), le contamos qué opinan los visitantes, cómo informarse sobre los horarios y qué conviene saber antes de ir.
-quickAnswer: Aussie World es un parque temático familiar con muchos años de trayectoria. Se encuentra en 1 Downunder Dr, Palmview, en la Sunshine Coast, muy cerca de la Bruce Highway. Combina atracciones, tiendas y comida informal, y resulta más adecuado para familias con niños pequeños que para quienes buscan emociones fuertes. Calcule entre media jornada y un día entero. Antes de ponerse en camino, consulte en la web oficial los días de apertura y el precio de las entradas.
+quickAnswer: Aussie World es un parque temático familiar con muchos años de trayectoria. Se encuentra en 1 Downunder Dr, Palmview, en la Sunshine Coast, muy cerca de la Bruce Highway. Combina atracciones, tiendas y comida informal, y resulta más adecuado para familias con niños pequeños que para quienes buscan emociones fuertes. Fuera de las vacaciones escolares de Queensland solo abre de miércoles a domingo, por lo general de 10:00 a 16:00; durante las vacaciones abre todos los días excepto el día de Navidad. Calcule entre media jornada y un día entero. Antes de ponerse en camino, consulte en la web oficial los días de apertura y el precio de las entradas.
 faq:
   - q: ¿Dónde está Aussie World y cómo se llega?
-    a: 'El parque se encuentra en 1 Downunder Dr, Palmview, junto a la Bruce Highway (M1), en el sur de la Sunshine Coast. Lo más sencillo es ir en coche: desde Brisbane, que queda al sur, se tarda aproximadamente una hora, y desde Mooloolaba o Maroochydore basta con un breve trayecto hacia el interior. El transporte público hasta el parque es escaso.'
+    a: 'El parque se encuentra en 1 Downunder Dr, Palmview, junto a la Bruce Highway (M1), en el sur de la Sunshine Coast. Lo más sencillo es ir en coche: desde Brisbane, que queda al sur, se tarda aproximadamente una hora, y desde Mooloolaba o Maroochydore basta con un breve trayecto hacia el interior. El transporte público es escaso, pero la línea 615 de autobús de Translink para en el parque.'
   - q: ¿Cuánto tiempo conviene dedicar a Aussie World?
     a: Entre media jornada y un día completo, según la edad de los niños. Los más pequeños suelen querer quedarse todo el día. Las familias con hijos mayores a menudo pasan aquí la mañana y dedican la tarde a la playa.
   - q: ¿Es Aussie World adecuado para adolescentes?
     a: Donde mejor encaja es con niños de hasta unos doce años. Tiene algunas atracciones más rápidas, pero es posible que a los adolescentes que buscan grandes montañas rusas les parezca poco emocionante en comparación con los parques temáticos de la Gold Coast.
   - q: ¿Cuál es el mejor momento para ir?
-    a: Lo ideal es llegar a la hora de apertura, antes de que se formen las aglomeraciones matinales en las atracciones más populares. Por lo general, los días laborables del curso escolar son más tranquilos que los fines de semana y las vacaciones escolares de Queensland. Antes de ir, consulte en la web oficial los días y horarios de apertura.
+    a: Lo ideal es llegar a la hora de apertura, antes de que se formen las aglomeraciones matinales en las atracciones más populares. Fuera de las vacaciones escolares, el parque cierra los lunes y martes, y durante el curso los días de miércoles a viernes suelen ser más tranquilos que los fines de semana y las vacaciones escolares de Queensland. Antes de ir, consulte en la web oficial los días y horarios de apertura.
   - q: ¿Qué más hay por la zona?
     a: A poca distancia en coche se encuentran Australia Zoo, en Beerwah, y los Glass House Mountains. Si le apetece pasar la tarde en la playa, desde Palmview se llega fácilmente tanto a Mooloolaba como a Kings Beach, en Caloundra.
 ---
@@ -32,7 +32,7 @@ A grandes rasgos, la jornada se reparte así:
 
 - **Atracciones:** muchas son familiares o infantiles, y unas pocas son más rápidas. En cada una se indica la estatura mínima exigida.
 - **Tiendas:** cerca de las distintas zonas del parque hay comercios de recuerdos y artículos de fantasía.
-- **Comida:** la oferta es informal y de servicio rápido. Aquí se viene a tomar patatas fritas y helados, no a comer sentado a la mesa.
+- **Comida:** la oferta es informal y de servicio rápido. Aquí se viene sobre todo a tomar patatas fritas y helados. Para comer sentado a la mesa está Mango's Bar and Grill, en la planta alta del Banana Bender Pub, en el mismo recinto; en temporada alta es imprescindible reservar. No se puede entrar al parque con comida propia.
 - **Espacios abiertos:** los caminos están pavimentados y hay rincones con sombra donde los padres pueden dejar el carrito y vigilar a los niños.
 
 Como el repertorio de atracciones cambia con los años, antes de prometerle a nadie una en concreto compruebe en la web oficial del parque cuáles están en funcionamiento.
@@ -41,11 +41,11 @@ Como el repertorio de atracciones cambia con los años, antes de prometerle a na
 
 Lo más cómodo es ir en coche. El parque está junto a la Bruce Highway (M1), en el sur de la Sunshine Coast, y con tráfico normal se llega desde Brisbane, que queda al sur, en aproximadamente una hora. Desde Mooloolaba o Maroochydore el trayecto hacia el interior es breve, y Caloundra, situada al sur, está a una distancia parecida.
 
-El transporte público hasta Palmview es escaso y el parque está pensado para quienes llegan en coche. Si se aloja en la costa y no dispone de vehículo, casi siempre le resultará más sencillo tomar un taxi o un VTC desde Mooloolaba que ir encadenando autobuses.
+Si se aloja en la costa y no dispone de vehículo, la línea 615 de autobús de Translink para en Aussie World, con paradas de subida en lugares como Maroochydore, Mooloolaba, Sippy Downs y la estación de Landsborough (Landsborough Station). Compruebe el horario antes de salir.
 
 ## Cómo aprovechar la jornada al máximo
 
-Lo que más facilita la visita es llegar a la hora de apertura. Las familias van entrando poco a poco a lo largo de la mañana, así que durante la primera hora las colas de las atracciones más populares suelen ser las más cortas. Los fines de semana y las vacaciones escolares de Queensland hay más afluencia que los días laborables del curso escolar.
+Lo que más facilita la visita es llegar a la hora de apertura. Las familias van entrando poco a poco a lo largo de la mañana, así que durante la primera hora las colas de las atracciones más populares suelen ser las más cortas. Los fines de semana y las vacaciones escolares de Queensland hay más afluencia que de miércoles a viernes durante el curso escolar.
 
 Estas costumbres le serán de ayuda:
 

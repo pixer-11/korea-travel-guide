@@ -42,13 +42,14 @@ faq:
     a: "Zuunmod is right below the monastery for food and supplies. The wider Bogd Khan Uul Strictly Protected Area has forest hiking, and back in the city, Zaisan Memorial is on the opposite side of the same mountain."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Stone foundations under the larches
 
 The monastery sits in a valley on the southern side of Bogd Khan Uul. The forest is larch and the ground is scattered with granite boulders. It was founded in the 1730s and dedicated to Manjushri, the bodhisattva of wisdom, which is where the name comes from. In 1937, during the Stalinist purges, it was destroyed and its monks were killed or scattered.
 
-What you walk through now is mostly foundations. Low stone walls and terraces climb the slope, showing where dozens of temple halls once stood. One rebuilt temple serves as the small museum. Near it is the huge bronze cauldron, cast in the 18th century to cook meals for the monastery's monks.
+What you walk through now is mostly foundations. Low stone walls and terraces climb the slope, showing where about 20 temples once stood. One rebuilt temple serves as the small museum. Near it is the huge bronze cauldron, cast in the 18th century to cook meals for the monastery's monks.
 
 ## The paintings in the rock
 

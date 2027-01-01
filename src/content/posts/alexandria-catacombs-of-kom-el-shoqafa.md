@@ -51,10 +51,10 @@ faq:
   - q: What is the highlight inside?
     a: The main tomb chamber. Anubis appears there in Roman military dress, and serpents wearing Egyptian crowns are carved beneath Medusa heads, a clear mix of Egyptian and Greco-Roman art.
   - q: Is it difficult to visit?
-    a: You have to go down a spiral staircase into humid, sometimes slippery chambers. Wear shoes with grip. The lowest, flooded level is closed.
+    a: You have to go down a spiral staircase into humid, sometimes slippery chambers. Wear shoes with grip. The lowest level may be closed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Down the spiral shaft
@@ -72,7 +72,7 @@ Below ground, the rooms branch off a central rotunda. Look for:
 - **Sarcophagi niches:** reliefs show Egyptian funeral scenes, but the carving style is Greco-Roman.
 - **The Hall of Caracalla:** a separate group of tombs where bones of both horses and men were found. It is often linked to Caracalla's massacre in Alexandria in 215 AD.
 
-The lowest level sits in groundwater and is closed to visitors. The air down there stays humid all year, and the steps can be slick.
+Groundwater threatened the site for more than a century, until a drainage project was completed in 2019. Ask at the gate whether the lowest level is open. The air down there stays humid all year, and the steps can be slick.
 
 ## Reaching Karmouz
 

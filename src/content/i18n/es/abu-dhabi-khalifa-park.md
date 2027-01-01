@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: abu-dhabi-khalifa-park
-srcHash: '8be6be1b7e92'
+srcHash: '41f9476949d2'
 title: 'Khalifa Park: Guía de viaje de Abu Dabi (4.3★)'
 description: 'Khalifa Park es un extenso espacio verde en la calle Sheikh Zayed Bin Sultan, en Al Muntazah, conocido sobre todo por su biblioteca cultural, su museo marítimo, sus zonas de barbacoa y un mini tren que recorre los jardines. 4.3★ (6.393 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Khalifa Park es un extenso espacio verde en la calle Sheikh Zayed Bin Sultan, en Al Muntazah, conocido sobre todo por su biblioteca cultural, su museo marítimo, sus zonas de barbacoa y un mini tren que recorre los jardines. Abre todos los días de 10:00 a 22:00 o 23:00 según el día, y es realmente popular, así que si buscas tranquilidad conviene ir en las horas finales de la tarde. Calcula entre dos y tres horas si quieres ver el museo y la biblioteca, o menos si solo vas a pasear o hacer un pícnic.
+quickAnswer: Khalifa Park es un extenso espacio verde en la calle Sheikh Zayed Bin Sultan, en Al Muntazah, conocido sobre todo por su biblioteca cultural, su museo marítimo, sus zonas de barbacoa y un mini tren que recorre los jardines. Abre todos los días de 10:00 a 22:00 o 23:00 según el día, y es realmente popular, así que si buscas tranquilidad conviene ir en las horas finales de la tarde. Calcula entre dos y tres horas si quieres ver el museo y la biblioteca (la biblioteca cierra a las 20:00), o menos si solo vas a pasear o hacer un pícnic.
 faq:
   - q: ¿Cómo se llega a Khalifa Park?
     a: Se encuentra en la calle Sheikh Zayed Bin Sultan, en Al Muntazah, Zona 1, frente a una sucursal del banco ADIB. La mayoría de los visitantes llega en taxi o en coche, ya que no está a distancia caminable de las zonas hoteleras del centro de Abu Dabi, y el parque cuenta con aparcamiento propio.
@@ -44,7 +44,7 @@ Ninguna de estas atracciones ocupa un día entero por sí sola, pero juntas hace
 
 ## Cuándo ir
 
-El parque abre de 10:00 a 22:00 los lunes, martes, miércoles y domingos, y amplía el horario hasta las 23:00 de jueves a sábado. Dado el clima de Abu Dabi, las tardes-noches son el momento natural para visitarlo casi en cualquier época del año: el museo y la biblioteca funcionan bien a cualquier hora dentro de su horario, pero los jardines resultan mucho más agradables una vez que se pone el sol.
+El parque abre de 10:00 a 22:00 los lunes, martes, miércoles y domingos, y amplía el horario hasta las 23:00 de jueves a sábado. Se cobra una pequeña entrada. Dado el clima de Abu Dabi, las tardes-noches son el momento natural para visitarlo casi en cualquier época del año. La biblioteca cierra a las 20:00, así que conviene verla primero. Los jardines resultan mucho más agradables una vez que se pone el sol.
 
 Según la afluencia habitual, el tramo más tranquilo entre semana es de 22:00 a 23:00. Los jueves y viernes son los únicos días entre semana en que el parque sigue abierto a esas horas. Los fines de semana, las mañanas suelen ser más tranquilas, antes de que lleguen las multitudes de la noche. Si solo puedes ir en fin de semana, ese horario de media mañana es tu mejor opción para tener algo de espacio propio.
 

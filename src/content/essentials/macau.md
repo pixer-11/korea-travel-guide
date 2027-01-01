@@ -54,7 +54,7 @@ Be aware of two crowd spikes even in the "good" season: Chinese New Year (Januar
 
 ## Emergencies & safety
 
-For any police, fire or ambulance emergency, dial **999**. The telephone number for emergency services, Police, Fire Service and Ambulance, is 999 for all telephone lines; in addition, 110 (mainly for tourists from mainland China) and 112 (mainly for tourists from overseas) can also be dialled, though calls to both are redirected to the 999 call centre. For serious crimes, 993 is used for reporting to the Judiciary Police, covering organised crime, gambling crimes, homicide and drug trafficking.
+For any police, fire or ambulance emergency, dial **999**. The 999 number works on all telephone lines; in addition, 110 (mainly for tourists from mainland China) and 112 (mainly for tourists from overseas) can also be dialled, though calls to both are redirected to the 999 call centre. For serious crimes, 993 is used for reporting to the Judiciary Police, covering organised crime, gambling crimes, homicide and drug trafficking.
 
 Macau is generally considered a safe destination for visitors, with efficient emergency medical services, though medical treatment is not free for visitors. The main public hospital, Centro Hospitalar Conde de São Januário, provides 24-hour emergency care, reachable at +853 2831 3731. Travel insurance is strongly recommended since you will be billed directly. The Macao Government Tourism Office also runs a 24-hour Tourism Hotline at +853 2833 3000, available in Cantonese, Mandarin, English, Portuguese and Japanese. The international dialling code for Macau is **+853**.
 

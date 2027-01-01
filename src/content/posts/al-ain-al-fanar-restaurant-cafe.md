@@ -30,14 +30,11 @@ gallery:
 place:
   id: ChIJhU0u3dezij4RyKp9DKpsFOE
   name: Al Fanar Restaurant & Cafe
-  address: >-
-    Souq Al Zafarana, next to Al Khabisi Wedding Hall – Al Jimi - Al Ain - Al
-    Jimi - Civic Center - Abu Dhabi - United Arab Emirates
+  address: Souq Al Zafarana, next to Al Khabisi Wedding Hall – Al Jimi - Al Ain - Al Jimi - Civic Center - Abu Dhabi - United Arab Emirates
   rating: 4.8
   userRatingsTotal: 8203
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16218707635677801160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16218707635677801160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.2354496
   lng: 55.722974099999995
@@ -65,13 +62,14 @@ place:
     venueId: ven_454f4673704b4439704b7952346a697a656433753055684a496843
   phone: +971 3 766 5200
   openingHours:
-    - 'Monday: 9:00 AM – 8:00 PM'
-    - 'Tuesday: 9:00 AM – 8:00 PM'
-    - 'Wednesday: 9:00 AM – 8:00 PM'
-    - 'Thursday: 9:00 AM – 8:00 PM'
-    - 'Friday: 9:00 AM – 9:00 PM'
-    - 'Saturday: 9:00 AM – 10:00 PM'
-    - 'Sunday: 9:00 AM – 10:00 PM'
+    - 'Monday: 9:00 AM – 10:00 PM'
+    - 'Tuesday: 9:00 AM – 10:00 PM'
+    - 'Wednesday: 9:00 AM – 10:00 PM'
+    - 'Thursday: 9:00 AM – 10:00 PM'
+    - 'Friday: 9:00 AM – 10:00 PM'
+    - 'Saturday: 9:00 AM – 10:00 PM'
+    - 'Sunday: 9:00 AM – 10:00 PM'
+  hoursSource: https://www.alfanarrestaurant.com/al-ain
 tags:
   - al ain
   - local restaurant
@@ -95,7 +93,7 @@ faq:
     a: Souq Al Zafarana is right there for a stroll, and Al Ain Oasis and Al Jimi Mall are both a short drive away, making it easy to combine with other Al Ain sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -105,7 +103,7 @@ It's a comfortably mid-range spot, which means you can eat well without paying f
 
 ## Getting there
 
-Al Fanar sits inside Souq Al Zafarana in the Al Jimi district of Al Ain, next to Al Khabisi Wedding Hall, a helpful landmark if you're using GPS or asking a taxi driver, since souq addresses can be sprawling. Al Jimi is on the northern side of Al Ain city, not far from Al Jimi Mall and within a reasonable drive of Al Ain Oasis and the Al Ain National Museum, making it easy to fold into a half-day sightseeing loop.
+Al Fanar sits inside Souq Al Zafarana in the Al Jimi district of Al Ain, next to Al Khabisi Wedding Hall, a helpful landmark if you're using GPS or asking a taxi driver, since souq addresses can be sprawling. Al Jimi is on the northern side of Al Ain city, not far from Al Jimi Mall and within a reasonable drive of Al Ain Oasis and Al Ain Museum, making it easy to fold into a half-day sightseeing loop.
 
 Al Ain doesn't have a metro system, so the practical options are a taxi, a rideshare or a private car. Driving yourself is common here given the wide roads and easy parking around the souq. If you're coming from Abu Dhabi or Dubai, Al Ain is roughly 90 minutes to two hours by road via well-marked highways.
 

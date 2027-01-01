@@ -84,7 +84,7 @@ faq:
     a: Yes. It's a public square, so you can walk through at any hour. The 10pm–11pm window on weekends is one of its quietest times.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Where Quebec Began
@@ -99,7 +99,7 @@ The whole of Old Québec has been a UNESCO World Heritage Site since 1985. Few c
 
 That church is Notre-Dame-des-Victoires. Construction began in 1687, and it is often described as the oldest stone church in North America. It stands on the site of Champlain's Habitation.
 
-The name tells you about its early years. The church was first dedicated as Notre-Dame-de-la-Victoire after the city held off the English fleet under William Phips in 1690. In 1711 a second English fleet, under Admiral Walker, was wrecked in a storm on the St. Lawrence before it could attack. After that the name went plural.
+The name tells you about its early years. The church was first dedicated to the Infant Jesus and took the name Notre-Dame-de-la-Victoire after the city held off the English fleet under William Phips in 1690. In 1711 a second English fleet, under Admiral Walker, was wrecked in a storm on the St. Lawrence before it could attack. After that the name went plural.
 
 British bombardment in 1759 left the church a shell, and it was rebuilt afterwards. Inside, look up: a model ship hangs from the nave ceiling, a votive offering that was common in seafaring parishes. It is still a working parish church, so visiting hours depend on services. Check the parish website before you plan around going inside.
 

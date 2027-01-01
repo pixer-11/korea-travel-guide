@@ -2,7 +2,7 @@
 lang: zh
 slug: okinawa-3-days
 sourceHash: 48079e69abad2ae15d88b294ac76c3060faf81e4
-sourceText: 10f69c0d981d67fc0e7cdd7605c8e5631ad871a7
+sourceText: d8bbd922bdc9dc237c01a0dff83cd8504d35ecf3
 title: 冲绳3日行程：那霸市场、和平纪念地与北部海岸
 description: 这份冲绳3日行程将带你穿梭于那霸的市场与王朝遗迹、系满与南城的纪念地与钟乳洞，以及北部海岸的水族馆公园，一路南下直抵美国村。
 quickAnswer: 这是一份冲绳3日行程：第一天在那霸与宜野湾游览市场、书店、陵墓与美术馆；第二天从系满经南城一路前往那霸首里城，参观和平纪念地与钟乳洞；第三天从北部海岸的海洋博公园出发，南下途经一座内陆植物园，晚间抵达Depot Island。
@@ -33,7 +33,7 @@ whys:
   okinawa-okinawa-world: 结束系满的上午行程后，南城的冲绳世界文化王国带来节奏上的转换：灯光璀璨的玉泉洞、琉球王国城下町手工艺区，以及一场太鼓表演。
   okinawa-shuri-castle: 以那霸首里城作为这一天的终点，重新开放的正殿为行程画上圆满句号，入内需预约指定时段。
   okinawa-ocean-expo-park: 上午早些抵达这座北部公园最为合适，可以把一天中最充裕的时间留给美丽海水族馆及周边园区。
-  okinawa-southeast-botanical-gardens: 在北部度过上午之后，这座内陆热带花园拥有湖泊、兰花温室与动物互动体验，是轻松惬意的下午一站。
+  okinawa-southeast-botanical-gardens: 在北部度过上午之后，这座内陆热带花园拥有湖泊、棕榈树与动物互动体验，是轻松惬意的下午一站。
   okinawa-depot-island: 在美滨美国村这片色彩柔和的海堤建筑群结束这一天，留出时间逛逛店铺，再驻足欣赏东海上的日落。
 rainWhys: {}
 ---

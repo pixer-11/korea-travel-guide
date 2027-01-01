@@ -61,12 +61,12 @@ faq:
   - q: What are the opening hours?
     a: The observation deck is closed for renovation from January through March 2027, with reopening planned for April. Before the renovation it opened from 10am to 10:30pm Monday through Friday and from 10am to 11pm on Saturday and Sunday, so check the tower's website for the new hours.
   - q: How long should I plan to stay?
-    a: Most visitors spend 60–90 minutes when the observation deck is open; add extra time if you're eating at the revolving restaurant. While the deck is closed, plan for the ride or walk up and a meal or coffee on floors 1 to 4.
+    a: Most visitors spend 60–90 minutes when the observation deck is open. While the deck is closed, plan for the ride or walk up and a meal or coffee on floors 1 to 4.
   - q: What's nearby if I arrive early?
     a: Namsan Park surrounds the base with walking paths and old fortress wall sections from the Joseon Dynasty, good for filling time before the tower opens.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Getting up the mountain
@@ -79,7 +79,7 @@ Completed in July 1975, the tower predates most of Seoul's skyline. It was origi
 
 ## What's actually up there
 
-The main draw is the observation deck, glassed in and wrapped around the tower's upper section, giving 360-degree views over the Han River and the city grid below. A revolving restaurant sits above the deck, rotating slowly enough that a full meal completes one turn. The deck, the square at the foot of the tower and the fifth floor are closed for renovation from January through March 2027, with reopening planned for April; the restaurants and cafés on floors 1 to 4 stay open.
+The main draw is the observation deck, glassed in and wrapped around the tower's upper section, giving 360-degree views over the Han River and the city grid below. The deck, the square at the foot of the tower and the fifth floor are closed for renovation from January through March 2027, with reopening planned for April; the restaurants and cafés on floors 1 to 4 stay open.
 
 The terrace below the tower became famous for its fences of padlocks, thousands clipped on by couples. For safety and to protect the surroundings, the operator is removing the locks from the areas it manages and plans a new way of leaving a memory, so leave your own padlock at home.
 
@@ -101,8 +101,7 @@ Arriving right at the 10am opening on a weekday is the surest way to get the dec
 The cable car and the observation deck have separate tickets. Cable car tickets are sold only on site, at its station.
 
 - The cable car runs every day from 10am to 11pm, though strong wind or bad weather can stop it
-- The observation deck ticket is separate from the restaurant, which takes its own reservation
 - The free shuttle between Myeong-dong Station Exit 1 and the cable car leaves about every 30 minutes from noon to 8:30pm
 - Namsan Park at the base has walking paths worth an hour if you arrive early and the tower isn't open yet
 
-Check current hours before heading up on a public holiday, since holiday scheduling sometimes shifts. With the deck open, most visitors spend 60–90 minutes total: enough for the view and photos, not counting a restaurant meal.
+Check current hours before heading up on a public holiday, since holiday scheduling sometimes shifts. With the deck open, most visitors spend 60–90 minutes total: enough for the view and photos.

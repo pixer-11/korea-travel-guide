@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-prometheus-cave-natural-monument
-srcHash: '51884207f389'
+srcHash: 'c486c64fd475'
 title: 'Monumento Natural Cueva de Prometeo: guía de viaje de Tskaltubo'
 description: Junto a la aldea de Kumistavi, a pocos minutos en coche de Tskaltubo y a unos 20 km al noroeste de Kutaisi, se encuentra el Monumento Natural Cueva de Prometeo. Con una valoración de 4.6★ (13,898 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: 'El Monumento Natural Cueva de Prometeo se encuentra junto a la aldea de Kumistavi, a pocos minutos en coche de Tskaltubo y a unos 20 km al noroeste de Kutaisi. Solo se accede con visita guiada: durante aproximadamente una hora se recorren senderos iluminados y escaleras entre estalactitas, estalagmitas y grandes salas bañadas por luces LED de colores. Abre a las 10am y cierra a las 6pm en primavera y verano y a las 5pm en otoño e invierno. Conviene apuntarse a las primeras visitas del día para adelantarse a los grupos que llegan en autocar.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: La cueva abre de 10am a 6pm en primavera y verano y de 10am a 5pm en otoño e invierno. Si tiene previsto visitarla un lunes, confirme antes de salir que la cueva estará abierta. Llegar a la hora de apertura es la mejor forma de adelantarse a los grupos organizados.
   - q: ¿Se puede hacer un paseo en barca dentro de la cueva?
-    a: Al final del recorrido se ofrece un paseo opcional en barca por el río subterráneo. Depende del nivel del agua y de la temporada, y se vende aparte, así que pregunte en la taquilla al llegar.
+    a: Al final del recorrido se ofrece un paseo opcional en barca por el río subterráneo. Funciona de primavera a otoño si el nivel del agua lo permite, y se vende aparte, así que pregunte en la taquilla al llegar.
   - q: ¿Qué ropa conviene llevar?
     a: Lleve una chaqueta ligera, porque la temperatura de la cueva ronda los 14°C durante todo el año, y calzado con buen agarre, ya que los senderos y las escaleras pueden estar mojados. Esa prenda de más se agradece sobre todo en verano, cuando fuera hace calor.
 ---
@@ -24,7 +24,7 @@ Hace apenas diez minutos lo rodeaban huertos de frutales. Ahora el aire es fresc
 
 Arriba quedan los campos de cultivo de Kumistavi, una aldea de las tierras bajas de Imericia próxima a Tskaltubo. Debajo, el agua lleva millones de años horadando la piedra caliza, y a su paso ha dejado una sucesión de cámaras unidas por túneles.
 
-Los espeleólogos descubrieron la cueva en 1984 y en 2012 se abrió al público. La visita solo incluye algunas de sus salas; las demás permanecen en la oscuridad, reservadas a los investigadores.
+Los espeleólogos descubrieron la cueva en 1984 y en 2011 se abrió al público. La visita solo incluye algunas de sus salas; las demás permanecen en la oscuridad, reservadas a los investigadores.
 
 ## Cómo es el recorrido
 
@@ -48,7 +48,7 @@ Conviene conocer el mito antes de entrar. Los guías suelen mencionarlo en la pr
 
 El agua que formó la cueva todavía corre por una parte de ella. Al final del recorrido a pie, un río subterráneo sale del sistema de cuevas, y es posible seguir en barca parte de su curso hacia el exterior.
 
-Este paseo opcional depende del nivel del agua y de la época del año, y se vende aparte de la visita a pie. En lugar de darlo por hecho, pregunte en la taquilla al llegar. Si está en funcionamiento, ofrece una salida más tranquila y pausada que la que se hace caminando.
+Las barcas funcionan de primavera a otoño, y solo si el nivel del agua lo permite. El paseo se vende aparte de la visita a pie. En lugar de darlo por hecho, pregunte en la taquilla al llegar. Si está en funcionamiento, ofrece una salida más tranquila y pausada que la que se hace caminando.
 
 ## Cómo llegar desde Kutaisi y Tskaltubo
 

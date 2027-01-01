@@ -50,7 +50,7 @@ faq:
     a: The Zanabazar Fine Arts Museum and the Mongolian National Modern Art Gallery on Sükhbaatar Square both pair well with it. Do those in the morning and this gallery in the afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A gallery in the eastern district
@@ -63,7 +63,7 @@ It doesn't get many reviews, but most of them are positive. That makes it a smal
 
 Ulaanbaatar has no metro, and traffic on Peace Avenue (Enkh Taivny Örgön Chölöö) is heavy at rush hour. From the centre, the realistic options are:
 
-- **Taxi or ride-hail.** UBCab is the app most visitors use. Show the driver the address in Mongolian, "БЗД 26-р хороо", plus a pinned map location.
+- **Taxi or ride-hail.** UBCab is the app most visitors use. Show the driver the address in Mongolian with the landmark the gallery gives, "БЗД 26-р хороо, Дүнжингарав худалдааны төвийн урд" (in front of the Dunjingarav trade centre), and add a pinned map location.
 - **Bus.** City buses run east along Peace Avenue. You'll need a U Money transit card, and the last stretch is easier on a map app than by asking.
 - **Timing.** Avoid the morning and early-evening commute, when an east–west crossing can take twice as long.
 

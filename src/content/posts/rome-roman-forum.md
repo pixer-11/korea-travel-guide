@@ -59,7 +59,7 @@ faq:
     a: Yes, a single ticket typically covers the Roman Forum, Palatine Hill, and Colosseum with one entry to each within a set validity window. Buy it online ahead of time to skip queues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -75,7 +75,7 @@ Further along, the massive coffered vaults of the Basilica of Maxentius give you
 
 ## Getting there
 
-The closest metro stop is Colosseo on Line B, a two-minute walk from the main entrance near the Arch of Titus. If you're coming from the Capitoline Museums side, use the entrance on Largo della Salara Vecchia, off Via dei Fori Imperiali. A single combined ticket covers the Roman Forum, the Palatine Hill and the Colosseum, with one entry to each over a set period (usually 24 hours). Buying it online in advance saves you the queue at the Colosseum ticket office. The Forum's own entrances are far less congested.
+The closest metro stop is Colosseo on Line B, a two-minute walk from the main entrance near the Arch of Titus. If you're coming from the Capitoline Museums side, use the entrance on Largo della Salara Vecchia, off Via dei Fori Imperiali. A single combined ticket covers the Roman Forum, the Palatine Hill and the Colosseum, with one entry to each over a set period (usually 24 hours). Buying it online in advance saves you the queue at the Colosseum ticket office. The Forum's own entrances are far less congested, but they have no ticket office, so arrive with your ticket.
 
 ## When to go
 

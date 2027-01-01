@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: xi-an-xi-an-daxuexi-alley-mosque
-srcHash: '6f401e6caaa9'
+srcHash: '895c286c74b0'
 title: 'Mezquita del callejón Daxuexi de Xi''an: guía de viaje'
 description: En pleno Barrio Musulmán de Xi'an, la mezquita del callejón Daxuexi ocupa el número 94 de Daxuexi Xiang. Se llega en un breve paseo hacia el oeste desde la Torre del Tambor, saliendo de la calle Oeste (Xi Dajie).
-quickAnswer: En pleno Barrio Musulmán de Xi'an, la mezquita del callejón Daxuexi ocupa el número 94 de Daxuexi Xiang. Se llega en un breve paseo hacia el oeste desde la Torre del Tambor, saliendo de la calle Oeste (Xi Dajie). Sigue en activo como lugar de culto, responde al estilo de los patios tradicionales chinos y recibe muchos menos visitantes que la Gran Mezquita del callejón Huajue. Calcule entre 30 y 45 minutos de visita y vista con recato. Antes de ir, confirme el horario de apertura en la zona.
+quickAnswer: En pleno Barrio Musulmán de Xi'an, la mezquita del callejón Daxuexi ocupa el número 94 de Daxuexi Xiang. Se llega en un breve paseo hacia el oeste desde la Torre del Tambor, saliendo de la calle Oeste (Xi Dajie). Sigue en activo como lugar de culto, responde al estilo de los patios tradicionales chinos y recibe muchos menos visitantes que la Gran Mezquita del callejón Huajue. Calcule entre 30 y 45 minutos de visita y vista con recato. Antes de ir, pregunte en la zona si se admiten visitantes y cuándo.
 faq:
   - q: ¿Dónde se encuentra exactamente la mezquita del callejón Daxuexi de Xi'an?
     a: En el 94 de Da Xue Xi Xiang, en el distrito de Lianhu. Es un estrecho callejón que sale hacia el norte desde la calle Oeste (Xi Dajie), justo al oeste de la Torre del Tambor, en el Barrio Musulmán.
   - q: ¿Cuál es la estación de metro más cercana?
-    a: La de Zhonglou (Torre de la Campana), en la Línea 2. Desde allí hay unos 10 a 15 minutos a pie hacia el oeste, pasando por delante de la Torre del Tambor y siguiendo la calle Oeste.
+    a: La de Guangji Jie, en la Línea 6. Salga por la salida A1, que está en el lado norte de la calle Oeste y está señalizada hacia Daxuexi Xiang.
   - q: ¿En qué se diferencia de la Gran Mezquita del callejón Huajue?
     a: Ambas son mezquitas de patios al estilo chino. La de Daxuexi Xiang, conocida también como Gran Mezquita del Oeste, es más pequeña y mucho más tranquila, y apenas recibe grupos organizados.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -30,7 +30,7 @@ La tradición sitúa su fundación en la dinastía Tang, pero lo que hoy se cons
 
 El callejón parte hacia el norte desde Xi Dajie (calle Oeste), al oeste de la Torre del Tambor, en el distrito de Lianhu.
 
-- **Metro:** Desde la estación de Zhonglou (Torre de la Campana), en la Línea 2, hay que caminar hacia el oeste dejando atrás la Torre del Tambor. El trayecto lleva entre 10 y 15 minutos, aproximadamente.
+- **Metro:** Estación de Guangji Jie, en la Línea 6, salida A1, en el lado norte de la calle Oeste. La salida está señalizada hacia Daxuexi Xiang.
 - **A pie desde las calles gastronómicas:** Beiyuanmen y el resto de la zona de Huimin Jie (calle Musulmana) quedan a pocos minutos hacia el este.
 - **Orientación:** Al conductor basta con enseñarle 大学习巷清真寺 o la dirección completa: 94 Da Xue Xi Xiang.
 

@@ -60,14 +60,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 9am and 10am, right at opening, are consistently the calmest. Weekends stay busy from 10am through closing at 7pm.
   - q: Is the Royal Palace of Turin closed any day of the week?
-    a: Yes, it's closed all day Wednesday. Every other day it runs 9am to 7pm.
+    a: Yes, it's closed all day Wednesday. Every other day it runs 9am to 7pm, with last entry at 6pm. In the week of 4 to 10 January 2027 it closes on Thursday 7 January instead.
   - q: How do I get to the Royal Palace of Turin without a car?
-    a: Walk about 20 minutes from Porta Nuova station up Via Roma, or take tram 13 or 15 to Piazza Castello. Tram 4 stops on the other side of the palace, at Duomo - Musei Reali.
+    a: Walk about 20 minutes from Porta Nuova station up Via Roma, or take tram 4, which stops on the other side of the palace, at Duomo - Musei Reali.
   - q: What's nearby that I can combine with the visit?
     a: The Cathedral of San Giovanni Battista (Shroud of Turin chapel) and the Museo Egizio are both within a short walk of Piazzetta Reale.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -76,7 +76,7 @@ The Royal Palace of Turin was the seat of the House of Savoy for over two centur
 
 ## Getting there
 
-The palace stands on Piazzetta Reale, right where Turin's grid of arcaded streets opens onto Piazza Castello. It's a flat walk of about 20 minutes from Porta Nuova up Via Roma. Trams 13 and 15 stop at Piazza Castello, and tram 4 stops behind the palace, at Duomo - Musei Reali.
+The palace stands on Piazzetta Reale, right where Turin's grid of arcaded streets opens onto Piazza Castello. It's a flat walk of about 20 minutes from Porta Nuova up Via Roma. Tram 4 stops behind the palace, at Duomo - Musei Reali.
 
 There's no dedicated visitor parking at the palace itself. Leave the car in one of the paid garages near Piazza Castello and walk in.
 
@@ -90,11 +90,11 @@ The Palatine Gate and the Cathedral of San Giovanni Battista, home to the Shroud
 
 ## When to go
 
-The palace is open 9am to 7pm every day except Wednesday, when it's closed entirely. Plan around that closure before you build a Turin itinerary.
+The palace is open 9am to 7pm every day except Wednesday, when it's closed entirely. Last entry is at 6pm. Plan around that closure before you build a Turin itinerary. In the week of 4 to 10 January 2027 the closing day is Thursday 7 January, and the palace opens on Wednesday 6 January.
 
 Weekday mornings between 9am and 10am are consistently the quietest stretch, right after opening. Weekends run busy the entire day, from 10am until closing at 7pm, so if you can only come on a Saturday or Sunday, arrive right at 9am to get ahead of the crowd.
 
-Late spring and early autumn bring mild weather that makes the Royal Gardens worth lingering in after the interior visit.
+Late spring and early autumn bring mild weather that makes the Royal Gardens worth lingering in after the interior visit. In winter (late October to late March) the gardens close at 5pm.
 
 ## How to visit like a local
 

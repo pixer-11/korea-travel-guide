@@ -90,7 +90,7 @@ itinerary:
           transit: true
       - slug: okinawa-southeast-botanical-gardens
         slot: afternoon
-        why: After the morning up north, this inland tropical garden of lakes, orchid houses and animal encounters makes for an easy afternoon stop.
+        why: After the morning up north, this inland tropical garden of lakes, palms and animal encounters makes for an easy afternoon stop.
         dwellMin: 150
         walkToNext:
           km: 10.9

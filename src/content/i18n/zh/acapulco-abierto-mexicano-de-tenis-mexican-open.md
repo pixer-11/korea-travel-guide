@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: acapulco-abierto-mexicano-de-tenis-mexican-open
-srcHash: '3a23b002a2bf'
+srcHash: 'd34eff97f4c7'
 title: 墨西哥网球公开赛（Abierto Mexicano de Tenis）：赛期、门票与场馆（阿卡普尔科）
 description: 2027年墨西哥网球公开赛（Abierto Mexicano de Tenis）日程为2月20日至27日，比赛场馆为阿卡普尔科的Arena GNP Seguros。
 quickAnswer: 2027年墨西哥网球公开赛（Abierto Mexicano de Tenis）日程为2月20日至27日，比赛场馆为阿卡普尔科的Arena GNP Seguros。这项ATP 500赛事迎来第34届，也是最后一届。卫冕冠军弗拉维奥·科博利（Flavio Cobolli）和世界前十的本·谢尔顿（Ben Shelton）均在参赛名单之列。赛事日期、每日赛程和购票链接由主办方Mextenis在赛事官方渠道发布。
@@ -82,4 +82,4 @@ faq:
 - **雷沃尔卡德罗海滩（Playa Revolcadero）**：沿钻石区延伸的长滩，海浪开阔，离赛场不远。
 - **皮耶德拉奎斯塔（Pie de la Cuesta）**：城西北的一条沙滩，一边是潟湖，一边是大洋，以日落闻名。
 
-本地必尝的是玉米肉汤（pozole），而周四正是格雷罗州的“玉米肉汤日”。城中各家家常小馆用大碗盛汤，另配牛至、辣椒、小萝卜和青柠。赛事期间的周四，看夜场前先来一碗绿色玉米肉汤，是阿卡普尔科犒劳自己的固定仪式。
+本地必尝的是玉米肉汤（pozole），而周四正是格雷罗州的“玉米肉汤日”。城中各家家常小馆用大碗盛汤，另配牛至、辣椒、小萝卜和青柠。赛事期间的周四，看夜场前先来一碗绿色玉米肉汤，是阿卡普尔科犒劳自己的固定仪式。截至2027年1月，英国政府的旅行建议为非必要不前往阿卡普尔科所在的格雷罗州。

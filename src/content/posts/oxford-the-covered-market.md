@@ -83,7 +83,7 @@ faq:
     a: Carfax Tower is next to the High Street entrance. Jesus College and Turl Street are just north, and the Radcliffe Camera is about five minutes' walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 galleryAddedOn: '2026-11-01'
 ---
 
@@ -93,7 +93,7 @@ The Covered Market has traded since the 1770s. It opened in 1774 to clear the bu
 
 Step in from the High Street and the noise of buses drops away. You'll see shopfronts with painted signs, crates of produce out front and meat on display in the butchers' windows. Cafés mix with grocers, florists, clothing boutiques and gift shops. Most units are small, so the people serving you are usually standing just across the counter.
 
-## Finding the four doors
+## Finding the doors
 
 The market has several entrances, and they matter because the place is a maze. Coming from Carfax Tower, use the High Street arches. From Cornmarket, cut down Market Street to the address, Market St, OX1 3DZ.
 
@@ -118,7 +118,7 @@ Plenty of visitors graze instead of sitting down for a meal. Buy coffee at one c
 
 The doors open at 8am Monday to Saturday and at 10am on Sunday. Closing is 5:30pm Monday to Wednesday and 5pm on Sunday. Thursday to Saturday it stays open until 10pm. Each trader keeps their own hours inside those times, so check before making a special trip for one shop.
 
-This is a very popular market, so plan around the crowds. On weekdays it's calmest from 8am to 10am and again from 5pm to 6pm, though from Monday to Wednesday the market closes at 5:30pm. Monday to Wednesday that second window is short, because the market shuts at 5:30pm.
+This is a very popular market, so plan around the crowds. On weekdays it's calmest from 8am to 10am and again from 5pm to 6pm. From Monday to Wednesday that second window is short, because the market shuts at 5:30pm.
 
 Weekends are harder. Try not to arrive between 11am and 6pm, when the avenues fill shoulder to shoulder. On Saturday the quiet slots are 8am–11am and 9pm–10pm. On Sunday the quiet window starts when the doors open at 10am.
 

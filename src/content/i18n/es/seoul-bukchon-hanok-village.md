@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seoul-bukchon-hanok-village
-srcHash: '3e6bdefde686'
+srcHash: '4cbb8c684d6d'
 title: 'Aldea Hanok de Bukchon (Bukchon Hanok Village): guía de viaje de Seúl (4,4★)'
 description: 'La Aldea Hanok de Bukchon (Bukchon Hanok Village) es un barrio de casas tradicionales hanok de madera situado en una ladera entre los palacios Gyeongbokgung y Changdeokgung: se recorre a pie por sus vistas de tejados de tejas, no por una atracción concreta con entrada. 4,4★ (24.955 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Aldea Hanok de Bukchon (Bukchon Hanok Village) es un barrio de casas tradicionales hanok de madera situado en una ladera entre los palacios Gyeongbokgung y Changdeokgung: se recorre a pie por sus vistas de tejados de tejas, no por una atracción concreta con entrada. Ve entre las 10 y las 11 de la mañana, cuando los callejones están más tranquilos. Hacia el mediodía de los fines de semana, los puntos fotográficos más populares se convierten en un lento desfile de grupos turísticos. Los callejones con mayor concentración de viviendas, alrededor de Bukchon-ro 11-gil, forman una Zona Roja a la que los visitantes solo pueden acceder de 10 de la mañana a 5 de la tarde. Reserva entre 1,5 y 2 horas, lleva zapatos planos por las cuestas empinadas y habla en voz baja: en estas casas todavía vive gente.'
 faq:
   - q: ¿Cómo llego a la Aldea Hanok de Bukchon en metro?
-    a: Toma la Línea 3 hasta la estación de Anguk (Salida 2) o hasta la estación de Gyeongbokgung (Salida 5), y luego camina unos 10-15 minutos cuesta arriba hasta la aldea.
+    a: Toma la Línea 3 hasta la estación de Anguk (Salida 3) o hasta la estación de Gyeongbokgung (Salida 5), y luego camina unos 10-15 minutos cuesta arriba hasta la aldea.
   - q: ¿Hay que pagar entrada?
     a: No, caminar por las calles de Bukchon es gratis; solo pagas si entras a alguna atracción específica de pago, como los programas del centro cultural, una tienda de alquiler de hanbok o una casa de té.
   - q: ¿Cuál es el mejor momento para ir sin aglomeraciones?
@@ -24,19 +24,19 @@ Sales de la cuadrícula moderna del distrito de Jongno (Jongno District) y de re
 
 Esto es Bukchon, "aldea del norte", situada en la hondonada entre el Palacio Gyeongbokgung y el Palacio Changdeokgung, en tierras habitadas desde la fundación de la dinastía Joseon en el siglo XIV.
 
-Los hanok que ves no son reconstrucciones de museo: la mayoría se construyeron en los años 1920-1930 como la versión urbana compacta de la casa con patio que usaba la aristocracia, y buena parte siguen siendo viviendas privadas hoy en día.
+Los hanok que ves no son reconstrucciones de museo: la mayoría fueron construidos en los años 1920-1930 por promotores inmobiliarios como una versión urbana compacta de la casa con patio, y buena parte siguen siendo viviendas privadas hoy en día.
 
 ## Qué es lo que realmente estás viendo
 
 No hay una entrada única ni una taquilla: Bukchon es un barrio residencial habitado, y los "sitios de interés" son el propio paisaje urbano. El nombre que casi todos los visitantes buscan es Bukchon-ro 11-gil, un callejón empinado y muy fotogénico donde los tejados se apilan en capas contra el horizonte; es la imagen que aparece en todas las postales de Seúl.
 
-Cerca de allí, el Centro Cultural Tradicional de Bukchon ocupa un hanok restaurado y ofrece contexto sobre cómo se distribuían realmente estas casas, con sus suelos calefactados ondol y sus patios orientados hacia el interior.
+Cerca de allí, el Centro Cultural Tradicional de Bukchon ocupa un hanok restaurado y ofrece contexto sobre cómo se distribuían realmente estas casas, con sus suelos calefactados ondol y sus patios orientados hacia el interior. El centro cierra los lunes.
 
 A poca distancia caminando, pequeños talleres permiten probarse hanbok, y varias casas de té y estudios de cerámica funcionan en casas reconvertidas; busca los carteles pintados a mano en lugar de letreros de neón.
 
 ## Cómo llegar
 
-La aldea se encuentra entre dos paradas de metro, y cualquiera de las dos funciona: la estación de Anguk, en la Línea 3, Salida 2, te deja más cerca del centro cultural y de los callejones más concurridos del norte; la estación de Gyeongbokgung, en la Línea 3, Salida 5, te sitúa más cerca del lado del palacio, útil si vas a combinar ambos en una sola salida.
+La aldea se encuentra entre dos paradas de metro, y cualquiera de las dos funciona: la estación de Anguk, en la Línea 3, Salida 3, te deja más cerca del centro cultural y de los callejones más concurridos del norte; la estación de Gyeongbokgung, en la Línea 3, Salida 5, te sitúa más cerca del lado del palacio, útil si vas a combinar ambos en una sola salida.
 
 Desde cualquiera de las dos salidas hay unos 10-15 minutos de caminata cuesta arriba. Como el terreno sube en varios tramos, usa calzado con buen agarre: algunas de las "calles" son en realidad callejones con escalones.
 

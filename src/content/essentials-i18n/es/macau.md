@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau
-srcHash: 6edb698a19a1
+srcHash: 33a6db430acd
 title: 'Macao: información esencial para viajar (visado, transporte y más)'
 description: 'Lo que debe saber antes de viajar a Macao: visado y entrada actualizados, cómo moverse, dinero, mejor época para visitar y números de emergencia, con fuentes oficiales.'
 ---
@@ -54,7 +54,7 @@ Tenga en cuenta dos picos de afluencia incluso en la temporada "buena": el Año 
 
 ## Emergencias y seguridad
 
-Para cualquier emergencia policial, de incendios o ambulancia, marque el **999**. El número de teléfono de los servicios de emergencia —Policía, Bomberos y Ambulancia— es el 999 para todas las líneas telefónicas; además, también se puede marcar el 110 (principalmente para turistas de China continental) y el 112 (principalmente para turistas del extranjero), aunque ambas llamadas se redirigen a la central del 999. Para delitos graves, se utiliza el 993 para denuncias ante la Policía Judicial, que se encarga de delincuencia organizada, delitos de juego, homicidios y tráfico de drogas.
+Para cualquier emergencia policial, de incendios o ambulancia, marque el **999**. El 999 funciona en todas las líneas telefónicas; además, también se puede marcar el 110 (principalmente para turistas de China continental) y el 112 (principalmente para turistas del extranjero), aunque ambas llamadas se redirigen a la central del 999. Para delitos graves, se utiliza el 993 para denuncias ante la Policía Judicial, que se encarga de delincuencia organizada, delitos de juego, homicidios y tráfico de drogas.
 
 Macao se considera en general un destino seguro para los visitantes, con servicios médicos de emergencia eficientes, aunque la atención médica no es gratuita para los turistas. El principal hospital público, el Centro Hospitalar Conde de São Januário, ofrece atención de urgencias las 24 horas, y se puede contactar en el +853 2831 3731. Se recomienda encarecidamente contratar un seguro de viaje, ya que la factura se le cobrará directamente a usted. La Oficina de Turismo del Gobierno de Macao también gestiona una línea de atención turística disponible las 24 horas en el +853 2833 3000, con atención en cantonés, mandarín, inglés, portugués y japonés. El prefijo telefónico internacional de Macao es **+853**.
 
@@ -65,6 +65,6 @@ Notas prácticas de seguridad: el carterismo es poco frecuente, pero conviene vi
 - [Servicios de Inmigración de Macao, Cuerpo de Policía de Seguridad Pública (normas de visado/entrada)](https://www.fsm.gov.mo/psp/eng/psp_imm_info.html)
 - [Portal del Gobierno de la RAE de Macao, servicios de entrada/salida y visado](https://www.gov.mo/en/services/ps-1474/ps-1474b/)
 - [Oficina de Turismo del Gobierno de Macao (información esencial de viaje oficial, requisitos de entrada)](https://www.macaotourism.gov.mo/en/)
-- [Dirección de Servicios para os Assuntos de Tráfego de Macao, DSAT (autobuses, tren ligero, tarifas)](https://www.dsat.gov.mo/)
+- [Dirección de Servicios para Asuntos de Tráfico de Macao, DSAT (autobuses, tren ligero, tarifas)](https://www.dsat.gov.mo/)
 - [Servicio de Aduanas de Macao (normas de declaración de divisas)](https://www.customs.gov.mo/)
 - [Oficina de Turismo del Gobierno de Macao, preguntas frecuentes sobre gestión de crisis turísticas y seguridad en los viajes](https://www.dst.gov.mo/en/tourism-crisis-management/tourism-crisis-management-faqs/visa.html)

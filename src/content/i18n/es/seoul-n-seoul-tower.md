@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-n-seoul-tower
-srcHash: 'ee03cc797762'
+srcHash: '879836612d03'
 title: 'Torre N Seoul: Guía de viaje (4,5★)'
 description: La Torre N Seoul se alza sobre el monte Namsan, en el distrito de Yongsan (Seúl), a la que se llega en teleférico o por sendero de senderismo desde Myeong-dong. 4,5★ (69.416 reseñas). El mirador cierra por reforma de enero a marzo de 2027.
 quickAnswer: La Torre N Seoul se alza sobre el monte Namsan, en el distrito de Yongsan (Seúl), y se puede llegar en teleférico o por un sendero de senderismo desde Myeong-dong. El mirador, la plaza y la quinta planta cierran por reforma de enero a marzo de 2027 y la reapertura está prevista para abril; los restaurantes y cafés de las plantas 1 a 4 siguen abiertos. Con el mirador abierto, los días laborables son los más tranquilos durante toda la jornada; los fines de semana se llena entre las 11:00 y las 21:00, así que conviene ir justo al abrir o después de las 21:00.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuáles son los horarios de apertura?
     a: El mirador cierra por reforma de enero a marzo de 2027 y la reapertura está prevista para abril. Antes de la reforma abría de 10:00 a 22:30 de lunes a viernes, y de 10:00 a 23:00 los sábados y domingos; conviene consultar el nuevo horario en la web de la torre.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Con el mirador abierto, la mayoría de los visitantes pasa entre 60 y 90 minutos; conviene sumar tiempo extra si se va a comer en el restaurante giratorio. Mientras dure el cierre, basta con contar la subida y una comida o un café en las plantas 1 a 4.
+    a: Con el mirador abierto, la mayoría de los visitantes pasa entre 60 y 90 minutos. Mientras dure el cierre, basta con contar la subida y una comida o un café en las plantas 1 a 4.
   - q: ¿Qué hay cerca si se llega temprano?
     a: El Parque Namsan rodea la base de la torre con senderos y tramos de la antigua muralla de la dinastía Joseon, ideales para pasar el rato antes de que abra la torre.
 ---
@@ -28,7 +28,7 @@ Terminada en julio de 1975, la torre es anterior a la mayoría de los edificios 
 
 ## Qué hay realmente allí arriba
 
-El principal atractivo es el mirador, acristalado y envuelto alrededor de la parte superior de la torre, que ofrece vistas de 360 grados sobre el río Han y la trama urbana que se extiende abajo. Encima del mirador hay un restaurante giratorio que rota tan despacio que una comida completa dura exactamente una vuelta. El mirador, la plaza al pie de la torre y la quinta planta cierran por reforma de enero a marzo de 2027, con la reapertura prevista para abril; los restaurantes y cafés de las plantas 1 a 4 siguen abiertos.
+El principal atractivo es el mirador, acristalado y envuelto alrededor de la parte superior de la torre, que ofrece vistas de 360 grados sobre el río Han y la trama urbana que se extiende abajo. El mirador, la plaza al pie de la torre y la quinta planta cierran por reforma de enero a marzo de 2027, con la reapertura prevista para abril; los restaurantes y cafés de las plantas 1 a 4 siguen abiertos.
 
 La terraza situada debajo de la torre se hizo famosa por sus vallas cubiertas de miles de candados colocados por parejas. Por seguridad y para proteger el entorno, la empresa gestora está retirando los candados de las zonas que administra y prepara otra forma de dejar un recuerdo, así que es mejor no llevar ninguno.
 
@@ -50,8 +50,7 @@ Llegar justo a la apertura de las 10:00 un día laborable es la manera más segu
 El teleférico y el mirador tienen entradas distintas. Las del teleférico solo se venden en su propia estación.
 
 - El teleférico funciona todos los días de 10:00 a 23:00, aunque el viento fuerte o el mal tiempo pueden detenerlo
-- La entrada al mirador es independiente de la del restaurante, que requiere su propia reserva
 - El autobús gratuito entre la salida 1 de la estación de Myeong-dong y el teleférico sale cada 30 minutos, de 12:00 a 20:30
 - El Parque Namsan, en la base, tiene senderos que merece la pena recorrer durante una hora si se llega temprano y la torre todavía no ha abierto
 
-Conviene revisar el horario vigente antes de subir en un día festivo, ya que en esas fechas el horario puede cambiar. Con el mirador abierto, la mayoría de los visitantes pasa entre 60 y 90 minutos en total: suficiente para las vistas y las fotos, sin contar una comida en el restaurante.
+Conviene revisar el horario vigente antes de subir en un día festivo, ya que en esas fechas el horario puede cambiar. Con el mirador abierto, la mayoría de los visitantes pasa entre 60 y 90 minutos en total: suficiente para las vistas y las fotos.

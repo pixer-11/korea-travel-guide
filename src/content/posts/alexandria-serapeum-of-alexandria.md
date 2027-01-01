@@ -62,7 +62,7 @@ faq:
     a: The Catacombs of Kom El Shoqafa are a short walk away. The Roman Amphitheatre at Kom El Dikka and the Graeco-Roman Museum are a quick ride north toward downtown.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A column with the wrong name
@@ -96,7 +96,7 @@ Unofficial guides tend to wait near the entrance and fall into step beside you. 
 
 A few habits that make the visit smoother:
 
-- **Carry Egyptian pounds in small notes.** Don't count on a card reader at the gate.
+- **Carry Egyptian pounds in small notes.** Bring a bank card too, since Alexandria's self-service ticket machines take cards only.
 - **Baksheesh is normal** if a custodian unlocks a gallery or poses you for a photo. Small change is fine, and it's always optional.
 - **Check what the ticket covers.** Photography rules are posted at the ticket office, and phones are generally fine.
 - **Dress for a modest city.** Covered shoulders and knees fit in easily in Karmouz.

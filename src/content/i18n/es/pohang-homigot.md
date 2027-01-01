@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: pohang-homigot
-srcHash: '90f5b6de1dfb'
+srcHash: '2b751091e487'
 title: 'Homigot: Guía de viaje de Pohang'
 description: 'Homigot, en el extremo más oriental de la península coreana, en Nam-gu, Pohang, es famoso por la "Mano de la Armonía": un par de manos de bronce, una que emerge del mar y otra que se alza en la plaza sobre ella.'
-quickAnswer: 'Homigot, en el extremo más oriental de la península coreana, en Nam-gu, Pohang, es famoso por la "Mano de la Armonía" —un par de manos de bronce idénticas, una que emerge del mar y otra que se alza en la plaza sobre ella— y por ofrecer, posiblemente, la mejor vista de amanecer de Corea. Reserva entre 1,5 y 2 horas: observa cómo el sol asoma sobre el horizonte junto a la mano marina, y luego recorre la plaza, el museo del faro y los puestos callejeros de calamar ahumado. Es una excursión sencilla de medio día desde el centro de Pohang en coche o taxi, ideal al amanecer o a última hora de la tarde, mejor que al mediodía.'
+quickAnswer: 'Homigot, en el extremo más oriental de la península coreana, en Nam-gu, Pohang, es famoso por la "Mano de la Armonía" —un par de manos de bronce idénticas, una que emerge del mar y otra que se alza en la plaza sobre ella— y por ofrecer, posiblemente, la mejor vista de amanecer de Corea. Reserva entre 1,5 y 2 horas: observa cómo el sol asoma sobre el horizonte junto a la mano marina, y luego recorre la plaza y los puestos callejeros de calamar ahumado (el museo del faro abre a las 9:00). Es una excursión sencilla de medio día desde el centro de Pohang en coche o taxi, ideal al amanecer o a última hora de la tarde, mejor que al mediodía.'
 faq:
   - q: ¿Cómo llego a Homigot desde Pohang sin coche?
-    a: Toma un taxi (unos 40–50 minutos desde el centro de Pohang) o un autobús urbano local desde la zona de la terminal de autobuses de Pohang. Los autobuses circulan con menor frecuencia por la madrugada y por la noche, así que revisa los horarios la tarde anterior si vas a por el amanecer.
+    a: Toma un taxi (unos 40–50 minutos desde el centro de Pohang) o el autobús urbano 9000 desde la estación de Pohang o la terminal de autobuses exprés. Los autobuses circulan con menor frecuencia por la madrugada y por la noche, así que revisa los horarios la tarde anterior si vas a por el amanecer.
   - q: ¿A qué hora debo llegar para ver el amanecer?
     a: Procura estar en la plaza entre 30 y 40 minutos antes de la hora oficial del amanecer, para encontrar un buen sitio cerca del agua y ver cómo cambia el color del cielo. La hora del amanecer varía según la temporada, así que comprueba el horario actual antes de ir.
   - q: ¿Hay que pagar entrada?
-    a: La plaza de Homigot y las esculturas de las manos son de acceso libre y gratuito. El pequeño museo del faro puede tener una entrada modesta propia, que conviene confirmar in situ, ya que puede cambiar.
+    a: La plaza de Homigot y las esculturas de las manos son de acceso libre y gratuito. El Museo Nacional del Faro (National Lighthouse Museum) también es gratuito. Cierra los lunes (o el siguiente día hábil si el lunes es festivo), así como en Seollal y Chuseok.
   - q: ¿Cuánto tiempo debería dedicar a Homigot?
-    a: 'Calcula entre 1,5 y 2 horas en total: tiempo para el amanecer en la plaza, un paseo hasta el faro y su museo, y una parada en los puestos de aperitivos de marisco a lo largo del paseo marítimo.'
+    a: 'Calcula entre 1,5 y 2 horas en total: tiempo para el amanecer en la plaza, un paseo hasta el faro y una parada en los puestos de aperitivos de marisco a lo largo del paseo marítimo. El museo abre a las 9:00, así que reserva tiempo extra si quieres entrar.'
   - q: ¿Homigot está muy concurrido?
     a: Atrae a un público fiel (valoración de 4,4 con más de 400 reseñas), pero no está abarrotado salvo el día de Año Nuevo, cuando se reúnen grandes multitudes para ver el primer amanecer del año; una mañana cualquiera aquí sigue sintiéndose tranquila.
 ---
@@ -26,15 +26,15 @@ El resultado es el "Sangsaengui Son" —la Mano de la Armonía—, un par de man
 
 ## Cómo llegar
 
-Homigot se encuentra en Homigot-myeon, Nam-gu, en una península que se adentra hacia el este desde la ciudad de Pohang. No hay conexión directa en tren ni en metro: es un destino al que se llega en coche, taxi o autobús interurbano. Desde el centro de Pohang (cerca de la estación del KTX o del casco antiguo en torno al mercado de Jukdo, Jukdo Market), un taxi tarda entre 40 y 50 minutos aproximadamente, según el tráfico.
+Homigot se encuentra en Homigot-myeon, Nam-gu, en una península que se adentra hacia el este desde la ciudad de Pohang. No hay conexión directa en tren ni en metro: es un destino al que se llega en coche, taxi o autobús urbano. Desde el centro de Pohang (cerca de la estación del KTX o del casco antiguo en torno al mercado de Jukdo, Jukdo Market), un taxi tarda entre 40 y 50 minutos aproximadamente, según el tráfico.
 
-Los autobuses urbanos locales salen hacia Homigot desde la zona de la terminal de autobuses de Pohang, aunque los horarios se reducen a primera y última hora del día, algo importante si vas a por el amanecer: conviene revisar los horarios de autobús vigentes la noche anterior en lugar de confiar en que la primera salida sea lo bastante temprana.
+El autobús urbano 9000 sale hacia Homigot desde la estación de Pohang y la terminal de autobuses exprés, aunque los horarios se reducen a primera y última hora del día, algo importante si vas a por el amanecer: conviene revisar los horarios de autobús vigentes la noche anterior en lugar de confiar en que la primera salida sea lo bastante temprana.
 
 Si vas en coche, hay una zona de aparcamiento pavimentada justo junto a la plaza, y la carretera costera hasta la punta es en sí misma pintoresca, ya que discurre junto a pueblos de pescadores y rompeolas.
 
 ## Qué ver una vez allí
 
-La plaza en sí gira en torno a la escultura de la mano en tierra, flanqueada por una instalación de llama eterna y una hilera de marcadores de piedra. Camina por el paseo entablado hacia el agua y conseguirás el ángulo de foto clásico: ambas manos en un mismo encuadre con el sol saliendo entre ellas. El faro de Homigot (Homigot Lighthouse), una ayuda a la navegación en funcionamiento con un pequeño museo marítimo anexo, se encuentra a pocos minutos a pie de la plaza y ofrece contexto sobre la historia pesquera de la península y el papel del propio faro guiando a los barcos por este tramo del mar del Este.
+La plaza en sí gira en torno a la escultura de la mano en tierra, flanqueada por una instalación de llama eterna y una hilera de marcadores de piedra. Camina por el paseo entablado hacia el agua y conseguirás el ángulo de foto clásico: ambas manos en un mismo encuadre con el sol saliendo entre ellas. El faro de Homigot (Homigot Lighthouse), una ayuda a la navegación en funcionamiento, se encuentra a pocos minutos a pie de la plaza, junto al Museo Nacional del Faro (National Lighthouse Museum), que muestra cómo los faros y otras ayudas a la navegación han guiado a los barcos (cierra los lunes).
 
 A lo largo del paseo marítimo, varios puestos venden calamar asado y seco, junto con otros aperitivos de marisco; el humo que se eleva de las parrillas forma parte de la mañana en Homigot tanto como el propio amanecer. Reserva entre 20 y 30 minutos para la plaza y las manos, otros 20 a 30 para el faro y el museo, y deja tiempo simplemente para sentarte en el muro frente al mar y contemplarlo: en realidad, ese es el verdadero sentido del lugar.
 

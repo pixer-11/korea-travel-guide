@@ -57,14 +57,14 @@ faq:
     a: Yes, they're a two-minute walk apart and combo tickets are widely used by visitors doing both in one day, saving a separate ticket line.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-The first room does the work of convincing you. You walk in through a darkened corridor and the ceiling above you turns into a river of glass, hundreds of blown-glass shapes in amber, cobalt, and blood-orange, backlit so the whole thing glows like something underwater. It's disorienting in a good way. You crane your neck, you slow down, and you realize the rest of the museum is going to ask the same thing of you the whole way through.
+The Persian Ceiling does the work of convincing you. You walk into the fourth gallery and the ceiling above you turns into a river of glass, hundreds of blown-glass shapes in amber, cobalt, and blood-orange, backlit so the whole thing glows like something underwater. It's disorienting in a good way. You crane your neck, you slow down, and you realize the rest of the museum is going to ask the same thing of you the whole way through.
 
 ## Why go
 
-Dale Chihuly is arguably the most famous glass artist alive, and this is the closest thing to a definitive collection of his work, built specifically for this site at Seattle Center in 2012. You move through a sequence of galleries, each with a different color palette and family of forms, from ceiling installations of twisting Persians to a room of night-blooming glass "flowers" lit like a garden after dark. Then you step out into the outdoor Garden, where glass sculptures are planted among real ferns, Japanese maples and grasses.
+Dale Chihuly is arguably the most famous glass artist alive, and this is the closest thing to a definitive collection of his work, built specifically for this site at Seattle Center in 2012. You move through a sequence of galleries, each with a different color palette and family of forms, including ceiling installations of twisting Persians and a room of night-blooming glass "flowers" lit like a garden after dark. Then you step out into the outdoor Garden, where glass sculptures are planted among real ferns, Japanese maples and grasses.
 
 The centerpiece inside the Glasshouse is a 30-metre (100-foot) suspended glass sculpture, its curved pieces forming a technicolor tangle, with the Space Needle framed directly behind it. That view alone is the photo people fly here for.
 
@@ -76,7 +76,7 @@ If you drive, there's paid parking in the Seattle Center garages nearby, but wee
 
 ## What to see
 
-Don't rush the indoor Glasshouse, a 12-metre-tall (40-foot) glass-and-steel structure with that long sculpture overhead in reds and yellows. It can close for private events while the rest stays open, so check before you go. It's the building's architectural centerpiece and the natural light through it changes the color of the glass depending on the hour. Inside, look for the Sealife Room and the Mille Fiori ("thousand flowers") installation, a sprawling indoor garden entirely made of glass.
+Don't rush the indoor Glasshouse, a 12-metre-tall (40-foot) glass-and-steel structure with that long sculpture overhead in reds and yellows. It can close for private events while the rest stays open, so check before you go. It's the building's architectural centerpiece and the natural light through it changes the color of the glass depending on the hour. In the galleries before it, look for the Sealife Room and the Mille Fiori ("thousand flowers") installation, a sprawling indoor garden entirely made of glass.
 
 Give yourself at least 60–90 minutes for the indoor galleries alone, then another 20–30 minutes to walk the outdoor Garden slowly. It rewards a second and third lap as the light shifts.
 

@@ -38,7 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 40
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## A last week of tennis by the Pacific
 
@@ -104,4 +104,4 @@ There is a resort town on the other side of the matches. Many visitors spend the
 - **Playa Revolcadero:** the long, open-surf beach along Diamante, close to the tournament area.
 - **Pie de la Cuesta:** a strip of sand northwest of town, known for sunsets over the lagoon side and the open ocean.
 
-Pozole is the local dish to try, and Thursday is pozole day in Guerrero. Fondas around town serve it in big bowls with oregano, chile, radish and lime on the side. On a tournament Thursday, a bowl of green pozole before a night session is a well-earned Acapulco ritual.
+Pozole is the local dish to try, and Thursday is pozole day in Guerrero. Fondas around town serve it in big bowls with oregano, chile, radish and lime on the side. On a tournament Thursday, a bowl of green pozole before a night session is a well-earned Acapulco ritual. As of January 2027 the UK government's travel advice counselled against all but essential travel to the state of Guerrero, Acapulco included.

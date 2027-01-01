@@ -1,7 +1,7 @@
 {
   "countries": {
     "Argentina": {
-      "srcHash": "98df03ae8f3c",
+      "srcHash": "066cf6f6741e",
       "en": {
         "summary": [
           {
@@ -108,7 +108,7 @@
               "text": "Foreign-card payments at VAT-registered hotels can be exempt from the 21% VAT that applies to cash."
             },
             {
-              "title": "ATMs have low limits and fees",
+              "title": "Low ATM limits, plus fees",
               "text": "Expect low per-transaction withdrawal caps and noticeable fees, so use a no-foreign-transaction-fee card plus a modest cash reserve."
             }
           ]
@@ -290,7 +290,7 @@
               "text": "부가세 등록 호텔에서 해외 카드로 결제하면 현금에 적용되는 21% 부가세가 면제될 수 있습니다."
             },
             {
-              "title": "ATM 인출 한도와 수수료 낮음",
+              "title": "ATM은 한도가 낮고 수수료가 붙음",
               "text": "거래당 인출 한도가 낮고 수수료가 눈에 띄므로, 해외 거래 수수료가 없는 카드와 약간의 현금을 함께 준비하세요."
             }
           ]
@@ -654,7 +654,7 @@
               "text": "Los pagos con tarjeta extranjera en hoteles registrados para IVA pueden estar exentos del 21% de IVA que se aplica al efectivo."
             },
             {
-              "title": "Los cajeros tienen límites y comisiones bajos",
+              "title": "Cajeros: límites bajos y con comisiones",
               "text": "Espera topes de extracción bajos por transacción y comisiones notables, así que usa una tarjeta sin comisión por transacciones extranjeras más una reserva modesta de efectivo."
             }
           ]
@@ -836,7 +836,7 @@
               "text": "在已注册增值税的酒店使用外国卡支付，可能免除适用于现金支付的21%增值税。"
             },
             {
-              "title": "ATM取款限额和手续费较高",
+              "title": "ATM取款限额低且收手续费",
               "text": "每次取款限额较低且手续费明显，建议使用无境外交易手续费的卡，并携带少量现金备用。"
             }
           ]
@@ -914,7 +914,7 @@
       }
     },
     "Australia": {
-      "srcHash": "8de7ab8eda0d",
+      "srcHash": "9d88c44e5534",
       "en": {
         "summary": [
           {
@@ -986,7 +986,7 @@
             {
               "city": "Melbourne",
               "card": "myki",
-              "contactless": "soon"
+              "contactless": "yes"
             },
             {
               "city": "Brisbane",
@@ -1157,7 +1157,7 @@
             "key": "money"
           },
           {
-            "title": "어깨 시즌이 최적",
+            "title": "준성수기가 최적",
             "sub": "남부 도시는 3월~5월, 9월~11월이 좋음",
             "key": "season"
           },
@@ -1215,7 +1215,7 @@
             {
               "city": "멜버른",
               "card": "myki",
-              "contactless": "soon"
+              "contactless": "yes"
             },
             {
               "city": "브리즈번",
@@ -1257,7 +1257,7 @@
           "tips": [
             {
               "title": "카드 수수료 금지",
-              "text": "2026년 10월 1일부터 체크카드, 선불카드, 신용카드에 대한 수수료 부과가 금지되며, 2027년 1월부터 전면 시행됩니다."
+              "text": "2026년 10월 1일부터 체크카드, 선불카드, 신용카드에 대한 수수료 부과가 금지되었으며, 2027년 1월 현재 전면 시행 중입니다."
             },
             {
               "title": "ATM이 환전소보다 유리",
@@ -1386,7 +1386,7 @@
             "key": "money"
           },
           {
-            "title": "狭間の季節がベスト",
+            "title": "ショルダーシーズンがベスト",
             "sub": "南部都市は3月〜5月と9月〜11月がおすすめ",
             "key": "season"
           },
@@ -1444,7 +1444,7 @@
             {
               "city": "メルボルン",
               "card": "myki",
-              "contactless": "soon"
+              "contactless": "yes"
             },
             {
               "city": "ブリスベン",
@@ -1486,7 +1486,7 @@
           "tips": [
             {
               "title": "カード手数料禁止",
-              "text": "2026年10月1日より、デビットカード、プリペイドカード、クレジットカードへのサーチャージが禁止され、2027年1月には完全施行されます。"
+              "text": "2026年10月1日より、デビットカード、プリペイドカード、クレジットカードへのサーチャージが禁止され、2027年1月時点で完全に施行されています。"
             },
             {
               "title": "ATMの方が両替所よりお得",
@@ -1673,7 +1673,7 @@
             {
               "city": "Melbourne",
               "card": "myki",
-              "contactless": "soon"
+              "contactless": "yes"
             },
             {
               "city": "Brisbane",
@@ -1715,7 +1715,7 @@
           "tips": [
             {
               "title": "Recargos por tarjeta prohibidos",
-              "text": "Desde el 1 de octubre de 2026 las empresas ya no podrán aplicar recargos en tarjetas de débito, prepago y crédito; plenamente vigente desde enero de 2027."
+              "text": "Desde el 1 de octubre de 2026 las empresas ya no pueden aplicar recargos en tarjetas de débito, prepago y crédito; plenamente vigente desde enero de 2027."
             },
             {
               "title": "Los cajeros automáticos superan a las casas de cambio",
@@ -1902,7 +1902,7 @@
             {
               "city": "墨尔本",
               "card": "myki",
-              "contactless": "soon"
+              "contactless": "yes"
             },
             {
               "city": "布里斯班",
@@ -1944,7 +1944,7 @@
           "tips": [
             {
               "title": "刷卡附加费被禁止",
-              "text": "自2026年10月1日起，商家不得再对借记卡、预付卡和信用卡收取附加费；自2027年1月起全面实施。"
+              "text": "自2026年10月1日起，商家不得再对借记卡、预付卡和信用卡收取附加费；截至2027年1月已全面实施。"
             },
             {
               "title": "ATM优于兑换店",
@@ -2062,7 +2062,7 @@
       }
     },
     "Cambodia": {
-      "srcHash": "d9c042e99c9e",
+      "srcHash": "333d739c71a5",
       "en": {
         "summary": [
           {
@@ -2358,7 +2358,7 @@
             }
           ],
           "chips": [
-            "112은 연결되지 않을 수 있음",
+            "112는 연결되지 않을 수 있음",
             "범죄 신고는 관광경찰 이용",
             "경찰 신고서는 무료여야 함",
             "대사관 연락처를 항상 준비하세요"
@@ -2577,7 +2577,7 @@
             },
             {
               "title": "Se requiere tarjeta de llegada electrónica",
-              "text": "Todos los que llegan por avión deben enviar la tarjeta gratuita de llegada electrónica hasta siete días antes de la llegada."
+              "text": "Todos los que llegan por avión deben enviar la tarjeta gratuita de llegada electrónica dentro de los siete días previos a la llegada."
             }
           ]
         },
@@ -2820,7 +2820,7 @@
       }
     },
     "Canada": {
-      "srcHash": "6639f90726dc",
+      "srcHash": "add2a5d81df9",
       "en": {
         "summary": [
           {
@@ -3008,7 +3008,7 @@
           },
           {
             "title": "6월~9월이 최적",
-            "sub": "5월과 9월 어깨철이 가장 무난",
+            "sub": "5월과 9월 준성수기가 가장 무난",
             "key": "season"
           },
           {
@@ -3181,7 +3181,7 @@
           },
           {
             "title": "6月から9月がベスト",
-            "sub": "狭間期の5月と9月が最も過ごしやすい",
+            "sub": "ショルダーシーズンの5月と9月が最も過ごしやすい",
             "key": "season"
           },
           {
@@ -3319,7 +3319,7 @@
             {
               "number": "988",
               "label": "自殺危機ホットライン",
-              "note": ""
+              "note": "カナダ全土で24時間、電話もテキストも無料"
             },
             {
               "number": "311",
@@ -3688,7 +3688,7 @@
       }
     },
     "China": {
-      "srcHash": "25e04b512a2f",
+      "srcHash": "9a9d55a3d0c3",
       "en": {
         "summary": [
           {
@@ -3880,7 +3880,7 @@
               "who": "러시아, 영국, 미국 등 57개국, 일반 여권과 후속 항공권 소지자",
               "cost": "",
               "stay": "10일 이내",
-              "note": "왕복이 아닌 다른 국가/지역으로 계속 이동해야 함; 24개 성의 65개 지정 항구"
+              "note": "왕복이 아닌 다른 국가/지역으로 계속 이동해야 함; 24개 성의 65개 지정 출입국 지점"
             }
           ],
           "warnings": [
@@ -4451,7 +4451,7 @@
       }
     },
     "Egypt": {
-      "srcHash": "1ca41babf6a0",
+      "srcHash": "5a8dcd120071",
       "en": {
         "summary": [
           {
@@ -4657,13 +4657,829 @@
           ]
         }
       },
-      "ko": null,
-      "ja": null,
-      "es": null,
-      "zh": null
+      "ko": {
+        "summary": [
+          {
+            "title": "전자비자 또는 도착비자",
+            "sub": "2027년 1월 1일 요금 인상, 공식 포털에서 확인",
+            "key": "entry"
+          },
+          {
+            "title": "이집트 파운드 휴대",
+            "sub": "호텔, 식당, 슈퍼마켓 밖에서는 현금 위주",
+            "key": "money"
+          },
+          {
+            "title": "10월~4월이 최적",
+            "sub": "낮은 따뜻하고 저녁은 선선, 여름은 40°C+",
+            "key": "season"
+          },
+          {
+            "title": "Uber, Careem과 지하철",
+            "sub": "지점 간 이동은 앱, 카이로 횡단은 지하철이 가장 빠름",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "전자비자(단수 관광)",
+              "code": "",
+              "who": "영국, 미국, 캐나다, 호주, 뉴질랜드, 일본, EU를 포함한 대부분의 국적",
+              "cost": "US$30(2026년 12월 하순 기준)",
+              "stay": "",
+              "note": "여행 최소 7일 전 온라인 신청, 2027년 1월 법령에 따라 요금이 바뀌었을 수 있음"
+            },
+            {
+              "name": "전자비자(복수 관광)",
+              "code": "",
+              "who": "영국, 미국, 캐나다, 호주, 뉴질랜드, 일본, EU를 포함한 대부분의 국적",
+              "cost": "US$65(2026년 12월 하순 기준)",
+              "stay": "",
+              "note": "여행 최소 7일 전 온라인 신청, 2027년 1월 법령에 따라 요금이 바뀌었을 수 있음"
+            },
+            {
+              "name": "도착비자(종이 스티커)",
+              "code": "",
+              "who": "다수 국적 가능, 전자비자 대상 목록과 동일",
+              "cost": "2027년 1월 1일부터 US$33",
+              "stay": "단수 입국 최장 30일",
+              "note": "현금만 가능, 입국심사 전 은행 창구에서 구매, US$30에서 인상"
+            },
+            {
+              "name": "디지털 도착비자",
+              "code": "",
+              "who": "다수 국적 가능, 전자비자 대상 목록과 동일",
+              "cost": "2027년 1월 1일부터 US$39",
+              "stay": "단수 입국 최장 30일",
+              "note": "카드 결제만 가능, 카이로 국제공항과 기타 주요 입국장에서 발급, $36에서 인상"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "비공식 비자 대행",
+              "text": "무료이거나 저렴한 정부 서비스에 추가 요금을 받는 비공식 \"비자 대행\" 사이트는 피하십시오."
+            },
+            {
+              "title": "현금 신고 규정",
+              "text": "입국과 출국 시 US$10,000를 초과하는 현금은 신고해야 하며, 이집트 지폐는 5,000 EGP를 넘게 반입하거나 반출할 수 없습니다."
+            },
+            {
+              "title": "잦은 요금 변동",
+              "text": "요금, 대상 국적, 처리 기간은 별다른 예고 없이 바뀌므로 모든 수치는 특정 시점 기준으로만 보십시오."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "카이로 지하철 요금",
+              "text": "거리제: EGP 10(최대 9개 역), 12(최대 16개), 15(최대 23개), 20(최대 39개), 2026년 3월 27일부터 적용."
+            },
+            {
+              "title": "공항행 지하철 없음",
+              "text": "3호선은 북동쪽 멀리까지 이어지지만 카이로 공항 전에 끊기며, 연결은 아직 계획 단계입니다."
+            },
+            {
+              "title": "기차표는 직접 구매",
+              "text": "외국인 방문객은 대체로 도시 간 열차표를 역이나 여행사를 통해 예매하는 것이 가장 간편합니다."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "은행 ATM 이용",
+              "text": "CIB, HSBC, National Bank of Egypt 또는 Banque Misr를 이용하고, 기기의 환산이 아닌 파운드 청구를 선택하십시오."
+            },
+            {
+              "title": "대부분 현금",
+              "text": "카드는 호텔, 괜찮은 식당, 슈퍼마켓, 국영 매표소에서 사용 가능하며 택시, 시장, 배, 카페, 팁은 현금 위주입니다."
+            },
+            {
+              "title": "소액권 준비",
+              "text": "지폐는 5, 10, 20, 50, 100, 200 EGP가 있으며, 팁과 시장 노점용 소액권을 챙기십시오."
+            },
+            {
+              "title": "박시시(팁) 관행",
+              "text": "팁은 가이드, 호텔 직원, 식당 서비스 등 일상 거래에서 통상적이고 당연하게 여겨집니다."
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "일반 여행",
+              "sub": "가장 쾌적한 시기",
+              "best": [
+                10,
+                11,
+                12,
+                1,
+                2,
+                3,
+                4
+              ],
+              "busy": [],
+              "avoid": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "label": "날씨·인파·가격 균형 최적",
+              "sub": "준성수기 주간",
+              "best": [
+                10,
+                11,
+                1,
+                2
+              ],
+              "busy": [
+                12
+              ],
+              "avoid": []
+            },
+            {
+              "label": "아부심벨",
+              "sub": "날씨가 쾌적한 시기",
+              "best": [
+                10,
+                11,
+                12,
+                1,
+                2,
+                3
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            1,
+            2,
+            3,
+            4,
+            10,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "통합 긴급 신고전화",
+              "note": "모든 긴급 서비스로 연결, 주요 도시 밖에서는 통화 가능 지역이 고르지 않을 수 있음"
+            },
+            {
+              "number": "122",
+              "label": "경찰",
+              "note": ""
+            },
+            {
+              "number": "123",
+              "label": "구급차",
+              "note": ""
+            },
+            {
+              "number": "126",
+              "label": "관광경찰",
+              "note": "사기, 도난, 가이드 문제가 있을 때 찾아갈 곳"
+            }
+          ],
+          "chips": [
+            "122, 123, 126 저장",
+            "주요 명소에 관광경찰",
+            "호텔·명소에 금속탐지기",
+            "도시 간 도로에 검문소",
+            "국경·시나이 여행경보 확인"
+          ]
+        }
+      },
+      "ja": {
+        "summary": [
+          {
+            "title": "e-Visaまたは到着ビザ",
+            "sub": "2027年1月1日に料金値上げ、公式ポータルで確認",
+            "key": "entry"
+          },
+          {
+            "title": "エジプトポンドを携帯",
+            "sub": "ホテル、レストラン、スーパー以外は現金が主流",
+            "key": "money"
+          },
+          {
+            "title": "10月～4月がベスト",
+            "sub": "昼は暖かく夕方は涼しい、夏は40°C+",
+            "key": "season"
+          },
+          {
+            "title": "Uber、Careem、地下鉄",
+            "sub": "地点間の移動はアプリ、カイロ横断は地下鉄が最速",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "e-Visa（シングル観光）",
+              "code": "",
+              "who": "英国、米国、カナダ、オーストラリア、ニュージーランド、日本、EUを含む大半の国籍",
+              "cost": "US$30（2026年12月下旬時点）",
+              "stay": "",
+              "note": "渡航の7日以上前にオンライン申請、2027年1月の政令で料金が変わった可能性あり"
+            },
+            {
+              "name": "e-Visa（マルチ観光）",
+              "code": "",
+              "who": "英国、米国、カナダ、オーストラリア、ニュージーランド、日本、EUを含む大半の国籍",
+              "cost": "US$65（2026年12月下旬時点）",
+              "stay": "",
+              "note": "渡航の7日以上前にオンライン申請、2027年1月の政令で料金が変わった可能性あり"
+            },
+            {
+              "name": "到着ビザ（紙のシール）",
+              "code": "",
+              "who": "多くの国籍が対象、e-Visaの対象リストと同じ",
+              "cost": "2027年1月1日からUS$33",
+              "stay": "シングル入国で最長30日",
+              "note": "現金のみ、入国審査前の銀行窓口で購入、US$30から値上げ"
+            },
+            {
+              "name": "デジタル到着ビザ",
+              "code": "",
+              "who": "多くの国籍が対象、e-Visaの対象リストと同じ",
+              "cost": "2027年1月1日からUS$39",
+              "stay": "シングル入国で最長30日",
+              "note": "カード払いのみ、カイロ国際空港などの主要な入国地点で利用可、$36から値上げ"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "非公式のビザ代行",
+              "text": "無料または低料金の政府サービスに上乗せ料金を取る非公式の「ビザ代行」サイトは避けてください。"
+            },
+            {
+              "title": "現金申告の規定",
+              "text": "入国時と出国時にUS$10,000を超える現金は申告が必要で、エジプト紙幣の持ち込み・持ち出しは5,000 EGPまでです。"
+            },
+            {
+              "title": "料金は頻繁に変更",
+              "text": "料金、対象国籍、処理期間は予告なしに変わることが多いため、数字はすべてある時点のものとして扱ってください。"
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "カイロ地下鉄の運賃",
+              "text": "距離制：EGP 10（9駅まで）、12（16駅まで）、15（23駅まで）、20（39駅まで）、2026年3月27日から。"
+            },
+            {
+              "title": "空港への地下鉄はなし",
+              "text": "3号線は北東部の奥まで延びていますが、カイロ空港の手前が終点で、接続はまだ計画段階です。"
+            },
+            {
+              "title": "列車の予約は対面で",
+              "text": "外国人旅行者は一般に、都市間列車の切符は駅か旅行代理店で予約するのが最も簡単です。"
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "銀行のATMを利用",
+              "text": "CIB、HSBC、National Bank of EgyptかBanque Misrを利用し、機械の換算ではなくポンド建ての請求を選んでください。"
+            },
+            {
+              "title": "大半は現金",
+              "text": "カードはホテル、良いレストラン、スーパー、国営のチケット窓口で使え、タクシー、市場、船、カフェ、チップは現金が主流です。"
+            },
+            {
+              "title": "小額紙幣を確保",
+              "text": "紙幣は5、10、20、50、100、200 EGPがあり、チップや市場の屋台用に小額紙幣を持っておきましょう。"
+            },
+            {
+              "title": "バクシーシ（チップ）の習慣",
+              "text": "チップはガイド、ホテルのスタッフ、レストランのサービスなど、日常のやり取りで普通かつ当然とされています。"
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "一般的な旅行",
+              "sub": "最も過ごしやすい時期",
+              "best": [
+                10,
+                11,
+                12,
+                1,
+                2,
+                3,
+                4
+              ],
+              "busy": [],
+              "avoid": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "label": "天候・混雑・価格のバランスが最良",
+              "sub": "ショルダーシーズンの週",
+              "best": [
+                10,
+                11,
+                1,
+                2
+              ],
+              "busy": [
+                12
+              ],
+              "avoid": []
+            },
+            {
+              "label": "アブ・シンベル",
+              "sub": "天候が快適な時期",
+              "best": [
+                10,
+                11,
+                12,
+                1,
+                2,
+                3
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            1,
+            2,
+            3,
+            4,
+            10,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "統合緊急ホットライン",
+              "note": "すべての緊急サービスにつながる、主要都市の外ではつながりにくい場合あり"
+            },
+            {
+              "number": "122",
+              "label": "警察",
+              "note": ""
+            },
+            {
+              "number": "123",
+              "label": "救急車",
+              "note": ""
+            },
+            {
+              "number": "126",
+              "label": "観光警察",
+              "note": "詐欺、盗難、ガイドとのトラブルはこちらへ"
+            }
+          ],
+          "chips": [
+            "122、123、126を保存",
+            "主要な名所に観光警察",
+            "ホテル・名所に金属探知機",
+            "都市間道路に検問所",
+            "国境・シナイの危険情報を確認"
+          ]
+        }
+      },
+      "es": {
+        "summary": [
+          {
+            "title": "E-visa o visado a la llegada",
+            "sub": "Las tarifas subieron el 1 de enero de 2027, confirme en el portal oficial",
+            "key": "entry"
+          },
+          {
+            "title": "Lleve libras egipcias",
+            "sub": "Domina el efectivo fuera de hoteles, restaurantes y supermercados",
+            "key": "money"
+          },
+          {
+            "title": "De octubre a abril, lo mejor",
+            "sub": "Días cálidos, noches frescas; en verano, 40°C+",
+            "key": "season"
+          },
+          {
+            "title": "Uber, Careem y metro",
+            "sub": "Apps para ir de punto a punto, el metro es lo más rápido para cruzar El Cairo",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "E-visa (turista, una entrada)",
+              "code": "",
+              "who": "La mayoría de nacionalidades, incl. Reino Unido, EE. UU., Canadá, Australia, Nueva Zelanda, Japón y la UE",
+              "cost": "US$30 (dato de finales de diciembre de 2026)",
+              "stay": "",
+              "note": "Solicítela en línea al menos 7 días antes de viajar; la tarifa puede haber cambiado con el decreto de enero de 2027"
+            },
+            {
+              "name": "E-visa (turista, entradas múltiples)",
+              "code": "",
+              "who": "La mayoría de nacionalidades, incl. Reino Unido, EE. UU., Canadá, Australia, Nueva Zelanda, Japón y la UE",
+              "cost": "US$65 (dato de finales de diciembre de 2026)",
+              "stay": "",
+              "note": "Solicítela en línea al menos 7 días antes de viajar; la tarifa puede haber cambiado con el decreto de enero de 2027"
+            },
+            {
+              "name": "Visado a la llegada (pegatina de papel)",
+              "code": "",
+              "who": "Muchas nacionalidades pueden optar, la misma lista que para la e-visa",
+              "cost": "US$33 desde el 1 de enero de 2027",
+              "stay": "Hasta 30 días, una entrada",
+              "note": "Solo efectivo, se compra en ventanillas bancarias antes del control de pasaportes; subió desde US$30"
+            },
+            {
+              "name": "Visado digital a la llegada",
+              "code": "",
+              "who": "Muchas nacionalidades pueden optar, la misma lista que para la e-visa",
+              "cost": "US$39 desde el 1 de enero de 2027",
+              "stay": "Hasta 30 días, una entrada",
+              "note": "Solo con tarjeta, disponible en el Aeropuerto Internacional de El Cairo y otros puntos de entrada principales; subió desde $36"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "Gestores de visados no oficiales",
+              "text": "Evite los sitios de \"agentes de visados\" no oficiales que cobran de más por un servicio público gratuito o barato."
+            },
+            {
+              "title": "Declaración de efectivo",
+              "text": "Debe declarar el efectivo que supere US$10,000 a la llegada y a la salida, y no puede entrar ni sacar del país más de 5,000 EGP en billetes egipcios."
+            },
+            {
+              "title": "Las tarifas cambian a menudo",
+              "text": "Las tarifas, las nacionalidades admitidas y los plazos de tramitación cambian sin mucho aviso, así que tome cada cifra solo como un dato puntual."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "Tarifas del metro de El Cairo",
+              "text": "Según la distancia: EGP 10 (hasta 9 estaciones), 12 (hasta 16), 15 (hasta 23), 20 (hasta 39) desde el 27 de marzo de 2026."
+            },
+            {
+              "title": "Sin metro al aeropuerto",
+              "text": "La línea 3 llega muy al noreste, pero se detiene antes del Aeropuerto de El Cairo; el enlace sigue solo proyectado."
+            },
+            {
+              "title": "Reserve el tren en persona",
+              "text": "A los visitantes extranjeros suele resultarles más sencillo reservar los billetes de tren interurbano en la estación o en una agencia de viajes."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "Use cajeros de bancos",
+              "text": "Use CIB, HSBC, National Bank of Egypt o Banque Misr, y elija que le cobren en libras, no con la conversión del cajero."
+            },
+            {
+              "title": "Efectivo para casi todo",
+              "text": "Las tarjetas funcionan en hoteles, buenos restaurantes, supermercados y taquillas estatales; el efectivo manda en taxis, mercados, barcos, cafés y propinas."
+            },
+            {
+              "title": "Guarde billetes pequeños",
+              "text": "Hay billetes de 5, 10, 20, 50, 100 y 200 EGP; guarde los pequeños para propinas y puestos de mercado."
+            },
+            {
+              "title": "Se espera baksheesh (propina)",
+              "text": "La propina es parte normal y esperada de las transacciones diarias con guías, personal de hotel y servicio de restaurante."
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "Viaje en general",
+              "sub": "La época más cómoda",
+              "best": [
+                10,
+                11,
+                12,
+                1,
+                2,
+                3,
+                4
+              ],
+              "busy": [],
+              "avoid": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "label": "Mejor equilibrio entre clima, gente y precio",
+              "sub": "Semanas de temporada media",
+              "best": [
+                10,
+                11,
+                1,
+                2
+              ],
+              "busy": [
+                12
+              ],
+              "avoid": []
+            },
+            {
+              "label": "Abu Simbel",
+              "sub": "Época de clima agradable",
+              "best": [
+                10,
+                11,
+                12,
+                1,
+                2,
+                3
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            1,
+            2,
+            3,
+            4,
+            10,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "Línea única de emergencias",
+              "note": "Conecta con todos los servicios de emergencia; la cobertura puede ser irregular fuera de las grandes ciudades"
+            },
+            {
+              "number": "122",
+              "label": "Policía",
+              "note": ""
+            },
+            {
+              "number": "123",
+              "label": "Ambulancia",
+              "note": ""
+            },
+            {
+              "number": "126",
+              "label": "Policía turística",
+              "note": "Acuda a ella por estafas, robos o problemas con un guía"
+            }
+          ],
+          "chips": [
+            "Guarde 122, 123, 126",
+            "Policía turística en sitios clave",
+            "Detectores de metales en hoteles y sitios",
+            "Controles en carreteras interurbanas",
+            "Revise avisos de frontera y Sinaí"
+          ]
+        }
+      },
+      "zh": {
+        "summary": [
+          {
+            "title": "电子签或落地签",
+            "sub": "2027年1月1日起费用上涨，请以官方门户为准",
+            "key": "entry"
+          },
+          {
+            "title": "携带埃及镑",
+            "sub": "酒店、餐厅、超市以外以现金为主",
+            "key": "money"
+          },
+          {
+            "title": "10月至4月最佳",
+            "sub": "白天温暖、傍晚凉爽；夏季达40°C+",
+            "key": "season"
+          },
+          {
+            "title": "Uber、Careem和地铁",
+            "sub": "点对点用打车应用，横穿开罗地铁最快",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "电子签（单次旅游）",
+              "code": "",
+              "who": "包括英国、美国、加拿大、澳大利亚、新西兰、日本、欧盟在内的大多数国籍",
+              "cost": "US$30（2026年12月下旬数据）",
+              "stay": "",
+              "note": "至少在出行前7天在线申请；费用可能已因2027年1月的法令变动"
+            },
+            {
+              "name": "电子签（多次旅游）",
+              "code": "",
+              "who": "包括英国、美国、加拿大、澳大利亚、新西兰、日本、欧盟在内的大多数国籍",
+              "cost": "US$65（2026年12月下旬数据）",
+              "stay": "",
+              "note": "至少在出行前7天在线申请；费用可能已因2027年1月的法令变动"
+            },
+            {
+              "name": "落地签（纸质贴签）",
+              "code": "",
+              "who": "许多国籍符合条件，与电子签名单相同",
+              "cost": "2027年1月1日起US$33",
+              "stay": "单次入境最长30天",
+              "note": "仅收现金，在护照查验前的银行柜台购买；由US$30上调"
+            },
+            {
+              "name": "数字落地签",
+              "code": "",
+              "who": "许多国籍符合条件，与电子签名单相同",
+              "cost": "2027年1月1日起US$39",
+              "stay": "单次入境最长30天",
+              "note": "仅限刷卡，开罗国际机场及其他主要入境口岸可办；由$36上调"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "非官方签证代办",
+              "text": "避开对免费或低价政府服务加收费用的非官方“签证代办”网站。"
+            },
+            {
+              "title": "现金申报规定",
+              "text": "入境和出境时超过US$10,000的现金必须申报，携带埃及镑纸币出入境不得超过5,000 EGP。"
+            },
+            {
+              "title": "费用经常变动",
+              "text": "费用、适用国籍和办理时间常在没有多少通知的情况下变动，所有数字仅供某一时点参考。"
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "开罗地铁票价",
+              "text": "按距离计价：EGP 10（最多9站）、12（最多16站）、15（最多23站）、20（最多39站），自2026年3月27日起。"
+            },
+            {
+              "title": "机场不通地铁",
+              "text": "3号线远达东北部，但未到开罗机场就止步；连接线仍只在规划中。"
+            },
+            {
+              "title": "火车票当面订",
+              "text": "外国游客通常在车站或通过旅行社订城际火车票最省事。"
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "使用银行ATM",
+              "text": "使用CIB、HSBC、National Bank of Egypt或Banque Misr，并选择以埃及镑扣款，不要用机器的换算。"
+            },
+            {
+              "title": "多数场合用现金",
+              "text": "酒店、好餐厅、超市和国营售票处可刷卡；出租车、市场、船、咖啡馆和小费以现金为主。"
+            },
+            {
+              "title": "备好小面额",
+              "text": "纸币有5、10、20、50、100和200 EGP；留些小面额付小费和在市场摊位使用。"
+            },
+            {
+              "title": "通常要给小费（baksheesh）",
+              "text": "向导、酒店员工和餐厅服务等日常往来中，给小费是正常且被期待的。"
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "一般旅行",
+              "sub": "最舒适的时段",
+              "best": [
+                10,
+                11,
+                12,
+                1,
+                2,
+                3,
+                4
+              ],
+              "busy": [],
+              "avoid": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "label": "天气、人流、价格最均衡",
+              "sub": "平季的几周",
+              "best": [
+                10,
+                11,
+                1,
+                2
+              ],
+              "busy": [
+                12
+              ],
+              "avoid": []
+            },
+            {
+              "label": "阿布辛贝",
+              "sub": "天气宜人的时段",
+              "best": [
+                10,
+                11,
+                12,
+                1,
+                2,
+                3
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            1,
+            2,
+            3,
+            4,
+            10,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "统一紧急热线",
+              "note": "接通所有紧急服务；大城市以外覆盖可能不稳定"
+            },
+            {
+              "number": "122",
+              "label": "警察",
+              "note": ""
+            },
+            {
+              "number": "123",
+              "label": "救护车",
+              "note": ""
+            },
+            {
+              "number": "126",
+              "label": "旅游警察",
+              "note": "遇到诈骗、盗窃或与向导发生问题时找他们"
+            }
+          ],
+          "chips": [
+            "保存122、123、126",
+            "主要景点有旅游警察",
+            "酒店和景点设金属探测器",
+            "城际公路设检查站",
+            "查看边境和西奈的旅行提示"
+          ]
+        }
+      }
     },
     "France": {
-      "srcHash": "f538ba56a216",
+      "srcHash": "b4eb953bb49d",
       "en": {
         "summary": [
           {
@@ -4826,7 +5642,7 @@
             "key": "money"
           },
           {
-            "title": "어깨철이 최적",
+            "title": "봄·가을이 최적",
             "sub": "4월~6월, 9월~10월",
             "key": "season"
           },
@@ -4858,7 +5674,7 @@
           "warnings": [
             {
               "title": "ETIAS 아직 미시행",
-              "text": "ETIAS는 아직 운영되지 않으며, 목표 시행 시기는 2027년 4월~6월로 확정되지 않았습니다."
+              "text": "ETIAS는 아직 운영되지 않으며, 목표 시행 시기는 2027년 4월~6월이지만 확정되지 않았습니다."
             },
             {
               "title": "EES 국경 지연",
@@ -5174,6 +5990,10 @@
             {
               "title": "RoissyBus sustituido",
               "text": "RoissyBus dejó de operar el 28 de febrero de 2026; la nueva línea 9517 conecta Argenteuil, Saint-Denis y el aeropuerto Roissy-Charles de Gaulle."
+            },
+            {
+              "title": "Reserve los trenes con antelación",
+              "text": "Las tarifas del TGV subieron alrededor de un 1,5 % en enero de 2027; reserve en SNCF Connect."
             }
           ]
         },
@@ -5407,7 +6227,7 @@
       }
     },
     "Georgia": {
-      "srcHash": "7c9558538a3d",
+      "srcHash": "c0f4d7d05dc4",
       "en": {
         "summary": [
           {
@@ -5812,7 +6632,7 @@
         "season": {
           "rows": [
             {
-              "label": "春/秋（肩シーズン）",
+              "label": "春/秋（ショルダーシーズン）",
               "sub": "穏やかな15〜25°C、ハイキングや観光、フェスティバル",
               "best": [
                 4,
@@ -6175,7 +6995,7 @@
       }
     },
     "Germany": {
-      "srcHash": "96ef0ec7c4dc",
+      "srcHash": "eb8bc02a1966",
       "en": {
         "summary": [
           {
@@ -6233,7 +7053,7 @@
             },
             {
               "title": "Possible extra EU fee",
-              "text": "The Commission is reportedly studying a possible extra EU-level charge on top of the €90 visa fee, not expected before early 2027."
+              "text": "The Commission is reportedly studying a possible extra EU-level charge on top of the €90 visa fee, with no proposal expected before early 2027."
             }
           ]
         },
@@ -6375,7 +7195,7 @@
             },
             {
               "title": "추가 EU 수수료 가능성",
-              "text": "EU 집행위원회가 €90 비자 수수료에 추가 부담금을 검토 중이라는 보도가 있으며, 2027년 초 이전에는 시행되지 않을 전망입니다."
+              "text": "EU 집행위원회가 €90 비자 수수료에 추가 부담금을 검토 중이라는 보도가 있으며, 2027년 초 이전에는 제안이 나오지 않을 전망입니다."
             }
           ]
         },
@@ -6517,7 +7337,7 @@
             },
             {
               "title": "追加EU手数料の可能性",
-              "text": "欧州委員会は€90のビザ料金に追加のEUレベル料金を検討していると報じられていますが、2027年初頭より前には導入されない見込みです。"
+              "text": "欧州委員会は€90のビザ料金に追加のEUレベル料金を検討していると報じられていますが、2027年初頭より前に提案が示される見込みはありません。"
             }
           ]
         },
@@ -6649,7 +7469,7 @@
               "who": "Ciudadanos exentos de visado, una vez lanzado",
               "cost": "alrededor de €20 (previsto)",
               "stay": "",
-              "note": ""
+              "note": "Lanzamiento previsto en el 2.º trimestre de 2027 (abril-junio); sin fecha exacta; aún no se puede solicitar"
             }
           ],
           "warnings": [
@@ -6659,7 +7479,7 @@
             },
             {
               "title": "Posible tarifa adicional de la UE",
-              "text": "Según informes, la Comisión estudia una posible tarifa adicional a nivel de la UE sobre la tarifa de visado de €90, que no se espera antes de principios de 2027."
+              "text": "Según informes, la Comisión estudia una posible tarifa adicional a nivel de la UE sobre la tarifa de visado de €90, sin que se espere ninguna propuesta antes de principios de 2027."
             }
           ]
         },
@@ -6791,7 +7611,7 @@
               "who": "一旦推出，将适用于免签国民",
               "cost": "预计约€20",
               "stay": "",
-              "note": ""
+              "note": "预计2027年第二季度（4月至6月）启用；具体日期未定，目前尚不能申请"
             }
           ],
           "warnings": [
@@ -6801,7 +7621,7 @@
             },
             {
               "title": "可能增加的欧盟费用",
-              "text": "据报道，欧盟委员会正在研究在€90签证费基础上加收欧盟层面费用的可能性，预计不会早于2027年初实施。"
+              "text": "据报道，欧盟委员会正在研究在€90签证费基础上加收欧盟层面费用的可能性，相关提案预计不会早于2027年初出台。"
             }
           ]
         },
@@ -6888,7 +7708,7 @@
       }
     },
     "Hong Kong": {
-      "srcHash": "6665b17362e7",
+      "srcHash": "0de827711909",
       "en": {
         "summary": [
           {
@@ -6931,12 +7751,12 @@
               "note": ""
             },
             {
-              "name": "BN(O) passport holders",
+              "name": "BN(O) passport (not accepted)",
               "code": "",
-              "who": "British National (Overseas) passport holders",
+              "who": "Holders of British National (Overseas) passports",
               "cost": "",
-              "stay": "90 days",
-              "note": "Shorter than standard British citizens' 180 days"
+              "stay": "",
+              "note": "Hong Kong no longer accepts BN(O) passports for immigration or as ID"
             },
             {
               "name": "Pre-Arrival Registration (PAR)",
@@ -7052,19 +7872,667 @@
           ]
         }
       },
-      "ko": null,
-      "ja": null,
-      "es": null,
-      "zh": null
+      "ko": {
+        "summary": [
+          {
+            "title": "무비자 7~180일",
+            "sub": "기간은 국적에 따라 다름, 영국인은 180일",
+            "key": "entry"
+          },
+          {
+            "title": "HKD, 카드 널리 사용",
+            "sub": "1 USD당 약 7.80 HKD로 고정, 현금 약간 휴대",
+            "key": "money"
+          },
+          {
+            "title": "최적기: 10월~12월",
+            "sub": "따뜻하고 덜 습하며 하늘이 맑음, 태풍 절정기 회피",
+            "key": "season"
+          },
+          {
+            "title": "MTR에서 옥토퍼스 카드",
+            "sub": "MTR, 버스, 트램, 페리, 상점에서 사용 가능",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "영국 여권 소지자",
+              "code": "",
+              "who": "일반 영국 시민",
+              "cost": "",
+              "stay": "180일",
+              "note": "가장 긴 표준 무비자 허용 기간"
+            },
+            {
+              "name": "일반적인 무비자 국적",
+              "code": "",
+              "who": "",
+              "cost": "",
+              "stay": "90일",
+              "note": ""
+            },
+            {
+              "name": "BN(O) 여권(인정하지 않음)",
+              "code": "",
+              "who": "영국 해외시민(BN(O)) 여권 소지자",
+              "cost": "",
+              "stay": "",
+              "note": "홍콩은 BN(O) 여권을 출입국 심사나 신분 확인에 더는 인정하지 않음"
+            },
+            {
+              "name": "입국 전 사전등록(PAR)",
+              "code": "",
+              "who": "",
+              "cost": "무료",
+              "stay": "방문당 최장 14일",
+              "note": "6개월 유효, 복수 방문 가능, 몇 분이면 되고 바로 처리"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "취업·학업 불가",
+              "text": "무비자 방문객은 도착 후 취업, 사업 개시, 학업, 체류 자격 변경을 할 수 없습니다."
+            },
+            {
+              "title": "여권 유효기간 규정",
+              "text": "체류 기간보다 최소 1개월 더 유효한 여권을 소지해야 합니다."
+            },
+            {
+              "title": "입국 확인증 보관",
+              "text": "홍콩은 더 이상 여권에 도장을 찍지 않으므로, 출력된 입국 확인증을 출국 때까지 여권과 함께 보관하십시오."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "공항철도가 가장 빠름",
+              "text": "열차는 공항에서 칭이와 까우룽을 거쳐 홍콩역까지 약 10분 간격으로 운행합니다."
+            },
+            {
+              "title": "택시도 전자결제",
+              "text": "2026년 4월 1일부터 택시는 QR 방식 하나와 비QR 방식 하나를 포함해 최소 두 가지 전자결제 수단을 제공해야 합니다."
+            },
+            {
+              "title": "차량 호출 여전히 가능",
+              "text": "Uber 등 유사 앱은 새 면허 제도가 2027년 8월 전면 시행되기 전까지 실용적인 선택지로 운영됩니다."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "현금 약간 휴대",
+              "text": "모든 노점이나 시장 상인이 카드를 받는 것은 아니므로 현금을 약간 지니는 것이 좋습니다."
+            },
+            {
+              "title": "교통 밖에서도 옥토퍼스",
+              "text": "옥토퍼스 카드는 편의점, 슈퍼마켓, 여러 패스트푸드 체인에서 사용할 수 있습니다."
+            },
+            {
+              "title": "거액 현금 신고",
+              "text": "홍콩 세관은 일정 기준액을 넘는 현금에 대해 여행객에게 신고를 요구할 수 있습니다."
+            },
+            {
+              "title": "은행에 알리기",
+              "text": "해외에서의 비정상적인 카드 사용은 차단으로 이어질 수 있으니 은행에 여행 사실을 알리십시오."
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "겨울",
+              "sub": "더 선선하고 건조하며 예측하기 쉬운 날씨",
+              "best": [
+                11,
+                12,
+                1
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            10,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "999",
+              "label": "경찰, 소방, 구급",
+              "note": "또는 HKSOS 999 안전 앱 이용"
+            },
+            {
+              "number": "112",
+              "label": "모든 휴대전화에서 가능",
+              "note": "999로 연결, 대체로 영어 가능 상담원 응대"
+            },
+            {
+              "number": "992",
+              "label": "장애가 있는 가입자용 문자 신고",
+              "note": ""
+            },
+            {
+              "number": "+852 2527 7177",
+              "label": "경찰 핫라인",
+              "note": "경찰서 위치 확인이나 신고 접수실을 찾을 때"
+            }
+          ],
+          "chips": [
+            "매우 안전, 강력범죄 적음",
+            "천문대 태풍 경보 따르기",
+            "높은 경보 시 야외활동 자제",
+            "여권 분실은 먼저 경찰에 신고",
+            "귀중품 도난 시 카드사에 알리기"
+          ]
+        }
+      },
+      "ja": {
+        "summary": [
+          {
+            "title": "ビザ免除7～180日",
+            "sub": "期間は国籍で異なり、英国人は180日",
+            "key": "entry"
+          },
+          {
+            "title": "HKD、カードが広く使える",
+            "sub": "1 USD＝約7.80 HKDで固定、現金も少し携帯",
+            "key": "money"
+          },
+          {
+            "title": "ベスト：10月～12月",
+            "sub": "暖かく湿度が低めで空が澄む、台風のピークを回避",
+            "key": "season"
+          },
+          {
+            "title": "MTRはオクトパスカード",
+            "sub": "MTR、バス、トラム、フェリー、店舗で利用可",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "英国パスポート所持者",
+              "code": "",
+              "who": "一般の英国市民",
+              "cost": "",
+              "stay": "180日",
+              "note": "標準のビザ免除で最長の滞在枠"
+            },
+            {
+              "name": "一般的なビザ免除の国籍",
+              "code": "",
+              "who": "",
+              "cost": "",
+              "stay": "90日",
+              "note": ""
+            },
+            {
+              "name": "BN(O)パスポート（使用不可）",
+              "code": "",
+              "who": "英国海外市民（BN(O)）パスポート所持者",
+              "cost": "",
+              "stay": "",
+              "note": "香港はBN(O)パスポートを出入境審査や身分証明に認めていません"
+            },
+            {
+              "name": "事前到着登録（PAR）",
+              "code": "",
+              "who": "",
+              "cost": "無料",
+              "stay": "1回の訪問につき最長14日",
+              "note": "6か月有効で複数回訪問可、数分で済み即時処理"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "就労・就学は不可",
+              "text": "ビザ免除の訪問者は、到着後に就職、起業、就学、在留資格の変更はできません。"
+            },
+            {
+              "title": "パスポート有効期限の規定",
+              "text": "滞在期間より少なくとも1か月長く有効なパスポートが必要です。"
+            },
+            {
+              "title": "入境スリップを保管",
+              "text": "香港ではパスポートにスタンプを押さなくなったため、印刷された入境スリップは出境までパスポートと一緒に保管してください。"
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "エアポート・エクスプレスが最速",
+              "text": "列車は空港から青衣と九龍を経由して香港駅まで、約10分間隔で運行しています。"
+            },
+            {
+              "title": "タクシーも電子決済",
+              "text": "2026年4月1日から、タクシーはQR方式と非QR方式を各1つ含む、少なくとも2種類の電子決済手段を提供する義務があります。"
+            },
+            {
+              "title": "配車アプリは引き続き利用可",
+              "text": "Uberなどのアプリは、新しい免許制度が2027年8月に完全施行されるまで、実用的な選択肢として運行しています。"
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "現金も少し携帯",
+              "text": "すべての屋台や市場の店がカードに対応しているわけではないため、現金を少し持つと安心です。"
+            },
+            {
+              "title": "交通以外でもオクトパス",
+              "text": "オクトパスカードはコンビニ、スーパー、多くのファストフードチェーンで使えます。"
+            },
+            {
+              "title": "多額の現金は申告",
+              "text": "香港税関は、定められた基準額を超える現金の申告を旅行者に求めることがあります。"
+            },
+            {
+              "title": "銀行に連絡",
+              "text": "海外での普段と違うカード利用はブロックの原因になるため、旅行することを銀行に伝えてください。"
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "冬",
+              "sub": "涼しく乾燥し、天気が読みやすい",
+              "best": [
+                11,
+                12,
+                1
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            10,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "999",
+              "label": "警察、消防、救急",
+              "note": "またはHKSOS 999安全アプリを利用"
+            },
+            {
+              "number": "112",
+              "label": "どの携帯電話からも利用可",
+              "note": "999に転送、通常は英語対応のオペレーターが応答"
+            },
+            {
+              "number": "992",
+              "label": "障害のある契約者向けSMS通報",
+              "note": ""
+            },
+            {
+              "number": "+852 2527 7177",
+              "label": "警察ホットライン",
+              "note": "警察署の場所の確認や通報受付室を探すとき"
+            }
+          ],
+          "chips": [
+            "とても安全、凶悪犯罪は少ない",
+            "天文台の台風シグナルに従う",
+            "高いシグナル時は屋外活動を避ける",
+            "パスポート紛失はまず警察に届出",
+            "貴重品の盗難はカード会社に連絡"
+          ]
+        }
+      },
+      "es": {
+        "summary": [
+          {
+            "title": "Sin visado de 7 a 180 días",
+            "sub": "La duración depende de la nacionalidad; los británicos tienen 180 días",
+            "key": "entry"
+          },
+          {
+            "title": "HKD, tarjetas muy usadas",
+            "sub": "Vinculado a ~7.80 HKD por 1 USD; lleve algo de efectivo",
+            "key": "money"
+          },
+          {
+            "title": "Mejor: octubre a diciembre",
+            "sub": "Cálido, menos húmedo, cielos más despejados; evita el pico de tifones",
+            "key": "season"
+          },
+          {
+            "title": "Tarjeta Octopus en el MTR",
+            "sub": "Sirve en MTR, autobuses, tranvías, ferris y tiendas",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "Titulares de pasaporte británico",
+              "code": "",
+              "who": "Ciudadanos británicos ordinarios",
+              "cost": "",
+              "stay": "180 días",
+              "note": "El mayor plazo estándar sin visado"
+            },
+            {
+              "name": "Nacionalidades habituales sin visado",
+              "code": "",
+              "who": "",
+              "cost": "",
+              "stay": "90 días",
+              "note": ""
+            },
+            {
+              "name": "Pasaporte BN(O) (no aceptado)",
+              "code": "",
+              "who": "Titulares de pasaporte British National (Overseas)",
+              "cost": "",
+              "stay": "",
+              "note": "Hong Kong ya no acepta los pasaportes BN(O) para el control migratorio ni como identificación"
+            },
+            {
+              "name": "Registro previo a la llegada (PAR)",
+              "code": "",
+              "who": "",
+              "cost": "Gratis",
+              "stay": "Hasta 14 días por visita",
+              "note": "Válido 6 meses, varias visitas; lleva minutos y se tramita al momento"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "Sin empleo ni estudios",
+              "text": "Los visitantes sin visado no pueden trabajar, abrir un negocio, estudiar ni cambiar de estatus migratorio tras la llegada."
+            },
+            {
+              "title": "Validez del pasaporte",
+              "text": "Debe tener un pasaporte válido al menos un mes más allá de su estancia."
+            },
+            {
+              "title": "Guarde el resguardo de entrada",
+              "text": "Hong Kong ya no sella los pasaportes, así que guarde el resguardo impreso de entrada con su pasaporte hasta la salida."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "Airport Express, lo más rápido",
+              "text": "Los trenes salen aproximadamente cada 10 minutos del aeropuerto, vía Tsing Yi y Kowloon, hasta la estación Hong Kong."
+            },
+            {
+              "title": "Los taxis ya aceptan pago electrónico",
+              "text": "Desde el 1 de abril de 2026, los taxis deben ofrecer al menos dos métodos de pago electrónico, uno con QR y otro sin QR."
+            },
+            {
+              "title": "Las apps de transporte siguen útiles",
+              "text": "Uber y apps similares funcionan como opción práctica hasta que el nuevo régimen de licencias entre plenamente en vigor en agosto de 2027."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "Lleve algo de efectivo",
+              "text": "No todos los puestos o vendedores de mercado aceptan tarjeta, así que conviene llevar algo de efectivo."
+            },
+            {
+              "title": "Octopus más allá del transporte",
+              "text": "La tarjeta Octopus sirve en tiendas de conveniencia, supermercados y muchas cadenas de comida rápida."
+            },
+            {
+              "title": "Declare grandes sumas en efectivo",
+              "text": "La Aduana de Hong Kong puede exigir a los viajeros que declaren el efectivo que supere un umbral fijado."
+            },
+            {
+              "title": "Avise a su banco",
+              "text": "Informe a su banco de que viaja, ya que un uso inusual de la tarjeta en el extranjero puede provocar un bloqueo."
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "Invierno",
+              "sub": "Clima más fresco, seco y previsible",
+              "best": [
+                11,
+                12,
+                1
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            10,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "999",
+              "label": "Policía, bomberos, ambulancia",
+              "note": "O use la app de seguridad HKSOS 999"
+            },
+            {
+              "number": "112",
+              "label": "Funciona desde cualquier móvil",
+              "note": "Redirige al 999; normalmente hay operadores que hablan inglés"
+            },
+            {
+              "number": "992",
+              "label": "Acceso por SMS para abonados con discapacidad",
+              "note": ""
+            },
+            {
+              "number": "+852 2527 7177",
+              "label": "Línea de la policía",
+              "note": "Para ubicar comisarías o encontrar una sala de denuncias"
+            }
+          ],
+          "chips": [
+            "Muy seguro, poco delito violento",
+            "Siga las señales de tifón del Observatorio",
+            "Evite el exterior con señal alta",
+            "Denuncie primero el pasaporte perdido",
+            "Avise a sus tarjetas si le roban"
+          ]
+        }
+      },
+      "zh": {
+        "summary": [
+          {
+            "title": "免签7至180天",
+            "sub": "期限视国籍而定；英国公民180天",
+            "key": "entry"
+          },
+          {
+            "title": "HKD，刷卡普遍",
+            "sub": "联系汇率约7.80 HKD兑1 USD；带些现金",
+            "key": "money"
+          },
+          {
+            "title": "最佳：10月至12月",
+            "sub": "温暖、湿度较低、天空更晴朗；避开台风高峰",
+            "key": "season"
+          },
+          {
+            "title": "MTR用八达通",
+            "sub": "可用于MTR、巴士、电车、渡轮和商店",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "英国护照持有人",
+              "code": "",
+              "who": "一般英国公民",
+              "cost": "",
+              "stay": "180天",
+              "note": "标准免签中最长的停留期"
+            },
+            {
+              "name": "常见免签国籍",
+              "code": "",
+              "who": "",
+              "cost": "",
+              "stay": "90天",
+              "note": ""
+            },
+            {
+              "name": "BN(O)护照（不获承认）",
+              "code": "",
+              "who": "英国国民（海外）护照持有人",
+              "cost": "",
+              "stay": "",
+              "note": "香港不再承认BN(O)护照用于出入境或身份证明"
+            },
+            {
+              "name": "预办入境登记（PAR）",
+              "code": "",
+              "who": "",
+              "cost": "免费",
+              "stay": "每次访问最长14天",
+              "note": "有效期6个月，可多次访问；几分钟即可完成，即时处理"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "不得就业或就读",
+              "text": "免签访客抵达后不得受雇、开办业务、就读或更改入境身份。"
+            },
+            {
+              "title": "护照有效期规定",
+              "text": "所持护照有效期应比停留期至少多一个月。"
+            },
+            {
+              "title": "保管好入境标签",
+              "text": "香港已不再在护照上盖章，请将打印的入境标签与护照一起保管至离境。"
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "机场快线最快",
+              "text": "列车从机场经青衣、九龙开往香港站，约每10分钟一班。"
+            },
+            {
+              "title": "出租车现可电子支付",
+              "text": "自2026年4月1日起，出租车须提供至少两种电子支付方式，其中一种为QR方式、一种为非QR方式。"
+            },
+            {
+              "title": "网约车仍可使用",
+              "text": "在新的发牌制度于2027年8月全面实施前，Uber及类似应用仍作为实用选择运营。"
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "带些现金",
+              "text": "并非所有摊位或市场商贩都收卡，带些现金较稳妥。"
+            },
+            {
+              "title": "八达通不止搭车",
+              "text": "八达通可在便利店、超市和许多快餐连锁店使用。"
+            },
+            {
+              "title": "大额现金须申报",
+              "text": "香港海关可要求旅客申报超过规定限额的现金。"
+            },
+            {
+              "title": "告知银行",
+              "text": "异常的境外刷卡可能导致卡被冻结，请告知银行你在旅行。"
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "冬季",
+              "sub": "天气较凉爽、干燥、更稳定",
+              "best": [
+                11,
+                12,
+                1
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            10,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "999",
+              "label": "警察、消防、救护车",
+              "note": "或使用HKSOS 999安全应用"
+            },
+            {
+              "number": "112",
+              "label": "任何手机均可拨打",
+              "note": "转接至999；通常有讲英语的接线员"
+            },
+            {
+              "number": "992",
+              "label": "供残障用户使用的短信求助",
+              "note": ""
+            },
+            {
+              "number": "+852 2527 7177",
+              "label": "警务热线",
+              "note": "查询警署位置或寻找报案室"
+            }
+          ],
+          "chips": [
+            "十分安全，暴力犯罪少",
+            "留意天文台台风信号",
+            "高级别信号时避免户外活动",
+            "护照遗失先报警",
+            "贵重物品被盗应通知发卡机构"
+          ]
+        }
+      }
     },
     "India": {
-      "srcHash": "e4777ddeb212",
+      "srcHash": "0a0a0d967d04",
       "en": {
         "summary": [
           {
             "key": "entry",
             "title": "e-Visa plus e-Arrival Card",
-            "sub": "e-Visa + e-Arrival Card in the 72 hours before arrival"
+            "sub": "Apply for the e-Visa ahead; e-Arrival Card within 72 hours before arrival"
           },
           {
             "key": "money",
@@ -7232,7 +8700,7 @@
         "summary": [
           {
             "title": "전자비자 + 전자입국카드",
-            "sub": "입국 72시간 전 이내에 전자비자 + 전자입국카드 작성",
+            "sub": "전자비자는 미리 신청, 전자입국카드는 입국 전 72시간 이내",
             "key": "entry"
           },
           {
@@ -7401,7 +8869,7 @@
         "summary": [
           {
             "title": "eビザ + eアライバルカード",
-            "sub": "到着72時間前以内にeビザ + eアライバルカードを取得",
+            "sub": "eビザは事前に申請、eアライバルカードは到着前72時間以内",
             "key": "entry"
           },
           {
@@ -7570,7 +9038,7 @@
         "summary": [
           {
             "title": "e-Visa más tarjeta e-Arrival",
-            "sub": "e-Visa + tarjeta e-Arrival dentro de las 72 horas previas a la llegada",
+            "sub": "e-Visa con antelación; tarjeta e-Arrival en las 72 horas previas a la llegada",
             "key": "entry"
           },
           {
@@ -7739,7 +9207,7 @@
         "summary": [
           {
             "title": "电子签证+电子入境卡",
-            "sub": "在抵达前72小时内办理电子签证+电子入境卡",
+            "sub": "电子签证提前申请；电子入境卡在抵达前72小时内提交",
             "key": "entry"
           },
           {
@@ -7906,7 +9374,7 @@
       }
     },
     "Indonesia": {
-      "srcHash": "6048c63410dd",
+      "srcHash": "0cce19604345",
       "en": {
         "summary": [
           {
@@ -7917,7 +9385,7 @@
           {
             "key": "money",
             "title": "Cash still rules",
-            "sub": "Use bank ATMs; pay card bills in rupiah"
+            "sub": "Use bank ATMs; choose rupiah when paying by card"
           },
           {
             "key": "season",
@@ -7969,7 +9437,7 @@
           "tips": [
             {
               "title": "MRT contactless tap-in",
-              "text": "Foreign visitors can tap in with a Visa or Mastercard to ride the MRT, launched at Bundaran HI Station in July 2026."
+              "text": "Foreign visitors can tap in with a Visa or Mastercard to ride the MRT; the contactless system launched at Bundaran HI Station in July 2026."
             },
             {
               "title": "MRT doesn't reach Old Town",
@@ -8058,7 +9526,7 @@
           },
           {
             "title": "현금이 여전히 중요",
-            "sub": "은행 ATM 이용, 카드 대금은 루피아로 결제",
+            "sub": "은행 ATM 이용, 카드 결제는 루피아로 선택",
             "key": "money"
           },
           {
@@ -8111,7 +9579,7 @@
           "tips": [
             {
               "title": "MRT 비접촉식 탭인",
-              "text": "외국인 방문객은 Visa 또는 Mastercard로 탭하여 2026년 7월 Bundaran HI 역에서 개통된 MRT를 이용할 수 있습니다."
+              "text": "외국인 방문객은 Visa 또는 Mastercard로 탭하여 MRT를 이용할 수 있습니다. 이 비접촉 결제는 2026년 7월 Bundaran HI 역에서 시작되었습니다."
             },
             {
               "title": "MRT는 구시가지까지 가지 않음",
@@ -8147,7 +9615,7 @@
         "season": {
           "rows": [
             {
-              "label": "어깨철(준성수기)",
+              "label": "중간 시즌(준성수기)",
               "sub": "날씨가 괜찮고 인파가 적음",
               "best": [
                 4,
@@ -8253,7 +9721,7 @@
           "tips": [
             {
               "title": "MRTの非接触タップイン",
-              "text": "外国人旅行者はVisaまたはMastercardでタップして、2026年7月にBundaran HI駅で開通したMRTに乗車できます。"
+              "text": "外国人旅行者はVisaまたはMastercardのタッチでMRTに乗車できます。この非接触決済は2026年7月にBundaran HI駅で始まりました。"
             },
             {
               "title": "MRTは旧市街まで届かない",
@@ -8289,7 +9757,7 @@
         "season": {
           "rows": [
             {
-              "label": "肩のシーズン（端境期）",
+              "label": "ショルダーシーズン（端境期）",
               "sub": "天候は良好で混雑も少なめ",
               "best": [
                 4,
@@ -8342,7 +9810,7 @@
           },
           {
             "title": "El efectivo sigue siendo el rey",
-            "sub": "Usa cajeros bancarios; paga las facturas de la tarjeta en rupias",
+            "sub": "Usa cajeros bancarios; elige rupias al pagar con tarjeta",
             "key": "money"
           },
           {
@@ -8395,7 +9863,7 @@
           "tips": [
             {
               "title": "Acceso sin contacto al MRT",
-              "text": "Los visitantes extranjeros pueden usar una tarjeta Visa o Mastercard para acceder al MRT, inaugurado en la estación Bundaran HI en julio de 2026."
+              "text": "Los visitantes extranjeros pueden usar una tarjeta Visa o Mastercard para acceder al MRT; el sistema sin contacto se lanzó en la estación Bundaran HI en julio de 2026."
             },
             {
               "title": "El MRT no llega al casco antiguo",
@@ -8484,7 +9952,7 @@
           },
           {
             "title": "现金仍是王道",
-            "sub": "使用银行ATM；用印尼盾支付卡费",
+            "sub": "使用银行ATM；刷卡时选择以印尼盾结算",
             "key": "money"
           },
           {
@@ -8537,7 +10005,7 @@
           "tips": [
             {
               "title": "MRT非接触式刷卡进站",
-              "text": "外国游客可使用Visa或Mastercard刷卡乘坐2026年7月在Bundaran HI站开通的MRT。"
+              "text": "外国游客可使用Visa或Mastercard刷卡乘坐MRT；该非接触式支付系统于2026年7月在Bundaran HI站启用。"
             },
             {
               "title": "MRT不直达老城区",
@@ -8619,7 +10087,7 @@
       }
     },
     "Italy": {
-      "srcHash": "3d2d7dd9c638",
+      "srcHash": "02c4a4f65101",
       "en": {
         "summary": [
           {
@@ -8664,7 +10132,7 @@
             {
               "name": "ETIAS",
               "code": "",
-              "who": "Non-EU nationals not yet required (not live)",
+              "who": "Not yet required of anyone (system not live)",
               "cost": "Roughly €20 fee",
               "stay": "Valid multiple entries over three years",
               "note": "Target launch Q2 2027 (Apr-Jun); not yet confirmed, do not apply yet"
@@ -8789,7 +10257,7 @@
             "key": "money"
           },
           {
-            "title": "어깨철이 최적",
+            "title": "준성수기가 최적",
             "sub": "4-5월과 9-10월, 15-22°C",
             "key": "season"
           },
@@ -8820,7 +10288,7 @@
             {
               "name": "ETIAS",
               "code": "",
-              "who": "아직 요건이 시행되지 않은 비EU 국적자(미시행)",
+              "who": "아직 누구에게도 필요하지 않음(미시행)",
               "cost": "약 €20의 수수료",
               "stay": "3년간 다회 입국 유효",
               "note": "2027년 2분기(4-6월) 출시 목표; 아직 미확정, 신청하지 말 것"
@@ -8882,7 +10350,7 @@
         "season": {
           "rows": [
             {
-              "label": "어깨철",
+              "label": "준성수기",
               "sub": "쾌적한 기온, 덜 붐비는 인파, 저렴한 가격",
               "best": [
                 4,
@@ -8945,7 +10413,7 @@
             "key": "money"
           },
           {
-            "title": "肩season（閑散期直前）が最適",
+            "title": "春と秋の中間期が最適",
             "sub": "4〜5月と9〜10月、15〜22°C",
             "key": "season"
           },
@@ -8976,7 +10444,7 @@
             {
               "name": "ETIAS",
               "code": "",
-              "who": "まだ義務化されていない非EU国籍者（未稼働）",
+              "who": "現時点では誰にも不要（未稼働）",
               "cost": "おおよそ€20の手数料",
               "stay": "3年間有効、複数回入国可能",
               "note": "2027年第2四半期（4〜6月）導入予定；未確定のため、まだ申請しないこと"
@@ -9038,7 +10506,7 @@
         "season": {
           "rows": [
             {
-              "label": "肩season",
+              "label": "春・秋の中間期",
               "sub": "快適な気温、混雑も少なく、価格も手頃",
               "best": [
                 4,
@@ -9132,10 +10600,10 @@
             {
               "name": "ETIAS",
               "code": "",
-              "who": "Nacionales no comunitarios, aún no exigido (no vigente)",
+              "who": "Aún no se exige a nadie (no vigente)",
               "cost": "Tasa de aproximadamente €20",
               "stay": "Válido para múltiples entradas durante tres años",
-              "note": ""
+              "note": "Lanzamiento previsto en el 2.º trimestre de 2027 (abril-junio); sin confirmar, aún no lo solicite"
             }
           ],
           "warnings": [
@@ -9288,10 +10756,10 @@
             {
               "name": "ETIAS",
               "code": "",
-              "who": "尚未强制要求的非欧盟公民（尚未生效）",
+              "who": "目前对任何人均不强制（尚未生效）",
               "cost": "约€20手续费",
               "stay": "三年内多次入境有效",
-              "note": ""
+              "note": "预计2027年第二季度（4月至6月）启用；尚未确定，请先不要申请"
             }
           ],
           "warnings": [
@@ -9402,7 +10870,7 @@
       }
     },
     "Japan": {
-      "srcHash": "2827dd8934e3",
+      "srcHash": "e95994d8fca5",
       "en": {
         "summary": [
           {
@@ -9591,7 +11059,7 @@
             },
             {
               "title": "출국세 3배 인상",
-              "text": "국제관광여객세가 2026년 7월 1일부터 1,000엔에서 3,000엔으로 3배 인상되며, 항공권 요금에 자동으로 포함됩니다."
+              "text": "국제관광여객세가 2026년 7월 1일부터 1,000엔에서 3,000엔으로 3배 인상되었으며, 항공권 요금에 자동으로 포함됩니다."
             }
           ]
         },
@@ -10020,7 +11488,7 @@
             },
             {
               "title": "出境税上调三倍",
-              "text": "国际旅客税将于2026年7月1日由1,000日元上调至3,000日元，自动计入机票价格。"
+              "text": "国际旅客税已于2026年7月1日由1,000日元上调至3,000日元，自动计入机票价格。"
             }
           ]
         },
@@ -10120,7 +11588,7 @@
       }
     },
     "Kazakhstan": {
-      "srcHash": "91c984b1c066",
+      "srcHash": "a15dc599dc11",
       "en": {
         "summary": [
           {
@@ -10186,7 +11654,7 @@
             },
             {
               "title": "QazETA mandatory 2027",
-              "text": "QazETA launches 1 November 2026 and becomes mandatory on 1 July 2027 for eligible visa-free visitors from 85 countries."
+              "text": "QazETA launch was set for 1 November 2026; it becomes mandatory on 1 July 2027 for eligible visa-free visitors from 85 countries."
             },
             {
               "title": "Migration notification required",
@@ -10378,7 +11846,7 @@
             },
             {
               "title": "QazETA 2027년 의무화",
-              "text": "QazETA는 2026년 11월 1일에 출시되며, 85개국의 무비자 대상 방문객에게 2027년 7월 1일부터 의무화됩니다."
+              "text": "QazETA 출시일은 2026년 11월 1일로 정해졌으며, 85개국의 무비자 대상 방문객에게 2027년 7월 1일부터 의무화됩니다."
             },
             {
               "title": "이주 신고 필요",
@@ -10570,7 +12038,7 @@
             },
             {
               "title": "QazETA、2027年に義務化",
-              "text": "QazETAは2026年11月1日に開始され、85カ国の対象となるビザなし渡航者に対して2027年7月1日から義務化されます。"
+              "text": "QazETAの開始日は2026年11月1日とされ、85カ国の対象となるビザなし渡航者に対して2027年7月1日から義務化されます。"
             },
             {
               "title": "移住届出が必要",
@@ -10762,7 +12230,7 @@
             },
             {
               "title": "QazETA obligatorio en 2027",
-              "text": "QazETA se lanza el 1 de noviembre de 2026 y se vuelve obligatorio el 1 de julio de 2027 para los visitantes elegibles sin visado de 85 países."
+              "text": "El lanzamiento de QazETA se fijó para el 1 de noviembre de 2026 y pasa a ser obligatorio el 1 de julio de 2027 para los visitantes elegibles sin visado de 85 países."
             },
             {
               "title": "Notificación de migración requerida",
@@ -10893,7 +12361,7 @@
         "summary": [
           {
             "title": "免签30天",
-            "sub": "大多数西方国家护照，QazETA将于2026年11月起实施",
+            "sub": "大多数西方国家护照，QazETA自2026年11月起分阶段实施",
             "key": "entry"
           },
           {
@@ -10954,7 +12422,7 @@
             },
             {
               "title": "QazETA将于2027年强制实施",
-              "text": "QazETA将于2026年11月1日上线，并自2027年7月1日起对85个国家的符合条件的免签旅客强制实施。"
+              "text": "QazETA上线日期定为2026年11月1日，并自2027年7月1日起对85个国家的符合条件的免签旅客强制实施。"
             },
             {
               "title": "须进行迁入登记",
@@ -11083,7 +12551,7 @@
       }
     },
     "Macau": {
-      "srcHash": "b4a3a04ec4ec",
+      "srcHash": "babce52a9a45",
       "en": {
         "summary": [
           {
@@ -11901,7 +13369,7 @@
       }
     },
     "Malaysia": {
-      "srcHash": "6ffc1fd2abcf",
+      "srcHash": "e7d8b57ec666",
       "en": {
         "summary": [
           {
@@ -12359,7 +13827,7 @@
         "summary": [
           {
             "title": "90 días sin visado",
-            "sub": "Para muchas nacionalidades; algunas necesitarán visado desde el 1 de enero de 2027",
+            "sub": "Para muchas nacionalidades; algunas necesitan visado desde el 1 de enero de 2027",
             "key": "entry"
           },
           {
@@ -12659,7 +14127,7 @@
       }
     },
     "Mexico": {
-      "srcHash": "0835fcd4331f",
+      "srcHash": "004d8cc22092",
       "en": {
         "summary": [
           {
@@ -12720,7 +14188,7 @@
           ],
           "warnings": [
             {
-              "title": "Entry fee rising",
+              "title": "Entry fee has risen",
               "text": "The DNR entry fee rose from 983 to 1,158 pesos per person on 1 January 2027, the second consecutive annual rise."
             },
             {
@@ -13487,7 +14955,7 @@
       }
     },
     "Mongolia": {
-      "srcHash": "50e7c65e76af",
+      "srcHash": "ea445ec423ed",
       "en": {
         "summary": [
           {
@@ -14325,7 +15793,7 @@
       }
     },
     "New Zealand": {
-      "srcHash": "03569870103e",
+      "srcHash": "68bf5560e9ed",
       "en": {
         "summary": [
           {
@@ -14354,7 +15822,7 @@
             {
               "name": "NZeTA (visa waiver visitors)",
               "code": "",
-              "who": "Citizens of roughly 60 visa-waiver countries incl. UK, EU, US, Canada, Japan, Australia",
+              "who": "Citizens of roughly 60 visa-waiver countries incl. UK, EU, US, Canada, Japan",
               "cost": "",
               "stay": "3 months, or 6 months for UK citizens",
               "note": "Valid up to two years; apply days ahead, processing up to 72 hours"
@@ -14362,10 +15830,10 @@
             {
               "name": "Australian citizens/permanent residents",
               "code": "",
-              "who": "Australian citizens and permanent residents travelling on an Australian passport",
+              "who": "Australian citizens travelling on an Australian passport, and Australian permanent residents",
               "cost": "",
               "stay": "",
-              "note": "Citizens need no visa or NZeTA"
+              "note": "Citizens need no visa or NZeTA; permanent residents need an NZeTA but pay no visitor levy"
             },
             {
               "name": "Pacific nations reduced-fee Visitor Visa",
@@ -14528,7 +15996,7 @@
             {
               "name": "NZeTA (무비자 방문자)",
               "code": "",
-              "who": "영국, EU, 미국, 캐나다, 일본, 호주 등 약 60개 무비자 협정국 국민",
+              "who": "영국, EU, 미국, 캐나다, 일본 등 약 60개 무비자 협정국 국민",
               "cost": "",
               "stay": "3개월, 영국 국민은 6개월",
               "note": "최대 2년까지 유효; 출발 며칠 전 신청, 처리까지 최대 72시간 소요"
@@ -14536,10 +16004,10 @@
             {
               "name": "호주 시민권자/영주권자",
               "code": "",
-              "who": "호주 여권으로 여행하는 호주 시민권자 및 영주권자",
+              "who": "호주 여권으로 여행하는 호주 시민권자, 그리고 호주 영주권자",
               "cost": "",
               "stay": "",
-              "note": "시민권자는 비자나 NZeTA가 필요 없음"
+              "note": "시민권자는 비자·NZeTA 불필요; 영주권자는 NZeTA 필요, 방문자 부담금 면제"
             },
             {
               "name": "태평양 국가 할인 방문 비자",
@@ -14702,7 +16170,7 @@
             {
               "name": "NZeTA（ビザ免除対象者）",
               "code": "",
-              "who": "英国、EU、米国、カナダ、日本、オーストラリアなど約60のビザ免除国の国民",
+              "who": "英国、EU、米国、カナダ、日本など約60のビザ免除国の国民",
               "cost": "",
               "stay": "3か月、英国国民は6か月",
               "note": "最長2年有効。出発の数日前に申請、処理に最大72時間"
@@ -14710,10 +16178,10 @@
             {
               "name": "オーストラリア市民・永住権者",
               "code": "",
-              "who": "オーストラリアのパスポートで渡航するオーストラリア市民・永住権者",
+              "who": "オーストラリアのパスポートで渡航するオーストラリア市民、およびオーストラリア永住権者",
               "cost": "",
               "stay": "",
-              "note": "市民はビザもNZeTAも不要"
+              "note": "市民はビザもNZeTAも不要。永住権者はNZeTAが必要だが訪問者税は不要"
             },
             {
               "name": "太平洋諸国向け減額ビジタービザ",
@@ -14876,7 +16344,7 @@
             {
               "name": "NZeTA (visitantes exentos de visado)",
               "code": "",
-              "who": "Ciudadanos de unos 60 países exentos de visado, incluidos Reino Unido, UE, EE. UU., Canadá, Japón y Australia",
+              "who": "Ciudadanos de unos 60 países exentos de visado, incluidos Reino Unido, UE, EE. UU., Canadá y Japón",
               "cost": "",
               "stay": "3 meses, o 6 meses para ciudadanos del Reino Unido",
               "note": "Válido hasta dos años; solicitar con días de antelación, trámite de hasta 72 horas"
@@ -14884,10 +16352,10 @@
             {
               "name": "Ciudadanos/residentes permanentes australianos",
               "code": "",
-              "who": "Ciudadanos y residentes permanentes australianos que viajan con pasaporte australiano",
+              "who": "Ciudadanos australianos que viajan con pasaporte australiano y residentes permanentes australianos",
               "cost": "",
               "stay": "",
-              "note": "Los ciudadanos no necesitan visado ni NZeTA"
+              "note": "Los ciudadanos no necesitan visado ni NZeTA; los residentes permanentes necesitan NZeTA, pero no pagan la tasa de visitante"
             },
             {
               "name": "Visado de Visitante con tarifa reducida para naciones del Pacífico",
@@ -15050,7 +16518,7 @@
             {
               "name": "NZeTA（免签证访客）",
               "code": "",
-              "who": "约60个免签国家的公民，包括英国、欧盟、美国、加拿大、日本、澳大利亚",
+              "who": "约60个免签国家的公民，包括英国、欧盟、美国、加拿大、日本",
               "cost": "",
               "stay": "3个月，英国公民为6个月",
               "note": "最长有效期两年；需提前数日申请，审批最长需72小时"
@@ -15058,10 +16526,10 @@
             {
               "name": "澳大利亚公民/永久居民",
               "code": "",
-              "who": "持澳大利亚护照出行的澳大利亚公民及永久居民",
+              "who": "持澳大利亚护照出行的澳大利亚公民，以及澳大利亚永久居民",
               "cost": "",
               "stay": "",
-              "note": "公民无需签证或NZeTA"
+              "note": "公民无需签证或NZeTA；永久居民需申请NZeTA，但无需缴纳访客税"
             },
             {
               "name": "太平洋国家优惠访客签证",
@@ -15185,7 +16653,7 @@
             {
               "number": "0800 611 116",
               "label": "Healthline",
-              "note": ""
+              "note": "全天候免费，由注册护士提供建议"
             }
           ],
           "chips": [
@@ -15198,7 +16666,7 @@
       }
     },
     "Peru": {
-      "srcHash": "daf89b6c9903",
+      "srcHash": "c83256f4e331",
       "en": {
         "summary": [
           {
@@ -16224,13 +17692,14 @@
           "chips": [
             "全国尚无统一的911热线",
             "利马-卡亚俄处于紧急状态",
+            "美国旅行建议：2级，提高警惕",
             "请使用持牌出租车和室内ATM机"
           ]
         }
       }
     },
     "Philippines": {
-      "srcHash": "095cbd9ebce6",
+      "srcHash": "7c410d59c546",
       "en": {
         "summary": [
           {
@@ -16334,7 +17803,7 @@
             },
             {
               "title": "Declare large currency",
-              "text": "Travellers carrying large sums must declare currency over roughly US$10,000 or ₱50,000 at arrival."
+              "text": "Declare foreign currency over US$10,000 on arrival; you may not bring in more than ₱50,000 in pesos."
             },
             {
               "title": "Accommodation prices vary",
@@ -16440,7 +17909,7 @@
             {
               "name": "중국 무비자",
               "code": "",
-              "who": "중국 국적자, 관광 또는 business 목적만 해당",
+              "who": "중국 국적자, 관광 또는 사업 목적만 해당",
               "cost": "무료",
               "stay": "14일",
               "note": "연장 불가; 니노이 아키노 또는 막탄-세부 공항으로만 입국 가능; 2028년 1월 15일까지 유효"
@@ -16507,7 +17976,7 @@
             },
             {
               "title": "고액 현금 신고",
-              "text": "입국 시 약 미화 10,000달러 또는 ₱50,000 이상의 현금을 소지한 여행객은 신고해야 합니다."
+              "text": "미화 10,000달러를 초과하는 외화는 입국 시 신고해야 하며, 필리핀 페소는 ₱50,000을 넘게 반입할 수 없습니다."
             },
             {
               "title": "숙박비 차이 큼",
@@ -16680,7 +18149,7 @@
             },
             {
               "title": "高額現金の申告",
-              "text": "おおよそ米ドル10,000ドルまたは₱50,000を超える現金を携帯する旅行者は、入国時に申告する必要があります。"
+              "text": "10,000米ドルを超える外貨は入国時に申告が必要で、フィリピンペソは₱50,000を超えて持ち込めません。"
             },
             {
               "title": "宿泊費は地域差が大きい",
@@ -16853,7 +18322,7 @@
             },
             {
               "title": "Declara grandes sumas de dinero",
-              "text": "Los viajeros que lleven grandes cantidades deben declarar sumas superiores a unos US$10,000 o ₱50,000 a la llegada."
+              "text": "Declare a la llegada las divisas que superen los US$10,000; no se pueden ingresar más de ₱50,000 en pesos."
             },
             {
               "title": "Los precios de alojamiento varían",
@@ -16918,6 +18387,7 @@
           "chips": [
             "Anota el puesto de barangay/policía más cercano",
             "Sigue de cerca las señales de tormenta de PAGASA",
+            "No todas las líneas de 3 dígitos funcionan igual",
             "Los tiempos de respuesta varían fuera de las grandes ciudades"
           ]
         }
@@ -17024,6 +18494,10 @@
               "text": "城市里ATM很多，但在小城镇和外围岛屿可能会缺现金或离线。"
             },
             {
+              "title": "大额外币须申报",
+              "text": "入境时携带外币超过1万美元须申报；携入的比索不得超过₱50,000。"
+            },
+            {
               "title": "住宿价格差异较大",
               "text": "长滩岛或爱妮岛等度假热点的价格，明显高于内陆或非旺季目的地。"
             }
@@ -17086,13 +18560,14 @@
           "chips": [
             "记下最近的村公所/警察哨所位置",
             "密切关注PAGASA台风信号",
+            "并非所有三位数热线都一样",
             "大城市以外响应时间可能较长"
           ]
         }
       }
     },
     "Singapore": {
-      "srcHash": "27376e2a0389",
+      "srcHash": "536babadca90",
       "en": {
         "summary": [
           {
@@ -17238,7 +18713,7 @@
             {
               "number": "995",
               "label": "Fire or ambulance (SCDF)",
-              "note": "SMS channel at 70995; non-emergency conveyance charged around $274"
+              "note": "SMS channel at 70995; non-emergency conveyance charged around S$274"
             },
             {
               "number": "6262 6262",
@@ -17316,7 +18791,7 @@
             },
             {
               "title": "탑승 거부 지침",
-              "text": "2026년 1월 30일부터 항공사는 입국 요건을 충족하지 못한 여행자의 탑승을 거부해야 하므로, 공항 도착 전에 SGAC와 비자 확인을 완료하라."
+              "text": "2026년 1월 30일부터 항공사는 입국 요건을 충족하지 못한 여행자의 탑승을 거부해야 하므로, 공항 도착 전에 SGAC와 비자 확인을 완료하세요."
             },
             {
               "title": "엄격한 마약법",
@@ -17396,7 +18871,7 @@
             {
               "number": "995",
               "label": "소방 또는 구급차 (SCDF)",
-              "note": "SMS 채널 70995; 비응급 이송 시 약 $274 부과"
+              "note": "SMS 채널 70995; 비응급 이송 시 약 S$274 부과"
             },
             {
               "number": "6262 6262",
@@ -17554,7 +19029,7 @@
             {
               "number": "995",
               "label": "消防または救急(SCDF)",
-              "note": "SMSチャンネルは70995;緊急性のない搬送は約$274の料金"
+              "note": "SMSチャンネルは70995;緊急性のない搬送は約S$274の料金"
             },
             {
               "number": "6262 6262",
@@ -17632,7 +19107,7 @@
             },
             {
               "title": "Directiva de denegación de embarque",
-              "text": "A partir del 30 de enero de 2026, las aerolíneas deberán denegar el embarque a los viajeros que no cumplan los requisitos de entrada, así que completa la SGAC y las verificaciones de visado antes de ir al aeropuerto."
+              "text": "Desde el 30 de enero de 2026, las aerolíneas deben denegar el embarque a los viajeros que no cumplan los requisitos de entrada, así que completa la SGAC y las verificaciones de visado antes de ir al aeropuerto."
             },
             {
               "title": "Leyes antidrogas estrictas",
@@ -17712,7 +19187,7 @@
             {
               "number": "995",
               "label": "Bomberos o ambulancia (SCDF)",
-              "note": "Canal de SMS al 70995; traslado no urgente con cargo de alrededor de $274"
+              "note": "Canal de SMS al 70995; traslado no urgente con cargo de alrededor de S$274"
             },
             {
               "number": "6262 6262",
@@ -17870,7 +19345,7 @@
             {
               "number": "995",
               "label": "消防或救护车（SCDF）",
-              "note": "短信渠道为70995；非紧急转运约收费$274"
+              "note": "短信渠道为70995；非紧急转运约收费S$274"
             },
             {
               "number": "6262 6262",
@@ -17885,13 +19360,13 @@
       }
     },
     "South Korea": {
-      "srcHash": "d781708dd7c0",
+      "srcHash": "55f95267c010",
       "en": {
         "summary": [
           {
             "key": "entry",
             "title": "K-ETA exempt through 2027",
-            "sub": "File the e-Arrival Card in the 3 days before arrival"
+            "sub": "e-Arrival Card in the 3 days before arrival; paper card until 25 Jan 2027"
           },
           {
             "key": "money",
@@ -17933,7 +19408,7 @@
               "who": "All foreign visitors without a K-ETA",
               "cost": "Free",
               "stay": "",
-              "note": "Opens 3 days before arrival (Korea time), expires 72 hours after submission; only official site is e-arrivalcard.go.kr"
+              "note": "Paper card while the site is under maintenance (14 Dec 2026 to 25 Jan 2027). Opens 3 days before arrival (Korea time), expires 72 hours after submission; only official site is e-arrivalcard.go.kr"
             },
             {
               "name": "K-ETA",
@@ -18054,7 +19529,7 @@
         "summary": [
           {
             "title": "2027년까지 K-ETA 면제",
-            "sub": "입국 3일 전부터 사전여행자정보(e-Arrival Card)를 작성하세요",
+            "sub": "입국 전 3일 이내 e-Arrival Card 작성, 2027년 1월 25일까지는 종이 신고서",
             "key": "entry"
           },
           {
@@ -18092,12 +19567,12 @@
               "note": "출발 최소 72시간 전에 k-eta.go.kr에서 신청하세요"
             },
             {
-              "name": "사전여행자정보(e-Arrival Card)",
+              "name": "전자입국신고서(e-Arrival Card)",
               "code": "",
               "who": "K-ETA가 없는 모든 외국인 방문객",
               "cost": "무료",
               "stay": "",
-              "note": "입국 3일 전(한국 시간 기준)부터 작성 가능하며, 제출 후 72시간이 지나면 만료됩니다; 공식 사이트는 e-arrivalcard.go.kr뿐입니다"
+              "note": "사이트 점검 기간(2026년 12월 14일~2027년 1월 25일)에는 종이 신고서를 작성합니다. 입국 3일 전(한국 시간 기준)부터 작성 가능하며, 제출 후 72시간이 지나면 만료됩니다; 공식 사이트는 e-arrivalcard.go.kr뿐입니다"
             },
             {
               "name": "K-ETA",
@@ -18111,7 +19586,7 @@
           "warnings": [
             {
               "title": "가짜 e-Arrival 사이트 주의",
-              "text": "사전여행자정보 작성에 결제를 요구하는 사이트는 모두 사기이며, 공식 사이트는 www.e-arrivalcard.go.kr뿐입니다."
+              "text": "전자입국신고서 작성에 결제를 요구하는 사이트는 모두 사기이며, 공식 사이트는 www.e-arrivalcard.go.kr뿐입니다."
             },
             {
               "title": "면제는 영구적이지 않음",
@@ -18136,7 +19611,7 @@
             },
             {
               "title": "KTX와 SRT 통합",
-              "text": "2026년 9월 1일 KTX와 SRT가 하나의 시스템으로 통합되어 요금이 약 10% 인하되었습니다; 코레일톡+ 앱이나 코레일 웹사이트에서 예매하세요."
+              "text": "2026년 9월 1일 KTX와 SRT가 하나의 시스템으로 통합되어 요금이 약 10% 인하되었습니다; Korail+ 앱이나 코레일 웹사이트에서 예매하세요."
             }
           ]
         },
@@ -18218,7 +19693,7 @@
         "summary": [
           {
             "title": "2027年までK-ETA免除",
-            "sub": "入国3日前から事前旅行者情報(e-Arrival Card)を登録してください",
+            "sub": "入国前3日以内にeアライバルカード、2027年1月25日までは紙のカード",
             "key": "entry"
           },
           {
@@ -18256,12 +19731,12 @@
               "note": "フライトの少なくとも72時間前にk-eta.go.krで申請してください"
             },
             {
-              "name": "事前旅行者情報(e-Arrival Card)",
+              "name": "eアライバルカード(e-Arrival Card)",
               "code": "",
               "who": "K-ETAを持たないすべての外国人訪問者",
               "cost": "無料",
               "stay": "",
-              "note": "入国3日前(韓国時間)から登録可能で、提出から72時間で失効します;公式サイトはe-arrivalcard.go.krのみです"
+              "note": "サイトのメンテナンス期間(2026年12月14日~2027年1月25日)は紙のカードを記入します。入国3日前(韓国時間)から登録可能で、提出から72時間で失効します;公式サイトはe-arrivalcard.go.krのみです"
             },
             {
               "name": "K-ETA",
@@ -18275,7 +19750,7 @@
           "warnings": [
             {
               "title": "偽のe-Arrivalサイトに注意",
-              "text": "事前旅行者情報の登録で支払いを要求するサイトは詐欺です。公式サイトはwww.e-arrivalcard.go.krのみです。"
+              "text": "eアライバルカードの登録で支払いを要求するサイトは詐欺です。公式サイトはwww.e-arrivalcard.go.krのみです。"
             },
             {
               "title": "免除は恒久的ではありません",
@@ -18382,7 +19857,7 @@
         "summary": [
           {
             "title": "Exención de K-ETA hasta 2027",
-            "sub": "Presenta la e-Arrival Card en los 3 días previos a la llegada",
+            "sub": "e-Arrival Card en los 3 días previos a la llegada; en papel hasta el 25 de enero de 2027",
             "key": "entry"
           },
           {
@@ -18425,7 +19900,7 @@
               "who": "Todos los visitantes extranjeros sin K-ETA",
               "cost": "Gratis",
               "stay": "",
-              "note": "Se habilita 3 días antes de la llegada (hora de Corea) y expira 72 horas después de enviarla; el único sitio oficial es e-arrivalcard.go.kr"
+              "note": "Tarjeta en papel mientras el sitio está en mantenimiento (del 14 de diciembre de 2026 al 25 de enero de 2027). Se habilita 3 días antes de la llegada (hora de Corea) y expira 72 horas después de enviarla; el único sitio oficial es e-arrivalcard.go.kr"
             },
             {
               "name": "K-ETA",
@@ -18546,7 +20021,7 @@
         "summary": [
           {
             "title": "K-ETA免签延续至2027年",
-            "sub": "请在抵达前3天内填写电子入境卡(e-Arrival Card)",
+            "sub": "抵达前3天内填写电子入境卡；2027年1月25日为止填纸质卡",
             "key": "entry"
           },
           {
@@ -18589,7 +20064,7 @@
               "who": "所有没有K-ETA的外国访客",
               "cost": "免费",
               "stay": "",
-              "note": "抵达前3天(韩国时间)开放填写,提交后72小时失效;唯一官方网站为e-arrivalcard.go.kr"
+              "note": "网站维护期间（2026年12月14日至2027年1月25日）请填纸质入境卡。抵达前3天(韩国时间)开放填写,提交后72小时失效;唯一官方网站为e-arrivalcard.go.kr"
             },
             {
               "name": "K-ETA",
@@ -18708,7 +20183,7 @@
       }
     },
     "Spain": {
-      "srcHash": "972adae2c519",
+      "srcHash": "6ac39d7d5377",
       "en": {
         "summary": [
           {
@@ -18728,8 +20203,8 @@
           },
           {
             "key": "transport",
-            "title": "112 for all emergencies",
-            "sub": "Free call, covers police, fire and medical"
+            "title": "AVE trains and city passes",
+            "sub": "Metros in Madrid, Barcelona, Valencia and Bilbao"
           }
         ],
         "visa": {
@@ -18872,8 +20347,8 @@
             "key": "season"
           },
           {
-            "title": "모든 응급상황은 112",
-            "sub": "무료 통화, 경찰·소방·의료 모두 포함",
+            "title": "AVE 고속철과 도시 교통 패스",
+            "sub": "마드리드·바르셀로나·발렌시아·빌바오에 지하철",
             "key": "transport"
           }
         ],
@@ -18948,7 +20423,7 @@
         "season": {
           "rows": [
             {
-              "label": "어깨 시즌 경계",
+              "label": "준성수기 경계",
               "sub": "4월 말~5월 초 또는 9월 말~10월 초",
               "best": [
                 4,
@@ -19017,8 +20492,8 @@
             "key": "season"
           },
           {
-            "title": "緊急時はすべて112",
-            "sub": "無料通話、警察・消防・医療すべてに対応",
+            "title": "AVE高速鉄道と都市パス",
+            "sub": "マドリード、バルセロナ、バレンシア、ビルバオに地下鉄",
             "key": "transport"
           }
         ],
@@ -19162,8 +20637,8 @@
             "key": "season"
           },
           {
-            "title": "112 para todas las emergencias",
-            "sub": "Llamada gratuita, cubre policía, bomberos y asistencia médica",
+            "title": "Trenes AVE y abonos urbanos",
+            "sub": "Metro en Madrid, Barcelona, Valencia y Bilbao",
             "key": "transport"
           }
         ],
@@ -19307,8 +20782,8 @@
             "key": "season"
           },
           {
-            "title": "所有紧急情况拨打112",
-            "sub": "免费电话，涵盖警察、消防和医疗",
+            "title": "AVE高铁与城市交通卡",
+            "sub": "马德里、巴塞罗那、瓦伦西亚、毕尔巴鄂设有地铁",
             "key": "transport"
           }
         ],
@@ -19436,7 +20911,7 @@
       }
     },
     "Taiwan": {
-      "srcHash": "a2741fa25a7c",
+      "srcHash": "4c9184b6a5f1",
       "en": {
         "summary": [
           {
@@ -20189,13 +21664,13 @@
       }
     },
     "Thailand": {
-      "srcHash": "5d628d3c1deb",
+      "srcHash": "e2580c0f79db",
       "en": {
         "summary": [
           {
             "key": "entry",
             "title": "30-day visa-free entry",
-            "sub": "60 countries; TDAC required within 72 hours"
+            "sub": "60 countries; TDAC due in the 3 days before arrival"
           },
           {
             "key": "money",
@@ -20245,7 +21720,7 @@
               "who": "All foreign nationals entering by land, air or sea",
               "cost": "Free",
               "stay": "",
-              "note": "Submit within 3 days of arrival; not a visa; single-use, new card each entry"
+              "note": "Submit in the 3 days before arrival (arrival day included); not a visa; single-use, new card each entry"
             }
           ],
           "warnings": [
@@ -20358,7 +21833,7 @@
         "summary": [
           {
             "title": "30일 무비자 입국",
-            "sub": "60개국 대상; 입국 72시간 이내 TDAC 필수",
+            "sub": "60개국 대상; 도착 전 3일 이내 TDAC 제출 필수",
             "key": "entry"
           },
           {
@@ -20409,7 +21884,7 @@
               "who": "육로, 항공, 해로로 입국하는 모든 외국인",
               "cost": "무료",
               "stay": "",
-              "note": "입국 후 3일 이내 제출; 비자가 아님; 1회용이며 입국 시마다 새로 작성"
+              "note": "도착 전 3일 이내(도착일 포함) 제출; 비자가 아님; 1회용이며 입국 시마다 새로 작성"
             }
           ],
           "warnings": [
@@ -20522,7 +21997,7 @@
         "summary": [
           {
             "title": "30日間のビザなし入国",
-            "sub": "60カ国対象、入国後72時間以内にTDACが必要",
+            "sub": "60カ国対象、到着前3日以内にTDACの提出が必要",
             "key": "entry"
           },
           {
@@ -20573,7 +22048,7 @@
               "who": "陸路・空路・海路で入国するすべての外国人",
               "cost": "無料",
               "stay": "",
-              "note": "入国後3日以内に提出；ビザではない；使い切り式で入国ごとに新規作成"
+              "note": "到着前3日以内（到着日を含む）に提出；ビザではない；使い切り式で入国ごとに新規作成"
             }
           ],
           "warnings": [
@@ -20686,7 +22161,7 @@
         "summary": [
           {
             "title": "Entrada sin visado por 30 días",
-            "sub": "60 países; se requiere el TDAC dentro de las 72 horas",
+            "sub": "60 países; TDAC en los 3 días previos a la llegada",
             "key": "entry"
           },
           {
@@ -20737,7 +22212,7 @@
               "who": "Todos los extranjeros que ingresan por tierra, aire o mar",
               "cost": "Gratis",
               "stay": "",
-              "note": "Enviar dentro de los 3 días posteriores a la llegada; no es un visado; de un solo uso, nueva tarjeta en cada entrada"
+              "note": "Enviar en los 3 días previos a la llegada (incluido ese día); no es un visado; de un solo uso, nueva tarjeta en cada entrada"
             }
           ],
           "warnings": [
@@ -20850,7 +22325,7 @@
         "summary": [
           {
             "title": "30天免签入境",
-            "sub": "适用60个国家；需在入境72小时内提交TDAC",
+            "sub": "适用60个国家；需在抵达前3天内提交TDAC",
             "key": "entry"
           },
           {
@@ -20901,7 +22376,7 @@
               "who": "所有经陆路、空路或海路入境的外国公民",
               "cost": "免费",
               "stay": "",
-              "note": "需在抵达后3天内提交；不是签证；一次性使用，每次入境需重新填写"
+              "note": "需在抵达前3天内（含抵达当天）提交；不是签证；一次性使用，每次入境需重新填写"
             }
           ],
           "warnings": [
@@ -21012,7 +22487,7 @@
       }
     },
     "Turkey": {
-      "srcHash": "e40cc6744ee2",
+      "srcHash": "aa892038d718",
       "en": {
         "summary": [
           {
@@ -21518,7 +22993,7 @@
             },
             {
               "label": "ウィンタースポーツ",
-              "sub": "パランドケンとウル山でのスキー",
+              "sub": "パランドケンとウルダーでのスキー",
               "best": [
                 11,
                 12,
@@ -21960,7 +23435,7 @@
       }
     },
     "United Arab Emirates": {
-      "srcHash": "6964948fc0d3",
+      "srcHash": "8ee899b459fc",
       "en": {
         "summary": [
           {
@@ -22106,17 +23581,609 @@
             "Alcohol confined to licensed venues",
             "Strict drug possession penalties",
             "Keep copies of passport and visa",
-            "Dial 999 for traffic incidents"
+            "Check government travel advice before flying"
           ]
         }
       },
-      "ko": null,
-      "ja": null,
-      "es": null,
-      "zh": null
+      "ko": {
+        "summary": [
+          {
+            "title": "무비자 또는 도착비자",
+            "sub": "74개 여권은 180일당 90일 무료",
+            "key": "entry"
+          },
+          {
+            "title": "카드 널리 통용",
+            "sub": "AED는 미국 달러에 고정, 현금 약간 휴대",
+            "key": "money"
+          },
+          {
+            "title": "최적기는 11월~3월",
+            "sub": "선선하고 건조, 20-25°C, 더 붐비고 비쌈",
+            "key": "season"
+          },
+          {
+            "title": "지하철, 버스, 트램, 택시",
+            "sub": "놀(Nol) 카드 필수, 개찰구에서 현금 불가",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "무료 복수입국 비자",
+              "code": "",
+              "who": "영국, 미국, EU, 호주, 캐나다, 일본, 싱가포르, 한국을 포함한 74개 여권",
+              "cost": "무료",
+              "stay": "180일 기간당 총 90일",
+              "note": "복수입국 허가"
+            },
+            {
+              "name": "무료 도착비자",
+              "code": "",
+              "who": "말레이시아, 우크라이나, 카자흐스탄, 홍콩특별행정구를 포함한 추가 13개 여권",
+              "cost": "무료",
+              "stay": "30일",
+              "note": ""
+            },
+            {
+              "name": "멕시코 일반여권 체류",
+              "code": "",
+              "who": "멕시코 일반여권 소지자",
+              "cost": "무료",
+              "stay": "180일",
+              "note": ""
+            },
+            {
+              "name": "조건부 도착비자",
+              "code": "",
+              "who": "",
+              "cost": "",
+              "stay": "14일(1회 연장 가능) 또는 60일",
+              "note": "자격 서류 필요"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "초과 체류 벌금",
+              "text": "2026년 2월 11일부터 관광, 방문, 거주 비자 전반에 하루 AED 50의 정액 초과 체류 벌금이 적용되며, 대부분의 비자는 유예 기간이 없습니다."
+            },
+            {
+              "title": "출발 전 규정 확인",
+              "text": "국적 목록, 체류 기간, 요금은 별다른 예고 없이 바뀌므로 여행 직전에 본인의 해당 구분을 확인하십시오."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "놀(Nol) 카드 필수",
+              "text": "지하철 개찰구에서는 현금을 받지 않으며, 타려면 놀(Nol) 카드(실버 또는 골드)가 필요합니다."
+            },
+            {
+              "title": "1일권 선택 가능",
+              "text": "RTA는 1일권을 AED 22(골드는 AED 42)에 판매하며, 지하철, 트램, RTA 버스를 무제한 이용할 수 있습니다."
+            },
+            {
+              "title": "아부다비는 다름",
+              "text": "아부다비는 버스와 택시 의존도가 더 높으며, 버스 노선망이 계속 확장되고 있습니다."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "디르함으로 결제",
+              "text": "카드 결제나 ATM 이용 시 자국 통화가 아닌 디르함 청구를 선택하십시오."
+            },
+            {
+              "title": "현금 약간 휴대",
+              "text": "수크(전통시장), 일부 개인 택시, 작은 가게, 길거리 음식 노점은 현금을 선호하거나 현금만 받을 수 있습니다."
+            },
+            {
+              "title": "현금 신고 한도",
+              "text": "18+ 여행객은 AED 60,000까지 신고 없이 소지할 수 있으며, 초과 금액은 AFSEH로 신고해야 합니다."
+            },
+            {
+              "title": "계절별 가격 차이",
+              "text": "11월~3월은 성수기 요금, 6월~9월은 눈에 띄게 저렴한 호텔 요금을 예상하십시오."
+            }
+          ]
+        },
+        "season": {
+          "rows": [],
+          "best": [
+            1,
+            2,
+            3,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "999",
+              "label": "경찰",
+              "note": "모든 휴대전화·유선전화에서 무료"
+            },
+            {
+              "number": "998",
+              "label": "구급차",
+              "note": "모든 휴대전화·유선전화에서 무료"
+            },
+            {
+              "number": "997",
+              "label": "민방위·소방",
+              "note": "모든 휴대전화·유선전화에서 무료"
+            },
+            {
+              "number": "996",
+              "label": "해안경비대",
+              "note": "모든 휴대전화·유선전화에서 무료"
+            }
+          ],
+          "chips": [
+            "강력범죄율 낮음",
+            "음주는 허가 업소에서만",
+            "마약 소지 처벌 엄격",
+            "여권·비자 사본 보관",
+            "출발 전 정부 여행 안내 확인"
+          ]
+        }
+      },
+      "ja": {
+        "summary": [
+          {
+            "title": "ビザ免除または到着ビザ",
+            "sub": "74のパスポートは180日につき90日まで無料",
+            "key": "entry"
+          },
+          {
+            "title": "カードが広く使える",
+            "sub": "AEDは米ドル固定、現金も少し携帯",
+            "key": "money"
+          },
+          {
+            "title": "ベストは11月～3月",
+            "sub": "涼しく乾燥、20-25°C、混雑し料金も高め",
+            "key": "season"
+          },
+          {
+            "title": "地下鉄、バス、トラム、タクシー",
+            "sub": "Nolカードが必要、改札で現金は不可",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "無料の数次ビザ",
+              "code": "",
+              "who": "英国、米国、EU、オーストラリア、カナダ、日本、シンガポール、韓国を含む74のパスポート",
+              "cost": "無料",
+              "stay": "180日の期間につき合計90日",
+              "note": "数次入国の許可"
+            },
+            {
+              "name": "無料の到着ビザ",
+              "code": "",
+              "who": "マレーシア、ウクライナ、カザフスタン、香港特別行政区を含む、さらに13のパスポート",
+              "cost": "無料",
+              "stay": "30日",
+              "note": ""
+            },
+            {
+              "name": "メキシコ一般旅券の滞在",
+              "code": "",
+              "who": "メキシコの一般旅券所持者",
+              "cost": "無料",
+              "stay": "180日",
+              "note": ""
+            },
+            {
+              "name": "条件付き到着ビザ",
+              "code": "",
+              "who": "",
+              "cost": "",
+              "stay": "14日（1回延長可）または60日",
+              "note": "条件を満たす書類が必要"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "超過滞在の罰金",
+              "text": "2026年2月11日から、観光・訪問・居住ビザ全般で1日一律AED 50の超過滞在罰金が適用され、ほとんどのビザに猶予期間はありません。"
+            },
+            {
+              "title": "搭乗前にルール確認",
+              "text": "国籍リスト、滞在期間、料金は予告なく変わることが多いため、渡航直前にご自身の区分を確認してください。"
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "Nolカードが必須",
+              "text": "地下鉄の改札では現金が使えず、乗車にはNolカード（シルバーまたはゴールド）が必要です。"
+            },
+            {
+              "title": "1日券もあり",
+              "text": "RTAは1日券をAED 22（ゴールドはAED 42）で販売しており、地下鉄、トラム、RTAバスが乗り放題です。"
+            },
+            {
+              "title": "アブダビは事情が違う",
+              "text": "アブダビはバスとタクシーへの依存が大きく、バス路線網は拡大を続けています。"
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "ディルハムで支払う",
+              "text": "カード払いやATM利用では、自国通貨ではなくディルハム建ての請求を選んでください。"
+            },
+            {
+              "title": "現金も少し携帯",
+              "text": "スーク（市場）、一部の個人タクシー、小さな店、屋台は現金を好むか、現金のみの場合があります。"
+            },
+            {
+              "title": "現金の申告限度",
+              "text": "18+の旅行者はAED 60,000まで申告なしで持ち込め、超える金額はAFSEHで申告が必要です。"
+            },
+            {
+              "title": "季節による価格差",
+              "text": "11月～3月はピーク料金、6月～9月はホテル料金が目に見えて安くなります。"
+            }
+          ]
+        },
+        "season": {
+          "rows": [],
+          "best": [
+            1,
+            2,
+            3,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "999",
+              "label": "警察",
+              "note": "どの携帯電話・固定電話からも無料"
+            },
+            {
+              "number": "998",
+              "label": "救急車",
+              "note": "どの携帯電話・固定電話からも無料"
+            },
+            {
+              "number": "997",
+              "label": "民間防衛・消防",
+              "note": "どの携帯電話・固定電話からも無料"
+            },
+            {
+              "number": "996",
+              "label": "沿岸警備隊",
+              "note": "どの携帯電話・固定電話からも無料"
+            }
+          ],
+          "chips": [
+            "凶悪犯罪の発生率は低い",
+            "飲酒は許可された施設のみ",
+            "薬物所持の罰則は厳格",
+            "パスポートとビザのコピーを保管",
+            "搭乗前に政府の渡航情報を確認"
+          ]
+        }
+      },
+      "es": {
+        "summary": [
+          {
+            "title": "Sin visado o a la llegada",
+            "sub": "74 pasaportes tienen 90 días gratis cada 180 días",
+            "key": "entry"
+          },
+          {
+            "title": "Tarjetas muy aceptadas",
+            "sub": "AED vinculado al dólar estadounidense; lleve algo de efectivo",
+            "key": "money"
+          },
+          {
+            "title": "Mejor de noviembre a marzo",
+            "sub": "Fresco y seco, 20-25°C; más gente y más caro",
+            "key": "season"
+          },
+          {
+            "title": "Metro, autobús, tranvía, taxi",
+            "sub": "Se necesita tarjeta Nol; no se acepta efectivo en los accesos",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "Visado gratuito de entradas múltiples",
+              "code": "",
+              "who": "74 pasaportes, incl. Reino Unido, EE. UU., UE, Australia, Canadá, Japón, Singapur y Corea del Sur",
+              "cost": "Gratis",
+              "stay": "90 días en total por cada periodo de 180 días",
+              "note": "Permiso de entradas múltiples"
+            },
+            {
+              "name": "Visado gratuito a la llegada",
+              "code": "",
+              "who": "Otros 13 pasaportes, incl. Malasia, Ucrania, Kazajistán y la RAE de Hong Kong",
+              "cost": "Gratis",
+              "stay": "30 días",
+              "note": ""
+            },
+            {
+              "name": "Estancia con pasaporte ordinario mexicano",
+              "code": "",
+              "who": "Titulares de pasaporte ordinario mexicano",
+              "cost": "Gratis",
+              "stay": "180 días",
+              "note": ""
+            },
+            {
+              "name": "Visado condicional a la llegada",
+              "code": "",
+              "who": "",
+              "cost": "",
+              "stay": "14 días (prorrogable una vez) o 60 días",
+              "note": "Requiere un documento que lo justifique"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "Multa por exceder la estancia",
+              "text": "Desde el 11 de febrero de 2026 se aplica una multa fija de AED 50 por día de exceso en visados de turista, visita y residencia, sin periodo de gracia en la mayoría."
+            },
+            {
+              "title": "Revise las normas antes de volar",
+              "text": "Las listas de nacionalidades, la duración y las tarifas cambian sin mucho aviso, así que verifique su categoría poco antes de viajar."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "Tarjeta Nol obligatoria",
+              "text": "No se acepta efectivo en los accesos del metro; necesita una tarjeta Nol, Silver o Gold, para viajar."
+            },
+            {
+              "title": "Opción de pase de un día",
+              "text": "La RTA vende un pase de un día por AED 22 (AED 42 el Gold) con viajes ilimitados en metro, tranvía y autobús de la RTA."
+            },
+            {
+              "title": "Abu Dabi es distinto",
+              "text": "Abu Dabi depende más de autobuses y taxis, y su red de autobuses sigue ampliándose."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "Pague en dírhams",
+              "text": "Al pagar con tarjeta o usar un cajero, elija que le cobren en dírhams, no en su moneda."
+            },
+            {
+              "title": "Lleve algo de efectivo",
+              "text": "Los zocos, algunos taxis independientes, las tiendas pequeñas y los puestos de comida callejera pueden preferir o aceptar solo efectivo."
+            },
+            {
+              "title": "Límite de declaración de efectivo",
+              "text": "Los viajeros de 18+ pueden llevar hasta AED 60,000 sin declarar; las cantidades superiores deben declararse mediante AFSEH."
+            },
+            {
+              "title": "Precios según la temporada",
+              "text": "Espere precios máximos de noviembre a marzo y hoteles notablemente más baratos de junio a septiembre."
+            }
+          ]
+        },
+        "season": {
+          "rows": [],
+          "best": [
+            1,
+            2,
+            3,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "999",
+              "label": "Policía",
+              "note": "Gratis desde cualquier móvil o fijo"
+            },
+            {
+              "number": "998",
+              "label": "Ambulancia",
+              "note": "Gratis desde cualquier móvil o fijo"
+            },
+            {
+              "number": "997",
+              "label": "Defensa Civil / Bomberos",
+              "note": "Gratis desde cualquier móvil o fijo"
+            },
+            {
+              "number": "996",
+              "label": "Guardia costera",
+              "note": "Gratis desde cualquier móvil o fijo"
+            }
+          ],
+          "chips": [
+            "Baja tasa de delitos violentos",
+            "Alcohol solo en locales con licencia",
+            "Penas severas por tenencia de drogas",
+            "Guarde copias del pasaporte y visado",
+            "Consulte avisos oficiales antes de volar"
+          ]
+        }
+      },
+      "zh": {
+        "summary": [
+          {
+            "title": "免签或落地签",
+            "sub": "74种护照每180天可免费停留90天",
+            "key": "entry"
+          },
+          {
+            "title": "刷卡普遍",
+            "sub": "AED与美元挂钩；带些现金",
+            "key": "money"
+          },
+          {
+            "title": "11月至3月最佳",
+            "sub": "凉爽干燥，20-25°C；人更多、价格更高",
+            "key": "season"
+          },
+          {
+            "title": "地铁、巴士、电车、出租车",
+            "sub": "需用Nol卡；闸机不收现金",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "免费多次入境签证",
+              "code": "",
+              "who": "包括英国、美国、欧盟、澳大利亚、加拿大、日本、新加坡、韩国在内的74种护照",
+              "cost": "免费",
+              "stay": "每180天内累计90天",
+              "note": "多次入境许可"
+            },
+            {
+              "name": "免费落地签",
+              "code": "",
+              "who": "另有13种护照，包括马来西亚、乌克兰、哈萨克斯坦、香港特别行政区",
+              "cost": "免费",
+              "stay": "30天",
+              "note": ""
+            },
+            {
+              "name": "墨西哥普通护照停留",
+              "code": "",
+              "who": "墨西哥普通护照持有人",
+              "cost": "免费",
+              "stay": "180天",
+              "note": ""
+            },
+            {
+              "name": "有条件落地签",
+              "code": "",
+              "who": "",
+              "cost": "",
+              "stay": "14天（可延期一次）或60天",
+              "note": "须持符合条件的证件"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "逾期停留罚款",
+              "text": "自2026年2月11日起，旅游、访问和居留签证统一按每天AED 50收取逾期罚款，多数签证没有宽限期。"
+            },
+            {
+              "title": "登机前查规定",
+              "text": "国籍名单、停留时长和费用常在没有多少通知的情况下变动，请在出行前不久核实你所属的类别。"
+            }
+          ]
+        },
+        "transport": {
+          "rows": [],
+          "tips": [
+            {
+              "title": "必须使用Nol卡",
+              "text": "地铁闸机不收现金；乘车需要Nol卡（银卡或金卡）。"
+            },
+            {
+              "title": "可选一日票",
+              "text": "RTA出售AED 22的一日票（金卡为AED 42），可无限次乘坐地铁、电车和RTA巴士。"
+            },
+            {
+              "title": "阿布扎比有所不同",
+              "text": "阿布扎比更依赖巴士和出租车，其巴士网络仍在扩展。"
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "用迪拉姆支付",
+              "text": "刷卡或使用ATM时，选择以迪拉姆扣款，而不是本国货币。"
+            },
+            {
+              "title": "带些现金",
+              "text": "传统市集、部分个体出租车、小店和街头小吃摊可能偏好或只收现金。"
+            },
+            {
+              "title": "现金申报限额",
+              "text": "18+旅客可携带最多AED 60,000而无需申报；超出部分须通过AFSEH申报。"
+            },
+            {
+              "title": "季节性价格波动",
+              "text": "11月至3月为高峰价，6月至9月酒店价格明显更低。"
+            }
+          ]
+        },
+        "season": {
+          "rows": [],
+          "best": [
+            1,
+            2,
+            3,
+            11,
+            12
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "999",
+              "label": "警察",
+              "note": "任何手机或固话免费拨打"
+            },
+            {
+              "number": "998",
+              "label": "救护车",
+              "note": "任何手机或固话免费拨打"
+            },
+            {
+              "number": "997",
+              "label": "民防 / 消防",
+              "note": "任何手机或固话免费拨打"
+            },
+            {
+              "number": "996",
+              "label": "海岸警卫队",
+              "note": "任何手机或固话免费拨打"
+            }
+          ],
+          "chips": [
+            "暴力犯罪率低",
+            "仅限持牌场所饮酒",
+            "毒品持有处罚严厉",
+            "保存护照和签证复印件",
+            "登机前查看政府旅行建议"
+          ]
+        }
+      }
     },
     "United Kingdom": {
-      "srcHash": "7a978aaa3714",
+      "srcHash": "2107809bc7e6",
       "en": {
         "summary": [
           {
@@ -22161,7 +24228,7 @@
           ],
           "warnings": [
             {
-              "title": "Ireland loophole closed",
+              "title": "Ireland loophole closing 5 January",
               "text": "From 5 January 2027, arriving via Ireland without an ETA loses automatic permission to stay."
             },
             {
@@ -22844,7 +24911,7 @@
       }
     },
     "United States": {
-      "srcHash": "ab15d5430a91",
+      "srcHash": "3d270fa601ac",
       "en": {
         "summary": [
           {
@@ -22882,15 +24949,15 @@
               "name": "B-1/B-2 Visitor Visa",
               "code": "",
               "who": "Travelers not eligible under the Visa Waiver Program",
-              "cost": "185 standard fee",
+              "cost": "USD 185 standard fee",
               "stay": "",
-              "note": "Visa Integrity Fee of 250 legislated but not yet charged as of Dec 2026 checks"
+              "note": "Visa Integrity Fee of USD 250 legislated but not yet charged as of Dec 2026"
             },
             {
               "name": "CBP Form I-94 (land border)",
               "code": "I-94",
               "who": "Travelers entering at a land border port of entry",
-              "cost": "30 app fee",
+              "cost": "USD 30 app fee",
               "stay": "",
               "note": "Air/sea arrivals get electronic I-94 automatically, no separate fee"
             }
@@ -22996,7 +25063,7 @@
             "key": "money"
           },
           {
-            "title": "환절기(션더시즌)가 최적",
+            "title": "환절기(숄더 시즌)가 최적",
             "sub": "3월 말~5월, 9월 중순~10월: 온화하고 인파가 적음",
             "key": "season"
           },
@@ -23089,7 +25156,7 @@
         "season": {
           "rows": [
             {
-              "label": "환절기(션더시즌)",
+              "label": "환절기(숄더 시즌)",
               "sub": "3월 말부터 5월 말, 9월 중순부터 10월 말",
               "best": [
                 3,
@@ -23298,7 +25365,7 @@
               "who": "Viajeros que no son elegibles bajo el Programa de Exención de Visa",
               "cost": "Tarifa estándar de 185 dólares",
               "stay": "",
-              "note": "Se ha legislado una tarifa de integridad de visa de 250 dólares, pero aún no se cobraba según verificaciones de diciembre de 2026"
+              "note": "Se ha legislado una tarifa de integridad de visa de 250 dólares, pero a diciembre de 2026 aún no se cobraba"
             },
             {
               "name": "Formulario CBP I-94 (frontera terrestre)",
@@ -23436,7 +25503,7 @@
               "who": "不符合签证豁免计划资格的旅客",
               "cost": "标准费用185美元",
               "stay": "",
-              "note": "签证诚信费250美元已立法，但截至2026年12月检查尚未开始征收"
+              "note": "签证诚信费250美元已立法，但截至2026年12月尚未开始征收"
             },
             {
               "name": "CBP I-94表格(陆路边境)",
@@ -23475,7 +25542,7 @@
             },
             {
               "title": "USA Rail Pass",
-              "text": "美铁通票在30天内可使用10个区段，无黑名单日期限制；不包含Acela高速列车。"
+              "text": "美铁通票在30天内可使用10个区段，无不可用日期限制；不包含Acela高速列车。"
             }
           ]
         },
@@ -23537,13 +25604,13 @@
       }
     },
     "Uzbekistan": {
-      "srcHash": "92beaac85982",
+      "srcHash": "99609a64bc78",
       "en": {
         "summary": [
           {
             "key": "entry",
             "title": "Visa-free for 30 days",
-            "sub": "93 countries visa-free, many more in 2027"
+            "sub": "93 countries visa-free as of late 2026"
           },
           {
             "key": "money",
@@ -23629,7 +25696,7 @@
             },
             {
               "title": "Declare large cash amounts",
-              "text": "If cash exceeds about UZS 100 million (~USD 8,313), it must be declared to customs on arrival."
+              "text": "If cash exceeds about UZS 100 million (about USD 8,100), it must be declared to customs on arrival."
             }
           ]
         },
@@ -23694,7 +25761,7 @@
             {
               "number": "1173",
               "label": "Safe Tourism hotline",
-              "note": "Can transfer calls to ambulance service; English support reported by some sources"
+              "note": "Can transfer calls to ambulance service; English support reported"
             }
           ],
           "chips": [
@@ -23709,11 +25776,11 @@
         "summary": [
           {
             "title": "30일간 무비자",
-            "sub": "93개국 무비자, 2027년에는 더 많아질 예정",
+            "sub": "2026년 말 기준 93개국 무비자",
             "key": "entry"
           },
           {
-            "title": "솜(som) 현금 규칙",
+            "title": "여전히 솜 현금이 대세",
             "sub": "탭 결제가 확산 중이지만 여전히 현금이 필요",
             "key": "money"
           },
@@ -23793,6 +25860,10 @@
             {
               "title": "소도시용 현금 소지",
               "text": "시장, 지역 교통, 작은 카페, 소도시에서는 현금이 여전히 필수입니다."
+            },
+            {
+              "title": "큰 금액의 현금은 신고",
+              "text": "현금이 약 1억 UZS(약 8,100 USD)를 넘으면 입국할 때 세관에 신고해야 합니다."
             }
           ]
         },
@@ -23857,7 +25928,7 @@
             {
               "number": "1173",
               "label": "안전 관광 핫라인",
-              "note": "구급차 서비스로 연결 가능; 일부 출처에 따르면 영어 지원 제공"
+              "note": "구급차 서비스로 연결 가능; 영어 지원이 된다고 알려짐"
             }
           ],
           "chips": [
@@ -23872,11 +25943,11 @@
         "summary": [
           {
             "title": "30日間ビザ免除",
-            "sub": "93カ国がビザ免除、2027年にはさらに拡大予定",
+            "sub": "2026年末時点で93カ国がビザ免除",
             "key": "entry"
           },
           {
-            "title": "現金(ソム)のルール",
+            "title": "現金(ソム)が主流",
             "sub": "タップ決済が広がりつつあるが現金もまだ必要",
             "key": "money"
           },
@@ -23956,6 +26027,10 @@
             {
               "title": "小さな町では現金を携帯",
               "text": "市場、ローカル交通、小さなカフェ、小さな町では現金が依然として不可欠です。"
+            },
+            {
+              "title": "多額の現金は申告",
+              "text": "現金が約1億UZS（約8,100米ドル）を超える場合は、入国時に税関への申告が必要です。"
             }
           ]
         },
@@ -24020,13 +26095,14 @@
             {
               "number": "1173",
               "label": "セーフツーリズムホットライン",
-              "note": "救急サービスに転送可能；一部情報源では英語対応ありと報告"
+              "note": "救急サービスに転送可能；英語対応ありとされる"
             }
           ],
           "chips": [
             "バザールでのスリに注意",
             "パスポート/ビザのコピーを携帯",
-            "緊急搬送をカバーする保険に加入"
+            "緊急搬送をカバーする保険に加入",
+            "被害は警察102に届け出"
           ]
         }
       },
@@ -24034,11 +26110,11 @@
         "summary": [
           {
             "title": "Sin visado por 30 días",
-            "sub": "93 países sin visado, muchos más en 2027",
+            "sub": "93 países sin visado a finales de 2026",
             "key": "entry"
           },
           {
-            "title": "Reglas del efectivo en som",
+            "title": "El efectivo en som manda",
             "sub": "El pago sin contacto se extiende pero aún se necesita efectivo",
             "key": "money"
           },
@@ -24121,7 +26197,7 @@
             },
             {
               "title": "Declara grandes cantidades de efectivo",
-              "text": "Si el efectivo supera unos UZS 100 millones (~USD 8,313), debe declararse en la aduana a la llegada."
+              "text": "Si el efectivo supera unos UZS 100 millones (~USD 8,100), debe declararse en la aduana a la llegada."
             }
           ]
         },
@@ -24186,7 +26262,7 @@
             {
               "number": "1173",
               "label": "Línea directa de Turismo Seguro",
-              "note": "Puede transferir llamadas al servicio de ambulancia; algunas fuentes reportan soporte en inglés"
+              "note": "Puede transferir llamadas al servicio de ambulancia; se informa de asistencia en inglés"
             }
           ],
           "chips": [
@@ -24201,11 +26277,11 @@
         "summary": [
           {
             "title": "30天免签",
-            "sub": "93个国家免签，2027年将新增更多",
+            "sub": "截至2026年末，93个国家免签",
             "key": "entry"
           },
           {
-            "title": "索姆现金规则",
+            "title": "索姆现金仍是主流",
             "sub": "非接触支付日益普及，但仍需现金",
             "key": "money"
           },
@@ -24285,6 +26361,10 @@
             {
               "title": "在小地方随身携带现金",
               "text": "在市场、当地交通、小咖啡馆和较小的城镇，现金仍然必不可少。"
+            },
+            {
+              "title": "大额现金须申报",
+              "text": "携带现金超过约1亿苏姆（约8,100美元）时，入境须向海关申报。"
             }
           ]
         },
@@ -24349,7 +26429,7 @@
             {
               "number": "1173",
               "label": "安全旅游热线",
-              "note": "可转接至救护车服务；部分消息来源称提供英语支持"
+              "note": "可转接至救护车服务；据称提供英语支持"
             }
           ],
           "chips": [
@@ -24362,7 +26442,7 @@
       }
     },
     "Vietnam": {
-      "srcHash": "2597c1745b71",
+      "srcHash": "5030f368b510",
       "en": {
         "summary": [
           {
@@ -24624,7 +26704,7 @@
             },
             {
               "title": "BNO 여권 제외",
-              "text": "영국 해외시민(BNO) 여권 소지자는 45일 무비자 대상에서 제외됩니다."
+              "text": "영국 해외국민(BNO) 여권 소지자는 45일 무비자 대상에서 제외됩니다."
             },
             {
               "title": "입국 전 신고제도 변경 중",
@@ -24820,7 +26900,7 @@
             },
             {
               "title": "BNOパスポートは対象外",
-              "text": "英国海外市民（BNO）パスポート保持者は45日間のビザ免除対象に含まれません。"
+              "text": "英国海外国民（BNO）パスポート保持者は45日間のビザ免除対象に含まれません。"
             },
             {
               "title": "入国前申告制度は変更中",
@@ -25166,7 +27246,7 @@
           },
           {
             "title": "Grab与Green SM应用",
-            "sub": "Green SM在打车方面领先，Grab在摩托车方面领先；地铁系统正在扩展",
+            "sub": "Green SM在汽车叫车方面领先，Grab在摩托车叫车方面领先；地铁系统正在扩展",
             "key": "transport"
           }
         ],

@@ -62,7 +62,7 @@ tags:
 quickAnswer: Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden on Tokyo Bay, open 9am to 5pm. Weekdays are quiet throughout, with last admission at 4:30pm. On weekends go between 9am and 11am, since 12pm–4pm draws the biggest crowds. Budget 60–90 minutes, more if you stop at the teahouse.
 faq:
   - q: How do I get to Hamarikyu Gardens?
-    a: Walk about 10 minutes from Shiodome or Shimbashi stations (Yurikamome, Ginza, or Toei Asakusa lines), or take the Sumida River water bus from Asakusa, which docks inside the garden.
+    a: Walk about 7 minutes from Shiodome station (Toei Oedo Line or Yurikamome) or 10 from Shimbashi (JR, Ginza or Toei Asakusa lines), or take the Sumida River water bus from Asakusa, which docks inside the garden.
   - q: What is the quietest time to visit?
     a: Weekdays are calm throughout opening hours, from 9am to 5pm, with last admission at 4:30pm. The gardens close from 29 December to 1 January inclusive. On weekends, arrive between 9am and 11am; 12pm–4pm is the busiest stretch.
   - q: How long should I plan to spend there?
@@ -70,10 +70,10 @@ faq:
   - q: Is there an entrance fee?
     a: Yes, a small entry fee applies since it's managed as a formal garden rather than a free city park; check the current price before you go, as it can change.
   - q: What's nearby to combine with the visit?
-    a: Tsukiji Outer Market is a short walk north, and the water bus connects onward to Asakusa for a half-day itinerary.
+    a: Tsukiji Outer Market is a short walk north. For a half day with Asakusa, start in Asakusa and come to the garden by water bus, since boats only let passengers off here.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## What you're actually looking at
 
@@ -81,7 +81,7 @@ Hamarikyu was a Tokugawa-era duck hunting ground and shogunal retreat, laid out 
 
 ## Getting there and getting in
 
-The garden sits at 1-1 Hamarikyūteien, Chuo City, reachable on foot from Shiodome or Shimbashi stations (Yurikamome, Ginza, or Toei Asakusa lines), about a 10-minute walk. Water bus piers at Asakusa run boats down the Sumida River directly to a dock inside the garden, a scenic approach if you're combining it with Asakusa sightseeing. It's open from 9am to 5pm, with last admission at 4:30pm. It closes from 29 December to 1 January inclusive.
+The garden sits at 1-1 Hamarikyūteien, Chuo City, reachable on foot in about 7 minutes from Shiodome station (Toei Oedo Line or Yurikamome) or 10 minutes from Shimbashi (JR, Ginza or Toei Asakusa lines). Water bus piers at Asakusa run boats down the Sumida River directly to a dock inside the garden, a scenic approach if you're combining it with Asakusa sightseeing. Boats only let passengers off at the garden, so plan to leave on foot. It's open from 9am to 5pm, with last admission at 4:30pm. It closes from 29 December to 1 January inclusive.
 
 There's a small entry fee because it's run as a formal garden. Check the current price at the gate.
 
@@ -93,4 +93,4 @@ This is a very popular stop, not a quiet backwater, so timing matters more than 
 
 Nakajima-no-Ochaya, a reconstructed teahouse on a small island in the tidal pond, serves matcha and a seasonal sweet with a view out over the water. It gets a queue by mid-morning on weekends, so go right after the 9am opening if the teahouse itself is your goal, not just the garden.
 
-Walking routes loop clockwise from Otemon gate past the pine, around the tidal pond, and out toward the water bus pier, roughly 60–90 minutes at an unhurried pace. Benches and open lawn areas near the peony garden are fine for a packed lunch, unlike some of Tokyo's stricter formal gardens. Combine the visit with Tsukiji Outer Market (a short walk north) either before or after, since both sit on the same side of the bay and neither needs a full day alone.
+Walking routes loop clockwise from Otemon gate past the pine, around the tidal pond, and past the water bus pier, roughly 60–90 minutes at an unhurried pace. Benches and open lawn areas near the peony garden are fine for a packed lunch, unlike some of Tokyo's stricter formal gardens. Combine the visit with Tsukiji Outer Market (a short walk north) either before or after, since both sit on the same side of the bay and neither needs a full day alone.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ulaanbaatar-mongolian-military-museum
-srcHash: '450b2e52c5f8'
+srcHash: '8dfc39712ff0'
 title: 'Museo Militar de Mongolia: guía de viaje de Ulán Bator (4.3★)'
 description: En el distrito de Bayanzurkh, al este de Ulán Bator, se encuentra el Museo Militar de Mongolia, sobre la carretera que sale hacia Terelj. Con una valoración de 4.3★ (223 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: Quien salga de Ulán Bator hacia el Parque Nacional Gorkhi-Terelj pasará junto al Museo Militar de Mongolia, situado en el distrito de Bayanzurkh, en el este de la ciudad. Abre todos los días de 10am–5pm, salvo los martes. Calcule entre una y dos horas para la visita. Recibe menos público que los grandes museos del centro.
+quickAnswer: Quien salga de Ulán Bator hacia el Parque Nacional Gorkhi-Terelj pasará junto al Museo Militar de Mongolia, situado en el distrito de Bayanzurkh, en el este de la ciudad. Abre todos los días, salvo los martes, aproximadamente de 10am–4:30pm. Llame o compruébelo antes de ir y calcule entre una y dos horas para la visita. Recibe menos público que los grandes museos del centro.
 faq:
   - q: ¿A qué distancia está el Museo Militar de Mongolia de Terelj?
     a: El museo se encuentra en el distrito de Bayanzurkh, al este de Ulán Bator, justo en la zona por la que se sale de la ciudad hacia el Parque Nacional Gorkhi-Terelj. Aunque el parque queda todavía a un largo trayecto en coche hacia el noreste, resulta muy sencillo detenerse en el museo por el camino.
   - q: ¿Cuál es su horario?
-    a: Abre lunes y de miércoles a domingo, de 10am–5pm. Los martes permanece cerrado. Como el horario puede variar según la temporada y en festividades como el Naadam o el Tsagaan Sar, conviene confirmarlo antes de ir.
+    a: Abre lunes y de miércoles a domingo, aproximadamente de 10am–4:30pm. Los martes permanece cerrado. Como el horario puede variar según la temporada y en festividades como el Naadam o el Tsagaan Sar, conviene llamar o confirmarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Basta con una o dos horas para recorrer sus salas, que abarcan desde los imperios de la estepa y Gengis Kan hasta la revolución de 1921 y la batalla de Khalkhin Gol de 1939.
   - q: ¿Cómo se llega en taxi?
@@ -34,12 +34,12 @@ Su planteamiento es el clásico de un museo estatal: sala tras sala, en orden cr
 
 El horario es el siguiente:
 
-- **Lunes y de miércoles a domingo:** 10am–5pm
+- **Lunes y de miércoles a domingo:** aproximadamente 10am–4:30pm
 - **Martes:** cerrado
 
 En Mongolia, los horarios de los museos cambian según la temporada y en festivos como el Naadam, en julio, o el Tsagaan Sar, el año nuevo lunar, así que conviene comprobarlos antes de ir. No organice su excursión a Terelj contando con visitar el museo un martes, porque lo encontrará cerrado.
 
-El tráfico de Ulán Bator tiene fama de ser muy lento. Si piensa combinar el museo con el parque en la misma jornada, vaya por la mañana: llegue hacia las 10am, salga a mediodía y alcanzará Terelj con luz de sobra. Si lo visita a la vuelta, déjese un buen margen antes del cierre de las 5pm.
+El tráfico de Ulán Bator tiene fama de ser muy lento. Si piensa combinar el museo con el parque en la misma jornada, vaya por la mañana: llegue hacia las 10am, salga a mediodía y alcanzará Terelj con luz de sobra. Si lo visita a la vuelta, déjese un buen margen antes de las 4:30pm.
 
 ## Cómo llegar y moverse
 

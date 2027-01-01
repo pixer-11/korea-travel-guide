@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-golden-gate-bridge
-srcHash: '8d4ebbecce10'
+srcHash: 'd6e45ea318a1'
 title: 'Puente Golden Gate: Guía de viaje de San Francisco'
 description: 'Camina o pedalea por el Puente Golden Gate desde el Welcome Center gratuito en el lado de San Francisco (sureste): el cruce peatonal de 2,7 km hasta Vista Point, en Marin, toma entre 45 y 60 minutos a pie en cada dirección, o unos 20-30 minutos en bicicleta de ida.'
 quickAnswer: 'Camina o pedalea por el Puente Golden Gate desde el Welcome Center gratuito en el lado de San Francisco (sureste): el cruce peatonal de 2,7 km hasta Vista Point, en Marin, toma entre 45 y 60 minutos a pie en cada dirección, o unos 20-30 minutos en bicicleta de ida. Ve temprano por la mañana o justo antes del atardecer para conseguir la mejor luz y menos niebla; el puente y el Welcome Center son gratuitos, aunque pagarás peaje solo si conduces hacia el sur, en dirección a la ciudad.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el mejor lugar para tomar fotos?
     a: Battery Spencer, en Marin Headlands, justo al norte del puente, ofrece la clásica toma amplia con las torres y el perfil de la ciudad de fondo; Fort Point, bajo el extremo sur, brinda un ángulo cercano y dramático.
   - q: ¿Cómo llego sin auto?
-    a: El autobús 28 de Muni para cerca de la caseta de peaje y del Welcome Center en el lado de San Francisco, y los autobuses de Golden Gate Transit cruzan el puente desde el centro hasta los miradores de Marin.
+    a: El autobús 28 de Muni para cerca de la caseta de peaje y del Welcome Center en el lado de San Francisco, y la línea 130 de Golden Gate Transit cruza el puente desde el centro hasta la parada de Vista Point, en el lado de Marin.
 ---
 
 ## Por qué ir
@@ -28,7 +28,7 @@ Más allá del espectáculo de la ingeniería, los acantilados (headlands) y mir
 
 El principal punto de acceso para visitantes está en el lado de San Francisco, en el Golden Gate Bridge Welcome Center, cerca de la caseta de peaje, dentro del Presidio, en el extremo sureste del puente. Si conduces, ten en cuenta que el peaje se cobra solo a los vehículos que se dirigen hacia el sur, hacia San Francisco (la dirección norte, hacia Marin, es gratuita), y el cobro es totalmente electrónico —no hay casetas que acepten efectivo—, así que quienes conduzcan un auto de alquiler deberían revisar el sitio web de la agencia de peajes para saldar el pago después.
 
-En transporte público, toma el autobús 28 de Muni, que para cerca de la caseta de peaje y del Welcome Center. Desde el centro, los autobuses de Golden Gate Transit (líneas 101, 130 y otras) salen desde el Salesforce Transit Center y cruzan directamente el puente, y también pueden dejarte en los miradores del lado de Marin. Los fines de semana y días festivos, los estacionamientos del Welcome Center, Merchant Road y Vista Point cierran al tráfico de vehículos de 11 a.m. a 5 p.m. Si llegas antes de las 9 a.m., tendrás más posibilidades de encontrar un lugar para estacionar.
+En transporte público, toma el autobús 28 de Muni, que para cerca de la caseta de peaje y del Welcome Center. Desde el centro, los autobuses de Golden Gate Transit (líneas 101, 130 y 150) salen desde el Salesforce Transit Center hasta la caseta de peaje; para ir a Vista Point, en el lado de Marin, toma la línea 130 hasta la primera parada después del puente. Los fines de semana y días festivos, los estacionamientos del Welcome Center, Merchant Road y Vista Point cierran al tráfico de vehículos de 11 a.m. a 5 p.m. Si llegas antes de las 9 a.m., tendrás más posibilidades de encontrar un lugar para estacionar.
 
 ## Qué ver y hacer
 

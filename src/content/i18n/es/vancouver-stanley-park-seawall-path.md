@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-stanley-park-seawall-path
-srcHash: '3cdee422d466'
+srcHash: '6165bc55d8df'
 title: 'El paseo marítimo (Seawall) de Stanley Park: guía de viaje de Vancouver'
 description: El Seawall de Stanley Park es un circuito asfaltado de unos 9 km que bordea el agua alrededor de Stanley Park, en el límite entre el centro de Vancouver y el West End.
 quickAnswer: El Seawall de Stanley Park es un circuito asfaltado de unos 9 km que bordea el agua alrededor de Stanley Park, en el límite entre el centro de Vancouver y el West End. A pie se recorre en 2–3 horas y en bicicleta, en aproximadamente una hora. Puede empezar en Coal Harbour o en English Bay. Las bicicletas solo pueden circular en sentido contrario a las agujas del reloj, y para ver la puesta de sol conviene situarse en el lado oeste.
@@ -11,7 +11,7 @@ faq:
   - q: ¿En qué sentido conviene recorrerlo?
     a: Los ciclistas están obligados a circular en sentido contrario a las agujas del reloj, con salida en Coal Harbour y llegada a English Bay. Los peatones pueden elegir el sentido, aunque el contrario a las agujas del reloj deja para el final las playas del oeste y la puesta de sol.
   - q: ¿Cómo se llega sin coche?
-    a: 'Desde la estación de Burrard (líneas Expo y Millennium) hay un paseo de 15–20 minutos hasta Coal Harbour. También puede tomar el autobús #19 hasta la parada de Stanley Park o empezar al pie de Denman Street, en English Bay.'
+    a: 'Desde la estación de Burrard (línea Expo) hay un paseo de 15–20 minutos hasta Coal Harbour. También puede tomar el autobús #19 hasta la parada de Stanley Park o empezar al pie de Denman Street, en English Bay.'
   - q: ¿Cuál es el mejor momento para ir?
     a: Lo ideal es ir a última hora de la tarde y quedarse hasta el atardecer, ya que el lado oeste da a mar abierto en Third Beach y English Bay. En invierno, consulte antes la web de parques de la ciudad de Vancouver, porque los daños causados por los temporales pueden obligar a cerrar algunos tramos.
   - q: ¿Qué hay en los alrededores?
@@ -39,7 +39,7 @@ Una vez pasada Second Beach, el camino desemboca en English Bay, al final de Den
 
 ## Cómo llegar y cómo recorrerlo
 
-La mayoría de los visitantes empieza por uno de los dos extremos. Hasta el de Coal Harbour hay unos 15–20 minutos a pie desde la estación de Burrard (líneas Expo y Millennium). El de English Bay se encuentra al pie de Denman Street, donde se concentran las tiendas de alquiler de bicicletas. El autobús #19 llega hasta la parada de Stanley Park, cerca de la entrada del parque.
+La mayoría de los visitantes empieza por uno de los dos extremos. Hasta el de Coal Harbour hay unos 15–20 minutos a pie desde la estación de Burrard (línea Expo). El de English Bay se encuentra al pie de Denman Street, donde se concentran las tiendas de alquiler de bicicletas. El autobús #19 llega hasta la parada de Stanley Park, cerca de la entrada del parque.
 
 También se puede ir en coche, aunque el aparcamiento dentro del parque es de pago con parquímetro; las tarifas vigentes figuran en las máquinas. Recorrer el circuito completo a pie lleva 2–3 horas contando las paradas, y en bicicleta, aproximadamente una hora. Si le apetece hacer una pausa, el Acuario de Vancouver y el Stanley Park Pavilion quedan a poca distancia hacia el interior.
 

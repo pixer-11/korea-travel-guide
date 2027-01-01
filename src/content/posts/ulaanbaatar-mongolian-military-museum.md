@@ -15,33 +15,26 @@ heroImage:
     y: 40
 gallery: []
 place:
-  id: "ChIJQ0a8VR6Sll0Rbkoc2XnlZKs"
-  name: "Mongolian Military Museum"
-  address: "WXC2+WQW 27-р Гудамж u8 Монгол цэргийн музей, BZD - 4 khoroo, Ulaanbaatar 13343, Mongolia"
+  id: ChIJQ0a8VR6Sll0Rbkoc2XnlZKs
+  name: Mongolian Military Museum
+  address: WXC2+WQW 27-р Гудамж u8 Монгол цэргийн музей, BZD - 4 khoroo, Ulaanbaatar 13343, Mongolia
   rating: 4.3
   userRatingsTotal: 223
-  googleMapsUrl: "https://maps.google.com/?cid=12350248389653056110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=12350248389653056110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 47.9226726
   lng: 106.9533106
-  phone: "+976 7011 2844"
-  openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +976 7011 2844
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - "ulaanbaatar"
   - "museum"
-quickAnswer: The Mongolian Military Museum is in Bayanzurkh District on the east side of Ulaanbaatar, on the road out of the city toward Gorkhi-Terelj National Park. It's open 10am–5pm every day except Tuesday, so plan on one to two hours there. It's a quieter stop than the big central museums.
+quickAnswer: The Mongolian Military Museum is in Bayanzurkh District on the east side of Ulaanbaatar, on the road out of the city toward Gorkhi-Terelj National Park. It's open roughly 10am to 4:30pm every day except Tuesday. Call or check before you go, and plan on one to two hours there. It's a quieter stop than the big central museums.
 faq:
   - q: How far is the Mongolian Military Museum from Terelj?
     a: It's in Bayanzurkh District, eastern Ulaanbaatar, on the side of the city you leave through for Gorkhi-Terelj National Park. The park is still a long drive northeast, so the museum is an easy stop on the way.
   - q: When is it open?
-    a: 10am–5pm Monday and Wednesday to Sunday. It's closed on Tuesdays. Hours can change with the season and on holidays like Naadam and Tsagaan Sar, so check before you go.
+    a: Roughly 10am to 4:30pm Monday and Wednesday to Sunday. It's closed on Tuesdays. Hours can change with the season and on holidays like Naadam and Tsagaan Sar, so call or check before you go.
   - q: How long should I spend there?
     a: One to two hours covers the galleries, which run from the steppe empires and Chinggis Khaan to the 1921 revolution and Khalkhin Gol in 1939.
   - q: How do I get there by taxi?
@@ -50,6 +43,7 @@ faq:
     a: A day trip to Gorkhi-Terelj National Park, with Turtle Rock and Aryabal Meditation Temple. Many drivers also add the Chinggis Khaan Equestrian Statue at Tsonjin Boldog, east of the city.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## East Ulaanbaatar, not the park
@@ -68,12 +62,12 @@ Expect the format of a state museum: uniforms, weapons, maps, medals and photogr
 
 Opening hours are:
 
-- **Monday, Wednesday–Sunday:** 10am–5pm
+- **Monday, Wednesday–Sunday:** roughly 10am to 4:30pm
 - **Tuesday:** closed
 
 Museum schedules here shift with the season and on public holidays such as Naadam in July and Tsagaan Sar, the lunar new year. Check before you go. Don't build your Terelj trip around a Tuesday stop, because that's the day you'll find it shut.
 
-Ulaanbaatar traffic is famously slow. If you're adding the museum to a park day, go in the morning: arrive close to 10am, leave by midday and you reach Terelj with daylight to spare. Coming back from the park, give yourself a wide margin before the 5pm close.
+Ulaanbaatar traffic is famously slow. If you're adding the museum to a park day, go in the morning: arrive close to 10am, leave by midday and you reach Terelj with daylight to spare. Coming back from the park, give yourself a wide margin before 4:30pm.
 
 ## Getting in and around it
 

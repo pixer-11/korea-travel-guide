@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-manzushir-monastery
-srcHash: '5cc3c346fee9'
+srcHash: '1bff4646324e'
 title: 'Monasterio de Manzushir: guía de viaje de Ulán Bator (4.6★)'
 description: En la ladera sur del Bogd Khan Uul, a pocos minutos en coche por encima de Zuunmod y a unos 45 km al sur del centro de Ulán Bator, se alzan las ruinas del monasterio budista de Manzushir, del siglo XVIII. Con 4.6★ (467 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En la ladera sur del Bogd Khan Uul, a pocos minutos en coche por encima de Zuunmod y a unos 45 km al sur del centro de Ulán Bator (Ulaanbaatar), se conservan las ruinas del monasterio budista de Manzushir, fundado en el siglo XVIII. Conviene reservarle media jornada: primero, una visita al pequeño museo y al caldero de bronce; después, la subida hasta las pinturas rupestres que dominan las ruinas. Recibe muchos menos visitantes que los templos de la capital, de modo que rara vez se llena, ni siquiera un fin de semana de verano.'
@@ -22,7 +22,7 @@ faq:
 
 El monasterio ocupa un valle de la vertiente sur del Bogd Khan Uul, en medio de un bosque de alerces y de un terreno sembrado de bloques de granito. Se fundó en la década de 1730 y se consagró a Manjushri, el bodhisattva de la sabiduría, de quien toma su nombre. En 1937, en plena represión estalinista, fue arrasado, y sus monjes fueron asesinados o dispersados.
 
-Hoy apenas quedan los cimientos. Las terrazas y los muros bajos de piedra que trepan por la ladera señalan dónde se levantaban antaño decenas de salas de culto. En el único templo reconstruido se ha instalado un pequeño museo. Junto a él descansa el enorme caldero de bronce que se fundió en el siglo XVIII para preparar la comida de los monjes.
+Hoy apenas quedan los cimientos. Las terrazas y los muros bajos de piedra que trepan por la ladera señalan dónde se levantaban antaño unos 20 templos. En el único templo reconstruido se ha instalado un pequeño museo. Junto a él descansa el enorme caldero de bronce que se fundió en el siglo XVIII para preparar la comida de los monjes.
 
 ## Las pinturas sobre la roca
 

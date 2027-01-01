@@ -23,32 +23,31 @@ gallery:
 place:
   id: ChIJPd7uk6TGdkgRStxmn9Bo52s
   name: Oxford Castle Prison
-  address: '44-46 Oxford Castle, Oxford OX1 1AY, UK'
+  address: 44-46 Oxford Castle, Oxford OX1 1AY, UK
   rating: 4.4
   userRatingsTotal: 7660
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7775298526915255370&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7775298526915255370&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.7516658
   lng: -1.263197
   phone: +44 1865 260663
-  openingHours:
-    - 'Monday: 10:00 AM – 5:30 PM'
-    - 'Tuesday: 10:00 AM – 5:30 PM'
-    - 'Wednesday: 10:00 AM – 5:30 PM'
-    - 'Thursday: 10:00 AM – 5:30 PM'
-    - 'Friday: 10:00 AM – 5:30 PM'
-    - 'Saturday: 10:00 AM – 5:30 PM'
-    - 'Sunday: 10:00 AM – 5:30 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [10]
-    weekendBusy: [11, 12, 13, 14, 15, 16]
-    venueId: 'ven_7332356f42396e6d78745352676b644754366b753764504a496843'
+    weekdayQuiet:
+      - 10
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+    venueId: ven_7332356f42396e6d78745352676b644754366b753764504a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - oxford
   - historic site
-quickAnswer: Oxford Castle Prison sits on New Road in central Oxford, about a 10-minute walk from Oxford railway station, and is seen on a guided tour led by costumed guides through the Saxon tower, the 900-year-old crypt and the old prison wing. The tower was closed for maintenance at the start of 2027. The site opens 10am–5:30pm, though hours change through the year, so check the official site and book ahead. Allow about two hours if you also climb the castle mound.
+quickAnswer: Oxford Castle Prison sits on New Road in central Oxford, about a 10-minute walk from Oxford railway station, and is seen on a guided tour led by costumed guides through the Saxon tower, the 900-year-old crypt and the old prison wing. The tower was closed for maintenance at the start of 2027. The site opens 10am–5:30pm, though hours change through the year, and it closes every year on 24, 25 and 26 December. Check the official site and book ahead. Allow about two hours if you also climb the castle mound.
 faq:
   - q: How do I get to Oxford Castle Prison from the train station?
     a: Walk east from Oxford railway station along Park End Street to New Road. It takes about 10 minutes on flat ground. Gloucester Green coach station is a similar distance away.
@@ -57,12 +56,12 @@ faq:
   - q: How long does a visit take?
     a: The guided tour lasts roughly an hour. Allow about two hours in total if you also climb the castle mound and look around the exhibition.
   - q: What are the opening hours?
-    a: It opens 10am–5:30pm. Hours change through the year and on some holidays, so check the official site for this month's times.
+    a: It opens 10am–5:30pm and closes every year on 24, 25 and 26 December. Hours change through the year and on some holidays, so check the official site for this month's times.
   - q: Is it suitable for people with limited mobility?
     a: Parts are hard going. St George's Tower has narrow, steep stairs, the crypt is down steps and the mound path is steep. Contact the venue before booking to ask about step-free options.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Stone, Mound and Cell Block
@@ -75,7 +74,7 @@ The castle later became a prison, and it held inmates until 1996. Part of the Vi
 
 You can't wander the interior alone. Entry is by guided tour, and the guides stay in character as figures from the castle's past, telling the stories in first person. Expect:
 
-- **St George's Tower:** a climb up narrow, steep stairs to a rooftop view across Oxford's spires. It was closed for maintenance at the start of 2027 while the rest of the tour ran as normal, so check the official site if the climb matters to you.
+- **St George's Tower:** a climb up narrow, steep stairs to a rooftop view across Oxford's spires. It was closed for maintenance at the start of 2027, with no reopening date given, while the rest of the tour ran as normal, so check the official site if the climb matters to you.
 - **The crypt:** the 900-year-old vaulted chamber of the castle's chapel of St George, low, cool and lit dimly.
 - **The prison wing:** cells, the Debtors' Tower and the story of how Oxford punished its offenders.
 - **Empress Matilda:** the tale of her escape in 1142, when she slipped out during a winter siege dressed in white against the snow.

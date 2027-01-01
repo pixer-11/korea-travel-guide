@@ -62,13 +62,7 @@ place:
 tags:
   - abu dhabi
   - park
-quickAnswer: >-
-  Khalifa Park is a sprawling green space on Sheikh Zayed Bin Sultan Street in
-  Al Muntazah, best known for its cultural library, maritime museum, BBQ areas
-  and a mini train that loops the grounds. It's open daily 10am to 10 or 11pm
-  depending on the day, and it's genuinely popular, so aim for the later evening
-  hours if you want it calmer. Budget two to three hours if you want to see the
-  museum and library, less if you're just walking or picnicking.
+quickAnswer: Khalifa Park is a sprawling green space on Sheikh Zayed Bin Sultan Street in Al Muntazah, best known for its cultural library, maritime museum, BBQ areas and a mini train that loops the grounds. It's open daily 10am to 10 or 11pm depending on the day, and it's genuinely popular, so aim for the later evening hours if you want it calmer. Budget two to three hours if you want to see the museum and library (the library closes at 8pm), less if you're just walking or picnicking.
 faq:
   - q: How do I get to Khalifa Park?
     a: It's located on Sheikh Zayed Bin Sultan Street in Al Muntazah, Zone 1, opposite an ADIB bank branch. Most visitors arrive by taxi or car since it's not within walking distance of central Abu Dhabi hotel areas, and there's on-site parking.
@@ -82,7 +76,7 @@ faq:
     a: Yes, the park has dedicated BBQ facilities, but they're self-service. Bring your own charcoal, grilling equipment and food, as nothing is sold on-site for that purpose.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -110,7 +104,7 @@ None of these will fill a whole day on their own, but together they make the par
 
 ## When to go
 
-The park runs 10am to 10pm Monday, Tuesday, Wednesday and Sunday, and stretches to 11pm Thursday through Saturday. Given Abu Dhabi's climate, evenings are the natural time to visit almost any time of year, the museum and library work fine at any hour they're open, but the grounds themselves are far more pleasant after the sun drops.
+The park runs 10am to 10pm Monday, Tuesday, Wednesday and Sunday, and stretches to 11pm Thursday through Saturday. A small entry fee applies. Given Abu Dhabi's climate, evenings are the natural time to visit almost any time of year. The library closes at 8pm, so see it first. The grounds themselves are far more pleasant after the sun drops.
 
 Typical foot traffic shows the calmest stretch on weekdays is 10pm to 11pm, and Thursday and Friday are the weekdays when the park is still open then. On weekends, mornings tend to be quieter, before the evening crowds arrive. If you're weekend-only, that early slot is your best bet for space to yourself.
 

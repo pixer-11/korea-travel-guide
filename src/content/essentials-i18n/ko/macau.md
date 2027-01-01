@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: macau
-srcHash: 6edb698a19a1
+srcHash: 33a6db430acd
 title: '마카오 여행 필수 정보: 비자, 교통 및 기타 안내'
 description: 마카오 여행 전 꼭 알아야 할 것들 — 최신 비자 및 입국 정보, 시내 교통, 환전, 최적의 방문 시기, 긴급 연락처를 공식 출처와 함께 안내합니다.
 ---
@@ -54,7 +54,7 @@ description: 마카오 여행 전 꼭 알아야 할 것들 — 최신 비자 및
 
 ## 긴급 상황 및 안전
 
-경찰, 소방, 구급 관련 응급 상황은 **999**번으로 전화하시기 바랍니다. 경찰, 소방, 구급 서비스를 위한 긴급전화번호는 모든 전화선에서 999번입니다. 이 외에도 110번(주로 중국 본토 관광객용)과 112번(주로 해외 관광객용)으로도 전화할 수 있지만, 두 번호 모두 999 콜센터로 연결됩니다. 조직범죄, 도박범죄, 살인, 마약 밀매 등 중대 범죄 신고는 사법경찰국(Judiciary Police)의 993번을 이용합니다.
+경찰, 소방, 구급 관련 응급 상황은 **999**번으로 전화하시기 바랍니다. 999번은 모든 전화선에서 사용할 수 있습니다. 이 외에도 110번(주로 중국 본토 관광객용)과 112번(주로 해외 관광객용)으로도 전화할 수 있지만, 두 번호 모두 999 콜센터로 연결됩니다. 조직범죄, 도박범죄, 살인, 마약 밀매 등 중대 범죄 신고는 사법경찰국(Judiciary Police)의 993번을 이용합니다.
 
 마카오는 전반적으로 방문객에게 안전한 여행지로 여겨지며, 응급 의료 서비스도 효율적으로 운영되고 있습니다. 다만 방문객에게 의료 치료가 무료로 제공되지는 않습니다. 주요 공립병원인 콘데 드 상 자누아리오 병원(Centro Hospitalar Conde de São Januário)은 24시간 응급 진료를 제공하며, 전화번호는 +853 2831 3731입니다. 치료비가 직접 청구되므로 여행자 보험 가입을 강력히 권장합니다. 마카오 정부관광청도 +853 2833 3000번으로 24시간 관광 핫라인을 운영하며, 광둥어, 표준 중국어, 영어, 포르투갈어, 일본어로 이용 가능합니다. 마카오의 국제 전화 국가번호는 **+853**입니다.
 
@@ -62,7 +62,7 @@ description: 마카오 여행 전 꼭 알아야 할 것들 — 최신 비자 및
 
 ## 공식 출처
 
-- [마카오 출입국관리국, 사법경찰국 (Macao Immigration Services, Public Security Police Force, 비자/입국 규정)](https://www.fsm.gov.mo/psp/eng/psp_imm_info.html)
+- [마카오 치안경찰국 출입국관리 부서 (Macao Immigration Services, Public Security Police Force, 비자/입국 규정)](https://www.fsm.gov.mo/psp/eng/psp_imm_info.html)
 - [마카오 특별행정구 정부 포털 (Macao SAR Government Portal), 출입국 및 비자 서비스](https://www.gov.mo/en/services/ps-1474/ps-1474b/)
 - [마카오 정부관광청 (Macao Government Tourism Office, 공식 여행 필수 정보, 입국 요건)](https://www.macaotourism.gov.mo/en/)
 - [마카오 교통사무국, DSAT (Macau Transport Bureau, 버스, 경전철, 요금)](https://www.dsat.gov.mo/)

@@ -1,6 +1,6 @@
 ---
 title: 'Yilan Museum of Art: Travel Guide (4.4★)'
-description: Yilan Museum of Art sits right in downtown Yilan City on Zhongshan Road, inside the old Japanese-era Yilan government complex, and it's an easy, uncrowded stop most days of the week. 4.4★ (954 reviews). What visitors say, hours, and tips.
+description: Yilan Museum of Art sits right in downtown Yilan City on Zhongshan Road, in the former Bank of Taiwan branch building, and it's an easy, uncrowded stop most days of the week. 4.4★ (954 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Yilan
 category: attraction
@@ -62,13 +62,7 @@ place:
 tags:
   - yilan
   - art gallery
-quickAnswer: >-
-  Yilan Museum of Art sits right in downtown Yilan City on Zhongshan Road,
-  inside the old Japanese-era Yilan government complex, and it's an easy,
-  uncrowded stop most days of the week. It's open 9am–5pm Tuesday through
-  Sunday, closed Monday, and even on weekends — its busiest stretch — it rarely
-  feels packed since it stays under-the-radar. Budget about an hour, less if
-  you're just passing through Nanmen Village.
+quickAnswer: Yilan Museum of Art sits right in downtown Yilan City on Zhongshan Road, in the former Bank of Taiwan branch building, and it's an easy, uncrowded stop most days of the week. It's open 9am–5pm Tuesday through Sunday, closed Monday, and even on weekends — its busiest stretch — it rarely feels packed since it stays under-the-radar. Budget about an hour, less if you're just passing through Nanmen Village.
 faq:
   - q: What are the opening hours for Yilan Museum of Art?
     a: >-
@@ -93,24 +87,24 @@ faq:
       some cash just in case, alongside mobile payment options.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2027-01-02'
 ---
-You spot Yilan Museum of Art before you know its name, a low, dark-timbered building with a pitched roof that looks more like a preserved train station than a gallery. That's because it was one, in a sense: the structure began life as a Japanese-era rice storage and administrative building tied to Yilan's old government precinct, and the museum has kept its wooden beams, sliding-door proportions, and quiet dignity intact.
+Yilan Museum of Art is easy to walk past: a three-storey modernist building in a low-key khaki. It was built in 1949 as the Yilan branch of the Bank of Taiwan, and the old vault doors are still inside.
 
-Walk through Nanmen Village and the museum announces itself by contrast. Around it are noodle shops, scooters parked three-deep, and the ordinary hum of Yilan City. Then you step onto the museum's gravel and grass forecourt and the noise drops away.
+Walk through Nanmen Village and the museum blends into the street. Around it are noodle shops, scooters parked three-deep, and the ordinary hum of Yilan City. Then you step inside and the noise drops away.
 
 ## Why it's worth the detour
 
-This isn't a blockbuster museum with wall-to-wall crowds. It's a small, well-curated space for contemporary and regional Taiwanese art. Exhibitions rotate regularly, often spotlighting Yilan County artists or design-focused shows that use the building's traditional wooden rooms as part of the display.
+This isn't a blockbuster museum with wall-to-wall crowds. It's a small, well-curated space for contemporary and regional Taiwanese art. Exhibitions rotate regularly, often spotlighting Yilan County artists or design-focused shows that use the old bank's rooms as part of the display.
 
-The architecture is half the draw. Low ceilings, timber beams, and paper-screen-style windows filter the light differently than a white-cube gallery would, so paintings and installations sit in a warmer, softer glow than you'd expect.
+The architecture is part of the draw. This is a bank turned gallery: the ground floor keeps the original vault, and heavy vault doors turn up around the building.
 
 ## Getting there
 
 The museum sits at No. 1, Section 3, Zhongshan Road, right in central Yilan City, Yilan County.
 
 - If you're coming by train, Yilan Station is roughly a 15–20 minute walk, or a short taxi ride.
-- Combine it with a stroll through Nanmen Village and nearby the Yilan County Governor's Residence, another Japanese-era building a few minutes away.
+- Combine it with a stroll through Nanmen Village and nearby the Yilan County Governor's Residence, a Japanese-era building a few minutes away.
 - Scooter or bicycle is the easiest way to link this with other Yilan City sights in one loop.
 
 ## What to expect inside
@@ -119,7 +113,7 @@ Rooms are compact, so this isn't a half-day museum. Plan for roughly 45 minutes 
 
 - Check current exhibitions before you go, since the permanent collection is limited and the rotating shows are the real draw.
 - Signage mixes Chinese and English, though descriptions can be brief.
-- The building itself, with its wooden corridors and quiet courtyard, is worth photographing even if a particular exhibition doesn't grab you.
+- The building itself, a postwar bank turned gallery, is worth photographing even if a particular exhibition doesn't grab you.
 
 ## When to go
 
@@ -135,8 +129,7 @@ Treat this as a slow, deliberate stop rather than a checklist item. That's how i
 
 - Arrive on a weekday if your schedule allows; the museum sees far less foot traffic than Yilan's outdoor markets or hot spring towns nearby.
 - Pay any admission or special-exhibition fee at the front desk; small museums like this in Taiwan typically accept cash and often mobile payment, but bringing a little cash is the safer bet.
-- Take your shoes off if a room requires it, some traditional wooden-floor sections ask visitors to remove footwear or use provided slippers.
-- Don't rush past the building's exterior. Locals and repeat visitors often linger in the forecourt and side gardens, since the architecture itself is part of the exhibit.
-- The most common mistake: treating it as a quick photo-op. Slow down, read the exhibition notes, and let the quiet, wood-scented rooms do their work.
+- Don't rush past the building's exterior. The outer walls keep the colour the bank used.
+- The most common mistake: treating it as a quick photo-op. Slow down, read the exhibition notes, and let the quiet rooms do their work.
 
 Pair your visit with a walk to nearby Yilan Night Market a few minutes away by scooter, or the Yilan Story House, and you've got a full, unhurried afternoon in Yilan City that skips the tourist crush of Jiaoxi's hot springs entirely.

@@ -69,7 +69,7 @@ faq:
     a: Deoksugung Palace and its stone wall walking path are two minutes downhill, and the Seoul Museum of History and Cheonggyecheon stream are both within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Walk up Deoksugung-gil past the palace's grey stone wall and you'll come to the old front of Korea's Supreme Court. That facade is now the front door to SeMA, Seoul's main city-run art museum, and the contrast between the old courthouse shell and the white-cube galleries inside is part of what makes a visit here different from the private museums a few blocks away.
@@ -108,6 +108,6 @@ If you're building a half-day around art, SeMA pairs naturally with the nearby S
 
 ## Making the most of a visit
 
-Budget around 1.5 to 2 hours for a normal visit, longer if a major touring exhibition is on and drawing dense crowds through the upper floors. Coat check and lockers are available near the entrance, worth using if you're carrying bags from a day of walking.
+Budget around 1.5 to 2 hours for a normal visit, longer if a major touring exhibition is on and drawing dense crowds through the upper floors. Self-service lockers are on the first basement floor, worth using if you're carrying bags from a day of walking.
 
 Since it's well known rather than an under-the-radar spot, don't expect to have it to yourself on weekend afternoons; the 1pm to 5pm stretch is when tour groups and family visits overlap. A Friday evening visit, taking advantage of the extended 9pm closing, is one of the easiest ways to see the collection without the daytime density.

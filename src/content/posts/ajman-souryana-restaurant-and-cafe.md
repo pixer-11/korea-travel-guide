@@ -83,7 +83,7 @@ faq:
   - q: What else is nearby worth visiting?
     a: The Ajman Corniche, Ajman Museum in the old fort, and City Centre Ajman mall are all a short drive away and easy to combine with a meal.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -104,11 +104,11 @@ If you're coming from Dubai or Sharjah, allow 30-45 minutes depending on traffic
 
 ## When to go
 
-Dinner is the peak time here, particularly Thursday and Friday evenings (the start of the Gulf weekend), when tables fill quickly and a short wait is common. For a calmer experience, target a weekday lunch or an early dinner around 6-7pm before the evening rush builds. During Ramadan, hours and the rhythm of service shift significantly around iftar, so if you're visiting during that period, expect the restaurant to be busiest right at sunset and plan accordingly. As with any restaurant in this category, opening hours can shift seasonally, so confirm current times before heading over.
+Dinner is the peak time here, particularly on weekend evenings, when tables fill quickly and a short wait is common. For a calmer experience, target a weekday lunch or an early dinner around 6-7pm before the evening rush builds. During Ramadan, hours and the rhythm of service shift significantly around iftar, so if you're visiting during that period, expect the restaurant to be busiest right at sunset and plan accordingly. As with any restaurant in this category, opening hours can shift seasonally, so confirm current times before heading over.
 
 ## How to visit like a local
 
-This is a genuinely popular spot rather than a hidden find, so the smart move is managing timing, not seeking secrecy. Weeknight dinners between 6 and 7pm, or a midday weekday lunch, are noticeably calmer than the Thursday-Friday evening crush. If you're set on a weekend dinner, call ahead or arrive early to avoid a wait. Larger groups in particular should try to book ahead.
+This is a genuinely popular spot rather than a hidden find, so the smart move is managing timing, not seeking secrecy. Weeknight dinners between 6 and 7pm, or a midday weekday lunch, are noticeably calmer than the weekend evening crush. If you're set on a weekend dinner, call ahead or arrive early to avoid a wait. Larger groups in particular should try to book ahead.
 
 Payment is straightforward: cards are widely accepted across UAE restaurants at this level, though carrying some cash is still sensible for smaller add-ons or in case of system downtime. Tipping isn't mandatory in the UAE, but rounding up or leaving 10% for good service is common practice and appreciated. Ordering family-style, a few mezze plates plus a mixed grill platter for the table, is how most regulars eat here rather than ordering individual mains, and it's a more economical, sociable way to sample the menu.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-the-covered-market
-srcHash: '12c39d384a9f'
+srcHash: 'c7261787b213'
 title: 'Covered Market: guía de viaje de Oxford (4.5★)'
 description: En Market Street, entre High Street y Cornmarket, el Covered Market de Oxford reúne bajo un mismo techo georgiano carnicerías, panaderías, cafeterías y pequeñas tiendas. Con una valoración de 4.5★ (11,942 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos prácticos.
 quickAnswer: En Market Street, entre High Street y Cornmarket, se encuentra el Covered Market de Oxford, un mercado cubierto de época georgiana que reúne bajo un mismo techo carnicerías, panaderías, cafeterías y pequeñas tiendas. Entre semana, el momento más tranquilo es de 8am a 10am. Los fines de semana conviene ir de 8am a 11am o de 9pm a 10pm y evitar la franja de 11am a 6pm, cuando los pasillos se llenan de gente.
@@ -24,7 +24,7 @@ Desde la década de 1770 no ha dejado de funcionar el Covered Market. Se inaugur
 
 Basta con entrar desde High Street para dejar atrás el ruido de los autobuses. Por todas partes aparecen escaparates con rótulos pintados a mano, cajas de fruta y verdura a la entrada de las tiendas y carne expuesta tras los cristales de las carnicerías. Las cafeterías conviven con fruterías, floristerías, boutiques de ropa y tiendas de regalos. Como casi todos los locales son pequeños, quien le atiende suele estar justo al otro lado del mostrador.
 
-## Cómo dar con las cuatro puertas
+## Cómo dar con las puertas
 
 El mercado tiene varios accesos, y conviene conocerlos, porque el interior es un auténtico laberinto. Si llega desde la torre Carfax (Carfax Tower), entre por los arcos de High Street. Desde Cornmarket, baje por Market Street hasta la dirección del mercado: Market St, OX1 3DZ.
 

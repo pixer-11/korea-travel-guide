@@ -33,7 +33,7 @@ tags:
 quickAnswer: The Temple of the Sun, also called the Torreón, sits inside the Machu Picchu citadel above Aguas Calientes. It is the only curved building in the city, and its east window is linked with the June solstice sunrise. You reach it on a timed Machu Picchu ticket by bus or on foot from Aguas Calientes. Your entry time and circuit decide when you see it, so check that your ticket's circuit passes it before you book.
 faq:
   - q: Where exactly is the Temple of the Sun?
-    a: It is inside the Machu Picchu citadel, in the lower urban sector next to the Royal Residence, uphill from Aguas Calientes. It is also called the Torreón.
+    a: It is inside the Machu Picchu citadel, in the upper part of the urban sector next to the Royal Residence, uphill from Aguas Calientes. It is also called the Torreón.
   - q: Can I go inside the Temple of the Sun?
     a: No. The inner chamber is closed. You see the curved wall, the windows and the carved boulder from the path above. Check that your ticket's circuit passes close to it.
   - q: How do I get there from Aguas Calientes?
@@ -44,12 +44,12 @@ faq:
     a: Probably not. The alignment happens at sunrise around the June solstice, entry is timed and the chamber is closed. Ask your guide to show you which window and which rock edge line up.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## One curve in a city of corners
 
-Everything at Machu Picchu runs in straight lines except this. Terraces step down the ridge in flat bands. House walls meet at sharp corners. Then, in the lower urban sector, a single wall of pale granite bends into a smooth half-circle, wrapped around a lump of bedrock.
+Everything at Machu Picchu runs in straight lines except this. Terraces step down the ridge in flat bands. House walls meet at sharp corners. Then, in the upper part of the urban sector, a single wall of pale granite bends into a smooth half-circle, wrapped around a lump of bedrock.
 
 That is the Temple of the Sun, known in Spanish as the **Torreón**. The masonry is the finest in the city: blocks cut so tightly that no mortar was used. They are shaped to lean slightly inward as they rise. Few of the people walking past can name it, and that suits anyone who likes to stand still and look.
 
@@ -62,7 +62,7 @@ Look for these:
 - **The trapezoidal windows.** Wider at the bottom than the top, the standard Inca shape that copes with earthquakes.
 - **The carved boulder inside.** The top of the bedrock has been cut flat, with a sharp groove along one edge.
 - **Stone pegs and niches.** Small knobs and recesses on the walls, probably used for hanging or displaying objects.
-- **The cave beneath.** Under the tower is a natural cave lined with stepped, carved stone. Hiram Bingham named it the "Royal Tomb", though no royal burial has been confirmed.
+- **The cave beneath.** Under the tower is a natural cave lined with stepped, carved stone. Hiram Bingham named it the "Royal Mausoleum", though no royal burial has been confirmed.
 
 The pairing above and below is the point. Hard, polished stonework sits in the light on top, and an earth-and-shadow cave opens underneath it. Even if you never step inside, standing at the rail makes the layout clear.
 

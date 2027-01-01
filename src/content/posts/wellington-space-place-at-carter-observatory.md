@@ -72,6 +72,7 @@ faq:
     a: Booking a planetarium session online is wise, especially on weekends, because seats in the dome are limited.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A dome on the hill
@@ -103,7 +104,7 @@ Wellington's weather decides the telescope session. If cloud or wind comes in of
 Planetarium shows run at set times and seats are limited, so book a session online before you ride up. Weekend shows are the first to sell out. Tickets and current prices are on the official Space Place website and at the front desk.
 
 - **Paying:** card and contactless are normal in New Zealand. Tipping isn't expected.
-- **Getting there:** take the Cable Car up from Cable Car Lane, off Lambton Quay. After a late session, walk back down through the Botanic Garden or take the Cable Car if it is still running. Check the last car before you go in.
+- **Getting there:** take the Cable Car up from Cable Car Lane, off Lambton Quay. The Cable Car stops at 8pm from Monday to Thursday and at 9pm on Friday and Saturday, which can be before a late session ends, so plan your way down before you go in.
 - **Driving:** there is limited parking on Salamanca Road and around Kelburn, and the Cable Car is simpler.
 - **Pair it with:** the Cable Car Museum next to the top station, the Kelburn lookout over the harbour, or a daylight walk down through the garden to the Lady Norwood Rose Garden.
 

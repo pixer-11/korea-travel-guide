@@ -16,42 +16,35 @@ heroImage:
     y: 40
 gallery: []
 place:
-  id: "ChIJEaJsvOyck2sRoHEg11ujAg8"
-  name: "Aussie World"
-  address: "1 Downunder Dr, Palmview QLD 4553, Australia"
+  id: ChIJEaJsvOyck2sRoHEg11ujAg8
+  name: Aussie World
+  address: 1 Downunder Dr, Palmview QLD 4553, Australia
   rating: 4.3
   userRatingsTotal: 3938
-  googleMapsUrl: "https://maps.google.com/?cid=1081606475368919456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1081606475368919456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -26.749752299999997
   lng: 153.04643339999998
-  phone: '+61 7 5494 5444'
-  openingHours:
-    - 'Monday: 10:00 AM – 4:00 PM'
-    - 'Tuesday: 10:00 AM – 4:00 PM'
-    - 'Wednesday: 10:00 AM – 4:00 PM'
-    - 'Thursday: 10:00 AM – 4:00 PM'
-    - 'Friday: 10:00 AM – 4:00 PM'
-    - 'Saturday: 10:00 AM – 4:00 PM'
-    - 'Sunday: 10:00 AM – 4:00 PM'
+  phone: +61 7 5494 5444
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "sunshine coast"
   - "hidden gem"
-quickAnswer: Aussie World is a long-running family theme park at 1 Downunder Dr, Palmview, on the Sunshine Coast just off the Bruce Highway. It has a mix of rides, shops and casual food, and suits families with younger kids better than thrill-seekers. Plan on half a day to a full day, and check opening days and ticket prices on the official site before you drive out.
+quickAnswer: Aussie World is a long-running family theme park at 1 Downunder Dr, Palmview, on the Sunshine Coast just off the Bruce Highway. It has a mix of rides, shops and casual food, and suits families with younger kids better than thrill-seekers. Outside Queensland school holidays it opens only Wednesday to Sunday, usually 10am to 4pm; in the holidays it opens daily except Christmas Day. Plan on half a day to a full day, and check opening days and ticket prices on the official site before you drive out.
 faq:
-  - q: "Where is Aussie World and how do I get there?"
-    a: "It's at 1 Downunder Dr, Palmview, beside the Bruce Highway (M1) on the southern Sunshine Coast. Driving is easiest: roughly an hour north of Brisbane, and a short run inland from Mooloolaba or Maroochydore. Public transport to the site is limited."
-  - q: "How long should I spend at Aussie World?"
-    a: "Half a day to a full day, depending on your children's ages. Younger kids often want the whole day. Families with older kids often pair a morning here with an afternoon at the beach."
-  - q: "Is Aussie World good for teenagers?"
-    a: "It suits children roughly under twelve best. There are a few faster rides, but teens after big roller coasters may find it tame next to the Gold Coast theme parks."
-  - q: "When is the best time to go?"
-    a: "Arrive at opening, before the morning crowds build at the popular rides. Term-time weekdays are generally calmer than weekends and Queensland school holidays. Check the official website for opening days and hours before you go."
-  - q: "What else is nearby?"
-    a: "Australia Zoo at Beerwah and the Glass House Mountains are a short drive away. For a beach afternoon, Mooloolaba and Kings Beach in Caloundra are both easy to reach from Palmview."
+  - q: Where is Aussie World and how do I get there?
+    a: 'It''s at 1 Downunder Dr, Palmview, beside the Bruce Highway (M1) on the southern Sunshine Coast. Driving is easiest: roughly an hour north of Brisbane, and a short run inland from Mooloolaba or Maroochydore. Public transport is limited, but Translink bus route 615 stops at the park.'
+  - q: How long should I spend at Aussie World?
+    a: Half a day to a full day, depending on your children's ages. Younger kids often want the whole day. Families with older kids often pair a morning here with an afternoon at the beach.
+  - q: Is Aussie World good for teenagers?
+    a: It suits children roughly under twelve best. There are a few faster rides, but teens after big roller coasters may find it tame next to the Gold Coast theme parks.
+  - q: When is the best time to go?
+    a: Arrive at opening, before the morning crowds build at the popular rides. The park is closed on Mondays and Tuesdays outside school holidays, and in term time Wednesday to Friday are generally calmer than weekends and Queensland school holidays. Check the official website for opening days and hours before you go.
+  - q: What else is nearby?
+    a: Australia Zoo at Beerwah and the Glass House Mountains are a short drive away. For a beach afternoon, Mooloolaba and Kings Beach in Caloundra are both easy to reach from Palmview.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A theme park built on a family scale
@@ -68,7 +61,7 @@ Roughly, the day breaks down into:
 
 - **Rides:** family and junior rides alongside a smaller number of faster ones. Height limits are posted at each ride.
 - **Shops:** souvenir and novelty stores near the park areas.
-- **Food:** casual, quick-service eating. This is a place for hot chips and ice creams, not sit-down lunches.
+- **Food:** casual, quick-service eating. This is mostly a place for hot chips and ice creams. For a sit-down meal, Mango's Bar and Grill is upstairs in the Banana Bender Pub in the same precinct, and bookings are essential in peak periods. You can't bring your own food into the park.
 - **Open space:** paved paths and shaded spots where parents can park the pram and watch.
 
 The ride line-up changes over the years, so check the park's official website for what's running before you promise anyone a particular ride.
@@ -77,11 +70,11 @@ The ride line-up changes over the years, so check the park's official website fo
 
 The easiest way here is to drive. The park is right beside the Bruce Highway (M1) on the southern Sunshine Coast, around an hour's drive north of Brisbane in normal traffic. From Mooloolaba or Maroochydore it's a short run inland, and Caloundra is a similar distance to the south.
 
-Public transport to Palmview is limited, and the park is designed around cars. If you're staying on the coast without a vehicle, a rideshare or taxi from Mooloolaba is usually simpler than trying to piece together bus connections.
+If you're staying on the coast without a vehicle, Translink bus route 615 stops at Aussie World, with pick-ups including Maroochydore, Mooloolaba, Sippy Downs and Landsborough Station. Check the timetable before you set out.
 
 ## Getting the most from the day
 
-Arriving at opening time is the simplest way to make the day easier. Families tend to trickle in through the morning, so the first hour usually has the shortest lines at the popular rides. Queensland school holidays and weekends will be busier than term-time weekdays.
+Arriving at opening time is the simplest way to make the day easier. Families tend to trickle in through the morning, so the first hour usually has the shortest lines at the popular rides. Queensland school holidays and weekends will be busier than Wednesday to Friday in term time.
 
 A few habits that help:
 

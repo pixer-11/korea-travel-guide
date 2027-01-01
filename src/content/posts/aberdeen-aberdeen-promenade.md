@@ -49,7 +49,7 @@ faq:
     a: Yes, sampans ferry passengers across the harbour to Ap Lei Chau for a small cash fare, a good way to see the fishing boats up close.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -62,7 +62,7 @@ You come here for the water, not the park itself. Egrets pick through the shallo
 
 The boardwalk is dotted with quirky public sculptures and oddly shaped benches, some curved like waves, some tiled in bright mosaic. Kids climb on them; nobody minds.
 
-Across the harbour you'll spot Ap Lei Chau and the hulking shape of a floating restaurant that's long been an Aberdeen landmark. Sampans still ferry passengers across for a small fare, a genuinely useful and atmospheric way to cross rather than a gimmick.
+Across the harbour you'll spot Ap Lei Chau. The Jumbo Floating Restaurant, long an Aberdeen landmark, was towed away in June 2022. Sampans still ferry passengers across for a small fare, a genuinely useful and atmospheric way to cross rather than a gimmick.
 
 Look out for:
 

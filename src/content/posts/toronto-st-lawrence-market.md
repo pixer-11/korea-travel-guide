@@ -78,21 +78,21 @@ faq:
   - q: What day is best to visit St. Lawrence Market?
     a: Saturday, if you want the farmers' market in the North Market building as well as the main hall. Sunday is the day for the antiques market. Tuesday to Friday is food only and usually calmer.
   - q: How do I get to St. Lawrence Market by transit?
-    a: Take Line 1 to King Station and walk about ten minutes east. You can also take the 504 King streetcar to Jarvis and walk two blocks south to Front Street East. From Union Station it is roughly a fifteen-minute walk east along Front Street.
+    a: Take Line 1 to King Station and walk about ten minutes east. You can also take the 504 King streetcar to Jarvis and walk one block south to Front Street East. From Union Station it is roughly a fifteen-minute walk east along Front Street.
   - q: What should I eat at St. Lawrence Market?
     a: The peameal bacon sandwich, Toronto's signature sandwich, is the classic order. After that, browse the bakeries, cheese counters and seafood stalls on the main floor and the dry goods and spices on the lower level.
   - q: How long should I spend at St. Lawrence Market?
     a: About an hour covers both floors and a bite to eat. Allow two hours if you add the Market Gallery and the weekend market across Front Street.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A brick hall on Front Street
 
 Order the peameal bacon sandwich first. It is Toronto's signature sandwich: thick slices of cornmeal-rolled back bacon on a soft bun. The South Market is the best-known place in the city to eat one, and you can carry it round the rest of the hall while you look.
 
-The building is a long red-brick hall at the corner of Front and Jarvis. Its centre section dates to the 1840s, when it was Toronto's city hall. The old council chamber upstairs now holds the Market Gallery, the City of Toronto's small exhibition space on the city's past.
+The building is a long red-brick hall at the corner of Front and Jarvis. Its centre section dates to the 1840s, when it was Toronto's city hall. The old council chamber upstairs now holds the Market Gallery, the City of Toronto's small exhibition space on the city's past. It opens Wednesday to Sunday, 11am to 4pm, and closes on statutory holidays.
 
 Inside, the floor is laid out as rows of permanent stalls under a high roof. There are more than 100 vendors, mostly bakers, butchers, fishmongers, cheese counters and specialty grocers. It is one of the most-reviewed food markets in Canada and consistently well rated, so expect company.
 
@@ -108,7 +108,7 @@ Give yourself about an hour for a proper loop with something to eat. Allow two i
 
 On weekends the market spreads across the street. The North Market building, directly across Front Street, has its own weekly schedule:
 
-- **Saturday:** the farmers' market, with growers and producers selling produce, eggs, honey and preserves. The South Market opens at 7am on Saturdays, its earliest start of the week.
+- **Saturday:** the farmers' market, with growers and producers selling produce, eggs, honey and preserves. It runs from 5am to 3pm, and the South Market across the street opens at 7am on Saturdays.
 - **Sunday:** the antiques market, with dealers' tables of china, silverware, prints and old Toronto ephemera. The South Market opens later, at 10am.
 
 The weekday market is food only. If you want the produce or the antiques, plan around those two days.
@@ -124,15 +124,15 @@ Treat this as a working market rather than a food court and it goes smoothly. A 
 - **Step out of the aisle to eat.** There is very little seating inside. On a dry day people take their food to the benches outside or to Berczy Park a block west.
 - **Bring a bag.** If you plan to buy produce, a tote saves juggling paper sacks.
 
-Saturdays draw the biggest crowds because two markets run at once. Arriving at the 7am opening usually gets you the farmers' tables before the main rush. Don't come on a Monday: the market is closed all day.
+Saturdays draw the biggest crowds because two markets run at once. The farmers' market opens at 5am, so an early start gets you to its tables before the main rush. Don't come on a Monday: the market is closed all day.
 
 ## Getting to Front and Jarvis
 
 The market is easy to reach without a car:
 
 - **Subway:** King Station on Line 1, then about ten minutes' walk east along King Street and south on Jarvis.
-- **Streetcar:** the 504 King runs along King Street. Get off at Jarvis and walk two blocks south.
-- **On foot from Union Station:** walk east along Front Street, past the Hummingbird Centre and the end of the Financial District. It takes about fifteen minutes.
+- **Streetcar:** the 504 King runs along King Street. Get off at Jarvis and walk one block south.
+- **On foot from Union Station:** walk east along Front Street, past Meridian Hall and the end of the Financial District. It takes about fifteen minutes.
 
 There are paid lots in the area, but on a Saturday transit is less stressful than parking.
 
@@ -146,4 +146,4 @@ Several stops sit within a few minutes' walk:
 - **Berczy Park**, just behind the Gooderham Building, has a fountain covered in cast-iron dogs, plus one cat.
 - **The Distillery District** is a fifteen-minute walk east, with its Victorian industrial buildings and pedestrian lanes.
 
-A good half-day runs like this: breakfast sandwich at the market, the gallery upstairs, then a slow walk east to the Distillery District.
+A good half-day runs like this: breakfast sandwich at the market, the gallery upstairs once it opens at 11am, then a slow walk east to the Distillery District.

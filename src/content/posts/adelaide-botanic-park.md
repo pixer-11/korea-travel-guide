@@ -66,7 +66,7 @@ faq:
     a: Adelaide Zoo is on Plane Tree Drive right beside the park. The River Torrens path is just north. The Art Gallery of South Australia, the South Australian Museum and the State Library line North Terrace a short walk west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 Botanic Park has no flowerbeds to speak of. It's grass and giant trees, nothing else. Massive Moreton Bay figs spread their limbs low over the lawn, their grey buttress roots fanning out across the ground like poured concrete. The shade underneath is deep enough that the grass thins out under the canopy.
 
@@ -95,7 +95,7 @@ The figs are the reason to come. They were planted well over a century ago, and 
 
 Pick your spot with care. Moreton Bay figs drop small fruit, which stains picnic rugs and attracts birds. Spreading out just past the edge of the canopy gets you dappled light without the mess. Climbing the roots is tempting, but they're living trees, and the park asks visitors to treat them gently.
 
-The rest of the park is open grass, broken up by other mature trees. There's plenty of room for a frisbee, a cricket bat or a long nap. Paths link it to the Botanic Garden, so a wander can turn into an hour among the glasshouses and themed beds next door.
+The rest of the park is open grass, broken up by other mature trees. It's a fine spot for a long nap, but ball games and throwing games aren't allowed. Paths link it to the Botanic Garden, so a wander can turn into an hour among the glasshouses and themed beds next door.
 
 ## When the park becomes a festival ground
 

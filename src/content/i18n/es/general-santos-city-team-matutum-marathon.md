@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: general-santos-city-team-matutum-marathon
-srcHash: 'df539a13a359'
+srcHash: 'ec5dde259272'
 title: 'Maratón Team Matutum: fechas, inscripciones y sede (General Santos)'
 description: Las fechas del Maratón Team Matutum son el 30 y el 31 de enero de 2027, en General Santos (General Santos City), en Cotabato del Sur, con pruebas de 5K, 10K, 21K y 42K.
 quickAnswer: 'Las fechas del Maratón Team Matutum son el 30 y el 31 de enero de 2027, en General Santos (General Santos City), en la provincia de Cotabato del Sur. Hay cuatro pruebas: 5K, 10K, 21K y 42K. De las inscripciones, la entrega de los kits y la zona de salida y meta se encarga Team Matutum, la entidad organizadora. Quienes no viven en la ciudad suelen llegar en avión al Aeropuerto Internacional de General Santos y alojarse allí una o dos noches en torno a la fecha de la carrera.'
@@ -58,4 +58,4 @@ Terminada la carrera, toca probar aquello por lo que la ciudad es famosa. GenSan
 - **Kinilaw:** atún crudo macerado en vinagre con cebolla, jengibre y guindilla
 - **Sinuglaw:** kinilaw acompañado de panceta de cerdo a la parrilla
 
-Los corredores que se quedan un día más suelen dirigirse hacia el norte, al paisaje protegido del monte Matutum (Mount Matutum Protected Landscape), al que se accede por Tupi, en Cotabato del Sur. La otra alternativa son las playas de la bahía de Sarangani, ya en la provincia vecina.
+Los corredores que se quedan un día más suelen dirigirse hacia el norte, al paisaje protegido del monte Matutum (Mount Matutum Protected Landscape), al que se accede por Tupi, en Cotabato del Sur. La otra alternativa son las playas de la bahía de Sarangani, ya en la provincia vecina. En enero de 2027, la información para viajeros del Gobierno británico desaconsejaba los viajes no esenciales a la mayor parte de Mindanao, incluida General Santos.

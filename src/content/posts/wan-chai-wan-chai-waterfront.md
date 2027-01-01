@@ -42,10 +42,10 @@ faq:
     a: Nearby are the Hong Kong Convention and Exhibition Centre, Golden Bauhinia Square, and the Wan Chai Ferry Pier with Star Ferry crossings to Tsim Sha Tsui. The restaurants and bars of Lockhart Road and Jaffe Road are a short footbridge walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
-Victoria Harbour is narrowest here. From the railings of Wan Chai Waterfront, Tsim Sha Tsui feels close enough to read the hotel signs on the far shore. Ferries, barges and tour junks cross the water in front of you, and the wake slaps against the seawall below your feet.
+From the railings of Wan Chai Waterfront, Tsim Sha Tsui feels close enough to read the hotel signs on the far shore. Ferries, barges and tour junks cross the water in front of you, and the wake slaps against the seawall below your feet.
 
 The promenade is a flat, open strip of paving, benches and planting. On one side is the curving glass-and-steel bulk of the Hong Kong Convention and Exhibition Centre, and on the other is the water. Compared with the walkways around the Star Ferry in Tsim Sha Tsui, it gets far fewer visitors, and that is most of the appeal.
 
@@ -72,7 +72,7 @@ The footbridge signs point to "HKCEC" and "Golden Bauhinia Square". Follow those
 
 ## Timing your walk around the light
 
-Late afternoon into dusk is the window to aim for. The sun sets behind you in the west, so the Kowloon side takes the last warm light on its facades. Then the towers light up one after another.
+Late afternoon into dusk is the window to aim for. The sun sets in the west, off to your left as you face the water, so the Kowloon side takes the last warm light on its facades. Then the towers light up one after another.
 
 There is no show time to plan around any more. The nightly Symphony of Lights ended on 18 November 2026, after 22 years, so stay for as long as you like the view.
 

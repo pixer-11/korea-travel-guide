@@ -81,14 +81,14 @@ faq:
     a: The Cable Car Museum is right beside the Kelburn terminal. Space Place at Carter Observatory and the Wellington Botanic Garden are a short walk away. The Lady Norwood Rose Garden and Bolton Street Cemetery are on the walk back down to the city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A red car in a shopping street
 
 The bottom station is easy to walk straight past. It sits down a narrow lane off Lambton Quay, Wellington's main office and shopping strip, between shopfronts and suit-wearing foot traffic. Then the lane opens onto a platform, a bright red car and a track that tilts steeply up the hill.
 
-This has been running since 1902. It is the only cable car still operating in New Zealand, and it has never been purely a tourist ride. Students, commuters and Kelburn residents use it as their way home, which is why it starts early in the morning.
+This has been running since 1902. It is the last historic funicular in New Zealand, and it has never been purely a tourist ride. Students, commuters and Kelburn residents use it as their way home, which is why it starts early in the morning.
 
 ## Five minutes, four stops
 
@@ -136,7 +136,7 @@ The ride is very popular with visitors, and on fine weekends the line at the bot
 - **Weekdays** are quietest from 8am to 9am and from 7pm to 8pm Monday to Thursday or 7pm to 9pm on Friday, except on public holidays.
 - **Weekends** are quietest from 9am to 11am and from 5pm until closing, normally 9pm on Saturday and 7pm on Sunday. Avoid 11am to 5pm, when the queues form.
 
-Buy your ticket at the Lambton Quay terminal before you join the boarding line. Check the official Wellington Cable Car site for current fares and payment options; regular riders tap on with a transport card. If you plan to walk down, ask for a single.
+Buy your ticket at the Lambton Quay terminal before you join the boarding line. Check the official Wellington Cable Car site for fares and payment options; regular riders can use the Cable Car's own multi-trip or membership cards, but not the Snapper transport card. If you plan to walk down, ask for a single.
 
 On board, hold the rail or sit down. The car starts and stops on a real gradient. During the weekday morning and late-afternoon commute, step aside for students heading to the Salamanca stop rather than crowding the doors with a camera.
 

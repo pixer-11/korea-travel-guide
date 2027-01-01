@@ -86,7 +86,7 @@ faq:
       Town, offering views over the district and San Diego River valley.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -99,7 +99,7 @@ The park covers six blocks around a dusty central plaza, ringed by adobe and woo
 
 The park sits at San Diego Avenue and Twiggs Street, in the Old Town neighborhood northwest of downtown. The Old Town Transit Center, right at the park's edge, is served by the MTS Trolley Blue and Green Lines plus Amtrak Pacific Surfliner and Coaster trains.
 
-Driving in, you'll find paid lots along Congress Street and Juan Street. Street parking fills fast on weekends, so arrive early if you're not taking transit.
+Driving in, the park's parking lots are free for up to four hours. Street parking fills fast on weekends, so arrive early if you're not taking transit.
 
 ## What to see and do
 
@@ -108,9 +108,9 @@ Start at the Robinson-Rose House, the visitor center, for a free map and short f
 Highlights worth building time around:
 
 - **Seeley Stable**, a recreated 1860s stagecoach stop packed with carriages and saddlery
-- **Mason Street School**, San Diego's first schoolhouse, a one-room adobe from 1865
+- **Mason Street School**, San Diego's first schoolhouse, a single room dating from 1865
 - **La Casa de Estudillo**, a grand adobe hacienda with period-furnished rooms and a courtyard garden
-- **Whaley House**, just across the street, one of the most-visited reputedly haunted houses in the country (separate admission)
+- **Whaley House**, one of the most-visited reputedly haunted houses in the country (separate admission)
 
 Most of the park's museum buildings are free to enter. Interpretive performances (blacksmithing demos, historic reenactments) run on a rotating schedule, so check the day's posted times when you arrive.
 
@@ -134,6 +134,6 @@ Come on a weekday morning if your schedule allows it, 10am to noon is measurably
 
 Wear shoes that handle packed dirt and gravel paths, the plaza and side lots aren't paved. Bring a refillable water bottle; shade is limited and there's no charge to walk the grounds.
 
-Skip the sit-down restaurant queues at peak lunch hour by eating at 11am or after 2pm instead. If you want Whaley House's interior, buy that ticket separately and early. It's a distinct historic site next door, not part of the free state park, and it sells out on weekends.
+Skip the sit-down restaurant queues at peak lunch hour by eating at 11am or after 2pm instead. If you want Whaley House's interior, buy that ticket separately. It's a distinct historic site, not part of the free state park.
 
 Locals treat the shaded benches near the Estudillo courtyard as the best rest stop, quieter than the main plaza, and a good spot to read the placards without dodging foot traffic.

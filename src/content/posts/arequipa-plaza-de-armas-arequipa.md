@@ -53,14 +53,14 @@ faq:
   - q: How long should I spend at the Plaza de Armas?
     a: Allow about an hour for the square and the cathedral, more if you stop for a drink on a portal balcony. Add a couple of hours if you continue to Santa Catalina Monastery, a few blocks north.
   - q: Can I go inside Arequipa Cathedral?
-    a: Yes. The cathedral offers guided visits and has a museum, and inside you'll find a large Belgian organ and a carved pulpit with the devil at its base. Visiting hours and mass times change, so check the cathedral's posted notices before you go, and avoid taking photos during services.
+    a: Yes. The cathedral offers guided visits and has a museum that opens Monday to Saturday, and inside you'll find a large Belgian organ and a carved pulpit with the devil at its base. Visiting hours and mass times change, so check the cathedral's posted notices before you go, and avoid taking photos during services.
   - q: How do I get to the Plaza de Armas from the airport or bus terminal?
     a: Arequipa has no metro. Take an official taxi or use a ride-hailing app from Rodríguez Ballón airport or the Terrapuerto bus terminal and ask for "Plaza de Armas". From hotels in the historic centre, it's usually a short walk.
   - q: What is there to see near the Plaza de Armas?
     a: Iglesia de la Compañía and its cloisters are just off the southeast corner. Santa Catalina Monastery is a few blocks north, and Calle Mercaderes is a pedestrian street leading off the square. The Yanahuara viewpoint, across the Chili River, frames El Misti through sillar arches.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## White stone, three volcanoes
@@ -80,13 +80,13 @@ Inside, two things deserve most of your attention:
 - **The organ**: a large Belgian-built instrument, often cited as one of the biggest in South America.
 - **The pulpit**: carved wood with the devil writhing at its base, crushed beneath the preacher.
 
-The cathedral runs guided visits and has a small museum. Its visiting hours are separate from mass times, and both change, so check the cathedral's own notices before planning around them.
+The cathedral runs guided visits and has a small museum, which opens Monday to Saturday. Its visiting hours are separate from mass times, and both change, so check the cathedral's own notices before planning around them.
 
 ## Under the portales
 
 The other three sides are lined with two-storey arcades called portales. The ground floor is a shaded colonnade of shops, travel agencies and restaurant entrances. Upstairs, cafés and restaurants open onto long balconies facing the cathedral.
 
-Those balconies are the reason to sit down here. Order a coffee upstairs and you get the whole composition at once: towers, palms, fountain and, on a clear day, the volcano. The arcade on the west side holds the municipal building. Expect restaurant staff under the arches to hand you menus as you pass.
+Those balconies are the reason to sit down here. Order a coffee upstairs and you get the whole composition at once: towers, palms, fountain and, on a clear day, the volcano. The arcade on the south side holds the municipal building. Expect restaurant staff under the arches to hand you menus as you pass.
 
 ## When El Misti shows up
 

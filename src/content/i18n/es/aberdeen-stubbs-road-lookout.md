@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: aberdeen-stubbs-road-lookout
-srcHash: 'f73d78823785'
-title: 'Mirador de Stubbs Road: guía de viaje de Aberdeen (4.3★)'
+srcHash: 'fc465721152b'
+title: 'Mirador de Stubbs Road: guía de viaje de Wan Chai (4.3★)'
 description: En lo alto de la ladera que domina Happy Valley, junto a Stubbs Road, se encuentra este mirador gratuito al borde de la carretera. Con una valoración de 4.3★ (424 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos prácticos.
-quickAnswer: El mirador de Stubbs Road (Stubbs Road Lookout) es una plataforma gratuita situada al borde de Stubbs Road, en lo alto de la ladera que domina Happy Valley. Aunque suele incluirse en la zona de Aberdeen y el Peak, su vista cae directamente sobre el hipódromo, Causeway Bay y el puerto Victoria (Victoria Harbour), hasta las colinas de Kowloon. Lo ideal es acudir entre semana de 7am a 8am o, para ver el skyline iluminado, los fines de semana de 8pm–9pm. Conviene evitar las tardes del fin de semana, de 1pm a 7pm.
+quickAnswer: El mirador de Stubbs Road (Stubbs Road Lookout) es una plataforma gratuita situada al borde de Stubbs Road, en lo alto de la ladera que domina Happy Valley. Está en el distrito de Wan Chai, en Mid-Levels, y su vista cae directamente sobre el hipódromo, Causeway Bay y el puerto Victoria (Victoria Harbour), hasta las colinas de Kowloon. Lo ideal es acudir entre semana de 7am a 8am o, para ver el skyline iluminado, los fines de semana de 8pm–9pm. Conviene evitar las tardes del fin de semana, de 1pm a 7pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador de Stubbs Road?
     a: Entre semana, la franja más tranquila suele ser de 7am a 8am. Los fines de semana, hay menos gente de 7am a 9am y de 8pm a 9pm. Es preferible no ir un fin de semana entre la 1pm y las 7pm, que es cuando suele haber más afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 20–30 minutos junto a la barandilla. Si quiere fotografiar el atardecer o combinar la parada con un paseo por Bowen Road o una subida hasta Wan Chai Gap, reserve más tiempo.
   - q: ¿Hay servicios en el mirador?
-    a: No. Al no haber aseos, papeleras ni puestos de comida o bebida, conviene llevar agua y recoger sus propios residuos.
+    a: No muchos. Hay contenedores de reciclaje para metales, papel y plásticos, pero no aseos ni puestos de comida o bebida, así que conviene llevar agua y recoger los demás residuos.
 ---
 
 ## Una barandilla sobre Happy Valley
@@ -48,7 +48,7 @@ El principal peligro es el borde de la carretera, y quienes conocen el lugar lo 
 
 - **Quédese del lado de la barandilla.** No baje nunca a la calzada para buscar un encuadre más amplio: los autobuses y taxis toman la curva casi sin previo aviso.
 - **Ocupe poco espacio.** Si trae trípode, mantenga las patas recogidas para dejar libre el paso a los corredores, ya que muchos aficionados de la zona incluyen Stubbs Road en sus recorridos.
-- **Traiga lo necesario.** En la plataforma no hay aseos, bebidas ni papeleras, de modo que deberá bajar sus residuos consigo.
+- **Traiga lo necesario.** En la plataforma hay contenedores de reciclaje, pero no aseos ni bebidas, de modo que deberá bajar consigo cualquier otro residuo.
 - **Organice la vuelta antes de salir de la ciudad.** Por aquí arriba rara vez pasan taxis libres. Infórmese de cuándo llega el siguiente autobús de la línea 15 o prepárese para volver andando.
 
 Si le apetece caminar desde aquí, puede subir hasta Wan Chai Gap o bajar hacia Bowen Road. En ambos casos, el descenso a la ciudad le regalará nuevas vistas del puerto.

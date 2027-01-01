@@ -1,6 +1,6 @@
 ---
 title: "AUYL: Where to Eat in Almaty (4.7★)"
-description: "AUYL is a restaurant in Almaty on Kerey-Zhanibek Khandar street, well rated by diners, on the pricier side and still fairly under the radar."
+description: AUYL is a neo-nomad restaurant on Kerey-Zhanibek Khandar street in the Medeu mountains above Almaty, well rated by diners and on the pricier side.
 country: "Kazakhstan"
 region: "Almaty"
 category: "restaurant"
@@ -62,32 +62,32 @@ place:
 tags:
   - "almaty"
   - "local restaurant"
-quickAnswer: "AUYL is a restaurant in Almaty on Kerey-Zhanibek Khandar street, well rated by diners, on the pricier side and still fairly under the radar. It's usually calmest from 9pm to 11pm on any day of the week. On weekends, try not to come between 12pm and 8pm, when it's at its busiest."
+quickAnswer: AUYL is a neo-nomad restaurant on Kerey-Zhanibek Khandar street in the Medeu mountains above Almaty, well rated by diners and on the pricier side. It's usually calmest from 9pm to 11pm on any day of the week. On weekends, try not to come between 12pm and 8pm, when it's at its busiest.
 faq:
   - q: When is the quietest time to visit AUYL?
     a: It's usually calmest from 9pm to 11pm, on weekdays and weekends. On Saturdays and Sundays, avoid 12pm to 8pm, the busiest stretch.
   - q: What are AUYL's opening hours?
     a: It opens from noon to midnight Sunday to Thursday and from noon to 1am on Friday and Saturday.
   - q: How do I get to AUYL?
-    a: Book a Yandex Go taxi and paste the Cyrillic address, улица Керей-Жанибек хандар 586, Almaty 050020. Check the pin lands on number 586.
+    a: Book a Yandex Go taxi up to Medeu and paste the Cyrillic address, улица Керей-Жанибек хандар 586, Almaty 050020. Check the pin lands on number 586.
   - q: Do I need a reservation?
     a: For weekend afternoons and early evenings, yes, it's wise. Your hotel can book by phone. Late weekday tables are usually easier to get without one.
   - q: Should I tip at AUYL?
     a: Check the bill for a service charge (обслуживание) first. If one is included, no extra tip is expected. If not, around ten percent is customary in Almaty.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
-## A village name on a city street
+## A village name above the city
 
-*Auyl* is the Kazakh word for village. In Kazakhstan the word carries a lot: the family home in the steppe, the relatives you visit in summer, the table that never seems to empty. When a city restaurant takes that name, it is promising something about hospitality before you have seen a menu.
+*Auyl* is the Kazakh word for village. In Kazakhstan the word carries a lot: the family home in the steppe, the relatives you visit in summer, the table that never seems to empty. When an Almaty restaurant takes that name, it is promising something about hospitality before you have seen a menu.
 
-You'll find AUYL at Kerey-Zhanibek Khandar street 586 (улица Керей-Жанибек хандар 586), postcode 050020. It has a strong rating from a few hundred reviews. That is a modest number for a city of Almaty's size, and it tells you the place is well liked without being overrun.
+You'll find AUYL at Kerey-Zhanibek Khandar street 586 (улица Керей-Жанибек хандар 586), postcode 050020. The shell of the building is a relocated Soviet-era yurt. It has a strong rating from a few hundred reviews. That is a modest number for a city of Almaty's size.
 
 ## Why it earns a dinner slot
 
-Almaty has plenty of famous dining rooms that fill with tour groups. AUYL isn't one of them. If you want a considered meal somewhere that still feels like a find, it suits a first or last evening in the city.
+AUYL is no secret: Tatler has listed it among the best restaurants in Asia-Pacific. If you want a considered meal of neo-nomad fire cooking, it suits a first or last evening in the city.
 
 Prices sit on the pricier side for Almaty. Treat it as a proper sit-down dinner, not a quick lunch between sights. The menu with current prices is posted at the restaurant, so check it there instead of relying on anything you read secondhand.
 
@@ -116,12 +116,12 @@ Restaurant customs here are easy to handle once you know a few habits:
 
 ## Getting there without guesswork
 
-Use a ride-hailing app. Yandex Go is the standard in Almaty, it's cheap by European standards, and drivers follow the pin, so you don't need to explain the route. Paste the address in Cyrillic, **улица Керей-Жанибек хандар 586**, so the app finds the right building.
+The restaurant sits just up from the famous Medeu skating rink, so take a ride-hailing car. Yandex Go is the standard in Almaty, it's cheap by European standards, and drivers follow the pin, so you don't need to explain the route. Paste the address in Cyrillic, **улица Керей-Жанибек хандар 586**, so the app finds the right building.
 
-Street numbers on long Almaty streets can run far apart. Check that the pin lands on number 586 before you confirm. After a late dinner, order your return car from the table. Pick-ups at night are usually quick.
+Street numbers on long Almaty streets can run far apart. Check that the pin lands on number 586 before you confirm. After a late dinner, order your return car from the table. Allow some waiting time, as the car may have to drive up to Medeu.
 
 ## Building an evening around it
 
-Because AUYL is at its best late, use the daylight for something else. Almaty's big outdoor sights, such as Kok-Tobe hill or the Medeu valley road toward Shymbulak, take up an afternoon. You can be back in the city and showered before a 9pm table.
+Because AUYL is at its best late, use the daylight for something else. Almaty's big outdoor sights, such as Kok-Tobe hill or the Medeu valley road toward Shymbulak, take up an afternoon. You can go back to the city to freshen up and still make a 9pm table.
 
 On a weekend that order matters even more. Spend the busy 12pm–8pm stretch in the mountains or at the Green Bazaar, then sit down once the lunch and early-dinner crowds have gone. You'll have the quieter room, an easier conversation with your server, and no queue at the door.

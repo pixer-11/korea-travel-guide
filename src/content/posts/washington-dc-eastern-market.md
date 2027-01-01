@@ -62,27 +62,21 @@ place:
 tags:
   - washington dc
   - local market
-quickAnswer: >-
-  Eastern Market in Washington DC's Capitol Hill neighborhood is the city's
-  oldest continually operating public market, open Tuesday through Sunday
-  (closed Monday) at 225 7th St SE. Weekends are busiest from 9am to 5pm; if you
-  want elbow room, aim for the last hour before closing, 5pm-6pm Saturday. Come
-  for the food hall counters, the Saturday and Sunday outdoor arts market, and
-  blue crabs sold by the pound.
+quickAnswer: Eastern Market in Washington DC's Capitol Hill neighborhood is the city's oldest continually operating public market, open Tuesday through Sunday (closed Monday) at 225 7th St SE. Weekends are busiest from 9am to 5pm; if you want elbow room, aim for the last hour before closing, 5pm-6pm Saturday. Come for the food hall counters, the Saturday and Sunday outdoor arts market (9am to 4pm), and blue crabs sold by the pound.
 faq:
   - q: What Metro station is closest to Eastern Market?
     a: Eastern Market station, served by the Blue, Orange and Silver lines, is about a block from the market entrance on 7th Street SE.
   - q: Is Eastern Market open on Mondays?
-    a: No. It's closed Mondays; the indoor food hall runs Tuesday through Sunday, and the outdoor arts and farmers market only happens Saturday and Sunday.
+    a: No. It's closed Mondays; the indoor food hall runs Tuesday through Sunday, and the outdoor market runs Saturday and Sunday from 9am to 4pm and Tuesday from 12pm to 4pm.
   - q: When is Eastern Market least crowded?
-    a: The quietest weekend window is 5pm–6pm on Saturday, right before closing. Weekday mornings (Tue-Fri) are generally calmer since there's no outdoor market to draw extra crowds.
+    a: The quietest weekend window is 5pm–6pm on Saturday, right before closing. Weekday mornings (Tue-Fri) are generally calmer since the outdoor market isn't set up then.
   - q: What should I eat there?
-    a: Market Lunch's counter (griddle cakes, crab cakes) is the classic order, and the seafood counter sells blue crabs by the pound in season. The bakery and butcher counters are also local staples.
+    a: Market Lunch's counter (griddle cakes, crab cakes), which serves until 2:30pm, is the classic order, and the seafood counter sells blue crabs by the pound in season. The bakery and butcher counters are also local staples.
   - q: What's nearby if I want to extend the visit?
     a: The U.S. Capitol grounds and Barracks Row's restaurant strip on 8th Street SE are both a short walk from the market.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## What you're walking into
 
@@ -92,17 +86,17 @@ It's rated 4.6 from well over 4,000 reviews, and it's a known destination, not a
 
 ## Navigating the building and the street
 
-Inside, the layout is simple: one long room, counters on both sides, a shared row of tables in the middle for eating. The merchants sell meat, poultry, seafood, cheese, fresh pasta, baked goods and flowers, and Market Lunch cooks at its own counter. Outside:
+Inside, the layout is simple: one long room, counters on both sides, a shared row of tables in the middle for eating. The merchants sell meat, poultry, seafood, cheese, fresh pasta, baked goods and flowers, and Market Lunch cooks at its own counter. Here is how the week runs:
 
 - Saturdays: full farmers line plus arts and crafts vendors along 7th Street
-- Sundays: a smaller flea-market and crafts lineup, hours run 8am-5pm (an hour shorter than Saturday)
-- Weekdays (Tue-Fri, 8am-6pm): indoor food hall only, no outdoor market
+- Sundays: a smaller flea-market and crafts lineup outside from 9am to 4pm; the indoor market is open 8am-5pm, closing an hour earlier than on Saturday
+- Weekdays (Tue-Fri, 8am-6pm): indoor food hall, plus an outdoor market on Tuesdays from 12pm to 4pm
 
 Blue crabs, when in season, are sold by the pound at the seafood counter and are the thing regulars queue for.
 
 ## Timing it right
 
-Weekends draw crowds steadily from 9am to 5pm, so a 10am Saturday arrival means hunting for a table. The market's own quiet window is the last hour, 5pm-6pm on Saturday, when vendors are still open but the crowd has thinned. Weekdays are calmer across the board since the outdoor stalls don't set up.
+Weekends draw crowds steadily from 9am to 5pm, so a 10am Saturday arrival means hunting for a table. The market's own quiet window is the last hour, 5pm-6pm on Saturday, when the indoor merchants are still open but the outdoor market has closed and the crowd has thinned. Weekdays are calmer across the board.
 
 If brunch is the goal, the crowded window is also the point: the smell of griddle cakes and coffee at Market Lunch's counter is part of why people wait. If you just need groceries or crab cakes to go, a weekday morning is faster and the counters aren't backed up.
 

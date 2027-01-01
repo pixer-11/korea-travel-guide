@@ -1,6 +1,6 @@
 ---
 title: 'Alishan Forest Railway Garage Park: Chiayi Travel Guide (4.3★)'
-description: This is the historic rail yard beside Chiayi Station (East District), not the mountain resort of Alishan itself — a green, walkable park of retired steam and diesel locomotives, freight cars and old repair sheds. 4.3★ (8,707 reviews). What visitors say, hours, and tips.
+description: This is the historic rail yard by Beimen Station in Chiayi City's East District, not the mountain resort of Alishan itself — a green, walkable park of retired steam and diesel locomotives, freight cars and old repair sheds. 4.3★ (8,707 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction
@@ -60,46 +60,31 @@ place:
 tags:
   - chiayi
   - park
-quickAnswer: >-
-  This is the historic rail yard beside Chiayi Station (East District), not the
-  mountain resort of Alishan itself — a green, walkable park of retired steam
-  and diesel locomotives, freight cars and old repair sheds. It's open daily
-  8am–6pm and free to wander through. Arrive right at 8am, before the 11am–6pm
-  weekend crush, to have the tracks nearly to yourself.
+quickAnswer: This is the historic rail yard by Beimen Station in Chiayi City's East District, not the mountain resort of Alishan itself — a green, walkable park of retired steam and diesel locomotives, freight cars and old repair sheds. It's open daily 8am–6pm and free to wander through. Arrive right at 8am, before the 11am–6pm weekend crush, to have the tracks nearly to yourself.
 faq:
   - q: Is this the same as visiting Alishan mountain?
-    a: >-
-      No. The Garage Park is in Chiayi City, next to Chiayi Station — the
-      historic base of the Alishan Forest Railway. The mountain scenery and
-      forest recreation area are a separate trip further up the line.
+    a: No. The Garage Park is in Chiayi City, by Beimen Station — the historic base of the Alishan Forest Railway. The mountain scenery and forest recreation area are a separate trip further up the line.
   - q: What are the opening hours?
-    a: 'It''s open daily from 8:00 AM to 6:00 PM, with no listed closing day.'
+    a: It's open daily from 8:00 AM to 6:00 PM, with no listed closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 8am and 9am, right at
-      opening. Weekends get busy from 11am onward, so aim to arrive early.
+    a: Both weekdays and weekends are calmest between 8am and 9am, right at opening. Weekends get busy from 11am onward, so aim to arrive early.
   - q: How long should I spend there?
-    a: >-
-      Most visitors need 45 minutes to an hour, longer if you want to read the
-      exhibit boards and photograph each locomotive in detail.
+    a: Most visitors need 45 minutes to an hour, longer if you want to read the exhibit boards and photograph each locomotive in detail.
   - q: Is there an entrance fee?
-    a: >-
-      The park is generally free and unticketed to walk through, though it's
-      worth confirming current admission policy before you go since these
-      details can change.
+    a: The park is generally free and unticketed to walk through, though it's worth confirming current admission policy before you go since these details can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You come here for rusted iron and quiet green space, not mountain scenery. The Garage Park sits right beside Chiayi Station, the historic starting point of the Alishan Forest Railway line that once hauled cypress logs down from the mountains.
+You come here for rusted iron and quiet green space, not mountain scenery. The Garage Park sits by Beimen Station on the Alishan Forest Railway, the line that once hauled cypress logs down from the mountains. The line starts at Chiayi Station, 1.6 km away.
 
 Retired Shay steam locomotives, diesel engines, freight wagons and old passenger cars sit parked under trees and repair sheds. Some are roped off for viewing, others you can climb around and photograph up close.
 
 ## Getting there
 
-The park is a short walk from Chiayi Station's back exit, at No. 2, Linsen W. Road, Beimen Village, East District. If you're coming by train, take a westbound service to Chiayi on the Taiwan Railway main line, then follow signs toward Beimen.
+The park is more than a kilometer northeast of Chiayi Station, at No. 2, Linsen W. Road, Beimen Village, East District. If you're coming by train, take a Taiwan Railway train to Chiayi, then follow signs toward Beimen.
 
 Many visitors combine it with a ride on the narrow-gauge forest railway itself, since the old Beimen Station and workshop buildings sit right alongside the yard. It's flat, shaded in parts, and easy to cover on foot in under an hour.
 

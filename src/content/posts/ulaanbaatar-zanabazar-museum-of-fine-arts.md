@@ -38,32 +38,32 @@ place:
       - 13
       - 14
     venueId: ven_3832766d73435f4b416e4952306c6c53756c454f6e576e4a496843
-  hoursOmitted: opens an hour later and closes an hour earlier in winter; weekend hours vary
+  hoursOmitted: Hours change with the season and the day of the week, see the guide
 tags:
   - "ulaanbaatar"
   - "Zanabazar Museum of Fine Arts"
-quickAnswer: The Zanabazar Museum of Fine Arts in central Ulaanbaatar sits a short walk west of Sükhbaatar Square. It holds the gilded bronze Buddhas and Taras of Zanabazar, Mongolia's 17th-century sculptor-monk, plus a long run of Mongolian painting and thangka. Come soon after opening, which is 9am in summer and 10am in winter. Avoid weekend afternoons from 1pm to 3pm, when it is busiest.
+quickAnswer: The Zanabazar Museum of Fine Arts in central Ulaanbaatar sits a short walk west of Sükhbaatar Square. It holds the gilded bronze Buddhas and Taras of Zanabazar, Mongolia's 17th-century sculptor-monk, plus a long run of Mongolian painting and thangka. Come soon after opening, which is 9am except on winter weekends, when it is 10am. Avoid weekend afternoons from 1pm to 3pm, when it is busiest.
 faq:
   - q: When is the quietest time to visit the Zanabazar Museum of Fine Arts?
     a: It is quietest from opening until 11am on weekdays and until 12pm at weekends. Avoid weekends between 1pm and 3pm, which is the busiest period.
   - q: What are the opening hours?
-    a: From May to September it opens 9am–6pm. In winter it opens 10am–5pm. Weekend hours can be shorter, and the museum may close on public holidays, so check before you go.
+    a: From May to September it opens 9am–6pm. In winter it opens 9am–5pm on weekdays and 10am–5pm at weekends, and the ticket desk closes at 4pm. The museum may close on public holidays, so check before you go.
   - q: How long should I spend there?
     a: Allow 60–90 minutes for the full collection. If you focus on Zanabazar's bronzes and B. Sharav's painting One Day in Mongolia, about 45 minutes is enough.
   - q: How do I get there from Sükhbaatar Square?
-    a: The museum is on Sambuu Street in Chingeltei district, about a ten-minute walk west of the square. There is no metro in Ulaanbaatar. Walking is usually quicker than a taxi in central traffic.
+    a: The museum is on Builders' Square, on Tourist Street in Chingeltei district, about a ten-minute walk west of Sükhbaatar Square. There is no metro in Ulaanbaatar. Walking is usually quicker than a taxi in central traffic.
   - q: What else is nearby?
     a: Sükhbaatar Square, the National Museum of Mongolia, the Choijin Lama Temple Museum and the State Department Store are all within walking distance. Together they make an easy half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A small museum built around one man's hands
 
 Most visitors to Ulaanbaatar head straight for the big museums on the square. This one is a few streets away and gets far fewer people. It is a compact, two-floor collection, and its heart is a set of gilded bronze figures cast more than three centuries ago by Öndör Gegeen Zanabazar.
 
-Zanabazar (1635–1723) was the first Jebtsundamba Khutuktu, the head of Buddhism in Mongolia. He was also a sculptor, a painter and the inventor of the Soyombo script, whose symbol now sits on the national flag. The museum opened in 1966 and took his name. His work is the reason to come, and the rest of the collection gives it context.
+Zanabazar (1635–1723) was the first Jebtsundamba Khutuktu, the head of Buddhism in Mongolia. He was also a sculptor, a painter and the inventor of the Soyombo script, whose symbol now sits on the national flag. The museum opened in 1966 and was named after him in 1995. His work is the reason to come, and the rest of the collection gives it context.
 
 ## Zanabazar's Taras and the bronze gallery
 
@@ -105,13 +105,13 @@ A few things make the visit smoother:
 
 The timing here is simple. It is quietest from opening until 11am on weekdays and until 12pm at weekends. In those windows you can usually stand in front of the Taras without anyone at your shoulder.
 
-Try not to arrive between 1pm and 3pm on a Saturday or Sunday. That is the busiest stretch, and in rooms this size a few groups fill the space. The museum can also close earlier at weekends, around 4:30pm, so a mid-afternoon start leaves you rushing.
+Try not to arrive between 1pm and 3pm on a Saturday or Sunday. That is the busiest stretch, and in rooms this size a few groups fill the space. The ticket desk closes an hour before the museum, so don't leave your visit until late afternoon.
 
-In winter the museum opens an hour later and closes an hour earlier, at 10am and 5pm. Hours also change on public holidays, especially around Tsagaan Sar and Naadam, so check before you go.
+In winter the museum closes an hour earlier than in summer, at 5pm, and at weekends it also opens an hour later, at 10am. Hours also change on public holidays, especially around Tsagaan Sar and Naadam, so check before you go.
 
 ## Finding it, and where to walk next
 
-The museum's address is Sambuu Street, Chingeltei district, west of Sükhbaatar Square (also called Chinggis Square). Ulaanbaatar has no metro, so walk from the square in about ten minutes or take a taxi. City traffic is often slow enough that walking is faster for short hops.
+The museum's address is Builders' Square, Tourist Street, Chingeltei district, west of Sükhbaatar Square (also called Chinggis Square). Ulaanbaatar has no metro, so walk from the square in about ten minutes or take a taxi. City traffic is often slow enough that walking is faster for short hops.
 
 It fits neatly into a half-day loop on foot:
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ushuaia-museo-del-fin-del-mundo
-srcHash: 'd78324518585'
+srcHash: '72265ae3f417'
 title: 'Museo del Fin del Mundo: guía de viaje de Ushuaia (4.3★)'
 description: 'Frente al muelle turístico, en la costanera de Ushuaia (Av. Maipú 173), el Museo del Fin del Mundo reúne en poco espacio historia e historia natural. Valoración de 4.3★ (4,247 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Frente al muelle turístico, en plena costanera de Ushuaia, se encuentra el Museo del Fin del Mundo (Av. Maipú 173), un museo pequeño de historia e historia natural. Sus salas están dedicadas a los pueblos yámana y selk'nam, a los naufragios, a la caza de ballenas y a las aves marinas del canal Beagle. Abre de lunes a viernes de 10am–7pm y los sábados de 1pm–7pm, mientras que los domingos permanece cerrado. Como la mayor afluencia se concentra los fines de semana de 4pm–6pm, lo más recomendable es visitarlo entre semana o el sábado a primera hora de la tarde.
+quickAnswer: Frente al muelle turístico, en plena costanera de Ushuaia, se encuentra el Museo del Fin del Mundo (Av. Maipú 173), un museo pequeño de historia e historia natural. Sus salas están dedicadas a los pueblos yámana y selk'nam, a los naufragios, a la caza de ballenas y a las aves marinas del canal Beagle. Abre de lunes a viernes de 10am–7pm y los sábados de 1pm–7pm, mientras que los domingos y los días festivos permanece cerrado. Como la mayor afluencia se concentra los fines de semana de 4pm–6pm, lo más recomendable es visitarlo entre semana o el sábado a primera hora de la tarde.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo del Fin del Mundo?
     a: No se dispone de datos sobre las horas de menor afluencia, pero sí se sabe que los fines de semana de 4pm–6pm es cuando más gente acude, de modo que conviene evitar el final de la tarde del sábado. Una opción sensata son las mañanas de entre semana, cerca de la apertura de las 10am, sobre todo si no hay ningún crucero grande atracado en el puerto.
   - q: ¿Abre el Museo del Fin del Mundo los domingos?
-    a: No. Los domingos permanece cerrado. De lunes a viernes abre de 10am–7pm y los sábados, de 1pm–7pm. Dado que el horario puede variar según la temporada y los días festivos, consulte los canales oficiales antes de ir.
+    a: No. Cierra los domingos y festivos. De lunes a viernes abre de 10am–7pm y los sábados, de 1pm–7pm. Dado que el horario puede variar según la temporada y los días festivos, consulte los canales oficiales antes de ir.
   - q: ¿Cuánto tiempo hace falta para recorrer el museo?
     a: Con una hora aproximadamente se recorren las salas sin prisas. Si quiere leer con detenimiento los paneles sobre los pueblos yámana y selk'nam, los naufragios y la caza de ballenas, calcule hasta noventa minutos.
   - q: ¿Cómo se llega al Museo del Fin del Mundo?
@@ -37,13 +37,13 @@ Estos son los ejes del recorrido:
 
 ## Un antiguo banco en el extremo del mapa
 
-El propio edificio cuenta parte de la historia. Construido en 1903, figura entre las estructuras más antiguas que se conservan en una costanera hoy repleta de agencias de excursiones y tiendas de material de montaña. Durante buena parte del siglo XX albergó la sucursal bancaria de la ciudad, y en 1979 se inauguró en él el museo.
+El propio edificio cuenta parte de la historia. Terminado en 1915, figura entre las estructuras más antiguas que se conservan en una costanera hoy repleta de agencias de excursiones y tiendas de material de montaña. Durante buena parte del siglo XX albergó la sucursal bancaria de la ciudad, y en 1979 se inauguró en él el museo.
 
 De ahí que el lugar transmita una sensación doméstica y sólida, muy distinta a la de un edificio concebido como museo. Las salas tienen las dimensiones de oficinas y mostradores, no las que exigiría una multitud. Merece la pena fijarse en ello durante el recorrido: una ciudad de frontera nacida como colonia penal y puesto naval necesitaba un banco, y fue precisamente este.
 
 ## Cómo planificar la visita según el día
 
-Como el horario no es el mismo todos los días, conviene consultarlo antes de organizarse. De lunes a viernes abre de 10am–7pm. Los sábados lo hace más tarde, de 1pm–7pm. Los domingos está cerrado, algo que sorprende a más de uno durante una escapada de fin de semana.
+Como el horario no es el mismo todos los días, conviene consultarlo antes de organizarse. De lunes a viernes abre de 10am–7pm. Los sábados lo hace más tarde, de 1pm–7pm. Los domingos y los días festivos está cerrado, algo que sorprende a más de uno durante una escapada de fin de semana.
 
 El momento más concurrido es la tarde del sábado. Procure no llegar entre las 4pm y las 6pm del fin de semana, que es cuando las pequeñas salas se llenan. Si el sábado es su única oportunidad, acuda poco después de la apertura de la 1pm.
 
@@ -53,7 +53,7 @@ También hay que tener en cuenta los cruceros. Ushuaia es uno de los principales
 
 La mejor manera de sacar partido a un museo pequeño es recorrerlo sin prisa. Algunas costumbres ayudan:
 
-- **Compre la entrada en la recepción** y pregunte en ese momento por las formas de pago disponibles y por la posible entrada combinada con la otra sede del museo. El precio vigente figura en la entrada. Como la aceptación de tarjetas en Argentina es desigual, más vale preguntar que dar nada por supuesto.
+- **Compre la entrada en la recepción** y pregunte en ese momento por las formas de pago disponibles. Con la misma entrada se accede también al otro edificio del museo, la Antigua Casa de Gobierno, en Maipú 465. El precio vigente figura en la entrada. Como la aceptación de tarjetas en Argentina es desigual, más vale preguntar que dar nada por supuesto.
 - **Tenga a mano una aplicación de traducción.** Al tratarse de un museo local argentino, algunos textos pueden estar solo en español. Pregunte en la recepción qué material hay disponible en inglés.
 - **Hable en voz baja.** Las salas están muy juntas y el sonido pasa de una a otra.
 - **Pida permiso antes de fotografiar.** Las normas sobre fotografías y uso del flash pueden variar en las salas que albergan objetos frágiles.

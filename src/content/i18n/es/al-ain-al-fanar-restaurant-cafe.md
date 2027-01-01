@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-al-fanar-restaurant-cafe
-srcHash: 'd32452528e00'
+srcHash: '70f8d77362e8'
 title: 'Al Fanar Restaurant & Cafe: dónde comer en Al Ain'
 description: Al Fanar Restaurant & Cafe, en Souq Al Zafarana (Al Jimi, Al Ain), es un restaurante emiratí/del Golfo de larga trayectoria, conocido por su machboos, harees y carnes cocinadas a fuego lento, respaldado por una inusual calificación de 4.8 estrellas basada en más de 8,000 reseñas.
 quickAnswer: Al Fanar Restaurant & Cafe, en Souq Al Zafarana (Al Jimi, Al Ain), es un restaurante emiratí/del Golfo de larga trayectoria, conocido por su machboos, harees y carnes cocinadas a fuego lento, respaldado por una inusual calificación de 4.8 estrellas basada en más de 8,000 reseñas. Es de precio medio, informal y muy popular entre los locales, así que conviene ir a almorzar en horario tranquilo (alrededor de la 1–1:30 p.m.) o cenar antes de las 8 p.m. para evitar la espera. Calcula entre 45 y 75 minutos para una comida completa sentado a la mesa.
@@ -26,7 +26,7 @@ El atractivo es la cocina casera emiratí y árabe del Golfo, sin complicaciones
 
 ## Cómo llegar
 
-Al Fanar se encuentra dentro de Souq Al Zafarana, en el distrito de Al Jimi, en Al Ain, junto al Al Khabisi Wedding Hall, una referencia útil si usas GPS o le preguntas a un taxista, ya que las direcciones dentro del zoco pueden ser confusas y extensas. Al Jimi está en el lado norte de la ciudad de Al Ain, no muy lejos de Al Jimi Mall y a una distancia razonable en coche de Al Ain Oasis y el Museo Nacional de Al Ain (Al Ain National Museum), lo que facilita incluirlo en un recorrido turístico de medio día.
+Al Fanar se encuentra dentro de Souq Al Zafarana, en el distrito de Al Jimi, en Al Ain, junto al Al Khabisi Wedding Hall, una referencia útil si usas GPS o le preguntas a un taxista, ya que las direcciones dentro del zoco pueden ser confusas y extensas. Al Jimi está en el lado norte de la ciudad de Al Ain, no muy lejos de Al Jimi Mall y a una distancia razonable en coche de Al Ain Oasis y el Museo de Al Ain (Al Ain Museum), lo que facilita incluirlo en un recorrido turístico de medio día.
 
 Al Ain no cuenta con sistema de metro, así que las opciones prácticas son el taxi o los servicios de transporte tipo Uber (lo más conveniente, con tarifas asequibles según estándares internacionales) o un coche particular; conducir uno mismo es habitual aquí, dado lo amplio de las carreteras y la facilidad para estacionar cerca del zoco. Si vienes desde Abu Dabi (Abu Dhabi) o Dubái (Dubai), Al Ain está aproximadamente entre 90 minutos y dos horas por carretera, a través de autopistas bien señalizadas.
 

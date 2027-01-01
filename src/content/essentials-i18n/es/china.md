@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: china
-srcHash: 06a80c4fee37
+srcHash: 4197f41c37c7
 title: 'Información esencial para viajar a China: visado, transporte y más'
 description: 'Lo que hay que saber antes de viajar a China: visado y entrada actualizados, cómo moverse, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -15,7 +15,7 @@ La política unilateral de exención de visado de China acaba de recibir una imp
 Existe además una vía de tránsito independiente. China está implementando una política de tránsito sin visado de 240 horas para nacionales de 57 países, incluidos Rusia, el Reino Unido y Estados Unidos, que pueden entrar sin visado por cualquiera de los 65 puertos de entrada y salida designados en 24 provincias, regiones autónomas y municipios, y permanecer un máximo de 10 días, siempre que cuenten con pasaporte ordinario y billetes de continuación con asiento y fecha de salida confirmados. Kirguistán y Vietnam se añadieron en agosto de 2026, elevando el total a 57 países. Esta ventana de tránsito cubre turismo, negocios, intercambios y visitas familiares, pero exige continuar el viaje hacia un país o región genuinamente distinto del de llegada, no un viaje de ida y vuelta; para empleo, estudios o periodismo sigue siendo necesario un visado propiamente dicho.
 
 Notas prácticas de entrada:
-- El pasaporte debe tener una validez mínima de seis meses y páginas en blanco; el alojamiento que no sea un hotel generalmente requiere registrarse en la Oficina de Seguridad Pública local dentro de las 24 horas siguientes.
+- El pasaporte debe tener una validez mínima de seis meses y páginas en blanco; el alojamiento que no sea un hotel generalmente requiere registrarse en la Oficina de Seguridad Pública local dentro de las 24 horas siguientes. Lleve siempre consigo el pasaporte original: la policía hace controles al azar y no acepta copias impresas, y no poder identificarse puede acarrear una multa o la detención.
 - La permanencia ilegal se sanciona con severidad conforme a la Ley de Administración de Entrada y Salida de China, con multas diarias, un límite sobre el importe total y la posibilidad de detención o prohibición de entrada en casos graves.
 - Hong Kong, Macao y Taiwán tienen sus propios regímenes de entrada y no están cubiertos por esta política de la China continental.
 
@@ -36,7 +36,7 @@ El transporte interno en China es rápido, económico en comparación con Occide
 La moneda es el renminbi (RMB/yuan). China sigue siendo, en gran medida, una sociedad de pago móvil.
 
 - Los extranjeros pueden vincular y verificar tanto WeChat Pay como Alipay con un pasaporte y una tarjeta Visa o Mastercard internacional, sin necesidad de cuenta bancaria china.
-- La regla publicada sobre comisiones para tarjetas extranjeras es, en líneas generales, la siguiente: los pagos de 200 RMB o menos normalmente no tienen recargo por servicio; por encima de 200 RMB, se puede esperar un 3%, calculado sobre el importe total y no solo sobre la parte que supera el umbral, lo que cubre sin recargo la mayoría de comidas, cafés, trayectos de metro y carreras de taxi. Su propio banco puede añadir además su propia comisión por transacción en el extranjero, por lo que conviene una tarjeta sin comisiones de cambio de divisa.
+- La regla publicada sobre comisiones para tarjetas extranjeras es, en líneas generales, la siguiente: los pagos de 200 RMB o menos normalmente no tienen recargo por servicio; por encima de 200 RMB, se puede esperar un 3%, calculado sobre el importe total y no solo sobre la parte que supera el umbral; la mayoría de comidas, cafés, trayectos de metro y carreras de taxi no llegan a ese umbral y no tienen recargo. Su propio banco puede añadir además su propia comisión por transacción en el extranjero, por lo que conviene una tarjeta sin comisiones de cambio de divisa.
 - Los límites para tarjetas extranjeras son de hasta 5.000 USD por transacción y 50.000 USD al año una vez verificado el pasaporte, muy por encima de lo que necesitará la mayoría de los turistas; WeChat Pay aplica el mismo tope del banco central, pero puede mostrar límites más bajos dentro de la aplicación para tarjetas extranjeras.
 - A pesar de la cultura sin efectivo, conviene llevar un pequeño colchón de 100 a 300 RMB en efectivo para puestos pequeños, imprevistos con taxis o fallos de red.
 - Las tarjetas Visa/Mastercard internacionales físicas siguen funcionando en hoteles de alta gama, cadenas de restaurantes turísticos y tiendas grandes, pero son mucho menos aceptadas en establecimientos locales pequeños, por lo que disponer de una billetera móvil operativa sigue mereciendo la pena. Pagar directamente con tarjeta online artículos grandes como hoteles y trenes (a través de la web del hotel, Trip.com o 12306) evita por completo la comisión del 3% de la billetera.

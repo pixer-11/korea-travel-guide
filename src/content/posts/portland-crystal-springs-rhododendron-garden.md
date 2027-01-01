@@ -54,14 +54,14 @@ faq:
   - q: When is the best time to see the rhododendrons in bloom?
     a: Mid-April through May, with peak color typically in the first half of May, though exact timing shifts with spring weather.
   - q: Is there an entrance fee?
-    a: A small fee usually applies Thursday through Monday in peak season, with Tuesdays and Wednesdays typically free; check current pricing before visiting since it can change.
+    a: Yes, there is an admission fee. Children 5 and under get in free, and so do Garden Pass holders.
   - q: What's the quietest time to visit?
     a: The first hour after the 10am opening on a Monday, Tuesday, Thursday or Friday is the calmest. In autumn and winter the garden is closed on Wednesdays. Weekends from 11am to 4pm are the busiest, especially during peak bloom.
   - q: How long should I plan to stay?
     a: About 45 minutes to an hour covers the full loop around the ponds at an easy pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## What's actually here
 
@@ -79,16 +79,16 @@ On weekdays when the garden is open, crowds thin out between 10am and 11am, righ
 
 The address is 5801 SE 28th Ave, Portland, OR 97202, tucked against the golf course in the Eastmoreland/Sellwood-Moreland area. Street parking lines SE 28th Avenue near the entrance; it fills fast on May weekends, so arriving early solves both the parking and crowd problem at once.
 
-TriMet bus line 19 (Woodstock/Glenwood) stops within a few blocks. There's no dedicated garden parking lot, so plan on street spots and a short walk.
+TriMet bus line 19 (Woodstock) stops within a few blocks. The garden has a parking lot, but space is very limited, so consider transit, cycling or a ride share.
 
-- An entrance fee may apply depending on the day and season
+- There is an admission fee, with free entry for children 5 and under
 - Confirm current fees and any seasonal changes before you go, since these shift year to year
-- Entrance is on SE 28th Ave, marked by a modest gate and small booth during paid hours
+- Entrance is on SE 28th Ave, marked by a modest gate and small booth
 
 ## Walking the loop without missing anything
 
 The path circles the ponds in a rough figure-eight, so you can't really get lost, but the side spurs toward the golf course fence are easy to skip if you're short on time. Give yourself the full loop; it runs 45 minutes to an hour at a relaxed pace.
 
-Bring cash or a card for the entrance booth on paid days, since staffing is minimal and lines move slowly if everyone's fumbling for exact change. Photographers cluster on the bridges over the ponds during peak bloom, especially midweek mornings when light is softer and paths are emptier.
+Bring cash or a card for the entrance booth, since staffing is minimal and lines move slowly if everyone's fumbling for exact change. Photographers cluster on the bridges over the ponds during peak bloom, especially midweek mornings when light is softer and paths are emptier.
 
 This is a well-known stop on Portland's spring garden circuit, not a secret one, so May weekends will feel busy no matter what. If you want the quiet version of this place, a visit right at 10am on a weekday, or a trip in June or September when the crowds have gone but the ponds and structure remain, is the move.

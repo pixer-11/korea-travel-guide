@@ -1,35 +1,35 @@
 ---
 lang: es
 slug: san-diego-botanical-building
-srcHash: '795b27f65c48'
+srcHash: '909c98967d06'
 title: 'Edificio Botánico: Guía de viaje de San Diego (4,7★)'
-description: 'El Edificio Botánico de Balboa Park, en San Diego, abre todos los días de 10:00 a 16:00 h y la entrada es gratuita. 4,7★ (5.169 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Edificio Botánico de Balboa Park, en San Diego, abre todos los días de 10:00 a 16:00 h y la entrada es gratuita. Se trata de la cúpula recubierta de listones de madera que data de la Exposición Panamá-California de 1915, y alberga más de 2.000 plantas sobre un estanque reflectante. Las mañanas entre semana son el momento más tranquilo para la visita, mientras que las tardes de fin de semana, entre el mediodía y las 16:00 h, atraen a la mayor cantidad de visitantes.
+description: 'El Edificio Botánico de Balboa Park, en San Diego, tiene entrada gratuita y abre todos los días de 10:00 a 16:00 h, excepto los festivos municipales. 4,7★ (5.169 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Edificio Botánico de Balboa Park, en San Diego, tiene entrada gratuita y abre todos los días de 10:00 a 16:00 h, excepto los festivos municipales. Se trata de la cúpula recubierta de listones de madera que data de la Exposición Panamá-California de 1915, y alberga más de 2.000 plantas junto a un estanque reflectante. Las mañanas entre semana son el momento más tranquilo para la visita, mientras que las tardes de fin de semana, entre el mediodía y las 16:00 h, atraen a la mayor cantidad de visitantes.
 faq:
   - q: ¿Cuánto cuesta visitar el Edificio Botánico?
     a: La entrada es gratuita. Se trata de un edificio público al aire libre dentro de Balboa Park, sin necesidad de ticket ni reserva.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días, incluidos los fines de semana, de 10:00 a 16:00 h. No hay horarios nocturnos ni aperturas anticipadas, así que conviene planear la visita antes de las 16:00 h.
+    a: Abre todos los días, incluidos los fines de semana, de 10:00 a 16:00 h, pero cierra los festivos municipales, como Año Nuevo y Acción de Gracias. No hay horarios nocturnos ni aperturas anticipadas, así que conviene planear la visita antes de las 16:00 h.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas entre semana, dentro del horario de 10:00 a 16:00 h, son las más tranquilas. Las tardes de fin de semana, entre el mediodía y las 16:00 h, son las de mayor afluencia, así que conviene evitar ese tramo si se busca menos gente.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 15 y 25 minutos recorriendo los senderos y la zona del estanque, aunque puede llevar más tiempo si se fotografían las plantas o la estructura de la cúpula.
   - q: ¿Qué otros lugares cercanos vale la pena combinar con esta visita?
-    a: El Jardín Alcázar está a poca distancia caminando hacia el sur, mientras que el Museo de Arte de San Diego y el Pabellón del Órgano Spreckels se encuentran sobre la misma avenida El Prado.
+    a: El Jardín Alcázar está a poca distancia caminando hacia el suroeste. El Museo de Arte de San Diego también está en El Prado, y el Pabellón del Órgano Spreckels queda a un corto paseo hacia el sur.
 ---
 
 ## Qué es este lugar
 
 El Edificio Botánico se encuentra en el 1550 de El Prado, la avenida principal que atraviesa Balboa Park. Construido para la Exposición Panamá-California de 1915, es una de las estructuras de listones de madera más grandes del mundo y sigue en pie más de un siglo después. Los listones, finas tiras de secuoya, filtran la luz solar en lugar de bloquearla, de modo que el interior permanece a la sombra pero luminoso.
 
-En el interior crecen más de 2.000 plantas dispuestas en parterres alrededor de un largo estanque reflectante llamado el Estanque de los Lirios (Lily Pond). Helechos, orquídeas, cícadas y palmeras llenan el espacio, mientras que en el estanque exterior crecen lotos y nenúfares que florecen abundantemente en verano. La visita completa dura entre 15 y 25 minutos, salvo que uno se detenga a hacer fotografías.
+En el interior crecen más de 2.000 plantas dispuestas en parterres. Helechos, orquídeas, cícadas y palmeras llenan el espacio, mientras que fuera, en el largo estanque reflectante llamado el Estanque de los Lirios (Lily Pond), crecen lotos y nenúfares que florecen abundantemente en verano. La visita completa dura entre 15 y 25 minutos, salvo que uno se detenga a hacer fotografías.
 
 ## Distribución y qué esperar
 
-El edificio consiste en una única sala alargada y abierta, con una cúpula en el centro, y el estanque se extiende a lo largo del acceso exterior. Los senderos rodean los parterres a ambos lados. La humedad es notablemente más alta que en el resto del parque, resultado de la colección de plantas y del estanque.
+El edificio consiste en una única sala alargada y abierta, con una cúpula en el centro, y el estanque se extiende a lo largo del acceso exterior. Los senderos rodean los parterres a ambos lados. La humedad es notablemente más alta que en el resto del parque, resultado de la colección de plantas.
 
 - La entrada es gratuita y no requiere ticket
-- Abre todos los días de 10:00 a 16:00 h
+- Abre de 10:00 a 16:00 h
 - Es accesible para sillas de ruedas, con senderos de concreto llanos en todo el recorrido
 - No hay cafetería ni baños en el interior; las instalaciones más cercanas están al otro lado de la plaza, cerca del Museo de Arte
 
@@ -45,8 +45,8 @@ Por ser gratuito y estar en el centro de El Prado, también funciona como parada
 
 ## Cómo llegar y combinarlo con el resto del parque
 
-El edificio da a El Prado, la columna vertebral peatonal de Balboa Park, a poca distancia a pie de los principales estacionamientos del parque, ubicados sobre Presidents Way y en el lote de Inspiration Point. Durante las horas de mayor afluencia, un servicio de tranvía gratuito conecta los estacionamientos periféricos con la plaza frente al edificio.
+El edificio da a El Prado, la columna vertebral peatonal de Balboa Park, a poca distancia a pie de los principales estacionamientos del parque, ubicados sobre Presidents Way y en el lote de Inspiration Point. Un tranvía gratuito circula a diario desde el estacionamiento de Inspiration Point hasta la Plaza de Panama, a un corto paseo del edificio.
 
-Se puede combinar la visita con el Jardín Alcázar (Alcazar Garden), justo al sur, un jardín formal de estilo español con azulejos que toma unos 10 minutos adicionales, o continuar hacia el oeste hasta el Pabellón del Órgano Spreckels (Spreckels Organ Pavilion). Como el Edificio Botánico tiene un horario fijo (10:00–16:00 h todos los días) mientras que la mayoría de los museos cercanos cierran más tarde, conviene visitarlo primero y dejar los museos para después.
+Se puede combinar la visita con el Jardín Alcázar (Alcazar Garden), al suroeste, un jardín formal de estilo español con azulejos que toma unos 10 minutos adicionales, o dirigirse hacia el sur hasta el Pabellón del Órgano Spreckels (Spreckels Organ Pavilion). Como el Edificio Botánico tiene un horario fijo (10:00–16:00 h) mientras que la mayoría de los museos cercanos cierran más tarde, conviene visitarlo primero y dejar los museos para después.
 
 Conviene llevar una prenda ligera para quienes sean sensibles a los cambios de humedad, ya que el paso de la plaza seca exterior al interior sombreado y húmedo es inmediato. Se permite fotografiar, y de hecho se anima a hacerlo: los reflejos del estanque convierten el patrón de listones de la cúpula en el detalle más fotografiado del edificio.

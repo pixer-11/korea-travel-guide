@@ -1,6 +1,6 @@
 ---
 title: 'Hong Kong Palace Museum: Tsim Sha Tsui Travel Guide (4.4★)'
-description: The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a short walk from Kowloon Station or the Star Ferry pier. 4.4★ (5,356 reviews). What visitors say, hours, and tips.
+description: The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a short walk from Kowloon Station. 4.4★ (5,356 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: attraction
@@ -61,10 +61,10 @@ place:
 tags:
   - tsim sha tsui
   - museum
-quickAnswer: The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a short walk from Kowloon Station or the Star Ferry pier. It's open daily except Tuesday, with late nights until 8pm on Friday and Saturday, so aim for 6pm–7pm on Friday if you want a quieter visit. Budget two to three hours, more if you want to see all nine exhibition halls.
+quickAnswer: The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a short walk from Kowloon Station. It's open daily except Tuesday, with late nights until 8pm on Friday and Saturday, so aim for 6pm–7pm on Friday if you want a quieter visit. Budget two to three hours, more if you want to see all nine exhibition halls.
 faq:
   - q: Where exactly is the Hong Kong Palace Museum?
-    a: On Museum Drive in the West Kowloon Cultural District, next to M+, about a 10 to 15 minute walk from Kowloon or Austin MTR stations.
+    a: On Museum Drive in the West Kowloon Cultural District, next to M+, about a 10 to 15 minute walk from Kowloon MTR station, or 15 to 20 minutes from Austin.
   - q: What are the opening hours?
     a: 10am to 6pm Wednesday, Thursday and Sunday; 10am to 8pm Friday and Saturday; 10am to 6pm Monday; closed all day Tuesday. On public holidays it stays open until 8pm, Tuesdays included, and it closes on the first two days of the Lunar New Year.
   - q: When is it quietest?
@@ -72,16 +72,16 @@ faq:
   - q: How long should I plan to spend there?
     a: Allow two to three hours for the permanent galleries at a normal pace and an extra hour if you're also visiting a special exhibition.
   - q: How do I get there without a car?
-    a: Walk 10 to 15 minutes from Kowloon or Austin MTR stations, or take the Star Ferry from Central or Wan Chai and walk or taxi the rest of the way.
+    a: Walk 10 to 15 minutes from Kowloon MTR station or 15 to 20 minutes from Austin, or take the WestK Ferry from Central Pier No.9 to West Kowloon.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Getting your bearings
 
-The Hong Kong Palace Museum stands on Museum Drive in the West Kowloon Cultural District, a stretch of reclaimed harbourfront on the Tsim Sha Tsui side of Kowloon. Coming from Hong Kong Island, it is one MTR stop or a Star Ferry ride across the harbour.
+The Hong Kong Palace Museum stands on Museum Drive in the West Kowloon Cultural District, a stretch of reclaimed harbourfront on the Tsim Sha Tsui side of Kowloon. Coming from Hong Kong Island, it is one MTR stop to Kowloon Station, or a WestK Ferry ride from Central.
 
-The building itself is a clue to what's inside: a squared-off tower of pale gold panels, inspired by the vertical proportions of Beijing's Forbidden City gates, sitting right on the water with the Hong Kong Island skyline as backdrop.
+The building itself is a clue to what's inside: its design draws on Chinese art and architecture and on Hong Kong's urban environment, and it looks out over Victoria Harbour, with the Hong Kong Island skyline as backdrop.
 
 ## Why this museum exists
 
@@ -107,7 +107,7 @@ This museum is consistently busy. On Saturdays the crowds usually run from noon 
 
 If you can only go on a Saturday or Sunday, arrive when the museum opens at 10am.
 
-Tuesday closures mean the museum is dark that whole day, so don't build a Tuesday visit around it.
+Apart from public holidays, the museum is dark all day on Tuesdays, so don't build an ordinary Tuesday visit around it.
 
 Because it draws large numbers of visitors, don't expect a quiet browse at midday; the special exhibition galleries in particular can queue at busy hours even with a timed ticket.
 
@@ -123,8 +123,8 @@ Guided tours and audio guides are available and worth it in the ceramics and clo
 
 ## Making a half-day of it
 
-The museum sits inside the wider West Kowloon Cultural District, so pair it with a walk along the harbourfront promenade toward M+ next door, or the Xiqu Centre for Cantonese opera a few minutes further on.
+The museum sits inside the wider West Kowloon Cultural District, so pair it with a walk along the harbourfront promenade toward M+ next door. The Xiqu Centre for Cantonese opera is at the other end of the district, by Canton Road and Austin Road.
 
-Kowloon Station and Austin Station both put you within a 10 to 15 minute walk; the Star Ferry from Central or Wan Chai lands you closer to a taxi or a longer waterfront stroll.
+On the way out, Kowloon Station is the closer of the two MTR stations.
 
 Give the museum itself two to three hours minimum. Add another hour if a special exhibition is running, since those tend to be dense and text-heavy compared to the permanent collection.

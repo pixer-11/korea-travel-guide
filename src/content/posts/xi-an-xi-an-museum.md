@@ -40,14 +40,14 @@ faq:
     a: Yes, the pagoda and its garden grounds are part of the same complex as the museum, so you can see both in a single trip without planning separate visits.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Xi'an has no shortage of history stops, but this is one of the few places where the story is told in the right order, in one visit. The museum building itself is deliberately modern (grey stone, a low domed roofline meant to echo a bronze mirror), and it sits inside a genuinely old religious complex, the Jianfu Temple grounds, which have stood here since the 7th century.
+Xi'an has no shortage of history stops, but this is one of the few places where the story is told in the right order, in one visit. The museum building itself is deliberately modern, and it sits inside a genuinely old religious complex, the Jianfu Temple grounds, which have stood here since the 7th century.
 
-You walk in expecting one museum and leave having covered a full arc: prehistoric Guanzhong pottery, Han and Tang capital-city artifacts, and then out the back door into a still-functioning Buddhist temple garden with a 45-meter brick pagoda that predates the museum by well over a millennium. Few sites in Xi'an let you feel that jump, from climate-controlled display case to actual weathered stone, in the space of ten minutes.
+You walk in expecting one museum and leave having covered a full arc: finds from the city's centuries as a capital, Han and Tang pieces included, and then out the back door into a historic Buddhist temple garden with a 43-meter brick pagoda that predates the museum by well over a millennium. Few sites in Xi'an let you feel that jump, from climate-controlled display case to actual weathered stone, in the space of ten minutes.
 
 ## Getting there
 

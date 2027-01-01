@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-space-place-at-carter-observatory
-srcHash: 'fc70e9882d23'
+srcHash: '9d4efa6e0e44'
 title: 'Space Place en el Observatorio Carter: guía de viaje de Wellington'
 description: En lo alto del Jardín Botánico de Wellington, en el barrio de Kelburn y a pocos pasos de la estación superior del funicular, se encuentra Space Place en el Observatorio Carter. Con 4.6★ (1,720 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En lo alto del Jardín Botánico de Wellington, en Kelburn, se encuentra Space Place en el Observatorio Carter (Space Place at Carter Observatory), a pocos minutos a pie de la estación superior del funicular de Wellington (Wellington Cable Car). Ofrece sesiones de planetario, exposiciones interactivas y observación con telescopio bajo el cielo austral. Lo más recomendable es ir un martes, miércoles o jueves por la noche. Conviene evitar los fines de semana entre las 10am y las 8pm, que es cuando más gente hay.
@@ -47,7 +47,7 @@ La sesión de telescopio depende del tiempo de Wellington. Cuando las nubes o el
 Las sesiones de planetario tienen horarios fijos y el aforo es limitado, por lo que conviene reservar en línea antes de subir. Las de fin de semana son las primeras en agotarse. Las entradas y los precios vigentes están disponibles en la web oficial de Space Place y en la recepción.
 
 - **Pago:** en Nueva Zelanda lo habitual es pagar con tarjeta o sin contacto. No se esperan propinas.
-- **Cómo llegar:** suba en el funicular desde Cable Car Lane, una calle que sale de Lambton Quay. Tras una sesión tardía, puede bajar a pie por el Jardín Botánico o tomar el funicular si aún funciona. Compruebe la hora del último antes de entrar.
+- **Cómo llegar:** suba en el funicular desde Cable Car Lane, una calle que sale de Lambton Quay. El funicular deja de funcionar a las 8pm de lunes a jueves y a las 9pm los viernes y sábados, lo que puede ser antes de que termine una sesión tardía, así que planifique cómo bajar antes de entrar.
 - **En coche:** el aparcamiento en Salamanca Road y en los alrededores de Kelburn es escaso; el funicular resulta más sencillo.
 - **Para completar la visita:** el Museo del Funicular, junto a la estación superior; el mirador de Kelburn, con vistas al puerto; o, de día, un paseo cuesta abajo por el jardín hasta la rosaleda Lady Norwood (Lady Norwood Rose Garden).
 

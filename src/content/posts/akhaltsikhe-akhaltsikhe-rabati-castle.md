@@ -41,7 +41,7 @@ faq:
   - q: How long should I spend at Rabati Castle?
     a: Plan 2–3 hours if you want the ramparts, the mosque, the palace courtyards and the history museum. A quick walk through the lower grounds takes under an hour.
   - q: What are the opening hours?
-    a: It opens every day at 9am. From October it closes at 6pm, and in summer it stays open later. Hours change through the year, so check the official site before you go.
+    a: It opens daily at 9am, apart from the New Year and Christmas holidays (closed 1, 2 and 7 January in 2027). From October it closes at 6pm, and in summer it stays open later. Hours change through the year, so check the official site before you go.
   - q: How do I get to Akhaltsikhe from Tbilisi?
     a: Take a marshrutka from Didube bus station. The trip is about three hours. From Akhaltsikhe bus station, the castle is a short taxi ride or a walk uphill.
   - q: Is the castle original or rebuilt?
@@ -50,7 +50,7 @@ faq:
     a: Yes. Vardzia is about an hour and a half south. Visit Rabati in the morning and go on to the cave monastery in the afternoon, or stay overnight in Akhaltsikhe and see the castle floodlit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Centuries of history on one hilltop

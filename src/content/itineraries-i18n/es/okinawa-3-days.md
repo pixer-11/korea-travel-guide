@@ -2,7 +2,7 @@
 lang: es
 slug: okinawa-3-days
 sourceHash: 48079e69abad2ae15d88b294ac76c3060faf81e4
-sourceText: 10f69c0d981d67fc0e7cdd7605c8e5631ad871a7
+sourceText: d8bbd922bdc9dc237c01a0dff83cd8504d35ecf3
 title: 'Itinerario de 3 días por Okinawa: mercados de Naha, monumentos a la paz y la costa norte'
 description: Un itinerario de 3 días por Okinawa que recorre los mercados y sitios reales de Naha, los monumentos y cuevas de Itoman y Nanjo, y el acuario de la costa norte hasta llegar a American Village.
 quickAnswer: 'Este es un itinerario de 3 días por Okinawa: un primer día de mercados, librerías, un mausoleo y arte en Naha y Ginowan; un segundo día de monumentos a la paz y cuevas que avanza desde Itoman, pasando por Nanjo, hasta el Castillo de Shuri en Naha; y un tercer día que va desde el Ocean Expo Park en la costa norte, pasando por un jardín botánico en el interior, hasta una noche en Depot Island.'
@@ -33,7 +33,7 @@ whys:
   okinawa-okinawa-world: 'Tras la mañana en Itoman, Okinawa World en Nanjo ofrece un cambio de ritmo: la iluminada cueva Gyokusendo, una zona de artesanía al estilo de un pueblo ryukyu y un espectáculo de tambores Eisa.'
   okinawa-shuri-castle: Cerrar el día en el Castillo de Shuri, en Naha, corona la jornada con su salón principal reabierto, al que se accede con reserva para una franja horaria determinada.
   okinawa-ocean-expo-park: Llegar por la mañana es lo más adecuado para este parque del norte, dejando el tramo más amplio del día para el Acuario Churaumi y los terrenos que lo rodean.
-  okinawa-southeast-botanical-gardens: Tras la mañana en el norte, este jardín tropical del interior, con lagos, invernaderos de orquídeas y encuentros con animales, resulta una parada fácil para la tarde.
+  okinawa-southeast-botanical-gardens: Tras la mañana en el norte, este jardín tropical del interior, con lagos, palmeras y encuentros con animales, resulta una parada fácil para la tarde.
   okinawa-depot-island: Terminar el día en este bloque de colores pastel junto al malecón, en Mihama American Village, deja tiempo para recorrer las tiendas antes de quedarse a ver el atardecer sobre el Mar de China Oriental.
 rainWhys: {}
 ---

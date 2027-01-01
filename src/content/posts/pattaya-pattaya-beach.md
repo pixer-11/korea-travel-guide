@@ -43,34 +43,18 @@ quickAnswer: >-
   Thailand. For clearer water, take the ferry from Bali Hai Pier to Koh Larn.
 faq:
   - q: How do I get to Pattaya Beach from Bangkok?
-    a: >-
-      Take a bus from Ekkamai (Eastern) Bus Terminal, which takes around two
-      hours depending on traffic. There are also direct buses from Suvarnabhumi
-      Airport. Once you are in town, the blue baht buses loop along Beach Road.
+    a: Take a bus from Ekkamai (Eastern) Bus Terminal, which takes around two hours depending on traffic. There are also direct buses from Suvarnabhumi Airport. Once you are in town, the blue baht buses loop along Beach Road.
   - q: Is the water at Pattaya Beach good for swimming?
-    a: >-
-      You can swim, but the bay is busy with boats and the water is usually
-      murkier than on the islands. For clearer water, take a ferry from Bali Hai
-      Pier to Koh Larn.
+    a: You can swim, but the bay is busy with boats and the water is usually murkier than on the islands. For clearer water, take a ferry from Bali Hai Pier to Koh Larn.
   - q: What is the best time of year to visit Pattaya Beach?
-    a: >-
-      November to February, when it is cooler and drier and the sea is usually
-      calm. March to May is very hot. From roughly June to October, rain showers
-      are common.
+    a: November to February, when it is cooler and drier and the sea is usually calm. March to May is very hot. From roughly June to October, rain showers are common.
   - q: How long should I spend at Pattaya Beach?
-    a: >-
-      Allow two to three hours to walk the promenade, swim and watch the sunset.
-      Add more time if you want to carry on to Walking Street at the south end
-      in the evening.
+    a: Allow two to three hours to walk the promenade, swim and watch the sunset. Add more time if you want to carry on to Walking Street at the south end in the evening.
   - q: What is near Pattaya Beach?
-    a: >-
-      Near the beach you have Central Festival Pattaya Beach mall on Beach Road
-      and Walking Street at the southern end. Bali Hai Pier, where ferries leave
-      for Koh Larn, is beyond Walking Street, and the Pattaya City sign is on
-      Pratamnak Hill.
+    a: Near the beach you have the Central Pattaya mall on Beach Road and Walking Street at the southern end. Bali Hai Pier, where ferries leave for Koh Larn, is beyond Walking Street, and the Pattaya City sign is on Pratamnak Hill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2027-01-02'
 ---
 
 ## The long curve of Pattaya Bay
@@ -86,7 +70,7 @@ The promenade is the reason most people come. It is paved and flat, and it follo
 What you pass along the way:
 
 - **The northern stretch:** calmer, with bigger hotels set back from the sand.
-- **Central Pattaya:** Central Festival Pattaya Beach, the large shopping mall on Beach Road, useful for air conditioning, food courts and toilets.
+- **Central Pattaya:** the large Central Pattaya shopping mall on Beach Road, useful for air conditioning, food courts and toilets.
 - **The southern end:** Walking Street, the pedestrian nightlife strip, which leads down to Bali Hai Pier.
 
 The beach faces west, so the sunset drops straight into the bay. Late afternoon is when the promenade fills with walkers, joggers and food carts. Look south from the pier for the Pattaya City sign on the slope of Pratamnak Hill.

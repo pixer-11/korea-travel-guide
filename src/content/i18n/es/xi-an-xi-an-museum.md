@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-xi-an-museum
-srcHash: '558e8424e218'
+srcHash: 'f4bbe25c4081'
 title: 'Museo de Xi''an: Guía de viaje (4.6★)'
 description: 'El Museo de Xi''an, en Youyi Xi Lu, en el distrito de Beilin, cerca de la Puerta Sur de la antigua muralla de la ciudad, es un museo gratuito y bien gestionado que abarca más de 3.000 años de historia de Xi''an, con el Templo Jianfu de la dinastía Tang y su Pequeña Pagoda del Ganso Salvaje como eje central, dentro del mismo parque. 4.6★ (210 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Museo de Xi''an, en Youyi Xi Lu, en el distrito de Beilin, cerca de la Puerta Sur de la antigua muralla de la ciudad, es un museo gratuito y bien gestionado que abarca más de 3.000 años de historia de Xi''an, con el Templo Jianfu de la dinastía Tang y su Pequeña Pagoda del Ganso Salvaje como eje central, dentro del mismo parque. Calcula entre 2 y 2,5 horas: alrededor de una hora en las salas y luego un paseo tranquilo por los jardines y los terrenos de la pagoda. Ve un día de semana por la mañana que no sea martes, cuando el museo cierra, para tener los patios casi para ti antes de que lleguen los grupos turísticos.'
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-Xi'an no anda escasa de paradas históricas, pero este es uno de los pocos lugares donde la historia se cuenta en el orden correcto, en una sola visita. El edificio del museo es deliberadamente moderno —piedra gris, una silueta baja y abovedada que quiere evocar un espejo de bronce— y se encuentra dentro de un complejo religioso genuinamente antiguo, los terrenos del Templo Jianfu (Jianfu Temple), que se alzan aquí desde el siglo VII.
+Xi'an no anda escasa de paradas históricas, pero este es uno de los pocos lugares donde la historia se cuenta en el orden correcto, en una sola visita. El edificio del museo es deliberadamente moderno y se encuentra dentro de un complejo religioso genuinamente antiguo, los terrenos del Templo Jianfu (Jianfu Temple), que se alzan aquí desde el siglo VII.
 
-Entras esperando un museo y sales habiendo recorrido un arco completo: cerámica prehistórica de Guanzhong, artefactos de las capitales Han y Tang, y luego, al salir por la puerta trasera, un jardín de templo budista todavía en funcionamiento, con una pagoda de ladrillo de 45 metros que es más de un milenio anterior al museo. Pocos lugares en Xi'an te permiten sentir ese salto —de la vitrina climatizada a la piedra desgastada de verdad— en el espacio de diez minutos.
+Entras esperando un museo y sales habiendo recorrido un arco completo: hallazgos de los siglos en que la ciudad fue capital, incluidas piezas Han y Tang, y luego, al salir por la puerta trasera, un histórico jardín de templo budista con una pagoda de ladrillo de 43 metros que es más de un milenio anterior al museo. Pocos lugares en Xi'an te permiten sentir ese salto —de la vitrina climatizada a la piedra desgastada de verdad— en el espacio de diez minutos.
 
 ## Cómo llegar
 

@@ -50,7 +50,7 @@ faq:
   - q: When is the quietest time to visit The Butchart Gardens?
     a: Outside the Christmas season, weekdays between 10am and 11am are usually the calmest. On weekends the busiest hours typically run from 11am to 4pm, so either arrive at opening time or come on a weekday.
   - q: How do I get to The Butchart Gardens from downtown Victoria?
-    a: The gardens are at 800 Benvenuto Ave, Brentwood Bay, about 20 km north of downtown. The drive takes roughly 30 minutes and there is parking on site. BC Transit route 75 runs from downtown, and coach tours leave from the Inner Harbour.
+    a: The gardens are at 800 Benvenuto Ave, Brentwood Bay, about 20 km north of downtown. The drive takes 35 to 45 minutes depending on traffic and there is parking on site. BC Transit route 75 runs from downtown, and coach tours leave from the Inner Harbour.
   - q: How long should I spend at The Butchart Gardens?
     a: Allow two to three hours to walk the full circuit at an easy pace. That covers the Sunken, Rose, Japanese, Italian and Mediterranean gardens. Add more time if you are booking afternoon tea in the Dining Room.
   - q: What are the current opening hours?
@@ -59,7 +59,7 @@ faq:
     a: Spring is best for tulips and other bulbs, and summer for roses and full beds, though summer brings the biggest crowds. Autumn is best for the red Japanese maples. Winter is quieter, and the greenhouses and evergreens carry the visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A Garden Planted Inside a Hole in the Ground
@@ -104,9 +104,9 @@ For the rest of 2027 the gates open from 10am to 4:30pm from 7 to 17 January and
 
 ## Getting to Brentwood Bay
 
-The gardens are on the Saanich Peninsula, around 20 km north of downtown Victoria. The drive takes roughly half an hour via the Pat Bay Highway and Keating Cross Road, and there is a large car park on site.
+The gardens are on the Saanich Peninsula, around 20 km north of downtown Victoria. The drive takes 35 to 45 minutes via the Pat Bay Highway and Keating Cross Road, and there is a large car park on site.
 
-Without a car, BC Transit's route 75 runs from downtown Victoria to the gardens. The ride is slow and scenic, so check the current timetable before you set off. If you are arriving on the ferry at Swartz Bay or flying into Victoria International Airport, the gardens are much closer to you than downtown is. Many visitors stop here on the way into the city.
+Without a car, BC Transit's route 75 runs from downtown Victoria to the gardens. The ride is slow and scenic, so check the current timetable before you set off. Not every trip during the afternoon commute goes into the gardens, so check the destination sign or ask the driver. If you are arriving on the ferry at Swartz Bay or flying into Victoria International Airport, the gardens are much closer to you than downtown is. Many visitors stop here on the way into the city.
 
 Several coach tours also run from the Inner Harbour. They are convenient, but they put you in the gardens at the busiest time of day.
 

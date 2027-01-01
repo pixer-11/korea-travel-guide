@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: altyn-emel-the-singing-dune
-srcHash: 'f4337d5a47bd'
+srcHash: '65b8e1efd0e6'
 title: 'La Duna Cantante: guía de viaje de Altyn-Emel (4.8★)'
 description: 'La Duna Cantante se encuentra en el Parque Nacional de Altyn-Emel, en la región kazaja de Zhetysu. Desde Almaty se tarda unas 4–5 horas en coche en llegar a la aldea de Basshi, desde donde hay que seguir por una pista de tierra hasta la duna. Antes de ir, hay que obtener un permiso de acceso al parque. Valoración de 4.8★ (287 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Duna Cantante se encuentra en el Parque Nacional de Altyn-Emel, en la región kazaja de Zhetysu. Desde Almaty se tarda unas 4–5 horas en coche en llegar a la aldea de Basshi, desde donde hay que seguir por una pista de tierra hasta la duna. Antes de ir, hay que obtener un permiso de acceso al parque. Lo ideal es elegir un día seco de primavera o de otoño. Entre en el parque a partir de las 8am con el permiso comprado de antemano, suba antes de que apriete el calor y empuje la arena seca por la ladera empinada hacia abajo para oír su zumbido.
@@ -28,7 +28,7 @@ Con unos 150 metros de altura, la duna se extiende a lo largo de varios kilómet
 
 ## Cómo llegar a Altyn-Emel
 
-No es posible ir en coche directamente hasta la duna. En la oficina de la administración del parque, en la aldea de **Basshi**, puede comprar un permiso por persona y otro por vehículo. Los residentes en Kazajistán también pueden tramitar los permisos en línea a través de Kaspi. Desde Almaty hay unos 250 km, y la mayoría de los viajeros calcula entre 4 y 5 horas de trayecto.
+No es posible ir en coche directamente hasta la duna. En la oficina de la administración del parque, en la aldea de **Basshi**, puede comprar un permiso por persona y otro por vehículo. La oficina abre todos los días de 8:00 a 17:30, con una pausa de 13:00 a 14:30. Los residentes en Kazajistán también pueden tramitar los permisos en línea a través de Kaspi. Desde Almaty hay unos 250 km, y la mayoría de los viajeros calcula entre 4 y 5 horas de trayecto.
 
 Dentro del parque, las pistas son de tierra y grava compactadas, y el camino desde Basshi hasta la duna es largo y lleno de baches.
 

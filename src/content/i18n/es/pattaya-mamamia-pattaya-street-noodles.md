@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: pattaya-mamamia-pattaya-street-noodles
-srcHash: '8921c3a44944'
+srcHash: '3dc2a1853427'
 title: 'Mamamia Pattaya Street Noodles: dónde comer'
 description: Mamamia Pattaya Street Noodles es un pequeño puesto-restaurante callejero de fideos en Muang Pattaya (Bang Lamung, Chon Buri), muy bien valorado y conocido por su comida rápida y económica.
-quickAnswer: 'Mamamia Pattaya Street Noodles es un pequeño puesto-restaurante callejero de fideos en Muang Pattaya (Bang Lamung, Chon Buri), conocido por sus tazones de fideos tailandeses-chinos rápidos y económicos, servidos al clásico estilo de comida callejera. Con una calificación de 4.9 en 450 reseñas, es ideal para un almuerzo informal o una comida a media tarde, más que para una cena formal sentada: espera banquitos de plástico, cocina abierta y mucho movimiento. Calcula entre 20 y 40 minutos, ve fuera del pico del mediodía (11:30am-1pm) o durante el pico de la cena (7-8:30pm), y lleva billetes pequeños de baht, ya que las cocinas callejeras como esta suelen funcionar principalmente en efectivo.'
+quickAnswer: 'Mamamia Pattaya Street Noodles es un pequeño puesto-restaurante callejero de fideos en Muang Pattaya (Bang Lamung, Chon Buri), conocido por sus tazones de fideos tailandeses-chinos rápidos y económicos, servidos al clásico estilo de comida callejera. Con una calificación de 4.9 en 450 reseñas, es ideal para un almuerzo informal o una comida a media tarde, más que para una cena formal sentada: espera banquitos de plástico, cocina abierta y mucho movimiento. Calcula entre 20 y 40 minutos, ve fuera del pico del mediodía (11:30am-1pm) y del pico de la cena (7-8:30pm), y lleva billetes pequeños de baht, ya que las cocinas callejeras como esta suelen funcionar principalmente en efectivo.'
 faq:
   - q: ¿Cómo llego a Mamamia Pattaya Street Noodles sin auto?
     a: Usa Grab para que te dejen directamente en la puerta, o toma un baht bus (songthaew) por las calles principales de Pattaya y camina el último tramo. Los taxis desde Beach Road o Walking Street suelen tardar menos de 15 minutos.
@@ -26,9 +26,9 @@ Para quienes buscan una comida local honesta y sin pretensiones entre la playa y
 
 ## Cómo llegar
 
-El restaurante se ubica en 3, 392, Muang Pattaya, Amphoe Bang Lamung, Chang Wat Chon Buri 20150, dentro del distrito municipal central de Pattaya, la misma zona administrativa que abarca Beach Road, Central Pattaya Road y el concurrido corredor comercial de Central Festival/Central Marina. Como Pattaya no tiene metro ni tren, las formas prácticas de llegar son un Grab (la opción más económica y confiable para que te dejen justo en el lugar), un taxi con taxímetro o tarifa negociada desde tu hotel, o el omnipresente baht bus (songthaew), que recorre las calles principales de Pattaya en bucle por una tarifa local fija.
+El restaurante se ubica en 3, 392, Muang Pattaya, Amphoe Bang Lamung, Chang Wat Chon Buri 20150, dentro del distrito municipal central de Pattaya, la misma zona administrativa que abarca Beach Road, Central Pattaya Road y el concurrido corredor comercial en torno a los centros comerciales Central Pattaya y Central Marina. Como Pattaya no tiene metro ni tren, las formas prácticas de llegar son un Grab (la opción más económica y confiable para que te dejen justo en el lugar), un taxi con taxímetro o tarifa negociada desde tu hotel, o el omnipresente baht bus (songthaew), que recorre las calles principales de Pattaya en bucle por una tarifa local fija.
 
-Si te alojas cerca de Beach Road o Walking Street, el trayecto hacia el interior hasta Muang Pattaya suele ser corto, menos de 15 minutos con tráfico ligero. Confirma la soi (calle lateral) exacta con tu conductor o mediante un pin en el mapa, ya que las direcciones de estilo callejero como esta pueden quedar un poco retiradas de la vía principal.
+Si te alojas cerca de Beach Road o Walking Street, el trayecto suele ser corto, menos de 15 minutos con tráfico ligero. Confirma la soi (calle lateral) exacta con tu conductor o mediante un pin en el mapa, ya que las direcciones de estilo callejero como esta pueden quedar un poco retiradas de la vía principal.
 
 ## Qué comer
 
@@ -40,12 +40,12 @@ Las porciones en cocinas de formato callejero suelen ser para una persona, así 
 
 ## Cuándo ir
 
-Procura ir a un almuerzo temprano, alrededor de las 11:00-11:30am, o después de que baje el ajetreo de la cena, cerca de las 8:30-9pm. El mediodía (12-1pm) y la hora pico de la cena (7-8:30pm) son cuando trabajadores de oficinas cercanas, grupos turísticos y comensales nocturnos convergen en las cocinas callejeras bien valoradas, y los asientos en este tipo de negocios suelen limitarse a unas pocas mesas o banquitos.
+Procura ir a un almuerzo temprano, alrededor de las 11:00-11:30am, o después de que baje el ajetreo de la cena, cerca de las 8:30pm. El mediodía (12-1pm) y la hora pico de la cena (7-8:30pm) son cuando trabajadores de oficinas cercanas, grupos turísticos y comensales nocturnos convergen en las cocinas callejeras bien valoradas, y los asientos en este tipo de negocios suelen limitarse a unas pocas mesas o banquitos.
 
 El clima tropical de Pattaya hace que el calor diurno alcance su punto máximo entre el mediodía y las 3pm, así que una parada de fideos al aire libre resulta más agradable en las horas más frescas de la mañana o la noche. De noviembre a febrero es la temporada alta seca y relativamente fresca de Pattaya, y el período más agradable para caminar antes y después de una comida callejera; abril es el mes más caluroso y conviene combinarlo con un descanso con aire acondicionado antes o después de comer.
 
 ## Alrededores y consejos
 
-Muang Pattaya está cerca del eje central de compras y vida nocturna de Pattaya, así que aprovecha la parada de fideos para combinarla con un paseo por los mercados cercanos o una visita a los centros comerciales de Central Pattaya Road. Las cocinas callejeras de este estilo suelen funcionar solo en efectivo o prefieren el efectivo, así que lleva billetes pequeños de baht.
+Muang Pattaya es la propia ciudad de Pattaya, así que puedes combinar la parada de fideos con un paseo por un mercado o una visita a los centros comerciales de Central Pattaya Road. Las cocinas callejeras de este estilo suelen funcionar solo en efectivo o prefieren el efectivo, así que lleva billetes pequeños de baht.
 
 No esperes un menú en inglés: señalar los tazones de otros comensales o usar una aplicación de traducción para el tipo de fideo y los aderezos funciona bien. Como los horarios y la disponibilidad de asientos pueden variar, vale la pena revisar reseñas recientes o llamar con anticipación si haces un viaje especial, sobre todo por la noche.

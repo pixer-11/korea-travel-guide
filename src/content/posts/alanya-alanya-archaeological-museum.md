@@ -1,6 +1,6 @@
 ---
 title: 'Alanya Archaeological Museum: Travel Guide (4.6★)'
-description: Alanya Archaeological Museum, near the harbor at İsmet Hilmi Balcı Caddesi, is a compact but rewarding stop for Roman-era statuary, mosaics and jewelry pulled from sites across the region. 4.6★ (2,269 reviews). What visitors say, hours, and tips.
+description: Alanya Archaeological Museum, beside Damlataş Cave on İsmet Hilmi Balcı Caddesi, is a compact but rewarding stop for Roman-era statuary, mosaics and jewelry pulled from sites across the region. 4.6★ (2,269 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Alanya
 category: attraction
@@ -32,16 +32,16 @@ place:
   lat: 36.5439422
   lng: 31.988886699999995
   phone: +90 242 513 12 28
-  hoursOmitted: 'closing time changes with the season: 9:30 PM June to September, 5:30 PM October to April'
+  hoursOmitted: Closing time is later in summer and official pages differ, see the guide
 tags:
   - alanya
   - museum
-quickAnswer: Alanya Archaeological Museum, near the harbor at İsmet Hilmi Balcı Caddesi, is a compact but rewarding stop for Roman-era statuary, mosaics and jewelry pulled from sites across the region. It opens at 8:30am every day. From June to September it stays open until 9:30pm, so evenings after the beach crowds thin out are a good bet. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm. Budget 45–60 minutes; pair it with a walk to the nearby harbor or up to Alanya Castle.
+quickAnswer: Alanya Archaeological Museum, beside Damlataş Cave on İsmet Hilmi Balcı Caddesi, is a compact but rewarding stop for Roman-era statuary, mosaics and jewelry pulled from sites across the region. It opens at 8:30am every day. From June to September it stays open later, so evenings after the beach crowds thin out are a good bet. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm. Budget 45–60 minutes; pair it with a walk to the harbor or up to Alanya Castle.
 faq:
   - q: How long should I spend at Alanya Archaeological Museum?
     a: Most visitors need 45–60 minutes to see the collection properly; it's compact rather than sprawling.
   - q: What are the opening hours?
-    a: It opens at 8:30am every day of the week. It closes at 9:30pm from June to September. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm.
+    a: It opens at 8:30am every day of the week. It closes later from June to September. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm.
   - q: How do I get there without a car?
     a: It's a 10–15 minute walk from the harbor and Damlataş Beach area; from farther hotels, take a local dolmuş minibus or taxi along the coastal road.
   - q: When is the quietest time to visit?
@@ -50,12 +50,12 @@ faq:
     a: The Red Tower (Kızıl Kule), the old harbor, Alanya Castle's lower walls, and Damlataş Cave are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-You don't come to this museum for scale. You come for concentration. Every case holds something worth stopping for: a marble Herakles statuette, chunky Roman-era gold rings, glass unguentaria still faintly iridescent after two thousand years underground.
+You don't come to this museum for scale. You come for concentration. Every case holds something worth stopping for: a bronze Herakles statuette, chunky Roman-era gold rings, glass unguentaria still faintly iridescent after two thousand years underground.
 
 The collection draws from digs across the Alanya region, so you're seeing objects that never left the area they were made in. That local specificity is what makes the visit feel grounded rather than generic.
 
@@ -69,13 +69,13 @@ Labels are in Turkish and English, generally enough context to place each piece 
 
 ## Getting there
 
-The museum sits in the Saray neighborhood on İsmet Hilmi Balcı Caddesi, a short walk inland from Alanya's harbor and the Red Tower (Kızıl Kule). If you're staying along the harbor or Damlataş Beach, it's a flat, walkable 10–15 minutes.
+The museum sits in the Saray neighborhood on İsmet Hilmi Balcı Caddesi, beside Damlataş Cave on the west side of the castle peninsula. Alanya's harbor and the Red Tower (Kızıl Kule) are on the other side of the peninsula. If you're staying along the harbor or Damlataş Beach, it's a flat, walkable 10–15 minutes.
 
 From farther-flung hotels along Cleopatra Beach or the eastern coast strip, a taxi or the local dolmuş minibuses running along the coastal road are the easiest options. Ask your hotel which dolmuş stop is closest, as routes shift slightly from season to season.
 
 ## When to go
 
-The museum opens at 8:30am every day of the week. From June to September it stays open until 9:30pm, which is unusually late for a museum. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm. Midday in July and August, the museum works well as an air-conditioned break from the beach heat outside.
+The museum opens at 8:30am every day of the week. From June to September the closing time is later. Published winter closing times differ, from 5:30pm to 7:30pm, so come before 5pm. Midday in July and August, the museum works well as an air-conditioned break from the beach heat outside.
 
 Summer evenings after 6pm tend to be calmer, since most tour groups build the museum into morning castle-and-harbor itineraries. If you're after a quieter room to actually read the labels, aim later in the day.
 
@@ -93,5 +93,5 @@ Tickets are typically bought on-site; if Turkey's Museum Pass is something you'r
 
 ## Nearby to pair with your visit
 
-Once you're done, the Red Tower and Alanya Castle's lower ramparts are both within easy reach on foot, and the harbor promenade makes a pleasant, shaded route back if you've timed your visit for the cooler evening hours. Damlataş Cave, known for its humid microclimate, is also a short walk from the harbor side.
+Once you're done, the Red Tower and Alanya Castle's lower ramparts are both within easy reach on foot, and the harbor promenade makes a pleasant, shaded route back if you've timed your visit for the cooler evening hours. Damlataş Cave, known for its humid microclimate, is right beside the museum.
 

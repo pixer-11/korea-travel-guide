@@ -28,20 +28,21 @@ place:
 tags:
   - "xi'an"
   - "old quarter"
-quickAnswer: Xi'an Daxuexi Alley Mosque sits at 94 Daxuexi Xiang in the Muslim Quarter, a short walk west of the Drum Tower off West Street (Xi Dajie). It is a working mosque built in Chinese courtyard style, and it sees far fewer visitors than the Great Mosque on Huajue Lane. Plan on 30 to 45 minutes, dress modestly, and check opening times locally before you go.
+quickAnswer: Xi'an Daxuexi Alley Mosque sits at 94 Daxuexi Xiang in the Muslim Quarter, a short walk west of the Drum Tower off West Street (Xi Dajie). It is a working mosque built in Chinese courtyard style, and it sees far fewer visitors than the Great Mosque on Huajue Lane. Plan on 30 to 45 minutes, dress modestly, and ask locally whether visitors are admitted, and when, before you go.
 faq:
-  - q: "Where exactly is Xi'an Daxuexi Alley Mosque?"
-    a: "At 94 Da Xue Xi Xiang in Lianhu District, a narrow lane running north off West Street (Xi Dajie), just west of the Drum Tower in the Muslim Quarter."
-  - q: "Which metro station is closest?"
-    a: "Zhonglou (Bell Tower) Station on Line 2. Walk west past the Drum Tower and along West Street for roughly 10 to 15 minutes."
-  - q: "How is it different from the Great Mosque on Huajue Lane?"
-    a: "Both are Chinese-style courtyard mosques. Daxuexi Xiang, also called the West Great Mosque, is smaller and much quieter, with few tour groups."
-  - q: "How long should I spend there?"
-    a: "About 30 to 45 minutes for the courtyards. Add time to walk over to the Great Mosque or the Drum Tower, both close by."
-  - q: "What should I wear?"
-    a: "Cover your shoulders and knees. Women should bring a scarf. Remove your shoes before stepping onto carpeted prayer areas, and avoid Friday midday prayers."
+  - q: Where exactly is Xi'an Daxuexi Alley Mosque?
+    a: At 94 Da Xue Xi Xiang in Lianhu District, a narrow lane running north off West Street (Xi Dajie), just west of the Drum Tower in the Muslim Quarter.
+  - q: Which metro station is closest?
+    a: Guangji Jie Station on Line 6. Leave by Exit A1, which is on the north side of West Street and is signed for Daxuexi Xiang.
+  - q: How is it different from the Great Mosque on Huajue Lane?
+    a: Both are Chinese-style courtyard mosques. Daxuexi Xiang, also called the West Great Mosque, is smaller and much quieter, with few tour groups.
+  - q: How long should I spend there?
+    a: About 30 to 45 minutes for the courtyards. Add time to walk over to the Great Mosque or the Drum Tower, both close by.
+  - q: What should I wear?
+    a: Cover your shoulders and knees. Women should bring a scarf. Remove your shoes before stepping onto carpeted prayer areas, and avoid Friday midday prayers.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A mosque dressed as a temple
@@ -56,7 +57,7 @@ Tradition dates the foundation to the Tang dynasty. What stands now reflects lat
 
 The alley runs north off Xi Dajie (West Street), west of the Drum Tower, in Lianhu District.
 
-- **Metro:** Zhonglou (Bell Tower) Station on Line 2, then walk west past the Drum Tower. It takes roughly 10 to 15 minutes.
+- **Metro:** Guangji Jie Station on Line 6, Exit A1, on the north side of West Street. The exit is signed for Daxuexi Xiang.
 - **On foot from the food streets:** Beiyuanmen and the wider Huimin Jie (Muslim Street) area are a few minutes east.
 - **Navigation:** Show a driver 大学习巷清真寺, or the full address, 94 Da Xue Xi Xiang.
 

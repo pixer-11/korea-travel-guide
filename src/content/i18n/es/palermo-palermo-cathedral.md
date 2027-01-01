@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: palermo-palermo-cathedral
-srcHash: '22fcbd3a8cae'
+srcHash: '8d9433cc3371'
 title: 'Catedral de Palermo: Guía de viaje (4.7★)'
 description: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a las 7:00, salvo los domingos, cuando abre a las 8:00, y cierra a las 19:00. 4.7★ (52,601 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a las 7:00, salvo los domingos, cuando abre a las 8:00, y cierra a las 19:00. Ve justo a la apertura, ya que la afluencia aumenta rápidamente entre las 11:00 y las 17:00, especialmente los fines de semana. Las horas más tranquilas son de 7:00 a 9:00 entre semana y antes de las 10:00 los fines de semana. La entrada a la nave es gratuita. Para visitar las tumbas reales, el tesoro, la cripta y las terrazas de la azotea necesitas entrada, y hay una entrada combinada que incluye la azotea, el tesoro y la cripta.
+quickAnswer: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a las 7:00, salvo los domingos, cuando abre a las 8:00, y cierra a las 19:00. Ve justo a la apertura, ya que la afluencia aumenta rápidamente entre las 11:00 y las 17:00, especialmente los fines de semana. Las horas más tranquilas son de 7:00 a 9:00 entre semana y antes de las 10:00 los fines de semana. La entrada a la nave es gratuita. Para visitar el tesoro, la cripta y las terrazas de la azotea necesitas entrada, y hay una entrada combinada que incluye los tres.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: La catedral abre a las 7:00 de lunes a sábado y a las 8:00 los domingos, y cierra a las 19:00. La azotea, el tesoro y la cripta abren más tarde, a las 9:30, o a las 10:00 los domingos. Si vas a visitarla un domingo, consulta antes la web oficial, ya que la iglesia a veces cierra a primera hora de la tarde.
   - q: ¿Cuándo es el momento más tranquilo para visitarla?
     a: Los horarios más tranquilos son de 7:00 a 9:00 entre semana, de 7:00 a 10:00 los sábados y de 8:00 a 10:00 los domingos. Intenta evitar el tramo de 11:00 a 17:00 los fines de semana, cuando hay más afluencia.
   - q: ¿La entrada es gratuita?
-    a: Entrar a la nave principal es gratis. Para visitar las tumbas reales, el tesoro, la cripta y las terrazas de la azotea necesitas entrada. Hay una entrada combinada que incluye la azotea, la cripta, los ábsides y el tesoro.
+    a: Entrar a la nave principal es gratis. Para visitar el tesoro, la cripta y las terrazas de la azotea necesitas entrada. Hay una entrada combinada que incluye la azotea, la cripta y el tesoro.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Calcula entre 45 minutos y una hora si visitas la nave más una o dos secciones de pago; suma tiempo extra si subes a las terrazas de la azotea.
   - q: ¿Cómo llego hasta allí?
@@ -32,14 +32,14 @@ Si vienes en autobús, varias líneas municipales de AMAT paran a un par de cuad
 
 ## Qué ver en el interior
 
-La nave en sí es gratuita y está abierta a todos los visitantes durante el horario de apertura. Una vez dentro, reserva algo más de tiempo para visitar las secciones de pago que hacen especial a esta catedral.
+La nave en sí es gratuita y está abierta a todos los visitantes durante el horario de apertura. Una vez dentro, reserva algo más de tiempo para las partes que hacen especial a esta catedral. Para el tesoro, la cripta y la azotea necesitas entrada.
 
 - **Tumbas reales**: sarcófagos de Roger II, Federico II y otros gobernantes normandos y Hohenstaufen
 - **Tesoro**: la corona del siglo XIII de Constanza de Aragón, incrustada de joyas, y otras insignias reales
 - **Cripta**: piedra más antigua bajo la iglesia principal, incluidas tumbas de arzobispos
 - **Terrazas de la azotea**: se sube por escaleras estrechas para ver las cúpulas de cerca y disfrutar de una vista amplia sobre los tejados de Palermo hasta el mar
 
-Hay una entrada combinada que incluye las terrazas de la azotea, la cripta, los ábsides y el tesoro. Los visitantes de 11 a 17 años deben ir acompañados de un adulto en la azotea. A principios de 2027 la venta en línea para las terrazas estaba suspendida por obras en parte del tejado, así que pregunte en la taquilla si están abiertas.
+Hay una entrada combinada que incluye las terrazas de la azotea, la cripta y el tesoro. Los visitantes de 11 a 17 años deben ir acompañados de un adulto en la azotea. A principios de 2027 la venta en línea para las terrazas estaba suspendida por obras en parte del tejado, así que pregunte en la taquilla si están abiertas.
 
 ## Cuándo ir
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: provence-lavender-sunflower-field
-srcHash: '405a55ee6c95'
+srcHash: 'bd40de772e4c'
 title: Campos de lavanda y girasoles
-description: Los campos de lavanda y girasoles en torno a Valensole, en el Plateau de Valensole (la meseta de Valensole) en Provenza, están en su mejor momento aproximadamente desde la última semana de junio hasta finales de julio.
-quickAnswer: Los campos de lavanda y girasoles en torno a Valensole, en el Plateau de Valensole (la meseta de Valensole) en Provenza, están en su mejor momento aproximadamente desde la última semana de junio hasta finales de julio, cuando las hileras de lavanda púrpura y los girasoles dorados florecen uno junto al otro. Instálate en el pueblo de Valensole o en la cercana Riez, sal en coche al amanecer o dos horas antes del atardecer para conseguir la mejor luz y menos aglomeraciones, y planea un circuito de medio día en coche, ya que no hay transporte público hasta los propios campos.
+description: Los campos de lavanda y girasoles en torno a Valensole, en el Plateau de Valensole (la meseta de Valensole) en Provenza, están en su mejor momento aproximadamente desde la última semana de junio hasta mediados de julio.
+quickAnswer: Los campos de lavanda y girasoles en torno a Valensole, en el Plateau de Valensole (la meseta de Valensole) en Provenza, están en su mejor momento aproximadamente desde la última semana de junio hasta mediados de julio, cuando las hileras de lavanda púrpura y los girasoles dorados florecen uno junto al otro. Instálate en el pueblo de Valensole o en la cercana Riez, sal en coche al amanecer o dos horas antes del atardecer para conseguir la mejor luz y menos aglomeraciones, y planea un circuito de medio día en coche, ya que no hay transporte público hasta los propios campos.
 faq:
   - q: ¿Cómo se llega a los campos de lavanda y girasoles de Valensole sin coche?
     a: 'Es difícil: no hay tren ni autobús directo hasta los campos periféricos. La mayoría de los visitantes alquila un coche en Aix-en-Provence o en el aeropuerto de Marsella Provenza (Marseille Provence Airport), o reserva un tour de lavanda en grupo reducido que sale de Aix o Marsella en julio.'
@@ -26,13 +26,13 @@ A diferencia de los museos de la lavanda vallados y de pago cerca de Sault o Gor
 
 ## Cómo llegar
 
-Valensole se encuentra aproximadamente a 45 minutos al norte de Aix-en-Provence y a una hora de Manosque, conectada por las carreteras departamentales D6 y D8. No hay estación de tren en Valensole ni servicio de autobús directo hasta los campos periféricos, por lo que un coche de alquiler es prácticamente indispensable; la estación de TGV de Aix-en-Provence o el aeropuerto de Marsella Provenza (Marseille Provence Airport) son los puntos de partida más prácticos, ambos a entre 1 y 1,5 horas en coche.
+Valensole se encuentra aproximadamente a 45 minutos al noreste de Aix-en-Provence y a un corto trayecto en coche de la vecina Manosque, conectada por las carreteras departamentales D6 y D8. No hay estación de tren en Valensole ni servicio de autobús directo hasta los campos periféricos, por lo que un coche de alquiler es prácticamente indispensable; la estación de TGV de Aix-en-Provence o el aeropuerto de Marsella Provenza (Marseille Provence Airport) son los puntos de partida más prácticos, ambos a entre 1 y 1,5 horas en coche.
 
 El GPS te llevará a la zona general, pero el campo exacto no está señalizado: conviene recorrer las carreteras secundarias que salen del pueblo de Valensole (en particular hacia Puimoisson y Riez) y buscar los apartaderos donde ya haya otros coches aparcados, señal fiable de una hilera accesible y fotogénica.
 
 ## Qué ver y hacer
 
-La lavanda suele florecer desde mediados de junio, alcanza su punto máximo durante julio y normalmente se cosecha a finales de julio o principios de agosto, momento a partir del cual las hileras se cortan a ras y el color desaparece hasta el año siguiente. Los girasoles florecen un poco más tarde, a menudo también con su pico en julio, lo que crea la breve ventana de solapamiento que persiguen los lugareños y los visitantes habituales.
+La lavanda suele florecer desde mediados de junio hasta mediados de julio y normalmente se cosecha a más tardar a finales de julio o principios de agosto, momento a partir del cual las hileras se cortan a ras y el color desaparece hasta el año siguiente. Los girasoles florecen un poco más tarde, a menudo también con su pico en julio, lo que crea la breve ventana de solapamiento que persiguen los lugareños y los visitantes habituales.
 
 Llega en la "hora dorada" —a primera hora de la mañana, hacia el amanecer, o en las últimas dos horas antes del atardecer— para disfrutar de una luz más suave y evitar el calor de mediodía, que hace que caminar entre las largas hileras resulte realmente incómodo. Lleva un objetivo gran angular para la clásica foto de hileras que se pierden en el horizonte, y un teleobjetivo para capturar en primer plano a las abejas trabajando en la lavanda, que en temporada desprende un aroma intenso y un zumbido audible de polinizadores.
 

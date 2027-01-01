@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: alanya-alanya-archaeological-museum
-srcHash: '2f27e1ccb850'
+srcHash: '05e75529fc7a'
 title: 'Museo Arqueológico de Alanya: guía de viaje (4,6★)'
-description: 'Cerca del puerto, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. 4,6★ (2.269 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Cerca del puerto, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. Abre todos los días a las 8:30. De junio a septiembre permanece abierto hasta las 21:30, así que el atardecer, cuando ya se ha dispersado el gentío de la playa, es un buen momento para ir. En invierno la hora de cierre publicada varía entre las 17:30 y las 19:30, así que conviene ir antes de las 17:00. Calcule entre 45 y 60 minutos, y combínelo con un paseo hasta el puerto cercano o una subida al Castillo de Alanya.
+description: 'Junto a la cueva de Damlataş, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. 4,6★ (2.269 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Junto a la cueva de Damlataş, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. Abre todos los días a las 8:30. De junio a septiembre permanece abierto hasta más tarde, así que el atardecer, cuando ya se ha dispersado el gentío de la playa, es un buen momento para ir. En invierno la hora de cierre publicada varía entre las 17:30 y las 19:30, así que conviene ir antes de las 17:00. Calcule entre 45 y 60 minutos, y combínelo con un paseo hasta el puerto o una subida al Castillo de Alanya.
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al Museo Arqueológico de Alanya?
     a: La mayoría de los visitantes necesita entre 45 y 60 minutos para ver bien la colección; se trata de un museo compacto, no extenso.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de la semana a las 8:30. Cierra a las 21:30 de junio a septiembre. En invierno la hora de cierre publicada varía entre las 17:30 y las 19:30, así que conviene ir antes de las 17:00.
+    a: Abre todos los días de la semana a las 8:30. De junio a septiembre cierra más tarde. En invierno la hora de cierre publicada varía entre las 17:30 y las 19:30, así que conviene ir antes de las 17:00.
   - q: ¿Cómo se llega sin coche?
     a: Está a 10 o 15 minutos a pie desde la zona del puerto y de la playa de Damlataş; desde hoteles más alejados, conviene tomar un minibús dolmuş local o un taxi por la carretera costera.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-A este museo no se viene por su tamaño, sino por su concentración. En cada vitrina hay algo que merece una pausa: una pequeña estatua de mármol de Heracles, gruesos anillos de oro de época romana, unguentarios de vidrio que aún conservan un leve tono irisado tras dos mil años bajo tierra.
+A este museo no se viene por su tamaño, sino por su concentración. En cada vitrina hay algo que merece una pausa: una estatuilla de bronce de Heracles, gruesos anillos de oro de época romana, unguentarios de vidrio que aún conservan un leve tono irisado tras dos mil años bajo tierra.
 
 La colección procede de excavaciones realizadas en toda la región de Alanya, de modo que lo que se ve son piezas que nunca salieron del lugar donde fueron creadas. Esa vinculación con el territorio es lo que hace que la visita se sienta auténtica y no genérica.
 
@@ -34,13 +34,13 @@ Los carteles están en turco e inglés y, en general, aportan suficiente context
 
 ## Cómo llegar
 
-El museo se encuentra en el barrio de Saray, en İsmet Hilmi Balcı Caddesi, a poca distancia caminando tierra adentro desde el puerto de Alanya y la Torre Roja (Kızıl Kule). Si se alojan cerca del puerto o de la playa de Damlataş, el trayecto es llano y se hace en 10 o 15 minutos a pie.
+El museo se encuentra en el barrio de Saray, en İsmet Hilmi Balcı Caddesi, junto a la cueva de Damlataş, en el lado oeste de la península del castillo. El puerto de Alanya y la Torre Roja (Kızıl Kule) quedan al otro lado de la península. Si se alojan cerca del puerto o de la playa de Damlataş, el trayecto es llano y se hace en 10 o 15 minutos a pie.
 
 Desde hoteles más alejados, en la playa de Cleopatra o en la franja costera oriental, lo más práctico es tomar un taxi o uno de los minibuses dolmuş que circulan por la carretera costera. Conviene preguntar en el hotel cuál es la parada de dolmuş más cercana, ya que las rutas varían ligeramente según la temporada.
 
 ## Cuándo ir
 
-El museo abre todos los días de la semana a las 8:30. De junio a septiembre permanece abierto hasta las 21:30, una hora de cierre inusualmente tardía para un museo. En invierno la hora de cierre publicada varía entre las 17:30 y las 19:30, así que conviene ir antes de las 17:00. Al mediodía, en julio y agosto, el museo funciona bien como un respiro con aire acondicionado frente al calor de la playa.
+El museo abre todos los días de la semana a las 8:30. De junio a septiembre la hora de cierre es más tardía. En invierno la hora de cierre publicada varía entre las 17:30 y las 19:30, así que conviene ir antes de las 17:00. Al mediodía, en julio y agosto, el museo funciona bien como un respiro con aire acondicionado frente al calor de la playa.
 
 Las tardes de verano después de las 18:00 suelen ser más tranquilas, ya que la mayoría de los grupos organizados incluyen el museo en itinerarios matutinos junto con el castillo y el puerto. Si lo que se busca es una sala más silenciosa para leer los carteles con calma, conviene ir más avanzado el día.
 
@@ -58,4 +58,4 @@ Las entradas suelen comprarse en el mismo lugar. Si ya cuenta con el Museum Pass
 
 ## Lugares cercanos para combinar con la visita
 
-Al terminar, tanto la Torre Roja como las murallas inferiores del Castillo de Alanya quedan a un breve paseo, y el paseo marítimo del puerto ofrece una ruta agradable y con sombra para el regreso si ha programado la visita para las horas más frescas del atardecer. La Cueva de Damlataş, conocida por su microclima húmedo, también está a poca distancia a pie desde el lado del puerto.
+Al terminar, tanto la Torre Roja como las murallas inferiores del Castillo de Alanya quedan a un breve paseo, y el paseo marítimo del puerto ofrece una ruta agradable y con sombra para el regreso si ha programado la visita para las horas más frescas del atardecer. La Cueva de Damlataş, conocida por su microclima húmedo, está justo al lado del museo.

@@ -48,7 +48,7 @@ faq:
     a: Photography inside the halls has traditionally needed a separate permit. Ask at the ticket desk at the entrance for the current rule. Any price is posted there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Painted roofs among the glass towers
@@ -65,7 +65,7 @@ The complex was closed in 1938, during the purges that destroyed hundreds of mon
 
 ## Inside the temple halls
 
-The halls are usually counted as five, and each has its own character. The interiors are dim and close, lit mostly from the doorways. The dark wooden floors are worn smooth.
+It was built as a main temple and five smaller ones, and each has its own character. The interiors are dim and close, lit mostly from the doorways. The dark wooden floors are worn smooth.
 
 Look out for:
 - **The main temple**, with large gilded figures and the embalmed remains of Baldan Choimbol, the Choijin Lama's teacher, set among the statues.

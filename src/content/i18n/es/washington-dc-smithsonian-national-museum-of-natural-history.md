@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-smithsonian-national-museum-of-natural-history
-srcHash: '003059213232'
+srcHash: '2da44cda7501'
 title: 'Museo Nacional de Historia Natural del Smithsonian: Guía de viaje de Washington DC'
 description: 'El Museo Nacional de Historia Natural del Smithsonian se encuentra en el National Mall, en la calle 10 con Constitution Avenue NW, en Washington DC. La entrada es gratuita y el museo abre todos los días de 10:00 a 17:30, excepto el 25 de diciembre. 4.8★ (59,606 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Historia Natural del Smithsonian se encuentra en el National Mall, en la calle 10 con Constitution Avenue NW, en Washington DC. La entrada es gratuita y el museo abre todos los días de 10:00 a 17:30, excepto el 25 de diciembre. Es uno de los museos más visitados del país, así que el momento más tranquilo es justo al abrir, entre las 10:00 y las 11:00, antes de que los grupos turísticos y los autobuses escolares llenen las salas hacia el mediodía. Conviene reservar entre dos y tres horas para recorrer con calma la sala de dinosaurios, el Diamante Hope y la Sala del Océano.
@@ -11,7 +11,7 @@ faq:
   - q: ¿A qué hora hay menos gente en el museo?
     a: Los datos muestran que el tramo de 10:00 a 11:00 es el más tranquilo, tanto entre semana como los fines de semana. Conviene evitar las tardes de fin de semana, de 12:00 a 17:00, que son sistemáticamente las más concurridas.
   - q: ¿Cómo llego en Metro?
-    a: Se puede tomar la línea Azul, Naranja o Plateada hasta la estación Smithsonian y caminar unos diez minutos hacia el este, o bajar en la estación Federal Triangle, una cuadra más cerca de la entrada del museo sobre Constitution Avenue.
+    a: Se puede tomar la línea Azul, Naranja o Plateada hasta la estación Smithsonian y caminar unos cinco minutos hacia el noreste, o bajar en la estación Federal Triangle, una cuadra más cerca de la entrada del museo sobre Constitution Avenue.
   - q: ¿Cuánto tiempo conviene planear para la visita?
     a: 'Hay que calcular entre dos y tres horas para ver lo más destacado: la Sala de Fósiles, el Diamante Hope y la Sala del Océano. Las familias o quienes quieran recorrer todas las alas a fondo deberían destinar cuatro horas o más.'
   - q: ¿Qué hay cerca si quiero combinar museos?
@@ -24,7 +24,7 @@ Se trata de uno de los museos más visitados del planeta, y las multitudes son r
 
 ## Cómo llegar
 
-El museo está en el National Mall, en la calle 10 con Constitution Avenue NW, encajado entre el Museo Nacional de Historia Americana y el Jardín de Esculturas de la Galería Nacional de Arte. Federal Triangle, en las líneas Azul, Naranja y Plateada, es una de las estaciones de Metro más cercanas. La estación Smithsonian, en esas mismas tres líneas, también es una buena opción. Desde allí hay que tomar la salida hacia el Mall y caminar unos diez minutos hacia el este.
+El museo está en el National Mall, en la calle 10 con Constitution Avenue NW, encajado entre el Museo Nacional de Historia Americana y el Jardín de Esculturas de la Galería Nacional de Arte. Federal Triangle, en las líneas Azul, Naranja y Plateada, es una de las estaciones de Metro más cercanas. La estación Smithsonian, en esas mismas tres líneas, también es una buena opción. Desde allí hay que tomar la salida hacia el Mall y caminar unos cinco minutos hacia el noreste.
 
 El estacionamiento en la calle alrededor del Mall es escaso y con parquímetro, así que la mayoría de los visitantes prefiere el tren o llegar caminando desde un hotel del centro. La entrada también es gratuita en la mayoría de los museos del Smithsonian.
 
@@ -39,7 +39,7 @@ Conviene reservar un mínimo de dos a tres horas; una visita completa con niños
 
 El Pabellón de Mariposas cerró definitivamente, así que conviene hacer caso omiso de las guías antiguas que recomiendan visitarlo.
 
-El propio edificio, un hito Beaux-Arts de piedra caliza terminado en 1911, también merece una mirada pausada: la cúpula de la rotonda y las columnas de mármol dan una sensación más cercana a una catedral que a un vestíbulo de museo.
+El propio edificio, un hito Beaux-Arts de granito terminado en 1911, también merece una mirada pausada: la cúpula de la rotonda y las columnas de mármol dan una sensación más cercana a una catedral que a un vestíbulo de museo.
 
 ## Cuándo ir
 

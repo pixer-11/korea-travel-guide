@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-roman-forum
-srcHash: '4b92cfe9f01e'
+srcHash: 'c1871170b9d7'
 title: 'Foro Romano: Guía de viaje de Roma (4,8★)'
 description: 'Entra al Foro Romano a las 9:00 por la entrada cercana al Arco de Tito o por la de Largo della Salara Vecchia para adelantarte a los grupos turísticos. La hora más tranquila todos los días es de 9:00 a 10:00, y los fines de semana la afluencia alcanza su punto máximo entre las 11:00 y las 14:00. 4,8★ (148.577 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Entra al Foro Romano a las 9:00 por la entrada cercana al Arco de Tito o por la de Largo della Salara Vecchia para adelantarte a los grupos turísticos. La hora más tranquila todos los días es de 9:00 a 10:00, y los fines de semana la afluencia alcanza su punto máximo entre las 11:00 y las 14:00. Calcula entre dos y tres horas para recorrer la Vía Sacra, visitar el Templo de Saturno y subir a la Colina del Palatino. En invierno, el sitio abre a las 9:00 y cierra a las 16:30, así que en esa época planea la visita por la mañana o a primera hora de la tarde. En verano permanece abierto hasta las 19:15.
@@ -32,7 +32,7 @@ Más adelante, las enormes bóvedas artesonadas de la Basílica de Majencio te d
 
 ## Cómo llegar
 
-La parada de metro más cercana es Colosseo, en la Línea B, a dos minutos a pie de la entrada principal cerca del Arco de Tito. Si vienes desde el lado de los Museos Capitolinos, usa la entrada de Largo della Salara Vecchia, junto a Via dei Fori Imperiali. Un único billete combinado incluye el Foro Romano, la Colina del Palatino y el Coliseo, válido para una entrada a cada uno dentro de un período determinado (normalmente 24 horas); comprarlo en línea con antelación te evita la cola que se forma en la entrada del Coliseo, ya que las entradas del Foro están mucho menos congestionadas.
+La parada de metro más cercana es Colosseo, en la Línea B, a dos minutos a pie de la entrada principal cerca del Arco de Tito. Si vienes desde el lado de los Museos Capitolinos, usa la entrada de Largo della Salara Vecchia, junto a Via dei Fori Imperiali. Un único billete combinado incluye el Foro Romano, la Colina del Palatino y el Coliseo, válido para una entrada a cada uno dentro de un período determinado (normalmente 24 horas); comprarlo en línea con antelación te evita la cola que se forma en la entrada del Coliseo, ya que las entradas del Foro están mucho menos congestionadas. Eso sí, no tienen taquilla, así que llega con tu billete.
 
 ## Cuándo ir
 

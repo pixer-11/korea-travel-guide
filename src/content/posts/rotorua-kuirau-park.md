@@ -76,7 +76,7 @@ faq:
       Puia at Whakarewarewa is a short drive south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Steam comes up through the grass here. It rises from crater pools beside the footpaths and drifts off a lake the colour of milky tea, and it does this in a city park with a playground and picnic tables. Kuirau Park sits between Ranolf Street and Pukuatua Street on the western side of Rotorua's centre, and it has no gate and no ticket booth.
@@ -117,7 +117,7 @@ Nobody collects money and there is no booking. People treat the foot pools as sh
 
 Kuirau changes character on Saturday mornings. The Rotorua Saturday market sets up in the car park area on the Ranolf Street side. You'll find produce stalls, food vendors and craft tables. Locals come for their weekly vegetables and coffee, and visitors come to wander between the stalls with the steam drifting past.
 
-To combine both, walk the market first while it is fully set up. Then cross into the park for the foot pools. Check the market's current trading times before you plan around it, because they can vary through the year.
+To combine both, walk the market first while it is fully set up. Then cross into the park for the foot pools. The market runs every Saturday from 7am to 1pm, except on Christmas Day, Boxing Day, New Year's Day and Anzac Day.
 
 ## Getting there and timing
 

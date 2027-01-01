@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rotorua-kuirau-park
-srcHash: 'd603f93263b9'
+srcHash: 'd555afb113e9'
 title: 'Parque Kuirau (Kuirau Park): guía de viaje de Rotorua (4.5★)'
 description: 'En el extremo occidental del centro de Rotorua, a pocos pasos de Fenton Street y del i-SITE, se encuentra el parque Kuirau, un parque geotérmico público y gratuito. 4.5★ (3,700 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo occidental del centro de Rotorua, a pocos minutos a pie de Fenton Street y del i-SITE, se encuentra el parque Kuirau, un parque geotérmico público y gratuito. Merece la visita por su lago humeante y sus pozas de lodo hirviente protegidas con vallas. También tiene pozas termales donde puede poner los pies en remojo sin pagar nada. Con una hora basta para recorrerlo, aunque el sábado conviene dedicarle la mañana, porque ese día el mercado se instala en el parque.
@@ -56,7 +56,7 @@ Nadie cobra entrada y no hace falta reservar. Las pozas para los pies se conside
 
 Los sábados por la mañana, Kuirau cambia de aspecto. El mercado sabatino de Rotorua se instala en la zona del aparcamiento, en el lado de Ranolf Street, con puestos de frutas y verduras, de comida y de artesanía. Los vecinos acuden a por la verdura y el café de la semana, mientras los visitantes pasean entre los puestos envueltos en el vapor.
 
-Si quiere disfrutar de ambas cosas, recorra primero el mercado, cuando todos los puestos están montados, y luego pase al parque para darse un baño de pies. Antes de organizar la visita en torno al mercado, consulte su horario actual, ya que puede variar a lo largo del año.
+Si quiere disfrutar de ambas cosas, recorra primero el mercado, cuando todos los puestos están montados, y luego pase al parque para darse un baño de pies. El mercado abre todos los sábados de 7:00 a 13:00, excepto el día de Navidad, el Boxing Day (26 de diciembre), el día de Año Nuevo y el Día de Anzac.
 
 ## Cómo llegar y cuándo ir
 

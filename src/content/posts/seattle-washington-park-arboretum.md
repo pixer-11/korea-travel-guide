@@ -50,12 +50,12 @@ place:
 tags:
   - seattle
   - park
-quickAnswer: Washington Park Arboretum in Seattle's Madison Valley/Montlake area opens daily at dawn and is free to walk during opening hours. Weekends get busy between 11am and 6pm, so if you want quieter paths, arrive right at 8am. The Japanese Garden inside the arboretum charges separate admission and keeps its own hours, so confirm those before you go.
+quickAnswer: Washington Park Arboretum in Seattle's Madison Valley/Montlake area opens daily at dawn and is free to walk during opening hours. Weekends get busy between 11am and 6pm, so if you want quieter paths, come early in the morning. The Japanese Garden inside the arboretum charges separate admission, keeps its own hours, and is closed on Mondays and from December through February.
 faq:
   - q: What are the opening hours for Washington Park Arboretum?
     a: The grounds open daily at dawn. To be safe, finish your walk by dusk or 8pm, whichever comes first. The Japanese Garden inside has its own separate hours and admission, so check those independently.
   - q: When is the quietest time to visit?
-    a: Weekday mornings are consistently calm. On weekends, try to arrive right at 8am, since crowds build steadily from 11am to 6pm.
+    a: Weekday mornings are consistently calm. On weekends, try to come early in the morning, since crowds build steadily from 11am to 6pm.
   - q: Is there an entrance fee?
     a: The main arboretum grounds are free and open to the public. Only the separate Seattle Japanese Garden charges admission, typically a modest fee; confirm current pricing before you go.
   - q: How long should I plan to spend there?
@@ -64,13 +64,13 @@ faq:
     a: The Graham Visitor Center lot off Arboretum Drive East is most central but fills fast on weekends after 11am. Weekday visits or early weekend arrivals make parking much easier.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## What you're actually walking into
 
 Washington Park Arboretum sits on 230 acres between Lake Washington and the Montlake neighborhood, run jointly by the University of Washington and Seattle Parks. It's not a single garden but a working plant collection: rare maples, a camellia collection, magnolias that bloom absurdly early, and stands of native Pacific Northwest conifers all mixed along winding paths.
 
-Unlike a formal botanical garden with turnstiles and ticket booths, most of the arboretum is open, unfenced parkland. You can enter from multiple points along Arboretum Drive East or from the Washington Park side near the Museum of History and Industry.
+Unlike a formal botanical garden with turnstiles and ticket booths, most of the arboretum is open, unfenced parkland. You can enter from multiple points along Arboretum Drive East.
 
 ## Finding your way through 230 acres
 
@@ -80,7 +80,7 @@ Pick a season and let it decide your route:
 
 - **March–April**: cherry blossoms and magnolias near the Visitor Center
 - **May**: azaleas and rhododendrons along Azalea Way
-- **October–November**: Japanese maples turning color near Foster Island
+- **October–November**: Japanese maples turning color in the Woodland Garden
 - **Winter**: witch hazel and camellias, when crowds thin out considerably
 
 Foster Island, at the arboretum's north end, connects via a boardwalk trail out into Union Bay, with views across to Husky Stadium. It floods seasonally, so wear shoes you don't mind getting a little wet in winter and spring.
@@ -89,7 +89,7 @@ Foster Island, at the arboretum's north end, connects via a boardwalk trail out 
 
 Tucked in the southern part of the arboretum is the Seattle Japanese Garden, a self-contained 3.5-acre landscape with a teahouse, koi pond, and raked gravel areas. This is the one part of the property that isn't free and open-access.
 
-It has its own gate, its own separate hours, and typically charges a modest admission fee. Check the Japanese Garden's hours before visiting, since it keeps its own schedule and sometimes closes for private events or winter maintenance.
+It has its own gate, its own separate hours, and typically charges a modest admission fee. It is closed from December through February for winter maintenance and on Mondays the rest of the year, so check its hours before visiting.
 
 ## Beating the weekend rush
 
@@ -109,6 +109,6 @@ If you're driving, the Graham Visitor Center lot off Arboretum Drive East is the
 
 Locals treat the arboretum as a cut-through as much as a destination, so don't be surprised to see cyclists and joggers using Azalea Way alongside slow-walking visitors. Stick to the sides of wide paths if you're stopping to take photos.
 
-There's no ticket booth to navigate and no formal entrance to queue at, since the grounds function like a public park. Bathrooms and trail maps are available at the Graham Visitor Center near the main Arboretum Drive entrance, a good first stop if you want a paper map rather than relying on phone signal, which gets patchy near Foster Island.
+There's no ticket booth to navigate and no formal entrance to queue at, since the grounds function like a public park. Trail maps are available at the Graham Visitor Center near the main Arboretum Drive entrance (open Tuesday to Sunday, 10 a.m. to 4 p.m.; its restrooms, reached from outside, open daily from 9 a.m. to 5 p.m.), a good first stop if you want a paper map rather than relying on phone signal, which gets patchy near Foster Island.
 
 Budget at least 90 minutes for a decent loop, longer if you're adding the Japanese Garden or walking out to Foster Island and back.

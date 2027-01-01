@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: abu-dhabi-art-house-cafe
-srcHash: 'ad9aa05e41d5'
+srcHash: '29d45b872dbc'
 title: 'Art House Cafe: guía de viaje de Abu Dabi'
-description: 'Art House Cafe se encuentra dentro de la Etihad Modern Art Gallery, en el barrio de Al Bateen, en Abu Dabi: un local colorido y lleno de plantas, conocido por sus desayunos disponibles todo el día, sus sándwiches y su café de especialidad.'
-quickAnswer: 'Art House Cafe se encuentra dentro de la Etihad Modern Art Gallery, en el barrio de Al Bateen, en Abu Dabi: un local colorido y lleno de plantas, conocido por sus desayunos disponibles todo el día, sus sándwiches y su café de especialidad. Conviene ir un día laborable por la mañana para disfrutar del ambiente de la galería sin esperas, y calcular entre 45 y 90 minutos para comer y recorrer las obras expuestas. Es un sitio popular y concurrido los fines de semana, así que lo mejor es reservar con antelación o llegar temprano.'
+description: 'Art House Cafe se encuentra junto a la Etihad Modern Art Gallery, en el barrio de Al Bateen, en Abu Dabi: un local colorido y lleno de plantas, conocido por sus desayunos disponibles todo el día, sus sándwiches y su café de especialidad.'
+quickAnswer: 'Art House Cafe se encuentra junto a la Etihad Modern Art Gallery, en el barrio de Al Bateen, en Abu Dabi: un local colorido y lleno de plantas, conocido por sus desayunos disponibles todo el día, sus sándwiches y su café de especialidad. Conviene ir un día laborable por la mañana para disfrutar del ambiente artístico sin esperas, y calcular entre 45 y 90 minutos para comer y recorrer las obras expuestas. Es un sitio popular y concurrido los fines de semana, así que lo mejor es reservar con antelación o llegar temprano.'
 faq:
   - q: ¿Hace falta reservar en Art House Cafe?
-    a: No siempre es obligatorio, pero los fines de semana el local se llena debido a su popularidad y al atractivo de la galería, así que conviene llamar antes o reservar si es posible, sobre todo para el brunch a última hora de la mañana.
+    a: No siempre es obligatorio, pero los fines de semana el local se llena debido a su popularidad y a su ambiente artístico, así que conviene llamar antes o reservar si es posible, sobre todo para el brunch a última hora de la mañana.
   - q: ¿Cómo llegar a Art House Cafe sin coche?
     a: Abu Dabi no cuenta con metro, así que lo más práctico es tomar un taxi o pedir un coche por aplicaciones como Careem o Uber. Desde la zona central de la Corniche, el trayecto hasta la ubicación en Al Bateen/Al Falah Street dura entre 10 y 15 minutos aproximadamente.
   - q: ¿Cuál es el rango de precios y qué se recomienda pedir?
     a: Es un café de precio medio ($$). Entre los platos más populares están los desayunos disponibles todo el día, los sándwiches, los zumos naturales y el café o té de especialidad.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Para una comida sencilla, basta con calcular 45 minutos; si además se quiere recorrer las exposiciones de la Etihad Modern Art Gallery repartidas por el espacio, es mejor prever hasta 90 minutos.
+    a: Para una comida sencilla, basta con calcular 45 minutos; si además se quiere recorrer las exposiciones de la Etihad Modern Art Gallery, es mejor prever hasta 90 minutos.
   - q: ¿Qué hay cerca para aprovechar y hacer una media jornada?
     a: El Al Bateen Marina y el tramo occidental de la Corniche están a poca distancia en coche, y también se puede llegar sin problema a Qasr Al Hosn y a la Cultural Foundation para completar una salida centrada en el arte y la historia.
 ---
 
 ## Por qué ir
 
-Más que un café independiente, Art House Cafe es todo un descubrimiento dentro de la Etihad Modern Art Gallery, uno de los rincones culturales más discretos de Abu Dabi, en la zona de Al Bateen. La combinación funciona: por un lado, un interior realmente fotogénico y colorido, con piezas de arte dispares, murales llamativos y un aire de patio frondoso; por otro, una carta centrada en platos de desayuno, sándwiches y café y té de especialidad.
+Art House Cafe es una parada natural junto a la vecina Etihad Modern Art Gallery, uno de los rincones culturales más discretos de Abu Dabi, en la zona de Al Bateen. La combinación funciona: por un lado, un interior realmente fotogénico y colorido, con piezas de arte dispares, murales llamativos y un aire de patio frondoso; por otro, una carta centrada en platos de desayuno, sándwiches y café y té de especialidad.
 
 Con una valoración de 4.6 sobre más de 3.000 reseñas, se ha ganado una clientela fiel entre residentes y visitantes que buscan un brunch con estilo, alejado del ambiente de centro comercial. Es el tipo de lugar pensado para una mañana sin prisas: pedir algo, recorrer la galería y volver a sentarse para un segundo café.
 
@@ -32,15 +32,15 @@ Como Abu Dabi no tiene red de metro, la forma más sencilla de llegar es en taxi
 
 ## Qué ver y qué comer
 
-El atractivo principal está en su doble identidad: mitad galería de arte, mitad café. La Etihad Modern Art Gallery exhibe arte contemporáneo emiratí y regional, y el café se entrelaza con el espacio expositivo, de modo que tomar algo aquí equivale también a una pequeña visita a una galería. En la carta destacan los platos de desayuno disponibles todo el día, una buena variedad de sándwiches, zumos naturales y café y té de especialidad, todo con precios moderados que reflejan su vocación de café con ambición, más que la de un simple local de comida rápida para llevar.
+El atractivo principal está en tener una galería de arte y un café uno al lado del otro. La Etihad Modern Art Gallery exhibe arte contemporáneo emiratí y regional, y tomar un café aquí se combina fácilmente con una visita a la galería. En la carta destacan los platos de desayuno disponibles todo el día, una buena variedad de sándwiches, zumos naturales y café y té de especialidad, todo con precios moderados que reflejan su vocación de café con ambición, más que la de un simple local de comida rápida para llevar.
 
-Las raciones y la presentación apuntan claramente al gusto instagrameable, pero la comida se sostiene por sí sola como una auténtica opción de brunch, no solo como telón de fondo para fotos. Conviene calcular entre 45 minutos y una hora si solo se va a comer, o hasta 90 minutos si además se quiere recorrer con calma las obras de la galería entre plato y plato.
+Las raciones y la presentación apuntan claramente al gusto instagrameable, pero la comida se sostiene por sí sola como una auténtica opción de brunch, no solo como telón de fondo para fotos. Conviene calcular entre 45 minutos y una hora si solo se va a comer, o hasta 90 minutos si además se quiere explorar la galería.
 
 ## Cuándo ir
 
 Las mañanas entre semana, hacia las 9:00 y las 11:00, suelen ser el momento más tranquilo, antes de que llegue el público del almuerzo y del ajetreo del brunch de fin de semana. Los fines de semana son siempre los días de mayor afluencia, por lo que puede que haya que esperar para conseguir mesa.
 
-Los meses más frescos en Abu Dabi, de noviembre a marzo, hacen mucho más agradable cualquier asiento al aire libre o en el patio; en cambio, quien visite la ciudad en verano hará bien en optar por el interior climatizado de la galería y llegar temprano, para evitar el calor del mediodía durante el trayecto desde el coche o el taxi.
+Los meses más frescos en Abu Dabi, de noviembre a marzo, hacen mucho más agradable cualquier asiento al aire libre o en el patio; en cambio, quien visite la ciudad en verano hará bien en optar por el interior climatizado y llegar temprano, para evitar el calor del mediodía durante el trayecto desde el coche o el taxi.
 
 ## Cómo visitarlo como un local
 
@@ -48,7 +48,7 @@ Este es un local muy conocido dentro del circuito de cafés de Abu Dabi, no un h
 
 El pago se realiza mayoritariamente con tarjeta o pago móvil (Apple Pay y Google Pay son ampliamente aceptados en los cafés de Abu Dabi), aunque sigue siendo buena idea llevar algunos dírhams en billetes pequeños para cualquier gasto menor. Dejar propina no es obligatorio en los Emiratos Árabes Unidos, pero redondear la cuenta o dejar un 10% por el servicio en mesa es habitual y se agradece.
 
-El error más común entre los visitantes es tratar este lugar como una simple parada rápida para tomar un café y salir corriendo: el entorno de galería premia un ritmo más pausado, así que vale la pena quedarse un rato, recorrer la sala y fijarse en lo que hay en las paredes, en lugar de limitarse a fotografiar la zona de mesas y marcharse.
+El error más común entre los visitantes es tratar este lugar como una simple parada rápida para tomar un café y salir corriendo: el ambiente artístico premia un ritmo más pausado, así que vale la pena quedarse un rato, recorrer la sala y fijarse en lo que hay en las paredes, en lugar de limitarse a fotografiar la zona de mesas y marcharse.
 
 El código de vestimenta es informal, pero el espacio cuidado invita más a un estilo informal-elegante que a la ropa de playa, sobre todo si la visita se combina con una parada cercana en el Al Bateen Marina o en la Corniche.
 

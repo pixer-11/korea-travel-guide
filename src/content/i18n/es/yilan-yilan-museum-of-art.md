@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: yilan-yilan-museum-of-art
-srcHash: '28ebb432822c'
+srcHash: '948a7d80f55c'
 title: 'Museo de Arte de Yilan: Guía de Viaje (4,4★)'
-description: 'El Museo de Arte de Yilan se encuentra en pleno centro de la ciudad de Yilan, en Zhongshan Road, dentro del antiguo complejo gubernamental de la era japonesa, y es una parada sencilla y poco concurrida casi cualquier día de la semana. 4,4★ (954 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Arte de Yilan se encuentra en pleno centro de la ciudad de Yilan, en Zhongshan Road, dentro del antiguo complejo gubernamental de la era japonesa, y es una parada sencilla y poco concurrida casi cualquier día de la semana. Abre de 9:00 a 17:00 de martes a domingo, cierra los lunes, y aun los fines de semana —su momento de mayor afluencia— rara vez se siente abarrotado, ya que sigue siendo un lugar poco conocido. Calcule alrededor de una hora, o menos si solo está de paso por Nanmen Village.
+description: 'El Museo de Arte de Yilan se encuentra en pleno centro de la ciudad de Yilan, en Zhongshan Road, en el edificio de la antigua sucursal del Banco de Taiwán, y es una parada sencilla y poco concurrida casi cualquier día de la semana. 4,4★ (954 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo de Arte de Yilan se encuentra en pleno centro de la ciudad de Yilan, en Zhongshan Road, en el edificio de la antigua sucursal del Banco de Taiwán, y es una parada sencilla y poco concurrida casi cualquier día de la semana. Abre de 9:00 a 17:00 de martes a domingo, cierra los lunes, y aun los fines de semana —su momento de mayor afluencia— rara vez se siente abarrotado, ya que sigue siendo un lugar poco conocido. Calcule alrededor de una hora, o menos si solo está de paso por Nanmen Village.
 faq:
   - q: ¿Cuál es el horario del Museo de Arte de Yilan?
     a: Abre de 9:00 a 17:00 de martes a domingo, y permanece cerrado todo el lunes. Conviene confirmar siempre antes de la visita, por si el horario cambia en días festivos.
@@ -18,22 +18,22 @@ faq:
     a: Las tarifas de admisión pueden cambiar, así que conviene verificarlas en fuentes oficiales antes de ir. Lleve algo de efectivo por si acaso, además de opciones de pago móvil.
 ---
 
-Antes de saber su nombre, ya se distingue el Museo de Arte de Yilan: un edificio bajo, de madera oscura y techo a dos aguas, que parece más una estación de tren preservada que una galería. Y en cierto modo lo fue: la estructura nació como bodega de arroz y edificio administrativo de la era japonesa, vinculado al antiguo recinto gubernamental de Yilan, y el museo ha conservado intactas sus vigas de madera, las proporciones de sus puertas correderas y su discreta dignidad.
+Es fácil pasar de largo ante el Museo de Arte de Yilan: un edificio modernista de tres plantas en un discreto color caqui. Se construyó en 1949 como la sucursal de Yilan del Banco de Taiwán, y las viejas puertas de la cámara acorazada siguen dentro.
 
-Al caminar por Nanmen Village, el museo se anuncia por contraste. A su alrededor hay puestos de fideos, scooters estacionados en filas de tres y el bullicio cotidiano de la ciudad de Yilan. Pero basta pisar el patio de grava y césped del museo para que ese ruido desaparezca.
+Al caminar por Nanmen Village, el museo se funde con la calle. A su alrededor hay puestos de fideos, scooters estacionados en filas de tres y el bullicio cotidiano de la ciudad de Yilan. Pero basta entrar para que ese ruido desaparezca.
 
 ## Por qué vale la pena el desvío
 
-No se trata de un museo masivo repleto de gente, sino de un espacio pequeño y bien curado dedicado al arte contemporáneo y regional taiwanés. Las exposiciones rotan con regularidad y suelen destacar a artistas del condado de Yilan o muestras centradas en diseño que aprovechan las salas de madera tradicionales del edificio como parte de la exhibición.
+No se trata de un museo masivo repleto de gente, sino de un espacio pequeño y bien curado dedicado al arte contemporáneo y regional taiwanés. Las exposiciones rotan con regularidad y suelen destacar a artistas del condado de Yilan o muestras centradas en diseño que aprovechan las salas del antiguo banco como parte de la exhibición.
 
-La arquitectura es la mitad del atractivo. Los techos bajos, las vigas de madera y las ventanas al estilo de biombos de papel filtran la luz de una manera distinta a la de una galería de cubo blanco, por lo que las pinturas e instalaciones se ven bañadas en un resplandor más cálido y suave de lo esperado.
+La arquitectura es parte del atractivo. Es un banco convertido en galería: la planta baja conserva la cámara acorazada original, y por todo el edificio aparecen sus pesadas puertas.
 
 ## Cómo llegar
 
 El museo se ubica en el No. 1, Sección 3 de Zhongshan Road, en pleno centro de la ciudad de Yilan, condado de Yilan.
 
 - Si llega en tren, la Estación de Yilan queda a unos 15-20 minutos caminando, o a un corto trayecto en taxi.
-- Combine la visita con un paseo por Nanmen Village y, cerca de allí, por la Residencia del Gobernador del Condado de Yilan, otro edificio de la era japonesa a pocos minutos de distancia.
+- Combine la visita con un paseo por Nanmen Village y, cerca de allí, por la Residencia del Gobernador del Condado de Yilan, un edificio de la era japonesa a pocos minutos de distancia.
 - El scooter o la bicicleta son la forma más fácil de enlazar esta parada con otros puntos de interés de la ciudad de Yilan en un mismo recorrido.
 
 ## Qué esperar dentro
@@ -42,7 +42,7 @@ Las salas son compactas, así que no es un museo para pasar medio día: calcule 
 
 - Revise las exposiciones vigentes antes de ir, ya que la colección permanente es limitada y el verdadero atractivo son las muestras rotativas.
 - La señalización combina chino e inglés, aunque las descripciones pueden ser breves.
-- El edificio en sí, con sus pasillos de madera y su tranquilo patio interior, vale la pena fotografiarlo aunque alguna exposición en particular no le atraiga.
+- El edificio en sí, un banco de posguerra convertido en galería, vale la pena fotografiarlo aunque alguna exposición en particular no le atraiga.
 
 ## Cuándo ir
 
@@ -58,8 +58,7 @@ Convenga en tratarlo como una parada pausada y deliberada, no como un simple pun
 
 - Vaya un día de semana si su itinerario lo permite: el museo recibe mucho menos tránsito de visitantes que los mercados al aire libre o los pueblos de aguas termales cercanos a Yilan.
 - Pague cualquier tarifa de entrada o de exposición especial en la recepción; los museos pequeños como este en Taiwán suelen aceptar efectivo y, con frecuencia, pago móvil, pero llevar algo de efectivo es la opción más segura.
-- Quítese los zapatos si alguna sala lo requiere: algunas secciones tradicionales con piso de madera piden a los visitantes retirar el calzado o usar las pantuflas que se proporcionan.
-- No pase de largo por el exterior del edificio. Los locales y quienes repiten la visita suelen demorarse en el patio delantero y los jardines laterales, ya que la propia arquitectura forma parte de la exhibición.
-- El error más común es tratarlo como una simple foto rápida. Tómese su tiempo, lea las notas de las exposiciones y deje que las salas silenciosas, con aroma a madera, hagan su efecto.
+- No pase de largo por el exterior del edificio. Los muros exteriores conservan el color que usaba el banco.
+- El error más común es tratarlo como una simple foto rápida. Tómese su tiempo, lea las notas de las exposiciones y deje que las salas silenciosas hagan su efecto.
 
 Complemente su visita con una caminata hasta el cercano Mercado Nocturno de Yilan, a pocos minutos en scooter, o hasta la Casa de Historias de Yilan (Yilan Story House), y tendrá una tarde completa y sin prisas en la ciudad de Yilan, lejos por completo del bullicio turístico de las aguas termales de Jiaoxi.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-barsha-dubai-gold-souk
-srcHash: '64997964b1bf'
+srcHash: '1f7369feddd3'
 title: 'Zoco del Oro de Dubái: Guía de viaje de Deira (4,4★)'
 description: 'El Zoco del Oro de Dubái se encuentra en el barrio de Al Ras, en Deira, en la orilla norte del Dubai Creek: es el histórico mercado cubierto con cientos de tiendas de oro tras un arco de madera tallada. 4,4★ (11.624 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Zoco del Oro de Dubái se encuentra en el barrio de Al Ras, en Deira, en la orilla norte del Dubai Creek: es el histórico mercado cubierto con cientos de tiendas de oro tras un arco de madera tallada. Entre semana, conviene ir de 16:00 a 18:00, cuando los callejones ya están iluminados pero aún no abarrotados; los fines de semana el zoco se llena desde las 13:00. Recorrerlo y curiosear es gratis; solo se paga si se compra algo.'
@@ -40,7 +40,7 @@ Combine la visita con el cercano Zoco de las Especias y el Zoco de los Perfumes,
 
 Cada callejón está flanqueado por escaparates de cristal repletos de collares, brazaletes y joyas con monedas, muchos de ellos colgados en densas cortinas que captan la luz.
 
-En la zona central cubierta, conviene mirar hacia arriba para ver el famoso anillo de oro gigante suspendido en el techo, un punto fotográfico muy popular, aunque no precisamente un secreto. Las tiendas venden por peso más un "cargo de elaboración", de modo que los precios varían según la cotización diaria del oro y no según una etiqueta fija.
+La joyería Kanz ha exhibido en el zoco Najmat Taiba, un anillo de oro gigante. Es un punto fotográfico muy popular, aunque no precisamente un secreto, así que conviene preguntar si está expuesto. Las tiendas venden por peso más un "cargo de elaboración", de modo que los precios varían según la cotización diaria del oro y no según una etiqueta fija.
 
 Además de oro, también se encuentra:
 

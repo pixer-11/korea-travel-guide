@@ -72,32 +72,18 @@ quickAnswer: >-
   and the Ocean Hall without rushing.
 faq:
   - q: Is the Smithsonian National Museum of Natural History free?
-    a: >-
-      Yes, general admission is free, and the museum is open every day except 25
-      December.
+    a: Yes, general admission is free, and the museum is open every day except 25 December.
   - q: What time is the museum least crowded?
-    a: >-
-      Data shows 10am–11am is the quietest window, both on weekdays and
-      weekends. Avoid weekend afternoons from noon to 5pm, which are
-      consistently the busiest.
+    a: Data shows 10am–11am is the quietest window, both on weekdays and weekends. Avoid weekend afternoons from noon to 5pm, which are consistently the busiest.
   - q: How do I get there by Metro?
-    a: >-
-      Take the Blue, Orange, or Silver line to Smithsonian station and walk
-      about ten minutes east, or to Federal Triangle station, a block closer to
-      the museum entrance on Constitution Avenue.
+    a: Take the Blue, Orange, or Silver line to Smithsonian station and walk about five minutes northeast, or to Federal Triangle station, a block closer to the museum entrance on Constitution Avenue.
   - q: How long should I plan to spend inside?
-    a: >-
-      Budget two to three hours for the highlights — Fossil Hall, Hope Diamond,
-      and Ocean Hall. Families or those wanting a full look at every wing should
-      allow four hours or more.
+    a: Budget two to three hours for the highlights — Fossil Hall, Hope Diamond, and Ocean Hall. Families or those wanting a full look at every wing should allow four hours or more.
   - q: What's nearby if I want to combine museums?
-    a: >-
-      The National Museum of American History and the National Gallery of Art's
-      Sculpture Garden are both immediate neighbors on the Mall, easy to add to
-      the same day.
+    a: The National Museum of American History and the National Gallery of Art's Sculpture Garden are both immediate neighbors on the Mall, easy to add to the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-29'
+updatedDate: '2027-01-02'
 ---
 You feel the scale of this place before you even read a label. Under the rotunda, a 13-foot African bush elephant faces the entrance, tusks curved, standing on a base that's been there since 1959. It's the kind of first impression that tells you exactly what the Smithsonian National Museum of Natural History is about: big, old, and unapologetically full of stuff.
 
@@ -105,7 +91,7 @@ This is one of the most-visited museums on earth, and the crowds are real. Weekd
 
 ## Getting there
 
-The museum sits on the National Mall at 10th Street and Constitution Avenue NW, wedged between the National Museum of American History and the National Gallery of Art's Sculpture Garden. Federal Triangle, on the Blue, Orange and Silver lines, is one of the closest Metro stops. Smithsonian station, on the same three lines, also works. Take the Mall exit and walk east about ten minutes.
+The museum sits on the National Mall at 10th Street and Constitution Avenue NW, wedged between the National Museum of American History and the National Gallery of Art's Sculpture Garden. Federal Triangle, on the Blue, Orange and Silver lines, is one of the closest Metro stops. Smithsonian station, on the same three lines, also works. Take the Mall exit and walk northeast about five minutes.
 
 Street parking around the Mall is scarce and metered; most visitors take the train or walk from a downtown hotel. There's no general admission fee. Most Smithsonian museums are free too.
 
@@ -120,7 +106,7 @@ Give yourself two to three hours minimum; a full visit with kids in tow can easi
 
 The Butterfly Pavilion has closed for good, so skip older guides that send you there.
 
-The building itself, a Beaux-Arts limestone landmark finished in 1911, is worth a slow look too. The rotunda's dome and marble columns make it feel more like a cathedral than a museum lobby.
+The building itself, a Beaux-Arts granite landmark finished in 1911, is worth a slow look too. The rotunda's dome and marble columns make it feel more like a cathedral than a museum lobby.
 
 ## When to go
 

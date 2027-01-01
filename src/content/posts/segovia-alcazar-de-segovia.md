@@ -1,6 +1,6 @@
 ---
 title: 'Alcázar de Segovia: Travel Guide (4.7★)'
-description: The Alcázar de Segovia opens daily at 10am, and the prow-shaped castle rewards an early visit. Arrive right at opening to beat the tour buses that roll in by midday. 4.7★ (66,758 reviews). What visitors say, hours, and tips.
+description: The Alcázar de Segovia opens at 10am seven days a week apart from a few closing days, and the prow-shaped castle rewards an early visit. Arrive right at opening to beat the tour buses that roll in by midday. 4.7★ (66,758 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Segovia
 category: hidden-gem
@@ -36,10 +36,10 @@ place:
 tags:
   - segovia
   - hidden gem
-quickAnswer: The Alcázar de Segovia opens at 10am every day and closes at 7:30pm from late March to 31 October and at 6pm for the rest of the year. The prow-shaped castle rewards an early visit, so arrive right at opening to beat the tour buses that roll in by midday. Budget 90 minutes to two hours for the rooms, armoury, and tower climb. It's one of Spain's most-visited castles, so this is not a quiet secret. Plan around the crowds rather than expecting to avoid them.
+quickAnswer: The Alcázar de Segovia opens at 10am and closes at 7:30pm from 1 April to 31 October and at 6pm from 1 November to 31 March. In 2027 it is shut all day on 1, 6 and 21 January and 18 June. The prow-shaped castle rewards an early visit, so arrive right at opening to beat the tour buses that roll in by midday. Budget 90 minutes to two hours for the rooms, armoury, and tower climb. It's one of Spain's most-visited castles, so this is not a quiet secret. Plan around the crowds rather than expecting to avoid them.
 faq:
   - q: What are the opening hours for the Alcázar de Segovia?
-    a: It opens at 10am every day, with no midday closure. It closes at 7:30pm from the end of March to 31 October, and at 6pm from 1 November until the end of March. Last entry is 30 minutes before closing.
+    a: It opens at 10am, with no midday closure. It closes at 7:30pm from 1 April to 31 October, and at 6pm from 1 November to 31 March. In 2027 it is shut all day on 1, 6 and 21 January and 18 June, and closes at 2:30pm on 5 January. Last entry is 30 minutes before closing.
   - q: How long should I spend at the Alcázar?
     a: Plan on 90 minutes to two hours, longer if you climb the Tower of John II and linger in the armoury.
   - q: When is the best time to avoid crowds?
@@ -50,7 +50,7 @@ faq:
     a: It's a 15-20 minute walk from the Roman Aqueduct through the old town; the castle sits at the western edge of the historic center, and no metro or bus is needed within town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -78,7 +78,7 @@ There's no metro here; Segovia is compact and pedestrian-friendly, so most visit
 
 ## When to go
 
-The castle is open daily from 10am with no midday closure, until 7:30pm in summer and 6pm in winter.
+The castle opens at 10am with no midday closure, until 7:30pm from April to October and 6pm from November to March.
 
 That said, this is one of the most-visited monuments in Spain, and tour groups cluster hard between late morning and mid-afternoon. Arriving at or near opening time gives you the best shot at photographing the throne room without a crowd behind you.
 

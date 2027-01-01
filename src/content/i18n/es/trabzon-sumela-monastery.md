@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: trabzon-sumela-monastery
-srcHash: '886109c133e4'
+srcHash: '0bef9a15a194'
 title: 'Monasterio de Sümela: Guía de viaje de Trabzon (4,2★)'
 description: 'El monasterio de Sümela se aferra a un acantilado escarpado en el Parque Nacional del Valle de Altındere, a unos 45 minutos en coche al sur de Trabzon. 4,2★ (24.206 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El monasterio de Sümela se aferra a un acantilado escarpado en el Parque Nacional del Valle de Altındere, a unos 45 minutos en coche al sur de Trabzon. Abre todos los días a las 8:00 y cierra a las 19:00 en verano y a las 17:00 en invierno. La taquilla cierra media hora antes. Los fines de semana, ve justo a la hora de apertura, ya que a partir de las 10:00 se llena enseguida. Reserva entre 1,5 y 2 horas, además del tiempo para el shuttle y la subida a pie.
@@ -34,7 +34,7 @@ Una vez dentro de la puerta del parque, no se llega en coche directamente al mon
 
 ## Qué verás dentro
 
-La visita es esencialmente vertical. Escaleras y terrazas conectan la iglesia excavada en la roca, las cocinas, las celdas de los estudiantes, una casa de huéspedes y una pequeña biblioteca construida directamente contra el acantilado y dentro de él.
+La visita es esencialmente vertical. Escaleras y terrazas conectan la iglesia excavada en la roca, las cocinas, las celdas de los estudiantes, una casa de huéspedes y una pequeña biblioteca construida directamente contra el acantilado y dentro de él. A principios de 2027, la página oficial del museo indicaba que el sitio estaba cerrado en parte, sin precisar qué zona, así que compruébalo antes de ir.
 
 La iglesia rupestre es el punto central: sus paredes interiores y exteriores están cubiertas de frescos que representan escenas bíblicas, superpuestos a lo largo de siglos y dañados en algunos puntos por grafitis y el paso del tiempo. Mira tanto hacia arriba como hacia delante: el propio acantilado saliente forma parte de la arquitectura y protege todo el complejo como un techo natural.
 
@@ -62,4 +62,4 @@ El mayor error que cometen los visitantes es tratarlo como una parada rápida ju
 
 ## Lugares cercanos para combinar con tu visita
 
-El propio Parque Nacional del Valle de Altındere merece la hora extra: un río atraviesa un bosque de pinos y hayas con senderos señalizados cerca de la entrada del parque. La ciudad de Trabzon, con su museo de Santa Sofía (Hagia Sophia) y la villa Atatürk Köşkü, se combina fácilmente si haces Sümela como excursión de un día en lugar de pasar la noche en Maçka.
+El propio Parque Nacional del Valle de Altındere merece la hora extra: un río atraviesa un bosque de pinos y hayas con senderos señalizados cerca de la entrada del parque. La ciudad de Trabzon, con Santa Sofía (Hagia Sophia), una iglesia del siglo XIII que funciona como mezquita, y la villa Atatürk Köşkü, se combina fácilmente si haces Sümela como excursión de un día en lugar de pasar la noche en Maçka.

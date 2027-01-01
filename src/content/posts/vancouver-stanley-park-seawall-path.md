@@ -33,18 +33,19 @@ tags:
   - "Stanley Park"
 quickAnswer: "The Stanley Park Seawall Path is the roughly 9 km paved waterfront loop around Stanley Park, on the edge of downtown Vancouver and the West End. Walk it in 2–3 hours or cycle it in about an hour, starting from Coal Harbour or English Bay. Cyclists ride counter-clockwise only, and the west side is where you go for sunset."
 faq:
-  - q: "How long is the Stanley Park Seawall loop?"
-    a: "About 9 km. Walking takes 2–3 hours with stops, and cycling takes roughly an hour."
-  - q: "Which direction should I go?"
-    a: "Cyclists must ride counter-clockwise, starting at Coal Harbour and finishing at English Bay. Walkers can go either way, but counter-clockwise leaves the western beaches and the sunset for the end."
-  - q: "How do I get there without a car?"
-    a: "From Burrard Station (Expo and Millennium Lines), walk 15–20 minutes to Coal Harbour. You can also take the #19 bus to the Stanley Park loop or start from the foot of Denman Street at English Bay."
-  - q: "When is the best time to go?"
-    a: "Late afternoon into sunset is best, because the west side faces open water at Third Beach and English Bay. In winter, check the City of Vancouver parks site first, since storm damage can close sections."
-  - q: "What's nearby?"
-    a: "Inside the park you have the Brockton Point totem poles, the Vancouver Aquarium, Prospect Point and Second and Third Beaches. Just outside are English Bay and the Denman Street food and bike rental strip."
+  - q: How long is the Stanley Park Seawall loop?
+    a: About 9 km. Walking takes 2–3 hours with stops, and cycling takes roughly an hour.
+  - q: Which direction should I go?
+    a: Cyclists must ride counter-clockwise, starting at Coal Harbour and finishing at English Bay. Walkers can go either way, but counter-clockwise leaves the western beaches and the sunset for the end.
+  - q: How do I get there without a car?
+    a: 'From Burrard Station (Expo Line), walk 15–20 minutes to Coal Harbour. You can also take the #19 bus to the Stanley Park loop or start from the foot of Denman Street at English Bay.'
+  - q: When is the best time to go?
+    a: Late afternoon into sunset is best, because the west side faces open water at Third Beach and English Bay. In winter, check the City of Vancouver parks site first, since storm damage can close sections.
+  - q: What's nearby?
+    a: Inside the park you have the Brockton Point totem poles, the Vancouver Aquarium, Prospect Point and Second and Third Beaches. Just outside are English Bay and the Denman Street food and bike rental strip.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A stone edge around the whole park
@@ -68,7 +69,7 @@ Past Second Beach you come out at English Bay, at the bottom of Denman Street.
 
 ## Getting on and getting round
 
-Most people start at one of two ends. The Coal Harbour end is about a 15–20 minute walk from Burrard Station (Expo and Millennium Lines). The English Bay end sits at the foot of Denman Street, where the bike rental shops are clustered. The #19 bus goes to the Stanley Park loop near the park entrance.
+Most people start at one of two ends. The Coal Harbour end is about a 15–20 minute walk from Burrard Station (Expo Line). The English Bay end sits at the foot of Denman Street, where the bike rental shops are clustered. The #19 bus goes to the Stanley Park loop near the park entrance.
 
 You can drive, but parking in the park is metered. The current rates are posted at the pay stations. Walking the full loop takes 2–3 hours with stops. On a bike it's about an hour. The Vancouver Aquarium and the Stanley Park Pavilion are short detours inland if you want a break.
 

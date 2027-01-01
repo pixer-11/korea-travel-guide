@@ -47,7 +47,7 @@ place:
 tags:
   - san francisco
   - hidden gem
-quickAnswer: Fort Point is the brick Civil War-era fort tucked directly beneath the Golden Gate Bridge's south anchorage, open Thursday through Monday, 10am–5pm (closed Tuesday and Wednesday). Entry is free, so budget 45–90 minutes to walk the gun decks, catch a ranger talk or cannon drill, and feel the bridge deck hum overhead. Go on a clear, low-wind morning if you can. The fort sits right at the mouth of the bay and the wind off the strait can be brutal by afternoon.
+quickAnswer: Fort Point is the brick Civil War-era fort tucked directly beneath the Golden Gate Bridge's south anchorage, open Thursday through Monday, 10am–5pm (closed Tuesday and Wednesday). Entry is free, so budget 45–90 minutes to walk the gun decks, see the exhibits and short films, and feel the bridge deck hum overhead. Go on a clear, low-wind morning if you can. The fort sits right at the mouth of the bay and the wind off the strait can be brutal by afternoon.
 faq:
   - q: Is there an entrance fee for Fort Point?
     a: No, entry is free. It's run by the National Park Service as part of the Golden Gate National Recreation Area.
@@ -56,23 +56,23 @@ faq:
   - q: How do I get to Fort Point without a car?
     a: Walk or bike the Golden Gate Promenade from Crissy Field (about 20–30 minutes on foot), or take Muni bus 28 and walk the last stretch. You can also walk down a paved path directly from the Golden Gate Bridge's pedestrian walkway.
   - q: How long should I plan to spend there?
-    a: Most visitors spend 45–90 minutes exploring the casemates and gun decks, longer if you catch a ranger talk or a weekend cannon drill.
+    a: Most visitors spend 45–90 minutes exploring the casemates and gun decks, longer if you catch a history talk or come for a Living History Weekend.
   - q: What's nearby if I want to make a day of it?
     a: Crissy Field's beach and marsh trails, the Golden Gate Bridge Welcome Center, and the Presidio's forested trails are all within easy walking or biking distance.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You come around the bend on Marine Drive and the road just... ends, at a squat brick fortress with the underside of the Golden Gate Bridge roaring quietly overhead. That juxtaposition is the whole draw: a 19th-century masonry fort, all arched casemates and cast-iron gun ports, wedged directly beneath one of the most photographed steel structures on Earth. Fort Point was built between 1853 and 1861 to guard the entrance to San Francisco Bay, and it's one of the few brick "Third System" coastal forts left standing on the West Coast.
+You come around the bend on Marine Drive and the road just... ends, at a squat brick fortress with the underside of the Golden Gate Bridge roaring quietly overhead. That juxtaposition is the whole draw: a 19th-century masonry fort, all arched casemates and cast-iron gun ports, wedged directly beneath one of the most photographed steel structures on Earth. Fort Point was built between 1853 and 1861 to guard the entrance to San Francisco Bay, and it's the only brick "Third System" coastal fort built on the West Coast.
 
-It never fired a shot in anger (by the time it was finished, rifled artillery had already made brick forts obsolete), but the Army kept a garrison here through both World Wars, and the fort's presence is actually why the bridge's southern end was engineered with that dramatic arch instead of a straight approach.
+It never fired a shot in anger (by the time it was finished, rifled artillery had already made brick forts obsolete), but the Army stationed soldiers here again in the Second World War, and the fort's presence is actually why the bridge's southern end was engineered with that dramatic arch instead of a straight approach.
 
 ## What you'll actually see
 
-Inside, the fort unfolds as three tiers of vaulted brick casemates stacked around a central parade ground, with cannons still mounted at several gun ports facing the strait. Spiral stairways connect the levels, steep, cool, and slightly damp, the brick holding onto a chill even on warm days. Climb to the top tier and you're standing at eye level with the bridge's massive orange girders, close enough to hear the traffic deck flex and the occasional foghorn moan from the strait below.
+Inside, the fort unfolds as three tiers of vaulted brick casemates stacked around a central parade ground. Spiral stairways connect the levels, steep, cool, and slightly damp, the brick holding onto a chill even on warm days. Climb to the top tier and you're standing at eye level with the bridge's massive orange girders, close enough to hear the traffic deck flex and the occasional foghorn moan from the strait below.
 
-Ranger-led tours cover the fort's Civil War role and its odd second life as a bridge-construction staging area in the 1930s; on weekends, rangers in period wool uniforms run cannon-loading drills that walk through the actual (unfired) motions of 19th-century artillery crews. Panels throughout explain the fort's brickwork and why its guns were already outdated the day it opened, a nice bit of military-history irony.
+On open days, history talks of about 15 minutes are listed for 11:30am, 1:30pm and 2:30pm. Twice a year, the Living History Weekend adds infantry and cannon drills and tours led by staff in period dress. Panels throughout explain the fort's brickwork and why its guns were already outdated the day it opened, a nice bit of military-history irony.
 
 ## Getting there
 
@@ -88,7 +88,7 @@ Fog is common year-round but tends to burn off by midday in late summer and fall
 
 ## How to visit like a local
 
-Treat Fort Point as a stop on a longer shoreline walk rather than a standalone errand, pair it with Crissy Field's beach and marsh trails or continue on to the bridge itself. Entry is free and there's no advance booking system, so you simply walk in during open hours; ranger talks and cannon drills run on a posted schedule at the visitor desk, so check times as soon as you arrive rather than assuming one will start soon.
+Treat Fort Point as a stop on a longer shoreline walk rather than a standalone errand, pair it with Crissy Field's beach and marsh trails or continue on to the bridge itself. Entry is free and there's no advance booking system, so you simply walk in during open hours; guided tours have no set times and depend on staffing, so check the program board in the Sally Port as soon as you arrive.
 
 Because it's well-known and sits on one of the city's busiest walking/biking corridors, weekend afternoons draw real crowds of both tourists and cyclists passing through, arriving on a weekday morning gets you the emptiest casemates and the best light for photos. Dress in layers no matter the forecast: the wind off the Golden Gate strait is sharper here than almost anywhere else in the city, and the fort's brick interior stays cool even when it's warm outside.
 

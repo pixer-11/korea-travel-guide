@@ -1,18 +1,18 @@
 ---
 lang: es
 slug: united-kingdom
-srcHash: 94893f8bdaa6
+srcHash: 46d49d0d2101
 title: 'Reino Unido: información esencial de viaje — visado, transporte y más'
 description: 'Todo lo que debe saber antes de viajar al Reino Unido: visado y requisitos de entrada actuales, cómo moverse, dinero, la mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
 
-**Respuesta rápida:** La mayoría de los visitantes ahora necesitan una Autorización Electrónica de Viaje (ETA) del Reino Unido, de pago, o un visado de visitante estándar (Standard Visitor visa) antes de volar al Reino Unido, y desde el 5 de enero de 2027 esto también se aplica al cruzar la frontera terrestre desde Irlanda; el transporte de Londres funciona mejor con una tarjeta bancaria sin contacto o el teléfono, y el 999 (o el 112) es el número que hay que conocer ante cualquier emergencia.
+**Respuesta rápida:** La mayoría de los visitantes ahora necesitan una Autorización Electrónica de Viaje (ETA) del Reino Unido, de pago, o un visado de visitante estándar (Standard Visitor visa) antes de volar al Reino Unido, y a partir del 5 de enero de 2027 esto también se aplica al cruzar la frontera terrestre desde Irlanda; el transporte de Londres funciona mejor con una tarjeta bancaria sin contacto o el teléfono, y el 999 (o el 112) es el número que hay que conocer ante cualquier emergencia.
 
 ## Visado y entrada
 
 El sistema de ETA del Reino Unido, que exige a la mayoría de las nacionalidades exentas de visado (incluidos Estados Unidos, Canadá, Australia y todos los ciudadanos de la UE, el EEE y Suiza) obtener autorización antes de viajar, se aplica de forma plena desde el 25 de febrero de 2026, como requisito previo a la entrada para todas las personas que no necesitan visado para entrar en el Reino Unido y que no cuentan con ningún permiso de inmigración del Reino Unido existente ni con ninguna exención del control de inmigración. Las aerolíneas y otras compañías de transporte comprueban que exista una ETA válida antes del embarque, y sin ella no se permitirá viajar.
 
-Novedades para 2027: se ha cerrado el antiguo resquicio de entrar a través de Irlanda. A partir del 5 de enero de 2027, los visitantes que necesiten una ETA del Reino Unido perderán el permiso automático de estancia si llegan desde Irlanda sin contar con ella, incluso al cruzar la frontera terrestre hacia Irlanda del Norte; los ciudadanos británicos e irlandeses no se ven afectados. Esto elimina el "deemed leave" (permiso de estancia tácito) que normalmente otorgan los desplazamientos dentro del Área de Viaje Común (Common Travel Area), de modo que un turista estadounidense o alemán que aterrice en Dublín y después viaje a Belfast o cruce hacia Gran Bretaña necesitará una ETA a partir de esa fecha. Si alguna parte de su viaje incluye el Reino Unido desde Irlanda, solicite la ETA antes de viajar.
+Novedades para 2027: se cierra el antiguo resquicio de entrar a través de Irlanda. A partir del 5 de enero de 2027, los visitantes que necesiten una ETA del Reino Unido perderán el permiso automático de estancia si llegan desde Irlanda sin contar con ella, incluso al cruzar la frontera terrestre hacia Irlanda del Norte; los ciudadanos británicos e irlandeses no se ven afectados. Esto elimina el "deemed leave" (permiso de estancia tácito) que normalmente otorgan los desplazamientos dentro del Área de Viaje Común (Common Travel Area), de modo que un turista estadounidense o alemán que aterrice en Dublín y después viaje a Belfast o cruce hacia Gran Bretaña necesitará una ETA a partir de esa fecha. Si alguna parte de su viaje incluye el Reino Unido desde Irlanda, solicite la ETA antes de viajar.
 
 La ETA cuesta £20 por persona, incluidos los menores, desde el 8 de abril de 2026, y la tasa no es reembolsable. Tiene una validez de dos años, o hasta la fecha de caducidad del pasaporte si esta es anterior, y cubre viajes ilimitados mientras esté vigente, con estancias de hasta seis meses cada vez. La ETA es un permiso para viajar, no una garantía de entrada; la Border Force (policía de fronteras) sigue decidiendo la admisión a la llegada. Solicítela únicamente a través del sitio oficial GOV.UK o de la aplicación oficial UK ETA app, usando el pasaporte con el que tiene previsto viajar, y tenga cuidado con los sitios falsos que cobran más que la tasa oficial del gobierno.
 

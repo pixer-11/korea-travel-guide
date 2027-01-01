@@ -75,12 +75,12 @@ faq:
   - q: Do I need a ticket to see the famous steps and Rocky statue?
     a: No. The steps, plaza, and Rocky statue are outside the ticketed area and accessible whenever the grounds are open, even if the museum itself is closed.
   - q: How long should I plan for a visit?
-    a: Two to three hours covers the major highlights; art lovers wanting to see everything, including the cloister, armor hall, and modern wing, should plan closer to four hours.
+    a: Two to three hours covers the major highlights; art lovers wanting to see everything, including the cloister, armor hall, and modern galleries, should plan closer to four hours.
   - q: What's the easiest way to get there without a car?
-    a: SEPTA buses 32 and 38 run along Benjamin Franklin Parkway to the front steps, and the seasonal Phlash purple trolley loop also stops here from Center City.
+    a: SEPTA buses 32 and 38 run along Benjamin Franklin Parkway to the front steps, and the seasonal Phlash purple bus loop also stops here from Center City.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why this building stops people on the Parkway
 
@@ -100,9 +100,9 @@ If you only have ten minutes, this is free and doesn't require a ticket. But the
 
 ## Inside: what actually fills the galleries
 
-Beyond the entry hall, the museum holds around 240,000 objects spanning 2,000 years, arranged loosely by region and period across two floors plus the modern wing. The European collection is the anchor, with strong holdings of Renaissance and Baroque painting alongside a complete 12th-century French cloister reassembled indoors.
+Beyond the entry hall, the museum holds around 240,000 objects spanning 2,000 years, arranged loosely by region and period across two floors. The European collection is the anchor, with strong holdings of Renaissance and Baroque painting alongside a complete 12th-century French cloister reassembled indoors.
 
-Look for the arms and armor hall, a real Japanese teahouse brought over piece by piece, and a Native American gallery that's been substantially reworked in recent years. The modern and contemporary wing, added in 2021, gives Cy Twombly and a rotating slate of special exhibitions dedicated space that the old building never had. The Marcel Duchamp room closes after 31 January 2027 and is due back in the second half of the year.
+Look for the arms and armor hall, a real Japanese teahouse brought over piece by piece, and a Native American gallery that's been substantially reworked in recent years. The modern and contemporary galleries give Cy Twombly and a rotating slate of special exhibitions dedicated space. The Marcel Duchamp room closes after 31 January 2027 and is due back in the second half of the year.
 
 Give yourself at least two hours to see highlights without rushing; a full circuit of everything is closer to four.
 
@@ -121,11 +121,11 @@ Because weekends run busy the entire 10am–5pm window, Friday evening after 5pm
 The museum sits at the far northwestern end of the Parkway, a stretch not well served by subway. Most visitors take one of a few routes:
 
 - **SEPTA buses 32 and 38** run along the Parkway and stop close to the front steps
-- **Phlash purple trolley bus**, a seasonal tourist loop connecting Old City, Rittenhouse, and the museum
+- **Phlash purple bus**, a seasonal tourist loop connecting Old City, Rittenhouse, and the museum
 - **On foot or bike** from Center City, about a 25 to 35 minute walk or a flat 10 minute ride along the Schuylkill River Trail
 - **Driving**, with a pay lot directly behind the museum and metered street parking along the Parkway, though weekend spots go fast
 
-Given the sustained weekend crowds, arriving by trolley or bike on a Saturday will usually beat sitting in the lot's entrance line.
+Given the sustained weekend crowds, arriving by Phlash bus or bike on a Saturday will usually beat sitting in the lot's entrance line.
 
 ## Making the most of a single visit
 

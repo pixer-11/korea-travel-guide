@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wan-chai-wan-chai-waterfront
-srcHash: '154fa99d1ca1'
+srcHash: '975faedabe11'
 title: 'Paseo marítimo de Wan Chai: guía de viaje'
 description: El paseo marítimo de Wan Chai (Wan Chai Waterfront) bordea el puerto en la costa norte de la isla de Hong Kong, en pleno distrito de Wan Chai.
 quickAnswer: El paseo marítimo de Wan Chai (Wan Chai Waterfront) bordea el puerto en la costa norte de la isla de Hong Kong, en pleno distrito de Wan Chai. Pasa junto al Centro de Convenciones y Exposiciones de Hong Kong (Hong Kong Convention and Exhibition Centre) y la plaza de la Bauhinia Dorada (Golden Bauhinia Square), con el perfil urbano de Tsim Sha Tsui justo enfrente, al otro lado del puerto Victoria (Victoria Harbour). Lo ideal es llegar a última hora de la tarde y quedarse hasta el anochecer. Para recorrerlo sin prisa basta con una hora, aunque hará falta más si decide seguir hacia el oeste hasta Central.
@@ -18,7 +18,7 @@ faq:
     a: Muy cerca se encuentran el Centro de Convenciones y Exposiciones de Hong Kong, la plaza de la Bauhinia Dorada y el muelle de Wan Chai (Wan Chai Ferry Pier), desde donde el Star Ferry cruza a Tsim Sha Tsui. Al sur, a pocos pasos por las pasarelas elevadas, esperan los restaurantes y bares de Lockhart Road y Jaffe Road.
 ---
 
-En ningún otro punto se estrecha tanto el puerto Victoria (Victoria Harbour). Asomado a la barandilla del paseo marítimo de Wan Chai, Tsim Sha Tsui parece tan cercano que casi se leen los rótulos de los hoteles de la otra orilla. Ante usted cruzan transbordadores, barcazas y juncos turísticos, y la estela de los barcos golpea el malecón a sus pies.
+Asomado a la barandilla del paseo marítimo de Wan Chai, Tsim Sha Tsui parece tan cercano que casi se leen los rótulos de los hoteles de la otra orilla. Ante usted cruzan transbordadores, barcazas y juncos turísticos, y la estela de los barcos golpea el malecón a sus pies.
 
 El paseo es una franja llana y despejada de pavimento, bancos y jardineras. A un lado se alza la mole curva de vidrio y acero del Centro de Convenciones y Exposiciones de Hong Kong (Hong Kong Convention and Exhibition Centre); al otro, el agua. Recibe muchos menos visitantes que los andenes que rodean el Star Ferry en Tsim Sha Tsui, y en eso reside buena parte de su encanto.
 
@@ -45,7 +45,7 @@ Los carteles de las pasarelas indican «HKCEC» y «Golden Bauhinia Square». Si
 
 ## Cuándo pasear según la luz
 
-La franja que conviene buscar va de última hora de la tarde al anochecer. Como el sol se pone a su espalda, por el oeste, las fachadas de Kowloon reciben los últimos rayos cálidos. Después, las torres se van encendiendo una tras otra.
+La franja que conviene buscar va de última hora de la tarde al anochecer. Como el sol se pone por el oeste, a su izquierda si mira al agua, las fachadas de Kowloon reciben los últimos rayos cálidos. Después, las torres se van encendiendo una tras otra.
 
 Ya no hay que organizarse en torno a la hora del espectáculo. La Sinfonía de Luces (Symphony of Lights), que se celebraba cada noche, terminó el 18 de noviembre de 2026, después de 22 años, así que quédese todo el tiempo que le apetezca disfrutar de las vistas.
 

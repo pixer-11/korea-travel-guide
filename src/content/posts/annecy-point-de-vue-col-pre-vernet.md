@@ -1,6 +1,6 @@
 ---
 title: "Point de vue Col Pré Vernet: Annecy Travel Guide"
-description: "Point de vue Col Pré Vernet is a viewpoint on Route du Mont Baron, on the hillside above Annecy-le-Vieux, looking west over Lake Annecy and the town."
+description: Point de vue Col Pré Vernet is a viewpoint by Route du Mont Baron, on the hillside above Annecy-le-Vieux, looking west over Lake Annecy and the town. Motor vehicles have not been allowed up to it since late 2024.
 country: "France"
 region: "Annecy"
 category: "attraction"
@@ -57,21 +57,21 @@ place:
 tags:
   - "annecy"
   - "viewpoint"
-quickAnswer: "Point de vue Col Pré Vernet is a viewpoint on Route du Mont Baron, on the hillside above Annecy-le-Vieux, looking west over Lake Annecy and the town. It's calmest from 8am to 9am on weekdays and from 8am to 2pm at weekends. Try not to arrive between 5pm and 6pm or 8pm and 11pm on weekends, when sunset visitors fill it."
+quickAnswer: Point de vue Col Pré Vernet is a viewpoint by Route du Mont Baron, on the hillside above Annecy-le-Vieux, looking west over Lake Annecy and the town. Motor vehicles have not been allowed up to it since late 2024. It's calmest from 8am to 9am on weekdays and from 8am to 2pm at weekends. Try not to arrive between 5pm and 6pm or 8pm and 11pm on weekends, when sunset visitors fill it.
 faq:
-  - q: "Where exactly is Point de vue Col Pré Vernet?"
-    a: "It's on Route du Mont Baron (74940 Annecy), the hairpin road that climbs from Annecy-le-Vieux up the slope toward Mont Baron and Mont Veyrier, on the eastern side of Lake Annecy."
-  - q: "When is the quietest time to visit?"
-    a: "It's usually calmest from 8am to 9am on weekdays and from 8am to 2pm on weekends. Avoid 5pm–6pm and 8pm–11pm on weekends, the busiest windows."
-  - q: "Is it good for sunset?"
-    a: "Yes. It faces west across the lake toward the Semnoz ridge, which is why weekend evenings are the busiest time. For a quieter visit, come in the morning, when the sun lights the town from behind you."
-  - q: "How long should I spend there?"
-    a: "A viewpoint stop takes 15–30 minutes. Allow half a day if you're walking on to the Mont Baron and Mont Veyrier summits above."
-  - q: "Can I get there without a car?"
-    a: "Yes, by bike or on foot from Annecy-le-Vieux, but the road is steep and winding. Walking up makes the most sense as part of a longer hike toward Mont Baron."
+  - q: Where exactly is Point de vue Col Pré Vernet?
+    a: It's on Route du Mont Baron (74940 Annecy), the hairpin road that climbs from Annecy-le-Vieux up the slope toward Mont Baron and Mont Veyrier, on the eastern side of Lake Annecy.
+  - q: When is the quietest time to visit?
+    a: It's usually calmest from 8am to 9am on weekdays and from 8am to 2pm on weekends. Avoid 5pm–6pm and 8pm–11pm on weekends, the busiest windows.
+  - q: Is it good for sunset?
+    a: Yes. It faces west across the lake toward the Semnoz ridge, which is why weekend evenings are the busiest time. For a quieter visit, come in the morning, when the sun lights the town from behind you.
+  - q: How long should I spend there?
+    a: A viewpoint stop takes 15–30 minutes, not counting the climb. Allow half a day if you're walking on to the Mont Baron and Mont Veyrier summits above.
+  - q: Can I get there without a car?
+    a: Yes, and you have to, as motor vehicles are not allowed up. Go by bike or on foot from Annecy-le-Vieux, but the road is steep and winding. You can combine the walk up with a longer hike toward Mont Baron.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A col above Annecy-le-Vieux
 
@@ -81,9 +81,9 @@ Lake Annecy lies below you. Across the water, the Semnoz ridge runs along the we
 
 ## When the light and the crowds line up
 
-It's an outdoor landmark you can visit at any hour. Mountain roads can still be affected by snow or roadworks, so check road conditions in winter.
+It's an outdoor landmark you can visit at any hour. Snow can affect the way up, so check conditions in winter.
 
-Timing matters more than access. Usually:
+Timing matters too. Usually:
 
 - **Quietest on weekdays:** 8am–9am
 - **Quietest at weekends:** 8am–2pm
@@ -91,20 +91,20 @@ Timing matters more than access. Usually:
 
 The evening peaks follow the sunset over Semnoz. Morning is the better bet if you want the view to yourself. The sun is behind you then, lighting the town and the water directly, with no glare.
 
-## Driving up Route du Mont Baron
+## Getting up from Annecy-le-Vieux
 
-Most people get here by car or bike from Annecy-le-Vieux. The road is narrow and winding, with tight bends and cyclists on the climb. Drive it slowly and let faster local traffic pass where the road widens.
+Motor vehicles are no longer allowed up to Col Pré Vernet, so come on foot or by bike from Annecy-le-Vieux. The road is narrow and winding, with tight bends and cyclists on the climb. Walkers heading for Mont Veyrier can also take the chemin rural de la Montagne from avenue de Chavoires.
 
-Don't expect a large car park at a roadside viewpoint like this. Pull over only where your car is fully off the road, and never on a bend. If the space is full, carry on up and come back down rather than stopping in a lane.
+There is no car park you can drive to at the col. If you come by bus, the Petit Port Chavoires stop in Annecy is a starting point for walking up to Mont Veyrier. Wardens fine cars parked outside the car parks, so do not leave one along the roadside.
 
-On foot, the climb from Annecy-le-Vieux is steep and long. It makes sense if you're already hiking toward Mont Baron and Mont Veyrier, the summits that rise above this slope. A short stop at the col itself takes 15–30 minutes. Allow half a day if you're carrying on to the summits.
+On foot, the climb from Annecy-le-Vieux is steep and long. You can combine it with a longer hike toward Mont Baron and Mont Veyrier, the summits that rise above this slope. A short stop at the col itself takes 15–30 minutes. Allow half a day if you're carrying on to the summits.
 
 ## Doing the col the way the hill expects
 
-This isn't a staffed attraction. There's no ticket and no kiosk, and nobody is managing the space, so how it feels depends on the people who stop here.
+This isn't a staffed attraction. There's no ticket and no kiosk, though wardens may be out on the massif, so how it feels depends mostly on the people who stop here.
 
 - **Arrive early:** at weekends you'll usually share the view with a few people before 2pm, and with many more after 5pm.
-- **Keep your voice down after dark:** in the 8pm–11pm window, people come up for the lights of Annecy below. Headlights left on and music both carry.
+- **Keep your voice down after dark:** in the 8pm–11pm window, people come up for the lights of Annecy below. Music carries, and you will need a torch for the walk down.
 - **Bring water and food:** nothing is sold at the col, so buy supplies in Annecy-le-Vieux before the climb.
 - **Take your rubbish back down:** the slope is woodland and pasture, not a park with bins.
 - **Give way to cyclists:** the Mont Baron road is a well-used training climb. They're often slower going up than you expect and much faster coming down.

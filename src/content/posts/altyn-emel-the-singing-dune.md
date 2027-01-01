@@ -43,7 +43,7 @@ faq:
     a: In the same park you'll find the colourful Aktau Mountains, the volcanic Katutau formations and, on a separate route, the Saka-era Besshatyr burial mounds. You might also spot gazelles and kulans on the plains.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 A pale ridge of sand rises out of a flat, stony steppe that otherwise holds almost nothing. On one side are the bare brown humps of the Ulken Kalkan and Kishi Kalkan mountains. On the other, the Ili River valley runs away toward the horizon. Locals call it Änshi Qum in Kazakh and Poyushchiy Barkhan in Russian. In English it is the Singing Dune, and on a dry day it lives up to the name.
@@ -56,7 +56,7 @@ The dune is roughly 150 metres high and stretches for a few kilometres. It has s
 
 ## Getting to Altyn-Emel
 
-You can't drive straight to the dune. You can buy a permit for each person and each vehicle at the park administration office in **Basshi** village. Kazakhstan residents can also arrange permits online through Kaspi. The drive from Almaty is about 250 km, and most people allow 4–5 hours for it.
+You can't drive straight to the dune. You can buy a permit for each person and each vehicle at the park administration office in **Basshi** village, open daily 8am–5:30pm with a break from 1pm to 2:30pm. Kazakhstan residents can also arrange permits online through Kaspi. The drive from Almaty is about 250 km, and most people allow 4–5 hours for it.
 
 Inside the park the roads are graded dirt and gravel. The dune is a long, bumpy run from Basshi.
 

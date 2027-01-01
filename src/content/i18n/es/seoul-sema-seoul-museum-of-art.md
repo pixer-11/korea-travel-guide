@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-sema-seoul-museum-of-art
-srcHash: '29cfae6a8fc3'
+srcHash: '35dd76a51e97'
 title: 'SeMA - Museo de Arte de Seúl: Guía de Viaje (4.6★)'
 description: 'El SeMA, el Museo de Arte de Seúl, se encuentra en Deoksugung-gil, en el distrito de Jung, justo cuesta arriba del sendero junto al muro de piedra del Palacio Deoksugung. 4.6★ (2.280 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El SeMA, el Museo de Arte de Seúl, se encuentra en Deoksugung-gil, en el distrito de Jung, justo cuesta arriba del sendero junto al muro de piedra del Palacio Deoksugung. Normalmente cierra los lunes, salvo que sean festivos, y abre hasta las 20:00 de martes a jueves y hasta las 21:00 los viernes. La franja más tranquila es la de los viernes entre las 20:00 y las 21:00, pero a las 20:00 ya hay que estar dentro. Las tardes de fin de semana entre la 13:00 y las 17:00 concentran la mayor afluencia, así que conviene reservar una franja matinal en su lugar.
@@ -54,6 +54,6 @@ Para quienes organizan una jornada de medio día centrada en el arte, el SeMA co
 
 ## Cómo aprovechar al máximo la visita
 
-Conviene reservar entre 1,5 y 2 horas para una visita normal, más tiempo si hay alguna gran exposición itinerante que esté atrayendo mucha afluencia a los pisos superiores. Cerca de la entrada hay guardarropa y casilleros disponibles, útiles si se llevan bolsas tras un día de caminata.
+Conviene reservar entre 1,5 y 2 horas para una visita normal, más tiempo si hay alguna gran exposición itinerante que esté atrayendo mucha afluencia a los pisos superiores. En el primer sótano hay casilleros de autoservicio, útiles si se llevan bolsas tras un día de caminata.
 
 Al tratarse de un lugar muy conocido y no de un rincón oculto, no hay que esperar tenerlo en soledad las tardes de fin de semana: la franja de 13:00 a 17:00 es cuando coinciden grupos turísticos y visitas familiares. Una visita en viernes por la noche, aprovechando el horario extendido hasta las 21:00, es una de las formas más sencillas de ver la colección sin la densidad diurna de público.

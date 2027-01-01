@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-oxford-botanic-garden
-srcHash: '94c0d0735961'
+srcHash: 'fb316c9bca70'
 title: 'Jardín Botánico de Oxford: guía de viaje (4.5★)'
 description: En Rose Lane, al final oriental de la High Street de Oxford y junto al puente de Magdalen, se encuentra el Jardín Botánico de Oxford (Oxford Botanic Garden). Con 4.5★ en 5,767 reseñas, aquí tiene las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El Jardín Botánico de Oxford (Oxford Botanic Garden) está en Rose Lane, al final oriental de la High Street y al lado del puente de Magdalen. Es el jardín botánico más antiguo de Gran Bretaña y normalmente abre todos los días a las 10am. Cierra a las 4pm de noviembre a febrero, a las 5pm en marzo, abril, septiembre y octubre, y a las 6pm de mayo a agosto. Llegue a la hora de apertura, ya que de 10am a 11am es la hora más tranquila y las tardes de fin de semana, a partir del mediodía, son las más concurridas.
@@ -22,7 +22,7 @@ faq:
 
 Se entra al jardín bajo un arco de piedra. La Puerta Danby (Danby Gateway) se terminó a principios de la década de 1630 y da acceso a un jardín amurallado que se trazó en 1621. En su origen fue un jardín de plantas medicinales destinadas a la enseñanza en la Universidad de Oxford. Por eso se considera el jardín botánico más antiguo de Gran Bretaña. Dentro de los muros se conserva todavía la cuadrícula original de parterres rectangulares, cuyo orden sigue siendo evidente.
 
-Justo al otro lado de Rose Lane se alza la torre del Magdalen College. El río Cherwell discurre por el extremo opuesto del jardín. Una vez dentro, encontrará lo siguiente:
+Justo al otro lado de High Street se alza la torre del Magdalen College. El río Cherwell discurre por el extremo opuesto del jardín. Una vez dentro, encontrará lo siguiente:
 
 - **El Jardín Amurallado:** sus parterres están organizados por familias, de modo que las plantas se agrupan según su parentesco botánico y no por su aspecto.
 - **Los invernaderos:** una serie de pabellones comunicados entre sí con colecciones de plantas tropicales, de zonas áridas y acuáticas. Entre ellas hay nenúfares gigantes y plantas carnívoras.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-diego-old-town-san-diego-state-historic-park
-srcHash: 'b7ca741d38cc'
+srcHash: '497447734db0'
 title: 'Parque Histórico Estatal Old Town San Diego: guía de viaje (4.7★)'
 description: 'Old Town San Diego State Historic Park es un barrio histórico del siglo XIX, gratuito y al aire libre, con edificios de adobe, museos y restaurantes mexicanos, abierto todos los días de 10:00 a 17:00. 4.7★ (32.014 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Old Town San Diego State Historic Park es un barrio histórico del siglo XIX, gratuito y al aire libre, con edificios de adobe, museos y restaurantes mexicanos, abierto todos los días de 10:00 a 17:00. Conviene ir un día de semana entre las 10:00 y el mediodía para evitar las aglomeraciones, ya que las tardes de fin de semana (de 12:00 a 17:00) se llenan de gente. Calcula entre dos y tres horas para la visita, y aprovecha para comer tacos en San Diego Avenue.
@@ -28,7 +28,7 @@ El parque ocupa seis manzanas alrededor de una plaza central de tierra, rodeada 
 
 El parque se encuentra en la esquina de San Diego Avenue y Twiggs Street, en el barrio de Old Town, al noroeste del centro de la ciudad. El Old Town Transit Center, justo en el límite del parque, tiene servicio del tranvía MTS (líneas Azul y Verde) y de los trenes Amtrak Pacific Surfliner y Coaster.
 
-Si vas en coche, encontrarás estacionamientos de pago a lo largo de Congress Street y Juan Street. El estacionamiento en la calle se llena rápido los fines de semana, así que conviene llegar temprano si no vas a usar el transporte público.
+Si vas en coche, los estacionamientos del parque son gratuitos hasta cuatro horas. El estacionamiento en la calle se llena rápido los fines de semana, así que conviene llegar temprano si no vas a usar el transporte público.
 
 ## Qué ver y hacer
 
@@ -37,9 +37,9 @@ Empieza por la Robinson-Rose House, el centro de visitantes, donde puedes conseg
 Estos son los puntos que vale la pena reservar tiempo para ver:
 
 - **Seeley Stable**, una recreación de una parada de diligencias de la década de 1860, repleta de carruajes y artículos de talabartería
-- **Mason Street School**, la primera escuela de San Diego, un edificio de adobe de una sola habitación construido en 1865
+- **Mason Street School**, la primera escuela de San Diego, una sola habitación que data de 1865
 - **La Casa de Estudillo**, una gran hacienda de adobe con habitaciones amuebladas de época y un jardín interior
-- **Whaley House**, justo enfrente, una de las casas supuestamente encantadas más visitadas del país (entrada aparte)
+- **Whaley House**, una de las casas supuestamente encantadas más visitadas del país (entrada aparte)
 
 La mayoría de los edificios museísticos del parque tienen entrada gratuita. Las representaciones interpretativas —demostraciones de herrería, recreaciones históricas— se ofrecen según un horario rotativo, así que conviene consultar los horarios del día al llegar.
 
@@ -63,6 +63,6 @@ Si tu horario lo permite, ve una mañana entre semana: de 10:00 al mediodía es,
 
 Lleva calzado apto para caminos de tierra compacta y grava, ya que la plaza y los terrenos laterales no están pavimentados. Trae una botella de agua reutilizable, porque la sombra es escasa y recorrer el recinto no tiene costo.
 
-Evita las filas de los restaurantes con servicio de mesa en la hora pico del almuerzo comiendo a las 11:00 o después de las 14:00. Si quieres conocer el interior de Whaley House, compra esa entrada por separado y con anticipación: es un sitio histórico distinto, contiguo al parque, que no forma parte del parque estatal gratuito, y se agota los fines de semana.
+Evita las filas de los restaurantes con servicio de mesa en la hora pico del almuerzo comiendo a las 11:00 o después de las 14:00. Si quieres conocer el interior de Whaley House, compra esa entrada por separado: es un sitio histórico distinto, que no forma parte del parque estatal gratuito.
 
 Los locales consideran que los bancos a la sombra cerca del patio de Estudillo son el mejor lugar para descansar: más tranquilos que la plaza principal, y un buen sitio para leer los carteles informativos sin esquivar el paso de la gente.

@@ -67,7 +67,7 @@ faq:
     a: Space Place at Carter Observatory and the Kelburn lookout are at the top of the garden. Bolton Street Cemetery, Thorndon and Parliament are below it, all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Starting from the cable car
@@ -81,18 +81,18 @@ The garden takes up a steep 61-acre slope. Paths drop through it to the main ent
 The garden was planted in 1868, and the older trees show it. Native bush and tall conifers fill the gullies, and formal beds sit on the flatter ground lower down. Most people come for these:
 
 - **Lady Norwood Rose Garden**: geometric beds laid out in a wheel near the lower end, at their best from late spring through summer.
-- **Begonia House**: the tropical greenhouse next to the rose garden. Its flower displays and foyer were closed for renovation at the start of 2027, while the Picnic Café stayed open.
+- **Begonia House**: the tropical greenhouse next to the rose garden. Its flower displays and foyer are closed for renovation and are due to reopen in May 2027; the Picnic Café stays open.
 - **Native bush tracks**: shaded paths under the canopy, where you'll hear tūī more often than you'll see them.
 - **Seasonal beds**: tulips and spring bulbs in September and October, followed by summer bedding.
 - **Duck pond and stream**: a flat, open stretch that children head straight for.
 
-You need about an hour to walk from the cable car down to the rose garden. Allow two hours or more if you want to go inside the greenhouse and wander off onto the bush tracks.
+You need about an hour to walk from the cable car down to the rose garden. Allow two hours or more if you want to wander off onto the bush tracks.
 
 ## Beating the crowds on the slope
 
 The garden draws very large numbers, so when you go matters more than where you walk. It's calmest from 7am to 8am every day. At that hour you'll mostly meet joggers and dog walkers, and the rose beds are empty. Weekends are usually busy from 10am on, so if Saturday is your only day, go early.
 
-The grounds are open from dawn to dusk all year. The Picnic Café opens 8:30am–4pm every day except Christmas Day. Check the Wellington Gardens website to see whether the Begonia House has reopened.
+The grounds are open from dawn to dusk all year. The Picnic Café opens 8:30am–4pm every day except Christmas Day. Check the Wellington Gardens website for news of the Begonia House reopening.
 
 Some practical points:
 

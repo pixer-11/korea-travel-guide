@@ -60,13 +60,14 @@ faq:
     a: Liberty Square, Kashveti Church, the Parliament building and the National Gallery are all on or beside Rustaveli Avenue. Old Tbilisi and Sololaki are a downhill walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Gold, Skulls and the Soviet Years
 
 Rustaveli Avenue starts at Liberty Square. A few steps along it, past the traffic and the gold statue of St George on his column, a stone facade marks the main building of the Georgian National Museum. This is the Simon Janashia Museum of Georgia, the flagship of a network that also covers the National Gallery and several house museums.
 
-The collection traces back to the 1860s and holds many of the country's most important archaeological finds. Most visitors come for three things: the goldwork of ancient Colchis, the fossil skulls from Dmanisi and the hall on Soviet occupation. Together they cover nearly two million years of the Caucasus in one afternoon.
+The collection traces back to a museum founded in 1852 and holds many of the country's most important archaeological finds. Most visitors come for three things: the goldwork of ancient Colchis, the fossil skulls from Dmanisi and the hall on Soviet occupation. Together they cover nearly two million years of the Caucasus in one afternoon.
 
 ## What You Will Find Inside
 
@@ -113,7 +114,7 @@ The museum opens Tuesday to Sunday, 10am–6pm, and is closed on Mondays. Museum
 You leave the museum straight onto Tbilisi's main avenue, with plenty to see close by.
 
 - **Kashveti Church:** a striped stone church a short walk up Rustaveli, active and open to visitors.
-- **Parliament of Georgia:** the large arcaded building beyond it, scene of the country's major protests.
+- **Parliament of Georgia:** the large arcaded building across the avenue from the church, scene of the country's major protests.
 - **National Gallery:** further along Rustaveli, it holds Niko Pirosmani's paintings and is part of the same museum network.
 - **Liberty Square and the old town:** head back downhill towards Sololaki, the Narikala fortress cable car and the sulphur baths of Abanotubani.
 

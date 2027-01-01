@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: playa-del-carmen-fives-rooftop
-srcHash: 'ef2c339e3a41'
+srcHash: 'ed47f8ad2669'
 title: 'Fives Rooftop: guía de viaje de Playa del Carmen (4.5★)'
-description: En la 10 Avenida Norte del Centro de Playa del Carmen, a una cuadra de la peatonal Quinta Avenida, se encuentra Fives Rooftop, un restaurante en una azotea al aire libre. Con 4.5★ (422 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Fives Rooftop es un restaurante en una azotea al aire libre. Se ubica en la 10 Avenida Norte, en el Centro de Playa del Carmen, a una cuadra tierra adentro de la peatonal Quinta Avenida. Entre semana, la franja más tranquila suele ser de 7pm–9pm. Sin embargo, de martes a viernes cierra a las 8pm, así que el lunes por la noche, cuando abre hasta las 11pm, es la opción más sencilla para encontrarlo en calma. Conviene evitar los fines de semana de 1pm–5pm, que es cuando hay más gente.
+description: En la 10 Avenida Norte del Centro de Playa del Carmen, a una cuadra de la peatonal Quinta Avenida, se encuentra Fives Rooftop, la azotea al aire libre del hotel The Fives Downtown. Con 4.5★ (422 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: Fives Rooftop es la azotea al aire libre del hotel The Fives Downtown. Se ubica en la 10 Avenida Norte, en el Centro de Playa del Carmen, a una cuadra tierra adentro de la peatonal Quinta Avenida. Según los pronósticos de afluencia, entre semana la franja más tranquila suele ser de 7pm–9pm, pero consulte la hora de cierre de ese día antes de planear una velada allí. Conviene evitar los fines de semana de 1pm–5pm, que es cuando hay más gente.
 faq:
   - q: ¿Dónde se encuentra exactamente Fives Rooftop en Playa del Carmen?
     a: Está en la 10 Avenida Norte, en el Centro, a una cuadra tierra adentro de la peatonal Quinta Avenida. Desde la Quinta Avenida, camine hacia el interior hasta la 10 y siga hacia el norte. Si va en taxi, indique al conductor tanto la avenida como la calle con la que se cruza.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Según los pronósticos de afluencia, entre semana la franja más tranquila suele ser de 7pm–9pm. Cierra a las 8pm de martes a viernes, así que el lunes, cuando abre hasta las 11pm, es la mejor noche para una visita sin aglomeraciones. Evite los fines de semana de 1pm–5pm, su franja de mayor afluencia.
+    a: Según los pronósticos de afluencia, entre semana la franja más tranquila suele ser de 7pm–9pm. Consulte la hora de cierre del día de su visita antes de contar con esa franja. Evite los fines de semana de 1pm–5pm, su franja de mayor afluencia.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días a las 11am. Cierra a las 8pm de martes a viernes, a las 10pm los sábados y domingos, y a las 11pm los lunes. Como el horario puede cambiar, consúltelo antes de ir.
+    a: Su sitio web indica acceso a la azotea de 11am a 6pm, de lunes a domingo. Para el horario de noche, contacte con la azotea antes de ir.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Basta con una hora u hora y media para comer o tomar un par de copas. De martes a viernes, si busca una visita sin prisas, llegue con bastante antelación al cierre de las 8pm.
+    a: Basta con una hora u hora y media para comer o tomar un par de copas. Si va por la noche, confirme antes la hora de cierre.
   - q: ¿Qué más hay cerca?
     a: La Quinta Avenida queda a una cuadra en dirección al mar. En el extremo sur del Centro se encuentran el Parque Fundadores, la escultura del Portal Maya y el muelle del ferri a Cozumel. Los clubes de playa de Playa Mamitas están al norte, a la altura de la Calle 28.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Abajo, en la calle, Playa del Carmen es ruidosa. A una cuadra hacia el mar está la Quinta Avenida, por donde no dejan de pasar sandalias entre la música de las tiendas y los vendedores de excursiones. Desde una mesa en una azotea de la 10 Avenida Norte, todo ese bullicio queda a sus pies.
 
-Fives Rooftop es, ante todo, un restaurante. La gente sube a comer y a tomar algo al aire libre, no a tachar una visita de la lista. Recibe buenas valoraciones de forma constante, aunque sus reseñas se cuentan por cientos y no por decenas de miles. Por eso resulta un hallazgo más discreto que los famosos clubes de playa que están a pocas calles. Si la ciudad lo ha dejado agotado, es un buen lugar para sentarse una hora.
+Fives Rooftop es la azotea del hotel The Fives Downtown, con comida, un bar y una piscina infinita. La gente sube a relajarse al aire libre, no a tachar una visita de la lista. Recibe buenas valoraciones de forma constante, aunque sus reseñas se cuentan por cientos y no por decenas de miles. Por eso resulta un hallazgo más discreto que los famosos clubes de playa que están a pocas calles. Si la ciudad lo ha dejado agotado, es un buen lugar para sentarse una hora.
 
 ## Cómo llegar en el Centro
 
@@ -36,13 +36,13 @@ Quienes se alojan en el Centro pueden llegar a pie sin problema. Los taxistas co
 
 ## Cuándo ir
 
-El horario cambia según el día, así que consúltelo antes de organizar una velada en torno a él. Fives abre todos los días a las 11am. De martes a viernes cierra a las 8pm, los sábados y domingos a las 10pm, y los lunes a las 11pm.
+El sitio web indica acceso a la azotea de 11am a 6pm, de lunes a domingo. Confirme con la azotea la hora de cierre nocturna antes de organizar una velada en torno a ella.
 
-Según los pronósticos de afluencia, entre semana la franja más tranquila suele ser de 7pm–9pm. De martes a viernes, eso deja apenas la última hora antes del cierre de las 8pm. El lunes es la excepción: puede llegar a las 7pm y tendrá tiempo de sobra.
+Según los pronósticos de afluencia, entre semana la franja más tranquila suele ser de 7pm–9pm.
 
-El fin de semana es otra historia. Procure no presentarse los sábados o domingos entre la 1pm y las 5pm, porque es cuando suele haber más gente. Si quiere ir en fin de semana, hágalo poco después de las 11am, o bien más tarde por la noche, antes del cierre de las 10pm.
+El fin de semana es otra historia. Procure no presentarse los sábados o domingos entre la 1pm y las 5pm, porque es cuando suele haber más gente. Si quiere ir en fin de semana, hágalo poco después de las 11am, o bien más tarde por la noche.
 
-La playa de Playa del Carmen mira al este, de modo que el sol se pone detrás de la ciudad y no sobre el mar. Para disfrutar desde aquí de la última luz dorada del día, lo mejor es una tarde entre semana, siempre que de martes a viernes se marche antes del cierre de las 8pm.
+La playa de Playa del Carmen mira al este, de modo que el sol se pone detrás de la ciudad y no sobre el mar. Para disfrutar desde aquí de la última luz dorada del día, lo mejor es una tarde entre semana, siempre que la azotea siga abierta a la hora en que piense ir.
 
 ## Pedir y pagar en la azotea
 
@@ -70,4 +70,4 @@ Fives encaja fácilmente en un día de paseo por el Centro. A poca distancia a p
 - **El muelle del ferri a Cozumel**, justo al lado del Parque Fundadores, con salidas hacia la isla a lo largo del día.
 - **Playa Mamitas**, la zona de clubes de playa situada al norte, a la altura de la Calle 28, por si le apetece arena después de comer.
 
-Un buen plan entre semana: pase la mañana en la playa, suba caminando por la Avenida 10 y llegue a la azotea hacia las 7pm. Así coincidirá con la franja tranquila, aunque de martes a viernes solo le quedará una hora antes del cierre.
+Un buen plan entre semana: pase la mañana en la playa, suba caminando por la Avenida 10 y llegue a la azotea a media tarde, con margen antes de las 6pm que indica su sitio web.

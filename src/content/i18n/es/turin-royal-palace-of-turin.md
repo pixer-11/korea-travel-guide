@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-royal-palace-of-turin
-srcHash: '31bc0aee799f'
+srcHash: 'e21ed381bb45'
 title: 'Palacio Real de Turín: Guía de Viaje (4,8★)'
 description: 'El Palacio Real de Turín (Palazzo Reale di Torino) se encuentra en la Piazzetta Reale, en pleno centro de Turín, justo al lado de la Catedral y del Museo Egipcio. 4,8★ (12.326 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio Real de Turín (Palazzo Reale di Torino) se encuentra en la Piazzetta Reale, en pleno centro de Turín, justo al lado de la Catedral y del Museo Egipcio. Abre todos los días de 9:00 a 19:00, salvo los miércoles, y el momento más tranquilo para visitarlo es entre las 9:00 y las 10:00 de la mañana en días de semana, ya que los fines de semana el flujo de gente se mantiene constante desde las 10:00 hasta el cierre. Conviene reservar al menos 90 minutos para recorrer los apartamentos reales, la armería y los jardines.
@@ -11,9 +11,9 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los días de semana entre las 9:00 y las 10:00, justo al abrir, suelen ser el momento con menos gente. Los fines de semana el ambiente se mantiene animado desde las 10:00 hasta el cierre, a las 19:00.
   - q: ¿El Palacio Real de Turín cierra algún día de la semana?
-    a: Sí, permanece cerrado todo el día los miércoles. El resto de los días abre de 9:00 a 19:00.
+    a: Sí, permanece cerrado todo el día los miércoles. El resto de los días abre de 9:00 a 19:00, con último acceso a las 18:00. En la semana del 4 al 10 de enero de 2027, en cambio, cierra el jueves 7 de enero.
   - q: ¿Cómo llegar al Palacio Real de Turín sin coche?
-    a: Se puede caminar unos 20 minutos desde la estación de Porta Nuova por Via Roma, o bien tomar el tranvía 13 o 15 hasta Piazza Castello. El tranvía 4 para al otro lado del palacio, en Duomo - Musei Reali.
+    a: Se puede caminar unos 20 minutos desde la estación de Porta Nuova por Via Roma, o bien tomar el tranvía 4, que para al otro lado del palacio, en Duomo - Musei Reali.
   - q: ¿Qué otros lugares cercanos se pueden combinar con la visita?
     a: Tanto la Catedral de San Juan Bautista (con la capilla de la Sábana Santa de Turín) como el Museo Egipcio están a poca distancia a pie de la Piazzetta Reale.
 ---
@@ -24,7 +24,7 @@ Durante más de dos siglos, el Palacio Real de Turín fue la sede de la Casa de 
 
 ## Cómo llegar
 
-El palacio se alza en la Piazzetta Reale, justo donde la trama de calles porticadas de Turín desemboca en la Piazza Castello. Desde Porta Nuova se llega caminando en unos 20 minutos por Via Roma, sin cuestas. Los tranvías 13 y 15 paran en Piazza Castello y el 4 para detrás del palacio, en Duomo - Musei Reali.
+El palacio se alza en la Piazzetta Reale, justo donde la trama de calles porticadas de Turín desemboca en la Piazza Castello. Desde Porta Nuova se llega caminando en unos 20 minutos por Via Roma, sin cuestas. El tranvía 4 para detrás del palacio, en Duomo - Musei Reali.
 
 El propio palacio no dispone de estacionamiento para visitantes, así que conviene dejar el coche en alguno de los garajes de pago cercanos a Piazza Castello y continuar a pie.
 
@@ -38,11 +38,11 @@ La Puerta Palatina y la Catedral de San Juan Bautista, que alberga la capilla de
 
 ## Cuándo ir
 
-El palacio abre de 9:00 a 19:00 todos los días excepto los miércoles, cuando permanece cerrado por completo. Conviene tener en cuenta ese cierre antes de planificar el itinerario por Turín.
+El palacio abre de 9:00 a 19:00 todos los días excepto los miércoles, cuando permanece cerrado por completo. El último acceso es a las 18:00. Conviene tener en cuenta ese cierre antes de planificar el itinerario por Turín. En la semana del 4 al 10 de enero de 2027, el día de cierre es el jueves 7 de enero, y el palacio abre el miércoles 6 de enero.
 
 Las mañanas de los días de semana, entre las 9:00 y las 10:00, justo después de la apertura, son sistemáticamente el momento con menos afluencia. Los fines de semana, en cambio, hay bastante gente durante todo el día, desde las 10:00 hasta el cierre a las 19:00; así que, si solo se puede ir un sábado o un domingo, lo mejor es llegar justo a las 9:00 para adelantarse a las multitudes.
 
-A finales de primavera y principios de otoño el clima suave invita a detenerse un rato en los Jardines Reales después de recorrer el interior.
+A finales de primavera y principios de otoño el clima suave invita a detenerse un rato en los Jardines Reales después de recorrer el interior. En invierno (de finales de octubre a finales de marzo), los jardines cierran a las 17:00.
 
 ## Cómo visitarlo como un local
 

@@ -1,8 +1,8 @@
 ---
-title: "Stubbs Road Lookout: Aberdeen Travel Guide (4.3★)"
+title: 'Stubbs Road Lookout: Wan Chai Travel Guide (4.3★)'
 description: Stubbs Road Lookout is a free roadside viewing platform on Stubbs Road, high on the ridge above Happy Valley. 4.3★ (424 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
-region: "Aberdeen"
+region: Wan Chai
 category: "attraction"
 pubDate: "2026-11-29T07:46:35.077Z"
 heroImage:
@@ -60,7 +60,7 @@ place:
 tags:
   - "aberdeen"
   - "night view"
-quickAnswer: "Stubbs Road Lookout is a free roadside viewing platform on Stubbs Road, high on the ridge above Happy Valley. It's usually listed under Aberdeen and the Peak area, and it looks straight down over the racecourse, Causeway Bay and Victoria Harbour to the Kowloon hills. Go between 7am and 8am on weekdays, or 8pm–9pm on weekends for the lit-up skyline, and stay away on weekend afternoons from 1pm to 7pm."
+quickAnswer: Stubbs Road Lookout is a free roadside viewing platform on Stubbs Road, high on the ridge above Happy Valley. It's in Wan Chai District, at Mid-Levels, and it looks straight down over the racecourse, Causeway Bay and Victoria Harbour to the Kowloon hills. Go between 7am and 8am on weekdays, or 8pm–9pm on weekends for the lit-up skyline, and stay away on weekend afternoons from 1pm to 7pm.
 faq:
   - q: When is the quietest time to visit Stubbs Road Lookout?
     a: It's usually calmest from 7am to 8am on weekdays. At weekends it's quietest from 7am to 9am and from 8pm to 9pm. Try not to go on a weekend between 1pm and 7pm, when it's typically busiest.
@@ -71,10 +71,10 @@ faq:
   - q: How long should I spend there?
     a: Most people spend 20–30 minutes at the railing. Allow longer if you're photographing dusk, or if you're combining the stop with a walk along Bowen Road or up to Wan Chai Gap.
   - q: Are there facilities at the lookout?
-    a: No. There are no toilets, bins or places to buy food or drink, so bring water and take your rubbish away with you.
+    a: Not many. There are recycling bins for metals, paper and plastics, but no toilets or places to buy food or drink, so bring water and take other rubbish away with you.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A railing above Happy Valley
@@ -107,7 +107,7 @@ The edge of the road is the hazard here, and people who know the spot treat it c
 
 - **Stay behind the railing.** Never step onto the road for a wider angle. Buses and taxis come round the bend with very little warning.
 - **Set up compactly.** If you bring a tripod, keep the legs tucked in so the walkway stays clear for joggers. Plenty of local runners use Stubbs Road on their routes.
-- **Bring what you need.** There are no toilets, drinks or bins at the platform, so carry your rubbish back down with you.
+- **Bring what you need.** There are recycling bins but no toilets or drinks at the platform, so carry any other rubbish back down with you.
 - **Get your ride sorted before you leave the city.** Taxis rarely cruise past empty up here. Either know when the next route 15 bus is due or go on foot.
 
 If you want to walk from here, head uphill to Wan Chai Gap or downhill to Bowen Road. Either way you'll pass more views of the harbour on the way back down to the city.

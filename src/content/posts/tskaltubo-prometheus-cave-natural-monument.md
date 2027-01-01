@@ -49,12 +49,12 @@ faq:
   - q: What are the opening hours?
     a: The cave is open from 10am to 6pm in spring and summer and from 10am to 5pm in autumn and winter. If you plan to visit on a Monday, confirm that the cave is open before you travel. Arriving at opening is the best way to get ahead of the tour groups.
   - q: Is there a boat ride inside the cave?
-    a: There's an optional boat ride on the underground river at the end of the route. It depends on water levels and the season, and it's sold separately, so ask at the ticket desk when you arrive.
+    a: There's an optional boat ride on the underground river at the end of the route. It runs from spring to autumn if water levels allow, and it's sold separately, so ask at the ticket desk when you arrive.
   - q: What should I wear?
     a: Bring a light jacket, because the cave stays at around 14°C all year. Wear shoes with good grip, since the paths and stairs can be wet. You'll want the extra layer most in summer, when it's hot outside.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Under Kumistavi
@@ -63,7 +63,7 @@ Ten minutes earlier you were in orchard country. Now the air is cool and damp, a
 
 The ground above you is the farmland of Kumistavi, a village in the Imereti lowlands near Tskaltubo. Below it, water has spent millions of years cutting into limestone. What it left behind is a run of chambers joined by tunnels.
 
-Speleologists found the cave in 1984, and it opened to visitors in 2012. Only some of its halls are on the tour route. The rest are left to researchers and the dark.
+Speleologists found the cave in 1984, and it opened to visitors in 2011. Only some of its halls are on the tour route. The rest are left to researchers and the dark.
 
 ## What the walk is like
 
@@ -87,7 +87,7 @@ It helps to know this before you go in. Guides often bring up the legend in the 
 
 The water that made the cave is still flowing through part of it. At the end of the walking route, an underground river leaves the cave system, and an optional boat ride follows part of its course out.
 
-Whether the boats run depends on the water level and the time of year. It is sold separately from the walking tour. Ask at the ticket desk when you arrive rather than counting on it. If it's running, it is a quieter, slower way out than the walking exit.
+The boats run from spring to autumn, and only if the water level allows. The ride is sold separately from the walking tour. Ask at the ticket desk when you arrive rather than counting on it. If it's running, it is a quieter, slower way out than the walking exit.
 
 ## Getting there from Kutaisi and Tskaltubo
 

@@ -44,7 +44,7 @@ place:
 tags:
   - agra
   - local restaurant
-quickAnswer: Taj Terrace is a rooftop restaurant at Hotel Taj Resorts, right by the Eastern Gate of the Taj Mahal in Tajganj, Agra. Go for the candlelit tables, live music, and a straight-on view of the marble dome at sunset or after dark. It's a fine-dining spot (rated 4.8 from over 1,150 reviews) that stays relatively calm even though it sits steps from Agra's biggest monument, so book an evening table and arrive before the post-sunset rush of Taj visitors filters into Tajganj's restaurants.
+quickAnswer: Taj Terrace is a rooftop restaurant at Hotel Taj Resorts, right by the Eastern Gate of the Taj Mahal in Tajganj, Agra. Go for the candlelit tables, live music, and a straight-on view of the marble dome at sunset or after dark. It's a fine-dining spot (rated 4.8 from over 1,150 reviews) that stays relatively calm even though it sits steps from Agra's biggest monument, so book an evening table and arrive around sunset for the view.
 faq:
   - q: How do I get to Taj Terrace from the Taj Mahal?
     a: It's a short walk from the Eastern Gate of the Taj Mahal, near the Shilpgram crafts village in Tajganj — most visitors walk over after their monument visit or take a quick auto-rickshaw if coming from further in the city.
@@ -58,7 +58,7 @@ faq:
     a: Yes, its location right by the Eastern Gate makes it a natural stop for dinner right after touring the Taj Mahal, without needing to travel elsewhere in Agra.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 You come out of the crush of the Eastern Gate (the ticket queues, the touts selling marble elephants, the cycle-rickshaws jostling for space), and within a few minutes' walk you're climbing a staircase into something entirely different: a rooftop lit by candles, white tablecloths catching the flicker, and somewhere off to the side, a musician working through a set of instrumental ragas on a sitar or harmonium.
 
@@ -82,7 +82,7 @@ The kitchen leans international rather than strictly Mughlai, so expect a menu t
 
 ## When to go
 
-Sunset is the obvious answer. Arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over. Tajganj empties out fast once the Taj Mahal itself closes to visitors in the late afternoon (it typically shuts around sunset, with exact times shifting seasonally; confirm before you go). The restaurant fills up later, around 9pm, so an early dinner is the quieter choice.
+Sunset is the obvious answer. Arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over. Tajganj empties out fast once the Taj Mahal itself closes to visitors in the late afternoon (it shuts before sunset and is closed to sightseers on Fridays; confirm the times before you go). The restaurant fills up later, around 9pm, so an early dinner is the quieter choice.
 
 ## How to visit like a local
 

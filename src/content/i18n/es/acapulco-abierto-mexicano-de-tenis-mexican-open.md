@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: acapulco-abierto-mexicano-de-tenis-mexican-open
-srcHash: '3a23b002a2bf'
+srcHash: 'd34eff97f4c7'
 title: 'Abierto Mexicano de Tenis: fechas, entradas y sede (Acapulco)'
 description: Las fechas de la edición de 2027 del Abierto Mexicano de Tenis son del 20 al 27 de febrero, en el Arena GNP Seguros de Acapulco.
 quickAnswer: Las fechas de la edición de 2027 del Abierto Mexicano de Tenis son del 20 al 27 de febrero, en el Arena GNP Seguros de Acapulco. Se trata de la 34.ª y última edición de este torneo ATP 500. En el cuadro figuran el vigente campeón, Flavio Cobolli, y Ben Shelton, que forma parte del top 10. Mextenis, la empresa organizadora, publica en los canales oficiales del torneo las fechas, el orden de juego y los enlaces para comprar entradas.
@@ -82,4 +82,4 @@ Fuera de las pistas hay toda una ciudad turística. Muchos visitantes pasan las 
 - **Playa Revolcadero:** larga playa de mar abierto y fuerte oleaje que se extiende a lo largo de Diamante, cerca de la zona del torneo.
 - **Pie de la Cuesta:** franja de arena al noroeste de la ciudad, famosa por sus atardeceres, con la laguna a un lado y el océano abierto al otro.
 
-El plato típico que hay que probar es el pozole, y en Guerrero el jueves es día de pozole. Las fondas de la ciudad lo sirven en cuencos grandes, acompañado de orégano, chile, rábano y limón. Un jueves de torneo, tomar un pozole verde antes de la sesión nocturna es un ritual acapulqueño más que merecido.
+El plato típico que hay que probar es el pozole, y en Guerrero el jueves es día de pozole. Las fondas de la ciudad lo sirven en cuencos grandes, acompañado de orégano, chile, rábano y limón. Un jueves de torneo, tomar un pozole verde antes de la sesión nocturna es un ritual acapulqueño más que merecido. En enero de 2027, la información para viajeros del Gobierno británico desaconsejaba los viajes no esenciales al estado de Guerrero, donde está Acapulco.

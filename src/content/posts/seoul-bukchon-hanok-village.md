@@ -21,23 +21,14 @@ gallery:
 place:
   id: ChIJT8H4r9qifDURmuXJ_6m6vM0
   name: Bukchon Hanok Village
-  address: 'Gyedong-gil, Jongno District, Seoul, South Korea'
+  address: Gyedong-gil, Jongno District, Seoul, South Korea
   rating: 4.4
   userRatingsTotal: 24955
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14824929312700491162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14824929312700491162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.5814696
   lng: 126.9849519
   phone: +82 2-2133-1371
-  openingHours:
-    - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 10:00 AM – 5:00 PM'
-    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
     updated: 2026-08-04T00:00:00.000Z
     weekdayQuiet:
@@ -51,13 +42,14 @@ place:
       - 15
       - 16
     venueId: ven_304d76366d365f4a58756d5255446669713972344838544a496843
+  hoursOmitted: No village-wide opening hours; visiting times apply only in the Red Zone, see the guide
 tags:
   - seoul
   - hidden gem
 quickAnswer: Bukchon Hanok Village is a hillside neighborhood of traditional wooden hanok houses between Gyeongbokgung and Changdeokgung palaces. Walk it for the sweeping tiled-roof views, not for a single ticketed sight. Go between 10am and 11am, when the alleys are calmest. By midday on weekends the busiest photo spots turn into a slow shuffle of tour groups. The most residential lanes, around Bukchon-ro 11-gil, are a Red Zone that visitors may enter only from 10am to 5pm. Budget 1.5–2 hours, wear flat shoes for the steep lanes, and keep your voice down — people still live in these houses.
 faq:
   - q: How do I get to Bukchon Hanok Village by subway?
-    a: Take Line 3 to either Anguk Station (Exit 2) or Gyeongbokgung Station (Exit 5), then walk about 10–15 minutes uphill into the village.
+    a: Take Line 3 to either Anguk Station (Exit 3) or Gyeongbokgung Station (Exit 5), then walk about 10–15 minutes uphill into the village.
   - q: Is there an entrance fee?
     a: No, walking the streets of Bukchon is free. You only pay if you enter a specific paid attraction like the culture center's programs, a hanbok rental shop, or a tea house.
   - q: When is the quietest time to visit?
@@ -68,23 +60,23 @@ faq:
     a: Gyeongbokgung Palace and Changdeokgung Palace both sit within walking distance and pair naturally with a Bukchon morning or afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why Bukchon feels different from the rest of Seoul
 
 You come up out of the modern grid of Jongno District and the streets suddenly narrow, tilt uphill, and go quiet in a way that Myeongdong or Hongdae never do. Grey tiled roofs, giwa, curve and overlap down the hillside in rows, and between them run alleys barely wide enough for two people to pass. This is Bukchon, "north village," sitting in the saddle between Gyeongbokgung Palace and Changdeokgung Palace, on land that's been settled since the 14th-century founding of the Joseon dynasty.
 
-The hanok you see aren't museum reconstructions. Most were built in the 1920s–30s as the aristocracy's compact urban version of the courtyard house, and a good number are still private homes today.
+The hanok you see aren't museum reconstructions. Most were built in the 1920s–30s by housing developers as a compact urban version of the courtyard house, and a good number are still private homes today.
 
 ## What you're actually looking at
 
-There's no single entrance or ticket booth. Bukchon is a live residential district, and the "sights" are the streetscape itself. The name almost every visitor is chasing is Bukchon-ro 11-gil, a steep, camera-ready lane where the rooflines stack up in tiers against the skyline. It's the image on every Seoul postcard. Nearby, the Bukchon Traditional Culture Center occupies a restored hanok and gives context on how these houses were actually laid out, with their heated ondol floors and inward-facing courtyards.
+There's no single entrance or ticket booth. Bukchon is a live residential district, and the "sights" are the streetscape itself. The name almost every visitor is chasing is Bukchon-ro 11-gil, a steep, camera-ready lane where the rooflines stack up in tiers against the skyline. It's the image on every Seoul postcard. Nearby, the Bukchon Traditional Culture Center occupies a restored hanok and gives context on how these houses were actually laid out, with their heated ondol floors and inward-facing courtyards. The center is closed on Mondays.
 
 A short walk away, small workshops let you try on hanbok, and a scattering of tea houses and ceramics studios operate out of converted homes. Look for hand-painted signs rather than neon.
 
 ## Getting there
 
-The village sits between two subway stops, and either works: Anguk Station on Line 3, Exit 2, drops you closest to the culture center and the busier northern lanes; Gyeongbokgung Station on Line 3, Exit 5, puts you nearer the palace side, useful if you're combining both in one outing. From either exit it's roughly a 10–15 minute walk uphill. Because the terrain climbs in stages, wear shoes with grip. Some of the "streets" are really stepped alleys.
+The village sits between two subway stops, and either works: Anguk Station on Line 3, Exit 3, drops you closest to the culture center and the busier northern lanes; Gyeongbokgung Station on Line 3, Exit 5, puts you nearer the palace side, useful if you're combining both in one outing. From either exit it's roughly a 10–15 minute walk uphill. Because the terrain climbs in stages, wear shoes with grip. Some of the "streets" are really stepped alleys.
 
 ## When to go
 

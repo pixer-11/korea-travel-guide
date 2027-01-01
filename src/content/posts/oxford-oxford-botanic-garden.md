@@ -62,14 +62,14 @@ faq:
     a: Magdalen College is directly opposite and punt hire is at Magdalen Bridge. Christ Church Meadow is across Rose Lane.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Through the Danby Gateway
 
 The garden opens with a stone arch. The Danby Gateway, finished in the early 1630s, frames the entrance to a walled garden laid out in 1621 as a physic garden. It grew medicinal plants for the University of Oxford's teaching. That makes it Britain's oldest botanic garden, and the original grid of rectangular beds inside the walls still shows its logic.
 
-Magdalen College tower rises just across Rose Lane. The River Cherwell runs along the far edge of the garden. Inside, you'll find:
+Magdalen College tower rises just across the High Street. The River Cherwell runs along the far edge of the garden. Inside, you'll find:
 
 - **The Walled Garden:** family order beds, where plants are grouped by botanical relationship rather than looks.
 - **The glasshouses:** a run of linked houses covering tropical, arid and water-plant collections, including giant water lilies and carnivorous plants.

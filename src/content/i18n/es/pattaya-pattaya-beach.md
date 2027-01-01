@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pattaya-pattaya-beach
-srcHash: '2bb6783f1b78'
+srcHash: 'ff2ceb62758f'
 title: 'Playa de Pattaya: guía de viaje (4.5★)'
 description: 'La playa de Pattaya es la larga playa urbana que se curva a lo largo de Beach Road, en el centro de Pattaya, desde el extremo de Pattaya Norte hasta Walking Street y el muelle de Bali Hai. 4.5★ (810 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La playa de Pattaya es la larga playa urbana que se curva a lo largo de Beach Road, en el centro de Pattaya, desde el extremo de Pattaya Norte hasta Walking Street y el muelle de Bali Hai (Bali Hai Pier). Lo mejor es venir a pasear a última hora de la tarde y contemplar la puesta de sol sobre el golfo de Tailandia. Si busca aguas más limpias, tome el ferri a Koh Larn en el muelle de Bali Hai.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la playa de Pattaya?
     a: Calcule de dos a tres horas para recorrer el paseo, bañarse y ver la puesta de sol. Si por la noche quiere seguir hasta Walking Street, en el extremo sur, necesitará más tiempo.
   - q: ¿Qué hay cerca de la playa de Pattaya?
-    a: Junto a la playa se encuentran el centro comercial Central Festival Pattaya Beach, en Beach Road, y Walking Street, en el extremo sur. Pasado Walking Street está el muelle de Bali Hai, de donde salen los ferris a Koh Larn, y el letrero de Pattaya City se alza en la colina de Pratamnak.
+    a: Junto a la playa se encuentran el centro comercial Central Pattaya, en Beach Road, y Walking Street, en el extremo sur. Pasado Walking Street está el muelle de Bali Hai, de donde salen los ferris a Koh Larn, y el letrero de Pattaya City se alza en la colina de Pratamnak.
 ---
 
 ## La larga curva de la bahía de Pattaya
@@ -31,7 +31,7 @@ El paseo marítimo es lo que atrae a la mayoría de los visitantes. Llano y pavi
 Esto es lo que encontrará por el camino:
 
 - **El tramo norte:** más tranquilo, con grandes hoteles algo apartados de la arena.
-- **Pattaya centro:** el gran centro comercial Central Festival Pattaya Beach, en Beach Road, muy práctico por su aire acondicionado, sus zonas de restauración y sus aseos.
+- **Pattaya centro:** el gran centro comercial Central Pattaya, en Beach Road, muy práctico por su aire acondicionado, sus zonas de restauración y sus aseos.
 - **El extremo sur:** Walking Street, la calle peatonal del ocio nocturno, que desemboca en el muelle de Bali Hai.
 
 Como la playa está orientada al oeste, el sol se pone directamente sobre la bahía. A última hora de la tarde el paseo se llena de caminantes, corredores y carritos de comida. Desde el muelle, mire hacia el sur para ver el letrero de Pattaya City en la ladera de la colina de Pratamnak (Pratamnak Hill).

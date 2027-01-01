@@ -56,7 +56,7 @@ faq:
     a: Yes, there's a separate ticket for the national park and for the monastery itself. Prices change periodically, so check current rates before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ Once inside the park gate, you don't drive straight to the monastery. A shuttle 
 
 ## What you'll see inside
 
-The visit is essentially vertical. Staircases and terraces link the rock church, kitchens, student cells, a guesthouse, and a small library built directly against and into the cliff face.
+The visit is essentially vertical. Staircases and terraces link the rock church, kitchens, student cells, a guesthouse, and a small library built directly against and into the cliff face. In early 2027 the official museum page listed the site as partly closed, without saying which part, so check before you go.
 
 The rock church is the centerpiece. Its interior and exterior walls are covered in frescoes of biblical scenes, layered over centuries and damaged in places by graffiti and weather. Look up as much as you look ahead: the overhanging cliff itself is part of the architecture, sheltering the whole complex like a natural roof.
 
@@ -103,4 +103,4 @@ The single biggest mistake visitors make is treating this as a quick roadside st
 
 ## Nearby to combine with your visit
 
-Altındere Valley National Park itself is worth the extra hour. A river runs through pine and beech forest with marked walking trails near the park entrance. Trabzon city, with its Hagia Sophia museum and Atatürk Köşkü villa, makes an easy pairing if you're doing Sümela as a day trip rather than staying overnight in Maçka.
+Altındere Valley National Park itself is worth the extra hour. A river runs through pine and beech forest with marked walking trails near the park entrance. Trabzon city, with its Hagia Sophia (a 13th-century church that serves as a mosque) and Atatürk Köşkü villa, makes an easy pairing if you're doing Sümela as a day trip rather than staying overnight in Maçka.

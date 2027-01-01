@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: arequipa-plaza-de-armas-arequipa
-srcHash: 'a9a75eeb694d'
+srcHash: 'ffc5c86a8a7e'
 title: 'Plaza de Armas: guía de viaje de Arequipa (4.7★)'
 description: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra blanca y la Basílica Catedral ocupa el cuarto entero. Tiene una valoración de 4.7★ (52,593 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra blanca y la Basílica Catedral ocupa el cuarto entero. Lo ideal es llegar temprano, en una mañana despejada, cuando el Misti asoma detrás de las torres de la catedral. Con una hora basta para recorrerla. Después, conviene visitar la iglesia de La Compañía, justo al salir de la plaza por la esquina sureste, y caminar unas pocas cuadras hacia el norte hasta el Monasterio de Santa Catalina.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la Plaza de Armas?
     a: Para la plaza y la catedral basta con una hora, aproximadamente. Si decide tomar algo en uno de los balcones de los portales, necesitará algo más. Y si después sigue hasta el Monasterio de Santa Catalina, situado a pocas cuadras al norte, sume un par de horas.
   - q: ¿Se puede entrar en la Catedral de Arequipa?
-    a: Sí. La catedral cuenta con un museo y ofrece visitas guiadas. En su interior destacan un gran órgano de fabricación belga y un púlpito tallado en cuya base aparece el diablo. Los horarios de visita y de misa varían, así que consulte antes los avisos publicados por la propia catedral. Evite tomar fotografías durante los oficios.
+    a: Sí. La catedral ofrece visitas guiadas y cuenta con un museo que abre de lunes a sábado. En su interior destacan un gran órgano de fabricación belga y un púlpito tallado en cuya base aparece el diablo. Los horarios de visita y de misa varían, así que consulte antes los avisos publicados por la propia catedral. Evite tomar fotografías durante los oficios.
   - q: ¿Cómo se llega a la Plaza de Armas desde el aeropuerto o la terminal de autobuses?
     a: En Arequipa no hay metro. Desde el aeropuerto Rodríguez Ballón o desde la terminal Terrapuerto, lo habitual es tomar un taxi oficial o pedir un vehículo con una aplicación de transporte. Basta con indicar «Plaza de Armas». Si se aloja en un hotel del centro histórico, normalmente podrá llegar a pie en pocos minutos.
   - q: ¿Qué se puede ver cerca de la Plaza de Armas?
@@ -35,13 +35,13 @@ En el interior, dos elementos merecen especial atención:
 - **El órgano**: un gran instrumento de fabricación belga que suele mencionarse entre los mayores de Sudamérica.
 - **El púlpito**: de madera tallada, con el diablo retorciéndose en la base, aplastado bajo los pies del predicador.
 
-La catedral organiza visitas guiadas y alberga un pequeño museo. Los horarios de visita no coinciden con los de misa, y ambos cambian, de modo que conviene consultar los avisos de la propia catedral antes de organizarse.
+La catedral organiza visitas guiadas y alberga un pequeño museo, que abre de lunes a sábado. Los horarios de visita no coinciden con los de misa, y ambos cambian, de modo que conviene consultar los avisos de la propia catedral antes de organizarse.
 
 ## Bajo los portales
 
 Los otros tres lados están rodeados de soportales de dos plantas, conocidos como portales. En la planta baja, una columnata a la sombra acoge tiendas, agencias de viajes y accesos a restaurantes. En el piso superior, cafeterías y restaurantes se abren a largos balcones con vistas a la catedral.
 
-Esos balcones son el mejor motivo para hacer una pausa. Si pide un café en la planta alta, tendrá ante usted la composición completa: las torres, las palmeras, la pila y, si el día está despejado, el volcán. En el portal del lado oeste se encuentra el edificio de la municipalidad. Al pasar bajo los arcos, es normal que el personal de los restaurantes le ofrezca la carta.
+Esos balcones son el mejor motivo para hacer una pausa. Si pide un café en la planta alta, tendrá ante usted la composición completa: las torres, las palmeras, la pila y, si el día está despejado, el volcán. En el portal del lado sur se encuentra el edificio de la municipalidad. Al pasar bajo los arcos, es normal que el personal de los restaurantes le ofrezca la carta.
 
 ## Cuándo aparece el Misti
 
