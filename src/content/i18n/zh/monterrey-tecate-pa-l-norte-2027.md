@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: monterrey-tecate-pa-l-norte-2027
-srcHash: '2bbabfea2848'
+srcHash: '7de947228dfb'
 title: 2027年蒙特雷Tecate Pa'l Norte音乐节：日期、门票与场地
 description: 2027年Tecate Pa'l Norte音乐节在蒙特雷举办，为期三天，日程为2027年3月26日至28日。场地是市中心以东由旧钢铁厂改建而成的丰迪多拉公园（Parque Fundidora）。
 quickAnswer: 2027年Tecate Pa'l Norte音乐节在蒙特雷举办，为期三天，日程为2027年3月26日至28日。场地是市中心以东由旧钢铁厂改建而成的丰迪多拉公园（Parque Fundidora）。主办方OCESA在ticketmaster.com.mx发布门票和日程信息。韩国男团RIIZE列入首日演出阵容。
@@ -13,7 +13,7 @@ faq:
   - q: 2027年Pa'l Norte有哪些艺人演出？
     a: 韩国男团RIIZE列入3月26日周五首日的演出阵容，也是本届唯一一组韩流艺人。完整阵容和各舞台演出时间见Ticketmaster官方页面。
   - q: 去丰迪多拉公园看音乐节，一般怎么走？
-    a: 大多数乐迷乘坐蒙特雷地铁（Metrorrey）1号线，在紧邻公园的Parque Fundidora站或Y Griega站下车。也有人叫网约车，在离入口几个街区外与司机会合；还有人从大广场（Macroplaza）出发，沿圣卢西亚河滨步道（Paseo Santa Lucía）步行前往。
+    a: 大多数乐迷乘坐蒙特雷地铁（Metrorrey）1号线，在紧邻公园的Arena Monterrey站（原Parque Fundidora站）或Y Griega站下车。也有人叫网约车，在离入口几个街区外与司机会合；还有人从大广场（Macroplaza）出发，沿圣卢西亚河滨步道（Paseo Santa Lucía）步行前往。
   - q: 看Pa'l Norte住在哪里比较好？
     a: 游客通常住在老城区（Barrio Antiguo）或市中心（Centro），两地离地铁1号线和河滨步道都很近。圣佩德罗加尔萨加西亚（San Pedro Garza García）环境更安静、档次更高，只是去公园的车程较长。
 ---
@@ -52,7 +52,7 @@ OCESA通过墨西哥Ticketmaster售票。音乐节页面位于ticketmaster.com.m
 
 ## 随Pa'l Norte人潮进出
 
-一天当中，进场是最费劲的一环。大多数人不开车，而是乘坐蒙特雷地铁（Metrorrey）1号线。公园旁边有两座车站：**Parque Fundidora**站和**Y Griega**站。最后一场演出结束后列车十分拥挤，很多人会先在草地上等第一波人潮散去，或者多走一站再上车。
+一天当中，进场是最费劲的一环。大多数人不开车，而是乘坐蒙特雷地铁（Metrorrey）1号线。公园旁边有两座车站：**Arena Monterrey**站和**Y Griega**站。最后一场演出结束后列车十分拥挤，很多人会先在草地上等第一波人潮散去，或者多走一站再上车。
 
 另一种常见选择是网约车。散场时司机一般不会开到入口附近，所以结伴的人往往约在离公园几个街区外的地点上车。也有乐迷从大广场出发，沿圣卢西亚河滨步道步行过去。这条路线沿水而行，平直好走，只是路程不短。
 

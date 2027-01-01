@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-david-byrne-who-is-the-sky-tour
-srcHash: '1f4badc4a725'
+srcHash: '9c52e1e7c727'
 title: 'David Byrne y su gira «Who Is The Sky?» en Singapur: lo esencial'
-description: La gira «Who Is The Sky?» de David Byrne tenía fecha el 7 de agosto de 2026 en The Star Theatre, dentro de The Star Performing Arts Centre, en Sentosa Gateway (Singapur). Byrne iba a actuar con una banda de 13 integrantes entre músicos, cantantes y bailarines.
-quickAnswer: La fecha anunciada para la gira «Who Is The Sky?» de David Byrne era el 7 de agosto de 2026, en The Star Theatre, dentro de The Star Performing Arts Centre, en Sentosa Gateway (Singapur). Byrne iba a actuar acompañado de una banda de 13 integrantes entre músicos, cantantes y bailarines. Las entradas salieron a la venta antes del concierto. El recinto se encuentra junto al centro comercial VivoCity, y en los alrededores hay de sobra para llenar una tarde.
+description: La gira «Who Is The Sky?» de David Byrne tenía fecha el 7 de agosto de 2026 en The Star Theatre, dentro de The Star Performing Arts Centre, en Buona Vista (Singapur). Byrne iba a actuar con una banda de 13 integrantes entre músicos, cantantes y bailarines.
+quickAnswer: La fecha anunciada para la gira «Who Is The Sky?» de David Byrne era el 7 de agosto de 2026, en The Star Theatre, dentro de The Star Performing Arts Centre, en Buona Vista (Singapur). Byrne iba a actuar acompañado de una banda de 13 integrantes entre músicos, cantantes y bailarines. Las entradas salieron a la venta antes del concierto. El teatro ocupa las plantas superiores del edificio, sobre el centro comercial The Star Vista y junto a la estación de MRT Buona Vista.
 faq:
   - q: ¿Cómo se llegaba a The Star Theatre?
-    a: En MRT, hasta la estación HarbourFront (línea North East, NE1, o línea Circle, CC29). Desde allí, el teatro quedaba a un breve paseo a través de HarbourFront Centre y del centro comercial VivoCity. Había aparcamiento en las inmediaciones, aunque podía llenarse las noches de concierto.
+    a: En MRT, hasta la estación Buona Vista (línea East West, EW21, o línea Circle, CC22), conectada directamente con The Star. El teatro está en las plantas superiores, encima del centro comercial The Star Vista. El edificio tiene aparcamiento, aunque puede llenarse las noches de concierto.
   - q: ¿Cuánto costaban las entradas y dónde se vendían?
     a: Esta guía no recoge los precios exactos. Las categorías de entradas y las fechas de puesta a la venta se anunciaron en la web de la gira de David Byrne y en la taquilla de The Star Performing Arts Centre. También se vendieron entradas a través de canales de reventa autorizados.
   - q: ¿Con cuánta antelación llegaba el público esa noche?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto duraba el espectáculo?
     a: Las giras teatrales comparables de Byrne, como American Utopia, han durado por lo general unos 100-110 minutos, sin telonero.
   - q: ¿Qué había cerca para alargar la noche?
-    a: 'Justo al lado del recinto está el centro comercial VivoCity, con restaurantes y tiendas. A un corto trayecto quedan las atracciones de la isla de Sentosa: sus playas, Universal Studios Singapore y el teleférico.'
+    a: En el mismo edificio está el centro comercial The Star Vista, con restaurantes y tiendas. A una parada en la línea Circle queda Holland Village, con más restaurantes y bares.
 ---
 
 ## Por qué importaba este concierto
@@ -26,13 +26,13 @@ La cita de Singapur seguía esa misma línea. El cartel anunciaba a Byrne junto 
 
 ## El recinto: The Star Theatre
 
-El concierto tenía como escenario **The Star Theatre**, la sala principal de The Star Performing Arts Centre, situada en Sentosa Gateway, en la zona de VivoCity y HarbourFront. Es uno de los mayores teatros de Singapur construidos expresamente para las artes escénicas, con aforo para miles de espectadores, y acoge con regularidad giras internacionales, musicales y conciertos orquestales. La sala destaca por su platea escalonada y su excelente visibilidad, algo idóneo para un espectáculo que gira en torno a la coreografía y el movimiento escénico más que al despliegue propio de un estadio.
+El concierto tenía como escenario **The Star Theatre**, la sala principal de The Star Performing Arts Centre, situada en 1 Vista Exchange Green, en Buona Vista, dentro del distrito de one-north, en el oeste de Singapur. Es uno de los mayores teatros de Singapur construidos expresamente para las artes escénicas, con aforo para miles de espectadores, y acoge con regularidad giras internacionales, musicales y conciertos orquestales. La sala destaca por su platea escalonada y su excelente visibilidad, algo idóneo para un espectáculo que gira en torno a la coreografía y el movimiento escénico más que al despliegue propio de un estadio.
 
 ## Cómo llegar
 
-The Star Theatre se encuentra justo encima de la **estación de MRT HarbourFront**, por la que pasan la línea North East (NE1) y la línea Circle (CC29). Un breve paseo a través de HarbourFront Centre y del centro comercial VivoCity comunica la estación con el recinto, de modo que se llega fácilmente sin coche. Para quienes conducen hay aparcamiento en VivoCity o en HarbourFront Centre, aunque se llena las noches con espectáculo.
+The Star Theatre se encuentra junto a la **estación de MRT Buona Vista**, por la que pasan la línea East West (EW21) y la línea Circle (CC22). La estación está conectada directamente con el edificio, de modo que se llega fácilmente sin coche. Para quienes conducen, The Star tiene su propio aparcamiento, aunque se llena las noches con espectáculo.
 
-En taxi o con aplicaciones de transporte, el acceso más directo es la zona de bajada de pasajeros de HarbourFront Centre. Dado el ajetreo que vive el recinto en los conciertos, los controles de seguridad y las colas para dejar bolsos pueden alargar la espera cuando hay lleno.
+Los taxis y los coches de las aplicaciones de transporte paran frente a The Star Vista. Dado el ajetreo que vive el recinto en los conciertos, los controles de seguridad y las colas para dejar bolsos pueden alargar la espera cuando hay lleno.
 
 ## Qué esperar del espectáculo
 
@@ -44,8 +44,8 @@ Los precios, la hora de apertura de puertas y los detalles de las localidades de
 
 ## Cómo vivirlo como un local
 
-El público singapurense que acude a The Star Theatre suele llegar con margen suficiente para comer antes en VivoCity en lugar de hacerlo en el propio recinto. El patio de comidas y los restaurantes de las plantas inferiores del centro comercial son la opción práctica y económica frente a los puestos del teatro. En Singapur los pagos son mayoritariamente electrónicos: las tarjetas sin contacto, la EZ-Link y monederos móviles como PayNow son lo habitual tanto para el MRT como en los puestos de comida y en los de artículos oficiales, así que rara vez hace falta efectivo.
+El público singapurense que acude a The Star Theatre suele llegar con margen suficiente para comer antes en The Star Vista en lugar de hacerlo en el propio recinto. El patio de comidas y los restaurantes de las plantas inferiores del centro comercial son la opción práctica y económica frente a los puestos del teatro. En Singapur los pagos son mayoritariamente electrónicos: las tarjetas sin contacto, la EZ-Link y monederos móviles como PayNow son lo habitual tanto para el MRT como en los puestos de comida y en los de artículos oficiales, así que rara vez hace falta efectivo.
 
-En Singapur no existe la costumbre de dejar propina, y en el recinto tampoco se espera. La vestimenta es informal: con la humedad tropical de la ciudad, la ropa ligera es mucho más habitual que el cuero de concierto, y el teatro cuenta con aire acondicionado, lo que supone un contraste notable con la calle. El error más frecuente entre los visitantes es subestimar las avalanchas de gente en la estación HarbourFront justo al terminar un espectáculo.
+En Singapur no existe la costumbre de dejar propina, y en el recinto tampoco se espera. La vestimenta es informal: con la humedad tropical de la ciudad, la ropa ligera es mucho más habitual que el cuero de concierto, y el teatro cuenta con aire acondicionado, lo que supone un contraste notable con la calle. El error más frecuente entre los visitantes es subestimar las avalanchas de gente en la estación Buona Vista justo al terminar un espectáculo.
 
-Los asistentes habituales suelen quedarse unos 15-20 minutos en VivoCity antes de bajar al andén; así dejan pasar la primera oleada en vez de pelearse con la multitud en las salidas.
+Los asistentes habituales suelen quedarse unos 15-20 minutos en The Star Vista antes de bajar al andén; así dejan pasar la primera oleada en vez de pelearse con la multitud en las salidas.

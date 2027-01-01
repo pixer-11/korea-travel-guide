@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-york-american-museum-of-natural-history
-srcHash: '2fff5ab0018f'
+srcHash: 'b4f78dd30891'
 title: 美国自然历史博物馆:纽约旅行指南
 description: 美国自然历史博物馆位于中央公园西大道(Central Park West)与79街交界处，正对中央公园，最适合在人流最少的工作日前往，如果只能安排周末出行，则应在开馆时第一时间进入。4.6★(27,782条评价)。游客怎么说、开放时间及实用建议。
 quickAnswer: 美国自然历史博物馆位于中央公园西大道(Central Park West)与79街交界处，正对中央公园，最适合在人流最少的工作日前往，如果只能安排周末出行，则应在开馆时第一时间进入。至少留出三个小时——如果想不慌不忙地参观地球与太空罗斯中心(Rose Center for Earth and Space)和恐龙展厅，建议安排半天时间。周末中午12点到下午5点是人流最集中、最需要避开的时段;而周末上午10点开馆时段则要宽松得多。
@@ -15,7 +15,7 @@ faq:
   - q: 天文馆的表演需要单独预订吗?
     a: 是的，海登天文馆(Hayden Planetarium)的太空剧场表演通常需要单独购买限时票，或作为普通门票的附加项目购买，在繁忙的日子里可能会售罄，因此建议在购买入场票时一并预订。
   - q: 如果想延长行程，附近还有什么地方值得一去?
-    a: 中央公园就在街对面，而纽约历史学会(New-York Historical Society)大约在南边一个街区处，可以作为第二个博物馆参观点。
+    a: 中央公园就在街对面，而纽约历史博物馆(The New York Historical，原纽约历史学会)大约在南边一个街区处，可以作为第二个博物馆参观点。
 ---
 
 ## 为什么要去
@@ -50,4 +50,4 @@ M7、M10、M11和M79公交线路都在附近设站。如果你从中城(Midtown)
 
 ## 顺路可去的周边景点
 
-中央公园(Central Park)就在街对面，因此穿过草莓地(Strawberry Fields)或走到水库(Reservoir)一带散步，是很自然的行程收尾方式。哥伦布大道(Columbus Avenue)一带的上西区(Upper West Side)聚集了大量咖啡馆和熟食店，如果你打算在博物馆待上一整天，正好可以在这里快速解决午餐；而纽约历史学会(New-York Historical Society)就在南边一个街区外，如果想延长行程、多看一个展馆，这里是个不错的选择。
+中央公园(Central Park)就在街对面，因此穿过草莓地(Strawberry Fields)或走到水库(Reservoir)一带散步，是很自然的行程收尾方式。哥伦布大道(Columbus Avenue)一带的上西区(Upper West Side)聚集了大量咖啡馆和熟食店，如果你打算在博物馆待上一整天，正好可以在这里快速解决午餐；而纽约历史博物馆(The New York Historical)就在南边一个街区外，如果想延长行程、多看一个展馆，这里是个不错的选择。

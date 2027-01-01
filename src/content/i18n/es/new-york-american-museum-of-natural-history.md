@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-american-museum-of-natural-history
-srcHash: '2fff5ab0018f'
+srcHash: 'b4f78dd30891'
 title: 'Museo Americano de Historia Natural: guía de viaje de Nueva York'
 description: 'El Museo Americano de Historia Natural está en Central Park West con la calle 79, frente al parque, y conviene visitarlo entre semana, cuando hay menos gente, o justo a la apertura si solo puedes ir en fin de semana. 4.6★ (27.782 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Americano de Historia Natural está en Central Park West con la calle 79, frente al parque. Lo mejor es visitarlo entre semana, cuando está más tranquilo, o justo a la apertura si solo dispones de un fin de semana. Calcula al menos tres horas, o media jornada si quieres recorrer con calma el Rose Center for Earth and Space y las salas de dinosaurios. Las tardes de fin de semana, entre el mediodía y las 5 de la tarde, son el momento de más aglomeración y conviene evitarlas; en cambio, las mañanas de fin de semana, justo a la apertura a las 10 de la mañana, son mucho más tranquilas.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay que reservar aparte la función del planetario?
     a: 'Sí: la proyección del Hayden Planetarium suele requerir una entrada con horario fijo, aparte de la entrada general o como complemento a ella, y puede agotarse en los días de más afluencia, así que conviene reservarla al comprar la entrada.'
   - q: ¿Qué hay cerca para alargar la visita?
-    a: Central Park está justo enfrente, y la New-York Historical Society queda a una manzana al sur, por si quieres sumar una segunda parada museística.
+    a: Central Park está justo enfrente, y The New York Historical (la antigua New-York Historical Society) queda a una manzana al sur, por si quieres sumar una segunda parada museística.
 ---
 
 ## Por qué ir
@@ -54,4 +54,4 @@ El mayor error de quienes visitan el museo por primera vez es ir directamente a 
 
 ## Qué combinar con tu visita cerca de aquí
 
-Central Park está justo enfrente, así que un paseo por Strawberry Fields o hasta el Reservoir es un cierre natural para la jornada. La zona del Upper West Side alrededor de Columbus Avenue tiene una buena oferta de cafés y delis para un almuerzo rápido si vas a pasar el día entero en el museo, y la New-York Historical Society queda a solo una manzana al sur si quieres alargar el día con más exposiciones.
+Central Park está justo enfrente, así que un paseo por Strawberry Fields o hasta el Reservoir es un cierre natural para la jornada. La zona del Upper West Side alrededor de Columbus Avenue tiene una buena oferta de cafés y delis para un almuerzo rápido si vas a pasar el día entero en el museo, y The New York Historical queda a solo una manzana al sur si quieres alargar el día con más exposiciones.

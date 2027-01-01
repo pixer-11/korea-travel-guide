@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-formula-1-spanish-grand-prix-madring
-srcHash: 'bd7ecfeb98df'
+srcHash: 'd1de5a5121df'
 title: F1西班牙大奖赛（MADRING）马德里观赛须知
 description: F1西班牙大奖赛（MADRING）在西班牙马德里举办，日程为2026年9月11日至13日。本文介绍IFEMA会展中心周边新建的MADRING赛道、比赛日期和周末赛程安排。
 quickAnswer: F1西班牙大奖赛移师马德里，日程为2026年9月11日至13日，比赛场地是全新的MADRING赛道。这条赛道结合了街道赛道和常设赛道，围绕城市东北边缘的IFEMA马德里会展中心（IFEMA Madrid）修建。马德里已有45年没有举办过F1比赛。正赛日期为9月13日（周日），是本赛季第16站。IFEMA位于地铁8号线沿线，这条线路也直达马德里-巴拉哈斯机场（Madrid–Barajas）。离赛道最近的住宿区域是马德里展览中心（Feria de Madrid）和国家园区（Campo de las Naciones）一带。
@@ -11,7 +11,7 @@ faq:
   - q: MADRING赛道具体在哪里？
     a: 赛道围绕IFEMA马德里修建。IFEMA是马德里的会展中心，位于市中心东北方向的国家园区（Campo de las Naciones）。
   - q: 不开车怎么去赛道？
-    a: 马德里地铁8号线直达IFEMA/国家园区，同一条线路还连着马德里-巴拉哈斯机场，所以从机场不用租车就能直接去赛道。
+    a: 马德里地铁8号线在IFEMA旁的Feria de Madrid站停靠，同一条线路还连着马德里-巴拉哈斯机场，所以从机场不用租车就能直接去赛道。
   - q: 这是西班牙以前用过的那条赛道吗？
     a: 不是。这是一条全新的街道赛道和常设赛道结合的混合型赛道，也是马德里45年来的第一场F1比赛。此前几十年，西班牙大奖赛一直在巴塞罗那的加泰罗尼亚赛道举行。
   - q: 看比赛能顺便在马德里观光吗？

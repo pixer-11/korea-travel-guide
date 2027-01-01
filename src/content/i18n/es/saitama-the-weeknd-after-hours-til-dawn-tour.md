@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: saitama-the-weeknd-after-hours-til-dawn-tour
-srcHash: 'fff40f7e3e0a'
+srcHash: '300e7a409151'
 title: 'The Weeknd: After Hours Til Dawn Tour: fechas, entradas y recinto (Saitama)'
 description: La gira After Hours Til Dawn de The Weeknd tenía previstas fechas en el Belluna Dome de Saitama para el 19 y 20 de septiembre de 2026, con Creepy Nuts como teloneros ambas noches.
-quickAnswer: La gira After Hours Til Dawn de The Weeknd tenía programado su paso por el Belluna Dome de Saitama los días 19 y 20 de septiembre de 2026, presentadas como las fechas de cierre de la etapa asiática de la gira, con el dúo japonés de hip-hop Creepy Nuts abriendo ambas noches. Las entradas se vendían a través de los socios oficiales de venta de entradas vinculados al promotor y al recinto. Las estaciones de Seibu-Kyujo-mae y Higashi-Totsuka ofrecen el acceso más sencillo al Belluna Dome.
+quickAnswer: La gira After Hours Til Dawn de The Weeknd tenía programado su paso por el Belluna Dome de Saitama los días 19 y 20 de septiembre de 2026, presentadas como las fechas de cierre de la etapa asiática de la gira, con el dúo japonés de hip-hop Creepy Nuts abriendo ambas noches. Las entradas se vendían a través de los socios oficiales de venta de entradas vinculados al promotor y al recinto. La estación de Seibu-Kyujo-mae, junto al Belluna Dome, ofrece el acceso más sencillo.
 faq:
   - q: ¿Cuáles son las fechas y el recinto confirmados?
     a: El 19 y el 20 de septiembre de 2026, en el Belluna Dome, en Tokorozawa, prefectura de Saitama. Ambas noches se presentaban como las fechas de cierre de la etapa asiática de la gira After Hours Til Dawn.

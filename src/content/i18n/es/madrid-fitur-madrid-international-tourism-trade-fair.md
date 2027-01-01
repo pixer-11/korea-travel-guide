@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-fitur-madrid-international-tourism-trade-fair
-srcHash: '969092aedbd2'
+srcHash: '28ef4562b2dd'
 title: 'FITUR Madrid (Feria Internacional de Turismo): fechas, entradas y recinto'
 description: Las fechas de FITUR Madrid (Feria Internacional de Turismo) en su edición de 2027 son del 20 al 24 de enero, y su sede es IFEMA Madrid, el recinto ferial del Campo de las Naciones, junto al aeropuerto de Barajas.
 quickAnswer: Las fechas de FITUR Madrid (Feria Internacional de Turismo) en su edición de 2027 son del 20 al 24 de enero, y su sede es IFEMA Madrid, el recinto ferial del Campo de las Naciones, junto al aeropuerto de Barajas. En ifema.es/en/fitur figuran las entradas, sus modalidades y los planos de los pabellones. Del 20 al 22 de enero, el acceso está reservado a los profesionales acreditados, y el público general puede asistir los días 23 y 24 de enero.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Puede asistir a FITUR el público general?
     a: Del 20 al 22 de enero, el acceso está reservado a los profesionales acreditados. El horario para el público general es el sábado 23 de enero de 10:00 a 20:00 y el domingo 24 de enero de 10:00 a 18:00. Cada entrada de público general permite el acceso de una persona una sola vez durante un único día, sin posibilidad de volver a entrar.
   - q: ¿Cómo se llega a IFEMA Madrid para visitar FITUR?
-    a: La mejor opción es la Línea 8 del Metro, que une Nuevos Ministerios con las terminales del aeropuerto de Barajas y tiene parada en el recinto ferial. Desde el centro de Madrid, la mayoría de los visitantes hace transbordo a la Línea 8 en Nuevos Ministerios. También hay taxis en las entradas de la feria, e IFEMA dispone de aparcamientos propios.
+    a: La mejor opción es la Línea 8 del Metro, que une Nuevos Ministerios con las terminales del aeropuerto de Barajas y tiene parada en el recinto ferial (estación Feria de Madrid). Desde el centro de Madrid, la mayoría de los visitantes hace transbordo a la Línea 8 en Nuevos Ministerios. También hay taxis en las entradas de la feria, e IFEMA dispone de aparcamientos propios.
   - q: ¿Cuánto tiempo conviene dedicar a FITUR?
     a: Al visitante del fin de semana abierto al público le basta una jornada completa para ver lo más destacado si se centra en dos o tres zonas. Los profesionales, en cambio, suelen pasar varios días en la feria, ya que organizan su tiempo en torno a reuniones concertadas.
   - q: ¿Qué se puede hacer cerca de IFEMA al terminar la feria?
@@ -39,7 +39,7 @@ Cada mitad tiene su propio aspecto y su propio ambiente:
 
 ## Cómo llegar a IFEMA en la Línea 8
 
-IFEMA está en el Campo de las Naciones, al nordeste de Madrid, a pocos minutos del aeropuerto Adolfo Suárez Madrid-Barajas. El acceso más cómodo es la Línea 8 del Metro, que va desde Nuevos Ministerios, en pleno distrito financiero, hasta las terminales del aeropuerto, con parada en el recinto ferial a mitad de recorrido.
+IFEMA está en el Campo de las Naciones, al nordeste de Madrid, a pocos minutos del aeropuerto Adolfo Suárez Madrid-Barajas. El acceso más cómodo es la Línea 8 del Metro, que va desde Nuevos Ministerios, en pleno distrito financiero, hasta las terminales del aeropuerto, con parada en el recinto ferial (estación Feria de Madrid) a mitad de recorrido.
 
 Gracias a ello, FITUR resulta especialmente accesible para el visitante internacional: basta con aterrizar y recorrer unas pocas paradas de Metro para plantarse en los pabellones sin atravesar el centro. Desde el centro de Madrid, la mayoría hace transbordo a la Línea 8 en Nuevos Ministerios.
 

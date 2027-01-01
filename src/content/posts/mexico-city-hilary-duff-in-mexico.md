@@ -45,10 +45,10 @@ faq:
   - q: What is the weather like in Mexico City in February?
     a: February is the dry season. Days are often warm and sunny, but nights at 2,240m can drop to around 8–10°C (46–50°F), so most fans bring a light jacket for the queue outside.
   - q: What else is near the venue?
-    a: Palacio de los Deportes shares the Magdalena Mixhuca complex with the Autódromo Hermanos Rodríguez, home of the Mexican Grand Prix, and the open-air Foro Sol. Most visitors stay in Roma, Condesa or the Centro Histórico and eat there before the show.
+    a: Palacio de los Deportes shares the Magdalena Mixhuca complex with the Autódromo Hermanos Rodríguez, home of the Mexican Grand Prix, and the open-air Estadio GNP Seguros, long known as Foro Sol. Most visitors stay in Roma, Condesa or the Centro Histórico and eat there before the show.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Two nights under a copper dome
@@ -75,7 +75,7 @@ Locals rarely say the full name. To most of the city this is the *Domo de Cobre*
 
 The design team included Félix Candela, the Spanish-born architect famous for thin concrete shells across Mexico City. Inside, the roof spreads overhead without a forest of columns. That openness is why the dome became one of the capital's main concert arenas once the Olympic basketball was over.
 
-It sits inside the Ciudad Deportiva Magdalena Mixhuca, a large sports complex in the Iztacalco borough. The Autódromo Hermanos Rodríguez, home of the Mexican Grand Prix, is its neighbour. So is the Foro Sol, the open-air venue where the biggest stadium tours play.
+It sits inside the Ciudad Deportiva Magdalena Mixhuca, a large sports complex in the Iztacalco borough. The Autódromo Hermanos Rodríguez, home of the Mexican Grand Prix, is its neighbour. So is Estadio GNP Seguros, the former Foro Sol, the open-air venue where the biggest stadium tours play.
 
 ## Getting to Magdalena Mixhuca
 

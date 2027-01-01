@@ -45,14 +45,14 @@ faq:
   - q: How long should I spend at the park?
     a: Budget a half-day to hit the Liberty Bell, Independence Hall, and Congress Hall. A full day lets you add Franklin Court. The Second Bank portrait gallery is closed for the season, and no reopening date has been announced.
   - q: What's the nearest subway stop?
-    a: SEPTA's Market-Frankford Line stops at 5th Street/Independence Hall, right at the edge of the park.
+    a: SEPTA's Market-Frankford Line (the L) stops at 5th Street/Independence Hall, right at the edge of the park.
   - q: When is it least crowded?
     a: Weekday mornings right at opening, and winter months generally, see far fewer visitors than summer weekends or the days around July 4th.
   - q: Is the National Constitution Center part of the park?
     a: No, it's a separate nonprofit institution across the mall, but it's an easy add-on and gives useful context before or after visiting Independence Hall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 You step off Market Street and the modern city just falls away. Cobblestones replace asphalt, brick rowhouses with shuttered windows line up in neat Georgian rows, and ahead of you rises a plain red-brick tower with a white steeple, Independence Hall, looking almost too small for what happened inside it.
@@ -67,7 +67,7 @@ You're tracing the actual ground where delegates argued through the summer of 17
 
 ## Getting there
 
-The park sits between 2nd and 6th Streets, bordered by Walnut and Race. SEPTA's Market-Frankford Line stops at 5th Street/Independence Hall, dropping you right at the visitor center's doorstep.
+The park sits between 2nd and 6th Streets, bordered by Walnut and Race. SEPTA's Market-Frankford Line (the L) stops at 5th Street/Independence Hall, dropping you right at the visitor center's doorstep.
 
 If you're driving, parking garages line 2nd and 3rd Streets. Street parking in Old City is scarce and metered. Amtrak travelers can walk from 30th Street Station in about 25 minutes, or grab a short cab ride.
 

@@ -53,7 +53,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: seoul-london-bagel-museum
   - label: Namdaemun Market, palace walls and Namsan views
-    intro: Browse Namdaemun Market in the morning, then walk to Deoksugung Palace for an afternoon along the stone wall path and around the palace grounds. In the evening, take in the view from N Seoul Tower before heading to Gangnam for cocktails at Zest.
+    intro: Browse Namdaemun Market in the morning, then walk to Deoksugung Palace for an afternoon along the stone wall path and around the palace grounds. In the evening, head up Namsan for a view over the city before going to Gangnam for cocktails at Zest.
     stops:
       - slug: seoul-namdaemun-market
         slot: morning
@@ -73,7 +73,7 @@ itinerary:
           transit: true
       - slug: seoul-n-seoul-tower
         slot: evening
-        why: After the palace, ride the cable car or take the trail up Namsan for an evening view over Seoul. Weekday evenings tend to be quieter than weekends.
+        why: After the palace, ride the cable car or take the trail up Namsan for an evening view over Seoul. N Seoul Tower’s observation deck is closed for renovation from January through March 2027, though the cable car still runs and the cafés on its lower floors stay open. Weekday evenings tend to be quieter than weekends.
         dwellMin: 75
         walkToNext:
           km: 7.1

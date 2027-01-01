@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-a-perfect-circle-auckland
-srcHash: '5cac5b273c94'
+srcHash: '8e7db76307d7'
 title: A Perfect Circle奥克兰演唱会：日期、门票与场馆（奥克兰）
 description: A Perfect Circle奥克兰站的演出日期为2026年12月13日（星期日），地点为奥克兰Quay Park的Spark Arena，暖场乐队为Puscifer。
 quickAnswer: A Perfect Circle奥克兰站的演出日期为2026年12月13日（星期日），地点为奥克兰Quay Park的Spark Arena，暖场乐队为Puscifer。场馆位于市中心，从布里托马特（Britomart）往东步行不远即到，因此大多数乐迷选择乘火车、坐公交或步行前往，开车的人不多。
@@ -11,7 +11,7 @@ faq:
   - q: 暖场乐队是谁？
     a: 暖场乐队为Puscifer。这支乐队的主唱同样是梅纳德·詹姆斯·基南，所以两场演出他都会登台。
   - q: 乘公共交通怎么去Spark Arena？
-    a: 从布里托马特交通中心（怀特玛塔站／Waitematā Station）沿Quay Street往东步行约10–15分钟即到；The Strand站则紧邻场馆东侧。乘车可使用AT HOP卡或非接触式银行卡付费。
+    a: 从布里托马特交通中心（怀特玛塔站／Waitematā Station）沿Quay Street往东步行约10–15分钟即到。乘车可使用AT HOP卡或非接触式银行卡付费。
   - q: 门票在哪里购买？
     a: Spark Arena官网列有场馆的活动信息，并附有授权售票方的链接。从非官方转售渠道购买的门票可能无效。
   - q: 可以用手机拍摄演出吗？
@@ -35,7 +35,7 @@ Spark Arena坐落于Quay Park的Mahuhu Crescent，处在市中心滨水区和帕
 场馆周边有这些地方：
 
 - **布里托马特交通中心**（Britomart Transport Centre，即怀特玛塔站／Waitematā Station）：沿Quay Street往西步行约10–15分钟
-- **The Strand站**：规模较小的火车站，就在场馆东侧
+- **The Strand站**：开往汉密尔顿和惠灵顿的长途列车车站，就在场馆东侧，市内列车平时不停
 - **高架桥港（Viaduct Harbour）和布里托马特一带的小巷**：观众开场前通常在这里吃饭喝酒
 - **帕内尔路（Parnell Road）**：沿坡往东南走，咖啡馆和餐厅林立
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monterrey-tecate-pa-l-norte-2027
-srcHash: '2bbabfea2848'
+srcHash: '7de947228dfb'
 title: 'Tecate Pa''l Norte 2027: fechas, entradas y sede (Monterrey)'
 description: Tecate Pa'l Norte 2027 reúne tres días de música en Monterrey, del 26 al 28 de marzo de 2027. Su sede es el Parque Fundidora, la antigua siderúrgica convertida en parque al este del centro de la ciudad.
 quickAnswer: Tecate Pa'l Norte 2027 reúne tres días de música en Monterrey, del 26 al 28 de marzo de 2027. Su sede es el Parque Fundidora, la antigua siderúrgica convertida en parque al este del centro de la ciudad. La empresa organizadora, OCESA, publica las entradas y el programa en ticketmaster.com.mx. En el cartel del día inaugural figura el grupo de K-pop RIIZE.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Quién actúa en Pa'l Norte 2027?
     a: El grupo de K-pop RIIZE está anunciado para el día inaugural, el viernes 26 de marzo, y es el único representante del género en el festival. El cartel completo y los horarios de cada escenario aparecen en la página oficial de Ticketmaster.
   - q: ¿Cómo se llega al Parque Fundidora durante el festival?
-    a: La mayoría del público toma la Línea 1 de Metrorrey hasta las estaciones Parque Fundidora o Y Griega, ambas junto al parque. Otros recurren a aplicaciones de transporte y se encuentran con el conductor a unas cuadras de los accesos, o bien llegan a pie desde la Macroplaza por el Paseo Santa Lucía.
+    a: La mayoría del público toma la Línea 1 de Metrorrey hasta las estaciones Arena Monterrey (antes Parque Fundidora) o Y Griega, ambas junto al parque. Otros recurren a aplicaciones de transporte y se encuentran con el conductor a unas cuadras de los accesos, o bien llegan a pie desde la Macroplaza por el Paseo Santa Lucía.
   - q: ¿Dónde alojarse para Pa'l Norte?
     a: Los visitantes suelen hospedarse en el Barrio Antiguo o en el Centro, dos zonas cercanas a la Línea 1 del metro y al paseo fluvial. San Pedro Garza García es más tranquilo y exclusivo, aunque el trayecto hasta el parque resulta más largo.
 ---
@@ -52,7 +52,7 @@ En un evento de esta magnitud, la reventa es un riesgo conocido. Los aficionados
 
 ## Cómo moverse entre el público de Pa'l Norte
 
-Lo más complicado de la jornada es entrar al recinto. Casi todo el público prescinde del coche y toma la Línea 1 de Metrorrey, que tiene dos estaciones junto al parque: **Parque Fundidora** y **Y Griega**. Tras el último concierto, los trenes van abarrotados; muchos esperan sobre el césped a que pase la primera oleada o caminan hasta la siguiente estación para subir allí.
+Lo más complicado de la jornada es entrar al recinto. Casi todo el público prescinde del coche y toma la Línea 1 de Metrorrey, que tiene dos estaciones junto al parque: **Arena Monterrey** y **Y Griega**. Tras el último concierto, los trenes van abarrotados; muchos esperan sobre el césped a que pase la primera oleada o caminan hasta la siguiente estación para subir allí.
 
 La otra opción habitual son las aplicaciones de transporte. Como los conductores suelen evitar los accesos a la hora del cierre, los grupos acostumbran a fijar un punto de recogida a unas cuadras del parque. Algunos asistentes llegan a pie desde la Macroplaza por el Paseo Santa Lucía: un recorrido recto y llano junto al agua, aunque largo.
 

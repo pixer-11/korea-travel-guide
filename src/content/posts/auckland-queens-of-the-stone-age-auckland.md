@@ -32,7 +32,7 @@ faq:
   - q: When and where do Queens of the Stone Age play in Auckland?
     a: The show is on Sunday, December 20, 2026, at Spark Arena on Mahuhu Crescent in Parnell, on the eastern edge of the CBD.
   - q: How do I get to Spark Arena by public transport?
-    a: Take a train or a city bus to the Britomart hub, then walk about 10 minutes east along Quay Street or Beach Road. The Strand station is closer, on the Parnell side. Sunday services run less often than on weekdays.
+    a: Take a train or a city bus to the Britomart hub, then walk about 10 minutes east along Quay Street or Beach Road. Sunday services run less often than on weekdays.
   - q: Where is the best area to stay for the concert?
     a: The CBD, Britomart and Parnell are all within walking distance of the arena, so you can walk back after the encore.
   - q: What is the seating like at Spark Arena?
@@ -67,7 +67,7 @@ Concourses ring the bowl behind the seating, with bars and food counters along t
 
 ## Getting to Mahuhu Crescent and back
 
-Most people come on foot from downtown. From the Britomart transport hub at the bottom of Queen Street, the walk east along Quay Street or Beach Road takes about 10 minutes and is flat the whole way. The Strand station is closer still, on the Parnell side.
+Most people come on foot from downtown. From the Britomart transport hub at the bottom of Queen Street, the walk east along Quay Street or Beach Road takes about 10 minutes and is flat the whole way. The Strand station, on the Parnell side, is closer still, but it serves long-distance trains to Hamilton and Wellington, not the local lines.
 
 - **Train:** East West and South City line trains stop at Waitematā (Britomart) station. On a Sunday night, services run less often than on weekdays.
 - **Bus:** many city routes finish at or near Britomart.

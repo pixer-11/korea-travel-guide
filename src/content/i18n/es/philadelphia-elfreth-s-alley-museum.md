@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philadelphia-elfreth-s-alley-museum
-srcHash: 'f072f7441e60'
+srcHash: 'ab82c21967b5'
 title: 'Elfreth''s Alley Museum: guía de viaje de Filadelfia (4.6★)'
 description: En el número 126 de Elfreth's Alley, en el barrio de Old City de Filadelfia, se encuentra el Elfreth's Alley Museum. Ocupa una casa de este estrecho callejón empedrado, considerado una de las calles residenciales habitadas sin interrupción más antiguas de Estados Unidos. Con una valoración de 4.6★ (4,608 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el número 126 de Elfreth's Alley, en el barrio de Old City de Filadelfia, se encuentra el Elfreth's Alley Museum. Ocupa una casa de este estrecho callejón empedrado, considerado una de las calles residenciales habitadas sin interrupción más antiguas de Estados Unidos. Al tratarse de una vía pública, el callejón puede recorrerse cualquier día. La casa museo, en cambio, abre de abril a noviembre (reabre el 2 de abril de 2027), de viernes a domingo, de 12:00 a 4:00 PM, así que conviene organizar la visita en función de ese horario.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué días abre el Elfreth's Alley Museum?
     a: De abril a noviembre, la casa museo, en el número 126 de Elfreth's Alley, abre los viernes, sábados y domingos de 12:00 a 4:00 PM (reabre el 2 de abril de 2027). Cierra de lunes a jueves y durante el invierno. El callejón, en cambio, es una vía pública, así que puede recorrerlo cualquier día.
   - q: ¿Cómo se llega a Elfreth's Alley en transporte público?
-    a: Tome la línea Market-Frankford de SEPTA hasta la estación 2nd Street. Desde allí, camine unas tres manzanas hacia el norte por 2nd Street hasta pasar Arch Street. El callejón sale de 2nd Street hacia el este, en dirección a Front Street.
+    a: Tome la línea Market-Frankford (L) de SEPTA hasta la estación 2nd Street. Desde allí, camine unas tres manzanas hacia el norte por 2nd Street hasta pasar Arch Street. El callejón sale de 2nd Street hacia el este, en dirección a Front Street.
   - q: ¿Cuánto tiempo se necesita para visitar Elfreth's Alley?
     a: Entre 30 y 45 minutos bastan para ver la casa museo y pasear sin prisa por el callejón. La mayoría de los visitantes lo combina con la cercana Betsy Ross House y con Christ Church para pasar media jornada en Old City.
   - q: ¿Se puede entrar en las casas de Elfreth's Alley?
@@ -32,7 +32,7 @@ El personal y los voluntarios ofrecen visitas guiadas sobre la historia del call
 
 ## Cómo llegar a Old City
 
-Lo más sencillo es tomar la línea Market-Frankford de SEPTA hasta la **estación 2nd Street**. Desde Market Street, camine unas tres manzanas hacia el norte por 2nd Street. Justo después de cruzar Arch Street verá a la derecha la entrada del callejón. Como las calles de Old City forman una cuadrícula compacta, desde Independence Hall se llega en unos 10 a 15 minutos a pie en dirección este.
+Lo más sencillo es tomar la línea Market-Frankford (L) de SEPTA hasta la **estación 2nd Street**. Desde Market Street, camine unas tres manzanas hacia el norte por 2nd Street. Justo después de cruzar Arch Street verá a la derecha la entrada del callejón. Como las calles de Old City forman una cuadrícula compacta, desde Independence Hall se llega en unos 10 a 15 minutos a pie en dirección este.
 
 En coche resulta más complicado. En Old City el aparcamiento en la calle es de pago con parquímetro y los fines de semana escasea, por lo que es más cómodo dejar el coche en uno de los aparcamientos públicos de la zona de Front y Market. Al este de Front Street pasa la Interstate 95, cuyo tráfico se oye en el extremo del callejón más próximo al río.
 

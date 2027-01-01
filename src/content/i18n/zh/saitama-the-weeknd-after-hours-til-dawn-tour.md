@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: saitama-the-weeknd-after-hours-til-dawn-tour
-srcHash: 'fff40f7e3e0a'
-title: The Weeknd：After Hours Til Dawn 巡演：日期、门票与场馆（埼冈）
-description: The Weeknd 的 After Hours Til Dawn 巡演原定于2026年9月19日至20日在埼冈 Belluna Dome 举行，两晚均由 Creepy Nuts 担任开场嘉宾。
-quickAnswer: The Weeknd 的 After Hours Til Dawn 巡演原定于2026年9月19日和20日在埼冈 Belluna Dome 举行，被列为本次巡演亚洲站的收官场次，日本嘻哈组合 Creepy Nuts 两晚均担任开场嘉宾。门票通过与主办方及场馆合作的官方售票渠道发售。前往 Belluna Dome 最便捷的车站是西武球场前站和东所泽站。
+srcHash: '300e7a409151'
+title: The Weeknd：After Hours Til Dawn 巡演：日期、门票与场馆（埼玉）
+description: The Weeknd 的 After Hours Til Dawn 巡演原定于2026年9月19日至20日在埼玉 Belluna Dome 举行，两晚均由 Creepy Nuts 担任开场嘉宾。
+quickAnswer: The Weeknd 的 After Hours Til Dawn 巡演原定于2026年9月19日和20日在埼玉 Belluna Dome 举行，被列为本次巡演亚洲站的收官场次，日本嘻哈组合 Creepy Nuts 两晚均担任开场嘉宾。门票通过与主办方及场馆合作的官方售票渠道发售。前往 Belluna Dome 最便捷的车站是紧邻场馆的西武球场前站。
 faq:
   - q: 演出的确切日期和场馆是什么？
     a: 演出日期为2026年9月19日和20日，地点是埼玉县所泽市的 Belluna Dome。这两晚被列为 After Hours Til Dawn 巡演亚洲站的收官场次。
   - q: 由谁担任开场嘉宾？
-    a: 日本嘻哈组合 Creepy Nuts 被公布为埼冈两场演出的开场嘉宾，这也是本次巡演亚洲收官站宣传的一部分。
+    a: 日本嘻哈组合 Creepy Nuts 被公布为埼玉两场演出的开场嘉宾，这也是本次巡演亚洲收官站宣传的一部分。
   - q: 从东京前往 Belluna Dome 该怎么走？
     a: 可先搭乘西武池袋线到所泽站，再换乘短程支线抵达西武球场前站，该站就在体育馆旁边。
   - q: 应该在哪里购票？
@@ -20,7 +20,7 @@ faq:
 
 ## 这场演出为何意义重大
 
-两个晚上，同一座巨蛋，是整个巡演在亚洲的最后一站——而这次巡演，正是围绕过去十年最具影响力的流行与R&B曲目之一打造的。The Weeknd 把 After Hours Til Dawn 打造成了一场真正的视觉盛宴：层次丰富的舞台设计，加上一段非线性的时间旅程，带观众从《House of Balloons》一路走到《Dawn FM》，穿越他音乐生涯的各个阶段。将演出安排在埼冈举行，并邀请 Creepy Nuts 开场，让这一站显得格外具有日本本土色彩，而不只是巡演途中一个普通的停靠点。
+两个晚上，同一座巨蛋，是整个巡演在亚洲的最后一站——而这次巡演，正是围绕过去十年最具影响力的流行与R&B曲目之一打造的。The Weeknd 把 After Hours Til Dawn 打造成了一场真正的视觉盛宴：层次丰富的舞台设计，加上一段非线性的时间旅程，带观众从《House of Balloons》一路走到《Dawn FM》，穿越他音乐生涯的各个阶段。将演出安排在埼玉举行，并邀请 Creepy Nuts 开场，让这一站显得格外具有日本本土色彩，而不只是巡演途中一个普通的停靠点。
 
 Creepy Nuts 的加入远不止是象征性的开场安排。这个由说唱歌手 R-指定 和 DJ 松永 组成的组合，近年来在日本人气飙升、深入大众视野，他们的参与也表明，这场演出被当作一次文化事件来对待，而不仅仅是一场海外巡演的引进场次。
 

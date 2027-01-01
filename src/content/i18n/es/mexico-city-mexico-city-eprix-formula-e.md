@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-mexico-city-eprix-formula-e
-srcHash: '9ac8f2d51e56'
+srcHash: 'a5338f1ac8c4'
 title: 'ePrix de la Ciudad de México (Fórmula E): fechas, entradas y sede'
 description: El ePrix de la Ciudad de México, primera fecha de la temporada 2026-27 de la Fórmula E, es el 16 de enero de 2027 en el Autódromo Hermanos Rodríguez de la Ciudad de México.
 quickAnswer: El ePrix de la Ciudad de México de Fórmula E corresponde al 16 de enero de 2027. La sede es el Autódromo Hermanos Rodríguez y la carrera es la primera fecha de la temporada 2026-27. El calendario de la temporada y los enlaces para comprar entradas figuran en fiaformulae.com, el sitio oficial de la Fórmula E. La mayoría de los aficionados llega al circuito en la Línea 9 del Metro, bajándose en la estación Ciudad Deportiva o en la estación Velódromo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el ePrix de la Ciudad de México de 2027?
     a: Es el sábado 16 de enero de 2027, con inicio de la carrera a las 3:05 p. m., hora local, y es la fecha inaugural de la temporada 2026-27 de la Fórmula E, la primera con los monoplazas Gen4.
   - q: ¿Dónde se disputa el ePrix de la Ciudad de México?
-    a: En el Autódromo Hermanos Rodríguez, situado dentro de la Ciudad Deportiva Magdalena Mixhuca, en la alcaldía Iztacalco, al oriente de la Ciudad de México. El trazado de la Fórmula E atraviesa la sección del estadio conocida como Foro Sol.
+    a: En el Autódromo Hermanos Rodríguez, situado dentro de la Ciudad Deportiva Magdalena Mixhuca, en la alcaldía Iztacalco, al oriente de la Ciudad de México. El trazado de la Fórmula E atraviesa la sección del Estadio GNP Seguros, conocido durante años como Foro Sol.
   - q: ¿Cómo se llega al circuito en transporte público?
     a: La Línea 9 del Metro da servicio directo al complejo, ya que las estaciones Ciudad Deportiva y Velódromo se encuentran en sus límites. Uber y DiDi también dejan a los pasajeros en las inmediaciones.
   - q: ¿Dónde se publican las entradas y el horario de las sesiones?

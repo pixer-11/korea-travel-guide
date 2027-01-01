@@ -17,7 +17,7 @@ faq:
   - q: Where exactly is the MADRING circuit?
     a: It's built around IFEMA Madrid, the city's exhibition and convention complex in the Campo de las Naciones district, northeast of central Madrid.
   - q: How do I get to the circuit without a car?
-    a: Madrid Metro Line 8 serves IFEMA/Campo de las Naciones directly and also connects to Madrid-Barajas Airport, so the track is reachable straight from the airport without a rental car.
+    a: Madrid Metro Line 8 stops beside IFEMA at Feria de Madrid station and also connects to Madrid-Barajas Airport, so the track is reachable straight from the airport without a rental car.
   - q: Is this the same track Spain used before?
     a: No. This is a brand-new hybrid street/permanent circuit and Madrid's first F1 race in 45 years; the Spanish Grand Prix had been held at Circuit de Catalunya in Barcelona for decades.
   - q: Can I combine the race with sightseeing in Madrid?
@@ -39,6 +39,7 @@ heroImage:
 eventOffers:
   url: https://ticketsf1.madring.com/en/
 eventFactsAsked: true
+updatedDate: '2027-01-01'
 ---
 ## Why this race matters
 

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: philadelphia-independence-national-historical-park
-srcHash: '02d85821e26e'
+srcHash: 'f18a906bbd3b'
 title: 独立国立歴史公園:フィラデルフィア旅行ガイド
 description: 独立国立歴史公園は、独立記念館(Independence Hall)や自由の鐘センター(Liberty Bell Center)、アメリカ建国の歴史をたどる博物館群が集まる、フィラデルフィア旧市街(Old City)の20ブロックにわたるエリアです。4.7★(26,870件のレビュー)をもとに、訪問者の声や開館時間、訪問のコツをまとめました。
 quickAnswer: 独立国立歴史公園は、独立記念館や自由の鐘センター、アメリカ建国の歴史をたどる博物館群が集まる、フィラデルフィア旧市街の20ブロックにわたるエリアです。最低でも半日、独立記念館を見学してフランクリン・コート(Franklin Court)でゆっくり過ごしたいなら丸一日は見ておきましょう。観光バスが押し寄せる前に、開館直後か午後3時以降に訪れるのがおすすめです。
@@ -11,7 +11,7 @@ faq:
   - q: 公園にはどれくらい時間をかけるべきですか?
     a: 自由の鐘、独立記念館、コングレス・ホールを回るなら半日を見ておきましょう。丸一日あれば、フランクリン・コートにも足を延ばせます。第二合衆国銀行の肖像画ギャラリーは今シーズン休館中で、再開日はまだ発表されていません。
   - q: 最寄りの地下鉄駅はどこですか?
-    a: SEPTAのマーケット・フランクフォード線(Market-Frankford Line)が5th Street/Independence Hall駅に停車し、公園のすぐ端に着きます。
+    a: SEPTAのマーケット・フランクフォード線(Market-Frankford Line、L)が5th Street/Independence Hall駅に停車し、公園のすぐ端に着きます。
   - q: いつが最も空いていますか?
     a: 平日の開館直後、そして冬の期間全般は、夏の週末や7月4日前後に比べて訪問者がかなり少なくなります。
   - q: 国立憲法センターはこの公園に含まれますか?
@@ -30,7 +30,7 @@ faq:
 
 ## アクセス
 
-公園は2nd Streetと6th Streetの間、Walnut StreetとRace Streetに挟まれたエリアにあります。SEPTAのマーケット・フランクフォード線(Market-Frankford Line)は5th Street/Independence Hall駅に停車し、ビジターセンターの目の前に降り立てます。
+公園は2nd Streetと6th Streetの間、Walnut StreetとRace Streetに挟まれたエリアにあります。SEPTAのマーケット・フランクフォード線(Market-Frankford Line、L)は5th Street/Independence Hall駅に停車し、ビジターセンターの目の前に降り立てます。
 
 車の場合は2nd Streetと3rd Street沿いに立体駐車場が並んでいます。旧市街の路上駐車スペースは少なく、パーキングメーター制です。アムトラック(Amtrak)利用者なら30th Street Stationから徒歩約25分、あるいは短時間のタクシー移動でも到着できます。
 

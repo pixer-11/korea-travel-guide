@@ -2,7 +2,7 @@
 lang: es
 slug: seoul-3-days
 sourceHash: f24602a1fb41f129da8ef9251c3ccb10958b385c
-sourceText: e797a2c2fc86f1cafbd88349a3a83c5134f54297
+sourceText: 67ec444630b9deca85db3c6123d56dc05766f7e5
 title: 'Itinerario de 3 días por Seúl: mercados, palacios, Namsan y Mullae-dong'
 description: En tres días en Seúl, pruebe la comida del mercado de Jongno y recorra los callejones de Euljiro y el paseo junto al muro de piedra del palacio Deoksugung. Suba a Namsan al anochecer y reserve el último día para Yeouido, Yeonnam-dong y Mullae-dong.
 quickAnswer: El primer día, pruebe la comida callejera del mercado de Gwangjang y la cocina de templo de Sanchon. Visite Dongdaemun Design Plaza antes de terminar el día en Euljiro. El segundo día, camine del mercado de Namdaemun al palacio Deoksugung, suba a la Torre N Seoul en Namsan y termine con un cóctel en Zest. Tómese el tercer día con calma, con un paseo por el Parque de Yeouido, una pausa en una cafetería de Yeonnam-dong y una cena en Mullae-dong.
@@ -21,7 +21,7 @@ days:
   - label: Comida de mercado, cocina de templo y calles de Euljiro
     intro: Empiece en el callejón de comida del mercado de Gwangjang, pero deje sitio para almorzar sin prisa el menú de cocina de templo de Sanchon. Dedique la tarde a Dongdaemun Design Plaza y camine hasta Euljiro cuando empiecen a iluminarse los letreros de los bares sobre los talleres.
   - label: Mercado de Namdaemun, muros de palacio y vistas de Namsan
-    intro: Recorra el mercado de Namdaemun por la mañana y vaya a pie al palacio Deoksugung. Dedique la tarde a pasear por el recinto y junto al muro de piedra. Al anochecer, disfrute de las vistas desde la Torre N Seoul antes de ir a Gangnam a tomar un cóctel en Zest.
+    intro: Recorra el mercado de Namdaemun por la mañana y vaya a pie al palacio Deoksugung. Dedique la tarde a pasear por el recinto y junto al muro de piedra. Al anochecer, suba a Namsan para contemplar la ciudad antes de ir a Gangnam a tomar un cóctel en Zest.
   - label: Del Parque de Yeouido a los callejones de Mullae-dong
     intro: Pase la mañana junto a los estanques del Parque de Yeouido. Por la tarde, vaya a Yeonnam-dong a tomar un café entre plantas. Llegue a Mullae-dong un poco antes de su reserva para cenar en Dallas Pizza y aproveche para ver los murales de los talleres.
 whys:
@@ -31,7 +31,7 @@ whys:
   seoul-euljiro: Al anochecer, el trabajo en los talleres va llegando a su fin y se iluminan los letreros de los bares. Recorra los callejones detrás de la avenida y mire hacia los pisos superiores de los talleres metalúrgicos para encontrar bares y cafeterías de aire retro.
   seoul-namdaemun-market: Llegue temprano para recorrer los callejones de ropa y utensilios de cocina antes de que lleguen los grupos turísticos y la gente que viene a almorzar. Con dos horas y media también podrá probar la comida callejera.
   seoul-deoksugung-palace: Desde el mercado de Namdaemun se tarda 13 minutos a pie en llegar al palacio, frente al Ayuntamiento. Vea el cambio de guardia en la puerta Daehanmun y siga el muro de piedra por Deoksugung-gil.
-  seoul-n-seoul-tower: Después de visitar el palacio, suba a Namsan en teleférico o por el sendero para contemplar Seúl al anochecer. Entre semana suele haber menos gente por la noche que los fines de semana.
+  seoul-n-seoul-tower: Después de visitar el palacio, suba a Namsan en teleférico o por el sendero para contemplar Seúl al anochecer. El mirador de la Torre N Seoul está cerrado por reforma de enero a marzo de 2027, pero el teleférico sigue funcionando y los cafés de las plantas bajas permanecen abiertos. Entre semana suele haber menos gente por la noche que los fines de semana.
   seoul-zest: Al bajar de Namsan, pruebe un cóctel preparado con destilados y sodas de la casa. Reserve para una noche entre semana, cuando hay menos gente, y tómese una hora y media para disfrutarlo sin prisa.
   seoul-yeouido-park: Pase una hora y media entre estanques y praderas sin coches. Las mañanas entre semana son tranquilas, sobre todo en primavera, cuando la calle de los cerezos, detrás de la Asamblea Nacional, atrae a mucha gente a la isla los fines de semana.
   seoul-plant-cafe-seoul-yeonnam: Busque una mesa junto a la ventana, entre las plantas de esta cafetería de Yeonnam-dong que parece un invernadero. Tiene una hora para tomar un café antes de ir a Mullae-dong.

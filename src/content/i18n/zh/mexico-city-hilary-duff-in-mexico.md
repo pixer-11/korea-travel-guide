@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-hilary-duff-in-mexico
-srcHash: '70b431e780e1'
+srcHash: 'e7efb634e00a'
 title: 希拉里·达芙墨西哥演唱会：日期、门票与场馆（墨西哥城）
 description: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。
 quickAnswer: 希拉里·达芙“The Lucky Me Tour”巡演墨西哥站在墨西哥城体育宫（Palacio de los Deportes）连开两晚，日期为2027年2月12日和13日。2027年2月15日瓜达拉哈拉Auditorio Telmex加开一场。三场演出的门票、日期和场馆都列在主办方OCESA的官网ocesa.com.mx上。
@@ -15,7 +15,7 @@ faq:
   - q: 墨西哥城2月天气怎么样？
     a: 2月正值旱季，白天往往温暖晴朗。但这座城市海拔2,240米，夜间气温可降到8–10°C左右，所以大多数歌迷会带一件薄外套，在场外排队时穿。
   - q: 场馆附近还有什么？
-    a: 体育宫与罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez）和露天场馆太阳论坛（Foro Sol）同在马格达莱纳·米斯瓦卡体育城内，前者是墨西哥大奖赛的举办地。多数游客住在罗马区（Roma）、孔德萨区（Condesa）或历史中心区（Centro Histórico），演出前就在住处附近吃饭。
+    a: 体育宫与罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez）和露天场馆GNP Seguros体育场（Estadio GNP Seguros，原Foro Sol）同在马格达莱纳·米斯瓦卡体育城内，前者是墨西哥大奖赛的举办地。多数游客住在罗马区（Roma）、孔德萨区（Condesa）或历史中心区（Centro Histórico），演出前就在住处附近吃饭。
 ---
 
 ## 铜穹顶下的两个夜晚
@@ -42,7 +42,7 @@ faq:
 
 设计团队中有出生于西班牙的建筑师费利克斯·坎德拉（Félix Candela），他以遍布墨西哥城的混凝土薄壳建筑闻名。走进场内，头顶的屋盖一气铺开，看不到林立的柱子。正因为空间如此开阔，奥运篮球赛结束后，这座穹顶便成了首都最主要的演唱会场馆之一。
 
-体育宫位于伊斯塔卡尔科区（Iztacalco）的大型综合体育园区马格达莱纳·米斯瓦卡体育城（Ciudad Deportiva Magdalena Mixhuca）内。隔壁是墨西哥大奖赛的举办地罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez），露天场馆太阳论坛（Foro Sol）也在近旁，最大牌的体育场巡演都在那里开唱。
+体育宫位于伊斯塔卡尔科区（Iztacalco）的大型综合体育园区马格达莱纳·米斯瓦卡体育城（Ciudad Deportiva Magdalena Mixhuca）内。隔壁是墨西哥大奖赛的举办地罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez），露天场馆GNP Seguros体育场（原Foro Sol）也在近旁，最大牌的体育场巡演都在那里开唱。
 
 ## 前往马格达莱纳·米斯瓦卡
 

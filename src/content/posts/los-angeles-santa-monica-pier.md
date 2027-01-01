@@ -80,14 +80,14 @@ faq:
     a: No, California law exempts public piers like this one from requiring a fishing license, so you can cast a line off the end rail for free.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 You smell the pier before you see it, funnel cake and salt air, a faint tang of fish from the bait and tackle shop at the seaward end. The wooden boards give slightly under your feet, worn smooth by more than a century of foot traffic, and somewhere below, the Pacific keeps knocking against the pilings. This is Santa Monica Pier, the symbolic end of Route 66, and it has the slightly chaotic, layered feel of a place that's been added to, rebuilt, and reinvented since it first opened in 1909. The historic western terminus was at Lincoln and Olympic Boulevards.
 
 ## Why go
 
-The pier packs a lot into a small footprint: a solar-powered Ferris wheel and roller coaster at Pacific Park, a bustling arcade with the clatter of skee-ball and claw machines, a hand-carved 1922 carousel inside a Byzantine-style building, and the modest Santa Monica Pier Aquarium tucked underneath the deck, run by a local marine science group. Add fishing spots at the pier's end, buskers playing to the sunset crowd, and a view up the coastline toward the Santa Monica Mountains, and you get why this remains one of the most photographed spots in Los Angeles.
+The pier packs a lot into a small footprint: a solar-powered Ferris wheel and roller coaster at Pacific Park, a bustling arcade with the clatter of skee-ball and claw machines, a hand-carved 1922 carousel inside a Byzantine-style building, and the modest Heal the Bay Aquarium tucked underneath the deck, run by the local environmental group of that name. Add fishing spots at the pier's end, buskers playing to the sunset crowd, and a view up the coastline toward the Santa Monica Mountains, and you get why this remains one of the most photographed spots in Los Angeles.
 
 It's not subtle, and it's not quiet. This is one of the most visited attractions in the city, and it feels that way most afternoons.
 

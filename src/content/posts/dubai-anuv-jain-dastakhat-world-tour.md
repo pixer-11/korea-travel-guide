@@ -35,7 +35,7 @@ faq:
   - q: When and where is Anuv Jain's Dastakhat World Tour in Dubai?
     a: The Dubai show is on November 20, 2026, at the Dubai Millennium Amphitheatre in Expo City Dubai, in the Dubai South area.
   - q: How do I get to the Dubai Millennium Amphitheatre by Metro?
-    a: Take the Dubai Metro Red Line to Expo 2020 station, at the end of the Route 2020 branch. The line splits at Jabal Ali, so you need a train signed for Expo 2020. From the station, it's a walk across the Expo City site to the amphitheatre.
+    a: Take the Dubai Metro Red Line to Expo 2020 station, at the end of the Route 2020 branch. The line splits at National Paints station (formerly Jabal Ali), so you need a train signed for Expo 2020. From the station, it's a walk across the Expo City site to the amphitheatre.
   - q: Is the venue indoors or outdoors?
     a: It's outdoors. The amphitheatre is open-air with tiered seating. November evenings in Dubai are usually mild, and many people bring a light layer for later in the night.
   - q: Where are ticket prices listed?
@@ -44,6 +44,7 @@ faq:
     a: Al Wasl Plaza and its projection dome, the Surreal water feature and the Garden in the Sky observation tower are all on the site. There are cafés and restaurants along the main walkways too.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## One date, one open-air stage
 
@@ -73,7 +74,7 @@ The Expo grounds are built for walking: wide shaded paths, signposted plazas and
 
 Expo City sits in Dubai South, a long way from Downtown and the Marina. The Metro is the simplest way in.
 
-- **Metro:** the Red Line's Route 2020 branch ends at **Expo 2020 station**, beside the site. The line splits at Jabal Ali, so riders take a train signed for Expo 2020, not the other branch.
+- **Metro:** the Red Line's Route 2020 branch ends at **Expo 2020 station**, beside the site. The line splits at National Paints station (formerly Jabal Ali), so riders take a train signed for Expo 2020, not the other branch.
 - **Payment:** fares are paid with a Nol card, topped up at station machines or counters.
 - **Road:** taxis, Careem and Uber all serve Expo City, and the site has large car parks for drivers.
 - **After the show:** thousands of people leave at once, so the queues at taxi ranks and the station platforms build fast.

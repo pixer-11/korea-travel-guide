@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-anuv-jain-dastakhat-world-tour
-srcHash: '583f3389c4ab'
+srcHash: '3c0af349d5e4'
 title: 'Anuv Jain: Dastakhat World Tour en Dubái: fechas, entradas y recinto'
 description: El Dastakhat World Tour de Anuv Jain se anunció en Dubái para el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai.
 quickAnswer: El Dastakhat World Tour de Anuv Jain se anunció en Dubái para el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai. Era un recinto al aire libre, y la estación Expo 2020 de la Línea Roja (Red Line) del metro de Dubái daba servicio directo al lugar. Las categorías y los precios de las entradas los fijaba la ticketera oficial de la gira.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde era el concierto del Dastakhat World Tour de Anuv Jain en Dubái?
     a: La fecha anunciada para Dubái era el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai, en la zona de Dubai South.
   - q: ¿Cómo se llegaba en metro al Dubai Millennium Amphitheatre?
-    a: La Línea Roja del metro de Dubái llegaba hasta la estación Expo 2020, final del ramal Route 2020. Como la línea se bifurca en Jabal Ali, había que tomar un tren con destino Expo 2020. Desde la estación hasta el anfiteatro se atraviesa a pie el recinto de Expo City.
+    a: La Línea Roja del metro de Dubái llegaba hasta la estación Expo 2020, final del ramal Route 2020. Como la línea se bifurca en la estación National Paints (antes Jabal Ali), había que tomar un tren con destino Expo 2020. Desde la estación hasta el anfiteatro se atraviesa a pie el recinto de Expo City.
   - q: ¿El recinto era cubierto o al aire libre?
     a: Al aire libre. El anfiteatro es descubierto y tiene gradas escalonadas. En noviembre las noches de Dubái suelen ser templadas, y mucha gente llevaba una prenda ligera para las últimas horas.
   - q: ¿Dónde figuraban los precios de las entradas?
@@ -46,7 +46,7 @@ El recinto de la Expo está pensado para recorrerlo a pie, con amplios caminos a
 
 Expo City se encuentra en Dubai South, muy lejos de Downtown y de la Marina. El metro es la forma más sencilla de llegar.
 
-- **Metro:** el ramal Route 2020 de la Línea Roja termina en la **estación Expo 2020**, junto al recinto. Como la línea se bifurca en Jabal Ali, los viajeros tomaban un tren con destino Expo 2020 y no el del otro ramal.
+- **Metro:** el ramal Route 2020 de la Línea Roja termina en la **estación Expo 2020**, junto al recinto. Como la línea se bifurca en la estación National Paints (antes Jabal Ali), los viajeros tomaban un tren con destino Expo 2020 y no el del otro ramal.
 - **Pago:** los billetes se abonan con la tarjeta Nol, que se recarga en las máquinas o en las taquillas de las estaciones.
 - **Carretera:** los taxis, Careem y Uber llegan hasta Expo City, y quienes van en coche disponen de amplios aparcamientos.
 - **A la salida:** miles de personas se marchan a la vez, así que las colas crecen muy deprisa tanto en las paradas de taxi como en los andenes.

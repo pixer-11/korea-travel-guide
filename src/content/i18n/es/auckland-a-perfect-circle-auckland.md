@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-a-perfect-circle-auckland
-srcHash: '5cac5b273c94'
+srcHash: '8e7db76307d7'
 title: 'A Perfect Circle en Auckland: fechas, entradas y recinto (Auckland)'
 description: La fecha de A Perfect Circle en Auckland es el domingo 13 de diciembre de 2026, en el Spark Arena del barrio de Quay Park, con Puscifer como teloneros.
 quickAnswer: La fecha de A Perfect Circle en Auckland es el domingo 13 de diciembre de 2026, en el Spark Arena del barrio de Quay Park, con Puscifer como teloneros. El recinto queda a un corto paseo al este de Britomart, en pleno centro de la ciudad, por lo que la mayoría del público llega en tren, en autobús o a pie en lugar de en coche.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Quién abre el concierto?
     a: Los teloneros son Puscifer. Como esta banda también la lidera Maynard James Keenan, el cantante actúa en las dos partes de la noche.
   - q: ¿Cómo se llega al Spark Arena en transporte público?
-    a: El intercambiador de Britomart (Britomart Transport Centre, estación de Waitematā) está a unos 10–15 minutos a pie hacia el oeste por Quay Street, y la estación de The Strand queda justo al este del recinto. Se paga con la tarjeta AT HOP o con una tarjeta bancaria sin contacto.
+    a: El intercambiador de Britomart (Britomart Transport Centre, estación de Waitematā) está a unos 10–15 minutos a pie hacia el oeste por Quay Street. Se paga con la tarjeta AT HOP o con una tarjeta bancaria sin contacto.
   - q: ¿Dónde se venden las entradas?
     a: En la web del Spark Arena figuran sus eventos, junto con el enlace al vendedor oficial de entradas. Las que se compran en reventa no oficial pueden resultar no válidas.
   - q: ¿Se puede grabar el concierto con el móvil?
@@ -35,7 +35,7 @@ El Spark Arena se encuentra en Mahuhu Crescent, en el barrio de Quay Park, entre
 En los alrededores del recinto se encuentran:
 
 - **El intercambiador de Britomart** (Britomart Transport Centre, estación de Waitematā), a unos 10–15 minutos a pie hacia el oeste por Quay Street
-- **The Strand**, una estación de tren más pequeña situada justo al este del recinto
+- **The Strand**, la estación de los trenes de larga distancia a Hamilton y Wellington, justo al este del recinto; los trenes urbanos no suelen parar allí
 - **Viaduct Harbour y las callejuelas de Britomart**, donde el público suele comer y tomar algo antes del concierto
 - **Los cafés y restaurantes de Parnell Road**, cuesta arriba hacia el sudeste
 

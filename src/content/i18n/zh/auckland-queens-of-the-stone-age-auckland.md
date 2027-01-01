@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-queens-of-the-stone-age-auckland
-srcHash: '86c413f1bb2e'
+srcHash: '47f5cb0f93ea'
 title: 石器时代女王乐队奥克兰演唱会：日期、门票与场馆（奥克兰）
 description: 石器时代女王乐队（Queens of the Stone Age）奥克兰站演出日期为2026年12月20日（星期日）晚，地点为Spark Arena。
 quickAnswer: 石器时代女王乐队（Queens of the Stone Age）奥克兰站演出日期为2026年12月20日（星期日）晚，地点为Spark Arena。场馆位于奥克兰中央商务区东缘的帕奈尔（Parnell），地址为Mahuhu Crescent，从布里托马特（Britomart）铁路及公交枢纽步行过去约10分钟。Spark Arena官网列有场馆的全部活动，并注明每场演出的票务合作方。
@@ -9,7 +9,7 @@ faq:
   - q: 石器时代女王乐队奥克兰站的演出时间和地点是什么？
     a: 演出日期为2026年12月20日（星期日），地点为Spark Arena。场馆位于中央商务区东缘的帕奈尔，地址为Mahuhu Crescent。
   - q: 乘公共交通怎么去Spark Arena？
-    a: 乘火车或市区公交到布里托马特枢纽，下车后沿码头街（Quay Street）或Beach Road向东步行约10分钟即到。位于帕奈尔一侧的The Strand站离场馆更近。周日的班次比工作日少。
+    a: 乘火车或市区公交到布里托马特枢纽，下车后沿码头街（Quay Street）或Beach Road向东步行约10分钟即到。周日的班次比工作日少。
   - q: 看演出住在哪一带最方便？
     a: 中央商务区、布里托马特和帕奈尔离场馆都不远，返场曲结束后步行就能回住处。
   - q: Spark Arena的座位是怎样分布的？
@@ -37,7 +37,7 @@ faq:
 
 ## 往返Mahuhu Crescent
 
-大多数观众是从市中心步行过来的。布里托马特交通枢纽位于皇后街（Queen Street）尽头，从这里沿码头街或Beach Road向东走，一路平坦，约10分钟即到。帕奈尔一侧的The Strand站离场馆还要更近。
+大多数观众是从市中心步行过来的。布里托马特交通枢纽位于皇后街（Queen Street）尽头，从这里沿码头街或Beach Road向东走，一路平坦，约10分钟即到。帕奈尔一侧的The Strand站离场馆更近，但那是开往汉密尔顿和惠灵顿的长途列车车站，市内列车平时不停。
 
 - **火车：** 东西线和南城线列车停靠怀特马塔站（原布里托马特站）。周日晚间的班次比工作日少。
 - **公交：** 不少市区线路的终点站就在布里托马特或其附近。

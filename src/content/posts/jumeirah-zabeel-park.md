@@ -47,7 +47,7 @@ tags:
 quickAnswer: Zabeel Park in Dubai's Al Kifaf/Al Jafiliya district (near Max Fashion metro station, formerly Al Jafiliya) is a 117-acre green space famous for the Dubai Frame and a weekend flea market. It's open daily 8am to 10pm (11pm Friday–Sunday), and given its 4.6-star, well-visited status, weekday mornings right after opening are your best bet to dodge crowds. Budget two to three hours if you want the Frame plus a park loop.
 faq:
   - q: How do I get to Zabeel Park without a car?
-    a: Take the Dubai Metro Red Line to Max Fashion station, called Al Jafiliya until 2020; the park gates are a short walk from the exit.
+    a: Take the Dubai Metro Red Line to Max Fashion station, called Al Jafiliya until 2021; the park gates are a short walk from the exit.
   - q: What are Zabeel Park's opening hours?
     a: 8am to 10pm Monday through Thursday, and 8am to 11pm Friday through Sunday.
   - q: Is the flea market open every day?
@@ -58,7 +58,7 @@ faq:
     a: Weekday mornings right at the 8am opening, Monday through Thursday, before the after-work joggers and weekend flea-market crowds arrive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## What's actually here
 
@@ -74,7 +74,7 @@ Weekday evenings after work draw dense jogging and family crowds, especially onc
 
 ## Getting there and getting around
 
-Max Fashion metro station (Red Line), called Al Jafiliya until 2020, sits close to the park's edge, an easy walk to the gates. Multiple entrances exist around the perimeter, so confirm which gate is nearest your metro exit before you leave the station concourse.
+Max Fashion metro station (Red Line), called Al Jafiliya until 2021, sits close to the park's edge, an easy walk to the gates. Multiple entrances exist around the perimeter, so confirm which gate is nearest your metro exit before you leave the station concourse.
 
 Inside, the park is large enough that renting one of the bicycles or electric scooters available near the main entrances saves real time. Walking the full loop between the Frame, the lake, and the flea-market zone easily takes over an hour on foot alone.
 

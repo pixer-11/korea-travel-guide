@@ -41,11 +41,12 @@ faq:
   - q: Who is playing Pa'l Norte 2027?
     a: K-pop group RIIZE is billed for opening day, Friday, March 26, as the festival's only K-pop act. The full line-up and stage times are on the official Ticketmaster page.
   - q: How do people get to Parque Fundidora for the festival?
-    a: Most festival-goers take Metrorrey Line 1 to Parque Fundidora or Y Griega station, both next to the park. Others use rideshare and meet drivers a few blocks from the gates, or walk Paseo Santa Lucía from the Macroplaza.
+    a: Most festival-goers take Metrorrey Line 1 to Arena Monterrey (formerly Parque Fundidora) or Y Griega station, both next to the park. Others use rideshare and meet drivers a few blocks from the gates, or walk Paseo Santa Lucía from the Macroplaza.
   - q: Where should I stay for Pa'l Norte?
     a: Visitors usually stay in Barrio Antiguo or Centro, both close to Metro Line 1 and the riverwalk. San Pedro Garza García is quieter and more upscale, but it's a longer ride to the park.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Fifteen Years Under a Blast Furnace
@@ -82,7 +83,7 @@ Resale is a familiar risk with an event this size. Fans usually stick to the Tic
 
 ## Moving With the Pa'l Norte Crowd
 
-Getting into the grounds is the hardest part of the day. Most of the crowd skips driving and takes Metrorrey Line 1, which has two stations beside the park: **Parque Fundidora** and **Y Griega**. Trains get packed after the last set, and many people wait out the first surge on the grass, or walk a station further before boarding.
+Getting into the grounds is the hardest part of the day. Most of the crowd skips driving and takes Metrorrey Line 1, which has two stations beside the park: **Arena Monterrey**, formerly called Parque Fundidora, and **Y Griega**. Trains get packed after the last set, and many people wait out the first surge on the grass, or walk a station further before boarding.
 
 Rideshare is the other common choice. Drivers usually avoid the gates at closing time, so groups tend to agree on a pickup point a few blocks from the park. Some festival-goers walk Paseo Santa Lucía from the Macroplaza. It's a straight, flat route along the water, though it's long.
 

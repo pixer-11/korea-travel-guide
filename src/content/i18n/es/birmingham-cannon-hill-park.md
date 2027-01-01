@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-cannon-hill-park
-srcHash: '3b98047467e1'
+srcHash: 'ba6f53e1ce31'
 title: 'Cannon Hill Park: guía de viaje de Birmingham (4.6★)'
 description: En el límite entre Moseley y Edgbaston, a unos 3,2 km al sur del centro de Birmingham, se extiende Cannon Hill Park. Con una valoración de 4.6★ (11,677 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: A unos 3,2 km al sur del centro de Birmingham, en el límite entre Moseley y Edgbaston, se encuentra Cannon Hill Park. Abre todos los días de 7:30am a 8:15pm y ofrece lagos con barcas, minigolf, pistas de tenis y senderos. Si busca tranquilidad, venga entre semana de 8am a 10am o el fin de semana de 8am a 9am. Evite llegar entre las 10am y las 7pm un fin de semana soleado.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se pueden alquilar barcas en Cannon Hill Park?
     a: Sí. En el lago principal se alquilan barcas, sobre todo durante los meses de más calor. La temporada vigente y las tarifas aparecen en el quiosco de la orilla.
   - q: ¿Qué hay cerca de Cannon Hill Park?
-    a: El centro de arte MAC está dentro del propio parque, y el Centro de Naturaleza de Birmingham queda justo al lado. Al otro lado de Edgbaston Road se encuentra el estadio de Edgbaston, y tanto el barrio de Moseley como los Jardines Botánicos de Birmingham están a poca distancia.
+    a: El centro de arte MAC está dentro del propio parque, y el Birmingham Wildlife Conservation Park, un pequeño zoo que antes se llamaba Nature Centre, queda justo al lado. Al otro lado de Edgbaston Road se encuentra el estadio de Edgbaston, y tanto el barrio de Moseley como los Jardines Botánicos de Birmingham están a poca distancia.
 ---
 
 ## Lagos, praderas y la orilla del río
@@ -29,7 +29,7 @@ Esto es lo que encontrará en su interior:
 - **Pistas de tenis y una bolera de césped**
 - **Senderos** que atraviesan el bosque y recorren la ribera del Rea
 
-Dentro del recinto del parque se alza el MAC (Midlands Arts Centre), con teatro, cine, salas de exposiciones y cafetería: un buen refugio si llueve. Pegado al parque, por el lado de Pershore Road, está el Centro de Naturaleza de Birmingham (Birmingham Nature Centre).
+Dentro del recinto del parque se alza el MAC (Midlands Arts Centre), con teatro, cine, salas de exposiciones y cafetería: un buen refugio si llueve. Pegado al parque, por el lado de Pershore Road, está el Birmingham Wildlife Conservation Park, un pequeño zoo.
 
 ## Cómo llegar al lado de Edgbaston que linda con Moseley
 
@@ -52,7 +52,7 @@ Otras costumbres que conviene adoptar:
 - **Los patos:** lleve semillas o copos de avena en lugar de pan, que perjudica a las aves y ensucia el lago.
 - **Barcas y minigolf:** los precios y la temporada figuran en los quioscos, de modo que lea el cartel antes de hacer cola.
 - **Perros:** llévelos atados alrededor del lago y de las zonas de juegos, donde se concentran las aves acuáticas y los niños pequeños.
-- **Pícnics:** las praderas abiertas entre los lagos son las primeras en llenarse. Encontrará césped más tranquilo hacia el sur, en dirección al río y al centro de naturaleza.
+- **Pícnics:** las praderas abiertas entre los lagos son las primeras en llenarse. Encontrará césped más tranquilo hacia el sur, en dirección al río y al zoo.
 
 ## Cuánto tiempo dedicarle y qué hay cerca
 
@@ -63,4 +63,4 @@ En los alrededores:
 - **El estadio de Edgbaston**, justo al otro lado de la calle, sede del críquet de Warwickshire
 - **Los Jardines Botánicos de Birmingham (Birmingham Botanical Gardens)**, con invernaderos victorianos, a un breve trayecto en coche hacia el noroeste, en Edgbaston
 - **El barrio de Moseley**, cuesta arriba hacia el este por Alcester Road, con cafeterías y pubs independientes
-- **El Centro de Naturaleza de Birmingham**, puerta con puerta con el parque, un pequeño recinto amurallado con animales autóctonos y exóticos
+- **El Birmingham Wildlife Conservation Park**, puerta con puerta con el parque, un pequeño recinto amurallado con animales autóctonos y exóticos

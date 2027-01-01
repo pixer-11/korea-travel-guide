@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monterrey-paseo-santa-lucia
-srcHash: 'ddec3cb52c1b'
+srcHash: 'b7872e511984'
 title: 'Paseo Santa Lucía: guía de viaje de Monterrey (4.8★)'
 description: 'En el Centro de Monterrey, el Paseo Santa Lucía es un río artificial de 2.5 km que une los museos de la Macroplaza con el Parque Fundidora, al oriente. Tiene 4.8★ (1,106 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el Centro de Monterrey, el Paseo Santa Lucía es un río artificial de 2.5 km que va de los museos de la Macroplaza al Parque Fundidora, hacia el oriente. Conviene ir al final de la tarde, ya sea para recorrerlo a pie o en lancha. Las lanchas operan a diario de 10am a 9:30pm. Lo mejor llega con la luz del atardecer bajo los puentes, mientras el Cerro de la Silla se recorta en el horizonte.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde empieza y dónde termina el Paseo Santa Lucía?
     a: El extremo poniente se encuentra en la calle Diego de Montemayor, en el Centro, a espaldas del Museo de Historia Mexicana de la Macroplaza. El extremo oriente llega al Parque Fundidora, cerca del Horno 3. En total, el canal mide unos 2.5 km.
   - q: ¿Cómo se llega en metro?
-    a: Para el extremo poniente, tome la Línea 2 hasta la estación Zaragoza y cruce la Macroplaza hacia el oriente hasta llegar a los museos. Para el extremo oriente, la parada más cercana es la estación Parque Fundidora de la Línea 1.
+    a: Para el extremo poniente, tome la Línea 2 hasta la estación Zaragoza y cruce la Macroplaza hacia el oriente hasta llegar a los museos. Para el extremo oriente, la parada más cercana es la estación Arena Monterrey (antes Parque Fundidora) de la Línea 1.
   - q: ¿Cuál es el horario?
     a: Según la oficina estatal de turismo, el horario es de 10am a 9:30pm todos los días de la semana.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -48,7 +48,7 @@ Lo ideal es empezar por el poniente. La dirección, en la calle Diego de Montema
 
 - **Metro:** la estación Zaragoza de la Línea 2 sale directamente a la Macroplaza; desde ahí, cruce la plaza hacia el oriente hasta los museos.
 - **A pie desde el Barrio Antiguo:** las calles empedradas del casco antiguo quedan justo al sur, a pocos minutos.
-- **Desde el otro extremo:** si prefiere hacer el recorrido al revés, la estación Parque Fundidora de la Línea 1 lo deja cerca del final oriente.
+- **Desde el otro extremo:** si prefiere hacer el recorrido al revés, la estación Arena Monterrey de la Línea 1 lo deja cerca del final oriente.
 
 A paso tranquilo, recorrer todo el canal lleva entre 40 minutos y una hora, sin contar paradas. Si quiere visitar un museo en alguno de los extremos, reserve de dos a tres horas.
 

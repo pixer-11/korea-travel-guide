@@ -42,18 +42,12 @@ place:
 tags:
   - monterrey
   - top attraction
-quickAnswer: >-
-  Fundidora Park (Parque Fundidora) is a large public park on the grounds of
-  Monterrey's old steel foundry in the Obrera neighbourhood, open daily from
-  6:00 AM to 10:00 PM. Plan at least half a day: walk the trails among the
-  preserved furnaces, go up Horno3 for views of Cerro de la Silla, and arrive on
-  foot along the Paseo Santa Lucía riverwalk or by Metro Line 1 to Parque
-  Fundidora station.
+quickAnswer: 'Fundidora Park (Parque Fundidora) is a large public park on the grounds of Monterrey''s old steel foundry in the Obrera neighbourhood, open daily from 6:00 AM to 10:00 PM. Plan at least half a day: walk the trails among the preserved furnaces, go up Horno3 for views of Cerro de la Silla, and arrive on foot along the Paseo Santa Lucía riverwalk or by Metro Line 1 to Arena Monterrey station, formerly called Parque Fundidora.'
 faq:
   - q: What are Fundidora Park's opening hours?
     a: The park is open every day of the week from 6:00 AM to 10:00 PM. Attractions inside, such as Horno3 and Centro de las Artes, set their own hours, so check their official websites separately.
   - q: How do I get to Fundidora Park by Metro?
-    a: Take Metro Line 1 to Parque Fundidora station, which lets you out at the park's northern side. Y Griega station, one stop on, is also within walking distance. You can also walk about 2.5 km from the Macroplaza along the Paseo Santa Lucía riverwalk.
+    a: Take Metro Line 1 to Arena Monterrey station (formerly Parque Fundidora), which lets you out at the park's northern side. Y Griega station, one stop on, is also within walking distance. You can also walk about 2.5 km from the Macroplaza along the Paseo Santa Lucía riverwalk.
   - q: How long should I spend at Fundidora Park?
     a: Allow two to three hours for the main paths, the lake and the furnaces. Make it half a day if you add Horno3 and its summit ride, and a full day if you're also walking Paseo Santa Lucía.
   - q: When is the best time to visit Fundidora Park?
@@ -62,7 +56,7 @@ faq:
     a: Inside or beside the grounds are Horno3, the steel museum in a former blast furnace, Centro de las Artes with the Cineteca and Fototeca, Cintermex, Auditorio Citibanamex and Arena Monterrey.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A steelworks that turned into a park
@@ -111,7 +105,7 @@ Old locomotives and ore wagons are parked along the paths like sculptures. Betwe
 
 The park's address is Adolfo Prieto S/N in the Obrera neighbourhood, east of downtown. Metro is the simplest way in.
 
-Take **Metro Line 1** to **Parque Fundidora** station, which lets you out at the park's northern side. The next stop, **Y Griega**, is also within walking distance of the southern entrances.
+Take **Metro Line 1** to **Arena Monterrey** station (formerly Parque Fundidora), which lets you out at the park's northern side. The next stop, **Y Griega**, is also within walking distance of the southern entrances.
 
 Driving is possible, and the park has parking areas. On concert nights and during large events at Cintermex or Arena Monterrey, the surrounding avenues clog up. On those nights the Metro is the better choice. Ride-hailing apps work well in Monterrey and drop off at the main gates.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-korea-grand-sale
-srcHash: '0d6cf65c2c7a'
+srcHash: 'f96ed1b7d281'
 title: 'Korea Grand Sale: fechas, entradas y sede (Seúl)'
 description: Las fechas de la Korea Grand Sale 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Su sede central es Myeong-dong Noon Square, en Seúl, y en todo el país participan tiendas y comercios en línea.
 quickAnswer: Las fechas de la Korea Grand Sale 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Su sede central es Myeong-dong Noon Square, en Seúl, y en todo el país participan tiendas y comercios en línea. No hay entradas que comprar, porque se trata de una promoción turística y comercial para visitantes extranjeros organizada por el Ministerio de Cultura, Deportes y Turismo y el Comité Visit Korea. Para participar basta con comprar, comer y hacer reservas en los negocios adheridos.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué conviene llevar para aprovechar las ofertas de la Korea Grand Sale?
     a: El pasaporte. Muchas ofertas están reservadas a los visitantes extranjeros, y además es imprescindible para comprar libre de impuestos en las tiendas con el cartel «Tax Free» o «Tax Refund». En Myeong-dong se acepta tarjeta prácticamente en todas partes.
   - q: ¿Qué más hay cerca de Noon Square?
-    a: A poca distancia a pie están la catedral de Myeongdong, el establecimiento principal de los grandes almacenes Lotte (Lotte Department Store), el mercado de Namdaemun, el arroyo Cheonggyecheon y el teleférico de Namsan (Namsan Cable Car), que sube hasta la N Seoul Tower. Al caer la tarde, los puestos ambulantes de comida se alinean en las calles principales de Myeong-dong.
+    a: A poca distancia a pie están la catedral de Myeongdong, el establecimiento principal de los grandes almacenes Lotte (Lotte Department Store), el mercado de Namdaemun, el arroyo Cheonggyecheon y el teleférico de Namsan (Namsan Cable Car), que sube hasta la N Seoul Tower (su mirador está cerrado de enero a marzo de 2027). Al caer la tarde, los puestos ambulantes de comida se alinean en las calles principales de Myeong-dong.
 ---
 
 ## Unas rebajas de invierno pensadas para el visitante
@@ -57,7 +57,7 @@ Myeong-dong es un barrio compacto, y las rebajas conviven con algunos de los lug
 
 A poca distancia a pie:
 - La **catedral de Myeongdong**, iglesia neogótica de ladrillo rojo terminada en 1898, corona la colina del extremo oriental del barrio.
-- Al **teleférico de Namsan (Namsan Cable Car)** se llega por una cuesta al sur de Myeong-dong, y desde allí se sube hasta la **N Seoul Tower**.
+- Al **teleférico de Namsan (Namsan Cable Car)** se llega por una cuesta al sur de Myeong-dong, y desde allí se sube hasta la **N Seoul Tower** (su mirador está cerrado de enero a marzo de 2027).
 - El **mercado de Namdaemun**, unas manzanas al oeste, es ideal para comprar ropa de invierno más barata y probar comida callejera.
 - El **arroyo Cheonggyecheon**, justo al norte de Euljiro, suele iluminarse durante la temporada de invierno.
 

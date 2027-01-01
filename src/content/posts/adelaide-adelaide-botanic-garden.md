@@ -38,7 +38,7 @@ faq:
   - q: What are the opening hours?
     a: The gates open at 7:15am on weekdays and at 9am on weekends and public holidays, every day of the year. They close at 6:30pm from October to March and at 5:30pm from April to September.
   - q: What should I not miss?
-    a: The Bicentennial Conservatory's indoor rainforest, the 1877 Palm House, the Wollemi pine and the Santos Museum of Economic Botany, the last museum of its kind in the world.
+    a: The Bicentennial Conservatory's indoor rainforest, the 1877 Palm House, the Wollemi pine and the Museum of Economic Botany, the last museum of its kind in the world.
   - q: Can I bring a picnic?
     a: Yes. Picnics on the lawns are common, and there are cafés inside the garden too. Leave alcohol, barbecues and balls at home, because the garden doesn't allow them. Take your rubbish with you when bins are full.
 aiGenerated: true
@@ -57,7 +57,7 @@ A short walk further on, the Bicentennial Conservatory opened in 1989. Its tall,
 The garden spreads over 125 acres, and it has been growing on this site since 1855. Outside the glasshouses, look out for:
 
 - **The Wollemi pine**, a conifer known only from fossils until 1994, when a small stand was found in a canyon near Sydney
-- **The Santos Museum of Economic Botany**, an 1881 building of timber cases full of seeds, fibres and papier-mâché fungi, and the last museum of its kind in the world
+- **The Museum of Economic Botany**, an 1881 building of timber cases full of seeds, fibres and papier-mâché fungi, and the last museum of its kind in the world
 - **The International Rose Garden**, where cultivars are trialled in labelled beds
 - **The Main Lake and First Creek**, lined with Moreton Bay figs whose roots buckle the paths
 - **Statuary** along the older avenues, set among the formal beds

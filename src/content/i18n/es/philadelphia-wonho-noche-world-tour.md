@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philadelphia-wonho-noche-world-tour
-srcHash: 'cbd7bc1f6145'
+srcHash: 'e0ca95b56716'
 title: 'Gira mundial NOCHE de Wonho en Filadelfia: fecha, entradas y recinto'
 description: La gira mundial NOCHE de Wonho tiene parada en Filadelfia el miércoles 27 de enero de 2027, dentro de un recorrido por varias ciudades de Norteamérica que se extiende hasta enero de 2027.
 quickAnswer: La gira mundial NOCHE de Wonho tiene parada en Filadelfia el miércoles 27 de enero de 2027, por la noche. Es una de las fechas del recorrido del cantante por varias ciudades de Norteamérica, que se extiende hasta enero de 2027. El recinto, la hora de apertura de puertas y el plano de asientos figuran en la página de venta de entradas de la fecha de Filadelfia. Quienes asisten suelen organizarse teniendo en cuenta el frío de una noche de enero y las líneas de metro de SEPTA.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se consultan el recinto y la hora de apertura de puertas?
     a: Ambos datos aparecen en la página de venta de entradas de la fecha de Filadelfia, junto con el plano de asientos.
   - q: ¿Cómo se suele llegar a los conciertos en Filadelfia?
-    a: La mayoría de los fans utiliza SEPTA. La Broad Street Line llega hasta el complejo deportivo de South Philadelphia (estación NRG Station) y recorre North Broad Street, mientras que la Market-Frankford Line atraviesa Center City hasta Fishtown. Quienes vienen de fuera en tren llegan a 30th Street Station.
+    a: La mayoría de los fans utiliza SEPTA. La Broad Street Line (la B) llega hasta el complejo deportivo de South Philadelphia (estación NRG Station) y recorre North Broad Street, mientras que la Market-Frankford Line (la L) atraviesa Center City hasta Fishtown. Quienes vienen de fuera en tren llegan a 30th Street Station.
   - q: ¿Qué tiempo cabe esperar?
     a: A finales de enero, las máximas en Filadelfia rondan los 5 °C (40 °F) y por la noche las temperaturas bajan de cero. Los fans que esperan en una fila al aire libre suelen abrigarse con varias capas y, una vez dentro, dejan la ropa en el guardarropa del recinto.
   - q: ¿Los fans llevan bastones luminosos?

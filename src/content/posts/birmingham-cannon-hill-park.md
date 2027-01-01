@@ -60,18 +60,19 @@ tags:
   - "park"
 quickAnswer: "Cannon Hill Park sits on the Moseley and Edgbaston border in Birmingham, about two miles south of the city centre. It's open daily 7:30am–8:15pm and has lakes with boats, mini-golf, tennis and trails. Come 8am–10am on weekdays or 8am–9am at weekends to have it quiet, and don't arrive between 10am and 7pm on a sunny weekend."
 faq:
-  - q: "When is the quietest time to visit Cannon Hill Park?"
-    a: "On weekdays it's quietest 8am–10am. At weekends it's quietest 8am–9am. Weekends from 10am to 7pm are the busiest stretch, so avoid that window if you can."
-  - q: "What are Cannon Hill Park's opening hours?"
-    a: "The park is open 7:30am–8:15pm every day, Monday to Sunday."
-  - q: "How do I get to Cannon Hill Park from Birmingham city centre?"
-    a: "Take a bus south along Pershore Road for about 15–20 minutes, or cycle the Rea Valley Route (NCN 5) beside the river. The address is Russell Road, Moseley, B13 8RD."
-  - q: "Can you hire boats at Cannon Hill Park?"
-    a: "Yes. You can hire boats on the main lake, mostly in the warmer months. The current season and prices are posted at the lakeside kiosk."
-  - q: "What is near Cannon Hill Park?"
-    a: "The MAC arts centre is inside the park and Birmingham Nature Centre is next door. Edgbaston Stadium is across Edgbaston Road, and Moseley village and Birmingham Botanical Gardens are a short trip away."
+  - q: When is the quietest time to visit Cannon Hill Park?
+    a: On weekdays it's quietest 8am–10am. At weekends it's quietest 8am–9am. Weekends from 10am to 7pm are the busiest stretch, so avoid that window if you can.
+  - q: What are Cannon Hill Park's opening hours?
+    a: The park is open 7:30am–8:15pm every day, Monday to Sunday.
+  - q: How do I get to Cannon Hill Park from Birmingham city centre?
+    a: Take a bus south along Pershore Road for about 15–20 minutes, or cycle the Rea Valley Route (NCN 5) beside the river. The address is Russell Road, Moseley, B13 8RD.
+  - q: Can you hire boats at Cannon Hill Park?
+    a: Yes. You can hire boats on the main lake, mostly in the warmer months. The current season and prices are posted at the lakeside kiosk.
+  - q: What is near Cannon Hill Park?
+    a: The MAC arts centre is inside the park, and the Birmingham Wildlife Conservation Park, a small zoo once called the Nature Centre, is next door. Edgbaston Stadium is across Edgbaston Road, and Moseley village and Birmingham Botanical Gardens are a short trip away.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Lakes, lawns and the river edge
@@ -85,7 +86,7 @@ What you'll find inside:
 - **Tennis courts and a bowling green**
 - **Walking trails** through woodland and along the Rea
 
-The MAC (Midlands Arts Centre) stands inside the park grounds. It has a theatre, cinema, galleries and a café, so you have somewhere to go if it rains. Birmingham Nature Centre is right next to the park on the Pershore Road side.
+The MAC (Midlands Arts Centre) stands inside the park grounds. It has a theatre, cinema, galleries and a café, so you have somewhere to go if it rains. The Birmingham Wildlife Conservation Park, a small zoo, is right next to the park on the Pershore Road side.
 
 ## Getting to the Moseley side of Edgbaston
 
@@ -108,7 +109,7 @@ Other habits worth picking up:
 - **The ducks:** bring seeds or oats instead of bread. Bread is bad for the birds and fouls the lake.
 - **Boats and mini-golf:** prices and the season are posted at the kiosks, so read the board before you queue.
 - **Dogs:** keep them on a lead around the lake and the play areas, where the waterfowl and small children gather.
-- **Picnics:** the open lawns between the lakes fill up first. The quieter grass is further south, toward the river and the nature centre.
+- **Picnics:** the open lawns between the lakes fill up first. The quieter grass is further south, toward the river and the zoo.
 
 ## How long to stay and what's nearby
 
@@ -119,4 +120,4 @@ Close by:
 - **Edgbaston Stadium**, just across the road, home of Warwickshire cricket
 - **Birmingham Botanical Gardens**, a short drive north-west in Edgbaston, with Victorian glasshouses
 - **Moseley village**, uphill to the east along Alcester Road, for independent cafés and pubs
-- **Birmingham Nature Centre**, right next door, for native and exotic animals in a small walled site
+- **Birmingham Wildlife Conservation Park**, right next door, for native and exotic animals in a small walled site

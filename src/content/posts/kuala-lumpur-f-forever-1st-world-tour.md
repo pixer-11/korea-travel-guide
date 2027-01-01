@@ -44,7 +44,7 @@ F✦FOREVER is a genuine "supergroup" event for Mandopop and Taiwanese idol-dram
 
 ## Getting to Unifi Arena
 
-Unifi Arena (formerly Axiata Arena) sits inside the Bukit Jalil National Sports Complex in southern Kuala Lumpur, alongside Bukit Jalil National Stadium and Stadium Putra, so on concert nights the whole precinct gets busy, not just the arena gates.
+Unifi Arena (formerly Axiata Arena) sits inside the Bukit Jalil National Sports Complex in southern Kuala Lumpur, alongside Bukit Jalil National Stadium and the National Aquatic Centre, so on concert nights the whole precinct gets busy, not just the arena gates.
 
 - **By train:** Bukit Jalil LRT station (Kelana Jaya Line) is the most direct option, roughly a 10–15 minute walk to the arena via the covered link bridge.
 - **By car/ride-hailing:** There is on-site parking, though it tends to fill quickly for major concerts; Grab pickup zones are usually set up around the complex.

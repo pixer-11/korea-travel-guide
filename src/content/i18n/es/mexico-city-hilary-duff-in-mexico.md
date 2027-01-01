@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-hilary-duff-in-mexico
-srcHash: '70b431e780e1'
+srcHash: 'e7efb634e00a'
 title: 'Hilary Duff en México: fechas, entradas y recinto (Ciudad de México)'
 description: La gira The Lucky Me Tour de Hilary Duff llega a México con dos noches en el Palacio de los Deportes de Ciudad de México, el 12 y el 13 de febrero de 2027. Se suma una función en el Auditorio Telmex de Guadalajara el 15 de febrero de 2027.
 quickAnswer: La gira The Lucky Me Tour de Hilary Duff llega a México con dos noches en el Palacio de los Deportes de Ciudad de México, el 12 y el 13 de febrero de 2027. Se suma una función en el Auditorio Telmex de Guadalajara el 15 de febrero de 2027. La promotora, OCESA, publica en ocesa.com.mx las entradas, las fechas y los recintos de los tres conciertos.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Ciudad de México en febrero?
     a: Febrero corresponde a la temporada seca. Los días suelen ser cálidos y soleados, pero a 2,240 m de altitud las noches pueden bajar hasta unos 8–10 °C, por lo que la mayoría de los asistentes lleva una chamarra ligera para la fila de entrada.
   - q: ¿Qué más hay cerca del recinto?
-    a: El Palacio de los Deportes comparte el complejo de la Magdalena Mixhuca con el Autódromo Hermanos Rodríguez, sede del Gran Premio de México, y con el Foro Sol, un recinto al aire libre. La mayoría de los visitantes se aloja en la Roma, la Condesa o el Centro Histórico, y come allí antes del concierto.
+    a: El Palacio de los Deportes comparte el complejo de la Magdalena Mixhuca con el Autódromo Hermanos Rodríguez, sede del Gran Premio de México, y con el Estadio GNP Seguros, el antiguo Foro Sol, un recinto al aire libre. La mayoría de los visitantes se aloja en la Roma, la Condesa o el Centro Histórico, y come allí antes del concierto.
 ---
 
 ## Dos noches bajo una cúpula de cobre
@@ -42,7 +42,7 @@ En la ciudad casi nadie lo llama por su nombre completo. Para la mayoría es el 
 
 Entre los autores del proyecto figuraba Félix Candela, el arquitecto de origen español célebre por sus delgadas cubiertas de concreto repartidas por Ciudad de México. Desde dentro, el techo se extiende sin necesidad de un bosque de columnas. Gracias a esa amplitud, la cúpula se convirtió en uno de los principales recintos de conciertos de la capital una vez concluido el baloncesto olímpico.
 
-El Palacio se encuentra dentro de la Ciudad Deportiva Magdalena Mixhuca, un gran complejo deportivo de la alcaldía Iztacalco. Comparte vecindad con el Autódromo Hermanos Rodríguez, sede del Gran Premio de México, y con el Foro Sol, el recinto al aire libre que acoge las giras de estadio más multitudinarias.
+El Palacio se encuentra dentro de la Ciudad Deportiva Magdalena Mixhuca, un gran complejo deportivo de la alcaldía Iztacalco. Comparte vecindad con el Autódromo Hermanos Rodríguez, sede del Gran Premio de México, y con el Estadio GNP Seguros, el antiguo Foro Sol, el recinto al aire libre que acoge las giras de estadio más multitudinarias.
 
 ## Cómo llegar a la Magdalena Mixhuca
 

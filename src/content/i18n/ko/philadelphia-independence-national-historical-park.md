@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: philadelphia-independence-national-historical-park
-srcHash: '02d85821e26e'
+srcHash: 'f18a906bbd3b'
 title: '독립 국립역사공원: 필라델피아 여행 가이드'
 description: 독립 국립역사공원(Independence National Historical Park)은 독립기념관(Independence Hall), 자유의 종 센터(Liberty Bell Center)를 비롯해 미국 건국 역사를 담은 여러 박물관이 모여 있는 올드 시티 필라델피아(Old City Philadelphia)의 20블록 구역입니다. 4.7★ (리뷰 26,870개). 방문객 후기, 운영시간, 방문 팁을 소개합니다.
 quickAnswer: 독립 국립역사공원(Independence National Historical Park)은 독립기념관(Independence Hall), 자유의 종 센터(Liberty Bell Center)를 비롯해 미국 건국 역사를 담은 여러 박물관이 모여 있는 올드 시티 필라델피아(Old City Philadelphia)의 20블록 구역입니다. 최소 반나절은 잡아야 하며, 독립기념관 투어와 프랭클린 코트(Franklin Court)까지 여유롭게 둘러보려면 하루를 온전히 써야 합니다. 관광버스로 붐비는 시간을 피하려면 개장 시간에 맞춰 가거나 오후 3시 이후에 방문하세요.
@@ -11,7 +11,7 @@ faq:
   - q: 공원을 둘러보는 데 시간이 얼마나 걸리나요?
     a: 자유의 종, 독립기념관, 콩그레스 홀(Congress Hall)을 보려면 반나절 정도 잡으면 됩니다. 하루를 온전히 쓰면 프랭클린 코트(Franklin Court)까지 둘러볼 수 있습니다. 제2미국은행(Second Bank) 초상화 갤러리는 이번 시즌 휴관 중이며, 재개관 날짜는 아직 발표되지 않았습니다.
   - q: 가장 가까운 지하철역은 어디인가요?
-    a: SEPTA 마켓-프랭크퍼드 라인(Market-Frankford Line)의 5th Street/Independence Hall역이 공원 바로 옆에 있습니다.
+    a: SEPTA 마켓-프랭크퍼드 라인(Market-Frankford Line, L)의 5th Street/Independence Hall역이 공원 바로 옆에 있습니다.
   - q: 언제 가장 한산한가요?
     a: 평일 오전 개장 직후와 겨울철이 대체로 여름 주말이나 7월 4일 전후에 비해 방문객이 훨씬 적습니다.
   - q: 국립헌법센터도 공원에 포함되나요?
@@ -30,7 +30,7 @@ faq:
 
 ## 가는 방법
 
-공원은 2번가(2nd Street)와 6번가(6th Street) 사이, 월넛 스트리트(Walnut Street)와 레이스 스트리트(Race Street)를 경계로 자리하고 있습니다. SEPTA 마켓-프랭크퍼드 라인(Market-Frankford Line)의 5th Street/Independence Hall역에서 내리면 방문자 센터 바로 앞에 도착합니다.
+공원은 2번가(2nd Street)와 6번가(6th Street) 사이, 월넛 스트리트(Walnut Street)와 레이스 스트리트(Race Street)를 경계로 자리하고 있습니다. SEPTA 마켓-프랭크퍼드 라인(Market-Frankford Line, L)의 5th Street/Independence Hall역에서 내리면 방문자 센터 바로 앞에 도착합니다.
 
 운전해서 갈 경우 2번가와 3번가를 따라 주차장이 늘어서 있습니다. 올드 시티 내 노상 주차는 자리가 적고 유료 미터기가 설치되어 있습니다. 암트랙(Amtrak) 이용객이라면 30번가 역(30th Street Station)에서 약 25분 정도 걸어오거나 짧은 택시를 이용할 수 있습니다.
 

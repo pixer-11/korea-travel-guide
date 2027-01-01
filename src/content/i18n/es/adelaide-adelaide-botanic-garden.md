@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-botanic-garden
-srcHash: 'a64e985cfa2f'
+srcHash: '8eb5befdc3eb'
 title: 'Jardín Botánico de Adelaida: guía de viaje (4.7★)'
 description: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico, a pocos minutos a pie o en tranvía de Rundle Mall. Con 4.7★ (10,832 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico (Adelaide Botanic Garden), al que se llega desde Rundle Mall con un breve trayecto en tranvía o dando un paseo. Conviene reservarle entre dos y tres horas para conocer la Casa de las Palmeras, el Conservatorio del Bicentenario, el pino de Wollemi y el Museo de Botánica Económica. Abre todos los días del año, a las 7:15 entre semana y a las 9:00 los fines de semana. Cierra a las 18:30 de octubre a marzo y a las 17:30 de abril a septiembre.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Las puertas se abren todos los días del año, a las 7:15 entre semana y a las 9:00 los fines de semana y festivos. Se cierran a las 18:30 de octubre a marzo y a las 17:30 de abril a septiembre.
   - q: ¿Qué no hay que perderse?
-    a: La selva tropical cubierta del Conservatorio del Bicentenario, la Casa de las Palmeras de 1877, el pino de Wollemi y el Museo Santos de Botánica Económica, el último museo de su clase que queda en el mundo.
+    a: La selva tropical cubierta del Conservatorio del Bicentenario, la Casa de las Palmeras de 1877, el pino de Wollemi y el Museo de Botánica Económica, el último museo de su clase que queda en el mundo.
   - q: ¿Se puede llevar comida para hacer un pícnic?
     a: Sí. Es habitual comer en las praderas y, además, dentro del jardín hay cafeterías. Deje en casa las bebidas alcohólicas, las barbacoas y las pelotas, ya que el jardín no permite llevarlas. Si las papeleras están llenas, llévese su basura.
 ---
@@ -29,7 +29,7 @@ Algo más adelante se encuentra el Conservatorio del Bicentenario (Bicentennial 
 Desde 1855 el jardín crece en este mismo emplazamiento, y hoy ocupa 51 hectáreas. Fuera de los invernaderos, no deje de buscar lo siguiente:
 
 - **El pino de Wollemi**: solo se conocía esta conífera por sus fósiles hasta que, en 1994, se descubrió un pequeño grupo de ejemplares en un cañón cerca de Sídney
-- **El Museo Santos de Botánica Económica (Santos Museum of Economic Botany)**: ocupa un edificio de 1881 cuyas vitrinas de madera guardan semillas, fibras y hongos de papel maché, y es el último museo de su clase que queda en el mundo
+- **El Museo de Botánica Económica (Museum of Economic Botany)**: ocupa un edificio de 1881 cuyas vitrinas de madera guardan semillas, fibras y hongos de papel maché, y es el último museo de su clase que queda en el mundo
 - **La Rosaleda Internacional (International Rose Garden)**: en sus parterres, debidamente etiquetados, se ensayan distintas variedades de rosa
 - **El Lago Principal y el arroyo First Creek**: los bordean higueras de la bahía de Moreton, cuyas raíces levantan el pavimento de los senderos
 - **Las esculturas**: se reparten entre los parterres formales de las avenidas más antiguas

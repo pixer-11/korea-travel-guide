@@ -2,7 +2,7 @@
 lang: es
 slug: seoul-5-days
 sourceHash: 94ccf44b4b787c24faf00f64de67c5f8d08e1519
-sourceText: 2ee079984c9ddeeff0e9c470dbd5614fe05d4593
+sourceText: 81c012b687f2ffdf027da43e4557347ada78cf47
 title: 'Seúl en 5 días: mercados, palacios, Namsan y los barrios junto al río Han'
 description: Dedique cinco días a recorrer Seúl, desde los callejones del mercado de Namdaemun y el palacio Deoksugung hasta los museos de Yongsan y las vistas desde Namsan. Pasee por el Parque Forestal de Seúl, contemple el río Han desde Eungbongsan y pase el último día en Yeouido, Yeonnam-dong y Mullae-dong.
 quickAnswer: El primer día, camine desde el mercado de Namdaemun hasta Myeongdong pasando por el palacio Deoksugung y el arroyo Cheonggyecheon. El segundo, visite los museos de Yongsan y suba a Namsan al anochecer. El tercero, vaya a pie del Parque Forestal de Seúl a Eungbongsan y termine con un cóctel en Gangnam. El cuarto, recorra el mercado de Gyeongdong, coma en el de Gwangjang y visite Dongdaemun Design Plaza. Reserve el quinto para el Parque de Yeouido, una cafetería de Yeonnam-dong y una cena en Mullae-dong.
@@ -21,7 +21,7 @@ days:
   - label: A pie del mercado de Namdaemun a Myeongdong
     intro: Pase la mañana en los callejones del mercado de Namdaemun y vaya a pie al palacio Deoksugung. Por la tarde, dé un paseo corto entre los sauces del arroyo Cheonggyecheon. Al anochecer, vaya a Myeongdong, en el distrito de Jung, para comprar cosméticos y probar la comida callejera.
   - label: Museos de Yongsan y una noche en Namsan
-    intro: Empiece en el Museo Leeum de Arte, en una tranquila ladera de Itaewon, y camine hasta EID para almorzar cocina coreana halal. Pase la tarde en el Museo Nacional de Corea, junto a la estación de Ichon. Al anochecer, suba a Namsan para contemplar las vistas desde la Torre N Seoul.
+    intro: Empiece en el Museo Leeum de Arte, en una tranquila ladera de Itaewon, y camine hasta EID para almorzar cocina coreana halal. Pase la tarde en el Museo Nacional de Corea, junto a la estación de Ichon. Al anochecer, suba a Namsan para contemplar las vistas de la ciudad.
   - label: Parque Forestal de Seúl, Eungbongsan y cócteles en Gangnam
     intro: Pase la mañana entre los jardines y los caminos junto al río del Parque Forestal de Seúl. Por la tarde, suba a pie a Eungbongsan para contemplar el río Han desde el pabellón de madera. Por la noche, cruce a Gangnam para tomar un cóctel en Zest.
   - label: Hierbas, comida callejera y Dongdaemun Design Plaza
@@ -36,7 +36,7 @@ whys:
   seoul-leeum-museum-of-art: Una visita a primera hora de un día laborable le permitirá ver con calma la colección tradicional y las salas de arte contemporáneo. Dedique dos horas y media a recorrer los edificios comunicados entre sí y las esculturas al aire libre antes de almorzar en Itaewon.
   seoul-eid-halal-korean-food: Dedique una hora a almorzar en este restaurante con certificación halal cerca de la Mezquita Central de Seúl. Pruebe el bulgogi o el dak-galbi y cuente con que quizá tenga que esperar un poco para conseguir mesa.
   boryeong-national-museum-of-korea: Después de almorzar, diríjase a la estación de Ichon y dedique dos horas y media a la colección del museo. Una tarde entre semana podrá recorrer las salas con más calma que durante el fin de semana.
-  seoul-n-seoul-tower: Tras un día de museos, suba a Namsan en teleférico o por el sendero para contemplar Seúl desde lo alto al anochecer. Las noches entre semana suelen ser más tranquilas que las de los fines de semana.
+  seoul-n-seoul-tower: Tras un día de museos, suba a Namsan en teleférico o por el sendero para contemplar Seúl desde lo alto al anochecer. El mirador de la Torre N Seoul está cerrado por reforma de enero a marzo de 2027, aunque los cafés de las plantas bajas siguen abiertos. Las noches entre semana suelen ser más tranquilas que las de los fines de semana.
   seoul-seoul-forest-park: Una mañana entre semana podrá recorrer con tranquilidad el recinto de los ciervos, el jardín de mariposas y la rosaleda. Dedique dos horas y media al parque antes de salir hacia Eungbongsan.
   seoul-eungbongsan-palgakjeong-pavilion: Desde el pabellón octogonal de madera verá los puentes de Dongho y Seongsu a sus pies y Gangnam al otro lado del río Han. Una hora por la tarde basta para subir la pendiente, disfrutar de las vistas con luz de día y volver a bajar.
   seoul-zest: Al bajar de Eungbongsan, vaya a Gangnam para probar un Jeju Garibaldi preparado con hallabong, un cítrico de Jeju. Reserve una noche entre semana para disfrutar de los cócteles con calma durante una hora y media.

@@ -38,14 +38,14 @@ faq:
   - q: Can the general public attend FITUR?
     a: January 20-22 are reserved for accredited professionals. The public can attend on Saturday January 23 from 10am to 8pm and Sunday January 24 from 10am to 6pm. Each public ticket admits one person once on one day, with no re-entry.
   - q: How do I get to IFEMA Madrid for FITUR?
-    a: Take Metro Line 8. It runs between Nuevos Ministerios and the Barajas Airport terminals and stops at the fairground on the way. From central Madrid, most visitors change onto Line 8 at Nuevos Ministerios. Taxis serve the fair entrances, and IFEMA has its own car parks.
+    a: Take Metro Line 8. It runs between Nuevos Ministerios and the Barajas Airport terminals and stops at the fairground (Feria de Madrid station) on the way. From central Madrid, most visitors change onto Line 8 at Nuevos Ministerios. Taxis serve the fair entrances, and IFEMA has its own car parks.
   - q: How much time should I spend at FITUR?
     a: A public-weekend visitor can see the highlights in a full day by focusing on two or three areas. Trade attendees often spend several days at the fair, because their time is built around scheduled meetings.
   - q: What is there to do near IFEMA after the fair?
     a: Parque Juan Carlos I is right next to the fairground and has olive groves and open-air sculptures. Central Madrid is a Metro ride away, with the Prado, Retiro Park and the January sales on Gran Vía and Calle Preciados.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A world map laid out in exhibition halls
@@ -69,7 +69,7 @@ The two halves look and sound different:
 
 ## Getting to IFEMA on Line 8
 
-IFEMA is in Campo de las Naciones, in Madrid's northeast, a few minutes from Adolfo Suárez Madrid-Barajas Airport. Metro Line 8 is the easiest way in. It runs from Nuevos Ministerios, in the city's business district, out to the airport terminals, and it stops at the fairground on the way.
+IFEMA is in Campo de las Naciones, in Madrid's northeast, a few minutes from Adolfo Suárez Madrid-Barajas Airport. Metro Line 8 is the easiest way in. It runs from Nuevos Ministerios, in the city's business district, out to the airport terminals, and it stops at the fairground (Feria de Madrid station) on the way.
 
 That makes FITUR unusually easy for international visitors. You can land, take a few stops on the Metro and be at the halls without crossing the city centre. From central Madrid, most people change onto Line 8 at Nuevos Ministerios.
 

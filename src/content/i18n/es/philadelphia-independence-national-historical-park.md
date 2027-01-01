@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philadelphia-independence-national-historical-park
-srcHash: '02d85821e26e'
+srcHash: 'f18a906bbd3b'
 title: 'Independence National Historical Park: guía de viaje de Filadelfia'
 description: Independence National Historical Park es el tramo de 20 manzanas del Old City de Filadelfia que alberga Independence Hall, el Liberty Bell Center y un conjunto de museos que narran la fundación de Estados Unidos. 4.7★ (26,870 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Independence National Historical Park es el tramo de 20 manzanas del Old City de Filadelfia que alberga Independence Hall, el Liberty Bell Center y un conjunto de museos que narran la fundación de Estados Unidos. Dedícale medio día como mínimo, o un día completo si quieres recorrer Independence Hall y disfrutar con calma de Franklin Court. Llega a la apertura o después de las 3pm para evitar la avalancha de autobuses turísticos.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debería pasar en el parque?
     a: Calcula medio día para ver la Liberty Bell, Independence Hall y Congress Hall. Un día completo te permite añadir Franklin Court. La galería de retratos del Second Bank está cerrada por temporada y aún no se ha anunciado la fecha de reapertura.
   - q: ¿Cuál es la parada de metro más cercana?
-    a: La línea Market-Frankford de SEPTA para en 5th Street/Independence Hall, justo en el borde del parque.
+    a: La línea Market-Frankford (L) de SEPTA para en 5th Street/Independence Hall, justo en el borde del parque.
   - q: ¿Cuándo hay menos aglomeración?
     a: Las mañanas de días laborables justo a la apertura, y los meses de invierno en general, reciben muchos menos visitantes que los fines de semana de verano o los días alrededor del 4 de julio.
   - q: ¿El National Constitution Center forma parte del parque?
@@ -30,7 +30,7 @@ Estás recorriendo el terreno real donde los delegados debatieron durante el ver
 
 ## Cómo llegar
 
-El parque se ubica entre las calles 2nd y 6th, delimitado por Walnut y Race. La línea Market-Frankford de SEPTA para en 5th Street/Independence Hall, dejándote justo en la puerta del centro de visitantes.
+El parque se ubica entre las calles 2nd y 6th, delimitado por Walnut y Race. La línea Market-Frankford (L) de SEPTA para en 5th Street/Independence Hall, dejándote justo en la puerta del centro de visitantes.
 
 Si vas en auto, hay edificios de estacionamiento a lo largo de las calles 2nd y 3rd. En Old City hay pocos lugares para estacionar en la calle y tienen parquímetro. Los viajeros de Amtrak pueden caminar desde 30th Street Station en unos 25 minutos, o tomar un taxi corto.
 

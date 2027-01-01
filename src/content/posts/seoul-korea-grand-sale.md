@@ -40,10 +40,10 @@ faq:
   - q: What should I bring to use the Korea Grand Sale offers?
     a: Bring your passport. Many offers are for foreign visitors only, and you need it for tax-free shopping at stores with the Tax Free or Tax Refund sign. Cards are accepted almost everywhere in Myeong-dong.
   - q: What else is near the Noon Square hub?
-    a: Within walking distance you'll find Myeongdong Cathedral, Lotte Department Store's main branch, Namdaemun Market, Cheonggyecheon Stream and the Namsan Cable Car, which goes up to N Seoul Tower. In the evening, street food carts line Myeong-dong's main lanes.
+    a: Within walking distance you'll find Myeongdong Cathedral, Lotte Department Store's main branch, Namdaemun Market, Cheonggyecheon Stream and the Namsan Cable Car, which goes up to N Seoul Tower (its observation deck is closed from January through March 2027). In the evening, street food carts line Myeong-dong's main lanes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A winter sale built for visitors
@@ -85,7 +85,7 @@ Myeong-dong is compact, and the sale sits among some of central Seoul's easiest 
 
 Within walking distance:
 - **Myeongdong Cathedral**, the red-brick Gothic Revival church finished in 1898, at the top of the hill on the district's eastern edge.
-- **Namsan Cable Car**, reached by a slope south of Myeong-dong, which climbs to **N Seoul Tower**.
+- **Namsan Cable Car**, reached by a slope south of Myeong-dong, which climbs to **N Seoul Tower** (its observation deck is closed from January through March 2027).
 - **Namdaemun Market**, a few blocks west, for cheaper winter clothing and street food.
 - **Cheonggyecheon Stream**, just north of Euljiro, often lit for the winter season.
 

@@ -1,6 +1,6 @@
 ---
 title: 'David Byrne: Who Is The Sky? Tour: What to Know (Singapore)'
-description: David Byrne's "Who Is The Sky?" tour was set for The Star Theatre at The Star Performing Arts Centre on Singapore's Sentosa Gateway on August 7, 2026, with a 13-piece band of musicians, singers and dancers.
+description: David Byrne's "Who Is The Sky?" tour was set for The Star Theatre at The Star Performing Arts Centre in Buona Vista, Singapore, on August 7, 2026, with a 13-piece band of musicians, singers and dancers.
 country: Singapore
 region: Singapore
 category: event
@@ -18,10 +18,10 @@ heroImage:
 tags:
   - singapore
   - event
-quickAnswer: David Byrne's "Who Is The Sky?" tour was set for The Star Theatre at The Star Performing Arts Centre on Singapore's Sentosa Gateway on August 7, 2026, with a 13-piece band of musicians, singers and dancers. Tickets went on sale ahead of the show, and the venue sits beside VivoCity mall, with plenty around it to fill an afternoon.
+quickAnswer: David Byrne's "Who Is The Sky?" tour was set for The Star Theatre at The Star Performing Arts Centre in Buona Vista, Singapore, on August 7, 2026, with a 13-piece band of musicians, singers and dancers. Tickets went on sale ahead of the show, and the theatre sits above The Star Vista mall, next to Buona Vista MRT station.
 faq:
   - q: How do I get to The Star Theatre?
-    a: Take the MRT to HarbourFront Station (North East Line NE1 or Circle Line CC29). The theatre is a short walk through HarbourFront Centre and VivoCity mall. Parking is available nearby but can fill up on show nights.
+    a: Take the MRT to Buona Vista station (East West Line EW21 or Circle Line CC22), which is directly connected to The Star. The theatre is on the upper floors, above The Star Vista mall. The building has a car park, but it can fill up on show nights.
   - q: How much are tickets and where do I buy them?
     a: Exact pricing isn't recorded here. Ticket tiers and on-sale dates came from the David Byrne tour site and The Star Performing Arts Centre's box office, with tickets also sold through authorized resale channels.
   - q: What time should I arrive on the night?
@@ -29,12 +29,14 @@ faq:
   - q: How long is the show?
     a: Byrne's comparable theatrical tours, like American Utopia, have typically run around 100-110 minutes without an opener.
   - q: What's nearby if I want to make a night of it?
-    a: VivoCity mall sits right next to the venue with dining and shopping, and Sentosa Island's attractions (beaches, Universal Studios Singapore, the cable car) are a short ride away.
+    a: The Star Vista mall is in the same building, with dining and shopping. Holland Village, one Circle Line stop away, has more restaurants and bars.
 aiGenerated: true
 eventRecurring: false
 eventOrganizer:
   name: Live Nation Singapore
   url: https://www.livenation.sg
+eventVenue: The Star Theatre
+updatedDate: '2027-01-01'
 ---
 ## Why this show matters
 
@@ -44,13 +46,13 @@ The Singapore date followed that tradition, billed with a live ensemble of 13 mu
 
 ## The venue: The Star Theatre
 
-The concert was set for **The Star Theatre**, the main performance hall inside The Star Performing Arts Centre on Singapore's Sentosa Gateway, in the Vivo City / HarbourFront district. It's one of Singapore's larger purpose-built theatre venues, seating in the thousands, and regularly hosts touring international acts, musicals, and orchestral performances. The hall is known for tiered seating and strong sightlines, which suits a show built around choreography and stage movement rather than pure arena spectacle.
+The concert was set for **The Star Theatre**, the main performance hall inside The Star Performing Arts Centre, at 1 Vista Exchange Green in Buona Vista, part of the one-north district in western Singapore. It's one of Singapore's larger purpose-built theatre venues, seating in the thousands, and regularly hosts touring international acts, musicals, and orchestral performances. The hall is known for tiered seating and strong sightlines, which suits a show built around choreography and stage movement rather than pure arena spectacle.
 
 ## Getting there
 
-The Star Theatre sits directly above **HarbourFront MRT Station**, served by the North East Line (NE1) and the Circle Line (CC29). The venue is connected via a short walk through HarbourFront Centre and VivoCity mall, so it's easily reached without a car. Drivers can use parking at VivoCity or HarbourFront Centre, though it fills up on event nights.
+The Star Theatre is next to **Buona Vista MRT Station**, served by the East West Line (EW21) and the Circle Line (CC22). The station is directly connected to the building, so it's easily reached without a car. Drivers can use The Star's own car park, though it fills up on event nights.
 
-For taxis and ride-hail apps, HarbourFront Centre's drop-off area is the most direct point of entry. Given how busy the venue gets for concerts, security checks and bag-drop queues can add time on a full house.
+Taxis and ride-hail cars stop outside The Star Vista. Given how busy the venue gets for concerts, security checks and bag-drop queues can add time on a full house.
 
 ## What to expect from the show
 
@@ -62,6 +64,6 @@ Ticket prices, doors and seating specifics varied by ticket tier and platform. T
 
 ## How to visit like a local
 
-Singapore concertgoers at The Star Theatre tend to arrive with enough buffer to grab food at VivoCity beforehand rather than eat on-site, the mall's food court and restaurants on the lower floors are the practical, wallet-friendly option compared to venue concessions. Payment culture in Singapore is heavily cashless: tap-to-pay cards, EZ-Link, and mobile wallets like PayNow are standard for MRT fares, food stalls, and merchandise stands alike, and cash is rarely needed.
+Singapore concertgoers at The Star Theatre tend to arrive with enough buffer to grab food at The Star Vista beforehand rather than eat on-site, the mall's food court and restaurants on the lower floors are the practical, wallet-friendly option compared to venue concessions. Payment culture in Singapore is heavily cashless: tap-to-pay cards, EZ-Link, and mobile wallets like PayNow are standard for MRT fares, food stalls, and merchandise stands alike, and cash is rarely needed.
 
-Tipping is not customary in Singapore and isn't expected at the venue. Dress is casual. Singapore's tropical humidity means light clothing is far more common than concert leathers, and the theatre itself is air-conditioned, a noticeable swing from the street. The most common visitor mistake is underestimating HarbourFront MRT crowd surges right after a show ends. Locals who attend regularly often linger 15-20 minutes in VivoCity before heading to the platform, letting the first rush clear rather than fighting the crowd at the exits.
+Tipping is not customary in Singapore and isn't expected at the venue. Dress is casual. Singapore's tropical humidity means light clothing is far more common than concert leathers, and the theatre itself is air-conditioned, a noticeable swing from the street. The most common visitor mistake is underestimating the crowd surge at Buona Vista MRT right after a show ends. Locals who attend regularly often linger 15-20 minutes in The Star Vista before heading to the platform, letting the first rush clear rather than fighting the crowd at the exits.

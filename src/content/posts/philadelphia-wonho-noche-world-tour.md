@@ -38,7 +38,7 @@ faq:
   - q: Where do I find the venue and door times?
     a: They are on the ticket listing for the Philadelphia date, together with the seating map.
   - q: How do people get to concerts in Philadelphia?
-    a: Most fans take SEPTA. The Broad Street Line runs to the South Philadelphia Sports Complex (NRG Station) and along North Broad Street, and the Market-Frankford Line crosses Center City to Fishtown. Out-of-town fans arriving by train come into 30th Street Station.
+    a: Most fans take SEPTA. The Broad Street Line (signed as the B) runs to the South Philadelphia Sports Complex (NRG Station) and along North Broad Street, and the Market-Frankford Line (the L) crosses Center City to Fishtown. Out-of-town fans arriving by train come into 30th Street Station.
   - q: What should I expect from the weather?
     a: Late-January highs in Philadelphia are around 5°C (40°F), and nights fall below freezing. Fans waiting in an outdoor queue usually wear layers and use the venue's coat check once inside.
   - q: Do fans bring lightsticks?
@@ -49,7 +49,7 @@ eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.com/event/vv17FZ_4GkHLdzBq/wonho-2027-world-tour-noche
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-01'
 eventOffers:
   url: https://www.livenation.com/artist/K8vZ917Qnif/wonho-events
 ---

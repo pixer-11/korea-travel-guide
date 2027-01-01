@@ -36,7 +36,7 @@ faq:
   - q: Who is the support act?
     a: Puscifer opens the show. It's another band fronted by Maynard James Keenan, so he performs in both sets.
   - q: How do I get to Spark Arena by public transport?
-    a: Britomart Transport Centre (Waitematā Station) is about a 10–15 minute walk west along Quay Street, and The Strand station is just east of the arena. You pay with an AT HOP card or a contactless bank card.
+    a: Britomart Transport Centre (Waitematā Station) is about a 10–15 minute walk west along Quay Street. You pay with an AT HOP card or a contactless bank card.
   - q: Where are tickets sold?
     a: Spark Arena's website lists its events and links to the authorised ticket seller. Tickets from unofficial resellers can turn out to be invalid.
   - q: Can I film the show on my phone?
@@ -44,6 +44,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2027-01-01'
 ---
 ## One singer, two sets
 
@@ -62,7 +63,7 @@ Spark Arena sits on Mahuhu Crescent in Quay Park, between the downtown waterfron
 What you'll find around the arena:
 
 - **Britomart Transport Centre** (Waitematā Station), about a 10–15 minute walk west along Quay Street
-- **The Strand**, a smaller rail station just east of the arena
+- **The Strand**, the station for long-distance trains to Hamilton and Wellington, just east of the arena; local trains don't normally stop there
 - **Viaduct Harbour and Britomart's lanes**, where people usually eat and drink before the show
 - **Parnell Road's** cafés and restaurants, uphill to the south-east
 

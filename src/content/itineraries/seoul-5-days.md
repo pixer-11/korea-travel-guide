@@ -53,7 +53,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: seoul-sema-seoul-museum-of-art
   - label: Yongsan’s museums and an evening on Namsan
-    intro: Begin on a quiet slope in Itaewon at the Leeum Museum of Art, then walk to EID for a halal Korean lunch. Spend the afternoon at the National Museum of Korea near Ichon Station. In the evening, head up Namsan for the view from N Seoul Tower.
+    intro: Begin on a quiet slope in Itaewon at the Leeum Museum of Art, then walk to EID for a halal Korean lunch. Spend the afternoon at the National Museum of Korea near Ichon Station. In the evening, head up Namsan for a view over the city.
     stops:
       - slug: seoul-leeum-museum-of-art
         slot: morning
@@ -81,7 +81,7 @@ itinerary:
           transit: true
       - slug: seoul-n-seoul-tower
         slot: evening
-        why: Ride the cable car or walk up the trail on Namsan for an evening view over Seoul after your museum visits. A weeknight is usually quieter than a weekend.
+        why: Ride the cable car or walk up the trail on Namsan for an evening view over Seoul after your museum visits. N Seoul Tower’s observation deck is closed for renovation from January through March 2027, though the cafés on its lower floors stay open. A weeknight is usually quieter than a weekend.
         dwellMin: 75
         walkToNext: null
     rainSwapSlug: seoul-kurarie

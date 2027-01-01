@@ -48,7 +48,7 @@ faq:
   - q: Where does Paseo Santa Lucía start and end?
     a: The western end is on Calle Diego de Montemayor in Centro, behind the Museo de Historia Mexicana at the Macroplaza. The eastern end is at Parque Fundidora, near Horno 3. The canal is roughly 2.5 km long.
   - q: How do I get there by metro?
-    a: For the western end, take Line 2 to Zaragoza station and walk east across the Macroplaza to the museums. For the eastern end, Line 1's Parque Fundidora station is the closest stop.
+    a: For the western end, take Line 2 to Zaragoza station and walk east across the Macroplaza to the museums. For the eastern end, Line 1's Arena Monterrey station (formerly Parque Fundidora) is the closest stop.
   - q: What are the opening hours?
     a: The state tourism board gives 10am to 9:30pm, every day of the week.
   - q: How long should I spend there?
@@ -57,7 +57,7 @@ faq:
     a: November to February is the most comfortable time for walking. In the hot months, roughly May to September, start in the late afternoon or take the boat instead of walking.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A river built on a founding spring
@@ -90,7 +90,7 @@ Start at the western end. The address on Calle Diego de Montemayor puts you righ
 
 - **Metro:** Zaragoza station on Line 2 opens onto the Macroplaza; walk east across the plaza to the museums.
 - **On foot from Barrio Antiguo:** the old quarter's cobbled streets sit just south, a few minutes away.
-- **From the other end:** Parque Fundidora station on Line 1 drops you near the eastern finish, if you'd rather walk the route in reverse.
+- **From the other end:** Arena Monterrey station on Line 1 drops you near the eastern finish, if you'd rather walk the route in reverse.
 
 Allow 40 minutes to an hour to walk the full length at an easy pace. That leaves no time for stops, so budget two to three hours if you want a museum at one end.
 

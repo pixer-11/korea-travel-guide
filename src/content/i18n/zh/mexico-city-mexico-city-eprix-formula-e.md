@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-mexico-city-eprix-formula-e
-srcHash: '9ac8f2d51e56'
+srcHash: 'a5338f1ac8c4'
 title: 墨西哥城E级方程式大奖赛：日程、门票与场地（墨西哥城）
 description: 墨西哥城E级方程式大奖赛是2026-27赛季E级方程式的揭幕战，比赛日期为2027年1月16日，地点为墨西哥城的罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez）。
 quickAnswer: 墨西哥城E级方程式大奖赛是2026-27赛季E级方程式的揭幕战，比赛日期为2027年1月16日，地点为墨西哥城的罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez）。E级方程式官网fiaformulae.com刊有赛季赛历和购票链接。大多数车迷搭乘地铁9号线前往赛道，在体育城站（Ciudad Deportiva）或自行车馆站（Velódromo）下车。
@@ -9,7 +9,7 @@ faq:
   - q: 2027年墨西哥城E级方程式大奖赛是哪一天？
     a: 比赛日期为2027年1月16日（星期六），本站是2026-27赛季E级方程式的揭幕战。这一赛季也是第四代（Gen4）赛车投入使用的首个赛季。正赛发车时间为当地时间下午3点05分。
   - q: 墨西哥城E级方程式大奖赛在哪里举行？
-    a: 比赛地点为罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez），位于墨西哥城东部伊斯塔卡尔科区的马格达莱纳·米斯乌卡体育综合区（Magdalena Mixhuca）内。E级方程式的赛道布局会穿过名为Foro Sol的体育场区域。
+    a: 比赛地点为罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez），位于墨西哥城东部伊斯塔卡尔科区的马格达莱纳·米斯乌卡体育综合区（Magdalena Mixhuca）内。E级方程式的赛道布局会穿过GNP Seguros体育场（Estadio GNP Seguros，原Foro Sol）的路段。
   - q: 乘坐公共交通怎么去赛道？
     a: 地铁9号线直达体育综合区，体育城站（Ciudad Deportiva）和自行车馆站（Velódromo）都位于综合区边缘。乘坐Uber或滴滴也可以在附近下车。
   - q: 门票和赛程在哪里公布？

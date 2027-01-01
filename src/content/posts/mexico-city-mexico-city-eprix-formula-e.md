@@ -34,7 +34,7 @@ faq:
   - q: When is the 2027 Mexico City ePrix?
     a: It takes place on Saturday 16 January 2027, as the opening round of the 2026-27 Formula E season, the first season of the Gen4 cars. The race starts at 3:05pm local time.
   - q: Where is the Mexico City ePrix held?
-    a: At the Autódromo Hermanos Rodríguez, inside the Magdalena Mixhuca sports complex in Iztacalco, eastern Mexico City. The Formula E layout runs through the stadium section known as the Foro Sol.
+    a: At the Autódromo Hermanos Rodríguez, inside the Magdalena Mixhuca sports complex in Iztacalco, eastern Mexico City. The Formula E layout runs through the stadium section, Estadio GNP Seguros, long known as the Foro Sol.
   - q: How do I get to the circuit by public transport?
     a: Metro Line 9 serves the complex directly. Ciudad Deportiva and Velódromo stations both sit on its edge, and Uber and DiDi also drop off nearby.
   - q: Where are tickets and the session schedule published?
@@ -43,7 +43,7 @@ faq:
     a: 'January is dry season in Mexico City: cool mornings and bright, strong sun in the afternoon at around 2,240 metres altitude. Racegoers usually bring a hat, sunscreen and a light layer.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 eventVerifiedOn: '2026-12-27'
 eventOffers:
   url: https://www.fiaformulae.com/en/mexicocity

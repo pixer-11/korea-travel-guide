@@ -39,7 +39,7 @@ faq:
   - q: What days is Elfreth's Alley Museum open?
     a: From April to November the museum house at 126 Elfreth's Alley is open Friday, Saturday and Sunday from 12:00 to 4:00 PM (it reopens on April 2, 2027). It is closed Monday through Thursday, and over the winter. The alley itself is a public street, so you can walk it any day.
   - q: How do I get to Elfreth's Alley by public transport?
-    a: Take SEPTA's Market-Frankford Line to 2nd Street station. Walk north on 2nd Street about three blocks, past Arch Street. The alley runs east off 2nd Street toward Front Street.
+    a: Take SEPTA's Market-Frankford Line (the L) to 2nd Street station. Walk north on 2nd Street about three blocks, past Arch Street. The alley runs east off 2nd Street toward Front Street.
   - q: How long should I spend at Elfreth's Alley?
     a: Around 30 to 45 minutes covers the museum house and a slow walk along the lane. Most visitors combine it with the Betsy Ross House and Christ Church nearby for a half-day in Old City.
   - q: Can I go inside the houses on Elfreth's Alley?
@@ -65,7 +65,7 @@ Staff and volunteers run guided tours that cover the alley's history and its res
 
 ## Getting to Old City
 
-The simplest route is SEPTA's Market-Frankford Line to **2nd Street station**. From Market Street, walk north on 2nd Street for about three blocks. The alley entrance is on your right, just past Arch Street. Old City's grid is compact, so from Independence Hall it is roughly a 10 to 15 minute walk east.
+The simplest route is SEPTA's Market-Frankford Line (the L) to **2nd Street station**. From Market Street, walk north on 2nd Street for about three blocks. The alley entrance is on your right, just past Arch Street. Old City's grid is compact, so from Independence Hall it is roughly a 10 to 15 minute walk east.
 
 Driving is harder. Street parking in Old City is metered and scarce on weekends. Public garages near Front and Market are easier. Interstate 95 runs just east of Front Street, so expect some traffic noise at the river end of the alley.
 

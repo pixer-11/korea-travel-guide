@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-formula-1-spanish-grand-prix-madring
-srcHash: 'bd7ecfeb98df'
+srcHash: 'd1de5a5121df'
 title: 'Gran Premio de España de Fórmula 1 (MADRING): lo que hay que saber (Madrid)'
 description: El Gran Premio de España de Fórmula 1 (MADRING) en Madrid estaba previsto para el 11 al 13 de septiembre de 2026. El nuevo circuito MADRING en IFEMA, las fechas y el formato del fin de semana.
 quickAnswer: El Gran Premio de España de Fórmula 1 estaba fijado para el 11 al 13 de septiembre de 2026 en Madrid, en el nuevo circuito MADRING, un trazado híbrido entre callejero y permanente construido alrededor del recinto ferial de IFEMA Madrid, en el extremo noreste de la ciudad. Madrid llevaba 45 años sin acoger una carrera de Fórmula 1, y el Gran Premio estaba previsto para el domingo 13 de septiembre como decimosexta cita de la temporada. IFEMA está situado en la Línea 8 de Metro, que también da servicio al aeropuerto de Madrid-Barajas, y las zonas de la Feria de Madrid y Campo de las Naciones eran las más cercanas para alojarse.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde estaba exactamente el circuito MADRING?
     a: Se construyó alrededor de IFEMA Madrid, el recinto ferial y de convenciones de la ciudad, en el distrito de Campo de las Naciones, al noreste del centro de Madrid.
   - q: ¿Cómo se podía llegar al circuito sin coche?
-    a: La Línea 8 de Metro de Madrid da servicio directo a IFEMA/Campo de las Naciones y también conecta con el aeropuerto de Madrid-Barajas, de modo que se podía llegar al circuito directamente desde el aeropuerto sin necesidad de alquilar un coche.
+    a: La Línea 8 de Metro de Madrid para junto a IFEMA, en la estación Feria de Madrid, y también conecta con el aeropuerto de Madrid-Barajas, de modo que se podía llegar al circuito directamente desde el aeropuerto sin necesidad de alquilar un coche.
   - q: ¿Es el mismo circuito que España usaba antes?
     a: No. Se trataba de un circuito híbrido —entre callejero y permanente— completamente nuevo, y de la primera carrera de F1 en Madrid en 45 años; el Gran Premio de España se había disputado durante décadas en el Circuit de Catalunya, en Barcelona.
   - q: ¿Se podía combinar la carrera con turismo en Madrid?

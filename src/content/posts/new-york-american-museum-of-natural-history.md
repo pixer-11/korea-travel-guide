@@ -79,9 +79,9 @@ faq:
   - q: Do I need to book the planetarium show separately?
     a: Yes, the Hayden Planetarium space show is usually a separate timed ticket or add-on to general admission, and it can sell out on busy days, so book it when you buy your entry ticket.
   - q: What's nearby if I want to extend my visit?
-    a: Central Park is directly across the street, and the New-York Historical Society is about a block south for a second museum stop.
+    a: Central Park is directly across the street, and The New York Historical (the former New-York Historical Society) is about a block south for a second museum stop.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -115,4 +115,4 @@ The single biggest mistake first-timers make is heading straight for the dinosau
 
 ## Nearby to pair with your visit
 
-Central Park is right across the street, so a walk through Strawberry Fields or up to the Reservoir makes a natural bookend. The Upper West Side around Columbus Avenue has a dense run of cafés and delis for a quick lunch break if you're doing a full-day museum stint, and the New-York Historical Society sits just one block south if you want to extend the day with more exhibits.
+Central Park is right across the street, so a walk through Strawberry Fields or up to the Reservoir makes a natural bookend. The Upper West Side around Columbus Avenue has a dense run of cafés and delis for a quick lunch break if you're doing a full-day museum stint, and The New York Historical sits just one block south if you want to extend the day with more exhibits.

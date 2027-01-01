@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-santa-monica-pier
-srcHash: '99e302b6860b'
+srcHash: '14c5ba340eb9'
 title: 'Muelle de Santa Mónica: Guía de Viaje de Los Ángeles'
 description: El Muelle de Santa Mónica (Santa Monica Pier) es el final simbólico de la Ruta 66 y alberga la noria de Pacific Park, una sala de juegos, un pequeño acuario y una hilera de puestos de comida frente al mar.
 quickAnswer: El Muelle de Santa Mónica (Santa Monica Pier) es el final simbólico de la Ruta 66 y alberga la noria de Pacific Park, una sala de juegos, un pequeño acuario y una hilera de puestos de comida frente al mar. Caminar por él es gratis y los fines de semana se llena de verdad después del mediodía. Llega antes de las 11 a.m. para verlo como lo hacen los locales, en las horas tranquilas de la mañana antes de que lleguen las multitudes.
@@ -22,7 +22,7 @@ Antes de ver el muelle ya te llega el olor a pastel frito (funnel cake) y a aire
 
 ## Por qué ir
 
-El muelle concentra mucho en un espacio pequeño: una noria y una montaña rusa alimentadas por energía solar en Pacific Park, una bulliciosa sala de juegos con el traqueteo del skee-ball y las máquinas de garra, un carrusel de 1922 tallado a mano dentro de un edificio de estilo bizantino, y el modesto Acuario del Muelle de Santa Mónica (Santa Monica Pier Aquarium), ubicado bajo la plataforma y gestionado por un grupo local de ciencia marina.
+El muelle concentra mucho en un espacio pequeño: una noria y una montaña rusa alimentadas por energía solar en Pacific Park, una bulliciosa sala de juegos con el traqueteo del skee-ball y las máquinas de garra, un carrusel de 1922 tallado a mano dentro de un edificio de estilo bizantino, y el modesto Heal the Bay Aquarium, ubicado bajo la plataforma y gestionado por el grupo ecologista local del mismo nombre.
 
 Sumado a esto, hay zonas de pesca al final del muelle, músicos callejeros que tocan para el público del atardecer, y una vista de la costa hacia las Montañas de Santa Mónica; todo esto explica por qué sigue siendo uno de los lugares más fotografiados de Los Ángeles. No es un sitio sutil ni tranquilo: es una de las atracciones más visitadas de la ciudad, y la mayoría de las tardes se siente así.
 

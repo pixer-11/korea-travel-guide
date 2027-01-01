@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: monterrey-fundidora-park
-srcHash: '581ee75bcd54'
+srcHash: '336bd3ef6f1a'
 title: 'Parque Fundidora: guía de viaje por Monterrey (4.8★)'
 description: En los terrenos de la antigua fundidora de acero de Monterrey, en la colonia Obrera, se extiende el Parque Fundidora, un gran parque público que abre todos los días de 6:00 AM a 10:00 PM. Con 4.8★ (147,222 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: En los terrenos de la antigua fundidora de acero de Monterrey, en la colonia Obrera, se extiende el Parque Fundidora, un gran parque público que abre todos los días de 6:00 AM a 10:00 PM. Conviene reservarle al menos media jornada para recorrer los senderos entre los hornos conservados y subir a Horno3, desde donde se contempla el Cerro de la Silla. Puede llegar a pie por el Paseo Santa Lucía o en la Línea 1 del Metro, hasta la estación Parque Fundidora.
+quickAnswer: En los terrenos de la antigua fundidora de acero de Monterrey, en la colonia Obrera, se extiende el Parque Fundidora, un gran parque público que abre todos los días de 6:00 AM a 10:00 PM. Conviene reservarle al menos media jornada para recorrer los senderos entre los hornos conservados y subir a Horno3, desde donde se contempla el Cerro de la Silla. Puede llegar a pie por el Paseo Santa Lucía o en la Línea 1 del Metro, hasta la estación Arena Monterrey, antes llamada Parque Fundidora.
 faq:
   - q: ¿Cuál es el horario del Parque Fundidora?
     a: El parque abre todos los días de la semana de 6:00 AM a 10:00 PM. Las atracciones del interior, como Horno3 y el Centro de las Artes, tienen horarios propios, así que conviene consultar sus sitios web oficiales por separado.
   - q: ¿Cómo se llega al Parque Fundidora en Metro?
-    a: Tome la Línea 1 del Metro hasta la estación Parque Fundidora, que deja en el lado norte del parque. Desde la estación siguiente, Y Griega, también se puede llegar caminando. Otra opción es recorrer a pie los aproximadamente 2.5 km que separan la Macroplaza del parque por el Paseo Santa Lucía.
+    a: Tome la Línea 1 del Metro hasta la estación Arena Monterrey (antes Parque Fundidora), que deja en el lado norte del parque. Desde la estación siguiente, Y Griega, también se puede llegar caminando. Otra opción es recorrer a pie los aproximadamente 2.5 km que separan la Macroplaza del parque por el Paseo Santa Lucía.
   - q: ¿Cuánto tiempo hay que dedicar al Parque Fundidora?
     a: Para los senderos principales, el lago y los hornos, calcule entre dos y tres horas. Si añade Horno3 y la subida a la cima, necesitará media jornada, y si además recorre a pie el Paseo Santa Lucía, el día completo.
   - q: ¿Cuál es la mejor época para visitar el Parque Fundidora?
@@ -64,7 +64,7 @@ A lo largo de los caminos, viejas locomotoras y vagones de mineral se exhiben co
 
 El parque se encuentra en Adolfo Prieto S/N, en la colonia Obrera, al este del centro. La forma más sencilla de llegar es en Metro.
 
-Tome la **Línea 1 del Metro** hasta la estación **Parque Fundidora**, que deja en el lado norte del parque. Desde la parada siguiente, **Y Griega**, también se puede ir caminando hasta los accesos del sur.
+Tome la **Línea 1 del Metro** hasta la estación **Arena Monterrey** (antes Parque Fundidora), que deja en el lado norte del parque. Desde la parada siguiente, **Y Griega**, también se puede ir caminando hasta los accesos del sur.
 
 También es posible ir en coche, ya que el parque dispone de estacionamientos. Sin embargo, las noches de concierto y durante los grandes eventos en Cintermex o en la Arena Monterrey, las avenidas de alrededor se congestionan, y en esas ocasiones es preferible el Metro. Las aplicaciones de transporte funcionan bien en Monterrey y dejan a los pasajeros en los accesos principales.
 
