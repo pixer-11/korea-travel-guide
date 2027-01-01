@@ -30392,6 +30392,12 @@
   "reason": "event publish gate: Marathon runners on cable bridge in Mumbai",
   "at": "2026-10-18T22:49:57.242Z"
  },
+ "mumbai-yauatcha-bkc\u0001https://fastly.4sqi.net/img/general/original/5029244_67ulNreFQ5Hq8gbRDPRGngm-IbVdyGRTNu1l6VZg8Hs.jpg": {
+  "slug": "mumbai-yauatcha-bkc",
+  "verdict": "MATCH",
+  "reason": "publish gate: Bar counter with liquor shelves, representative venue interior",
+  "at": "2027-01-01T07:24:23.601Z"
+ },
  "munich-2027-world-men-s-handball-championship-opening-match\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/World_Men%27s_Handball_Championship_2023_%28DSC02027%29.jpg/3840px-World_Men%27s_Handball_Championship_2023_%28DSC02027%29.jpg": {
   "slug": "munich-2027-world-men-s-handball-championship-opening-match",
   "verdict": "MATCH",
@@ -48304,6 +48310,12 @@
   "reason": "Vishwanath Ghat entrance, Varanasi street scene",
   "reasonKo": "바라나시 비슈와나트 갓 입구",
   "at": "2026-08-03T14:41:24.925Z"
+ },
+ "venice-ca-macana-original\u0001https://fastly.4sqi.net/img/general/original/4707788_8vsLrhIen0ocNMs6D_vw9kD5w-UpIkzerkKUnu1rMRU.jpg": {
+  "slug": "venice-ca-macana-original",
+  "verdict": "MATCH",
+  "reason": "publish gate: Storefront with masks in Venice, matches mask shop venue",
+  "at": "2027-01-01T07:24:23.535Z"
  },
  "venice-doge-s-palace\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg/1920px-%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg": {
   "slug": "venice-doge-s-palace",

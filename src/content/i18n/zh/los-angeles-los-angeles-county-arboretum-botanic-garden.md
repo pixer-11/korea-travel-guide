@@ -7,7 +7,7 @@ description: 位于阿卡迪亚（Arcadia）的洛杉矶县植物园占地51公�
 quickAnswer: 位于阿卡迪亚（Arcadia）的洛杉矶县植物园占地51公顷，孔雀自由漫步其间，还有一座历史悠久的安妮女王式小屋，园内的泻湖曾是《梦幻岛》（Fantasy Island）取景地。除圣诞节当天外，植物园每天上午9点至下午5点开放，下午4点30分停止入园。周末上午10点到下午5点人潮拥挤，如果想趁人少短暂逛一逛，建议周末上午9点或工作日下午4点到达。建议预留两到三小时才能好好逛完全园。
 faq:
   - q: 如何在没有车的情况下前往植物园？
-    a: 乘坐地铁A线到阿卡迪亚站（Arcadia Station），然后换乘Arcadia Transit的Green Line巴士或Foothill Transit 187路。该站距入口约1.5英里。
+    a: 乘坐地铁A线到阿卡迪亚站（Arcadia Station），然后换乘Arcadia Transit的Green Line巴士或Foothill Transit 187路。该站距入口约2.4公里。
   - q: 应该预留多长时间游览？
     a: 如果想不慌不忙地看完安妮女王式小屋、泻湖、热带温室和鸟类保护区，两到三小时是比较现实的时间安排。
   - q: 什么时候人最少？
@@ -26,7 +26,7 @@ faq:
 
 ## 交通方式
 
-植物园位于阿卡迪亚（Arcadia）的301 N Baldwin Ave，坐落在圣盖博山脉（San Gabriel Mountains）脚下。地铁A线在阿卡迪亚站（Arcadia Station）设站，距入口约1.5英里；从这里可换乘Arcadia Transit的Green Line巴士、Foothill Transit 187路，或搭一小段网约车。
+植物园位于阿卡迪亚（Arcadia）的301 N Baldwin Ave，坐落在圣盖博山脉（San Gabriel Mountains）脚下。地铁A线在阿卡迪亚站（Arcadia Station）设站，距入口约2.4公里；从这里可换乘Arcadia Transit的Green Line巴士、Foothill Transit 187路，或搭一小段网约车。
 
 如果从洛杉矶市中心开车前往，走210号高速公路（210 Freeway）在无堵车情况下约需25分钟。园内设有停车场，但周末下午车位很快就会满。
 

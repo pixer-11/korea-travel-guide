@@ -28,7 +28,7 @@ La mansión en sí se construyó en 1914 para Henry Pittock, magnate de la mader
 
 La mansión se encuentra en 3229 NW Pittock Dr, dentro de Forest Park, en las alturas de la ciudad. No hay ninguna línea de transporte que llegue directamente hasta la puerta: la mayoría de los visitantes va en auto, y el pequeño estacionamiento del lugar se llena rápido los fines de semana.
 
-Una alternativa muy usada es estacionar cerca de Vista Bridge o de Washington Park y subir caminando por el sendero Wildwood Trail, dentro de Forest Park, tal como suelen hacerlo los habitantes de la zona. Es una auténtica caminata entre abetos de Douglas: entre 3.5 y 4 millas por trayecto desde Hoyt Arboretum, en Washington Park.
+Una alternativa muy usada es estacionar cerca de Vista Bridge o de Washington Park y subir caminando por el sendero Wildwood Trail, dentro de Forest Park, tal como suelen hacerlo los habitantes de la zona. Es una auténtica caminata entre abetos de Douglas: entre 5,6 y 6 km por trayecto desde Hoyt Arboretum, en Washington Park.
 
 ## Dentro de la mansión
 

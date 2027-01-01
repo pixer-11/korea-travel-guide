@@ -38,6 +38,12 @@ place:
   businessStatus: OPERATIONAL
   lat: -34.6037014
   lng: -58.3816048
+  busyness:
+    updated: '2027-01-01'
+    weekdayQuiet: [8, 9, 18]
+    weekdayBusy: [13, 14, 15, 16, 17]
+    weekendQuiet: [8, 9, 10, 11, 18]
+    venueId: 'ven_456876743630494f5631695241675370437670613731324a496843'
 tags:
   - buenos aires
   - top attraction

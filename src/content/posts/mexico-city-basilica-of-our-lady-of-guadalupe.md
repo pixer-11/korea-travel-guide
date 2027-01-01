@@ -30,6 +30,12 @@ place:
   lat: 19.4847584
   lng: -99.1178893
   phone: +52 55 6532 9123
+  busyness:
+    updated: '2027-01-01'
+    weekdayQuiet: [9, 17, 18]
+    weekendQuiet: [18]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16]
+    venueId: 'ven_45436f716e66706f6f477352555930357a704b306b61784a496843'
 tags:
   - mexico city
   - historic site

@@ -68,7 +68,7 @@ Las familias forman una gran parte del público dominical, así que los pasillos
 
 ## Después del mercado: el lago y alrededores
 
-El barrio es la mitad del atractivo de venir. Girard Kinney Park, antes Lake Park, tiene un lago de 6,5 acres. Cuenta con un circuito para caminar, pendientes con césped y árboles que dan sombra, así que es un buen lugar para comer lo que se acaba de comprar.
+El barrio es la mitad del atractivo de venir. Girard Kinney Park, antes Lake Park, tiene un lago de 2,6 hectáreas. Cuenta con un circuito para caminar, pendientes con césped y árboles que dan sombra, así que es un buen lugar para comer lo que se acaba de comprar.
 
 La antigua torre de control, también en Mueller, es un recordatorio claro de lo que fue este terreno. Las familias pueden caminar hasta el Thinkery, el museo infantil de Austin, que también está en Mueller. Conviene revisar su horario por separado antes de planear la visita.
 

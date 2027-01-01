@@ -36,6 +36,13 @@ place:
   businessStatus: OPERATIONAL
   lat: 52.521981399999994
   lng: 13.413305999999999
+  busyness:
+    updated: '2027-01-01'
+    weekdayQuiet: [7]
+    weekdayBusy: [12, 13, 14, 15, 16, 17, 18, 19]
+    weekendQuiet: [7, 8, 9]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_41445f424d735a6b626862526345714f357832526779624a496843'
 tags:
   - berlin
   - old quarter

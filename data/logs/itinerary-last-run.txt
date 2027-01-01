@@ -104,7 +104,6 @@ SKIP new city "Abu Dhabi" — weekly new-city cap (2/7d) reached
 SKIP new city "Almaty" — weekly new-city cap (2/7d) reached
 SKIP new city "Glasgow" — weekly new-city cap (2/7d) reached
 SKIP new city "Jakarta" — weekly new-city cap (2/7d) reached
-SKIP new city "Kolkata" — weekly new-city cap (2/7d) reached
 SKIP new city "Kuala Lumpur" — weekly new-city cap (2/7d) reached
 SKIP new city "Kyoto" — weekly new-city cap (2/7d) reached
 SKIP new city "London" — weekly new-city cap (2/7d) reached
@@ -113,6 +112,7 @@ SKIP new city "Lyon" — weekly new-city cap (2/7d) reached
 SKIP new city "Madrid" — weekly new-city cap (2/7d) reached
 SKIP new city "Milan" — weekly new-city cap (2/7d) reached
 SKIP new city "Montreal" — weekly new-city cap (2/7d) reached
+SKIP new city "Mumbai" — weekly new-city cap (2/7d) reached
 SKIP new city "Phnom Penh" — weekly new-city cap (2/7d) reached
 SKIP new city "Phuket" — weekly new-city cap (2/7d) reached
 SKIP new city "Quebec City" — weekly new-city cap (2/7d) reached

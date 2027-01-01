@@ -6,7 +6,7 @@
    "hits": 24
   },
   "historic site": {
-   "attempts": 142,
+   "attempts": 143,
    "hits": 72
   },
   "park": {
@@ -34,15 +34,15 @@
    "hits": 59
   },
   "noodles": {
-   "attempts": 82,
-   "hits": 3
+   "attempts": 83,
+   "hits": 4
   },
   "old quarter": {
-   "attempts": 161,
+   "attempts": 164,
    "hits": 62
   },
   "local market": {
-   "attempts": 149,
+   "attempts": 150,
    "hits": 46
   },
   "bookshop": {
@@ -1572,7 +1572,23 @@
   "Astana Opera": {
    "attempts": 1,
    "hits": 1
+  },
+  "snow festival": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Mardi Gras": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Nice Carnival": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Venice Carnival": {
+   "attempts": 1,
+   "hits": 1
   }
  },
- "updated": "2026-12-31T07:25:50.625Z"
+ "updated": "2027-01-01T07:24:23.626Z"
 }

@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Pocos espacios públicos concentran tanta historia estadounidense por metro cuadrado como el National Mall. Este es el corazón ceremonial de Washington DC, una larga y despejada extensión de césped que va, a grandes rasgos, desde el Capitolio de EE. UU. (U.S. Capitol) hasta el Lincoln Memorial, con el obelisco de 555 pies del Washington Monument en el centro.
+Pocos espacios públicos concentran tanta historia estadounidense por metro cuadrado como el National Mall. Este es el corazón ceremonial de Washington DC, una larga y despejada extensión de césped que va, a grandes rasgos, desde el Capitolio de EE. UU. (U.S. Capitol) hasta el Lincoln Memorial, con el obelisco de 169 metros del Washington Monument en el centro.
 
 En el camino encontrarás memoriales dedicados a Lincoln, FDR, Martin Luther King Jr. y los veteranos de la Segunda Guerra Mundial y Vietnam, además de la mayoría de los museos Smithsonian gratuitos que bordean los laterales. Más que una sola "atracción", es un distrito museístico al aire libre; espera caminar bastante y reserva al menos medio día para hacerle justicia.
 
@@ -50,4 +50,4 @@ Los memoriales están iluminados y abiertos las 24 horas, y visitar el Lincoln o
 
 La visita al Mall y a sus museos Smithsonian es gratuita. El Washington Monument y el National Air and Space Museum requieren boletos con horario reservado. El National Museum of African American History and Culture ofrece pases anticipados y pone a disposición del público pases para el mismo día por internet. Hay poca oferta de comida en el propio Mall, más allá de algunos puestos de vendedores de temporada, así que come antes de llegar o planea una parada en Penn Quarter o cerca de L'Enfant Plaza.
 
-Vístete en capas; el césped abierto no ofrece nada de sombra en julio y tiene un viento cortante en enero. Dadas las distancias (del Capitolio al Lincoln Memorial hay unas 2 millas), una bicicleta puede ahorrarte bastante tiempo si intentas cubrir todo el recorrido en una sola visita.
+Vístete en capas; el césped abierto no ofrece nada de sombra en julio y tiene un viento cortante en enero. Dadas las distancias (del Capitolio al Lincoln Memorial hay unos 3,2 km), una bicicleta puede ahorrarte bastante tiempo si intentas cubrir todo el recorrido en una sola visita.

@@ -2,65 +2,65 @@
 lang: es
 slug: los-angeles-los-angeles-county-arboretum-botanic-garden
 srcHash: 'd5bd62443809'
-title: 'Arboreto y Jardín Botánico del Condado de Los Ángeles: Guía de viaje'
-description: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". 4.8★ (5,710 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". Abre todos los días de 9am a 5pm, excepto el día de Navidad, con último acceso a las 4:30pm. Los fines de semana se llena entre las 10am y las 5pm, así que, para una visita breve y más tranquila, llega a las 9am si vas en fin de semana o a las 4pm si vas entre semana. Reserva entre dos y tres horas para recorrer los terrenos con tranquilidad.
+title: 'Los Angeles County Arboretum & Botanic Garden: guía de viaje'
+description: Pavos reales en libertad, una histórica casita de estilo Reina Ana y la laguna que apareció en «Fantasy Island» conviven en las unas 51 hectáreas del jardín botánico del condado de Los Ángeles, en Arcadia. Valoración de 4.8★ (5,710 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: Pavos reales en libertad, una histórica casita de estilo Reina Ana y la laguna que sirvió de escenario a «Fantasy Island» conviven en las unas 51 hectáreas del arboreto del condado de Los Ángeles, situado en Arcadia. Abre todos los días de 9:00 a 17:00, salvo el día de Navidad, y la última entrada es a las 16:30. Los fines de semana, entre las 10:00 y las 17:00, se llena de gente. Por eso conviene llegar a las 9:00 si va en sábado o domingo. Si prefiere una visita breve y tranquila, acuda a las 16:00 un día laborable. Para recorrer bien el recinto, calcule entre dos y tres horas.
 faq:
-  - q: ¿Cómo llego al Arboreto sin auto?
-    a: Toma la Línea A del Metro hasta la estación Arcadia (Arcadia Station) y luego el autobús Green Line de Arcadia Transit o el 187 de Foothill Transit. La estación está a unas 1,5 millas de la entrada.
-  - q: ¿Cuánto tiempo debería planear pasar dentro?
-    a: Dos a tres horas es realista si quieres ver la cabaña Reina Ana (Queen Anne Cottage), la laguna, el invernadero tropical y el santuario de aves sin apurarte.
+  - q: ¿Cómo se llega al arboreto sin coche?
+    a: Tome la línea A de Metro hasta Arcadia Station. Desde allí, el autobús Green Line de Arcadia Transit o el 187 de Foothill Transit le acercan a la entrada, que queda a unos 2,4 km de la estación.
+  - q: ¿Cuánto tiempo conviene reservar para la visita?
+    a: Lo razonable son dos o tres horas. Así podrá ver sin prisas la Queen Anne Cottage, la laguna, el invernadero tropical y el santuario de aves.
   - q: ¿Cuándo hay menos gente?
-    a: Para una visita más tranquila, llega a las 4pm un día de semana. Los fines de semana, llega a las 9am, antes de que empiece a llenarse. El último acceso es a las 4:30pm y el jardín cierra a las 5pm. Trata de evitar el horario de 10am a 5pm los sábados y domingos, cuando hay más movimiento.
-  - q: ¿Cómo son los pavos reales? ¿Puedo alimentarlos?
-    a: 'Se mueven libremente por todo el terreno y son uno de los atractivos principales para la mayoría de los visitantes, pero son animales salvajes: no los alimentes ni los persigas.'
-  - q: ¿Hay algo cerca que valga la pena combinar con la visita?
-    a: El hipódromo Santa Anita Park está justo al lado, y los restaurantes del centro de Arcadia quedan a poca distancia en auto para comer algo después.
+    a: Si busca tranquilidad, llegue a las 16:00 un día laborable. En fin de semana, lo mejor es estar allí a las 9:00, antes de que empiece la afluencia. La última entrada es a las 16:30 y el jardín cierra a las 17:00. Procure evitar los sábados y domingos entre las 10:00 y las 17:00, que es cuando más visitantes hay.
+  - q: ¿Cómo son los pavos reales? ¿Se les puede dar de comer?
+    a: 'Se pasean libremente por todo el recinto y, para la mayoría de los visitantes, son uno de los grandes atractivos. Aun así, son animales salvajes: no les dé de comer ni los persiga.'
+  - q: ¿Hay algo cerca que merezca la pena combinar con la visita?
+    a: Justo al lado se encuentra el hipódromo de Santa Anita Park. Además, el centro de Arcadia está a pocos minutos en coche y cuenta con restaurantes donde comer después.
 ---
 
 ## Por qué ir
 
-Vienes aquí por esa extraña colisión de mundos concentrada en 51 hectáreas. Un momento estás bajo un dosel de imponentes higueras de bahía Moreton (Moreton Bay), con raíces que deforman el sendero como en una épica de aventuras en la jungla. Al siguiente, un pavo real se pasea por el césped frente a una cabaña blanca de estilo Reina Ana, arrastrando la cola por la hierba como si el lugar fuera suyo. Y, en cierto modo, lo es.
+Lo que atrae de este lugar es el curioso choque de mundos que se concentra en unas 51 hectáreas. En un momento camina bajo la bóveda de unas enormes higueras de la bahía de Moreton, cuyas raíces levantan el sendero como en una epopeya selvática. Al siguiente, un pavo real cruza el césped con aire altivo delante de una casita blanca de estilo Reina Ana, arrastrando la cola por la hierba como si fuera el dueño del lugar. Y, en cierto modo, lo es.
 
-Este es uno de los jardines más reseñados del sur de California, y la razón se hace evidente en cuanto entras: no es solo plantas detrás de etiquetas, es un paisaje vivo por el que realmente puedes deambular.
+Pocos jardines del sur de California acumulan tantas reseñas, y basta con entrar para entender el motivo. Aquí no solo hay plantas con su cartel: es un paisaje vivo por el que se puede pasear de verdad.
 
 ## Cómo llegar
 
-El Arboreto se encuentra en 301 N Baldwin Ave, en Arcadia, justo al pie de las Montañas San Gabriel (San Gabriel Mountains). La Línea A del Metro tiene parada en Arcadia Station, a unas 1,5 millas de la entrada; desde ahí toma el autobús Green Line de Arcadia Transit, el 187 de Foothill Transit o haz un breve trayecto en rideshare.
+El arboreto se encuentra en 301 N Baldwin Ave, en Arcadia, justo al pie de las montañas de San Gabriel. La estación más cercana de la línea A de Metro es Arcadia Station, a unos 2,4 km. Desde allí puede continuar en el autobús Green Line de Arcadia Transit, en el 187 de Foothill Transit o en un trayecto corto con un servicio de VTC.
 
-Si viajas en auto desde el centro de Los Ángeles, el trayecto es de aproximadamente 25 minutos sin tráfico por la autopista 210. Hay un estacionamiento en el propio recinto, aunque se llena rápido las tardes de fin de semana.
+En coche desde el centro de Los Ángeles se tarda unos 25 minutos por la autopista 210 si no hay tráfico. El recinto dispone de aparcamiento propio, aunque los fines de semana por la tarde se llena enseguida.
 
-El hipódromo Santa Anita Park está justo al lado, así que espera más congestión los días de carreras.
+El hipódromo de Santa Anita Park está justo al lado, de modo que los días de carreras cuente con más atascos.
 
 ## Qué ver y hacer
 
-Comienza en el núcleo histórico: la cabaña Reina Ana (Queen Anne Cottage) y el adobe Hugo Reid contiguo, ambos vestigios del pasado ganadero de la propiedad y fácilmente reconocibles si alguna vez viste episodios antiguos de "Fantasy Island", cuyas escenas de la laguna se filmaron precisamente aquí. El invernadero tropical y la laguna del jardín acuático cercano están repletos de nenúfares y tortugas tomando el sol sobre troncos.
+Empiece por el núcleo histórico. La Queen Anne Cottage y el vecino Hugo Reid Adobe son vestigios del pasado ganadero de la finca, y cualquiera que haya visto los antiguos episodios de «Fantasy Island» los reconocerá al instante, porque las escenas de la laguna se rodaron precisamente aquí. Muy cerca están el invernadero tropical y la laguna del jardín acuático, cubierta de nenúfares y con tortugas tomando el sol sobre los troncos.
 
-Más allá de eso, los terrenos se dividen en secciones temáticas ideales para armar un recorrido:
+Más allá, el recinto se divide en secciones temáticas con las que conviene trazar un recorrido circular:
 
-- **Tallac Knoll** – con sombra, en pendiente, buen lugar para descansar bajo robles centenarios
-- **Sección australiana** – bosques de eucaliptos con un aroma genuinamente distinto en el aire
-- **Cascada y laguna Meyberg (Meyberg Waterfall & Lagoon)** – el rincón más fotografiado, especialmente cuando hay pavos reales cerca
-- **Santuario de aves Baldwin (Baldwin Bird Sanctuary)** – de forma constante, la sección más ruidosa, llena de aves acuáticas
+- **Tallac Knoll**: una zona de colinas y sombra, ideal para tomarse un respiro bajo robles centenarios
+- **Sección australiana**: bosquecillos de eucaliptos que impregnan el aire de un aroma muy distinto
+- **Meyberg Waterfall & Lagoon**: el rincón más fotografiado, sobre todo cuando hay pavos reales cerca
+- **Baldwin Bird Sanctuary**: siempre la zona más ruidosa, repleta de aves acuáticas
 
-Lleva buen calzado. Los senderos son en su mayoría planos, pero se extienden más de lo que parece en el mapa, y la sombra va y viene según la sección.
+Lleve calzado cómodo. Los caminos son casi todos llanos, pero resultan más largos de lo que aparentan en el plano, y la sombra es irregular según la sección.
 
 ## Cuándo ir
 
-La afluencia aumenta de forma constante los fines de semana, con su punto máximo entre las 10am y las 5pm; esa es la franja que conviene evitar si buscas espacio para respirar cerca de la laguna o la cabaña. Las tardes entre semana, especialmente a partir de las 4pm, son mucho más tranquilas. Los fines de semana, llega a las 9am, antes de que empiece a llenarse.
+Los fines de semana la afluencia crece sin parar y alcanza su punto máximo entre las 10:00 y las 17:00. Esa es la franja que debe evitar si quiere disfrutar con holgura de la laguna o de la casita. Las tardes de los días laborables, sobre todo a partir de las 16:00, son bastante más tranquilas. En fin de semana, llegue a las 9:00, antes de que se forme el gentío.
 
-La primavera trae la floración de jacarandas y camelias, mientras que la luz otoñal entre los robles es más suave y mejor para fotografías. Las tardes de pleno verano son calurosas con poco viento, así que las visitas matutinas funcionan mejor si tu plan es ir un fin de semana.
+En primavera florecen las jacarandas y las camelias. En otoño, en cambio, la luz se filtra más suave entre los robles y favorece la fotografía. Las tardes de pleno verano son calurosas y apenas corre la brisa, así que, si está decidido a ir en fin de semana, es preferible hacerlo por la mañana.
 
-El jardín abre todos los días de 9am a 5pm, excepto el día de Navidad, con último acceso a las 4:30pm.
+El jardín abre todos los días de 9:00 a 17:00, salvo el día de Navidad, y la última entrada es a las 16:30.
 
 ## Cómo visitarlo como un local
 
-Como se trata de un jardín muy visitado y no de un secreto tranquilo, la estrategia inteligente es el momento elegido, no la discreción. Ve un día de semana a las 4pm si te basta con una hora para la visita. A esa hora hay mucha menos gente y, cuando disminuye el paso de visitantes, los pavos reales suelen pasearse por lugares más abiertos y fotogénicos.
+No se trata de un rincón secreto, sino de un jardín muy concurrido, así que la clave no está en buscar lugares escondidos, sino en elegir bien la hora. Si le basta con una hora de visita, vaya a las 16:00 un día laborable. A esa hora la gente disminuye notablemente y, al bajar el trasiego de visitantes, los pavos reales suelen acercarse a zonas más despejadas y fotogénicas.
 
-- La entrada se paga en la puerta; el pago con tarjeta es lo habitual, aunque conviene llevar algo de efectivo como respaldo.
-- No es necesario reservar con anticipación para la entrada general; las filas avanzan rápido fuera de los fines de semana festivos.
-- Los pavos reales son animales salvajes y están protegidos aquí; no los persigas ni los alimentes, sin importar lo fotogénicos que sean.
-- Evita la aglomeración de mediodía en fin de semana: de 10am a 5pm los sábados y domingos es cuando los grupos turísticos y las familias se concentran más alrededor de la cabaña y la laguna.
-- Lleva agua y un sombrero. La sombra es irregular, y las caminatas entre secciones se acumulan más rápido de lo esperado.
+- La entrada se paga en la taquilla. Lo habitual es pagar con tarjeta, aunque conviene llevar algo de efectivo por si acaso.
+- Para la entrada general no hace falta reservar. Salvo en los puentes festivos, las colas avanzan con rapidez.
+- Los pavos reales son animales salvajes y aquí están protegidos. Por muy fotogénicos que sean, no los persiga ni les dé de comer.
+- Evite los sábados y domingos entre las 10:00 y las 17:00, cuando los grupos organizados y las familias se aglomeran en torno a la casita y la laguna.
+- Lleve agua y sombrero. La sombra es escasa en algunos tramos y los trayectos entre secciones suman más de lo que parece.
 
-El error que suelen cometer los primerizos es tratar esto como una parada rápida de 45 minutos. Los terrenos premian un ritmo más pausado: reserva entre dos y tres horas si quieres ver realmente el invernadero tropical, el santuario de aves y los edificios históricos sin tener que apurarte entre uno y otro.
+El error más común de quienes vienen por primera vez es plantearlo como una parada rápida de 45 minutos. El recinto se disfruta mucho más sin prisas. Si quiere ver con calma el invernadero tropical, el santuario de aves y los edificios históricos, reserve entre dos y tres horas.

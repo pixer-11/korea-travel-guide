@@ -4081,11 +4081,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "es/los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "hash": "0b1a56f6a419",
+  "hash": "be7a408af61a",
   "score": 1,
   "registerBreak": false,
-  "worst": "",
-  "at": "2026-12-27T17:00:47.783Z"
+  "worst": "...de modo que los días de carreras cuente con más atascos.",
+  "at": "2027-01-01T07:30:20.665Z"
  },
  "es/los-angeles-los-angeles-county-museum-of-art": {
   "hash": "79a3675b45ed",
@@ -5628,11 +5628,11 @@
   "at": "2026-09-04T10:57:10.930Z"
  },
  "es/portland-pittock-mansion": {
-  "hash": "9575c28657c4",
+  "hash": "c7178ee43549",
   "score": 1,
   "registerBreak": false,
   "worst": "Se viene primero por la vista y después por la casa, y las dos cumplen.",
-  "at": "2026-08-15T10:39:50.781Z"
+  "at": "2027-01-01T07:27:34.141Z"
  },
  "es/provence-abbaye-notre-dame-de-senanque": {
   "hash": "f4e32551f495",
@@ -8533,11 +8533,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/boston-boston-common": {
-  "hash": "2585d0c18cb1",
+  "hash": "a1d893b5046d",
   "score": 1,
   "registerBreak": false,
-  "worst": "アメリカの他の都市ならまず駐車場かオフィスビルが建っているような場所に、です。",
-  "at": "2026-08-15T02:47:37.832Z"
+  "worst": "誕生は1634年と、アメリカという国よりも古いのです。",
+  "at": "2027-01-01T07:30:22.304Z"
  },
  "ja/boston-boston-tea-party-ships-museum": {
   "hash": "a5f80291ffa6",
@@ -11270,11 +11270,11 @@
   "at": "2026-08-15T02:58:21.035Z"
  },
  "ja/los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "hash": "2a08513d43f2",
+  "hash": "957162a70cd0",
   "score": 1,
   "registerBreak": false,
-  "worst": "",
-  "at": "2026-12-27T17:00:47.783Z"
+  "worst": "ジャングル映画さながらに根が歩道を隆起させる、そびえ立つモートンベイ・イチジクの木陰を歩いていたかと...",
+  "at": "2027-01-01T07:27:48.732Z"
  },
  "ja/los-angeles-los-angeles-county-museum-of-art": {
   "hash": "01abcc132f4a",
@@ -15694,11 +15694,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/boston-boston-common": {
-  "hash": "2a0e160b0b7e",
+  "hash": "d7754dfbc1a3",
   "score": 1,
   "registerBreak": false,
-  "worst": "미국에서 가장 많은 사람이 찾는 녹지 공간 중 하나이니만큼, 조용히 숨겨진 구석을 기대하기는 어렵습니다",
-  "at": "2026-09-21T03:37:27.113Z"
+  "worst": "미국에서 손꼽히게 많은 사람이 찾는 녹지인 만큼 조용한 숨은 명소를 기대하기는 어렵습니다.",
+  "at": "2027-01-01T07:30:23.342Z"
  },
  "ko/boston-boston-tea-party-ships-museum": {
   "hash": "d2d2ff6dc01a",
@@ -18382,11 +18382,11 @@
   "at": "2026-08-15T06:14:25.264Z"
  },
  "ko/los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "hash": "b4ef69ad611e",
+  "hash": "0cd9bb999820",
   "score": 1,
   "registerBreak": false,
-  "worst": "",
-  "at": "2026-12-27T17:00:47.783Z"
+  "worst": "구역 사이를 이동하는 거리가 생각보다 훨씬 더 늘어납니다.",
+  "at": "2027-01-01T07:28:04.878Z"
  },
  "ko/los-angeles-los-angeles-county-museum-of-art": {
   "hash": "de3864a22a4b",
@@ -25172,11 +25172,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "zh/los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "hash": "f45e71bbb286",
+  "hash": "2dd476ad5774",
   "score": 1,
   "registerBreak": false,
-  "worst": "",
-  "at": "2026-12-27T17:00:47.783Z"
+  "worst": "尾羽拖过草地，仿佛这里就是它的地盘——某种程度上，还真是。",
+  "at": "2027-01-01T07:28:06.539Z"
  },
  "zh/los-angeles-los-angeles-county-museum-of-art": {
   "hash": "985a18b4a751",
@@ -26635,11 +26635,11 @@
   "at": "2026-08-15T04:10:48.122Z"
  },
  "zh/portland-pittock-mansion": {
-  "hash": "b263d6877759",
+  "hash": "93316a270583",
   "score": 1,
   "registerBreak": false,
-  "worst": "建筑外观是法式文艺复兴复兴风格,内部装饰却混搭了土耳其、法国和英式风格",
-  "at": "2026-08-15T10:52:38.634Z"
+  "worst": "建筑外观是法式文艺复兴复兴风格，内部装饰却混搭了土耳其、法国和英式风格，一间房一个样，组合起来颇有意思。",
+  "at": "2027-01-01T07:28:11.690Z"
  },
  "zh/portland-the-grotto": {
   "hash": "35a3b2f75176",
@@ -27482,7 +27482,7 @@
   "at": "2026-08-15T04:15:12.087Z"
  },
  "zh/strasbourg-musee-de-l-uvre-notre-dame": {
-  "hash": "93edc3a87358",
+  "hash": "bf167232b9b3",
   "score": 1,
   "registerBreak": false,
   "worst": "经编辑审核,并借助AI辅助生成。内容资料来自Google Places实时数据,图片均为授权使用或来自公共领域。",
@@ -28553,11 +28553,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "es/austin-texas-farmers-market-at-mueller": {
-  "hash": "f9dcff85b5bb",
+  "hash": "31459d4665ab",
   "score": 1,
   "registerBreak": false,
-  "worst": "que también gestiona uno los sábados en Lakeline, en Cedar Park.",
-  "at": "2026-09-25T08:04:41.773Z"
+  "worst": "que también gestiona uno los sábados en The Bell District, en Cedar Park",
+  "at": "2027-01-01T07:27:28.916Z"
  },
  "es/avignon-l-isle-sur-la-sorgue-market": {
   "hash": "ef2c8d4666c7",
@@ -28567,11 +28567,11 @@
   "at": "2026-09-25T08:04:43.409Z"
  },
  "ja/austin-texas-farmers-market-at-mueller": {
-  "hash": "5dc1833791f3",
+  "hash": "41d62157b191",
   "score": 1,
   "registerBreak": false,
-  "worst": "会場となるのは、スチール・トラス構造を持つ開放的な骨組みが特徴の、修復されたブラウニング・ハンガーです。",
-  "at": "2026-09-25T08:04:49.382Z"
+  "worst": "このマーケットの魅力の半分は、この地区そのものにあります。",
+  "at": "2027-01-01T07:27:39.848Z"
  },
  "ja/avignon-l-isle-sur-la-sorgue-market": {
   "hash": "0f6047ae48ef",
@@ -28581,11 +28581,11 @@
   "at": "2026-09-25T08:04:51.019Z"
  },
  "ko/austin-texas-farmers-market-at-mueller": {
-  "hash": "a42e63d144fa",
+  "hash": "0479e1573635",
   "score": 1,
   "registerBreak": false,
-  "worst": "그리고 매주 일요일이면 이 항공의 흔적 한편이 농산물 노점으로 가득 채워집니다.",
-  "at": "2026-09-28T07:58:42.277Z"
+  "worst": "커다란 차고형 문이 유리 벽을 열어 주며, 천장 선풍기가 텍사스의 여름 더위를 덜어 줍니다.",
+  "at": "2027-01-01T07:27:53.942Z"
  },
  "ko/avignon-l-isle-sur-la-sorgue-market": {
   "hash": "d5959a92a01c",
@@ -60009,5 +60009,12 @@
   "registerBreak": false,
   "worst": "埃于普后山之所以人气旺盛，靠的正是这片景色，而大多数人都会在咖啡馆里找张桌子坐下，慢慢欣赏。",
   "at": "2026-12-31T07:28:40.194Z"
+ },
+ "zh/austin-texas-farmers-market-at-mueller": {
+  "hash": "f6e6b74f1748",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "动手挑拣前先问一声。有些种植户欢迎顾客自己挑选，有些则更愿意帮你装袋。",
+  "at": "2027-01-01T07:28:05.701Z"
  }
 }
