@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ankara-an-tkabir
-srcHash: '506e4d8a3d51'
+srcHash: '9270d4c9fec2'
 title: 'Anıtkabir: Guía de viaje de Ankara'
 description: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas.
 quickAnswer: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas. Es un lugar extremadamente concurrido y muy bien valorado, así que lo ideal es ir un día de semana entre las 9:00 y las 10:00 —la franja más tranquila— y evitar las multitudes de fin de semana entre las 11:00 y las 16:00.
@@ -34,7 +34,7 @@ No hay una única "puerta principal": el recinto tiene varias entradas con verja
 
 ## Qué ver dentro
 
-El Salón de Honor es la pieza central evidente: una sala con columnas, techo de mármol artesonado, detalles en pan de oro y el sarcófago ceremonial (los restos reales de Atatürk descansan en una cámara subterránea, no en el bloque de mármol visible). Dedica también tiempo a las terrazas laterales: los relieves e inscripciones recogen fragmentos de sus discursos, y las vistas desde la plataforma se extienden sobre los tejados de Ankara y las laderas boscosas de Anıttepe.
+El Salón de Honor es la pieza central evidente: una sala con columnas, un techo decorado con mosaicos y el sarcófago ceremonial (los restos reales de Atatürk descansan en una cámara subterránea, no en el bloque de mármol visible). Dedica también tiempo a las terrazas laterales: los relieves e inscripciones recogen fragmentos de sus discursos, y las vistas desde la plataforma se extienden sobre los tejados de Ankara y las laderas boscosas de Anıttepe.
 
 No te pierdas el Museo Atatürk y de la Guerra de Independencia, dentro del mismo complejo: está incluido en la visita y alberga sus objetos personales, recuerdos de guerra y una de las galerías más evocadoras, con figuras de cera y dioramas de la campaña de independencia. Calcula entre dos y tres horas en total si quieres ver bien el museo y no solo la tumba.
 

@@ -43,25 +43,26 @@ tags:
   - "hidden gem"
 quickAnswer: "The Chapel of Our Lady of Guia sits inside Guia Fortress on Guia Hill, the highest point of the Macau peninsula, beside the 1865 Guia Lighthouse. It's open daily from 10am to 5pm. The easiest way up is the short Guia Cable Car from Flora Garden, and 45 to 60 minutes covers the chapel, its frescoes and the fortress walls."
 faq:
-  - q: "What are the opening hours of the Chapel of Our Lady of Guia?"
-    a: "It's open every day of the week, 10am to 5pm, with no weekly closing day. Get there by about 4pm if you want time for the frescoes and the fortress walls."
-  - q: "How do I get to Guia Fortress and the chapel?"
-    a: "Take the Guia Cable Car from Flora Garden (Jardim da Flora) on Avenida de Sidónio Pais. The ride takes a couple of minutes, and a short signposted walk from the top station brings you to the fortress. You can also walk up on the paths of the Guia Hill circuit."
-  - q: "How long should I spend there?"
-    a: "Plan on 45 minutes to an hour for the chapel, the lighthouse area and the ramparts. Allow longer if you visit the tunnels or walk down the hill instead of taking the cable car."
-  - q: "Can I take photos of the frescoes?"
-    a: "Photography inside the chapel is often restricted to protect the painted plaster. Follow the signs and any directions from staff, and never touch the walls."
-  - q: "Can I go inside Guia Lighthouse?"
-    a: "The lighthouse interior is generally not open to the public. You can see the 1865 tower up close from the fortress grounds next to the chapel."
+  - q: What are the opening hours of the Chapel of Our Lady of Guia?
+    a: It's open every day of the week, 10am to 5pm, with no weekly closing day. Get there by about 4pm if you want time for the frescoes and the fortress walls.
+  - q: How do I get to Guia Fortress and the chapel?
+    a: Take the Guia Cable Car from Flora Garden (Jardim da Flora) on Avenida de Sidónio Pais (it does not run on Mondays). The ride takes a couple of minutes, and a short signposted walk from the top station brings you to the fortress. You can also walk up on the paths of the Guia Hill circuit.
+  - q: How long should I spend there?
+    a: Plan on 45 minutes to an hour for the chapel, the lighthouse area and the ramparts. Allow longer if you visit the tunnels or walk down the hill instead of taking the cable car.
+  - q: Can I take photos of the frescoes?
+    a: Photography inside the chapel is often restricted to protect the painted plaster. Follow the signs and any directions from staff, and never touch the walls.
+  - q: Can I go inside Guia Lighthouse?
+    a: The lighthouse interior is generally not open to the public. You can see the 1865 tower up close from the fortress grounds next to the chapel.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A whitewashed room at the top of Macau
 
 Guia Hill is the highest ground on the Macau peninsula. Near its summit sits a small chapel with thick white walls and a plain bell tower. Next to it stands a lighthouse, all inside the stone walls of a 17th-century fortress. From up here you can see the casino towers below and the bridges heading out over the Pearl River estuary.
 
-Portuguese soldiers built the fortress between 1622 and 1638, and the chapel came with it. Since 2005 it has been part of the Historic Centre of Macao UNESCO World Heritage Site. Most visitors to Macau never come up the hill, so the chapel is usually a quiet stop compared with the crowds at the Ruins of St. Paul's.
+Portuguese soldiers built the fortress between 1622 and 1638. The chapel inside dates from around 1622 and was originally established by Clarist nuns. Since 2005 it has been part of the Historic Centre of Macao UNESCO World Heritage Site. Most visitors to Macau never come up the hill, so the chapel is usually a quiet stop compared with the crowds at the Ruins of St. Paul's.
 
 ## The frescoes under the plaster
 
@@ -79,11 +80,11 @@ These walls show early Macau's mix of cultures as it really looked, not as a mus
 
 The **Guia Lighthouse** stands right beside the chapel. It's a white tower, first lit in 1865, and it was the first modern lighthouse on the China coast. Its interior is generally not open to the public. Near the lighthouse is the mast that once flew Macau's typhoon warning signals.
 
-Follow the fortress ramparts around the summit. You get views across the peninsula towards the Outer Harbour and over to Taipa. Below the fort, a network of military tunnels and air-raid shelters cuts into the hillside, and parts of it can be visited. Allow 45 minutes to an hour for the whole hilltop. Add more if you plan to walk down.
+Follow the fortress ramparts around the summit. You get views across the peninsula towards the Outer Harbour and over to Taipa. Below the fort, a network of military tunnels and air-raid shelters cuts into the hillside, and one section, Complex A, is open Tuesday to Sunday, 10am to 5pm. Allow 45 minutes to an hour for the whole hilltop. Add more if you plan to walk down.
 
 ## Getting up Guia Hill
 
-The **Guia Cable Car** leaves from **Flora Garden (Jardim da Flora)** on Avenida de Sidónio Pais. It's one of the shortest public cable car rides anywhere, with small open-sided cabins that run up the slope in a couple of minutes. From the top station it's a short, signposted walk to the fortress gate.
+The **Guia Cable Car** leaves from **Flora Garden (Jardim da Flora)** on Avenida de Sidónio Pais, every day except Monday. It's one of the shortest public cable car rides anywhere, with small open-sided cabins that run up the slope in a couple of minutes. From the top station it's a short, signposted walk to the fortress gate.
 
 If you'd rather walk, paths climb the hill from several sides. Many of them join the **Guia Hill circuit**, a shaded loop under the trees. It's a steady uphill walk rather than a hard hike. The Tap Seac and Flora Garden areas make good starting points. Cable car times and fares are posted at the Flora Garden station, so check there before you plan the ride back down.
 

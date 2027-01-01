@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: izmir-temple-of-domitian
-srcHash: '652e29f35aa9'
+srcHash: 'f0322e6f71a6'
 title: 'Templo de Domiciano: Guía de viaje de Selçuk'
 description: El Templo de Domiciano se alza en lo alto de la calle Curetes, en la antigua ciudad de Éfeso, cerca de Selçuk, en la región de Esmirna (Izmir).
-quickAnswer: El Templo de Domiciano se alza en lo alto de la calle Curetes, en la antigua ciudad de Éfeso, cerca de Selçuk, en la región de Esmirna (Izmir). Se trata de una ruina pequeña y fácil de pasar por alto —unas cuantas cámaras abovedadas de la subestructura, un podio y la cabeza y el brazo de una estatua colosal que hoy se exhiben cerca de allí—, por lo que conviene visitarla como parte del recorrido principal por Éfeso en lugar de por separado. Conviene ir temprano, antes de que los autobuses turísticos procedentes de Kuşadası llenen la calle Curetes.
+quickAnswer: El Templo de Domiciano se alza en lo alto de la calle Curetes, en la antigua ciudad de Éfeso, cerca de Selçuk, en la región de Esmirna (Izmir). Se trata de una ruina pequeña y fácil de pasar por alto, formada por cámaras abovedadas de la subestructura y un podio, que conviene combinar con el recorrido principal por Éfeso. Una cabeza y un antebrazo colosales hallados aquí se encuentran en el Museo de Éfeso, en Selçuk. Conviene ir temprano, antes de que los autobuses turísticos procedentes de Kuşadası llenen la calle Curetes.
 faq:
   - q: ¿Necesito una entrada aparte para visitar el Templo de Domiciano?
-    a: 'No: está incluido en la entrada estándar al yacimiento arqueológico de Éfeso, ya que se encuentra directamente sobre la calle Curetes, dentro de las ruinas.'
+    a: 'No: está incluido en la entrada estándar al yacimiento arqueológico de Éfeso, ya que se encuentra dentro de las ruinas, justo por encima del extremo superior de la calle Curetes.'
   - q: ¿Cuánto tiempo debería reservar solo para este lugar?
-    a: Entre 5 y 10 minutos para la subestructura del templo y el edificio del museo, aunque lo ideal es combinarlo con un recorrido de 2,5 a 3 horas por todo Éfeso.
+    a: Entre 5 y 10 minutos para la subestructura del templo, aunque lo ideal es combinarlo con un recorrido de 2,5 a 3 horas por todo Éfeso.
   - q: ¿Cuál es la mejor forma de llegar desde la ciudad de Esmirna (Izmir)?
     a: Tomar un autobús interurbano o minibús desde el otogar de Esmirna hasta Selçuk (aproximadamente una hora) y después un breve trayecto en taxi o una caminata de 30-40 minutos hasta las puertas de Éfeso.
   - q: ¿Se considera una visita imprescindible o se puede omitir?
@@ -28,9 +28,9 @@ Esta fue una de las primeras estructuras monumentales construidas para honrar a 
 
 El templo en sí ha desaparecido casi por completo. Lo que se conserva es la subestructura: una terraza abovedada formada por cámaras con arcos que antaño sostenían la plataforma del templo, y que todavía puede verse al subir desde la Fuente de Polio.
 
-Cerca se encuentra el Museo de Domiciano, donde se guarda una estatua de culto colosal que en su día llenaba este templo. Solo se conservan la cabeza y parte de un antebrazo, pero son enormes —unas cuatro veces el tamaño natural—, lo que da una idea real de la escala a la que construían los romanos cuando querían halagar a sus gobernantes.
+Una cabeza y un antebrazo colosales hallados junto al templo se encuentran hoy en el Museo de Éfeso, en Selçuk. Son enormes, lo que da una idea real de la escala a la que construían los romanos cuando querían halagar a sus gobernantes.
 
-Conviene fijarse también en el bloque de altar decorado con relieves de armas y armaduras, trasladado cerca del emplazamiento. Está junto al camino principal y es fácil pasar de largo sin reparar en él.
+El altar del templo estaba decorado con relieves de armas y armaduras.
 
 ## Cómo llegar
 
@@ -40,7 +40,7 @@ El templo se encuentra dentro del yacimiento arqueológico de Éfeso, cerca de S
 - **Desde Selçuk**: un breve trayecto en taxi o una caminata de 30-40 minutos hasta las puertas de entrada a Éfeso.
 - **Desde Kuşadası**: muchos visitantes de un día llegan en lanzadera o excursión organizada, a unos 20 minutos por carretera.
 
-Una vez dentro de Éfeso, el templo se encuentra a lo largo de la calle Curetes, la vía principal en pendiente que conecta las entradas superior e inferior. Queda aproximadamente a mitad de un recorrido típico por las ruinas.
+Una vez dentro de Éfeso, el templo se encuentra junto a la plaza de Domiciano, en la parte alta del yacimiento, justo antes de donde empieza la calle Curetes, la vía principal en pendiente.
 
 ## Cuándo ir
 
@@ -50,14 +50,14 @@ Como este rincón atrae muchos menos visitantes que la Biblioteca de Celso o el 
 
 ## Cómo visitarlo como un local
 
-Entre por la puerta superior, cerca de la Puerta de Magnesia, y recorra el yacimiento cuesta abajo: la mayoría de los grandes grupos turísticos hace el camino inverso, así que avanzará a contracorriente de la multitud en lugar de quedar atrapado detrás de ella.
+Entre por la puerta superior, cerca de la Puerta de Magnesia, y recorra el yacimiento cuesta abajo: la mayoría de los grupos turísticos va en la misma dirección, así que deje pasar a alguno si quiere un momento más tranquilo.
 
 Si es posible, llegue a la hora de apertura. Tanto el calor como la llegada de autobuses turísticos aumentan a medida que avanza la mañana, y a primera hora de la tarde la calle Curetes se congestiona de verdad.
 
 - Lleve efectivo en billetes pequeños de lira turca para las instalaciones del yacimiento y los pequeños puestos cercanos a las entradas; los datáfonos no siempre funcionan bien.
 - Use sombrero y lleve agua: apenas hay sombra entre un monumento y otro.
 - Calcule entre 5 y 10 minutos para el templo en sí, pero entre 2,5 y 3 horas para recorrer todo el yacimiento de Éfeso.
-- No se salte el edificio del Museo de Domiciano, junto al templo; muchos visitantes lo pasan por alto por completo porque parece una dependencia menor.
+- Reserve tiempo para el Museo de Éfeso, en Selçuk, después del recorrido.
 
 Al tratarse de un rincón genuinamente poco conocido dentro de un yacimiento muy famoso, no encontrará señalización específica que explique mucho más allá de un cartel básico. Una guía impresa, una audioguía o un guía local con licencia contratado en la entrada añaden mucho valor aquí, ya que las ruinas por sí solas no cuentan toda su historia.
 

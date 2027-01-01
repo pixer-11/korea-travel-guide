@@ -39,18 +39,19 @@ tags:
   - museum
 quickAnswer: "The POLY MGM MUSEUM sits on level L2 of MGM Macau on Avenida Dr. Sun Yat Sen in the NAPE district of the Macau peninsula. It's a compact, consistently well rated gallery of rotating Chinese art exhibitions, open 11am–7pm on weekdays and 10am–7pm on weekends. Plan on about an hour."
 faq:
-  - q: "Where is the POLY MGM MUSEUM?"
-    a: "On level L2 of MGM Macau, Avenida Dr. Sun Yat Sen, in the NAPE district of the Macau peninsula."
-  - q: "What are the opening hours?"
-    a: "Monday to Friday 11am–7pm, and Saturday and Sunday 10am–7pm. It's open every day of the week."
-  - q: "How long should I spend there?"
-    a: "Most visitors need 45 to 90 minutes. It shows focused rotating exhibitions rather than a large permanent collection."
-  - q: "How do I get there from Senado Square?"
-    a: "Walk about 15 to 20 minutes south-east past the Grand Lisboa to MGM Macau, or take a short taxi ride to the resort's main entrance. Then follow the signs up to L2."
-  - q: "What's nearby to combine with a visit?"
-    a: "Wynn Macau and the Grand Lisboa are next door. The Macau Tower and the Nam Van Lake waterfront are within walking distance, and the historic centre around Senado Square is a short walk north-west."
+  - q: Where is the POLY MGM MUSEUM?
+    a: On level L2 of MGM Macau, Avenida Dr. Sun Yat Sen, in the NAPE district of the Macau peninsula.
+  - q: What are the opening hours?
+    a: Monday to Friday 11am–7pm, and Saturday and Sunday 10am–7pm. It's open every day of the week.
+  - q: How long should I spend there?
+    a: Most visitors need 45 to 90 minutes. It shows focused rotating exhibitions rather than a large permanent collection.
+  - q: How do I get there from Senado Square?
+    a: Walk about 15 to 20 minutes south-east past the Grand Lisboa to MGM Macau, or take a short taxi ride to the resort's main entrance. Then follow the signs up to L2.
+  - q: What's nearby to combine with a visit?
+    a: Wynn Macau is next door. The Macau Tower and the Nam Van Lake waterfront are within walking distance, and the historic centre around Senado Square, past the Grand Lisboa, is a short walk north-west.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Inside MGM Macau

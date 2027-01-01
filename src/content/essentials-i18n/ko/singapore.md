@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: singapore
-srcHash: f4b79f59d21e
+srcHash: 3e6eb74494a5
 title: '싱가포르 여행 필수 정보: 비자, 교통 수단 등'
 description: 싱가포르 출국 전 알아야 할 것들 — 최신 비자 및 입국 정보, 시내 이동 방법, 화폐, 여행하기 좋은 시기, 긴급 연락처까지 공식 출처와 함께 정리했습니다.
 ---
@@ -57,7 +57,7 @@ description: 싱가포르 출국 전 알아야 할 것들 — 최신 비자 및 
 - [ICA – SG 입국카드(SGAC) 전자서비스](https://eservices.ica.gov.sg/sgarrivalcard/)
 - [싱가포르 세관 – 면세 혜택 및 GST 면제](https://www.customs.gov.sg/)
 - [IRAS – 여행자 물품 반입 시 GST 면제 안내](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore)
-- [SimplyGo / EZ-Link – 싱가포르 투어리스트 패스 및 교통카드](https://ezlink.simplygo.com.sg/card-charm/for-tourists/)
+- [SimplyGo / EZ-Link – 싱가포르 투어리스트 패스 및 교통카드](https://www.simplygo.com.sg/)
 - [육상교통청(LTA)](https://www.lta.gov.sg/)
 - [싱가포르 관광청 – Visit Singapore](https://www.visitsingapore.com/)
 - [내무부 – 1777 핫라인 폐지 공지](https://www.mha.gov.sg/media-room/newsroom/1777-non-emergency-ambulance-hotline-to-cease-from-1-january-2027/)

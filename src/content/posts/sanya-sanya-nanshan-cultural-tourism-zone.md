@@ -68,11 +68,11 @@ faq:
       city and pairs naturally if you start your Nanshan visit early.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2027-01-01'
 ---
 ## Why Nanshan is worth the drive
 
-The first thing you register, long before you reach the gate, is the statue itself, a white silhouette of Guanyin standing on an artificial island, visible from the coastal highway. Up close, the scale is disorienting: a towering bronze-clad figure, three faces looking out over the South China Sea, land, and the temple complex.
+The first thing you register, long before you reach the gate, is the statue itself, a white silhouette of Guanyin standing on an artificial island, visible from the coastal highway. Up close, the scale is disorienting: a towering white figure, three faces looking out over the South China Sea, land, and the temple complex.
 
 This isn't a single shrine but a sprawling zone, closer to a cultural park stitched together with Buddhist architecture, gardens, and longevity-themed monuments. Locals rarely bring it up first when you ask about Sanya, which is part of what makes it feel uncrowded compared to the city beaches.
 
@@ -95,7 +95,7 @@ The grounds are big enough that a golf-cart shuttle or electric tram runs betwee
 - The Buddhist Palace, housing a relic said to be a tooth of the Buddha
 - Longevity Valley and the garden areas, leaning into Hainan's "longevity culture" branding
 
-Photographers should aim for the statue at golden hour, when the white bronze catches warm light and the crowds thin near closing.
+Photographers should aim for the statue at golden hour, when the white statue catches warm light and the crowds thin near closing.
 
 ## When to go
 

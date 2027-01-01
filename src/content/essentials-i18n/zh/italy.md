@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: italy
-srcHash: c1afb6203fd4
+srcHash: fd3dc8b731bc
 title: 意大利旅行必备指南:签证、交通及更多信息
 description: 行前须知:赴意大利旅行的最新签证与入境规定、市内交通、货币、最佳旅行时间及紧急联系电话,并附官方信息来源。
 ---
@@ -44,7 +44,7 @@ ETIAS(申根旅行前在线授权系统)目前仍非强制要求,其正式启用
 
 ## 官方信息来源
 
-- [意大利申根短期签证门户网站(外交部)](https://vistoperitalia.esteri.it/home/en)
+- [意大利申根短期签证门户网站(外交部)](https://vistoperitalia.esteri.it/)
 - [ETIAS欧盟官方信息门户网站](https://travel-europe.europa.eu/etias_en)
 - [欧盟移民与内政事务总司:EES及智能边境最新动态](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/smart-borders_en)
 - [意大利外交部旅行安全建议(Viaggiare Sicuri)](https://www.viaggiaresicuri.mae.aci.it/)

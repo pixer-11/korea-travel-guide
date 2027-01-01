@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: phnom-penh-riverside-walk-street
-srcHash: 'b5fd35631fbc'
+srcHash: '9142e318ed5d'
 title: 'Riverside Walk Street: guía de viaje de Phnom Penh'
 description: Riverside Walk Street es el paseo peatonal de Phnom Penh junto a la confluencia del Tonle Sap y el Mekong, cerca del Palacio Real, y solo funciona como calle peatonal los sábados y domingos, durante 24 horas esos dos días.
-quickAnswer: 'Riverside Walk Street es el paseo peatonal de Phnom Penh junto a la confluencia del Tonle Sap y el Mekong, cerca del Palacio Real, y solo funciona como calle peatonal los sábados y domingos, durante 24 horas esos dos días. El mejor momento para visitarla es a primera hora de la noche: antes de que oscurezca para ver la puesta de sol sobre el río, y después de oscurecer para disfrutar de los puestos iluminados y del aire más fresco. Sigue siendo un tramo más tranquilo que el paseo principal del río, así que las noches de fin de semana son animadas pero rara vez agobiantes.'
+quickAnswer: 'Riverside Walk Street es el paseo peatonal de Phnom Penh junto a la confluencia del Tonle Sap y el Mekong, cerca del Palacio Real, y solo funciona como calle peatonal los sábados y domingos, durante 24 horas esos dos días. El mejor momento para visitarla es a primera hora de la noche: antes de que oscurezca para disfrutar de la luz del atardecer sobre el río, y después de oscurecer para disfrutar de los puestos iluminados y del aire más fresco. Sigue siendo un tramo más tranquilo que el paseo principal del río, así que las noches de fin de semana son animadas pero rara vez agobiantes.'
 faq:
   - q: ¿Qué días funciona realmente Riverside Walk Street como calle peatonal?
     a: Solo los sábados y domingos, cuando permanece abierta las 24 horas como paseo sin coches. De lunes a viernes la vía funciona con normalidad, con tráfico incluido.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego en tuk-tuk o en taxi?
     a: Pide que te lleven al paseo del río cerca del Palacio Real o a la confluencia del Tonle Sap y el Mekong, en lugar de nombrar la calle peatonal, ya que todavía no es un lugar ampliamente conocido por ese nombre, y desde ahí camina por Sisowath Quay hasta encontrar el tramo cerrado al tráfico.
   - q: ¿Hay tanta gente como en el paseo principal del río?
-    a: No, actualmente es un tramo de jardín más tranquilo y poco conocido, en comparación con la zona más concurrida de restaurantes y bares de Sisowath Quay más al sur, aunque las tardes de fin de semana sí atraen a familias y paseantes locales.
+    a: No, actualmente es un tramo de jardín más tranquilo y poco conocido, en comparación con la zona más concurrida de restaurantes y bares de Sisowath Quay, aunque las tardes de fin de semana sí atraen a familias y paseantes locales.
 ---
 
 El paseo fluvial de Phnom Penh se extiende varios kilómetros, pero el tramo designado oficialmente como Riverside Walk Street es un segmento concreto cerrado al tráfico, situado cerca de la confluencia del Tonle Sap y el Mekong, muy próximo al Palacio Real y a Wat Ounalom. No es un mercado ni un monumento, sino un paseo bordeado de jardines, y ese es precisamente su sentido: existe para que la gente pueda caminar aquí sin tener que esquivar tuk-tuks.
@@ -34,15 +34,15 @@ Si uno se presenta un martes esperando un paseo sin coches, se encontrará con u
 
 El tramo está clasificado como jardín, y ese es precisamente su rasgo visual: una zona verde ajardinada que corre en paralelo al río, en lugar de una plaza pavimentada. Bancos y árboles rompen la monotonía del malecón de hormigón que recorre buena parte del resto del paseo fluvial.
 
-Al otro lado del agua se extiende la superficie plana donde el Tonle Sap y el Mekong se encuentran y, una vez al año, invierten brevemente su curso, una de las curiosidades hidrológicas más llamativas de la región. En este punto de confluencia, las embarcaciones cruzan el agua en ambas direcciones, y la orilla opuesta permanece en buena parte oscura y sin urbanizar, en marcado contraste con el malecón iluminado desde el que se observa.
+Al otro lado del agua se extiende la superficie plana donde el Tonle Sap se encuentra con el Mekong y donde el Tonle Sap invierte su curso cada año, una de las curiosidades hidrológicas más llamativas de la región. En este punto de confluencia, las embarcaciones cruzan el agua en ambas direcciones, y la orilla opuesta permanece en buena parte oscura y sin urbanizar, en marcado contraste con el malecón iluminado desde el que se observa.
 
 Al tratarse de una franja de jardín y no de un mercado de comida ni de una calle de bares, resulta una parada más tranquila que los tramos más urbanizados del paseo fluvial, cerca de la hilera de restaurantes de Sisowath Quay. Esto es, de hecho, un punto a su favor para quien ya haya recorrido el tramo más animado y busque media hora de calma.
 
 ## Atardecer y, después, las luces
 
-El comienzo de la noche es la franja horaria natural para visitar este lugar. El sol se pone sobre el río hacia el oeste, y los bancos del jardín miran directamente al agua, así que llegar entre 20 y 30 minutos antes de la puesta de sol permite asegurarse un asiento antes de que empiece el espectáculo de luz.
+El comienzo de la noche es la franja horaria natural para visitar este lugar. El río queda al este, así que el sol se pone a la espalda y no sobre el agua. Los bancos del jardín miran directamente al agua, así que llegar entre 20 y 30 minutos antes de la puesta de sol permite asegurarse un asiento antes de que se enciendan las luces.
 
-Una vez cae la noche, el atractivo cambia. Las farolas y el resplandor tenue de las barcas y de la orilla opuesta sustituyen a los colores del atardecer, y la temperatura baja lo suficiente como para que caminar resulte agradable después de un día caluroso en Phnom Penh.
+Una vez cae la noche, el atractivo cambia. Las farolas y el resplandor tenue de las barcas y de la orilla opuesta sustituyen a la luz del día, y la temperatura baja lo suficiente como para que caminar resulte agradable después de un día caluroso en Phnom Penh.
 
 Como la calle peatonal solo funciona en fin de semana, y solo después de anochecer la ciudad realmente se refresca, una visita en sábado o domingo por la noche es la combinación ideal para este lugar: sin coches, con aire más fresco y con la confluencia iluminada en lugar de deslumbrar bajo el sol del mediodía.
 
@@ -54,7 +54,7 @@ El enfoque práctico consiste en dirigirse al paseo junto al río cerca del Pala
 
 Los conductores de tuk-tuk conocen "el riverside" como destino general, así que nombrar esta calle peatonal en concreto puede dejarlos sin idea de a qué te refieres. Mejor mencionar el Palacio Real o la confluencia del río y recorrer a pie el resto del camino.
 
-## Un tramo del río más tranquilo que el de más al sur
+## Un tramo del río más tranquilo que la zona de restaurantes
 
 El paseo fluvial de Phnom Penh cuenta con una zona más conocida y concurrida de restaurantes y bares, algo más adelante en Sisowath Quay, llena de cafés orientados al turista y de vendedores de cruceros por el río. Riverside Walk Street, en cambio, se mantiene por ahora fuera del radar: un tramo de jardín que no atrae las mismas multitudes.
 

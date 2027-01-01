@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: italy
-srcHash: c1afb6203fd4
+srcHash: fd3dc8b731bc
 title: イタリア旅行の基礎知識:ビザ・交通機関など
 description: イタリア渡航前に知っておきたい情報——最新のビザ・入国情報、国内移動、お金、ベストシーズン、緊急連絡先を公式情報源とともにまとめました。
 ---
@@ -44,7 +44,7 @@ EU域外居住者は、同じ店舗で同日に70.01ユーロ以上の対象と�
 
 ## 公式情報源
 
-- [イタリア シェンゲン短期滞在ビザポータル(外務省)](https://vistoperitalia.esteri.it/home/en)
+- [イタリア シェンゲン短期滞在ビザポータル(外務省)](https://vistoperitalia.esteri.it/)
 - [ETIAS公式EU情報ポータル](https://travel-europe.europa.eu/etias_en)
 - [EU移民・内務総局:EESおよびスマートボーダーに関する最新情報](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/smart-borders_en)
 - [イタリア外務省 渡航安全情報(Viaggiare Sicuri)](https://www.viaggiaresicuri.mae.aci.it/)

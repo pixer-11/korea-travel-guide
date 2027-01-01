@@ -1,9 +1,6 @@
 ---
 title: 'Suncheon Bay National Garden: Travel Guide'
-description: >-
-  Suncheon Bay National Garden is a sprawling, themed-garden complex in
-  Jeollanam-do, best paired with a walk or shuttle-cart ride out to the
-  neighboring Suncheon Bay Wetland Reserve.
+description: Suncheon Bay National Garden is a sprawling, themed-garden complex in Suncheon, in South Korea's south-west, best paired with a walk or shuttle-cart ride out to the neighboring Suncheon Bay Wetland Reserve.
 country: South Korea
 region: Suncheon
 category: hidden-gem
@@ -62,7 +59,7 @@ place:
 tags:
   - suncheon
   - hidden gem
-quickAnswer: Suncheon Bay National Garden is a sprawling, themed-garden complex in Jeollanam-do, best paired with a walk or shuttle-cart ride out to the neighboring Suncheon Bay Wetland Reserve. It's open from 9am to 8pm except on the last Monday of each month, with last entry at 7pm. Weekends get busy from 11am to 6pm, but if you're already inside, the last hour from 7pm to 8pm is noticeably calmer. Budget two to three hours for the garden alone, or half a day or more if you're combining it with the wetland's reed fields and observatory hill.
+quickAnswer: Suncheon Bay National Garden is a sprawling, themed-garden complex in Suncheon, in South Korea's south-west, best paired with a walk or shuttle-cart ride out to the neighboring Suncheon Bay Wetland Reserve. It's open from 9am to 8pm except on the last Monday of each month, with last entry at 7pm. Weekends get busy from 11am to 6pm, but if you're already inside, the last hour from 7pm to 8pm is noticeably calmer. Budget two to three hours for the garden alone, or half a day or more if you're combining it with the wetland's reed fields and observatory hill.
 faq:
   - q: How do I get to Suncheon Bay National Garden without a car?
     a: Take a KTX or regional train to Suncheon Station, then a local city bus or taxi (roughly 20–30 minutes) directly to the garden's main entrance.
@@ -75,7 +72,7 @@ faq:
   - q: Is the wetland reserve part of the same ticket or visit?
     a: The National Garden and Suncheon Bay Wetland Reserve are adjacent but distinct areas connected by a path, shuttle cart, and cable car. Check current combined-ticket options at the entrance before deciding how much time to allot.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 You feel the scale of this place before you understand it. From the main gate, the path fans out into a patchwork of national pavilions (a Dutch garden with wooden clogs and tulip beds, a French formal parterre, a US-style prairie planting, a Japanese garden with raked gravel), each one a small, self-contained world planted right next to its neighbour.
 

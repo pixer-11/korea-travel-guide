@@ -28,10 +28,11 @@ faq:
 aiGenerated: true
 draft: false
 country: South Korea
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-Damyang, a small county in South Jeolla Province about 20-30 minutes north of Gwangju, has been synonymous with bamboo craftsmanship for centuries, bamboo baskets, mats, and fans from this region were once sent as tribute to the royal court. Juknokwon, opened in 2003, turned that legacy into a public park by threading boardwalks and dirt paths through a dense grove of towering moso bamboo (some stalks reach over 10 meters).
+Damyang, a small county in the Jeonnam Gwangju Integrated Special City, about 20-30 minutes north of central Gwangju, has been synonymous with bamboo craftsmanship for centuries, bamboo baskets, mats, and fans from this region were once sent as tribute to the royal court. Juknokwon, opened in 2003, turned that legacy into a public park by threading boardwalks and dirt paths through a dense grove of towering moso bamboo (some stalks reach over 10 meters).
 
 The rustle of wind through thousands of stalks, the green-tinted light filtering down, and the cool air even in summer make it one of the most atmospheric natural attractions in the country, and a favorite backdrop for Korean dramas and films.
 

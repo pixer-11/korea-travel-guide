@@ -56,7 +56,6 @@ Uzbekistan is widely regarded as a safe, low-risk destination for tourists, with
 - [Ministry of Foreign Affairs of Uzbekistan, Consular Department](https://mfa.uz/)
 - [Visa to the Republic of Uzbekistan, official visa-free list](https://gov.uz/en/mfa/activity_page/o-zbekiston-respublikasi-vizasi)
 - [State Committee for Tourism Development of Uzbekistan, Uzbekistan Travel](https://uzbekistan.travel/)
-- [Tashkent Metro, official operator site](https://tashmetro.uz/en/)
 - [ATTO, official unified transport card operator](https://atto.uz/en)
 - [Central Bank of the Republic of Uzbekistan](https://cbu.uz/)
 - [Uzbekistan Railways, official ticketing](https://uzrailway.uz/)

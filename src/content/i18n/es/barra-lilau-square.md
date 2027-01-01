@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: barra-lilau-square
-srcHash: 'c43a5dad20de'
+srcHash: '898ecea1a9f8'
 title: 'Plaza de Lilau: guía de viaje de Barra (4.2★)'
 description: 'En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas que rodea el antiguo manantial de Lilau y forma parte del Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. 4.2★ (177 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas. Se formó alrededor del antiguo manantial de Lilau y pertenece al Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. Con 15 a 30 minutos basta para recorrerla. Puede combinar la visita con la Casa del Mandarín, que está al lado, y con el Templo de A-Ma, a un breve paseo cuesta abajo.
+quickAnswer: En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas. Se formó alrededor del antiguo manantial de Lilau y pertenece al Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. Con 15 a 30 minutos basta para recorrerla. Puede combinar la visita con la Casa del Mandarín, que está al lado (cierra los miércoles), y con el Templo de A-Ma, a un breve paseo cuesta abajo.
 faq:
   - q: ¿Cómo se llega a la Plaza de Lilau?
     a: Desde la Plaza del Senado hay unos 20 minutos a pie hacia el sur por las callejuelas antiguas, pasando junto a la Iglesia de San Lorenzo. Si viene de Taipa, tome el metro ligero (LRT) hasta la estación de Barra, junto al Templo de A-Ma, y suba unos minutos a pie.
@@ -38,7 +38,7 @@ La plaza es un rincón residencial, no un decorado. En las casas que la rodean v
 - **Hable en voz baja al caer la noche.** La plaza nunca cierra, pero aquí las tardes transcurren en la intimidad del hogar y no hay vida nocturna.
 - **Siéntese en los bancos**, y no en los escalones de las casas particulares.
 - **Madrugue si quiere encuadres vacíos.** Los grupos organizados que se dirigen al Templo de A-Ma suelen llegar más tarde, de modo que con la luz de la mañana podrá fotografiar las fachadas con menos gente.
-- **Consulte el horario de los lugares cercanos.** La plaza está siempre abierta, pero la Casa del Mandarín tiene su propio horario y algunos días cierra. Compruébelo en la web de patrimonio del Gobierno de Macao antes de organizar la visita.
+- **Consulte el horario de los lugares cercanos.** La plaza está siempre abierta, pero la Casa del Mandarín tiene su propio horario y cierra los miércoles. Compruébelo en la web de patrimonio del Gobierno de Macao antes de organizar la visita.
 
 ## La ruta a pie por Barra
 

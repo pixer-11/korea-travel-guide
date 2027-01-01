@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nikko-nikko-national-park
-srcHash: '676d58749c0b'
+srcHash: '87b1140e6e42'
 title: 'Parque Nacional de Nikko: Guía de viaje (4,4★)'
 description: 'El Parque Nacional de Nikko se extiende mucho más allá de los famosos santuarios, hacia las tierras altas volcánicas que rodean el lago Chuzenji, las cataratas Kegon y la meseta pantanosa de Senjogahara. 4,4★ (952 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque Nacional de Nikko se extiende mucho más allá de los famosos santuarios, hacia las tierras altas volcánicas que rodean el lago Chuzenji, las cataratas Kegon y la meseta pantanosa de Senjogahara. Está abierto las 24 horas, pero conviene reservarle un día entero: suba en coche o autobús desde la estación de Nikko, recorra las pasarelas de madera de Senjogahara y termine relajándose en las aguas sulfurosas de Yumoto antes del anochecer. Las mejores épocas son de finales de abril a mayo y las semanas de otoño en octubre, cuando el follaje cambia de color; ir temprano por la mañana permite adelantarse a los autobuses turísticos.'
@@ -15,14 +15,14 @@ faq:
   - q: ¿Hay mucha afluencia de gente en el Parque Nacional de Nikko?
     a: La afluencia es mucho menor que en la zona de los santuarios de Nikko. Llegar antes de las 9 de la mañana a las cataratas Kegon o a Senjogahara permite adelantarse a los autobuses turísticos, que suelen llegar más tarde.
   - q: ¿Qué más hay cerca?
-    a: El santuario Toshogu y el complejo de templos del centro de Nikko se encuentran al pie de la carretera de Irohazaka, justo debajo del parque, por lo que resultan una parada natural antes o después de subir.
+    a: El santuario Toshogu y el complejo de templos del centro de Nikko se encuentran más abajo, por debajo de la carretera de Irohazaka, por lo que resultan una parada natural antes o después de subir.
 ---
 
 En cuanto la carretera empieza a zigzaguear por la cuesta de Irohazaka y los oídos se taponan, queda claro que este parque ofrece una experiencia muy distinta a la del pueblo de templos que se deja atrás. Los cedros dan paso a los abedules, el aire se enfría y, entre los árboles, el lago Chuzenji aparece como una lámina de peltre martillado.
 
 ## Por qué vale la pena subir hasta el Parque Nacional de Nikko
 
-La mayoría de los visitantes se detiene en el santuario Toshogu y da la jornada por terminada. Es un error. El parque nacional se extiende hacia el oeste, sobre un terreno volcánico modelado por el monte Nantai, una presencia aún latente que hace siglos represó el río Daiya y dio origen al lago Chuzenji.
+La mayoría de los visitantes se detiene en el santuario Toshogu y da la jornada por terminada. Es un error. El parque nacional se extiende hacia el oeste, sobre un terreno volcánico modelado por el monte Nantai, una presencia aún latente que hace unos 20.000 años represó el río Daiya y dio origen al lago Chuzenji.
 
 Más allá del lago se encuentra Senjogahara, una meseta pantanosa de altura cruzada por pasarelas de madera, y todavía más lejos, la aldea termal de Yumoto, con su característico olor a azufre. Cascadas, marismas y un aire de montaña enrarecido sustituyen aquí a las multitudes y las tiendas de recuerdos del centro de Nikko.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: naoshima-naoshima-new-museum-of-art
-srcHash: '1ba0da25940b'
+srcHash: '1e565a915a4f'
 title: 'Nuevo Museo de Arte de Naoshima: guía de viaje (4.5★)'
 description: En el distrito de Honmura, en Naoshima, se encuentra el Nuevo Museo de Arte de Naoshima. Con 4.5★ (557 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
-quickAnswer: El Nuevo Museo de Arte de Naoshima se encuentra en Honmura, uno de los distritos de la isla. Es el edificio más reciente de Tadao Ando en Naoshima y está dedicado al arte contemporáneo de Japón y del resto de Asia. Abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. Conviene combinar la visita con el Art House Project de Honmura y consultar la web oficial de Benesse Art Site Naoshima para las entradas antes de subir al ferri.
+quickAnswer: El Nuevo Museo de Arte de Naoshima se encuentra en Honmura, uno de los distritos de la isla. Es el edificio más reciente de Tadao Ando en Naoshima y está dedicado al arte contemporáneo de Japón y del resto de Asia. Abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. Conviene combinar la visita con el Art House Project de Honmura y consultar la web oficial de Benesse Art Site Naoshima para las entradas antes de subir al ferri. El museo cierra por mantenimiento del 12 al 18 de enero de 2027.
 faq:
   - q: ¿Cómo se llega al Nuevo Museo de Arte de Naoshima?
     a: Desde el puerto de Uno (Okayama) o el de Takamatsu sale el ferri a Miyanoura, en Naoshima. Allí se toma el autobús municipal hasta Honmura. Algunas embarcaciones de pasajeros procedentes de Uno llegan directamente al puerto de Honmura.
   - q: ¿Qué días abre?
-    a: Abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. Como el horario puede variar en torno a los festivos, consulte la web oficial de Benesse Art Site Naoshima antes de ir.
+    a: Abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. También cierra por mantenimiento del 12 al 18 de enero de 2027. Como el horario puede variar en torno a los festivos, consulte la web oficial de Benesse Art Site Naoshima antes de ir.
   - q: ¿Hay que reservar las entradas con antelación?
-    a: Las entradas se venden por internet y en el propio museo. En temporada alta es más seguro comprarlas en la web oficial de Benesse Art Site, donde también figura el precio vigente.
+    a: Normalmente las entradas se venden por internet y en el propio museo. A finales de diciembre de 2026 se suspendió la venta por internet, sin fecha anunciada para su regreso, así que consulte la web oficial de Benesse Art Site antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1.5 y 2 horas para el museo, y unas horas más si quiere visitar el cercano Art House Project, Minamidera y el Ando Museum, todos en Honmura.
   - q: ¿Por qué es conocido el museo?
@@ -58,7 +58,7 @@ Lo ideal es llegar a las 10am y empezar por este museo. Así podrá bajar al pue
 
 El museo lo gestiona Benesse Art Site Naoshima y se rige por las mismas normas que los demás museos de la isla.
 
-- **Compre en línea en temporada alta.** Las entradas se venden por internet y en el propio museo, pero en fines de semana y periodos vacacionales es más seguro adquirirlas en línea. El precio vigente figura en la web oficial de Benesse Art Site.
+- **Compruebe cómo se venden las entradas.** La venta por internet se suspendió a finales de diciembre de 2026. Cuando vuelva, comprar en línea será la opción más segura en fines de semana y periodos vacacionales.
 - **Respete las normas sobre fotografía.** Dentro de las salas suele haber restricciones. El personal le indicará dónde se permite hacer fotos; las vistas exteriores, por lo general, pueden fotografiarse.
 - **Hable en voz baja.** El hormigón de Ando transmite el sonido, y el resto de visitantes ha venido en busca de silencio.
 - **Cuidado con el equipaje.** Es posible que deba dejar las bolsas grandes en las taquillas, así que viaje ligero ese día.

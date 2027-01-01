@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: suncheon-suncheon-bay-national-garden
-srcHash: 'c495cc8519a6'
+srcHash: '2228ea2dc360'
 title: 'Jardín Nacional de la Bahía de Suncheon: Guía de viaje'
-description: El Jardín Nacional de la Bahía de Suncheon es un extenso complejo de jardines temáticos en Jeollanam-do, ideal para combinar con una caminata o un paseo en carrito lanzadera hasta la vecina Reserva de Humedales de la Bahía de Suncheon.
-quickAnswer: El Jardín Nacional de la Bahía de Suncheon es un extenso complejo de jardines temáticos en Jeollanam-do, ideal para combinar con una caminata o un paseo en carrito lanzadera hasta la vecina Reserva de Humedales de la Bahía de Suncheon. Abre de 9am a 8pm, excepto el último lunes de cada mes, y la última entrada es a las 7pm. Los fines de semana se llena entre las 11am y las 6pm, pero si ya estás dentro, la última hora, de 7pm a 8pm, es notablemente más tranquila. Reserva entre dos y tres horas para visitar solo el jardín, o medio día o más si lo combinas con los juncales del humedal y el cerro del observatorio.
+description: El Jardín Nacional de la Bahía de Suncheon es un extenso complejo de jardines temáticos en Suncheon, en el suroeste de Corea del Sur, ideal para combinar con una caminata o un paseo en carrito lanzadera hasta la vecina Reserva de Humedales de la Bahía de Suncheon.
+quickAnswer: El Jardín Nacional de la Bahía de Suncheon es un extenso complejo de jardines temáticos en Suncheon, en el suroeste de Corea del Sur, ideal para combinar con una caminata o un paseo en carrito lanzadera hasta la vecina Reserva de Humedales de la Bahía de Suncheon. Abre de 9am a 8pm, excepto el último lunes de cada mes, y la última entrada es a las 7pm. Los fines de semana se llena entre las 11am y las 6pm, pero si ya estás dentro, la última hora, de 7pm a 8pm, es notablemente más tranquila. Reserva entre dos y tres horas para visitar solo el jardín, o medio día o más si lo combinas con los juncales del humedal y el cerro del observatorio.
 faq:
   - q: ¿Cómo llego al Jardín Nacional de la Bahía de Suncheon sin auto?
     a: Toma un tren KTX o regional hasta la Estación de Suncheon (Suncheon Station), y luego un autobús urbano local o un taxi (unos 20–30 minutos) directamente hasta la entrada principal del jardín.

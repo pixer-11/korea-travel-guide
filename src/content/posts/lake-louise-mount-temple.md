@@ -33,23 +33,24 @@ tags:
   - "historic site"
 quickAnswer: "Mount Temple, near Lake Louise in Banff National Park, is the highest peak in the Lake Louise area at 3,544 m. Fit, experienced hikers can reach the top by a long non-technical scramble from Moraine Lake via Larch Valley and Sentinel Pass. Go from late July to September once the upper ridge is clear of snow, start very early, and expect 8–12 hours of hard effort."
 faq:
-  - q: "How do I get to the Mount Temple trailhead?"
-    a: "The standard route starts at Moraine Lake. Private cars are no longer allowed on Moraine Lake Road, so take the Parks Canada shuttle from the Lake Louise Park and Ride, a Roam Transit bus or a licensed commercial operator. Shuttle seats are reserved through Parks Canada."
-  - q: "How long does it take to scramble Mount Temple?"
-    a: "Most fit parties take 8–12 hours return from Moraine Lake. That covers about 1,700 m of climbing and descending via Larch Valley and Sentinel Pass."
-  - q: "When is the best time to climb Mount Temple?"
-    a: "Usually late July through September, once snow has melted off the upper ridge. Mid to late September brings golden larches but also the busiest trail and the risk of early snow on the rock bands."
-  - q: "Do I need climbing gear or a guide?"
-    a: "The southwest route is a non-technical scramble, so no ropes are needed in dry conditions. You still need experience on loose terrain, a helmet, sturdy boots and bear spray. With snow on the route, an ice axe and the skill to use it become essential. The north face is a technical alpine climb."
-  - q: "Are there group-size rules on the route?"
-    a: "Usually, yes. Parks Canada often requires hikers in the Larch Valley and Sentinel Pass area to travel in tight groups of four or more during grizzly season. Check the current restriction on the Parks Canada website before you go."
+  - q: How do I get to the Mount Temple trailhead?
+    a: The standard route starts at Moraine Lake. Private cars are no longer allowed on Moraine Lake Road, so take the Parks Canada shuttle from the Lake Louise Park and Ride or a licensed commercial operator. From Banff town, Roam Transit runs to Lake Louise, where a Roam Reservable Super Pass gets you onto the Parks Canada Lake Connector. Shuttle seats are reserved through Parks Canada.
+  - q: How long does it take to scramble Mount Temple?
+    a: Most fit parties take 8–12 hours return from Moraine Lake. That covers about 1,700 m of climbing and descending via Larch Valley and Sentinel Pass.
+  - q: When is the best time to climb Mount Temple?
+    a: Usually late July through September, once snow has melted off the upper ridge. Mid to late September brings golden larches but also the busiest trail and the risk of early snow on the rock bands.
+  - q: Do I need climbing gear or a guide?
+    a: The southwest route is a non-technical scramble, so no ropes are needed in dry conditions. You still need experience on loose terrain, a helmet, sturdy boots and bear spray. With snow on the route, an ice axe and the skill to use it become essential. The north face is a technical alpine climb.
+  - q: Are there group-size rules on the route?
+    a: Usually, yes. Parks Canada often requires hikers in the Larch Valley and Sentinel Pass area to travel in tight groups of four or more during grizzly season. Check the current restriction on the Parks Canada website before you go.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## The wall above Moraine Lake
 
-Look up from almost anywhere around Lake Louise and Mount Temple fills the sky. Its north face is a dark sweep of rock and hanging ice. Its summit is a rounded snow cap at 3,544 m (11,627 ft), the highest point in the Lake Louise group.
+Look up from the Bow Valley near Lake Louise and Mount Temple fills the sky. Its north face is a dark sweep of rock and hanging ice. Its summit is a rounded snow cap at 3,544 m (11,627 ft), the highest point in the Lake Louise group.
 
 The peak was named in 1884 for Sir Richard Temple, who led a British Association for the Advancement of Science visit to Canada. In 1894 Walter Wilcox, Samuel Allen and L.F. Frissell climbed it. Theirs was the first recorded ascent of a peak over 11,000 feet in Canada.
 
@@ -62,7 +63,7 @@ The standard route starts at Moraine Lake, 14 km up a side road from Lake Louise
 Your options:
 
 - **Parks Canada shuttle** from the Lake Louise Park and Ride at the Lake Louise Ski Resort. Seats are booked through the Parks Canada reservation system.
-- **Roam Transit** buses, which link the Lake Louise area and Banff town.
+- **Roam Transit** buses from Banff town to Lake Louise, where a Roam Reservable Super Pass gets you onto the Parks Canada Lake Connector to Moraine Lake, from 7am to 6pm in the shuttle season.
 - **Licensed commercial operators**, some of which run very early departures for hikers.
 
 Lake Louise village sits on the Trans-Canada Highway (Highway 1), about 60 km west of the town of Banff and roughly two hours' drive from Calgary. You need a valid national park pass to stop anywhere in the park. Current fees and shuttle schedules are on the Parks Canada website.
@@ -113,7 +114,7 @@ Most visitors know this peak from below, and the views are worth the trip on the
 
 - **Larch Valley and Sentinel Pass**: the face of the mountain up close, with no scrambling.
 - **Moraine Lake rockpile**: the classic view of the Ten Peaks, with Temple's shoulder to the north.
-- **Paradise Valley**: a quieter approach from the Lake Louise side, under the north face.
-- **Lake Louise lakeshore and Fairview Lookout**: the summit dome over the trees to the south.
+- **Paradise Valley**: a quieter approach under the north face. You have to reach its trailhead on Moraine Lake Road under your own power, or you can walk in from the Lake Louise lakeshore on a connector trail.
+- **Saddleback Pass**: a steady climb from the boathouse on Lake Louise, with views of Mount Temple and Paradise Valley.
 
 If the full ascent is too much, Sentinel Pass on its own makes a strong half day. Plan on about 4–6 hours return from Moraine Lake. You still get the larches, the tarns and a clear view of the route you would have climbed.

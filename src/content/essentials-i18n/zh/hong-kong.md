@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong
-srcHash: 30672598b764
+srcHash: f283d0145969
 title: 香港旅行须知:签证、交通及更多信息
 description: 赴港前须知——最新签证与入境规定、市内交通、货币与消费、最佳旅行时间及紧急联络方式,并附官方信息来源。
 ---
@@ -60,5 +60,5 @@ description: 赴港前须知——最新签证与入境规定、市内交通、�
 - [香港旅游发展局:紧急及常用电话号码 (Emergency & Useful Numbers)](https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/emergency-useful-numbers.html)
 - [香港旅游发展局(DiscoverHongKong)官方网站](https://www.discoverhongkong.com/)
 - [港铁公司:车票与票价/机场快线 (Tickets & Fares / Airport Express)](https://www.mtr.com.hk/en/customer/tickets/tf_index.html)
-- [运输署:的士服务及电子支付要求 (Taxi Services and E-Payment Requirements)](https://www.td.gov.hk/en/)
+- [运输署:的士服务及电子支付要求 (Taxi Services and E-Payment Requirements)](https://www.td.gov.hk/en/home/index.html)
 - [香港天文台:天气警告及台风信号 (Weather warnings and typhoon signals)](https://www.hko.gov.hk/)

@@ -1,10 +1,6 @@
 ---
 title: 'Zhejiang Art Museum: Hangzhou Travel Guide'
-description: >-
-  Zhejiang Art Museum sits on Nanshan Road along West Lake's southern shore, a
-  short walk from the Zhongshan Park / Leifeng Pagoda area — free or low-cost to
-  enter (bring ID), best visited on a weekday morning when the galleries are
-  near-empty and the lake path outside is still cool and shaded.
+description: Zhejiang Art Museum sits on Nanshan Road along West Lake's southern shore, a short walk from the Leifeng Pagoda area — free or low-cost to enter (bring ID), best visited on a Tuesday-to-Friday morning (it is closed on Mondays, except public holidays), when the galleries are near-empty and the lake path outside is still cool and shaded.
 country: China
 region: Hangzhou
 category: attraction
@@ -25,44 +21,21 @@ place:
 tags:
   - hangzhou
   - museum
-quickAnswer: >-
-  Zhejiang Art Museum sits on Nanshan Road along West Lake's southern shore, a
-  short walk from the Zhongshan Park / Leifeng Pagoda area — free or low-cost to
-  enter (bring ID), best visited on a weekday morning when the galleries are
-  near-empty and the lake path outside is still cool and shaded. Give it 45–90
-  minutes depending on the current exhibition, then fold it into a wider stroll
-  around the lake.
+quickAnswer: Zhejiang Art Museum sits on Nanshan Road along West Lake's southern shore, a short walk from the Leifeng Pagoda area — free or low-cost to enter (bring ID), best visited on a Tuesday-to-Friday morning (it is closed on Mondays, except public holidays), when the galleries are near-empty and the lake path outside is still cool and shaded. Give it 45–90 minutes depending on the current exhibition, then fold it into a wider stroll around the lake.
 faq:
   - q: How do I get to Zhejiang Art Museum?
-    a: >-
-      It's at 138 Nan Shan Lu on the southern shore of West Lake, Hangzhou.
-      There's no metro stop right outside, so walk along the lakeside from
-      Leifeng Pagoda or the Su Causeway (10–15 minutes), or take a taxi/bus
-      along Nanshan Road.
+    a: It's at 138 Nan Shan Lu on the southern shore of West Lake, Hangzhou. There's no metro stop right outside, so walk along the lakeside from Leifeng Pagoda or the Su Causeway (10–15 minutes), or take a taxi/bus along Nanshan Road.
   - q: How much does it cost to enter?
-    a: >-
-      Admission policies and prices at Chinese public art museums change
-      periodically and sometimes vary by exhibition, so check current admission
-      (many public museums in China are free or low-cost with ID) before you go
-      rather than assuming.
+    a: Admission policies and prices at Chinese public art museums change periodically and sometimes vary by exhibition, so check current admission (many public museums in China are free or low-cost with ID) before you go rather than assuming.
   - q: How long should I spend there?
-    a: >-
-      Budget 45 minutes for a quick visit through one or two galleries, or up to
-      90 minutes if a major exhibition is running and you want to read the
-      calligraphy and labels closely.
+    a: Budget 45 minutes for a quick visit through one or two galleries, or up to 90 minutes if a major exhibition is running and you want to read the calligraphy and labels closely.
   - q: When is the best time to visit?
-    a: >-
-      Weekday mornings are calmest, and spring or autumn gives the best light
-      and comfortable walking weather along the lake outside. Avoid midday in
-      peak summer heat if you're combining it with lakeside walking.
+    a: Tuesday to Friday mornings are calmest, and spring or autumn gives the best light and comfortable walking weather along the lake outside. Avoid midday in peak summer heat if you're combining it with lakeside walking.
   - q: What's nearby that I can combine with a visit?
-    a: >-
-      Leifeng Pagoda, the Su Causeway, and the China Academy of Art's Nanshan
-      Road campus are all within easy walking distance, making it easy to build
-      a half-day loop around West Lake's southern shore.
+    a: Leifeng Pagoda, the Su Causeway, and the China Academy of Art's Nanshan Road campus are all within easy walking distance, making it easy to build a half-day loop around West Lake's southern shore.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2027-01-01'
 photoless: true
 ---
 
@@ -74,7 +47,7 @@ It's a palate-cleanser between temple visits and lakeside photo stops, the kind 
 
 ## Getting there
 
-The museum sits at 138 Nan Shan Lu, on the southern arc of West Lake, in a stretch of the lakeshore locals call Nanshan Road, the same road that strings together the China Academy of Art's main campus, Liuhe area approaches, and the causeway toward Leifeng Pagoda. If you're coming from the lake itself, walk along the water past the willow trees and pedalo docks on Nanshan Road; the museum's low-slung, dark-toned building with its angular roofline is easy to spot set back from the road.
+The museum sits at 138 Nan Shan Lu, on the southern arc of West Lake, in a stretch of the lakeshore locals call Nanshan Road, the same road that strings together the China Academy of Art's main campus and the causeway toward Leifeng Pagoda. If you're coming from the lake itself, walk along the water past the willow trees and pedalo docks on Nanshan Road; the museum's low-slung, dark-toned building with its angular roofline is easy to spot set back from the road.
 
 Most visitors combine it on foot with Leifeng Pagoda (10–15 minutes' walk) or the Su Causeway. There's no metro station directly outside, so a taxi, bike-share, or the bus routes running along Nanshan Road are your practical options. Ask your hotel to confirm the current best bus number, since routes shift.
 
@@ -90,7 +63,7 @@ Plan on 45 minutes for a quick pass through one or two galleries, or up to 90 mi
 
 ## How to visit like a local
 
-Go on a weekday morning, right after opening if you can manage it. Locals treat this stretch of Nanshan Road as an early lap around the lake before the tour groups arrive, and the museum benefits from the same lull. Bring a passport or ID, since Chinese museums typically require it for entry even when admission is free, and don't assume you can just walk in with a bag. Larger bags often need to go through a checkpoint or storage.
+Go on a Tuesday-to-Friday morning, right after the 9am opening if you can manage it. Locals treat this stretch of Nanshan Road as an early lap around the lake before the tour groups arrive, and the museum benefits from the same lull. Bring a passport or ID, since Chinese museums typically require it for entry even when admission is free, and don't assume you can just walk in with a bag. Larger bags often need to go through a checkpoint or storage.
 
 Payment for any café or shop on site will be almost entirely mobile (WeChat Pay/Alipay) rather than cash, so have a Chinese payment app set up beforehand if you plan to buy anything. Dress and behave as you would in any quiet gallery: voices low, no flash photography near works on paper, and no touching scrolls or frames. The mistake first-time visitors make is treating this as a five-minute photo-op between West Lake sights.
 

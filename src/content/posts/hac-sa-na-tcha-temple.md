@@ -31,20 +31,21 @@ place:
 tags:
   - macau peninsula
   - historic site
-quickAnswer: "Na Tcha Temple sits on the Macau peninsula, directly beside the Ruins of St. Paul's, about a 10-minute uphill walk from Senado Square. Plan on 15 to 20 minutes, add the old city wall and the Na Tcha Exhibition Hall next door, and check opening times locally before you go."
+quickAnswer: Na Tcha Temple sits on the Macau peninsula, directly beside the Ruins of St. Paul's, about a 10-minute uphill walk from Senado Square. Plan on 15 to 20 minutes and add the old city wall and the Na Tcha Exhibition Hall next door. The temple opens from 8am to 5pm; the exhibition hall opens from 10am to 6pm and is closed on Wednesdays.
 faq:
-  - q: "Where is Na Tcha Temple?"
-    a: "On the Macau peninsula, right beside the Ruins of St. Paul's."
-  - q: "How do I get to Na Tcha Temple?"
-    a: "Walk uphill from Senado Square along Rua de São Domingos and Rua de São Paulo to the Ruins of St. Paul's. The temple is just behind the left side of the façade, about 10 minutes from the square."
-  - q: "How long should I spend there?"
-    a: "The temple itself takes 15 to 20 minutes. Allow about an hour to include the Old City Walls, the Na Tcha Exhibition Hall and the Ruins of St. Paul's."
-  - q: "When is the best time to visit?"
-    a: "Na Tcha's birthday on the 18th day of the fifth lunar month, usually in June, brings processions and lion dances. On normal days, the area is calmer before tour groups reach St. Paul's or late in the afternoon. Check opening times locally."
-  - q: "What else is nearby?"
-    a: "Right next door are the Na Tcha Exhibition Hall, a section of the Old City Walls, the Ruins of St. Paul's and the Museum of Sacred Art and Crypt. Mount Fortress and the Macau Museum are a short climb east."
+  - q: Where is Na Tcha Temple?
+    a: On the Macau peninsula, right beside the Ruins of St. Paul's.
+  - q: How do I get to Na Tcha Temple?
+    a: Walk uphill from Senado Square along Rua de São Domingos and Rua de São Paulo to the Ruins of St. Paul's. The temple is just behind the left side of the façade, about 10 minutes from the square.
+  - q: How long should I spend there?
+    a: The temple itself takes 15 to 20 minutes. Allow about an hour to include the Old City Walls, the Na Tcha Exhibition Hall and the Ruins of St. Paul's.
+  - q: When is the best time to visit?
+    a: Na Tcha's birthday on the 18th day of the fifth lunar month, usually in June, brings processions and lion dances. On normal days, the area is calmer before tour groups reach St. Paul's or late in the afternoon, before the temple closes.
+  - q: What else is nearby?
+    a: Right next door are the Na Tcha Exhibition Hall, a section of the Old City Walls, the Ruins of St. Paul's and the Museum of Sacred Art and Crypt. Mount Fortress and the Macau Museum are a short climb east.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Beside the façade
@@ -60,14 +61,14 @@ The contrast is the point. A Jesuit church front looms over it while incense smo
 Next to the temple you will find:
 - **A surviving section of the Old City Walls**, built from chunam, a compacted mix of earth, sand, straw and oyster shells
 - **The Na Tcha Exhibition Hall**, which displays ritual objects and explains the festival
-- **The Museum of Sacred Art and Crypt**, behind the St. Paul's façade
+- **The Museum of Sacred Art and Crypt**, behind the St. Paul's façade (closes at 2pm on Tuesdays)
 - **Mount Fortress and the Macau Museum**, up the stairs to the east
 
 ## Getting there on foot
 
 Walk it. From Senado Square, follow the tiled lanes of Rua de São Domingos and Rua de São Paulo uphill, past the almond-cookie and jerky shops, to the foot of the Ruins steps. Climb them, then bear left around the façade.
 
-The whole loop takes about an hour, including the temple, the wall, the exhibition hall and St. Paul's. Before you build a day around the temple and exhibition hall, check their opening hours on site or in the Macao Government Tourism Office listings.
+The whole loop takes about an hour, including the temple, the wall, the exhibition hall and St. Paul's. The temple is open from 8am to 5pm. The exhibition hall opens from 10am to 6pm, with last admission at 5:30pm, and is closed on Wednesdays.
 
 ## Stepping inside a working shrine
 
@@ -79,4 +80,4 @@ Locals still worship here, so it is not a museum. It is a quieter find than the 
 - Do not point at the deity's statue, and keep your voice down inside.
 - If you want to give something, use the offering box rather than handing money to anyone.
 
-Time a visit for Na Tcha's birthday on the 18th day of the fifth lunar month, usually in June. Look up the exact date for the year you travel. Around then, the neighbourhood holds processions, lion dances and Cantonese opera, and the lane is busier than usual. On ordinary days, come before the tour groups reach St. Paul's, or late in the afternoon.
+Time a visit for Na Tcha's birthday on the 18th day of the fifth lunar month, usually in June. Look up the exact date for the year you travel. Around then, the neighbourhood holds processions, lion dances and Cantonese opera, and the lane is busier than usual. On ordinary days, come before the tour groups reach St. Paul's, or late in the afternoon before the temple closes.

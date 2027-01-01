@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nape-flora-garden
-srcHash: '0f77eaa30914'
+srcHash: '546fe4106867'
 title: 'Jardín de Flora: guía de viaje por NAPE (4.2★)'
 description: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. Con una valoración de 4.2★ (597 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. El recinto permanece abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que de 10am a 9pm se llena de gente.
@@ -38,7 +38,7 @@ Arriba, a poca distancia a pie, le esperan tres lugares:
 
 Los tres forman parte del Centro Histórico de Macao, declarado Patrimonio Mundial por la UNESCO. Por eso, el teleférico resulta la forma más cómoda de subir para quien prefiera no afrontar la colina a pie.
 
-El teleférico tiene un horario independiente del parque y suele cerrar un día a la semana. Antes de organizar la visita en función de él, consulte el horario y la tarifa vigentes en la estación o en la web de la Dirección de Turismo del Gobierno de Macao (Macao Government Tourism Office).
+El teleférico tiene un horario independiente del parque y no funciona los lunes. Antes de organizar la visita en función de él, consulte el horario y la tarifa vigentes en la estación o en la web de la Dirección de Turismo del Gobierno de Macao (Macao Government Tourism Office).
 
 ## Un paseo por el recinto
 

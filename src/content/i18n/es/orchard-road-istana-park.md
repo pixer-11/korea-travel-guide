@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: orchard-road-istana-park
-srcHash: '299ed6328a4e'
+srcHash: '46249a9c7359'
 title: 'Istana Park: guía de viaje de Orchard Road (4,3★)'
 description: 'Istana Park se encuentra en el extremo superior de Orchard Road, justo donde Penang Road y Penang Lane se cruzan con la calle comercial, frente a las puertas principales del Istana. 4,3★ (650 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Istana Park se encuentra en el extremo superior de Orchard Road, justo donde Penang Road y Penang Lane se cruzan con la calle comercial, frente a las puertas principales del Istana. Permanece abierto las 24 horas y rara vez hay aglomeraciones; el tramo más tranquilo va de 7 a 8 de la mañana entre semana y de 7 a 9 de la mañana los fines de semana. Con 15 o 20 minutos basta: alcanza para recorrer el estanque reflectante, ver el Festival Arch y tomar un café antes de que abran los centros comerciales.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con 15 o 20 minutos alcanza para ver el Festival Arch, recorrer el estanque reflectante y tomar algo en la cafetería.
   - q: ¿Qué hay cerca para extender la visita?
-    a: Fort Canning Park queda a 10 o 15 minutos a pie hacia el noroeste, y la franja principal de centros comerciales de Orchard Road (Ion Orchard, Takashimaya, Paragon) comienza a pocos minutos a pie hacia el sur.
+    a: Fort Canning Park queda a 10 o 15 minutos a pie hacia el sureste, y la franja principal de centros comerciales de Orchard Road (Ion Orchard, Takashimaya, Paragon) se encuentra más arriba por Orchard Road, hacia el oeste.
 ---
 
 La mayoría de las personas que suben por Orchard Road hacia Dhoby Ghaut van camino a otro sitio: un centro comercial, un hotel, las puertas del Istana en una de sus escasas jornadas de puertas abiertas. Istana Park es esa franja verde que se atraviesa sin detenerse, y precisamente por eso vale la pena dedicarle diez minutos más.
@@ -55,7 +55,7 @@ No hay taquilla, ni puerta de acceso, ni horario fijo que planificar, así que l
 
 ## Con qué combinarlo
 
-Al situarse en el extremo más tranquilo de Orchard Road, Istana Park funciona mejor como parada complementaria que como destino independiente. Fort Canning Park queda a 10 o 15 minutos a pie hacia el noroeste, ideal si se busca más vegetación y vistas desde lo alto de una colina. En la dirección contraria, la franja principal de centros comerciales de Orchard Road (Ion Orchard, Takashimaya, Paragon) comienza a pocos minutos a pie hacia el sur.
+Al situarse en el extremo más tranquilo de Orchard Road, Istana Park funciona mejor como parada complementaria que como destino independiente. Fort Canning Park queda a 10 o 15 minutos a pie hacia el sureste, ideal si se busca más vegetación y vistas desde lo alto de una colina. En la dirección contraria, la franja principal de centros comerciales de Orchard Road (Ion Orchard, Takashimaya, Paragon) se encuentra más arriba por Orchard Road, hacia el oeste.
 
 Si la jornada ya incluye pasar por Dhoby Ghaut para el intercambiador de MRT, desviarse por el parque no cuesta nada extra y añade algo de sombra y agua al recorrido antes de adentrarse en el cemento de la zona comercial.
 

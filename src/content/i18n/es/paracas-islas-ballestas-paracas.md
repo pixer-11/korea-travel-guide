@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: paracas-islas-ballestas-paracas
-srcHash: '9785033705f1'
+srcHash: 'f221fa897c36'
 title: 'Islas Ballestas: guía de viaje de Paracas (4.8★)'
-description: 'Las Islas Ballestas solo pueden verse en una excursión en lancha que sale del muelle El Chaco, en Paracas. El recorrido de ida y vuelta dura unas dos horas y no se permite desembarcar. 4.8★ (178 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La única manera de ver las Islas Ballestas es en una excursión en lancha desde el muelle El Chaco, en Paracas. El trayecto de ida y vuelta dura unas dos horas y está prohibido desembarcar. Las salidas se programan entre las 8am y la 1pm. Como el viento arrecia a medida que avanza el día, el mar suele estar más tranquilo en la primera salida.
+description: 'Las Islas Ballestas solo pueden verse en una excursión en lancha que sale de Paracas, desde el muelle El Chaco o desde la marina turística. El recorrido de ida y vuelta dura unas dos horas y no se permite desembarcar. 4.8★ (178 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La única manera de ver las Islas Ballestas es en una excursión en lancha que sale de Paracas, desde el muelle El Chaco o desde la marina turística. El trayecto de ida y vuelta dura unas dos horas y está prohibido desembarcar. Las salidas se programan entre las 8am y la 1pm. Como el viento arrecia a medida que avanza el día, el mar suele estar más tranquilo en la primera salida.
 faq:
   - q: ¿Se puede desembarcar en las Islas Ballestas?
     a: No. Las islas están protegidas dentro de la Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras, por lo que todas las excursiones se hacen desde el agua, navegando muy cerca de los acantilados.
   - q: ¿A qué hora salen las lanchas hacia las Islas Ballestas?
-    a: Las salidas desde el muelle El Chaco, en Paracas, se programan entre las 8am y la 1pm. El viento suele ir arreciando a lo largo de la mañana, así que el agua acostumbra a estar más tranquila en la primera salida.
+    a: Las salidas se programan entre las 8am y la 1pm. El viento suele ir arreciando a lo largo de la mañana, así que el agua acostumbra a estar más tranquila en la primera salida.
   - q: ¿Cuánto dura la excursión a las Islas Ballestas?
-    a: Unas dos horas, que incluyen la parada frente al geoglifo de El Candelabro, la vuelta alrededor de las islas y el regreso a El Chaco.
+    a: Unas dos horas, que incluyen la parada frente al geoglifo de El Candelabro, la vuelta alrededor de las islas y el regreso.
   - q: ¿Qué animales se pueden ver?
     a: Lobos marinos, pingüinos de Humboldt, piqueros peruanos, guanayes y pelícanos peruanos. Las aves marinas ocupan casi todas las cornisas.
   - q: ¿Se puede hacer como excursión de un día desde Lima?
@@ -29,9 +29,9 @@ Las islas forman parte de la Reserva Nacional Sistema de Islas, Islotes y Puntas
 - Miles de piqueros peruanos, guanayes y pelícanos peruanos
 - Los antiguos muelles de carga de guano y las casetas de los guardianes en la isla más grande
 
-## La ruta desde El Chaco
+## La ruta hacia las islas
 
-Todas las excursiones parten de El Chaco, la pequeña franja costera del pueblo de Paracas. Casi todas las embarcaciones son lanchas a motor descubiertas, con filas de bancos y chalecos salvavidas. A la ida hacen una parada frente a la península de Paracas para contemplar El Candelabro, una enorme figura con forma de candelabro excavada en una ladera de arena. Se desconoce quién la trazó y en qué época, y solo se aprecia bien desde el mar.
+Las excursiones parten de El Chaco, la pequeña franja costera del pueblo de Paracas, o de la Marina Turística de Paracas. Casi todas las embarcaciones son lanchas a motor descubiertas, con filas de bancos y chalecos salvavidas. A la ida hacen una parada frente a la península de Paracas para contemplar El Candelabro, una enorme figura con forma de candelabro excavada en una ladera de arena. Se desconoce quién la trazó y en qué época, y solo se aprecia bien desde el mar.
 
 Desde allí, la lancha avanza a toda velocidad hasta las islas, las rodea despacio y regresa directamente. En total se pasan unas dos horas en el agua. La mayoría de los viajeros completa la excursión con una tarde en la Reserva Nacional de Paracas, en tierra firme, donde hay playas de arena roja y miradores sobre los acantilados.
 

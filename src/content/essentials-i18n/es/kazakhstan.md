@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kazakhstan
-srcHash: f54aed71aebb
+srcHash: 807bb7cd46b0
 title: 'Kazajistán: lo esencial para viajar — visado, transporte y más'
 description: 'Lo que debes saber antes de viajar a Kazajistán: visado y requisitos de entrada vigentes, cómo moverte por el país, dinero, la mejor época para ir y números de emergencia, con fuentes oficiales.'
 ---
@@ -51,6 +51,6 @@ Ten en cuenta que las ambulancias no son fiables fuera de las grandes ciudades, 
 - [Portal de Visados y Migración de la República de Kazajistán (e-visa, ETA/QazETA, notificación migratoria)](https://www.vmp.gov.kz/en/)
 - [Ministerio de Relaciones Exteriores de la República de Kazajistán, información sobre la e-visa](https://www.gov.kz/org/mfa/activities/34748?lang=en)
 - [eGov.kz, el portal de gobierno electrónico de Kazajistán, servicios de visado y migración para extranjeros](https://egov.kz/cms/en/articles/rk_visa_obtaining)
-- [Portal nacional de turismo de Kazajistán (Kazakh Tourism)](https://www.kazakh.travel/en/)
+- [Portal nacional de turismo de Kazajistán (Kazakh Tourism)](https://kazakhstan.travel/en)
 - [Sitio oficial del Metro de Almaty](https://almatymetro.kz/)
 - [Tarjeta de transporte Onay, pagos del transporte público de Almaty](https://onay.kz/)

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mont-saint-michel-tour-gabriel
-srcHash: 'f8be88b51274'
+srcHash: 'fdf24b47d858'
 title: 'Tour Gabriel: guía de viaje del Mont Saint-Michel'
 description: 'La Tour Gabriel es una torre artillera del siglo XVI en el extremo oeste del Mont Saint-Michel. Suele estar cerrada: se va a ver los muros y la bahía.'
-quickAnswer: 'La Tour Gabriel es una torre artillera del siglo XVI en el extremo oeste del Mont Saint-Michel, y se ve por fuera: la puerta suele estar cerrada. El 19 y el 20 de septiembre de 2026, en las Jornadas Europeas del Patrimonio, la abadía organizó unas pocas visitas guiadas gratuitas con reserva, y se llenaron todas. Para llegar, gire a la izquierda antes de la puerta principal en lugar de entrar con la multitud. Con diez o quince minutos basta para ver los muros y la bahía.'
+quickAnswer: 'La Tour Gabriel es una torre artillera del siglo XVI en el extremo oeste del Mont Saint-Michel, y se ve por fuera: la puerta suele estar cerrada. El 19 y el 20 de septiembre de 2026, en las Jornadas Europeas del Patrimonio, la abadía organizó unas pocas visitas guiadas gratuitas con reserva. Para llegar, gire a la izquierda antes de la puerta principal en lugar de entrar con la multitud. Con diez o quince minutos basta para ver los muros y la bahía.'
 faq:
   - q: ¿Se puede entrar en la Tour Gabriel?
-    a: En un día normal, no. La abadía la describe como muy bien conservada pero poco accesible, y solo la abre en visitas guiadas ocasionales. Las del 19 y el 20 de septiembre de 2026 eran gratuitas, exigían reserva y se completaron. Si le interesa entrar, consulte el programa de la abadía antes de las Jornadas Europeas del Patrimonio, en septiembre.
+    a: En un día normal, no. La abadía la describe como muy bien conservada pero poco accesible, y solo la abre en visitas guiadas ocasionales. Las del 19 y el 20 de septiembre de 2026 eran gratuitas y exigían reserva. Si le interesa entrar, consulte el programa de la abadía antes de las Jornadas Europeas del Patrimonio, en septiembre.
   - q: ¿Dónde está exactamente?
     a: 'En el extremo oeste de la roca, al pie de las murallas. Al llegar por la pasarela, no entre por la puerta principal, la Porte de l’Avancée: siga por la izquierda hacia la muralla exterior de ese lado.'
   - q: ¿De cuándo es y quién era Gabriel?
@@ -20,7 +20,7 @@ faq:
 
 ## Una torre, no un museo
 
-Algunos mapas y fichas presentan la Tour Gabriel como un museo. No lo es: no hay taquilla, ni exposición, ni horario. Lo que hay es la pieza de arquitectura artillera mejor conservada del Mont Saint-Michel, con los pies en la bahía, en el lado de la roca que casi ningún visitante de un día llega a ver.
+La Tour Gabriel no es un museo: no hay taquilla, ni exposición, ni horario. Lo que hay es la pieza de arquitectura artillera mejor conservada del Mont Saint-Michel, con los pies en la bahía, en el lado de la roca que casi ningún visitante de un día llega a ver.
 
 ## Cómo llegar
 

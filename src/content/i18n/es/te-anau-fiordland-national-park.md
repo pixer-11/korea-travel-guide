@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: te-anau-fiordland-national-park
-srcHash: '3edb351da954'
+srcHash: '521c3399db99'
 title: 'Parque Nacional de Fiordland: guía de viaje desde Te Anau (4.8★)'
 description: 'La mejor base para recorrer el Parque Nacional de Fiordland es Te Anau, un pueblo a orillas del lago situado en el límite oriental del parque y punto de partida hacia Milford Sound, Doubtful Sound y los senderos Kepler y Milford. 4.8★ (282 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'La mejor base para recorrer el Parque Nacional de Fiordland es Te Anau, un pueblo a orillas del lago situado en el límite oriental del parque y punto de partida hacia Milford Sound, Doubtful Sound y los senderos Kepler y Milford. Los fines de semana, los momentos de mayor tranquilidad son de 8am–9am, de 3pm–4pm y de 6pm–9pm; procure no llegar a los puntos más concurridos entre 7am–8am, 10am–11am o 12pm–1pm. Conviene dedicarle al menos dos días completos: uno a la carretera de Milford y otro a un lago, una cueva o una caminata.'
 faq:
   - q: ¿Cómo se llega de Te Anau a Milford Sound?
-    a: 'En coche por la Carretera Estatal 94: son unos 120 km y aproximadamente dos horas sin paradas. Calcule más tiempo si quiere detenerse en Mirror Lakes, el túnel Homer y The Chasm. Después de Te Anau no hay gasolineras y apenas hay cobertura móvil, así que llene el depósito y descargue los mapas antes de salir. También salen excursiones en autocar desde el pueblo.'
+    a: 'En coche por la Carretera Estatal 94: son unos 120 km y aproximadamente dos horas sin paradas. Calcule más tiempo si quiere detenerse en Mirror Lakes y el túnel Homer. The Chasm está cerrado por obras, que deberían terminar antes de finales de enero de 2027. Después de Te Anau no hay gasolineras y apenas hay cobertura móvil, así que llene el depósito y descargue los mapas antes de salir. También salen excursiones en autocar desde el pueblo.'
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque Nacional de Fiordland?
     a: Los fines de semana, la afluencia es menor de 8am–9am, de 3pm–4pm y de 6pm–9pm. Conviene evitar las franjas de 7am–8am, 10am–11am y 12pm–1pm, que son las de mayor afluencia. No hay datos disponibles para los días laborables.
   - q: ¿Milford Sound o Doubtful Sound?
@@ -31,7 +31,7 @@ La Carretera Estatal 94 (State Highway 94) une Te Anau con Milford Sound a lo la
 - **Valle de Eglinton:** amplias llanuras de pastizal flanqueadas a ambos lados por bosque de hayas.
 - **Mirror Lakes:** una breve pasarela de madera desde la que, en las mañanas sin viento, los montes Earl se reflejan invertidos sobre el agua quieta.
 - **Túnel Homer:** una galería de un solo carril excavada en el granito y regulada por semáforos, donde no es raro que los keas se paseen entre los coches que esperan.
-- **The Chasm:** un corto circuito por el bosque que lleva hasta el lugar donde el río Cleddau ha horadado la roca.
+- **The Chasm:** un corto paseo por el bosque que lleva hasta el lugar donde el río Cleddau ha horadado la roca. El paraje y su aparcamiento están cerrados por obras, que deberían terminar antes de finales de enero de 2027.
 
 Más allá de Te Anau no hay gasolineras y la cobertura móvil es prácticamente nula durante el trayecto, así que llene el depósito y descargue los mapas antes de salir del pueblo. En invierno, lleve cadenas: la carretera puede cerrarse por riesgo de aludes.
 

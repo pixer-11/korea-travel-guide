@@ -21,6 +21,7 @@ import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cos
 import { slugify } from './lib/slugify.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { editFrontmatter, readFrontmatter } from './lib/frontmatter-edit.mjs';
+import { dropDeadSources } from './lib/official-link.mjs';
 import { REQUIRED_H2, carryExtraSections, datedSentences, keepQuotedSection, requiredOnly } from './lib/essentials-sections.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
 import { withArticle } from '../src/i18n/country-article.mjs';
@@ -182,6 +183,9 @@ async function main() {
         if (kept !== body) console.log(`  ${c.name} — "Best time to visit" kept as it was: the season rows quote it`);
         body = kept;
       }
+      const sources = await dropDeadSources(body);
+      if (sources.dropped.length) console.log(`  ${c.name} — source page gone, line left out: ${sources.dropped.join(' · ')}`);
+      body = sources.md;
       const today = new Date().toISOString().slice(0, 10);
       const fm =
         `---\n` +

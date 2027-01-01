@@ -55,23 +55,24 @@ tags:
   - "night view"
 quickAnswer: "Ruakuri Bushwalk in Waitomo is a short loop at the end of Ruakuri Road through limestone tunnels, cave mouths and native bush above the Waitomo Stream, and it takes about 30–45 minutes. Come after dark for wild glowworms: it is usually quietest between 10pm and 11pm. Avoid weekends between 10am and 6pm, when the track sees its heaviest foot traffic."
 faq:
-  - q: "When is the quietest time to visit Ruakuri Bushwalk?"
-    a: "It's typically quietest between 10pm and 11pm on both weekdays and weekends, which is also prime glowworm-viewing time. Avoid weekends between 10am and 6pm, the busiest window."
-  - q: "How long does the Ruakuri Bushwalk take?"
-    a: "The loop is under a couple of kilometres and takes most people 30–45 minutes. Allow more time at night, when you'll stop often to let your eyes adjust to the glowworms."
-  - q: "Can you see glowworms on the Ruakuri Bushwalk?"
-    a: "Yes. Wild glowworms line the overhangs and banks along the track and are visible after dark. Switch off your torch at each patch, use no flash and don't touch the hanging threads."
-  - q: "How do I get to the Ruakuri Bushwalk?"
-    a: "Drive to the car park at 205 Ruakuri Road, a short drive from Waitomo village off Waitomo Caves Road. There are toilets and picnic tables at the car park. No public transport reaches it."
-  - q: "Is the Ruakuri Bushwalk the same as Ruakuri Cave?"
-    a: "No. The bushwalk is an open-access Department of Conservation track that needs no booking. Ruakuri Cave is a separate guided underground tour in the same area and requires a ticket."
+  - q: When is the quietest time to visit Ruakuri Bushwalk?
+    a: It's typically quietest between 10pm and 11pm on both weekdays and weekends, which is also prime glowworm-viewing time. Avoid weekends between 10am and 6pm, the busiest window.
+  - q: How long does the Ruakuri Bushwalk take?
+    a: The loop is under a couple of kilometres and takes most people 30–45 minutes. Allow more time at night, when you'll stop often to let your eyes adjust to the glowworms.
+  - q: Can you see glowworms on the Ruakuri Bushwalk?
+    a: Yes. Wild glowworms line the overhangs and banks along the track and are visible after dark. Switch off your torch at each patch, use no flash and don't touch the hanging threads.
+  - q: How do I get to the Ruakuri Bushwalk?
+    a: Drive to the car park at 205 Ruakuri Road, about five minutes from Waitomo village by way of Tumutumu Road. There are toilets and picnic tables at the car park. No public transport reaches it, but you can walk from Waitomo on the Waitomo Walkway.
+  - q: Is the Ruakuri Bushwalk the same as Ruakuri Cave?
+    a: No. The bushwalk is an open-access Department of Conservation track that needs no booking. Ruakuri Cave is a separate guided underground tour in the same area and requires a ticket.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Limestone, water and a roof of bush
 
-This is Waitomo's karst country without the guided tour. The loop starts at the car park at 205 Ruakuri Road and drops quickly into a gorge cut by the Waitomo Stream. Boardwalks and steps take you past cave entrances, under natural limestone bridges and through short rock tunnels.
+This is Waitomo's karst country without the guided tour. The loop starts at the car park at 205 Ruakuri Road and drops quickly into a gorge cut by the Waitomo Stream. A gravel track and steps take you past cave entrances, under natural limestone bridges and through short rock tunnels.
 
 Tree ferns and moss close in overhead, so the gorge stays shaded and damp even at midday. The stream is never far off. In places you look straight down into water running out of the rock, which explains how these hills got hollowed out.
 
@@ -96,13 +97,13 @@ The rules are simple, and they decide whether you see anything at all:
 - **No flash and no pointing beams** at the overhangs. Light makes glowworms dim their glow.
 - **Don't touch the threads.** The sticky silk lines hanging below each glowworm are how it catches food, and handling breaks them.
 - **Keep your voice low.** Sound carries in the gorge, and other walkers will be standing in the dark beside you.
-- **Stay on the boardwalk.** Steps are often wet and slippery, and the banks are fragile.
+- **Stay on the track.** Steps are often wet and slippery, and the banks are fragile.
 
 Wear shoes with grip and bring a warm layer. The gorge holds cold air after sunset. You don't need to book, but check the Department of Conservation website for track closures before a night visit, especially after heavy rain.
 
 ## Getting there and what's nearby
 
-Ruakuri Road branches off Waitomo Caves Road just west of Waitomo village. The car park is a short drive from the village and has toilets and picnic tables. Waitomo is roughly an hour and a quarter by car from Hamilton and about three hours from Auckland. Public transport doesn't reach the track, so you'll need a car or a lift.
+From Waitomo village, follow Waitomo Village Road past the Glowworm Caves, turn left at the roundabout onto Tumutumu Road and watch for the bushwalk sign on your right. The car park is a short drive from the village and has toilets and picnic tables. Waitomo is roughly an hour and a quarter by car from Hamilton and about three hours from Auckland. Public transport doesn't reach the track, so drive, get a lift or walk from Waitomo on the Waitomo Walkway.
 
 Ruakuri Cave, the guided cave sharing the name, is run separately from the same area and needs a ticket. The Waitomo Glowworm Caves, with their boat ride, and Aranui Cave are a few minutes away by car.
 

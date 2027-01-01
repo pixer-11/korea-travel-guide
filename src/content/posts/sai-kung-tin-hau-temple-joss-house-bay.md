@@ -1,6 +1,6 @@
 ---
 title: 'Tin Hau Temple, Joss House Bay: Sai Kung Travel Guide (4.3★)'
-description: Tin Hau Temple, Joss House Bay, sits above Clear Water Bay in the Sai Kung district and opens daily 8am–5pm. 4.3★ (179 reviews). What visitors say, hours, and tips.
+description: Tin Hau Temple, Joss House Bay, sits on the northern shore of the bay in the Sai Kung district and opens daily 8am–5pm. 4.3★ (179 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sai Kung
 category: attraction
@@ -57,46 +57,33 @@ place:
 tags:
   - sai kung
   - historic site
-quickAnswer: >-
-  Tin Hau Temple, Joss House Bay, sits above Clear Water Bay in the Sai Kung
-  district and opens daily 8am–5pm. It's a quieter, under-the-radar stop even on
-  the goddess's own festival day, with the calmest visit between 8am and 9am on
-  weekdays. Weekends fill up fast between 9am and 4pm, so an early start pays
-  off.
+quickAnswer: Tin Hau Temple, Joss House Bay, sits on the northern shore of the bay in the Sai Kung district and opens daily 8am–5pm. It's a quieter, under-the-radar stop apart from the goddess's own festival day, with the calmest visit between 8am and 9am on weekdays. Weekends fill up fast between 9am and 4pm, so an early start pays off.
 faq:
-  - q: 'How do I get to Tin Hau Temple, Joss House Bay without a car?'
-    a: >-
-      Take minibus 16 from Sai Kung town toward Po Toi O, then walk up the
-      signposted staircase to the temple entrance.
+  - q: How do I get to Tin Hau Temple, Joss House Bay without a car?
+    a: Take green minibus 16 from Po Lam, in Tseung Kwan O, toward Po Toi O, ask the driver where to get off for the temple, then walk down to the shore.
   - q: What are the opening hours?
-    a: 'Open daily, 8am to 5pm, with no variation by day of week.'
+    a: Open daily, 8am to 5pm, with no variation by day of week.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 8am and 9am are calmest; weekends stay busy from 9am to
-      4pm, so arrive early if you want the halls to yourself.
+    a: Weekdays between 8am and 9am are calmest; weekends stay busy from 9am to 4pm, so arrive early if you want the halls to yourself.
   - q: How long should I plan for the visit?
-    a: >-
-      Around 30 to 45 minutes covers the temple and the staircase views; longer
-      if you linger by the harbour.
+    a: Around 30 to 45 minutes covers the temple and the staircase views; longer if you linger by the harbour.
   - q: Is there an entrance fee?
-    a: >-
-      No admission fee; donations for incense and offerings are optional and go
-      into marked boxes on site.
+    a: No admission fee; donations for incense and offerings are optional and go into marked boxes on site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2027-01-01'
 ---
-This is the largest and oldest of Hong Kong's Tin Hau temples, though the current structure has been rebuilt and renovated over the centuries. It sits on a slope overlooking Joss House Bay, the small inlet that takes its name directly from the temple. Fishing families have prayed here to Tin Hau, goddess of the sea, for protection on the water for generations.
+This is one of the oldest and largest of Hong Kong's Tin Hau temples, though the current structure has been rebuilt and renovated over the centuries. It faces the sea on the shore of Joss House Bay, the small inlet that takes its name directly from the temple. Fishing families have prayed here to Tin Hau, goddess of the sea, for protection on the water for generations.
 
 ## Finding your way to the temple
 
-There's no MTR station nearby; the practical route is bus or taxi from Sai Kung town or Clear Water Bay Road. Minibus 16 runs from Sai Kung to Po Toi O, from which it's a signposted walk up to the temple gate. Drivers can use the small car park just below the entrance, though it fills quickly on weekends.
+There's no MTR station nearby; the practical route is green minibus 16 from Po Lam toward Po Toi O, or a taxi. Get off before the village, walk down to the temple on the shore and allow for the climb back up.
 
-The approach itself is part of the experience: a steep staircase lined with incense coils and stone lions leads up from the road. Views open up over Joss House Bay and the moored fishing boats below. Give yourself 30 to 45 minutes, more if you want to sit and take in the harbour.
+The approach itself is part of the experience: a steep staircase lined with incense coils and stone lions leads down from the road. Views open up over Joss House Bay and the moored fishing boats below. Give yourself 30 to 45 minutes, more if you want to sit and take in the harbour.
 
 ## Reading the temple grounds
 
-Inside, the smell of sandalwood incense sits thick in the low-ceilinged main hall. The temple's centrepiece is a large carved stone, one of the oldest dated inscriptions in Hong Kong, recording the visit of two Song dynasty officials. Side halls hold smaller shrines to other folk deities, including Kwun Yum and the Earth God.
+Inside, the smell of sandalwood incense sits thick in the low-ceilinged main hall. A rock at the back of the temple carries an inscription from 1274, the oldest dated inscription known in Hong Kong. Side halls hold smaller shrines to other folk deities, including Kwun Yum and the Earth God.
 
 Outside, a huge incense burner stands permanently lit, and worshippers circle it clockwise before entering. A separate pavilion nearby houses a giant pair of fortune-telling blocks and a large ceremonial anchor, a nod to the temple's maritime purpose. Photography is generally fine outdoors; be more discreet inside if people are actively praying.
 
@@ -108,4 +95,4 @@ Weekends are busier, with steady footfall from 9am to 4pm as local families come
 
 ## What locals actually do there
 
-Regular worshippers bring their own incense sticks and small fruit offerings rather than buying elaborate sets. Bowing three times with incense held at chest height, facing the main altar, is the standard gesture; you're welcome to observe quietly without joining in. Donations go into marked boxes rather than to individuals collecting cash, and shoes stay on throughout. Since opening hours run only 8am to 5pm daily, plan to be back down the staircase before dusk, when the site closes and lighting on the path is minimal.
+Regular worshippers bring their own incense sticks and small fruit offerings rather than buying elaborate sets. Bowing three times with incense held at chest height, facing the main altar, is the standard gesture; you're welcome to observe quietly without joining in. Donations go into marked boxes rather than to individuals collecting cash, and shoes stay on throughout. Since opening hours run only 8am to 5pm daily, plan to be back up the staircase before dusk, when the site closes and lighting on the path is minimal.

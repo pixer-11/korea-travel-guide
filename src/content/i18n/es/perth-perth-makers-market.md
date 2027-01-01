@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: perth-perth-makers-market
-srcHash: 'aff3e6583174'
+srcHash: '55ce33fa2a73'
 title: 'Perth Makers Market: guía de viaje (4.6★)'
-description: En el 58 de Duncraig Rd, en Applecross, se celebra Perth Makers Market, un pequeño mercado de artículos hechos a mano situado en la orilla sur del río Swan, a unos 15–20 minutos en coche del centro de Perth. Tiene una valoración de 4.6★ (194 reseñas). Le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En el 58 de Duncraig Rd, en Applecross, se celebra Perth Makers Market, un pequeño mercado de artículos hechos a mano. Se encuentra en la orilla sur del río Swan, a unos 15–20 minutos en coche del centro de Perth. Como no abre a diario, sino en fechas concretas, conviene consultar las últimas publicaciones de los organizadores antes de ir. La visita puede completarse con un paseo por la ribera de Applecross.
+description: En el 58 de Duncraig Rd, en Applecross, se celebra Perth Makers Market, un mercado de artículos hechos a mano situado en la orilla sur del río Swan, a unos 15–20 minutos en coche del centro de Perth. Tiene una valoración de 4.6★ (194 reseñas). Le contamos qué opinan los visitantes, los horarios y algunos consejos.
+quickAnswer: En el 58 de Duncraig Rd, en Applecross, se celebra Perth Makers Market, un mercado de artículos hechos a mano. Se encuentra en la orilla sur del río Swan, a unos 15–20 minutos en coche del centro de Perth. Se celebra unos pocos domingos al año, de 9:30 a 15:00, así que antes de ir conviene confirmar la próxima fecha con el organizador, MarketLife. La visita puede completarse con un paseo por la ribera de Applecross.
 faq:
   - q: ¿Dónde se encuentra exactamente Perth Makers Market?
     a: Su dirección es 58 Duncraig Rd, Applecross WA 6153. Pertenece al municipio de Melville (City of Melville) y queda en la orilla sur del río Swan. Duncraig Road desciende hacia la zona de Applecross más próxima a Point Heathcote.
   - q: ¿Abre Perth Makers Market todos los fines de semana?
-    a: No lo dé por hecho. El mercado se celebra en fechas programadas, así que antes de desplazarse le recomendamos consultar las últimas publicaciones de los organizadores en redes sociales o las agendas de eventos, donde se anuncian la próxima fecha y los puestos participantes.
+    a: No. Se celebra solo unos pocos domingos al año. Antes de desplazarse, confirme la próxima fecha con el organizador, MarketLife, y consulte en sus redes sociales los puestos participantes.
   - q: ¿Cómo se llega sin coche?
     a: La línea de Mandurah le dejará en la estación de Canning Bridge. Desde allí puede tomar un autobús por Canning Highway o seguir a pie por las calles residenciales. Lo más sencillo, de todos modos, es pedir un vehículo con conductor desde el centro.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -20,9 +20,9 @@ faq:
 
 ## Un mercado en el que el protagonista es el artesano
 
-Quien vende cada pieza suele ser la misma persona que la ha creado. En eso consiste un mercado de artesanos, y por eso Perth Makers Market resulta tan distinto de los grandes mercados de fin de semana de la orilla norte del río. Aquí el vendedor puede explicarle cómo ha elaborado cada objeto, y usted puede preguntárselo.
+Quien vende cada pieza suele ser la misma persona que la ha creado. En eso consiste un mercado de artesanos, y por eso Perth Makers Market resulta tan distinto de los mercados de fin de semana de la orilla norte del río. Aquí el vendedor puede explicarle cómo ha elaborado cada objeto, y usted puede preguntárselo.
 
-El mercado se celebra en Applecross, un frondoso barrio ribereño del municipio de Melville (City of Melville) que muchos visitantes de Perth nunca llegan a conocer porque no cruzan el río. Las reseñas son unánimemente cálidas, aunque escasas, de modo que sigue siendo un hallazgo más tranquilo que los mercados más célebres de la ciudad.
+El mercado se celebra en Applecross, un frondoso barrio ribereño del municipio de Melville (City of Melville) que muchos visitantes de Perth nunca llegan a conocer porque no cruzan el río. El mercado se instala en los terrenos de Goolugatup Heathcote, un recinto cultural a orillas del río.
 
 ## Cómo llegar a Duncraig Road
 
@@ -38,9 +38,9 @@ El acceso discurre por un tranquilo barrio residencial. Como los mercados tempor
 
 ## Compruebe la fecha antes de salir
 
-Este mercado no abre todos los días. Los mercados de artesanos se celebran en fechas programadas, y Perth Makers Market no tiene un horario fijo publicado aquí.
+Este mercado no abre todos los días. Cada jornada del mercado de Applecross va de 9:30 a 15:00.
 
-La misma semana de su visita, consulte las publicaciones más recientes de los organizadores en redes sociales o en las agendas de eventos. Allí verá también qué puestos están confirmados, ya que la participación varía de un mercado a otro. Si va expresamente por un artesano concreto, asegúrese de que estará presente.
+El organizador, MarketLife, publica las fechas. También anuncia los mercados nocturnos de Perth Makers Market en Burswood Park, así que asegúrese de que su fecha corresponde a Applecross. Sus publicaciones en redes sociales son el mejor lugar para ver qué puestos están confirmados, ya que la participación varía de un mercado a otro. Si va expresamente por un artesano concreto, asegúrese de que estará presente.
 
 Para recorrerlo con calma, reserve alrededor de una hora. Si se detiene a charlar, necesitará más tiempo, y en un mercado así casi todo el mundo lo hace.
 
@@ -68,4 +68,4 @@ Ardross Street es la pequeña calle comercial de Applecross, con aire de pueblo,
 
 Si es de los viajeros que prefieren llevarse a casa una sola pieza con historia antes que una bolsa de recuerdos comprados en el aeropuerto, este mercado es para usted. Un objeto hecho a mano por un artesano de Australia Occidental ocupa menos en la maleta y significa más que un paño de cocina estampado.
 
-También es una buena opción para quienes se alojan al sur del río o van camino de Fremantle y buscan una parada más sosegada que el bullicio del centro. Si un itinerario apretado por Perth le ha dejado agotado, un pequeño mercado y unas vistas al río le ayudarán a recargar energías.
+También es una buena opción para quienes se alojan al sur del río o van camino de Fremantle y buscan una parada más sosegada que el bullicio del centro. Si un itinerario apretado por Perth le ha dejado agotado, un mercado y unas vistas al río le ayudarán a recargar energías.

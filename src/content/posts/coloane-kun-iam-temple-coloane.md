@@ -46,6 +46,7 @@ faq:
     a: Dress modestly and step over the raised threshold rather than on it. Don't touch offerings, give worshippers space, and ask before photographing anyone praying.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A shrine at village scale
 
@@ -114,7 +115,7 @@ No opening hours have been confirmed for this temple. Plan a daytime visit and c
 
 The temple is a short stop, so build an afternoon around it. Coloane Village has a cluster of sights within a few minutes' walk of each other:
 
-- **Chapel of St Francis Xavier.** A small, cream-and-blue Portuguese-era chapel on a square paved with wave-patterned stone, and the most photographed spot in the village.
+- **Chapel of St Francis Xavier.** A small, cream-and-white Portuguese-era chapel on a square paved with wave-patterned stone, and the most photographed spot in the village.
 - **Tam Kung Temple.** At the end of the waterfront road. It is known for a model boat carved from a whale bone.
 - **Tin Hau Temple.** The village shrine to the sea goddess, worth seeing alongside Kun Iam's.
 - **Lord Stow's Bakery.** The Coloane bakery credited with popularising the Portuguese-style egg tart in Macau. Expect a line.

@@ -70,7 +70,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: null
   - label: From the Port Hills to dinner on the tram
-    intro: Follow the valley track to Barnett Park Cave in Redcliffs this morning. Back in the centre, visit the Cardboard Cathedral and walk to Worcester Street for an afternoon circuit on the Christchurch Tram. In the evening, board the Christchurch Tramway Restaurant for a two-and-a-half-hour dinner.
+    intro: Follow the valley track to Barnett Park Cave in Redcliffs this morning. Back in the centre, visit the Cardboard Cathedral and walk to Worcester Street for an afternoon circuit on the Christchurch Tram. In the evening, board the Christchurch Tramway Restaurant for a two-hour dinner.
     stops:
       - slug: christchurch-barnett-park-cave
         slot: morning
@@ -99,7 +99,7 @@ itinerary:
       - slug: christchurch-christchurch-tramway-restaurant
         slot: evening
         why: Come back to Worcester Street in the evening for a leisurely dinner as the dining tram circles the centre. Book ahead, as all the tables are in a single carriage.
-        dwellMin: 150
+        dwellMin: 120
         walkToNext: null
     rainSwapSlug: null
 aiGenerated: true

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong
-srcHash: 30672598b764
+srcHash: f283d0145969
 title: 'Lo esencial para viajar a Hong Kong: visado, transporte y más'
 description: 'Todo lo que debes saber antes de viajar a Hong Kong: requisitos actuales de visado y entrada, cómo moverte por la ciudad, dinero, la mejor época para visitar y números de emergencia, con fuentes oficiales.'
 ---
@@ -60,5 +60,5 @@ En general, Hong Kong sigue siendo una ciudad muy segura para los viajeros, con 
 - [Junta de Turismo de Hong Kong: Números de emergencia y de utilidad](https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/emergency-useful-numbers.html)
 - [Sitio oficial de la Junta de Turismo de Hong Kong (DiscoverHongKong)](https://www.discoverhongkong.com/)
 - [MTR Corporation: Billetes y tarifas / Airport Express](https://www.mtr.com.hk/en/customer/tickets/tf_index.html)
-- [Departamento de Transporte: Servicios de taxi y requisitos de pago electrónico](https://www.td.gov.hk/en/)
+- [Departamento de Transporte: Servicios de taxi y requisitos de pago electrónico](https://www.td.gov.hk/en/home/index.html)
 - [Observatorio de Hong Kong: Avisos meteorológicos y señales de tifón](https://www.hko.gov.hk/)

@@ -32,10 +32,10 @@ place:
 tags:
   - mont saint-michel
   - fortification
-quickAnswer: 'Tour Gabriel is a 16th-century gun tower at the western end of Mont Saint-Michel, and you see it from outside: the door is normally locked. On September 19 and 20, 2026, during the European Heritage Days, the abbey ran a few free guided visits by reservation, and every place was taken. To reach it, turn left before the main gate instead of going in with the crowd. Ten to fifteen minutes is enough for the walls and the view over the bay.'
+quickAnswer: 'Tour Gabriel is a 16th-century gun tower at the western end of Mont Saint-Michel, and you see it from outside: the door is normally locked. On September 19 and 20, 2026, during the European Heritage Days, the abbey ran a few free guided visits by reservation. To reach it, turn left before the main gate instead of going in with the crowd. Ten to fifteen minutes is enough for the walls and the view over the bay.'
 faq:
   - q: Can you go inside Tour Gabriel?
-    a: Not on a normal day. The abbey calls it well preserved but hard to access, and opens it only for occasional guided visits. The ones on September 19 and 20, 2026 were free, had to be reserved and were fully booked. If you'd like to get in, look at the abbey's programme before the European Heritage Days in September.
+    a: Not on a normal day. The abbey calls it well preserved but hard to access, and opens it only for occasional guided visits. The ones on September 19 and 20, 2026 were free and had to be reserved. If you'd like to get in, look at the abbey's programme before the European Heritage Days in September.
   - q: Where exactly is Tour Gabriel?
     a: At the western tip of the rock, below the ramparts. As you arrive from the footbridge, keep left of the main entrance, the Porte de l'Avancée, and head for the outer wall on that side.
   - q: How old is it, and who was Gabriel?
@@ -46,11 +46,11 @@ faq:
     a: Don't do it on your own. The tide can come in faster than you can walk and there is quicksand in the bay. Walks across the sand go with a licensed guide.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## A tower, not a museum
 
-Some maps and listings describe Tour Gabriel as a museum. It isn't one: there's no ticket desk, no exhibition and no opening hours. What you get is the best-preserved piece of artillery architecture on Mont Saint-Michel, standing with its feet in the bay, on the side of the rock that most day visitors never see.
+Tour Gabriel isn't a museum: there's no ticket desk, no exhibition and no opening hours. What you get is the best-preserved piece of artillery architecture on Mont Saint-Michel, standing with its feet in the bay, on the side of the rock that most day visitors never see.
 
 ## Getting there
 

@@ -70,7 +70,7 @@ faq:
       next door are all within walking distance on the southern peninsula.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2027-01-01'
 ---
 
 ## A sailors' church on the peninsula's last hill
@@ -85,8 +85,8 @@ Next door is the Bishop's Residence, whose walls frame the courtyard. Below the 
 
 The terrace is why most people make the climb. From the railings the view runs:
 
-- **North-east:** Nam Van Lake and the Macau Tower
-- **South:** the Sai Van and Governador Nobre de Carvalho bridges arching across to Taipa
+- **East:** Nam Van Lake
+- **South:** the Macau Tower, and the Sai Van and Governador Nobre de Carvalho bridges arching across to Taipa
 - **West:** the Inner Harbour, with Zhuhai close enough to make out its apartment blocks
 
 Inside, the chapel is plain and quiet: wooden pews, an altar to Our Lady of Penha, and model ships that nod to the sailors' devotion. For most visitors, ten minutes in the nave and half an hour on the terrace is enough.

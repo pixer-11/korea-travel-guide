@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guia-chapel-of-our-lady-of-guia
-srcHash: 'ee4570ba48da'
+srcHash: '1a77d942ed1a'
 title: 'Capilla de Nuestra Señora de la Guía: guía de viaje'
 description: En lo alto de la Colina de la Guía, el punto más elevado de la península de Macao, la Capilla de Nuestra Señora de la Guía se alza dentro de la Fortaleza de la Guía, junto al faro de 1865.
 quickAnswer: Dentro de la Fortaleza de la Guía, en la colina del mismo nombre, se encuentra la Capilla de Nuestra Señora de la Guía. La colina es el punto más elevado de la península de Macao, y la capilla comparte recinto con el Faro de la Guía, de 1865. Abre todos los días de 10am a 5pm. Lo más cómodo es subir en el breve trayecto del Teleférico de la Guía, que sale del Jardín de Flora. Entre 45 y 60 minutos bastan para ver la capilla, sus frescos y las murallas de la fortaleza.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario de la Capilla de Nuestra Señora de la Guía?
     a: Abre los siete días de la semana, de 10am a 5pm, sin ningún día de cierre. Para contemplar con calma los frescos y recorrer las murallas, conviene llegar hacia las 4pm como muy tarde.
   - q: ¿Cómo se llega a la Fortaleza de la Guía y a la capilla?
-    a: El Teleférico de la Guía sale del Jardín de Flora (Jardim da Flora), en la Avenida de Sidónio Pais. El trayecto dura apenas un par de minutos y, desde la estación superior, un breve paseo señalizado conduce hasta la fortaleza. También se puede subir a pie por los senderos del circuito de la Colina de la Guía.
+    a: El Teleférico de la Guía sale del Jardín de Flora (Jardim da Flora), en la Avenida de Sidónio Pais (no funciona los lunes). El trayecto dura apenas un par de minutos y, desde la estación superior, un breve paseo señalizado conduce hasta la fortaleza. También se puede subir a pie por los senderos del circuito de la Colina de la Guía.
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
     a: Calcule entre 45 minutos y una hora para la capilla, el entorno del faro y las murallas. Si piensa visitar los túneles o bajar la colina a pie en lugar de tomar el teleférico, necesitará más tiempo.
   - q: ¿Se pueden fotografiar los frescos?
@@ -22,7 +22,7 @@ faq:
 
 Ningún otro punto de la península de Macao supera en altura a la Colina de la Guía. Cerca de la cumbre, tras las murallas de piedra de una fortaleza del siglo XVII, se levantan una pequeña capilla de gruesos muros blancos y sencillo campanario y, a su lado, un faro. Desde aquí arriba se divisan a sus pies las torres de los casinos y, a lo lejos, los puentes que se adentran en el estuario del río de las Perlas.
 
-Los soldados portugueses construyeron la fortaleza entre 1622 y 1638, y la capilla formaba parte del conjunto desde el principio. En 2005 pasó a integrarse en el Centro Histórico de Macao, declarado Patrimonio Mundial por la UNESCO. Como la mayoría de quienes visitan Macao nunca suben a la colina, la capilla suele ser un rincón tranquilo, muy lejos de las multitudes que se agolpan en las Ruinas de San Pablo.
+Los soldados portugueses construyeron la fortaleza entre 1622 y 1638. La capilla de su interior data de alrededor de 1622 y fue fundada originalmente por monjas clarisas. En 2005 pasó a integrarse en el Centro Histórico de Macao, declarado Patrimonio Mundial por la UNESCO. Como la mayoría de quienes visitan Macao nunca suben a la colina, la capilla suele ser un rincón tranquilo, muy lejos de las multitudes que se agolpan en las Ruinas de San Pablo.
 
 ## Los frescos ocultos bajo el enlucido
 
@@ -40,11 +40,11 @@ Lejos de ser una reconstrucción de museo, estos muros muestran el auténtico me
 
 Justo al lado de la capilla se alza el **Faro de la Guía**, una torre blanca que se encendió por primera vez en 1865 y que fue el primer faro moderno de la costa china. Por lo general, su interior no está abierto al público. Cerca se encuentra el mástil en el que antaño se izaban las señales de alerta de tifón de Macao.
 
-Rodear la cumbre siguiendo las murallas de la fortaleza permite contemplar la península en dirección al Puerto Exterior y, más allá, hasta Taipa. Bajo el fuerte, la ladera está horadada por una red de túneles militares y refugios antiaéreos, parte de la cual puede visitarse. Reserve entre 45 minutos y una hora para recorrer toda la cima, y algo más si piensa bajar a pie.
+Rodear la cumbre siguiendo las murallas de la fortaleza permite contemplar la península en dirección al Puerto Exterior y, más allá, hasta Taipa. Bajo el fuerte, la ladera está horadada por una red de túneles militares y refugios antiaéreos, y una de sus secciones, el Complejo A (Complex A), abre de martes a domingo, de 10:00 a 17:00. Reserve entre 45 minutos y una hora para recorrer toda la cima, y algo más si piensa bajar a pie.
 
 ## Cómo subir a la Colina de la Guía
 
-El **Teleférico de la Guía** parte del **Jardín de Flora (Jardim da Flora)**, en la Avenida de Sidónio Pais. Se trata de uno de los trayectos en teleférico público más cortos del mundo: sus pequeñas cabinas abiertas por los lados remontan la pendiente en un par de minutos. Desde la estación superior, un breve paseo señalizado lleva hasta la puerta de la fortaleza.
+El **Teleférico de la Guía** parte del **Jardín de Flora (Jardim da Flora)**, en la Avenida de Sidónio Pais, todos los días excepto los lunes. Se trata de uno de los trayectos en teleférico público más cortos del mundo: sus pequeñas cabinas abiertas por los lados remontan la pendiente en un par de minutos. Desde la estación superior, un breve paseo señalizado lleva hasta la puerta de la fortaleza.
 
 Quienes prefieran caminar encontrarán senderos que suben a la colina por varios flancos. Muchos de ellos enlazan con el **circuito de la Colina de la Guía**, un recorrido circular a la sombra de los árboles. Más que una excursión exigente, es una subida constante. Las zonas de Tap Seac y del Jardín de Flora son buenos puntos de partida. En la estación del Jardín de Flora se publican los horarios y las tarifas del teleférico, así que consúltelos allí antes de organizar el regreso.
 

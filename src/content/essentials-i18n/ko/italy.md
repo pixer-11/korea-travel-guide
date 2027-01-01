@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: italy
-srcHash: c1afb6203fd4
+srcHash: fd3dc8b731bc
 title: '이탈리아 여행 필수 정보: 비자, 교통수단 등'
 description: 이탈리아 출국 전 꼭 알아야 할 정보 — 최신 비자 및 입국 규정, 이동 수단, 환전 및 비용, 여행하기 좋은 시기, 긴급 연락처를 공식 출처와 함께 정리했습니다.
 ---
@@ -44,7 +44,7 @@ description: 이탈리아 출국 전 꼭 알아야 할 정보 — 최신 비자 
 
 ## 공식 출처
 
-- [이탈리아 셍겐 단기비자 포털 (외교부)](https://vistoperitalia.esteri.it/home/en)
+- [이탈리아 셍겐 단기비자 포털 (외교부)](https://vistoperitalia.esteri.it/)
 - [ETIAS EU 공식 정보 포털](https://travel-europe.europa.eu/etias_en)
 - [EU 이주·내무 총국: EES 및 스마트 국경 관련 업데이트](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/smart-borders_en)
 - [이탈리아 외교부 여행 안전 정보 (Viaggiare Sicuri)](https://www.viaggiaresicuri.mae.aci.it/)

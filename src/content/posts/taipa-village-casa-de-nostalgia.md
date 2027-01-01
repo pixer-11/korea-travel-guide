@@ -39,18 +39,19 @@ tags:
   - "museum"
 quickAnswer: "Casa de Nostalgia is one of the small house-museums in the mint-green row of colonial homes on Avenida da Praia in Taipa Village, Macau. It opens 10am to 7pm Tuesday to Sunday and is closed Mondays. Allow 20 to 40 minutes for the house, then pair it with the rest of the Taipa Houses, Our Lady of Carmel Church and the snack shops on Rua do Cunha."
 faq:
-  - q: "What days is Casa de Nostalgia open?"
-    a: "Tuesday to Sunday, 10am to 7pm. It is closed every Monday, so plan around that if you're visiting Macau over a long weekend."
-  - q: "How do I get to Casa de Nostalgia in Taipa Village?"
-    a: "Take the Macau LRT Taipa Line to Pai Kok station, then walk down to Avenida da Praia. You can also walk north from The Venetian Macao past the ponds, or use a free resort shuttle into Cotai and walk from there. The plus code 5H36+M3J will find it in map apps."
-  - q: "How long should I spend there?"
-    a: "The house itself takes about 20 to 40 minutes. Give yourself two to three hours to add the other Taipa Houses, the Church of Our Lady of Carmel and a snack crawl along Rua do Cunha."
-  - q: "Is it crowded?"
-    a: "It's one of the quieter stops in Taipa Village and is often calm inside. The surrounding village gets busier from the afternoon onwards as day-trippers arrive, so a morning visit tends to be more relaxed."
-  - q: "What's nearby?"
-    a: "The other Taipa Houses-Museum buildings share the same promenade. The 1885 Church of Our Lady of Carmel sits up the steps behind them, and the Rua do Cunha food lane, with its pork chop buns, almond cookies and serradura, is a few minutes' walk inland."
+  - q: What days is Casa de Nostalgia open?
+    a: Tuesday to Sunday, 10am to 7pm, with last admission at 6:30pm. It is closed every Monday, so plan around that if you're visiting Macau over a long weekend.
+  - q: How do I get to Casa de Nostalgia in Taipa Village?
+    a: Take the Macau LRT Taipa Line to Pai Kok station, then walk down to Avenida da Praia. You can also walk north from The Venetian Macao past the ponds, or use a free resort shuttle into Cotai and walk from there. The plus code 5H36+M3J will find it in map apps.
+  - q: How long should I spend there?
+    a: The house itself takes about 20 to 40 minutes. Give yourself two to three hours to add the other Taipa Houses, the Church of Our Lady of Carmel and a snack crawl along Rua do Cunha.
+  - q: Is it crowded?
+    a: It's one of the quieter stops in Taipa Village and is often calm inside. The surrounding village gets busier from the afternoon onwards as day-trippers arrive, so a morning visit tends to be more relaxed.
+  - q: What's nearby?
+    a: The other Taipa Houses-Museum buildings share the same promenade. The 1885 Church of Our Lady of Carmel sits up the steps behind them, and the Rua do Cunha food lane, with its pork chop buns, almond cookies and serradura, is a few minutes' walk inland.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A green house facing the old shoreline
@@ -89,7 +90,7 @@ The address is Avenida da Praia, plus code 5H36+M3J. Put that code into a map ap
 
 The house is shut every Monday. People who fly in for a long weekend get caught by this more than anything else.
 
-Tuesday to Sunday it opens from 10am to 7pm, with the same hours every day. There's no short day to plan around. The village fills up with day-trippers from the afternoon onwards, when visitors drift over from the Cotai resorts. A morning visit to the house followed by lunch on Rua do Cunha usually sidesteps the thickest of that.
+Tuesday to Sunday it opens from 10am to 7pm, with the same hours every day and last admission at 6:30pm. There's no short day to plan around. The village fills up with day-trippers from the afternoon onwards, when visitors drift over from the Cotai resorts. A morning visit to the house followed by lunch on Rua do Cunha usually sidesteps the thickest of that.
 
 Late afternoon is the other good window. Arrive by about 5pm and you'll have time inside before the 7pm close. Then you can stay on the promenade as the lights switch on across the strip.
 

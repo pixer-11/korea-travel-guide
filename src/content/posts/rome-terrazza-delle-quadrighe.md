@@ -24,32 +24,32 @@ gallery:
 place:
   id: ChIJsQeLTbNhLxMRj2ZP6qu4fd0
   name: Terrazza delle Quadrighe
-  address: 'Piazza di S. Marco, 49, 00186 Roma RM, Italy'
+  address: Piazza di S. Marco, 49, 00186 Roma RM, Italy
   rating: 4.6
   userRatingsTotal: 590
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15960115702980896399&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15960115702980896399&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.8943466
   lng: 12.4831966
   phone: +39 06 6999 4211
   openingHours:
-    - 'Monday: 9:30 AM – 6:45 PM'
-    - 'Tuesday: 9:30 AM – 6:45 PM'
-    - 'Wednesday: 9:30 AM – 6:45 PM'
-    - 'Thursday: 9:30 AM – 6:45 PM'
-    - 'Friday: 9:30 AM – 6:45 PM'
-    - 'Saturday: 9:30 AM – 6:45 PM'
-    - 'Sunday: 9:30 AM – 6:45 PM'
+    - 'Monday: 9:30 AM – 7:30 PM'
+    - 'Tuesday: 9:30 AM – 7:30 PM'
+    - 'Wednesday: 9:30 AM – 7:30 PM'
+    - 'Thursday: 9:30 AM – 7:30 PM'
+    - 'Friday: 9:30 AM – 7:30 PM'
+    - 'Saturday: 9:30 AM – 7:30 PM'
+    - 'Sunday: 9:30 AM – 7:30 PM'
+  hoursSource: https://vive.cultura.gov.it/it/visita
 tags:
   - rome
   - viewpoint
-quickAnswer: Terrazza delle Quadrighe is the roof terrace on top of the Vittoriano in Rome's Piazza Venezia, reached by a glass lift, with 360° views over the Roman Forum, the Colosseum and St Peter's dome. It opens 9:30am–6:45pm, but observation hours shift through the year, so check the official Vittoriano site before you go. Allow 30–45 minutes at the top, or about two hours if you also walk the monument.
+quickAnswer: Terrazza delle Quadrighe is the roof terrace on top of the Vittoriano in Rome's Piazza Venezia, reached by a glass lift, with 360° views over the Roman Forum, the Colosseum and St Peter's dome. It opens 9:30am–7:30pm, with last entry to the terrace at 7pm (to the monument at 6:45pm); holiday hours can differ, so check the official Vittoriano site before you go. Allow 30–45 minutes at the top, or about two hours if you also walk the monument.
 faq:
   - q: How do I get to Terrazza delle Quadrighe?
     a: It's on top of the Vittoriano in Piazza Venezia. Many city bus lines stop in the square, and Colosseo station (Metro Line B) is about a 15-minute walk along Via dei Fori Imperiali. The glass lift is at the back of the monument, on the Capitoline side.
   - q: What are the opening hours?
-    a: It opens 9:30am–6:45pm every day of the week. Observation terrace hours change through the year and on some holidays, so check the official Vittoriano site for this month's times.
+    a: It opens 9:30am–7:30pm every day of the week, with last entry at 7pm. Hours differ on some holidays, so check the official Vittoriano site.
   - q: How long should I spend there?
     a: 30–45 minutes is enough for the terrace itself. Allow about two hours if you also walk the monument's outer terraces and visit the Museo Centrale del Risorgimento inside.
   - q: What can I see from the top?
@@ -58,7 +58,7 @@ faq:
     a: Yes. The Vittoriano holds the Tomb of the Unknown Soldier, so guards stop people sitting on the steps or eating on the monument. Expect a bag check at the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2027-01-01'
 galleryAddedOn: '2026-11-14'
 ---
 
@@ -82,7 +82,7 @@ Bring sunglasses on a clear day. The white marble throws the light back up at yo
 
 ## Finding the glass lift
 
-The lift is not at the front of the monument. It rises from the back of the Vittoriano, on the Capitoline side, so you climb up through the monument's terraces to reach it. The Piazza di San Marco side entrance, beside Palazzo Venezia, is the address listed for the terrace.
+The lift is not at the front of the monument. It rises from the back of the Vittoriano, on the Capitoline side, so you climb up through the monument's terraces to reach it. Go in through the Vittoriano's main entrance on Piazza Venezia; the Piazza di San Marco door leads to Palazzo Venezia.
 
 The lift is glass on all sides, so the city opens up as you rise. It has its own ticket, separate from the free outer terraces. Prices and combined options are posted at the ticket point and on the official Vittoriano and Palazzo Venezia site.
 
@@ -105,7 +105,7 @@ Once you're on the terrace the mood loosens. People lean on the railings and pas
 
 Light matters more than the clock here. Morning sun falls across the Forum and the Colosseum, which works well for photos looking south-east. Late-afternoon light warms the domes to the west.
 
-The current hours are 9:30am to 6:45pm. In winter the sun sets well before that, so a late visit can catch the city turning gold. Hours change with the season, though, so check this month's times on the official site before you plan a sunset trip.
+The terrace opens 9:30am to 7:30pm, with last entry at 7pm, and the Vittoriano itself stops admitting people at 6:45pm. In winter the sun sets well before closing, so an afternoon visit can catch the city turning gold. Holiday hours can differ, so check the official site before you plan a sunset trip.
 
 The terrace is still fairly under the radar compared with the Colosseum or the Vatican domes. Visitors pass beneath it all day without knowing a lift goes higher. Arriving soon after opening usually means fewer people at the railing. Midday tour groups working through Piazza Venezia tend to fill the lower terraces first.
 

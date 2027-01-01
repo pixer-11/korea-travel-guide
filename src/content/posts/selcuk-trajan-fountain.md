@@ -99,7 +99,7 @@ Small habits make a big difference here. These are the ones that count at the fo
 - **Let the group pass.** When a guided tour stops in front of the facade, carry on to Hadrian's Temple and come back up a few minutes later. The street clears quickly.
 - **Stay off the stones.** The basin edge and fallen blocks look like benches, but site guards will ask you to move. The marble is part of the monument.
 - **Read the facade from the far side of the street.** You see both storeys only from the opposite kerb, and you're out of the flow of foot traffic there.
-- **Pay ahead.** Ticket desks at the gates generally take cards. Turkey's Müzekart museum pass is accepted at state-run sites like Ephesus; check current conditions on the official museum pass site.
+- **Pay ahead.** Ticket desks at the gates generally take cards. Turkey's Müzekart is not for international visitors, who use tickets or a Museum Pass instead.
 - **Carry water in.** Facilities inside the site are limited, and most of them cluster near the gates.
 
 Check the Terrace Houses before you go. They have a separate ticket, and they sit just downhill of the fountain. If you plan to see them, it's easier to decide at the gate than halfway down Curetes Street.

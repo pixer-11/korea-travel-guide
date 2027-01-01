@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nape-poly-mgm-museum
-srcHash: '53cddc449715'
+srcHash: '47942247425d'
 title: 'POLY MGM MUSEUM: guía de viaje por NAPE (4.7★)'
 description: 'En la planta L2 del MGM Macau, sobre la Avenida Dr. Sun Yat Sen, en el distrito de NAPE de la península de Macao, se encuentra el POLY MGM MUSEUM. Valoración de 4.7★ (136 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El POLY MGM MUSEUM ocupa la planta L2 del MGM Macau, en la Avenida Dr. Sun Yat Sen, dentro del distrito de NAPE de la península de Macao. Esta galería es pequeña y recibe valoraciones altas de forma constante. Acoge exposiciones temporales de arte chino y abre de 11am–7pm entre semana y de 10am–7pm los fines de semana. Calcule alrededor de una hora para la visita.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega desde la plaza del Senado?
     a: A pie, el MGM Macau queda a unos 15 o 20 minutos en dirección sureste, pasando por delante del Grand Lisboa. También puede tomar un taxi, que en un trayecto corto le dejará en la entrada principal del complejo. Una vez dentro, siga las indicaciones hasta la planta L2.
   - q: ¿Qué hay cerca para completar la visita?
-    a: Justo al lado se encuentran el Wynn Macau y el Grand Lisboa. La Torre de Macao y el paseo junto al lago Nam Van quedan a poca distancia a pie, al igual que el centro histórico en torno a la plaza del Senado, situado al noroeste.
+    a: Justo al lado se encuentra el Wynn Macau. La Torre de Macao y el paseo junto al lago Nam Van quedan a poca distancia a pie, al igual que el centro histórico en torno a la plaza del Senado, situado al noroeste, pasado el Grand Lisboa.
 ---
 
 ## Dentro del MGM Macau

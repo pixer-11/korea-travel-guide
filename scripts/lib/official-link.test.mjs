@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { linkState, checkLink, checkLinks, dropDeadLinks, patrolVerdict, tooManyDead } from './official-link.mjs';
+import { linkState, checkLink, checkLinks, dropDeadLinks, dropDeadSources, patrolVerdict, takenOver, tooManyDead } from './official-link.mjs';
 
 test('only 404, 410 and a vanished host mean the page is gone', () => {
   assert.equal(linkState({ status: 404 }), 'dead');
@@ -83,12 +83,42 @@ test('an outage changes nothing in the notebook', () => {
 });
 
 // The library is worth nothing if no path calls it.
+// A lapsed domain answers 200 (the Pandawa Beach festival, 2027-01-01).
+test('an address that sells slots or itself now is gone', async () => {
+  const page = (title) => async () => new Response(`<!doctype html><html><head><title>${title}</title></head><body>x</body></html>`, { status: 200 });
+  for (const title of ['NAGASPIN99: Link Coblos Situs Slot Gacor Hari Ini Dengan Tampilan Mobile Responsif', 'Daftar Judi Online Terpercaya', 'This domain is for sale | Registrar', '안전한 토토사이트 추천']) {
+    assert.equal(await checkLink('https://a.example/', { fetchImpl: page(title) }), 'dead', title);
+  }
+  // A casino's own show, a slot-car race and a town called Bandar are real organisers.
+  for (const title of ['ICE Barcelona 2027 | International casino exhibition', 'Casino Lisboa, Macau', 'Slot Car World Championship', 'Visit Bandar Lampung', 'House for sale by the river: open-air play', '']) {
+    assert.equal(await checkLink('https://a.example/', { fetchImpl: page(title) }), 'alive', title);
+  }
+  assert.equal(takenOver('<body>situs slot gacor</body>'), false, 'only the title is read: a hacked footer does not close a real organiser');
+  assert.equal(takenOver(undefined), false);
+});
+
+test('a country guide loses the source lines that are gone and nothing else', async () => {
+  const md = '**Quick answer:** x\n\n## Visa & entry\n- [Portal](https://gone.example/in-the-text)\n\n## Official sources\n- [One](https://ok.example/1)\n- [Two](https://gone.example/2)\n- [Three](https://blocked.example/3)\n- [Four](https://ok.example/4)\n\n## Driving\n- [Five](https://gone.example/5)\n';
+  const check = async (u) => (u.includes('gone') ? 'dead' : u.includes('blocked') ? 'unmeasured' : 'alive');
+  const r = await dropDeadSources(md, { check });
+  assert.deepEqual(r.dropped, ['https://gone.example/2']);
+  assert.equal(r.md, md.replace('- [Two](https://gone.example/2)\n', ''));
+  const clean = await dropDeadSources(md, { check: async () => 'alive' });
+  assert.equal(clean.md, md);
+  const offline = await dropDeadSources(md, { check: async () => 'dead' });
+  assert.equal(offline.md, md, 'every line gone at once is our own line');
+  assert.equal((await dropDeadSources('no such section', { check })).md, 'no such section');
+});
+
 test('every path that stores an official page asks first', () => {
   const src = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
   const discover = src('discover-events.mjs');
   const call = discover.indexOf('await dropDeadLinks(');
   assert.ok(call > 0 && call < discover.indexOf('const prewritten = new Map()'), 'before the writer is asked');
   assert.equal(src('recheck-upcoming-events.mjs').match(/await standing\(ticketToStore\(/g)?.length, 2);
+  const country = src('build-essentials.mjs');
+  const asks = country.indexOf('await dropDeadSources(body)');
+  assert.ok(asks > 0 && asks < country.indexOf('await writeFile(file, out'), 'before the country guide is written');
   const flow = readFileSync(new URL('../../.github/workflows/discover-events.yml', import.meta.url), 'utf8');
   assert.ok(flow.indexOf('patrol-official-links.mjs') > 0 && flow.indexOf('patrol-official-links.mjs') < flow.indexOf('recheck-upcoming-events.mjs'), 'before the re-check, which can find a new page the same night');
   assert.match(flow, /git add [^\n]*data\/official-link-health\.json/);

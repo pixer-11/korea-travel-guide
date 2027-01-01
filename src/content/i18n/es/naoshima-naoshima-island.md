@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: naoshima-naoshima-island
-srcHash: '75ca94cb66f7'
+srcHash: '595fe6a7c9d5'
 title: 'Isla de Naoshima: guía de viaje (4.4★)'
 description: 'Naoshima es una pequeña isla de Kagawa situada en el mar interior de Seto. 4.4★ (380 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
-quickAnswer: Naoshima es una pequeña isla de Kagawa situada en el mar interior de Seto. Quienes la visitan acuden atraídos por sus museos de arte, sus edificios de Tadao Ando y las esculturas que salpican la costa. Se llega en ferri desde el puerto de Uno, en Okayama, o desde el puerto de Takamatsu, en Kagawa. Conviene reservar por internet la entrada al Museo de Arte Chichu antes de viajar y pasar al menos una noche en la isla para recorrer con calma tanto Honmura como la zona de los museos Benesse.
+quickAnswer: Naoshima es una pequeña isla de Kagawa situada en el mar interior de Seto. Quienes la visitan acuden atraídos por sus museos de arte, sus edificios de Tadao Ando y las esculturas que salpican la costa. Se llega en ferri desde el puerto de Uno, en Okayama, o desde el puerto de Takamatsu, en Kagawa. Conviene comprobar antes de viajar cómo se venden las entradas con hora asignada del Museo de Arte Chichu y pasar al menos una noche en la isla para recorrer con calma tanto Honmura como la zona de los museos Benesse.
 faq:
   - q: ¿Cómo se llega a Naoshima?
     a: Desde Okayama, tome la línea JR Uno hasta la estación de Uno y embarque allí en el ferri que, en unos 20 minutos, llega al puerto de Miyanoura. También puede salir del puerto de Takamatsu, muy cerca de la estación JR de Takamatsu, en transbordador de vehículos o en lancha rápida. Como las salidas son limitadas, compruebe los horarios de regreso antes de partir.
   - q: ¿Hay que reservar con antelación la entrada al Museo de Arte Chichu?
-    a: Sí. El Chichu funciona con reservas por internet y hora de entrada asignada, y las plazas pueden agotarse. Reserve primero y organice después el resto del día en función de su franja horaria. En el sitio web oficial de Benesse Art Site Naoshima encontrará la información actualizada sobre reservas y precios.
+    a: El Chichu funciona con hora de entrada asignada. A finales de diciembre de 2026, la venta de entradas por internet estaba suspendida, sin fecha anunciada para su regreso, y las entradas solo se vendían en el museo el mismo día. Compruebe qué sistema está en vigor y consiga su franja horaria antes de planificar el resto del día.
   - q: ¿Basta con una excursión de un día a Naoshima?
     a: En un día se pueden ver los museos de la costa sur (Chichu, Lee Ufan y Benesse House) o el Art House Project de Honmura, pero difícilmente ambos con comodidad. Si pasa una noche, tendrá tiempo para los dos y, además, para disfrutar de una velada en el baño público I♥湯 de Miyanoura.
   - q: ¿Es mejor alquilar una bicicleta o usar el autobús en Naoshima?
     a: Ambas opciones funcionan. El autobús municipal une Miyanoura, Honmura y la zona de Benesse, y desde allí un autobús lanzadera continúa hasta los museos de la costa sur. Las bicicletas eléctricas que se alquilan en las tiendas cercanas al puerto de Miyanoura ayudan a subir las cuestas empinadas y permiten evitar los autobuses abarrotados tras la llegada de un ferri.
   - q: ¿Abren todos los días los museos de Naoshima?
-    a: No. Los museos principales suelen cerrar un día a la semana, a menudo el lunes, y el calendario puede cambiar en torno a los días festivos. Consulte el calendario oficial de Benesse Art Site antes de elegir la fecha.
+    a: No. Los museos principales suelen cerrar un día a la semana, a menudo el lunes, y el calendario puede cambiar en torno a los días festivos. También hay cierres de mantenimiento en invierno (en 2027, en su mayoría del 12 al 18 de enero, y el Chichu del 12 de enero al 19 de marzo). Consulte el calendario oficial de Benesse Art Site antes de elegir la fecha.
 ---
 
 En el extremo de un muelle de hormigón, rodeada por el mar interior de Seto, descansa una calabaza amarilla cubierta de lunares negros. Es obra de Yayoi Kusama y probablemente la imagen más conocida de Naoshima. Sin embargo, la isla es mucho más tranquila de lo que sugiere esa fotografía. Se trata de una isla de pescadores, con colinas verdes y escarpadas, pequeños puertos y viejas casas de madera, en cuyas laderas se han ido construyendo varios museos.
@@ -41,9 +41,9 @@ El museo alberga tres conjuntos de obras permanentes:
 - Las instalaciones de luz de **James Turrell**
 - La sala de **Walter De Maria**, concebida en torno a una gran esfera de granito y una amplia escalinata
 
-El acceso se realiza con reserva previa por internet y hora asignada, y las plazas pueden agotarse. Reserve primero el Chichu y organice el resto del día a partir de esa hora. Los precios y las reservas figuran en el sitio web oficial de Benesse Art Site Naoshima. El personal vela por el silencio en las salas y no se permite hacer fotografías dentro de las galerías.
+El acceso es con hora asignada y la venta por internet se suspendió a finales de diciembre de 2026, así que consulte en la web oficial cuándo vuelve. El museo cierra por mantenimiento del 12 de enero al 19 de marzo de 2027. El personal vela por el silencio en las salas y no se permite hacer fotografías dentro de las galerías.
 
-A poca distancia cuesta abajo se encuentra el Museo Lee Ufan, también diseñado por Ando. Algo más adelante, siguiendo la carretera de la costa, está el Benesse House Museum, que es a la vez hotel y galería. El muelle de la calabaza amarilla queda cerca de Benesse House, en la playa que se extiende a sus pies.
+A poca distancia cuesta abajo se encuentra el Museo Lee Ufan, también diseñado por Ando. Algo más adelante, siguiendo la carretera de la costa, está el Benesse House Museum, que es a la vez hotel y galería. El muelle de la calabaza amarilla queda cerca de Benesse House, en la playa que se extiende a sus pies. La calabaza y las demás obras al aire libre del museo no se pueden ver del 12 al 18 de enero de 2027.
 
 ## Los proyectos de casas de Honmura
 
@@ -53,14 +53,14 @@ Lugares que no debe perderse:
 
 - **Minamidera:** Ando levantó este edificio en torno a una obra de James Turrell que se descubre primero en completa oscuridad. Conviene dar tiempo a la vista para que se adapte.
 - **Santuario Go'o:** el fotógrafo Hiroshi Sugimoto lo reconstruyó con una escalera de cristal que une el santuario, situado en la superficie, con una cámara de piedra subterránea.
-- **Haisha:** la antigua consulta del dentista, transformada por Shinro Ohtake.
+- **Haisha:** la antigua consulta del dentista, transformada por Shinro Ohtake. Cierra por mantenimiento del 12 de enero al 22 de febrero de 2027.
 - **Kadoya:** una casa restaurada que acoge una obra de Tatsuo Miyajima sumergida en agua.
 
 En Honmura se encuentra también el Museo Ando, una casa tradicional de madera que encierra un interior de hormigón. Pasear de una casa a otra forma parte esencial de la experiencia. Como las callejuelas son residenciales, procure hablar en voz baja.
 
 ## Miyanoura cuando cierran las galerías
 
-Los museos cierran a última hora de la tarde y las noches en la isla son tranquilas. Lo ideal es pasarlas en Miyanoura. Allí se encuentra el baño público **I♥湯** («I love yu»; *yu* significa «agua caliente»), diseñado por Shinro Ohtake. Es un sentō en pleno funcionamiento, decorado con azulejos de mosaico, objetos de colección y una pequeña estatua de un elefante.
+Los museos cierran a última hora de la tarde y las noches en la isla son tranquilas. Lo ideal es pasarlas en Miyanoura. Allí se encuentra el baño público **I♥湯** («I love yu»; *yu* significa «agua caliente»), diseñado por Shinro Ohtake. Es un sentō en pleno funcionamiento, decorado con azulejos de mosaico, objetos de colección y una pequeña estatua de un elefante. Cierra por mantenimiento del 12 al 25 de enero de 2027.
 
 Las normas de cortesía son las mismas que en cualquier baño de Japón. Antes de entrar en la bañera, lávese a fondo en las duchas, donde uno se asea sentado. No meta en el agua la toalla pequeña. Algunos establecimientos tienen normas sobre los tatuajes, así que pregunte en la entrada. Sumergirse en el agua caliente mientras el puerto se queda en silencio es una manera estupenda de cerrar una jornada de caminatas.
 

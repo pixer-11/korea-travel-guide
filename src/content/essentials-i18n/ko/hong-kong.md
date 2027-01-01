@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hong-kong
-srcHash: 30672598b764
+srcHash: f283d0145969
 title: '홍콩 여행 필수 정보: 비자, 교통 등'
 description: 홍콩 방문 전 꼭 알아야 할 정보 — 최신 비자·입국 규정, 교통편 이용법, 화폐 및 비용, 여행 최적기, 긴급 연락처까지 공식 출처와 함께 정리했습니다.
 ---
@@ -60,5 +60,5 @@ description: 홍콩 방문 전 꼭 알아야 할 정보 — 최신 비자·입�
 - [홍콩관광청: 긴급 연락처 및 유용한 전화번호 (Hong Kong Tourism Board: Emergency & Useful Numbers)](https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/emergency-useful-numbers.html)
 - [홍콩관광청(DiscoverHongKong) 공식 사이트](https://www.discoverhongkong.com/)
 - [MTR 코퍼레이션: 승차권 및 요금 / 공항 익스프레스 (MTR Corporation: Tickets & Fares / Airport Express)](https://www.mtr.com.hk/en/customer/tickets/tf_index.html)
-- [운수서(Transport Department): 택시 서비스 및 전자결제 요건 (Transport Department: Taxi Services and E-Payment Requirements)](https://www.td.gov.hk/en/)
+- [운수서(Transport Department): 택시 서비스 및 전자결제 요건 (Transport Department: Taxi Services and E-Payment Requirements)](https://www.td.gov.hk/en/home/index.html)
 - [홍콩 천문대(Hong Kong Observatory): 기상 경보 및 태풍 신호](https://www.hko.gov.hk/)

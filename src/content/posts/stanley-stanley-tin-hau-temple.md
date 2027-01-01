@@ -46,41 +46,24 @@ place:
 tags:
   - stanley
   - historic site
-quickAnswer: >-
-  Stanley Tin Hau Temple sits at the edge of Stanley's main waterfront strip, a
-  short walk from Stanley Market and Murray House, and it's open daily from 8am
-  to 6pm with no admission charge. It's one of the oldest temples on Hong Kong
-  Island but gets a fraction of the foot traffic of the market next door, so you
-  can usually look around undisturbed. Give it ten to fifteen minutes on the way
-  to or from the promenade.
+quickAnswer: Stanley Tin Hau Temple sits at the edge of Stanley's main waterfront strip, a short walk from Stanley Market and Murray House, and it's open daily from 8am to 6pm with no admission charge. It's one of the oldest temples on Hong Kong Island but gets a fraction of the foot traffic of the market nearby, so you can usually look around undisturbed. Give it ten to fifteen minutes on the way to or from the promenade.
 faq:
   - q: Is there an entrance fee for Stanley Tin Hau Temple?
-    a: >-
-      No, entry is free. If you'd like to make an offering, small incense sticks
-      or donations are available near the entrance for a nominal amount.
+    a: No, entry is free. If you'd like to make an offering, small incense sticks or donations are available near the entrance for a nominal amount.
   - q: What are the opening hours?
-    a: >-
-      It's open every day from 8am to 6pm, with no lunchtime closure, so you can
-      fit a visit in at almost any point in your day trip to Stanley.
+    a: It's open every day from 8am to 6pm, with no lunchtime closure, so you can fit a visit in at almost any point in your day trip to Stanley.
   - q: How do I get to Stanley Tin Hau Temple from Central?
-    a: >-
-      Take bus 6, 6X, 66 or 260 from Central's Exchange Square bus terminus; the
-      ride takes roughly 30 to 40 minutes and drops you a five to seven minute
-      walk from the temple along the waterfront.
+    a: Take bus 6, 6X or 260 from Central's Exchange Square bus terminus; the ride takes roughly 30 to 40 minutes and drops you a five to seven minute walk from the temple along the waterfront.
   - q: How much time should I spend there?
-    a: >-
-      Most visitors spend 10 to 15 minutes inside and around the temple; it's a
-      brief stop rather than a half-day attraction.
+    a: Most visitors spend 10 to 15 minutes inside and around the temple; it's a brief stop rather than a half-day attraction.
   - q: Is it worth visiting if I'm already going to Stanley Market?
-    a: >-
-      Yes, it's only a couple of minutes from the market stalls and, unlike the
-      market, stays quiet, making it a good short break from the crowds.
+    a: Yes, it's a short walk from the market stalls and, unlike the market, stays quiet, making it a good short break from the crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2027-01-01'
 ---
 
-You come across it almost by accident: a low, dark-tiled building squeezed between the market stalls and the harbour, its entrance blackened with decades of incense smoke. Most people walking from the bus terminus to Stanley Market pass within a few metres of it and never notice, which is part of what makes it worth the detour.
+You come across it almost by accident: a low, dark-tiled building just past the amphitheatre in Stanley Plaza, its entrance blackened with decades of incense smoke. It is a short walk on from the market, and worth it.
 
 ## What you're looking at
 
@@ -88,15 +71,15 @@ This is one of the oldest Tin Hau temples on Hong Kong Island, dedicated to the 
 
 The roof carries the granite and ceramic-figure ridge decoration typical of Qing-era Cantonese temples, though weathered rather than restored to a shine. Inside, the main hall is small and dim, lit mostly by the red glow of hanging coils of incense and a few electric lamps. A tiger skin, said to be from an animal shot in the area decades ago, is kept inside and is one of the temple's more talked-about features.
 
-## Finding it among the market stalls
+## Finding it at Stanley Plaza
 
-The temple faces the harbour near the old Stanley fishing village site, close to where Stanley Market's stalls thin out toward the water. If you're coming from Murray House or the Stanley waterfront promenade, walk along the seafront and look for a squat tiled roofline set slightly back from the shops.
+The temple stands at Stanley Plaza, west of Stanley Main Street and past the amphitheatre. If you're coming from Murray House or the Stanley waterfront promenade, head into Stanley Plaza and look for a squat tiled roofline.
 
 It's easy to miss because the entrance is narrow and doesn't announce itself with signage the way the market stalls do. Locals treat it as a working shrine rather than a photo stop, so keep your voice down and your camera use minimal once you're past the door.
 
 ## When to go
 
-The temple opens at 8am and closes at 6pm every day of the week, with no midday closure. Because it sits just off the main tourist flow between the bus station and the market, it tends to stay quiet even when Stanley itself is busy with weekend shoppers and beach crowds.
+The temple opens at 8am and closes at 6pm every day of the week, with no midday closure. Because it sits away from the market, it tends to stay quiet even when Stanley itself is busy with weekend shoppers and beach crowds.
 
 Early morning is your best window if you want the place to yourself, before the market stalls fully open and the day-trip crowds arrive from Central. Late afternoon, closer to closing, is a reasonable second choice.
 
@@ -113,12 +96,12 @@ There's no ticket booth and no set donation amount, so this is a cash-in-pocket 
 
 ## Making it part of a Stanley walk
 
-The temple works best as a five-minute pause within a longer Stanley loop rather than a standalone destination. Pair it with Murray House, the colonial-era building relocated here from Central, and the waterfront promenade with its restaurants and views toward the bay.
+The temple works best as a short pause within a longer Stanley loop rather than a standalone destination. Pair it with Murray House, the colonial-era building relocated here from Central, and the waterfront promenade with its restaurants and views toward the bay.
 
-Stanley Market itself is a couple of minutes' walk away for clothing, souvenirs and homeware stalls. If you have more time, Stanley Main Beach and the Stanley Military Cemetery add historical and coastal contrast to the trip.
+Stanley Market itself is a short walk away for clothing, souvenirs and homeware stalls. If you have more time, Stanley Main Beach and the Stanley Military Cemetery add historical and coastal contrast to the trip.
 
 Because the temple is genuinely under-the-radar compared to the market crowds, it also makes a good ten-minute breather if Stanley's stalls start to feel overwhelming. You can step into the cooler, incense-scented hall and be back out shopping within minutes.
 
 ## Getting there
 
-Stanley is most commonly reached by bus from Central, notably the 6, 6X, 66 or 260 routes, which terminate near the market. From the bus terminus, the temple is a flat walk of five to seven minutes along the waterfront. There's no MTR station directly in Stanley, so factor the bus journey, typically 30 to 40 minutes from Central depending on traffic, into your day.
+Stanley is most commonly reached by bus from Central, notably the 6, 6X or 260 routes, which terminate near the market. From the bus terminus, the temple is a flat walk of five to seven minutes along the waterfront. There's no MTR station directly in Stanley, so factor the bus journey, typically 30 to 40 minutes from Central depending on traffic, into your day.

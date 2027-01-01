@@ -55,4 +55,4 @@ The UK is generally safe for tourists; take ordinary precautions around busy tra
 - [Transport for London (TfL): fares and payment](https://tfl.gov.uk/fares)
 - [VisitBritain, the UK's official tourism board](https://www.visitbritain.com)
 - [NHS: When to call 999 or 111](https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/)
-- [UK Government: 999, 112 and 101 emergency numbers](https://www.gov.uk/guidance/999-and-101-non-emergency-numbers)
+- [UK Government: 999, 112 and 101 emergency numbers](https://www.gov.uk/contact-police)

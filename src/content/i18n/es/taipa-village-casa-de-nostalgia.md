@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: taipa-village-casa-de-nostalgia
-srcHash: '731cfa91ade4'
+srcHash: 'f35f7e7b1771'
 title: 'Casa de Nostalgia: guía de viaje de Taipa Village'
 description: En la hilera de casas coloniales de color verde menta que bordea la Avenida da Praia, en el pueblo de Taipa (Taipa Village), en Macao, se encuentra la Casa de Nostalgia, una de sus pequeñas casas-museo.
 quickAnswer: En la hilera de casas coloniales de color verde menta de la Avenida da Praia, en el pueblo de Taipa (Taipa Village), en Macao, se encuentra la Casa de Nostalgia, una de sus pequeñas casas-museo. Abre de martes a domingo, de 10am a 7pm, y cierra los lunes. La visita a la casa lleva entre 20 y 40 minutos. Después puede completarse con el resto de las Casas-Museo de Taipa, la iglesia de Nuestra Señora del Carmen y las tiendas de tentempiés de la Rua do Cunha.
 faq:
   - q: ¿Qué días abre la Casa de Nostalgia?
-    a: Abre de martes a domingo, de 10am a 7pm. Todos los lunes permanece cerrada, así que conviene tenerlo en cuenta si piensa pasar un fin de semana largo en Macao.
+    a: Abre de martes a domingo, de 10am a 7pm, con último acceso a las 6:30pm. Todos los lunes permanece cerrada, así que conviene tenerlo en cuenta si piensa pasar un fin de semana largo en Macao.
   - q: ¿Cómo se llega a la Casa de Nostalgia, en el pueblo de Taipa?
     a: Lo más cómodo es tomar la línea de Taipa del metro ligero (LRT) de Macao hasta la estación Pai Kok y bajar después a pie hasta la Avenida da Praia. También se puede ir andando hacia el norte desde The Venetian Macao, bordeando los estanques, o subir a uno de los autobuses lanzadera gratuitos de los complejos turísticos hasta Cotai y caminar desde allí. En las aplicaciones de mapas se localiza con el código plus 5H36+M3J.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -54,7 +54,7 @@ La dirección es Avenida da Praia, código plus 5H36+M3J. Si introduce ese códi
 
 La casa cierra todos los lunes, y es el contratiempo más habitual entre quienes llegan en avión para pasar un fin de semana largo.
 
-De martes a domingo abre de 10am a 7pm, con el mismo horario todos los días, así que no hay jornadas reducidas que tener en cuenta. A partir de la tarde, el pueblo se llena de excursionistas de un día que se acercan desde los complejos de Cotai. Para esquivar las peores aglomeraciones, lo más sensato suele ser visitar la casa por la mañana y almorzar después en la Rua do Cunha.
+De martes a domingo abre de 10am a 7pm, con el mismo horario todos los días y último acceso a las 6:30pm, así que no hay jornadas reducidas que tener en cuenta. A partir de la tarde, el pueblo se llena de excursionistas de un día que se acercan desde los complejos de Cotai. Para esquivar las peores aglomeraciones, lo más sensato suele ser visitar la casa por la mañana y almorzar después en la Rua do Cunha.
 
 El final de la tarde es otro buen momento. Llegando hacia las 5pm, queda tiempo de sobra para recorrer el interior antes del cierre de las 7pm. Después puede quedarse en el paseo mientras se encienden las luces al otro lado, en el Strip.
 

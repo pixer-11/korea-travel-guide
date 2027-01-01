@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sanya-sanya-nanshan-cultural-tourism-zone
-srcHash: 'd646e064d4e2'
+srcHash: '29fc9eecd318'
 title: 'Zona Turística Cultural de Nanshan, Sanya: Guía de Viaje (4.7★)'
 description: 'A unos 40 km al oeste del centro de Sanya, en el distrito de Yazhou, la Zona Turística Cultural de Nanshan es célebre por su imponente estatua de Guanyin de 108 metros que se alza sobre el mar. 4.7★ (239 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Zona Turística Cultural de Nanshan se encuentra a unos 40 km al oeste del centro de Sanya, en el distrito de Yazhou, y es célebre por su imponente estatua de Guanyin de 108 metros que se alza sobre el mar. Conviene reservarle medio día completo (entre 4 y 6 horas), ya que el recinto es enorme e incluye templos, jardines y zonas costeras. Lo mejor es ir temprano por la mañana entre semana, para evitar las multitudes de los autobuses turísticos y aprovechar el aire más fresco antes de que apriete el sol tropical.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué merece la pena el desplazamiento a Nanshan
 
-Mucho antes de llegar a la entrada, lo primero que se percibe es la propia estatua: una silueta blanca de Guanyin erguida sobre una isla artificial, visible ya desde la carretera costera. De cerca, su escala resulta desconcertante: una figura imponente revestida de bronce, con tres rostros que contemplan a la vez el mar de la China Meridional, la tierra firme y el complejo de templos.
+Mucho antes de llegar a la entrada, lo primero que se percibe es la propia estatua: una silueta blanca de Guanyin erguida sobre una isla artificial, visible ya desde la carretera costera. De cerca, su escala resulta desconcertante: una imponente figura blanca, con tres rostros que contemplan a la vez el mar de la China Meridional, la tierra firme y el complejo de templos.
 
 No se trata de un único santuario, sino de una zona extensa, más cercana a un parque cultural que entreteje arquitectura budista, jardines y monumentos dedicados a la longevidad. Los habitantes de la zona rara vez lo mencionan como lo primero al hablar de Sanya, lo cual contribuye a esa sensación de tranquilidad frente a las playas de la ciudad.
 
@@ -43,7 +43,7 @@ El recinto es tan amplio que circula una lanzadera, ya sea en carrito de golf o 
 - El Palacio Budista, que alberga una reliquia que se dice es un diente de Buda
 - El Valle de la Longevidad y las zonas ajardinadas, que refuerzan la imagen de Hainan como tierra de la "cultura de la longevidad"
 
-Los aficionados a la fotografía deberían buscar la estatua en la hora dorada, cuando el bronce blanco capta una luz cálida y las multitudes empiezan a disiparse cerca del cierre.
+Los aficionados a la fotografía deberían buscar la estatua en la hora dorada, cuando la estatua blanca capta una luz cálida y las multitudes empiezan a disiparse cerca del cierre.
 
 ## Cuándo ir
 

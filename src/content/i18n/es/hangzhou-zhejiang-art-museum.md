@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hangzhou-zhejiang-art-museum
-srcHash: '41a8daf17fed'
+srcHash: 'e6f95f861fc0'
 title: 'Museo de Arte de Zhejiang: Guía de viaje de Hangzhou'
-description: El Museo de Arte de Zhejiang (Zhejiang Art Museum) se encuentra en Nanshan Road, en la orilla sur del Lago del Oeste (West Lake), a poca distancia a pie de la zona del Parque Zhongshan y la Pagoda Leifeng. La entrada es gratuita o de bajo costo (lleva tu identificación), y lo mejor es visitarlo un día laborable por la mañana, cuando las salas están casi vacías y el paseo junto al lago todavía está fresco y con sombra.
-quickAnswer: El Museo de Arte de Zhejiang se encuentra en Nanshan Road, en la orilla sur del Lago del Oeste, a poca distancia a pie de la zona del Parque Zhongshan y la Pagoda Leifeng. La entrada es gratuita o de bajo costo (lleva tu identificación), y lo mejor es visitarlo un día laborable por la mañana, cuando las salas están casi vacías y el paseo junto al lago todavía está fresco y con sombra. Calcula entre 45 y 90 minutos según la exposición del momento, e inclúyelo dentro de un paseo más amplio alrededor del lago.
+description: El Museo de Arte de Zhejiang (Zhejiang Art Museum) se encuentra en Nanshan Road, en la orilla sur del Lago del Oeste (West Lake), a poca distancia a pie de la zona de la Pagoda Leifeng. La entrada es gratuita o de bajo costo (lleva tu identificación), y lo mejor es visitarlo una mañana de martes a viernes (los lunes cierra, salvo festivos), cuando las salas están casi vacías y el paseo junto al lago todavía está fresco y con sombra.
+quickAnswer: El Museo de Arte de Zhejiang se encuentra en Nanshan Road, en la orilla sur del Lago del Oeste, a poca distancia a pie de la zona de la Pagoda Leifeng. La entrada es gratuita o de bajo costo (lleva tu identificación), y lo mejor es visitarlo una mañana de martes a viernes (los lunes cierra, salvo festivos), cuando las salas están casi vacías y el paseo junto al lago todavía está fresco y con sombra. Calcula entre 45 y 90 minutos según la exposición del momento, e inclúyelo dentro de un paseo más amplio alrededor del lago.
 faq:
   - q: ¿Cómo llego al Museo de Arte de Zhejiang?
     a: Está en el 138 de Nan Shan Lu, en la orilla sur del Lago del Oeste, en Hangzhou. No hay ninguna parada de metro justo enfrente, así que camina por la orilla del lago desde la Pagoda Leifeng o la Calzada Su (Su Causeway) (10–15 minutos), o toma un taxi o autobús por Nanshan Road.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería quedarme?
     a: Calcula 45 minutos para una visita rápida por una o dos salas, o hasta 90 minutos si hay una gran exposición en curso y quieres detenerte a observar la caligrafía y las descripciones con calma.
   - q: ¿Cuál es el mejor momento para visitarlo?
-    a: Las mañanas de días laborables son las más tranquilas, y la primavera o el otoño ofrecen la mejor luz y un clima agradable para caminar junto al lago. Evita el mediodía en pleno calor del verano si vas a combinarlo con un paseo junto al lago.
+    a: Las mañanas de martes a viernes son las más tranquilas, y la primavera o el otoño ofrecen la mejor luz y un clima agradable para caminar junto al lago. Evita el mediodía en pleno calor del verano si vas a combinarlo con un paseo junto al lago.
   - q: ¿Qué hay cerca que pueda combinar con la visita?
     a: La Pagoda Leifeng, la Calzada Su y el campus de Nanshan Road de la Academia de Arte de China (China Academy of Art) están todos a poca distancia a pie, lo que facilita armar un recorrido de medio día por la orilla sur del Lago del Oeste.
 ---
@@ -26,7 +26,7 @@ Es un respiro entre visitas a templos y paradas fotográficas junto al lago, el 
 
 ## Cómo llegar
 
-El museo se encuentra en el 138 de Nan Shan Lu, en el arco sur del Lago del Oeste, en un tramo de la orilla que los locales llaman Nanshan Road, la misma calle que conecta el campus principal de la Academia de Arte de China, los accesos a la zona de Liuhe y la calzada hacia la Pagoda Leifeng.
+El museo se encuentra en el 138 de Nan Shan Lu, en el arco sur del Lago del Oeste, en un tramo de la orilla que los locales llaman Nanshan Road, la misma calle que conecta el campus principal de la Academia de Arte de China y la calzada hacia la Pagoda Leifeng.
 
 Si vienes desde el propio lago, camina junto al agua pasando los sauces y los muelles de botes de pedales en Nanshan Road; el edificio del museo, bajo, de tonos oscuros y con una silueta de tejado angular, es fácil de reconocer, algo retirado de la calle. La mayoría de los visitantes lo combinan a pie con la Pagoda Leifeng (10–15 minutos caminando) o la Calzada Su.
 
@@ -46,7 +46,7 @@ Calcula 45 minutos para un recorrido rápido por una o dos salas, o hasta 90 min
 
 ## Cómo visitarlo como un local
 
-Ve un día laborable por la mañana, justo después de la apertura si puedes organizarlo así: los locales recorren este tramo de Nanshan Road temprano, antes de que lleguen los grupos turísticos, y el museo se beneficia de esa misma calma. Lleva pasaporte o identificación, ya que los museos chinos suelen exigirlo para entrar incluso cuando la entrada es gratuita, y no des por hecho que puedes entrar sin más con una bolsa: las bolsas grandes a menudo deben pasar por un control o quedar en guardarropa.
+Ve una mañana de martes a viernes, justo después de la apertura de las 9:00 si puedes organizarlo así: los locales recorren este tramo de Nanshan Road temprano, antes de que lleguen los grupos turísticos, y el museo se beneficia de esa misma calma. Lleva pasaporte o identificación, ya que los museos chinos suelen exigirlo para entrar incluso cuando la entrada es gratuita, y no des por hecho que puedes entrar sin más con una bolsa: las bolsas grandes a menudo deben pasar por un control o quedar en guardarropa.
 
 El pago en cualquier cafetería o tienda del recinto será casi siempre mediante móvil (WeChat Pay/Alipay) y no en efectivo, así que ten configurada una aplicación de pago china de antemano si piensas comprar algo. Vístete y compórtate como lo harías en cualquier galería tranquila: voz baja, sin flash cerca de obras sobre papel y sin tocar los rollos ni los marcos.
 

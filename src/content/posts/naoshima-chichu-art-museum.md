@@ -63,9 +63,9 @@ tags:
 quickAnswer: Chichu Art Museum sits on Naoshima, the art island a ferry ride from Takamatsu, and admission is by timed ticket. It opens 10am–5pm, with last entry at 4pm. The museum closes on Mondays (on a Monday holiday it opens and closes the next day). Maintenance closure runs from 12 January through 19 March 2027. Weekends are busy from 10am–4pm, so go on a weekday if you can, and plan on two to three hours plus the ferry.
 faq:
   - q: When is the quietest time to visit Chichu Art Museum?
-    a: Weekends are busy from 10am–4pm, which covers most of the opening day. A weekday visit, Tuesday to Friday, is the better choice. On weekends, book the earliest or latest slot available.
+    a: Weekends are busy from 10am–4pm, which covers most of the opening day. A weekday visit, Tuesday to Friday, is the better choice. On weekends, aim for the earliest or latest slot available.
   - q: Do I need to book tickets in advance?
-    a: No. You can buy a timed ticket at the counter if slots remain. Check the official website for online booking availability. Weekend slots sell out first.
+    a: No. You can buy a timed ticket at the counter if slots remain. In late December 2026 online sales were suspended, with no date given for their return, so check the official website before you go.
   - q: How do I get from Takamatsu to Chichu Art Museum?
     a: Take a Shikoku Kisen ferry from Takamatsu Port to Miyanoura Port on Naoshima. Then ride the town bus to Tsutsuji-so and change to the Benesse shuttle to the museum. You can also rent a bike, ideally electric, at the port.
   - q: How long should I spend there?
@@ -74,7 +74,7 @@ faq:
     a: It's normally open Tuesday to Sunday, 10am–5pm. The museum closes for maintenance from 12 January through 19 March 2027. Check the official calendar for extra closures around public holidays.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## A museum you walk down into
@@ -101,7 +101,7 @@ From Miyanoura, take the Naoshima town bus toward Tsutsuji-so. Then switch to th
 
 ## Timed tickets and other house rules
 
-You can buy a same-day ticket at the ticket centre if slots remain. When online sales are available, book ahead on the museum's website to secure your preferred time. Slots on weekends and holidays sell out first.
+You can buy a same-day ticket at the ticket centre if slots remain. Online sales were suspended in late December 2026. Once they return, booking ahead on the museum's website secures your preferred time. Slots on weekends and holidays sell out first.
 
 - **Arrive early for your slot.** You check in at the ticket centre, then walk a short path uphill to the entrance.
 - **No photos beyond reception.** You can take pictures up to the reception area inside the building.
@@ -113,7 +113,7 @@ You can buy a same-day ticket at the ticket centre if slots remain. When online 
 
 Weekends are busy all day, from 10am–4pm. In practice that's almost the whole time the museum is open. If your schedule allows, come on a weekday, Tuesday to Friday. The Turrell queues move faster then, and you may get a few minutes alone with the Monets.
 
-If you're stuck with a Saturday or Sunday, book the first or last slot you can get. Spend the gap between ferries outside the busiest hours. The museum closes at 5pm, and last entry is an hour earlier.
+If you're stuck with a Saturday or Sunday, aim for the first or last slot you can get. Spend the gap between ferries outside the busiest hours. The museum closes at 5pm, and last entry is an hour earlier.
 
 ## The garden and the rest of the south coast
 

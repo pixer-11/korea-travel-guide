@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: uzbekistan
-srcHash: 357a81c8bf4a
+srcHash: 8794788e5303
 title: 'Uzbekistán: lo esencial para viajar (visado, transporte y más)'
 description: 'Todo lo que debes saber antes de viajar a Uzbekistán: visado y entrada actualizados, cómo moverte por el país, dinero, la mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -56,7 +56,6 @@ Uzbekistán está ampliamente considerado un destino seguro y de bajo riesgo par
 - [Ministerio de Asuntos Exteriores de Uzbekistán, Departamento Consular](https://mfa.uz/)
 - [Visado para la República de Uzbekistán, lista oficial de exención de visado](https://gov.uz/en/mfa/activity_page/o-zbekiston-respublikasi-vizasi)
 - [Comité Estatal para el Desarrollo del Turismo de Uzbekistán, Uzbekistan Travel](https://uzbekistan.travel/)
-- [Metro de Taskent, sitio oficial del operador](https://tashmetro.uz/en/)
 - [ATTO, operador oficial de la tarjeta de transporte unificada](https://atto.uz/en)
 - [Banco Central de la República de Uzbekistán](https://cbu.uz/)
 - [Uzbekistan Railways, venta oficial de billetes](https://uzrailway.uz/)

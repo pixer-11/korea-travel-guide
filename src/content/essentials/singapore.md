@@ -59,7 +59,7 @@ Healthcare in Singapore is of a very high standard but is not free for visitors,
 - [ICA – SG Arrival Card (SGAC) e-Service](https://eservices.ica.gov.sg/sgarrivalcard/)
 - [Singapore Customs – Duty-free concessions and GST relief](https://www.customs.gov.sg/)
 - [IRAS – GST relief for travellers bringing goods into Singapore](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore)
-- [SimplyGo / EZ-Link – Singapore Tourist Pass and transport cards](https://ezlink.simplygo.com.sg/card-charm/for-tourists/)
+- [SimplyGo / EZ-Link – Singapore Tourist Pass and transport cards](https://www.simplygo.com.sg/)
 - [Land Transport Authority (LTA)](https://www.lta.gov.sg/)
 - [Singapore Tourism Board – Visit Singapore](https://www.visitsingapore.com/)
 - [Ministry of Home Affairs – 1777 hotline cessation notice](https://www.mha.gov.sg/media-room/newsroom/1777-non-emergency-ambulance-hotline-to-cease-from-1-january-2027/)

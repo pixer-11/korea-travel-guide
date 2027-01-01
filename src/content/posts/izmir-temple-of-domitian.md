@@ -37,18 +37,12 @@ place:
 tags:
   - selcuk
   - historic site
-quickAnswer: >-
-  The Temple of Domitian sits at the top of Curetes Street in the ancient city
-  of Ephesus, near Selçuk in the Izmir region. It's a small, easy-to-miss ruin —
-  a few vaulted substructure chambers, a podium, and a colossal statue head and
-  arm now displayed nearby — best paired with the main Ephesus walk rather than
-  visited alone. Go early, before the tour buses from Kuşadası fill Curetes
-  Street.
+quickAnswer: The Temple of Domitian sits at the top of Curetes Street in the ancient city of Ephesus, near Selçuk in the Izmir region. It's a small, easy-to-miss ruin of vaulted substructure chambers and a podium, best paired with the main Ephesus walk. A colossal head and forearm found here are in the Ephesus Museum in Selçuk. Go early, before the tour buses from Kuşadası fill Curetes Street.
 faq:
   - q: Do I need a separate ticket for the Temple of Domitian?
-    a: No, it's included in the standard Ephesus archaeological site entrance ticket, since it sits directly on Curetes Street within the ruins.
+    a: No, it's included in the standard Ephesus archaeological site entrance ticket, since it stands inside the ruins, just above the top of Curetes Street.
   - q: How much time should I set aside just for this spot?
-    a: 5-10 minutes at the temple substructure and museum building, though it's best combined with a 2.5-3 hour walk through all of Ephesus.
+    a: 5-10 minutes at the temple substructure, though it's best combined with a 2.5-3 hour walk through all of Ephesus.
   - q: What's the best way to get there from Izmir city?
     a: Take an intercity bus or minibus from Izmir's otogar to Selçuk (about an hour), then a short taxi or 30-40 minute walk to the Ephesus gates.
   - q: Is this considered a must-see, or skippable?
@@ -57,7 +51,7 @@ faq:
     a: The Temple of Hadrian, the Terrace Houses (separate ticket), and the Ephesus Museum in Selçuk, which displays artifacts found at the temple site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2027-01-01'
 ---
 
 ## Why it's worth the detour
@@ -70,9 +64,9 @@ This was one of the first monumental structures built to honor a living Roman em
 
 The temple itself has mostly vanished. What survives is the substructure: a vaulted terrace of arched chambers that once supported the temple platform above, still visible as you walk up from the Fountain of Pollio.
 
-Nearby stands the Domitian Museum, housing a colossal cult statue that once filled this temple. Only the head and part of a forearm remain, but they're enormous, a good four times life size, giving you a real sense of the scale Romans built at when flattering their rulers.
+A colossal head and forearm found by the temple are now in the Ephesus Museum in Selçuk. They're enormous, giving you a real sense
 
-Look also for the altar block decorated with reliefs of weapons and armor, relocated near the site. It's easy to walk past without noticing, tucked beside the main path.
+The temple's altar was decorated with reliefs of weapons and armor.
 
 ## Getting there
 
@@ -82,7 +76,7 @@ The temple sits inside the Ephesus archaeological site, near Selçuk in the Izmi
 - **From Selçuk**: a short taxi ride or a 30-40 minute walk to the Ephesus entrance gates.
 - **From Kuşadası**: many day-trippers arrive by shuttle or organized tour, roughly 20 minutes by road.
 
-Once inside Ephesus, the temple sits along Curetes Street, the main sloped thoroughfare connecting the upper and lower entrances. It's roughly midway through a typical walk through the ruins.
+Once inside Ephesus, the temple stands by Domitian Square in the upper part of the site, just before Curetes Street, the main sloped thoroughfare, begins.
 
 ## When to go
 
@@ -92,14 +86,14 @@ Because this spot draws far fewer visitors than the Library of Celsus or the Gre
 
 ## How to visit like a local
 
-Enter through the upper gate near the Magnesia Gate and walk downhill through the site. Most large tour groups do the reverse, so you'll be moving against the crowd rather than stuck behind it.
+Enter through the upper gate near the Magnesia Gate and walk downhill through the site. Most tour groups go the same way, so let one pass if you want a quieter moment.
 
 Arrive at opening time if you can. Heat and tour-bus arrivals both build through the late morning, and by early afternoon Curetes Street gets genuinely congested.
 
 - Bring cash in small Turkish lira notes for site facilities and the small stalls near the entrances; card machines aren't always reliable.
 - Wear a hat and carry water. There's little shade between monuments.
 - Budget 5-10 minutes at the temple itself, but 2.5-3 hours for the full Ephesus site.
-- Don't skip the Domitian Museum building beside the temple; many visitors miss it entirely because it looks like a minor outbuilding.
+- Save time for the Ephesus Museum in Selçuk after your walk.
 
 Because this is a genuinely under-the-radar corner of a very famous site, you won't find dedicated signage explaining much beyond a basic placard. A guidebook, an audio guide, or a licensed local guide hired at the entrance adds a lot here. The ruins alone don't tell their own story.
 

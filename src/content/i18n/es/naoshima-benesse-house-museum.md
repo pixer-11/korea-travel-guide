@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: naoshima-benesse-house-museum
-srcHash: '6300b40629a9'
+srcHash: '228ab6a74c60'
 title: 'Benesse House Museum: guía de viaje de Naoshima (4.3★)'
 description: 'En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando, a un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so y a unos veinte minutos en autobús o bicicleta del puerto de Miyanoura. 4.3★ (2,684 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando. Se llega con un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so, y desde el puerto de Miyanoura se tarda unos veinte minutos en autobús o en bicicleta. Abre todos los días de 8am–9pm, lo que lo convierte en el gran museo de Naoshima más fácil de encajar entre los horarios del ferri. Conviene reservar entre una y dos horas para el interior, además del tiempo necesario para recorrer las obras al aire libre junto a la costa.
+quickAnswer: En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando. Se llega con un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so, y desde el puerto de Miyanoura se tarda unos veinte minutos en autobús o en bicicleta. Normalmente abre todos los días de 8am–9pm, lo que lo convierte en el gran museo de Naoshima más fácil de encajar entre los horarios del ferri. Conviene reservar entre una y dos horas para el interior, además del tiempo necesario para recorrer las obras al aire libre junto a la costa. Cierra por mantenimiento del 12 al 18 de enero de 2027.
 faq:
   - q: ¿Cómo se llega al Benesse House Museum desde el ferri?
     a: Los ferris procedentes del puerto de Uno (Okayama) y del puerto de Takamatsu atracan en el puerto de Miyanoura. Desde allí puede tomarse el autobús municipal hasta Tsutsuji-so y cambiar a la lanzadera gratuita de Benesse Art Site, o bien alquilar una bicicleta normal o eléctrica cerca del puerto. El último tramo es cuesta arriba.
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre todos los días del año de 8am–9pm, con última entrada a las 8pm; cualquier cambio se publica en la web oficial de Benesse Art Site.
+    a: El museo abre normalmente todos los días de 8am–9pm, con última entrada a las 8pm. Cierra por mantenimiento del 12 al 18 de enero de 2027, y los demás cambios se publican en la web oficial de Benesse Art Site.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre una y dos horas para el interior, además de un rato más para bajar paseando hasta la calabaza amarilla de Yayoi Kusama y las esculturas al aire libre de la costa.
   - q: ¿Hay que reservar las entradas con antelación?
-    a: Las entradas se venden en la puerta. El cercano Chichu Art Museum utiliza entradas en línea con hora asignada, así que conviene consultar en la web oficial las normas de cada espacio por separado.
+    a: Las entradas se venden en la puerta. El cercano Chichu Art Museum utiliza entradas con hora asignada, así que conviene consultar en la web oficial las normas de cada espacio por separado.
   - q: ¿Se puede visitar un lunes?
-    a: Sí, abre los lunes. El Chichu Art Museum y el Lee Ufan Museum suelen cerrar ese día, por lo que el lunes es ideal para una visita centrada en Benesse House y las obras al aire libre.
+    a: Sí, normalmente abre los lunes. El Chichu Art Museum y el Lee Ufan Museum suelen cerrar ese día, por lo que el lunes es ideal para una visita centrada en Benesse House y las obras al aire libre.
 ---
 
 ## Hormigón, cristal y el mar Interior
@@ -47,11 +47,11 @@ Con mal tiempo, las olas pueden barrer el muelle, y en alguna ocasión la calaba
 
 ## Horario amplio y salas más tranquilas
 
-Este museo abre muchas horas. Está abierto todos los días de la semana de 8am a 9pm. Es un cierre mucho más tardío que el de la mayoría de los museos de Japón, y eso cambia por completo la manera de organizar una jornada en Naoshima.
+Este museo abre muchas horas. Normalmente está abierto todos los días de la semana de 8am a 9pm. Es un cierre mucho más tardío que el de la mayoría de los museos de Japón, y eso cambia por completo la manera de organizar una jornada en Naoshima.
 
 Lo habitual entre quienes visitan la isla en el día es concentrar los museos en torno al mediodía y marcharse en un ferri de la tarde. Por eso, las primeras horas tras la apertura y la noche, cuando esos visitantes ya han vuelto al puerto, suelen resultar más tranquilas. Contemplar los neones y el hormigón de Ando de noche es una experiencia muy distinta de verlos en una tarde luminosa.
 
-El museo abre todos los días del año de 8am–9pm, y la última entrada es a las 8pm. Cualquier cambio se anuncia en la web oficial de Benesse Art Site.
+La última entrada es a las 8pm. Del 12 al 18 de enero de 2027 no se pueden ver las obras al aire libre que rodean el museo, incluida la Calabaza.
 
 ## Cómo llegar a Gotanji, en la costa sur
 
@@ -67,7 +67,7 @@ El acceso de vehículos particulares a la zona de Benesse House está restringid
 
 ## En las salas: cómo funciona la visita
 
-La entrada se compra en la puerta del museo. El cercano Chichu Art Museum, en cambio, funciona con entradas en línea con hora asignada, de modo que no hay que dar por hecho que todos los espacios siguen las mismas normas. Lo mejor es consultarlas por separado.
+La entrada se compra en la puerta del museo. El cercano Chichu Art Museum, en cambio, funciona con entradas con hora asignada, de modo que no hay que dar por hecho que todos los espacios siguen las mismas normas. Lo mejor es consultarlas por separado.
 
 Algunas costumbres prácticas facilitan la visita:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: waitomo-ruakuri-bushwalk
-srcHash: 'a156cccb2ee6'
+srcHash: '958126a8b712'
 title: 'Ruakuri Bushwalk: guía de viaje de Waitomo (4.8★)'
 description: El Ruakuri Bushwalk es un breve circuito de Waitomo que arranca al final de Ruakuri Road y se recorre en unos 30–45 minutos entre túneles de caliza, bocas de cueva y bosque nativo sobre el arroyo Waitomo. Con 4.8★ (602 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'Al final de Ruakuri Road, en Waitomo, comienza el Ruakuri Bushwalk, un breve circuito de unos 30–45 minutos que discurre por túneles de caliza, bocas de cueva y bosque nativo sobre el arroyo Waitomo. Si quiere ver luciérnagas silvestres, venga de noche: lo más habitual es que haya poca gente entre las 22:00 y las 23:00. Es preferible evitar los fines de semana de 10:00 a 18:00, cuando el sendero registra más afluencia.'
@@ -13,14 +13,14 @@ faq:
   - q: ¿Se pueden ver luciérnagas en el Ruakuri Bushwalk?
     a: Sí. Al caer la noche se ven luciérnagas silvestres en los salientes de roca y los taludes que bordean el sendero. Apague la linterna en cada grupo, no use flash y no toque los hilos que cuelgan.
   - q: ¿Cómo se llega al Ruakuri Bushwalk?
-    a: Hay que ir en coche hasta el aparcamiento de 205 Ruakuri Road, a poca distancia del pueblo de Waitomo, saliendo de Waitomo Caves Road. El aparcamiento dispone de aseos y mesas de pícnic. Ningún transporte público llega hasta allí.
+    a: Hay que ir en coche hasta el aparcamiento de 205 Ruakuri Road, a unos cinco minutos del pueblo de Waitomo por Tumutumu Road. El aparcamiento dispone de aseos y mesas de pícnic. Ningún transporte público llega hasta allí, pero se puede ir a pie desde Waitomo por el Waitomo Walkway.
   - q: ¿El Ruakuri Bushwalk es lo mismo que la cueva Ruakuri?
     a: No. El sendero, gestionado por el Departamento de Conservación (Department of Conservation), es de acceso libre y no requiere reserva. La cueva Ruakuri (Ruakuri Cave), situada en la misma zona, es una visita subterránea guiada independiente para la que se necesita entrada.
 ---
 
 ## Caliza, agua y una bóveda de bosque
 
-Este paseo permite conocer el paisaje kárstico de Waitomo sin necesidad de visita guiada. El circuito parte del aparcamiento de 205 Ruakuri Road y desciende enseguida a un desfiladero excavado por el arroyo Waitomo (Waitomo Stream). Pasarelas y escalones le llevarán junto a entradas de cuevas, bajo puentes naturales de caliza y a través de breves túneles en la roca.
+Este paseo permite conocer el paisaje kárstico de Waitomo sin necesidad de visita guiada. El circuito parte del aparcamiento de 205 Ruakuri Road y desciende enseguida a un desfiladero excavado por el arroyo Waitomo (Waitomo Stream). Un sendero de grava y escalones le llevarán junto a entradas de cuevas, bajo puentes naturales de caliza y a través de breves túneles en la roca.
 
 Sobre su cabeza se cierran los helechos arborescentes y el musgo, de modo que el desfiladero conserva la sombra y la humedad incluso a mediodía. El arroyo nunca queda lejos. En algunos puntos, la mirada cae directamente sobre el agua que brota de la roca, y así se entiende cómo se fueron vaciando estas colinas.
 
@@ -45,13 +45,13 @@ Las normas son sencillas, y de ellas depende que llegue a ver algo:
 - **Nada de flash ni de enfocar los salientes** con la linterna. La luz hace que las luciérnagas atenúen su brillo.
 - **No toque los hilos.** Cada luciérnaga atrapa su alimento con los hilos de seda pegajosa que cuelgan bajo ella, y al tocarlos se rompen.
 - **Hable en voz baja.** En el desfiladero el sonido se propaga, y a su lado habrá otros caminantes en la oscuridad.
-- **No se salga de la pasarela.** Los escalones suelen estar mojados y resbaladizos, y los taludes son frágiles.
+- **No se salga del sendero.** Los escalones suelen estar mojados y resbaladizos, y los taludes son frágiles.
 
 Calce zapatos con buen agarre y lleve una prenda de abrigo, ya que el desfiladero retiene el aire frío tras la puesta de sol. No hace falta reservar, pero antes de una visita nocturna consulte en la web del Departamento de Conservación si hay cierres del sendero, sobre todo después de lluvias intensas.
 
 ## Cómo llegar y qué hay cerca
 
-Ruakuri Road se desvía de Waitomo Caves Road justo al oeste del pueblo de Waitomo. El aparcamiento, con aseos y mesas de pícnic, queda a poca distancia en coche del pueblo. Waitomo está a aproximadamente una hora y cuarto en coche de Hamilton y a unas tres horas de Auckland. Como el transporte público no llega hasta el sendero, necesitará coche propio o que alguien le lleve.
+Desde el pueblo de Waitomo, siga Waitomo Village Road más allá de las Cuevas de las Luciérnagas, gire a la izquierda en la rotonda hacia Tumutumu Road y esté atento al cartel del sendero a su derecha. El aparcamiento, con aseos y mesas de pícnic, queda a poca distancia en coche del pueblo. Waitomo está a aproximadamente una hora y cuarto en coche de Hamilton y a unas tres horas de Auckland. Como el transporte público no llega hasta el sendero, vaya en coche, pida que le lleven o camine desde Waitomo por el Waitomo Walkway.
 
 La cueva Ruakuri (Ruakuri Cave), que comparte nombre con el sendero, es una cueva con visita guiada que se gestiona por separado desde la misma zona y exige entrada. A pocos minutos en coche se encuentran las Cuevas de las Luciérnagas de Waitomo (Waitomo Glowworm Caves), con su paseo en barca, y la cueva Aranui (Aranui Cave).
 

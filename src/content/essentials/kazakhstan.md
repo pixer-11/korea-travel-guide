@@ -51,6 +51,6 @@ Be aware that ambulances are unreliable outside major cities, often are not staf
 - [Visa and Migration Portal of the Republic of Kazakhstan (e-visa, ETA/QazETA, migration notification)](https://www.vmp.gov.kz/en/)
 - [Ministry of Foreign Affairs of the Republic of Kazakhstan, e-visa information](https://www.gov.kz/org/mfa/activities/34748?lang=en)
 - [eGov.kz, Kazakhstan's e-government portal, visa and migration services for foreigners](https://egov.kz/cms/en/articles/rk_visa_obtaining)
-- [Kazakhstan national tourism portal (Kazakh Tourism)](https://www.kazakh.travel/en/)
+- [Kazakhstan national tourism portal (Kazakh Tourism)](https://kazakhstan.travel/en)
 - [Almaty Metro official site](https://almatymetro.kz/)
 - [Onay transport card, Almaty public transport payments](https://onay.kz/)

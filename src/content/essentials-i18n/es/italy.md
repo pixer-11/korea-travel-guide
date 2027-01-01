@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: italy
-srcHash: c1afb6203fd4
+srcHash: fd3dc8b731bc
 title: 'Información esencial para viajar a Italia: visado, transporte y más'
 description: 'Lo que debes saber antes de viajar a Italia: visado y requisitos de entrada actuales, cómo moverte, dinero, mejor época para visitar y números de emergencia, con fuentes oficiales.'
 ---
@@ -44,7 +44,7 @@ En general, Italia sigue siendo un destino de bajo riesgo para los turistas: los
 
 ## Fuentes oficiales
 
-- [Portal de visados Schengen de corta duración de Italia (Ministerio de Asuntos Exteriores)](https://vistoperitalia.esteri.it/home/en)
+- [Portal de visados Schengen de corta duración de Italia (Ministerio de Asuntos Exteriores)](https://vistoperitalia.esteri.it/)
 - [Portal oficial de información de ETIAS de la UE](https://travel-europe.europa.eu/etias_en)
 - [UE Migración y Asuntos de Interior: actualizaciones sobre EES y Fronteras Inteligentes](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/smart-borders_en)
 - [Consejos de seguridad en viajes del Ministerio de Asuntos Exteriores de Italia (Viaggiare Sicuri)](https://www.viaggiaresicuri.mae.aci.it/)

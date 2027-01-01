@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: damyang-bamboo-forest
-srcHash: '780da0c47778'
+srcHash: 'bb4540c7c5f5'
 title: Bosque de bambú en Damyang
 description: 'Juknokwon (죽녹원) en Damyang es el bosque de bambú más famoso de Corea del Sur: un parque de unas 16 hectáreas con ocho senderos temáticos entre bambúes moso gigantes, a unos 10-15 minutos a pie de la terminal de autobuses interurbanos de Damyang.'
 quickAnswer: 'Juknokwon (죽녹원) en Damyang es el bosque de bambú más famoso de Corea del Sur: un parque de unas 16 hectáreas con ocho senderos temáticos entre bambúes moso gigantes, a unos 10-15 minutos a pie de la terminal de autobuses interurbanos de Damyang. Calcula entre 1,5 y 2 horas de visita, usa calzado adecuado para caminos de tierra compacta, y combínalo con la cercana Metasequoia Road y el parque ribereño Gwanbangjerim para una excursión de medio día completa desde Gwangju.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Damyang, un pequeño condado en la provincia de Jeolla del Sur situado a unos 20-30 minutos al norte de Gwangju, ha sido sinónimo de artesanía en bambú durante siglos: las cestas, esteras y abanicos de bambú de esta región se enviaban antiguamente como tributo a la corte real. Juknokwon, inaugurado en 2003, convirtió ese legado en un parque público al trazar pasarelas y senderos de tierra a través de un denso bosque de bambúes moso gigantes (algunos tallos superan los 10 metros).
+Damyang, un pequeño condado de la Ciudad Especial Integrada de Jeonnam-Gwangju situado a unos 20-30 minutos al norte del centro de Gwangju, ha sido sinónimo de artesanía en bambú durante siglos: las cestas, esteras y abanicos de bambú de esta región se enviaban antiguamente como tributo a la corte real. Juknokwon, inaugurado en 2003, convirtió ese legado en un parque público al trazar pasarelas y senderos de tierra a través de un denso bosque de bambúes moso gigantes (algunos tallos superan los 10 metros).
 
 El susurro del viento entre miles de tallos, la luz teñida de verde que se filtra entre ellos y el aire fresco incluso en verano lo convierten en una de las atracciones naturales con más atmósfera del país, y en un escenario favorito para dramas y películas coreanas.
 

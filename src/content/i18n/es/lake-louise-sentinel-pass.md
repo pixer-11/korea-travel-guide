@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lake-louise-sentinel-pass
-srcHash: 'fb1053c1e065'
+srcHash: '4563a79e8869'
 title: 'Sentinel Pass: guía de viaje de Lake Louise (4.9★)'
 description: Cerca de Lake Louise, el Sentinel Pass es una exigente excursión de un día con salida desde el lago Moraine. Tiene una valoración de 4.9★ (259 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Cerca de Lake Louise, el Sentinel Pass es una exigente excursión de un día que parte del lago Moraine. Tras atravesar el Larch Valley, la senda llega a un collado situado a unos 2,611 m. Desde allí se domina el Paradise Valley y, a la espalda, el Valle de los Diez Picos (Valley of the Ten Peaks). El recorrido de ida y vuelta ronda los 11.6 km y requiere entre 5–7 horas. Los coches particulares ya no pueden circular por la carretera del lago Moraine (Moraine Lake Road), así que conviene reservar plaza en un lanzadera de Parks Canada.
 faq:
   - q: ¿Cómo se llega al inicio del sendero del Sentinel Pass?
-    a: El sendero parte del lago Moraine. Como los coches particulares no pueden circular por la carretera del lago, hay que reservar una lanzadera de Parks Canada desde el Lake Louise Park and Ride. También puede recurrir a Roam Transit o a un operador comercial autorizado.
+    a: El sendero parte del lago Moraine. Como los coches particulares no pueden circular por la carretera del lago, hay que reservar una lanzadera de Parks Canada desde el Lake Louise Park and Ride. También puede recurrir a un operador comercial autorizado. Desde la localidad de Banff, Roam Transit llega hasta Lake Louise, donde un Roam Reservable Super Pass permite subir al Parks Canada Lake Connector hasta el lago Moraine.
   - q: ¿Cuánto se tarda en hacer la ruta del Sentinel Pass?
     a: El recorrido de ida y vuelta, de unos 11.6 km y con alrededor de 725 m de desnivel, requiere entre 5–7 horas. Las lazadas sobre pedrera que hay bajo el collado son el tramo más lento.
   - q: ¿Cuál es la mejor época para subir al Sentinel Pass?
@@ -45,7 +45,7 @@ Por encima de la línea de árboles, las tormentas de la tarde son un riesgo rea
 
 Llegar al inicio del sendero exige cierta planificación:
 
-- **Transporte:** los vehículos particulares tienen prohibido el acceso a la carretera del lago Moraine. Reserve plaza en una lanzadera de Parks Canada desde el aparcamiento disuasorio Lake Louise Park and Ride, o recurra a Roam Transit o a un operador comercial autorizado. Las plazas de primera hora se agotan pronto.
+- **Transporte:** los vehículos particulares tienen prohibido el acceso a la carretera del lago Moraine. Reserve plaza en una lanzadera de Parks Canada desde el aparcamiento disuasorio Lake Louise Park and Ride, o recurra a un operador comercial autorizado. Las plazas de la lanzadera de primera hora se agotan pronto. Desde la localidad de Banff también puede ir con Roam hasta Lake Louise y, con un Roam Reservable Super Pass, cambiar al Parks Canada Lake Connector.
 - **Pase del parque:** es obligatorio llevar un pase válido del Parque Nacional Banff. Las tarifas vigentes se publican en la web de Parks Canada.
 - **Norma de grupo:** cuando hay osos grizzly activos en la zona, Parks Canada suele obligar a los excursionistas a caminar en grupos compactos de cuatro personas como mínimo. Esto ocurre con frecuencia a finales del verano y en otoño. Para cumplir la norma, la gente se agrupa en el inicio del sendero; si llega con menos acompañantes, pregunte a quienes estén allí.
 - **Espray antiosos:** llévelo en la cadera y no dentro de la mochila. En las praderas, hable en voz alta.

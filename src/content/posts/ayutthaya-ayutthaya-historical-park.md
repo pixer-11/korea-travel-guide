@@ -57,34 +57,18 @@ quickAnswer: >-
   the red-brick chedis.
 faq:
   - q: How do I get from Bangkok to Ayutthaya Historical Park?
-    a: >-
-      Take a minivan from Victory Monument (about 1–1.5 hours) or a train from
-      Bang Sue/Hua Lamphong to Ayutthaya Railway Station (1.5–2 hours), then
-      cross the river and use a tuk-tuk or bicycle to reach the ruins.
+    a: Take a bus or minivan from Bangkok (about 1–1.5 hours; check which terminal it leaves from), or a train from Bang Sue/Hua Lamphong to Ayutthaya Railway Station (1.5–2 hours), then cross the river and use a tuk-tuk or bicycle to reach the ruins.
   - q: How much time should I budget for the park?
-    a: >-
-      Half a day covers the core sites (Wat Mahathat, Wat Ratchaburana, Wat Phra
-      Si Sanphet); a full day lets you add Wat Chaiwatthanaram and riverside
-      temples.
+    a: Half a day covers the core sites (Wat Mahathat, Wat Ratchaburana, Wat Phra Si Sanphet); a full day lets you add Wat Chaiwatthanaram and riverside temples.
   - q: What's the best way to get around inside the park?
-    a: >-
-      Rent a bicycle for a leisurely self-guided loop, or hire a tuk-tuk by the
-      hour if you prefer not to cycle in the heat. Some visitors also add a
-      longtail boat trip around the river-facing ruins.
+    a: Rent a bicycle for a leisurely self-guided loop, or hire a tuk-tuk by the hour if you prefer not to cycle in the heat. Some visitors also add a longtail boat trip around the river-facing ruins.
   - q: When is the best time of year and day to visit?
-    a: >-
-      November to February is coolest and most comfortable. Any time of year, go
-      in the early morning or late afternoon to dodge the heat and midday
-      crowds, and for the best photo light.
+    a: November to February is coolest and most comfortable. Any time of year, go in the early morning or late afternoon to dodge the heat and midday crowds, and for the best photo light.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, most individual temple compounds (like Wat Mahathat and Wat
-      Chaiwatthanaram) charge a small separate entry fee rather than one
-      park-wide ticket. Fees and hours change periodically, so confirm locally
-      before visiting.
+    a: Yes, most individual temple compounds (like Wat Mahathat and Wat Chaiwatthanaram) charge a small separate entry fee; ask at the ticket booth whether a combined ticket is on sale. Fees and hours change periodically, so confirm locally before visiting.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -93,7 +77,7 @@ Ayutthaya was the Siamese capital for over 400 years (1350–1767) and, at its h
 
 ## Getting there
 
-Ayutthaya sits roughly 80km north of Bangkok, easily reached as a day trip or overnight stop. From Bangkok, minivans leave frequently from Victory Monument (about 1–1.5 hours), or take a train from Bang Sue Grand Station / Hua Lamphong to Ayutthaya Railway Station (roughly 1.5–2 hours, cheap third-class fares). From the train station, cross the Chao Phraya River by a short ferry ride to reach the historical park side of town, then continue by tuk-tuk, songthaew, or rented bicycle.
+Ayutthaya sits roughly 80km north of Bangkok, easily reached as a day trip or overnight stop. From Bangkok, minivans and buses run frequently (about 1–1.5 hours; check which terminal they leave from), or take a train from Bang Sue Grand Station / Hua Lamphong to Ayutthaya Railway Station (roughly 1.5–2 hours, cheap third-class fares). From the train station, cross the Pa Sak River by a short ferry ride to reach the historical park side of town, then continue by tuk-tuk, songthaew, or rented bicycle.
 
 The park itself is not one fenced compound but a scattered network of temple ruins across the old city island (address centers on Tambon Pratuchai, Amphoe Phra Nakhon Si Ayutthaya), so getting around between sites is part of the experience.
 
@@ -115,4 +99,4 @@ The cooler season, November to February, is by far the most comfortable for walk
 
 Rent a bicycle near the train station or your guesthouse. It's the classic way to explore, since distances between temples are short but too far to comfortably walk in the heat. Tuk-tuks can be hired by the hour for a fixed loop if cycling in the sun isn't appealing. Bring a hat, water, and shoulders-and-knees-covered clothing, since several sites remain active religious spaces.
 
-For food, the town is well known for *boat noodles* (kuay teow reua) and grilled river prawns (*kung phao*) sold along the riverside near Hua Ro Market. Many travelers combine the ruins with a stop at the nearby Bang Pa-In Royal Palace, about 20km south, on the same day trip from Bangkok. Entrance fees for individual temple compounds are modest and typically paid per site rather than as one park-wide ticket, confirm current prices and hours locally, as these are adjusted periodically.
+For food, the town is well known for *boat noodles* (kuay teow reua) and grilled river prawns (*kung phao*) sold along the riverside near Hua Ro Market. Many travelers combine the ruins with a stop at the nearby Bang Pa-In Royal Palace, about 20km south, on the same day trip from Bangkok. Entrance fees for individual temple compounds are modest and typically paid per site, confirm current prices and hours locally, as these are adjusted periodically.

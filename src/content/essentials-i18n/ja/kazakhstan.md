@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kazakhstan
-srcHash: f54aed71aebb
+srcHash: 807bb7cd46b0
 title: カザフスタン旅行の基本情報:ビザ・交通機関ほか
 description: カザフスタン渡航前に知っておきたい最新情報 ― ビザ・入国、移動手段、通貨事情、ベストシーズン、緊急連絡先を公式情報源とともに解説します。
 ---
@@ -51,6 +51,6 @@ description: カザフスタン渡航前に知っておきたい最新情報 ―
 - [カザフスタン共和国 ビザ・移住ポータル(eビザ、ETA/QazETA、移住登録)](https://www.vmp.gov.kz/en/)
 - [カザフスタン共和国外務省、eビザ情報](https://www.gov.kz/org/mfa/activities/34748?lang=en)
 - [eGov.kz、カザフスタン電子政府ポータル、外国人向けビザ・移住サービス](https://egov.kz/cms/en/articles/rk_visa_obtaining)
-- [カザフスタン国家観光ポータル(Kazakh Tourism)](https://www.kazakh.travel/en/)
+- [カザフスタン国家観光ポータル(Kazakh Tourism)](https://kazakhstan.travel/en)
 - [アルマトイ地下鉄 公式サイト](https://almatymetro.kz/)
 - [Onay交通系カード、アルマトイ公共交通支払い](https://onay.kz/)

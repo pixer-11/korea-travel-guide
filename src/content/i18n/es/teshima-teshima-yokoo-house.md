@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: teshima-teshima-yokoo-house
-srcHash: '5a5e9ff42861'
+srcHash: 'd82307870ba3'
 title: 'Casa Yokoo de Teshima (Teshima Yokoo House): guía de viaje (4.2★)'
 description: 'En Ieura, el pueblo portuario de Teshima, una antigua vivienda particular se ha convertido en galería dedicada al artista Tadanori Yokoo: es la Casa Yokoo de Teshima. 4.2★ (573 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Casa Yokoo de Teshima ocupa una antigua vivienda particular de Ieura, el pueblo portuario de Teshima, reconvertida en galería dedicada al artista Tadanori Yokoo. Se llega en pocos minutos a pie desde el puerto de Ieura y la visita dura alrededor de una hora. Abre de 10am a 5pm de marzo a septiembre y de 10am a 4pm de octubre a febrero. Cierra los martes y, de diciembre a febrero, también los miércoles y jueves, así que conviene consultar la página oficial de Benesse Art Site antes de reservar el ferri.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 45 minutos y una hora bastan para ver los cuadros, el jardín, la torre de espejos con las postales de cascadas y la instalación del aseo. Reserve algo de tiempo extra para volver a pie al puerto de Ieura antes de que salga su ferri.
   - q: ¿Se puede combinar con el Museo de Arte de Teshima en un mismo día?
-    a: Sí, y es lo que hace la mayoría de los visitantes. Para ir al Museo de Arte de Teshima, que suele exigir una entrada anticipada con hora asignada, puede alquilar una bicicleta eléctrica en el puerto de Ieura o tomar el autobús comunitario en dirección a Karato. Al estar la Casa Yokoo tan cerca del puerto, encaja bien al principio o al final de la jornada.
+    a: Sí, y es lo que hace la mayoría de los visitantes. Para ir al Museo de Arte de Teshima, que funciona con entradas con hora asignada, puede alquilar una bicicleta eléctrica en el puerto de Ieura o tomar el autobús comunitario en dirección a Karato. Al estar la Casa Yokoo tan cerca del puerto, encaja bien al principio o al final de la jornada.
   - q: ¿Hay que quitarse los zapatos?
     a: En algunas zonas de la casa, sí, porque se trata de una antigua vivienda japonesa. Todo resulta más sencillo con un calzado fácil de quitar y poner. Siga las indicaciones del personal sobre el calzado y la fotografía, ya que las normas cambian de una sala a otra.
 ---
@@ -61,7 +61,7 @@ Las salidas son escasas y el horario varía según la temporada. Organice la jor
 
 Algunas costumbres facilitan la visita.
 
-**Reserve primero a través de Benesse.** La web oficial de Benesse Art Site Naoshima gestiona las entradas y publica los horarios vigentes de los espacios de Teshima. Para el Museo de Arte de Teshima, al otro lado de la isla, suele ser necesaria una entrada anticipada con hora asignada. Si para su fecha se ofrece reserva en línea de la Casa Yokoo, hacerla del mismo modo le evitará sorpresas en la puerta. Los precios figuran en la web y en la recepción.
+**Consulte primero con Benesse.** La web oficial de Benesse Art Site Naoshima gestiona las entradas y publica los horarios vigentes de los espacios de Teshima. El Museo de Arte de Teshima, al otro lado de la isla, funciona con entradas con hora asignada, y su venta por internet se suspendió a finales de diciembre de 2026. Si para su fecha se ofrece reserva en línea de la Casa Yokoo, utilizarla le evitará sorpresas en la puerta. Los precios figuran en la web y en la recepción.
 
 **Prepárese para descalzarse.** Se trata de una antigua casa japonesa y en algunas zonas se camina en calcetines. Ayuda llevar zapatos fáciles de quitar y, más aún, calcetines sin agujeros.
 

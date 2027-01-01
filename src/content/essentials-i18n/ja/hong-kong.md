@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: hong-kong
-srcHash: 30672598b764
+srcHash: f283d0145969
 title: 香港旅行の基本情報：ビザ・交通手段などまとめ
 description: 香港へ出発する前に知っておきたい、最新のビザ・入境情報、市内交通、お金の準備、ベストシーズン、緊急連絡先を公式情報源とともにご紹介します。
 ---
@@ -60,5 +60,5 @@ description: 香港へ出発する前に知っておきたい、最新のビザ�
 - [香港政府観光局：緊急連絡先・便利な電話番号（Emergency & Useful Numbers）](https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/emergency-useful-numbers.html)
 - [香港政府観光局（DiscoverHongKong）公式サイト](https://www.discoverhongkong.com/)
 - [MTR Corporation：チケット・運賃／エアポートエクスプレス（Tickets & Fares / Airport Express）](https://www.mtr.com.hk/en/customer/tickets/tf_index.html)
-- [運輸署：タクシーサービスと電子決済要件（Taxi Services and E-Payment Requirements）](https://www.td.gov.hk/en/)
+- [運輸署：タクシーサービスと電子決済要件（Taxi Services and E-Payment Requirements）](https://www.td.gov.hk/en/home/index.html)
 - [香港天文台：気象警報・台風シグナル（Weather warnings and typhoon signals）](https://www.hko.gov.hk/)

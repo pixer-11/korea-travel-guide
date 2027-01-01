@@ -1,6 +1,6 @@
 ---
 title: "Perth Makers Market: Travel Guide (4.6★)"
-description: Perth Makers Market is a small handmade-goods market at 58 Duncraig Rd in Applecross, on the south side of the Swan River about 15–20 minutes' drive from the Perth CBD. 4.6★ (194 reviews). What visitors say, hours, and tips.
+description: Perth Makers Market is a handmade-goods market at 58 Duncraig Rd in Applecross, on the south side of the Swan River about 15–20 minutes' drive from the Perth CBD. 4.6★ (194 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Perth"
 category: "hidden-gem"
@@ -33,27 +33,28 @@ place:
 tags:
   - "perth"
   - "local market"
-quickAnswer: "Perth Makers Market is a small handmade-goods market at 58 Duncraig Rd in Applecross, on the south side of the Swan River about 15–20 minutes' drive from the Perth CBD. It runs on set dates rather than every day, so check the organisers' latest posts before you go. Combine it with a walk along the Applecross foreshore."
+quickAnswer: Perth Makers Market is a handmade-goods market at 58 Duncraig Rd in Applecross, on the south side of the Swan River about 15–20 minutes' drive from the Perth CBD. It runs on a few Sundays a year, 9:30am to 3pm, so check the next date with the organiser, MarketLife, before you go. Combine it with a walk along the Applecross foreshore.
 faq:
-  - q: "Where exactly is Perth Makers Market?"
-    a: "It's at 58 Duncraig Rd, Applecross WA 6153, in the City of Melville on the south side of the Swan River. Duncraig Road runs down toward the Point Heathcote end of Applecross."
-  - q: "Is Perth Makers Market open every weekend?"
-    a: "Don't assume it is. It runs on scheduled market dates, so check the organisers' latest social media posts or event listings for the next date and the stallholder line-up before you travel."
-  - q: "How do I get there without a car?"
-    a: "Take the Mandurah line to Canning Bridge Station. From there you can catch a bus along Canning Highway or walk through the residential streets. A rideshare from the CBD is the simplest option."
-  - q: "How long should I spend there?"
-    a: "About an hour covers a relaxed browse with time to chat to makers. Add another hour if you want to walk the Point Heathcote foreshore or have lunch on Ardross Street."
-  - q: "Can I pay by card?"
-    a: "Most stallholders take tap-and-go card payments, but carry a little cash in case a small stall's reader drops out. Prices are as marked, so there's no haggling."
+  - q: Where exactly is Perth Makers Market?
+    a: It's at 58 Duncraig Rd, Applecross WA 6153, in the City of Melville on the south side of the Swan River. Duncraig Road runs down toward the Point Heathcote end of Applecross.
+  - q: Is Perth Makers Market open every weekend?
+    a: No. It is held on only a few Sundays a year. Check the next date with the organiser, MarketLife, and the stallholder line-up on its social media before you travel.
+  - q: How do I get there without a car?
+    a: Take the Mandurah line to Canning Bridge Station. From there you can catch a bus along Canning Highway or walk through the residential streets. A rideshare from the CBD is the simplest option.
+  - q: How long should I spend there?
+    a: About an hour covers a relaxed browse with time to chat to makers. Add another hour if you want to walk the Point Heathcote foreshore or have lunch on Ardross Street.
+  - q: Can I pay by card?
+    a: Most stallholders take tap-and-go card payments, but carry a little cash in case a small stall's reader drops out. Prices are as marked, so there's no haggling.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A market built around the maker
 
-The person who made it is usually the one selling it. That is the whole idea of a makers market, and it is why Perth Makers Market feels different from the big weekend markets north of the river. You are buying from someone who can tell you how the piece was made, and you can ask.
+The person who made it is usually the one selling it. That is the whole idea of a makers market, and it is why Perth Makers Market feels different from the weekend markets north of the river. You are buying from someone who can tell you how the piece was made, and you can ask.
 
-It sits in Applecross, a leafy riverside suburb in the City of Melville. Plenty of Perth visitors never cross the river to this side. Reviews are consistently warm but there aren't many of them, so this is still a quieter find than the city's best-known markets.
+It sits in Applecross, a leafy riverside suburb in the City of Melville. Plenty of Perth visitors never cross the river to this side. The market is held in the grounds of Goolugatup Heathcote, a riverside cultural precinct.
 
 ## Finding Duncraig Road
 
@@ -69,9 +70,9 @@ Expect a quiet residential approach. Signage for a pop-up market is usually mode
 
 ## Check the date before you set out
 
-This is not a market that trades every day. Makers markets run on scheduled dates, and Perth Makers Market doesn't publish fixed hours here.
+This is not a market that trades every day. Each Applecross market day runs from 9:30am to 3pm.
 
-Look at the organisers' most recent social media posts or event listings in the week you plan to visit. Those posts are also the best place to see which stallholders are booked, because the line-up changes from one market to the next. If you've come for a particular maker, confirm they'll be there.
+The organiser, MarketLife, lists the dates. It also lists Perth Makers Market twilight markets at Burswood Park, so make sure your date is for Applecross. Its social media posts are the best place to see which stallholders are booked, because the line-up changes from one market to the next. If you've come for a particular maker, confirm they'll be there.
 
 Allow about an hour for a proper browse. Stay longer if you stop to talk, and at this kind of market most people do.
 
@@ -99,4 +100,4 @@ Ardross Street is Applecross's small village strip, with cafes and lunch spots. 
 
 Come if you're the kind of traveller who would rather take home one piece with a story than a bag of souvenirs from the airport. A handmade item from a Western Australian maker packs better and means more than a printed tea towel.
 
-It also suits anyone staying south of the river, or heading toward Fremantle, who wants a gentler stop than the city-centre crowds. If a full Perth itinerary has worn you out, a small market and a river view is a good reset.
+It also suits anyone staying south of the river, or heading toward Fremantle, who wants a gentler stop than the city-centre crowds. If a full Perth itinerary has worn you out, a market and a river view is a good reset.

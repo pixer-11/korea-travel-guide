@@ -71,13 +71,14 @@ faq:
     a: "Kun Iam Tong, Mong-Ha Hill and Fortress, and the Portas do Cerco border gate are all close. Together they make an easy half-day loop in the northern peninsula."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A lotus on a traffic island
 
 The approach is all buses and border traffic. Avenida do Almirante Lacerda is a working road in the north of the Macau Peninsula, a few minutes from the Portas do Cerco crossing into Zhuhai. Then the temple's grey granite front appears, with its curved roof ridges lined with painted figurines.
 
-Lin Fung means "Lotus Peak," and the Portuguese name is Templo de Lin Fong. A temple has stood here since the Ming dynasty, at the end of the 16th century. Most of what you walk through today dates from a major rebuilding in the early 19th century, and it has since been restored.
+Lin Fung means "Lotus Peak," and the Portuguese name is Templo de Lin Fong. A temple has stood here since the Ming dynasty, at the end of the 16th century. It has been restored regularly since, and the intricate clay reliefs on its facade were made in the 19th century.
 
 ## Reading the facade
 

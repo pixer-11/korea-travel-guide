@@ -6,13 +6,14 @@
 // other sites' hiccups would drown it. So this asks one narrow question and
 // takes only three answers as "gone":
 //
-//   dead        404, 410, or a host name that no longer exists
+//   dead        404, 410, a host name that no longer exists, or an address that
+//               someone else owns now (its title sells slots or the domain)
 //   alive       anything under 400
 //   unmeasured  everything else: bot protection (401, 403, 429), a timeout, a
 //               certificate, a 5xx. Not a verdict, and never acted on.
 //
-// Used at birth (discover-events), before a re-check stores a ticket page
-// (recheck-upcoming-events) and on the stored ones (patrol-official-links).
+// Used at birth (discover-events, build-essentials), before a re-check stores a
+// ticket page (recheck-upcoming-events) and on the stored ones (patrol-official-links).
 
 // What any visitor's browser sends. A bare "node" is refused by half the sellers.
 const HEADERS = {
@@ -27,12 +28,36 @@ export function linkState({ status = 0, code = '' } = {}) {
   return status >= 200 && status < 400 ? 'alive' : 'unmeasured';
 }
 
+// A lapsed domain answers 200. On 2027-01-01 the site of a Bali beach festival
+// showed an Indonesian slot page. Only the title is read, and only wording no
+// organiser, museum or ministry would put there: a casino's own show is fine.
+const TAKEN_OVER = /slot\s*gacor|(?:situs|link|agen|daftar)\s+(?:slot|judi|togel|toto)|judi\s+(?:online|bola|slot)|\btogel\b|deneme\s+bonusu|nhà\s+cái|카지노\s*사이트|토토\s*사이트|(?:this\s+)?domain\s+(?:name\s+)?(?:is|may\s+be)\s+for\s+sale|buy\s+this\s+domain/i;
+export const takenOver = (html) => TAKEN_OVER.test(String(html ?? '').match(/<title[^>]*>([^<]*)/i)?.[1] ?? '');
+
+/** The first part of a page, enough to hold its title; the rest is not fetched. */
+async function headOf(res, limit = 60000) {
+  const reader = res.body?.getReader?.();
+  if (!reader) return '';
+  const dec = new TextDecoder();
+  let html = '';
+  try {
+    while (html.length < limit && !/<\/title>/i.test(html)) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      html += dec.decode(value, { stream: true });
+    }
+  } catch { /* cut off: judge what came */ }
+  await reader.cancel().catch(() => {});
+  return html;
+}
+
 /** Ask the page itself. GET, because sellers answer HEAD with whatever they like. */
 export async function checkLink(url, { fetchImpl = fetch, timeoutMs = 15000 } = {}) {
   try {
     const r = await fetchImpl(url, { redirect: 'follow', signal: AbortSignal.timeout(timeoutMs), headers: HEADERS });
-    await r.body?.cancel?.().catch(() => {});
-    return linkState({ status: r.status });
+    const state = linkState({ status: r.status });
+    if (state !== 'alive') { await r.body?.cancel?.().catch(() => {}); return state; }
+    return takenOver(await headOf(r)) ? 'dead' : state;
   } catch (e) {
     return linkState({ code: e?.cause?.code ?? e?.code ?? '' });
   }
@@ -81,6 +106,28 @@ export async function dropDeadLinks(items, { check = checkLink } = {}) {
   const gone = jobs.filter((j) => states.get(j.url) === 'dead');
   for (const { item, key } of gone) item[key] = null;
   return gone.map(({ item, key, url }) => ({ name: item.name, key, url }));
+}
+
+/**
+ * A country guide without the lines of its source list whose page is gone. The
+ * model writes those addresses itself: six of the thirty guides of 2026-12-02
+ * named one that answers 404 (found 2027-01-01).
+ * @returns {Promise<{md: string, dropped: string[]}>}
+ */
+export async function dropDeadSources(md, { check = checkLink, heading = '## Official sources' } = {}) {
+  const at = md.indexOf(heading);
+  if (at < 0) return { md, dropped: [] };
+  const next = md.indexOf('\n## ', at + heading.length);
+  const end = next < 0 ? md.length : next;
+  const lines = md.slice(at, end).split('\n');
+  const urlOf = (line) => line.match(/^\s*[-*]\s.*?\]\((https?:\/\/[^)\s]+)\)/)?.[1];
+  const states = await checkLinks(lines.map(urlOf).filter(Boolean), { check });
+  if (tooManyDead(states)) return { md, dropped: [] };
+  const kept = lines.filter((line) => states.get(urlOf(line)) !== 'dead');
+  return {
+    md: md.slice(0, at) + kept.join('\n') + md.slice(end),
+    dropped: [...states].filter(([, s]) => s === 'dead').map(([url]) => url),
+  };
 }
 
 /**

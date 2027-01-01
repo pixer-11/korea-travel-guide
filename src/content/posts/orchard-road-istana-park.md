@@ -75,27 +75,18 @@ quickAnswer: >-
   the malls open.
 faq:
   - q: Where exactly is Istana Park on Orchard Road?
-    a: >-
-      It's at the Dhoby Ghaut end, bounded by Orchard Road, Penang Road, Penang
-      Lane and Buyong Road, directly across from the Istana's main gate.
+    a: It's at the Dhoby Ghaut end, bounded by Orchard Road, Penang Road, Penang Lane and Buyong Road, directly across from the Istana's main gate.
   - q: What are the opening hours?
-    a: 'It''s an open, unticketed park accessible 24 hours every day of the week.'
+    a: It's an open, unticketed park accessible 24 hours every day of the week.
   - q: When is it quietest?
-    a: >-
-      Weekdays between 7am and 8am, and weekends between 7am and 9am. Weekends
-      get busy from 9am until as late as 11pm as shopping crowds pass through.
+    a: Weekdays between 7am and 8am, and weekends between 7am and 9am. Weekends get busy from 9am until as late as 11pm as shopping crowds pass through.
   - q: How long should I spend there?
-    a: >-
-      15 to 20 minutes is enough to see the Festival Arch, walk the reflecting
-      pool and grab something from the cafe.
+    a: 15 to 20 minutes is enough to see the Festival Arch, walk the reflecting pool and grab something from the cafe.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      Fort Canning Park is a 10 to 15 minute walk northwest, and the main
-      Orchard Road mall strip (Ion Orchard, Takashimaya, Paragon) begins a few
-      minutes' walk south.
+    a: Fort Canning Park is a 10 to 15 minute walk south-east, and the main Orchard Road mall strip (Ion Orchard, Takashimaya, Paragon) lies further up Orchard Road to the west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-16'
+updatedDate: '2027-01-01'
 ---
 
 Most people walking up Orchard Road toward Dhoby Ghaut are heading somewhere else: a mall, a hotel, the Istana gates for a rare open house. Istana Park is the patch of green they cut through without stopping, which is exactly why it's worth ten extra minutes.
@@ -135,7 +126,7 @@ There's no ticket booth, no gate, no fixed hours to plan around, so the only rea
 
 ## What to pair it with
 
-Because it sits at the quieter end of Orchard Road, Istana Park works well as a bookend rather than a standalone stop. Fort Canning Park is a 10 to 15 minute walk northwest if you want more greenery and hilltop views. Going the other direction, the main Orchard Road mall strip, Ion Orchard, Takashimaya, Paragon, starts within a few minutes' walk south.
+Because it sits at the quieter end of Orchard Road, Istana Park works well as a bookend rather than a standalone stop. Fort Canning Park is a 10 to 15 minute walk south-east if you want more greenery and hilltop views. Going the other direction, the main Orchard Road mall strip, Ion Orchard, Takashimaya, Paragon, lies further up Orchard Road to the west.
 
 If your day already includes Dhoby Ghaut for the MRT interchange, routing through the park costs you nothing extra and gives the walk a bit of shade and water before the concrete of the shopping belt.
 

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: united-kingdom
-srcHash: fca1dffc47b7
+srcHash: ee0319586b83
 title: イギリス旅行の基本情報:ビザ・交通・その他
 description: 渡英前に知っておきたい最新のビザ・入国情報、現地での移動手段、通貨事情、ベストシーズン、緊急連絡先を公式情報源とともに解説します。
 ---
@@ -55,4 +55,4 @@ ETAの費用は1人あたり20ポンドです。イギリスは2026年4月8日�
 - [ロンドン交通局(Transport for London, TfL): 運賃と支払い方法](https://tfl.gov.uk/fares)
 - [VisitBritain(イギリス公式観光局)](https://www.visitbritain.com)
 - [NHS: 999または111に電話すべき場合](https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/)
-- [イギリス政府: 999、112、101の緊急・非緊急番号について](https://www.gov.uk/guidance/999-and-101-non-emergency-numbers)
+- [イギリス政府: 999、112、101の緊急・非緊急番号について](https://www.gov.uk/contact-police)

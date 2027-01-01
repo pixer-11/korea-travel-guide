@@ -92,13 +92,13 @@ faq:
   - q: What's the best time to avoid crowds?
     a: Early morning before the palace opens, or after dinner once the palace facade is floodlit. Midday is when tour groups and ticket queues peak.
   - q: How do I get to Place du Palais from the train station?
-    a: From Avignon Centre station it's a flat 15-minute walk up Rue de la République through Place de l'Horloge. From Avignon TGV station, take the shuttle bus or a taxi into the walled centre first.
+    a: From Avignon Centre station it's a flat 15-minute walk up Rue de la République through Place de l'Horloge. From Avignon TGV station, take the TER train to Avignon Centre, a ride of just a few minutes, or a taxi.
   - q: What else is nearby?
     a: Place de l'Horloge with its cafés and carousel is a five-minute walk away, and the Pont Saint-Bénézet (Pont d'Avignon) and river ramparts are just below the palace on the Rhône side.
 aiGenerated: true
-updatedDate: '2026-11-25'
+updatedDate: '2027-01-01'
 ---
-You come up Rue de la Peyrolerie or Rue Peyrollerie and the street just opens. One moment you're between narrow honey-stone buildings, the next the Palais des Papes fills the whole sky in front of you. That's Place du Palais, not a monument itself, but the stage the monuments stand on.
+You come up Rue Peyrolerie and the street just opens. One moment you're between narrow honey-stone buildings, the next the Palais des Papes fills the whole sky in front of you. That's Place du Palais, not a monument itself, but the stage the monuments stand on.
 
 The square is enormous by old-town standards, a flat expanse of pale stone ringed by the papal palace, the Petit Palais museum, and the Romanesque bulk of Avignon Cathedral with its gilded Virgin glinting on top. In summer the light bounces hard off the limestone by midday; go early and it's soft and low, raking across the palace's turrets and buttresses.
 
@@ -122,7 +122,7 @@ The square itself is free and open around the clock, since it's a public plaza r
 
 Avignon's old town is walled and largely pedestrian, so you're arriving on foot regardless of how you got into the city. From Avignon Centre train station, it's about a 15-minute walk straight up Rue de la République, through Place de l'Horloge, and out the far side onto the square.
 
-If you're coming from Avignon TGV station outside the walls, hop the shuttle bus or a short taxi ride into the centre first. Parking near the old town is limited and largely restricted to residents, so most visitors leave the car outside the ramparts and walk in.
+If you're coming from Avignon TGV station, 6 km from the centre, take the TER train to Avignon Centre, a ride of just a few minutes, or a taxi. Parking near the old town is limited and largely restricted to residents, so most visitors leave the car outside the ramparts and walk in.
 
 ## When to go
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-imprints-booksellers
-srcHash: 'bd1288aedb3a'
+srcHash: '631e65026802'
 title: 'Imprints Booksellers: guía de viaje de Adelaida (4.7★)'
 description: En el West End de Adelaida, en el 107 de Hindley St, se encuentra Imprints Booksellers, una librería independiente situada a pocos minutos a pie al oeste de Rundle Mall y King William Street. Con una valoración de 4.7★ (130 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: Imprints Booksellers es una librería independiente que se encuentra en el 107 de Hindley St, en el West End de Adelaida, a pocos minutos a pie al oeste de Rundle Mall y King William Street. Abre de lunes a sábado, de 10am a 5:30pm, y cierra los domingos, de modo que conviene incluirla en una ruta diurna. Reserve entre 30 y 60 minutos para la visita y complétela con la Biblioteca Estatal o la Galería de Arte, ambas en North Terrace.
@@ -83,6 +83,6 @@ Un recorrido lógico parte del Mercado Central, pasa por Hindley Street y termin
 
 Lo primero es tener en cuenta que los domingos está cerrada. Si pasa un fin de semana en Adelaida, el sábado será su única oportunidad. Entre semana dispone de toda la franja de 10am a 5:30pm.
 
-El horario puede cambiar, sobre todo en torno a los días festivos, así que consulte la ficha de la librería antes de salir. Si viaja en marzo, el Festival de Adelaida y la Adelaide Writers' Week atraen a la ciudad a un numeroso público literario, lo que convierte esas fechas en un buen momento para explorar la narrativa australiana mientras los autores están en la ciudad.
+El horario puede cambiar, sobre todo en torno a los días festivos, así que consulte la ficha de la librería antes de salir. Si viaja entre finales de febrero y marzo, el Festival de Adelaida y la Adelaide Writers' Week atraen a la ciudad a un numeroso público literario, lo que convierte esas fechas en un buen momento para explorar la narrativa australiana mientras los autores están en la ciudad.
 
 Calcule 30 minutos para un vistazo rápido y una hora si le gusta leer las primeras páginas antes de comprar. Y deje algo de espacio en la bolsa: pocos salen de una librería independiente con las manos vacías.

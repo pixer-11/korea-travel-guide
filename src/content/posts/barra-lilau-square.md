@@ -44,11 +44,7 @@ place:
 tags:
   - barra
   - Lilau Square
-quickAnswer: >-
-  Lilau Square in Barra, Macau is a small, open-all-hours plaza built around the
-  old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. Plan on
-  15 to 30 minutes and pair it with the Mandarin's House next door and A-Ma
-  Temple a short walk downhill.
+quickAnswer: Lilau Square in Barra, Macau is a small, open-all-hours plaza built around the old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. Plan on 15 to 30 minutes and pair it with the Mandarin's House next door (closed Wednesdays) and A-Ma Temple a short walk downhill.
 faq:
   - q: How do I get to Lilau Square?
     a: >-
@@ -74,7 +70,7 @@ faq:
       Temple are a short walk downhill, and St. Lawrence's Church is uphill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-07'
+updatedDate: '2027-01-01'
 ---
 ## A spring the city was built around
 
@@ -96,7 +92,7 @@ The square is a residential corner, not a stage set. People live in the surround
 - **Keep your voice down after dark.** The square never closes, but evenings here are domestic, with no nightlife.
 - **Sit on the benches, not the steps** of private houses.
 - **Go early for empty frames.** Tour groups bound for A-Ma Temple tend to arrive later in the day, so morning light gives you the facades with fewer people in them.
-- **Check hours for neighbouring sites.** The square itself is always open, but the Mandarin's House keeps its own schedule and closes on some days. Confirm on the Macao government heritage website before you plan around it.
+- **Check hours for neighbouring sites.** The square itself is always open, but the Mandarin's House keeps its own schedule and closes on Wednesdays. Confirm on the Macao government heritage website before you plan around it.
 
 ## Walking the Barra loop
 

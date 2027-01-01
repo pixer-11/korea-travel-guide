@@ -44,7 +44,7 @@ Overall, Italy remains a low-risk destination for tourists: violent crime agains
 
 ## Official sources
 
-- [Italy Schengen short-stay visa portal (Ministry of Foreign Affairs)](https://vistoperitalia.esteri.it/home/en)
+- [Italy Schengen short-stay visa portal (Ministry of Foreign Affairs)](https://vistoperitalia.esteri.it/)
 - [ETIAS official EU information portal](https://travel-europe.europa.eu/etias_en)
 - [EU Migration & Home Affairs: EES and Smart Borders updates](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/smart-borders_en)
 - [Italian Ministry of Foreign Affairs travel safety advice (Viaggiare Sicuri)](https://www.viaggiaresicuri.mae.aci.it/)

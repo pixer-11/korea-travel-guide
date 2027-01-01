@@ -43,7 +43,6 @@ draft: false
 eventVerifiedOn: '2026-12-24'
 eventOrganizer:
   name: Pengelola DTW Pantai Pandawa (BUMDA Kutuh) bersama Desa Adat Kutuh
-  url: https://pandawabalibeach.com
 ---
 
 ## A stage below the limestone

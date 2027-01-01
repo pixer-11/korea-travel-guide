@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: uzbekistan
-srcHash: 357a81c8bf4a
+srcHash: 8794788e5303
 title: '우즈베키스탄 여행 필수 정보: 비자, 교통 등'
 description: 우즈베키스탄 여행 전 꼭 알아야 할 정보 — 최신 비자·입국 규정, 교통수단, 환전과 비용, 여행 최적기, 긴급 연락처를 공식 출처와 함께 안내합니다.
 ---
@@ -56,7 +56,6 @@ description: 우즈베키스탄 여행 전 꼭 알아야 할 정보 — 최신 �
 - [우즈베키스탄 외무부 영사국(Ministry of Foreign Affairs of Uzbekistan, Consular Department)](https://mfa.uz/)
 - [우즈베키스탄공화국 비자, 공식 무비자 목록](https://gov.uz/en/mfa/activity_page/o-zbekiston-respublikasi-vizasi)
 - [우즈베키스탄 관광개발위원회, Uzbekistan Travel](https://uzbekistan.travel/)
-- [타슈켄트 메트로 공식 운영사 사이트](https://tashmetro.uz/en/)
 - [ATTO, 공식 통합 교통카드 운영사](https://atto.uz/en)
 - [우즈베키스탄공화국 중앙은행(Central Bank of the Republic of Uzbekistan)](https://cbu.uz/)
 - [우즈베키스탄 철도(Uzbekistan Railways) 공식 예매 사이트](https://uzrailway.uz/)

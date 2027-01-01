@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: united-kingdom
-srcHash: fca1dffc47b7
+srcHash: ee0319586b83
 title: 'Lo esencial para viajar al Reino Unido: visado, transporte y más'
 description: 'Lo que debes saber antes de viajar al Reino Unido: visado y requisitos de entrada vigentes, cómo moverte, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -55,4 +55,4 @@ El Reino Unido es, en general, un destino seguro para los turistas; toma las pre
 - [Transport for London (TfL): tarifas y formas de pago](https://tfl.gov.uk/fares)
 - [VisitBritain, el organismo oficial de turismo del Reino Unido](https://www.visitbritain.com)
 - [NHS: Cuándo llamar al 999 o al 111](https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/)
-- [Gobierno del Reino Unido: números de emergencia 999, 112 y 101](https://www.gov.uk/guidance/999-and-101-non-emergency-numbers)
+- [Gobierno del Reino Unido: números de emergencia 999, 112 y 101](https://www.gov.uk/contact-police)

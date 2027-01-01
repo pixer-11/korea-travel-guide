@@ -53,6 +53,7 @@ faq:
     a: UNESCO listed twelve stretches in 2021 because Bologna's porticoes are unusual for their length, their continuity and their age. They have been required on new buildings since a city statute of 1288.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A city with a roof over its pavements
@@ -63,7 +64,7 @@ In 2021 UNESCO added twelve stretches of them to the World Heritage List. That s
 
 ## Starting at Piazza Cavour
 
-The listed address puts you on Piazza Cavour. It's a small, formal square with a garden in the middle and palazzi on every side. The arcades around it are some of the grandest in the city, with painted and decorated vaults that reward anyone who tips their head back.
+Piazza Cavour is a small, formal square with a garden in the middle and palazzi on every side. The arcades around it are some of the grandest in the city, with painted and decorated vaults that reward anyone who tips their head back.
 
 From here, Via Farini leads west under continuous arches toward Piazza Galvani and the Archiginnasio. The Archiginnasio was the old university seat, and its long portico is known as the Pavaglione. Piazza Maggiore and the Basilica di San Petronio are about five minutes further north.
 

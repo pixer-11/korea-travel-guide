@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bologna-portici-di-bologna
-srcHash: '49c6da70207e'
+srcHash: 'c8ab5830c121'
 title: 'Pórticos de Bolonia (Portici di Bologna): guía de viaje (4.7★)'
 description: 'Los pórticos de Bolonia forman una extensa red de galerías cubiertas que recorre la ciudad, y uno de los mejores puntos para empezar a descubrirlos es la Piazza Cavour, en pleno centro, a pocos pasos al sur de la Piazza Maggiore. 4.7★ (928 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Los pórticos de Bolonia forman una extensa red de galerías cubiertas que recorre la ciudad, y uno de los mejores puntos para empezar a descubrirlos es la Piazza Cavour, en pleno centro, a pocos pasos al sur de la Piazza Maggiore. Como son calles públicas, permanecen abiertos las 24 horas todos los días y pasear por ellos no cuesta nada. Para el centro bastan dos horas; si también quiere subir por el largo pórtico que lleva a San Luca, reserve media jornada.
@@ -26,7 +26,7 @@ En 2021 la UNESCO incorporó doce de sus tramos a la Lista del Patrimonio Mundia
 
 ## El punto de partida: la Piazza Cavour
 
-La dirección de referencia lleva a la Piazza Cavour, una plaza pequeña y señorial con un jardín en el centro y rodeada de palacios por los cuatro costados. Sus soportales figuran entre los más majestuosos de la ciudad. Quien eche la cabeza hacia atrás descubrirá bóvedas pintadas y decoradas que bien valen la mirada.
+La Piazza Cavour es una plaza pequeña y señorial con un jardín en el centro y rodeada de palacios por los cuatro costados. Sus soportales figuran entre los más majestuosos de la ciudad. Quien eche la cabeza hacia atrás descubrirá bóvedas pintadas y decoradas que bien valen la mirada.
 
 Desde aquí, la Via Farini avanza hacia el oeste bajo una sucesión ininterrumpida de arcos hasta la Piazza Galvani y el Archiginnasio, antigua sede de la universidad, cuyo largo pórtico recibe el nombre de Pavaglione. Unos cinco minutos más al norte se encuentran la Piazza Maggiore y la Basílica de San Petronio.
 

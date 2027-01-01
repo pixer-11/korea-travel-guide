@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-museo-maximo-laura
-srcHash: 'dc30a2096368'
+srcHash: 'ad04d6844bb4'
 title: 'Museo Máximo Laura: guía de viaje de Cusco (4.9★)'
 description: En pleno centro de Cusco, en Santa Catalina Ancha 304 y a pocos pasos de la Plaza de Armas, el Museo Máximo Laura es un pequeño museo de tapices peruanos contemporáneos. Con una valoración de 4.9★ (309 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En Santa Catalina Ancha 304, en pleno centro de Cusco y a poca distancia a pie de la Plaza de Armas, se encuentra el Museo Máximo Laura, un pequeño museo dedicado a los tapices peruanos contemporáneos. Las horas más tranquilas son de 1pm a 2pm y de 6pm a 7pm. Los fines de semana conviene no llegar entre las 2pm y las 6pm. La mayoría de los visitantes dedica entre 45 minutos y una hora al recorrido, y el museo cierra a las 8pm de lunes a sábado.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo lleva la visita?
     a: Casi todo el mundo pasa entre 45 minutos y una hora, más de lo que cabría esperar en un museo tan pequeño. Si hay alguna exposición temporal, conviene reservar algo más de tiempo.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de lunes a viernes de 9am a 8pm, los sábados de 10am a 8pm y los domingos de 9am a 6pm. Como el horario puede variar, compruébelo antes de ir.
+    a: Abre de lunes a sábado de 9am a 8pm y los domingos de 9am a 6pm. Como el horario puede variar, compruébelo antes de ir.
   - q: ¿Qué más hay cerca?
     a: A poca distancia a pie se encuentran la Plaza de Armas con su catedral, el Convento de Santa Catalina, la piedra de los doce ángulos de la calle Hatun Rumiyoc y el Qorikancha.
 ---
@@ -40,7 +40,7 @@ Cusco se encuentra a unos 3,400 metros de altitud. Una visita bajo techo y sin d
 Horario habitual de apertura:
 
 - **De lunes a viernes:** 9am–8pm
-- **Sábado:** 10am–8pm
+- **Sábado:** 9am–8pm
 - **Domingo:** 9am–6pm
 
 Los horarios de los museos cambian, así que conviene confirmarlos antes de organizar la jornada en torno a ellos. Según las previsiones, las horas de menor afluencia son las mismas toda la semana: de 1pm a 2pm y de 6pm a 7pm. Como los domingos cierra a las 6pm, la franja de la tarde solo sirve de lunes a sábado.
@@ -56,4 +56,4 @@ Las grandes piezas tejidas se aprecian mejor sin prisas, y merece la pena cambia
 - **Pregunte en la entrada si se pueden hacer fotos.** Las normas pueden variar entre la colección permanente y las exposiciones temporales.
 - **Lea los títulos.** Muchas obras llevan el nombre de conceptos o fiestas andinas, y con frecuencia el título aclara las imágenes.
 
-Las condiciones de entrada figuran en la puerta, y llevar algunos soles en billetes pequeños facilita los pagos en cualquier punto del centro histórico. Si los tapices le despiertan la curiosidad por las técnicas del tejido andino, en Cusco hay centros textiles donde los tejedores muestran cómo se trabaja en el telar de cintura. Combinar uno de ellos con este museo permite conocer la tradición y, a la vez, la versión contemporánea que le da un artista.
+La entrada es gratuita y no hace falta reservar. Llevar soles peruanos en billetes pequeños facilita los pagos en otros lugares del centro histórico. Si los tapices le despiertan la curiosidad por las técnicas del tejido andino, en Cusco hay centros textiles donde los tejedores muestran cómo se trabaja en el telar de cintura. Combinar uno de ellos con este museo permite conocer la tradición y, a la vez, la versión contemporánea que le da un artista.

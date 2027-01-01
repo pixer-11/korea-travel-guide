@@ -51,6 +51,7 @@ faq:
     a: The State Library of South Australia and the Art Gallery of South Australia are on North Terrace, just north of Hindley Street. Rundle Mall is directly east, and Adelaide Central Market is about a 15-minute walk south.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A bookshop on the daytime side of Hindley Street
@@ -118,6 +119,6 @@ A sensible loop runs from the Central Market to Hindley Street, then on to the S
 
 Plan around the Sunday closure first. If you're in Adelaide for a weekend, Saturday is your only chance. On weekdays you have the full 10am–5:30pm window.
 
-Opening hours can change, especially around public holidays, so check the shop's listing before you set out. If you're visiting in March, the Adelaide Festival and Adelaide Writers' Week bring a big literary crowd into the city. That makes it a good time to browse Australian fiction while the authors are in town.
+Opening hours can change, especially around public holidays, so check the shop's listing before you set out. If you're visiting from late February into March, the Adelaide Festival and Adelaide Writers' Week bring a big literary crowd into the city. That makes it a good time to browse Australian fiction while the authors are in town.
 
 Give yourself 30 minutes for a quick look and an hour if you like to read first pages before you buy. Bring some space in your bag. Few people leave an independent bookshop empty-handed.

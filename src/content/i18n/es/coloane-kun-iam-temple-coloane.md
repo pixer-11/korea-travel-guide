@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: coloane-kun-iam-temple-coloane
-srcHash: '4f9d34b0b11d'
+srcHash: 'a60619b72f2d'
 title: 'Templo de Kun Iam de Coloane: guía de viaje'
 description: En el antiguo pueblo de Coloane, al sur de Macao, se encuentra el Templo de Kun Iam, un pequeño santuario budista consagrado a la diosa de la Misericordia.
 quickAnswer: En el pueblo de Coloane, en el sur de Macao, se alza el Templo de Kun Iam, un pequeño santuario budista dedicado a la diosa de la Misericordia. Encaja sin esfuerzo en un paseo que pase por la capilla del pueblo, sus otros templos y las pastelerías de tartaletas de huevo. Bastan entre 15 y 20 minutos. Conviene ir con luz de día y no confundirlo con Kun Iam Tong, un templo mucho mayor situado en la península de Macao.
@@ -85,7 +85,7 @@ No se ha confirmado el horario de apertura del templo. Planifique la visita dura
 
 La visita al templo es breve, así que merece la pena organizar una tarde a su alrededor. En el pueblo de Coloane se concentran varios puntos de interés, separados por apenas unos minutos a pie:
 
-- **Capilla de San Francisco Javier.** Pequeña capilla de la época portuguesa, pintada en crema y azul, que se asoma a una plaza empedrada con dibujos de olas. Es el rincón más fotografiado del pueblo.
+- **Capilla de San Francisco Javier.** Pequeña capilla de la época portuguesa, pintada en crema y blanco, que se asoma a una plaza empedrada con dibujos de olas. Es el rincón más fotografiado del pueblo.
 - **Templo de Tam Kung.** Se encuentra al final de la carretera que bordea el agua y es conocido por una maqueta de barco tallada en hueso de ballena.
 - **Templo de Tin Hau.** Es el santuario del pueblo dedicado a la diosa del mar y merece una visita junto al de Kun Iam.
 - **Lord Stow's Bakery.** A esta pastelería de Coloane se le atribuye la popularización en Macao de la tartaleta de huevo al estilo portugués. Prepárese para hacer cola.

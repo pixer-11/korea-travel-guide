@@ -49,39 +49,24 @@ quickAnswer: >-
   buses.
 faq:
   - q: How do I get to Nikko National Park?
-    a: >-
-      Take a bus from Tobu Nikko or JR Nikko station up to Chuzenji Onsen,
-      Senjogahara, or Yumoto Onsen. The road climbs through the Irohazaka
-      switchbacks; driving is also possible but the curves are tight.
+    a: Take a bus from Tobu Nikko or JR Nikko station up to Chuzenji Onsen, Senjogahara, or Yumoto Onsen. The road climbs through the Irohazaka switchbacks; driving is also possible but the curves are tight.
   - q: How long should I spend in the park?
-    a: >-
-      A half-day covers Lake Chuzenji and Kegon Falls. Add Senjogahara's
-      boardwalks and Yumoto's hot springs and you'll want a full day, or an
-      overnight stay.
+    a: A half-day covers Lake Chuzenji and Kegon Falls. Add Senjogahara's boardwalks and Yumoto's hot springs and you'll want a full day, or an overnight stay.
   - q: When is the best time to visit?
-    a: >-
-      Late April to May for fresh greenery and azaleas, mid-to-late October for
-      autumn foliage. Summer is cooler than Tokyo but busier at the lake; winter
-      is quiet but some roads and trails may close.
+    a: Late April to May for fresh greenery and azaleas, mid-to-late October for autumn foliage. Summer is cooler than Tokyo but busier at the lake; winter is quiet but some roads and trails may close.
   - q: Is Nikko National Park crowded?
-    a: >-
-      It's far less crowded than Nikko's shrine district. Arriving before 9am at
-      Kegon Falls or Senjogahara puts you ahead of the tour buses that arrive
-      later in the morning.
+    a: It's far less crowded than Nikko's shrine district. Arriving before 9am at Kegon Falls or Senjogahara puts you ahead of the tour buses that arrive later in the morning.
   - q: What else is nearby?
-    a: >-
-      Toshogu Shrine and central Nikko's temple complex sit below the park at
-      the base of the Irohazaka road, making a natural add-on before or after
-      your visit up top.
+    a: Toshogu Shrine and central Nikko's temple complex sit lower down, below the Irohazaka road, making a natural add-on before or after your visit up top.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2027-01-01'
 ---
 The moment the road switches back up the Irohazaka slope, ears popping, you understand why this park is a different trip from the temple town below. Cedar gives way to birch, the air cools, and Lake Chuzenji appears through the trees like a sheet of hammered pewter.
 
 ## Why Nikko National Park is worth the climb
 
-Most visitors stop at Toshogu Shrine and call it a day. That's a mistake. The national park stretches west into volcanic terrain shaped by Mount Nantai, a still-simmering presence that dammed the Daiya River centuries ago and created Lake Chuzenji.
+Most visitors stop at Toshogu Shrine and call it a day. That's a mistake. The national park stretches west into volcanic terrain shaped by Mount Nantai, a still-simmering presence that dammed the Daiya River some 20,000 years ago and created Lake Chuzenji.
 
 Beyond the lake lies Senjogahara, a high wetland plateau crossed by wooden boardwalks, and further on, the sulfur-scented hot spring hamlet of Yumoto. Waterfalls, marshes, and thin mountain air replace the crowds and souvenir shops of downtown Nikko.
 

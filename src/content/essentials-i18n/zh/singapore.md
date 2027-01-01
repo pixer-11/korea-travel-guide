@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore
-srcHash: f4b79f59d21e
+srcHash: 3e6eb74494a5
 title: 新加坡旅行须知:签证、交通及其他
 description: 出发前必读:新加坡最新签证与入境规定、市内交通、货币、最佳旅行时间及紧急电话,附官方信息来源。
 ---
@@ -57,7 +57,7 @@ description: 出发前必读:新加坡最新签证与入境规定、市内交通
 - [ICA——SG入境卡(SGAC)电子服务(ICA – SG Arrival Card (SGAC) e-Service)](https://eservices.ica.gov.sg/sgarrivalcard/)
 - [新加坡海关——免税额度与消费税(GST)减免(Singapore Customs – Duty-free concessions and GST relief)](https://www.customs.gov.sg/)
 - [IRAS——旅客携带物品入境新加坡的消费税(GST)减免(IRAS – GST relief for travellers bringing goods into Singapore)](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore)
-- [SimplyGo / 易通卡(EZ-Link)——新加坡旅游通行证及交通卡](https://ezlink.simplygo.com.sg/card-charm/for-tourists/)
+- [SimplyGo / 易通卡(EZ-Link)——新加坡旅游通行证及交通卡](https://www.simplygo.com.sg/)
 - [陆路交通管理局(Land Transport Authority, LTA)](https://www.lta.gov.sg/)
 - [新加坡旅游局——Visit Singapore](https://www.visitsingapore.com/)
 - [内政部(Ministry of Home Affairs)——1777热线停用通知](https://www.mha.gov.sg/media-room/newsroom/1777-non-emergency-ambulance-hotline-to-cease-from-1-january-2027/)

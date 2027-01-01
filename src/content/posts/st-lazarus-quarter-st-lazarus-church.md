@@ -43,18 +43,19 @@ tags:
   - "St. Lazarus Church"
 quickAnswer: "St. Lazarus' Church stands on the Adro de São Lazaro in Macau's St. Lazarus Quarter. Its parish dates to the 1550s and the building was renovated in the late 1800s. It is open daily from 8:30am to 12pm and again from 3pm to 6pm, so plan around the midday closure and pair it with a slow walk through the surrounding cobbled lanes."
 faq:
-  - q: "What are St. Lazarus' Church's opening hours?"
-    a: "It is open every day from 8:30am to 12pm and from 3pm to 6pm. It closes between noon and 3pm, so time your visit around that gap."
-  - q: "How do I get to St. Lazarus' Church from Senado Square?"
-    a: "Walk north-east through the old streets for roughly 15 to 20 minutes, mostly uphill. Alternatively, take a bus to the Tap Seac Square area and walk a few minutes into the lanes to the Adro de São Lazaro."
-  - q: "How long should I spend there?"
-    a: "Allow 15 to 20 minutes inside the church. Plan about an hour if you also walk the St. Lazarus Quarter lanes and the Albergue SCM courtyard."
-  - q: "What else is nearby?"
-    a: "The Albergue da Santa Casa da Misericórdia is on the same street. Tap Seac Square, the Macau Central Library and Tap Seac Gallery are a short walk away, and Lou Lim Ieoc Garden is a little further east."
-  - q: "Can I take photos inside?"
-    a: "Quiet photos without flash are generally fine outside service times. During Mass, stay at the back and put the camera away."
+  - q: What are St. Lazarus' Church's opening hours?
+    a: It is open every day from 8:30am to 12pm and from 3pm to 6pm. It closes between noon and 3pm, so time your visit around that gap.
+  - q: How do I get to St. Lazarus' Church from Senado Square?
+    a: Walk north-east through the old streets for roughly 15 to 20 minutes, mostly uphill. Alternatively, take a bus to the Tap Seac Square area and walk a few minutes into the lanes to the Adro de São Lazaro.
+  - q: How long should I spend there?
+    a: Allow 15 to 20 minutes inside the church. Plan about an hour if you also walk the St. Lazarus Quarter lanes and the Albergue SCM courtyard.
+  - q: What else is nearby?
+    a: The Albergue da Santa Casa da Misericórdia is on the same street. Tap Seac Square, the Macau Central Library and Tap Seac Gallery are a short walk away, and Lou Lim Ieoc Garden is a little further north.
+  - q: Can I take photos inside?
+    a: Quiet photos without flash are generally fine outside service times. During Mass, stay at the back and put the camera away.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A churchyard at the top of the lanes
@@ -82,7 +83,7 @@ The streets around the church are the real reason to come. The quarter is a prot
 
 On that same street is the Albergue da Santa Casa da Misericórdia (Albergue SCM). It is a cluster of yellow colonial buildings around a courtyard shaded by old camphor trees, now used for exhibitions and a restaurant.
 
-A few minutes' walk away is Tap Seac Square, a broad black-and-white mosaic plaza lined with restored colonial buildings. These include the Macau Central Library and Tap Seac Gallery. Keep going east and you reach Lou Lim Ieoc Garden, a Suzhou-style garden with ponds, a zigzag bridge and rockeries.
+A few minutes' walk away is Tap Seac Square, a broad black-and-white mosaic plaza lined with restored colonial buildings. These include the Macau Central Library and Tap Seac Gallery. Keep going north and you reach Lou Lim Ieoc Garden, a Suzhou-style garden with ponds, a zigzag bridge and rockeries.
 
 ## Getting up the hill
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: avignon-place-du-palais
-srcHash: '98c6c33bad8d'
+srcHash: 'f6c7f3273561'
 title: 'Place du Palais: guía de viaje de Aviñón'
 description: La Place du Palais es la enorme plaza de piedra situada frente al Palacio de los Papas, abierta las 24 horas y sin necesidad de entrada para simplemente estar en ella.
 quickAnswer: La Place du Palais es la enorme plaza de piedra a los pies del Palacio de los Papas (Palais des Papes) en Aviñón. Se visita gratis a cualquier hora, aunque lo mejor es ir a primera hora de la mañana o después de cenar, cuando ya se han ido los autocares de excursionistas y la fachada iluminada tiene la plaza para ella sola. Basta con 20-30 minutos si solo se recorre la plaza, aunque conviene alargar la visita si se hace una parada en alguna terraza frente al palacio.
@@ -13,12 +13,12 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: A primera hora de la mañana, antes de que abra el palacio, o después de cenar, cuando la fachada del palacio ya está iluminada. El mediodía es el momento de mayor afluencia de grupos turísticos y colas para las entradas.
   - q: ¿Cómo se llega a la Place du Palais desde la estación de tren?
-    a: Desde la estación de Avignon Centre, es un paseo llano de 15 minutos subiendo por la Rue de la République y atravesando la Place de l'Horloge. Desde la estación de Avignon TGV, conviene tomar antes el autobús lanzadera o un taxi hasta el centro amurallado.
+    a: Desde la estación de Avignon Centre, es un paseo llano de 15 minutos subiendo por la Rue de la République y atravesando la Place de l'Horloge. Desde la estación de Avignon TGV, se puede tomar el tren TER hasta Avignon Centre, un trayecto de tan solo unos minutos, o un taxi.
   - q: ¿Qué más hay cerca?
     a: La Place de l'Horloge, con sus cafés y su carrusel, está a cinco minutos a pie, y el Puente de Saint-Bénézet (Pont d'Avignon) junto con las murallas junto al río quedan justo debajo del palacio, en el lado del Ródano.
 ---
 
-Se sube por la Rue de la Peyrolerie o la Rue Peyrollerie y, de repente, la calle se abre. Un momento se camina entre edificios estrechos de piedra color miel y, al siguiente, el Palacio de los Papas ocupa todo el cielo por delante. Así es la Place du Palais: no es un monumento en sí misma, sino el escenario sobre el que se levantan los monumentos.
+Se sube por la Rue Peyrolerie y, de repente, la calle se abre. Un momento se camina entre edificios estrechos de piedra color miel y, al siguiente, el Palacio de los Papas ocupa todo el cielo por delante. Así es la Place du Palais: no es un monumento en sí misma, sino el escenario sobre el que se levantan los monumentos.
 
 La plaza es enorme para tratarse de un casco antiguo: una extensión llana de piedra clara rodeada por el palacio papal, el museo del Petit Palais y la mole románica de la catedral de Aviñón, coronada por una Virgen dorada que brilla en lo alto. En verano, la luz del mediodía rebota con fuerza sobre la piedra caliza; si se va temprano, en cambio, la luz es suave y rasante, y recorre con delicadeza las torres y los contrafuertes del palacio.
 
@@ -42,7 +42,7 @@ La plaza en sí es gratuita y permanece abierta las 24 horas, ya que se trata de
 
 El casco antiguo de Aviñón está amurallado y es en gran parte peatonal, así que, sea cual sea el medio de transporte con el que se llegue a la ciudad, el último tramo se hace a pie. Desde la estación de Avignon Centre, el paseo dura unos 15 minutos: se sube directamente por la Rue de la République, se atraviesa la Place de l'Horloge y se sale al otro lado, justo a la plaza.
 
-Si se llega a la estación de Avignon TGV, situada fuera de las murallas, lo mejor es tomar primero el autobús lanzadera o un taxi corto hasta el centro. Aparcar cerca del casco antiguo es difícil y las plazas suelen estar reservadas a los residentes, por lo que la mayoría de los visitantes deja el coche fuera de las murallas y entra caminando.
+Si se llega a la estación de Avignon TGV, a 6 km del centro, se puede tomar el tren TER hasta Avignon Centre, un trayecto de tan solo unos minutos, o un taxi. Aparcar cerca del casco antiguo es difícil y las plazas suelen estar reservadas a los residentes, por lo que la mayoría de los visitantes deja el coche fuera de las murallas y entra caminando.
 
 ## Cuándo ir
 

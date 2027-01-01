@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: singapore
-srcHash: f4b79f59d21e
+srcHash: 3e6eb74494a5
 title: シンガポール旅行の基本情報:ビザ・交通機関など
 description: シンガポール渡航前に知っておきたい情報――最新のビザ・入国要件、市内交通、通貨事情、ベストシーズン、緊急連絡先を公式情報源とともに解説します。
 ---
@@ -57,7 +57,7 @@ description: シンガポール渡航前に知っておきたい情報――最�
 - [ICA – SG Arrival Card (SGAC) e-Service](https://eservices.ica.gov.sg/sgarrivalcard/)
 - [Singapore Customs – Duty-free concessions and GST relief](https://www.customs.gov.sg/)
 - [IRAS – GST relief for travellers bringing goods into Singapore](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore)
-- [SimplyGo / EZ-Link – Singapore Tourist Pass and transport cards](https://ezlink.simplygo.com.sg/card-charm/for-tourists/)
+- [SimplyGo / EZ-Link – Singapore Tourist Pass and transport cards](https://www.simplygo.com.sg/)
 - [Land Transport Authority (LTA)](https://www.lta.gov.sg/)
 - [Singapore Tourism Board – Visit Singapore](https://www.visitsingapore.com/)
 - [Ministry of Home Affairs – 1777 hotline cessation notice](https://www.mha.gov.sg/media-room/newsroom/1777-non-emergency-ambulance-hotline-to-cease-from-1-january-2027/)

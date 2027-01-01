@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: york-fish-and-forest
-srcHash: '91bfac8069d2'
+srcHash: '48d05ea71647'
 title: 'Fish and Forest: dónde comer en York (4.7★)'
 description: En el número 13 de Grape Lane, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster), Fish and Forest es un pequeño restaurante de pescado sostenible y caza que mantiene siempre muy buenas valoraciones.
-quickAnswer: En el número 13 de Grape Lane, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster), Fish and Forest es un pequeño restaurante de pescado sostenible y caza que mantiene siempre muy buenas valoraciones. Abre de miércoles a sábado, de 10:00 a 23:00, y cierra domingos, lunes y martes. Conviene organizar los días en York teniendo en cuenta este horario y reservar con antelación si piensa cenar un viernes o un sábado.
+quickAnswer: En el número 13 de Grape Lane, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster), Fish and Forest es un pequeño restaurante de pescado sostenible y caza que mantiene siempre muy buenas valoraciones. Abre de miércoles a sábado, de 12:00 a 14:30 y de 17:30 a 21:00, y cierra domingos, lunes y martes. Conviene organizar los días en York teniendo en cuenta este horario y reservar con antelación si piensa cenar un viernes o un sábado.
 faq:
   - q: ¿Dónde se encuentra exactamente Fish and Forest en York?
     a: En 13 Grape Lane, York YO1 7HU, un estrecho callejón que une Low Petergate con Swinegate. Desde la catedral de York se llega andando en unos cinco minutos, y desde la estación de tren, cruzando el puente de Lendal (Lendal Bridge), en unos 15 minutos.
   - q: ¿Qué días abre Fish and Forest?
-    a: De miércoles a sábado, de 10:00 a 23:00. Los domingos, lunes y martes permanece cerrado, así que conviene tenerlo en cuenta al planificar la visita.
+    a: De miércoles a sábado, de 12:00 a 14:30 y de 17:30 a 21:00. Los domingos, lunes y martes permanece cerrado, así que conviene tenerlo en cuenta al planificar la visita.
   - q: ¿Hace falta reservar?
     a: Para las noches de viernes y sábado es aconsejable, porque el local es pequeño y acogedor y York se llena de gente los fines de semana. Entre semana y a mediodía resulta más fácil conseguir mesa sin reserva.
   - q: ¿Qué tipo de cocina ofrece?
@@ -47,10 +47,10 @@ Desde la fachada oeste de la catedral de York (York Minster), baje por Low Peter
 
 El horario es lo que con más probabilidad puede pillarle desprevenido, ya que Fish and Forest solo abre cuatro días a la semana:
 
-- **De miércoles a sábado:** de 10:00 a 23:00
+- **De miércoles a sábado:** de 12:00 a 14:30 y de 17:30 a 21:00
 - **Domingo, lunes y martes:** cerrado
 
-Si su estancia va de domingo a martes, no podrá comer aquí, así que organícese con antelación. A cambio, la jornada de apertura es larga. Como abre a las 10:00, no tiene por qué reservarlo solo para la cena: también sirve para una parada a media mañana o al mediodía entre visita y visita. Si prefiere un ambiente más sosegado que el de un sábado por la noche, el almuerzo es la opción más evidente.
+Si su estancia va de domingo a martes, no podrá comer aquí, así que organícese con antelación. Al mediodía se sirven platos pequeños y por la noche hay carta, así que sirve tanto para una parada entre visita y visita como para cenar. Si prefiere un ambiente más sosegado que el de un sábado por la noche, el almuerzo es la opción más evidente.
 
 ## Reservas, pago y cuenta
 

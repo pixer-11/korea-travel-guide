@@ -32,42 +32,21 @@ place:
 tags:
   - phnom penh
   - waterfront
-quickAnswer: >-
-  Riverside Walk Street in Phnom Penh is the pedestrian promenade along the
-  Tonle Sap/Mekong confluence near the Royal Palace, and it only formally
-  operates as a car-free walking street on Saturday and Sunday, running 24 hours
-  those two days. Best time is early evening (before dark for the sunset over
-  the river, after dark for the lit-up stalls and cooler air). It's still a
-  quieter stretch compared to the main riverfront strip, so weekend nights are
-  lively but rarely overwhelming.
+quickAnswer: Riverside Walk Street in Phnom Penh is the pedestrian promenade along the Tonle Sap/Mekong confluence near the Royal Palace, and it only formally operates as a car-free walking street on Saturday and Sunday, running 24 hours those two days. Best time is early evening (before dark for the evening light on the river, after dark for the lit-up stalls and cooler air). It's still a quieter stretch compared to the main riverfront strip, so weekend nights are lively but rarely overwhelming.
 faq:
   - q: What days is Riverside Walk Street actually open as a pedestrian street?
-    a: >-
-      Only Saturday and Sunday, when it runs 24 hours as a car-free promenade.
-      Monday through Friday the road functions normally with traffic.
+    a: Only Saturday and Sunday, when it runs 24 hours as a car-free promenade. Monday through Friday the road functions normally with traffic.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's an open public riverside promenade with no ticket booth or gate,
-      since it's a stretch of garden and road rather than an attraction with its
-      own entrance.
+    a: No, it's an open public riverside promenade with no ticket booth or gate, since it's a stretch of garden and road rather than an attraction with its own entrance.
   - q: What's the best time of day to visit?
-    a: >-
-      Early evening, roughly 20-30 minutes before sunset, to get a bench facing
-      the river, then stay after dark once the lights come on and the air cools.
+    a: Early evening, roughly 20-30 minutes before sunset, to get a bench facing the river, then stay after dark once the lights come on and the air cools.
   - q: How do I get there by tuk-tuk or taxi?
-    a: >-
-      Ask for the riverfront near the Royal Palace or the Tonle Sap/Mekong
-      confluence rather than the walk street by name, since it's not a widely
-      marketed landmark yet, then walk along Sisowath Quay to find the closed
-      section.
+    a: Ask for the riverfront near the Royal Palace or the Tonle Sap/Mekong confluence rather than the walk street by name, since it's not a widely marketed landmark yet, then walk along Sisowath Quay to find the closed section.
   - q: Is it crowded like the main riverfront strip?
-    a: >-
-      No, it's currently a quieter, under-the-radar stretch of garden compared
-      to the busier restaurant-and-bar section of Sisowath Quay further south,
-      though weekend evenings do bring local families and walkers.
+    a: No, it's currently a quieter, under-the-radar stretch of garden compared to the busier restaurant-and-bar section of Sisowath Quay, though weekend evenings do bring local families and walkers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-31'
+updatedDate: '2027-01-01'
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Riverside_Park%2C_Phnom_Penh_3.jpg/3840px-Riverside_Park%2C_Phnom_Penh_3.jpg
   credit: 'Photo: Christophe95 / Wikimedia Commons (CC BY-SA 4.0)'
@@ -94,15 +73,15 @@ If you show up on a Tuesday expecting a car-free stroll, you'll find an ordinary
 
 The stretch is classified as a garden, and that's the visual anchor: landscaped green space running parallel to the river rather than a paved plaza. Benches and trees break up the concrete embankment that lines much of the rest of the riverfront.
 
-Across the water you get the flat expanse where the Tonle Sap and Mekong rivers meet and briefly reverse course each year, one of the more distinctive hydrological quirks in the region. At this confluence point, boats cross the water in both directions, and the far bank stays mostly dark and undeveloped, a contrast to the lit embankment you're standing on.
+Across the water you get the flat expanse where the Tonle Sap and Mekong rivers meet, and where the Tonle Sap reverses its flow each year, one of the more distinctive hydrological quirks in the region. At this confluence point, boats cross the water in both directions, and the far bank stays mostly dark and undeveloped, a contrast to the lit embankment you're standing on.
 
 Because it's a garden strip rather than a food market or a strip of bars, it's a calmer stop than the more built-up sections of riverfront closer to Sisowath Quay's restaurant row. That's a genuine point in its favor if you've already done the busier stretch and want a slower half hour.
 
 ## Sunset, then the lights
 
-Early evening is the natural window here. The sun sets over the river to the west, and the garden benches face the water directly, so arriving 20-30 minutes before sunset gets you a seat before the light show starts.
+Early evening is the natural window here. The river is on the east side, so the sun sets behind you rather than over the water. The garden benches face the water directly, so arriving 20-30 minutes before sunset gets you a seat before the lights come on.
 
-Once it's dark, the appeal shifts. Streetlights and the ambient glow from boats and the opposite bank replace the sunset colors, and the temperature drops enough to make walking comfortable after a hot Phnom Penh day.
+Once it's dark, the appeal shifts. Streetlights and the ambient glow from boats and the opposite bank replace the daylight, and the temperature drops enough to make walking comfortable after a hot Phnom Penh day.
 
 Because the walk street only runs on weekend, and only after dark does the city really cool off, a Saturday or Sunday evening visit is the single best combination for this spot: car-free, cooler air, and the confluence lit up rather than glaring under midday sun.
 
@@ -114,7 +93,7 @@ The practical approach: head to the riverfront promenade near the Royal Palace a
 
 Tuk-tuk drivers know "the riverside" as a general destination, so naming this specific walk street by name may get a blank look. Reference the Royal Palace or the river confluence instead and walk the rest of the way.
 
-## A quieter riverside than the strip further south
+## A quieter riverside than the restaurant strip
 
 Phnom Penh's riverfront has a well-known, busier restaurant-and-bar section further along Sisowath Quay, packed with tourist-facing cafes and river-cruise touts. Riverside Walk Street, by contrast, currently sits under the radar, a garden stretch that doesn't pull the same crowds.
 

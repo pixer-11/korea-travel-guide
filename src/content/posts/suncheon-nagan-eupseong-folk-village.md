@@ -70,7 +70,7 @@ faq:
 aiGenerated: true
 draft: false
 country: South Korea
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -81,7 +81,7 @@ It's a low-key, unhurried counterpart to more famous sites like Hahoe or Yangdon
 
 ## Getting there
 
-Nagan Eupseong sits at 6-4 Pyeongchon-ri, Nagan-myeon, in Suncheon, Jeollanam-do, roughly 30 minutes by car or intercity bus from downtown Suncheon and Suncheon Station (KTX and regular trains connect here from Seoul, Yeosu, and Gwangju). From Suncheon's intercity bus terminal, regional buses run to Nagan-myeon several times a day; ask staff for the bus heading toward "Nagan Eupseong" or "Nagan-myeon," as schedules are limited compared to city routes, so check current times before heading out.
+Nagan Eupseong sits at 6-4 Pyeongchon-ri, Nagan-myeon, in Suncheon, roughly 30 minutes by car or intercity bus from downtown Suncheon and Suncheon Station (KTX and regular trains connect here from Seoul, Yeosu, and Gwangju). From Suncheon's intercity bus terminal, regional buses run to Nagan-myeon several times a day; ask staff for the bus heading toward "Nagan Eupseong" or "Nagan-myeon," as schedules are limited compared to city routes, so check current times before heading out.
 
 Driving is the most flexible option. There's a parking area near the entrance, and a taxi from Suncheon Station takes about 25–30 minutes. If you're combining this with Suncheon Bay National Garden or the Suncheonman Bay Wetland Reserve, renting a car for the day makes logistics far easier, since both sites are spread across the city's outskirts.
 
@@ -89,7 +89,7 @@ Driving is the most flexible option. There's a parking area near the entrance, a
 
 Enter through one of the restored gates and climb onto the fortress wall. It circles the village for roughly 1.4 km and offers elevated views over the thatched roofs and surrounding rice paddies. Inside, wander the packed-earth lanes past private homes (many still occupied, so be respectful of doorways and yards), the old government office building, a village well, and preserved trees said to be centuries old.
 
-Look for the small workshops where locals demonstrate traditional crafts like straw weaving, pottery, or natural dyeing. These are usually seasonal, so availability varies. Traditional performances, including pansori or folk music, are sometimes staged in an open courtyard area, particularly on weekends and around Korean holidays. Food stalls and small restaurants within or near the village serve regional Jeollanam-do fare. Expect dishes built around local rice, wild greens (namul), and makgeolli rice wine.
+Look for the small workshops where locals demonstrate traditional crafts like straw weaving, pottery, or natural dyeing. These are usually seasonal, so availability varies. Traditional performances, including pansori or folk music, are sometimes staged in an open courtyard area, particularly on weekends and around Korean holidays. Food stalls and small restaurants within or near the village serve regional Jeolla fare. Expect dishes built around local rice, wild greens (namul), and makgeolli rice wine.
 
 Give yourself at least 90 minutes to see the fortress wall and main lanes, and up to half a day if you want to linger, try a craft activity, or catch a scheduled performance.
 

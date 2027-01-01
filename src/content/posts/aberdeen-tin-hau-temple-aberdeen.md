@@ -61,13 +61,7 @@ place:
 tags:
   - aberdeen
   - historic site
-quickAnswer: >-
-  Tin Hau Temple in Aberdeen sits on Aberdeen Main Road on Hong Kong Island's
-  south side, a short walk from the typhoon shelter and the wet market. It's
-  open daily 8am to 5pm, and the calmest time to visit is 4pm–5pm; weekends get
-  busy from 8am to 3pm with worshippers making offerings. Budget 15–20 minutes,
-  and pair it with a walk around the harbour or a ride out to the floating
-  restaurants.
+quickAnswer: Tin Hau Temple in Aberdeen sits on Aberdeen Main Road on Hong Kong Island's south side, a short walk from the typhoon shelter and the wet market. It's open daily 8am to 5pm, and the calmest time to visit is 4pm–5pm; weekends get busy from 8am to 3pm with worshippers making offerings. Budget 15–20 minutes, and pair it with a walk around the harbour or a sampan ride.
 faq:
   - q: Where exactly is Tin Hau Temple in Aberdeen?
     a: >-
@@ -87,7 +81,7 @@ faq:
       Aberdeen Harbour or a sampan ride to Ap Lei Chau.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2027-01-01'
 ---
 
 ## What you're looking at

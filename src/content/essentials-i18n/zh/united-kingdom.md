@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: united-kingdom
-srcHash: fca1dffc47b7
+srcHash: ee0319586b83
 title: 英国旅行须知：签证、交通及更多信息
 description: 前往英国前必读——最新签证与入境规定、市内交通、货币、最佳旅行时间及紧急电话，附官方信息来源。
 ---
@@ -55,4 +55,4 @@ ETA 费用为每人 £20：英国已于 2026 年 4 月 8 日将电子旅行许�
 - [伦敦交通局（Transport for London, TfL）：票价与支付方式](https://tfl.gov.uk/fares)
 - [VisitBritain，英国官方旅游局](https://www.visitbritain.com)
 - [NHS：何时应拨打 999 或 111](https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/)
-- [英国政府：999、112 和 101 紧急电话号码说明](https://www.gov.uk/guidance/999-and-101-non-emergency-numbers)
+- [英国政府：999、112 和 101 紧急电话号码说明](https://www.gov.uk/contact-police)

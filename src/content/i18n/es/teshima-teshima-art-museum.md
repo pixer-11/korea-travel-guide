@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: teshima-teshima-art-museum
-srcHash: '80c1bdf5ccfe'
+srcHash: '7ff37fec836c'
 title: 'Museo de Arte de Teshima: guía de viaje (4.6★)'
 description: El Museo de Arte de Teshima (Teshima Art Museum) se encuentra en el distrito de Karato, en la isla de Teshima. Para llegar hay que tomar un breve ferri desde el puerto de Miyanoura, en Naoshima, hasta el de Ieura, en Teshima, y subir después en autobús o en bicicleta eléctrica. Tiene una valoración de 4.6★ (2,456 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Museo de Arte de Teshima (Teshima Art Museum) se encuentra en el distrito de Karato, en la isla de Teshima. Para llegar hay que tomar un breve ferri desde el puerto de Miyanoura, en Naoshima, hasta el de Ieura, en Teshima, y subir después en autobús o en bicicleta eléctrica. Conviene reservar una entrada con horario en la web oficial de Benesse Art Site y evitar los fines de semana, cuando hay mucha afluencia de 10am a 4pm. Tenga en cuenta que cierra los martes y, de diciembre a febrero, también los miércoles y jueves.
+quickAnswer: El Museo de Arte de Teshima (Teshima Art Museum) se encuentra en el distrito de Karato, en la isla de Teshima. Para llegar hay que tomar un breve ferri desde el puerto de Miyanoura, en Naoshima, hasta el de Ieura, en Teshima, y subir después en autobús o en bicicleta eléctrica. Conviene comprobar en la web oficial de Benesse Art Site cómo se venden las entradas con horario y evitar los fines de semana, cuando hay mucha afluencia de 10am a 4pm. Tenga en cuenta que cierra los martes y, de diciembre a febrero, también los miércoles y jueves.
 faq:
   - q: ¿El Museo de Arte de Teshima está en Naoshima?
     a: No. Está en Teshima, la isla vecina. Desde el puerto de Miyanoura, en Naoshima, sale un ferri hasta Ieura, en Teshima; allí se toma un autobús o una bicicleta eléctrica hasta la zona de Karato.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana hay mucha gente durante toda la jornada, de 10am a 4pm. Para disfrutar de más espacio, lo mejor es ir entre semana. Cierra los martes y, de diciembre a febrero, también los miércoles y jueves.
   - q: ¿Hay que reservar las entradas?
-    a: Sí, se recomienda encarecidamente. Las entradas, con hora asignada, se venden en la web oficial de Benesse Art Site, donde también figura el precio vigente.
+    a: Se entra con entradas con hora asignada. A finales de diciembre de 2026, la venta por internet estaba suspendida, sin fecha anunciada para su regreso, y las entradas solo se vendían en el museo el mismo día.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule alrededor de una hora para el sendero y la obra Matrix, y aproximadamente medio día si se incluye el trayecto desde el puerto de Ieura. Si quiere ver también Les Archives du Cœur, muy cerca de allí, reserve algo más de tiempo.
   - q: ¿Se pueden hacer fotos en el interior?
@@ -38,7 +38,7 @@ Los barcos diarios son pocos. Antes de salir, consulte el horario del ferri de v
 
 La visita sigue un ritual que el personal explica en la entrada.
 
-- **Reserve con antelación:** las entradas tienen hora asignada y se venden en la web de Benesse Art Site, donde figura el precio vigente.
+- **Entradas con hora asignada:** la venta por internet se suspendió a finales de diciembre de 2026, así que consulte en la web de Benesse Art Site cómo se están vendiendo.
 - **Descálcese:** se entra en calcetines, así que elija unos que no le importe enseñar.
 - **Nada de fotos en el interior:** cámaras y teléfonos deben quedar guardados en el espacio principal.
 - **Silencio:** bajo la cáscara la voz se propaga con facilidad, por lo que los visitantes solo susurran o no hablan en absoluto.

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: uzbekistan
-srcHash: 357a81c8bf4a
+srcHash: 8794788e5303
 title: ウズベキスタン旅行の基本情報:ビザ・交通・その他
 description: ウズベキスタン渡航前に知っておきたい情報——最新のビザ・入国事情、国内移動の方法、通貨事情、ベストシーズン、緊急連絡先を公式情報源とともにご紹介します。
 ---
@@ -56,7 +56,6 @@ description: ウズベキスタン渡航前に知っておきたい情報——�
 - [ウズベキスタン外務省 領事局](https://mfa.uz/)
 - [ウズベキスタン共和国ビザ、公式ビザ免除リスト](https://gov.uz/en/mfa/activity_page/o-zbekiston-respublikasi-vizasi)
 - [ウズベキスタン観光開発国家委員会、Uzbekistan Travel](https://uzbekistan.travel/)
-- [タシケント地下鉄、公式運営会社サイト](https://tashmetro.uz/en/)
 - [ATTO、公式統一交通カード運営会社](https://atto.uz/en)
 - [ウズベキスタン共和国中央銀行](https://cbu.uz/)
 - [ウズベキスタン鉄道、公式チケット予約サイト](https://uzrailway.uz/)

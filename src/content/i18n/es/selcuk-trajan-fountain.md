@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-trajan-fountain
-srcHash: '77f6b84ebcfe'
+srcHash: '4a9064547f4d'
 title: 'Fuente de Trajano: guía de viaje de Selçuk (4.8★)'
 description: 'En plena calle de los Curetes, dentro de la antigua Éfeso y a pocos kilómetros de Selçuk, se alza la Fuente de Trajano. 4.8★ (277 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En plena calle de los Curetes, dentro de la antigua ciudad de Éfeso y a pocos kilómetros de Selçuk, se alza la Fuente de Trajano. Esta fachada romana de dos pisos, dedicada al emperador Trajano, es un monumento ante el que casi todo el mundo pasa de largo camino de la Biblioteca de Celso. Resérvele entre 15 y 20 minutos dentro de un recorrido de 2–3 horas por Éfeso y, antes de ir, consulte en la web oficial los horarios y las entradas vigentes.
@@ -68,7 +68,7 @@ Aquí, pequeños hábitos marcan una gran diferencia. Estos son los que más cue
 - **Deje pasar al grupo.** Si una visita guiada se detiene frente a la fachada, siga hasta el Templo de Adriano y vuelva a subir unos minutos después. La calle se despeja enseguida.
 - **No se suba a las piedras.** El borde del estanque y los bloques caídos parecen bancos, pero los vigilantes le pedirán que se retire. El mármol forma parte del monumento.
 - **Observe la fachada desde la otra acera.** Solo desde el bordillo opuesto se ven los dos pisos, y además allí queda fuera del paso de la gente.
-- **Pague con antelación.** Las taquillas de las puertas suelen aceptar tarjeta. El Müzekart, el pase de museos de Turquía, es válido en recintos estatales como Éfeso; consulte las condiciones vigentes en la web oficial del pase.
+- **Pague con antelación.** Las taquillas de las puertas suelen aceptar tarjeta. El Müzekart de Turquía no es para visitantes extranjeros, que en su lugar usan entradas o un Museum Pass.
 - **Lleve agua.** Los servicios dentro del yacimiento son escasos y se concentran en su mayoría junto a las puertas.
 
 Infórmese sobre las Casas Adosadas antes de ir. Requieren una entrada aparte y se encuentran justo por debajo de la fuente. Si piensa visitarlas, es más sencillo decidirlo en la puerta que a mitad de la calle de los Curetes.

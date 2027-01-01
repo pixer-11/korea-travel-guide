@@ -35,45 +35,21 @@ place:
 tags:
   - naoshima
   - local market
-quickAnswer: >-
-  Naoshima Island is a small island in Kagawa's Seto Inland Sea. Visitors come
-  for its art museums, its Tadao Ando buildings and the sculptures set along its
-  shoreline. Get there by ferry from Uno Port in Okayama or Takamatsu Port in
-  Kagawa, book Chichu Art Museum online before you travel, and stay at least one
-  night so you can see both Honmura and the Benesse museum area without rushing.
+quickAnswer: Naoshima Island is a small island in Kagawa's Seto Inland Sea. Visitors come for its art museums, its Tadao Ando buildings and the sculptures set along its shoreline. Get there by ferry from Uno Port in Okayama or Takamatsu Port in Kagawa, check how Chichu Art Museum is selling its timed tickets before you travel, and stay at least one night so you can see both Honmura and the Benesse museum area without rushing.
 faq:
   - q: How do I get to Naoshima?
-    a: >-
-      Take the JR Uno Line from Okayama to Uno Station and catch the roughly
-      20-minute ferry to Miyanoura Port. You can also sail from Takamatsu Port,
-      which is close to JR Takamatsu Station, by car ferry or high-speed boat.
-      Check return times before you leave, because sailings are limited.
+    a: Take the JR Uno Line from Okayama to Uno Station and catch the roughly 20-minute ferry to Miyanoura Port. You can also sail from Takamatsu Port, which is close to JR Takamatsu Station, by car ferry or high-speed boat. Check return times before you leave, because sailings are limited.
   - q: Do I need to book Chichu Art Museum in advance?
-    a: >-
-      Yes. Chichu uses timed-entry reservations made online, and slots can sell
-      out. Book first, then plan the rest of your day around your time slot. The
-      official Benesse Art Site Naoshima website has current booking details and
-      prices.
+    a: Chichu uses timed entry. In late December 2026 online ticket sales were suspended, with no date given for their return, and tickets were sold only at the museum on the day. Check which applies and get your time slot before planning the rest of your day.
   - q: Is a day trip to Naoshima enough?
-    a: >-
-      A day trip covers either the south-coast museums (Chichu, Lee Ufan,
-      Benesse House) or the Honmura Art House Project, but not both comfortably.
-      One night gives you time for both, plus an evening at the I♥湯 bathhouse in
-      Miyanoura.
+    a: A day trip covers either the south-coast museums (Chichu, Lee Ufan, Benesse House) or the Honmura Art House Project, but not both comfortably. One night gives you time for both, plus an evening at the I♥湯 bathhouse in Miyanoura.
   - q: Should I rent a bike or use the bus on Naoshima?
-    a: >-
-      Both work. The town bus links Miyanoura, Honmura and the Benesse area, and
-      a shuttle continues to the south-coast museums. Electric-assist bikes from
-      shops near Miyanoura Port help on the steep hills and let you avoid
-      crowded buses after a ferry arrives.
+    a: Both work. The town bus links Miyanoura, Honmura and the Benesse area, and a shuttle continues to the south-coast museums. Electric-assist bikes from shops near Miyanoura Port help on the steep hills and let you avoid crowded buses after a ferry arrives.
   - q: Are Naoshima's museums open every day?
-    a: >-
-      No. The major museums usually close one day a week, often Monday, and the
-      schedule can change around holidays. Check the official Benesse Art Site
-      calendar before you choose a date.
+    a: No. The major museums usually close one day a week, often Monday, and the schedule can change around holidays. There are also winter maintenance closures (in 2027 mostly 12 to 18 January, and Chichu from 12 January to 19 March). Check the official Benesse Art Site calendar before you choose a date.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2027-01-01'
 ---
 
 A yellow pumpkin covered in black dots sits at the end of a concrete pier, with the Seto Inland Sea all around it. That pumpkin is Yayoi Kusama's, and it is probably the best-known picture of Naoshima. The rest of the island is quieter than that photo suggests. It is a fishing island with steep green hills, small ports and old wooden houses, and museums have been built into its slopes.
@@ -99,9 +75,9 @@ The museum holds three permanent bodies of work:
 - **James Turrell's** light installations
 - **Walter De Maria's** room, built around a large granite sphere and a broad flight of steps
 
-Entry works by timed reservation, booked online in advance, and slots can sell out. Book Chichu first and plan the rest of the day around it. Prices and booking are on the official Benesse Art Site Naoshima website. Staff keep the rooms quiet, and photos are not allowed inside the galleries.
+Entry is timed, and online sales were suspended in late December 2026, so check the official site for their return. The museum is closed for maintenance from 12 January to 19 March 2027. Staff keep the rooms quiet, and photos are not allowed inside the galleries.
 
-The Lee Ufan Museum is a short walk down the hill and also designed by Ando. Benesse House Museum is further along the coast road and works as a hotel and gallery in one. The yellow pumpkin's pier is near Benesse House, on the beach below.
+The Lee Ufan Museum is a short walk down the hill and also designed by Ando. Benesse House Museum is further along the coast road and works as a hotel and gallery in one. The yellow pumpkin's pier is near Benesse House, on the beach below. The pumpkin and the museum's other outdoor works cannot be viewed from 12 to 18 January 2027.
 
 ## Honmura's House Projects
 
@@ -111,14 +87,14 @@ Places to look for:
 
 - **Minamidera:** Ando built the building around a James Turrell work that you first experience in complete darkness. Give your eyes time to adjust.
 - **Go'o Shrine:** photographer Hiroshi Sugimoto rebuilt this shrine with a glass staircase that connects the shrine above ground to a stone chamber below it.
-- **Haisha:** the former dentist's office, transformed by Shinro Ohtake.
+- **Haisha:** the former dentist's office, transformed by Shinro Ohtake. It is closed for maintenance from 12 January to 22 February 2027.
 - **Kadoya:** a restored house with a work by Tatsuo Miyajima set in water.
 
 The Ando Museum is in Honmura too. It is a traditional wooden house with a concrete interior inside it. Walking between the houses is half the point. The lanes are residential, so keep your voice down.
 
 ## Miyanoura After the Galleries Close
 
-The museums close in the late afternoon, and evenings on the island are quiet. Spend yours in Miyanoura. Shinro Ohtake designed the public bathhouse **I♥湯** ("I love yu"; *yu* means hot water). It is a working sentō, decorated with mosaic tiles, collected objects and a small elephant statue.
+The museums close in the late afternoon, and evenings on the island are quiet. Spend yours in Miyanoura. Shinro Ohtake designed the public bathhouse **I♥湯** ("I love yu"; *yu* means hot water). It is a working sentō, decorated with mosaic tiles, collected objects and a small elephant statue. It is closed for maintenance from 12 to 25 January 2027.
 
 Bathhouse etiquette is the same here as anywhere in Japan. Wash thoroughly at the seated showers before you get into the bath. Keep your small towel out of the water. Some places have rules about tattoos, so check at the entrance. Sitting in the hot water while the port goes quiet is a good way to end a day of walking.
 

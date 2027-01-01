@@ -78,7 +78,7 @@ faq:
     a: Guia Fortress and its lighthouse are at the top of the cable car. Lou Lim Ieoc Garden and Tap Seac Square are a short walk away at street level.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A villa garden at the bottom of a hill
@@ -101,7 +101,7 @@ At the top you're a short walk from three things:
 
 The fortress, chapel and lighthouse are part of the Historic Centre of Macao UNESCO World Heritage Site. That makes the cable car the easy way up for anyone who doesn't want to tackle the hill on foot.
 
-The cable car keeps its own schedule, separate from the park, and it usually closes one day a week. Check the current hours and fare at the station or on the Macao Government Tourism Office site before you plan around it.
+The cable car keeps its own schedule, separate from the park, and it does not run on Mondays. Check the current hours and fare at the station or on the Macao Government Tourism Office site before you plan around it.
 
 ## Walking the grounds
 

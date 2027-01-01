@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: united-kingdom
-srcHash: fca1dffc47b7
+srcHash: ee0319586b83
 title: '영국 여행 필수 정보: 비자, 교통 및 기타 안내'
 description: 영국 방문 전 꼭 알아야 할 정보 — 최신 비자 및 입국 규정, 교통수단 이용법, 화폐, 최적 여행 시기, 긴급 연락처를 공식 출처와 함께 안내합니다.
 ---
@@ -55,4 +55,4 @@ ETA 비용은 1인당 £20입니다. 영국은 2026년 4월 8일부로 전자여
 - [런던 교통국(Transport for London, TfL): 요금 및 결제 안내](https://tfl.gov.uk/fares)
 - [비지트브리튼(VisitBritain), 영국 공식 관광청](https://www.visitbritain.com)
 - [NHS: 999 또는 111에 전화해야 할 때](https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/)
-- [영국 정부: 999, 112, 101 긴급 및 비긴급 번호 안내](https://www.gov.uk/guidance/999-and-101-non-emergency-numbers)
+- [영국 정부: 999, 112, 101 긴급 및 비긴급 번호 안내](https://www.gov.uk/contact-police)

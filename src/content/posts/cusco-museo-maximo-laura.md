@@ -21,26 +21,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/5b9413e5c0f163002c671888"
 place:
-  id: "ChIJafmE2gzWbZERSCXYBlvDJr8"
-  name: "Museo Maximo Laura"
-  address: "Sta. Catalina Ancha 304, Cusco 08002, Peru"
+  id: ChIJafmE2gzWbZERSCXYBlvDJr8
+  name: Museo Maximo Laura
+  address: Sta. Catalina Ancha 304, Cusco 08002, Peru
   rating: 4.9
   userRatingsTotal: 309
-  googleMapsUrl: "https://maps.google.com/?cid=13773911306083509576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=13773911306083509576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -13.517453199999999
   lng: -71.97711740000001
-  phone: "+51 950 707 375"
-  openingHours:
-    - "Monday: 9:00 AM – 8:00 PM"
-    - "Tuesday: 9:00 AM – 8:00 PM"
-    - "Wednesday: 9:00 AM – 8:00 PM"
-    - "Thursday: 9:00 AM – 8:00 PM"
-    - "Friday: 9:00 AM – 8:00 PM"
-    - "Saturday: 10:00 AM – 8:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+  phone: +51 950 707 375
   busyness:
-    updated: 2026-12-05
+    updated: 2026-12-05T00:00:00.000Z
     weekdayQuiet:
       - 13
       - 18
@@ -60,7 +52,16 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_38724a44766c425958435352455a62577a6732456d66614a496843"
+    venueId: ven_38724a44766c425958435352455a62577a6732456d66614a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 8:00 PM'
+    - 'Tuesday: 9:00 AM – 8:00 PM'
+    - 'Wednesday: 9:00 AM – 8:00 PM'
+    - 'Thursday: 9:00 AM – 8:00 PM'
+    - 'Friday: 9:00 AM – 8:00 PM'
+    - 'Saturday: 9:00 AM – 8:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
+  hoursSource: https://www.maximolaura.com/pages/museo-maximo-laura
 tags:
   - "cusco"
   - "art gallery"
@@ -73,11 +74,12 @@ faq:
   - q: How long does a visit take?
     a: Most people spend 45 minutes to an hour, which is longer than you'd expect for a small museum. Allow more time if a temporary exhibition is running.
   - q: What are the opening hours?
-    a: It's open 9am–8pm Monday to Friday, 10am–8pm on Saturday and 9am–6pm on Sunday. Hours can change, so check before you go.
+    a: It's open 9am–8pm Monday to Saturday and 9am–6pm on Sunday. Hours can change, so check before you go.
   - q: What else is nearby?
     a: The Plaza de Armas and the cathedral, the Convento de Santa Catalina, the twelve-angled stone on Hatun Rumiyoc and Qorikancha are all within a short walk.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## Wool instead of stone
 
@@ -101,7 +103,7 @@ Cusco sits at about 3,400 metres. A flat indoor stop like this one is a gentle w
 Typical opening hours:
 
 - **Monday to Friday:** 9am–8pm
-- **Saturday:** 10am–8pm
+- **Saturday:** 9am–8pm
 - **Sunday:** 9am–6pm
 
 Museum hours change, so check before you build a day around them. The forecast quiet windows are the same all week: 1pm–2pm and 6pm–7pm. On Sundays the museum closes at 6pm, so that evening slot only works Monday to Saturday.
@@ -117,4 +119,4 @@ Large woven pieces reward slow looking, and it's worth changing how you move thr
 - **Ask about photos at the entrance.** Rules can differ between the permanent collection and visiting exhibitions.
 - **Read the titles.** Many pieces are named after Andean ideas or festivals, and a title often explains the imagery.
 
-Admission details are posted at the entrance, and spending some Peruvian soles in small notes makes paying simple anywhere in the historic centre. If the weavings leave you wanting to know how Andean weaving is done, Cusco has textile centres where weavers demonstrate backstrap looms. Pairing one of those with this museum shows you the tradition and one artist's contemporary version of it.
+Entry is free and no reservation is needed. Peruvian soles in small notes make paying simple elsewhere in the historic centre. If the weavings leave you wanting to know how Andean weaving is done, Cusco has textile centres where weavers demonstrate backstrap looms. Pairing one of those with this museum shows you the tradition and one artist's contemporary version of it.

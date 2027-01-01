@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore
-srcHash: f4b79f59d21e
+srcHash: 3e6eb74494a5
 title: 'Información esencial para viajar a Singapur: visado, transporte y más'
 description: 'Lo que debes saber antes de viajar a Singapur: visado y requisitos de entrada vigentes, cómo moverte por la ciudad, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -57,7 +57,7 @@ La atención sanitaria en Singapur es de un nivel muy alto, pero no es gratuita 
 - [ICA – SG Arrival Card (SGAC) e-Service](https://eservices.ica.gov.sg/sgarrivalcard/)
 - [Singapore Customs – Franquicias libres de impuestos y exención de GST](https://www.customs.gov.sg/)
 - [IRAS – Exención de GST para viajeros que traen mercancías a Singapur](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore)
-- [SimplyGo / EZ-Link – Singapore Tourist Pass y tarjetas de transporte](https://ezlink.simplygo.com.sg/card-charm/for-tourists/)
+- [SimplyGo / EZ-Link – Singapore Tourist Pass y tarjetas de transporte](https://www.simplygo.com.sg/)
 - [Land Transport Authority (LTA)](https://www.lta.gov.sg/)
 - [Singapore Tourism Board – Visit Singapore](https://www.visitsingapore.com/)
 - [Ministry of Home Affairs – Aviso de cese de la línea 1777](https://www.mha.gov.sg/media-room/newsroom/1777-non-emergency-ambulance-hotline-to-cease-from-1-january-2027/)

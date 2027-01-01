@@ -54,6 +54,7 @@ faq:
     a: "The Acquario di Genova, the Bigo panoramic lift, the Galata Museo del Mare, Piazza Banchi and the Cattedrale di San Lorenzo are all a short walk away."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 Genoa's harbour and its old town meet along one broad strip of paving, and that strip is Piazza Caricamento. On one side are masts, the Aquarium and Renzo Piano's white Bigo crane. On the other, tall painted buildings rise over a deep line of arches. Overhead, a concrete road carries traffic past on stilts.
@@ -70,7 +71,7 @@ What you get today is a wide, flat, pedestrian space with room to stand back. Th
 
 The most striking building on the square is Palazzo San Giorgio. Its seaward façade is covered in painted figures and architectural trompe-l'oeil. The palace dates to the 13th century and was later home to the Banco di San Giorgio, one of Europe's earliest banks. Today it houses the port authority.
 
-The best story attached to it involves Marco Polo. After Genoa beat Venice at the Battle of Curzola in 1298, he was held prisoner in the palace. While he was there, he dictated his travels to a fellow inmate, Rustichello da Pisa. The result became *Il Milione*, the book that shaped Europe's picture of Asia for centuries.
+The best story attached to it involves Marco Polo. According to a legend, this is where he was held prisoner after Genoa beat Venice at the Battle of Curzola in 1298. In captivity, he dictated his travels to a fellow inmate, Rustichello da Pisa. The result became *Il Milione*, the book that shaped Europe's picture of Asia for centuries.
 
 Stand back towards the water to see the painted front whole. The rear of the building is plainer and older, and the contrast between the two is worth the walk around.
 

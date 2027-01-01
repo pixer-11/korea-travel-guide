@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barra-chapel-of-our-lady-of-penha
-srcHash: '2507912d59f5'
+srcHash: 'bcd6f7bbd610'
 title: 'Capilla de Nuestra Señora de la Penha: guía de viaje de Barra (4.6★)'
 description: En lo alto de la colina de la Penha, en el barrio de Barra, al sur de la península de Macao, se alza la Capilla de Nuestra Señora de la Penha. Con 4.6★ (695 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En la cima de la colina de la Penha, en el barrio de Barra, al sur de la península de Macao, se encuentra la Capilla de Nuestra Señora de la Penha. Esta pequeña iglesia católica, reconstruida en 1935, abre todos los días de 10 a. m. a 4 p. m. y regala gratuitamente una de las vistas más amplias sobre el lago Nam Van, los puentes y Taipa. Se sube a pie desde la plaza de Lilau o desde el Templo de A-Ma, y basta con una hora para recorrerla y disfrutar del panorama.
@@ -30,8 +30,8 @@ Los muros de la contigua Residencia del Obispo enmarcan el patio. Al pie de la t
 
 La mayoría de los visitantes sube hasta aquí por la terraza. Asomado a sus barandillas, el panorama se despliega así:
 
-- **Al nordeste:** el lago Nam Van y la Torre de Macao
-- **Al sur:** los arcos de los puentes de Sai Van y Governador Nobre de Carvalho, tendidos hacia Taipa
+- **Al este:** el lago Nam Van
+- **Al sur:** la Torre de Macao y los arcos de los puentes de Sai Van y Governador Nobre de Carvalho, tendidos hacia Taipa
 - **Al oeste:** el Puerto Interior y, muy cerca, Zhuhai, cuyos bloques de viviendas se distinguen a simple vista
 
 El interior de la capilla es sencillo y silencioso. Hay bancos de madera, un altar dedicado a Nuestra Señora de la Penha y maquetas de barcos que evocan la devoción de los marineros. A casi todos los visitantes les bastan diez minutos en la nave y media hora en la terraza.

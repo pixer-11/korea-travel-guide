@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: yeosu-bokchun-restaurant
-srcHash: '48253958ae7e'
+srcHash: 'fc3922a5a347'
 title: 'Restaurante Bokchun: dónde comer en Yeosu'
-description: En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan.
-quickAnswer: En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan. Tiene una puntuación de 4.2 sobre 941 reseñas y precios moderados. Conviene ir un día laborable después de las 14:00, cuando ya ha pasado la aglomeración del almuerzo. Calcule entre 45 y 60 minutos y aproveche para pasear después por las calles de mercado cercanas de Jongpo o de Gyodong.
+description: En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de la región de Jeolla. Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan.
+quickAnswer: En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de la región de Jeolla. Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan. Tiene una puntuación de 4.2 sobre 941 reseñas y precios moderados. Conviene ir un día laborable después de las 14:00, cuando ya ha pasado la aglomeración del almuerzo. Calcule entre 45 y 60 minutos y aproveche para pasear después por las calles de mercado cercanas de Jongpo o de Gyodong.
 faq:
   - q: ¿Cómo se llega al Restaurante Bokchun sin coche?
     a: Lo más práctico es tomar un taxi desde la estación Yeosu Expo (Yeosu Expo Station) o desde el centro de Yeosu hasta el barrio de Gyo-dong. Desde las principales terminales de tren y autobús, el trayecto es corto y económico (unos 10–15 minutos). También hay líneas de autobús urbano que llegan al casco antiguo, pero el taxi resulta más sencillo si no sabe leer los rótulos de los autobuses en coreano.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Jeolla del Sur (Jeollanam-do) tiene fama de ser la provincia surcoreana más apasionada por la buena mesa. Yeosu, ciudad portuaria de la costa sur, hereda esa reputación con comidas dominadas por el marisco y repletas de banchan, como se llama a las guarniciones. En el barrio de Gyodong, en pleno casco antiguo de Yeosu, el Restaurante Bokchun se ha ganado con los años una clientela local fiel, como demuestra su puntuación de 4.2 sobre 941 reseñas.
+Jeolla, en el suroeste, tiene fama de ser la región surcoreana más apasionada por la buena mesa. Yeosu, ciudad portuaria de la costa sur, hereda esa reputación con comidas dominadas por el marisco y repletas de banchan, como se llama a las guarniciones. En el barrio de Gyodong, en pleno casco antiguo de Yeosu, el Restaurante Bokchun se ha ganado con los años una clientela local fiel, como demuestra su puntuación de 4.2 sobre 941 reseñas.
 
 Aquí la cocina apuesta más por la tradición que por las modas. En lugar de un único plato estrella, lo que se encuentra son guisos, pescado a la parrilla o estofado y un generoso surtido de guarniciones para compartir que se repone sin cesar.
 
@@ -34,7 +34,7 @@ Gyodong es un barrio histórico, residencial y de mercados. Sus calles son estre
 
 ## Qué ver y qué comer
 
-La comida suele girar en torno a un plato principal de pescado o marisco. Lo habitual es un guiso, al estilo del jjigae o del maeuntang, preparado con el producto fresco del día. Lo acompaña un amplio despliegue de los banchan propios de la región: verduras aliñadas, encurtidos, preparaciones de marisco seco y fresco, y arroz. Los restaurantes de Jeolla del Sur son célebres en todo el país por su generosidad con las guarniciones.
+La comida suele girar en torno a un plato principal de pescado o marisco. Lo habitual es un guiso, al estilo del jjigae o del maeuntang, preparado con el producto fresco del día. Lo acompaña un amplio despliegue de los banchan propios de la región: verduras aliñadas, encurtidos, preparaciones de marisco seco y fresco, y arroz. Los restaurantes de la zona son célebres en todo el país por su generosidad con las guarniciones.
 
 A juzgar por la reputación de Bokchun y por su nivel de precios, que es moderado, cabe esperar una mesa repleta y una experiencia casera, más que una carta de platos sueltos.
 

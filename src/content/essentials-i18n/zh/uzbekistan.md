@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: uzbekistan
-srcHash: 357a81c8bf4a
+srcHash: 8794788e5303
 title: 乌兹别克斯坦旅行须知：签证、交通及更多信息
 description: 前往乌兹别克斯坦前须知——最新签证与入境规定、市内外交通、货币与花费、最佳旅行时间，以及紧急电话，均附官方信息来源。
 ---
@@ -56,7 +56,6 @@ description: 前往乌兹别克斯坦前须知——最新签证与入境规定�
 - [乌兹别克斯坦外交部领事司](https://mfa.uz/)
 - [乌兹别克斯坦共和国签证，官方免签名单](https://gov.uz/en/mfa/activity_page/o-zbekiston-respublikasi-vizasi)
 - [乌兹别克斯坦旅游发展国家委员会，Uzbekistan Travel](https://uzbekistan.travel/)
-- [塔什干地铁，官方运营商网站](https://tashmetro.uz/en/)
 - [ATTO，官方统一交通卡运营商](https://atto.uz/en)
 - [乌兹别克斯坦共和国中央银行](https://cbu.uz/)
 - [乌兹别克斯坦铁路公司，官方购票网站](https://uzrailway.uz/)

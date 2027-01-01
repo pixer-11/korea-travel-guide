@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kazakhstan
-srcHash: f54aed71aebb
+srcHash: 807bb7cd46b0
 title: 哈萨克斯坦旅行须知：签证、交通及更多信息
 description: 前往哈萨克斯坦前须知——最新签证与入境规定、出行方式、货币、最佳旅行时间及紧急电话，附官方信息来源。
 ---
@@ -51,6 +51,6 @@ description: 前往哈萨克斯坦前须知——最新签证与入境规定、�
 - [哈萨克斯坦共和国签证与移民门户网站（电子签证、ETA/QazETA、迁移登记）](https://www.vmp.gov.kz/en/)
 - [哈萨克斯坦共和国外交部，电子签证信息](https://www.gov.kz/org/mfa/activities/34748?lang=en)
 - [eGov.kz，哈萨克斯坦电子政务门户网站，面向外国人的签证与移民服务](https://egov.kz/cms/en/articles/rk_visa_obtaining)
-- [哈萨克斯坦国家旅游门户网站（Kazakh Tourism）](https://www.kazakh.travel/en/)
+- [哈萨克斯坦国家旅游门户网站（Kazakh Tourism）](https://kazakhstan.travel/en)
 - [阿拉木图地铁官方网站](https://almatymetro.kz/)
 - [Onay交通卡，阿拉木图公共交通支付系统](https://onay.kz/)

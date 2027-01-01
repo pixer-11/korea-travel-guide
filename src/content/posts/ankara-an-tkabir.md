@@ -81,7 +81,7 @@ faq:
     a: The site sits close to Ankara's government quarter in Çankaya; many visitors pair it with a trip into Kızılay for lunch or continue on to the Museum of Anatolian Civilizations in Ulus, which is a short taxi ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 You feel the scale of Anıtkabir before you understand it. From the entrance on Anıttepe hill, a broad processional avenue (the Lion Road, Aslanlı Yol) stretches ahead, lined on both sides with stone lions modeled on Hittite originals, spaced with a deliberate, almost military rhythm. There's no rushing this approach; it's built to slow you down, to make you feel small before you reach the vast paved ceremonial square, the Peace Park's pines rustling somewhere behind the limestone facades that flank it.
 
@@ -97,7 +97,7 @@ There's no single "front door". The site has multiple gated entrances feeding in
 
 ## What to see once inside
 
-The Hall of Honor is the obvious centerpiece, a colonnaded chamber with a coffered marble ceiling, gold-leaf detailing, and the ceremonial sarcophagus itself (Atatürk's actual remains lie in a chamber below, not in the visible marble block). Take time on the flanking terraces, too: reliefs and inscriptions carry excerpts from his speeches, and the views from the platform stretch out over Ankara's rooftops and the wooded slopes of Anıttepe.
+The Hall of Honor is the obvious centerpiece, a colonnaded chamber with a mosaic-decorated ceiling and the ceremonial sarcophagus itself (Atatürk's actual remains lie in a chamber below, not in the visible marble block). Take time on the flanking terraces, too: reliefs and inscriptions carry excerpts from his speeches, and the views from the platform stretch out over Ankara's rooftops and the wooded slopes of Anıttepe.
 
 Don't skip the Atatürk and the War of Independence Museum in the same complex. It's included in the visit and houses his personal effects, war memorabilia, and one of the more evocative galleries with wax figures and dioramas of the independence campaign. Budget two to three hours total if you want to see the museum properly rather than just the tomb.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genoa-piazza-caricamento
-srcHash: '68db7f71baa1'
+srcHash: '560c73022b6f'
 title: 'Piazza Caricamento: guía de viaje de Génova (4.2★)'
 description: 'Piazza Caricamento es la plaza abierta del antiguo frente portuario de Génova, donde el Porto Antico se encuentra con el centro histórico medieval, a poca distancia a pie de la estación de metro San Giorgio. 4.2★ (331 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Piazza Caricamento es la plaza abierta del antiguo frente portuario de Génova, donde el Porto Antico se encuentra con el centro histórico medieval, a poca distancia a pie de la estación de metro San Giorgio. Es un espacio público abierto las 24 horas. Dedícale entre 30 y 60 minutos para ver el Palazzo San Giorgio, los soportales de Sottoripa y probar un cucurucho de pescado frito, y luego sigue camino hacia el Acuario o sube por Via San Lorenzo hasta la catedral.
@@ -32,7 +32,7 @@ Lo que hoy se encuentra es un espacio peatonal amplio y llano, con sitio de sobr
 
 El edificio más llamativo de la plaza es el Palazzo San Giorgio. Su fachada hacia el mar está cubierta de figuras pintadas y de arquitectura en trampantojo. El palacio data del siglo XIII y más tarde albergó el Banco di San Giorgio, uno de los bancos más antiguos de Europa. Hoy es la sede de la autoridad portuaria.
 
-La mejor anécdota vinculada al edificio tiene como protagonista a Marco Polo. Tras la derrota de Venecia frente a Génova en la batalla de Curzola de 1298, Polo estuvo preso en este palacio. Durante su cautiverio dictó el relato de sus viajes a un compañero de celda, Rustichello da Pisa. De ahí nació *Il Milione*, el libro que moldeó la imagen que Europa tuvo de Asia durante siglos.
+La mejor anécdota vinculada al edificio tiene como protagonista a Marco Polo. Según una leyenda, fue aquí donde Polo estuvo preso tras la derrota de Venecia frente a Génova en la batalla de Curzola de 1298. Durante su cautiverio dictó el relato de sus viajes a un compañero de celda, Rustichello da Pisa. De ahí nació *Il Milione*, el libro que moldeó la imagen que Europa tuvo de Asia durante siglos.
 
 Conviene alejarse hacia el agua para apreciar de un vistazo toda la fachada pintada. La parte trasera del edificio es más sobria y más antigua, y ese contraste bien merece rodear el palacio a pie.
 

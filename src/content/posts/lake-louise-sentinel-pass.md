@@ -43,18 +43,19 @@ tags:
   - "top attraction"
 quickAnswer: "Sentinel Pass near Lake Louise is a steep day hike from the Moraine Lake trailhead. It climbs through Larch Valley to a notch at roughly 2,611 m, looking down into Paradise Valley and back over the Valley of the Ten Peaks. Plan 5–7 hours for the round trip of about 11.6 km, and book a Parks Canada shuttle, because private cars can no longer drive Moraine Lake Road."
 faq:
-  - q: "How do I get to the Sentinel Pass trailhead?"
-    a: "The trail starts at Moraine Lake. Private cars can't use Moraine Lake Road, so book a Parks Canada shuttle from the Lake Louise Park and Ride, or use Roam Transit or a licensed commercial operator."
-  - q: "How long does the Sentinel Pass hike take?"
-    a: "Plan 5–7 hours for the round trip of about 11.6 km, with around 725 m of climbing. The scree switchbacks below the pass are the slowest part."
-  - q: "When is the best time to hike Sentinel Pass?"
-    a: "Mid-July to early September usually gives snow-free footing. Late September brings golden larches in Larch Valley, but the trail is much busier. Moraine Lake Road is typically open only from early June to mid-October."
-  - q: "Do I need to hike in a group?"
-    a: "Often, yes. When grizzlies are active, Parks Canada may require groups of four or more in Larch Valley and on the way to Sentinel Pass. Check the Banff trail report before you go, and carry bear spray."
-  - q: "Can I continue past the pass?"
-    a: "The far side drops steeply into Paradise Valley. Most day hikers turn back at the pass, because the descent is loose and much longer."
+  - q: How do I get to the Sentinel Pass trailhead?
+    a: The trail starts at Moraine Lake. Private cars can't use Moraine Lake Road, so book a Parks Canada shuttle from the Lake Louise Park and Ride, or a licensed commercial operator. From Banff town, Roam Transit runs to Lake Louise, where a Roam Reservable Super Pass gets you onto the Parks Canada Lake Connector to Moraine Lake.
+  - q: How long does the Sentinel Pass hike take?
+    a: Plan 5–7 hours for the round trip of about 11.6 km, with around 725 m of climbing. The scree switchbacks below the pass are the slowest part.
+  - q: When is the best time to hike Sentinel Pass?
+    a: Mid-July to early September usually gives snow-free footing. Late September brings golden larches in Larch Valley, but the trail is much busier. Moraine Lake Road is typically open only from early June to mid-October.
+  - q: Do I need to hike in a group?
+    a: Often, yes. When grizzlies are active, Parks Canada may require groups of four or more in Larch Valley and on the way to Sentinel Pass. Check the Banff trail report before you go, and carry bear spray.
+  - q: Can I continue past the pass?
+    a: The far side drops steeply into Paradise Valley. Most day hikers turn back at the pass, because the descent is loose and much longer.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## The climb above Moraine Lake
@@ -82,7 +83,7 @@ Late September is larch season. The needles in Larch Valley turn gold before the
 
 Getting to the trailhead takes some planning:
 
-- **Transport:** private vehicles are not allowed on Moraine Lake Road. Reserve a Parks Canada shuttle from the Lake Louise Park and Ride, or take Roam Transit or a licensed commercial operator. Morning seats sell out early.
+- **Transport:** private vehicles are not allowed on Moraine Lake Road. Reserve a Parks Canada shuttle from the Lake Louise Park and Ride, or take a licensed commercial operator. Morning shuttle seats sell out early. From Banff town you can also ride Roam to Lake Louise and, with a Roam Reservable Super Pass, change to the Parks Canada Lake Connector.
 - **Park pass:** you need a valid Banff National Park pass. Current fees are posted on the Parks Canada website.
 - **Group rule:** when grizzlies are active in the area, Parks Canada often requires hikers to travel in tight groups of four or more. This is common in late summer and fall. People team up at the trailhead to meet it, so ask around if you arrive short.
 - **Bear spray:** carry it on your hip, not in your pack, and talk loudly in the meadows.

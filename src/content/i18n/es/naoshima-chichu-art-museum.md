@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: naoshima-chichu-art-museum
-srcHash: '9276e75e3837'
+srcHash: '216d1c71a64e'
 title: 'Museo de Arte Chichu: guía de viaje de Naoshima (4.4★)'
 description: El Museo de Arte Chichu se encuentra en Naoshima, la isla del arte a la que se llega en ferri desde Takamatsu, y se visita con una entrada con hora asignada. Con 4.4★ (4,752 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Museo de Arte Chichu se encuentra en Naoshima, la isla del arte a la que se llega en ferri desde Takamatsu. La entrada tiene una hora asignada. Si quedan plazas, puede comprarla el mismo día. Abre de 10am–5pm y la última entrada se admite una hora antes del cierre. Cierra los lunes o el martes si el lunes es festivo. Del 12 de enero al 19 de marzo de 2027 cierra por mantenimiento. Los fines de semana hay mucha afluencia de 10am–4pm, así que conviene ir entre semana si es posible. Calcule entre dos y tres horas de visita, sin contar el trayecto en ferri.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Arte Chichu?
-    a: Los fines de semana hay mucha afluencia de 10am–4pm, es decir, durante casi todo el horario de apertura. Lo más recomendable es ir entre semana, de martes a viernes. Si va en fin de semana, reserve el turno más temprano o el más tardío que encuentre.
+    a: Los fines de semana hay mucha afluencia de 10am–4pm, es decir, durante casi todo el horario de apertura. Lo más recomendable es ir entre semana, de martes a viernes. Si va en fin de semana, procure conseguir el turno más temprano o el más tardío que encuentre.
   - q: ¿Es necesario reservar las entradas con antelación?
-    a: No. Si quedan plazas, puede comprar la entrada en taquilla el mismo día. Consulte la web oficial para comprobar si está disponible la venta por internet. Los turnos de fin de semana son los primeros en agotarse.
+    a: No. Si quedan plazas, puede comprar la entrada en taquilla el mismo día. A finales de diciembre de 2026 se suspendió la venta por internet, sin fecha anunciada para su regreso, así que consulte la web oficial antes de ir.
   - q: ¿Cómo se llega desde Takamatsu al Museo de Arte Chichu?
     a: Tome un ferri de Shikoku Kisen desde el puerto de Takamatsu hasta el puerto de Miyanoura, en Naoshima. Allí suba al autobús municipal hasta Tsutsuji-so y cambie a la lanzadera de Benesse que lleva al museo. También puede alquilar una bicicleta en el puerto, preferiblemente eléctrica.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -42,7 +42,7 @@ En Miyanoura, tome el autobús municipal de Naoshima en dirección a Tsutsuji-so
 
 ## Entradas con hora y otras normas del museo
 
-Si quedan plazas, puede comprar la entrada en taquilla el mismo día. Cuando esté disponible la venta por internet, reserve con antelación en la web oficial para elegir el horario que prefiera. Los turnos de fines de semana y festivos son los primeros en agotarse.
+Si quedan plazas, puede comprar la entrada en taquilla el mismo día. La venta por internet se suspendió a finales de diciembre de 2026. Cuando vuelva, reservar con antelación en la web oficial le asegurará el horario que prefiera. Los turnos de fines de semana y festivos son los primeros en agotarse.
 
 - **Llegue con antelación a su turno.** Primero se registra en el centro de venta de entradas y después sube a pie por un breve sendero hasta la entrada.
 - **Prohibido hacer fotos después de recepción.** Dentro del edificio puede fotografiar hasta la zona de recepción inclusive.
@@ -54,7 +54,7 @@ Si quedan plazas, puede comprar la entrada en taquilla el mismo día. Cuando est
 
 Los fines de semana hay mucha gente durante todo el día, de 10am–4pm, lo que en la práctica abarca casi todo el horario de apertura. Si su agenda lo permite, vaya entre semana, de martes a viernes. Las colas para ver a Turrell avanzan entonces más rápido y quizá logre pasar unos minutos a solas con los Monet.
 
-Si no le queda más remedio que ir en sábado o domingo, reserve el primer o el último turno disponible y aproveche el tiempo entre ferris fuera de las horas de mayor afluencia. El museo cierra a las 5pm y la última entrada se admite una hora antes.
+Si no le queda más remedio que ir en sábado o domingo, procure conseguir el primer o el último turno disponible y aproveche el tiempo entre ferris fuera de las horas de mayor afluencia. El museo cierra a las 5pm y la última entrada se admite una hora antes.
 
 ## El jardín y el resto de la costa sur
 

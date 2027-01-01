@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: st-lazarus-quarter-st-lazarus-church
-srcHash: 'f5a471716a0a'
+srcHash: '73e821f4dec3'
 title: 'Iglesia de San Lázaro: guía de viaje del barrio de San Lázaro (4.3★)'
 description: En el Adro de São Lazaro, en pleno barrio de San Lázaro de Macao, se alza la Iglesia de San Lázaro. Con una valoración de 4.3★ (205 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el Adro de São Lazaro, en pleno barrio de San Lázaro de Macao, se alza la Iglesia de San Lázaro (St. Lazarus' Church). Su parroquia se fundó en la década de 1550, y el edificio actual se renovó a finales del siglo XIX. Abre todos los días de 8:30am a 12pm y de nuevo de 3pm a 6pm. Conviene organizar la visita teniendo en cuenta el cierre del mediodía y completarla con un paseo sin prisas por las callejuelas empedradas de los alrededores.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para el interior de la iglesia bastan entre 15 y 20 minutos. Si además quiere recorrer las callejuelas del barrio de San Lázaro y el patio del Albergue SCM, calcule alrededor de una hora.
   - q: ¿Qué más se puede ver en los alrededores?
-    a: En la misma calle se encuentra el Albergue da Santa Casa da Misericórdia. La plaza de Tap Seac, la Biblioteca Central de Macao y la Galería Tap Seac quedan a un corto paseo, y el Jardín Lou Lim Ieoc está algo más lejos, hacia el este.
+    a: En la misma calle se encuentra el Albergue da Santa Casa da Misericórdia. La plaza de Tap Seac, la Biblioteca Central de Macao y la Galería Tap Seac quedan a un corto paseo, y el Jardín Lou Lim Ieoc está algo más lejos, hacia el norte.
   - q: ¿Se pueden hacer fotos en el interior?
     a: Fuera del horario de culto suelen permitirse las fotos discretas y sin flash. Durante la misa, quédese al fondo y guarde la cámara.
 ---
@@ -43,7 +43,7 @@ El verdadero motivo para venir son las calles que rodean la iglesia. Se trata de
 
 En esa misma calle se encuentra el Albergue da Santa Casa da Misericórdia (Albergue SCM). Este conjunto de edificios coloniales amarillos se agrupa en torno a un patio al que dan sombra unos viejos alcanforeros, y hoy acoge exposiciones y un restaurante.
 
-A pocos minutos a pie queda la plaza de Tap Seac (Tap Seac Square), una amplia explanada con mosaico blanco y negro rodeada de edificios coloniales restaurados, entre ellos la Biblioteca Central de Macao (Macau Central Library) y la Galería Tap Seac (Tap Seac Gallery). Si sigue hacia el este, llegará al Jardín Lou Lim Ieoc (Lou Lim Ieoc Garden), de estilo Suzhou, con estanques, un puente en zigzag y rocallas.
+A pocos minutos a pie queda la plaza de Tap Seac (Tap Seac Square), una amplia explanada con mosaico blanco y negro rodeada de edificios coloniales restaurados, entre ellos la Biblioteca Central de Macao (Macau Central Library) y la Galería Tap Seac (Tap Seac Gallery). Si sigue hacia el norte, llegará al Jardín Lou Lim Ieoc (Lou Lim Ieoc Garden), de estilo Suzhou, con estanques, un puente en zigzag y rocallas.
 
 ## Cómo subir la colina
 

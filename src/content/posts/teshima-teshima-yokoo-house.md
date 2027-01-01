@@ -42,7 +42,7 @@ faq:
   - q: How long should I spend there?
     a: About 45 minutes to an hour covers the paintings, the garden, the mirrored waterfall-postcard tower and the toilet installation. Leave extra time for the walk back to Ieura Port before your ferry.
   - q: Can I combine it with the Teshima Art Museum in one day?
-    a: Yes, and most visitors do. Rent an electric bicycle at Ieura Port or take the community bus towards Karato for the Teshima Art Museum, which usually needs an advance timed ticket. Because Yokoo House is so close to the port, it fits well at the start or end of the day.
+    a: Yes, and most visitors do. Rent an electric bicycle at Ieura Port or take the community bus towards Karato for the Teshima Art Museum, which uses timed tickets. Because Yokoo House is so close to the port, it fits well at the start or end of the day.
   - q: Do I need to take my shoes off?
     a: In parts of the house, yes, since it's an old Japanese home. Shoes that slip on and off easily make it simpler. Follow the staff's directions on shoes and photography, as the rules change from room to room.
 aiGenerated: true
@@ -93,7 +93,7 @@ Departures are few, and the schedule changes with the season. Plan your day arou
 
 A few habits make the visit smoother.
 
-**Book through Benesse first.** The official Benesse Art Site Naoshima website handles tickets and current hours for the Teshima venues. The Teshima Art Museum across the island generally needs an advance timed ticket. Booking Yokoo House the same way, if online booking is offered for your date, saves you from finding out at the gate. Prices are listed there and at reception.
+**Check with Benesse first.** The official Benesse Art Site Naoshima website handles tickets and current hours for the Teshima venues. The Teshima Art Museum across the island uses timed tickets, and its online sales were suspended in late December 2026. If online booking is offered for Yokoo House on your date, using it saves you from finding out at the gate. Prices are listed there and at reception.
 
 **Be ready to take your shoes off.** This is an old Japanese house, and in parts of it you walk in socks. Slip-on shoes help, and socks without holes help more.
 

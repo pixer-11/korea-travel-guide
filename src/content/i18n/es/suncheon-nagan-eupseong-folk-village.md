@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suncheon-nagan-eupseong-folk-village
-srcHash: '9ce99d4295c5'
+srcHash: '4175f834d814'
 title: 'Aldea Folclórica de Nagan Eupseong: Guía de viaje de Suncheon'
 description: La Aldea Folclórica de Nagan Eupseong es un pueblo amurallado de la dinastía Joseon en Nagan-myeon, a unos 30 minutos al suroeste del centro de Suncheon, donde todavía viven unas 100 familias.
 quickAnswer: La Aldea Folclórica de Nagan Eupseong (Nagan Eupseong Folk Village) es un pueblo amurallado de la dinastía Joseon en Nagan-myeon, a unos 30 minutos al suroeste del centro de Suncheon, donde todavía viven unas 100 familias dentro de una fortaleza de piedra del siglo XV, entre casas de techo de paja. Reserva entre 1,5 y 2 horas para recorrer las murallas y callejuelas de la fortaleza, más tiempo si asistes a una actuación folclórica o pruebas alguna actividad artesanal. Se visita mejor en las horas más frescas de la mañana o al final de la tarde, y combina bien con una visita a la Reserva de Humedales de la Bahía de Suncheon (Suncheon Bay Wetland Reserve) el mismo día.
@@ -26,7 +26,7 @@ El pueblo conserva su trazado administrativo original, incluida una oficina de g
 
 ## Cómo llegar
 
-Nagan Eupseong se encuentra en 6-4 Pyeongchon-ri, Nagan-myeon, en Suncheon, Jeollanam-do, a unos 30 minutos en coche o autobús intermunicipal desde el centro de Suncheon y la Estación de Suncheon (Suncheon Station) (conectada por KTX y trenes regulares desde Seúl, Yeosu y Gwangju). Desde la terminal de autobuses intermunicipales de Suncheon, hay autobuses regionales que van a Nagan-myeon varias veces al día; pide al personal el autobús con destino a "Nagan Eupseong" o "Nagan-myeon", ya que los horarios son limitados en comparación con las rutas urbanas, así que conviene confirmar los horarios actuales antes de salir.
+Nagan Eupseong se encuentra en 6-4 Pyeongchon-ri, Nagan-myeon, en Suncheon, a unos 30 minutos en coche o autobús intermunicipal desde el centro de Suncheon y la Estación de Suncheon (Suncheon Station) (conectada por KTX y trenes regulares desde Seúl, Yeosu y Gwangju). Desde la terminal de autobuses intermunicipales de Suncheon, hay autobuses regionales que van a Nagan-myeon varias veces al día; pide al personal el autobús con destino a "Nagan Eupseong" o "Nagan-myeon", ya que los horarios son limitados en comparación con las rutas urbanas, así que conviene confirmar los horarios actuales antes de salir.
 
 Conducir es la opción más flexible —hay una zona de aparcamiento cerca de la entrada— y un taxi desde la Estación de Suncheon tarda unos 25–30 minutos. Si vas a combinar esta visita con el Jardín Nacional de la Bahía de Suncheon (Suncheon Bay National Garden) o la Reserva de Humedales de la Bahía de Suncheon (Suncheonman Bay Wetland Reserve), alquilar un coche por el día facilita mucho la logística, ya que ambos sitios están repartidos por las afueras de la ciudad.
 
@@ -36,7 +36,7 @@ Entra por una de las puertas restauradas y sube a la muralla de la fortaleza: ro
 
 Busca los pequeños talleres donde los lugareños hacen demostraciones de artesanía tradicional, como el tejido de paja, la cerámica o el teñido natural; suelen ser estacionales, por lo que la disponibilidad varía. En una plaza al aire libre a veces se organizan actuaciones tradicionales, como pansori o música folclórica, sobre todo los fines de semana y en fechas cercanas a festividades coreanas.
 
-Los puestos de comida y pequeños restaurantes dentro o cerca del pueblo sirven platos típicos de Jeollanam-do; espera platos elaborados con arroz local, hierbas silvestres (namul) y vino de arroz makgeolli. Reserva al menos 90 minutos para ver la muralla de la fortaleza y las calles principales, y hasta medio día si quieres detenerte más, probar una actividad artesanal o asistir a una actuación programada.
+Los puestos de comida y pequeños restaurantes dentro o cerca del pueblo sirven platos típicos de la región de Jeolla; espera platos elaborados con arroz local, hierbas silvestres (namul) y vino de arroz makgeolli. Reserva al menos 90 minutos para ver la muralla de la fortaleza y las calles principales, y hasta medio día si quieres detenerte más, probar una actividad artesanal o asistir a una actuación programada.
 
 ## Cuándo ir
 

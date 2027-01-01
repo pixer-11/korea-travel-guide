@@ -1,6 +1,6 @@
 ---
 title: "Tin Hau Temple Coloane: Coloane Village Travel Guide"
-description: "Tin Hau Temple Coloane is a small Qing-era shrine to the sea goddess in Coloane Village, Macau, a short walk uphill from the waterfront and the Chapel of St Francis Xavier."
+description: Tin Hau Temple Coloane is a Qing-era temple to the sea goddess in Coloane Village, Macau, a short walk uphill from the waterfront and the Chapel of St Francis Xavier.
 country: "Macau"
 region: "Coloane Village"
 category: "attraction"
@@ -28,30 +28,31 @@ place:
 tags:
   - "coloane village"
   - "historic site"
-quickAnswer: 'Tin Hau Temple Coloane is a small Qing-era shrine to the sea goddess in Coloane Village, Macau, a short walk uphill from the waterfront and the Chapel of St Francis Xavier. Plan 15–20 minutes for the temple and pair it with the rest of the village: Tam Kong Temple, the seafront promenade and the original Lord Stow''s Bakery. Check opening hours locally before you go out of your way.'
+quickAnswer: 'Tin Hau Temple Coloane is a Qing-era temple to the sea goddess in Coloane Village, Macau, a short walk uphill from the waterfront and the Chapel of St Francis Xavier. Plan 15–20 minutes for the temple and pair it with the rest of the village: Tam Kong Temple, the seafront promenade and the original Lord Stow''s Bakery. Check opening hours locally before you go out of your way.'
 faq:
-  - q: "How do I get to Tin Hau Temple Coloane?"
-    a: "Take bus 21A, 25 or 26A to the Coloane Village stop, then walk down towards the seafront and into the lanes behind Largo Eduardo Marques, the square in front of the Chapel of St Francis Xavier. A taxi to 'Lou Wan' (Coloane) works too."
-  - q: "How long should I spend there?"
-    a: "The temple takes 15–20 minutes. Give Coloane Village one to two hours in total so you can add the chapel, Tam Kong Temple, the promenade and Lord Stow's Bakery."
-  - q: "What are the opening hours?"
-    a: "They aren't reliably published. Small temples here usually keep daytime hours, so go in the morning or early afternoon, or check with the Macau Government Tourism Office before you set out."
-  - q: "Is there a special time to visit?"
-    a: "Tin Hau's birthday falls on the 23rd day of the third lunar month, usually April or May, when sea-goddess temples across Macau fill with worshippers and offerings. For a cooler, drier walk, go between October and December."
-  - q: "Can I take photos inside?"
-    a: "Photos of the building and the incense coils are generally fine. Don't use flash near the altar, and ask before photographing anyone who is praying."
+  - q: How do I get to Tin Hau Temple Coloane?
+    a: Take bus 21A, 25 or 26A to the Coloane Village stop, then walk down towards the seafront and into the lanes behind Largo Eduardo Marques, the square in front of the Chapel of St Francis Xavier. A taxi to 'Lou Wan' (Coloane) works too.
+  - q: How long should I spend there?
+    a: The temple takes 15–20 minutes. Give Coloane Village one to two hours in total so you can add the chapel, Tam Kong Temple, the promenade and Lord Stow's Bakery.
+  - q: What are the opening hours?
+    a: They aren't reliably published. Temples here usually keep daytime hours, so go in the morning or early afternoon, or check with the Macau Government Tourism Office before you set out.
+  - q: Is there a special time to visit?
+    a: Tin Hau's birthday falls on the 23rd day of the third lunar month, usually April or May, when sea-goddess temples across Macau fill with worshippers and offerings. For a cooler, drier walk, go between October and December.
+  - q: Can I take photos inside?
+    a: Photos of the building and the incense coils are generally fine. Don't use flash near the altar, and ask before photographing anyone who is praying.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## A goddess for a fishing village
 
 Coloane was built by people who lived off the sea. Tin Hau, the Queen of Heaven, is the goddess Macau's fishing families prayed to before a boat went out. In Macau she is better known as A-Ma, the same deity the city takes its name from.
 
-This temple is her Coloane home, and it dates back to the Qing dynasty. It is far smaller than the A-Ma Temple on the peninsula. You won't find a hillside complex of pavilions here: it is a single compact shrine tucked into the lanes of the old village.
+This temple is her Coloane home, and it dates back to the Qing dynasty. It is tucked into the lanes of the old village.
 
 ## What you find inside
 
-Compact doesn't mean plain. The roofline has the curved ridges and ceramic ornament you see on southern Chinese temples. Inside, the space is dim, and the altar to Tin Hau sits at the back, facing the door.
+The details repay a look. The roofline has the curved ridges and ceramic ornament you see on southern Chinese temples. Inside, the space is dim, and the altar to Tin Hau sits at the back, facing the door.
 
 Temples like this one usually have spiral incense coils hanging from the ceiling. Each coil is a prayer that burns slowly for days. Expect a smell of smoke and sandalwood, offerings of fruit on the altar, and red paper strips carrying worshippers' names.
 
@@ -82,7 +83,7 @@ Go on the 23rd day of the third lunar month, usually April or May, and you'll se
 The temple is the start of a loop. Coloane Village is small enough to walk end to end, and its sights sit close together:
 
 - **Chapel of St Francis Xavier**: a cream-and-white Baroque chapel on Largo Eduardo Marques. The mosaic square in front of it is the village's centre.
-- **Tam Kong Temple**: a second fishermen's temple at the end of Rua dos Navegantes. It is known for a long whalebone carved into the shape of a dragon boat.
+- **Tam Kong Temple**: a second fishermen's temple at the southern end of Avenida de Cinco de Outubro. It is known for a long whalebone carved into the shape of a dragon boat.
 - **The seafront promenade**: banyan trees and a low sea wall look across a narrow channel to Hengqin in mainland China.
 - **Lord Stow's Bakery**: the original shop of the bakery that made Portuguese-style egg tarts famous in Macau. It sits a block back from the square.
 - **Old stilt-house lanes**: you'll find these along the waterfront towards Tam Kong, a reminder of the fishing settlement Tin Hau was meant to protect.
@@ -91,4 +92,4 @@ The temple is the start of a loop. Coloane Village is small enough to walk end t
 
 Weekday mornings suit the village. Day-trippers from Cotai tend to come later in the day, and the bakery queue builds through the afternoon. Macau's summers are hot and humid, with typhoon season peaking from July to September. October to December brings drier air and makes walking the uphill lanes far more pleasant.
 
-Small neighbourhood temples usually keep daytime hours, but arriving in the morning or early afternoon is your safest bet. Ask at the Macau Government Tourism Office if you are planning around a festival.
+Neighbourhood temples usually keep daytime hours, but arriving in the morning or early afternoon is your safest bet. Ask at the Macau Government Tourism Office if you are planning around a festival.

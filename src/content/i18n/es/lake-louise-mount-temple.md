@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lake-louise-mount-temple
-srcHash: '7fd6a515cd39'
+srcHash: 'f50c0fc8e0ef'
 title: 'Monte Temple: guía de viaje de Lake Louise'
 description: Con sus 3,544 m, el monte Temple es la cumbre más alta de la zona de Lake Louise, en el Parque Nacional Banff. Los excursionistas en buena forma y con experiencia pueden alcanzarla desde el lago Moraine por una larga trepada sin dificultad técnica que pasa por Larch Valley y Sentinel Pass.
 quickAnswer: Con sus 3,544 m, el monte Temple es la cumbre más alta de la zona de Lake Louise, en el Parque Nacional Banff. Los excursionistas en buena forma y con experiencia pueden alcanzarla desde el lago Moraine por una larga trepada sin dificultad técnica que pasa por Larch Valley y Sentinel Pass. La mejor época va de finales de julio a septiembre, cuando la cresta superior ya está libre de nieve. Conviene salir muy temprano y contar con 8–12 horas de esfuerzo intenso.
 faq:
   - q: ¿Cómo se llega al inicio de la ruta del monte Temple?
-    a: La ruta habitual parte del lago Moraine (Moraine Lake). Como los coches particulares ya no pueden circular por la carretera de Moraine Lake (Moraine Lake Road), hay que tomar el autobús lanzadera de Parks Canada desde el aparcamiento disuasorio Lake Louise Park and Ride, un autobús de Roam Transit o los servicios de un operador comercial autorizado. Las plazas de la lanzadera se reservan a través de Parks Canada.
+    a: La ruta habitual parte del lago Moraine (Moraine Lake). Como los coches particulares ya no pueden circular por la carretera de Moraine Lake (Moraine Lake Road), hay que tomar el autobús lanzadera de Parks Canada desde el aparcamiento disuasorio Lake Louise Park and Ride o recurrir a un operador comercial autorizado. Desde la localidad de Banff, Roam Transit llega hasta Lake Louise, donde un Roam Reservable Super Pass permite subir al Parks Canada Lake Connector. Las plazas de la lanzadera se reservan a través de Parks Canada.
   - q: ¿Cuánto se tarda en subir al monte Temple?
     a: La mayoría de los grupos en buena forma emplean 8–12 horas en la ida y vuelta desde el lago Moraine. En ese tiempo se salvan unos 1,700 m de desnivel de subida y de bajada por Larch Valley y Sentinel Pass.
   - q: ¿Cuál es la mejor época para subir al monte Temple?
@@ -20,7 +20,7 @@ faq:
 
 ## La muralla que domina el lago Moraine
 
-Desde casi cualquier rincón de Lake Louise basta alzar la vista para ver el monte Temple ocupando el cielo. Su cara norte es una oscura extensión de roca y hielo colgado. En lo alto, a 3,544 m (11,627 pies), lo corona un casquete de nieve redondeado: el punto más elevado del macizo de Lake Louise.
+Desde el valle del Bow (Bow Valley), cerca de Lake Louise, basta alzar la vista para ver el monte Temple ocupando el cielo. Su cara norte es una oscura extensión de roca y hielo colgado. En lo alto, a 3,544 m (11,627 pies), lo corona un casquete de nieve redondeado: el punto más elevado del macizo de Lake Louise.
 
 Debe su nombre a sir Richard Temple, que en 1884 encabezó una visita a Canadá de la Asociación Británica para el Avance de la Ciencia. En 1894 lo escalaron Walter Wilcox, Samuel Allen y L.F. Frissell, y la suya fue la primera ascensión registrada en Canadá a una cumbre de más de 3350 metros.
 
@@ -33,7 +33,7 @@ La ruta habitual sale del lago Moraine (Moraine Lake), al que se accede por una 
 Hay varias alternativas:
 
 - **Autobús lanzadera de Parks Canada**, que sale del aparcamiento Lake Louise Park and Ride, en la estación de esquí Lake Louise Ski Resort. Las plazas se reservan mediante el sistema de reservas de Parks Canada.
-- **Autobuses de Roam Transit**, que comunican la zona de Lake Louise con la localidad de Banff.
+- **Autobuses de Roam Transit**, que van desde la localidad de Banff hasta Lake Louise, donde un Roam Reservable Super Pass permite subir al Parks Canada Lake Connector hasta el lago Moraine, que en temporada de lanzaderas circula de 7:00 a 18:00.
 - **Operadores comerciales autorizados**, algunos de los cuales ofrecen salidas muy tempranas pensadas para excursionistas.
 
 El pueblo de Lake Louise se encuentra junto a la autopista Transcanadiense (Highway 1), a unos 60 km al oeste de Banff y a unas dos horas en coche de Calgary. Para detenerse en cualquier punto del parque se necesita un pase de parques nacionales en vigor. Las tarifas y los horarios actualizados de la lanzadera figuran en el sitio web de Parks Canada.
@@ -84,7 +84,7 @@ La mayoría de los visitantes conocen esta montaña desde abajo, y las vistas ju
 
 - **Larch Valley y Sentinel Pass**: la pared de la montaña de cerca, sin necesidad de trepar.
 - **Mirador de las rocas del lago Moraine (Moraine Lake rockpile)**: la clásica panorámica de los Diez Picos, con el hombro del Temple al norte.
-- **Paradise Valley**: una aproximación más tranquila desde el lado de Lake Louise, al pie de la cara norte.
-- **Orilla del lago Louise y Fairview Lookout**: la cúpula de la cumbre asomando sobre los árboles, hacia el sur.
+- **Paradise Valley**: una aproximación más tranquila, al pie de la cara norte. Hay que llegar por sus propios medios al inicio del sendero, en la carretera de Moraine Lake, o bien entrar a pie desde la orilla del lago Louise por un sendero de conexión.
+- **Saddleback Pass**: una subida constante desde el embarcadero del lago Louise, con vistas al monte Temple y a Paradise Valley.
 
 Si la ascensión completa le parece excesiva, Sentinel Pass por sí solo ya es una media jornada intensa. Calcule unas 4–6 horas de ida y vuelta desde el lago Moraine. Disfrutará igualmente de los alerces, de los lagos y de una vista despejada de la ruta que habría seguido hasta la cima.

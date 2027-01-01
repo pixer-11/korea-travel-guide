@@ -44,18 +44,19 @@ tags:
   - "park"
 quickAnswer: "Fiordland National Park is easiest to explore from Te Anau, the lakeside town that sits on its eastern edge and is the jumping-off point for Milford Sound, Doubtful Sound and the Kepler and Milford Tracks. On weekends the park is at its quietest from 8am–9am, 3pm–4pm and 6pm–9pm, so try not to arrive at the busy points between 7am–8am, 10am–11am or 12pm–1pm. Give it at least two full days: one for the Milford Road and one for a lake, a cave or a walk."
 faq:
-  - q: "How do I get from Te Anau to Milford Sound?"
-    a: "Drive State Highway 94, about 120 km and roughly two hours without stops. Plan longer for Mirror Lakes, the Homer Tunnel and The Chasm. You won't find fuel after Te Anau and there's very little mobile signal, so fill up and download maps first. Coach tours also run from town."
-  - q: "When is the quietest time to visit Fiordland National Park?"
-    a: "On weekends it's quietest from 8am–9am, 3pm–4pm and 6pm–9pm. Avoid 7am–8am, 10am–11am and 12pm–1pm, when it's busiest. No weekday figures are available."
-  - q: "Milford Sound or Doubtful Sound?"
-    a: "Milford is closer, you can drive there, and the road itself is spectacular. Doubtful Sound means a boat across Lake Manapouri and a coach over Wilmot Pass, which makes it a full day on a tour. In return you get a larger, quieter fiord with fewer boats."
-  - q: "Do I need to book the Kepler or Milford Track?"
-    a: "Yes, for overnight trips. Great Walk huts are booked through the Department of Conservation and fill months ahead in peak season. Day walks don't need a booking, such as the Kepler's lakeside start from Te Anau or Key Summit."
-  - q: "How many days should I spend in Fiordland?"
-    a: "Two full days at minimum: one for the Milford Road and a cruise, and one for Doubtful Sound or a day walk plus the glowworm caves. A third day gives you a spare in case rain or a road closure wipes one out."
+  - q: How do I get from Te Anau to Milford Sound?
+    a: Drive State Highway 94, about 120 km and roughly two hours without stops. Plan longer for Mirror Lakes and the Homer Tunnel. The Chasm is closed for construction, with work due to finish by the end of January 2027. You won't find fuel after Te Anau and there's very little mobile signal, so fill up and download maps first. Coach tours also run from town.
+  - q: When is the quietest time to visit Fiordland National Park?
+    a: On weekends it's quietest from 8am–9am, 3pm–4pm and 6pm–9pm. Avoid 7am–8am, 10am–11am and 12pm–1pm, when it's busiest. No weekday figures are available.
+  - q: Milford Sound or Doubtful Sound?
+    a: Milford is closer, you can drive there, and the road itself is spectacular. Doubtful Sound means a boat across Lake Manapouri and a coach over Wilmot Pass, which makes it a full day on a tour. In return you get a larger, quieter fiord with fewer boats.
+  - q: Do I need to book the Kepler or Milford Track?
+    a: Yes, for overnight trips. Great Walk huts are booked through the Department of Conservation and fill months ahead in peak season. Day walks don't need a booking, such as the Kepler's lakeside start from Te Anau or Key Summit.
+  - q: How many days should I spend in Fiordland?
+    a: 'Two full days at minimum: one for the Milford Road and a cruise, and one for Doubtful Sound or a day walk plus the glowworm caves. A third day gives you a spare in case rain or a road closure wipes one out.'
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Where the road runs out
@@ -71,7 +72,7 @@ State Highway 94 runs about 120 km from Te Anau to Milford Sound. Driving it str
 - **Eglinton Valley:** wide tussock flats with beech forest along both edges.
 - **Mirror Lakes:** a short boardwalk where, on a calm morning, the Earl Mountains show upside down in still water.
 - **Homer Tunnel:** a single-lane bore through granite, run on traffic lights, with keas often working the queue.
-- **The Chasm:** a short forest loop to where the Cleddau River has scoured holes through the rock.
+- **The Chasm:** a short forest walk to where the Cleddau River has scoured holes through the rock. The site and its car park are closed for construction, due to finish by the end of January 2027.
 
 You won't find fuel past Te Anau and there's almost no mobile signal on the way, so fill the tank and download your maps in town. In winter, carry chains. The road can close for avalanche risk.
 

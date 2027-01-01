@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kazakhstan
-srcHash: f54aed71aebb
+srcHash: 807bb7cd46b0
 title: '카자흐스탄 여행 필수 정보: 비자, 교통 등'
 description: 카자흐스탄 여행 전 알아야 할 것들 — 최신 비자 및 입국 정보, 현지 교통편, 환전, 최적 여행 시기, 비상 연락처까지 공식 출처와 함께 안내합니다.
 ---
@@ -51,6 +51,6 @@ description: 카자흐스탄 여행 전 알아야 할 것들 — 최신 비자 �
 - [카자흐스탄 공화국 비자 및 출입국 포털 (전자비자, ETA/QazETA, 거주 등록)](https://www.vmp.gov.kz/en/)
 - [카자흐스탄 공화국 외교부, 전자비자 안내](https://www.gov.kz/org/mfa/activities/34748?lang=en)
 - [eGov.kz, 카자흐스탄 전자정부 포털, 외국인 대상 비자 및 출입국 서비스](https://egov.kz/cms/en/articles/rk_visa_obtaining)
-- [카자흐스탄 국가 관광 포털 (Kazakh Tourism)](https://www.kazakh.travel/en/)
+- [카자흐스탄 국가 관광 포털 (Kazakh Tourism)](https://kazakhstan.travel/en)
 - [알마티 메트로(Almaty Metro) 공식 사이트](https://almatymetro.kz/)
 - [오네이(Onay) 교통카드, 알마티 대중교통 결제](https://onay.kz/)

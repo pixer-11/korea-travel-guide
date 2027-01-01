@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-lin-fung-temple
-srcHash: 'fe1807110311'
+srcHash: 'c30bfb6cc98c'
 title: 'Templo de Lin Fung: guía de viaje de la península de Macao (4.2★)'
 description: En la Avenida do Almirante Lacerda, al norte de la península de Macao y a pocos pasos del paso fronterizo de Portas do Cerco, el templo de Lin Fung abre todos los días de 7am a 5pm. Con una valoración de 4.2★ (142 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El templo de Lin Fung se alza en la Avenida do Almirante Lacerda, al norte de la península de Macao, a pocos pasos del paso fronterizo de Portas do Cerco. Abre todos los días de 7am a 5pm. Entre semana, la hora más tranquila va de 7am a 8am; los fines de semana, de 7am a 9am. Calcule entre 45 minutos y una hora de visita, o algo más si incluye el memorial de Lin Zexu, que se encuentra justo al lado.
@@ -22,7 +22,7 @@ faq:
 
 Para llegar hay que atravesar un ir y venir constante de autobuses y vehículos fronterizos. La Avenida do Almirante Lacerda es una calle de mucho trajín al norte de la península de Macao, a escasos minutos del paso de Portas do Cerco, que comunica con Zhuhai. De pronto surge la fachada de granito gris del templo, cuyos caballetes curvos están coronados por figurillas pintadas.
 
-Lin Fung significa «Pico del Loto»; en portugués se le conoce como Templo de Lin Fong. Ya a finales del siglo XVI, durante la dinastía Ming, existía aquí un templo. Sin embargo, casi todo lo que hoy recorre el visitante procede de una gran reconstrucción de principios del siglo XIX, restaurada después.
+Lin Fung significa «Pico del Loto»; en portugués se le conoce como Templo de Lin Fong. Ya a finales del siglo XVI, durante la dinastía Ming, existía aquí un templo. Desde entonces se ha restaurado con regularidad, y los intrincados relieves de arcilla de su fachada se realizaron en el siglo XIX.
 
 ## Cómo leer la fachada
 

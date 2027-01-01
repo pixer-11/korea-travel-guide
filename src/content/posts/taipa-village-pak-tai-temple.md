@@ -32,7 +32,7 @@ place:
 tags:
   - "taipa village"
   - "historic site"
-quickAnswer: "Pak Tai Temple sits in Taipa Village, Macau, a few minutes' walk from the snack shops of Rua do Cunha. It's a small, quiet temple dedicated to Pak Tai, the god of the north, and it dates from the 1840s. You'll need 15 to 20 minutes inside. Pair it with Rua do Cunha and the Taipa Houses-Museum for a half-day."
+quickAnswer: Pak Tai Temple sits in Taipa Village, Macau, a few minutes' walk from the snack shops of Rua do Cunha. It's a small, quiet temple dedicated to Pak Tai, the god of the north, and it dates from the 1840s. You'll need 15 to 20 minutes inside. Pair it with Rua do Cunha and the Taipa Houses-Museum (closed on Mondays) for a half-day.
 faq:
   - q: Where exactly is Pak Tai Temple in Taipa Village?
     a: It sits on a small square in old Taipa Village, a short walk from the end of Rua do Cunha, the village's main pedestrian lane. The Taipa Houses-Museum and Our Lady of Carmel Church are within a few minutes' walk.
@@ -46,6 +46,7 @@ faq:
     a: Check the opening hours locally before you make a special trip, and aim to visit during daylight.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A small hall for the god of the north
@@ -83,6 +84,6 @@ The temple is small, so plan it as one stop on a walking loop. A sensible order:
 1. **Rua do Cunha:** a narrow lane of bakeries selling almond cookies, pork chop buns and serradura pudding. Eat as you walk.
 2. **Pak Tai Temple:** a few minutes of quiet after the crowds.
 3. **Our Lady of Carmel Church:** a pale Catholic church up the hill, with a small garden.
-4. **Taipa Houses-Museum:** five green-and-white Macanese villas on Avenida da Praia. They face the former waterfront, which is now wetland with the Cotai towers behind it.
+4. **Taipa Houses-Museum:** five green-and-white Macanese villas on Avenida da Praia (the museum is closed on Mondays). They face the former waterfront, which is now wetland with the Cotai towers behind it.
 
 Allow two to three hours for the whole loop at an easy pace. The cobbled slopes between the church and the temple are short but steep in places. Morning visits avoid the afternoon snack crowds on Rua do Cunha. The temple itself stays calm whenever you arrive.

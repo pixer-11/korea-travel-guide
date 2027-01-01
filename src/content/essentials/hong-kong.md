@@ -60,5 +60,5 @@ Overall, Hong Kong remains a very safe city for travellers, with efficient polic
 - [Hong Kong Tourism Board: Emergency & Useful Numbers](https://www.discoverhongkong.com/eng/travel-guide/traveller-essentials/emergency-useful-numbers.html)
 - [Hong Kong Tourism Board (DiscoverHongKong) official site](https://www.discoverhongkong.com/)
 - [MTR Corporation: Tickets & Fares / Airport Express](https://www.mtr.com.hk/en/customer/tickets/tf_index.html)
-- [Transport Department: Taxi Services and E-Payment Requirements](https://www.td.gov.hk/en/)
+- [Transport Department: Taxi Services and E-Payment Requirements](https://www.td.gov.hk/en/home/index.html)
 - [Hong Kong Observatory: Weather warnings and typhoon signals](https://www.hko.gov.hk/)

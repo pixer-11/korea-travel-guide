@@ -1,9 +1,6 @@
 ---
 title: 'Bokchun Restaurant: Where to Eat in Yeosu'
-description: >-
-  Bokchun Restaurant is a long-running local spot in Yeosu's old downtown
-  (Gyodong area) known for hearty Jeollanam-do-style home cooking, especially
-  fish-based stews and banchan spreads.
+description: Bokchun Restaurant is a long-running local spot in Yeosu's old downtown (Gyodong area) known for hearty Jeolla-style home cooking, especially fish-based stews and banchan spreads.
 country: South Korea
 region: Yeosu
 category: restaurant
@@ -38,7 +35,7 @@ place:
 tags:
   - yeosu
   - street food
-quickAnswer: Bokchun Restaurant is a long-running local spot in Yeosu's old downtown (Gyodong area) known for hearty Jeollanam-do-style home cooking, especially fish-based stews and banchan spreads. With a 4.2 rating across 941 reviews and mid-range pricing, it's best visited on a weekday after 2pm, once the lunch rush is over. Budget 45–60 minutes and pair it with a stroll through nearby Jongpo or Gyodong market streets.
+quickAnswer: Bokchun Restaurant is a long-running local spot in Yeosu's old downtown (Gyodong area) known for hearty Jeolla-style home cooking, especially fish-based stews and banchan spreads. With a 4.2 rating across 941 reviews and mid-range pricing, it's best visited on a weekday after 2pm, once the lunch rush is over. Budget 45–60 minutes and pair it with a stroll through nearby Jongpo or Gyodong market streets.
 faq:
   - q: How do I get to Bokchun Restaurant without a car?
     a: Take a taxi from Yeosu Expo Station or central Yeosu into the Gyo-dong neighborhood; it's a short, inexpensive ride (around 10–15 minutes) from the main train/bus terminals. Public bus routes also serve the older downtown, but a taxi is simplest if you don't read Korean bus signage.
@@ -53,12 +50,12 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Jeollanam-do is widely regarded as South Korea's most food-obsessed province, and Yeosu, a port city on the southern coast, inherits that reputation with seafood-heavy tables loaded with banchan (side dishes). Bokchun Restaurant, tucked into the Gyodong neighborhood in Yeosu's older downtown core, has built a solid local following over the years, reflected in its 4.2 rating across 941 reviews.
+Jeolla, the country's south-west, is widely regarded as South Korea's most food-obsessed region, and Yeosu, a port city on the southern coast, inherits that reputation with seafood-heavy tables loaded with banchan (side dishes). Bokchun Restaurant, tucked into the Gyodong neighborhood in Yeosu's older downtown core, has built a solid local following over the years, reflected in its 4.2 rating across 941 reviews.
 
 It's the kind of place where the cooking style leans traditional rather than trendy: think stews, grilled or braised fish, and a generous, ever-refilled spread of shared side dishes rather than a single showpiece plate.
 
@@ -70,7 +67,7 @@ Gyodong is a historic residential and market district, so expect narrow streets,
 
 ## What to see / eat
 
-Expect the meal to center on a main fish or seafood-based dish, commonly a stew (jjigae or maeuntang-style) built around whatever is fresh that day, accompanied by a wide array of banchan typical of the region: seasoned greens, pickled vegetables, dried and fresh seafood preparations, and rice. Jeollanam-do restaurants are famous nationally for over-delivering on side dishes, and Bokchun's reputation and mid-range prices suggest a table-filling, home-style experience rather than an à la carte one.
+Expect the meal to center on a main fish or seafood-based dish, commonly a stew (jjigae or maeuntang-style) built around whatever is fresh that day, accompanied by a wide array of banchan typical of the region: seasoned greens, pickled vegetables, dried and fresh seafood preparations, and rice. Restaurants here are famous nationally for over-delivering on side dishes, and Bokchun's reputation and mid-range prices suggest a table-filling, home-style experience rather than an à la carte one.
 
 Because portions and banchan are often meant for sharing, this is a better fit for two or more diners than a solo quick bite.
 

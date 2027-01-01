@@ -20,41 +20,43 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Fish_%26_Forest_Grape_Lane_York_Jan25_01.jpg"
 place:
-  id: "ChIJ5-Hu5WMxeUgRq9NuAYRbqIc"
-  name: "Fish and Forest"
-  address: "13 Grape Ln, York YO1 7HU, UK"
+  id: ChIJ5-Hu5WMxeUgRq9NuAYRbqIc
+  name: Fish and Forest
+  address: 13 Grape Ln, York YO1 7HU, UK
   rating: 4.7
   userRatingsTotal: 347
-  googleMapsUrl: "https://maps.google.com/?cid=9775163613725512619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9775163613725512619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 53.960831199999994
   lng: -1.082137
-  phone: "+44 1904 661135"
+  phone: +44 1904 661135
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: 10:00 AM – 11:00 PM"
-    - "Thursday: 10:00 AM – 11:00 PM"
-    - "Friday: 10:00 AM – 11:00 PM"
-    - "Saturday: 10:00 AM – 11:00 PM"
-    - "Sunday: Closed"
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 12:00 PM – 2:30 PM, 5:30 PM – 9:00 PM'
+    - 'Thursday: 12:00 PM – 2:30 PM, 5:30 PM – 9:00 PM'
+    - 'Friday: 12:00 PM – 2:30 PM, 5:30 PM – 9:00 PM'
+    - 'Saturday: 12:00 PM – 2:30 PM, 5:30 PM – 9:00 PM'
+    - 'Sunday: Closed'
+  hoursSource: https://www.fishandforestrestaurant.com/faqs
 tags:
   - "york"
   - "seafood"
-quickAnswer: "Fish and Forest is a small, consistently well-rated restaurant at 13 Grape Lane in central York, a few minutes' walk from York Minster, cooking sustainable fish and game. It's open Wednesday to Saturday from 10am to 11pm and closed Sunday, Monday and Tuesday, so plan your York days around that and book ahead for Friday or Saturday evenings."
+quickAnswer: Fish and Forest is a small, consistently well-rated restaurant at 13 Grape Lane in central York, a few minutes' walk from York Minster, cooking sustainable fish and game. It's open Wednesday to Saturday, 12pm to 2.30pm and 5.30pm to 9pm, and closed Sunday, Monday and Tuesday, so plan your York days around that and book ahead for Friday or Saturday evenings.
 faq:
-  - q: "Where exactly is Fish and Forest in York?"
-    a: "At 13 Grape Lane, York YO1 7HU, a narrow lane between Low Petergate and Swinegate. It's about five minutes' walk from York Minster and roughly 15 minutes on foot from York railway station via Lendal Bridge."
-  - q: "Which days is Fish and Forest open?"
-    a: "Wednesday to Saturday, 10am to 11pm. It's closed on Sunday, Monday and Tuesday, so plan around those days."
-  - q: "Do I need to book?"
-    a: "For Friday and Saturday evenings, booking ahead is sensible because it's a small, cosy room and York is busiest at weekends. Midweek and at lunch you have a better chance of walking in."
-  - q: "What kind of food does it serve?"
-    a: "Sustainable fish and game, in a relaxed, laid-back room. Game in Britain is seasonal, so the menu will change through the year. Autumn and winter are peak time for game birds such as grouse and pheasant."
-  - q: "What's nearby to see before or after eating?"
-    a: "York Minster, Stonegate and its old pubs, the Shambles, Newgate Market and the city walls at Bootham Bar are all within a few minutes' walk."
+  - q: Where exactly is Fish and Forest in York?
+    a: At 13 Grape Lane, York YO1 7HU, a narrow lane between Low Petergate and Swinegate. It's about five minutes' walk from York Minster and roughly 15 minutes on foot from York railway station via Lendal Bridge.
+  - q: Which days is Fish and Forest open?
+    a: Wednesday to Saturday, 12pm to 2.30pm and 5.30pm to 9pm. It's closed on Sunday, Monday and Tuesday, so plan around those days.
+  - q: Do I need to book?
+    a: For Friday and Saturday evenings, booking ahead is sensible because it's a small, cosy room and York is busiest at weekends. Midweek and at lunch you have a better chance of walking in.
+  - q: What kind of food does it serve?
+    a: Sustainable fish and game, in a relaxed, laid-back room. Game in Britain is seasonal, so the menu will change through the year. Autumn and winter are peak time for game birds such as grouse and pheasant.
+  - q: What's nearby to see before or after eating?
+    a: York Minster, Stonegate and its old pubs, the Shambles, Newgate Market and the city walls at Bootham Bar are all within a few minutes' walk.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A short lane with a long memory
@@ -86,10 +88,10 @@ From the west front of York Minster, walk down Low Petergate and turn into Grape
 
 The schedule is the thing most likely to catch you out. Fish and Forest opens only four days a week:
 
-- **Wednesday to Saturday:** 10am to 11pm
+- **Wednesday to Saturday:** 12pm to 2.30pm and 5.30pm to 9pm
 - **Sunday, Monday and Tuesday:** closed
 
-If your trip runs Sunday to Tuesday, you won't get in, so plan around it. The long opening day helps. Because it opens at 10am, you can make it a late-morning or lunch stop between sightseeing, not only a dinner booking. Lunch is the obvious choice if you want the room calmer than it is on a weekend evening.
+If your trip runs Sunday to Tuesday, you won't get in, so plan around it. Small plates are served at lunch and an à la carte menu in the evening, so it works as a stop between sightseeing as well as for dinner. Lunch is the obvious choice if you want the room calmer than it is on a weekend evening.
 
 ## Booking, paying and the bill
 
