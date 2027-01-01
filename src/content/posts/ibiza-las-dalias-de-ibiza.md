@@ -1,6 +1,9 @@
 ---
 title: 'Las Dalias de Ibiza: Travel Guide (4.2★)'
-description: Las Dalias de Ibiza is a hippy craft market at Km 12 on the road into Sant Carles de Peralta, in Ibiza's northeast. 4.2★ (12,949 reviews). What visitors say, hours, and tips.
+description: >-
+  Las Dalias de Ibiza is a hippy craft market at Km 12 on the road into Sant
+  Carles de Peralta, in Ibiza's northeast. 4.2★ (13,122 reviews). What visitors
+  say, hours, and tips.
 country: Spain
 region: Ibiza
 category: hidden-gem
@@ -16,16 +19,17 @@ heroImage:
     x: 60
     'y': 55
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/1411144745_mWuc4wI75nzdW6l6arb-eEkvyzuDc1D8v-lnsWeVdK4.jpg"
-    credit: "Photo: Foursquare user content (Mercado Hippy Las Dalias)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4c5d84027735c9b647328f72"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/1411144745_mWuc4wI75nzdW6l6arb-eEkvyzuDc1D8v-lnsWeVdK4.jpg
+    credit: 'Photo: Foursquare user content (Mercado Hippy Las Dalias)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4c5d84027735c9b647328f72'
 place:
   id: ChIJbRBUQ0kUmRIRZM0Zekzh3EY
   name: Las Dalias de Ibiza
   address: 'Carretera, Km. 12, 07850 Sant Carles de Peralta, Illes Balears, Spain'
   rating: 4.2
-  userRatingsTotal: 12949
+  userRatingsTotal: 13122
   googleMapsUrl: >-
     https://maps.google.com/?cid=5106203796113575268&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -44,18 +48,33 @@ quickAnswer: >-
   markets before you drive out.
 faq:
   - q: Where exactly is Las Dalias de Ibiza?
-    a: At Km 12 on the road from Santa Eulària des Riu to Sant Carles de Peralta, in Ibiza's northeast. It is a short drive from Santa Eulària and roughly half an hour from Ibiza Town.
+    a: >-
+      At Km 12 on the road from Santa Eulària des Riu to Sant Carles de Peralta,
+      in Ibiza's northeast. It is a short drive from Santa Eulària and roughly
+      half an hour from Ibiza Town.
   - q: Which day is the market on?
-    a: Saturday is the traditional market day, and there have been evening markets in summer. Schedules change by season, so confirm current dates and hours on the official Las Dalias website before you go.
+    a: >-
+      Saturday is the traditional market day, and there have been evening
+      markets in summer. Schedules change by season, so confirm current dates
+      and hours on the official Las Dalias website before you go.
   - q: How long should I spend there?
-    a: Allow about two hours to walk every row, compare stalls and stop for food or a drink. Add time if you plan to visit Sant Carles village or a nearby cove afterwards.
+    a: >-
+      Allow about two hours to walk every row, compare stalls and stop for food
+      or a drink. Add time if you plan to visit Sant Carles village or a nearby
+      cove afterwards.
   - q: Is there parking at Las Dalias?
-    a: Las Dalias has a car park beside the main market entrance, with two other car parks nearby. It fills up early on busy days, so arriving at opening gives you the best chance of a spot close to the entrance.
+    a: >-
+      Las Dalias has a car park beside the main market entrance, with two other
+      car parks nearby. It fills up early on busy days, so arriving at opening
+      gives you the best chance of a spot close to the entrance.
   - q: What else is nearby?
-    a: Sant Carles village is just up the road. The coves of Cala Llenya and Cala Mastella and the beach at Aigües Blanques are a short drive away, and the Punta Arabí hippy market in Es Canar runs on Wednesdays in season.
+    a: >-
+      Sant Carles village is just up the road. The coves of Cala Llenya and Cala
+      Mastella and the beach at Aigües Blanques are a short drive away, and the
+      Punta Arabí hippy market in Es Canar runs on Wednesdays in season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Saturday at kilometre 12

@@ -1,6 +1,10 @@
 ---
 title: 'Alcazaba: Malaga Travel Guide'
-description: Go right at opening (usually 9am), or in the last hour on a weekday, to dodge the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and terraced gardens dripping with bougainvillea.
+description: >-
+  Go right at opening (usually 9am), or in the last hour on a weekday, to dodge
+  the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish
+  fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and
+  terraced gardens dripping with bougainvillea.
 country: Spain
 region: Malaga
 category: attraction
@@ -22,45 +26,75 @@ place:
   name: Alcazaba
   address: 'C/ Alcazabilla, 2, Distrito Centro, 29012 Málaga, Spain'
   rating: 4.6
-  userRatingsTotal: 42270
+  userRatingsTotal: 42412
   googleMapsUrl: >-
     https://maps.google.com/?cid=9541330371664720487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.7211348
   lng: -4.4158666
   openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
+    - 'Monday: 9:00 AM – 8:00 PM'
+    - 'Tuesday: 9:00 AM – 8:00 PM'
+    - 'Wednesday: 9:00 AM – 8:00 PM'
+    - 'Thursday: 9:00 AM – 8:00 PM'
+    - 'Friday: 9:00 AM – 8:00 PM'
+    - 'Saturday: 9:00 AM – 8:00 PM'
+    - 'Sunday: 9:00 AM – 8:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [9]
-    weekdayBusy: [13]
-    weekendQuiet: [9, 10]
-    weekendBusy: [12, 13, 14, 15, 16, 17]
-    venueId: 'ven_51596164753276344b375a5230676333724f6f374b53784a496843'
+    weekdayQuiet:
+      - 9
+    weekdayBusy:
+      - 13
+    weekendQuiet:
+      - 9
+      - 10
+    weekendBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+    venueId: ven_51596164753276344b375a5230676333724f6f374b53784a496843
 tags:
   - malaga
   - top attraction
-quickAnswer: Go right at opening (usually 9am), or in the last hour on a weekday, to dodge the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and terraced gardens dripping with bougainvillea. Budget 60-90 minutes, wear grippy shoes for the worn stone ramps, and combine it with the Roman theatre at its foot and the Gibralfaro castle above.
+quickAnswer: >-
+  Go right at opening (usually 9am), or in the last hour on a weekday, to dodge
+  the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish
+  fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and
+  terraced gardens dripping with bougainvillea. Budget 60-90 minutes, wear
+  grippy shoes for the worn stone ramps, and combine it with the Roman theatre
+  at its foot and the Gibralfaro castle above.
 faq:
   - q: How long should I spend at the Alcazaba?
-    a: Plan on 60-90 minutes to walk the full circuit of courtyards, gardens, and upper terraces; less if you're only after the view and main photo spots.
+    a: >-
+      Plan on 60-90 minutes to walk the full circuit of courtyards, gardens, and
+      upper terraces; less if you're only after the view and main photo spots.
   - q: What's the quietest time to visit?
-    a: Right at opening (typically 9am) or, on a weekday, in the final hour before closing, since it's a very popular, heavily visited site that fills up with tour and cruise groups by mid-morning.
+    a: >-
+      Right at opening (typically 9am) or, on a weekday, in the final hour
+      before closing, since it's a very popular, heavily visited site that fills
+      up with tour and cruise groups by mid-morning.
   - q: How do I get to the Alcazaba?
-    a: It's on C/ Alcazabilla, 2, in central Málaga, a 5-minute walk from the Cathedral and right next to the Roman theatre — an easy walk from most old-town hotels, or a short taxi from the train station or cruise port.
+    a: >-
+      It's on C/ Alcazabilla, 2, in central Málaga, a 5-minute walk from the
+      Cathedral and right next to the Roman theatre — an easy walk from most
+      old-town hotels, or a short taxi from the train station or cruise port.
   - q: Should I visit the Alcazaba and Gibralfaro castle together?
-    a: Yes, they're connected by a walkway on the same hill, and a combined ticket is often available. Together they make a half-day outing; budget extra time for the steeper Gibralfaro climb.
+    a: >-
+      Yes, they're connected by a walkway on the same hill, and a combined
+      ticket is often available. Together they make a half-day outing; budget
+      extra time for the steeper Gibralfaro climb.
   - q: Is the Alcazaba easy to walk around?
-    a: It's manageable but not flat. Expect ramps and shallow steps rather than a single staircase, and wear shoes with good grip since the old stone can be slick, especially after rain.
+    a: >-
+      It's manageable but not flat. Expect ramps and shallow steps rather than a
+      single staircase, and wear shoes with good grip since the old stone can be
+      slick, especially after rain.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

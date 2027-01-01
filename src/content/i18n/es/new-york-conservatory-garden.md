@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: new-york-conservatory-garden
-srcHash: 'f6344a27f285'
+srcHash: 'dc4dc6fdd38f'
 title: 'Conservatory Garden: Guía de viaje de Nueva York (4.8★)'
-description: 'Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 6 acres (unas 2,4 hectáreas) dividido en secciones italiana, francesa e inglesa, abierto desde las 8am. 4.8★ (2,964 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 6 acres (unas 2,4 hectáreas) dividido en secciones italiana, francesa e inglesa, abierto desde las 8am. 4.8★ (2,999 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 6 acres (unas 2,4 hectáreas) dividido en secciones italiana, francesa e inglesa, abierto desde las 8am. Cierra a las 5pm de noviembre a febrero, a las 6pm en marzo y octubre, a las 7pm en abril y septiembre, a las 8pm del 1 de mayo al 14 de agosto y a las 7:30pm del 15 al 31 de agosto. Es uno de los rincones más tranquilos del parque. Según las previsiones de afluencia, las horas más tranquilas son de 2pm a 4pm entre semana y de 1pm a 3pm los fines de semana, así que conviene visitarlo a primera hora de la tarde en lugar de una mañana de fin de semana en verano. Basta con 45 minutos a una hora, más si uno se queda un rato junto a las fuentes.
 faq:
   - q: ¿Cómo se llega al Conservatory Garden?

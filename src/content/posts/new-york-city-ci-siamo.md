@@ -25,7 +25,7 @@ place:
   name: Ci Siamo
   address: '440 W 33rd St Ste 100, New York, NY 10001, USA'
   rating: 4.6
-  userRatingsTotal: 2461
+  userRatingsTotal: 2602
   googleMapsUrl: >-
     https://maps.google.com/?cid=14533303067311062704&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -40,25 +40,41 @@ place:
     - 'Friday: 11:30 AM – 10:00 PM'
     - 'Saturday: 11:30 AM – 3:00 PM, 4:30 – 10:00 PM'
     - 'Sunday: 11:30 AM – 3:00 PM, 4:30 – 10:00 PM'
-  priceLevel: 3
+  priceLevel: 4
 tags:
   - new york
   - new & trending
-quickAnswer: Ci Siamo is a modern Italian restaurant from Danny Meyer's Union Square Hospitality Group in Manhattan's Hudson Yards/Manhattan West area, best known for its Rigatoni Alla Gricia. It topped Yelp's 2026 Top 100 Places to Eat in the U.S., so reservations are the single hardest part of the visit. Book as far ahead as the platform allows and reconfirm hours before you go.
+quickAnswer: >-
+  Ci Siamo is a modern Italian restaurant from Danny Meyer's Union Square
+  Hospitality Group in Manhattan's Hudson Yards/Manhattan West area, best known
+  for its Rigatoni Alla Gricia. It topped Yelp's 2026 Top 100 Places to Eat in
+  the U.S., so reservations are the single hardest part of the visit. Book as
+  far ahead as the platform allows and reconfirm hours before you go.
 faq:
   - q: How do I get a reservation at Ci Siamo?
-    a: Book through Resy as far in advance as the platform allows — since the Yelp No. 1 ranking, dinner slots fill quickly. Lunch reservations are generally easier to land than dinner.
+    a: >-
+      Book through Resy as far in advance as the platform allows — since the
+      Yelp No. 1 ranking, dinner slots fill quickly. Lunch reservations are
+      generally easier to land than dinner.
   - q: What's the closest subway station?
-    a: 34th St–Hudson Yards on the 7 line is the closest stop, with the A/C/E and 1/2/3 at 34th St–Penn Station also within walking distance.
+    a: >-
+      34th St–Hudson Yards on the 7 line is the closest stop, with the A/C/E and
+      1/2/3 at 34th St–Penn Station also within walking distance.
   - q: What should I order?
-    a: The Rigatoni Alla Gricia is the dish the restaurant is best known for and the one most reviewers cite as a must-try.
+    a: >-
+      The Rigatoni Alla Gricia is the dish the restaurant is best known for and
+      the one most reviewers cite as a must-try.
   - q: How much does dinner cost?
-    a: Menus and prices change, so check the restaurant's official site or Resy listing shortly before your visit.
+    a: >-
+      Menus and prices change, so check the restaurant's official site or Resy
+      listing shortly before your visit.
   - q: What else can I do nearby?
-    a: Combine your meal with a walk through Hudson Yards' retail and public plaza, or extend into the High Line, which runs just a few blocks away.
+    a: >-
+      Combine your meal with a walk through Hudson Yards' retail and public
+      plaza, or extend into the High Line, which runs just a few blocks away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Ci Siamo Matters Right Now

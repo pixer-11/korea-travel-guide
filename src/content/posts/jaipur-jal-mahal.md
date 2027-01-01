@@ -21,7 +21,7 @@ place:
   name: Jal Mahal
   address: 'Jal Mahal, Amer, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302002, India'
   rating: 4.3
-  userRatingsTotal: 41248
+  userRatingsTotal: 41726
   googleMapsUrl: >-
     https://maps.google.com/?cid=10940174856982080466&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -38,7 +38,13 @@ place:
 tags:
   - jaipur
   - hidden gem
-quickAnswer: Jal Mahal is the red-sandstone "Water Palace" that appears to float in the middle of Man Sagar Lake on the Jaipur–Amer road — you view it from the lakeshore, since the interior is closed to visitors. It's open daily 6am–6pm, free to visit from the road, and best seen at sunrise or sunset when the lake mirrors the palace and the Aravalli hills glow behind it. Budget 30–45 minutes, and don't expect to go inside.
+quickAnswer: >-
+  Jal Mahal is the red-sandstone "Water Palace" that appears to float in the
+  middle of Man Sagar Lake on the Jaipur–Amer road — you view it from the
+  lakeshore, since the interior is closed to visitors. It's open daily 6am–6pm,
+  free to visit from the road, and best seen at sunrise or sunset when the lake
+  mirrors the palace and the Aravalli hills glow behind it. Budget 30–45
+  minutes, and don't expect to go inside.
 faq:
   - q: Can you go inside Jal Mahal?
     a: >-
@@ -62,7 +68,7 @@ faq:
       calmest water for reflections, softer light, and fewer crowds than midday.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-01'
 ---
 ## What you're actually looking at
 

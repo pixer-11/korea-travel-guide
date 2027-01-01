@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: cebu-carbon-market
-srcHash: 'c135524efef5'
+srcHash: '82f91adf168c'
 title: 'Mercado Carbon: Guía de Viaje de Cebú (4.2★)'
-description: 'El Mercado Carbon es el mercado al aire libre más antiguo y grande de la ciudad de Cebú, ubicado en la calle M. C. Briones, en el centro de Cebú, a poca distancia de la calle Colón y de la Basílica del Santo Niño. 4.2★ (7,582 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Mercado Carbon es el mercado al aire libre más antiguo y grande de la ciudad de Cebú, ubicado en la calle M. C. Briones, en el centro de Cebú, a poca distancia de la calle Colón y de la Basílica del Santo Niño. 4.2★ (7,682 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Carbon es el mercado al aire libre más antiguo y grande de la ciudad de Cebú, ubicado en la calle M. C. Briones, en el centro de Cebú, a poca distancia de la calle Colón y de la Basílica del Santo Niño. Los productos de las tierras altas se descargan y se venden durante toda la noche, así que conviene ir temprano por la mañana, cuando están más frescos y todavía no aprieta el calor. La mayor afluencia es entre las 3 p.m. y las 7 p.m. El mercado se está reconstruyendo por etapas, y algunos puestos han cambiado de lugar.
 faq:
   - q: ¿Cuándo hay más gente en el Mercado Carbon?

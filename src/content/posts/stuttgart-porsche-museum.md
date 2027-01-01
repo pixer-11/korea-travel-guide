@@ -1,44 +1,51 @@
 ---
-title: "Porsche Museum: Stuttgart Travel Guide (4.7★)"
-description: The Porsche Museum in Stuttgart-Zuffenhausen sits at Porscheplatz 1, directly opposite the S6 stop Neuwirtshaus (Porscheplatz), and opens Tuesday to Sunday from 9am to 6pm. 4.7★ (40,294 reviews). What visitors say, hours, and tips.
-country: "Germany"
-region: "Stuttgart"
-category: "attraction"
-pubDate: "2026-10-04T13:33:28.685Z"
+title: 'Porsche Museum: Stuttgart Travel Guide (4.7★)'
+description: >-
+  The Porsche Museum in Stuttgart-Zuffenhausen sits at Porscheplatz 1, directly
+  opposite the S6 stop Neuwirtshaus (Porscheplatz), and opens Tuesday to Sunday
+  from 9am to 6pm. 4.7★ (41,215 reviews). What visitors say, hours, and tips.
+country: Germany
+region: Stuttgart
+category: attraction
+pubDate: '2026-10-04T13:33:28.685Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Porsche-Museum_Main_Entrance.JPG/1920px-Porsche-Museum_Main_Entrance.JPG"
-  credit: "Photo: RudolfSimon / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Porsche-Museum_Main_Entrance.JPG"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Porsche-Museum_Main_Entrance.JPG/1920px-Porsche-Museum_Main_Entrance.JPG
+  credit: 'Photo: RudolfSimon / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Porsche-Museum_Main_Entrance.JPG'
   focus:
     x: 50
-    y: 30
+    'y': 30
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Porsche_911_GT1_%2798_%28street_version%29_in_the_Porsche-Museum_%282009%29_IMG_7427.jpg/3840px-Porsche_911_GT1_%2798_%28street_version%29_in_the_Porsche-Museum_%282009%29_IMG_7427.jpg"
-    credit: "Photo: Alexander-93 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_(street_version)_in_the_Porsche-Museum_(2009)_IMG_7427.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Porsche_911_GT1_%2798_%28street_version%29_in_the_Porsche-Museum_%282009%29_IMG_7427.jpg/3840px-Porsche_911_GT1_%2798_%28street_version%29_in_the_Porsche-Museum_%282009%29_IMG_7427.jpg
+    credit: 'Photo: Alexander-93 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Porsche_911_GT1_%2798_(street_version)_in_the_Porsche-Museum_(2009)_IMG_7427.jpg
 place:
-  id: "ChIJ4dnOMofamUcRh3lftY5kgDw"
-  name: "Porsche Museum"
-  address: "Porscheplatz 1, 70435 Stuttgart, Germany"
+  id: ChIJ4dnOMofamUcRh3lftY5kgDw
+  name: Porsche Museum
+  address: 'Porscheplatz 1, 70435 Stuttgart, Germany'
   rating: 4.7
-  userRatingsTotal: 40294
-  googleMapsUrl: "https://maps.google.com/?cid=4359595003385706887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 41215
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4359595003385706887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 48.8342104
   lng: 9.152554499999999
-  phone: "+49 711 91120911"
+  phone: +49 711 91120911
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-10-04
+    updated: 2026-10-04T00:00:00.000Z
     weekdayBusy:
       - 11
       - 12
@@ -53,25 +60,43 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_7744676b355974666c33685263556d61666f4d4f6e64344a496843"
+    venueId: ven_7744676b355974666c33685263556d61666f4d4f6e64344a496843
 tags:
-  - "stuttgart"
-  - "museum"
-quickAnswer: "The Porsche Museum in Stuttgart-Zuffenhausen sits at Porscheplatz 1, directly opposite the S6 stop Neuwirtshaus (Porscheplatz), and opens Tuesday to Sunday from 9am to 6pm. It is closed on Mondays. Allow two to three hours, and avoid weekends between 11am and 5pm, when it is at its busiest."
+  - stuttgart
+  - museum
+quickAnswer: >-
+  The Porsche Museum in Stuttgart-Zuffenhausen sits at Porscheplatz 1, directly
+  opposite the S6 stop Neuwirtshaus (Porscheplatz), and opens Tuesday to Sunday
+  from 9am to 6pm. It is closed on Mondays. Allow two to three hours, and avoid
+  weekends between 11am and 5pm, when it is at its busiest.
 faq:
   - q: When is the quietest time to visit the Porsche Museum?
-    a: Our crowd data shows weekends are busiest between 11am and 5pm, so avoid that window. A weekday visit, Tuesday to Friday, arriving at the 9am opening, is the best way to get ahead of the groups.
+    a: >-
+      Our crowd data shows weekends are busiest between 11am and 5pm, so avoid
+      that window. A weekday visit, Tuesday to Friday, arriving at the 9am
+      opening, is the best way to get ahead of the groups.
   - q: How do I get to the Porsche Museum by public transport?
-    a: Take the S6 from Stuttgart Hauptbahnhof toward Weil der Stadt and get off at Neuwirtshaus (Porscheplatz), about ten minutes out. The museum is directly opposite the station.
+    a: >-
+      Take the S6 from Stuttgart Hauptbahnhof toward Weil der Stadt and get off
+      at Neuwirtshaus (Porscheplatz), about ten minutes out. The museum is
+      directly opposite the station.
   - q: Is the Porsche Museum open on Mondays?
-    a: No. It normally opens Tuesday to Sunday from 9am to 6pm. The whole museum is also closed for refurbishment from 18 to 29 January 2027.
+    a: >-
+      No. It normally opens Tuesday to Sunday from 9am to 6pm. The whole museum
+      is also closed for refurbishment from 18 to 29 January 2027.
   - q: How long should I spend at the Porsche Museum?
-    a: Plan for two to three hours to see the exhibition hall and the workshop windows and to stop at the shop. Add more time if you have booked a Werk 1 factory tour.
+    a: >-
+      Plan for two to three hours to see the exhibition hall and the workshop
+      windows and to stop at the shop. Add more time if you have booked a Werk 1
+      factory tour.
   - q: Can I visit the Porsche and Mercedes-Benz museums on the same day?
-    a: Yes. The Mercedes-Benz Museum is in Untertürkheim, about 30–40 minutes away by public transport, so do one in the morning and one in the afternoon.
+    a: >-
+      Yes. The Mercedes-Benz Museum is in Untertürkheim, about 30–40 minutes
+      away by public transport, so do one in the morning and one in the
+      afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A white block on three legs

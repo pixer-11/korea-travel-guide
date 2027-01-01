@@ -1,53 +1,83 @@
 ---
-title: "Hongqiao Market: Beijing Travel Guide (4.1★)"
-description: Hongqiao Market is a multi-storey indoor market in Dongcheng, Beijing, directly across Tiantan Donglu from the east gate of the Temple of Heaven, and it is best known for pearls. 4.1★ (722 reviews). What visitors say, hours, and tips.
-country: "China"
-region: "Beijing"
-category: "hidden-gem"
-pubDate: "2026-09-24T07:50:20.520Z"
+title: 'Hongqiao Market: Beijing Travel Guide (4.1★)'
+description: >-
+  Hongqiao Market is a multi-storey indoor market in Dongcheng, Beijing,
+  directly across Tiantan Donglu from the east gate of the Temple of Heaven, and
+  it is best known for pearls. 4.1★ (781 reviews). What visitors say, hours, and
+  tips.
+country: China
+region: Beijing
+category: hidden-gem
+pubDate: '2026-09-24T07:50:20.520Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Hongqiao_Market_%2820200803133253%29.jpg/3840px-Hongqiao_Market_%2820200803133253%29.jpg"
-  credit: "Photo: N509FZ / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Hongqiao_Market_(20200803133253).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Hongqiao_Market_%2820200803133253%29.jpg/3840px-Hongqiao_Market_%2820200803133253%29.jpg
+  credit: 'Photo: N509FZ / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hongqiao_Market_(20200803133253).jpg'
+  via: act
   focus:
     x: 40
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Entrance_lobby_of_Hongqiao_Market_%2820200803132932%29.jpg/3840px-Entrance_lobby_of_Hongqiao_Market_%2820200803132932%29.jpg"
-    credit: "Photo: N509FZ / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Hongqiao_Market_(20200803132932).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Entrance_lobby_of_Hongqiao_Market_%2820200803132932%29.jpg/3840px-Entrance_lobby_of_Hongqiao_Market_%2820200803132932%29.jpg
+    credit: 'Photo: N509FZ / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Entrance_lobby_of_Hongqiao_Market_(20200803132932).jpg
 place:
-  id: "ChIJYzZvXkNN8DUR4h25sg3jCFM"
-  name: "Hongqiao Market"
-  address: "Dongcheng, China, 100062"
+  id: ChIJYzZvXkNN8DUR4h25sg3jCFM
+  name: Hongqiao Market
+  address: 'Dongcheng, China, 100062'
   rating: 4.1
-  userRatingsTotal: 722
-  googleMapsUrl: "https://maps.google.com/?cid=5983281752934260194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 781
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5983281752934260194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 39.886072
   lng: 116.42057899999999
-  phone: "+86 10 6713 3354"
+  phone: +86 10 6713 3354
 tags:
-  - "beijing"
-  - "local market"
-quickAnswer: Hongqiao Market is a multi-storey indoor market in Dongcheng, Beijing, directly across Tiantan Donglu from the east gate of the Temple of Heaven, and it is best known for pearls. Take Line 5 to Tiantandongmen Station, give yourself 1.5 to 2 hours, and expect to haggle on every purchase. Check the market's opening hours before you go.
+  - beijing
+  - local market
+quickAnswer: >-
+  Hongqiao Market is a multi-storey indoor market in Dongcheng, Beijing,
+  directly across Tiantan Donglu from the east gate of the Temple of Heaven, and
+  it is best known for pearls. Take Line 5 to Tiantandongmen Station, give
+  yourself 1.5 to 2 hours, and expect to haggle on every purchase. Check the
+  market's opening hours before you go.
 faq:
-  - q: "How do I get to Hongqiao Market by subway?"
-    a: "Take Line 5 to Tiantandongmen Station (Temple of Heaven East Gate). The market is a short walk away on Tiantan Donglu, opposite the temple's east entrance. From Wangfujing, transfer to Line 5 at Dongdan (Line 1) or Chongwenmen (Line 2)."
-  - q: "Which floor has the pearls?"
-    a: "Pearls and jewellery are on the upper floors. The lower and middle floors mostly sell bags, clothing, electronics, watches and souvenirs, so head upstairs first if pearls are why you came."
-  - q: "How long should I spend at Hongqiao Market?"
-    a: "About 1.5 to 2 hours covers the pearl floors and a quick look around the rest. Allow longer if you plan to compare several stalls or have a necklace strung while you wait."
-  - q: "Do I need to bargain, and how do I pay?"
-    a: "Yes. The first price is an opening offer, and haggling is expected at almost every stall, often using a calculator. Alipay and WeChat Pay are the usual ways to pay, and both accept many foreign cards. Carry some cash as a backup."
-  - q: "What else is nearby?"
-    a: "The Temple of Heaven's east gate is directly across the road, so the two fit easily into one day. Qianmen Street and the Dashilar hutongs are a short ride west for food and an evening stroll."
+  - q: How do I get to Hongqiao Market by subway?
+    a: >-
+      Take Line 5 to Tiantandongmen Station (Temple of Heaven East Gate). The
+      market is a short walk away on Tiantan Donglu, opposite the temple's east
+      entrance. From Wangfujing, transfer to Line 5 at Dongdan (Line 1) or
+      Chongwenmen (Line 2).
+  - q: Which floor has the pearls?
+    a: >-
+      Pearls and jewellery are on the upper floors. The lower and middle floors
+      mostly sell bags, clothing, electronics, watches and souvenirs, so head
+      upstairs first if pearls are why you came.
+  - q: How long should I spend at Hongqiao Market?
+    a: >-
+      About 1.5 to 2 hours covers the pearl floors and a quick look around the
+      rest. Allow longer if you plan to compare several stalls or have a
+      necklace strung while you wait.
+  - q: 'Do I need to bargain, and how do I pay?'
+    a: >-
+      Yes. The first price is an opening offer, and haggling is expected at
+      almost every stall, often using a calculator. Alipay and WeChat Pay are
+      the usual ways to pay, and both accept many foreign cards. Carry some cash
+      as a backup.
+  - q: What else is nearby?
+    a: >-
+      The Temple of Heaven's east gate is directly across the road, so the two
+      fit easily into one day. Qianmen Street and the Dashilar hutongs are a
+      short ride west for food and an evening stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Across the road from the Temple of Heaven

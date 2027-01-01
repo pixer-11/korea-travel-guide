@@ -1,6 +1,9 @@
 ---
 title: 'AGRA BAZAAR: Travel Guide'
-description: AGRA BAZAAR is a small market listing at 8/63 Sewala Jat, Dhawlikar, in Rakabganj, Agra, open 10am to 8:30pm every day except Saturday, when it is closed.
+description: >-
+  AGRA BAZAAR is a small market listing at 8/63 Sewala Jat, Dhawlikar, in
+  Rakabganj, Agra, open 10am to 8:30pm every day except Saturday, when it is
+  closed.
 country: India
 region: Agra
 category: hidden-gem
@@ -8,10 +11,11 @@ pubDate: '2026-09-24T07:43:26.115Z'
 place:
   id: ChIJuUwkat13dDkRXuZwl85jH70
   name: AGRA BAZAAR
-  address: 8/63, Sewala Jat, Dhawlikar, Rakabganj, Agra, Uttar Pradesh 282003, India
+  address: '8/63, Sewala Jat, Dhawlikar, Rakabganj, Agra, Uttar Pradesh 282003, India'
   rating: 4
-  userRatingsTotal: 94
-  googleMapsUrl: https://maps.google.com/?cid=13627720736401581662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 96
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=13627720736401581662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 27.177512999999998
   lng: 78.0084024
@@ -26,22 +30,41 @@ place:
 tags:
   - agra
   - local market
-quickAnswer: AGRA BAZAAR is a small market listing at 8/63 Sewala Jat, Dhawlikar, in Rakabganj, Agra, open 10am to 8:30pm every day except Saturday, when it is closed. It fits best as a short stop on a non-Saturday afternoon between the Taj Mahal and Agra Fort sights. Get there on your own with the full address, not through a driver's recommendation.
+quickAnswer: >-
+  AGRA BAZAAR is a small market listing at 8/63 Sewala Jat, Dhawlikar, in
+  Rakabganj, Agra, open 10am to 8:30pm every day except Saturday, when it is
+  closed. It fits best as a short stop on a non-Saturday afternoon between the
+  Taj Mahal and Agra Fort sights. Get there on your own with the full address,
+  not through a driver's recommendation.
 faq:
   - q: What days is AGRA BAZAAR open?
-    a: It opens 10:00am to 8:30pm Sunday through Friday. It is closed on Saturday, which catches out visitors who expect a Sunday closure.
+    a: >-
+      It opens 10:00am to 8:30pm Sunday through Friday. It is closed on
+      Saturday, which catches out visitors who expect a Sunday closure.
   - q: Where exactly is AGRA BAZAAR?
-    a: At 8/63 Sewala Jat, Dhawlikar, Rakabganj, Agra 282003, in central Agra a short drive from Agra Fort. Drop a map pin on the full address, because 'Agra Bazaar' is easily confused with Sadar Bazaar or Kinari Bazaar.
+    a: >-
+      At 8/63 Sewala Jat, Dhawlikar, Rakabganj, Agra 282003, in central Agra a
+      short drive from Agra Fort. Drop a map pin on the full address, because
+      'Agra Bazaar' is easily confused with Sadar Bazaar or Kinari Bazaar.
   - q: How do I get there from the Taj Mahal?
-    a: Book an Uber or Ola to the exact address, or take an auto-rickshaw after agreeing the fare. Refuse any detours to other shops offered along the way.
+    a: >-
+      Book an Uber or Ola to the exact address, or take an auto-rickshaw after
+      agreeing the fare. Refuse any detours to other shops offered along the
+      way.
   - q: How long should I plan to spend?
-    a: Allow 30 to 60 minutes for browsing. It works well as an afternoon stop after the Taj Mahal or Agra Fort, and on Fridays, when the Taj is closed.
+    a: >-
+      Allow 30 to 60 minutes for browsing. It works well as an afternoon stop
+      after the Taj Mahal or Agra Fort, and on Fridays, when the Taj is closed.
   - q: Can I pay by card?
-    a: UPI QR payments are the norm in Agra, and foreign cards are less reliable at smaller outlets. Carry some rupees as backup and ask for a bill for larger purchases.
+    a: >-
+      UPI QR payments are the norm in Agra, and foreign cards are less reliable
+      at smaller outlets. Carry some rupees as backup and ask for a bill for
+      larger purchases.
 aiGenerated: true
 draft: true
 photoless: true
 heldReason: generic-topic
+updatedDate: '2027-01-01'
 ---
 
 ## Rakabganj, not the Taj Ganj strip

@@ -1,6 +1,11 @@
 ---
 title: 'Ocean Prime: Where to Eat in New York (4.6★)'
-description: Ocean Prime on West 52nd Street is a polished steak-and-seafood dining room a few steps from Sixth Avenue, best tackled at lunch on a weekday between 11:30am and noon when the room is nearly empty, or on a weekend after 4pm before the 5–9pm dinner rush hits. 4.6★ (2,657 reviews). What visitors say, hours, and tips.
+description: >-
+  Ocean Prime on West 52nd Street is a polished steak-and-seafood dining room a
+  few steps from Sixth Avenue, best tackled at lunch on a weekday between
+  11:30am and noon when the room is nearly empty, or on a weekend after 4pm
+  before the 5–9pm dinner rush hits. 4.6★ (2,735 reviews). What visitors say,
+  hours, and tips.
 country: United States
 region: New York
 category: restaurant
@@ -8,10 +13,11 @@ pubDate: '2026-08-06T10:05:23.193Z'
 place:
   id: ChIJE8UCHflYwokRYNnt69kYmrQ
   name: Ocean Prime
-  address: 123 W 52nd St, New York, NY 10019, USA
+  address: '123 W 52nd St, New York, NY 10019, USA'
   rating: 4.6
-  userRatingsTotal: 2657
-  googleMapsUrl: https://maps.google.com/?cid=13013741397485672800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 2735
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=13013741397485672800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.761729599999995
   lng: -73.9806295
@@ -43,26 +49,47 @@ place:
 tags:
   - new york
   - seafood
-quickAnswer: Ocean Prime on West 52nd Street is a polished steak-and-seafood dining room a few steps from Sixth Avenue, best tackled at lunch on a weekday between 11:30am and noon when the room is nearly empty, or on a weekend after 4pm before the 5–9pm dinner rush hits. It's a splurge (think prime steaks, chilled shellfish towers, and a deep wine list), so book ahead, especially for Friday and Saturday dinner.
+quickAnswer: >-
+  Ocean Prime on West 52nd Street is a polished steak-and-seafood dining room a
+  few steps from Sixth Avenue, best tackled at lunch on a weekday between
+  11:30am and noon when the room is nearly empty, or on a weekend after 4pm
+  before the 5–9pm dinner rush hits. It's a splurge (think prime steaks, chilled
+  shellfish towers, and a deep wine list), so book ahead, especially for Friday
+  and Saturday dinner.
 faq:
   - q: Do I need a reservation at Ocean Prime?
-    a: Not strictly, but it's strongly recommended, especially for weekend dinner between 5–9pm when the room is busiest. Weekday lunch is far easier to walk into.
+    a: >-
+      Not strictly, but it's strongly recommended, especially for weekend dinner
+      between 5–9pm when the room is busiest. Weekday lunch is far easier to
+      walk into.
   - q: What's the quietest time to visit?
-    a: Weekdays between 11:30am and noon, right after the 11:30am opening, is the calmest window. On weekends, going right at the 4pm opening beats the 5–9pm rush.
+    a: >-
+      Weekdays between 11:30am and noon, right after the 11:30am opening, is the
+      calmest window. On weekends, going right at the 4pm opening beats the
+      5–9pm rush.
   - q: How do I get there by subway?
-    a: Take the B, D or E train to Seventh Avenue at 53rd Street. The 1 train at 50th Street and the N/Q/R/W at 49th Street are also close, roughly five to six minutes on foot.
+    a: >-
+      Take the B, D or E train to Seventh Avenue at 53rd Street. The 1 train at
+      50th Street and the N/Q/R/W at 49th Street are also close, roughly five to
+      six minutes on foot.
   - q: Is it expensive?
-    a: Yes, it's an upscale steak-and-seafood restaurant with prices to match (think premium cuts, raw bar towers, and a deep wine list), so budget for a special-occasion price point rather than a casual meal.
+    a: >-
+      Yes, it's an upscale steak-and-seafood restaurant with prices to match
+      (think premium cuts, raw bar towers, and a deep wine list), so budget for
+      a special-occasion price point rather than a casual meal.
   - q: What are the hours?
-    a: Monday–Friday it's open 11:30am–10pm for lunch and dinner. Saturday it's dinner-only, 4pm–10pm, and Sunday 4pm–9pm.
+    a: >-
+      Monday–Friday it's open 11:30am–10pm for lunch and dinner. Saturday it's
+      dinner-only, 4pm–10pm, and Sunday 4pm–9pm.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/6107770_vRoi8vSKY3ltKTvoUmtbpm0dF-V5op9AyjtTwlOSp2o.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/6107770_vRoi8vSKY3ltKTvoUmtbpm0dF-V5op9AyjtTwlOSp2o.jpg
   credit: 'Photo: Foursquare user content (Ocean Prime)'
   license: foursquare
-  source: https://foursquare.com/v/562041b9498ebb1ccc62f046
+  source: 'https://foursquare.com/v/562041b9498ebb1ccc62f046'
   focus:
     x: 45
     'y': 70

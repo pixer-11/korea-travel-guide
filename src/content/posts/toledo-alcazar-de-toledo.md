@@ -1,6 +1,9 @@
 ---
 title: 'Alcázar de Toledo: Travel Guide (4.6★)'
-description: The Alcázar de Toledo sits on the highest point of Toledo's old town, a squared granite fortress that now holds the Museo del Ejército (Army Museum). 4.6★ (40,588 reviews). What visitors say, hours, and tips.
+description: >-
+  The Alcázar de Toledo sits on the highest point of Toledo's old town, a
+  squared granite fortress that now holds the Museo del Ejército (Army Museum).
+  4.6★ (40,698 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Toledo
 category: attraction
@@ -25,7 +28,7 @@ place:
   name: Alcázar de Toledo
   address: 'C. de la Union, s/n, 45001 Toledo, Spain'
   rating: 4.6
-  userRatingsTotal: 40588
+  userRatingsTotal: 40698
   googleMapsUrl: >-
     https://maps.google.com/?cid=14256497543804968032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -59,21 +62,43 @@ place:
 tags:
   - toledo
   - museum
-quickAnswer: The Alcázar de Toledo sits on the highest point of Toledo's old town, a squared granite fortress that now holds the Museo del Ejército (Army Museum). It's normally open Tuesday to Sunday from 10am to 5pm, closed Mondays, and gets busiest on weekends between 11am and 5pm, so an opening-time visit works best. Budget two to three hours for the museum collections, bearing in mind that the Restoration of the Monarchy and 20th-century galleries are closed for renovation.
+quickAnswer: >-
+  The Alcázar de Toledo sits on the highest point of Toledo's old town, a
+  squared granite fortress that now holds the Museo del Ejército (Army Museum).
+  It's normally open Tuesday to Sunday from 10am to 5pm, closed Mondays, and
+  gets busiest on weekends between 11am and 5pm, so an opening-time visit works
+  best. Budget two to three hours for the museum collections, bearing in mind
+  that the Restoration of the Monarchy and 20th-century galleries are closed for
+  renovation.
 faq:
   - q: What are the Alcázar de Toledo's opening hours?
-    a: Regular hours are Tuesday to Sunday from 10am to 5pm. Last admission is at 4:30pm, and staff begin clearing the galleries at 4:45pm. The museum normally closes on Mondays and closes each year on 1 and 6 January, 1 May and 24, 25 and 31 December. Check the official website for exceptional Monday openings.
+    a: >-
+      Regular hours are Tuesday to Sunday from 10am to 5pm. Last admission is at
+      4:30pm, and staff begin clearing the galleries at 4:45pm. The museum
+      normally closes on Mondays and closes each year on 1 and 6 January, 1 May
+      and 24, 25 and 31 December. Check the official website for exceptional
+      Monday openings.
   - q: How do I get to the Alcázar from central Toledo?
-    a: It's a 10-minute uphill walk from Plaza de Zocodover, the city's main square. From Toledo train station it's about 20 minutes on foot, uphill the whole way, or a short taxi ride.
+    a: >-
+      It's a 10-minute uphill walk from Plaza de Zocodover, the city's main
+      square. From Toledo train station it's about 20 minutes on foot, uphill
+      the whole way, or a short taxi ride.
   - q: How long should I plan to spend inside?
-    a: Two to three hours covers the main galleries that are open. If you're short on time, a focused visit of about an hour hits the highlights.
+    a: >-
+      Two to three hours covers the main galleries that are open. If you're
+      short on time, a focused visit of about an hour hits the highlights.
   - q: When should I go to avoid crowds?
-    a: Avoid weekends between 11am and 5pm, when tour groups and day-trippers from Madrid cluster here. A weekday visit, or arriving right at 10am opening, is calmer.
+    a: >-
+      Avoid weekends between 11am and 5pm, when tour groups and day-trippers
+      from Madrid cluster here. A weekday visit, or arriving right at 10am
+      opening, is calmer.
   - q: Is it worth booking tickets in advance?
-    a: Yes, given how popular the site is year-round. Booking a timed ticket online saves queueing at the door, particularly on weekends.
+    a: >-
+      Yes, given how popular the site is year-round. Booking a timed ticket
+      online saves queueing at the door, particularly on weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 You see the Alcázar long before you reach it: a square-cut block of pale stone on the city's highest ridge, visible from the train station, from the bridges, from almost anywhere in the Tagus valley below. Toledo was built around this hill by the Romans, and every power that followed, Visigoths, Moors, Castilian kings, put a fortress here. What stands now is largely a 16th-century rebuild ordered by Charles V, though the walls have been patched and rebuilt again since, most extensively after the building was gutted in 1936.

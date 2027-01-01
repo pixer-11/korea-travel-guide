@@ -31,7 +31,7 @@ place:
     Varsak Mahallesi Düden Şelalesi Parkı içi, Şelale, 07210 Kepez/Antalya,
     Türkiye
   rating: 4.6
-  userRatingsTotal: 40323
+  userRatingsTotal: 40509
   googleMapsUrl: >-
     https://maps.google.com/?cid=8266197457979484040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -57,17 +57,33 @@ quickAnswer: >-
   car or taxi for the day.
 faq:
   - q: How do I get to Duden Waterfalls from central Antalya?
-    a: Taxi or rental car takes about 20–30 minutes to the Upper Duden Falls in Kepez's Düden Şelalesi Parkı. Public buses run toward Kepez/Varsak but usually require a transfer, so most visitors use a taxi or a half-day organized tour.
+    a: >-
+      Taxi or rental car takes about 20–30 minutes to the Upper Duden Falls in
+      Kepez's Düden Şelalesi Parkı. Public buses run toward Kepez/Varsak but
+      usually require a transfer, so most visitors use a taxi or a half-day
+      organized tour.
   - q: How much time should I budget?
-    a: About 1 to 1.5 hours covers the park loop, the cave walkway behind the falls, and a tea break. Add extra time if you also plan to visit the separate Lower Duden Falls near the coast.
+    a: >-
+      About 1 to 1.5 hours covers the park loop, the cave walkway behind the
+      falls, and a tea break. Add extra time if you also plan to visit the
+      separate Lower Duden Falls near the coast.
   - q: Is this the same as the waterfall that drops into the sea?
-    a: No, that's the Lower Duden Falls near Lara Beach, a coastal cliff cascade. This guide covers the Upper Duden Falls, set in a park with a cave you can walk into behind the cascade.
+    a: >-
+      No, that's the Lower Duden Falls near Lara Beach, a coastal cliff cascade.
+      This guide covers the Upper Duden Falls, set in a park with a cave you can
+      walk into behind the cascade.
   - q: What's the best time of year and day to visit?
-    a: Spring (April–May) has the strongest water flow and mild weather. Visit early morning or close to closing time on a weekday to avoid the tour-bus crowds that peak at midday in summer.
+    a: >-
+      Spring (April–May) has the strongest water flow and mild weather. Visit
+      early morning or close to closing time on a weekday to avoid the tour-bus
+      crowds that peak at midday in summer.
   - q: Is the site accessible and family-friendly?
-    a: Yes, the park has paved paths and benches suitable for most fitness levels, though the walkway near the cave gets damp and slightly slippery, so sturdy shoes are recommended, especially with children.
+    a: >-
+      Yes, the park has paved paths and benches suitable for most fitness
+      levels, though the walkway near the cave gets damp and slightly slippery,
+      so sturdy shoes are recommended, especially with children.
 aiGenerated: true
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

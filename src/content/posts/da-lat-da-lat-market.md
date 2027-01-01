@@ -1,50 +1,75 @@
 ---
-title: "Da Lat Market: Travel Guide (4.5★)"
-description: Da Lat Market (Chợ Đà Lạt) sits at 24 Nguyễn Thị Minh Khai in central Da Lat's Xuân Hương ward, a short walk uphill from Xuan Huong Lake. 4.5★ (1,697 reviews). What visitors say, hours, and tips.
-country: "Vietnam"
-region: "Da Lat"
-category: "hidden-gem"
-pubDate: "2026-09-24T07:39:53.725Z"
+title: 'Da Lat Market: Travel Guide (4.5★)'
+description: >-
+  Da Lat Market (Chợ Đà Lạt) sits at 24 Nguyễn Thị Minh Khai in central Da Lat's
+  Xuân Hương ward, a short walk uphill from Xuan Huong Lake. 4.5★ (1,916
+  reviews). What visitors say, hours, and tips.
+country: Vietnam
+region: Da Lat
+category: hidden-gem
+pubDate: '2026-09-24T07:39:53.725Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/9/90/Dalat_market%2C_Vietnam.jpg"
-  credit: "Photo: Roy Kim / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Dalat_market,_Vietnam.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/9/90/Dalat_market%2C_Vietnam.jpg
+  credit: 'Photo: Roy Kim / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Dalat_market,_Vietnam.jpg'
   focus:
     x: 20
-    y: 25
+    'y': 25
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/7/74/Da_Lat_Market_10.jpg"
-    credit: "Photo: Diane Selwyn / Wikimedia Commons (Public domain)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Da_Lat_Market_10.jpg"
+  - url: 'https://upload.wikimedia.org/wikipedia/commons/7/74/Da_Lat_Market_10.jpg'
+    credit: 'Photo: Diane Selwyn / Wikimedia Commons (Public domain)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Da_Lat_Market_10.jpg'
 place:
-  id: "ChIJERJoQwATcTERR_bBPr8wkUY"
-  name: "Da Lat Market"
-  address: "chợ Đà Lạt, 24 Đường Nguyễn Thị Minh Khai, Xuân Hương - Đà Lạt, Lâm Đồng 02633, Vietnam"
+  id: ChIJERJoQwATcTERR_bBPr8wkUY
+  name: Da Lat Market
+  address: >-
+    chợ Đà Lạt, 24 Đường Nguyễn Thị Minh Khai, Xuân Hương - Đà Lạt, Lâm Đồng
+    02633, Vietnam
   rating: 4.5
-  userRatingsTotal: 1697
-  googleMapsUrl: "https://maps.google.com/?cid=5084899052227786311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1916
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5084899052227786311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 11.943022599999999
   lng: 108.4368778
 tags:
-  - "da lat"
-  - "local market"
-quickAnswer: Da Lat Market (Chợ Đà Lạt) sits at 24 Nguyễn Thị Minh Khai in central Da Lat's Xuân Hương ward, a short walk uphill from Xuan Huong Lake. Come in daylight for dried fruit, artichoke tea and highland produce, then come back after dark when the street stalls out front fire up grilled rice paper and hot soy milk. Check opening hours before you go.
+  - da lat
+  - local market
+quickAnswer: >-
+  Da Lat Market (Chợ Đà Lạt) sits at 24 Nguyễn Thị Minh Khai in central Da Lat's
+  Xuân Hương ward, a short walk uphill from Xuan Huong Lake. Come in daylight
+  for dried fruit, artichoke tea and highland produce, then come back after dark
+  when the street stalls out front fire up grilled rice paper and hot soy milk.
+  Check opening hours before you go.
 faq:
-  - q: "Where exactly is Da Lat Market?"
-    a: "At 24 Nguyễn Thị Minh Khai, Xuân Hương ward, in central Da Lat. It's a few minutes' walk from Xuan Huong Lake and right beside Hoa Binh Square."
-  - q: "Should I go during the day or at night?"
-    a: "Both, if you can. Daytime is better for shopping in the indoor hall for dried fruit, tea and produce. Evening is when the street food and clothing stalls set up on the steps and roads out front."
-  - q: "What should I eat at the night market?"
-    a: "Bánh tráng nướng (grilled rice paper) and a cup of hot sữa đậu nành (soy milk) are the classic pair. Grilled skewers and charcoal-roasted sweet potatoes are also common."
-  - q: "How long should I spend there?"
-    a: "Around an hour covers the indoor hall. Add another hour in the evening if you plan to eat at the street stalls."
-  - q: "What souvenirs are worth buying?"
-    a: "Artichoke tea, candied fruit (mứt), dried persimmons, strawberry jam and local Lâm Đồng coffee all pack well and are Da Lat specialities."
+  - q: Where exactly is Da Lat Market?
+    a: >-
+      At 24 Nguyễn Thị Minh Khai, Xuân Hương ward, in central Da Lat. It's a few
+      minutes' walk from Xuan Huong Lake and right beside Hoa Binh Square.
+  - q: Should I go during the day or at night?
+    a: >-
+      Both, if you can. Daytime is better for shopping in the indoor hall for
+      dried fruit, tea and produce. Evening is when the street food and clothing
+      stalls set up on the steps and roads out front.
+  - q: What should I eat at the night market?
+    a: >-
+      Bánh tráng nướng (grilled rice paper) and a cup of hot sữa đậu nành (soy
+      milk) are the classic pair. Grilled skewers and charcoal-roasted sweet
+      potatoes are also common.
+  - q: How long should I spend there?
+    a: >-
+      Around an hour covers the indoor hall. Add another hour in the evening if
+      you plan to eat at the street stalls.
+  - q: What souvenirs are worth buying?
+    a: >-
+      Artichoke tea, candied fruit (mứt), dried persimmons, strawberry jam and
+      local Lâm Đồng coffee all pack well and are Da Lat specialities.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A market built for cold nights

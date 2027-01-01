@@ -1,44 +1,51 @@
 ---
-title: "Gangneung Jungang Market: Travel Guide (4.0★)"
-description: Gangneung Jungang Market is downtown Gangneung's main traditional market, at 21 Geumseong-ro, about a 20-minute walk from Gangneung KTX Station. 4.0★ (17,099 reviews). What visitors say, hours, and tips.
-country: "South Korea"
-region: "Gangneung"
-category: "hidden-gem"
-pubDate: "2026-09-24T07:45:44.137Z"
+title: 'Gangneung Jungang Market: Travel Guide (4.0★)'
+description: >-
+  Gangneung Jungang Market is downtown Gangneung's main traditional market, at
+  21 Geumseong-ro, about a 20-minute walk from Gangneung KTX Station. 4.0★
+  (17,197 reviews). What visitors say, hours, and tips.
+country: South Korea
+region: Gangneung
+category: hidden-gem
+pubDate: '2026-09-24T07:45:44.137Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Gangneung_Jungang_Market_01.jpg/1920px-Gangneung_Jungang_Market_01.jpg"
-  credit: "Photo: Grapesurgeon / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Gangneung_Jungang_Market_01.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Gangneung_Jungang_Market_01.jpg/1920px-Gangneung_Jungang_Market_01.jpg
+  credit: 'Photo: Grapesurgeon / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Gangneung_Jungang_Market_01.jpg'
   focus:
     x: 50
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/2/20/Gangneung_Jungang_Market_20220501_003.jpg"
-    credit: "Photo: Mobius6 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Gangneung_Jungang_Market_20220501_003.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/2/20/Gangneung_Jungang_Market_20220501_003.jpg
+    credit: 'Photo: Mobius6 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Gangneung_Jungang_Market_20220501_003.jpg
 place:
-  id: "ChIJ5-y4g_vlYTURGd4LueRcB1E"
-  name: "Gangneung Jungang Market"
-  address: "21 Geumseong-ro, Gangneung, Gangwon-do, South Korea"
+  id: ChIJ5-y4g_vlYTURGd4LueRcB1E
+  name: Gangneung Jungang Market
+  address: '21 Geumseong-ro, Gangneung, Gangwon-do, South Korea'
   rating: 4
-  userRatingsTotal: 17099
-  googleMapsUrl: "https://maps.google.com/?cid=5838737579335999001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 17197
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5838737579335999001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.7539884
   lng: 128.8986105
-  phone: "+82 33-648-2285"
+  phone: +82 33-648-2285
   openingHours:
-    - "Monday: 8:00 AM – 7:00 PM"
-    - "Tuesday: 8:00 AM – 7:00 PM"
-    - "Wednesday: 8:00 AM – 7:00 PM"
-    - "Thursday: 8:00 AM – 7:00 PM"
-    - "Friday: 8:00 AM – 7:00 PM"
-    - "Saturday: 8:00 AM – 7:00 PM"
-    - "Sunday: 8:00 AM – 7:00 PM"
+    - 'Monday: 8:00 AM – 7:00 PM'
+    - 'Tuesday: 8:00 AM – 7:00 PM'
+    - 'Wednesday: 8:00 AM – 7:00 PM'
+    - 'Thursday: 8:00 AM – 7:00 PM'
+    - 'Friday: 8:00 AM – 7:00 PM'
+    - 'Saturday: 8:00 AM – 7:00 PM'
+    - 'Sunday: 8:00 AM – 7:00 PM'
   busyness:
-    updated: 2026-09-24
+    updated: 2026-09-24T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 9
@@ -55,24 +62,42 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_453142635265754c346447525554596c765f6734792d354a496843"
+    venueId: ven_453142635265754c346447525554596c765f6734792d354a496843
 tags:
-  - "gangneung"
-  - "local market"
-quickAnswer: "Gangneung Jungang Market is downtown Gangneung's main traditional market, at 21 Geumseong-ro, about a 20-minute walk from Gangneung KTX Station. It's open daily from 8am to 7pm. Go between 8am and 11am on weekdays, or 8am and 10am on weekends, because weekends are packed from 11am to 7pm."
+  - gangneung
+  - local market
+quickAnswer: >-
+  Gangneung Jungang Market is downtown Gangneung's main traditional market, at
+  21 Geumseong-ro, about a 20-minute walk from Gangneung KTX Station. It's open
+  daily from 8am to 7pm. Go between 8am and 11am on weekdays, or 8am and 10am on
+  weekends, because weekends are packed from 11am to 7pm.
 faq:
-  - q: "When is the quietest time to visit Gangneung Jungang Market?"
-    a: "On weekdays, go between 8am and 11am. On weekends, go between 8am and 10am. Avoid weekends between 11am and 7pm, when it's busiest."
-  - q: "What are the opening hours?"
-    a: "The market is open every day from 8am to 7pm. Individual stalls set their own hours, and some close before 7pm."
-  - q: "How do I get there from Gangneung Station?"
-    a: "The market is about 1.5km from Gangneung KTX Station, at 21 Geumseong-ro. That's roughly a 20-minute walk. You can also take a short taxi ride or a local bus heading downtown."
-  - q: "What should I eat there?"
-    a: "Dakgangjeong (sweet-spicy glazed fried chicken) is the signature takeaway. Also try ojingeo sundae (stuffed squid), gamja-jeon (potato pancake), hotteok and fresh raw fish from the seafood section."
-  - q: "What else is nearby?"
-    a: "Seongnam Market and Wolhwa Street are right next to the market. Gangneung Daedohobu Gwana is a short walk away. Gyeongpo Beach and Anmok Coffee Street are a taxi ride east."
+  - q: When is the quietest time to visit Gangneung Jungang Market?
+    a: >-
+      On weekdays, go between 8am and 11am. On weekends, go between 8am and
+      10am. Avoid weekends between 11am and 7pm, when it's busiest.
+  - q: What are the opening hours?
+    a: >-
+      The market is open every day from 8am to 7pm. Individual stalls set their
+      own hours, and some close before 7pm.
+  - q: How do I get there from Gangneung Station?
+    a: >-
+      The market is about 1.5km from Gangneung KTX Station, at 21 Geumseong-ro.
+      That's roughly a 20-minute walk. You can also take a short taxi ride or a
+      local bus heading downtown.
+  - q: What should I eat there?
+    a: >-
+      Dakgangjeong (sweet-spicy glazed fried chicken) is the signature takeaway.
+      Also try ojingeo sundae (stuffed squid), gamja-jeon (potato pancake),
+      hotteok and fresh raw fish from the seafood section.
+  - q: What else is nearby?
+    a: >-
+      Seongnam Market and Wolhwa Street are right next to the market. Gangneung
+      Daedohobu Gwana is a short walk away. Gyeongpo Beach and Anmok Coffee
+      Street are a taxi ride east.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A market that eats its way through Gangwon

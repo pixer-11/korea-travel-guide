@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chiayi-southern-branch-of-the-national-palace-museum
-srcHash: '5fc909b9fa4f'
+srcHash: '907bbf4e1b23'
 title: 'Sede Sur del Museo del Palacio Nacional: guía de viaje de Chiayi'
-description: 'La Sede Sur del Museo del Palacio Nacional se encuentra en la ciudad de Taibao, condado de Chiayi, a unos 15 minutos en coche o en el transporte gratuito desde la Estación de Alta Velocidad de Chiayi. 4.3★ (42.371 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'La Sede Sur del Museo del Palacio Nacional se encuentra en la ciudad de Taibao, condado de Chiayi, a unos 15 minutos en coche o en el transporte gratuito desde la Estación de Alta Velocidad de Chiayi. 4.3★ (42.622 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Sede Sur del Museo del Palacio Nacional se encuentra en la ciudad de Taibao, condado de Chiayi, a unos 15 minutos en coche o en el transporte gratuito desde la Estación de Alta Velocidad de Chiayi. Abre de martes a domingo (cerrado los lunes), con horario ampliado de 9:00 a 18:00 los fines de semana. La mayor afluencia de público los fines de semana se concentra entre las 11:00 y las 18:00, así que conviene llegar justo a la apertura para disfrutar de las salas con menos gente. La Col de Jadeíta, la pieza más conocida de la colección de Taipéi, se exhibe aquí del 8 de diciembre de 2026 al 7 de marzo de 2027.
 faq:
   - q: ¿Cómo llego a la Sede Sur del Museo del Palacio Nacional desde la Estación de Alta Velocidad de Chiayi?

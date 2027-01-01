@@ -1,6 +1,10 @@
 ---
 title: 'Conservatory Garden: New York Travel Guide (4.8★)'
-description: Enter Central Park at 5th Avenue and 105th Street through the wrought-iron Vanderbilt Gate and you're in the Conservatory Garden, a six-acre formal garden split into Italian, French, and English sections, open from 8am. 4.8★ (2,964 reviews). What visitors say, hours, and tips.
+description: >-
+  Enter Central Park at 5th Avenue and 105th Street through the wrought-iron
+  Vanderbilt Gate and you're in the Conservatory Garden, a six-acre formal
+  garden split into Italian, French, and English sections, open from 8am. 4.8★
+  (2,999 reviews). What visitors say, hours, and tips.
 country: United States
 region: New York
 category: attraction
@@ -15,10 +19,11 @@ gallery: []
 place:
   id: ChIJh70nPBz2wokR7EWPEdNPP9s
   name: Conservatory Garden
-  address: 1233 5th Ave, New York, NY 10029, USA
+  address: '1233 5th Ave, New York, NY 10029, USA'
   rating: 4.8
-  userRatingsTotal: 2964
-  googleMapsUrl: https://maps.google.com/?cid=15798433785790285292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 2999
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15798433785790285292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.793692799999995
   lng: -73.9524588
@@ -37,25 +42,49 @@ place:
       - 16
     venueId: ven_733950504e644550574537526b6f77327a42506e3037684a496843
   phone: +1 212-310-6600
-  hoursOmitted: Closing times change with the season, see the guide
+  hoursOmitted: 'Closing times change with the season, see the guide'
 tags:
   - new york
   - park
-quickAnswer: Enter Central Park at 5th Avenue and 105th Street through the wrought-iron Vanderbilt Gate and you're in the Conservatory Garden, a six-acre formal garden split into Italian, French, and English sections, open from 8am. It closes at 5pm from November to February, 6pm in March and October, 7pm in April and September, 8pm from 1 May to 14 August and 7:30pm from 15 to 31 August. It's one of the calmest corners of the park. Crowd forecasts put the quietest stretch at 2pm–4pm on weekdays and 1pm–3pm on weekends, so aim for an early-afternoon visit rather than a summer weekend morning. Give it 45 minutes to an hour, longer if you linger by the fountains.
+quickAnswer: >-
+  Enter Central Park at 5th Avenue and 105th Street through the wrought-iron
+  Vanderbilt Gate and you're in the Conservatory Garden, a six-acre formal
+  garden split into Italian, French, and English sections, open from 8am. It
+  closes at 5pm from November to February, 6pm in March and October, 7pm in
+  April and September, 8pm from 1 May to 14 August and 7:30pm from 15 to 31
+  August. It's one of the calmest corners of the park. Crowd forecasts put the
+  quietest stretch at 2pm–4pm on weekdays and 1pm–3pm on weekends, so aim for an
+  early-afternoon visit rather than a summer weekend morning. Give it 45 minutes
+  to an hour, longer if you linger by the fountains.
 faq:
   - q: How do I get to the Conservatory Garden?
-    a: Enter Central Park at 5th Avenue and 105th Street through the Vanderbilt Gate. By subway, take the 6 train to 103rd Street (walk north) or the 2/3 to Central Park North–110th Street.
+    a: >-
+      Enter Central Park at 5th Avenue and 105th Street through the Vanderbilt
+      Gate. By subway, take the 6 train to 103rd Street (walk north) or the 2/3
+      to Central Park North–110th Street.
   - q: Is there an admission fee?
-    a: No, entry is free. The garden opens daily at 8am and keeps shorter hours than the rest of Central Park. It closes at 5pm from November to February, 6pm in March and October, 7pm in April and September, 8pm from 1 May to 14 August and 7:30pm from 15 to 31 August.
+    a: >-
+      No, entry is free. The garden opens daily at 8am and keeps shorter hours
+      than the rest of Central Park. It closes at 5pm from November to February,
+      6pm in March and October, 7pm in April and September, 8pm from 1 May to 14
+      August and 7:30pm from 15 to 31 August.
   - q: When is the quietest time to visit?
-    a: On weekdays it's calmest from 2pm to 4pm, and on weekends from 1pm to 3pm. Avoid Saturday and Sunday mornings if you want it peaceful.
+    a: >-
+      On weekdays it's calmest from 2pm to 4pm, and on weekends from 1pm to 3pm.
+      Avoid Saturday and Sunday mornings if you want it peaceful.
   - q: How long should I spend there?
-    a: Most visitors spend 45 minutes to an hour walking through all three garden sections — Italian, French, and English. Add extra time if you plan to sit by the fountains or lily pond.
+    a: >-
+      Most visitors spend 45 minutes to an hour walking through all three garden
+      sections — Italian, French, and English. Add extra time if you plan to sit
+      by the fountains or lily pond.
   - q: What's nearby worth combining with a visit?
-    a: The Conservatory Water (model boat pond) and the North Woods are both a walk away within Central Park, and the Museum of the City of New York and El Museo del Barrio sit just across 5th Avenue.
+    a: >-
+      The Conservatory Water (model boat pond) and the North Woods are both a
+      walk away within Central Park, and the Museum of the City of New York and
+      El Museo del Barrio sit just across 5th Avenue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

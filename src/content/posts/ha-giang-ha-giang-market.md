@@ -1,6 +1,9 @@
 ---
 title: 'Hà Giang Market: Ha Giang Travel Guide (4.1★)'
-description: Hà Giang Market is the daily town market on Trần Phú street in Hà Giang city, the northern Vietnam town where most riders start the Hà Giang Loop. 4.1★ (965 reviews). What visitors say, hours, and tips.
+description: >-
+  Hà Giang Market is the daily town market on Trần Phú street in Hà Giang city,
+  the northern Vietnam town where most riders start the Hà Giang Loop. 4.1★ (965
+  reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ha Giang
 category: hidden-gem
@@ -11,7 +14,7 @@ place:
   name: Hà Giang Market
   address: 'RXJP+XFV, Đ. Trần Phú, P, Hà Giang 2, Tuyên Quang, Vietnam'
   rating: 4.1
-  userRatingsTotal: 965
+  userRatingsTotal: 975
   googleMapsUrl: >-
     https://maps.google.com/?cid=3353107366089881814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -42,7 +45,7 @@ place:
       - 17
       - 18
     venueId: ven_344369684b575349696e315259447a34566a52697565704a496843
-  phone: '+84 934 625 968'
+  phone: +84 934 625 968
 tags:
   - ha giang
   - local market
@@ -79,7 +82,7 @@ faq:
       souvenirs, but not for food. Nobody expects a tip.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-24'
+updatedDate: '2027-01-01'
 ---
 
 ## Before the Loop, there's the market

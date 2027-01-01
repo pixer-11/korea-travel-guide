@@ -1,6 +1,9 @@
 ---
 title: 'Africam Safari: Puebla Travel Guide (4.6★)'
-description: Africam Safari, on the Valsequillo road at Km 16.5 south of Puebla city, is a drive-through wildlife park with more than 450 species. 4.6★ (43,999 reviews). What visitors say, hours, and tips.
+description: >-
+  Africam Safari, on the Valsequillo road at Km 16.5 south of Puebla city, is a
+  drive-through wildlife park with more than 450 species. 4.6★ (44,366 reviews).
+  What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: hidden-gem
@@ -27,7 +30,7 @@ place:
     Carretera al Oasis 17302-22, Oasis, Blvd. Capitán Carlos Camacho Espíritu Km
     16.5, Oasis, 72960 Heroica Puebla de Zaragoza, Pue., Mexico
   rating: 4.6
-  userRatingsTotal: 43999
+  userRatingsTotal: 44366
   googleMapsUrl: >-
     https://maps.google.com/?cid=10963535148530031071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -45,21 +48,45 @@ place:
 tags:
   - puebla
   - hidden gem
-quickAnswer: Africam Safari, on the Valsequillo road at Km 16.5 south of Puebla city, is a drive-through wildlife park with more than 450 species. You can tour it in your own car or on the park's bus, but convertibles and soft-top cars are not allowed. It opens at 10am Monday to Friday and at 9am at weekends, and closes at 5pm every day, so plan on arriving at opening and staying three to five hours.
+quickAnswer: >-
+  Africam Safari, on the Valsequillo road at Km 16.5 south of Puebla city, is a
+  drive-through wildlife park with more than 450 species. You can tour it in
+  your own car or on the park's bus, but convertibles and soft-top cars are not
+  allowed. It opens at 10am Monday to Friday and at 9am at weekends, and closes
+  at 5pm every day, so plan on arriving at opening and staying three to five
+  hours.
 faq:
   - q: Can I drive my own car through Africam Safari?
-    a: Yes. You can drive the safari route in your own vehicle or take the park's tour bus. Convertibles, soft-top vehicles and motorcycles are not allowed, and cars must have intact windows and working doors. Animals may come up to cars and touch them, so if you are driving a rental, check its terms on wildlife damage first.
+    a: >-
+      Yes. You can drive the safari route in your own vehicle or take the park's
+      tour bus. Convertibles, soft-top vehicles and motorcycles are not allowed,
+      and cars must have intact windows and working doors. Animals may come up
+      to cars and touch them, so if you are driving a rental, check its terms on
+      wildlife damage first.
   - q: What are Africam Safari's opening hours?
-    a: It opens at 10am Monday to Friday and at 9am on Saturday and Sunday, and closes at 5pm every day. Get there at opening so you have time for both the drive and the walking section.
+    a: >-
+      It opens at 10am Monday to Friday and at 9am on Saturday and Sunday, and
+      closes at 5pm every day. Get there at opening so you have time for both
+      the drive and the walking section.
   - q: How long should I plan to spend there?
-    a: Plan on three to five hours for the drive-through and the walking area together. Families with children often stay from opening until closing at weekends.
+    a: >-
+      Plan on three to five hours for the drive-through and the walking area
+      together. Families with children often stay from opening until closing at
+      weekends.
   - q: How do I get to Africam Safari from Puebla?
-    a: The park is about 16.5 km south of central Puebla on Boulevard Capitán Carlos Camacho Espíritu, the road toward the Valsequillo reservoir. Drive or take an Uber or DiDi, and plan how you will get back to the city. Check the official site for any transport packages from Puebla or Mexico City.
+    a: >-
+      The park is about 16.5 km south of central Puebla on Boulevard Capitán
+      Carlos Camacho Espíritu, the road toward the Valsequillo reservoir. Drive
+      or take an Uber or DiDi, and plan how you will get back to the city. Check
+      the official site for any transport packages from Puebla or Mexico City.
   - q: What else can I see nearby?
-    a: Puebla's historic centre, with the Zócalo and the cathedral, is a UNESCO World Heritage Site and makes a good evening after a morning at the park. Cholula's great pyramid is an easy trip from the city.
+    a: >-
+      Puebla's historic centre, with the Zócalo and the cathedral, is a UNESCO
+      World Heritage Site and makes a good evening after a morning at the park.
+      Cholula's great pyramid is an easy trip from the city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 A zebra stands in the lane, and nobody moves until it does. That one rule runs the whole of Africam Safari. You are the visitor in a fenced savanna on the edge of Puebla, and the animals have right of way. More than 450 species live across the reserve, and you see most of them through a windscreen or a bus window rather than over a moat.

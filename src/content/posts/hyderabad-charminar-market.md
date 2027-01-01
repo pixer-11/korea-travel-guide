@@ -1,44 +1,53 @@
 ---
-title: "CHARMINAR MARKET: Hyderabad Travel Guide (4.2★)"
-description: CHARMINAR MARKET is a small market on Charminar Kaman Rd in Laad Bazar, the bangle lane of Hyderabad's Old City a short walk from the Charminar monument. 4.2★ (355 reviews). What visitors say, hours, and tips.
-country: "India"
-region: "Hyderabad"
-category: "hidden-gem"
-pubDate: "2026-09-24T07:39:19.454Z"
+title: 'CHARMINAR MARKET: Hyderabad Travel Guide (4.2★)'
+description: >-
+  CHARMINAR MARKET is a small market on Charminar Kaman Rd in Laad Bazar, the
+  bangle lane of Hyderabad's Old City a short walk from the Charminar monument.
+  4.2★ (387 reviews). What visitors say, hours, and tips.
+country: India
+region: Hyderabad
+category: hidden-gem
+pubDate: '2026-09-24T07:39:19.454Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Charminar_Market_Hyderabad.jpg/3840px-Charminar_Market_Hyderabad.jpg"
-  credit: "Photo: Nizil Shah / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Charminar_Market_Hyderabad.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Charminar_Market_Hyderabad.jpg/3840px-Charminar_Market_Hyderabad.jpg
+  credit: 'Photo: Nizil Shah / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Charminar_Market_Hyderabad.jpg'
+  via: act
   focus:
     x: 40
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Charminar_market_in_Hyderabad_02.jpg"
-    credit: "Photo: Pinakpani / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Charminar_market_in_Hyderabad_02.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/c/ce/Charminar_market_in_Hyderabad_02.jpg
+    credit: 'Photo: Pinakpani / Wikimedia Commons (CC BY 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Charminar_market_in_Hyderabad_02.jpg
 place:
-  id: "ChIJnUSkBsKXyzsR3uBvT_gRARw"
-  name: "CHARMINAR MARKET"
-  address: "Charminar Kaman Rd, Laad Bazar, Char Kaman, Ghansi Bazaar, Hyderabad, Telangana 500002, India"
+  id: ChIJnUSkBsKXyzsR3uBvT_gRARw
+  name: CHARMINAR MARKET
+  address: >-
+    Charminar Kaman Rd, Laad Bazar, Char Kaman, Ghansi Bazaar, Hyderabad,
+    Telangana 500002, India
   rating: 4.2
-  userRatingsTotal: 355
-  googleMapsUrl: "https://maps.google.com/?cid=2017913866220986590&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 387
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2017913866220986590&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 17.3621379
   lng: 78.47454619999999
   openingHours:
-    - "Monday: 9:00 AM – 10:30 PM"
-    - "Tuesday: 9:00 AM – 10:30 PM"
-    - "Wednesday: 9:00 AM – 10:30 PM"
-    - "Thursday: 9:00 AM – 10:30 PM"
-    - "Friday: 9:00 AM – 10:30 PM"
-    - "Saturday: 9:00 AM – 10:30 PM"
-    - "Sunday: 9:00 AM – 10:30 PM"
+    - 'Monday: 9:00 AM – 10:30 PM'
+    - 'Tuesday: 9:00 AM – 10:30 PM'
+    - 'Wednesday: 9:00 AM – 10:30 PM'
+    - 'Thursday: 9:00 AM – 10:30 PM'
+    - 'Friday: 9:00 AM – 10:30 PM'
+    - 'Saturday: 9:00 AM – 10:30 PM'
+    - 'Sunday: 9:00 AM – 10:30 PM'
   busyness:
-    updated: 2026-09-24
+    updated: 2026-09-24T00:00:00.000Z
     weekendQuiet:
       - 9
       - 13
@@ -47,22 +56,35 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_77524152675f547642753352737a79584b73426b53556e4a496843"
+    venueId: ven_77524152675f547642753352737a79584b73426b53556e4a496843
 tags:
-  - "hyderabad"
-  - "local market"
-quickAnswer: CHARMINAR MARKET is a small market on Charminar Kaman Rd in Laad Bazar, the bangle lane of Hyderabad's Old City a short walk from the Charminar monument. It's open 9am to 10:30pm every day. On weekends it's calmest between 9am and 7pm, so come in daylight and leave the evenings to the crowds.
+  - hyderabad
+  - local market
+quickAnswer: >-
+  CHARMINAR MARKET is a small market on Charminar Kaman Rd in Laad Bazar, the
+  bangle lane of Hyderabad's Old City a short walk from the Charminar monument.
+  It's open 9am to 10:30pm every day. On weekends it's calmest between 9am and
+  7pm, so come in daylight and leave the evenings to the crowds.
 faq:
-  - q: "When is the quietest time to visit CHARMINAR MARKET?"
-    a: "On weekends it's calmest between 9am and 7pm. Evenings get busier, and during Ramadan the lanes around Charminar are very crowded at night."
-  - q: "What are the opening hours?"
-    a: "It's open 9:00am to 10:30pm, seven days a week."
-  - q: "How do I get there?"
-    a: "Take the Hyderabad Metro to MG Bus Station (Red and Green line interchange). From there, take an auto-rickshaw or cab to Charminar and walk into Laad Bazar on Charminar Kaman Rd."
-  - q: "What should I buy there?"
-    a: "Laad Bazar is known for lac bangles set with glass, stones or mirror work. Most counters expect you to bargain."
-  - q: "What else is nearby?"
-    a: "The Charminar monument, Mecca Masjid and Chowmahalla Palace are all walkable. Plan on a half-day for the market and the monuments together."
+  - q: When is the quietest time to visit CHARMINAR MARKET?
+    a: >-
+      On weekends it's calmest between 9am and 7pm. Evenings get busier, and
+      during Ramadan the lanes around Charminar are very crowded at night.
+  - q: What are the opening hours?
+    a: 'It''s open 9:00am to 10:30pm, seven days a week.'
+  - q: How do I get there?
+    a: >-
+      Take the Hyderabad Metro to MG Bus Station (Red and Green line
+      interchange). From there, take an auto-rickshaw or cab to Charminar and
+      walk into Laad Bazar on Charminar Kaman Rd.
+  - q: What should I buy there?
+    a: >-
+      Laad Bazar is known for lac bangles set with glass, stones or mirror work.
+      Most counters expect you to bargain.
+  - q: What else is nearby?
+    a: >-
+      The Charminar monument, Mecca Masjid and Chowmahalla Palace are all
+      walkable. Plan on a half-day for the market and the monuments together.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'

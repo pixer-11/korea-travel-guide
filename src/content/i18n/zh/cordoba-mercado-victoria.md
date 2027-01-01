@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: cordoba-mercado-victoria
-srcHash: '23fe93590d4e'
+srcHash: '1098d3bbefdb'
 title: 维多利亚市场：科尔多瓦旅行指南（4.3★）
-description: 维多利亚市场（Mercado Victoria）是一座美食市集，位于科尔多瓦市中心（Centro）的维多利亚大道（Paseo de la Victoria）上，紧邻维多利亚花园（Jardines de la Victoria），步行不远即可抵达犹太区（Judería）。4.3★（25,126条评价）。看看游客怎么说，附营业时间与实用建议。
+description: 维多利亚市场（Mercado Victoria）是一座美食市集，位于科尔多瓦市中心（Centro）的维多利亚大道（Paseo de la Victoria）上，紧邻维多利亚花园（Jardines de la Victoria），步行不远即可抵达犹太区（Judería）。4.3★（25,566条评价）。看看游客怎么说，附营业时间与实用建议。
 quickAnswer: 维多利亚市场是一座美食市集，坐落在科尔多瓦市中心维多利亚大道上，紧邻维多利亚花园，从这里步行不远便是犹太区。市场里的摊位售卖安达卢西亚小吃（tapas）、熟食拼盘以及雪莉风格的葡萄酒。咖啡厅从早上9点开始供应早餐，美食大厅中午12点开门，凌晨12点30分打烊，周五、周六及公共假日前夜则营业至凌晨2点。这里人气很高，如果想找到座位，最好避开西班牙人的用餐高峰时段。
 faq:
   - q: 维多利亚市场在科尔多瓦的具体位置在哪里？

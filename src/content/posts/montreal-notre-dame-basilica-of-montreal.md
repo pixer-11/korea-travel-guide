@@ -1,6 +1,9 @@
 ---
 title: 'Notre-Dame Basilica of Montreal: Travel Guide (4.7★)'
-description: Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a two-minute walk from Place-d'Armes metro station on the Orange Line. 4.7★ (40,499 reviews). What visitors say, hours, and tips.
+description: >-
+  Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a
+  two-minute walk from Place-d'Armes metro station on the Orange Line. 4.7★
+  (41,300 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: attraction
@@ -28,7 +31,7 @@ place:
   name: Notre-Dame Basilica of Montreal
   address: '110 R. Notre Dame O, Montréal, QC H2Y 1T1, Canada'
   rating: 4.7
-  userRatingsTotal: 40499
+  userRatingsTotal: 41300
   googleMapsUrl: >-
     https://maps.google.com/?cid=2304980575973119658&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -58,21 +61,40 @@ place:
 tags:
   - montreal
   - Notre-Dame Basilica of Montreal
-quickAnswer: Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a two-minute walk from Place-d'Armes metro station on the Orange Line. Go between 9am and 10am, on a weekday or a Saturday, when it is quietest, and avoid weekend afternoons from 12pm to 4pm. Allow 45–60 minutes inside. It opens 9am–4pm Monday to Saturday and 12:30–4pm on Sunday.
+quickAnswer: >-
+  Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a
+  two-minute walk from Place-d'Armes metro station on the Orange Line. Go
+  between 9am and 10am, on a weekday or a Saturday, when it is quietest, and
+  avoid weekend afternoons from 12pm to 4pm. Allow 45–60 minutes inside. It
+  opens 9am–4pm Monday to Saturday and 12:30–4pm on Sunday.
 faq:
   - q: When is the quietest time to visit Notre-Dame Basilica of Montreal?
-    a: Between 9am and 10am, on weekdays and on Saturdays. Avoid weekends from 12pm to 4pm, which is the busiest period. On Sunday, visitor hours start at 12:30pm, so arrive right at opening.
+    a: >-
+      Between 9am and 10am, on weekdays and on Saturdays. Avoid weekends from
+      12pm to 4pm, which is the busiest period. On Sunday, visitor hours start
+      at 12:30pm, so arrive right at opening.
   - q: How do I get to Notre-Dame Basilica by metro?
-    a: Take the Orange Line (Line 2) to Place-d'Armes station, then walk about five minutes downhill to Place d'Armes. The basilica is at 110 Rue Notre-Dame Ouest, on the south side of the square.
+    a: >-
+      Take the Orange Line (Line 2) to Place-d'Armes station, then walk about
+      five minutes downhill to Place d'Armes. The basilica is at 110 Rue
+      Notre-Dame Ouest, on the south side of the square.
   - q: How long should I spend inside?
-    a: About 45 minutes covers the nave, the stained-glass windows and the Sacré-Cœur Chapel behind the altar. Allow longer if you join a guided tour or want time to look at the Casavant organ.
+    a: >-
+      About 45 minutes covers the nave, the stained-glass windows and the
+      Sacré-Cœur Chapel behind the altar. Allow longer if you join a guided tour
+      or want time to look at the Casavant organ.
   - q: Can I visit during mass?
-    a: Sightseeing pauses during services. Worshippers attending mass are welcome, but visitors should not tour the aisles or take photos while a service is under way. Service times are listed on the official site.
+    a: >-
+      Sightseeing pauses during services. Worshippers attending mass are
+      welcome, but visitors should not tour the aisles or take photos while a
+      service is under way. Service times are listed on the official site.
   - q: Is the AURA light show the same as a daytime visit?
-    a: No. AURA is a separately ticketed evening light-and-sound show held inside the basilica. Check the official site for show dates and tickets.
+    a: >-
+      No. AURA is a separately ticketed evening light-and-sound show held inside
+      the basilica. Check the official site for show dates and tickets.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-21'
+updatedDate: '2027-01-01'
 ---
 
 ## Under a ceiling the colour of deep water

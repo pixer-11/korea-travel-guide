@@ -1,30 +1,38 @@
 ---
-title: "Carbon Market: Cebu Travel Guide (4.2★)"
-description: Carbon Market is Cebu City's oldest and biggest open-air market, on M. C. Briones Street in downtown Cebu, a short walk from Colon Street and the Basilica del Santo Niño. 4.2★ (7,582 reviews). What visitors say, hours, and tips.
-country: "Philippines"
-region: "Cebu"
-category: "hidden-gem"
-pubDate: "2026-09-24T07:52:19.491Z"
+title: 'Carbon Market: Cebu Travel Guide (4.2★)'
+description: >-
+  Carbon Market is Cebu City's oldest and biggest open-air market, on M. C.
+  Briones Street in downtown Cebu, a short walk from Colon Street and the
+  Basilica del Santo Niño. 4.2★ (7,682 reviews). What visitors say, hours, and
+  tips.
+country: Philippines
+region: Cebu
+category: hidden-gem
+pubDate: '2026-09-24T07:52:19.491Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Carbon_Market_%28MC_Briones%2C_Cebu_City%3B_01-21-2023%29.jpg/1920px-Carbon_Market_%28MC_Briones%2C_Cebu_City%3B_01-21-2023%29.jpg"
-  credit: "Photo: Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Carbon_Market_(MC_Briones,_Cebu_City;_01-21-2023).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Carbon_Market_%28MC_Briones%2C_Cebu_City%3B_01-21-2023%29.jpg/1920px-Carbon_Market_%28MC_Briones%2C_Cebu_City%3B_01-21-2023%29.jpg
+  credit: 'Photo: Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Carbon_Market_(MC_Briones,_Cebu_City;_01-21-2023).jpg
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/7/7c/Carbon_Market_Cebu_City.jpg"
-    credit: "Photo: User:P199 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Carbon_Market_Cebu_City.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/7/7c/Carbon_Market_Cebu_City.jpg
+    credit: 'Photo: User:P199 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Carbon_Market_Cebu_City.jpg'
 place:
   id: ChIJkw4YkuSbqTMRj-KNt73Rp_w
   name: Carbon Market
-  address: 59 M. C. Briones St, Cebu City, 6000 Cebu, Philippines
+  address: '59 M. C. Briones St, Cebu City, 6000 Cebu, Philippines'
   rating: 4.2
-  userRatingsTotal: 7582
-  googleMapsUrl: https://maps.google.com/?cid=18205750631427072655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 7682
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18205750631427072655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 10.2914389
   lng: 123.899131
@@ -41,25 +49,51 @@ place:
       - 17
       - 18
     venueId: ven_775f70523337744e4b2d6a524d54716253756b5934776b4a496843
-  hoursOmitted: 'the listing''s hours are impossible (Friday 12:30–10:30 AM, Saturday until 3:30 PM); the produce trade runs through the night and no official timetable is published. Source: https://suroy.ph/carbon-market-night-shopping-in-cebu-city'
+  hoursOmitted: >-
+    the listing's hours are impossible (Friday 12:30–10:30 AM, Saturday until
+    3:30 PM); the produce trade runs through the night and no official timetable
+    is published. Source:
+    https://suroy.ph/carbon-market-night-shopping-in-cebu-city
 tags:
-  - "cebu"
-  - "local market"
-quickAnswer: Carbon Market is Cebu City's oldest and biggest open-air market, on M. C. Briones Street in downtown Cebu, a short walk from Colon Street and the Basilica del Santo Niño. Produce from the highlands is unloaded and sold through the night, so go early in the morning, when it's fresh and the heat hasn't built up yet. The crowds are at their worst between 3pm and 7pm. The market is being rebuilt in stages, so some stalls have moved.
+  - cebu
+  - local market
+quickAnswer: >-
+  Carbon Market is Cebu City's oldest and biggest open-air market, on M. C.
+  Briones Street in downtown Cebu, a short walk from Colon Street and the
+  Basilica del Santo Niño. Produce from the highlands is unloaded and sold
+  through the night, so go early in the morning, when it's fresh and the heat
+  hasn't built up yet. The crowds are at their worst between 3pm and 7pm. The
+  market is being rebuilt in stages, so some stalls have moved.
 faq:
   - q: When is Carbon Market busiest?
-    a: 'Afternoons from 3pm to 7pm, on weekdays and at weekends alike. Early morning is a better bet: the produce has just come in and it isn''t hot yet.'
+    a: >-
+      Afternoons from 3pm to 7pm, on weekdays and at weekends alike. Early
+      morning is a better bet: the produce has just come in and it isn't hot
+      yet.
   - q: What are Carbon Market's opening hours?
-    a: There is no hour when the whole market shuts. Highland produce arrives after dark and is sold through the night in the streets around it, and some vendors trade from 1am until 6pm. Early morning is the best time to look around and buy. For an evening meal, go to Pusô Village, the food park behind Senior Citizens Park.
+    a: >-
+      There is no hour when the whole market shuts. Highland produce arrives
+      after dark and is sold through the night in the streets around it, and
+      some vendors trade from 1am until 6pm. Early morning is the best time to
+      look around and buy. For an evening meal, go to Pusô Village, the food
+      park behind Senior Citizens Park.
   - q: How do I get to Carbon Market?
-    a: Take a Grab or a metered taxi to M. C. Briones Street in downtown Cebu City, or catch a jeepney marked "Carbon". It's walking distance from Colon Street, the Basilica del Santo Niño and Magellan's Cross.
+    a: >-
+      Take a Grab or a metered taxi to M. C. Briones Street in downtown Cebu
+      City, or catch a jeepney marked "Carbon". It's walking distance from Colon
+      Street, the Basilica del Santo Niño and Magellan's Cross.
   - q: How long should I spend there?
-    a: About an hour is enough to walk the produce, seafood and dry goods sections. Then carry on to Fort San Pedro and the other old downtown sights on foot.
+    a: >-
+      About an hour is enough to walk the produce, seafood and dry goods
+      sections. Then carry on to Fort San Pedro and the other old downtown
+      sights on foot.
   - q: Do vendors accept cards?
-    a: Hardly ever. Bring pesos in small notes and coins, and ask "Pila?" (how much?) because most prices aren't written down.
+    a: >-
+      Hardly ever. Bring pesos in small notes and coins, and ask "Pila?" (how
+      much?) because most prices aren't written down.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Highland vegetables and seafood on ice
 

@@ -1,6 +1,9 @@
 ---
 title: 'Mayestik Market: Jakarta Travel Guide (4.5★)'
-description: 'Mayestik Market is a 10-story indoor market in Kebayoran Baru, South Jakarta, known for fabric: batik, lace, brocade and plain cloth sold by the metre. 4.5★ (33,951 reviews). What visitors say, hours, and tips.'
+description: >-
+  Mayestik Market is a 10-story indoor market in Kebayoran Baru, South Jakarta,
+  known for fabric: batik, lace, brocade and plain cloth sold by the metre. 4.5★
+  (33,989 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Jakarta
 category: hidden-gem
@@ -15,10 +18,11 @@ heroImage:
     x: 50
     'y': 30
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/11745666_MiyZetOkR01vX-dYzF_hSYTsa9Hq02Ny-L9-R_x4Xk8.jpg"
-    credit: "Photo: Foursquare user content (Pasar Mayestik)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b9322abf964a520113734e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/11745666_MiyZetOkR01vX-dYzF_hSYTsa9Hq02Ny-L9-R_x4Xk8.jpg
+    credit: 'Photo: Foursquare user content (Pasar Mayestik)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b9322abf964a520113734e3'
 place:
   id: ChIJK9HL5xTxaS4RBHseWHlf_g8
   name: Mayestik Market
@@ -26,7 +30,7 @@ place:
     Jl. Tebah III No.3, RT.14/RW.3, Gunung, Kec. Kby. Baru, Kota Jakarta
     Selatan, Daerah Khusus Ibukota Jakarta 12120, Indonesia
   rating: 4.5
-  userRatingsTotal: 33951
+  userRatingsTotal: 33989
   googleMapsUrl: >-
     https://maps.google.com/?cid=1152463529427499780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +80,7 @@ faq:
       you intend to buy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 ## Fabric and tailoring at Mayestik
 

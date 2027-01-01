@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: toledo-alcazar-de-toledo
-srcHash: '7299c8b4a68c'
+srcHash: '0a3a7e5f9b4a'
 title: 'Alcázar de Toledo: Guía de viaje (4,6★)'
-description: 'El Alcázar de Toledo corona el punto más alto del casco antiguo toledano: una fortaleza de granito de planta cuadrada que hoy alberga el Museo del Ejército. 4,6★ (40.588 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Alcázar de Toledo corona el punto más alto del casco antiguo toledano: una fortaleza de granito de planta cuadrada que hoy alberga el Museo del Ejército. 4,6★ (40.698 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Alcázar de Toledo corona el punto más alto del casco antiguo toledano: una fortaleza de granito de planta cuadrada que hoy alberga el Museo del Ejército. Por lo general, abre de martes a domingo, de 10:00 a 17:00, y cierra los lunes. Registra su mayor afluencia los fines de semana entre las 11:00 y las 17:00, por lo que lo mejor es visitarlo a la hora de apertura. Conviene reservar entre dos y tres horas para recorrer las colecciones del museo, teniendo en cuenta que las salas dedicadas a la Restauración de la Monarquía y al siglo XX están cerradas por obras de renovación.'
 faq:
   - q: ¿Cuál es el horario del Alcázar de Toledo?

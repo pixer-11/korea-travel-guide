@@ -1,6 +1,8 @@
 ---
 title: 'Xiang Se: Taipei Travel Guide'
-description: Xiang Se serves seasonal set menus in an old Taipei house with European antiques and a French country courtyard. You choose one of three main courses.
+description: >-
+  Xiang Se serves seasonal set menus in an old Taipei house with European
+  antiques and a French country courtyard. You choose one of three main courses.
 country: Taiwan
 region: Taipei
 category: hidden-gem
@@ -8,28 +10,44 @@ pubDate: '2026-09-23'
 tags:
   - taipei
   - hidden gem
-quickAnswer: Xiang Se (香色) is a restaurant in a converted house at 1-2 Hukou Street, Zhongzheng District, Taipei. The dining room takes its cue from French salons of the 1930s, and there's a French country-style courtyard. In July 2026, chef Steve Chiu described a set menu with a choice of three main courses. The restaurant has an online booking page on inline.
+quickAnswer: >-
+  Xiang Se (香色) is a restaurant in a converted house at 1-2 Hukou Street,
+  Zhongzheng District, Taipei. The dining room takes its cue from French salons
+  of the 1930s, and there's a French country-style courtyard. In July 2026, chef
+  Steve Chiu described a set menu with a choice of three main courses. The
+  restaurant has an online booking page on inline.
 faq:
   - q: Where exactly is Xiang Se?
-    a: It's at 1-2 Hukou Street (湖口街1-2號) in Taipei's Zhongzheng District, in a converted old house with a courtyard.
+    a: >-
+      It's at 1-2 Hukou Street (湖口街1-2號) in Taipei's Zhongzheng District, in a
+      converted old house with a courtyard.
   - q: Can I choose my main course?
-    a: In July 2026, chef Steve Chiu said he offered three main courses to choose from, including beef.
+    a: >-
+      In July 2026, chef Steve Chiu said he offered three main courses to choose
+      from, including beef.
   - q: What sort of food does the kitchen serve?
-    a: The summer 2026 menu included scallops with fermented bamboo shoots, miso-glazed chicken with white asparagus from Erlin and charcoal-grilled cuttlefish.
+    a: >-
+      The summer 2026 menu included scallops with fermented bamboo shoots,
+      miso-glazed chicken with white asparagus from Erlin and charcoal-grilled
+      cuttlefish.
   - q: What drinks accompanied the summer menu?
-    a: One drink on the summer 2026 menu combined watercress with gardenia honey and jasmine tea from Huatan. Red oolong from Luye accompanied a dessert filled with kumquat sauce.
+    a: >-
+      One drink on the summer 2026 menu combined watercress with gardenia honey
+      and jasmine tea from Huatan. Red oolong from Luye accompanied a dessert
+      filled with kumquat sauce.
   - q: Where can I book a table?
     a: Xiang Se takes reservations online through inline.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 photoless: true
 place:
   id: ChIJI9qVUZ-pQjQRJilzwIDYucI
   name: Xiang Se
-  address: No. 1-2號, Hukou St, Zhongzheng District, Taipei City, Taiwan 100
+  address: 'No. 1-2號, Hukou St, Zhongzheng District, Taipei City, Taiwan 100'
   rating: 4.2
-  userRatingsTotal: 1685
-  googleMapsUrl: https://maps.google.com/?cid=14031484161545677094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 1687
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14031484161545677094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.0327865
   lng: 121.51501569999999

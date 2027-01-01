@@ -1,30 +1,37 @@
 ---
-title: "Ngong Ping Village: Lantau Island Travel Guide (4.3★)"
-description: Ngong Ping Village sits on the Ngong Ping plateau of Lantau Island, Hong Kong, at the top station of the Ngong Ping 360 cable car from Tung Chung. 4.3★ (2,879 reviews). What visitors say, hours, and tips.
-country: "Hong Kong"
-region: "Lantau Island"
-category: "hidden-gem"
-pubDate: "2026-09-24T07:40:44.011Z"
+title: 'Ngong Ping Village: Lantau Island Travel Guide (4.3★)'
+description: >-
+  Ngong Ping Village sits on the Ngong Ping plateau of Lantau Island, Hong Kong,
+  at the top station of the Ngong Ping 360 cable car from Tung Chung. 4.3★
+  (2,972 reviews). What visitors say, hours, and tips.
+country: Hong Kong
+region: Lantau Island
+category: hidden-gem
+pubDate: '2026-09-24T07:40:44.011Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg/1920px-Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg"
-  credit: "Photo: Sparktour / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg/1920px-Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg
+  credit: 'Photo: Sparktour / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg
   focus:
     x: 30
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/136885983_a2-mtp1Mz-JgwmARYbIzm2EtQbfGKXH53fQrWB0DIVY.jpg"
-    credit: "Photo: Foursquare user content (Ngong Ping Village (昂坪市集))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4becc1602cf820a1873cb91c"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/136885983_a2-mtp1Mz-JgwmARYbIzm2EtQbfGKXH53fQrWB0DIVY.jpg
+    credit: 'Photo: Foursquare user content (Ngong Ping Village (昂坪市集))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4becc1602cf820a1873cb91c'
 place:
   id: ChIJzSBlLPRYATQRSuFu48TOLc0
   name: Ngong Ping Village
-  address: Ngong Ping, Lantau Island, Hong Kong
+  address: '111號 Ngong Ping Rd, Lantau Island, New Territories, Hong Kong'
   rating: 4.3
-  userRatingsTotal: 2879
-  googleMapsUrl: https://maps.google.com/?cid=14784700496751812938&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 2972
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14784700496751812938&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.2568782
   lng: 113.9022318
@@ -38,20 +45,40 @@ place:
     - 'Sunday: 10:00 AM – 6:00 PM'
   phone: +852 3666 0606
 tags:
-  - "lantau island"
-  - "local market"
-quickAnswer: Ngong Ping Village sits on the Ngong Ping plateau of Lantau Island, Hong Kong, at the top station of the Ngong Ping 360 cable car from Tung Chung. Its 1.5 hectares of pedestrian streets are lined with shops and restaurants, with cultural performances in the open spaces. Usual opening hours are 10am to 6pm, but they can vary during festivals. Use it as the gateway to the Tian Tan Buddha and Po Lin Monastery, and allow half a day for the whole trip.
+  - lantau island
+  - local market
+quickAnswer: >-
+  Ngong Ping Village sits on the Ngong Ping plateau of Lantau Island, Hong Kong,
+  at the top station of the Ngong Ping 360 cable car from Tung Chung. Its 1.5
+  hectares of pedestrian streets are lined with shops and restaurants, with
+  cultural performances in the open spaces. Usual opening hours are 10am to 6pm,
+  but they can vary during festivals. Use it as the gateway to the Tian Tan
+  Buddha and Po Lin Monastery, and allow half a day for the whole trip.
 faq:
   - q: How do I get to Ngong Ping Village?
-    a: Take the MTR Tung Chung Line to Tung Chung Station and walk about five minutes from Exit B to the Ngong Ping 360 terminal. The cable car ride takes about 25 minutes. Alternatively, New Lantao Bus route 23 runs from the Tung Chung Town Centre bus terminus.
+    a: >-
+      Take the MTR Tung Chung Line to Tung Chung Station and walk about five
+      minutes from Exit B to the Ngong Ping 360 terminal. The cable car ride
+      takes about 25 minutes. Alternatively, New Lantao Bus route 23 runs from
+      the Tung Chung Town Centre bus terminus.
   - q: What are Ngong Ping Village's opening hours?
-    a: The village normally opens daily from 10am to 6pm, although festival hours can vary. The cable car runs from 10am to 6pm on weekdays and 9am to 6:30pm on Saturdays, Sundays and public holidays.
+    a: >-
+      The village normally opens daily from 10am to 6pm, although festival hours
+      can vary. The cable car runs from 10am to 6pm on weekdays and 9am to
+      6:30pm on Saturdays, Sundays and public holidays.
   - q: How long should I spend there?
-    a: Allow three to five hours for the round trip from Tung Chung. That covers the village, the 268 steps to the Tian Tan Buddha, Po Lin Monastery and a meal.
+    a: >-
+      Allow three to five hours for the round trip from Tung Chung. That covers
+      the village, the 268 steps to the Tian Tan Buddha, Po Lin Monastery and a
+      meal.
   - q: What if the cable car is closed?
-    a: It shuts for annual maintenance and in high winds. Bus route 23 from Tung Chung Town Centre still reaches Ngong Ping.
+    a: >-
+      It shuts for annual maintenance and in high winds. Bus route 23 from Tung
+      Chung Town Centre still reaches Ngong Ping.
   - q: What's near Ngong Ping Village?
-    a: The Tian Tan Buddha and Po Lin Monastery are both within walking distance. The Lantau Peak trail starts nearby.
+    a: >-
+      The Tian Tan Buddha and Po Lin Monastery are both within walking distance.
+      The Lantau Peak trail starts nearby.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'

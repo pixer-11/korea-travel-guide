@@ -1,6 +1,9 @@
 ---
 title: 'War Remnants Museum: Ho Chi Minh City Travel Guide'
-description: The War Remnants Museum sits at 28 Vo Van Tan Street in Xuan Hoa Ward, part of the old District 3, a short walk or taxi ride from Reunification Palace and about 10–15 minutes from the Ben Thanh Market area.
+description: >-
+  The War Remnants Museum sits at 28 Vo Van Tan Street in Xuan Hoa Ward, part of
+  the old District 3, a short walk or taxi ride from Reunification Palace and
+  about 10–15 minutes from the Ben Thanh Market area.
 country: Vietnam
 region: Ho Chi Minh City
 category: attraction
@@ -28,7 +31,7 @@ place:
   name: War Remnants Museum
   address: 'Phường 6, Quận 3, Hồ Chí Minh 700000, Vietnam'
   rating: 4.6
-  userRatingsTotal: 42632
+  userRatingsTotal: 43322
   googleMapsUrl: >-
     https://maps.google.com/?cid=8996304053010199722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -60,21 +63,43 @@ place:
 tags:
   - ho chi minh city
   - top attraction
-quickAnswer: The War Remnants Museum sits at 28 Vo Van Tan Street in Xuan Hoa Ward, part of the old District 3, a short walk or taxi ride from Reunification Palace and about 10–15 minutes from the Ben Thanh Market area. Budget 1.5–2.5 hours to see the outdoor military hardware and the indoor photography galleries, which are graphic and emotionally heavy. Go early on a weekday morning to avoid tour-bus crowds and the worst of the midday heat.
+quickAnswer: >-
+  The War Remnants Museum sits at 28 Vo Van Tan Street in Xuan Hoa Ward, part of
+  the old District 3, a short walk or taxi ride from Reunification Palace and
+  about 10–15 minutes from the Ben Thanh Market area. Budget 1.5–2.5 hours to
+  see the outdoor military hardware and the indoor photography galleries, which
+  are graphic and emotionally heavy. Go early on a weekday morning to avoid
+  tour-bus crowds and the worst of the midday heat.
 faq:
   - q: How much time should I budget for the War Remnants Museum?
-    a: Plan on 1.5–2 hours for a focused visit, or up to 3 hours if you read most of the photo captions and see both the outdoor military vehicle courtyard and all indoor floors.
+    a: >-
+      Plan on 1.5–2 hours for a focused visit, or up to 3 hours if you read most
+      of the photo captions and see both the outdoor military vehicle courtyard
+      and all indoor floors.
   - q: How do I get to the War Remnants Museum from central Saigon?
-    a: It's at 28 Vo Van Tan Street, Xuan Hoa Ward (the old District 3), about a 10-minute walk from Reunification Palace or a 10–15 minute Grab/taxi ride from Ben Thanh Market. There's no direct metro station yet.
+    a: >-
+      It's at 28 Vo Van Tan Street, Xuan Hoa Ward (the old District 3), about a
+      10-minute walk from Reunification Palace or a 10–15 minute Grab/taxi ride
+      from Ben Thanh Market. There's no direct metro station yet.
   - q: Is the museum appropriate for children?
-    a: Several galleries, especially the Agent Orange exhibit and war photography sections, contain graphic images of casualties and deformities, so it's generally not recommended for young children.
+    a: >-
+      Several galleries, especially the Agent Orange exhibit and war photography
+      sections, contain graphic images of casualties and deformities, so it's
+      generally not recommended for young children.
   - q: What's the best time of day to visit?
-    a: Weekday mornings shortly after opening are quietest and cooler, before tour groups arrive and before the midday heat makes the outdoor courtyard uncomfortable. The museum opens daily from 7:30am to 5:30pm, with last admission at 5pm.
+    a: >-
+      Weekday mornings shortly after opening are quietest and cooler, before
+      tour groups arrive and before the midday heat makes the outdoor courtyard
+      uncomfortable. The museum opens daily from 7:30am to 5:30pm, with last
+      admission at 5pm.
   - q: What else is nearby to combine with this visit?
-    a: Reunification Palace, Notre-Dame Cathedral Saigon, and the Central Post Office are all within walking distance, making a natural half-day historical walking loop.
+    a: >-
+      Reunification Palace, Notre-Dame Cathedral Saigon, and the Central Post
+      Office are all within walking distance, making a natural half-day
+      historical walking loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

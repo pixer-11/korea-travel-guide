@@ -1,6 +1,9 @@
 ---
 title: 'Chhatrapati Shivaji Maharaj Vastu Sangrahalaya: Mumbai Travel Guide'
-description: The Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (formerly the Prince of Wales Museum) sits in a domed Indo-Saracenic building in Fort, about 10 minutes' walk from Hutatma Chowk metro station.
+description: >-
+  The Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (formerly the Prince of
+  Wales Museum) sits in a domed Indo-Saracenic building in Fort, about 10
+  minutes' walk from Hutatma Chowk metro station.
 country: India
 region: Mumbai
 category: attraction
@@ -26,7 +29,7 @@ place:
     159-161, Mahatma Gandhi Road, Lion Gate, Fort, Mumbai, Maharashtra 400001,
     India
   rating: 4.6
-  userRatingsTotal: 40447
+  userRatingsTotal: 40614
   googleMapsUrl: >-
     https://maps.google.com/?cid=4964978965790757459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -43,27 +46,53 @@ place:
     - 'Sunday: 10:15 AM – 6:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekendQuiet: [11]
-    weekendBusy: [13, 14, 15, 16]
-    venueId: 'ven_5130356d4152562d49355552737a35525073363448374a4a496843'
+    weekendQuiet:
+      - 11
+    weekendBusy:
+      - 13
+      - 14
+      - 15
+      - 16
+    venueId: ven_5130356d4152562d49355552737a35525073363448374a4a496843
 tags:
   - mumbai
   - top attraction
-quickAnswer: The Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (formerly the Prince of Wales Museum) sits in a domed Indo-Saracenic building in Fort, about 10 minutes' walk from Hutatma Chowk metro station. Plan on 1.5–2.5 hours to cover the sculpture, decorative arts, and natural history galleries; go on a weekday morning to beat tour-bus crowds, since this is one of Mumbai's most-visited museums, not a quiet find. The museum opens from 10:15am to 6pm, and the ticket counter closes at 5:45pm.
+quickAnswer: >-
+  The Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (formerly the Prince of
+  Wales Museum) sits in a domed Indo-Saracenic building in Fort, about 10
+  minutes' walk from Hutatma Chowk metro station. Plan on 1.5–2.5 hours to cover
+  the sculpture, decorative arts, and natural history galleries; go on a weekday
+  morning to beat tour-bus crowds, since this is one of Mumbai's most-visited
+  museums, not a quiet find. The museum opens from 10:15am to 6pm, and the
+  ticket counter closes at 5:45pm.
 faq:
   - q: How do I get to the museum by train?
-    a: Take metro Line 3 to Hutatma Chowk, about 10 minutes' walk away. If a suburban or long-distance train brings you to Chhatrapati Shivaji Maharaj Terminus (CSMT, still often called CST), it's 20 to 25 minutes on foot, south along Mahatma Gandhi Road to Lion Gate in Fort.
+    a: >-
+      Take metro Line 3 to Hutatma Chowk, about 10 minutes' walk away. If a
+      suburban or long-distance train brings you to Chhatrapati Shivaji Maharaj
+      Terminus (CSMT, still often called CST), it's 20 to 25 minutes on foot,
+      south along Mahatma Gandhi Road to Lion Gate in Fort.
   - q: How much time should I set aside?
-    a: 'Plan on 1.5 to 2.5 hours: enough to cover the ground-floor sculpture galleries and the upstairs miniature painting rooms without rushing.'
+    a: >-
+      Plan on 1.5 to 2.5 hours: enough to cover the ground-floor sculpture
+      galleries and the upstairs miniature painting rooms without rushing.
   - q: When is the least crowded time to visit?
-    a: Weekday mornings shortly after opening are calmest. Afternoons and weekends see heavier footfall from tour groups and families, given this is one of Mumbai's most-visited museums.
+    a: >-
+      Weekday mornings shortly after opening are calmest. Afternoons and
+      weekends see heavier footfall from tour groups and families, given this is
+      one of Mumbai's most-visited museums.
   - q: What does it cost to enter?
-    a: Check the current admission charge at the ticket counter or on the museum's website.
+    a: >-
+      Check the current admission charge at the ticket counter or on the
+      museum's website.
   - q: What else is nearby?
-    a: The Gateway of India, Colaba Causeway, and the Kala Ghoda art district are all within easy walking distance, making this museum a good anchor for a half-day South Mumbai heritage walk.
+    a: >-
+      The Gateway of India, Colaba Causeway, and the Kala Ghoda art district are
+      all within easy walking distance, making this museum a good anchor for a
+      half-day South Mumbai heritage walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 You spot the museum before you reach it, a honey-coloured dome rising above the palm trees and monsoon-stained stone of Fort, looking more like a maharaja's palace than a repository of pottery shards and miniature paintings. That's deliberate. The building was designed in the early 1900s in the Indo-Saracenic style, stitching together Mughal arches, Rajput turrets, and British civic grandeur into one confident, slightly showy structure.

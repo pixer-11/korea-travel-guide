@@ -1,6 +1,9 @@
 ---
 title: 'Southern Branch of the National Palace Museum: Chiayi Travel Guide'
-description: The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi County, about a 15-minute drive or free shuttle ride from Chiayi High Speed Rail Station. 4.3★ (42,371 reviews). What visitors say, hours, and tips.
+description: >-
+  The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi
+  County, about a 15-minute drive or free shuttle ride from Chiayi High Speed
+  Rail Station. 4.3★ (42,622 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction
@@ -30,7 +33,7 @@ place:
     No. 888, Gugong Blvd, Dongshi Village, Taibao City, Chiayi County, Taiwan
     612
   rating: 4.3
-  userRatingsTotal: 42371
+  userRatingsTotal: 42622
   googleMapsUrl: >-
     https://maps.google.com/?cid=7573201778218744011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -59,21 +62,42 @@ place:
 tags:
   - chiayi
   - museum
-quickAnswer: The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi County, about a 15-minute drive or free shuttle ride from Chiayi High Speed Rail Station. It's open Tuesday to Sunday (closed Monday), with extended 9am–6pm hours on weekends. Weekend crowds peak from 11am to 6pm, so arrive right at opening for the emptiest galleries. The Jadeite Cabbage, the best-known piece of the Taipei collection, is on show here from 8 December 2026 to 7 March 2027.
+quickAnswer: >-
+  The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi
+  County, about a 15-minute drive or free shuttle ride from Chiayi High Speed
+  Rail Station. It's open Tuesday to Sunday (closed Monday), with extended
+  9am–6pm hours on weekends. Weekend crowds peak from 11am to 6pm, so arrive
+  right at opening for the emptiest galleries. The Jadeite Cabbage, the
+  best-known piece of the Taipei collection, is on show here from 8 December
+  2026 to 7 March 2027.
 faq:
-  - q: How do I get to the Southern Branch of the National Palace Museum from Chiayi HSR Station?
-    a: It's about a 15-minute trip by taxi or shuttle bus; shuttles often coordinate loosely with train arrivals, but confirm current schedules before you go.
+  - q: >-
+      How do I get to the Southern Branch of the National Palace Museum from
+      Chiayi HSR Station?
+    a: >-
+      It's about a 15-minute trip by taxi or shuttle bus; shuttles often
+      coordinate loosely with train arrivals, but confirm current schedules
+      before you go.
   - q: What are the opening hours?
-    a: Tuesday to Friday, 9am–5pm; Saturday and Sunday, 9am–6pm. Closed on Mondays, except on special days such as the Lunar New Year holiday.
+    a: >-
+      Tuesday to Friday, 9am–5pm; Saturday and Sunday, 9am–6pm. Closed on
+      Mondays, except on special days such as the Lunar New Year holiday.
   - q: When is the quietest time to visit?
-    a: Weekend crowds build heavily from 11am to 6pm. Arriving right at opening, especially on a weekday, avoids the peak.
+    a: >-
+      Weekend crowds build heavily from 11am to 6pm. Arriving right at opening,
+      especially on a weekday, avoids the peak.
   - q: How long should I plan for a visit?
-    a: Budget two to three hours for the permanent collection; add more time if a special exhibition is running or if you want to walk the lakeside grounds.
+    a: >-
+      Budget two to three hours for the permanent collection; add more time if a
+      special exhibition is running or if you want to walk the lakeside grounds.
   - q: Is this the same as the National Palace Museum in Taipei?
-    a: It's the official southern branch, sharing the Taipei museum's mandate but focused on broader Asian art and culture rather than a duplicate collection.
+    a: >-
+      It's the official southern branch, sharing the Taipei museum's mandate but
+      focused on broader Asian art and culture rather than a duplicate
+      collection.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## What you're looking at
 
