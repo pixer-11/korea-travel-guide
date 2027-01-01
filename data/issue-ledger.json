@@ -1,5 +1,36 @@
 {
   "validate-content": {},
   "audit-translations": {},
-  "audit-hours-claims": {}
+  "audit-hours-claims": {
+    "HOURS-CONTRADICTION al-ain-al-ain-central-market.md": {
+      "since": "2027-01-01",
+      "last": "2027-01-01",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION arequipa-basilica-cathedral-of-arequipa.md": {
+      "since": "2027-01-01",
+      "last": "2027-01-01",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION cambridge-the-fitzwilliam-museum.md": {
+      "since": "2027-01-01",
+      "last": "2027-01-01",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION kuching-kuching-waterfront.md": {
+      "since": "2027-01-01",
+      "last": "2027-01-01",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION makassar-balla-lompoa-museum.md": {
+      "since": "2027-01-01",
+      "last": "2027-01-01",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION victoria-miniature-world.md": {
+      "since": "2027-01-01",
+      "last": "2027-01-01",
+      "seen": 1
+    }
+  }
 }
