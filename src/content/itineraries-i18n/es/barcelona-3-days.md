@@ -2,7 +2,7 @@
 lang: es
 slug: barcelona-3-days
 sourceHash: 1178a0c92999191d973e776aab001975c34c7c5d
-sourceText: 2002ed81a16c159a7d19f3150939a3c96c0d810f
+sourceText: b1a7d47c9345b77ee97f82bc0d1b75df6ac465e5
 title: 'Itinerario de 3 días en Barcelona: Gaudí, Barrio Gótico y Montjuïc'
 description: Dedique tres días en Barcelona a descubrir los edificios de Gaudí en el Eixample, recorrer las callejuelas de Ciutat Vella y contemplar la ciudad desde Sant Martí y Montjuïc.
 quickAnswer: El primer día, vaya a pie de la Casa Batlló a La Rambla y pase la tarde en Ciutat Vella. El segundo, empiece en el Park Güell, visite la Sagrada Família y el Mirador Torre Glòries por la tarde y deje La Pedrera para la noche. El tercero, recorra la Boqueria y el MACBA por la mañana y dedique la tarde al Museu Nacional d'Art de Catalunya, en Montjuïc.
@@ -27,7 +27,7 @@ days:
 whys:
   barcelona-casa-batllo: Reserve una entrada a primera hora de la mañana para recorrer los pasillos curvos de la Casa Batlló con poca gente. Los fines de semana empiezan a llenarse hacia el mediodía.
   barcelona-la-rambla: Después de la Casa Batlló, dedique media hora a pasear bajo los plátanos de La Rambla. Fíjese también en los mosaicos del pavimento.
-  barcelona-placa-nova: Busque las palmeras entre la Catedral y el Carrer del Bisbe. Desde Plaça Nova verá dónde se encuentran las murallas medievales y el Barrio Gótico.
+  barcelona-placa-nova: Busque las palmeras entre la Catedral y el Carrer del Bisbe. En Plaça Nova verá dos torres romanas, una a cada lado de la antigua puerta que da paso al Barrio Gótico.
   barcelona-ciutadella-park: Tras recorrer las callejuelas de Ciutat Vella, reserve una hora y media de la tarde para el parque. Pasee desde la fuente de la Cascada hasta el lago de las barcas.
   barcelona-park-guell: Por la mañana, vaya directamente a la terraza de mosaicos antes de que lleguen los grupos. Después, deténgase a observar el dragón de azulejos, los bancos ondulados y las columnatas de piedra.
   barcelona-basilica-of-the-sagrada-familia: Tras una mañana entre los mosaicos de Gaudí, fíjese en cómo usó el color en las vidrieras de la basílica. El metro le deja junto a la entrada para su visita de la tarde.

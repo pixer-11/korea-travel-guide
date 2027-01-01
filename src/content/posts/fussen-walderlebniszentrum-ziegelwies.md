@@ -37,18 +37,18 @@ tags:
 quickAnswer: Walderlebniszentrum Ziegelwies in Füssen is a forest-education centre on the Lech river, right on the Bavarian–Tyrolean border. It has an exhibition, adventure trails and the Baumkronenweg treetop walk that crosses into Austria. The two forest trails are open at any time. The treetop walk and exhibition open 9am–7:30pm from May to mid-October, with shorter hours in spring and late autumn. Give it two to three hours and pair it with the Lechfall waterfall, a short walk away.
 faq:
   - q: Where is Walderlebniszentrum Ziegelwies and how do I get there from Füssen?
-    a: It's at Tiroler Straße 10, on the road south out of Füssen towards Reutte, beside the Lech river at the Austrian border. From the old town it's about a 30-minute walk past the Lechfall and over the Maxsteg footbridge. Regional buses towards Reutte also use this road, and there's parking on site.
+    a: It's at Tiroler Straße 10, on the road south out of Füssen towards Reutte, beside the Lech river at the Austrian border. From the old town it's about a 20-minute walk past the Lechfall and over the Maxsteg footbridge. Bus 100 towards Reutte stops at Ziegelwies Walderlebniszentrum, about 100 metres away, and visitor parking on site is free from 6am to 8pm.
   - q: What are the opening hours?
-    a: The Baumkronenweg treetop walk and the exhibition open daily 9am–7:30pm from 1 May to 15 October, and 10am–4:30pm from 16 October to 25 November. In March they open 10am–4pm and in April 10am–4:30pm. Winter opening varies, so check the official Ziegelwies website. The two forest trails are open at any time.
+    a: The Baumkronenweg treetop walk and the exhibition open daily 9am–7:30pm from 1 May to 15 October, and 10am–4:30pm from 16 October to 25 November. In March they open 10am–4pm and in April 10am–4:30pm, except in the Easter holidays, when they open 9am–6pm. Winter opening varies, so check the official Ziegelwies website. The two forest trails are open at any time.
   - q: How long should I spend there?
     a: Allow two to three hours for the exhibition, a trail and the treetop walk. Families using the play trails often stay longer.
   - q: Does the treetop walk really cross into Austria?
     a: Yes. The Baumkronenweg crosses the Bavarian–Tyrolean border, so you start in Germany and end up in Austria. A sign marks the border, and there's no checkpoint.
   - q: What else is nearby?
-    a: The Lechfall waterfall is on the walk back to town. Füssen's old town, the Hohes Schloss and the former St. Mang Abbey are about half an hour away on foot. The castles at Hohenschwangau are a short drive east.
+    a: The Lechfall waterfall is on the walk back to town. Füssen's old town, the Hohes Schloss and the former St. Mang Abbey are about 20 minutes away on foot. The castles at Hohenschwangau are a short drive east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A border you cross on a walkway
@@ -70,15 +70,15 @@ The treetop walk is the part most people come for. It's built from platforms and
 
 ## Getting to Tiroler Straße 10
 
-The centre sits on Tiroler Straße, the main road south out of Füssen towards Reutte in Austria. From the old town it's a flat walk of about 30 minutes. The nicest route goes past the **Lechfall**, the stepped weir and waterfall on the Lech, and over the Maxsteg footbridge.
+The centre sits on Tiroler Straße, the main road south out of Füssen towards Reutte in Austria. From the old town it's a flat walk of about 20 minutes. The nicest route goes past the **Lechfall**, the stepped weir and waterfall on the Lech, and over the Maxsteg footbridge.
 
-From Füssen station, allow a little longer on foot. Regional buses heading for Reutte also run along this road, so a local timetable is worth a look if you'd rather not walk.
+From Füssen station, allow 20 to 30 minutes on foot. If you'd rather not walk, take bus 100 towards Reutte to the Ziegelwies Walderlebniszentrum stop.
 
-Drivers will find parking near the entrance. Charges and rules are posted on site. In summer the space fills with day-trippers who are also doing the Neuschwanstein run, so coming early helps.
+Drivers will find parking near the entrance. Visitor parking is free from 6am to 8pm, and overnight stays in the car park are not allowed. In summer the space fills with day-trippers who are also doing the Neuschwanstein run, so coming early helps.
 
 ## Timing your visit
 
-From 1 May to 15 October the treetop walk and exhibition are open **every day, 9am–7:30pm**, which gives you long summer evenings to work with. From 16 October to 25 November they open 10am–4:30pm, in March 10am–4pm and in April 10am–4:30pm. In winter, check the website before you set out. The treetop walk closes in heavy rain, storms and snow. The two forest trails stay open all year, but nobody clears them in winter. That makes Ziegelwies a good afternoon stop once the Neuschwanstein tour is done.
+From 1 May to 15 October the treetop walk and exhibition are open **every day, 9am–7:30pm**, which gives you long summer evenings to work with. From 16 October to 25 November they open 10am–4:30pm, in March 10am–4pm and in April 10am–4:30pm, except in the Easter holidays, when they open 9am–6pm. In winter, check the website before you set out. The treetop walk closes in heavy rain, storms and snow. The two forest trails stay open all year, but nobody clears them in winter. The long summer hours make Ziegelwies a good afternoon stop once the Neuschwanstein tour is done.
 
 Plan on two to three hours if you do the exhibition, one trail and the treetop walk. Families with young children often stay longer on the play trails. Autumn is a strong season here: the beech and larch on the slopes above the Lech change colour, and you see it from canopy height.
 

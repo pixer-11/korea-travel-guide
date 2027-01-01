@@ -57,12 +57,12 @@ faq:
   - q: How long should I spend there?
     a: Budget 1.5 hours for a quick visit, or 2.5–3 hours if you want to see the temporary exhibitions and ramparts properly.
   - q: How do I get there from the train station?
-    a: It's about a 15–20 minute walk uphill through Annecy's old town; there's no dedicated on-site parking, so use a public car park in the old town if driving.
+    a: It's about a 10–15 minute walk uphill through Annecy's old town. If you drive, there are paid car parks right by the castle.
   - q: What's nearby afterwards?
     a: The old town's canals and the Palais de l'Isle are a short, mostly downhill walk away, along with plenty of cafés for a post-visit break.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -83,9 +83,9 @@ There's also a natural history section covering the geology and wildlife of the 
 
 ## Getting there
 
-The château sits at Place du Château, 74000 Annecy, right above the Vieille Ville. From the train station, it's a 15–20 minute walk through the old town's arcaded streets and canal bridges, genuinely part of the experience, not a detour.
+The château sits at Place du Château, 74000 Annecy, right above the Vieille Ville. From the train station, it's a 10–15 minute walk through the old town's arcaded streets and canal bridges, genuinely part of the experience, not a detour.
 
-If you'd rather not walk uphill, local buses stop near the old town and it's a short climb from there. There's no dedicated visitor parking at the castle itself, so leave the car in one of the old town's public car parks and walk up.
+If you'd rather not walk uphill, local buses stop near the old town and it's a short climb from there. If you drive, there are paid car parks right by the castle: the covered Parking du Château and an open one on Place du Château.
 
 ## When to go
 

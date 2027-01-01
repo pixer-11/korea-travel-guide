@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-itmad-ud-daula
-srcHash: '62865d0ad512'
+srcHash: 'f66b08f4edb2'
 title: 'Itmad-ud-Daula: Guía de viaje de Agra'
 description: Itmad-ud-Daula, el "Baby Taj" de mármol, se encuentra en la orilla este del Yamuna, en Moti Bagh, a unos 20-25 minutos en coche o auto-rickshaw del centro de Agra.
 quickAnswer: Itmad-ud-Daula, el "Baby Taj" de mármol, se encuentra en la orilla este del Yamuna, en Moti Bagh, a unos 20-25 minutos en coche o auto-rickshaw del centro de Agra. Abre todos los días desde el amanecer hasta la puesta de sol. Reserva entre 45 y 90 minutos y ve justo al amanecer, cuando la luz es más suave y hay menos gente. Es un monumento muy visitado, no un secreto, así que elegir bien el momento de la visita importa más que encontrarlo.
@@ -15,10 +15,10 @@ faq:
   - q: ¿Vale la pena visitar Itmad-ud-Daula si ya voy a ver el Taj Mahal?
     a: 'Sí: es el precursor arquitectónico del Taj, conocido por ser pionero en la construcción con mármol blanco y en la técnica de incrustación pietra dura, y su escala más pequeña permite estudiar de cerca la talla en piedra de una manera que las multitudes del Taj rara vez permiten.'
   - q: ¿Qué más hay cerca?
-    a: Chini ka Rauza y Mehtab Bagh están, ambos, a un corto trayecto más adelante sobre la misma orilla oriental del río, y combinan bien con Itmad-ud-Daula para un itinerario de medio día alejado de los sitios más concurridos de la orilla oeste.
+    a: Chini ka Rauza, a cerca de 1 km al norte en la misma orilla, y Mehtab Bagh, también a este lado del Yamuna y frente al Taj Mahal, combinan bien con Itmad-ud-Daula para un itinerario de medio día alejado de los sitios más concurridos de la orilla oeste.
 ---
 
-Llegas a Itmad-ud-Daula esperando un anticipo del Taj Mahal y te vas comprendiendo que, de los dos, es el edificio más íntimo y más finamente trabajado. Construido entre 1622 y 1628 por Nur Jahan, esposa del emperador Jahangir, como tumba para su padre Mirza Ghiyas Beg —el cortesano titulado Itmad-ud-Daula, o "Pilar del Estado"—, esta fue la primera estructura mogol construida enteramente de mármol blanco en lugar de arenisca roja, y la primera en emplear la pietra dura, la técnica de incrustación de piedras semipreciosas en mármol que más tarde alcanzaría su máxima expresión en el Taj.
+Llegas a Itmad-ud-Daula esperando un anticipo del Taj Mahal y te vas comprendiendo que, de los dos, es el edificio más íntimo y más finamente trabajado. Construido entre 1622 y 1628 por Nur Jahan, esposa del emperador Jahangir, como tumba para su padre Mirza Ghiyas Beg —el cortesano titulado Itmad-ud-Daula, o "Pilar del Estado"—, esta fue la primera estructura mogol construida enteramente de mármol blanco en lugar de arenisca roja, y la primera en hacer un uso extensivo de la pietra dura, la técnica de incrustación de piedras semipreciosas en mármol que más tarde alcanzaría su máxima expresión en el Taj.
 
 Los historiadores la consideran el puente arquitectónico entre ambas épocas, y en cuanto te plantas frente a sus muros con celosías caladas, ese linaje resulta evidente.
 
@@ -26,7 +26,7 @@ Los historiadores la consideran el puente arquitectónico entre ambas épocas, y
 
 El edificio es lo bastante pequeño como para contemplarlo de verdad y no solo fotografiarlo. Donde el Taj abruma por su escala, Itmad-ud-Daula recompensa la mirada de cerca: flores de piedra amarilla, negra y gris, copas de vino, cipreses y patrones geométricos incrustados en el mármol con tanta finura que algunos paneles parecen acuarelas vistas desde tres metros de distancia.
 
-Los jali (celosías de mármol calado) proyectan sombras cambiantes en forma de diamante sobre los cenotafios interiores a medida que el sol se desplaza, y las cuatro torres-minarete de las esquinas enmarcan un trazado de jardín que es un charbagh de manual: un jardín paradisíaco persa de cuatro cuadrantes dividido por canales de agua, un eco de lo que verás más tarde en el Taj, al otro lado del río.
+Los jali (celosías de mármol calado) proyectan sombras cambiantes en forma de diamante sobre los cenotafios interiores a medida que el sol se desplaza, y la tumba, con una torre en cada una de sus cuatro esquinas, se asienta en un jardín que es un charbagh de manual: un jardín paradisíaco persa de cuatro cuadrantes dividido por canales de agua, un eco de lo que verás más tarde en el Taj, al otro lado del río.
 
 ## Cómo llegar
 
@@ -52,4 +52,4 @@ Compra la entrada en la taquilla o a través del sistema oficial de reserva en l
 
 Dado que este sitio recibe un tráfico turístico intenso, el mejor truco de local es llegar justo a la apertura y no a media mañana, cuando los autobuses turísticos que vienen del Taj Mahal empiezan a hacer cruzar visitantes al otro lado del río. Vístete con recato y quítate los zapatos o usa los cubrezapatos que se proporcionan donde se indique, mantén la voz baja cerca de la cámara de los cenotafios y evita tocar los paneles de incrustación: el aceite de las manos deteriora la piedra a lo largo de siglos de contacto repetido.
 
-Combina la visita con Chini ka Rauza o Mehtab Bagh, ambos a un corto trayecto más adelante sobre la misma orilla del río, para completar un recorrido de medio día más completo por el lado este, más tranquilo, del Yamuna.
+Combina la visita con Chini ka Rauza, a cerca de 1 km al norte, o con Mehtab Bagh, frente al Taj Mahal, para completar un recorrido de medio día más completo por el lado este, más tranquilo, del Yamuna.

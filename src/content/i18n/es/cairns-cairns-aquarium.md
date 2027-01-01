@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cairns-cairns-aquarium
-srcHash: '820b1e5597b7'
+srcHash: '6be52a908160'
 title: 'Cairns Aquarium: guía de viaje (4.6★)'
 description: En el número 5 de Florence St, en Cairns City y a pocos pasos de la Esplanade, el Cairns Aquarium reúne más de 16.000 ejemplares repartidos en 9 ecosistemas, desde los ríos del interior hasta el arrecife. Con una valoración de 4.6★ (7466 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: A pocos pasos de la Esplanade, en el número 5 de Florence St (Cairns City), el Cairns Aquarium alberga más de 16.000 ejemplares repartidos en 9 ecosistemas que van de los ríos del interior al arrecife. Entre semana, la afluencia se mantiene bastante estable a lo largo del día. Los fines de semana conviene evitar la franja de 11:00 a 14:00, que es la de mayor concurrencia.
+quickAnswer: A pocos pasos de la Esplanade, en el número 5 de Florence St (Cairns City), el Cairns Aquarium alberga más de 16.000 ejemplares repartidos en 9 ecosistemas que van de los ríos del interior al arrecife. Abre todos los días de 9:30 a 15:30, con último acceso a las 14:30. Entre semana, la afluencia se mantiene bastante estable. Los fines de semana conviene evitar la franja de 11:00 a 14:00, que es la de mayor concurrencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Cairns Aquarium?
     a: Entre semana apenas hay diferencias de afluencia de una hora a otra, así que venga cuando más le convenga. Los fines de semana, procure llegar a la hora de apertura, a las 9:30, para adelantarse a la franja de mayor afluencia, de 11:00 a 14:00.
   - q: ¿Cuánto tiempo se necesita para visitar el Cairns Aquarium?
     a: Calcule entre dos y tres horas para recorrer los 9 ecosistemas, asistir a alguna de las charlas programadas y hacer una parada en la cafetería. Las familias con niños pequeños suelen quedarse más tiempo.
   - q: ¿Cómo se llega al Cairns Aquarium?
-    a: Se encuentra en el número 5 de Florence St, en Cairns City. Desde la mayoría de los alojamientos del centro (CBD) se llega dando un breve paseo, y está a pocas manzanas de la Esplanade y de la Lagoon, en dirección al interior.
+    a: Se encuentra en el número 5 de Florence St, en Cairns City. Desde la mayoría de los alojamientos del centro (CBD) se llega dando un breve paseo, y está a una manzana de la Esplanade.
   - q: ¿Es el Cairns Aquarium una buena opción para un día de lluvia?
     a: Sí. Toda la visita transcurre bajo techo, por lo que resulta una alternativa segura en la temporada de lluvias, cuando se cancelan las excursiones al arrecife o el tiempo empeora.
   - q: ¿Qué hay cerca del Cairns Aquarium?
@@ -29,10 +29,10 @@ Es una de las atracciones de Cairns con más reseñas y goza de valoraciones alt
 La dirección es 5 Florence St, Cairns City, dentro de la compacta cuadrícula del centro (CBD).
 
 - **A pie:** desde la mayoría de los hoteles y albergues céntricos se llega en menos de 15 minutos. Si parte de la Esplanade, camine hacia el interior por Florence St.
-- **Para completar el plan:** a pocas manzanas en dirección al mar están la Esplanade Lagoon y su paseo marítimo; después, los Cairns Night Markets son una buena opción para cenar.
+- **Para completar el plan:** a un corto paseo en dirección al mar están la Esplanade Lagoon y su paseo marítimo; después, los Cairns Night Markets son una buena opción para cenar.
 - **Combinado con el arrecife:** la Reef Fleet Terminal se sitúa en el extremo sur de la Esplanade. Si su barco al arrecife sale temprano y regresa tarde, programe la visita al acuario para otro día.
 
-El acuario abre todos los días de 9:30 a 15:30. Antes de ir, consulte la web oficial del Cairns Aquarium, también en los días festivos.
+El acuario abre todos los días de 9:30 a 15:30, con último acceso a las 14:30. Antes de ir, consulte la web oficial del Cairns Aquarium, también en los días festivos.
 
 ## Cuándo ir
 
@@ -47,7 +47,7 @@ Unas cuantas costumbres marcan la diferencia.
 - **Compre la entrada por internet.** En la web oficial figuran los precios vigentes y las posibles entradas combinadas o pases anuales. Si compra con antelación, evitará la cola de la taquilla los fines de semana más concurridos.
 - **Consulte las charlas y las sesiones de alimentación del día.** A lo largo de la jornada hay presentaciones programadas, y organizar el recorrido en torno a alguna de ellas es la forma más sencilla de ver a los animales en movimiento. Pida el horario al entrar.
 - **Infórmese sobre las experiencias guiadas.** En la web del acuario se anuncian visitas entre bastidores y programas fuera del horario habitual. Las plazas se agotan, así que reserve con antelación si alguna le interesa.
-- **Coma con vistas.** Como la cafetería del recinto da directamente al acuario, deje el almuerzo para después de la hora punta del fin de semana, una vez pasadas las 14:00.
+- **Coma con vistas.** El restaurante del recinto, Squire's Loft, tiene como telón de fondo una pared llena de vida marina. Si compra la entrada combinada con almuerzo, este se sirve de 12:00 a 14:00, así que organícese en función de ese horario.
 - **Pagos:** en toda Australia es habitual pagar con tarjeta o sin contacto, y en el mostrador no se esperan propinas.
 - **Normas frente al cristal:** desactive el flash. Rebota en el acrílico, estropea la foto y estresa a los animales.
 

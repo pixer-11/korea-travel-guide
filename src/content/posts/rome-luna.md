@@ -30,56 +30,34 @@ heroImage:
 place:
   id: ChIJaz0BeQBhLxMRHy7J8z89YRI
   name: LUNA by Faro - Caffè Specialty
-  address: 'Via delle Quattro Fontane, 175, 00184 Roma RM, Italy'
+  address: Via delle Quattro Fontane, 175, 00184 Roma RM, Italy
   rating: 4.5
   userRatingsTotal: 1205
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1324407110305918495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1324407110305918495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.9031972
   lng: 12.4884338
   phone: +39 06 4559 5900
-  openingHours:
-    - 'Monday: 8:00 AM – 4:00 PM'
-    - 'Tuesday: 8:00 AM – 4:00 PM'
-    - 'Wednesday: 8:00 AM – 4:00 PM'
-    - 'Thursday: 8:00 AM – 4:00 PM'
-    - 'Friday: 8:00 AM – 4:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
   priceLevel: 2
+  hoursOmitted: Published hours differ, check with Luna before you go
 tags:
   - rome
   - new & trending
-quickAnswer: Luna is a 2025 specialty coffee-and-brunch spot near Piazza Barberini, opened by the team behind Faro and Aliena Coffee Roasters, pairing a serious espresso program with an in-house bakery and a playful space-themed menu. It's best treated as a mid-morning or weekend brunch stop while exploring central Rome. Arrive without a fixed time slot expectation and confirm current hours before heading over, since new openings adjust schedules often in their first year.
+quickAnswer: Luna is a 2025 specialty coffee-and-brunch spot near Piazza Barberini, opened by the team behind Faro and Aliena Coffee Roasters, pairing a serious espresso program with an in-house bakery and a playful space-themed menu. It's best treated as a mid-morning or weekend brunch stop while exploring central Rome. Published hours differ, so check with Luna on 06 45595900 before heading over.
 faq:
   - q: How do I get to Luna in Rome?
-    a: >-
-      Take Metro Line A to Barberini station; Luna is near Piazza Barberini,
-      within a 10-15 minute walk of the Trevi Fountain and about 15-20 minutes
-      from the Spanish Steps.
+    a: Take Metro Line A to Barberini station; Luna is near Piazza Barberini, within a 10-15 minute walk of the Trevi Fountain and about 15-20 minutes from the Spanish Steps.
   - q: What is Luna known for?
-    a: >-
-      It's a specialty coffee and all-day brunch spot with an in-house bakery,
-      opened in 2025 by the team behind Faro and Aliena Coffee Roasters, known
-      for quality espresso and a playful space-themed menu.
+    a: It's a specialty coffee and all-day brunch spot with an in-house bakery, opened in 2025 by the team behind Faro and Aliena Coffee Roasters, known for quality espresso and a playful space-themed menu.
   - q: Do I need a reservation?
-    a: >-
-      Reservation policies for new openings can change quickly; check Luna's
-      current booking options online or via phone before visiting, especially
-      for weekend brunch.
+    a: Ask Luna directly, on 06 45595900 or at hello@lunabyfaro.com, especially before a weekend brunch.
   - q: What's the best time to visit?
-    a: >-
-      Weekday mid-mornings tend to be quieter; weekends are likely busier given
-      the brunch format, so arrive early or expect a wait.
+    a: Weekday mid-mornings tend to be quieter; weekends are likely busier given the brunch format, so arrive early or expect a wait.
   - q: What else is nearby?
-    a: >-
-      Palazzo Barberini and its Galleria Nazionale d'Arte Antica sit right on
-      the square, and the Trevi Fountain and Villa Borghese gardens are both
-      within easy walking distance.
+    a: Palazzo Barberini and its Galleria Nazionale d'Arte Antica are on Via delle Quattro Fontane, the same street as Luna, and the Trevi Fountain and Villa Borghese gardens are both within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Luna stands out
@@ -104,12 +82,12 @@ Given the pedigree of the team, expect a proper espresso program: quality beans 
 
 The space-themed menu naming is a playful touch that's become part of the shop's identity and social media presence since opening.
 
-Luna opened recently, so treat any dishes and prices you see online as a snapshot rather than a guarantee. Check the current menu and hours on Luna's social channels before making it the centerpiece of a morning.
+Confirm the menu and hours with Luna before making it the centerpiece of a morning.
 
 ## When to go
 
-Weekday mid-mornings (roughly 9:30-11:30) tend to be the calmer window for new brunch spots in Rome before the lunch crowd arrives, while weekends are likely busier given the brunch format and the buzz around a fresh opening. If you're coming specifically for a seat rather than a takeaway espresso, building in flexibility, or a backup café nearby, is wise for the first months after opening, since reservation policies and seating capacity for new venues often take time to stabilize.
+Weekday mid-mornings (roughly 9:30-11:30) tend to be the calmer window for brunch spots in Rome before the lunch crowd arrives, while weekends are likely busier given the brunch format. If you're coming specifically for a seat rather than a takeaway espresso, building in flexibility, or a backup café nearby, is wise.
 
 ## Nearby & tips
 
-Pair a visit with the Trevi Fountain, the Capuchin Crypt on Via Veneto, or a walk up toward Villa Borghese. Since Luna is close to the Barberini metro, it also works well as a coffee break before or after visiting the Galleria Nazionale d'Arte Antica in Palazzo Barberini itself, which sits right on the square. Confirm opening hours, whether reservations are accepted, and current offerings directly before visiting, as details for newly opened spots change quickly in the first year.
+Pair a visit with the Trevi Fountain, the Capuchin Crypt on Via Veneto, or a walk up toward Villa Borghese. Since Luna is close to the Barberini metro, it also works well as a coffee break before or after visiting the Galleria Nazionale d'Arte Antica in Palazzo Barberini itself, on the same street. Confirm opening hours, whether reservations are accepted, and what is on the menu directly before visiting.

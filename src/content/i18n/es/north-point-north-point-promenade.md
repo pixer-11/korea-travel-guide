@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: north-point-north-point-promenade
-srcHash: 'cef8c2205471'
+srcHash: 'ef3d79fc8d92'
 title: 'Paseo Marítimo de North Point: Guía de Viaje'
 description: El Paseo Marítimo de North Point es una estrecha franja de parque frente al puerto Victoria, en North Point, abierta las 24 horas y perfecta para disfrutar a primera hora de la mañana o al caer la noche, cuando el aire del puerto de contenedores se refresca y el perfil de la ciudad se ilumina.
 quickAnswer: El Paseo Marítimo de North Point es una estrecha franja de parque frente al puerto Victoria, en North Point, abierta las 24 horas y perfecta para disfrutar a primera hora de la mañana o al caer la noche, cuando el aire del puerto de contenedores se refresca y el perfil de la ciudad se ilumina. Es un lugar poco conocido si se compara con el paseo marítimo de Central, y aquí no hay aglomeraciones, aunque los fines de semana de 8:00 a 22:00 atraen al mayor número de vecinos que caminan, corren o pescan. Calcule entre 30 y 45 minutos, más si se detiene a contemplar la vista hacia Kowloon.
 faq:
   - q: ¿Cómo llego al Paseo Marítimo de North Point en MTR?
-    a: Baje en la estación de North Point (North Point Station), en la línea Island o en la línea Tseung Kwan O, y camine hacia el embarcadero de ferris o hacia Wan Fu Street. Al agua se llega en unos cinco a diez minutos.
+    a: Baje en la estación de North Point (North Point Station), en la línea Island o en la línea Tseung Kwan O, y camine hacia el embarcadero de ferris. Al agua se llega en unos cinco a diez minutos.
   - q: ¿Hay que pagar entrada?
     a: No. Es un paseo público y gratuito junto al mar, de acceso libre las 24 horas del día, todos los días.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
@@ -26,7 +26,7 @@ Desde aquí se contemplan vistas despejadas del puerto Victoria hacia Kowloon, c
 
 ## Cómo llegar
 
-El paseo discurre a lo largo del frente marítimo de North Point, a poca distancia a pie de la estación de MTR de North Point (líneas Island y Tseung Kwan O). Tome la salida hacia Wan Fu Street o hacia el embarcadero de ferris y diríjase hacia el norte, en dirección al mar: en cinco o diez minutos llegará a la barandilla.
+El paseo discurre a lo largo del frente marítimo de North Point, a poca distancia a pie de la estación de MTR de North Point (líneas Island y Tseung Kwan O). Tome la salida hacia el embarcadero de ferris y diríjase hacia el norte, en dirección al mar: en cinco o diez minutos llegará a la barandilla.
 
 Si viene desde Central o Wan Chai, el tranvía (conocido como "ding ding") le dejará a poca distancia tierra adentro, y resulta una forma económica y llena de encanto de llegar. El embarcadero de ferris de North Point también se encuentra justo al lado del paseo, así que si viene de Kowloon saltando de isla en isla, puede bajar del barco directamente al paseo.
 

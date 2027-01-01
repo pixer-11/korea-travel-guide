@@ -83,10 +83,10 @@ faq:
       since grassy terraces near the paddocks are set up for exactly that.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
-Most zoos make you queue at a ticket window before you've even decided if you want to be there. This one skips that step entirely: you park along the Route du Semnoz, walk up to the fence, and you're already looking at fallow deer grazing on a wooded slope.
+Most zoos make you queue at a ticket window before you've even decided if you want to be there. This one skips that step entirely: you park nearby, walk to the fence, and you're already looking at fallow deer grazing on a wooded slope.
 
 ## What Grande Jeanne actually is
 
@@ -98,7 +98,7 @@ The paths are unpaved and uneven in places, threading between wooden fences and 
 
 The address is 14 Route du Semnoz, on the road that climbs toward the Semnoz summit above Annecy town.
 
-- By car: around 15 minutes from central Annecy, following signs for Semnoz/Crêt de Chatillon; roadside parking near the entrance.
+- By car: around 15 minutes from central Annecy, following signs for Semnoz/Crêt de Chatillon; there is a car park a little further up the road.
 - By bike: a popular stop for cyclists training on the Semnoz climb, a route also known for its Tour de France history.
 - Admission: free, with no ticket counter and no set opening or closing time.
 
@@ -120,12 +120,12 @@ There's no on-site restaurant, so this isn't optional if you want a proper meal;
 
 ## Getting around the paddocks
 
-Because the park is open 24 hours with no staffed gate, there's also no guided tour structure and no printed map handed to you at an entrance. Signage along the paths identifies each enclosure, and the loop is walkable in roughly 45 minutes to an hour and a half depending on how long you linger.
+Because the park is open 24 hours with no staffed gate, there's no printed map handed to you at an entrance, though guided visits are offered to school groups. Signage along the paths identifies each enclosure, and the loop is walkable in roughly 45 minutes to an hour and a half depending on how long you linger.
 
 - Wear proper shoes: the ground is gravel and packed earth, with a real incline in sections.
 - Keep dogs leashed if you bring one; livestock and wild-adjacent species share the fence lines closely.
 - Come in late spring or early summer if you'd like to see young animals.
-- Add a walk if you have time. The park is also the starting point of the marked Circuit des Puisots trail.
+- Add a walk if you have time. The marked Puisots walk starts in Annecy, and at the end of it you can stop at the park to see the deer.
 - Combine it with the Semnoz summit road if you're driving up anyway, since the park sits on the same route as the Crêt de Chatillon viewpoint.
 
 ## Why it stays low-key despite being well known

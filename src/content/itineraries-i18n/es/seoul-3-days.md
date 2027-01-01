@@ -2,7 +2,7 @@
 lang: es
 slug: seoul-3-days
 sourceHash: f24602a1fb41f129da8ef9251c3ccb10958b385c
-sourceText: 67ec444630b9deca85db3c6123d56dc05766f7e5
+sourceText: 9f0fd0f6254b5802af6fbdd868a61464f10b715d
 title: 'Itinerario de 3 días por Seúl: mercados, palacios, Namsan y Mullae-dong'
 description: En tres días en Seúl, pruebe la comida del mercado de Jongno y recorra los callejones de Euljiro y el paseo junto al muro de piedra del palacio Deoksugung. Suba a Namsan al anochecer y reserve el último día para Yeouido, Yeonnam-dong y Mullae-dong.
 quickAnswer: El primer día, pruebe la comida callejera del mercado de Gwangjang y la cocina de templo de Sanchon. Visite Dongdaemun Design Plaza antes de terminar el día en Euljiro. El segundo día, camine del mercado de Namdaemun al palacio Deoksugung, suba a la Torre N Seoul en Namsan y termine con un cóctel en Zest. Tómese el tercer día con calma, con un paseo por el Parque de Yeouido, una pausa en una cafetería de Yeonnam-dong y una cena en Mullae-dong.
@@ -14,7 +14,7 @@ faq:
   - q: ¿Podré probar distintos platos locales?
     a: El primer día, pruebe las tortitas de judías mungo en el mercado de Gwangjang y almuerce cocina de templo en Sanchon. El segundo, busque los puestos de comida del mercado de Namdaemun. El tercero tendrá más tiempo para pasear por el parque y los barrios.
   - q: ¿Necesito reservar en algún lugar?
-    a: Reserve con antelación en Dallas Pizza, ya que solo atienden con reserva. Pida mesa también en Zest y, si puede, en Sanchon.
+    a: Reserve mesa en Dallas Pizza y en Zest y, si puede, también en Sanchon.
   - q: ¿Qué pasa si llueve durante el viaje?
     a: Consulte el plan del día. Si hay algún lugar cubierto al que pueda ir en caso de lluvia, lo encontrará allí como alternativa.
 days:
@@ -23,7 +23,7 @@ days:
   - label: Mercado de Namdaemun, muros de palacio y vistas de Namsan
     intro: Recorra el mercado de Namdaemun por la mañana y vaya a pie al palacio Deoksugung. Dedique la tarde a pasear por el recinto y junto al muro de piedra. Al anochecer, suba a Namsan para contemplar la ciudad antes de ir a Gangnam a tomar un cóctel en Zest.
   - label: Del Parque de Yeouido a los callejones de Mullae-dong
-    intro: Pase la mañana junto a los estanques del Parque de Yeouido. Por la tarde, vaya a Yeonnam-dong a tomar un café entre plantas. Llegue a Mullae-dong un poco antes de su reserva para cenar en Dallas Pizza y aproveche para ver los murales de los talleres.
+    intro: Pase la mañana junto a los estanques del Parque de Yeouido. Por la tarde, vaya a Yeonnam-dong a tomar un café entre plantas. Llegue a Mullae-dong un poco antes de cenar en Dallas Pizza y aproveche para ver los murales de los talleres.
 whys:
   seoul-gwangjang-market: Vaya directamente al callejón de comida por la mañana, antes de que llegue la gente a almorzar. Pruebe un bindaetteok, una tortita de judías mungo, o unos rollitos de mayak gimbap.
   seoul-sanchon: Después de probar la comida callejera por la mañana, siéntese a almorzar sin prisa en un callejón de Insadong-gil. Sanchon sirve un menú de cocina de templo sin carne, con pequeños platos acompañados de arroz y sopa.
@@ -35,6 +35,6 @@ whys:
   seoul-zest: Al bajar de Namsan, pruebe un cóctel preparado con destilados y sodas de la casa. Reserve para una noche entre semana, cuando hay menos gente, y tómese una hora y media para disfrutarlo sin prisa.
   seoul-yeouido-park: Pase una hora y media entre estanques y praderas sin coches. Las mañanas entre semana son tranquilas, sobre todo en primavera, cuando la calle de los cerezos, detrás de la Asamblea Nacional, atrae a mucha gente a la isla los fines de semana.
   seoul-plant-cafe-seoul-yeonnam: Busque una mesa junto a la ventana, entre las plantas de esta cafetería de Yeonnam-dong que parece un invernadero. Tiene una hora para tomar un café antes de ir a Mullae-dong.
-  seoul-dallas-pizza: Reserve mesa para cenar en Dallas Pizza, ya que solo atienden con reserva. Busque la pizzería en un callejón estrecho, junto a un taller metalúrgico en funcionamiento, y guarde un rato para ver los murales de los talleres de Mullae-dong.
+  seoul-dallas-pizza: Compruebe cómo atiende Dallas Pizza ese día y, si puede, reserve mesa para cenar. Busque la pizzería en un callejón estrecho, junto a un taller metalúrgico en funcionamiento, y guarde un rato para ver los murales de los talleres de Mullae-dong.
 rainWhys: {}
 ---

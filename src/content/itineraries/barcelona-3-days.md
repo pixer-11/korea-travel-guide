@@ -40,7 +40,7 @@ itinerary:
           transit: false
       - slug: barcelona-placa-nova
         slot: afternoon
-        why: Look for the palms between the Cathedral and Carrer del Bisbe. Here at Plaça Nova you can see where the medieval walls meet the Gothic Quarter.
+        why: Look for the palms between the Cathedral and Carrer del Bisbe. Here at Plaça Nova, two Roman towers stand on either side of the old gateway into the Gothic Quarter.
         dwellMin: 30
         walkToNext:
           km: 1.2

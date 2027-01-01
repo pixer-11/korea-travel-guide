@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: annecy-parc-animalier-de-la-grande-jeanne
-srcHash: 'f1ed5123b88f'
+srcHash: '6a9b48a6a824'
 title: 'Parc Animalier de la Grande Jeanne: guía de viaje de Annecy'
 description: 'El Parc Animalier de la Grande Jeanne se encuentra en las laderas bajas del Semnoz, unos 4 km por encima de Annecy; la entrada es gratuita, está abierto las 24 horas y no hay taquilla que retrase el acceso. 4,2★ (1.349 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parc Animalier de la Grande Jeanne se encuentra en las laderas bajas del Semnoz, unos 4 km por encima de Annecy. La entrada es gratuita, el parque está abierto las 24 horas y no hay taquilla que ralentice el acceso. Los fines de semana, el momento más tranquilo es entre las 7:00 y las 9:00, mientras que la mayor afluencia se da entre las 11:00 y las 17:00, así que llegar temprano permite evitar las multitudes. Conviene llevar un picnic y calzado cómodo para los caminos de grava, y tener en cuenta que aquí se ven gamos, ciervos comunes y muflones, no leones ni elefantes.
@@ -18,7 +18,7 @@ faq:
     a: No, el parque no cuenta con restaurante ni cafetería. Conviene llevar el propio picnic, ya que las terrazas de césped junto a los cercados están pensadas precisamente para eso.
 ---
 
-En la mayoría de los zoológicos hay que hacer cola en una taquilla antes incluso de decidir si merece la pena entrar. Aquí ese paso desaparece por completo: se aparca junto a la Route du Semnoz, se camina hasta la valla y ya se ven los gamos pastando en una ladera arbolada.
+En la mayoría de los zoológicos hay que hacer cola en una taquilla antes incluso de decidir si merece la pena entrar. Aquí ese paso desaparece por completo: se aparca cerca, se camina hasta la valla y ya se ven los gamos pastando en una ladera arbolada.
 
 ## Qué es realmente la Grande Jeanne
 
@@ -30,7 +30,7 @@ Los senderos no están pavimentados y en algunos tramos resultan irregulares, y 
 
 La dirección es 14 Route du Semnoz, en la carretera que asciende hacia la cima del Semnoz, por encima de la localidad de Annecy.
 
-- En coche: unos 15 minutos desde el centro de Annecy, siguiendo las indicaciones hacia Semnoz/Crêt de Chatillon; hay aparcamiento junto a la carretera, cerca de la entrada.
+- En coche: unos 15 minutos desde el centro de Annecy, siguiendo las indicaciones hacia Semnoz/Crêt de Chatillon; hay un aparcamiento un poco más arriba por la carretera.
 - En bicicleta: es una parada habitual para los ciclistas que entrenan en la subida del Semnoz, una ruta también conocida por su historia en el Tour de Francia.
 - Entrada: gratuita, sin taquilla y sin horario fijo de apertura ni de cierre.
 
@@ -52,12 +52,12 @@ No hay restaurante en el recinto, así que si se quiere comer algo consistente, 
 
 ## Cómo recorrer los cercados
 
-Al estar abierto las 24 horas y sin control en la entrada, el parque tampoco ofrece visitas guiadas ni entrega planos impresos a la llegada. La señalización a lo largo de los senderos identifica cada recinto, y el recorrido completo puede hacerse a pie en aproximadamente entre 45 minutos y una hora y media, según el tiempo que se dedique a cada parada.
+Al estar abierto las 24 horas y sin control en la entrada, el parque no entrega planos impresos en la entrada, aunque sí se ofrecen visitas guiadas a grupos escolares. La señalización a lo largo de los senderos identifica cada recinto, y el recorrido completo puede hacerse a pie en aproximadamente entre 45 minutos y una hora y media, según el tiempo que se dedique a cada parada.
 
 - Conviene usar calzado adecuado: el terreno es de grava y tierra compactada, con tramos de pendiente considerable.
 - Si se lleva perro, debe ir atado, ya que el ganado y las especies semisalvajes están muy cerca de las vallas.
 - Para ver a las crías, conviene venir a finales de primavera o principios de verano.
-- Si hay tiempo, merece la pena dar un paseo. El parque también es el punto de partida del sendero señalizado Circuit des Puisots.
+- Si hay tiempo, merece la pena dar un paseo. El paseo señalizado de Puisots comienza en Annecy y, al final, se puede parar en el parque para ver los gamos.
 - Se puede combinar la visita con la subida a la cima del Semnoz, ya que el parque se encuentra en la misma carretera que conduce al mirador del Crêt de Chatillon.
 
 ## Por qué sigue siendo un lugar discreto a pesar de ser conocido

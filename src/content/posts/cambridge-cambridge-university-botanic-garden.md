@@ -42,12 +42,12 @@ place:
 tags:
   - cambridge
   - park
-quickAnswer: Cambridge University Botanic Garden covers 40 acres on Brookside in south Cambridge. It is about a 10–15 minute walk from Cambridge railway station, with glasshouses, a lake and a café inside. It opens at 10am and closes at 3:30pm from November to January, 5pm in February, March and October, and 6pm from April to September. Weekdays between 10am and 11am are the quietest, and weekends from 11am until closing are the time to avoid.
+quickAnswer: Cambridge University Botanic Garden covers 40 acres on Brookside in south Cambridge. It is about a 5 to 10 minute walk from Cambridge railway station, with glasshouses, a lake and a café inside. It opens at 10am and closes at 3:30pm from November to January, 5pm in February, March and October, and 6pm from April to September. Weekdays between 10am and 11am are the quietest, and weekends from 11am until closing are the time to avoid.
 faq:
   - q: When is the quietest time to visit Cambridge University Botanic Garden?
     a: Weekdays between 10am and 11am are the quietest. Avoid weekends from 11am until closing, when it is at its busiest.
   - q: How do I get there from Cambridge railway station?
-    a: Walk up Station Road and Hills Road. It takes about 10–15 minutes to reach the Hills Road gate. The main address is 1 Brookside, CB2 1JE.
+    a: Walk up Station Road and Hills Road. It takes about 5 to 10 minutes to reach Station Road Gate on Hills Road. The main address is 1 Brookside, CB2 1JE.
   - q: What are the opening hours?
     a: The garden opens daily at 10am and closes at 3:30pm from November to January, 5pm in February, March and October, and 6pm from April to September. Last paid admission is 30 minutes before closing. The garden closes over Christmas, so check the official website for dates before you go.
   - q: How long should I spend there?
@@ -56,7 +56,7 @@ faq:
     a: Yes. The dedicated Winter Garden is planted for coloured stems, bark and winter scent, and the glasshouses give you warm shelter.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Forty acres between the station and the colleges
 
@@ -82,7 +82,7 @@ The Systematic Beds are the part of the garden that belongs to Cambridge alone. 
 
 It sounds dry, but in summer it is one of the most colourful parts of the garden. It also gets you comparing things you would never put side by side: a poppy relative next to a cabbage relative, say. Students still use the beds for teaching.
 
-Look out too for the tree grown from Isaac Newton's famous apple tree, near the Brookside side of the garden.
+Don't go looking for the garden's tree grown from Isaac Newton's famous apple tree: a storm blew it down in February 2022. The garden says grafted clones from it will be planted out when they are mature enough.
 
 ## A garden built for the grey months
 
@@ -92,7 +92,7 @@ Spring brings the species tulips. The garden holds several National Collections 
 
 ## Gates, trains and getting in
 
-The garden has more than one entrance. The address is 1 Brookside, but there are also gates on Bateman Street and on Hills Road, close to the station. Coming by train, walk up Station Road and Hills Road: Cambridge station is about a 10–15 minute walk away. From the city centre, head south down Trumpington Street and turn along Brookside.
+The garden has two entrances: Brookside Gate on Trumpington Road, and Station Road Gate on Hills Road, close to the station. Coming by train, walk up Station Road and Hills Road: Cambridge station is about 5 to 10 minutes away. From the city centre, head south down Trumpington Street and turn along Brookside.
 
 Driving into central Cambridge is slow and parking is limited. The Park & Ride buses, or a bike, make more sense. Cambridge is flat, and cycle racks near the gates fill up on sunny weekends.
 
@@ -115,4 +115,4 @@ If weekends are your only option, come right at 10am. Head straight for the glas
 
 The garden pairs well with the south side of town. The Fitzwilliam Museum on Trumpington Street is about a 10-minute walk north, and it is free to enter. Carry on past it and you reach Peterhouse, the oldest college, then Pembroke and the start of the central college stretch.
 
-Alternatively, follow Trumpington Road a little further to the Grantchester Meadows footpath. It's a classic Cambridge walk along the river Cam, best in long summer evenings after the garden itself has closed for the day.
+Alternatively, cross the Cam to Newnham and pick up the footpath through Grantchester Meadows, on the west bank. It's a classic Cambridge walk along the river Cam, best in long summer evenings after the garden itself has closed for the day.

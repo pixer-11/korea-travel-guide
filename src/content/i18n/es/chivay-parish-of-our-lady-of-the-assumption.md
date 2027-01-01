@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chivay-parish-of-our-lady-of-the-assumption
-srcHash: '2f03c32dd791'
+srcHash: '9686c7803b37'
 title: 'Parroquia de Nuestra Señora de la Asunción: guía de viaje de Chivay'
 description: La Parroquia de Nuestra Señora de la Asunción es la iglesia principal de la Plaza de Armas de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región peruana de Arequipa.
-quickAnswer: La Parroquia de Nuestra Señora de la Asunción es la iglesia principal de la Plaza de Armas de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región peruana de Arequipa. Bastan 20–30 minutos para recorrerla, idealmente antes o después de la excursión al cañón. Como no se publica un horario fijo de visitas, conviene consultar en la puerta los horarios de misa. La fiesta de la Asunción se celebra el 15 de agosto, pero la mayor celebración del pueblo es la de la Inmaculada Concepción, del 7 al 12 de diciembre.
+quickAnswer: La Parroquia de Nuestra Señora de la Asunción es la iglesia principal de la Plaza de Armas de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región peruana de Arequipa. En diciembre de 2026 había una restauración en marcha, con el final de las obras previsto para junio de 2027, así que conviene preguntar allí mismo si se puede entrar. Dedíquele 20–30 minutos antes o después de la excursión al cañón y mire si hay avisos en la puerta. La fiesta de la Asunción se celebra el 15 de agosto, pero la mayor celebración del pueblo es la de la Inmaculada Concepción, del 7 al 12 de diciembre.
 faq:
   - q: ¿Dónde se encuentra la Parroquia de Nuestra Señora de la Asunción de Chivay?
     a: Se alza en la Plaza de Armas, la plaza principal de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región de Arequipa. Su plus code es 997X+98C, Chivay, y el mercado y la mayoría de los hoteles quedan a pocas cuadras.
   - q: ¿Cuándo se puede entrar?
-    a: No hay un horario de visitas publicado, de modo que lo mejor es consultar los horarios expuestos en la puerta de la iglesia o preguntar en el hotel. Si se está celebrando misa, puede entrar en silencio y quedarse al fondo.
+    a: En diciembre de 2026 había en marcha una restauración de la iglesia, con el final de las obras previsto para junio de 2027. Pregunte en su hotel si se puede entrar y dónde se celebra la misa. Si se está celebrando misa, puede entrar en silencio y quedarse al fondo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 20 y 30 minutos. La mayoría de los visitantes aprovecha la tarde libre en Chivay del primer día de la excursión al Colca, ya que a la mañana siguiente se sale temprano hacia la Cruz del Cóndor.
   - q: ¿Se celebra alguna fiesta en la iglesia?
@@ -24,7 +24,7 @@ Chivay se encuentra a unos 3,600 metros de altitud. Esa cifra condiciona toda la
 
 Para la mayoría de los viajeros, Chivay es la parada para pasar la noche en la ruta de Arequipa a la Cruz del Cóndor. Los buses turísticos llegan a lo largo de la tarde, dejan a los pasajeros en los hoteles y vuelven a partir antes del amanecer rumbo al mirador de los cóndores. Mientras tanto, la Parroquia de Nuestra Señora de la Asunción permanece en la Plaza de Armas del pueblo, y casi todos los visitantes pasan de largo ante ella.
 
-Precisamente por eso merece la pena acercarse. No es un monumento con entrada, sino una parroquia en pleno uso. Los pocos que se detienen a verla la valoran muy bien de forma constante. Además, ofrece una mirada serena a la vida católica del Valle del Colca, mucho más antigua que la mayoría de los hoteles que la rodean.
+Precisamente por eso merece la pena acercarse. No es un monumento con entrada, sino una iglesia parroquial. Los pocos que se detienen a verla la valoran muy bien de forma constante. Además, ofrece una mirada serena a la vida católica del Valle del Colca, mucho más antigua que la mayoría de los hoteles que la rodean.
 
 ## Cómo llegar a la Plaza de Armas
 
@@ -34,7 +34,7 @@ Es imposible perderse. Chivay es un pueblo pequeño y todas sus calles principal
 - **En el pueblo:** diríjase a pie a la Plaza de Armas. El mercado cubierto y la mayoría de las cafeterías quedan a pocas cuadras.
 - **Plus code:** 997X+98C, Chivay. Si utiliza una aplicación de mapas, este código sitúa el marcador justo sobre la iglesia.
 
-En las excursiones de dos días al Colca suele haber tiempo libre en Chivay la primera tarde, que es el momento más cómodo para entrar.
+En las excursiones de dos días al Colca suele haber tiempo libre en Chivay la primera tarde, que es el momento más cómodo para ir a verla.
 
 ## Qué se ve
 
@@ -42,7 +42,7 @@ Durante el dominio español, el Colca fue un activo territorio de misiones. A pa
 
 Conviene ver la iglesia de Chivay como una introducción al valle más que como su joya principal. Si despierta su curiosidad, la iglesia de piedra que preside la plaza de Yanque queda a poca distancia en coche, y las excursiones matinales al mirador de los cóndores suelen detenerse allí.
 
-En el interior encontrará una nave única y alargada que conduce al altar, con bancas de madera e imágenes de devoción a lo largo de los muros. El lugar de honor lo ocupa la Virgen de la Asunción, patrona de la parroquia. Fíjese en cómo están vestidas y adornadas las imágenes, una labor que a menudo corre a cargo de familias del pueblo.
+Si puede entrar, encontrará una nave única y alargada que conduce al altar, con bancas de madera e imágenes de devoción a lo largo de los muros. El lugar de honor lo ocupa la Virgen de la Asunción, patrona de la parroquia. Fíjese en cómo están vestidas y adornadas las imágenes, una labor que a menudo corre a cargo de familias del pueblo.
 
 ## La Asunción a mediados de agosto
 
@@ -54,7 +54,7 @@ El Valle del Colca es también la cuna del Wititi, una danza de cortejo reconoci
 
 ## Visitar con discreción durante la misa
 
-Los vecinos de Chivay acuden a esta iglesia todas las semanas, por lo que importa más su comportamiento que la hora de llegada.
+Esta es la parroquia de los vecinos de Chivay, por lo que importa más su comportamiento que la hora de llegada.
 
 - **Consulte la puerta.** Los horarios de misa suelen estar expuestos en la entrada. Como no se publica un horario de visitas, confírmelo allí mismo o pregunte en su hotel.
 - **Durante el oficio,** quédese al fondo, no recorra los pasillos y deje las fotos para más tarde.

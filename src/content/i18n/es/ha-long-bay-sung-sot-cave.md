@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ha-long-bay-sung-sot-cave
-srcHash: '17262ee952a9'
+srcHash: '461a87933457'
 title: 'Cueva Sung Sot: Guía de viaje de la bahía de Ha Long'
 description: La cueva Sung Sot (Sorpresa), en la isla Bo Hon, en la bahía de Ha Long, es la cueva más grande y más visitada de la bahía, a la que solo se llega en barco, normalmente como parada en un crucero de un día o en un itinerario nocturno en junco.
 quickAnswer: La cueva Sung Sot (Sorpresa), en la isla Bo Hon, en la bahía de Ha Long, es la cueva más grande y más visitada de la bahía, a la que solo se llega en barco, normalmente como parada en un crucero de un día o en un itinerario nocturno en junco. Reserva entre 45 y 60 minutos para recorrer a pie las dos cámaras conectadas por escaleras de piedra iluminadas, y ve a primera hora de la mañana o a última de la tarde para evitar la avalancha de grupos turísticos. Está en la Ruta 2, una de las rutas turísticas establecidas de la bahía, así que comprueba que tu crucero incluya Sung Sot antes de reservar.
@@ -40,7 +40,7 @@ El recorrido por Sung Sot es en un solo sentido y está bien señalizado con pas
 
 Los guías suelen detenerse para señalar una roca que, según dicen, se asemeja a una piedra fálica asociada a una leyenda local sobre una princesa y un pescador, una de las historias populares más conocidas de la cueva. Es fácil hacer fotos, aunque los trípodes no son prácticos dado el flujo de visitantes; un teléfono o un objetivo luminoso se las arregla bien con la poca luz.
 
-Más allá de la sala principal, una abertura lateral enmarca una auténtica sorpresa: una vista repentina sobre los islotes de la bahía y sus aguas turquesas, de donde se dice que proviene el nombre de la cueva. Este mirador es un lugar natural para detenerse unos minutos antes de bajar de vuelta.
+Más allá de la sala principal, una abertura lateral enmarca una vista repentina sobre los islotes de la bahía y sus aguas turquesas. Este mirador es un lugar natural para detenerse unos minutos antes de bajar de vuelta.
 
 ## Cuándo ir
 

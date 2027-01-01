@@ -59,14 +59,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Between 9am and 10am, on both weekdays and weekends. Avoid weekends from 12pm to 3pm, when it is busiest.
   - q: What are the opening hours?
-    a: It opens 9am–5pm every day, with last entry at 4pm. During Ramadan last entry is at 2pm.
+    a: It opens 9am–5pm every day, with last entry at 4pm. During Ramadan it closes at 3pm, with last entry at 2pm.
   - q: How long should I spend there?
     a: Allow 1.5–2 hours for the museum. Add another 1–2 hours for the Hanging Church, Abu Serga and Ben Ezra Synagogue nearby.
   - q: What should I not miss?
     a: The Nag Hammadi codices, the al-Mudil Psalter, the carved stone from the Bawit and Saqqara monasteries, and the woven Coptic textiles.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Through the gate on Mari Gerges
@@ -89,7 +89,7 @@ The labels are in English and Arabic but brief. Background reading beforehand he
 
 ## Timing and the walk around it
 
-The museum opens 9am–5pm every day. Last entry is at 4pm, or at 2pm during Ramadan. Crowds are lightest from 9am to 10am on both weekdays and weekends.
+The museum opens 9am–5pm every day. Last entry is at 4pm. During Ramadan it closes early, at 3pm, with last entry at 2pm. Crowds are lightest from 9am to 10am on both weekdays and weekends.
 
 Try not to arrive between 12pm and 3pm on weekends. That is when tour groups doing a half-day loop of Coptic Cairo arrive together and the textile rooms get crowded. Leave the museum for last, after the churches, and you will meet those groups head-on.
 

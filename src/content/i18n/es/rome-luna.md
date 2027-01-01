@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: rome-luna
-srcHash: '031ea38ec103'
+srcHash: '64ad79406f7a'
 title: Luna en Roma
 description: Luna es un local de especialidad de café y brunch abierto en 2025 cerca de Piazza Barberini, creado por el equipo de Faro y Aliena Coffee Roasters, que combina un serio programa de espresso con una panadería propia y una carta lúdica con temática espacial.
-quickAnswer: 'Luna es un local de especialidad de café y brunch abierto en 2025 cerca de Piazza Barberini, creado por el equipo de Faro y Aliena Coffee Roasters, que combina un serio programa de espresso con una panadería propia y una carta lúdica con temática espacial. Lo mejor es verlo como una parada de media mañana o de brunch de fin de semana mientras se explora el centro de Roma: conviene llegar sin esperar un horario fijo y confirmar los horarios actuales antes de ir, ya que las aperturas nuevas suelen ajustar sus horarios con frecuencia durante su primer año.'
+quickAnswer: Luna es un local de especialidad de café y brunch abierto en 2025 cerca de Piazza Barberini, creado por el equipo de Faro y Aliena Coffee Roasters, que combina un serio programa de espresso con una panadería propia y una carta lúdica con temática espacial. Lo mejor es verlo como una parada de media mañana o de brunch de fin de semana mientras se explora el centro de Roma. Los horarios publicados no coinciden, así que consulta con Luna en el 06 45595900 antes de ir.
 faq:
   - q: ¿Cómo llego a Luna en Roma?
     a: Toma la Línea A del metro hasta la estación Barberini; Luna está cerca de Piazza Barberini, a 10-15 minutos a pie de la Fontana de Trevi y a unos 15-20 minutos de la Escalinata de la Plaza de España (Spanish Steps).
   - q: ¿Por qué es conocido Luna?
     a: Es un local de café de especialidad y brunch todo el día con panadería propia, abierto en 2025 por el equipo de Faro y Aliena Coffee Roasters, conocido por su espresso de calidad y su carta lúdica con temática espacial.
   - q: ¿Necesito reserva?
-    a: Las políticas de reserva de los locales recién abiertos pueden cambiar rápidamente; consulta las opciones de reserva actuales de Luna en línea o por teléfono antes de ir, especialmente para el brunch de fin de semana.
+    a: Pregunta directamente a Luna, en el 06 45595900 o en hello@lunabyfaro.com, sobre todo antes de un brunch de fin de semana.
   - q: ¿Cuál es el mejor momento para ir?
     a: Las mañanas de días de semana suelen ser más tranquilas; los fines de semana probablemente haya más ambiente dado el formato de brunch, así que conviene llegar temprano o contar con esperar.
   - q: ¿Qué más hay cerca?
-    a: El Palazzo Barberini y su Galleria Nazionale d'Arte Antica están justo en la plaza, y tanto la Fontana de Trevi como los jardines de Villa Borghese están a poca distancia a pie.
+    a: El Palazzo Barberini y su Galleria Nazionale d'Arte Antica están en Via delle Quattro Fontane, la misma calle que Luna, y tanto la Fontana de Trevi como los jardines de Villa Borghese están a poca distancia a pie.
 ---
 
 ## Por qué destaca Luna
@@ -40,12 +40,12 @@ Dada la trayectoria del equipo, se puede esperar un programa de espresso serio: 
 
 El nombre lúdico de la carta con temática espacial es un toque distintivo que se ha convertido en parte de la identidad del local y de su presencia en redes sociales desde su apertura.
 
-Luna acaba de abrir. Conviene tratar cualquier detalle que se vea en línea como una foto del momento y no como una garantía, y revisar directamente la carta y los horarios actuales en las redes sociales de Luna antes de convertirlo en el centro de una mañana.
+Confirma la carta y los horarios con Luna antes de convertirlo en el centro de una mañana.
 
 ## Cuándo ir
 
-Las mañanas de días de semana (aproximadamente entre las 9:30 y las 11:30) suelen ser el momento más tranquilo en los locales de brunch nuevos en Roma antes de que llegue la clientela del mediodía, mientras que los fines de semana probablemente haya más ambiente dado el formato de brunch y el interés que genera una apertura reciente. Si vas específicamente buscando mesa y no solo un espresso para llevar, conviene tener flexibilidad — o una cafetería alternativa cerca — durante los primeros meses tras la apertura, ya que las políticas de reserva y la capacidad de los locales nuevos suelen tardar en estabilizarse.
+Las mañanas de días de semana (aproximadamente entre las 9:30 y las 11:30) suelen ser el momento más tranquilo en los locales de brunch en Roma antes de que llegue la clientela del mediodía, mientras que los fines de semana probablemente haya más ambiente dado el formato de brunch. Si vas específicamente buscando mesa y no solo un espresso para llevar, conviene tener flexibilidad o una cafetería alternativa cerca.
 
 ## Cerca de allí y consejos
 
-Combina la visita con la Fontana de Trevi, la Cripta de los Capuchinos en Via Veneto, o un paseo hacia Villa Borghese. Como Luna está cerca del metro Barberini, también funciona bien como pausa para el café antes o después de visitar la Galleria Nazionale d'Arte Antica en el propio Palazzo Barberini, que está justo en la plaza. Confirma los horarios de apertura, si se aceptan reservas y la oferta actual directamente antes de ir, ya que los detalles de los locales recién abiertos cambian rápido durante su primer año.
+Combina la visita con la Fontana de Trevi, la Cripta de los Capuchinos en Via Veneto, o un paseo hacia Villa Borghese. Como Luna está cerca del metro Barberini, también funciona bien como pausa para el café antes o después de visitar la Galleria Nazionale d'Arte Antica en el propio Palazzo Barberini, en la misma calle. Antes de ir, confirma directamente los horarios de apertura, si se aceptan reservas y qué hay en la carta.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bohol-bilar-man-made-forest
-srcHash: 'd33b5a691c63'
+srcHash: 'a0ea49a8e35a'
 title: 'Bosque Artificial de Bilar: Guía de Viaje de Bohol'
 description: El Bosque Artificial de Bilar (Bilar Man-Made Forest) es un bosque de caobas que crecen muy juntas a ambos lados de la Loay Interior Road a lo largo de 2 kilómetros entre Bilar y Loboc, a unos 45-55 minutos en auto o van desde Tagbilaran City, y se combina fácilmente con las Chocolate Hills y el río Loboc en una excursión de un solo día.
 quickAnswer: El Bosque Artificial de Bilar (Bilar Man-Made Forest) es un bosque de caobas que crecen muy juntas a ambos lados de la Loay Interior Road a lo largo de 2 kilómetros entre Bilar y Loboc, a unos 45-55 minutos en auto o van desde Tagbilaran City, y se combina fácilmente con las Chocolate Hills y el río Loboc en una excursión de un solo día. Reserva entre 15 y 30 minutos para tomar fotos en los apartaderos junto a la carretera y en el mirador; es más bien una parada de paso para hacer fotos que un destino de senderismo. Ve temprano por la mañana o al final de la tarde, cuando la luz se filtra en ángulo a través del dosel de árboles y los autobuses turísticos todavía no han saturado el arcén.
 faq:
   - q: ¿Cómo llego al Bosque Artificial de Bilar?
-    a: Está en la Loay Interior Road, entre Loboc y Bilar, a unos 45-55 minutos en auto, van o habal-habal desde Tagbilaran City. No hay una ruta directa de jeepney público, así que la mayoría de los visitantes llegan en scooter alquilado, auto privado o un tour rural contratado que también incluye las Chocolate Hills y el río Loboc.
+    a: Está en la Loay Interior Road, entre Loboc y Bilar, a unos 45-55 minutos en auto, van o habal-habal desde Tagbilaran City. Los autobuses de Tagbilaran a Carmen usan esta carretera y se puede pedir que paren por el camino, pero la mayoría de los visitantes llegan en scooter alquilado, auto privado o un tour rural contratado que también incluye las Chocolate Hills y el río Loboc.
   - q: ¿Hay tarifa de entrada?
     a: 'No existe una caseta de boletos formal: el bosque es un corredor de carretera pública con un mirador y apartaderos junto a la vía, por lo que normalmente no hay costo de entrada, aunque algunos puestos pequeños venden bocadillos y souvenirs (lleva efectivo).'
   - q: ¿Cuánto tiempo debería quedarme aquí?
@@ -32,7 +32,7 @@ El efecto es menos el de un "bosque" en sentido silvestre y más el de una cated
 
 ## Cómo llegar
 
-El Bosque Artificial de Bilar se encuentra en la Loay Interior Road, entre Loboc y Bilar, en el interior de Bohol, a unos 45 a 55 minutos en auto o habal-habal desde Tagbilaran City y a unos 15-20 minutos más allá de la zona del río Loboc si vienes desde la costa. La mayoría de los visitantes llegan como parte de una parada en un tour rural en van o triciclo contratado que también incluye las Chocolate Hills, el Santuario de Tarsiers y Loboc; no hay un jeepney público que te deje convenientemente en el mirador, así que un vehículo privado, un scooter alquilado o un tour organizado son la forma práctica de llegar.
+El Bosque Artificial de Bilar se encuentra en la Loay Interior Road, entre Loboc y Bilar, en el interior de Bohol, a unos 45 a 55 minutos en auto o habal-habal desde Tagbilaran City y a unos 15-20 minutos más allá de la zona del río Loboc si vienes desde la costa. La mayoría de los visitantes llegan como parte de una parada en un tour rural en van o triciclo contratado que también incluye las Chocolate Hills, el Santuario de Tarsiers y Loboc; los autobuses entre Tagbilaran y Carmen pasan por esta carretera y pueden dejarte de camino, pero un vehículo privado, un scooter alquilado o un tour organizado son la forma más fácil de llegar.
 
 La carretera en sí atraviesa el bosque en línea recta, así que aunque tu itinerario no lo incluya como parada, pasarás por él de camino a las Chocolate Hills o de regreso.
 

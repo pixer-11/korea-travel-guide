@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: barcelona-placa-nova
-srcHash: '7b20b5f3c03b'
+srcHash: '947291fad72a'
 title: 'Plaça Nova: Guía de viaje de Barcelona'
-description: Plaça Nova es la pequeña plaza bordeada de palmeras justo donde las murallas medievales de Barcelona se encuentran con el Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe.
-quickAnswer: Plaça Nova es la pequeña plaza bordeada de palmeras justo donde las murallas medievales de Barcelona se encuentran con el Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe. Se puede ver fácilmente en 15-20 minutos, es mejor visitarla a primera hora de la mañana antes de que la Catedral se llene de gente, y merece la pena combinarla con un paseo por la Carrer del Bisbe hasta la Plaça Sant Jaume.
+description: Plaça Nova es la pequeña plaza bordeada de palmeras justo donde una puerta romana de Barcelona da paso al Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe.
+quickAnswer: Plaça Nova es la pequeña plaza bordeada de palmeras justo donde una puerta romana de Barcelona da paso al Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe. Se puede ver fácilmente en 15-20 minutos, es mejor visitarla a primera hora de la mañana antes de que la Catedral se llene de gente, y merece la pena combinarla con un paseo por la Carrer del Bisbe hasta la Plaça Sant Jaume.
 faq:
   - q: ¿Cómo se llega a Plaça Nova?
     a: Toma la Línea 4 de metro hasta Jaume I (unos 5 minutos a pie) o la Línea 3 hasta Liceu (8-10 minutos a pie). Una vez que llegas, todo es peatonal, justo frente a la Catedral de Barcelona.
@@ -15,20 +15,20 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: 'No: Plaça Nova es una plaza pública abierta y no requiere entrada. Entrar en la propia Catedral, si continúas la visita, sí tiene un precio de admisión aparte.'
   - q: ¿Qué hay cerca que merezca la pena combinar con la visita?
-    a: Camina por la Carrer del Bisbe en dirección a la Plaça Sant Jaume para ver más arquitectura del Barrio Gótico, o entra en la Catedral de Barcelona, cuya entrada principal da directamente a la plaza.
+    a: Camina por la Carrer del Bisbe en dirección a la Plaça Sant Jaume para ver más arquitectura del Barrio Gótico, o entra en la Catedral de Barcelona, cuya entrada principal está muy cerca, en el Pla de la Seu.
 ---
 
 ## Por qué Plaça Nova merece una parada
 
 La mayoría de los visitantes pasan de largo por esta plaza camino a las puertas de la Catedral. Ese es el error. Plaça Nova es donde Barcelona realmente te muestra sus capas de historia, si te detienes aunque sea cinco minutos.
 
-Colócate en el centro y mira hacia arriba. A un lado, dos torres romanas circulares flanquean un tramo de la antigua muralla de la ciudad, el fragmento visible más antiguo que queda de Barcino. Al otro, la fachada neogótica de la Catedral de la Santa Cruz y Santa Eulalia se alza en piedra clara. Entre ambas, un edificio moderno luce un friso de estilo grafiti diseñado por Pablo Picasso, un contraste extraño y lúdico frente a 2.000 años de mampostería.
+Colócate en el centro y mira hacia arriba. A un lado, dos torres romanas circulares se alzan a ambos lados de la Carrer del Bisbe, donde antaño se abría una de las cuatro puertas de Barcino. Al otro, la fachada neogótica de la Catedral de la Santa Cruz y Santa Eulalia se alza en piedra clara. Entre ambas, un edificio moderno luce un friso de estilo grafiti diseñado por Pablo Picasso, un contraste extraño y lúdico frente a 2.000 años de mampostería.
 
 ## Qué verás realmente aquí
 
 La plaza en sí es compacta, más un cruce ensanchado que una plaza propiamente dicha, pero está llena de detalles que merece la pena observar.
 
-- Las torres defensivas romanas y dos arcos reconstruidos en 1958 para señalar el punto por donde el acueducto entraba en la ciudad romana
+- Las torres defensivas romanas y, adosado a una de ellas, el arranque de un arco del acueducto reconstruido en 1958
 - La fachada principal de la Catedral y sus torres campanario, especialmente impresionantes con la luz del atardecer
 - El friso de Picasso en el edificio del Col·legi d'Arquitectes
 - El inicio de la Carrer del Bisbe, el estrecho callejón gótico que conduce hacia la Plaça Sant Jaume
@@ -52,7 +52,7 @@ Evita el mediodía en temporada alta si puedes. La piedra desprende calor, hay p
 Trata Plaça Nova como una pausa, no como un destino en sí: así es como realmente funciona mejor.
 
 - **Ve temprano.** Los locales que cruzan por aquí camino al trabajo lo hacen antes de las 9:00, cuando la plaza se parece más a un cruce tranquilo que a una parada fotográfica.
-- **Mira también hacia abajo, no solo hacia arriba.** Incrustadas en el pavimento cerca de las torres hay pequeñas marcas que señalan el antiguo límite de la ciudad romana, fáciles de pasar por alto si solo miras la fachada.
+- **Busca las letras.** Donde la plaza se une con la Avinguda de la Catedral, unas grandes letras forman la palabra Bàrcino, un poema visual de Joan Brossa instalado en 1994.
 - **Evita el gentío de las visitas guiadas.** Los free tours a menudo empiezan o hacen parada aquí; si ves a un grupo reuniéndose con paraguas o carteles plastificados, espera diez minutos o da la vuelta a la manzana y regresa después.
 - **Sin entrada, sin coste.** Esta es una plaza pública abierta, así que no hay nada que reservar ni que pagar: el único coste es tu tiempo.
 - **Sigue caminando.** Los locales rara vez se detienen mucho tiempo; usan la plaza como puerta de entrada a la Carrer del Bisbe y al resto del Barrio Gótico. Haz lo mismo y pasarás desapercibido.

@@ -55,7 +55,7 @@ faq:
   - q: What's the best time of day to visit to avoid crowds?
     a: Early morning or late afternoon slots see fewer simultaneous tour groups; midday tends to be the most congested as multiple cruise boats often arrive together.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -78,7 +78,7 @@ The route through Sung Sot is one-directional and well-marked with walkways and 
 
 Guides often pause to point out a rock said to resemble a phallic stone associated with a local legend of a princess and a fisherman, one of the cave's better-known folk stories. Photography is easy, but tripods aren't practical with so many people moving through. A phone or a fast lens handles the low light well.
 
-Beyond the main hall, a side opening frames a genuine surprise: a sudden view over the bay's islets and turquoise water, which is where the cave's name is said to originate. This lookout is a natural spot to linger a few minutes before heading back down.
+Beyond the main hall, a side opening frames a sudden view over the bay's islets and turquoise water. This lookout is a natural spot to linger a few minutes before heading back down.
 
 ## When to go
 

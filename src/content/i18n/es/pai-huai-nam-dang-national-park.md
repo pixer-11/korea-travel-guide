@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pai-huai-nam-dang-national-park
-srcHash: '7427badb362c'
+srcHash: '195f4a9f28f7'
 title: 'Parque Nacional Huai Nam Dang: guía de viaje desde Pai (4.6★)'
 description: 'El Parque Nacional Huai Nam Dang se extiende sobre la frontera entre Pai y Chiang Mai, a caballo entre los distritos de Pai y Mae Taeng, y es célebre por el mar de nubes que se ve al amanecer desde el mirador de Doi Kew Lom. 4.6★ (885 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Huai Nam Dang se extiende sobre la frontera entre Pai y Chiang Mai, a caballo entre los distritos de Pai y Mae Taeng, y es célebre por el mar de nubes que se ve al amanecer desde el mirador de Doi Kew Lom. Abre todos los días de 6:00 a 18:00 y, a diferencia del Cañón de Pai o el Land Split, se mantiene realmente tranquilo incluso en temporada alta. Si es posible, conviene planear la visita para el amanecer, ya que el manto de nubes suele disiparse a media mañana.
@@ -34,7 +34,7 @@ Esa ventana tan breve explica por qué el estacionamiento cercano al mirador se 
 
 ## Aguas termales y cascadas más allá del mirador
 
-El nombre de Huai Nam Dang (literalmente, "arroyo de fuego rojo") hace referencia a su actividad geotérmica, y el parque incluye zonas de aguas termales separadas del camino principal hacia el mirador. Son piscinas más tranquilas y menos desarrolladas que las de los complejos termales comerciales de otras partes de la región, con agua natural rica en minerales.
+Huai Nam Dang toma su nombre de una cascada de cuatro niveles situada en el parque, y el parque incluye además zonas de aguas termales separadas del camino principal hacia el mirador. Son piscinas más tranquilas y menos desarrolladas que las de los complejos termales comerciales de otras partes de la región, con agua natural rica en minerales.
 
 Las cascadas dispersas en las zonas boscosas son un buen complemento para una visita más pausada de medio día, si el plan no se limita solo al amanecer. Los senderos entre un punto y otro no siempre están claramente señalizados en inglés, por lo que conviene llevar un mapa local o contar con un guía que conozca bien el parque si se piensa explorar más allá del mirador.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: manila-jose-rizal-monument
-srcHash: 'b2ef6f795085'
+srcHash: '8d938fb57f65'
 title: 'Monumento a José Rizal: Guía de viaje de Manila (4.6★)'
-description: 'El Monumento a José Rizal se encuentra en el extremo de Roxas Boulevard del parque Rizal, en Ermita, Manila, y permanece abierto de 5:00 a 22:00, aunque el cambio de guardia y la mejor luz se dan a primera hora de la mañana o cerca del atardecer. 4.6★ (3,252 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Monumento a José Rizal se encuentra en el extremo de Roxas Boulevard del parque Rizal, en Ermita, Manila, y permanece abierto de 5:00 a 22:00, aunque el cambio de guardia y la mejor luz se dan a primera hora de la mañana o cerca del atardecer. Al tratarse de un lugar muy conocido, los fines de semana de 7:00 a 22:00 son los momentos de mayor afluencia, así que conviene ir un día laborable por la mañana. Calcule entre 30 y 45 minutos para el monumento en sí, más tiempo si además recorre el parque que lo rodea.
+description: 'El Monumento a José Rizal se encuentra en el extremo de Roxas Boulevard del parque Rizal, en Ermita, Manila, y permanece abierto de 5:00 a 22:00, y la mejor luz se da a primera hora de la mañana o cerca del atardecer. 4.6★ (3,252 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Monumento a José Rizal se encuentra en el extremo de Roxas Boulevard del parque Rizal, en Ermita, Manila, y permanece abierto de 5:00 a 22:00, y la mejor luz se da a primera hora de la mañana o cerca del atardecer. Al tratarse de un lugar muy conocido, los fines de semana de 7:00 a 22:00 son los momentos de mayor afluencia, así que conviene ir un día laborable por la mañana. Calcule entre 30 y 45 minutos para el monumento en sí, más tiempo si además recorre el parque que lo rodea.
 faq:
   - q: ¿Cuánto cuesta visitar el Monumento a José Rizal?
     a: 'Nada: es un monumento público y gratuito dentro del parque Rizal, sin entrada ni para el monumento ni para la plaza que lo rodea.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos leyendo las placas y viendo la ceremonia de la guardia, y más tiempo si además continúan por el resto del parque Rizal.
   - q: ¿Cómo llegar en transporte público?
-    a: Tome la línea LRT-1 hasta la estación United Nations y camine unos 10-15 minutos hacia el norte a través del parque Rizal hasta llegar al monumento, en Roxas Boulevard.
+    a: Tome la línea LRT-1 hasta la estación United Nations y camine unos 10-15 minutos hacia el oeste a través del parque Rizal hasta llegar al monumento, en Roxas Boulevard.
   - q: ¿Qué otros lugares cercanos merece la pena combinar con esta visita?
     a: El Fuerte Santiago y la ciudad amurallada de Intramuros, donde Rizal estuvo preso antes de su ejecución, están a poca distancia a pie o a un breve trayecto en vehículo.
 ---
@@ -28,7 +28,7 @@ El monumento en sí es de escala modesta: una escultura de bronce de José Rizal
 
 El monumento marca el extremo suroeste del parque Rizal (Luneta), justo donde Roxas Boulevard se encuentra con la bahía. La dirección es 1225 Roxas Blvd, Ermita.
 
-- **En LRT-1:** Baje en la estación United Nations y camine unos 10-15 minutos hacia el norte a través del parque.
+- **En LRT-1:** Baje en la estación United Nations y camine unos 10-15 minutos hacia el oeste a través del parque.
 - **En taxi o aplicaciones de transporte:** Pida que lo lleven a "Rizal Park" o "Luneta"; los conductores conocen ambos nombres.
 - **A pie:** Es una parada fácil de sumar si ya se encuentra en Intramuros o en el Manila Ocean Park, ambos a poca distancia a pie o a un breve trayecto en triciclo.
 
@@ -36,7 +36,7 @@ El monumento marca el extremo suroeste del parque Rizal (Luneta), justo donde Ro
 
 El monumento se alza dentro de un pequeño estanque reflectante, a menudo rodeado por una baja cerca de cadena, con dos guardias ceremoniales apostados cerca. Las placas de bronce de la base recogen las últimas palabras de Rizal y relatan cómo fue ejecutado cerca de allí.
 
-Detrás del monumento, una llama eterna y un relieve escultórico que representa su muerte añaden peso a la visita. Alrededor, el parque Rizal se abre en amplios prados, fuentes y un jardín chino y japonés a poca distancia a pie.
+Alrededor del monumento, el parque Rizal se abre en amplios prados, fuentes y un jardín chino y japonés a poca distancia a pie.
 
 La mayoría de los visitantes pasa entre 30 y 45 minutos aquí: tiempo suficiente para leer las placas, ver la ceremonia de la guardia si coincide con el horario y disfrutar de la vista a la bahía antes de adentrarse más en el parque.
 
@@ -63,5 +63,5 @@ Los manileños tratan el parque Rizal como una auténtica plaza pública y no so
 - **Se puede fotografiar libremente y sin restricciones**, pero conviene mantener una distancia prudente durante la ceremonia de la guardia.
 - **No hay entrada** para ver el monumento ni para caminar por la plaza inmediata: es un monumento público, no un sitio con boletos.
 - **El efectivo sigue siendo imprescindible** para los puestos de comida y los tenderetes de recuerdos que rodean el parque, así que conviene llevar billetes pequeños.
-- **El error más común entre los turistas** es tratarlo como una parada de cinco minutos para la foto y saltarse el resto del parque Rizal: el Jardín Chino, el Jardín Japonés y el antiguo marcador español del Kilómetro Cero, cerca de allí, merecen una visita.
+- **El error más común entre los turistas** es tratarlo como una parada de cinco minutos para la foto y saltarse el resto del parque Rizal: el Jardín Chino, el Jardín Japonés y el marcador del Kilómetro Cero, cerca de allí, merecen una visita.
 - **Combine la visita** con un paseo por Intramuros, la antigua ciudad amurallada, que está a solo unos minutos y encaja de forma natural con la historia de Rizal, ya que estuvo preso en el Fuerte Santiago antes de su ejecución.

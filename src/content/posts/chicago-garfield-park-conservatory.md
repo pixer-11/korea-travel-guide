@@ -62,7 +62,7 @@ tags:
 quickAnswer: Garfield Park Conservatory sits on the West Side of Chicago at 300 N Central Park Ave, inside the larger 184-acre Garfield Park. It's closed on Tuesdays and open from 10am to 8pm on Wednesdays and from 10am to 5pm Thursday through Monday. Weekends between 10am and 5pm draw the biggest crowds, so a weekday visit or a Wednesday evening after 4pm is your best shot at quiet rooms.
 faq:
   - q: Is Garfield Park Conservatory free to visit?
-    a: Yes, admission is free and funded by donations. A suggested-donation box is near the entrance, but there's no ticket required.
+    a: Yes, admission is free and funded by donations. A suggested-donation box is near the entrance. The Park District lists timed entry, so check whether you need to reserve a time before you go.
   - q: What are the opening hours?
     a: It's closed on Tuesdays. Wednesday it stays open late, 10am to 8pm. Thursday through Monday it runs from 10am to 5pm.
   - q: When is the quietest time to visit?
@@ -73,7 +73,7 @@ faq:
     a: Most visitors spend 60–90 minutes walking through the main rooms, plus extra time if you linger in the Fern Room or explore the surrounding 184-acre park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 Under nearly two acres of glass, Garfield Park Conservatory grows a jungle in the middle of a city that spends five months a year below freezing. It opened in 1908, designed by Jens Jensen to look like a haystack rather than the ornate Victorian glasshouses common at the time, and the low, curved roofline still reads that way from the park outside.
 
@@ -108,7 +108,7 @@ Driving works too: there's a parking lot on site, and street parking along Centr
 
 ## Walking it like a regular
 
-Admission has long been free, funded by donations rather than a ticket booth, so there's no line to buy anything and no timed-entry slot to book. You walk in, and a suggested-donation box sits near the entrance if you want to contribute.
+Admission has long been free, funded by donations rather than a ticket booth, so there's no line to buy anything. Check the Park District website to see whether you need to reserve a timed entry. A suggested-donation box sits near the entrance if you want to contribute.
 
 Photography is allowed everywhere, tripods included in the quieter rooms, which is why you'll see people setting up small shoots in the Fern Room on weekday mornings. Strollers and wheelchairs move fine through the main paths, though the Fern Room's sunken walkway narrows in a couple of spots.
 

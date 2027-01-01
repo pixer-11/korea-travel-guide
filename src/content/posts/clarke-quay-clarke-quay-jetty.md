@@ -65,7 +65,7 @@ quickAnswer: >-
   jetty itself, or up to an hour if you're waiting to board a cruise.
 faq:
   - q: How do I get to Clarke Quay Jetty by MRT?
-    a: Take the North East Line (purple) to Clarke Quay station and leave via Exit E, which opens directly onto the riverside promenade a 2-3 minute walk from the jetty.
+    a: Take the North East Line (purple) to Clarke Quay station and leave via Exit C, the exit listed for Clarke Quay Jetty, a 2-3 minute walk away.
   - q: Is there an entrance fee for the jetty?
     a: The jetty itself is free to visit and photograph; you only pay if you board the Singapore River Cruise boats that depart from it. Confirm current cruise ticket prices online before you go, as they can change.
   - q: How long should I spend at Clarke Quay Jetty?
@@ -76,7 +76,7 @@ faq:
     a: Read Bridge, Boat Quay's shophouse row, Fort Canning Park, and the Central mall are all within a 10-15 minute walk along the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -86,13 +86,13 @@ With a 4.6 rating from over 400 reviews, it punches above its size for a spot th
 
 ## Getting there
 
-The jetty sits directly on the river frontage at Clarke Quay, on the same stretch as the shophouse-style restaurants and the Read Bridge. The nearest MRT station is **Clarke Quay** (North East Line, purple), and you want **Exit E**, which leads directly onto the riverside promenade. From there it's a flat two-to-three-minute walk along the water to the pier.
+The jetty sits directly on the river frontage at Clarke Quay, on the same stretch as the shophouse-style restaurants and the Read Bridge. The nearest MRT station is **Clarke Quay** (North East Line, purple), and you want **Exit C**, the exit listed for Clarke Quay Jetty. From there it's a two-to-three-minute walk to the pier.
 
-If you're coming from Boat Quay or Robertson Quay, you can simply follow the river walkway; it's a pleasant 10-15 minute stroll in either direction, passing under Read Bridge or Coleman Bridge along the way. Taxis and ride-hail cars can drop off at Clarke Quay's central drop-off point on Unity Street, a short walk from the jetty.
+If you're coming from Boat Quay or Robertson Quay, you can simply follow the river walkway; it's a pleasant 10-15 minute stroll in either direction, passing under Read Bridge or Coleman Bridge along the way. Taxis and ride-hail cars can drop off at Clarke Quay's taxi stand and drop-off point on River Valley Road, a short walk from the jetty.
 
 ## What to see and do
 
-The jetty itself is the boarding point for the **Singapore River Cruise** bumboats, the same green-and-cream boats that once hauled goods along the river, which run a loop between Marina Bay (Merlion Park, Marina Bay Sands), and the historic quays (Clarke, Boat, and Robertson). Even if you don't board, it's a good vantage point for photos of the godowns' pastel facades, the black-and-white trusses of Read Bridge, and the skyline glass towers behind them, a contrast that sums up how the district has been repurposed.
+The jetty itself is the boarding point for the **Singapore River Cruise** bumboats, the same green-and-cream boats that once hauled goods along the river, which run a loop between Marina Bay (Merlion Park, Marina Bay Sands), and the historic quays (Clarke and Boat). Even if you don't board, it's a good vantage point for photos of the godowns' pastel facades, the black-and-white trusses of Read Bridge, and the skyline glass towers behind them, a contrast that sums up how the district has been repurposed.
 
 Walk a few steps further to see the historical markers along the promenade that explain the godowns' original use for storing rice, spices, and rubber before the river was cleaned up in the 1970s-80s Singapore River clean-up campaign. Nearby, the Central shopping mall and Clarke Quay's covered lifestyle blocks are worth a wander for riverside dining.
 
@@ -110,4 +110,4 @@ There's no tipping expectation at the jetty itself. The most common visitor mist
 
 ## Nearby to pair with your visit
 
-After the jetty, cross Read Bridge to browse Clarke Quay's restaurant blocks, or walk toward Fort Canning Park (accessible via a short uphill path from River Valley Road) for a green, elevated counterpoint to the river-level scene. Boat Quay's older shophouse bars are a 10-minute walk east if you want to compare the two quays' very different atmospheres after dark.
+After the jetty, browse Clarke Quay's restaurant blocks just behind it, or walk toward Fort Canning Park (accessible via a short uphill path from River Valley Road) for a green, elevated counterpoint to the river-level scene. Boat Quay's older shophouse bars are a 10-minute walk east if you want to compare the two quays' very different atmospheres after dark.

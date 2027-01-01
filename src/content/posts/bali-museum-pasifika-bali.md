@@ -58,7 +58,7 @@ place:
 tags:
   - bali
   - museum
-quickAnswer: Museum Pasifika Bali sits inside the Nusa Dua tourism complex (BTDC/ITDC area) in Benoa, South Kuta, and is open daily from 10am to 6pm. It's quietest on weekdays between 5pm and 6pm, or weekend mornings from 10am to 11am. Avoid weekend afternoons between 3pm and 5pm when it fills up. Budget 1.5–2 hours to walk its 11 pavilions of Asian-Pacific art.
+quickAnswer: Museum Pasifika Bali sits inside the Nusa Dua tourism complex (BTDC/ITDC area) in Benoa, South Kuta, and is open daily from 10am to 6pm. It's quietest on weekdays between 5pm and 6pm, or weekend mornings from 10am to 11am. Avoid weekend afternoons between 3pm and 5pm when it fills up. Budget 1.5–2 hours to walk its 11 exhibition rooms of Asia-Pacific art.
 faq:
   - q: Where exactly is Museum Pasifika located?
     a: It's inside the BTDC/ITDC tourism complex in Benoa, South Kuta, Badung Regency — walking distance from many Nusa Dua resorts and a short drive from Tanjung Benoa.
@@ -67,12 +67,12 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 5pm and 6pm are the calmest, and weekend mornings from 10am to 11am are nearly as quiet. Avoid weekend afternoons between 3pm and 5pm, when it's busiest.
   - q: How long should I plan to spend there?
-    a: Most visitors need 1.5 to 2 hours to walk through all 11 pavilions at a comfortable pace.
+    a: Most visitors need 1.5 to 2 hours to walk through all 11 exhibition rooms at a comfortable pace.
   - q: Is it good for kids?
     a: Yes. The art is varied, and the open courtyards give children enough space to move between pavilions without feeling cooped up.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 You wouldn't expect a serious art museum tucked inside Nusa Dua's manicured resort grid, which is exactly why Museum Pasifika Bali catches people off guard. It sits inside the ITDC/BTDC tourism complex in Benoa, surrounded by five-star hotels and golf courses, in a Balinese-Javanese building with courtyards, tiled roofs and stone carvings that feel more temple than gallery.
 
@@ -80,7 +80,7 @@ Inside, the cool tile floors and quiet air-conditioned rooms are a relief from t
 
 ## Why this museum is worth your time
 
-A series of pavilions hold a substantial collection of works spanning many decades and a wide range of countries across the Asia-Pacific region. You'll move from Balinese masters like Le Mayeur and Affandi to Javanese court paintings, then into rooms of Pacific tribal art, Chinese porcelain and European Impressionist-influenced pieces painted by artists who settled on the island.
+A series of pavilions hold a substantial collection of works spanning many decades and a wide range of countries across the Asia-Pacific region. You'll move from paintings by Belgium's Le Mayeur and Indonesia's Affandi to Javanese court paintings, then into rooms of Pacific tribal art, Chinese porcelain and European Impressionist-influenced pieces painted by artists who settled on the island.
 
 The collection traces how outsiders (Dutch colonials, wandering painters, Pacific traders) shaped and were shaped by Balinese culture. A courtyard pond with a large mural backdrop is one of the most photographed corners, but the smaller side rooms of ritual objects and woodcarvings are where you'll want to slow down.
 
@@ -106,7 +106,7 @@ Since it's still under-the-radar compared to Bali's beach clubs and temples, eve
 
 Start at the entrance pavilion for historical context, then work chronologically rather than jumping around. The layout is designed to move you through eras and regions in sequence. Don't rush the modern Indonesian art rooms near the end; they're often the least crowded and most overlooked.
 
-- Balinese masters section (Le Mayeur, Affandi, Spies-era works)
+- Paintings by Le Mayeur, Affandi and Walter Spies
 - Pacific and tribal art pavilion
 - Courtyard pond and mural backdrop for photos
 - Ceramics and porcelain rooms

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-fremantle-markets
-srcHash: 'd1f24405f964'
+srcHash: 'fcc82db58f5c'
 title: 'Fremantle Markets: guía de viaje (4.4★)'
 description: En la esquina de South Terrace con Henderson Street, a 10 minutos a pie de la estación de Fremantle, el mercado Fremantle Markets ocupa una nave en pie desde 1897. Con 4.4★ (17,841 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El mercado Fremantle Markets ocupa una nave que se mantiene en pie desde 1897, en la esquina de South Terrace con Henderson Street, en Fremantle. Desde la estación de Fremantle se llega en 10 minutos a pie. Abre de viernes a domingo y los lunes festivos, de 9am–6pm, y permanece cerrado el resto de la semana. Conviene reservarle entre una y dos horas y combinar la visita con la prisión de Fremantle (Fremantle Prison) o con los cafés de South Terrace.
@@ -34,7 +34,7 @@ Qué no debe perderse:
 
 Desde Perth, lo más cómodo es el tren. La línea de Fremantle termina en la estación de Fremantle, y desde allí basta con caminar unos 10 minutos hacia el sur por Market Street hasta desembocar en South Terrace. El autobús gratuito Fremantle CAT también pasa por la zona en su recorrido circular, algo muy práctico si vuelve del puerto.
 
-También se puede ir en coche, aunque los fines de semana el aparcamiento en Fremantle se llena enseguida. Las plazas de pago se reparten entre los aparcamientos municipales y la calle, y cada parquímetro indica las tarifas y el tiempo máximo permitido. Otra opción es el ferri que une el muelle Barrack Street Jetty de Perth con Fremantle. Antes de contar con él, consulte el horario vigente en Transperth.
+También se puede ir en coche, aunque los fines de semana el aparcamiento en Fremantle se llena enseguida. Las plazas de pago se reparten entre los aparcamientos municipales y la calle, y cada parquímetro indica las tarifas y el tiempo máximo permitido. Otra opción es el ferri que une el muelle Barrack Street Jetty de Perth con Fremantle. Antes de contar con él, consulte el horario de la empresa que opera el ferri.
 
 ## Cómo recorrer los pasillos
 

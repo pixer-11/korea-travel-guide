@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-black-wheat-club
-srcHash: '594855a66867'
+srcHash: '1b514c8234c5'
 title: 约克美食之选：Black Wheat Club（4.9★）
 description: Black Wheat Club是一家中等价位的餐厅，位于约克独立餐饮最集中的街道之一Fossgate的52号，步行到肉铺街（the Shambles）只要几分钟。评分4.9★（344条评价）。本文汇总食客评价、营业时间和实用建议。
 quickAnswer: Black Wheat Club是一家中等价位的餐厅，地址在52 Fossgate。Fossgate是约克独立餐馆最集中的街道之一，离肉铺街（the Shambles）只有几分钟步行路程。餐厅除周二外每天白天都供餐，晚餐供应时间为周四晚上6点至11点，周五和周六下午5点至晚上11点。出发前不妨先看看菜单；想订周六晚上的位子，最好提前预订。
@@ -42,7 +42,7 @@ faq:
 
 约克市中心不大，大部分路段是步行区，所以开车的游客最好把车停在市中心外围的停车场，或者利用停车换乘（Park & Ride）。用餐前后可以顺路逛逛下面这些地方：
 
-- **商人冒险家会馆（Merchant Adventurers' Hall）**：中世纪的行会大厅，入口就在Fossgate街上；冬季闭馆，2027年1月18日重新开放
+- **商人冒险家会馆（Merchant Adventurers' Hall）**：位于Fossgate街的中世纪行会大厅，正门开在Piccadilly街；冬季闭馆，2027年1月18日重新开放
 - **肉铺街和肉铺街市集（Shambles Market）**：往上坡步行五分钟
 - **克利福德塔（Clifford's Tower）**：往西南方向约十分钟
 - **沃姆门（Walmgate Bar）**：城墙上的古城门，位于Walmgate街的尽头

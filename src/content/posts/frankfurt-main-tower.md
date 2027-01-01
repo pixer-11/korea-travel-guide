@@ -56,10 +56,10 @@ faq:
   - q: Is there a security check, and what should I leave behind?
     a: Yes. It is an airport-style check at street level with a bag scanner and a walk-through detector. Leave large luggage at your hotel or in station lockers, and leave pocket knives and similar items behind.
   - q: How long should I plan for the visit?
-    a: Allow about an hour, including security, the lift and a full lap of the platform. Add time if you stop in the lobby to see Bill Viola's video installation and Stephan Huber's mosaic.
+    a: Visits to the platform are set at 45 minutes, counted from the security check. To see Bill Viola's video installation and Stephan Huber's mosaic in the foyer as well, come Monday to Friday between 8am and 8pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/494865232_nPXcwFDvoZaIOdLP2v2usoaFby-oVCySZivFEU8Ztos.jpg
   credit: 'Photo: Foursquare user content (Main Tower)'
@@ -91,7 +91,7 @@ Your visit starts at street level, not at the top. Because this is a working off
 
 Travel light. Large luggage and bulky bags can cause problems, so leave the suitcase at your hotel or in the lockers at the Hauptbahnhof. Pocket knives and similar items are best left behind entirely.
 
-Before you head for the lifts, look around the lobby. It holds two permanent artworks: Bill Viola's video installation *The World of Appearances* and a large mosaic by Stephan Huber. Most visitors walk straight past both.
+On a weekday between 8am and 8pm, look around the lobby before you head for the lifts. It holds two permanent artworks: Bill Viola's video installation *The World of Appearances* and a large mosaic by Stephan Huber. Most visitors walk straight past both.
 
 The lift itself is fast; the ride up the shaft takes well under a minute, and your ears will notice. It drops you near the top. A short set of stairs then leads out to the platform.
 
@@ -101,7 +101,7 @@ Up top, the platform runs around the roof, so you can work your way through ever
 
 What to pick out:
 
-- **Commerzbank Tower** just to the north-east, for years the tallest building in the European Union, with its triangular plan and stacked sky gardens.
+- **Commerzbank Tower** just to the south-east, for years the tallest building in the European Union, with its triangular plan and stacked sky gardens.
 - **Messeturm** to the west, the pencil-shaped tower with a pyramid cap at the trade fair grounds.
 - **The European Central Bank** to the east along the river, two twisted glass towers in the Ostend.
 - **The Kaiserdom** (St. Bartholomew's Cathedral) and the **Römer** old town, small and red-roofed below the glass.
@@ -112,7 +112,7 @@ The deck closes when the weather turns. Thunderstorms, ice or strong wind shut t
 
 ## Timing the evening: why late beats early
 
-The opening hours suit a sunset visit. Every day the tower opens at 10am. In summer it closes at 9pm Sunday to Thursday and runs to 11pm on Friday and Saturday. In winter it closes two hours earlier, at 7pm and 9pm.
+The opening hours suit a sunset visit. The tower opens at 10am every day except 24 December, when it is closed. On 31 December it closes at 4pm. In summer it closes at 9pm Sunday to Thursday and runs to 11pm on Friday and Saturday. In winter it closes two hours earlier, at 7pm and 9pm.
 
 The crowd forecast points the same way. In summer, 7pm is a quiet time to arrive from Monday to Thursday, two hours before closing. On summer Fridays the quiet window runs from 7pm to 10pm, with the lights of the financial district coming on around you. In winter, Friday is the only weekday the platform is still open after 7pm.
 
@@ -130,7 +130,7 @@ This is one of the most-reviewed sights in Frankfurt, and the bottleneck is the 
 - **Bring a layer and hold your hat.** It is noticeably colder and windier on the roof than at street level, even in summer.
 - **Shoot through the gaps, not the bars.** The railing has a fine mesh in places; step close and angle the lens through the openings for clean skyline photos.
 
-Two floors below the deck sits the Main Tower Restaurant & Lounge, a separate business on the 53rd floor. It works on reservations, and dinner guests use the same security entrance. If you want a drink with the view rather than the open air, book it in advance rather than hoping to walk in.
+Two floors below the deck sits the Main Tower Restaurant & Lounge, a separate business on the 53rd floor. It is closed on Sundays and Mondays. A reservation is recommended, and dinner guests use the same security entrance. If you want a drink with the view rather than the open air, book it in advance rather than hoping to walk in.
 
 ## Around the block afterwards
 

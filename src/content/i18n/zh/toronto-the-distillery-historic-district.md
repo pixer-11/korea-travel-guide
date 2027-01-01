@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-the-distillery-historic-district
-srcHash: '534d8bc18ea3'
+srcHash: '9f0e6af0d799'
 title: 多伦多酿酒厂历史区（The Distillery Historic District）旅行指南
 description: 多伦多酿酒厂历史区位于市中心以东的55 Mill St，维多利亚时代的红砖仓库纵横排列，整片街区禁止机动车通行。评分4.6★（26,898条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 多伦多酿酒厂历史区地址为55 Mill St，位于市中心以东。这里禁止机动车通行，一栋栋维多利亚时代的红砖仓库纵横排列，里面开着画廊、精品店、咖啡馆和餐厅。工作日人最少的时段是上午10点至11点，周四、周五晚上8点至9点也比较清静。周末下午1点到晚上9点巷子里最拥挤，最好避开。
@@ -9,7 +9,7 @@ faq:
   - q: 什么时候去酿酒厂区人最少？
     a: 工作日上午10点至11点最清静，周四、周五晚上8点至9点人也不多。周六上午10点至11点最清静，周日则是上午11点刚开门的时候最清静。周末下午1点到晚上9点人最多，尽量避开。
   - q: 乘公共交通怎么去酿酒厂区？
-    a: 可乘504A路King线有轨电车，在Cherry Street上的Distillery Loop站下车，车站就在街区旁边。也可以从圣劳伦斯市场（St. Lawrence Market）向东步行约15分钟到达。
+    a: 可乘504C路King线替代巴士，在Front Street East与Cherry Street交汇处的Distillery Loop站下车，车站就在街区旁边。King Street West施工期间，这路巴士代替有轨电车运行。也可以从圣劳伦斯市场（St. Lawrence Market）向东步行约15分钟到达。
   - q: 在那里逛多久合适？
     a: 逛逛小巷、看看画廊、喝杯咖啡，大约需要1.5–3小时。如果打算吃晚饭或看一场Soulpepper剧团的演出，就要多留些时间。
   - q: 酿酒厂冬季村需要买票吗？
@@ -39,7 +39,7 @@ faq:
 
 街区位于市中心东南方向，夹在Parliament街和Cherry街之间。
 
-- **有轨电车：** 504A路沿King Street行驶，终点是Cherry Street上的Distillery Loop站，下车步行一分钟就到街区入口。
+- **替代巴士：** King Street West施工期间，504C路King线巴士开往Front Street East与Cherry Street交汇处的Distillery Loop站，下车步行一分钟就到街区入口。
 - **步行：** 圣劳伦斯市场在西边，步行约15分钟，两处正好凑成半日游。从联合车站（Union Station）步行过来约需25分钟。
 - **公交车：** 121路在Mill街和Front街设有站点。
 - **自驾：** 街区内及周边都有收费停车场，入口处标有价格。周末车位很早就会停满。

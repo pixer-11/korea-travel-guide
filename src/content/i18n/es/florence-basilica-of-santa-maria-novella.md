@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-basilica-of-santa-maria-novella
-srcHash: '7fb41dc16852'
+srcHash: 'b5059c3f0953'
 title: 'Basílica de Santa Maria Novella: guía de viaje de Florencia'
 description: 'La Basílica de Santa Maria Novella ocupa su propia plaza en Florencia, a poca distancia a pie de la estación de tren de Santa Maria Novella, y conviene visitarla de lunes a jueves entre las 9:00 y las 10:00, antes de que lleguen los grupos turísticos. 4.7★ (33.115 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Basílica de Santa Maria Novella ocupa su propia plaza en Florencia, a poca distancia a pie de la estación de tren de Santa Maria Novella, y conviene visitarla de lunes a jueves entre las 9:00 y las 10:00, antes de que lleguen los grupos turísticos. La entrada es de pago e incluye la iglesia, los claustros y el museo; ten en cuenta que los viernes (11:00–17:30) y los domingos (13:00–17:00) el horario es más reducido. Calcula entre 45 y 60 minutos solo para los frescos, y más tiempo si añades el Claustro Verde y la Capilla Española.
@@ -22,7 +22,7 @@ La mayoría de los visitantes llega a esta plaza ya cansada, arrastrando maletas
 
 ## La fachada como diagrama, no solo como decoración
 
-Leon Battista Alberti terminó la mitad superior de la fachada en la década de 1470, injertando un frente clásico y ordenado matemáticamente sobre un cuerpo gótico inferior que los dominicos habían construido un siglo antes. Los paneles de mármol verde y blanco no son un simple juego decorativo: codifican círculos, cuadrados y proporciones que Alberti consideraba el lenguaje visual de la armonía.
+Leon Battista Alberti terminó la mitad superior de la fachada en 1470, injertando un frente clásico y ordenado matemáticamente sobre un cuerpo gótico inferior que los dominicos habían construido un siglo antes. Los paneles de mármol verde y blanco no son un simple juego decorativo: codifican círculos, cuadrados y proporciones que Alberti consideraba el lenguaje visual de la armonía.
 
 Antes de entrar, sitúate en el extremo opuesto de la plaza. Desde allí se aprecia la unión entre la base gótica más antigua, con sus arcos apuntados y sus tumbas de mármol a rayas, y el clasicismo más frío y moderno que Alberti añadió arriba. Pocas fachadas en Florencia permiten leer de un solo vistazo dos siglos de pensamiento arquitectónico como esta.
 
@@ -32,7 +32,7 @@ La nave alberga uno de los ciclos de frescos más importantes del primer Renacim
 
 La *Trinidad* de Masaccio, un fresco de alrededor de 1425-1428, emplea la perspectiva de un solo punto de fuga con tanta convicción que parece abrir en el muro un nicho abovedado y artesonado real. Los historiadores del arte la consideran uno de los primeros usos plenamente resueltos de la perspectiva lineal en pintura, anterior a buena parte de lo que se puede ver en el resto de la ciudad.
 
-Fuera de la iglesia propiamente dicha, el Claustro Verde (Chiostrino Verde) y la contigua Capilla Española conservan más ciclos de frescos, entre ellos obras tradicionalmente atribuidas a Paolo Uccello. Estas salas reciben solo una fracción del público que pasa por la nave, así que merece la pena dedicarles unos minutos más.
+Fuera de la iglesia propiamente dicha, el Claustro Verde (Chiostro Verde) y la contigua Capilla Española conservan más ciclos de frescos, entre ellos obras tradicionalmente atribuidas a Paolo Uccello. Estas salas reciben solo una fracción del público que pasa por la nave, así que merece la pena dedicarles unos minutos más.
 
 ## Cómo entrar y elegir bien el momento
 
@@ -55,13 +55,13 @@ Fíjate en los rostros que se repiten en distintas escenas: Ghirlandaio reutiliz
 
 ## La plaza exterior y cómo la usan realmente los florentinos
 
-La Piazza Santa Maria Novella ha sido siempre un lugar de encuentro más que una simple explanada turística; históricamente acogió, en el siglo XVI, las carreras de carros del Palio dei Cocchi, y los dos obeliscos sobre tortugas de mármol situados en cada extremo son los antiguos postes de giro que quedan de aquella época. Hoy en día es sobre todo un lugar de paso hacia la estación, o un sitio donde la gente se sienta en las escalinatas de la iglesia entre una cita y otra.
+La Piazza Santa Maria Novella ha sido siempre un lugar de encuentro más que una simple explanada turística; históricamente acogió, en el siglo XVI, las carreras de carros del Palio dei Cocchi, y los dos obeliscos de mármol sobre tortugas de bronce situados en cada extremo son los antiguos postes de giro que quedan de aquella época. Hoy en día es sobre todo un lugar de paso hacia la estación, o un sitio donde la gente se sienta en las escalinatas de la iglesia entre una cita y otra.
 
 Al tratarse de una de las iglesias más visitadas de Florencia, no esperes encontrarte una plaza tranquila y vacía a mediodía; conviene verla como una parte viva de la ciudad y no como el patio de un museo. Si quieres la foto de la fachada completa sin grupos turísticos de por medio, la mejor opción es ir a primera hora de la mañana, antes de que la plaza se llene.
 
 ## Notas prácticas para la visita
 
-Las normas de vestimenta son las habituales en las iglesias florentinas: hombros y rodillas cubiertos, tanto para hombres como para mujeres, y esto se comprueba en la entrada. El interior no tiene calefacción y puede sentirse notablemente más fresco que la plaza exterior, incluso en verano, así que conviene llevar una prenda ligera de abrigo sea cual sea la estación.
+Las normas de vestimenta son las habituales en las iglesias florentinas: hombros y rodillas cubiertos, tanto para hombres como para mujeres, y esto se comprueba en la entrada. No se permite entrar al complejo con equipaje voluminoso ni maletas con ruedas, así que deja antes las maletas en otro lugar. El interior no tiene calefacción y puede sentirse notablemente más fresco que la plaza exterior, incluso en verano, así que conviene llevar una prenda ligera de abrigo sea cual sea la estación.
 
 En general se permite fotografiar sin flash en la nave, pero el flash y los trípodes dañan los pigmentos de frescos tan antiguos y suelen estar restringidos, sobre todo cerca de las obras de Tornabuoni y de Masaccio. En la taquilla hay audioguías y paneles informativos en varios idiomas para quien quiera más contexto del que ofrecen los carteles de las capillas.
 

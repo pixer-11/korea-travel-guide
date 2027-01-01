@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: margilan-silk-factory
-srcHash: 'cb6dad46d009'
+srcHash: '831e97ab4839'
 title: 'Fábrica de seda de Margilán: guía de viaje (4.9★)'
-description: 'En las afueras de Margilán, sobre la calle Mustaqillik ko''chasi, la fábrica de seda es un taller de ikat en plena actividad que abre todos los días de 9:00 a 18:00. Ningún otro lugar del valle de Fergana permite seguir el proceso completo, desde la cocción de los capullos hasta el atado a mano y el tejido en telares de madera. Valoración de 4.9★ (144 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En las afueras de Margilán, sobre la calle Mustaqillik ko'chasi, la fábrica de seda es un taller de ikat en plena actividad que abre todos los días de 9:00 a 18:00. Ningún otro lugar del valle de Fergana permite seguir el proceso completo, desde la cocción de los capullos hasta el atado a mano y el tejido en telares de madera. Como todavía es poco conocida, no es raro que la visita se haga en un grupo reducido o casi en privado. Calcule una hora y, si coincide con un día de mercado, aproveche para recorrer también el bazar de Kumtepa.
+description: 'En Margilán, sobre la calle Mustaqillik ko''chasi, la fábrica de seda es un taller de ikat en plena actividad que abre todos los días de 9:00 a 18:00. Ningún otro lugar del valle de Fergana permite seguir el proceso completo, desde la cocción de los capullos hasta el atado a mano y el tejido en telares de madera. Valoración de 4.9★ (144 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En Margilán, sobre la calle Mustaqillik ko'chasi, la fábrica de seda es un taller de ikat en plena actividad que abre todos los días de 9:00 a 18:00. Ningún otro lugar del valle de Fergana permite seguir el proceso completo, desde la cocción de los capullos hasta el atado a mano y el tejido en telares de madera. Como todavía es poco conocida, no es raro que la visita se haga en un grupo reducido o casi en privado. Calcule una hora y, si coincide con un día de mercado, aproveche para recorrer también el bazar de Kumtepa.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar a la fábrica de seda de Margilán?
     a: La visita guiada dura alrededor de una hora. Si desea curiosear en la tienda o detenerse a observar a los tejedores, reserve algo más de tiempo.

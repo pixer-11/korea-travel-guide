@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: auckland-cornwall-park
-srcHash: 'b313f808efe8'
+srcHash: '46960f125ad6'
 title: 'Cornwall Park: guía de viaje de Auckland (4.8★)'
 description: 'En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. 4.8★ (11,491 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. El parque abre todos los días a las 7am y cierra a las 6pm en invierno y a las 9pm en verano. Las horas más tranquilas son de 7am a 9am entre semana y de 7am a 8am los fines de semana. En verano, también hay tranquilidad de 6pm a 8pm todos los días de la semana. Conviene evitar los sábados y domingos entre las 8am y las 5pm, cuando hay más gente.
+quickAnswer: En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. Las puertas del parque están abiertas todos los días de 7am a 9pm. Las horas más tranquilas son de 7am a 9am entre semana y de 7am a 8am los fines de semana. En verano, también hay tranquilidad de 6pm a 8pm todos los días de la semana. Conviene evitar los sábados y domingos entre las 8am y las 5pm, cuando hay más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cornwall Park?
     a: Las horas más tranquilas son de 7am a 9am entre semana y de 7am a 8am los fines de semana. En verano, también hay tranquilidad de 6pm a 8pm tanto entre semana como los fines de semana. Conviene evitar los sábados y domingos entre las 8am y las 5pm, que es cuando hay más gente.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Sigue habiendo un árbol en One Tree Hill?
     a: El solitario pino de Monterrey sufrió un ataque y se retiró en 2000. En 2016 se plantaron árboles autóctonos en la cumbre, donde siguen en pie el obelisco y la tumba de Sir John Logan Campbell.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque abre todos los días de 7am a 6pm en invierno y de 7am a 9pm en verano. Salga antes del cierre, ya que fuera del horario de apertura las puertas se cierran con llave.
+    a: Las puertas del parque están abiertas todos los días de 7am a 9pm, incluidos los festivos. Salga antes del cierre, ya que fuera del horario de apertura las puertas se cierran con llave.
 ---
 
 ## Ovejas, una cumbre y la ciudad alrededor
@@ -58,7 +58,7 @@ Aquí la hora de llegada importa mucho. Entre semana, las horas más tranquilas 
 
 Si le es posible, evite visitar el parque un sábado o un domingo entre las 8am y las 5pm. A esas horas se llenan los aparcamientos, la cumbre se abarrota y crece la cola del café. Si madruga un día laborable, tendrá el cono casi para usted solo, con la única compañía de algunos corredores y las ovejas.
 
-El parque abre todos los días de 7am a 6pm en invierno y de 7am a 9pm en verano. Salga antes del cierre, ya que fuera del horario de apertura las puertas se cierran con llave.
+Las puertas del parque están abiertas todos los días de 7am a 9pm. Salga antes del cierre, ya que fuera del horario de apertura las puertas se cierran con llave.
 
 ## Cómo llegar a Epsom
 
@@ -66,4 +66,4 @@ El parque se encuentra en Green Lane West, en Epsom, a unos 5km al sur del centr
 
 En tren, tome la South City Line hasta la estación de Greenlane (Greenlane Station). Desde allí, un paseo de unos 15 minutos por Green Lane West lleva hasta las puertas del parque. Los autobuses de Manukau Road paran cerca de la entrada oeste.
 
-En el contiguo One Tree Hill Domain se encuentra el observatorio Stardome (Stardome Observatory), de modo que la visita al parque puede completarse con una sesión nocturna. Justo al otro lado de Green Lane está el hipódromo de Ellerslie (Ellerslie Racecourse).
+En el contiguo One Tree Hill Domain se encuentra el observatorio Stardome (Stardome Observatory), de modo que la visita al parque puede completarse con una sesión nocturna. El hipódromo de Ellerslie (Ellerslie Racecourse) está a unos 2 km al este, pasada la estación de Greenlane.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: udaipur-eklingji-temple
-srcHash: '63d6317ecebd'
+srcHash: '2b8dc7dcd13e'
 title: 'Templo de Eklingji: Guía de Viaje de Udaipur (4.8★)'
 description: 'El templo de Eklingji se encuentra a unos 22 km al norte de Udaipur, en Kailashpuri, y solo abre en tres franjas horarias al día: de 5 a 9h, de 11 a 13h y de 17 a 19:30h. 4.8★ (5.008 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El templo de Eklingji se encuentra a unos 22 km al norte de Udaipur, en Kailashpuri, y solo abre en tres franjas horarias al día: de 5 a 9h, de 11 a 13h y de 17 a 19:30h. Conviene ir a primera hora de la mañana o al atardecer para el aarti (ceremonia de oración), cuando el santuario de mármol negro se llena de campanas, humo de incienso y luz de lámparas de aceite. Calcule entre 45 y 90 minutos, más el tiempo de desplazamiento, y vista de forma recatada, ya que se trata de un templo en activo y no de un museo.'
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
     a: Calcule entre 45 y 90 minutos para ver el santuario principal y los santuarios más pequeños del patio, además del tiempo de desplazamiento desde Udaipur.
   - q: ¿Se pueden visitar sitios cercanos en el mismo viaje?
-    a: 'Sí: los templos en ruinas de Nagda y los templos de Sas-Bahu están cerca y suelen combinarse con la visita a Eklingji.'
+    a: 'Sí: los templos en ruinas de Nagda, incluida la pareja de Sas-Bahu, están cerca y suelen combinarse con la visita a Eklingji.'
 ---
 
 ## Por qué importa el templo de Eklingji
 
 Esto no es una ruina ni un simple escenario para fotos: es un templo vivo donde la familia real de Mewar ha rendido culto durante más de mil años. Eklingji, una forma de Shiva de cuatro caras tallada en mármol negro, está considerado la deidad soberana de Udaipur. Aún hoy, el Maharana de Udaipur acude tradicionalmente cada lunes, y los lugareños siguen llamándolo "diwan", es decir, un simple custodio que gobierna en nombre del dios.
 
-Esa historia le da al lugar un peso que no se encuentra en los sitios turísticos habituales. El complejo alberga más de 100 templos dentro de su patio amurallado, algunos que datan del siglo VIII, aunque la mayor parte de lo que se conserva hoy fue reconstruido en el siglo XV bajo el mandato del Maharana Kumbha.
+Esa historia le da al lugar un peso que no se encuentra en los sitios turísticos habituales. El complejo alberga más de 100 templos dentro de su patio amurallado, algunos que datan del siglo VIII, aunque la última gran reconstrucción llegó más tarde, bajo el Maharana Raimal (que reinó de 1473 a 1509).
 
 ## Cómo llegar desde Udaipur
 
@@ -30,7 +30,7 @@ El templo se encuentra a unos 22 km al norte de la ciudad, en Kailashpuri, sobre
 
 - Contrate un taxi para una excursión de medio día, idealmente combinada con la visita a los templos en ruinas de Nagda, cercanos a la zona
 - Desde la estación principal de autobuses de Udaipur salen jeeps compartidos y autobuses locales, aunque los horarios son irregulares
-- Muchos visitantes aprovechan para parar también en los templos de Sas-Bahu o en Haldighati, ambos sobre la misma ruta
+- Muchos visitantes aprovechan para parar también en los templos de Sas-Bahu de Nagda o en Haldighati
 
 Dado que el templo solo abre en tres franjas horarias muy acotadas, es mejor organizar el día en Udaipur en torno a esos horarios y no al revés.
 
@@ -54,6 +54,6 @@ Vista como lo haría para cualquier templo hindú en funcionamiento: hombros y r
 
 Los artículos de cuero (cinturones, carteras, bolsos) por lo general no están permitidos en el interior, así que es mejor dejarlos en el vehículo y no en la entrada. No existe una taquilla formal para turistas; la entrada es gratuita, aunque es costumbre —y se agradece, sin ser obligatorio— dejar una pequeña donación en el santuario.
 
-Las normas sobre fotografía son estrictas en torno al santuario interior. Está prohibido llevar teléfonos móviles en todo el recinto del templo, incluso si están apagados. Se trata de un lugar de peregrinación muy conocido, no de un rincón inexplorado, por lo que los horarios de aarti congregan a devotos genuinos: quédese en la parte trasera del patio en lugar de abrirse paso hacia delante, y siga el ejemplo de quienes lo rodean en vez de fotografiar la ceremonia en sí.
+No está permitido hacer fotografías en el templo. Está prohibido llevar teléfonos móviles en todo el recinto del templo, incluso si están apagados. Se trata de un lugar de peregrinación muy conocido, no de un rincón inexplorado, por lo que los horarios de aarti congregan a devotos genuinos: quédese en la parte trasera del patio en lugar de abrirse paso hacia delante, y siga el ejemplo de quienes lo rodean.
 
 Si solo puede hacer una visita, que sea la del aarti vespertino: la transición de la luz del día a la oscuridad iluminada por lámparas dentro del santuario de mármol negro es, sin duda, el momento más memorable que vivirá aquí.

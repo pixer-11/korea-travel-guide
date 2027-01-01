@@ -43,7 +43,7 @@ place:
 tags:
   - tashkent
   - park
-quickAnswer: Tashkent City Park is the capital's modern green centerpiece, open daily from 11am to 11pm, best visited at dusk when the sculptures light up. It sits in the Shayxontoxur district near the Tashkent City business complex, an easy walk or taxi ride from the center. Give it 1.5–2 hours, longer if you plan to eat at one of the park's eateries.
+quickAnswer: Tashkent City Park is the capital's modern green centerpiece, open daily from 11am to 11pm, best visited at dusk when the sculptures light up. It sits in the Shayxontoxur district near the Tashkent City business complex, a short taxi ride from the center. Give it 1.5–2 hours, longer if you plan to eat at one of the park's eateries.
 faq:
   - q: What are the opening hours?
     a: Tashkent City Park is open every day of the week from 11:00 AM to 11:00 PM, with no weekly closing day.
@@ -54,14 +54,14 @@ faq:
   - q: How long should I spend there?
     a: Plan on 1.5–2 hours for a walk and, in season, the fountain show, or longer if you settle in for a meal at one of the park's restaurants.
   - q: How do I get there from central Tashkent?
-    a: A taxi or ride-hailing app like Yandex Go is quickest and cheap from downtown; it's also walkable (about 20–25 minutes) from Amir Timur Square.
+    a: A taxi or ride-hailing app like Yandex Go is quickest and cheap from downtown; it's also walkable from Amir Timur Square if you allow well over half an hour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Tashkent City Park is the newest green lung of a city better known for its Soviet-era boulevards and mosaic-tiled metro stations. It's a landscaped stretch of lawns, walking paths, and modern sculpture set against the glass towers of the Tashkent City business district. By day it's pleasant. By night, when the light installations switch on, it becomes something else entirely.
+Tashkent City Park, opened in 2019, is a modern green lung in a city better known for its Soviet-era boulevards and mosaic-tiled metro stations. It's a landscaped stretch of lawns, walking paths, and modern sculpture set against the glass towers of the Tashkent City business district. By day it's pleasant. By night, when the light installations switch on, it becomes something else entirely.
 
 You feel the shift in scale as you enter. Wide paved paths open onto lawns dotted with contemporary art pieces, and the glass facades of the surrounding towers catch the last orange light of evening. It doesn't feel like the rest of Tashkent. It feels deliberately, almost aggressively new.
 
@@ -71,7 +71,7 @@ The park sits in the Shayxontoxur district, close to the city center and the Tas
 
 - A taxi or ride-hailing app such as Yandex Go is the easiest option. The journey from central Tashkent is short and inexpensive.
 - Several metro stations serve the wider downtown area; ask your hotel for the closest current stop, as new lines have opened in recent years.
-- The park is walkable from Amir Timur Square and the surrounding hotel district if you don't mind a 20–25 minute stroll.
+- The park is walkable from Amir Timur Square and the surrounding hotel district if you don't mind a walk of well over half an hour.
 
 ## What to see and do
 

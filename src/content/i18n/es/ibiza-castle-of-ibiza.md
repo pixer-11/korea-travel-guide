@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ibiza-castle-of-ibiza
-srcHash: '23eddc6d2e8a'
+srcHash: 'dc352d57dc76'
 title: 'Castillo de Ibiza: Guía de viaje'
 description: El Castillo de Ibiza se alza en lo más alto de Dalt Vila, el casco antiguo amurallado de Eivissa, y ofrece el mejor panorama de la isla. Tras 20 minutos de subida a paso tranquilo a través de las murallas renacentistas, llegas a un mirador desde el que se ven el puerto, Formentera y los tejados, allá abajo.
 quickAnswer: El Castillo de Ibiza se alza en lo más alto de Dalt Vila, el casco antiguo amurallado de Eivissa, y ofrece el mejor panorama de la isla. Tras 20 minutos de subida a paso tranquilo a través de las murallas renacentistas, llegas a un mirador desde el que se ven el puerto, Formentera y los tejados, allá abajo. Recorre las callejuelas a primera hora de la mañana o en la última hora antes del atardecer para evitar los grupos turísticos del mediodía. Si quieres ver el castillo por dentro, confirma con el Parador antes de viajar el horario diario de visitas, de 11am a 12pm. Reserva entre 1,5 y 2 horas, incluyendo la subida y la bajada.
@@ -26,7 +26,7 @@ La UNESCO reconoció todo el recinto amurallado como Patrimonio de la Humanidad,
 
 ## Cómo llegar y qué vas a ver
 
-El castillo está en Carrer Bisbe Torres Mayans, justo en el punto más alto del casco antiguo, a una caminata corta pero realmente empinada desde el puerto de Eivissa. No hay funicular ni servicio de transporte: se sube a pie, a través de una sucesión de murallas de piedra, pasando por la catedral barroca (Santa Maria d'Eivissa), la fortaleza de la Almudaina y los edificios del museo arqueológico, escondidos en el antiguo barrio episcopal.
+El castillo está en Carrer Bisbe Torres Mayans, justo en el punto más alto del casco antiguo, a una caminata corta pero realmente empinada desde el puerto de Eivissa. No hay funicular ni servicio de transporte: se sube a pie, a través de una sucesión de murallas de piedra, pasando por la catedral de Santa Maria d'Eivissa, con su nave barroca, la fortaleza de la Almudaina y los edificios del museo arqueológico, escondidos en el antiguo barrio episcopal.
 
 Las callejuelas se estrechan en algunos tramos hasta apenas el ancho de un coche, encerradas entre piedra caliza dorada que se vuelve naranja al final del día. El castillo y la Almudaina reabrieron como hotel el 10 de marzo de 2026, así que no puedes recorrer libremente el recinto. Antes de viajar, confirma con el Parador el horario diario de visitas al público, de 11am a 12pm. Desde los miradores exteriores puedes ver los tejados de teja roja que descienden hasta el puerto deportivo, los catamaranes y superyates anclados y, en un día claro, el perfil bajo de Formentera al otro lado del mar.
 

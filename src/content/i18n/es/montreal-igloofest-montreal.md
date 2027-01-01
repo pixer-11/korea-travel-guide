@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-igloofest-montreal
-srcHash: '25ab00fdd621'
+srcHash: '6de8f6393e65'
 title: 'Igloofest Montreal: fechas, entradas y recinto (Montreal)'
 description: Las fechas de la 19.ª edición de Igloofest Montreal son del 14 de enero al 6 de febrero de 2027, y su recinto es el muelle Jacques-Cartier, en el Viejo Puerto de Montreal.
 quickAnswer: Las fechas de la 19.ª edición de Igloofest Montreal son del 14 de enero al 6 de febrero de 2027, y su recinto es el muelle Jacques-Cartier, en el Viejo Puerto de Montreal. En la web oficial de Igloofest figuran la programación de cada noche y los enlaces para comprar entradas. Entre los artistas del cartel de 2027 están deadmau5, Kaytranada y Fatboy Slim. La estación de metro más próxima es Champ-de-Mars, en la Línea Naranja.
@@ -84,4 +84,4 @@ De camino merece la pena detenerse en algunos lugares emblemáticos cercanos:
 - **La plaza Jacques-Cartier**, por la que se baja hasta el muelle
 - **La Torre del Reloj (Tour de l'Horloge)**, en el extremo del muelle del mismo nombre, un poco más al este siguiendo la orilla
 
-En invierno, el Viejo Puerto también habilita una pista de patinaje al aire libre en la dársena Bonsecours (bassin Bonsecours), a pocos minutos a pie del recinto del festival. Patinar por la tarde y pasar la noche en Igloofest completa una jornada invernal redonda en el Viejo Puerto. Cuando termina la música, un plato de poutine a deshoras es la manera clásica que tienen los montrealeses de entrar en calor.
+Un paseo de tarde junto al agua en el Viejo Puerto y una noche en Igloofest completan una jornada invernal redonda. Eso sí, ya no se puede patinar allí: la pista al aire libre del Viejo Puerto cerró definitivamente en 2025. Cuando termina la música, un plato de poutine a deshoras es la manera clásica que tienen los montrealeses de entrar en calor.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: baguio-tam-awan-village
-srcHash: '0d28e1ea4d36'
+srcHash: 'f766cd605088'
 title: 'Tam-awan Village: Guía de viaje de Baguio (4.3★)'
 description: 'Tam-awan Village es un poblado de laderas reconstruido al estilo ifugao-kalinga en el norte de Baguio, con chozas de techo de paja, galerías de arte tipo cueva y miradores sobre crestas de pinos. 4.3★ (2,732 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Tam-awan Village es un poblado de laderas reconstruido al estilo ifugao-kalinga en el norte de Baguio, con chozas de techo de paja, galerías de arte tipo cueva y miradores sobre crestas de pinos. Calcula entre 1.5 y 2 horas, abierto todos los días de 7am a 8pm. Ve justo a la apertura: los días de semana de 7 a 9am y los fines de semana de 7 a 8am son los momentos más tranquilos, antes de que los autobuses turísticos llenen el estacionamiento desde media mañana hasta la tarde.'
@@ -11,9 +11,9 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar?
     a: Entre semana de 7am a 9am, o los fines de semana de 7am a 8am, justo a la apertura, antes de que se acumule la afluencia de fin de semana entre las 9am y las 6pm.
   - q: ¿Cómo llego a Tam-awan Village desde el centro de Baguio?
-    a: Lo más fácil es tomar un taxi o Grab, unos 15–20 minutos según el tráfico. No hay jeepney directo, así que organiza el transporte de ida y vuelta, incluyendo el regreso, ya que los taxis rara vez esperan allí.
+    a: Lo más fácil es tomar un taxi o Grab, unos 15–20 minutos según el tráfico. También llegan desde el centro los jeepneys de la ruta Quezon Hill–Tam-awan. Si vas en taxi, organiza el regreso, ya que los taxis rara vez esperan allí.
   - q: ¿Qué hay cerca que pueda combinar con esta visita?
-    a: El BenCab Museum está a una corta distancia en auto por el mismo camino y combina de forma natural con Tam-awan para dedicar un día completo al arte y la cultura de la Cordillera.
+    a: El BenCab Museum está a una corta distancia en auto, en Asin Road, en Tuba, y combina de forma natural con Tam-awan para dedicar un día completo al arte y la cultura de la Cordillera.
   - q: ¿Está abierto todos los días?
     a: Sí, Tam-awan Village abre todos los días de 7:00 AM a 8:00 PM.
 ---
@@ -39,7 +39,7 @@ Date entre 90 minutos y dos horas. Algo más si asistes a uno de los talleres de
 
 ## Cómo llegar
 
-Tam-awan Village se encuentra en Long-Long Road, en el Barangay Tam-awan, a unos 15–20 minutos en taxi o Grab desde el centro de Baguio, según el tráfico al subir desde el centro. No hay una ruta directa de jeepney, así que un taxi, Grab o un triciclo organizado a través de tu alojamiento es la forma práctica de llegar.
+Tam-awan Village se encuentra en Long-Long Road, en Pinsao Proper, a unos 15–20 minutos en taxi o Grab desde el centro de Baguio, según el tráfico al subir desde el centro. Desde el centro circulan jeepneys de la ruta Quezon Hill–Tam-awan, aunque es más cómodo ir en taxi, Grab o un triciclo organizado a través de tu alojamiento.
 
 Los conductores conocen el lugar; solo confirma "Tam-awan Village, Long-Long Road", ya que hay calles con nombres similares cerca. El viaje de regreso suele costar más que la ida, ya que los taxis rara vez esperan allá arriba para un pasaje de vuelta.
 
@@ -63,4 +63,4 @@ Notas prácticas:
 - Si ese día hay un taller de pintura o tejido en curso, suele valer la pena el tiempo extra y el pequeño costo adicional
 - No te apresures en recorrerlo en 20 minutos; las chozas premian la caminata lenta, ya que los letreros y el contexto son escasos y ayuda imaginar cómo se usaba realmente cada una
 
-Combina la visita con el cercano BenCab Museum, a poca distancia en auto por el mismo camino, para tener una idea más completa del arte y la historia de la Cordillera en un solo viaje. Café Sabel está en el museo y abre de martes a domingo.
+Combina la visita con el cercano BenCab Museum, a poca distancia en auto, en Asin Road, en Tuba, para tener una idea más completa del arte y la historia de la Cordillera en un solo viaje. El museo y su Café Sabel abren de martes a domingo.

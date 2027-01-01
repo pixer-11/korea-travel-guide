@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: wan-chai-kam-s-roast-goose
-srcHash: '6eb4907e9ca7'
+srcHash: 'ae0161b88bbe'
 title: 'Kam''s Roast Goose: dónde comer en Wan Chai (4.1★)'
 description: 'Kam''s Roast Goose, en Hennessy Road, es la dirección de referencia en Wan Chai para el ganso asado reconocido por la guía Michelin: piel ampollada y de un tono caoba oscuro, carne jugosa por dentro. 4.1★ (6.459 reseñas). Qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Kam''s Roast Goose, en Hennessy Road, es la dirección de referencia en Wan Chai para el ganso asado reconocido por la guía Michelin: piel ampollada y de un tono caoba oscuro, carne jugosa por dentro. Ve justo a la apertura, a las 11:30 a.m., o después de las 2 p.m. para evitar la hora punta del almuerzo; los fines de semana, toda la tarde, de 12 del mediodía a 9 p.m., es más tranquila que en la mayoría de los asadores cantoneses. Cuenta con una cuenta de precio medio, mesas que rotan rápido y una cola que avanza más rápido de lo que parece.'
 faq:
   - q: ¿Cómo llego a Kam's Roast Goose?
-    a: Está en Hennessy Road, en Wan Chai, a unos 5 minutos a pie de la estación de metro Wan Chai (MTR, Island Line), salida A3. También se puede llegar caminando desde Causeway Bay.
+    a: Está en Hennessy Road, en Wan Chai, a unos 5 minutos a pie de la estación de metro Wan Chai (MTR, Island Line). También se puede llegar caminando desde Causeway Bay.
   - q: ¿Qué es lo mejor para pedir?
     a: El ganso asado es el plato estrella y se vende por porción (un cuarto, la mitad o entero). Si comes solo, pide fideos o arroz con ganso asado; el char siu (cerdo asado a la barbacoa) también es excelente.
   - q: ¿Cuándo hay menos gente?
@@ -43,7 +43,7 @@ No esperes una comida pausada y prolongada. Tanto locales como turistas lo ven c
 
 ## Cómo llegar
 
-Kam's Roast Goose se encuentra en 226 Hennessy Road, en Wan Chai, a poca distancia de la estación de metro Wan Chai (MTR, Island Line): toma la salida A3 y son unos minutos a pie por Hennessy Road. También se puede llegar caminando desde Causeway Bay si lo combinas con una jornada de compras allí.
+Kam's Roast Goose se encuentra en 226 Hennessy Road, en Wan Chai, a poca distancia de la estación de metro Wan Chai (MTR, Island Line): desde allí son unos minutos a pie por Hennessy Road, en dirección a Causeway Bay. También se puede llegar caminando desde Causeway Bay si lo combinas con una jornada de compras allí.
 
 El restaurante abre todos los días de 11:30 a.m. a 9:30 p.m., sin cierre a mediodía, así que no hace falta calcular una pausa entre el servicio de almuerzo y el de cena.
 

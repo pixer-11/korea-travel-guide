@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: york-heavenly-desserts-york
-srcHash: '9c07bbfa2d22'
+srcHash: 'e2440f3f6a5a'
 title: 'Heavenly Desserts: guía de viaje de York (4.7★)'
 description: 'En pleno centro de York, en el 19-21 de Blake St y a pocos pasos de la catedral (York Minster) y de St Helen''s Square, Heavenly Desserts es un elegante café de postres con gofres creativos, fondue de chocolate y copas de helado. 4.7★ (2,781 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En pleno centro de York, en el 19-21 de Blake St y a pocos pasos de la catedral (York Minster) y de St Helen''s Square, Heavenly Desserts es un elegante café de postres con gofres creativos, fondue de chocolate y copas de helado. Los momentos más tranquilos son entre semana de 10am a 11am y, los fines de semana, de 9pm a 11pm. Conviene evitar las franjas de mayor afluencia: los fines de semana de 10am a 2pm y de 5pm a 9pm.'
+quickAnswer: 'En pleno centro de York, en el 19-21 de Blake St y a pocos pasos de la catedral (York Minster) y de St Helen''s Square, Heavenly Desserts es un elegante café de postres con gofres creativos, fondue de chocolate y copas de helado. Los fines de semana, el momento más tranquilo va de las 9pm hasta el cierre, a las 10:30pm. Conviene evitar las franjas de mayor afluencia: los fines de semana de 10am a 2pm y de 5pm a 9pm.'
 faq:
   - q: ¿Cuándo hay menos gente en Heavenly Desserts York?
-    a: Entre semana, el momento más tranquilo es de 10am a 11am. Los fines de semana, la franja más tranquila va de 9pm a 11pm. Procure evitar los fines de semana de 10am a 2pm y de 5pm a 9pm, que son los periodos de mayor afluencia.
+    a: La franja más tranquila del fin de semana va de las 9pm hasta el cierre, a las 10:30pm. Procure evitar los fines de semana de 10am a 2pm y de 5pm a 9pm, que son los periodos de mayor afluencia.
   - q: ¿Hasta qué hora abre Heavenly Desserts York?
-    a: Abre todos los días a las 10am y cierra a las 11pm, salvo los sábados, cuando permanece abierto hasta las 11:30pm. Como los horarios pueden cambiar, consulte la web oficial antes de ir.
+    a: Abre de lunes a jueves de 11am a 10:30pm y de viernes a domingo de 10am a 10:30pm. El último pedido para consumir en el local es 30 minutos antes del cierre. Como los horarios pueden cambiar, consulte la web oficial antes de ir.
   - q: ¿Cómo se llega a Heavenly Desserts desde la estación de York?
     a: Cruce el puente de Lendal (Lendal Bridge), suba por Museum Street y gire a la derecha en Blake Street. A pie se tarda unos 10–15 minutos. La dirección es 19-21 Blake St, YO1 8QJ.
   - q: ¿Qué conviene pedir?
@@ -46,17 +46,15 @@ Plantéelo como el postre completo y no como un capricho tras una cena copiosa. 
 
 ## Un postre después de la función en el Theatre Royal
 
-Aquí está la peculiaridad horaria del local. Casi todas las cafeterías diurnas de York cierran a primera hora de la tarde, mientras que Heavenly Desserts abre hasta las 11pm de domingo a viernes y hasta las 11:30pm los sábados. Es, por tanto, uno de los pocos sitios cerca de la catedral donde sentarse a tomar un postre a última hora de la noche.
+Aquí está la peculiaridad horaria del local. Casi todas las cafeterías diurnas de York cierran a primera hora de la tarde, mientras que Heavenly Desserts abre hasta las 10:30pm todos los días, con el último pedido para consumir en el local a las 10pm. Es, por tanto, uno de los pocos sitios cerca de la catedral donde sentarse a tomar un postre a última hora de la noche.
 
-Los fines de semana, la franja de más afluencia va de 5pm a 9pm, cuando las mesas se llenan de familias y de gente que viene a cenar. A partir de entonces el ambiente cambia. El momento más tranquilo del fin de semana es de 9pm a 11pm, ideal para tomar algo dulce después de una función en el Theatre Royal de St Leonard's Place, a pocos minutos a pie.
+Los fines de semana, la franja de más afluencia va de 5pm a 9pm, cuando las mesas se llenan de familias y de gente que viene a cenar. A partir de entonces el ambiente cambia. El momento más tranquilo del fin de semana va de las 9pm al cierre, ideal para tomar algo dulce después de una función en el Theatre Royal de St Leonard's Place, a pocos minutos a pie.
 
 A esas horas, además, Blake Street luce en todo su esplendor. La catedral queda a un corto paseo calle arriba, y después del gofre el camino hasta ella está más tranquilo que en cualquier otro momento del día.
 
 ## Cómo conseguir mesa sin esperar el fin de semana
 
 Aquí casi todo depende de la hora. Los fines de semana, las franjas de 10am a 2pm y de 5pm a 9pm son las más concurridas, y es entonces cuando más probable resulta tener que esperar en la puerta. Si su viaje incluye un fin de semana, deje el postre para después de las 9pm.
-
-Entre semana, la calma reina de 10am a 11am, nada más abrir. Puede parecer una hora extraña para una copa de helado, pero es perfecta para un café con gofre antes de que Stonegate se llene de gente.
 
 Algunas costumbres le ayudarán a que todo vaya sobre ruedas:
 

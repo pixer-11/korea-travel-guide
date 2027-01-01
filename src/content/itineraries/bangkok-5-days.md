@@ -4,14 +4,14 @@ country: Thailand
 days: 5
 title: 'Bangkok in 5 days: temples, markets, rooftops and gardens'
 description: Explore Bangkok's Grand Palace and riverside temples, see the city from a glass-floored skywalk and eat your way along Yaowarat Road. Save a weekend morning for Chatuchak and an afternoon for the gardens of Suan Luang Rama IX.
-quickAnswer: On day one, visit the Grand Palace and Reclining Buddha, then cross the river to Wat Arun. On day two, see the aquarium and King Power Mahanakhon before drinks at Saladaeng and dinner at Piscari. Visit Khlong Toei Market early on day three and try Chinatown's street food after dark. On day four, spend the morning at Chatuchak, tour Jim Thompson House Museum and watch the sunset from a rooftop pool bar. On day five, have coffee near Song Wat, explore Suan Luang Rama IX and dine in Ekkamai.
+quickAnswer: On day one, visit the Grand Palace and Reclining Buddha, then cross the river to Wat Arun. On day two, see the aquarium and King Power Mahanakhon before drinks at The NORM and dinner at Piscari. Visit Khlong Toei Market early on day three and try Chinatown's street food after dark. On day four, spend the morning at Chatuchak, tour Jim Thompson House Museum and watch the sunset from a rooftop pool bar. On day five, have coffee near Song Wat, explore Suan Luang Rama IX and dine in Ekkamai.
 pubDate: '2026-11-14T07:54:33.851Z'
 stopsHash: 13e8746593157a0bd31dc6bf0b3a5cd3501a39e0
 faq:
   - q: How should I get around Bangkok?
     a: Take the ferry from Tha Tien to Wat Arun on day one. For longer trips across the city, use the BTS or MRT. Siam BTS is right by the aquarium, and Kamphaeng Phet MRT leads straight into Chatuchak.
   - q: How much walking should I expect?
-    a: Use transport for the longer stretches. On day two, you can walk from King Power Mahanakhon to Saladaeng and on to Piscari. On day three, the walk from Earth House to Treehouse takes 25 minutes.
+    a: Use transport for the longer stretches. On day two, you can walk from King Power Mahanakhon to The NORM and on to Piscari. On day three, the walk from Earth House to Treehouse takes 25 minutes.
   - q: What should I wear to the Grand Palace and temples?
     a: Wear clothes that cover your shoulders and knees. At Wat Pho, take your shoes off before going in to see the Reclining Buddha.
   - q: What if it rains during the trip?
@@ -45,7 +45,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: bangkok-national-museum-bangkok
   - label: Aquarium, glass skywalk and rooftop dinner
-    intro: Spend the morning beneath Siam Paragon watching sharks and rays. In the afternoon, look down through the glass floor at King Power Mahanakhon. From there, walk to Saladaeng for a drink and on to Piscari for a Mediterranean rooftop dinner.
+    intro: Spend the morning beneath Siam Paragon watching sharks and rays. In the afternoon, look down through the glass floor at King Power Mahanakhon. From there, walk to The NORM for a drink and on to Piscari for a Mediterranean rooftop dinner.
     stops:
       - slug: bangkok-sea-life-bangkok-ocean-world
         slot: morning
@@ -57,23 +57,23 @@ itinerary:
           transit: true
       - slug: bangkok-king-power-mahanakhon
         slot: afternoon
-        why: After a morning beneath Siam Paragon, step onto the glass floor high above Silom. A clear afternoon gives you a view across Bangkok before you walk to Saladaeng.
+        why: After a morning beneath Siam Paragon, step onto the glass floor high above Silom. A clear afternoon gives you a view across Bangkok before you walk to The NORM.
         dwellMin: 75
         walkToNext:
-          km: 1.2
-          minutes: 16
+          km: 1.5
+          minutes: 19
           transit: false
       - slug: bangkok-saladaeng
         slot: evening
         why: Stop for a drink before dinner and take in the skyline from the 42nd floor. Look out for Fritz Hansen furniture as you move between the themed spaces.
         dwellMin: 90
         walkToNext:
-          km: 1.2
-          minutes: 16
+          km: 1.1
+          minutes: 14
           transit: false
       - slug: bangkok-piscari
         slot: evening
-        why: Book a rooftop table for dinner after drinks at Saladaeng. Share Mediterranean dishes such as grilled octopus and cured ocean trout.
+        why: Book a rooftop table for dinner after drinks at The NORM. Share Mediterranean dishes such as grilled octopus and cured ocean trout.
         dwellMin: 60
         walkToNext: null
     rainSwapSlug: bangkok-khao-san-sek

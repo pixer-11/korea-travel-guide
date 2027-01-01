@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ollantaytambo-plaza-de-armas-de-ollantaytambo
-srcHash: '681517180fb9'
+srcHash: '93e9ec9e6020'
 title: 'Plaza de Armas de Ollantaytambo: guía de viaje (4.7★)'
 description: 'En el extremo occidental del Valle Sagrado del Perú se alza Ollantaytambo, un pueblo de trazado inca cuya plaza principal es la Plaza de Armas, un espacio público y abierto por el que se puede pasear a cualquier hora. 4.7★ (2,833 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza de Armas es la plaza principal de Ollantaytambo, el pueblo de trazado inca situado en el extremo occidental del Valle Sagrado del Perú. Al tratarse de un espacio público y abierto, se puede recorrer a cualquier hora. Bastan entre 30–60 minutos para conocerla. Desde allí, las ruinas de Ollantaytambo quedan a pocos minutos a pie, y la estación de tren hacia Machu Picchu, a unos 15 minutos cuesta abajo.
@@ -47,7 +47,7 @@ Algunas costumbres facilitan la visita:
 - **Lleve soles en billetes pequeños.** En los puestos del mercado, con los vendedores de comida y con los conductores de mototaxi, los billetes grandes suelen dar problemas.
 - **Pida permiso antes de fotografiar a las personas.** Es habitual que las mujeres quechuas vestidas con ropa tradicional, a veces acompañadas de una llama o un cordero, esperen una propina a cambio de una foto. Pregunte y acuerde el importe antes de sacar la cámara.
 - **Pacte la tarifa del mototaxi antes de subir.** No llevan taxímetro.
-- **Compre la entrada a las ruinas en la puerta del sitio.** Allí se vende el acceso al sitio arqueológico, que también está incluido en el Boleto Turístico de Cusco. Los precios vigentes figuran en la entrada.
+- **Consiga el Boleto Turístico de Cusco para las ruinas.** Necesita este boleto para entrar en el sitio arqueológico: compre el boleto completo o el parcial del Circuito 3, en el Valle Sagrado.
 
 ## Altitud, empedrado y calma
 

@@ -1,6 +1,6 @@
 ---
 title: "Taposiris Magna: Alexandria Travel Guide (4.5★)"
-description: Taposiris Magna sits on a limestone ridge at Abusir, near Borg El Arab, about 45 km west of central Alexandria. 4.5★ (167 reviews). What visitors say, hours, and tips.
+description: Taposiris Magna sits on a limestone ridge at Abusir, near Borg El Arab, about 45 km west of central Alexandria. As of August 2026 it had yet to be developed for public visits. 4.5★ (167 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Alexandria"
 category: "attraction"
@@ -43,25 +43,25 @@ place:
       - 10
       - 11
     venueId: ven_513563346b78456f59344d5251523947363837444657594a496843
-  hoursOmitted: no posted opening hours; the ticket window keeps daytime hours
+  hoursOmitted: No official opening hours found; ask whether the site takes visitors
 tags:
   - "alexandria"
   - "historic site"
-quickAnswer: Taposiris Magna sits on a limestone ridge at Abusir, near Borg El Arab, about 45 km west of central Alexandria. It's a Ptolemaic temple of Osiris with a lighthouse-shaped tower beside it, and two hours is enough for both. Go in daylight, and avoid Saturday and Sunday mornings, which are usually the busiest.
+quickAnswer: Taposiris Magna sits on a limestone ridge at Abusir, near Borg El Arab, about 45 km west of central Alexandria. It's a Ptolemaic temple of Osiris with a lighthouse-shaped tower beside it. As of August 2026 it had yet to be developed for public visits, so ask before travelling out there.
 faq:
   - q: How do I get to Taposiris Magna from Alexandria?
     a: Take a taxi or ride-hail car west along the International Coastal Road towards Marsa Matruh. It's about 45 km and roughly an hour's drive. Ask the driver to wait, because return rides are hard to find out at Abusir.
   - q: When is the quietest time to visit?
-    a: Weekday afternoons around 4pm are usually the quietest. On Saturdays and Sundays the crowd thins out between 12pm and 3pm. Avoid the mornings from 7am to 12pm on those two days, which are usually the busiest.
+    a: Before choosing a time, ask whether the site is taking visitors.
   - q: How long should I spend there?
     a: Allow 1.5–2 hours to walk the temple enclosure, climb the pylon and see the Abusir lighthouse tower.
   - q: Is this where Cleopatra's tomb is?
     a: Kathleen Martínez's team is searching for it here, but no tomb has been confirmed. Active dig areas may be fenced off.
   - q: What else is nearby?
-    a: Borg El Arab Airport is close by, and the North Coast beach resorts begin just to the west. That makes the site an easy stop on the way to or from either.
+    a: Borg El Arab Airport is close by, and the North Coast beach resorts begin just to the west. Ask whether you can get in before you plan the temple as a stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A temple on the ridge at Abusir
@@ -76,25 +76,23 @@ Just outside the enclosure is the tower usually called the Abusir lighthouse. It
 
 Archaeologist Kathleen Martínez has been excavating here for years. Her team is looking for the tomb of Cleopatra VII and Mark Antony. Nothing confirmed has turned up, but the dig has produced coins, statue fragments and tunnels under the temple, and those finds keep the site in the news.
 
-Expect some areas to be fenced off or under active work. What's open to you is the wall circuit, the pylon and the tower. The site is still fairly under the radar compared with Alexandria's city monuments, so you'll often share it with only a handful of others.
+In August 2026 the tourism and antiquities minister asked for a study of a project to develop the site before it opens to the public, while the excavation mission was restoring and strengthening the gate towers and enclosure walls.
 
 ## Getting out to Borg El Arab
 
 There's no useful public transport, so you'll need a car. The usual route is west along the International Coastal Road towards Marsa Matruh. Allow roughly an hour from downtown Alexandria, depending on traffic.
 
 - **Ride-hail or taxi:** easy to get out there. Getting back is harder, so agree on a waiting time with your driver before you set off.
-- **Pairing:** the beach resorts of the North Coast begin just west of here. Borg El Arab Airport is also close, which makes this a good stop on your way in or out.
+- **Pairing:** the beach resorts of the North Coast begin just west of here. Borg El Arab Airport is also close.
 - **Time on site:** 1.5–2 hours covers the temple and the tower without rushing.
 
-The guards and the ticket window keep daytime schedules, so plan your visit for daylight.
+Confirm that visitors can get in before you book the car.
 
-## Walking the walls at Abusir
+## Before you go to Abusir
 
-Timing counts most on weekends. The busiest stretch is usually 7am–12pm on Saturdays and Sundays, and the crowds thin out between 12pm and 3pm.
+The ground is open limestone with almost no shade, so bring water and a hat.
 
-On weekdays the quietest time is around 4pm. A late-afternoon visit also means lower sun over the ridge. The ground is open limestone with almost no shade, so bring water and a hat.
-
-- **Tickets:** pay at the gate. The current price is posted there and on Egypt's official antiquities ticketing pages.
-- **Guards:** site guards may offer to unlock a section or point out burial shafts. A small tip in Egyptian pounds is the normal thanks, so carry low-value notes.
+- **Tickets:** ask about them when you check access, and don't count on buying one at the gate.
+- **Guards:** don't count on site guards to let you in; settle access before you travel.
 - **Footing:** the pylon stairs and wall tops are worn stone with uneven drops, and there are few railings.
 - **Photos:** stand at the tower's base looking east and you get the temple pylon in the same frame.

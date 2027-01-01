@@ -52,9 +52,9 @@ tags:
 quickAnswer: 'Vieux Lyon is the Renaissance quarter on the west bank of the Saône, best explored on foot in a half-day: wander the traboules (hidden passageways), climb to Fourvière basilica by funicular, and finish with a bouchon dinner. Go on a weekday morning to avoid crowds, and wear flat shoes. The cobblestones and stairways are relentless.'
 faq:
   - q: How do I get to Vieux Lyon?
-    a: Take metro Line D to the Vieux Lyon station, or walk across the Saône from Bellecour/Presqu'île via Pont Bonaparte, about 5 minutes.
+    a: Take metro Line D to the Vieux Lyon station, or walk across the Saône from Bellecour/Presqu'île via Pont Bonaparte, about 5 minutes. From 4 January to 9 March 2027, Line D closes early on some weekday evenings, including Mondays and Tuesdays.
   - q: What are traboules and can I visit them for free?
-    a: They're covered passageways once used by silk workers to cross between streets. Many along Rue Saint-Jean and Rue du Boeuf are open to the public free of charge during daytime hours, marked with a red-and-gold plaque, though some sit behind private residential doors and are closed to visitors.
+    a: They're covered passageways once used by silk workers to cross between streets. Many along Rue Saint-Jean and Rue du Boeuf are open to the public free of charge during daytime hours, though some sit behind private residential doors and are closed to visitors.
   - q: How long should I spend in Vieux Lyon?
     a: A half-day (3–4 hours) covers the main streets, a couple of traboules, the cathedral, and the funicular up to Fourvière; add an hour if you plan a sit-down bouchon lunch.
   - q: What's the best time of year to visit?
@@ -62,7 +62,7 @@ faq:
   - q: Is Vieux Lyon walkable or do I need the funicular?
     a: The quarter itself is fully walkable, though hilly and cobbled. The funicular near the Vieux Lyon metro stop is only needed if you're heading up to Fourvière basilica and want to skip the 20-25 minute uphill walk. It is closed for works from 12 April to 14 June 2027.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -77,9 +77,9 @@ The quarter has its own metro stop, Vieux Lyon (Line D), which drops you right a
 
 ## What to see and do
 
-Start on **Rue Saint-Jean**, the district's spine, and look for doorways marked with a red-and-gold traboule plaque. This is where Lyon's famous *traboules* live, covered passageways that let silk workers move goods between streets without exposure to weather. Many are open to the public during daytime hours, with a red-and-gold "traboule" plaque marking accessible ones. The passage at 27 Rue Saint-Jean connecting through to 6 Rue des Trois-Maries is one of the most photographed, with its spiral staircase visible from the courtyard. For Rue du Bœuf, enter the Longue Traboule at 54 Rue Saint-Jean.
+Start on **Rue Saint-Jean**, the district's spine, and look for doorways marked with a bronze shield-shaped traboule plaque. This is where Lyon's famous *traboules* live, covered passageways that let silk workers move goods between streets without exposure to weather. Many are open to the public during daytime hours. The passage at 27 Rue Saint-Jean connecting through to 6 Rue des Trois-Maries is one of the most photographed, with its spiral staircase visible from the courtyard. For Rue du Bœuf, enter the Longue Traboule at 54 Rue Saint-Jean.
 
-**Cathédrale Saint-Jean-Baptiste**, at the southern end of the quarter, mixes Romanesque and Gothic styles and houses a 14th-century astronomical clock that still chimes. From its forecourt, the **funicular** (part of Lyon's TCL public transit network) climbs to **Basilique Notre-Dame de Fourvière**, whose gilded interior and hilltop terrace give the best panoramic view over Lyon's rooftops and the confluence of the Rhône and Saône. Budget 45 minutes for the basilica and viewpoint alone.
+**Cathédrale Saint-Jean-Baptiste**, in the heart of the quarter, mixes Romanesque and Gothic styles and houses a 14th-century astronomical clock that still chimes. From the Vieux Lyon station a short walk away, the **funicular** (part of Lyon's TCL public transit network) climbs to **Basilique Notre-Dame de Fourvière**, whose gilded interior and hilltop terrace give the best panoramic view over Lyon's rooftops and the confluence of the Rhône and Saône. Budget 45 minutes for the basilica and viewpoint alone.
 
 Back down in Vieux Lyon, the three sub-quarters (**Saint-Jean**, **Saint-Paul**, and **Saint-Georges**) each have a different pace. Saint-Georges, at the southern end, is quieter and residential, good for wandering without an itinerary. Look for the Renaissance courtyards along Rue du Boeuf and Rue des Trois Maries, many marked with historical plaques.
 

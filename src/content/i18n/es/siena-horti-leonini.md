@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siena-horti-leonini
-srcHash: '8ec01c456a74'
+srcHash: '3f3e2333f928'
 title: 'Horti Leonini: Guía de viaje de Siena (4,4★)'
 description: 'Horti Leonini es un pequeño jardín renacentista en San Quirico d''Orcia, sobre la Via Francigena entre Siena y Montalcino, abierto todos los días y con entrada gratuita. 4,4★ (1.134 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Horti Leonini es un pequeño jardín renacentista en San Quirico d''Orcia, sobre la Via Francigena entre Siena y Montalcino, abierto todos los días y con entrada gratuita. Se trata más de una parada rápida de 20 minutos que de un destino en sí mismo: parterres de boj trazados en 1580, una terraza elevada y una vista sobre las murallas del pueblo. Conviene ir a última hora de la tarde, cuando ya han pasado los autobuses de excursionistas rumbo a Pienza y Montepulciano.'
@@ -20,7 +20,7 @@ faq:
 
 La mayoría de quienes recorren la SR2 entre Siena y Montalcino se detienen en San Quirico d'Orcia para tomar un café, sin percatarse de que justo detrás de la plaza principal se esconde un jardín. Horti Leonini pasa fácilmente inadvertido, pues se oculta a plena vista: una portada baja de arco, en la Piazza della Libertà, se abre directamente sobre setos de boj recortados que forman una suerte de alfombra verde.
 
-El diseño data de 1580 y fue encargado por Diomede Leoni, un noble local vinculado a Miguel Ángel. La parte baja es geometría renacentista italiana en estado puro: parterres simétricos de boj divididos por senderos de grava, organizados en torno a una pequeña estatua. Al subir la escalinata del fondo, el jardín se vuelve más informal, con encinas, una terraza arbolada en la parte alta y un paseo junto a las antiguas murallas del pueblo.
+El diseño data de 1580 y fue encargado por Diomede Leoni, un noble local vinculado a Miguel Ángel. La parte baja es geometría renacentista italiana en estado puro: parterres simétricos de boj divididos por senderos de grava, organizados en torno a una estatua de Cosme III de Médici. Al subir la escalinata del fondo, el jardín se vuelve más informal, con encinas, una terraza arbolada en la parte alta y un paseo junto a las antiguas murallas del pueblo.
 
 No hay taquilla ni control de aforo, simplemente porque casi nunca se forman colas. Con una calificación de 4,4, el jardín goza de buena fama, aunque sigue siendo poco conocido si se lo compara con los grandes atractivos del Valle de Orcia, como el centro histórico de Pienza o la abadía de Sant'Antimo, veinte minutos al sur.
 

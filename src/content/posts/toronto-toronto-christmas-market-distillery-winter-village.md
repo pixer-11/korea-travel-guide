@@ -26,12 +26,12 @@ gallery:
 tags:
   - toronto
   - event
-quickAnswer: The Toronto Christmas Market (Distillery Winter Village) runs from November 12, 2026 to January 3, 2027 in Toronto's Distillery District, the pedestrian-only Victorian brick quarter at 55 Mill Street. It has holiday shopping, food stalls and a tree lighting. The closest transit is the 504A King streetcar to Distillery Loop, a short walk from the lanes.
+quickAnswer: The Toronto Christmas Market (Distillery Winter Village) runs from November 12, 2026 to January 3, 2027 in Toronto's Distillery District, the pedestrian-only Victorian brick quarter at 55 Mill Street. It has holiday shopping, food stalls and a tree lighting. The closest transit is the 504C King replacement bus to Distillery Loop, a short walk from the lanes.
 faq:
   - q: When is the Distillery Winter Village 2026?
     a: It runs from November 12, 2026 to January 3, 2027 in Toronto's Distillery District, with holiday shopping, food stalls and a tree lighting.
   - q: Where is the Toronto Christmas Market and how do I get there?
-    a: It is held in the Distillery District at 55 Mill Street, east of downtown. The 504A King streetcar ends at Distillery Loop on Cherry Street, a short walk away. It is also about 15 minutes on foot from St. Lawrence Market.
+    a: It is held in the Distillery District at 55 Mill Street, east of downtown. The 504C King bus, which stands in for the streetcar during roadworks, ends at Distillery Loop on Cherry Street, a short walk away. It is also about 15 minutes on foot from St. Lawrence Market.
   - q: Do I need a ticket?
     a: Tickets are required from 4pm daily from December 14 to 31, 2026, except on Christmas Day, when the Village is closed. Buy tickets online in advance, as there is no ticket office at the gate. Children aged nine and under don't need a ticket.
   - q: How long should I spend at the market?
@@ -44,7 +44,7 @@ eventOrganizer:
   name: The Distillery Restaurants Corp
   url: https://thedistillerywintervillage.com/
 eventVerifiedOn: '2026-12-24'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Brick, Cobbles and a Very Tall Tree
@@ -57,8 +57,8 @@ From November 12, 2026 to January 3, 2027, those lanes become the Distillery Win
 
 The site sits east of downtown, south of King Street near the lake. There is no subway station on the doorstep, so most visitors take a streetcar or walk.
 
-- **Streetcar:** the 504A King route ends at Distillery Loop on Cherry Street, a few minutes' walk from the lanes.
-- **From King Station (Line 1):** ride the 504A eastbound to Distillery Loop, or walk south and east for about 25 minutes.
+- **Bus:** the 504C King replacement bus ends at Distillery Loop on Cherry Street, a few minutes' walk from the lanes.
+- **From King Station (Line 1):** ride the 504C replacement bus eastbound to Distillery Loop, or walk south and east for about 25 minutes.
 - **On foot from St. Lawrence Market:** roughly 15 minutes east along Front Street or The Esplanade.
 - **Driving:** parking nearby is limited and fills fast in December, so many people come by transit.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phong-nha-paradise-cave
-srcHash: 'd98aa21477ef'
+srcHash: 'a0f37afd3570'
 title: 'Cueva del Paraíso: Guía de viaje de Phong Nha (4,7★)'
 description: 'La Cueva del Paraíso (Động Thiên Đường) se encuentra en el Km 16 del ramal occidental de la Carretera Ho Chi Minh, en Phong Nha, dentro del Parque Nacional Phong Nha-Ke Bang. 4,7★ (7.859 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Cueva del Paraíso (Động Thiên Đường) se encuentra en el Km 16 del ramal occidental de la Carretera Ho Chi Minh, en Phong Nha, dentro del Parque Nacional Phong Nha-Ke Bang. Abre todos los días de 7:00 a 16:30 y, como es uno de los puntos más visitados del parque, conviene llegar justo a la hora de apertura para evitar las aglomeraciones que se forman al llegar los autobuses turísticos. De los 31 km de longitud de la cueva, solo el primer kilómetro está abierto a los visitantes a pie, y ese tramo por sí solo suele llevar entre 1,5 y 2 horas ida y vuelta.
@@ -24,7 +24,7 @@ La mayoría de la gente espera encontrar un túnel oscuro. Lo que encuentra, en 
 
 La cueva se encuentra en el Km 16 del ramal occidental de la Carretera Ho Chi Minh, a unos 40 minutos en coche desde el pueblo de Phong Nha. La mayoría de los visitantes organiza un taxi, una moto de alquiler o una plaza en una furgoneta de tour, ya que no hay ningún autobús público que llegue directamente a la entrada.
 
-Desde la zona de aparcamiento se pueden recorrer los primeros 1,6 km a pie o en carrito eléctrico. Después hay que caminar 500 m cuesta arriba hasta la boca de la cueva y bajar los 524 escalones que llevan al interior.
+Desde la zona de aparcamiento se pueden recorrer los primeros 1,6 km a pie o en carrito eléctrico. Después hay que subir a pie 500 m (o una escalera de más de 500 peldaños) hasta la boca de la cueva. Dentro se camina por escaleras y pasarelas de madera.
 
 - Las puertas abren a las 7:00 y la última entrada es a las 16:30, todos los días
 - Hay que calcular entre 2,5 y 3 horas en total, incluyendo la caminata de ida y vuelta
@@ -52,7 +52,7 @@ En los tramos más estrechos el paso es de un solo sentido, así que un grupo nu
 
 La Cueva del Paraíso suele combinarse con la propia Cueva de Phong Nha, a la que se accede en barca por el río Son, o con la Cueva Oscura (Hang Toi), conocida por su baño de barro y su tirolesa. Hacer ambas en un mismo día es habitual, aunque resulta apretado; repartirlas en dos jornadas permite descansar de verdad entre una y otra.
 
-El Jardín Botánico y el sendero del Arroyo de los Patos (Duck Stream) están más cerca del pueblo de Phong Nha y forman una media jornada sencilla para quienes buscan algo menos exigente que escaleras y pasarelas.
+El Jardín Botánico y el sitio de ecoturismo del manantial Mooc (Mooc Spring) están más cerca del pueblo de Phong Nha y forman una media jornada sencilla para quienes buscan algo menos exigente que escaleras y pasarelas.
 
 ## Qué llevar y qué evitar
 

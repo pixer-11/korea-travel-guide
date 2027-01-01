@@ -1,6 +1,6 @@
 ---
 title: 'José Rizal Monument: Manila Travel Guide (4.6★)'
-description: The José Rizal Monument sits at the Roxas Boulevard end of Rizal Park in Ermita, Manila, open from 5am to 10pm, though the changing of the guard and best light happen in the early morning or around sunset. 4.6★ (3,252 reviews). What visitors say, hours, and tips.
+description: The José Rizal Monument sits at the Roxas Boulevard end of Rizal Park in Ermita, Manila, open from 5am to 10pm, and the light is best in the early morning or around sunset. 4.6★ (3,252 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: attraction
@@ -50,7 +50,7 @@ place:
 tags:
   - manila
   - historic site
-quickAnswer: The José Rizal Monument sits at the Roxas Boulevard end of Rizal Park in Ermita, Manila, open from 5am to 10pm, though the changing of the guard and best light happen in the early morning or around sunset. It's a well-known landmark, so weekends from 7am to 10pm draw the biggest crowds. Aim for a weekday morning instead. Budget 30-45 minutes for the monument itself, longer if you explore the surrounding park.
+quickAnswer: The José Rizal Monument sits at the Roxas Boulevard end of Rizal Park in Ermita, Manila, open from 5am to 10pm, and the light is best in the early morning or around sunset. It's a well-known landmark, so weekends from 7am to 10pm draw the biggest crowds. Aim for a weekday morning instead. Budget 30-45 minutes for the monument itself, longer if you explore the surrounding park.
 faq:
   - q: How much does it cost to visit the José Rizal Monument?
     a: Nothing — it's a free public memorial inside Rizal Park, with no entrance fee for the monument or surrounding plaza.
@@ -59,12 +59,12 @@ faq:
   - q: How long should I spend at the monument?
     a: Most visitors spend 30 to 45 minutes reading the plaques and watching the guard ceremony, longer if you continue into the rest of Rizal Park.
   - q: How do I get there by public transport?
-    a: Take LRT-1 to United Nations Station, then walk about 10-15 minutes north through Rizal Park to reach the monument on Roxas Boulevard.
+    a: Take LRT-1 to United Nations Station, then walk about 10-15 minutes west through Rizal Park to reach the monument on Roxas Boulevard.
   - q: What else is nearby worth combining with this visit?
     a: Fort Santiago and the walled city of Intramuros, where Rizal was imprisoned before his execution, are a short walk or quick ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -76,7 +76,7 @@ The monument itself is modest in scale: a bronze sculpture of José Rizal standi
 
 The monument anchors the southwestern edge of Rizal Park (Luneta), right where Roxas Boulevard meets the bay. The address is 1225 Roxas Blvd, Ermita.
 
-- **By LRT-1:** Get off at United Nations Station, then walk about 10-15 minutes north through the park.
+- **By LRT-1:** Get off at United Nations Station, then walk about 10-15 minutes west through the park.
 - **By taxi or ride-hailing:** Ask for "Rizal Park" or "Luneta". Drivers know both names.
 - **On foot:** It's an easy add-on if you're already at Intramuros or the Manila Ocean Park, both a short walk or quick tricycle ride away.
 
@@ -84,7 +84,7 @@ The monument anchors the southwestern edge of Rizal Park (Luneta), right where R
 
 The monument stands inside a shallow reflecting area, often ringed by a low chain fence, with two ceremonial guards stationed nearby. Bronze plaques at the base recount Rizal's final words and the story of his execution nearby.
 
-Behind the monument, an eternal flame marker and a relief sculpture depicting his death add weight to the visit. Around it, Rizal Park opens up into wide lawns, fountains, and a Chinese and Japanese garden a short walk away.
+Around the monument, Rizal Park opens up into wide lawns, fountains, and a Chinese and Japanese garden a short walk away.
 
 Most visitors spend 30 to 45 minutes here, enough to read the plaques, watch the guard ceremony if timed right, and take in the bay view before wandering deeper into the park.
 
@@ -111,5 +111,5 @@ Manileños treat Rizal Park as a genuine public square. People jog, picnic and f
 - **Photography is free and unrestricted**, but keep a respectful distance during the guard ceremony.
 - **No entrance fee** to view the monument or walk the immediate plaza. It's a public memorial, not a ticketed site.
 - **Cash is still king** for the snack carts and souvenir stalls ringing the park, so carry small bills.
-- **The most common tourist mistake** is treating it as a five-minute photo stop and skipping the rest of Rizal Park. The Chinese Garden, Japanese Garden and the old Spanish-era Kilometer Zero marker nearby all deserve a look.
+- **The most common tourist mistake** is treating it as a five-minute photo stop and skipping the rest of Rizal Park. The Chinese Garden, Japanese Garden and the Kilometer Zero marker nearby all deserve a look.
 - **Combine it** with a walk into Intramuros, the old walled city, which sits just a few minutes away and pairs naturally with Rizal's story. He was imprisoned at Fort Santiago before his execution.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-orleans-peche-seafood-grill
-srcHash: 'cb80e3392180'
+srcHash: 'a4ab244b7d9f'
 title: 'Pêche Seafood Grill: dónde comer en Nueva Orleans (4,6★)'
-description: 'En el 800 de Magazine St, en el Warehouse District, Pêche Seafood Grill es la referencia en Nueva Orleans para pescado entero a la brasa de carbón, ostras y mariscos del golfo, servidos en un comedor rústico de madera envejecida. 4,6★ (5.934 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el 800 de Magazine St, en el Warehouse District, Pêche Seafood Grill es la referencia en Nueva Orleans para pescado entero a la brasa de carbón, ostras y mariscos del golfo, servidos en un comedor rústico de madera envejecida. Abre todos los días de 11:00 a 22:00; conviene ir entre las 11:00 y la 1:00 p. m. para evitar las multitudes, y evitar el horario de 17:00 a 21:00 los fines de semana, cuando la espera se dispara. Hay que contar con precios de rango medio-alto y un ambiente ruidoso y lleno la mayoría de las noches.
+description: 'En el 800 de Magazine St, en el Warehouse District, Pêche Seafood Grill es la referencia en Nueva Orleans para pescado entero a la brasa de leña, ostras y mariscos del golfo, servidos en un comedor rústico de madera envejecida. 4,6★ (5.934 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el 800 de Magazine St, en el Warehouse District, Pêche Seafood Grill es la referencia en Nueva Orleans para pescado entero a la brasa de leña, ostras y mariscos del golfo, servidos en un comedor rústico de madera envejecida. Abre todos los días de 11:00 a 22:00; conviene ir entre las 11:00 y la 1:00 p. m. para evitar las multitudes, y evitar el horario de 17:00 a 21:00 los fines de semana, cuando la espera se dispara. Hay que contar con precios de rango medio-alto y un ambiente ruidoso y lleno la mayoría de las noches.
 faq:
   - q: ¿Hace falta reserva para ir a Pêche Seafood Grill?
     a: No es estrictamente necesario, pero las cenas de fin de semana (de 17:00 a 21:00) se llenan rápido. Conviene reservar con antelación para las noches de viernes o sábado, o bien planear llegar sin reserva justo a las 17:00.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué vale la pena esperar en Pêche
 
-El olor llega antes que la carta. Todo el local funciona envuelto en el humo de una parrilla de carbón instalada detrás de la barra, y ese toque ahumado acompaña cada plato que sale de la cocina. Pêche no es un lugar discreto: es ruidoso, está siempre lleno y gira en torno al fuego y al pescado.
+El olor llega antes que la carta. Todo el local funciona envuelto en el humo de una parrilla de leña instalada detrás de la barra, y ese toque ahumado acompaña cada plato que sale de la cocina. Pêche no es un lugar discreto: es ruidoso, está siempre lleno y gira en torno al fuego y al pescado.
 
 ## Cómo es el ambiente
 
@@ -30,9 +30,9 @@ Hacia el atardecer el ruido aumenta —el entrechocar de los platos, las convers
 
 ## Qué pedir
 
-El pescado entero a la brasa de carbón es la razón por la que la gente viene: suele ser una captura del golfo, escamada y tostada sobre carbón, servida de forma sencilla con cítricos y hierbas. Además de eso, conviene armar la mesa con varios platos para compartir.
+El pescado entero a la brasa de leña es la razón por la que la gente viene: suele ser una captura del golfo, escamada y tostada sobre fuego de leña, servida de forma sencilla con cítricos y hierbas. Además de eso, conviene armar la mesa con varios platos para compartir.
 
-- Pescado entero a la brasa de carbón (conviene preguntar cuál es el fresco del día)
+- Pescado entero a la brasa de leña (conviene preguntar cuál es el fresco del día)
 - Ostras a la parrilla, con ampollas y mantecosas
 - Selección de la barra de crudos: ostras al natural, según temporada
 - Camarones hervidos en cerveza, para pelar en la mesa

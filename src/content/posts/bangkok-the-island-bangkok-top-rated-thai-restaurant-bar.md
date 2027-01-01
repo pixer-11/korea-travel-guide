@@ -23,13 +23,10 @@ gallery:
 place:
   id: ChIJBYCkBQCZ4jARMk27YRVj-vM
   name: The Island Bangkok – Top Rated Thai Restaurant & Bar
-  address: >-
-    49 Soi Samsen 4, Khwaeng Ban Phan Thom, Khet Phra Nakhon, Krung Thep Maha
-    Nakhon 10200, Thailand
+  address: 49 Soi Samsen 4, Khwaeng Ban Phan Thom, Khet Phra Nakhon, Krung Thep Maha Nakhon 10200, Thailand
   rating: 4.9
   userRatingsTotal: 22212
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17580473038879280434&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17580473038879280434&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.763558
   lng: 100.50033599999999
@@ -64,14 +61,7 @@ place:
     venueId: ven_4d762d6a56525937326b4d52416a345a4351426b4359424a496843
   priceLevel: 2
   phone: +66 96 404 8625
-  openingHours:
-    - 'Monday: 7:00 AM – 2:00 AM'
-    - 'Tuesday: 7:00 AM – 2:00 AM'
-    - 'Wednesday: 7:00 AM – 2:00 AM'
-    - 'Thursday: 7:00 AM – 2:00 AM'
-    - 'Friday: 7:00 AM – 2:00 AM'
-    - 'Saturday: 7:00 AM – 2:00 AM'
-    - 'Sunday: 7:00 AM – 2:00 AM'
+  hoursOmitted: See the guide for the hours on the restaurant's website
 tags:
   - bangkok
   - local restaurant
@@ -108,7 +98,7 @@ faq:
       Plan on 1.5–2 hours for a full dinner; the lounge-like atmosphere also
       makes it a good spot to linger longer over drinks after eating.
 aiGenerated: true
-updatedDate: '2026-11-26'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -138,4 +128,4 @@ Evenings are the clear draw here, the garden/lounge atmosphere and bar side of t
 
 ## Nearby & tips
 
-Budget 1.5 to 2 hours for a proper sit-down meal, longer if you're settling in for drinks. Since this is a soi address without nearby rail access, plan your transport both ways, Grab availability can thin out late at night in smaller sois, so it's worth booking a return ride before you finish dessert. As with most restaurants in Thailand, confirm current opening hours and any service charge or set-menu pricing directly with the venue, since these details shift more often than the food does.
+Budget 1.5 to 2 hours for a proper sit-down meal, longer if you're settling in for drinks. Since this is a soi address without nearby rail access, plan your transport both ways, Grab availability can thin out late at night in smaller sois, so it's worth booking a return ride before you finish dessert. The restaurant's own website gives daily hours of 8am to 2am. Confirm them, and any service charge, directly with the venue, since these details shift more often than the food does.

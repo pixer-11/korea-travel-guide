@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: batumi-alphabetic-tower
-srcHash: 'd97b4ca8a4a8'
+srcHash: '29cccfc61d51'
 title: 'Torre del Alfabeto: guía de viaje de Batumi (4.3★)'
 description: 'La Torre del Alfabeto se alza en el Parque de los Milagros, en el extremo norte del bulevar de Batumi, frente al mar (Georgia). 4.3★ (5,404 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Torre del Alfabeto (Alphabetic Tower) se alza en el Parque de los Milagros (Miracle Park), en el extremo norte del bulevar de Batumi, junto al paseo marítimo de esta ciudad georgiana. Se trata de una doble hélice de acero en la que se enroscan las 33 letras del alfabeto georgiano. En lo alto hay un mirador y un restaurante giratorio. Abre de 11am–10pm, de modo que, si sube poco antes del anochecer, contemplará el mar Negro con luz de día y verá las letras ya iluminadas al bajar.
 faq:
   - q: ¿Dónde se encuentra exactamente la Torre del Alfabeto de Batumi?
-    a: En el Parque de los Milagros, en el extremo norte del bulevar de Batumi, junto al mar, al lado de la estatua de Ali y Nino y del faro de Batumi. Desde la plaza de Europa se llega en una media hora caminando hacia el norte por el paseo marítimo.
+    a: En el Parque de los Milagros, en el extremo norte del bulevar de Batumi, junto al mar, al lado de la estatua de Ali y Nino y del faro de Batumi. Desde la plaza de Europa se llega en un cuarto de hora aproximadamente caminando hacia el norte.
   - q: ¿Cuál es el horario de apertura?
     a: Abre de 11am–10pm todos los días de la semana. Como los miradores suelen cambiar de horario según la temporada, consulte la información oficial antes de ir a última hora.
   - q: ¿Cuál es el mejor momento para subir?
@@ -54,7 +54,7 @@ Unas palabras en georgiano siempre se agradecen: «gamarjoba» significa hola y 
 
 ## Cómo llegar por el bulevar
 
-La torre se encuentra cerca del extremo norte del bulevar de Batumi, el paseo marítimo que bordea la costa a lo largo de varios kilómetros. Desde la plaza de Europa (Europe Square), en el casco antiguo, camine hacia el oeste hasta el mar y siga luego el paseo en dirección norte. Es un trayecto llano y cómodo de una media hora.
+La torre se encuentra cerca del extremo norte del bulevar de Batumi, el paseo marítimo que bordea la costa a lo largo de varios kilómetros. Desde la plaza de Europa (Europe Square), en el casco antiguo, camine hacia el oeste hasta el mar y siga luego el paseo en dirección norte. Es un trayecto llano y cómodo de un cuarto de hora aproximadamente.
 
 Los taxis y las aplicaciones de transporte pueden dejarle junto al Parque de los Milagros, y a lo largo del bulevar hay estaciones del servicio municipal de bicicletas compartidas. Tenga en cuenta que la zona del parque próxima a la torre suele ser peatonal, por lo que deberá caminar unos minutos desde la carretera.
 

@@ -38,13 +38,7 @@ place:
 tags:
   - jaipur
   - hidden gem
-quickAnswer: >-
-  Jal Mahal is the red-sandstone "Water Palace" that appears to float in the
-  middle of Man Sagar Lake on the Jaipur–Amer road — you view it from the
-  lakeshore, since the interior is closed to visitors. It's open daily 6am–6pm,
-  free to visit from the road, and best seen at sunrise or sunset when the lake
-  mirrors the palace and the Nahargarh hills glow behind it. Budget 30–45
-  minutes, and don't expect to go inside.
+quickAnswer: Jal Mahal is the red-sandstone "Water Palace" that appears to float in the middle of Man Sagar Lake on the Jaipur–Amer road — you view it from the lakeshore, since the interior is closed to visitors. It's open daily 6am–6pm, free to visit from the road, and best seen at sunrise or sunset when the lake mirrors the palace and the Aravalli hills glow behind it. Budget 30–45 minutes, and don't expect to go inside.
 faq:
   - q: Can you go inside Jal Mahal?
     a: >-
@@ -68,7 +62,7 @@ faq:
       calmest water for reflections, softer light, and fewer crowds than midday.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## What you're actually looking at
 
@@ -78,21 +72,21 @@ The chhatris at each corner, the fine latticed jharokha windows, and the Rajputa
 
 ## Getting there
 
-Jal Mahal sits right on the Amer road (also spelled Amber road), the same route you'd take up to Amer Fort and Nahargarh Fort, about 6-7km north of central Jaipur and roughly 20 minutes by auto-rickshaw from the Pink City. It's an easy add-on if you're already heading to Amer Fort or Jaigarh. Most taxi and auto drivers know it simply as "Jal Mahal" and will pull over at the viewing embankment on the lake's southern edge.
+Jal Mahal sits right on the Amer road (also spelled Amber road), the same route you'd take up to Amer Fort and Nahargarh Fort, about 6-7km north of central Jaipur and roughly 20 minutes by auto-rickshaw from the Pink City. It's an easy add-on if you're already heading to Amer Fort or Jaigarh. Most taxi and auto drivers know it simply as "Jal Mahal" and will pull over at the roadside viewing promenade.
 
 There's no dedicated metro or rail stop; a pre-booked auto, an app-based cab, or a hired car-and-driver for the Amer sightseeing circuit are the practical options. Parking is available along the road, and plenty of drivers will wait for you here for the 20-30 minutes most people spend.
 
 ## Best time to visit
 
-The palace is accessible for viewing from the shore during daylight hours, and time of day changes the experience completely. Early morning, before the heat and the crowds build, the lake is often glassy and still, and the palace reflection is at its sharpest. Late afternoon, closer to 6pm, the sandstone catches a warm gold light and the hills of the Nahargarh ridge behind the lake silhouette nicely for photos.
+The palace is accessible for viewing from the shore during daylight hours, and time of day changes the experience completely. Early morning, before the heat and the crowds build, the lake is often glassy and still, and the palace reflection is at its sharpest. Late afternoon, closer to 6pm, the sandstone catches a warm gold light and the Aravalli hills behind the lake silhouette nicely for photos.
 
 Midday sun flattens the color and the water can look murky, so it's the least rewarding window if you have flexibility. Rajasthan's cooler months, October through March, make the roadside stop far more comfortable than the peak summer heat of May and June.
 
 ## Why it's worth the stop
 
-What makes Jal Mahal memorable is the sheer improbability of the image, a full palace facade rising straight out of a lake with no causeway, no visible foundation, just water lapping at carved stone. Man Sagar Lake itself was created by a dam built in the 15th century to counter droughts, and the lake has been the subject of a long ecological restoration effort, so the water quality and surrounding embankment are considerably better kept than they once were.
+What makes Jal Mahal memorable is the sheer improbability of the image, a full palace facade rising straight out of a lake with no causeway, no visible foundation, just water lapping at carved stone. Man Sagar Lake itself was created by a dam that Raja Man Singh of Amer built in about 1610 to counter droughts, and the lake has been the subject of a long ecological restoration effort, so the water quality and surrounding embankment are considerably better kept than they once were.
 
-Herons, cormorants and, in winter, flamingos have been spotted on the lake, so keep an eye on the water's edge as well as the palace. The surrounding Nahargarh hills and the Amer road framing give you a genuine sense of Jaipur's old fortified geography, all from one stretch of pavement.
+Herons, cormorants and, in winter, flamingos have been spotted on the lake, so keep an eye on the water's edge as well as the palace. The surrounding hills and the Amer road framing give you a genuine sense of Jaipur's old fortified geography, all from one stretch of pavement.
 
 ## How to visit like a local
 

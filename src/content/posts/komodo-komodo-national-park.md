@@ -73,12 +73,12 @@ faq:
     a: Rinca is closer to Labuan Bajo and generally less crowded, while Komodo Island has a larger dragon population — many multi-day trips visit both.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Nowhere else on Earth do Komodo dragons roam wild except this cluster of volcanic islands. You come for the dragons, but you stay for the scenery: pink-tinged beaches, turquoise bays, and hills that turn the color of toasted bread by late afternoon.
+Komodo dragons live wild only on this cluster of volcanic islands and neighboring Flores. You come for the dragons, but you stay for the scenery: pink-tinged beaches, turquoise bays, and hills that turn the color of toasted bread by late afternoon.
 
 The park spans over 1,700 square kilometers of land and sea, so this isn't a quick stop. It's a whole ecosystem (savanna, mangrove, coral reef) built around protecting a species found nowhere else.
 
@@ -86,7 +86,7 @@ The park spans over 1,700 square kilometers of land and sea, so this isn't a qui
 
 Everyone starts in Labuan Bajo, the gateway town on Flores, reachable by direct flights from Bali or Jakarta. From the harbor, boats head out to the park's main islands (Komodo, Rinca, and Padar) usually as day trips or multi-day liveaboards.
 
-Rinca is closer and often less crowded than Komodo Island itself, though both host dragons. Most visitors book through a tour operator rather than arranging boats independently, since park permits and ranger guides are required by law. Since 1 April 2026 the park has let in no more than 1,000 visitors a day, so book well ahead and check that your operator has secured the permits.
+Rinca is closer and often less crowded than Komodo Island itself, though both host dragons. Most visitors book through a tour operator rather than arranging boats independently, since park permits and ranger guides are required by law. Since 1 April 2026 the park has let in no more than 1,000 visitors a day, and every visit needs a date and time slot reserved through the SiOra app, so book well ahead and check that your operator has made the reservation and secured the permits.
 
 A day trip covering two or three islands typically runs 8-12 hours round trip by boat. If you want to add diving or Padar's famous viewpoint, a 2-3 day liveaboard makes far more sense than rushing it.
 
@@ -105,7 +105,7 @@ Snorkeling and diving here rank among the best in Indonesia. Expect reef sharks,
 
 ## When to go
 
-The dry season, roughly April through December, is the reliable window. Trails are passable and seas are calmer for boat crossings. January through March brings heavier rain and rougher water, which can cancel or delay boat departures.
+The dry season, roughly May through October, is the reliable window. Trails are passable and seas are calmer for boat crossings. January through March brings heavier rain and rougher water, which can cancel or delay boat departures.
 
 Weekends are the busiest stretch, especially from 9am to 7pm, when boat traffic into the park peaks. If your schedule allows a weekday visit, the calmest window tends to fall around 3pm-4pm, well after the morning tour rush has moved on.
 

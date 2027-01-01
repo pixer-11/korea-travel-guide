@@ -44,12 +44,12 @@ faq:
     a: Early morning tends to be calmer, before day-trip buses and transfers arrive at Piazzale Roma. Late afternoon, when buses unload and local school lets out, is the busiest stretch near the main entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually looking at
 
-Giardini Papadopoli sits in Santa Croce, wedged between Piazzale Roma and the Rio Novo canal, on what used to be a Franciscan monastery site before a 19th-century Venetian count named Papadopoli bought and landscaped it. The gardens were once twice their current size; the causeway, bridge approach and bus terminal were carved out of the western half in the 1930s and again when the modern Calatrava bridge went in.
+Giardini Papadopoli sits in Santa Croce, just across the Rio Novo canal from Piazzale Roma, on what used to be a Franciscan monastery site before a 19th-century Venetian count named Papadopoli bought and landscaped it. The gardens were once larger: a third of their area was lost in 1933, when the Rio Novo canal was dug to take traffic from the new terminal.
 
 What's left is a narrow strip of gravel paths, benches and tall shade trees, mostly planes and holm oaks, that have had well over a century to grow into a proper canopy. It's landscaped rather than wild, laid out in the 19th-century public-garden style you see across Italy, but the scale is small and easy to cover on foot.
 
@@ -80,7 +80,7 @@ Because it borders the bus terminal, the garden's rhythm follows Venice's arriva
 
 Early morning, before the day-trip buses and cruise transfers arrive, tends to be calmest, with mostly commuters and dog walkers passing through. Late afternoon, when school lets out and buses disgorge new arrivals with luggage, the paths and benches near the Piazzale Roma end fill up fastest.
 
-If you're just passing through with bags, cutting along the paths closest to Rio Novo canal, away from the main terminal-facing entrance, usually means fewer people to weave around.
+If you're just passing through with bags, keeping to the paths away from the terminal side usually means fewer people to weave around.
 
 ## Fitting it into a Santa Croce walk
 

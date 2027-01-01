@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brisbane-brisbane-australia-temple
-srcHash: '6c5aec71e315'
+srcHash: 'b7e035679c38'
 title: 'Templo de Brisbane, Australia: guía de viaje (4.8★)'
 description: El Templo de Brisbane, Australia, se alza en el 200 de River Terrace, en Kangaroo Point. Con 4.8★ (271 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 200 de River Terrace, en Kangaroo Point, se alza el Templo de Brisbane, Australia (Brisbane Australia Temple). Pertenece a la Iglesia de Jesucristo de los Santos de los Últimos Días. Cualquiera puede pasear por sus jardines y fotografiar su fachada blanca, que domina el río Brisbane, pero al interior solo acceden los miembros que tienen una recomendación para el templo. Permanece cerrado los domingos y los lunes. Como la mayor afluencia se concentra los sábados de 8am a 7pm, conviene ir entre semana.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Conviene evitar los sábados de 8am a 7pm, que es cuando hay más afluencia. Resulta más tranquilo ir entre semana, de miércoles a viernes, poco después de la apertura de las 7:30am o bien por la tarde. El templo cierra los domingos y los lunes.
   - q: ¿Cómo se llega desde el centro de Brisbane (CBD)?
-    a: A pie, cruzando el Kangaroo Point Green Bridge o el Story Bridge y siguiendo River Terrace hasta el número 200. También puede tomar un CityCat o un ferri que cruce el río hasta Kangaroo Point y subir caminando un breve tramo hasta la carretera que bordea los acantilados.
+    a: A pie, cruzando el Kangaroo Point Green Bridge o el Story Bridge y siguiendo River Terrace hasta el número 200. También puede tomar un ferri que cruce el río hasta Kangaroo Point y subir caminando hasta la carretera que bordea los acantilados.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 20 y 30 minutos para recorrer los jardines y hacer fotos. La mayoría de los visitantes lo combina con los acantilados de Kangaroo Point y un paseo hasta South Bank o el Story Bridge.
   - q: ¿Hay que seguir alguna norma de vestimenta en los jardines?
@@ -67,7 +67,7 @@ Si siente curiosidad por esta fe, la iglesia tiene capillas abiertas al público
 El templo se encuentra en 200 River Terrace, Kangaroo Point QLD 4169, justo enfrente del centro, al otro lado del río.
 
 - **A pie desde la ciudad:** cruce el Kangaroo Point Green Bridge o el Story Bridge y siga River Terrace por lo alto de los acantilados.
-- **En ferri:** los CityCat y los ferris que cruzan el río paran en varias terminales de la península. Desde la mayoría hay que subir una breve cuesta hasta River Terrace.
+- **En ferri:** los ferris que cruzan el río paran en la península, por ejemplo en Holman Street desde Riverside, pero los CityCat no hacen escala allí. Cuente con una subida a pie hasta River Terrace.
 - **En bicicleta:** los caminos ribereños enlazan con la red del Brisbane Riverwalk, y River Terrace cuenta con carril bici.
 - **En coche:** el aparcamiento del templo está reservado a quienes asisten a él, así que no cuente con encontrar plaza un sábado.
 
@@ -77,6 +77,6 @@ La visita al templo encaja bien en una tarde más amplia por Kangaroo Point. En 
 
 - **Kangaroo Point Cliffs:** las paredes de una antigua cantera de roca volcánica, con escaladores durante el día e iluminación artificial al caer la noche. También hay praderas para hacer pícnic y escaleras que bajan hasta el río.
 - **Story Bridge:** este puente voladizo de acero se sitúa en el extremo norte de la península. Puede cruzarse por sus pasarelas peatonales y también se ofrece una escalada guiada.
-- **South Bank:** a un corto trayecto en ferri, o a pie por el Goodwill Bridge, le esperan los jardines de Parklands, la laguna de Streets Beach y las galerías del Cultural Centre.
+- **South Bank:** a pie por el camino ribereño, pasando junto a los acantilados, le esperan los jardines de Parklands, la laguna de Streets Beach y las galerías del Cultural Centre.
 
 Para aprovechar mejor la luz, visite primero el templo y después diríjase a los acantilados mientras el sol se pone tras las torres del centro. Es una forma serena de empezar una tarde animada junto al río.

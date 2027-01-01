@@ -52,18 +52,19 @@ tags:
   - "historic site"
 quickAnswer: "The Brisbane Australia Temple stands at 200 River Terrace in Kangaroo Point. It is a Latter-day Saint temple, and visitors are welcome to walk the grounds and photograph the white exterior above the Brisbane River. Only members with a temple recommend may go inside. It is closed Sundays and Mondays, and Saturdays from 8am to 7pm are the busiest stretch, so a weekday visit works better."
 faq:
-  - q: "Can non-members go inside the Brisbane Australia Temple?"
-    a: "No. Only church members with a current temple recommend may enter. Anyone is welcome to walk the grounds and photograph the exterior, as long as they behave respectfully."
-  - q: "When is the quietest time to visit?"
-    a: "The busiest window is Saturday from 8am to 7pm, so avoid it. A weekday visit from Wednesday to Friday, either soon after the 7:30am opening or in the evening, is the calmer option. The temple is closed on Sundays and Mondays."
-  - q: "How do I get there from Brisbane CBD?"
-    a: "Walk over the Kangaroo Point Green Bridge or the Story Bridge and follow River Terrace to number 200. Another option is a CityCat or cross-river ferry to Kangaroo Point, followed by a short walk up to the clifftop road."
-  - q: "How long should I spend there?"
-    a: "Allow 20 to 30 minutes for the grounds and photos. Most visitors combine it with the Kangaroo Point Cliffs and a walk to South Bank or the Story Bridge."
-  - q: "Is there a dress code for the grounds?"
-    a: "No dress code is posted for walking the grounds, but modest clothing is expected because members arrive dressed formally to worship. Leave beachwear and gym gear for South Bank."
+  - q: Can non-members go inside the Brisbane Australia Temple?
+    a: No. Only church members with a current temple recommend may enter. Anyone is welcome to walk the grounds and photograph the exterior, as long as they behave respectfully.
+  - q: When is the quietest time to visit?
+    a: The busiest window is Saturday from 8am to 7pm, so avoid it. A weekday visit from Wednesday to Friday, either soon after the 7:30am opening or in the evening, is the calmer option. The temple is closed on Sundays and Mondays.
+  - q: How do I get there from Brisbane CBD?
+    a: Walk over the Kangaroo Point Green Bridge or the Story Bridge and follow River Terrace to number 200. Another option is a cross-river ferry to Kangaroo Point, followed by a walk up to the clifftop road.
+  - q: How long should I spend there?
+    a: Allow 20 to 30 minutes for the grounds and photos. Most visitors combine it with the Kangaroo Point Cliffs and a walk to South Bank or the Story Bridge.
+  - q: Is there a dress code for the grounds?
+    a: No dress code is posted for walking the grounds, but modest clothing is expected because members arrive dressed formally to worship. Leave beachwear and gym gear for South Bank.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A White Spire on River Terrace
 
@@ -114,7 +115,7 @@ If you are curious about the faith, the church runs public meetinghouses around 
 The temple is at 200 River Terrace, Kangaroo Point QLD 4169, just across the river from the CBD.
 
 - **On foot from the city:** cross the Kangaroo Point Green Bridge or the Story Bridge, then follow River Terrace along the clifftop.
-- **By ferry:** CityCat and cross-river ferries stop at several terminals on the peninsula. Most are a short uphill walk from River Terrace.
+- **By ferry:** Cross-river ferries stop on the peninsula, for example at Holman Street from Riverside, but CityCats don't call there. Expect an uphill walk to River Terrace.
 - **By bike:** the riverside paths link up with the Brisbane Riverwalk network, and River Terrace has a cycle lane.
 - **By car:** temple parking is meant for people attending, so don't count on it on a Saturday.
 
@@ -124,6 +125,6 @@ The temple fits into a wider afternoon on Kangaroo Point. Close by:
 
 - **Kangaroo Point Cliffs:** old volcanic-rock quarry faces with climbers on them by day and floodlights after dark, plus picnic lawns and stairs down to the river.
 - **Story Bridge:** the steel cantilever bridge at the northern tip of the peninsula, with footpaths across and a guided climb.
-- **South Bank:** a ferry hop or a walk across the Goodwill Bridge brings you to the Parklands, the Streets Beach lagoon and the Cultural Centre galleries.
+- **South Bank:** a walk along the riverside path, past the cliffs, brings you to the Parklands, the Streets Beach lagoon and the Cultural Centre galleries.
 
 The light works best if you see the temple first and then walk to the cliffs as the sun sets behind the CBD towers. It is a quiet start to a busy evening by the river.

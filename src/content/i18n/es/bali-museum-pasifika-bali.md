@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bali-museum-pasifika-bali
-srcHash: '4029a8fa2cb0'
+srcHash: 'c1ea1933448f'
 title: 'Museo Pasifika: Guía de viaje de Bali (4,6★)'
 description: 'El Museo Pasifika Bali se encuentra dentro del complejo turístico de Nusa Dua (zona BTDC/ITDC), en Benoa, South Kuta, y abre todos los días de 10:00 a 18:00. 4,6★ (859 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Pasifika Bali se encuentra dentro del complejo turístico de Nusa Dua (zona BTDC/ITDC), en Benoa, South Kuta, y abre todos los días de 10:00 a 18:00. Los momentos de menor afluencia son los días laborables entre las 17:00 y las 18:00, o las mañanas de fin de semana entre las 10:00 y las 11:00; conviene evitar las tardes de fin de semana entre las 15:00 y las 17:00, cuando se llena. Conviene reservar entre 1,5 y 2 horas para recorrer sus 11 pabellones de arte asiático-pacífico.
+quickAnswer: El Museo Pasifika Bali se encuentra dentro del complejo turístico de Nusa Dua (zona BTDC/ITDC), en Benoa, South Kuta, y abre todos los días de 10:00 a 18:00. Los momentos de menor afluencia son los días laborables entre las 17:00 y las 18:00, o las mañanas de fin de semana entre las 10:00 y las 11:00; conviene evitar las tardes de fin de semana entre las 15:00 y las 17:00, cuando se llena. Conviene reservar entre 1,5 y 2 horas para recorrer sus 11 salas de exposición de arte de Asia-Pacífico.
 faq:
   - q: ¿Dónde está exactamente el Museo Pasifika?
     a: Se encuentra dentro del complejo turístico BTDC/ITDC, en Benoa, South Kuta, Badung Regency, a poca distancia a pie de muchos resorts de Nusa Dua y a un corto trayecto en coche desde Tanjung Benoa.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo con menos gente?
     a: Los días laborables entre las 17:00 y las 18:00 son los más tranquilos, y las mañanas de fin de semana entre las 10:00 y las 11:00 casi igualan esa calma. Conviene evitar las tardes de fin de semana entre las 15:00 y las 17:00, cuando hay más afluencia.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: La mayoría de los visitantes necesita entre 1,5 y 2 horas para recorrer con calma los 11 pabellones.
+    a: La mayoría de los visitantes necesita entre 1,5 y 2 horas para recorrer con calma las 11 salas de exposición.
   - q: ¿Es una buena opción para ir con niños?
     a: Sí. Las obras de arte son variadas y los patios abiertos ofrecen espacio suficiente para que los pequeños se muevan entre pabellones sin sentirse encerrados.
 ---
@@ -24,7 +24,7 @@ En el interior, los frescos suelos de baldosas y las salas silenciosas con aire 
 
 ## Por qué vale la pena visitar este museo
 
-Una serie de pabellones alberga una notable colección de obras que abarcan varias décadas y numerosos países de la región Asia-Pacífico. El recorrido lleva de maestros balineses como Le Mayeur y Affandi a pinturas cortesanas javanesas, para después adentrarse en salas de arte tribal del Pacífico, porcelana china y piezas de influencia impresionista europea pintadas por artistas que se instalaron en la isla.
+Una serie de pabellones alberga una notable colección de obras que abarcan varias décadas y numerosos países de la región Asia-Pacífico. El recorrido lleva de cuadros del belga Le Mayeur y del indonesio Affandi a pinturas cortesanas javanesas, para después adentrarse en salas de arte tribal del Pacífico, porcelana china y piezas de influencia impresionista europea pintadas por artistas que se instalaron en la isla.
 
 La colección muestra cómo los extranjeros —colonos holandeses, pintores errantes, comerciantes del Pacífico— moldearon y fueron moldeados por la cultura balinesa. Un estanque en un patio, con un gran mural de fondo, es uno de los rincones más fotografiados, aunque las salas laterales más pequeñas, dedicadas a objetos rituales y tallas de madera, son las que realmente invitan a detenerse.
 
@@ -50,7 +50,7 @@ Como todavía es un lugar poco conocido en comparación con los beach clubs y te
 
 Conviene empezar por el pabellón de entrada para situarse en el contexto histórico y luego seguir el recorrido de forma cronológica en lugar de saltar entre salas, ya que la disposición del museo está pensada para guiar al visitante por épocas y regiones en orden. No conviene apresurarse en las salas de arte indonesio moderno, situadas hacia el final, que suelen ser las menos concurridas y las más pasadas por alto.
 
-- Sección de maestros balineses (Le Mayeur, Affandi, obras de la era Spies)
+- Cuadros de Le Mayeur, Affandi y Walter Spies
 - Pabellón de arte tribal y del Pacífico
 - Estanque del patio y mural de fondo, ideales para fotos
 - Salas de cerámica y porcelana

@@ -76,7 +76,7 @@ faq:
     a: It's easy to pair with other Brinchang-area farms, such as strawberry farms, since attractions here cluster within a short drive of each other. If you're adding the Golden Hills night market, check where it's operating before you go, as a move to Kea Farm has been announced.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why Cactus Valley is worth the stop
 
@@ -88,7 +88,7 @@ Rows of potted cacti climb the slope in every shape imaginable, barrel, columnar
 
 Cactus Valley sits in Pekan Lama, on the edge of Brinchang town, easy to reach as part of a highlands loop. Most visitors arrive by rental car or taxi, or visit as part of an organised Cameron Highlands day tour.
 
-Parking is roadside and can fill up fast once tour vans arrive. If you're staying in Tanah Rata or Brinchang, a short taxi ride gets you there in minutes, worth arranging rather than walking the winding hill roads.
+Parking is roadside and can fill up fast once tour vans arrive. If you're staying in Brinchang town you can walk there; from Tanah Rata, take a taxi.
 
 ## What to see and do
 

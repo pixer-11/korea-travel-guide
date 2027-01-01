@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bali-badung-market
-srcHash: '4afda74fb0dd'
+srcHash: 'deab3921ca1e'
 title: 'Mercado de Badung: Guía de Viaje de Bali (4,5★)'
 description: 'El Mercado de Badung (Pasar Badung), en Denpasar, es el mercado tradicional más grande de Bali. Abre las 24 horas del día excepto en Nyepi y se distribuye en varios pisos junto al río Badung, en Dauh Puri Kangin. 4,5★ (18.581 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Mercado de Badung (Pasar Badung), en Denpasar, es el mercado tradicional más grande de Bali. Abre las 24 horas del día excepto en Nyepi y se extiende en varios pisos junto al río Badung, en Dauh Puri Kangin. Los fines de semana, el momento más tranquilo es entre las 12 y las 14 h; conviene evitar la franja de 16 a 23 h, cuando se llena de gente por la tarde y la noche. Basta con dedicarle entre 45 minutos y una hora, y conviene combinarlo con el mercado de Kumbasari y el mercado de pájaros de Satria, al otro lado del río.
+quickAnswer: El Mercado de Badung (Pasar Badung), en Denpasar, es el mercado tradicional más grande de Bali. Abre las 24 horas del día excepto en Nyepi y se extiende en varios pisos junto al río Badung, en Dauh Puri Kangin. Los fines de semana, el momento más tranquilo es entre las 12 y las 14 h; conviene evitar la franja de 16 a 23 h, cuando se llena de gente por la tarde y la noche. Basta con dedicarle entre 45 minutos y una hora, y conviene combinarlo con el mercado de Kumbasari, al otro lado del río, y con el mercado de pájaros de Satria, en Jalan Veteran.
 faq:
   - q: ¿Cuál es el horario del Mercado de Badung?
-    a: Funciona las 24 horas del día excepto en Nyepi, aunque los puestos de productos frescos y artículos secos tienen más actividad desde primera hora de la mañana hasta el atardecer. Durante el Nyepi, los visitantes deben permanecer dentro de su alojamiento durante 24 horas.
+    a: Funciona las 24 horas del día excepto en Nyepi. El mercado diurno abre aproximadamente de las 5 a las 17 h, y el mercado nocturno, de las 15:30 a las 6 h aproximadamente, ocupa el patio de aparcamiento. Durante el Nyepi, los visitantes deben permanecer dentro de su alojamiento durante 24 horas.
   - q: ¿Cuándo hay menos gente en el Mercado de Badung?
     a: Los fines de semana, el tramo más tranquilo va de 12 a 14 h. Conviene evitar las tardes y noches de fin de semana, de 16 a 23 h, que es cuando más gente hay.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -28,7 +28,7 @@ La última planta reúne ropa, souvenirs y artículos para el hogar. El edificio
 
 ## Cuándo ir
 
-El Mercado de Badung abre las 24 horas del día excepto en Nyepi, algo poco habitual incluso entre los mercados balineses. Las tardes de fin de semana, entre las 16 y las 23 h, son cuando se concentra más gente, así que conviene evitar esa franja si no le gustan los pasillos abarrotados. El tramo tranquilo llega los fines de semana a mediodía, entre las 12 y las 14 h.
+El Mercado de Badung abre las 24 horas del día excepto en Nyepi, algo poco habitual incluso entre los mercados balineses. Por la noche, la venta se traslada al patio de aparcamiento. Las tardes de fin de semana, entre las 16 y las 23 h, son cuando se concentra más gente, así que conviene evitar esa franja si no le gustan los pasillos abarrotados. El tramo tranquilo llega los fines de semana a mediodía, entre las 12 y las 14 h.
 
 Por la mañana temprano, antes de las 7 h, es cuando llega el producto más fresco y los vendedores todavía no están ocupados con los compradores del fin de semana.
 

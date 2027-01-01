@@ -1,6 +1,6 @@
 ---
 title: 'Chor Minor Monument: Bukhara Travel Guide (4.6★)'
-description: Chor Minor is a small, four-turreted gatehouse tucked in a residential lane a few minutes' walk east of Bukhara's Lyabi-Hauz. 4.6★ (2,556 reviews). What visitors say, hours, and tips.
+description: Chor Minor is a small, four-turreted gatehouse tucked in a residential lane about 10–15 minutes' walk northeast of Bukhara's Lyabi-Hauz. 4.6★ (2,556 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: attraction
@@ -46,48 +46,32 @@ place:
 tags:
   - bukhara
   - Chor Minor
-quickAnswer: >-
-  Chor Minor is a small, four-turreted gatehouse tucked in a residential lane a
-  few minutes' walk east of Bukhara's Lyabi-Hauz. It's open daily 8am–8pm, takes
-  only 15–20 minutes to see, and is calmest between 8am and 10am, before tour
-  groups and souvenir sellers arrive. Pair it with a wander through the
-  surrounding mahalla for the full effect.
+quickAnswer: Chor Minor is a small, four-turreted gatehouse tucked in a residential lane about 10–15 minutes' walk northeast of Bukhara's Lyabi-Hauz. It's open daily 8am–8pm, takes only 15–20 minutes to see, and is calmest between 8am and 10am, before tour groups and souvenir sellers arrive. Pair it with a wander through the surrounding mahalla for the full effect.
 faq:
   - q: How do I get to Chor Minor?
-    a: >-
-      It's about a 10–15 minute walk east from Lyabi-Hauz in central Bukhara.
-      Taxis and shared minivans can drop you within a couple of minutes' walk,
-      since the final stretch is through narrow residential lanes.
+    a: It's about a 10–15 minute walk northeast from Lyabi-Hauz in central Bukhara. Taxis and shared minivans can drop you within a couple of minutes' walk, since the final stretch is through narrow residential lanes.
   - q: What are the opening hours?
-    a: >-
-      Chor Minor is open daily from 8am to 8pm, with no variation across the
-      week.
+    a: Chor Minor is open daily from 8am to 8pm, with no variation across the week.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 15–20 minutes at the monument itself, though it's
-      worth extending your visit to explore the surrounding mahalla.
+    a: Most visitors spend 15–20 minutes at the monument itself, though it's worth extending your visit to explore the surrounding mahalla.
   - q: When is it quietest?
-    a: >-
-      Both weekdays and weekends are calmest between 8am and 10am, before tour
-      groups arrive.
+    a: Both weekdays and weekends are calmest between 8am and 10am, before tour groups arrive.
   - q: Is there an entry fee?
-    a: >-
-      Small entry fees are common at Bukhara monuments and can change, so
-      confirm the current price locally before you go.
+    a: Small entry fees are common at Bukhara monuments and can change, so confirm the current price locally before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Chor Minor isn't a mosque or a madrasa. It's a doorway to one that no longer exists. Built in 1807, it once marked the entrance to a religious school that has since crumbled away, leaving this odd, top-heavy structure standing alone like a stage set with the play removed.
+Chor Minor looks like a lone gateway because most of what once stood around it has gone. Built in 1807, it once marked the entrance to a religious school that has since crumbled away, leaving this odd, top-heavy structure standing alone like a stage set with the play removed.
 
 What you notice first is the mismatch. Four squat turrets, each capped with a different turquoise-tiled dome, rise from a boxy brick base that looks almost too plain to support them. No two domes are identical, locals have long debated what the four towers symbolize, from the four schools of Sunni thought to Bukhara's Zoroastrian roots.
 
 ## Getting there
 
-Chor Minor sits at Mekhtar Anbar Street 90, in a quiet residential quarter of central Bukhara. It's an easy 10–15 minute walk east from Lyabi-Hauz, Bukhara's shaded plaza with the mulberry trees and teahouses.
+Chor Minor sits at Mekhtar Anbar Street 90, in a quiet residential quarter of central Bukhara. It's an easy 10–15 minute walk northeast from Lyabi-Hauz, Bukhara's shaded plaza with the mulberry trees and teahouses.
 
 There's no metro in Bukhara, so most visitors arrive on foot from the old city center. If you're staying further out, a taxi or a short ride in a shared minivan will drop you within a couple of minutes' walk. The last stretch is through narrow lanes cars can't easily enter.
 

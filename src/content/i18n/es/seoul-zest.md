@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: seoul-zest
-srcHash: '7dc149bb4c14'
+srcHash: '7cc16d9833d3'
 title: 'Zest: guía de viaje para Seúl'
-description: 'Zest, en Seúl (Corea del Sur), es uno de los locales del momento: qué es, dónde está y cómo visitarlo.'
-quickAnswer: Zest es un bar de coctelería "zero waste" (cero residuos) situado en el distrito de Gangnam-gu, en Seúl, que actualmente ocupa el puesto n.º 2 en la lista Asia's 50 Best Bars 2026 y ha sido nombrado Mejor Bar de Corea por cuarto año consecutivo. Es conocido por sus destilados y refrescos de elaboración propia, en especial el Jeju Garibaldi a base de hallabong. Conviene reservar con antelación y acudir entre semana para disfrutar de una visita más tranquila y sin prisas. Antes de ir, confirma siempre directamente con el bar los horarios, la dirección y los detalles de la reserva.
+description: 'Zest es un premiado bar de coctelería "zero waste" en Gangnam, Seúl: qué beber, dónde está y a qué hora abre.'
+quickAnswer: Zest es un bar de coctelería "zero waste" (cero residuos) situado en el distrito de Gangnam-gu, en Seúl, que ocupa el puesto n.º 2 en la lista Asia's 50 Best Bars 2026 y ha sido nombrado Mejor Bar de Corea por cuarto año consecutivo. Es conocido por sus destilados y refrescos de elaboración propia, en especial el Jeju Garibaldi a base de hallabong. Conviene reservar con antelación y acudir entre semana para disfrutar de una visita más tranquila y sin prisas. Abre a las 18:30 entre semana y a las 15:00 los fines de semana, y permanece abierto hasta las 2:00.
 faq:
   - q: ¿Dónde está exactamente Zest?
     a: Está en 26 Dosan-daero 55-gil, en Gangnam-gu, Seúl. La parada de metro más cercana es la estación Apgujeong Rodeo, de la línea Suin–Bundang, a unos cinco minutos a pie.
@@ -18,7 +18,7 @@ faq:
     a: Gangnam-gu alberga el centro comercial COEX y la Starfield Library, además de una concentración densa de restaurantes y otros bares destacados, fáciles de combinar con una reserva en Zest para completar una noche entera de salida.
 ---
 
-## Por qué Zest es relevante ahora mismo
+## Por qué Zest es relevante
 
 Zest es el bar al que la escena de coctelería de Seúl no deja de señalar. En la lista Asia's 50 Best Bars 2026 ocupó el puesto n.º 2 por tercer año consecutivo. No es casualidad: se trata de un bar que lleva media década situado en lo más alto de la conversación regional.
 
@@ -60,4 +60,4 @@ El error habitual de los visitantes es tratarlo como una parada rápida entre ba
 
 Gangnam-gu ofrece muchísimas opciones para antes o después de la reserva. El centro comercial COEX y su Starfield Library quedan a un corto trayecto, ideales para curiosear durante el día, mientras que la oferta gastronómica del distrito va desde el barbacoa coreano informal hasta algunos de los restaurantes de alta cocina más comentados de Seúl.
 
-Como los horarios de Zest, su dirección exacta y su política de reservas pueden cambiar, conviene verificar siempre estos datos directamente con el bar o con una plataforma de reservas actualizada antes de cerrar los planes: los detalles de los bares galardonados y en pleno ascenso tienden a modificarse a medida que crece la demanda.
+Zest abre desde las 18:30 entre semana y desde las 15:00 los fines de semana, hasta las 2:00.

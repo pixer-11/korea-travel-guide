@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-coptic-museum
-srcHash: '9bba2799bd1b'
+srcHash: 'f88137c34f6b'
 title: 'Museo Copto: guía de viaje de El Cairo (4.5★)'
 description: En la calle Mari Gerges del Cairo Viejo (el Cairo copto), a pocos pasos de la estación de metro Mar Girgis de la línea 1, se encuentra el Museo Copto. Con 4.5★ (1,707 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: 'En la calle Mari Gerges del Cairo Viejo (el Cairo copto), a pocos pasos de la estación de metro Mar Girgis de la línea 1, se encuentra el Museo Copto. Alberga la principal colección egipcia de la época cristiana: tejidos, iconos, piedra tallada y manuscritos. Para recorrerla hacen falta entre 1.5 y 2 horas. La hora más tranquila va de 9am a 10am, así que conviene llegar entonces; los fines de semana, en cambio, es mejor no ir entre las 12pm y las 3pm.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: De 9am a 10am, tanto entre semana como en fin de semana. La mayor afluencia se concentra los fines de semana de 12pm a 3pm, por lo que es mejor evitar esa franja.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9am a 5pm, con último acceso a las 4pm. Durante el Ramadán, el último acceso es a las 2pm.
+    a: Abre todos los días de 9am a 5pm, con último acceso a las 4pm. Durante el Ramadán cierra a las 3pm, con último acceso a las 2pm.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: El museo requiere entre 1.5 y 2 horas. Si quiere ver también la Iglesia Colgante, Abu Serga y la Sinagoga Ben Ezra, que están muy cerca, calcule entre 1 y 2 horas más.
   - q: ¿Qué no hay que perderse?
@@ -38,7 +38,7 @@ Las cartelas, en inglés y árabe, son escuetas. Para sacar más partido a la vi
 
 ## Horarios y paseo por los alrededores
 
-El museo abre todos los días de 9am a 5pm. El último acceso es a las 4pm, o a las 2pm durante el Ramadán. Tanto entre semana como en fin de semana, la afluencia es menor de 9am a 10am.
+El museo abre todos los días de 9am a 5pm. El último acceso es a las 4pm. Durante el Ramadán cierra antes, a las 3pm, con último acceso a las 2pm. Tanto entre semana como en fin de semana, la afluencia es menor de 9am a 10am.
 
 Los fines de semana, procure no llegar entre las 12pm y las 3pm. A esas horas aparecen a la vez los grupos que hacen el circuito de media jornada por el Cairo copto, y las salas de tejidos se llenan. Si deja el museo para el final, después de las iglesias, se topará de frente con esos grupos.
 

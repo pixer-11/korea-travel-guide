@@ -50,7 +50,7 @@ faq:
     a: The Ollantaytambo archaeological site across the Patacancha river, the Pinkuylluna storehouses on the hill above town, and colectivos to Urubamba and Cusco.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A square set on an Inca street plan
@@ -82,7 +82,7 @@ A few habits make things smoother:
 - **Carry small soles.** Market stalls, snack vendors and mototaxi drivers often struggle with large notes.
 - **Ask before photographing people.** Quechua women in traditional dress, sometimes with a llama or lamb, often expect a tip for a photo. Ask first and agree before you raise the camera.
 - **Agree mototaxi fares before you get in.** There is no meter.
-- **Buy ruin tickets at the site gate.** Entry to the archaeological site is sold there and is also part of the Cusco tourist ticket (Boleto Turístico). Current prices are posted at the gate.
+- **Get the Cusco Tourist Ticket for the ruins.** You need this ticket, the Boleto Turístico, to enter the archaeological site: buy either the full ticket or the partial ticket for Circuit 3 in the Sacred Valley.
 
 ## Altitude, cobbles and a slow pace
 

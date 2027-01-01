@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: bohol-bilar-man-made-forest
-srcHash: 'd33b5a691c63'
+srcHash: 'a0ea49a8e35a'
 title: 碧拉人工林(Bilar Man-Made Forest):薄荷岛旅游指南
 description: 碧拉人工林是一片绵延2公里的茂密桃花心木林，分布在碧拉(Bilar)与洛博克(Loboc)之间的洛艾内陆公路(Loay Interior Road)两侧，从塔比拉兰市(Tagbilaran City)乘汽车或面包车前往约需45-55分钟，很容易与巧克力山(Chocolate Hills)和洛博克河(Loboc River)安排在同一天的行程中。
 quickAnswer: 碧拉人工林是一片绵延2公里的茂密桃花心木林，分布在碧拉(Bilar)与洛博克(Loboc)之间的洛艾内陆公路(Loay Interior Road)两侧，从塔比拉兰市(Tagbilaran City)乘汽车或面包车前往约需45-55分钟，很容易与巧克力山(Chocolate Hills)和洛博克河(Loboc River)安排在同一天的行程中。在路边停车点和观景台拍照大约需要15-30分钟。这是一个可以顺路停留拍照的景点，而不是徒步目的地。建议清晨或傍晚前往，此时阳光会斜射穿过树冠，且旅游大巴还没有把路肩挤满。
 faq:
   - q: 如何前往碧拉人工林？
-    a: 它位于洛博克(Loboc)与碧拉(Bilar)之间的洛艾内陆公路(Loay Interior Road)上，从塔比拉兰市(Tagbilaran City)乘汽车、面包车或哈巴哈巴摩托车（habal-habal）前往约需45-55分钟。这里没有直达的公共吉普尼（jeepney）路线，因此大多数游客是通过租用摩托车、私家车，或包车参加同时涵盖巧克力山(Chocolate Hills)和洛博克河(Loboc River)的乡村一日游前往的。
+    a: 它位于洛博克(Loboc)与碧拉(Bilar)之间的洛艾内陆公路(Loay Interior Road)上，从塔比拉兰市(Tagbilaran City)乘汽车、面包车或哈巴哈巴摩托车（habal-habal）前往约需45-55分钟。从塔比拉兰开往卡门(Carmen)的巴士会走这条公路，可以要求中途下车，但大多数游客是通过租用摩托车、私家车，或包车参加同时涵盖巧克力山(Chocolate Hills)和洛博克河(Loboc River)的乡村一日游前往的。
   - q: 有门票吗？
     a: 这里没有正式的售票处——这片森林属于公共道路走廊，设有路边观景台和停车点，通常不收取门票费用，不过附近的小摊会售卖零食和纪念品（请自备现金）。
   - q: 应该在这里停留多久？
@@ -30,7 +30,7 @@ faq:
 
 ## 如何前往
 
-碧拉人工林(Bilar Man-Made Forest)位于薄荷岛内陆洛博克(Loboc)与碧拉(Bilar)之间的洛艾内陆公路(Loay Interior Road)上，从塔比拉兰市(Tagbilaran City)乘汽车或哈巴哈巴摩托车（habal-habal）前往约需45至55分钟。若从沿海地区出发，经过洛博克河(Loboc River)一带后再走约15-20分钟即可到达。大多数游客是将其作为包车或三轮车乡村游行程中的一站前往的，行程通常还包括巧克力山(Chocolate Hills)、眼镜猴保护区(Tarsier Sanctuary)和洛博克(Loboc)。目前没有能直接把你送到观景台的公共吉普尼（jeepney）线路，因此私家车、租用摩托车或参加旅行团是切实可行的到达方式。
+碧拉人工林(Bilar Man-Made Forest)位于薄荷岛内陆洛博克(Loboc)与碧拉(Bilar)之间的洛艾内陆公路(Loay Interior Road)上，从塔比拉兰市(Tagbilaran City)乘汽车或哈巴哈巴摩托车（habal-habal）前往约需45至55分钟。若从沿海地区出发，经过洛博克河(Loboc River)一带后再走约15-20分钟即可到达。大多数游客是将其作为包车或三轮车乡村游行程中的一站前往的，行程通常还包括巧克力山(Chocolate Hills)、眼镜猴保护区(Tarsier Sanctuary)和洛博克(Loboc)。往返塔比拉兰和卡门(Carmen)的巴士会经过这条公路，可以让你中途下车，但乘私家车、租摩托车或参加旅行团更方便。
 
 这条公路本身就贯穿整片森林，所以即便你的行程没有把它列为一站，前往或返回巧克力山的途中也一定会经过这里。
 

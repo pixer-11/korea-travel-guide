@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-prince-s-island-park
-srcHash: '810dc4e93b8b'
+srcHash: '104a72bb04bd'
 title: 'Prince''s Island Park: guía de viaje de Calgary (4.7★)'
 description: 'En el límite norte del centro de Calgary, junto al barrio de Eau Claire, Prince''s Island Park es una isla del río Bow libre de coches a la que solo se llega a pie, por pasarelas peatonales. 4.7★ (9,121 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el límite norte del centro de Calgary, junto al barrio de Eau Claire, se encuentra Prince's Island Park. Es una isla del río Bow donde no entran coches y a la que se accede a pie por pasarelas peatonales. Los senderos están más tranquilos entre las 7am y las 9am, cualquier día de la semana. Conviene evitar los fines de semana de 11am a 10pm, cuando el césped, los puentes y el paseo registran la mayor afluencia.
@@ -38,7 +38,7 @@ Paseando sin prisa, se le da la vuelta entera a la isla en menos de una hora. Ca
 - **El lado de la laguna**, frente a Eau Claire, con aguas más tranquilas y orillas arboladas
 - **La pradera principal y la zona del escenario**, donde se montan los grandes eventos del verano
 - **Rincones para hacer pícnic** a la sombra de los álamos
-- **River Café**, el restaurante de la isla, cuyos horarios y reservas conviene consultar con antelación
+- **River Café**, el restaurante de la isla, que cierra todos los años en enero, así que conviene consultar los horarios y las reservas con antelación
 
 Por ambos extremos de la isla pasa el Bow River Pathway. Si sigue hacia el oeste por la orilla sur, en pocos minutos llegará al Peace Bridge, la pasarela roja en forma de hélice diseñada por Santiago Calatrava. Al cruzarla se entra en Sunnyside, y desde allí basta un corto paseo para llegar a los cafés y las tiendas de Kensington.
 
@@ -63,7 +63,7 @@ Una tarde de calor, el río invita a darse un baño, pero no se meta. El agua de
 Algunas costumbres le harán el día más fácil:
 
 - **Lleve su propio pícnic.** Compre algo de comer en Eau Claire o en el centro antes de cruzar a la isla
-- **Lleve al perro con correa.** Los parques de Calgary donde se puede soltar a los perros están señalizados, y en este la correa es obligatoria
+- **Lleve al perro con correa.** Los parques de Calgary donde se puede soltar a los perros están señalizados, y en este la correa es obligatoria; además, el Día de Canadá (Canada Day) y el Heritage Day no se admite ningún perro
 - **Circule por la derecha en el sendero.** Los ciclistas van rápido junto al río y avisan con el timbre
 - **Atención a los gansos.** Pastan en el césped, así que mire bien antes de extender la manta
 - **Lleve varias capas de ropa.** Incluso en verano, junto al agua refresca enseguida al atardecer, en cuanto el sol se esconde tras los rascacielos

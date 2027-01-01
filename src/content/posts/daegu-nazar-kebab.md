@@ -56,7 +56,7 @@ tags:
 quickAnswer: Nazar Kebab is a Turkish/Middle Eastern kebab counter in the Dongseong-ro shopping district of Jung-gu, Daegu — a reliable, affordable stop for döner, İskender, and lahmacun-style flatbreads when you need a break from Korean food. It's moderately priced and best treated as a quick lunch or late-night bite rather than a sit-down destination.
 faq:
   - q: How do I get to Nazar Kebab without a car?
-    a: Take Daegu Metro Line 1 to Jungangno Station and walk north into the Dongseong-ro pedestrian zone, about 5–10 minutes on foot; Banwoldang Station (Lines 1 and 2) is a slightly longer walk but also an option.
+    a: Take Daegu Metro Line 1 to Jungangno Station and walk into the Dongseong-ro pedestrian zone, about 5–10 minutes on foot; Banwoldang Station (Lines 1 and 2) is a slightly longer walk but also an option.
   - q: What should I order?
     a: Start with a classic döner wrap (dürüm) or the plate version with rice and salad; if available, try the İskender kebab (yogurt and tomato sauce topping) or lahmacun flatbread for variety.
   - q: Is it expensive?
@@ -66,7 +66,7 @@ faq:
   - q: What else is nearby?
     a: Seomun Market and the Kim Kwang Seok mural street are both within easy reach, and the entire Dongseong-ro shopping strip is walkable from the restaurant's door.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -82,7 +82,7 @@ Prices are moderate, meaning a filling meal here should land solidly in budget-t
 
 ## Getting there
 
-Nazar Kebab sits at 58-19 Dongseong-ro 3-gil, Jung-gu, right in the heart of the Dongseong-ro pedestrian zone. The easiest access point is Jungangno Station on Daegu Metro Line 1. Take an exit toward Dongseong-ro (the station sits right at the southern edge of the shopping street) and walk north into the pedestrian area; the restaurant is tucked among the side alleys (gil) branching off the main strip, a five-to-ten-minute walk depending on which exit you use.
+Nazar Kebab sits at 58-19 Dongseong-ro 3-gil, Jung-gu, right in the heart of the Dongseong-ro pedestrian zone. The easiest access point is Jungangno Station on Daegu Metro Line 1. Take an exit toward Dongseong-ro and walk into the pedestrian area; the restaurant is tucked among the side alleys (gil) branching off the main strip, a five-to-ten-minute walk depending on which exit you use.
 
 Banwoldang Station, served by both Line 1 and Line 2, is a slightly longer but still walkable alternative if you're coming from elsewhere on the Line 2 corridor. Because Dongseong-ro is entirely pedestrianised, expect to finish the last stretch on foot regardless of how you arrive. Taxis can't drop you off directly at the door.
 

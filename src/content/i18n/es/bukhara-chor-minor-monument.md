@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bukhara-chor-minor-monument
-srcHash: '2de20121fa24'
+srcHash: '74da2da72f88'
 title: 'Monumento Chor Minor: Guía de viaje de Bujará (4,6★)'
-description: 'Chor Minor es una pequeña portada de cuatro torres escondida en una callejuela residencial, a pocos minutos a pie al este de Lyabi-Hauz, en Bujará. 4,6★ (2.556 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Chor Minor es una pequeña portada de cuatro torres escondida en una callejuela residencial, a pocos minutos a pie al este de Lyabi-Hauz, en Bujará. Abre todos los días de 8:00 a 20:00, la visita apenas lleva de 15 a 20 minutos y el momento más tranquilo es entre las 8:00 y las 10:00, antes de que lleguen los grupos turísticos y los vendedores de recuerdos. Combínala con un paseo por la mahalla circundante para vivir la experiencia completa.
+description: 'Chor Minor es una pequeña portada de cuatro torres escondida en una callejuela residencial, a unos 10-15 minutos a pie al noreste de Lyabi-Hauz, en Bujará. 4,6★ (2.556 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Chor Minor es una pequeña portada de cuatro torres escondida en una callejuela residencial, a unos 10-15 minutos a pie al noreste de Lyabi-Hauz, en Bujará. Abre todos los días de 8:00 a 20:00, la visita apenas lleva de 15 a 20 minutos y el momento más tranquilo es entre las 8:00 y las 10:00, antes de que lleguen los grupos turísticos y los vendedores de recuerdos. Combínala con un paseo por la mahalla circundante para vivir la experiencia completa.
 faq:
   - q: ¿Cómo se llega a Chor Minor?
-    a: Está a unos 10-15 minutos a pie hacia el este desde Lyabi-Hauz, en el centro de Bujará. Los taxis y las furgonetas compartidas pueden dejarte a un par de minutos a pie, ya que el último tramo discurre por callejuelas residenciales estrechas.
+    a: Está a unos 10-15 minutos a pie hacia el noreste desde Lyabi-Hauz, en el centro de Bujará. Los taxis y las furgonetas compartidas pueden dejarte a un par de minutos a pie, ya que el último tramo discurre por callejuelas residenciales estrechas.
   - q: ¿Cuál es el horario de apertura?
     a: Chor Minor abre todos los días de 8:00 a 20:00, sin variaciones a lo largo de la semana.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué visitarlo
 
-Chor Minor no es una mezquita ni una madraza: es la puerta de entrada a una que ya no existe. Construida en 1807, marcaba en su día el acceso a una escuela religiosa que con el tiempo se derrumbó, dejando en pie esta extraña estructura desproporcionada, como el decorado de una obra de teatro sin la función.
+Chor Minor parece una portada solitaria porque la mayor parte de lo que antes la rodeaba ha desaparecido. Construida en 1807, marcaba en su día el acceso a una escuela religiosa que con el tiempo se derrumbó, dejando en pie esta extraña estructura desproporcionada, como el decorado de una obra de teatro sin la función.
 
 Lo primero que llama la atención es el desequilibrio. Cuatro torres achaparradas, cada una coronada por una cúpula de azulejos turquesa distinta, se alzan sobre una base de ladrillo cuadrada que parece demasiado sencilla para sostenerlas. No hay dos cúpulas iguales, y los habitantes de Bujará llevan tiempo debatiendo qué simbolizan las cuatro torres: desde las cuatro escuelas del pensamiento suní hasta las raíces zoroástricas de la ciudad.
 
 ## Cómo llegar
 
-Chor Minor se encuentra en la calle Mekhtar Anbar 90, en un tranquilo barrio residencial del centro de Bujará. Se llega fácilmente caminando 10-15 minutos hacia el este desde Lyabi-Hauz, la sombreada plaza de Bujará con sus moreras y casas de té.
+Chor Minor se encuentra en la calle Mekhtar Anbar 90, en un tranquilo barrio residencial del centro de Bujará. Se llega fácilmente caminando 10-15 minutos hacia el noreste desde Lyabi-Hauz, la sombreada plaza de Bujará con sus moreras y casas de té.
 
 Bujará no tiene metro, así que la mayoría de los visitantes llega a pie desde el casco antiguo. Si te alojas más lejos, un taxi o un breve trayecto en furgoneta compartida te dejará a un par de minutos a pie; el último tramo discurre por callejuelas estrechas por las que los coches no pueden circular con facilidad.
 

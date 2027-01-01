@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tashkent-tashkent-city-park
-srcHash: '68eab137ac5f'
+srcHash: 'ec920687d370'
 title: 'Parque Tashkent City: Guía de viaje (4,7★)'
 description: 'El Parque Tashkent City es el moderno pulmón verde de la capital, abierto todos los días de 11:00 a 23:00, y se disfruta mejor al atardecer, cuando se iluminan las esculturas. 4,7★ (3.454 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque Tashkent City es el moderno pulmón verde de la capital, abierto todos los días de 11:00 a 23:00, y se disfruta mejor al atardecer, cuando se iluminan las esculturas. Se encuentra en el distrito de Shayxontoxur, cerca del complejo empresarial Tashkent City, a poca distancia a pie o en taxi desde el centro. Conviene reservar entre 1,5 y 2 horas, más si se piensa comer en alguno de los locales del parque.
+quickAnswer: El Parque Tashkent City es el moderno pulmón verde de la capital, abierto todos los días de 11:00 a 23:00, y se disfruta mejor al atardecer, cuando se iluminan las esculturas. Se encuentra en el distrito de Shayxontoxur, cerca del complejo empresarial Tashkent City, a un corto trayecto en taxi desde el centro. Conviene reservar entre 1,5 y 2 horas, más si se piensa comer en alguno de los locales del parque.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: El Parque Tashkent City abre todos los días de la semana de 11:00 a 23:00, sin ningún día de cierre semanal.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Conviene reservar entre 1,5 y 2 horas para el paseo y, en temporada, el espectáculo de la fuente, o más tiempo si se decide comer en alguno de los restaurantes del parque.
   - q: ¿Cómo se llega desde el centro de Taskent?
-    a: El taxi o una aplicación de transporte como Yandex Go es la opción más rápida y económica desde el centro; también se puede llegar a pie (unos 20-25 minutos) desde la Plaza Amir Timur.
+    a: El taxi o una aplicación de transporte como Yandex Go es la opción más rápida y económica desde el centro; también se puede llegar a pie desde la Plaza Amir Timur si se dispone de bastante más de media hora.
 ---
 
 ## Por qué ir
 
-El Parque Tashkent City es el pulmón verde más nuevo de una ciudad más conocida por sus avenidas de la era soviética y sus estaciones de metro decoradas con mosaicos. Se trata de una extensión ajardinada de césped, senderos peatonales y escultura contemporánea, enmarcada por las torres de cristal del distrito empresarial de Tashkent City. De día resulta agradable. De noche, cuando se encienden las instalaciones de luz, se transforma por completo.
+El Parque Tashkent City, inaugurado en 2019, es un moderno pulmón verde en una ciudad más conocida por sus avenidas de la era soviética y sus estaciones de metro decoradas con mosaicos. Se trata de una extensión ajardinada de césped, senderos peatonales y escultura contemporánea, enmarcada por las torres de cristal del distrito empresarial de Tashkent City. De día resulta agradable. De noche, cuando se encienden las instalaciones de luz, se transforma por completo.
 
 El cambio de escala se percibe desde la entrada. Amplios caminos pavimentados desembocan en extensiones de césped salpicadas de piezas de arte contemporáneo, mientras las fachadas de cristal de las torres circundantes recogen los últimos destellos anaranjados del atardecer. No se parece al resto de Taskent: transmite una modernidad deliberada, casi provocadora.
 
@@ -30,7 +30,7 @@ El parque está en el distrito de Shayxontoxur, cerca del centro de la ciudad y 
 
 - El taxi o las aplicaciones de transporte (Yandex Go es la más utilizada) son la opción más sencilla: desde el centro de Taskent los trayectos son cortos y económicos.
 - Varias estaciones de metro dan servicio a la zona céntrica; conviene preguntar en el hotel cuál es la parada más cercana, ya que en los últimos años se han abierto nuevas líneas.
-- También se puede llegar caminando desde la Plaza Amir Timur y el barrio hotelero cercano, con un paseo de 20 a 25 minutos.
+- También se puede llegar caminando desde la Plaza Amir Timur y el barrio hotelero cercano, si no le importa caminar bastante más de media hora.
 
 ## Qué ver y hacer
 

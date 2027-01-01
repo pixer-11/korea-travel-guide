@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: daegu-nazar-kebab
-srcHash: 'd4d3f636eee2'
+srcHash: 'ad2002e9e60b'
 title: 'Nazar Kebab: dónde comer en Daegu'
 description: 'Nazar Kebab es un mostrador de kebab turco/de Oriente Medio en la zona comercial de Dongseong-ro, en Jung-gu, Daegu, una parada fiable y económica para tomar döner, İskender y panes planos estilo lahmacun cuando necesitas un descanso de la comida coreana.'
 quickAnswer: Nazar Kebab es un mostrador de kebab turco/de Oriente Medio en la zona comercial de Dongseong-ro, en Jung-gu, Daegu, una parada fiable y económica para tomar döner, İskender y panes planos estilo lahmacun cuando necesitas un descanso de la comida coreana. Tiene precios moderados y es más apropiado para un almuerzo rápido o un bocado nocturno que para sentarse a comer con calma.
 faq:
   - q: ¿Cómo llego a Nazar Kebab sin auto?
-    a: Toma la Línea 1 del metro de Daegu hasta la estación Jungangno (Jungangno Station) y camina hacia el norte hacia la zona peatonal de Dongseong-ro, unos 5 a 10 minutos a pie; la estación Banwoldang (Banwoldang Station, Líneas 1 y 2) implica una caminata algo más larga, pero también es una opción.
+    a: Toma la Línea 1 del metro de Daegu hasta la estación Jungangno (Jungangno Station) y entra caminando en la zona peatonal de Dongseong-ro, unos 5 a 10 minutos a pie; la estación Banwoldang (Banwoldang Station, Líneas 1 y 2) implica una caminata algo más larga, pero también es una opción.
   - q: ¿Qué debería pedir?
     a: Empieza con un dürüm clásico de döner o la versión en plato con arroz y ensalada; si está disponible, prueba el kebab İskender (con salsa de tomate y yogur por encima) o el pan lahmacun para variar.
   - q: ¿Es caro?
@@ -32,7 +32,7 @@ Las porciones suelen ser generosas en relación con el precio, y el perfil de sa
 
 ## Cómo llegar
 
-Nazar Kebab se encuentra en 58-19 Dongseong-ro 3-gil, Jung-gu, justo en el corazón de la zona peatonal de Dongseong-ro. El punto de acceso más fácil es la estación Jungangno (Jungangno Station) de la Línea 1 del metro de Daegu: toma una salida en dirección a Dongseong-ro (la estación se encuentra justo en el extremo sur de la calle comercial) y camina hacia el norte hacia la zona peatonal; el restaurante está ubicado entre los callejones laterales (gil) que salen de la calle principal, a una caminata de cinco a diez minutos dependiendo de qué salida uses.
+Nazar Kebab se encuentra en 58-19 Dongseong-ro 3-gil, Jung-gu, justo en el corazón de la zona peatonal de Dongseong-ro. El punto de acceso más fácil es la estación Jungangno (Jungangno Station) de la Línea 1 del metro de Daegu: toma una salida en dirección a Dongseong-ro y entra caminando en la zona peatonal; el restaurante está ubicado entre los callejones laterales (gil) que salen de la calle principal, a una caminata de cinco a diez minutos dependiendo de qué salida uses.
 
 La estación Banwoldang (Banwoldang Station), servida tanto por la Línea 1 como por la Línea 2, es una alternativa algo más lejana pero igualmente caminable si vienes de otro punto del corredor de la Línea 2. Como Dongseong-ro es completamente peatonal, hay que contar con terminar el último tramo a pie sin importar cómo llegues: los taxis no pueden dejarte directamente en la puerta.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: montreal-igloofest-montreal
-srcHash: '25ab00fdd621'
+srcHash: '6de8f6393e65'
 title: 蒙特利尔冰屋音乐节（Igloofest）：日期、门票与场地
 description: 第19届蒙特利尔冰屋音乐节（Igloofest）的日程为2027年1月14日至2月6日，场地位于蒙特利尔老港的雅克-卡蒂埃码头（Jacques-Cartier Pier）。
 quickAnswer: 第19届蒙特利尔冰屋音乐节（Igloofest）的日程为2027年1月14日至2月6日，场地位于蒙特利尔老港的雅克-卡蒂埃码头（Jacques-Cartier Pier）。每晚的演出安排和购票链接都发布在音乐节官网上。2027年阵容中有deadmau5、Kaytranada和Fatboy Slim，离场地最近的地铁站是橙线的战神广场站（Champ-de-Mars）。
@@ -84,4 +84,4 @@ faq:
 - **雅克-卡蒂埃广场**：前往码头时必经的那片广场
 - **钟楼（Clock Tower）**：位于钟楼码头尽头，沿滨水区往东走几步就到
 
-冬季老港还在邦斯库尔水湾（Bonsecours Basin）开设露天溜冰场，从音乐节场地走过去不远。下午溜冰、晚上去冰屋音乐节，就是老港完整的一天冬日行程。音乐结束后，再来一份深夜的肉汁奶酪薯条（poutine），这是蒙特利尔人暖身的经典方式。
+下午沿老港水边散步、晚上去冰屋音乐节，就是完整的一天冬日行程。不过，老港的露天溜冰场已于2025年永久关闭。音乐结束后，再来一份深夜的肉汁奶酪薯条（poutine），这是蒙特利尔人暖身的经典方式。

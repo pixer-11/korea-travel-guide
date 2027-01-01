@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: iloilo-molo-plaza
-srcHash: '09b84ef26718'
+srcHash: '34b2a2979b96'
 title: 'Plaza de Molo: Guía de viaje de Iloilo (4,5★)'
 description: 'La Plaza de Molo es un pequeño parque pavimentado en mármol en el distrito de Molo, en la ciudad de Iloilo, construido alrededor de una rotonda neoclásica y frente a la llamativa Iglesia de Molo, de dos torres. 4,5★ (1.204 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza de Molo es un pequeño parque pavimentado en mármol en el distrito de Molo, en la ciudad de Iloilo, construido alrededor de una rotonda neoclásica y frente a la llamativa Iglesia de Molo, de dos torres. Se puede visitar las 24 horas y de forma gratuita; lo mejor es disfrutarla en las horas frescas de la mañana o después del atardecer, cuando la plaza se ilumina. Los fines de semana, de 4 a 10 de la noche, es cuando hay más gente, así que si prefiere tener el lugar casi para usted solo, conviene visitarlo por la mañana, cuando hay más tranquilidad.
@@ -20,7 +20,7 @@ faq:
 
 Uno percibe la Plaza de Molo antes de verla: el ruido del tráfico de la carretera Molo-Arévalo se va apagando y, de pronto, la calle se abre a una plaza de mármol pálido y viejos árboles de acacia. En el centro se alza una rotonda con cúpula, cuyas columnas y balaustradas han adquirido un tono grisáceo con los años, rodeada de bancos donde los ancianos leen el periódico mientras los vendedores empujan carritos de taho y maní hervido.
 
-Al otro lado de la plaza se levanta la Iglesia de Molo, oficialmente la Parroquia de Santa Ana, con su fachada de piedra coralina y sus dos torres neogóticas del color de la arena húmeda. Los lugareños la llaman la "Iglesia de las Mujeres", porque las columnas de su interior están flanqueadas por estatuas de santas, una disposición poco habitual en la arquitectura religiosa filipina.
+Al otro lado de la plaza se levanta la Iglesia de Molo, oficialmente la Parroquia de Santa Ana, con su fachada de piedra coralina y sus dos torres neogóticas. Los lugareños la llaman la "Iglesia de las Mujeres", porque las columnas de su interior están flanqueadas por estatuas de santas, una disposición poco habitual en la arquitectura religiosa filipina.
 
 La combinación de la geometría formal de un parque europeo con esta iglesia hace que la Plaza de Molo no se parezca a ninguna otra plaza pública de Iloilo.
 

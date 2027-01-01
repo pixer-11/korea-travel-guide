@@ -47,21 +47,21 @@ place:
 tags:
   - cairns
   - top attraction
-quickAnswer: Cairns Aquarium sits at 5 Florence St in Cairns City, a short walk from the Esplanade, and holds more than 16,000 specimens across 9 ecosystems, from inland rivers out to the reef. Weekdays stay fairly even all day. On weekends, avoid 11am–2pm, when it's at its busiest.
+quickAnswer: Cairns Aquarium sits at 5 Florence St in Cairns City, a short walk from the Esplanade, and holds more than 16,000 specimens across 9 ecosystems, from inland rivers out to the reef. It opens daily from 9:30am to 3:30pm, with last admission at 2:30pm. Weekdays stay fairly even. On weekends, avoid 11am–2pm, when it's at its busiest.
 faq:
   - q: When is the quietest time to visit Cairns Aquarium?
     a: On weekdays no hour stands out, so come when it suits you. On weekends, aim for the 9:30am opening to get a head start on the busiest stretch from 11am to 2pm.
   - q: How long should I spend at Cairns Aquarium?
     a: Plan on two to three hours to get through all 9 ecosystems, catch a scheduled talk and stop at the eatery. Families with young children often stay longer.
   - q: How do I get to Cairns Aquarium?
-    a: It's at 5 Florence St in Cairns City. From most CBD accommodation it's a short walk, and it's a few blocks inland from the Esplanade and the Lagoon.
+    a: It's at 5 Florence St in Cairns City. From most CBD accommodation it's a short walk, and it's one block from the Esplanade.
   - q: Is Cairns Aquarium good on a rainy day?
     a: Yes. The whole visit is indoors, which makes it a reliable option in the wet season when reef trips are cancelled or the weather turns.
   - q: What's near Cairns Aquarium?
     a: The Esplanade Lagoon and boardwalk, the Cairns Night Markets and the Reef Fleet Terminal, where reef boats depart, are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Rainforest to reef under one roof
 
@@ -74,10 +74,10 @@ It's one of the most-reviewed attractions in Cairns and consistently well rated.
 The address is 5 Florence St, Cairns City, inside the compact CBD grid.
 
 - **On foot:** most central hotels and hostels are a walk of under 15 minutes away. From the Esplanade, head inland along Florence St.
-- **Pair it with:** the Esplanade Lagoon and boardwalk, a few blocks toward the water, and the Cairns Night Markets for dinner afterwards.
+- **Pair it with:** the Esplanade Lagoon and boardwalk, a short walk toward the water, and the Cairns Night Markets for dinner afterwards.
 - **Reef day tie-in:** the Reef Fleet Terminal is at the southern end of the Esplanade. Plan your aquarium visit for a separate day if your reef boat leaves early and returns late.
 
-The aquarium is open daily from 9:30am to 3:30pm. Check the official Cairns Aquarium website before you go, including on public holidays.
+The aquarium is open daily from 9:30am to 3:30pm, with last admission at 2:30pm. Check the official Cairns Aquarium website before you go, including on public holidays.
 
 ## Timing the tanks
 
@@ -92,7 +92,7 @@ A few habits help here.
 - **Book online first.** Current ticket prices and any combo or annual-pass options are listed on the official website. Buying ahead skips the desk queue on busy weekends.
 - **Check the daily talks and feeds.** Scheduled presentations run through the day, and planning your route around one is the easiest way to see the animals moving. Ask for the schedule when you enter.
 - **Ask about guided experiences.** Behind-the-scenes tours and after-hours programs are advertised on the aquarium's site. They sell out, so book ahead if one interests you.
-- **Eat with a view.** The on-site eatery looks straight into the aquarium, so time lunch for after the weekend rush, once 2pm has passed.
+- **Eat with a view.** The on-site restaurant, Squire's Loft, has a wall of sea life as its backdrop. If you buy the lunch combo ticket, lunch is served from 12pm to 2pm, so plan around that.
 - **Paying:** card and tap-to-pay are standard across Australia, and tipping isn't expected at the counter.
 - **Glass etiquette:** switch off your flash. It bounces off the acrylic, ruins the shot and stresses the animals.
 

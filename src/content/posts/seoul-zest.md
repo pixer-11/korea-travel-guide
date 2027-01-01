@@ -1,8 +1,6 @@
 ---
 title: 'Zest: Seoul Travel Guide'
-description: >-
-  Zest in Seoul, South Korea — a new/trending spot: what it is, where it is, and
-  how to visit.
+description: 'Zest is an award-winning zero-waste cocktail bar in Gangnam, Seoul: what to drink, where it is and when it opens.'
 country: South Korea
 region: Seoul
 category: trendy
@@ -10,7 +8,7 @@ pubDate: '2026-08-27'
 tags:
   - seoul
   - new & trending
-quickAnswer: Zest is a zero-waste cocktail bar in Seoul's Gangnam-gu, currently ranked No. 2 on Asia's 50 Best Bars 2026 list and named Best Bar in Korea for a fourth consecutive year. It's known for house-made spirits and sodas, especially the hallabong-based Jeju Garibaldi. Book ahead, and go on a weeknight for a calmer, unhurried visit. Always confirm current hours, address, and reservation details directly with the bar before you go.
+quickAnswer: Zest is a zero-waste cocktail bar in Seoul's Gangnam-gu, ranked No. 2 on Asia's 50 Best Bars 2026 list and named Best Bar in Korea for a fourth consecutive year. It's known for house-made spirits and sodas, especially the hallabong-based Jeju Garibaldi. Book ahead, and go on a weeknight for a calmer, unhurried visit. Doors open at 6:30 PM on weekdays and 3 PM on weekends, and it stays open until 2 AM.
 faq:
   - q: Where exactly is Zest located?
     a: It's at 26 Dosan-daero 55-gil in Gangnam-gu, Seoul. The nearest subway stop is Apgujeong Rodeo Station on the Suin–Bundang Line, about a five-minute walk away.
@@ -52,9 +50,9 @@ place:
     - 'Friday: 6:30 PM – 2:00 AM'
     - 'Saturday: 3:00 PM – 2:00 AM'
     - 'Sunday: 3:00 PM – 2:00 AM'
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
-## Why Zest matters right now
+## Why Zest matters
 
 Zest is the bar Seoul's drinks scene keeps pointing to. On Asia's 50 Best Bars 2026 list it held the No. 2 spot for a third consecutive year. That's not a fluke. It's a bar that's been consistently at the top of the regional conversation for half a decade.
 
@@ -96,4 +94,4 @@ The mistake visitors make here is treating it like a quick stop between other ba
 
 Gangnam-gu is dense with things to do before or after your reservation. COEX Mall and its Starfield Library are a short trip away for daytime browsing, while the district's restaurant scene ranges from casual Korean barbecue to some of Seoul's most talked-about fine dining.
 
-Since Zest's own hours, exact address, and reservation policy can change, always double-check these directly with the bar or a current booking platform before finalizing plans, details for fast-rising, award-winning bars tend to shift as demand grows.
+Zest is open from 6:30 PM on weekdays and from 3 PM on weekends, until 2 AM.

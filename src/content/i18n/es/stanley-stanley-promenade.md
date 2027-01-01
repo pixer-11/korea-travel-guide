@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: stanley-stanley-promenade
-srcHash: 'b459e3f47593'
+srcHash: 'b86cc9f3f076'
 title: 'Paseo Marítimo de Stanley: Guía de viaje (4,3★)'
-description: 'El Paseo Marítimo de Stanley es un malecón arbolado frente al mar en Stanley, en la costa sur de Hong Kong, con cafés al aire libre, bancos y vistas de la bahía de Stanley hacia la antigua comisaría de policía y Murray House. 4,3★ (749 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Paseo Marítimo de Stanley es un malecón arbolado frente al mar en Stanley, en la costa sur de Hong Kong, con cafés al aire libre, bancos y vistas de la bahía de Stanley hacia la antigua comisaría de policía y Murray House. Está abierto las 24 horas y nunca se siente abarrotado: los fines de semana lo más tranquilo es de 7:00 a 8:00 y de 15:00 a 17:00, antes de que lleguen las multitudes por la noche. Conviene dedicarle entre 45 minutos y una hora, idealmente combinándolo con el mercado de Stanley y Murray House, que están a pocos pasos.'
+description: 'El Paseo Marítimo de Stanley es un malecón arbolado frente al mar en Stanley, en la costa sur de Hong Kong, con cafés al aire libre, bancos y vistas de la bahía de Stanley. 4,3★ (749 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'El Paseo Marítimo de Stanley es un malecón arbolado frente al mar en Stanley, en la costa sur de Hong Kong, con cafés al aire libre, bancos y vistas de la bahía de Stanley. Está abierto las 24 horas y nunca se siente abarrotado: los fines de semana lo más tranquilo es de 7:00 a 8:00 y de 15:00 a 17:00, antes de que lleguen las multitudes por la noche. Conviene dedicarle entre 45 minutos y una hora, idealmente combinándolo con el mercado de Stanley y Murray House, que están a pocos pasos.'
 faq:
   - q: ¿Cómo llego al Paseo Marítimo de Stanley desde el centro de Hong Kong (Central)?
     a: Tome el autobús 6, 6X o 260 desde la terminal de autobuses de Exchange Square, en Central; el trayecto dura entre 30 y 40 minutos según el tráfico. Baje en la terminal de Stanley y camine cuesta abajo unos cinco minutos hasta el paseo marítimo.
@@ -28,7 +28,7 @@ Aquí no se viene por un solo gran atractivo, sino por el conjunto: barcos de pe
 
 Stanley se encuentra en el lado sur de la isla de Hong Kong, fuera de la red del MTR, así que la mejor opción son los autobuses. Desde Central, los autobuses 6, 6X o 260 lo llevan hasta allí en 30 a 40 minutos, según el tráfico.
 
-Desde Causeway Bay, una buena opción es tomar un minibús verde. El autobús 73 va de Cyberport a Stanley Village. Baje en la terminal de Stanley y camine cuesta abajo hacia el paseo marítimo; en unos cinco minutos lo verá, tras pasar por los callejones estrechos del mercado.
+Desde Causeway Bay, una buena opción es tomar el minibús verde 40. El autobús 73 va de Cyberport a Stanley Village. Baje en la terminal de Stanley y camine cuesta abajo hacia el paseo marítimo; en unos cinco minutos lo verá, tras pasar por los callejones estrechos del mercado.
 
 En taxi, desde Central el trayecto toma unos 25 minutos sin tráfico, más tiempo los fines de semana.
 
@@ -41,7 +41,7 @@ Al recorrer todo el trayecto, encontrará:
 - Cafés y bares al aire libre con asientos frente a la bahía
 - Baños públicos a lo largo del recorrido (muy útiles, dado lo escasos que son dentro del propio mercado)
 - Bancos a la sombra de árboles añejos, ideales para descansar con un helado o un café
-- Vistas del agua hacia la antigua comisaría de policía de Stanley
+- Vistas sobre las aguas de la bahía de Stanley
 
 En el extremo opuesto, el paseo conecta con Stanley Main Street y los puestos cubiertos del mercado, donde se vende ropa, souvenirs y pinturas. La playa de Stanley y el templo de Tin Hau también están a poca distancia caminando, por si desea prolongar la visita.
 

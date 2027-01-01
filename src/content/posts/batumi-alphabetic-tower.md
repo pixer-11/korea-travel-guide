@@ -36,7 +36,7 @@ tags:
 quickAnswer: Alphabetic Tower stands in Miracle Park at the northern end of Batumi Boulevard, on the seafront in Batumi, Georgia. It is a steel double helix wrapped in the 33 letters of the Georgian alphabet, with an observation platform and a revolving restaurant at the top. It opens 11am–10pm, so going up just before dusk gives you the Black Sea in daylight and the letters lit up on your way down.
 faq:
   - q: Where exactly is the Alphabetic Tower in Batumi?
-    a: It's in Miracle Park at the northern end of Batumi Boulevard, on the seafront next to the Ali and Nino statue and the Batumi Lighthouse. It's roughly half an hour's walk north along the promenade from Europe Square.
+    a: It's in Miracle Park at the northern end of Batumi Boulevard, on the seafront next to the Ali and Nino statue and the Batumi Lighthouse. It's about a quarter of an hour's walk north from Europe Square.
   - q: What are the opening hours?
     a: It opens 11am–10pm every day of the week. Observation towers often change their hours with the season, so check the official listing before a late visit.
   - q: When is the best time to go up?
@@ -47,7 +47,7 @@ faq:
     a: The moving Ali and Nino statue, the Batumi Lighthouse, a Ferris wheel and the long beachfront Batumi Boulevard are all a few minutes' walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/14526525_VVl8Kseu0wQoe9KAYFONW7QrAoaw2ZlR7P_0DjQyVu4.jpg
   credit: 'Photo: Foursquare user content (Alphabetic Tower Restaurant)'
@@ -94,7 +94,7 @@ A word of Georgian goes down well. "Gamarjoba" means hello and "madloba" means t
 
 ## Getting there along the boulevard
 
-The tower stands near the northern tip of Batumi Boulevard, the seafront promenade that runs for kilometres along the shore. From Europe Square in the old town, walk west to the water and then north along the promenade. It's a flat, easy walk of roughly half an hour.
+The tower stands near the northern tip of Batumi Boulevard, the seafront promenade that runs for kilometres along the shore. From Europe Square in the old town, walk west to the water and then north along the promenade. It's a flat, easy walk of about a quarter of an hour.
 
 Taxis and ride-hailing apps can drop you right by Miracle Park, and the city's bike-share docks line the boulevard. Expect the park itself to be pedestrian-only near the tower, so allow a few minutes on foot from the road.
 

@@ -41,7 +41,7 @@ faq:
     a: Flat, grippy shoes are essential. The cobblestones are old and polished smooth, and the route is steep and uphill the entire way. Bring water, especially if visiting in summer heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Dalt Vila's summit is worth the climb
@@ -52,7 +52,7 @@ UNESCO recognized the entire walled complex as a World Heritage Site, and standi
 
 ## Getting there and what you'll actually see
 
-The castle is on Carrer Bisbe Torres Mayans, right at the highest point of the old town, a short but genuinely steep walk up from Eivissa's port. There's no funicular or shuttle, so you climb on foot through a sequence of stone ramparts, past the Baroque cathedral (Santa Maria d'Eivissa), the Almudaina keep and archaeological museum buildings tucked into the old bishop's quarter.
+The castle is on Carrer Bisbe Torres Mayans, right at the highest point of the old town, a short but genuinely steep walk up from Eivissa's port. There's no funicular or shuttle, so you climb on foot through a sequence of stone ramparts, past the cathedral of Santa Maria d'Eivissa with its Baroque nave, the Almudaina keep and archaeological museum buildings tucked into the old bishop's quarter.
 
 The lanes narrow to barely a car's width in places, walled in by golden limestone that glows orange at the end of the day. The castle and Almudaina reopened as a hotel on 10 March 2026, so you can't wander freely through the grounds. Confirm the daily public visiting window from 11am to noon with the Parador before travelling. From the exterior viewpoints, you can see red-tiled rooftops tumbling down to the marina, catamarans and superyachts at anchor, and on a clear day the low outline of Formentera across the water.
 

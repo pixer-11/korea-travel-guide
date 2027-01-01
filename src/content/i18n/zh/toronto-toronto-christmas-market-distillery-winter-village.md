@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: toronto-toronto-christmas-market-distillery-winter-village
-srcHash: 'a6df2080f93d'
+srcHash: 'b1e130489888'
 title: 多伦多圣诞集市（酿酒厂冬季村）：日期、门票与场地（多伦多）
 description: 多伦多圣诞集市（酿酒厂冬季村）的日程为2026年11月12日至2027年1月3日，地点为多伦多酿酒厂区。这片维多利亚时代红砖街区位于55 Mill Street，仅供步行。
-quickAnswer: 多伦多圣诞集市（酿酒厂冬季村，Distillery Winter Village）的日程为2026年11月12日至2027年1月3日，地点为多伦多酿酒厂区（Distillery District）。这片维多利亚时代红砖街区位于55 Mill Street，只允许步行进入。集市里可以选购节日礼品、品尝摊位美食，还有圣诞树点灯仪式。最近的公共交通是504A King有轨电车，在终点站Distillery Loop下车，步行不远就到集市所在的街巷。
+quickAnswer: 多伦多圣诞集市（酿酒厂冬季村，Distillery Winter Village）的日程为2026年11月12日至2027年1月3日，地点为多伦多酿酒厂区（Distillery District）。这片维多利亚时代红砖街区位于55 Mill Street，只允许步行进入。集市里可以选购节日礼品、品尝摊位美食，还有圣诞树点灯仪式。最近的公共交通是504C King替代巴士，在终点站Distillery Loop下车，步行不远就到集市所在的街巷。
 faq:
   - q: 2026年酿酒厂冬季村是什么时候？
     a: 本届日程为2026年11月12日至2027年1月3日，地点为多伦多酿酒厂区。集市有节日购物、美食摊位和圣诞树点灯仪式。
   - q: 多伦多圣诞集市在哪里？怎么去？
-    a: 集市设在市中心以东的酿酒厂区，地址为55 Mill Street。504A King有轨电车的终点站Distillery Loop位于Cherry Street，下车后步行片刻即到。从圣劳伦斯市场（St. Lawrence Market）步行过去也只要15分钟左右。
+    a: 集市设在市中心以东的酿酒厂区，地址为55 Mill Street。施工期间代替有轨电车的504C King巴士，终点站Distillery Loop位于Cherry Street，下车后步行片刻即到。从圣劳伦斯市场（St. Lawrence Market）步行过去也只要15分钟左右。
   - q: 需要买票吗？
     a: 2026年12月14日至31日，除冬季村关闭的圣诞节当天外，每天下午4点起入场都需要门票。入口处没有售票窗口，请提前在网上购票。9岁及以下儿童无需门票。
   - q: 逛集市要多长时间？
@@ -28,8 +28,8 @@ faq:
 
 酿酒厂区在市中心以东，位于King Street南侧，靠近安大略湖。附近没有地铁站，因此大多数游客选择乘坐有轨电车或步行前往。
 
-- **有轨电车**：504A King线的终点站Distillery Loop位于Cherry Street，下车后步行几分钟即可到达集市街巷。
-- **从King站（1号线）出发**：可换乘东行的504A路有轨电车到Distillery Loop站，也可以先往南再往东步行约25分钟。
+- **巴士**：504C King替代巴士的终点站Distillery Loop位于Cherry Street，下车后步行几分钟即可到达集市街巷。
+- **从King站（1号线）出发**：可换乘东行的504C路替代巴士到Distillery Loop站，也可以先往南再往东步行约25分钟。
 - **从圣劳伦斯市场步行**：沿Front Street或The Esplanade向东走，大约15分钟。
 - **自驾**：附近停车位有限，12月很快就会停满，所以不少人选择乘坐公共交通。
 

@@ -71,7 +71,7 @@ place:
 tags:
   - chiang rai
   - street food
-quickAnswer: Khao Soi Restaurant on Prasopsook Road is a no-frills, budget-friendly spot in central Chiang Rai serving the region's signature curried egg-noodle soup, khao soi, alongside other northern Thai classics. With a 4.7 rating from over 800 reviews and prices in the cheapest tier, it's an easy, low-risk lunch stop while exploring the Old City. Plan for 30-45 minutes and go early, as northern Thai eateries often sell out popular items by mid-afternoon.
+quickAnswer: Khao Soi Restaurant on Prasopsook Road is a no-frills, budget-friendly spot in central Chiang Rai serving the region's signature curried egg-noodle soup, khao soi, alongside other northern Thai classics. It's an easy, low-risk lunch stop while exploring the Old City. Plan for 30-45 minutes and go early, as northern Thai eateries often sell out popular items by mid-afternoon.
 faq:
   - q: How do I get to Khao Soi Restaurant without a car?
     a: It's on Prasopsook Road in Chiang Rai's Old City, walkable from the Clock Tower and night bazaar area. Otherwise, a tuk-tuk, songthaew, or Grab ride from anywhere in central Chiang Rai should take just a few minutes.
@@ -84,12 +84,12 @@ faq:
   - q: What's nearby to combine with a visit?
     a: Wat Phra Kaew and the Chiang Rai Clock Tower are both within easy walking or short tuk-tuk distance, making this a natural lunch stop on an Old City sightseeing route.
 aiGenerated: true
-updatedDate: '2026-12-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Khao soi is the dish most associated with northern Thailand, and Chiang Rai, quieter and less touristed than Chiang Mai, has its own well-loved versions of it. Khao Soi Restaurant, tucked onto Prasopsook Road in the Wiang subdistrict (Chiang Rai's old town core), has built a strong local and traveler following: a 4.8 rating across more than 800 reviews is a rare consensus for a single-dish specialist.
+Khao soi is the dish most associated with northern Thailand, and Chiang Rai, quieter and less touristed than Chiang Mai, has its own well-loved versions of it. Khao Soi Restaurant, tucked onto Prasopsook Road in the Wiang subdistrict (Chiang Rai's old town core), has built a strong local and traveler following.
 
 It's the kind of place locals recommend without hesitation, and it sits firmly in the budget price bracket, meaning a full, satisfying bowl typically costs less than a coffee back home.
 
@@ -115,4 +115,4 @@ Chiang Rai's cool season (November to February) is the most comfortable time to 
 
 Prasopsook Road puts you close to other Old City sights worth combining with a meal here: Wat Phra Kaew (the temple that once housed the Emerald Buddha) and the Chiang Rai Clock Tower are both within easy reach on foot or by short tuk-tuk ride, making it simple to build a half-day loop of temple-hopping and eating. Because this is a cash-friendly, informal eatery rather than a high-end restaurant, don't expect elaborate English menus everywhere in town, pointing at photos or asking for "khao soi gai" (chicken) or "khao soi moo" (pork) will get you what you want.
 
-Given the price level and rating, it's worth treating this as a benchmark bowl to compare against other khao soi spots in Chiang Rai and Chiang Mai. As with any small, popular kitchen, hours can shift seasonally or around Thai holidays, so it's sensible to check current opening times locally (via your hotel or a quick map search) before making a special trip, especially outside of typical lunch hours.
+Given the price level, it's worth treating this as a benchmark bowl to compare against other khao soi spots in Chiang Rai and Chiang Mai. As with any small, popular kitchen, hours can shift seasonally or around Thai holidays, so it's sensible to check current opening times locally (via your hotel or a quick map search) before making a special trip, especially outside of typical lunch hours.

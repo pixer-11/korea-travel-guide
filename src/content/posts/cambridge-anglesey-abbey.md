@@ -1,6 +1,6 @@
 ---
 title: 'Anglesey Abbey: Cambridge Travel Guide (4.7★)'
-description: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a working watermill and 98 acres of sculpted gardens. 4.7★ (8,169 reviews). What visitors say, hours, and tips.
+description: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a historic watermill and 98 acres of sculpted gardens. 4.7★ (8,169 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cambridge
 category: attraction
@@ -51,7 +51,7 @@ place:
 tags:
   - cambridge
   - historic site
-quickAnswer: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a working watermill and 98 acres of sculpted gardens. On weekdays the gardens are quietest between 10am and 11am. On weekends, come before 11am to avoid the busiest stretch.
+quickAnswer: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a historic watermill and 98 acres of sculpted gardens. On weekdays the gardens are quietest between 10am and 11am. On weekends, come before 11am to avoid the busiest stretch.
 faq:
   - q: When is the quietest time to visit Anglesey Abbey?
     a: On weekdays the gardens are quietest from 10am to 11am. On weekends, try to arrive before 11am. Avoid weekends between 11am and 4pm, which is the busiest stretch.
@@ -65,7 +65,7 @@ faq:
     a: Not always. The gardens open at 9:30am and close at 4pm in winter, later in summer. The house opens later in the day and closes earlier. Last entry is an hour before closing for the gardens and half an hour before closing for the house. Check the National Trust website for your date and for the mill's hours. The whole site closes on 24 and 25 December.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A priory turned collector's house
@@ -87,7 +87,7 @@ The 98 acres are the real draw. They were laid out for set pieces rather than bo
 - **Spring:** the formal Hyacinth Garden
 - **Late summer:** the Dahlia Garden at its fullest
 
-On the northern edge stands Lode Mill, a restored watermill on the River Lode. When it is running you can watch flour being ground.
+On the northern edge stands Lode Mill, a restored watermill on the River Lode. It is not grinding flour: the National Trust has paused work to get it running and will only review the project again in 2028. The ground floor stays open to visitors.
 
 ## Timing the crowds
 

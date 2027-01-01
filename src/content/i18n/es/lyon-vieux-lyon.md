@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: lyon-vieux-lyon
-srcHash: 'a66400ede55d'
+srcHash: 'c3e9b3c703a1'
 title: 'Vieux Lyon: Guía de viaje'
 description: 'Vieux Lyon es el barrio renacentista en la orilla oeste del Saona, ideal para recorrer a pie en medio día: pasea por las traboules (pasajes ocultos), sube a la basílica de Fourvière en funicular y termina con una cena en un bouchon.'
 quickAnswer: 'Vieux Lyon es el barrio renacentista en la orilla oeste del Saona, ideal para recorrer a pie en medio día: pasea por las traboules (pasajes ocultos), sube a la basílica de Fourvière en funicular y termina con una cena en un bouchon. Ve un día laborable por la mañana para evitar las multitudes, y usa calzado plano: los adoquines y las escaleras son implacables.'
 faq:
   - q: ¿Cómo se llega a Vieux Lyon?
-    a: Toma la línea D del metro hasta la estación Vieux Lyon, o cruza el Saona a pie desde Bellecour/Presqu'île por el Pont Bonaparte, unos 5 minutos.
+    a: Toma la línea D del metro hasta la estación Vieux Lyon, o cruza el Saona a pie desde Bellecour/Presqu'île por el Pont Bonaparte, unos 5 minutos. Del 4 de enero al 9 de marzo de 2027, la línea D cierra antes algunas tardes entre semana, incluidos los lunes y martes.
   - q: ¿Qué son las traboules y se pueden visitar gratis?
-    a: Son pasajes cubiertos que antiguamente usaban los trabajadores de la seda para cruzar entre calles. Muchas a lo largo de la Rue Saint-Jean y la Rue du Boeuf están abiertas al público de forma gratuita durante el día, señaladas con una placa roja y dorada, aunque algunas se encuentran tras puertas de residencias privadas y están cerradas a los visitantes.
+    a: Son pasajes cubiertos que antiguamente usaban los trabajadores de la seda para cruzar entre calles. Muchas a lo largo de la Rue Saint-Jean y la Rue du Boeuf están abiertas al público de forma gratuita durante el día, aunque algunas se encuentran tras puertas de residencias privadas y están cerradas a los visitantes.
   - q: ¿Cuánto tiempo hay que dedicarle a Vieux Lyon?
     a: Con medio día (3-4 horas) se cubren las calles principales, un par de traboules, la catedral y el funicular hasta Fourvière; añade una hora más si planeas un almuerzo sentado en un bouchon.
   - q: ¿Cuál es la mejor época del año para visitarlo?
@@ -30,9 +30,9 @@ El barrio tiene su propia parada de metro, Vieux Lyon (línea D), que te deja ju
 
 ## Qué ver y hacer
 
-Empieza por la **Rue Saint-Jean**, la columna vertebral del barrio, y busca las puertas señalizadas con una placa roja y dorada con la palabra "traboule": aquí es donde se encuentran las famosas *traboules* de Lyon, pasajes cubiertos que permitían a los trabajadores de la seda mover mercancías entre calles sin exponerse a la intemperie. Muchas están abiertas al público durante el día y una placa roja y dorada con la palabra "traboule" identifica las accesibles. El pasaje que une el número 27 de la Rue Saint-Jean con el número 6 de la Rue des Trois-Maries es uno de los más fotografiados y desde el patio se ve su escalera de caracol. Para llegar a la Rue du Bœuf, entra en la Longue Traboule por el número 54 de la Rue Saint-Jean.
+Empieza por la **Rue Saint-Jean**, la columna vertebral del barrio, y busca las puertas señalizadas con una placa de bronce en forma de escudo con la palabra "traboule": aquí es donde se encuentran las famosas *traboules* de Lyon, pasajes cubiertos que permitían a los trabajadores de la seda mover mercancías entre calles sin exponerse a la intemperie. Muchas están abiertas al público durante el día. El pasaje que une el número 27 de la Rue Saint-Jean con el número 6 de la Rue des Trois-Maries es uno de los más fotografiados y desde el patio se ve su escalera de caracol. Para llegar a la Rue du Bœuf, entra en la Longue Traboule por el número 54 de la Rue Saint-Jean.
 
-La **Cathédrale Saint-Jean-Baptiste**, en el extremo sur del barrio, combina estilos románico y gótico y alberga un reloj astronómico del siglo XIV que todavía da las horas. Desde su explanada, el **funicular** (parte de la red de transporte público TCL de Lyon) sube hasta la **Basílica de Notre-Dame de Fourvière**, cuyo interior dorado y terraza en lo alto de la colina ofrecen la mejor vista panorámica de los tejados de Lyon y de la confluencia del Ródano y el Saona. Reserva 45 minutos solo para la basílica y el mirador.
+La **Cathédrale Saint-Jean-Baptiste**, en pleno corazón del barrio, combina estilos románico y gótico y alberga un reloj astronómico del siglo XIV que todavía da las horas. Desde la estación Vieux Lyon, a poca distancia a pie, el **funicular** (parte de la red de transporte público TCL de Lyon) sube hasta la **Basílica de Notre-Dame de Fourvière**, cuyo interior dorado y terraza en lo alto de la colina ofrecen la mejor vista panorámica de los tejados de Lyon y de la confluencia del Ródano y el Saona. Reserva 45 minutos solo para la basílica y el mirador.
 
 De vuelta en Vieux Lyon, los tres subbarrios —**Saint-Jean**, **Saint-Paul** y **Saint-Georges**— tienen cada uno un ritmo distinto. Saint-Georges, en el extremo sur, es más tranquilo y residencial, ideal para pasear sin un itinerario fijo. Busca los patios renacentistas a lo largo de la Rue du Boeuf y la Rue des Trois Maries, muchos señalados con placas históricas.
 

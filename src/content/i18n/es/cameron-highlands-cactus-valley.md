@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cameron-highlands-cactus-valley
-srcHash: 'ba370b443434'
+srcHash: '855ca2089d93'
 title: 'Cactus Valley: Guía de viaje de Cameron Highlands (4.0★)'
 description: Cactus Valley es un jardín escalonado en la ladera de una colina en Brinchang, repleto de cactus, fucsias y puestos de fruta, abierto todos los días de 8:00 a 18:00. 4.0★ (1,356 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: Cactus Valley es un jardín escalonado en la ladera de una colina en Brinchang, repleto de cactus, fucsias y puestos de fruta, abierto todos los días de 8:00 a 18:00. Ve justo a la apertura (es más tranquilo de 8:00 a 10:00 tanto entre semana como los fines de semana) y evita la avalancha de 11:00 a 17:00 los fines de semana. Calcula una hora, usa calzado con buen agarre para las pendientes y lleva efectivo para los puestos de fruta.
@@ -28,7 +28,7 @@ Filas de cactus en macetas trepan por la pendiente en todas las formas imaginabl
 
 Cactus Valley está en Pekan Lama, en las afueras de la ciudad de Brinchang, fácil de alcanzar como parte de un recorrido por las tierras altas. La mayoría de los visitantes llega en auto de alquiler, taxi, o como parada en un tour organizado de día por Cameron Highlands.
 
-El estacionamiento es en la calle y puede llenarse rápido una vez que llegan las furgonetas de tours. Si te alojas en Tanah Rata o Brinchang, un breve trayecto en taxi te lleva allí en minutos. Vale la pena organizarlo en lugar de caminar por las sinuosas carreteras de la colina.
+El estacionamiento es en la calle y puede llenarse rápido una vez que llegan las furgonetas de tours. Si te alojas en la ciudad de Brinchang, puedes ir a pie; desde Tanah Rata, toma un taxi.
 
 ## Qué ver y hacer
 

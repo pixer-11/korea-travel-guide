@@ -15,7 +15,7 @@ faq:
   - q: Will I get to try much local food?
     a: Try mung bean pancakes at Gwangjang Market and a temple-food lunch at Sanchon on day one. On day two, look for street food in Namdaemun Market. Day three leaves more time for the park and neighbourhood walks.
   - q: Do I need reservations anywhere?
-    a: Book Dallas Pizza in advance as it takes reservations only. Reserve a table at Zest too, and book ahead at Sanchon if you can.
+    a: Reserve tables at Dallas Pizza and Zest, and book ahead at Sanchon if you can.
   - q: What if it rains during the trip?
     a: Look at the plan for the day. If there’s an indoor place you can visit instead, you’ll find it listed there.
 itinerary:
@@ -86,7 +86,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: seoul-eid-halal-korean-food
   - label: From Yeouido Park to the alleys of Mullae-dong
-    intro: Spend the morning walking past the ponds in Yeouido Park. In the afternoon, head to Yeonnam-dong for coffee among the plants. Get to Mullae-dong a little before your dinner booking at Dallas Pizza to see the murals on the workshop walls.
+    intro: Spend the morning walking past the ponds in Yeouido Park. In the afternoon, head to Yeonnam-dong for coffee among the plants. Get to Mullae-dong a little before dinner at Dallas Pizza to see the murals on the workshop walls.
     stops:
       - slug: seoul-yeouido-park
         slot: morning
@@ -106,7 +106,7 @@ itinerary:
           transit: true
       - slug: seoul-dallas-pizza
         slot: evening
-        why: Book a table for dinner, as Dallas Pizza only takes reservations. Look for the pizzeria beside a working metal shop down a narrow alley, and leave time to see the murals on the workshops in Mullae Art Village.
+        why: Check how Dallas Pizza takes guests that day, and book a table for dinner if you can. Look for the pizzeria beside a working metal shop down a narrow alley, and leave time to see the murals on the workshops in Mullae Art Village.
         dwellMin: 60
         walkToNext: null
     rainSwapSlug: seoul-sema-seoul-museum-of-art

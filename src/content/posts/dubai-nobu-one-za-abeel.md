@@ -1,6 +1,6 @@
 ---
 title: Nobu (One Za'abeel) in Dubai
-description: Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting the two towers of One Za'abeel, roughly 230 metres above the city, making it arguably the highest-altitude Nobu on the planet.
+description: Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting the two towers of One Za'abeel, roughly 100 metres above the ground.
 country: United Arab Emirates
 region: Dubai
 category: restaurant
@@ -37,7 +37,7 @@ place:
 tags:
   - dubai
   - new & trending
-quickAnswer: Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting the two towers of One Za'abeel, roughly 230 metres above the city, making it arguably the highest-altitude Nobu on the planet. Opened January 17, 2026, it serves the brand's familiar Japanese-Peruvian repertoire (black cod miso, yellowtail jalapeño) against a full-height Dubai skyline backdrop. Book well ahead. As one of the city's hardest reservations right now, this is not a walk-in spot.
+quickAnswer: Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting the two towers of One Za'abeel, roughly 100 metres above the ground. Opened January 17, 2026, it serves the brand's familiar Japanese-Peruvian repertoire (black cod miso, yellowtail jalapeño) against a full-height Dubai skyline backdrop. Book well ahead. As one of the city's hardest reservations right now, this is not a walk-in spot.
 faq:
   - q: How do I get to Nobu at One Za'abeel?
     a: Take the Red Line Metro to World Trade Centre Station, then a short taxi or rideshare to One Za'abeel, since The Link sits back from the street. Arrive 15–20 minutes early to allow for lobby check-in and elevator access up to The Link.
@@ -46,12 +46,12 @@ faq:
   - q: What should I order?
     a: 'Start with the two Nobu signatures: black cod with miso and yellowtail jalapeño. Beyond that, expect the brand''s usual Japanese-Peruvian mix of tiraditos, robata grills, and sushi.'
   - q: What's the best time to visit for views?
-    a: Aim for the last hour before sunset so you see the skyline transition from daylight to night illumination without changing tables.
+    a: Aim for the last hour before sunset to watch the skyline change from daylight to night lights. Dinner starts at 6pm, after sunset in mid-winter, so for daylight then, come for lunch from Friday to Sunday or start in the Bar & Lounge, which opens at 5pm from Tuesday to Sunday.
   - q: Is it walkable from Downtown Dubai?
     a: Not comfortably. It's a short taxi ride rather than a walk. Many visitors pair a Dubai Mall/Burj Khalifa afternoon with a Nobu dinner reservation the same evening.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/471239124_CXb6P2FF7z6Q29bfaKMaUWq7g_ojlyyAbJk8ySn5ifI.jpg
@@ -65,9 +65,9 @@ heroImage:
 
 ## Why go
 
-Nobu needs little introduction, the Nobu Matsuhisa-founded chain built its global reputation on Japanese cooking filtered through Peruvian technique, and this is its third location in Dubai. What sets the One Za'abeel branch apart isn't the menu so much as the setting: it occupies part of The Link, the record-breaking horizontal sky-bridge structure that joins One Za'abeel's twin towers about 230 metres above street level.
+Nobu needs little introduction, the Nobu Matsuhisa-founded chain built its global reputation on Japanese cooking filtered through Peruvian technique, and this is its third location in Dubai. What sets the One Za'abeel branch apart isn't the menu so much as the setting: it occupies part of The Link, the record-breaking horizontal sky-bridge, about 230 metres long, that joins One Za'abeel's twin towers about 100 metres above street level.
 
-That makes it one of the highest-set restaurants in a city that doesn't lack for altitude, with floor-to-ceiling views over the Downtown Dubai and DIFC skylines. For visitors who want the Nobu experience with a Dubai-specific reason to choose this branch over the others, the view is the differentiator.
+From Level 24 you get floor-to-ceiling views over the Downtown Dubai and DIFC skylines. For visitors who want the Nobu experience with a Dubai-specific reason to choose this branch over the others, the view is the differentiator.
 
 ## Getting there
 
@@ -83,9 +83,9 @@ This branch has only recently opened. Start with the core dishes above and ask s
 
 ## When to go
 
-Sunset seating is the obvious draw given the height and glass walls, arriving in the last hour of daylight lets you watch the transition from daytime haze to the illuminated night skyline without moving tables. Dubai's cooler months, roughly November through March, are the most comfortable time to visit the city generally, and this period will likely coincide with continued high demand following the January 2026 opening, so weekend evenings should be booked especially far ahead.
+Sunset seating is the obvious draw given the height and glass walls, arriving in the last hour of daylight lets you watch the transition from daytime haze to the illuminated night skyline. In mid-winter the sun sets before dinner starts at 6pm, so for daylight come to the Bar & Lounge at 5pm, or for lunch from Friday to Sunday. Dubai's cooler months, roughly November through March, are the most comfortable time to visit the city generally, and this period will likely coincide with continued high demand following the January 2026 opening, so weekend evenings should be booked especially far ahead.
 
-Weeknight dinners, if available, tend to be a slightly easier reservation than Thursday–Saturday evenings, which function as the city's de facto weekend.
+Weeknight dinners, if available, tend to be a slightly easier reservation than Thursday–Saturday evenings, which function as the city's de facto weekend. Nobu does not open on Mondays.
 
 ## Nearby & tips
 

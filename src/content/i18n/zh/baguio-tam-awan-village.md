@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: baguio-tam-awan-village
-srcHash: '0d28e1ea4d36'
+srcHash: 'f766cd605088'
 title: 达瓦湾村（Tam-awan Village）：碧瑶（Baguio）旅行指南（4.3★）
 description: 达瓦湾村（Tam-awan Village）是位于碧瑶（Baguio）北部山坡上的伊富高—卡林加（Ifugao-Kalinga）复原村落，有茅草屋、洞穴风格的艺术画廊，以及可俯瞰松林山脊的观景点。4.3★（2,732条评价）。游客怎么说、开放时间及游览建议。
 quickAnswer: 达瓦湾村（Tam-awan Village）是位于碧瑶（Baguio）北部山坡上的伊富高—卡林加（Ifugao-Kalinga）复原村落，有茅草屋、洞穴风格的艺术画廊，以及可俯瞰松林山脊的观景点。安排1.5-2小时游览，每日7:00-20:00开放。最好开门就到——工作日7-9点、周末7-8点人最少，从上午中段到下午，停车场就会被旅游大巴占满。
@@ -11,9 +11,9 @@ faq:
   - q: 什么时候去人最少？
     a: 工作日7:00到9:00之间，或周末7:00到8:00之间——也就是刚开门的时段，此时周末的人潮（通常在9:00到18:00之间聚集）还未形成。
   - q: 从碧瑶（Baguio）市中心怎么去达瓦湾村（Tam-awan Village）？
-    a: 乘出租车或Grab最方便，视交通状况约需15-20分钟。这里没有直达的吉普尼（jeepney），所以最好安排好往返两程的交通，因为出租车很少会在那里等着载你回程。
+    a: 乘出租车或Grab最方便，视交通状况约需15-20分钟。从市区也可以搭乘Quezon Hill–Tam-awan线的吉普尼（jeepney）前往。如果打车去，请安排好回程交通，因为出租车很少在那里等客。
   - q: 附近有什么地方可以顺路一起游览？
-    a: 沿同一条路再开一小段车就能到达BenCab博物馆（BenCab Museum），与达瓦湾村（Tam-awan Village）搭配游览，能更充分地体验科迪勒拉（Cordillera）艺术与文化。
+    a: BenCab博物馆（BenCab Museum）位于图巴（Tuba）的Asin Road上，开车一小段即到，与达瓦湾村（Tam-awan Village）搭配游览，能更充分地体验科迪勒拉（Cordillera）艺术与文化。
   - q: 这里每天都开放吗？
     a: 是的，达瓦湾村（Tam-awan Village）每天上午7:00至晚上8:00开放。
 ---
@@ -39,7 +39,7 @@ faq:
 
 ## 交通方式
 
-达瓦湾村（Tam-awan Village）位于Tam-awan区（Barangay Tam-awan）的Long-Long路上，从碧瑶（Baguio）市中心乘出租车或Grab约需15-20分钟，具体视出城道路的交通状况而定。这里没有直达的吉普尼（jeepney）路线，因此出租车、Grab，或通过住宿处安排的三轮车（tricycle），是较为实际的到达方式。
+达瓦湾村（Tam-awan Village）位于Pinsao Proper的Long-Long路上，从碧瑶（Baguio）市中心乘出租车或Grab约需15-20分钟，具体视出城道路的交通状况而定。从市区有Quezon Hill–Tam-awan线的吉普尼（jeepney）开往这里，不过乘出租车、Grab，或通过住宿处安排的三轮车（tricycle）更方便。
 
 司机大多知道这个地名——只需确认一下"Tam-awan Village, Long-Long Road"，因为附近有几条名字相近的街道。返程车费通常会比来时贵一些，因为出租车很少愿意在山上等着载客下山。
 
@@ -63,4 +63,4 @@ faq:
 - 如果当天正好有绘画或编织工作坊，通常值得多花点时间和少许额外费用参加
 - 不要匆匆20分钟走完全程：茅草屋值得慢慢逛，因为现场说明和背景介绍并不多，需要自己想象每一座房屋当年实际是怎么被使用的
 
-可以将此行与附近的BenCab博物馆（BenCab Museum）结合起来，沿同一条路再开一小段车即可到达，这样一趟下来能更全面地感受科迪勒拉（Cordillera）的艺术与历史。Sabel咖啡馆（Café Sabel）就设在博物馆内，周二至周日营业。
+可以将此行与附近的BenCab博物馆（BenCab Museum）结合起来，它位于图巴（Tuba）的Asin Road上，开车一小段即到，这样一趟下来能更全面地感受科迪勒拉（Cordillera）的艺术与历史。博物馆及其Sabel咖啡馆（Café Sabel）周二至周日开放。

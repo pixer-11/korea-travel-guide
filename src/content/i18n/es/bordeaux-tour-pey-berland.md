@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bordeaux-tour-pey-berland
-srcHash: '7c0a630e1ec8'
+srcHash: 'd0808ac451e9'
 title: 'Torre Pey Berland: Guía de viaje de Burdeos'
 description: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona.'
 quickAnswer: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona. Calcula entre 30 y 45 minutos, ve justo a la apertura, o a última hora de la tarde entre semana, para evitar los grupos organizados, y reserva antes de ir, porque solo se entra con una entrada electrónica con hora asignada y reservada con antelación. Abre todos los días salvo el 1 de enero, el 1 de mayo y el 25 de diciembre, y fuera del verano cierra a mediodía.'
@@ -52,4 +52,4 @@ Reserva antes de venir. A la torre solo se entra con una entrada electrónica co
 
 Lleva calzado con buen agarre para escaleras de piedra y evita cargar con bolsas pesadas; el espacio para dejarlas en la base es mínimo.
 
-Como el acceso suele estar limitado para controlar el paso por la estrecha espiral, es posible que el personal te pida esperar al siguiente grupo: aprovecha ese rato para curiosear por la propia Place Pey Berland, con sus mesas de café y la vista del portal oeste tallado de la catedral. Tampoco conviene apresurarse en la bajada: los escalones son irregulares y resbaladizos después de la lluvia, así que es mejor dejar pasar a los visitantes más rápidos en los rellanos más amplios en lugar de empujarse todos en la propia espiral.
+Como el acceso suele estar limitado para controlar el paso por la estrecha espiral, es posible que el personal te pida esperar al siguiente grupo: aprovecha ese rato para curiosear por la propia Place Pey Berland, con sus mesas de café y la vista de la catedral. Tampoco conviene apresurarse en la bajada: los escalones son irregulares y resbaladizos después de la lluvia, así que es mejor dejar pasar a los visitantes más rápidos en los rellanos más amplios en lugar de empujarse todos en la propia espiral.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seoul-london-bagel-museum
-srcHash: '5f44e3adfd99'
+srcHash: '8bf4275335d2'
 title: London Bagel Museum en Seúl
 description: London Bagel Museum es la panadería más comentada de Seúl, famosa por sus bagels tiernos y de sabores creativos como el Potato Cheese y el Brick Lane, y por las larguísimas colas de "open run" que provoca.
 quickAnswer: London Bagel Museum es la panadería más comentada de Seúl, famosa por sus bagels tiernos y de sabores creativos como el Potato Cheese y el Brick Lane, y por las larguísimas colas de "open run" que provoca. La sucursal original de Anguk, cerca de la Aldea Hanok de Bukchon (Bukchon Hanok Village), es la que persigue la mayoría de los visitantes, aunque la cadena se ha expandido desde entonces a otros barrios de Seúl. Conviene llegar temprano (bastante antes de la apertura) o contar con una espera, ya que las colas sin reserva y el stock diario limitado forman parte de la experiencia.
 faq:
   - q: ¿Con cuánta antelación debo llegar para evitar una espera larga?
-    a: Los habituales que buscan la sucursal original de Anguk suelen presentarse antes de la hora de apertura para sumarse al 'open run'. La sucursal abre todos los días de 7:30 a 19:00, pero cierra antes si se agota el pan. Las mañanas entre semana suelen tener menos gente que los fines de semana.
+    a: Los habituales que buscan la sucursal original de Anguk suelen presentarse antes de la hora de apertura para sumarse al 'open run'. La sucursal abre todos los días de 8:00 a 18:00, y los bagels más populares pueden agotarse. Las mañanas entre semana suelen tener menos gente que los fines de semana.
   - q: ¿Cuál es la estación de metro más cercana?
     a: La estación Anguk (Anguk Station), en la Línea 3, es la más cercana al local principal; las salidas hacia Bukchon (normalmente la Salida 2 o la 3) te llevan a las callejuelas donde se encuentra la panadería.
   - q: ¿Necesito reserva?
-    a: Tradicionalmente ha sido una panadería sin reserva, con cola directa, pero las políticas de los locales virales de Seúl cambian a menudo. Conviene revisar reseñas recientes o las redes sociales de la panadería poco antes de la visita para confirmar el procedimiento actual.
+    a: La espera se gestiona a través de Catchtable, así que apúntate allí a la lista de espera del local.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Entre la cola y la elección de bagels, conviene reservar al menos entre 30 y 60 minutos además del tiempo de espera, más aún los fines de semana.
   - q: ¿Qué más puedo hacer cerca si la cola es demasiado larga?
@@ -22,7 +22,7 @@ faq:
 
 Pocas panaderías en el mundo han generado el revuelo que London Bagel Museum ha provocado en Seúl. Se sitúa en el centro de la cultura del "open run" de la ciudad, un término que usan los coreanos para describir la carrera hacia un local justo en el momento en que abre, ya que la demanda supera a la oferta prácticamente todos los días.
 
-El atractivo no es solo el hype: los bagels en sí destacan por una textura inusualmente tierna y densa, muy distinta del pan de panadería típico coreano, combinada con mezclas de sabores originales como el Potato Cheese y el Brick Lane (un guiño a la propia herencia bagelera de Londres, de ahí el nombre). Para quienes sienten curiosidad por la cultura de cafés contemporánea de Seúl —más allá de sus palacios o mercados—, esta es una de las paradas más emblemáticas del momento.
+El atractivo no es solo el hype: los bagels en sí destacan por una textura inusualmente tierna y densa, muy distinta del pan de panadería típico coreano, combinada con mezclas de sabores originales como el Potato Cheese y el Brick Lane (un guiño a la propia herencia bagelera de Londres, de ahí el nombre). Para quienes sienten curiosidad por la cultura de cafés contemporánea de Seúl —más allá de sus palacios o mercados—, esta es una de las paradas más emblemáticas.
 
 ## Dónde está y cómo llegar
 
@@ -36,7 +36,7 @@ Este no es un café de "toma tu café y vete". El rasgo distintivo de London Bag
 
 Una vez dentro, el atractivo es el bagel en sí: tierno, contundente y servido en combinaciones de sabores que van de lo salado (como patata y queso) a nombres más lúdicos con referencias a Londres. El local en sí suele reflejar la misma sensibilidad estética que se ve en las panaderías más de moda de Seúl: limpio, minimalista y pensado para una visita rápida pero memorable, más que para quedarse a relajarse.
 
-La sucursal de Anguk abre todos los días de 7:30 a 19:00, pero cierra antes si se agota el pan. Antes de planear la visita, confirma si hacer cola el mismo día sigue siendo la única opción. Algunas panaderías de moda en Seúl introducen franjas de reserva en línea o sistemas de turno numerado cuando la demanda alcanza su punto máximo, así que vale la pena revisar reseñas recientes de visitantes o las cuentas oficiales de redes sociales poco antes de ir.
+La sucursal de Anguk abre todos los días de 8:00 a 18:00. La espera se gestiona a través de Catchtable, así que regístrate allí al llegar en lugar de quedarte simplemente junto a la puerta.
 
 ## Consejos para visitar sin estrés
 

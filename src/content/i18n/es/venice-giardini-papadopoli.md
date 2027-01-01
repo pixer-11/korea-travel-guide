@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: venice-giardini-papadopoli
-srcHash: '1af566edfa4a'
+srcHash: 'af61d354f700'
 title: 'Giardini Papadopoli: guía de viaje de Venecia (4,4★)'
 description: 'Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, que abre todos los días a las 7:00 en verano y a las 8:00 en invierno. 4,4★ (3.534 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, que abre todos los días a las 7:00 en verano y a las 8:00 en invierno. Cierra a las 20:30 de abril a septiembre y a las 18:30 de octubre a marzo. Con sus senderos de grava, sus plátanos de gran porte y un área de juegos vallada para niños, es el último rincón verde de verdad por el que pasa la mayoría de los visitantes antes de arrastrar las maletas por el puente Calatrava o subir con ellas a un vaporetto. Conviene reservar entre 20 y 30 minutos, más si se está esperando un tren o dejando que los niños se muevan un poco antes de un viaje largo.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es realmente este lugar
 
-Los Giardini Papadopoli se encuentran en Santa Croce, encajados entre Piazzale Roma y el canal Rio Novo, en el terreno de un antiguo monasterio franciscano que un conde veneciano del siglo XIX, de apellido Papadopoli, compró y transformó en jardín. Antiguamente el jardín tenía el doble de su tamaño actual: la calzada, el acceso al puente y la terminal de autobuses se abrieron paso a través de la mitad occidental en la década de 1930, y de nuevo cuando se construyó el moderno puente de Calatrava.
+Los Giardini Papadopoli se encuentran en Santa Croce, justo al otro lado del canal Rio Novo desde Piazzale Roma, en el terreno de un antiguo monasterio franciscano que un conde veneciano del siglo XIX, de apellido Papadopoli, compró y transformó en jardín. Antiguamente el jardín era más grande: en 1933 perdió un tercio de su superficie, cuando se excavó el canal Rio Novo para absorber el tráfico de la nueva terminal.
 
 Lo que queda es una franja estrecha de senderos de grava, bancos y árboles altos que dan sombra, sobre todo plátanos y encinas, que han tenido más de un siglo para formar una auténtica copa de follaje. Es un jardín cuidado, no silvestre, trazado al estilo de los jardines públicos decimonónicos que se ven en toda Italia, aunque a pequeña escala y fácil de recorrer a pie.
 
@@ -51,7 +51,7 @@ Al estar junto a la terminal de autobuses, el ritmo del jardín sigue los horari
 
 Por la mañana temprano, antes de que lleguen los autobuses de excursionistas y los traslados de cruceros, el ambiente suele ser más tranquilo, con sobre todo trabajadores y personas paseando a sus perros. Por la tarde, cuando termina el horario escolar y los autobuses descargan a los recién llegados con equipaje, los senderos y bancos cercanos al extremo de Piazzale Roma se llenan más rápido.
 
-Si se está de paso con equipaje, conviene caminar por los senderos más cercanos al canal Rio Novo, alejados de la entrada principal orientada hacia la terminal: suele haber menos gente entre la que abrirse paso.
+Si se está de paso con equipaje, conviene seguir por los senderos alejados del lado de la terminal: suele haber menos gente entre la que abrirse paso.
 
 ## Cómo encajarlo en un paseo por Santa Croce
 

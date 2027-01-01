@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jaipur-jal-mahal
-srcHash: 'be2d1f021953'
+srcHash: '662a8f56c78c'
 title: 'Jal Mahal: Guía de Viaje de Jaipur'
 description: Jal Mahal es el "Palacio del Agua" de piedra arenisca roja que parece flotar en medio del lago Man Sagar (Man Sagar Lake), en la carretera de Jaipur a Amer. Se contempla desde la orilla, ya que el interior está cerrado al público.
-quickAnswer: Jal Mahal es el "Palacio del Agua" de piedra arenisca roja que parece flotar en medio del lago Man Sagar (Man Sagar Lake), en la carretera de Jaipur a Amer. Se contempla desde la orilla, ya que el interior está cerrado al público. Abre todos los días de 6am a 6pm, la visita desde la carretera es gratuita, y se ve mejor al amanecer o al atardecer, cuando el lago refleja el palacio y las colinas de Nahargarh brillan detrás. Calcula entre 30 y 45 minutos, y no esperes poder entrar.
+quickAnswer: Jal Mahal es el "Palacio del Agua" de piedra arenisca roja que parece flotar en medio del lago Man Sagar (Man Sagar Lake), en la carretera de Jaipur a Amer. Se contempla desde la orilla, ya que el interior está cerrado al público. Abre todos los días de 6am a 6pm, la visita desde la carretera es gratuita, y se ve mejor al amanecer o al atardecer, cuando el lago refleja el palacio y las colinas de Aravalli brillan detrás. Calcula entre 30 y 45 minutos, y no esperes poder entrar.
 faq:
   - q: ¿Se puede entrar a Jal Mahal?
     a: No. El interior del palacio está cerrado al público y no existe puente oficial ni acceso en bote. Se contempla desde el malecón de la orilla del lago, a lo largo de la carretera de Amer.
@@ -26,21 +26,21 @@ Los chhatris en cada esquina, las delicadas ventanas caladas jharokha y los arco
 
 ## Cómo llegar
 
-Jal Mahal está justo sobre la carretera de Amer (también escrita Amber road), la misma ruta que se toma para subir al Fuerte Amer y al Fuerte Nahargarh, a unos 6-7km al norte del centro de Jaipur y a aproximadamente 20 minutos en auto-rickshaw desde la Ciudad Rosa (Pink City). Es una parada fácil de sumar si ya vas camino al Fuerte Amer o a Jaigarh. La mayoría de los taxistas y conductores de auto-rickshaw lo conocen simplemente como "Jal Mahal" y se detendrán en el malecón de observación, en el extremo sur del lago.
+Jal Mahal está justo sobre la carretera de Amer (también escrita Amber road), la misma ruta que se toma para subir al Fuerte Amer y al Fuerte Nahargarh, a unos 6-7km al norte del centro de Jaipur y a aproximadamente 20 minutos en auto-rickshaw desde la Ciudad Rosa (Pink City). Es una parada fácil de sumar si ya vas camino al Fuerte Amer o a Jaigarh. La mayoría de los taxistas y conductores de auto-rickshaw lo conocen simplemente como "Jal Mahal" y se detendrán en el paseo mirador situado junto a la carretera.
 
 No hay estación de metro ni de tren cercana; las opciones prácticas son reservar un auto-rickshaw, pedir un taxi por aplicación o contratar un coche con chófer para el circuito turístico de Amer. Hay estacionamiento disponible a lo largo de la carretera, y muchos conductores esperarán aquí los 20-30 minutos que suele durar la visita.
 
 ## Mejor momento para visitar
 
-El palacio se puede contemplar desde la orilla durante las horas de luz, y la hora del día cambia por completo la experiencia. Temprano por la mañana, antes de que aumenten el calor y las multitudes, el lago suele estar liso y quieto, y el reflejo del palacio es más nítido. Por la tarde, cerca de las 6pm, la piedra arenisca capta una luz dorada y cálida, y las colinas de la cordillera de Nahargarh detrás del lago se recortan muy bien en las fotos.
+El palacio se puede contemplar desde la orilla durante las horas de luz, y la hora del día cambia por completo la experiencia. Temprano por la mañana, antes de que aumenten el calor y las multitudes, el lago suele estar liso y quieto, y el reflejo del palacio es más nítido. Por la tarde, cerca de las 6pm, la piedra arenisca capta una luz dorada y cálida, y las colinas de Aravalli detrás del lago se recortan muy bien en las fotos.
 
 El sol del mediodía aplana los colores y el agua puede verse turbia, así que es la franja horaria menos gratificante si tienes flexibilidad de horario. Los meses más frescos de Rajastán, de octubre a marzo, hacen que la parada junto a la carretera sea mucho más cómoda que el calor extremo del verano en mayo y junio.
 
 ## Por qué merece la parada
 
-Lo que hace memorable a Jal Mahal no es un monumento que se recorre por dentro, sino la pura improbabilidad de la imagen: una fachada de palacio completa que se alza directamente del agua, sin calzada, sin cimientos visibles, solo agua chapoteando contra la piedra tallada. El propio lago Man Sagar fue creado por una presa construida en el siglo XV para combatir las sequías, y el lago ha sido objeto de un largo esfuerzo de restauración ecológica, por lo que la calidad del agua y el malecón circundante están mucho mejor cuidados que antes.
+Lo que hace memorable a Jal Mahal no es un monumento que se recorre por dentro, sino la pura improbabilidad de la imagen: una fachada de palacio completa que se alza directamente del agua, sin calzada, sin cimientos visibles, solo agua chapoteando contra la piedra tallada. El propio lago Man Sagar fue creado por una presa que el rajá Man Singh de Amer construyó hacia 1610 para combatir las sequías, y el lago ha sido objeto de un largo esfuerzo de restauración ecológica, por lo que la calidad del agua y el malecón circundante están mucho mejor cuidados que antes.
 
-Aves migratorias — garzas, cormoranes, e incluso flamencos avistados en los meses de invierno — frecuentan el lago, así que conviene fijarse también en la orilla del agua y no solo en el palacio. Las colinas de Nahargarh alrededor y el marco que forma la carretera de Amer transmiten una sensación auténtica de la antigua geografía fortificada de Jaipur, todo desde un mismo tramo de acera.
+Aves migratorias — garzas, cormoranes, e incluso flamencos avistados en los meses de invierno — frecuentan el lago, así que conviene fijarse también en la orilla del agua y no solo en el palacio. Las colinas de alrededor y el marco que forma la carretera de Amer transmiten una sensación auténtica de la antigua geografía fortificada de Jaipur, todo desde un mismo tramo de acera.
 
 ## Cómo visitarlo como un local
 

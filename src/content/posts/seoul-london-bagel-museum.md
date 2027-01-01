@@ -35,14 +35,14 @@ place:
   lng: 126.98615199999999
   priceLevel: 2
   openingHours:
-    - 'Monday: 7:30 AM – 7:00 PM'
-    - 'Tuesday: 7:30 AM – 7:00 PM'
-    - 'Wednesday: 7:30 AM – 7:00 PM'
-    - 'Thursday: 7:30 AM – 7:00 PM'
-    - 'Friday: 7:30 AM – 7:00 PM'
-    - 'Saturday: 7:30 AM – 7:00 PM'
-    - 'Sunday: 7:30 AM – 7:00 PM'
-  hoursSource: https://www.londonbagelmuseum.com/brand/london-bagel-museum.html
+    - 'Monday: 8:00 AM – 6:00 PM'
+    - 'Tuesday: 8:00 AM – 6:00 PM'
+    - 'Wednesday: 8:00 AM – 6:00 PM'
+    - 'Thursday: 8:00 AM – 6:00 PM'
+    - 'Friday: 8:00 AM – 6:00 PM'
+    - 'Saturday: 8:00 AM – 6:00 PM'
+    - 'Sunday: 8:00 AM – 6:00 PM'
+  hoursSource: https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=191147
 tags:
   - seoul
   - new & trending
@@ -56,25 +56,25 @@ quickAnswer: >-
   the experience.
 faq:
   - q: How early should I arrive to avoid a long wait?
-    a: Regulars aiming for the original Anguk branch often show up before opening time to join the 'open run.' The branch opens daily from 7:30am to 7pm but closes early if the bread sells out. Weekday mornings are generally less crowded than weekends.
+    a: Regulars aiming for the original Anguk branch often show up before opening time to join the 'open run.' The branch opens daily from 8am to 6pm, and popular bagels can sell out. Weekday mornings are generally less crowded than weekends.
   - q: What's the nearest subway station?
     a: Anguk Station on Line 3 is closest to the flagship location; exits toward Bukchon (typically Exit 2 or 3) lead you into the surrounding lanes where the bakery sits.
   - q: Do I need a reservation?
-    a: Historically this has been a walk-in, queue-based bakery, but policies for viral Seoul spots change often. Check recent reviews or the bakery's social media shortly before your visit to confirm current procedures.
+    a: The wait is managed through Catchtable, so join the shop's waitlist there.
   - q: How long should I plan to spend there?
     a: Allow 30–60 minutes to browse the bagel selection once you're inside, plus time for the queue, which can be longer at weekends.
   - q: What else can I do nearby if the line is too long?
     a: The bakery's Anguk location is close to Bukchon Hanok Village, Changdeokgung Palace, and Insadong's shopping streets, all good alternatives while you decide whether to queue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why London Bagel Museum Is Worth Knowing About
 
 Few bakeries anywhere have generated the kind of frenzy that London Bagel Museum has in Seoul. It sits at the center of the city's "open run" culture, a term Koreans use for sprinting to a shop the moment it opens because demand outstrips supply almost every single day. The appeal isn't just hype: the bagels themselves are noted for an unusually chewy, dense texture that stands apart from typical Korean-style bakery bread, paired with inventive flavor combinations such as Potato Cheese and the Brick Lane (a nod to London's own bagel heritage, hence the name), though the lineup rotates.
 
-For visitors curious about Seoul's contemporary café culture, as opposed to its palaces or markets, this is one of the defining stops of the moment.
+For visitors curious about Seoul's contemporary café culture, as opposed to its palaces or markets, this is one of the defining stops.
 
 ## Where It Is and Getting There
 
@@ -88,7 +88,7 @@ This is not a grab-a-coffee-and-go kind of café. The defining feature of London
 
 The space itself tends to reflect the same aesthetic sensibility seen across Seoul's trendiest bakeries, clean, minimal, and built for a quick but memorable visit rather than long lounging.
 
-The Anguk branch opens daily from 7:30am to 7pm but closes early if the bread sells out. Before planning your trip, confirm whether same-day queuing is still the only option. Some trending Seoul bakeries introduce online reservation windows or number-ticket systems once demand peaks, so it's worth checking recent visitor reports or the official social media accounts shortly before you go.
+The Anguk branch opens daily from 8am to 6pm. The wait is managed through Catchtable, so register there when you arrive instead of just standing by the door.
 
 ## Tips for Visiting Without the Stress
 

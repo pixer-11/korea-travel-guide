@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-vieux-port-de-montreal
-srcHash: '3b84513ebcdb'
+srcHash: '4e5f666372a6'
 title: 'Vieux-Port de Montréal: guía de viaje de Montreal (4.7★)'
 description: 'El Vieux-Port de Montréal es la franja ribereña que bordea la Rue de la Commune, en el Viejo Montreal: unos 2 km de muelles, paseos y atracciones a orillas del San Lorenzo. 4.7★ (53,500 reseñas). Opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Vieux-Port de Montréal es la franja ribereña que bordea la Rue de la Commune, en el Viejo Montreal: unos 2 km de muelles, paseos y atracciones a orillas del San Lorenzo. La franja más tranquila es la de 7am–9am, todos los días, y entre semana también la de 10pm–11pm. Conviene evitar los fines de semana de 12pm–10pm, cuando hay más gente. Para llegar, tome la Línea Naranja hasta Champ-de-Mars o Place-d''Armes y baje a pie hasta el agua.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué estación de metro queda más cerca del Viejo Puerto?
     a: Champ-de-Mars (Línea Naranja) es la mejor opción para el extremo oriental y la Torre del Reloj. Place-d'Armes conviene para los muelles centrales, y Square-Victoria–OACI es la más próxima al extremo occidental. Las tres quedan a un corto paseo cuesta abajo.
   - q: ¿Cuánto tiempo conviene dedicar al Viejo Puerto?
-    a: Recorrer a pie los cerca de 2 km de ribera lleva unos 45 minutos. Si añade la Torre del Reloj, la noria o el Centro de Ciencias, reserve media jornada, y algo más si lo combina con el Viejo Montreal.
+    a: Recorrer a pie los cerca de 2 km de ribera lleva unos 45 minutos. Si añade la noria o el Centro de Ciencias, reserve media jornada, y algo más si lo combina con el Viejo Montreal.
   - q: ¿Se puede nadar en la playa de la Torre del Reloj?
     a: No. Se trata de una playa urbana pensada para descansar en la arena y bajo las sombrillas; el baño en el río no forma parte de la propuesta.
   - q: ¿Qué se puede ver cerca del Vieux-Port?
@@ -28,7 +28,7 @@ El recorrido se hace por amplios paseos pavimentados y por muelles cubiertos de 
 
 La forma más sencilla de conocer todo el puerto es recorrerlo de un tirón. Empiece por el extremo oriental y avance sin prisa hacia el oeste, con el río a su izquierda.
 
-- **Torre del Reloj (Tour de l'Horloge):** esta torre blanca, situada en la punta del Quai de l'Horloge, se terminó en 1922 en memoria de los marineros desaparecidos en el mar. Por su estrecha escalera se sube a un mirador con vistas al río y al puente Jacques Cartier.
+- **Torre del Reloj (Tour de l'Horloge):** esta torre blanca, situada en la punta del Quai de l'Horloge, se terminó en 1922 en memoria de los marineros desaparecidos en el mar. Se puede admirar desde fuera, pero no está abierta a los visitantes.
 - **Playa de la Torre del Reloj:** una playa urbana frente al agua, con arena y sombrillas. Está pensada para descansar, no para bañarse.
 - **Quai Jacques-Cartier:** el muelle más concurrido. Aquí se encuentran los puestos de comida y zarpan las lanzaderas fluviales de temporada hacia el Parc Jean-Drapeau y Longueuil.
 - **La Grande Roue de Montréal:** la gran noria junto al agua, con cabinas cerradas.
@@ -64,7 +64,7 @@ En Montreal, el saludo se compone de dos palabras. El personal de quioscos y ter
 
 Este frente fluvial se transforma por completo según la época. El verano es su momento de mayor animación: la playa está montada, las terrazas invaden los muelles y funcionan las lanzaderas fluviales. También en verano, el concurso de fuegos artificiales de La Ronde, en la isla Santa Elena, ilumina el cielo al otro lado del agua, y los muelles son uno de los lugares preferidos para contemplarlo.
 
-En invierno llegan la pista de patinaje al aire libre y, en enero, Igloofest, el festival de música electrónica que se celebra a la intemperie en los muelles. Abríguese a conciencia: el viento del río muerde con más fuerza que en las calles situadas apenas una manzana tierra adentro. La primavera y el otoño son más tranquilos y, a menudo, la mejor época para recorrer el puerto de punta a punta.
+La pista de patinaje al aire libre del Viejo Puerto ha cerrado definitivamente, pero el invierno sigue trayendo Igloofest, el festival de música electrónica que se celebra a la intemperie en los muelles desde mediados de enero hasta principios de febrero. Abríguese a conciencia: el viento del río muerde con más fuerza que en las calles situadas apenas una manzana tierra adentro. La primavera y el otoño son más tranquilos y, a menudo, la mejor época para recorrer el puerto de punta a punta.
 
 ## Cómo llegar y qué hay en los alrededores
 

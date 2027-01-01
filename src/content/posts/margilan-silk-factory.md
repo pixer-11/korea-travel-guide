@@ -1,6 +1,6 @@
 ---
 title: 'Silk factory: Margilan Travel Guide (4.9★)'
-description: The Silk factory in Margilan (on Mustaqillik ko'chasi, on the edge of town) is a working ikat silk workshop open daily 9am–6pm, and it's the best place near Fergana Valley to watch the whole process — from boiling cocoons to hand-tying and weaving on wooden looms. 4.9★ (144 reviews). What visitors say, hours, and tips.
+description: The Silk factory in Margilan (on Mustaqillik ko'chasi) is a working ikat silk workshop open daily 9am–6pm, and it's the best place near Fergana Valley to watch the whole process — from boiling cocoons to hand-tying and weaving on wooden looms. 4.9★ (144 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Margilan
 category: hidden-gem
@@ -45,13 +45,7 @@ place:
 tags:
   - margilan
   - local market
-quickAnswer: >-
-  The Silk factory in Margilan (on Mustaqillik ko'chasi, on the edge of town) is
-  a working ikat silk workshop open daily 9am–6pm, and it's the best place near
-  Fergana Valley to watch the whole process — from boiling cocoons to hand-tying
-  and weaving on wooden looms. It's still under-the-radar, so you can often get
-  a small-group or near-private tour. Budget an hour, and pair it with the
-  Kumtepa bazaar if your visit lands on a market day.
+quickAnswer: The Silk factory in Margilan (on Mustaqillik ko'chasi) is a working ikat silk workshop open daily 9am–6pm, and it's the best place near Fergana Valley to watch the whole process — from boiling cocoons to hand-tying and weaving on wooden looms. It's still under-the-radar, so you can often get a small-group or near-private tour. Budget an hour, and pair it with the Kumtepa bazaar if your visit lands on a market day.
 faq:
   - q: How long should I spend at the Silk factory in Margilan?
     a: Plan on about an hour for the guided walk-through, longer if you want to browse the showroom or watch the weavers work.
@@ -65,7 +59,7 @@ faq:
     a: Weekday mornings are quietest. If you also want to see the bazaar, aim for a Thursday or Sunday when Kumtepa market is running.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Margilan, and why this factory

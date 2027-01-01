@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: annecy-musee-chateau-d-annecy
-srcHash: 'a31831d003ba'
+srcHash: '6af0162a27e0'
 title: 'Musée-Château d''Annecy: guía de viaje (4,1★)'
 description: 'El Musée-Château d''Annecy corona la colina que domina el casco antiguo, a solo 10 minutos a pie de los canales de Annecy, y alberga arte regional, escultura y exposiciones temporales de arte contemporáneo dentro de un castillo medieval auténticamente restaurado. 4,1★ (5.939 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Musée-Château d'Annecy corona la colina que domina el casco antiguo, a solo 10 minutos a pie de los canales de Annecy, y alberga arte regional, escultura y exposiciones temporales de arte contemporáneo dentro de un castillo medieval auténticamente restaurado. Cierra los martes y, de octubre a mayo, también a la hora de comer, de 12:30 a 14:00. Para evitar las aglomeraciones, llegue a la hora de apertura, ya que a partir de las 11:00 empieza a llenarse, sobre todo los fines de semana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule 1,5 horas para una visita rápida, o entre 2,5 y 3 horas si quiere ver bien las exposiciones temporales y recorrer las murallas.
   - q: ¿Cómo se llega desde la estación de tren?
-    a: Son unos 15-20 minutos caminando cuesta arriba a través del casco antiguo de Annecy. El castillo no cuenta con aparcamiento propio, así que si va en coche conviene usar uno de los aparcamientos públicos del casco antiguo.
+    a: Son unos 10-15 minutos caminando cuesta arriba a través del casco antiguo de Annecy. Si va en coche, hay aparcamientos de pago justo al lado del castillo.
   - q: ¿Qué hay cerca para después de la visita?
     a: Los canales del casco antiguo y el Palais de l'Isle quedan a un breve paseo, en su mayor parte cuesta abajo, junto con numerosos cafés donde hacer una pausa tras la visita.
 ---
@@ -36,9 +36,9 @@ Hay también una sección de historia natural dedicada a la geología y la fauna
 
 ## Cómo llegar
 
-El castillo se encuentra en Place du Château, 74000 Annecy, justo encima de la Vieille Ville. Desde la estación de tren son 15-20 minutos a pie por las calles porticadas y los puentes sobre los canales del casco antiguo, un tramo que forma parte de la experiencia y no un simple desvío.
+El castillo se encuentra en Place du Château, 74000 Annecy, justo encima de la Vieille Ville. Desde la estación de tren son 10-15 minutos a pie por las calles porticadas y los puentes sobre los canales del casco antiguo, un tramo que forma parte de la experiencia y no un simple desvío.
 
-Si prefiere no subir a pie, los autobuses locales paran cerca del casco antiguo, desde donde queda una subida corta. El castillo no dispone de aparcamiento propio para visitantes, así que conviene dejar el coche en uno de los aparcamientos públicos del casco antiguo y subir andando.
+Si prefiere no subir a pie, los autobuses locales paran cerca del casco antiguo, desde donde queda una subida corta. Si va en coche, hay aparcamientos de pago justo al lado del castillo: el Parking du Château, cubierto, y otro al aire libre en la Place du Château.
 
 ## Cuándo ir
 

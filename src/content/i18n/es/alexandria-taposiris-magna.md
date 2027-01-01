@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: alexandria-taposiris-magna
-srcHash: '5cc01517d322'
+srcHash: 'f568b116064a'
 title: 'Taposiris Magna: guía de viaje de Alejandría (4.5★)'
-description: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. Con una valoración de 4.5★ (167 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. Se trata de un templo ptolemaico consagrado a Osiris, junto al cual se levanta una torre con forma de faro. Para recorrer ambos bastan dos horas. Vaya con luz de día y evite las mañanas de los sábados y domingos, que suelen ser las de mayor afluencia.
+description: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. En agosto de 2026 todavía no estaba acondicionado para las visitas del público. Con una valoración de 4.5★ (167 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
+quickAnswer: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. Se trata de un templo ptolemaico consagrado a Osiris, junto al cual se levanta una torre con forma de faro. En agosto de 2026 todavía no estaba acondicionado para las visitas del público, así que pregunte antes de desplazarse hasta allí.
 faq:
   - q: ¿Cómo se llega a Taposiris Magna desde Alejandría?
     a: Lo más práctico es tomar un taxi o un coche de una aplicación de transporte y dirigirse hacia el oeste por la Carretera Costera Internacional, en dirección a Marsa Matruh. El trayecto es de unos 45 km y dura aproximadamente una hora. Pida al conductor que le espere, ya que en Abusir cuesta mucho encontrar transporte de vuelta.
   - q: ¿Cuál es el momento más tranquilo para la visita?
-    a: Entre semana, el momento más tranquilo suele ser alrededor de las 4pm. Los sábados y domingos, la afluencia disminuye entre las 12pm y las 3pm. Esos dos días, evite la franja de 7am a 12pm, que suele ser la más concurrida.
+    a: Antes de elegir la hora, pregunte si el yacimiento está recibiendo visitantes.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 1.5 y 2 horas para recorrer el recinto del templo, subir al pilono y contemplar la torre del faro de Abusir.
   - q: ¿Se encuentra aquí la tumba de Cleopatra?
     a: El equipo de Kathleen Martínez la busca en este lugar, pero hasta ahora no se ha confirmado el hallazgo de ninguna tumba. Es posible que las zonas en excavación estén valladas.
   - q: ¿Qué más hay en los alrededores?
-    a: El aeropuerto de Borg El Arab queda muy cerca, y justo al oeste comienzan los complejos de playa de la Costa Norte. Por eso resulta fácil hacer una parada aquí de camino a cualquiera de los dos o a la vuelta.
+    a: El aeropuerto de Borg El Arab queda muy cerca, y justo al oeste comienzan los complejos de playa de la Costa Norte. Pregunte si es posible entrar antes de planear el templo como parada.
 ---
 
 ## Un templo sobre la loma de Abusir
@@ -30,25 +30,23 @@ Junto al recinto, por fuera, se levanta la torre que suele llamarse faro de Abus
 
 La arqueóloga Kathleen Martínez lleva años excavando en este yacimiento con un equipo que busca la tumba de Cleopatra VII y Marco Antonio. Aunque no se ha confirmado ningún hallazgo, la excavación ha sacado a la luz monedas, fragmentos de estatuas y túneles bajo el templo. Gracias a estos descubrimientos, el lugar sigue apareciendo en las noticias.
 
-Cuente con encontrar algunas zonas valladas o con trabajos en curso. Al visitante le quedan abiertos el circuito de las murallas, el pilono y la torre. Comparado con los monumentos urbanos de Alejandría, el yacimiento pasa todavía bastante desapercibido, así que a menudo lo compartirá con apenas un puñado de personas.
+En agosto de 2026, el ministro de Turismo y Antigüedades pidió que se estudiara un proyecto para acondicionar el yacimiento antes de abrirlo al público, mientras la misión de excavación restauraba y reforzaba las torres de la puerta y los muros del recinto.
 
 ## Cómo llegar a Borg El Arab
 
 Al no haber transporte público que resulte práctico, necesitará un coche. Lo habitual es tomar hacia el oeste la Carretera Costera Internacional, en dirección a Marsa Matruh. Desde el centro de Alejandría se tarda aproximadamente una hora, según el tráfico.
 
 - **Taxi o aplicación de transporte:** llegar es sencillo, pero volver resulta más complicado. Antes de salir, acuerde con el conductor cuánto tiempo le esperará.
-- **Combinación con otros destinos:** justo al oeste comienzan los complejos de playa de la Costa Norte. El aeropuerto de Borg El Arab también queda cerca, por lo que este lugar es una buena parada al llegar o al marcharse.
+- **Combinación con otros destinos:** justo al oeste comienzan los complejos de playa de la Costa Norte. El aeropuerto de Borg El Arab también queda cerca.
 - **Tiempo de visita:** con 1.5–2 horas podrá ver el templo y la torre sin prisas.
 
-Los guardas y la taquilla siguen un horario diurno, así que planee la visita para las horas de luz.
+Confirme que los visitantes pueden entrar antes de reservar el coche.
 
-## Un paseo por las murallas de Abusir
+## Antes de ir a Abusir
 
-El momento elegido importa sobre todo el fin de semana. Los sábados y domingos, la franja más concurrida suele ser la de 7am a 12pm y la afluencia disminuye entre las 12pm y las 3pm.
+El terreno es caliza al descubierto y apenas tiene sombra, así que lleve agua y sombrero.
 
-Entre semana, el momento más tranquilo es alrededor de las 4pm. Si va a última hora de la tarde, además, el sol estará más bajo sobre la loma. El terreno es caliza al descubierto y apenas tiene sombra, así que lleve agua y sombrero.
-
-- **Entradas:** se pagan en la puerta. El precio vigente figura allí y en las páginas oficiales de venta de entradas a los monumentos de Egipto.
-- **Guardas:** es posible que los guardas del yacimiento se ofrezcan a abrirle alguna zona o a mostrarle los pozos funerarios. Lo normal es agradecérselo con una pequeña propina en libras egipcias, de modo que conviene llevar billetes pequeños.
+- **Entradas:** pregunte por ellas cuando confirme el acceso y no cuente con poder comprarlas en la puerta.
+- **Guardas:** no cuente con que los guardas del yacimiento le dejen pasar; deje resuelto el acceso antes de viajar.
 - **Terreno:** las escaleras del pilono y la parte superior de las murallas son de piedra desgastada, con desniveles irregulares y escasas barandillas.
 - **Fotografías:** desde la base de la torre, mirando hacia el este, el pilono del templo entra en el mismo encuadre.

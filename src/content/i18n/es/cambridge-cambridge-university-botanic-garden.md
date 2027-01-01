@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cambridge-cambridge-university-botanic-garden
-srcHash: 'fb1d4ce6f980'
+srcHash: 'ec736a4a8451'
 title: 'Jardín Botánico de la Universidad de Cambridge: guía de viaje (4.7★)'
 description: En Brookside, al sur de Cambridge, el Jardín Botánico de la Universidad se extiende por 16 hectáreas. Con una valoración de 4.7★ (7,745 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden) ocupa 16 hectáreas en Brookside, al sur de la ciudad. Desde la estación de tren de Cambridge se llega a pie en unos 10–15 minutos. En su interior hay invernaderos, un lago y una cafetería. Abre a las 10am y cierra a las 3:30pm de noviembre a enero, a las 5pm en febrero, marzo y octubre, y a las 6pm de abril a septiembre. Los días laborables, entre las 10am y las 11am, se disfruta de la mayor tranquilidad, mientras que los fines de semana conviene evitar la franja que va desde las 11am hasta el cierre.
+quickAnswer: El Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden) ocupa 16 hectáreas en Brookside, al sur de la ciudad. Desde la estación de tren de Cambridge se llega a pie en unos 5–10 minutos. En su interior hay invernaderos, un lago y una cafetería. Abre a las 10am y cierra a las 3:30pm de noviembre a enero, a las 5pm en febrero, marzo y octubre, y a las 6pm de abril a septiembre. Los días laborables, entre las 10am y las 11am, se disfruta de la mayor tranquilidad, mientras que los fines de semana conviene evitar la franja que va desde las 11am hasta el cierre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico de la Universidad de Cambridge?
     a: La mayor tranquilidad se da los días laborables entre las 10am y las 11am. Los fines de semana conviene evitar la franja que va desde las 11am hasta el cierre, que es cuando más gente hay.
   - q: ¿Cómo se llega desde la estación de tren de Cambridge?
-    a: A pie, subiendo por Station Road y Hills Road. Se tarda unos 10–15 minutos en llegar a la puerta de Hills Road. La dirección principal es 1 Brookside, CB2 1JE.
+    a: A pie, subiendo por Station Road y Hills Road. Se tarda unos 5–10 minutos en llegar a Station Road Gate, en Hills Road. La dirección principal es 1 Brookside, CB2 1JE.
   - q: ¿Cuál es el horario de apertura?
     a: El jardín abre todos los días a las 10am y cierra a las 3:30pm de noviembre a enero, a las 5pm en febrero, marzo y octubre, y a las 6pm de abril a septiembre. El último acceso de pago es 30 minutos antes del cierre. El jardín cierra por Navidad, así que consulte las fechas en la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -42,7 +42,7 @@ Los parterres sistemáticos (Systematic Beds) constituyen la parte del jardín q
 
 Puede sonar árido, pero en verano es una de las zonas más coloridas del jardín. Invita también a comparar especies que nadie pondría juntas, como un pariente de la amapola junto a uno de la col. Los estudiantes siguen recibiendo clases en estos parterres.
 
-No deje de buscar, cerca del lado de Brookside, el árbol que desciende del célebre manzano de Isaac Newton.
+No vaya en busca del árbol del jardín que desciende del célebre manzano de Isaac Newton: una tormenta lo derribó en febrero de 2022. El jardín indica que los clones injertados a partir de él se plantarán cuando estén lo bastante maduros.
 
 ## Un jardín pensado para los meses grises
 
@@ -52,7 +52,7 @@ La primavera trae los tulipanes botánicos. El jardín custodia varias Coleccion
 
 ## Puertas, trenes y acceso
 
-El jardín cuenta con varias entradas. Aunque la dirección es 1 Brookside, también hay puertas en Bateman Street y en Hills Road, esta última cerca de la estación. Si llega en tren, suba por Station Road y Hills Road: la estación de Cambridge queda a unos 10–15 minutos a pie. Desde el centro, baje hacia el sur por Trumpington Street y gire por Brookside.
+El jardín tiene dos entradas: Brookside Gate, en Trumpington Road, y Station Road Gate, en Hills Road, cerca de la estación. Si llega en tren, suba por Station Road y Hills Road: la estación de Cambridge queda a unos 5–10 minutos a pie. Desde el centro, baje hacia el sur por Trumpington Street y gire por Brookside.
 
 Circular en coche por el centro de Cambridge es lento y el aparcamiento escasea. Resultan más prácticos los autobuses del Park & Ride o la bicicleta. La ciudad es llana, aunque los aparcabicis próximos a las puertas se llenan los fines de semana soleados.
 
@@ -75,4 +75,4 @@ Si solo puede venir en fin de semana, llegue en punto a las 10am. Diríjase dire
 
 El jardín combina muy bien con la zona sur de la ciudad. El Museo Fitzwilliam (Fitzwilliam Museum), en Trumpington Street, se encuentra a unos 10 minutos a pie hacia el norte, y la entrada es gratuita. Si sigue adelante, llegará a Peterhouse, el college más antiguo, y después a Pembroke, donde comienza el tramo central de los colleges.
 
-Otra opción es continuar un poco más por Trumpington Road hasta el sendero de Grantchester Meadows. Este paseo junto al río Cam es todo un clásico de Cambridge, y resulta ideal en las largas tardes de verano, una vez que el propio jardín ha cerrado por hoy.
+Otra opción es cruzar el Cam hasta Newnham y tomar el sendero que atraviesa Grantchester Meadows, en la orilla oeste. Este paseo junto al río Cam es todo un clásico de Cambridge, y resulta ideal en las largas tardes de verano, una vez que el propio jardín ha cerrado por hoy.

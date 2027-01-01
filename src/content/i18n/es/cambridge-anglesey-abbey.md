@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cambridge-anglesey-abbey
-srcHash: 'aba9ce43b456'
+srcHash: '7eb43e087d3d'
 title: 'Anglesey Abbey: guía de viaje de Cambridge (4.7★)'
-description: 'En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 40 hectáreas de jardines escultóricos. 4.7★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 40 hectáreas de jardines escultóricos. Entre semana, los jardines están más tranquilos de 10am a 11am. Los fines de semana, acuda antes de las 11am para evitar la franja de mayor afluencia.
+description: 'En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua histórico y 40 hectáreas de jardines escultóricos. 4.7★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua histórico y 40 hectáreas de jardines escultóricos. Entre semana, los jardines están más tranquilos de 10am a 11am. Los fines de semana, acuda antes de las 11am para evitar la franja de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Anglesey Abbey?
     a: Entre semana, los jardines están más tranquilos de 10am a 11am. Los fines de semana, procure llegar antes de las 11am. Evite los fines de semana entre las 11am y las 4pm, la franja de mayor afluencia.
@@ -37,7 +37,7 @@ El verdadero atractivo son sus 40 hectáreas. Más que en parterres, su trazado 
 - **Primavera:** el Jardín de los Jacintos, de estilo formal
 - **Final del verano:** el Jardín de las Dalias en todo su esplendor
 
-En el extremo norte se alza Lode Mill, un molino de agua restaurado a orillas del río Lode. Cuando está en marcha, se puede ver cómo muele la harina.
+En el extremo norte se alza Lode Mill, un molino de agua restaurado a orillas del río Lode. No muele harina: el National Trust ha paralizado los trabajos para ponerlo en funcionamiento y no volverá a revisar el proyecto hasta 2028. La planta baja sigue abierta a los visitantes.
 
 ## Cómo esquivar a las multitudes
 

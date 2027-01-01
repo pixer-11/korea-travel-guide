@@ -2,7 +2,7 @@
 lang: es
 slug: bangkok-3-days
 sourceHash: 50644e76f86305a68d803b9ec7bd4452e090660f
-sourceText: 8453944ac76480dac86c35b5ca61eb30e9b34362
+sourceText: ba99dc1601838cfd4429bfc49d1f1b9b6fadd5da
 title: 'Itinerario de 3 días por Bangkok: templos de la Ciudad Antigua, azoteas y mercados'
 description: Visite el Gran Palacio y los templos junto al río, pase una mañana de fin de semana en Chatuchak y vea el atardecer desde una azotea de Pratunam. El último día, pase de las casas tradicionales de teca al mirador de suelo de cristal antes de cenar en Ekkamai.
 quickAnswer: El primer día, visite el Gran Palacio y el Buda Reclinado, cruce el río hasta Wat Arun y termine el día en una azotea de Silom. El segundo, recorra Chatuchak, tome café en Sukhumvit y vea el atardecer junto a una piscina en la azotea. El tercero, visite las casas de teca de Jim Thompson y el acuario, suba al King Power Mahanakhon y cene comida de Isaan en Ekkamai.
@@ -19,7 +19,7 @@ faq:
     a: Reserve tres horas y media el sábado o el domingo por la mañana. Recoja un plano en un puesto de información y elija cuáles de las 27 secciones del mercado le apetece recorrer.
 days:
   - label: De los templos de la Ciudad Antigua al horizonte de Silom
-    intro: Empiece temprano en el Gran Palacio y camine hacia el sur para ver el Buda Reclinado en Wat Pho por la tarde. Cruce en ferry hasta Wat Arun mientras haya luz. Por la noche, disfrute de las vistas de Silom desde Saladaeng.
+    intro: Empiece temprano en el Gran Palacio y camine hacia el sur para ver el Buda Reclinado en Wat Pho por la tarde. Cruce en ferry hasta Wat Arun mientras haya luz. Por la noche, disfrute de las vistas de Silom desde The NORM.
   - label: Chatuchak, café entre plantas y atardecer en la azotea
     intro: Reserve una mañana de fin de semana para recorrer los pasillos de Chatuchak. Por la tarde, descanse con un café entre las enredaderas de Sukhumvit Soi 31. Al atardecer, vaya a Pratunam para tomar algo junto a la piscina de la azotea.
   - label: Casas de teca, acuario y vistas sobre Silom

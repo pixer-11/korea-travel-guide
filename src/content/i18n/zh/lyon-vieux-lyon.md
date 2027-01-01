@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: lyon-vieux-lyon
-srcHash: 'a66400ede55d'
+srcHash: 'c3e9b3c703a1'
 title: 里昂旧城(Vieux Lyon)旅行指南
 description: 里昂旧城(Vieux Lyon)是索恩河(Saône)西岸的文艺复兴街区，最适合花半天时间步行游览:穿梭于特拉布传道(traboules,隐秘通道)之间，乘缆车登上富维耶山(Fourvière),最后以一顿布雄(bouchon)晚餐收尾。
 quickAnswer: 里昂旧城(Vieux Lyon)是索恩河(Saône)西岸的文艺复兴街区，最适合花半天时间步行游览:穿梭于特拉布传道(traboules,隐秘通道)之间，乘缆车登上富维耶大教堂(Fourvière basilica),最后以一顿布雄(bouchon)晚餐收尾。建议工作日上午前往以避开人潮，并穿平底鞋。这里的鹅卵石路和台阶会让人吃不消。
 faq:
   - q: 如何前往里昂旧城(Vieux Lyon)?
-    a: 可乘坐地铁D线至Vieux Lyon站，或从贝勒库尔广场(Bellecour)/半岛区(Presqu'île)出发，经邦拿巴桥(Pont Bonaparte)步行穿过索恩河(Saône),大约5分钟即可到达。
+    a: 可乘坐地铁D线至Vieux Lyon站，或从贝勒库尔广场(Bellecour)/半岛区(Presqu'île)出发，经邦拿巴桥(Pont Bonaparte)步行穿过索恩河(Saône),大约5分钟即可到达。2027年1月4日至3月9日期间，D线在部分工作日晚间（包括周一和周二）会提前停运。
   - q: 什么是特拉布传道(traboules)?可以免费参观吗?
-    a: 这些是带顶的通道，过去是丝绸工人用来穿行于街道之间的捷径。圣让街(Rue Saint-Jean)和布夫街(Rue du Boeuf)沿线的许多传道在白天对公众免费开放，挂有红金色标志牌;不过也有一些藏在私人住宅门后，不对游客开放。
+    a: 这些是带顶的通道，过去是丝绸工人用来穿行于街道之间的捷径。圣让街(Rue Saint-Jean)和布夫街(Rue du Boeuf)沿线的许多传道在白天对公众免费开放;不过也有一些藏在私人住宅门后，不对游客开放。
   - q: 在里昂旧城应该待多久?
     a: 半天时间(3-4小时)即可游览主要街道、几条特拉布传道、大教堂，并乘缆车登上富维耶(Fourvière);如果打算坐下来吃一顿布雄(bouchon)午餐，再多留1小时。
   - q: 一年中什么时候去最好?
@@ -30,9 +30,9 @@ faq:
 
 ## 看什么、玩什么
 
-从整个街区的主干道**圣让街**(Rue Saint-Jean)开始游览，留意那些挂有红金两色的"traboule"标志牌的门洞——里昂著名的*特拉布传道(traboules)*就藏身于此，这些带顶的通道曾让丝绸工人无需暴露在风雨中就能在街巷间搬运货物。许多通道在白天对公众开放，可以进入的通道都挂有红金两色的"traboule"标志牌。从圣让街27号(27 Rue Saint-Jean)通往三玛丽街6号(6 Rue des Trois-Maries)的那条通道是人们最常拍照的地方之一，从庭院中就能看到它的螺旋楼梯。如果你想前往布夫街(Rue du Bœuf)，请从圣让街54号(54 Rue Saint-Jean)进入长通道(Longue Traboule)。
+从整个街区的主干道**圣让街**(Rue Saint-Jean)开始游览，留意那些挂有盾形青铜"traboule"标志牌的门洞——里昂著名的*特拉布传道(traboules)*就藏身于此，这些带顶的通道曾让丝绸工人无需暴露在风雨中就能在街巷间搬运货物。许多通道在白天对公众开放。从圣让街27号(27 Rue Saint-Jean)通往三玛丽街6号(6 Rue des Trois-Maries)的那条通道是人们最常拍照的地方之一，从庭院中就能看到它的螺旋楼梯。如果你想前往布夫街(Rue du Bœuf)，请从圣让街54号(54 Rue Saint-Jean)进入长通道(Longue Traboule)。
 
-位于街区南端的**圣让大教堂(Cathédrale Saint-Jean-Baptiste)**融合了罗曼式与哥特式风格，内有一座至今仍在报时的14世纪天文钟。从教堂前广场出发,**缆车**(隶属于里昂公共交通网络TCL)可直达**富维耶圣母大教堂(Basilique Notre-Dame de Fourvière)**,其金碧辉煌的内部装饰与山顶露台可俯瞰里昂全城屋顶及罗讷河(Rhône)与索恩河(Saône)的交汇处，是欣赏全景的最佳地点。仅大教堂与观景台部分就建议预留45分钟。
+位于街区中心的**圣让大教堂(Cathédrale Saint-Jean-Baptiste)**融合了罗曼式与哥特式风格，内有一座至今仍在报时的14世纪天文钟。从步行不远的Vieux Lyon站出发,**缆车**(隶属于里昂公共交通网络TCL)可直达**富维耶圣母大教堂(Basilique Notre-Dame de Fourvière)**,其金碧辉煌的内部装饰与山顶露台可俯瞰里昂全城屋顶及罗讷河(Rhône)与索恩河(Saône)的交汇处，是欣赏全景的最佳地点。仅大教堂与观景台部分就建议预留45分钟。
 
 回到里昂旧城，三个子区域——**圣让区(Saint-Jean)**、**圣保罗区(Saint-Paul)**和**圣乔治区(Saint-Georges)**——各有不同的节奏。位于南端的圣乔治区更为安静，以住宅为主，适合无目的地漫步闲逛。留意布夫街(Rue du Boeuf)和三玛丽街(Rue des Trois Maries)沿线的文艺复兴风格庭院，许多都挂有历史铭牌标注。
 

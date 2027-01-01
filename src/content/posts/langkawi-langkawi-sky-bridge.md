@@ -83,12 +83,12 @@ faq:
     a: Not always. The operator sells SkyBridge as an add-on or in a combo with the cable car, so check that your SkyCab ticket includes the bridge before you pay. The SkyGlide lift between the cable car and the bridge has its own ticket, sold at the Top Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-You come for one view: a curved steel walkway hanging 100 metres above the rainforest canopy, with the Andaman Sea and Thai islands spread out beyond it. The bridge itself curves like a drawn bow, anchored to the mountain by a single pylon. Look down through the mesh grating and you see treetops, not safety railing.
+You come for one view: a curved steel walkway hanging 100 metres above the rainforest canopy, with the Andaman Sea and Thai islands spread out beyond it. The bridge itself curves like a drawn bow, anchored to the mountain by a single pylon.
 
 It's one of Langkawi's most visited attractions for good reason. The combination of engineering and geology here is genuinely rare.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cairo-gayer-anderson-museum
-srcHash: '8dacb92e5c91'
+srcHash: '2df4894bb69e'
 title: 'Museo Gayer-Anderson: guía de viaje de El Cairo (4.6★)'
 description: En el barrio cairota de Sayeda Zeinab, adosadas al muro exterior de la Mezquita de Ibn Tulun, se alzan las dos casas otomanas unidas que forman el Museo Gayer-Anderson. Con una valoración de 4.6★ (1,970 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
-quickAnswer: El Museo Gayer-Anderson ocupa dos casas de época otomana unidas entre sí en Sayeda Zeinab (El Cairo), levantadas contra el muro exterior de la Mezquita de Ibn Tulun. Abre todos los días de la semana de 9am a 5pm, con último acceso a las 4pm. Calcule alrededor de una hora y aproveche para visitar también la vecina Ibn Tulun.
+quickAnswer: El Museo Gayer-Anderson ocupa dos casas de época otomana unidas entre sí en Sayeda Zeinab (El Cairo), levantadas contra el muro exterior de la Mezquita de Ibn Tulun. Abre todos los días de la semana de 9am a 5pm, con último acceso a las 4pm, y durante el Ramadán cierra antes. Calcule alrededor de una hora y aproveche para visitar también la vecina Ibn Tulun.
 faq:
   - q: ¿Cómo se llega al Museo Gayer-Anderson?
     a: En metro, tome la Línea 1 hasta Sayeda Zeinab y camine unos 15–20 minutos hacia el este. También puede ir en taxi hasta la Mezquita de Ibn Tulun, ya que la entrada del museo se abre en el muro exterior del templo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La casa y la azotea requieren alrededor de una hora. Si quiere visitar la vecina Mezquita de Ibn Tulun, sume otros 30–45 minutos.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9am a 5pm. El último acceso es a las 4pm, o a las 2pm durante el Ramadán.
+    a: Abre todos los días de 9am a 5pm, con último acceso a las 4pm. Durante el Ramadán cierra a las 3pm, con último acceso a las 2pm.
   - q: ¿Hay que dar propina a los guías del interior?
     a: Es habitual que los vigilantes acompañen a los visitantes y esperen a cambio una pequeña propina en efectivo. Lleve billetes pequeños de libra egipcia o, si prefiere recorrer el museo por su cuenta, rechace el ofrecimiento con amabilidad.
   - q: ¿Qué más hay cerca?
@@ -51,4 +51,4 @@ La entrada se compra en la taquilla situada junto al acceso, donde figura el pre
 
 Es frecuente que los vigilantes le guíen por salas que quizá pasaría por alto: abren una puerta, le señalan la vista a través de una mashrabiya y luego esperan una pequeña propina. Como escasea el cambio, lleve billetes de libra egipcia de poco valor. Si prefiere explorar por su cuenta, basta con un cortés «la, shukran» («no, gracias»). No se puede entrar con bolsos ni paquetes de más de 40 x 40 cm, pero se guardan en el guardarropa.
 
-Organice el día por orden: primero Ibn Tulun, después este museo y, por último, las mezquitas de Salah al-Din. Por la mañana la luz cae más suave sobre el patio de la mezquita y la piedra está más fresca bajo los pies. Vístase ya pensando en entrar en una mezquita, con hombros y rodillas cubiertos y, en el caso de las mujeres, un pañuelo, para no tener que cambiarse entre una parada y otra. El último acceso al museo es a las 4pm, o a las 2pm durante el Ramadán, así que llegue a más tardar a esa hora.
+Organice el día por orden: primero Ibn Tulun, después este museo y, por último, las mezquitas de Salah al-Din. Por la mañana la luz cae más suave sobre el patio de la mezquita y la piedra está más fresca bajo los pies. Vístase ya pensando en entrar en una mezquita, con hombros y rodillas cubiertos y, en el caso de las mujeres, un pañuelo, para no tener que cambiarse entre una parada y otra. El último acceso al museo es a las 4pm. Durante el Ramadán cierra a las 3pm y el último acceso es a las 2pm, así que procure llegar con tiempo.

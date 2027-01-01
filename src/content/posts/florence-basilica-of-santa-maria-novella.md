@@ -70,14 +70,14 @@ faq:
     a: The Officina Profumo-Farmaceutica di Santa Maria Novella, a historic pharmacy and perfumery, is just around the corner, and the Mercato Centrale food hall is a short walk northeast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Most visitors arrive at this piazza already tired, dragging suitcases from the train station two minutes away, and almost walk past the church without looking up. That would be a mistake: the marble facade in front of you is one of the clearest lessons in Renaissance geometry in the city, and the paintings inside rival anything in the Uffizi.
 
 ## The facade as a diagram, not just a decoration
 
-Leon Battista Alberti finished the upper half of the facade in the 1470s, grafting a classical, mathematically ordered front onto a Gothic lower body built a century earlier by the Dominicans. The green-and-white marble panels aren't random pattern-work; they encode circles, squares and proportional ratios that Alberti considered the visual language of harmony.
+Leon Battista Alberti finished the upper half of the facade in 1470, grafting a classical, mathematically ordered front onto a Gothic lower body built a century earlier by the Dominicans. The green-and-white marble panels aren't random pattern-work; they encode circles, squares and proportional ratios that Alberti considered the visual language of harmony.
 
 Stand back at the far side of the piazza before going in. From there you can see the seam between the older Gothic base, with its pointed arches and striped marble tombs, and Alberti's newer, cooler classicism above. Few facades in Florence let you read two centuries of architectural thinking in one glance like this.
 
@@ -87,7 +87,7 @@ The nave holds one of the most important fresco cycles of the early Renaissance.
 
 Masaccio's *Trinity*, a fresco from around 1425–28, uses one-point perspective so convincingly that it appears to punch a coffered, vaulted niche straight through the wall. Art historians treat it as one of the first fully resolved uses of linear perspective in painting, predating much of what you'll see elsewhere in the city.
 
-Off the church itself, the Green Cloister (Chiostrino Verde) and the adjoining Spanish Chapel hold further fresco cycles, including work traditionally linked to Paolo Uccello. These rooms get a fraction of the nave's foot traffic, so it's worth the extra few minutes.
+Off the church itself, the Green Cloister (Chiostro Verde) and the adjoining Spanish Chapel hold further fresco cycles, including work traditionally linked to Paolo Uccello. These rooms get a fraction of the nave's foot traffic, so it's worth the extra few minutes.
 
 ## Getting in and timing it right
 
@@ -110,13 +110,13 @@ Look for the same faces recurring across different scenes: Ghirlandaio reused hi
 
 ## The piazza outside and how locals actually use it
 
-Piazza Santa Maria Novella has long been a gathering spot rather than a pure tourist forecourt, historically used for the Palio dei Cocchi chariot races in the 16th century, and the two obelisks on marble turtles at either end are surviving turning posts from that history. Today it's mostly a place people cut through on the way to the station or sit on the church steps between appointments.
+Piazza Santa Maria Novella has long been a gathering spot rather than a pure tourist forecourt, historically used for the Palio dei Cocchi chariot races in the 16th century, and the two marble obelisks on bronze turtles at either end are surviving turning posts from that history. Today it's mostly a place people cut through on the way to the station or sit on the church steps between appointments.
 
 Because this is one of the most visited churches in Florence, don't expect a quiet, empty piazza at midday; treat it as a working part of the city rather than a museum courtyard. If you want the wide facade photo without a crowd of tour groups in frame, early morning before the piazza fills is your best bet.
 
 ## Practical notes for the visit itself
 
-Dress rules are standard for Florentine churches: shoulders and knees covered for both men and women, and this is checked at the entrance. The interior is unheated and can feel noticeably cooler than the piazza outside, even in summer, so a light layer helps regardless of season.
+Dress rules are standard for Florentine churches: shoulders and knees covered for both men and women, and this is checked at the entrance. Bulky luggage and trolley cases are not allowed into the complex, so leave suitcases elsewhere first. The interior is unheated and can feel noticeably cooler than the piazza outside, even in summer, so a light layer helps regardless of season.
 
 Photography without flash is generally allowed in the nave, but flash and tripods damage the pigments in frescoes this old and are typically restricted, especially near the Tornabuoni and Masaccio works. Audio guides and information panels in multiple languages are available at the ticket desk if you want context beyond what's posted in the chapels.
 

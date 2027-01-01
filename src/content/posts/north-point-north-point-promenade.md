@@ -70,7 +70,7 @@ quickAnswer: >-
   Kowloon.
 faq:
   - q: How do I get to North Point Promenade by MTR?
-    a: Take North Point Station on the Island Line or Tseung Kwan O Line, then walk toward the ferry pier or Wan Fu Street. It's about five to ten minutes to the water.
+    a: Take North Point Station on the Island Line or Tseung Kwan O Line, then walk toward the ferry pier. It's about five to ten minutes to the water.
   - q: Is there an entrance fee?
     a: No. It's a free public waterfront walkway with open access 24 hours a day, every day.
   - q: When is the quietest time to visit?
@@ -81,7 +81,7 @@ faq:
     a: Yes, pair it with the North Point wet market, local cha chaan tengs, or a tram ride along King's Road for a fuller sense of the neighbourhood.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -91,7 +91,7 @@ You get unobstructed views across Victoria Harbour toward Kowloon, container cra
 
 ## Getting there
 
-The promenade runs along the North Point waterfront, an easy walk from North Point MTR Station (Island Line and Tseung Kwan O Line). Take an exit toward Wan Fu Street or the ferry pier and head north toward the water. You'll hit the railing within five to ten minutes.
+The promenade runs along the North Point waterfront, an easy walk from North Point MTR Station (Island Line and Tseung Kwan O Line). Take an exit toward the ferry pier and head north toward the water. You'll hit the railing within five to ten minutes.
 
 If you're coming from Central or Wan Chai, the tram (the "ding ding") drops you a short walk inland, and it's a scenic, cheap way to arrive. The North Point Ferry Pier sits right alongside the promenade too, so if you're island-hopping from Kowloon, you can walk straight off the boat onto the walkway.
 

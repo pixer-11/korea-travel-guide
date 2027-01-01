@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cameron-highlands-cactus-valley
-srcHash: 'ba370b443434'
+srcHash: '855ca2089d93'
 title: 仙人掌谷:金马仑高原(Cameron Highlands)旅游指南(4.0★)
 description: 仙人掌谷(Cactus Valley)是位于金马仑高原(Cameron Highlands)碧兰璋(Brinchang)的一座梯田式山坡花园，种满仙人掌与倒挂金钟，还有各种水果摊位，每日8:00–18:00开放。4.0★(1,356条评价)。看看游客怎么说、开放时间及游览贴士。
 quickAnswer: 仙人掌谷(Cactus Valley)是位于碧兰璋(Brinchang)的一座梯田式山坡花园，种满仙人掌与倒挂金钟，还有各种水果摊位，每日8:00–18:00开放。建议一开门就去——无论工作日还是周末,8点到10点都是最清静的时段——尽量避开周末11点到17点的人流高峰。安排一小时左右的游览时间，穿一双抓地力好的鞋应对坡道，并记得带现金去水果摊购物。
@@ -28,7 +28,7 @@ faq:
 
 仙人掌谷(Cactus Valley)位于Pekan Lama,坐落在碧兰璋(Brinchang)镇边缘，作为高原环线行程的一部分很容易到达。大多数游客选择租车、打车前往，或将其作为金马仑高原(Cameron Highlands)一日游团中的一站。
 
-停车位在路边，一旦旅游巴士到达就很快被占满。如果你住在丹那拉打(Tanah Rata)或碧兰璋(Brinchang),打车过去只需几分钟——比沿着蜿蜒山路步行更值得安排。
+停车位在路边，一旦旅游巴士到达就很快被占满。如果你住在碧兰璋(Brinchang)镇上,可以步行过去；从丹那拉打(Tanah Rata)出发,请打车前往。
 
 ## 有什么看点和玩法
 

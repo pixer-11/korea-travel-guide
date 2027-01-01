@@ -52,7 +52,7 @@ place:
 tags:
   - "auckland"
   - "park"
-quickAnswer: Cornwall Park in Epsom, Auckland is a large grassy park and working farm wrapped around the volcanic cone of Maungakiekie / One Tree Hill, with a café and creamery for runners, cyclists and picnickers. The park opens daily at 7am and closes at 6pm in winter and 9pm in summer. It is calmest from 7am to 9am on weekdays and from 7am to 8am at weekends. In summer, 6pm to 8pm is also quiet throughout the week. Avoid weekends between 8am and 5pm, when it is at its busiest.
+quickAnswer: Cornwall Park in Epsom, Auckland is a large grassy park and working farm wrapped around the volcanic cone of Maungakiekie / One Tree Hill, with a café and creamery for runners, cyclists and picnickers. The park gates are open from 7am to 9pm every day. It is calmest from 7am to 9am on weekdays and from 7am to 8am at weekends. In summer, 6pm to 8pm is also quiet throughout the week. Avoid weekends between 8am and 5pm, when it is at its busiest.
 faq:
   - q: When is the quietest time to visit Cornwall Park?
     a: On weekdays it is quietest from 7am to 9am and at weekends from 7am to 8am. In summer, 6pm to 8pm is also quiet on weekdays and at weekends. Avoid weekends between 8am and 5pm, which is the busiest stretch.
@@ -63,10 +63,10 @@ faq:
   - q: Is there still a tree on One Tree Hill?
     a: The lone Monterey pine was removed in 2000 after it was attacked. Native trees were planted on the summit in 2016. The obelisk and Sir John Logan Campbell's grave remain at the top.
   - q: What are the opening hours?
-    a: The park opens daily from 7am to 6pm in winter and from 7am to 9pm in summer. Leave before closing, as the gates are locked outside opening hours.
+    a: The park gates are open from 7am to 9pm every day, including public holidays. Leave before closing, as the gates are locked outside opening hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Sheep, a summit and a city all around
 
@@ -108,7 +108,7 @@ Timing makes a big difference here. On weekdays it is quietest between 7am and 9
 
 If you can, avoid visiting on a Saturday or Sunday between 8am and 5pm. That is when parking bays fill, the summit gets crowded and the café queue grows. An early weekday start gets you the cone with mostly runners and sheep for company.
 
-The park is open daily from 7am to 6pm in winter and from 7am to 9pm in summer. Leave before closing, as the gates are locked outside opening hours.
+The park gates are open from 7am to 9pm every day. Leave before closing, as the gates are locked outside opening hours.
 
 ## Getting to Epsom
 
@@ -116,4 +116,4 @@ The park sits on Green Lane West in Epsom, about 5km south of the CBD. Driving i
 
 By train, take the South City Line to Greenlane Station. From there it is roughly a 15-minute walk along Green Lane West to the park gates. Buses along Manukau Road stop near the western entrance.
 
-The Stardome Observatory is in the adjoining One Tree Hill Domain, so you can pair the park with an evening show. Ellerslie Racecourse is just across Green Lane.
+The Stardome Observatory is in the adjoining One Tree Hill Domain, so you can pair the park with an evening show. Ellerslie Racecourse is about 2 km to the east, beyond Greenlane Station.

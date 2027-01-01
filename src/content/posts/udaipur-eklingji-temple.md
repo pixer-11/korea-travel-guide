@@ -61,17 +61,17 @@ faq:
   - q: How long should I spend there?
     a: Plan for 45–90 minutes to see the main sanctum and the courtyard's smaller shrines, plus travel time from Udaipur.
   - q: Can I visit nearby sites on the same trip?
-    a: Yes, Nagda's ruined temples and the Sas-Bahu temples are close by and commonly combined with an Eklingji visit.
+    a: Yes, Nagda's ruined temples, including the Sas-Bahu pair, are close by and commonly combined with an Eklingji visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Eklingji Temple matters
 
 This isn't a ruin or a photo backdrop. It's a living temple the Mewar royal family has worshipped at for over a thousand years. Eklingji, a four-faced black marble form of Shiva, is considered the ruling deity of Udaipur. Even today, the Maharana of Udaipur traditionally visits every Monday, and locals still call him a "diwan," a mere custodian ruling on the god's behalf.
 
-That history gives the place a weight you don't get at typical tourist sites. The complex holds over 100 temples within its walled courtyard, some dating to the 8th century, though most of what stands now was rebuilt in the 15th century under Maharana Kumbha.
+That history gives the place a weight you don't get at typical tourist sites. The complex holds over 100 temples within its walled courtyard, some dating to the 8th century, though the last major rebuilding came later, under Maharana Raimal (reigned 1473 to 1509).
 
 ## Getting there from Udaipur
 
@@ -79,7 +79,7 @@ The temple sits roughly 22km north of the city in Kailashpuri, on the road towar
 
 - Hire a taxi for a half-day round trip, ideally combined with nearby Nagda's ruined temples
 - Shared jeeps and local buses run from Udaipur's main bus stand, though schedules are irregular
-- Many visitors pair it with a stop at Sas-Bahu temples or Haldighati, both along the same route
+- Many visitors pair it with a stop at the Sas-Bahu temples in Nagda or at Haldighati
 
 Because the temple only opens in three narrow windows, build your Udaipur day around its hours rather than the other way around.
 
@@ -103,6 +103,6 @@ Dress the way you would for any working Hindu temple: shoulders and knees covere
 
 Leather items (belts, wallets, bags) are typically not allowed inside, so leave them in your vehicle rather than at the gate. There's no formal ticket booth for tourists; entry is free, though a small donation at the shrine is customary and appreciated rather than expected.
 
-Photography rules are strict around the inner sanctum. Mobile phones are banned anywhere on the temple premises, even when switched off. This is a well-known pilgrimage site, so aarti draws plenty of devotees. Stand toward the back of the courtyard rather than pushing forward, and follow the lead of people around you rather than photographing the ceremony itself.
+Photography is not allowed in the temple. Mobile phones are banned anywhere on the temple premises, even when switched off. This is a well-known pilgrimage site, so aarti draws plenty of devotees. Stand toward the back of the courtyard rather than pushing forward, and follow the lead of people around you.
 
 If you only have one visit in you, make it the evening aarti. The transition from daylight to lamp-lit darkness inside the black marble sanctum is the single most memorable stretch of time you'll spend here.

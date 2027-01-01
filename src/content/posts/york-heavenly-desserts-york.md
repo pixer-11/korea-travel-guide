@@ -20,32 +20,22 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Heavenly_Desserts_Blake_Street_York_Mar25_01.jpg"
 place:
-  id: "ChIJGXsHAlkxeUgRdcKcPaaGM6A"
-  name: "Heavenly Desserts York"
-  address: "19-21 Blake St, York YO1 8QJ, UK"
+  id: ChIJGXsHAlkxeUgRdcKcPaaGM6A
+  name: Heavenly Desserts York
+  address: 19-21 Blake St, York YO1 8QJ, UK
   rating: 4.7
   userRatingsTotal: 2781
   priceLevel: 2
-  googleMapsUrl: "https://maps.google.com/?cid=11543718318437089909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=11543718318437089909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 53.9606206
   lng: -1.0844068
-  phone: "+44 1904 349581"
-  openingHours:
-    - "Monday: 10:00 AM – 11:00 PM"
-    - "Tuesday: 10:00 AM – 11:00 PM"
-    - "Wednesday: 10:00 AM – 11:00 PM"
-    - "Thursday: 10:00 AM – 11:00 PM"
-    - "Friday: 10:00 AM – 11:00 PM"
-    - "Saturday: 10:00 AM – 11:30 PM"
-    - "Sunday: 10:00 AM – 11:00 PM"
+  phone: +44 1904 349581
   busyness:
-    updated: 2026-10-12
+    updated: 2026-10-12T00:00:00.000Z
     weekdayQuiet:
       - 10
-    weekendQuiet:
-      - 21
-      - 22
+    weekendQuiet: [21]
     weekendBusy:
       - 10
       - 11
@@ -55,16 +45,25 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_41364d47616150634b636452675565786b6c41487358474a496843"
+    venueId: ven_41364d47616150634b636452675565786b6c41487358474a496843
+  openingHours:
+    - 'Monday: 11:00 AM – 10:30 PM'
+    - 'Tuesday: 11:00 AM – 10:30 PM'
+    - 'Wednesday: 11:00 AM – 10:30 PM'
+    - 'Thursday: 11:00 AM – 10:30 PM'
+    - 'Friday: 10:00 AM – 10:30 PM'
+    - 'Saturday: 10:00 AM – 10:30 PM'
+    - 'Sunday: 10:00 AM – 10:30 PM'
+  hoursSource: https://www.heavenlydesserts.co.uk/stores/york
 tags:
   - "york"
   - "bakery"
-quickAnswer: "Heavenly Desserts York is an upmarket dessert café at 19-21 Blake St in York city centre, a short walk from York Minster and St Helen's Square, serving creative waffles, chocolate fondue and ice-cream sundaes. It's quietest on weekdays between 10am and 11am, and on weekends between 9pm and 11pm. Avoid weekends from 10am to 2pm and from 5pm to 9pm, when it is at its busiest."
+quickAnswer: Heavenly Desserts York is an upmarket dessert café at 19-21 Blake St in York city centre, a short walk from York Minster and St Helen's Square, serving creative waffles, chocolate fondue and ice-cream sundaes. On weekends it's quietest from 9pm until closing at 10:30pm. Avoid weekends from 10am to 2pm and from 5pm to 9pm, when it is at its busiest.
 faq:
   - q: When is the quietest time to visit Heavenly Desserts York?
-    a: On weekdays it's calmest from 10am to 11am. On weekends the quietest window is 9pm–11pm. Try to avoid weekends from 10am to 2pm and from 5pm to 9pm, the busiest periods.
+    a: The quietest weekend window is from 9pm until closing at 10:30pm. Try to avoid weekends from 10am to 2pm and from 5pm to 9pm, the busiest periods.
   - q: How late is Heavenly Desserts York open?
-    a: It opens at 10am every day and closes at 11pm, except Saturday, when it stays open until 11:30pm. Check the official site before you go, as hours can change.
+    a: It's open from 11am to 10:30pm Monday to Thursday and from 10am to 10:30pm Friday to Sunday. Last orders for dining in are 30 minutes before closing. Check the official site before you go, as hours can change.
   - q: How do I get to Heavenly Desserts from York station?
     a: Walk over Lendal Bridge, up Museum Street, then turn right into Blake Street. It's roughly 10–15 minutes on foot. The address is 19-21 Blake St, YO1 8QJ.
   - q: What should I order?
@@ -73,7 +72,7 @@ faq:
     a: York Minster is a couple of minutes up the road at Duncombe Place. St Helen's Square, Stonegate, Museum Gardens, York Art Gallery, Bootham Bar and the Theatre Royal are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Pudding on the road to the Minster
@@ -104,17 +103,15 @@ Treat it as the whole sweet course rather than a nibble after a big dinner. If y
 
 ## Pudding after the Theatre Royal
 
-This is the place's odd timing. Most of York's daytime cafés have shut by early evening, but Heavenly Desserts stays open until 11pm Sunday to Friday and until 11:30pm on Saturday. That makes it one of the few places near the Minster where you can sit down for pudding late at night.
+This is the place's odd timing. Most of York's daytime cafés have shut by early evening, but Heavenly Desserts stays open until 10:30pm every day, with last orders for dining in at 10pm. That makes it one of the few places near the Minster where you can sit down for pudding late at night.
 
-On weekends the busiest stretch runs from 5pm to 9pm, as dinner crowds and families fill the tables. After that it changes. The quietest weekend window is 9pm–11pm, which suits a dessert after a show at the Theatre Royal on St Leonard's Place, a few minutes' walk away.
+On weekends the busiest stretch runs from 5pm to 9pm, as dinner crowds and families fill the tables. After that it changes. The quietest weekend window is from 9pm to closing, which suits a dessert after a show at the Theatre Royal on St Leonard's Place, a few minutes' walk away.
 
 Late evening is also when Blake Street looks its best. The Minster is a short walk up the road, and the walk there after your waffle is quieter than at any point during the day.
 
 ## Getting a table without the weekend wait
 
 Timing does most of the work here. Weekends between 10am and 2pm and between 5pm and 9pm are the busiest, and that's when you're most likely to wait at the door. If your trip runs over a weekend, push dessert to after 9pm.
-
-On weekdays it's calmest from 10am to 11am, right after the doors open. That's an odd hour for a sundae, but it's a good one for coffee and a waffle before Stonegate fills up.
 
 A few habits that will make it go smoothly:
 

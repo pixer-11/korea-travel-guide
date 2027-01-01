@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chiang-rai-khao-soi-restaurant
-srcHash: '7decbe6a7619'
+srcHash: '0dba9ca1fbcf'
 title: 'Khao Soi Restaurant: dónde comer en Chiang Rai'
 description: Khao Soi Restaurant, en la calle Prasopsook, es un local sencillo y económico en el centro de Chiang Rai que sirve el plato estrella de la región, el khao soi (sopa de fideos de huevo con curry), además de otros clásicos del norte de Tailandia.
-quickAnswer: Khao Soi Restaurant, en la calle Prasopsook, es un local sencillo y económico en el centro de Chiang Rai que sirve el plato estrella de la región, el khao soi (sopa de fideos de huevo con curry), además de otros clásicos del norte de Tailandia. Con una calificación de 4.7 basada en más de 800 reseñas y precios en el rango más bajo, es una parada de almuerzo fácil y sin riesgo mientras se explora la Ciudad Vieja (Old City); calcula entre 30 y 45 minutos y ve temprano, ya que los platos populares del norte de Tailandia suelen agotarse a media tarde.
+quickAnswer: Khao Soi Restaurant, en la calle Prasopsook, es un local sencillo y económico en el centro de Chiang Rai que sirve el plato estrella de la región, el khao soi (sopa de fideos de huevo con curry), además de otros clásicos del norte de Tailandia. Es una parada de almuerzo fácil y sin riesgo mientras se explora la Ciudad Vieja (Old City); calcula entre 30 y 45 minutos y ve temprano, ya que los platos populares del norte de Tailandia suelen agotarse a media tarde.
 faq:
   - q: ¿Cómo llego a Khao Soi Restaurant sin auto?
     a: Está en la calle Prasopsook, en la Ciudad Vieja (Old City) de Chiang Rai, a poca distancia a pie de la Torre del Reloj (Clock Tower) y la zona del bazar nocturno. De lo contrario, un tuk-tuk, un songthaew o un viaje en Grab desde cualquier punto del centro de Chiang Rai debería tomar solo unos minutos.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El khao soi es el plato más asociado con el norte de Tailandia, y Chiang Rai —más tranquila y menos turística que Chiang Mai— tiene sus propias versiones muy apreciadas del plato. Khao Soi Restaurant, ubicado en la calle Prasopsook, en el distrito de Wiang (el núcleo del casco antiguo de Chiang Rai), se ha ganado un fiel seguimiento tanto de locales como de viajeros: una calificación de 4.8 en más de 800 reseñas es un consenso poco común para un restaurante especializado en un solo plato.
+El khao soi es el plato más asociado con el norte de Tailandia, y Chiang Rai —más tranquila y menos turística que Chiang Mai— tiene sus propias versiones muy apreciadas del plato. Khao Soi Restaurant, ubicado en la calle Prasopsook, en el distrito de Wiang (el núcleo del casco antiguo de Chiang Rai), se ha ganado un fiel seguimiento tanto de locales como de viajeros.
 
 Es el tipo de lugar que los locales recomiendan sin dudarlo, y se ubica firmemente en el rango de precios económico, lo que significa que un tazón completo y satisfactorio suele costar menos que un café en tu país de origen.
 
@@ -50,6 +50,6 @@ La temporada fresca de Chiang Rai (de noviembre a febrero) es el momento más ag
 
 La calle Prasopsook te deja cerca de otros atractivos de la Ciudad Vieja que vale la pena combinar con una comida aquí: Wat Phra Kaew (el templo que alguna vez albergó al Buda Esmeralda) y la Torre del Reloj de Chiang Rai (Chiang Rai Clock Tower) están a poca distancia a pie o a un corto trayecto en tuk-tuk, lo que facilita armar un recorrido de medio día entre templos y comidas.
 
-Como se trata de un local informal que funciona bien con efectivo, y no de un restaurante de alta gama, no esperes menús en inglés elaborados en todos lados de la ciudad; señalar fotos o pedir "khao soi gai" (pollo) o "khao soi moo" (cerdo) te conseguirá lo que buscas. Dado el nivel de precios y la calificación, vale la pena tomarlo como un tazón de referencia para comparar con otros lugares de khao soi en Chiang Rai y Chiang Mai.
+Como se trata de un local informal que funciona bien con efectivo, y no de un restaurante de alta gama, no esperes menús en inglés elaborados en todos lados de la ciudad; señalar fotos o pedir "khao soi gai" (pollo) o "khao soi moo" (cerdo) te conseguirá lo que buscas. Dado el nivel de precios, vale la pena tomarlo como un tazón de referencia para comparar con otros lugares de khao soi en Chiang Rai y Chiang Mai.
 
 Como con cualquier cocina pequeña y popular, los horarios pueden variar según la temporada o los feriados tailandeses, así que es recomendable verificar los horarios actuales localmente (a través de tu hotel o una búsqueda rápida en mapas) antes de hacer un viaje especial, en particular fuera del horario habitual de almuerzo.

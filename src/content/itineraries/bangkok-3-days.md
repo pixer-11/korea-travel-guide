@@ -20,7 +20,7 @@ faq:
     a: Set aside three and a half hours on Saturday or Sunday morning. Pick up a map at an information kiosk and choose which of the market's 27 sections you'd like to explore.
 itinerary:
   - label: Old City temples to Silom skyline
-    intro: Start early at the Grand Palace, then walk south to Wat Pho to see the Reclining Buddha in the afternoon. Take the ferry across to Wat Arun while there's still daylight. Spend the evening looking out over Silom from Saladaeng.
+    intro: Start early at the Grand Palace, then walk south to Wat Pho to see the Reclining Buddha in the afternoon. Take the ferry across to Wat Arun while there's still daylight. Spend the evening looking out over Silom from The NORM.
     stops:
       - slug: bangkok-the-grand-palace
         slot: morning

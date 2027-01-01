@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-the-distillery-historic-district
-srcHash: '534d8bc18ea3'
+srcHash: '9f0e6af0d799'
 title: 'Distillery Historic District: guía de viaje de Toronto'
 description: Al este del centro de Toronto, en 55 Mill St, el Distillery Historic District reúne almacenes victorianos de ladrillo en un entramado de calles sin coches. Con 4.6★ (26,898 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 55 Mill St, al este del centro de Toronto, el Distillery Historic District forma un entramado peatonal de almacenes victorianos de ladrillo. Sus edificios albergan galerías, tiendas, cafeterías y restaurantes. De lunes a viernes, la franja más tranquila va de 10am a 11am, y los jueves y viernes también de 8pm a 9pm. Conviene evitar los fines de semana entre 1pm y 9pm, cuando más gente recorre sus calles.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Distillery District?
     a: De lunes a viernes, la franja más tranquila es de 10am a 11am, y los jueves y viernes también de 8pm a 9pm. Los sábados, la franja más tranquila es de 10am a 11am y los domingos el momento más tranquilo es la apertura de las 11am. Evite los fines de semana de 1pm a 9pm, cuando hay más afluencia.
   - q: ¿Cómo se llega al Distillery District en transporte público?
-    a: El tranvía 504A King le deja en Distillery Loop, en Cherry Street, justo al lado del barrio. También puede ir caminando desde el St. Lawrence Market, a unos 15 minutos hacia el este.
+    a: El autobús de sustitución 504C King le deja en Distillery Loop, en Front Street East con Cherry Street, al lado del barrio. Sustituye al tranvía durante las obras de King Street West. También puede ir caminando desde el St. Lawrence Market, a unos 15 minutos hacia el este.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Reserve entre 1.5 y 3 horas para recorrer las calles, curiosear en las galerías y tomar un café. Si piensa cenar o ver una función de Soulpepper, necesitará más tiempo.
   - q: ¿Hace falta entrada para el Distillery Winter Village?
@@ -39,7 +39,7 @@ Desde mediados de noviembre hasta principios de enero, las calles acogen el Dist
 
 El barrio se encuentra al sureste del centro, entre las calles Parliament y Cherry.
 
-- **Tranvía:** la línea 504A recorre King Street hasta Distillery Loop, en Cherry Street, a un minuto a pie de la entrada.
+- **Autobús de sustitución:** durante las obras de King Street West, el autobús 504C King llega a Distillery Loop, en Front Street East con Cherry Street, a un minuto a pie de la entrada.
 - **A pie:** el St. Lawrence Market queda a unos 15 minutos hacia el oeste, por lo que ambas visitas se combinan fácilmente en media jornada. Desde Union Station se tarda unos 25 minutos.
 - **Autobús:** la línea 121 para en las calles Mill y Front.
 - **En coche:** hay aparcamientos de pago dentro del recinto y en sus alrededores. Las tarifas figuran en los accesos, y los fines de semana se llenan pronto.

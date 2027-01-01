@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: dubai-nobu-one-za-abeel
-srcHash: 'c8482d4c3cbe'
+srcHash: '51a6988e2c0d'
 title: Nobu (One Za'abeel) en Dubái
-description: La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za'abeel, a unos 230 metros sobre la ciudad, lo que la convierte posiblemente en el Nobu situado a mayor altitud del planeta.
-quickAnswer: 'La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za''abeel, a unos 230 metros sobre la ciudad, lo que la convierte posiblemente en el Nobu situado a mayor altitud del planeta. Inaugurado el 17 de enero de 2026, ofrece el repertorio japonés-peruano habitual de la marca (bacalao negro con miso, hamachi con jalapeño) con un telón de fondo del skyline de Dubái a través de ventanales de altura completa. Reserva con mucha antelación: al ser una de las mesas más difíciles de conseguir en la ciudad ahora mismo, no es un lugar para presentarse sin reserva.'
+description: La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za'abeel, a unos 100 metros sobre el suelo.
+quickAnswer: 'La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za''abeel, a unos 100 metros sobre el suelo. Inaugurado el 17 de enero de 2026, ofrece el repertorio japonés-peruano habitual de la marca (bacalao negro con miso, hamachi con jalapeño) con un telón de fondo del skyline de Dubái a través de ventanales de altura completa. Reserva con mucha antelación: al ser una de las mesas más difíciles de conseguir en la ciudad ahora mismo, no es un lugar para presentarse sin reserva.'
 faq:
   - q: ¿Cómo llego a Nobu en One Za'abeel?
     a: Toma el metro de la Línea Roja (Red Line) hasta la estación World Trade Centre y luego un taxi corto o un rideshare hasta One Za'abeel, ya que The Link queda apartado de la calle. Llega entre 15 y 20 minutos antes para tener tiempo suficiente para el check-in en el lobby y el acceso en ascensor hasta The Link.
@@ -13,16 +13,16 @@ faq:
   - q: ¿Qué debería pedir?
     a: 'Empieza con los dos platos emblemáticos de Nobu: el bacalao negro con miso y el hamachi con jalapeño. Además, encontrarás la mezcla habitual japonesa-peruana de la marca, con tiraditos, platos a la parrilla robata y sushi.'
   - q: ¿Cuál es el mejor momento para ir por las vistas?
-    a: Procura ir en la última hora antes del atardecer para ver cómo el skyline pasa de la luz diurna a la iluminación nocturna sin necesidad de cambiar de mesa.
+    a: Procura ir en la última hora antes del atardecer para ver cómo el skyline pasa de la luz diurna a la iluminación nocturna. La cena empieza a las 18:00, ya después de la puesta de sol en pleno invierno; para ver entonces la ciudad con luz de día, ve a almorzar de viernes a domingo o empieza en el Bar & Lounge, que abre a las 17:00 de martes a domingo.
   - q: ¿Se puede ir caminando desde Downtown Dubai?
     a: 'No cómodamente: es un trayecto corto en taxi, no una caminata. Muchos visitantes combinan una tarde en Dubai Mall o la zona del Burj Khalifa con una reserva para cenar en Nobu esa misma noche.'
 ---
 
 ## Por qué ir
 
-Nobu casi no necesita presentación: la cadena fundada por Nobu Matsuhisa construyó su reputación mundial sobre la cocina japonesa filtrada a través de la técnica peruana, y esta es su tercera sede en Dubái. Lo que distingue a la sucursal de One Za'abeel no es tanto el menú como el entorno: ocupa parte de The Link, la estructura de puente aéreo horizontal que ostenta récords y que une las torres gemelas de One Za'abeel a unos 230 metros sobre el nivel de la calle.
+Nobu casi no necesita presentación: la cadena fundada por Nobu Matsuhisa construyó su reputación mundial sobre la cocina japonesa filtrada a través de la técnica peruana, y esta es su tercera sede en Dubái. Lo que distingue a la sucursal de One Za'abeel no es tanto el menú como el entorno: ocupa parte de The Link, la estructura de puente aéreo horizontal que ostenta récords, de unos 230 metros de largo, y que une las torres gemelas de One Za'abeel a unos 100 metros sobre el nivel de la calle.
 
-Eso la convierte en uno de los restaurantes situados a mayor altura en una ciudad que no escasea en altitud, con vistas de suelo a techo sobre los skylines de Downtown Dubai y DIFC. Para quienes buscan la experiencia Nobu con una razón específica de Dubái para elegir esta sucursal por encima de las demás, la vista es el factor diferenciador.
+Desde la planta 24 se disfruta de vistas de suelo a techo sobre los skylines de Downtown Dubai y DIFC. Para quienes buscan la experiencia Nobu con una razón específica de Dubái para elegir esta sucursal por encima de las demás, la vista es el factor diferenciador.
 
 ## Cómo llegar
 
@@ -38,9 +38,9 @@ Más allá de estos dos pilares, encontrarás el formato japonés-peruano más a
 
 ## Cuándo ir
 
-La cena al atardecer es el atractivo evidente dado la altura y las paredes de cristal: llegar en la última hora de luz diurna permite ver la transición de la neblina del día al skyline iluminado de noche sin tener que cambiar de mesa. Los meses más frescos de Dubái, aproximadamente de noviembre a marzo, son en general la época más agradable para visitar la ciudad, y es probable que este período coincida con una demanda alta y sostenida tras la apertura de enero de 2026, así que las noches de fin de semana deberían reservarse con especial antelación.
+La cena al atardecer es el atractivo evidente dado la altura y las paredes de cristal: llegar en la última hora de luz diurna permite ver la transición de la neblina del día al skyline iluminado de noche. En pleno invierno el sol se pone antes de que empiece la cena a las 18:00, así que, para verlo con luz de día, ve al Bar & Lounge a las 17:00 o a almorzar de viernes a domingo. Los meses más frescos de Dubái, aproximadamente de noviembre a marzo, son en general la época más agradable para visitar la ciudad, y es probable que este período coincida con una demanda alta y sostenida tras la apertura de enero de 2026, así que las noches de fin de semana deberían reservarse con especial antelación.
 
-Las cenas entre semana, si hay disponibilidad, suelen ser algo más fáciles de reservar que las noches de jueves a sábado, que funcionan como el fin de semana de facto de la ciudad.
+Las cenas entre semana, si hay disponibilidad, suelen ser algo más fáciles de reservar que las noches de jueves a sábado, que funcionan como el fin de semana de facto de la ciudad. Nobu no abre los lunes.
 
 ## Alrededores y consejos
 

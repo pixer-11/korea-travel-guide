@@ -46,7 +46,7 @@ faq:
   - q: Where exactly is Devonian Gardens in Calgary?
     a: It's on the fourth floor of CORE Shopping Centre at 317 7 Ave SW, downtown. Take the mall's escalators or elevators up to level 4. You can also reach it indoors through the Plus 15 skywalk network.
   - q: What are the opening hours?
-    a: It opens 10am–6pm Monday to Saturday and 12–5pm on Sunday. Hours can change around holidays, so check the City of Calgary's website before you go.
+    a: It opens 10am–6pm Monday to Saturday and 12–5pm on Sunday. Hours can change around holidays, so check the CORE Shopping Centre's website before you go.
   - q: How do I get there by public transit?
     a: Take the CTrain along 7 Avenue. 3 Street SW station is steps from CORE, and that downtown stretch of 7 Avenue is in the Free Fare Zone.
   - q: How long should I spend there?
@@ -55,7 +55,7 @@ faq:
     a: Yes. There's a dedicated children's play area, the fishponds hold young visitors' attention, and the indoor, elevator-served layout works well with strollers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
 ## Palms above the shop floors
@@ -107,8 +107,8 @@ Treat it as a public park that just happens to have a roof. Some habits help.
 - **Stick to the paths.** The plantings are close to the walkways and easy to trample.
 - **Leave the fish alone.** No feeding, and no coins in the ponds.
 - **Keep voices low near the benches.** Many people come up from nearby offices for a quiet lunch break, and the glass roof carries sound.
-- **Watch the clock on Sundays.** The gardens open later and close earlier on Sunday, 12–5pm, than on other days, when hours run 10am–6pm. The mall below may keep different hours, so don't assume they match.
-- **Check before a holiday visit.** Hours can change, and the City of Calgary's website has current information.
+- **Watch the clock on Sundays.** The gardens open later and close earlier on Sunday, 12–5pm, than on other days, when hours run 10am–6pm. These times usually follow those of the mall below.
+- **Check before a holiday visit.** Hours can change, and the CORE Shopping Centre's website lists the times.
 
 Weekday lunchtime is when downtown workers come up from the towers, simply because of the office timetable. For more space on the benches, aim for mid-morning soon after the 10am opening.
 

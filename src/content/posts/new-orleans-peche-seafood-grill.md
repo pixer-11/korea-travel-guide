@@ -1,10 +1,6 @@
 ---
 title: 'Pêche Seafood Grill: Where to Eat in New Orleans (4.6★)'
-description: >-
-  Pêche Seafood Grill, at 800 Magazine St in the Warehouse District, is the
-  place in New Orleans for whole coal-grilled fish, oysters, and gulf seafood in
-  a rustic, weathered-wood dining room. 4.6★ (5,934 reviews). What visitors say,
-  hours, and tips.
+description: Pêche Seafood Grill, at 800 Magazine St in the Warehouse District, is the place in New Orleans for whole wood-grilled fish, oysters, and gulf seafood in a rustic, weathered-wood dining room. 4.6★ (5,934 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: restaurant
@@ -56,13 +52,7 @@ place:
 tags:
   - new orleans
   - seafood
-quickAnswer: >-
-  Pêche Seafood Grill, at 800 Magazine St in the Warehouse District, is the
-  place in New Orleans for whole coal-grilled fish, oysters, and gulf seafood in
-  a rustic, weathered-wood dining room. It's open daily 11am–10pm; go between
-  11am and 1pm to skip the crowds, and avoid 5–9pm on weekends when the wait
-  stacks up. Expect mid-to-upper-range pricing and a loud, packed room most
-  evenings.
+quickAnswer: Pêche Seafood Grill, at 800 Magazine St in the Warehouse District, is the place in New Orleans for whole wood-grilled fish, oysters, and gulf seafood in a rustic, weathered-wood dining room. It's open daily 11am–10pm; go between 11am and 1pm to skip the crowds, and avoid 5–9pm on weekends when the wait stacks up. Expect mid-to-upper-range pricing and a loud, packed room most evenings.
 faq:
   - q: Do I need a reservation at Pêche Seafood Grill?
     a: >-
@@ -88,11 +78,11 @@ faq:
       sides — service moves at a relaxed, sit-down pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 ## Why Pêche is worth the wait
 
-You smell it before you see the menu. The whole room runs on smoke from a coal-fired grill set behind the bar, and that char follows every plate that comes out of the kitchen. Pêche isn't subtle. It's loud, packed, and built around fire and fish.
+You smell it before you see the menu. The whole room runs on smoke from a wood-burning grill set behind the bar, and that char follows every plate that comes out of the kitchen. Pêche isn't subtle. It's loud, packed, and built around fire and fish.
 
 ## What the room feels like
 
@@ -102,9 +92,9 @@ By early evening the noise climbs (clattering plates, bar chatter, the hiss of t
 
 ## What to order
 
-The whole grilled fish is the reason people come, usually a Gulf catch scaled and charred over coals, served simply with citrus and herbs. Beyond that, build a table around a few shareable plates.
+The whole grilled fish is the reason people come, usually a Gulf catch scaled and charred over a wood fire, served simply with citrus and herbs. Beyond that, build a table around a few shareable plates.
 
-- Whole coal-grilled fish (ask what's fresh that day)
+- Whole wood-grilled fish (ask what's fresh that day)
 - Chargrilled oysters, blistered and buttery
 - Raw bar selections, oysters on the half shell, seasonal
 - Beer-boiled peel-and-eat shrimp

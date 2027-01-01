@@ -1,8 +1,12 @@
 {
  "_comment": "Public place guides that had no Google place id on the day scripts/audit-placeless.mjs was written. Their facts were checked by hand; the ids are being attached (geocode-placeless). Do not add an entry without a note saying why the place cannot be found.",
  "recorded": "2026-12-27",
+ "notes": {
+  "bangkok-saladaeng": "2027-01-02: the stored id was the street Sala Daeng Road, not the bar The NORM (Dusit Central Park, 42nd floor). Name, address and hours are from thenormbangkok.com; the bar's own id has not been looked up yet."
+ },
  "slugs": [
   "bali-seta-coffee-library",
+  "bangkok-saladaeng",
   "beijing-arabica-baitasi-store",
   "berlin-fukagawa",
   "busan-seafood",

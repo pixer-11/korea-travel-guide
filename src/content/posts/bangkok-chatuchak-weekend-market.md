@@ -1,9 +1,6 @@
 ---
 title: 'Chatuchak Weekend Market: Bangkok Travel Guide'
-description: >-
-  Chatuchak Weekend Market (locally "JJ Market") sprawls across 27 sections and
-  over 15,000 stalls in northern Bangkok, open mainly Saturday and Sunday,
-  roughly 9am–6pm.
+description: Chatuchak Weekend Market (locally "JJ Market") sprawls across 27 sections and thousands of stalls in northern Bangkok, open mainly Saturday and Sunday, roughly 9am–6pm.
 country: Thailand
 region: Bangkok
 category: hidden-gem
@@ -38,31 +35,31 @@ place:
 tags:
   - bangkok
   - Chatuchak Weekend Market
-quickAnswer: Chatuchak Weekend Market (locally "JJ Market") sprawls across 27 sections and over 15,000 stalls in northern Bangkok, open mainly Saturday and Sunday, roughly 9am–6pm. Take the MRT to Kamphaeng Phet station (Exit 2 leads straight into the market) or Chatuchak Park station, or take the BTS to Mo Chit station. Grab a printed section map at an information kiosk and budget at least 3–4 hours to make a real dent in the market.
+quickAnswer: Chatuchak Weekend Market (locally "JJ Market") sprawls across 27 sections and thousands of stalls in northern Bangkok, open mainly Saturday and Sunday, roughly 9am–6pm. Take the MRT to Kamphaeng Phet station (Exit 2 leads straight into the market) or Chatuchak Park station, or take the BTS to Mo Chit station. Grab a printed section map at an information kiosk and budget at least 3–4 hours to make a real dent in the market.
 faq:
   - q: How do I get to Chatuchak Weekend Market by public transport?
     a: Take the MRT to Kamphaeng Phet station and use Exit 2, which comes up inside the market. Alternatively, the BTS to Mo Chit station puts you a short walk away through Chatuchak Park.
   - q: What days and hours is the market open?
     a: The main market runs Saturday and Sunday, roughly 9am to 6pm, though many stalls open closer to 10am. The plant section also opens on Wednesday and Thursday from 7am to 6pm, and Friday from 6pm to midnight is for wholesale.
   - q: How much time should I set aside?
-    a: Budget at least 3–4 hours for a decent first pass, or a half day if you want to explore multiple sections and eat properly. With 15,000+ stalls across 27 sections, most visitors don't see it all in one visit.
+    a: Budget at least 3–4 hours for a decent first pass, or a half day if you want to explore multiple sections and eat properly. With thousands of stalls across 27 sections, most visitors don't see it all in one visit.
   - q: Can I pay by card, or do I need cash?
     a: Cash is still the most reliable option at most stalls. Carry Thai baht in small denominations, since card readers exist but aren't universal, especially at food stands and smaller vendors.
   - q: Is bargaining expected?
     a: Yes, at most clothing, antique, and craft stalls — starting around 20–30% below the asking price is normal. Food stalls typically have fixed prices.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Chatuchak isn't a tidy tourist bazaar. It's a genuine working market that many Bangkokians still use for furniture, plants, and pets, which is exactly why it's worth the trip. With more than 15,000 stalls across 27 numbered sections, it's regularly cited as one of the largest weekend markets on earth, and it draws first-time visitors and longtime Bangkok residents alike.
+Chatuchak isn't a tidy tourist bazaar. It's a genuine working market that many Bangkokians still use for furniture, plants, and pets, which is exactly why it's worth the trip. With thousands of stalls across 27 numbered sections, it's regularly cited as one of the largest weekend markets on earth, and it draws first-time visitors and longtime Bangkok residents alike.
 
 Expect a genuinely eclectic mix: vintage Levi's and military surplus, hand-thrown ceramics, Isaan street food, second-hand vinyl, taxidermy, and yes, actual live animals for sale (more on that below).
 
 ## Getting there
 
-The market sits at 587, 10 Kamphaeng Phet 2 Rd, Chatuchak district, and it's built for public transit. The easiest route is the MRT (subway) to **Kamphaeng Phet station**, whose Exit 2 comes up inside the market itself. Alternatively, take the BTS Skytrain to **Mo Chit station** or the MRT to **Chatuchak Park station** and walk past the park to the gates at the market's northern end.
+The market sits at 587, 10 Kamphaeng Phet 2 Rd, Chatuchak district, and it's built for public transit. The easiest route is the MRT (subway) to **Kamphaeng Phet station**, whose Exit 2 comes up inside the market itself. Alternatively, take the BTS Skytrain to **Mo Chit station** or the MRT to **Chatuchak Park station** and walk past the park to the gates on the market's eastern side.
 
 Avoid driving. Parking is scarce and the surrounding roads gridlock badly on market days. Taxis and ride-hailing apps (Grab) can drop you at the park's edge, but confirm with the driver which entrance, since the site spans multiple city blocks.
 
@@ -70,11 +67,11 @@ Avoid driving. Parking is scarce and the surrounding roads gridlock badly on mar
 
 Chatuchak is organized into loosely themed sections, and knowing a few numbers helps enormously:
 
-- **Sections 2–4**: plants, garden tools, and pottery, good for browsing even if you're not buying.
-- **Sections 5–6**: pets and pet supplies, including exotic species; ethically minded visitors may want to skip this zone.
-- **Sections 7, 24, 26**: art, handicrafts, and home décor. Look for hill-tribe textiles and hand-carved wood pieces.
+- **Sections 3–4**: plants and garden tools, good for browsing even if you're not buying.
+- **Sections 8, 9, 11 and 13**: pets and pet supplies, including exotic species; ethically minded visitors may want to skip these stalls.
+- **Sections 7 and 8**: art, handicrafts, and home décor. Look for hill-tribe textiles and hand-carved wood pieces.
 - **Section 10**: vintage clothing and denim, a favorite with resellers hunting for old Levi's.
-- **Sections 22–23**: books, antiques, and collectibles.
+- **Sections 1, 26 and 27**: books, antiques, and collectibles.
 - **Soi 8 and the market's food alleys**: this is where to eat, grilled skewers, boat noodles, mango sticky rice, and coconut ice cream served in the husk. Prices are typically a fraction of what you'd pay in a mall food court, though exact prices shift year to year, so treat any number as a rough guide.
 
 Bargaining is expected almost everywhere except food stalls. Start around 20–30% below the asking price and settle in the middle. Cash is still king in most stalls; card readers are more common now but far from universal, so carry Thai baht in small denominations.

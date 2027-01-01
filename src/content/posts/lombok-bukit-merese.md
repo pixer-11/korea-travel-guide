@@ -52,16 +52,16 @@ faq:
   - q: How do I get to Bukit Merese without a tour?
     a: Rent a scooter or hire a car/driver from Kuta Lombok. It's a 10-15 minute drive along Jl. Kuta Lombok. There's no public bus or train service to the site.
   - q: Is there an entrance fee?
-    a: You pay on site, so bring small rupiah notes. Parking at the base has official ITDC attendants and a machine that issues an entry card, and you hand the card back when you leave.
+    a: There is no entrance ticket and you pay only to park, so bring small rupiah notes. Parking at the base has official ITDC attendants and a machine that issues a parking card, and you hand the card back when you leave.
   - q: How long should I spend there?
     a: Most visitors spend 45-60 minutes total — enough for the short climb, taking in the view, and photos, especially if you're also visiting neighboring Tanjung Aan beach.
   - q: What's the best time to visit for photos?
     a: Sunset gives the most dramatic golden light over the bays but draws the biggest crowds; sunrise or mid-morning offers similar views with far fewer people.
   - q: What else is nearby?
-    a: Tanjung Aan beach sits right at the base of the hill for swimming and food stalls, and Kuta Lombok's cafés, surf spots, and Gerupuk's surf breaks are all a short drive away.
+    a: Tanjung Aan beach sits right at the base of the hill for swimming (its beach food stalls were cleared in July 2025), and Kuta Lombok's cafés, surf spots, and Gerupuk's surf breaks are all a short drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 galleryAddedOn: '2026-11-01'
 ---
 
@@ -93,4 +93,4 @@ Because Bukit Merese is genuinely one of the region's most-visited lookout point
 
 Keep your parking card to hand back when you leave, and bring small cash (rupiah) for motorbike rides and snacks from the warungs, since card payment isn't standard at this kind of open-air, informal setup. Wear closed shoes with grip. The grassy slope gets slippery and there's little shade, so a hat and water are worth carrying even for a short visit. If offered a motorbike ride up the ridge, agree on the price before setting off.
 
-The most common visitor mistake is treating this as a long stop: most people find 45–60 minutes is enough for the walk up, photos, and a slow walk down, after which the better use of time is heading to Tanjung Aan beach itself for swimming or a proper meal, since Merese has minimal facilities and no real shade for lingering.
+The most common visitor mistake is treating this as a long stop: most people find 45–60 minutes is enough for the walk up, photos, and a slow walk down, after which the better use of time is heading to Tanjung Aan beach itself for swimming, or back to Kuta Lombok for a proper meal, since Merese has minimal facilities and no real shade for lingering.

@@ -38,7 +38,7 @@ aiGenerated: true
 eventOrganizer:
   name: Multicolore
   url: https://www.multicolore.ca
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A dance floor at minus twenty
@@ -107,4 +107,4 @@ Nearby landmarks worth seeing on the way:
 - **Place Jacques-Cartier**, the square you walk down to reach the pier
 - **The Clock Tower** at the end of the Clock Tower Pier, just east along the waterfront
 
-The Old Port also runs an outdoor skating rink on the Bonsecours Basin in winter, a short walk from the festival grounds. Pairing an afternoon skate with a night at Igloofest makes a full winter day in the Old Port. After the music ends, a late plate of poutine is the classic way Montrealers warm up.
+Pairing an afternoon walk along the Old Port waterfront with a night at Igloofest makes a full winter day. Don't count on a skate, though: the Old Port's outdoor rink closed for good in 2025. After the music ends, a late plate of poutine is the classic way Montrealers warm up.

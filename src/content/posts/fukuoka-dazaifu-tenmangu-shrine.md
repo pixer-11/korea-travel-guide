@@ -71,7 +71,7 @@ faq:
   - q: How do I get to Dazaifu Tenmangu from Fukuoka city?
     a: Take the Nishitetsu Tenjin-Omuta Line from Nishitetsu Fukuoka (Tenjin) Station to Nishitetsu Futsukaichi, then change to the Nishitetsu Dazaifu Line for two stops to Dazaifu Station. It's about a 30-40 minute trip, followed by a flat 5-10 minute walk to the shrine.
   - q: How much time should I budget for a visit?
-    a: Plan 1.5-2 hours for the shrine grounds and approach street. Add an extra hour if you plan to visit the adjacent Kyushu National Museum, which is connected by a covered escalator walkway.
+    a: Plan 1.5-2 hours for the shrine grounds and approach street. Add an extra hour if you plan to visit the adjacent Kyushu National Museum, which is connected by a covered escalator walkway. The museum is closed on Mondays, or on the next day when Monday is a holiday.
   - q: When is the best time to see the plum blossoms?
     a: Late February to early March is peak plum blossom season, with the legendary Tobi-ume tree usually among the first to bloom. Cherry blossoms typically follow in late March or early April.
   - q: Is there an entrance fee?
@@ -80,7 +80,7 @@ faq:
     a: Try umegae-mochi, a grilled red-bean-filled mochi cake sold along the approach street and considered the local specialty. The street also has a notable Kengo Kuma-designed Starbucks worth a quick stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Dazaifu Tenmangu Matters
@@ -101,11 +101,11 @@ Walk through the approach street first. It's lined with shops selling *umegae-mo
 
 The Honden (main hall), rebuilt in 1591, sits beneath a famous camphor tree said to be over 1,000 years old. Look for the recumbent bronze ox statues scattered around the grounds. Touching the head of one of the oxen is popularly believed to boost wisdom, a fitting tradition at a shrine that draws so many students.
 
-Beyond the main hall, the shrine complex includes roughly 6,000 plum trees, plus cherry blossoms in spring, making the grounds worth a slow wander rather than a quick photo stop. The Kyushu National Museum sits just behind the shrine, connected by an escalator tunnel through the hillside. One of Japan's four national museums, it focuses on the history of cultural exchange between Japan and the Asian continent. Pair the two for a half-day outing.
+Beyond the main hall, the shrine complex includes roughly 6,000 plum trees, plus cherry blossoms in spring, making the grounds worth a slow wander rather than a quick photo stop. The Kyushu National Museum sits just behind the shrine, connected by an escalator tunnel through the hillside. One of Japan's four national museums, it focuses on the history of cultural exchange between Japan and the Asian continent. Pair the two for a half-day outing, but not on a Monday, when the museum is usually closed.
 
 ## Best Time to Visit
 
-Late February into early March is peak season, when the plum trees (particularly one legendary tree called *Tobi-ume*, said to have flown here from Kyoto to follow Michizane) bloom across the grounds. Cherry blossoms typically follow in late March/early April. Early January sees enormous crowds for New Year's *hatsumode* visits, and each July the shrine hosts a lantern festival (Tenjin Matsuri-adjacent events vary by year).
+Late February into early March is peak season, when the plum trees (particularly one legendary tree called *Tobi-ume*, said to have flown here from Kyoto to follow Michizane) bloom across the grounds. Cherry blossoms typically follow in late March/early April. Early January sees enormous crowds for New Year's *hatsumode* visits, and the shrine's main autumn festival, the Jinkoshiki, takes place in late September.
 
 For a quieter visit, aim for a weekday morning shortly after opening, before tour groups and school trips arrive. The gates close between 6:30pm in winter and 7:30pm in summer, and seasonal illumination events shift year to year, so check the shrine's official website before planning around a specific evening visit.
 

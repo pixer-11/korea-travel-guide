@@ -55,19 +55,19 @@ faq:
   - q: Is Itmad-ud-Daula worth visiting if I'm already seeing the Taj Mahal?
     a: Yes, it's the architectural precursor to the Taj, known for pioneering white marble construction and pietra dura inlay, and its smaller scale lets you study the stonework up close in a way the Taj's crowds rarely allow.
   - q: What else is nearby?
-    a: Chini ka Rauza and Mehtab Bagh are both a short ride further along the same eastern riverbank and pair well with Itmad-ud-Daula for a half-day itinerary away from the busier west-bank sites.
+    a: Chini ka Rauza, about 1 km north on the same bank, and Mehtab Bagh, also on this side of the Yamuna facing the Taj Mahal, pair well with Itmad-ud-Daula for a half-day itinerary away from the busier west-bank sites.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
-You come to Itmad-ud-Daula expecting a warm-up act for the Taj Mahal and leave realizing it's the more intimate, more finely worked building of the two. Built between 1622 and 1628 by Nur Jahan, wife of Emperor Jahangir, as a tomb for her father Mirza Ghiyas Beg (the courtier titled Itmad-ud-Daula, or "Pillar of the State") this was the first Mughal structure built entirely of white marble rather than red sandstone, and the first to use pietra dura, the inlay technique of semi-precious stone set into marble that would later reach its peak at the Taj.
+You come to Itmad-ud-Daula expecting a warm-up act for the Taj Mahal and leave realizing it's the more intimate, more finely worked building of the two. Built between 1622 and 1628 by Nur Jahan, wife of Emperor Jahangir, as a tomb for her father Mirza Ghiyas Beg (the courtier titled Itmad-ud-Daula, or "Pillar of the State") this was the first Mughal structure built entirely of white marble rather than red sandstone, and the first to make extensive use of pietra dura, the inlay technique of semi-precious stone set into marble that would later reach its peak at the Taj.
 
 Historians consider it the architectural bridge between the two eras, and once you're standing in front of its lattice-screened walls, that lineage is obvious.
 
 ## Why go
 
-The building is small enough to actually absorb rather than just photograph. Where the Taj overwhelms with scale, Itmad-ud-Daula rewards close-up looking: yellow, black, and grey stone flowers, wine cups, cypress trees, and geometric patterns pressed into marble so finely that some panels look like watercolor from ten feet away. The jali (pierced marble screens) throw shifting diamond-shaped shadows across the cenotaphs inside as the sun moves, and the four corner minaret-towers frame a garden layout that's a textbook charbagh, a Persian four-quadrant paradise garden split by water channels, echoing what you'll later see at the Taj across the river.
+The building is small enough to actually absorb rather than just photograph. Where the Taj overwhelms with scale, Itmad-ud-Daula rewards close-up looking: yellow, black, and grey stone flowers, wine cups, cypress trees, and geometric patterns pressed into marble so finely that some panels look like watercolor from ten feet away. The jali (pierced marble screens) throw shifting diamond-shaped shadows across the cenotaphs inside as the sun moves, and the tomb, with a tower at each of its four corners, sits in a garden that's a textbook charbagh, a Persian four-quadrant paradise garden split by water channels, echoing what you'll later see at the Taj across the river.
 
 ## Getting there
 
@@ -91,4 +91,4 @@ Buy your ticket at the counter or via the official online booking system rather 
 
 Since this site draws heavy tourist traffic, the single biggest local-savvy move is arriving right at opening rather than mid-morning, when tour buses coming from the Taj Mahal start funneling visitors across the river. Dress modestly and remove your shoes or wear the provided covers where marked. Keep your voice low near the cenotaph chamber and avoid touching the inlay panels. Oils from hands degrade the stone over centuries of repeated contact.
 
-Pair the visit with Chini ka Rauza or Mehtab Bagh, both a short ride further along the same riverbank, to make a fuller half-day loop on the quieter east side of the Yamuna.
+Pair the visit with Chini ka Rauza, about 1 km north, or Mehtab Bagh, opposite the Taj Mahal, to make a fuller half-day loop on the quieter east side of the Yamuna.

@@ -65,7 +65,7 @@ faq:
   - q: When is the quietest time to visit the Distillery District?
     a: On weekdays it's quietest from 10am to 11am, and on Thursday and Friday also from 8pm to 9pm. On Saturday it's calmest from 10am to 11am, and on Sunday at the 11am opening. Avoid weekends from 1pm to 9pm, when it's busiest.
   - q: How do I get to the Distillery District by transit?
-    a: Take the 504A King streetcar to Distillery Loop on Cherry Street, which is right next to the district. You can also walk about 15 minutes east from St. Lawrence Market.
+    a: Take the 504C King replacement bus to Distillery Loop at Front Street East and Cherry Street, next to the district. It stands in for the streetcar during the King Street West construction work. You can also walk about 15 minutes east from St. Lawrence Market.
   - q: How long should I spend there?
     a: Allow 1.5–3 hours to walk the lanes, browse the galleries and stop for a coffee. Plan longer if you're having dinner or seeing a Soulpepper show.
   - q: Is the Distillery Winter Village ticketed?
@@ -74,7 +74,7 @@ faq:
     a: St. Lawrence Market is about 15 minutes' walk west. Corktown Common park and the Canary District are just to the east.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Brick, iron and whisky ghosts
@@ -98,7 +98,7 @@ From mid-November into early January the lanes host the Distillery Winter Villag
 
 The district sits southeast of downtown, between Parliament and Cherry streets.
 
-- **Streetcar:** the 504A runs along King Street to Distillery Loop on Cherry Street, a minute's walk from the gates.
+- **Replacement bus:** during the King Street West construction work, the 504C King bus goes to Distillery Loop at Front Street East and Cherry Street, a minute's walk from the gates.
 - **On foot:** St. Lawrence Market is roughly 15 minutes west, so the two pair easily for a half-day. Union Station is about 25 minutes away.
 - **Bus:** the 121 stops on Mill and Front streets.
 - **Driving:** there are paid lots on and around the site. Prices are posted at the entrances, and they fill up early on weekends.

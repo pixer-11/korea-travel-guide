@@ -74,13 +74,13 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 7am and 9am, or weekends between 7am and 8am — right at opening, before weekend crowds build between 9am and 6pm.
   - q: How do I get to Tam-awan Village from central Baguio?
-    a: Taxi or Grab is easiest, about 15–20 minutes depending on traffic. There's no direct jeepney, so arrange a ride both ways, including the return trip since taxis rarely wait there.
+    a: Taxi or Grab is easiest, about 15–20 minutes depending on traffic. Jeepneys on the Quezon Hill–Tam-awan route also run there from town. If you come by taxi, arrange the return trip, since taxis rarely wait there.
   - q: What's nearby that I can combine with this visit?
-    a: BenCab Museum is a short drive further along the same road and pairs naturally with Tam-awan for a fuller day on Cordillera art and culture.
+    a: BenCab Museum is a short drive away on Asin Road in Tuba and pairs naturally with Tam-awan for a fuller day on Cordillera art and culture.
   - q: Is it open every day?
     a: Yes, Tam-awan Village is open daily from 7:00 AM to 8:00 PM.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -103,7 +103,7 @@ Give yourself 90 minutes to two hours. Longer if you catch a painting workshop, 
 
 ## Getting there
 
-Tam-awan Village sits on Long-Long Road in Barangay Tam-awan, about 15–20 minutes by taxi or Grab from central Baguio, depending on traffic climbing out of downtown. There's no direct jeepney route, so a taxi, Grab, or a tricycle arranged through your accommodation is the practical way in.
+Tam-awan Village sits on Long-Long Road in Pinsao Proper, about 15–20 minutes by taxi or Grab from central Baguio, depending on traffic climbing out of downtown. Jeepneys on the Quezon Hill–Tam-awan route run there from town, though a taxi, Grab, or a tricycle arranged through your accommodation is easier.
 
 Drivers know the name, just confirm "Tam-awan Village, Long-Long Road" since there are similarly named streets nearby. A return trip usually costs more than the ride in, since taxis rarely wait around up there for a fare back down.
 
@@ -127,4 +127,4 @@ Practical notes:
 - If a painting or weaving workshop is running that day, it's usually worth the extra time and small added cost
 - Don't rush through in 20 minutes, the huts reward slow walking, since captions and context are sparse and it helps to imagine how each one was actually used
 
-Pair the visit with nearby BenCab Museum, a short drive further along the same road, for a fuller sense of Cordillera art and history in one trip. Café Sabel is at the museum and opens Tuesday to Sunday.
+Pair the visit with nearby BenCab Museum, a short drive away on Asin Road in Tuba, for a fuller sense of Cordillera art and history in one trip. The museum and its Café Sabel open Tuesday to Sunday.

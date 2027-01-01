@@ -1,6 +1,6 @@
 ---
 title: 'Stanley Promenade: Travel Guide (4.3★)'
-description: Stanley Promenade is a tree-shaded waterfront boardwalk in Stanley, on Hong Kong's southern coast, lined with al fresco cafés, benches, and views across Stanley Bay to the old police station and Murray House. 4.3★ (749 reviews). What visitors say, hours, and tips.
+description: Stanley Promenade is a tree-shaded waterfront boardwalk in Stanley, on Hong Kong's southern coast, lined with al fresco cafés, benches, and views across Stanley Bay. 4.3★ (749 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Stanley
 category: attraction
@@ -57,7 +57,7 @@ place:
 tags:
   - stanley
   - top attraction
-quickAnswer: Stanley Promenade is a tree-shaded waterfront boardwalk in Stanley, on Hong Kong's southern coast, lined with al fresco cafés, benches, and views across Stanley Bay to the old police station and Murray House. It's open 24 hours and never feels overrun. Weekends are calmest from 7am to 8am and 3pm to 5pm, before evening crowds build. Give it 45 minutes to an hour, ideally paired with Stanley Market and Murray House just steps away.
+quickAnswer: Stanley Promenade is a tree-shaded waterfront boardwalk in Stanley, on Hong Kong's southern coast, lined with al fresco cafés, benches, and views across Stanley Bay. It's open 24 hours and never feels overrun. Weekends are calmest from 7am to 8am and 3pm to 5pm, before evening crowds build. Give it 45 minutes to an hour, ideally paired with Stanley Market and Murray House just steps away.
 faq:
   - q: How do I get to Stanley Promenade from Central Hong Kong?
     a: >-
@@ -86,7 +86,7 @@ faq:
       from Central or Causeway Bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -98,7 +98,7 @@ You come here not for a single big sight but for the whole scene: fishing boats 
 
 Stanley sits on the southern side of Hong Kong Island, away from the MTR network, so buses are the way in. From Central, bus 6, 6X, or 260 gets you there in 30–40 minutes depending on traffic.
 
-From Causeway Bay, a green minibus works well. Bus 73 runs from Cyberport to Stanley Village. Get off at the Stanley terminus and walk downhill toward the waterfront. You'll see the promenade within five minutes, past the market's narrow lanes.
+From Causeway Bay, green minibus 40 works well. Bus 73 runs from Cyberport to Stanley Village. Get off at the Stanley terminus and walk downhill toward the waterfront. You'll see the promenade within five minutes, past the market's narrow lanes.
 
 Taxis from Central take about 25 minutes without traffic, longer on weekends.
 
@@ -111,7 +111,7 @@ Walk the full stretch and you'll pass:
 - Al fresco cafés and bars with bay-facing seating
 - Public restrooms along the route (handy given how few are in the market itself)
 - Benches shaded by mature trees, good for a break with an ice cream or coffee
-- Views across the water toward the old Stanley Police Station
+- Views over the water of Stanley Bay
 
 At the far end, the promenade connects to Stanley Main Street and the market's covered stalls selling clothing, souvenirs, and paintings. Stanley Beach and Tin Hau Temple are also within a short walk if you want to extend the visit.
 

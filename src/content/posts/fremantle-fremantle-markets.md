@@ -62,7 +62,7 @@ faq:
     a: The South Terrace café strip starts at the door. Fremantle Prison is a short walk uphill. The Fishing Boat Harbour, Esplanade Park and the Round House are all within about 10–15 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A Victorian hall that still trades
@@ -81,7 +81,7 @@ What to look for:
 
 The easiest way from Perth is the train. The Fremantle line ends at Fremantle Station, and from there you walk south along Market Street onto South Terrace in about 10 minutes. The free Fremantle CAT bus also loops past the area, which helps if you are coming back from the harbour.
 
-Driving works, but Fremantle's weekend parking fills fast. Paid parking is spread across council car parks and street bays, with charges and limits posted on each meter. A ferry also runs between Perth's Barrack Street Jetty and Fremantle. Check Transperth for the current timetable before relying on it.
+Driving works, but Fremantle's weekend parking fills fast. Paid parking is spread across council car parks and street bays, with charges and limits posted on each meter. A ferry also runs between Perth's Barrack Street Jetty and Fremantle. Check the ferry operator's timetable before relying on it.
 
 ## Working the aisles
 

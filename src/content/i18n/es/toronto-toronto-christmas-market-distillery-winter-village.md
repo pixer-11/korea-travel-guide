@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: toronto-toronto-christmas-market-distillery-winter-village
-srcHash: 'a6df2080f93d'
+srcHash: 'b1e130489888'
 title: 'Mercado navideño de Toronto (Distillery Winter Village): fechas, entradas y recinto'
 description: Las fechas del Mercado navideño de Toronto (Distillery Winter Village) son del 12 de noviembre de 2026 al 3 de enero de 2027. El escenario es el Distillery District, un barrio victoriano de ladrillo y exclusivamente peatonal situado en 55 Mill Street.
-quickAnswer: Las fechas del Mercado navideño de Toronto (Distillery Winter Village) son del 12 de noviembre de 2026 al 3 de enero de 2027. Se instala en el Distillery District, el barrio victoriano de ladrillo de 55 Mill Street, cerrado al tráfico. Hay compras navideñas, puestos de comida y encendido del árbol. Para llegar en transporte público, lo más cómodo es el tranvía 504A King hasta Distillery Loop, que queda a pocos pasos de las calles del mercado.
+quickAnswer: Las fechas del Mercado navideño de Toronto (Distillery Winter Village) son del 12 de noviembre de 2026 al 3 de enero de 2027. Se instala en el Distillery District, el barrio victoriano de ladrillo de 55 Mill Street, cerrado al tráfico. Hay compras navideñas, puestos de comida y encendido del árbol. Para llegar en transporte público, lo más cómodo es el autobús de sustitución 504C King hasta Distillery Loop, que queda a pocos pasos de las calles del mercado.
 faq:
   - q: ¿Cuáles son las fechas del Distillery Winter Village 2026?
     a: Las fechas son del 12 de noviembre de 2026 al 3 de enero de 2027, en el Distillery District de Toronto. Hay compras navideñas, puestos de comida y encendido del árbol.
   - q: ¿Dónde está el Mercado navideño de Toronto y cómo se llega?
-    a: Se encuentra en el Distillery District, en 55 Mill Street, al este del centro. El tranvía 504A King tiene su última parada en Distillery Loop, en Cherry Street, a poca distancia a pie. Desde el St. Lawrence Market se llega caminando en unos 15 minutos.
+    a: Se encuentra en el Distillery District, en 55 Mill Street, al este del centro. El autobús 504C King, que sustituye al tranvía durante las obras, tiene su última parada en Distillery Loop, en Cherry Street, a poca distancia a pie. Desde el St. Lawrence Market se llega caminando en unos 15 minutos.
   - q: ¿Hace falta entrada?
     a: Del 14 al 31 de diciembre de 2026 hace falta entrada todos los días a partir de las 4 de la tarde, salvo el día de Navidad, cuando el Village permanece cerrado. Compre las entradas por internet con antelación, ya que no hay taquilla en el acceso al recinto. Los niños de 9 años o menos no necesitan entrada.
   - q: ¿Cuánto tiempo conviene dedicar al mercado?
@@ -28,8 +28,8 @@ Del 12 de noviembre de 2026 al 3 de enero de 2027, esas calles se transforman en
 
 El recinto está al este del centro, al sur de King Street y cerca del lago. Como no hay ninguna estación de metro a la puerta, la mayoría de los visitantes llega en tranvía o a pie.
 
-- **Tranvía:** la línea 504A King termina en Distillery Loop, en Cherry Street, a pocos minutos andando de las calles del mercado.
-- **Desde la estación King (línea 1):** puede tomar el 504A en dirección este hasta Distillery Loop o caminar unos 25 minutos hacia el sur y luego hacia el este.
+- **Autobús:** el 504C King, que sustituye al tranvía, termina en Distillery Loop, en Cherry Street, a pocos minutos andando de las calles del mercado.
+- **Desde la estación King (línea 1):** puede tomar el autobús 504C en dirección este hasta Distillery Loop o caminar unos 25 minutos hacia el sur y luego hacia el este.
 - **A pie desde el St. Lawrence Market:** son unos 15 minutos hacia el este por Front Street o por The Esplanade.
 - **En coche:** el aparcamiento en los alrededores es escaso y en diciembre se llena enseguida, por lo que mucha gente prefiere el transporte público.
 

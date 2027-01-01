@@ -74,31 +74,18 @@ quickAnswer: >-
   Line to Champ-de-Mars or Place-d'Armes and walk downhill to the water.
 faq:
   - q: When is the quietest time to visit the Vieux-Port de Montréal?
-    a: >-
-      Every day, 7am–9am is the calmest window. On weekdays, 10pm–11pm is quiet
-      too. Avoid weekends from 12pm–10pm, which is the busiest stretch.
+    a: Every day, 7am–9am is the calmest window. On weekdays, 10pm–11pm is quiet too. Avoid weekends from 12pm–10pm, which is the busiest stretch.
   - q: Which Metro station is closest to the Old Port?
-    a: >-
-      Champ-de-Mars (Orange Line) is best for the east end and the Clock Tower.
-      Place-d'Armes suits the central quays, and Square-Victoria–OACI is closest
-      to the western end. All three are a short walk downhill.
+    a: Champ-de-Mars (Orange Line) is best for the east end and the Clock Tower. Place-d'Armes suits the central quays, and Square-Victoria–OACI is closest to the western end. All three are a short walk downhill.
   - q: How long should I spend at the Old Port?
-    a: >-
-      Walking the roughly 2 km waterfront takes about 45 minutes. Allow a half
-      day if you're adding the Clock Tower, the Ferris wheel or the Science
-      Centre, and longer if you're pairing it with Old Montreal.
+    a: Walking the roughly 2 km waterfront takes about 45 minutes. Allow a half day if you're adding the Ferris wheel or the Science Centre, and longer if you're pairing it with Old Montreal.
   - q: Can you swim at Clock Tower Beach?
-    a: >-
-      No. Clock Tower Beach is an urban beach for lounging in the sand and under
-      the parasols. Swimming in the river isn't part of it.
+    a: No. Clock Tower Beach is an urban beach for lounging in the sand and under the parasols. Swimming in the river isn't part of it.
   - q: What is there to see near the Vieux-Port?
-    a: >-
-      Notre-Dame Basilica, Place Jacques-Cartier, Marché Bonsecours and the
-      Pointe-à-Callière museum are all within a few minutes' walk. The Lachine
-      Canal path starts at the port's western end.
+    a: Notre-Dame Basilica, Place Jacques-Cartier, Marché Bonsecours and the Pointe-à-Callière museum are all within a few minutes' walk. The Lachine Canal path starts at the port's western end.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Where the city meets the river
@@ -111,7 +98,7 @@ You walk it on wide paved promenades and grassy quays that stick out into the ri
 
 The simplest way to see the whole port is one straight walk. Start at the east end and drift west with the river on your left.
 
-- **Clock Tower (Tour de l'Horloge):** a white tower at the tip of Quai de l'Horloge, finished in 1922 as a memorial to sailors lost at sea. You can climb its narrow staircase for a view over the river and the Jacques Cartier Bridge.
+- **Clock Tower (Tour de l'Horloge):** a white tower at the tip of Quai de l'Horloge, finished in 1922 as a memorial to sailors lost at sea. You can admire it from outside, but it is not open to visitors.
 - **Clock Tower Beach:** an urban beach with sand and parasols facing the water. It's for lounging, not swimming.
 - **Quai Jacques-Cartier:** the busiest pier, with food stands and the seasonal river shuttles to Parc Jean-Drapeau and Longueuil.
 - **La Grande Roue de Montréal:** the large Ferris wheel by the water, with enclosed gondolas.
@@ -147,7 +134,7 @@ Montreal runs on a two-word greeting. Staff at the kiosks and patios will usuall
 
 This waterfront changes completely with the calendar. In summer it's at its fullest. The beach is set up, patios spill onto the quays, and river shuttles run. In summer the fireworks competition at La Ronde on Île Sainte-Hélène lights up the sky across the water, and the quays are a popular place to watch.
 
-Winter brings the outdoor skating rink and, in January, Igloofest, the open-air electronic music festival held on the quays. Dress for real cold, because the wind off the river bites harder than in the streets a block inland. Spring and autumn are quieter and often the most pleasant time to walk the full length.
+The Old Port's outdoor skating rink has closed for good, but winter still brings Igloofest, the open-air electronic music festival held on the quays from mid-January into early February. Dress for real cold, because the wind off the river bites harder than in the streets a block inland. Spring and autumn are quieter and often the most pleasant time to walk the full length.
 
 ## Getting there and what's next door
 

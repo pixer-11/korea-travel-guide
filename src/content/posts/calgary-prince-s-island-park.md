@@ -80,7 +80,7 @@ faq:
     a: "It's not a good idea. The Bow is cold and fast-flowing. Summer floaters on the river wear life jackets and use proper gear."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## An island you reach on foot
@@ -103,7 +103,7 @@ The island is small enough to loop in under an hour at an easy walk. Most of its
 - **The lagoon side** facing Eau Claire, calmer water lined with trees
 - **The main lawn and stage area**, where the big summer events set up
 - **Picnic spots** shaded by cottonwoods
-- **River Café**, the restaurant on the island, which you'll want to check ahead for its current hours and reservations
+- **River Café**, the restaurant on the island, which closes every January, so check its hours and reservations ahead
 
 The Bow River Pathway runs past both ends of the island. Head west along the south bank and you reach the red Peace Bridge, Santiago Calatrava's helix-shaped footbridge, in a few minutes. Cross it into Sunnyside, and Kensington's cafés and shops are a short walk further on.
 
@@ -128,7 +128,7 @@ The river looks inviting on a hot afternoon. Don't get in. The Bow is cold and f
 A few habits will make the day easier:
 
 - **Bring your picnic with you.** Grab food in Eau Claire or downtown first, then carry it across
-- **Keep dogs leashed.** Calgary's off-leash parks are signed, and this one is on-leash
+- **Keep dogs leashed.** Calgary's off-leash parks are signed, and this one is on-leash, with no dogs at all on Canada Day or Heritage Day
 - **Stay to the right on the pathway.** Cyclists move fast along the river, and they will ring a bell
 - **Watch for geese.** They graze the lawns, so look before you spread a blanket
 - **Pack layers.** Even in summer, evenings by the water cool off fast once the sun drops behind the towers

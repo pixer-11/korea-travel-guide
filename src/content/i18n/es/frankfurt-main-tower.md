@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-main-tower
-srcHash: 'b601aa2855dd'
+srcHash: '81d4de42e5b1'
 title: 'MAIN TOWER: guía de viaje de Fráncfort (4.6★)'
 description: 'Con sus 200 metros, el MAIN TOWER se alza en la Neue Mainzer Straße, en pleno distrito financiero de Fráncfort, y es el único rascacielos de la ciudad con un mirador público al aire libre en la azotea. Valoración de 4.6★ (7,571 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la Neue Mainzer Straße, en pleno distrito financiero de Fráncfort, se levanta el MAIN TOWER: un rascacielos de 200 metros y el único de la ciudad cuya azotea acoge un mirador público al aire libre. Abre a las 10am. En verano cierra a las 9pm, salvo los viernes y sábados, que cierra a las 11pm, y en invierno cierra dos horas antes. Si desea disfrutar de una visita tranquila y terminarla viendo cómo se encienden las luces de la ciudad, pruebe a subir un viernes de verano a partir de las 7pm.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay control de seguridad? ¿Qué conviene no llevar?
     a: Sí. A pie de calle hay un control similar al de los aeropuertos, con escáner de equipaje y arco detector. Deje las maletas grandes en el hotel o en las taquillas de la estación, y no lleve navajas ni objetos parecidos.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Calcule alrededor de una hora, contando el control de seguridad, el ascensor y una vuelta completa a la plataforma. Necesitará algo más si se detiene en el vestíbulo para ver la videoinstalación de Bill Viola y el mosaico de Stephan Huber.
+    a: La visita a la plataforma está fijada en 45 minutos, contados desde el control de seguridad. Para ver además en el vestíbulo la videoinstalación de Bill Viola y el mosaico de Stephan Huber, vaya de lunes a viernes entre las 8am y las 8pm.
 ---
 
 ## Una azotea que se pisa, a 198 metros de altura
@@ -40,7 +40,7 @@ La visita no empieza arriba, sino a pie de calle. Como se trata de una torre de 
 
 Lo mejor es ir ligero de carga. Las maletas grandes y los bultos voluminosos pueden dar problemas, así que deje el equipaje en el hotel o en las taquillas de la estación central (Hauptbahnhof). Las navajas y objetos similares, mejor no llevarlos.
 
-Antes de dirigirse a los ascensores, dedique un momento al vestíbulo. Allí se exponen de forma permanente dos obras de arte: la videoinstalación *The World of Appearances*, de Bill Viola, y un gran mosaico de Stephan Huber. La mayoría de la gente pasa de largo sin verlas.
+Si va un día laborable entre las 8am y las 8pm, dedique un momento al vestíbulo antes de dirigirse a los ascensores. Allí se exponen de forma permanente dos obras de arte: la videoinstalación *The World of Appearances*, de Bill Viola, y un gran mosaico de Stephan Huber. La mayoría de la gente pasa de largo sin verlas.
 
 El ascensor es rapidísimo: recorre el hueco en bastante menos de un minuto, y los oídos lo notan. Le dejará cerca de la cima, desde donde un breve tramo de escaleras conduce a la plataforma.
 
@@ -50,7 +50,7 @@ La plataforma rodea toda la azotea, de modo que puede recorrerla mirando en toda
 
 Qué buscar:
 
-- **La Commerzbank Tower**, justo al noreste. Durante años fue el edificio más alto de la Unión Europea y destaca por su planta triangular y sus jardines colgantes superpuestos.
+- **La Commerzbank Tower**, justo al sureste. Durante años fue el edificio más alto de la Unión Europea y destaca por su planta triangular y sus jardines colgantes superpuestos.
 - **La Messeturm**, al oeste, junto al recinto ferial: una torre esbelta como un lápiz, rematada por una pirámide.
 - **El Banco Central Europeo**, al este, a orillas del río: dos torres de cristal retorcidas en el barrio de Ostend.
 - **El Kaiserdom** (catedral de San Bartolomé) y el casco antiguo del **Römer**, con sus tejados rojos, diminutos a los pies de los rascacielos.
@@ -61,7 +61,7 @@ Cuando empeora el tiempo, el mirador cierra. Por seguridad, las tormentas, el hi
 
 ## La hora de la visita: mejor tarde que temprano
 
-El horario se presta a una visita al atardecer. La torre abre todos los días a las 10am. En verano cierra a las 9pm de domingo a jueves y a las 11pm los viernes y sábados. En invierno cierra dos horas antes, a las 7pm y a las 9pm, respectivamente.
+El horario se presta a una visita al atardecer. La torre abre a las 10am todos los días salvo el 24 de diciembre, cuando está cerrada. El 31 de diciembre cierra a las 4pm. En verano cierra a las 9pm de domingo a jueves y a las 11pm los viernes y sábados. En invierno cierra dos horas antes, a las 7pm y a las 9pm, respectivamente.
 
 Los datos de afluencia apuntan en la misma dirección. En verano, de lunes a jueves, las 7pm son una buena hora para llegar con tranquilidad, dos horas antes del cierre. Los viernes de verano, la franja tranquila va de 7pm a 10pm, mientras se van encendiendo a su alrededor las luces del distrito financiero. En invierno, el viernes es el único día entre semana en que el mirador sigue abierto después de las 7pm.
 
@@ -79,7 +79,7 @@ Es uno de los lugares de Fráncfort con más reseñas, y el cuello de botella no
 - **Lleve una prenda de abrigo y sujétese el sombrero.** En la azotea hace bastante más frío y viento que a pie de calle, incluso en verano.
 - **Fotografíe por los huecos, no a través de los barrotes.** En algunos tramos la barandilla tiene una malla fina; acérquese y oriente el objetivo hacia las aberturas para obtener imágenes limpias del perfil urbano.
 
-Dos plantas por debajo del mirador, en la planta 53, se encuentra el Main Tower Restaurant & Lounge, un negocio independiente. Funciona con reserva y sus comensales acceden por la misma entrada con control de seguridad. Si prefiere tomar una copa con vistas en lugar de al aire libre, resérvela con antelación en vez de confiar en encontrar mesa al llegar.
+Dos plantas por debajo del mirador, en la planta 53, se encuentra el Main Tower Restaurant & Lounge, un negocio independiente. Cierra los domingos y los lunes. Se recomienda reservar, y sus comensales acceden por la misma entrada con control de seguridad. Si prefiere tomar una copa con vistas en lugar de al aire libre, resérvela con antelación en vez de confiar en encontrar mesa al llegar.
 
 ## Por los alrededores, después de la visita
 

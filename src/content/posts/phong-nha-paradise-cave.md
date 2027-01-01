@@ -59,7 +59,7 @@ faq:
     a: Only the first kilometer of the cave's roughly 31km length is open to general visitors via the boardwalk. Going further requires booking a separate adventure caving tour in advance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 Most people expect a dark tunnel. What they get is a cathedral: a single passage that climbs to 72 meters high, lit just enough to show stalactites the size of church organs hanging over a wooden boardwalk. Paradise Cave earned its name for a reason, and even visitors who've done a dozen caves elsewhere in Southeast Asia tend to go quiet for the first few minutes here.
@@ -68,7 +68,7 @@ Most people expect a dark tunnel. What they get is a cathedral: a single passage
 
 The cave sits at Km 16 on the western branch of the Ho Chi Minh Road, about a 40-minute drive from Phong Nha town. Most visitors arrange a taxi, motorbike, or a seat on a tour van, since there's no public bus running directly to the entrance.
 
-From the parking area, you can walk or take an electric cart for the first 1.6km, followed by a 500m uphill walk to the cave mouth and the 524 steps down into the cave itself.
+From the parking area, you can walk or take an electric cart for the first 1.6km, followed by a 500m uphill walk (or a staircase of more than 500 steps) to the cave mouth. Inside, you walk on wooden stairs and boardwalk.
 
 - Gates open 7:00 AM, last entry 4:30 PM daily
 - Budget 2.5 to 3 hours total, including the walk in and out
@@ -96,7 +96,7 @@ The walkway is one-directional in the narrower sections, so a large group ahead 
 
 Paradise Cave is usually paired with Phong Nha Cave itself, which you reach by boat along the Son River, or with the Dark Cave (Hang Toi), known for its mud bath and zipline. Doing both in one day is common but rushed; splitting them across two days lets you actually rest between.
 
-Botanic Garden and the Duck Stream trail sit closer to Phong Nha town and make an easy half-day if you want something less strenuous than steps and boardwalks.
+The Botanic Garden and the Mooc Spring eco-tourism site sit closer to Phong Nha town and make an easy half-day if you want something less strenuous than steps and boardwalks.
 
 ## What to bring and what to skip
 

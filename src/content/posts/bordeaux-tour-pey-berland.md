@@ -60,7 +60,7 @@ faq:
     a: Bordeaux Cathedral (Cathédrale Saint-André) is right across the square, and it's a short walk to the Grand Théâtre, Place Gambetta, and the shopping street Rue Sainte-Catherine.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why this tower, and why alone
@@ -97,4 +97,4 @@ Book before you come. The tower only lets in visitors with a timed e-ticket rese
 
 Wear shoes you can grip stone stairs in and skip the heavy bag; storage at the base is minimal.
 
-Because entry is often capped to manage the narrow spiral, staff may ask you to wait for the next group, treat this as a chance to look around Place Pey Berland itself, with its café tables and view of the cathedral's carved west portal. Don't rush the descent either: the steps are uneven and slick after rain, so let faster visitors pass at the wider landings rather than everyone jostling on the spiral itself.
+Because entry is often capped to manage the narrow spiral, staff may ask you to wait for the next group, treat this as a chance to look around Place Pey Berland itself, with its café tables and view of the cathedral. Don't rush the descent either: the steps are uneven and slick after rain, so let faster visitors pass at the wider landings rather than everyone jostling on the spiral itself.

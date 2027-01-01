@@ -55,7 +55,7 @@ quickAnswer: >-
   tables, and a queue that moves quicker than it looks.
 faq:
   - q: How do I get to Kam's Roast Goose?
-    a: It's on Hennessy Road in Wan Chai, about a 5-minute walk from Wan Chai MTR Station (Island Line), Exit A3. It's also walkable from Causeway Bay.
+    a: It's on Hennessy Road in Wan Chai, about a 5-minute walk from Wan Chai MTR Station (Island Line). It's also walkable from Causeway Bay.
   - q: What's the best thing to order?
     a: The roast goose is the signature dish, sold by portion (quarter, half, or whole). For a solo meal, order the roast goose noodles or rice; the char siu (BBQ pork) is also excellent.
   - q: When is it quietest?
@@ -66,7 +66,7 @@ faq:
     a: Kam's operates on a walk-in, queue-based system typical of Cantonese roast shops. Turnover is fast, so even a visible line usually moves quickly.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2027-01-02'
 ---
 
 ## Why this goose has a following
@@ -94,7 +94,7 @@ Don't expect a leisurely, lingering meal. Locals and tourists alike treat this a
 
 ## Getting there
 
-Kam's Roast Goose sits at 226 Hennessy Road in Wan Chai, an easy walk from Wan Chai MTR Station (Island Line). Take Exit A3 and it's a few minutes on foot along Hennessy Road. It's also walkable from Causeway Bay if you're combining it with shopping there.
+Kam's Roast Goose sits at 226 Hennessy Road in Wan Chai, an easy walk from Wan Chai MTR Station (Island Line). From the station it's a few minutes on foot along Hennessy Road, in the direction of Causeway Bay. It's also walkable from Causeway Bay if you're combining it with shopping there.
 
 The restaurant is open daily from 11:30am to 9:30pm, with no midday closure, so you don't need to time a break between lunch and dinner service.
 

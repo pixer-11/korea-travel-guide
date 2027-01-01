@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: chicago-garfield-park-conservatory
-srcHash: 'c6676fe01cf6'
+srcHash: 'a7b3ff871496'
 title: 'Garfield Park Conservatory: Guía de viaje de Chicago (4.8★)'
 description: 'El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. 4.8★ (10,787 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. Permanece cerrado los martes y abre de 10am a 8pm los miércoles y de 10am a 5pm de jueves a lunes. Los fines de semana entre las 10am y las 5pm son cuando más gente se concentra, así que una visita entre semana o un miércoles por la tarde después de las 4pm es la mejor opción para disfrutar de las salas con tranquilidad.
 faq:
   - q: ¿La entrada al Garfield Park Conservatory es gratuita?
-    a: Sí, la entrada es gratuita y se sostiene con donaciones. Hay una caja de donación sugerida cerca de la entrada, pero no se requiere ningún boleto.
+    a: Sí, la entrada es gratuita y se sostiene con donaciones. Hay una caja de donación sugerida cerca de la entrada. El Park District indica que hay entrada por franjas horarias, así que compruebe antes de ir si necesita reservar una hora.
   - q: ¿Cuál es el horario de apertura?
     a: Permanece cerrado los martes. Los miércoles abre hasta más tarde, de 10am a 8pm. De jueves a lunes funciona de 10am a 5pm.
   - q: ¿Cuál es el mejor momento para visitarlo sin aglomeraciones?
@@ -51,7 +51,7 @@ También se puede ir en coche: hay un estacionamiento propio en el lugar, y apar
 
 ## Recorrerlo como un habitual
 
-La entrada lleva mucho tiempo siendo gratuita, sostenida por donaciones y no por taquilla, así que no hay fila para comprar nada ni franjas horarias que reservar de antemano. Se entra sin más, y junto a la entrada hay una caja de donación sugerida para quien desee colaborar.
+La entrada lleva mucho tiempo siendo gratuita, sostenida por donaciones y no por taquilla, así que no hay fila para comprar nada. Consulte la web del Park District para saber si necesita reservar una franja horaria de entrada. Junto a la entrada hay una caja de donación sugerida para quien desee colaborar.
 
 Está permitido fotografiar en todas las salas, trípodes incluidos en las zonas más tranquilas, razón por la cual es habitual ver pequeñas sesiones de fotos montadas en la Fern Room las mañanas entre semana. Los cochecitos y las sillas de ruedas circulan sin problema por los caminos principales, aunque el sendero hundido de la Fern Room se estrecha en un par de puntos.
 

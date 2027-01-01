@@ -1,8 +1,6 @@
 ---
 title: 'Roast8ry: Bangkok Travel Guide'
-description: >-
-  Roast8ry Bangkok in Bangkok, Thailand — a new/trending spot: what it is, where
-  it is, and how to visit.
+description: 'Roast8ry Bangkok, the Chiang Mai coffee brand''s branch on Anuwong Road: what it is, where it is, and how to visit.'
 country: Thailand
 region: Bangkok
 category: trendy
@@ -10,23 +8,16 @@ pubDate: '2026-08-19'
 tags:
   - bangkok
   - new & trending
-quickAnswer: >-
-  Roast8ry Bangkok is the first Bangkok outpost of the acclaimed Chiang Mai
-  specialty-coffee brand founded by 2017 World Latte Art Champion Arnon
-  Thitiprasert, tucked into the old shophouse streets near Song Wat in
-  Chinatown. Go for competition-grade espresso and pour-over, and expect latte
-  art sharp enough to photograph before you drink it. Confirm current hours
-  before heading over, as new openings shift their schedules often in the first
-  months.
+quickAnswer: Roast8ry Bangkok is the first Bangkok outpost of the acclaimed Chiang Mai specialty-coffee brand founded by 2017 World Latte Art Champion Arnon Thitiprasert, on Anuwong Road near Song Wat in Chinatown. Go for competition-grade espresso and pour-over, and expect latte art sharp enough to photograph before you drink it.
 faq:
   - q: How do I get to Roast8ry Bangkok?
-    a: Take the Chao Phraya Express boat to Ratchawong Pier and walk in, or take the MRT to Hua Lamphong and walk about 10–15 minutes toward Song Wat Road. Grab is a reliable backup option.
+    a: Take the Chao Phraya Express boat to Ratchawong Pier and walk in, or take the MRT to Wat Mangkon, use Exit 1 and walk toward the river; Song Wat is around 10 minutes away. Grab is a reliable backup option.
   - q: What is Roast8ry known for?
     a: It's the Bangkok branch of a celebrated Chiang Mai specialty coffee brand founded by Arnon Thitiprasert, the 2017 World Latte Art Champion, known for competition-grade espresso, filter coffee, and precise latte art.
   - q: When is the best time to visit?
     a: Weekday mornings tend to be calmer. Weekend afternoons get busy as Chinatown fills with visitors heading toward Yaowarat, so avoid that window if you want counter space.
   - q: Should I check hours before going?
-    a: Yes. As the branch has only recently opened, its hours and any reservation policy may still be settling in. Check Roast8ry's official social media on the day you plan to visit.
+    a: Yes. It opens daily, but published closing times differ, so check Roast8ry's official social media before a late visit.
   - q: What else is nearby?
     a: Song Wat Road itself is worth a walk for its shophouse cafés and river glimpses, and Yaowarat's night food stalls are a short walk away for later in the evening.
 aiGenerated: true
@@ -42,27 +33,17 @@ heroImage:
 place:
   id: ChIJO1ryWQCZ4jARGn3i_r2EWIE
   name: Roast8ry BKK
-  address: >-
-    25, 1 Anuwong Rd, Khwaeng Chakkrawat, Khet Samphanthawong, Krung Thep Maha
-    Nakhon 10100, Thailand
+  address: 25, 1 Anuwong Rd, Khwaeng Chakkrawat, Khet Samphanthawong, Krung Thep Maha Nakhon 10100, Thailand
   rating: 4.8
   userRatingsTotal: 138
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9320345380403182874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9320345380403182874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.7401804
   lng: 100.50445219999999
   priceLevel: 1
   phone: +66 95 447 4638
-  openingHours:
-    - 'Monday: 9:00 AM – 5:30 PM'
-    - 'Tuesday: 9:00 AM – 5:30 PM'
-    - 'Wednesday: 9:00 AM – 5:30 PM'
-    - 'Thursday: 9:00 AM – 5:30 PM'
-    - 'Friday: 9:00 AM – 5:30 PM'
-    - 'Saturday: 9:00 AM – 5:30 PM'
-    - 'Sunday: 9:00 AM – 5:30 PM'
-updatedDate: '2026-12-27'
+  hoursOmitted: Published closing times differ, check before a late visit
+updatedDate: '2027-01-02'
 ---
 
 ## Why Roast8ry is worth the detour
@@ -75,7 +56,7 @@ Roast8ry made its name in Chiang Mai as one of Thailand's most decorated special
 
 Song Wat is the riverside strip running parallel to Yaowarat, Chinatown's main drag, threading between century-old shophouses and the Chao Phraya.
 
-The easiest approach is by boat: take the Chao Phraya Express to Ratchawong Pier and walk in from there. Alternatively, ride the MRT to Hua Lamphong station and walk roughly 10–15 minutes through the old town toward the river.
+The easiest approach is by boat: take the Chao Phraya Express to Ratchawong Pier and walk in from there. Alternatively, ride the MRT to Wat Mangkon station, leave by Exit 1, cross Yaowarat and walk toward the river; allow around 10 minutes to reach Song Wat.
 
 Grab (Thailand's ride-hailing app) is a reliable backup if you'd rather skip navigating the sois on foot, especially in the midday heat.
 
@@ -89,22 +70,20 @@ Expect the brand's signature strengths on display:
 - Latte art precise enough that regulars photograph the cup before the first sip
 - A roastery lineage from Chiang Mai, meaning beans sourced and roasted with the same standards that built the original location's reputation
 
-The space itself trades on the neighborhood's texture, exposed brick, old shutters, and narrow shophouse proportions reworked into a bright, functional bar, rather than a generic minimalist café interior.
+The space keeps the building's original concrete and adds stainless steel, wood and mirrors, over two floors with the coffee bar at the center.
 
 ## When to go
 
 Song Wat's shophouse cafés tend to fill up on weekend afternoons when Chinatown itself gets crowded with visitors heading to Yaowarat for the evening food stalls. Weekday mornings are your best bet for a calmer counter and a seat.
-
-Because this is a newly opened branch, opening hours and any reservation policy may still be settling in. Check Roast8ry's official social channels the same day you plan to visit, rather than relying on hours printed elsewhere.
 
 ## How to visit like a local
 
 Bangkok's specialty coffee scene runs on a mix of walk-in casualness and quiet respect for the barista's craft. This isn't a grab-and-go counter. It's a place to slow down.
 
 - **Ordering:** Ask what's currently being poured as filter coffee. Speciality cafés like this rotate single-origin beans, and the counter staff usually welcome questions about origin and roast.
-- **Payment:** Thai cafés increasingly accept PromptPay QR and cards alongside cash, but carrying some baht is still sensible insurance at a newer location.
+- **Payment:** Thai cafés increasingly accept PromptPay QR and cards alongside cash, but carrying some baht is still sensible insurance.
 - **Timing:** Come before the late-morning wave if you want counter space to actually watch the latte art poured rather than just receive it.
-- **Etiquette:** Keep an eye on your table if it's busy. Shophouse cafés have tight seating, and turnover is expected during peak hours.
+- **Etiquette:** There are seats on two floors, but don't linger long over an empty cup when it's busy.
 - **The mistake to avoid:** Treating this as a quick coffee stop before Yaowarat's night market. Roast8ry rewards sitting with the drink, not rushing it. The whole point is tasting what a world champion's technique actually does to a cup.
 
 Pair the visit with a wander down Song Wat itself. The street's mix of coffee bars, old trading houses, and river glimpses makes for one of Chinatown's most rewarding short walks, especially in the hour before sunset when the light hits the shophouse facades directly.

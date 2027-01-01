@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-the-island-bangkok-top-rated-thai-restaurant-bar
-srcHash: '2e12ace9bd37'
+srcHash: '254def26bd00'
 title: 'The Island Bangkok, el restaurante y bar tailandés mejor valorado: dónde comer'
 description: The Island Bangkok es un restaurante y bar tailandés con 4.9★ (14,684 reseñas), ubicado en Soi Samsen 4, en Banglamphu, a poca distancia a pie de Khao San Road y del río.
 quickAnswer: The Island Bangkok es un restaurante y bar tailandés muy bien valorado, ubicado en Soi Samsen 4, en la zona de Banglamphu/Phra Nakhon, a poca distancia a pie de Khao San Road y del río. Ve para disfrutar de un ambiente relajado tipo jardín, con platos tailandeses clásicos y cócteles, y reserva entre 1.5 y 2 horas para una comida completa. Reserva con antelación o llega temprano las noches de fin de semana, ya que es un favorito tanto de locales como de turistas, con una enorme cantidad de reseñas (más de 14,600 valoraciones y 4.9 estrellas).
@@ -52,4 +52,4 @@ La temporada fresca de Bangkok, de noviembre a febrero, hace que las mesas al ai
 
 Calcula entre 1.5 y 2 horas para una cena formal, más tiempo si planeas quedarte a tomar algo. Como se trata de una dirección dentro de un soi sin acceso cercano a trenes, planifica el transporte de ida y vuelta: la disponibilidad de Grab puede reducirse por la noche en los sois más pequeños, así que conviene reservar el viaje de regreso antes de terminar el postre.
 
-Como en la mayoría de los restaurantes en Tailandia, confirma directamente con el local los horarios de apertura vigentes y cualquier cargo por servicio o precio de menú fijo, ya que estos detalles cambian con más frecuencia que la comida.
+La web del propio restaurante indica un horario diario de 8 am a 2 am. Confírmalo, junto con cualquier cargo por servicio, directamente con el local, ya que estos detalles cambian con más frecuencia que la comida.

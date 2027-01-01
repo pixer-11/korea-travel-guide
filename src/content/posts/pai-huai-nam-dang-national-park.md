@@ -65,7 +65,7 @@ faq:
     a: The park includes natural hot spring pools and forest waterfalls away from the main viewpoint road, better suited to a slower half-day visit if you're not only chasing sunrise.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 Most people who make it to Huai Nam Dang National Park are chasing one thing: the sea of clouds that pools in the valleys below Doi Kew Lom at first light. This isn't a single roadside waterfall or a fenced viewpoint you tick off in ten minutes. It's a sprawling protected area straddling the Pai and Mae Taeng districts, with pine-covered ridgelines, hot springs, and a network of trails that reward people willing to get up before dawn.
@@ -84,7 +84,7 @@ That narrow window is why the parking area near the viewpoint fills with cars an
 
 ## Hot springs and waterfalls beyond the viewpoint
 
-Huai Nam Dang's name (literally "red-fire stream") points to its geothermal activity, and the park includes hot spring areas separate from the main viewpoint road. These are quieter, less developed than commercial hot spring resorts elsewhere in the region, with natural pools fed by mineral-rich water.
+Huai Nam Dang takes its name from a four-level waterfall in the park, and the park also includes hot spring areas separate from the main viewpoint road. These are quieter, less developed than commercial hot spring resorts elsewhere in the region, with natural pools fed by mineral-rich water.
 
 Scattered waterfalls in the forested sections make for a slower, half-day add-on if you're not just doing the sunrise run. Trails between features aren't always clearly signed in English, so a local map or a guide familiar with the park helps if you plan to explore beyond the viewpoint.
 
