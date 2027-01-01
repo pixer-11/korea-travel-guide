@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-christmas-in-alsace
-srcHash: '31b539473dba'
+srcHash: '248642d4e388'
 title: Navidad en Alsacia
 description: Las fechas de 2026 del Mercado de Navidad de Estrasburgo (Marché de Noël) van del 27 de noviembre al 24 de diciembre. Se reparte en ocho mercados del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia.
 quickAnswer: Las fechas de 2026 del Mercado de Navidad de Estrasburgo (Marché de Noël) van del 27 de noviembre al 24 de diciembre. Se reparte en ocho mercados del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia. Recorrerlo entero lleva un día, las luces se encienden al caer la tarde y los hoteles se llenan con mucha antelación, porque es uno de los mercados navideños más antiguos y concurridos de Europa. La tienda "Christmas in Alsace", en 10 Rue des Dentelles, cerca de la catedral, es una buena parada durante todo el año para adornos y regalos alsacianos si visitas la ciudad fuera de la temporada del mercado.
@@ -46,7 +46,7 @@ El kougelhopf, el pastel en forma de corona típico de la región, aparece tanto
 
 ## Cuándo ir y consejos prácticos
 
-Las tardes y noches de días de semana son notablemente más tranquilas que los fines de semana, cuando llegan excursionistas de un día desde Alemania y más allá. Las luces suelen encenderse al atardecer (aproximadamente entre las 17:00 y las 18:00 en diciembre), así que planear la llegada para última hora de la tarde permite ver las plazas tanto de día como de noche en una sola visita.
+Las tardes y noches de días de semana son notablemente más tranquilas que los fines de semana, cuando llegan excursionistas de un día desde Alemania y más allá. Las luces suelen encenderse al atardecer (a mediados de diciembre el sol se pone hacia las 16:35), así que planear la llegada para última hora de la tarde permite ver las plazas tanto de día como de noche en una sola visita.
 
 El clima de diciembre es frío y a menudo húmedo: las capas de ropa y el calzado impermeable importan más que cualquier accesorio puntual. La Nochebuena es el último día del mercado. En 2026, los puestos cierran definitivamente el 24 de diciembre a las 18:00 y no abren ni el 25 ni en Año Nuevo. El árbol de Place Kléber sigue encendido hasta el 3 de enero y las luces de las calles, hasta el 6, así que quien llegue más tarde aún podrá disfrutar de la decoración, aunque no de los puestos.
 

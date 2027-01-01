@@ -59,23 +59,23 @@ faq:
     a: Yes, it's open daily from 9am to 6pm, including Saturday and Sunday. Confirm before you go if you plan to arrive after 4:30pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-This isn't a crowded, roped-off museum experience. It's a calm, well-curated walk through Panay's deep past, and you'll likely share the galleries with only a handful of other visitors.
+This isn't a crowded, roped-off museum experience. It's a calm, well-curated walk through the heritage of Western Visayas, and you'll likely share the galleries with only a handful of other visitors.
 
 The building itself is worth the visit. It's the restored American-colonial-era Iloilo Provincial Jail, with high ceilings, tall windows and wide wooden staircases that creak underfoot. Light pours in through the upper windows onto polished floors, and the whole place has the unhurried hush of a provincial reading room rather than a big-city institution.
 
 ## What's inside
 
-The collection moves chronologically, and it's more substantial than the modest building suggests.
+Permanent exhibitions include one on weaving and one on geology.
 
-- Ground floor: archaeological finds from Panay, including centuries-old burial jars, gold ornaments, and trade ceramics pulled from local sites
-- Upper floor: exhibits on Iloilo's role in the Philippine Revolution and the Visayan textile and maritime trades
-- Rotating gallery space for temporary shows on regional art and culture
+- **Habol Panay**: the textiles of Western Visayas, including hablon, piña-seda, silk, embroidery and bobbin lace
+- **Geology and Paleontology**: the geological history of Western Visayas, with tooth fossils of elephants and stegodons
+- Also on show: stone sculptures of Panay, the original statue of former President Manuel A. Roxas and gemstones from Antique
 
-Look closely at the burial jars and gold pieces. Many of them came from Panay itself, so you're looking at objects tied directly to the ground under the city. Labels are in English and Filipino, detailed enough to read slowly without needing a guide.
+Look closely at the weaving exhibition, which has a section on the raw materials used to make the cloth. Labels are in English and Filipino, detailed enough to read slowly without needing a guide.
 
 ## Getting there
 
@@ -98,8 +98,8 @@ Treat it the way Ilonggos treat their smaller heritage sites, as a quiet detour,
 - **Cost**: Check current admission details before you go; bring a valid ID in case sign-in is required at the door.
 - **Timing**: Arrive right at 9am on a weekday. You'll likely have the ground floor to yourself for the first half hour.
 - **Etiquette**: Photography is generally allowed without flash, but ask staff before taking photos in any temporary exhibition, as rules vary by show.
-- **Pace yourself**: Start upstairs with the revolution-era exhibits, then work down to archaeology. Most visitors do it in reverse and rush the good stuff at the end.
-- **Talk to the staff**: With visitor numbers low, the attendants often have time to point out pieces excavated nearby that don't get much signage.
+- **Pace yourself**: Leave time for both the weaving and the geology exhibitions.
+- **Talk to the staff**: With visitor numbers low, the attendants often have time to point out pieces that don't get much signage.
 
 The mistake most tourists make is folding this into a rushed loop with Molo Church and Jaro Cathedral and giving it fifteen minutes. Give it the full hour-plus it deserves. You're one of relatively few visitors on any given day, and the galleries reward slow, unhurried reading rather than a quick pass-through.
 

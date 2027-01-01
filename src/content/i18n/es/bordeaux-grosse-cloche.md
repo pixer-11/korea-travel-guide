@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bordeaux-grosse-cloche
-srcHash: 'afeef0f45de3'
+srcHash: '3e91409c13b6'
 title: 'Grosse Cloche: guía de viaje de Burdeos (4,6★)'
 description: 'La Grosse Cloche se alza sobre la Rue Saint-James, en Burdeos, como una puerta de dos torreones que atraviesa la calle y alberga en su interior una campana de 7,75 toneladas. 4,6★ (6.641 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Grosse Cloche se alza sobre la Rue Saint-James, en Burdeos, como una puerta de dos torreones que atraviesa la calle y alberga en su interior una campana de 7,75 toneladas. Es un monumento muy visitado, pero el acceso al interior está muy limitado: solo los lunes por la tarde y los sábados por la mañana, en breves franjas de 30 minutos. Conviene comprobar los horarios exactos antes de planear la visita, ya que el resto de la semana las puertas permanecen cerradas.'
@@ -18,7 +18,7 @@ faq:
     a: La campana de 7,75 toneladas suena al mediodía del primer domingo de cada mes y en ocasiones especiales. El toque de la campana no forma parte de la visita habitual.
 ---
 
-La Grosse Cloche es una puerta fortificada, no una torre de iglesia, aunque la campana que alberga lleve a muchos a pensar lo contrario. Se levanta sobre la Rue Saint-James apoyada en dos torreones redondos con tejados de pizarra en punta, único vestigio que queda de la muralla medieval de Burdeos. Coches y peatones pasan directamente bajo su arco, y así es como la mayoría de los visitantes la descubren por primera vez, alzando la vista desde la calle.
+La Grosse Cloche es una puerta fortificada, no una torre de iglesia, aunque la campana que alberga lleve a muchos a pensar lo contrario. Se levanta sobre la Rue Saint-James apoyada en dos torreones redondos con tejados de pizarra en punta, uno de los pocos monumentos civiles, junto con la Porte Cailhau, que Burdeos conserva de la Edad Media. Coches y peatones pasan directamente bajo su arco, y así es como la mayoría de los visitantes la descubren por primera vez, alzando la vista desde la calle.
 
 La campana está colgada en el campanario, justo encima de lo que antaño fue una celda para prisioneros jóvenes. Suena al mediodía del primer domingo de cada mes y en ocasiones especiales, así que no conviene esperar escucharla en una visita normal. El calabozo situado debajo añade un matiz más sombrío a un monumento que la mayoría fotografía únicamente por su fachada.
 
@@ -40,6 +40,6 @@ La Rue Saint-James recorre el centro histórico de Burdeos, a poca distancia a p
 
 Las fachadas cercanas son casas señoriales de piedra, típicas del barrio, por lo que la puerta no se anuncia con ningún cartel: solo los torreones que aparecen de repente sobre las cabezas de quienes pasan.
 
-Conviene combinar la visita con un paseo hacia la basílica de Saint-Michel y sus calles de mercadillo, a diez minutos a pie hacia el sur. Debido a lo restringido de los horarios de entrada, la mayoría de los itinerarios tratan la Grosse Cloche como una parada fotográfica de cinco minutos y reservan la subida guiada para el día que mejor se ajuste a su agenda.
+Conviene combinar la visita con un paseo hacia la basílica de Saint-Michel y sus calles de mercadillo, a pocos minutos a pie hacia el este. Debido a lo restringido de los horarios de entrada, la mayoría de los itinerarios tratan la Grosse Cloche como una parada fotográfica de cinco minutos y reservan la subida guiada para el día que mejor se ajuste a su agenda.
 
 Si la visita a la torre de la campana es importante, lo más recomendable es organizar el día en Burdeos alrededor de los horarios del lunes o del sábado, y no al revés.

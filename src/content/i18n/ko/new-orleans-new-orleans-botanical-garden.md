@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: new-orleans-new-orleans-botanical-garden
-srcHash: '99d265ec01fa'
+srcHash: 'a1ff05065838'
 title: 뉴올리언스 식물원(New Orleans Botanical Garden) 여행 가이드 (4.7★)
 description: 뉴올리언스 식물원(New Orleans Botanical Garden)은 시티 파크(City Park) 내 5 Victory Ave에 위치하며, 화요일~일요일 오전 10시부터 오후 4시 30분까지 운영합니다(월요일 휴무). 4.7★(리뷰 1,653개). 방문객 후기, 운영시간, 팁을 확인하세요.
 quickAnswer: 뉴올리언스 식물원(New Orleans Botanical Garden)은 시티 파크(City Park) 내 5 Victory Ave에 위치하며, 화요일~일요일 오전 10시부터 오후 4시 30분까지 운영합니다(월요일 휴무). 아르데코 양식의 산책로와 난초 온실, 선인장 컬렉션을 둘러보려면 90분에서 2시간 정도 여유를 두는 것이 좋습니다. 주말 오전 10시부터 오후 4시 사이가 가장 붐비는 시간대이니, 가능하다면 평일 오전에 방문하는 것을 추천합니다.
@@ -28,7 +28,7 @@ faq:
 
 ## 가는 방법
 
-식물원은 시티 파크(City Park) 안, 5 Victory Ave에 위치하며 뉴올리언스 미술관(New Orleans Museum of Art) 인근 공원 북쪽에 자리합니다.
+식물원은 시티 파크(City Park) 안, 5 Victory Ave에 위치하며 뉴올리언스 미술관(New Orleans Museum of Art) 인근 공원 남쪽 구역에 자리합니다.
 
 - **자동차 이용 시:** 공원 곳곳에 무료 주차장이 있습니다. 가장 가까운 주차장은 Victory Avenue에서 조금 들어가면 있으며, 식물원 입구까지 걸어서 금방입니다.
 - **스트리트카 이용 시:** 캐널–시티 파크(Canal–City Park) 노선의 종점은 뉴올리언스 미술관(New Orleans Museum of Art) 근처에 있으며, 거기서 공원을 가로질러 10\~15분 정도 걸으면 식물원에 도착합니다.
@@ -40,7 +40,7 @@ faq:
 
 - 습하고 어두운 **난초 온실**, 계절마다 교체되는 다양한 개화 식물들
 - 수십 년 된 표본도 있는 밀도 높은 **선인장 및 다육식물** 컬렉션
-- 그늘에서 잠시 쉬어가기 좋은 유리 온실, **투 시스터스 컨서버토리(Conservatory of the Two Sisters)**
+- '살아 있는 화석(Living Fossils)'과 '열대우림(Tropical Rainforest)' 전시가 있는 **투 시스터스 컨서버토리(Conservatory of the Two Sisters)**
 - 정기적으로 열리는 **계절별 식물 판매전**, 원예에 관심 있다면 일정에 맞춰 방문할 만합니다
 
 야외에서는 반사 연못과 조각 정원을 지나는 WPA 시대 원형 산책로를 따라 걸어보세요. 축소된 지역 랜드마크 사이를 누비는 미니어처 기차, **트레인 가든**(Train Garden)은 아이와 함께라면 특히 놓치지 말아야 할 볼거리입니다. 기차는 토요일과 일요일에만 운행합니다.

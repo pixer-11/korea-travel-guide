@@ -1,6 +1,6 @@
 ---
 title: 'Jardin public: Bordeaux Travel Guide (4.6★)'
-description: Jardin public is Bordeaux's grand English-style park at the northern edge of the Chartrons district, open daily from 7am. 4.6★ (14,726 reviews). What visitors say, hours, and tips.
+description: Jardin public is Bordeaux's grand English-style park on the western edge of the Chartrons district, open daily from 7am. 4.6★ (14,726 reviews). What visitors say, hours, and tips.
 country: France
 region: Bordeaux
 category: attraction
@@ -36,7 +36,7 @@ place:
 tags:
   - bordeaux
   - park
-quickAnswer: Jardin public is Bordeaux's grand English-style park at the northern edge of the Chartrons district, open daily from 7am. It closes at 6pm in winter and as late as 9pm in summer. It's a well-visited spot, so mornings are calmer than weekend afternoons. Come for the lake, the arboretum paths, and the natural history museum on site, and plan on an hour or two.
+quickAnswer: Jardin public is Bordeaux's grand English-style park on the western edge of the Chartrons district, open daily from 7am. It closes at 6pm in winter and as late as 9pm in summer. It's a well-visited spot, so mornings are calmer than weekend afternoons. Come for the lake, the arboretum paths, and the natural history museum on site, and plan on an hour or two.
 faq:
   - q: What are the opening hours for Jardin public?
     a: It opens daily at 7am. It closes at 6pm from November to mid-February, 7pm from mid-February to March and in October, 8pm in April, May and September, and 9pm from June to August.
@@ -50,12 +50,12 @@ faq:
     a: The park borders the Chartrons district, known for antique shops, bakeries and wine bars, an easy walk from any of the park's entrances.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
-Bordeaux laid out this park in 1746 as a formal French garden, then remade it in the 1850s in the English landscape style that survives today: curving gravel paths, a lake with a small island, and lawns instead of parterres. That history is why it feels less like a square and more like a countryside estate dropped into the city.
+Bordeaux laid out this park in 1746 as a formal French garden, then remade it in the 1850s in the English landscape style that survives today: curving gravel paths, a lake with two islands, and lawns instead of parterres. That history is why it feels less like a square and more like a countryside estate dropped into the city.
 
-The site runs along Rue du Jardin public, bordering the Chartrons quarter, one of Bordeaux's old wine-merchant neighbourhoods. Enter from Cours de Verdun or Rue Fondaudège and you're immediately on gravel loops shaded by mature cedars and plane trees.
+The site runs along Rue du Jardin public, bordering the Chartrons quarter, one of Bordeaux's old wine-merchant neighbourhoods. Enter from Cours de Verdun or Rue de la Course and you're immediately on gravel loops shaded by mature cedars and plane trees.
 
 ## The lake and the arboretum
 
@@ -65,7 +65,7 @@ Benches line the water's edge, and this is where the park is at its quietest: fe
 
 ## Museum and puppet theatre
 
-The Muséum de Bordeaux, the city's natural history museum, sits inside the park grounds. It covers regional wildlife, taxidermy collections, and Aquitaine's ecosystems, and makes a good rainy-day pivot if you're already here.
+The Muséum de Bordeaux, the city's natural history museum, sits inside the park grounds and is closed on Mondays and most public holidays. It covers regional wildlife, taxidermy collections, and Aquitaine's ecosystems, and makes a good rainy-day pivot if you're already here.
 
 A puppet theatre (théâtre de marionnettes) also operates on site, typically running weekend and school-holiday shows aimed at young children. Check current schedules locally since performance days shift seasonally.
 

@@ -10,6 +10,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { findToolSpill } from './lib/tool-spill.mjs';
 import { latinDrops, CJK_LANGS } from './lib/latin-drop.mjs';
+import { strayScript } from './lib/translation-leak.mjs';
 
 const DIR = new URL('../src/i18n/', import.meta.url);
 
@@ -90,4 +91,19 @@ test('no English word is left standing in a CJK store', () => {
   for (const f of readdirSync(DIR).filter((n) => n.endsWith('.json'))) walk(JSON.parse(readFileSync(new URL(f, DIR), 'utf8')), null, f);
   assert.ok(seen > 1000, `only ${seen} strings read`);
   assert.deepEqual(hits.slice(0, 10), [], `${hits.length} English word(s) left`);
+});
+
+// 2027-01-01: 「프라이빗 транс퍼」 stood in six Korean city introductions. Only the stores of
+// written sentences: the name stores hold names in their own writing on purpose.
+test('no word of a third script is left in the city introductions or the eSIM texts', () => {
+  for (const f of ['regions.json', 'esim-i18n.json']) {
+    const hits = []; let seen = 0;
+    const walk = (v, at) => {
+      if (typeof v === 'string') { seen++; for (const d of strayScript(v)) hits.push(`${at}: ${d}`); return; }
+      if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) walk(x, `${at}.${k}`);
+    };
+    walk(JSON.parse(readFileSync(new URL(f, DIR), 'utf8')), f);
+    assert.ok(seen > 100, `only ${seen} strings read in ${f}`);
+    assert.deepEqual(hits.slice(0, 10), [], `${hits.length} word(s) in another script in ${f}`);
+  }
 });

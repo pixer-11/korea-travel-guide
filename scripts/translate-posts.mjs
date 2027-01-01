@@ -46,7 +46,7 @@ import { reflow } from '../src/lib/paragraphs.mjs';
 import { koMangledSyllables } from './lib/ko-syllables.mjs';
 // The nightly audit and this write gate judge wrong-language output by the
 // SAME rules — a detector the writer does not consult is a warning, not a gate.
-import { scriptLeakFlags, scriptGlue, untranslatedQuestion } from './lib/translation-leak.mjs';
+import { scriptLeakFlags, scriptGlue, strayScript, untranslatedQuestion } from './lib/translation-leak.mjs';
 import { findToolSpill } from './lib/tool-spill.mjs';
 import { namedIds, translatable } from './lib/translate-scope.mjs';
 import { runBatch, REPLACEMENT_CHAR } from './lib/claude-batch.mjs';
@@ -540,13 +540,14 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
   // the wrong script is a typo, a missing translation is an English page.
   const glueText = [out.title, out.description, out.quickAnswer, out.body,
     ...(Array.isArray(out.faq) ? out.faq.flatMap((f) => [f?.q, f?.a]) : [])].filter(Boolean).join('\n');
-  const glue = scriptGlue(langCode, glueText);
+  // And a word of a third script in any language (休憩время, 周末брунч — 2027-01-01).
+  const glue = [...scriptGlue(langCode, glueText), ...strayScript(glueText, `${data.title}\n${docOf(data)}`)];
   if (glue.length) {
     if (attempt < 3) {
-      console.log(`     ↻ ${langCode}/${srcId} — Korean glued into ${langCode} (${glue.slice(0, 2).join(', ')}), retrying (attempt ${attempt + 1})`);
+      console.log(`     ↻ ${langCode}/${srcId} — a word in another script in ${langCode} (${glue.slice(0, 2).join(', ')}), retrying (attempt ${attempt + 1})`);
       return translateOne(langCode, srcId, data, hash, attempt + 1);
     }
-    console.log(`     ⚠ ${langCode}/${srcId} — still has Korean glued in after ${attempt} attempts: ${glue.slice(0, 3).join(', ')} (written)`);
+    console.log(`     ⚠ ${langCode}/${srcId} — still has a word in another script after ${attempt} attempts: ${glue.slice(0, 3).join(', ')} (written)`);
   }
 
   // The model correcting itself in the text (lib/translator-talk). Kept and logged on

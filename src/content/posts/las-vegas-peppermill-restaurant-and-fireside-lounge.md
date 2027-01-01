@@ -88,7 +88,7 @@ faq:
     a: No, it's walk-in seating. Since it's consistently very popular, going at 7am or later at night gives you the best shot at a booth by the fire pit without a wait.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -101,7 +101,7 @@ It's kitsch, but earnest kitsch, the kind that's been polished by more than five
 
 The address is 2985 Las Vegas Blvd S on the east side of the Strip, next to Ross between Wynn and Resorts World, a short walk north of Wynn and Encore. There's no dedicated Strip monorail stop nearby, so most visitors either walk from a Strip hotel (it's about a 10–15 minute walk from Circus Circus or Treasure Island) or take a rideshare. Traffic on the Boulevard can make even a short trip slow during peak hours, so budget extra time in the evening.
 
-If you're driving, there's a surface parking lot behind the building, which is more convenient than hunting for Strip garage parking.
+If you're driving, there is on-site parking, but it is limited and can be tight, so the restaurant encourages rideshares and taxis.
 
 ## What to eat (and drink)
 

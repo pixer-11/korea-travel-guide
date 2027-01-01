@@ -1,6 +1,6 @@
 ---
 title: 'Battistero di San Giovanni: Pisa Travel Guide (4.7★)'
-description: The Battistero di San Giovanni in Pisa's Piazza del Duomo is the round, marble-clad building standing between the Leaning Tower and the Cathedral. 4.7★ (4,463 reviews). What visitors say, hours, and tips.
+description: The Battistero di San Giovanni in Pisa's Piazza del Duomo is the round, marble-clad building facing the west front of the Cathedral. 4.7★ (4,463 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: attraction
@@ -40,26 +40,26 @@ place:
 tags:
   - pisa
   - historic site
-quickAnswer: The Battistero di San Giovanni in Pisa's Piazza del Duomo is the round, marble-clad building standing between the Leaning Tower and the Cathedral. Buy a combined ticket that covers the Duomo complex, and time your visit around the acoustic demonstration given every 30 minutes by staff on the upper walkway. Go on foot from the tower; it's a two-minute walk across the same lawn.
+quickAnswer: The Battistero di San Giovanni in Pisa's Piazza del Duomo is the round, marble-clad building facing the west front of the Cathedral. Buy a combined ticket that covers the Duomo complex, and time your visit around the acoustic demonstration given every 30 minutes by staff on the upper walkway. Go on foot from the tower; it's a two-minute walk across the same lawn.
 faq:
   - q: How do I get to the Battistero di San Giovanni?
     a: It's on Piazza del Duomo in Pisa, a two-minute walk from the Leaning Tower across the same lawn. From Pisa Centrale station, it's about a 25-minute walk or a short bus ride toward Piazza dei Miracoli.
   - q: What does a ticket cost and where do I buy one?
     a: Single-site tickets exist, but most visitors buy a combined pass covering the Baptistery plus the Camposanto and one museum. Buy online in advance or at the ticket office behind the Duomo; prices are updated seasonally so check the official Opera della Primaziale Pisana site before you go.
   - q: What are the opening hours?
-    a: Closing time changes with the season, from about 5pm in midwinter to late evening in high summer. Check the official website for your date.
+    a: Closing time changes with the season, from about 6pm in January to late evening in high summer. Check the official website for your date.
   - q: How long should I spend inside?
     a: Most visitors spend 20 to 30 minutes, longer if you climb to the upper gallery and wait through an acoustic demonstration.
   - q: What else is nearby?
-    a: The Leaning Tower, the Duomo (Cathedral), and the Camposanto monumental cemetery all sit within a hundred metres, on the same Piazza del Duomo lawn.
+    a: The Leaning Tower, the Duomo (Cathedral), and the Camposanto monumental cemetery all stand on the same Piazza del Duomo lawn.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## What you're looking at
 
-This is Italy's largest baptistery, started in 1152 and not finished for two centuries, which is why the lower half is Romanesque arches and the upper half sprouts Gothic gables and pinnacles. The dome has two different roofs built a hundred years apart, a hemisphere over one half and a cone over the other, which is why the exterior profile looks slightly lopsided from the piazza.
+This is Italy's largest baptistery, started in 1152 and not finished for two centuries, which is why the lower half is Romanesque arches and the upper half sprouts Gothic gables and pinnacles. The dome is a double one, a truncated cone inside an outer hemisphere, and it is clad in red tiles on the side facing the sea and lead sheets to the east, which is why it looks two-toned.
 
 Inside, the octagonal font by Guido Bigarelli dates to 1246. The panels carved by Nicola Pisano in 1260 are on a separate pulpit supported by seven columns, his figures showing an early break from stiff medieval carving towards something closer to classical movement. Pisano's pulpit here predates the more famous one his son Giovanni carved for the Cathedral next door.
 
@@ -71,7 +71,7 @@ Stand near the font, not by the entrance, for the fullest effect; the sound roll
 
 ## Getting in and timing it right
 
-In the summer of 2026 the baptistery stayed open until 10:30pm, but in winter it can close as early as 5pm, so check the official website before you plan an evening visit.
+In the summer of 2026 the baptistery stayed open until 10:30pm, but in January it closes at 6pm on most days, so check the official website before you plan an evening visit.
 
 - Buy tickets online or at the ticket office behind the Duomo; single-site tickets exist but most visitors buy the combined pass covering the Baptistery, Camposanto, and one museum
 - Climbing to the upper gallery costs extra, but from there you get the best view down onto the font and the best sense of the acoustics
@@ -83,5 +83,5 @@ Just after opening and the couple of hours before closing are calmer. Midday see
 
 This building draws heavy year-round traffic given its position on one of Italy's most photographed lawns, so don't expect solitude. Go in with a plan: walk the font first, then climb to the gallery if you bought that ticket, then wait out one acoustic demonstration before leaving.
 
-Skip flash photography near the carved panels; the marble surfaces are original thirteenth-century work, not restorations. Combine the visit with the Cathedral and Camposanto on the same ticket rather than doubling back later, since all three sit within a hundred metres of each other on the same lawn.
+Skip flash photography near the carved panels; the marble surfaces are original thirteenth-century work, not restorations. Combine the visit with the Cathedral and Camposanto on the same ticket rather than doubling back later, since all three share the same lawn.
 

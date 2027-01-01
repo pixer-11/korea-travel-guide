@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: barcelona-la-rambla
-srcHash: '22f61cfa134c'
+srcHash: '16aa77aefac4'
 title: 'La Rambla: Guía de viaje de Barcelona (4.3★)'
-description: 'La Rambla es el paseo peatonal de casi dos kilómetros de Barcelona que conecta la Plaça de Catalunya con el antiguo puerto de Port Vell: recórrela una vez por la arquitectura y el ambiente, pero come y compra en otro lugar. 4.3★ (10,661 reseñas). Lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'La Rambla es el paseo peatonal de casi dos kilómetros de Barcelona que conecta la Plaça de Catalunya con el antiguo puerto de Port Vell: recórrela una vez por la arquitectura y el ambiente, pero come y compra en otro lugar. Es una de las calles más visitadas de Europa, así que ve al amanecer (antes de las 9am) si quieres disfrutar de los plátanos de sombra y las fachadas sin las multitudes. Reserva entre 30 y 45 minutos para recorrerla de punta a punta, más si te desvías hacia el Barrio Gótico o las calles de El Raval.'
+description: 'La Rambla es el paseo peatonal de 1,2 kilómetros de Barcelona que conecta la Plaça de Catalunya con el antiguo puerto de Port Vell: recórrela una vez por la arquitectura y el ambiente, pero come y compra en otro lugar. 4.3★ (10,661 reseñas). Lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'La Rambla es el paseo peatonal de 1,2 kilómetros de Barcelona que conecta la Plaça de Catalunya con el antiguo puerto de Port Vell: recórrela una vez por la arquitectura y el ambiente, pero come y compra en otro lugar. Es una de las calles más visitadas de Europa, así que ve al amanecer (antes de las 9am) si quieres disfrutar de los plátanos de sombra y las fachadas sin las multitudes. Reserva entre 30 y 45 minutos para recorrerla de punta a punta, más si te desvías hacia el Barrio Gótico o las calles de El Raval.'
 faq:
   - q: ¿Cuánto tiempo se tarda en recorrer La Rambla?
     a: El tramo completo desde la Plaça de Catalunya hasta el Monumento a Colón lleva unos 20-30 minutos a paso constante, pero reserva entre 45 minutos y una hora si quieres detenerte en la entrada de la Boqueria, la Plaça Reial y la zona del Liceu.
@@ -34,9 +34,9 @@ Si vienes desde el Barrio Gótico, cualquiera de las pequeñas calles laterales 
 
 ## Qué ver en el camino
 
-Empieza en la Plaça de Catalunya y dirígete hacia el sur. Al poco tiempo pasarás por la Font de Canaletes, una modesta fuente de hierro fundido que se ha convertido en parada obligada para los aficionados del FC Barcelona cuando celebran títulos. La leyenda dice que beber de ella garantiza el regreso a la ciudad. Más adelante, el letrero de hierro forjado de la entrada del Mercado de la Boqueria (Boqueria Market) marca un desvío que vale la pena (está a una calle del paseo principal, no directamente sobre él).
+Empieza en la Plaça de Catalunya y dirígete hacia el sur. Al poco tiempo pasarás por la Font de Canaletes, una modesta fuente de hierro fundido que se ha convertido en parada obligada para los aficionados del FC Barcelona cuando celebran títulos. La leyenda dice que beber de ella garantiza el regreso a la ciudad. Más adelante, cerca del Liceu, el letrero de hierro forjado de la entrada del Mercado de la Boqueria (Boqueria Market) marca una parada que vale la pena, con acceso directo desde La Rambla.
 
-Sigue pasando el Gran Teatro del Liceu, uno de los grandes teatros europeos del siglo XIX, reconstruido tras un incendio en los años 90, y la Real Academia de Bellas Artes antes de llegar a la Plaça Reial, una plaza porticada del siglo XIX escondida justo al lado del paseo, con palmeras y los primeros diseños de farolas de Gaudí.
+Sigue pasando el Gran Teatro del Liceu, uno de los grandes teatros europeos del siglo XIX, reconstruido tras un incendio en los años 90, y continúa hasta la Plaça Reial, una plaza porticada del siglo XIX escondida justo al lado del paseo, con palmeras y los primeros diseños de farolas de Gaudí.
 
 El recorrido termina en el Monumento a Colón, una columna de hierro fundido que señala — con cierta imprecisión — hacia el mar, con el puerto deportivo y el centro comercial Maremagnum justo detrás.
 

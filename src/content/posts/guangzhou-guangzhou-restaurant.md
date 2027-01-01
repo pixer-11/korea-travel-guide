@@ -39,7 +39,7 @@ tags:
 quickAnswer: Guangzhou Restaurant (广州酒家), on Wen Chang Nan Lu in the Shangxiajiu (上下九) pedestrian district of Liwan, is a Cantonese institution known for classic dim sum and old-school banquet dishes at mid-range prices. It's open daily from 8am to 2:30pm and from 5pm to 9:30pm. Go at 8pm on weekdays or 7pm on weekends if you want to skip the crowds, since 11am to 2:30pm on weekends is the busiest stretch. Budget 1–1.5 hours for a proper meal, and pair the visit with a stroll through the neighboring arcades.
 faq:
   - q: How do I get to Guangzhou Restaurant by metro?
-    a: Take Line 1 to Huangsha or Changshou Lu station, then walk a few minutes into the Shangxiajiu (上下九) pedestrian street in Liwan District, where the restaurant sits at 2 Wen Chang Nan Lu.
+    a: Take Line 8 to Hualinsi Buddhist Temple station (Exit D for Wenchang Nan Lu), or Line 1 to Changshou Lu or Huangsha, then walk a few minutes into the Shangxiajiu (上下九) pedestrian street in Liwan District, where the restaurant sits at 2 Wen Chang Nan Lu.
   - q: When is the quietest time to visit?
     a: The quietest windows are from 8pm to 9:30pm on weekdays and from 7pm to 9:30pm on weekends. Avoid 11am to 2:30pm on weekends, which is consistently the busiest stretch.
   - q: What's the best thing to order?
@@ -50,7 +50,7 @@ faq:
     a: About 1 to 1.5 hours for a full sit-down meal, plus extra time before or after to walk the surrounding Shangxiajiu arcades, which are worth exploring in their own right.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 photoless: true
 ---
 ## Why go
@@ -61,7 +61,7 @@ The dining room has the unhurried formality of a place that has hosted decades o
 
 ## Getting there
 
-The restaurant sits at 2 Wen Chang Nan Lu, right inside the Shangxiajiu (上下九) pedestrian shopping street in Liwan District, the historic heart of old Guangzhou, all covered arcades, Lingnan-style shophouse facades, and street-level commerce that's been going since the Qing dynasty. The closest metro stop is Huangsha or Changshou Lu on Line 1, depending on which entrance of the pedestrian street you're coming from; either way it's a short walk in through the arcades once you surface.
+The restaurant sits at 2 Wen Chang Nan Lu, right inside the Shangxiajiu (上下九) pedestrian shopping street in Liwan District, the historic heart of old Guangzhou, all covered arcades, Lingnan-style shophouse facades, and street-level commerce that's been going since the Qing dynasty. The closest metro stop is Hualinsi Buddhist Temple on Line 8 (Exit D leads to Wenchang Nan Lu); Changshou Lu and Huangsha on Line 1 also work. It's a short walk in once you surface.
 
 Because the street itself is pedestrian-only, expect to walk the last few minutes past shopfronts selling dried seafood, herbal medicine, and snacks. Treat it as part of the visit rather than an obstacle.
 

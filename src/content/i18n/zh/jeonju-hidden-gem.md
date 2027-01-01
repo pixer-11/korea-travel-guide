@@ -3,8 +3,8 @@ lang: zh
 slug: jeonju-hidden-gem
 srcHash: '1ec84909927e'
 title: 全州隐藏秘境
-description: 跳过全州韩屋村拥挤的主巷道，前往村落核心区以东的南门实길（Nammusil-gil）和自满壁画村（Jaman Mural Village），以及梧木台（Omokdae）和梨木台（Imokdae）山顶周边安静的居民小巷。
-quickAnswer: 跳过全州韩屋村拥挤的主巷道，前往村落核心区以东的南门实길（Nammusil-gil）和自满壁画村（Jaman Mural Village），以及梧木台（Omokdae）和梨木台（Imokdae）山顶周边安静的居民小巷。这些地方距离主要韩屋群仅10—15分钟步行路程，人流量却少得多，在这里你能找到仍在营业的传统茶馆、小型韩纸（hanji）工坊，还能不用排队买票就欣赏到毫无遮挡的瓦屋顶天台景观。
+description: 跳过全州韩屋村拥挤的主巷道，前往村落核心区以东的Nammusil-gil 一带和自满壁画村（Jaman Mural Village），以及梧木台（Omokdae）和梨木台（Imokdae）山顶周边安静的居民小巷。
+quickAnswer: 跳过全州韩屋村拥挤的主巷道，前往村落核心区以东的Nammusil-gil 一带和自满壁画村（Jaman Mural Village），以及梧木台（Omokdae）和梨木台（Imokdae）山顶周边安静的居民小巷。这些地方距离主要韩屋群仅10—15分钟步行路程，人流量却少得多，在这里你能找到仍在营业的传统茶馆、小型韩纸（hanji）工坊，还能不用排队买票就欣赏到毫无遮挡的瓦屋顶天台景观。
 faq:
   - q: 从首尔怎么去全州？
     a: 可以从龙山站（Yongsan Station）搭乘KTX或ITX列车（约2—2.5小时），或从京畿高速巴士客运站（Central City Terminal）乘坐市际巴士（约3小时）。从全州站出发，乘坐市内公交约15—20分钟即可到达韩屋村区域。

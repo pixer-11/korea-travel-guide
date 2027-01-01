@@ -9,7 +9,7 @@ faq:
   - q: HONNE 吉隆坡演出的具体日期是什么时候?
     a: 演出定于2026年8月7日至8日在 REXKL 举行。和所有巡演一样,建议临近演出前查阅 HONNE 官方网站或社交媒体渠道,确认日期是否有变动。
   - q: REXKL 在哪里?如何前往?
-    a: REXKL 位于吉隆坡市中心茨厂街(Petaling Street)/唐人街一带的苏丹街(Jalan Sultan)上。最近的车站是巴刹артаSeni LRT站(Pasar Seni LRT,格拉那再也线/Kelana Jaya Line)以及附近的 Pasar Seni MRT 接驳站,两者距离场馆都只需步行片刻。
+    a: REXKL 位于吉隆坡市中心茨厂街(Petaling Street)/唐人街一带的苏丹街(Jalan Sultan)上。最近的车站是中央艺术坊站(Pasar Seni LRT,格拉那再也线/Kelana Jaya Line)以及附近的 Pasar Seni MRT 接驳站,两者距离场馆都只需步行片刻。
   - q: 在哪里可以安全购票?
     a: 请只通过 HONNE 或 REXKL 官方渠道发布的正规售票链接购票。像这样需求火爆的周年巡演场次,很容易吸引黄牛和虚假票务信息,应避免从第三方或社交媒体卖家处购票。
   - q: 应该几点到场?

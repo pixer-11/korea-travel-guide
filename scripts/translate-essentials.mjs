@@ -20,6 +20,7 @@ import { fixCjkBold } from './lib/cjk-bold.mjs';
 import { dashBody, dashLine } from './lib/dash-prose.mjs';
 import { findToolSpill } from './lib/tool-spill.mjs';
 import { latinDrops } from './lib/latin-drop.mjs';
+import { strayScript } from './lib/translation-leak.mjs';
 import { srcHashOfSourceFile, storedHashIn, stampSrcHash } from './lib/src-hash.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
 import { registerRule, wrongRegister } from './lib/register.mjs';
@@ -123,6 +124,9 @@ async function translateOne(langCode, slug, data, hash, reply = null) {
   // refused translation writes nothing, and the next run tries again.
   const drops = latinDrops([out.title, out.description, out.body].filter(Boolean).join('\n'), langCode);
   if (drops.length) throw new Error(`english word left in the translation: ${drops.slice(0, 3).join(' · ')}`);
+  // 「台风季节официально从5月持续」 stood in the Chinese guide to Hong Kong until 2027-01-01.
+  const stray = strayScript([out.title, out.description, out.body].filter(Boolean).join('\n'), [data.title, data.description, data.body].join('\n'));
+  if (stray.length) throw new Error(`a word in another script left in the translation: ${stray.slice(0, 3).join(' · ')}`);
   // Two thirds of the Japanese guide to Japan stood in である until 2026-12-25.
   const tone = wrongRegister(out.body, langCode);
   if (tone) throw new Error(tone);
@@ -181,7 +185,10 @@ for (const f of files) {
       // Up to date by its hash, and carrying an English word where the translated
       // one belongs: not up to date (the repair for what audit-latin-drops names;
       // the publish run's repair step reads src/content/i18n only, 2026-11-14).
-      if (stored === hash) reason = latinDrops(await readFile(target, 'utf8'), lang).length ? 'dropped' : 'fresh';
+      if (stored === hash) {
+        const now = await readFile(target, 'utf8');
+        reason = latinDrops(now, lang).length || strayScript(now, [data.title, data.description, data.body].join('\n')).length ? 'dropped' : 'fresh';
+      }
       else if (stored === null) {
         // Written before hashing existed. Stamp it as current rather than pay
         // to re-translate prose nobody changed; the next real edit re-queues it.

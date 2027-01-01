@@ -35,6 +35,7 @@ import { itineraryTextHash } from './lib/itinerary-file.mjs';
 import yaml from 'js-yaml';
 import { findToolSpill } from './lib/tool-spill.mjs';
 import { latinDrops } from './lib/latin-drop.mjs';
+import { strayScript } from './lib/translation-leak.mjs';
 import { hasReplacementChar } from './lib/replacement-char.mjs';
 import { registerRule, wrongRegister } from './lib/register.mjs';
 
@@ -275,6 +276,9 @@ async function translateOne(langCode, id, data, attempt = 1) {
     // file as written, which is exactly what audit-latin-drops reads.
     const drops = latinDrops(file, langCode);
     if (drops.length) throw new Error(`english word left in the translation: ${drops.slice(0, 3).join(' · ')}`);
+    // 「哪些门票 כדאי提前订」 stood in the Chinese Paris plan until 2027-01-01.
+    const stray = strayScript(file, JSON.stringify(data));
+    if (stray.length) throw new Error(`a word in another script left in the translation: ${stray.slice(0, 3).join(' · ')}`);
     const tone = wrongRegister([out.quickAnswer, ...(out.faq || []).map((f) => f.a), ...(out.days || []).map((d) => d.intro), ...Object.values(out.whys || {})].join('\n'), langCode);
     if (tone) throw new Error(tone);
   } catch (e) {

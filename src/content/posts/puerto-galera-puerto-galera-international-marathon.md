@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-01'
 ---
 
 ## Three distances on Mindoro's north coast
@@ -52,7 +53,7 @@ The race is held on December 6, 2026. Runners choose from three distances:
 
 Puerto Galera sits on the northern tip of Oriental Mindoro. Its coastline is one green headland after another, each with a cove between it and the next. The roads linking Muelle, Sabang and White Beach go up and down over those headlands, so longer distances on these roads involve real climbing.
 
-Since 1973 the bays here have been part of a UNESCO Man and the Biosphere reserve. Puerto Galera Bay is also a member of the Most Beautiful Bays in the World club. Expect sea views and some hills.
+Since 1977 the bays here have been part of a UNESCO Man and the Biosphere reserve. Puerto Galera Bay is also a member of the Most Beautiful Bays in the World club. Expect sea views and some hills.
 
 ## Crossing from Luzon
 

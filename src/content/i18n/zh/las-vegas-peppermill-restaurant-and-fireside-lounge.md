@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: las-vegas-peppermill-restaurant-and-fireside-lounge
-srcHash: '771bf71def09'
+srcHash: '550bfaf8bd6b'
 title: Peppermill Restaurant and Fireside Lounge：拉斯维加斯美食指南
 description: Peppermill Restaurant and Fireside Lounge位于2985 Las Vegas Blvd S，是拉斯维加斯大道上经典的餐厅+酒廊组合，以其火坑鸡尾酒廊和超大分量闻名。
 quickAnswer: Peppermill Restaurant and Fireside Lounge位于2985 Las Vegas Blvd S，是拉斯维加斯大道上经典的餐厅+酒廊组合，以其火坑鸡尾酒廊和超大分量闻名。建议早上7点去——每天早上7点到8点是全天最安静的时段，周末从上午中段一直到将近午夜都很繁忙。周四到周日全天24小时营业，所以凌晨2点来这里吃点东西也完全可行。
@@ -26,7 +26,7 @@ faq:
 
 ## 交通方式
 
-地址是2985 Las Vegas Blvd S，位于拉斯维加斯大道东侧，在Wynn与Resorts World之间，紧邻Ross，从Wynn和Encore往北走一小段路就到。附近没有专门的大道单轨（monorail）站点，所以大多数游客要么从大道上的酒店步行前往（从Circus Circus或Treasure Island步行大约10到15分钟），要么打车（rideshare）——大道上的车流有时即使是短途也会很慢，所以晚上出行建议多留些时间。如果自驾，建筑后面有一个地面停车场，比在大道上找车库停车方便得多。
+地址是2985 Las Vegas Blvd S，位于拉斯维加斯大道东侧，在Wynn与Resorts World之间，紧邻Ross，从Wynn和Encore往北走一小段路就到。附近没有专门的大道单轨（monorail）站点，所以大多数游客要么从大道上的酒店步行前往（从Circus Circus或Treasure Island步行大约10到15分钟），要么打车（rideshare）——大道上的车流有时即使是短途也会很慢，所以晚上出行建议多留些时间。如果自驾，店内设有停车场，但车位有限、可能比较紧张，所以餐厅建议打车（rideshare）或乘出租车前往。
 
 ## 该吃什么、喝什么
 

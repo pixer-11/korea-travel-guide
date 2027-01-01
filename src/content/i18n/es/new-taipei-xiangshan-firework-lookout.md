@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al mirador de fuegos artificiales de Xiangshan?
     a: Tome la Línea Roja del metro de Taipéi (línea Tamsui–Xinyi) hasta la estación Xiangshan, una parada antes de Guangci/Fengtian Temple. Desde allí, camine hasta el inicio del sendero de la montaña del Elefante, junto al parque Xiangshan, y suba por las escaleras de piedra de la colina. Las obras en partes del sendero duran hasta el 13 de abril de 2027, así que siga las señales de desvío.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Los sábados y domingos suele haber menos gente entre las 11am y las 5pm. Evite ir los sábados y domingos entre las 8am and 9am, cuando los senderistas madrugadores llenan el sendero.
+    a: Los sábados y domingos suele haber menos gente entre las 11am y las 5pm. Evite ir los sábados y domingos entre las 8am y las 9am, cuando los senderistas madrugadores llenan el sendero.
   - q: ¿Está abierto por la noche?
     a: Sí, el mirador abre las 24 horas. Aun así, al tratarse de una ladera al aire libre, el tiempo y los eventos especiales pueden alterar el acceso. Lleve una linterna para bajar por las escaleras a oscuras.
   - q: ¿Se pueden ver desde aquí los fuegos artificiales de Nochevieja?
@@ -54,7 +54,7 @@ Si prefiere vivir la experiencia sin aglomeraciones, venga cualquier otra noche.
 
 ## Cuándo subir para tener la cornisa casi para usted
 
-Para disfrutar de las vistas con más espacio, suba el fin de semana entre las **11am y las 5pm**, cuando suele haber menos gente. Procure no llegar entre las **8am and 9am** del sábado o el domingo. A esas horas, los senderistas madrugadores abarrotan las escaleras y los miradores, y le tocará esperar para hacerse un hueco en los escalones.
+Para disfrutar de las vistas con más espacio, suba el fin de semana entre las **11am y las 5pm**, cuando suele haber menos gente. Procure no llegar entre las **8am y las 9am** del sábado o el domingo. A esas horas, los senderistas madrugadores abarrotan las escaleras y los miradores, y le tocará esperar para hacerse un hueco en los escalones.
 
 Algunas normas de conducta en el sendero:
 - Circule por la derecha en las escaleras y apártese para dejar pasar a quienes suben más rápido, muchos de ellos habituales que encadenan vueltas.

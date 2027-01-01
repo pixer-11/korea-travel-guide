@@ -125,6 +125,24 @@ export function scriptGlue(lang, text) {
   return out;
 }
 
+// Word-level, every language: a word of a THIRD script inside the sentence — 「お昼に休憩времяが
+// 入ります」, 「周末брунч的排队人潮」, 「프라이빗 транс퍼」, 「歩ด橋」 (found 2027-01-01 in 15 guides and
+// pages and six city introductions; no check looked for it). A name to show a driver in its own
+// writing is right, and it stands in the English guide as well, so the source decides: a run of
+// letters the source does not have is the translator's slip. Brackets, quotes and italics are left
+// out (names, signs, phrases). Measured over all 19,868 translations: with the source, no false
+// alarm; without it, 300. Returns the runs with a little context, [] when clean.
+const THIRD_SCRIPTS = ['Cyrillic', 'Hebrew', 'Arabic', 'Devanagari', 'Bengali', 'Gurmukhi', 'Gujarati', 'Tamil', 'Telugu', 'Kannada', 'Malayalam', 'Sinhala', 'Thai', 'Lao', 'Myanmar', 'Khmer', 'Georgian', 'Armenian', 'Ethiopic', 'Tibetan', 'Mongolian'];
+const THIRD_RUN = new RegExp(`[${THIRD_SCRIPTS.map((s) => `\\p{Script=${s}}`).join('')}]+`, 'gu');
+const SHOWN_AS_IS = [/[（(][^（）()\n]*[）)]/g, /[「『《〈【“"‘«][^「」『』《》〈〉【】“”"‘’«»\n]{0,120}[」』》〉】”"’»]/g, /\*[^*\n]{1,120}\*/g, /`[^`\n]*`/g, /\]\([^)\n]*\)/g, /https?:\/\/\S+/g];
+export function strayScript(text, source = '') {
+  let t = String(text ?? '').replace(/\r\n/g, '\n');
+  const src = String(source ?? '');
+  for (const rx of SHOWN_AS_IS) t = t.replace(rx, ' ');
+  return [...t.matchAll(THIRD_RUN)].filter((m) => !src.includes(m[0]))
+    .map((m) => t.slice(Math.max(0, m.index - 4), m.index + m[0].length + 4).replace(/\s+/g, ' ').trim());
+}
+
 // An FAQ question the translator left in English while translating its answer
 // (2026-10-05: ten posts). ko/ja/zh: no Hangul, kana or Han at all. es: the
 // question is the source question verbatim.

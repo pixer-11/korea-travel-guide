@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: guangzhou-guangzhou-restaurant
-srcHash: '49d90ceb8842'
+srcHash: 'bbfde8118beb'
 title: 'Restaurante Guangzhou: dónde comer (4,1★)'
 description: 'El Restaurante Guangzhou (广州酒家), en Wen Chang Nan Lu, dentro de la calle peatonal de Shangxiajiu (上下九) en Liwan, es una institución cantonesa conocida por su dim sum clásico y sus platos de banquete tradicionales a precios medios. 4,1★ (250 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Restaurante Guangzhou (广州酒家), en Wen Chang Nan Lu, dentro de la calle peatonal de Shangxiajiu (上下九) en Liwan, es una institución cantonesa conocida por su dim sum clásico y sus platos de banquete tradicionales a precios medios. Abre todos los días de 8am a 2:30pm y de 5pm a 9:30pm. Si quieres evitar las aglomeraciones, ve a las 8pm entre semana o a las 7pm los fines de semana, ya que el tramo de 11am a 2:30pm los fines de semana es el más concurrido. Calcula entre 1 y 1,5 horas para una comida completa, y combina la visita con un paseo por los soportales cercanos.
 faq:
   - q: ¿Cómo llego al Restaurante Guangzhou en metro?
-    a: Toma la Línea 1 hasta la estación de Huangsha o Changshou Lu, y luego camina unos minutos hasta la calle peatonal de Shangxiajiu (上下九), en el distrito de Liwan, donde el restaurante se encuentra en el número 2 de Wen Chang Nan Lu.
+    a: Toma la Línea 8 hasta la estación del templo budista Hualinsi (Hualinsi Buddhist Temple; salida D para Wen Chang Nan Lu), o la Línea 1 hasta Changshou Lu o Huangsha, y luego camina unos minutos hasta la calle peatonal de Shangxiajiu (上下九), en el distrito de Liwan, donde el restaurante se encuentra en el número 2 de Wen Chang Nan Lu.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Los tramos más tranquilos son de 8pm a 9:30pm los días de semana y de 7pm a 9:30pm los fines de semana. Evita el horario de 11am a 2:30pm los fines de semana, que es siempre el más concurrido.
   - q: ¿Qué es lo mejor para pedir?
@@ -26,7 +26,7 @@ El comedor tiene la formalidad pausada de un lugar que ha sido testigo de décad
 
 ## Cómo llegar
 
-El restaurante se encuentra en el número 2 de Wen Chang Nan Lu, dentro de la calle comercial peatonal de Shangxiajiu (上下九), en el distrito de Liwan —el corazón histórico del antiguo Guangzhou, con sus soportales cubiertos, fachadas de casas-tienda de estilo Lingnan y un comercio callejero que se remonta a la dinastía Qing—. La estación de metro más cercana es Huangsha o Changshou Lu, en la Línea 1, según por qué entrada de la calle peatonal se acceda; en cualquier caso, es un paseo corto por los soportales una vez se sale a la superficie.
+El restaurante se encuentra en el número 2 de Wen Chang Nan Lu, dentro de la calle comercial peatonal de Shangxiajiu (上下九), en el distrito de Liwan —el corazón histórico del antiguo Guangzhou, con sus soportales cubiertos, fachadas de casas-tienda de estilo Lingnan y un comercio callejero que se remonta a la dinastía Qing—. La estación de metro más cercana es la del templo budista Hualinsi (Hualinsi Buddhist Temple), en la Línea 8 (la salida D lleva a Wen Chang Nan Lu); Changshou Lu y Huangsha, en la Línea 1, también sirven. Una vez en la superficie, es un paseo corto.
 
 Como la propia calle es solo para peatones, hay que contar con caminar los últimos minutos pasando junto a tiendas que venden mariscos secos, medicina herbal y aperitivos: conviene tomarlo como parte de la visita y no como un obstáculo.
 

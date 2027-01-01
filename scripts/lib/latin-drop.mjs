@@ -81,6 +81,9 @@ export const ENGLISH_WORDS = new Set([
   'first', 'specific', 'specifically', 'social', 'range', 'collection', 'communal', 'view',
   'covered', 'food', 'framing', 'group', 'popular', 'famous', 'traditional', 'different',
   'several', 'various', 'between', 'through', 'under', 'along', 'around', 'surrounding', 'experience',
+  // 2027-01-01, all translations read once more: 食事processingをする部屋, 1回observeする, 半日observed観光,
+  // friendlyな態度, 裏technique, houseboatやジャンク船 (17 guides)
+  'friendly', 'houseboat', 'houseboats', 'observe', 'observed', 'processing', 'footprint', 'technique', 'centuries', 'percent', 'million',
 ]);
 
 // Words these languages genuinely write in Latin script (kept for the older

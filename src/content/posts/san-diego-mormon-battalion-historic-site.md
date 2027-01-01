@@ -52,7 +52,7 @@ place:
     venueId: ven_77553731487a675a57673552416f337179394b614133724a496843
   openingHours:
     - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
+    - 'Tuesday: 1:00 PM – 5:00 PM'
     - 'Wednesday: 10:00 AM – 5:00 PM'
     - 'Thursday: 10:00 AM – 5:00 PM'
     - 'Friday: 10:00 AM – 5:00 PM'
@@ -62,7 +62,7 @@ place:
 tags:
   - san diego
   - historic site
-quickAnswer: The Mormon Battalion Historic Site sits on Juan St in San Diego's Old Town, right along the walkable historic park district, and admission is free. It's open daily except Sunday mornings, and the calmest window is 10am to 11am on Saturday, before the rush of family groups. Budget about an hour, since the visit runs as a guided, scene-by-scene walkthrough rather than a self-paced museum.
+quickAnswer: The Mormon Battalion Historic Site sits on Juan St in San Diego's Old Town, right along the walkable historic park district, and admission is free. It's open daily except Tuesday and Sunday mornings, and the calmest window is 10am to 11am on Saturday, before the rush of family groups. Budget about an hour, since the visit runs as a guided, scene-by-scene walkthrough rather than a self-paced museum.
 faq:
   - q: How much does it cost to visit the Mormon Battalion Historic Site?
     a: Admission is free. The site operates on donations and there's no ticket counter.
@@ -71,14 +71,14 @@ faq:
   - q: When is the quietest time to visit?
     a: On Saturdays, 10am to 11am is calmest. Things pick up steadily from 11am and stay busy until closing at 5pm.
   - q: What are the opening hours?
-    a: Monday to Saturday it's open from 10am to 5pm, and on Sundays from 1pm to 5pm. The last full tour starts at 4:15pm. It's closed on Thanksgiving and Christmas Day, and opens later than usual on Easter Sunday.
+    a: It's open from 10am to 5pm on Monday and from Wednesday to Saturday, and from 1pm to 5pm on Tuesday and Sunday. The last full tour starts at 4:15pm. It's closed on Thanksgiving and Christmas Day, and opens later than usual on Easter Sunday.
   - q: Is it easy to combine with other Old Town sights?
     a: Yes, it sits right at the edge of Old Town San Diego State Historic Park, an easy walk to the park's shops, adobe buildings, and restaurants.
   - q: How do I get there without a car?
     a: The Old Town Transit Center is a short walk away, served by the trolley's Blue and Green Lines as well as Amtrak and Coaster rail.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 You won't find turnstiles or ticket lines here. You'll find a young missionary guide waiting at the door to walk you, personally, through a story most visitors to Old Town have never heard: the longest infantry march in US military history, made by a battalion of Mormon volunteers from Iowa to San Diego in 1846-47 during the Mexican-American War.
@@ -89,7 +89,7 @@ This isn't a look-in-the-glass-case kind of museum. The site is a set of themed 
 
 - Expect period-costumed staff, not just placards
 - Rooms cover the recruitment, the 2,000-mile march, and the battalion's arrival in California
-- Some stops let you try a hand-cart pull or grind grain, aimed as much at kids as adults
+- There are also demonstrations of gold panning and brickmaking
 - The whole route takes roughly 45 minutes to an hour, longer if your guide fields questions
 
 Nobody is pushing you along. If you linger at one exhibit, the guide adjusts pace rather than rushing you to the next room.
@@ -100,12 +100,12 @@ The address is 2510 Juan St, in San Diego's Old Town, close enough to Old Town S
 
 ## Hours worth knowing before you go
 
-The schedule has a quirk that trips people up if they don't check first. Most days start at 10am, but on Sundays the doors open at 1pm.
+The schedule has a quirk that trips people up if they don't check first. Most days start at 10am, but on Tuesdays and Sundays the doors open at 1pm.
 
-- Monday to Saturday: 10am to 5pm
-- Sunday: 1pm to 5pm
+- Monday and Wednesday to Saturday: 10am to 5pm
+- Tuesday and Sunday: 1pm to 5pm
 
-If you're building a morning around Old Town and land here on a Sunday, you'll find the doors still locked at 11am. Plan that day for the afternoon instead, and arrive by 4:15pm, when the last full tour starts.
+If you're building a morning around Old Town and land here on a Tuesday or Sunday, you'll find the doors still locked at 11am. Plan that day for the afternoon instead, and arrive by 4:15pm, when the last full tour starts.
 
 ## Beating the weekend crowd
 

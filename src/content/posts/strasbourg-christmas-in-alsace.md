@@ -63,7 +63,7 @@ eventOffers:
   free: true
   currency: EUR
 eventFactsAsked: true
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-01'
 eventVerifiedOn: '2026-12-24'
 ---
 ## Why Strasbourg at Christmas
@@ -92,6 +92,6 @@ Vin chaud (mulled wine) is the default hand-warmer, but Alsace has its own culin
 
 ## When to go and practical tips
 
-Weekday afternoons and evenings are noticeably calmer than weekends, when day-trippers arrive from Germany and beyond. Lights typically come on around dusk (roughly 5-6pm in December), so timing arrival for late afternoon lets you see the squares in daylight and after dark in one visit. December weather runs cold and often damp, so layers and waterproof shoes matter more than any single accessory.
+Weekday afternoons and evenings are noticeably calmer than weekends, when day-trippers arrive from Germany and beyond. Lights typically come on around dusk (in mid-December the sun sets at about 4:35pm), so timing arrival for late afternoon lets you see the squares in daylight and after dark in one visit. December weather runs cold and often damp, so layers and waterproof shoes matter more than any single accessory.
 
 Christmas Eve is the market's last day. In 2026 the stalls shut for good at 6pm on December 24, and none open on December 25 or over New Year. The tree on Place Kléber stays lit until January 3 and the street lights until January 6, so a later trip still gets the decorations, just not the stalls. Hotel prices in the old town rise sharply through December, so booking well ahead, or staying slightly outside the center near the train station, can save meaningfully on cost.

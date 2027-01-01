@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-peppermill-restaurant-and-fireside-lounge
-srcHash: '771bf71def09'
+srcHash: '550bfaf8bd6b'
 title: 'Peppermill Restaurant and Fireside Lounge: dónde comer en Las Vegas'
 description: Peppermill Restaurant and Fireside Lounge, en el 2985 Las Vegas Blvd S, es un clásico combo de diner y lounge del Strip, conocido sobre todo por su lounge de cócteles con fogata y sus porciones descomunales.
 quickAnswer: Peppermill Restaurant and Fireside Lounge, en el 2985 Las Vegas Blvd S, es un clásico combo de diner y lounge del Strip, conocido sobre todo por su lounge de cócteles con fogata y sus porciones descomunales. Ve a las 7am. De 7am a 8am es el momento más tranquilo todos los días de la semana, ya que por lo demás el lugar está lleno desde media mañana hasta casi la medianoche los fines de semana. Está abierto 24 horas de jueves a domingo, así que una mesa a las 2am también es una opción real.
@@ -28,7 +28,7 @@ Es kitsch, pero un kitsch sincero, del tipo que han ido puliendo durante más de
 
 La dirección es 2985 Las Vegas Blvd S, en el lado este del Strip, junto a Ross, entre Wynn y Resorts World, a un corto paseo al norte de Wynn y Encore. No hay ninguna parada del monorriel del Strip cerca, así que la mayoría de los visitantes llegan caminando desde un hotel del Strip (son unos 10-15 minutos a pie desde Circus Circus o Treasure Island) o toman un rideshare; el tráfico en el Boulevard puede hacer lento incluso un trayecto corto en horas pico, así que conviene calcular tiempo extra por la noche.
 
-Si vas en auto, hay un estacionamiento en superficie detrás del edificio, que resulta más práctico que buscar sitio en los estacionamientos del Strip.
+Si vas en auto, hay estacionamiento en el lugar, pero es limitado y puede quedar justo, así que el restaurante recomienda usar rideshare o taxi.
 
 ## Qué comer (y beber)
 

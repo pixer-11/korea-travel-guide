@@ -104,6 +104,32 @@ test('scriptGlue leaves native names with a gloss, quotes, and other languages a
   ]) assert.deepEqual(scriptGlue(lang, s), [], `${lang}: ${s}`);
 });
 
+// strayScript — a word of a third script, in any of the four languages (2027-01-01).
+test('strayScript catches a Russian, Hebrew or Thai word inside a translated sentence', async () => {
+  const { strayScript } = await import('./translation-leak.mjs');
+  // real live strings, with the English they were translated from
+  for (const [s, en] of [
+    ['平日はお昼に休憩времяが入りますが', 'with a midday break on weekdays'],
+    ['也能避开周末брунч的排队人潮', 'avoid the weekend brunch queue'],
+    ['대부분의 여행자는 프라이빗 транс퍼를 이용합니다', 'most travelers take a private transfer'],
+    ['渡る歩ด橋を決めておきます', 'work out their footbridge'],
+    ['哪些门票 כדאי提前订？', 'Which tickets should I book in advance?'],
+    ['不必специфи具体某个场馆的名字', 'rather than a specific venue'],
+  ]) assert.ok(strayScript(s, en).length > 0, s);
+});
+
+test('strayScript leaves names shown in their own writing alone', async () => {
+  const { strayScript } = await import('./translation-leak.mjs');
+  for (const [s, en] of [
+    ['키릴 문자 상호인 Кафе Стамбул을 보여 주면', 'show the Cyrillic name, Кафе Стамбул, to the driver'],
+    ['기사에게 보여 줄 주소는 სტალინის გამზირი 입니다', 'The address to show is სტალინის გამზირი.'],
+    ['왓 아룬(วัดอรุณ)은 강가에 있습니다', 'Wat Arun stands by the river'],
+    ['간판에는 «Столовая»라고 적혀 있습니다', 'the sign for a canteen'],
+    ['*Спасибо*는 고맙다는 말입니다', 'the word for thank you'],
+    ['카푸친스 람블라와 休憩時間, 早午餐', 'Rambla dels Caputxins'],
+  ]) assert.deepEqual(strayScript(s, en), [], s);
+});
+
 test('untranslatedQuestion: an English FAQ question beside a translated answer', async () => {
   const { untranslatedQuestion } = await import('./translation-leak.mjs');
   assert.equal(untranslatedQuestion('zh', 'Do I need a reservation at The Pink Door?'), true);

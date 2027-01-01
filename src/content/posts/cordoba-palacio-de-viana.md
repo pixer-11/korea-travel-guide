@@ -100,7 +100,7 @@ It's busy here, especially at weekends. The calmest time is 10am–11am on weekd
 
 At weekends, try not to come between 11am and 3pm, or between 5pm and 6pm. That's when the patios fill and photos get harder. On Saturday the quieter window falls between those two busy periods, roughly 3pm–4pm. That doesn't work on Sunday, because the palace closes at 3pm.
 
-It opens 10am–7pm from Tuesday to Saturday and 10am–3pm on Sunday, and it's closed on Mondays. In July and August, the hottest months, it opens 9am–3pm from Tuesday to Sunday instead. On public holidays it also closes at 3pm.
+It opens 10am–7pm from Tuesday to Saturday and 10am–3pm on Sunday, and it's closed on Mondays. In July and August, the hottest months, it opens 9am–3pm from Tuesday to Sunday instead. On public holidays it also closes at 3pm, but it is shut all day on 25 December and on 1 and 6 January.
 
 ## Seasons and the May Patios
 

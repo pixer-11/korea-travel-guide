@@ -1,6 +1,6 @@
 ---
 title: 'Le Jardin Extraordinaire: Nantes Travel Guide (4.4★)'
-description: Le Jardin Extraordinaire sits in the Malakoff district of Nantes, built into a disused quarry with cliff walls, palms, banana trees and a man-made waterfall. 4.4★ (4,908 reviews). What visitors say, hours, and tips.
+description: Le Jardin Extraordinaire sits at Chantenay in Nantes, built into a disused quarry with cliff walls, palms, banana trees and a man-made waterfall. 4.4★ (4,908 reviews). What visitors say, hours, and tips.
 country: France
 region: Nantes
 category: attraction
@@ -48,7 +48,7 @@ place:
 tags:
   - nantes
   - park
-quickAnswer: Le Jardin Extraordinaire sits in the Malakoff district of Nantes, built into a disused quarry with cliff walls, palms, banana trees and a man-made waterfall. It's free to enter and opens daily at 8:30am. It closes between 5:15pm and 6pm from November to mid-March, and at 9:30pm or 10pm the rest of the year. Go on a weekday between 9am and 10am to have the cascade and quarry paths largely to yourself. Saturday and Sunday afternoons from 1pm draw the biggest crowds.
+quickAnswer: Le Jardin Extraordinaire sits at Chantenay in Nantes, built into a disused quarry with cliff walls, palms, banana trees and a man-made waterfall. It's free to enter and opens daily at 8:30am. It closes between 5:15pm and 6pm from November to mid-March, and at 9:30pm or 10pm the rest of the year. Go on a weekday between 9am and 10am to have the cascade and quarry paths largely to yourself. Saturday and Sunday afternoons from 1pm draw the biggest crowds.
 faq:
   - q: How much does it cost to visit Le Jardin Extraordinaire?
     a: Entry is free. There's no ticket booth or booking required.
@@ -59,13 +59,13 @@ faq:
   - q: How long should I plan for a visit?
     a: Most people spend 45 minutes to an hour walking the full loop of upper and lower paths; a quick look at the cascade alone takes less.
   - q: How do I get there?
-    a: The garden is at 1 Rue Joseph Cholet in the Malakoff district, south of central Nantes near the Loire. Check current tram routes and stops before your trip, or reach it by bike along the riverside paths.
+    a: The garden is at 1 Rue Joseph Cholet, in the former Miséry quarry at Chantenay. Take tram line 1 to Gare Maritime or bus 81 to Gassendi, or reach it by bike along the riverside paths.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
-Nantes has plenty of formal gardens, but this one is built inside a hole in the ground. Le Jardin Extraordinaire occupies a former quarry in the Malakoff neighbourhood, and the granite walls that were cut away for building stone now form a natural amphitheatre around the plants.
+Nantes has plenty of formal gardens, but this one is built inside a hole in the ground. Le Jardin Extraordinaire occupies the former Miséry quarry at Chantenay, and the granite walls that were cut away for building stone now form a natural amphitheatre around the plants.
 
 That geology is the whole point. Quarrying left sheer rock faces up to several storeys high, and the garden's designers used the resulting microclimate, sheltered, humid, sun-trapped, to grow things that have no business surviving a French winter outdoors.
 
@@ -75,11 +75,11 @@ Palms and banana trees crowd the quarry floor, their leaves ragged in places fro
 
 Paths climb along ledges and switchback down to the base, so you get the garden from above and below. Give yourself 45 minutes to an hour if you want to walk the full loop rather than just the lower terrace.
 
-## Finding it in Malakoff
+## Finding it at Chantenay
 
-The address is 1 Rue Joseph Cholet, in the Malakoff district on the south side of central Nantes, a short walk from the Loire. It's a residential area rather than a tourist strip, so the garden feels tucked into ordinary streets rather than fenced off as an attraction.
+The address is 1 Rue Joseph Cholet, at Chantenay, near the Loire. It's a residential area rather than a tourist strip, so the garden feels tucked into ordinary streets rather than fenced off as an attraction.
 
-Nantes' tram network reaches this part of the city; check current stops before you go, since routes shift. Coming by bike along the riverside paths is common too, and there's no fee to enter.
+Take tram line 1 to Gare Maritime or bus 81 to Gassendi. Coming by bike along the riverside paths is common too, and there's no fee to enter.
 
 ## When to go
 
@@ -103,6 +103,6 @@ This is a well-known stop on the Nantes park circuit, not a secret, so the crowd
 - Avoid Saturday and Sunday afternoons from 1pm if you dislike crowds
 - Wear shoes with grip; the paths near the cascade stay damp
 - Bring water in warmer months, since the quarry traps heat
-- Combine it with a walk through Malakoff's residential streets, since there's little commercial activity immediately around the garden itself
+- Combine it with a walk from belvedere to belvedere and a break in Bas-Chantenay
 
-There's no ticket booth and no formal entry procedure since admission is free, so the etiquette here is the same as any French public garden: keep to the marked paths near the cliff edges, and expect it to feel more like a neighbourhood green space than a curated tourist site, because that's exactly what it is for the people of Malakoff.
+There's no ticket booth and no formal entry procedure since admission is free, so the etiquette here is the same as any French public garden: remember that dogs are not allowed, keep to the marked paths near the cliff edges, and expect it to feel more like a neighbourhood green space than a curated tourist site, because that's exactly what it is for the people of Chantenay.

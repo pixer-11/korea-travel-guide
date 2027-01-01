@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: iloilo-national-museum-of-the-philippines-iloilo
-srcHash: '35742d0453d0'
+srcHash: '604d5c423380'
 title: 'Museo Nacional de Filipinas: Guía de viaje de Iloilo'
 description: 'El Museo Nacional de Filipinas - Iloilo ocupa la antigua cárcel provincial de Iloilo, en Bonifacio Drive, dentro del complejo del Capitolio Provincial. 4.7★ (182 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Museo Nacional de Filipinas - Iloilo ocupa la antigua cárcel provincial de Iloilo, en Bonifacio Drive, dentro del complejo del Capitolio Provincial. Abre todos los días de 9:00 a 18:00, la entrada es gratuita y se puede recorrer todo con comodidad en 1,5 a 2 horas. Conviene ir un día de semana por la mañana si se quiere tener las salas para uno mismo: incluso para los estándares de Iloilo, sigue siendo un lugar tranquilo y poco conocido.'
@@ -20,19 +20,19 @@ faq:
 
 ## Por qué visitarlo
 
-Esta no es la experiencia de un museo abarrotado y acordonado. Es un paseo tranquilo y bien curado por el pasado profundo de Panay, y es probable que se comparta cada sala con apenas un puñado de otros visitantes.
+Esta no es la experiencia de un museo abarrotado y acordonado. Es un paseo tranquilo y bien curado por el patrimonio de Bisayas Occidentales, y es probable que se comparta cada sala con apenas un puñado de otros visitantes.
 
 El propio edificio ya justifica la visita. Se trata de la antigua cárcel provincial de Iloilo, un edificio restaurado de la época colonial estadounidense, con techos altos, ventanas altas y anchas escaleras de madera que crujen al pisarlas. La luz entra por las ventanas superiores e ilumina los pisos pulidos, y todo el lugar tiene el sosiego pausado de una sala de lectura provinciana, no el ambiente de una gran institución urbana.
 
 ## Qué hay dentro
 
-La colección avanza de forma cronológica y resulta más sustanciosa de lo que sugiere la modesta fachada del edificio.
+Entre las exposiciones permanentes hay una sobre tejeduría y otra sobre geología.
 
-- Planta baja: hallazgos arqueológicos de Panay, entre ellos vasijas funerarias centenarias, adornos de oro y cerámica de comercio recuperada en sitios locales
-- Planta alta: exhibiciones sobre el papel de Iloilo en la Revolución filipina y sobre los oficios textiles y marítimos de los visayas
-- Un espacio de galería rotativo dedicado a muestras temporales de arte y cultura regional
+- **Habol Panay**: los textiles de Bisayas Occidentales, como el hablon, la piña-seda, la seda, el bordado y el encaje de bolillos
+- **Geología y Paleontología**: la historia geológica de Bisayas Occidentales, con fósiles de dientes de elefantes y estegodontes
+- También se exhiben esculturas en piedra de Panay, la estatua original del expresidente Manuel A. Roxas y piedras preciosas de Antique
 
-Conviene observar de cerca las vasijas funerarias y las piezas de oro: buena parte proviene de la propia Panay, de modo que se está ante objetos ligados directamente a la tierra sobre la que se asienta la ciudad. Los rótulos están en inglés y en filipino, con el detalle suficiente para leerlos con calma sin necesidad de un guía.
+Conviene observar de cerca la exposición de tejeduría, que tiene una sección sobre las materias primas con las que se hace la tela. Los rótulos están en inglés y en filipino, con el detalle suficiente para leerlos con calma sin necesidad de un guía.
 
 ## Cómo llegar
 
@@ -55,8 +55,8 @@ Conviene tratarlo como los ilonggos tratan sus sitios patrimoniales más pequeñ
 - **Costo**: La entrada ha sido históricamente gratuita en las sucursales del Museo Nacional en toda Filipinas; conviene llevar una identificación válida por si se exige registrarse en la puerta.
 - **Horario**: Conviene llegar justo a las 9:00 en un día de semana. Es probable tener la planta baja para uno mismo durante la primera media hora.
 - **Etiqueta**: Por lo general se permite fotografiar sin flash, pero conviene consultar al personal antes de hacer fotos en cualquier exhibición temporal, ya que las normas varían según la muestra.
-- **Marque su propio ritmo**: Conviene empezar arriba, con las exhibiciones de la era revolucionaria, y bajar después hacia la arqueología; la mayoría de los visitantes lo hace al revés y termina apresurando lo mejor al final.
-- **Converse con el personal**: Como el número de visitantes es bajo, los encargados suelen tener tiempo para señalar piezas excavadas en las cercanías que no cuentan con mucha señalización.
+- **Marque su propio ritmo**: Conviene reservar tiempo para las dos exposiciones, la de tejeduría y la de geología.
+- **Converse con el personal**: Como el número de visitantes es bajo, los encargados suelen tener tiempo para señalar piezas que no cuentan con mucha señalización.
 
 El error que comete la mayoría de los turistas es meter esta visita en un recorrido apresurado junto con la Iglesia de Molo y la Catedral de Jaro, dedicándole apenas quince minutos. Vale la pena darle la hora larga que merece: cualquier día se es uno de los relativamente pocos visitantes, y las salas premian una lectura lenta y sin prisas en lugar de un paso rápido.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bordeaux-jardin-public
-srcHash: '52a9708d6406'
+srcHash: '5d5342ab3615'
 title: 'Jardin public: Guía de viaje de Burdeos (4,6★)'
-description: 'El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el extremo norte del barrio de Chartrons, abierto todos los días desde las 7:00. 4,6★ (14.726 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el extremo norte del barrio de Chartrons, abierto todos los días desde las 7:00. En invierno cierra a las 18:00 y en verano llega a estar abierto hasta las 21:00. Se trata de un lugar muy visitado, así que las mañanas resultan más tranquilas que las tardes de fin de semana. Merece la pena acercarse por el lago, los senderos del arboreto y el museo de historia natural que alberga, y conviene reservar una hora o dos para la visita.
+description: 'El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el borde occidental del barrio de Chartrons, abierto todos los días desde las 7:00. 4,6★ (14.726 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el borde occidental del barrio de Chartrons, abierto todos los días desde las 7:00. En invierno cierra a las 18:00 y en verano llega a estar abierto hasta las 21:00. Se trata de un lugar muy visitado, así que las mañanas resultan más tranquilas que las tardes de fin de semana. Merece la pena acercarse por el lago, los senderos del arboreto y el museo de historia natural que alberga, y conviene reservar una hora o dos para la visita.
 faq:
   - q: ¿Cuál es el horario de apertura del Jardin public?
     a: Abre todos los días a las 7:00. Cierra a las 18:00 de noviembre a mediados de febrero, a las 19:00 desde mediados de febrero hasta marzo y en octubre, a las 20:00 en abril, mayo y septiembre, y a las 21:00 de junio a agosto.
@@ -18,9 +18,9 @@ faq:
     a: El parque limita con el barrio de Chartrons, conocido por sus tiendas de antigüedades, panaderías y bares de vinos, a un corto paseo desde cualquiera de las entradas del parque.
 ---
 
-Burdeos trazó este parque en 1746 como un jardín francés de estilo formal, y lo transformó a partir de la década de 1850 en el estilo paisajista inglés que conserva hasta hoy: senderos de grava sinuosos, un lago con una pequeña isla y extensiones de césped en lugar de parterres. Esa historia explica por qué el lugar no parece tanto una plaza como una finca campestre trasplantada a la ciudad.
+Burdeos trazó este parque en 1746 como un jardín francés de estilo formal, y lo transformó a partir de la década de 1850 en el estilo paisajista inglés que conserva hasta hoy: senderos de grava sinuosos, un lago con dos islas y extensiones de césped en lugar de parterres. Esa historia explica por qué el lugar no parece tanto una plaza como una finca campestre trasplantada a la ciudad.
 
-El recinto se extiende a lo largo de la Rue du Jardin public, lindando con el barrio de Chartrons, uno de los antiguos barrios de comerciantes de vino de Burdeos. Entrando por Cours de Verdun o por Rue Fondaudège, uno se encuentra enseguida en los caminos de grava, a la sombra de cedros y plátanos centenarios.
+El recinto se extiende a lo largo de la Rue du Jardin public, lindando con el barrio de Chartrons, uno de los antiguos barrios de comerciantes de vino de Burdeos. Entrando por Cours de Verdun o por Rue de la Course, uno se encuentra enseguida en los caminos de grava, a la sombra de cedros y plátanos centenarios.
 
 ## El lago y el arboreto
 
@@ -30,7 +30,7 @@ Bancos bordean la orilla del agua, y es en esta zona donde el parque se muestra 
 
 ## Museo y teatro de marionetas
 
-El Muséum de Bordeaux, el museo de historia natural de la ciudad, se encuentra dentro del propio parque. Reúne colecciones sobre la fauna regional, piezas de taxidermia y los ecosistemas de Aquitania, y resulta una buena alternativa si llueve durante la visita.
+El Muséum de Bordeaux, el museo de historia natural de la ciudad, se encuentra dentro del propio parque y cierra los lunes y la mayoría de los días festivos. Reúne colecciones sobre la fauna regional, piezas de taxidermia y los ecosistemas de Aquitania, y resulta una buena alternativa si llueve durante la visita.
 
 También funciona en el recinto un teatro de marionetas (théâtre de marionnettes), con funciones que suelen programarse los fines de semana y durante las vacaciones escolares, dirigidas a un público infantil. Conviene consultar los horarios vigentes localmente, ya que los días de función varían según la temporada.
 

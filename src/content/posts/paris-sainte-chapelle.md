@@ -50,7 +50,7 @@ faq:
   - q: When is the quietest time to visit?
     a: It's quietest from 9am to 10am on weekdays and busy from 1pm to 3pm, while weekends get heavy between 1pm and 5pm. From April to September, 5pm on a weekday is also a quiet time to arrive. A weekday morning arrival is the safest bet to avoid the worst of it. Sainte-Chapelle opens daily from 9am to 5pm from 1 October to 31 March and from 9am to 7pm from 1 April to 30 September, with last admission at 4:30pm and 6:30pm respectively. It closes on 1 January, 1 May and 25 December.
   - q: How much does it cost and do I need to book ahead?
-    a: Check current prices on the official site before going, as they change; a combined ticket with the Conciergerie next door is usually available, though not while the Conciergerie is closed for works (its reopening is planned for January 2027). Booking a timed slot online is strongly recommended over walking up. Groups of eight or more must book in advance.
+    a: Check current prices on the official site before going, as they change; a combined ticket with the Conciergerie next door is usually available, but check that it is on offer, because the Conciergerie's medieval rooms have been closed for major renovation since 1 January 2027. Booking a timed slot online is strongly recommended over walking up. Groups of eight or more must book in advance.
   - q: How long should I spend there?
     a: Most visitors need 45 minutes to an hour, including the security check at the shared courtyard entrance with the Palais de Justice.
   - q: What's nearby if I want to combine the visit?
@@ -77,11 +77,11 @@ Sainte-Chapelle shares its courtyard with the Palais de Justice, so there's an a
 - Buy timed tickets online in advance; the on-site queue for walk-ups can run 45+ minutes in season
 - Groups of eight or more must book ahead
 
-A combined ticket with the neighbouring Conciergerie is usually available and worth it if you're visiting both on the same day, but it is suspended while the Conciergerie is closed for works (reopening planned for January 2027).
+A combined ticket with the neighbouring Conciergerie is usually available and worth it if you're visiting both on the same day, but check that it is on offer first. The Conciergerie's medieval rooms closed for major renovation on 1 January 2027, with no reopening date given, and its Revolution prison exhibition is due to reopen in January 2027.
 
 ## When to actually see the glass
 
-The windows face east, south, and west, so morning light hits differently than afternoon. Clear mornings between roughly 10am and noon tend to give the strongest color transmission through the eastern panels; by mid-afternoon on a sunny day the western rose window catches fire instead. Overcast days flatten the effect considerably, so if you have flexibility, check the forecast before picking your slot.
+With the rose window in the west wall, there is stained glass on all four sides, so morning light hits differently than afternoon. Clear mornings between roughly 10am and noon tend to give the strongest color transmission through the eastern panels; by mid-afternoon on a sunny day the western rose window catches fire instead. Overcast days flatten the effect considerably, so if you have flexibility, check the forecast before picking your slot.
 
 Because the space is small and very popular (this is one of the most-reviewed monuments in Paris), even a "quiet" hour will have a crowd. Nobody visits alone here; plan for shared elbow room near the windows.
 

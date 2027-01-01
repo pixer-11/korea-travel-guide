@@ -29,7 +29,7 @@ place:
   businessStatus: OPERATIONAL
   lat: 37.797758699999996
   lng: 128.9167205
-  phone: +82 033 ext. 6530171
+  phone: +82 33-653-0171
   openingHours:
     - 'Monday: Open 24 hours'
     - 'Tuesday: Open 24 hours'

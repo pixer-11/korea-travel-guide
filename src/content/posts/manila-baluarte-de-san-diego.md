@@ -63,19 +63,19 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 8am and 9am, or weekends between 8am and 10am, right after opening. Weekend afternoons from 1pm to 5pm get noticeably busier.
   - q: How do I get to Baluarte de San Diego?
-    a: It's on Sta. Lucia St. inside Intramuros, a short walk from Fort Santiago's main gate. Enter through the Sta. Lucia or Victoria gates, or take a taxi/ride-hail directly there.
+    a: It's on Sta. Lucia St. in the southwest corner of Intramuros. Enter through the Sta. Lucia or Victoria gates, or take a taxi/ride-hail directly there.
   - q: What are the opening hours?
     a: It's open daily from 8am to 5pm, with no variation across the week. Last admission is at 4pm.
   - q: What else is nearby?
-    a: Fort Santiago, Manila Cathedral, San Agustin Church, and Casa Manila are all within easy walking distance inside Intramuros.
+    a: Manila Cathedral, San Agustin Church and Casa Manila are within easy walking distance inside Intramuros. Fort Santiago is farther, more than a kilometre away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Most visitors to Intramuros beeline for Fort Santiago and miss this one entirely. Baluarte de San Diego sits just southwest of it, a bastion built after Fort Santiago that rarely has more than a handful of people wandering its ramparts.
+Most visitors to Intramuros beeline for Fort Santiago and miss this one entirely. Baluarte de San Diego is at the other end of the walled city, in its southwest corner, a bastion built after Fort Santiago that rarely has more than a handful of people wandering its ramparts.
 
 That quiet is the point. You descend stone ramps into a grassy amphitheater ringed by thick 16th-century walls, and the traffic noise of Manila just falls away.
 
@@ -91,8 +91,8 @@ Climb to the top tier and you get a clean sightline over the Intramuros walls to
 
 Baluarte de San Diego sits on Sta. Lucia St., inside the walled city of Intramuros, Manila.
 
-- Nearest reference point: it's a short walk south of Fort Santiago's main gate, on the same western edge of Intramuros
-- From outside the walls, enter through the Sta. Lucia or Victoria gates and follow signs toward Fort Santiago. The bastion is on the approach
+- Nearest reference point: it is the southern tip of the walls, more than a kilometre south of Fort Santiago
+- From outside the walls, enter through the Sta. Lucia or Victoria gates and head south to the southwest corner of the walls
 - Taxis and ride-hailing apps can drop you at the Sta. Lucia St. entrance directly
 - Calesa (horse-drawn carriage) tours around Intramuros typically pass right by it
 
@@ -108,7 +108,7 @@ Manila's dry season, roughly November through April, is more comfortable for the
 
 ## How to visit like a local
 
-Because it's still under-the-radar relative to Fort Santiago next door, you can treat it as a genuine breather rather than a checklist stop.
+Because it's still under-the-radar relative to Fort Santiago, you can treat it as a genuine breather rather than a checklist stop.
 
 - Arrive at opening on a weekday if you can. The calmest window is 8–9am, and the light is best for photos
 - Wear shoes with grip; the stone ramps and stairs are worn smooth and get slick after rain
@@ -120,6 +120,6 @@ Locals treat this less as a bucket-list photo op and more as a shortcut through 
 
 ## Nearby to pair it with
 
-Fort Santiago is a five-minute walk and the natural next stop, along with the Manila Cathedral and San Agustin Church a bit further into the walled city. Casa Manila, a restored Spanish-colonial house museum, sits near San Agustin if you want interior architecture to balance the bastion's exposed stonework.
+Manila Cathedral and San Agustin Church are natural next stops inside the walled city, while Fort Santiago, at its northwest tip, is a longer walk. Casa Manila, a restored Spanish-colonial house museum, sits near San Agustin if you want interior architecture to balance the bastion's exposed stonework.
 
 Give the bastion itself 45 minutes to an hour, long enough to walk the full ring, see the bonsai plots, and climb to the bay-facing viewpoint without rushing.

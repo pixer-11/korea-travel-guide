@@ -64,9 +64,9 @@ faq:
     a: The 7.75-ton bell rings at noon on the first Sunday of each month and on special occasions, not as part of the regular visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
-Grosse Cloche is a gatehouse, not a church tower, though the bell inside makes people assume otherwise. It straddles Rue Saint-James on two round turrets with pointed slate roofs, all that remains of Bordeaux's medieval city wall. Cars and pedestrians pass directly beneath the arch, which is how most visitors first see it, craning their necks from street level.
+Grosse Cloche is a gatehouse, not a church tower, though the bell inside makes people assume otherwise. It straddles Rue Saint-James on two round turrets with pointed slate roofs, one of the few civic monuments, along with Porte Cailhau, that Bordeaux keeps from the Middle Ages. Cars and pedestrians pass directly beneath the arch, which is how most visitors first see it, craning their necks from street level.
 
 The bell itself hangs in the belfry above what was once a holding cell for juvenile prisoners. It rings at noon on the first Sunday of each month and on special occasions, so don't expect to hear it on an ordinary visit. The dungeon below adds a darker layer to a monument most people photograph for its facade alone.
 
@@ -86,4 +86,4 @@ Since access is guided and time-boxed, don't expect to linger. The 30-minute tou
 
 Rue Saint-James runs through Bordeaux's historic core, an easy walk from Place Saint-Pierre and the Saint-Michel quarter. The street itself narrows right at the gate, a reminder that this was once a checkpoint into the walled city rather than a monument built for show. The nearby buildings are stone-fronted townhouses typical of the neighborhood, so the gate doesn't announce itself with signage, just the sudden turrets overhead.
 
-Pair a visit with a wander toward the Saint-Michel basilica and its flea market streets, a ten-minute walk south. Because entry hours are so restricted, most itineraries treat Grosse Cloche as a five-minute photo stop and save the guided climb for whichever day matches their schedule. If the bell tower slot matters to you, build your Bordeaux day around the Monday or Saturday times rather than the other way around.
+Pair a visit with a wander toward the Saint-Michel basilica and its flea market streets, a few minutes' walk east. Because entry hours are so restricted, most itineraries treat Grosse Cloche as a five-minute photo stop and save the guided climb for whichever day matches their schedule. If the bell tower slot matters to you, build your Bordeaux day around the Monday or Saturday times rather than the other way around.

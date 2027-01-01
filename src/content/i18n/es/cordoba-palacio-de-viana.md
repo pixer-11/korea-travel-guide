@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cordoba-palacio-de-viana
-srcHash: 'eb296d4f9edf'
+srcHash: '5032b976a07e'
 title: 'Palacio de Viana: guía de viaje de Córdoba (4.5★)'
 description: En la plaza de Don Gome, dentro del barrio de Santa Marina y al norte de la Mezquita, se alza el Palacio de Viana, un palacio renacentista célebre por sus doce patios y su jardín formal. Con una valoración de 4.5★ (15,203 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la plaza de Don Gome, dentro del barrio cordobés de Santa Marina y al norte de la Mezquita, se encuentra el Palacio de Viana, un palacio renacentista famoso por sus doce patios y su jardín formal. Conviene reservar entre 1.5 y 2 horas para la visita. Los días laborables, el momento más tranquilo es de 10:00 a 11:00; el fin de semana, procure no llegar entre las 11:00 y las 15:00. Cierra los lunes y los domingos cierra a las 15:00.
@@ -55,7 +55,7 @@ El palacio recibe mucho público, sobre todo en fin de semana. El momento más t
 
 En fin de semana, procure no ir entre las 11:00 y las 15:00 ni entre las 17:00 y las 18:00, cuando los patios se llenan y hacer fotos resulta más complicado. El sábado, la franja más tranquila queda entre esos dos periodos de mayor afluencia, aproximadamente de 15:00 a 16:00. El domingo no sirve, porque el palacio cierra a las 15:00.
 
-Abre de martes a sábado de 10:00 a 19:00 y el domingo de 10:00 a 15:00; los lunes cierra. En julio y agosto, los meses más calurosos, abre en cambio de martes a domingo de 9:00 a 15:00. Los festivos también cierra a las 15:00.
+Abre de martes a sábado de 10:00 a 19:00 y el domingo de 10:00 a 15:00; los lunes cierra. En julio y agosto, los meses más calurosos, abre en cambio de martes a domingo de 9:00 a 15:00. Los festivos también cierra a las 15:00, pero el 25 de diciembre y el 1 y el 6 de enero permanece cerrado todo el día.
 
 ## Las estaciones y los patios de mayo
 

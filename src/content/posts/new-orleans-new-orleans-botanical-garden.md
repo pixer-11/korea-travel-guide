@@ -74,7 +74,7 @@ faq:
     a: Yes, the New Orleans Museum of Art sits right nearby, and City Park's oak-lined paths and, on weekends, the Train Garden make for an easy add-on to the same visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -86,7 +86,7 @@ It's rated among the most-loved attractions in the city, and once you're inside 
 
 ## Getting there
 
-The garden sits inside City Park, at 5 Victory Ave, on the north side of the park near the New Orleans Museum of Art.
+The garden sits inside City Park, at 5 Victory Ave, in the southern part of the park near the New Orleans Museum of Art.
 
 - **By car:** free parking is available throughout the park. The closest car parks are off Victory Avenue, a short walk from the garden entrance.
 - **By streetcar:** the Canal–City Park line ends near the New Orleans Museum of Art, and from there it's a 10–15 minute walk through the park to the garden.
@@ -98,7 +98,7 @@ Don't rush the greenhouses. They're where the collection gets specific. Look for
 
 - The **orchid house**, humid and dim, packed with blooms rotated seasonally
 - A dense **cactus and succulent** collection, some specimens decades old
-- The **Conservatory of the Two Sisters**, a glass pavilion good for a shaded pause
+- The **Conservatory of the Two Sisters**, with its Living Fossils and Tropical Rainforest exhibits
 - **Seasonal plant sales**, held periodically and worth timing a visit around if you're a gardener yourself
 
 Outside, follow the garden's original WPA-era paths past reflecting pools and sculpture gardens. The Train Garden, a miniature railway winding through scaled-down local landmarks, is a highlight if you're visiting with kids. The trains run only on Saturdays and Sundays.

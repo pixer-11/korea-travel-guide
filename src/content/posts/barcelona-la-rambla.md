@@ -1,6 +1,6 @@
 ---
 title: 'La Rambla: Barcelona Travel Guide (4.3★)'
-description: La Rambla is Barcelona's mile-long pedestrian boulevard linking Plaça de Catalunya to the old harbor at Port Vell. Walk it once for the architecture and people-watching, but eat and shop elsewhere. 4.3★ (10,661 reviews). What visitors say, hours, and tips.
+description: La Rambla is Barcelona's 1.2-kilometer pedestrian boulevard linking Plaça de Catalunya to the old harbor at Port Vell. Walk it once for the architecture and people-watching, but eat and shop elsewhere. 4.3★ (10,661 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: hidden-gem
@@ -26,7 +26,7 @@ place:
 tags:
   - barcelona
   - La Rambla and Gothic Quarter
-quickAnswer: La Rambla is Barcelona's mile-long pedestrian boulevard linking Plaça de Catalunya to the old harbor at Port Vell. Walk it once for the architecture and people-watching, but eat and shop elsewhere. It's one of the most-visited streets in Europe, so go at first light (before 9am) if you want the plane trees and the facades without the crowds. Budget 30-45 minutes to walk it end to end, longer if you detour into the Gothic Quarter or El Raval side streets.
+quickAnswer: La Rambla is Barcelona's 1.2-kilometer pedestrian boulevard linking Plaça de Catalunya to the old harbor at Port Vell. Walk it once for the architecture and people-watching, but eat and shop elsewhere. It's one of the most-visited streets in Europe, so go at first light (before 9am) if you want the plane trees and the facades without the crowds. Budget 30-45 minutes to walk it end to end, longer if you detour into the Gothic Quarter or El Raval side streets.
 faq:
   - q: How long does it take to walk La Rambla?
     a: The full stretch from Plaça de Catalunya to the Columbus Monument takes about 20-30 minutes at a steady pace, but budget 45 minutes to an hour if you want to pause at the Boqueria entrance, Plaça Reial, and the Liceu area.
@@ -40,7 +40,7 @@ faq:
     a: Most locals skip them. Prices tend to be higher and quality lower than a block or two away in El Raval or the Gothic Quarter, where you'll find better-value tapas bars and restaurants.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -56,9 +56,9 @@ If you're coming from the Gothic Quarter, any of the small side streets off the 
 
 ## What to see along the way
 
-Start at Plaça de Catalunya and head south. Early on you'll pass Font de Canaletes, a modest cast-iron drinking fountain that's become a ritual stop for FC Barcelona fans celebrating titles. Legend says drinking from it guarantees a return to the city. Further down, the Boqueria Market's wrought-iron entrance sign marks a worthwhile detour (it's one block off the main walkway, not directly on it).
+Start at Plaça de Catalunya and head south. Early on you'll pass Font de Canaletes, a modest cast-iron drinking fountain that's become a ritual stop for FC Barcelona fans celebrating titles. Legend says drinking from it guarantees a return to the city. Further down, near the Liceu, the Boqueria Market's wrought-iron entrance sign marks a worthwhile stop, with the way in straight off La Rambla.
 
-Continue past the Liceu opera house, one of Europe's great 19th-century theaters, rebuilt after a fire in the 1990s, and the Royal Academy of Fine Arts before reaching Plaça Reial, an arcaded 19th-century square tucked just off the boulevard with palm trees and Gaudí's early lamppost designs. The walk ends at the Columbus Monument, a cast-iron column pointing, somewhat inaccurately, out to sea, with the marina and the Maremagnum shopping complex just beyond.
+Continue past the Liceu opera house, one of Europe's great 19th-century theaters, rebuilt after a fire in the 1990s, and on to Plaça Reial, an arcaded 19th-century square tucked just off the boulevard with palm trees and Gaudí's early lamppost designs. The walk ends at the Columbus Monument, a cast-iron column pointing, somewhat inaccurately, out to sea, with the marina and the Maremagnum shopping complex just beyond.
 
 ## When to go
 
