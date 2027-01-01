@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brisbane-brisbane-australia-temple
-srcHash: 'b7e035679c38'
+srcHash: '61c0314f0fde'
 title: 'Templo de Brisbane, Australia: guía de viaje (4.8★)'
 description: El Templo de Brisbane, Australia, se alza en el 200 de River Terrace, en Kangaroo Point. Con 4.8★ (271 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 200 de River Terrace, en Kangaroo Point, se alza el Templo de Brisbane, Australia (Brisbane Australia Temple). Pertenece a la Iglesia de Jesucristo de los Santos de los Últimos Días. Cualquiera puede pasear por sus jardines y fotografiar su fachada blanca, que domina el río Brisbane, pero al interior solo acceden los miembros que tienen una recomendación para el templo. Permanece cerrado los domingos y los lunes. Como la mayor afluencia se concentra los sábados de 8am a 7pm, conviene ir entre semana.
@@ -76,7 +76,7 @@ El templo se encuentra en 200 River Terrace, Kangaroo Point QLD 4169, justo enfr
 La visita al templo encaja bien en una tarde más amplia por Kangaroo Point. En los alrededores se encuentran:
 
 - **Kangaroo Point Cliffs:** las paredes de una antigua cantera de roca volcánica, con escaladores durante el día e iluminación artificial al caer la noche. También hay praderas para hacer pícnic y escaleras que bajan hasta el río.
-- **Story Bridge:** este puente voladizo de acero se sitúa en el extremo norte de la península. Puede cruzarse por sus pasarelas peatonales y también se ofrece una escalada guiada.
+- **Story Bridge:** este puente voladizo de acero se sitúa en el extremo norte de la península. Puede cruzarse por la pasarela peatonal del lado del centro y también se ofrece una escalada guiada.
 - **South Bank:** a pie por el camino ribereño, pasando junto a los acantilados, le esperan los jardines de Parklands, la laguna de Streets Beach y las galerías del Cultural Centre.
 
 Para aprovechar mejor la luz, visite primero el templo y después diríjase a los acantilados mientras el sol se pone tras las torres del centro. Es una forma serena de empezar una tarde animada junto al río.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: istanbul-istanbul-archaeological-museums
-srcHash: '1c4f77f4acb3'
+srcHash: 'c239aad9bbe2'
 title: 'Museos Arqueológicos de Estambul: Guía de Viaje (4.6★)'
 description: 'Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días a las 9:00. 4.6★ (22.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días a las 9:00. Los fines de semana se llenan entre las 12:00 y las 18:00, así que conviene ir un día de semana por la mañana. Los museos cierran a las 18:30 en invierno y a las 22:00 de mayo a septiembre, y la taquilla cierra una hora antes. Reserva entre dos y tres horas para recorrer los tres edificios y las salas de sarcófagos, en especial el Sarcófago de Alejandro.
 faq:
   - q: ¿Cómo se llega a los Museos Arqueológicos de Estambul?
-    a: Se encuentran en Cankurtaran, Fatih, justo dentro de los jardines exteriores bajo el Palacio de Topkapı. La parada de tranvía más cercana es Gülhane, en la línea T1, a unos 5-10 minutos caminando por el Parque Gülhane.
+    a: Se encuentran en Cankurtaran, Fatih, justo dentro de los jardines exteriores bajo el Palacio de Topkapı. La entrada principal se ha trasladado a la plaza Gülhane, cerca de la parada Gülhane de la línea T1 del tranvía. Desde allí, la cuesta Osman Hamdi Bey (Osman Hamdi Bey Yokuşu) sube hasta los museos.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre dos y tres horas alcanzan para ver el edificio principal, el Pabellón de las Baldosas y el Museo del Oriente Antiguo. Si el tiempo es limitado, conviene priorizar la sala del Sarcófago de Alejandro en el edificio principal.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
@@ -24,9 +24,9 @@ Vale la pena dejarse llevar por esa casualidad. Se trata de una de las grandes c
 
 ## Los jardines antes de las galerías
 
-Empieza por fuera, no por dentro. El patio delantero y los jardines laterales albergan sarcófagos de mármol, tambores de columna y capiteles bizantinos apilados en hileras sueltas; algunos están etiquetados, otros simplemente quedaron donde cayeron hace décadas.
+Empieza por fuera, no por dentro. El patio, rediseñado, muestra al aire libre unas 140 piezas antiguas. Otras 38 bordean la cuesta Osman Hamdi Bey, el camino que sube desde la entrada de la plaza Gülhane.
 
-Es una buena zona de transición antes de entrar a las galerías principales, y una oportunidad poco común para tocar la piedra desgastada sin ninguna barrera de por medio.
+Es una buena zona de transición antes de entrar a las galerías principales, y una oportunidad poco común de ver de cerca la piedra desgastada sin una vitrina de por medio.
 
 ## La joya del edificio principal
 
@@ -44,11 +44,11 @@ Dedícale tiempo de verdad a esta sala. Las habitaciones contiguas guardan sarc�
 
 Al otro lado del patio se encuentra el Pabellón de las Baldosas, la estructura más antigua del recinto: un pabellón otomano del siglo XV recubierto de paneles de azulejos turquesa y cobalto. Hoy alberga cerámica y azulejería, y el propio edificio resulta tan digno de ver como lo que exhibe en su interior.
 
-El Museo del Oriente Antiguo, más pequeño y a menudo más tranquilo, conserva tratados hititas, leones de ladrillo esmaltado babilónicos procedentes del acceso a la Puerta de Ishtar y tablillas cuneiformes. No te lo saltes solo porque sea el más pequeño de los tres; es donde se encuentra la historia más antigua de todas.
+El Museo del Oriente Antiguo, más pequeño y a menudo más tranquilo, conserva tratados hititas, leones de ladrillo esmaltado babilónicos procedentes del acceso a la Puerta de Ishtar y tablillas cuneiformes. Reabrió el 6 de julio de 2026 tras unas obras de refuerzo, con las salas reorganizadas. No te lo saltes solo porque sea el más pequeño de los tres; es donde se encuentra la historia más antigua de todas.
 
 ## Cómo organizar el tiempo de visita
 
-Calcula entre dos y tres horas si quieres recorrer bien los tres edificios, o menos si solo buscas ver el Sarcófago de Alejandro. Algunas salas están cerradas mientras se reorganizan las exposiciones, entre ellas la de los sarcófagos con columnas y las del anexo dedicadas a Estambul a través de los siglos, Chipre, Siria y Palestina. El complejo se conecta con facilidad con un recorrido de medio día que incluya el Palacio de Topkapı y el Parque Gülhane.
+Calcula entre dos y tres horas si quieres recorrer bien los tres edificios, o menos si solo buscas ver el Sarcófago de Alejandro. Hay tres zonas cerradas al público: la sala 1 de la planta inferior del edificio principal, el anexo y el ala norte. El complejo se conecta con facilidad con un recorrido de medio día que incluya el Palacio de Topkapı y el Parque Gülhane.
 
 Los fines de semana entre las 12:00 y las 18:00 son el momento de mayor afluencia, así que una visita en día de semana o a primera hora de la mañana ofrece notablemente más espacio y tranquilidad frente a los grandes sarcófagos.
 

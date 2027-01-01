@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: stuttgart-old-castle
-srcHash: '953277112ed7'
+srcHash: 'abd44202bba4'
 title: 'Castillo Viejo: guía de viaje de Stuttgart (4.7★)'
 description: En plena Schillerplatz, en el corazón de Stuttgart, se alza el Castillo Viejo (Altes Schloss), que alberga parte del Museo Estatal de Wurtemberg y queda a pocos minutos a pie de las paradas de Stadtbahn de Charlottenplatz y Schlossplatz. Con una valoración de 4.7★ (2,064 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En plena Schillerplatz, en el corazón de Stuttgart, se alza el Castillo Viejo (Altes Schloss), que alberga parte del Museo Estatal de Wurtemberg y queda a pocos minutos a pie de las paradas de Stadtbahn de Charlottenplatz y Schlossplatz. Abre de martes a domingo, de 11am a 5pm, y cierra los lunes. Como los fines de semana hay mucha afluencia durante todo el horario de 11am–5pm, conviene ir entre semana siempre que sea posible.
+quickAnswer: En plena Schillerplatz, en el corazón de Stuttgart, se alza el Castillo Viejo (Altes Schloss), que alberga parte del Museo Estatal de Wurtemberg y queda a pocos minutos a pie de las paradas de Stadtbahn de Charlottenplatz y Schlossplatz. Abre de martes a domingo, de 11am a 5pm, y cierra los lunes, salvo los festivos. Como los fines de semana hay mucha afluencia durante todo el horario de 11am–5pm, conviene ir entre semana siempre que sea posible.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Castillo Viejo?
     a: Según la previsión, los fines de semana hay mucha afluencia durante todo el horario de apertura, de 11am a 5pm. Como no se señala ninguna hora especialmente tranquila, lo más recomendable es ir entre semana, de martes a viernes.
   - q: ¿Qué horario tiene el Castillo Viejo?
-    a: Abre de martes a domingo, de 11am a 5pm. Los lunes permanece cerrado.
+    a: Abre de martes a domingo, de 11am a 5pm. Los lunes permanece cerrado, salvo que sean festivos.
   - q: ¿Cómo se llega al Castillo Viejo en transporte público?
     a: Con el Stadtbahn hasta Charlottenplatz (U5, U6, U7, U12, U15) o hasta Schlossplatz; desde cualquiera de las dos paradas hay unos cinco minutos a pie. Desde la estación central (Hauptbahnhof), el paseo por la Königstraße lleva unos 15 minutos.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -48,7 +48,7 @@ La visita se presta a organizar media jornada en los alrededores. En la propia S
 
 ## Cuándo ir para esquivar las aglomeraciones del fin de semana
 
-No vaya en lunes, porque el museo cierra. De martes a domingo abre de 11am a 5pm.
+No vaya en lunes, porque el museo cierra, salvo si es festivo. De martes a domingo abre de 11am a 5pm.
 
 Los fines de semana hay mucha gente durante todo el horario, de 11am a 5pm. Si su viaje lo permite, elija un día laborable entre el martes y el viernes. Si solo puede ir en sábado o domingo, empiece por las joyas de la corona y la Kunstkammer, antes de que se llenen las salas más pequeñas.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pingxi-shifen-waterfall
-srcHash: '461c7a815ae3'
+srcHash: 'f8f8ba4eba38'
 title: 'Cascada de Shifen: guía de viaje de Pingxi (4,5★)'
 description: 'La cascada de Shifen —la más ancha de Taiwán, con 40 metros— está a unos 20 o 30 minutos a pie de la estación de Shifen. Cierra a las 17:00 de octubre a mayo y a las 18:00 de junio a septiembre. 4,5★ (29.608 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La cascada de Shifen —la más ancha de Taiwán, con 40 metros— está a unos 20 o 30 minutos a pie de la estación de Shifen, en el ramal de Pingxi. El parque abre todos los días a las 9:00 y cierra a las 17:00 de octubre a mayo (última entrada, 16:30) y a las 18:00 de junio a septiembre (última entrada, 17:30). Ve un día de semana entre las 9:00 y las 11:00, o antes de las 10:00 los fines de semana, para evitar la avalancha de entre 13:00 y 16:00. Reserva entre 45 minutos y una hora para el circuito y las plataformas de observación.
@@ -48,7 +48,7 @@ Date entre 45 minutos y una hora: suficiente para recorrer el sendero circular, 
 
 El parque abre todos los días a las 9:00. De octubre a mayo cierra a las 17:00, con última entrada a las 16:30. De junio a septiembre cierra a las 18:00, con última entrada a las 17:30; en 2026 el horario ampliado empezó el 1 de mayo. Cierra un solo día, la víspera del Año Nuevo Lunar. Las mañanas de días de semana entre las 9:00 y las 11:00 son el momento más tranquilo, con muchos menos grupos turísticos en el camino.
 
-Los fines de semana, llega entre las 9:00 y las 10:00 si puedes. Las multitudes aumentan de forma constante y alcanzan su punto máximo entre las 13:00 y las 16:00, cuando la plataforma y el puente se congestionan de verdad. La temporada de lluvias (de mayo a septiembre) aumenta el caudal y el volumen de la cascada, haciéndola más impresionante, pero también más concurrida y con más barro bajo los pies.
+Los fines de semana, llega entre las 9:00 y las 10:00 si puedes. Las multitudes aumentan de forma constante y alcanzan su punto máximo entre las 13:00 y las 16:00, cuando la plataforma y el puente se congestionan de verdad. Aquí llueve todo el año, sobre todo de septiembre a febrero, y la lluvia aumenta el caudal de la cascada, haciéndola más impresionante, pero también con más barro bajo los pies.
 
 ## Cómo visitarla como un local
 

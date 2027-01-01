@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bugis-lee-kong-chian-natural-history-museum-singapore
-srcHash: 'af9ab8f0011f'
+srcHash: '3810f5ba2751'
 title: 'Museo de Historia Natural Lee Kong Chian, Singapur: Guía de viaje'
 description: 'El Museo de Historia Natural Lee Kong Chian se encuentra en el campus de Kent Ridge de la Universidad Nacional de Singapur, al oeste de la isla, así que conviene calcular bien el tiempo del trayecto desde el centro. Valoración de 4,6★ (2.732 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Historia Natural Lee Kong Chian se encuentra en el campus de Kent Ridge de la Universidad Nacional de Singapur, al oeste de la isla, así que conviene calcular bien el tiempo del trayecto desde el centro. Su gran atractivo son los tres esqueletos montados de dinosaurios diplodócidos, apodados Apollonia, Prince y Twinky, junto a amplias galerías de especímenes conservados. Lo mejor es ir un día laborable por la mañana, antes de las 11h, para evitar la afluencia de fin de semana, que se concentra entre las 11h y las 18h.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
     a: Lo ideal es acudir un día laborable por la mañana, justo a la apertura, a las 10h. Los fines de semana hay mucha afluencia entre las 11h y las 18h, así que si solo puede ir en sábado o domingo, llegue lo más temprano posible.
   - q: ¿Cómo se llega sin coche?
-    a: Tome la línea Circle del metro (MRT) hasta la estación Kent Ridge y luego use el autobús lanzadera gratuito de la NUS (ISB, Internal Shuttle Bus) o suba caminando unos quince minutos cuesta arriba hasta el campus. Si prefiere ir en coche, también hay aparcamiento de pago dentro del campus.
+    a: Tome el metro (MRT) hasta Clementi y cambie allí, en la estación de autobuses, al autobús 96; bájese en la parada Raffles Hall. El autobús 151 también pasa por el museo. Desde la estación Kent Ridge, en la línea Circle, puede usar el autobús lanzadera gratuito de la NUS (ISB, Internal Shuttle Bus), con menos servicios los domingos y festivos. El aparcamiento del campus es de pago, salvo los domingos y festivos.
   - q: ¿Cuánto tiempo conviene dedicar a la visita del museo?
     a: La mayoría de los visitantes necesita entre hora y media y dos horas para ver el atrio de los dinosaurios y las galerías principales sin prisas. Al tratarse de un museo compacto, funciona muy bien como actividad de medio día.
   - q: ¿Abre el museo todos los días?
@@ -20,7 +20,7 @@ faq:
 
 ## Ubicación y cómo orientarse
 
-El museo se encuentra en el campus de Kent Ridge de la NUS, en 2 Conservatory Drive, a una buena media hora en coche o autobús desde el centro de la ciudad. Ocupa un edificio bajo y de líneas angulares, revestido de paneles oscuros de aluminio, cuyo diseño evoca una formación rocosa más que un bloque museístico convencional. Por dentro, la distribución es compacta: dos plantas principales que rodean un atrio central donde se exhiben los dinosaurios.
+El museo se encuentra en el campus de Kent Ridge de la NUS, en 2 Conservatory Drive, a una buena media hora en coche o autobús desde el centro de la ciudad. Ocupa un edificio macizo que parece una roca, con vegetación plantada en niveles sobre la fachada, cuyo diseño evoca formas naturales más que un bloque museístico convencional. Por dentro, la distribución es compacta: dos plantas principales que rodean un atrio central donde se exhiben los dinosaurios.
 
 Conviene planificarlo como una excursión independiente de medio día, idealmente combinada con un paseo por el cercano University Cultural Centre o por los senderos de Kent Ridge Park, si después queda energía.
 
@@ -44,9 +44,9 @@ Si el fin de semana es la única opción posible, es preferible llegar justo cua
 
 ## Cómo llegar sin coche
 
-No hay ninguna estación de metro justo a la puerta; la más cercana es Kent Ridge, en la línea Circle, desde donde hay que tomar un autobús del campus o caminar unos quince minutos cuesta arriba. Muchos visitantes prefieren tomar un autobús hasta el intercambiador del campus de Kent Ridge y usar desde allí el autobús lanzadera gratuito de la NUS (ISB, Internal Shuttle Bus), que para muy cerca del museo.
+No hay ninguna estación de metro justo a la puerta. El museo recomienda ir hasta Clementi, en la línea East West, y tomar allí el autobús 96 en la estación de autobuses hasta la parada Raffles Hall. El autobús 151 también para ahí y en otra parada llamada Museum. Desde la estación Kent Ridge, en la línea Circle, el autobús lanzadera gratuito de la NUS (ISB, Internal Shuttle Bus) recorre el campus, con menos servicios los domingos y festivos.
 
-Ir en coche también es sencillo, ya que hay aparcamiento de pago dentro del campus, cerca del University Cultural Centre. En cualquier caso, conviene calcular tiempo de sobra: la NUS es un campus extenso y en pendiente, y la señalización específica hacia el museo es modesta.
+Ir en coche también es sencillo: hay aparcamiento en el museo y junto al conservatorio de música, gratuito los domingos y festivos. En cualquier caso, conviene calcular tiempo de sobra: la NUS es un campus extenso y en pendiente, y la señalización específica hacia el museo es modesta.
 
 ## Cómo aprovechar mejor el tiempo dentro del museo
 
@@ -55,6 +55,7 @@ Conviene reservar entre hora y media y dos horas si se quiere leer bien las exhi
 - Empiece por los dinosaurios del atrio antes de que llegue el grueso de visitantes y recorra después, en orden, las galerías de vida marina.
 - Revise la planta baja por si hay alguna exposición temporal, ya que estas van rotando periódicamente.
 - La tienda de regalos cerca de la entrada vende libros de historia natural y recuerdos temáticos con especímenes, y merece un vistazo antes de salir.
+- Los sábados y domingos hay visitas guiadas gratuitas de una hora: a las 10:30 y a las 13:00 en inglés, y a las 14:00 en mandarín. Dependen de guías voluntarios y admiten diez personas como máximo, así que pregunte en la taquilla.
 - Por lo general, se permite fotografiar en las galerías principales, aunque suele estar restringido el uso de flash y trípodes; conviene revisar la señalización expuesta.
 
-Tanto para las entradas como en la tienda, el pago suele aceptarse igual con tarjeta o pago móvil que en efectivo, algo habitual en una institución gestionada por la universidad. Antes de ir, es recomendable confirmar los precios de entrada vigentes en la web oficial del museo, ya que las tarifas y los posibles recargos por exposiciones especiales pueden cambiar.
+La taquilla no admite efectivo: pague con NETS o con tarjeta de crédito o débito, o compre antes por internet en SISTIC. Lleve un documento de identidad por cada entrada, porque lo comprueban al comprarla o al entrar. Antes de ir, confirme los precios vigentes en la web oficial del museo.

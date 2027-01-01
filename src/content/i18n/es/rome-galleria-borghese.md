@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-galleria-borghese
-srcHash: '29f01fbbdac2'
+srcHash: '53ba00e6af99'
 title: 'Galería Borghese: guía de viaje de Roma (4,6★)'
 description: 'La Galería Borghese, situada en el parque romano de Villa Borghese, es un museo de entrada programada: cada visita dura un tramo fijo de dos horas y reservar con antelación no es opcional, ya que casi nunca hay entradas disponibles en taquilla. 4,6★ (30.936 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: 'La Galería Borghese, situada en el parque romano de Villa Borghese, es un museo de entrada programada: cada visita dura un tramo fijo de dos horas y reservar con antelación no es opcional, ya que casi nunca hay entradas disponibles en taquilla. Los fines de semana entre las 10:00 y las 18:00 son el momento de más afluencia, así que reservar el primer turno de la mañana o un turno de última hora entre semana es la mejor apuesta para disfrutar con más calma. Conviene aprovechar las dos horas completas: las esculturas de Bernini y la sala Caravaggio ya justifican por sí solas la visita.'
@@ -33,7 +33,7 @@ Caravaggio cuenta aquí con su propia sala, con varios lienzos entre los que des
 Las entradas se venden para franjas horarias fijas, y cada turno dura exactamente dos horas, tras las cuales se espera que el visitante abandone el museo. Conviene reservar en línea con bastante antelación, especialmente para los fines de semana o festivos italianos, ya que los turnos de las horas más solicitadas pueden agotarse con varios días de margen.
 
 - Conviene llegar entre 20 y 30 minutos antes para recoger las entradas y pasar el control de seguridad.
-- Las bolsas más grandes que una mochila pequeña suelen tener que dejarse en las taquillas, incluidas en la visita.
+- Las mochilas, incluso las pequeñas, deben dejarse en el guardarropa, que no admite maletas ni equipaje con ruedas.
 - Un pequeño suplemento opcional permite acceder a las terrazas orientadas al parque y a algunas salas superiores con una audioguía.
 
 El museo cierra los lunes y abre de martes a domingo, de 9:00 a 19:00. Conviene confirmar el horario en la web oficial antes de ir, ya que los museos estatales italianos a veces ajustan sus horarios con motivo de festividades.

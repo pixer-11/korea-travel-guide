@@ -68,7 +68,7 @@ faq:
       easily into one riverside walking route.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 The hill looks exactly like its name promises, which is rarer than you'd think with these things. A karst outcrop rises from the riverbank and curves down into the water in one long grey-white sweep, and where the trunk would dip to drink, the rock has hollowed itself into a genuine arch you can see straight through, called Water-Moon Cave locally because the reflection under a full moon supposedly forms a perfect circle.
 
@@ -93,7 +93,7 @@ Give yourself time to circle around to the far bank rather than just looking fro
 
 Karst hills like this photograph best with side light, so early morning or the last couple of hours before sunset bring out the layering in the rock instead of flattening it. Midday sun tends to wash out the arch's shadow, which is half of what makes the "elephant" shape read clearly in photos.
 
-Spring and autumn give Guilin its clearest, least humid air, which matters here because summer haze over the Li River can blur the far bank entirely. Rainy season (roughly June through August) can also raise the river enough to change how much of the "trunk" is actually submerged.
+Spring and autumn give Guilin its clearest, least humid air, which matters here because summer haze over the Li River can blur the far bank entirely. Rainy season (roughly April through July) can also raise the river enough to change how much of the "trunk" is actually submerged.
 
 ## Getting a quiet look at a busy icon
 

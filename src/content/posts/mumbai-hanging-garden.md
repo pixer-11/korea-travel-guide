@@ -1,6 +1,6 @@
 ---
 title: 'Hanging Garden: Mumbai Travel Guide (4.2★)'
-description: Hanging Garden (also called Pherozeshah Mehta Gardens) sits atop Malabar Hill in Mumbai, open daily 5am–9pm, and it's best visited early morning or right after sunrise for cool air and clear Arabian Sea views. 4.2★ (38,142 reviews). What visitors say, hours, and tips.
+description: Hanging Garden (also called Pherozeshah Mehta Gardens) sits atop Malabar Hill in Mumbai and opens every day. It's best visited early morning or right after sunrise for cool air and clear Arabian Sea views. 4.2★ (38,142 reviews). What visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: attraction
@@ -25,22 +25,13 @@ gallery:
 place:
   id: ChIJn3Q-5QnO5zsRmouUzzMGp5Q
   name: Hanging Garden
-  address: 'Ridge Rd, Simla Nagar, Malabar Hill, Mumbai, Maharashtra 400006, India'
+  address: Ridge Rd, Simla Nagar, Malabar Hill, Mumbai, Maharashtra 400006, India
   rating: 4.2
   userRatingsTotal: 38142
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10711537058319731610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10711537058319731610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 18.9565598
   lng: 72.80498659999999
-  openingHours:
-    - 'Monday: 5:00 AM – 9:00 PM'
-    - 'Tuesday: 5:00 AM – 9:00 PM'
-    - 'Wednesday: 5:00 AM – 9:00 PM'
-    - 'Thursday: 5:00 AM – 9:00 PM'
-    - 'Friday: 5:00 AM – 9:00 PM'
-    - 'Saturday: 5:00 AM – 9:00 PM'
-    - 'Sunday: 5:00 AM – 9:00 PM'
   busyness:
     updated: 2026-08-26T00:00:00.000Z
     weekdayBusy:
@@ -54,29 +45,25 @@ place:
       - 19
       - 20
     venueId: ven_513570474d7a7a55756f6d52737a354f6e51352d51336e4a496843
+  hoursOmitted: The tourist board lists 6am to 8pm, see the guide
 tags:
   - mumbai
   - park
-quickAnswer: >-
-  Hanging Garden (also called Pherozeshah Mehta Gardens) sits atop Malabar Hill
-  in Mumbai, open daily 5am–9pm, and it's best visited early morning or right
-  after sunrise for cool air and clear Arabian Sea views. Avoid weekend
-  afternoons — 3pm–9pm is when it's busiest. Entry is free and a visit takes
-  about 45 minutes to an hour.
+quickAnswer: Hanging Garden (also called Pherozeshah Mehta Gardens) sits atop Malabar Hill in Mumbai and opens every day. It's best visited early morning or right after sunrise for cool air and clear Arabian Sea views. Avoid weekend afternoons from 3pm on, when it's busiest. Entry is free and a visit takes about 45 minutes to an hour.
 faq:
   - q: What are Hanging Garden's opening hours?
-    a: It's open every day from 5:00 AM to 9:00 PM, so both sunrise and sunset visits are possible.
+    a: It's open every day. India's tourism board lists 6am to 8pm, which covers sunset all year, and some listings give longer hours.
   - q: Is there an entry fee?
     a: Entry has generally been free, though small charges for parking or cameras can apply. Confirm at the gate since these details can change.
   - q: When is the quietest time to visit?
-    a: Early morning right after opening is calmest. Avoid weekend afternoons between 3pm and 9pm, when crowds are heaviest.
+    a: Early morning right after opening is calmest. Avoid weekend afternoons from 3pm on, when crowds are heaviest.
   - q: How long should I plan to spend there?
     a: Most visitors spend 45 minutes to an hour, longer if you pair it with Kamala Nehru Park just across the road.
   - q: How do I get to Hanging Garden?
     a: There's no direct train station. Take a taxi or app-cab up Malabar Hill's Ridge Road, since autorickshaws aren't permitted on this stretch.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -107,9 +94,9 @@ Bring a bottle of water and comfortable shoes. The paths are paved but slope gen
 
 ## When to go
 
-Early morning, right after the 5am opening, is when the garden is at its calmest and coolest, joggers and regulars doing their daily rounds, birdsong instead of crowds. Sunset is the other sweet spot, when the sea view turns gold and the day's heat has broken.
+Early morning, right after opening, is when the garden is at its calmest and coolest, joggers and regulars doing their daily rounds, birdsong instead of crowds. Sunset is the other sweet spot, when the sea view turns gold and the day's heat has broken.
 
-Weekend afternoons are the one window to actively avoid: crowds build steadily from 3pm to 9pm, filling paths and photo spots. If you're visiting on a Saturday or Sunday, come before lunch instead.
+Weekend afternoons are the one window to actively avoid: crowds build steadily from 3pm until closing, filling paths and photo spots. If you're visiting on a Saturday or Sunday, come before lunch instead.
 
 Monsoon season (June to September) brings the garden its greenest look, but paths can get slippery, so watch your footing.
 

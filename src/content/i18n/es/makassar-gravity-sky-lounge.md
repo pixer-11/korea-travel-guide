@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: makassar-gravity-sky-lounge
-srcHash: '6068456e5264'
+srcHash: 'e58c84edd8a0'
 title: 'Gravity Sky Lounge: guía de viaje de Makassar (4.6★)'
 description: En pleno centro de Makassar, sobre la calle Jl. Ujung Pandang, se encuentra el lounge bar Gravity Sky Lounge, a poca distancia a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Tiene una valoración de 4.6★ (972 reseñas); aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la calle Jl. Ujung Pandang, en el centro de Makassar, se encuentra el lounge bar Gravity Sky Lounge, a pocos minutos a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Abre todos los días de 3pm a 1am. Las horas más tranquilas van de 3pm a 5pm, así que conviene llegar entonces para conseguir mesa sin agobios antes del atardecer. Los fines de semana, entre las 7pm y las 11pm, es mejor evitarlo, porque es cuando más gente hay.
+quickAnswer: En la calle Jl. Ujung Pandang, en el centro de Makassar, se encuentra el lounge bar Gravity Sky Lounge, a pocos minutos a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Según el hotel, abre todos los días de 11am a 1am. Las horas más tranquilas van de 3pm a 5pm, así que conviene llegar entonces para conseguir mesa sin agobios antes del atardecer. Los fines de semana, entre las 7pm y las 11pm, es mejor evitarlo, porque es cuando más gente hay.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Gravity Sky Lounge?
     a: Por lo general, la franja más tranquila va de 3pm a 5pm, tanto entre semana como en fin de semana. La de más afluencia es de 7pm a 11pm los fines de semana.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 3pm a 1am todos los días de la semana. El horario puede variar, sobre todo durante el Ramadán y los días festivos, así que conviene comprobarlo antes de ir.
+    a: La página del hotel indica un horario de 11am a 1am todos los días de la semana. Puede variar, sobre todo durante el Ramadán y los días festivos, así que conviene comprobarlo antes de ir, en especial si se quiere llegar antes de las 3pm.
   - q: ¿Cómo se llega a Gravity Sky Lounge?
     a: Se encuentra en Jl. Ujung Pandang No.8, en el centro de Makassar, a pocos minutos a pie del Fuerte Rotterdam. Lo más cómodo es ir en Grab o Gojek; desde el Aeropuerto Sultan Hasanuddin, calcule entre 30 y 45 minutos aproximadamente.
   - q: ¿Cuál es la mejor hora para ver el atardecer?
@@ -22,13 +22,13 @@ faq:
 
 Makassar mira hacia el oeste, al otro lado del estrecho de Makassar, y de ese simple hecho dependen todas las tardes de la ciudad. La puesta de sol es el gran acontecimiento del día, y todo el frente marítimo se vuelve para contemplarla.
 
-Gravity Sky Lounge está en la calle Jl. Ujung Pandang, en la zona de Bulo Gading del distrito de Ujung Pandang, que fue el núcleo colonial de la ciudad. Su nombre promete altura, y precisamente por eso merece la visita: tomar algo por encima de las calles mientras el cielo del estrecho se tiñe de naranja.
+Gravity Sky Lounge está en la planta 20 del Swiss-Belhotel Makassar, en la calle Jl. Ujung Pandang, en la zona de Bulo Gading del distrito de Ujung Pandang, que fue el núcleo colonial de la ciudad. Su nombre promete altura, y precisamente por eso merece la visita: tomar algo por encima de las calles mientras el cielo del estrecho se tiñe de naranja.
 
 Además, sigue siendo un lugar poco conocido. Su valoración es alta, aunque procede de un número modesto de reseñas, y muchos viajeros que vienen a ver el Fuerte Rotterdam ni siquiera saben que existe. Si elige bien la hora, podrá escoger mesa con toda libertad.
 
 ## Cuándo venir y cuándo no
 
-Aquí todo depende del momento. El local abre a las 3pm y cierra a la 1am, los siete días de la semana. Como el horario puede cambiar, conviene comprobarlo antes de ir.
+Aquí todo depende del momento. Según el hotel, el local abre de 11am a 1am, los siete días de la semana. Como el horario puede cambiar, conviene llamar antes si se quiere ir antes de las 3pm.
 
 La afluencia prevista sigue un patrón sencillo:
 
@@ -71,6 +71,6 @@ Para cenar, Makassar es famosa por el coto Makassar, una sustanciosa sopa de ter
 
 ## Antes de ir
 
-El atractivo del lounge reside en la altura, el cielo del oeste y un ambiente más tranquilo de lo que su ubicación haría pensar. El horario indicado es el vigente, así que confírmelo el mismo día, sobre todo durante el Ramadán y los días festivos, cuando los locales de Makassar suelen modificar sus horarios.
+El atractivo del lounge reside en la altura, el cielo del oeste y la música en vivo de cada día. El horario puede cambiar, así que confírmelo el mismo día, sobre todo durante el Ramadán y los días festivos, cuando los locales de Makassar suelen modificar sus horarios.
 
 Reserve unas dos horas para llegar con calma, ver cómo se pone el sol y marcharse antes de la avalancha del fin de semana. Si lo que busca es un ambiente animado, venga un sábado después de las 7pm, aunque en ese caso no espere conseguir una mesa junto a la ventana.

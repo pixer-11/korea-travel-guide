@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-national-museum-of-indonesia
-srcHash: 'ac1084cbdf54'
+srcHash: 'ef79b3496105'
 title: 'Museo Nacional de Indonesia: guía de viaje de Yakarta (4,7★)'
 description: Conocido popularmente como Museo Gajah ("Museo del Elefante") por la estatua de bronce que preside su entrada, el Museo Nacional de Indonesia se encuentra en Jl. Medan Merdeka Barat, en Gambir, Yakarta Centro, frente a la plaza Merdeka. Con 4,7★ (21.228 reseñas), esta guía reúne opiniones de visitantes, horarios y consejos prácticos.
 quickAnswer: Conocido popularmente como Museo Gajah ("Museo del Elefante") por la estatua de bronce que preside su entrada, el Museo Nacional de Indonesia se encuentra en Jl. Medan Merdeka Barat, en Gambir, Yakarta Centro, frente a la plaza Merdeka. Permanece cerrado los lunes; el resto de la semana abre a las 8h, y el momento más tranquilo los fines de semana es entre las 8h y las 9h, antes de que lleguen las multitudes. Conviene reservar entre dos y tres horas para recorrer con calma las salas de cerámica, bronce y el Tesoro.
@@ -59,7 +59,7 @@ Si la visita es en fin de semana, conviene llegar justo a la apertura: la franja
 
 Al tratarse de una parada muy popular en casi cualquier itinerario por Yakarta, elegir bien el momento de la visita importa más que buscar una entrada secreta. Lo mejor es apuntar a la apertura del fin de semana a las 8h o a una visita tardía el viernes, para esquivar los autobuses turísticos.
 
-Las entradas son económicas y normalmente se compran en una taquilla justo después de la puerta; suelen aceptarse tanto efectivo como tarjeta, aunque conviene llevar billetes pequeños de rupias como respaldo, ya que las colas avanzan más rápido cuando se paga con el importe exacto.
+Las entradas son económicas y normalmente se compran en una taquilla justo después de la puerta; en la taquilla general se paga sin efectivo, así que lleve una tarjeta o un monedero electrónico.
 
 Algunas notas prácticas:
 

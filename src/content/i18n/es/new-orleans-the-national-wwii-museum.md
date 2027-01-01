@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-the-national-wwii-museum
-srcHash: 'c1348fea366a'
+srcHash: 'a6c37fe1356b'
 title: 'El Museo Nacional de la Segunda Guerra Mundial: Guía de viaje de Nueva Orleans (4.8★)'
 description: El Museo Nacional de la Segunda Guerra Mundial (The National WWII Museum) se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto de 9am a 5pm, salvo algunos días festivos. 4.8★ (31,168 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El Museo Nacional de la Segunda Guerra Mundial se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto de 9am a 5pm, salvo algunos días festivos. Reserva medio día completo (4-5 horas) para recorrer bien todos los pabellones y ve justo a las 9am para adelantarte a las aglomeraciones del mediodía de los fines de semana (el horario más concurrido es de 12pm a 3pm). Se trata de un museo muy popular y con gran afluencia de visitantes, así que reserva entradas con horario asignado en línea antes de ir.
@@ -24,7 +24,7 @@ Si vas en auto, hay un estacionamiento de pago en el propio predio, aunque tambi
 
 Empieza por el Louisiana Memorial Pavilion para orientarte, y luego avanza hacia las galerías Road to Berlin y Road to Tokyo, que dividen la guerra en dos recorridos inmersivos. La exhibición del Día D en el primer pabellón está cerrada por obras de renovación y su reapertura está prevista para 2027. No te pierdas:
 
-- **La experiencia del submarino**: una recreación para recorrer a pie, con pasillos angostos y pings de sonar, que te sumerge en la claustrofobia de la guerra submarina
+- **La experiencia del submarino**: una recreación interactiva de 15 minutos, con pases diarios de 11:15 a 16:15, que te sumerge en la claustrofobia de la guerra submarina
 - **Los aviones restaurados del Boeing Center**: seis aviones de guerra estadounidenses colgados del techo, entre ellos el B-17E My Gal Sal, un P-51 Mustang y un Corsair
 - **Beyond All Boundaries**: el teatro 4-D con asientos que vibran y nieve que cae del techo durante la secuencia de la Batalla de las Ardenas
 
@@ -44,7 +44,7 @@ Paga las entradas y el complemento del teatro 4-D juntos al finalizar la compra 
 
 Un error común: tratarlo como una parada de una hora entre otros lugares turísticos. Los locales y los visitantes recurrentes saben que se necesitan de cuatro a cinco horas reales para ver Road to Berlin, Road to Tokyo y la exhibición del submarino sin apurarse.
 
-Si solo dispones de medio día, prioriza el Road to Tokyo y el recorrido por el submarino: son las experiencias menos parecidas a cualquier otra cosa que verás en el resto de la ciudad. Usa calzado cómodo para estar de pie durante horas; las galerías se extienden mucho más de lo que sugiere el edificio visto desde afuera.
+Si solo dispones de medio día, prioriza el Road to Tokyo y la experiencia del submarino: son las experiencias menos parecidas a cualquier otra cosa que verás en el resto de la ciudad. Usa calzado cómodo para estar de pie durante horas; las galerías se extienden mucho más de lo que sugiere el edificio visto desde afuera.
 
 ## Qué visitar cerca para complementar tu visita
 

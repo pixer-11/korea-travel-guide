@@ -54,7 +54,7 @@ place:
 tags:
   - "vancouver"
   - "historic site"
-quickAnswer: The International Buddhist Temple sits at 9160 Steveston Highway in Richmond, about a half-hour drive south of downtown Vancouver. It is a Chinese imperial-style temple with a courtyard garden, and a visit takes 60–90 minutes. It opens 9am–5pm. It is calmest on weekdays between 9am and 10am or 4pm and 5pm, and weekends stay busy from 10am to 5pm.
+quickAnswer: The International Buddhist Temple sits at 9160 Steveston Highway in Richmond, about a half-hour drive south of downtown Vancouver. It is a Chinese imperial-style temple with a courtyard garden, and a visit takes 60–90 minutes. It opens 9am–5pm, and entry is free. It is calmest on weekdays between 9am and 10am or 4pm and 5pm, and weekends stay busy from 10am to 5pm.
 faq:
   - q: When is the quietest time to visit the International Buddhist Temple?
     a: On weekdays it is calmest between 9am and 10am and between 4pm and 5pm. Weekends usually stay busy from 10am to 5pm, so arrive near the 9am opening if you have to go on a Saturday or Sunday.
@@ -63,13 +63,13 @@ faq:
   - q: How long should I spend there?
     a: Allow 60–90 minutes to see the courtyard, the main hall and the garden. Plan on closer to two hours if you are photographing the architecture or want to sit quietly.
   - q: Is there a dress code?
-    a: There is no formal uniform, but this is an active place of worship. Cover your shoulders, take off your hat inside the halls, keep your voice down and follow the posted photography signs.
+    a: There is no formal uniform, but this is an active place of worship. Cover your shoulders, take off your hat inside the halls, keep your voice down and don't take photos inside the buildings.
   - q: Can I book a guided tour?
     a: The temple normally offers tours by appointment, but at the start of 2027 its website said the tour service was suspended, so contact the temple before you plan around one. Individual visitors can walk in during opening hours, which are 9am–5pm daily but can change around festivals.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Yellow roofs over Steveston Highway
@@ -103,7 +103,8 @@ This is a working temple, not a museum. People come here to pray, so your behavi
 
 - **Dress with some modesty:** cover your shoulders and avoid very short shorts. Take your hat off inside the halls.
 - **Keep your voice low,** especially near the altars and anyone kneeling.
-- **Follow the photography signs.** Rules can differ between the courtyard and the inside of the halls, and the posted notices are what count.
+- **Don't photograph or film inside the buildings.** The temple doesn't allow it. Outdoors, follow the posted signs.
+- **Bring no meat or fish.** Only vegetarian food is allowed on the grounds. The temple's own vegetarian cafeteria, Taste of Zen, serves from noon to 3pm every day.
 - **Walk around worshippers,** never between them and an altar.
 - **Leave offerings alone.** Fruit, flowers and incense on the altars are not props.
 - **Donation boxes** are the usual way visitors show thanks. Give what you like, quietly.
@@ -116,7 +117,7 @@ Timing decides how peaceful your visit feels. On weekdays it is quietest between
 
 Weekends are a different place. The busy period usually runs from 10am to 5pm, which is the whole of the open day after the first hour. Try not to arrive mid-morning on a Saturday or Sunday expecting calm. If a weekend is your only option, come early.
 
-The gates open 9am–5pm every day of the week. Temple hours can change around festivals and holidays, so check the temple's official channels before a special trip. Buddhist festival days, such as celebrations around the Buddha's birthday in spring, bring far bigger crowds and more ceremony.
+The gates open 9am–5pm every day of the week and shut promptly at 5pm. The Thousand Buddha Hall keeps shorter hours, 9:30am to 4:30pm. Temple hours can change around festivals and holidays, so check the temple's official channels before a special trip. Buddhist festival days, such as celebrations around the Buddha's birthday in spring, bring far bigger crowds and more ceremony.
 
 ## Pairing it with a Richmond afternoon
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-the-marble-mountains
-srcHash: 'fcc77979bf9b'
+srcHash: '0561c3a2b224'
 title: 'Las Montañas de Mármol: Guía de viaje de Da Nang'
 description: Las Montañas de Mármol (Ngũ Hành Sơn) son un conjunto de cinco colinas de piedra y mármol a unos 8 km al sur del centro de Da Nang, repletas de cuevas budistas, templos y pagodas.
 quickAnswer: Las Montañas de Mármol (Ngũ Hành Sơn) son un conjunto de cinco colinas de piedra y mármol a unos 8 km al sur del centro de Da Nang, repletas de cuevas budistas, templos y pagodas. Reserva entre 2 y 3 horas, usa calzado con buen agarre para los escalones irregulares de las cuevas, y ve temprano en la mañana para evitar tanto el calor como las multitudes de los autobuses turísticos. Thuy Son (Montaña del Agua) es el pico principal para subir, al que se llega en ascensor o por 156 escalones de piedra.
@@ -26,7 +26,7 @@ En su interior encontrarás grutas cubiertas de estalactitas, cicatrices de bala
 
 ## Cómo llegar
 
-El sitio se encuentra en 81 Huyền Trân Công Chúa, en el barrio de Hoà Hải, distrito de Ngũ Hành Sơn, a unos 20 minutos en taxi o Grab desde la zona de la playa My Khe, en el centro de Da Nang, y a unos 30 minutos del casco antiguo de Hoi An, lo que lo convierte en una parada fácil entre ambos destinos.
+El sitio se encuentra en 81 Huyền Trân Công Chúa, en el barrio de Ngũ Hành Sơn, a unos 20 minutos en taxi o Grab desde la zona de la playa My Khe, en el centro de Da Nang, y a unos 30 minutos del casco antiguo de Hoi An, lo que lo convierte en una parada fácil entre ambos destinos.
 
 No hay línea de tren ni de autobús directa pensada para turistas, así que la mayoría de los visitantes llega en taxi, en motocicleta alquilada o como parte de un paquete de traslado entre Hoi An y Da Nang. Si conduces por tu cuenta, busca los estacionamientos de motocicletas a lo largo de la calle Huyền Trân Công Chúa, frente a la entrada principal de la montaña; los encargados cobran una pequeña tarifa.
 
@@ -34,7 +34,7 @@ El desvío es fácil de identificar por los talleres de tallado en mármol y las
 
 ## Qué ver y hacer
 
-Compra tu entrada al pie de Thuy Son y luego decide si subir a pie los 156 escalones de piedra o pagar un pequeño costo adicional por el ascensor, un verdadero alivio con la humedad de Da Nang. Una vez arriba, el circuito principal conecta varias cuevas y miradores:
+Desde el 14 de diciembre de 2026 las entradas se venden en una única taquilla junto al aparcamiento de la cueva Am Phu, al pie de Thuy Son. Compra allí la tuya y luego decide si subir a pie los 156 escalones de piedra o pagar un pequeño costo adicional por el ascensor, un verdadero alivio con la humedad de Da Nang. Si subes a pie, no hagas la cola del ascensor: ve directamente a la puerta 1 o a la puerta 2. La cueva Am Phu, al pie de la misma colina, requiere una entrada aparte. Una vez arriba, el circuito principal conecta varias cuevas y miradores:
 
 - **Cueva Huyen Khong (Huyen Khong Cave)** – la cámara más fotografiada, iluminada de forma dramática por una abertura natural en el techo que hace de tragaluz, con un santuario y pequeños altares escondidos en cámaras laterales.
 - **Pagoda Tam Thai (Tam Thai Pagoda)** – una pagoda del siglo XIX de la dinastía Nguyen que es el eje del complejo en la cima.

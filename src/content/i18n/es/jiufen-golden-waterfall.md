@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jiufen-golden-waterfall
-srcHash: '42bb208d0731'
+srcHash: '3b9394e256de'
 title: 'Cascada Dorada: guía de viaje de Jiufen (4,4★)'
 description: 'La Cascada Dorada (vecina del Mar Yin Yang, en la carretera Jinshui, distrito de Ruifang) es una cascada junto a la carretera, cerca de Jiufen, donde los residuos minerales de las antiguas minas de Jinguashi tiñen las rocas y el agua de tonos naranjas y óxido. 4,4★ (13.926 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Cascada Dorada (vecina del Mar Yin Yang, en la carretera Jinshui, distrito de Ruifang) es una cascada junto a la carretera, cerca de Jiufen, donde los residuos minerales de las antiguas minas de Jinguashi tiñen las rocas y el agua de tonos naranjas y óxido. Está abierta las 24 horas y se puede ver gratis desde la carretera, así que la mejor estrategia no es preocuparse por el horario, sino elegir bien el momento para evitar la avalancha de autobuses turísticos. Combínala con el cercano Mar Yin Yang y las ruinas de la fundición de Shuinandong para completar una excursión de medio día por la costa.
@@ -32,7 +32,7 @@ La Cascada Dorada se encuentra en la carretera Jinshui (金水公路), en el dis
 
 Si no vas en coche o en scooter, estas son las opciones prácticas:
 
-- Tomar un autobús Keelung (línea 788 o la línea de Jinguashi) desde la estación de Ruifang, que para cerca del Parque Ecológico del Oro; desde allí, la cascada queda a 15-20 minutos a pie cuesta abajo. La oficina del distrito de Ruifang también sugiere recorrer la zona en el autobús turístico 177 de Ruifang.
+- Tomar el autobús Keelung 788 desde la estación de Ruifang o el autobús turístico 856 (línea Gold Fulong); ambos tienen parada en la Cascada Dorada. Desde el Parque Ecológico del Oro también se puede bajar a pie en 15-20 minutos. La oficina del distrito de Ruifang también sugiere recorrer la zona en el autobús turístico 177 de Ruifang.
 - Reservar una de las excursiones compartidas en furgoneta o los tours privados de un día que combinan Jiufen, Shifen y la Costa Noreste, que casi siempre incluyen una parada fotográfica de cinco minutos aquí.
 - Conducir o alquilar una scooter en Ruifang o Jiufen; hay aparcamiento junto a la carretera cerca del lugar, aunque se llena rápido los fines de semana.
 

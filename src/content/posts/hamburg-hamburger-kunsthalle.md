@@ -71,32 +71,18 @@ quickAnswer: >-
   11am and 6pm.
 faq:
   - q: When is the quietest time to visit the Hamburger Kunsthalle?
-    a: >-
-      The quietest weekday window is 6pm–7pm. The museum only stays open past
-      6pm on Thursdays, when it closes at 9pm, so Thursday evening is the time
-      to go. Avoid weekends from 11am to 6pm, the busiest period.
+    a: The quietest weekday window is 6pm–7pm. The museum only stays open past 6pm on Thursdays, when it closes at 9pm, so Thursday evening is the time to go. Avoid weekends from 11am to 6pm, the busiest period.
   - q: How do I get to the Hamburger Kunsthalle?
-    a: >-
-      It's at Glockengießerwall 5, right next to Hamburg Hauptbahnhof. Take the
-      U2 or U4 to Hauptbahnhof Nord and follow the signs to the Kunsthalle. You
-      can also walk out of the main station's north side toward the Alster.
+    a: It's at Glockengießerwall 5, right next to Hamburg Hauptbahnhof. Take the U2 or U4 to Hauptbahnhof Nord and follow the signs to the Kunsthalle. You can also walk out of the main station's north side toward the Alster.
   - q: Is the Kunsthalle open on Mondays?
-    a: >-
-      No. It's closed on Mondays. From Tuesday to Sunday it opens at 10am and
-      closes at 6pm, except Thursday, when it stays open until 9pm.
+    a: No. It's closed on Mondays. From Tuesday to Sunday it opens at 10am and closes at 6pm, except Thursday, when it stays open until 9pm. On Maundy Thursday and Ascension Day it closes at 6pm as well. It's shut on 24 December, closes at 3pm on 31 December and opens at noon on 1 January.
   - q: How long should I spend at the Kunsthalle?
-    a: >-
-      Allow about three hours to see all three buildings. With two hours you can
-      focus on the highlights, such as the Caspar David Friedrich room, the
-      medieval altarpieces and one section of the Galerie der Gegenwart.
+    a: Allow about three hours to see all three buildings. With two hours you can focus on the highlights, such as the Caspar David Friedrich room, the medieval altarpieces and one section of the Galerie der Gegenwart.
   - q: What is there to do nearby after visiting?
-    a: >-
-      The Binnenalster and Jungfernstieg are a few minutes' walk west. The
-      Museum für Kunst und Gewerbe is just across the Hauptbahnhof, and the
-      Deichtorhallen contemporary art halls are a short walk south.
+    a: The Binnenalster and Jungfernstieg are a few minutes' walk west. The Museum für Kunst und Gewerbe is just across the Hauptbahnhof, and the Deichtorhallen contemporary art halls are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Three buildings, one ticket

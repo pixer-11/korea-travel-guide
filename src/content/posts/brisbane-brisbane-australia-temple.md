@@ -124,7 +124,7 @@ The temple is at 200 River Terrace, Kangaroo Point QLD 4169, just across the riv
 The temple fits into a wider afternoon on Kangaroo Point. Close by:
 
 - **Kangaroo Point Cliffs:** old volcanic-rock quarry faces with climbers on them by day and floodlights after dark, plus picnic lawns and stairs down to the river.
-- **Story Bridge:** the steel cantilever bridge at the northern tip of the peninsula, with footpaths across and a guided climb.
+- **Story Bridge:** the steel cantilever bridge at the northern tip of the peninsula, with a footpath on the city side and a guided climb.
 - **South Bank:** a walk along the riverside path, past the cliffs, brings you to the Parklands, the Streets Beach lagoon and the Cultural Centre galleries.
 
 The light works best if you see the temple first and then walk to the cliffs as the sun sets behind the CBD towers. It is a quiet start to a busy evening by the river.

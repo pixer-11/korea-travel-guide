@@ -1,9 +1,6 @@
 ---
 title: 'Spicy Salt HK: Where to Eat in Jordan'
-description: >-
-  Spicy Salt HK is a late-night, no-frills spot in Yau Ma Tei/Jordan for
-  salt-and-pepper style fried plates and cold beer, open 4pm to 4am (5am on
-  weekends).
+description: Spicy Salt HK is a Nepalese and international restaurant and bar on Wai Ching Street in Jordan, open from 4pm to 4am, and to 5am on Fridays and Saturdays.
 country: Hong Kong
 region: Jordan
 category: restaurant
@@ -53,73 +50,60 @@ place:
 tags:
   - jordan
   - local restaurant
-quickAnswer: Spicy Salt HK is a late-night, no-frills spot in Yau Ma Tei/Jordan for salt-and-pepper style fried plates and cold beer, open 4pm to 4am (5am on weekends). It's quiet and roomy from 4pm–7pm on weekends. Go then to skip the 7pm–11pm crowd. Cash or a local mobile pay app is the norm; expect no English menu translations for every item, so point and ask.
+quickAnswer: Spicy Salt HK is a Nepalese and international restaurant and bar at 31 Wai Ching Street in Jordan, open 4pm to 4am (5am on Fridays and Saturdays). Look for momo dumplings, choila and sukuti, with cocktails alongside. On weekends the forecast is quiet from 4pm to 7pm and busiest from 7pm to 11pm. Austin Station is the nearest MTR stop, about three minutes away on foot.
 faq:
   - q: What's the best time to visit to avoid crowds?
     a: Weekend afternoons between 4pm and 7pm are the quietest window. Weekend evenings from 7pm to 11pm are the busiest. Try to avoid arriving then.
   - q: How do I get to Spicy Salt HK?
-    a: It's at 31 Wai Ching St in Yau Ma Tei, a short walk from Jordan MTR Station (Tsuen Wan line), Exit A.
+    a: 'It''s at 31 Wai Ching Street. The nearest MTR stop is Austin Station on the Tuen Ma Line: from Exit A it''s about three minutes on foot. From Jordan Station on the Tsuen Wan Line, take Exit A and allow about six minutes.'
   - q: What should I order?
-    a: Salt-and-pepper squid, bone-in fried pork chop, and chicken cartilage or wings are the signature style, alongside stir-fried greens and cold beer.
+    a: Start with momo, the Nepalese dumplings. Choila is spiced grilled meat, and sukuti is dried meat that goes well with a drink. The menu has international dishes too.
   - q: How late is it open?
-    a: 4pm to 4am Sunday through Thursday, and 4pm to 5am on Friday and Saturday — genuinely late-night hours.
-  - q: Is this a tourist spot or a local place?
-    a: It's under-the-radar even within Jordan, drawing a mostly local, late-night crowd rather than tour groups.
+    a: It opens at 4pm every day and closes at 4am from Sunday to Thursday, and at 5am on Friday and Saturday.
+  - q: Is it a restaurant or a bar?
+    a: It's a restaurant with a bar, so it works for dinner as well as for a late drink with a plate to share.
 aiGenerated: true
 updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Jordan doesn't lack for dai pai dong energy, but Spicy Salt HK earns its name honestly. This is a small, brightly-lit room built around one idea: things fried hard, salted well, and eaten fast with beer.
+Spicy Salt HK is a restaurant with a bar on Wai Ching Street, between Jordan and Yau Ma Tei, serving Nepalese and international food. It opens in the late afternoon and keeps going until 4am, or 5am on Friday and Saturday nights. That makes it an option for dinner, and for something to eat after most other kitchens have closed.
 
-You come here hungry after midnight, not for a leisurely dinner. The menu leans into peppery, salt-crusted plates (think fried squid, chicken cartilage, pork chops) the kind of food built to survive a long night out.
+The name doesn't tell you much about the food. The restaurant describes it as authentic Nepalese and international cooking with a modern twist, and it pours cocktails to go with it.
+
+Jordan is home to many Nepalese, Indian and Pakistani residents, and the streets on its western side have a good number of South Asian restaurants. Spicy Salt is one of them.
 
 ## Getting there
 
-The restaurant sits at 31 Wai Ching St, in Yau Ma Tei, just north of the Jordan MTR stop on the Tsuen Wan line. From Exit A, it's a short walk up past the fruit stalls and hardware shops that give this stretch its texture.
+The address is 31 Wai Ching Street, which runs parallel to Canton Road. The nearest MTR stop is Austin Station on the Tuen Ma Line, about three minutes on foot from Exit A.
 
-Wai Ching Street itself is narrow and low-key, no neon spectacle, just shopfronts and the occasional cart. You're close enough to Jordan's night market strip to make this part of a longer wander rather than a single stop.
+If you're on the Tsuen Wan Line, leave Jordan Station by Exit A and walk west along Jordan Road. It takes about six minutes.
 
 ## What to eat
 
-The name tells you the move: salt-and-pepper everything, fried to order, served on metal plates still ticking with heat.
+Three Nepalese dishes to look for:
 
-Expect a menu built around:
+- **Momo**: filled dumplings, and the easiest place to start if the food is new to you.
+- **Choila**: grilled meat dressed with spices, a dish of the Newar people of the Kathmandu Valley.
+- **Sukuti**: dried meat, eaten as a snack or starter.
 
-- Salt-and-pepper squid or prawns
-- Fried pork chop, bone-in, heavily peppered
-- Chicken cartilage or wings, the classic late-night beer food
-- Stir-fried greens to cut the grease
-- Cold local beer, poured into small glasses over ice
-
-Portions are meant for sharing across a table, not plating solo. Order two or three dishes per two people and add more as the night stretches on.
+There are international dishes and cocktails as well. For two people, start with two or three plates to share and order more as you go.
 
 ## When to go
 
-This kitchen runs from 4pm to 4am most nights, and until 5am on Friday and Saturday, genuinely late-night territory, built for shift workers, clubbers, and anyone who's hungry after the MTR stops running.
+It opens at 4pm every day. Closing time is 4am from Sunday to Thursday and 5am on Friday and Saturday.
 
-Weekend evenings get busy fast. The quiet window is 4pm–7pm on weekends, and 7pm–11pm is the peak to avoid if you want a table without a wait.
-
-If you're after a calmer meal with room to actually hear your table talk, aim for that early weekend window, right after opening.
+On weekends, the forecast shows a quiet stretch from 4pm to 7pm. From 7pm to 11pm it fills up, so come early if you'd like a calm dinner.
 
 ## The neighborhood around it
 
-Yau Ma Tei and Jordan blur into each other here, and both reward a slow walk. The Jade Market and Temple Street Night Market are close enough to fold into the same evening.
+Canton Road runs alongside, and the stretch nearest the restaurant has one jade shop after another. Temple Street, with its night market, is a short walk to the east.
 
-This stretch is still mostly locals doing errands and eating dinner, not a tourist thoroughfare, Spicy Salt HK sits comfortably under the radar even by Jordan standards, without a queue snaking down the block.
+That makes for a simple evening: browse the stalls on Temple Street, then walk over for dinner or a late drink.
 
-That's part of the appeal. You're eating where the neighborhood eats, at the hours the neighborhood actually eats.
+## Before you go
 
-## How to visit like a local
-
-Skip the evening rush if you can: 7pm to 11pm on weekends is when it fills up. Weekend afternoons, from 4pm to 7pm, are noticeably calmer.
-
-- **Pay**: cash is safest to have on hand; some small Yau Ma Tei kitchens haven't fully switched to card or mobile pay, so don't rely on Apple Pay alone.
-- **Order**: point at what looks good if the menu isn't translated, salt-and-pepper dishes are usually labeled clearly enough to recognize by the fry style.
-- **Seating**: there's no formal reservation system at spots like this; you show up and wait if it's full, same as everyone else.
-- **Etiquette**: sharing plates is standard, order a few dishes for the table rather than one dish per person.
-- **Tourist mistake**: showing up right at dinnertime (7–9pm) expecting a quiet meal. This place runs best either right after opening or deep into the night, closer to 1 or 2am.
-
-Go hungry, go late, and bring an appetite for pepper.
-
+- **Groups**: if you're coming as a group on a weekend night, call +852 5590 9583 to ask about a table.
+- **Paying**: carry some cash in case your card isn't accepted.
+- **Getting home**: the MTR doesn't normally run until closing time, so plan on a taxi or a night bus if you stay late.

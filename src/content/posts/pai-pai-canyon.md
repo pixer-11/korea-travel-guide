@@ -91,7 +91,7 @@ faq:
       from the canyon on the same road, and are commonly combined into one trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-17'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -130,7 +130,7 @@ Pai Canyon is firmly on the tourist circuit now, not a quiet local spot, so the 
 - Bring your own water. There's minimal shade and limited vendor presence right at the trailhead.
 - Wear closed shoes with real tread; sandals are the top cause of slips reported here.
 - Don't push out onto narrow ledges for a photo if you feel unsteady, falls have happened, and there's no safety infrastructure to catch you.
-- Pay any parking or entry fee in cash (small bills). It's an informal roadside setup, not a ticketed gate with cards.
+- Entry is free, and there is no ticket gate. Keep small bills on you in case parking is charged.
 - Pair it with the Land Split (Pai Kong Yao) or nearby hot springs on the same ride out, since it's a short detour from the same road.
 
 ## Good to know before you go

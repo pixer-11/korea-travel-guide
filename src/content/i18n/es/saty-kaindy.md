@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: saty-kaindy
-srcHash: 'bf2db8f85404'
+srcHash: '445759de8145'
 title: 'Kaindy: guía de viaje desde Saty (4.8★)'
 description: Sobre Saty (Kazajistán) se esconde Kaindy, un lago de montaña frío y turquesa. De sus aguas emergen los troncos claros de un bosque de píceas que quedó sumergido tras el terremoto de 1911. Con una valoración de 4.8★ (618 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Por encima de Saty, en Kazajistán, se encuentra Kaindy, un lago de montaña de aguas frías y turquesas. De ellas surgen en vertical los troncos pálidos de un bosque de píceas que quedó anegado tras el terremoto de 1911. Desde Saty se sube en 4x4 o a caballo por una pista accidentada que remonta el desfiladero, y el último tramo hasta la orilla se baja a pie. Conviene ir entre junio y septiembre, salir de Saty temprano y reservar media jornada.
+quickAnswer: Por encima de Saty, en Kazajistán, se encuentra Kaindy, un lago de montaña de aguas frías y turquesas. De ellas surgen en vertical los troncos pálidos de un bosque de píceas que quedó anegado tras el terremoto de 1911. Desde Saty se sube en 4x4 o a caballo por el camino que remonta el desfiladero, y el último tramo hasta la orilla se baja a pie. Conviene ir entre junio y septiembre, salir de Saty temprano y reservar media jornada.
 faq:
   - q: ¿Cómo se llega al lago Kaindy desde Saty?
-    a: En Saty puede contratar a un conductor local con 4x4 o alquilar un caballo, y su alojamiento puede encargarse de cualquiera de las dos opciones. La pista que sube por el desfiladero al sur del pueblo es pedregosa y está en mal estado, y en la parte alta hace falta un vehículo de gran altura libre al suelo. Donde termina la pista hay que bajar a pie por el bosque hasta la orilla.
+    a: En Saty puede contratar a un conductor local con 4x4 o alquilar un caballo, y su alojamiento puede encargarse de cualquiera de las dos opciones. En 2026 se reconstruyó y asfaltó un tramo de 10 kilómetros del acceso, pero pregunte en el pueblo por la parte alta, donde siempre ha hecho falta un vehículo de gran altura libre al suelo. Donde termina la pista hay que bajar a pie por el bosque hasta la orilla.
   - q: ¿Cuál es la mejor época del año para visitar Kaindy?
     a: Lo más práctico es ir entre junio y septiembre, cuando la pista suele estar seca y el agua luce su azul más intenso. En septiembre, además, los abedules aportan los colores del otoño. La primavera trae barro y aguas más turbias. En invierno el lago se congela y el acceso depende de la nieve, por lo que se necesita un guía local.
   - q: ¿Cuánto tiempo hay que dedicar a Kaindy?
@@ -36,7 +36,7 @@ El tono turquesa lechoso del agua se debe al fino sedimento calizo que lleva en 
 
 El punto de partida es Saty, una pequeña aldea del distrito de Kegen. Desde Almaty, al oeste, hay una larga jornada de carretera, normalmente de cuatro a cinco horas según las obras y las paradas. La mayoría de los viajeros la incluye en un circuito de dos o tres días que abarca también los lagos de Kolsai y el cañón de Charyn. Kaindy pertenece al área del parque nacional Kolsai Köl-Saty.
 
-Desde Saty, una pista de tierra sube hacia el sur por el valle de Kaindy. En el primer tramo se vadean arroyos y se atraviesan praderas abiertas; después, el firme se vuelve pedregoso y está lleno de roderas. Con tiempo seco, un turismo normal puede recorrer parte del camino, pero el tramo superior es en realidad terreno para todoterrenos 4x4 de gran altura libre al suelo. Cuando llueve, la pista se convierte en un barrizal.
+Desde Saty, el acceso sube hacia el sur por el valle de Kaindy. En 2026 se reconstruyó y asfaltó un tramo de 10 kilómetros. En el primer tramo se vadean arroyos y se atraviesan praderas abiertas; después, el firme se vuelve pedregoso y está lleno de roderas. El resto ha sido siempre una pista accidentada, terreno para todoterrenos 4x4 de gran altura libre al suelo, que se convierte en un barrizal cuando llueve. Pregunte en Saty hasta dónde puede llegar un turismo normal.
 
 Donde termina la pista para vehículos empieza el camino a pie. El sendero desciende por el bosque hasta la orilla, y la mayoría de la gente tarda entre 20 y 40 minutos en cada sentido. La vuelta es cuesta arriba y en altitud, así que conviene dosificar el esfuerzo.
 

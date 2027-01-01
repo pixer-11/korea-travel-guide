@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-the-fitzwilliam-museum
-srcHash: 'ab55ca2658e3'
+srcHash: 'cacbc9b6cb03'
 title: 'Museo Fitzwilliam: guía de viaje de Cambridge (4.7★)'
 description: El Museo Fitzwilliam, que alberga el arte y las antigüedades de la Universidad de Cambridge, se encuentra en Trumpington Street, a 10 minutos a pie al sur del King's College. Con una valoración de 4.7★ (9,491 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Trumpington Street, a 10 minutos a pie al sur del King's College, se alza el Museo Fitzwilliam (Fitzwilliam Museum), donde la Universidad de Cambridge reúne sus colecciones de arte y antigüedades. Conviene reservar entre dos y tres horas para la visita. Tenga en cuenta que cierra los lunes y que los domingos no abre hasta el mediodía. Los fines de semana, entre las 11am y las 5pm, es cuando más gente acude, así que es mejor evitar esa franja. Las salas están más tranquilas si llega el sábado a las 10am, a la hora de apertura, o si lo visita cualquier día entre martes y viernes.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Fitzwilliam?
     a: La mayor afluencia se concentra los fines de semana entre las 11am y las 5pm, por lo que es mejor evitar esa franja. Encontrará más calma de martes a viernes o el sábado entre la apertura, a las 10am, y las 11am. Como el domingo no abre hasta las 12:00, todo el horario dominical coincide con las horas de mayor afluencia.
   - q: ¿Abre el Museo Fitzwilliam los lunes?
-    a: No, los lunes permanece cerrado. De martes a sábado abre de 10:00 AM a 5:00 PM, y el domingo, de 12:00 a 5:00 PM. También cierra del 24 al 26 de diciembre, en Nochevieja y el día de Año Nuevo.
+    a: No, los lunes permanece cerrado. De martes a sábado abre de 10:00 AM a 5:00 PM, y el domingo, de 12:00 a 5:00 PM. El último acceso es a las 4:40 PM. También cierra el Viernes Santo, del 24 al 26 de diciembre, en Nochevieja y el día de Año Nuevo.
   - q: ¿Cuánto tiempo debo dedicar al Fitzwilliam?
     a: Para recorrer tanto las pinturas de la planta superior como las antigüedades de la planta baja, calcule entre dos y tres horas. Si solo dispone de una hora, elija una de las dos plantas.
   - q: ¿Cómo se llega al Museo Fitzwilliam desde la estación de Cambridge?
@@ -49,7 +49,7 @@ El horario se reparte así:
 - **Sábado:** preséntese en la escalinata a las 10am y disfrutará de una hora tranquila antes de que llegue el gentío.
 - **Entre semana:** la opción más cómoda, si su viaje lo permite.
 
-La entrada general es gratuita. Algunas exposiciones temporales son de pago; en la web oficial se detallan las muestras en curso y sus posibles tarifas. Junto a la entrada hay huchas para donativos, y muchos visitantes dejan algo al salir.
+La entrada general es gratuita. Algunas exposiciones temporales son de pago; en la web oficial se detallan las muestras en curso y sus posibles tarifas. No se admiten maletas ni bultos grandes, y las mochilas de más de 40 x 26 x 15 cm deben llevarse en la mano o dejarse en una taquilla. A la entrada principal se llega por 18 escalones de piedra; si se necesita un acceso sin escalones, hay que usar la entrada del patio. Junto a la entrada hay huchas para donativos, y muchos visitantes dejan algo al salir.
 
 Antes de hacer fotografías, consulte los carteles de cada sala, ya que las normas pueden variar en el caso de las obras prestadas. Le recomendamos empezar por la exposición temporal, mientras aún tiene energía, y recorrer después las salas permanentes.
 

@@ -99,7 +99,7 @@ faq:
       away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-08'
+updatedDate: '2027-01-02'
 ---
 
 Few museums anywhere pack this much Bernini into so few rooms. Galleria Borghese occupies a single villa on the edge of the Villa Borghese park, and its entire visit is capped at two hours because the collection is small enough to walk through slowly and still make your slot.
@@ -117,7 +117,7 @@ Caravaggio has his own room here too, with several canvases including "Boy with 
 Tickets are sold for fixed entry times, and each slot lasts exactly two hours before you're expected to leave. Book online well ahead, especially for weekends or Italian holidays, since slots for popular hours can sell out days in advance.
 
 - Arrive 20-30 minutes early to collect tickets and pass security
-- Bags larger than a small daypack usually need to go into lockers, included in your visit
+- Backpacks, even small ones, have to be left in the cloakroom, which doesn't take suitcases or wheeled luggage
 - A modest optional add-on lets you access the park-facing terraces and some upper rooms with an audio guide
 
 The museum is closed Mondays and open Tuesday through Sunday, 9am to 7pm. Confirm hours on the official site before you go, since Italian state museums occasionally adjust schedules around holidays.

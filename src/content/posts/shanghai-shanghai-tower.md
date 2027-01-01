@@ -52,7 +52,7 @@ faq:
   - q: When is the quietest time to visit?
     a: Both weekdays and weekends are calmest between 8:30am and 9:30am, right after opening. Arrive then to avoid lines at the elevators and deck.
   - q: How do I get there by metro?
-    a: Take Metro Line 2 (or Line 14) to Lujiazui Station and follow signs for Lujiazui/IFC; it's a short walk from the exit to the tower entrance.
+    a: Take Metro Line 2 to Lujiazui Station and use Exit 6, or take Line 14 and use Exit 9A. Then follow the signs to the Top of Shanghai Observatory.
   - q: How long should I plan for the visit?
     a: Budget around two hours total, including security screening, the elevator ride, and time on the observation floors — longer if you also want to see the damper viewing area.
   - q: What's nearby worth combining with this visit?
@@ -69,7 +69,7 @@ Inside, the building holds two observation decks, restaurants, a boutique hotel 
 
 ## Getting there
 
-The tower sits in Lujiazui, Pudong's financial district, at 501 Yin Cheng Zhong Lu. The easiest approach is Shanghai Metro Line 2 to Lujiazui Station. Take the exit signed for Lujiazui/IFC and it's a short, well-marked walk past the mall and underground passages that link the district's towers. Line 14 also stops nearby. If you're coming from Puxi side attractions like the Bund, a river ferry across from Jinling Road landing gives you a low-angle view of the tower growing as you approach, which is worth the extra ten minutes if you're not in a rush.
+The tower sits in Lujiazui, Pudong's financial district, at 501 Yin Cheng Zhong Lu. The easiest approach is Shanghai Metro Line 2 to Lujiazui Station. Take Exit 6 and it's a short, well-marked walk past the mall and underground passages that link the district's towers. Line 14 stops at Lujiazui too, and from there you want Exit 9A. If you're coming from Puxi side attractions like the Bund, a river ferry across from Jinling Road landing gives you a low-angle view of the tower growing as you approach, which is worth the extra ten minutes if you're not in a rush.
 
 ## What to see and do
 

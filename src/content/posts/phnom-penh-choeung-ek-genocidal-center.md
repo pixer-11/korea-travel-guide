@@ -67,31 +67,18 @@ quickAnswer: >-
   tour, and avoid the 11am–1pm weekend crush.
 faq:
   - q: How do I get to Choeung Ek from central Phnom Penh?
-    a: >-
-      It's about 15km southwest of the city center, a 30-40 minute tuk-tuk or
-      car ride. Most visitors combine it with a stop at Tuol Sleng (S-21)
-      museum.
+    a: It's about 15km southwest of the city center, a 30-40 minute tuk-tuk or car ride. Most visitors combine it with a stop at Tuol Sleng (S-21) museum.
   - q: How long should I spend at Choeung Ek?
-    a: >-
-      Plan for 90 minutes to two hours, including the included audio tour, which
-      is essential context and shouldn't be skipped.
+    a: Plan for 90 minutes to two hours with the audio tour, which is essential context and shouldn't be skipped.
   - q: What's the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 8am and 9am, right after
-      the 7:30am opening. Weekend mornings get busy from 11am to 1pm, so avoid
-      that window if possible.
+    a: Both weekdays and weekends are calmest between 8am and 9am, right after the 7:30am opening. Weekend mornings get busy from 11am to 1pm, so avoid that window if possible.
   - q: What are the opening hours?
-    a: >-
-      Choeung Ek is open every day of the week, including weekends, from 7:30am
-      to 5:30pm.
+    a: Choeung Ek is open every day of the week, including weekends, from 7:30am to 5:30pm.
   - q: Is Choeung Ek appropriate to visit with children?
-    a: >-
-      The site depicts genocide and mass graves in a direct, unflinching way, so
-      it's generally recommended for teens and adults rather than young
-      children.
+    a: The site depicts genocide and mass graves in a direct, unflinching way, so it's generally recommended for teens and adults rather than young children.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 Choeung Ek sits about 15km southwest of central Phnom Penh, past rice paddies and roadside noodle stalls that feel worlds away from what happened here. This was one of more than 300 killing fields across Cambodia, used by the Khmer Rouge between 1975 and 1979. Today it's a memorial, not a museum in the traditional sense, and the quiet is the point.
 
@@ -101,7 +88,7 @@ You'll notice it before you see anything: birdsong, the crunch of gravel, no tra
 
 Most visitors arrive by tuk-tuk or a hired car from central Phnom Penh, a 30-40 minute ride depending on traffic. Many pair the trip with a stop at Tuol Sleng (S-21) prison museum on the way back into the city, since the two sites tell one continuous story.
 
-Entry includes an audio tour available in a dozen-plus languages, narrated by survivors and researchers. Take it. The recordings guide you at your own pace, and without it the grounds can feel like an empty park rather than a place holding immense weight.
+An audio tour is available at the entrance in a dozen-plus languages. Take it. The recordings guide you at your own pace, and without it the grounds can feel like an empty park rather than a place holding immense weight.
 
 Budget 90 minutes to two hours. Rushing this place does it a disservice.
 

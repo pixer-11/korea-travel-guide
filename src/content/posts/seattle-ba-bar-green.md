@@ -1,6 +1,6 @@
 ---
 title: 'Ba Bar Green: Where to Eat in Seattle (4.6★)'
-description: Ba Bar Green sits at 500 Terry Ave N in South Lake Union, Seattle's biotech and tech corridor, and it's the all-vegan spinoff of the Vietnamese Ba Bar restaurants. 4.6★ (219 reviews). What visitors say, hours, and tips.
+description: Ba Bar Green is the vegan arm of Seattle's Vietnamese Ba Bar restaurants, at 500 Terry Ave N in South Lake Union. It serves laksa, noodles, rice bowls and bánh mì, Monday through Saturday. 4.6★ (219 reviews).
 country: United States
 region: Seattle
 category: restaurant
@@ -44,83 +44,55 @@ place:
 tags:
   - seattle
   - vegetarian
-quickAnswer: >-
-  Ba Bar Green sits at 500 Terry Ave N in South Lake Union, Seattle's biotech
-  and tech corridor, and it's the all-vegan spinoff of the Vietnamese Ba Bar
-  restaurants. Go on a weekday before 5pm if you want a table without waiting,
-  since weekends get busiest between 5pm and 8pm. It's closed all day Sunday, so
-  plan around that.
+quickAnswer: Ba Bar Green is the vegan arm of the Vietnamese Ba Bar restaurants, at 500 Terry Ave N in Seattle's South Lake Union. Good places to start are the sweet potato laksa, the lemongrass tofu Singapore noodles or a bánh mì. There's seating inside and on the patio, and takeout. It opens at 11am Monday through Saturday and is closed on Sunday. The busiest hours are 5pm to 8pm.
 faq:
   - q: Where exactly is Ba Bar Green located?
-    a: >-
-      It's at 500 Terry Ave N in South Lake Union, Seattle, near the South Lake
-      Union Streetcar line and a short walk from Westlake light rail station.
+    a: At 500 Terry Ave N in South Lake Union, at the same address as the Ba Bar restaurant. The South Lake Union Streetcar stops at Terry & Mercer, a few steps away.
   - q: Is Ba Bar Green fully vegan?
-    a: >-
-      Yes, every dish on the menu, including the pho and banh mi, is made
-      without meat, dairy or eggs; it's the vegan sibling restaurant to the
-      Vietnamese Ba Bar spots around Seattle.
+    a: Yes. The Green menu is made without meat, dairy or eggs, with soyrizo, Beyond Meat and tofu in place of meat. The Ba Bar restaurant at the same address does serve meat, so check that you're ordering from the Green menu.
   - q: What time should I go to avoid a wait?
-    a: >-
-      Weekends get busiest between 5pm and 8pm, so an early dinner or lunchtime
-      visit on a weekday is the more relaxed option.
+    a: On weekdays it's busiest from 11am to 2pm and from 5pm to 8pm, so come between the two. On Saturdays the busy stretch is 5pm to 8pm.
   - q: Is Ba Bar Green open on Sundays?
-    a: >-
-      No, it's closed all day Sunday. It's open Monday through Saturday from
-      11am to 8:30pm.
+    a: No, it's closed on Sundays. Monday through Saturday it opens at 11am. The restaurant's own pages give two closing times, 8:30pm and 9pm, so order before 8:30pm.
   - q: Does Ba Bar Green have outdoor seating?
-    a: >-
-      It has a small seasonal patio, typically open in warmer months from spring
-      through early fall, worth requesting on a clear day.
+    a: Yes, the restaurant lists seating both indoors and on the patio.
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-Ba Bar Green doesn't look like a destination restaurant from the sidewalk. It occupies a ground-floor corner spot in one of South Lake Union's glassy mid-rise buildings, the kind of block filled with biotech offices and Amazon satellite teams, and the sign is easy to miss if you're not looking for it.
+Ba Bar Green is the vegan arm of Ba Bar, a group of Vietnamese restaurants in Seattle. It started in November 2021 as a walk-up window at the South Lake Union location, and the restaurant now lists indoor and patio seating for it too.
 
-That low profile matches how the place runs. This is the fully vegan offshoot of the Ba Bar Vietnamese restaurants that have been fixtures in Seattle for years, but here every dish on the menu, from the pho to the banh mi to the rice plates, is built without meat, dairy or eggs. Nothing is marked "vegan option" because there's no other kind.
+The cooking goes beyond Vietnam. Alongside bánh mì and green papaya salad you'll find laksa, Singapore noodles, dan dan noodles and kimchi fried rice, all made from plants only.
 
-## The menu is Vietnamese, not vegan-Vietnamese-with-substitutes
+It's also handy when only one person in the group is vegan, because Ba Bar serves its regular menu at the same address.
 
-Order here the way you'd order at any Vietnamese spot: a bowl of pho, a banh mi, a plate of broken rice with lemongrass "chicken" or grilled mushroom. The kitchen has rebuilt the broths and proteins from plants rather than swapping in a single fake-meat product across the board, so the pho broth is a long-simmered vegetable and mushroom stock rather than a beef stand-in, and the banh mi filling leans on marinated tofu, seitan or mushroom depending on the version you pick.
+## What to order
 
-Expect fresh herbs, pickled daikon and carrot, and the same bright, herbaceous finish you'd want from any good Vietnamese plate. If you're not vegan, you may not clock the difference until someone tells you.
+- **Sweet potato laksa**: rice noodles in red curry and coconut milk, with sweet potato, tofu puffs and bean sprouts.
+- **Lemongrass tofu Singapore noodles**: mung bean noodles with roasted mushrooms, red bell pepper and a plant-based egg.
+- **Dan dan noodles**: with Beyond Meat, mustard greens, chili oil and toasted sesame.
+- **Green papaya salad**: with lemongrass tofu, grilled pineapple and a tamarind dressing.
+- **Bánh mì**: filled with soyrizo, braised tofu or roasted vegetables, and served with a cup of tamarind soup.
 
-## A seasonal patio worth timing for
+There's no pho on the Green menu. The menu notes which dishes contain soy, wheat or coconut, and several can be made without soy if you ask. Ba Bar on Capitol Hill serves the Green menu as well.
 
-Ba Bar Green has outdoor seating that the restaurant treats as seasonal, opening it up when Seattle's weather cooperates, roughly spring through early fall. It's a small footprint, tucked against the building rather than sprawling into the street, but it's genuinely pleasant on a warm South Lake Union afternoon, close enough to the water and the streetcar line to feel like you're between neighborhoods rather than boxed into an office block. If it's a clear day and you have the choice, ask for it.
+## Getting there
 
-## Getting there and when to go
+The address is 500 Terry Ave N, near Republican Street. The South Lake Union Streetcar stops a few steps away at Terry & Mercer and connects with light rail at Westlake, downtown. On foot from Westlake station it's about a mile, a little over 20 minutes.
 
-South Lake Union sits between downtown Seattle and Capitol Hill, easily reached by the South Lake Union Streetcar or a short walk from the Westlake light rail station. Ba Bar, at the same address, has free parking in the underground garage behind the restaurant, off Republican; bring your ticket for validation.
+If you're driving, there's free parking in the underground garage behind the restaurant, off Republican. Bring your ticket to have it validated.
 
-- Open Monday through Saturday, 11am to 8:30pm
-- Closed all day Sunday, which catches some visitors off guard
-- Weekends get busiest between 5pm and 8pm, so an early dinner or a late lunch avoids the crunch
-- No stated quiet window for weekdays, but arriving well before the dinner rush on any day is the safer bet
+## When to go
 
-## Ordering and paying without the guesswork
+It opens at 11am Monday through Saturday and is closed on Sunday. The restaurant's pages give two closing times, 8:30pm and 9pm, so it's safest to order before 8:30pm.
 
-The counter-and-table setup at Ba Bar Green is casual: you order at the register or from a server depending on how busy the room is, and there's no need to reserve ahead for a group of two or three. Tipping follows standard American restaurant norms, either a percentage added at checkout or left in cash, and card payment is the default here as at most South Lake Union lunch spots.
+In the forecast, weekdays are busiest from 11am to 2pm, when the neighborhood's offices break for lunch, and again from 5pm to 8pm. In between it's easiest to find a table, and happy hour runs until 5pm. On Saturdays the busy stretch is 5pm to 8pm.
 
-Because the neighborhood is thick with office workers, the rhythm of the day shifts around typical meeting and lunch-break patterns rather than tourist traffic. A table for one at 2pm behaves very differently than the same table at 6:15pm on a Saturday.
+## Good to know
 
-- Ask about daily specials, since a smaller vegan kitchen often runs seasonal items that don't make the printed menu
-- Takeaway is straightforward if you're eating at a nearby desk or heading to South Lake Union Park
-- Bring your own reusable container mindset if you want leftovers packed lighter; portions on rice plates run generous
-
-## Why the low profile is part of the appeal
-
-Ba Bar Green isn't chasing the kind of line-out-the-door reputation its Vietnamese sibling restaurants sometimes get. It's earned a strong, consistent rating from a comparatively modest number of reviews, the sign of a place locals and office workers have quietly folded into their rotation rather than one blown up by viral food content. If you want a vegan Vietnamese meal in Seattle without a wait, this is closer to that experience than most.
-
-That also means it rewards a bit of flexibility. Since it isn't fielding huge weekend crowds outside that 5pm–8pm window, a Tuesday lunch or a Thursday early dinner should be a calm, unhurried meal. Whether Seattle's dining scene ever catches up to it in visibility is beside the point if you're just trying to eat well.
-
-## What to skip and what to order twice
-
-If you're new to plant-based Vietnamese cooking, start with the pho and a banh mi to get a baseline for how the kitchen handles broth and bread, the two hardest things to fake well. From there, the broken rice plates are worth a repeat visit, since the grilled options change up the protein and give you a different texture each time.
-
-Portions are sized for a full meal rather than a light bite, so pacing a group order around sharing a couple of starters works better than everyone ordering a full bowl and a full plate.
-
-Because the restaurant is compact, peak dinner hours can mean a short wait for a table even outside the stated busiest window. If you're set on the patio specifically, calling ahead or swinging by right at 11am on a weekday is the more reliable route than gambling on a weekend evening.
+- **Reservations**: Ba Bar only takes them for groups of seven or more. Smaller parties can just walk in.
+- **Takeout**: you can order online and pick it up.
+- **Pets**: only service animals can come inside.
+- **Picnics**: on a nice day, take your order to Lake Union Park, less than ten minutes' walk to the north.

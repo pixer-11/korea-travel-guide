@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-02'
 ---
 ## A first night in Delhi NCR
 
@@ -73,6 +74,6 @@ Concerts in India commonly bar outside food, bottles and large bags at security.
 
 Ticket touts and fake resale listings show up at nearly every big international gig in India. Tickets for this show were sold through the ticketing partner linked from Fred again..'s official site. Social-media resellers are a common source of fakes. Tickets at shows like this are usually e-tickets or wristbands tied to a name and checked against photo ID.
 
-Inside, food and drink stalls usually take UPI and cards. Indian visitors scan QR codes with Google Pay, PhonePe or Paytm. International visitors without UPI usually rely on a working card, with some cash as backup. Bars check ages: the legal drinking age in Haryana is 25.
+Inside, food and drink stalls usually take UPI and cards. Indian visitors scan QR codes with Google Pay, PhonePe or Paytm. International visitors without UPI usually rely on a working card, with some cash as backup. Bars check ages: the legal drinking age in Haryana is 21.
 
 The real problem at big shows here is leaving. Thousands of people open a ride app at the same time, so fares surge and pickups at the gate stall. Locals walk into Sector 29's side streets, or on to the metro, before calling a cab. The Delhi Metro app lists last-train times.

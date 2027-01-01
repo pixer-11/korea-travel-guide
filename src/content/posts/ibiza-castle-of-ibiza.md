@@ -30,7 +30,7 @@ tags:
 quickAnswer: The Castle of Ibiza sits at the top of Dalt Vila, the walled old town of Eivissa, and it's the single best panorama on the island, a slow 20-minute uphill walk through Renaissance ramparts to a viewpoint over the harbor, Formentera, and the rooftops below. Walk the lanes early in the morning or in the last hour before sunset to avoid the midday tour groups. To see inside the castle, confirm the daily 11am to noon visiting window with the Parador before travelling. Give yourself 1.5–2 hours including the walk up and down.
 faq:
   - q: How do I get to the Castle of Ibiza?
-    a: It's at the top of Dalt Vila, Eivissa's walled old town, at Carrer Bisbe Torres Mayans. There's no vehicle or funicular access to the summit — you walk up through the old town's cobbled ramps and gates, starting near the port.
+    a: It's at the top of Dalt Vila, Eivissa's walled old town, at Carrer Bisbe Torres Mayans. You walk up through the old town's cobbled ramps and gates, starting near the port.
   - q: How long should I plan for the visit?
     a: Budget 1.5 to 2 hours for the walk up through Dalt Vila, time at the exterior viewpoints and the walk back down. Add more time if you want to visit the cathedral. The Dalt Vila archaeological museum is closed for refurbishment and no reopening date has been announced.
   - q: Is there an entrance fee?
@@ -52,7 +52,7 @@ UNESCO recognized the entire walled complex as a World Heritage Site, and standi
 
 ## Getting there and what you'll actually see
 
-The castle is on Carrer Bisbe Torres Mayans, right at the highest point of the old town, a short but genuinely steep walk up from Eivissa's port. There's no funicular or shuttle, so you climb on foot through a sequence of stone ramparts, past the cathedral of Santa Maria d'Eivissa with its Baroque nave, the Almudaina keep and archaeological museum buildings tucked into the old bishop's quarter.
+The castle is on Carrer Bisbe Torres Mayans, right at the highest point of the old town, a short but genuinely steep walk up from Eivissa's port. On foot, you climb through a sequence of stone ramparts, past the cathedral of Santa Maria d'Eivissa with its Baroque nave, the Almudaina keep and archaeological museum buildings tucked into the old bishop's quarter.
 
 The lanes narrow to barely a car's width in places, walled in by golden limestone that glows orange at the end of the day. The castle and Almudaina reopened as a hotel on 10 March 2026, so you can't wander freely through the grounds. Confirm the daily public visiting window from 11am to noon with the Parador before travelling. From the exterior viewpoints, you can see red-tiled rooftops tumbling down to the marina, catamarans and superyachts at anchor, and on a clear day the low outline of Formentera across the water.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanazawa-kanazawa-castle-park
-srcHash: '46122a42aeb1'
+srcHash: 'c2349fc311ef'
 title: 'Parque del Castillo de Kanazawa: Guía de Viaje (4.3★)'
 description: 'El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. 4.3★ (12.183 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. El horario habitual es de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero. Se trata de un castillo reconstruido del siglo XVI muy visitado, así que conviene llegar a la hora de apertura o, en los meses de horario ampliado, después de las 16:00 para evitar las aglomeraciones de los fines de semana entre las 11:00 y las 16:00. Calcule entre 60 y 90 minutos para recorrer los terrenos y las torretas, y más tiempo si visita el interior (de 9:00 a 16:30, último acceso a las 16:00).
@@ -18,7 +18,7 @@ faq:
     a: Sí, ambos lugares están conectados por un puente y la mayoría de los visitantes recorre los dos en una sola salida; normalmente se pueden adquirir entradas combinadas en el propio recinto.
 ---
 
-El Parque del Castillo de Kanazawa se alza en el corazón histórico de la ciudad, en 1-1 Marunouchi, justo enfrente del Jardín Kenrokuen. Buena parte de lo que se ve hoy es una reconstrucción: el castillo original del siglo XVI ardió en varias ocasiones, y los muros de yeso blanco y las tejas de plomo de las torretas y puertas reconstruidas datan en su mayoría de las obras de restauración concluidas entre los años 2000 y 2010.
+El Parque del Castillo de Kanazawa se alza en el corazón histórico de la ciudad, en 1-1 Marunouchi, justo enfrente del Jardín Kenrokuen. La puerta Ishikawa-mon, el Sanjukken Nagaya y el almacén Tsurumaru son originales del periodo Edo. Buena parte del resto es una reconstrucción: el castillo original del siglo XVI ardió en varias ocasiones, y los muros de yeso blanco y las tejas de plomo de las torretas y puertas reconstruidas datan en su mayoría de las obras de restauración concluidas entre los años 2000 y 2010.
 
 Las estructuras más destacadas son la puerta Ishikawa-mon y el conjunto de torretas Hishi Yagura y Gojukken Nagaya. Su ensamblaje de madera se realizó siguiendo métodos tradicionales, visibles si se mira hacia los aleros durante la visita de pago al interior. La cantería varía de un muro a otro, en una muestra deliberada de los distintos estilos de mampostería de la era Edo.
 

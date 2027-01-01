@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: sapporo-mermaid-coffee-roasters
-srcHash: 'c9c31b27e553'
+srcHash: 'd4015f5f1249'
 title: '머메이드 커피 로스터스: 삿포로 여행 가이드'
 description: 머메이드 커피 로스터스(Mermaid Coffee Roasters)는 삿포로 스스키노(Susukino)/미나미 3조(Minami 3) 지역에 위치한 소규모 스페셜티 로스터리 겸 카페로, 난보쿠선(Namboku Line) 스스키노역에서 도보 몇 분 거리에 있습니다.
 quickAnswer: 머메이드 커피 로스터스(Mermaid Coffee Roasters)는 삿포로 스스키노(Susukino)/미나미 3조(Minami 3) 지역에 위치한 소규모 스페셜티 로스터리 겸 카페로, 난보쿠선(Namboku Line) 스스키노역에서 도보 몇 분 거리에 있습니다. 여유롭게 핸드드립이나 에스프레소를 즐기기에 좋으며, 워낙 마니아층이 두터운 곳(별점 4.8, 리뷰 1,500개 이상)이라 잠시 대기해야 할 수도 있습니다. 30~45분 정도 여유를 두고, 오후에 몰리는 인파를 피하려면 평일 오전에 방문하는 것이 좋습니다.
 faq:
   - q: 머메이드 커피 로스터스에서 가장 가까운 역은 어디인가요?
-    a: 난보쿠선(Namboku Line) 스스키노역(Susukino Station)에서 북동쪽으로 짧게 걸으면 미나미 3조니시(Minami 3-jo Nishi) 구역입니다. 오도리 공원(Odori Park) 쪽에서 온다면 오도리역(Odori Station)에서 조금 더 걸어야 합니다(10~12분).
+    a: 난보쿠선(Namboku Line) 스스키노역(Susukino Station)에서 북동쪽으로 짧게 걸으면 미나미 3조니시(Minami 3-jo Nishi) 구역입니다. 오도리 공원(Odori Park) 쪽에서 온다면 조금 더 가까운 오도리역(Odori Station)에서 6분쯤 걸으면 됩니다.
   - q: 방문 시 얼마나 시간을 잡아야 하나요?
     a: 핸드드립이나 에스프레소를 즐기며 잠시 쉬어가기에는 보통 30~45분이면 충분합니다. 빠르게 사가는 곳이라기보다는 자리에 앉아 천천히 즐기는 곳에 가깝습니다.
   - q: 사람이 많나요? 방문하기 가장 좋은 시간은 언제인가요?
@@ -24,7 +24,7 @@ faq:
 
 ## 가는 방법
 
-주소는 1-chōme-12-7 Minami 3 Jōnishi, Chuo Ward, Sapporo로, 삿포로 중심부에서도 식당과 유흥가가 가장 밀집한 지역 중 하나인 미나미 3조/스스키노(Minami 3/Susukino) 구역 안에 있습니다. 가장 쉬운 방법은 난보쿠선(Namboku Line)을 타고 스스키노역(Susukino Station)에서 내려 미나미 3조니시(Minami 3-jo Nishi) 블록을 따라 북동쪽으로 잠깐 걷는 것입니다. 오도리 공원(Odori Park) 쪽 시내에서 온다면 오도리역(Odori Station)에서도 도보로(약 10\~12분) 갈 수 있습니다. 이 동네는 작은 번호 블록들이 격자 형태로 이어져 있어서, 거리 표지판만 믿기보다는 출발 전 지도 앱에 정확한 주소를 미리 찍어두는 편이 좋습니다.
+주소는 1-chōme-12-7 Minami 3 Jōnishi, Chuo Ward, Sapporo로, 삿포로 중심부에서도 식당과 유흥가가 가장 밀집한 지역 중 하나인 미나미 3조/스스키노(Minami 3/Susukino) 구역 안에 있습니다. 가장 쉬운 방법은 난보쿠선(Namboku Line)을 타고 스스키노역(Susukino Station)에서 내려 미나미 3조니시(Minami 3-jo Nishi) 블록을 따라 북동쪽으로 잠깐 걷는 것입니다. 오도리 공원(Odori Park) 쪽 시내에서 온다면 조금 더 가까운 오도리역(Odori Station)에서 걸어서 6분쯤 걸립니다. 이 동네는 작은 번호 블록들이 격자 형태로 이어져 있어서, 거리 표지판만 믿기보다는 출발 전 지도 앱에 정확한 주소를 미리 찍어두는 편이 좋습니다.
 
 이곳 매장 상당수는 카페 특유의 분위기대로 거리에서 보면 간판이 눈에 잘 띄지 않기 때문입니다. 삿포로역(Sapporo Station) 근처에 묵고 있다면 지하철과 도보를 합쳐 문 앞까지 약 15\~20분 정도 걸립니다.
 

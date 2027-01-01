@@ -91,7 +91,7 @@ faq:
     a: It faces Merdeka Square and sits right across from the National Monument (Monas), making it easy to combine both into one half-day visit.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -134,7 +134,7 @@ If you're visiting on a weekend, arrive right at opening. The 8am to 9am window 
 
 Because this is a very popular stop on nearly every Jakarta itinerary, timing your visit matters more than finding a secret entrance. Aim for that weekend 8am opening rush or a late Friday visit to dodge the tour buses.
 
-Entry tickets are inexpensive and typically bought at a counter just inside the gate, cash and card are usually both accepted, but carry small rupiah notes as backup since queues move faster with exact change.
+Entry tickets are inexpensive and typically bought at a counter just inside the gate. The regular counter takes cashless payment, so bring a card or an e-wallet.
 
 A few practical notes:
 

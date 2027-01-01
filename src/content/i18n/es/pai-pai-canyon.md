@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pai-pai-canyon
-srcHash: '3d30ece564ff'
+srcHash: '3b5821788fff'
 title: 'Cañón de Pai: guía de viaje (4,5★)'
 description: 'El Cañón de Pai (Kang Lom Pai) es una cresta de tierra roja erosionada a unos 8 km al sur de la ciudad de Pai, abierta todos los días de 6 a 19 h. 4,5★ (8.425 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Cañón de Pai (Kang Lom Pai) es una cresta de tierra roja erosionada a unos 8 km al sur de la ciudad de Pai, abierta todos los días de 6 a 19 h. Conviene ir al amanecer o a primera hora de la mañana, ya que los momentos de menor afluencia son de 7 a 11 h entre semana y de 7 a 10 h los fines de semana: a partir de las 16 h y hasta las 19 h las crestas estrechas se llenan de gente que llega a ver la puesta de sol. Calcula entre 1 y 2 horas de visita, usa calzado con buen agarre y, si acaba de llover, mejor no subas.'
@@ -54,7 +54,7 @@ El Cañón de Pai forma parte por completo del circuito turístico; ya no es un 
 - Lleva tu propia agua: hay poca sombra y casi ningún vendedor justo en el inicio del sendero.
 - Usa calzado cerrado con buena suela; las sandalias son la causa principal de resbalones reportados aquí.
 - No te aventures por los bordes estrechos para conseguir una foto si no te sientes seguro: ya se han producido caídas y no hay ninguna infraestructura de seguridad que te proteja.
-- Paga cualquier tarifa de aparcamiento o entrada en efectivo (billetes pequeños): es un cobro informal junto a la carretera, no una taquilla con lector de tarjetas.
+- La entrada es gratuita y no hay taquilla. Lleva billetes pequeños por si cobran el aparcamiento.
 - Combínalo con el Land Split (Pai Kong Yao) o las aguas termales cercanas en la misma salida, ya que suponen solo un pequeño desvío sobre la misma carretera.
 
 ## Bueno saber antes de ir

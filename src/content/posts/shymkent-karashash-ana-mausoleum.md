@@ -1,6 +1,6 @@
 ---
 title: "Karashash Ana Mausoleum: Shymkent Travel Guide (4.8★)"
-description: "Karashash Ana Mausoleum is a quiet pilgrimage shrine in Sayram, the old town on the edge of Shymkent, honouring the mother of the Sufi poet Khoja Ahmed Yasawi. 4.8★ (246 reviews). What visitors say, hours, and tips."
+description: Karashash Ana Mausoleum is a quiet pilgrimage shrine in Sayram, the old town that is now part of Shymkent, honouring the mother of the Sufi poet Khoja Ahmed Yasawi. 4.8★ (246 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Shymkent"
 category: "attraction"
@@ -33,20 +33,21 @@ place:
 tags:
   - "shymkent"
   - "historic site"
-quickAnswer: "Karashash Ana Mausoleum is a quiet pilgrimage shrine in Sayram, the old town on the edge of Shymkent, honouring the mother of the Sufi poet Khoja Ahmed Yasawi. Take a taxi from central Shymkent, plan around an hour with Sayram's other shrines, and dress for a working place of worship: covered shoulders and knees, with a headscarf for women."
+quickAnswer: 'Karashash Ana Mausoleum is a quiet pilgrimage shrine in Sayram, the old town that is now part of Shymkent, honouring the mother of the Sufi poet Khoja Ahmed Yasawi. Take a taxi from central Shymkent, plan around an hour with Sayram''s other shrines, and dress for a working place of worship: covered shoulders and knees, with a headscarf for women.'
 faq:
-  - q: "Who was Karashash Ana?"
-    a: "She was the mother of Khoja Ahmed Yasawi, the 12th-century Sufi poet and teacher whose great mausoleum stands in Turkestan. Her grave in Sayram is a pilgrimage site in its own right."
-  - q: "How do I get to Karashash Ana Mausoleum from Shymkent?"
-    a: "Take a taxi or a ride-hailing car such as Yandex Go to Sayram, just outside Shymkent. Save the plus code 7QX4+PX8, Sayram in your map app, and arrange a return ride, since hailing a car in Sayram is less reliable."
-  - q: "What should I wear?"
-    a: "Cover your shoulders and knees. Women should bring a headscarf. Be ready to remove your shoes where carpets begin or before entering the grave chamber."
-  - q: "How long should I spend there?"
-    a: "The mausoleum itself takes 15–30 minutes. Allow about an hour, or a half day on foot, to add Ibragim Ata Mausoleum, the Khydyr Minaret and Sayram's other shrines."
-  - q: "Is it worth combining with Turkestan?"
-    a: "Yes. Pilgrims traditionally visit the graves of Yasawi's parents in Sayram before his mausoleum in Turkestan, so the two make a natural pairing on a southern Kazakhstan trip."
+  - q: Who was Karashash Ana?
+    a: She was the mother of Khoja Ahmed Yasawi, the 12th-century Sufi poet and teacher whose great mausoleum stands in Turkestan. Her grave in Sayram is a pilgrimage site in its own right.
+  - q: How do I get to Karashash Ana Mausoleum from Shymkent?
+    a: Take a taxi or a ride-hailing car such as Yandex Go to Sayram, in the city's Karatau district. Save the plus code 7QX4+PX8, Sayram in your map app, and arrange a return ride, since hailing a car in Sayram is less reliable.
+  - q: What should I wear?
+    a: Cover your shoulders and knees. Women should bring a headscarf. Be ready to remove your shoes where carpets begin or before entering the grave chamber.
+  - q: How long should I spend there?
+    a: The mausoleum itself takes 15–30 minutes. Allow about an hour, or a half day on foot, to add Ibragim Ata Mausoleum, the Khydyr Minaret and Sayram's other shrines.
+  - q: Is it worth combining with Turkestan?
+    a: Yes. Pilgrims traditionally visit the graves of Yasawi's parents in Sayram before his mausoleum in Turkestan, so the two make a natural pairing on a southern Kazakhstan trip.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A mother's grave in an old Silk Road town
@@ -67,7 +68,7 @@ Sayram is one of the oldest settlements in Kazakhstan, and much of its populatio
 
 ## Reaching Sayram from Shymkent
 
-Sayram sits just beyond Shymkent's sprawl, close enough for a short taxi ride. Ride-hailing apps such as Yandex Go work across the city and are the simplest option for a foreign visitor.
+Sayram lies inside the city limits, in the Karatau district, a taxi ride from the centre. Ride-hailing apps such as Yandex Go work across the city and are the simplest option for a foreign visitor.
 
 Save the plus code from the address (7QX4+PX8, Sayram) in your map app before you set off. Drivers know Sayram, but not every one knows this particular shrine by name.
 

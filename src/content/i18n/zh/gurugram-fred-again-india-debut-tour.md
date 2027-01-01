@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gurugram-fred-again-india-debut-tour
-srcHash: '1d38346b5e16'
+srcHash: '2f50c7be619b'
 title: Fred again.. 印度首演巡演：日期、门票与场地（古尔冈）
 description: Fred again.. 印度首演巡演的首站设在古尔冈的休闲谷场地（Leisure Valley Ground），日程为2026年12月5日，之后转往孟买和班加罗尔。
 quickAnswer: Fred again.. 印度首演巡演以古尔冈为首站，日程为2026年12月5日，地点在休闲谷场地（Leisure Valley Ground），之后依次是孟买和班加罗尔两站。离场地最近的地铁站是德里地铁黄线上的千禧城中心古尔冈站（Millennium City Centre Gurugram）和IFFCO Chowk站。门票通过Fred again..官网上链接的票务合作方发售。
@@ -48,6 +48,6 @@ faq:
 
 在印度，几乎每场大型国际演出都会出现黄牛和虚假转售信息。本场门票通过Fred again..官网上链接的票务合作方发售，而社交媒体上的倒卖者是假票的常见来源。这类演出的门票一般是电子票或实名腕带，入场时需核对带照片的身份证件。
 
-场内的餐饮摊位通常支持UPI和银行卡。印度观众用Google Pay、PhonePe或Paytm扫码付款；没有UPI的外国观众一般靠一张能正常使用的银行卡，再备些现金以防万一。酒吧会查验年龄，哈里亚纳邦的法定饮酒年龄为25岁。
+场内的餐饮摊位通常支持UPI和银行卡。印度观众用Google Pay、PhonePe或Paytm扫码付款；没有UPI的外国观众一般靠一张能正常使用的银行卡，再备些现金以防万一。酒吧会查验年龄，哈里亚纳邦的法定饮酒年龄为21岁。
 
 在这里看大型演出，真正的难题是散场。成千上万人同时打开叫车软件，车费随之暴涨，入口处的接单也迟迟没有着落。当地人的做法是先步行进入第29区的小街，或者直接走去地铁站，再叫车。末班车时间可在德里地铁App上查到。

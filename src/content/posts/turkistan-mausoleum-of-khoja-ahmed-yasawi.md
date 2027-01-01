@@ -19,25 +19,17 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4f86812fe4b0b12f9460273f"
 place:
-  id: "ChIJPfeUb17CAEIR_UzQ0QySLpg"
-  name: "Mausoleum of Khoja Ahmed Yasawi"
-  address: "Turkistan, Kazakhstan"
+  id: ChIJPfeUb17CAEIR_UzQ0QySLpg
+  name: Mausoleum of Khoja Ahmed Yasawi
+  address: Turkistan, Kazakhstan
   rating: 4.8
   userRatingsTotal: 11713
-  googleMapsUrl: "https://maps.google.com/?cid=10965862726451088637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10965862726451088637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.2976836
   lng: 68.2709204
-  openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 8:00 PM"
   busyness:
-    updated: 2026-12-22
+    updated: 2026-12-22T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
@@ -52,16 +44,25 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_67704c53795130517a555f5249454143373162556566504a496843"
+    venueId: ven_67704c53795130517a555f5249454143373162556566504a496843
+  openingHours:
+    - 'Monday: 8:00 AM – 7:00 PM'
+    - 'Tuesday: 8:00 AM – 7:00 PM'
+    - 'Wednesday: 8:00 AM – 7:00 PM'
+    - 'Thursday: 8:00 AM – 7:00 PM'
+    - 'Friday: 8:00 AM – 7:00 PM'
+    - 'Saturday: 8:00 AM – 7:00 PM'
+    - 'Sunday: 8:00 AM – 7:00 PM'
+  hoursSource: https://azretsultan.kz/bilet-ba-alary/
 tags:
   - "turkistan"
   - "top attraction"
-quickAnswer: The Mausoleum of Khoja Ahmed Yasawi in Turkistan, Kazakhstan, is an unfinished 14th-century Timurid shrine to a 12th-century Sufi poet, and Central Asia's most important pilgrimage site. Plan 1–2 hours and arrive between 9am and 11am on a weekday (9am–10am at weekends) to avoid the crowds that build on weekends from 12pm to 7pm. It opens 9am–6pm Monday to Saturday and until 8pm on Sunday, though hours can shift through the year.
+quickAnswer: The Mausoleum of Khoja Ahmed Yasawi in Turkistan, Kazakhstan, is an unfinished 14th-century Timurid shrine to a 12th-century Sufi poet, and Central Asia's most important pilgrimage site. Plan 1–2 hours and arrive between 9am and 11am on a weekday (9am–10am at weekends) to avoid the crowds that build on weekends from 12pm to 7pm. It opens 8am–7pm every day, though hours can shift through the year.
 faq:
   - q: When is the quietest time to visit the Mausoleum of Khoja Ahmed Yasawi?
     a: It is usually calmest from 9am to 11am on weekdays and from 9am to 10am at weekends. Avoid weekends between 12pm and 7pm, when it is busiest.
   - q: What are the opening hours?
-    a: It opens 9am–6pm Monday to Saturday and 9am–8pm on Sunday. Hours can change with the season, so check the official site before you go.
+    a: It opens 8am–7pm every day. Hours can change with the season, so check the official site before you go.
   - q: How long should I spend there?
     a: Plan 1–2 hours inside the mausoleum and about an hour more for the grounds, the Rabiga Sultan Begim mausoleum and the Khilvet underground mosque.
   - q: Is there a dress code?
@@ -70,6 +71,7 @@ faq:
     a: Trains run from Almaty and Shymkent, and the drive from Shymkent is roughly 165 km, about two and a half to three hours. Turkistan also has an airport with domestic flights.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 Wooden beams stick out of the main facade like the bristles of a brush. They are scaffolding poles, left in the bare brick when work stopped more than six centuries ago. The rest of the building is finished in turquoise and cobalt tile, with ribbed domes and a band of calligraphy. The front is the part nobody finished.
@@ -106,7 +108,7 @@ This is an active shrine, so behave as you would in a mosque. These habits make 
 
 The site is very popular, and weekends show it. Try not to arrive between 12pm and 7pm on Saturday or Sunday, when the halls fill with tour groups and extended families.
 
-It is calmest from 9am to 11am on weekdays and from 9am to 10am at weekends. Morning light also falls on the main portal, so early is the best time for the facade. Sunday has the longest hours, open until 8pm, and that late window gives you dusk over the domes. Opening times shift through the year, so check the official site for this month's hours.
+It is calmest from 9am to 11am on weekdays and from 9am to 10am at weekends. Morning light also falls on the main portal, so early is the best time for the facade. It stays open until 7pm, so in the cooler months you can see dusk over the domes. Opening times shift through the year, so check the official site for this month's hours.
 
 ## Around the complex
 

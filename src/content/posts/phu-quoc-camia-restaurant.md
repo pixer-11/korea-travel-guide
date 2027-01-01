@@ -64,7 +64,7 @@ faq:
   - q: What's nearby if I want to make a night of it?
     a: Ong Lang Beach itself is worth a pre-dinner walk, and several small resorts and bungalow stays line the same road, making it easy to combine dinner with a sunset stroll without much travel.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -73,7 +73,7 @@ Ong Lang is Phu Quoc's quieter alternative to the busy Long Beach strip further 
 
 ## Getting there
 
-Camia sits directly on the beach along Le Thuc Nha Street in Ong Lang, a coastal ward roughly 15–20 minutes by car or scooter north of Duong Dong, Phu Quoc's main town. There's no rail or bus network on the island worth relying on, so the practical options are a rental scooter (widely available in Duong Dong), a Grab car/bike booked through the app, or a hotel taxi.
+Camia sits directly on the beach along Le Thuc Nha Street in Ong Lang, a coastal ward roughly 15–20 minutes by car or scooter north of Duong Dong, Phu Quoc's main town. The practical options are a rental scooter (widely available in Duong Dong), a Grab car/bike booked through the app, or a hotel taxi.
 
 Many of the mid-range bungalow resorts along this stretch of Ong Lang are within a five-to-ten-minute scooter ride of Camia. Coming from Long Beach or Duong Dong, follow the coastal road north; the last stretch onto Le Thuc Nha is a narrower sandy lane, so go slowly after dark and keep a phone flashlight handy for the walk from where you park to the dining area.
 

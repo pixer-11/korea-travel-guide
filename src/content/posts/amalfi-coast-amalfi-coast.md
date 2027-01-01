@@ -46,7 +46,7 @@ faq:
     a: From Naples, yes — train to Sorrento then ferry or bus, doable in a long day. From Rome, it's a stretch; an overnight stay is more realistic given travel time to Naples/Salerno plus onward transfers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -69,7 +69,7 @@ For walking, the **Path of the Gods** (Sentiero degli Dei), a ridge trail betwee
 
 ## When to go
 
-Late spring (May–June), and early autumn (mid-September to October) give you warm sea temperatures, wisteria or fading-summer light, and towns that still function normally rather than existing purely to process visitors. July and August bring heat, packed ferries, and a coast road that can turn a 20-minute drive between towns into two hours. Winter is very quiet. Many hotels and restaurants close, but the coast is still walkable and dramatically empty if that's what you want.
+Late spring (May–June), and early autumn (mid-September to October) give you warm days, softer light, and towns that still function normally rather than existing purely to process visitors. July and August bring heat, packed ferries, and a coast road that can turn a 20-minute drive between towns into two hours. Winter is very quiet. Many hotels and restaurants close, but the coast is still walkable and dramatically empty if that's what you want.
 
 ## How to visit like a local
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-louvre-abu-dhabi
-srcHash: 'abafbc683900'
+srcHash: 'c000b0a9c373'
 title: 'Louvre Abu Dabi: Guía de Viaje (4.7★)'
 description: 'El Louvre Abu Dabi, situado en la isla de Saadiyat, merece medio día completo: entre 2 y 3 horas para las galerías, más el tiempo necesario para recorrer la cúpula y el paseo marítimo. 4.7★ (40.583 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
 quickAnswer: 'El Louvre Abu Dabi, situado en la isla de Saadiyat, merece medio día completo: entre 2 y 3 horas para las galerías, más el tiempo necesario para recorrer la cúpula y el paseo marítimo. Las galerías abren de 10:00 a 18:30 de lunes a jueves y hasta las 20:30 de viernes a domingo. Los fines de semana hay mucha afluencia de 10:00 a 19:00, así que llegue a más tardar a las 17:30 para recorrer todas las galerías o poco después de las 19:00 para una visita más breve.'
@@ -26,7 +26,7 @@ En el interior, el planteamiento es igual de audaz: las obras no se agrupan por 
 
 ## Cómo llegar
 
-El Louvre Abu Dabi se encuentra en la isla de Saadiyat (Saadiyat Island), a unos 20-30 minutos en taxi o VTC desde el centro de Abu Dabi, y a aproximadamente 45 minutos desde Dubái según el tráfico. No hay línea de metro hasta la isla, así que la mayoría de los visitantes llega en coche, en taxi o mediante un autobús de traslado o de tour organizado.
+El Louvre Abu Dabi se encuentra en la isla de Saadiyat (Saadiyat Island), a unos 20-30 minutos en taxi o VTC desde el centro de Abu Dabi, y a una hora o más desde Dubái según el tráfico. No hay línea de metro hasta la isla, así que la mayoría de los visitantes llega en coche, en taxi o mediante un autobús de traslado o de tour organizado.
 
 Si viaja en coche, hay aparcamiento in situ y está bien señalizado una vez que se llega a Saadiyat. Reserve su entrada con horario asignado en línea con antelación: las colas para comprar entradas en el momento crecen rápido los fines de semana, y reservar con anticipación también garantiza su franja horaria de entrada.
 

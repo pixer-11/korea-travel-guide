@@ -56,12 +56,12 @@ faq:
   - q: What's the best time of day to avoid crowds?
     a: Mornings from Tuesday to Friday are calmest. The museum sees more visitors from weekend day-trippers and school groups later in the day.
   - q: Is there an entrance fee?
-    a: As a national museum it has historically had free or minimal admission, but confirm current hours and fees on the day, since these can change.
+    a: The museum stands inside Jinjuseong Fortress, so visitors from outside Jinju pay the fortress's small entry fee to reach it. Confirm current hours and fees on the day, since these can change.
   - q: What else is nearby worth combining with the visit?
     a: Walk the Jinjuseong fortress walls along the Namgang River and visit Chokseongnu Pavilion right next to the museum; if you're there in early October, the Jinju Namgang Lantern Festival lights up the riverbank at night.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Jinju National Museum matters
@@ -90,7 +90,7 @@ In spring, the fortress grounds fill with cherry blossoms; in autumn, the same p
 
 ## How to visit like a local
 
-Go between 9am and 11am from Tuesday to Friday if you can. Jinjuseong and the museum draw school groups and weekend crowds from Busan and Changwon, so these mornings are noticeably calmer. Admission to the museum has typically been free or very low-cost as a national museum, but confirm current hours and any fees before you go, since these do shift. There's no need to book ahead; entry is walk-in.
+Go between 9am and 11am from Tuesday to Friday if you can. Jinjuseong and the museum draw school groups and weekend crowds from Busan and Changwon, so these mornings are noticeably calmer. You reach the museum through Jinjuseong Fortress, which charges visitors from outside Jinju a small entry fee. Confirm current hours and fees before you go, since these do shift. There's no need to book ahead; entry is walk-in.
 
 Most Koreans visiting simply pay respects quietly at the Imjin War exhibits rather than rushing through, so slow your pace to match. This isn't a checklist attraction. Cash isn't really a factor here since entry is minimal, but bring a card or mobile pay for the fortress-area cafés and snack stalls outside. The mistake first-time visitors make is treating the museum as a quick add-on before the fortress views. Flip that: come for the museum first, since the historical context it gives makes the fortress walls and Chokseongnu Pavilion far more meaningful once you're standing on them.
 

@@ -54,7 +54,7 @@ faq:
     a: City Hall and the Gorsedd Gardens are next door, the Welsh National War Memorial is in Alexandra Gardens behind them, and Cardiff Castle and Bute Park are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Cross the lawns in front of City Hall and the museum is on its right, both in pale Portland stone. It has a columned portico and a copper-green dome. The two buildings were designed to read as a pair. Together they make up the Edwardian civic centre Cardiff built when it was at its richest.
@@ -98,7 +98,7 @@ Parking in the civic centre is limited and the city centre is compact. Unless yo
 
 ## Using the free entry well
 
-Because general admission costs nothing, you don't have to see everything in one visit. Many Cardiff residents drop in for an hour to see one gallery and leave. You can do the same: pick a floor, see it properly, and come back another day. Temporary exhibitions are sometimes ticketed, so check the official site for what is on and whether it needs booking.
+You can book a free day ticket online in advance. Because general admission costs nothing, you don't have to see everything in one visit. Many Cardiff residents drop in for an hour to see one gallery and leave. You can do the same: pick a floor, see it properly, and come back another day. Temporary exhibitions are sometimes ticketed, so check the official site for what is on and whether it needs booking.
 
 Practical habits that help:
 

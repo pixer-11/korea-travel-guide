@@ -82,7 +82,7 @@ faq:
     a: Yes, booking a timed-entry ticket online ahead of your visit is standard practice and lets you skip the walk-up ticket line, which can be long on weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -92,7 +92,7 @@ Inside, the concept is just as bold: art arranged not by country but by shared h
 
 ## Getting there
 
-Louvre Abu Dhabi sits on Saadiyat Island, about 20-30 minutes by taxi or rideshare from central Abu Dhabi and roughly 45 minutes from Dubai depending on traffic. There's no metro line to the island, so most visitors arrive by car, taxi, or an organized shuttle/tour bus.
+Louvre Abu Dhabi sits on Saadiyat Island, about 20-30 minutes by taxi or rideshare from central Abu Dhabi and an hour or more from Dubai depending on traffic. There's no metro line to the island, so most visitors arrive by car, taxi, or an organized shuttle/tour bus.
 
 If you're driving, on-site parking is available and well signed once you're on Saadiyat. Book your timed-entry ticket online in advance. Walk-up lines build fast on weekends, and advance booking also locks in your entry slot.
 

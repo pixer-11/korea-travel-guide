@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cannes-marche-forville
-srcHash: '49f9a756611a'
+srcHash: 'c234a1672c6b'
 title: 'Marché Forville: guía de viaje de Cannes (4.4★)'
 description: A los pies de Le Suquet y a pocos minutos a pie del Puerto Viejo (Vieux Port), el Marché Forville es el principal mercado cubierto de alimentación de Cannes, con productos locales, flores, pescado y marisco, y quesos. Con 4.4★ (8,391 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
-quickAnswer: El principal mercado cubierto de alimentación de Cannes es el Marché Forville. Se encuentra a los pies de Le Suquet, a pocos minutos a pie del Puerto Viejo (Vieux Port), y en sus puestos se venden productos locales, flores, pescado y marisco, y quesos. Del 15 de junio al 15 de septiembre abre todos los días de 8am a 1:30pm. El resto del año cierra los lunes y abre de 8am a 12:30pm de martes a viernes y de 8am a 1:30pm los fines de semana. De martes a viernes, la franja más tranquila va de 8am a 9am. Los fines de semana conviene no llegar entre las 10am y la 1pm.
+quickAnswer: El principal mercado cubierto de alimentación de Cannes es el Marché Forville. Se encuentra a los pies de Le Suquet, a pocos minutos a pie del Puerto Viejo (Vieux Port), y en sus puestos se venden productos locales, flores, pescado y marisco, y quesos. Mientras se renueva el edificio, parte del mercado funciona en una carpa en las Allées de la Liberté. Del 15 de junio al 15 de septiembre abre todos los días de 8am a 1:30pm. El resto del año cierra los lunes y abre de 8am a 12:30pm de martes a viernes y de 8am a 1:30pm los fines de semana. De martes a viernes, la franja más tranquila va de 8am a 9am. Los fines de semana conviene no llegar entre las 10am y la 1pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Marché Forville?
     a: De martes a viernes, el mercado está más tranquilo de 8am a 9am. Los lunes, los puestos de alimentación solo abren del 15 de junio al 15 de septiembre. Los fines de semana es mejor evitar el intervalo de 10am a 1pm, que es cuando hay más gente.
   - q: ¿Qué horario tiene el Marché Forville?
-    a: Del 15 de junio al 15 de septiembre, el mercado de productos frescos abre todos los días de 8am a 1:30pm. Del 16 de septiembre al 14 de junio cierra los lunes y abre de 8am a 12:30pm de martes a viernes y de 8am a 1:30pm los sábados y domingos.
+    a: Del 15 de junio al 15 de septiembre, el mercado de productos frescos abre todos los días de 8am a 1:30pm. Del 16 de septiembre al 14 de junio cierra los lunes y abre de 8am a 12:30pm de martes a viernes y de 8am a 1:30pm los sábados y domingos. El horario es el mismo en las dos sedes que se utilizan durante las obras.
   - q: ¿Cómo se llega al Marché Forville desde la estación de tren de Cannes?
-    a: Basta con caminar hacia el oeste por el centro de la ciudad durante unos 10–15 minutos. El mercado está en la Rue du Marché Forville, a los pies de Le Suquet y justo por encima del Puerto Viejo.
+    a: Basta con caminar hacia el oeste por el centro de la ciudad durante unos 10–15 minutos. El mercado está en la Rue du Marché Forville, a los pies de Le Suquet y justo por encima del Puerto Viejo. Durante las obras, algunos puestos se instalan en una carpa en las Allées de la Liberté, frente al quiosco de música.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer los puestos y hacer la compra, calcule entre 60 y 90 minutos. Si además piensa subir a Le Suquet, añada una hora más.
   - q: ¿Qué se puede comprar en el Marché Forville?
@@ -21,6 +21,8 @@ faq:
 ## Bajo la cubierta de la Rue du Marché Forville
 
 Mucho antes de que la mayoría de los visitantes se haya sentado a desayunar, los vecinos de Cannes ya están aquí comprando la cena. El Marché Forville ocupa una única nave alargada y cubierta. Bajo su techo se alinean hileras de puestos, y en los caballetes se amontona todo lo que la Provenza esté dando esa semana.
+
+Desde el 16 de abril de 2025 el mercado está repartido en dos sedes, porque la ciudad está renovando el edificio y su cubierta. Parte de los productores y comerciantes atiende en una gran carpa en las Allées de la Liberté, frente al quiosco de música, y seguirá allí hasta que terminen las obras. Otros 44 productores y vendedores se han trasladado a la mitad oeste del mercado, ya restaurada, y también se han renovado los puestos de los pescadores. Las obras de la mitad este se llevan a cabo desde el 4 de enero de 2027, y en la cubierta está previsto un jardín público.
 
 Las verduras, las frutas y las flores son las grandes protagonistas. A su alrededor hay pescaderos que exponen sobre hielo las capturas de la mañana, además de queserías, puestos de aceitunas y otros que venden hierbas aromáticas en manojos. Es uno de los lugares de Cannes con más reseñas y recibe siempre buenas valoraciones, así que no espere tenerlo para usted solo.
 

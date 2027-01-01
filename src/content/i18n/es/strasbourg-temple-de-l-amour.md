@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-temple-de-l-amour
-srcHash: '40c3ba31ea94'
+srcHash: 'bbb2e1b0eebd'
 title: 'Temple de l''Amour: guía de viaje de Estrasburgo'
 description: El Temple de l'Amour es una pequeña folie neoclásica escondida dentro del Parc de l'Orangerie de Estrasburgo, abierta todo el día y sin entrada ni verja.
 quickAnswer: El Temple de l'Amour es una pequeña folie neoclásica escondida dentro del Parc de l'Orangerie de Estrasburgo, abierta todo el día y sin entrada ni verja. Es una parada poco conocida que conviene combinar con un paseo más largo por el parque, más que visitarla como destino único, y se puede llegar a cualquier hora del día porque no hay horario fijo que respetar. Basta con dedicarle entre cinco y diez minutos de tranquilidad, o más si se lleva un libro para disfrutar en los bancos cercanos.
@@ -15,16 +15,16 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al Temple de l'Amour?
     a: La estructura en sí se recorre en cinco o diez minutos, pero se disfruta mejor como parte de un paseo más largo, de una hora o más, por el conjunto del Parc de l'Orangerie.
   - q: ¿Es fácil encontrarlo dentro del parque?
-    a: No a simple vista. Queda alejado de los caminos principales, cerca de los recintos de las cigüeñas y del lago, por lo que conviene llevar un plano del parque o estar preparado para dar algunas vueltas por el interior boscoso.
+    a: No a simple vista. Está al final de la Allée de l'Orangerie-Joséphine, la avenida que pasa junto al Pavillon Joséphine, así que basta con seguirla hasta el final.
 ---
 
-El Parc de l'Orangerie es el jardín público más antiguo de Estrasburgo: se trazó a finales del siglo XVII y se remodeló a principios del XIX bajo Josefina de Beauharnais. El Temple de l'Amour, un quiosco de madera de principios del siglo XIX que antes se encontraba cerca del Parc du Contades, se trasladó a este jardín en 1958. Se trata de un pequeño pabellón circular, con columnas al estilo neoclásico que estaba de moda en las folies de jardín en toda Francia a principios del siglo XIX, situado entre los árboles y no en ningún eje monumental ni entrada principal. No aparece en las vistas panorámicas del parque; es una recompensa para quienes se apartan de los caminos centrales.
+El Parc de l'Orangerie es el jardín público más antiguo de Estrasburgo: se trazó a finales del siglo XVII y se remodeló a principios del XIX bajo Josefina de Beauharnais. El Temple de l'Amour, un quiosco de madera de principios del siglo XIX que antes se encontraba cerca del Parc du Contades, se trasladó a este jardín en 1958. Se trata de un pequeño pabellón circular, con columnas al estilo neoclásico que estaba de moda en las folies de jardín en toda Francia a principios del siglo XIX, situado entre los árboles.
 
 ## Cómo encontrarlo dentro del parque
 
 No hay que esperar señalización que indique directamente el camino hasta él.
 
-El Temple se encuentra en las zonas boscosas y menos cuidadas del Orangerie, lejos de los recintos de las cigüeñas y del lago que atraen a la mayoría de los visitantes. Se puede entrar por la Avenue de l'Europe o por la Allée de la Robertsau y dirigirse hacia los senderos más tranquilos del interior del parque, en lugar de hacia las zonas cercanas al restaurante y a los parques infantiles.
+El Temple se alza al final de la Allée de l'Orangerie-Joséphine, la avenida que pasa junto al Pavillon Joséphine. Se puede entrar por la Avenue de l'Europe o por la Allée de la Robertsau y buscar el pabellón para seguir desde allí la avenida hasta el final.
 
 Conviene llevar un plano del parque, en papel o en el móvil, ya que los caminos serpentean y no hay taquilla ni personal a quien preguntar.
 
@@ -38,7 +38,7 @@ Lo que ofrece, en cambio, es quietud. Pocos visitantes llegan tan adentro del pa
 
 Como está abierto las 24 horas todos los días, aquí no hay que preocuparse por horarios de apertura ni de cierre. Aun así, el Orangerie es un parque público, y las horas de luz diurna son la franja más práctica: de noche los caminos pueden estar mal iluminados y ser irregulares, y la folie no cuenta con iluminación propia.
 
-Las mañanas de primavera y principios de otoño son agradables para el paseo de acercamiento, con temperaturas suaves y menos corredores y paseadores de perros en los senderos cercanos al templo. Al mediodía en verano el parque recibe más afluencia en general, aunque la ubicación apartada del templo hace que rara vez se sienta concurrido, incluso en esa franja.
+Las mañanas de primavera y principios de otoño son agradables para el paseo de acercamiento, con temperaturas suaves y menos corredores y paseadores de perros en los senderos cercanos al templo. Al mediodía en verano el parque recibe más afluencia en general, aunque el templo rara vez se siente concurrido, incluso en esa franja.
 
 ## Cómo integrarlo en una visita más larga
 
@@ -47,7 +47,7 @@ Conviene tratar el Temple de l'Amour como una parada dentro de un recorrido paus
 Una ruta natural sería:
 
 - Empezar cerca de los recintos de las cigüeñas y del lago, la zona más concurrida del parque
-- Caminar por los senderos boscosos hacia el interior del parque, atento al pabellón con columnas
+- Seguir la Allée de l'Orangerie-Joséphine hasta el final, atento al pabellón circular con columnas
 - Sentarse unos minutos de tranquilidad en el Temple de l'Amour
 - Volver pasando por el Pavillon Joséphine, otra construcción de jardín de la época napoleónica
 

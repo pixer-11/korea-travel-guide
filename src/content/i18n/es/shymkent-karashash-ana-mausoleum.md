@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: shymkent-karashash-ana-mausoleum
-srcHash: '4d47d3b50a74'
+srcHash: 'f24196dc2660'
 title: 'Mausoleo de Karashash Ana: guía de viaje de Shymkent (4.8★)'
-description: En Sayram, el casco antiguo situado a las afueras de Shymkent, se alza el mausoleo de Karashash Ana, un apacible santuario de peregrinación dedicado a la madre del poeta sufí Khoja Ahmed Yasawi. Valoración de 4.8★ (246 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En Sayram, el casco antiguo situado a las afueras de Shymkent, se alza el mausoleo de Karashash Ana, un apacible santuario de peregrinación dedicado a la madre del poeta sufí Khoja Ahmed Yasawi. Lo más práctico es llegar en taxi desde el centro de Shymkent y reservar alrededor de una hora para recorrerlo junto con los demás santuarios de Sayram. Como sigue siendo un lugar de culto, conviene llevar hombros y rodillas cubiertos; las mujeres, además, deben cubrirse la cabeza con un pañuelo.
+description: En Sayram, la antigua villa que hoy forma parte de Shymkent, se alza el mausoleo de Karashash Ana, un apacible santuario de peregrinación dedicado a la madre del poeta sufí Khoja Ahmed Yasawi. Valoración de 4.8★ (246 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: En Sayram, la antigua villa que hoy forma parte de Shymkent, se alza el mausoleo de Karashash Ana, un apacible santuario de peregrinación dedicado a la madre del poeta sufí Khoja Ahmed Yasawi. Lo más práctico es llegar en taxi desde el centro de Shymkent y reservar alrededor de una hora para recorrerlo junto con los demás santuarios de Sayram. Como sigue siendo un lugar de culto, conviene llevar hombros y rodillas cubiertos; las mujeres, además, deben cubrirse la cabeza con un pañuelo.
 faq:
   - q: ¿Quién fue Karashash Ana?
     a: Fue la madre de Khoja Ahmed Yasawi, poeta y maestro sufí del siglo XII cuyo gran mausoleo se encuentra en Turkestán. Su tumba en Sayram es por sí misma un destino de peregrinación.
@@ -36,7 +36,7 @@ Sayram es uno de los asentamientos más antiguos de Kazajistán y gran parte de 
 
 ## Cómo llegar a Sayram desde Shymkent
 
-Sayram queda justo al otro lado de la extensa periferia de Shymkent, a un corto trayecto en taxi. Para un visitante extranjero, lo más sencillo es recurrir a aplicaciones de transporte como Yandex Go, que funcionan en toda la ciudad.
+Sayram está dentro de la ciudad, en el distrito de Karatau, a un trayecto en taxi del centro. Para un visitante extranjero, lo más sencillo es recurrir a aplicaciones de transporte como Yandex Go, que funcionan en toda la ciudad.
 
 Antes de salir, guarde en su aplicación de mapas el código de ubicación que figura en la dirección (7QX4+PX8, Sayram). Los conductores conocen Sayram, pero no todos saben ubicar este santuario por su nombre.
 

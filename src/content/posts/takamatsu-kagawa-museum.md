@@ -67,6 +67,7 @@ faq:
     a: "Next door is Tamamo Park, with Takamatsu Castle's seawater moats and their sea bream. A short walk away are Sunport Takamatsu and its red lighthouse, the Kitahama Alley warehouses and the Marugamemachi shopping arcades. Ritsurin Garden is a short train ride away."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Between the castle walls and the ferry port
@@ -105,11 +106,11 @@ There's no reason to drive in. The station, port, castle and museum all sit in o
 
 ## Picking your day around the crowds
 
-The schedule is simple: 9am–5pm, Tuesday to Sunday. Mondays are closed. That catches out plenty of visitors who plan a "museum day" at the start of the week, so if you only have a Monday in Takamatsu, put the castle park and the port at the top of your list.
+The schedule is simple: 9am–5pm, Tuesday to Sunday. Mondays are closed, or the next day when Monday is a public holiday, and it also closes over New Year. That catches out plenty of visitors who plan a "museum day" at the start of the week, so if you only have a Monday in Takamatsu, put the castle park and the port at the top of your list.
 
 Weekends are the time to avoid. Saturday and Sunday are busy across the full 9am–5pm opening, so there's no quiet window to slip into. The galleries are far easier to read on a Tuesday to Friday visit, especially when a popular special exhibition is on.
 
-Last entry is usually before the 5pm close. Aim to be inside by mid-afternoon rather than arriving at 4:30.
+Last entry is at 4:30pm. Aim to be inside by mid-afternoon rather than arriving at 4:30.
 
 ## Moving through the galleries quietly
 

@@ -69,7 +69,7 @@ faq:
 aiGenerated: true
 updatedDate: '2027-01-02'
 ---
-Kanazawa Castle Park anchors the city's historic core at 1-1 Marunouchi, directly across from Kenrokuen Garden. Much of what stands today is a reconstruction: the original 16th-century castle burned repeatedly, and the white plaster walls and lead roof tiles of the rebuilt turrets and gates date mostly from restoration work completed in the 2000s and 2010s.
+Kanazawa Castle Park anchors the city's historic core at 1-1 Marunouchi, directly across from Kenrokuen Garden. Ishikawa-mon Gate, the Sanjukken Nagaya and the Tsurumaru storehouse are originals from the Edo period. Much of the rest is a reconstruction: the 16th-century castle burned repeatedly, and the white plaster walls and lead roof tiles of the rebuilt turrets and gates date mostly from restoration work completed in the 2000s and 2010s.
 
 The Ishikawa-mon Gate and the Hishi Yagura and Gojukken Nagaya turret complex are the standout structures. Their timber joinery is cut using traditional methods, visible if you look up into the eaves during the paid interior tour. The stonework varies wall by wall, a deliberate showcase of different Edo-era masonry styles.
 

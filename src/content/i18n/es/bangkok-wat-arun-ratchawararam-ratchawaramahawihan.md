@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-wat-arun-ratchawararam-ratchawaramahawihan
-srcHash: 'aec2c7451fe8'
+srcHash: 'a452f04a6528'
 title: 'Wat Arun Ratchawararam Ratchawaramahawihan: Guía de viaje de Bangkok'
 description: Wat Arun ("Templo del Amanecer") se encuentra en la orilla de Thonburi del río Chao Phraya, y la mejor forma de llegar es en el ferry que cruza el río desde el embarcadero Tha Tien, cerca del Gran Palacio.
 quickAnswer: Wat Arun ("Templo del Amanecer") se encuentra en la orilla de Thonburi del río Chao Phraya, y la mejor forma de llegar es en el ferry que cruza el río desde el embarcadero Tha Tien, cerca del Gran Palacio. Calcula entre 60 y 90 minutos para subir al prang central, admirar los mosaicos de porcelana y conchas marinas, y fotografiar la clásica vista del río; ve a última hora de la tarde para una luz más suave o justo antes del cierre para fotos de siluetas, y confirma antes de ir los horarios de admisión y de los botes vigentes, ya que ambos cambian periódicamente.
@@ -42,7 +42,7 @@ Calcula entre 60 y 90 minutos para ver el prang, el salón de ordenación y los 
 
 Temprano por la mañana (poco después de la apertura, generalmente alrededor de las 8am) se evita tanto el calor como las multitudes, mientras que la luz de última hora de la tarde, entre las 4 y las 5pm, hace que los mosaicos brillen en tonos dorados. A pesar del nombre del templo, ver el amanecer desde el propio recinto no es el principal atractivo. El atardecer es el momento clásico para hacer fotos, y las mejores se consiguen desde Tha Tien, al otro lado del río, o desde un bar junto al río del lado de Wat Pho, cuando el prang se ilumina contra el cielo que empieza a oscurecer.
 
-Evita el mediodía en temporada seca (marzo-mayo), cuando los escalones de piedra y las terrazas abiertas se calientan de forma implacable. Las tarifas de admisión y los horarios de apertura cambian periódicamente, así que conviene confirmar con tu hotel o consultar la señalización oficial del templo el mismo día; los ciudadanos tailandeses generalmente entran gratis.
+Evita el mediodía en temporada calurosa (marzo-mayo), cuando los escalones de piedra y las terrazas abiertas se calientan de forma implacable. Las tarifas de admisión y los horarios de apertura cambian periódicamente, así que conviene confirmar con tu hotel o consultar la señalización oficial del templo el mismo día; los ciudadanos tailandeses generalmente entran gratis.
 
 ## Cerca del templo y consejos prácticos
 

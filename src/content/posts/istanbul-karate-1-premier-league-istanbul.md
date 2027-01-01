@@ -37,6 +37,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.wkf.net/karate-one/championship/!/449/2027-karate-one-premier-league-istanbul
+updatedDate: '2027-01-02'
 ---
 
 ## Three days on the mats
@@ -47,7 +48,7 @@ Inside the hall, several square tatami areas usually run at once. You might have
 
 ## How a Premier League weekend unfolds
 
-The programme covers three days, January 29-31. On Premier League weekends, the early days are mostly elimination rounds and repechage. They are long, fast and crowded with athletes, coaches and team tracksuits.
+The programme covers three days, January 29-31. On Premier League weekends, the early days are mostly elimination rounds. They are long, fast and crowded with athletes, coaches and team tracksuits.
 
 The finals and bronze medal bouts usually come on the last day. The hall narrows to a single centre mat, the lights focus there, and each medal match gets the room's full attention. Spectators who only have one day typically choose the final one. The WKF publishes the day-by-day schedule on wkf.net.
 
@@ -55,7 +56,7 @@ The finals and bronze medal bouts usually come on the last day. The hall narrows
 
 The World Karate Federation is the organiser, and wkf.net carries the event page for each Premier League round. That page lists the venue, the competition timetable and ticket links. The circuit is also streamed on the federation's own channels, which matters if you only want to see particular categories.
 
-Ticket prices are listed on the official ticketing sites linked from the event page. Entry to the elimination days of karate events is often easier to get than to finals day, which draws the biggest home crowd.
+Entry to the elimination days of karate events is often easier to get than to finals day, which draws the biggest home crowd.
 
 ## Kata, kumite and the scoring
 

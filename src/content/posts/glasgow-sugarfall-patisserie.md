@@ -56,7 +56,7 @@ faq:
     a: The University of Glasgow and the Hunterian Museum, Ashton Lane, Kelvingrove Art Gallery and Museum, and the Botanic Gardens with the Kibble Palace are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## A glass case on Byres Road
@@ -69,7 +69,7 @@ It is well liked by the people who find it, but it gets far less attention than 
 
 ## Getting to 153 Byres Rd
 
-The Glasgow Subway runs one loop, and two of its stations sit on Byres Road.
+The Glasgow Subway runs one loop, and two of its stations serve Byres Road.
 
 - **Hillhead station**: closest to Ashton Lane and the university, a short walk along Byres Road.
 - **Kelvinhall station**: at the southern end, near Kelvingrove Art Gallery and Museum.

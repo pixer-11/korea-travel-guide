@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-tarkan-live-in-abu-dhabi
-srcHash: '77af131e9622'
+srcHash: '0508e61310d5'
 title: 'TARKAN Live in Abu Dhabi: fechas, entradas y recinto (Abu Dabi)'
 description: El concierto TARKAN Live in Abu Dhabi estaba previsto para el 27 de noviembre de 2026 en el Etihad Arena de Yas Bay. Era una única fecha bajo techo para la estrella del pop turco.
 quickAnswer: La fecha anunciada para TARKAN Live in Abu Dhabi era el 27 de noviembre de 2026, en el Etihad Arena de Yas Bay. Se anunció como la única actuación de la estrella del pop turco en este pabellón cubierto de la isla de Yas (Yas Island).
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente el recinto?
     a: El Etihad Arena se alza en el paseo marítimo de Yas Bay (Yas Bay Waterfront), en la isla de Yas, cerca de Yas Mall y del puerto deportivo de Yas Bay (Yas Bay Marina).
   - q: ¿Cómo se llega a Yas Bay desde el centro de Abu Dabi o desde Dubái?
-    a: Lo más sencillo es el taxi o un vehículo con conductor reservado por aplicación. Desde cualquiera de las dos ciudades se tardan unos 30-45 minutos en coche, y menos desde el Aeropuerto Internacional de Abu Dabi.
+    a: Lo más sencillo es el taxi o un vehículo con conductor reservado por aplicación. Se tardan unos 30-45 minutos en coche desde el centro de Abu Dabi y más de una hora desde Dubái. El Aeropuerto Internacional Zayed queda aún más cerca.
   - q: ¿Dónde se vendían las entradas?
     a: Las entradas se vendieron en la web oficial y en los canales de venta oficiales del Etihad Arena, no a través de reventa.
   - q: ¿Qué otros atractivos había cerca del recinto?
@@ -30,7 +30,7 @@ El Etihad Arena se encuentra en el paseo marítimo de Yas Bay (Yas Bay Waterfron
 
 - Punto de referencia más cercano: el paseo marítimo de Yas Bay, al que se puede ir a pie desde Yas Mall
 - Aparcamiento: la zona de Yas Bay dispone de aparcamientos en altura y en superficie
-- Transporte: desde el centro de Abu Dabi o desde Dubái, lo más sencillo es el taxi o un vehículo con conductor reservado por aplicación; en ambos casos el trayecto ronda los 30-45 minutos, según el tráfico
+- Transporte: desde el centro de Abu Dabi o desde Dubái, lo más sencillo es el taxi o un vehículo con conductor reservado por aplicación; el trayecto ronda los 30-45 minutos desde el centro de Abu Dabi y supera la hora desde Dubái, según el tráfico
 - Aeropuerto: el Aeropuerto Internacional de Abu Dabi queda más cerca que los de Dubái, a unos 20-25 minutos en coche
 
 ## Entradas y detalles del concierto

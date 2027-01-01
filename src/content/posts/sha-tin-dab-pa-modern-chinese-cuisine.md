@@ -83,11 +83,11 @@ heroImage:
   focus:
     x: 60
     'y': 50
-updatedDate: '2026-11-23'
+updatedDate: '2027-01-02'
 ---
 ## Why Dab-pa is worth the detour
 
-Sha Tin isn't on most Hong Kong itineraries, which is exactly the point here. Dab-pa serves modern Chinese cuisine, familiar Cantonese and pan-Chinese staples reworked with sharper plating and lighter sauces, inside one of the New Territories' biggest shopping malls.
+Sha Tin isn't on most Hong Kong itineraries, which is exactly the point here. Dab-pa serves Peking and Sichuan cooking with modern plating, inside one of the New Territories' biggest shopping malls.
 
 You won't find tour groups crowding the entrance. What you will find is a kitchen turning out dishes that feel considered rather than rushed, in a room built for a Saturday-afternoon family lunch, not an Instagram queue.
 
@@ -103,7 +103,7 @@ From the station, follow signs into New Town Plaza and take the escalators up on
 
 ## What to expect on the plate
 
-The menu leans into modern Chinese comfort food, think refined takes on roasted meats, claypot rice, seafood, and stir-fries, plated with more restraint than you'd get at a bustling banquet restaurant. Portions are built for sharing, so come with two or three people if you can.
+The kitchen cooks Peking and Sichuan dishes and plates them with more restraint than you'd get at a bustling banquet restaurant. Portions are built for sharing, so come with two or three people if you can.
 
 It's priced mid-range: not a cheap noodle counter, but far from a splurge banquet hall. That makes it a sensible stop if you're spending the day mall-hopping or visiting the nearby Hong Kong Heritage Museum and want a proper sit-down meal without dressing up for it.
 

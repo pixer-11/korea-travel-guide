@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sha-tin-dab-pa-modern-chinese-cuisine
-srcHash: '043b749d1256'
+srcHash: '7a239aa21236'
 title: 'Dab-pa Modern Chinese Cuisine: dónde comer en Sha Tin'
 description: 'Dab-pa Modern Chinese Cuisine está en el primer piso de la Fase 1 de New Town Plaza, en Sha Tin, y abre todos los días de 11:30 a 22:00. 4,3★ (490 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Dab-pa Modern Chinese Cuisine está en el primer piso de la Fase 1 de New Town Plaza, en Sha Tin, y abre todos los días de 11:30 a 22:00. Conviene ir un día de semana entre las 15:00 y las 17:00 si se quiere tener el comedor casi para uno mismo, ya que los fines de semana, de 13:00 a 21:00, el lugar se llena de compradores. Los precios son de gama media para una comida china moderna sentada, y pese a su buena valoración local, todavía pasa bastante desapercibido para el turismo.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué vale la pena desviarse hasta Dab-pa
 
-Sha Tin no figura en la mayoría de los itinerarios de Hong Kong, y precisamente ahí está su gracia. Dab-pa ofrece cocina china moderna —platos clásicos cantoneses y panchinos reinterpretados con presentaciones más cuidadas y salsas más ligeras— dentro de uno de los centros comerciales más grandes de los Nuevos Territorios.
+Sha Tin no figura en la mayoría de los itinerarios de Hong Kong, y precisamente ahí está su gracia. Dab-pa ofrece cocina de Pekín y Sichuan con una presentación moderna, dentro de uno de los centros comerciales más grandes de los Nuevos Territorios.
 
 No encontrará grupos turísticos apiñados en la entrada. Lo que sí encontrará es una cocina que trabaja los platos con calma y criterio, en una sala pensada para una comida familiar de sábado por la tarde, no para una cola de Instagram.
 
@@ -36,7 +36,7 @@ Desde la estación, hay que seguir las señales hacia New Town Plaza y subir un 
 
 ## Qué esperar en el plato
 
-La carta apuesta por la comida reconfortante china moderna: versiones refinadas de carnes asadas, arroz en cazuela de barro, marisco y salteados, presentados con más contención que en un bullicioso restaurante de banquetes. Las raciones están pensadas para compartir, así que conviene ir en grupo de dos o tres personas si es posible.
+La cocina es de Pekín y Sichuan, con platos presentados con más contención que en un bullicioso restaurante de banquetes. Las raciones están pensadas para compartir, así que conviene ir en grupo de dos o tres personas si es posible.
 
 Los precios son de gama media: ni un mostrador de fideos barato ni un banquete de lujo. Por eso es una parada sensata si se pasa el día recorriendo centros comerciales o visitando el cercano Museo del Patrimonio de Hong Kong, y se busca una comida como es debido sin necesidad de vestirse de gala.
 

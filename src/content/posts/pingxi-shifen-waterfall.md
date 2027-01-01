@@ -64,7 +64,7 @@ faq:
     a: No, it's flat and paved for most of the way, making it manageable for most fitness levels and fine for strollers, though shoes with grip help near the misty platform.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -97,7 +97,7 @@ Give yourself 45 minutes to an hour: enough time to walk the loop trail, cross t
 
 The park opens at 9am every day. From October to May it closes at 5pm, with the last entry at 4:30pm. From June to September it closes at 6pm, with the last entry at 5:30pm; in 2026 the longer hours began on 1 May. It's closed for one day on Lunar New Year's Eve. Weekday mornings between 9am and 11am are the calmest window, with far fewer tour groups on the path.
 
-On weekends, arrive between 9am and 10am if you can. Weekend crowds build steadily and peak between 1pm and 4pm, when the platform and bridge get genuinely congested. Rainy season (May–September) swells the flow and volume of the falls, making them more dramatic but also busier and muddier underfoot.
+On weekends, arrive between 9am and 10am if you can. Weekend crowds build steadily and peak between 1pm and 4pm, when the platform and bridge get genuinely congested. Rain falls here all year, most heavily from September to February, and it swells the falls, making them more dramatic but also muddier underfoot.
 
 ## How to visit like a local
 

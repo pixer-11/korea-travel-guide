@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-shanghai-tower
-srcHash: '9d0b65c61aca'
+srcHash: '399392422680'
 title: 'Shanghai Tower: Guía de viaje (4.6★)'
 description: El mirador de la Shanghai Tower (pisos 118-119) abre a diario de 8:30 a 22:00 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. 4.6★ (3,383 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El mirador de la Shanghai Tower (pisos 118-119) abre a diario de 8:30 a 22:00 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. Reserva entradas con horario fijo en línea con antelación, toma la línea 2 del metro hasta la estación Lujiazui, y calcula unas dos horas en total, incluyendo el control de seguridad y el trayecto en el ascensor de dos pisos.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Tanto entre semana como en fin de semana, el momento más tranquilo es entre las 8:30 y las 9:30, justo después de la apertura. Llega en ese horario para evitar las colas en los ascensores y en el mirador.
   - q: ¿Cómo llego en metro?
-    a: Toma la línea 2 del metro (o la línea 14) hasta la estación Lujiazui y sigue las indicaciones hacia Lujiazui/IFC; es un corto paseo desde la salida hasta la entrada de la torre.
+    a: Toma la línea 2 del metro hasta la estación Lujiazui y usa la salida 6, o la línea 14 y la salida 9A. Después sigue las indicaciones hacia el Top of Shanghai Observatory.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Calcula unas dos horas en total, incluyendo el control de seguridad, el trayecto en ascensor y el tiempo en los pisos del mirador — más si además quieres ver la zona de observación del amortiguador.
   - q: ¿Qué otros lugares cercanos vale la pena combinar con esta visita?
@@ -26,9 +26,9 @@ En su interior, el edificio alberga dos miradores, restaurantes, un hotel boutiq
 
 ## Cómo llegar
 
-La torre se encuentra en Lujiazui, el distrito financiero de Pudong, en 501 Yin Cheng Zhong Lu. La forma más sencilla de llegar es tomar la línea 2 del metro de Shanghái hasta la estación Lujiazui: toma la salida señalizada como Lujiazui/IFC y desde ahí es un paseo corto y bien indicado que pasa por el centro comercial y los pasajes subterráneos que conectan las torres del distrito.
+La torre se encuentra en Lujiazui, el distrito financiero de Pudong, en 501 Yin Cheng Zhong Lu. La forma más sencilla de llegar es tomar la línea 2 del metro de Shanghái hasta la estación Lujiazui: toma la salida 6 y desde ahí es un paseo corto y bien indicado que pasa por el centro comercial y los pasajes subterráneos que conectan las torres del distrito.
 
-La línea 14 también para cerca. Si vienes de atracciones del lado de Puxi, como el Bund, un ferry fluvial desde el embarcadero de Jinling Road te ofrece una vista en ángulo bajo de la torre mientras te acercas, algo que vale la pena si dispones de diez minutos extra y no tienes prisa.
+La línea 14 también para en Lujiazui; en ese caso, usa la salida 9A. Si vienes de atracciones del lado de Puxi, como el Bund, un ferry fluvial desde el embarcadero de Jinling Road te ofrece una vista en ángulo bajo de la torre mientras te acercas, algo que vale la pena si dispones de diez minutos extra y no tienes prisa.
 
 ## Qué ver y hacer
 

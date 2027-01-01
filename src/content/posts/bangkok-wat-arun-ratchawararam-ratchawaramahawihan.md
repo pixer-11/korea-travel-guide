@@ -98,7 +98,7 @@ faq:
       flip-flops aren't allowed. Sarongs are typically available to borrow or
       rent near the entrance if you arrive underdressed.
 aiGenerated: true
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Wat Arun Matters
@@ -123,7 +123,7 @@ Around the base, statues of Kinnari (half-woman, half-bird) and mythical guardia
 
 Early morning (soon after opening, generally around 8am) avoids both heat and crowds, while late afternoon light around 4-5pm makes the mosaics glow gold. Despite the temple's name, sunrise viewing from the temple itself isn't the main draw. Sunset is the classic photo moment, best captured from across the river at Tha Tien or from a riverside bar on the Wat Pho side, when the prang is lit against the darkening sky.
 
-Avoid midday in the dry season (March-May) when the stone steps and open terraces get punishingly hot. Admission fees and opening hours shift periodically, so check with your hotel or the temple's official signage on the day; Thai nationals typically enter free.
+Avoid midday in the hot season (March-May) when the stone steps and open terraces get punishingly hot. Admission fees and opening hours shift periodically, so check with your hotel or the temple's official signage on the day; Thai nationals typically enter free.
 
 ## Nearby & Practical Tips
 

@@ -60,7 +60,7 @@ What you'll find along the shore:
 
 - A wide, shallow-sloping stretch of sand, good for walking end to end
 - Casuarina and pine trees shading the back of the beach
-- Public barbecue areas and a campsite behind the sand
+- Public barbecue areas behind the sand
 - Two parks close by, including the Hac Sa Reservoir Country Park trails inland
 
 ## The bus ride out to Coloane
@@ -71,7 +71,7 @@ The ride runs south over the bridges, through Cotai and into Coloane's greener h
 
 ## Fires, pits and a Portuguese lunch
 
-Food is half the reason people make the trip. Behind the sand, public barbecue pits let groups grill skewers, chicken wings and sausages in the open air. The campsite and picnic tables sit close by, so families tend to settle in for the afternoon.
+Food is half the reason people make the trip. Behind the sand, public barbecue pits let groups grill skewers, chicken wings and sausages in the open air. Picnic tables sit close by, so families tend to settle in for the afternoon.
 
 If you would rather be cooked for, Fernando's sits at the back of the beach. It is a long-running Portuguese restaurant and has been a Hac Sa fixture for decades. It is popular, so expect a wait at weekends.
 

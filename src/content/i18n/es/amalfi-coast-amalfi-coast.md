@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: amalfi-coast-amalfi-coast
-srcHash: '2eb98cfb179f'
+srcHash: '5d1c401d5122'
 title: 'Costa Amalfitana: Guía de viaje'
 description: La Costa Amalfitana es una cinta de 50 kilómetros de carretera costera (la SS163) que conecta localidades como Positano, Praiano y Amalfi a lo largo de la península Sorrentina, al sur de Nápoles. Ravello se encuentra más arriba, en la ladera.
 quickAnswer: 'La Costa Amalfitana es una cinta de 50 kilómetros de carretera costera (la SS163) que conecta localidades como Positano, Praiano y Amalfi a lo largo de la península Sorrentina, al sur de Nápoles. Ravello se encuentra más arriba, en la ladera. Lo mejor es alojarse en una sola localidad y usar los ferris y el autobús SITA para las excursiones de un día en lugar de conducir tú mismo: el tráfico en la carretera costera se colapsa por completo a media mañana en verano. Ve en mayo, junio o a finales de septiembre para disfrutar del paisaje sin el atasco de julio y agosto.'
@@ -38,7 +38,7 @@ Para caminar, el **Sendero de los Dioses** (Sentiero degli Dei), una ruta de cre
 
 ## Cuándo ir
 
-A finales de primavera (mayo-junio) y principios de otoño (mediados de septiembre a octubre) encontrarás temperaturas del mar agradables, glicinas o la luz cálida del verano que se apaga, y localidades que todavía funcionan con normalidad en lugar de existir únicamente para atender visitantes. Julio y agosto traen calor, ferris abarrotados y una carretera costera que puede convertir un trayecto de 20 minutos entre pueblos en dos horas.
+A finales de primavera (mayo-junio) y principios de otoño (mediados de septiembre a octubre) encontrarás días cálidos, una luz más suave y localidades que todavía funcionan con normalidad en lugar de existir únicamente para atender visitantes. Julio y agosto traen calor, ferris abarrotados y una carretera costera que puede convertir un trayecto de 20 minutos entre pueblos en dos horas.
 
 El invierno es muy tranquilo. Muchos hoteles y restaurantes cierran, pero puedes seguir recorriendo la costa a pie y encontrarla sorprendentemente desierta, si eso es lo que buscas.
 

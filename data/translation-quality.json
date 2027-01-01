@@ -56,7 +56,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/abu-dhabi-louvre-abu-dhabi": {
-  "hash": "92da2de5e1ec",
+  "hash": "06374bf440ac",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -798,7 +798,7 @@
   "at": "2026-08-15T03:15:32.047Z"
  },
  "es/bangkok-wat-arun-ratchawararam-ratchawaramahawihan": {
-  "hash": "47b3ade08faa",
+  "hash": "c89689934fde",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1442,7 +1442,7 @@
   "at": "2026-08-15T03:16:43.270Z"
  },
  "es/busan-huinnyeoul-culture-village": {
-  "hash": "7865f622d08e",
+  "hash": "3ce0d9360b96",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2030,7 +2030,7 @@
   "at": "2026-08-15T03:18:34.820Z"
  },
  "es/da-nang-the-marble-mountains": {
-  "hash": "e9ed179d0a68",
+  "hash": "d6e172718ea8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2996,7 +2996,7 @@
   "at": "2026-08-15T03:22:19.035Z"
  },
  "es/ibiza-castle-of-ibiza": {
-  "hash": "ed83464de888",
+  "hash": "1c42db566853",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3143,7 +3143,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/istanbul-istanbul-archaeological-museums": {
-  "hash": "628054ec10ab",
+  "hash": "bd6f333cba34",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3346,7 +3346,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/jinju-jinju-national-museum": {
-  "hash": "de1fb51a371d",
+  "hash": "1e5781e9f5db",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4284,7 +4284,7 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "es/madrid-plaza-mayor": {
-  "hash": "db286f0b9d13",
+  "hash": "60c126b615ff",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4914,7 +4914,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/new-orleans-the-national-wwii-museum": {
-  "hash": "81380b6695f1",
+  "hash": "7c0493998efb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5502,7 +5502,7 @@
   "at": "2026-08-15T10:40:02.671Z"
  },
  "es/phu-quoc-camia-restaurant": {
-  "hash": "b758602850e5",
+  "hash": "e3db344b3654",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6286,7 +6286,7 @@
   "at": "2026-08-15T09:11:24.820Z"
  },
  "es/shanghai-shanghai-tower": {
-  "hash": "194eb6132f69",
+  "hash": "907b969ab8c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7420,7 +7420,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ja/abu-dhabi-louvre-abu-dhabi": {
-  "hash": "9c79facd5f86",
+  "hash": "b579de0aee0a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8106,7 +8106,7 @@
   "at": "2026-08-15T02:46:09.099Z"
  },
  "ja/bangkok-wat-arun-ratchawararam-ratchawaramahawihan": {
-  "hash": "09ae79d4bd42",
+  "hash": "bf92a6fc2191",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8722,7 +8722,7 @@
   "at": "2026-08-16T11:03:03.591Z"
  },
  "ja/busan-huinnyeoul-culture-village": {
-  "hash": "db0c03e36193",
+  "hash": "1bf85bec95a2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9303,7 +9303,7 @@
   "at": "2026-08-15T02:49:48.412Z"
  },
  "ja/da-nang-the-marble-mountains": {
-  "hash": "fe44df93450d",
+  "hash": "dc32744f16a1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10227,7 +10227,7 @@
   "at": "2026-08-15T02:53:40.086Z"
  },
  "ja/ibiza-castle-of-ibiza": {
-  "hash": "0af9eec4863c",
+  "hash": "ef7753c7fb9e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10367,7 +10367,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/istanbul-istanbul-archaeological-museums": {
-  "hash": "a755b855792b",
+  "hash": "5c95fb452835",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10563,7 +10563,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/jinju-jinju-national-museum": {
-  "hash": "cefd7c65f6b8",
+  "hash": "699227f84472",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11459,7 +11459,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/madrid-plaza-mayor": {
-  "hash": "2046ae48210a",
+  "hash": "535d2f642d69",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12054,7 +12054,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/new-orleans-the-national-wwii-museum": {
-  "hash": "7c37c92beea9",
+  "hash": "2ed07a017dcb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12621,7 +12621,7 @@
   "at": "2026-08-15T10:37:08.340Z"
  },
  "ja/phu-quoc-camia-restaurant": {
-  "hash": "8af489e82bae",
+  "hash": "a0c28019fccf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13384,7 +13384,7 @@
   "at": "2026-08-15T03:07:56.144Z"
  },
  "ja/shanghai-shanghai-tower": {
-  "hash": "ea3015b5fa2c",
+  "hash": "9b4f690437ad",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14441,7 +14441,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ko/abu-dhabi-louvre-abu-dhabi": {
-  "hash": "01321ae5c9b7",
+  "hash": "0488588a711a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15267,7 +15267,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/bangkok-wat-arun-ratchawararam-ratchawaramahawihan": {
-  "hash": "c38093649ff1",
+  "hash": "695b36f24299",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15750,7 +15750,7 @@
   "at": "2026-12-07T08:15:44.289Z"
  },
  "ko/bugis-lee-kong-chian-natural-history-museum-singapore": {
-  "hash": "3ce5367ecb13",
+  "hash": "cad36a9a5a27",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15925,7 +15925,7 @@
   "at": "2026-09-21T04:20:57.468Z"
  },
  "ko/busan-huinnyeoul-culture-village": {
-  "hash": "58f35b58f379",
+  "hash": "b80b2428c9e4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16702,7 +16702,7 @@
   "at": "2026-10-12T02:43:21.634Z"
  },
  "ko/da-nang-the-marble-mountains": {
-  "hash": "98b4373fea09",
+  "hash": "03eb575f5d28",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17409,7 +17409,7 @@
   "at": "2026-10-12T09:18:00.922Z"
  },
  "ko/ibiza-castle-of-ibiza": {
-  "hash": "e24346f135a9",
+  "hash": "bca42308fa9f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17528,7 +17528,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/istanbul-istanbul-archaeological-museums": {
-  "hash": "176c6c094324",
+  "hash": "bd82dbbd9956",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18578,7 +18578,7 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "ko/madrid-plaza-mayor": {
-  "hash": "4c4e933f5f20",
+  "hash": "01537a1ad13c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19208,7 +19208,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/new-orleans-the-national-wwii-museum": {
-  "hash": "d4b873183ae3",
+  "hash": "9a9be82c4060",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19782,7 +19782,7 @@
   "at": "2026-08-15T10:33:34.036Z"
  },
  "ko/phu-quoc-camia-restaurant": {
-  "hash": "4d8f4abea237",
+  "hash": "e312312e7763",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20517,7 +20517,7 @@
   "at": "2026-08-15T02:36:33.380Z"
  },
  "ko/shanghai-shanghai-tower": {
-  "hash": "4695958743b0",
+  "hash": "098e61d6f677",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21567,7 +21567,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/abu-dhabi-louvre-abu-dhabi": {
-  "hash": "c4eda301333e",
+  "hash": "0b1a83349b1b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22239,7 +22239,7 @@
   "at": "2026-08-15T03:43:23.797Z"
  },
  "zh/bangkok-wat-arun-ratchawararam-ratchawaramahawihan": {
-  "hash": "cf445e812392",
+  "hash": "2a4e96d80f48",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22778,7 +22778,7 @@
   "at": "2026-08-15T12:01:35.794Z"
  },
  "zh/busan-huinnyeoul-culture-village": {
-  "hash": "73d0e46efa85",
+  "hash": "e9375f6f93c9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23310,7 +23310,7 @@
   "at": "2026-08-15T03:48:48.296Z"
  },
  "zh/da-nang-the-marble-mountains": {
-  "hash": "a85f0a40effd",
+  "hash": "5c16d620e16d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24178,7 +24178,7 @@
   "at": "2026-08-15T03:55:14.830Z"
  },
  "zh/ibiza-castle-of-ibiza": {
-  "hash": "c48f76800aef",
+  "hash": "1b99d628b574",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24472,7 +24472,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/jinju-jinju-national-museum": {
-  "hash": "d5f230d7fcd6",
+  "hash": "a6005f419f4e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25361,7 +25361,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/madrid-plaza-mayor": {
-  "hash": "a8e5adf15c94",
+  "hash": "29916d814054",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25991,7 +25991,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/new-orleans-the-national-wwii-museum": {
-  "hash": "fe8af8e6ac88",
+  "hash": "5d8bb968826d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26523,7 +26523,7 @@
   "at": "2026-08-16T11:07:07.551Z"
  },
  "zh/phu-quoc-camia-restaurant": {
-  "hash": "4a9f56ef03f9",
+  "hash": "34e339e5aa74",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27258,7 +27258,7 @@
   "at": "2026-08-15T04:13:43.980Z"
  },
  "zh/shanghai-shanghai-tower": {
-  "hash": "5a026001b3a1",
+  "hash": "10532d15eae9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28777,7 +28777,7 @@
   "at": "2026-10-18T12:18:19.166Z"
  },
  "ko/abu-dhabi-tarkan-live-in-abu-dhabi": {
-  "hash": "e37d63e0de09",
+  "hash": "96ef497594f4",
   "score": 1,
   "registerBreak": false,
   "worst": "타르칸은 '키스 키스'라는 별칭으로도 알려진 「시마릭」을 부른 튀르키예 가수입니다.",
@@ -30513,7 +30513,7 @@
   "at": "2026-10-12T01:47:04.918Z"
  },
  "ko/cambridge-the-fitzwilliam-museum": {
-  "hash": "597e00087aba",
+  "hash": "f703c1a279f0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32823,7 +32823,7 @@
   "at": "2026-12-27T15:14:24.926Z"
  },
  "ko/hamburg-hamburger-kunsthalle": {
-  "hash": "9cb2dbc79ea5",
+  "hash": "b147ded60ded",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -37730,7 +37730,7 @@
   "at": "2026-11-03T08:13:42.385Z"
  },
  "ko/cannes-marche-forville": {
-  "hash": "14a99eeb940a",
+  "hash": "ee5bc057c71e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -37744,7 +37744,7 @@
   "at": "2026-11-03T08:13:48.379Z"
  },
  "zh/cannes-marche-forville": {
-  "hash": "4f322736e0d5",
+  "hash": "f5bd1e573173",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -41384,7 +41384,7 @@
   "at": "2026-11-27T17:40:40.898Z"
  },
  "es/abu-dhabi-tarkan-live-in-abu-dhabi": {
-  "hash": "5f85c8f07a67",
+  "hash": "5aedeaebd5d4",
   "score": 1,
   "registerBreak": false,
   "worst": "...las zonas de recogida de los vehículos solicitados por aplicación cercanas al Etihad Arena suelen saturarse...",
@@ -42266,7 +42266,7 @@
   "at": "2026-12-05T07:52:11.469Z"
  },
  "es/gurugram-fred-again-india-debut-tour": {
-  "hash": "1e805766be99",
+  "hash": "24d5ff5acd31",
   "score": 1,
   "registerBreak": false,
   "worst": "Por eso venían bien:",
@@ -47565,21 +47565,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/bugis-lee-kong-chian-natural-history-museum-singapore": {
-  "hash": "e5110653103e",
+  "hash": "adaf0b51b6f5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/bugis-lee-kong-chian-natural-history-museum-singapore": {
-  "hash": "3b136a0069f0",
+  "hash": "116c470a8792",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/bugis-lee-kong-chian-natural-history-museum-singapore": {
-  "hash": "95cab51dc88a",
+  "hash": "fb0dd111df10",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47649,21 +47649,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/cambridge-the-fitzwilliam-museum": {
-  "hash": "267105b7702b",
+  "hash": "1139cff1f69d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/cambridge-the-fitzwilliam-museum": {
-  "hash": "5c94f9480469",
+  "hash": "c528b7678644",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/cambridge-the-fitzwilliam-museum": {
-  "hash": "58be544cb087",
+  "hash": "a9271f322c37",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47957,21 +47957,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/hamburg-hamburger-kunsthalle": {
-  "hash": "b3920343dfb3",
+  "hash": "8bfd97019aa2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/hamburg-hamburger-kunsthalle": {
-  "hash": "799220462b73",
+  "hash": "fcda2dc99f1c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/hamburg-hamburger-kunsthalle": {
-  "hash": "315388c65817",
+  "hash": "d4bdd72abdbf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48076,7 +48076,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/istanbul-istanbul-archaeological-museums": {
-  "hash": "1567fb732342",
+  "hash": "b79561466b38",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48713,21 +48713,21 @@
   "at": "2026-12-28T07:33:44.688Z"
  },
  "ko/mumbai-hanging-garden": {
-  "hash": "674aa6afe939",
+  "hash": "df52a39d540f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/mumbai-hanging-garden": {
-  "hash": "a0c374fdc8b8",
+  "hash": "95eb3d1718f7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/mumbai-hanging-garden": {
-  "hash": "e465e0441bc9",
+  "hash": "16a44a2504e2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49091,14 +49091,14 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/segovia-catedral-de-segovia": {
-  "hash": "50200392a858",
+  "hash": "9f6b1b20141a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/segovia-catedral-de-segovia": {
-  "hash": "c7a90e350cd1",
+  "hash": "479e3fe5584e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49112,7 +49112,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/segovia-catedral-de-segovia": {
-  "hash": "7c4189099a97",
+  "hash": "86d46d41adcd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -51247,28 +51247,28 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/saty-kaindy": {
-  "hash": "869612e781dc",
+  "hash": "4b583cfbd749",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/saty-kaindy": {
-  "hash": "a3e501277000",
+  "hash": "61e45493c4d8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "es/saty-kaindy": {
-  "hash": "4f5c01c2d352",
+  "hash": "0fd7fa929f91",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/saty-kaindy": {
-  "hash": "6f0bed996728",
+  "hash": "493b5799df35",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53032,14 +53032,14 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/cannes-marche-forville": {
-  "hash": "69dd541b9bf1",
+  "hash": "7fbb9544ae61",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/cannes-marche-forville": {
-  "hash": "572405e8467e",
+  "hash": "e80b2984796a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55307,21 +55307,21 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/mexico-city-coyoacan-market": {
-  "hash": "bd8e80017650",
+  "hash": "535918f34abb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/mexico-city-coyoacan-market": {
-  "hash": "32e36fb50cac",
+  "hash": "d9841eb42e32",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/mexico-city-coyoacan-market": {
-  "hash": "9547c610abbc",
+  "hash": "58bdde1102b3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55636,28 +55636,28 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/san-diego-gaslamp-quarter": {
-  "hash": "62c346664387",
+  "hash": "c136b7ae3f9e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/san-diego-gaslamp-quarter": {
-  "hash": "7642e191cadc",
+  "hash": "cccedd989230",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/san-diego-gaslamp-quarter": {
-  "hash": "a5bf24b7c6b1",
+  "hash": "599ee9de695a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/san-diego-gaslamp-quarter": {
-  "hash": "2333fb3d57f4",
+  "hash": "ef36ab81c652",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56532,21 +56532,21 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/phnom-penh-choeung-ek-genocidal-center": {
-  "hash": "8f5746910ccd",
+  "hash": "c32168400654",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/phnom-penh-choeung-ek-genocidal-center": {
-  "hash": "229a4159f18d",
+  "hash": "a0421b9acd16",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/phnom-penh-choeung-ek-genocidal-center": {
-  "hash": "c9d66ad09d82",
+  "hash": "2ebfb46cdd47",
   "score": 1,
   "registerBreak": false,
   "worst": "",

@@ -52,7 +52,7 @@ quickAnswer: >-
   Petco Park fill the streets.
 faq:
   - q: How do I get to the Gaslamp Quarter by public transport?
-    a: Take the San Diego Trolley. Gaslamp Quarter station (Green and Silver Lines) is on Harbor Drive at the southern end. Fifth Avenue station (Blue and Orange Lines) on C Street serves the northern end near Broadway.
+    a: Take the San Diego Trolley. Gaslamp Quarter station (Green Line) is on Harbor Drive at the southern end. Fifth Avenue station (Blue and Orange Lines) on C Street serves the northern end near Broadway.
   - q: How long should I spend in the Gaslamp Quarter?
     a: About an hour to walk Fifth Avenue and see the architecture. Add time for the Gaslamp Museum at the Davis-Horton House, or plan most of an evening if you're staying for dinner and drinks.
   - q: When is the best time to visit?
@@ -63,7 +63,7 @@ faq:
     a: Petco Park, the San Diego Convention Center, Horton Plaza Park and East Village are right next to it. The USS Midway Museum and Seaport Village are a short walk away on the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Fifth Avenue, brick by brick
@@ -89,7 +89,7 @@ Give the architecture an hour on foot. If you're staying for dinner and drinks, 
 
 Don't drive if you can avoid it. Parking is scarce on Fifth Avenue itself, and garages fill up on event nights.
 
-- **Trolley:** Gaslamp Quarter station (Green and Silver Lines) is on Harbor Drive at the southern end. Fifth Avenue station (Blue and Orange Lines) on C Street is just north of Broadway.
+- **Trolley:** Gaslamp Quarter station (Green Line) is on Harbor Drive at the southern end. Fifth Avenue station (Blue and Orange Lines) on C Street is just north of Broadway.
 - **On foot:** the district is flat and compact. Little Italy is about 20 minutes north, and East Village is right next door.
 - **Rideshare:** use the side streets for pickups. Fifth Avenue gets congested at night.
 

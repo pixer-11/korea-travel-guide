@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guilin-elephant-trunk-hill
-srcHash: 'ae915244be8c'
+srcHash: '3a6163a08d61'
 title: 'Colina de la Trompa de Elefante: Guía de Viaje a Guilin (4,3★)'
 description: 'La Colina de la Trompa de Elefante se encuentra en el centro de Guilin, en el punto donde confluyen el río Li y el río Taohua (Flor de Melocotón), a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. 4,3★ (401 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: En el centro de Guilin, justo donde el río Taohua (Flor de Melocotón) desemboca en el río Li, se levanta la Colina de la Trompa de Elefante, a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. Se trata de la colina caliza con el arco natural que recuerda a un elefante hundiendo la trompa en el agua, y que mejor se fotografía a primera hora de la mañana o al final de la tarde, cuando la luz incide de lado sobre la roca. Calcule entre 45 minutos y una hora para la visita, menos si prescinde del ascenso hasta la cima.
@@ -43,7 +43,7 @@ Conviene reservar tiempo para rodear la colina hasta la orilla opuesta, en lugar
 
 Las colinas cársticas como esta se fotografían mejor con luz lateral, de modo que a primera hora de la mañana o en las últimas horas antes del atardecer se aprecian mejor las capas de la roca, en lugar de quedar aplanadas. El sol del mediodía tiende a difuminar la sombra del arco, que es precisamente la que ayuda a que la forma de "elefante" se lea con claridad en las fotografías.
 
-La primavera y el otoño ofrecen en Guilin el aire más limpio y menos húmedo, algo que aquí importa, porque la calima del verano sobre el río Li puede llegar a difuminar por completo la orilla opuesta. La temporada de lluvias (aproximadamente de junio a agosto) también puede elevar el nivel del río lo suficiente como para variar cuánta parte de la "trompa" queda realmente sumergida.
+La primavera y el otoño ofrecen en Guilin el aire más limpio y menos húmedo, algo que aquí importa, porque la calima del verano sobre el río Li puede llegar a difuminar por completo la orilla opuesta. La temporada de lluvias (aproximadamente de abril a julio) también puede elevar el nivel del río lo suficiente como para variar cuánta parte de la "trompa" queda realmente sumergida.
 
 ## Cómo encontrar tranquilidad en un lugar emblemático y concurrido
 

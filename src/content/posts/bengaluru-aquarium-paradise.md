@@ -1,11 +1,9 @@
 ---
 title: 'Aquarium Paradise: Bengaluru Travel Guide'
-description: >-
-  Aquarium Paradise is a compact ornamental-fish shop-cum-showroom on Jayamahal
-  Main Road, opposite the TV Tower in J.C. Nagar, open daily 10:30am–8pm.
+description: Aquarium Paradise is a ticketed public aquarium at Palace Grounds in Bengaluru, with a walk-through tunnel, a jellyfish room and a mermaid show, open daily from 10:30am to 8pm.
 country: India
 region: Bengaluru
-category: hidden-gem
+category: attraction
 pubDate: '2026-07-30T09:55:45.465Z'
 heroImage:
   url: >-
@@ -39,53 +37,68 @@ place:
     - 'Sunday: 10:30 AM – 8:00 PM'
 tags:
   - bengaluru
-  - hidden gem
-quickAnswer: Aquarium Paradise is a compact ornamental-fish shop-cum-showroom on Jayamahal Main Road, opposite the TV Tower in J.C. Nagar, open daily 10:30am–8pm. It's less a tourist attraction than a working aquarium supply store with hundreds of tanks of fish, and it draws hobbyists from across the city, so go on a weekday morning or early evening to avoid the after-work and weekend rush. Budget 30-45 minutes, and bring cash or a card for anything you end up buying.
+  - top attraction
+quickAnswer: Aquarium Paradise is a ticketed public aquarium on Jayamahal Main Road in Bengaluru, opposite the TV Tower, open daily 10:30am–8pm. The ticket counters close at 7:15pm. The highlight is a walk-through tunnel with sharks, rays and sea turtles, and a short mermaid show runs on Wednesdays, Saturdays and Sundays. Visits are limited to one to two hours, bags aren't allowed inside, and a ticket covers one entry only.
 faq:
   - q: What are the opening hours?
-    a: Aquarium Paradise is open daily from 10:30am to 8pm, with no weekly closing day. Check ahead in case of holiday exceptions.
+    a: Aquarium Paradise is open every day from 10:30am to 8pm. The ticket counters close at 7:15pm, so don't leave it until the last hour.
   - q: How do I get there without a car?
     a: There's no metro station right outside; the handiest Green Line stop is Mantri Square Sampige Road, followed by an auto-rickshaw ride of about 3 km to Jayamahal Main Road, opposite the TV Tower.
-  - q: When is the best time to avoid crowds?
-    a: Go on a weekday, either shortly after the 10:30am opening or before 6pm in the early evening. Weekend afternoons and weekday evenings after work hours tend to be the busiest.
+  - q: When are the shows?
+    a: A diver feeds the fish at 6:30pm every day. The mermaid show is on Wednesdays, Saturdays and Sundays at 1pm, 3pm, 5pm and 7:40pm. It lasts about ten minutes and is included in the ticket. Show times can change, so call +91 96063 11881 before you set out.
   - q: How long should I plan to spend there?
-    a: Most visits run 30-45 minutes, longer if you're seriously shopping for a tank setup or asking staff detailed compatibility questions.
-  - q: Is it worth visiting if I'm not buying fish?
-    a: Yes, it's essentially a free, walk-through browse, and the scale and variety of tanks makes it worth a look even if you leave empty-handed.
+    a: One to two hours, which is also the limit the aquarium sets. Each ticket is good for one entry on the day, so you can't go out and come back in.
+  - q: Can I bring a bag or a camera?
+    a: Bags, backpacks and handbags aren't allowed inside, so travel light. The aquarium's ticket page lists lockers with a refundable cash deposit, but its question page says there's no bag storage. You can take photos and videos on a phone; a camera needs permission in advance.
+  - q: Is it suitable for young children and wheelchair users?
+    a: There's no age limit, and children from 80 to 140 cm tall get a child ticket. Wheelchair users can visit the ground floor only. You can borrow a wheelchair at no charge or bring your own.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
+
 ## Why go
 
-Aquarium Paradise doesn't look like much from the road, a modest shopfront wedged into the leafy stretch of Jayamahal Main Road, facing the old Doordarshan TV Tower. Step inside, though, and the space opens up into row after row of glass tanks stacked floor to ceiling, water pumps hissing, blue LED tube lights turning the whole room into a soft aquatic glow.
+Aquarium Paradise is a ticketed public aquarium at Palace Grounds, on Jayamahal Main Road across from the TV Tower. What sets it apart is the walk-through tunnel: the water curves over your head, and sharks, rays and sea turtles swim past on both sides. The aquarium calls it the longest underwater tunnel in India.
 
-This is Bengaluru's best-known address for ornamental fish, and it's earned a loyal, very large following, the kind of place where you'll find serious aquarists debating filtration systems next to families picking out their first goldfish.
+The rest of the visit is a mix of freshwater and marine tanks, a jellyfish room with reflective walls and indoor waterfalls. Each tank has a board with the common and scientific names of the fish and where they live in the wild, so there's something to read as you go.
 
-It's not a "sight" in the museum sense. There's no ticket counter, no curated exhibit placards. It functions as a retail aquarium, you're browsing livestock and equipment as much as admiring it, but the sheer density and variety of fish, from flashy discus and arowana to modest guppies and mollies, gives it the feel of a small, slightly chaotic public aquarium that happens to sell everything on display.
+It's an easy outing with children. Everything fits into an hour or two, and there are places to sit.
 
 ## Getting there
 
-Aquarium Paradise sits on Jayamahal Main Road in J.C. Nagar, in the leafy belt between Sadashivanagar and Cantonment, directly opposite the TV Tower. A handy landmark since the tower is visible from a distance and most auto-rickshaw drivers know it. If you're coming by metro, the handiest stop is Mantri Square Sampige Road on the Green Line, about 3 km away, and an auto is the easiest last leg; there's no station within walking distance.
+The aquarium is on Jayamahal Main Road in J.C. Nagar, directly opposite the TV Tower and near the Fun World complex. The tower can be seen from a distance, so it's a good landmark to give an auto-rickshaw driver.
 
-Driving yourself is straightforward on weekdays, though street parking near the TV Tower stretch can get tight in the evenings when the shop is busiest.
+There's no metro station within walking distance. The handiest stop is Mantri Square Sampige Road on the Green Line, about 3 km away, and an auto-rickshaw is the easiest last leg.
 
-## What to see (and maybe bring home)
+## What to see
 
-The draw here is the sheer range: tank after tank of freshwater and marine species, some for a few hundred rupees, others (the larger arowanas, rare cichlids, imported marine fish) priced noticeably higher. Staff are used to fielding questions from total beginners as well as experienced hobbyists setting up large home tanks, and they'll usually walk you through compatibility (which fish can share a tank without eating each other) if you ask.
+- **The tunnel**: a 180-degree walk-through with sharks, rays and sea turtles.
+- **The jellyfish room**: jellyfish tanks set among reflective walls.
+- **The fish tanks**: freshwater and marine species, from clownfish and angelfish to big river fish such as arapaima and alligator gar.
+- **Feeding time**: a diver goes in to feed the fish at 6:30pm every day.
+- **The mermaid show**: performers in mermaid tails swim for about ten minutes on Wednesdays, Saturdays and Sundays, at 1pm, 3pm, 5pm and 7:40pm.
 
-Beyond livestock, there are aisles of equipment: filters, air pumps, driftwood, artificial and live plants, tank decorations, and bagged food. Even if you're not planning to buy a fish and fly home with it, it's worth 20 minutes just to wander past the tanks. The colour and motion of it is genuinely mesmerizing, especially the marine section where the lighting shifts to make coral-mimicking plastic and live rock glow.
+The show is included in the ticket. The aquarium can change or cancel it without notice, so if it's the reason you're going, call +91 96063 11881 first. There's also a restaurant with a window onto the water, which the aquarium bills as India's first ocean restaurant.
+
+## Tickets and house rules
+
+Book online if you can, because it lets you skip the queue at the counter. Weekends and public holidays have a different price from weekdays, and children between 80 and 140 cm tall get a child ticket. Each ticket is for one entry on one day, so once you leave you can't go back in.
+
+A few rules are worth knowing before you set out:
+
+- **Bags**: luggage, backpacks and handbags aren't allowed inside. The ticket page lists lockers with a refundable cash deposit, while the question page says there's no storage, so it's safest to leave bags at your hotel.
+- **Food and drink**: only water bottles and baby food may come in with you.
+- **Photos**: phones are fine for photos and video. Cameras need permission in advance.
+- **Pets**: not allowed.
+- **Wheelchairs**: only the ground floor is accessible. You can borrow a wheelchair at no charge or bring your own.
 
 ## When to go
 
-Check current opening hours before you go, since shop hours can shift. Because it's a well-known, heavily visited spot, evenings and weekends tend to draw the thickest crowds, especially Saturday and Sunday afternoons when families and hobbyists both show up at once. A weekday morning shortly after opening, or a weekday visit in the early evening before 6pm, tends to be calmer and gives staff more time to actually talk fish with you rather than just processing a queue.
+The doors are open from 10:30am to 8pm every day, and the ticket counters close at 7:15pm. With a visit capped at one to two hours, timing matters if you want to catch a show.
 
-## How to visit like a local
+For the feeding at 6:30pm, go in from about 5pm onwards. On a Wednesday, Saturday or Sunday, arriving shortly before 5pm lets you see both the mermaid show and the feeding within two hours.
 
-Regulars treat this less as a sightseeing stop and more as a supply run, and you'll get more out of it if you do too. Know roughly what you want before you walk in (a type of fish, a tank size, a filtration problem) because the staff respond well to specific questions and can get overwhelmed fielding vague ones during busy stretches.
+## Nearby
 
-Payment is typically by cash or card; carrying a bit of cash still helps for small accessory purchases. If you do buy live fish, ask for a proper double-bagged transport pack with oxygen, and don't dawdle elsewhere before getting them home or into a tank. The most common mistake newcomers make is buying fish species impulsively without checking compatibility. Ask before you buy, since the staff will tell you plainly if two species will fight or if a tank is too small.
-
-And because this is a very popular stop for local hobbyists, not a quiet backstreet find, don't expect an empty shop. The buzz of people and pumps is part of the experience.
-
-Pair the visit with a stroll through the nearby Sadashivanagar and Jayamahal neighbourhoods, both dotted with cafés and quiet, tree-lined residential streets, or continue on to the Bangalore Golf Club and Cubbon Park area, a short drive south, to round out a half-day loop.
+Bengaluru Palace is a short auto-rickshaw ride away. It closes earlier in the day than the aquarium, so see the palace first and finish here.

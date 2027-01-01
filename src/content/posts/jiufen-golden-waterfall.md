@@ -78,7 +78,7 @@ faq:
       look-and-photograph stop rather than a recreational one.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## What's actually turning the water gold
@@ -95,7 +95,7 @@ Golden Waterfall sits on Jinshui Road (金水公路) in Ruifang District, on the
 
 If you're not driving or scootering, the practical options are:
 
-- Take a Keelung Bus (788 or the Jinguashi line) from Ruifang Station, which stops near the Gold Ecological Park; the waterfall is a walkable 15-20 minutes downhill from there. The Ruifang district office also suggests touring the area on the 177 Ruifang tourist bus.
+- Take Keelung Bus 788 from Ruifang Station or tourist shuttle 856 (the Gold Fulong line); both have a Golden Waterfall stop. From the Gold Ecological Park you can also walk down in 15-20 minutes. The Ruifang district office also suggests touring the area on the 177 Ruifang tourist bus.
 - Book one of the shared minivan or private day tours that bundle Jiufen, Shifen and the Northeast Coast, which almost always include a five-minute photo stop here.
 - Drive or rent a scooter from Ruifang or Jiufen; there's roadside parking near the site, though it fills fast on weekends.
 

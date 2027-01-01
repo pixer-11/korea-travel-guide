@@ -57,40 +57,27 @@ quickAnswer: >-
   more if you bring a book to the benches nearby.
 faq:
   - q: Is there an entrance fee for the Temple de l'Amour?
-    a: >-
-      No. It sits inside the Parc de l'Orangerie, which is a free public park
-      with no gate or ticket for the temple itself.
+    a: No. It sits inside the Parc de l'Orangerie, which is a free public park with no gate or ticket for the temple itself.
   - q: What are the opening hours?
-    a: >-
-      The park and the temple are accessible 24 hours a day, every day. In
-      practice, daylight hours are best since the interior paths have no
-      lighting.
+    a: The park and the temple are accessible 24 hours a day, every day. In practice, daylight hours are best since the interior paths have no lighting.
   - q: How do I get to the Parc de l'Orangerie?
-    a: >-
-      It's northeast of central Strasbourg, reachable by tram or a roughly 20-30
-      minute walk from the cathedral area. Check current tram routes before you
-      go, as lines change.
+    a: It's northeast of central Strasbourg, reachable by tram or a roughly 20-30 minute walk from the cathedral area. Check current tram routes before you go, as lines change.
   - q: How long should I spend at the Temple de l'Amour?
-    a: >-
-      The structure itself takes five to ten minutes, but it's best enjoyed as
-      part of a longer, hour-plus walk through the wider Orangerie park.
+    a: The structure itself takes five to ten minutes, but it's best enjoyed as part of a longer, hour-plus walk through the wider Orangerie park.
   - q: Is it easy to find inside the park?
-    a: >-
-      Not immediately. It's away from the main paths near the stork enclosures
-      and lake, so bring a park map or expect to wander a bit through the wooded
-      interior.
+    a: Not immediately. It stands at the end of the Allée de l'Orangerie-Joséphine, the avenue by the Pavillon Joséphine, so follow that to its end.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
 ---
 
-The Parc de l'Orangerie is Strasbourg's oldest public garden, laid out in the late 1600s and reworked in the early 1800s under Josephine de Beauharnais, and the Temple de l'Amour, an early 19th-century wooden kiosk that used to stand near the Parc du Contades, was moved into it in 1958. It's a small round pavilion, columned in the neoclassical style that was fashionable for garden follies across France in the early 19th century, set among trees rather than at any grand axis or entrance. You won't find it on the park's main sightlines; it rewards people who wander off the central paths.
+The Parc de l'Orangerie is Strasbourg's oldest public garden, laid out in the late 1600s and reworked in the early 1800s under Josephine de Beauharnais, and the Temple de l'Amour, an early 19th-century wooden kiosk that used to stand near the Parc du Contades, was moved into it in 1958. It's a small round pavilion, columned in the neoclassical style that was fashionable for garden follies across France in the early 19th century, set among trees.
 
 ## Finding it inside the park
 
 Don't expect signage pointing you straight there.
 
-The Temple sits within the wooded, less-manicured stretches of the Orangerie, away from the stork enclosures and the lake that draw most visitors. Enter from Avenue de l'Europe or Allée de la Robertsau and head toward the park's quieter interior paths rather than the areas closest to the restaurant and playgrounds. A paper or phone map of the park helps, since the paths curve and there's no ticket booth or staff to ask.
+The Temple stands at the end of the Allée de l'Orangerie-Joséphine, the avenue by the Pavillon Joséphine. Enter from Avenue de l'Europe or Allée de la Robertsau make for the pavilion, then follow the avenue to its end. A paper or phone map of the park helps, since the paths curve and there's no ticket booth or staff to ask.
 
 ## Why this one is worth the detour
 
@@ -102,7 +89,7 @@ What it offers instead is stillness. Few visitors make it this far into the park
 
 Because it's open 24 hours every day, there's no opening rush or closing time to plan around here. That said, the Orangerie itself is a public park, and daylight hours are the practical window: paths can be unlit and uneven after dark, and the folly has no lighting of its own.
 
-Spring and early autumn mornings are pleasant for the walk in, with mild temperatures and fewer joggers and dog walkers on the paths near the temple. Midday in summer brings more foot traffic to the park generally, though the temple's off-path location means it rarely feels crowded even then.
+Spring and early autumn mornings are pleasant for the walk in, with mild temperatures and fewer joggers and dog walkers on the paths near the temple. Midday in summer brings more foot traffic to the park generally, though the temple itself rarely feels crowded even then.
 
 ## Making it part of a longer visit
 
@@ -111,7 +98,7 @@ Treat the Temple de l'Amour as one stop on a slower loop of the Orangerie rather
 A natural route:
 
 - Start near the park's stork enclosures and lake, the busiest section
-- Walk the wooded paths toward the park's interior, watching for the columned pavilion
+- Follow the Allée de l'Orangerie-Joséphine to its end, watching for the columned rotunda
 - Sit at the Temple de l'Amour for a few quiet minutes
 - Loop back past the Pavillon Joséphine, another Napoleonic-era garden structure
 

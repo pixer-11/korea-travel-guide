@@ -1,6 +1,6 @@
 ---
 title: 'Coyoacan Market: Mexico City Travel Guide (4.5★)'
-description: Coyoacan Market (Mercado de Coyoacán) is a two-storey covered market on Ignacio Allende in Coyoacán, Mexico City, about three blocks from the Frida Kahlo Museum. 4.5★ (56,210 reviews). What visitors say, hours, and tips.
+description: Coyoacan Market (Mercado de Coyoacán) is a covered market on Ignacio Allende in Coyoacán, Mexico City, about three blocks from the Frida Kahlo Museum. 4.5★ (56,210 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: hidden-gem
@@ -35,13 +35,7 @@ place:
 tags:
   - mexico city
   - local market
-quickAnswer: >-
-  Coyoacan Market (Mercado de Coyoacán) is a two-storey covered market on
-  Ignacio Allende in Coyoacán, Mexico City, about three blocks from the Frida
-  Kahlo Museum. It has been trading since 1921 and is best known for its tostada
-  counters, with produce, crafts and souvenir stalls around them. It opens at
-  7am, and weekday mornings are your best chance of a stool before the weekend
-  crowds arrive.
+quickAnswer: Coyoacan Market (Mercado de Coyoacán) is a covered market on Ignacio Allende in Coyoacán, Mexico City, about three blocks from the Frida Kahlo Museum. It has been trading since 1921 and is best known for its tostada counters, with produce, crafts and souvenir stalls around them. It opens at 7am, and weekday mornings are your best chance of a stool before the weekend crowds arrive.
 faq:
   - q: How do I get to Coyoacan Market?
     a: It's on Ignacio Allende in Coyoacán. The nearest Metro is Coyoacán station on Line 3, which is about a 20 to 25 minute walk away. Many visitors take a ride-hail car to central Coyoacán instead. The market is about three blocks south of the Frida Kahlo Museum.
@@ -55,14 +49,14 @@ faq:
     a: The Museo Frida Kahlo (Casa Azul) is three blocks north. The Jardín Centenario, Plaza Hidalgo and the Parroquia de San Juan Bautista are a short walk south. The Museo Casa de León Trotsky is a longer walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 Calle Ignacio Allende narrows as it runs south from the Frida Kahlo Museum, and the market fills most of a block along it. Step under the roof and the light drops. Aisles run in a grid, stalls are packed shoulder to shoulder, and painted signs hang above each counter. The place has been trading since 1921. It feels like a working neighbourhood market that also happens to feed a lot of visitors, not like a tourist attraction.
 
-## Two Floors Under One Roof
+## What the Stalls Sell
 
-The market spreads across two storeys. Ground-level aisles carry most of the everyday trade: fruit pyramids, chiles sold by weight, butchers, flower sellers and the food counters people come for.
+The present hall dates from 1955–56. Pedro Ramírez Vázquez and Rafael Mijares designed it with Félix Candela, the architect known for thin concrete roofs. Some aisles carry the everyday trade: fruit pyramids, chiles sold by weight, butchers, flower sellers and the food counters people come for.
 
 Further in, the stalls turn to apparel, artesanía and souvenirs. Expect embroidered blouses, alebrijes, lucha libre masks and Frida-themed everything, a nod to the neighbour up the road. Give yourself at least an hour if you want to eat and browse. Plan on 30 minutes if you only want tostadas.
 

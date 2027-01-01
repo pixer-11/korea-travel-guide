@@ -67,12 +67,12 @@ place:
 tags:
   - busan
   - Huinnyeoul village
-quickAnswer: Huinnyeoul Culture Village is a small seaside neighborhood on Yeongdo Island in Busan, best reached by bus (there's no direct subway) and best explored on foot in 1–1.5 hours. Come for the narrow cliffside alleys, mural-covered walls, and a rocky waterfront walkway with views toward Jeoryeong Bay. Pair it with the open sections of nearby Jeoryeong Coastal Walk or Bongnae Mountain for a half-day out. Go in late afternoon for softer light on the sea and thinner crowds than Gamcheon Culture Village.
+quickAnswer: Huinnyeoul Culture Village is a small seaside neighborhood on Yeongdo Island in Busan, best reached by bus (there's no direct subway) and best explored on foot in 1–1.5 hours. Come for the narrow cliffside alleys, mural-covered walls, and a waterfront walkway that looks out on the ships at anchor off Busan Port. Pair it with the open sections of nearby Jeoryeong Coastal Walk or Bongnae Mountain for a half-day out. Go in late afternoon for softer light on the sea and thinner crowds than Gamcheon Culture Village.
 faq:
   - q: How do I get to Huinnyeoul Culture Village without a car?
-    a: Take a local bus from Nampo-dong or Busan Station across Yeongdo Bridge (check current route numbers via a transit app, as there's no direct subway), or take a taxi, which takes about 10–15 minutes from central Busan.
+    a: Take Busan Metro Line 1 to Nampo Station, leave by Exit 6 and change to bus 7, 71 or 508. Get off at Baengnyeonsa Temple in Yeongseon-dong. A taxi takes about 10–15 minutes from central Busan.
   - q: Is there an entrance fee?
-    a: The village itself is a free, open neighborhood to walk through; only specific small attractions like the Slate House museum may have a minimal admission, so confirm on arrival.
+    a: No, the village is an open neighborhood, and you can walk through it for free every day.
   - q: How long should I plan to spend there?
     a: Most visitors spend 60–90 minutes walking the alleys and coastal path. Add extra time if combining your visit with the open sections of Jeoryeong Coastal Walk or Bongnae Mountain nearby.
   - q: What's the best time of day to visit?
@@ -81,7 +81,7 @@ faq:
     a: Huinnyeoul is smaller and centered on a dramatic seaside walking path rather than Gamcheon's larger hillside maze of colorful houses, and it tends to draw fewer tour groups.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -94,15 +94,15 @@ The result (rated 4.4 stars across nearly 9,000 reviews) is one of Busan's most 
 
 ## Getting there
 
-There's no subway station directly at Huinnyeoul; Yeongdo Island isn't served by Busan's metro lines, so bus is the standard route. From Nampo-dong or Busan Station, local buses (routes such as 6, 7, 9, 71, or 508, depending on your starting point) cross the Yeongdo Bridge and stop near Jeoryeong or Huinnyeoul entrance. Check a real-time transit app before heading out, since bus numbers serving the village get adjusted periodically.
+There's no subway station directly at Huinnyeoul; Yeongdo Island isn't served by Busan's metro lines, so bus is the standard route. From Exit 6 of Nampo Station on Metro Line 1, buses 7, 71 and 508 cross to the island. Get off at Baengnyeonsa Temple in Yeongseon-dong. Check a real-time transit app before heading out, since bus numbers serving the village get adjusted periodically. If you drive, there's a paid public parking lot at the entrance to the Jeoryeong Coastal Walk.
 
 A taxi from Nampo-dong or Busan Station takes roughly 10–15 minutes and is inexpensive enough to be worth it if you're short on time or traveling with a group. Many visitors combine the trip with Jagalchi Fish Market or the Yeongdo Bridge area, both a short ride away, making a loop rather than a there-and-back.
 
 ## What to see and do
 
-The main draw is the waterside walking path that hugs the cliff base, a flat, paved stretch with benches facing the open sea toward Jeoryeong Bay, popular for photos at sunrise or sunset. Above it, the village itself is a maze of narrow stone stairways and alleys threaded between low houses, many painted with murals or fitted with small painted doors and window frames that reference the neighborhood's film-location fame (parts of the Korean film "Ode to My Father" were shot here).
+The main draw is the waterside walking path that hugs the cliff base, a flat, paved stretch with benches facing the open sea, popular for photos at sunset. Ships waiting to enter Busan Port lie at anchor offshore. Above it, the village itself is a maze of narrow stone stairways and alleys threaded between low houses, many painted with murals or fitted with small painted doors and window frames that reference the neighborhood's film-location fame (scenes from the Korean film "The Attorney" were shot here).
 
-Look for the "Huinnyeoul No. 1 Slate House," a preserved traditional dwelling open to visitors that shows what the original refugee-era homes looked like. Several small cafés and galleries are built directly into converted houses, often with sea-view windows framing the water below, worth a stop for coffee even if just to sit and look out. Budget 60–90 minutes to walk the whole village slowly, more if you stop to browse the small craft and photo shops along the main lane.
+Look for Jin-woo's house from "The Attorney" at the start of the village, with a line from the film in large letters on its wall. Several small cafés and galleries are built directly into converted houses, often with sea-view windows framing the water below, worth a stop for coffee even if just to sit and look out. Budget 60–90 minutes to walk the whole village slowly, more if you stop to browse the small craft and photo shops along the main lane.
 
 ## When to go
 
@@ -112,4 +112,4 @@ Weekday mornings or later afternoons are noticeably quieter than weekend midday,
 
 Jeoryeong Coastal Walk (Jeoryeong Haean-sanchaek-ro) continues the seaside path further along the coast, but sections are closed while the slopes above are made safe, so expect barriers and possible backtracking. The work is due to finish at the end of 2028. Bongnae Mountain, Yeongdo's central peak, offers a longer hike with panoramic views over the harbor for travelers with extra time. Public restrooms and small snack stalls are limited inside the village itself, so it's worth eating beforehand in Nampo-dong or grabbing something at one of the village's few cafés.
 
-Confirm current bus routes and any posted opening hours for the Slate House museum before setting out, as these details shift more often than the village's layout.
+Confirm current bus routes before setting out. People live in the houses along the lanes, so keep your voice down.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-beach
-srcHash: '4c60d98a6d65'
+srcHash: '50a6fa0b4250'
 title: 'Playa de Hac Sa: guía de viaje (4.1★)'
 description: En la costa sureste de Coloane, en Macao, se extiende la larga playa de arena oscura de Hac Sa, a la que se llega en autobús público en bastante menos de una hora desde la península de Macao o desde Taipa. Con 4.1★ (391 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la costa sureste de Coloane, en Macao, se extiende la larga playa de arena oscura de Hac Sa (Hac Sa Beach). Desde la península de Macao o desde Taipa se llega en autobús público en bastante menos de una hora. Es ideal para pasar una tarde tranquila entre la arena, las barbacoas y una comida portuguesa en los alrededores. Antes de bañarse, conviene fijarse en las banderas de los socorristas.
@@ -30,7 +30,7 @@ Esto es lo que ofrece la orilla:
 
 - Una franja de arena ancha y de pendiente suave, perfecta para recorrerla de punta a punta
 - Casuarinas y pinos que dan sombra a la parte trasera de la playa
-- Zonas públicas de barbacoa y un camping detrás de la arena
+- Zonas públicas de barbacoa detrás de la arena
 - Dos parques muy cerca, entre ellos el Parque Natural del Embalse de Hac Sa (Hac Sa Reservoir Country Park), con senderos tierra adentro
 
 ## En autobús hasta Coloane
@@ -41,7 +41,7 @@ El autobús avanza hacia el sur por los puentes, atraviesa Cotai y se adentra en
 
 ## Brasas, barbacoas y un almuerzo portugués
 
-La comida es buena parte del motivo de la excursión. Detrás de la arena hay barbacoas públicas donde los grupos asan al aire libre brochetas, alitas de pollo y salchichas. Muy cerca se encuentran el camping y las mesas de pícnic, de modo que las familias suelen instalarse allí toda la tarde.
+La comida es buena parte del motivo de la excursión. Detrás de la arena hay barbacoas públicas donde los grupos asan al aire libre brochetas, alitas de pollo y salchichas. Muy cerca se encuentran las mesas de pícnic, de modo que las familias suelen instalarse allí toda la tarde.
 
 Para quienes prefieran que les cocinen, Fernando's ocupa la parte trasera de la playa. Este veterano restaurante portugués es desde hace décadas toda una institución en Hac Sa. Como tiene mucho éxito, los fines de semana hay que contar con cierta espera.
 

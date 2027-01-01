@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hamburg-hamburger-kunsthalle
-srcHash: '16589d891ff3'
+srcHash: 'df79b07d6f9b'
 title: 'Hamburger Kunsthalle: guía de viaje de Hamburgo (4.6★)'
 description: En el Glockengießerwall, en pleno casco antiguo (Altstadt) de Hamburgo y a pocos pasos de la estación central (Hauptbahnhof), se alza la Hamburger Kunsthalle. Con 4.6★ (12,531 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
 quickAnswer: En el Glockengießerwall, en pleno casco antiguo (Altstadt) de Hamburgo y a pocos pasos de la estación central (Hauptbahnhof), se encuentra la Hamburger Kunsthalle. Sus tres edificios están comunicados entre sí y reúnen arte de todas las épocas, desde retablos medievales hasta fotografía contemporánea. Entre sus obras figura «El caminante sobre el mar de nubes», de Caspar David Friedrich. Lo ideal es ir un jueves, porque ese día cierra a las 9pm y la franja de 6pm–7pm es la más tranquila. Conviene evitar los fines de semana entre las 11am y las 6pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a la Hamburger Kunsthalle?
     a: El museo está en Glockengießerwall 5, justo al lado de la estación central de Hamburgo (Hamburg Hauptbahnhof). Puede tomar la U2 o la U4 hasta Hauptbahnhof Nord y seguir las indicaciones hacia la Kunsthalle. Otra opción es salir a pie de la estación principal por el lado norte, en dirección al Alster.
   - q: ¿Abre la Kunsthalle los lunes?
-    a: No, los lunes permanece cerrada. De martes a domingo abre a las 10am y cierra a las 6pm. La excepción es el jueves, cuando el horario se amplía hasta las 9pm.
+    a: No, los lunes permanece cerrada. De martes a domingo abre a las 10am y cierra a las 6pm. La excepción es el jueves, cuando el horario se amplía hasta las 9pm. El Jueves Santo y el día de la Ascensión también cierra a las 6pm. Permanece cerrada el 24 de diciembre, cierra a las 3pm el 31 de diciembre y abre a mediodía el 1 de enero.
   - q: ¿Cuánto tiempo hace falta para visitar la Kunsthalle?
     a: 'Para recorrer los tres edificios conviene reservar unas tres horas. Con dos horas se pueden ver las obras más destacadas: la sala de Caspar David Friedrich, los retablos medievales y una sección de la Galerie der Gegenwart.'
   - q: ¿Qué se puede hacer en los alrededores después de la visita?

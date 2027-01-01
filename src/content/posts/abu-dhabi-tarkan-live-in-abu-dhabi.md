@@ -35,13 +35,14 @@ faq:
   - q: Where exactly is the venue?
     a: Etihad Arena sits on Yas Bay Waterfront, Yas Island, near Yas Mall and Yas Bay Marina.
   - q: How do I get to Yas Bay from central Abu Dhabi or Dubai?
-    a: Taxi or ride-hailing is simplest. The drive takes roughly 30-45 minutes from either city, and less from Abu Dhabi International Airport.
+    a: Taxi or ride-hailing is simplest. The drive takes roughly 30-45 minutes from central Abu Dhabi and over an hour from Dubai. Zayed International Airport is closer still.
   - q: Where should I buy tickets?
     a: Tickets were sold through the official site and official Etihad Arena ticketing channels rather than through resellers.
   - q: What else is nearby if I arrive early?
     a: Yas Island has Yas Mall, Ferrari World, Warner Bros. World and Yas Marina Circuit, plus waterfront dining right at Yas Bay.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## The show
 
@@ -53,7 +54,7 @@ Etihad Arena sits on Yas Bay Waterfront, Yas Island, next to Yas Bay Marina. It'
 
 - Nearest reference point: Yas Bay Waterfront, walkable from Yas Mall
 - Parking: multi-storey and surface lots serve the Yas Bay precinct
-- Transport: taxis and ride-hailing are the simplest route from central Abu Dhabi or Dubai; both are roughly 30-45 minutes by car depending on traffic
+- Transport: taxis and ride-hailing are the simplest route from central Abu Dhabi (roughly 30-45 minutes by car) or Dubai (over an hour), depending on traffic
 - Airport: Abu Dhabi International Airport is closer than Dubai's airports, roughly 20-25 minutes by car
 
 ## Getting tickets and confirming details

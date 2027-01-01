@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: mumbai-hanging-garden
-srcHash: '6b8b9f465e35'
+srcHash: 'bae7953eab55'
 title: 'Hanging Garden: guía de viaje de Bombay (4,2★)'
-description: 'El Hanging Garden (también llamado Pherozeshah Mehta Gardens) corona Malabar Hill en Bombay y abre todos los días de 5:00 a 21:00; conviene visitarlo temprano por la mañana o justo después del amanecer para disfrutar de aire fresco y vistas despejadas del mar Arábigo. 4,2★ (38.142 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Hanging Garden (también llamado Pherozeshah Mehta Gardens) corona Malabar Hill en Bombay y abre todos los días de 5:00 a 21:00. Lo mejor es visitarlo temprano por la mañana o justo después del amanecer, cuando el aire es fresco y las vistas del mar Arábigo son más claras. Conviene evitar las tardes de fin de semana, ya que entre las 15:00 y las 21:00 es cuando más gente hay. La entrada es gratuita y una visita dura entre 45 minutos y una hora.
+description: 'El Hanging Garden (también llamado Pherozeshah Mehta Gardens) corona Malabar Hill en Bombay y abre todos los días; conviene visitarlo temprano por la mañana o justo después del amanecer para disfrutar de aire fresco y vistas despejadas del mar Arábigo. 4,2★ (38.142 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Hanging Garden (también llamado Pherozeshah Mehta Gardens) corona Malabar Hill en Bombay y abre todos los días. Lo mejor es visitarlo temprano por la mañana o justo después del amanecer, cuando el aire es fresco y las vistas del mar Arábigo son más claras. Conviene evitar las tardes de fin de semana a partir de las 15:00, que es cuando más gente hay. La entrada es gratuita y una visita dura entre 45 minutos y una hora.
 faq:
   - q: ¿Cuál es el horario del Hanging Garden?
-    a: Abre todos los días de 5:00 a 21:00, por lo que es posible visitarlo tanto al amanecer como al atardecer.
+    a: Abre todos los días. La oficina de turismo de la India indica de 6:00 a 20:00, lo que incluye el atardecer en cualquier época del año, y algunas guías dan un horario más amplio.
   - q: ¿Hay que pagar entrada?
     a: Por lo general, la entrada es gratuita, aunque puede haber pequeños cargos por estacionamiento o por el uso de cámaras. Conviene confirmarlo en la puerta, ya que estos detalles pueden cambiar.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: La mañana temprano, justo después de la apertura, es el momento más calmado. Conviene evitar las tardes de fin de semana entre las 15:00 y las 21:00, cuando la afluencia es mayor.
+    a: La mañana temprano, justo después de la apertura, es el momento más calmado. Conviene evitar las tardes de fin de semana a partir de las 15:00, cuando la afluencia es mayor.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 45 minutos y una hora, o más si se combina con el Kamala Nehru Park, justo enfrente.
   - q: ¿Cómo se llega al Hanging Garden?
@@ -47,9 +47,9 @@ Conviene llevar una botella de agua y calzado cómodo: los senderos están pavim
 
 ## Cuándo ir
 
-La mañana temprano, justo después de la apertura a las 5:00, es cuando el jardín está más tranquilo y fresco: en lugar de multitudes, hay corredores y visitantes habituales haciendo su recorrido diario, y se escucha el canto de los pájaros. El atardecer es el otro momento ideal, cuando la vista del mar se tiñe de dorado y ya ha pasado el calor del día.
+La mañana temprano, justo después de la apertura, es cuando el jardín está más tranquilo y fresco: en lugar de multitudes, hay corredores y visitantes habituales haciendo su recorrido diario, y se escucha el canto de los pájaros. El atardecer es el otro momento ideal, cuando la vista del mar se tiñe de dorado y ya ha pasado el calor del día.
 
-Las tardes de fin de semana son la única franja que conviene evitar de verdad: la afluencia crece de forma constante entre las 15:00 y las 21:00, y los senderos y los rincones fotográficos se llenan de gente. Si la visita es un sábado o domingo, es mejor ir antes del mediodía.
+Las tardes de fin de semana son la única franja que conviene evitar de verdad: la afluencia crece de forma constante desde las 15:00 hasta el cierre, y los senderos y los rincones fotográficos se llenan de gente. Si la visita es un sábado o domingo, es mejor ir antes del mediodía.
 
 La temporada de monzón (de junio a septiembre) le da al jardín su aspecto más verde, pero los senderos pueden resbalar, así que conviene fijarse bien dónde se pisa.
 

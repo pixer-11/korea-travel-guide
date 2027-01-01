@@ -37,12 +37,12 @@ place:
 tags:
   - dubai
   - new & trending
-quickAnswer: Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting the two towers of One Za'abeel, roughly 100 metres above the ground. Opened January 17, 2026, it serves the brand's familiar Japanese-Peruvian repertoire (black cod miso, yellowtail jalapeño) against a full-height Dubai skyline backdrop. Book well ahead. As one of the city's hardest reservations right now, this is not a walk-in spot.
+quickAnswer: Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting the two towers of One Za'abeel, roughly 100 metres above the ground. Opened January 17, 2026, it serves the brand's familiar Japanese-Peruvian repertoire (black cod miso, yellowtail jalapeño) against a full-height Dubai skyline backdrop. Book well ahead. Weekend evenings and the sunset tables are the ones to reserve first.
 faq:
   - q: How do I get to Nobu at One Za'abeel?
-    a: Take the Red Line Metro to World Trade Centre Station, then a short taxi or rideshare to One Za'abeel, since The Link sits back from the street. Arrive 15–20 minutes early to allow for lobby check-in and elevator access up to The Link.
+    a: Take the Red Line Metro to World Trade Centre Station, which is within walking distance of One Za'abeel. In the heat a taxi is easier. Arrive 15–20 minutes early to allow for lobby check-in and elevator access up to The Link.
   - q: Do I need a reservation?
-    a: Yes, this is one of Dubai's most in-demand tables since its January 2026 opening. Book as far ahead as possible, especially for Thursday–Saturday evenings and sunset slots.
+    a: Reserving is the safe choice, and the restaurant takes bookings on its website. Book as far ahead as possible, especially for Thursday–Saturday evenings and sunset slots.
   - q: What should I order?
     a: 'Start with the two Nobu signatures: black cod with miso and yellowtail jalapeño. Beyond that, expect the brand''s usual Japanese-Peruvian mix of tiraditos, robata grills, and sushi.'
   - q: What's the best time to visit for views?
@@ -71,7 +71,7 @@ From Level 24 you get floor-to-ceiling views over the Downtown Dubai and DIFC sk
 
 ## Getting there
 
-One Za'abeel sits in the Za'abeel district, close to the Downtown/DIFC corridor and within easy reach of the World Trade Centre area. The nearest Dubai Metro stop is World Trade Centre Station on the Red Line; from there it's a short taxi or rideshare hop, since The Link sits well back from the street and isn't a direct walk-up. Taxis and ride-hailing apps are the simplest option for most visitors, especially at night when the tower is lit up and worth seeing from the road.
+One Za'abeel sits in the Za'abeel district, close to the Downtown/DIFC corridor and within easy reach of the World Trade Centre area. The nearest Dubai Metro stop is World Trade Centre Station on the Red Line; from there you can walk to the towers. Taxis and ride-hailing apps are the simplest option for most visitors, especially at night when the tower is lit up and worth seeing from the road.
 
 Given the venue's height and security/lobby procedures typical of towers like this, build in extra time, arriving 15–20 minutes before your reservation is wise so you're not rushing through lobby check-in and elevators.
 
@@ -83,7 +83,7 @@ This branch has only recently opened. Start with the core dishes above and ask s
 
 ## When to go
 
-Sunset seating is the obvious draw given the height and glass walls, arriving in the last hour of daylight lets you watch the transition from daytime haze to the illuminated night skyline. In mid-winter the sun sets before dinner starts at 6pm, so for daylight come to the Bar & Lounge at 5pm, or for lunch from Friday to Sunday. Dubai's cooler months, roughly November through March, are the most comfortable time to visit the city generally, and this period will likely coincide with continued high demand following the January 2026 opening, so weekend evenings should be booked especially far ahead.
+Sunset seating is the obvious draw given the height and glass walls, arriving in the last hour of daylight lets you watch the transition from daytime haze to the illuminated night skyline. In mid-winter the sun sets before dinner starts at 6pm, so for daylight come to the Bar & Lounge at 5pm, or for lunch from Friday to Sunday. Dubai's cooler months, roughly November through March, are the most comfortable time to visit the city generally and the city's high season, so weekend evenings should be booked especially far ahead.
 
 Weeknight dinners, if available, tend to be a slightly easier reservation than Thursday–Saturday evenings, which function as the city's de facto weekend. Nobu does not open on Mondays.
 
@@ -91,4 +91,4 @@ Weeknight dinners, if available, tend to be a slightly easier reservation than T
 
 One Za'abeel's other amenities, including additional dining and The Link's public viewing elements, make it easy to pair a Nobu dinner with a broader visit to the tower rather than a single-purpose trip. The Downtown Dubai cluster, including Dubai Mall and the Burj Khalifa area, is a short taxi ride away, so many visitors combine an afternoon there with an evening reservation here.
 
-Because this location opened only recently and is described as one of the city's most in-demand tables, reservations should be made as far in advance as the booking system allows, and it's worth confirming current opening hours, dress code, and reservation policy directly with the restaurant before finalizing plans, details that shift in a venue's first months of operation.
+Reservations should be made as far in advance as the booking system allows, and it's worth confirming current opening hours, dress code, and reservation policy directly with the restaurant before finalizing plans, details that shift in a venue's first months of operation.

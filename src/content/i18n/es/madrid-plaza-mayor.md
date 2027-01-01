@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-plaza-mayor
-srcHash: 'beba7d03815d'
+srcHash: '16b83f460b78'
 title: 'Plaza Mayor: Guía de viaje de Madrid'
 description: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al suroeste de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas.'
 quickAnswer: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al suroeste de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas. Ve a primera hora de la mañana para verla sin aglomeraciones; a primera hora de la tarde está abarrotada, y los fines de semana, hasta bien entrada la noche.'
@@ -32,7 +32,7 @@ En la propia plaza hay un aparcamiento municipal con accesos peatonales en la Ca
 
 ## Qué ver y hacer
 
-Recorre primero todo el perímetro. Nueve puertas enrejadas se abren en los soportales, siendo la más imponente el Arco de Cuchilleros, en el lado sur, donde unos escalones de piedra bajan hacia la Calle Cava de San Miguel y los bares de tapas de Cava Baja. Levanta la vista hacia la Casa de la Panadería, antigua sede del gremio de panaderos: su fachada pintada es el detalle más fotografiado de la plaza después de la propia estatua.
+Recorre primero todo el perímetro. Diez puertas se abren en los soportales, siendo la más imponente el Arco de Cuchilleros, en la esquina suroeste, donde unos escalones de piedra bajan hacia la Calle Cava de San Miguel y los bares de tapas de Cava Baja. Levanta la vista hacia la Casa de la Panadería, antigua sede del gremio de panaderos: su fachada pintada es el detalle más fotografiado de la plaza después de la propia estatua.
 
 La plaza ha tenido muchas caras a lo largo de los siglos: acogió corridas de toros, ejecuciones públicas durante la Inquisición, coronaciones y mercados, y las baldosas numeradas bajo tus pies marcan la misma cuadrícula que se usaba para las ceremonias reales. Hoy los soportales albergan tiendas de souvenirs, un mercado de sellos y monedas los domingos por la mañana, y cafés con terraza, agradables para tomar algo si no te importa pagar un poco más por las vistas, pero mejor evita comer aquí y camina dos minutos hacia Cava Baja o el Mercado de San Miguel, donde la comida es mejor y más barata.
 

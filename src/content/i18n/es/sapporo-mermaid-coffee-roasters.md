@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sapporo-mermaid-coffee-roasters
-srcHash: 'c9c31b27e553'
+srcHash: 'd4015f5f1249'
 title: 'Mermaid Coffee Roasters: guía de viaje de Sapporo'
 description: Mermaid Coffee Roasters es una cafetería y tostaduría de especialidad de lotes pequeños en el barrio de Susukino/Minami 3 de Sapporo, a pocos minutos a pie de la estación de Susukino, en la línea Namboku.
 quickAnswer: Mermaid Coffee Roasters es una cafetería y tostaduría de especialidad de lotes pequeños situada en el barrio de Susukino/Minami 3 de Sapporo, a pocos minutos a pie de la estación de Susukino (línea Namboku). Merece la pena ir a tomarse con calma un café de filtro o un espresso, aunque hay que contar con una pequeña espera, ya que el local tiene legiones de seguidores (4.8 estrellas y más de 1.500 reseñas). Calcula entre 30 y 45 minutos y, si puedes, ve una mañana entre semana para evitar la mayor afluencia de la tarde.
 faq:
   - q: ¿Cuál es la estación más cercana a Mermaid Coffee Roasters?
-    a: Desde la estación de Susukino, en la línea Namboku, basta con caminar un breve trecho hacia el noreste para entrar en la cuadrícula de Minami 3-jo Nishi. La estación de Odori queda un poco más lejos (10-12 minutos a pie) si vienes desde Odori Park.
+    a: Desde la estación de Susukino, en la línea Namboku, basta con caminar un breve trecho hacia el noreste para entrar en la cuadrícula de Minami 3-jo Nishi. La estación de Odori queda un poco más cerca, a unos seis minutos a pie, y es práctica si vienes desde Odori Park.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Lo habitual es entre 30 y 45 minutos para disfrutar de un café de filtro o un espresso con algo de calma; se trata más de una parada para sentarse a saborear que de un café rápido para llevar.
   - q: ¿Hay mucha gente, y cuál es el mejor momento para ir?
@@ -26,7 +26,7 @@ Si te importa saber de dónde viene tu taza de café, o simplemente quieres desc
 
 ## Cómo llegar
 
-La dirección es 1-chōme-12-7 Minami 3 Jōnishi, distrito de Chuo, Sapporo, justo en la cuadrícula de Minami 3/Susukino, uno de los rincones con más densidad de restaurantes y vida nocturna del centro de Sapporo. La forma más sencilla de llegar es tomar la línea Namboku hasta la estación de Susukino y caminar unos minutos hacia el noreste por las manzanas de Minami 3-jo Nishi; la zona también se puede recorrer a pie desde la estación de Odori (unos 10-12 minutos) si vienes desde el lado de Odori Park en el centro.
+La dirección es 1-chōme-12-7 Minami 3 Jōnishi, distrito de Chuo, Sapporo, justo en la cuadrícula de Minami 3/Susukino, uno de los rincones con más densidad de restaurantes y vida nocturna del centro de Sapporo. La forma más sencilla de llegar es tomar la línea Namboku hasta la estación de Susukino y caminar unos minutos hacia el noreste por las manzanas de Minami 3-jo Nishi; la estación de Odori queda aún un poco más cerca, a unos seis minutos a pie, si vienes desde el lado de Odori Park en el centro.
 
 Como el barrio está organizado en pequeñas manzanas numeradas, conviene ubicar la dirección exacta en una app de mapas antes de salir, en lugar de confiar solo en la señalización de las calles: muchos locales aquí no tienen rótulo visible desde la calle, al estilo de las cafeterías de ambiente más discreto. Si te alojas cerca de la estación de Sapporo, todo el trayecto —metro más caminata— ronda los 15-20 minutos puerta a puerta.
 

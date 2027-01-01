@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: mexico-city-coyoacan-market
-srcHash: '7ec5fe687aaa'
+srcHash: 'e7b6cf77d419'
 title: 'Mercado de Coyoacán: guía de viaje de Ciudad de México (4.5★)'
-description: 'El Mercado de Coyoacán es un mercado cubierto de dos plantas situado en la calle Ignacio Allende, en Coyoacán (Ciudad de México), a unas tres cuadras del Museo Frida Kahlo. 4.5★ (56,210 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Mercado de Coyoacán es un mercado cubierto de dos plantas. Se encuentra en la calle Ignacio Allende, en Coyoacán (Ciudad de México), a unas tres cuadras del Museo Frida Kahlo. Abrió sus puertas en 1921. Su fama se debe sobre todo a los puestos de tostadas, rodeados de otros de frutas y verduras, artesanía y recuerdos. Abre a las 7am. Si quiere asegurarse un banco antes de que llegue la multitud del fin de semana, su mejor opción es ir una mañana entre semana.
+description: 'El Mercado de Coyoacán es un mercado cubierto situado en la calle Ignacio Allende, en Coyoacán (Ciudad de México), a unas tres cuadras del Museo Frida Kahlo. 4.5★ (56,210 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Mercado de Coyoacán es un mercado cubierto. Se encuentra en la calle Ignacio Allende, en Coyoacán (Ciudad de México), a unas tres cuadras del Museo Frida Kahlo. Abrió sus puertas en 1921. Su fama se debe sobre todo a los puestos de tostadas, rodeados de otros de frutas y verduras, artesanía y recuerdos. Abre a las 7am. Si quiere asegurarse un banco antes de que llegue la multitud del fin de semana, su mejor opción es ir una mañana entre semana.
 faq:
   - q: ¿Cómo se llega al Mercado de Coyoacán?
     a: Está en la calle Ignacio Allende, en Coyoacán. La estación de Metro más cercana es Coyoacán, de la Línea 3, a unos 20 o 25 minutos a pie. Muchos visitantes optan por pedir un coche por aplicación hasta el centro de Coyoacán. El mercado queda unas tres cuadras al sur del Museo Frida Kahlo.
@@ -20,9 +20,9 @@ faq:
 
 Al bajar hacia el sur desde el Museo Frida Kahlo, la calle Ignacio Allende se va estrechando, y el mercado ocupa buena parte de una de sus manzanas. En cuanto se entra bajo el techo, la luz se atenúa. Los pasillos forman una cuadrícula y los puestos se apiñan uno junto a otro, cada mostrador con su letrero pintado encima. Aquí se comercia desde 1921. Más que una atracción turística, parece un mercado de barrio en plena actividad que, de paso, da de comer a muchísimos visitantes.
 
-## Dos plantas bajo un mismo techo
+## Qué se vende en los puestos
 
-El mercado se reparte en dos plantas. En los pasillos de la planta baja se concentra casi todo el comercio cotidiano: pirámides de fruta, chiles que se venden al peso, carnicerías, floristas y los puestos de comida que atraen a la gente.
+El edificio actual es de 1955-56. Lo proyectaron Pedro Ramírez Vázquez y Rafael Mijares con Félix Candela, el arquitecto conocido por sus finas cubiertas de concreto. En algunos pasillos se concentra el comercio cotidiano: pirámides de fruta, chiles que se venden al peso, carnicerías, floristas y los puestos de comida que atraen a la gente.
 
 Hacia el interior, los puestos pasan a vender ropa, artesanía y recuerdos. Encontrará blusas bordadas, alebrijes, máscaras de lucha libre y todo tipo de artículos con la imagen de Frida, en un guiño a la célebre vecina de calle arriba. Si quiere comer y además curiosear, reserve al menos una hora. Si solo viene por las tostadas, le bastará con 30 minutos.
 

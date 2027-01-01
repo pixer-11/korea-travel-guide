@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jinju-jinju-national-museum
-srcHash: '3e1ecf3c76e6'
+srcHash: 'aca4ac1e670a'
 title: 'Museo Nacional de Jinju: Guía de viaje'
 description: El Museo Nacional de Jinju se encuentra dentro de Jinjuseong (Fortaleza de Jinju), justo a orillas del río Namgang, y es el mejor lugar de Corea para comprender los brutales asedios de Jinju durante la Guerra Imjin de 1592-93.
 quickAnswer: El Museo Nacional de Jinju se encuentra dentro de Jinjuseong (Fortaleza de Jinju), justo a orillas del río Namgang, y es el mejor lugar de Corea para comprender los brutales asedios de Jinju durante la Guerra Imjin de 1592-93. Dedícale entre 90 minutos y dos horas, combínalo con un paseo por las murallas de la fortaleza y el Pabellón Chokseongnu, y visítalo una mañana de martes a viernes si quieres tener las salas para ti solo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para evitar las multitudes?
     a: Las mañanas de martes a viernes son las más tranquilas. A medida que avanza el día, llegan al museo más excursionistas de fin de semana y grupos escolares.
   - q: ¿Hay tarifa de entrada?
-    a: Al ser un museo nacional, históricamente ha tenido entrada gratuita o de costo mínimo, pero conviene confirmar los horarios y tarifas actuales el mismo día, ya que pueden cambiar.
+    a: El museo está dentro de la fortaleza Jinjuseong, así que quienes no residen en Jinju pagan la pequeña entrada de la fortaleza para llegar a él. Conviene confirmar los horarios y tarifas actuales el mismo día, ya que pueden cambiar.
   - q: ¿Qué más hay cerca que valga la pena combinar con la visita?
     a: Camina por las murallas de la fortaleza Jinjuseong a lo largo del río Namgang y visita el Pabellón Chokseongnu, justo al lado del museo; si estás allí a principios de octubre, el Festival de Faroles del Namgang de Jinju (Jinju Namgang Lantern Festival) ilumina la ribera del río por la noche.
 ---
@@ -48,7 +48,7 @@ En primavera, el recinto de la fortaleza se llena de flores de cerezo; en otoño
 
 ## Cómo visitarlo como un local
 
-Si puedes, ve de martes a viernes entre las 9 y las 11 de la mañana. Jinjuseong y el museo atraen a grupos escolares y, los fines de semana, a numerosos visitantes de Busan y Changwon, así que esas mañanas son mucho más tranquilas. La entrada al museo ha sido normalmente gratuita o de costo muy bajo al tratarse de un museo nacional, pero conviene confirmar los horarios y tarifas actuales antes de ir, ya que pueden cambiar.
+Si puedes, ve de martes a viernes entre las 9 y las 11 de la mañana. Jinjuseong y el museo atraen a grupos escolares y, los fines de semana, a numerosos visitantes de Busan y Changwon, así que esas mañanas son mucho más tranquilas. Al museo se llega por la fortaleza Jinjuseong, que cobra una pequeña entrada a quienes no residen en Jinju. Conviene confirmar los horarios y tarifas actuales antes de ir, ya que pueden cambiar.
 
 No es necesario reservar con antelación; la entrada es libre. La mayoría de los coreanos que lo visitan simplemente rinden homenaje en silencio ante las exhibiciones de la Guerra Imjin en lugar de apresurarse, así que adapta tu ritmo: esto no es una atracción para tachar de una lista. El efectivo no es realmente un factor aquí, ya que la entrada es mínima, pero lleva una tarjeta o pago móvil para las cafeterías y puestos de comida de la zona de la fortaleza.
 

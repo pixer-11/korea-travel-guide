@@ -72,19 +72,19 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Aim for a weekday morning right at the 10am opening. Weekends get busy from 11am to 6pm, so if you can only go on a Saturday or Sunday, arrive as early as possible.
   - q: How do I get there without driving?
-    a: Take the Circle Line MRT to Kent Ridge station, then use the free NUS Internal Shuttle Bus (ISB) or walk about fifteen minutes uphill to the campus. Paid on-campus parking is also available if driving.
+    a: Take the MRT to Clementi, then bus 96 from the bus interchange to the Raffles Hall stop. Bus 151 also serves the museum. From Kent Ridge station on the Circle Line you can use the free NUS Internal Shuttle Bus (ISB), with fewer services on Sundays and public holidays. On-campus parking is paid, except on Sundays and public holidays.
   - q: How long should I spend at the museum?
     a: Most visitors need one and a half to two hours to see the dinosaur atrium and main galleries without rushing. It's a compact museum, so it works well as a half-day activity.
   - q: Is the museum open every day?
     a: It's closed on Mondays, even when a public holiday falls on one. Tuesday through Sunday it runs 10am to 6pm, with last admission at 4:30pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Getting your bearings
 
-This museum is on the NUS Kent Ridge campus at 2 Conservatory Drive, a good half-hour drive or bus ride from the city centre. It occupies a low, angular building clad in dark aluminium panels, designed to evoke a rock formation rather than a conventional museum block. Inside, the layout is compact: two main floors wrapped around a central atrium where the dinosaurs stand.
+This museum is on the NUS Kent Ridge campus at 2 Conservatory Drive, a good half-hour drive or bus ride from the city centre. It occupies a massive, rock-like building with tiers of planting on its façade, designed to echo natural forms rather than a conventional museum block. Inside, the layout is compact: two main floors wrapped around a central atrium where the dinosaurs stand.
 
 Treat it as a standalone half-day trip, ideally paired with a wander through the adjacent University Cultural Centre or the Kent Ridge Park trails if you have energy left afterward.
 
@@ -108,9 +108,9 @@ If a weekend is your only option, come right when doors open rather than after l
 
 ## Getting there without a car
 
-There's no MRT station directly outside; the nearest is Kent Ridge on the Circle Line, followed by a campus shuttle or a fifteen-minute walk uphill. Many visitors instead take a bus to the Kent Ridge campus interchange and use the free NUS Internal Shuttle Bus (ISB), which stops close to the museum.
+There's no MRT station directly outside. The museum's own advice is to ride to Clementi on the East West Line and change to bus 96 at the bus interchange, getting off at Raffles Hall. Bus 151 stops there too, and at a stop called Museum. From Kent Ridge station on the Circle Line, the free NUS Internal Shuttle Bus (ISB) crosses the campus, with fewer services on Sundays and public holidays.
 
-Driving is straightforward too, with paid parking available on campus near the University Cultural Centre. Allow extra time either way; NUS is a sprawling hillside campus and signage to the museum specifically is modest.
+Driving is straightforward too: there's parking at the museum and beside the music conservatory, free on Sundays and public holidays. Allow extra time either way; NUS is a sprawling hillside campus and signage to the museum specifically is modest.
 
 ## Making the most of your time inside
 
@@ -119,6 +119,7 @@ Plan for one and a half to two hours if you want to read exhibits properly rathe
 - Start at the atrium dinosaurs before crowds build, then work through the marine galleries in sequence.
 - Check the ground floor for any temporary exhibition, which rotates periodically.
 - The gift shop near the entrance stocks natural history books and specimen-themed souvenirs worth a browse on the way out.
+- Free one-hour tours run on Saturdays and Sundays, at 10:30am and 1pm in English and 2pm in Mandarin. They depend on volunteer guides and take ten people at most, so ask at the ticket counter.
 - Photography is generally allowed in main galleries; flash and tripods are usually restricted, so check posted signs.
 
-Payment for tickets and the shop is typically by card or mobile payment as much as cash, standard for a university-run institution. Confirm current admission pricing on the museum's official site before you go, since ticket costs and any special exhibition surcharges can change.
+The ticket counter doesn't take cash. Pay by NETS, credit or debit card, or book online through SISTIC beforehand. Bring ID for every ticket, as staff check it at purchase or entry. Check current admission prices on the museum's site before you go.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-karate-1-premier-league-istanbul
-srcHash: 'cbd66cb53f81'
+srcHash: '9668b3c07fc8'
 title: 'Karate 1 Premier League Estambul: fechas, entradas y sede (Estambul)'
 description: La Karate 1 Premier League de Estambul tiene como fechas del 29 al 31 de enero de 2027. Son tres días de competición en Estambul dentro del principal circuito internacional de la Federación Mundial de Karate.
 quickAnswer: La Karate 1 Premier League de Estambul tiene como fechas del 29 al 31 de enero de 2027. Son tres días de competición en Estambul dentro del principal circuito internacional de la Federación Mundial de Karate. En su web oficial, wkf.net, el organizador publica la sede, el calendario de competición y la información sobre las entradas. Como en los fines de semana de la Premier League los combates por las medallas suelen disputarse en la última jornada, la mayoría del público opta por el 31 de enero.
@@ -26,7 +26,7 @@ Dentro del pabellón suelen funcionar al mismo tiempo varias áreas cuadradas de
 
 ## Cómo transcurre un fin de semana de la Premier League
 
-El programa abarca tres días, del 29 al 31 de enero. En los fines de semana de la Premier League, las primeras jornadas se dedican sobre todo a las eliminatorias y a la repesca. Son días largos y de ritmo rápido, con el pabellón lleno de deportistas, entrenadores y chándales de las distintas selecciones.
+El programa abarca tres días, del 29 al 31 de enero. En los fines de semana de la Premier League, las primeras jornadas se dedican sobre todo a las eliminatorias. Son días largos y de ritmo rápido, con el pabellón lleno de deportistas, entrenadores y chándales de las distintas selecciones.
 
 Las finales y los combates por el bronce suelen reservarse para la última jornada. Toda la actividad se concentra entonces en un único tatami central, que acapara las luces, y cada combate por una medalla se sigue con la atención de toda la sala. Quien solo dispone de un día suele elegir el último. La WKF publica el calendario día a día en wkf.net.
 
@@ -34,7 +34,7 @@ Las finales y los combates por el bronce suelen reservarse para la última jorna
 
 La organización corre a cargo de la Federación Mundial de Karate, que dedica una página a cada prueba de la Premier League en wkf.net. En ella figuran la sede, el horario de la competición y los enlaces para la compra de entradas. El circuito se retransmite además por los canales propios de la federación, algo útil si solo interesan determinadas categorías.
 
-Los precios de las entradas figuran en los sitios oficiales de venta enlazados desde la página del evento. En las competiciones de karate, las jornadas eliminatorias suelen tener entradas más accesibles que la de las finales, que es la que reúne a más público local.
+En las competiciones de karate, las jornadas eliminatorias suelen tener entradas más accesibles que la de las finales, que es la que reúne a más público local.
 
 ## Kata, kumite y puntuación
 

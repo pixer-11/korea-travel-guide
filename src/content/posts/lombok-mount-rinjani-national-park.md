@@ -37,32 +37,18 @@ tags:
 quickAnswer: Mount Rinjani National Park in Senaru, North Lombok, is home to Indonesia's second-highest volcano and is the island's main multi-day trekking destination, best tackled between April and December when trails are dry and open. Trekkers check in at the entrance gate between 7am and 3pm, and the summit push itself starts well before dawn from the camp. Budget two to four days and go with a licensed guide; solo trekking isn't permitted.
 faq:
   - q: How long does the Mount Rinjani trek take?
-    a: >-
-      The Senaru crater rim trek is typically 2 days, 1 night. Reaching the
-      summit and Segara Anak lake usually needs 3 to 4 days, 2 or 3 nights.
+    a: The Senaru crater rim trek is typically 2 days, 1 night. Reaching the summit and Segara Anak lake usually needs 3 to 4 days, 2 or 3 nights.
   - q: Do I need a guide for Rinjani?
-    a: >-
-      Yes. Independent trekking is not permitted inside the national park; you
-      must book through a licensed trekking organizer who provides a guide,
-      porters and the park permit.
+    a: Yes. Independent trekking is not permitted inside the national park; you must book through a licensed trekking organizer who provides a guide, porters and the park permit.
   - q: What's the best time to trek Rinjani?
-    a: >-
-      April to December is the dry season and the only period treks reliably
-      run. The park is typically closed to hikers January through March due to
-      rain and landslide risk.
+    a: April to December, when the trails are open. The driest stretch is roughly April to October. The park is typically closed to hikers January through March due to rain and landslide risk.
   - q: How do I get to the trailhead?
-    a: >-
-      Senaru village, the main northern trailhead, is about 2 to 2.5 hours by
-      road from Mataram or the Gili Islands ferry docks. Sembalun, the eastern
-      trailhead, is roughly 3 hours from Mataram.
+    a: Senaru village, the main northern trailhead, is about 2 to 2.5 hours by road from Mataram or the Gili Islands ferry docks. Sembalun, the eastern trailhead, is roughly 3 hours from Mataram.
   - q: What should I pack for the summit push?
-    a: >-
-      A warm jacket, headlamp, sturdy boots and trekking poles are essential;
-      the pre-dawn summit approach crosses loose volcanic scree in near-freezing
-      temperatures despite Lombok's tropical lowlands.
+    a: A warm jacket, headlamp, sturdy boots and trekking poles are essential; the pre-dawn summit approach crosses loose volcanic scree in near-freezing temperatures despite Lombok's tropical lowlands.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## What you're actually climbing
 

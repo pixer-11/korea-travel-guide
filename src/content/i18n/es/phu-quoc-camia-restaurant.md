@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phu-quoc-camia-restaurant
-srcHash: '0f6d25fd2103'
+srcHash: '079dd8d04f04'
 title: 'Camia Restaurant: dónde comer en Phu Quoc'
 description: Camia Restaurant es un local frente al mar en Ong Lang Beach, en la calle Le Thuc Nha, al norte de la ciudad de Duong Dong, ideal para visitar al atardecer y disfrutar de marisco fresco con los pies casi en la arena.
 quickAnswer: Camia Restaurant es un local frente al mar en Ong Lang Beach, en la calle Le Thuc Nha, al norte de la ciudad de Duong Dong, ideal para visitar al atardecer y disfrutar de marisco fresco con los pies casi en la arena. Tiene una valoración excepcional de 4.8 en casi 2,500 reseñas, así que conviene llegar a primera hora de la tarde-noche o reservar con antelación en temporada alta (nov-abr) para conseguir mesa justo junto al agua.
@@ -26,7 +26,7 @@ Es el tipo de lugar en torno al cual los viajeros organizan una noche entera, en
 
 ## Cómo llegar
 
-Camia está justo en la playa, en la calle Le Thuc Nha, en Ong Lang, un distrito costero situado aproximadamente entre 15 y 20 minutos en coche o scooter al norte de Duong Dong, la ciudad principal de Phu Quoc. En la isla no hay una red de tren o autobús en la que se pueda confiar, así que las opciones prácticas son alquilar una scooter (hay muchos sitios donde hacerlo en Duong Dong), pedir un coche o moto de Grab a través de la app, o tomar un taxi del hotel.
+Camia está justo en la playa, en la calle Le Thuc Nha, en Ong Lang, un distrito costero situado aproximadamente entre 15 y 20 minutos en coche o scooter al norte de Duong Dong, la ciudad principal de Phu Quoc. Las opciones prácticas son alquilar una scooter (hay muchos sitios donde hacerlo en Duong Dong), pedir un coche o moto de Grab a través de la app, o tomar un taxi del hotel.
 
 Si te alojas en uno de los resorts de Ong Lang —este tramo de costa está salpicado de resorts de bungalows de gama media—, muchos están a solo cinco o diez minutos en scooter. Si vienes desde Long Beach o Duong Dong, sigue la carretera costera hacia el norte; el último tramo hacia Le Thuc Nha es un camino de arena más estrecho, así que ve despacio después del anochecer y lleva la linterna del móvil a mano para el trayecto desde donde aparques hasta la zona del restaurante.
 

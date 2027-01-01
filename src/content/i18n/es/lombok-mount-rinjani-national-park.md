@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lombok-mount-rinjani-national-park
-srcHash: 'e2c75050741b'
+srcHash: '3b2121b305a1'
 title: 'Parque Nacional Monte Rinjani: Guía de Viaje de Lombok (4,7★)'
 description: 'El Parque Nacional Monte Rinjani, en Senaru, al norte de Lombok, alberga el segundo volcán más alto de Indonesia y es el gran destino de trekking de varios días en la isla; conviene recorrerlo entre abril y diciembre, cuando los senderos están secos y transitables. 4,7★ (1.834 reseñas): esto es lo que dicen los visitantes, además de horarios y consejos.'
 quickAnswer: El Parque Nacional Monte Rinjani, en Senaru, al norte de Lombok, alberga el segundo volcán más alto de Indonesia y es el gran destino de trekking de varios días en la isla; conviene recorrerlo entre abril y diciembre, cuando los senderos están secos y transitables. Los excursionistas se registran en la puerta de entrada entre las 7:00 y las 15:00, y el ascenso final a la cumbre arranca desde el campamento mucho antes del amanecer. Conviene reservar entre dos y cuatro días y contratar un guía autorizado, ya que no se permite el trekking en solitario.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Necesito un guía para subir al Rinjani?
     a: Sí. No se permite el trekking independiente dentro del parque nacional; hay que reservar a través de una organizadora de trekking autorizada, que se encarga de proporcionar guía, porteadores y el permiso del parque.
   - q: ¿Cuál es la mejor época para hacer el trekking al Rinjani?
-    a: De abril a diciembre es la temporada seca y el único periodo en el que las caminatas se realizan con regularidad. Por lo general, el parque permanece cerrado a los excursionistas de enero a marzo debido a las lluvias y al riesgo de deslizamientos.
+    a: De abril a diciembre, cuando los senderos están abiertos. La temporada seca va aproximadamente de abril a octubre. Por lo general, el parque permanece cerrado a los excursionistas de enero a marzo debido a las lluvias y al riesgo de deslizamientos.
   - q: ¿Cómo se llega al punto de partida del sendero?
     a: La aldea de Senaru, punto de partida principal por el norte, está a unas 2 o 2,5 horas en coche desde Mataram o desde los muelles del ferry a las Islas Gili. Sembalun, el punto de partida por el este, queda a unas 3 horas de Mataram.
   - q: ¿Qué debo llevar para el ascenso final a la cumbre?

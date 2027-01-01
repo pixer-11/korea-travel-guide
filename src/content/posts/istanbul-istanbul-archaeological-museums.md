@@ -58,7 +58,7 @@ tags:
 quickAnswer: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am. Weekends get packed between 12pm and 6pm, so aim for a weekday morning instead. They close at 6:30pm in winter and at 10pm from May to September, and the ticket office shuts an hour earlier. Budget two to three hours for the three buildings and the sarcophagus halls, especially the Alexander Sarcophagus.
 faq:
   - q: How do I get to the Istanbul Archaeological Museums?
-    a: They're in Cankurtaran, Fatih, just inside the outer gardens below Topkapı Palace. The closest tram stop is Gülhane on the T1 line, about a 5-10 minute walk through Gülhane Park.
+    a: They're in Cankurtaran, Fatih, just inside the outer gardens below Topkapı Palace. The main entrance has moved to Gülhane Square, near the Gülhane stop on the T1 tram line. From there, Osman Hamdi Bey Slope leads up to the museums.
   - q: How much time should I plan for a visit?
     a: Two to three hours covers the main building, the Tiled Kiosk, and the Ancient Orient Museum. If you're short on time, prioritize the main building's Alexander Sarcophagus hall.
   - q: When is the quietest time to visit?
@@ -69,7 +69,7 @@ faq:
     a: It's not usually necessary given the museum's size relative to crowds, but buying through official channels like e-Devlet or the on-site counter avoids inflated prices from street sellers nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 You come to the Istanbul Archaeological Museums expecting one building and find three, plus a garden scattered with column capitals and stone lions like a lapidary graveyard. The complex sits just below Topkapı Palace's outer walls in Cankurtaran, and most visitors stumble onto it almost by accident, mid-way between the palace and Gülhane Park.
 
@@ -77,9 +77,9 @@ That accident is worth having. This is one of the world's great archaeological c
 
 ## The gardens before the galleries
 
-Start outside, not in. The forecourt and side gardens hold marble sarcophagi, column drums, and Byzantine capitals stacked in loose rows, some labeled, some just left where they landed decades ago.
+Start outside, not in. The courtyard has been relandscaped and shows about 140 ancient pieces in the open air. Another 38 line Osman Hamdi Bey Slope, the walk up from the entrance on Gülhane Square.
 
-It's a good decompression zone before the main galleries, and a rare chance to touch worn stone without a barrier in front of it.
+It's a good decompression zone before the main galleries, and a rare chance to see worn stone up close without a glass case in front of it.
 
 ## The main building's showstopper
 
@@ -97,11 +97,11 @@ Give this hall real time. The surrounding rooms hold sarcophagi from Sidon, roya
 
 Across the courtyard, the Tiled Kiosk is the oldest structure on site, a 15th-century Ottoman pavilion faced in turquoise and cobalt tile panels. It now houses ceramics and tilework, and the building itself is as much the exhibit as anything inside it.
 
-The Ancient Orient Museum, smaller and often quieter, holds Hittite treaties, Babylonian glazed-brick lions from the Ishtar Gate approach, and cuneiform tablets. Don't skip it just because it's the smallest of the three; it's where the deepest history lives.
+The Ancient Orient Museum, smaller and often quieter, holds Hittite treaties, Babylonian glazed-brick lions from the Ishtar Gate approach, and cuneiform tablets. It reopened on July 6, 2026 after structural work, with its halls rearranged. Don't skip it just because it's the smallest of the three; it's where the deepest history lives.
 
 ## Pacing your visit
 
-Plan for two to three hours if you want to see all three buildings properly, less if you're only chasing the Alexander Sarcophagus. Some rooms are closed while the displays are rearranged, among them the hall of columned sarcophagi and the annex galleries on Istanbul through the ages, Cyprus, Syria and Palestine. The complex connects easily to a half-day loop with Topkapı Palace and Gülhane Park.
+Plan for two to three hours if you want to see all three buildings properly, less if you're only chasing the Alexander Sarcophagus. Three parts are closed to visitors: hall 1 on the lower floor of the main building, the annex and the north wing. The complex connects easily to a half-day loop with Topkapı Palace and Gülhane Park.
 
 Weekends tend to be busier, so a weekday visit or an early morning start gives you noticeably more breathing room in front of the big sarcophagi.
 

@@ -47,20 +47,21 @@ place:
 tags:
   - "stuttgart"
   - "hidden gem"
-quickAnswer: "Old Castle (Altes Schloss) stands on Schillerplatz in central Stuttgart, a short walk from Charlottenplatz and Schlossplatz Stadtbahn stops, and houses part of the Württemberg State Museum. It opens Tuesday to Sunday, 11am to 5pm, and is closed Mondays. Weekends are busy for the whole 11am–5pm window, so come on a weekday if you can."
+quickAnswer: Old Castle (Altes Schloss) stands on Schillerplatz in central Stuttgart, a short walk from Charlottenplatz and Schlossplatz Stadtbahn stops, and houses part of the Württemberg State Museum. It opens Tuesday to Sunday, 11am to 5pm, and is closed on Mondays except public holidays. Weekends are busy for the whole 11am–5pm window, so come on a weekday if you can.
 faq:
-  - q: "When is the quietest time to visit the Old Castle?"
-    a: "The forecast shows weekends are busy for the whole 11am–5pm opening window. It doesn't pinpoint a quiet hour, so your best bet is a weekday, Tuesday to Friday."
-  - q: "What are the Old Castle's opening hours?"
-    a: "It opens Tuesday to Sunday, 11am to 5pm. It is closed on Mondays."
-  - q: "How do I get to the Old Castle by public transport?"
-    a: "Take the Stadtbahn to Charlottenplatz (U5, U6, U7, U12, U15) or Schlossplatz. Either stop is about five minutes' walk away. From the Hauptbahnhof, it's roughly 15 minutes on foot down Königstraße."
-  - q: "How long should I spend there?"
-    a: "Allow about two hours for the museum and the courtyard. Add an hour if you also want to see Schillerplatz, the Stiftskirche and the Markthalle nearby."
-  - q: "What is there to see near the Old Castle?"
-    a: "Schillerplatz has the Schiller monument, the Stiftskirche and the Fruchtkasten. The Neues Schloss and Schlossplatz are across the road, and the Markthalle food hall is on Dorotheenstraße."
+  - q: When is the quietest time to visit the Old Castle?
+    a: The forecast shows weekends are busy for the whole 11am–5pm opening window. It doesn't pinpoint a quiet hour, so your best bet is a weekday, Tuesday to Friday.
+  - q: What are the Old Castle's opening hours?
+    a: It opens Tuesday to Sunday, 11am to 5pm. It is closed on Mondays unless the Monday is a public holiday.
+  - q: How do I get to the Old Castle by public transport?
+    a: Take the Stadtbahn to Charlottenplatz (U5, U6, U7, U12, U15) or Schlossplatz. Either stop is about five minutes' walk away. From the Hauptbahnhof, it's roughly 15 minutes on foot down Königstraße.
+  - q: How long should I spend there?
+    a: Allow about two hours for the museum and the courtyard. Add an hour if you also want to see Schillerplatz, the Stiftskirche and the Markthalle nearby.
+  - q: What is there to see near the Old Castle?
+    a: Schillerplatz has the Schiller monument, the Stiftskirche and the Fruchtkasten. The Neues Schloss and Schlossplatz are across the road, and the Markthalle food hall is on Dorotheenstraße.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Stone, arcades and a thousand years
@@ -93,7 +94,7 @@ You can easily build a half-day around the visit. On Schillerplatz itself you'll
 
 ## Timing a visit around the weekend crowd
 
-Avoid Mondays, when the museum is closed. From Tuesday to Sunday it opens 11am to 5pm.
+Avoid Mondays, when the museum is closed unless it's a public holiday. From Tuesday to Sunday it opens 11am to 5pm.
 
 Weekends are busy for the whole opening window, from 11am to 5pm. If your trip allows, go on a weekday from Tuesday to Friday. If Saturday or Sunday is your only option, head straight for the crown jewels and the Kunstkammer first, before the smaller rooms fill up.
 

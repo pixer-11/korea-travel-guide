@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-choeung-ek-genocidal-center
-srcHash: 'b6a9010c79a4'
+srcHash: 'e13b8ca7eb28'
 title: 'Centro Genocida de Choeung Ek: Guía de viaje de Phnom Penh (4,6★)'
 description: 'El Centro Genocida de Choeung Ek, los llamados "Campos de la Muerte" en el extremo sur de Phnom Penh, abre todos los días de 7:30 a 17:30. 4,6★ (2.194 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Centro Genocida de Choeung Ek, los llamados "Campos de la Muerte" en el extremo sur de Phnom Penh, abre todos los días de 7:30 a 17:30. El momento de mayor tranquilidad es entre las 8:00 y las 9:00, tanto en días laborables como en fin de semana, así que llegar temprano garantiza una visita más reflexiva. Conviene reservar entre 90 minutos y dos horas, incluida la audioguía, y evitar la avalancha de visitantes que se produce los fines de semana entre las 11:00 y las 13:00.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a Choeung Ek desde el centro de Phnom Penh?
     a: Se encuentra a unos 15 km al suroeste del centro de la ciudad, a 30-40 minutos en tuk-tuk o coche. La mayoría de los visitantes combina la visita con una parada en el museo de Tuol Sleng (S-21).
   - q: ¿Cuánto tiempo debería pasar en Choeung Ek?
-    a: Conviene reservar entre 90 minutos y dos horas, incluida la audioguía incluida en la entrada, que ofrece un contexto esencial y no debería omitirse.
+    a: Conviene reservar entre 90 minutos y dos horas con la audioguía, que ofrece un contexto esencial y no debería omitirse.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Tanto en días laborables como en fin de semana, el momento más tranquilo es entre las 8:00 y las 9:00, justo después de la apertura a las 7:30. Las mañanas de fin de semana se llenan de 11:00 a 13:00, así que conviene evitar esa franja si es posible.
   - q: ¿Cuál es el horario de apertura?
@@ -26,7 +26,7 @@ Antes de ver nada, ya se percibe: canto de pájaros, el crujido de la grava, aus
 
 La mayoría de los visitantes llega en tuk-tuk o en coche contratado desde el centro de Phnom Penh, un trayecto de 30 a 40 minutos según el tráfico. Muchos combinan la visita con una parada en el museo de la prisión de Tuol Sleng (S-21) al regresar a la ciudad, ya que ambos lugares narran una misma historia continua.
 
-La entrada incluye una audioguía disponible en más de una decena de idiomas, narrada por supervivientes e investigadores. Tómala: las grabaciones te guían a tu propio ritmo, y sin ella el terreno puede parecer un parque vacío en lugar de un lugar que carga con un peso inmenso.
+En el acceso hay una audioguía disponible en más de una decena de idiomas. Tómala: las grabaciones te guían a tu propio ritmo, y sin ella el terreno puede parecer un parque vacío en lugar de un lugar que carga con un peso inmenso.
 
 Calcula entre 90 minutos y dos horas. Apresurarse aquí le hace un flaco favor al lugar.
 

@@ -50,7 +50,7 @@ faq:
   - q: When is the quietest time to visit the Fitzwilliam Museum?
     a: Avoid weekends between 11am and 5pm, which is the busiest period. The calmer options are Tuesday to Friday, or Saturday between the 10am opening and 11am. On Sunday it only opens at 12:00, so all of Sunday falls in the busy window.
   - q: Is the Fitzwilliam Museum open on Mondays?
-    a: No, it is closed on Mondays. From Tuesday to Saturday it opens 10:00 AM to 5:00 PM, and on Sunday from 12:00 to 5:00 PM. It also closes from 24 to 26 December, on New Year's Eve and on New Year's Day.
+    a: No, it is closed on Mondays. From Tuesday to Saturday it opens 10:00 AM to 5:00 PM, and on Sunday from 12:00 to 5:00 PM. Last entry is at 4:40pm. It also closes on Good Friday, from 24 to 26 December, on New Year's Eve and on New Year's Day.
   - q: How long should I spend at the Fitzwilliam?
     a: Allow two to three hours to see both the paintings upstairs and the antiquities downstairs. With one hour, pick just one of the two.
   - q: How do I get to the Fitzwilliam Museum from Cambridge station?
@@ -59,7 +59,7 @@ faq:
     a: Peterhouse is next door. The Polar Museum on Lensfield Road is a few minutes away. The Botanic Garden and King's College Chapel are each roughly a 10-minute walk, the garden to the south and the chapel to the north.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Through the lions on Trumpington Street
 
@@ -92,7 +92,7 @@ Opening hours break down like this:
 - **Saturday:** be at the steps for 10am. You get a clear hour before the busy period starts.
 - **Weekdays:** the easier choice if your trip allows it.
 
-General admission is free. Some temporary exhibitions are ticketed, and the official website lists current shows and any charges. Donation boxes sit near the entrance, and many visitors leave something on the way out.
+General admission is free. Some temporary exhibitions are ticketed, and the official website lists current shows and any charges. Suitcases and oversized bags can't come in, and a backpack larger than 40 x 26 x 15 cm has to be carried by hand or left in a locker. The main entrance is up 18 stone steps, so use the courtyard entrance if you need step-free access. Donation boxes sit near the entrance, and many visitors leave something on the way out.
 
 Check the signs in each gallery before taking photos, as rules can differ for loaned works. Go to the special exhibition first, while you are fresh, then explore the permanent rooms.
 

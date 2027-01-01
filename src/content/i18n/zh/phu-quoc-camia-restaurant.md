@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: phu-quoc-camia-restaurant
-srcHash: '0f6d25fd2103'
+srcHash: '079dd8d04f04'
 title: Camia Restaurant：富国岛美食推荐
 description: Camia Restaurant 是一家位于富国岛翁朗海滩（Ong Lang Beach）的海滨餐厅，坐落在阳东镇（Duong Dong）以北的 Le Thuc Nha Street 上，最适合在日落时分前来，双脚踩着沙滩，享用新鲜海鲜。
 quickAnswer: Camia Restaurant 是一家位于富国岛翁朗海滩（Ong Lang Beach）的海滨餐厅，坐落在阳东镇（Duong Dong）以北的 Le Thuc Nha Street 上，最适合在日落时分前来，双脚踩着沙滩，享用新鲜海鲜。它在近 2500 条点评中获得了难得的 4.8 分高分，因此建议傍晚早些时候到达，或在旺季（11 月至次年 4 月）提前预订，以确保能拿到靠近水边的座位。
@@ -24,7 +24,7 @@ faq:
 
 ## 交通方式
 
-Camia 就坐落在翁朗（Ong Lang）沿海的 Le Thuc Nha Street 上，紧邻海滩。翁朗是一片海滨地区，从富国岛的主要市镇阳东镇（Duong Dong）开车或骑摩托车向北走，大约需要 15-20 分钟。岛上没有真正值得依赖的铁路或公交网络，因此比较实际的出行方式包括：租一辆摩托车（阳东镇（Duong Dong）有很多地方可以租车）、通过 App 预约 Grab 汽车/摩托车，或搭乘酒店安排的出租车。
+Camia 就坐落在翁朗（Ong Lang）沿海的 Le Thuc Nha Street 上，紧邻海滩。翁朗是一片海滨地区，从富国岛的主要市镇阳东镇（Duong Dong）开车或骑摩托车向北走，大约需要 15-20 分钟。比较实际的出行方式包括：租一辆摩托车（阳东镇（Duong Dong）有很多地方可以租车）、通过 App 预约 Grab 汽车/摩托车，或搭乘酒店安排的出租车。
 
 如果你住在翁朗（Ong Lang）的度假村——这片海岸沿线分布着不少中档平房式度假村——很多地方骑摩托车只需五到十分钟即可到达。从长滩（Long Beach）或阳东镇（Duong Dong）过来，沿海岸公路一路向北即可；进入 Le Thuc Nha 的最后一段路面较窄，是一条沙路，天黑后请放慢车速，并准备好手机手电筒，方便从停车处步行到用餐区。
 

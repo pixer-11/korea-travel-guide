@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: vancouver-international-buddhist-temple
-srcHash: 'b0feeb286337'
+srcHash: 'bbc53eab3531'
 title: 'Templo Budista Internacional: guía de viaje de Vancouver (4.7★)'
 description: En el 9160 de Steveston Highway, en Richmond, a una media hora en coche al sur del centro de Vancouver, se alza el Templo Budista Internacional. Tiene una valoración de 4.7★ (1,694 reseñas); aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: En el 9160 de Steveston Highway, en Richmond, a una media hora en coche al sur del centro de Vancouver, se encuentra el Templo Budista Internacional (International Buddhist Temple). Construido al estilo imperial chino, cuenta con un patio ajardinado, y su visita lleva entre 60 y 90 minutos. Abre de 9am–5pm. Los momentos más tranquilos son los días laborables, entre las 9am y las 10am o entre las 4pm y las 5pm. Los fines de semana hay mucha afluencia desde las 10am hasta las 5pm.
+quickAnswer: En el 9160 de Steveston Highway, en Richmond, a una media hora en coche al sur del centro de Vancouver, se encuentra el Templo Budista Internacional (International Buddhist Temple). Construido al estilo imperial chino, cuenta con un patio ajardinado, y su visita lleva entre 60 y 90 minutos. Abre de 9am–5pm y la entrada es gratuita. Los momentos más tranquilos son los días laborables, entre las 9am y las 10am o entre las 4pm y las 5pm. Los fines de semana hay mucha afluencia desde las 10am hasta las 5pm.
 faq:
   - q: ¿Cuál es el mejor momento para visitar el Templo Budista Internacional con tranquilidad?
     a: Entre semana, la calma reina de 9am a 10am y de 4pm a 5pm. Los fines de semana suele haber mucha gente desde las 10am hasta las 5pm, de modo que, si no le queda más remedio que ir en sábado o domingo, procure llegar hacia la apertura de las 9am.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer el patio, la sala principal y el jardín, calcule entre 60 y 90 minutos. Si piensa fotografiar la arquitectura o desea sentarse un rato en silencio, reserve cerca de dos horas.
   - q: ¿Hay que seguir alguna norma de vestimenta?
-    a: No se exige una indumentaria concreta, pero se trata de un lugar de culto en activo. Lleve los hombros cubiertos, quítese el sombrero dentro de las salas, hable en voz baja y respete los carteles sobre fotografía.
+    a: No se exige una indumentaria concreta, pero se trata de un lugar de culto en activo. Lleve los hombros cubiertos, quítese el sombrero dentro de las salas, hable en voz baja y no haga fotos dentro de los edificios.
   - q: ¿Se puede reservar una visita guiada?
     a: El templo suele ofrecer visitas guiadas con cita previa, pero a principios de 2027 su web indicaba que el servicio estaba suspendido, así que conviene consultarlo antes de contar con una. Quienes acudan por su cuenta pueden entrar libremente dentro del horario de apertura, que es de 9am–5pm todos los días, aunque puede variar en torno a las festividades.
 ---
@@ -49,7 +49,8 @@ No es un museo, sino un templo en pleno funcionamiento. Aquí la gente viene a r
 
 - **Vista con cierto recato:** cúbrase los hombros y evite los pantalones demasiado cortos. Dentro de las salas, quítese el sombrero.
 - **Hable en voz baja,** sobre todo cerca de los altares y de quienes estén arrodillados.
-- **Respete los carteles sobre fotografía.** Las normas del patio pueden no ser las mismas que las del interior de las salas, y lo que vale es lo que indican los avisos.
+- **No haga fotos ni vídeos dentro de los edificios.** El templo no lo permite. En el exterior, siga lo que indican los carteles.
+- **No lleve carne ni pescado.** En el recinto solo se admite comida vegetariana. El comedor vegetariano del templo, Taste of Zen, abre todos los días de 12pm a 3pm.
 - **Rodee a los fieles;** no pase nunca entre ellos y un altar.
 - **No toque las ofrendas.** La fruta, las flores y el incienso de los altares no son atrezo.
 - **Las huchas de donativos** son la forma habitual de mostrar agradecimiento. Deje lo que desee, con discreción.
@@ -62,7 +63,7 @@ De la hora elegida depende en buena medida la serenidad de la visita. Entre sema
 
 Los fines de semana, el ambiente cambia por completo. La mayor afluencia suele concentrarse entre las 10am y las 5pm, es decir, durante toda la jornada salvo la primera hora. No espere encontrar calma si llega a media mañana un sábado o un domingo. Si solo puede ir en fin de semana, madrugue.
 
-Las puertas abren de 9am–5pm todos los días de la semana. Como el horario puede variar en torno a festividades y días festivos, conviene consultar los canales oficiales del templo antes de planear una visita especial. En las fiestas budistas, como las celebraciones primaverales del nacimiento de Buda, las multitudes son mucho mayores y las ceremonias, más numerosas.
+Las puertas abren de 9am–5pm todos los días de la semana y se cierran a las 5pm en punto. La Sala de los Mil Budas tiene un horario más corto, de 9:30am a 4:30pm. Como el horario puede variar en torno a festividades y días festivos, conviene consultar los canales oficiales del templo antes de planear una visita especial. En las fiestas budistas, como las celebraciones primaverales del nacimiento de Buda, las multitudes son mucho mayores y las ceremonias, más numerosas.
 
 ## Una tarde por Richmond
 

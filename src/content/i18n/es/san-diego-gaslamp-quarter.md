@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: san-diego-gaslamp-quarter
-srcHash: 'bada468609dd'
+srcHash: '631841d033ff'
 title: 'Gaslamp Quarter: guía de viaje de San Diego (4.5★)'
 description: 'El Gaslamp Quarter es el barrio histórico del centro de San Diego, con unas 16 manzanas de edificios comerciales de época victoriana que bordean la Fifth Avenue entre Broadway y el Convention Center. Valoración de 4.5★ (2,377 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Gaslamp Quarter es el barrio histórico del centro de San Diego. Sus unas 16 manzanas de edificios comerciales victorianos bordean la Fifth Avenue, entre Broadway y el Convention Center. Conviene recorrerlo de día para apreciar la arquitectura y volver por la noche para cenar y tomar algo. Se llega en el Trolley hasta la estación Gaslamp Quarter. Antes de ir, consulte el calendario de los Padres, ya que las calles se llenan de gente cuando hay partido en el Petco Park.
 faq:
   - q: ¿Cómo se llega al Gaslamp Quarter en transporte público?
-    a: Lo más práctico es el San Diego Trolley. La estación Gaslamp Quarter (líneas Green y Silver) se encuentra en Harbor Drive, en el extremo sur del barrio. La estación Fifth Avenue (líneas Blue y Orange), en C Street, da servicio al extremo norte, cerca de Broadway.
+    a: Lo más práctico es el San Diego Trolley. La estación Gaslamp Quarter (Green Line) se encuentra en Harbor Drive, en el extremo sur del barrio. La estación Fifth Avenue (líneas Blue y Orange), en C Street, da servicio al extremo norte, cerca de Broadway.
   - q: ¿Cuánto tiempo conviene dedicar al Gaslamp Quarter?
     a: Recorrer la Fifth Avenue y contemplar su arquitectura lleva aproximadamente una hora. Si quiere visitar también el Gaslamp Museum at the Davis-Horton House, necesitará algo más de tiempo, y si piensa quedarse a cenar y tomar algo, reserve buena parte de la noche.
   - q: ¿Cuál es la mejor época para visitarlo?
@@ -41,7 +41,7 @@ Para recorrer la arquitectura a pie basta con una hora. Si piensa quedarse a cen
 
 Si puede evitarlo, no vaya en coche. En la propia Fifth Avenue apenas hay sitio para aparcar, y los aparcamientos se llenan las noches en que hay algún evento.
 
-- **Trolley:** la estación Gaslamp Quarter (líneas Green y Silver) está en Harbor Drive, en el extremo sur. La estación Fifth Avenue (líneas Blue y Orange), en C Street, queda justo al norte de Broadway.
+- **Trolley:** la estación Gaslamp Quarter (Green Line) está en Harbor Drive, en el extremo sur. La estación Fifth Avenue (líneas Blue y Orange), en C Street, queda justo al norte de Broadway.
 - **A pie:** el barrio es llano y compacto. Little Italy está a unos 20 minutos hacia el norte, y East Village, justo al lado.
 - **Vehículos con conductor:** pida que lo recojan en las calles laterales, porque la Fifth Avenue se congestiona por la noche.
 

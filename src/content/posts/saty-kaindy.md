@@ -31,21 +31,21 @@ place:
 tags:
   - "saty"
   - "Lake Kaindy"
-quickAnswer: "Kaindy is a cold, turquoise mountain lake above Saty, Kazakhstan, where pale spruce trunks rise straight out of the water from a forest drowned after the 1911 earthquake. You reach it from Saty by 4x4 or on horseback up a rough gorge track, then walk the last stretch down to the shore. Go between June and September, start early from Saty, and give yourself half a day."
+quickAnswer: Kaindy is a cold, turquoise mountain lake above Saty, Kazakhstan, where pale spruce trunks rise straight out of the water from a forest drowned after the 1911 earthquake. You reach it from Saty by 4x4 or on horseback up the gorge, then walk the last stretch down to the shore. Go between June and September, start early from Saty, and give yourself half a day.
 faq:
-  - q: "How do I get to Kaindy Lake from Saty?"
-    a: "Hire a local 4x4 driver or a horse in Saty; your guesthouse can arrange either. The gorge track south of the village is rough and rocky, and the upper part needs a high-clearance vehicle. From where the track ends, you walk down through forest to the shore."
-  - q: "What is the best time of year to visit Kaindy?"
-    a: "June to September is the practical window, when the track is usually dry and the water is at its bluest. September adds autumn colour from the birches. Spring brings mud and cloudier water. In winter the lake freezes and access depends on snow, so you would need a local guide."
-  - q: "How long should I allow for Kaindy?"
-    a: "Plan on half a day from Saty. That covers the drive up the gorge, the walk down to the lake and back up, and time on the shore. Many visitors add the lower Kolsai Lake the same afternoon."
-  - q: "Why are there trees standing in the lake?"
-    a: "The 1911 Kebin earthquake triggered a limestone landslide that dammed the gorge, and the water rose over a living spruce forest. The trunks above the surface lost their branches. The parts underwater are still preserved by the cold."
-  - q: "Is there an entry fee, and are there facilities at the lake?"
-    a: "Kaindy is inside a national park, and you pay entry at the checkpoint on the approach, where the current fee is posted. There are no shops or cafés at the lake, so bring water, food and a warm layer from Saty."
+  - q: How do I get to Kaindy Lake from Saty?
+    a: Hire a local 4x4 driver or a horse in Saty; your guesthouse can arrange either. A 10-kilometre section of the access road was rebuilt and asphalted in 2026, but ask in the village about the upper part, which has long needed a high-clearance vehicle. From where the track ends, you walk down through forest to the shore.
+  - q: What is the best time of year to visit Kaindy?
+    a: June to September is the practical window, when the track is usually dry and the water is at its bluest. September adds autumn colour from the birches. Spring brings mud and cloudier water. In winter the lake freezes and access depends on snow, so you would need a local guide.
+  - q: How long should I allow for Kaindy?
+    a: Plan on half a day from Saty. That covers the drive up the gorge, the walk down to the lake and back up, and time on the shore. Many visitors add the lower Kolsai Lake the same afternoon.
+  - q: Why are there trees standing in the lake?
+    a: The 1911 Kebin earthquake triggered a limestone landslide that dammed the gorge, and the water rose over a living spruce forest. The trunks above the surface lost their branches. The parts underwater are still preserved by the cold.
+  - q: Is there an entry fee, and are there facilities at the lake?
+    a: Kaindy is inside a national park, and you pay entry at the checkpoint on the approach, where the current fee is posted. There are no shops or cafés at the lake, so bring water, food and a warm layer from Saty.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A forest standing in a lake
@@ -66,7 +66,7 @@ The water's milky turquoise comes from fine limestone sediment suspended in it. 
 
 Saty is the base. It's a small village in Kegen District, a long day's drive east of Almaty, usually four to five hours depending on road works and stops. Most visitors combine it with the Kolsai Lakes and Charyn Canyon on a two- or three-day loop. Kaindy sits inside the Kolsai Köl-Saty national park area.
 
-From Saty a dirt track heads south up the Kaindy valley. The early section crosses streams and open meadow, then the surface gets rocky and rutted. Ordinary cars can manage part of it in dry weather; the upper stretch is really for high-clearance 4x4s. After rain it turns to mud.
+From Saty the access road heads south up the Kaindy valley. A 10-kilometre section was rebuilt and asphalted in 2026. The early section crosses streams and open meadow, then the surface gets rocky and rutted. The rest has long been a rough track, really for high-clearance 4x4s, and it turns to mud after rain, so ask in Saty how far an ordinary car can get.
 
 From the end of the vehicle track you walk. The path drops through forest to the shore and takes most people somewhere in the region of 20 to 40 minutes each way. The walk back is uphill and at altitude, so pace yourself.
 

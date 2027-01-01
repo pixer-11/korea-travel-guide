@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gurugram-fred-again-india-debut-tour
-srcHash: '1d38346b5e16'
+srcHash: '2f50c7be619b'
 title: 'Fred again.. debuta en la India: fechas, entradas y recinto en Gurugram'
 description: La gira con la que Fred again.. debutaba en la India tenía prevista su primera fecha el 5 de diciembre de 2026 en el Leisure Valley Ground de Gurugram, antes de pasar por Mumbai y Bengaluru.
 quickAnswer: 'La gira con la que Fred again.. debutaba en la India arrancaba en Gurugram: el 5 de diciembre de 2026 era la fecha prevista en el Leisure Valley Ground, primera parada antes de Mumbai y Bengaluru. Las estaciones más cercanas eran Millennium City Centre Gurugram e IFFCO Chowk, ambas en la línea amarilla del metro de Delhi. Las entradas se vendían a través de la ticketera enlazada desde la web oficial de Fred again..'
@@ -48,6 +48,6 @@ En los conciertos de la India es habitual que en el control de seguridad no se d
 
 Los revendedores y los anuncios de reventa falsos aparecen en casi todos los grandes conciertos internacionales que se celebran en la India. Las entradas de este concierto se vendían a través de la ticketera enlazada desde la web oficial de Fred again.., mientras que las falsificaciones suelen proceder de revendedores en redes sociales. En eventos de este tipo, lo normal es que la entrada sea electrónica o una pulsera nominativa que se coteja con un documento de identidad con fotografía.
 
-Dentro del recinto, los puestos de comida y bebida suelen aceptar UPI y tarjeta. El público indio paga escaneando códigos QR con Google Pay, PhonePe o Paytm. Quienes vienen del extranjero y no disponen de UPI suelen recurrir a una tarjeta operativa y llevan algo de efectivo por si acaso. En las barras se comprueba la edad, ya que en Haryana no se puede consumir alcohol hasta los 25 años.
+Dentro del recinto, los puestos de comida y bebida suelen aceptar UPI y tarjeta. El público indio paga escaneando códigos QR con Google Pay, PhonePe o Paytm. Quienes vienen del extranjero y no disponen de UPI suelen recurrir a una tarjeta operativa y llevan algo de efectivo por si acaso. En las barras se comprueba la edad, ya que en Haryana no se puede consumir alcohol hasta los 21 años.
 
 El verdadero problema en los grandes conciertos de esta zona es la salida. Miles de personas abren a la vez la aplicación de transporte, las tarifas se disparan y las recogidas en la puerta se atascan. Los vecinos de la ciudad suelen adentrarse a pie por las calles secundarias del Sector 29, o ir directamente al metro, antes de pedir un taxi. La aplicación del metro de Delhi indicaba el horario de los últimos trenes.

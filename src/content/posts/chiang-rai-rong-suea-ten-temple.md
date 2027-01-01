@@ -89,7 +89,7 @@ faq:
     a: Yes, it's commonly visited alongside Wat Rong Khun (White Temple) and Baan Dam Museum (Black House), both within a 15–25 minute drive, forming a popular half-day temple loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -112,7 +112,7 @@ Just outside the main hall, smaller shrines and a large white elephant statue ar
 
 ## When to go
 
-Early morning (soon after opening, generally around 6:30–7am) or late afternoon light gives the best photos and the smallest crowds, since tour buses tend to arrive mid-morning through early afternoon. Chiang Rai's cool season, November through February, brings comfortable temperatures and clearer skies, while March–April can bring haze from regional agricultural burning that dulls visibility. The rainy season (roughly June–October) means fewer tourists but a real chance of afternoon downpours, so a morning visit is safer during those months.
+Early morning (soon after opening) or late afternoon light gives the best photos and the smallest crowds, since tour buses tend to arrive mid-morning through early afternoon. Chiang Rai's cool season, November through February, brings comfortable temperatures and clearer skies, while March–April can bring haze from regional agricultural burning that dulls visibility. The rainy season (roughly June–October) means fewer tourists but a real chance of afternoon downpours, so a morning visit is safer during those months.
 
 ## Nearby & tips
 

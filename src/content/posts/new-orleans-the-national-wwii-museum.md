@@ -62,7 +62,7 @@ quickAnswer: The National WWII Museum sits in New Orleans' Warehouse District at
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -80,7 +80,7 @@ Driving in, there's a paid parking garage on-site, though street parking and nea
 
 Start at the Louisiana Memorial Pavilion for orientation, then move into the Road to Berlin and Road to Tokyo galleries, which split the war into two immersive tracks. The D-Day exhibit in the first pavilion is closed for renovation and is due to reopen in 2027. Don't skip:
 
-- **The submarine experience**, a walk-through re-creation with tight corridors and sonar pings that puts you inside the claustrophobia of undersea warfare
+- **The submarine experience**, a 15-minute interactive re-creation, with showings daily from 11:15am to 4:15pm, that puts you inside the claustrophobia of undersea warfare
 - **Boeing Center's restored aircraft**, six American warplanes hung from the ceiling, among them the B-17E My Gal Sal, a P-51 Mustang and a Corsair
 - **Beyond All Boundaries**, the 4-D theater with rumbling seats and snow that falls from the ceiling during the Battle of the Bulge sequence
 
@@ -100,7 +100,7 @@ Pay for tickets and the 4-D theater add-on together at checkout; it saves a seco
 
 A common mistake: treating this as a one-hour stop between other sights. Locals and repeat visitors know it takes a genuine four to five hours to see the Road to Berlin, Road to Tokyo, and submarine exhibit without rushing.
 
-If you only have half a day, prioritize the Road to Tokyo and submarine walk-through. They're the least like anything you'll see elsewhere in the city. Wear shoes you can stand in for hours; the galleries wind further than the building's footprint suggests from outside.
+If you only have half a day, prioritize the Road to Tokyo and the submarine experience. They're the least like anything you'll see elsewhere in the city. Wear shoes you can stand in for hours; the galleries wind further than the building's footprint suggests from outside.
 
 ## Nearby to pair with your visit
 

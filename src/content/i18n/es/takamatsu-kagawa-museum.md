@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: takamatsu-kagawa-museum
-srcHash: 'ba721065847f'
+srcHash: 'a35e33817dab'
 title: 'Museo de Kagawa: guía de viaje de Takamatsu (4.1★)'
 description: El Museo de Kagawa (Kagawa Museum) se encuentra en Tamamochō, en Takamatsu, junto al parque Tamamo y los fosos de agua de mar del castillo de Takamatsu. Con 4.1★ (805 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo de Kagawa (Kagawa Museum) se encuentra en Tamamochō, en Takamatsu, junto al parque Tamamo (Tamamo Park) y los fosos de agua de mar del castillo de Takamatsu. Es el museo prefectural dedicado a la historia, el arte y la cultura de la región, y se llega cómodamente a pie desde la estación JR de Takamatsu y desde la estación Takamatsu-Chikkō de la línea Kotoden. Abre de martes a domingo de 9am–5pm y cierra los lunes. Los fines de semana hay mucha gente durante toda la jornada, así que, si puede, conviene ir entre martes y viernes.
@@ -54,11 +54,11 @@ No tiene sentido ir en coche. La estación, el puerto, el castillo y el museo fo
 
 ## Cómo elegir el día para evitar las aglomeraciones
 
-El horario es sencillo: de martes a domingo, de 9am–5pm. Los lunes permanece cerrado. Muchos visitantes que reservan el comienzo de la semana para los museos se llevan una sorpresa; si solo dispone del lunes en Takamatsu, dé prioridad al parque del castillo y al puerto.
+El horario es sencillo: de martes a domingo, de 9am–5pm. Los lunes permanece cerrado; si el lunes es festivo, cierra al día siguiente. También cierra en Año Nuevo. Muchos visitantes que reservan el comienzo de la semana para los museos se llevan una sorpresa; si solo dispone del lunes en Takamatsu, dé prioridad al parque del castillo y al puerto.
 
 Conviene evitar los fines de semana. Sábados y domingos hay mucha gente durante todo el horario de 9am–5pm, sin ningún momento tranquilo que aprovechar. Entre martes y viernes las salas se recorren con mucha más comodidad, sobre todo cuando hay una exposición especial de éxito.
 
-La última entrada suele ser antes del cierre de las 5pm. Procure estar dentro a media tarde en lugar de llegar a las 4:30.
+La última entrada es a las 4:30pm. Procure estar dentro a media tarde en lugar de llegar a las 4:30.
 
 ## Normas para recorrer las salas con discreción
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-national-museum-cardiff
-srcHash: 'e68394d37b76'
+srcHash: '7c9f3191a1bc'
 title: 'Museo Nacional de Cardiff: guía de viaje (4.6★)'
 description: El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Con una valoración de 4.6★ (10,810 reseñas), reunimos aquí opiniones de los visitantes, horarios y consejos.
 quickAnswer: 'El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Conviene reservarle entre dos y tres horas: en la planta superior aguardan los cuadros impresionistas y, en la inferior, las salas de historia natural de la Evolución de Gales. Abre de martes a domingo a las 10am y cierra a las 5pm, o a las 4pm en invierno. Cierra los lunes, salvo los festivos oficiales.'
@@ -59,7 +59,7 @@ El aparcamiento en el centro cívico es escaso y el centro de la ciudad, compact
 
 ## Cómo sacar partido a la entrada gratuita
 
-Como la entrada general no cuesta nada, no hace falta verlo todo de una vez. Muchos vecinos de Cardiff se acercan una hora para ver una sola sala y luego se marchan. Usted puede hacer lo mismo: elija una planta, recórrala con calma y vuelva otro día. Algunas exposiciones temporales son de pago, así que consulte en la web oficial la programación y si es necesario reservar.
+Puede reservar por internet una entrada gratuita de un día. Como la entrada general no cuesta nada, no hace falta verlo todo de una vez. Muchos vecinos de Cardiff se acercan una hora para ver una sola sala y luego se marchan. Usted puede hacer lo mismo: elija una planta, recórrala con calma y vuelva otro día. Algunas exposiciones temporales son de pago, así que consulte en la web oficial la programación y si es necesario reservar.
 
 Algunas costumbres prácticas que ayudan:
 

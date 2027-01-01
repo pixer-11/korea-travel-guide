@@ -1,6 +1,6 @@
 ---
 title: "Turf Tavern: Oxford Travel Guide (4.5★)"
-description: Turf Tavern is a pub in central Oxford, at 4 Bath Place, reached by narrow alleys off Holywell Street and New College Lane near the Bridge of Sighs. 4.5★ (7,340 reviews). What visitors say, hours, and tips.
+description: Turf Tavern is a pub in central Oxford, on Bath Place, reached by narrow alleys off Holywell Street and New College Lane near the Bridge of Sighs. 4.5★ (7,340 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Oxford"
 category: "hidden-gem"
@@ -61,10 +61,10 @@ place:
 tags:
   - "oxford"
   - "old quarter"
-quickAnswer: "Turf Tavern is a pub in central Oxford, at 4 Bath Place, reached by narrow alleys off Holywell Street and New College Lane near the Bridge of Sighs. It has served real ales and classic bar meals since 1831 and has a beer garden below the old city wall. It's quietest on weekdays from 11am–2pm and after 10pm. Avoid weekends between 1pm and 9pm, when it's at its busiest."
+quickAnswer: Turf Tavern is a pub in central Oxford, on Bath Place, reached by narrow alleys off Holywell Street and New College Lane near the Bridge of Sighs. It serves real ales and classic bar meals and has a beer garden below the old city wall. It's quietest on weekdays from 11am–2pm and after 10pm. Avoid weekends between 1pm and 9pm, when it's at its busiest.
 faq:
   - q: How do I find the Turf Tavern in Oxford?
-    a: Walk down one of its two lanes. St Helen's Passage starts on New College Lane, right by the Bridge of Sighs (Hertford Bridge). Bath Place starts on Holywell Street. The address is 4 Bath Place, OX1 3SU. You can't drive to the door.
+    a: Walk down one of its two lanes. St Helen's Passage starts on New College Lane, right by the Bridge of Sighs (Hertford Bridge). Bath Place starts on Holywell Street. The postcode is OX1 3SU. You can't drive to the door.
   - q: When is the quietest time to visit the Turf Tavern?
     a: On weekdays it's quietest from 11am to 2pm and from 10pm to 11pm. On weekends the quiet windows are 11am to 12pm and 10pm to 11pm. Avoid weekends between 1pm and 9pm, which are the busiest hours.
   - q: What are the Turf Tavern's opening hours?
@@ -75,6 +75,7 @@ faq:
     a: The Bridge of Sighs is at the end of St Helen's Passage. The Bodleian Library, Radcliffe Camera, Sheldonian Theatre, New College and Holywell Music Room are all within a few minutes' walk.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Two alleys and a low door
@@ -83,7 +84,7 @@ You can't see the Turf Tavern from any main street. You reach it on foot, either
 
 St Helen's Passage starts on New College Lane, almost under Hertford Bridge, the stone footbridge everyone calls the Bridge of Sighs. Bath Place starts on Holywell Street. Use one lane on the way in and the other on the way out.
 
-Mind your head at the door. Inside, the rooms are small, the ceilings are low and the beams are lower still. The building is older than the pub licence. The Turf has been serving drink since 1831, but its walls feel older than that, and the dark interior suits it.
+Mind your head at the door. Inside, the rooms are small, the ceilings are low and the beams are lower still. It was once called the Spotted Cow, and the dark interior still suits an old tavern.
 
 ## A beer garden under the medieval wall
 

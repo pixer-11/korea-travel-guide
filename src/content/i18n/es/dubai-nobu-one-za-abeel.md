@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: dubai-nobu-one-za-abeel
-srcHash: '51a6988e2c0d'
+srcHash: 'dc5885a032f7'
 title: Nobu (One Za'abeel) en Dubái
 description: La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za'abeel, a unos 100 metros sobre el suelo.
-quickAnswer: 'La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za''abeel, a unos 100 metros sobre el suelo. Inaugurado el 17 de enero de 2026, ofrece el repertorio japonés-peruano habitual de la marca (bacalao negro con miso, hamachi con jalapeño) con un telón de fondo del skyline de Dubái a través de ventanales de altura completa. Reserva con mucha antelación: al ser una de las mesas más difíciles de conseguir en la ciudad ahora mismo, no es un lugar para presentarse sin reserva.'
+quickAnswer: La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za'abeel, a unos 100 metros sobre el suelo. Inaugurado el 17 de enero de 2026, ofrece el repertorio japonés-peruano habitual de la marca (bacalao negro con miso, hamachi con jalapeño) con un telón de fondo del skyline de Dubái a través de ventanales de altura completa. Reserva con antelación, empezando por las noches de fin de semana y las mesas del atardecer.
 faq:
   - q: ¿Cómo llego a Nobu en One Za'abeel?
-    a: Toma el metro de la Línea Roja (Red Line) hasta la estación World Trade Centre y luego un taxi corto o un rideshare hasta One Za'abeel, ya que The Link queda apartado de la calle. Llega entre 15 y 20 minutos antes para tener tiempo suficiente para el check-in en el lobby y el acceso en ascensor hasta The Link.
+    a: Toma el metro de la Línea Roja (Red Line) hasta la estación World Trade Centre desde donde se puede ir a pie hasta One Za'abeel. Cuando aprieta el calor, un taxi es más cómodo. Llega entre 15 y 20 minutos antes para tener tiempo suficiente para el check-in en el lobby y el acceso en ascensor hasta The Link.
   - q: ¿Necesito reserva?
-    a: 'Sí: es una de las mesas más solicitadas de Dubái desde su apertura en enero de 2026. Reserva con la mayor antelación posible, especialmente para las noches de jueves a sábado y los horarios de atardecer.'
+    a: Es lo más seguro, y el restaurante acepta reservas en su web. Reserva con la mayor antelación posible, especialmente para las noches de jueves a sábado y los horarios de atardecer.
   - q: ¿Qué debería pedir?
     a: 'Empieza con los dos platos emblemáticos de Nobu: el bacalao negro con miso y el hamachi con jalapeño. Además, encontrarás la mezcla habitual japonesa-peruana de la marca, con tiraditos, platos a la parrilla robata y sushi.'
   - q: ¿Cuál es el mejor momento para ir por las vistas?
@@ -26,7 +26,7 @@ Desde la planta 24 se disfruta de vistas de suelo a techo sobre los skylines de 
 
 ## Cómo llegar
 
-One Za'abeel se encuentra en el distrito de Za'abeel, cerca del corredor Downtown/DIFC y a poca distancia de la zona del World Trade Centre. La parada de metro de Dubái más cercana es World Trade Centre Station, en la Línea Roja (Red Line); desde ahí es un breve trayecto en taxi o rideshare, ya que The Link queda bastante retirado de la calle y no se llega directamente a pie.
+One Za'abeel se encuentra en el distrito de Za'abeel, cerca del corredor Downtown/DIFC y a poca distancia de la zona del World Trade Centre. La parada de metro de Dubái más cercana es World Trade Centre Station, en la Línea Roja (Red Line); desde ahí se puede ir a pie hasta las torres.
 
 Los taxis y las apps de transporte son la opción más sencilla para la mayoría de los visitantes, sobre todo de noche, cuando la torre está iluminada y vale la pena verla desde la carretera. Dada la altura del local y los procedimientos de seguridad y recepción habituales en torres de este tipo, conviene calcular tiempo extra: llegar entre 15 y 20 minutos antes de la reserva es una buena idea para no tener que apresurarse en el check-in del lobby y en los ascensores.
 
@@ -38,7 +38,7 @@ Más allá de estos dos pilares, encontrarás el formato japonés-peruano más a
 
 ## Cuándo ir
 
-La cena al atardecer es el atractivo evidente dado la altura y las paredes de cristal: llegar en la última hora de luz diurna permite ver la transición de la neblina del día al skyline iluminado de noche. En pleno invierno el sol se pone antes de que empiece la cena a las 18:00, así que, para verlo con luz de día, ve al Bar & Lounge a las 17:00 o a almorzar de viernes a domingo. Los meses más frescos de Dubái, aproximadamente de noviembre a marzo, son en general la época más agradable para visitar la ciudad, y es probable que este período coincida con una demanda alta y sostenida tras la apertura de enero de 2026, así que las noches de fin de semana deberían reservarse con especial antelación.
+La cena al atardecer es el atractivo evidente dado la altura y las paredes de cristal: llegar en la última hora de luz diurna permite ver la transición de la neblina del día al skyline iluminado de noche. En pleno invierno el sol se pone antes de que empiece la cena a las 18:00, así que, para verlo con luz de día, ve al Bar & Lounge a las 17:00 o a almorzar de viernes a domingo. Los meses más frescos de Dubái, aproximadamente de noviembre a marzo, son en general la época más agradable para visitar la ciudad, y también la temporada alta, así que las noches de fin de semana deberían reservarse con especial antelación.
 
 Las cenas entre semana, si hay disponibilidad, suelen ser algo más fáciles de reservar que las noches de jueves a sábado, que funcionan como el fin de semana de facto de la ciudad. Nobu no abre los lunes.
 
@@ -46,4 +46,4 @@ Las cenas entre semana, si hay disponibilidad, suelen ser algo más fáciles de 
 
 Las demás instalaciones de One Za'abeel —incluyendo otras opciones gastronómicas y los elementos de observación pública de The Link— facilitan combinar una cena en Nobu con una visita más amplia a la torre en lugar de un desplazamiento con un único propósito. El conjunto de Downtown Dubai, incluidos Dubai Mall y la zona del Burj Khalifa, está a un corto trayecto en taxi, por lo que muchos visitantes combinan una tarde allí con una reserva para cenar aquí por la noche.
 
-Como este local abrió hace poco y se describe como una de las mesas más solicitadas de la ciudad, conviene reservar con toda la antelación que permita el sistema de reservas, y vale la pena confirmar directamente con el restaurante los horarios de apertura vigentes, el código de vestimenta y la política de reservas antes de finalizar los planes, ya que son detalles que suelen cambiar en los primeros meses de funcionamiento de un local.
+Conviene reservar con toda la antelación que permita el sistema de reservas, y vale la pena confirmar directamente con el restaurante los horarios de apertura vigentes, el código de vestimenta y la política de reservas antes de finalizar los planes, ya que son detalles que suelen cambiar en los primeros meses de funcionamiento de un local.

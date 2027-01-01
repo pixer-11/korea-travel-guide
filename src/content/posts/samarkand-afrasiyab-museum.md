@@ -72,13 +72,13 @@ faq:
     a: Bibi-Khanym Mosque and Shah-i-Zinda necropolis are both a short drive away, and the Afrasiyab mound itself is right behind the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 You come here for one wall. The rest of the museum is prelude.
 
-That wall is a fragment of 7th-8th century palace fresco, unearthed from the Afrasiyab mound just outside the museum's doors. It shows Sogdian envoys, a Chinese princess on a boat, elephants, camels, a snapshot of Samarkand as a Silk Road crossroads centuries before the Registan existed.
+That wall is a fragment of 7th-8th century palace fresco, unearthed from the Afrasiyab mound just outside the museum's doors. It shows Sogdian envoys, the Chinese empress on a boat, elephants, camels, a snapshot of Samarkand as a Silk Road crossroads centuries before the Registan existed.
 
 Everything else in the two-story building (coins, ossuaries, ceramics, excavated tools) is context for that single room.
 

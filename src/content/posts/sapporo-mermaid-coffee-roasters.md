@@ -72,7 +72,7 @@ tags:
 quickAnswer: Mermaid Coffee Roasters is a small-batch specialty roaster and cafe in Sapporo's Susukino/Minami 3 district, a few minutes' walk from Susukino Station on the Namboku Line. Go for a slow pour-over or espresso, and expect a short wait given its cult following (4.8 stars, 1,500+ reviews). Budget 30–45 minutes, and go on a weekday morning to avoid the busiest afternoon crowds.
 faq:
   - q: What's the nearest station to Mermaid Coffee Roasters?
-    a: From Susukino Station on the Namboku Line, it is a short walk north-east into the Minami 3-jo Nishi grid. Odori Station is a slightly longer walk (10–12 minutes) if you're coming from Odori Park.
+    a: From Susukino Station on the Namboku Line, it is a short walk north-east into the Minami 3-jo Nishi grid. Odori Station is a little closer, about six minutes' walk, and handy if you're coming from Odori Park.
   - q: How long should I plan to spend there?
     a: 30–45 minutes is typical for a pour-over or espresso and a bit of downtime; it's more of a sit-and-sip stop than a quick grab-and-go.
   - q: Is it busy, and when's the best time to visit?
@@ -83,7 +83,7 @@ faq:
     a: It's a short walk from Susukino's Ramen Yokocho alley, Odori Park, and the Sapporo TV Tower, making it easy to fold into a half-day downtown loop.
 aiGenerated: true
 galleryAddedOn: '2026-11-01'
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -94,7 +94,7 @@ If you care about where your cup comes from, or you just want to see what a genu
 
 ## Getting there
 
-The address is 1-chōme-12-7 Minami 3 Jōnishi, Chuo Ward, Sapporo, right in the Minami 3/Susukino grid, one of central Sapporo's densest dining and nightlife pockets. The easiest approach is the Namboku Line to Susukino Station, then a short walk north-east through the Minami 3-jo Nishi blocks; the area is also walkable from Odori Station (about 10–12 minutes) if you're coming from the Odori Park side of downtown.
+The address is 1-chōme-12-7 Minami 3 Jōnishi, Chuo Ward, Sapporo, right in the Minami 3/Susukino grid, one of central Sapporo's densest dining and nightlife pockets. The easiest approach is the Namboku Line to Susukino Station, then a short walk north-east through the Minami 3-jo Nishi blocks; Odori Station is a little closer still, about six minutes on foot, if you're coming from the Odori Park side of downtown.
 
 Because the neighborhood is a grid of small numbered blocks, it's worth pulling up the exact address on a map app before you set out rather than relying on street signage alone. Many storefronts here are unmarked from the street level, cafe-scene style. If you're staying near Sapporo Station, the whole trip by subway plus walking runs about 15–20 minutes door to door.
 

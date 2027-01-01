@@ -1,73 +1,61 @@
 ---
 lang: es
 slug: jordan-spicy-salt-hk
-srcHash: '28f94f19fa9c'
+srcHash: 'f8f6d151d478'
 title: 'Spicy Salt HK: Dónde comer en Jordan'
-description: Spicy Salt HK es un local nocturno y sin pretensiones en Yau Ma Tei/Jordan, especializado en platos fritos estilo sal y pimienta y cerveza fría, abierto de 4pm a 4am (5am los fines de semana).
-quickAnswer: Spicy Salt HK es un local nocturno y sin pretensiones en Yau Ma Tei/Jordan, especializado en platos fritos estilo sal y pimienta y cerveza fría, abierto de 4pm a 4am (5am los fines de semana). Está tranquilo y con espacio de sobra de 4pm a 7pm los fines de semana. Ve en ese horario para evitar la multitud de 7pm a 11pm. Lo normal es pagar en efectivo o con una app local de pago móvil; no esperes traducciones al inglés de todos los platos del menú, así que señala y pregunta.
+description: Spicy Salt HK es un restaurante y bar de cocina nepalí e internacional en Wai Ching Street, en Jordan, abierto de 16:00 a 4:00, y hasta las 5:00 los viernes y sábados.
+quickAnswer: Spicy Salt HK es un restaurante y bar de cocina nepalí e internacional en el 31 de Wai Ching Street, en Jordan, abierto de 16:00 a 4:00 (hasta las 5:00 los viernes y sábados). Prueba los momos, la choila y el sukuti, con un cóctel si te apetece. Los fines de semana, la previsión es tranquila de 16:00 a 19:00 y de más gente entre las 19:00 y las 23:00. La estación de MTR más cercana es Austin, a unos tres minutos a pie.
 faq:
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
-    a: Las tardes de fin de semana entre las 4pm y las 7pm son la franja más tranquila. Las noches de fin de semana de 7pm a 11pm son las más concurridas. Trata de evitar llegar en ese horario.
+    a: Las tardes de fin de semana entre las 16:00 y las 19:00 son el momento más tranquilo. Las noches de fin de semana, de 19:00 a 23:00, son las más concurridas, así que procura no llegar entonces.
   - q: ¿Cómo llego a Spicy Salt HK?
-    a: Está en 31 Wai Ching St, en Yau Ma Tei, a poca distancia a pie de la estación de metro Jordan (MTR, línea Tsuen Wan), Salida A.
+    a: 'Está en el 31 de Wai Ching Street. La estación de MTR más cercana es Austin, de la línea Tuen Ma: desde la salida A son unos tres minutos a pie. Desde la estación Jordan, de la línea Tsuen Wan, sal por la salida A y calcula unos seis minutos.'
   - q: ¿Qué debería pedir?
-    a: El calamar sal y pimienta, la chuleta de cerdo frita con hueso, y el cartílago o las alitas de pollo son los platos estrella de la casa, junto con verduras salteadas y cerveza fría.
+    a: Empieza por los momos, las empanadillas nepalíes. La choila es carne asada con especias y el sukuti es carne seca, que acompaña bien una copa. La carta incluye también platos internacionales.
   - q: ¿Hasta qué hora está abierto?
-    a: 'De 4pm a 4am de domingo a jueves, y de 4pm a 5am los viernes y sábados: un horario verdaderamente trasnochado.'
-  - q: ¿Es un sitio turístico o un lugar de locales?
-    a: Es un local poco conocido incluso dentro de Jordan, que atrae a un público mayormente local y trasnochador en lugar de grupos turísticos.
+    a: Abre todos los días a las 16:00 y cierra a las 4:00 de domingo a jueves, y a las 5:00 los viernes y sábados.
+  - q: ¿Es un restaurante o un bar?
+    a: Es un restaurante con bar, así que sirve tanto para cenar como para tomar una copa tarde con un plato para compartir.
 ---
 
 ## Por qué ir
 
-A Jordan no le faltan dai pai dong con energía propia, pero Spicy Salt HK se gana su nombre a pulso. Es un local pequeño, muy iluminado, construido alrededor de una sola idea: cosas fritas a fuego fuerte, bien saladas, y comidas rápido con cerveza.
+Spicy Salt HK es un restaurante con bar en Wai Ching Street, entre Jordan y Yau Ma Tei, con cocina nepalí e internacional. Abre a media tarde y no cierra hasta las 4:00, o las 5:00 los viernes y sábados. Sirve para cenar y también para comer algo cuando casi todas las demás cocinas ya han cerrado.
 
-Aquí se viene con hambre después de medianoche, no para una cena tranquila. El menú apuesta por platos con mucha pimienta y costra de sal —piensa en calamar frito, cartílago de pollo, chuletas de cerdo— el tipo de comida pensada para aguantar una noche larga.
+El nombre no dice mucho de la comida. El restaurante la describe como cocina nepalí auténtica e internacional con un toque moderno, y la acompaña con cócteles.
+
+En Jordan viven muchas personas de origen nepalí, indio y pakistaní, y en las calles del lado oeste del barrio hay bastantes restaurantes del sur de Asia. Spicy Salt es uno de ellos.
 
 ## Cómo llegar
 
-El restaurante está en 31 Wai Ching St, en Yau Ma Tei, justo al norte de la parada de metro Jordan de la línea Tsuen Wan. Desde la Salida A, es una caminata corta pasando los puestos de fruta y las ferreterías que le dan carácter a este tramo.
+Está en el 31 de Wai Ching Street, una calle paralela a Canton Road. La estación de MTR más cercana es Austin, de la línea Tuen Ma, a unos tres minutos a pie desde la salida A.
 
-La calle Wai Ching en sí es estrecha y discreta —sin espectáculo de neones, solo fachadas de tiendas y algún que otro carrito. Está lo bastante cerca de la zona del mercado nocturno de Jordan como para convertirlo en parte de un paseo más largo en lugar de una parada única.
+Si vienes por la línea Tsuen Wan, sal de la estación Jordan por la salida A y camina hacia el oeste por Jordan Road. Se tarda unos seis minutos.
 
 ## Qué comer
 
-El nombre ya lo dice: todo estilo sal y pimienta, frito al momento, servido en platos de metal que aún crepitan del calor.
+Estos son tres platos nepalíes que buscar:
 
-Espera un menú construido en torno a:
+- **Momos**: empanadillas rellenas, la forma más fácil de empezar si no conoces esta cocina.
+- **Choila**: carne asada y aliñada con especias, un plato de los newar del valle de Katmandú.
+- **Sukuti**: carne seca que se come como aperitivo o entrante.
 
-- Calamar o gambas sal y pimienta
-- Chuleta de cerdo frita, con hueso, muy pimentada
-- Cartílago o alitas de pollo, el clásico acompañante nocturno de cerveza
-- Verduras salteadas para cortar la grasa
-- Cerveza local fría, servida en vasos pequeños con hielo
-
-Las porciones están pensadas para compartir en la mesa, no para comer en solitario. Pide dos o tres platos por cada dos personas y suma más conforme avance la noche.
+También hay platos internacionales y cócteles. Para dos personas, empieza con dos o tres platos para compartir y pide más sobre la marcha.
 
 ## Cuándo ir
 
-Esta cocina funciona de 4pm a 4am la mayoría de las noches, y hasta las 5am los viernes y sábados: un horario genuinamente trasnochado, pensado para trabajadores de turno nocturno, gente que sale de fiesta y cualquiera que tenga hambre después de que el MTR deje de circular.
+Abre todos los días a las 16:00. Cierra a las 4:00 de domingo a jueves y a las 5:00 los viernes y sábados.
 
-Las noches de fin de semana se llenan rápido. La franja tranquila es de 4pm a 7pm los fines de semana, y de 7pm a 11pm es el pico que conviene evitar si quieres mesa sin espera.
-
-Si buscas una comida más relajada, con espacio para escuchar realmente lo que se dice en tu mesa, apunta a esa franja temprana de fin de semana, justo después de la apertura.
+Los fines de semana, la previsión es tranquila de 16:00 a 19:00. De 19:00 a 23:00 se llena, así que ve pronto si quieres cenar con calma.
 
 ## El barrio alrededor
 
-Yau Ma Tei y Jordan se difuminan entre sí en esta zona, y ambos recompensan un paseo lento. El Mercado de Jade y el mercado nocturno de Temple Street están lo bastante cerca como para incluirlos en la misma salida nocturna.
+Canton Road corre justo al lado, y en este tramo hay una tienda de jade tras otra. Temple Street, con su mercado nocturno, queda a un corto paseo hacia el este.
 
-Este tramo sigue siendo, en su mayoría, de vecinos haciendo recados y cenando, no una vía turística —Spicy Salt HK se mantiene cómodamente bajo el radar incluso para los estándares de Jordan, sin una fila serpenteando por la cuadra.
+Es un plan sencillo para una noche: recorre los puestos de Temple Street y luego acércate a pie a cenar o a tomar algo tarde.
 
-Eso es parte del atractivo. Comes donde come el barrio, a las horas en las que el barrio realmente come.
+## Antes de ir
 
-## Cómo visitarlo como un local
-
-Evita, si puedes, el bloque de hora punta de la tarde-noche. De 7pm a 11pm los fines de semana es cuando se llena. Las tardes de fin de semana, de 4pm a 7pm, son notablemente más tranquilas.
-
-- **Pago**: lo más seguro es llevar efectivo a mano; algunas cocinas pequeñas de Yau Ma Tei aún no se han pasado del todo a tarjeta o pago móvil, así que no confíes solo en Apple Pay.
-- **Pedir**: señala lo que te apetezca si el menú no está traducido. Los platos sal y pimienta suelen estar identificados con la claridad suficiente para reconocerlos por el estilo de fritura.
-- **Asientos**: en sitios así no hay sistema formal de reservas; llegas y esperas si está lleno, igual que todos los demás.
-- **Etiqueta**: compartir platos es la norma. Pide unos cuantos platos para la mesa en lugar de uno por persona.
-- **Error típico de turista**: presentarse justo a la hora de la cena (7–9pm) esperando una comida tranquila. Este lugar funciona mejor justo después de abrir o bien entrada la noche, más cerca de la 1 o las 2am.
-
-Ve con hambre, ve tarde, y trae ganas de pimienta.
+- **Grupos**: si vas en grupo una noche de fin de semana, llama al +852 5590 9583 y pregunta si hay mesa.
+- **Pago**: lleva algo de efectivo por si no aceptan tu tarjeta.
+- **La vuelta**: el MTR no suele funcionar hasta la hora de cierre, así que cuenta con un taxi o un autobús nocturno si te quedas hasta tarde.

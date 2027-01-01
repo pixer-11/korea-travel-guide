@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: oxford-turf-tavern
-srcHash: '5b958896f6a1'
+srcHash: 'b4bb58675894'
 title: 'Turf Tavern: guía de viaje de Oxford (4.5★)'
-description: En pleno centro de Oxford, en el 4 Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Con 4.5★ (7,340 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En pleno centro de Oxford, en el 4 Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Desde 1831 sirve cerveza tradicional de barril y los platos clásicos de taberna, y su jardín se extiende al pie de la antigua muralla de la ciudad. Los momentos más tranquilos son los días laborables de 11am–2pm y a partir de las 10pm. Conviene evitar los fines de semana entre la 1pm y las 9pm, cuando registra la mayor afluencia.
+description: En pleno centro de Oxford, en Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Con 4.5★ (7,340 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: En pleno centro de Oxford, en Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Sirve cerveza tradicional de barril y los platos clásicos de taberna, y su jardín se extiende al pie de la antigua muralla de la ciudad. Los momentos más tranquilos son los días laborables de 11am–2pm y a partir de las 10pm. Conviene evitar los fines de semana entre la 1pm y las 9pm, cuando registra la mayor afluencia.
 faq:
   - q: ¿Cómo se llega al Turf Tavern de Oxford?
-    a: A pie, por cualquiera de sus dos callejones. St Helen's Passage arranca en New College Lane, justo al lado del Puente de los Suspiros (Hertford Bridge), mientras que Bath Place nace en Holywell Street. La dirección es 4 Bath Place, OX1 3SU. No es posible llegar en coche hasta la puerta.
+    a: A pie, por cualquiera de sus dos callejones. St Helen's Passage arranca en New College Lane, justo al lado del Puente de los Suspiros (Hertford Bridge), mientras que Bath Place nace en Holywell Street. El código postal es OX1 3SU. No es posible llegar en coche hasta la puerta.
   - q: ¿Cuál es el momento más tranquilo para visitar el Turf Tavern?
     a: Entre semana, la calma reina de 11am a 2pm y de 10pm a 11pm. Los fines de semana, las franjas tranquilas se reducen a de 11am a 12pm y de 10pm a 11pm. Las horas de mayor afluencia son las de los fines de semana entre la 1pm y las 9pm, así que es mejor evitarlas.
   - q: ¿Qué horario tiene el Turf Tavern?
@@ -24,7 +24,7 @@ Desde ninguna calle principal se divisa el Turf Tavern. Solo se llega caminando,
 
 St Helen's Passage arranca en New College Lane, casi debajo de Hertford Bridge, la pasarela de piedra que todo el mundo conoce como el Puente de los Suspiros. Bath Place, por su parte, nace en Holywell Street. Lo ideal es entrar por uno y salir por el otro.
 
-Cuidado con la cabeza al cruzar la puerta. Dentro, las salas son pequeñas, los techos bajos y las vigas, más bajas todavía. El edificio es anterior a la licencia de taberna: aunque en el Turf se sirve bebida desde 1831, sus muros parecen aún más antiguos, y la penumbra del interior le sienta de maravilla.
+Cuidado con la cabeza al cruzar la puerta. Dentro, las salas son pequeñas, los techos bajos y las vigas, más bajas todavía. Antes se llamaba Spotted Cow, y la penumbra del interior sigue sentándole de maravilla a una vieja taberna.
 
 ## Un jardín al pie de la muralla medieval
 
