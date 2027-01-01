@@ -4,20 +4,20 @@ country: Canada
 days: 3
 title: '3-day Toronto itinerary: CN Tower, museums and island views'
 description: A 3-day Toronto itinerary moving from the CN Tower and St. Lawrence Market to Casa Loma and the Royal Ontario Museum, then out to North York's gardens and an island skyline view.
-quickAnswer: 'This is a 3-day Toronto itinerary: a downtown day around the CN Tower and the Distillery District, a museum-and-castle day that ends at a temple in Etobicoke, and a North York day that moves from gardens to a miniature world and finishes with a skyline view from the Toronto Islands.'
+quickAnswer: 'This is a 3-day Toronto itinerary: a downtown day around the CN Tower and the Distillery District, a day that starts at a temple in Etobicoke and goes on to Casa Loma and the Royal Ontario Museum, and a day that moves from the gardens of North York to a miniature world downtown and finishes with a skyline view from the Toronto Islands.'
 pubDate: '2027-01-01T07:56:16.596Z'
-stopsHash: 8ffb5d5efaa56dc20915c7c39ad0a704e7863377
+stopsHash: 2030aea3904265e8a6c48f5a2e24f8379d9edee0
 faq:
   - q: How should I pace these three days?
-    a: Each day is built around a morning anchor activity with dwell times long enough to linger, and afternoons and evenings that follow on naturally rather than packing in rushed extra sights. Some days run fuller than others, so treat the morning stop as the fixed point and let the rest of the day flow from there.
+    a: Each day is built around a morning anchor activity with dwell times long enough to linger, and afternoons and evenings that follow on naturally rather than packing in rushed extra sights. Some days run fuller than others, so treat the morning stop as the fixed point and let the rest of the day flow from there. St. Lawrence Market and the Royal Ontario Museum both take Mondays off, so keep days one and two clear of a Monday.
   - q: How do I get between stops each day?
-    a: Most stops within a day sit close enough to walk, but a few, like the crossing to Casa Loma or out to the BAPS Shri Swaminarayan Mandir in Etobicoke, are beyond walking distance and call for transit. On day three, reaching the Toronto Skyline Viewpoint means taking a ferry from the mainland.
+    a: Day one is close enough to walk from start to finish. On day two, the BAPS Shri Swaminarayan Mandir in Etobicoke is a long way from Casa Loma and calls for transit, and the hop from there to the Royal Ontario Museum is easier by transit too. On day three you need transit from Edwards Gardens to downtown, and a ferry from the downtown dock to reach the Toronto Skyline Viewpoint.
   - q: What's the best time of day to visit the busiest stops?
     a: Places like the CN Tower, Casa Loma and Edwards Gardens all have a calmest stretch on weekday mornings, so arriving close to when each one is least busy helps you avoid the heavier weekend and midday crowds.
   - q: Should I book anything ahead of time?
     a: A timed ticket is worth arranging for the CN Tower, and a reservation helps at 360 The Restaurant given its revolving seating. For the Toronto Skyline Viewpoint, check the seasonal ferry schedule before heading out.
   - q: What should I keep in mind for the Etobicoke temple visit?
-    a: At the BAPS Shri Swaminarayan Mandir, cover your shoulders and knees and expect to remove your shoes, and aim for a morning visit to avoid the inner sanctum's midday closure and the weekend afternoon crowds.
+    a: At the BAPS Shri Swaminarayan Mandir, cover your shoulders and knees and expect to remove your shoes. It comes first on day two because the inner sanctum shuts for a while in mid-morning and again for a long midday break, so be there when the grounds open.
 itinerary:
   - label: Tower views to old town lanes
     intro: The day starts high above the city at the CN Tower, then stays up top for a revolving-room lunch before coming back to street level. From there it's on to the historic stalls of St. Lawrence Market and a finish among the brick lanes of the Distillery District.
@@ -52,29 +52,29 @@ itinerary:
         dwellMin: 135
         walkToNext: null
     rainSwapSlug: null
-  - label: Museum halls to a hilltop castle
-    intro: A big morning at the Royal Ontario Museum gives way to an afternoon exploring the turrets and tunnels of Casa Loma. The day wraps up across town at the BAPS Shri Swaminarayan Mandir in Etobicoke, a calm, detailed close to the day.
+  - label: A temple morning, a hilltop castle and museum halls
+    intro: The day begins in Etobicoke at the BAPS Shri Swaminarayan Mandir, whose carved halls are at their calmest early on. From there it crosses the city to the turrets and tunnels of Casa Loma, and the afternoon ends in the galleries of the Royal Ontario Museum.
     stops:
-      - slug: toronto-royal-ontario-museum
+      - slug: toronto-baps-shri-swaminarayan-mandir-toronto
         slot: morning
-        why: The Royal Ontario Museum's natural history and world culture collections are large enough to fill a morning, and arriving early keeps ahead of the weekend crowds.
-        dwellMin: 210
-        walkToNext:
-          km: 2.1
-          minutes: null
-          transit: true
-      - slug: toronto-casa-loma
-        slot: afternoon
-        why: Casa Loma's rooms, towers, tunnel and stables take a few hours to cover properly, making it a natural afternoon follow-on to a museum morning.
-        dwellMin: 150
+        why: Starting at the BAPS Shri Swaminarayan Mandir means seeing its carved halls and inner sanctum before visits pause in mid-morning, and ahead of the families who come at weekends.
+        dwellMin: 75
         walkToNext:
           km: 24.3
           minutes: null
           transit: true
-      - slug: toronto-baps-shri-swaminarayan-mandir-toronto
-        slot: evening
-        why: The carved halls of the BAPS Shri Swaminarayan Mandir make for a striking evening stop in Etobicoke, a change of pace and place from the morning's museum and castle.
-        dwellMin: 75
+      - slug: toronto-casa-loma
+        slot: morning
+        why: Casa Loma's rooms, towers, tunnel and stables take a few hours to cover properly, and it's the natural next stop on the way back from the temple towards downtown.
+        dwellMin: 150
+        walkToNext:
+          km: 2.1
+          minutes: null
+          transit: true
+      - slug: toronto-royal-ontario-museum
+        slot: afternoon
+        why: The Royal Ontario Museum's natural history and world culture collections are more than enough for the rest of the afternoon, so start with the halls you most want to see.
+        dwellMin: 210
         walkToNext: null
     rainSwapSlug: null
   - label: Gardens, tiny worlds and a skyline

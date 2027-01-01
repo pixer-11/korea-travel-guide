@@ -65,7 +65,7 @@ faq:
   - q: How do I get to Okinawa World without a car?
     a: Take Ryukyu Bus route 54 or 83 from Naha Bus Terminal. Route 83 also serves Naha Airport. There's no monorail or train service to Nanjo.
   - q: How long should I plan to spend there?
-    a: Around 2.5 to 3.5 hours covers the Gyokusendo Cave walk (30–45 minutes), the Ryukyu Kingdom Village crafts area, and one Eisa drum show; add time for shopping or snacks.
+    a: Around 2.5 to 3.5 hours covers the Gyokusendo Cave walk (30–45 minutes), the crafts area of the Ryukyu Kingdom Castle Town, and one Eisa drum show; add time for shopping or snacks.
   - q: What's the best time of day or season to visit?
     a: Weekday mornings right after opening avoid the tour-bus crowds. The park opens daily from 9am to 5:30pm, with last admission at 4pm. The cave stays cool year-round, making it a good option during Okinawa's humid summers or rainy season (roughly May–June); winter is milder and less crowded overall.
   - q: Is the cave walk difficult or family-friendly?
@@ -73,7 +73,7 @@ faq:
   - q: What else is nearby worth combining with the visit?
     a: Cape Chinen and the UNESCO-listed Sefa-utaki sacred site are both a short drive away in Nanjo, making a good coastal itinerary if you're renting a car.
 aiGenerated: true
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Okinawa World is worth the detour
@@ -90,7 +90,7 @@ If you don't want to drive, Ryukyu Bus runs routes 54 and 83 from Naha Bus Termi
 
 The centerpiece is Gyokusendo Cave, one of Okinawa's largest limestone caves, with more than a million formations along its 5,000 meters. Visitors follow an 890-meter lit walking route. The path is paved but can be slick with dripping water and slightly humid air year-round, so wear shoes with grip rather than sandals. Give the cave itself 30–45 minutes.
 
-Above ground, the Ryukyu Kingdom Village recreates a traditional Okinawan hamlet using relocated 100-plus-year-old red-tile houses, where you can watch and try crafts like beni-imo (purple sweet potato) sweets-making, bingata dyeing, glass-blowing, and shisa (lion statue) painting, all good low-pressure souvenir-making rather than passive viewing. The glassmaking workshop normally closes on Tuesdays, and registration runs from 9am to 3pm or until places fill. Groups of 15 or more must book craft experiences at least two weeks ahead. There's also a habu snake museum-park (the habu is Okinawa's native pit viper), and an Eisa drum performance staged at set times daily in an open-air theater. Eisa is Okinawa's ancestral drum-and-dance tradition, normally tied to the Obon festival season but performed here year-round as a cultural show. Check the show schedule at the entrance so you can time your cave walk around it.
+Above ground, the Ryukyu Kingdom Castle Town recreates a traditional Okinawan hamlet using relocated 100-plus-year-old red-tile houses, where you can watch and try crafts like beni-imo (purple sweet potato) sweets-making, bingata dyeing, glass-blowing, and shisa (lion statue) painting, all good low-pressure souvenir-making rather than passive viewing. The glassmaking workshop normally closes on Tuesdays, and registration runs from 9am to 3pm or until places fill. Groups of 15 or more must book craft experiences at least two weeks ahead. There's also a habu snake museum-park (the habu is Okinawa's native pit viper), and an Eisa drum performance staged at set times daily in an open-air theater. Eisa is Okinawa's ancestral drum-and-dance tradition, normally tied to the Obon festival season but performed here year-round as a cultural show. Check the show schedule at the entrance so you can time your cave walk around it.
 
 Budget 2.5 to 3.5 hours for a relaxed visit covering the cave, village, and one Eisa show; add extra time if you're picking up snacks like the on-site beni-imo tarts or trying the habu-infused awamori (Okinawan rice spirit) sold in the shop.
 

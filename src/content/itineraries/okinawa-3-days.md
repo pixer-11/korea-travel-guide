@@ -9,11 +9,11 @@ pubDate: '2027-01-01T07:55:37.301Z'
 stopsHash: 48079e69abad2ae15d88b294ac76c3060faf81e4
 faq:
   - q: How should I get around for this itinerary?
-    a: Several stops are beyond walking distance from each other, especially on day two and day three, so plan on transit or a rental car between areas like Itoman, Nanjo, Naha, Kunigami District and Nakagami District.
+    a: Several stops are beyond walking distance from each other, especially on day two and day three, so a rental car makes the plan much easier. It matters most on day three, because the Southeast Botanical Gardens sit inland, away from the coastal bus routes.
   - q: Which day has the most walking between close-together stops?
     a: Day one stays closest together within Naha for its first stops, with a short walk from the market to the bookstore, before the day's later stops require transit.
   - q: What's the best time of day to visit the busier stops?
-    a: Early morning windows are quietest at the market, the mausoleum and the peace memorial museum, while the botanical garden is quietest on weekend mornings.
+    a: Early morning windows are quietest at the market, the mausoleum and the peace memorial museum, while the botanical garden is quietest on weekend mornings. Keep day one off a Tuesday, when the Sakima Art Museum rests, and off the fourth Sunday of the month, when the market nearly always does.
   - q: Do I need a full day for the north shore park?
     a: Ocean Expo Park is built for a half-day visit, so pairing it with the botanical garden and an evening at Depot Island keeps day three balanced.
   - q: Is this itinerary heavy on history?

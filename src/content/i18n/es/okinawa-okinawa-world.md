@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okinawa-okinawa-world
-srcHash: 'ebeeae025704'
+srcHash: '40df91bcac35'
 title: 'Okinawa World: Guía de viaje'
 description: Okinawa World, en la ciudad de Nanjo, se disfruta mejor como una excursión de medio día desde Naha (unos 30–40 minutos en coche), combinando un paseo por la iluminada cueva Gyokusendo (Gyokusendo Cave), una zona de artesanía tradicional al estilo de una aldea Ryukyu y un espectáculo de tambores Eisa.
 quickAnswer: Okinawa World, en la ciudad de Nanjo, se disfruta mejor como una excursión de medio día desde Naha (unos 30–40 minutos en coche), combinando un paseo por la iluminada cueva Gyokusendo (Gyokusendo Cave), una zona de artesanía tradicional al estilo de una aldea Ryukyu y un espectáculo de tambores Eisa. Calcula entre 2,5 y 3,5 horas, ve temprano en las mañanas de días laborables para evitar las aglomeraciones de autobuses turísticos, y combínalo después con los puntos costeros cercanos de Nanjo/Itoman.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Okinawa World sin coche?
     a: Toma la línea 54 u 83 de Ryukyu Bus en la terminal de autobuses de Naha. La línea 83 también pasa por el Aeropuerto de Naha. No hay monorriel ni tren que llegue a Nanjo.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: Entre 2,5 y 3,5 horas es suficiente para el recorrido por la cueva Gyokusendo (30–45 minutos), la zona de artesanía de la Aldea del Reino Ryukyu (Ryukyu Kingdom Village) y un espectáculo de tambores Eisa; suma tiempo extra si quieres ir de compras o tomar un tentempié.
+    a: Entre 2,5 y 3,5 horas es suficiente para el recorrido por la cueva Gyokusendo (30–45 minutos), la zona de artesanía de la Ciudad del Castillo del Reino de Ryukyu (Ryukyu Kingdom Castle Town) y un espectáculo de tambores Eisa; suma tiempo extra si quieres ir de compras o tomar un tentempié.
   - q: ¿Cuál es la mejor época del día o del año para visitarlo?
     a: Si vas un día laborable por la mañana, justo después de la apertura, evitarás las aglomeraciones de los grupos que llegan en autobús turístico. El parque abre todos los días de 9:00 a 17:30, con última entrada a las 16:00. La cueva se mantiene fresca durante todo el año, lo que la convierte en una buena opción durante los meses húmedos de verano en Okinawa o la temporada de lluvias (aproximadamente entre mayo y junio); el invierno es más templado y, en general, hay menos afluencia de visitantes.
   - q: ¿El recorrido por la cueva es difícil o apto para familias?
@@ -32,7 +32,7 @@ Si no quieres conducir, Ryukyu Bus ofrece las líneas 54 y 83 desde la terminal 
 
 La atracción principal es la cueva Gyokusendo (Gyokusendo Cave), una de las cuevas de piedra caliza más grandes de Okinawa, con más de un millón de formaciones a lo largo de sus 5,000 metros. Los visitantes recorren un sendero iluminado de 890 metros. El camino está pavimentado, pero puede resultar resbaladizo por el goteo de agua y la humedad ambiente, presente durante todo el año, así que conviene usar calzado con buen agarre en lugar de sandalias. Calcula entre 30 y 45 minutos solo para la cueva.
 
-En la superficie, la Aldea del Reino Ryukyu (Ryukyu Kingdom Village) recrea un poblado tradicional okinawense con casas de tejas rojas de más de 100 años de antigüedad trasladadas hasta aquí. Puedes observar y probar técnicas artesanales como la elaboración de dulces de beni-imo (boniato morado), el teñido bingata, el soplado de vidrio y la pintura de shisa (estatuas de león). Son actividades ideales para crear tu propio recuerdo sin presiones en lugar de limitarte a mirar. El taller de vidrio suele cerrar los martes y admite inscripciones de 9:00 a 15:00 o hasta que se agoten las plazas. Los grupos de 15 personas o más deben reservar las actividades artesanales con al menos dos semanas de antelación.
+En la superficie, la Ciudad del Castillo del Reino de Ryukyu (Ryukyu Kingdom Castle Town) recrea un poblado tradicional okinawense con casas de tejas rojas de más de 100 años de antigüedad trasladadas hasta aquí. Puedes observar y probar técnicas artesanales como la elaboración de dulces de beni-imo (boniato morado), el teñido bingata, el soplado de vidrio y la pintura de shisa (estatuas de león). Son actividades ideales para crear tu propio recuerdo sin presiones en lugar de limitarte a mirar. El taller de vidrio suele cerrar los martes y admite inscripciones de 9:00 a 15:00 o hasta que se agoten las plazas. Los grupos de 15 personas o más deben reservar las actividades artesanales con al menos dos semanas de antelación.
 
 También hay un museo-parque dedicado a la serpiente habu (la habu es la víbora venenosa nativa de Okinawa) y un espectáculo de tambores Eisa que se presenta a horarios fijos cada día en un teatro al aire libre; el Eisa es la tradición ancestral de tambores y danza de Okinawa, normalmente asociada a la temporada del festival Obon, pero que aquí se representa todo el año como espectáculo cultural.
 
