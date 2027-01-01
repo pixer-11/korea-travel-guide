@@ -3,14 +3,14 @@ lang: zh
 slug: macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau
 srcHash: 'd03df14ae64d'
 title: '2026-2027 FLARE U FANCON TOUR: Where U''RE in Macau：日期、门票与场馆（澳门）'
-description: '2026-2027 FLARE U FANCON TOUR: Where U''RE澳门站的日期为2027年1月16日（星期六），场地是路氹金光大道上澳门伦敦人度假村内的伦敦人剧院（The Londoner Theatre）。'
-quickAnswer: '2026-2027 FLARE U FANCON TOUR: Where U''RE澳门站的日期为2027年1月16日（星期六），场地是路氹金光大道上澳门伦敦人（The Londoner Macao）度假村内的伦敦人剧院（The Londoner Theatre）。本场FLARE U粉丝见面会由WanXing Entertainment主办，门票通过Cotai Ticketing出售。'
+description: '2026-2027 FLARE U FANCON TOUR: Where U''RE澳门站的日期为2027年1月16日（星期六），场地是路氹金光大道上澳门伦敦人度假村内的伦敦人剧场（The Londoner Theatre）。'
+quickAnswer: '2026-2027 FLARE U FANCON TOUR: Where U''RE澳门站的日期为2027年1月16日（星期六），场地是路氹金光大道上澳门伦敦人（The Londoner Macao）度假村内的伦敦人剧场（The Londoner Theatre）。本场FLARE U粉丝见面会由WanXing Entertainment主办，门票通过Cotai Ticketing出售。'
 faq:
   - q: 'FLARE U FANCON: Where U''RE in Macau在什么时间、什么地点举行？'
-    a: 开演时间为2027年1月16日（星期六）下午6点，场地是路氹金光大道上澳门伦敦人度假村内的伦敦人剧院。
+    a: 开演时间为2027年1月16日（星期六）下午6点，场地是路氹金光大道上澳门伦敦人度假村内的伦敦人剧场。
   - q: FLARE U澳门粉丝见面会的门票在哪里出售？
     a: 门票通过Cotai Ticketing出售。主办方WanXing Entertainment在Facebook和微博上公布粉丝福利详情。
-  - q: 从香港怎么去伦敦人剧院？
+  - q: 从香港怎么去伦敦人剧场？
     a: 大多数粉丝会搭乘渡轮到氹仔客运码头或外港客运码头，或者乘巴士经港珠澳大桥入境。之后可换乘金沙度假村的免费穿梭巴士前往澳门伦敦人，剧院就在度假村内。
   - q: 在场馆需要用什么货币？
     a: 澳门的法定货币是澳门元，但港币也被广泛接受。度假村内的商店和餐厅都可以刷卡。
@@ -20,13 +20,13 @@ faq:
 
 ## 路氹金光大道上的一夜
 
-澳门站排在周六晚上。2026-2027 FLARE U FANCON TOUR: Where U'RE澳门站由FLARE U演出，场地为伦敦人剧院，开演时间为2027年1月16日下午6点。
+澳门站排在周六晚上。2026-2027 FLARE U FANCON TOUR: Where U'RE澳门站由FLARE U演出，场地为伦敦人剧场，开演时间为2027年1月16日下午6点。
 
 粉丝见面会和演唱会不太一样。见面会通常在表演之外穿插访谈、游戏以及与粉丝互动的环节，整晚的氛围更像一场对话，而不是按曲目单唱完了事。
 
-## 伦敦人剧院及其所在建筑
+## 伦敦人剧场及其所在建筑
 
-演出场地是澳门伦敦人度假村内的伦敦人剧院。整栋建筑把伦敦主题做得十分彻底：外立面有一座钟楼，红色电话亭随处可见，赌场和购物商场一带的室内装潢也是维多利亚风格。
+演出场地是澳门伦敦人度假村内的伦敦人剧场。整栋建筑把伦敦主题做得十分彻底：外立面有一座钟楼，红色电话亭随处可见，赌场和购物商场一带的室内装潢也是维多利亚风格。
 
 剧院位于度假村综合体内部，要经由室内走廊前往，而不是从街边直接进入。这一点在1月格外实用。路氹各度假村之间通常靠相连的商场和连廊步行往来，一路都有遮蔽，粉丝愿意的话，整晚都可以待在室内。
 

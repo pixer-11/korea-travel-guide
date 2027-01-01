@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bangkok-chatuchak-weekend-market
-srcHash: '2a8dde50cb98'
+srcHash: '612e26733643'
 title: 'Mercado de Chatuchak: guía de viaje de Bangkok'
 description: El mercado de fin de semana de Chatuchak (conocido localmente como "JJ Market") se extiende por 27 secciones y más de 15.000 puestos en el norte de Bangkok, y abre principalmente los sábados y domingos.
-quickAnswer: El mercado de fin de semana de Chatuchak (conocido localmente como "JJ Market") se extiende por 27 secciones y más de 15.000 puestos en el norte de Bangkok, y abre principalmente los sábados y domingos, aproximadamente de 9am a 6pm. Toma el MRT hasta la estación Kamphaeng Phet (la salida 1 lleva directo al mercado) o la estación Chatuchak Park, o toma el BTS hasta la estación Mo Chit. Consigue un mapa impreso de las secciones en un quiosco de información y reserva al menos 3–4 horas para explorar el mercado con cierta profundidad.
+quickAnswer: El mercado de fin de semana de Chatuchak (conocido localmente como "JJ Market") se extiende por 27 secciones y más de 15.000 puestos en el norte de Bangkok, y abre principalmente los sábados y domingos, aproximadamente de 9am a 6pm. Toma el MRT hasta la estación Kamphaeng Phet (la salida 2 lleva directo al interior del mercado) o la estación Chatuchak Park, o toma el BTS hasta la estación Mo Chit. Consigue un mapa impreso de las secciones en un quiosco de información y reserva al menos 3–4 horas para explorar el mercado con cierta profundidad.
 faq:
   - q: ¿Cómo llego al mercado de fin de semana de Chatuchak en transporte público?
-    a: Toma el MRT hasta la estación Kamphaeng Phet y usa la Salida 1, que da directamente al mercado. También puedes tomar el BTS hasta la estación Mo Chit, que te deja a poca distancia caminando a través de Chatuchak Park.
+    a: Toma el MRT hasta la estación Kamphaeng Phet y usa la Salida 2, que sale dentro del propio mercado. También puedes tomar el BTS hasta la estación Mo Chit, que te deja a poca distancia caminando a través de Chatuchak Park.
   - q: ¿Qué días y horarios abre el mercado?
     a: El mercado principal funciona sábado y domingo, aproximadamente de 9am a 6pm, aunque muchos puestos abren más cerca de las 10am. Los miércoles y jueves, de 7:00 a 18:00, abre solo la sección de plantas, y los viernes, de 18:00 a medianoche, el mercado es mayorista.
   - q: ¿Cuánto tiempo debería reservar para la visita?
@@ -26,7 +26,7 @@ Espera una mezcla verdaderamente ecléctica: Levi's vintage y excedentes militar
 
 ## Cómo llegar
 
-El mercado se ubica en 587, 10 Kamphaeng Phet 2 Rd, distrito de Chatuchak, y está pensado para llegar en transporte público. La ruta más sencilla es el MRT (metro) hasta la **estación Kamphaeng Phet**, cuya Salida 1 da directamente al borde norte del mercado, cerca de las secciones de plantas y mascotas. También puedes tomar el BTS Skytrain hasta la **estación Mo Chit** y caminar a través de Chatuchak Park, o bajarte en **BTS Mo Chit / MRT Chatuchak Park** para llegar a las puertas principales del lado sur.
+El mercado se ubica en 587, 10 Kamphaeng Phet 2 Rd, distrito de Chatuchak, y está pensado para llegar en transporte público. La ruta más sencilla es el MRT (metro) hasta la **estación Kamphaeng Phet**, cuya Salida 2 sale dentro del propio mercado. También puedes tomar el BTS Skytrain hasta la **estación Mo Chit** o el MRT hasta la **estación Chatuchak Park** y caminar junto al parque hasta las puertas del extremo norte del mercado.
 
 Evita ir en auto: el estacionamiento escasea y las calles alrededor se congestionan mucho los días de mercado. Los taxis y las apps de transporte (Grab) pueden dejarte en el borde del parque, pero confirma con el conductor qué entrada, ya que el mercado se extiende por varias cuadras.
 

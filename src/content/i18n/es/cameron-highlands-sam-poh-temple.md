@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cameron-highlands-sam-poh-temple
-srcHash: '5c638cf01e80'
+srcHash: '3ba443bdc060'
 title: 'Templo Sam Poh: Guía de Viaje de Cameron Highlands (4.4★)'
 description: 'El Templo Sam Poh es un gran complejo budista de colores vivos situado a las afueras de Brinchang, abierto todos los días de 8:00 a 17:00 con entrada gratuita. 4.4★ (1.410 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Templo Sam Poh es un gran complejo budista de colores vivos situado a las afueras de Brinchang, abierto todos los días de 8:00 a 17:00 con entrada gratuita. El ambiente es más tranquilo entre semana o justo a las 8:00 los fines de semana; conviene evitar el tramo de 10:00 a 16:00 los sábados y domingos, cuando llegan los grupos turísticos. Calcule entre 45 minutos y una hora para la visita, y combínela con la cercana granja de fresas o la plantación de té Boh.
+quickAnswer: El Templo Sam Poh es un gran complejo budista de colores vivos situado a las afueras de Brinchang, abierto todos los días de 8:00 a 17:00 con entrada gratuita. El ambiente es más tranquilo entre semana o justo a las 8:00 los fines de semana; conviene evitar el tramo de 10:00 a 16:00 los sábados y domingos, cuando llegan los grupos turísticos. Calcule entre 45 minutos y una hora para la visita, y combínela con la cercana granja de fresas o la plantación de té Boh, que cierra los lunes excepto durante las vacaciones escolares y los días festivos.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días de 8:00 a 17:00, sin variaciones según el día de la semana.
@@ -26,7 +26,7 @@ Nada aquí pasa desapercibido. Solo la puerta ya está pintada en rojos, amarill
 
 ## Qué se puede ver
 
-Al subir los escalones, la disposición del templo se revela por etapas. Hay un patio inferior con columnas talladas con dragones, un estanque de tortugas donde los visitantes las liberan como gesto de mérito espiritual, y una terraza superior con vistas amplias sobre las laderas de cultivos de repollo de Brinchang.
+Al subir los escalones, la disposición del templo se revela por etapas. Hay un patio inferior con columnas talladas con dragones y una terraza superior con vistas amplias sobre las laderas de cultivos de repollo de Brinchang.
 
 Dentro del salón principal, conviene fijarse en:
 
@@ -40,7 +40,7 @@ Los fotógrafos suelen detenerse más tiempo junto a la puerta, cuyo tejado de a
 
 El Templo Sam Poh se encuentra en Jalan Pecah Batu, a las afueras del pueblo de Brinchang, lo bastante cerca como para llegar a pie desde la mayoría de los alojamientos de la zona. Si viene de Tanah Rata, a unos 5 km por carretera, tome un taxi o un Grab, ya que queda demasiado lejos para ir dando un paseo corto.
 
-Muchos visitantes lo incluyen en un recorrido junto con la Big Red Strawberry Farm y la plantación de té Boh Sungai Palas, ambas a poca distancia en coche cuesta arriba. Los autobuses y taxis compartidos que se dirigen hacia el pueblo de Brinchang pasan cerca del desvío.
+Muchos visitantes lo incluyen en un recorrido junto con la Big Red Strawberry Farm y la plantación de té Boh Sungai Palas, ambas a poca distancia en coche cuesta arriba. La plantación de té Boh cierra los lunes, excepto durante las vacaciones escolares y los días festivos. Los autobuses y taxis compartidos que se dirigen hacia el pueblo de Brinchang pasan cerca del desvío.
 
 ## Cuándo ir
 

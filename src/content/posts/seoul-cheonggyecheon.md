@@ -63,7 +63,7 @@ faq:
     a: Gwangjang Market for street food, Insadong for traditional shopping, and Dongdaemun Design Plaza further east all sit within walking distance of the path.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -78,7 +78,7 @@ Along the first kilometer near Gwanghwamun you'll pass sculptures, including Cla
 
 ## Getting there
 
-The most useful entry point is Cheonggye Plaza, at the stream's western end, reachable from Gwanghwamun Station (Line 5, Exit 5) or City Hall Station (Line 1 or 2, Exit 4/5), both a five-minute walk. If you'd rather join partway, Jonggak Station (Line 1, Exit 5) and Dongdaemun History & Culture Park Station (Lines 2, 4, 5) both drop you within a couple of minutes' walk of the stream path.
+The most useful entry point is Cheonggye Plaza, at the stream's western end, reachable from Gwanghwamun Station (Line 5, Exit 5) or City Hall Station (Line 1 or 2, Exit 4/5), both a five-minute walk. If you'd rather join partway, Jonggak Station (Line 1, Exit 5) and Dongdaemun Station (Lines 1 and 4) both drop you within a few minutes' walk of the stream path.
 
 There's no ticket gate and no entrance fee. You simply take a stairway or ramp down from street level. The lower path is closed off when it rains hard, so have another plan for wet days.
 

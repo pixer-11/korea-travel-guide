@@ -41,7 +41,7 @@ faq:
   - q: How long should I spend at Reed Flute Cave?
     a: 'Plan for 1 to 1.5 hours: the guided walking loop covers about 500 meters through the main chambers, plus time getting to and from the entrance gate.'
   - q: How do I get to Reed Flute Cave without a tour group?
-    a: Take public bus route 3 or 58 from central Guilin, or grab a taxi/ride-hail car. It's about 5km northwest of downtown and takes under 30 minutes either way.
+    a: Take a public bus from central Guilin, or grab a taxi/ride-hail car. It's about 5km northwest of downtown and takes under 30 minutes either way.
   - q: What's the quietest time to visit?
     a: Weekday mornings, before mid-morning tour buses arrive from the hotels. Avoid Chinese national holidays like Golden Week, when the single walking path gets congested.
   - q: Is the cave cold or damp. What should I wear?
@@ -60,7 +60,7 @@ What sets it apart from other karst caves around Guilin is the lighting: designe
 
 ## Getting there
 
-Reed Flute Cave sits at 1 Lu Di Lu in Xiufeng District, about 5km northwest of central Guilin, tucked against Guangming Hill. Public buses (routes 3 and 58 are the ones most visitors use) run from the city center to a stop near the cave entrance in well under half an hour. Taxis and ride-hailing apps are cheap and simple if you'd rather skip figuring out bus stops, worth it if you're combining this with other sights in one morning, since Guilin's attractions are spread out along the Li River basin. There's no direct rail link, so budget the extra transfer time if you're coming straight from the train station.
+Reed Flute Cave sits at 1 Lu Di Lu in Xiufeng District, about 5km northwest of central Guilin, tucked against Guangming Hill. Public buses run from the city center to a stop near the cave entrance in well under half an hour. Taxis and ride-hailing apps are cheap and simple if you'd rather skip figuring out bus stops, worth it if you're combining this with other sights in one morning, since Guilin's attractions are spread out along the Li River basin. There's no direct rail link, so budget the extra transfer time if you're coming straight from the train station.
 
 ## What to see inside
 

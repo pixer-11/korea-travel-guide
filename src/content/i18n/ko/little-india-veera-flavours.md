@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: little-india-veera-flavours
-srcHash: '4d4960a9dbcb'
+srcHash: '793e7d3540ba'
 title: '비라 플레이버스: 리틀 인디아 맛집 탐방'
 description: 비라 플레이버스(Veera Flavours)는 리틀 인디아(Little India) 중심부인 41 Kerbau Road에 위치한 평점 4.7에 리뷰 약 2,000개를 자랑하는 안드라식 남인도 레스토랑으로, 비리야니부터 탈리 세트까지 채식과 비채식 요리를 중저가에 선보입니다.
-quickAnswer: 비라 플레이버스(Veera Flavours)는 리틀 인디아(Little India) 중심부 41 Kerbau Road에 위치한 평점 4.7, 리뷰 약 2,000개를 자랑하는 안드라식 남인도 레스토랑으로, 비리야니부터 탈리 세트까지 채식과 비채식 요리를 중저가에 선보입니다. 점심시간 혼잡을 피하려면 평일 오전 11시 30분경이나 오후 2시 30분 이후에 방문하고, 식사 후에는 Kerbau Road와 Campbell Lane을 따라 산책해보세요. 리틀 인디아 MRT역(Exit A 또는 E)에서 도보 5분 거리로 찾아가기 쉽습니다.
+quickAnswer: 비라 플레이버스(Veera Flavours)는 리틀 인디아(Little India) 중심부 41 Kerbau Road에 위치한 평점 4.7, 리뷰 약 2,000개를 자랑하는 안드라식 남인도 레스토랑으로, 비리야니부터 탈리 세트까지 채식과 비채식 요리를 중저가에 선보입니다. 점심시간 혼잡을 피하려면 평일 오전 11시 30분경이나 오후 2시 30분 이후에 방문하고, 식사 후에는 Kerbau Road와 Campbell Lane을 따라 산책해보세요. 리틀 인디아 MRT역(Exit E)에서 도보 2분 거리로 찾아가기 쉽습니다.
 faq:
   - q: 비라 플레이버스까지 대중교통으로 어떻게 가나요?
-    a: MRT를 타고 리틀 인디아역(Little India Station, 노스이스트선 또는 다운타운선)에서 내려 Exit A 또는 Exit E로 나온 후, 41 Kerbau Road까지 도보로 약 5분 걸어가면 됩니다.
+    a: MRT를 타고 리틀 인디아역(Little India Station, 노스이스트선 또는 다운타운선)에서 내려 Exit E로 나온 후, 41 Kerbau Road까지 2분쯤 걸어가면 됩니다.
   - q: 식사 비용은 얼마나 드나요?
     a: 싱가포르 기준으로 중저가에 속합니다. 탈리와 비리야니의 가격은 레스토랑의 메뉴 페이지에 나와 있습니다.
   - q: 가장 추천하는 메뉴는 무엇인가요?
@@ -24,7 +24,7 @@ faq:
 
 ## 찾아가는 방법
 
-비라 플레이버스(Veera Flavours)는 리틀 인디아(Little India)의 역사적 중심지에 위치한 41 Kerbau Road에 자리하고 있습니다. 가장 가까운 MRT역은 리틀 인디아역(Little India Station, 노스이스트선 및 다운타운선 운행)으로, Exit A 또는 Exit E로 나와 이 지역의 숍하우스 거리를 따라 약 5분 걸으면 됩니다. Kerbau Road 자체가 알록달록한 헤리티지 숍하우스가 늘어선 짧고 보행자 친화적인 골목이라, 걸어가는 길 자체도 즐거운 경험이 됩니다. 향신료 가게, 화환 노점, 그 밖의 식당들을 지나치게 될 것입니다. 버스로 오는 경우, 리틀 인디아의 주요 대로인 인근 Serangoon Road를 지나는 여러 노선이 있으며, 그곳에서 Kerbau Road까지는 도보 2분 거리입니다.
+비라 플레이버스(Veera Flavours)는 리틀 인디아(Little India)의 역사적 중심지에 위치한 41 Kerbau Road에 자리하고 있습니다. 가장 가까운 MRT역은 리틀 인디아역(Little India Station, 노스이스트선 및 다운타운선 운행)으로, Exit E로 나와 이 지역의 숍하우스 거리를 따라 2분쯤 걸으면 됩니다. Kerbau Road 자체가 알록달록한 헤리티지 숍하우스가 늘어선 짧고 보행자 친화적인 골목이라, 걸어가는 길 자체도 즐거운 경험이 됩니다. 향신료 가게, 화환 노점, 그 밖의 식당들을 지나치게 될 것입니다. 버스로 오는 경우, 리틀 인디아의 주요 대로인 인근 Serangoon Road를 지나는 여러 노선이 있으며, 그곳에서 Kerbau Road까지는 도보 2분 거리입니다.
 
 ## 무엇을 먹을까
 

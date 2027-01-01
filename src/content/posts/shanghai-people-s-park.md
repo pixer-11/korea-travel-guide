@@ -60,21 +60,21 @@ place:
 tags:
   - shanghai
   - hidden gem
-quickAnswer: People's Park is a genuinely restful green pocket in the middle of People's Square, wedged between the Shanghai Museum, the Shanghai Urban Planning Exhibition Center, and a wall of skyscrapers on Nanjing Xi Lu. Go on foot from People's Square Station (Lines 1, 2, 8) and aim for 7am–9am, when it's at its emptiest and the park still belongs to the tai chi crowd and dog-walkers. Budget 45 minutes to an hour for a loop around the pond and the wooded paths, plus another 30–45 minutes for a coffee at the Barbarossa lakeside cafe.
+quickAnswer: People's Park is a genuinely restful green pocket in the middle of People's Square, wedged between the Shanghai Museum, the Shanghai Urban Planning Exhibition Center, and a wall of skyscrapers on Nanjing Xi Lu. Go on foot from People's Square Station (Lines 1, 2, 8) and aim for 7am–9am, when it's at its emptiest and the park still belongs to the tai chi crowd and dog-walkers. Budget 45 minutes to an hour for a loop around the pond and the wooded paths, plus another 30–45 minutes if you stop for an evening drink at Barbarossa, the lakeside lounge.
 faq:
   - q: How do I get to People's Park?
     a: Take Metro Lines 1, 2, or 8 to People's Square Station. Several exits open directly onto the park. It's also an easy 15–20 minute walk west from the Bund along Nanjing Road.
   - q: What is the quietest time to visit?
     a: Weekdays between 7am and 8am, or weekends between 7am and 9am. Weekend crowds build steadily and the park stays busy from about 10am until it closes at 10pm.
   - q: How much time should I plan for a visit?
-    a: About 45 minutes to an hour for a full loop of the pond and wooded paths; add another 30–45 minutes if you stop at the Barbarossa lakeside cafe.
+    a: About 45 minutes to an hour for a full loop of the pond and wooded paths; add another 30–45 minutes for an evening drink at Barbarossa, the lakeside lounge.
   - q: Is there an entrance fee?
     a: No, the park itself is free and open to walk into from any of its gates around People's Square.
   - q: What else is nearby?
-    a: The Shanghai Museum, the Shanghai Urban Planning Exhibition Center, MOCA Shanghai (inside the park's grounds), and the Nanjing Road pedestrian shopping street are all within a few minutes' walk.
+    a: The Shanghai Museum, the Shanghai Urban Planning Exhibition Center, and the Nanjing Road pedestrian shopping street are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -87,9 +87,9 @@ The land itself has a layered history: it sits on part of what was the Shanghai 
 
 The park is compact but layered: clipped lawns give way to denser groves of plane trees, gravel paths loop around an ornamental pond thick with lily pads in summer, and stone bridges arch over koi that gather when anyone leans on the railing. Elderly residents practice tai chi and sword-fan routines on the open paved areas in the early hours; by mid-morning, it's parents with strollers and office workers cutting through with takeaway coffee.
 
-Barbarossa, the lakeside cafe-bar built partly over the water, is the park's one real landmark, an odd, slightly kitsch structure with a terrace that looks out over the pond, popular for a slow coffee or an evening drink once the lanterns come on.
+Barbarossa, the lakeside lounge-bar built partly over the water, is the park's one real landmark, an odd, slightly kitsch structure with a terrace that looks out over the pond, popular for an evening drink once the lanterns come on.
 
-Inside the park's northeast corner is the Shanghai Museum of Contemporary Art (MOCA Shanghai), a glass-and-steel pavilion that started life as a greenhouse, worth a look even from outside for the architecture alone. And on weekend afternoons, don't be surprised to stumble on the park's famous "marriage market," where parents post handwritten profiles of their unmarried adult children on strung-up umbrellas, hoping to matchmake them with a stranger's equally unmarried son or daughter. It's one of the more unusual, entirely unstaged scenes in central Shanghai.
+The park's glass-and-steel pavilion, which started life as a greenhouse, was home to the Museum of Contemporary Art (MoCA Shanghai). The museum was closed to the public for a move at the start of 2027, so check its website before you plan around it. And on weekend afternoons, don't be surprised to stumble on the park's famous "marriage market," where parents post handwritten profiles of their unmarried adult children on strung-up umbrellas, hoping to matchmake them with a stranger's equally unmarried son or daughter. It's one of the more unusual, entirely unstaged scenes in central Shanghai.
 
 ## Getting there
 
@@ -97,10 +97,10 @@ People's Park sits directly on People's Square, and People's Square Station (Lin
 
 ## When to go
 
-The park is quietest on weekdays between 7am and 8am and on weekends between 7am and 9am. Those early windows are when you'll have the paths and the pond largely to yourself, aside from the regular tai chi groups. On weekends, the crowds build steadily and it stays busy from around 10am until the park closes at 10pm, so if you want the calm version of the park rather than the busy one, come before the day gets going. An hour is enough to see everything; two if you linger over coffee at Barbarossa.
+The park is quietest on weekdays between 7am and 8am and on weekends between 7am and 9am. Those early windows are when you'll have the paths and the pond largely to yourself, aside from the regular tai chi groups. On weekends, the crowds build steadily and it stays busy from around 10am until the park closes at 10pm, so if you want the calm version of the park rather than the busy one, come before the day gets going. An hour is enough to see everything; two if you linger by the pond.
 
 ## How to visit like a local
 
 The park opens at 5am year-round, so skip the mid-morning rush and come at 7am, when the local tai chi practitioners and dog walkers are already there and the tour groups have yet to arrive. There's no admission fee and no ticket queue to plan around, so there's no need to book anything; just walk in through any of the gates ringing People's Square.
 
-Cash and mobile payment (WeChat Pay/Alipay) both work fine at the cafe if you stop for a drink, though card is less reliable. If you pass the marriage market on a weekend, observe respectfully rather than photographing strangers' handwritten flyers up close. It's a real, functioning social ritual, not a tourist display. The mistake most visitors make is treating the park as a five-minute cut-through between the museum and the metro; give it the full loop instead, out past the pond and into the tree cover, where the traffic noise disappears almost entirely.
+Cash and mobile payment (WeChat Pay/Alipay) both work fine at Barbarossa if you stop for an evening drink, though card is less reliable. If you pass the marriage market on a weekend, observe respectfully rather than photographing strangers' handwritten flyers up close. It's a real, functioning social ritual, not a tourist display. The mistake most visitors make is treating the park as a five-minute cut-through between the museum and the metro; give it the full loop instead, out past the pond and into the tree cover, where the traffic noise disappears almost entirely.

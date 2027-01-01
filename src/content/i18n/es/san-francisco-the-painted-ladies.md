@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-the-painted-ladies
-srcHash: '7536aaea6ff0'
+srcHash: '30eea9e7e891'
 title: 'Las Painted Ladies: Guía de viaje de San Francisco (4.4★)'
 description: 'Las Painted Ladies son la hilera de siete casas victorianas en Steiner Street frente a Alamo Square Park, conocidas sobre todo por ser el telón de fondo de "Full House" y de innumerables postales. 4.4★ (28.665 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Las Painted Ladies son la hilera de siete casas victorianas en Steiner Street frente a Alamo Square Park, conocidas sobre todo por ser el telón de fondo de "Full House" y de innumerables postales. Se pueden ver gratis en cualquier momento, pero la luz es mejor a última hora de la tarde, y el parque está más tranquilo los días de semana por la mañana, antes de que lleguen los autobuses turísticos. Calcula entre 20 y 30 minutos para las fotos, más si quieres subir la colina y hacer un pícnic en el parque.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a las Painted Ladies?
     a: Toma el autobús Muni 6 Hayes/Parnassus hasta la esquina de Hayes y Steiner, o sube a pie desde la zona de Lower Haight/Divisadero en unos 15 minutos. El estacionamiento en la calle cerca es limitado, así que el transporte público, un servicio de viajes compartidos o ir a pie resulta más fácil que ir en auto.
   - q: ¿Hay costo de entrada?
-    a: No. Puedes ver las casas desde la acera pública y el parque en cualquier momento. Las visitas al interior de la Blue Painted Lady deben reservarse con anticipación.
+    a: No. Puedes ver las casas desde la acera pública en cualquier momento, y el parque en sí abre de 5:00 a medianoche. Las visitas al interior de la Blue Painted Lady deben reservarse con anticipación.
   - q: ¿Cuál es el mejor momento del día para fotografiarlas?
     a: A última hora de la tarde y al anochecer, cuando la luz incide de lleno sobre las fachadas de las casas desde el oeste; por la mañana la hilera puede quedar ligeramente a contraluz.
   - q: ¿Cuánto tiempo debería planear pasar aquí?

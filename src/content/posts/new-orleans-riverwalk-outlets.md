@@ -1,6 +1,6 @@
 ---
 title: 'Riverwalk Outlets: New Orleans Travel Guide (4.4★)'
-description: Riverwalk Outlets is a mile-long, glass-covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. 4.4★ (9,587 reviews). What visitors say, hours, and tips.
+description: Riverwalk Outlets is a half-mile-long, glass-covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. 4.4★ (9,587 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -36,40 +36,25 @@ place:
 tags:
   - new orleans
   - waterfront
-quickAnswer: Riverwalk Outlets is a mile-long, glass-covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. Morial Convention Center and an easy walk or streetcar ride from the French Quarter. It's open 10am–7pm daily (10am–6pm Sunday). Budget one to two hours, more if you want to linger on the riverfront boardwalk outside.
+quickAnswer: Riverwalk Outlets is a half-mile-long, glass-covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. It's an easy walk or streetcar ride from the French Quarter. It's open 10am–7pm daily (10am–6pm Sunday). Budget one to two hours, more if you want to linger on the riverfront boardwalk outside.
 faq:
   - q: What are the opening hours?
-    a: >-
-      10am–7pm Monday through Saturday, and 10am–6pm on Sunday. Double-check
-      ahead of major holidays or convention weeks, since Convention Center
-      events can affect traffic.
+    a: 10am–7pm Monday through Saturday, and 10am–6pm on Sunday. Double-check ahead of major holidays or convention weeks, since Convention Center events can affect traffic.
   - q: How do I get to Riverwalk Outlets without a car?
-    a: >-
-      The RTA Riverfront streetcar stops right outside, linking it to the French
-      Quarter and Warehouse District for a couple of dollars each way. It's also
-      an easy 15–20 minute walk from the Quarter along the river.
+    a: The RTA Riverfront streetcar stops right outside, linking it to the French Quarter and Warehouse District for a couple of dollars each way. It's also an easy 15–20 minute walk from the Quarter along the river.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings shortly after the 10am opening are quietest. Weekend
-      afternoons draw the biggest crowds, especially when cruise ships or
-      conventions are in town.
+    a: Weekday mornings shortly after the 10am opening are quietest. Weekend afternoons draw the biggest crowds, especially when cruise ships or conventions are in town.
   - q: How much time should I plan for?
-    a: >-
-      One to two hours covers the stores comfortably. Add extra time if you want
-      to walk the riverfront boardwalk or ride the streetcar to nearby Spanish
-      Plaza.
+    a: One to two hours covers the stores comfortably. Add extra time if you want to walk the riverfront boardwalk or see nearby Spanish Plaza.
   - q: Is this a good spot for an authentic New Orleans experience?
-    a: >-
-      Not really. It's a national outlet mall with a river view rather than a
-      local cultural stop. Great for discount shopping and a scenic break, but
-      save deeper local flavor for the French Quarter or Garden District.
+    a: Not really. It's a national outlet mall with a river view rather than a local cultural stop. Great for discount shopping and a scenic break, but save deeper local flavor for the French Quarter or Garden District.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
-You come here for two things: outlet-price shopping and a genuine river view. Riverwalk Outlets stretches nearly a mile along the Mississippi, and its back windows frame passing tankers and paddlewheelers instead of a parking lot.
+You come here for two things: outlet-price shopping and a genuine river view. Riverwalk Outlets stretches about half a mile along the Mississippi, and its back windows frame passing tankers and paddlewheelers instead of a parking lot.
 
 It's a shopping mall first, but the setting sets it apart from any strip mall back home. Locals don't claim it as their own. It's built for visitors, and it shows in the crowd.
 
@@ -107,7 +92,7 @@ Treat it as a functional stop, not a boutique crawl. Here's how to move through 
 - **Combine your trip:** pair it with a walk along the river boardwalk or a ride on the historic Riverfront streetcar rather than making the mall itself the whole outing.
 - **Avoid the rookie mistake:** don't come expecting a quintessential New Orleans experience. This is a national outlet chain with a river view, not a local institution. Save your cultural time for the Quarter or Garden District.
 
-If you're near the Convention Center for a trade show, this is the easiest lunch-and-shop break within walking distance. Otherwise, treat it as a half-hour detour bolted onto a riverfront stroll rather than a destination in its own right.
+If you're near the Convention Center for a trade show, this is the easiest lunch-and-shop break within walking distance. Otherwise, treat it as a detour bolted onto a riverfront stroll rather than a destination in its own right.
 
 ## Nearby to pair with your visit
 

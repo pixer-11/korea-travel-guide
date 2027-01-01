@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: little-india-veera-flavours
-srcHash: '4d4960a9dbcb'
+srcHash: '793e7d3540ba'
 title: 'Veera Flavours: dónde comer en Little India'
 description: Veera Flavours es un restaurante del sur de la India de estilo Andhra muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India, que sirve platos vegetarianos y no vegetarianos, desde biryani hasta thalis, a precios medios.
-quickAnswer: Veera Flavours es un restaurante del sur de la India de estilo Andhra muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India, que sirve platos vegetarianos y no vegetarianos, desde biryani hasta thalis, a precios medios. Ve un día de semana alrededor de las 11:30am o después de las 2:30pm para evitar el ajetreo del almuerzo, y combina la comida con un paseo por Kerbau Road y Campbell Lane. Está a solo 5 minutos a pie de la estación Little India MRT (salidas A o E).
+quickAnswer: Veera Flavours es un restaurante del sur de la India de estilo Andhra muy bien valorado (4.7 estrellas, casi 2.000 reseñas) ubicado en 41 Kerbau Road, en pleno corazón de Little India, que sirve platos vegetarianos y no vegetarianos, desde biryani hasta thalis, a precios medios. Ve un día de semana alrededor de las 11:30am o después de las 2:30pm para evitar el ajetreo del almuerzo, y combina la comida con un paseo por Kerbau Road y Campbell Lane. Está a solo dos minutos a pie de la estación Little India MRT (salida E).
 faq:
   - q: ¿Cómo llego a Veera Flavours en transporte público?
-    a: Toma el MRT hasta la estación Little India (North East Line o Downtown Line), sal por la Salida A o la Salida E, y camina unos 5 minutos hasta 41 Kerbau Road.
+    a: Toma el MRT hasta la estación Little India (North East Line o Downtown Line), sal por la Salida E y camina unos dos minutos hasta 41 Kerbau Road.
   - q: ¿Cuánto cuesta una comida?
     a: Es de precio medio para Singapur. La página del menú del restaurante indica los precios de sus thalis y biryanis.
   - q: ¿Cuál es el mejor plato para pedir?
@@ -26,7 +26,7 @@ El atractivo es sencillo: cocina de Andhra, tanto para vegetarianos como para qu
 
 ## Cómo llegar
 
-Veera Flavours está ubicado en 41 Kerbau Road, justo en el núcleo histórico de Little India. La parada de MRT más cercana es la estación Little India (servida por la North East Line y la Downtown Line); toma la Salida A o la Salida E y camina unos cinco minutos por las calles de shophouses del barrio. La propia Kerbau Road es una calle corta y agradable para caminar, bordeada de coloridas shophouses históricas, así que el trayecto forma parte de la experiencia: pasarás por tiendas de especias, puestos de guirnaldas florales y otros restaurantes en el camino.
+Veera Flavours está ubicado en 41 Kerbau Road, justo en el núcleo histórico de Little India. La parada de MRT más cercana es la estación Little India (servida por la North East Line y la Downtown Line); toma la Salida E y camina unos dos minutos por las calles de shophouses del barrio. La propia Kerbau Road es una calle corta y agradable para caminar, bordeada de coloridas shophouses históricas, así que el trayecto forma parte de la experiencia: pasarás por tiendas de especias, puestos de guirnaldas florales y otros restaurantes en el camino.
 
 Si llegas en autobús, varias líneas paran cerca de Serangoon Road, la vía principal de Little India, desde donde Kerbau Road queda a dos minutos a pie.
 

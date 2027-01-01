@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-orleans-riverwalk-outlets
-srcHash: '4f6a7d637697'
+srcHash: 'e457be71537a'
 title: 'Riverwalk Outlets: guía de viaje de Nueva Orleans (4,4★)'
-description: 'Riverwalk Outlets es un centro comercial de descuento con techo de cristal que se extiende casi dos kilómetros junto al río Misisipi, a pocos pasos del Ernest N. Morial Convention Center. 4,4★ (9.587 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Riverwalk Outlets es un centro comercial de descuento con techo de cristal que bordea el río Misisipi a lo largo de casi dos kilómetros, a pocos pasos del Ernest N. Morial Convention Center y a un breve paseo (o trayecto en tranvía) del Barrio Francés (French Quarter). Abre todos los días de 10:00 a 19:00 (domingos de 10:00 a 18:00). Calcule entre una y dos horas, más tiempo si quiere disfrutar del paseo junto al río en el exterior.
+description: 'Riverwalk Outlets es un centro comercial de descuento con techo de cristal que se extiende unos 800 metros junto al río Misisipi, a pocos pasos del Ernest N. Morial Convention Center. 4,4★ (9.587 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Riverwalk Outlets es un centro comercial de descuento con techo de cristal que bordea el río Misisipi a lo largo de unos 800 metros, a pocos pasos del Ernest N. Morial Convention Center y a un breve paseo (o trayecto en tranvía) del Barrio Francés (French Quarter). Abre todos los días de 10:00 a 19:00 (domingos de 10:00 a 18:00). Calcule entre una y dos horas, más tiempo si quiere disfrutar del paseo junto al río en el exterior.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: De 10:00 a 19:00 de lunes a sábado, y de 10:00 a 18:00 los domingos. Conviene confirmarlo antes de ir en fechas cercanas a grandes festivos o semanas de convenciones, ya que los eventos del Convention Center pueden afectar al tráfico.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuándo hay menos gente?
     a: Las mañanas de días laborables, poco después de la apertura a las 10:00, son las más tranquilas. Las tardes de fin de semana atraen a las mayores multitudes, sobre todo cuando coinciden cruceros o convenciones en la ciudad.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Entre una y dos horas bastan para recorrer las tiendas con tranquilidad. Conviene añadir algo más de tiempo si se quiere pasear por el malecón del río o tomar el tranvía hasta la cercana Spanish Plaza.
+    a: Entre una y dos horas bastan para recorrer las tiendas con tranquilidad. Conviene añadir algo más de tiempo si se quiere pasear por el malecón del río o ver la cercana Spanish Plaza.
   - q: ¿Es un buen lugar para vivir una experiencia auténtica de Nueva Orleans?
     a: 'En realidad no: es un centro comercial de outlets de cadena nacional con vistas al río, no una parada de cultura local. Resulta ideal para compras con descuento y un descanso con buenas vistas, pero conviene reservar la experiencia local más genuina para el Barrio Francés o el Garden District.'
 ---
 
 ## Por qué ir
 
-Aquí se viene por dos razones: comprar a precio de outlet y disfrutar de una vista de río auténtica. Riverwalk Outlets se extiende casi un kilómetro y medio a lo largo del Misisipi, y sus ventanas traseras enmarcan el paso de petroleros y barcos de vapor en lugar de un aparcamiento.
+Aquí se viene por dos razones: comprar a precio de outlet y disfrutar de una vista de río auténtica. Riverwalk Outlets se extiende unos 800 metros a lo largo del Misisipi, y sus ventanas traseras enmarcan el paso de petroleros y barcos de vapor en lugar de un aparcamiento.
 
 Es, ante todo, un centro comercial, pero el entorno lo distingue de cualquier centro comercial corriente. Los habitantes de la ciudad no lo sienten como propio: está pensado para visitantes, y eso se nota en el tipo de público.
 
@@ -58,7 +58,7 @@ Conviene tratarlo como una parada funcional, no como un recorrido de boutiques. 
 - **Combine la visita:** es mejor sumarla a un paseo por el malecón del río o a un trayecto en el histórico tranvía Riverfront que convertirla en el plan único del día.
 - **Evite el error típico:** no venga esperando una experiencia genuinamente propia de Nueva Orleans. Es una cadena nacional de outlets con vistas al río, no una institución local. Reserve el tiempo cultural para el Barrio Francés o el Garden District.
 
-Si está cerca del Convention Center por una feria o convención, esta es la parada más sencilla para comer y comprar sin alejarse demasiado. En cualquier otro caso, trátelo como un desvío de media hora dentro de un paseo por el río, no como un destino en sí mismo.
+Si está cerca del Convention Center por una feria o convención, esta es la parada más sencilla para comer y comprar sin alejarse demasiado. En cualquier otro caso, trátelo como un desvío dentro de un paseo por el río, no como un destino en sí mismo.
 
 ## Lugares cercanos para combinar con la visita
 

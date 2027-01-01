@@ -54,30 +54,18 @@ quickAnswer: >-
   since it's one of the city's most popular public spaces, not a quiet find.
 faq:
   - q: Is there an entrance fee for Royal Palace Park?
-    a: >-
-      No, the park itself is free and open 24 hours. Only the adjacent Royal
-      Palace and Silver Pagoda complex charges an entrance fee.
+    a: No, the park itself is free and open 24 hours. Only the adjacent Royal Palace and Silver Pagoda complex charges an entrance fee.
   - q: What's the best time to visit Royal Palace Park?
-    a: >-
-      Early morning for a cooler, calmer walk, or the two hours before sunset
-      for the best light and the liveliest street food and local crowd along the
-      riverfront.
+    a: Early morning for a cooler, calmer walk, or the two hours before sunset for the best light and the liveliest street food and local crowd along the riverfront.
   - q: How long should I spend here?
-    a: >-
-      Thirty to forty minutes is enough for a proper walk along the full
-      stretch, longer if you want to sit and watch sunset over the Tonle Sap.
+    a: Thirty to forty minutes is enough for a proper walk along the full stretch, longer if you want to sit and watch the sun go down behind the palace.
   - q: Is Royal Palace Park crowded?
-    a: >-
-      Yes, it's one of the most visited public spaces in Phnom Penh, especially
-      on weekend evenings and holidays. Weekday mornings are noticeably quieter.
+    a: Yes, it's one of the most visited public spaces in Phnom Penh, especially on weekend evenings and holidays. Weekday mornings are noticeably quieter.
   - q: What's nearby to combine with a visit?
-    a: >-
-      The Royal Palace and Silver Pagoda are right next door, with Wat Ounalom,
-      the National Museum of Cambodia, and Sisowath Quay's riverside restaurants
-      all within a short walk.
+    a: The Royal Palace and Silver Pagoda are right next door, with Wat Ounalom, the National Museum of Cambodia, and Sisowath Quay's riverside restaurants all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-31'
+updatedDate: '2027-01-01'
 ---
 
 ## What this park actually is
@@ -96,7 +84,7 @@ By late afternoon the light turns gold over the Tonle Sap, and the palace's Thro
 
 This is the park's real rhythm: everything builds toward sunset. As the heat lifts, families arrive with mats and folding chairs, kids run between the trees, and groups do stretching routines or aerobics on the open lawn sections.
 
-Street food carts multiply near the boulevard edge, selling num pang, grilled corn, and iced sugarcane juice. Sit on the grass facing west and you get the palace silhouette on one side and the river turning copper on the other, which is the whole reason locals treat this as their evening living room rather than just a walkway.
+Street food carts multiply near the boulevard edge, selling num pang, grilled corn, and iced sugarcane juice. Sit on the grass facing west, with the river behind you, and you get the palace silhouette against the evening sky, which is the whole reason locals treat this as their evening living room rather than just a walkway.
 
 ## Sharing space with the palace crowds
 
@@ -116,7 +104,7 @@ Locals treat this stretch as free public space, so there's no ticket, no queue s
 
 - Bring small riel notes for street food carts; most vendors don't take cards
 - Arrive in the two hours before sunset for the best light and liveliest crowd
-- Sit on the river side facing west for the palace-and-water view together
+- Sit on the river side facing west for the full view of the palace, with the water at your back
 - Skip weekend late afternoons if you want fewer people; weekday mornings are calmer
 - Dress modestly if you plan to walk into the adjacent Royal Palace or Silver Pagoda grounds afterward
 

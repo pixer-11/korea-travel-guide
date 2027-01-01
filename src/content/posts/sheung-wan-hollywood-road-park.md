@@ -81,7 +81,7 @@ faq:
     a: Man Mo Temple is further along Hollywood Road, and the street's antique shops, Ladder Street, and PMQ are all within a 10-15 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -94,7 +94,7 @@ It's not a grand attraction, and it doesn't try to be. That's the point, a genui
 
 ## Getting there
 
-The park sits directly on Hollywood Road, one level up from Queen's Road Central. From Sheung Wan MTR station (Exit A2), it's a walk of about 10-15 minutes uphill through the neighborhood's steep lanes.
+The park sits directly on Hollywood Road, just west of Possession Street. From Sheung Wan MTR station (Exit A2), it's a walk of about 10-15 minutes uphill through the neighborhood's steep lanes.
 
 Most visitors combine it with Man Mo Temple, further along the street at 124–130 Hollywood Road. Coming from Central, you can also walk up via Ladder Street, one of Hong Kong's old stepped streets.
 

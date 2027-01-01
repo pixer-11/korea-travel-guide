@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: sheung-wan-hollywood-road-park
-srcHash: '1f93d19936dd'
+srcHash: '86e5688cee65'
 title: '할리우드 로드 공원(Hollywood Road Park): 셩완(Sheung Wan) 여행 가이드 (4.0★)'
 description: 할리우드 로드 공원은 셩완(Sheung Wan)의 축린 레인(Chuk Lin Lane) 근처에 자리한 작고 고요한 계단식 공원으로, 관상용 연못과 붉은 기둥의 중국식 정자, 전통 월문(月門)을 중심으로 조성되어 있습니다. 4.0★ (853개 리뷰). 방문객들의 후기, 운영시간, 팁을 소개합니다.
 quickAnswer: 할리우드 로드 공원은 셩완(Sheung Wan)의 축린 레인(Chuk Lin Lane) 근처에 자리한 작고 고요한 계단식 공원으로, 관상용 연못과 붉은 기둥의 중국식 정자, 전통 월문(月門)을 중심으로 조성되어 있습니다. 24시간 개방되며, 태극권을 즐기는 사람들과 주말 방문객들이 오전 중반쯤 몰려들기 전인 오전 7시에서 8시 사이가 가장 한산합니다(평일과 주말 모두 동일). 문무 사당과 셩완 골동품 상점가 사이를 이동하는 길에 20~30분 정도 들러보기 좋습니다.
@@ -28,7 +28,7 @@ faq:
 
 ## 가는 방법
 
-공원은 할리우드 로드(Hollywood Road)에 바로 접해 있으며, 퀸즈 로드 센트럴(Queen's Road Central)보다 한 단 높은 위치에 있습니다. 셩완역(Sheung Wan MTR station, Exit A2)에서 출발하면 동네의 가파른 골목길을 따라 언덕을 오르는 데 약 10\~15분 정도 걸립니다.
+공원은 할리우드 로드(Hollywood Road)에 바로 접해 있으며, 포제션 스트리트(Possession Street) 바로 서쪽에 있습니다. 셩완역(Sheung Wan MTR station, Exit A2)에서 출발하면 동네의 가파른 골목길을 따라 언덕을 오르는 데 약 10\~15분 정도 걸립니다.
 
 대부분의 방문객은 이 길을 따라 더 가면 나오는 할리우드 로드 124\~130번지의 문무 사당(Man Mo Temple)도 함께 둘러봅니다. 센트럴(Central) 쪽에서 온다면 홍콩의 오래된 계단식 거리 중 하나인 래더 스트리트(Ladder Street)를 통해 걸어 올라갈 수도 있습니다.
 

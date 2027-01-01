@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: little-india-veera-flavours
-srcHash: '4d4960a9dbcb'
+srcHash: '793e7d3540ba'
 title: Veera Flavours：小印度美食指南
 description: Veera Flavours 是位于小印度中心地带 Kerbau Road 41 号的一家安得拉风味南印度餐厅，评分高达4.7星，近2000条评价，供应从比亚尼饭到塔利套餐的素食与荤食菜肴，价格中等。
-quickAnswer: Veera Flavours 是一家评分极高(4.7星，近2000条评价)的安得拉风味南印度餐厅，位于小印度中心地带的 Kerbau Road 41 号，供应从比亚尼饭到塔利套餐(thali set)的素食与荤食菜肴，价格中等。建议在工作日上午11:30左右或下午2:30以后前往，可避开午餐高峰。用餐之余，不妨沿 Kerbau Road 和 Campbell Lane 走走逛逛。从小印度地铁站(Little India MRT)A出口或E出口步行仅需5分钟即可到达。
+quickAnswer: Veera Flavours 是一家评分极高(4.7星，近2000条评价)的安得拉风味南印度餐厅，位于小印度中心地带的 Kerbau Road 41 号，供应从比亚尼饭到塔利套餐(thali set)的素食与荤食菜肴，价格中等。建议在工作日上午11:30左右或下午2:30以后前往，可避开午餐高峰。用餐之余，不妨沿 Kerbau Road 和 Campbell Lane 走走逛逛。从小印度地铁站(Little India MRT)E出口步行约2分钟即可到达。
 faq:
   - q: 如何乘坐公共交通前往 Veera Flavours？
-    a: 乘坐地铁至小印度站（Little India Station，东北线或滨海市区线均可到达）,从A出口或E出口出站，步行约5分钟即可到达 Kerbau Road 41号。
+    a: 乘坐地铁至小印度站（Little India Station，东北线或滨海市区线均可到达）,从E出口出站，步行约2分钟即可到达 Kerbau Road 41号。
   - q: 在这里用餐大概需要多少钱？
     a: 以新加坡的物价水平来说属于中等价位。餐厅的菜单页面列出了塔利套餐和比亚尼饭的价格。
   - q: 最推荐点什么菜？
@@ -24,7 +24,7 @@ faq:
 
 ## 交通方式
 
-Veera Flavours 位于 Kerbau Road 41 号，正处于小印度历史核心区。最近的地铁站是小印度站(Little India Station,东北线和滨海市区线均可到达),从A出口或E出口出站后，穿过这片老店屋林立的街区步行约5分钟即可抵达。Kerbau Road 本身是一条适宜步行的短街，两旁是色彩缤纷的历史老店屋，这段步行路本身也是体验的一部分。沿途会经过香料店、花环摊位以及其他餐馆。若乘坐巴士前往，多条线路都会停靠附近的实龙岗路(Serangoon Road,小印度的主干道),从那里步行两分钟即可到达 Kerbau Road。
+Veera Flavours 位于 Kerbau Road 41 号，正处于小印度历史核心区。最近的地铁站是小印度站(Little India Station,东北线和滨海市区线均可到达),从E出口出站后，穿过这片老店屋林立的街区步行约2分钟即可抵达。Kerbau Road 本身是一条适宜步行的短街，两旁是色彩缤纷的历史老店屋，这段步行路本身也是体验的一部分。沿途会经过香料店、花环摊位以及其他餐馆。若乘坐巴士前往，多条线路都会停靠附近的实龙岗路(Serangoon Road,小印度的主干道),从那里步行两分钟即可到达 Kerbau Road。
 
 ## 推荐菜品
 

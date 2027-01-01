@@ -42,7 +42,7 @@ faq:
     a: The Chivay market is a short walk away. The La Calera hot springs and the Inca bridge are just outside town, and Yanque, the next village down the valley, has its own colonial church.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A church at the top of the valley
@@ -106,4 +106,4 @@ The church takes half an hour at most, so pair it with nearby stops:
 - **The Inca bridge (Puente Inca):** a walk to the river crossing on the edge of town, with views up the terraced valley.
 - **Yanque:** the next village down-valley, with its own colonial church and plaza.
 
-Next morning, most itineraries head out early for the Cruz del Cóndor, roughly one and a half to two hours away by road. So if you want to see the parish church, see it the evening you arrive. You probably won't be back in the plaza before you leave.
+Next morning, most itineraries head out early for the Cruz del Cóndor, roughly an hour away by road. So if you want to see the parish church, see it the evening you arrive. You probably won't be back in the plaza before you leave.

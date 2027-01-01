@@ -44,7 +44,7 @@ faq:
   - q: How do I get to the Painted Ladies?
     a: Take the Muni 6 Hayes/Parnassus bus to Hayes and Steiner, or walk up from the Lower Haight/Divisadero area in about 15 minutes. Street parking nearby is limited, so transit, rideshare, or walking is easier than driving.
   - q: Is there an entrance fee?
-    a: No. You can view the houses from the public sidewalk and park at any time. Interior tours of the Blue Painted Lady must be booked in advance.
+    a: No. You can view the houses from the public sidewalk at any time, and the park itself is open from 5am to midnight. Interior tours of the Blue Painted Lady must be booked in advance.
   - q: What's the best time of day to photograph them?
     a: Late afternoon and early evening, when the light rakes across the house facades from the west; mornings can leave the row slightly backlit.
   - q: How long should I plan to spend here?
@@ -53,7 +53,7 @@ faq:
     a: The owner of the Blue Painted Lady offers interior tours booked in advance. The other homes are private, so enjoy the exterior view from Alamo Square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 You come up out of the Western Addition on foot, or you climb out of a rideshare on Hayes Street, and for a moment you don't see them. Alamo Square is a green hill dotted with palms and eucalyptus, and the houses are tucked along its eastern edge. Then you crest the slope and there they are: seven Victorian houses in a tidy row on Steiner Street, gables and turrets stacked up in candy-box colors, with the glass towers of the Financial District rising behind them like a set change.

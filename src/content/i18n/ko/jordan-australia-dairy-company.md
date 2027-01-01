@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: jordan-australia-dairy-company
-srcHash: '7be02823b3ab'
+srcHash: '1b7ae1b6acee'
 title: '호주우유회사(Australia Dairy Company): 조던(Jordan)에서 뭘 먹을까 (4.0★)'
 description: 조던(Jordan)에 자리한 호주우유회사(Australia Dairy Company)는 탱글탱글한 스팀 밀크 푸딩과 부드러운 스크램블 에그 토스트로 유명한 전설적인 차찬텡입니다. 직원들의 빠른 손놀림만큼 손님의 빠른 대응도 요구되는 곳이죠. 4.0★(리뷰 6,673개). 방문객들의 생생한 후기와 영업시간, 팁을 정리했습니다.
 quickAnswer: 조던(Jordan)에 자리한 호주우유회사(Australia Dairy Company)는 탱글탱글한 스팀 밀크 푸딩과 부드러운 스크램블 에그 토스트로 유명한 전설적인 차찬텡입니다. 직원들이 빠르게 움직이는 만큼 손님에게도 빠른 대응을 기대하는 곳입니다. 목요일을 제외하고 매일 오전 7시 30분부터 오후 10시까지 영업하며 항상 붐비므로, 최악의 대기 줄을 피하려면 오픈 직후나 오후 중반 시간대를 노리는 것이 좋습니다. 합석 테이블, 현금 우선 결제 문화가 자리 잡고 있으며 가격은 확실히 서민적인 수준을 유지하고 있습니다.
@@ -13,7 +13,7 @@ faq:
   - q: 가장 한산한 방문 시간대는 언제인가요?
     a: 주말에는 오전 10시부터 오후 9시까지 계속 붐비므로, 평일 오전 7시 30분 오픈 시간에 맞추거나 오후 중반의 한산한 시간대를 노리는 것이 가장 긴 줄을 피하는 방법입니다.
   - q: MTR로는 어떻게 가나요?
-    a: 조던역(Jordan MTR station, 츠안완선/Tsuen Wan Line) A출구로 나와 파크스 스트리트(Parkes Street)를 따라 조금만 걸으면 도착합니다.
+    a: 조던역(Jordan MTR station, 츠안완선/Tsuen Wan Line) C2출구로 나와 바우링 스트리트(Bowring Street)를 따라 파크스 스트리트(Parkes Street)까지 조금만 걸으면 도착합니다.
   - q: 예상 비용은 어느 정도인가요?
     a: 홍콩 물가 기준으로 보면 서민적인 가격대입니다. 계란 요리와 토스트, 차까지 곁들인 한 끼 식사치고는 비교적 저렴한 편이지만, 결제는 현금이 더 안전합니다.
 ---
@@ -36,7 +36,7 @@ faq:
 
 ## 찾아가는 방법
 
-호주우유회사(Australia Dairy Company)는 조던(Jordan) 파크스 스트리트(Parkes Street) 47번지에 있으며, 츠안완선(Tsuen Wan Line) 조던역(Jordan MTR station)에서 걸어서 금방입니다. A출구로 나와 파크스 스트리트를 따라 걷다 보면, 간판보다 줄부터 먼저 눈에 들어올 겁니다.
+호주우유회사(Australia Dairy Company)는 조던(Jordan) 파크스 스트리트(Parkes Street) 47번지에 있으며, 츠안완선(Tsuen Wan Line) 조던역(Jordan MTR station)에서 걸어서 금방입니다. C2출구로 나와 바우링 스트리트를 따라 파크스 스트리트 쪽으로 걷다 보면, 간판보다 줄부터 먼저 눈에 들어올 겁니다.
 
 템플 스트리트 야시장(Temple Street Night Market)이나 조던/야우마테이(Jordan/Yau Ma Tei) 일대를 걷던 중이라면 몇 분 거리라 부담 없이 들르기 좋습니다. 자리에 앉으면 테이블 회전이 빠른 편이라, 대부분의 방문객은 줄 서는 시간까지 합쳐 20\~30분 정도면 식사를 마칩니다.
 

@@ -47,7 +47,7 @@ faq:
     a: Yes, you must carry a boleto turístico and official ID for the checkpoint on the road into the valley. If you booked online, bring the same ID you used to book. Tours usually handle it; the current price is posted at the checkpoint.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Terraces before the drop
@@ -66,7 +66,7 @@ Public buses leave from Arequipa's Terminal Terrestre. Most visitors join a one-
 
 ## Cruz del Cóndor at mid-morning
 
-The condors are why most people come. Cruz del Cóndor is a railed stone viewpoint about 40 km past Chivay, roughly an hour and a half by road. The canyon walls fall away sharply beneath it, with the Colca River far below.
+The condors are why most people come. Cruz del Cóndor is a railed stone viewpoint about 40 km past Chivay, roughly an hour by road. The canyon walls fall away sharply beneath it, with the Colca River far below.
 
 Andean condors roost on the cliffs overnight. As the sun warms the rock, thermals rise and the birds lift off, often gliding close enough to see the white ruff at the neck. Morning, broadly 8am to 10am, is the classic window, and tours schedule around it.
 
@@ -78,7 +78,7 @@ The road between Chivay and Cabanaconde passes a string of small towns, each wit
 
 - **Yanque**, with its square where traditional dances are often performed for morning tour groups
 - **Maca**, a quick stop with a church and craft stalls
-- **Pinchollo**, near a roadside geyser-steam vent and terrace views
+- **Pinchollo**, with terrace views and a geyser about 9 km from the village
 - **Cabanaconde**, the trekking base at the canyon's deeper end
 
 Watch the hats. Collagua women traditionally wear tall white hats, while Cabana women wear flat embroidered ones. The embroidery, bright and dense with flowers, also appears on the skirts and vests sold in Chivay's market.

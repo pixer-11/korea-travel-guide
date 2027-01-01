@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monza-parco-di-monza
-srcHash: 'f19906363660'
+srcHash: '3f8f5382d4c7'
 title: Guía de viaje del Parco di Monza
 description: El Parco di Monza es uno de los parques amurallados más grandes de Europa (unas 700 hectáreas), y rodea la Villa Reale y el Autodromo Nazionale Monza.
 quickAnswer: 'El Parco di Monza es uno de los parques amurallados más grandes de Europa (unas 700 hectáreas), y rodea la Villa Reale y el Autodromo Nazionale Monza. Ve temprano un día laborable por la mañana para evitar las multitudes: las bicicletas, los picnics y las vías públicas del circuito de F1 hacen que sea fácil dedicarle medio día o un día completo. Entra por la Porta Monza o la Porta Vedano y dirígete a los jardines de la Villa Reale o da una vuelta por las carreteras públicas que rodean el circuito.'
@@ -29,6 +29,8 @@ Así que encontrarás senderos para caballos, un campo de golf, canchas de tenis
 El parque se encuentra justo en el límite del centro histórico de Monza, a unos 30 minutos a pie o un breve trayecto en el autobús Z221 desde la estación de tren de Monza (en la línea Milano-Chiasso, aproximadamente 15-20 minutos desde Milano Centrale o Milano Porta Garibaldi). Porta Monza y Porta Vedano son las dos entradas principales que usa la mayoría de los visitantes; si vienes en coche para una carrera o un evento en el Autodromo, hay un aparcamiento específico junto a Viale Brianza, aunque suele llenarse rápido los días de evento.
 
 La bicicleta es una opción realmente buena aquí: las avenidas amplias y llanas del parque están hechas para eso, y podrás recorrer mucho más terreno que a pie.
+
+Las puertas peatonales abren todos los días a las 7:00 y cierran a las 21:30 del 27 de marzo al 24 de octubre, y a las 20:30 del 25 de octubre al 26 de marzo.
 
 ## Qué ver y hacer
 

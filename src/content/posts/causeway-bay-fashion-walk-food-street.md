@@ -41,14 +41,14 @@ faq:
   - q: Is it a street-food market?
     a: No, the name is misleading. It's a short pedestrian lane of restaurants, with menus, table service and seats both indoors and outdoors.
   - q: What can I eat there?
-    a: Noodles, pho, pizza, steak and Korean bar food, plus speciality coffee, craft beer and cocktails. Hao Tang Hao Mian and Brass Spoon both have a Bib Gourmand recommendation from the Michelin Guide.
+    a: Noodles, pho, pizza, steak and Korean bar food, plus speciality coffee, craft beer and cocktails.
   - q: What time is quietest?
     a: Weekday afternoons and evenings. Weekends get busy from about 1pm and stay that way until around 9pm, so book ahead if you want dinner on a Saturday or Sunday.
   - q: What's nearby?
     a: Victoria Park is right next to Fashion Walk, and Times Square is an 8 to 10 minute walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 Food Street (食街) sounds like a row of snack stalls. It isn't one. This is the restaurant lane of Fashion Walk, the shopping precinct between Causeway Bay station and Victoria Park, and most places here have menus, waiters and tables both inside and out.
 
@@ -68,7 +68,7 @@ From Times Square or Sogo, allow 8 to 10 minutes. The pavements are flat all the
 
 Tenants change, as they do in any mall. Fashion Walk names these among its restaurants:
 
-- **Noodles:** Hao Tang Hao Mian, and pho at Brass Spoon. The Michelin Guide has given both a Bib Gourmand recommendation.
+- **Noodles:** Hao Tang Hao Mian, and pho at Brass Spoon.
 - **Pizza:** JACOMAX, a Hong Kong brand.
 - **Steak:** Flat Iron Steak.
 - **Korean:** GYOJASANG, an izakaya-style bar with food.

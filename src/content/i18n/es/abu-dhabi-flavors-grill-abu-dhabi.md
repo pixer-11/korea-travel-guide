@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: abu-dhabi-flavors-grill-abu-dhabi
-srcHash: 'ccbdba5f7ca9'
+srcHash: '69a5d8129646'
 title: 'Flavors Grill: dónde comer en Abu Dabi (4,9★)'
-description: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media.
-quickAnswer: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media. Conviene ir un día entre semana, cerca de la hora de apertura o a media tarde, para evitar el ajetreo de la cena; si se llega después de las 20:00, es probable tener que compartir mesa o esperar turno.
+description: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes cocinadas a fuego abierto delante del cliente, a precios de gama media.
+quickAnswer: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes cocinadas a fuego abierto delante del cliente, a precios de gama media. Conviene ir un día entre semana, cerca de la hora de apertura o a media tarde, para evitar el ajetreo de la cena; si se llega después de las 20:00 sin reserva, hay que contar con esperar.
 faq:
   - q: ¿Hace falta reservar en Flavors Grill Abu Dabi?
-    a: Lo habitual es ir sin reserva, pero si llegas hacia el mediodía para almorzar o hacia las 6 de la tarde para cenar, tendrás más probabilidades de conseguir mesa rápido.
+    a: El restaurante admite reservas a través de su página web. Reservar es la forma más segura de conseguir mesa, sobre todo para cenar.
   - q: ¿Cuánto cuesta comer allí?
-    a: El nivel de precio indicado corresponde a la gama media, lo que sugiere que una comida completa con fuente para compartir tiene un precio moderado, ni económico ni de lujo; conviene confirmar los precios vigentes del menú el mismo día, ya que pueden cambiar.
+    a: Cabe esperar precios de gama media, ni económicos ni de lujo; conviene confirmar los precios vigentes del menú el mismo día, ya que pueden cambiar.
   - q: ¿Cómo se llega a Mina Street / Mina Zayed sin coche propio?
     a: Abu Dabi no cuenta con metro, así que los taxis o las aplicaciones de transporte como Careem y Uber son la forma más práctica de llegar al distrito portuario desde el centro o desde la Corniche, con un trayecto de entre 15 y 25 minutos aproximadamente.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Las tardes entre semana (martes y miércoles, de 13:00 a 15:00) resultan más tranquilas que las noches de jueves a sábado, que son las franjas de mayor afluencia en un restaurante tan popular.
   - q: ¿Qué se recomienda pedir?
-    a: Los clásicos a la parrilla de carbón, como las fuentes de grill mixto, el shish tawook, las chuletas de cordero y el kofta, servidos con salsa de ajo, hummus y pan de pita, constituyen el corazón de este tipo de parrilla.
+    a: Aquí lo importante es la carne de la parrilla a fuego abierto. El restaurante cocina sin electricidad ni gas y prepara la carne delante de ti.
 ---
 
 ## Por qué ir
 
-Flavors Grill Abu Dabi ha acumulado uno de los mayores números de reseñas de todo el emirato: más de 39.000 valoraciones con una media de 4,9 estrellas. Esa cifra lo sitúa firmemente en el territorio de los locales "muy populares", lejos de ser un secreto tranquilo entre vecinos. El atractivo es sencillo: parrillas de carbón a la vista, generosas fuentes para compartir y una carta centrada en carnes asadas al estilo levantino y del Golfo, servidas rápido y calientes.
+Flavors Grill Abu Dabi ha acumulado uno de los mayores números de reseñas de todo el emirato: más de 39.000 valoraciones con una media de 4,9 estrellas. Esa cifra lo sitúa firmemente en el territorio de los locales "muy populares", lejos de ser un secreto tranquilo entre vecinos. El atractivo es sencillo: puestos de cocina en directo y carne preparada delante del cliente en una parrilla a fuego abierto, sin electricidad ni gas.
 
-Es el tipo de restaurante donde el propio volumen de clientes habituales hace la publicidad, sin necesidad de aparecer en una revista de diseño ni de contar con un chef mediático.
+El restaurante también cuida especialmente la iluminación, la música y el ambiente.
 
 ## Cómo llegar
 
@@ -32,9 +32,9 @@ Si se viene desde la Corniche o desde Yas Island, conviene calcular entre 15 y 2
 
 ## Qué comer
 
-La columna vertebral de la carta son las brochetas a la parrilla de carbón: shish tawook, chuletas de cordero, kofta y fuentes de grill mixto pensadas para compartir. En los restaurantes de este estilo en la zona de Mina Zayed es habitual acompañar los platos principales a la parrilla con salsa de ajo (toum), hummus, tabulé, encurtidos y pan de pita recién hecho, y el elevado número de reseñas de Flavors Grill sugiere que son precisamente las fuentes de carne a la parrilla y las bandejas combinadas las que hacen que la gente repita.
+Cuenta con que la carne a la parrilla sea la base de la comida. Según el restaurante, todo lo que prepara llega directamente del mercado ese mismo día.
 
-Con un nivel de precio situado en la gama media, hay que esperar tarifas propias de un restaurante informal más que de alta cocina; resulta razonable para una comida completa con fuente compartida, aunque conviene confirmar los precios vigentes del menú in situ o a través de las aplicaciones de reparto, ya que estos detalles cambian con el tiempo.
+Con un nivel de precio situado en la gama media, no hay que esperar precios ni económicos ni de alta cocina, y conviene consultar la carta antes de pedir, ya que los precios cambian.
 
 ## Mejor momento para ir
 
@@ -46,13 +46,13 @@ Los meses más frescos, de noviembre a marzo, también hacen que las mesas al ai
 
 Dada la afluencia que ya atrae este restaurante, la estrategia más inteligente no consiste en buscar una entrada secreta ni un truco de horario que no existe, sino en programar la visita esquivando las dos franjas de mayor ajetreo (las cenas de jueves a sábado y, en general, el tramo de 20:00 a 22:00) y acudir mejor un día entre semana por la tarde.
 
-En parrillas como esta, en Mina Zayed, lo habitual es entrar sin reserva más que pedir cita formal, así que llegar un poco antes de las horas típicas de comida (mediodía o las 18:00) mejora las probabilidades de sentarse de inmediato.
+El restaurante admite reservas a través de su página web, así que reservar es la forma más segura de conseguir mesa en las horas de más afluencia.
 
 El pago suele aceptarse tanto con tarjeta como en efectivo, como en la mayoría de los restaurantes independientes de la zona; llevar algo de efectivo de reserva es sensato, ya que en los establecimientos más pequeños del distrito portuario no siempre está garantizado que los datáfonos funcionen. Dar propina no es obligatorio en los Emiratos Árabes Unidos, pero redondear la cuenta o dejar un 10% es habitual y se agradece cuando el servicio ha sido atento.
 
-El error más común entre los visitantes es tratar la comida como una parada rápida de 20 minutos; como las fuentes de grill mixto se cocinan al momento y el restaurante suele estar muy concurrido, conviene reservar más tiempo del que se dedicaría a un bocado rápido.
+El error más común entre los visitantes es tratar la comida como una parada rápida de 20 minutos; como se cocina en directo y el restaurante suele estar muy concurrido, conviene reservar más tiempo del que se dedicaría a un bocado rápido.
 
-Quienes no hablen árabe no tendrán problema: el personal de las parrillas concurridas como esta suele estar acostumbrado a atender a clientes de habla inglesa, así que pedir por el nombre del plato (grill mixto, shish tawook, kofta) funciona perfectamente sin necesidad de conocer frases en el idioma local.
+Quienes no hablen árabe no tendrán problema: el personal de las parrillas concurridas como esta suele estar acostumbrado a atender a clientes de habla inglesa, así que pedir por el nombre del plato funciona perfectamente sin necesidad de conocer frases en el idioma local.
 
 ## Qué visitar cerca
 

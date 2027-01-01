@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-obelisk
-srcHash: '7ef8b9924627'
+srcHash: '5e59dfa4ff47'
 title: 'El Obelisco: guía de viaje de Buenos Aires (4.6★)'
 description: En pleno barrio porteño de San Nicolás, sobre la Plaza de la República, se alza el Obelisco, donde se cruzan la Avenida 9 de Julio y la Avenida Corrientes. Tiene una valoración de 4.6★ (187,019 reseñas). Aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En pleno barrio porteño de San Nicolás, sobre la Plaza de la República, se alza el Obelisco, justo donde se cruzan la Avenida 9 de Julio y la Avenida Corrientes. Puede verlo desde fuera a cualquier hora y, justo debajo, tienen parada tres líneas de subte (B, C y D). El mirador de la cima abre de domingo a miércoles de 9:00 a 21:00 y de jueves a sábado de 9:00 a 23:45. Basta con dedicarle entre 20 y 30 minutos, aunque también sirve de punto de partida para recorrer los teatros y pizzerías de Corrientes o para caminar hasta el Teatro Colón.
@@ -22,7 +22,7 @@ faq:
 
 El tránsito lo rodea por todos lados. Por la Avenida 9 de Julio desfilan anchas franjas de coches y autobuses, además de los carriles rojos del Metrobus. La Avenida Corrientes la atraviesa y la Diagonal Norte desemboca en ella en ángulo. Así, el Obelisco queda sobre una isleta en la que confluyen tres grandes vías.
 
-El fuste, liso y de tono claro, mide unos 67 metros y tiene una pequeña ventana cerca de la punta. No hay estatua ni fuente ni adorno alguno. Todo el diseño descansa en esa austeridad, y gracias a ella el monumento se distingue con nitidez a varias cuadras de distancia desde cualquiera de esas avenidas.
+El fuste, liso y de tono claro, mide unos 67 metros y tiene cuatro pequeñas ventanas cerca de la punta. No hay estatua ni fuente ni adorno alguno. Todo el diseño descansa en esa austeridad, y gracias a ella el monumento se distingue con nitidez a varias cuadras de distancia desde cualquiera de esas avenidas.
 
 ## La memoria de la piedra
 

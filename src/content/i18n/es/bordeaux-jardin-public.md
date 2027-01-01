@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bordeaux-jardin-public
-srcHash: '5d5342ab3615'
+srcHash: 'f1fe8010fe56'
 title: 'Jardin public: Guía de viaje de Burdeos (4,6★)'
 description: 'El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el borde occidental del barrio de Chartrons, abierto todos los días desde las 7:00. 4,6★ (14.726 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el borde occidental del barrio de Chartrons, abierto todos los días desde las 7:00. En invierno cierra a las 18:00 y en verano llega a estar abierto hasta las 21:00. Se trata de un lugar muy visitado, así que las mañanas resultan más tranquilas que las tardes de fin de semana. Merece la pena acercarse por el lago, los senderos del arboreto y el museo de historia natural que alberga, y conviene reservar una hora o dos para la visita.
@@ -32,9 +32,9 @@ Bancos bordean la orilla del agua, y es en esta zona donde el parque se muestra 
 
 El Muséum de Bordeaux, el museo de historia natural de la ciudad, se encuentra dentro del propio parque y cierra los lunes y la mayoría de los días festivos. Reúne colecciones sobre la fauna regional, piezas de taxidermia y los ecosistemas de Aquitania, y resulta una buena alternativa si llueve durante la visita.
 
-También funciona en el recinto un teatro de marionetas (théâtre de marionnettes), con funciones que suelen programarse los fines de semana y durante las vacaciones escolares, dirigidas a un público infantil. Conviene consultar los horarios vigentes localmente, ya que los días de función varían según la temporada.
+También funciona en el recinto un teatro de marionetas (théâtre de marionnettes), con funciones que suelen programarse los fines de semana y durante las vacaciones escolares, dirigidas a un público infantil. Conviene consultar los horarios vigentes localmente, ya que los días de función varían según la temporada. Sin embargo, del 26 de diciembre de 2026 al 10 de febrero de 2027, su compañía Guignol Guérin actúa fuera del parque, en el Hôtel de Ragueneau, 71 rue du Loup.
 
-Ambos espacios se encuentran dentro de los límites del parque, de modo que no hace falta salir del recinto para combinar el paseo al aire libre con una visita cubierta. Si se piensa recorrer el museo con calma, conviene reservar entre 45 minutos y una hora adicional.
+Fuera de esas fechas de invierno, ambos espacios se encuentran dentro de los límites del parque, de modo que no hace falta salir del recinto para combinar el paseo al aire libre con una visita cubierta. Si se piensa recorrer el museo con calma, conviene reservar entre 45 minutos y una hora adicional.
 
 ## Cómo evitar las aglomeraciones
 
@@ -42,6 +42,6 @@ El Jardin public es uno de los espacios verdes más visitados de Burdeos, por lo
 
 Los vecinos lo usan a esa hora como circuito para correr o pasear al perro antes de ir a trabajar, más que como lugar de descanso. Las bicicletas y los patinetes son habituales en los caminos principales de grava, así que quien busque tranquilidad en lugar de tránsito constante hará bien en mantenerse en los céspedes exteriores.
 
-Las mañanas entre semana son notablemente más tranquilas que el periodo que va del mediodía a última hora de la tarde los fines de semana. Lo mismo ocurre entre semana después de las 18:00, salvo en invierno, cuando el parque cierra a las 18:00. No hay taquilla ni verja, así que basta con entrar y salir por cualquiera de las diversas entradas que el parque tiene desde la calle.
+Las mañanas entre semana son notablemente más tranquilas que el periodo que va del mediodía a última hora de la tarde los fines de semana. Lo mismo ocurre entre semana después de las 18:00, salvo en invierno, cuando el parque cierra a las 18:00. No se paga entrada, así que durante el horario de apertura basta con entrar y salir por cualquiera de las diversas entradas que el parque tiene desde la calle.
 
-Conviene llevar una baguette y queso para comer sobre el césped, ya que el parque en sí no cuenta con puestos de comida propios. Las calles cercanas de Chartrons ofrecen panaderías y bares de vinos para quienes prefieran comer antes o después de la visita.
+Se puede llevar una baguette y queso para comer sobre el césped, o parar en L'Orangerie, el café que hay dentro del parque. Las calles cercanas de Chartrons ofrecen panaderías y bares de vinos para quienes prefieran comer antes o después de la visita.

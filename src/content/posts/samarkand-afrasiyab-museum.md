@@ -72,7 +72,7 @@ faq:
     a: Bibi-Khanym Mosque and Shah-i-Zinda necropolis are both a short drive away, and the Afrasiyab mound itself is right behind the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -86,17 +86,17 @@ Everything else in the two-story building (coins, ossuaries, ceramics, excavated
 
 The museum stands on Toshkent yo'li, on the edge of the Afrasiyab archaeological mound, a short taxi or walk north of the old city.
 
-Most visitors combine it with the Bibi-Khanym Mosque and the Shah-i-Zinda necropolis, both a few minutes away by car. If you're walking from the Registan, plan on 20-25 minutes uphill.
+Most visitors combine it with the Bibi-Khanym Mosque and the Shah-i-Zinda necropolis, both a few minutes away by car. If you're walking from the Registan, plan on at least half an hour, partly uphill.
 
 Taxis and ride-hailing apps are cheap and easy in Samarkand. Just confirm the driver knows you mean "Afrasiyab muzeyi" rather than the mound itself, since both share the name.
 
 ## What you'll see inside
 
-The ground floor sets the timeline: flint tools, pottery shards, and burial ossuaries pulled from the surrounding mound. The old city stood there from roughly the 7th century BC until Genghis Khan's army destroyed it in the 13th century.
+The display rooms set the timeline: flint tools, pottery shards, and burial ossuaries pulled from the surrounding mound. The old city stood there from roughly the 7th century BC until Genghis Khan's army destroyed it in the 13th century.
 
 Coins trace the city's changing rulers (Greek, Sogdian, Arab, Timurid) in a handful of display cases that reward slow reading if you like numismatics.
 
-Upstairs is the fresco room. The lighting is dim to protect the pigment, so give your eyes a moment to adjust before the scene resolves out of the wall.
+And then there is the fresco room. The lighting is dim to protect the pigment, so give your eyes a moment to adjust before the scene resolves out of the wall.
 
 A scale model of ancient Afrasiyab nearby helps you picture the city that once stood where the empty mound now sits.
 
@@ -115,7 +115,7 @@ Because it's under-the-radar compared to Samarkand's headline sites, even a mode
 Treat this as a 45-minute stop, not a half-day museum crawl. The collection is small and focused, and lingering past that mostly means re-reading the same captions.
 
 - Arrive right at 9am on a weekday for the emptiest fresco room.
-- Head upstairs first if you only have limited time. The fresco is the reason to come, and it's easy to run out of energy for it after the ground floor.
+- Head to the fresco room first if you only have limited time. The fresco is the reason to come, and it's easy to run out of energy for it after the other displays.
 - Ask at the desk about English-language placards; captions vary in detail, and a guide or app can fill gaps on the coin and ceramic cases.
 - Walk the mound itself afterward, even briefly. It's free, unmarked in most itineraries, and gives you the scale of the vanished city the museum only sketches indoors.
 

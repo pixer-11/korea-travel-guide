@@ -94,13 +94,13 @@ faq:
       time if you plan to eat at the surrounding food stalls or shop seriously.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2027-01-01'
 ---
 The dome is the first thing that makes sense of the whole building. Painted mustard yellow and cast in reinforced concrete, it rises above four wings that stretch out like a cross, an Art Deco design finished in 1937 when this was reportedly one of the largest markets in Asia. Stand under the central rotunda and you can see how the whole structure funnels light and air down into the stalls below, a piece of engineering doing double duty as a covered bazaar.
 
 ## Phsar Thmei, not just "Central Market"
 
-Cambodians call it Phsar Thmei, meaning New Market, because it replaced an older marshland market on the same site nearly a century ago. Street 51 is its address, but ask any tuk-tuk driver for "Central Market" and they'll know it just as well by the Khmer name. The building itself, restored with French development funding in the 2000s, keeps its original yellow paint and the cross-shaped footprint intact.
+Cambodians call it Phsar Thmei, meaning New Market, and it was built on drained marshland nearly a century ago. Street 51 is its address, but ask any tuk-tuk driver for "Central Market" and they'll know it just as well by the Khmer name. The building itself, restored with French development funding in the 2000s, keeps its original yellow paint and the cross-shaped footprint intact.
 
 Under the dome sit the gold and silver dealers, rows of small glass counters where dozens of vendors sell jewelry side by side. That's the priciest, most concentrated section, and also the most orderly: prices are chalked or whispered, and haggling here is gentler than in the clothing aisles. The four arms radiating outward hold everything else.
 

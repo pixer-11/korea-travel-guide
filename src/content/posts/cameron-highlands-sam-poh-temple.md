@@ -60,7 +60,7 @@ place:
 tags:
   - cameron highlands
   - historic site
-quickAnswer: Sam Poh Temple is a large, brightly painted Buddhist temple complex on the edge of Brinchang, open daily 8am–5pm with free entry. It's calmest on weekdays or right at 8am on weekends. Avoid 10am–4pm Saturday and Sunday when tour groups peak. Budget 45 minutes to an hour, and pair it with the nearby strawberry farm or Boh tea estate.
+quickAnswer: Sam Poh Temple is a large, brightly painted Buddhist temple complex on the edge of Brinchang, open daily 8am–5pm with free entry. It's calmest on weekdays or right at 8am on weekends. Avoid 10am–4pm Saturday and Sunday when tour groups peak. Budget 45 minutes to an hour, and pair it with the nearby strawberry farm or Boh tea estate, which is closed on Mondays except during school and public holidays.
 faq:
   - q: What are the opening hours?
     a: Daily, 8:00 AM to 5:00 PM, with no variation by day of the week.
@@ -74,7 +74,7 @@ faq:
     a: 45 minutes to an hour is enough to see the gate, courtyards, main hall and upper terrace without rushing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -84,7 +84,7 @@ It's not subtle. The gate alone is painted in reds, yellows and greens bright en
 
 ## What you'll see
 
-Climb the steps and the layout reveals itself in stages. There's a lower courtyard with dragon-carved pillars, a turtle pond where visitors release turtles for merit, and an upper terrace with sweeping views over Brinchang's cabbage-patch hillsides.
+Climb the steps and the layout reveals itself in stages. There's a lower courtyard with dragon-carved pillars and an upper terrace with sweeping views over Brinchang's cabbage-patch hillsides.
 
 Inside the main hall, look for:
 
@@ -98,7 +98,7 @@ Photographers linger longest at the gate itself. Its tiled roofline and dragon m
 
 Sam Poh Temple sits on Jalan Pecah Batu, on the edge of Brinchang town, close enough to walk from most guesthouses there. If you're coming from Tanah Rata, about 5 km down the road, take a taxi or Grab, as it's too far for a quick walk.
 
-Many visitors fold it into a loop with the Big Red Strawberry Farm and the Boh Sungai Palas Tea Estate, both a short drive further up. Buses and shared taxis heading toward Brinchang town pass close to the turnoff.
+Many visitors fold it into a loop with the Big Red Strawberry Farm and the Boh Sungai Palas Tea Estate, both a short drive further up. The Boh tea garden is closed on Mondays, except during school and public holidays. Buses and shared taxis heading toward Brinchang town pass close to the turnoff.
 
 ## When to go
 

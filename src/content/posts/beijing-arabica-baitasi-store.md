@@ -13,7 +13,7 @@ faq:
   - q: Where exactly is % Arabica Baitasi Store?
     a: It’s at 72 Baitasi Dongjiadao (西城区白塔寺东夹道72号) in Beijing’s Xicheng district. The coffee brand calls the street Baitasi East Alley.
   - q: Which metro exit should I use?
-    a: Take metro Line 2 to Fuchengmen station and walk from Exit C to the White Pagoda Temple area.
+    a: Take metro Line 2 to Fuchengmen station and walk from Exit B to the White Pagoda Temple area.
   - q: What makes this branch different from other % Arabica cafés?
     a: According to the manager, it was the brand’s first café with an open-air courtyard in a hutong. A French design studio combined traditional timber and brickwork with an elliptical steel frame.
   - q: What can I have with my coffee?
@@ -29,7 +29,7 @@ heroImage:
   focus:
     x: 55
     'y': 45
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 Look up from the courtyard at % Arabica Baitasi Store and a long curve of steel frames a patch of sky. When the Beijing branch opened in December 2024, its manager said it was the first % Arabica café with an open-air courtyard in a hutong.
@@ -50,6 +50,6 @@ Kenneth Shoji founded % Arabica and serves as its creative director. He opened h
 
 The address is 72 Baitasi Dongjiadao (西城区白塔寺东夹道72号), in Xicheng district. In its English-language store finder, % Arabica lists the branch as Baita Si and the street as Baitasi East Alley.
 
-To reach the White Pagoda Temple area on foot, take Beijing metro Line 2 to Fuchengmen station and leave by Exit C.
+To reach the White Pagoda Temple area on foot, take Beijing metro Line 2 to Fuchengmen station and leave by Exit B, on the northeast side.
 
 In December 2024, the manager said customers often waited outside before the café opened for the day, even in cold weather.

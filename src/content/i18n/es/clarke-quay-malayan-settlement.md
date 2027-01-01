@@ -1,56 +1,48 @@
 ---
 lang: es
 slug: clarke-quay-malayan-settlement
-srcHash: '340f08b58692'
+srcHash: '69a502289e00'
 title: 'Malayan Settlement: dónde comer en Clarke Quay'
-description: 'Malayan Settlement es un restaurante de fusión peranakan-occidental ubicado en el Block B de Clarke Quay (3 River Valley Rd, #1-03), a pocos minutos a pie de Clarke Quay.'
-quickAnswer: 'Malayan Settlement es un restaurante de fusión peranakan-occidental ubicado en el Block B de Clarke Quay (3 River Valley Rd, #1-03), a pocos minutos a pie de la estación Clarke Quay MRT (Línea NEW/NE, Salida E). Tiene una calificación de 4.8 sobre más de 1,300 reseñas, y es conocido por reinterpretar los sabores malayo-peranakan —piensa en rendang, sambal y gula melaka— en steaks, pastas y platos para compartir. Ve un día entre semana antes de las 7pm para conseguir mesa sin mucha espera, y reserva con anticipación si vienes un viernes o sábado por la noche.'
+description: 'Malayan Settlement es un café-restaurante con certificación halal ubicado en el Block B de Clarke Quay (3 River Valley Rd, #1-03), a pocos minutos a pie de la estación Clarke Quay MRT (Línea North East, Salida E).'
+quickAnswer: 'Malayan Settlement es un café-restaurante con certificación halal ubicado en el Block B de Clarke Quay (3 River Valley Rd, #1-03), a pocos minutos a pie de la estación Clarke Quay MRT (Línea North East, Salida E). Sirve clásicos de café occidental como croissants, sándwiches, ensaladas y café, junto a platos con sabor local como el risotto de nasi lemak y la pasta con gambas. Ve un día entre semana antes de las 7pm para conseguir mesa sin mucha espera, y reserva con anticipación si vienes un viernes o sábado por la noche.'
 faq:
   - q: ¿Cómo llego a Malayan Settlement en transporte público?
-    a: 'Toma la Línea North East hasta la estación Clarke Quay MRT y usa la Salida E, que lleva directamente al complejo de Clarke Quay. El restaurante está en el Block B, #1-03, a unos 5 minutos a pie desde la salida.'
+    a: 'Toma la Línea North East hasta la estación Clarke Quay MRT y usa la Salida E; después, cruza el río Singapur hasta Clarke Quay. El restaurante está en el Block B, #1-03, a unos 5 minutos a pie desde la salida.'
   - q: ¿Necesito reservar?
     a: No siempre es obligatorio, pero se recomienda encarecidamente para las cenas de viernes y sábado dada su popularidad y el ambiente nocturno de Clarke Quay. Las cenas entre semana antes de las 7pm suelen ser más fáciles de conseguir sin reserva.
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
     a: Una cena temprana entre semana (5:30–6:30pm, de martes a jueves) o el almuerzo son los momentos más tranquilos. Las noches de fin de semana coinciden con las horas más concurridas de la vida nocturna de Clarke Quay.
   - q: ¿Qué debería pedir?
-    a: Comienza con un plato principal a la parrilla con influencia de rendang o sambal, añade un plato de pasta o arroz para comparar el estilo fusión, y termina con un postre de gula melaka (azúcar de palma), que es un sabor característico de la casa.
+    a: Prueba el risotto de nasi lemak o la pasta con gambas, y añade un batido de ondeh, rematado con gula melaka (azúcar de palma).
   - q: ¿Está a poca distancia de otras atracciones de Clarke Quay?
     a: 'Sí: el paseo del río Singapur (Singapore River), el puente Read Bridge y el Fort Canning Park están todos a entre 5 y 10 minutos a pie, lo que facilita combinarlo con un paseo nocturno junto al río.'
 ---
 
 ## Por qué ir
 
-Clarke Quay es conocido sobre todo por sus clubes junto al río, cadenas de restaurantes y mariscos a precio turístico, así que un restaurante con una calificación de 4.8 en más de 1,300 reseñas destaca por sí solo. La propuesta de Malayan Settlement es sencilla pero está bien ejecutada: toma el vocabulario de sabores de la cocina peranakan y malaya —pastas de especias para rendang, belacan, gula melaka, sambal— y lo aplica a un menú de estilo occidental de steaks, pastas y platos a la parrilla.
-
-El resultado se siente como comida reconfortante de fusión y no como un truco, y se ha convertido en un verdadero atractivo tanto para singapurenses como para visitantes que se alojan cerca del río.
+Clarke Quay es conocido sobre todo por sus clubes junto al río, cadenas de restaurantes y mariscos a precio turístico, pero Malayan Settlement es una parada de otro tipo: un café con certificación halal junto al río que sirve croissants, sándwiches, ensaladas y café, además de platos con sabor local.
 
 ## Cómo llegar
 
-El restaurante está ubicado en 3 River Valley Road, Block B, #1-03, dentro del complejo gastronómico y de entretenimiento de Clarke Quay, en la orilla norte del río Singapur. La estación más cercana es Clarke Quay MRT (Línea North East), y la Salida E conduce directamente al desarrollo de Clarke Quay, dejándote a cinco minutos a pie del Block B.
+El restaurante está ubicado en 3 River Valley Road, Block B, #1-03, dentro del complejo gastronómico y de entretenimiento de Clarke Quay, en la orilla norte del río Singapur. La estación más cercana es Clarke Quay MRT (Línea North East), al otro lado del río, en la orilla sur. Desde la Salida E hay unos cinco minutos a pie hasta el Block B.
 
-Si vienes desde Fort Canning o Chinatown, es una caminata sencilla de 10 a 15 minutos por el paseo junto al río, un trayecto agradable al atardecer, cuando se iluminan los bloques de shophouses. Los taxis y los servicios de transporte privado dejan pasajeros sin problema en Merchant Road, justo en el borde del complejo, algo útil si llegas en grupo o después de cenar en otro lugar.
+Si vienes desde Fort Canning o Chinatown, es una caminata sencilla de 10 a 15 minutos por el paseo junto al río, un trayecto agradable al atardecer, cuando se iluminan los bloques de shophouses. Los taxis y los servicios de transporte privado dejan pasajeros sin problema en River Valley Road, justo en el borde del complejo, algo útil si llegas en grupo o después de cenar en otro lugar.
 
 ## Qué comer
 
-El menú se inclina hacia platos híbridos más que hacia una división estricta a la carta entre "occidental" y "local". Espera platos construidos en torno a proteínas con costra de rendang, salsas con toque de sambal sobre carnes a la parrilla, y postres que incorporan gula melaka (azúcar de palma) y coco en lugar de los jarabes típicos de la repostería occidental.
-
-Los steaks y los platos principales a la parrilla son una categoría insignia, a menudo terminados con una mantequilla o salsa con especias peranakan en lugar de la clásica salsa de pimienta o de champiñones. Para una primera visita, pide un plato principal a la parrilla, un plato de pasta o de arroz para ver cómo se aplica el enfoque fusión de otra manera, y un postre para compartir: los dulces con protagonismo del azúcar de palma suelen ser la opción más distintiva frente a cualquier cosa a base de chocolate.
-
-Las porciones y los precios se sitúan en el rango medio-alto, típico de un restaurante formal de Clarke Quay, por lo que es más apto para una cena completa que para un bocado rápido.
+El menú combina clásicos de café como croissants esponjosos, sándwiches contundentes, ensaladas y cafés artesanales con platos de sabor local. Las recomendaciones del chef son el risotto de nasi lemak, con coco y sambal, la pasta con gambas y el batido de ondeh, rematado con gula melaka (azúcar de palma). El café se presenta como un lugar para un brunch relajado o un almuerzo informal.
 
 ## Cuándo ir
 
 Las cenas entre semana, especialmente de martes a jueves, tienden a ser más tranquilas que la avalancha de viernes y sábado, cuando el público de bares y clubes de Clarke Quay se desborda hacia los bloques gastronómicos. Un turno temprano —llegando entre las 5:30 y las 6:30pm— te permite entrar antes de la oleada de cenas post-trabajo y pre-club, y le da al personal de cocina más margen para emplatar sin una cola acumulada.
 
-El almuerzo es una opción más tranquila y menos conocida si quieres probar la comida sin los precios ni el ruido de una cena de fin de semana, y te permite disfrutar del entorno junto al río a la luz del día, antes de que llegue la energía nocturna de la zona.
+El almuerzo es una opción más tranquila y menos conocida si quieres probar la comida sin el ruido de la noche, y te permite disfrutar del entorno junto al río a la luz del día, antes de que llegue la energía nocturna de la zona.
 
 ## Cómo visitarlo como un local
 
-Reserva con anticipación para las cenas de fin de semana: un restaurante con este volumen de reseñas en una zona de tanto tránsito como Clarke Quay llena sus turnos nocturnos rápido, y quienes lleguen sin reserva un viernes o sábado por la noche deben esperar cierta espera. Si prefieres evitar la cola, lo mejor es una cena temprana entre semana: llega antes de las 7pm y probablemente te sienten de inmediato.
+Reserva con anticipación para las cenas de fin de semana: en una zona de tanto tránsito como Clarke Quay las mesas se llenan rápido por la noche, y quienes lleguen sin reserva un viernes o sábado por la noche deben esperar cierta espera. Si prefieres evitar la cola, lo mejor es una cena temprana entre semana: llega antes de las 7pm y probablemente te sienten de inmediato.
 
-El pago es con tarjeta o pago móvil, como en casi todos los restaurantes de esta categoría en Singapur; dar propina no es costumbre, ya que normalmente se añade un cargo por servicio a la cuenta, así que no hace falta dejar propina adicional. El código de vestimenta es smart-casual: la fama de zona de clubes de Clarke Quay no se extiende al comedor de este restaurante.
-
-El error más común entre quienes visitan por primera vez es tratarlo como un bocado rápido antes de salir de fiesta; los platos de fusión premian una visita más pausada y completa, y apurarse significa perderse el trabajo más cuidado de salsas y postres que los reseñadores destacan una y otra vez. Como está un bloque detrás de la fila de locales que da al río, es fácil pasarlo por alto; vale la pena buscar deliberadamente el Block B en lugar de asumir que está sobre el paseo principal.
+El pago es con tarjeta o pago móvil, como en casi todos los restaurantes de esta categoría en Singapur; dar propina no es costumbre, ya que normalmente se añade un cargo por servicio a la cuenta, así que no hace falta dejar propina adicional. Puedes ir con ropa informal, sugiera lo que sugiera la fama de zona de clubes de Clarke Quay. Cuando llegues, busca el Block B, local #1-03.
 
 ## Cerca, para complementar tu visita
 

@@ -17,29 +17,35 @@ gallery: []
 place:
   id: ChIJV1aK-Si6hkcRbkSjmEsvjNI
   name: Parco di Monza
-  address: 'Viale Brianza, snc, 20900 Monza MB, Italy'
+  address: Viale Brianza, snc, 20900 Monza MB, Italy
   rating: 4.7
   userRatingsTotal: 37712
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15171553246434247790&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15171553246434247790&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.6051788
   lng: 9.2796674
   phone: +39 039 394641
-  openingHours:
-    - 'Monday: 7:00 AM – 8:30 PM'
-    - 'Tuesday: 7:00 AM – 8:30 PM'
-    - 'Wednesday: 7:00 AM – 8:30 PM'
-    - 'Thursday: 7:00 AM – 8:30 PM'
-    - 'Friday: 7:00 AM – 8:30 PM'
-    - 'Saturday: 7:00 AM – 8:30 PM'
-    - 'Sunday: 7:00 AM – 8:30 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [7, 8]
-    weekendQuiet: [7]
-    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
-    venueId: 'ven_494e6a7673456d6a536b6252636b683669532d4b6131564a496843'
+    weekdayQuiet:
+      - 7
+      - 8
+    weekendQuiet:
+      - 7
+    weekendBusy:
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
+      - 19
+    venueId: ven_494e6a7673456d6a536b6252636b683669532d4b6131564a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - monza
   - top attraction
@@ -77,6 +83,8 @@ So you get horse trails, a golf course, tennis courts and grandstands for one of
 The park sits right at the edge of Monza's historic center, about a 30-minute walk or a short ride on bus Z221 from Monza train station (on the Milano-Chiasso line, roughly 15-20 minutes from Milano Centrale or Milano Porta Garibaldi). Porta Monza and Porta Vedano are the two main entrances most visitors use; if you're coming by car for a race or event at the Autodromo, there's dedicated parking off Viale Brianza, but expect it to fill fast on event days.
 
 Bikes are a genuinely good option here. The park's flat, wide avenues were built for exactly this, and you can easily cover more ground than on foot.
+
+Pedestrian gates open daily at 7am and close at 9:30pm from 27 March to 24 October, and at 8:30pm from 25 October to 26 March.
 
 ## What to see and do
 

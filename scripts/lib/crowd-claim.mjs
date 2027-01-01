@@ -104,8 +104,12 @@ const SAYS_BUSY = /\b(?:busy|busier|busiest|(?<!at (?:its|their) )peaks?|packed|
 // groups": the hours in these words are the other side of the comparison.
 const OTHER_SIDE = [
   /\bthan\b.*$/i,
+  // "… for the calmest wander before tour groups arrive mid-morning": mid-morning is the crowd's hour.
+  /\b(?:before|ahead of)\s+(?!(?:about\s+|around\s+)?\d)[^,;.]*?\b(?:arriv|build|com(?:e|ing)|pour|roll|show|gather|fill|descend|pick)\w*\b[^,;.]*/gi,
   /\b(?:before|avoid(?:s|ing)?|dodg(?:e|es|ing)|beat(?:s|ing)?|skip(?:s|ping)?|miss(?:es|ing)?|escap(?:e|es|ing)|rather than|instead of|ahead of|outside|apart from)\s+(?:the\s+)?(?:\S+\s+){0,3}?(?:midday|noon|lunch|dinner|morning|afternoon|evening|weekend)s?(?:\s+(?:rush|crowds?|peak|heat|tour|groups?|crush|buses))*/gi,
 ];
+
+const HOPED_FOR = /\b(?:expecting|(?:don['’]t|do not|never) expect|hoping for)\s+(?:an?\s+)?(?:\S+\s+)?(?:quiet|calm|empty|uncrowded)\b/gi;
 
 // "Before 9am" speaks of the hours up to nine and "after 5pm" of those from five on. Two
 // times are the range between them (claimedHours), unless an "or" stands there.
@@ -136,7 +140,9 @@ export function crowdConflicts(text, busyness) {
     for (const clause of sentence.split(/;| — |, (?:but|while|whereas|though|since|because|when)\b/)) {
       let said = clause;
       for (const re of OTHER_SIDE) said = said.replace(re, ' ');
-      const quiet = SAYS_QUIET.test(clause), busy = !quiet && SAYS_BUSY.test(clause);
+      // "The mistake is arriving at 1pm expecting a quiet look" calls nothing quiet.
+      // And "arrive at 8am, before crowds build" does not call 8am busy: that word went with the other side.
+      const quiet = SAYS_QUIET.test(clause.replace(HOPED_FOR, ' ')), busy = !quiet && SAYS_BUSY.test(said);
       const [end, week] = [weekend.test(said), weekday.test(said)];
       if (end !== week) days = end ? ['weekend'] : ['weekday'];
       else if (end) days = null;

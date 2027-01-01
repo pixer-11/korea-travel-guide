@@ -62,7 +62,7 @@ faq:
   - q: What else is nearby?
     a: It's inside Fukuoka Parco, steps from Tenjin Underground Shopping Mall (Tenchika) and Iwataya department store; Nakasu's riverside yatai food stalls are a short walk/taxi away for an evening food crawl afterward.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -81,11 +81,11 @@ Tenjin Minami Station on the subway's Nanakuma Line is also within comfortable w
 
 The standard move is the gyukatsu set (teishoku), which typically comes with rice, cabbage, miso soup, and a dipping sauce or two — usually a savory tonkatsu-style sauce and a citrusy ponzu, plus often a raw egg or wasabi option to mix in. Portion sizes are usually offered in gradations (e.g., a standard cut versus a heartier one), so if you're hungry after a day of walking Tenjin's shops, size up.
 
-Because the cutlet is served rare by default, resist the urge to over-sear it on the stone — a light touch keeps the center tender rather than pushing it toward well-done and chewy. Rice and cabbage refills are commonly available at gyukatsu chains, so ask if you're still hungry rather than ordering a second set outright.
+Because the cutlet is served rare by default, resist the urge to over-sear it on the stone — a light touch keeps the center tender rather than pushing it toward well-done and chewy. One rice refill is free, while extra cabbage or miso soup is charged, so ask if you're still hungry rather than ordering a second set outright.
 
 ## When to go
 
-This is a restaurant floor inside a department store, so it fills on the building's rhythm: the lunch break and the after-work dinner run, and a restaurant with this review volume will often have a queue then, particularly on weekends. An early lunch just after opening, an early dinner around 5pm or a late dinner after 8:30pm tends to shorten the wait. Since it's inside a department store restaurant floor, hours generally track with Parco's own operating hours rather than standalone restaurant hours. Confirm opening times before heading over, especially around public holidays when mall hours can shift. Fukuoka Parco closes for good on 28 February 2027, and no new location for the restaurant has been announced.
+This is a restaurant floor inside a department store, so it fills on the building's rhythm: the lunch break and the after-work dinner run, and a restaurant with this review volume will often have a queue then, particularly on weekends. An early lunch just after opening, an early dinner around 5pm or a late dinner after 8:30pm tends to shorten the wait. The restaurant is open from 11am to 10pm, with last orders at 9:30pm, and its closing days follow the Parco building. Confirm opening times before heading over, especially around public holidays when mall hours can shift. Fukuoka Parco closes for good on 28 February 2027, and no new location for the restaurant has been announced.
 
 ## Nearby & tips
 

@@ -38,16 +38,10 @@ place:
 tags:
   - bangkok
   - Chatuchak Weekend Market
-quickAnswer: >-
-  Chatuchak Weekend Market (locally "JJ Market") sprawls across 27 sections and
-  over 15,000 stalls in northern Bangkok, open mainly Saturday and Sunday,
-  roughly 9am–6pm. Take the MRT to Kamphaeng Phet station (Exit 1 leads straight
-  into the market) or Chatuchak Park station, or take the BTS to Mo Chit
-  station. Grab a printed section map at an information kiosk and budget at
-  least 3–4 hours to make a real dent in the market.
+quickAnswer: Chatuchak Weekend Market (locally "JJ Market") sprawls across 27 sections and over 15,000 stalls in northern Bangkok, open mainly Saturday and Sunday, roughly 9am–6pm. Take the MRT to Kamphaeng Phet station (Exit 2 leads straight into the market) or Chatuchak Park station, or take the BTS to Mo Chit station. Grab a printed section map at an information kiosk and budget at least 3–4 hours to make a real dent in the market.
 faq:
   - q: How do I get to Chatuchak Weekend Market by public transport?
-    a: Take the MRT to Kamphaeng Phet station and use Exit 1, which opens directly onto the market. Alternatively, the BTS to Mo Chit station puts you a short walk away through Chatuchak Park.
+    a: Take the MRT to Kamphaeng Phet station and use Exit 2, which comes up inside the market. Alternatively, the BTS to Mo Chit station puts you a short walk away through Chatuchak Park.
   - q: What days and hours is the market open?
     a: The main market runs Saturday and Sunday, roughly 9am to 6pm, though many stalls open closer to 10am. The plant section also opens on Wednesday and Thursday from 7am to 6pm, and Friday from 6pm to midnight is for wholesale.
   - q: How much time should I set aside?
@@ -68,7 +62,7 @@ Expect a genuinely eclectic mix: vintage Levi's and military surplus, hand-throw
 
 ## Getting there
 
-The market sits at 587, 10 Kamphaeng Phet 2 Rd, Chatuchak district, and it's built for public transit. The easiest route is the MRT (subway) to **Kamphaeng Phet station**, whose Exit 1 opens directly onto the market's northern edge near the plant and pet sections. Alternatively, take the BTS Skytrain to **Mo Chit station** and walk through Chatuchak Park, or exit at **BTS Mo Chit / MRT Chatuchak Park** for the main southern gates.
+The market sits at 587, 10 Kamphaeng Phet 2 Rd, Chatuchak district, and it's built for public transit. The easiest route is the MRT (subway) to **Kamphaeng Phet station**, whose Exit 2 comes up inside the market itself. Alternatively, take the BTS Skytrain to **Mo Chit station** or the MRT to **Chatuchak Park station** and walk past the park to the gates at the market's northern end.
 
 Avoid driving. Parking is scarce and the surrounding roads gridlock badly on market days. Taxis and ride-hailing apps (Grab) can drop you at the park's edge, but confirm with the driver which entrance, since the site spans multiple city blocks.
 

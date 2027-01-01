@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-arabica-baitasi-store
-srcHash: '18ca69b03c25'
+srcHash: 'eaa2396b0a45'
 title: '% Arabica Baitasi Store: guía de viaje de Pekín'
 description: '% Arabica Baitasi Store está en un hutong de Pekín, con un patio al aire libre enmarcado en acero. Al abrir ofrecía helado de café y de matcha.'
 quickAnswer: '% Arabica Baitasi Store es una cafetería con patio en el número 72 de Baitasi Dongjiadao, en el distrito de Xicheng de Pekín. Sobre los muros de ladrillo y la estructura de madera tradicionales, un arco de acero enmarca el cielo. Cuando abrió en diciembre de 2024, era uno de los pocos locales de la marca en Pekín que ofrecían helados tanto de café como de matcha. El gerente recordó que había clientes esperando fuera antes de que abrieran las puertas.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente % Arabica Baitasi Store?
     a: En el número 72 de Baitasi Dongjiadao (西城区白塔寺东夹道72号), en el distrito de Xicheng de Pekín. La marca utiliza el nombre inglés Baitasi East Alley para esta calle.
   - q: ¿Qué salida del metro me conviene tomar?
-    a: Tome la línea 2 del metro hasta Fuchengmen y camine desde la salida C hasta la zona del Templo de la Pagoda Blanca.
+    a: Tome la línea 2 del metro hasta Fuchengmen y camine desde la salida B hasta la zona del Templo de la Pagoda Blanca.
   - q: ¿Qué distingue a este local de otros cafés de % Arabica?
     a: Según el gerente, fue el primer café de la marca con patio al aire libre dentro de un hutong. Un estudio de diseño francés combinó la carpintería y los muros de ladrillo tradicionales con una estructura elíptica de acero.
   - q: ¿Qué puedo pedir para acompañar el café?
@@ -36,6 +36,6 @@ Kenneth Shoji fundó % Arabica y es su director creativo. En septiembre de 2014 
 
 La dirección es Baitasi Dongjiadao, 72 (西城区白塔寺东夹道72号), en el distrito de Xicheng. En el buscador de tiendas en inglés de % Arabica, el local figura como Baita Si y la calle como Baitasi East Alley.
 
-Para llegar a pie a la zona del Templo de la Pagoda Blanca, tome la línea 2 del metro de Pekín hasta Fuchengmen y salga por la salida C.
+Para llegar a pie a la zona del Templo de la Pagoda Blanca, tome la línea 2 del metro de Pekín hasta Fuchengmen y salga por la salida B, en el lado noreste.
 
 En diciembre de 2024, el gerente contó que a menudo había clientes esperando fuera antes de que abriera la cafetería, incluso en días de frío.

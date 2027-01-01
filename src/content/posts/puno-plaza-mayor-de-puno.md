@@ -79,7 +79,7 @@ faq:
       during services.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-01'
 ---
 
 ## A square at 3,800 metres
@@ -110,7 +110,7 @@ Both sit within a couple of minutes' walk of the cathedral steps. They pair natu
 
 Every February the square changes completely. Puno is often called Peru's folklore capital, and the Fiesta de la Virgen de la Candelaria is the reason. UNESCO lists it as intangible cultural heritage.
 
-For roughly two weeks, troupes in embroidered costumes and devil masks parade through the streets. Brass bands play behind them. The main competitions are held at the city stadium, but the parades and street celebrations pull crowds through the centre and around the plaza.
+For roughly two weeks, troupes in embroidered costumes and devil masks parade through the streets. Brass bands play behind them. The main competitions are held in a stadium away from the square, but the parades and street celebrations pull crowds through the centre and around the plaza.
 
 If you're in Puno then, book your room well ahead, because the town fills up. Expect the old centre to be loud late into the night, and expect road closures. Check the official festival schedule for this year's parade dates and routes.
 

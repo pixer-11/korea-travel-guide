@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-francisco-the-painted-ladies
-srcHash: '7536aaea6ff0'
+srcHash: '30eea9e7e891'
 title: 彩绘女士（Painted Ladies）：旧金山旅行指南（4.4★）
 description: 彩绘女士是位于斯坦纳街（Steiner Street）、面朝阿拉莫广场公园（Alamo Square Park）的七栋维多利亚式住宅，因作为《欢乐满屋》（Full House）取景地和无数明信片背景而闻名。4.4★（28,665条评价）。游客怎么说、开放时间及游览贴士。
 quickAnswer: 彩绘女士是位于斯坦纳街（Steiner Street）、面朝阿拉莫广场公园（Alamo Square Park）的七栋维多利亚式住宅，因作为《欢乐满屋》（Full House）取景地和无数明信片背景而闻名。这里全天免费参观，但傍晚时分的光线最佳，工作日早晨、旅游大巴抵达之前公园也最为清静。拍照大约需要20-30分钟，如果想爬上山坡、在公园里野餐，则可以多留一些时间。
@@ -9,7 +9,7 @@ faq:
   - q: 如何前往彩绘女士？
     a: 你可以乘坐Muni 6 Hayes/Parnassus路公交车，在Hayes与Steiner街交口下车，或者从Lower Haight/Divisadero一带步行上坡，大约需要15分钟。附近路边停车位有限，所以搭乘公共交通、打车或步行会比自驾更方便。
   - q: 是否需要门票？
-    a: 不需要。你随时都可以从公共人行道和公园内欣赏这些房屋。蓝色彩绘女士（Blue Painted Lady）的内部导览必须提前预约。
+    a: 不需要。你随时都可以从公共人行道欣赏这些房屋，公园本身的开放时间为早上5点至午夜12点。蓝色彩绘女士（Blue Painted Lady）的内部导览必须提前预约。
   - q: 一天中什么时候拍照最好？
     a: 傍晚和黄昏时分最佳，此时阳光从西侧斜射在房屋立面上；早晨光线容易造成整排房屋逆光。
   - q: 应该安排多长时间游览？

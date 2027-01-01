@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: hangzhou-xixi-national-wetland-park
-srcHash: '8ed9e08011bd'
+srcHash: 'd4995921fc9a'
 title: 'Parque Nacional Humedal de Xixi: Guía de Viaje de Hangzhou (4.5★)'
-description: El Parque Nacional Humedal de Xixi es una extensa red de canales, estanques bordeados de juncos y antiguos pueblos de pescadores en el extremo occidental de Hangzhou, abierto todos los días de 7:30 a 18:30. 4.5★ (221 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: El Parque Nacional Humedal de Xixi es una extensa red de canales, estanques bordeados de juncos y antiguos pueblos de pescadores en el extremo occidental de Hangzhou, abierto todos los días de 7:30 a 18:30. Dedícale medio día o un día completo, idealmente en barca, y ve a primera hora de la mañana para tener las pasarelas casi para ti solo. Es una alternativa más tranquila al Lago del Oeste (West Lake), así que aquí importan más el ritmo y la temporada que evitar las multitudes.
+description: El Parque Nacional Humedal de Xixi es una extensa red de canales, estanques bordeados de juncos y antiguos pueblos de pescadores en el extremo occidental de Hangzhou, abierto todos los días de 7:30 a 18:30, y de 8:00 a 17:30 en invierno. 4.5★ (221 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: El Parque Nacional Humedal de Xixi es una extensa red de canales, estanques bordeados de juncos y antiguos pueblos de pescadores en el extremo occidental de Hangzhou, abierto todos los días de 7:30 a 18:30, y de 8:00 a 17:30 en invierno. Dedícale medio día o un día completo, idealmente en barca, y ve a primera hora de la mañana para tener las pasarelas casi para ti solo. Es una alternativa más tranquila al Lago del Oeste (West Lake), así que aquí importan más el ritmo y la temporada que evitar las multitudes.
 faq:
   - q: ¿Cómo llego al Parque Nacional Humedal de Xixi desde el centro de Hangzhou?
     a: Desde el Lago del Oeste hasta la entrada de Zhoujiacun, en Tianmushan Road, se tarda aproximadamente entre 25 y 40 minutos en taxi o con una app de transporte, según el tráfico. Si vas en metro, toma la línea 3 hasta Xixi Wetland South para llegar a esta entrada o la línea 19 hasta Xixi Wetland North para llegar a la puerta norte. Los autobuses locales también circulan por Tianmushan Road, pero confirma la ruta actual con tu hotel antes de salir.
   - q: ¿Cuánto tiempo debería dedicarle a Xixi?
-    a: Medio día alcanza para ver lo más destacado en barca y por las pasarelas; un día completo te permite añadir el Museo del Humedal, una parada en una casa de té y un recorrido más pausado por Qiushui'an sin prisas.
+    a: Medio día alcanza para ver lo más destacado en barca y por las pasarelas; un día completo te permite añadir el Museo del Humedal, una parada en una casa de té y un recorrido más pausado por Qiuxue'an sin prisas.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque abre todos los días de 7:30 a 18:30, sin variación según el día de la semana, lo que facilita planear tanto una visita a primera hora de la mañana como a última hora de la tarde.
+    a: El parque abre todos los días de 7:30 a 18:30, y de 8:00 a 17:30 en invierno, sin variación según el día de la semana, lo que facilita planear tanto una visita a primera hora de la mañana como a última hora de la tarde.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: La mañana temprano, justo a la apertura a las 7:30, es el momento más tranquilo, especialmente entre semana y fuera de los días festivos oficiales chinos. Los fines de semana y los períodos de vacaciones traen notablemente más visitantes a los embarcaderos y las pasarelas principales.
+    a: La mañana temprano, justo a la apertura, es el momento más tranquilo, especialmente entre semana y fuera de los días festivos oficiales chinos. Los fines de semana y los períodos de vacaciones traen notablemente más visitantes a los embarcaderos y las pasarelas principales.
   - q: ¿Vale la pena visitar Xixi si ya he visto el Lago del Oeste?
     a: 'Sí: es una experiencia genuinamente distinta, más tranquila, más silvestre y centrada en canales y pueblos de pescadores en lugar de vistas al lago, y sigue siendo mucho menos visitado que el Lago del Oeste a pesar de su tamaño y su valoración.'
 ---
@@ -38,7 +38,7 @@ Toma la línea 3 de metro hasta Xixi Wetland South para llegar a la entrada de Z
 
 El parque está dividido de forma más o menos informal en zonas, y las rutas en barca son realmente el eje de la visita. Las barcas de madera impulsadas con pértiga, guiadas por barqueros locales con una sola pértiga larga, te llevan flotando junto a cabañas de pescadores sobre pilotes, puentes de piedra abovedados y el Museo del Humedal (Wetland Museum), que expone la ecología y la historia de la zona de una manera que merece diez minutos aunque no leas mucho chino.
 
-Busca el Pabellón Hongyuan (Hongyuan Pavilion) y la zona de la Aldea de las Luciérnagas (Firefly Village), además de Qiushui'an ("la Cabaña del Agua de Otoño"), un conjunto de edificios restaurados de las dinastías Ming y Qing vinculados a la historia literaria del humedal: Xixi ha sido tema de poetas y eruditos durante casi mil años. La temporada de los caquis (octubre-noviembre) tiñe calles enteras de árboles de un naranja rojizo y es uno de los tramos más fotografiados del año; la primavera trae garcetas anidando y un manto verde sobre los juncales.
+Busca el Jardín Hongyuan (Hongyuan Garden), además de Qiuxue'an ("Nieve de Otoño"), un templo en una isla al que solo se llega en barca, vinculado a la historia literaria del humedal: Xixi ha sido tema de poetas y eruditos durante casi mil años. La temporada de los caquis (octubre-noviembre) tiñe calles enteras de árboles de un naranja rojizo y es uno de los tramos más fotografiados del año; la primavera trae garcetas anidando y un manto verde sobre los juncales.
 
 También hay una zona de jardín botánico y festivales de temporada —un festival del loto en verano, exhibiciones de crisantemos en otoño— que vale la pena tener en cuenta al planear la visita, si es posible.
 
@@ -52,7 +52,7 @@ Lleva algún tentempié o planea una parada en alguno de estos lugares si vas a 
 
 Llega cerca de la hora de apertura. Como Xixi todavía es poco conocido en comparación con el Lago del Oeste, las mañanas aquí son realmente tranquilas —niebla sobre los estanques, barqueros saliendo a trabajar, casi nadie en las pasarelas— y esa calma es, en realidad, todo el atractivo del lugar. Compra tu billete de barca en la puerta en lugar de intentar conseguirlo más adentro del parque, y paga con el móvil (WeChat Pay o Alipay), ya que la mayoría de los vendedores y taquillas ya no aceptan efectivo.
 
-No apresures el paseo en barca: los barqueros avanzan a un ritmo pausado a propósito, y tratar de "verlo todo" en dos horas es el error más común entre los visitantes; elige una o dos zonas (por ejemplo, el museo y Qiushui'an) en lugar de recorrer todo el mapa a toda prisa. Usa calzado que no te importe mojar un poco, ya que algunas pasarelas están casi al nivel del agua, y baja la voz cerca de los juncales: esto es tanto una reserva ecológica en funcionamiento como un parque, y la fauna de aves forma parte del atractivo.
+No apresures el paseo en barca: los barqueros avanzan a un ritmo pausado a propósito, y tratar de "verlo todo" en dos horas es el error más común entre los visitantes; elige una o dos zonas (por ejemplo, el museo y Qiuxue'an) en lugar de recorrer todo el mapa a toda prisa. Usa calzado que no te importe mojar un poco, ya que algunas pasarelas están casi al nivel del agua, y baja la voz cerca de los juncales: esto es tanto una reserva ecológica en funcionamiento como un parque, y la fauna de aves forma parte del atractivo.
 
 ## Cuándo ir
 

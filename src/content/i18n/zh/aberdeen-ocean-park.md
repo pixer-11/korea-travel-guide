@@ -47,7 +47,7 @@ faq:
 山顶区看点：
 
 - **动感快车（Hair Raiser）**：一座钢架过山车，以海港为背景冲出悬崖边缘
-- **碰碰车与旋转飞鸟（Bumper Blaster and Whirly Bird）**：适合全家一起玩的温和型游乐设施
+- **横冲直撞与超速旋风（Bumper Blaster and Whirly Bird）**：适合全家一起玩的温和型游乐设施
 - **海洋天地（Marine World）**：海豚的家园
 - **冰极天地（Polar Adventure）**：能看到企鹅和海象
 

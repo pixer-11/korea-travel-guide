@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-cheonggyecheon
-srcHash: 'f8950bdb02f7'
+srcHash: '80805c225a61'
 title: 'Cheonggyecheon: Guía de viaje de Seúl'
 description: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día.
 quickAnswer: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día. Empieza en la Plaza Cheonggye (Cheonggye Plaza, cerca de la estación Gwanghwamun, Línea 5, Salida 5) y camina hacia el este en dirección a Dongdaemun; ve antes de las 9:00 entre semana o antes del mediodía en fin de semana para evitar las multitudes.
@@ -34,7 +34,7 @@ En el primer kilómetro cerca de Gwanghwamun pasarás junto a esculturas, entre 
 
 ## Cómo llegar
 
-El punto de acceso más útil es la Plaza Cheonggye (Cheonggye Plaza), en el extremo occidental del arroyo, a la que se llega desde la estación Gwanghwamun (Línea 5, Salida 5) o la estación City Hall (Línea 1 o 2, Salida 4/5), ambas a cinco minutos a pie. Si prefieres unirte a medio camino, tanto la estación Jonggak (Línea 1, Salida 5) como la estación Dongdaemun History & Culture Park (Líneas 2, 4, 5) te dejan a un par de minutos a pie del camino del arroyo.
+El punto de acceso más útil es la Plaza Cheonggye (Cheonggye Plaza), en el extremo occidental del arroyo, a la que se llega desde la estación Gwanghwamun (Línea 5, Salida 5) o la estación City Hall (Línea 1 o 2, Salida 4/5), ambas a cinco minutos a pie. Si prefieres unirte a medio camino, tanto la estación Jonggak (Línea 1, Salida 5) como la estación Dongdaemun (Líneas 1 y 4) te dejan a unos minutos a pie del camino del arroyo.
 
 No hay control de entrada ni se cobra por entrar. Simplemente bajas por una escalera o una rampa desde el nivel de la calle. Cuando llueve mucho se cierra el camino inferior, así que ten un plan alternativo para los días de lluvia.
 

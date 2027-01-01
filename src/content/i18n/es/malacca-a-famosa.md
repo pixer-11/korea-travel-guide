@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malacca-a-famosa
-srcHash: '09889a6ba8d9'
+srcHash: '9d74b57793ba'
 title: 'A Famosa: Guía de viaje de Malaca'
 description: Junto a la colina de San Pablo, en Jalan Kota (Banda Hilir), se alza la puerta de Porta de Santiago, el único vestigio en pie de A Famosa. Queda a solo cinco minutos a pie del Stadthuys y de la Christ Church, así que lo mejor es visitarla junto con ellos en lugar de como parada aislada.
 quickAnswer: Junto a la colina de San Pablo, en Jalan Kota (Banda Hilir), se alza la puerta de Porta de Santiago, el único vestigio en pie de A Famosa. Queda a solo cinco minutos a pie del Stadthuys y de la Christ Church, así que lo mejor es visitarla junto con ellos en lugar de como parada aislada. Con más de 19.500 reseñas y una calificación de 4.4, es uno de los sitios más visitados de Melaka, por lo que conviene ir a primera hora de la mañana, o a última hora de la tarde entre semana, para evitar tanto la avalancha de autobuses turísticos como el calor del mediodía. Con quince o veinte minutos basta para ver la ruina en sí, pero si se suma la subida a la colina y las visitas a los museos de alrededor, conviene reservar medio día.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Lo que queda de A Famosa es modesto: una única puerta de piedra, erosionada y picada, sostenida por contrafuertes y a la sombra de árboles de lluvia. Aun así, es el último fragmento visible de una de las fortalezas más disputadas del sudeste asiático. Los portugueses construyeron el fuerte original en 1511, tras conquistar el sultanato de Malaca; los holandeses lo tomaron en 1641, y los británicos estuvieron a punto de derribarlo por completo a principios del siglo XIX. Solo la intervención de Stamford Raffles salvó esta puerta, la Porta de Santiago, de la destrucción total.
+Lo que queda de A Famosa es modesto: una única puerta de piedra, erosionada y picada, sostenida por contrafuertes y a la sombra de árboles de lluvia. Aun así, es la parte superviviente más conocida de una de las fortalezas más disputadas del sudeste asiático. Los portugueses construyeron el fuerte original en 1511, tras conquistar el sultanato de Malaca; los holandeses lo tomaron en 1641, y los británicos estuvieron a punto de derribarlo por completo a principios del siglo XIX. Solo la intervención de Stamford Raffles salvó esta puerta, la Porta de Santiago, de la destrucción total.
 
 De pie frente a ella, uno tiene ante sí cinco siglos de historia colonial condensados en un arco en ruinas, donde aún se distinguen los bloques de laterita y la piedra coralina de las reparaciones posteriores que remendaron la estructura original.
 

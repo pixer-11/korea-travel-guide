@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: little-india-tekka-centre
-srcHash: 'b5f395cc8b5d'
+srcHash: '58fd66d59e7b'
 title: 'Tekka Centre: dónde comer en Little India (4.2★)'
-description: 'Tekka Centre es el mercado húmedo y centro de puestos de comida (hawker) de Little India, en Buffalo Road, a cinco minutos a pie de la estación Little India MRT (salidas A o E). 4.2★ (23.008 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Tekka Centre es el mercado húmedo y centro de puestos de comida (hawker) de Little India, ubicado en Buffalo Road, a cinco minutos a pie de la estación Little India MRT (salidas A o E). Aquí se puede comer comida económica del sur de la India, malaya y china —biryani, roti prata, curry de cabeza de pescado— y conviene ir antes de las 11:00 o después de las 14:00 para evitar la avalancha del almuerzo.
+description: 'Tekka Centre es el mercado húmedo y centro de puestos de comida (hawker) de Little India, en Buffalo Road, a cinco minutos a pie de la estación Little India MRT (salidas C o E). 4.2★ (23.008 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Tekka Centre es el mercado húmedo y centro de puestos de comida (hawker) de Little India, ubicado en Buffalo Road, a cinco minutos a pie de la estación Little India MRT (salidas C o E). Aquí se puede comer comida económica del sur de la India, malaya y china —biryani, roti prata, curry de cabeza de pescado— y conviene ir antes de las 11:00 o después de las 14:00 para evitar la avalancha del almuerzo.
 faq:
   - q: ¿Cómo llego a Tekka Centre?
-    a: Toma el MRT hasta la estación Little India (línea North East) y sal por la salida A o E. Desde ahí es una caminata plana de cinco minutos por Buffalo Road hasta el edificio del mercado.
+    a: Toma el MRT hasta la estación Little India (línea North East) y sal por la salida C o E. Desde ahí es una caminata plana de cinco minutos por Buffalo Road hasta el edificio del mercado.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar multitudes?
     a: Las mañanas de días de semana, antes de las 11:30, son las más tranquilas. Evita el horario de entre semana de aproximadamente 11:30 a 13:30, cuando los oficinistas llenan el piso de puestos de comida, y ten en cuenta que los fines de semana hay más gente desde media mañana hasta primera hora de la tarde.
   - q: ¿Cuánto cuesta la comida en Tekka Centre?
@@ -26,7 +26,7 @@ En la planta baja hay un mercado húmedo, con pescado sobre hielo, pollos entero
 
 ## Cómo llegar
 
-Toma la línea North East hasta la estación Little India MRT y sal por la salida A o E. Desde ahí, sube por Buffalo Road durante cinco minutos por un camino totalmente plano, pasando junto a tiendas de saris y puestos de guirnaldas de jazmín.
+Toma la línea North East hasta la estación Little India MRT y sal por la salida C o E. Desde ahí, sube por Buffalo Road durante cinco minutos por un camino totalmente plano, pasando junto a tiendas de saris y puestos de guirnaldas de jazmín.
 
 El edificio es inconfundible: un bloque bajo y descolorido por el sol, con el nombre del mercado en letras grandes. Si vienes desde Serangoon Road, encontrarás Tekka Centre justo en el punto donde esta calle gira hacia Buffalo Road.
 

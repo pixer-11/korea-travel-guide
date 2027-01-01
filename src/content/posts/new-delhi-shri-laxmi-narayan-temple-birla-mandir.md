@@ -1,6 +1,6 @@
 ---
 title: 'Shri Laxmi Narayan Temple (Birla Mandir): New Delhi Travel Guide'
-description: Birla Mandir (Shri Laxmi Narayan Temple) sits on Mandir Marg near Gole Market, open daily 4:30am–9pm, with a break from 1:30–2:30pm except on Sundays. 4.6★ (18,429 reviews). What visitors say, hours, and tips.
+description: Birla Mandir (Shri Laxmi Narayan Temple) sits on Mandir Marg near Gole Market, open daily 4:30am–9pm, with a break from 1:30–2:30pm. 4.6★ (18,429 reviews). What visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: attraction
@@ -57,15 +57,15 @@ place:
     - 'Thursday: 4:30 AM – 1:30 PM, 2:30 PM – 9:00 PM'
     - 'Friday: 4:30 AM – 1:30 PM, 2:30 PM – 9:00 PM'
     - 'Saturday: 4:30 AM – 1:30 PM, 2:30 PM – 9:00 PM'
-    - 'Sunday: 4:30 AM – 9:00 PM'
-  hoursSource: https://www.shribirlamandir.co/visit.php
+    - 'Sunday: 4:30 AM – 1:30 PM, 2:30 PM – 9:00 PM'
+  hoursSource: https://delhitourism.gov.in/tourist_place/birla_mandir.html
 tags:
   - new delhi
   - historic site
-quickAnswer: Birla Mandir (Shri Laxmi Narayan Temple) sits on Mandir Marg near Gole Market, open daily 4:30am–9pm, with a break from 1:30–2:30pm except on Sundays. It's calmest on weekday mornings between 7am and 9am. Weekends get busy from 10am, so an early start is worth it. Budget 45–60 minutes, wear easily removable shoes, and expect to leave them at a free counter near the entrance.
+quickAnswer: Birla Mandir (Shri Laxmi Narayan Temple) sits on Mandir Marg near Gole Market, open daily 4:30am–9pm, with a break from 1:30–2:30pm. It's calmest on weekday mornings between 7am and 9am. Weekends get busy from 10am, so an early start is worth it. Budget 45–60 minutes, wear easily removable shoes, and expect to leave them at a free counter near the entrance. Phones and cameras aren't allowed in the temple.
 faq:
   - q: What are the opening hours for Birla Mandir?
-    a: From Monday to Saturday it's open from 4:30am to 1:30pm and from 2:30pm to 9pm. On Sundays it stays open from 4:30am to 9pm without a break.
+    a: It's open daily from 4:30am to 1:30pm and from 2:30pm to 9pm.
   - q: When is the quietest time to visit?
     a: Weekday mornings between 7am and 9am are calmest. Weekends get busy from 10am, so arrive earlier if you want space to explore.
   - q: How do I get there by metro?
@@ -76,12 +76,12 @@ faq:
     a: Most visitors spend 45–60 minutes, but arriving early lets you slow down and explore the gardens and side shrines over 90 minutes without crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Birla Mandir isn't a quiet backstreet shrine. It's a full temple complex spread across more than three hectares, and it shows the moment you walk in. Built by industrialist B.D. Birla in the 1930s and opened by Mahatma Gandhi on the condition that people of all castes could enter, it was a genuinely radical gesture for its time.
+Birla Mandir isn't a quiet backstreet shrine. It's a full temple complex spread across more than three hectares, and it shows the moment you walk in. Built by industrialist J.K. Birla in the 1930s and opened by Mahatma Gandhi on the condition that people of all castes could enter, it was a genuinely radical gesture for its time.
 
 That history still shapes the atmosphere. The main structure rises in pale sandstone spires above manicured lawns, with smaller shrines, fountains, and a garden tucked around the edges. It's less a single sanctum than a small campus of devotion.
 
@@ -104,7 +104,7 @@ Connaught Place is about 2km east, so many visitors fold Birla Mandir into a hal
 
 ## When to go
 
-The temple opens daily at 4:30am and closes at 9pm. From Monday to Saturday the gates shut from 1:30pm to 2:30pm, but there's no midday break on Sundays.
+The temple opens daily at 4:30am and closes at 9pm. The gates shut for a midday break from 1:30pm to 2:30pm.
 
 Weekday mornings between 7am and 9am are usually the quietest, with soft light on the sandstone and far fewer people underfoot. At weekends crowds build from 10am, so an early arrival matters more here than almost anywhere else in Delhi.
 
@@ -116,14 +116,14 @@ Arrive early. The temple is firmly on the tourist circuit, so what matters is ge
 
 - Remove your shoes before entering; a free counter near the gate holds them.
 - Dress modestly, keeping your shoulders and knees covered.
-- Photography is generally allowed in the gardens but often restricted inside the main shrine. Look for posted signs.
+- Photography, mobile phones and cameras are not allowed in the temple.
 - Entry is free, though donation boxes are placed throughout; giving is optional, never pressured.
 - Keep voices low near the inner sanctum, even amid the daytime bustle outside.
 
-Most visitors move through in under an hour, but if you arrive at opening you can comfortably stretch that into a slower 90 minutes without fighting the weekend crush. Combine it with a walk through nearby Gole Market for an easy, unhurried morning.
+Most visitors move through in under an hour, but if you arrive at opening you can comfortably stretch that into a slower 90 minutes without fighting the weekend crush. Combine it with a walk around the nearby Gole Market area for an easy, unhurried morning.
 
 ## Nearby to pair with your visit
 
-Once you're done, the area rewards a bit more wandering. Gole Market itself is a short walk away, with a rebuilt, orderly food and shopping circle worth a pass-through.
+Once you're done, the area rewards a bit more wandering. The old Gole Market building, a short walk away, is being turned into the Veerangana Museum of Women, so don't expect a food market inside.
 
 Jantar Mantar's stone astronomical instruments are a 15–20 minute ride away, and Connaught Place's colonnaded shopping blocks make a natural next stop if you're building a half-day itinerary around central Delhi.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sheung-wan-hollywood-road-park
-srcHash: '1f93d19936dd'
+srcHash: '86e5688cee65'
 title: 荷李活道公园：上环旅游指南（4.0★）
 description: 荷李活道公园（Hollywood Road Park）是上环竹连里（Chuk Lin Lane）附近的一处小型阶梯式静谧空间，园内以观赏池塘、红柱中式凉亭和传统月门为中心布局。4.0★（853条评价）。看看游客怎么说，以及开放时间和实用建议。
 quickAnswer: 荷李活道公园（Hollywood Road Park）是上环竹连里（Chuk Lin Lane）附近的一处小型阶梯式静谧空间，园内以观赏池塘、红柱中式凉亭和传统月门为中心布局。公园全天24小时开放，无论平日还是周末，早上7点到8点是人最少的时段——过了这个点，太极晨练的人群和周末游客就会陆续到来。建议在往返文武庙与上环古董店的途中，花20-30分钟顺道一游。
@@ -28,7 +28,7 @@ faq:
 
 ## 交通方式
 
-公园就坐落在荷李活道（Hollywood Road）上，比皇后大道中（Queen's Road Central）高出一个台阶层级。从上环地铁站（Sheung Wan MTR station，A2出口）出发，沿着社区陡峭的小巷往上走，大约需要10-15分钟。
+公园就坐落在荷李活道（Hollywood Road）上，就在水坑口街（Possession Street）以西。从上环地铁站（Sheung Wan MTR station，A2出口）出发，沿着社区陡峭的小巷往上走，大约需要10-15分钟。
 
 大多数游客还会顺道游览文武庙（Man Mo Temple），沿这条街再往前走就能到，地址是荷李活道124–130号。从中环方向过来，也可以沿楼梯街（Ladder Street，香港古老的石阶街道之一）拾级而上。
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-batu-caves
-srcHash: '69646161c0bc'
+srcHash: '8addd90d8b29'
 title: 'Batu Caves: Guía de viaje de Kuala Lumpur'
 description: Batu Caves es un complejo de cuevas de piedra caliza convertido en santuario hindú en el extremo norte de Kuala Lumpur, marcado por una estatua dorada de 42,7 metros del dios Murugan y una exigente subida de 272 escalones pintados con los colores del arcoíris.
 quickAnswer: Batu Caves es un complejo de cuevas de piedra caliza convertido en santuario hindú en el extremo norte de Kuala Lumpur, marcado por una estatua dorada de 42,7 metros del dios Murugan y una exigente subida de 272 escalones pintados con los colores del arcoíris. Toma el tren KTM Komuter desde KL Sentral hasta la estación de Batu Caves, justo a la entrada, dedica entre 1,5 y 2 horas a explorar la Cueva del Templo (Temple Cave) y los santuarios cercanos, y ve a primera hora de la mañana entre semana para evitar tanto el calor como las multitudes.
@@ -36,7 +36,7 @@ Los 272 escalones son la atracción principal incluso antes de llegar a una cuev
 
 Antes de comenzar la subida, busca la Cueva Ramayana (Ramayana Cave) al pie de las escaleras. La entrada a la Cueva Oscura (Dark Cave) está a media subida. Esta cueva alberga una especie realmente rara de araña de trampilla y una colonia de murciélagos frugívoros, pero los recorridos guiados se suspendieron en enero de 2019 y aún no se ha anunciado una fecha de reapertura.
 
-Alrededor del complejo pasarás junto a santuarios más pequeños, un Buda reclinado y puestos que venden guirnaldas de flores, cocos y bebidas frías.
+Alrededor del complejo pasarás junto a santuarios más pequeños y puestos que venden guirnaldas de flores, cocos y bebidas frías.
 
 ## Cuándo ir
 
@@ -54,4 +54,4 @@ Al ser uno de los puntos de referencia más visitados del Valle de Klang, no esp
 
 ## Cerca de allí
 
-Si dispones de medio día en lugar de solo un par de horas, Batu Caves está lo bastante cerca del centro de KL como para combinarlo con una parada de vuelta en las opciones de compras y comida de KL Sentral, o continuar por la misma línea de tren hacia otros suburbios del norte. La mayoría de los visitantes lo trata como una excursión autónoma de medio día desde el centro de la ciudad, en lugar de combinarlo con otros atractivos en una misma salida, dado el tiempo de traslado y la propia subida.
+Si dispones de medio día en lugar de solo un par de horas, Batu Caves está lo bastante cerca del centro de KL como para combinarlo, en el camino de vuelta, con una parada en las opciones de compras y comida de KL Sentral. La mayoría de los visitantes lo trata como una excursión autónoma de medio día desde el centro de la ciudad, en lugar de combinarlo con otros atractivos en una misma salida, dado el tiempo de traslado y la propia subida.

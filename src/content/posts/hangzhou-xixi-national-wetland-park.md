@@ -1,6 +1,6 @@
 ---
 title: 'Xixi National Wetland Park: Hangzhou Travel Guide (4.5★)'
-description: Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds and old fishing villages on Hangzhou's western edge — open daily 7:30am–6:30pm. 4.5★ (221 reviews). What visitors say, hours, and tips.
+description: Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds and old fishing villages on Hangzhou's western edge, open daily 7:30am to 6:30pm, and 8am to 5:30pm in winter. 4.5★ (221 reviews). What visitors say, hours, and tips.
 country: China
 region: Hangzhou
 category: attraction
@@ -19,44 +19,30 @@ place:
   address: 'China, Zhe Jiang Sheng, Hang Zhou Shi, Xi Hu Qu, 天目山路518号 邮政编码: 310023'
   rating: 4.5
   userRatingsTotal: 221
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17523145415615171979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17523145415615171979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 30.268055999999998
   lng: 120.06629
   phone: +86 571 8810 6789
-  openingHours:
-    - 'Monday: 7:30 AM – 6:30 PM'
-    - 'Tuesday: 7:30 AM – 6:30 PM'
-    - 'Wednesday: 7:30 AM – 6:30 PM'
-    - 'Thursday: 7:30 AM – 6:30 PM'
-    - 'Friday: 7:30 AM – 6:30 PM'
-    - 'Saturday: 7:30 AM – 6:30 PM'
-    - 'Sunday: 7:30 AM – 6:30 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - hangzhou
   - park
-quickAnswer: >-
-  Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds
-  and old fishing villages on Hangzhou's western edge — open daily
-  7:30am–6:30pm. Give it a half-day to a full day, ideally by boat, and go in
-  the early morning to have the boardwalks mostly to yourself. It's a quieter
-  alternative to West Lake, so pace and season matter more than fighting crowds
-  here.
+quickAnswer: Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds and old fishing villages on Hangzhou's western edge, open daily 7:30am to 6:30pm, and 8am to 5:30pm in winter. Give it a half-day to a full day, ideally by boat, and go in the early morning to have the boardwalks mostly to yourself. It's a quieter alternative to West Lake, so pace and season matter more than fighting crowds here.
 faq:
   - q: How do I get to Xixi National Wetland Park from central Hangzhou?
     a: Taxi or ride-hail to the Zhoujiacun entrance on Tianmushan Road takes roughly 25–40 minutes from West Lake depending on traffic. By metro, take Line 3 to Xixi Wetland South for this entrance, or Line 19 to Xixi Wetland North for the north gate. Local buses also run along Tianmushan Road, but confirm the current route with your hotel before heading out.
   - q: How long should I spend at Xixi?
-    a: A half-day covers the highlights via boat and boardwalk; a full day lets you add the Wetland Museum, a teahouse stop, and a slower loop through Qiushui'an without rushing.
+    a: A half-day covers the highlights via boat and boardwalk; a full day lets you add the Wetland Museum, a teahouse stop, and a slower loop through Qiuxue'an without rushing.
   - q: What are the opening hours?
-    a: The park is open daily from 7:30am to 6:30pm, with no variation by day of the week — good for planning either an early morning or a late-afternoon visit.
+    a: The park is open daily from 7:30am to 6:30pm, and from 8am to 5:30pm in winter, with no variation by day of the week, which is good for planning either an early morning or a late-afternoon visit.
   - q: When is the best time to avoid crowds?
-    a: Early morning right at the 7:30am opening is calmest, especially on weekdays outside Chinese public holidays. Weekends and holiday periods bring noticeably more visitors to the boat docks and main boardwalks.
+    a: Early morning right at opening is calmest, especially on weekdays outside Chinese public holidays. Weekends and holiday periods bring noticeably more visitors to the boat docks and main boardwalks.
   - q: Is Xixi worth visiting if I've already seen West Lake?
     a: 'Yes, it''s a genuinely different experience: quieter, wilder, and centered on canals and fishing villages rather than lake views, and it remains far less visited than West Lake despite its size and rating.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why Xixi feels different from anywhere else in Hangzhou
 
@@ -74,7 +60,7 @@ Take Metro Line 3 to Xixi Wetland South for the Zhoujiacun entrance or Line 19 t
 
 The park is loosely divided into zones, and the boat routes are really the spine of a visit. Hand-poled wooden boats, steered by local boatmen with a single long pole, drift you past stilted fishing huts, arched stone bridges, and the Wetland Museum, which lays out the ecology and history of the area in a way that's worth ten minutes even if you don't read much Chinese.
 
-Look for Hongyuan Pavilion and the Firefly Village area, plus Qiushui'an ("Autumn Water Hut"), a cluster of restored Ming- and Qing-era buildings tied to the wetland's literary history. Poets and scholars have written about Xixi for nearly a thousand years. Persimmon season (October–November) turns entire lanes of trees orange-red and is one of the most photographed stretches of the year; spring brings egrets nesting and a wash of green over the reed beds.
+Look for Hongyuan Garden, plus Qiuxue'an ("Autumn Snow"), an island temple reached only by boat and tied to the wetland's literary history. Poets and scholars have written about Xixi for nearly a thousand years. Persimmon season (October–November) turns entire lanes of trees orange-red and is one of the most photographed stretches of the year; spring brings egrets nesting and a wash of green over the reed beds.
 
 There's also a botanical garden zone and seasonal festivals (a lotus festival in summer, chrysanthemum displays in autumn) that are worth timing a visit around if you can.
 
@@ -86,7 +72,7 @@ Scattered through the park are simple restaurants and teahouses, several housed 
 
 Arrive close to opening time. Because Xixi is still under-the-radar compared with West Lake, mornings here are genuinely calm (mist over the ponds, boatmen setting out, almost no one on the boardwalks), and that quiet is really the whole appeal of the place. Buy your boat ticket at the gate rather than trying to arrange one deeper inside the park, and pay by mobile (WeChat Pay or Alipay) as most vendors and ticket counters have gone cashless.
 
-Don't rush the boat ride. The boatmen pole at an unhurried pace on purpose, and trying to "see everything" in two hours is the most common visitor mistake; pick one or two zones (the museum and Qiushui'an, say) rather than sprinting the whole map. Wear shoes you don't mind getting a little damp, since some boardwalks sit right at water level, and keep voices down near the reed banks. This is a working ecological reserve as much as a park, and the birdlife is part of the draw.
+Don't rush the boat ride. The boatmen pole at an unhurried pace on purpose, and trying to "see everything" in two hours is the most common visitor mistake; pick one or two zones (the museum and Qiuxue'an, say) rather than sprinting the whole map. Wear shoes you don't mind getting a little damp, since some boardwalks sit right at water level, and keep voices down near the reed banks. This is a working ecological reserve as much as a park, and the birdlife is part of the draw.
 
 ## When to go
 

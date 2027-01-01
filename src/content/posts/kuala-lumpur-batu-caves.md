@@ -44,7 +44,7 @@ faq:
     a: The 272 open-air steps have no elevator alternative, so it's a genuine climb â€” manageable for most fit visitors and kids, but difficult for anyone with mobility limitations.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -61,7 +61,7 @@ From KL Sentral, hop on a Batu Caves-bound KTM Komuter train on the Batu Cavesâ€
 
 The 272 steps are the main event before you even reach a cave. Painted in graduated rainbow colors since 2018, they're steep enough that you'll want a water bottle, and macaques patrol the railings looking for unguarded snacks or dangling earrings. At the top, Temple Cave opens into a cathedral-like cavern with a hole in the ceiling that spills natural light onto shrines dedicated to Murugan and other Hindu deities, the limestone walls streaked and dripping, incense smoke curling upward into the shaft of daylight.
 
-Before you start the climb, look for Ramayana Cave at the base. The Dark Cave entrance is partway up the staircase. It's home to a genuinely rare trapdoor spider species and a colony of fruit bats, but its guided walks stopped in January 2019 and no reopening date has been announced. Around the complex you'll pass smaller shrines, a reclining Buddha, and stalls selling flower garlands, coconuts, and cold drinks.
+Before you start the climb, look for Ramayana Cave at the base. The Dark Cave entrance is partway up the staircase. It's home to a genuinely rare trapdoor spider species and a colony of fruit bats, but its guided walks stopped in January 2019 and no reopening date has been announced. Around the complex you'll pass smaller shrines and stalls selling flower garlands, coconuts, and cold drinks.
 
 ## When to go
 
@@ -77,4 +77,4 @@ Because this is one of the most-visited landmarks in the Klang Valley, don't exp
 
 ## Nearby
 
-If you have half a day rather than just a couple of hours, Batu Caves sits close enough to central KL that you can pair it with a return-trip stop at KL Sentral's shopping and food options, or continue on the same rail line toward other northern suburbs. Most visitors treat it as a self-contained half-day trip from the city center rather than combining it with multiple other sights in one outing, given the travel time and the climb itself.
+If you have half a day rather than just a couple of hours, Batu Caves sits close enough to central KL that you can pair it with a stop at KL Sentral's shopping and food options on the way back. Most visitors treat it as a self-contained half-day trip from the city center rather than combining it with multiple other sights in one outing, given the travel time and the climb itself.

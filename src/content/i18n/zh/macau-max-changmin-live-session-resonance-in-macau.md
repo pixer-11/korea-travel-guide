@@ -3,11 +3,11 @@ lang: zh
 slug: macau-max-changmin-live-session-resonance-in-macau
 srcHash: '05187705438a'
 title: '沈昌珉（Max Changmin）Live Session: Resonance澳门站：日期、门票与场馆（澳门）'
-description: '沈昌珉（Max Changmin）Live Session: Resonance澳门站的演出日期为2027年1月9日，地点是路氹金光大道上澳门伦敦人（The Londoner Macao）内的伦敦人剧院（The Londoner Theatre）。'
-quickAnswer: '沈昌珉（Max Changmin）Live Session: Resonance澳门站的演出日期为2027年1月9日，地点是路氹金光大道上澳门伦敦人（The Londoner Macao）内的伦敦人剧院（The Londoner Theatre）。门票通过cotaiticketing.com发售，澳门伦敦人也在官网londonermacao.com的活动页面上刊登了这场演出。大多数歌迷搭飞机或渡轮抵达澳门，入住路氹的酒店，再经由互相连通的度假区步行前往剧院。'
+description: '沈昌珉（Max Changmin）Live Session: Resonance澳门站的演出日期为2027年1月9日，地点是路氹金光大道上澳门伦敦人（The Londoner Macao）内的伦敦人剧场（The Londoner Theatre）。'
+quickAnswer: '沈昌珉（Max Changmin）Live Session: Resonance澳门站的演出日期为2027年1月9日，地点是路氹金光大道上澳门伦敦人（The Londoner Macao）内的伦敦人剧场（The Londoner Theatre）。门票通过cotaiticketing.com发售，澳门伦敦人也在官网londonermacao.com的活动页面上刊登了这场演出。大多数歌迷搭飞机或渡轮抵达澳门，入住路氹的酒店，再经由互相连通的度假区步行前往剧院。'
 faq:
   - q: '沈昌珉（Max Changmin）Live Session: Resonance澳门站的时间和地点是？'
-    a: 开演时间为2027年1月9日（星期六）晚上6点，地点是路氹金光大道上澳门伦敦人内的伦敦人剧院。
+    a: 开演时间为2027年1月9日（星期六）晚上6点，地点是路氹金光大道上澳门伦敦人内的伦敦人剧场。
   - q: 门票在哪里发售？
     a: 门票通过cotaiticketing.com发售。本场演出的主办方为Wan Xing Entertainment。你可以在londonermacao.com查看演出信息，在售票页面查看座位分区和入场时间。
   - q: 从香港怎么去澳门伦敦人？
@@ -24,9 +24,9 @@ faq:
 
 2003年，他随东方神起出道。组合转为二人体制后，他与允浩（U-Know Yunho）并肩走过了二十年，在韩国和日本两地持续发表作品。2020年，他以迷你专辑《Chocolate》开启个人音乐之路。对多年来一路追随的老歌迷而言，剧院规模的场地恰好适合静心聆听这样的演唱。
 
-## 伦敦人剧院及周边环境
+## 伦敦人剧场及周边环境
 
-演出场地伦敦人剧院（The Londoner Theatre）隶属澳门伦敦人度假区。演唱会由Wan Xing Entertainment主办，澳门伦敦人提供演出场地。
+演出场地伦敦人剧场（The Londoner Theatre）隶属澳门伦敦人度假区。演唱会由Wan Xing Entertainment主办，澳门伦敦人提供演出场地。
 
 澳门伦敦人的外观辨识度极高：门前矗立着仿大本钟的钟楼，还有红色电话亭和维多利亚风格的室内装潢。与它同处路氹金光大道的还有：
 

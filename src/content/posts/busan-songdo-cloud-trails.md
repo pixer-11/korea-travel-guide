@@ -51,12 +51,12 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekday mornings shortly after the 6am opening, or after 8pm, are noticeably calmer than midday and weekend afternoons.
   - q: How do I get there without a car?
-    a: Take Busan Subway Line 1 to Nampo Station, then a bus (6, 7, 30, or 71) toward Songdo Beach, or a 10–15 minute taxi from Nampo-dong.
+    a: Take Busan Subway Line 1 to Jagalchi Station, then bus 7, 26, 30, 71 or 96 to Songdo Beach, or a 10–15 minute taxi from Nampo-dong.
   - q: Can I combine it with other nearby attractions?
-    a: Yes, the Songdo Cable Car station is right at the trailhead. For the coastal route to Amnam Park, return to the beach and head to Hyeonin Square.
+    a: Yes, the Songdo Cable Car station is right at the trailhead. For the coastal route to Amnam Park, return to the beach and head to Hyeonin Square. Slope works close its Amnam Park end from 7 December 2026 to 15 January 2027, then its beach end until 10 February 2027.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -72,9 +72,9 @@ Ahead, a viewing platform marks the turnaround point, and behind you the high-ri
 
 Songdo Cloud Trails sits in Amnam-dong, Seo-gu, right at Songdo Beach, Busan's first official beach resort.
 
-- Take Busan Subway Line 1 to Nampo Station, then transfer to a bus (buses 6, 7, 30, or 71 run toward Songdo Beach)
+- Take Busan Subway Line 1 to Jagalchi Station, then transfer to a bus (buses 7, 26, 30, 71 or 96 run to Songdo Beach)
 - Taxis from Nampo-dong or Jagalchi take about 10–15 minutes
-- The Songdo cable car's Songdo Beach station sits right beside the trailhead, so many visitors combine both
+- The Songdo cable car's Songdo Bay Station sits right beside the trailhead, so many visitors combine both
 
 Parking near the beach is limited and fills fast on weekends, so public transit or a taxi is the easier call.
 
@@ -97,6 +97,6 @@ This is one of Busan's most visited coastal walks, so don't expect a quiet secre
 
 Walking the trail costs nothing; you only pay if you ride the Songdo Cable Car itself, which departs from the station right beside the trailhead. Cash and card both work at the cable car ticket counter, but there's no fee gate on the walkway.
 
-Walk the boardwalk out to the viewing platform, then double back to the beach. For the separate coastal path towards Amnam Park, head to Hyeonin Square. Yield to slower walkers on the narrow mesh sections. There's no real passing lane, and rushing past someone photographing the view is the most common friction point.
+Walk the boardwalk out to the viewing platform, then double back to the beach. For the separate coastal path towards Amnam Park, head to Hyeonin Square. Slope works close one end of that path at a time until 10 February 2027. Yield to slower walkers on the narrow mesh sections. There's no real passing lane, and rushing past someone photographing the view is the most common friction point.
 
 The biggest mistake visitors make is arriving only for sunset and finding the best viewpoints already claimed. Arrive thirty minutes earlier than you think you need to, or flip the visit entirely and come at sunrise, when the light on the water is just as striking and the boardwalk is nearly empty.

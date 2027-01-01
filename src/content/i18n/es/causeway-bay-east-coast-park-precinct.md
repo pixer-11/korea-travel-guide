@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: causeway-bay-east-coast-park-precinct
-srcHash: 'b80b610aaea8'
+srcHash: 'f36b4e4e06ee'
 title: 'East Coast Park Precinct: guía de viaje de Causeway Bay (4,4★)'
 description: 'East Coast Park Precinct es una estrecha franja frente al mar junto a Watson Rd, entre Causeway Bay y Fortress Hill, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. 4,4★ (817 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: East Coast Park Precinct es una estrecha franja frente al mar junto a Watson Rd, entre Causeway Bay y Fortress Hill, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. Está más tranquilo entre semana y los fines de semana por la mañana, entre las 7:00 y las 8:00, antes de que llegue la afluencia de público de 9:00 a 21:00 los fines de semana. Calcule entre 30 y 45 minutos si solo pasa por allí, o más tiempo si lleva bicicleta o un picnic.
 faq:
   - q: ¿Cómo se llega a East Coast Park Precinct?
-    a: Desde la estación de metro (MTR) de Fortress Hill, camine por Oil Street y Electric Road hasta el final de Watson Rd, a unos siete minutos a pie. Desde la salida A2 de la estación de Tin Hau, son unos 15 minutos a pie por Hing Fat Street.
+    a: Desde la estación de metro (MTR) de Fortress Hill, camine por Oil Street y Electric Road hasta el final de Watson Rd, a unos siete minutos a pie. Desde la estación de Tin Hau, son unos ocho minutos a pie por Electric Road y Wing Hing Street hasta entrar en Hing Fat Street.
   - q: ¿Hay que pagar entrada?
     a: No. Es un paseo abierto, sin puertas, accesible las 24 horas del día, todos los días.
   - q: ¿Cuándo hay menos gente?
@@ -20,17 +20,17 @@ faq:
 
 ## Qué es realmente este tramo de costa
 
-East Coast Park Precinct tiene una zona de césped de uso público y no tiene puertas de entrada. Se trata de un corredor costero ganado al mar al oeste de Watson Rd, situado entre el refugio para tifones de Causeway Bay (Causeway Bay Typhoon Shelter) y el puerto, pensado para caminar, ir en bicicleta o simplemente sentarse a descansar.
+East Coast Park Precinct tiene una zona de césped de uso público y no tiene puertas de entrada. Se trata de un corredor costero ganado al mar al oeste de Watson Rd, situado frente al puerto, cerca del refugio para tifones de Causeway Bay (Causeway Bay Typhoon Shelter), pensado para caminar, ir en bicicleta o simplemente sentarse a descansar.
 
-Encontrará un paseo pavimentado, muros de contención sobre los que apoyarse y vistas despejadas hacia Kowloon y las terminales de contenedores al fondo. Hay bancos orientados al mar a intervalos regulares. No se cobra entrada ni hay ninguna puerta: el acceso está abierto las 24 horas, todos los días.
+Encontrará un paseo pavimentado, muros de contención sobre los que apoyarse y vistas despejadas hacia Kowloon. Hay bancos orientados al mar a intervalos regulares. No se cobra entrada ni hay ninguna puerta: el acceso está abierto las 24 horas, todos los días.
 
 ## Cómo llegar y orientarse
 
-La entrada situada al final de Watson Rd queda a unos siete minutos a pie de la estación de metro (MTR) de Fortress Hill, pasando por Oil Street y Electric Road. Desde la salida A2 de la estación de Tin Hau, en la línea Island Line, calcule unos 15 minutos a pie por Hing Fat Street.
+La entrada situada al final de Watson Rd queda a unos siete minutos a pie de la estación de metro (MTR) de Fortress Hill, pasando por Oil Street y Electric Road. Desde la estación de Tin Hau, en la línea Island Line, calcule unos ocho minutos a pie por Electric Road y Wing Hing Street hasta entrar en Hing Fat Street.
 
 Puntos de referencia para orientarse:
 
-- El refugio para tifones de Causeway Bay, con sus casas flotantes y juncos amarrados, queda justo tierra adentro
+- El refugio para tifones de Causeway Bay, con sus casas flotantes y juncos amarrados, queda a poca distancia hacia el oeste
 - El Noonday Gun, a un corto paseo hacia el oeste, marca el borde más antiguo y colonial de la costa
 - Victoria Park está a cinco minutos a pie hacia el sur, ideal si después busca sombra y césped abierto
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chivay-colca-canyon
-srcHash: '441e0607b54f'
+srcHash: '11d8131780b6'
 title: 'Cañón del Colca: guía de viaje desde Chivay (4.7★)'
 description: 'La mejor puerta de entrada al cañón del Colca es Chivay, el pueblo mercado situado en su extremo superior, en la región peruana de Arequipa. 4.7★ (7,246 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La mejor puerta de entrada al cañón del Colca es Chivay, el pueblo mercado situado en su extremo superior, en la región peruana de Arequipa. Conviene viajar en la estación seca (aproximadamente de mayo a octubre) y llegar al mirador de la Cruz del Cóndor a media mañana. A esa hora, los cóndores andinos ascienden desde el fondo de la garganta aprovechando el aire que se va calentando. Reserve al menos dos días, uno de ellos en Chivay para aclimatarse a la altura.
@@ -34,7 +34,7 @@ Los buses públicos salen del Terminal Terrestre de Arequipa. La mayoría de los
 
 ## La Cruz del Cóndor a media mañana
 
-Casi todo el mundo viene por los cóndores. La Cruz del Cóndor es un mirador de piedra con barandilla situado a unos 40 km de Chivay, aproximadamente a una hora y media por carretera. A sus pies, las paredes del cañón caen en picado y, muy abajo, discurre el río Colca.
+Casi todo el mundo viene por los cóndores. La Cruz del Cóndor es un mirador de piedra con barandilla situado a unos 40 km de Chivay, aproximadamente a una hora por carretera. A sus pies, las paredes del cañón caen en picado y, muy abajo, discurre el río Colca.
 
 Los cóndores andinos pasan la noche en los acantilados. Cuando el sol calienta la roca, se forman corrientes térmicas ascendentes y las aves alzan el vuelo. A menudo planean tan cerca que se distingue el collar blanco de su cuello. La franja clásica es la mañana, más o menos de 8am a 10am, y las excursiones organizan su horario en función de ella.
 
@@ -46,7 +46,7 @@ Entre Chivay y Cabanaconde, la carretera atraviesa una sucesión de pequeños pu
 
 - **Yanque**, en cuya plaza suelen representarse danzas tradicionales para los grupos que pasan por la mañana
 - **Maca**, una parada breve con iglesia y puestos de artesanía
-- **Pinchollo**, cerca de un géiser que exhala vapor junto a la carretera y con vistas a los andenes
+- **Pinchollo**, con vistas a los andenes y un géiser a unos 9 km del pueblo
 - **Cabanaconde**, base de las caminatas, en el tramo más profundo del cañón
 
 Fíjese en los sombreros. Las mujeres collaguas llevan tradicionalmente sombreros blancos y altos, mientras que las cabanas los usan planos y bordados. Ese bordado, de colores vivos y repleto de flores, también adorna las faldas y los chalecos que se venden en el mercado de Chivay.

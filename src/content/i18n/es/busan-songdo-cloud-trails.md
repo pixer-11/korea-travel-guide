@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-songdo-cloud-trails
-srcHash: 'bf3edc9f490e'
+srcHash: '313ee4f4627b'
 title: 'Songdo Cloud Trails: Guía de viaje de Busan (4.4★)'
 description: 'Songdo Cloud Trails (송도구름산책로) es un sinuoso paseo de madera y acero que recorre las rocas junto a la playa de Songdo, en el distrito de Seo-gu de Busan, con el teleférico de Songdo deslizándose por encima y un mirador al final. 4.4★ (6,307 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Songdo Cloud Trails (송도구름산책로) es un sinuoso paseo de madera y acero que recorre las rocas junto a la playa de Songdo, en el distrito de Seo-gu de Busan, con el teleférico de Songdo deslizándose por encima y un mirador al final. Está abierto todos los días de 6am a 11pm, es gratuito y toma entre 30 y 45 minutos ida y vuelta. Ve temprano por la mañana o después del atardecer para evitar las multitudes que se forman al mediodía y los fines de semana.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas de días de semana poco después de la apertura a las 6am, o después de las 8pm, son notablemente más tranquilas que el mediodía y las tardes de fin de semana.
   - q: ¿Cómo llego sin auto?
-    a: Toma la Línea 1 del metro de Busan (Busan Subway Line 1) hasta la estación Nampo (Nampo Station), luego un autobús (6, 7, 30 o 71) hacia la playa de Songdo, o un taxi de 10 a 15 minutos desde Nampo-dong.
+    a: Toma la Línea 1 del metro de Busan (Busan Subway Line 1) hasta la estación Jagalchi (Jagalchi Station), luego el autobús 7, 26, 30, 71 o 96 hasta la playa de Songdo, o un taxi de 10 a 15 minutos desde Nampo-dong.
   - q: ¿Puedo combinarlo con otras atracciones cercanas?
-    a: Sí, la estación del Songdo Cable Car está justo al inicio del sendero. Para tomar la ruta costera hacia Amnam Park, vuelve a la playa y dirígete a Hyeonin Square.
+    a: Sí, la estación del Songdo Cable Car está justo al inicio del sendero. Para tomar la ruta costera hacia Amnam Park, vuelve a la playa y dirígete a Hyeonin Square. Por obras en la ladera, el extremo de la ruta del lado de Amnam Park permanece cerrado del 7 de diciembre de 2026 al 15 de enero de 2027, y después el extremo del lado de la playa hasta el 10 de febrero de 2027.
 ---
 
 ## Por qué ir
@@ -32,9 +32,9 @@ Más adelante, un mirador marca el punto de retorno y, detrás de ti, los edific
 
 Songdo Cloud Trails se encuentra en Amnam-dong, Seo-gu, justo en la playa de Songdo, el primer balneario oficial de Busan.
 
-- Toma la Línea 1 del metro de Busan (Busan Subway Line 1) hasta la estación Nampo (Nampo Station), y luego transfiere a un autobús (los autobuses 6, 7, 30 o 71 van hacia la playa de Songdo)
+- Toma la Línea 1 del metro de Busan (Busan Subway Line 1) hasta la estación Jagalchi (Jagalchi Station), y luego transfiere a un autobús (los autobuses 7, 26, 30, 71 o 96 van hasta la playa de Songdo)
 - Los taxis desde Nampo-dong o Jagalchi tardan entre 10 y 15 minutos
-- La estación de playa de Songdo del teleférico de Songdo está justo al lado del inicio del sendero, así que muchos visitantes combinan ambas actividades
+- La estación Songdo Bay (Songdo Bay Station) del teleférico de Songdo está justo al lado del inicio del sendero, así que muchos visitantes combinan ambas actividades
 
 El estacionamiento cerca de la playa es limitado y se llena rápido los fines de semana, así que el transporte público o un taxi son la opción más sencilla.
 
@@ -57,6 +57,6 @@ Este es uno de los paseos costeros más visitados de Busan, así que no esperes 
 
 Caminar por el sendero no cuesta nada; solo pagas si te subes al Songdo Cable Car en sí, que parte de la estación justo al lado del inicio del sendero. En la taquilla del teleférico aceptan tanto efectivo como tarjeta, pero no hay ninguna caseta de cobro en el paseo.
 
-Camina por la pasarela hasta el mirador y luego vuelve a la playa por el mismo camino. Para tomar el sendero costero hacia Amnam Park, que sigue una ruta aparte, dirígete a Hyeonin Square. Cede el paso a los caminantes más lentos en los tramos estrechos de malla; no hay un carril real para pasar, y el roce más común es apurar a alguien que está fotografiando la vista.
+Camina por la pasarela hasta el mirador y luego vuelve a la playa por el mismo camino. Para tomar el sendero costero hacia Amnam Park, que sigue una ruta aparte, dirígete a Hyeonin Square. Por obras en la ladera, hasta el 10 de febrero de 2027 se cierra un extremo de ese sendero cada vez. Cede el paso a los caminantes más lentos en los tramos estrechos de malla; no hay un carril real para pasar, y el roce más común es apurar a alguien que está fotografiando la vista.
 
 El error más frecuente de los visitantes es llegar solo para el atardecer y encontrar los mejores miradores ya ocupados. Llega treinta minutos antes de lo que crees necesario, o invierte por completo el plan y ven al amanecer, cuando la luz sobre el agua es igual de impresionante y la pasarela está casi vacía.

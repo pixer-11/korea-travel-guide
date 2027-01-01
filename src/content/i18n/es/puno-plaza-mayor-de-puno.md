@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puno-plaza-mayor-de-puno
-srcHash: '40ef73536756'
+srcHash: '5d753a4aebf3'
 title: 'Plaza Mayor de Puno: guía de viaje (4.4★)'
 description: 'La Plaza Mayor de Puno, conocida también como Plaza de Armas, es el corazón del centro de Puno (Perú). La rodean la catedral y varias casonas coloniales, a unos 3.800 metros de altitud. 4.4★ (10.758 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza Mayor de Puno, a la que muchos llaman Plaza de Armas, es la plaza principal del centro de Puno (Perú). La enmarcan la catedral y varias casonas coloniales, a unos 3.800 metros sobre el nivel del mar. Al tratarse de un espacio público, puede visitarse a cualquier hora. Bastan entre 30 y 60 minutos para recorrerla, siempre a paso lento por la altitud. El Jirón Lima, el Balcón del Conde de Lemos y el Cerro Huajsapata quedan a pocos minutos a pie.
@@ -46,7 +46,7 @@ Ambos quedan a un par de minutos a pie de las escalinatas de la catedral y compl
 
 Cada mes de febrero la plaza se transforma por completo. A Puno se la conoce a menudo como la capital folclórica del Perú, y el motivo es la Fiesta de la Virgen de la Candelaria, inscrita por la UNESCO como patrimonio cultural inmaterial.
 
-Durante unas dos semanas, comparsas con trajes bordados y máscaras de diablo desfilan por las calles, seguidas de bandas de metales. Los concursos principales se celebran en el estadio de la ciudad, pero los pasacalles y las celebraciones callejeras atraen multitudes al centro y a los alrededores de la plaza.
+Durante unas dos semanas, comparsas con trajes bordados y máscaras de diablo desfilan por las calles, seguidas de bandas de metales. Los concursos principales se celebran en un estadio alejado de la plaza, pero los pasacalles y las celebraciones callejeras atraen multitudes al centro y a los alrededores de la plaza.
 
 Si va a estar en Puno en esas fechas, reserve alojamiento con mucha antelación, porque la ciudad se llena. Cuente con ruido en el casco antiguo hasta altas horas y con calles cortadas. Las fechas y los recorridos de los desfiles de este año figuran en el programa oficial de la fiesta.
 

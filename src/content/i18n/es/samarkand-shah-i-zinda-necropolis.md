@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: samarkand-shah-i-zinda-necropolis
-srcHash: '3b52b87894dc'
+srcHash: 'e15d1745f0f5'
 title: 'Necrópolis de Shah-i-Zinda: Guía de viaje de Samarcanda (4,8★)'
 description: 'Shah-i-Zinda es un corredor ascendente de mausoleos turquesa y cobalto situado justo al noreste del Registán de Samarcanda, abierto todos los días de 7:00 a 22:00. 4,8★ (6.163 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Shah-i-Zinda es un corredor ascendente de mausoleos turquesa y cobalto situado justo al noreste del Registán de Samarcanda, abierto todos los días de 7:00 a 22:00. Es realmente uno de los lugares más visitados de la ciudad, así que conviene ir a primera hora de la mañana o después de las 19:00 para evitar la aglomeración de fin de semana entre las 11:00 y las 19:00. Calcule entre 60 y 90 minutos para recorrer toda la escalinata de tumbas hasta el núcleo situado en la cima de la colina.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: La mañana temprano, justo después de la apertura a las 7:00, o después de las 19:00, son los momentos más tranquilos tanto entre semana como el fin de semana. Los fines de semana se llena entre las 11:00 y las 19:00.
   - q: ¿Cómo se llega desde el Registán?
-    a: Está a unos 15-20 minutos a pie hacia el noreste, o a pocos minutos en taxi. Samarcanda no tiene metro, así que caminar o tomar un taxi corto son las opciones habituales.
+    a: Está a unos 15-20 minutos a pie hacia el noreste, o a pocos minutos en taxi. Samarcanda no tiene metro, así que caminar o tomar un taxi corto son las opciones habituales, aunque también hay un tranvía desde la estación de tren hasta el cercano Bazar Siab.
   - q: ¿Qué se debe llevar puesto?
     a: Vista con recato, con los hombros y las rodillas cubiertos, ya que se trata de un cementerio y santuario en activo, no solo de un sitio histórico.
   - q: ¿Se puede combinar con otros lugares cercanos?
@@ -28,11 +28,11 @@ Ninguna fachada se repite. Se pasa junto a paneles de entrelazado en forma de es
 
 La necrópolis se encuentra en la calle Shohi Zinda, en el extremo noreste de Samarcanda, a solo 15-20 minutos a pie del Registán. La mayoría de los visitantes combinan ambos lugares en una sola salida, y a menudo continúan hasta la cercana Mezquita Bibi-Khanym.
 
-Un taxi o un servicio de transporte privado desde el centro de la ciudad tarda solo unos minutos y cuesta poco. Samarcanda no tiene metro, así que caminar o tomar un taxi corto son las dos opciones reales.
+Un taxi o un servicio de transporte privado desde el centro de la ciudad tarda solo unos minutos y cuesta poco. Samarcanda no tiene metro, así que la mayoría va caminando o toma un taxi corto. También hay un tranvía desde la estación de tren hasta el Bazar Siab, a poca distancia a pie.
 
 ## Qué se puede ver dentro
 
-Se entra por un gran portal (la puerta del complejo de Qusam ibn Abbas) y se asciende por un corredor escalonado bordeado de mausoleos emparejados. No hay que perderse:
+Se entra por un gran portal (construido bajo Ulugh Beg en 1434–1435) y se asciende por un corredor escalonado bordeado de mausoleos emparejados. No hay que perderse:
 
 - El mausoleo de Shadi Mulk Aka, del siglo XIV, con parte de la terracota tallada más fina del recinto
 - El complejo de Tuman Aka, revestido de mayólica azul intenso
@@ -57,7 +57,7 @@ Este es uno de los monumentos más visitados de Samarcanda, no un rincón tranqu
 - **Vista con recato.** Se trata de un cementerio y complejo de santuarios en activo; se espera llevar los hombros y las rodillas cubiertos, y las voces suelen bajar de tono al acercarse a la cámara sagrada de la cima.
 - **Pague las pequeñas tarifas de entrada y de fotografía en moneda local (som).** Los lectores de tarjeta no son fiables en las taquillas, así que conviene llevar efectivo.
 - **Evite el cuello de botella de los grupos turísticos.** Si ve un autobús de turistas grande estacionado fuera, espere 20 minutos o empiece por la parte superior de la escalinata y baje, en lugar de unirse a la fila desde abajo.
-- **No pase deprisa por los paneles de terracota cerca de la entrada.** La mayoría de los visitantes los ignora en su camino hacia las cúpulas azules de más arriba, pero las secciones talladas (sin vidriar) cerca de la puerta se cuentan entre las obras más antiguas del recinto.
+- **No pase deprisa por los paneles de terracota tallada.** La mayoría de los visitantes los ignora en su camino hacia las cúpulas azules de más arriba, pero los trabajos tallados (sin vidriar) merecen una mirada atenta.
 - **Combínelo de forma eficiente.** Únalo al Registán y a la Mezquita Bibi-Khanym en un mismo recorrido a pie: los tres lugares están a menos de 20 minutos a pie entre sí.
 
 ## Paradas cercanas que merecen el paseo extra

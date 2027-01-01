@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guilin-reed-flute-cave
-srcHash: '666b683a1f67'
+srcHash: 'fdbc937a6629'
 title: 'Cueva de la Flauta de Caña: Guía de viaje de Guilin'
 description: En el extremo noroeste de la ciudad de Guilin, la Cueva de la Flauta de Caña es una gruta de piedra caliza cuyas estalactitas y estanques reflejantes se transforman en un paisaje subterráneo casi irreal gracias a unas luces de neón.
 quickAnswer: En el extremo noroeste de la ciudad de Guilin, la Cueva de la Flauta de Caña es una gruta de piedra caliza cuyas estalactitas y estanques reflejantes se transforman en un paisaje subterráneo casi irreal gracias a unas luces de neón. Calcula entre 1 y 1.5 horas para el recorrido guiado a pie, y si prefieres tener las salas para ti solo en vez de ir detrás de una bandera turística, ve temprano en la mañana entre semana. Se entra comprando el boleto en la taquilla de la entrada del parque, en Lu Di Lu; lleva una chaqueta ligera, ya que la cueva se mantiene fresca y húmeda todo el año.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo debo dedicarle a la Cueva de la Flauta de Caña?
     a: 'Calcula entre 1 y 1.5 horas: el circuito guiado a pie recorre unos 500 metros por las salas principales, a lo que hay que sumar el tiempo para ir y volver de la entrada.'
   - q: ¿Cómo llego a la Cueva de la Flauta de Caña sin un tour organizado?
-    a: 'Toma el autobús público de la ruta 3 o la 58 desde el centro de Guilin, o consigue un taxi o un auto por app: está a unos 5 km al noroeste del centro y el trayecto toma menos de 30 minutos por cualquiera de las dos vías.'
+    a: 'Toma un autobús público desde el centro de Guilin, o consigue un taxi o un auto por app: está a unos 5 km al noroeste del centro y el trayecto toma menos de 30 minutos por cualquiera de las dos vías.'
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Las mañanas entre semana, antes de que lleguen los autobuses turísticos de los hoteles a media mañana. Evita los feriados nacionales chinos, como la Semana Dorada, cuando el único camino a pie se congestiona.
   - q: ¿La cueva es fría o húmeda? ¿Qué debo llevar puesto?
@@ -26,7 +26,7 @@ Lo que la distingue de otras cuevas kársticas de los alrededores de Guilin es l
 
 ## Cómo llegar
 
-La Cueva de la Flauta de Caña se encuentra en el número 1 de Lu Di Lu, en el distrito de Xiufeng, unos 5 km al noroeste del centro de Guilin, junto a la colina Guangming. Los autobuses públicos (las rutas 3 y 58 son las que más usan los visitantes) conectan el centro de la ciudad con una parada cercana a la entrada de la cueva en bastante menos de media hora.
+La Cueva de la Flauta de Caña se encuentra en el número 1 de Lu Di Lu, en el distrito de Xiufeng, unos 5 km al noroeste del centro de Guilin, junto a la colina Guangming. Los autobuses públicos conectan el centro de la ciudad con una parada cercana a la entrada de la cueva en bastante menos de media hora.
 
 Si prefieres no complicarte con las paradas de autobús, los taxis y las apps de transporte son baratos y sencillos; vale la pena tomarlos si vas a combinar esta visita con otros sitios en una sola mañana, ya que las atracciones de Guilin están dispersas a lo largo de la cuenca del río Li. No hay conexión ferroviaria directa, así que si vienes directo de la estación de trenes, calcula tiempo extra para el trasbordo.
 

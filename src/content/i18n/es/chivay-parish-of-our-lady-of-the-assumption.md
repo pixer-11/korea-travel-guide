@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chivay-parish-of-our-lady-of-the-assumption
-srcHash: 'f0c5ac0dab74'
+srcHash: '2f03c32dd791'
 title: 'Parroquia de Nuestra Señora de la Asunción: guía de viaje de Chivay'
 description: La Parroquia de Nuestra Señora de la Asunción es la iglesia principal de la Plaza de Armas de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región peruana de Arequipa.
 quickAnswer: La Parroquia de Nuestra Señora de la Asunción es la iglesia principal de la Plaza de Armas de Chivay, localidad situada en la cabecera del Cañón del Colca, en la región peruana de Arequipa. Bastan 20–30 minutos para recorrerla, idealmente antes o después de la excursión al cañón. Como no se publica un horario fijo de visitas, conviene consultar en la puerta los horarios de misa. La fiesta de la Asunción se celebra el 15 de agosto, pero la mayor celebración del pueblo es la de la Inmaculada Concepción, del 7 al 12 de diciembre.
@@ -79,4 +79,4 @@ Como la iglesia se recorre en media hora como mucho, puede combinarla con otros 
 - **Puente Inca:** un paseo hasta este paso sobre el río, en el borde del pueblo, con vistas al valle de andenes.
 - **Yanque:** el siguiente pueblo valle abajo, con su propia iglesia colonial y su plaza.
 
-A la mañana siguiente, la mayoría de los itinerarios parten temprano hacia la Cruz del Cóndor, a entre una hora y media y dos horas por carretera. Si quiere conocer la iglesia parroquial, hágalo la misma tarde de su llegada, porque probablemente no vuelva a pasar por la plaza antes de marcharse.
+A la mañana siguiente, la mayoría de los itinerarios parten temprano hacia la Cruz del Cóndor, a aproximadamente una hora por carretera. Si quiere conocer la iglesia parroquial, hágalo la misma tarde de su llegada, porque probablemente no vuelva a pasar por la plaza antes de marcharse.

@@ -60,19 +60,19 @@ tags:
   - "night view"
 quickAnswer: Puente Inca in Chivay is an old stone bridge over the Río Colca on the edge of town, with water and canyon-wall views. You can cross it at any hour. On weekends it's calmest between 7am and 8am, and you should avoid 3pm–9pm, when it's at its busiest. Allow 30–60 minutes, or longer if you keep walking along the river.
 faq:
-  - q: "When is the quietest time to visit Puente Inca in Chivay?"
-    a: "On weekends it's calmest between 7am and 8am. Avoid 3pm–9pm on weekends, which is usually the busiest stretch."
-  - q: "How do I get to Puente Inca from Chivay's Plaza de Armas?"
-    a: "Walk north from the plaza toward the Río Colca; the ground drops as you near the river. Enter the map code 998W+J9P in Google Maps to find the exact spot."
-  - q: "How long should I spend at the bridge?"
-    a: "30–60 minutes covers the crossing and photos from the riverbank. Allow longer if you carry on along the river or combine it with the La Calera hot springs."
-  - q: "Is the altitude a problem for this walk?"
-    a: "Chivay is at about 3,600 m, so the climb back up from the river can feel hard if you've just arrived from Arequipa. Walk slowly and drink plenty of water."
-  - q: "What else is near Puente Inca?"
-    a: "The La Calera hot springs are a few kilometres away, Chivay's market is near the plaza, and Yanque has a colonial-era church. The Cruz del Cóndor viewpoint is about an hour and a half's drive down the canyon."
+  - q: When is the quietest time to visit Puente Inca in Chivay?
+    a: On weekends it's calmest between 7am and 8am. Avoid 3pm–9pm on weekends, which is usually the busiest stretch.
+  - q: How do I get to Puente Inca from Chivay's Plaza de Armas?
+    a: Walk north from the plaza toward the Río Colca; the ground drops as you near the river. Enter the map code 998W+J9P in Google Maps to find the exact spot.
+  - q: How long should I spend at the bridge?
+    a: 30–60 minutes covers the crossing and photos from the riverbank. Allow longer if you carry on along the river or combine it with the La Calera hot springs.
+  - q: Is the altitude a problem for this walk?
+    a: Chivay is at about 3,600 m, so the climb back up from the river can feel hard if you've just arrived from Arequipa. Walk slowly and drink plenty of water.
+  - q: What else is near Puente Inca?
+    a: The La Calera hot springs are a few kilometres away, Chivay's market is near the plaza, and Yanque has a colonial-era church. The Cruz del Cóndor viewpoint is about an hour's drive down the canyon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Stone over the Colca
@@ -124,4 +124,4 @@ The stones and the river path can be loose or damp, so wear shoes with real grip
 
 The bridge works best as one stop in a Chivay day, not a trip on its own. If you're on foot, the obvious next step is the La Calera hot springs. The thermal pools sit a few kilometres from town along the valley, so it's a short taxi ride or a longer walk.
 
-Back in Chivay, the market near the plaza sells local produce, and its stalls are worth a look. Down the valley, villages like Yanque have colonial-era churches. Most visitors save the next dawn for the Cruz del Cóndor viewpoint, about an hour and a half's drive deeper into the canyon. If your tour leaves for the condors early, see the bridge the afternoon before, ideally ahead of the 3pm weekend rush.
+Back in Chivay, the market near the plaza sells local produce, and its stalls are worth a look. Down the valley, villages like Yanque have colonial-era churches. Most visitors save the next dawn for the Cruz del Cóndor viewpoint, about an hour's drive deeper into the canyon. If your tour leaves for the condors early, see the bridge the afternoon before, ideally ahead of the 3pm weekend rush.

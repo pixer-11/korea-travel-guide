@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ulaanbaatar-gandantegchinlen-monastery
-srcHash: '2f1b77f17698'
+srcHash: 'd0f817b06e88'
 title: 'Monasterio de Gandantegchinlen: guía de viaje de Ulán Bator (4.4★)'
-description: 'Sobre una suave colina del distrito de Bayangol, a unos 2km al oeste de la plaza Sükhbaatar, se alza el monasterio de Gandantegchinlen (Gandan), cuyo gran atractivo es la estatua dorada de Megjid Janraisig, de 25 metros. 4.4★ (3,587 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El monasterio de Gandantegchinlen (Gandan) ocupa una suave colina del distrito de Bayangol, en Ulán Bator, a unos 2km al oeste de la plaza Sükhbaatar. Su gran atractivo es la estatua dorada de Megjid Janraisig, de 25 metros de altura. Los momentos más tranquilos son entre las 9am y las 11am entre semana, y de 9am–10am los fines de semana. Calcule entre 1–1.5 horas de visita y consulte el horario oficial antes de ir, ya que el de los templos varía a lo largo del año.
+description: 'Sobre una suave colina del distrito de Bayangol, a unos 2km al oeste de la plaza Sükhbaatar, se alza el monasterio de Gandantegchinlen (Gandan), cuyo gran atractivo es la estatua dorada de Megjid Janraisig, de 26.5 metros. 4.4★ (3,587 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El monasterio de Gandantegchinlen (Gandan) ocupa una suave colina del distrito de Bayangol, en Ulán Bator, a unos 2km al oeste de la plaza Sükhbaatar. Su gran atractivo es la estatua dorada de Megjid Janraisig, de 26.5 metros de altura. Los momentos más tranquilos son entre las 9am y las 11am entre semana, y de 9am–10am los fines de semana. Calcule entre 1–1.5 horas de visita y consulte el horario oficial antes de ir, ya que el de los templos varía a lo largo del año.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el monasterio de Gandan?
     a: Entre semana, de 9am a 11am, y los fines de semana, de 9am a 10am. Evite los fines de semana entre las 12pm y las 5pm, que es cuando hay más afluencia.
@@ -28,7 +28,7 @@ Fundado en el siglo XIX, Gandan sobrevivió a las purgas comunistas de finales d
 
 ## El interior del templo de Janraisig
 
-La pieza central de Gandan se guarda en el alto templo blanco situado al fondo del patio principal. Se trata de Megjid Janraisig, una imagen dorada y erguida de Avalokiteshvara, el bodhisattva de la compasión, cuyos 25 metros ocupan toda la altura de la sala.
+La pieza central de Gandan se guarda en el alto templo blanco situado al fondo del patio principal. Se trata de Megjid Janraisig, una imagen dorada y erguida de Avalokiteshvara, el bodhisattva de la compasión, cuyos 26.5 metros ocupan toda la altura de la sala.
 
 Los soviéticos se llevaron la estatua original en 1938. La actual se construyó tras la independencia y fue consagrada en la década de 1990. A su alrededor, cientos de pequeñas figuras de Buda descansan en hornacinas a lo largo de los muros.
 

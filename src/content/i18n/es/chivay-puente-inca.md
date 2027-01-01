@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chivay-puente-inca
-srcHash: '81b15d39136b'
+srcHash: '7e6f13600cf5'
 title: 'Puente Inca: guía de viaje de Chivay (4.4★)'
 description: En las afueras de Chivay, el Puente Inca es un antiguo puente de piedra que cruza el río Colca, con vistas al agua y a las paredes del cañón. Puede cruzarlo a cualquier hora. Con 4.4★ (158 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En las afueras de Chivay, el Puente Inca es un antiguo puente de piedra que cruza el río Colca, con vistas al agua y a las paredes del cañón. Puede cruzarlo a cualquier hora. Los fines de semana, el momento más tranquilo es entre las 7:00 y las 8:00, y conviene evitar la franja de 15:00 a 21:00, cuando se concentra la mayor afluencia. Calcule entre 30 y 60 minutos, o algo más si decide seguir caminando junto al río.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Supone la altitud un problema para este paseo?
     a: Chivay se encuentra a unos 3,600 m, por lo que la subida de regreso desde el río puede resultar dura si acaba de llegar de Arequipa. Camine despacio y beba abundante agua.
   - q: ¿Qué más hay cerca del Puente Inca?
-    a: A pocos kilómetros están las aguas termales de La Calera; junto a la plaza se encuentra el mercado de Chivay, y en Yanque hay una iglesia de época colonial. El mirador de la Cruz del Cóndor queda a cerca de hora y media en coche, cañón abajo.
+    a: A pocos kilómetros están las aguas termales de La Calera; junto a la plaza se encuentra el mercado de Chivay, y en Yanque hay una iglesia de época colonial. El mirador de la Cruz del Cóndor queda a cerca de una hora en coche, cañón abajo.
 ---
 
 ## Piedra sobre el Colca
@@ -67,6 +67,6 @@ Tanto las piedras como el sendero junto al río pueden estar sueltos o húmedos,
 
 El puente funciona mejor como una parada más dentro de una jornada en Chivay que como excursión independiente. Si va a pie, lo lógico es continuar hacia las aguas termales de La Calera. Sus piscinas termales se encuentran a pocos kilómetros del pueblo, valle adelante, por lo que se llega con un breve trayecto en taxi o con una caminata algo más larga.
 
-De vuelta en Chivay, merece la pena recorrer los puestos del mercado próximo a la plaza, donde se venden productos locales. Valle abajo, pueblos como Yanque conservan iglesias de época colonial. La mayoría de los visitantes reserva el amanecer siguiente para el mirador de la Cruz del Cóndor, a cerca de hora y media en coche hacia el interior del cañón.
+De vuelta en Chivay, merece la pena recorrer los puestos del mercado próximo a la plaza, donde se venden productos locales. Valle abajo, pueblos como Yanque conservan iglesias de época colonial. La mayoría de los visitantes reserva el amanecer siguiente para el mirador de la Cruz del Cóndor, a cerca de una hora en coche hacia el interior del cañón.
 
 Si su excursión parte temprano en busca de los cóndores, visite el puente la tarde anterior, a ser posible antes de la afluencia de las 15:00 de los fines de semana.

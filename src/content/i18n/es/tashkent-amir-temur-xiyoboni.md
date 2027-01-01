@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-amir-temur-xiyoboni
-srcHash: '1fad0ddd4a23'
+srcHash: 'e614e936ffa7'
 title: 'Amir Temur Xiyoboni: guía de viaje de Taskent (4,6★)'
 description: 'Amir Temur Xiyoboni (plaza Amir Timur) se encuentra en el centro de Taskent, en el cruce de las calles Sailgoh, Sharaf Rashidov y Amir Temur, a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. 4,6★ (255 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Taskent, donde confluyen las calles Sailgoh, Sharaf Rashidov y Amir Temur, se halla Amir Temur Xiyoboni (plaza Amir Timur), a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. Se trata de una plaza pequeña y frondosa construida alrededor de una estatua ecuestre de Amir Timur, ideal para visitar temprano por la mañana o al atardecer, cuando cede el calor y funcionan las fuentes. Basta con veinte o treinta minutos, salvo que se combine con el Museo de Amir Timur o el Hotel Uzbekistan, situado justo enfrente.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarla?
     a: Temprano por la mañana o al atardecer, cuando bajan las temperaturas y la plaza se siente como un auténtico parque de barrio más que como una parada fotográfica; las fuentes suelen funcionar durante el día y se apagan por la noche.
   - q: ¿Qué hay cerca para dedicarle media jornada?
-    a: La Plaza de la Independencia está a unos quince minutos caminando hacia el oeste, el Hotel Uzbekistan se ubica justo en el borde de la plaza, y el Museo de Artes Aplicadas queda a un breve paseo más hacia el este.
+    a: La Plaza de la Independencia está a unos quince minutos caminando hacia el oeste, el Hotel Uzbekistan se ubica justo en el borde de la plaza, y el Museo de Artes Aplicadas está a unos 2 km al suroeste.
 ---
 
-La mayoría de los visitantes pasa junto a esta plaza de camino a otro sitio, y precisamente por eso merece la pena detenerse a propósito. Amir Temur Xiyoboni es un parque circular y compacto, rodeado de plátanos centenarios, cuyo único hito real es la estatua de bronce de Amir Timur a caballo. No hay taquilla, ni cola, ni verja: simplemente se entra caminando.
+La mayoría de los visitantes pasa junto a esta plaza de camino a otro sitio, y precisamente por eso merece la pena detenerse a propósito. Amir Temur Xiyoboni es un parque circular y compacto, rodeado de árboles, cuyo único hito real es la estatua de bronce de Amir Timur a caballo. No hay taquilla, ni cola, ni verja: simplemente se entra caminando.
 
-La estatua actual sustituyó a un monumento anterior de la era soviética, y en ese mismo lugar hubo antes una estatua de Stalin y, brevemente, un globo terráqueo. Capas de historia sobre un mismo pedestal. Timur aparece erguido sobre su caballo, con la espada envainada en lugar de desenvainada, una elección deliberada para transmitir la imagen de estadista más que de conquistador.
+La estatua actual sustituyó a un monumento a Karl Marx de la era soviética, levantado en 1968, y antes de eso en ese lugar hubo una estatua de Stalin. Capas de historia en un mismo sitio. Timur aparece erguido sobre su caballo, con la espada envainada en lugar de desenvainada, una elección deliberada para transmitir la imagen de estadista más que de conquistador.
 
 ## Cómo orientarse en la plaza
 
@@ -29,14 +29,14 @@ El parque es lo bastante pequeño como para recorrerlo entero de un vistazo. Los
 En el perímetro se distinguen algunos de los edificios más reconocibles de Taskent:
 
 - El **Hotel Uzbekistan**, la torre de bloque macizo de época soviética, en el lado este
-- El **Museo Estatal de los Timúridas**, un edificio con cúpula a poca distancia hacia el noreste
+- El **Museo Estatal de los Timúridas**, un edificio con cúpula a poca distancia hacia el norte
 - La **estación de metro Amir Temur Xiyoboni**, una de las más cercanas, en la línea Chilonzor
 
 Una vez de pie frente a la estatua, no hace falta ningún mapa: la plaza es el centro y todo lo demás se despliega a su alrededor.
 
 ## Por qué merece la pena dedicarle veinte minutos
 
-No es una atracción de primer nivel, y no pretende serlo. Con una valoración de 4,6 y menos de 200 reseñas, recibe muchos menos visitantes que el cercano Bazar de Chorsu o la Plaza de la Independencia, y ahí radica parte de su encanto.
+No es una atracción de primer nivel, y no pretende serlo. Recibe muchos menos visitantes que el cercano Bazar de Chorsu o la Plaza de la Independencia, y ahí radica parte de su encanto.
 
 Aquí se encuentra sombra, bancos y un retazo auténtico de vida local, en lugar de un monumento desbordado de grupos turísticos. Los oficinistas la atraviesan en la pausa del almuerzo. Las parejas de mayores se sientan en los bancos cercanos a las fuentes. Nadie intenta venderle nada.
 
@@ -44,7 +44,7 @@ La plaza funciona mejor como una pausa que como un destino en sí. Si se combina
 
 ## Cómo interpretar la estatua y sus placas
 
-Vale la pena recorrer por completo la base de la estatua. Las placas, escritas en uzbeko, describen el papel de Timur como fundador del Imperio Timúrida y mecenas de la arquitectura de Samarcanda, y las inscripciones recogen una frase que suele traducirse como "La fuerza está en la justicia", convertida en una suerte de lema nacional desde la independencia.
+Vale la pena recorrer por completo la base de la estatua. Las placas describen el papel de Timur como fundador del Imperio Timúrida y mecenas de la arquitectura de Samarcanda, y las inscripciones recogen, en cuatro idiomas, una frase que suele traducirse como "La fuerza está en la justicia", convertida en una suerte de lema nacional desde la independencia.
 
 El caballo y el jinete están fundidos en bronce oscuro y se alzan sobre un pedestal de piedra lo bastante alto como para que las fotos, por lo general, requieran cierta distancia para encuadrar el conjunto completo. La luz de la mañana, que llega desde el este, favorece el lado oriental de la estatua; por la tarde, el sol se desplaza y es la cara occidental la que queda mejor iluminada.
 
@@ -60,6 +60,6 @@ Por la mañana temprano, antes de que apriete el calor, la plaza se siente más 
 
 ## Cómo integrarla en un paseo más largo
 
-Amir Temur Xiyoboni no da para llenar toda una tarde por sí sola, y tampoco tiene por qué hacerlo. Conviene tratarla como un punto de paso entre la Plaza de la Independencia, a quince minutos caminando hacia el oeste, y el Museo de Artes Aplicadas, algo más al este.
+Amir Temur Xiyoboni no da para llenar toda una tarde por sí sola, y tampoco tiene por qué hacerlo. Conviene tratarla como una parada de camino a la Plaza de la Independencia, a quince minutos caminando hacia el oeste, o al Museo de Artes Aplicadas, al suroeste.
 
 El distrito central de Taskent se disfruta mejor con este tipo de paseo libre a pie que con un itinerario rígido. La plaza ofrece un banco a la sombra donde detenerse, consultar el mapa y decidir el siguiente destino.

@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: phu-quoc-chuon-chuon-bistro-bar
-srcHash: '312919fd5295'
+srcHash: 'c1caaa5cebf1'
 title: Chuồn Chuồn Bistro & Bar：富国岛旅行指南
-description: Chuồn Chuồn Bistro & Bar 是位于富国岛镇陈兴道街（Tran Hung Dao Street）的一家花园式时尚餐厅酒吧，以灯笼点缀的户外座位闻名。
-quickAnswer: Chuồn Chuồn Bistro & Bar 是一家位于富国岛镇陈兴道街（Tran Hung Dao Street）的时尚花园式餐厅酒吧，以灯笼点缀的户外座位、越式融合菜和鸡尾酒著称。这里很适合在骚梅山（Sao Mai Hill）上悠闲地吃顿晚餐。建议在日落时分或晚上6点后前往，体验最佳氛围；周末最好提前预订或早点到店，因为很快就会客满。
+description: Chuồn Chuồn Bistro & Bar 是位于富国岛镇陈兴道街（Tran Hung Dao Street）69号山顶的一家小酒馆兼天空酒吧，以俯瞰阳东（Duong Dong）的日落景观、越式融合菜和鸡尾酒著称。
+quickAnswer: Chuồn Chuồn Bistro & Bar 是一家位于富国岛镇陈兴道街（Tran Hung Dao Street）69号山顶的小酒馆兼天空酒吧，以俯瞰阳东（Duong Dong）的日落景观、越式融合菜和鸡尾酒著称。这里很适合悠闲地吃顿晚餐。建议在日落时分或晚上6点后前往，体验最佳氛围；周末最好提前预订或早点到店，因为很快就会客满。
 faq:
   - q: 从机场怎么到 Chuồn Chuồn Bistro & Bar？
     a: 从富国国际机场（PQC）出发，乘坐 Grab、出租车或租用摩托车约需10–15分钟车程，餐厅位于富国岛镇的陈兴道街（Tran Hung Dao Street）上。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fukuoka-gyukatsu-motomura-fukuoka-parco-branch
-srcHash: '168774c5c0ff'
+srcHash: '490e7dd89fff'
 title: 'Gyukatsu Motomura, sucursal Fukuoka Parco: dónde comer'
 description: 'Gyukatsu Motomura es un especialista en chuletas de ternera empanadas y selladas, ubicado en el sótano (B2F) del nuevo edificio de Fukuoka Parco en Tenjin: una comida sentada, rápida y asequible (nivel de precio ¥¥, similar al presupuesto de un almuerzo tipo set) que mantiene calificaciones casi perfectas entre cerca de 15,000 reseñas.'
 quickAnswer: 'Gyukatsu Motomura es un especialista en chuletas de ternera empanadas y selladas, ubicado en el sótano (B2F) del nuevo edificio de Fukuoka Parco en Tenjin: una comida sentada, rápida y asequible (nivel de precio ¥¥, similar al presupuesto de un almuerzo tipo set) que mantiene calificaciones casi perfectas entre cerca de 15,000 reseñas. Pide el set de gyukatsu emblemático con tu propia mini plancha de piedra caliente, cocínalo entre poco hecho y medio, y ten en cuenta que suele haber una breve espera durante las horas pico de almuerzo y cena, ya que el restaurante está dentro de un centro comercial muy concurrido.'
@@ -34,13 +34,13 @@ La estación Tenjin Minami, en la línea Nanakuma del metro, también queda a un
 
 La opción habitual es el set de gyukatsu (teishoku), que normalmente incluye arroz, repollo, sopa de miso y una o dos salsas para mojar —generalmente una salsa salada al estilo tonkatsu y un ponzu cítrico—, además de la opción de agregar huevo crudo o wasabi. Las porciones suelen ofrecerse en distintos tamaños (por ejemplo, un corte estándar frente a uno más generoso), así que si el hambre aprieta después de un día recorriendo las tiendas de Tenjin, conviene pedir la versión más grande.
 
-Dado que la chuleta se sirve poco hecha por defecto, conviene resistir la tentación de sellarla demasiado sobre la piedra: un toque ligero mantiene el centro tierno, en lugar de llevarlo hacia un punto muy hecho y correoso. En las cadenas de gyukatsu suele haber refills de arroz y repollo, así que si aún queda hambre, lo mejor es pedirlos en lugar de encargar un segundo set completo.
+Dado que la chuleta se sirve poco hecha por defecto, conviene resistir la tentación de sellarla demasiado sobre la piedra: un toque ligero mantiene el centro tierno, en lugar de llevarlo hacia un punto muy hecho y correoso. Un refill de arroz es gratis, mientras que el repollo o la sopa de miso extra se cobran, así que si aún queda hambre, lo mejor es preguntar en lugar de encargar directamente un segundo set completo.
 
 ## Cuándo ir
 
 Se trata de un piso de restaurantes dentro de una tienda departamental, por lo que su ocupación sigue el ritmo del edificio: la hora del almuerzo y la del after-work en la cena. Con un volumen de reseñas tan alto, es habitual que se forme fila en esos momentos, sobre todo los fines de semana. Ir a almorzar temprano justo al abrir, o cenar más tarde, hacia las 5 de la tarde o después de las 8:30 pm, suele acortar la espera.
 
-Como está dentro del piso de restaurantes de una tienda departamental, el horario generalmente sigue el del propio Parco y no el de un restaurante independiente, así que conviene confirmar los horarios antes de ir, especialmente cerca de los días festivos, cuando el horario del centro comercial puede variar. Fukuoka Parco cerrará definitivamente el 28 de febrero de 2027 y aún no se ha anunciado una nueva ubicación para el restaurante.
+El restaurante abre de 11 am a 10 pm, con últimos pedidos a las 9:30 pm, y sus días de cierre son los del edificio Parco. Conviene confirmar los horarios antes de ir, especialmente cerca de los días festivos, cuando el horario del centro comercial puede variar. Fukuoka Parco cerrará definitivamente el 28 de febrero de 2027 y aún no se ha anunciado una nueva ubicación para el restaurante.
 
 ## Alrededores y consejos
 

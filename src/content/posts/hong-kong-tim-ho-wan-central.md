@@ -73,7 +73,7 @@ faq:
     a: 20 to 40 minutes for a full sit-down meal is typical. Turnover is quick and it's not a lingering, multi-hour tea house experience.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2027-01-01'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/27043119_WEzH1Rr2x4grbbMcU-p81xkvN-I2kav3ZjIK9RiIEfE.jpg
@@ -87,11 +87,11 @@ heroImage:
 
 ## Why this branch, of all the Tim Ho Wan branches
 
-Tim Ho Wan built its reputation as the cheapest Michelin-starred meal on the planet, and while the original Mong Kok stall is long gone, the chain has spread across Hong Kong with the same short, tight menu. The Central branch is arguably the most convenient of them all: it's built directly into Level 1 of Hong Kong Station, the terminus of the Airport Express and a hub for the Tung Chung line.
+Tim Ho Wan is famous for its Michelin recognition, and while the original Mong Kok stall is long gone, the chain has spread across Hong Kong with the same short, tight menu. The Central branch is arguably the most convenient of them all: it's built directly into Level 1 of Hong Kong Station, the terminus of the Airport Express and a hub for the Tung Chung line.
 
 You can roll off a flight, drop your bags, and be eating a basket of siu mai before you've even worked out which exit leads to the harbour.
 
-That location also means it draws a very specific crowd, tourists on their way in or out of the city, business travelers with thirty minutes to spare, locals grabbing a fast lunch between meetings in the IFC towers next door. This is not a quiet, undiscovered corner of Hong Kong dining. It's one of the most consistently busy dim sum counters in the district, and the fact box's rating and review count reflect that.
+That location also means it draws a very specific crowd, tourists on their way in or out of the city, business travelers with thirty minutes to spare, locals grabbing a fast lunch between meetings in the IFC towers next door. This is not a quiet, undiscovered corner of Hong Kong dining. It's one of the most consistently busy dim sum counters in the district.
 
 ## What to order
 
@@ -109,7 +109,7 @@ On weekdays it stays even-keeled from 9am to 9pm, so any weekday visit is relati
 
 ## Getting there
 
-Look for signage toward Shop 12A & 12B on Level 1 of Hong Kong Station. It's inside the paid concourse area near the IFC Mall connection, not out on a street frontage, so if you're coming from outside the station, head for IFC Mall's lower levels and follow signs down to the MTR concourse. From Central MTR Station itself (Island Line), it's a short connected walk underground.
+Look for signage toward Shop 12A & 12B on Level 1 of Hong Kong Station. It's near the IFC Mall connection, not out on a street frontage, so if you're coming from outside the station, head for IFC Mall's lower levels and follow signs down to the MTR concourse. From Central MTR Station itself (Island Line), it's a short connected walk underground.
 
 ## How to visit like a local
 

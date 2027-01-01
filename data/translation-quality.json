@@ -42,7 +42,7 @@
   "at": "2026-08-20T08:27:05.842Z"
  },
  "es/abu-dhabi-flavors-grill-abu-dhabi": {
-  "hash": "75e936affd49",
+  "hash": "4363fc3ab4b3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -938,7 +938,7 @@
   "at": "2026-09-06T11:17:24.129Z"
  },
  "es/beijing-arabica-baitasi-store": {
-  "hash": "de1cf87197ce",
+  "hash": "bfb77e8bb0bc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1211,7 +1211,7 @@
   "at": "2026-08-15T06:34:28.110Z"
  },
  "es/bordeaux-jardin-public": {
-  "hash": "0dd4d1fd967c",
+  "hash": "c07a721b9af2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1302,7 +1302,7 @@
   "at": "2026-08-18T08:22:10.319Z"
  },
  "es/bugis-bugis-street": {
-  "hash": "eff4d7ce09fa",
+  "hash": "156f254c5372",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1470,7 +1470,7 @@
   "at": "2026-08-15T06:34:39.835Z"
  },
  "es/busan-songdo-cloud-trails": {
-  "hash": "5566ac03e75e",
+  "hash": "ebf8fe197c0b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1554,7 +1554,7 @@
   "at": "2026-08-18T09:24:50.868Z"
  },
  "es/causeway-bay-fashion-walk-food-street": {
-  "hash": "d997003639b8",
+  "hash": "7256c281def9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1589,7 +1589,7 @@
   "at": "2026-08-15T06:34:40.551Z"
  },
  "es/central-central-mid-levels-escalators": {
-  "hash": "1a917e4217db",
+  "hash": "7e81ed891b28",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2653,7 +2653,7 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "es/hangzhou-xixi-national-wetland-park": {
-  "hash": "e1d2fb4e9ba1",
+  "hash": "4007b67093da",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2898,7 +2898,7 @@
   "at": "2026-08-15T03:22:06.505Z"
  },
  "es/hong-kong-tim-ho-wan-central": {
-  "hash": "333e9dc03aab",
+  "hash": "374550cb68c4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3549,7 +3549,7 @@
   "at": "2026-08-15T03:25:06.396Z"
  },
  "es/kenting-kenting-national-park": {
-  "hash": "77efe79357c9",
+  "hash": "694d718e30b0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3752,7 +3752,7 @@
   "at": "2026-09-13T12:48:00.621Z"
  },
  "es/kuala-lumpur-batu-caves": {
-  "hash": "32671590420e",
+  "hash": "4127f97bc169",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3990,7 +3990,7 @@
   "at": "2026-08-15T08:45:39.466Z"
  },
  "es/little-india-veera-flavours": {
-  "hash": "328b4f4971b1",
+  "hash": "cdbfd48a712c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4333,7 +4333,7 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "es/malacca-a-famosa": {
-  "hash": "de2729087485",
+  "hash": "749432145b2d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4585,7 +4585,7 @@
   "at": "2026-08-15T03:28:47.348Z"
  },
  "es/monza-parco-di-monza": {
-  "hash": "0d79bb0ebbe7",
+  "hash": "bcebfd343cb2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4907,7 +4907,7 @@
   "at": "2026-08-15T10:39:37.688Z"
  },
  "es/new-orleans-riverwalk-outlets": {
-  "hash": "fb2da1ed159d",
+  "hash": "4db4a75b4b3b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5474,7 +5474,7 @@
   "at": "2026-08-15T03:32:46.115Z"
  },
  "es/phnom-penh-central-market": {
-  "hash": "09c9d3541267",
+  "hash": "9d1ddc57a589",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5502,14 +5502,14 @@
   "at": "2026-08-15T10:40:02.671Z"
  },
  "es/phu-quoc-camia-restaurant": {
-  "hash": "ba8ad7196e7c",
+  "hash": "b758602850e5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:26.995Z"
  },
  "es/phu-quoc-chuon-chuon-bistro-bar": {
-  "hash": "ec0b8af3f24c",
+  "hash": "1a31a137b86d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5887,7 +5887,7 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "es/san-francisco-the-painted-ladies": {
-  "hash": "234ac9ccfc39",
+  "hash": "8543a5a79c8e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6097,7 +6097,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/seoul-cheonggyecheon": {
-  "hash": "0a5438b8541f",
+  "hash": "d8d1063446b7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6342,7 +6342,7 @@
   "at": "2026-08-15T10:40:15.718Z"
  },
  "es/sheung-wan-hollywood-road-park": {
-  "hash": "aed114c3299e",
+  "hash": "33b6a736679b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6706,7 +6706,7 @@
   "at": "2026-08-15T06:43:02.733Z"
  },
  "es/tagaytay-taal-volcano-view": {
-  "hash": "ecfb876ca46f",
+  "hash": "affcd464317c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7406,7 +7406,7 @@
   "at": "2026-08-20T08:27:17.825Z"
  },
  "ja/abu-dhabi-flavors-grill-abu-dhabi": {
-  "hash": "880a53974cda",
+  "hash": "e9f927022533",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8491,7 +8491,7 @@
   "at": "2026-08-15T02:47:21.829Z"
  },
  "ja/bordeaux-jardin-public": {
-  "hash": "c47cc9f2616d",
+  "hash": "6dc5cefdfab7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8575,7 +8575,7 @@
   "at": "2026-08-18T08:22:27.094Z"
  },
  "ja/bugis-bugis-street": {
-  "hash": "8219274cb871",
+  "hash": "8652d0cc5503",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8743,7 +8743,7 @@
   "at": "2026-08-15T02:47:45.656Z"
  },
  "ja/busan-songdo-cloud-trails": {
-  "hash": "0650ea235fb6",
+  "hash": "8e21747021c1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8827,7 +8827,7 @@
   "at": "2026-08-18T09:25:02.278Z"
  },
  "ja/causeway-bay-fashion-walk-food-street": {
-  "hash": "7955aee67618",
+  "hash": "8951cffe2289",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9898,7 +9898,7 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "ja/hangzhou-xixi-national-wetland-park": {
-  "hash": "3ad118530c42",
+  "hash": "6bfc492c04c5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10129,7 +10129,7 @@
   "at": "2026-08-15T02:53:18.407Z"
  },
  "ja/hong-kong-tim-ho-wan-central": {
-  "hash": "9d583fac11bd",
+  "hash": "54cc581351a7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10766,7 +10766,7 @@
   "at": "2026-08-15T02:56:26.808Z"
  },
  "ja/kenting-kenting-national-park": {
-  "hash": "8f50b24253f2",
+  "hash": "772c997b0613",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10969,7 +10969,7 @@
   "at": "2026-09-13T12:48:12.622Z"
  },
  "ja/kuala-lumpur-batu-caves": {
-  "hash": "d5bf70b3f303",
+  "hash": "86567fb729a1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11193,7 +11193,7 @@
   "at": "2026-08-15T02:58:01.092Z"
  },
  "ja/little-india-veera-flavours": {
-  "hash": "c7e70a8da231",
+  "hash": "8348cf87ddc6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11508,7 +11508,7 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/malacca-a-famosa": {
-  "hash": "6bd53289d395",
+  "hash": "bc442d37fd17",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11746,7 +11746,7 @@
   "at": "2026-08-15T03:01:20.407Z"
  },
  "ja/monza-parco-di-monza": {
-  "hash": "daca9e17e95a",
+  "hash": "800e33794849",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12047,7 +12047,7 @@
   "at": "2026-08-15T03:02:16.669Z"
  },
  "ja/new-orleans-riverwalk-outlets": {
-  "hash": "ff7a87d3c72c",
+  "hash": "72f13cab49a9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12621,14 +12621,14 @@
   "at": "2026-08-15T10:37:08.340Z"
  },
  "ja/phu-quoc-camia-restaurant": {
-  "hash": "38cce5f2cb3b",
+  "hash": "8af489e82bae",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:26.995Z"
  },
  "ja/phu-quoc-chuon-chuon-bistro-bar": {
-  "hash": "82d9151c59c3",
+  "hash": "8cbb1b9fa412",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12999,7 +12999,7 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "ja/san-francisco-the-painted-ladies": {
-  "hash": "53296334d87a",
+  "hash": "9ec38f5ac4d9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13209,7 +13209,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/seoul-cheonggyecheon": {
-  "hash": "38658edd1ccc",
+  "hash": "46d7e529df55",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13433,7 +13433,7 @@
   "at": "2026-08-15T10:37:29.618Z"
  },
  "ja/sheung-wan-hollywood-road-park": {
-  "hash": "389868e5e21f",
+  "hash": "6386da396fa2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13776,7 +13776,7 @@
   "at": "2026-08-15T03:10:27.474Z"
  },
  "ja/tagaytay-taal-volcano-view": {
-  "hash": "edcf34b8a2ec",
+  "hash": "b1ae3db5bd03",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14336,7 +14336,7 @@
   "at": "2026-08-15T03:13:02.560Z"
  },
  "ja/yokohama-manchinro": {
-  "hash": "3faf6f05e054",
+  "hash": "4feb4f198617",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14427,7 +14427,7 @@
   "at": "2026-12-28T07:39:40.749Z"
  },
  "ko/abu-dhabi-flavors-grill-abu-dhabi": {
-  "hash": "a818a4c7a7bc",
+  "hash": "897453da1dd4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15645,7 +15645,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/bordeaux-jardin-public": {
-  "hash": "622cc03b13d4",
+  "hash": "9c59decc987b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15736,7 +15736,7 @@
   "at": "2026-11-30T20:39:34.947Z"
  },
  "ko/bugis-bugis-street": {
-  "hash": "aeb0b7bf821a",
+  "hash": "00297a671173",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15960,7 +15960,7 @@
   "at": "2026-09-21T04:21:02.048Z"
  },
  "ko/busan-songdo-cloud-trails": {
-  "hash": "eac1bf265657",
+  "hash": "d350a6255da0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15988,7 +15988,7 @@
   "at": "2026-09-21T04:21:06.466Z"
  },
  "ko/cameron-highlands-sam-poh-temple": {
-  "hash": "d137786a2caf",
+  "hash": "1a38726c1e88",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16093,7 +16093,7 @@
   "at": "2026-09-21T08:01:52.118Z"
  },
  "ko/causeway-bay-fashion-walk-food-street": {
-  "hash": "58ec2a1020ea",
+  "hash": "5f02722cf834",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16142,7 +16142,7 @@
   "at": "2026-09-21T08:02:00.013Z"
  },
  "ko/central-central-mid-levels-escalators": {
-  "hash": "559ed7e81bab",
+  "hash": "eb377865bbd0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16597,7 +16597,7 @@
   "at": "2026-09-21T14:27:08.202Z"
  },
  "ko/clarke-quay-tan-si-chong-su-temple": {
-  "hash": "c7d1e64b2fcc",
+  "hash": "f388d0f7c742",
   "score": 1,
   "registerBreak": false,
   "worst": "이곳은 충분히 여행 일정에 넣을 만한 가치를 스스로 증명해 보일 것입니다.",
@@ -17171,7 +17171,7 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "ko/hangzhou-xixi-national-wetland-park": {
-  "hash": "6ebfb121fcbe",
+  "hash": "aea0c016265f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17878,7 +17878,7 @@
   "at": "2026-10-12T16:52:14.017Z"
  },
  "ko/kenting-kenting-national-park": {
-  "hash": "f71fdbef6f67",
+  "hash": "bbad3d5f2ee9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18081,7 +18081,7 @@
   "at": "2026-09-13T12:48:17.845Z"
  },
  "ko/kuala-lumpur-batu-caves": {
-  "hash": "ad119ab5f1fb",
+  "hash": "73b2d5c55096",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18298,7 +18298,7 @@
   "at": "2026-08-15T06:13:53.894Z"
  },
  "ko/little-india-veera-flavours": {
-  "hash": "24c5feb05ec2",
+  "hash": "aa3db9c5b62b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18620,7 +18620,7 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/malacca-a-famosa": {
-  "hash": "653f468fdc0d",
+  "hash": "9b8769c1749a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18865,7 +18865,7 @@
   "at": "2026-08-15T02:27:29.904Z"
  },
  "ko/monza-parco-di-monza": {
-  "hash": "e0ad77ba42da",
+  "hash": "664706ccfca2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19089,7 +19089,7 @@
   "at": "2026-08-16T11:02:02.057Z"
  },
  "ko/new-delhi-shri-laxmi-narayan-temple-birla-mandir": {
-  "hash": "60b8d5d6f8a1",
+  "hash": "8459ba5be5ee",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19201,7 +19201,7 @@
   "at": "2026-08-15T02:28:59.495Z"
  },
  "ko/new-orleans-riverwalk-outlets": {
-  "hash": "7b8727070ca0",
+  "hash": "085b0cb97900",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19754,7 +19754,7 @@
   "at": "2026-08-15T02:32:02.049Z"
  },
  "ko/phnom-penh-central-market": {
-  "hash": "491be794c0be",
+  "hash": "7b6ac4badb5a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19782,14 +19782,14 @@
   "at": "2026-08-15T10:33:34.036Z"
  },
  "ko/phu-quoc-camia-restaurant": {
-  "hash": "c278e37feb39",
+  "hash": "4d8f4abea237",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:26.995Z"
  },
  "ko/phu-quoc-chuon-chuon-bistro-bar": {
-  "hash": "ce07dde8c308",
+  "hash": "ac163e6309d2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20139,7 +20139,7 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "ko/san-francisco-the-painted-ladies": {
-  "hash": "abc28cc5ba69",
+  "hash": "4219effbdeff",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20342,7 +20342,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/seoul-cheonggyecheon": {
-  "hash": "86fc1ee8bf4f",
+  "hash": "e2043c51e89f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20503,7 +20503,7 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "ko/shanghai-people-s-park": {
-  "hash": "6c44094837c3",
+  "hash": "4a31cfba9fd2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20559,7 +20559,7 @@
   "at": "2026-08-15T10:34:26.428Z"
  },
  "ko/sheung-wan-hollywood-road-park": {
-  "hash": "7e094e388814",
+  "hash": "d19d128ddb6d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20881,7 +20881,7 @@
   "at": "2026-08-15T02:38:48.994Z"
  },
  "ko/tagaytay-taal-volcano-view": {
-  "hash": "0ab1b9209466",
+  "hash": "d8f92165f3f1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21476,7 +21476,7 @@
   "at": "2026-08-15T02:42:52.449Z"
  },
  "ko/yokohama-manchinro": {
-  "hash": "b2b6af87b7e8",
+  "hash": "f4f5b625f7bd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21553,7 +21553,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/abu-dhabi-flavors-grill-abu-dhabi": {
-  "hash": "d9b8383343bf",
+  "hash": "a174845df655",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22358,7 +22358,7 @@
   "at": "2026-09-06T11:18:08.814Z"
  },
  "zh/beijing-arabica-baitasi-store": {
-  "hash": "12c979fd40b3",
+  "hash": "91e2ba41d48b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22582,7 +22582,7 @@
   "at": "2026-08-15T03:45:31.603Z"
  },
  "zh/bordeaux-jardin-public": {
-  "hash": "99b02c96b184",
+  "hash": "7fc5af6b3280",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22645,7 +22645,7 @@
   "at": "2026-09-11T07:57:17.613Z"
  },
  "zh/bugis-bugis-street": {
-  "hash": "efbea12436e5",
+  "hash": "060020487430",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22883,7 +22883,7 @@
   "at": "2026-08-18T09:25:38.644Z"
  },
  "zh/causeway-bay-fashion-walk-food-street": {
-  "hash": "777ab7e0ecf7",
+  "hash": "62c01e3b1b8a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22918,7 +22918,7 @@
   "at": "2026-08-15T03:46:49.608Z"
  },
  "zh/central-central-mid-levels-escalators": {
-  "hash": "542a6e4917c3",
+  "hash": "1a1b10b67875",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23856,7 +23856,7 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "zh/hangzhou-xixi-national-wetland-park": {
-  "hash": "0f2bbc4587a4",
+  "hash": "b4b0b18d7e49",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24073,7 +24073,7 @@
   "at": "2026-08-15T03:54:23.487Z"
  },
  "zh/hong-kong-tim-ho-wan-central": {
-  "hash": "029d5dec9d9b",
+  "hash": "b545007d5347",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24675,7 +24675,7 @@
   "at": "2026-08-15T12:05:23.983Z"
  },
  "zh/kenting-kenting-national-park": {
-  "hash": "7f0e1f59aee5",
+  "hash": "1e1c5c592682",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24878,7 +24878,7 @@
   "at": "2026-09-13T12:48:37.823Z"
  },
  "zh/kuala-lumpur-batu-caves": {
-  "hash": "c7d7a2e06426",
+  "hash": "b00949664a4c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25081,7 +25081,7 @@
   "at": "2026-08-15T04:01:24.759Z"
  },
  "zh/little-india-veera-flavours": {
-  "hash": "d88da3a0f5d1",
+  "hash": "70c4c6ec79d4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25403,7 +25403,7 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/malacca-a-famosa": {
-  "hash": "e8c15453fa8b",
+  "hash": "55fdea53fb8e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25648,7 +25648,7 @@
   "at": "2026-08-15T04:04:32.120Z"
  },
  "zh/monza-parco-di-monza": {
-  "hash": "09b8e8d665e0",
+  "hash": "2c6dad54390e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25984,7 +25984,7 @@
   "at": "2026-08-15T04:07:16.436Z"
  },
  "zh/new-orleans-riverwalk-outlets": {
-  "hash": "e7baa9976594",
+  "hash": "58eba2e246b4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26523,14 +26523,14 @@
   "at": "2026-08-16T11:07:07.551Z"
  },
  "zh/phu-quoc-camia-restaurant": {
-  "hash": "39bc1adcd976",
+  "hash": "4a9f56ef03f9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:26.995Z"
  },
  "zh/phu-quoc-chuon-chuon-bistro-bar": {
-  "hash": "d8fa53b157b4",
+  "hash": "cb8c74546ddd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26880,7 +26880,7 @@
   "at": "2026-08-15T07:03:15.369Z"
  },
  "zh/san-francisco-the-painted-ladies": {
-  "hash": "32f02651f2e3",
+  "hash": "69a4356c0f1e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27062,7 +27062,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/seoul-cheonggyecheon": {
-  "hash": "dd70c6433160",
+  "hash": "04f6d3413efe",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27244,7 +27244,7 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "zh/shanghai-people-s-park": {
-  "hash": "03bb2fecb386",
+  "hash": "89d7d6daa969",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27622,7 +27622,7 @@
   "at": "2026-08-15T04:16:13.215Z"
  },
  "zh/tagaytay-taal-volcano-view": {
-  "hash": "c0054edbc44b",
+  "hash": "3cbe4e28fae0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28182,7 +28182,7 @@
   "at": "2026-08-15T04:19:59.342Z"
  },
  "zh/yokohama-manchinro": {
-  "hash": "099f3dc326c4",
+  "hash": "2d9d2659343f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -31731,7 +31731,7 @@
   "at": "2026-11-02T08:11:31.783Z"
  },
  "ko/beijing-arabica-baitasi-store": {
-  "hash": "b7e431e5a2bb",
+  "hash": "abc2e10656cf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -33579,7 +33579,7 @@
   "at": "2026-10-12T10:43:11.223Z"
  },
  "ko/hong-kong-tim-ho-wan-central": {
-  "hash": "12d146451246",
+  "hash": "ef99511d6a49",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -34020,7 +34020,7 @@
   "at": "2026-10-12T12:40:29.223Z"
  },
  "ko/jordan-australia-dairy-company": {
-  "hash": "771d0459f276",
+  "hash": "51b26f7385fb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36127,7 +36127,7 @@
   "at": "2026-10-24T10:00:20.424Z"
  },
  "es/chivay-colca-canyon": {
-  "hash": "0cf6b9191143",
+  "hash": "636a9b45fcd3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36141,7 +36141,7 @@
   "at": "2026-10-24T16:14:53.620Z"
  },
  "ja/chivay-colca-canyon": {
-  "hash": "25015d3f2266",
+  "hash": "bb8750fd594d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36162,7 +36162,7 @@
   "at": "2026-10-24T16:15:07.909Z"
  },
  "ko/chivay-colca-canyon": {
-  "hash": "ce87f6417244",
+  "hash": "64900908aa23",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36183,7 +36183,7 @@
   "at": "2026-10-24T16:15:15.627Z"
  },
  "zh/chivay-colca-canyon": {
-  "hash": "844fb600cb82",
+  "hash": "0aedfc116df3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36554,7 +36554,7 @@
   "at": "2026-11-09T18:04:19.548Z"
  },
  "ko/buenos-aires-obelisk": {
-  "hash": "41be6e936a1a",
+  "hash": "28ac120c978f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36652,7 +36652,7 @@
   "at": "2026-11-02T17:40:42.823Z"
  },
  "ko/chivay-parish-of-our-lady-of-the-assumption": {
-  "hash": "0e2a251b7040",
+  "hash": "3adba69bfb02",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -39690,7 +39690,7 @@
   "at": "2026-11-16T17:29:01.663Z"
  },
  "ko/causeway-bay-east-coast-park-precinct": {
-  "hash": "ece60042d408",
+  "hash": "a80a4006b793",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47677,7 +47677,7 @@
   "at": "2026-12-27T09:00:58.104Z"
  },
  "es/cameron-highlands-sam-poh-temple": {
-  "hash": "be24f0b60865",
+  "hash": "e6f43c322588",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48769,21 +48769,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/new-delhi-shri-laxmi-narayan-temple-birla-mandir": {
-  "hash": "78d2e56eed87",
+  "hash": "1db7ff434e46",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/new-delhi-shri-laxmi-narayan-temple-birla-mandir": {
-  "hash": "1671b9e0c9d7",
+  "hash": "e4a252800637",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/new-delhi-shri-laxmi-narayan-temple-birla-mandir": {
-  "hash": "1baffa7b0ad9",
+  "hash": "07095c724805",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49007,21 +49007,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/samarkand-afrasiyab-museum": {
-  "hash": "dffc67e30a92",
+  "hash": "d8a5851d75d3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/samarkand-afrasiyab-museum": {
-  "hash": "c46c852c55fd",
+  "hash": "8e6d00904e61",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/samarkand-afrasiyab-museum": {
-  "hash": "2ef002b8b6ae",
+  "hash": "0cbaa9209bff",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -50092,7 +50092,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/beijing-arabica-baitasi-store": {
-  "hash": "9868af7b8145",
+  "hash": "e329b8ea5aa7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54411,21 +54411,21 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/buenos-aires-obelisk": {
-  "hash": "440407f15f78",
+  "hash": "4eaec769c900",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "es/buenos-aires-obelisk": {
-  "hash": "978f75c6c0ea",
+  "hash": "6af58940796a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "zh/buenos-aires-obelisk": {
-  "hash": "cedbbdcdb730",
+  "hash": "947797e0d6ad",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54439,14 +54439,14 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/causeway-bay-east-coast-park-precinct": {
-  "hash": "f085109366a5",
+  "hash": "c81fca1e9299",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/causeway-bay-east-coast-park-precinct": {
-  "hash": "3fafd3114542",
+  "hash": "a9d26b51e3c5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54789,35 +54789,35 @@
   "at": "2026-12-27T17:55:10.193Z"
  },
  "ko/toulouse-couvent-des-jacobins": {
-  "hash": "e7005962589c",
+  "hash": "7ed1733bb9b0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "ja/toulouse-couvent-des-jacobins": {
-  "hash": "787d11f7d970",
+  "hash": "96e1259622a0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "es/toulouse-couvent-des-jacobins": {
-  "hash": "9b31ce585c39",
+  "hash": "08ccff9236f9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "zh/toulouse-couvent-des-jacobins": {
-  "hash": "e9e03f222e62",
+  "hash": "5a6a3d4cfb33",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "es/yokohama-manchinro": {
-  "hash": "1ff38ce8bec3",
+  "hash": "4069b387225d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54894,21 +54894,21 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/chivay-parish-of-our-lady-of-the-assumption": {
-  "hash": "ae1b67eea7b7",
+  "hash": "66f30cdea319",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/chivay-parish-of-our-lady-of-the-assumption": {
-  "hash": "89770b468eb7",
+  "hash": "4f408a81a26f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/chivay-parish-of-our-lady-of-the-assumption": {
-  "hash": "e1453633ee42",
+  "hash": "06bf7869480c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54999,28 +54999,28 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/fukuoka-gyukatsu-motomura-fukuoka-parco-branch": {
-  "hash": "272052b55d4a",
+  "hash": "cef80e58d758",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/fukuoka-gyukatsu-motomura-fukuoka-parco-branch": {
-  "hash": "274858f0d2ee",
+  "hash": "d785e3d6f6da",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/fukuoka-gyukatsu-motomura-fukuoka-parco-branch": {
-  "hash": "13554ef0eedd",
+  "hash": "fd3ae8a06d8e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/fukuoka-gyukatsu-motomura-fukuoka-parco-branch": {
-  "hash": "f154f804931b",
+  "hash": "13be7f1ec1b9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55146,21 +55146,21 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ja/jordan-australia-dairy-company": {
-  "hash": "3c7d1e31213c",
+  "hash": "77d4ac187c5e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/jordan-australia-dairy-company": {
-  "hash": "9de9acf82e4b",
+  "hash": "650186da8cf6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/jordan-australia-dairy-company": {
-  "hash": "1feb56e9e71c",
+  "hash": "cf798e031471",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55727,14 +55727,14 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/shanghai-people-s-park": {
-  "hash": "b3d86510d633",
+  "hash": "79d6599e5153",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/shanghai-people-s-park": {
-  "hash": "9dc2a030c8bd",
+  "hash": "d4b022717e7f",
   "score": 1,
   "registerBreak": false,
   "worst": "",

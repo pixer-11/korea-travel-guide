@@ -2,7 +2,7 @@
 lang: es
 slug: tokyo-3-days
 sourceHash: c68ba252b1a74a88a6d4d82ec575ad638fd18d74
-sourceText: 4bb899a189645deba05a04fe33efc1fe0f649108
+sourceText: 7677b0b8737ecf1287a7946e04322883f62eb5be
 title: 'Itinerario de 3 días por Tokio: Shibuya, Asakusa, Skytree y Toyosu'
 description: Dedique tres días a recorrer Shibuya, contemplar Tokio desde el Tokyo Skytree y pasear por Asakusa. El último día, desayune en Tsukiji, descubra el arte digital de Toyosu y pasee por un jardín junto a la bahía antes de cenar en Roppongi.
 quickAnswer: El primer día, camine desde Meiji Jingu hasta el cruce de Shibuya pasando por el Parque Yoyogi. Por la noche, curiosee entre los libros de Tsutaya Books en Daikanyama. El segundo día, visite el Tokyo Skytree y Sensō-ji antes de recorrer el mercado Ameyoko. El tercero, empiece por el Mercado Exterior de Tsukiji, dedique la tarde a teamLab Planets y los Jardines Hamarikyu y vaya a cenar a Roppongi.
@@ -35,6 +35,6 @@ whys:
   tokyo-fish-market-tsukiji-outer-market: Empiece el día con sashimi, brochetas a la parrilla o tamagoyaki antes de que se formen las largas colas del mediodía. Lleve efectivo para los puestos pequeños.
   tokyo-teamlab-planets-tokyo-dmm: Reserve con antelación una entrada para la tarde y así podrá desayunar sin prisas en Tsukiji. Caminará descalzo por el agua entre instalaciones de luz, así que lleve pantalones que pueda remangarse.
   tokyo-hamarikyu-gardens: Después de ver las instalaciones de luz en Toyosu, dedique el resto de la tarde a recorrer este jardín del siglo XVII que perteneció a los sogunes, junto a la bahía de Tokio. Entre semana los senderos están tranquilos incluso por la tarde.
-  tokyo-oxomoco: Para cenar en Roppongi Hills, pruebe los tacos y los platos mexicanos cocinados a la leña con un cóctel de agave. Reserve mesa con antelación.
+  tokyo-oxomoco: Para cenar en Roppongi Hills, pruebe la tostada de atún y unos tacos con un cóctel de tequila. Reserve mesa con antelación.
 rainWhys: {}
 ---

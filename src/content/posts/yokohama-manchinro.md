@@ -49,17 +49,10 @@ place:
 tags:
   - yokohama
   - local restaurant
-quickAnswer: >-
-  Manchinro is the flagship restaurant of Yokohama Chinatown, serving refined
-  Cantonese cuisine in an ornately decorated dining room on Yamashita-cho's main
-  strip. It's mid-to-upper range in price, so come for a proper multi-course
-  meal (dim sum lunch or a banquet-style dinner) rather than a quick bite, and
-  book ahead or arrive right at opening to avoid a wait. Nearest access is
-  Ishikawacho Station (JR Negishi Line), about a 7-8 minute walk into the heart
-  of Chinatown.
+quickAnswer: Manchinro is the flagship restaurant of Yokohama Chinatown, serving refined Cantonese cuisine in an ornately decorated dining room on Yamashita-cho's main strip. It's mid-to-upper range in price, so come for a proper multi-course meal (dim sum lunch or a banquet-style dinner) rather than a quick bite, and book ahead or arrive right at opening to avoid a wait. It's about a 5-minute walk from Ishikawacho Station (JR Negishi Line) or Motomachi-Chukagai Station (Minatomirai Line).
 faq:
   - q: How do I get to Manchinro?
-    a: Take the JR Negishi Line to Ishikawacho Station, use the Chinatown exit, and walk north about 7-8 minutes into the district; it's on the main street near the Zenrinmon and Chojumon gates.
+    a: Take the JR Negishi Line to Ishikawacho Station, use the Chinatown exit, and walk about 5 minutes into the district; it's on the main street near the Zenrinmon gate.
   - q: How much does a meal cost?
     a: It's mid-to-upper range for Chinatown. Expect to pay noticeably more than at casual noodle or bun stalls nearby, especially if you order specialties like abalone, shark fin soup, or Peking duck. Confirm current menu prices before you go, as they change.
   - q: When is the best time to visit to avoid crowds?
@@ -93,13 +86,13 @@ If you're a party of two, you'll still feel the room's scale; it's worth coming 
 
 ## Getting there
 
-Manchinro sits at 153 Yamashitacho, right in the working core of Chinatown, a few minutes' walk from the Zenrinmon and Chojumon gates. The nearest train station is Ishikawacho on the JR Negishi Line. Take the Chinatown exit and it's roughly a 7-8 minute walk north into the district. Along the waterfront it's about 15-20 minutes on foot from the Red Brick Warehouse, or 30 minutes from Minato Mirai, past Yamashita Park, which pairs naturally with a Chinatown meal as a pre- or post-dinner stroll along the bay.
+Manchinro sits at 153 Yamashitacho, right in the working core of Chinatown, a few minutes' walk from the Zenrinmon gate. Ishikawacho Station (JR Negishi Line, north exit) and Motomachi-Chukagai Station (Minatomirai Line, exit 2) are each about a 5-minute walk away. Along the waterfront it's about 15-20 minutes on foot from the Red Brick Warehouse, or 30 minutes from Minato Mirai, past Yamashita Park, which pairs naturally with a Chinatown meal as a pre- or post-dinner stroll along the bay.
 
 ## When to go
 
 Chinatown itself is busiest on weekends and around lunchtime, when tour groups and day-trippers from Tokyo flood the main streets, and Manchinro, as one of the most recognized names in the district, fills accordingly. If you want a calmer meal, aim for an early lunch from Tuesday to Friday. Sitting down as service opens gives you the best shot at being seated without a wait and lets you actually hear yourself think in a room that gets loud once full. Manchinro closes on Mondays except on public holidays, when it opens from 11am to 10pm.
 
-Dim sum lunch is generally a lighter, faster meal than the dinner banquets, so it's the better choice if you're short on time. Last orders for weekday lunch courses are at 2pm. Order dinner courses by 8:30pm and à la carte dishes by 9pm on weekdays or 9:30pm on weekends and public holidays.
+Dim sum lunch is generally a lighter, faster meal than the dinner banquets, so it's the better choice if you're short on time. Last orders for weekday lunch courses are at 2pm. Order dinner courses by 8:30pm and à la carte dishes by 9pm.
 
 ## How to visit like a local
 

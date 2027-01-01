@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-tim-ho-wan-central
-srcHash: '41de52c9c022'
+srcHash: 'f689b18c25f8'
 title: 'Tim Ho Wan (Central): Dónde comer en Hong Kong'
 description: Tim Ho Wan en Central está dentro del vestíbulo de la estación de MTR Hong Kong Station (Shop 12A & 12B, Level 1), abierto todos los días de 9am a 9pm, así que puedes comer antes o después del Airport Express sin necesidad de salir a la calle.
 quickAnswer: 'Tim Ho Wan en Central está dentro del vestíbulo de la estación de MTR Hong Kong Station (Shop 12A & 12B, Level 1), abierto todos los días de 9am a 9pm, así que puedes comer antes o después del Airport Express sin necesidad de salir a la calle. Ve justo a la apertura o, los fines de semana, antes de las 10am: después de las 11am la máquina de tickets de turno se convierte en la única forma sensata de entrar, y las filas se mantienen hasta las 7pm. Pidas lo que pidas, no te vayas sin los bollos horneados de cerdo asado (baked BBQ pork buns) y los rollos de fideos de arroz; sigue siendo un dim sum económico, con pago en efectivo o tarjeta, y con 20 a 40 minutos alcanza para una comida completa.'
@@ -20,11 +20,11 @@ faq:
 
 ## Por qué esta sucursal, entre todas las de Tim Ho Wan
 
-Tim Ho Wan se ganó la fama de ser la comida con estrella Michelin más barata del planeta, y aunque el puesto original de Mong Kok ya no existe, la cadena se ha expandido por todo Hong Kong con el mismo menú corto y bien definido. La sucursal de Central es posiblemente la más conveniente de todas: está integrada directamente en el Level 1 de Hong Kong Station, la terminal del Airport Express y un punto de conexión clave para la línea Tung Chung.
+Tim Ho Wan es famoso por su reconocimiento Michelin, y aunque el puesto original de Mong Kok ya no existe, la cadena se ha expandido por todo Hong Kong con el mismo menú corto y bien definido. La sucursal de Central es posiblemente la más conveniente de todas: está integrada directamente en el Level 1 de Hong Kong Station, la terminal del Airport Express y un punto de conexión clave para la línea Tung Chung.
 
 Puedes bajar de un vuelo, dejar el equipaje y estar comiendo una canasta de siu mai antes incluso de haber descubierto qué salida lleva al puerto.
 
-Esa ubicación también hace que atraiga a un público muy específico: turistas que entran o salen de la ciudad, viajeros de negocios con treinta minutos libres, locales que buscan un almuerzo rápido entre reuniones en las torres del IFC de al lado. No es un rincón tranquilo y poco conocido de la gastronomía de Hong Kong. Es uno de los mostradores de dim sum más constantemente concurridos del distrito, y tanto la calificación como el número de reseñas lo reflejan.
+Esa ubicación también hace que atraiga a un público muy específico: turistas que entran o salen de la ciudad, viajeros de negocios con treinta minutos libres, locales que buscan un almuerzo rápido entre reuniones en las torres del IFC de al lado. No es un rincón tranquilo y poco conocido de la gastronomía de Hong Kong. Es uno de los mostradores de dim sum más constantemente concurridos del distrito.
 
 ## Qué pedir
 
@@ -46,7 +46,7 @@ Si visitar en fin de semana es tu única opción, apunta a esa primera hora de a
 
 ## Cómo llegar
 
-Busca la señalización hacia Shop 12A & 12B en el Level 1 de Hong Kong Station: está dentro del área de vestíbulo pagado, cerca de la conexión con el IFC Mall, no sobre una fachada de calle, así que si vienes desde afuera de la estación, dirígete a los niveles inferiores del IFC Mall y sigue las señales que bajan hacia el vestíbulo del MTR. Desde la propia estación Central MTR Station (Island Line), es una caminata corta y conectada bajo techo.
+Busca la señalización hacia Shop 12A & 12B en el Level 1 de Hong Kong Station: está cerca de la conexión con el IFC Mall, no sobre una fachada de calle, así que si vienes desde afuera de la estación, dirígete a los niveles inferiores del IFC Mall y sigue las señales que bajan hacia el vestíbulo del MTR. Desde la propia estación Central MTR Station (Island Line), es una caminata corta y conectada bajo techo.
 
 ## Cómo visitarlo como un local
 

@@ -2,7 +2,7 @@
 lang: zh
 slug: tokyo-3-days
 sourceHash: c68ba252b1a74a88a6d4d82ec575ad638fd18d74
-sourceText: 4bb899a189645deba05a04fe33efc1fe0f649108
+sourceText: 7677b0b8737ecf1287a7946e04322883f62eb5be
 title: 东京3日行程:涩谷、浅草、晴空塔与丰洲
 description: 用三天时间逛逛涩谷，登上东京晴空塔俯瞰全城，再漫步浅草。最后一天在筑地吃早餐，去丰洲体验数字艺术，到东京湾畔的庭园散步，晚上在六本木用餐。
 quickAnswer: 第一天从明治神宫出发，经代代木公园步行到涩谷十字路口，晚上去代官山的茑屋书店逛逛。第二天登上东京晴空塔，游览浅草寺，再逛阿美横町市场。第三天早上先去筑地场外市场，下午依次游览teamLab Planets和滨离宫恩赐庭园，晚上到六本木吃饭。
@@ -35,6 +35,6 @@ whys:
   tokyo-fish-market-tsukiji-outer-market: 早上排队的人比中午少，先尝尝刺身、烤串或玉子烧。逛小摊记得带些现金。
   tokyo-teamlab-planets-tokyo-dmm: 提前订好下午的门票，早上就能在筑地慢慢吃。体验水与光的装置艺术时要赤脚涉水，建议穿方便卷起裤脚的衣服。
   tokyo-hamarikyu-gardens: 在丰洲看过光影装置后，趁着下午余下的时间，去东京湾畔这座17世纪的将军庭园走走。工作日的下午，园中小径也很清静。
-  tokyo-oxomoco: 晚餐到六本木新城尝尝墨西哥玉米饼和柴火烤制的墨西哥菜，再配一杯龙舌兰鸡尾酒。记得提前订位。
+  tokyo-oxomoco: 晚餐到六本木新城尝尝金枪鱼脆饼和塔可，再配一杯龙舌兰鸡尾酒。记得提前订位。
 rainWhys: {}
 ---

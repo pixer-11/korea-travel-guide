@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-royal-palace-park
-srcHash: '5bd803007954'
+srcHash: 'a4d5eaaad09b'
 title: 'Royal Palace Park: Guía de viaje de Phnom Penh (4,5★)'
 description: 'Royal Palace Park es la franja de césped y árboles frondosos que corre junto al río a lo largo del bulevar Sothearos, en Phnom Penh, justo a las puertas del Palacio Real. 4,5★ (5.653 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Royal Palace Park es la franja de césped y árboles frondosos que corre junto al río a lo largo del bulevar Sothearos, en Phnom Penh, justo a las puertas del Palacio Real. Se puede recorrer las 24 horas y de forma gratuita, y el mejor momento para visitarlo es a primera hora de la mañana o justo antes de la puesta de sol, cuando el calor afloja y el paseo fluvial se llena de gente local. Hay que contar con que estará concurrido casi todas las tardes, ya que es uno de los espacios públicos más populares de la ciudad, no un rincón tranquilo y escondido.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar Royal Palace Park?
     a: A primera hora de la mañana, para un paseo más fresco y tranquilo, o en las dos horas previas a la puesta de sol, cuando la luz es mejor y el ambiente junto al río se anima con más puestos de comida y gente local.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Entre treinta y cuarenta minutos bastan para recorrer bien todo el tramo; más tiempo si se quiere sentar a contemplar la puesta de sol sobre el Tonlé Sap.
+    a: Entre treinta y cuarenta minutos bastan para recorrer bien todo el tramo; más tiempo si se quiere sentar a contemplar cómo se pone el sol detrás del palacio.
   - q: ¿Royal Palace Park suele estar concurrido?
     a: Sí, es uno de los espacios públicos más visitados de Phnom Penh, sobre todo las tardes de fin de semana y los días festivos. Las mañanas de días laborables son notablemente más tranquilas.
   - q: ¿Qué otros lugares hay cerca para combinar con la visita?
@@ -34,7 +34,7 @@ Al caer la tarde, la luz se vuelve dorada sobre el Tonlé Sap, y el tejado de la
 
 Aquí es donde late el verdadero ritmo del parque: todo va construyéndose hacia la puesta de sol. En cuanto baja el calor, llegan familias con esterillas y sillas plegables, los niños corren entre los árboles y algunos grupos hacen estiramientos o aeróbic en las zonas de césped abierto.
 
-Los puestos de comida de calle se multiplican cerca del borde del bulevar, con num pang, maíz asado y jugo de caña helado. Sentado sobre el césped mirando hacia el oeste, se tiene la silueta del palacio a un lado y el río tiñéndose de cobre al otro; esa combinación es la razón por la que los locales consideran este lugar su salón vespertino y no un simple paso de camino.
+Los puestos de comida de calle se multiplican cerca del borde del bulevar, con num pang, maíz asado y jugo de caña helado. Sentado sobre el césped mirando hacia el oeste, de espaldas al río, se tiene la silueta del palacio contra el cielo del atardecer; esa vista es la razón por la que los locales consideran este lugar su salón vespertino y no un simple paso de camino.
 
 ## Compartiendo espacio con los visitantes del palacio
 
@@ -54,7 +54,7 @@ Los habitantes de la ciudad tratan este tramo como un espacio público libre, as
 
 - Conviene llevar billetes pequeños de riel para los puestos de comida, ya que la mayoría de los vendedores no acepta tarjetas.
 - Es mejor llegar en las dos horas previas a la puesta de sol, cuando la luz es más bonita y el ambiente, más animado.
-- Conviene sentarse en el lado del río mirando hacia el oeste para disfrutar a la vez de la vista del palacio y del agua.
+- Conviene sentarse en el lado del río, de espaldas al agua y mirando hacia el oeste, para ver el palacio entero.
 - Si se prefiere evitar la multitud, hay que evitar las tardes de fin de semana; las mañanas de días laborables son más tranquilas.
 - Conviene vestir con recato si se piensa entrar después al recinto del Palacio Real o la Pagoda de Plata.
 

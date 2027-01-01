@@ -1,13 +1,13 @@
 ---
 lang: ja
 slug: little-india-veera-flavours
-srcHash: '4d4960a9dbcb'
+srcHash: '793e7d3540ba'
 title: ヴィーラ・フレーバーズ:リトルインディアのおすすめグルメスポット
 description: ヴィーラ・フレーバーズ(Veera Flavours)は、リトルインディア(Little India)の中心部、41 Kerbau Roadに位置する高評価(星4.7、レビュー約2,000件)のアーンドラ風南インド料理レストランで、ビリヤニからターリーセットまで、ベジタリアン料理とノンベジ料理を中価格帯で提供しています。
-quickAnswer: ヴィーラ・フレーバーズ(Veera Flavours)は、リトルインディア(Little India)の中心部、41 Kerbau Roadにある高評価(星4.7、レビュー約2,000件)のアーンドラ風南インド料理レストランで、ビリヤニからターリーセットまで、ベジタリアン料理とノンベジ料理を中価格帯で提供しています。ランチタイムの混雑を避けたいなら、平日の午前11時30分ごろか午後2時30分以降の来店がおすすめ。食後はKerbau RoadやCampbell Laneの散策と組み合わせるのもよいでしょう。リトルインディア駅(Little India MRT、出口AまたはE)から徒歩5分とアクセスも便利です。
+quickAnswer: ヴィーラ・フレーバーズ(Veera Flavours)は、リトルインディア(Little India)の中心部、41 Kerbau Roadにある高評価(星4.7、レビュー約2,000件)のアーンドラ風南インド料理レストランで、ビリヤニからターリーセットまで、ベジタリアン料理とノンベジ料理を中価格帯で提供しています。ランチタイムの混雑を避けたいなら、平日の午前11時30分ごろか午後2時30分以降の来店がおすすめ。食後はKerbau RoadやCampbell Laneの散策と組み合わせるのもよいでしょう。リトルインディア駅(Little India MRT、出口E)から徒歩2分ほどとアクセスも便利です。
 faq:
   - q: ヴィーラ・フレーバーズ(Veera Flavours)へは公共交通機関でどう行けばいいですか?
-    a: MRTでリトルインディア駅(Little India Station、North East LineまたはDowntown Line)まで行き、出口Aまたは出口Eから出て、41 Kerbau Roadまで徒歩約5分です。
+    a: MRTでリトルインディア駅(Little India Station、North East LineまたはDowntown Line)まで行き、出口Eから出て、41 Kerbau Roadまで徒歩2分ほどです。
   - q: 食事の値段はどれくらいですか?
     a: シンガポールの中では中価格帯です。ターリーとビリヤニの価格は、お店のメニューページに掲載されています。
   - q: 一番おすすめの料理は何ですか?
@@ -26,7 +26,7 @@ faq:
 
 ## アクセス方法
 
-ヴィーラ・フレーバーズ(Veera Flavours)は41 Kerbau Roadに位置し、リトルインディア(Little India)の歴史的な中心エリアにあります。最寄り駅はリトルインディア駅(Little India Station、North East LineおよびDowntown Lineが利用可能)で、出口Aまたは出口Eを出て、ショップハウスが並ぶ街並みを抜けながら徒歩約5分です。Kerbau Road自体、カラフルな歴史的ショップハウスが立ち並ぶ、歩行者に優しい短い通りなので、そこまでの道のりも旅の楽しみの一部と言えます。
+ヴィーラ・フレーバーズ(Veera Flavours)は41 Kerbau Roadに位置し、リトルインディア(Little India)の歴史的な中心エリアにあります。最寄り駅はリトルインディア駅(Little India Station、North East LineおよびDowntown Lineが利用可能)で、出口Eを出て、ショップハウスが並ぶ街並みを抜けながら徒歩2分ほどです。Kerbau Road自体、カラフルな歴史的ショップハウスが立ち並ぶ、歩行者に優しい短い通りなので、そこまでの道のりも旅の楽しみの一部と言えます。
 
 途中にはスパイス店やガーランド(花輪)の屋台、その他の飲食店が並んでいます。バスで訪れる場合は、リトルインディアのメインストリートであるSerangoon Road沿いに複数の便が停車しており、そこからKerbau Roadまでは徒歩2分ほどです。
 

@@ -73,7 +73,7 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekends stay busy from 10am to 9pm, so aim for a weekday right at the 7:30am opening or a mid-afternoon lull to avoid the longest queues.
   - q: How do I get there by MTR?
-    a: It's a short walk from Jordan MTR station (Tsuen Wan Line) via Exit A, down Parkes Street.
+    a: It's a short walk from Jordan MTR station (Tsuen Wan Line) via Exit C2, along Bowring Street to Parkes Street.
   - q: How much should I expect to pay?
     a: It's budget-friendly by Hong Kong standards — a full meal of eggs, toast, and tea costs relatively little, though cash is the safer payment method.
 aiGenerated: true
@@ -99,7 +99,7 @@ Portions are generous for the price, and the whole meal lands solidly in budget 
 
 ## Getting there
 
-Australia Dairy Company sits at 47 Parkes Street in Jordan, a short walk from Jordan MTR station on the Tsuen Wan Line. Take Exit A and head down Parkes Street. You'll spot the queue before the sign.
+Australia Dairy Company sits at 47 Parkes Street in Jordan, a short walk from Jordan MTR station on the Tsuen Wan Line. Take Exit C2 and follow Bowring Street to Parkes Street. You'll spot the queue before the sign.
 
 It's an easy add-on if you're already wandering Temple Street Night Market or the Jordan/Yau Ma Tei area, both a few minutes' walk away. Most visitors treat it as a 20–30 minute stop, queue included, since the tables turn over fast once you're seated.
 

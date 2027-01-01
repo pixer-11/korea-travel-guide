@@ -99,7 +99,7 @@ The park sits right along Kennedy Town's waterfront praya, an easy walk from the
 
 - **Kennedy Town Station** (Island Line, western terminus), Exit A, then walk downhill toward the water, about 8–10 minutes.
 - Trams run along the Praya to the Kennedy Town terminus, and buses along Belcher's Street stop within a few minutes' walk.
-- The park runs long and thin, so you can enter from several points along Praya Road.
+- The park runs long and thin, so you can enter from several points along Kennedy Town Praya.
 
 ## What to see and do
 

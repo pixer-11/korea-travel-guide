@@ -67,9 +67,9 @@ Benches line the water's edge, and this is where the park is at its quietest: fe
 
 The Muséum de Bordeaux, the city's natural history museum, sits inside the park grounds and is closed on Mondays and most public holidays. It covers regional wildlife, taxidermy collections, and Aquitaine's ecosystems, and makes a good rainy-day pivot if you're already here.
 
-A puppet theatre (théâtre de marionnettes) also operates on site, typically running weekend and school-holiday shows aimed at young children. Check current schedules locally since performance days shift seasonally.
+A puppet theatre (théâtre de marionnettes) also operates on site, typically running weekend and school-holiday shows aimed at young children. Check current schedules locally since performance days shift seasonally. From 26 December 2026 to 10 February 2027, however, its Guignol Guérin company plays outside the park, at the Hôtel de Ragueneau, 71 rue du Loup.
 
-Both sit inside the park's footprint, so you don't need to leave the grounds to combine green space with an indoor stop. Budget an extra 45 minutes to an hour if you're doing the museum properly.
+Outside those winter dates, both sit inside the park's footprint, so you don't need to leave the grounds to combine green space with an indoor stop. Budget an extra 45 minutes to an hour if you're doing the museum properly.
 
 ## Beating the crowds
 
@@ -77,6 +77,6 @@ Jardin public is one of Bordeaux's most-visited green spaces, so it never feels 
 
 Locals treat it as a running and dog-walking loop before work, not a lounging spot at that hour. Bikes and scooters are common on the main gravel paths, so keep to the outer lawns if you want stillness rather than through-traffic.
 
-Weekday mornings are noticeably calmer than the midday-to-late-afternoon weekend stretch, and so are weekday evenings after 6pm, except in winter, when the park closes at 6pm. There's no ticket or gate, so you can simply walk in and out any of the park's several street entrances.
+Weekday mornings are noticeably calmer than the midday-to-late-afternoon weekend stretch, and so are weekday evenings after 6pm, except in winter, when the park closes at 6pm. There's no ticket, so you can simply walk in and out of any of the park's several street entrances during opening hours.
 
-Pack a baguette and cheese for the grass rather than expecting food stalls inside, since the park itself has no dedicated dining. Nearby Chartrons streets have bakeries and wine bars if you'd rather eat before or after.
+Pack a baguette and cheese for the grass, or stop at L'Orangerie, the café inside the park. Nearby Chartrons streets have bakeries and wine bars if you'd rather eat before or after.

@@ -1,9 +1,6 @@
 ---
 title: 'Malayan Settlement: Where to Eat in Clarke Quay'
-description: >-
-  Malayan Settlement is a Peranakan-Western fusion restaurant tucked into Block
-  B of Clarke Quay (3 River Valley Rd, #1-03), a few minutes' walk from Clarke
-  Quay MRT (NEW/NE Line, Exit E).
+description: 'Malayan Settlement is a halal-certified café-restaurant tucked into Block B of Clarke Quay (3 River Valley Rd, #1-03), a few minutes'' walk from Clarke Quay MRT (North East Line, Exit E).'
 country: Singapore
 region: Clarke Quay
 category: restaurant
@@ -65,47 +62,47 @@ place:
 tags:
   - clarke quay
   - local restaurant
-quickAnswer: 'Malayan Settlement is a Peranakan-Western fusion restaurant tucked into Block B of Clarke Quay (3 River Valley Rd, #1-03), a few minutes'' walk from Clarke Quay MRT (NEW/NE Line, Exit E). It''s rated 4.8 from over 1,300 reviews, known for reworking Malay-Peranakan flavors (think rendang, sambal, and gula melaka) into steaks, pastas, and sharing plates. Go on a weekday evening before 7pm to get a table without a long wait, and book ahead if you''re coming on a Friday or Saturday night.'
+quickAnswer: 'Malayan Settlement is a halal-certified café-restaurant tucked into Block B of Clarke Quay (3 River Valley Rd, #1-03), a few minutes'' walk from Clarke Quay MRT (North East Line, Exit E). It serves Western café classics such as croissants, sandwiches, salads and coffee, alongside local-flavored plates like nasi lemak risotto and prawn pasta. Go on a weekday evening before 7pm to get a table without a long wait, and book ahead if you''re coming on a Friday or Saturday night.'
 faq:
   - q: How do I get to Malayan Settlement by public transport?
-    a: 'Take the North East Line to Clarke Quay MRT and use Exit E, which leads directly into the Clarke Quay complex. The restaurant is in Block B, #1-03, about a 5-minute walk from the exit.'
+    a: 'Take the North East Line to Clarke Quay MRT and use Exit E, then cross the Singapore River to Clarke Quay. The restaurant is in Block B, #1-03, about a 5-minute walk from the exit.'
   - q: Do I need a reservation?
     a: It's not always required, but strongly recommended for Friday and Saturday dinner given its popularity and Clarke Quay's evening crowds. Weekday dinners before 7pm are generally easier to walk into.
   - q: What's the best time to visit to avoid crowds?
     a: Early weeknight dinner (5:30–6:30pm, Tuesday to Thursday) or lunch are the quietest windows. Weekend evenings coincide with Clarke Quay's busiest nightlife hours.
   - q: What should I order?
-    a: Start with a rendang- or sambal-influenced grilled main, add a pasta or rice dish to compare the fusion style, and finish with a gula melaka (palm sugar) dessert, which is a signature flavor here.
+    a: Try the nasi lemak risotto or the prawn pasta, and add an ondeh milkshake, which is finished with gula melaka (palm sugar).
   - q: Is it within walking distance of other Clarke Quay attractions?
     a: Yes, the Singapore River promenade, Read Bridge, and Fort Canning Park are all within a 5-10 minute walk, making it easy to combine with an evening riverside stroll.
 aiGenerated: true
-updatedDate: '2026-12-01'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-Clarke Quay is best known for riverside clubs, chain restaurants, and tourist-priced seafood, so a restaurant scoring 4.8 across more than 1,300 reviews stands out. Malayan Settlement's premise is straightforward but well-executed: take the flavor vocabulary of Peranakan and Malay cooking (rendang spice pastes, belacan, gula melaka, sambal), and apply it to a Western-style menu of steaks, pastas, and grills. The result reads as fusion comfort food rather than gimmick, and it's become a genuine draw for both Singaporeans and visitors staying near the river.
+Clarke Quay is best known for riverside clubs, chain restaurants, and tourist-priced seafood, but Malayan Settlement is a different sort of stop: a halal-certified café by the river serving croissants, sandwiches, salads and coffee, with local-flavored plates alongside.
 
 ## Getting there
 
-The restaurant sits at 3 River Valley Road, Block B, #1-03, inside the Clarke Quay dining and entertainment complex on the north bank of the Singapore River. The closest station is Clarke Quay MRT (North East Line), and Exit E feeds directly into the Clarke Quay development, putting you within a five-minute walk of Block B. If you're coming from Fort Canning or Chinatown, it's an easy 10–15 minute walk along the riverside promenade, which is a pleasant approach in the early evening when the shophouse blocks light up.
+The restaurant sits at 3 River Valley Road, Block B, #1-03, inside the Clarke Quay dining and entertainment complex on the north bank of the Singapore River. The closest station is Clarke Quay MRT (North East Line), across the river on the south bank. From Exit E it's about a five-minute walk to Block B. If you're coming from Fort Canning or Chinatown, it's an easy 10–15 minute walk along the riverside promenade, which is a pleasant approach in the early evening when the shophouse blocks light up.
 
-Taxis and ride-hailing drop-offs are straightforward along Merchant Road, right at the edge of the complex, useful if you're arriving in a group or after dinner elsewhere.
+Taxis and ride-hailing drop-offs are straightforward along River Valley Road, right at the edge of the complex, useful if you're arriving in a group or after dinner elsewhere.
 
 ## What to eat
 
-The menu leans into hybridized dishes rather than a strict à la carte split between "Western" and "local." Expect items built around rendang-crusted proteins, sambal-laced sauces on grilled meats, and desserts that fold in gula melaka (palm sugar) and coconut in place of standard Western pastry syrups. Steaks and grilled mains are a signature category, often finished with a Peranakan-spiced butter or sauce rather than a classic pepper or mushroom sauce.
+The menu pairs café classics such as fluffy croissants, hearty sandwiches, salads and artisan coffees with local-flavored plates. The chef's recommendations are the nasi lemak risotto, with coconut and sambal, the prawn pasta, and the ondeh milkshake, finished with gula melaka (palm sugar).
 
-For a first visit, order one grilled main, one pasta or rice-based dish to see the fusion approach applied differently, and a shared dessert. The kitchen's palm-sugar-forward sweets are usually the more distinctive choice over anything chocolate-based. Portions and pricing sit in the mid-to-upper range typical of a sit-down Clarke Quay restaurant, so it suits a proper dinner rather than a quick bite.
+The café pitches itself as a spot for a relaxed brunch or a casual lunch.
 
 ## When to go
 
-Weeknight dinners, especially Tuesday through Thursday, tend to be calmer than the Friday-Saturday crush when Clarke Quay's bar and club crowd spills into the dining blocks. An early seating, arriving between 5:30 and 6:30pm, gets you in before the post-work and pre-club dinner rush and gives kitchen staff more bandwidth to plate dishes without a backed-up queue. Lunch is a quieter, lesser-known option if you want to try the food without weekend dinner pricing or noise, and it lets you enjoy the riverside setting in daylight before the area's evening energy kicks in.
+Weeknight dinners, especially Tuesday through Thursday, tend to be calmer than the Friday-Saturday crush when Clarke Quay's bar and club crowd spills into the dining blocks. An early seating, arriving between 5:30 and 6:30pm, gets you in before the post-work and pre-club dinner rush and gives kitchen staff more bandwidth to plate dishes without a backed-up queue. Lunch is a quieter, lesser-known option if you want to try the food without the evening noise, and it lets you enjoy the riverside setting in daylight before the area's evening energy kicks in.
 
 ## How to visit like a local
 
-Book ahead for weekend dinners, a restaurant with this review volume in a high-footfall precinct like Clarke Quay fills its evening slots fast, and walk-ins on Friday or Saturday night should expect a wait. If you'd rather skip the queue, an early weekday dinner is the move: arrive before 7pm and you'll likely be seated immediately. Payment is by card or mobile pay as with almost all Singapore restaurants of this caliber; tipping isn't customary since a service charge is typically added to the bill, so there's no need to tip extra on top.
+Book ahead for weekend dinners, since tables in a high-footfall precinct like Clarke Quay fill fast in the evening, and walk-ins on Friday or Saturday night should expect a wait. If you'd rather skip the queue, an early weekday dinner is the move: arrive before 7pm and you'll likely be seated immediately. Payment is by card or mobile pay as with almost all Singapore restaurants of this caliber; tipping isn't customary since a service charge is typically added to the bill, so there's no need to tip extra on top.
 
-Dress is smart-casual. Clarke Quay's club-district reputation doesn't extend to this restaurant's dining room. The mistake most first-time visitors make is treating it like a quick pre-clubbing bite; the fusion dishes reward a slower, full-course visit, and rushing through means missing the more considered dessert and sauce work that reviewers consistently single out. Because it sits a block back from the river-facing strip, it's easy to walk past, so look for Block B deliberately rather than assuming it's on the main promenade row.
+Dress can stay casual, whatever Clarke Quay's club-district reputation suggests. When you arrive, look for Block B, unit #1-03.
 
 ## Nearby to pair with your visit
 

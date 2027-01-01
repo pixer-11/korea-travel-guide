@@ -1,9 +1,6 @@
 ---
 title: 'Chuồn Chuồn Bistro & Bar: Phu Quoc Travel Guide'
-description: >-
-  Chuồn Chuồn Bistro & Bar is a stylish, garden-set restaurant-lounge on Tran
-  Hung Dao Street in Phu Quoc Town, known for its lantern-lit outdoor seating,
-  Vietnamese-fusion dishes, and cocktails.
+description: Chuồn Chuồn Bistro & Bar is a hilltop bistro and sky bar at 69 Tran Hung Dao Street in Phu Quoc Town, known for its sunset views over Duong Dong, Vietnamese-fusion dishes, and cocktails.
 country: Vietnam
 region: Phu Quoc
 category: trendy
@@ -69,7 +66,7 @@ place:
 tags:
   - phu quoc
   - trendy cafe
-quickAnswer: Chuồn Chuồn Bistro & Bar is a stylish, garden-set restaurant-lounge on Tran Hung Dao Street in Phu Quoc Town, known for its lantern-lit outdoor seating, Vietnamese-fusion dishes, and cocktails. It works well as a relaxed dinner stop on Sao Mai Hill. Go around sunset or after 6pm to catch the best atmosphere, and book ahead or arrive early on weekends since it fills up fast.
+quickAnswer: Chuồn Chuồn Bistro & Bar is a hilltop bistro and sky bar at 69 Tran Hung Dao Street in Phu Quoc Town, known for its sunset views over Duong Dong, Vietnamese-fusion dishes, and cocktails. It works well as a relaxed dinner stop. Go around sunset or after 6pm to catch the best atmosphere, and book ahead or arrive early on weekends since it fills up fast.
 faq:
   - q: How do I get to Chuồn Chuồn Bistro & Bar from the airport?
     a: The bistro is on Tran Hung Dao Street in Phu Quoc Town, about 10–15 minutes from Phu Quoc International Airport (PQC) by Grab, taxi or rented scooter.
@@ -83,7 +80,7 @@ faq:
     a: Duong Dong's harbor and the Dinh Cau shrine on the rocks are a few minutes away by car or scooter. The night market on Bach Dang Street lost its lease in early 2026 and its stalls have been moving, so ask at your hotel before you plan around it.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

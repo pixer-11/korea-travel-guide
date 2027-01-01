@@ -80,29 +80,18 @@ quickAnswer: >-
   tombs up to the hilltop core.
 faq:
   - q: How long should I spend at Shah-i-Zinda?
-    a: >-
-      Plan for 60–90 minutes to walk the full staircase, pause at the main
-      mausoleums, and reach the shrine chamber at the top.
+    a: Plan for 60–90 minutes to walk the full staircase, pause at the main mausoleums, and reach the shrine chamber at the top.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning right after the 7am opening or after 7pm are calmest on both
-      weekdays and weekends. Weekends get crowded between 11am and 7pm.
+    a: Early morning right after the 7am opening or after 7pm are calmest on both weekdays and weekends. Weekends get crowded between 11am and 7pm.
   - q: How do I get there from the Registan?
-    a: >-
-      It's about a 15–20 minute walk northeast, or a few minutes by taxi. No
-      metro serves Samarkand, so walking or a short taxi ride are the standard
-      options.
+    a: It's about a 15–20 minute walk northeast, or a few minutes by taxi. No metro serves Samarkand, so walking or a short taxi ride are the standard options, though a tram also runs from the railway station to Siab Bazaar nearby.
   - q: What should I wear?
-    a: >-
-      Dress modestly — shoulders and knees covered — since it's an active
-      cemetery and shrine, not just a historic sight.
+    a: Dress modestly — shoulders and knees covered — since it's an active cemetery and shrine, not just a historic sight.
   - q: Can I combine it with other sights nearby?
-    a: >-
-      Yes. Bibi-Khanym Mosque and Siab Bazaar are a short walk away, and the
-      Registan is about 15–20 minutes on foot, making an easy half-day loop.
+    a: Yes. Bibi-Khanym Mosque and Siab Bazaar are a short walk away, and the Registan is about 15–20 minutes on foot, making an easy half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -115,11 +104,11 @@ No two facades repeat. You'll pass panels of star-shaped strapwork, calligraphic
 
 The necropolis sits on Shohi Zinda street on Samarkand's northeastern edge, an easy 15–20 minute walk from the Registan. Most visitors combine the two in one outing, often continuing on to the Bibi-Khanym Mosque nearby.
 
-A taxi or rideshare from the city center runs a few minutes and costs little. There's no metro in Samarkand, so walking or a short taxi ride are the two realistic options.
+A taxi or rideshare from the city center runs a few minutes and costs little. There's no metro in Samarkand, so most people walk or take a short taxi ride. A tram also runs from the railway station to Siab Bazaar, a short walk away.
 
 ## What you'll see inside
 
-You enter through a grand portal (the Qusam ibn Abbas complex gate) and climb a stepped corridor lined with paired mausoleums. Look for:
+You enter through a grand portal (built under Ulugh Beg in 1434–1435) and climb a stepped corridor lined with paired mausoleums. Look for:
 
 - The 14th-century Shadi Mulk Aka mausoleum, with some of the site's finest carved terracotta
 - The Tuman Aka complex, tiled in deep blue majolica
@@ -144,7 +133,7 @@ This is one of Samarkand's most-visited landmarks, not a quiet back corner, so p
 - **Dress modestly.** It's an active cemetery and shrine complex; shoulders and knees covered is expected, and voices tend to drop as you near the shrine chamber at the top.
 - **Pay small entrance/photo fees in local currency (som).** Card readers aren't reliable at ticket booths here, carry cash.
 - **Skip the group-tour bottleneck.** If you see a large tour bus parked outside, wait 20 minutes or start from the top of the staircase and work down instead of joining the queue at the bottom.
-- **Don't rush the terracotta panels near the entrance.** Most visitors speed past them heading for the blue-tiled domes further up, but the carved (unglazed) sections near the gate are some of the oldest work on site.
+- **Don't rush the carved terracotta panels.** Most visitors speed past them heading for the blue-tiled domes further up, but the carved (unglazed) work rewards a close look.
 - **Combine it efficiently.** Pair it with the Registan and Bibi-Khanym Mosque in one walking loop. All three sit within a 20-minute walk of each other.
 
 ## Nearby stops worth the extra steps

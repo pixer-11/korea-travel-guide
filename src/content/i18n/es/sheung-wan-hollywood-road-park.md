@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sheung-wan-hollywood-road-park
-srcHash: '1f93d19936dd'
+srcHash: '86e5688cee65'
 title: 'Hollywood Road Park: guía de viaje de Sheung Wan (4.0★)'
 description: Hollywood Road Park es un pequeño rincón escalonado de calma cerca de Chuk Lin Lane, en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. 4.0★ (853 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Hollywood Road Park es un pequeño rincón escalonado de calma cerca de Chuk Lin Lane, en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. Está abierto las 24 horas, y es más tranquilo entre las 7:00 y las 8:00 —tanto en días de semana como fines de semana— antes de que lleguen los grupos de tai chi y los visitantes del fin de semana a media mañana. Dedícale entre 20 y 30 minutos en tu camino entre el Templo Man Mo y las tiendas de antigüedades de Sheung Wan.
@@ -28,7 +28,7 @@ No es una atracción grandiosa, ni pretende serlo. Ese es precisamente el punto:
 
 ## Cómo llegar
 
-El parque está justo sobre Hollywood Road, un nivel por encima de Queen's Road Central. Desde la estación de metro de Sheung Wan (Sheung Wan MTR station, salida A2), es una caminata de unos 10-15 minutos cuesta arriba por los empinados callejones del barrio.
+El parque está justo sobre Hollywood Road, inmediatamente al oeste de Possession Street. Desde la estación de metro de Sheung Wan (Sheung Wan MTR station, salida A2), es una caminata de unos 10-15 minutos cuesta arriba por los empinados callejones del barrio.
 
 La mayoría de los visitantes lo combina con el Templo Man Mo (Man Mo Temple), más adelante en la misma calle, en los números 124–130 de Hollywood Road. Viniendo desde Central, también puedes subir por Ladder Street, una de las antiguas calles escalonadas de Hong Kong.
 

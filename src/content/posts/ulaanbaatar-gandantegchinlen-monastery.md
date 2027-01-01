@@ -1,6 +1,6 @@
 ---
 title: "Gandantegchinlen Monastery: Ulaanbaatar Travel Guide (4.4★)"
-description: Gandantegchinlen Monastery (Gandan) sits on a low hill in Ulaanbaatar's Bayangol district, about 2km west of Sükhbaatar Square, and its main draw is the 25-metre gilded Megjid Janraisig statue. 4.4★ (3,587 reviews). What visitors say, hours, and tips.
+description: Gandantegchinlen Monastery (Gandan) sits on a low hill in Ulaanbaatar's Bayangol district, about 2km west of Sükhbaatar Square, and its main draw is the 26.5-metre gilded Megjid Janraisig statue. 4.4★ (3,587 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "attraction"
@@ -54,7 +54,7 @@ place:
 tags:
   - "ulaanbaatar"
   - "top attraction"
-quickAnswer: "Gandantegchinlen Monastery (Gandan) sits on a low hill in Ulaanbaatar's Bayangol district, about 2km west of Sükhbaatar Square, and its main draw is the 25-metre gilded Megjid Janraisig statue. It's quietest between 9am and 11am on weekdays and 9am–10am on weekends. Plan on 1–1.5 hours, and check the official hours before you go because temple schedules change through the year."
+quickAnswer: Gandantegchinlen Monastery (Gandan) sits on a low hill in Ulaanbaatar's Bayangol district, about 2km west of Sükhbaatar Square, and its main draw is the 26.5-metre gilded Megjid Janraisig statue. It's quietest between 9am and 11am on weekdays and 9am–10am on weekends. Plan on 1–1.5 hours, and check the official hours before you go because temple schedules change through the year.
 faq:
   - q: "When is the quietest time to visit Gandan Monastery?"
     a: "On weekdays it's quietest from 9am to 11am, and on weekends from 9am to 10am. Avoid weekends between 12pm and 5pm, when it's at its busiest."
@@ -68,6 +68,7 @@ faq:
     a: "Cover your shoulders and knees, take off your hat indoors, walk clockwise and step over temple thresholds rather than on them."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## Up the hill west of the centre
@@ -80,7 +81,7 @@ Gandan dates from the 19th century. It survived the communist purges of the late
 
 ## Inside the Janraisig temple
 
-The tall white temple at the back of the main courtyard holds Gandan's centrepiece. Megjid Janraisig is a gilded standing figure of Avalokiteshvara, the bodhisattva of compassion, rising 25 metres through the full height of the hall.
+The tall white temple at the back of the main courtyard holds Gandan's centrepiece. Megjid Janraisig is a gilded standing figure of Avalokiteshvara, the bodhisattva of compassion, rising 26.5 metres through the full height of the hall.
 
 The original statue was taken away by the Soviets in 1938. The one you see now was built after independence and consecrated in the 1990s. Hundreds of small Buddha figures sit in niches along the walls around it.
 

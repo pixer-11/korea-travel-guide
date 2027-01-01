@@ -36,18 +36,18 @@ tags:
 quickAnswer: Kenting National Park sprawls across the southern tip of Taiwan, mixing coral-reef coastline, tropical forest, and grassy highlands. Plan on a full day with your own scooter or car to link the highlights. The visitor center runs 9am–5pm and closes Mondays, while Eluanbi Park opens earlier, at 6:30am in summer and 7am in winter, so build your route around that. Go on a weekday morning to beat the tour buses and beach crowds that swell by midday.
 faq:
   - q: How do I get to Kenting National Park without a car?
-    a: Take the Kenting Express bus directly from Kaohsiung's High Speed Rail station or airport. It runs straight into Kenting village in about two hours. Within the park, a rental scooter is far more practical than local buses.
+    a: Take the Kenting Express bus from Kaohsiung's High Speed Rail station, or the Kenting Airport Express from Kaohsiung airport. From the rail station the ride into Kenting village is about 2 hours 20 minutes. Within the park, a rental scooter is far more practical than local buses.
   - q: How much time should I budget for a visit?
     a: A full day lets you cover three or four major sites (say Eluanbi, Sheding Nature Park, and one beach) without rushing. Trying to see everything in one day means a lot of time spent riding between stops.
   - q: When is Kenting National Park least crowded?
     a: Weekday mornings are consistently quietest. Avoid weekends and Taiwanese holidays, when the coast road and main beaches fill with tour groups by mid-morning.
   - q: Is there one ticket for the whole national park?
-    a: No, attractions like Eluanbi Park, Longpan Park, and the Forest Recreation Area each charge their own small entry fee, usually payable in cash on-site.
+    a: No. Some attractions, such as Eluanbi Park and the Forest Recreation Area, charge their own small entry fee, usually payable in cash on-site.
   - q: What's nearby if I want to extend the trip?
     a: Kenting village itself has a well-known night market for evening food, and South Bay and White Sand Bay are both a short scooter ride away for swimming or water sports.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -56,11 +56,11 @@ Kenting was Taiwan's first national park, and it still feels like the island's o
 
 ## Getting there
 
-Most visitors reach Kenting via Kaohsiung, about two hours south by car or bus. The Kenting Express bus runs directly from Kaohsiung's High Speed Rail station and airport into Kenting village.
+Most visitors reach Kenting via Kaohsiung, then continue south by car or bus. The Kenting Express bus runs from Kaohsiung's High Speed Rail station into Kenting village, and the Kenting Airport Express runs there from the airport.
 
 Once there, a rental scooter is the practical way to move between sites. The park's attractions are scattered along a coastal loop that public transit only partly covers.
 
-- Kaohsiung HSR/airport → Kenting: about 2 hours by direct bus
+- Kaohsiung HSR station → Kenting: about 2 hours 20 minutes by direct bus
 - Local buses (Kenting Street Car) link major beaches but run infrequently
 - Scooter rental shops cluster along Kenting's main strip, near Eluanbi Road
 
@@ -69,7 +69,7 @@ Once there, a rental scooter is the practical way to move between sites. The par
 Don't try to do it all in one loop. Pick three or four sites and give each real time.
 
 - **Eluanbi Park**: Taiwan's southernmost point, marked by a white lighthouse standing over a jagged coral-rock garden. Waves crash directly below the viewing paths.
-- **Longpan Park**: A grassy cliff-top plateau where paragliders launch on windy afternoons. Come for sunset over the Bashi Channel.
+- **Longpan Park**: A grassy cliff-top plateau where paragliders launch on windy afternoons. Come for the wide views over the Pacific.
 - **Sheding Nature Park**: A short forest loop trail through limestone karst, good for spotting Formosan macaques in the early morning.
 - **Chuanfan Rock (Sail Rock)**: A coral outcrop shaped like a junk sail, one of the park's most photographed formations.
 - **Kenting National Forest Recreation Area**: Denser jungle trails, banyan roots, and limestone caves, noticeably cooler than the coast.
@@ -94,7 +94,7 @@ Because this is one of Taiwan's most-visited natural attractions, expect real cr
 
 Arrive at Eluanbi or Sheding early in the morning, because tour groups tend to hit the coast road by 10:30am and don't thin out until late afternoon. Weekends and Taiwanese national holidays are noticeably worse than weekdays; if your trip is flexible, shift it to a Tuesday or Wednesday.
 
-Pay for parking and entry at individual sites in cash, since some car parks and food stalls don't take cards. Small NT notes are easiest. There's no single "national park ticket"; each attraction area (Eluanbi, Longpan, the Forest Recreation Area) charges its own small entry fee separately.
+Pay for parking and entry at individual sites in cash, since some car parks and food stalls don't take cards. Small NT notes are easiest. There's no single "national park ticket"; Eluanbi Park and the Forest Recreation Area each charge their own small entry fee.
 
 A common visitor mistake is treating Kenting as a single site reachable on foot from the village. It's not. The park stretches many kilometers along the coast, and without a scooter or car you'll see only a fraction of it.
 

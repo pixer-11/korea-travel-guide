@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: causeway-bay-fashion-walk-food-street
-srcHash: '36f72f43899d'
+srcHash: 'c9fe5119bf09'
 title: 'Fashion Walk Food Street: dónde comer en Causeway Bay'
 description: Food Street es la calle de restaurantes al aire libre de Fashion Walk, en Causeway Bay, junto a Victoria Park. Qué comer, qué salida usar y cuándo ir.
 quickAnswer: Food Street es la calle de restaurantes al aire libre de Fashion Walk, la zona comercial situada junto a Victoria Park, en Causeway Bay. Aquí hay restaurantes, bares y una cafetería con mesas fuera, no puestos callejeros. Toma el MTR hasta Causeway Bay y usa la salida E. Cada local tiene su propio horario, y los fines de semana el momento de más gente va de la 1pm a las 9pm, más o menos.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Es un mercado de comida callejera?
     a: No, el nombre engaña. Es una calle peatonal corta con restaurantes que tienen carta, servicio de mesa y asientos tanto dentro como fuera.
   - q: ¿Qué se puede comer?
-    a: Fideos, pho, pizza, carne a la plancha y cocina coreana de bar, además de café de especialidad, cerveza artesanal y cócteles. Hao Tang Hao Mian y Brass Spoon cuentan con la distinción Bib Gourmand de la Guía Michelin.
+    a: Fideos, pho, pizza, carne a la plancha y cocina coreana de bar, además de café de especialidad, cerveza artesanal y cócteles.
   - q: ¿Cuándo hay menos gente?
     a: Las tardes y noches de entre semana. Los fines de semana se llena desde la 1pm y sigue así hasta las 9pm, más o menos, así que reserva si quieres cenar un sábado o un domingo.
   - q: ¿Qué hay cerca?
@@ -36,7 +36,7 @@ Desde Times Square o Sogo, calcula entre 8 y 10 minutos. Todo el camino es llano
 
 Los locales cambian, como en cualquier centro comercial. Fashion Walk destaca estos:
 
-- **Fideos:** Hao Tang Hao Mian, y pho en Brass Spoon. Los dos tienen la distinción Bib Gourmand de la Guía Michelin.
+- **Fideos:** Hao Tang Hao Mian, y pho en Brass Spoon.
 - **Pizza:** JACOMAX, una marca de Hong Kong.
 - **Carne:** Flat Iron Steak.
 - **Coreano:** GYOJASANG, un bar con comida al estilo izakaya.

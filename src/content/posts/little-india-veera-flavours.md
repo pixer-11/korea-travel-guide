@@ -66,10 +66,10 @@ place:
 tags:
   - little india
   - street food
-quickAnswer: Veera Flavours is a highly rated (4.7 stars, nearly 2,000 reviews) Andhra-style South Indian restaurant at 41 Kerbau Road in the heart of Little India, serving vegetarian and non-vegetarian dishes, from biryani to thali sets, at mid-range prices. Go on a weekday around 11:30am or after 2:30pm to skip the lunchtime crush, and pair the meal with a walk down Kerbau Road and Campbell Lane. It's an easy 5-minute walk from Little India MRT (Exits A or E).
+quickAnswer: Veera Flavours is a highly rated (4.7 stars, nearly 2,000 reviews) Andhra-style South Indian restaurant at 41 Kerbau Road in the heart of Little India, serving vegetarian and non-vegetarian dishes, from biryani to thali sets, at mid-range prices. Go on a weekday around 11:30am or after 2:30pm to skip the lunchtime crush, and pair the meal with a walk down Kerbau Road and Campbell Lane. It's an easy two-minute walk from Little India MRT (Exit E).
 faq:
   - q: How do I get to Veera Flavours by public transport?
-    a: Take the MRT to Little India Station (North East Line or Downtown Line), leave via Exit A or Exit E, and walk about 5 minutes to 41 Kerbau Road.
+    a: Take the MRT to Little India Station (North East Line or Downtown Line), leave via Exit E, and walk about two minutes to 41 Kerbau Road.
   - q: How much does a meal cost?
     a: It's mid-range for Singapore. The restaurant's menu page lists the current prices of its thalis and biryanis.
   - q: What's the best dish to order?
@@ -88,7 +88,7 @@ Little India has no shortage of Indian restaurants, but Veera Flavours has built
 
 ## Getting there
 
-Veera Flavours is located at 41 Kerbau Road, right in the historic core of Little India. The closest MRT stop is Little India Station (served by the North East Line and Downtown Line); take Exit A or Exit E and walk roughly five minutes through the district's shophouse streets. Kerbau Road itself is a short, pedestrian-friendly lane lined with colorful heritage shophouses, so the walk there is part of the experience. You'll pass spice shops, garland stalls, and other eateries en route.
+Veera Flavours is located at 41 Kerbau Road, right in the historic core of Little India. The closest MRT stop is Little India Station (served by the North East Line and Downtown Line); take Exit E and walk roughly two minutes through the district's shophouse streets. Kerbau Road itself is a short, pedestrian-friendly lane lined with colorful heritage shophouses, so the walk there is part of the experience. You'll pass spice shops, garland stalls, and other eateries en route.
 
 If arriving by bus, several services stop along nearby Serangoon Road, Little India's main thoroughfare, from which Kerbau Road is a two-minute walk.
 

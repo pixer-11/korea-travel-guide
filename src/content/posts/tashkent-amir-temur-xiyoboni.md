@@ -47,36 +47,22 @@ quickAnswer: >-
   or Hotel Uzbekistan across the road.
 faq:
   - q: Where exactly is Amir Temur Xiyoboni?
-    a: >-
-      It's in central Tashkent at the junction of Sailgoh Street, Sharaf
-      Rashidov Street and Amir Temur Street, right by Amir Temur Xiyoboni metro
-      station on the Chilonzor line.
+    a: It's in central Tashkent at the junction of Sailgoh Street, Sharaf Rashidov Street and Amir Temur Street, right by Amir Temur Xiyoboni metro station on the Chilonzor line.
   - q: Is there an entrance fee?
-    a: >-
-      No, the square is a free public park with open access at all times;
-      there's no ticket booth or gate.
+    a: No, the square is a free public park with open access at all times; there's no ticket booth or gate.
   - q: How long should I spend here?
-    a: >-
-      Twenty to thirty minutes is enough to walk the loop, read the statue's
-      plaques and take photos, unless you're combining it with the nearby State
-      Museum of Timurids.
+    a: Twenty to thirty minutes is enough to walk the loop, read the statue's plaques and take photos, unless you're combining it with the nearby State Museum of Timurids.
   - q: When is the best time to visit?
-    a: >-
-      Early morning or around sunset, when temperatures drop and the square
-      feels like a genuine neighbourhood park rather than a photo stop; the
-      fountains typically run during the day and shut off overnight.
+    a: Early morning or around sunset, when temperatures drop and the square feels like a genuine neighbourhood park rather than a photo stop; the fountains typically run during the day and shut off overnight.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Independence Square is about a fifteen-minute walk west, Hotel Uzbekistan
-      sits right on the square's edge, and the Museum of Applied Arts is a short
-      walk further east.
+    a: Independence Square is about a fifteen-minute walk west, Hotel Uzbekistan sits right on the square's edge, and the Museum of Applied Arts is about 2 km to the southwest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2027-01-01'
 ---
-Most visitors walk past this square on the way to somewhere else, which is exactly why it's worth a deliberate stop. Amir Temur Xiyoboni is a compact circular park, ringed by mature plane trees, with the bronze statue of Amir Timur on horseback as its only real landmark. There's no ticket booth, no queue, no gate. You just walk in.
+Most visitors walk past this square on the way to somewhere else, which is exactly why it's worth a deliberate stop. Amir Temur Xiyoboni is a compact circular park, ringed by trees, with the bronze statue of Amir Timur on horseback as its only real landmark. There's no ticket booth, no queue, no gate. You just walk in.
 
-The statue itself replaced an earlier Soviet-era monument, and before that a statue of Stalin stood on the same spot, then briefly a globe. Layered history on one plinth. Timur sits high on his horse, sword sheathed rather than drawn, a deliberate choice meant to project statesmanship over conquest.
+The statue itself replaced a Soviet-era monument to Karl Marx, put up in 1968, and a statue of Stalin had stood on the spot before that. Layered history in one place. Timur sits high on his horse, sword sheathed rather than drawn, a deliberate choice meant to project statesmanship over conquest.
 
 ## Getting your bearings on the square
 
@@ -85,14 +71,14 @@ The park is small enough to see everything in one loop. Paved paths radiate out 
 Around the perimeter you'll spot some of Tashkent's more recognisable buildings:
 
 - **Hotel Uzbekistan**, the slab-like Soviet-era tower on the east side
-- **The State Museum of Timurids**, a domed building a short walk northeast
+- **The State Museum of Timurids**, a domed building a short walk north
 - **Amir Temur Xiyoboni metro station**, one of the closest stops, on the Chilonzor line
 
 None of this requires a map app once you're standing at the statue; the square is the hub and everything else radiates from it.
 
 ## Why it's worth the twenty minutes
 
-This isn't a headline attraction and it doesn't try to be. At a rated 4.6 with under 200 reviews, it draws far fewer visitors than Chorsu Bazaar or Independence Square nearby, which is part of the appeal.
+This isn't a headline attraction and it doesn't try to be. It draws far fewer visitors than Chorsu Bazaar or Independence Square nearby, which is part of the appeal.
 
 You get shade, benches, and a genuine slice of local life rather than a monument overrun with tour groups. Office workers cut through on lunch breaks. Elderly couples sit on the benches near the fountains. Nobody is selling you anything.
 
@@ -100,7 +86,7 @@ The square works best as a pause, not a destination. Combine it with a walk down
 
 ## Reading the statue and its plaques
 
-Take the time to walk the full circle around the statue base. Uzbek-language plaques describe Timur's role as founder of the Timurid Empire and patron of Samarkand's architecture, and the inscriptions carry a phrase often translated as "Strength is in justice," which has become something of a national motto since independence.
+Take the time to walk the full circle around the statue base. Plaques describe Timur's role as founder of the Timurid Empire and patron of Samarkand's architecture, and the inscriptions carry, in four languages, a phrase often translated as "Strength is in justice," which has become something of a national motto since independence.
 
 The horse and rider are cast in dark bronze, elevated on a stone plinth high enough that photos usually need some distance to fit the whole thing in frame. Morning light from the east works well if you're shooting the statue's east-facing side; by late afternoon the sun swings around and puts the west face into better light instead.
 
@@ -116,6 +102,6 @@ Early morning, before the day heats up, is when the square feels most like a nei
 
 ## Making it part of a longer walk
 
-Amir Temur Xiyoboni isn't going to fill an afternoon on its own, and it shouldn't have to. Treat it as a waypoint between Independence Square, a fifteen-minute walk west, and the Museum of Applied Arts further east.
+Amir Temur Xiyoboni isn't going to fill an afternoon on its own, and it shouldn't have to. Treat it as a stop on the way to Independence Square, a fifteen-minute walk west, or the Museum of Applied Arts to the southwest.
 
 Tashkent's central district rewards this kind of loose, on-foot wandering more than a tightly scheduled itinerary. The square gives you a shaded bench to regroup, check a map, and decide where to go next.

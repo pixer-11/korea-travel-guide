@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chivay-plaza-de-armas-de-chivay
-srcHash: '6aa31e5a33d7'
+srcHash: '2c1776de877d'
 title: 'Plaza de Armas de Chivay: guía de viaje (4.4★)'
 description: En la región de Arequipa (Perú), Chivay es el pueblo comercial que abre el cañón del Colca, y su Plaza de Armas, la plaza principal, puede recorrerse a cualquier hora. Con 4.4★ y 1,637 reseñas, aquí encontrará la opinión de los visitantes, el horario y varios consejos.
 quickAnswer: En la región peruana de Arequipa, a la entrada del cañón del Colca, se encuentra Chivay, un pueblo de mercado cuya plaza principal es la Plaza de Armas, abierta a cualquier hora. Bastan entre 30 y 60 minutos para visitar la iglesia y observar la vida cotidiana. Después puede seguir a pie hasta el mercado o hasta los baños termales de La Calera. La mayoría de los tours al Colca que salen de Arequipa paran aquí, así que habrá bastante gente cuando lleguen los buses.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay que dar propina por fotografiar a personas con traje tradicional?
     a: Sí. Pregunte primero, acuerde la propina antes de hacer la foto y lleve monedas sueltas.
   - q: ¿Qué más hay cerca de la plaza?
-    a: El mercado municipal está a poca distancia a pie, y los baños termales de La Calera, a pocos kilómetros del pueblo. Valle abajo, el siguiente pueblo es Yanque, y por carretera la Cruz del Cóndor queda a aproximadamente 1.5 horas.
+    a: El mercado municipal está a poca distancia a pie, y los baños termales de La Calera, a pocos kilómetros del pueblo. Valle abajo, el siguiente pueblo es Yanque, y por carretera la Cruz del Cóndor queda a aproximadamente una hora.
 ---
 
 ## Una plaza a 3,600 metros
@@ -48,6 +48,6 @@ Chivay es un pueblo pequeño, y todos los lugares siguientes quedan muy a mano d
 - **Mercado de Chivay:** a poca distancia a pie, en los puestos del mercado municipal se venden productos locales, queso, quinua y comida caliente.
 - **Baños termales de La Calera:** piscinas termales situadas a pocos kilómetros del pueblo, a las que se puede llegar a pie, en taxi o en minibús.
 - **Yanque:** el siguiente pueblo valle abajo, con su propia plaza e iglesia.
-- **Cruz del Cóndor:** el mirador de cóndores, a aproximadamente 1.5 horas más adelante por la carretera del cañón. Lo mejor es ir temprano por la mañana.
+- **Cruz del Cóndor:** el mirador de cóndores, a aproximadamente una hora más adelante por la carretera del cañón. Lo mejor es ir temprano por la mañana.
 
 Por carretera, Arequipa queda a unas tres o cuatro horas, tras cruzar un paso de altura. Los buses llegan al terminal de Chivay, que está a pocas cuadras de la plaza.

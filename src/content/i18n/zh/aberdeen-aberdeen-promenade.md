@@ -3,8 +3,8 @@ lang: zh
 slug: aberdeen-aberdeen-promenade
 srcHash: 'ae35369df765'
 title: 香港仔海滨公园(Aberdeen Promenade)旅行指南(4.0★)
-description: 香港仔海滨公园(Aberdeen Promenade)是香港岛南岸沿香港仔海旁道(Aberdeen Praya Road)延伸的林荫步道，适合花上一小时轻松观赏水上渔村和繁忙的港口往来船只。4.0★(2,770条评价)。游客怎么说、开放时间及实用贴士。
-quickAnswer: 香港仔海滨公园(Aberdeen Promenade)是香港岛南岸沿香港仔海旁道(Aberdeen Praya Road)延伸的林荫步道，适合花上一小时轻松观赏水上渔村和繁忙的港口往来船只。最宁静的时段是清晨暑气未起之时，或是舢舺归航的日落时刻。无需门票，也没有固定开放时间。这是一处开放式海滨公园，直接走过去看看水上的动静就好。
+description: 香港仔海滨公园(Aberdeen Promenade)是香港岛南岸沿香港仔海傍道(Aberdeen Praya Road)延伸的林荫步道，适合花上一小时轻松观赏水上渔村和繁忙的港口往来船只。4.0★(2,770条评价)。游客怎么说、开放时间及实用贴士。
+quickAnswer: 香港仔海滨公园(Aberdeen Promenade)是香港岛南岸沿香港仔海傍道(Aberdeen Praya Road)延伸的林荫步道，适合花上一小时轻松观赏水上渔村和繁忙的港口往来船只。最宁静的时段是清晨暑气未起之时，或是舢舺归航的日落时刻。无需门票，也没有固定开放时间。这是一处开放式海滨公园，直接走过去看看水上的动静就好。
 faq:
   - q: 在香港仔海滨公园应该花多长时间?
     a: 步道本身逛上一小时就足够;如果搭乘舢舺或继续前往鸭脷洲(Ap Lei Chau)或海洋公园，可以多留些时间。

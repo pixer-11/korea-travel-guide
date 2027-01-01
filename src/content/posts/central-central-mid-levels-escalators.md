@@ -1,6 +1,6 @@
 ---
 title: 'Central-Mid-Levels Escalators: Travel Guide (4.1★)'
-description: The Central-Mid-Levels Escalators are the world's longest outdoor covered escalator system — 800 metres of linked escalators and moving walkways climbing from Central up through Soho into the Mid-Levels. 4.1★ (10,737 reviews). What visitors say, hours, and tips.
+description: The Central-Mid-Levels Escalators are one of the world's longest outdoor covered escalator systems — 800 metres of linked escalators and moving walkways climbing from Central up through Soho into the Mid-Levels. 4.1★ (10,737 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: hidden-gem
@@ -68,38 +68,21 @@ place:
 tags:
   - central
   - hidden gem
-quickAnswer: >-
-  The Central-Mid-Levels Escalators are the world's longest outdoor covered
-  escalator system — 800 metres of linked escalators and moving walkways
-  climbing from Central up through Soho into the Mid-Levels. They run downhill
-  6–10am and uphill 10:20am–midnight, are free to ride, and take about 20
-  minutes end to end. Weekends from 10am–8pm draw the heaviest crowds, so an
-  early morning or late evening ride is calmer.
+quickAnswer: The Central-Mid-Levels Escalators are one of the world's longest outdoor covered escalator systems — 800 metres of linked escalators and moving walkways climbing from Central up through Soho into the Mid-Levels. They run downhill 6–10am and uphill 10am–midnight, are free to ride, and take about 20 minutes end to end. Weekends from 10am–8pm draw the heaviest crowds, so an early morning or late evening ride is calmer.
 faq:
   - q: How much does it cost to ride the escalators?
-    a: >-
-      It's free. There's no ticket or gate — you simply step on at any landing
-      along the route.
+    a: It's free. There's no ticket or gate — you simply step on at any landing along the route.
   - q: What direction do the escalators run?
-    a: >-
-      Downhill from about 6–10am for the morning commute, then uphill from
-      roughly 10:20am until midnight.
+    a: Downhill from about 6–10am for the morning commute, then uphill from 10am until midnight.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calmest from around 7am to 8am and 9pm to 11pm, weekends from
-      7am to 9am and 10pm to 11pm; avoid weekends between 10am and 8pm, when
-      crowds peak at entrances and photo spots.
+    a: Weekdays are calmest from around 7am to 8am and 9pm to 11pm, weekends from 7am to 9am and 10pm to 11pm; avoid weekends between 10am and 8pm, when crowds peak at entrances and photo spots.
   - q: How long does the full ride take?
-    a: >-
-      About 20 minutes end to end without stopping, but plan an hour or two if
-      you want to explore Soho, Man Mo Temple, or Central Market along the way.
+    a: About 20 minutes end to end without stopping, but plan an hour or two if you want to explore Soho, Man Mo Temple, or Central Market along the way.
   - q: What's nearby worth stopping for?
-    a: >-
-      Central Market at the base, Lan Kwai Fong and Soho's bar streets midway,
-      and Man Mo Temple a short walk off Hollywood Road.
+    a: Central Market at the base, Lan Kwai Fong and Soho's bar streets midway, and Man Mo Temple a short walk off Hollywood Road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -111,9 +94,9 @@ It's touristy now, no question, but it's still commuters in suits checking phone
 
 ## Getting there
 
-For an uphill ride from 10:20am, start at the Central end near Jubilee Street and the Central Market building. For a downhill ride before 10am, start at Conduit Road in the Mid-Levels. The nearest MTR stop is Central Station, with exits leading toward Queen's Road Central and Des Voeux Road.
+For an uphill ride from 10am, start at the Central end near Jubilee Street and the Central Market building. For a downhill ride before 10am, start at Conduit Road in the Mid-Levels. The nearest MTR stop is Central Station, with exits leading toward Queen's Road Central and Des Voeux Road.
 
-From there you walk a short block uphill to the first escalator entrance. The system threads through Soho via Cochrane Street and Hollywood Road, then passes Robinson Road before finishing at Conduit Road in the Mid-Levels.
+From there you walk a short block uphill to the first escalator entrance. The system climbs through Soho along Cochrane Street and Shelley Street, crossing Hollywood Road, then passes Robinson Road before finishing at Conduit Road in the Mid-Levels.
 
 Signage is minimal, so just follow the covered walkway and let the moving stairs pull you upwards.
 
@@ -121,7 +104,7 @@ Signage is minimal, so just follow the covered walkway and let the moving stairs
 
 The ride is really a moving cross-section of Hong Kong Island's social layers, and it's worth pausing at a few points rather than riding straight through.
 
-- **Central Market**, restored Art Deco building at the base, worth a wander before or after
+- **Central Market**, restored Bauhaus building at the base, worth a wander before or after
 - **Lan Kwai Fong** and **Soho**, bars, restaurants and street art crossing Hollywood Road
 - **Man Mo Temple**, a short detour off Hollywood Road, incense coils hanging from the ceiling
 - **Mid-Levels residential blocks**, the quieter, leafier top section where the crowds thin out

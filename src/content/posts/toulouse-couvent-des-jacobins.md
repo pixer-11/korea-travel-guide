@@ -73,21 +73,21 @@ faq:
   - q: When is it least crowded?
     a: Weekends stay busy the entire 10am–6pm opening window. Aim for Tuesday, Wednesday or Friday, ideally right at the 10am opening, to avoid tour groups.
   - q: What's the must-see detail inside?
-    a: The palmier vault spans the last of the seven columns in the nave, where 22 stone ribs fan out to form what is considered the widest vault span in medieval architecture.
+    a: The palmier, the last of the seven columns, is where 22 stone ribs fan out to hold up the vault over the choir.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Palm-tree vaults, not palm trees
 
-The nave is the reason people come. A single row of seven slim columns runs down the middle of the church, each one fanning out at the top into 22 stone ribs, like an avenue of palm trees carved in rock. The last column, called the palmier, supports the widest surviving vault span in medieval architecture. Light comes through tall stained-glass windows in reds and blues, original to the 13th and 14th centuries when the Dominican order built this as their mother church.
+The nave is the reason people come. A single row of seven slim columns runs down the middle of the church, the first six each fanning out at the top into stone ribs, like an avenue of palm trees carved in rock. The last column, called the palmier, carries the 22 ribs of the vault over the choir. Light comes through tall stained-glass windows in reds and blues. These are modern work; only the two rose windows at the back are certainly medieval.
 
 Thomas Aquinas is buried here, in a chest tomb beneath the altar, moved to Toulouse in 1369. The Dominicans founded their order in this city in 1215, and this convent became their intellectual base; Aquinas taught and wrote for the order before his death in 1274. That relic is why art historians and pilgrims both show up.
 
 ## The cloister and garden
 
-Step out the side door into a covered cloister walk, arcaded on all four sides around a rectangular garden. It's quieter than the nave, planted with clipped box hedges and a few trees, and gives you the best angle to photograph the octagonal bell tower from below. A side chapel, the Chapelle Saint-Antonin, has 14th-century frescoes on its ceiling depicting the Apocalypse, easy to miss if you don't look up.
+Step out the side door into a covered cloister walk, arcaded on all four sides around a rectangular garden. It's quieter than the nave, planted with clipped box hedges and a few trees, and gives you the best angle to photograph the octagonal bell tower from below. The Chapelle Saint-Antonin, a separate chapel between the refectory and the chapter house, has 14th-century frescoes on its ceiling depicting the Apocalypse, easy to miss if you don't look up.
 
 ## Hours, tickets, getting there
 

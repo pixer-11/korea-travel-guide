@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: yokohama-manchinro
-srcHash: '70ac2c45bb7a'
+srcHash: '91f7577bf8a9'
 title: 'Manchinro: dónde comer en Yokohama'
 description: Manchinro es el restaurante insignia del barrio chino de Yokohama (Chinatown), donde se sirve una refinada cocina cantonesa en un comedor decorado con esmero, sobre la calle principal de Yamashita-cho.
-quickAnswer: Manchinro es el restaurante insignia del barrio chino de Yokohama (Chinatown), donde se sirve una refinada cocina cantonesa en un comedor decorado con esmero, sobre la calle principal de Yamashita-cho. Los precios son de rango medio-alto, así que conviene ir dispuesto a disfrutar de una comida completa de varios tiempos —un almuerzo de dim sum o una cena estilo banquete— y no de un bocado rápido; además, es mejor reservar con antelación o llegar justo a la apertura para evitar esperas. La estación más cercana es Ishikawacho (línea JR Negishi), a unos 7-8 minutos a pie del corazón de Chinatown.
+quickAnswer: Manchinro es el restaurante insignia del barrio chino de Yokohama (Chinatown), donde se sirve una refinada cocina cantonesa en un comedor decorado con esmero, sobre la calle principal de Yamashita-cho. Los precios son de rango medio-alto, así que conviene ir dispuesto a disfrutar de una comida completa de varios tiempos —un almuerzo de dim sum o una cena estilo banquete— y no de un bocado rápido; además, es mejor reservar con antelación o llegar justo a la apertura para evitar esperas. Está a unos 5 minutos a pie de la estación de Ishikawacho (línea JR Negishi) o de la de Motomachi-Chukagai (línea Minatomirai).
 faq:
   - q: ¿Cómo se llega a Manchinro?
-    a: Hay que tomar la línea JR Negishi hasta la estación de Ishikawacho, salir por la salida de Chinatown y caminar hacia el norte unos 7-8 minutos hasta el barrio; el restaurante está en la calle principal, cerca de las puertas Zenrinmon y Chojumon.
+    a: Hay que tomar la línea JR Negishi hasta la estación de Ishikawacho, salir por la salida de Chinatown y caminar unos 5 minutos hasta el barrio; el restaurante está en la calle principal, cerca de la puerta Zenrinmon.
   - q: ¿Cuánto cuesta comer allí?
     a: 'Los precios son de rango medio-alto para Chinatown: hay que esperar pagar bastante más que en los puestos informales de fideos o bollos cercanos, sobre todo si se piden especialidades como abulón, sopa de aleta de tiburón o pato pekinés. Conviene confirmar los precios actuales del menú antes de ir, ya que pueden cambiar.'
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
@@ -40,13 +40,13 @@ Si se va en pareja, igualmente se percibe la escala del salón; conviene llegar 
 
 ## Cómo llegar
 
-Manchinro se encuentra en 153 Yamashitacho, en pleno corazón activo de Chinatown, a pocos minutos a pie de las puertas Zenrinmon y Chojumon. La estación de tren más cercana es Ishikawacho, en la línea JR Negishi: hay que tomar la salida de Chinatown y caminar unos 7-8 minutos hacia el norte para adentrarse en el barrio. Por el paseo marítimo son unos 15-20 minutos a pie desde los Almacenes de Ladrillo Rojo, o unos 30 desde Minato Mirai, pasando por el parque Yamashita, un recorrido que combina bien con la comida en Chinatown como paseo previo o posterior junto a la bahía.
+Manchinro se encuentra en 153 Yamashitacho, en pleno corazón activo de Chinatown, a pocos minutos a pie de la puerta Zenrinmon. La estación de Ishikawacho (línea JR Negishi, salida norte) y la de Motomachi-Chukagai (línea Minatomirai, salida 2) están cada una a unos 5 minutos a pie. Por el paseo marítimo son unos 15-20 minutos a pie desde los Almacenes de Ladrillo Rojo, o unos 30 desde Minato Mirai, pasando por el parque Yamashita, un recorrido que combina bien con la comida en Chinatown como paseo previo o posterior junto a la bahía.
 
 ## Cuándo ir
 
 Chinatown en sí registra su mayor afluencia los fines de semana y a la hora del almuerzo, cuando los grupos turísticos y los visitantes de un día llegados desde Tokio inundan las calles principales, y Manchinro, al ser uno de los nombres más reconocidos del barrio, se llena en consecuencia. Para disfrutar de una comida más tranquila, conviene ir a almorzar temprano de martes a viernes. Llegar justo cuando abre el restaurante es la mejor manera de conseguir mesa sin esperar y disfrutar de un poco de tranquilidad en un salón que se vuelve ruidoso en cuanto se llena. Manchinro cierra los lunes, salvo cuando son festivos, en cuyo caso abre de 11:00 a 22:00.
 
-El almuerzo de dim sum es, en general, una comida más ligera y rápida que los banquetes de la cena, por lo que resulta la mejor opción si el tiempo apremia. Entre semana, los menús de varios tiempos del almuerzo se pueden pedir hasta las 14:00. Los menús de la cena se deben pedir a más tardar a las 20:30 y los platos a la carta, hasta las 21:00 entre semana o las 21:30 los fines de semana y días festivos.
+El almuerzo de dim sum es, en general, una comida más ligera y rápida que los banquetes de la cena, por lo que resulta la mejor opción si el tiempo apremia. Entre semana, los menús de varios tiempos del almuerzo se pueden pedir hasta las 14:00. Los menús de la cena se deben pedir a más tardar a las 20:30 y los platos a la carta, hasta las 21:00.
 
 ## Cómo visitarlo como un local
 

@@ -43,7 +43,7 @@ faq:
   - q: Do I need to tip for photos with people in traditional dress?
     a: Yes. Ask first, agree on it before you shoot, and carry small change.
   - q: What else is near the plaza?
-    a: The municipal market is a short walk away and La Calera hot springs are a few kilometres out of town. Yanque is the next village down the valley, and Cruz del Cóndor is about 1.5 hours away by road.
+    a: The municipal market is a short walk away and La Calera hot springs are a few kilometres out of town. Yanque is the next village down the valley, and Cruz del Cóndor is about an hour away by road.
 aiGenerated: true
 draft: false
 heroImage:
@@ -54,7 +54,7 @@ heroImage:
   focus:
     x: 45
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A square at 3,600 metres
@@ -87,6 +87,6 @@ Chivay is small, and everything below is within easy reach of the plaza:
 - **Mercado de Chivay:** the municipal market, a short walk away, sells local produce, cheese, quinoa and hot food at its stalls.
 - **La Calera hot springs:** thermal pools a few kilometres out of town. You can walk, take a taxi or go by minibus.
 - **Yanque:** the next village down the valley, with its own plaza and church.
-- **Cruz del Cóndor:** the condor viewpoint, roughly 1.5 hours further along the canyon road. Go early in the morning.
+- **Cruz del Cóndor:** the condor viewpoint, roughly an hour further along the canyon road. Go early in the morning.
 
 Arequipa is roughly three to four hours away by road, over a high pass. Buses use Chivay's terminal, a few blocks from the plaza.

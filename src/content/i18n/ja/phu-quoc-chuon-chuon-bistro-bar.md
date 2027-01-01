@@ -1,10 +1,10 @@
 ---
 lang: ja
 slug: phu-quoc-chuon-chuon-bistro-bar
-srcHash: '312919fd5295'
+srcHash: 'c1caaa5cebf1'
 title: Chuồn Chuồn Bistro & Bar:フーコック島旅行ガイド
-description: Chuồn Chuồn Bistro & Barは、フーコックタウンのチャンフンダオ通り(Tran Hung Dao Street)にある、緑に囲まれたおしゃれなレストラン兼ラウンジ。ランタンが灯る屋外席が魅力です。
-quickAnswer: Chuồn Chuồn Bistro & Barは、フーコックタウンのチャンフンダオ通り(Tran Hung Dao Street)にある、緑に囲まれたおしゃれなレストラン兼ラウンジです。ランタンが灯る屋外席、ベトナム風フュージョン料理、カクテルで知られています。サオマイの丘(Sao Mai Hill)でゆったり夕食を楽しむのにぴったりです。夕暮れ時か18時以降に訪れると雰囲気を存分に楽しめますが、週末はすぐに満席になるため予約するか早めに行くのがおすすめです。
+description: Chuồn Chuồn Bistro & Barは、フーコックタウンのチャンフンダオ通り(Tran Hung Dao Street)69番地の丘の上にあるビストロ兼スカイバー。ズオンドン(Duong Dong)を望む夕日の眺め、ベトナム風フュージョン料理、カクテルで知られています。
+quickAnswer: Chuồn Chuồn Bistro & Barは、フーコックタウンのチャンフンダオ通り(Tran Hung Dao Street)69番地の丘の上にあるビストロ兼スカイバーです。ズオンドン(Duong Dong)を望む夕日の眺め、ベトナム風フュージョン料理、カクテルで知られています。ゆったり夕食を楽しむのにぴったりです。夕暮れ時か18時以降に訪れると雰囲気を存分に楽しめますが、週末はすぐに満席になるため予約するか早めに行くのがおすすめです。
 faq:
   - q: Chuồn Chuồn Bistro & Barへは空港からどう行けばいいですか？
     a: フーコック国際空港(PQC)からGrab、タクシー、レンタルバイクで約10〜15分です。フーコックタウンのチャンフンダオ通り(Tran Hung Dao Street)沿いにあります。

@@ -59,6 +59,16 @@ test('맞는 문장과 비교하는 말은 걸지 않는다', () => {
   assert.equal(says('Mornings from Tuesday to Friday are calmest.', { weekdayQuiet: [9], weekendBusy: [9, 10, 11] }), false);
   assert.equal(says("Arrive by about 2pm so the 4pm close doesn't rush you.", { weekendQuiet: [13, 14, 15] }), false);
   assert.equal(says('The hall is lovely in the evening light.', { weekdayBusy: [19, 20, 21] }), false); // 붐빈다는 말이 없다
+  // 2027-01-01 에 헛걸려 예측이 묶였던 두 문장(마드리드 마요르 광장 · 이스탄불 그랜드 바자르)
+  assert.equal(says("The single biggest mistake visitors make is arriving at 1 or 2pm expecting a quiet look at the architecture; that's peak tour-bus hour.", { weekdayBusy: [13, 14, 15], weekendBusy: [11, 12, 13, 14] }), false);
+  const bazaar = { weekdayQuiet: [9], weekdayBusy: [11, 12, 13, 14, 15, 16, 17], weekendQuiet: [9], weekendBusy: [11, 12, 13, 14, 15, 16, 17] };
+  assert.equal(says('Go right at opening on a weekday for the calmest wander before tour groups arrive mid-morning.', bazaar), false);
+  // 그래도 진짜 어긋남은 잡는다
+  assert.ok(says('Mid-morning is the calmest time, before tour groups arrive.', bazaar));
+  assert.ok(says('It is quiet at 1 or 2pm.', bazaar));
+  assert.ok(says('Outside that festival, expect a calm, unhurried visit even at midday.', bazaar));
+  assert.ok(says('Come before 1pm for a quiet look.', bazaar));
+  assert.equal(says('On weekends, arrive at 8am before crowds build and peak between 11am and 4pm.', { weekendQuiet: [8, 9], weekendBusy: [11, 12, 13, 14, 15] }), false);
   assert.deepEqual(crowdConflicts('', weekend), []);
   assert.deepEqual(crowdConflicts('Mornings are calmest.', null), []);
 });

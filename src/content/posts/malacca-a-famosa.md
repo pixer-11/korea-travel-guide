@@ -54,12 +54,12 @@ faq:
     a: St Paul's Church sits directly on the hill behind the gate, and the Stadthuys, Christ Church, and Jonker Street are all within a 10-minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
-What's left of A Famosa is modest (a single stone gate, weathered and pitted, propped up with buttresses and shaded by rain trees), but it's the last visible fragment of one of Southeast Asia's most fought-over fortresses. The Portuguese built the original fort in 1511 after conquering the Malacca Sultanate, the Dutch took it in 1641, and the British nearly demolished the whole thing in the early 1800s; only intervention from Stamford Raffles saved this gatehouse, Porta de Santiago, from total destruction.
+What's left of A Famosa is modest (a single stone gate, weathered and pitted, propped up with buttresses and shaded by rain trees), but it's the best-known surviving piece of one of Southeast Asia's most fought-over fortresses. The Portuguese built the original fort in 1511 after conquering the Malacca Sultanate, the Dutch took it in 1641, and the British nearly demolished the whole thing in the early 1800s; only intervention from Stamford Raffles saved this gatehouse, Porta de Santiago, from total destruction.
 
 Standing in front of it, you're looking at five centuries of colonial history compressed into one crumbling archway, with laterite blocks and coral stone still visible where later repairs patched the original structure.
 

@@ -78,27 +78,18 @@ quickAnswer: >-
   show.
 faq:
   - q: What are KLCC Park's opening hours?
-    a: 'It''s open every day from 6:00 AM to 10:00 PM.'
+    a: It's open every day from 6:00 AM to 10:00 PM.
   - q: When is the quietest time to visit KLCC Park?
-    a: >-
-      Weekdays it's calmest from 7am–10am, and on weekends even earlier, from
-      7am–9am. Avoid weekend evenings from 5pm–10pm, when fountain-show crowds
-      peak.
+    a: Weekdays it's calmest from 7am–10am, and on weekends even earlier, from 7am–9am. Avoid weekend evenings from 5pm–10pm, when fountain-show crowds peak.
   - q: How do I get to KLCC Park by public transport?
-    a: >-
-      Take the Kelana Jaya Line LRT to KLCC station — it exits almost directly
-      into the park near Suria KLCC mall.
+    a: Take the Kelana Jaya Line LRT to KLCC station, under Avenue K on Jalan Ampang. Follow the pedestrian subway to Suria KLCC and walk through to the park.
   - q: How long should I spend at KLCC Park?
-    a: >-
-      Most visitors spend 45 minutes to two hours, depending on whether you stay
-      for a Lake Symphony fountain show.
+    a: Most visitors spend 45 minutes to two hours, depending on whether you stay for a Lake Symphony fountain show.
   - q: Is KLCC Park free to enter?
-    a: >-
-      Yes, there's no admission fee or ticket needed. It's open public parkland
-      at the base of the Petronas Twin Towers.
+    a: Yes, there's no admission fee or ticket needed. It's open public parkland at the base of the Petronas Twin Towers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-29'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -123,9 +114,9 @@ Most people spend somewhere between 45 minutes and two hours here, depending on 
 
 ## Getting there
 
-The park sits directly beneath the Petronas Twin Towers in KLCC, Kuala Lumpur's central business and shopping district. The closest station is KLCC LRT (Kelana Jaya Line), which lets out almost at the park's edge. Follow signs through the underground concourse toward Suria KLCC.
+The park sits directly beneath the Petronas Twin Towers in KLCC, Kuala Lumpur's central business and shopping district. The closest station is KLCC LRT (Kelana Jaya Line), which is in the basement of Avenue K on Jalan Ampang. Follow signs through the underground concourse toward Suria KLCC.
 
-If you're coming from Bukit Bintang or the Golden Triangle, it's a 15–20 minute walk, or a short ride on the GoKL Green Line bus, which stops in front of Suria KLCC. Grab or taxi drop-off points are along Jalan Ampang, a short walk from the park's northern entrance.
+If you're coming from Bukit Bintang or the Golden Triangle, it's a 15–20 minute walk, or a short ride on the GOKL 01 bus (the former Green Line), which stops in front of Suria KLCC. Grab or taxi drop-off points are along Jalan Ampang, a short walk from the park's northern entrance.
 
 ## When to go
 

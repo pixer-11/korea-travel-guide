@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-central-market
-srcHash: '39c3aa16a7ec'
+srcHash: '4729a4bd4276'
 title: 'Mercado Central: Guía de Viaje de Phnom Penh (4,4★)'
 description: 'El Mercado Central (Phsar Thmei) se encuentra en el centro de Phnom Penh, en la calle 51, a cinco minutos a pie del centro comercial Sorya, y su momento más tranquilo es entre las 7 y las 9 de la mañana, cualquier día de la semana. 4,4★ (911 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Central (Phsar Thmei) se encuentra en el centro de Phnom Penh, en la calle 51, a cinco minutos a pie del centro comercial Sorya, y su momento más tranquilo es entre las 7 y las 9 de la mañana, cualquier día de la semana. Los fines de semana la afluencia crece rápido entre las 10 de la mañana y las 4 de la tarde, así que si quiere ver la cúpula art déco y los puestos de joyería sin codearse con la multitud, conviene llegar apenas abre. El mercado abre todos los días de 7am a 5pm, y los habitantes locales todavía lo llaman Phsar Thmei, el "Mercado Nuevo".
@@ -22,7 +22,7 @@ La cúpula es lo primero que da sentido a todo el edificio. Pintada de amarillo 
 
 ## Phsar Thmei, no solo "Mercado Central"
 
-Los camboyanos lo llaman Phsar Thmei, que significa Mercado Nuevo, porque reemplazó a un mercado más antiguo levantado sobre una zona pantanosa en el mismo lugar hace casi un siglo. Su dirección oficial es la calle 51, pero basta con pedirle a cualquier conductor de tuk-tuk que lo lleve al "Mercado Central" para que lo reconozca igual de bien por su nombre en jemer. El edificio, restaurado en la década de 2000 con financiamiento francés para el desarrollo, conserva su pintura amarilla original y su planta en forma de cruz.
+Los camboyanos lo llaman Phsar Thmei, que significa Mercado Nuevo, y se construyó hace casi un siglo sobre un terreno pantanoso drenado. Su dirección oficial es la calle 51, pero basta con pedirle a cualquier conductor de tuk-tuk que lo lleve al "Mercado Central" para que lo reconozca igual de bien por su nombre en jemer. El edificio, restaurado en la década de 2000 con financiamiento francés para el desarrollo, conserva su pintura amarilla original y su planta en forma de cruz.
 
 Bajo la cúpula se ubican los comerciantes de oro y plata, filas de pequeños mostradores de vidrio donde decenas de vendedores ofrecen joyería uno junto a otro. Es la sección más cara y concentrada, pero también la más ordenada: los precios se anotan con tiza o se susurran, y el regateo aquí es más suave que en los pasillos de ropa. Los cuatro brazos que se extienden hacia afuera albergan todo lo demás.
 

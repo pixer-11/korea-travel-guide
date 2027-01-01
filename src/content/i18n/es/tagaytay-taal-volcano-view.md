@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tagaytay-taal-volcano-view
-srcHash: '7652fb027c9d'
+srcHash: '227cc3442657'
 title: 'Taal Volcano View: guía de viaje de Tagaytay (4.7★)'
 description: 'En Kaybagal South, junto a la carretera Tagaytay-Nasugbu, el mirador Taal Volcano View ofrece una vista despejada del volcán Taal y de su lago de cráter, lejos de las multitudes que abarrotan los miradores principales de la cresta. 4.7★ (121 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Kaybagal South, a un lado de la carretera Tagaytay-Nasugbu (Tagaytay-Nasugbu Highway), se encuentra Taal Volcano View, un mirador con vistas despejadas del volcán Taal y de su lago de cráter, sin el gentío de los miradores principales de la cresta. Tiene una puntuación de 4.7. Más que un destino en sí mismo, conviene plantearlo como una parada de 20–30 minutos. Le recomendamos ir a primera hora de la mañana, cuando el cielo aún está despejado y las nubes todavía no han cubierto la caldera.
@@ -28,9 +28,9 @@ A cambio, el viajero disfruta de una vista limpia del cono del volcán al otro l
 
 El mirador está en Kaybagal South, junto a la carretera Tagaytay-Nasugbu (Tagaytay-Nasugbu Highway). La mayoría de los jeepneys y autobuses que cubren la ruta entre Tagaytay y Nasugbu pasan justo por delante.
 
-Desde Manila, el trayecto en coche dura unas dos horas por la autopista South Luzon Expressway, tomando la salida hacia la ciudad de Tagaytay. Basta con introducir la dirección en Google Maps: la ubicación marca exactamente el mirador, así que no tendrá que buscar ningún desvío sin señalizar.
+Desde Manila, el trayecto en coche dura unas dos horas por la autopista South Luzon Expressway y la carretera Santa Rosa–Tagaytay. Basta con introducir la dirección en Google Maps: la ubicación marca exactamente el mirador, así que no tendrá que buscar ningún desvío sin señalizar.
 
-- En coche: por la SLEX hasta la salida de Tagaytay y, desde allí, por la carretera en dirección a Nasugbu
+- En coche: por la SLEX hasta la salida de Santa Rosa, subida por la carretera Santa Rosa–Tagaytay y, después, por la carretera principal en dirección a Nasugbu
 - En transporte público: jeepney o furgoneta desde el centro de Tagaytay con destino a Nasugbu
 - Aparcamiento: espacio improvisado en el arcén; si llega temprano, le resultará más fácil estacionar
 
@@ -65,7 +65,7 @@ El error más habitual es pasar de largo porque este mirador no aparece en los i
 
 Tagaytay se disfruta más sin prisas que con una sola parada. Le sugerimos combinar este mirador con:
 
-- People's Park in the Sky, a pocos minutos en coche siguiendo la carretera
+- People's Park in the Sky, en el monte Sungay, a un trayecto en coche hacia el este
 - Sky Ranch Tagaytay, para subir a una o dos atracciones con vistas
 - Las cafeterías locales que sirven kapeng barako, el café intenso característico de la región
 

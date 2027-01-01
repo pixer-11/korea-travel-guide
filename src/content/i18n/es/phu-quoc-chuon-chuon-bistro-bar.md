@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: phu-quoc-chuon-chuon-bistro-bar
-srcHash: '312919fd5295'
+srcHash: 'c1caaa5cebf1'
 title: 'Chuồn Chuồn Bistro & Bar: Guía de viaje de Phu Quoc'
-description: Chuồn Chuồn Bistro & Bar es un elegante restaurante-lounge con jardín en la calle Tran Hung Dao, en Phu Quoc Town, conocido por su terraza al aire libre iluminada con farolillos, sus platos de fusión vietnamita y sus cócteles.
-quickAnswer: Chuồn Chuồn Bistro & Bar es un elegante restaurante-lounge con jardín en la calle Tran Hung Dao, en Phu Quoc Town, conocido por su terraza al aire libre iluminada con farolillos, sus platos de fusión vietnamita y sus cócteles. Es una buena opción para cenar con calma en la colina de Sao Mai. Conviene ir al atardecer o después de las 6pm para disfrutar del mejor ambiente, y reservar con antelación o llegar temprano los fines de semana, ya que se llena rápido.
+description: Chuồn Chuồn Bistro & Bar es un bistró y sky bar en lo alto de una colina, en el número 69 de la calle Tran Hung Dao, en Phu Quoc Town, conocido por sus vistas del atardecer sobre Duong Dong, sus platos de fusión vietnamita y sus cócteles.
+quickAnswer: Chuồn Chuồn Bistro & Bar es un bistró y sky bar en lo alto de una colina, en el número 69 de la calle Tran Hung Dao, en Phu Quoc Town, conocido por sus vistas del atardecer sobre Duong Dong, sus platos de fusión vietnamita y sus cócteles. Es una buena opción para cenar con calma. Conviene ir al atardecer o después de las 6pm para disfrutar del mejor ambiente, y reservar con antelación o llegar temprano los fines de semana, ya que se llena rápido.
 faq:
   - q: ¿Cómo llego a Chuồn Chuồn Bistro & Bar desde el aeropuerto?
     a: Está a unos 10–15 minutos en auto desde el Aeropuerto Internacional de Phu Quoc (PQC) en Grab, taxi o scooter alquilado, ubicado sobre la calle Tran Hung Dao, en Phu Quoc Town.

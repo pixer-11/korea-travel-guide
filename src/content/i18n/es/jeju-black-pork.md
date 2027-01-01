@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jeju-black-pork
-srcHash: '828c72a2728f'
+srcHash: '495f360dffd5'
 title: Cerdo negro en Jeju
 description: El cerdo negro de Jeju (heuk-dwaeji) se disfruta mejor a la parrilla, cortado grueso y asado en la mesa, en las calles del "cerdo negro" de la ciudad de Jeju (cerca de la rotonda de Jungang y Gwandeokjeong) o en las zonas de Jungmun y Seogwi-dong, en Seogwipo.
-quickAnswer: El cerdo negro de Jeju (heuk-dwaeji) se disfruta mejor a la parrilla, cortado grueso y asado en la mesa, en las calles del "cerdo negro" de la ciudad de Jeju (cerca de la rotonda de Jungang y Gwandeokjeong) o en las zonas de Jungmun y Seogwi-dong, en Seogwipo. Conviene buscar restaurantes que especifiquen "Jeju heuk-dwaeji" (y no simplemente "dwaeji-gogi") y que muestren un sello de certificación o una foto del cerdo negro, ya que el auténtico cerdo negro de Jeju es un producto protegido y más caro, distinto del cerdo común. Hay que contar con un precio algo elevado por la carne asada y los acompañamientos, y lo ideal es ir a cenar, cuando las parrillas están en pleno uso.
+quickAnswer: El cerdo negro de Jeju (heuk-dwaeji) se disfruta mejor a la parrilla, cortado grueso y asado en la mesa, en las calles del "cerdo negro" de la ciudad de Jeju (cerca de la rotonda de Jungang y Gwandeokjeong) o en las zonas de Jungmun y Seogwi-dong, en Seogwipo. Conviene buscar restaurantes que especifiquen "Jeju heuk-dwaeji" (y no simplemente "dwaeji-gogi") y que muestren un sello de certificación o una foto del cerdo negro, ya que el auténtico cerdo negro de Jeju es un producto más caro, distinto del cerdo común. Hay que contar con un precio algo elevado por la carne asada y los acompañamientos, y lo ideal es ir a cenar, cuando las parrillas están en pleno uso.
 faq:
   - q: ¿Cómo se llega a la calle de restaurantes de cerdo negro de Jeju?
     a: El principal grupo de restaurantes, cerca de la rotonda de Jungang y Gwandeokjeong en la ciudad de Jeju, queda a unos 10-15 minutos en taxi desde el Aeropuerto Internacional de Jeju. Si te alojas en Seogwipo o cerca de Jungmun, conviene buscar casas de parrilla en Seogwi-dong en lugar de cruzar la isla.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué el cerdo negro de Jeju es diferente
 
-El cerdo negro nativo de Jeju (heuk-dwaeji) es una raza autóctona criada en la isla desde hace siglos, apreciada por su carne más firme, su piel más gruesa y una capa de grasa que se derrite lentamente en la parrilla en lugar de volverse grasosa. Los habitantes de la isla lo distinguen claramente del cerdo rosado común, y los menús que ofrecen el producto auténtico suelen indicarlo de forma explícita: "제주 흑돼지" (Jeju heuk-dwaeji), en lugar del genérico "돼지고기" (dwaeji-gogi).
+El cerdo negro nativo de Jeju (heuk-dwaeji) es una raza autóctona criada en la isla desde hace siglos, apreciada por su carne más firme, su piel más gruesa y una capa de grasa que se derrite lentamente en la parrilla en lugar de volverse grasosa. Los habitantes de la isla lo distinguen claramente del cerdo rosado común, y los menús que lo sirven suelen indicarlo de forma explícita: "제주 흑돼지" (Jeju heuk-dwaeji), en lugar del genérico "돼지고기" (dwaeji-gogi). Eso sí, conviene tener presente que la mayor parte del cerdo negro que se sirve en los restaurantes de Jeju procede de cerdos cruzados, no de la raza autóctona pura.
 
 Como criar cerdo negro certificado resulta más costoso, es normal encontrar precios notablemente más altos que en una barbacoa coreana convencional; esto no debe interpretarse como un engaño.
 

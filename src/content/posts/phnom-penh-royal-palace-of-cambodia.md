@@ -61,7 +61,7 @@ faq:
     a: The National Museum of Cambodia is a few minutes' walk north, and Sisowath Quay's riverside promenade and Wat Ounalom pagoda are both within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -103,4 +103,4 @@ This is one of Phnom Penh's most-visited landmarks, so timing matters. Tour grou
 
 ## Nearby to pair with your visit
 
-Combine the palace with a short riverside walk. Sisowath Quay has cafes and sunset views over the Tonle Sap, and the National Museum of Cambodia, a terracotta-red building just north, holds the country's finest collection of Khmer sculpture. Wat Ounalom, one of Phnom Penh's oldest pagodas, is also within easy walking distance if you have another half hour to spare.
+Combine the palace with a short riverside walk. Sisowath Quay has cafes and views over the Tonle Sap, and the National Museum of Cambodia, a terracotta-red building just north, holds the country's finest collection of Khmer sculpture. Wat Ounalom, one of Phnom Penh's oldest pagodas, is also within easy walking distance if you have another half hour to spare.

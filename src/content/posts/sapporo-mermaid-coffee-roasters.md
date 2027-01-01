@@ -69,18 +69,12 @@ place:
 tags:
   - sapporo
   - trendy cafe
-quickAnswer: >-
-  Mermaid Coffee Roasters is a small-batch specialty roaster and cafe in
-  Sapporo's Susukino/Minami 3 district, a few minutes' walk from Susukino
-  Station on the Namboku Line. Go for a slow pour-over or espresso in a
-  minimalist, plant-filled space, and expect a short wait given its cult
-  following (4.8 stars, 1,500+ reviews). Budget 30–45 minutes, and go on a
-  weekday morning to avoid the busiest afternoon crowds.
+quickAnswer: Mermaid Coffee Roasters is a small-batch specialty roaster and cafe in Sapporo's Susukino/Minami 3 district, a few minutes' walk from Susukino Station on the Namboku Line. Go for a slow pour-over or espresso, and expect a short wait given its cult following (4.8 stars, 1,500+ reviews). Budget 30–45 minutes, and go on a weekday morning to avoid the busiest afternoon crowds.
 faq:
   - q: What's the nearest station to Mermaid Coffee Roasters?
-    a: Susukino Station on the Namboku Line is closest, roughly a short walk south into the Minami 3-jo Nishi grid. Odori Station is a slightly longer walk (10–12 minutes) if you're coming from Odori Park.
+    a: From Susukino Station on the Namboku Line, it is a short walk north-east into the Minami 3-jo Nishi grid. Odori Station is a slightly longer walk (10–12 minutes) if you're coming from Odori Park.
   - q: How long should I plan to spend there?
-    a: 30–45 minutes is typical for a pour-over or espresso and a bit of downtime; seating is limited, so it's more of a sit-and-sip stop than a quick grab-and-go.
+    a: 30–45 minutes is typical for a pour-over or espresso and a bit of downtime; it's more of a sit-and-sip stop than a quick grab-and-go.
   - q: Is it busy, and when's the best time to visit?
     a: Yes, with a 4.8 rating from over 1,500 reviews, it draws steady crowds. Weekday mornings before 11am are the quietest window; weekends and evenings can mean a short queue.
   - q: What should I order?
@@ -89,7 +83,7 @@ faq:
     a: It's a short walk from Susukino's Ramen Yokocho alley, Odori Park, and the Sapporo TV Tower, making it easy to fold into a half-day downtown loop.
 aiGenerated: true
 galleryAddedOn: '2026-11-01'
-updatedDate: '2026-11-17'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -100,7 +94,7 @@ If you care about where your cup comes from, or you just want to see what a genu
 
 ## Getting there
 
-The address is 1-chōme-12-7 Minami 3 Jōnishi, Chuo Ward, Sapporo, right in the Minami 3/Susukino grid, one of central Sapporo's densest dining and nightlife pockets. The easiest approach is the Namboku Line to Susukino Station, then a short walk north through the Minami 3-jo Nishi blocks; the area is also walkable from Odori Station (about 10–12 minutes) if you're coming from the Odori Park side of downtown.
+The address is 1-chōme-12-7 Minami 3 Jōnishi, Chuo Ward, Sapporo, right in the Minami 3/Susukino grid, one of central Sapporo's densest dining and nightlife pockets. The easiest approach is the Namboku Line to Susukino Station, then a short walk north-east through the Minami 3-jo Nishi blocks; the area is also walkable from Odori Station (about 10–12 minutes) if you're coming from the Odori Park side of downtown.
 
 Because the neighborhood is a grid of small numbered blocks, it's worth pulling up the exact address on a map app before you set out rather than relying on street signage alone. Many storefronts here are unmarked from the street level, cafe-scene style. If you're staying near Sapporo Station, the whole trip by subway plus walking runs about 15–20 minutes door to door.
 
@@ -108,7 +102,7 @@ Because the neighborhood is a grid of small numbered blocks, it's worth pulling 
 
 This is a roastery-cafe, so the point is the coffee itself: expect single-origin pour-overs, a rotating selection of roasts, and espresso-based drinks made with beans roasted on-site or nearby. Specialty roasters in Japan typically display their current bean lineup on a chalkboard or card at the counter, with tasting notes (fruit, floral, chocolate, nutty). Take a minute to read through before ordering, and don't hesitate to ask staff for a recommendation based on whether you prefer bright/acidic or heavier, darker profiles.
 
-Seating tends to be limited and design-forward (expect concrete, wood, and pared-back interiors typical of Japan's third-wave coffee aesthetic), so this is a sit-and-savor stop rather than a rushed one. Pastries or light bites, if offered, usually rotate seasonally and sell out earlier in the day, so don't count on a full food menu being available late afternoon.
+This is a sit-and-savor stop rather than a rushed one. Pastries or light bites, if offered, usually rotate seasonally and sell out earlier in the day, so don't count on a full food menu being available late afternoon.
 
 ## When to go
 

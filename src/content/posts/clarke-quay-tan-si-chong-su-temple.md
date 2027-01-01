@@ -78,27 +78,18 @@ quickAnswer: >-
   with things busier between 6pm and 9pm.
 faq:
   - q: How do I get to Tan Si Chong Su Temple from Clarke Quay?
-    a: >-
-      Walk 5–8 minutes from Clarke Quay MRT (North East Line), Exit E, north
-      along Merchant Road and onto Magazine Road; the temple is at 15 Magazine
-      Road.
+    a: Walk 5–8 minutes from Clarke Quay MRT (North East Line), Exit E, west along Merchant Road and onto Magazine Road; the temple is at 15 Magazine Road.
   - q: Is there an entrance fee?
-    a: 'No, entry is free. A small donation is welcome but not required.'
+    a: No, entry is free. A small donation is welcome but not required.
   - q: What are the opening hours?
-    a: >-
-      The temple is open daily from 9am to 9pm, with no variation across the
-      week.
+    a: The temple is open daily from 9am to 9pm, with no variation across the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends are calm throughout the 10am–6pm hours; try to avoid the busier
-      6pm–9pm evening stretch if you want it fully to yourself.
+    a: Weekends are calm throughout the 10am–6pm hours; try to avoid the busier 6pm–9pm evening stretch if you want it fully to yourself.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 20 to 30 minutes taking in the courtyard, carved
-      pillars, and ancestral hall.
+    a: Most visitors spend 20 to 30 minutes taking in the courtyard, carved pillars, and ancestral hall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2027-01-01'
 ---
 You won't stumble on Tan Si Chong Su by accident. It sits a short walk inland from the Clarke Quay riverfront, on Magazine Road, in a pocket of the city that most visitors walk straight past on their way to dinner.
 
@@ -125,7 +116,7 @@ It's compact. You can see everything in 20 to 30 minutes, though it rewards slow
 
 ## Getting there from Clarke Quay
 
-From Clarke Quay MRT (North East Line), take Exit E and walk north along Merchant Road before cutting onto Magazine Road. It's roughly a 5 to 8 minute walk.
+From Clarke Quay MRT (North East Line), take Exit E and walk west along Merchant Road before cutting onto Magazine Road. It's roughly a 5 to 8 minute walk.
 
 You'll pass the river, a run of shophouses, and eventually the temple's understated frontage on your left. There's no signage screaming for attention here, so keep an eye out as you approach. It's easy to walk past without noticing.
 

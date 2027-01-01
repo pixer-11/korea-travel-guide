@@ -49,7 +49,7 @@ faq:
     a: Yes, it pairs well with People's Park in the Sky, Sky Ranch Tagaytay, and local coffee shops serving kapeng barako, all within a short drive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -62,9 +62,9 @@ What you get instead is a clean sightline across Taal Lake to the volcano's cone
 
 The spot sits on Tagaytay-Nasugbu Highway in Kaybagal South, a stretch most jeepneys and buses running the Tagaytay-Nasugbu route pass directly.
 
-If you're driving from Manila, it's roughly a two-hour trip via the South Luzon Expressway, exiting toward Tagaytay City. Plug the address into Google Maps. The pin lands right at the roadside viewpoint, so you won't be hunting for an unmarked turnoff.
+If you're driving from Manila, it's roughly a two-hour trip via the South Luzon Expressway and the Santa Rosa–Tagaytay Road. Plug the address into Google Maps. The pin lands right at the roadside viewpoint, so you won't be hunting for an unmarked turnoff.
 
-- By car: SLEX to Tagaytay exit, then along the highway toward Nasugbu
+- By car: SLEX to the Santa Rosa exit, up the Santa Rosa–Tagaytay Road, then along the highway toward Nasugbu
 - By public transport: jeepney or van from Tagaytay proper heading toward Nasugbu
 - Parking: informal roadside space, arrive early for easier pull-in
 
@@ -99,7 +99,7 @@ The biggest mistake visitors make is skipping this spot entirely because it does
 
 Tagaytay rewards slow travel more than a single stop. Consider bundling this viewpoint with:
 
-- People's Park in the Sky, a short drive further along
+- People's Park in the Sky, a drive east on Mount Sungay
 - Sky Ranch Tagaytay for a quick ride or two with a view
 - Local coffee shops serving kapeng barako, the region's signature strong coffee
 

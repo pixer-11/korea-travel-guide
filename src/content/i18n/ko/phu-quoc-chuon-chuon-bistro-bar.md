@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: phu-quoc-chuon-chuon-bistro-bar
-srcHash: '312919fd5295'
+srcHash: 'c1caaa5cebf1'
 title: '쭈온쭈온 비스트로 & 바(Chuồn Chuồn Bistro & Bar): 푸꾸옥 여행 가이드'
-description: 쭈온쭈온 비스트로 & 바(Chuồn Chuồn Bistro & Bar)는 푸꾸옥 타운 쩐흥다오 거리(Tran Hung Dao Street)에 자리한 세련된 정원형 레스토랑 겸 라운지로, 등불이 켜진 야외 좌석으로 잘 알려져 있습니다.
-quickAnswer: 쭈온쭈온 비스트로 & 바(Chuồn Chuồn Bistro & Bar)는 푸꾸옥 타운 쩐흥다오 거리(Tran Hung Dao Street)에 위치한 세련된 정원형 레스토랑 겸 라운지로, 등불이 켜진 야외 좌석과 베트남 퓨전 요리, 칵테일로 잘 알려져 있습니다. 사오마이 언덕(Sao Mai Hill)에서 여유롭게 저녁을 즐기기 좋은 곳입니다. 가장 좋은 분위기를 느끼려면 일몰 무렵이나 오후 6시 이후에 방문하는 것이 좋고, 주말에는 금방 자리가 차기 때문에 미리 예약하거나 일찍 도착하는 것이 좋습니다.
+description: 쭈온쭈온 비스트로 & 바(Chuồn Chuồn Bistro & Bar)는 푸꾸옥 타운 쩐흥다오 거리(Tran Hung Dao Street) 69번지 언덕 위에 자리한 비스트로 겸 스카이바로, 즈엉동(Duong Dong)을 내려다보는 석양 전망과 베트남 퓨전 요리, 칵테일로 잘 알려져 있습니다.
+quickAnswer: 쭈온쭈온 비스트로 & 바(Chuồn Chuồn Bistro & Bar)는 푸꾸옥 타운 쩐흥다오 거리(Tran Hung Dao Street) 69번지 언덕 위에 위치한 비스트로 겸 스카이바로, 즈엉동(Duong Dong)을 내려다보는 석양 전망과 베트남 퓨전 요리, 칵테일로 잘 알려져 있습니다. 여유롭게 저녁을 즐기기 좋은 곳입니다. 가장 좋은 분위기를 느끼려면 일몰 무렵이나 오후 6시 이후에 방문하는 것이 좋고, 주말에는 금방 자리가 차기 때문에 미리 예약하거나 일찍 도착하는 것이 좋습니다.
 faq:
   - q: 공항에서 쭈온쭈온 비스트로 & 바(Chuồn Chuồn Bistro & Bar)까지 어떻게 가나요?
     a: 푸꾸옥 국제공항(PQC)에서 그랩(Grab), 택시, 또는 렌탈 스쿠터로 약 10~15분 거리에 있으며, 푸꾸옥 타운 쩐흥다오 거리(Tran Hung Dao Street)에 위치해 있습니다.

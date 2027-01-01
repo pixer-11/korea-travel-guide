@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-royal-palace-of-cambodia
-srcHash: '72a8dfa7c1a9'
+srcHash: '68d4f3034b3d'
 title: 'Palacio Real de Camboya: guía de viaje de Phnom Penh (4,3★)'
 description: 'El Palacio Real de Camboya abre todos los días en dos turnos, desde las 8:00 aproximadamente hasta las 11:00 y de 14:00 a 17:00. Conviene llegar justo a la apertura, ya que es muy popular y los fines de semana se llena rápido después de las 10:00. 4,3★ (13.883 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Palacio Real de Camboya abre todos los días en dos turnos, desde las 8:00 aproximadamente hasta las 11:00 y de 14:00 a 17:00. Conviene llegar justo a la apertura, ya que es muy popular y los fines de semana se llena rápido después de las 10:00. Calcule entre 1 y 1,5 horas para recorrer el Salón del Trono, la Pagoda de Plata y los jardines del palacio. La vestimenta debe ser recatada, con hombros y rodillas cubiertos, o no le dejarán entrar.
@@ -58,4 +58,4 @@ Este es uno de los lugares más visitados de Phnom Penh, así que es importante 
 
 ## Qué visitar cerca
 
-Se puede combinar la visita del palacio con un breve paseo junto al río. Sisowath Quay ofrece cafés y vistas de la puesta de sol sobre el Tonlé Sap, y el Museo Nacional de Camboya, un edificio de color rojo terracota justo al norte, alberga la mejor colección de escultura jemer del país. Wat Ounalom, una de las pagodas más antiguas de Phnom Penh, también está a poca distancia a pie si queda media hora libre.
+Se puede combinar la visita del palacio con un breve paseo junto al río. Sisowath Quay ofrece cafés y vistas al Tonlé Sap, y el Museo Nacional de Camboya, un edificio de color rojo terracota justo al norte, alberga la mejor colección de escultura jemer del país. Wat Ounalom, una de las pagodas más antiguas de Phnom Penh, también está a poca distancia a pie si queda media hora libre.

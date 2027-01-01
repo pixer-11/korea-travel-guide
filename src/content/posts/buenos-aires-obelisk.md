@@ -61,14 +61,14 @@ faq:
     a: It went up in 1936 to mark 400 years since Pedro de Mendoza first founded Buenos Aires. It stands where the church of San Nicolás de Bari once stood, the site where the Argentine flag was first raised in the city in 1812.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## A white needle between the traffic
 
 Traffic surrounds it on every side. Avenida 9 de Julio runs past in wide bands of cars, buses and the red Metrobus lanes. Avenida Corrientes cuts across, and Diagonal Norte comes in at an angle, so the Obelisk sits on a traffic island where three major routes meet.
 
-The shaft is plain and pale, about 67 metres tall, with a small window near the pointed tip. It has no statue, no fountain and no ornament. That severity is the whole design, and it is why the monument still reads clearly from several blocks away down any of those avenues.
+The shaft is plain and pale, about 67 metres tall, with four small windows near the pointed tip. It has no statue, no fountain and no ornament. That severity is the whole design, and it is why the monument still reads clearly from several blocks away down any of those avenues.
 
 ## What the stone remembers
 

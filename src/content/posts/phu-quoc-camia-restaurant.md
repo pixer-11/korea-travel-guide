@@ -60,11 +60,11 @@ faq:
   - q: Is it expensive?
     a: Seafood is typically priced by weight and varies with the day's catch, so ask for the per-kilo rate before ordering whole fish, crab, or lobster. Vegetable and rice dishes are generally inexpensive by comparison.
   - q: Do I need a reservation?
-    a: With a 4.8 rating and thousands of reviews, beachfront tables can fill up on weekends and during peak season (Nov-Apr). Calling ahead or arriving right at opening is a safe bet.
+    a: With a 4.8 rating and thousands of reviews, beachfront tables can fill up on weekends and during peak season (Nov-Apr). Calling ahead is a safe bet. If you come early, note that the first hour after the 11am opening is for drinks only.
   - q: What's nearby if I want to make a night of it?
     a: Ong Lang Beach itself is worth a pre-dinner walk, and several small resorts and bungalow stays line the same road, making it easy to combine dinner with a sunset stroll without much travel.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

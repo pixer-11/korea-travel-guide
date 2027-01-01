@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jordan-australia-dairy-company
-srcHash: '7be02823b3ab'
+srcHash: '1b7ae1b6acee'
 title: 'Australia Dairy Company: dónde comer en Jordan (4,0★)'
 description: 'Australia Dairy Company, en Jordan, es un legendario cha chaan teng célebre por su tembloroso pudin de leche al vapor, sus sedosos huevos revueltos sobre tostada y un personal que se mueve rápido y espera lo mismo de ti. 4,0★ (6.673 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Australia Dairy Company, en Jordan, es un legendario cha chaan teng célebre por su tembloroso pudin de leche al vapor, sus sedosos huevos revueltos sobre tostada y un personal que se mueve rápido y espera lo mismo de ti. Abre de 7:30 a 22:00 todos los días excepto los jueves, y siempre está lleno, así que conviene ir justo a la apertura o a media tarde para esquivar lo peor de la cola. Hay mesas compartidas, se paga sobre todo en efectivo y la cuenta se mantiene claramente económica.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo conviene ir para evitar el gentío?
     a: Los fines de semana el local está lleno de 10:00 a 21:00, así que lo mejor es ir un día entre semana justo a la apertura, a las 7:30, o aprovechar la calma de media tarde para evitar las colas más largas.
   - q: ¿Cómo llego en MTR?
-    a: Está a poca distancia a pie de la estación de Jordan (línea Tsuen Wan), saliendo por la Salida A y bajando por Parkes Street.
+    a: Está a poca distancia a pie de la estación de Jordan (línea Tsuen Wan), saliendo por la Salida C2 y siguiendo Bowring Street hasta Parkes Street.
   - q: ¿Cuánto se puede esperar pagar?
     a: 'Es económico para los estándares de Hong Kong: una comida completa de huevos, tostada y té cuesta relativamente poco, aunque el efectivo es la forma de pago más segura.'
 ---
@@ -36,7 +36,7 @@ Las raciones son generosas para el precio, y toda la comida se mantiene claramen
 
 ## Cómo llegar
 
-Australia Dairy Company está en el número 47 de Parkes Street, en Jordan, a poca distancia a pie de la estación de MTR de Jordan, en la línea Tsuen Wan. Toma la Salida A y baja por Parkes Street: verás la cola antes que el letrero.
+Australia Dairy Company está en el número 47 de Parkes Street, en Jordan, a poca distancia a pie de la estación de MTR de Jordan, en la línea Tsuen Wan. Toma la Salida C2 y sigue Bowring Street hasta Parkes Street: verás la cola antes que el letrero.
 
 Es una parada fácil de sumar si ya estás recorriendo el mercado nocturno de Temple Street o la zona de Jordan/Yau Ma Tei, ambos a pocos minutos a pie. La mayoría de los visitantes le dedica entre 20 y 30 minutos, cola incluida, ya que las mesas rotan rápido una vez que te sientas.
 

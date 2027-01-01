@@ -15,7 +15,7 @@ heroImage:
 tags:
   - jeju
   - black pork
-quickAnswer: Jeju black pork (heuk-dwaeji) is best eaten grilled tabletop-style, thick-cut, in the "black pork street" districts of Jeju City (near Jungang Rotary/Gwandeokjeong) or in Seogwipo's Jungmun and Seogwi-dong areas. Look for restaurants that specify "Jeju heuk-dwaeji" (not just "dwaeji-gogi") and show a black pig certification mark or photo, since genuine Jeju black pork is a protected, pricier product distinct from regular pork. Expect to pay on the pricier side for grilled meat plus sides, and go at dinner when grills are in full use.
+quickAnswer: Jeju black pork (heuk-dwaeji) is best eaten grilled tabletop-style, thick-cut, in the "black pork street" districts of Jeju City (near Jungang Rotary/Gwandeokjeong) or in Seogwipo's Jungmun and Seogwi-dong areas. Look for restaurants that specify "Jeju heuk-dwaeji" (not just "dwaeji-gogi") and show a black pig certification mark or photo, since genuine Jeju black pork is a pricier product distinct from regular pork. Expect to pay on the pricier side for grilled meat plus sides, and go at dinner when grills are in full use.
 faq:
   - q: How do I get to Jeju's black pork restaurant street?
     a: The main cluster near Jungang Rotary and Gwandeokjeong in Jeju City is about a 10-15 minute taxi ride from Jeju International Airport. If you're staying in Seogwipo or near Jungmun, look for grill houses in Seogwi-dong instead rather than crossing the island.
@@ -29,11 +29,12 @@ faq:
     a: Menus should explicitly say 'Jeju heuk-dwaeji' rather than a generic pork label, and many restaurants display a certification sticker or sign referencing the island's black pig grading system.
 aiGenerated: true
 country: South Korea
+updatedDate: '2027-01-01'
 ---
 
 ## Why Jeju Black Pork Is Different
 
-Jeju's native black pig (heuk-dwaeji) is a heritage breed raised on the island for centuries, prized for a firmer bite, thicker skin, and a layer of fat that renders slowly on the grill instead of turning greasy. Locals distinguish it clearly from ordinary pink pork, and menus that serve the real thing usually say so explicitly — "제주 흑돼지" (Jeju heuk-dwaeji) rather than a generic "돼지고기" (dwaeji-gogi).
+Jeju's native black pig (heuk-dwaeji) is a heritage breed raised on the island for centuries, prized for a firmer bite, thicker skin, and a layer of fat that renders slowly on the grill instead of turning greasy. Locals distinguish it clearly from ordinary pink pork, and menus that serve it usually say so explicitly — "제주 흑돼지" (Jeju heuk-dwaeji) rather than a generic "돼지고기" (dwaeji-gogi). Bear in mind, though, that most black pork served in Jeju restaurants comes from crossbred pigs, not the pure native breed.
 
 Because certified black pork costs more to raise, expect a noticeably higher price than mainland Korean BBQ; this is normal and not a rip-off.
 

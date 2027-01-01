@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: samarkand-afrasiyab-museum
-srcHash: '7dbb846f7252'
+srcHash: 'fbf6749ed309'
 title: 'Museo de Afrasiyab: Guía de viaje de Samarcanda (4.0★)'
 description: 'El Museo de Afrasiyab se encuentra en el extremo norte del antiguo montículo arqueológico de Samarcanda, abierto todos los días de 9:00 a 17:00, y alberga el célebre fresco sogdiano de palacio de los siglos VII-VIII con embajadores, elefantes y barcas. 4.0★ (1,059 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Afrasiyab se encuentra en el extremo norte del antiguo montículo arqueológico de Samarcanda, abierto todos los días de 9:00 a 17:00, y alberga el célebre fresco sogdiano de palacio de los siglos VII-VIII con embajadores, elefantes y barcas. Calcule entre 45 y 60 minutos para la visita. Lo mejor es ir justo a la apertura o antes de las 10:00 en día laborable, ya que las mañanas de fin de semana entre las 10:00 y las 13:00 son las de mayor afluencia.
@@ -30,17 +30,17 @@ Todo lo demás en el edificio de dos plantas —monedas, osarios, cerámicas, he
 
 El museo se alza en Toshkent yo'li, en el borde del yacimiento arqueológico de Afrasiyab, a poca distancia en taxi o a pie al norte de la ciudad vieja.
 
-La mayoría de los visitantes lo combina con la Mezquita de Bibi-Khanym y la necrópolis de Shah-i-Zinda, ambas a pocos minutos en coche. Si se va caminando desde el Registán, hay que contar entre 20 y 25 minutos de subida.
+La mayoría de los visitantes lo combina con la Mezquita de Bibi-Khanym y la necrópolis de Shah-i-Zinda, ambas a pocos minutos en coche. Si se va caminando desde el Registán, hay que contar al menos media hora, en parte cuesta arriba.
 
 Los taxis y las aplicaciones de transporte son baratos y fáciles de usar en Samarcanda; basta con confirmar que el conductor entiende "Afrasiyab muzeyi" y no el montículo en sí, ya que ambos comparten nombre.
 
 ## Qué se puede ver dentro
 
-La planta baja marca la línea temporal: herramientas de sílex, fragmentos de cerámica y osarios funerarios extraídos del montículo circundante. Allí se alzó la antigua ciudad desde aproximadamente el siglo VII a. C. hasta que el ejército de Gengis Kan la destruyó en el siglo XIII.
+Las salas de exposición marcan la línea temporal: herramientas de sílex, fragmentos de cerámica y osarios funerarios extraídos del montículo circundante. Allí se alzó la antigua ciudad desde aproximadamente el siglo VII a. C. hasta que el ejército de Gengis Kan la destruyó en el siglo XIII.
 
 Las monedas trazan los sucesivos gobernantes de la ciudad —griegos, sogdianos, árabes, timúridas— en unas pocas vitrinas que recompensan una lectura pausada a quienes les interese la numismática.
 
-Arriba se encuentra la sala del fresco. La iluminación es tenue para proteger el pigmento, así que conviene dar a los ojos un momento para adaptarse antes de que la escena se revele en el muro.
+Y luego está la sala del fresco. La iluminación es tenue para proteger el pigmento, así que conviene dar a los ojos un momento para adaptarse antes de que la escena se revele en el muro.
 
 Una maqueta a escala de la antigua Afrasiyab, cerca de allí, ayuda a imaginar la ciudad que antaño se alzaba donde hoy solo queda el montículo vacío.
 
@@ -60,7 +60,7 @@ Conviene plantearlo como una parada de 45 minutos y no como una visita de medio 
 
 - Llegar justo a las 9:00 en día laborable para encontrar la sala del fresco vacía.
 - Pagar en efectivo (som uzbeko); los datáfonos son poco fiables tan lejos del circuito turístico principal.
-- Subir primero a la planta de arriba si el tiempo es limitado: el fresco es el motivo de la visita, y es fácil quedarse sin energía para apreciarlo después de recorrer la planta baja.
+- Ir primero a la sala del fresco si el tiempo es limitado: el fresco es el motivo de la visita, y es fácil quedarse sin energía para apreciarlo después de recorrer las demás salas.
 - Preguntar en recepción por los carteles en inglés; las explicaciones varían en detalle, y una guía o una aplicación pueden completar la información sobre las vitrinas de monedas y cerámicas.
 - Caminar después por el propio montículo, aunque sea un rato breve. Es gratuito, apenas figura en los itinerarios habituales y permite hacerse una idea de la escala de la ciudad desaparecida que el museo solo esboza en su interior.
 

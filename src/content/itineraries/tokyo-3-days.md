@@ -106,7 +106,7 @@ itinerary:
           transit: true
       - slug: tokyo-oxomoco
         slot: evening
-        why: For dinner in Roppongi Hills, try the tacos and wood-fired Mexican dishes with an agave cocktail. Reserve a table in advance.
+        why: For dinner in Roppongi Hills, try the tuna tostada and a few tacos with a tequila cocktail. Reserve a table in advance.
         dwellMin: 90
         walkToNext: null
     rainSwapSlug: tokyo-smith-wollensky

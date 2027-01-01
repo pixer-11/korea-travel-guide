@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-delhi-shri-laxmi-narayan-temple-birla-mandir
-srcHash: '85b52947a431'
+srcHash: 'f796b5aa28a6'
 title: 'Templo Shri Laxmi Narayan (Birla Mandir): guía de viaje de Nueva Delhi'
-description: 'El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso de 13:30 a 14:30 h excepto los domingos. 4,6★ (18.429 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso de 13:30 a 14:30 h excepto los domingos. El momento más tranquilo es entre semana por la mañana, de 7 a 9 h. Los fines de semana empieza a haber mucho movimiento a partir de las 10 h, así que conviene empezar temprano. Calcule entre 45 y 60 minutos de visita, use calzado fácil de quitar y tenga en cuenta que deberá dejarlo en un mostrador gratuito cerca de la entrada.
+description: 'El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso de 13:30 a 14:30 h. 4,6★ (18.429 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso de 13:30 a 14:30 h. El momento más tranquilo es entre semana por la mañana, de 7 a 9 h. Los fines de semana empieza a haber mucho movimiento a partir de las 10 h, así que conviene empezar temprano. Calcule entre 45 y 60 minutos de visita, use calzado fácil de quitar y tenga en cuenta que deberá dejarlo en un mostrador gratuito cerca de la entrada. No se permiten teléfonos ni cámaras en el templo.
 faq:
   - q: ¿Cuál es el horario del Birla Mandir?
-    a: De lunes a sábado abre de 4:30 a 13:30 h y de 14:30 a 21:00 h. Los domingos abre de 4:30 a 21:00 h sin interrupción.
+    a: Abre todos los días de 4:30 a 13:30 h y de 14:30 a 21:00 h.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas entre semana, de 7 a 9 h, son las más tranquilas. Los fines de semana la afluencia aumenta a partir de las 10 h, así que llegue antes si quiere recorrer el lugar con holgura.
   - q: ¿Cómo se llega en metro?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-El Birla Mandir no es un templo discreto escondido en una callejuela: se trata de un complejo religioso completo que se extiende por más de tres hectáreas, y eso se nota apenas se entra. Lo construyó el industrial B.D. Birla en la década de 1930, y lo inauguró el propio Mahatma Gandhi con la condición de que pudieran entrar personas de todas las castas, un gesto realmente radical para la época.
+El Birla Mandir no es un templo discreto escondido en una callejuela: se trata de un complejo religioso completo que se extiende por más de tres hectáreas, y eso se nota apenas se entra. Lo construyó el industrial J.K. Birla en la década de 1930, y lo inauguró el propio Mahatma Gandhi con la condición de que pudieran entrar personas de todas las castas, un gesto realmente radical para la época.
 
 Esa historia todavía marca el ambiente del lugar. La estructura principal se eleva en agujas de arenisca pálida sobre céspedes bien cuidados, rodeada de santuarios más pequeños, fuentes y un jardín en los bordes. Más que un único santuario, funciona como un pequeño campus dedicado a la devoción.
 
@@ -43,7 +43,7 @@ Connaught Place queda a unos 2 km al este, por lo que muchos visitantes incluyen
 
 ## Cuándo ir
 
-El templo abre a diario a las 4:30 h y cierra a las 21:00 h. De lunes a sábado las puertas se cierran de 13:30 a 14:30 h, pero los domingos no hay descanso al mediodía.
+El templo abre a diario a las 4:30 h y cierra a las 21:00 h. Las puertas se cierran al mediodía, de 13:30 a 14:30 h.
 
 Las mañanas entre semana, de 7 a 9 h, son el período más tranquilo según la previsión, con luz suave sobre la arenisca y mucha menos gente circulando. Los fines de semana la afluencia aumenta a partir de las 10 h, de modo que llegar temprano importa aquí más que en casi cualquier otro lugar de Delhi.
 
@@ -55,14 +55,14 @@ Llegue temprano. El templo forma parte del circuito turístico habitual, así qu
 
 - Quítese los zapatos antes de entrar; hay un mostrador gratuito junto a la puerta donde puede dejarlos.
 - Vista de forma recatada: hombros y rodillas cubiertos es la norma segura.
-- La fotografía suele estar permitida en los jardines, pero con frecuencia se restringe dentro del santuario principal; busque los carteles indicativos.
+- En el templo no se permiten las fotografías, los teléfonos móviles ni las cámaras.
 - La entrada es gratuita, aunque hay urnas de donación distribuidas por todo el recinto; donar es opcional y nunca se exige.
 - Mantenga la voz baja cerca del santuario interior, incluso en medio del bullicio diurno del exterior.
 
-La mayoría de los visitantes recorre el lugar en menos de una hora, pero si llega a la apertura puede extender tranquilamente la visita hasta 90 minutos sin lidiar con las aglomeraciones del fin de semana. Puede combinarla con un paseo por el cercano Gole Market para una mañana relajada y sin apuros.
+La mayoría de los visitantes recorre el lugar en menos de una hora, pero si llega a la apertura puede extender tranquilamente la visita hasta 90 minutos sin lidiar con las aglomeraciones del fin de semana. Puede combinarla con un paseo por la zona del cercano Gole Market para una mañana relajada y sin apuros.
 
 ## Lugares cercanos para combinar con la visita
 
-Una vez terminada la visita, la zona invita a seguir explorando un poco más. El propio Gole Market queda a corta distancia a pie, con un circuito comercial y gastronómico reconstruido y ordenado que vale la pena recorrer.
+Una vez terminada la visita, la zona invita a seguir explorando un poco más. El antiguo edificio de Gole Market, a poca distancia a pie, se está convirtiendo en el Veerangana Museum of Women (museo de la mujer), así que no espere encontrar dentro un mercado de comida.
 
 Los instrumentos astronómicos de piedra del Jantar Mantar están a unos 15-20 minutos en vehículo, y las galerías comerciales con columnas de Connaught Place son una parada natural si se está armando un itinerario de medio día por el centro de Delhi.

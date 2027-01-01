@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phu-quoc-camia-restaurant
-srcHash: '657adf0ba9ca'
+srcHash: '0f6d25fd2103'
 title: 'Camia Restaurant: dónde comer en Phu Quoc'
 description: Camia Restaurant es un local frente al mar en Ong Lang Beach, en la calle Le Thuc Nha, al norte de la ciudad de Duong Dong, ideal para visitar al atardecer y disfrutar de marisco fresco con los pies casi en la arena.
 quickAnswer: Camia Restaurant es un local frente al mar en Ong Lang Beach, en la calle Le Thuc Nha, al norte de la ciudad de Duong Dong, ideal para visitar al atardecer y disfrutar de marisco fresco con los pies casi en la arena. Tiene una valoración excepcional de 4.8 en casi 2,500 reseñas, así que conviene llegar a primera hora de la tarde-noche o reservar con antelación en temporada alta (nov-abr) para conseguir mesa justo junto al agua.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Es caro?
     a: El marisco suele cobrarse por peso y varía según la pesca del día, así que pregunta el precio por kilo antes de pedir pescado entero, cangrejo o langosta. Los platos de verduras y arroz son, en comparación, bastante económicos.
   - q: ¿Necesito reservar?
-    a: Con una valoración de 4.8 y miles de reseñas, las mesas junto a la playa pueden llenarse los fines de semana y en temporada alta (nov-abr). Llamar con antelación o llegar justo a la hora de apertura es una apuesta segura.
+    a: Con una valoración de 4.8 y miles de reseñas, las mesas junto a la playa pueden llenarse los fines de semana y en temporada alta (nov-abr). Llamar con antelación es una apuesta segura. Si se llega temprano, conviene saber que durante la primera hora tras la apertura a las 11:00 solo se sirven bebidas.
   - q: ¿Qué hay cerca si quiero aprovechar la noche?
     a: La propia playa de Ong Lang merece un paseo antes de cenar, y varios pequeños resorts y bungalows se alinean en la misma carretera, lo que facilita combinar la cena con un paseo al atardecer sin apenas desplazarte.
 ---

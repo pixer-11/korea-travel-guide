@@ -84,7 +84,7 @@ faq:
     a: "Partly. It was built in 1977 over a vent in downtown Vancouver's steam heating system, and its whistles run on that steam. An electric motor now helps run the mechanism."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A clock on a Water Street corner
@@ -141,7 +141,7 @@ Many locals pass the clock on their way to work without a glance. If you want to
 
 ## Walking on from the clock
 
-The clock makes a good starting point for a Gastown walk. Follow Water Street east and you reach Maple Tree Square, at the corner of Water and Carrall. A statue there marks "Gassy" Jack Deighton, the saloon keeper the neighbourhood is named after.
+The clock makes a good starting point for a Gastown walk. Follow Water Street east and you reach Maple Tree Square, at the corner of Water and Carrall. A statue of "Gassy" Jack Deighton, the saloon keeper the neighbourhood is named after, stood there until protesters toppled it in 2022.
 
 Gastown was designated a National Historic Site of Canada in 2009. Its brick warehouses now hold independent shops, galleries, cafés and restaurants, so it's easy to spend an hour or two on the side streets.
 

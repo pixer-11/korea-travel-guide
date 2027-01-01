@@ -1,6 +1,6 @@
 ---
 title: 'Bugis Street: Travel Guide (4.4★)'
-description: Bugis Street is Singapore's biggest street-level shopping market — hundreds of stalls selling clothes, phone cases, souvenirs and street food packed into a few covered lanes just off Victoria Street. 4.4★ (22,034 reviews). What visitors say, hours, and tips.
+description: Bugis Street is one of Singapore's biggest street-level shopping markets — hundreds of stalls selling clothes, phone cases, souvenirs and street food packed into a few covered lanes just off Victoria Street. 4.4★ (22,034 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bugis
 category: hidden-gem
@@ -54,17 +54,12 @@ place:
 tags:
   - bugis
   - hidden gem
-quickAnswer: >-
-  Bugis Street is Singapore's biggest street-level shopping market — hundreds of
-  stalls selling clothes, phone cases, souvenirs and street food packed into a
-  few covered lanes just off Victoria Street. It's open daily 10am–10pm; go
-  right at opening on a weekday (10am–12pm) to actually see the floor. Nearest
-  MRT is Bugis (EW12/DT14), Exit C.
+quickAnswer: Bugis Street is one of Singapore's biggest street-level shopping markets — hundreds of stalls selling clothes, phone cases, souvenirs and street food packed into a few covered lanes just off Victoria Street. It's open daily 10am–10pm; go right at opening on a weekday (10am–12pm) to actually see the floor. Nearest MRT is Bugis (EW12/DT14), Exit C.
 faq:
   - q: How do I get to Bugis Street by MRT?
     a: Take the East-West Line or Downtown Line to Bugis Station and exit via Exit C — it leads almost directly into the market.
   - q: What are the opening hours?
-    a: Bugis Street is open daily from 10am to 10pm, with the same hours every day of the week.
+    a: Shops open daily from 10am to 10pm, with the same hours every day of the week, and the main street itself can be walked at any hour.
   - q: When is the quietest time to visit?
     a: Weekday mornings between 10am and 12pm are calmest. On weekends, the market only stays quiet briefly, from 10 to 11am, before filling up fast.
   - q: When should I avoid going?
@@ -73,7 +68,7 @@ faq:
     a: Most visitors spend 1 to 2 hours browsing; add extra time if you plan to eat at the food stalls or explore nearby Kampong Glam.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go

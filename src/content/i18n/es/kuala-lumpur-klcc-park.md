@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-klcc-park
-srcHash: 'fcdbb960e3e8'
+srcHash: '08bc318b2fcc'
 title: 'Parque KLCC: Guía de viaje de Kuala Lumpur (4,7★)'
 description: 'El Parque KLCC es la zona verde de 20 hectáreas a los pies de las Torres Petronas, abierta todos los días de 6:00 a 22:00, famosa por sus espectáculos coreografiados de fuentes y las vistas del Lake Symphony hacia las torres. 4,7★ (64.766 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque KLCC es la zona verde de 20 hectáreas a los pies de las Torres Petronas, abierta todos los días de 6:00 a 22:00, famosa por sus espectáculos coreografiados de fuentes y las vistas del Lake Symphony hacia las torres. Conviene ir entre las 7:00 y las 9:00-10:00 si se quieren los senderos y el parque infantil sin gente; los fines de semana, a partir de las 17:00, se llena rápido de fotógrafos que persiguen el atardecer sobre el perfil urbano. Lleve agua, use sandalias para la piscina infantil y calcule una hora para recorrer el circuito y ver un espectáculo de fuentes.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar el Parque KLCC sin aglomeraciones?
     a: Entre semana, el momento más tranquilo es de 7:00 a 10:00, y los fines de semana incluso antes, de 7:00 a 9:00. Conviene evitar las tardes-noches de fin de semana, de 17:00 a 22:00, cuando los espectáculos de fuentes atraen a más público.
   - q: ¿Cómo se llega al Parque KLCC en transporte público?
-    a: 'Tome el LRT de la línea Kelana Jaya hasta la estación KLCC: la salida da casi directamente al parque, cerca del centro comercial Suria KLCC.'
+    a: Tome el LRT de la línea Kelana Jaya hasta la estación KLCC, situada bajo Avenue K, en Jalan Ampang. Siga el paso subterráneo peatonal hasta Suria KLCC y atraviese el centro comercial hasta el parque.
   - q: ¿Cuánto tiempo conviene dedicarle al Parque KLCC?
     a: La mayoría de los visitantes pasa entre 45 minutos y dos horas, según se quede o no a ver un espectáculo de fuentes del Lake Symphony.
   - q: ¿La entrada al Parque KLCC es gratuita?
@@ -40,9 +40,9 @@ La mayoría de la gente pasa aquí entre 45 minutos y dos horas, según se quede
 
 ## Cómo llegar
 
-El parque se encuentra justo debajo de las Torres Petronas, en KLCC, el distrito comercial y financiero central de Kuala Lumpur. La estación más cercana es KLCC LRT (línea Kelana Jaya), que deja a los pasajeros casi en el borde mismo del parque: basta con seguir las indicaciones por el pasillo subterráneo en dirección a Suria KLCC.
+El parque se encuentra justo debajo de las Torres Petronas, en KLCC, el distrito comercial y financiero central de Kuala Lumpur. La estación más cercana es KLCC LRT (línea Kelana Jaya), que está en el sótano de Avenue K, en Jalan Ampang: basta con seguir las indicaciones por el pasillo subterráneo en dirección a Suria KLCC.
 
-Si se viene desde Bukit Bintang o el Triángulo Dorado (Golden Triangle), el trayecto a pie es de 15 a 20 minutos, o bien se puede hacer un corto trayecto en el autobús de la línea verde de GoKL, que para frente a Suria KLCC. Los puntos de recogida de Grab o taxi están en Jalan Ampang, a poca distancia a pie de la entrada norte del parque.
+Si se viene desde Bukit Bintang o el Triángulo Dorado (Golden Triangle), el trayecto a pie es de 15 a 20 minutos, o bien se puede hacer un corto trayecto en el autobús GOKL 01 (la antigua línea verde), que para frente a Suria KLCC. Los puntos de recogida de Grab o taxi están en Jalan Ampang, a poca distancia a pie de la entrada norte del parque.
 
 ## Cuándo ir
 

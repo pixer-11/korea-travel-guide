@@ -72,7 +72,7 @@ tags:
 quickAnswer: East Coast Park Precinct is a slim waterfront strip off Watson Rd, between Causeway Bay and Fortress Hill on Hong Kong Island's north shore, open 24 hours and free to enter. It's quietest on weekday and weekend mornings between 7am and 8am, before the 9am–9pm weekend crowd builds. Give it 30–45 minutes if you're passing through, longer if you brought a bike or a picnic.
 faq:
   - q: How do I get to East Coast Park Precinct?
-    a: Walk from Fortress Hill MTR station along Oil Street and Electric Road to the end of Watson Road, about seven minutes. From Tin Hau station it's about 15 minutes on foot from Exit A2, along Hing Fat Street.
+    a: Walk from Fortress Hill MTR station along Oil Street and Electric Road to the end of Watson Road, about seven minutes. From Tin Hau station it's about eight minutes on foot, along Electric Road and Wing Hing Street into Hing Fat Street.
   - q: Is there an entrance fee?
     a: No. It's an open promenade with no gate, accessible 24 hours a day, every day.
   - q: When is it least crowded?
@@ -83,21 +83,21 @@ faq:
     a: Only limited metered street parking along Watson Rd and nearby streets; there's no dedicated car park, so public transport is the easier option.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## What this stretch of coast actually is
 
-East Coast Park Precinct has a public lawn and no gates. It's a reclaimed waterfront corridor west of Watson Rd, sandwiched between the Causeway Bay Typhoon Shelter and the harbour, built for walking, cycling and sitting still.
+East Coast Park Precinct has a public lawn and no gates. It's a reclaimed waterfront corridor west of Watson Rd, on the harbour near the Causeway Bay Typhoon Shelter, built for walking, cycling and sitting still.
 
-Expect a paved promenade, sea walls to lean on, and unobstructed views across to Kowloon and the container terminals beyond. Benches face the water at intervals. There's no admission fee and no gate; it's open around the clock, every day.
+Expect a paved promenade, sea walls to lean on, and unobstructed views across to Kowloon. Benches face the water at intervals. There's no admission fee and no gate; it's open around the clock, every day.
 
 ## Getting there and orientation
 
-The entrance at the end of Watson Road is about a seven-minute walk from Fortress Hill MTR station via Oil Street and Electric Road. From Tin Hau station on the Island Line, allow about 15 minutes from Exit A2 along Hing Fat Street.
+The entrance at the end of Watson Road is about a seven-minute walk from Fortress Hill MTR station via Oil Street and Electric Road. From Tin Hau station on the Island Line, allow about eight minutes along Electric Road and Wing Hing Street into Hing Fat Street.
 
 Landmarks to orient by:
 
-- Causeway Bay Typhoon Shelter, where houseboats and junks are moored, sits just inland
+- Causeway Bay Typhoon Shelter, where houseboats and junks are moored, sits a short way to the west
 - Noonday Gun, a short walk west, marks the older colonial edge of the shoreline
 - Victoria Park is a five-minute walk south if you want shade and open grass afterward
 
