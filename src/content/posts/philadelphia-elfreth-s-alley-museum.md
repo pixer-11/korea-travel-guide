@@ -47,9 +47,8 @@ faq:
   - q: Where can I find admission and tour prices?
     a: Current admission and guided tour details are posted on the Elfreth's Alley Museum official website and at the museum house itself.
 aiGenerated: true
-draft: true
+draft: false
 updatedDate: '2027-01-01'
-heldReason: closed
 ---
 
 ## A street people still live on
