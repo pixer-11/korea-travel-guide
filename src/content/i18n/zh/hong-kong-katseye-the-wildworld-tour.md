@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong-katseye-the-wildworld-tour
-srcHash: '1caac61de856'
+srcHash: 'cb3a200e8851'
 title: KATSEYE「The Wildworld Tour」香港站：日期、门票与场馆
 description: KATSEYE「The Wildworld Tour」香港站仅此一晚，日期为2027年2月1日，地点在亚洲国际博览馆Arena（AsiaWorld-Arena）。普通门票通过Cityline发售。
 quickAnswer: KATSEYE「The Wildworld Tour」香港站仅此一晚，日期为2027年2月1日，地点在亚洲国际博览馆Arena（AsiaWorld-Arena）。普通门票通过Cityline发售。场馆属于大屿山香港国际机场旁的亚洲国际博览馆（AsiaWorld-Expo），乘机场快线可直达博览馆站。
@@ -48,7 +48,7 @@ KATSEYE香港站演唱会的时间为2027年2月1日（周一）晚上8点，场
 
 - **预留充足时间。** 香港流行演出的周边商品队伍，往往在开门前几个小时就已排起。
 - **轻装出行。** 尺寸超过38 × 30 × 20 cm的物品不得带入演出厅。
-- **先吃饱再入场。** 综合体内餐饮选择有限，歌迷常常先在东涌或机场二号客运大楼、翔天廊解决晚饭。
+- **先吃饱再入场。** 综合体内餐饮选择有限，歌迷常常先在东涌或机场客运大楼解决晚饭。
 - **多带一件外套。** 香港2月的夜晚通常在15–20°C左右，从车站走过来的一路风也不小。
 - **避开散场人潮。** 全场观众会在同一时间涌向同一个车站。有人选择在场内稍等片刻再走，也有人干脆在机场或东涌的酒店住上一晚。
 

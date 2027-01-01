@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: orchard-road-merci-marcel-orchard
-srcHash: '0dc28c991f44'
+srcHash: 'b9c70393267b'
 title: MERCI MARCEL ORCHARD：乌节路美食去哪吃
-description: MERCI MARCEL ORCHARD是一家法式全日餐厅咖啡馆，藏身于乌节路390号的百丽宫（Palais Renaissance）内，从乌节地铁站（Orchard MRT，A出口或E出口）步行即可到达。
-quickAnswer: MERCI MARCEL ORCHARD是一家法式全日餐厅咖啡馆，藏身于乌节路390号的百丽宫（Palais Renaissance）内，从乌节地铁站（Orchard MRT，A出口或E出口）步行不远即到。想避开排队的话，建议选在工作日早餐时段，或是平日晚上晚一点去吃晚餐；价位在市区里属于中等水平，正式用餐建议预留1到1.5小时。这里并非小众秘店，而是评价颇高、人气很旺的餐厅（4.7星，4000多条评价），所以最好提前预订，或是开门时间一到就到场。
+description: MERCI MARCEL ORCHARD是一家法式全日餐厅咖啡馆，藏身于乌节路390号的百丽宫（Palais Renaissance）内，从乌节地铁站（Orchard MRT，11号出口）步行即可到达。
+quickAnswer: MERCI MARCEL ORCHARD是一家法式全日餐厅咖啡馆，藏身于乌节路390号的百丽宫（Palais Renaissance）内，从乌节地铁站（Orchard MRT，11号出口）步行不远即到。想避开排队的话，建议选在工作日早餐时段，或是平日晚上晚一点去吃晚餐；价位在市区里属于中等水平，正式用餐建议预留1到1.5小时。这里并非小众秘店，而是评价颇高、人气很旺的餐厅（4.7星，4000多条评价），所以最好提前预订，或是开门时间一到就到场。
 faq:
   - q: 坐地铁怎么去MERCI MARCEL ORCHARD？
     a: 搭乘南北线到乌节站（Orchard MRT），沿乌节路往西步行大约5到8分钟，就能到达位于乌节路390号的百丽宫（Palais Renaissance）。从索美塞站（Somerset MRT）走过去也是一个选择，只是路程会稍微长一点。
@@ -26,7 +26,7 @@ MERCI MARCEL是一家经营法式咖啡餐厅的新加坡餐饮集团，乌节�
 
 ## 交通方式
 
-地址是乌节路390号百丽宫#01-03/04（390 Orchard Road, #01-03/04 Palais Renaissance, Singapore 238871）。最近的地铁站是乌节站（Orchard MRT，南北线），步行大约5到8分钟：从靠近乌节路/淡马锡路一侧的出口出站（具体是A出口还是E出口，视你从哪个站厅出来而定），然后向西走即可到达。从索美塞站（Somerset MRT）走过去也可以，方向相反，路程略远一点。
+地址是乌节路390号百丽宫#01-03/04（390 Orchard Road, #01-03/04 Palais Renaissance, Singapore 238871）。最近的地铁站是乌节站（Orchard MRT，南北线），步行大约5到8分钟：从Landmark Orchard旁的11号出口出站，然后向西走即可到达。从索美塞站（Somerset MRT）走过去也可以，方向相反，路程略远一点。
 
 百丽宫本身是一座规模较小、精品店云集的商场（一楼聚集着Miu Miu、Balenciaga之类的品牌），如果你以为会看到一个大型商场入口，很容易就错过它。餐厅就在商场入口旁边，有一个绿意盎然的露台。
 

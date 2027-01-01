@@ -1,8 +1,6 @@
 ---
 title: 'MERCI MARCEL ORCHARD: Where to Eat in Orchard Road'
-description: >-
-  MERCI MARCEL ORCHARD is a French all-day café-restaurant tucked into Palais
-  Renaissance at 390 Orchard Road, a short walk from Orchard MRT (Exits A or E).
+description: MERCI MARCEL ORCHARD is a French all-day café-restaurant tucked into Palais Renaissance at 390 Orchard Road, a short walk from Orchard MRT (Exit 11).
 country: Singapore
 region: Orchard Road
 category: restaurant
@@ -74,13 +72,7 @@ place:
 tags:
   - orchard road
   - local restaurant
-quickAnswer: >-
-  MERCI MARCEL ORCHARD is a French all-day café-restaurant tucked into Palais
-  Renaissance at 390 Orchard Road, a short walk from Orchard MRT (Exits A or E).
-  Go for a weekday breakfast or a late weeknight dinner to avoid the wait, expect
-  mid-range pricing for the city, and budget 1–1.5 hours for a proper meal. It's
-  a well-known, well-reviewed spot (4.7 stars, 4,000+ reviews) rather than a
-  hidden find, so book ahead or arrive right at opening.
+quickAnswer: MERCI MARCEL ORCHARD is a French all-day café-restaurant tucked into Palais Renaissance at 390 Orchard Road, a short walk from Orchard MRT (Exit 11). Go for a weekday breakfast or a late weeknight dinner to avoid the wait, expect mid-range pricing for the city, and budget 1–1.5 hours for a proper meal. It's a well-known, well-reviewed spot (4.7 stars, 4,000+ reviews) rather than a hidden find, so book ahead or arrive right at opening.
 faq:
   - q: How do I get to MERCI MARCEL ORCHARD by MRT?
     a: >-
@@ -115,7 +107,7 @@ The Orchard outlet carries that same format into a mall setting, which is part o
 
 ## Getting there
 
-The address is 390 Orchard Road, #01-03/04 Palais Renaissance, Singapore 238871. The nearest station is Orchard MRT (North-South Line), roughly a 5–8 minute walk, exit toward Orchard Road/Tanglin Road side (Exit A or E, depending on which concourse you surface from) and head west. Somerset MRT is a slightly longer walk in the other direction.
+The address is 390 Orchard Road, #01-03/04 Palais Renaissance, Singapore 238871. The nearest station is Orchard MRT (North-South and Thomson-East Coast lines), roughly a 5–8 minute walk: take Exit 11, beside Landmark Orchard, and head west. Somerset MRT is a slightly longer walk in the other direction.
 
 Palais Renaissance itself is a smaller, boutique-heavy mall (Miu Miu, Balenciaga, and similar labels occupy the ground floor), so it's easy to miss if you're expecting a large mall entrance. The restaurant is right next to the mall entrance, with a leafy terrace.
 

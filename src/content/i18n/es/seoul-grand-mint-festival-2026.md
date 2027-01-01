@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-grand-mint-festival-2026
-srcHash: '91ac96055108'
+srcHash: 'fa242a35baa1'
 title: 'Grand Mint Festival 2026: fechas, entradas y recinto (Seúl)'
 description: El Grand Mint Festival 2026 estaba previsto para el 17-18 de octubre de 2026 en el Parque Olímpico de Seúl (Corea del Sur), con un cartel de música indie, folk y alternativa.
 quickAnswer: El Grand Mint Festival 2026 tenía como fechas anunciadas el 17-18 de octubre de 2026. Su sede era el Parque Olímpico (Olympic Park) de Seúl, el mismo y extenso recinto ajardinado que este festival otoñal ocupa desde hace años. El programa anunciado reunía durante dos días, al aire libre, a artistas de indie, folk y música alternativa repartidos en varios escenarios sobre el césped del parque. Tradicionalmente, el festival ha vendido tanto entradas de un día como abonos de dos días.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo era el Grand Mint Festival 2026?
     a: Las fechas anunciadas eran el 17-18 de octubre de 2026, sábado y domingo, en el Parque Olímpico de Seúl. El programa abarcaba dos días de conciertos al aire libre en varios escenarios.
   - q: ¿Cómo se llegaba al Parque Olímpico para el festival?
-    a: La línea 5 tiene parada en la estación Olympic Park, cuyas salidas 3 y 9 conducen hacia el parque, y la línea 8 para en la estación Mongchontoseong. Desde ambas, el recinto del festival queda a poca distancia a pie.
+    a: Las líneas 5 y 9 tienen parada en la estación Olympic Park, cuya salida 3 conduce hacia el parque, y la línea 8 para en la estación Mongchontoseong. Desde ambas, el recinto del festival queda a poca distancia a pie.
   - q: ¿Había entradas de un solo día o únicamente abonos de dos días?
     a: Tradicionalmente, el Grand Mint Festival ha ofrecido ambas modalidades, y el cartel solía cambiar de un día a otro. En los festivales coreanos de este tipo, las entradas suelen venderse por anticipado en plataformas de venta coreanas y no en taquilla.
   - q: ¿Qué tipo de música se escucha en el Grand Mint Festival?
@@ -30,7 +30,7 @@ Construido para los Juegos Olímpicos de Verano de 1988, el Parque Olímpico se 
 
 Desde hace años, el GMF instala aquí varios escenarios en las explanadas de césped, de modo que un grupo termina mientras otro empieza muy cerca. Esa distribución obliga a caminar bastante entre concierto y concierto.
 
-- Metro más cercano: estación Olympic Park, línea 5 (las salidas 3 y 9 llevan hacia los accesos principales del parque)
+- Metro más cercano: estación Olympic Park, líneas 5 y 9 (la salida 3 lleva hacia el acceso principal del parque)
 - Según la zona de escenarios, otra opción es la estación Mongchontoseong, de la línea 8
 - A mediados de octubre, las noches de Seúl son frescas aunque las tardes resulten templadas
 

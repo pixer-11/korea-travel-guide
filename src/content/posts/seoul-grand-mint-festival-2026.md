@@ -27,7 +27,7 @@ faq:
   - q: When is Grand Mint Festival 2026?
     a: The festival was set for October 17-18, 2026, a Saturday and Sunday, at Olympic Park in Seoul. The programme covered two days of outdoor sets across multiple stages.
   - q: How do I get to Olympic Park for the festival?
-    a: Line 5 serves Olympic Park Station, where exits 3 and 9 lead toward the park, and Line 8 serves Mongchontoseong Station. Both are a short walk from the festival grounds.
+    a: Lines 5 and 9 serve Olympic Park Station, where Exit 3 leads toward the park, and Line 8 serves Mongchontoseong Station. Both are a short walk from the festival grounds.
   - q: Are single-day tickets available, or only two-day passes?
     a: Grand Mint Festival has historically offered both single-day tickets and two-day passes, with the lineup often differing by day. Tickets for Korean festivals of this kind are usually sold in advance through Korean ticketing platforms rather than at the gate.
   - q: What kind of music is played at Grand Mint Festival?
@@ -36,6 +36,7 @@ faq:
     a: Yes. The grounds include the Seoul Olympic Museum, the SOMA sculpture park, and the Mongchontoseong fortress walls, all free to wander outside festival hours.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 ## What Grand Mint Festival actually is
 
@@ -49,7 +50,7 @@ Olympic Park sits in southeastern Seoul, in the Bangi-dong area of Songpa Distri
 
 GMF has used open lawn areas here for years, setting up multiple stages that let one act finish as another starts nearby. That layout means a fair amount of walking between sets.
 
-- Nearest subway access: Olympic Park Station, Line 5 (exits 3 and 9 lead toward the park's main gates)
+- Nearest subway access: Olympic Park Station, Lines 5 and 9 (Exit 3 leads toward the park's main gate)
 - Mongchontoseong Station, Line 8, is another option depending on the stage area
 - Mid-October nights in Seoul run cool even when afternoons are mild
 

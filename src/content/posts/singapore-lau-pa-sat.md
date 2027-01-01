@@ -1,9 +1,6 @@
 ---
 title: 'Lau Pa Sat: Where to Eat in Singapore'
-description: >-
-  Lau Pa Sat is the octagonal cast-iron Victorian market at 18 Raffles Quay in
-  the CBD, a five-minute walk from Raffles Place MRT (Exits G or H) or Downtown
-  MRT (Exit A).
+description: Lau Pa Sat is the octagonal cast-iron Victorian market at 18 Raffles Quay in the CBD, a five-minute walk from Raffles Place MRT (Exits F or I) or Downtown MRT (Exit A).
 country: Singapore
 region: Singapore
 category: restaurant
@@ -51,10 +48,10 @@ place:
 tags:
   - singapore
   - local restaurant
-quickAnswer: Lau Pa Sat is the octagonal cast-iron Victorian market at 18 Raffles Quay in the CBD, a five-minute walk from Raffles Place MRT (Exits G or H) or Downtown MRT (Exit A). Go for lunch on a weekday before noon to beat the office crowds, or come for Satay Street on Boon Tat Street from 7pm on weekdays or 3pm on weekends. Expect to pay cash or PayNow/mobile QR at most stalls, and budget 45–75 minutes to eat properly.
+quickAnswer: Lau Pa Sat is the octagonal cast-iron Victorian market at 18 Raffles Quay in the CBD, a five-minute walk from Raffles Place MRT (Exits F or I) or Downtown MRT (Exit A). Go for lunch on a weekday before noon to beat the office crowds, or come for Satay Street on Boon Tat Street from 7pm on weekdays or 3pm on weekends. Expect to pay cash or PayNow/mobile QR at most stalls, and budget 45–75 minutes to eat properly.
 faq:
   - q: How do I get to Lau Pa Sat by MRT?
-    a: Take Raffles Place MRT (North-South/East-West lines), Exit G or H, and walk about five minutes down Cross Street or Church Street. Downtown MRT (Downtown Line), Exit A, is an equally short walk.
+    a: Take Raffles Place MRT (North-South/East-West lines), Exit F or I, and walk about five minutes south along Robinson Road. Downtown MRT (Downtown Line), Exit A, is an equally short walk.
   - q: What's the best time to visit to avoid crowds?
     a: Avoid weekday lunch between 11:30am and 2pm, when the CBD empties out into the hawker stalls. Go before 11:30am or wait until after 2pm, when the lunch rush clears.
   - q: Is Satay Street part of Lau Pa Sat?
@@ -84,7 +81,7 @@ But the real draw, and the reason people plan an evening around this specific bl
 
 ## Getting there
 
-Lau Pa Sat sits at 18 Raffles Quay, wedged between Robinson Road and the Raffles Place financial cluster. The easiest approach is Raffles Place MRT station (North-South and East-West lines). Take Exit G or H and it's a flat five-minute walk down Cross Street or Church Street. Downtown MRT station (Downtown Line), Exit A, is similarly close. If you're coming from Marina Bay Sands or the waterfront, it's a pleasant 15-minute walk through the CBD towers.
+Lau Pa Sat sits at 18 Raffles Quay, wedged between Robinson Road and the Raffles Place financial cluster. The easiest approach is Raffles Place MRT station (North-South and East-West lines). Take Exit F or I and it's a flat five-minute walk south along Robinson Road. Downtown MRT station (Downtown Line), Exit A, is similarly close. If you're coming from Marina Bay Sands or the waterfront, it's a pleasant 15-minute walk through the CBD towers.
 
 ## When to go
 

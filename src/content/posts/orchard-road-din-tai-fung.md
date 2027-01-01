@@ -58,7 +58,7 @@ faq:
   - q: What time should I avoid on weekends?
     a: Skip noon to 7pm on Saturday and Sunday. That's the busiest stretch, with the longest queues.
   - q: How do I get there by MRT?
-    a: Take the MRT to Orchard Station (North-South or Thomson-East Coast Line), leave by Exit A and follow the underground signs to Orchard Road. Paragon is about a 5-minute walk, and the restaurant is in its basement (#B1-03).
+    a: Take the MRT to Orchard Station (North-South or Thomson-East Coast Line), leave by Exit 2 or 3 and you come up on Orchard Road. Paragon is about a 5-minute walk, and the restaurant is in its basement (#B1-03).
   - q: How long should I plan for a meal?
     a: Budget 45–75 minutes including a possible queue, especially at lunch or on weekends when tables turn over quickly but wait times add up.
 aiGenerated: true
@@ -82,7 +82,7 @@ You'll spot the open kitchen before you spot a table. Through a glass wall, cook
 
 ## Getting there
 
-The restaurant is in the basement of Paragon shopping centre, address 290 Orchard Road, unit #B1-03. The closest MRT stop is Orchard Station on the North-South and Thomson-East Coast Lines. Take Exit A and follow the underground signs towards Orchard Road; Paragon is about a 5-minute walk away.
+The restaurant is in the basement of Paragon shopping centre, address 290 Orchard Road, unit #B1-03. The closest MRT stop is Orchard Station on the North-South and Thomson-East Coast Lines. Exits 2 and 3 come up on Orchard Road; Paragon is about a 5-minute walk away.
 
 If you're coming from Somerset Station on the North-South Line, it's a ten-minute walk up Orchard Road past the malls. Either way, follow signs for Paragon's basement level once inside, Din Tai Fung is easy to find near the food hall cluster.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-celine-dion-paris-residency
-srcHash: 'ce9eea8d8f72'
+srcHash: '495ab6a0ead4'
 title: 'Residencia de Céline Dion en París: fechas, entradas y recinto (París)'
 description: La residencia de Céline Dion en París (Francia) tenía como fechas anunciadas del 12 de septiembre al 17 de octubre de 2026, en el Plénitude Arena, situado en el extremo oriental de París.
 quickAnswer: Las fechas anunciadas para la residencia de Céline Dion en París eran del 12 de septiembre al 17 de octubre de 2026, y su sede, el Plénitude Arena, en el extremo oriental de la ciudad. Según el programa, todas las funciones se celebraban en ese mismo recinto. En residencias de esta envergadura, rara vez quedan entradas en taquilla el mismo día. La reventa suele canalizarse a través de las colas oficiales del vendedor original o de plataformas secundarias verificadas.
@@ -55,7 +55,7 @@ Para un viaje a París con visitas turísticas antes y después, una fecha entre
 
 Los parisinos que van a un gran concierto en un pabellón lo afrontan como un desplazamiento más: llegan en RER o metro, no usan el coche y, al terminar, no se quedan en la puerta buscando un atajo para salir.
 
-- Muchos llevan un carnet de billetes de metro o una tarjeta Navigo Easy recargada para no hacer cola en una máquina justo antes de la apertura de puertas.
+- Muchos llevan un abono Navigo o una tarjeta Navigo Easy recargada para no hacer cola en una máquina justo antes de la apertura de puertas.
 - La oferta de comida en el pabellón es limitada y las colas avanzan despacio justo antes del concierto principal, así que es habitual comer antes.
 - En el control de seguridad pasan más rápido quienes solo llevan lo que cabe debajo del asiento.
 - Las estaciones más próximas a los grandes pabellones se abarrotan nada más acabar el bis; esperando entre 15 y 20 minutos, el gentío del andén se reduce considerablemente.

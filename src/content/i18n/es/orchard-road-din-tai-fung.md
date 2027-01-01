@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: orchard-road-din-tai-fung
-srcHash: '36c55261d675'
+srcHash: 'd74836d324ce'
 title: 'Din Tai Fung: dónde comer en Orchard Road (4.4★)'
 description: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Paragon, en 290 Orchard Road, abierta todos los días de 11am a 9pm (9:15pm vie-sáb). 4.4★ (2,059 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Paragon, en 290 Orchard Road, abierta todos los días de 11am a 9pm (9:15pm vie-sáb). Ven por los xiao long bao, con su masa finísima y sus pliegues exactos, no por una comida tranquila: es cuando más gente hay entre las 12pm y las 7pm los fines de semana. Apunta a las 8-9pm en día de semana, cuando el comedor realmente se vacía.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué horario debo evitar los fines de semana?
     a: 'Evita el mediodía a las 7pm los sábados y domingos: es el tramo con más gente y las colas más largas.'
   - q: ¿Cómo llego en MRT?
-    a: Toma el MRT hasta la estación Orchard (Orchard Station, línea North-South Line o Thomson-East Coast Line), sal por la Salida A y sigue las señales subterráneas hacia Orchard Road. Paragon está a unos 5 minutos a pie y el restaurante se encuentra en su sótano (#B1-03).
+    a: Toma el MRT hasta la estación Orchard (Orchard Station, línea North-South Line o Thomson-East Coast Line), sal por la Salida 2 o la 3, que dan a Orchard Road. Paragon está a unos 5 minutos a pie y el restaurante se encuentra en su sótano (#B1-03).
   - q: ¿Cuánto tiempo debo planear para la comida?
     a: Calcula entre 45 y 75 minutos, incluyendo una posible cola, especialmente en el almuerzo o los fines de semana, cuando las mesas rotan rápido pero los tiempos de espera se acumulan.
 ---
@@ -26,7 +26,7 @@ Verás la cocina abierta antes de ver una mesa libre. A través de una pared de 
 
 ## Cómo llegar
 
-El restaurante está en el sótano del centro comercial Paragon, dirección 290 Orchard Road, unidad #B1-03. La estación de MRT más cercana es Orchard Station, en las líneas North-South Line y Thomson-East Coast Line. Sal por la Salida A y sigue las señales subterráneas hacia Orchard Road; Paragon está a unos 5 minutos a pie.
+El restaurante está en el sótano del centro comercial Paragon, dirección 290 Orchard Road, unidad #B1-03. La estación de MRT más cercana es Orchard Station, en las líneas North-South Line y Thomson-East Coast Line. Sal por la Salida 2 o la 3, que dan a Orchard Road; Paragon está a unos 5 minutos a pie.
 
 Si vienes desde Somerset Station, en la línea North-South Line, son diez minutos caminando por Orchard Road pasando los centros comerciales. En cualquier caso, sigue las señales hacia el nivel del sótano de Paragon una vez dentro: Din Tai Fung es fácil de encontrar cerca del grupo de restaurantes (food hall).
 

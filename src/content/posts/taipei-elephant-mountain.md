@@ -92,4 +92,4 @@ If the main viewpoint feels too packed, walk another ten minutes along the ridge
 
 ## Nearby
 
-Once you're back down, Xinyi District rewards a longer stay: Taipei 101's observation deck and mall sit a short walk or one MRT stop away, and the Xinyi shopping and dining strip around Exit 4/5 of Taipei City Hall Station makes an easy dinner stop after the descent.
+Once you're back down, Xinyi District rewards a longer stay: Taipei 101's observation deck and mall sit a short walk or one MRT stop away, and the Xinyi shopping and dining strip around Exits 2 and 3 of Taipei City Hall Station makes an easy dinner stop after the descent.

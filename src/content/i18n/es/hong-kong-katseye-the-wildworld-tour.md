@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-katseye-the-wildworld-tour
-srcHash: '1caac61de856'
+srcHash: 'cb3a200e8851'
 title: 'KATSEYE: The Wildworld Tour en Hong Kong: fecha, entradas y recinto'
 description: 'KATSEYE: The Wildworld Tour se presenta una sola noche en Hong Kong, el 1 de febrero de 2027, en el AsiaWorld-Arena. Las entradas generales se venden a través de Cityline.'
 quickAnswer: 'KATSEYE: The Wildworld Tour se presenta una sola noche en Hong Kong, el 1 de febrero de 2027, en el AsiaWorld-Arena. Las entradas generales se venden a través de Cityline. El pabellón forma parte del recinto AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar se toma el Airport Express hasta la estación AsiaWorld-Expo.'
@@ -48,7 +48,7 @@ Lo que suelen hacer los asistentes:
 
 - **Llegar con margen.** En los conciertos de pop de la ciudad, las colas para el merchandising se forman horas antes de que abran las puertas.
 - **Ir ligeros de equipaje.** No se permite introducir en el pabellón objetos de más de 38 × 30 × 20 cm.
-- **Comer antes.** Dentro del complejo hay poca oferta gastronómica, así que muchos comen primero en Tung Chung o en la Terminal 2 y el SkyPlaza del aeropuerto.
+- **Comer antes.** Dentro del complejo hay poca oferta gastronómica, así que muchos comen primero en Tung Chung o en las terminales del aeropuerto.
 - **Llevar algo de abrigo.** Las noches de febrero en Hong Kong rondan normalmente los 15–20 °C, y en el camino desde el tren sopla el viento.
 - **Prever la avalancha de la salida.** Todo el público se dirige a la vez hacia una única estación. Hay quien prefiere esperar a que se despeje y quien reserva una noche en los hoteles del aeropuerto o de Tung Chung.
 

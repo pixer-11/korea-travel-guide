@@ -45,7 +45,7 @@ faq:
     a: Hong Kong evenings in February are usually cool, around 15–20°C (59–68°F). A light jacket is useful for the walk between the station and the hall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## One Monday night on Lantau
@@ -78,7 +78,7 @@ What attendees usually do:
 
 - **Get there with time to spare.** Merchandise queues at pop shows in the city build hours before the doors open.
 - **Travel light.** Items larger than 38 × 30 × 20 cm are not allowed in the hall.
-- **Eat beforehand.** The food options inside the complex are limited, so fans often eat in Tung Chung or at the airport's Terminal 2 and SkyPlaza first.
+- **Eat beforehand.** The food options inside the complex are limited, so fans often eat in Tung Chung or in the airport terminals first.
 - **Bring a layer.** February evenings in Hong Kong are typically around 15–20°C (59–68°F), and the walk from the train is windy.
 - **Plan around the exit crush.** The whole crowd heads for one station at once. Some fans wait it out, or book a night at the airport or Tung Chung hotels.
 

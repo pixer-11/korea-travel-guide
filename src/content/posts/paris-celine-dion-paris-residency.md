@@ -40,6 +40,7 @@ heroImage:
     'y': 31
     top: 6
     bottom: 55
+updatedDate: '2027-01-01'
 ---
 ## Why this residency matters
 
@@ -78,7 +79,7 @@ For a Paris trip with sightseeing on either side, a midweek date in late Septemb
 
 Parisians going to a big arena show treat it like any commute: RER or Métro in, no driving, no lingering outside afterward hoping for a shortcut out.
 
-- Many locals carry a carnet of Métro tickets or a loaded Navigo Easy card rather than queuing at a machine right before doors.
+- Many locals carry a Navigo pass or a loaded Navigo Easy card rather than queuing at a machine right before doors.
 - Arena food is limited and lines move slowly right before a headline set, so eating beforehand is common.
 - Security lines move fastest for people carrying only what fits under a seat.
 - Stations nearest large arenas get a crush right after the encore; waiting 15–20 minutes lets the platform crowd thin out considerably.
