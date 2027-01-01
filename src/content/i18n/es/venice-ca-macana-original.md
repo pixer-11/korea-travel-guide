@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: venice-ca-macana-original
-srcHash: 'c7b8aaafbb85'
+srcHash: 'ec7a80fa4429'
 title: 'Ca'' Macana Original: guía de viaje de Venecia (4.7★)'
 description: En el sestiere de Dorsoduro, en Dorsoduro 3215, Ca' Macana Original vende máscaras de carnaval venecianas hechas a mano e imparte talleres para elaborarlas. 4.7★ (973 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: Ca' Macana Original es una tienda de máscaras situada en Dorsoduro 3215, en el sestiere veneciano de Dorsoduro. Vende máscaras de carnaval venecianas hechas a mano y organiza talleres en los que se aprende a elaborarlas. Abre todos los días a las 10:00 y cierra a las 18:30, salvo los sábados, cuando lo hace a las 19:00. Para curiosear basta con reservar unos 30 minutos, aunque hará falta más tiempo si decide sentarse a pintar su propia máscara.
+quickAnswer: Ca' Macana Original es una tienda de máscaras situada en Dorsoduro 3215, en el sestiere veneciano de Dorsoduro. Vende máscaras de carnaval venecianas hechas a mano y organiza talleres en los que se aprende a elaborarlas. Abre todos los días a las 10:00 y cierra a las 20:00 en verano y a las 18:00 en invierno. Para curiosear basta con reservar unos 30 minutos, aunque hará falta más tiempo si decide sentarse a pintar su propia máscara.
 faq:
   - q: ¿Dónde se encuentra Ca' Macana Original en Venecia?
-    a: La dirección es Sestiere Dorsoduro 3215, 30123 Venezia, en el barrio de Dorsoduro, al otro lado del Gran Canal respecto a San Marcos. Como en Venecia las direcciones solo indican el barrio y un número, lo más práctico es marcar la dirección completa en un mapa y dejarse guiar por ella, en lugar de buscar el nombre de una calle.
+    a: La dirección es Sestiere Dorsoduro 3215, 30123 Venezia, en el barrio de Dorsoduro, al otro lado del Gran Canal respecto a San Marcos. La tienda está en la Calle del Capeler, a unos dos minutos a pie del Campo San Barnaba. Como en Venecia las direcciones solo indican el barrio y un número, lo más práctico es marcar la dirección completa en un mapa y dejarse guiar por ella.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días a las 10:00. De domingo a viernes cierra a las 18:30, y los sábados, a las 19:00.
+    a: Abre todos los días a las 10:00, también los festivos. Cierra a las 20:00 en verano y a las 18:00 en invierno.
   - q: ¿Puedo hacer allí mi propia máscara?
-    a: Sí. Además de vender máscaras hechas a mano, la tienda organiza talleres en los que cada participante decora una máscara y se la lleva a casa. Las modalidades y los precios figuran en la web de la tienda y en el mostrador.
+    a: Sí. Además de vender máscaras hechas a mano, la tienda organiza talleres en los que cada participante decora una máscara y se la lleva a casa. El curso básico de decoración dura una hora y admite niños a partir de los cuatro años. Las modalidades y los precios figuran en la web de la tienda y en el mostrador.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para curiosear y elegir una máscara bastan unos 30 minutos. Un taller lleva más tiempo, y los visitantes suelen esperar a que se seque la pintura antes de llevarse la máscara.
+    a: Para curiosear y elegir una máscara bastan unos 30 minutos. El curso básico de decoración dura una hora.
   - q: ¿Qué más hay cerca, en Dorsoduro?
     a: En el mismo barrio se encuentran el Campo Santa Margherita, Ca' Rezzonico (museo dedicado a la Venecia del siglo XVIII), las Gallerie dell'Accademia, la Colección Peggy Guggenheim, el astillero de góndolas Squero di San Trovaso y el paseo de las Zattere.
 ---
 
 ## Un taller de rostros en Dorsoduro
 
-El escaparate está repleto de máscaras. En el interior de Ca' Macana Original, en el sestiere de Dorsoduro, se venden máscaras de carnaval venecianas hechas a mano, y quien lo desee puede aprender a elaborar la suya en un taller.
+El escaparate está repleto de máscaras. En el interior de Ca' Macana Original, en el sestiere de Dorsoduro, se venden máscaras de carnaval venecianas hechas a mano, y quien lo desee puede aprender a elaborar la suya en un taller. La casa existe desde 1984 y afirma haber sido la primera de Venecia en abrir su taller a los visitantes.
 
-Dorsoduro es la orilla más tranquila y universitaria del Gran Canal. Aquí abundan menos los puestos de recuerdos que en las callejuelas de San Marcos y, aun así, esta tienda pasa algo desapercibida. Quienes dan con ella no dejan de elogiarla, y rara vez se ven en su interior las aglomeraciones propias de los grandes circuitos turísticos.
+Dorsoduro es la orilla más tranquila y universitaria del Gran Canal. Aquí abundan menos los puestos de recuerdos que en las callejuelas de San Marcos.
 
 No es un detalle menor: en una tienda de máscaras se disfruta más cuando hay espacio para detenerse a mirar. De cerca, las máscaras dicen mucho más que tras un cristal.
 
@@ -40,7 +40,7 @@ Las máscaras venecianas tradicionales se hacen de papel maché, llamado *cartap
 
 ## Manos a la obra: su propia máscara
 
-Lo que distingue a este lugar de una tienda corriente son los talleres. En vez de escoger una máscara terminada, usted mismo decora una y se la lleva a casa.
+Lo que distingue a este lugar de una tienda corriente son los talleres. En vez de escoger una máscara terminada, usted mismo decora una y se la lleva a casa. El curso básico de decoración dura una hora y admite hasta 12 personas.
 
 La propuesta es ideal para familias, parejas y cualquiera que ya haya visto suficientes iglesias por un día. Parte del encanto consiste, sencillamente, en poder sentarse un rato en una ciudad que obliga a estar siempre de pie. Además, uno sale sabiendo cuánto trabajo manual encierran las máscaras que cuelgan de las paredes.
 
@@ -50,7 +50,7 @@ Las plazas de los talleres se acuerdan directamente con la tienda, cuya web y cu
 
 Las direcciones venecianas desconciertan a casi todos los que visitan la ciudad por primera vez. La numeración corresponde al sestiere entero y no a la calle, de modo que «Dorsoduro 3215» indica el barrio y el número del edificio, pero no la callejuela.
 
-Lo más fiable es marcar en el mapa la dirección completa, Sestiere Dorsoduro 3215, 30123 Venezia, y seguirla a pie. A Dorsoduro se llega en vaporetto por el Gran Canal o por el canal de la Giudecca. ACTV, la empresa de transporte de la ciudad, publica las líneas y las paradas en su web.
+Lo más fiable es marcar en el mapa la dirección completa, Sestiere Dorsoduro 3215, 30123 Venezia, y seguirla a pie. La tienda está en la Calle del Capeler, a unos dos minutos a pie del Campo San Barnaba. A Dorsoduro se llega en vaporetto por el Gran Canal o por el canal de la Giudecca. ACTV, la empresa de transporte de la ciudad, publica las líneas y las paradas en su web.
 
 Las callejuelas terminan de pronto en un canal sin previo aviso. Cuente con equivocarse de camino alguna vez y, cuando el móvil se quede sin señal entre muros altos, guíese por los carteles amarillos pintados en las esquinas.
 
@@ -63,7 +63,7 @@ Las máscaras artesanales son frágiles, y la pintura y el dorado se marcan con 
 - **Embalaje**: pida que le envuelvan la máscara para el viaje y llévela en el equipaje de mano en lugar de facturarla.
 - **Precios**: están marcados en la tienda. En los comercios italianos no se acostumbra a regatear por artículos hechos a mano.
 
-La tienda abre todos los días a las 10:00 y cierra a las 18:30, excepto los sábados, cuando permanece abierta hasta las 19:00. Así, tras una mañana en los museos cercanos, queda toda la tarde por delante.
+La tienda abre todos los días a las 10:00, también los festivos, y cierra a las 20:00 en verano y a las 18:00 en invierno. Así, tras una mañana en los museos cercanos, queda toda la tarde por delante.
 
 ## Temporada de carnaval y resto del año
 

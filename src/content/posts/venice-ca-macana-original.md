@@ -21,48 +21,42 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4c581bc0d12a20a1642868bd"
 place:
-  id: "ChIJ8YkN5s6xfkcRBV1T3sUg6B0"
-  name: "Ca' Macana Original"
-  address: "Sestiere Dorsoduro, 3215, 30123 Venezia VE, Italy"
+  id: ChIJ8YkN5s6xfkcRBV1T3sUg6B0
+  name: Ca' Macana Original
+  address: Sestiere Dorsoduro, 3215, 30123 Venezia VE, Italy
   rating: 4.7
   userRatingsTotal: 973
-  googleMapsUrl: "https://maps.google.com/?cid=2155008455907433733&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2155008455907433733&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 45.433924
   lng: 12.325566499999999
-  phone: "+39 041 277 6142"
-  openingHours:
-    - "Monday: 10:00 AM – 6:30 PM"
-    - "Tuesday: 10:00 AM – 6:30 PM"
-    - "Wednesday: 10:00 AM – 6:30 PM"
-    - "Thursday: 10:00 AM – 6:30 PM"
-    - "Friday: 10:00 AM – 6:30 PM"
-    - "Saturday: 10:00 AM – 7:00 PM"
-    - "Sunday: 10:00 AM – 6:30 PM"
+  phone: +39 041 277 6142
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "venice"
   - "Venice Carnival"
-quickAnswer: "Ca' Macana Original is a mask shop in Venice's Dorsoduro sestiere, at Dorsoduro 3215, selling handmade Venetian carnival masks and running mask-making workshops. It opens at 10am every day and closes at 6:30pm, or 7pm on Saturdays. Give yourself 30 minutes to browse, or longer if you sit down to paint a mask of your own."
+quickAnswer: Ca' Macana Original is a mask shop in Venice's Dorsoduro sestiere, at Dorsoduro 3215, selling handmade Venetian carnival masks and running mask-making workshops. It opens at 10am every day and closes at 8pm in summer and 6pm in winter. Give yourself 30 minutes to browse, or longer if you sit down to paint a mask of your own.
 faq:
-  - q: "Where is Ca' Macana Original in Venice?"
-    a: "It is at Sestiere Dorsoduro 3215, 30123 Venezia, in the Dorsoduro district across the Grand Canal from San Marco. Venetian addresses give only the district and a number, so follow a map pin on the full address rather than looking for a street name."
-  - q: "What are the opening hours?"
-    a: "It opens at 10am every day. It closes at 6:30pm from Sunday to Friday and at 7pm on Saturdays."
-  - q: "Can I make my own mask there?"
-    a: "Yes. Alongside the handmade masks for sale, the shop runs mask-making workshops where you decorate a mask and take it home. Formats and prices are listed on the shop's site and at the counter."
-  - q: "How long should I spend there?"
-    a: "About 30 minutes is enough to browse and choose a mask. A workshop takes longer, and visitors usually leave time for the paint to dry before carrying the mask away."
-  - q: "What else is nearby in Dorsoduro?"
-    a: "Campo Santa Margherita, the Ca' Rezzonico museum of 18th-century Venice, the Gallerie dell'Accademia, the Peggy Guggenheim Collection, the Squero di San Trovaso gondola yard and the Zattere waterfront are all in the same district."
+  - q: Where is Ca' Macana Original in Venice?
+    a: It is at Sestiere Dorsoduro 3215, 30123 Venezia, in the Dorsoduro district across the Grand Canal from San Marco. The shop is on Calle del Capeler, about two minutes' walk from Campo San Barnaba. Venetian addresses give only the district and a number, so follow a map pin on the full address.
+  - q: What are the opening hours?
+    a: It opens at 10am every day, holidays included. It closes at 8pm in summer and at 6pm in winter.
+  - q: Can I make my own mask there?
+    a: Yes. Alongside the handmade masks for sale, the shop runs mask-making workshops where you decorate a mask and take it home. The basic decoration course lasts an hour, and children can join from the age of four. Formats and prices are listed on the shop's site and at the counter.
+  - q: How long should I spend there?
+    a: About 30 minutes is enough to browse and choose a mask. The basic decoration course lasts an hour.
+  - q: What else is nearby in Dorsoduro?
+    a: Campo Santa Margherita, the Ca' Rezzonico museum of 18th-century Venice, the Gallerie dell'Accademia, the Peggy Guggenheim Collection, the Squero di San Trovaso gondola yard and the Zattere waterfront are all in the same district.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-01'
 ---
 
 ## A workroom for faces in Dorsoduro
 
-Masks fill the shop window. Inside Ca' Macana Original, in the Dorsoduro sestiere, the trade is handmade Venetian carnival masks, and you can learn to make one yourself in a workshop.
+Masks fill the shop window. Inside Ca' Macana Original, in the Dorsoduro sestiere, the trade is handmade Venetian carnival masks, and you can learn to make one yourself in a workshop. The business dates from 1984 and says it was the first in Venice to open its workshop to visitors.
 
-Dorsoduro is the quieter, university side of the Grand Canal. It has fewer souvenir stalls than the lanes around San Marco, and this shop stays a little under the radar even so. It draws steady praise from the people who find it, and it rarely has the crush of the big tourist routes.
+Dorsoduro is the quieter, university side of the Grand Canal, with fewer souvenir stalls than the lanes around San Marco.
 
 That matters, because a mask shop works best when you have room to stand and look. Masks mean more up close than behind glass.
 
@@ -80,7 +74,7 @@ Traditional Venetian masks are built from papier-mâché, called *cartapesta*, t
 
 ## Sitting down to make your own
 
-The workshops set this place apart from a regular shop. Instead of choosing a finished face, you decorate one yourself and take it home.
+The workshops set this place apart from a regular shop. Instead of choosing a finished face, you decorate one yourself and take it home. The basic decoration course lasts an hour and takes up to 12 people.
 
 It suits families, couples and anyone who has had enough churches for the day. Part of the appeal is simply sitting down for a while in a city that keeps you on your feet. You also come away knowing how much handwork goes into the masks on the walls.
 
@@ -90,7 +84,7 @@ Workshop places are arranged directly with the shop. The shop's site and the cou
 
 Venetian addresses confuse almost every first-time visitor. The number belongs to the whole sestiere, not the street, so "Dorsoduro 3215" tells you the district and a building number but not the lane.
 
-The most reliable way in is to drop a pin on the full address, Sestiere Dorsoduro 3215, 30123 Venezia, and follow it on foot. Dorsoduro is reached by vaporetto along the Grand Canal or the Giudecca Canal. ACTV, the city's transport operator, shows routes and stops on its site.
+The most reliable way in is to drop a pin on the full address, Sestiere Dorsoduro 3215, 30123 Venezia, and follow it on foot. The shop stands on Calle del Capeler, about two minutes' walk from Campo San Barnaba. Dorsoduro is reached by vaporetto along the Grand Canal or the Giudecca Canal. ACTV, the city's transport operator, shows routes and stops on its site.
 
 Lanes dead-end at canals without warning. Expect a wrong turn or two, and follow the yellow signs painted on corners when your phone loses signal between tall walls.
 
@@ -103,7 +97,7 @@ Handmade masks are fragile, and the paint and gilding mark easily. Shoppers here
 - **Packing**: ask for the mask to be wrapped for travel, and carry it as hand luggage rather than checking it.
 - **Prices**: these are marked in the shop. Italian shops do not expect haggling over handmade goods.
 
-The shop opens at 10am every day and closes at 6:30pm, except on Saturdays, when it stays open until 7pm. That leaves a whole afternoon after a morning at the museums nearby.
+The shop opens at 10am every day, holidays included, and closes at 8pm in summer and 6pm in winter. That leaves a whole afternoon after a morning at the museums nearby.
 
 ## Carnival season and the rest of the year
 
